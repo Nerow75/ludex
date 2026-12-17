@@ -1,5 +1,6 @@
 #[macro_use]
 mod i18n;
+mod achievement_guides;
 mod art;
 mod collections;
 mod corrections;
@@ -2951,6 +2952,7 @@ pub fn run() {
             app.manage(epic_online::Epic::new(&app.state::<AppState>().data_dir));
             app.manage(steam_owned::SteamOwned::new(&app.state::<AppState>().data_dir));
             gog_achievements::init(&app.state::<AppState>().data_dir);
+            achievement_guides::init(&app.state::<AppState>().data_dir);
             // Déplacement de jeux : dossiers de travail restés d'un lancement précédent supprimés.
             let mover = game_move::Mover::new(&app.state::<AppState>().data_dir);
             mover.clean_leftovers();
@@ -3068,6 +3070,11 @@ pub fn run() {
             story::save_story_image,
             journal,
             game_achievements,
+            achievement_guides::achievement_guides,
+            achievement_guides::open_achievement_guide,
+            achievement_guides::open_achievement_help,
+            achievement_guides::achievement_todo,
+            achievement_guides::set_achievement_todo,
             game_requirements,
             game_news,
             open_news,

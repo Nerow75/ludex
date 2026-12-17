@@ -48,6 +48,7 @@ import {
 } from "../lib/format";
 import { downloadDetail } from "../lib/install";
 import { live, t } from "../lib/i18n";
+import { FICHE_TAB_KEY } from "../lib/guide";
 import { remember, remembered } from "../lib/library";
 import { spatialNext, type Direction } from "../lib/spatial";
 import { AchievementList } from "./AchievementList";
@@ -122,8 +123,7 @@ export type FicheEdit = "rename" | "collection";
 const TABS = ["overview", "achievements", "shots", "saves", "sessions", "performance", "journal", "news", "mods"] as const;
 type Tab = (typeof TABS)[number];
 const TAB_LABEL: Record<Tab, string> = live(() => t.fiche.tabs);
-/** Onglet retenu entre deux fiches (stockage local, comme les autres préférences d'affichage). */
-const TAB_KEY = "ficheTab";
+const TAB_KEY = FICHE_TAB_KEY;
 
 /** Titre modifiable sur place : Entrée valide, Échap (ou un clic ailleurs) annule. */
 function TitleEditor({ game, onDone, onRename }: { game: Game; onDone: () => void; onRename: Props["onRename"] }) {

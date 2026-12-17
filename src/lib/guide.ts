@@ -1,0 +1,55 @@
+import type { Achievement, Hltb } from "./api";
+
+export const GUIDE_MODES = ["all", "remaining", "todo"] as const;
+export type GuideMode = (typeof GUIDE_MODES)[number];
+export const GUIDE_MODE_KEY = "achsMode";
+export const FICHE_TAB_KEY = "ficheTab";
+
+function easiestFirst(a: number | null, b: number | null): number {
+  if (a === null && b === null) return 0;
+  if (a === null) return 1;
+  if (b === null) return -1;
+  return b - a;
+}
+
+export function remaining(list: readonly Achievement[]): Achievement[] {
+  return list
+    .map((a, i) => [a, i] as const)
+    .filter(([a]) => !a.unlocked)
+    .sort(([a, i], [b, j]) => easiestFirst(a.globalPercent, b.globalPercent) || i - j)
+    .map(([a]) => a);
+}
+
+export function shown(list: readonly Achievement[], mode: GuideMode, todo: ReadonlySet<string>): Achievement[] {
+  if (mode === "all") return [...list];
+  const left = remaining(list);
+  return mode === "todo" ? left.filter((a) => todo.has(a.apiName)) : left;
+}
+
+export interface Progress {
+  unlocked: number;
+  total: number;
+  left: number;
+  percent: number;
+}
+
+export function progressOf(list: readonly Achievement[]): Progress {
+  const total = list.length;
+  const unlocked = list.filter((a) => a.unlocked).length;
+  const percent = total === 0 ? 0 : Math.floor((unlocked * 100) / total);
+  return { unlocked, total, left: total - unlocked, percent };
+}
+
+export function todoCount(list: readonly Achievement[], todo: ReadonlySet<string>): number {
+  return list.filter((a) => !a.unlocked && todo.has(a.apiName)).length;
+}
+
+export function completionHours(hltb: Hltb | null | undefined): number | null {
+  const minutes = hltb?.full ?? null;
+  if (minutes === null || minutes <= 0) return null;
+  return Math.max(1, Math.round(minutes / 60));
+}
+
+export function isSecret(a: Achievement): boolean {
+  return a.hidden && !a.unlocked;
+}

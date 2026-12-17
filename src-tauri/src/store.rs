@@ -58,6 +58,28 @@ pub struct UserData {
     /// Jeux « Autres » déplacés par Ludex (`game_move.rs`) : id tiré du nouveau dossier → id
     /// d'origine, que le jeu garde (temps, collections, sauvegardes… restent attachés).
     pub moved_ids: BTreeMap<String, String>,
+    #[serde(deserialize_with = "todo_lists", skip_serializing_if = "BTreeMap::is_empty")]
+    pub achievement_todo: BTreeMap<String, Vec<String>>,
+}
+
+pub fn clean_todo(list: &[String]) -> Vec<String> {
+    let mut seen = BTreeSet::new();
+    list.iter()
+        .filter(|a| crate::achievement_guides::api_name_ok(a) && seen.insert(a.as_str()))
+        .take(crate::achievement_guides::MAX_TODO)
+        .cloned()
+        .collect()
+}
+
+fn todo_lists<'de, D: Deserializer<'de>>(d: D) -> Result<BTreeMap<String, Vec<String>>, D::Error> {
+    let raw = BTreeMap::<String, serde_json::Value>::deserialize(d)?;
+    Ok(raw
+        .into_iter()
+        .filter_map(|(id, v)| {
+            let list = clean_todo(&serde_json::from_value::<Vec<String>>(v).ok()?);
+            (!list.is_empty()).then_some((id, list))
+        })
+        .collect())
 }
 
 /// Statuts relus en ignorant une valeur inconnue (fichier d'une version future) : sinon le
@@ -398,6 +420,14 @@ impl UserData {
         match note {
             Some(n) => drop(self.notes.insert(id.to_string(), n)),
             None => drop(self.notes.remove(id)),
+        }
+    }
+
+    pub fn set_achievement_todo(&mut self, id: &str, todo: Vec<String>) {
+        if todo.is_empty() {
+            self.achievement_todo.remove(id);
+        } else {
+            self.achievement_todo.insert(id.to_string(), todo);
         }
     }
 

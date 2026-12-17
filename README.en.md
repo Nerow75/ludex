@@ -139,7 +139,7 @@ Ludex creates no account and sends no telemetry. It only contacts the public ser
 | Steam, Microsoft Store and Epic image CDNs | Covers, artwork, thumbnails | The address of each image |
 | GOG (`auth.gog.com`, `embed.gog.com`, `api.gog.com`, `gameplay.gog.com`), only with the account connected | GOG games not installed, installer, GOG achievements | GOG's tokens (encrypted on your PC), GOG game numbers |
 | Epic Games (`*.epicgames.com`), only with the account connected | Epic games not installed | Epic's tokens (encrypted on your PC), game catalog numbers |
-| Steam Web API (`api.steampowered.com`), only with a key saved | Full list of owned Steam games | Your Web API key (encrypted on your PC), the account's Steam ID |
+| Steam Web API (`api.steampowered.com`), only with a key saved | Full list of owned Steam games, community achievement guides | Your Web API key (encrypted on your PC), the account's Steam ID, the games' Steam numbers |
 
 Never sent: Windows user name, folder paths, Steam account identifier (except with the optional Web API key), playtime, favorites, notes, collections, contents of your files. The error log and the diagnostics report stay on your PC (the report is only copied when you click "Copy report", and it is anonymized).
 

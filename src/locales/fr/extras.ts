@@ -155,6 +155,9 @@ export default {
     completedOn: (date: string) => `Terminé le ${date}`,
     count: (n: number) => `${frNum(n)} succès`,
     percent: (n: number) => `${frNum(n)} %`,
+    almost: "Presque finis",
+    almostLeft: (n: number) => (n > 1 ? `encore ${frNum(n)}` : "encore 1"),
+    almostOpen: (title: string, n: number) => `${title} : ${n > 1 ? `${frNum(n)} succès restants` : "1 succès restant"}, ouvrir le guide 100 %`,
   },
 
   /** Section « Progression » (`ProgressBoard.tsx`). */

@@ -330,6 +330,13 @@ impl SteamOwned {
         }
     }
 
+    pub fn usable_key(&self) -> Option<SteamKey> {
+        if self.refused.load(Ordering::SeqCst) {
+            return None;
+        }
+        lock(&self.key).ok().and_then(|k| k.clone())
+    }
+
     fn view(&self) -> KeyView {
         KeyView { state: self.state(), error: lock(&self.last_error).ok().and_then(|e| e.clone()) }
     }

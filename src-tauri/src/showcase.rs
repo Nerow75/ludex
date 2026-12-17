@@ -245,6 +245,33 @@ pub struct Perfect {
     pub completed_at: Option<u64>,
 }
 
+#[derive(Clone, Debug, Serialize, PartialEq)]
+#[serde(rename_all = "camelCase")]
+pub struct Almost {
+    pub store: AchievementStore,
+    pub game_id: String,
+    pub game_title: String,
+    pub unlocked: u32,
+    pub total: u32,
+}
+
+pub fn almost(games: &[Game]) -> Vec<Almost> {
+    let mut list: Vec<Almost> = games
+        .iter()
+        .filter_map(|g| g.achievements.as_ref().map(|a| (g, a)))
+        .filter(|(_, a)| a.unlocked > 0 && a.unlocked < a.total && a.unlocked * 2 >= a.total)
+        .map(|(g, a)| Almost { store: a.store, game_id: g.id.clone(), game_title: g.title.clone(), unlocked: a.unlocked, total: a.total })
+        .collect();
+    list.sort_by(|a, b| {
+        (a.total - a.unlocked)
+            .cmp(&(b.total - b.unlocked))
+            .then_with(|| (u64::from(b.unlocked) * u64::from(a.total)).cmp(&(u64::from(a.unlocked) * u64::from(b.total))))
+            .then_with(|| a.game_title.cmp(&b.game_title))
+    });
+    list.truncate(TOP);
+    list
+}
+
 /// Contenu de la section « Vitrine ».
 #[derive(Clone, Debug, Default, Serialize, PartialEq)]
 #[serde(rename_all = "camelCase")]
@@ -262,6 +289,7 @@ pub struct Showcase {
     pub rarest: Vec<Unlock>,
     /// Les dix derniers déblocages datés.
     pub recent: Vec<Unlock>,
+    pub almost: Vec<Almost>,
 }
 
 /// Chiffres de la vitrine. `games` : jeux avec une progression de succès connue ; `details` : la
@@ -307,6 +335,7 @@ pub fn build(games: &[Game], details: &[(&Game, Vec<Achievement>)]) -> Showcase 
         perfect,
         rarest,
         recent,
+        almost: almost(games),
     }
 }
 
@@ -334,6 +363,22 @@ mod tests {
         let mut g = Game::new(Platform::Steam, appid, title, Launch::Uri(String::new()));
         g.achievements = Some(Achievements { unlocked, total, last_unlocked: last, ..Default::default() });
         g
+    }
+
+    #[test]
+    fn presque_finis_du_moins_au_plus_de_restants() {
+        let games = [
+            game("1", "Moitié", 5, 10, None),
+            game("2", "Fini", 10, 10, None),
+            game("3", "Trop loin", 4, 10, None),
+            game("4", "Presque", 48, 50, None),
+            game("5", "Rien", 0, 2, None),
+            game("6", "Bientôt", 9, 10, None),
+            game("7", "Aussi", 1, 2, None),
+        ];
+        let titles: Vec<String> = almost(&games).into_iter().map(|a| a.game_title).collect();
+        assert_eq!(titles, vec!["Bientôt", "Aussi", "Presque", "Moitié"]);
+        assert_eq!(build(&games, &[]).almost.len(), 4);
     }
 
     #[test]

@@ -209,7 +209,7 @@ pub struct Preview {
 impl Preview {
     /// Vignette d'une réponse de l'API, seulement sur un hôte connu et sous la forme attendue
     /// (aucune requête, aucun autre chemin).
-    fn parse(url: &str) -> Option<Preview> {
+    pub(crate) fn parse(url: &str) -> Option<Preview> {
         let rest = PREVIEW_PREFIXES.iter().find_map(|p| url.strip_prefix(p))?;
         let rest = rest.strip_suffix('/').unwrap_or(rest);
         let (ugc, hash) = rest.split_once('/')?;
@@ -219,11 +219,11 @@ impl Preview {
     }
 
     /// Vignette reconstruite par Ludex.
-    fn url(&self) -> String {
+    pub(crate) fn url(&self) -> String {
         format!("{PREVIEW_HOST}{}/{}/{PREVIEW_QUERY}", self.ugc, self.hash)
     }
 
-    fn valid(&self) -> bool {
+    pub(crate) fn valid(&self) -> bool {
         Preview::parse(&format!("{PREVIEW_HOST}{}/{}/", self.ugc, self.hash)).as_ref() == Some(self)
     }
 }

@@ -192,7 +192,7 @@ export default {
     epicSignedOut: "Compte Epic Games déconnecté",
     epicDiagName: "Compte Epic Games",
     steamName: "Steam (clé Web API)",
-    steamHelp: "Facultatif. Sans clé, la section « Pas installés » montre les jeux déjà lancés sur ton compte Steam. Avec ta clé Web API personnelle, elle montre tous tes jeux. La clé est vérifiée auprès de Steam puis chiffrée pour ton compte Windows ; Ludex ne la montre ni dans le Diagnostic ni dans l'export, et « Retirer la clé » l'efface.",
+    steamHelp: "Facultatif. Sans clé, la section « Pas installés » montre les jeux déjà lancés sur ton compte Steam. Avec ta clé Web API personnelle, elle montre tous tes jeux, et l'onglet Succès d'une fiche liste les guides des succès les mieux notés. La clé est vérifiée auprès de Steam puis chiffrée pour ton compte Windows ; Ludex ne la montre ni dans le Diagnostic ni dans l'export, et « Retirer la clé » l'efface.",
     steamOff: "Aucune clé : liste locale",
     steamOn: "Clé enregistrée : liste complète",
     steamRefused: "Steam refuse la clé enregistrée",
@@ -322,7 +322,7 @@ export default {
       images: { name: "Images de Steam, du Microsoft Store et d'Epic", sent: "Adresse de chaque image affichée, rien d'autre." },
       accounts: {
         name: "Comptes GOG et Epic Games, clé Web API Steam (facultatifs, coupés par défaut)",
-        sent: "Seulement compte connecté ou clé enregistrée : jetons de la boutique ou clé Steam (chiffrés sur ce PC), identifiant Steam du compte et numéros des jeux, pour lister les jeux pas installés ; compte GOG : succès des jeux GOG.",
+        sent: "Seulement compte connecté ou clé enregistrée : jetons de la boutique ou clé Steam (chiffrés sur ce PC), identifiant Steam du compte et numéros des jeux, pour lister les jeux pas installés ; compte GOG : succès des jeux GOG ; clé Steam : guides des succès les mieux notés d'un jeu.",
       },
     },
     servicesNote:

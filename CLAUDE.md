@@ -69,7 +69,7 @@ Chaque fichier garde les règles et les choix de son domaine. Un renvoi « voir 
 | touches aux jaquettes, captures d'écran, fiches, ambiances, durées de vie, configuration requise ou corrections par jeu | `docs/claude/images-et-fiches.md` |
 | touches aux actualités, aux mods Workshop, à la liste de souhaits ou aux jeux gratuits d'Epic | `docs/claude/boutiques.md` |
 | touches aux comptes GOG, Epic ou Steam, ou à la section « Pas installés » | `docs/claude/comptes.md` |
-| touches aux succès (Steam, GOG) ou à la vitrine | `docs/claude/succes.md` |
+| touches aux succès (Steam, GOG), aux guides pour platiner ou à la vitrine | `docs/claude/succes.md` |
 | touches à la copie ou à la restauration des sauvegardes de jeux | `docs/claude/sauvegardes.md` |
 | touches au stockage, à « Désinstaller… », au déplacement d'un jeu ou des données lourdes | `docs/claude/stockage.md` |
 | ajoutes un champ à `user-data.json`, ou touches à l'export et à l'import | `docs/claude/donnees-utilisateur.md` |
