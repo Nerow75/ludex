@@ -51,7 +51,7 @@ Une instance de Ludex déjà ouverte empêche d'en lancer une seconde, `tauri de
 
 - Interface et messages d'erreur dans les deux langues : tout nouveau texte va dans les dictionnaires (`src/locales/fr` et `en`) ou passe par `tr!` côté Rust, jamais en dur.
 - Ne jamais utiliser le tiret cadratin dans les textes.
-- Couleurs : toujours les tokens `--lx-*` de `src/styles/tokens.css`, jamais de valeur en dur.
+- Couleurs, tailles, espacements, rayons, ombres et durées : toujours les tokens `--lx-*` de `src/styles/tokens.css` (décrits dans `DESIGN.md`), jamais de valeur en dur.
 - Une nouvelle fonction pure de `src/lib/` arrive avec ses tests Vitest (noms des tests en français), pas de script Node jetable. Pas de test des composants React.
 - Appels `invoke` et types regroupés dans `src/lib/api.ts`.
 
@@ -78,7 +78,7 @@ Chaque fichier garde les règles et les choix de son domaine. Un renvoi « voir 
 | touches aux Paramètres, au premier lancement, au diagnostic ou au journal d'erreurs | `docs/claude/parametres.md` |
 | touches à la grille, la vue liste, la recherche, la fiche à onglets, le menu contextuel, la barre latérale, la barre de titre, les collections ou le mode canapé | `docs/claude/interface.md` |
 | touches à « Pour toi », au récap, au journal des jours ou aux statistiques | `docs/claude/recap-et-stats.md` |
-| touches aux couleurs, thèmes, accents, logos, ou crées un écran (règles d'accessibilité) | `docs/claude/design.md` |
+| touches aux couleurs, thèmes, accents, logos, espacements, rayons, composants, ou crées un écran | `DESIGN.md` (système), puis `docs/claude/design.md` (accessibilité, thèmes) |
 | ajoutes ou traduis un texte, ou touches au choix de langue | `docs/claude/langue.md` |
 | publies une version, touches à l'installeur, aux mises à jour ou à la signature | `docs/claude/publication.md` |
 | reprends une fonctionnalité existante : ce qui a été testé, jamais vu à l'écran, et ses limites connues (chercher son nom, ne pas lire en entier) | `docs/claude/historique.md`, `docs/claude/historique-2.md`, `docs/claude/historique-3.md` |

@@ -105,7 +105,7 @@ import { gameMenu, type MenuAction, type Point } from "./lib/contextMenu";
 import { awaitingGames, libraryToast, nextScan, welcomeReady } from "./lib/scan";
 import { ContextMenu } from "./components/ContextMenu";
 import { ficheNext, GameStrip, type FicheEdit } from "./components/GameStrip";
-import { Sidebar } from "./components/Sidebar";
+import { Sidebar, SIDEBAR_NARROW } from "./components/Sidebar";
 import { LauncherIcon } from "./components/LauncherIcon";
 import { LibraryGrid } from "./components/LibraryGrid";
 import { LibraryList } from "./components/LibraryList";
@@ -317,7 +317,14 @@ export default function App() {
     scrollRef.current?.scrollTo({ top: 0 });
   }, []);
 
+  const [sideFloat, setSideFloat] = useState(false);
+  const closeSideFloat = useCallback(() => setSideFloat(false), []);
   const toggleSidebar = useCallback(() => {
+    if (window.matchMedia?.(SIDEBAR_NARROW).matches) {
+      setSideFloat((f) => !f);
+      return;
+    }
+    setSideFloat(false);
     setCollapsed((c) => {
       remember("sidebar", c ? "open" : "collapsed");
       return !c;
@@ -1493,7 +1500,9 @@ export default function App() {
         active={view.id}
         onSelect={goTo}
         collapsed={collapsed}
+        floating={sideFloat}
         onToggle={toggleSidebar}
+        onFloatClose={closeSideFloat}
         lastGame={recent[0] ?? null}
         onOpenGame={openGame}
         playing={playing}

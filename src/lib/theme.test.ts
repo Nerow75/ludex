@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { ACCENT_LABEL, ACCENTS, THEMES } from "./api";
-import { accentAttribute, knownAccent, knownTheme, themeAttribute } from "./theme";
+import { accentAttribute, hasOwnAccent, knownAccent, knownTheme, themeAccentAttribute, themeAttribute } from "./theme";
 
 describe("themeAttribute", () => {
   it("laisse le sombre sans attribut, tokens par défaut", () => {
@@ -13,6 +13,9 @@ describe("themeAttribute", () => {
       expect(themeAttribute("light", prefersLight)).toBe("light");
       expect(themeAttribute("oled", prefersLight)).toBe("oled");
       expect(themeAttribute("contrast", prefersLight)).toBe("contrast");
+      expect(themeAttribute("dusk", prefersLight)).toBe("dusk");
+      expect(themeAttribute("phosphor", prefersLight)).toBe("phosphor");
+      expect(themeAttribute("mist", prefersLight)).toBe("mist");
     }
   });
 
@@ -61,5 +64,24 @@ describe("knownAccent", () => {
     expect(knownAccent(null)).toBe("turquoise");
     expect(knownAccent(undefined)).toBe("turquoise");
     expect(knownAccent(2)).toBe("turquoise");
+  });
+});
+
+describe("thèmes à accent propre", () => {
+  it("reconnaît Crépuscule, Phosphore et Brume, pas les autres", () => {
+    expect(THEMES.filter(hasOwnAccent)).toEqual(["dusk", "phosphor", "mist"]);
+  });
+
+  it("retire data-accent sous un thème à accent propre", () => {
+    for (const a of ACCENTS) {
+      expect(themeAccentAttribute("dusk", a)).toBeNull();
+      expect(themeAccentAttribute("mist", a)).toBeNull();
+    }
+  });
+
+  it("garde l'accent choisi sous les thèmes de base", () => {
+    expect(themeAccentAttribute("dark", "blue")).toBe("blue");
+    expect(themeAccentAttribute("light", "turquoise")).toBeNull();
+    expect(themeAccentAttribute("system", "pink")).toBe("pink");
   });
 });

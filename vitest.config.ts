@@ -12,6 +12,7 @@ export default defineConfig((env) =>
     test: {
       environment: "node",
       include: ["src/**/*.test.{ts,tsx}"],
+      css: { include: [/tokens\.css/] },
     },
   }),
 );

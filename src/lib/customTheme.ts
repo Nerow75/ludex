@@ -31,6 +31,18 @@ export const BASE_COLORS: Record<ThemeBase, ThemeColors> = {
   contrast: { bg: "#000000", surface: "#0F0F0F", text: "#FFFFFF", accent: "#2DD4BF" },
 };
 
+export const THEME_PRESETS: Readonly<Record<string, { base: ThemeBase } & ThemeColors>> = {
+  dusk: { base: "dark", bg: "#100D1C", surface: "#181430", text: "#F5F2FF", accent: "#F09BCB" },
+  phosphor: { base: "dark", bg: "#040806", surface: "#09120C", text: "#D9FFE3", accent: "#3DF58A" },
+  mist: { base: "light", bg: "#F2F5F9", surface: "#FFFFFF", text: "#0E1726", accent: "#3A5BD9" },
+};
+
+export function themeStart(theme: string): { base: ThemeBase } & ThemeColors {
+  if (Object.prototype.hasOwnProperty.call(THEME_PRESETS, theme)) return { ...THEME_PRESETS[theme] };
+  const base = (THEME_BASES as readonly string[]).includes(theme) ? (theme as ThemeBase) : "dark";
+  return { base, ...BASE_COLORS[base] };
+}
+
 export interface Rgb {
   r: number;
   g: number;

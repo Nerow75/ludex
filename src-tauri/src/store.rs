@@ -165,8 +165,6 @@ pub struct Settings {
     pub couch_backdrop: crate::custom_theme::CouchBackdrop,
 }
 
-/// Thème de l'interface : sombre (par défaut, celui de Ludex depuis le début), clair, celui de
-/// Windows, noir OLED (fond #000) ou contraste élevé (texte AAA, contours partout).
 #[derive(Debug, Clone, Copy, Default, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "lowercase")]
 pub enum Theme {
@@ -176,6 +174,9 @@ pub enum Theme {
     System,
     Oled,
     Contrast,
+    Dusk,
+    Phosphor,
+    Mist,
 }
 
 /// Couleur d'accent de l'interface (focus, boutons, barres, pastilles cochées) : turquoise par
@@ -707,16 +708,22 @@ mod tests {
         assert!(!future.settings.auto_saves && future.favorites.contains("steam:730"));
         let text = serde_json::to_string(&read.settings).unwrap();
         assert!(text.contains(r#""theme":"system""#) && text.contains(r#""disabledSources":["epic","riot"]"#), "{text}");
-        // Noir OLED et contraste élevé : relus et réécrits sous leur nom.
-        for (name, theme) in [("oled", Theme::Oled), ("contrast", Theme::Contrast)] {
+        for (name, theme) in [
+            ("oled", Theme::Oled),
+            ("contrast", Theme::Contrast),
+            ("dusk", Theme::Dusk),
+            ("phosphor", Theme::Phosphor),
+            ("mist", Theme::Mist),
+        ] {
             let read: UserData = serde_json::from_str(&format!(r#"{{"settings":{{"theme":"{name}"}}}}"#)).unwrap();
             assert_eq!(read.settings.theme, theme);
             let text = serde_json::to_string(&read.settings).unwrap();
             assert!(text.contains(&format!(r#""theme":"{name}""#)), "{text}");
         }
-        // Casse différente : inconnu, donc le défaut.
         let upper: UserData = serde_json::from_str(r#"{"settings":{"theme":"OLED"}}"#).unwrap();
         assert_eq!(upper.settings.theme, Theme::Dark);
+        let paper: UserData = serde_json::from_str(r#"{"settings":{"theme":"paper","accent":"blue"}}"#).unwrap();
+        assert_eq!((paper.settings.theme, paper.settings.accent), (Theme::Dark, Accent::Blue));
     }
 
     #[test]

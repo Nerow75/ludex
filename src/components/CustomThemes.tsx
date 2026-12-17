@@ -15,6 +15,7 @@ import {
   MAX_THEME_NAME,
   parseShareCode,
   shareCode,
+  themeStart,
   type CustomTheme,
   type DerivedTheme,
   type ThemeBase,
@@ -82,10 +83,8 @@ export function CustomThemes({ info, setInfo, onToast }: Props) {
     restoreFocus(opener.current);
   };
 
-  // Nouveau thème : part du thème de base choisi (« Comme Windows » = sombre).
   const create = () => {
-    const base = (THEME_BASES as readonly string[]).includes(info.theme) ? (info.theme as ThemeBase) : "dark";
-    open({ id: null, name: "", base, ...BASE_COLORS[base] });
+    open({ id: null, name: "", ...themeStart(info.theme) });
   };
 
   const save = () => {

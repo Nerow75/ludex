@@ -2,7 +2,7 @@
 // fenêtre principale et la recherche rapide. Les réglages vivent côté Rust ; une copie dans
 // localStorage les applique dès le premier rendu, sans passer par le sombre turquoise le temps de
 // la réponse.
-import { ACCENTS, onSettingsChanged, settings, THEMES, type Accent, type Theme } from "./api";
+import { ACCENTS, onSettingsChanged, OWN_ACCENT_THEMES, settings, THEMES, type Accent, type Theme } from "./api";
 import { baseAttribute, deriveTheme, knownCustomTheme, setThemeVars, type CustomTheme } from "./customTheme";
 
 const KEY = "ludex.theme";
@@ -11,6 +11,7 @@ const CUSTOM_KEY = "ludex.customTheme";
 const LIGHT = "(prefers-color-scheme: light)";
 
 let current: Theme = "dark";
+let currentAccent: Accent = "turquoise";
 /** Thème perso appliqué : il décide de `data-theme` (sa base) tant qu'il est là. */
 let custom: CustomTheme | null = null;
 
@@ -33,9 +34,16 @@ export function themeAttribute(theme: Theme, prefersLight: boolean): string | nu
   return theme === "dark" ? null : theme;
 }
 
-/** Valeur de `data-accent` sur `<html>` : `null` pour le turquoise (tokens par défaut), sinon son nom. */
 export function accentAttribute(accent: Accent): string | null {
   return accent === "turquoise" ? null : accent;
+}
+
+export function hasOwnAccent(theme: Theme): boolean {
+  return OWN_ACCENT_THEMES.includes(theme);
+}
+
+export function themeAccentAttribute(theme: Theme, accent: Accent): string | null {
+  return hasOwnAccent(theme) ? null : accentAttribute(accent);
 }
 
 function remember(key: string, value: string) {
@@ -65,6 +73,7 @@ export function applyTheme(theme: Theme) {
   remember(KEY, theme);
   if (custom) return;
   setAttribute("theme", themeAttribute(theme, window.matchMedia?.(LIGHT).matches ?? false));
+  setAttribute("accent", themeAccentAttribute(theme, currentAccent));
 }
 
 /**
@@ -102,10 +111,10 @@ export function activeCustomTheme(s: { customTheme: string | null; customThemes:
   return s.customTheme ? s.customThemes.find((t) => t.id === s.customTheme) ?? null : null;
 }
 
-/** Pose `data-accent` sur `<html>` (aucun attribut : turquoise, les tokens par défaut). */
 export function applyAccent(accent: Accent) {
+  currentAccent = accent;
   remember(ACCENT_KEY, accent);
-  setAttribute("accent", accentAttribute(accent));
+  setAttribute("accent", themeAccentAttribute(current, accent));
 }
 
 /** À appeler avant le premier rendu : thème et accent retenus, puis ceux des réglages et leurs changements. */

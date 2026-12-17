@@ -46,7 +46,7 @@ import {
   type UpdateInfo,
   type WelcomeInfo,
 } from "../lib/api";
-import { activeCustomTheme, applyAccent, applyCustomTheme, applyTheme } from "../lib/theme";
+import { activeCustomTheme, applyAccent, applyCustomTheme, applyTheme, hasOwnAccent } from "../lib/theme";
 import { CustomThemes } from "./CustomThemes";
 import { CheckIcon } from "./Icons";
 import { NOTIFICATION_ROWS } from "../lib/notifications";
@@ -386,7 +386,13 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, update, onInsta
             <div className="set__row">
               <span className="set__text">
                 <span id="set-accent">{tx.look.accent}</span>
-                <small>{customTheme ? tx.look.accentFromTheme(customTheme.name) : tx.look.accentHelp}</small>
+                <small>
+                  {customTheme
+                    ? tx.look.accentFromTheme(customTheme.name)
+                    : hasOwnAccent(info.theme)
+                      ? tx.look.accentFromTheme(THEME_LABEL[info.theme])
+                      : tx.look.accentHelp}
+                </small>
               </span>
               <div className="swatches" role="radiogroup" aria-labelledby="set-accent">
                 {ACCENTS.map((a) => (
@@ -400,7 +406,7 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, update, onInsta
                     title={ACCENT_LABEL[a]}
                     data-accent={a}
                     data-nav
-                    disabled={!!customTheme}
+                    disabled={!!customTheme || hasOwnAccent(info.theme)}
                     onClick={() => changeAccent(a)}
                   >
                     <span>{info.accent === a && <CheckIcon />}</span>
