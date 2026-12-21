@@ -152,6 +152,10 @@ pub struct Settings {
     /// démarrage par `welcome.rs` (un habitué ne le voit pas).
     #[serde(skip_serializing_if = "Option::is_none")]
     pub welcome_shown: Option<bool>,
+    /// Versions bêta proposées en mise à jour (`update.rs`). `None` : pas de choix, le canal suit la
+    /// version installée. Propre à ce PC (jamais repris d'un import).
+    #[serde(deserialize_with = "or_default", skip_serializing_if = "Option::is_none")]
+    pub beta_updates: Option<bool>,
     /// Thème de l'interface (écran Paramètres). Valeur inconnue : thème par défaut, sans perdre le reste.
     #[serde(deserialize_with = "or_default")]
     pub theme: Theme,
@@ -253,6 +257,7 @@ impl Default for Settings {
             couch_fullscreen: false,
             launch_screen: true,
             welcome_shown: None,
+            beta_updates: None,
             theme: Theme::Dark,
             accent: Accent::Turquoise,
             language: crate::i18n::Language::System,
@@ -834,7 +839,7 @@ mod tests {
         let s = UserData::default().settings;
         assert!(s.keep_in_tray && !s.launch_at_startup && !s.tray_hint_shown);
         assert!(s.auto_saves && s.saves_dir.is_none() && s.data_dir.is_none() && s.welcome_shown.is_none());
-        assert!(!s.couch_fullscreen && s.launch_screen);
+        assert!(!s.couch_fullscreen && s.launch_screen && s.beta_updates.is_none());
         assert_eq!(s.quick_shortcut, "Alt+Space");
         assert!(!UserData::default().has_history());
         // Fichier d'avant les réglages, ou réglages incomplets : valeurs par défaut.
@@ -846,6 +851,9 @@ mod tests {
         // Raccourci désactivé par l'utilisateur : la chaîne vide est gardée telle quelle.
         let off: UserData = serde_json::from_str(r#"{"settings":{"quickShortcut":""}}"#).unwrap();
         assert!(off.settings.quick_shortcut.is_empty());
+        // Canal des mises à jour illisible : pas de choix, le reste est gardé.
+        let odd: UserData = serde_json::from_str(r#"{"settings":{"betaUpdates":"nightly","launchScreen":false}}"#).unwrap();
+        assert!(odd.settings.beta_updates.is_none() && !odd.settings.launch_screen);
     }
 
     #[test]
@@ -1086,6 +1094,7 @@ mod tests {
         data.settings.welcome_shown = Some(true);
         data.settings.couch_fullscreen = true;
         data.settings.launch_screen = false;
+        data.settings.beta_updates = Some(false);
         data.save(&path).unwrap();
         let loaded = UserData::load(&path);
         assert!(loaded.favorites.contains("steam:730"));

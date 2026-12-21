@@ -19,6 +19,7 @@ Every request goes straight from your PC to the service, over HTTPS, without coo
 | Host | When | Sent |
 | --- | --- | --- |
 | `github.com` (then the GitHub file server it redirects to) | 8 s after opening, then every 12 h until a version is found; the installer is only downloaded after you click "Install and restart" | Nothing: fixed address `releases/latest/download/latest.json`; the Tauri updater's `User-Agent` |
+| `api.github.com` | Only if you get beta versions (chosen in Settings, or a beta version is installed): at the same times, and when you change that setting (no redirects) | Nothing: reads the list of Ludex releases, then `latest.json` of the newest one on `github.com` |
 
 ### Save database
 

@@ -49,6 +49,8 @@ pub struct SettingsInfo {
     /// Jeux masqués par l'utilisateur (les outils masqués d'office n'y sont pas).
     hidden_games: usize,
     version: String,
+    /// Versions bêta proposées en mise à jour : choix de l'utilisateur, sinon canal de la version installée.
+    beta_updates: bool,
     /// Notifications Windows activées, par type.
     notifications: crate::notify::Prefs,
     /// Windows a coupé les notifications de Ludex (ou toutes) : Ludex ne change pas ce réglage.
@@ -89,6 +91,7 @@ fn info<R: Runtime>(app: &AppHandle<R>) -> Result<SettingsInfo, String> {
         disabled_sources: s.disabled_sources.clone(),
         hidden_games: data.hidden.len(),
         version: app.package_info().version.to_string(),
+        beta_updates: crate::update::follows_beta(s.beta_updates, &app.package_info().version),
         notifications: s.notifications,
         notifications_blocked,
         discord_presence: s.discord_presence,
@@ -389,6 +392,7 @@ mod tests {
             disabled_sources: vec![Platform::Epic],
             hidden_games: 2,
             version: "0.2.0".into(),
+            beta_updates: true,
             notifications: crate::notify::Prefs { news: false, ..Default::default() },
             notifications_blocked: true,
             discord_presence: true,
@@ -399,7 +403,7 @@ mod tests {
             couch_backdrop: crate::custom_theme::CouchBackdrop::Breathe,
         };
         let text = serde_json::to_string(&info).unwrap();
-        for part in [r#""theme":"system""#, r#""accent":"pink""#, r#""language":"en""#, r#""languageResolved":"en""#, r#""quickShortcutLabel":"Alt+Espace""#, r#""disabledSources":["epic"]"#, r#""hiddenGames":2"#, r#""launchScreen":false"#, r#""news":false"#, r#""notificationsBlocked":true"#, r#""discordPresence":true"#, r#""discordHideName":false"#, r#""discordAvailable":false"#, r#""customThemes":[]"#, r#""customTheme":null"#, r#""couchBackdrop":"breathe""#] {
+        for part in [r#""theme":"system""#, r#""accent":"pink""#, r#""language":"en""#, r#""languageResolved":"en""#, r#""quickShortcutLabel":"Alt+Espace""#, r#""disabledSources":["epic"]"#, r#""hiddenGames":2"#, r#""betaUpdates":true"#, r#""launchScreen":false"#, r#""news":false"#, r#""notificationsBlocked":true"#, r#""discordPresence":true"#, r#""discordHideName":false"#, r#""discordAvailable":false"#, r#""customThemes":[]"#, r#""customTheme":null"#, r#""couchBackdrop":"breathe""#] {
             assert!(text.contains(part), "{text}");
         }
     }

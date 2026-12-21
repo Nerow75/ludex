@@ -3178,6 +3178,7 @@ pub fn run() {
             relocate::choose_data_dir,
             relocate::move_data,
             update::check_update,
+            update::set_beta_updates,
             settings::settings,
             settings::set_theme,
             settings::set_discord_presence,

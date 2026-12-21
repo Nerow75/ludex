@@ -653,12 +653,18 @@ export default function App() {
       }, 12_000);
     };
     const unlisten = onUpdateAvailable(announce);
-    availableUpdate()
-      .then((info) => alive && info && setUpdate(info))
-      .catch(() => {}); // sans mise à jour connue, rien à afficher
+    const reread = () => {
+      availableUpdate()
+        .then((info) => alive && setUpdate(info))
+        .catch(() => {}); // sans mise à jour connue, rien à afficher
+    };
+    reread();
+    // Canal bêta quitté dans les Paramètres : une bêta en attente n'est plus proposée.
+    const unlistenSettings = onSettingsChanged(reread);
     return () => {
       alive = false;
       unlisten.then((stop) => stop()).catch(() => {});
+      unlistenSettings.then((stop) => stop()).catch(() => {});
     };
   }, [runUpdate, showToast]);
 

@@ -77,6 +77,8 @@ Configuration requise : Windows 10 ou 11, 64 bits, avec WebView2 (présent sur W
 
 Ludex vérifie les nouvelles versions 8 secondes après son ouverture, puis toutes les 12 heures. Quand une version est disponible, un message propose « Installer et relancer » : l'installeur est téléchargé depuis les releases GitHub, sa signature est vérifiée, puis Ludex redémarre. Rien n'est installé sans ton clic.
 
+Pour essayer les nouveautés plus tôt, active « Recevoir les versions bêta » dans Paramètres > À propos. Sans ce choix, une version stable ne propose que des versions stables, et une version bêta propose les bêtas suivantes.
+
 ## Raccourcis
 
 ### Clavier
@@ -119,7 +121,7 @@ Ludex ne crée aucun compte et n'envoie aucune télémétrie. Il contacte seulem
 
 | Service | Pourquoi | Ce qui est envoyé |
 | --- | --- | --- |
-| `github.com` | Mises à jour de Ludex | Rien (lecture de la dernière version, puis téléchargement de l'installeur) |
+| `github.com`, `api.github.com` (versions bêta seulement) | Mises à jour de Ludex | Rien (lecture de la dernière version, puis téléchargement de l'installeur) |
 | `raw.githubusercontent.com` | Base des sauvegardes Ludusavi | Rien (téléchargement de la liste, une fois par semaine au plus) |
 | `api.github.com`, `raw.githubusercontent.com` | Jaquettes des jeux d'émulateur ([libretro-thumbnails](https://github.com/libretro-thumbnails)) | Nom de la console, puis adresse de la jaquette retenue |
 | `store.steampowered.com` | Jaquettes, configuration requise, liste de souhaits | Titres des jeux à habiller, numéros Steam (appids), texte cherché dans les souhaits |

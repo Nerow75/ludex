@@ -2308,6 +2308,7 @@ dependencies = [
  "notify",
  "pelite",
  "rusqlite",
+ "semver",
  "serde",
  "serde_json",
  "serde_yaml_ng",

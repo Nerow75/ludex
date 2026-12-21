@@ -517,9 +517,9 @@ fn sanitize_sessions(sessions: Vec<PastSession>) -> Vec<PastSession> {
 // Fusion et remplacement (pures)
 
 /// Données après import. Remplacement : celles de l'archive, sauf les réglages propres à ce PC
-/// (dossier des copies, lancement avec Windows, écrans déjà vus). Fusion : celles de ce PC, plus
-/// ce que l'archive a en plus ; en cas de conflit, le choix de ce PC reste (temps mesuré et date
-/// du dernier lancement : le plus grand des deux, jamais la somme).
+/// (dossier des copies, lancement avec Windows, canal des mises à jour, écrans déjà vus). Fusion :
+/// celles de ce PC, plus ce que l'archive a en plus ; en cas de conflit, le choix de ce PC reste (temps
+/// mesuré et date du dernier lancement : le plus grand des deux, jamais la somme).
 pub fn combine(current: &UserData, incoming: UserData, mode: Mode, seed: u64) -> UserData {
     match mode {
         Mode::Replace => {
@@ -530,6 +530,7 @@ pub fn combine(current: &UserData, incoming: UserData, mode: Mode, seed: u64) ->
             out.settings.launch_at_startup = here.launch_at_startup;
             out.settings.welcome_shown = here.welcome_shown.or(Some(true));
             out.settings.tray_hint_shown = here.tray_hint_shown;
+            out.settings.beta_updates = here.beta_updates;
             // Dossiers de ROMs : chemins de ce PC. Le choix d'émulateur par console suit l'archive.
             out.settings.emulation.rom_dirs = here.emulation.rom_dirs.clone();
             out
@@ -894,6 +895,7 @@ mod tests {
         d.settings.custom_theme = Some("t-ab".into());
         d.settings.couch_backdrop = crate::custom_theme::CouchBackdrop::Particles;
         d.settings.launch_screen = false;
+        d.settings.beta_updates = Some(true);
         d.settings.discord_presence = true;
         d.settings.discord_hide_name = true;
         d.settings.notifications.set(crate::notify::Kind::News, false);
@@ -1002,6 +1004,8 @@ mod tests {
         assert_eq!(result.settings.saves_dir, Some(PathBuf::from(r"E:\Ailleurs")));
         assert_eq!(result.settings.data_dir, Some(PathBuf::from(r"F:\Ludex")));
         assert!(result.settings.launch_at_startup);
+        // Canal des mises à jour : lié à la version installée sur ce PC, l'archive ne le change pas.
+        assert!(result.settings.beta_updates.is_none());
         assert_eq!(result.settings.theme, crate::store::Theme::Oled);
         // Couleur d'accent : préférence de l'utilisateur comme le thème, elle suit l'archive.
         assert_eq!(result.settings.accent, crate::store::Accent::Violet);

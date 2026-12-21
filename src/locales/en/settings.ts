@@ -299,12 +299,14 @@ export default {
     upToDate: "Ludex is up to date.",
     install: "Install and restart",
     check: "Check for updates",
+    beta: "Get beta versions",
+    betaHelp: "New features earlier, with a higher risk of bugs. Once turned off, Ludex keeps the installed version until the next stable one.",
     repo: "Source code and news",
     repoHelp: "github.com/Nerow75/ludex",
     openRepo: "Open the repository",
     servicesTitle: "Online services contacted",
     services: {
-      updates: { name: "Ludex updates (github.com)", sent: "Nothing: reads the latest published version, then downloads the installer." },
+      updates: { name: "Ludex updates (github.com, and api.github.com for beta versions)", sent: "Nothing: reads the latest published version, then downloads the installer." },
       steam: {
         name: "Steam public store and API",
         sent: "Steam numbers of games (appids) and mods, titles of games that need artwork, text searched in the wishlist.",

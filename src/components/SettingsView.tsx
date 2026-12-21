@@ -18,6 +18,7 @@ import {
   pauseQuickShortcut,
   PLATFORM_LABEL,
   setAccent,
+  setBetaUpdates,
   setCouchBackdrop,
   COUCH_BACKDROPS,
   setAutoSaves,
@@ -683,6 +684,15 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, update, onInsta
                 <button type="button" className="btn-ghost set__small" data-nav disabled={checking} onClick={searchUpdate}>{tx.about.check}</button>
               )}
             </div>
+            <Switch
+              label={tx.about.beta}
+              detail={tx.about.betaHelp}
+              checked={info.betaUpdates}
+              onChange={(v) => {
+                setUpdateMsg(null);
+                toggle({ betaUpdates: v }, () => setBetaUpdates(v));
+              }}
+            />
             <div className="set__row">
               <span className="set__text">
                 <span>{tx.about.repo}</span>

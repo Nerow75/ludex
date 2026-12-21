@@ -77,6 +77,8 @@ Requirements: 64-bit Windows 10 or 11, with WebView2 (built into Windows 11, dow
 
 Ludex checks for new versions 8 seconds after it opens, then every 12 hours. When one is available, a message offers "Install and restart": the installer is downloaded from the GitHub releases, its signature is checked, then Ludex restarts. Nothing is installed until you click.
 
+To try new features earlier, turn on "Get beta versions" in Settings > About. Without that choice, a stable version only offers stable versions, and a beta version offers the next betas.
+
 ## Shortcuts
 
 ### Keyboard
@@ -119,7 +121,7 @@ Ludex creates no account and sends no telemetry. It only contacts the public ser
 
 | Service | Why | What is sent |
 | --- | --- | --- |
-| `github.com` | Ludex updates | Nothing (reads the latest version, then downloads the installer) |
+| `github.com`, `api.github.com` (beta versions only) | Ludex updates | Nothing (reads the latest version, then downloads the installer) |
 | `raw.githubusercontent.com` | Ludusavi save database | Nothing (downloads the list, once a week at most) |
 | `api.github.com`, `raw.githubusercontent.com` | Emulated game covers ([libretro-thumbnails](https://github.com/libretro-thumbnails)) | Console name, then the address of the matching cover |
 | `store.steampowered.com` | Covers, system requirements, wishlist | Titles of games that need artwork, Steam numbers (appids), text searched in the wishlist |

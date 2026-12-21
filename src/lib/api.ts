@@ -1063,6 +1063,8 @@ export interface SettingsInfo {
   /** Jeux masqués par l'utilisateur (outils masqués d'office non compris). */
   hiddenGames: number;
   version: string;
+  /** Versions bêta proposées en mise à jour (sans choix : vrai si la version installée est une bêta). */
+  betaUpdates: boolean;
   /** Notifications Windows activées, par type. */
   notifications: NotificationPrefs;
   /** Windows a coupé les notifications de Ludex (ou toutes) : Ludex ne change pas ce réglage. */
@@ -1119,6 +1121,8 @@ export const setSourceEnabled = (platform: Platform, value: boolean) => invoke<S
 export const showAllHidden = () => invoke<string[]>("show_all_hidden");
 /** Recherche une mise à jour tout de suite ; `null` : Ludex est à jour. */
 export const checkUpdate = () => invoke<UpdateInfo | null>("check_update");
+/** Active ou quitte le canal bêta ; Ludex cherche aussitôt une version (`update-available`). */
+export const setBetaUpdates = (value: boolean) => invoke<SettingsInfo>("set_beta_updates", { value });
 export const onSettingsChanged = (handler: (event: SettingsInfo) => void): Promise<UnlistenFn> =>
   listen<SettingsInfo>("settings-changed", (e) => handler(e.payload));
 

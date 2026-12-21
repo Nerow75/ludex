@@ -35,6 +35,8 @@ notify = "8.2.2"
 log = "0.4"
 chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
 tauri-plugin-updater = "2"
+# Ordre des versions du canal bêta (`update.rs`) : déjà dans l'arbre par Tauri.
+semver = "1"
 tauri-plugin-autostart = "2"
 tauri-plugin-single-instance = { version = "2", features = ["deep-link"] }
 tauri-plugin-deep-link = "2"

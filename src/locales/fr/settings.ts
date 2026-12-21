@@ -301,12 +301,14 @@ export default {
     upToDate: "Ludex est à jour.",
     install: "Installer et relancer",
     check: "Rechercher une mise à jour",
+    beta: "Recevoir les versions bêta",
+    betaHelp: "Les nouveautés plus tôt, avec plus de risques de bugs. Une fois coupé, Ludex garde la version installée jusqu'à la prochaine version stable.",
     repo: "Code source et nouveautés",
     repoHelp: "github.com/Nerow75/ludex",
     openRepo: "Voir le dépôt",
     servicesTitle: "Services en ligne contactés",
     services: {
-      updates: { name: "Mises à jour de Ludex (github.com)", sent: "Rien : lecture de la dernière version publiée, puis téléchargement de l'installeur." },
+      updates: { name: "Mises à jour de Ludex (github.com, et api.github.com pour les versions bêta)", sent: "Rien : lecture de la dernière version publiée, puis téléchargement de l'installeur." },
       steam: {
         name: "Boutique et API publiques de Steam",
         sent: "Numéros Steam des jeux (appids) et des mods, titres des jeux à habiller, texte cherché dans les souhaits.",

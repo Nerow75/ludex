@@ -19,6 +19,7 @@ Toutes les requêtes partent directement de ton PC vers le service, en HTTPS, sa
 | Hôte | Quand | Envoyé |
 | --- | --- | --- |
 | `github.com` (puis le serveur de fichiers de GitHub vers lequel il redirige) | 8 s après l'ouverture, puis toutes les 12 h tant qu'aucune version n'est trouvée ; téléchargement de l'installeur seulement après ton clic sur « Installer et relancer » | Rien : adresse fixe `releases/latest/download/latest.json` ; `User-Agent` de l'outil de mise à jour de Tauri |
+| `api.github.com` | Seulement si tu reçois les versions bêta (choisi dans les Paramètres, ou version bêta installée) : aux mêmes moments, et quand tu changes ce réglage (sans redirection) | Rien : lecture de la liste des releases de Ludex, puis de `latest.json` de la plus récente sur `github.com` |
 
 ### Base des sauvegardes
 
