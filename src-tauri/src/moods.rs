@@ -14,9 +14,9 @@
 //! - Entre amis vient aussi des catégories déclarées par l'éditeur (coop, écran partagé), quel que
 //!   soit le rang des tags.
 
-use serde::Serialize;
+use serde::{Deserialize, Serialize};
 
-#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize)]
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "lowercase")]
 pub enum Mood {
     Chill,

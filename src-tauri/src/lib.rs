@@ -2074,6 +2074,11 @@ struct CreatedCollection {
     mine: Vec<collections::Collection>,
 }
 
+/// Graine de l'id d'une nouvelle collection : l'heure en millisecondes.
+fn collection_seed() -> u64 {
+    std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).map(|d| d.as_millis() as u64).unwrap_or(0)
+}
+
 /// Crée une collection ; `game` : jeu à y mettre tout de suite (création depuis une fiche).
 #[tauri::command]
 fn create_collection(state: State<'_, AppState>, name: String, game: Option<String>) -> Result<CreatedCollection, String> {
@@ -2081,15 +2086,34 @@ fn create_collection(state: State<'_, AppState>, name: String, game: Option<Stri
     if let Some(id) = &game {
         find_game(&state, id)?;
     }
-    let seed = std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).map(|d| d.as_millis() as u64).unwrap_or(0);
     let (id, mine) = update_collections(&state, |data| {
-        let id = data.create_collection(&name, seed)?;
+        let id = data.create_collection(&name, collection_seed())?;
         if let Some(game) = &game {
             data.set_in_collection(&id, game, true)?;
         }
         Ok(id)
     })?;
     Ok(CreatedCollection { id, mine })
+}
+
+/// Crée une collection automatique : des critères (listes fermées et textes courts nettoyés).
+#[tauri::command]
+fn create_smart_collection(state: State<'_, AppState>, name: String, rules: collections::SmartRules) -> Result<CreatedCollection, String> {
+    collections::check_input(&name)?;
+    let (id, mine) = update_collections(&state, |data| data.create_smart_collection(&name, rules, collection_seed()))?;
+    Ok(CreatedCollection { id, mine })
+}
+
+/// Change le nom et les critères d'une collection automatique.
+#[tauri::command]
+fn update_smart_collection(
+    state: State<'_, AppState>,
+    id: String,
+    name: String,
+    rules: collections::SmartRules,
+) -> Result<Vec<collections::Collection>, String> {
+    collections::check_input(&name)?;
+    update_collections(&state, |data| data.update_smart_collection(&id, &name, rules)).map(|((), mine)| mine)
 }
 
 #[tauri::command]
@@ -3137,6 +3161,8 @@ pub fn run() {
             genre_choices,
             collections,
             create_collection,
+            create_smart_collection,
+            update_smart_collection,
             rename_collection,
             delete_collection,
             set_in_collection,

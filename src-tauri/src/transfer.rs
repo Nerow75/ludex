@@ -22,7 +22,7 @@
 //! Les jeux et chemins d'un autre PC gardent leurs ids : un jeu ajouté à la main dont l'exécutable
 //! manque reste enregistré et réapparaît quand le fichier existe.
 
-use crate::collections::{self, Collection};
+use crate::collections::{self, Collection, SmartRules};
 use crate::corrections;
 use crate::covers::{self, CustomArt, Kind, Picked};
 use crate::history::{self, PastSession};
@@ -462,28 +462,43 @@ fn sanitize(mut data: UserData) -> UserData {
 
 /// Ajoute une collection nettoyée : même nom (casse ignorée) qu'une collection existante = jeux
 /// ajoutés à celle-ci ; id invalide ou déjà pris = nouvel id. Rien au-delà de `MAX_COLLECTIONS`.
+/// Collection automatique : mêmes nom et critères = déjà là ; même nom mais autre contenu = gardée
+/// à part sous un nom numéroté (« RPG (2) »), une liste de jeux et des critères ne se mélangent pas.
 fn add_collection(list: &mut Vec<Collection>, c: Collection, seed: u64) {
-    let Some(name) = collections::clean_name(&c.name) else { return };
+    let Some(base) = collections::clean_name(&c.name) else { return };
+    let rules = c.rules.map(SmartRules::clean).filter(|r| !r.is_empty());
     let mut games: Vec<String> = Vec::new();
-    for g in c.games.into_iter().filter(|g| valid_id(g)) {
+    for g in c.games.into_iter().filter(|g| rules.is_none() && valid_id(g)) {
         if !games.contains(&g) {
             games.push(g);
         }
     }
-    let lower = name.to_lowercase();
-    if let Some(known) = list.iter_mut().find(|k| k.name.to_lowercase() == lower) {
-        for g in games {
-            if !known.games.contains(&g) {
-                known.games.push(g);
+    let mut name = base.clone();
+    let mut n = 1;
+    while let Some(known) = list.iter_mut().find(|k| k.name.to_lowercase() == name.to_lowercase()) {
+        if known.rules == rules {
+            for g in games {
+                if !known.games.contains(&g) {
+                    known.games.push(g);
+                }
             }
+            return;
         }
-        return;
+        n += 1;
+        name = numbered_name(&base, n);
     }
     if list.len() >= collections::MAX_COLLECTIONS {
         return;
     }
     let id = if valid_collection_id(&c.id) && !list.iter().any(|k| k.id == c.id) { c.id } else { collections::new_id(list, seed) };
-    list.push(Collection { id, name, games });
+    list.push(Collection { id, name, games, rules });
+}
+
+/// « RPG (2) », dans la limite de longueur d'un nom de collection.
+fn numbered_name(base: &str, n: usize) -> String {
+    let suffix = format!(" ({n})");
+    let start: String = base.chars().take(collections::MAX_NAME - suffix.len()).collect();
+    format!("{}{suffix}", start.trim_end())
 }
 
 fn sanitize_sessions(sessions: Vec<PastSession>) -> Vec<PastSession> {
@@ -816,6 +831,31 @@ mod tests {
 
     fn session(game: &str, start: u64, secs: u64) -> PastSession {
         PastSession { game_id: game.into(), start, secs, launcher: false, merged: false }
+    }
+
+    #[test]
+    fn smart_collections_are_merged_by_name_and_rules() {
+        let smart = |name: &str, genre: &str| Collection {
+            id: "c-1".into(),
+            name: name.into(),
+            games: vec!["steam:730".into()],
+            rules: Some(SmartRules { genres: vec![genre.into()], ..Default::default() }),
+        };
+        let mut list = Vec::new();
+        // Importer deux fois la même archive ne crée rien de plus la seconde fois.
+        for _ in 0..2 {
+            add_collection(&mut list, smart("RPG", "RPG"), 5);
+            add_collection(&mut list, smart("rpg", "Action"), 5);
+            add_collection(&mut list, Collection { id: "c-1".into(), name: "RPG".into(), games: vec!["steam:440".into()], rules: None }, 5);
+        }
+        assert_eq!(list.iter().map(|c| c.name.as_str()).collect::<Vec<_>>(), ["RPG", "rpg (2)", "RPG (3)"]);
+        // Des critères remplacent la liste : les jeux du fichier sont ignorés.
+        assert!(list[0].games.is_empty() && list[1].games.is_empty());
+        assert_eq!((list[2].games.len(), &list[2].rules), (1, &None));
+        assert_eq!(list.iter().map(|c| c.id.as_str()).collect::<BTreeSet<_>>().len(), 3);
+
+        let long = "x".repeat(collections::MAX_NAME);
+        assert_eq!(numbered_name(&long, 12).chars().count(), collections::MAX_NAME);
     }
 
     /// Données d'un PC : un peu de tout, plus une jaquette perso enregistrée dans `root`.
@@ -1171,8 +1211,8 @@ mod tests {
         here.settings.custom_theme = Some("t-1".into());
         there.settings.custom_themes = vec![theme("t-1", "Autre", "#FF0000"), theme("t-2", "NUIT", "#FF0000"), theme("t-3", "Papier", "#0D9488")];
         there.settings.custom_theme = Some("t-3".into());
-        there.collections.push(Collection { id: coop.clone(), name: "COOP".into(), games: vec!["steam:440".into()] });
-        there.collections.push(Collection { id: coop.clone(), name: "Solo".into(), games: vec!["steam:620".into()] });
+        there.collections.push(Collection { id: coop.clone(), name: "COOP".into(), games: vec!["steam:440".into()], rules: None });
+        there.collections.push(Collection { id: coop.clone(), name: "Solo".into(), games: vec!["steam:620".into()], rules: None });
         there.covers.insert("riot:valorant".into(), CustomArt { cover: Some(Picked { ext: "jpg".into(), at: 9 }), hero: Some(Picked { ext: "jpg".into(), at: 9 }) });
         there.manual.push(ManualGame { id: dolphin.clone(), exe: PathBuf::from(r"F:\Dolphin.exe"), title: "Ailleurs".into(), args: vec![] });
         there.add_manual(PathBuf::from(r"D:\Emu\Pcsx2.exe"), "PCSX2".into());

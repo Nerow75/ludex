@@ -1,10 +1,17 @@
 //! Progression des jeux (statut et note perso) et collections : celles de l'utilisateur, gardées
 //! dans `user-data.json` (`store.rs`), et celles du client Steam, lues sans jamais rien écrire.
 //!
+//! Une collection de l'utilisateur est une liste de jeux, ou une collection automatique : des
+//! critères (`SmartRules`) à la place de la liste. Rust les garde et les nettoie ; les jeux qui les
+//! remplissent sont calculés par le front (`src/lib/smart.ts`), donc toujours à jour.
+//!
 //! Le front n'envoie que des ids, un statut (valeur fermée) et des textes courts, nettoyés ici.
 
+use crate::library::Platform;
 use crate::library::manual::clean_text;
-use serde::{Deserialize, Serialize};
+use crate::moods::Mood;
+use serde::de::DeserializeOwned;
+use serde::{Deserialize, Deserializer, Serialize};
 use std::collections::BTreeSet;
 use std::fs;
 use std::path::Path;
@@ -40,6 +47,121 @@ pub struct Collection {
     pub name: String,
     #[serde(default)]
     pub games: Vec<String>,
+    /// Collection automatique : ses critères (`games` reste vide). Critères illisibles : ignorés,
+    /// sans perdre le reste du fichier.
+    #[serde(default, deserialize_with = "read_rules", skip_serializing_if = "Option::is_none")]
+    pub rules: Option<SmartRules>,
+}
+
+/// Valeurs par critère, au plus.
+const MAX_RULE_VALUES: usize = 30;
+/// Longueur maximale d'un genre ou d'un tag, en caractères.
+const MAX_RULE_TEXT: usize = 60;
+/// Durée de l'histoire la plus longue qu'on puisse demander, en heures.
+pub const MAX_STORY_HOURS: u32 = 999;
+
+/// Statut demandé par une collection automatique : ceux de `Status`, ou `none` (sans statut).
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum StatusRule {
+    Todo,
+    Playing,
+    Done,
+    Dropped,
+    None,
+}
+
+/// Parties demandées par une collection automatique (calcul : `matchesRules` du front).
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum Played {
+    /// Jamais lancé.
+    Never,
+    /// Déjà lancé.
+    Ever,
+    /// Joué ces 30 derniers jours.
+    Recent,
+    /// Déjà lancé, mais pas depuis 6 mois.
+    Dormant,
+}
+
+/// Critères d'une collection automatique : un jeu doit remplir chaque critère utilisé, et une
+/// seule des valeurs d'un critère suffit. Vide ou absent : critère pas utilisé.
+#[derive(Clone, Debug, Default, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(default, rename_all = "camelCase")]
+pub struct SmartRules {
+    #[serde(deserialize_with = "known_values")]
+    pub genres: Vec<String>,
+    #[serde(deserialize_with = "known_values")]
+    pub tags: Vec<String>,
+    #[serde(deserialize_with = "known_values")]
+    pub moods: Vec<Mood>,
+    #[serde(deserialize_with = "known_values")]
+    pub platforms: Vec<Platform>,
+    #[serde(deserialize_with = "known_values")]
+    pub statuses: Vec<StatusRule>,
+    #[serde(deserialize_with = "known_value")]
+    pub played: Option<Played>,
+    /// Durée de l'histoire (HowLongToBeat), en heures, bornes comprises.
+    #[serde(deserialize_with = "known_value")]
+    pub story_min: Option<u32>,
+    #[serde(deserialize_with = "known_value")]
+    pub story_max: Option<u32>,
+}
+
+impl SmartRules {
+    /// Textes nettoyés, doublons et valeurs hors limites écartés, bornes remises dans l'ordre.
+    pub fn clean(self) -> Self {
+        let texts = |list: Vec<String>| unique(list.iter().filter_map(|s| clean_text(s, MAX_RULE_TEXT)).collect());
+        let hours = |h: Option<u32>| h.filter(|h| (1..=MAX_STORY_HOURS).contains(h));
+        let (min, max) = match (hours(self.story_min), hours(self.story_max)) {
+            (Some(a), Some(b)) if a > b => (Some(b), Some(a)),
+            bounds => bounds,
+        };
+        SmartRules {
+            genres: texts(self.genres),
+            tags: texts(self.tags),
+            moods: unique(self.moods),
+            platforms: unique(self.platforms),
+            statuses: unique(self.statuses),
+            played: self.played,
+            story_min: min,
+            story_max: max,
+        }
+    }
+
+    /// Aucun critère : la collection n'aurait pas de sens (toute la bibliothèque).
+    pub fn is_empty(&self) -> bool {
+        *self == SmartRules::default()
+    }
+}
+
+/// Valeurs sans doublon, dans l'ordre, `MAX_RULE_VALUES` au plus.
+fn unique<T: PartialEq>(list: Vec<T>) -> Vec<T> {
+    let mut out: Vec<T> = Vec::new();
+    for v in list {
+        if out.len() < MAX_RULE_VALUES && !out.contains(&v) {
+            out.push(v);
+        }
+    }
+    out
+}
+
+/// Liste relue en écartant les valeurs inconnues (fichier d'une version future).
+fn known_values<'de, D: Deserializer<'de>, T: DeserializeOwned>(d: D) -> Result<Vec<T>, D::Error> {
+    let raw = serde_json::Value::deserialize(d)?;
+    let list = serde_json::from_value::<Vec<serde_json::Value>>(raw).unwrap_or_default();
+    Ok(list.into_iter().filter_map(|v| serde_json::from_value(v).ok()).collect())
+}
+
+/// Valeur seule : inconnue ou illisible = absente.
+fn known_value<'de, D: Deserializer<'de>, T: DeserializeOwned>(d: D) -> Result<Option<T>, D::Error> {
+    let raw = serde_json::Value::deserialize(d)?;
+    Ok(serde_json::from_value(raw).unwrap_or_default())
+}
+
+fn read_rules<'de, D: Deserializer<'de>>(d: D) -> Result<Option<SmartRules>, D::Error> {
+    Ok(known_value::<D, SmartRules>(d)?.map(SmartRules::clean))
 }
 
 pub fn clean_note(raw: &str) -> Option<String> {
@@ -139,7 +261,7 @@ pub fn parse_steam(text: &str) -> Vec<Collection> {
                 .filter(|appid| !removed.contains(appid) && seen.insert(*appid))
                 .map(|appid| format!("steam:{appid}"))
                 .collect();
-            Some(Collection { id, name, games })
+            Some(Collection { id, name, games, rules: None })
         })
         .collect()
 }
@@ -184,10 +306,54 @@ mod tests {
 
     #[test]
     fn new_ids_never_collide() {
-        let taken = vec![Collection { id: new_id(&[], 35), name: "A".into(), games: vec![] }];
+        let taken = vec![Collection { id: new_id(&[], 35), name: "A".into(), games: vec![], rules: None }];
         assert_eq!(taken[0].id, "c-z");
         assert_eq!(new_id(&taken, 35), "c-10");
         assert_eq!(new_id(&[], 0), "c-0");
+    }
+
+    #[test]
+    fn rules_are_cleaned() {
+        let rules: SmartRules = serde_json::from_str(
+            r#"{"genres":["  RPG ","RPG","\u200b"],"tags":["Monde  ouvert"],"moods":["chill","chill"],"storyMin":30,"storyMax":20}"#,
+        )
+        .unwrap();
+        let rules = rules.clean();
+        assert_eq!(rules.genres, ["RPG"]);
+        assert_eq!(rules.tags, ["Monde ouvert"]);
+        assert_eq!(rules.moods, [Mood::Chill]);
+        // Bornes données à l'envers : remises dans l'ordre.
+        assert_eq!((rules.story_min, rules.story_max), (Some(20), Some(30)));
+        assert!(!rules.is_empty());
+
+        let out = SmartRules { story_max: Some(0), story_min: Some(MAX_STORY_HOURS + 1), genres: vec![" ".into()], ..Default::default() };
+        assert!(out.clean().is_empty());
+        let many = SmartRules { tags: (0..100).map(|i| format!("T{i}")).collect(), ..Default::default() };
+        assert_eq!(many.clean().tags.len(), MAX_RULE_VALUES);
+    }
+
+    #[test]
+    fn unknown_rules_are_ignored_without_losing_the_rest() {
+        // Fichier d'une version future ou modifié à la main.
+        let c: Collection = serde_json::from_str(
+            r#"{"id":"c-1","name":"Courts","rules":{"genres":["RPG",3],"moods":["sleepy","story"],"platforms":"steam",
+                "statuses":["none","paused"],"played":"yesterday","storyMin":-4,"storyMax":20,"color":"red"}}"#,
+        )
+        .unwrap();
+        let rules = c.rules.unwrap();
+        assert_eq!(rules.genres, ["RPG"]);
+        assert_eq!(rules.moods, [Mood::Story]);
+        assert!(rules.platforms.is_empty());
+        assert_eq!(rules.statuses, [StatusRule::None]);
+        assert_eq!((rules.played, rules.story_min, rules.story_max), (None, None, Some(20)));
+
+        for raw in ["null", "3", r#""x""#] {
+            let c: Collection = serde_json::from_str(&format!(r#"{{"id":"c-1","name":"A","games":["steam:730"],"rules":{raw}}}"#)).unwrap();
+            assert_eq!((c.rules, c.games.len()), (None, 1));
+        }
+        // Une collection ordinaire s'enregistre comme avant.
+        let plain = Collection { id: "c-1".into(), name: "A".into(), games: vec![], rules: None };
+        assert_eq!(serde_json::to_string(&plain).unwrap(), r#"{"id":"c-1","name":"A","games":[]}"#);
     }
 
     /// Extrait d'un vrai fichier (structure relevée sur un PC, appids et noms changés).

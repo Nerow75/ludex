@@ -4,7 +4,7 @@
 //! progression (statut, note), collections perso, et réglages de l'application (zone de
 //! notification, lancement avec Windows, copie des sauvegardes).
 
-use crate::collections::{self, Collection, Status};
+use crate::collections::{self, Collection, SmartRules, Status};
 use crate::covers::{CustomArt, Kind, Picked};
 use crate::library::manual::{self, Custom, ManualGame};
 use crate::library::{Game, Platform, PlaytimeSource};
@@ -504,8 +504,29 @@ impl UserData {
         }
         let name = self.collection_name(raw_name, None)?;
         let id = collections::new_id(&self.collections, seed);
-        self.collections.push(Collection { id: id.clone(), name, games: Vec::new() });
+        self.collections.push(Collection { id: id.clone(), name, games: Vec::new(), rules: None });
         Ok(id)
+    }
+
+    /// Crée une collection automatique et renvoie son id.
+    pub fn create_smart_collection(&mut self, raw_name: &str, rules: SmartRules, seed: u64) -> Result<String, String> {
+        let rules = usable_rules(rules)?;
+        let id = self.create_collection(raw_name, seed)?;
+        self.collection_mut(&id)?.rules = Some(rules);
+        Ok(id)
+    }
+
+    /// Change le nom et les critères d'une collection automatique.
+    pub fn update_smart_collection(&mut self, id: &str, raw_name: &str, rules: SmartRules) -> Result<(), String> {
+        let rules = usable_rules(rules)?;
+        let name = self.collection_name(raw_name, Some(id))?;
+        let c = self.collection_mut(id)?;
+        if c.rules.is_none() {
+            return Err(tr!("Cette collection n'est pas automatique.", "This collection is not automatic."));
+        }
+        c.name = name;
+        c.rules = Some(rules);
+        Ok(())
     }
 
     pub fn rename_collection(&mut self, id: &str, raw_name: &str) -> Result<(), String> {
@@ -522,6 +543,9 @@ impl UserData {
     /// Ajoute un jeu à une collection (à la fin, sans doublon) ou l'en retire.
     pub fn set_in_collection(&mut self, collection: &str, game: &str, value: bool) -> Result<(), String> {
         let c = self.collection_mut(collection)?;
+        if c.rules.is_some() {
+            return Err(tr!("Cette collection est automatique : ses critères choisissent les jeux.", "This collection is automatic: its criteria pick the games."));
+        }
         let present = c.games.iter().any(|g| g == game);
         if value && !present {
             c.games.push(game.to_string());
@@ -575,6 +599,12 @@ impl UserData {
 
 pub fn file_in(dir: PathBuf) -> PathBuf {
     dir.join("user-data.json")
+}
+
+/// Critères nettoyés, refusés s'il n'en reste aucun.
+fn usable_rules(rules: SmartRules) -> Result<SmartRules, String> {
+    let rules = rules.clean();
+    if rules.is_empty() { Err(tr!("Choisis au moins un critère.", "Pick at least one criterion.")) } else { Ok(rules) }
 }
 
 /// Collection supprimée entre-temps (autre fenêtre, import).
@@ -993,6 +1023,31 @@ mod tests {
         assert_eq!(loaded.delete_collection(&rpg).unwrap().games, ["steam:440"]);
         assert!(loaded.delete_collection(&rpg).is_err());
         assert_eq!(loaded.collections.len(), 1);
+        let _ = fs::remove_file(path);
+    }
+
+    #[test]
+    fn smart_collections_keep_rules_instead_of_games() {
+        let rules = |genre: &str| SmartRules { genres: vec![genre.into()], story_max: Some(20), ..Default::default() };
+        let mut data = UserData::default();
+        let id = data.create_smart_collection(" RPG courts ", rules("RPG"), 1000).unwrap();
+        assert_eq!((data.collections[0].name.as_str(), &data.collections[0].rules), ("RPG courts", &Some(rules("RPG"))));
+        // Sans critère, ou nom déjà pris : refusé, rien n'est créé.
+        assert!(data.create_smart_collection("Vide", SmartRules::default(), 1000).is_err());
+        assert!(data.create_smart_collection("rpg courts", rules("Action"), 1000).is_err());
+        assert_eq!(data.collections.len(), 1);
+        // Aucun jeu ne s'y range à la main.
+        assert!(data.set_in_collection(&id, "steam:730", true).is_err());
+
+        data.update_smart_collection(&id, "Action courts", rules("Action")).unwrap();
+        assert_eq!((data.collections[0].name.as_str(), &data.collections[0].rules), ("Action courts", &Some(rules("Action"))));
+        assert!(data.update_smart_collection(&id, "Action courts", SmartRules::default()).is_err());
+        let plain = data.create_collection("Coop", 1000).unwrap();
+        assert!(data.update_smart_collection(&plain, "Coop", rules("RPG")).is_err());
+
+        let path = std::env::temp_dir().join(format!("ludex-test-smart-collections-{}.json", std::process::id()));
+        data.save(&path).unwrap();
+        assert_eq!(UserData::load(&path).collections, data.collections);
         let _ = fs::remove_file(path);
     }
 
