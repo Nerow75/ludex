@@ -1,16 +1,18 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { downloads, lastAchievement, moodIdeas, neverPlayed, pickTonight, pileGames, tonightSettled } from "./home";
-import { jeu, jeuAmbiance, JOUR, maintenant } from "../test/jeu";
+import { jeu, jeuAmbiance, JOUR } from "../test/jeu";
+
+const MAINTENANT = new Date("2026-11-19T20:00:00Z");
 
 beforeEach(() => {
   vi.useFakeTimers();
-  vi.setSystemTime(new Date("2026-11-19T20:00:00Z"));
+  vi.setSystemTime(MAINTENANT);
 });
 afterEach(() => vi.useRealTimers());
 
 const titres = (games: { title: string }[]) => games.map((g) => g.title);
 const aucun: ReadonlySet<string> = new Set();
-const ilYa = (jours: number) => maintenant() - jours * JOUR;
+const ilYa = (jours: number) => Math.floor(MAINTENANT.getTime() / 1000) - jours * JOUR;
 
 describe("neverPlayed", () => {
   it("ni date de lancement ni temps de jeu", () => {
