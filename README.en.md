@@ -11,7 +11,7 @@ Ludex brings the games installed on your Windows PC into a single library, whate
 - **Local reading**: Ludex reads the files and registry entries of the installed launchers, read only. A game is always started by its own launcher (or by its executable when it has none).
 - **No account required**: the library is read without signing in to Steam, Epic, GOG or anything else. Only the "Not installed" section and GOG achievements can use, if you choose, your GOG or Epic Games account (off by default, sign-in on the store's own page: Ludex never sees your password) or your Steam Web API key.
 - **No telemetry**: no usage statistics, no crash report sent. The few public services contacted (images, game details, time to beat, updates) are listed below, with what is sent to them.
-- **Your data stays with you**: favorites, collections, notes, measured playtime and settings live in `%APPDATA%\com.ludex.app`. Ludex keeps one copy a day (the last 7), and you can export them to an archive to move to another PC.
+- **Your data stays with you**: favorites, collections, notes, measured playtime and settings live in `%APPDATA%\com.ludex.app`. Ludex keeps one copy a day (the last 7), and you can export them to an archive to move to another PC. Coming from Playnite? Ludex brings over your playtime, statuses and favorites.
 
 ## Supported launchers
 
