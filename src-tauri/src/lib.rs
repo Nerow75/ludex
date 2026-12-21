@@ -50,6 +50,8 @@ mod showcase;
 mod storage;
 mod store;
 mod update;
+#[cfg(test)]
+mod user_folders;
 mod transfer;
 mod tray;
 mod watch;
