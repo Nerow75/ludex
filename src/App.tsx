@@ -100,7 +100,7 @@ import {
   type Sort,
   type StatusFilter,
 } from "./lib/library";
-import { collectionSections, SECTIONS, type Section, type SectionContext } from "./lib/sections";
+import { collectionSections, SECTIONS, worksWithoutGames, type Section, type SectionContext } from "./lib/sections";
 import { gameMenu, type MenuAction, type Point } from "./lib/contextMenu";
 import { awaitingGames, libraryToast, nextScan, welcomeReady } from "./lib/scan";
 import { ContextMenu } from "./components/ContextMenu";
@@ -1284,6 +1284,7 @@ export default function App() {
 
   const errors = scan?.sources.filter((s) => s.error) ?? [];
   const emptyLibrary = scan !== null && games.every((g) => g.isTool);
+  const showsWithoutGames = inSettings || (custom && scan !== null && worksWithoutGames(view));
 
   // Annonce pour les lecteurs d'écran (région `aria-live` discrète) : nombre de jeux à chaque
   // recherche, filtre ou section de bibliothèque, et fin du scan complet sur un écran à part.
@@ -1582,9 +1583,9 @@ export default function App() {
           <p key={s.platform} className="notice notice--error">{t.app.sourceError(PLATFORM_LABEL[s.platform], s.error ?? "")}</p>
         ))}
 
-        {awaitingGames(scan) && !scanError && !inSettings && <LibrarySkeleton />}
+        {awaitingGames(scan) && !scanError && !showsWithoutGames && <LibrarySkeleton />}
 
-        {scan && emptyLibrary && !scan.partial && !inSettings && (
+        {scan && emptyLibrary && !scan.partial && !showsWithoutGames && (
           <EmptyState
             title={t.app.empty.title}
             action={
@@ -1605,7 +1606,7 @@ export default function App() {
           </EmptyState>
         )}
 
-        {custom && (inSettings || (scan && !emptyLibrary)) && view.render?.(sectionContext)}
+        {custom && (showsWithoutGames || (scan && !emptyLibrary)) && view.render?.(sectionContext)}
 
         {scan && !emptyLibrary && !custom && (
           <section aria-labelledby="lib-title">

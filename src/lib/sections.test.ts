@@ -11,6 +11,7 @@ import {
   sideGroups,
   STEAM_GROUP,
   TOOLS_GROUP,
+  worksWithoutGames,
 } from "./sections";
 import type { CollectionsInfo } from "./api";
 import { jeu } from "../test/jeu";
@@ -26,6 +27,9 @@ describe("SECTIONS", () => {
   it("quatre entrées hors catégorie, les autres rangées", () => {
     expect(SECTIONS.filter((s) => !s.group).map((s) => s.id)).toEqual(["for-you", "all", "favorites", "tags"]);
     expect(sideGroups(SECTIONS)).toEqual([ACTIVITY_GROUP, MEMORIES_GROUP, TOOLS_GROUP, MINE_GROUP]);
+  });
+  it("sans aucun jeu, seuls les écrans qui servent à en trouver restent ouverts", () => {
+    expect(SECTIONS.filter((s) => worksWithoutGames(s)).map((s) => s.id)).toEqual(["wishlist", "gog"]);
   });
   it("catégorie ouverte par l'utilisateur ou parce qu'elle contient la section affichée", () => {
     expect(groupOpen(ACTIVITY_GROUP, new Set(), SECTIONS, "journal")).toBe(true);

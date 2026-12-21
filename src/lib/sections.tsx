@@ -67,8 +67,10 @@ export interface Section {
   collection?: { id: string; kind: "mine" | "steam" };
   /** Texte de la grille vide (sans recherche ni filtre). */
   empty?: string;
+  withoutGames?: boolean;
 }
 
+export const worksWithoutGames = (section: Section): boolean => section.withoutGames === true;
 
 /** Filtres par launcher seulement : « Favoris » et « Masqués » n'ont pas de sens dans ces sections. */
 const launchersOnly = (f: Filter) => f !== "favorites" && f !== "hidden";
@@ -197,20 +199,20 @@ export const SECTIONS: readonly Section[] = [
     group: TOOLS_GROUP,
     render: (ctx) => <StorageView {...ctx} />,
   },
-  // Liste de souhaits locale : jeux de la boutique Steam suivis, alertes de promo.
   {
     id: "wishlist",
     get label() { return text().wishlist; },
     icon: HeartIcon,
     group: TOOLS_GROUP,
+    withoutGames: true,
     render: (ctx) => <WishlistView {...ctx} />,
   },
-  // Jeux possédés (GOG, Epic) pas installés sur ce PC (comptes facultatifs, voir les Paramètres).
   {
     id: "gog",
     get label() { return text().gog; },
     icon: DownloadIcon,
     group: TOOLS_GROUP,
+    withoutGames: true,
     render: (ctx) => <NotInstalledView {...ctx} />,
   },
 ];
