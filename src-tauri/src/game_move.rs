@@ -480,19 +480,15 @@ pub fn rename_in_place(from: &Path, to: &Path) -> Result<(), String> {
     fs::rename(from, to).map_err(|e| in_use(from, &e))
 }
 
-/// `path` déplacé avec son dossier : `from\a\b.exe` → `to\a\b.exe`. Hors de `from` : inchangé.
 pub fn rebase(path: &Path, from: &Path, to: &Path) -> PathBuf {
     let (p, f) = (key(path), key(from));
     if p == f {
         return to.to_path_buf();
     }
-    match p.strip_prefix(&f).filter(|rest| rest.starts_with('\\')) {
-        // Reste repris dans le chemin d'origine (casse gardée).
-        Some(rest) => {
-            let original = path.to_string_lossy().replace('/', "\\");
-            to.join(&original[original.len() - rest.len() + 1..])
-        }
-        None => path.to_path_buf(),
+    if p.strip_prefix(&f).is_some_and(|rest| rest.starts_with('\\')) {
+        to.join(path.components().skip(from.components().count()).collect::<PathBuf>())
+    } else {
+        path.to_path_buf()
     }
 }
 
@@ -1185,6 +1181,15 @@ mod tests {
         let mut seen = 0;
         let r = copy_tree(from, to, &list, cancel, &mut |n| seen += n, create);
         (r, seen, list)
+    }
+
+    #[test]
+    fn rebase_keeps_names_whose_lower_case_has_another_length() {
+        for rest in [r"İyi Oyun\Jeu.exe", r"GROẞ\Jeu.exe", r"Été\Jeu.exe", r"游戏\Jeu.exe"] {
+            let from = Path::new(r"C:\Jeux\Un jeu");
+            let to = Path::new(r"D:\Games\Un jeu");
+            assert_eq!(rebase(&from.join(rest), from, to), to.join(rest));
+        }
     }
 
     #[test]
