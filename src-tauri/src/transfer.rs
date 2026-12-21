@@ -56,7 +56,8 @@ const MAX_PATH: usize = 1024;
 const MAX_MANUAL: usize = 2000;
 /// Au-delà, une session est jugée invalide (le suivi plafonne à 24 h, une entrée fusionnée à un jour).
 const MAX_SESSION_SECS: u64 = 2 * 86_400;
-/// Dossier des copies de sécurité faites avant un import, dans le dossier de données.
+/// Dossier des copies de sécurité faites avant un import et des copies automatiques
+/// (`daily_copy.rs`), dans le dossier de données.
 const BACKUP_DIR: &str = "exports";
 const BACKUP_PREFIX: &str = "avant-import-";
 const KEEP_BACKUPS: usize = 5;
@@ -225,7 +226,7 @@ fn pretty<T: Serialize>(value: &T) -> Result<String, String> {
 }
 
 /// Écrit l'archive dans `path` : fichier temporaire, puis renommage (jamais d'archive à moitié écrite).
-fn write_file(path: &Path, data: &UserData, sessions: &[PastSession], images_root: &Path, version: &str) -> Result<Summary, String> {
+pub(crate) fn write_file(path: &Path, data: &UserData, sessions: &[PastSession], images_root: &Path, version: &str) -> Result<Summary, String> {
     let tmp = path.with_extension("zip.tmp");
     let result = (|| {
         let file = fs::File::create(&tmp).map_err(|e| tr!("Écriture impossible : {e}", "Couldn't write the file: {e}"))?;
@@ -614,6 +615,10 @@ fn covers_to_write<'a>(images: &'a [CoverImage], result: &UserData) -> Vec<&'a C
 // ------------------------------------------------------------------------------------------------
 // Copie de sécurité
 
+pub(crate) fn copies_dir(data_dir: &Path) -> PathBuf {
+    data_dir.join(BACKUP_DIR)
+}
+
 /// Garde les `KEEP_BACKUPS` copies les plus récentes (noms horodatés, triés).
 fn rotate_backups(dir: &Path) {
     let mut names: Vec<PathBuf> = fs::read_dir(dir)
@@ -632,7 +637,7 @@ fn rotate_backups(dir: &Path) {
 
 /// Copie de sécurité de l'état actuel avant un import, dans `<données>/exports/`. Renvoie son nom.
 fn backup(data_dir: &Path, stamp: &str, data: &UserData, sessions: &[PastSession], images_root: &Path, version: &str) -> Result<String, String> {
-    let dir = data_dir.join(BACKUP_DIR);
+    let dir = copies_dir(data_dir);
     fs::create_dir_all(&dir).map_err(|e| tr!("Copie de sécurité impossible : {e}", "Couldn't make a safety copy: {e}"))?;
     let mut path = dir.join(format!("{BACKUP_PREFIX}{stamp}.zip"));
     let mut n = 2;
@@ -714,6 +719,31 @@ pub async fn export_data(app: AppHandle, window: WebviewWindow) -> Result<Option
     .await
 }
 
+/// Lit et vérifie une archive du disque, sans rien écrire.
+pub(crate) fn open_archive(path: &Path) -> Result<(Export, ImportPreview), String> {
+    let meta = fs::metadata(path).map_err(|_| tr!("Fichier introuvable.", "File not found."))?;
+    if !meta.is_file() {
+        return Err(tr!("Fichier introuvable.", "File not found."));
+    }
+    let file = fs::File::open(path).map_err(|e| tr!("Lecture impossible : {e}", "Couldn't read the file: {e}"))?;
+    let export = read_archive(std::io::BufReader::new(file), meta.len())?;
+    let preview = ImportPreview {
+        file: path.file_name().map(|n| n.to_string_lossy().into_owned()).unwrap_or_default(),
+        ludex_version: export.ludex_version.clone(),
+        created: export.created,
+        summary: summarize(&export.data, &export.sessions),
+    };
+    Ok((export, preview))
+}
+
+/// Met une archive vérifiée en attente de confirmation (`apply_import`), à la place de la précédente.
+pub(crate) fn open_pending(state: &AppState, path: &Path) -> Result<ImportPreview, String> {
+    *lock(&state.pending_import)? = None;
+    let (export, preview) = open_archive(path)?;
+    *lock(&state.pending_import)? = Some(export);
+    Ok(preview)
+}
+
 /// Choisit une archive avec le sélecteur natif, la lit et la vérifie entièrement, puis la garde en
 /// attente de confirmation (`apply_import`). Rien n'est écrit. `None` : annulé.
 #[tauri::command]
@@ -733,20 +763,7 @@ pub async fn import_data(app: AppHandle, window: WebviewWindow) -> Result<Option
         if !path.is_absolute() {
             return Err(tr!("Chemin invalide.", "Invalid path."));
         }
-        let meta = fs::metadata(&path).map_err(|_| tr!("Fichier introuvable.", "File not found."))?;
-        if !meta.is_file() {
-            return Err(tr!("Fichier introuvable.", "File not found."));
-        }
-        let file = fs::File::open(&path).map_err(|e| tr!("Lecture impossible : {e}", "Couldn't read the file: {e}"))?;
-        let export = read_archive(std::io::BufReader::new(file), meta.len())?;
-        let preview = ImportPreview {
-            file: path.file_name().map(|n| n.to_string_lossy().into_owned()).unwrap_or_default(),
-            ludex_version: export.ludex_version.clone(),
-            created: export.created,
-            summary: summarize(&export.data, &export.sessions),
-        };
-        *lock(&state.pending_import)? = Some(export);
-        Ok(Some(preview))
+        open_pending(&state, &path).map(Some)
     })
     .await
 }

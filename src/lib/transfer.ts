@@ -1,6 +1,6 @@
 // Textes de l'export et de l'import des données perso (section « Données » des Paramètres).
 import type { ImportPreview, TransferSummary } from "./api";
-import { formatDate } from "./format";
+import { formatDate, formatDay } from "./format";
 import { t } from "./i18n";
 
 /** Éléments d'un résumé, dans l'ordre d'importance. */
@@ -34,6 +34,12 @@ export function summaryText(s: TransferSummary): string {
   if (!parts.length) return text.settingsOnly;
   if (parts.length <= 4) return parts.length === 1 ? parts[0] : text.and(parts.slice(0, -1).join(", "), parts[parts.length - 1]);
   return text.more(parts.slice(0, 4).join(", "), parts.length - 4);
+}
+
+/** « Dernière copie : lundi 21 décembre 2026. » (`days` : la plus récente d'abord), ou aucune copie. */
+export function copiesText(days: string[]): string {
+  const text = t.settings.data;
+  return days.length ? text.copiesLast(formatDay(days[0])) : text.copiesNone;
 }
 
 /** « Export de Ludex 0.2.0 du 19 novembre 2026 » (« Ludex 0.2.0 export from Nov 19, 2026 »). */

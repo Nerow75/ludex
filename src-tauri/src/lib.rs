@@ -6,6 +6,7 @@ mod collections;
 mod corrections;
 mod covers;
 mod custom_theme;
+mod daily_copy;
 mod deeplink;
 mod diagnostic;
 mod epic_free;
@@ -2990,6 +2991,7 @@ pub fn run() {
             // Une fois l'état en place : le temps mesuré avant l'arrêt précédent peut y être enregistré.
             app.state::<AppState>().tracker.resume();
             update::spawn_check(app.handle().clone());
+            daily_copy::start(app.handle().clone());
             // Le réglage enregistré reprend l'état réel du registre (entrée retirée par Windows…).
             let enabled = autostart_enabled(app.handle());
             update_settings(app.handle(), |s| s.launch_at_startup = enabled);
@@ -3207,7 +3209,9 @@ pub fn run() {
             transfer::export_data,
             transfer::import_data,
             transfer::cancel_import,
-            transfer::apply_import
+            transfer::apply_import,
+            daily_copy::data_copies,
+            daily_copy::open_data_copy
         ])
         .build(context)
         .expect("error while running tauri application")

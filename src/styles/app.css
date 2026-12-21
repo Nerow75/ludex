@@ -1935,6 +1935,7 @@ button.jgame__head:hover, button.jgame__head:focus-visible { background: var(--l
 .set__text small { font-size: var(--lx-fs-s); color: var(--lx-text-3); }
 .set__text .path { font: var(--lx-fs-xs) var(--lx-font-mono); color: var(--lx-text-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .set__acts { flex: none; display: flex; align-items: center; gap: var(--lx-space-2); }
+.set__acts--wrap { flex: 1; flex-wrap: wrap; }
 .set__small { flex: none; height: var(--lx-control-l); padding: 0 var(--lx-space-3); font-size: var(--lx-fs-s); }
 .set__small.is-primary { border-color: transparent; background: var(--lx-accent); color: var(--lx-on-accent); }
 .set__small.is-primary:hover { background: color-mix(in srgb, var(--lx-accent) 85%, var(--lx-text)); }

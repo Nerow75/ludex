@@ -14,6 +14,7 @@ import {
   exportData,
   importData,
   onSettingsChanged,
+  openDataCopy,
   openRepository,
   pauseQuickShortcut,
   PLATFORM_LABEL,
@@ -53,6 +54,7 @@ import { CheckIcon } from "./Icons";
 import { NOTIFICATION_ROWS } from "../lib/notifications";
 import { discordHelp } from "../lib/discord";
 import { DiagnosticPanel } from "./DiagnosticPanel";
+import { DataCopies } from "./DataCopies";
 import { DataPlace } from "./DataPlace";
 import { previewOrigin, summaryText } from "../lib/transfer";
 import { LANGUAGE_SETTINGS, t, type LanguageSetting } from "../lib/i18n";
@@ -309,17 +311,22 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, update, onInsta
       .finally(() => setTransfer(null));
   };
 
-  const chooseImport = () => {
+  // Archive choisie dans le sélecteur ou copie automatique d'un jour : même aperçu à confirmer.
+  const openImport = (open: () => Promise<ImportPreview | null>) => {
     setTransfer("import");
     setTransferMsg(null);
     setConfirmReplace(false);
-    importData()
-      .then(setPreview)
+    // Aperçu et fin de lecture dans le même rendu : « Fusionner » naît actif et prend le focus.
+    open()
+      .then((found) => {
+        setPreview(found);
+        setTransfer(null);
+      })
       .catch((e) => {
         setPreview(null);
         setTransferMsg({ text: String(e), error: true });
-      })
-      .finally(() => setTransfer(null));
+        setTransfer(null);
+      });
   };
 
   const closeImport = () => {
@@ -637,6 +644,7 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, update, onInsta
                 {transfer === "export" ? tx.data.exporting : tx.data.exportBtn}
               </button>
             </div>
+            <DataCopies disabled={transfer !== null || preview !== null} onPick={(day) => openImport(() => openDataCopy(day))} />
             <div className="set__row">
               <span className="set__text">
                 <span>{tx.data.import}</span>
@@ -645,7 +653,7 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, update, onInsta
                 </small>
               </span>
               {!preview ? (
-                <button ref={importBtn} type="button" className="btn-ghost set__small" data-nav disabled={transfer !== null} onClick={chooseImport}>
+                <button ref={importBtn} type="button" className="btn-ghost set__small" data-nav disabled={transfer !== null} onClick={() => openImport(importData)}>
                   {transfer === "import" ? tx.data.reading : tx.data.importBtn}
                 </button>
               ) : confirmReplace ? (

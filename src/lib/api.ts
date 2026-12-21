@@ -1246,6 +1246,10 @@ export type ImportMode = "merge" | "replace";
 export const exportData = () => invoke<ExportInfo | null>("export_data");
 /** Sélecteur natif, archive lue et vérifiée côté Rust, rien d'écrit ; `null` : annulé. */
 export const importData = () => invoke<ImportPreview | null>("import_data");
+/** Jours des copies automatiques (`AAAA-MM-JJ`, `daily_copy.rs`), la plus récente d'abord. */
+export const dataCopies = () => invoke<string[]>("data_copies");
+/** Copie d'un jour lue et vérifiée côté Rust, puis confirmée ou oubliée comme un import. */
+export const openDataCopy = (day: string) => invoke<ImportPreview>("open_data_copy", { day });
 export const cancelImport = () => invoke<void>("cancel_import");
 export const applyImport = (mode: ImportMode) => invoke<ImportDone>("apply_import", { mode });
 

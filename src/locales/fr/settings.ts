@@ -291,6 +291,12 @@ export default {
     mergedToast: "Données fusionnées",
     replacedToast: "Données remplacées",
     contents: (summary: string) => `Contenu : ${summary}`,
+    copies: "Copies automatiques",
+    copiesHelp: "Ces mêmes données copiées une fois par jour sur ce PC, les 7 dernières copies gardées.",
+    copiesLast: (day: string) => `Dernière copie : ${day}.`,
+    copiesNone: "Aucune copie pour l'instant.",
+    copiesRestore: "Restaurer…",
+    copiesPick: "Copie à restaurer",
   },
 
   about: {

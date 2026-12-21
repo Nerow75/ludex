@@ -289,6 +289,12 @@ export default {
     mergedToast: "Data merged",
     replacedToast: "Data replaced",
     contents: (summary: string) => `Contents: ${summary}`,
+    copies: "Automatic copies",
+    copiesHelp: "The same data copied once a day on this PC, with the last 7 copies kept.",
+    copiesLast: (day: string) => `Last copy: ${day}.`,
+    copiesNone: "No copy yet.",
+    copiesRestore: "Restore…",
+    copiesPick: "Copy to restore",
   },
 
   about: {

@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it } from "vitest";
-import { previewOrigin, summaryParts, summaryText } from "./transfer";
+import { copiesText, previewOrigin, summaryParts, summaryText } from "./transfer";
 import { setLang } from "./i18n";
 import type { TransferSummary } from "./api";
 
@@ -67,8 +67,21 @@ describe("previewOrigin", () => {
   });
 });
 
+describe("copiesText", () => {
+  it("jour de la copie la plus récente, ou aucune", () => {
+    expect(copiesText(["2026-12-21", "2026-12-20"])).toBe("Dernière copie : lundi 21 décembre 2026.");
+    expect(copiesText([])).toBe("Aucune copie pour l'instant.");
+  });
+});
+
 describe("en anglais", () => {
   afterEach(() => setLang("fr"));
+
+  it("dernière copie automatique", () => {
+    setLang("en");
+    expect(copiesText(["2026-12-21"])).toBe("Last copy: Monday, December 21, 2026.");
+    expect(copiesText([])).toBe("No copy yet.");
+  });
 
   it("éléments au singulier ou au pluriel, milliers à l'anglaise", () => {
     setLang("en");

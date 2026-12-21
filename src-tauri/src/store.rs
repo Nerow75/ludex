@@ -335,23 +335,27 @@ impl UserData {
 
     /// Ludex a déjà servi : une préférence retenue, ou l'explication de la zone de notification vue.
     pub fn has_history(&self) -> bool {
-        self.settings.tray_hint_shown
-            || !(self.favorites.is_empty()
-                && self.hidden.is_empty()
-                && self.shown.is_empty()
-                && self.launched.is_empty()
-                && self.playtime.is_empty()
-                && self.manual.is_empty()
-                && self.exes.is_empty()
-                && self.titles.is_empty()
-                && self.aliases.is_empty()
-                && self.genres.is_empty()
-                && self.covers.is_empty()
-                && self.status.is_empty()
-                && self.notes.is_empty()
-                && self.collections.is_empty()
-                && self.wishlist.is_empty()
-                && self.moved_ids.is_empty())
+        self.settings.tray_hint_shown || self.has_content()
+    }
+
+    /// Quelque chose que l'utilisateur a choisi ou que Ludex a mesuré, réglages mis à part.
+    pub fn has_content(&self) -> bool {
+        !(self.favorites.is_empty()
+            && self.hidden.is_empty()
+            && self.shown.is_empty()
+            && self.launched.is_empty()
+            && self.playtime.is_empty()
+            && self.manual.is_empty()
+            && self.exes.is_empty()
+            && self.titles.is_empty()
+            && self.aliases.is_empty()
+            && self.genres.is_empty()
+            && self.covers.is_empty()
+            && self.status.is_empty()
+            && self.notes.is_empty()
+            && self.collections.is_empty()
+            && self.wishlist.is_empty()
+            && self.moved_ids.is_empty())
     }
 
     pub fn set_favorite(&mut self, id: &str, value: bool) {
