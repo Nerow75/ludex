@@ -46,12 +46,69 @@
 
   --lx-font-body: "Geist Variable", "Segoe UI", system-ui, sans-serif;
   --lx-font-mono: "Geist Mono Variable", Consolas, ui-monospace, monospace;
+  --lx-font-title: var(--lx-font-body);
 
-  --lx-radius-s: 8px;  /* jaquettes, petits blocs */
-  --lx-radius-m: 10px; /* boutons, contrôles, toast */
-  --lx-radius-l: 12px; /* champ de recherche, tuiles, fiche */
+  --lx-fs-cover: 6px;
+  --lx-fs-2xs: 11px;
+  --lx-fs-xs: 12px;
+  --lx-fs-s: 13px;
+  --lx-fs-m: 14px;
+  --lx-fs-l: 16px;
+  --lx-fs-xl: 18px;
+  --lx-fs-2xl: 22px;
+  --lx-fs-3xl: 28px;
+  --lx-fs-4xl: 36px;
+  --lx-weight-regular: 400;
+  --lx-weight-medium: 500;
+  --lx-weight-strong: 600;
+
+  --lx-space-half: 2px;
+  --lx-space-1: 4px;
+  --lx-space-2: 8px;
+  --lx-space-3: 12px;
+  --lx-space-4: 16px;
+  --lx-space-5: 20px;
+  --lx-space-6: 24px;
+  --lx-space-7: 28px;
+  --lx-space-8: 32px;
+  --lx-space-10: 40px;
+  --lx-space-12: 48px;
+  --lx-space-14: 56px;
+  --lx-space-16: 64px;
+  --lx-space-18: 72px;
+
+  --lx-control-xs: 24px;
+  --lx-control-s: 28px;
+  --lx-control-m: 32px;
+  --lx-control-l: 36px;
+  --lx-control-xl: 40px;
+  --lx-control-2xl: 44px;
+
+  --lx-radius-xs: 4px;
+  --lx-radius-s: 8px;
+  --lx-radius-m: 10px;
+  --lx-radius-l: 12px;
+  --lx-radius-full: 999px;
+  --lx-radius-inner: max(0px, calc(var(--lx-radius-m) - var(--lx-space-1)));
+
+  --lx-card-border: var(--lx-border);
+  --lx-card-shadow: none;
+  --lx-elev-1: 0 4px 12px -4px color-mix(in srgb, var(--lx-shadow) 60%, transparent);
+  --lx-elev-2: 0 20px 40px -10px color-mix(in srgb, var(--lx-shadow) 60%, transparent);
+  --lx-elev-3: 0 24px 80px color-mix(in srgb, var(--lx-shadow) 60%, transparent);
+  --lx-art-drop: drop-shadow(0 6px 24px color-mix(in srgb, var(--lx-shadow) 50%, transparent));
+  --lx-art-glow: 0 4px 30px color-mix(in srgb, var(--lx-shadow) 50%, transparent);
+
+  --lx-opacity-disabled: 0.5;
+
+  --lx-icon: 18px;
+  --lx-icon-s: 14px;
 
   --lx-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --lx-dur-1: 120ms;
+  --lx-dur-2: 160ms;
+  --lx-dur-3: 220ms;
+  --lx-dur-4: 400ms;
   color-scheme: dark;
 }
 
@@ -204,4 +261,108 @@
 }
 [data-theme="contrast"][data-accent="green"], [data-theme="contrast"] [data-accent="green"] {
   --lx-accent: #4ADE80; --lx-on-accent: #000000; --lx-accent-text: #86EFAC; --lx-accent-soft: #0B3D1E;
+}
+
+/* ---------- Thèmes à identité propre ----------
+   Chacun a son accent (data-accent sans effet, pastilles grisées), ses rayons et ses ombres.
+   Rapports WCAG au plus bas des trois fonds, dans l'ordre texte discret, texte d'accent, états,
+   accent et focus, texte sur l'accent, texte sur pastille cochée. */
+
+/* Crépuscule (sombre) : nuit indigo, rose poudré, rayons doux, ombres teintées d'indigo.
+   6,0:1, 9,5:1, 7,5:1 (danger), 7,9:1, 9,4:1, 11,7:1. */
+[data-theme="dusk"] {
+  --lx-bg: #100D1C;
+  --lx-surface: #181430;
+  --lx-surface-2: #221C3E;
+  --lx-border: #383060;
+  --lx-text: #F5F2FF;
+  --lx-text-2: #D2CBEE;
+  --lx-text-3: #A097C8;
+  --lx-success: #6EE7A8;
+  --lx-warning: #F5C66B;
+  --lx-danger: #FF8FA3;
+  --lx-accent: #F09BCB;
+  --lx-on-accent: #100D1C;
+  --lx-accent-text: #F6B3D8;
+  --lx-accent-soft: #4A2442;
+  --lx-focus: var(--lx-accent);
+  --lx-overlay: rgba(12, 8, 28, 0.66);
+  --lx-on-brand: #100D1C;
+  --lx-shadow: #1A0F4A;
+  --lx-art-base: #100D1C;
+  --lx-art-deep: #08061A;
+  --lx-radius-xs: 6px;
+  --lx-radius-s: 10px;
+  --lx-radius-m: 12px;
+  --lx-radius-l: 16px;
+  --lx-card-shadow: 0 6px 18px color-mix(in srgb, var(--lx-shadow) 45%, transparent);
+  --lx-elev-1: 0 6px 16px -4px color-mix(in srgb, var(--lx-shadow) 70%, transparent);
+  --lx-elev-2: 0 20px 44px -10px color-mix(in srgb, var(--lx-shadow) 80%, transparent);
+  color-scheme: dark;
+}
+
+/* Phosphore (sombre) : écran cathodique vert, titres en mono, coins droits, halo vert.
+   Succès en cyan (le vert est la couleur du texte). 8,4:1, 13,5:1, 8,2:1 (danger), 12,1:1,
+   14,0:1, 11,8:1. */
+[data-theme="phosphor"] {
+  --lx-bg: #040806;
+  --lx-surface: #09120C;
+  --lx-surface-2: #0F1D13;
+  --lx-border: #2A5A36;
+  --lx-text: #D9FFE3;
+  --lx-text-2: #B0EBC0;
+  --lx-text-3: #7CC491;
+  --lx-success: #7FE6FF;
+  --lx-warning: #FFD47A;
+  --lx-danger: #FF9494;
+  --lx-accent: #3DF58A;
+  --lx-on-accent: #040806;
+  --lx-accent-text: #5CFF9F;
+  --lx-accent-soft: #0E3A1E;
+  --lx-focus: var(--lx-accent);
+  --lx-overlay: rgba(2, 6, 3, 0.74);
+  --lx-on-brand: #040806;
+  --lx-art-base: #040806;
+  --lx-art-deep: #020403;
+  --lx-font-title: var(--lx-font-mono);
+  --lx-radius-xs: 0px;
+  --lx-radius-s: 2px;
+  --lx-radius-m: 2px;
+  --lx-radius-l: 4px;
+  --lx-card-shadow: 0 0 16px color-mix(in srgb, var(--lx-accent) 8%, transparent);
+  --lx-elev-1: 0 4px 12px -4px color-mix(in srgb, var(--lx-shadow) 80%, transparent), 0 0 0 1px var(--lx-border);
+  --lx-elev-2: 0 16px 36px -10px color-mix(in srgb, var(--lx-shadow) 85%, transparent), 0 0 24px color-mix(in srgb, var(--lx-accent) 12%, transparent);
+  color-scheme: dark;
+}
+
+/* Brume (clair) : fond bleuté, cartes blanches sans contour qui flottent, grands rayons, ombres
+   douces. 5,1:1, 6,1:1, 5,1:1 (succès), 4,8:1, 5,7:1, 14,1:1. */
+[data-theme="mist"] {
+  --lx-bg: #F2F5F9;
+  --lx-surface: #FFFFFF;
+  --lx-surface-2: #E6ECF4;
+  --lx-border: #CBD5E2;
+  --lx-text: #0E1726;
+  --lx-text-2: #2F3D55;
+  --lx-text-3: #55647C;
+  --lx-success: #14713E;
+  --lx-warning: #9A4D06;
+  --lx-danger: #B42318;
+  --lx-accent: #3A5BD9;
+  --lx-on-accent: #FFFFFF;
+  --lx-accent-text: #2F4CC0;
+  --lx-accent-soft: #DCE4FB;
+  --lx-focus: var(--lx-accent);
+  --lx-overlay: rgba(242, 245, 249, 0.66);
+  --lx-shadow: #1E325A;
+  --lx-radius-xs: 6px;
+  --lx-radius-s: 10px;
+  --lx-radius-m: 12px;
+  --lx-radius-l: 18px;
+  --lx-card-border: transparent;
+  --lx-card-shadow: 0 4px 16px color-mix(in srgb, var(--lx-shadow) 8%, transparent);
+  --lx-elev-1: 0 2px 8px color-mix(in srgb, var(--lx-shadow) 12%, transparent);
+  --lx-elev-2: 0 12px 32px -8px color-mix(in srgb, var(--lx-shadow) 22%, transparent);
+  --lx-elev-3: 0 24px 64px color-mix(in srgb, var(--lx-shadow) 26%, transparent);
+  color-scheme: light;
 }

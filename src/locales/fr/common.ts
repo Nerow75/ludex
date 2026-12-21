@@ -17,7 +17,7 @@ export default {
     emulation: "Émulation",
     other: "Autres",
   },
-  theme: { dark: "Sombre", light: "Clair", system: "Comme Windows", oled: "Noir OLED", contrast: "Contraste élevé" },
+  theme: { dark: "Sombre", light: "Clair", system: "Comme Windows", oled: "Noir OLED", contrast: "Contraste élevé", dusk: "Crépuscule", phosphor: "Phosphore", mist: "Brume" },
   accent: { turquoise: "Turquoise", blue: "Bleu", violet: "Violet", pink: "Rose", green: "Vert" },
   /** Genres de Ludex (`metadata.rs`, `GENRES`) : le nom français sert d'identifiant (corrections, filtres). */
   genre: {

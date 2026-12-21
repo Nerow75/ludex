@@ -976,9 +976,9 @@ export const closeWindow = () => invoke<void>("window_close");
 /** « Revoir l'écran de premier lancement » (Paramètres) : l'écran redevient dû. */
 export const welcomeAgain = () => invoke<WelcomeInfo>("welcome_again");
 
-/** Thème de l'interface ; `system` suit Windows. */
-export type Theme = "dark" | "light" | "system" | "oled" | "contrast";
-export const THEMES: readonly Theme[] = ["dark", "light", "system", "oled", "contrast"];
+export type Theme = "dark" | "light" | "system" | "oled" | "contrast" | "dusk" | "phosphor" | "mist";
+export const THEMES: readonly Theme[] = ["dark", "light", "system", "oled", "contrast", "dusk", "phosphor", "mist"];
+export const OWN_ACCENT_THEMES: readonly Theme[] = ["dusk", "phosphor", "mist"];
 export const THEME_LABEL: Record<Theme, string> = live(() => t.common.theme);
 
 /** Couleur d'accent de l'interface ; turquoise (celle du logo) par défaut. */

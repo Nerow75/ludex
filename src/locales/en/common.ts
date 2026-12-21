@@ -20,7 +20,7 @@ export default {
     emulation: "Emulation",
     other: "Other",
   },
-  theme: { dark: "Dark", light: "Light", system: "Match Windows", oled: "OLED black", contrast: "High contrast" },
+  theme: { dark: "Dark", light: "Light", system: "Match Windows", oled: "OLED black", contrast: "High contrast", dusk: "Dusk", phosphor: "Phosphor", mist: "Mist" },
   accent: { turquoise: "Turquoise", blue: "Blue", violet: "Violet", pink: "Pink", green: "Green" },
   genre: {
     Action: "Action",
