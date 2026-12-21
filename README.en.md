@@ -38,7 +38,7 @@ Ludex brings the games installed on your Windows PC into a single library, whate
 - A page for every game: playtime, sessions, Steam and GOG achievements, screenshots, saves, system requirements compared with your PC, news, mods, performance.
 - Playtime measured by Ludex for launchers that don't keep it (Epic, Ubisoft, Riot, Xbox…), history, journal, weekly, monthly and yearly recap, stats.
 - Automatic save backups at the end of a session (locations from the community Ludusavi database) and restore.
-- Couch mode for the TV, fully usable with a controller.
+- Couch mode for the TV, fully usable with a controller, search and filters included.
 - Quick search from anywhere (Alt+Space by default), tray icon, Jump List and desktop shortcuts.
 - Storage: space used by games on each drive and games to uninstall.
 - Steam wishlist with sale alerts, without an account.
@@ -110,6 +110,7 @@ Ludex checks for new versions 8 seconds after it opens, then every 12 hours. Whe
 | View | Next sort |
 | Menu | Game menu |
 | View + Menu | Couch mode |
+| View, in couch mode | Search and filters |
 
 ## Privacy
 

@@ -38,7 +38,7 @@ Ludex réunit dans une seule bibliothèque les jeux installés sur ton PC Window
 - Fiche de chaque jeu : temps de jeu, sessions, succès Steam et GOG, captures, sauvegardes, configuration requise comparée à ton PC, actualités, mods, performances.
 - Temps de jeu mesuré par Ludex pour les launchers qui n'en gardent pas (Epic, Ubisoft, Riot, Xbox…), historique, journal, récap de la semaine, du mois et de l'année, statistiques.
 - Copie automatique des sauvegardes en fin de partie (emplacements de la base communautaire Ludusavi) et restauration.
-- Mode canapé pour la TV, entièrement à la manette.
+- Mode canapé pour la TV, entièrement à la manette, recherche et filtres compris.
 - Recherche rapide de n'importe où (Alt+Espace par défaut), zone de notification, Jump List et raccourcis sur le Bureau.
 - Stockage : place des jeux par disque et jeux à désinstaller.
 - Liste de souhaits Steam avec alertes de promo, sans compte.
@@ -110,6 +110,7 @@ Ludex vérifie les nouvelles versions 8 secondes après son ouverture, puis tout
 | Vue | Tri suivant |
 | Menu | Menu du jeu |
 | Vue + Menu | Mode canapé |
+| Vue, dans le mode canapé | Recherche et filtres |
 
 ## Confidentialité
 
