@@ -508,6 +508,25 @@ export default {
     page: "Voir sur GitHub",
   },
 
+  /** Import depuis Playnite (`playnite.ts`). */
+  playnite: {
+    title: "Importer depuis Playnite",
+    help: "Temps de jeu, statuts et favoris. Quitte Playnite avant : sa bibliothèque est verrouillée tant qu'il tourne.",
+    otherFolder: "Autre dossier…",
+    add: "Ajouter à Ludex",
+    playtimes: (n: number) => `${frNum(n)} temps de jeu`,
+    preview: (total: number, added: string) => `${count(total, "jeu lu", "jeux lus")} dans Playnite. À ajouter : ${added}.`,
+    nothingNew: (total: number) => `${count(total, "jeu lu", "jeux lus")} dans Playnite. Rien de nouveau à ajouter.`,
+    rules:
+      "Tes choix dans Ludex restent, et le temps le plus long des deux est gardé. Steam et GOG Galaxy gardent leur propre temps de jeu. Rien n'est modifié dans Playnite.",
+    later: (n: number) => `Dont ${count(n, "jeu pas installé, qui retrouvera ses données", "jeux pas installés, qui retrouveront leurs données")} une fois sur ce PC.`,
+    missing: (n: number, titles: string, more: boolean) => `${count(n, "jeu introuvable", "jeux introuvables")} dans Ludex : ${titles}${more ? "…" : "."}`,
+    unknownStatuses: (names: string) => `Statuts sans équivalent, pas repris : ${names}.`,
+    imported: (added: string, backup: string) =>
+      `Ajouté depuis Playnite : ${added}. Copie de sécurité de tes données d'avant : « ${backup} », dans le dossier de données de Ludex.`,
+    importedToast: "Playnite importé",
+  },
+
   /** Contenu d'un export (`transfer.ts`). */
   transfer: {
     favorites: (n: number) => count(n, "favori", "favoris"),

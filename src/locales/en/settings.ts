@@ -499,6 +499,24 @@ export default {
     page: "View on GitHub",
   },
 
+  playnite: {
+    title: "Import from Playnite",
+    help: "Playtime, statuses and favorites. Quit Playnite first: its library is locked while it's running.",
+    otherFolder: "Another folder…",
+    add: "Add to Ludex",
+    playtimes: (n: number) => count(n, "playtime", "playtimes"),
+    preview: (total: number, added: string) => `${count(total, "game", "games")} read from Playnite. To add: ${added}.`,
+    nothingNew: (total: number) => `${count(total, "game", "games")} read from Playnite. Nothing new to add.`,
+    rules:
+      "Your choices in Ludex stay, and the longer of the two playtimes is kept. Steam and GOG Galaxy keep their own playtime. Nothing is changed in Playnite.",
+    later: (n: number) => `Including ${count(n, "game that isn't installed and gets its data back", "games that aren't installed and get their data back")} once on this PC.`,
+    missing: (n: number, titles: string, more: boolean) => `${count(n, "game", "games")} not found in Ludex: ${titles}${more ? "…" : "."}`,
+    unknownStatuses: (names: string) => `Statuses with no equivalent, not imported: ${names}.`,
+    imported: (added: string, backup: string) =>
+      `Added from Playnite: ${added}. Backup of your previous data: "${backup}", in the Ludex data folder.`,
+    importedToast: "Playnite imported",
+  },
+
   transfer: {
     favorites: (n: number) => count(n, "favorite", "favorites"),
     collections: (n: number) => count(n, "collection", "collections"),

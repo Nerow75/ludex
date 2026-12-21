@@ -1277,6 +1277,33 @@ export const openDataCopy = (day: string) => invoke<ImportPreview>("open_data_co
 export const cancelImport = () => invoke<void>("cancel_import");
 export const applyImport = (mode: ImportMode) => invoke<ImportDone>("apply_import", { mode });
 
+/** Ce que l'import depuis Playnite ajouterait, ou a ajouté (`playnite.rs`). */
+export interface PlayniteSummary {
+  /** Jeux de la bibliothèque de Playnite. */
+  total: number;
+  favorites: number;
+  statuses: number;
+  playtimes: number;
+  /** Jeux pas installés qui retrouveront leurs données une fois installés. */
+  later: number;
+  /** Jeux introuvables dans Ludex, avec quelques titres. */
+  missing: number;
+  missingTitles: string[];
+  /** Statuts créés dans Playnite, sans équivalent dans Ludex. */
+  unknownStatuses: string[];
+}
+/** Import fait : bibliothèque relue, contenu ajouté, copie de sécurité faite avant. */
+export interface PlayniteDone {
+  scan: ScanResult;
+  summary: PlayniteSummary;
+  backup: string;
+}
+/** Bibliothèque de Playnite lue côté Rust, rien d'écrit. Sélecteur natif si elle n'est pas trouvée
+ * ou si `pick` ; `null` : annulé. */
+export const importPlaynite = (pick: boolean) => invoke<PlayniteSummary | null>("import_playnite", { pick });
+export const cancelPlaynite = () => invoke<void>("cancel_playnite");
+export const applyPlaynite = () => invoke<PlayniteDone>("apply_playnite");
+
 /** Morceau de texte d'une annonce ; `link` : numéro d'un lien Steam, ouvert par `openNews`. */
 export interface NewsSpan {
   text: string;

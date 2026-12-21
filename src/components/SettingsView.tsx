@@ -58,6 +58,7 @@ import { discordHelp } from "../lib/discord";
 import { DiagnosticPanel } from "./DiagnosticPanel";
 import { DataCopies } from "./DataCopies";
 import { DataPlace } from "./DataPlace";
+import { PlayniteImport } from "./PlayniteImport";
 import { previewOrigin, summaryText } from "../lib/transfer";
 import { LANGUAGE_SETTINGS, t, type LanguageSetting } from "../lib/i18n";
 
@@ -75,7 +76,7 @@ interface Props {
   update: UpdateInfo | null;
   onInstallUpdate: (info: UpdateInfo) => void;
   /** Données importées : bibliothèque relue (collections, statuts, jeux manuels…). */
-  onImported: (done: ImportDone) => void;
+  onImported: (done: Pick<ImportDone, "scan">) => void;
   /** « Signaler un problème », aussi en bas de la barre latérale. */
   onReport: () => void;
   onToast: (toast: { title: string; detail?: string; error?: boolean }) => void;
@@ -682,6 +683,7 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, upd
             </div>
             {preview && <p className="set__note">{confirmReplace ? tx.data.replaceNote : tx.data.mergeNote}</p>}
             {transferMsg && <p className={`set__msg ${transferMsg.error ? "is-error" : ""}`} role="status">{transferMsg.text}</p>}
+            <PlayniteImport onImported={onImported} onToast={onToast} />
           </section>
 
           <section className="set__group" aria-labelledby="set-about">
