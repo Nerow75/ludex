@@ -105,7 +105,7 @@ export default {
     launchAtStartup: "Start with Windows",
     launchAtStartupHelp: "Ludex starts hidden in the system tray.",
     keepInTray: "Keep Ludex in the system tray when closed",
-    keepInTrayHelp: "Playtime for Epic, Ubisoft, Rockstar, Xbox, Riot, Amazon Games and itch.io games keeps being tracked.",
+    keepInTrayHelp: "Your sessions keep being tracked, even when launched from a launcher or the desktop.",
   },
 
   saves: {
@@ -113,7 +113,7 @@ export default {
     folder: "Backup folder",
     changeFolder: "Change folder",
     auto: "Back up after every session",
-    autoHelp: "Games launched from Ludex, played for at least a minute. 5 backups kept per game.",
+    autoHelp: "Sessions of at least a minute, launched from Ludex or not, while Ludex is open. 5 backups kept per game.",
   },
 
   storage: {

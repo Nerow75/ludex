@@ -107,7 +107,7 @@ export default {
     launchAtStartup: "Lancer avec Windows",
     launchAtStartupHelp: "Ludex démarre caché dans la zone de notification.",
     keepInTray: "Garder Ludex dans la zone de notification à la fermeture",
-    keepInTrayHelp: "Le temps des jeux Epic, Ubisoft, Rockstar, Xbox, Riot, Amazon Games et itch.io continue d'être mesuré.",
+    keepInTrayHelp: "Tes parties continuent d'être suivies, même lancées depuis un launcher ou le Bureau.",
   },
 
   saves: {
@@ -115,7 +115,7 @@ export default {
     folder: "Dossier des copies",
     changeFolder: "Changer le dossier",
     auto: "Copier à la fin de chaque partie",
-    autoHelp: "Parties lancées depuis Ludex, d'une minute au moins. 5 copies gardées par jeu.",
+    autoHelp: "Parties d'une minute au moins, lancées depuis Ludex ou non, tant que Ludex est ouvert. 5 copies gardées par jeu.",
   },
 
   storage: {

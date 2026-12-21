@@ -1,4 +1,4 @@
-//! Performances pendant les parties lancées depuis Ludex.
+//! Performances pendant les parties suivies par Ludex, lancées d'ici ou non.
 //!
 //! Le fil des sessions (`session.rs`) relève déjà les processus toutes les 5 secondes. Pendant
 //! qu'un jeu tourne, le même relevé lit aussi le processeur et la mémoire de ses processus et de

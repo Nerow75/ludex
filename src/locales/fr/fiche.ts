@@ -66,8 +66,8 @@ export default {
   },
   playtime: {
     launcher: (launcher: string) => `Compté par ${launcher}, toutes sessions confondues`,
-    ludex: "Mesuré par Ludex, sur les parties lancées depuis Ludex",
-    none: "Ludex mesurera les parties lancées depuis Ludex",
+    ludex: "Mesuré par Ludex, sur les parties jouées quand il est ouvert",
+    none: "Ludex mesurera les parties jouées quand il est ouvert",
   },
   details: {
     developers: (list: string) => `Développement : ${list}`,
@@ -101,7 +101,7 @@ export default {
     loading: "Lecture de l'historique…",
     summary: (n: number, total: string) => {
       const s = n > 1 ? "s" : "";
-      return `${n} session${s} lancée${s} depuis Ludex, ${total} au total`;
+      return `${n} session${s} suivie${s} par Ludex, ${total} au total`;
     },
     label: (title: string) => `Sessions de ${title}`,
     merged: (date: string) => `${date}, plusieurs sessions`,
@@ -255,8 +255,8 @@ export default {
     installed: (memory: string) => ` sur ${memory} installés`,
     summary: (label: string, game: string, pc: string, scale: string) => `${label} : le jeu ${game} ; tout le PC ${pc}${scale}.`,
     headline: (n: number) => {
-      const what = n > 1 ? `des ${n} dernières parties lancées` : "de la dernière partie lancée";
-      return `Mesures ${what} depuis Ludex, toutes les 5 secondes : le jeu comparé à tout le PC.`;
+      const what = n > 1 ? `des ${n} dernières parties suivies` : "de la dernière partie suivie";
+      return `Mesures ${what} par Ludex, toutes les 5 secondes : le jeu comparé à tout le PC.`;
     },
     game: "Jeu",
     pc: "Tout le PC",
@@ -342,14 +342,14 @@ export default {
     closeGame: "Ferme le jeu avant de restaurer",
     backupNow: "Sauvegarder maintenant",
     copiesIn: "Copies dans",
-    autoOn: ", à la fin de chaque partie lancée depuis Ludex.",
+    autoOn: ", à la fin de chaque partie suivie par Ludex.",
     autoOff: ". Copie automatique désactivée.",
     // Page « Sauvegardes ».
     page: "Sauvegardes",
     count: (n: number) => (n === 0 ? "Aucune copie" : `${n} copie${n > 1 ? "s" : ""}`),
     changeDir: "Changer le dossier",
     kept: ", 5 gardées par jeu.",
-    auto: "Copier à la fin de chaque partie lancée depuis Ludex",
+    auto: "Copier à la fin de chaque partie suivie par Ludex",
     emptyTitle: "Aucune sauvegarde trouvée",
     emptyText: "Ludex cherche les sauvegardes de tes jeux grâce à la base communautaire Ludusavi.",
     nothingHere: "Rien sur ce PC",

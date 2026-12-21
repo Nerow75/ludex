@@ -34,7 +34,7 @@ export interface PlaytimeTotals {
   played: number;
   fromLauncher: number;
   fromLudex: number;
-  /** Jeux sans temps connu (launcher qui ne le donne pas, jamais lancé depuis Ludex). */
+  /** Jeux sans temps connu (launcher qui ne le donne pas, jamais suivi par Ludex). */
   unmeasured: number;
 }
 

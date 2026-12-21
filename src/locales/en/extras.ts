@@ -37,7 +37,7 @@ export default {
       quit: "Exit",
     },
     today: "Today",
-    todayTitle: "Games launched from Ludex",
+    todayTitle: "Sessions tracked by Ludex",
     played: (playtime: string) => `${playtime} played`,
     lastPlayed: (when: string) => `Played ${when}`,
     neverLaunched: "Never launched",

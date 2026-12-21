@@ -67,8 +67,8 @@ export default {
   },
   playtime: {
     launcher: (launcher: string) => `Counted by ${launcher}, all sessions included`,
-    ludex: "Tracked by Ludex, for games launched from Ludex",
-    none: "Ludex will track games launched from Ludex",
+    ludex: "Tracked by Ludex, for games played while it's open",
+    none: "Ludex will track games played while it's open",
   },
   details: {
     developers: (list: string) => `Developer: ${list}`,
@@ -100,7 +100,7 @@ export default {
   },
   sessions: {
     loading: "Loading history…",
-    summary: (n: number, total: string) => `${enNum(n)} session${s(n)} launched from Ludex, ${total} in total`,
+    summary: (n: number, total: string) => `${enNum(n)} session${s(n)} tracked by Ludex, ${total} in total`,
     label: (title: string) => `Sessions of ${title}`,
     merged: (date: string) => `${date}, several sessions`,
     older: (n: number) => `The ${enNum(n)} oldest are in its journal.`,
@@ -254,7 +254,7 @@ export default {
     summary: (label: string, game: string, pc: string, scale: string) => `${label}: game ${game}; whole PC ${pc}${scale}.`,
     headline: (n: number) => {
       const what = n > 1 ? `the last ${enNum(n)} sessions` : "the last session";
-      return `Measured during ${what} launched from Ludex, every 5 seconds: the game compared with the whole PC.`;
+      return `Measured during ${what} tracked by Ludex, every 5 seconds: the game compared with the whole PC.`;
     },
     game: "Game",
     pc: "Whole PC",
@@ -339,13 +339,13 @@ export default {
     closeGame: "Close the game before restoring",
     backupNow: "Back up now",
     copiesIn: "Backups in",
-    autoOn: ", after each session launched from Ludex.",
+    autoOn: ", after each session tracked by Ludex.",
     autoOff: ". Automatic backup off.",
     page: "Saves",
     count: (n: number) => (n === 0 ? "No backups" : `${enNum(n)} backup${s(n)}`),
     changeDir: "Change folder",
     kept: ", 5 kept per game.",
-    auto: "Back up after each session launched from Ludex",
+    auto: "Back up after each session tracked by Ludex",
     emptyTitle: "No saves found",
     emptyText: "Ludex finds your game saves using the Ludusavi community database.",
     nothingHere: "Nothing on this PC",

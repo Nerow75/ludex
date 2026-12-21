@@ -1,4 +1,4 @@
-//! Images par seconde pendant les parties lancées depuis Ludex.
+//! Images par seconde pendant les parties suivies par Ludex.
 //!
 //! Windows ne donne aucun compteur d'images par seconde. Comme PresentMon d'Intel (et la Game Bar,
 //! CapFrameX, FrameView…), Ludex écoute les événements ETW que Windows écrit à chaque image

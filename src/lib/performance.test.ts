@@ -147,8 +147,8 @@ describe("textes", () => {
   it("date et durée de la session, phrase d'en-tête", () => {
     expect(sessionDate(perf())).toBe("10 décembre 2020 à 14:23");
     expect(sessionLength(perf({ end: START + 4800 }))).toBe("1 h 20");
-    expect(perfHeadline([perf()])).toBe("Mesures de la dernière partie lancée depuis Ludex, toutes les 5 secondes : le jeu comparé à tout le PC.");
-    expect(perfHeadline([perf(), perf()])).toContain("Mesures des 2 dernières parties lancées");
+    expect(perfHeadline([perf()])).toBe("Mesures de la dernière partie suivie par Ludex, toutes les 5 secondes : le jeu comparé à tout le PC.");
+    expect(perfHeadline([perf(), perf()])).toContain("Mesures des 2 dernières parties suivies");
   });
 
   it("repère une session sans carte graphique et écarte les sessions vides", () => {
@@ -178,9 +178,9 @@ describe("textes en anglais", () => {
       "Memory: game 3.5 GB on average, 4 GB at peak; whole PC 16 GB on average, 20 GB at peak out of 64 GB installed.",
     );
     expect(perfHeadline([perf()])).toBe(
-      "Measured during the last session launched from Ludex, every 5 seconds: the game compared with the whole PC.",
+      "Measured during the last session tracked by Ludex, every 5 seconds: the game compared with the whole PC.",
     );
-    expect(perfHeadline([perf(), perf()])).toContain("during the last 2 sessions launched");
+    expect(perfHeadline([perf(), perf()])).toContain("during the last 2 sessions tracked");
   });
 
   it("écrit les images par seconde à l'anglaise", () => {

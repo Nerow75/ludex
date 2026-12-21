@@ -37,7 +37,7 @@ Ludex brings the games installed on your Windows PC into a single library, whate
 - Collections, by hand or automatic: pick criteria (genre, time to beat, play history, status, launcher, tag…) and the collection keeps itself up to date, for example "RPGs of 20 h or less, never launched".
 - "For you" home: tonight's game, games to resume, ideas by mood, backlog of games never started.
 - A page for every game: playtime, sessions, Steam and GOG achievements, screenshots, saves, system requirements compared with your PC, news, mods, performance.
-- Playtime measured by Ludex for launchers that don't keep it (Epic, Ubisoft, Riot, Xbox…), history, journal, weekly, monthly and yearly recap, stats.
+- Playtime measured by Ludex for launchers that don't keep it (Epic, Ubisoft, Riot, Xbox…), even for games launched outside Ludex while Ludex is open, history, journal, weekly, monthly and yearly recap, stats.
 - Automatic save backups at the end of a session (locations from the community Ludusavi database) and restore.
 - Couch mode for the TV, fully usable with a controller, search and filters included.
 - Quick search from anywhere (Alt+Space by default), tray icon, Jump List and desktop shortcuts.

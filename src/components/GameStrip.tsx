@@ -72,7 +72,7 @@ interface Props {
   game: Game;
   /** Position horizontale (px) du centre de la jaquette, pour la flèche. */
   notch: number;
-  /** Une session lancée depuis Ludex est en cours. */
+  /** Une session suivie par Ludex est en cours. */
   playing: boolean;
   onPlay: (game: Game) => void;
   onFavorite: (game: Game) => void;
@@ -443,7 +443,7 @@ function useHistory(id: string, playing: boolean): PastSession[] | null {
 export function lastSessionText(game: Game, last: PastSession | null): { text: string; title?: string } {
   const end = last ? last.start + last.secs : 0;
   const launcherDate = game.lastPlayed ?? 0;
-  // Joué depuis hors de Ludex (date du launcher bien plus récente) : la durée mesurée serait trompeuse.
+  // Joué depuis avec Ludex fermé (date du launcher bien plus récente) : la durée mesurée serait trompeuse.
   // Marge de 10 min : un launcher peut dater la partie de sa fermeture, après le dernier relevé de Ludex.
   if (!last || end + 600 < launcherDate) return { text: relativeTime(game.lastPlayed) };
   const title = last.launcher ? t.fiche.session.observed(PLATFORM_LABEL[game.platform]) : t.fiche.session.measured;
@@ -490,7 +490,7 @@ function useHasSaves(id: string, playing: boolean): boolean | null {
 }
 
 /**
- * Performances des dernières parties lancées depuis Ludex, lues à l'ouverture de la fiche (pour
+ * Performances des dernières parties suivies par Ludex, lues à l'ouverture de la fiche (pour
  * savoir s'il faut montrer l'onglet) et à la fin d'une partie. `null` : lecture.
  */
 function usePerformance(id: string, playing: boolean): SessionPerf[] | null {

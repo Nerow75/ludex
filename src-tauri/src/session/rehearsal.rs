@@ -16,6 +16,7 @@ const WAIT: Duration = Duration::from_secs(12);
 
 const FAST: Pace = Pace {
     poll: Duration::from_millis(500),
+    idle_poll: Duration::from_millis(500),
     max_step: Duration::from_secs(2),
     detect_timeout: Duration::from_secs(15),
     grace_early: Duration::from_secs(4),

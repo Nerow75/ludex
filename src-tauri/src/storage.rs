@@ -320,8 +320,8 @@ pub struct Candidate {
     pub bytes: u64,
     /// Dernier lancement (secondes Unix), `None` : jamais lancé.
     pub last_played: Option<u64>,
-    /// Le launcher note lui-même les lancements (Steam, GOG Galaxy). Sinon, seuls ceux faits
-    /// depuis Ludex sont connus : « jamais lancé » veut dire « jamais depuis Ludex ».
+    /// Le launcher note lui-même les lancements (Steam, GOG Galaxy). Sinon, seules les
+    /// parties suivies par Ludex sont connues : « jamais lancé » veut dire « jamais vu par Ludex ».
     pub launcher_dates: bool,
     /// Lecteur du jeu (« D: »).
     pub drive: Option<String>,

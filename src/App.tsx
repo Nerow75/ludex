@@ -222,7 +222,7 @@ export default function App() {
   /** Champ de la fiche à ouvrir dès qu'elle est affichée (Renommer, Nouvelle collection… du menu). */
   const [ficheEdit, setFicheEdit] = useState<{ id: string; kind: FicheEdit } | null>(null);
   const [ambient, setAmbient] = useState<string | null>(null);
-  /** Jeux lancés depuis Ludex dont un processus tourne. */
+  /** Jeux suivis par Ludex, lancés d'ici ou non, dont un processus tourne. */
   const [playing, setPlaying] = useState<ReadonlySet<string>>(() => new Set());
   const playingRef = useRef(playing);
   playingRef.current = playing;

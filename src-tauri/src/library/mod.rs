@@ -174,7 +174,7 @@ pub struct Game {
 pub enum PlaytimeSource {
     /// Chiffre lu dans les fichiers du launcher.
     Launcher,
-    /// Sessions mesurées par Ludex après un lancement depuis Ludex.
+    /// Sessions mesurées par Ludex, jeu lancé depuis Ludex ou non.
     Ludex,
 }
 
@@ -426,7 +426,7 @@ pub fn game_folders() -> Vec<PathBuf> {
 }
 
 pub use local::set_installing;
-pub use local::{is_move_leftover, path_id, MOVE_SUFFIXES};
+pub use local::{is_library_name, is_move_leftover, path_id, MOVE_SUFFIXES, NOT_GAME_DIR};
 
 pub use achievements::Achievement;
 

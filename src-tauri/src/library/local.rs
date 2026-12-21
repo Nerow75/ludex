@@ -54,7 +54,7 @@ fn subdirs(dir: &Path) -> Vec<PathBuf> {
 
 /// Un nom de dossier qui annonce une bibliothèque de jeux : « Jeux », « Games », « Jeux SSD », « My Games »…
 /// Les dossiers Xbox (`XboxGames`) sont lus par la source Xbox.
-fn is_library_name(name: &str) -> bool {
+pub fn is_library_name(name: &str) -> bool {
     let n = name.to_lowercase();
     !n.contains("xbox") && (n.split(|c: char| !c.is_alphanumeric()).any(|w| w == "jeux" || w == "jeu" || w == "games" || w == "game"))
 }
@@ -232,7 +232,7 @@ const LAUNCHER_APPS: &[&str] = &[
     "ankamalauncher", "hoyoplay", "unityhub", "contentmanager", "amazongames", "itch",
 ];
 /// Dossiers où l'exécutable du jeu ne se trouve jamais.
-const NOT_GAME_DIR: &[&str] = &[
+pub const NOT_GAME_DIR: &[&str] = &[
     "_redist", "redist", "_commonredist", "commonredist", "__installer", "installer_resources", "directx", "battleye",
     "easyanticheat", "eac", "prereq", "prerequisites", "support", "support64", "tools", "thirdparty", "dotnet", "vcredist",
 ];

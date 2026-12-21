@@ -10,12 +10,16 @@
 //! chaque relevé : au redémarrage de Ludex, une session dont le jeu tourne encore (même processus,
 //! démarré avant le dernier relevé) reprend ; sinon elle est close avec ce qui a été mesuré.
 //!
-//! Limites assumées : un jeu lancé hors de Ludex n'est pas mesuré ; le temps passé pendant que
-//! Ludex était fermé ne compte pas (écart de plus de `MAX_STEP` entre deux relevés).
+//! Un jeu ouvert hors de Ludex est suivi de la même façon : entre deux parties, les processus sont
+//! relevés toutes les 10 secondes et comparés aux dossiers de la bibliothèque (`outside.rs`).
+//!
+//! Limites assumées : le temps passé pendant que Ludex était fermé ne compte pas (écart de plus de
+//! `MAX_STEP` entre deux relevés) ; un jeu d'émulateur ouvert hors de Ludex n'est pas reconnu.
 
 use crate::history::{Journal, OpenSession, PastSession, SharedHistory};
 use crate::library::{Game, Platform};
 use crate::performance::{self, PcLoad, Probe, Recorder, SessionPerf, Store};
+use outside::Watched;
 use serde::Serialize;
 use std::collections::HashMap;
 use std::sync::mpsc::{self, RecvTimeoutError};
@@ -25,6 +29,8 @@ use sysinfo::{ProcessRefreshKind, ProcessesToUpdate, System, UpdateKind};
 
 /// Intervalle entre deux relevés des processus.
 const POLL: Duration = Duration::from_secs(5);
+/// Intervalle quand aucune partie n'est suivie : un jeu ouvert hors de Ludex perd au plus cette durée.
+const IDLE_POLL: Duration = Duration::from_secs(10);
 /// Écart maximal entre deux relevés compté comme du jeu : au-delà, le PC était en veille.
 const MAX_STEP: Duration = Duration::from_secs(20);
 /// Délai pour voir apparaître le jeu après le lancement : démarrage du launcher, mise à jour, connexion.
@@ -44,6 +50,7 @@ const FLUSH_EVERY: Duration = Duration::from_secs(60);
 #[derive(Clone, Copy, Debug)]
 struct Pace {
     poll: Duration,
+    idle_poll: Duration,
     max_step: Duration,
     detect_timeout: Duration,
     grace_early: Duration,
@@ -55,6 +62,7 @@ struct Pace {
 impl Pace {
     const REAL: Pace = Pace {
         poll: POLL,
+        idle_poll: IDLE_POLL,
         max_step: MAX_STEP,
         detect_timeout: DETECT_TIMEOUT,
         grace_early: GRACE_EARLY,
@@ -93,6 +101,8 @@ pub struct Update {
     pub start: Option<u64>,
     /// Session terminée et gardée dans l'historique (une minute au moins) : déclenche la copie des sauvegardes.
     pub finished: Option<PastSession>,
+    /// Jeu ouvert hors de Ludex.
+    pub outside: bool,
 }
 
 /// Heure actuelle en secondes Unix.
@@ -169,6 +179,7 @@ pub struct Session {
     reported: Option<Phase>,
     perf: Option<Recorder>,
     pid: Option<u32>,
+    outside: bool,
     pace: Pace,
 }
 
@@ -199,6 +210,7 @@ impl Session {
             reported: None,
             perf: None,
             pid: None,
+            outside: false,
             pace: Pace::REAL,
         }
     }
@@ -212,6 +224,11 @@ impl Session {
     pub fn with_pid(mut self, pid: Option<u32>) -> Self {
         self.pid = pid;
         self
+    }
+
+    /// Partie d'un jeu ouvert hors de Ludex, déjà en cours.
+    fn outside(game: &Watched, now: Instant) -> Self {
+        Session { outside: true, ..Session::new(&game.game_id, game.roots.clone(), game.record, now) }
     }
 
     pub fn resume(open: &OpenSession, now: Instant, now_unix: u64) -> Option<Session> {
@@ -233,6 +250,7 @@ impl Session {
             reported: None,
             perf: None,
             pid: open.pid,
+            outside: open.outside,
             pace: Pace::REAL,
         })
     }
@@ -251,8 +269,12 @@ impl Session {
         self.roots.iter().any(|root| exe.starts_with(root.as_str()))
     }
 
-    /// Le processus appartient-il au jeu ? Dossier du jeu, et processus lancé par Ludex s'il est connu.
+    /// Le processus appartient-il au jeu ? Dossier du jeu, et processus lancé par Ludex s'il est
+    /// connu. Jeu ouvert hors de Ludex : ses lanceurs et outils, parfois laissés ouverts, ne comptent pas.
     fn owns_proc(&self, p: &Proc) -> bool {
+        if self.outside {
+            return self.roots.iter().any(|root| p.exe.strip_prefix(root.as_str()).is_some_and(outside::may_be_game));
+        }
         self.owns(&p.exe) && self.pid.is_none_or(|pid| pid == p.pid)
     }
 
@@ -279,6 +301,7 @@ impl Session {
             played: self.played.as_secs(),
             credited: self.credited,
             pid: self.pid,
+            outside: self.outside,
         })
     }
 
@@ -321,10 +344,12 @@ impl Session {
         let installed = self.played >= self.pace.min_session;
         let phase = match self.last_seen {
             _ if seen => Phase::Running,
-            None if now.saturating_duration_since(self.started) > self.pace.detect_timeout => Phase::Ended,
+            // Vu juste avant hors de Ludex, déjà refermé : aucun lancement à attendre.
+            None if self.outside || now.saturating_duration_since(self.started) > self.pace.detect_timeout => Phase::Ended,
             None => Phase::Detecting,
             Some(last) => {
-                let grace = if installed { self.pace.grace } else { self.pace.grace_early };
+                // Hors de Ludex, pas de lanceur intermédiaire à couvrir : le jeu sera reconnu à son arrivée.
+                let grace = if installed || self.outside { self.pace.grace } else { self.pace.grace_early };
                 if now.saturating_duration_since(last) > grace {
                     Phase::Ended
                 } else if installed {
@@ -385,6 +410,10 @@ enum Msg {
     Start(Box<Session>),
     /// Reprendre les sessions ouvertes lors de l'exécution précédente de Ludex.
     Resume,
+    /// Bibliothèque relue : jeux à reconnaître quand ils sont ouverts hors de Ludex.
+    Watch(Vec<Watched>),
+    /// Jeu masqué ou ré-affiché.
+    Hidden(String, bool),
 }
 
 fn resume_open(journal: &Journal, pace: Pace, sessions: &mut Vec<Session>, finished: &mut Vec<PastSession>, updates: &mut Vec<Update>) {
@@ -399,13 +428,27 @@ fn resume_open(journal: &Journal, pace: Pace, sessions: &mut Vec<Session>, finis
             None => {
                 let (past, credit_secs) = close_stale(&open, pace.min_session);
                 finished.extend(past.clone());
-                updates.push(Update { game_id: open.game_id, phase: Phase::Ended, credit_secs, start: Some(open.start), finished: past });
+                updates.push(Update { game_id: open.game_id, phase: Phase::Ended, credit_secs, start: Some(open.start), finished: past, outside: open.outside });
             }
         }
     }
 }
 
-/// Fil de surveillance des sessions. Il dort tant qu'aucun jeu n'a été lancé.
+/// Commence à suivre les jeux de la bibliothèque ouverts hors de Ludex. Écartés : les processus d'une
+/// partie déjà suivie, et un jeu que Ludex vient de lancer (`phases`), dont la session arrive.
+fn follow_outside(sessions: &mut Vec<Session>, procs: &[Proc], watched: &[Watched], phases: &Mutex<HashMap<String, Phase>>, pace: Pace) {
+    let now = Instant::now();
+    let found = outside::running(procs, watched, |p| sessions.iter().any(|s| s.owns_proc(p)));
+    let fresh: Vec<Session> = found
+        .into_iter()
+        .filter(|w| !sessions.iter().any(|s| s.game_id == w.game_id) && !phases.lock().is_ok_and(|map| map.contains_key(&w.game_id)))
+        .map(|w| Session::outside(w, now).with_pace(pace))
+        .collect();
+    sessions.extend(fresh);
+}
+
+/// Fil de surveillance des sessions. Il dort tant que la bibliothèque est vide et qu'aucun jeu n'a
+/// été lancé ; sinon, entre deux parties, il cherche les jeux ouverts hors de Ludex.
 pub struct Tracker {
     tx: mpsc::Sender<Msg>,
     phases: Arc<Mutex<HashMap<String, Phase>>>,
@@ -427,16 +470,26 @@ impl Tracker {
         let store = perf.clone();
         let spawned = std::thread::Builder::new().name("ludex-sessions".into()).spawn(move || {
             let mut sessions: Vec<Session> = Vec::new();
+            let mut watched: Vec<Watched> = Vec::new();
             let mut probe: Option<Probe> = None;
+            // Processus connus entre deux parties : seuls les nouveaux sont ouverts à chaque relevé.
+            let mut idle: Option<System> = None;
             loop {
-                let incoming = if sessions.is_empty() {
-                    probe = None;
+                let watching = watched.iter().any(Watched::followed);
+                let incoming = if sessions.is_empty() && !watching {
+                    (probe, idle) = (None, None);
                     match rx.recv() {
                         Ok(m) => Some(m),
                         Err(_) => return,
                     }
                 } else {
-                    match rx.recv_timeout(pace.poll) {
+                    let wait = if sessions.is_empty() {
+                        probe = None;
+                        pace.idle_poll
+                    } else {
+                        pace.poll
+                    };
+                    match rx.recv_timeout(wait) {
                         Ok(m) => Some(m),
                         Err(RecvTimeoutError::Timeout) => None,
                         Err(RecvTimeoutError::Disconnected) => return,
@@ -447,13 +500,20 @@ impl Tracker {
                 match incoming {
                     Some(Msg::Start(s)) if !sessions.iter().any(|known| known.game_id == s.game_id) => sessions.push(*s),
                     Some(Msg::Resume) => resume_open(&journal, pace, &mut sessions, &mut finished, &mut updates),
+                    Some(Msg::Watch(list)) => watched = list,
+                    Some(Msg::Hidden(id, value)) => watched.iter_mut().filter(|w| w.game_id == id).for_each(|w| w.hidden = value),
                     _ => {}
                 }
 
+                if sessions.is_empty() && watched.iter().any(Watched::followed) {
+                    follow_outside(&mut sessions, &running_processes(&mut idle), &watched, &shared, pace);
+                }
                 if probe.is_none() && !sessions.is_empty() {
+                    idle = None;
                     probe = Probe::new();
                 }
                 let procs = probe.as_mut().map(Probe::processes).unwrap_or_default();
+                follow_outside(&mut sessions, &procs, &watched, &shared, pace);
                 let now = Instant::now();
                 let seen: Vec<bool> = sessions.iter_mut().map(|s| s.sees(&procs)).collect();
                 let pc = if seen.contains(&true) { probe.as_mut().and_then(Probe::pc) } else { None };
@@ -481,7 +541,7 @@ impl Tracker {
                                 map.insert(s.game_id.clone(), tick.phase);
                             }
                         }
-                        updates.push(Update { game_id: s.game_id.clone(), phase: tick.phase, credit_secs: tick.credit_secs, start: s.first_seen, finished: past });
+                        updates.push(Update { game_id: s.game_id.clone(), phase: tick.phase, credit_secs: tick.credit_secs, start: s.first_seen, finished: past, outside: s.outside });
                     }
                     tick.phase != Phase::Ended
                 });
@@ -507,6 +567,16 @@ impl Tracker {
     /// quand l'état de l'app est en place (le cumul de temps y est enregistré).
     pub fn resume(&self) {
         let _ = self.tx.send(Msg::Resume);
+    }
+
+    /// Bibliothèque relue : ses jeux seront suivis même ouverts hors de Ludex.
+    pub fn watch(&self, games: &[Game]) {
+        let _ = self.tx.send(Msg::Watch(outside::watch_list(games)));
+    }
+
+    /// Jeu masqué (plus suivi hors de Ludex) ou ré-affiché. Une partie en cours va à son terme.
+    pub fn set_hidden(&self, game_id: &str, value: bool) {
+        let _ = self.tx.send(Msg::Hidden(game_id.to_string(), value));
     }
 
     /// Sessions terminées d'un jeu, la plus récente d'abord.
@@ -588,6 +658,8 @@ pub fn game_running(game: &Game) -> bool {
     let session = Session::new(&game.id, roots, false, Instant::now());
     running_processes(&mut None).iter().any(|p| session.owns(&p.exe))
 }
+
+mod outside;
 
 #[cfg(all(test, windows))]
 mod rehearsal;

@@ -24,7 +24,7 @@ pub struct UserData {
     pub hidden: BTreeSet<String>,
     /// Outils (masqués par défaut) que l'utilisateur a choisi d'afficher.
     pub shown: BTreeSet<String>,
-    /// Dernier lancement depuis Ludex, en secondes Unix.
+    /// Dernier lancement connu de Ludex (depuis Ludex, ou partie suivie hors de Ludex), en secondes Unix.
     pub launched: BTreeMap<String, u64>,
     /// Temps de jeu mesuré par Ludex, en secondes, pour les jeux dont le launcher ne compte rien.
     pub playtime: BTreeMap<String, u64>,
@@ -391,6 +391,12 @@ impl UserData {
         let now = SystemTime::now().duration_since(UNIX_EPOCH).map(|d| d.as_secs()).unwrap_or(0);
         self.launched.insert(id.to_string(), now);
         now
+    }
+
+    /// Note une partie suivie hors de Ludex, commencée à `at` (secondes Unix). La date ne recule jamais.
+    pub fn record_outside(&mut self, id: &str, at: u64) {
+        let last = self.launched.entry(id.to_string()).or_insert(at);
+        *last = at.max(*last);
     }
 
     /// Ajoute une portion de session mesurée par Ludex.
@@ -1137,5 +1143,16 @@ mod tests {
         data.set_aliases("steam:1938090", Vec::new());
         data.set_genres("steam:431960", Vec::new());
         assert!(data.aliases.is_empty() && data.genres.is_empty());
+    }
+
+    #[test]
+    fn a_game_played_outside_becomes_recent_without_going_back() {
+        let mut data = UserData::default();
+        data.record_outside("epic:Sugar", 5_000);
+        data.record_outside("epic:Sugar", 3_000);
+        assert_eq!(data.launched["epic:Sugar"], 5_000);
+        let mut g = Game::new(Platform::Epic, "Sugar", "Rocket League", Launch::Uri(String::new()));
+        data.apply(&mut g);
+        assert_eq!(g.last_played, Some(5_000));
     }
 }

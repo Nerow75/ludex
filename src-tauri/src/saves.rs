@@ -693,7 +693,7 @@ impl Scope {
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
 pub enum Reason {
-    /// Fin d'une partie lancée depuis Ludex.
+    /// Fin d'une partie suivie par Ludex.
     Auto,
     /// « Sauvegarder maintenant ».
     Manual,

@@ -41,7 +41,7 @@ export default {
       quit: "Quitter",
     },
     today: "Aujourd'hui",
-    todayTitle: "Parties lancées depuis Ludex",
+    todayTitle: "Parties suivies par Ludex",
     played: (playtime: string) => `${playtime} de jeu`,
     lastPlayed: (when: string) => `Joué ${when}`,
     neverLaunched: "Jamais lancé",

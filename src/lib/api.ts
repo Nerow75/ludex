@@ -189,7 +189,7 @@ export interface ScanResult {
   partial: boolean;
 }
 
-/** Session d'un jeu lancé depuis Ludex. Le temps de jeu n'accompagne que les mises à jour du cumul. */
+/** Session d'un jeu suivi par Ludex, lancé d'ici ou non. Le temps de jeu n'accompagne que les mises à jour du cumul. */
 export interface SessionEvent {
   id: string;
   phase: SessionPhase;
@@ -263,7 +263,7 @@ export const setInCollection = (collection: string, id: string, value: boolean) 
   invoke<Collection[]>("set_in_collection", { collection, id, value });
 /** Sessions en cours, pour retrouver l'état « En jeu » au chargement. */
 export const gameSessions = () => invoke<SessionEvent[]>("game_sessions");
-/** Session terminée, mesurée par Ludex (parties lancées depuis Ludex, une minute au moins). */
+/** Session terminée, mesurée par Ludex (une minute au moins). */
 export interface PastSession {
   gameId: string;
   /** Début (secondes Unix). */
@@ -293,7 +293,7 @@ export interface PerfSeries {
   gamePoints: (number | null)[];
   pcPoints: (number | null)[];
 }
-/** Performances d'une partie lancée depuis Ludex. */
+/** Performances d'une partie suivie par Ludex. */
 export interface SessionPerf {
   /** Début de la session (secondes Unix), le même que dans l'historique. */
   start: number;

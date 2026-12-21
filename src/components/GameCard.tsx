@@ -15,7 +15,7 @@ interface Props {
   expanded: boolean;
   /** Information contextuelle sous le titre (dernière session, taille…). */
   meta: string;
-  /** Une session lancée depuis Ludex est en cours : remplace l'information sous le titre. */
+  /** Une session suivie par Ludex est en cours : remplace l'information sous le titre. */
   playing: boolean;
   onSelect: (game: Game) => void;
   onPlay: (game: Game) => void;

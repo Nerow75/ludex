@@ -61,6 +61,9 @@ pub struct OpenSession {
     /// Processus lancé par Ludex (jeu d'émulateur), absent sinon et dans les fichiers d'avant.
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub pid: Option<u32>,
+    /// Jeu ouvert hors de Ludex : reconnaissance plus stricte de ses processus (`session/outside.rs`).
+    #[serde(default, skip_serializing_if = "std::ops::Not::not")]
+    pub outside: bool,
 }
 
 #[derive(Debug, Default, Serialize, Deserialize)]
@@ -335,6 +338,7 @@ mod tests {
             played: 600,
             credited: 600,
             pid: None,
+            outside: false,
         };
         journal.save_open(std::slice::from_ref(&open));
         assert_eq!(Journal::open(&dir).load_open(), vec![open]);

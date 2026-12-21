@@ -85,7 +85,7 @@ struct AppState {
     games: Mutex<Vec<Game>>,
     data: Mutex<UserData>,
     data_path: PathBuf,
-    /// Sessions de jeu lancées depuis Ludex.
+    /// Parties suivies par Ludex, lancées d'ici ou non.
     tracker: Tracker,
     /// Jaquettes retrouvées sur la boutique Steam pour les jeux qui n'en ont pas.
     art: Mutex<art::ArtCache>,
@@ -1177,9 +1177,17 @@ fn on_session_update<R: Runtime>(app: &tauri::AppHandle<R>, update: session::Upd
         let (app, id) = (app.clone(), update.game_id.clone());
         std::thread::spawn(move || auto_backup(&app, &id));
     }
-    // Statut Discord : message au fil `ludex-discord`, jamais d'attente ici.
-    if let Some(presence) = app.try_state::<discord::Presence>() {
+    // Statut Discord : message au fil `ludex-discord`, jamais d'attente ici. Seulement les jeux
+    // lancés depuis Ludex, comme l'annonce le réglage.
+    if !update.outside
+        && let Some(presence) = app.try_state::<discord::Presence>() {
         presence.session(&update.game_id, update.phase, update.start);
+    }
+    // Partie ouverte hors de Ludex : le jeu passe quand même dans les récents.
+    if update.outside
+        && let Some(past) = &update.finished
+    {
+        note_outside(app, past);
     }
     let mut event = SessionEvent { id: update.game_id, phase: update.phase, playtime_minutes: None, playtime_source: None };
     if update.credit_secs > 0
@@ -1201,6 +1209,23 @@ fn on_session_update<R: Runtime>(app: &tauri::AppHandle<R>, update: session::Upd
     let _ = app.emit(SESSION_EVENT, event);
 }
 
+/// Date une partie ouverte hors de Ludex, comme le fait `launch` pour les autres.
+fn note_outside<R: Runtime>(app: &AppHandle<R>, past: &history::PastSession) {
+    let Some(state) = app.try_state::<AppState>() else { return };
+    if let Ok(mut data) = lock(&state.data) {
+        data.record_outside(&past.game_id, past.start);
+        if let Err(e) = data.save(&state.data_path) {
+            log::error!("Date de la partie non enregistrée : {e}");
+        }
+        if let Ok(mut games) = lock(&state.games)
+            && let Some(g) = games.iter_mut().find(|g| g.id == past.game_id)
+        {
+            data.apply(g);
+        }
+    }
+    refresh_tray(app, false);
+}
+
 /// Sessions en cours, pour retrouver l'état « En jeu » après un rechargement de l'interface.
 #[tauri::command]
 fn game_sessions(state: State<'_, AppState>) -> Vec<SessionEvent> {
@@ -1218,7 +1243,7 @@ fn game_history(state: State<'_, AppState>, id: String) -> Vec<history::PastSess
     state.tracker.history(&id)
 }
 
-/// Performances des dernières parties d'un jeu lancées depuis Ludex (processeur, mémoire, carte
+/// Performances des dernières parties d'un jeu suivies par Ludex (processeur, mémoire, carte
 /// graphique), la plus récente d'abord. Lues en mémoire, rien n'est relevé ici.
 #[tauri::command]
 fn game_performance(state: State<'_, AppState>, id: String) -> Vec<performance::SessionPerf> {
@@ -1401,6 +1426,9 @@ fn store(state: &AppState, result: &mut ScanResult) -> Result<watch::Changes, St
     let changes = watch::changes(&games, &result.games);
     *games = result.games.clone();
     *lock(&state.originals)? = originals;
+    drop(games);
+    // Jeux reconnus aussi quand ils sont ouverts hors de Ludex.
+    state.tracker.watch(&result.games);
     Ok(changes)
 }
 
@@ -1575,6 +1603,8 @@ fn set_favorite(state: State<'_, AppState>, id: String, value: bool) -> Result<(
 #[tauri::command]
 fn set_hidden(app: AppHandle, state: State<'_, AppState>, id: String, value: bool) -> Result<(), String> {
     update_data(&state, &id, |data, game| data.set_hidden(game, value))?;
+    // Un jeu masqué n'est plus suivi quand il est ouvert hors de Ludex.
+    state.tracker.set_hidden(&id, value);
     // Un jeu masqué quitte les récents du menu de la zone de notification.
     refresh_tray(&app, false);
     Ok(())
