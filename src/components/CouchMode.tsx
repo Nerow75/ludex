@@ -5,14 +5,16 @@ import { useEffect, useMemo, useRef, useState, type MutableRefObject } from "rea
 import { PLATFORM_LABEL, recap, type Game } from "../lib/api";
 import { ambientFromImage, titleColor } from "../lib/color";
 import { couchKey, couchKeyAction, couchRows, initialFocus, stepRow, todaySecs, type CouchAction } from "../lib/couch";
+import { couchTyped } from "../lib/couchSearch";
 import { formatAchievements, formatClock, formatDuration, formatPlaytime, genreLabel, installBadge, relativeTime, releaseYear } from "../lib/format";
 import { t, useLang } from "../lib/i18n";
 import { spatialNext } from "../lib/spatial";
 import { Art, Logo } from "./Art";
 import { CouchFx, useCouchBackdrop } from "./CouchBackdrop";
-import { Cover } from "./Cover";
+import { CouchCard } from "./CouchCard";
+import { CouchSearch, type CouchSearchControl } from "./CouchSearch";
 import { lastSessionText, storyLeft, useLastSession } from "./GameStrip";
-import { CloseIcon, LudexMark, PlayIcon, StarIcon } from "./Icons";
+import { CloseIcon, LudexMark, PlayIcon, SearchIcon, StarIcon } from "./Icons";
 
 interface Props {
   games: Game[];
@@ -41,6 +43,11 @@ export default function CouchMode({ games, playing, pad, onPlay, onFavorite, onE
   const byId = useMemo(() => new Map(games.map((g) => [g.id, g])), [games]);
   const [focusKey, setFocusKey] = useState<string | null>(() => initialFocus(rows, games, playing));
   const [ficheId, setFicheId] = useState<string | null>(null);
+  /** Recherche ouverte, avec la lettre qui l'a ouverte ; `null` : les rangées. */
+  const [search, setSearch] = useState<string | null>(null);
+  /** Jeu choisi dans la recherche, montré en fond. */
+  const [found, setFound] = useState<Game | null>(null);
+  const searchControl = useRef<CouchSearchControl | null>(null);
   const root = useRef<HTMLDivElement>(null);
   const shelves = useRef<HTMLDivElement>(null);
 
@@ -63,7 +70,7 @@ export default function CouchMode({ games, playing, pad, onPlay, onFavorite, onE
   // Couches numérotées : revenir au jeu d'avant refait le fondu au lieu de déplacer l'ancienne couche.
   const [backdrop, setBackdrop] = useState<{ game: Game; n: number }[]>(() => (game ? [{ game, n: 0 }] : []));
   const [ambient, setAmbient] = useState<string | null>(null);
-  const shown = fiche ?? game;
+  const shown = fiche ?? found ?? game;
   useEffect(() => {
     if (!shown) return;
     let alive = true;
@@ -87,7 +94,7 @@ export default function CouchMode({ games, playing, pad, onPlay, onFavorite, onE
 
   // Focus réel sur la jaquette choisie, rangée remontée en haut de la zone, jaquette gardée visible.
   useEffect(() => {
-    if (fiche || !current) return;
+    if (fiche || search !== null || !current) return;
     const el = root.current?.querySelector<HTMLElement>(`[data-key="${CSS.escape(couchKey(current.row, current.game.id))}"]`);
     if (!el) return;
     el.focus({ preventScroll: true });
@@ -107,7 +114,7 @@ export default function CouchMode({ games, playing, pad, onPlay, onFavorite, onE
       const top = row.offsetTop - (parseFloat(getComputedStyle(area).paddingTop) || 0);
       if (Math.abs(area.scrollTop - top) > 1) area.scrollTo({ top, behavior });
     }
-  }, [current?.row, current?.game.id, fiche, rows]);
+  }, [current?.row, current?.game.id, fiche, search, rows]);
 
   // Fiche : Jouer a le focus à l'ouverture ; fermée, le focus revient à la jaquette (effet ci-dessus).
   useEffect(() => {
@@ -145,6 +152,8 @@ export default function CouchMode({ games, playing, pad, onPlay, onFavorite, onE
       }
     }
     if (a === "fullscreen") return onFullscreen();
+    if (search !== null && a !== "exit") return searchControl.current?.act(a);
+    if (a === "search") return setSearch("");
     if (!current) return a === "back" || a === "exit" ? onExit() : undefined;
     const from = root.current?.querySelector<HTMLElement>(`[data-key="${CSS.escape(couchKey(current.row, current.game.id))}"]`);
     const rowIndex = rows.findIndex((r) => r.id === current.row);
@@ -178,13 +187,26 @@ export default function CouchMode({ games, playing, pad, onPlay, onFavorite, onE
   };
   const actRef = useRef(act);
   actRef.current = act;
+  /** Touche écrite : dans la recherche, ou une lettre qui l'ouvre depuis les rangées. */
+  const typed = (e: KeyboardEvent): boolean => {
+    if (fiche) return false;
+    if (search !== null) return searchControl.current?.key(e) ?? false;
+    const letter = couchTyped(e);
+    if (letter) setSearch(letter);
+    return letter !== null;
+  };
+  const typedRef = useRef(typed);
+  typedRef.current = typed;
 
   // Manette (par App) et clavier : toutes les touches s'arrêtent ici (phase de capture), aucun
-  // raccourci de la bibliothèque derrière, taper ne remplit pas la recherche.
+  // raccourci de la bibliothèque derrière, taper ouvre la recherche du mode.
   useEffect(() => {
     control.current = (a) => actRef.current(a);
     const onKey = (e: KeyboardEvent) => {
       e.stopPropagation();
+      // Écran de lancement par-dessus : la touche qui le ferme ne fait rien d'autre.
+      if (document.documentElement.classList.contains("has-launch")) return;
+      if (typedRef.current(e)) return e.preventDefault();
       const a = couchKeyAction(e);
       if (a) {
         e.preventDefault();
@@ -220,14 +242,33 @@ export default function CouchMode({ games, playing, pad, onPlay, onFavorite, onE
       <header className="couch__top">
         <span className="couch__brand"><LudexMark size={28} />Ludex</span>
         <TopInfo playing={playing} />
+        {search === null && !fiche && (
+          <button type="button" className="couch__quit" tabIndex={-1} onClick={() => setSearch("")} aria-label={t.extras.couch.search.open} title={t.extras.couch.search.openTitle}>
+            <SearchIcon />
+          </button>
+        )}
         <button type="button" className="couch__quit" tabIndex={-1} onClick={onExit} aria-label={t.extras.couch.quit} title={t.extras.couch.quitTitle}>
           <CloseIcon />
         </button>
       </header>
 
-      {fiche ? (
-        <CouchFiche game={fiche} live={playing.has(fiche.id)} onPlay={onPlay} onFavorite={onFavorite} />
-      ) : (
+      {search !== null && (
+        <CouchSearch
+          games={games}
+          playing={playing}
+          pad={pad}
+          initial={search}
+          hidden={fiche !== null}
+          onPlay={onPlay}
+          onFiche={(g) => setFicheId(g.id)}
+          onFavorite={onFavorite}
+          onChosen={setFound}
+          onClose={() => setSearch(null)}
+          control={searchControl}
+        />
+      )}
+      {fiche && <CouchFiche game={fiche} live={playing.has(fiche.id)} onPlay={onPlay} onFavorite={onFavorite} />}
+      {!fiche && search === null && (
         <>
           <section className="couch__info" aria-live="polite">{game && <GameInfo game={game} live={playing.has(game.id)} />}</section>
           <div className="couch__shelves" ref={shelves}>
@@ -241,20 +282,15 @@ export default function CouchMode({ games, playing, pad, onPlay, onFavorite, onE
                     const on = current?.row === row.id && current.game.id === g.id;
                     return (
                       <li key={g.id}>
-                        <button
-                          type="button"
-                          className={`couch__card ${on ? "is-focus" : ""}`}
-                          data-key={key}
-                          data-game={g.id}
-                          tabIndex={on ? 0 : -1}
-                          aria-label={g.title}
-                          // Souris facultative : un clic choisit, un second ouvre la fiche, double clic = jouer.
-                          onClick={() => (on ? setFicheId(g.id) : setFocusKey(key))}
-                          onDoubleClick={() => onPlay(g)}
-                        >
-                          <Cover game={g} progress />
-                          {playing.has(g.id) && <span className="couch__live live">{t.extras.couch.inGame}</span>}
-                        </button>
+                        <CouchCard
+                          game={g}
+                          id={key}
+                          on={on}
+                          live={playing.has(g.id)}
+                          onChoose={() => setFocusKey(key)}
+                          onFiche={() => setFicheId(g.id)}
+                          onPlay={onPlay}
+                        />
                       </li>
                     );
                   })}
@@ -265,13 +301,14 @@ export default function CouchMode({ games, playing, pad, onPlay, onFavorite, onE
         </>
       )}
 
-      <footer className="couch__keys" aria-hidden>
+      {(fiche || search === null) && <footer className="couch__keys" aria-hidden>
         {pad ? (
           <>
             <span><kbd className="pad">A</kbd> {fiche ? hints.confirm : hints.play}</span>
             <span><kbd className="pad">X</kbd> {fiche ? hints.closeFiche : hints.fiche}</span>
             <span><kbd className="pad">Y</kbd> {hints.favorite}</span>
             {!fiche && <span><kbd>LB</kbd><kbd>RB</kbd> {hints.row}</span>}
+            {!fiche && <span><kbd>{t.app.key.view}</kbd> {hints.search}</span>}
             <span><kbd className="pad">B</kbd> {fiche ? hints.back : hints.quit}</span>
           </>
         ) : (
@@ -280,10 +317,11 @@ export default function CouchMode({ games, playing, pad, onPlay, onFavorite, onE
             <span><kbd>{keys.space}</kbd> {fiche ? hints.closeFiche : hints.fiche}</span>
             <span><kbd>Ctrl</kbd><kbd>D</kbd> {hints.favorite}</span>
             {!fiche && <span><kbd>{keys.pageUp}</kbd><kbd>{keys.pageDown}</kbd> {hints.row}</span>}
+            {!fiche && <span><kbd>A</kbd>…<kbd>Z</kbd> {hints.search}</span>}
             <span><kbd>{keys.esc}</kbd> {fiche ? hints.back : hints.quit}</span>
           </>
         )}
-      </footer>
+      </footer>}
     </div>
   );
 }

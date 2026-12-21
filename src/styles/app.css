@@ -1626,6 +1626,60 @@ button.jgame__head:hover, button.jgame__head:focus-visible { background: var(--l
 }
 .couch__empty { padding: 0 var(--couch-gutter); color: var(--lx-text-2); }
 
+/* Recherche : clavier à l'écran et filtres à gauche, jeux à droite. Le fond s'assombrit derrière la grille. */
+.couch:has(.couch__search:not([hidden])) .couch__backdrop::after { background: color-mix(in srgb, var(--lx-bg) 86%, transparent); }
+.couch__search {
+  grid-row: 2 / 4; min-height: 0; display: grid; grid-template-columns: clamp(300px, 25vw, 760px) minmax(0, 1fr); gap: clamp(20px, 2.4vw, 64px);
+  padding: clamp(12px, 2.4vh, 40px) var(--couch-gutter) 0; animation: fade-in var(--lx-dur-3) var(--lx-ease);
+}
+.couch__search[hidden] { display: none; }
+.couch__search h2 { display: flex; align-items: baseline; gap: var(--lx-space-3); font-size: 1.3em; font-weight: var(--lx-weight-medium); }
+.couch__search h2 em { font-style: normal; font-size: .7em; font-family: var(--lx-font-mono); color: var(--lx-text-3); }
+.couch__panel { min-height: 0; display: flex; flex-direction: column; }
+/* Marges : place pour le contour du focus dans une zone qui défile. */
+.couch__pane {
+  position: relative; min-height: 0; display: flex; flex-direction: column; gap: clamp(10px, 1.8vh, 32px); overflow-y: auto; scrollbar-width: none;
+  padding: var(--lx-space-2); margin: clamp(2px, 1vh, 20px) calc(-1 * var(--lx-space-2)) 0;
+}
+.couch__field {
+  flex: none; display: flex; align-items: center; gap: var(--lx-space-3); height: clamp(44px, 6.4vh, 112px); padding: 0 1em;
+  border-radius: var(--lx-radius-l); background: var(--lx-surface); font-size: 1.2em; font-weight: var(--lx-weight-medium);
+}
+.couch__field svg { flex: none; width: 1.1em; height: 1.1em; color: var(--lx-text-2); }
+/* Texte plus long que le champ : la fin reste visible. */
+.couch__field span { min-width: 0; overflow: hidden; white-space: pre; display: flex; justify-content: flex-end; }
+.couch__field.is-empty { color: var(--lx-text-2); font-weight: var(--lx-weight-regular); }
+.couch__field.is-empty span { display: block; text-overflow: ellipsis; }
+.couch__letters { flex: none; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: clamp(4px, .45vw, 12px); }
+.couch__filters, .couch__choices { flex: none; display: flex; flex-direction: column; gap: clamp(4px, .45vw, 12px); }
+.couch__key {
+  min-width: 0; height: clamp(34px, 5vh, 88px); padding: 0; border: 0; border-radius: var(--lx-radius-m); background: color-mix(in srgb, var(--lx-surface) 82%, transparent);
+  color: var(--lx-text); font-size: 1em; font-weight: var(--lx-weight-medium); outline: 3px solid transparent; outline-offset: 2px;
+  transition: outline-color var(--lx-dur-1) var(--lx-ease), background-color var(--lx-dur-1) var(--lx-ease);
+}
+.couch__key:hover { background: var(--lx-surface-2); }
+.couch__key:is(.is-focus, :focus-visible) { background: var(--lx-surface-2); outline-color: var(--lx-ambient); }
+.couch__key:active { transform: scale(.98); }
+.couch__key--wide { grid-column: span 2; font-size: .9em; }
+.couch__key--row { display: flex; align-items: center; gap: var(--lx-space-3); padding: 0 1em; text-align: left; }
+.couch__key--row span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.couch__key--row em { font-style: normal; font-family: var(--lx-font-mono); font-size: .85em; color: var(--lx-text-2); }
+.couch__key--row b { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: var(--lx-weight-regular); color: var(--lx-text-2); }
+.couch__key--row svg { flex: none; width: .9em; height: .9em; color: var(--lx-text-3); }
+.couch__key--row.is-set b { font-weight: var(--lx-weight-strong); color: var(--lx-text); }
+.couch__key[aria-pressed="true"] { background: var(--lx-accent-soft); color: var(--lx-text); }
+.couch__found { min-width: 0; min-height: 0; display: grid; grid-template-rows: auto auto minmax(0, 1fr); }
+.couch__chosen { display: flex; align-items: baseline; gap: var(--lx-space-4); min-height: calc(1lh + var(--lx-space-1)); padding-top: var(--lx-space-1); color: var(--lx-text-2); white-space: nowrap; }
+.couch__chosen b { min-width: 0; overflow: hidden; text-overflow: ellipsis; font-weight: var(--lx-weight-medium); color: var(--lx-text); }
+.couch__grid {
+  position: relative; list-style: none; margin: 0 calc(-1 * var(--lx-space-3)); padding: var(--lx-space-3);
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(var(--couch-cover), 1fr)); align-content: start; gap: clamp(16px, 1.3vw, 32px);
+  overflow-y: auto; scrollbar-width: none; overscroll-behavior: contain;
+}
+.couch__grid .couch__card { width: 100%; }
+.couch__none { padding-top: clamp(24px, 8vh, 120px); display: flex; flex-direction: column; gap: var(--lx-space-2); font-size: 1.15em; }
+.couch__none p + p { font-size: .87em; color: var(--lx-text-2); }
+
 .couch__fiche {
   grid-row: 2 / 4; align-self: end; display: flex; flex-direction: column; gap: clamp(16px, 2.2vh, 32px);
   max-width: min(64vw, 1300px); padding: 0 var(--couch-gutter) clamp(24px, 5vh, 96px);
@@ -2106,6 +2160,8 @@ button.diag__head:hover { border-color: var(--lx-border); }
 [data-theme="contrast"] :is(.tonight__acts, .couch__acts) .btn-ghost,
 [data-theme="contrast"] :is(.strip__acts .btn-icon, .strip__close, .couch__live) { background: var(--lx-bg); }
 [data-theme="contrast"] .couch__stats > div { background: var(--lx-surface); border: 1px solid var(--lx-border); }
+[data-theme="contrast"] :is(.couch__key, .couch__field) { border: 1px solid var(--lx-border); }
+[data-theme="contrast"] .couch__key[aria-pressed="true"] { border-color: var(--lx-accent); }
 [data-theme="contrast"] .couch__card { filter: none; }
 
 /* ---------- Contraste de Windows (couleurs forcées) ----------
@@ -2121,7 +2177,7 @@ button.diag__head:hover { border-color: var(--lx-border); }
     outline: 2px solid Highlight; outline-offset: -2px;
   }
   .chip[aria-pressed="true"] { border-color: Highlight; border-width: 2px; }
-  .card.is-sel .cover, .couch__card.is-focus { outline-color: Highlight; }
+  .card.is-sel .cover, .couch__card.is-focus, .couch__key.is-focus { outline-color: Highlight; }
   .launch__line::after { background: Highlight; }
   .switch { border-color: CanvasText; }
   .switch span { background: CanvasText; }
