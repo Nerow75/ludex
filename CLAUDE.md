@@ -83,4 +83,4 @@ Chaque fichier garde les règles et les choix de son domaine. Un renvoi « voir 
 | publies une version, touches à l'installeur, aux mises à jour ou à la signature | `docs/claude/publication.md` |
 | reprends une fonctionnalité existante : ce qui a été testé, jamais vu à l'écran, et ses limites connues (chercher son nom, ne pas lire en entier) | `docs/claude/historique.md`, `docs/claude/historique-2.md`, `docs/claude/historique-3.md` |
 
-Idées et tâches : projet Ludex du tableau « Tâches NRW » (https://claude.ai/artifact/LLukjvgWpKWsVhMMez4a8t).
+Tâches : projet Ludex du « Task board » (https://claude.ai/artifact/9Rzqv9bABa3Lop7dqCEbmu), commun aux deux postes. Idées non décidées : ancien tableau « Tâches NRW » (https://claude.ai/artifact/LLukjvgWpKWsVhMMez4a8t).
