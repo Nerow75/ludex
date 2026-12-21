@@ -181,14 +181,12 @@ pub fn uninstall_entries(reg: &impl Registry) -> Vec<UninstallEntry> {
         .collect()
 }
 
-/// Exécutable d'une ligne de commande, sans vérifier qu'il existe : texte entre guillemets, sinon
-/// jusqu'au premier `.exe` suivi d'un espace ou de la fin.
 fn command_exe(text: &str) -> Option<String> {
     let text = text.trim();
     if let Some(rest) = text.strip_prefix('"') {
         return rest.split('"').next().map(str::to_string);
     }
-    let lower = text.to_lowercase();
+    let lower = text.to_ascii_lowercase();
     lower
         .match_indices(".exe")
         .map(|(i, _)| i + 4)
@@ -255,10 +253,6 @@ fn on_local_drive(p: &str) -> bool {
     b.len() > 3 && b[0].is_ascii_alphabetic() && b[1] == b':' && b[2] == b'\\'
 }
 
-/// Découpe une `UninstallString` : exécutable (entre guillemets, `MsiExec.exe` sans dossier, ou
-/// chemin sans guillemets jusqu'au premier `.exe` qui existe) et arguments. Refuse un chemin
-/// relatif ou réseau, un fichier absent, autre chose qu'un `.exe` et les interpréteurs.
-/// `system` : dossier `System32` ; `is_file` : test d'existence (faux dossiers dans les tests).
 pub fn parse_command(text: &str, system: &Path, is_file: impl Fn(&Path) -> bool) -> Result<Command, String> {
     let text = text.trim();
     if text.is_empty() {
@@ -275,7 +269,7 @@ pub fn parse_command(text: &str, system: &Path, is_file: impl Fn(&Path) -> bool)
         if first.eq_ignore_ascii_case("msiexec") || first.eq_ignore_ascii_case("msiexec.exe") {
             (system.join("msiexec.exe").to_string_lossy().into_owned(), &text[first.len()..])
         } else {
-            let lower = text.to_lowercase();
+            let lower = text.to_ascii_lowercase();
             let ends: Vec<usize> = lower
                 .match_indices(".exe")
                 .map(|(i, _)| i + 4)
@@ -829,6 +823,16 @@ mod tests {
         let _ = fs::remove_dir_all(&dir);
         fs::create_dir_all(&dir).unwrap();
         dir
+    }
+
+    #[test]
+    fn unquoted_commands_keep_non_latin_user_folders() {
+        for user in ["İbrahim", "Éloïse d'Été", "山田 太郎", "Ⱥⱥ"] {
+            let exe = format!(r"C:\Users\{user}\AppData\Local\Jeu\unins000.exe");
+            assert_eq!(command_exe(&exe).as_deref(), Some(exe.as_str()));
+            let cmd = parse_command(&format!("{exe} /S"), Path::new(r"C:\Windows\System32"), |p| p == Path::new(&exe)).unwrap();
+            assert_eq!((cmd.exe, cmd.args.as_str()), (PathBuf::from(&exe), "/S"));
+        }
     }
 
     #[test]
