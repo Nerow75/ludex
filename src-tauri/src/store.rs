@@ -10,7 +10,8 @@ use crate::library::manual::{self, Custom, ManualGame};
 use crate::library::{Game, Platform, PlaytimeSource};
 use serde::{Deserialize, Deserializer, Serialize};
 use std::collections::{BTreeMap, BTreeSet};
-use std::fs;
+use std::fs::{self, File};
+use std::io::{self, Write};
 use std::path::{Path, PathBuf};
 use std::time::{SystemTime, UNIX_EPOCH};
 
@@ -266,22 +267,58 @@ impl Default for Settings {
     }
 }
 
+fn write_synced(path: &Path, bytes: &[u8]) -> io::Result<()> {
+    let mut file = File::create(path)?;
+    file.write_all(bytes)?;
+    file.sync_all()
+}
+
+fn keep_unreadable(path: &Path, bytes: &[u8]) -> io::Result<PathBuf> {
+    let stem = path.file_stem().unwrap_or_default().to_string_lossy();
+    let mut copy = path.with_file_name(format!("{stem}.illisible.json"));
+    let mut n = 1;
+    while copy.exists() {
+        if fs::read(&copy).is_ok_and(|kept| kept == bytes) {
+            return Ok(copy);
+        }
+        n += 1;
+        copy = path.with_file_name(format!("{stem}.illisible-{n}.json"));
+    }
+    write_synced(&copy, bytes)?;
+    Ok(copy)
+}
+
 impl UserData {
     pub fn load(path: &Path) -> Self {
-        fs::read_to_string(path)
-            .ok()
-            .and_then(|text| serde_json::from_str(&text).ok())
-            .unwrap_or_default()
+        let bytes = match fs::read(path) {
+            Ok(bytes) => bytes,
+            Err(e) => {
+                if e.kind() != io::ErrorKind::NotFound {
+                    log::error!("Préférences impossibles à lire : {e}");
+                }
+                return Self::default();
+            }
+        };
+        if bytes.trim_ascii().is_empty() {
+            return Self::default();
+        }
+        serde_json::from_slice(&bytes).unwrap_or_else(|e| {
+            let place = format!("ligne {}, colonne {}", e.line(), e.column());
+            match keep_unreadable(path, &bytes) {
+                Ok(copy) => log::error!("Préférences illisibles ({place}), copie gardée : {}", copy.display()),
+                Err(e) => log::error!("Préférences illisibles ({place}), copie impossible : {e}"),
+            }
+            Self::default()
+        })
     }
 
-    /// Écrit dans un fichier temporaire puis le renomme : jamais de fichier à moitié écrit.
     pub fn save(&self, path: &Path) -> Result<(), String> {
         if let Some(dir) = path.parent() {
             fs::create_dir_all(dir).map_err(|e| tr!("Dossier de données inaccessible : {e}", "Data folder unreachable: {e}"))?;
         }
         let text = serde_json::to_string_pretty(self).map_err(|e| e.to_string())?;
         let tmp = path.with_extension("json.tmp");
-        fs::write(&tmp, text).map_err(|e| tr!("Enregistrement impossible : {e}", "Couldn't save: {e}"))?;
+        write_synced(&tmp, text.as_bytes()).map_err(|e| tr!("Enregistrement impossible : {e}", "Couldn't save: {e}"))?;
         fs::rename(&tmp, path).map_err(|e| tr!("Enregistrement impossible : {e}", "Couldn't save: {e}"))
     }
 
@@ -548,6 +585,65 @@ mod tests {
         let mut g = Game::new(Platform::Steam, id, "Jeu", Launch::Uri(String::new()));
         g.is_tool = tool;
         g
+    }
+
+    const FOLDERS: [&str; 4] = ["Éloïse d'Été", "Jean Dupont", "山田 太郎", "İbrahim Şahin"];
+
+    fn temp(name: &str) -> PathBuf {
+        let dir = std::env::temp_dir().join(format!("ludex-store-{}-{name}", std::process::id()));
+        let _ = fs::remove_dir_all(&dir);
+        dir
+    }
+
+    fn files(dir: &Path) -> Vec<String> {
+        let mut names: Vec<String> = fs::read_dir(dir).unwrap().flatten().map(|e| e.file_name().to_string_lossy().into_owned()).collect();
+        names.sort();
+        names
+    }
+
+    #[test]
+    fn preferences_survive_any_user_folder_name() {
+        let root = temp("dossiers");
+        for folder in FOLDERS {
+            let path = root.join(folder).join("AppData").join("user-data.json");
+            assert!(UserData::load(&path).favorites.is_empty());
+            let mut data = UserData::default();
+            data.set_favorite("steam:620", true);
+            data.save(&path).unwrap();
+            assert!(UserData::load(&path).favorites.contains("steam:620"), "{folder}");
+            assert_eq!(files(path.parent().unwrap()), ["user-data.json"]);
+        }
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn absent_or_empty_preferences_are_defaults_without_a_copy() {
+        let root = temp("vide");
+        let path = root.join("user-data.json");
+        assert!(!UserData::load(&path).has_history());
+        assert!(!root.exists());
+        fs::create_dir_all(&root).unwrap();
+        fs::write(&path, "  \r\n").unwrap();
+        assert!(!UserData::load(&path).has_history());
+        assert_eq!(files(&root), ["user-data.json"]);
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn damaged_preferences_are_kept_aside_before_the_next_save() {
+        let root = temp("abîmé");
+        fs::create_dir_all(&root).unwrap();
+        let path = root.join("user-data.json");
+        let cut = br#"{"favorites":["steam:620"],"notes":{"steam:620":"Fin"#;
+        let zeros = [0u8; 64];
+        for damaged in [cut.as_slice(), zeros.as_slice(), cut.as_slice()] {
+            fs::write(&path, damaged).unwrap();
+            UserData::load(&path).save(&path).unwrap();
+        }
+        assert_eq!(files(&root), ["user-data.illisible-2.json", "user-data.illisible.json", "user-data.json"]);
+        assert_eq!(fs::read(root.join("user-data.illisible.json")).unwrap(), cut);
+        assert_eq!(fs::read(root.join("user-data.illisible-2.json")).unwrap(), zeros);
+        let _ = fs::remove_dir_all(&root);
     }
 
     #[test]
