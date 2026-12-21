@@ -159,10 +159,9 @@ struct Root {
     origin: &'static str,
 }
 
-/// Source « Émulation ». `Ok(None)` : aucun émulateur et aucun dossier de ROMs choisi.
 pub fn scan() -> Result<Option<Vec<Game>>, String> {
     let prefs = prefs();
-    let drives = drives();
+    let drives = crate::drives::ready();
     let libraries = super::local::library_dirs();
     let search = emulators::search_dirs(&drives, &libraries, &super::local::uninstall_locations());
     let found = find_emulators(&search);
@@ -172,10 +171,6 @@ pub fn scan() -> Result<Option<Vec<Game>>, String> {
     let present = !found.is_empty() || !prefs.rom_dirs.is_empty();
     *LAST.lock().unwrap_or_else(|e| e.into_inner()) = Some(summary);
     Ok(present.then_some(games))
-}
-
-fn drives() -> Vec<PathBuf> {
-    (b'A'..=b'Z').map(|d| PathBuf::from(format!("{}:\\", d as char))).filter(|p| p.is_dir()).collect()
 }
 
 /// Émulateurs des dossiers donnés, dans l'ordre de la table, sans doublon d'exécutable.

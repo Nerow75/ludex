@@ -210,9 +210,8 @@ pub struct Volume {
     pub free: u64,
 }
 
-/// Disques de la machine (crate `sysinfo`).
 pub fn volumes() -> Vec<Volume> {
-    let Ok(disks) = sysinfo::Disks::new_with_refreshed_list() else { return Vec::new() };
+    let Ok(disks) = crate::drives::without_media_dialog(sysinfo::Disks::new_with_refreshed_list) else { return Vec::new() };
     disks
         .iter()
         .map(|d| Volume {

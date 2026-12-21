@@ -10,10 +10,13 @@ mod deeplink;
 mod diagnostic;
 mod epic_free;
 mod discord;
+mod drives;
 mod epic_online;
 mod steam_owned;
 mod emulation;
 mod footprint;
+#[cfg(all(test, windows))]
+mod fresh_pc;
 mod gog_achievements;
 mod game_move;
 mod gog_online;

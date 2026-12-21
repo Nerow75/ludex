@@ -368,7 +368,7 @@ struct Disk {
 }
 
 fn list_disks() -> Vec<Disk> {
-    let Ok(disks) = sysinfo::Disks::new_with_refreshed_list() else { return Vec::new() };
+    let Ok(disks) = crate::drives::without_media_dialog(sysinfo::Disks::new_with_refreshed_list) else { return Vec::new() };
     let mut out: Vec<Disk> = disks
         .iter()
         .filter(|d| d.total_space() > 0)

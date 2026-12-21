@@ -116,17 +116,12 @@ pub fn forget_candidates() {
     *CANDIDATES.lock().unwrap_or_else(|e| e.into_inner()) = None;
 }
 
-/// Dossiers « Jeux » / « Games » à la racine des lecteurs.
 fn drive_libraries() -> Vec<PathBuf> {
-    let mut roots = Vec::new();
-    for drive in b'A'..=b'Z' {
-        let root = PathBuf::from(format!("{}:\\", drive as char));
-        if !root.is_dir() {
-            continue;
-        }
-        roots.extend(subdirs(&root).into_iter().filter(|d| d.file_name().and_then(|n| n.to_str()).is_some_and(is_library_name)));
-    }
-    roots
+    crate::drives::ready()
+        .iter()
+        .flat_map(|root| subdirs(root))
+        .filter(|d| d.file_name().and_then(|n| n.to_str()).is_some_and(is_library_name))
+        .collect()
 }
 
 /// Une bibliothèque dans la bibliothèque (« Jeux Epic ») : ses sous-dossiers sont des jeux.
