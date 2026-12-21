@@ -4,6 +4,7 @@ import {
   addGame,
   changeExecutable,
   createCollection,
+  createSmartCollection,
   deleteCollection,
   chooseCover,
   enterCouchWindow,
@@ -44,6 +45,7 @@ import {
   setFavorite,
   setHidden,
   setInCollection,
+  updateSmartCollection,
   setNote,
   setAliases,
   setGenres,
@@ -100,12 +102,14 @@ import {
   type Sort,
   type StatusFilter,
 } from "./lib/library";
-import { collectionSections, SECTIONS, worksWithoutGames, type Section, type SectionContext } from "./lib/sections";
+import { collectionSections, MINE_GROUP, SECTIONS, worksWithoutGames, type Section, type SectionContext } from "./lib/sections";
+import { matchesRules, NO_RULES, rulesFromFilters, rulesSummary } from "./lib/smart";
 import { gameMenu, type MenuAction, type Point } from "./lib/contextMenu";
 import { awaitingGames, libraryToast, nextScan, welcomeReady } from "./lib/scan";
 import { ContextMenu } from "./components/ContextMenu";
 import { ficheNext, GameStrip, type FicheEdit } from "./components/GameStrip";
 import { Sidebar, SIDEBAR_NARROW } from "./components/Sidebar";
+import { SmartEditor, type SmartDraft } from "./components/SmartEditor";
 import { LauncherIcon } from "./components/LauncherIcon";
 import { LibraryGrid } from "./components/LibraryGrid";
 import { LibraryList } from "./components/LibraryList";
@@ -115,7 +119,7 @@ import { installPatch } from "./lib/install";
 import { FAKE_GAMES, withFakeGames } from "./lib/fake";
 import { revealScroll } from "./lib/virtual";
 import { InlineInput } from "./components/InlineInput";
-import { DownloadIcon, GridIcon, ListIcon, LudexMark, PencilIcon, PlusIcon, RefreshIcon, SearchIcon, SlidersIcon, TrashIcon } from "./components/Icons";
+import { DownloadIcon, GridIcon, ListIcon, LudexMark, PencilIcon, PlusIcon, RefreshIcon, SearchIcon, SlidersIcon, SparkIcon, TrashIcon } from "./components/Icons";
 import { SettingsView } from "./components/SettingsView";
 import { EmptyState, LibrarySkeleton } from "./components/States";
 import WelcomeScreen from "./components/WelcomeScreen";
@@ -164,6 +168,8 @@ const focusTarget = (holder: HTMLElement) => holder.querySelector<HTMLElement>("
 
 /** Section des Paramètres : hors de la liste (ni Ctrl+chiffre ni LB/RB), ouverte par Ctrl+, ou le bas de la barre. */
 const SETTINGS_ID = "settings";
+/** Collection automatique pas encore créée : hors de la barre latérale, jamais retenue. */
+const DRAFT_ID = "smart-draft";
 
 const FILTERS: readonly Filter[] = ["all", "favorites", ...PLATFORMS, "hidden"];
 /** Libellé d'un filtre, lu dans la langue actuelle. */
@@ -196,6 +202,9 @@ export default function App() {
   const [sectionId, setSectionId] = useState(() => rememberedText("section") ?? SECTIONS[0].id);
   /** Collections de l'utilisateur et de Steam, relues avec la bibliothèque. */
   const [collections, setCollections] = useState<CollectionsInfo | null>(null);
+  /** Collection automatique en cours d'écriture : la grille montre en direct les jeux trouvés. */
+  const [draft, setDraft] = useState<SmartDraft | null>(null);
+  const [savingDraft, setSavingDraft] = useState(false);
   const [collapsed, setCollapsed] = useState(() => remembered("sidebar", ["open", "collapsed"], "open") === "collapsed");
   /** Journal restreint à un jeu (« Voir son journal » de la fiche). Quitte la restriction en changeant de section. */
   const [journalGameId, setJournalGameId] = useState<string | null>(null);
@@ -269,16 +278,33 @@ export default function App() {
     ),
   };
   // Section : un écran à elle (`render`, sauf pendant une recherche), sinon la grille restreinte à `scope`.
-  const view = sectionId === SETTINGS_ID ? settingsSection : sections.find((s) => s.id === sectionId) ?? sections[0];
+  // Une collection automatique en cours d'écriture remplace la section, sans les filtres de la barre.
+  const draftRules = draft?.rules;
+  const draftId = draft?.id;
+  const draftSection = useMemo<Section | null>(
+    () =>
+      draftRules
+        ? {
+            id: draftId ? `col:${draftId}` : DRAFT_ID,
+            label: draftId ? t.app.smart.edit : t.library.sidebar.newSmartCollection,
+            icon: SparkIcon,
+            scope: (g) => matchesRules(g, draftRules),
+            filters: (f) => f === "all",
+            group: MINE_GROUP,
+          }
+        : null,
+    [draftRules, draftId],
+  );
+  const view = draftSection ?? (sectionId === SETTINGS_ID ? settingsSection : sections.find((s) => s.id === sectionId) ?? sections[0]);
   const custom = !query && !!view.render;
   /** Paramètres affichés : toujours accessibles, même bibliothèque vide (tous les launchers désactivés). */
   const inSettings = custom && view.id === SETTINGS_ID;
   const scoped = useMemo(
-    () => (view.scope ? games.filter(view.scope) : games).filter((g) => matchesStatus(g, statusFilter)),
-    [games, view, statusFilter],
+    () => (view.scope ? games.filter(view.scope) : games).filter((g) => !!draftSection || matchesStatus(g, statusFilter)),
+    [games, view, draftSection, statusFilter],
   );
   const activeFilter: Filter = view.filters && !view.filters(filter) ? "all" : filter;
-  const results = useMemo(() => selectGames(scoped, activeFilter, sort, query, facets), [scoped, activeFilter, sort, query, facets]);
+  const results = useMemo(() => selectGames(scoped, activeFilter, sort, query, draftSection ? NO_FACETS : facets), [scoped, activeFilter, sort, query, draftSection, facets]);
   const recent = useMemo(() => recentGames(games, 4), [games]);
   const selected =
     results.find((g) => g.id === selectedId) ??
@@ -310,6 +336,7 @@ export default function App() {
 
   const goTo = useCallback((id: string) => {
     setSectionId(id);
+    setDraft(null); // une collection automatique pas enregistrée s'oublie en changeant de section
     setJournalGameId(null);
     setOpen(false);
     // Les Paramètres ne sont pas rouverts au lancement suivant.
@@ -437,6 +464,8 @@ export default function App() {
   useEffect(() => {
     const box = scrollRef.current;
     if (revealing.current || !box) return;
+    // Critères en cours de choix : la grille change à chaque clic, l'éditeur ne doit pas quitter l'écran.
+    if (document.activeElement?.closest(".smart")) return;
     if (open && selected) {
       const r = blockScrollRef.current(box, selected.id);
       if (r && Math.abs(r.next - box.scrollTop) > 1) box.scrollTo({ top: r.next, behavior: "smooth" });
@@ -787,6 +816,39 @@ export default function App() {
     }
   }, [goTo, showToast, showUndo, toggleCollection]);
 
+  /** Ouvre l'éditeur : collection existante, ou nouvelle avec les critères donnés. */
+  const editSmart = useCallback((next: SmartDraft) => {
+    setDraft(next);
+    setQuery("");
+    setOpen(false);
+    scrollRef.current?.scrollTo({ top: 0 });
+  }, []);
+  const closeDraft = useCallback(() => {
+    setDraft(null);
+    setOpen(false);
+  }, []);
+  const saveSmart = useCallback(async (name: string) => {
+    if (!draft) return;
+    setSavingDraft(true);
+    try {
+      if (draft.id) {
+        const mine = await updateSmartCollection(draft.id, name, draft.rules);
+        setMine(mine);
+        goTo(`col:${draft.id}`);
+        showToast({ title: t.app.toast.smartSaved(mine.find((c) => c.id === draft.id)?.name ?? name) });
+      } else {
+        const { id, mine } = await createSmartCollection(name, draft.rules);
+        setMine(mine);
+        goTo(`col:${id}`);
+        showToast({ title: t.app.toast.collectionCreated(mine.find((c) => c.id === id)?.name ?? name), detail: t.app.toast.smartCreatedDetail });
+      }
+    } catch (e) {
+      showToast({ title: t.app.toast.smartNotSaved, detail: String(e), error: true }, 5000);
+    } finally {
+      setSavingDraft(false);
+    }
+  }, [draft, goTo, showToast]);
+
   const [renamingCollection, setRenamingCollection] = useState(false);
   const [confirmDelete, setConfirmDelete] = useState(false);
   useEffect(() => {
@@ -932,8 +994,8 @@ export default function App() {
 
   // Raccourcis globaux. L'état courant passe par une ref pour n'abonner l'écouteur qu'une fois.
   const sectionIds = sections.map((s) => s.id);
-  const live = useRef({ results, selected, open, query, facets, changeFacets, play, toggleFavorite, refresh, addManualGame, custom, sectionId: view.id, sectionIds, goTo, toggleSidebar, games, layout });
-  live.current = { results, selected, open, query, facets, changeFacets, play, toggleFavorite, refresh, addManualGame, custom, sectionId: view.id, sectionIds, goTo, toggleSidebar, games, layout };
+  const live = useRef({ draft, results, selected, open, query, facets, changeFacets, play, toggleFavorite, refresh, addManualGame, custom, sectionId: view.id, sectionIds, goTo, toggleSidebar, games, layout });
+  live.current = { draft, results, selected, open, query, facets, changeFacets, play, toggleFavorite, refresh, addManualGame, custom, sectionId: view.id, sectionIds, goTo, toggleSidebar, games, layout };
 
   // Annonce récente d'un jeu « En cours » (vérifiée une fois par jour côté Rust) : toast, « Voir »
   // ouvre sa fiche sur l'onglet Actualités.
@@ -1175,6 +1237,7 @@ export default function App() {
       if (document.activeElement?.closest(".strip")) focusCard(s.selected?.id);
       setOpen(false);
     } else if (s.query) setQuery("");
+    else if (s.draft) closeDraft();
     else if (!s.custom && hasFacets(s.facets)) s.changeFacets(NO_FACETS);
   };
 
@@ -1427,6 +1490,8 @@ export default function App() {
   };
   const mineCollection = view.collection?.kind === "mine" ? collections?.mine.find((c) => c.id === view.collection?.id) : undefined;
 
+  const mineRules = mineCollection?.rules;
+
   /** Fiche dépliée sous la rangée (grille) ou la ligne (liste) du jeu sélectionné. */
   const renderStrip = (g: Game, notch: number) => (
     <GameStrip
@@ -1509,6 +1574,7 @@ export default function App() {
         playing={playing}
         historyKey={historyKey}
         onCreateCollection={(name) => newCollection(name, null)}
+        onCreateSmart={() => editSmart({ id: null, name: "", rules: NO_RULES })}
         settingsActive={view.id === SETTINGS_ID}
         onSettings={() => goTo(SETTINGS_ID)}
         onCouch={() => setCouchMode(true)}
@@ -1610,6 +1676,18 @@ export default function App() {
 
         {scan && !emptyLibrary && !custom && (
           <section aria-labelledby="lib-title">
+            {draft && !query && (
+              <SmartEditor
+                key={draft.id ?? "new"}
+                draft={draft}
+                games={games}
+                count={results.length}
+                saving={savingDraft}
+                onChange={setDraft}
+                onSave={saveSmart}
+                onCancel={closeDraft}
+              />
+            )}
             <div className="bar">
               {renamingCollection && mineCollection && !query ? (
                 <InlineInput
@@ -1634,79 +1712,97 @@ export default function App() {
                   </span>
                 ) : (
                   <span className="bar__tools">
-                    <button
-                      type="button"
-                      className="btn-icon btn-icon--small"
-                      aria-label={t.app.bar.renameCollection}
-                      title={t.app.bar.renameCollection}
-                      onMouseDown={(e) => renamingCollection && e.preventDefault()}
-                      onClick={() => setRenamingCollection((r) => !r)}
-                    >
-                      <PencilIcon />
-                    </button>
+                    {mineRules ? (
+                      <button
+                        type="button"
+                        className="btn-icon btn-icon--small"
+                        aria-label={t.app.smart.edit}
+                        title={t.app.smart.edit}
+                        onClick={() => editSmart({ id: mineCollection.id, name: mineCollection.name, rules: mineRules })}
+                      >
+                        <PencilIcon />
+                      </button>
+                    ) : (
+                      <button
+                        type="button"
+                        className="btn-icon btn-icon--small"
+                        aria-label={t.app.bar.renameCollection}
+                        title={t.app.bar.renameCollection}
+                        onMouseDown={(e) => renamingCollection && e.preventDefault()}
+                        onClick={() => setRenamingCollection((r) => !r)}
+                      >
+                        <PencilIcon />
+                      </button>
+                    )}
                     <button type="button" className="btn-icon btn-icon--small" aria-label={t.app.bar.deleteCollection} title={t.app.bar.deleteCollection} onClick={() => setConfirmDelete(true)}>
                       <TrashIcon />
                     </button>
                   </span>
                 )
               )}
-              <div className="seg" role="group" aria-label={t.app.bar.filters}>
-                {filters.map((f) => (
-                  <button key={f} type="button" aria-pressed={activeFilter === f} onClick={() => changeFilter(f)}>
-                    {f in PLATFORM_LABEL && <LauncherIcon platform={f as Platform} />}
-                    {filterLabel(f)} <em>{formatNumber(count(f))}</em>
-                  </button>
-                ))}
-              </div>
+              {!draft && (
+                <div className="seg" role="group" aria-label={t.app.bar.filters}>
+                  {filters.map((f) => (
+                    <button key={f} type="button" aria-pressed={activeFilter === f} onClick={() => changeFilter(f)}>
+                      {f in PLATFORM_LABEL && <LauncherIcon platform={f as Platform} />}
+                      {filterLabel(f)} <em>{formatNumber(count(f))}</em>
+                    </button>
+                  ))}
+                </div>
+              )}
               {/* Listes, tri et affichage : un seul bloc qui passe à la ligne d'un coup quand la place manque. */}
               <div className="bar__opts">
-                <select
-                  className="pick"
-                  aria-label={t.app.bar.moodLabel}
-                  value={facets.mood ?? ""}
-                  onChange={(e) => changeFacets({ ...facets, mood: (e.target.value || null) as Mood | null })}
-                >
-                  <option value="">{t.app.bar.mood}</option>
-                  {moodChoices.map(({ mood, count }) => (
-                    <option key={mood} value={mood}>{t.app.bar.choice(MOOD_LABEL[mood], count)}</option>
-                  ))}
-                </select>
-                <select
-                  className="pick"
-                  aria-label={t.app.bar.tagLabel}
-                  value={facets.tag ?? ""}
-                  onChange={(e) => changeFacets({ ...facets, tag: e.target.value || null })}
-                >
-                  <option value="">{t.app.bar.tag}</option>
-                  {/* Tag retenu absent de la liste (autre section, jeu disparu) : gardé pour rester affiché. */}
-                  {facets.tag && !tagChoices.some((c) => c.name === facets.tag) && <option value={facets.tag}>{t.app.bar.choice(facets.tag, 0)}</option>}
-                  {tagChoices.map(({ name, count }) => (
-                    <option key={name} value={name}>{t.app.bar.choice(name, count)}</option>
-                  ))}
-                </select>
-                <select
-                  className="pick"
-                  aria-label={t.app.bar.genreLabel}
-                  value={facets.genre ?? ""}
-                  onChange={(e) => changeFacets({ ...facets, genre: e.target.value || null })}
-                >
-                  <option value="">{t.app.bar.genre}</option>
-                  {facets.genre && !genreChoices.some((c) => c.name === facets.genre) && <option value={facets.genre}>{t.app.bar.choice(genreLabel(facets.genre), 0)}</option>}
-                  {genreChoices.map(({ name, count }) => (
-                    <option key={name} value={name}>{t.app.bar.choice(genreLabel(name), count)}</option>
-                  ))}
-                </select>
-                <select
-                  className="bar__select"
-                  value={statusFilter}
-                  aria-label={t.app.bar.statusLabel}
-                  onChange={(e) => changeStatusFilter(e.target.value as StatusFilter)}
-                  onKeyDown={(e) => e.stopPropagation()} // les flèches et lettres restent au menu
-                >
-                  {STATUS_FILTERS.map((f) => (
-                    <option key={f} value={f}>{STATUS_FILTER_LABEL[f]}</option>
-                  ))}
-                </select>
+                {!draft && (
+                  <>
+                    <select
+                      className="pick"
+                      aria-label={t.app.bar.moodLabel}
+                      value={facets.mood ?? ""}
+                      onChange={(e) => changeFacets({ ...facets, mood: (e.target.value || null) as Mood | null })}
+                    >
+                      <option value="">{t.app.bar.mood}</option>
+                      {moodChoices.map(({ mood, count }) => (
+                        <option key={mood} value={mood}>{t.app.bar.choice(MOOD_LABEL[mood], count)}</option>
+                      ))}
+                    </select>
+                    <select
+                      className="pick"
+                      aria-label={t.app.bar.tagLabel}
+                      value={facets.tag ?? ""}
+                      onChange={(e) => changeFacets({ ...facets, tag: e.target.value || null })}
+                    >
+                      <option value="">{t.app.bar.tag}</option>
+                      {/* Tag retenu absent de la liste (autre section, jeu disparu) : gardé pour rester affiché. */}
+                      {facets.tag && !tagChoices.some((c) => c.name === facets.tag) && <option value={facets.tag}>{t.app.bar.choice(facets.tag, 0)}</option>}
+                      {tagChoices.map(({ name, count }) => (
+                        <option key={name} value={name}>{t.app.bar.choice(name, count)}</option>
+                      ))}
+                    </select>
+                    <select
+                      className="pick"
+                      aria-label={t.app.bar.genreLabel}
+                      value={facets.genre ?? ""}
+                      onChange={(e) => changeFacets({ ...facets, genre: e.target.value || null })}
+                    >
+                      <option value="">{t.app.bar.genre}</option>
+                      {facets.genre && !genreChoices.some((c) => c.name === facets.genre) && <option value={facets.genre}>{t.app.bar.choice(genreLabel(facets.genre), 0)}</option>}
+                      {genreChoices.map(({ name, count }) => (
+                        <option key={name} value={name}>{t.app.bar.choice(genreLabel(name), count)}</option>
+                      ))}
+                    </select>
+                    <select
+                      className="bar__select"
+                      value={statusFilter}
+                      aria-label={t.app.bar.statusLabel}
+                      onChange={(e) => changeStatusFilter(e.target.value as StatusFilter)}
+                      onKeyDown={(e) => e.stopPropagation()} // les flèches et lettres restent au menu
+                    >
+                      {STATUS_FILTERS.map((f) => (
+                        <option key={f} value={f}>{STATUS_FILTER_LABEL[f]}</option>
+                      ))}
+                    </select>
+                  </>
+                )}
                 <select
                   className="bar__select"
                   value={sort}
@@ -1724,7 +1820,10 @@ export default function App() {
                 </div>
               </div>
             </div>
-            {hasFacets(facets) && (
+            {mineRules && !query && (
+              <p className="bar__rules"><span className="sr-only">{t.app.smart.criteria} </span>{rulesSummary(mineRules).join(" · ")}</p>
+            )}
+            {hasFacets(facets) && !draft && (
               <ul className="pills" aria-label={t.app.pills.label}>
                 {facets.mood && (
                   <li className="pill">
@@ -1744,9 +1843,16 @@ export default function App() {
                     <button type="button" aria-label={t.app.pills.remove(genreLabel(facets.genre))} title={t.app.pills.removeTitle} onClick={() => changeFacets({ ...facets, genre: null })}>×</button>
                   </li>
                 )}
+                {view.id === "all" && !query && (
+                  <li>
+                    <button type="button" className="chip chip--add" onClick={() => editSmart({ id: null, name: "", rules: rulesFromFilters(activeFilter, statusFilter, facets) })}>
+                      <SparkIcon />{t.app.smart.fromFilters}
+                    </button>
+                  </li>
+                )}
               </ul>
             )}
-            {results.length === 0 && (
+            {results.length === 0 && (!draft || query) && (
               <NoResults
                 filter={activeFilter}
                 status={statusFilter}

@@ -118,6 +118,10 @@ export const BoardIcon = () => (
 export const StackIcon = () => (
   <svg {...base}><path d="m12 4 8.5 4.5L12 13 3.5 8.5z" /><path d="m3.5 12.5 8.5 4.5 8.5-4.5M3.5 16.5 12 21l8.5-4.5" /></svg>
 );
+/** Étincelles : une collection automatique. */
+export const SparkIcon = () => (
+  <svg {...base}><path d="m10.5 5 1.9 5.1 5.1 1.9-5.1 1.9-1.9 5.1-1.9-5.1L3.5 12l5.1-1.9zM18.5 3.5v4M16.5 5.5h4M18.5 16.5v4M16.5 18.5h4" /></svg>
+);
 export const NoteIcon = () => (
   <svg {...base}><path d="M5 4.5h14v10.5L14.5 19.5H5z" /><path d="M14.5 19.5V15H19M8.5 9h7M8.5 12.5h4" /></svg>
 );

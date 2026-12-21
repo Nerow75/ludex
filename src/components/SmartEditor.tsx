@@ -1,0 +1,166 @@
+import { useEffect, useMemo, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
+import { MAX_COLLECTION_NAME, MOOD_LABEL, MOODS, PLATFORM_LABEL, PLATFORMS, type Game, type SmartRules } from "../lib/api";
+import { genreLabel } from "../lib/format";
+import { t } from "../lib/i18n";
+import { libraryGenres, libraryTags, STATUS_FILTER_LABEL, STATUS_FILTERS } from "../lib/library";
+import { hasRules, parseHours, PLAYED, suggestedName, toggled } from "../lib/smart";
+import { markFocus, restoreFocus } from "./focus";
+import { LauncherIcon } from "./LauncherIcon";
+
+/** Collection automatique en cours d'écriture ; `id` nul : pas encore créée. */
+export interface SmartDraft {
+  id: string | null;
+  name: string;
+  rules: SmartRules;
+}
+
+interface Props {
+  draft: SmartDraft;
+  /** Bibliothèque entière : genres, tags et launchers proposés. */
+  games: Game[];
+  /** Jeux qui remplissent les critères, affichés en dessous. */
+  count: number;
+  saving: boolean;
+  onChange: (draft: SmartDraft) => void;
+  /** Nom définitif (celui proposé si le champ est vide). */
+  onSave: (name: string) => void;
+  onCancel: () => void;
+}
+
+/** Valeurs choisies absentes de la bibliothèque (jeu désinstallé) : gardées à l'écran, sinon on ne pourrait plus les retirer. */
+const withChosen = (names: string[], chosen: string[]) => [...names, ...chosen.filter((c) => !names.includes(c))];
+
+/**
+ * Éditeur d'une collection automatique, au-dessus de la grille qui montre en direct les jeux
+ * trouvés. Entrée dans un champ enregistre, Échap annule.
+ */
+export function SmartEditor({ draft, games, count, saving, onChange, onSave, onCancel }: Props) {
+  const text = t.app.smart;
+  const { rules } = draft;
+  const [min, setMin] = useState(rules.storyMin?.toString() ?? "");
+  const [max, setMax] = useState(rules.storyMax?.toString() ?? "");
+  const [opener] = useState(markFocus);
+  const nameRef = useRef<HTMLInputElement>(null);
+  useEffect(() => nameRef.current?.focus(), []);
+
+  const shown = useMemo(() => games.filter((g) => !g.hidden), [games]);
+  const genres = useMemo(() => libraryGenres(shown).map((g) => g.name), [shown]);
+  const tags = useMemo(() => libraryTags(shown), [shown]);
+  const platforms = PLATFORMS.filter((p) => rules.platforms.includes(p) || shown.some((g) => g.platform === p));
+
+  const set = (patch: Partial<SmartRules>) => onChange({ ...draft, rules: { ...rules, ...patch } });
+  const ready = hasRules(rules) && !saving;
+  const proposed = suggestedName(rules);
+  const save = () => {
+    if (ready) onSave(draft.name.trim() || proposed);
+  };
+
+  const cancel = () => {
+    onCancel();
+    restoreFocus(opener);
+  };
+
+  const onKeyDown = (e: KeyboardEvent<HTMLElement>) => {
+    const field = e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement;
+    if (e.key === "Escape") {
+      e.stopPropagation();
+      cancel();
+    } else if (field) {
+      e.stopPropagation(); // pas de raccourci global pendant la saisie
+      if (e.key === "Enter" && e.target instanceof HTMLInputElement) {
+        e.preventDefault();
+        save();
+      }
+    }
+  };
+
+  const row = (label: string, children: ReactNode) => (
+    <div className="smart__row" role="group" aria-label={label}>
+      <span className="smart__label" aria-hidden="true">{label}</span>
+      <div className="smart__choices">{children}</div>
+    </div>
+  );
+  const chip = (key: string, label: ReactNode, pressed: boolean, onClick: () => void) => (
+    <button key={key} type="button" className="chip" aria-pressed={pressed} onClick={onClick}>{label}</button>
+  );
+  const hours = (label: string, value: string, change: (v: string) => void) => (
+    <input
+      className="inline-input smart__hours"
+      inputMode="numeric"
+      maxLength={3}
+      value={value}
+      aria-label={label}
+      autoComplete="off"
+      onChange={(e) => change(e.target.value.replace(/\D/g, ""))}
+    />
+  );
+
+  return (
+    <section className="smart" aria-label={text.editor} onKeyDown={onKeyDown}>
+      <div className="smart__head">
+        <input
+          ref={nameRef}
+          className="inline-input smart__name"
+          value={draft.name}
+          maxLength={MAX_COLLECTION_NAME}
+          aria-label={text.name}
+          placeholder={proposed || text.name}
+          spellCheck={false}
+          autoComplete="off"
+          onChange={(e) => onChange({ ...draft, name: e.target.value })}
+        />
+        <span className="smart__count" role="status">{hasRules(rules) ? text.count(count) : text.none}</span>
+        <button type="button" className="btn-ghost" onClick={cancel}>{text.cancel}</button>
+        <button type="button" className="btn-ghost smart__save" disabled={!ready} onClick={save}>{draft.id ? text.save : text.create}</button>
+      </div>
+      <p className="smart__hint">{text.hint}</p>
+      {(genres.length > 0 || rules.genres.length > 0) &&
+        row(text.genres, withChosen(genres, rules.genres).map((g) => chip(g, genreLabel(g), rules.genres.includes(g), () => set({ genres: toggled(rules.genres, g) }))))}
+      {row(text.moods, MOODS.map((m) => chip(m, MOOD_LABEL[m], rules.moods.includes(m), () => set({ moods: toggled(rules.moods, m) }))))}
+      {row(text.played, PLAYED.map((p) => chip(p, t.common.smart.played[p], rules.played === p, () => set({ played: rules.played === p ? null : p }))))}
+      {row(
+        text.story,
+        <span className="smart__story">
+          {text.storyFrom}
+          {hours(text.storyMin, min, (v) => {
+            setMin(v);
+            set({ storyMin: parseHours(v) });
+          })}
+          {text.storyTo}
+          {hours(text.storyMax, max, (v) => {
+            setMax(v);
+            set({ storyMax: parseHours(v) });
+          })}
+          {text.storyUnit}
+        </span>,
+      )}
+      {row(
+        text.statuses,
+        STATUS_FILTERS.map((s) => s !== "any" && chip(s, STATUS_FILTER_LABEL[s], rules.statuses.includes(s), () => set({ statuses: toggled(rules.statuses, s) }))),
+      )}
+      {platforms.length > 1 &&
+        row(
+          text.platforms,
+          platforms.map((p) => chip(p, <><LauncherIcon platform={p} />{PLATFORM_LABEL[p]}</>, rules.platforms.includes(p), () => set({ platforms: toggled(rules.platforms, p) }))),
+        )}
+      {(tags.length > 0 || rules.tags.length > 0) &&
+        row(
+          text.tags,
+          <>
+            {rules.tags.map((tag) => (
+              <span key={tag} className="pill">
+                {tag}
+                <button type="button" aria-label={text.removeTag(tag)} title={text.removeTag(tag)} onClick={() => set({ tags: toggled(rules.tags, tag) })}>×</button>
+              </span>
+            ))}
+            <select className="pick smart__tags" aria-label={text.addTag} value="" onChange={(e) => e.target.value && set({ tags: toggled(rules.tags, e.target.value) })}>
+              <option value="">{text.addTag}</option>
+              {tags.filter((c) => !rules.tags.includes(c.name)).map(({ name, count }) => (
+                <option key={name} value={name}>{t.app.bar.choice(name, count)}</option>
+              ))}
+            </select>
+          </>,
+        )}
+    </section>
+  );
+}

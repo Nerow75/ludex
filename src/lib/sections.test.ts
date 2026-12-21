@@ -14,6 +14,7 @@ import {
   worksWithoutGames,
 } from "./sections";
 import type { CollectionsInfo } from "./api";
+import { NO_RULES } from "./smart";
 import { jeu } from "../test/jeu";
 
 describe("SECTIONS", () => {
@@ -61,6 +62,13 @@ describe("collectionSections", () => {
 
   it("aucune info : aucune section", () => {
     expect(collectionSections(null, jeux)).toEqual([]);
+  });
+  it("collection automatique : les jeux qui remplissent ses critères, à jour avec la bibliothèque", () => {
+    const info: CollectionsInfo = { mine: [{ id: "c-1", name: "Finis", games: [], rules: { ...NO_RULES, statuses: ["done"] } }], steam: [] };
+    const [auto] = collectionSections(info, jeux);
+    expect([auto.id, auto.group, auto.collection]).toEqual(["col:c-1", MINE_GROUP, { id: "c-1", kind: "mine" }]);
+    expect(auto.scope!(a)).toBe(false);
+    expect(auto.scope!({ ...a, status: "done" })).toBe(true);
   });
   it("collections perso dans l'ordre de création, même vides", () => {
     const info: CollectionsInfo = {

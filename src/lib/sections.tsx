@@ -2,10 +2,11 @@ import type { ReactNode } from "react";
 import type { CollectionsInfo, Game, Mood, Status } from "./api";
 import { t } from "./i18n";
 import { titleOrder, type Filter } from "./library";
+import { inCollection } from "./smart";
 import { HistoryList } from "../components/HistoryList";
 import { HomeView } from "../components/HomeView";
 import { ProgressBoard } from "../components/ProgressBoard";
-import { BoardIcon, ChartIcon, ClockIcon, DownloadIcon, GridIcon, HeartIcon, HomeIcon, ImageIcon, JournalIcon, PieIcon, SaveIcon, StackIcon, StarIcon, StorageIcon, TagIcon, TrophyIcon } from "../components/Icons";
+import { BoardIcon, ChartIcon, ClockIcon, DownloadIcon, GridIcon, HeartIcon, HomeIcon, ImageIcon, JournalIcon, PieIcon, SaveIcon, SparkIcon, StackIcon, StarIcon, StorageIcon, TagIcon, TrophyIcon } from "../components/Icons";
 import { JournalView } from "../components/JournalView";
 import { SavesPage } from "../components/SavesPage";
 import { ScreenshotsPage } from "../components/ScreenshotsPage";
@@ -236,7 +237,8 @@ const byName = (a: { name: string }, b: { name: string }) => titleOrder().compar
 
 /**
  * Sections des collections, après les sections fixes (leurs raccourcis Ctrl+1… ne bougent donc
- * pas) : celles de l'utilisateur dans l'ordre de création, puis celles de Steam par nom, seulement
+ * pas) : celles de l'utilisateur dans l'ordre de création (automatiques comprises : leurs jeux sont
+ * ceux qui remplissent les critères au moment de l'affichage), puis celles de Steam par nom, seulement
  * si au moins un de leurs jeux est dans la bibliothèque.
  */
 export function collectionSections(info: CollectionsInfo | null, games: Game[]): Section[] {
@@ -246,12 +248,12 @@ export function collectionSections(info: CollectionsInfo | null, games: Game[]):
     return {
       id: `col:${c.id}`,
       label: c.name,
-      icon: StackIcon,
-      scope: (g) => ids.has(g.id),
+      icon: c.rules ? SparkIcon : StackIcon,
+      scope: c.rules ? (g) => inCollection(c, g) : (g) => ids.has(g.id),
       filters: launchersOnly,
       group: MINE_GROUP,
       collection: { id: c.id, kind: "mine" },
-      get empty() { return text().mineEmpty; },
+      get empty() { return c.rules ? text().smartEmpty : text().mineEmpty; },
     };
   });
   const present = new Set(games.filter((g) => !g.hidden).map((g) => g.id));

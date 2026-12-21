@@ -1,0 +1,122 @@
+import { MAX_COLLECTION_NAME, MOOD_LABEL, PLATFORM_LABEL, type Collection, type Game, type Played, type SmartRules } from "./api";
+import { genreLabel } from "./format";
+import { neverPlayed } from "./home";
+import { t } from "./i18n";
+import { matchesStatus, STATUS_FILTER_LABEL, storyMinutes, type Facets, type Filter, type StatusFilter } from "./library";
+
+/**
+ * Collections automatiques : des critères gardés côté Rust (`collections.rs`), et les jeux qui les
+ * remplissent calculés ici à chaque changement de la bibliothèque. Rien d'autre n'est enregistré.
+ */
+
+const DAY = 86_400;
+/** « Joué récemment ». */
+export const RECENT_DAYS = 30;
+/** « Pas joué depuis 6 mois ». */
+export const DORMANT_DAYS = 182;
+
+export const PLAYED: readonly Played[] = ["never", "ever", "recent", "dormant"];
+
+export const NO_RULES: SmartRules = {
+  genres: [],
+  tags: [],
+  moods: [],
+  platforms: [],
+  statuses: [],
+  played: null,
+  storyMin: null,
+  storyMax: null,
+};
+
+/** Au moins un critère utilisé. */
+export const hasRules = (r: SmartRules): boolean =>
+  r.genres.length + r.tags.length + r.moods.length + r.platforms.length + r.statuses.length > 0 || r.played !== null || r.storyMin !== null || r.storyMax !== null;
+
+function matchesPlayed(game: Game, played: Played, now: number): boolean {
+  switch (played) {
+    case "never":
+      return neverPlayed(game);
+    case "ever":
+      return !neverPlayed(game);
+    case "recent":
+      return !!game.lastPlayed && game.lastPlayed >= now - RECENT_DAYS * DAY;
+    case "dormant":
+      return !!game.lastPlayed && game.lastPlayed < now - DORMANT_DAYS * DAY;
+  }
+}
+
+const oneOf = <T>(wanted: readonly T[], has: readonly T[] | undefined) => !wanted.length || !!has?.some((v) => wanted.includes(v));
+
+/**
+ * Un jeu doit remplir chaque critère utilisé ; dans un critère, une seule des valeurs suffit. Une
+ * donnée inconnue (pas de fiche, pas de durée) ne remplit pas le critère. Sans critère : aucun jeu.
+ */
+export function matchesRules(game: Game, r: SmartRules, now = Math.floor(Date.now() / 1000)): boolean {
+  if (!hasRules(r)) return false;
+  if (!oneOf(r.genres, game.details?.genres) || !oneOf(r.tags, game.details?.tags) || !oneOf(r.moods, game.details?.moods)) return false;
+  if (!oneOf(r.platforms, [game.platform])) return false;
+  if (r.statuses.length && !r.statuses.some((s) => matchesStatus(game, s))) return false;
+  if (r.played && !matchesPlayed(game, r.played, now)) return false;
+  if (r.storyMin !== null || r.storyMax !== null) {
+    const story = storyMinutes(game);
+    if (story === null || story < (r.storyMin ?? 0) * 60 || story > (r.storyMax ?? Infinity) * 60) return false;
+  }
+  return true;
+}
+
+/** Le jeu est dans la collection : rangé à la main, ou choisi par les critères. */
+export const inCollection = (c: Collection, game: Game): boolean => (c.rules ? matchesRules(game, c.rules) : c.games.includes(game.id));
+
+/** Critères en quelques mots, un par entrée : « RPG », « 20 h au plus », « Jamais lancé »… */
+export function rulesSummary(r: SmartRules): string[] {
+  const text = t.common.smart;
+  const any = (labels: string[]) => (labels.length ? [labels.join(text.or)] : []);
+  const story =
+    r.storyMin !== null && r.storyMax !== null
+      ? [text.storyBetween(r.storyMin, r.storyMax)]
+      : r.storyMax !== null
+        ? [text.storyMax(r.storyMax)]
+        : r.storyMin !== null
+          ? [text.storyMin(r.storyMin)]
+          : [];
+  return [
+    ...any(r.genres.map(genreLabel)),
+    ...any(r.moods.map((m) => MOOD_LABEL[m])),
+    ...any(r.tags),
+    ...story,
+    ...(r.played ? [text.played[r.played]] : []),
+    ...any(r.statuses.map((s) => STATUS_FILTER_LABEL[s])),
+    ...any(r.platforms.map((p) => PLATFORM_LABEL[p])),
+  ];
+}
+
+/** Nom proposé : les critères qui tiennent en entier dans un nom de collection. */
+export function suggestedName(r: SmartRules): string {
+  let name = "";
+  for (const part of rulesSummary(r)) {
+    const next = name ? `${name}, ${part.charAt(0).toLocaleLowerCase()}${part.slice(1)}` : part;
+    if ([...next].length <= MAX_COLLECTION_NAME) name = next;
+  }
+  return name;
+}
+
+/** Critères équivalents aux filtres de la bibliothèque (« Favoris » et « Masqués » n'en sont pas). */
+export function rulesFromFilters(filter: Filter, status: StatusFilter, { tag, mood, genre }: Facets): SmartRules {
+  return {
+    ...NO_RULES,
+    genres: genre ? [genre] : [],
+    tags: tag ? [tag] : [],
+    moods: mood ? [mood] : [],
+    platforms: filter === "all" || filter === "favorites" || filter === "hidden" ? [] : [filter],
+    statuses: status === "any" ? [] : [status],
+  };
+}
+
+/** Ajoute une valeur à un critère, ou la retire si elle y est. */
+export const toggled = <T>(list: readonly T[], value: T): T[] => (list.includes(value) ? list.filter((v) => v !== value) : [...list, value]);
+
+/** Durée saisie en heures : entier de 1 à 999, `null` si le champ est vide ou invalide. */
+export function parseHours(text: string): number | null {
+  const n = /^\d{1,3}$/.test(text.trim()) ? Number(text) : 0;
+  return n > 0 ? n : null;
+}

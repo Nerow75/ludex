@@ -51,6 +51,7 @@ import { live, t } from "../lib/i18n";
 import { FICHE_TAB_KEY } from "../lib/guide";
 import { remember, remembered } from "../lib/library";
 import { spatialNext, type Direction } from "../lib/spatial";
+import { inCollection } from "../lib/smart";
 import { AchievementList } from "./AchievementList";
 import { Art, Logo } from "./Art";
 import { gameSummary } from "./JournalView";
@@ -752,7 +753,9 @@ export function GameStrip({
   const news = useNews(game.id);
   const mods = useMods(game, playing);
   const perf = usePerformance(game.id, playing);
-  const member = collections.filter((c) => c.games.includes(game.id));
+  const member = collections.filter((c) => inCollection(c, game));
+  // Les collections automatiques choisissent leurs jeux : affichées, jamais à cocher.
+  const manual = collections.filter((c) => !c.rules);
   const details = detailsLine(game);
   const d = game.details;
   // Un jeu sans fiche Steam dont l'utilisateur a choisi les genres reçoit une fiche qui ne porte que ceux-ci.
@@ -981,12 +984,12 @@ export function GameStrip({
                 aria-expanded={showCollections}
                 onClick={() => setShowCollections((v) => !v)}
               >
-                {showCollections ? t.fiche.close : member.length ? t.fiche.collections.edit : t.fiche.collections.add}
+                {showCollections ? t.fiche.close : manual.some((c) => c.games.includes(game.id)) ? t.fiche.collections.edit : t.fiche.collections.add}
               </button>
             </div>
             {showCollections ? (
               <div className="strip__cols" role="group" aria-label={t.fiche.collections.title}>
-                {collections.map((c) => {
+                {manual.map((c) => {
                   const inside = c.games.includes(game.id);
                   return (
                     <button key={c.id} type="button" className="chip" data-nav aria-pressed={inside} onClick={() => onToggleCollection(game, c, !inside)}>

@@ -139,11 +139,29 @@ export type Status = "todo" | "playing" | "done" | "dropped";
 export const STATUSES: readonly Status[] = ["todo", "playing", "done", "dropped"];
 export const STATUS_LABEL: Record<Status, string> = live(() => t.common.status);
 
+/** Parties demandées par une collection automatique (`collections.rs`). */
+export type Played = "never" | "ever" | "recent" | "dormant";
+/** Critères d'une collection automatique, nettoyés côté Rust. Liste vide ou `null` : critère pas utilisé. */
+export interface SmartRules {
+  genres: string[];
+  tags: string[];
+  moods: Mood[];
+  platforms: Platform[];
+  /** `none` : jeux sans statut. */
+  statuses: (Status | "none")[];
+  played: Played | null;
+  /** Durée de l'histoire (HowLongToBeat), en heures, bornes comprises. */
+  storyMin: number | null;
+  storyMax: number | null;
+}
+
 /** Collection : nom et ids des jeux, dans l'ordre d'ajout. */
 export interface Collection {
   id: string;
   name: string;
   games: string[];
+  /** Collection automatique : ses critères remplacent `games`, vide (`lib/smart.ts` choisit les jeux). */
+  rules?: SmartRules;
 }
 /** Collections de l'utilisateur, et celles du client Steam (lecture seule). */
 export interface CollectionsInfo {
@@ -234,6 +252,11 @@ export const getCollections = () => invoke<CollectionsInfo>("collections");
 /** `game` : jeu à mettre tout de suite dans la nouvelle collection. */
 export const createCollection = (name: string, game: string | null) =>
   invoke<{ id: string; mine: Collection[] }>("create_collection", { name, game });
+/** Collection automatique : refusée côté Rust sans aucun critère. */
+export const createSmartCollection = (name: string, rules: SmartRules) =>
+  invoke<{ id: string; mine: Collection[] }>("create_smart_collection", { name, rules });
+export const updateSmartCollection = (id: string, name: string, rules: SmartRules) =>
+  invoke<Collection[]>("update_smart_collection", { id, name, rules });
 export const renameCollection = (id: string, name: string) => invoke<Collection[]>("rename_collection", { id, name });
 export const deleteCollection = (id: string) => invoke<Collection[]>("delete_collection", { id });
 export const setInCollection = (collection: string, id: string, value: boolean) =>

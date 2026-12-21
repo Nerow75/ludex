@@ -25,7 +25,7 @@ export type MenuEntry =
 /**
  * Entrées du menu d'un jeu, dans l'ordre affiché. « Ouvrir le dossier » seulement si le jeu en a
  * un ; « Créer un raccourci sur le Bureau » pour tous ; « Masquer » devient « Afficher » pour un jeu masqué ; le sous-menu des collections liste les
- * collections perso (cochées si le jeu y est) puis « Nouvelle collection… ».
+ * collections perso (cochées si le jeu y est, sans les automatiques : on n'y range rien à la main) puis « Nouvelle collection… ».
  */
 export function gameMenu(game: Game, collections: readonly Collection[]): MenuEntry[] {
   const text = t.extras.menu;
@@ -37,7 +37,7 @@ export function gameMenu(game: Game, collections: readonly Collection[]): MenuEn
     role: "radio",
     checked: game.status === s,
   }));
-  const cols: MenuEntry[] = collections.map((c) => {
+  const cols: MenuEntry[] = collections.filter((c) => !c.rules).map((c) => {
     const inside = c.games.includes(game.id);
     return { kind: "item", key: `col-${c.id}`, label: c.name, action: { kind: "collection", id: c.id, value: !inside }, role: "checkbox", checked: inside };
   });

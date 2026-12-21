@@ -1,6 +1,7 @@
 import { afterEach, describe, expect, it } from "vitest";
 import { EDGE, gameMenu, placeMenu, placeSubmenu, stepEntry, type MenuEntry } from "./contextMenu";
 import type { Collection } from "./api";
+import { NO_RULES } from "./smart";
 import { jeu } from "../test/jeu";
 import { setLang } from "./i18n";
 
@@ -55,6 +56,10 @@ describe("gameMenu : entrées selon le jeu", () => {
     expect(cols[0]).toMatchObject({ role: "checkbox", checked: true, action: { kind: "collection", id: "c-1", value: false } });
     expect(cols[1]).toMatchObject({ role: "checkbox", checked: false, action: { kind: "collection", id: "c-2", value: true } });
     expect(cols[3]).toMatchObject({ label: "Nouvelle collection…", action: { kind: "newCollection" } });
+  });
+  it("collections automatiques absentes : on n'y range rien à la main", () => {
+    const auto: Collection = { id: "c-9", name: "Courts", games: [], rules: { ...NO_RULES, storyMax: 10 } };
+    expect(cles(sousMenu(gameMenu(jeu(), [auto]), "collections"))).toEqual(["col-new"]);
   });
   it("sans collection : seulement « Nouvelle collection… », sans séparateur", () => {
     expect(cles(sousMenu(gameMenu(jeu(), []), "collections"))).toEqual(["col-new"]);

@@ -26,6 +26,7 @@ export default {
       steam: "Steam collections",
     },
     newCollection: "New collection",
+    newSmartCollection: "New automatic collection",
     newCollectionLabel: "New collection name",
     newCollectionPlaceholder: "Collection name",
     couch: "Couch mode",

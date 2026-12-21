@@ -1,4 +1,6 @@
 // Textes français (langue de référence) de l'espace « common » : libellés partagés. Voir `src/lib/i18n.ts`.
+import { frNum } from "../fmt";
+
 export default {
   mood: { chill: "Chill", intense: "Intense", story: "Histoire", friends: "Entre amis" },
   status: { todo: "À faire", playing: "En cours", done: "Terminé", dropped: "Abandonné" },
@@ -165,7 +167,21 @@ export default {
     gog: "Pas installés",
     favoritesEmpty: "Ouvre la fiche d'un jeu et clique l'étoile, ou appuie sur Ctrl+D quand il est sélectionné",
     mineEmpty: "Ouvre la fiche d'un jeu et choisis « Collections » pour l'ajouter ici",
+    smartEmpty: "Aucun jeu ne remplit ces critères pour l'instant : le prochain qui le fera viendra ici tout seul",
     steamEmpty: "Collection lue dans Steam : elle se modifie dans Steam",
+  },
+  /** Critères d'une collection automatique, en quelques mots (`smart.ts`). */
+  smart: {
+    or: " ou ",
+    storyMax: (h: number) => `${frNum(h)} h au plus`,
+    storyMin: (h: number) => `${frNum(h)} h au moins`,
+    storyBetween: (min: number, max: number) => `${frNum(min)} à ${frNum(max)} h`,
+    played: {
+      never: "Jamais lancé",
+      ever: "Déjà lancé",
+      recent: "Joué ce dernier mois",
+      dormant: "Pas joué depuis 6 mois",
+    },
   },
   /** Petits composants partagés. */
   resume: "Reprendre",

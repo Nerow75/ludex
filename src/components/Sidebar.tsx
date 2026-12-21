@@ -3,7 +3,7 @@ import { MAX_COLLECTION_NAME, recentPlaytime, type Game, type RecentPlaytime } f
 import { formatPlaytime, relativeTime } from "../lib/format";
 import { t } from "../lib/i18n";
 import { ACTIVITY_GROUP, groupOpen, MEMORIES_GROUP, MINE_GROUP, OPEN_GROUPS_DEFAULT, sideGroups, STEAM_GROUP, TOOLS_GROUP, type Section } from "../lib/sections";
-import { ChevronRightIcon, PlusIcon, SidebarIcon, SlidersIcon, TvIcon } from "./Icons";
+import { ChevronRightIcon, PlusIcon, SidebarIcon, SparkIcon, SlidersIcon, TvIcon } from "./Icons";
 import { InlineInput } from "./InlineInput";
 
 export const SIDEBAR_NARROW = "(max-width: 900px)";
@@ -21,6 +21,8 @@ interface Props {
   playing: ReadonlySet<string>;
   historyKey: number;
   onCreateCollection: (name: string) => void;
+  /** Ouvre l'éditeur d'une nouvelle collection automatique. */
+  onCreateSmart: () => void;
   settingsActive: boolean;
   onSettings: () => void;
   onCouch: () => void;
@@ -80,7 +82,7 @@ export function useNarrowWindow(): boolean {
   return narrow;
 }
 
-export function Sidebar({ sections, active, onSelect, collapsed, floating, onToggle, onFloatClose, lastGame, onOpenGame, playing, historyKey, onCreateCollection, settingsActive, onSettings, onCouch }: Props) {
+export function Sidebar({ sections, active, onSelect, collapsed, floating, onToggle, onFloatClose, lastGame, onOpenGame, playing, historyKey, onCreateCollection, onCreateSmart, settingsActive, onSettings, onCouch }: Props) {
   const [recent, setRecent] = useState<RecentPlaytime | null>(null);
   const [creating, setCreating] = useState(false);
   const [opened, setOpened] = useState(readOpenGroups);
@@ -227,6 +229,17 @@ export function Sidebar({ sections, active, onSelect, collapsed, floating, onTog
                     <span>{groupLabel(group)}</span>
                     {!open && members.length > 0 && <em>{members.length}</em>}
                   </button>
+                  {group === MINE_GROUP && (
+                    <button
+                      type="button"
+                      className="side__add"
+                      aria-label={side.newSmartCollection}
+                      title={side.newSmartCollection}
+                      onClick={() => pick(onCreateSmart)}
+                    >
+                      <SparkIcon />
+                    </button>
+                  )}
                   {group === MINE_GROUP && (
                     <button
                       type="button"

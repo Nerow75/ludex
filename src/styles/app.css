@@ -1002,6 +1002,24 @@ kbd {
 .chip[aria-pressed="true"] { color: var(--lx-text); border-color: var(--lx-accent); background: var(--lx-accent-soft); }
 .chip--add { border-style: dashed; color: var(--lx-text-3); }
 .chip--input { width: 200px; padding: 0 var(--lx-space-2); }
+/* Critères d'une collection automatique, sous la barre. */
+.bar__rules { margin: calc(var(--lx-space-1) * -1) 0 var(--lx-space-4); font-size: var(--lx-fs-s); color: var(--lx-text-3); }
+/* Éditeur d'une collection automatique : une ligne par critère, les jeux trouvés juste en dessous. */
+.smart {
+  display: flex; flex-direction: column; gap: var(--lx-space-3); margin-top: var(--lx-space-6); padding: var(--lx-space-4);
+  border: 1px solid var(--lx-border); border-radius: var(--lx-radius-l); background: var(--lx-surface);
+}
+.smart__head { display: flex; align-items: center; gap: var(--lx-space-3); flex-wrap: wrap; }
+.smart__name { flex: 1 1 200px; height: var(--lx-control-xl); padding: 0 var(--lx-space-3); font-size: var(--lx-fs-l); border-radius: var(--lx-radius-m); }
+.smart__count { font-size: var(--lx-fs-s); color: var(--lx-text-2); font-variant-numeric: tabular-nums; }
+.smart__save:not(:disabled) { background: var(--lx-accent-soft); border-color: var(--lx-accent); }
+.smart__hint { margin: 0; font-size: var(--lx-fs-s); color: var(--lx-text-3); }
+.smart__row { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: var(--lx-space-3); }
+.smart__label { line-height: var(--lx-control-m); font-size: var(--lx-fs-s); color: var(--lx-text-3); }
+.smart__choices, .smart__story { display: flex; align-items: center; gap: var(--lx-space-2); flex-wrap: wrap; }
+.smart__story { min-height: var(--lx-control-m); font-size: var(--lx-fs-s); color: var(--lx-text-2); }
+.smart__hours { width: 56px; text-align: center; font-family: var(--lx-font-mono); }
+.smart__tags { height: var(--lx-control-m); border-radius: var(--lx-radius-s); }
 .board__hint { display: inline-flex; align-items: center; gap: var(--lx-space-1); font-size: var(--lx-fs-xs); color: var(--lx-text-3); }
 .board { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--lx-space-4); align-items: start; }
 .board__col { min-width: 0; border: 1px solid var(--lx-border); border-radius: var(--lx-radius-l); padding: var(--lx-space-3) var(--lx-space-2) var(--lx-space-2); }
