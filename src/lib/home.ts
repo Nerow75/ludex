@@ -40,13 +40,17 @@ export function pickTonight(games: Game[], playing: ReadonlySet<string>, pile: G
   return pile[0] ? { game: pile[0], reason: "new" } : null;
 }
 
-/**
- * Bannière « Ce soir » montrable pendant le premier affichage du démarrage (`partial` : EA,
- * Battle.net et « Autres » encore en lecture) ? Seule une partie en cours ne peut pas être
- * détrônée par ces jeux ; sinon la bannière attend le scan complet (place gardée, sans saut).
- */
-export function tonightSettled(tonight: Tonight | null, partial: boolean): boolean {
-  return !partial || tonight?.reason === "live";
+export const TONIGHT_WAIT_MS = 4000;
+
+export function tonightSettled(tonight: Tonight | null, partial: boolean, waited: boolean): boolean {
+  return !partial || waited || tonight?.reason === "live";
+}
+
+export function keepTonight(pick: Tonight | null, kept: Tonight | null, games: Game[]): Tonight | null {
+  if (!kept || pick?.reason === "live") return pick;
+  const game = visible(games).find((g) => g.id === kept.game.id);
+  if (!game || game.status !== kept.game.status) return pick;
+  return game === kept.game ? kept : { game, reason: kept.reason };
 }
 
 /**

@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { downloads, lastAchievement, moodIdeas, neverPlayed, pickTonight, pileGames, tonightSettled } from "./home";
+import { downloads, keepTonight, lastAchievement, moodIdeas, neverPlayed, pickTonight, pileGames, tonightSettled } from "./home";
 import { jeu, jeuAmbiance, JOUR } from "../test/jeu";
 
 const MAINTENANT = new Date("2026-11-19T20:00:00Z");
@@ -141,14 +141,46 @@ describe("lastAchievement", () => {
 });
 
 describe("tonightSettled : bannière pendant le premier affichage", () => {
-  it("attend le scan complet, sauf pour une partie en cours", () => {
+  it("attend le scan complet pendant le délai, sauf pour une partie en cours", () => {
     const g = jeu();
-    expect(tonightSettled({ game: g, reason: "last" }, true)).toBe(false);
-    expect(tonightSettled({ game: g, reason: "playing" }, true)).toBe(false);
-    expect(tonightSettled({ game: g, reason: "new" }, true)).toBe(false);
-    expect(tonightSettled(null, true)).toBe(false);
-    expect(tonightSettled({ game: g, reason: "live" }, true)).toBe(true);
-    expect(tonightSettled({ game: g, reason: "last" }, false)).toBe(true);
-    expect(tonightSettled(null, false)).toBe(true);
+    expect(tonightSettled({ game: g, reason: "last" }, true, false)).toBe(false);
+    expect(tonightSettled({ game: g, reason: "playing" }, true, false)).toBe(false);
+    expect(tonightSettled({ game: g, reason: "new" }, true, false)).toBe(false);
+    expect(tonightSettled(null, true, false)).toBe(false);
+    expect(tonightSettled({ game: g, reason: "live" }, true, false)).toBe(true);
+    expect(tonightSettled({ game: g, reason: "last" }, false, false)).toBe(true);
+    expect(tonightSettled(null, false, false)).toBe(true);
+  });
+  it("n'attend plus le scan complet une fois le délai passé", () => {
+    expect(tonightSettled({ game: jeu(), reason: "last" }, true, true)).toBe(true);
+    expect(tonightSettled({ game: jeu(), reason: "new" }, true, true)).toBe(true);
+  });
+});
+
+describe("keepTonight : bannière déjà montrée pendant le premier affichage", () => {
+  const montre = jeu({ title: "Montré", lastPlayed: ilYa(5) });
+  const autre = jeu({ title: "Autres, lancé hier", lastPlayed: ilYa(1) });
+  const garde = { game: montre, reason: "last" as const };
+  const choix = { game: autre, reason: "last" as const };
+
+  it("rien de montré : le choix du moment", () => {
+    expect(keepTonight(choix, null, [montre, autre])).toBe(choix);
+    expect(keepTonight(null, null, [])).toBeNull();
+  });
+  it("un jeu arrivé avec le complément ne remplace pas le jeu montré", () => {
+    expect(keepTonight(choix, garde, [montre, autre])).toBe(garde);
+  });
+  it("le jeu montré suit ses nouvelles données", () => {
+    const relu = { ...montre, heroUrl: "https://exemple.test/hero.jpg" };
+    expect(keepTonight(choix, garde, [relu, autre])).toEqual({ game: relu, reason: "last" });
+  });
+  it("une partie en cours prend la place", () => {
+    const live = { game: autre, reason: "live" as const };
+    expect(keepTonight(live, garde, [montre, autre])).toBe(live);
+  });
+  it("jeu disparu, masqué ou au statut changé : le choix du moment", () => {
+    expect(keepTonight(choix, garde, [autre])).toBe(choix);
+    expect(keepTonight(choix, garde, [{ ...montre, hidden: true }, autre])).toBe(choix);
+    expect(keepTonight(choix, garde, [{ ...montre, status: "done" }, autre])).toBe(choix);
   });
 });

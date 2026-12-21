@@ -1,7 +1,7 @@
 import { useEffect, useId, useMemo, useState, type ReactNode } from "react";
 import { installDates, MOOD_LABEL, PLATFORM_LABEL, recap, STATUS_LABEL, type Game } from "../lib/api";
 import { formatDuration, formatPlaytime, installBadge, relativeTime } from "../lib/format";
-import { downloads, lastAchievement, moodIdeas, pickTonight, pileGames, tonightSettled, type Tonight } from "../lib/home";
+import { downloads, keepTonight, lastAchievement, moodIdeas, pickTonight, pileGames, TONIGHT_WAIT_MS, tonightSettled, type Tonight } from "../lib/home";
 import { t } from "../lib/i18n";
 import { recentGames } from "../lib/library";
 import type { SectionContext } from "../lib/sections";
@@ -15,18 +15,11 @@ import { ResumeRow } from "./ResumeRow";
 const PER_ROW = 10;
 const PILE_ROW = 12;
 
-
-/**
- * Section « Pour toi » : l'accueil. Bannière « Ce soir », quelques chiffres, la rangée Reprendre,
- * des idées par ambiance et la pile des jeux pas encore commencés. Tout est tiré des jeux déjà
- * chargés, sauf les dates d'installation et le temps de la semaine (commandes sans argument).
- * Les rangées se parcourent aux flèches : écran en deux dimensions (`data-nav-2d`).
- */
 export function HomeView({ games, partial, playing, openGame, play, showMood }: SectionContext) {
   const home = t.library.home;
   const installed = useInstallDates(games);
   const pile = useMemo(() => pileGames(games, installed), [games, installed]);
-  const tonight = useMemo(() => pickTonight(games, playing, pile), [games, playing, pile]);
+  const { tonight, settled } = useTonight(games, playing, pile, partial);
   const tonightId = tonight?.game.id;
   const resume = useMemo(() => recentGames(games, 5).filter((g) => g.id !== tonightId).slice(0, 4), [games, tonightId]);
   const ideas = useMemo(() => moodIdeas(games, PER_ROW, new Set(tonightId ? [tonightId] : [])), [games, tonightId]);
@@ -35,8 +28,8 @@ export function HomeView({ games, partial, playing, openGame, play, showMood }: 
 
   return (
     <div className="home" data-nav-2d>
-      {tonight && !tonightSettled(tonight, partial) && <section className="tonight" aria-hidden="true" />}
-      {tonight && tonightSettled(tonight, partial) && <TonightBanner tonight={tonight} live={playing.has(tonight.game.id)} openGame={openGame} play={play} />}
+      {tonight && !settled && <section className="tonight" aria-hidden="true" />}
+      {tonight && settled && <TonightBanner tonight={tonight} live={playing.has(tonight.game.id)} openGame={openGame} play={play} />}
       <Facts games={games} playing={playing} openGame={openGame} />
       <ResumeRow games={resume} playing={playing} onSelect={openGame} onPlay={play} nav />
       {pending.length > 0 && (
@@ -74,6 +67,27 @@ export function HomeView({ games, partial, playing, openGame, play, showMood }: 
       )}
     </div>
   );
+}
+
+function useTonight(games: Game[], playing: ReadonlySet<string>, pile: Game[], partial: boolean) {
+  const [waited, setWaited] = useState(() => performance.now() >= TONIGHT_WAIT_MS);
+  const [kept, setKept] = useState<Tonight | null>(null);
+  const pick = useMemo(() => pickTonight(games, playing, pile), [games, playing, pile]);
+  const tonight = useMemo(() => keepTonight(pick, kept, games), [pick, kept, games]);
+  const settled = tonightSettled(tonight, partial, waited);
+
+  useEffect(() => {
+    if (!partial || waited) return;
+    const timer = window.setTimeout(() => setWaited(true), Math.max(0, TONIGHT_WAIT_MS - performance.now()));
+    return () => window.clearTimeout(timer);
+  }, [partial, waited]);
+
+  useEffect(() => {
+    if (tonight?.reason === "live") setKept(null);
+    else if (partial && settled) setKept(tonight);
+  }, [tonight, partial, settled]);
+
+  return { tonight, settled };
 }
 
 /** Dates d'installation, relues quand la liste des jeux change (scan, jeu ajouté ou retiré). */
