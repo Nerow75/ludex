@@ -98,9 +98,10 @@ describe("couchKeyAction : clavier", () => {
       "up", "down", "left", "right", "confirm", "fiche", "prevRow", "nextRow", "first", "last", "back", "back", "fullscreen",
     ]);
   });
-  it("Ctrl+D favori, autres raccourcis ignorés", () => {
+  it("Ctrl+D favori, Ctrl+F recherche, autres raccourcis ignorés", () => {
     expect(couchKeyAction({ key: "d", ctrlKey: true })).toBe("favorite");
     expect(couchKeyAction({ key: "D", ctrlKey: true })).toBe("favorite");
+    expect(couchKeyAction({ key: "f", ctrlKey: true })).toBe("search");
     expect(couchKeyAction({ key: "k", ctrlKey: true })).toBeNull();
     expect(couchKeyAction({ key: "Enter", altKey: true })).toBeNull();
     expect(couchKeyAction({ key: "a" })).toBeNull();
@@ -113,8 +114,8 @@ describe("couchPadAction : manette", () => {
       "confirm", "fiche", "favorite", "back", "prevRow", "nextRow", "exit", "left",
     ]);
   });
-  it("gâchettes, Vue et Menu seuls : rien", () => {
-    expect(["prevFilter", "nextFilter", "nextSort", "menu"].map((a) => couchPadAction(a as never))).toEqual([null, null, null, null]);
+  it("Vue recherche, gâchettes launcher de la recherche, Menu seul : rien", () => {
+    expect(["nextSort", "prevFilter", "nextFilter", "menu"].map((a) => couchPadAction(a as never))).toEqual(["search", "prevFilter", "nextFilter", null]);
   });
 });
 

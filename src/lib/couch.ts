@@ -72,11 +72,15 @@ export type CouchAction =
   | "nextRow"
   | "first"
   | "last"
+  | "search"
+  | "erase"
+  | "prevFilter"
+  | "nextFilter"
   | "back"
   | "fullscreen"
   | "exit";
 
-interface KeyLike {
+export interface KeyLike {
   key: string;
   ctrlKey?: boolean;
   metaKey?: boolean;
@@ -85,14 +89,14 @@ interface KeyLike {
 
 /**
  * Touche du clavier : flèches, Entrée (jouer, ou le bouton choisi dans la fiche), Espace (fiche),
- * Ctrl+D (favori, comme dans la bibliothèque), Page précédente / suivante (rangée), Début / Fin
+ * Ctrl+D (favori, comme dans la bibliothèque), Ctrl+F (recherche), Page précédente / suivante (rangée), Début / Fin
  * (bout de la rangée), Échap ou Retour arrière (retour, puis sortie), F11 (vrai plein écran si le
  * réglage le permet, sinon sortie). `null` : rien.
  */
 export function couchKeyAction(e: KeyLike): CouchAction | null {
   const ctrl = !!(e.ctrlKey || e.metaKey);
   if (e.altKey) return null;
-  if (ctrl) return e.key.toLowerCase() === "d" ? "favorite" : null;
+  if (ctrl) return ({ d: "favorite", f: "search" } as const)[e.key.toLowerCase()] ?? null;
   switch (e.key) {
     case "ArrowUp": return "up";
     case "ArrowDown": return "down";
@@ -112,8 +116,8 @@ export function couchKeyAction(e: KeyLike): CouchAction | null {
 }
 
 /**
- * Bouton de la manette : A jouer, X fiche, Y favori, B retour, LB / RB rangée, Guide ou Vue + Menu
- * sortie. Gâchettes, Vue et Menu seuls : rien (aucun filtre ni tri dans le mode canapé).
+ * Bouton de la manette : A jouer, X fiche, Y favori, B retour, LB / RB rangée, Vue recherche, LT / RT
+ * launcher (dans la recherche seulement), Guide ou Vue + Menu sortie. Menu seul : rien.
  */
 export function couchPadAction(a: PadAction): CouchAction | null {
   switch (a) {
@@ -128,6 +132,10 @@ export function couchPadAction(a: PadAction): CouchAction | null {
     case "back": return "back";
     case "prevSection": return "prevRow";
     case "nextSection": return "nextRow";
+    case "nextSort": return "search";
+    case "prevFilter":
+    case "nextFilter":
+      return a;
     case "couch": return "exit";
     default: return null;
   }
