@@ -831,7 +831,7 @@ kbd {
 .achs__note--warn { color: var(--lx-warning); }
 .guides { display: flex; flex-direction: column; gap: var(--lx-space-2); padding: var(--lx-space-3); border: 1px solid var(--lx-border); border-radius: var(--lx-radius-l); }
 .guides__head { display: flex; align-items: center; gap: var(--lx-space-3); flex-wrap: wrap; }
-.guides__head h4 { flex: 1 1 auto; font-size: var(--lx-fs-s); font-weight: var(--lx-weight-medium); color: var(--lx-text-2); }
+.guides__head h4 { flex: 1 1 auto; margin: 0; font-size: var(--lx-fs-s); font-weight: var(--lx-weight-medium); color: var(--lx-text-2); }
 .guides__links { display: flex; gap: var(--lx-space-2); flex-wrap: wrap; }
 .guides__links .btn-ghost { height: var(--lx-control-m); padding: 0 var(--lx-space-3); font-size: var(--lx-fs-s); }
 .guides__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: var(--lx-space-2); }
