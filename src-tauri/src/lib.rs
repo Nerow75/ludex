@@ -43,6 +43,7 @@ mod news;
 mod notify;
 mod quick;
 mod performance;
+mod playnite;
 mod problem_report;
 mod session;
 mod story;
@@ -152,6 +153,8 @@ struct AppState {
     workshop_busy: AtomicBool,
     /// Archive d'import lue et vérifiée, en attente de confirmation (`transfer.rs`).
     pending_import: Mutex<Option<transfer::Export>>,
+    /// Bibliothèque Playnite lue, en attente de confirmation (`playnite.rs`).
+    pending_playnite: Mutex<Option<playnite::Library>>,
     /// Annonces officielles des jeux (`news.rs`), lues à l'ouverture d'une fiche.
     news: Mutex<news::NewsCache>,
     /// Une vérification des actualités des jeux « En cours » tourne déjà.
@@ -2981,6 +2984,7 @@ pub fn run() {
                 saves_busy: AtomicBool::new(false),
                 saves_lock: Mutex::new(()),
                 pending_import: Mutex::new(None),
+                pending_playnite: Mutex::new(None),
                 news_busy: AtomicBool::new(false),
                 pending_news: Mutex::default(),
                 relocating: AtomicBool::new(false),
@@ -3249,7 +3253,10 @@ pub fn run() {
             transfer::cancel_import,
             transfer::apply_import,
             daily_copy::data_copies,
-            daily_copy::open_data_copy
+            daily_copy::open_data_copy,
+            playnite::import_playnite,
+            playnite::cancel_playnite,
+            playnite::apply_playnite
         ])
         .build(context)
         .expect("error while running tauri application")

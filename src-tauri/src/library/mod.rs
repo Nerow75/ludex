@@ -843,7 +843,7 @@ fn is_inside(dir: &str, parent: &str) -> bool {
 }
 
 /// Clé de comparaison d'un dossier : casse et séparateurs ignorés.
-fn dir_key(dir: &str) -> String {
+pub(crate) fn dir_key(dir: &str) -> String {
     dir.replace('/', "\\").trim_end_matches('\\').to_lowercase()
 }
 

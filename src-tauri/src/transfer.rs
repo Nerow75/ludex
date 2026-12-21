@@ -651,6 +651,13 @@ fn backup(data_dir: &Path, stamp: &str, data: &UserData, sessions: &[PastSession
     Ok(path.file_name().map(|n| n.to_string_lossy().into_owned()).unwrap_or_default())
 }
 
+/// Copie de sécurité de l'état actuel, pour un autre import que celui d'une archive (`playnite.rs`).
+pub fn safety_copy(app: &AppHandle, state: &AppState) -> Result<String, String> {
+    let root = lock(&state.images)?.root().to_path_buf();
+    let data = lock(&state.data)?.clone();
+    backup(&state.data_dir, &local_stamp("%Y-%m-%d_%H-%M-%S"), &data, &state.tracker.sessions(), &root, &app.package_info().version.to_string())
+}
+
 // ------------------------------------------------------------------------------------------------
 // Commandes
 
