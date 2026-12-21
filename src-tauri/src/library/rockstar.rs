@@ -23,7 +23,6 @@ fn known(title: &str) -> Option<(&'static str, &'static str)> {
     })
 }
 
-/// Exécutable à lancer : celui de la table, sinon le premier `Play*.exe` du dossier.
 fn launcher_exe(dir: &Path, title: &str) -> Option<std::path::PathBuf> {
     if let Some((exe, _)) = known(title) {
         let path = dir.join(exe);
@@ -38,7 +37,7 @@ fn launcher_exe(dir: &Path, title: &str) -> Option<std::path::PathBuf> {
         .filter(|p| {
             p.file_name()
                 .and_then(|n| n.to_str())
-                .is_some_and(|n| n.len() > 8 && n[..4].eq_ignore_ascii_case("play") && n.to_ascii_lowercase().ends_with(".exe"))
+                .is_some_and(|n| n.len() > 8 && n.get(..4).is_some_and(|start| start.eq_ignore_ascii_case("play")) && n.to_ascii_lowercase().ends_with(".exe"))
         })
         .collect();
     candidates.sort();
@@ -93,6 +92,19 @@ pub fn scan() -> Result<Option<Vec<Game>>, String> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn accented_file_names_do_not_break_the_search() {
+        let root = std::env::temp_dir().join(format!("ludex-rockstar-accents-{}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        fs::create_dir_all(&root).unwrap();
+        for name in ["Arrêté.txt", "gtaé-notes.txt", "説明書です.txt", "PlayGTAIV.exe"] {
+            fs::write(root.join(name), b"").unwrap();
+        }
+        let game = build("Grand Theft Auto IV", &root).unwrap();
+        assert!(game.launch_label.starts_with("PlayGTAIV.exe"));
+        let _ = fs::remove_dir_all(&root);
+    }
 
     #[test]
     fn builds_known_and_unknown_titles() {
