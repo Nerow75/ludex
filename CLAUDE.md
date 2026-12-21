@@ -80,7 +80,7 @@ Chaque fichier garde les règles et les choix de son domaine. Un renvoi « voir 
 | touches à « Pour toi », au récap, au journal des jours ou aux statistiques | `docs/claude/recap-et-stats.md` |
 | touches aux couleurs, thèmes, accents, logos, espacements, rayons, composants, ou crées un écran | `DESIGN.md` (système), puis `docs/claude/design.md` (accessibilité, thèmes) |
 | ajoutes ou traduis un texte, ou touches au choix de langue | `docs/claude/langue.md` |
-| publies une version, touches à l'installeur, aux mises à jour ou à la signature | `docs/claude/publication.md` |
+| publies une version, touches à l'installeur, aux mises à jour, à « Quoi de neuf » ou à la signature | `docs/claude/publication.md` |
 | reprends une fonctionnalité existante : ce qui a été testé, jamais vu à l'écran, et ses limites connues (chercher son nom, ne pas lire en entier) | `docs/claude/historique.md`, `docs/claude/historique-2.md`, `docs/claude/historique-3.md` |
 
 Tâches : projet Ludex du « Task board » (https://claude.ai/artifact/9Rzqv9bABa3Lop7dqCEbmu), commun aux deux postes. Idées non décidées : ancien tableau « Tâches NRW » (https://claude.ai/artifact/LLukjvgWpKWsVhMMez4a8t).
