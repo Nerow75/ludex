@@ -39,7 +39,30 @@ const MIN_SESSION: Duration = Duration::from_secs(60);
 /// Plafond d'une session : une mesure aberrante ne peut pas fausser le cumul.
 const MAX_SESSION: Duration = Duration::from_secs(24 * 3600);
 /// Enregistrement pendant la partie : fermer Ludex fait perdre au plus cette durée.
-const FLUSH_EVERY: u64 = 60;
+const FLUSH_EVERY: Duration = Duration::from_secs(60);
+
+#[derive(Clone, Copy, Debug)]
+struct Pace {
+    poll: Duration,
+    max_step: Duration,
+    detect_timeout: Duration,
+    grace_early: Duration,
+    grace: Duration,
+    min_session: Duration,
+    flush_every: Duration,
+}
+
+impl Pace {
+    const REAL: Pace = Pace {
+        poll: POLL,
+        max_step: MAX_STEP,
+        detect_timeout: DETECT_TIMEOUT,
+        grace_early: GRACE_EARLY,
+        grace: GRACE,
+        min_session: MIN_SESSION,
+        flush_every: FLUSH_EVERY,
+    };
+}
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize)]
 #[serde(rename_all = "lowercase")]
@@ -134,35 +157,24 @@ pub fn roots_for(game: &Game) -> Vec<String> {
 pub struct Session {
     pub game_id: String,
     roots: Vec<String>,
-    /// Cumuler le temps ? Faux quand le launcher le compte déjà (Steam, Galaxy).
     record: bool,
     started: Instant,
-    /// Correspondance entre l'horloge monotone et l'heure Unix, pour l'historique.
     epoch: (Instant, u64),
     last_poll: Option<(Instant, bool)>,
     last_seen: Option<Instant>,
-    /// Premier relevé où le jeu tournait (secondes Unix) : début de la session dans l'historique.
     first_seen: Option<u64>,
-    /// Session reprise : au premier relevé, seuls comptent les processus démarrés avant cette heure
-    /// (secondes Unix), pour ne pas confondre la partie d'avant avec un jeu relancé hors de Ludex.
     resume_before: Option<u64>,
     played: Duration,
-    /// Secondes déjà ajoutées au cumul.
     credited: u64,
-    /// Dernière phase transmise, pour ne signaler que les changements.
     reported: Option<Phase>,
-    /// Performances mesurées depuis le premier relevé où le jeu tournait (ou depuis la reprise).
     perf: Option<Recorder>,
-    /// Processus lancé par Ludex (jeu d'émulateur) : seul lui compte, pas un autre jeu ouvert dans le
-    /// même émulateur hors de Ludex. `None` : tout processus sous les dossiers du jeu.
     pid: Option<u32>,
+    pace: Pace,
 }
 
-/// Clôt une session qui ne peut pas reprendre (PC redémarré depuis) : ce qui a été mesuré
-/// jusqu'au dernier relevé va dans l'historique, et dans le cumul ce qui n'y était pas encore.
-pub fn close_stale(open: &OpenSession) -> (Option<PastSession>, u64) {
+fn close_stale(open: &OpenSession, min_session: Duration) -> (Option<PastSession>, u64) {
     let played = open.played.min(MAX_SESSION.as_secs());
-    if played < MIN_SESSION.as_secs() {
+    if played < min_session.as_secs() {
         return (None, 0);
     }
     let past = PastSession { game_id: open.game_id.clone(), start: open.start, secs: played, launcher: !open.record, merged: false };
@@ -187,7 +199,13 @@ impl Session {
             reported: None,
             perf: None,
             pid: None,
+            pace: Pace::REAL,
         }
+    }
+
+    fn with_pace(mut self, pace: Pace) -> Self {
+        self.pace = pace;
+        self
     }
 
     /// Suivi limité au processus lancé par Ludex (jeu d'émulateur).
@@ -196,8 +214,6 @@ impl Session {
         self
     }
 
-    /// Reprend une session enregistrée avant l'arrêt de Ludex. `None` si ses relevés précèdent ce
-    /// que l'horloge monotone peut représenter (PC redémarré depuis) : la session est alors close.
     pub fn resume(open: &OpenSession, now: Instant, now_unix: u64) -> Option<Session> {
         let at = |unix: u64| now.checked_sub(Duration::from_secs(now_unix.saturating_sub(unix)));
         let last_seen = at(open.last_seen)?;
@@ -217,6 +233,7 @@ impl Session {
             reported: None,
             perf: None,
             pid: open.pid,
+            pace: Pace::REAL,
         })
     }
 
@@ -277,9 +294,8 @@ impl Session {
         self.perf.get_or_insert_with(|| Recorder::new(start)).add(&sample, pc.total_memory);
     }
 
-    /// Entrée d'historique d'une session terminée, si elle a duré assez longtemps.
     pub fn past(&self) -> Option<PastSession> {
-        (self.played >= MIN_SESSION).then(|| PastSession {
+        (self.played >= self.pace.min_session).then(|| PastSession {
             game_id: self.game_id.clone(),
             start: self.first_seen.unwrap_or_else(|| self.unix(self.started)),
             secs: self.played.as_secs(),
@@ -288,15 +304,12 @@ impl Session {
         })
     }
 
-    /// Avance la session d'un relevé : `seen` indique si un processus du jeu tourne à `now`.
     pub fn tick(&mut self, now: Instant, seen: bool) -> Tick {
         let previous = self.last_poll.replace((now, seen));
         if seen {
-            // Seul l'intervalle entre deux relevés positifs compte : un écart trop long
-            // (veille, hibernation) n'est pas du jeu.
             if let Some((at, true)) = previous {
                 let step = now.saturating_duration_since(at);
-                if step <= MAX_STEP {
+                if step <= self.pace.max_step {
                     self.played = (self.played + step).min(MAX_SESSION);
                 }
             }
@@ -305,13 +318,13 @@ impl Session {
                 self.first_seen = Some(self.unix(now));
             }
         }
-        let installed = self.played >= MIN_SESSION;
+        let installed = self.played >= self.pace.min_session;
         let phase = match self.last_seen {
             _ if seen => Phase::Running,
-            None if now.saturating_duration_since(self.started) > DETECT_TIMEOUT => Phase::Ended,
+            None if now.saturating_duration_since(self.started) > self.pace.detect_timeout => Phase::Ended,
             None => Phase::Detecting,
             Some(last) => {
-                let grace = if installed { GRACE } else { GRACE_EARLY };
+                let grace = if installed { self.pace.grace } else { self.pace.grace_early };
                 if now.saturating_duration_since(last) > grace {
                     Phase::Ended
                 } else if installed {
@@ -324,7 +337,7 @@ impl Session {
 
         let played = self.played.as_secs();
         let pending = played - self.credited;
-        let flush = phase == Phase::Ended || pending >= FLUSH_EVERY;
+        let flush = phase == Phase::Ended || pending >= self.pace.flush_every.as_secs();
         let credit_secs = if self.record && installed && flush && pending > 0 {
             self.credited = played;
             pending
@@ -374,8 +387,7 @@ enum Msg {
     Resume,
 }
 
-/// Reprend les sessions enregistrées, ou clôt celles qui ne peuvent pas reprendre (PC redémarré).
-fn resume_open(journal: &Journal, sessions: &mut Vec<Session>, finished: &mut Vec<PastSession>, updates: &mut Vec<Update>) {
+fn resume_open(journal: &Journal, pace: Pace, sessions: &mut Vec<Session>, finished: &mut Vec<PastSession>, updates: &mut Vec<Update>) {
     let (now, now_unix) = (Instant::now(), unix_now());
     let boot = System::boot_time().unwrap_or(0);
     for open in journal.load_open() {
@@ -383,9 +395,9 @@ fn resume_open(journal: &Journal, sessions: &mut Vec<Session>, finished: &mut Ve
             continue;
         }
         match Session::resume(&open, now, now_unix).filter(|_| open.last_poll >= boot) {
-            Some(s) => sessions.push(s),
+            Some(s) => sessions.push(s.with_pace(pace)),
             None => {
-                let (past, credit_secs) = close_stale(&open);
+                let (past, credit_secs) = close_stale(&open, pace.min_session);
                 finished.extend(past.clone());
                 updates.push(Update { game_id: open.game_id, phase: Phase::Ended, credit_secs, start: Some(open.start), finished: past });
             }
@@ -399,10 +411,15 @@ pub struct Tracker {
     phases: Arc<Mutex<HashMap<String, Phase>>>,
     history: SharedHistory,
     perf: Arc<Store>,
+    pace: Pace,
 }
 
 impl Tracker {
-    pub fn spawn(mut journal: Journal, perf: Arc<Store>, on_update: impl Fn(Update) + Send + 'static) -> Self {
+    pub fn spawn(journal: Journal, perf: Arc<Store>, on_update: impl Fn(Update) + Send + 'static) -> Self {
+        Self::spawn_with(journal, perf, Pace::REAL, on_update)
+    }
+
+    fn spawn_with(mut journal: Journal, perf: Arc<Store>, pace: Pace, on_update: impl Fn(Update) + Send + 'static) -> Self {
         let (tx, rx) = mpsc::channel::<Msg>();
         let phases: Arc<Mutex<HashMap<String, Phase>>> = Arc::default();
         let shared = phases.clone();
@@ -413,13 +430,13 @@ impl Tracker {
             let mut probe: Option<Probe> = None;
             loop {
                 let incoming = if sessions.is_empty() {
-                    probe = None; // libère la liste des processus et les compteurs entre deux parties
+                    probe = None;
                     match rx.recv() {
                         Ok(m) => Some(m),
                         Err(_) => return,
                     }
                 } else {
-                    match rx.recv_timeout(POLL) {
+                    match rx.recv_timeout(pace.poll) {
                         Ok(m) => Some(m),
                         Err(RecvTimeoutError::Timeout) => None,
                         Err(RecvTimeoutError::Disconnected) => return,
@@ -429,7 +446,7 @@ impl Tracker {
                 let mut updates: Vec<Update> = Vec::new();
                 match incoming {
                     Some(Msg::Start(s)) if !sessions.iter().any(|known| known.game_id == s.game_id) => sessions.push(*s),
-                    Some(Msg::Resume) => resume_open(&journal, &mut sessions, &mut finished, &mut updates),
+                    Some(Msg::Resume) => resume_open(&journal, pace, &mut sessions, &mut finished, &mut updates),
                     _ => {}
                 }
 
@@ -439,7 +456,6 @@ impl Tracker {
                 let procs = probe.as_mut().map(Probe::processes).unwrap_or_default();
                 let now = Instant::now();
                 let seen: Vec<bool> = sessions.iter_mut().map(|s| s.sees(&procs)).collect();
-                // État du PC lu seulement quand un jeu tourne (compteurs de la carte graphique compris).
                 let pc = if seen.contains(&true) { probe.as_mut().and_then(Probe::pc) } else { None };
                 let mut seen = seen.into_iter();
                 let mut measured: Vec<(String, SessionPerf)> = Vec::new();
@@ -450,7 +466,6 @@ impl Tracker {
                         s.measure(&procs, pc, now);
                     }
                     let past = if tick.phase == Phase::Ended { s.past() } else { None };
-                    // Performances gardées seulement pour une session gardée dans l'historique.
                     if past.is_some()
                         && let Some(perf) = s.perf.take().and_then(Recorder::finish)
                     {
@@ -471,8 +486,6 @@ impl Tracker {
                     tick.phase != Phase::Ended
                 });
 
-                // Historique, puis sessions en cours, puis cumul (via `on_update`) : un arrêt entre
-                // deux écritures perd au plus un relevé, sans jamais compter deux fois.
                 journal.record(finished);
                 let open: Vec<OpenSession> = sessions.iter().filter_map(Session::snapshot).collect();
                 journal.save_open(&open);
@@ -487,7 +500,7 @@ impl Tracker {
         if let Err(e) = spawned {
             log::error!("Surveillance des sessions indisponible : {e}");
         }
-        Tracker { tx, phases, history, perf }
+        Tracker { tx, phases, history, perf, pace }
     }
 
     /// Reprend les sessions restées ouvertes à l'arrêt précédent de Ludex. À appeler une fois,
@@ -537,8 +550,6 @@ impl Tracker {
         self.start_process(game, None);
     }
 
-    /// Comme `start`, limité au processus lancé par Ludex quand il est connu (jeu d'émulateur :
-    /// l'émulateur peut tourner pour un autre jeu en même temps).
     pub fn start_process(&self, game: &Game, pid: Option<u32>) {
         let roots = roots_for(game);
         if roots.is_empty() {
@@ -546,11 +557,11 @@ impl Tracker {
         }
         let Ok(mut map) = self.phases.lock() else { return };
         if map.contains_key(&game.id) {
-            return; // relancé pendant la partie : la session en cours continue
+            return;
         }
         map.insert(game.id.clone(), Phase::Detecting);
         drop(map);
-        let session = Session::new(&game.id, roots, !game.launcher_tracks_playtime, Instant::now()).with_pid(pid);
+        let session = Session::new(&game.id, roots, !game.launcher_tracks_playtime, Instant::now()).with_pid(pid).with_pace(self.pace);
         if self.tx.send(Msg::Start(Box::new(session))).is_err()
             && let Ok(mut map) = self.phases.lock()
         {
@@ -577,6 +588,9 @@ pub fn game_running(game: &Game) -> bool {
     let session = Session::new(&game.id, roots, false, Instant::now());
     running_processes(&mut None).iter().any(|p| session.owns(&p.exe))
 }
+
+#[cfg(all(test, windows))]
+mod rehearsal;
 
 #[cfg(test)]
 mod tests {
@@ -850,15 +864,15 @@ mod tests {
     #[test]
     fn stale_sessions_are_closed_with_what_was_measured() {
         let open = interrupted(Instant::now());
-        let (past, credit) = close_stale(&open);
+        let (past, credit) = close_stale(&open, MIN_SESSION);
         assert_eq!((past.map(|p| p.secs), credit), (Some(90), 30));
 
         let steam = OpenSession { record: false, ..open.clone() };
-        let (past, credit) = close_stale(&steam);
+        let (past, credit) = close_stale(&steam, MIN_SESSION);
         assert_eq!((past.map(|p| p.launcher), credit), (Some(true), 0));
 
         let short = OpenSession { played: 40, credited: 0, ..open };
-        assert_eq!(close_stale(&short), (None, 0));
+        assert_eq!(close_stale(&short, MIN_SESSION), (None, 0));
     }
 
     /// Relevé réel des processus de ce PC : `cargo test processes_this_pc -- --ignored --nocapture`.
