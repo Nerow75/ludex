@@ -64,6 +64,11 @@ impl Welcome {
     pub fn forced(&self) -> bool {
         self.forced
     }
+
+    /// L'écran reste à montrer (nouvel utilisateur).
+    pub fn pending(&self) -> bool {
+        self.pending.load(Ordering::SeqCst)
+    }
 }
 
 fn forced() -> bool {

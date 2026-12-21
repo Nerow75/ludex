@@ -156,6 +156,9 @@ pub struct Settings {
     /// version installée. Propre à ce PC (jamais repris d'un import).
     #[serde(deserialize_with = "or_default", skip_serializing_if = "Option::is_none")]
     pub beta_updates: Option<bool>,
+    /// Dernière version dont les nouveautés ont été vues (`whats_new.rs`). `None` : aucune.
+    #[serde(deserialize_with = "or_default", skip_serializing_if = "Option::is_none")]
+    pub whats_new_seen: Option<String>,
     /// Thème de l'interface (écran Paramètres). Valeur inconnue : thème par défaut, sans perdre le reste.
     #[serde(deserialize_with = "or_default")]
     pub theme: Theme,
@@ -258,6 +261,7 @@ impl Default for Settings {
             launch_screen: true,
             welcome_shown: None,
             beta_updates: None,
+            whats_new_seen: None,
             theme: Theme::Dark,
             accent: Accent::Turquoise,
             language: crate::i18n::Language::System,
@@ -1096,6 +1100,7 @@ mod tests {
         data.settings.auto_saves = false;
         data.settings.quick_shortcut = "Ctrl+Shift+L".to_string();
         data.settings.welcome_shown = Some(true);
+        data.settings.whats_new_seen = Some("0.3.0".to_string());
         data.settings.couch_fullscreen = true;
         data.settings.launch_screen = false;
         data.settings.beta_updates = Some(false);

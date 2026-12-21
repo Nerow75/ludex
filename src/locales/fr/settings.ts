@@ -309,7 +309,10 @@ export default {
     check: "Rechercher une mise à jour",
     beta: "Recevoir les versions bêta",
     betaHelp: "Les nouveautés plus tôt, avec plus de risques de bugs. Une fois coupé, Ludex garde la version installée jusqu'à la prochaine version stable.",
-    repo: "Code source et nouveautés",
+    whatsNew: "Quoi de neuf",
+    whatsNewHelp: "Les nouveautés de la version installée.",
+    show: "Afficher",
+    repo: "Code source",
     repoHelp: "github.com/Nerow75/ludex",
     openRepo: "Voir le dépôt",
     servicesTitle: "Services en ligne contactés",
@@ -496,6 +499,13 @@ export default {
     next: "Suivant",
     back: "Retour",
     skip: "Passer l'accueil",
+  },
+
+  /** Nouveautés après une mise à jour (`WhatsNew`). Le numéro de version suit le titre. */
+  whatsNew: {
+    title: "Quoi de neuf dans Ludex",
+    close: "Continuer",
+    page: "Voir sur GitHub",
   },
 
   /** Contenu d'un export (`transfer.ts`). */

@@ -1030,6 +1030,20 @@ export const closeWindow = () => invoke<void>("window_close");
 /** « Revoir l'écran de premier lancement » (Paramètres) : l'écran redevient dû. */
 export const welcomeAgain = () => invoke<WelcomeInfo>("welcome_again");
 
+/** « Quoi de neuf » : notes de la version installée. */
+export interface WhatsNewInfo {
+  version: string;
+  /** Markdown dans les deux langues (`releaseNotes.ts`). */
+  notes: string;
+  /** Première ouverture après une mise à jour : à montrer sans être demandé. */
+  due: boolean;
+}
+export const whatsNew = () => invoke<WhatsNewInfo>("whats_new");
+/** Panneau fermé : ces notes ne reviendront plus d'elles-mêmes. */
+export const whatsNewDone = () => invoke<void>("whats_new_done");
+/** Page GitHub de la version installée. */
+export const openReleasePage = () => invoke<void>("open_release_page");
+
 export type Theme = "dark" | "light" | "system" | "oled" | "contrast" | "dusk" | "phosphor" | "mist";
 export const THEMES: readonly Theme[] = ["dark", "light", "system", "oled", "contrast", "dusk", "phosphor", "mist"];
 export const OWN_ACCENT_THEMES: readonly Theme[] = ["dusk", "phosphor", "mist"];

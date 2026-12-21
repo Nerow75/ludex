@@ -58,6 +58,7 @@ mod transfer;
 mod tray;
 mod watch;
 mod welcome;
+mod whats_new;
 mod window_controls;
 mod wishlist;
 mod workshop;
@@ -2977,6 +2978,7 @@ pub fn run() {
             notify_preview(app.handle());
             // Avant toute écriture dans le dossier de données : premier lancement ou habitué ?
             let welcome = welcome::Welcome::detect(&app.state::<AppState>());
+            app.manage(whats_new::WhatsNew::detect(&app.state::<AppState>(), &welcome));
             app.manage(welcome);
             // Compte GOG facultatif : jetons relus dans le coffre chiffré (aucune requête ici).
             app.manage(gog_online::Gog::new(&app.state::<AppState>().data_dir));
@@ -3177,6 +3179,9 @@ pub fn run() {
             window_controls::window_toggle_maximize,
             window_controls::window_close,
             welcome::welcome_again,
+            whats_new::whats_new,
+            whats_new::whats_new_done,
+            whats_new::open_release_page,
             relocate::data_location,
             relocate::choose_data_dir,
             relocate::move_data,

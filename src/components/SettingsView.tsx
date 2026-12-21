@@ -38,6 +38,7 @@ import {
   THEME_LABEL,
   THEMES,
   welcomeAgain,
+  whatsNew,
   type ImportDone,
   type ImportMode,
   type ImportPreview,
@@ -47,6 +48,7 @@ import {
   type SourceReport,
   type UpdateInfo,
   type WelcomeInfo,
+  type WhatsNewInfo,
 } from "../lib/api";
 import { activeCustomTheme, applyAccent, applyCustomTheme, applyTheme, hasOwnAccent } from "../lib/theme";
 import { CustomThemes } from "./CustomThemes";
@@ -67,6 +69,8 @@ interface Props {
   onShown: (ids: string[]) => void;
   /** « Revoir l'écran de premier lancement ». */
   onWelcome: (info: WelcomeInfo) => void;
+  /** « Quoi de neuf » de la version installée. */
+  onWhatsNew: (info: WhatsNewInfo) => void;
   /** Mise à jour déjà trouvée (barre du haut), et son installation. */
   update: UpdateInfo | null;
   onInstallUpdate: (info: UpdateInfo) => void;
@@ -116,7 +120,7 @@ export function Switch({ label, icon, detail, checked, disabled, onChange }: { l
   );
 }
 
-export function SettingsView({ scan, onScan, onShown, onWelcome, update, onInstallUpdate, onImported, onReport, onToast }: Props) {
+export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, update, onInstallUpdate, onImported, onReport, onToast }: Props) {
   const [info, setInfo] = useState<SettingsInfo | null>(null);
   const [error, setError] = useState<string | null>(null);
   // Saisie du raccourci : `null` hors saisie, sinon les modificateurs tenus.
@@ -704,6 +708,13 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, update, onInsta
                 toggle({ betaUpdates: v }, () => setBetaUpdates(v));
               }}
             />
+            <div className="set__row">
+              <span className="set__text">
+                <span>{tx.about.whatsNew}</span>
+                <small>{tx.about.whatsNewHelp}</small>
+              </span>
+              <button type="button" className="btn-ghost set__small" data-nav onClick={() => whatsNew().then(onWhatsNew).catch(fail)}>{tx.about.show}</button>
+            </div>
             <div className="set__row">
               <span className="set__text">
                 <span>{tx.about.repo}</span>

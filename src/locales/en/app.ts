@@ -76,6 +76,7 @@ export default {
     removedDetail: "Add it again and it gets its playtime back",
     notRemoved: "Game not removed",
     welcomeNotSaved: "First launch not saved",
+    whatsNewNotSaved: "Couldn't save that you've seen what's new",
   },
   announce: {
     loaded: (count: string) => `Library loaded: ${count}`,

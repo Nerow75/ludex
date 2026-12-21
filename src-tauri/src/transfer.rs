@@ -530,6 +530,7 @@ pub fn combine(current: &UserData, incoming: UserData, mode: Mode, seed: u64) ->
             out.settings.data_dir = here.data_dir.clone();
             out.settings.launch_at_startup = here.launch_at_startup;
             out.settings.welcome_shown = here.welcome_shown.or(Some(true));
+            out.settings.whats_new_seen = here.whats_new_seen.clone();
             out.settings.tray_hint_shown = here.tray_hint_shown;
             out.settings.beta_updates = here.beta_updates;
             // Dossiers de ROMs : chemins de ce PC. Le choix d'émulateur par console suit l'archive.
@@ -1010,7 +1011,9 @@ mod tests {
         here.settings.saves_dir = Some(PathBuf::from(r"E:\Ailleurs"));
         here.settings.launch_at_startup = true;
         here.settings.data_dir = Some(PathBuf::from(r"F:\Ludex"));
+        here.settings.whats_new_seen = Some("0.3.0".into());
         let mut incoming = back.data;
+        incoming.settings.whats_new_seen = Some("0.2.0".into());
         incoming.settings.data_dir = Some(PathBuf::from(r"D:\Ludex"));
         let result = combine(&here, incoming, Mode::Replace, 0);
         for img in covers_to_write(&back.covers, &result) {
@@ -1020,6 +1023,7 @@ mod tests {
         assert!(covers::file(&other, "riot:valorant", Kind::Cover, picked).unwrap().is_file());
         assert_eq!(result.settings.saves_dir, Some(PathBuf::from(r"E:\Ailleurs")));
         assert_eq!(result.settings.data_dir, Some(PathBuf::from(r"F:\Ludex")));
+        assert_eq!(result.settings.whats_new_seen.as_deref(), Some("0.3.0"));
         assert!(result.settings.launch_at_startup);
         // Canal des mises à jour : lié à la version installée sur ce PC, l'archive ne le change pas.
         assert!(result.settings.beta_updates.is_none());

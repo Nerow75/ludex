@@ -78,6 +78,7 @@ export default {
     removedDetail: "Ajouté de nouveau, il retrouvera son temps de jeu",
     notRemoved: "Jeu non retiré",
     welcomeNotSaved: "Premier lancement non enregistré",
+    whatsNewNotSaved: "Nouveautés vues non enregistrées",
   },
   /** Annonces pour les lecteurs d'écran (région `aria-live`). */
   announce: {

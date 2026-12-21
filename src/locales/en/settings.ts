@@ -307,7 +307,10 @@ export default {
     check: "Check for updates",
     beta: "Get beta versions",
     betaHelp: "New features earlier, with a higher risk of bugs. Once turned off, Ludex keeps the installed version until the next stable one.",
-    repo: "Source code and news",
+    whatsNew: "What's new",
+    whatsNewHelp: "What changed in the installed version.",
+    show: "Show",
+    repo: "Source code",
     repoHelp: "github.com/Nerow75/ludex",
     openRepo: "Open the repository",
     servicesTitle: "Online services contacted",
@@ -488,6 +491,12 @@ export default {
     next: "Next",
     back: "Back",
     skip: "Skip welcome",
+  },
+
+  whatsNew: {
+    title: "What's new in Ludex",
+    close: "Continue",
+    page: "View on GitHub",
   },
 
   transfer: {

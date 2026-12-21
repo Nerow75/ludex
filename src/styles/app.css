@@ -1856,6 +1856,18 @@ button.jgame__head:hover, button.jgame__head:focus-visible { background: var(--l
 .welcome__go { display: flex; align-items: center; gap: var(--lx-space-3); }
 .welcome__go .btn-play { padding: 0 var(--lx-space-6); }
 .welcome__hint { display: inline-flex; gap: var(--lx-space-1); }
+/* « Quoi de neuf » : même écran ; seule la liste défile, le bouton reste visible. */
+.whatsnew { overflow: hidden; }
+.whatsnew__panel { max-height: 100%; min-height: 0; }
+.whatsnew__body {
+  flex: 0 1 auto; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: var(--lx-space-4);
+  padding-right: var(--lx-space-3); color: var(--lx-text-2); border-radius: var(--lx-radius-s);
+}
+.whatsnew__body h2 { font-size: var(--lx-fs-l); font-weight: var(--lx-weight-medium); color: var(--lx-text); }
+.whatsnew__body ul { margin: 0; padding-left: var(--lx-space-5); display: flex; flex-direction: column; gap: var(--lx-space-3); }
+.whatsnew__body li::marker { color: var(--lx-text-3); }
+.whatsnew__body b { color: var(--lx-text); font-weight: var(--lx-weight-strong); }
+.whatsnew__body code { font-family: var(--lx-font-mono); font-size: var(--lx-fs-s); word-break: break-word; }
 @keyframes welcome-in { from { opacity: 0; transform: translateY(8px); } }
 /* Parcours en étapes : points en haut, contenu qui monte de 8 px à chaque étape. */
 .welcome__top { display: flex; align-items: center; justify-content: space-between; gap: var(--lx-space-4); }

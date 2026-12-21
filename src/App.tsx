@@ -64,8 +64,11 @@ import {
   type Status,
   type UpdateInfo,
   type WelcomeInfo,
+  type WhatsNewInfo,
   welcome as getWelcome,
   welcomeDone,
+  whatsNew as getWhatsNew,
+  whatsNewDone,
 } from "./lib/api";
 import { newsToast } from "./lib/news";
 import { saleToast } from "./lib/wishlist";
@@ -124,6 +127,7 @@ import { ReportDialog } from "./components/ReportDialog";
 import { SettingsView } from "./components/SettingsView";
 import { EmptyState, LibrarySkeleton } from "./components/States";
 import WelcomeScreen from "./components/WelcomeScreen";
+import WhatsNew from "./components/WhatsNew";
 import { gamesCount, libraryAnnouncement } from "./lib/a11y";
 import CouchMode from "./components/CouchMode";
 import { LaunchScreen } from "./components/LaunchScreen";
@@ -269,6 +273,7 @@ export default function App() {
           if (ids.length) showToast({ title: t.app.toast.gamesBack(ids.length) });
         }}
         onWelcome={setWelcomeInfo}
+        onWhatsNew={setNewsInfo}
         update={update}
         onInstallUpdate={runUpdate}
         onReport={() => setReporting(true)}
@@ -679,6 +684,15 @@ export default function App() {
     getWelcome()
       .then(setWelcomeInfo)
       .catch(() => {}); // sans réponse, pas d'écran d'accueil : la bibliothèque reste utilisable
+  }, []);
+
+  // « Quoi de neuf » : ouvert seul après une mise à jour, ou depuis les Paramètres.
+  const [newsInfo, setNewsInfo] = useState<WhatsNewInfo | null>(null);
+  const newsOpen = useRef(false);
+  useEffect(() => {
+    getWhatsNew()
+      .then((info) => info.due && setNewsInfo(info))
+      .catch(() => {}); // sans réponse, rien à montrer
   }, []);
 
   // Réglage « Écran de lancement », gardé côté Rust : relu au démarrage et à chaque changement.
@@ -1428,10 +1442,10 @@ export default function App() {
       if (a) couchControl.current?.(a);
       return;
     }
-    // Story du récap, dialogue, écran de premier lancement ou menu contextuel ouvert : la manette les pilote
+    // Story du récap, dialogue, écran de premier lancement, « Quoi de neuf » ou menu contextuel ouvert : la manette les pilote
     // comme le clavier (B ou Menu ferment la story, croix et stick changent de page).
     const root = document.documentElement.classList;
-    if (root.contains("has-story") || root.contains("has-dialog") || welcomeOpen.current) {
+    if (root.contains("has-story") || root.contains("has-dialog") || welcomeOpen.current || newsOpen.current) {
       const key = PAD_MENU_KEYS[action];
       if (key) (document.activeElement ?? document.body).dispatchEvent(new KeyboardEvent("keydown", { key, bubbles: true }));
       return;
@@ -1541,9 +1555,14 @@ export default function App() {
 
   const showWelcome = welcomeReady(scan, !!welcomeInfo);
   welcomeOpen.current = showWelcome;
+  // Jamais en même temps que l'écran de premier lancement ni que celui d'un jeu qui démarre,
+  // ni par-dessus un signalement en cours.
+  const showNews = !!newsInfo && !!scan && !welcomeInfo && !launching && !reporting;
+  newsOpen.current = showNews;
   // Après le premier scan, jamais par-dessus l'écran de premier lancement.
   // Ni pendant que l'écran est dû mais attend la fin du scan.
-  const showCouch = couch && !!scan && !welcomeInfo;
+  // « Quoi de neuf » passe d'abord : le mode canapé s'ouvre quand il se ferme.
+  const showCouch = couch && !!scan && !welcomeInfo && !showNews;
   couchOpen.current = showCouch;
   const leaveCouch = () => {
     setCouchMode(false);
@@ -1973,6 +1992,17 @@ export default function App() {
           onExit={leaveCouch}
           onFullscreen={couchFullscreen}
           control={couchControl}
+        />
+      )}
+
+      {showNews && (
+        <WhatsNew
+          info={newsInfo}
+          pad={padConnected}
+          onClose={() => {
+            setNewsInfo(null);
+            whatsNewDone().catch((e) => showToast({ title: t.app.toast.whatsNewNotSaved, detail: String(e), error: true }, 5000));
+          }}
         />
       )}
 
