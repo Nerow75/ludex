@@ -399,14 +399,13 @@ pub enum Status {
     Unavailable,
 }
 
-/// Entrées du manifeste des jeux de la bibliothèque, seules gardées en mémoire.
 #[derive(Default)]
 pub struct Known {
     pub status: Status,
     entries: HashMap<String, Entry>,
-    /// Jeux déjà cherchés (id, titre, appid) et date de l'index utilisé.
     looked_up: HashSet<String>,
     checked: u64,
+    waiting: Vec<String>,
 }
 
 fn lookup_key(game: &Game) -> String {
@@ -430,6 +429,20 @@ impl Known {
 
     pub fn entry(&self, id: &str) -> Option<&Entry> {
         self.entries.get(id)
+    }
+
+    pub fn claim_backup(&mut self, id: &str) -> bool {
+        if self.status == Status::Loading {
+            if !self.waiting.iter().any(|w| w == id) {
+                self.waiting.push(id.to_string());
+            }
+            return false;
+        }
+        self.entries.contains_key(id)
+    }
+
+    pub fn take_waiting(&mut self) -> Vec<String> {
+        std::mem::take(&mut self.waiting)
     }
 
     #[cfg(test)]
@@ -1278,6 +1291,25 @@ Vide: null
         let none = Game::new(Platform::Other, "z", "Rien", Launch::Uri(String::new()));
         assert!(lookup.find(&none).is_none());
         assert_eq!(normalize_title("Assassin’s Creed® Unity : Édition"), "assassin s creed unity edition");
+    }
+
+    #[test]
+    fn a_backup_asked_before_the_database_is_read_waits_for_it() {
+        let manifest = parse_manifest(YAML.as_bytes()).unwrap();
+        let game = steam_game(Path::new(r"C:\Jeux"));
+        let mut known = Known::default();
+        assert!(!known.claim_backup(&game.id));
+        assert!(!known.claim_backup(&game.id));
+        known.select(&manifest, std::slice::from_ref(&game));
+        assert_eq!(known.take_waiting(), vec![game.id.clone()]);
+        assert!(known.take_waiting().is_empty());
+        assert!(known.claim_backup(&game.id));
+        assert!(!known.claim_backup("steam:1"));
+        assert!(known.take_waiting().is_empty());
+
+        let mut offline = Known { status: Status::Unavailable, ..Known::default() };
+        assert!(!offline.claim_backup(&game.id));
+        assert!(offline.take_waiting().is_empty());
     }
 
     #[test]

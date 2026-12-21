@@ -648,8 +648,6 @@ fn open_news(app: AppHandle, state: State<'_, AppState>, id: String, gid: String
     app.opener().open_url(&url, None::<&str>).map_err(|e| tr!("Impossible d'ouvrir le lien : {e}", "Couldn't open the link: {e}"))
 }
 
-/// Lit la base des sauvegardes (téléchargée au plus une fois par semaine) et garde les entrées des
-/// jeux de la bibliothèque. Recommence si la bibliothèque a changé pendant la lecture.
 fn resolve_saves(app: tauri::AppHandle) {
     let Some(state) = app.try_state::<AppState>() else { return };
     let needed = match (lock(&state.saves), lock(&state.games)) {
@@ -665,7 +663,6 @@ fn resolve_saves(app: tauri::AppHandle) {
         match saves::refresh_manifest(&dir) {
             Ok(manifest) => {
                 for _ in 0..3 {
-                    // Jeux copiés avant de verrouiller la base : même ordre que partout ailleurs.
                     let games = lock(&state.games).map(|g| g.clone()).unwrap_or_default();
                     let Ok(mut known) = lock(&state.saves) else { break };
                     if !known.needs_lookup(&games) {
@@ -682,7 +679,13 @@ fn resolve_saves(app: tauri::AppHandle) {
             }
         }
         state.saves_busy.store(false, Ordering::SeqCst);
+        copy_waiting(&app, &state);
     });
+}
+
+fn copy_waiting<R: Runtime>(app: &AppHandle<R>, state: &AppState) {
+    let waiting = lock(&state.saves).map(|mut known| known.take_waiting()).unwrap_or_default();
+    waiting.iter().for_each(|id| auto_backup(app, id));
 }
 
 /// Dossier des copies de sauvegardes : réglage, sinon `<dataDir>\Sauvegardes`, sinon
@@ -744,17 +747,15 @@ struct SavesEvent {
 
 const SAVES_EVENT: &str = "saves-backup";
 
-/// Copie automatique à la fin d'une partie d'une minute au moins, si le réglage est actif et le jeu
-/// connu de la base. Appelée hors du fil des sessions.
 fn auto_backup<R: Runtime>(app: &AppHandle<R>, game_id: &str) {
     let Some(state) = app.try_state::<AppState>() else { return };
     if !lock(&state.data).is_ok_and(|d| d.settings.auto_saves) {
         return;
     }
-    let Ok(game) = find_game(&state, game_id) else { return };
-    if !lock(&state.saves).is_ok_and(|k| k.entry(game_id).is_some()) {
-        return; // jeu inconnu de la base, ou base pas encore lue
+    if !lock(&state.saves).is_ok_and(|mut known| known.claim_backup(game_id)) {
+        return;
     }
+    let Ok(game) = find_game(&state, game_id) else { return };
     let event = match backup_game(&state, &game, saves::Reason::Auto) {
         Ok(o) => SavesEvent { id: game.id, title: game.title, copy: Some(o.copy), unchanged: o.unchanged, error: None },
         Err(e) if e == saves::NOTHING_FOUND => return,
