@@ -39,6 +39,7 @@ export default {
       `${frNum(days)} derniers jours : ${time}${sessions ? `, ${frNum(sessions)} session${s(sessions)}` : ""}. Parties lancées depuis Ludex.`,
     lastLaunched: "Dernier lancé",
     lastLaunchedLabel: (title: string) => `Dernier jeu lancé : ${title}, ouvrir sa fiche`,
+    report: "Signaler un problème",
     settings: "Paramètres",
     settingsHint: "Paramètres (Ctrl+,)",
   },

@@ -134,7 +134,7 @@ Ludex creates no account and sends no telemetry. It only contacts the public ser
 | Epic Games (`*.epicgames.com`), only with the account connected | Epic games not installed | Epic's tokens (encrypted on your PC), game catalog numbers |
 | Steam Web API (`api.steampowered.com`), only with a key saved | Full list of owned Steam games, community achievement guides | Your Web API key (encrypted on your PC), the account's Steam ID, the games' Steam numbers |
 
-Never sent: Windows user name, folder paths, Steam account identifier (except with the optional Web API key), playtime, favorites, notes, collections, contents of your files. The error log and the diagnostics report stay on your PC (the report is only copied when you click "Copy report", and it is anonymized).
+Never sent: Windows user name, folder paths, Steam account identifier (except with the optional Web API key), playtime, favorites, notes, collections, contents of your files. The error log and the diagnostics report stay on your PC (the report is only copied when you click "Copy report" or "Copy message", and it is anonymized). "Report a problem" opens a GitHub page filled with a summary without folders or game titles, shown before it opens.
 
 ## Development
 

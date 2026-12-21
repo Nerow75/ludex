@@ -72,6 +72,8 @@ interface Props {
   onInstallUpdate: (info: UpdateInfo) => void;
   /** Données importées : bibliothèque relue (collections, statuts, jeux manuels…). */
   onImported: (done: ImportDone) => void;
+  /** « Signaler un problème », aussi en bas de la barre latérale. */
+  onReport: () => void;
   onToast: (toast: { title: string; detail?: string; error?: boolean }) => void;
 }
 
@@ -114,7 +116,7 @@ export function Switch({ label, icon, detail, checked, disabled, onChange }: { l
   );
 }
 
-export function SettingsView({ scan, onScan, onShown, onWelcome, update, onInstallUpdate, onImported, onToast }: Props) {
+export function SettingsView({ scan, onScan, onShown, onWelcome, update, onInstallUpdate, onImported, onReport, onToast }: Props) {
   const [info, setInfo] = useState<SettingsInfo | null>(null);
   const [error, setError] = useState<string | null>(null);
   // Saisie du raccourci : `null` hors saisie, sinon les modificateurs tenus.
@@ -370,6 +372,7 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, update, onInsta
     <section className="set" aria-label={tx.title}>
       <div className="bar">
         <h2>{tx.title}</h2>
+        <button type="button" className="btn-ghost set__small" data-nav onClick={onReport}>{tx.report.title}</button>
       </div>
       {error && <p className="set__msg is-error" role="alert">{error}</p>}
       {!info ? (

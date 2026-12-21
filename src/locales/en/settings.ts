@@ -344,6 +344,26 @@ export default {
     show: "Show",
   },
 
+  report: {
+    title: "Report a problem",
+    close: "Close",
+    closeTitle: "Close (Esc)",
+    github: "With a GitHub account",
+    githubHelp:
+      "The GitHub page is public. Ludex fills it with this text only, with no folders or game titles, and nothing is published until you submit it there.",
+    publicText: "Text sent to GitHub",
+    loading: "Loading diagnostics…",
+    openGithub: "Open GitHub",
+    opened: "Page opened in your browser. Answer the two questions, add a title, then submit.",
+    noAccount: "Without a GitHub account",
+    noAccountHelp:
+      "Copy a message to send privately to the person who gave you Ludex. It's more complete: your user name and Steam account are replaced, but it mentions folders and game titles. Don't post it publicly.",
+    copy: "Copy message",
+    copied: "Message copied. Paste it, answer the two questions at the top, then send it.",
+    copyFailed: "Couldn't copy: select the text above.",
+    privateText: "Message to send privately",
+  },
+
   diagnostic: {
     state: {
       unknown: "Not read yet",

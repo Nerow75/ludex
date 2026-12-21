@@ -256,6 +256,7 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 
 ### Menus, toasts, états
 - **Menu contextuel** (`.cmenu`) : surface levée, filet, rayon m, `--lx-elev-2` ; entrées 32 px à rayon `inner`.
+- **Dialogue** (`.report`) : voile du fond à 72 %, boîte de 600 px au plus sur `--lx-surface`, filet, rayon l, `--lx-elev-3` ; titre 18 px et fermeture en haut, un seul bouton d'accent.
 - **Toast** (`.toast`) : surface levée, rayon m, `--lx-elev-2` ; action « Annuler » en texte d'accent.
 - **Vide** (`.empty`) : icône dans un carré de 40 px, titre 22 px, texte doux, actions secondaires.
 - **Chargement** (`.sk`) : reflet entre surface et surface levée, même forme que le contenu attendu.

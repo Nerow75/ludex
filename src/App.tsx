@@ -120,6 +120,7 @@ import { FAKE_GAMES, withFakeGames } from "./lib/fake";
 import { revealScroll } from "./lib/virtual";
 import { InlineInput } from "./components/InlineInput";
 import { DownloadIcon, GridIcon, ListIcon, LudexMark, PencilIcon, PlusIcon, RefreshIcon, SearchIcon, SlidersIcon, SparkIcon, TrashIcon } from "./components/Icons";
+import { ReportDialog } from "./components/ReportDialog";
 import { SettingsView } from "./components/SettingsView";
 import { EmptyState, LibrarySkeleton } from "./components/States";
 import WelcomeScreen from "./components/WelcomeScreen";
@@ -228,6 +229,8 @@ export default function App() {
   launchingRef.current = launching;
   /** Fermeture de l'écran de lancement depuis la manette (posée par LaunchScreen). */
   const launchClose = useRef<(() => void) | null>(null);
+  /** « Signaler un problème » ouvert. */
+  const [reporting, setReporting] = useState(false);
   const toastTimer = useRef<number>(undefined);
   /** Toast affiché et sa durée, pour Ctrl+Z et pour reprendre le compte à rebours après un survol. */
   const toastLive = useRef<{ toast: Toast | null; ms: number }>({ toast: null, ms: 0 });
@@ -268,6 +271,7 @@ export default function App() {
         onWelcome={setWelcomeInfo}
         update={update}
         onInstallUpdate={runUpdate}
+        onReport={() => setReporting(true)}
         onImported={(done) => {
           setScan(done.scan);
           loadCollections();
@@ -1424,9 +1428,10 @@ export default function App() {
       if (a) couchControl.current?.(a);
       return;
     }
-    // Story du récap, écran de premier lancement ou menu contextuel ouvert : la manette les pilote
+    // Story du récap, dialogue, écran de premier lancement ou menu contextuel ouvert : la manette les pilote
     // comme le clavier (B ou Menu ferment la story, croix et stick changent de page).
-    if (document.documentElement.classList.contains("has-story") || welcomeOpen.current) {
+    const root = document.documentElement.classList;
+    if (root.contains("has-story") || root.contains("has-dialog") || welcomeOpen.current) {
       const key = PAD_MENU_KEYS[action];
       if (key) (document.activeElement ?? document.body).dispatchEvent(new KeyboardEvent("keydown", { key, bubbles: true }));
       return;
@@ -1583,6 +1588,7 @@ export default function App() {
         onCreateSmart={() => editSmart({ id: null, name: "", rules: NO_RULES })}
         settingsActive={view.id === SETTINGS_ID}
         onSettings={() => goTo(SETTINGS_ID)}
+        onReport={() => setReporting(true)}
         onCouch={() => setCouchMode(true)}
       />
 
@@ -1937,6 +1943,8 @@ export default function App() {
           onClose={closeMenu}
         />
       )}
+
+      {reporting && <ReportDialog onClose={() => setReporting(false)} />}
 
       {showWelcome && (
         <WelcomeScreen

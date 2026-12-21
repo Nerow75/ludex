@@ -346,6 +346,27 @@ export default {
     show: "Afficher",
   },
 
+  /** « Signaler un problème » (`ReportDialog`). Les deux textes viennent de Rust. */
+  report: {
+    title: "Signaler un problème",
+    close: "Fermer",
+    closeTitle: "Fermer (Échap)",
+    github: "Avec un compte GitHub",
+    githubHelp:
+      "La page GitHub est publique. Ludex la remplit avec ce texte seulement, sans dossier ni titre de jeu, et rien n'est publié avant ta validation là-bas.",
+    publicText: "Texte envoyé à GitHub",
+    loading: "Lecture du diagnostic…",
+    openGithub: "Ouvrir GitHub",
+    opened: "Page ouverte dans ton navigateur. Réponds aux deux questions, ajoute un titre, puis valide.",
+    noAccount: "Sans compte GitHub",
+    noAccountHelp:
+      "Copie un message à envoyer en privé à la personne qui t'a donné Ludex. Il est plus complet : ton nom d'utilisateur et ton compte Steam sont remplacés, mais il cite des dossiers et des titres de jeux. Ne le publie pas.",
+    copy: "Copier le message",
+    copied: "Message copié. Colle-le, réponds aux deux questions du début, puis envoie-le.",
+    copyFailed: "Copie impossible : sélectionne le texte ci-dessus.",
+    privateText: "Message à envoyer en privé",
+  },
+
   /** Panneau du diagnostic (`DiagnosticPanel`, `diagnostic.ts`). Le rapport texte vient de Rust. */
   diagnostic: {
     state: {

@@ -2094,6 +2094,22 @@ button.diag__head:hover { border-color: var(--lx-border); }
   background: var(--lx-bg); color: var(--lx-text-2); font: var(--lx-fs-xs)/1.5 var(--lx-font-mono);
 }
 
+/* ---------- Signaler un problème ----------
+   Dialogue par-dessus l'app (z-index 41 : au-dessus des toasts et de l'accueil, sous la story). */
+.report { position: fixed; inset: 0; z-index: 41; display: grid; place-items: center; padding: var(--lx-space-10) var(--lx-space-6); background: color-mix(in srgb, var(--lx-bg) 72%, transparent); }
+.report__box {
+  width: min(600px, 100%); max-height: 100%; overflow-y: auto; display: flex; flex-direction: column; gap: var(--lx-space-4); padding: var(--lx-space-5) var(--lx-space-6);
+  border: 1px solid var(--lx-border); border-radius: var(--lx-radius-l); background: var(--lx-surface); box-shadow: var(--lx-elev-3);
+}
+.report__head { display: flex; align-items: center; justify-content: space-between; gap: var(--lx-space-3); }
+.report__head h2 { font-size: var(--lx-fs-xl); }
+.report__way { display: flex; flex-direction: column; align-items: flex-start; gap: var(--lx-space-2); }
+.report__way + .report__way { padding-top: var(--lx-space-4); border-top: 1px solid var(--lx-border); }
+.report__way h3 { font-size: var(--lx-fs-m); }
+.report__way p { font-size: var(--lx-fs-s); color: var(--lx-text-2); }
+.report__box > .set__msg { position: sticky; bottom: calc(var(--lx-space-5) * -1); margin: 0; padding: var(--lx-space-2) 0; background: var(--lx-surface); }
+.report__text { margin: 0; overflow: auto; white-space: pre-wrap; user-select: text; }
+
 /* ---------- Actualités (onglet de la fiche) ---------- */
 .news { list-style: none; margin: 0; padding: 0 var(--lx-space-2) 0 0; display: flex; flex-direction: column; max-height: 640px; overflow-y: auto; }
 .news__item + .news__item { border-top: 1px solid var(--lx-border); }

@@ -1201,6 +1201,16 @@ export interface Diagnostic {
 export const diagnostic = () => invoke<Diagnostic>("diagnostic");
 /** Journal d'erreurs (`logfile.rs`) montré dans l'Explorateur : chemin reconstruit côté Rust. */
 export const openLog = () => invoke<void>("open_log");
+/** Textes de « Signaler un problème » (`problem_report.rs`). */
+export interface ProblemReport {
+  /** Corps de l'issue GitHub, publique : ni chemin, ni titre de jeu, ni texte d'erreur. */
+  public: string;
+  /** Message à envoyer en privé : rapport complet du Diagnostic, anonymisé. */
+  message: string;
+}
+export const problemReport = () => invoke<ProblemReport>("problem_report");
+/** Issue GitHub remplie avec le dernier texte public lu : adresse et texte repris côté Rust. */
+export const openProblemReport = () => invoke<void>("open_problem_report");
 /** Page du dépôt de Ludex (« À propos ») : adresse fixée côté Rust. */
 export const openRepository = () => invoke<void>("open_repository");
 

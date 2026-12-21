@@ -38,6 +38,7 @@ export default {
       `Last ${enNum(days)} days: ${time}${sessions ? `, ${enNum(sessions)} session${s(sessions)}` : ""}. Games launched from Ludex.`,
     lastLaunched: "Last launched",
     lastLaunchedLabel: (title: string) => `Last launched game: ${title}, open details`,
+    report: "Report a problem",
     settings: "Settings",
     settingsHint: "Settings (Ctrl+,)",
   },

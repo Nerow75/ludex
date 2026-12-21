@@ -3,7 +3,7 @@ import { MAX_COLLECTION_NAME, recentPlaytime, type Game, type RecentPlaytime } f
 import { formatPlaytime, relativeTime } from "../lib/format";
 import { t } from "../lib/i18n";
 import { ACTIVITY_GROUP, groupOpen, MEMORIES_GROUP, MINE_GROUP, OPEN_GROUPS_DEFAULT, sideGroups, STEAM_GROUP, TOOLS_GROUP, type Section } from "../lib/sections";
-import { ChevronRightIcon, PlusIcon, SidebarIcon, SparkIcon, SlidersIcon, TvIcon } from "./Icons";
+import { ChevronRightIcon, PlusIcon, ReportIcon, SidebarIcon, SparkIcon, SlidersIcon, TvIcon } from "./Icons";
 import { InlineInput } from "./InlineInput";
 
 export const SIDEBAR_NARROW = "(max-width: 900px)";
@@ -25,6 +25,7 @@ interface Props {
   onCreateSmart: () => void;
   settingsActive: boolean;
   onSettings: () => void;
+  onReport: () => void;
   onCouch: () => void;
 }
 
@@ -82,7 +83,7 @@ export function useNarrowWindow(): boolean {
   return narrow;
 }
 
-export function Sidebar({ sections, active, onSelect, collapsed, floating, onToggle, onFloatClose, lastGame, onOpenGame, playing, historyKey, onCreateCollection, onCreateSmart, settingsActive, onSettings, onCouch }: Props) {
+export function Sidebar({ sections, active, onSelect, collapsed, floating, onToggle, onFloatClose, lastGame, onOpenGame, playing, historyKey, onCreateCollection, onCreateSmart, settingsActive, onSettings, onReport, onCouch }: Props) {
   const [recent, setRecent] = useState<RecentPlaytime | null>(null);
   const [creating, setCreating] = useState(false);
   const [opened, setOpened] = useState(readOpenGroups);
@@ -311,6 +312,10 @@ export function Sidebar({ sections, active, onSelect, collapsed, floating, onTog
               <b>{lastGame.title}</b>
             </button>
           )}
+          <button type="button" className="side__couch" onClick={() => pick(onReport)} aria-label={side.report} data-tip={side.report}>
+            <ReportIcon />
+            <span>{side.report}</span>
+          </button>
           <button
             type="button"
             className="side__item"
