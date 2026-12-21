@@ -43,6 +43,7 @@ mod news;
 mod notify;
 mod quick;
 mod performance;
+mod problem_report;
 mod session;
 mod story;
 mod settings;
@@ -3202,6 +3203,8 @@ pub fn run() {
             settings::open_repository,
             diagnostic::diagnostic,
             logfile::open_log,
+            problem_report::problem_report,
+            problem_report::open_problem_report,
             window_controls::window_enter_couch,
             window_controls::window_leave_couch,
             window_controls::window_couch_fullscreen,

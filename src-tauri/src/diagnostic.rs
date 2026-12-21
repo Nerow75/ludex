@@ -560,50 +560,53 @@ pub fn report(d: &Diagnostic, privacy: &Privacy, when: &dyn Fn(u64) -> String) -
 /// Diagnostic de ce PC d'après le dernier scan (aucun rescan : « Relire » passe par `scan_library`).
 #[tauri::command]
 pub async fn diagnostic(app: tauri::AppHandle) -> Result<Diagnostic, String> {
-    blocking(move || {
-        let state = app.state::<AppState>();
-        // Jeux puis préférences, jamais tenus ensemble.
-        let games = lock(&state.games)?.clone();
-        let manual: Vec<(String, bool)> = lock(&state.data)?.manual.iter().map(|m| (m.title.clone(), m.exe.is_file())).collect();
-        let busy = [
-            (Service::Images, &state.images_busy),
-            (Service::Art, &state.art_busy),
-            (Service::Details, &state.meta_busy),
-            (Service::Hltb, &state.hltb_busy),
-            (Service::Saves, &state.saves_busy),
-            (Service::Requirements, &state.requirements_busy),
-            (Service::News, &state.news_busy),
-            (Service::Workshop, &state.workshop_busy),
-            (Service::RetroArt, &crate::retro_art::BUSY),
-        ]
-        .into_iter()
-        .filter(|(_, flag)| flag.load(Ordering::SeqCst))
-        .map(|(s, _)| s)
-        .chain(crate::gog_achievements::get().filter(|g| g.busy()).map(|_| Service::GogAchievements))
-        .chain(crate::achievement_guides::get().filter(|g| g.busy()).map(|_| Service::SteamGuides))
-        .collect();
-        let input = Inputs {
-            version: app.package_info().version.to_string(),
-            windows: windows_version(),
-            webview: tauri::webview_version().ok(),
-            data_dir: state.data_dir.clone(),
-            last: crate::library::last_scan(),
-            games: &games,
-            manual,
-            busy,
-            discord: app.try_state::<crate::discord::Presence>().map(|p| p.status()).unwrap_or_default(),
-            gog: crate::gog_online::diag_state(&app),
-            epic: crate::epic_online::diag_state(&app),
-            steam_key: crate::steam_owned::diag_state(&app),
-        };
-        let privacy = Privacy::of_this_pc();
-        let mut diag = build(input, crate::library::locations, &local_time, &privacy);
-        // Dernières lignes du journal d'erreurs (`logfile.rs`), anonymisées comme le reste.
-        let dir = crate::logfile::dir().map(PathBuf::from).unwrap_or_else(|| state.data_dir.clone());
-        diag.report.push_str(&crate::logfile::report_section(&crate::logfile::tail(&dir, crate::logfile::TAIL_LINES), &privacy));
-        Ok(diag)
-    })
-    .await
+    blocking(move || collect(&app).map(|(diag, _)| diag)).await
+}
+
+/// Diagnostic complet et dernières lignes du journal (aussi pour « Signaler un problème »).
+pub fn collect(app: &tauri::AppHandle) -> Result<(Diagnostic, Vec<String>), String> {
+    let state = app.state::<AppState>();
+    // Jeux puis préférences, jamais tenus ensemble.
+    let games = lock(&state.games)?.clone();
+    let manual: Vec<(String, bool)> = lock(&state.data)?.manual.iter().map(|m| (m.title.clone(), m.exe.is_file())).collect();
+    let busy = [
+        (Service::Images, &state.images_busy),
+        (Service::Art, &state.art_busy),
+        (Service::Details, &state.meta_busy),
+        (Service::Hltb, &state.hltb_busy),
+        (Service::Saves, &state.saves_busy),
+        (Service::Requirements, &state.requirements_busy),
+        (Service::News, &state.news_busy),
+        (Service::Workshop, &state.workshop_busy),
+        (Service::RetroArt, &crate::retro_art::BUSY),
+    ]
+    .into_iter()
+    .filter(|(_, flag)| flag.load(Ordering::SeqCst))
+    .map(|(s, _)| s)
+    .chain(crate::gog_achievements::get().filter(|g| g.busy()).map(|_| Service::GogAchievements))
+    .chain(crate::achievement_guides::get().filter(|g| g.busy()).map(|_| Service::SteamGuides))
+    .collect();
+    let input = Inputs {
+        version: app.package_info().version.to_string(),
+        windows: windows_version(),
+        webview: tauri::webview_version().ok(),
+        data_dir: state.data_dir.clone(),
+        last: crate::library::last_scan(),
+        games: &games,
+        manual,
+        busy,
+        discord: app.try_state::<crate::discord::Presence>().map(|p| p.status()).unwrap_or_default(),
+        gog: crate::gog_online::diag_state(app),
+        epic: crate::epic_online::diag_state(app),
+        steam_key: crate::steam_owned::diag_state(app),
+    };
+    let privacy = Privacy::of_this_pc();
+    let mut diag = build(input, crate::library::locations, &local_time, &privacy);
+    // Dernières lignes du journal d'erreurs (`logfile.rs`), anonymisées comme le reste.
+    let dir = crate::logfile::dir().map(PathBuf::from).unwrap_or_else(|| state.data_dir.clone());
+    let log = crate::logfile::tail(&dir, crate::logfile::TAIL_LINES);
+    diag.report.push_str(&crate::logfile::report_section(&log, &privacy));
+    Ok((diag, log))
 }
 
 /// Version de Windows lisible : « Windows 11 Home 25H2 (build 26300.7171) ». Le registre écrit
