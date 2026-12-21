@@ -308,7 +308,7 @@ mod tests {
     #[test]
     fn a_looping_chain_of_pages_stops() {
         let mut bytes = GAMES.to_vec();
-        for page in bytes.chunks_exact_mut(PAGE).filter(|p| p[4] == KIND_EXTEND) {
+        for page in bytes.as_chunks_mut::<PAGE>().0.iter_mut().filter(|p| p[4] == KIND_EXTEND) {
             let id: [u8; 4] = page[..4].try_into().unwrap();
             page[9..13].copy_from_slice(&id);
         }
