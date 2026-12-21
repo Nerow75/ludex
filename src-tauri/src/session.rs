@@ -108,24 +108,25 @@ pub(crate) fn root_key(dir: &str) -> Option<String> {
     }
 }
 
-/// Dossiers où tournent les processus d'un jeu, reconstruits depuis l'état : dossier
-/// d'installation, plus pour Xbox le dossier de données du paquet (`%LOCALAPPDATA%\Packages\<famille>`),
-/// d'où certains paquets démarrent leurs exécutables (Minecraft Launcher et son Java).
+fn folder_roots(dir: &str) -> Vec<String> {
+    let Some(named) = root_key(dir) else { return Vec::new() };
+    let real = std::fs::canonicalize(dir).ok().and_then(|p| root_key(&p.to_string_lossy())).filter(|real| *real != named);
+    std::iter::once(named).chain(real).collect()
+}
+
 pub fn roots_for(game: &Game) -> Vec<String> {
-    // Jeu d'émulateur : c'est l'émulateur qui tourne, depuis son dossier (le dossier des ROMs n'a
-    // aucun exécutable). Le processus lancé par Ludex départage deux jeux du même émulateur.
     if game.platform == Platform::Emulation {
         return match &game.launch {
-            crate::library::Launch::Exec { path, .. } => path.parent().and_then(|d| root_key(&d.to_string_lossy())).into_iter().collect(),
+            crate::library::Launch::Exec { path, .. } => path.parent().map(|d| folder_roots(&d.to_string_lossy())).unwrap_or_default(),
             crate::library::Launch::Uri(_) => Vec::new(),
         };
     }
-    let mut roots: Vec<String> = game.install_dir.as_deref().and_then(root_key).into_iter().collect();
+    let mut roots = game.install_dir.as_deref().map(folder_roots).unwrap_or_default();
     if game.platform == Platform::Xbox
         && let Some(local) = std::env::var_os("LOCALAPPDATA")
     {
         let packages = std::path::Path::new(&local).join("Packages").join(&game.platform_id);
-        roots.extend(root_key(&packages.to_string_lossy()));
+        roots.extend(folder_roots(&packages.to_string_lossy()));
     }
     roots
 }
@@ -624,6 +625,29 @@ mod tests {
         assert!(roots_for(&epic).is_empty());
         epic.install_dir = Some(r"D:\Games\rocketleague".into());
         assert_eq!(roots_for(&epic), vec![r"d:\games\rocketleague\".to_string()]);
+    }
+
+    #[cfg(windows)]
+    #[test]
+    fn a_game_behind_a_junction_is_followed_in_its_real_folder() {
+        let base = std::env::temp_dir().join(format!("ludex-session-jonction-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&base);
+        let real = base.join("XboxGames").join("Grounded").join("Content");
+        std::fs::create_dir_all(&real).unwrap();
+        let link = base.join("Paquet");
+        let made = std::process::Command::new("cmd").args(["/C", "mklink", "/J"]).arg(&link).arg(&real).output().unwrap();
+        assert!(made.status.success(), "{made:?}");
+
+        let mut game = Game::new(Platform::Epic, "Sugar", "Grounded", Launch::Uri(String::new()));
+        game.install_dir = Some(link.to_string_lossy().into_owned());
+        let s = Session::new(&game.id, roots_for(&game), true, Instant::now());
+        let exe = std::fs::canonicalize(&real).unwrap().join("Grounded.exe");
+        assert!(s.owns(&normalize(&exe.to_string_lossy())));
+        assert!(s.owns(&normalize(&link.join("Grounded.exe").to_string_lossy())));
+        assert!(!s.owns(&normalize(&base.join("XboxGames").join("Autre.exe").to_string_lossy())));
+
+        std::fs::remove_dir(&link).unwrap();
+        std::fs::remove_dir_all(&base).unwrap();
     }
 
     #[test]
