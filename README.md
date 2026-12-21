@@ -11,7 +11,7 @@ Ludex réunit dans une seule bibliothèque les jeux installés sur ton PC Window
 - **Lecture locale** : Ludex lit les fichiers et le registre des launchers installés, en lecture seule. Le jeu est toujours lancé par son launcher d'origine (ou par son exécutable quand il n'en a pas).
 - **Aucun compte obligatoire** : la bibliothèque se lit sans connexion à Steam, Epic, GOG ou autre. Seuls la section « Pas installés » et les succès GOG peuvent utiliser, si tu le choisis, ton compte GOG ou Epic Games (coupés par défaut, connexion sur la page de la boutique : Ludex ne voit jamais ton mot de passe) ou ta clé Web API Steam.
 - **Aucune télémétrie** : ni statistiques d'usage, ni rapport de plantage envoyé. Les quelques services publics contactés (images, fiches, durées de vie, mises à jour) sont listés plus bas, avec ce qui leur est envoyé.
-- **Tes données restent chez toi** : favoris, collections, notes, temps de jeu mesuré et réglages sont dans `%APPDATA%\com.ludex.app`. Tu peux les exporter dans une archive pour changer de PC.
+- **Tes données restent chez toi** : favoris, collections, notes, temps de jeu mesuré et réglages sont dans `%APPDATA%\com.ludex.app`. Ludex en garde une copie par jour (les 7 dernières), et tu peux les exporter dans une archive pour changer de PC.
 
 ## Launchers reconnus
 

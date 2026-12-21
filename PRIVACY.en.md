@@ -8,7 +8,7 @@ Ludex is a local game launcher. It has no server and no telemetry and asks for n
 
 To find your games, Ludex reads, read only, the files and registry keys of the installed launchers (Steam libraries, Epic manifests, the local databases of GOG Galaxy, Amazon Games and itch.io, Ubisoft, Rockstar and Xbox registry entries…), the "Jeux" or "Games" folders on your drives, the settings of installed emulators (game folders only) and known save folders. For emulated games, Ludex reads file names and, for a Switch game, a few header bytes (title number); never the rest of a ROM, nor BIOS, firmware or keys. None of this leaves your PC.
 
-What Ludex writes stays in `%APPDATA%\com.ludex.app` (preferences, play history, caches, error log) and, for save backups, in the folder you pick (`Documents\Ludex\Sauvegardes` by default).
+What Ludex writes stays in `%APPDATA%\com.ludex.app` (preferences, play history, their last 7 daily copies, caches, error log) and, for save backups, in the folder you pick (`Documents\Ludex\Sauvegardes` by default).
 
 ## Services contacted
 
