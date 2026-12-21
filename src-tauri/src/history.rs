@@ -141,11 +141,7 @@ pub struct Journal {
 impl Journal {
     pub fn open(dir: &Path) -> Self {
         let history_path = dir.join("sessions.json");
-        let sessions = fs::read_to_string(&history_path)
-            .ok()
-            .and_then(|text| serde_json::from_str::<HistoryFile>(&text).ok())
-            .map(|f| f.sessions)
-            .unwrap_or_default();
+        let sessions = crate::store::load_or_keep::<HistoryFile>(&history_path).sessions;
         Journal {
             history_path,
             open_path: dir.join("session-en-cours.json"),
@@ -285,6 +281,20 @@ mod tests {
         let dir = std::env::temp_dir().join(format!("ludex-test-{name}-{}", std::process::id()));
         let _ = fs::remove_dir_all(&dir);
         dir
+    }
+
+    #[test]
+    fn a_damaged_history_is_kept_aside_before_the_next_session() {
+        let dir = temp_dir("history-damaged");
+        fs::create_dir_all(&dir).unwrap();
+        let cut = r#"{"version":1,"sessions":[{"gameId":"epic:Sugar","start":1000,"#;
+        fs::write(dir.join("sessions.json"), cut).unwrap();
+        let journal = Journal::open(&dir);
+        assert!(journal.shared().lock().unwrap().is_empty());
+        journal.record(vec![past("steam:730", 9000, 600)]);
+        assert_eq!(Journal::open(&dir).shared().lock().unwrap().len(), 1);
+        assert_eq!(fs::read_to_string(dir.join("sessions.illisible.json")).unwrap(), cut);
+        let _ = fs::remove_dir_all(&dir);
     }
 
     #[test]

@@ -392,14 +392,10 @@ pub struct Store {
 }
 
 impl Store {
-    /// Lit `performances.json` du dossier de données. Absent, illisible ou d'une autre version : vide.
     pub fn open(dir: &Path) -> Self {
         let path = dir.join("performances.json");
-        let file = fs::read_to_string(&path)
-            .ok()
-            .and_then(|text| serde_json::from_str::<PerfFile>(&text).ok())
-            .filter(|f| (1..=VERSION).contains(&f.version))
-            .unwrap_or_default();
+        let read: PerfFile = crate::store::load_or_keep(&path);
+        let file = if (1..=VERSION).contains(&read.version) { read } else { PerfFile::default() };
         Store { path, file: Mutex::new(file) }
     }
 
@@ -897,11 +893,11 @@ mod tests {
         assert_eq!(again.sessions("epic:Sugar").len(), 1);
         assert_eq!(again.sessions("steam:1")[0], perf(900));
 
-        // Fichier d'une autre version ou abîmé : ignoré, sans erreur.
         fs::write(dir.join("performances.json"), r#"{"version":99,"games":{"steam:1":[]}}"#).unwrap();
         assert!(Store::open(&dir).sessions("epic:Sugar").is_empty());
         fs::write(dir.join("performances.json"), "{ abîmé").unwrap();
         assert!(Store::open(&dir).sessions("steam:1").is_empty());
+        assert_eq!(fs::read_to_string(dir.join("performances.illisible.json")).unwrap(), "{ abîmé");
         let _ = fs::remove_dir_all(&dir);
     }
 

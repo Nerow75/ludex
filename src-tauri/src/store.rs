@@ -8,6 +8,7 @@ use crate::collections::{self, Collection, Status};
 use crate::covers::{CustomArt, Kind, Picked};
 use crate::library::manual::{self, Custom, ManualGame};
 use crate::library::{Game, Platform, PlaytimeSource};
+use serde::de::DeserializeOwned;
 use serde::{Deserialize, Deserializer, Serialize};
 use std::collections::{BTreeMap, BTreeSet};
 use std::fs::{self, File};
@@ -288,28 +289,33 @@ fn keep_unreadable(path: &Path, bytes: &[u8]) -> io::Result<PathBuf> {
     Ok(copy)
 }
 
+pub fn load_or_keep<T: DeserializeOwned + Default>(path: &Path) -> T {
+    let name = path.file_name().unwrap_or_default().to_string_lossy();
+    let bytes = match fs::read(path) {
+        Ok(bytes) => bytes,
+        Err(e) => {
+            if e.kind() != io::ErrorKind::NotFound {
+                log::error!("{name} impossible à lire : {e}");
+            }
+            return T::default();
+        }
+    };
+    if bytes.trim_ascii().is_empty() {
+        return T::default();
+    }
+    serde_json::from_slice(&bytes).unwrap_or_else(|e| {
+        let place = format!("ligne {}, colonne {}", e.line(), e.column());
+        match keep_unreadable(path, &bytes) {
+            Ok(copy) => log::error!("{name} illisible ({place}), copie gardée : {}", copy.display()),
+            Err(e) => log::error!("{name} illisible ({place}), copie impossible : {e}"),
+        }
+        T::default()
+    })
+}
+
 impl UserData {
     pub fn load(path: &Path) -> Self {
-        let bytes = match fs::read(path) {
-            Ok(bytes) => bytes,
-            Err(e) => {
-                if e.kind() != io::ErrorKind::NotFound {
-                    log::error!("Préférences impossibles à lire : {e}");
-                }
-                return Self::default();
-            }
-        };
-        if bytes.trim_ascii().is_empty() {
-            return Self::default();
-        }
-        serde_json::from_slice(&bytes).unwrap_or_else(|e| {
-            let place = format!("ligne {}, colonne {}", e.line(), e.column());
-            match keep_unreadable(path, &bytes) {
-                Ok(copy) => log::error!("Préférences illisibles ({place}), copie gardée : {}", copy.display()),
-                Err(e) => log::error!("Préférences illisibles ({place}), copie impossible : {e}"),
-            }
-            Self::default()
-        })
+        load_or_keep(path)
     }
 
     pub fn save(&self, path: &Path) -> Result<(), String> {
