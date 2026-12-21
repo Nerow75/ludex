@@ -145,6 +145,9 @@ export default {
     completedOn: (date: string) => `Completed on ${date}`,
     count: (n: number) => `${enNum(n)} ${n === 1 ? "achievement" : "achievements"}`,
     percent: (n: number) => `${enNum(n)}%`,
+    almost: "Almost done",
+    almostLeft: (n: number) => `${enNum(n)} left`,
+    almostOpen: (title: string, n: number) => `${title}: ${enNum(n)} ${n === 1 ? "achievement" : "achievements"} left, open the 100% guide`,
   },
 
   progress: {

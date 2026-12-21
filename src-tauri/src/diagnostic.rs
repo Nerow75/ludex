@@ -31,11 +31,12 @@ pub enum Service {
     Epic,
     Steam,
     GogAchievements,
+    SteamGuides,
     RetroArt,
 }
 
 impl Service {
-    pub const ALL: [Service; 15] = [
+    pub const ALL: [Service; 16] = [
         Service::Images,
         Service::Art,
         Service::Details,
@@ -50,6 +51,7 @@ impl Service {
         Service::Epic,
         Service::Steam,
         Service::GogAchievements,
+        Service::SteamGuides,
         Service::RetroArt,
     ];
 
@@ -69,6 +71,7 @@ impl Service {
             Service::Epic => tr_str!("Compte Epic Games", "Epic Games account"),
             Service::Steam => tr_str!("Jeux Steam possédés", "Owned Steam games"),
             Service::GogAchievements => tr_str!("Succès GOG", "GOG achievements"),
+            Service::SteamGuides => tr_str!("Guides des succès Steam", "Steam achievement guides"),
             Service::RetroArt => tr_str!("Jaquettes des jeux d'émulateur", "Emulated game covers"),
         }
     }
@@ -90,6 +93,7 @@ impl Service {
             Service::Epic => tr_str!("API d'Epic Games", "Epic Games API"),
             Service::Steam => tr_str!("API Web de Steam (clé personnelle)", "Steam Web API (personal key)"),
             Service::GogAchievements => tr_str!("API gameplay de GOG", "GOG gameplay API"),
+            Service::SteamGuides => tr_str!("API Web de Steam (clé personnelle)", "Steam Web API (personal key)"),
             Service::RetroArt => tr_str!("libretro-thumbnails sur GitHub", "libretro-thumbnails on GitHub"),
         }
     }
@@ -570,6 +574,7 @@ pub async fn diagnostic(app: tauri::AppHandle) -> Result<Diagnostic, String> {
         .filter(|(_, flag)| flag.load(Ordering::SeqCst))
         .map(|(s, _)| s)
         .chain(crate::gog_achievements::get().filter(|g| g.busy()).map(|_| Service::GogAchievements))
+        .chain(crate::achievement_guides::get().filter(|g| g.busy()).map(|_| Service::SteamGuides))
         .collect();
         let input = Inputs {
             version: app.package_info().version.to_string(),

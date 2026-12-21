@@ -1,0 +1,61 @@
+import { describe, expect, it } from "vitest";
+import type { Achievement } from "./api";
+import { completionHours, isSecret, progressOf, remaining, shown, todoCount } from "./guide";
+
+function ach(apiName: string, unlocked: boolean, globalPercent: number | null, hidden = false): Achievement {
+  return {
+    store: "steam",
+    apiName,
+    name: hidden && !unlocked ? "" : apiName,
+    description: null,
+    icon: null,
+    iconGray: null,
+    hidden,
+    unlocked,
+    unlockedAt: unlocked ? 100 : null,
+    globalPercent,
+  };
+}
+
+const LIST = [
+  ach("RARE", false, 2.1),
+  ach("FAIT", true, 90),
+  ach("INCONNU", false, null),
+  ach("COMMUN", false, 41),
+  ach("SECRET", false, 12, true),
+  ach("AUSSI_COMMUN", false, 41),
+];
+
+describe("guide 100 %", () => {
+  it("garde les restants, du plus commun au plus rare, inconnus en dernier", () => {
+    expect(remaining(LIST).map((a) => a.apiName)).toEqual(["COMMUN", "AUSSI_COMMUN", "SECRET", "RARE", "INCONNU"]);
+  });
+
+  it("filtre selon le mode", () => {
+    const todo = new Set(["RARE", "FAIT", "ABSENT"]);
+    expect(shown(LIST, "all", todo)).toHaveLength(LIST.length);
+    expect(shown(LIST, "remaining", todo)).toHaveLength(5);
+    expect(shown(LIST, "todo", todo).map((a) => a.apiName)).toEqual(["RARE"]);
+    expect(todoCount(LIST, todo)).toBe(1);
+  });
+
+  it("calcule la progression sans arrondir à 100 % trop tôt", () => {
+    expect(progressOf(LIST)).toEqual({ unlocked: 1, total: 6, left: 5, percent: 16 });
+    const almost = [...Array.from({ length: 199 }, (_, i) => ach(`A${i}`, true, null)), ach("Z", false, null)];
+    expect(progressOf(almost).percent).toBe(99);
+    expect(progressOf([])).toEqual({ unlocked: 0, total: 0, left: 0, percent: 0 });
+  });
+
+  it("donne la durée complétionniste en heures", () => {
+    expect(completionHours({ name: "Hades", main: 1400, plus: 3000, full: 5700 })).toBe(95);
+    expect(completionHours({ name: "Court", main: 10, plus: null, full: 20 })).toBe(1);
+    expect(completionHours({ name: "Inconnu", main: 10, plus: null, full: null })).toBeNull();
+    expect(completionHours(null)).toBeNull();
+  });
+
+  it("reconnaît un succès caché pas encore débloqué", () => {
+    expect(isSecret(ach("S", false, null, true))).toBe(true);
+    expect(isSecret(ach("S", true, null, true))).toBe(false);
+    expect(isSecret(ach("S", false, null))).toBe(false);
+  });
+});

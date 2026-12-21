@@ -1,0 +1,9 @@
+{"response":{"total":42,"publishedfiledetails":[
+{"result":1,"publishedfileid":"2238809372","creator":"76561198000000001","creator_appid":766,"consumer_appid":1145360,"filename":"","file_size":"0","preview_url":"https://images.steamusercontent.com/ugc/1679375539263891234/5A1B2C3D4E5F60718293A4B5C6D7E8F901234567/","title":"100% Achievement Guide\u0007  (All Prophecies)","file_description":"Ne doit jamais sortir de Rust.","time_created":1600000000,"time_updated":1650000000,"visibility":0,"banned":false,"tags":[{"tag":"Achievements","display_name":"Achievements"}],"vote_data":{"score":0.97,"votes_up":1530,"votes_down":40}},
+{"result":1,"publishedfileid":"2231460116","creator":"76561198000000002","preview_url":"https://evil.example/ugc/1/ABCDEF0123456789ABCDEF/","title":"Keepsakes et Prophéties","vote_data":{"score":0.8,"votes_up":0,"votes_down":0}},
+{"result":9,"publishedfileid":"2233048814","title":"Guide retiré"},
+{"result":1,"publishedfileid":"2238809372","title":"Doublon"},
+{"result":1,"publishedfileid":"0","title":"Id nul"},
+{"result":1,"publishedfileid":"2235197064","creator":"pas un nombre","title":"   ","vote_data":{"votes_up":3,"votes_down":1}},
+{"result":1,"publishedfileid":2237471586,"creator":"76561198000000001","preview_url":"https://steamuserimages-a.akamaihd.net/ugc/123456789/0123456789ABCDEF0123/","title":"Speedrun et Rien à craindre","vote_data":{"votes_up":9,"votes_down":3}}
+]}}

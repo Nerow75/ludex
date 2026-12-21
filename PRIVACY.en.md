@@ -91,6 +91,10 @@ Without a key, the "Not installed" section shows Steam games already launched on
 | Host | When | Sent |
 | --- | --- | --- |
 | `api.steampowered.com/IPlayerService/GetOwnedGames` | When the key is saved, then list read again after 6 h or with "Refresh" | Your Web API key and the Steam ID (SteamID64) of this PC's account |
+| `api.steampowered.com/IPublishedFileService/QueryFiles` | "Remaining" or "To do" view of a game's Achievements tab, at most once a week per game | Your Web API key and the game's Steam number (no account identifier) |
+| `api.steampowered.com/ISteamUser/GetPlayerSummaries` | Right after, for the guide authors' names | Your Web API key and the authors' public Steam IDs |
+
+With the key, the Achievements tab also lists the game's six top rated "Achievements" guides from the Steam community: title, author name, votes and thumbnail, cached for a week in `achievement-guides.json`. Ludex never reads the text of a guide. With or without a key, "Guide", "Video", "All guides on Steam" and "100% videos" open in your browser an address built by Ludex: the game's guides on `steamcommunity.com` (filtered on "Achievements", searching the achievement's name) or a `youtube.com` search (game title and achievement name). For a hidden achievement not yet unlocked, only the game title is used. Achievements marked "To do" stay in `user-data.json`.
 
 "Get a key" opens `steamcommunity.com/dev/apikey` in your browser. "Install in Steam" opens Steam on the game (`steam://install/<number>`): Ludex downloads nothing for Steam.
 

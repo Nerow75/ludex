@@ -2,7 +2,9 @@ import { useEffect, useMemo, useState } from "react";
 import { withStore } from "../lib/achievements";
 import { showcase, type Showcase, type ShowcaseUnlock } from "../lib/api";
 import { formatAchievements, formatDate, formatPercent, relativeTime } from "../lib/format";
+import { FICHE_TAB_KEY, GUIDE_MODE_KEY } from "../lib/guide";
 import { t } from "../lib/i18n";
+import { remember } from "../lib/library";
 import type { SectionContext } from "../lib/sections";
 import { AchievementIcon } from "./AchievementList";
 import { Cover } from "./Cover";
@@ -39,6 +41,12 @@ export function ShowcaseView({ games, openGame }: SectionContext) {
   const open = (id: string) => {
     const game = byId.get(id);
     if (game) openGame(game);
+  };
+
+  const openGuide = (id: string) => {
+    remember(FICHE_TAB_KEY, "achievements");
+    remember(GUIDE_MODE_KEY, "remaining");
+    open(id);
   };
 
   if (load.state === "loading") {
@@ -103,6 +111,28 @@ export function ShowcaseView({ games, openGame }: SectionContext) {
           )}
         </div>
         <div className="vitrine__col">
+          {s.almost.length > 0 && (
+            <>
+              <h3 className="vitrine__h">{text.almost}<span><span className="sr-only">, </span>{s.almost.length}</span></h3>
+              <ol className="vitrine__list">
+                {s.almost.map((a) => {
+                  const game = byId.get(a.gameId);
+                  const left = a.total - a.unlocked;
+                  return (
+                    <li key={a.gameId}>
+                      <button type="button" className="vitrine__row" data-nav aria-label={text.almostOpen(a.gameTitle, left)} onClick={() => openGuide(a.gameId)}>
+                        {game ? <Cover game={game} className="vitrine__cover" /> : <AchievementIcon src={null} />}
+                        <span className="vitrine__name">{a.gameTitle}</span>
+                        <span className="vitrine__meta">{withStore(formatAchievements(a.unlocked, a.total), a.store)}</span>
+                        <span className="vitrine__side">{text.almostLeft(left)}</span>
+                      </button>
+                    </li>
+                  );
+                })}
+              </ol>
+            </>
+          )}
+
           {s.perfect.length > 0 && (
             <>
               <h3 className="vitrine__h">{text.perfect}<span><span className="sr-only">, </span>{s.perfect.length}</span></h3>

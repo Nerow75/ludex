@@ -417,6 +417,29 @@ export interface Achievement {
 }
 /** Succès d'un jeu : non débloqués les plus faciles d'abord, puis débloqués, le plus récent d'abord. */
 export const gameAchievements = (id: string) => invoke<Achievement[]>("game_achievements", { id });
+export interface AchievementGuide {
+  id: string;
+  title: string;
+  author: string | null;
+  positive: number | null;
+  votes: number;
+  previewUrl: string | null;
+}
+export interface AchievementGuides {
+  steam: boolean;
+  key: boolean;
+  guides: AchievementGuide[];
+  checked: number | null;
+  error: string | null;
+}
+export type HelpTarget = "guides" | "video";
+export const achievementGuides = (id: string, force = false) => invoke<AchievementGuides>("achievement_guides", { id, force });
+export const openAchievementGuide = (id: string, guide: string) => invoke<void>("open_achievement_guide", { id, guide });
+export const openAchievementHelp = (id: string, target: HelpTarget, achievement: string | null = null) =>
+  invoke<void>("open_achievement_help", { id, target, achievement });
+export const achievementTodo = (id: string) => invoke<string[]>("achievement_todo", { id });
+export const setAchievementTodo = (id: string, achievement: string, value: boolean) =>
+  invoke<string[]>("set_achievement_todo", { id, achievement, value });
 
 /** Ligne d'une configuration requise (texte de la boutique Steam, sans HTML). */
 export type RequirementKind = "system" | "cpu" | "memory" | "gpu" | "directx" | "storage" | "notes";
@@ -520,6 +543,14 @@ export interface Showcase {
   rarest: ShowcaseUnlock[];
   /** Les dix derniers déblocages. */
   recent: ShowcaseUnlock[];
+  almost: AlmostDone[];
+}
+export interface AlmostDone {
+  store: AchievementStore;
+  gameId: string;
+  gameTitle: string;
+  unlocked: number;
+  total: number;
 }
 export const showcase = () => invoke<Showcase>("showcase");
 /** Place prise par les jeux d'un launcher sur un disque. */

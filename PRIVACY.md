@@ -91,6 +91,10 @@ Sans clé, la section « Pas installés » montre les jeux Steam déjà lancés 
 | Hôte | Quand | Envoyé |
 | --- | --- | --- |
 | `api.steampowered.com/IPlayerService/GetOwnedGames` | À l'enregistrement de la clé, puis liste relue après 6 h ou par « Relire » | Ta clé Web API et l'identifiant Steam (SteamID64) du compte de ce PC |
+| `api.steampowered.com/IPublishedFileService/QueryFiles` | Mode « Restants » ou « À faire » de l'onglet Succès d'une fiche, au plus une fois par semaine et par jeu | Ta clé Web API et le numéro Steam du jeu (aucun identifiant de compte) |
+| `api.steampowered.com/ISteamUser/GetPlayerSummaries` | Juste après, pour le pseudo des auteurs des guides | Ta clé Web API et les identifiants Steam publics des auteurs |
+
+Avec la clé, l'onglet Succès liste aussi les six guides « Achievements » les mieux notés du jeu par la communauté Steam : titre, pseudo de l'auteur, votes et vignette, mis en cache une semaine dans `achievement-guides.json`. Ludex ne lit jamais le texte d'un guide. Avec ou sans clé, « Guide », « Vidéo », « Tous les guides sur Steam » et « Vidéos du 100 % » ouvrent dans ton navigateur une adresse construite par Ludex : les guides du jeu sur `steamcommunity.com` (filtrés « Achievements », avec le nom du succès cherché) ou une recherche `youtube.com` (titre du jeu et nom du succès). Pour un succès caché pas encore débloqué, seul le titre du jeu sert. Les succès marqués « À faire » restent dans `user-data.json`.
 
 « Obtenir une clé » ouvre `steamcommunity.com/dev/apikey` dans ton navigateur. « Installer dans Steam » ouvre Steam sur le jeu (`steam://install/<numéro>`) : Ludex ne télécharge rien pour Steam.
 

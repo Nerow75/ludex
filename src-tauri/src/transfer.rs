@@ -431,6 +431,12 @@ fn sanitize(mut data: UserData) -> UserData {
         .filter(|(id, _)| valid_id(id))
         .filter_map(|(id, a)| Some((id, crate::launch_args::clean(&a).ok()??)))
         .collect();
+    data.achievement_todo = std::mem::take(&mut data.achievement_todo)
+        .into_iter()
+        .filter(|(id, _)| valid_id(id))
+        .map(|(id, list)| (id, crate::store::clean_todo(&list)))
+        .filter(|(_, list)| !list.is_empty())
+        .collect();
     data.wishlist = crate::wishlist::clean(std::mem::take(&mut data.wishlist));
     let mut ids: BTreeSet<String> = BTreeSet::new();
     data.manual = std::mem::take(&mut data.manual)
@@ -539,6 +545,11 @@ pub fn combine(current: &UserData, incoming: UserData, mode: Mode, seed: u64) ->
             fill(&mut out.status, incoming.status);
             fill(&mut out.notes, incoming.notes);
             fill(&mut out.launch_args, incoming.launch_args);
+            for (id, list) in incoming.achievement_todo {
+                let mine = out.achievement_todo.entry(id).or_default();
+                mine.extend(list);
+                *mine = crate::store::clean_todo(mine);
+            }
             for (id, art) in incoming.covers {
                 let mine: &mut CustomArt = out.covers.entry(id).or_default();
                 for kind in Kind::ALL {

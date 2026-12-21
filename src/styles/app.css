@@ -814,6 +814,41 @@ kbd {
   font: var(--lx-fs-xs) var(--lx-font-mono); color: var(--lx-text-3); font-variant-numeric: tabular-nums;
 }
 .ach__when { color: var(--lx-text-2); }
+.ach__acts { flex: none; display: flex; align-items: center; gap: var(--lx-space-1); }
+.ach__act {
+  height: var(--lx-control-s); padding: 0 var(--lx-space-3); border: 1px solid var(--lx-border); border-radius: var(--lx-radius-m);
+  background: transparent; color: var(--lx-text-2); font-size: var(--lx-fs-xs); transition: background-color var(--lx-dur-1) var(--lx-ease), color var(--lx-dur-1) var(--lx-ease);
+}
+.ach__act:hover { background: var(--lx-surface-2); color: var(--lx-text); }
+.ach__act--todo[aria-pressed="true"] { border-color: var(--lx-accent); background: var(--lx-accent-soft); color: var(--lx-text); }
+.ach.is-todo .ach__name { color: var(--lx-text); }
+.achs__list--guide { max-height: 520px; }
+.achs__head { display: flex; flex-direction: column; gap: var(--lx-space-2); }
+.achs__summary { font: var(--lx-weight-medium) var(--lx-fs-m) var(--lx-font-mono); font-variant-numeric: tabular-nums; }
+.achs__meter { height: 4px; border-radius: var(--lx-radius-xs); background: var(--lx-surface-2); overflow: hidden; }
+.achs__meter span { display: block; height: 100%; border-radius: inherit; background: var(--lx-accent); }
+.achs__modes { align-self: flex-start; }
+.achs__note--warn { color: var(--lx-warning); }
+.guides { display: flex; flex-direction: column; gap: var(--lx-space-2); padding: var(--lx-space-3); border: 1px solid var(--lx-border); border-radius: var(--lx-radius-l); }
+.guides__head { display: flex; align-items: center; gap: var(--lx-space-3); flex-wrap: wrap; }
+.guides__head h4 { flex: 1 1 auto; font-size: var(--lx-fs-s); font-weight: var(--lx-weight-medium); color: var(--lx-text-2); }
+.guides__links { display: flex; gap: var(--lx-space-2); flex-wrap: wrap; }
+.guides__links .btn-ghost { height: var(--lx-control-m); padding: 0 var(--lx-space-3); font-size: var(--lx-fs-s); }
+.guides__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: var(--lx-space-2); }
+.guides__item {
+  width: 100%; height: 100%; display: flex; align-items: center; gap: var(--lx-space-3); padding: var(--lx-space-2);
+  border: 1px solid transparent; border-radius: var(--lx-radius-m); background: var(--lx-surface-2); color: inherit; text-align: left;
+  transition: border-color var(--lx-dur-1) var(--lx-ease);
+}
+.guides__item:hover, .guides__item:focus-visible { border-color: var(--lx-text-3); }
+.guides__thumb {
+  flex: none; width: 48px; height: 48px; border-radius: var(--lx-radius-s); object-fit: cover;
+  display: grid; place-items: center; background: var(--lx-surface); color: var(--lx-text-3);
+}
+.guides__text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: var(--lx-space-half); }
+.guides__title { font-size: var(--lx-fs-s); font-weight: var(--lx-weight-medium); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
+.guides__meta { font-size: var(--lx-fs-xs); color: var(--lx-text-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.guides__note { font-size: var(--lx-fs-xs); color: var(--lx-text-3); }
 
 .vitrine { display: flex; flex-direction: column; max-width: 1680px; container-type: inline-size; }
 .vitrine__stats { max-width: 960px; }
@@ -2038,7 +2073,7 @@ button.diag__head:hover { border-color: var(--lx-border); }
   .caption button, .top__tools button, .side__toggle, .side__item, .side__couch, .side__last, .side__add,
   .hist__row, .vitrine__row, .board__item, .recap__row, .facts button, .shelf__title.is-link, .strip__close,
   .strip__note, .fiche__link, .fiche__tab, .seg button, .pill button, .saves-page__row, button.jgame__head,
-  .couch__quit, .shots-folder, .news__head
+  .couch__quit, .shots-folder, .news__head, .ach__act, .guides__item
 ):hover:not(:disabled, :focus-visible) { outline: 1px solid var(--lx-text); outline-offset: -1px; }
 [data-theme="contrast"] :is(.card, .shelf__hit):hover .cover { outline-color: var(--lx-text); }
 [data-theme="contrast"] :is(.side__item[aria-current="page"], .seg button[aria-pressed="true"], .seg button[role="radio"][aria-checked="true"], .shots-folder[aria-current="true"]) { box-shadow: inset 0 0 0 2px var(--lx-text); }

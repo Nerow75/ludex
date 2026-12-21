@@ -190,7 +190,7 @@ export default {
     epicSignedOut: "Epic Games account signed out",
     epicDiagName: "Epic Games account",
     steamName: "Steam (Web API key)",
-    steamHelp: "Optional. Without a key, the « Not installed » section shows games already launched on your Steam account. With your personal Web API key, it shows all your games. The key is checked with Steam, then encrypted for your Windows account; Ludex never shows it in the Diagnostic or the export, and « Remove key » deletes it.",
+    steamHelp: "Optional. Without a key, the « Not installed » section shows games already launched on your Steam account. With your personal Web API key, it shows all your games, and a game's Achievements tab lists the top rated achievement guides. The key is checked with Steam, then encrypted for your Windows account; Ludex never shows it in the Diagnostic or the export, and « Remove key » deletes it.",
     steamOff: "No key: local list",
     steamOn: "Key saved: full list",
     steamRefused: "Steam refuses the saved key",
@@ -320,7 +320,7 @@ export default {
       images: { name: "Steam, Microsoft Store and Epic images", sent: "The address of each image shown, nothing else." },
       accounts: {
         name: "GOG and Epic Games accounts, Steam Web API key (optional, off by default)",
-        sent: "Only with an account connected or a key saved: the store's tokens or the Steam key (encrypted on this PC), the Steam account ID and game numbers, to list games not installed; GOG account: GOG achievements.",
+        sent: "Only with an account connected or a key saved: the store's tokens or the Steam key (encrypted on this PC), the Steam account ID and game numbers, to list games not installed; GOG account: GOG achievements; Steam key: a game's top rated achievement guides.",
       },
     },
     servicesNote:
