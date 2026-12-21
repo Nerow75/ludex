@@ -355,19 +355,32 @@ impl Privacy {
     }
 }
 
-/// Positions de `pat` dans `text`, casse ASCII ignorée (chemins Windows).
-fn find_all(text: &str, pat: &str) -> Vec<usize> {
+fn match_len(text: &str, pat: &[char]) -> Option<usize> {
+    let mut left = pat;
+    for (i, c) in text.char_indices() {
+        if left.is_empty() {
+            return Some(i);
+        }
+        for low in c.to_lowercase() {
+            left = left.strip_prefix(&[low])?;
+        }
+    }
+    left.is_empty().then_some(text.len())
+}
+
+fn find_all(text: &str, pat: &str) -> Vec<(usize, usize)> {
+    let pat: Vec<char> = pat.chars().flat_map(char::to_lowercase).collect();
     if pat.is_empty() {
         return Vec::new();
     }
     let mut found = Vec::new();
-    let mut i = 0;
-    while i + pat.len() <= text.len() {
-        if text.is_char_boundary(i) && text.get(i..i + pat.len()).is_some_and(|s| s.eq_ignore_ascii_case(pat)) {
-            found.push(i);
-            i += pat.len();
-        } else {
-            i += 1;
+    let mut from = 0;
+    for (start, _) in text.char_indices() {
+        if start >= from
+            && let Some(len) = match_len(&text[start..], &pat)
+        {
+            from = start + len;
+            found.push((start, from));
         }
     }
     found
@@ -390,17 +403,12 @@ fn is_sep(c: Option<char>) -> bool {
     matches!(c, Some('\\' | '/'))
 }
 
-/// Retire ce qui identifie l'utilisateur : dossier de l'utilisateur → `%USERPROFILE%`, nom
-/// d'utilisateur pris comme élément d'un chemin → `%USERNAME%`, numéro de compte Steam dans
-/// `userdata\<numéro>` → `userdata\<compte>`.
 pub fn anonymize(text: &str, privacy: &Privacy) -> String {
     let mut text = text.to_string();
     if let Some(home) = privacy.home.as_deref().map(|h| h.trim_end_matches(['\\', '/'])).filter(|h| h.len() >= 3) {
         for form in [home.to_string(), home.replace('\\', "/")] {
             let ranges: Vec<(usize, usize)> = find_all(&text, &form)
                 .into_iter()
-                .map(|i| (i, i + form.len()))
-                // Pas le début d'un autre dossier (`C:\Users\Anne` dans `C:\Users\Anne-Marie`).
                 .filter(|&(_, end)| text[end..].chars().next().is_none_or(|c| !c.is_alphanumeric() && c != '-' && c != '_' && c != '.'))
                 .collect();
             text = splice(&text, &ranges, "%USERPROFILE%");
@@ -409,7 +417,6 @@ pub fn anonymize(text: &str, privacy: &Privacy) -> String {
     if let Some(user) = privacy.user.as_deref().map(str::trim).filter(|u| u.chars().count() >= 2) {
         let ranges: Vec<(usize, usize)> = find_all(&text, user)
             .into_iter()
-            .map(|i| (i, i + user.len()))
             .filter(|&(start, end)| {
                 let next = text[end..].chars().next();
                 is_sep(text[..start].chars().next_back()) && (next.is_none() || is_sep(next) || next.is_some_and(|c| c.is_whitespace() || "\"'),;:".contains(c)))
@@ -417,14 +424,13 @@ pub fn anonymize(text: &str, privacy: &Privacy) -> String {
             .collect();
         text = splice(&text, &ranges, "%USERNAME%");
     }
-    // Numéro de compte Steam (steamid3) dans les chemins `userdata`.
     let ranges: Vec<(usize, usize)> = find_all(&text, "userdata")
         .into_iter()
-        .filter_map(|i| {
-            let start = i + "userdata".len() + 1;
-            if !is_sep(text[i + "userdata".len()..].chars().next()) {
+        .filter_map(|(_, end)| {
+            if !is_sep(text[end..].chars().next()) {
                 return None;
             }
+            let start = end + 1;
             let digits = text[start..].bytes().take_while(u8::is_ascii_digit).count();
             (digits > 0).then_some((start, start + digits))
         })
@@ -656,6 +662,22 @@ mod tests {
 
     fn privacy() -> Privacy {
         Privacy { home: Some(r"C:\Users\Anne".to_string()), user: Some("Anne".to_string()) }
+    }
+
+    #[test]
+    fn hides_accented_user_names_whatever_their_case() {
+        for (home, user, lower) in [
+            (r"C:\Users\Éloïse", "Éloïse", r"c:\users\ÉLOÏSE"),
+            (r"C:\Users\Éloïse", "Éloïse", r"c:\users\éloïse"),
+            (r"C:\Users\Zoé d'Été", "Zoé d'Été", r"c:\users\zoé d'été"),
+            (r"C:\Users\İbrahim", "İbrahim", r"c:\users\i̇brahim"),
+            (r"C:\Users\山田 太郎", "山田 太郎", r"c:\users\山田 太郎"),
+        ] {
+            let p = Privacy { home: Some(home.to_string()), user: Some(user.to_string()) };
+            assert_eq!(anonymize(&format!(r"{lower}\Jeux"), &p), r"%USERPROFILE%\Jeux", "{lower}");
+            let name = lower.rsplit('\\').next().unwrap();
+            assert_eq!(anonymize(&format!(r"D:\{name}\Jeux"), &p), r"D:\%USERNAME%\Jeux", "{name}");
+        }
     }
 
     #[test]
