@@ -28,6 +28,23 @@ jobs:
             exit 1
           }
 
+      - name: Lit les notes de version
+        id: notes
+        shell: bash
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          file="docs/releases/${version%%-*}.md"
+          if [ ! -s "$file" ]; then
+            echo "::error::Notes de version absentes : $file"
+            exit 1
+          fi
+          {
+            echo "body<<LUDEX_NOTES"
+            tr -d '\r' < "$file"
+            echo
+            echo "LUDEX_NOTES"
+          } >> "$GITHUB_OUTPUT"
+
       - uses: actions/setup-node@v4
         with:
           node-version: lts/*
@@ -49,7 +66,7 @@ jobs:
         with:
           tagName: ${{ github.ref_name }}
           releaseName: "Ludex __VERSION__"
-          releaseBody: "Télécharge l'installeur `-setup.exe` ci-dessous et lance-le. Les versions déjà installées se mettent à jour toutes seules."
+          releaseBody: ${{ steps.notes.outputs.body }}
           releaseDraft: false
-          prerelease: false
+          prerelease: ${{ contains(github.ref_name, '-') }}
           includeUpdaterJson: true
