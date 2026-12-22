@@ -448,7 +448,7 @@ mod tests {
         hades.playtime_minutes = Some(300);
         hades.favorite = true;
         hades.status = Some(Status::Done);
-        hades.achievements = Some(Achievements { store: AchievementStore::Steam, unlocked: 12, total: 49, last_unlocked: Some(5), unlock_times: vec![5] });
+        hades.achievements = Some(Achievements { store: AchievementStore::Steam, unlocked: 12, total: 49, last_unlocked: Some(5), unlock_times: vec![5], ..Default::default() });
         hades.install_dir = Some("C:\\Users\\Ana\\Jeux\\Hades".into());
         hades.note = Some("secret".into());
         let mut hidden = game(Platform::Steam, "7", "Jeu masqué");
