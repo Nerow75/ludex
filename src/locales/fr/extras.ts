@@ -111,6 +111,8 @@ export default {
     removeFavorite: "Retirer des favoris",
     status: "Statut",
     noStatus: "Aucun",
+    review: "Noter ce jeu…",
+    editReview: "Modifier mon avis…",
     addToCollection: "Ajouter à une collection",
     newCollection: "Nouvelle collection…",
     openFolder: "Ouvrir le dossier",

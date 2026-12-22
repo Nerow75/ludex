@@ -328,7 +328,7 @@ export default {
     title: "Données",
     export: "Exporter mes données",
     exportHelp:
-      "Favoris, statuts, notes, collections, temps mesuré, historique des parties, images perso et réglages, dans une archive .zip à importer sur un autre PC. Ni les caches ni les copies de sauvegardes.",
+      "Favoris, statuts, notes, avis, collections, temps mesuré, historique des parties, images perso et réglages, dans une archive .zip à importer sur un autre PC. Ni les caches ni les copies de sauvegardes.",
     exportBtn: "Exporter",
     exporting: "Export…",
     exported: (file: string, summary: string) => `Exporté dans « ${file} ». Contenu : ${summary}.`,
@@ -344,7 +344,7 @@ export default {
     merge: "Fusionner",
     replace: "Remplacer…",
     replaceNote:
-      "Favoris, statuts, notes, collections, jeux ajoutés, historique et réglages de ce PC seront remplacés par ceux de l'archive. Le dossier des copies et le lancement avec Windows restent ceux de ce PC.",
+      "Favoris, statuts, notes, avis, collections, jeux ajoutés, historique et réglages de ce PC seront remplacés par ceux de l'archive. Le dossier des copies et le lancement avec Windows restent ceux de ce PC.",
     mergeNote:
       "Fusionner garde tes choix sur ce PC et ajoute ceux de l'archive ; Remplacer prend ceux de l'archive à la place. Les jeux absents de ce PC gardent leurs données et les retrouvent une fois installés.",
     imported: (summary: string, backup: string) =>
@@ -602,6 +602,7 @@ export default {
     collections: (n: number) => count(n, "collection", "collections"),
     statuses: (n: number) => count(n, "statut", "statuts"),
     notes: (n: number) => count(n, "note", "notes"),
+    reviews: (n: number) => count(n, "avis", "avis"),
     playtimeGames: (n: number) => count(n, "temps de jeu mesuré", "temps de jeu mesurés"),
     sessions: (n: number) => count(n, "session", "sessions"),
     manualGames: (n: number) => count(n, "jeu ajouté à la main", "jeux ajoutés à la main"),

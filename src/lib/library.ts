@@ -1,23 +1,25 @@
 import { MOODS, STATUSES, type Game, type Mood, type Platform, type Status } from "./api";
 import { cleanTitle, formatAchievements, formatPlaytime, formatSize, relativeTime, releaseYear } from "./format";
 import { live, locale, t } from "./i18n";
+import { formatScore, matchesScore, SCORE_FILTERS, scoreOf, type ScoreFilter } from "./review";
 import { prepareQuery, searchRank } from "./search";
 import { onPlatform } from "./versions";
 
 export type Filter = "all" | "favorites" | "hidden" | Platform;
-export type Sort = "recent" | "playtime" | "title" | "size" | "year" | "achievements" | "lifespan";
+export type Sort = "recent" | "playtime" | "title" | "size" | "year" | "achievements" | "lifespan" | "rating";
 
-/** Filtres en plus du launcher : un tag Steam, une ambiance, un genre. `null` : pas de filtre. */
+/** Filtres en plus du launcher : un tag Steam, une ambiance, un genre, une note. `null` : pas de filtre. */
 export interface Facets {
   tag: string | null;
   mood: Mood | null;
   genre: string | null;
+  score: ScoreFilter | null;
 }
-export const NO_FACETS: Facets = { tag: null, mood: null, genre: null };
+export const NO_FACETS: Facets = { tag: null, mood: null, genre: null, score: null };
 
 /** Libellés des tris, dans la langue actuelle (relus à chaque accès). */
 export const SORT_LABEL: Record<Sort, string> = live(() => t.common.sort);
-export const SORTS: readonly Sort[] = ["recent", "playtime", "title", "size", "year", "achievements", "lifespan"];
+export const SORTS: readonly Sort[] = ["recent", "playtime", "title", "size", "year", "achievements", "lifespan", "rating"];
 
 /** Bibliothèque en grille de jaquettes ou en liste dense. */
 export type Layout = "grid" | "list";
@@ -72,6 +74,7 @@ const COMPARE: Record<Sort, (a: Game, b: Game) => number> = {
     known(achievementRatio(a), achievementRatio(b), true) || (b.achievements?.unlocked ?? 0) - (a.achievements?.unlocked ?? 0) || byTitle(a, b),
   // Le plus court d'abord : de quoi choisir un jeu à finir.
   lifespan: (a, b) => known(storyMinutes(a), storyMinutes(b), false) || byTitle(a, b),
+  rating: (a, b) => known(scoreOf(a), scoreOf(b), true) || byTitle(a, b),
 };
 
 /** Information sous le titre d'une jaquette, selon le tri choisi. */
@@ -90,6 +93,10 @@ export function sortMeta(game: Game, sort: Sort): string {
     case "lifespan": {
       const story = storyMinutes(game);
       return story === null ? t.common.sortMeta.unknownLifespan : t.common.sortMeta.story(formatPlaytime(story));
+    }
+    case "rating": {
+      const score = scoreOf(game);
+      return score === null ? t.common.sortMeta.unrated : t.common.sortMeta.rating(formatScore(score));
     }
     default:
       return relativeTime(game.lastPlayed);
@@ -111,15 +118,16 @@ export function matchesFilter(game: Game, filter: Filter): boolean {
   return filter === "all" || onPlatform(game, filter);
 }
 
-export function matchesFacets(game: Game, { tag, mood, genre }: Facets): boolean {
+export function matchesFacets(game: Game, { tag, mood, genre, score }: Facets): boolean {
   return (
     (!tag || !!game.details?.tags.includes(tag)) &&
     (!mood || !!game.details?.moods.includes(mood)) &&
-    (!genre || !!game.details?.genres.includes(genre))
+    (!genre || !!game.details?.genres.includes(genre)) &&
+    (!score || matchesScore(game, score))
   );
 }
 
-export const hasFacets = (f: Facets) => f.tag !== null || f.mood !== null || f.genre !== null;
+export const hasFacets = (f: Facets) => f.tag !== null || f.mood !== null || f.genre !== null || f.score !== null;
 
 /**
  * Jeux du filtre et des tags ou ambiances choisis. Pendant une recherche, classés par `searchRank`
@@ -205,11 +213,13 @@ export function remember(key: string, value: string) {
  * bibliothèque reste affiché en pastille (aucun jeu) jusqu'à ce qu'on le retire. */
 export function rememberedFacets(): Facets {
   const mood = remembered<Mood | "">("mood", MOODS, "");
-  return { tag: rememberedText("tag") || null, mood: mood || null, genre: rememberedText("genre") || null };
+  const score = remembered<ScoreFilter | "">("score", SCORE_FILTERS, "");
+  return { tag: rememberedText("tag") || null, mood: mood || null, genre: rememberedText("genre") || null, score: score || null };
 }
 
-export function rememberFacets({ tag, mood, genre }: Facets) {
+export function rememberFacets({ tag, mood, genre, score }: Facets) {
   remember("tag", tag ?? "");
   remember("mood", mood ?? "");
   remember("genre", genre ?? "");
+  remember("score", score ?? "");
 }

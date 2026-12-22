@@ -71,6 +71,7 @@ import { shownSessions } from "../lib/performance";
 import { SavesPanel } from "./SavesPanel";
 import { VersionsPanel, VersionSwitch } from "./VersionsPanel";
 import { RequirementsPanel } from "./RequirementsPanel";
+import { ReviewPanel } from "./ReviewPanel";
 import { markFocus, restoreFocus } from "./focus";
 
 interface Props {
@@ -112,6 +113,7 @@ interface Props {
   onStatus: (game: Game, status: Status | null) => void;
   /** Note vide : note effacée. */
   onNote: (game: Game, note: string) => void;
+  onReview: (game: Game) => void;
   /** Alias de recherche séparés par des virgules (vide : effacés). Rejette avec le message de Rust. */
   onAliases: (game: Game, text: string) => Promise<void>;
   /** Genres choisis à la place de ceux de Steam (vide : genres d'origine). */
@@ -789,6 +791,7 @@ export function GameStrip({
   collections,
   onStatus,
   onNote,
+  onReview,
   onAliases,
   onGenres,
   onLaunchArgs,
@@ -1040,6 +1043,8 @@ export function GameStrip({
               </button>
             )}
           </div>
+
+          <ReviewPanel game={game} onReview={onReview} />
 
           <div className="fiche__block">
             <div className="fiche__row">

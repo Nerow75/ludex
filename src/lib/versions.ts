@@ -1,4 +1,5 @@
-import { PLATFORM_LABEL, PLATFORMS, type Collection, type Game, type Platform, type Status } from "./api";
+import { PLATFORM_LABEL, PLATFORMS, type Collection, type Game, type Platform, type Review, type Status } from "./api";
+import { sameReview } from "./review";
 import { titleRank, titleWords } from "./search";
 
 const ARTICLES = new Set(["the", "a", "an", "le", "la", "les", "l"]);
@@ -81,6 +82,7 @@ function makeCard(versions: readonly Game[], main: Game): Game {
     versions,
     favorite: versions.some((v) => v.favorite),
     status: first((g) => g.status),
+    review: first((g) => g.review),
     lastPlayed: played || null,
     playtimeMinutes: sum(versions.map((v) => v.playtimeMinutes)),
     sizeOnDisk: sum(versions.map((v) => v.sizeOnDisk)),
@@ -114,6 +116,7 @@ export function ficheOf(card: Game): Game {
     versions: card.versions,
     favorite: card.favorite,
     status: card.status,
+    review: card.review,
     details: card.details,
     hltb: card.hltb,
     coverUrl: card.coverUrl,
@@ -245,6 +248,12 @@ export function statusChanges(game: Game, status: Status | null): Change<Status 
   return versionsOf(game)
     .filter((v) => (v.id === game.id || v.status !== null) && v.status !== status)
     .map((v) => ({ id: v.id, value: status, before: v.status }));
+}
+
+export function reviewChanges(game: Game, review: Review | null): Change<Review | null>[] {
+  return versionsOf(game)
+    .filter((v) => (v.id === game.id || v.review !== null) && !sameReview(v.review, review))
+    .map((v) => ({ id: v.id, value: review, before: v.review }));
 }
 
 export const hiddenChanges = (game: Game, value: boolean): Change<boolean>[] =>

@@ -4,6 +4,7 @@ import type { Game } from "./api";
 import { formatAchievements, formatPlaytime, installBadge, relativeTime } from "./format";
 import { t } from "./i18n";
 import { achievementPercent } from "./library";
+import { formatScore, scoreOf } from "./review";
 import { platformsLabel } from "./versions";
 
 /** « 1 jeu », « 12 jeux » (« 1 game », « 12 games »). */
@@ -47,6 +48,8 @@ export function rowLabel(game: Game, playing: boolean): string {
   parts.push(platformsLabel(game));
   if (game.playtimeMinutes !== null && game.playtimeMinutes >= 1) parts.push(a11y.playtime(formatPlaytime(game.playtimeMinutes)));
   parts.push(game.lastPlayed ? a11y.played(relativeTime(game.lastPlayed)) : a11y.neverLaunched);
+  const score = scoreOf(game);
+  if (score !== null) parts.push(a11y.rated(formatScore(score)));
   const ach = game.achievements;
   if (ach && ach.total > 0) parts.push(a11y.achievements(formatAchievements(ach.unlocked, ach.total)));
   return parts.join(", ");

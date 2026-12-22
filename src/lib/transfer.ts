@@ -9,6 +9,7 @@ const PARTS = [
   "collections",
   "statuses",
   "notes",
+  "reviews",
   "playtimeGames",
   "sessions",
   "manualGames",

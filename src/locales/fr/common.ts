@@ -117,6 +117,7 @@ export default {
     year: "Année de sortie",
     achievements: "Avancement des succès",
     lifespan: "Durée de vie",
+    rating: "Mieux notés",
   },
   sortMeta: {
     unknownYear: "Année inconnue",
@@ -124,6 +125,8 @@ export default {
     noAchievements: "Sans succès",
     unknownLifespan: "Durée inconnue",
     story: (time: string) => `Histoire : ${time}`,
+    unrated: "Pas encore noté",
+    rating: (score: string) => `Noté ${score} / 10`,
   },
   statusFilter: { any: "Tous les statuts", none: "Sans statut" },
   /** Lecteurs d'écran (`a11y.ts`). */
@@ -136,6 +139,7 @@ export default {
     playtime: (time: string) => `temps de jeu ${time}`,
     played: (when: string) => `joué ${when}`,
     neverLaunched: "jamais lancé",
+    rated: (score: string) => `noté ${score} sur 10`,
     noMatch: (q: string) => `Aucun jeu ne correspond à « ${q} »`,
     forQuery: (games: string, q: string) => `${games} pour « ${q} »`,
     filter: (name: string) => `filtre ${name}`,
@@ -188,6 +192,7 @@ export default {
     or: " ou ",
     storyMax: (h: number) => `${frNum(h)} h au plus`,
     storyMin: (h: number) => `${frNum(h)} h au moins`,
+    scoreMin: (score: string) => `noté ${score} ou plus`,
     storyBetween: (min: number, max: number) => `${frNum(min)} à ${frNum(max)} h`,
     played: {
       never: "Jamais lancé",

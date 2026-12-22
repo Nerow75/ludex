@@ -5,6 +5,7 @@ import { formatAchievements, formatDate, formatPlaytime, formatSize, genreLabel,
 import { t, useLang, type Messages } from "../lib/i18n";
 import { virtualDisabled } from "../lib/fake";
 import { achievementPercent, SORT_LABEL, storyMinutes, type Sort } from "../lib/library";
+import { formatScore, scoreOf } from "../lib/review";
 import { VIRTUAL_MIN } from "../lib/virtual";
 import { rowLabel } from "../lib/a11y";
 import { Cover } from "./Cover";
@@ -128,6 +129,7 @@ const ListRow = memo(function ListRow({ game, selected, expanded, playing, onSel
   const ach = game.achievements && game.achievements.total > 0 ? game.achievements : null;
   const percent = achievementPercent(game);
   const story = storyMinutes(game);
+  const score = scoreOf(game);
   return (
     <div className={`lrow ${selected ? "is-sel" : ""}`} data-game={game.id}>
       <button
@@ -143,6 +145,7 @@ const ListRow = memo(function ListRow({ game, selected, expanded, playing, onSel
         <span className="lc--title lrow__title">
           <span className="lrow__name">{game.title}</span>
           {game.favorite && <span className="lrow__fav"><StarIcon filled /></span>}
+          {score !== null && <span className="lrow__score" title={t.common.sortMeta.rating(formatScore(score))}>{formatScore(score)}</span>}
           {playing ? <span className="live">{t.library.inGame}</span> : badge && <span className="live is-pending">{badge}</span>}
         </span>
         <span className="lc--plat" title={platformsLabel(game)}>{platformsOf(game).map((p) => <LauncherIcon key={p} platform={p} />)}{game.versions ? list.versions(game.versions.length) : PLATFORM_LABEL[game.platform]}</span>

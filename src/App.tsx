@@ -52,6 +52,7 @@ import {
   setInCollection,
   updateSmartCollection,
   setNote,
+  setReview,
   setAliases,
   setGenres,
   setLaunchArgs,
@@ -66,6 +67,7 @@ import {
   type Platform,
   type LibraryUpdate,
   type Mood,
+  type Review,
   type ScanResult,
   type SessionEvent,
   type Status,
@@ -115,6 +117,7 @@ import {
   type StatusFilter,
 } from "./lib/library";
 import { collectionSections, MINE_GROUP, SECTIONS, worksWithoutGames, type Section, type SectionContext } from "./lib/sections";
+import { formatScore, overallScore, scoreChoices, scoreFilterLabel, type ScoreFilter } from "./lib/review";
 import { matchesRules, NO_RULES, rulesFromFilters, rulesSummary } from "./lib/smart";
 import { gameMenu, type MenuAction, type Point } from "./lib/contextMenu";
 import { addToast } from "./lib/addGames";
@@ -144,6 +147,7 @@ import {
   inverse,
   linkChanges,
   onPlatform,
+  reviewChanges,
   playingCards,
   preferChanges,
   separateChanges,
@@ -160,6 +164,7 @@ import { InlineInput } from "./components/InlineInput";
 import { DownloadIcon, GridIcon, GridLargeIcon, GridSmallIcon, ListIcon, LudexMark, PencilIcon, PlusIcon, RefreshIcon, SearchIcon, SlidersIcon, SparkIcon, TrashIcon } from "./components/Icons";
 import { AddGames } from "./components/AddGames";
 import { ReportDialog } from "./components/ReportDialog";
+import { ReviewDialog } from "./components/ReviewDialog";
 import { SettingsView } from "./components/SettingsView";
 import { EmptyState, LibrarySkeleton } from "./components/States";
 import WelcomeScreen from "./components/WelcomeScreen";
@@ -274,6 +279,7 @@ export default function App() {
   const launchClose = useRef<(() => void) | null>(null);
   /** « Signaler un problème » ouvert. */
   const [reporting, setReporting] = useState(false);
+  const [reviewId, setReviewId] = useState<string | null>(null);
   const toastTimer = useRef<number>(undefined);
   /** Toast affiché et sa durée, pour Ctrl+Z et pour reprendre le compte à rebours après un survol. */
   const toastLive = useRef<{ toast: Toast | null; ms: number }>({ toast: null, ms: 0 });
@@ -834,6 +840,15 @@ export default function App() {
       showToast({ title: t.app.toast.statusFailed, detail: String(e), error: true }, 5000);
     }
   }, [writeEach, showToast, showUndo]);
+  const writeReview = useCallback(async (title: string, review: Review | null, before: Review | null, changes: Change<Review | null>[]) => {
+    if (!changes.length) return;
+    await writeEach(changes, (value) => ({ review: value }), setReview);
+    const score = overallScore(review);
+    showUndo(score === null ? t.review.toast.removed(title) : t.review.toast.saved(title, formatScore(score)), () =>
+      writeReview(title, before, review, inverse(changes)).catch((e) => showToast({ title: t.review.toast.failed, detail: String(e), error: true }, 5000)),
+    );
+  }, [writeEach, showToast, showUndo]);
+  const changeReview = useCallback((game: Game, review: Review | null) => writeReview(game.title, review, game.review, reviewChanges(game, review)), [writeReview]);
   /** Statut de progression, affiché tout de suite, puis « Annuler » pendant 5 s. */
   const changeStatus = useCallback((game: Game, status: Status | null) => writeStatus(game.title, status, game.status, statusChanges(game, status)), [writeStatus]);
 
@@ -1273,6 +1288,8 @@ export default function App() {
         return void toggleFavorite(game);
       case "status":
         return void changeStatus(game, a.status);
+      case "review":
+        return setReviewId(game.id);
       case "collection": {
         const c = collections?.mine.find((c) => c.id === a.id);
         return void (c && toggleCollection(game, c, a.value));
@@ -1537,6 +1554,7 @@ export default function App() {
             facets.mood && t.app.announce.mood(MOOD_LABEL[facets.mood]),
             facets.tag && t.app.announce.tag(facets.tag),
             facets.genre && t.app.announce.genre(genreLabel(facets.genre)),
+            facets.score && t.app.announce.score(scoreFilterLabel(facets.score)),
             statusFilter !== "any" && t.app.announce.status(STATUS_FILTER_LABEL[statusFilter]),
           ].filter((x): x is string => !!x),
         }) + (query.trim() && selected ? t.app.announce.enterLaunches(selected.title) : "");
@@ -1554,6 +1572,7 @@ export default function App() {
   const tagChoices = useMemo(() => libraryTags(facetPool), [facetPool]);
   const genreChoices = useMemo(() => libraryGenres(facetPool), [facetPool]);
   const moodChoices = useMemo(() => libraryMoods(facetPool).filter((m) => m.count > 0 || m.mood === facets.mood), [facetPool, facets.mood]);
+  const ratings = useMemo(() => scoreChoices(facetPool, facets.score), [facetPool, facets.score]);
   // Un filtre par launcher qui a au moins un jeu (un launcher installé mais vide n'encombre pas la barre),
   // parmi ceux que la section propose.
   const filters = FILTERS.filter(
@@ -1710,6 +1729,7 @@ export default function App() {
       collections={collections?.mine ?? []}
       onStatus={changeStatus}
       onNote={changeNote}
+      onReview={(game) => setReviewId(game.id)}
       onAliases={changeAliases}
       onGenres={changeGenres}
       onLaunchArgs={changeLaunchArgs}
@@ -1720,11 +1740,14 @@ export default function App() {
     />
   );
 
+  const reviewCard = cardOf(reviewId);
+  const reviewing = reviewCard && ficheOf(reviewCard);
+
   const showWelcome = welcomeReady(scan, !!welcomeInfo);
   welcomeOpen.current = showWelcome;
   // Jamais en même temps que l'écran de premier lancement ni que celui d'un jeu qui démarre,
   // ni par-dessus un signalement en cours.
-  const showNews = !!newsInfo && !!scan && !welcomeInfo && !launching && !reporting && !addingGames;
+  const showNews = !!newsInfo && !!scan && !welcomeInfo && !launching && !reporting && !reviewing && !addingGames;
   newsOpen.current = showNews;
   // Après le premier scan, jamais par-dessus l'écran de premier lancement.
   // Ni pendant que l'écran est dû mais attend la fin du scan.
@@ -2012,6 +2035,19 @@ export default function App() {
                         <option key={name} value={name}>{t.app.bar.choice(genreLabel(name), count)}</option>
                       ))}
                     </select>
+                    {ratings.length > 0 && (
+                      <select
+                        className={`pick${facets.score ? " is-on" : ""}`}
+                        aria-label={t.review.filter.label}
+                        value={facets.score ?? ""}
+                        onChange={(e) => changeFacets({ ...facets, score: (e.target.value || null) as ScoreFilter | null })}
+                      >
+                        <option value="">{t.review.filter.any}</option>
+                        {ratings.map(({ filter, count }) => (
+                          <option key={filter} value={filter}>{t.app.bar.choice(scoreFilterLabel(filter), count)}</option>
+                        ))}
+                      </select>
+                    )}
                 </div>
               </div>
             )}
@@ -2038,7 +2074,13 @@ export default function App() {
                     <button type="button" aria-label={t.app.pills.remove(genreLabel(facets.genre))} title={t.app.pills.removeTitle} onClick={() => changeFacets({ ...facets, genre: null })}>×</button>
                   </li>
                 )}
-                {view.id === "all" && !query && (
+                {facets.score && (
+                  <li className="pill">
+                    {t.app.pills.score(scoreFilterLabel(facets.score))}
+                    <button type="button" aria-label={t.app.pills.remove(scoreFilterLabel(facets.score))} title={t.app.pills.removeTitle} onClick={() => changeFacets({ ...facets, score: null })}>×</button>
+                  </li>
+                )}
+                {view.id === "all" && !query && facets.score !== "none" && (
                   <li>
                     <button type="button" className="chip chip--add" onClick={() => editSmart({ id: null, name: "", rules: rulesFromFilters(activeFilter, statusFilter, facets) })}>
                       <SparkIcon />{t.app.smart.fromFilters}
@@ -2137,6 +2179,8 @@ export default function App() {
           <small>{t.app.drop.detail}</small>
         </div>
       )}
+
+      {reviewing && <ReviewDialog key={reviewing.id} game={reviewing} onSave={changeReview} onClose={() => setReviewId(null)} />}
 
       {reporting && <ReportDialog onClose={() => setReporting(false)} />}
 
@@ -2250,6 +2294,7 @@ function NoResults({ filter, status, section, empty, query, facets, onClear, onC
       facets.mood && t.app.noResults.moodWhat(MOOD_LABEL[facets.mood]),
       facets.tag && t.app.noResults.tagWhat(facets.tag),
       facets.genre && t.app.noResults.genreWhat(genreLabel(facets.genre)),
+      facets.score && t.app.noResults.scoreWhat(scoreFilterLabel(facets.score)),
     ]
       .filter(Boolean)
       .join(t.app.noResults.and);
@@ -2258,7 +2303,7 @@ function NoResults({ filter, status, section, empty, query, facets, onClear, onC
         title={t.app.noResults.facets(what)}
         action={<button type="button" className="btn-ghost" onClick={onClearFacets}>{t.app.noResults.clearFacets}</button>}
       >
-        {filter !== "all" ? t.app.noResults.inFilter(filterLabel(filter)) : ""}{t.app.noResults.facetsNote}
+        {filter !== "all" ? t.app.noResults.inFilter(filterLabel(filter)) : ""}{facets.mood || facets.tag || facets.genre ? t.app.noResults.facetsNote : ""}
       </EmptyState>
     );
   }

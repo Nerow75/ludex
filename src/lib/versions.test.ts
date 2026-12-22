@@ -20,6 +20,7 @@ import {
   playingCards,
   preferChanges,
   separateChanges,
+  reviewChanges,
   statusChanges,
   titleKey,
   versionLabel,
@@ -209,6 +210,16 @@ describe("favori, statut, masqué", () => {
       { id: "epic:Min", value: "done", before: "todo" },
     ]);
     expect(statusChanges(groupVersions([steam(), epic({ status: "done" })])[0], null)).toEqual([{ id: "epic:Min", value: null, before: "done" }]);
+  });
+  it("enregistre l'avis sur la version affichée et sur celles qui en ont déjà un", () => {
+    const avis = (overall: number) => ({ scores: {}, overall, updated: 0 });
+    const [sansAvis] = groupVersions([steam(), epic()]);
+    expect(reviewChanges(sansAvis, avis(80)).map((c) => c.id)).toEqual([sansAvis.id]);
+    const [carte] = groupVersions([steam(), epic({ review: avis(60) })]);
+    expect(carte.review).toEqual(avis(60));
+    expect(ficheOf(carte).review).toEqual(avis(60));
+    expect(reviewChanges(carte, null)).toEqual([{ id: "epic:Min", value: null, before: avis(60) }]);
+    expect(reviewChanges(carte, avis(60)).map((c) => c.id)).toEqual(["steam:1"]);
   });
   it("masque toutes les versions de la carte", () => {
     expect(hiddenChanges(groupVersions([steam(), epic()])[0], true).map((c) => c.id)).toEqual(["steam:1", "epic:Min"]);

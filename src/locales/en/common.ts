@@ -107,6 +107,7 @@ export default {
     year: "Release year",
     achievements: "Achievement progress",
     lifespan: "Time to beat",
+    rating: "Top rated",
   },
   sortMeta: {
     unknownYear: "Unknown year",
@@ -114,6 +115,8 @@ export default {
     noAchievements: "No achievements",
     unknownLifespan: "Unknown length",
     story: (time: string) => `Main story: ${time}`,
+    unrated: "Not rated yet",
+    rating: (score: string) => `Rated ${score} / 10`,
   },
   statusFilter: { any: "All statuses", none: "No status" },
   a11y: {
@@ -125,6 +128,7 @@ export default {
     playtime: (time: string) => `playtime ${time}`,
     played: (when: string) => `played ${when}`,
     neverLaunched: "never launched",
+    rated: (score: string) => `rated ${score} out of 10`,
     noMatch: (q: string) => `No games match "${q}"`,
     forQuery: (games: string, q: string) => `${games} for "${q}"`,
     filter: (name: string) => `filter ${name}`,
@@ -172,6 +176,7 @@ export default {
     or: " or ",
     storyMax: (h: number) => `${enNum(h)} h or less`,
     storyMin: (h: number) => `${enNum(h)} h or more`,
+    scoreMin: (score: string) => `rated ${score} or more`,
     storyBetween: (min: number, max: number) => `${enNum(min)} to ${enNum(max)} h`,
     played: {
       never: "Never launched",

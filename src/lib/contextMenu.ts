@@ -13,6 +13,7 @@ export type MenuAction =
   | { kind: "link" }
   | { kind: "favorite" }
   | { kind: "status"; status: Status | null }
+  | { kind: "review" }
   | { kind: "collection"; id: string; value: boolean }
   | { kind: "newCollection" }
   | { kind: "folder" }
@@ -55,6 +56,7 @@ export function gameMenu(game: Game, collections: readonly Collection[]): MenuEn
     { kind: "separator", key: "sep-1" },
     { kind: "item", key: "favorite", label: game.favorite ? text.removeFavorite : text.addFavorite, action: { kind: "favorite" } },
     { kind: "submenu", key: "status", label: text.status, children: statuses },
+    { kind: "item", key: "review", label: game.review ? text.editReview : text.review, action: { kind: "review" } },
     { kind: "submenu", key: "collections", label: text.addToCollection, children: cols },
     { kind: "separator", key: "sep-2" },
   ];

@@ -8,6 +8,7 @@ const vide: TransferSummary = {
   hidden: 0,
   statuses: 0,
   notes: 0,
+  reviews: 0,
   collections: 0,
   manualGames: 0,
   titles: 0,

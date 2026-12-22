@@ -104,6 +104,8 @@ export default {
     removeFavorite: "Remove from favorites",
     status: "Status",
     noStatus: "None",
+    review: "Rate this game…",
+    editReview: "Edit my review…",
     addToCollection: "Add to collection",
     newCollection: "New collection…",
     openFolder: "Open folder",

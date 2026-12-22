@@ -5,9 +5,10 @@ import common from "./common";
 import extras from "./extras";
 import fiche from "./fiche";
 import library from "./library";
+import review from "./review";
 import settings from "./settings";
 
-export const fr = { common, library, app, fiche, settings, activity, extras };
+export const fr = { common, library, app, fiche, settings, activity, extras, review };
 
 /** Forme de tout dictionnaire : mêmes espaces, mêmes clés, mêmes signatures que le français. */
 export type Messages = typeof fr;

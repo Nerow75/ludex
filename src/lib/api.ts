@@ -116,6 +116,7 @@ export interface Game {
   status: Status | null;
   /** Note perso, `null` : aucune. */
   note: string | null;
+  review: Review | null;
   /** Durée de vie (HowLongToBeat) ; `null` tant qu'inconnue. */
   hltb: Hltb | null;
   /** Options de lancement choisies par l'utilisateur (validées côté Rust), `null` : aucune. */
@@ -161,6 +162,15 @@ export interface SmartRules {
   /** Durée de l'histoire (HowLongToBeat), en heures, bornes comprises. */
   storyMin: number | null;
   storyMax: number | null;
+  scoreMin?: number | null;
+}
+
+export type Criterion = "story" | "gameplay" | "visuals" | "sound" | "atmosphere" | "content";
+export interface Review {
+  scores: Partial<Record<Criterion, number>>;
+  overall?: number | null;
+  text?: string | null;
+  updated: number;
 }
 
 /** Collection : nom et ids des jeux, dans l'ordre d'ajout. */
@@ -283,6 +293,7 @@ export const setVersions = (changes: ({ id: string } & VersionPrefs)[]) => invok
 export const setStatus = (id: string, status: Status | null) => invoke<void>("set_status", { id, status });
 /** Renvoie la note enregistrée (nettoyée), `null` : effacée. */
 export const setNote = (id: string, note: string) => invoke<string | null>("set_note", { id, note });
+export const setReview = (id: string, review: Review | null) => invoke<Review | null>("set_review", { id, review });
 /** Options de lancement d'un jeu, validées et normalisées côté Rust ; renvoie le texte enregistré (`null` : effacées). */
 export const setLaunchArgs = (id: string, text: string) => invoke<string | null>("set_launch_args", { id, text });
 /** Alias de recherche, séparés par des virgules (nettoyés côté Rust) ; renvoie la liste enregistrée (vide : effacés). */
@@ -461,6 +472,8 @@ export const recapRarest = (period: RecapPeriod, back: number) => invoke<RareUnl
  * Rust les vérifie et ouvre lui-même le sélecteur d'enregistrement. Renvoie le nom du fichier, `null` si annulé.
  */
 export const saveStoryImage = (png: Uint8Array) => invoke<string | null>("save_story_image", png);
+export const saveReviewImage = (png: Uint8Array) => invoke<string | null>("save_review_image", png);
+export const openInstagram = () => invoke<void>("open_instagram");
 /** Un succès (Steam ou GOG) avec la progression du compte (liste lue à la demande, pas pendant le scan). */
 export interface Achievement {
   store: AchievementStore;
@@ -1279,6 +1292,7 @@ export interface TransferSummary {
   hidden: number;
   statuses: number;
   notes: number;
+  reviews: number;
   collections: number;
   manualGames: number;
   titles: number;

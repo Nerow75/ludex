@@ -93,11 +93,26 @@ describe("rulesSummary et suggestedName", () => {
   });
 });
 
+describe("note minimale", () => {
+  const noté = (overall: number) => jeu({ title: "A", review: { scores: {}, overall, updated: 0 } });
+  it("garde les jeux notés au moins autant, jamais un jeu sans note", () => {
+    expect(hasRules(criteres({ scoreMin: 80 }))).toBe(true);
+    expect(matchesRules(noté(80), criteres({ scoreMin: 80 }))).toBe(true);
+    expect(matchesRules(noté(75), criteres({ scoreMin: 80 }))).toBe(false);
+    expect(matchesRules(jeu({ title: "B" }), criteres({ scoreMin: 80 }))).toBe(false);
+  });
+  it("se lit dans le résumé, et une collection d'avant n'en a pas", () => {
+    expect(rulesSummary(criteres({ scoreMin: 85 }))).toEqual(["noté 8,5 ou plus"]);
+    expect(hasRules({ ...NO_RULES, scoreMin: undefined })).toBe(false);
+  });
+});
+
 describe("rulesFromFilters", () => {
   it("reprend launcher, statut, genre, tag et ambiance", () => {
-    expect(rulesFromFilters("gog", "todo", { tag: "Coop", mood: "chill", genre: "RPG" })).toEqual(
-      criteres({ platforms: ["gog"], statuses: ["todo"], tags: ["Coop"], moods: ["chill"], genres: ["RPG"] }),
+    expect(rulesFromFilters("gog", "todo", { tag: "Coop", mood: "chill", genre: "RPG", score: "80" })).toEqual(
+      criteres({ platforms: ["gog"], statuses: ["todo"], tags: ["Coop"], moods: ["chill"], genres: ["RPG"], scoreMin: 80 }),
     );
+    expect(rulesFromFilters("all", "any", { ...NO_FACETS, score: "none" })).toEqual(NO_RULES);
   });
   it("« Tous », « Favoris » et « Masqués » ne sont pas des critères", () => {
     for (const f of ["all", "favorites", "hidden"] as const) expect(rulesFromFilters(f, "any", NO_FACETS)).toEqual(NO_RULES);

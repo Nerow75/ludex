@@ -3,6 +3,7 @@ import { MAX_COLLECTION_NAME, MOOD_LABEL, MOODS, PLATFORM_LABEL, PLATFORMS, type
 import { genreLabel } from "../lib/format";
 import { t } from "../lib/i18n";
 import { libraryGenres, libraryTags, STATUS_FILTER_LABEL, STATUS_FILTERS } from "../lib/library";
+import { SCORE_FLOORS, scoreFloorLabel } from "../lib/review";
 import { hasRules, parseHours, PLAYED, suggestedName, toggled } from "../lib/smart";
 import { markFocus, restoreFocus } from "./focus";
 import { LauncherIcon } from "./LauncherIcon";
@@ -133,6 +134,10 @@ export function SmartEditor({ draft, games, count, saving, onChange, onSave, onC
           })}
           {text.storyUnit}
         </span>,
+      )}
+      {row(
+        text.score,
+        SCORE_FLOORS.map((s) => chip(`score-${s}`, scoreFloorLabel(s), rules.scoreMin === s, () => set({ scoreMin: rules.scoreMin === s ? null : s }))),
       )}
       {row(
         text.statuses,

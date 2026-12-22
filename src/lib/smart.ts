@@ -3,6 +3,7 @@ import { genreLabel } from "./format";
 import { neverPlayed } from "./home";
 import { t } from "./i18n";
 import { matchesStatus, STATUS_FILTER_LABEL, storyMinutes, type Facets, type Filter, type StatusFilter } from "./library";
+import { formatScore, scoreOf } from "./review";
 import { listed, platformsOf } from "./versions";
 
 /**
@@ -27,11 +28,12 @@ export const NO_RULES: SmartRules = {
   played: null,
   storyMin: null,
   storyMax: null,
+  scoreMin: null,
 };
 
 /** Au moins un critère utilisé. */
 export const hasRules = (r: SmartRules): boolean =>
-  r.genres.length + r.tags.length + r.moods.length + r.platforms.length + r.statuses.length > 0 || r.played !== null || r.storyMin !== null || r.storyMax !== null;
+  r.genres.length + r.tags.length + r.moods.length + r.platforms.length + r.statuses.length > 0 || r.played !== null || r.storyMin !== null || r.storyMax !== null || !!r.scoreMin;
 
 function matchesPlayed(game: Game, played: Played, now: number): boolean {
   switch (played) {
@@ -62,6 +64,7 @@ export function matchesRules(game: Game, r: SmartRules, now = Math.floor(Date.no
     const story = storyMinutes(game);
     if (story === null || story < (r.storyMin ?? 0) * 60 || story > (r.storyMax ?? Infinity) * 60) return false;
   }
+  if (r.scoreMin && (scoreOf(game) ?? -1) < r.scoreMin) return false;
   return true;
 }
 
@@ -85,6 +88,7 @@ export function rulesSummary(r: SmartRules): string[] {
     ...any(r.moods.map((m) => MOOD_LABEL[m])),
     ...any(r.tags),
     ...story,
+    ...(r.scoreMin ? [text.scoreMin(formatScore(r.scoreMin))] : []),
     ...(r.played ? [text.played[r.played]] : []),
     ...any(r.statuses.map((s) => STATUS_FILTER_LABEL[s])),
     ...any(r.platforms.map((p) => PLATFORM_LABEL[p])),
@@ -102,7 +106,7 @@ export function suggestedName(r: SmartRules): string {
 }
 
 /** Critères équivalents aux filtres de la bibliothèque (« Favoris » et « Masqués » n'en sont pas). */
-export function rulesFromFilters(filter: Filter, status: StatusFilter, { tag, mood, genre }: Facets): SmartRules {
+export function rulesFromFilters(filter: Filter, status: StatusFilter, { tag, mood, genre, score }: Facets): SmartRules {
   return {
     ...NO_RULES,
     genres: genre ? [genre] : [],
@@ -110,6 +114,7 @@ export function rulesFromFilters(filter: Filter, status: StatusFilter, { tag, mo
     moods: mood ? [mood] : [],
     platforms: filter === "all" || filter === "favorites" || filter === "hidden" ? [] : [filter],
     statuses: status === "any" ? [] : [status],
+    scoreMin: score && score !== "none" ? Number(score) : null,
   };
 }
 

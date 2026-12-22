@@ -65,7 +65,7 @@ export function useDialog(rootRef: RefObject<HTMLElement | null>, onClose: () =>
   close.current = onClose;
   useEffect(() => {
     const before = document.activeElement as HTMLElement | null;
-    const controls = () => [...(rootRef.current?.querySelectorAll<HTMLButtonElement>("button:not(:disabled)") ?? [])];
+    const controls = () => [...(rootRef.current?.querySelectorAll<HTMLElement>("button:not(:disabled), input[type=range]") ?? [])];
     controls()[0]?.focus();
     document.documentElement.classList.add("has-dialog");
     const onKey = (e: KeyboardEvent) => {
@@ -80,10 +80,15 @@ export function useDialog(rootRef: RefObject<HTMLElement | null>, onClose: () =>
       } else if (e.key === "Enter" && active instanceof HTMLButtonElement) {
         e.preventDefault();
         if (!e.repeat) active.click();
+      } else if (!e.isTrusted && active instanceof HTMLInputElement && active.type === "range" && (e.key === "ArrowLeft" || e.key === "ArrowRight")) {
+        e.preventDefault();
+        if (e.key === "ArrowRight") active.stepUp();
+        else active.stepDown();
+        active.dispatchEvent(new Event("input", { bubbles: true }));
       } else if ((e.key === "ArrowDown" || e.key === "ArrowUp") && (active instanceof HTMLButtonElement || !e.isTrusted)) {
         e.preventDefault();
         const list = controls();
-        const at = list.indexOf(active as HTMLButtonElement) + (e.key === "ArrowDown" ? 1 : -1);
+        const at = list.indexOf(active as HTMLElement) + (e.key === "ArrowDown" ? 1 : -1);
         list[Math.min(Math.max(at, 0), list.length - 1)]?.focus();
       }
     };

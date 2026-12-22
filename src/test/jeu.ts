@@ -33,6 +33,7 @@ export function jeu(fields: Partial<Game> = {}): Game {
     customArt: [],
     status: null,
     note: null,
+    review: null,
     hltb: null,
     launchArgs: null,
     launchArgsRefusal: null,

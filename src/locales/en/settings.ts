@@ -326,7 +326,7 @@ export default {
     title: "Data",
     export: "Export my data",
     exportHelp:
-      "Favorites, statuses, notes, collections, tracked playtime, session history, custom images and settings, in a .zip archive to import on another PC. No caches or save backups.",
+      "Favorites, statuses, notes, reviews, collections, tracked playtime, session history, custom images and settings, in a .zip archive to import on another PC. No caches or save backups.",
     exportBtn: "Export",
     exporting: "Exporting…",
     exported: (file: string, summary: string) => `Exported to "${file}". Contents: ${summary}.`,
@@ -342,7 +342,7 @@ export default {
     merge: "Merge",
     replace: "Replace…",
     replaceNote:
-      "Favorites, statuses, notes, collections, added games, history and settings on this PC will be replaced by the ones in the archive. The backup folder and starting with Windows stay as they are on this PC.",
+      "Favorites, statuses, notes, reviews, collections, added games, history and settings on this PC will be replaced by the ones in the archive. The backup folder and starting with Windows stay as they are on this PC.",
     mergeNote:
       "Merge keeps your choices on this PC and adds the ones from the archive; Replace uses the archive's instead. Games that aren't on this PC keep their data and get it back once installed.",
     imported: (summary: string, backup: string) =>
@@ -591,6 +591,7 @@ export default {
     collections: (n: number) => count(n, "collection", "collections"),
     statuses: (n: number) => count(n, "status", "statuses"),
     notes: (n: number) => count(n, "note", "notes"),
+    reviews: (n: number) => count(n, "review", "reviews"),
     playtimeGames: (n: number) => count(n, "game with tracked playtime", "games with tracked playtime"),
     sessions: (n: number) => count(n, "session", "sessions"),
     manualGames: (n: number) => count(n, "game added manually", "games added manually"),

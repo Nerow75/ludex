@@ -27,7 +27,7 @@ describe("gameMenu : entrées selon le jeu", () => {
   it("jeu ordinaire avec dossier", () => {
     const g = jeu({ installDir: "D:\\Jeux\\Hades" });
     const entries = gameMenu(g, collections);
-    expect(cles(entries)).toEqual(["play", "open", "sep-1", "favorite", "status", "collections", "sep-2", "link", "folder", "shortcut", "rename", "hide"]);
+    expect(cles(entries)).toEqual(["play", "open", "sep-1", "favorite", "status", "review", "collections", "sep-2", "link", "folder", "shortcut", "rename", "hide"]);
     const label = (key: string) => (entries.find((e) => e.key === key) as { label: string }).label;
     expect(label("favorite")).toBe("Ajouter aux favoris");
     expect(label("hide")).toBe("Masquer");
@@ -144,6 +144,7 @@ describe("gameMenu en anglais", () => {
       "View details",
       "Remove from favorites",
       "Status",
+      "Rate this game…",
       "Add to collection",
       "Group with another game…",
       "Open folder",
