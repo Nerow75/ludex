@@ -72,20 +72,22 @@ Ludex brings the games installed on your Windows PC into a single library, whate
 <table>
   <tr>
     <td width="50%"><img src="docs/captures/en/bibliotheque.png" alt="All games in a grid: covers, achievement progress and launcher filters"><br><sub>Library grid, filters by launcher, genre, tag and mood</sub></td>
-    <td width="50%"><img src="docs/captures/en/fiche.png" alt="Rocket League game page, Overview tab: playtime, achievements, time to beat, tags and system requirements"><br><sub>Game page (Overview tab)</sub></td>
+    <td width="50%"><img src="docs/captures/en/fiche.png" alt="Hades game page, Overview tab: playtime, achievements, time to beat, size and tags"><br><sub>Game page (Overview tab)</sub></td>
   </tr>
   <tr>
     <td width="50%"><img src="docs/captures/en/mode-canape.png" alt="Couch mode: large covers in rows over the selected game's artwork"><br><sub>Couch mode for the TV, with a controller</sub></td>
-    <td width="50%"><img src="docs/captures/en/statistiques.png" alt="Stats: most played games, playtime by launcher and by genre"><br><sub>Play stats</sub></td>
+    <td width="50%"><img src="docs/captures/en/statistiques.png" alt="Stats: hours and achievements per month, most played games, playtime by launcher"><br><sub>Play stats</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/captures/en/vitrine.png" alt="Steam achievements showcase: rarest achievements, games at 100% and latest unlocks"><br><sub>Steam achievements showcase</sub></td>
+    <td width="50%"><img src="docs/captures/en/vitrine.png" alt="Steam and GOG achievements showcase: rarest achievements, games at 100% and latest unlocks"><br><sub>Steam and GOG achievements showcase</sub></td>
     <td width="50%"><img src="docs/captures/en/theme-clair.png" alt="Terraria game page in the light theme"><br><sub>Light theme</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/captures/en/recherche-rapide.png" alt="Quick search: floating window finding the Football Manager games after typing “foot”"><br><sub>Quick search (Alt+Space)</sub></td>
+    <td width="50%"><img src="docs/captures/en/recherche-rapide.png" alt="Quick search: floating window suggesting Stardew Valley and Stray after typing “st”"><br><sub>Quick search (Alt+Space)</sub></td>
   </tr>
 </table>
+
+<sub>Example library: playtime and achievements are made up. Game artwork belongs to its publishers.</sub>
 
 ## Installation
 

@@ -72,20 +72,22 @@ Ludex réunit dans une seule bibliothèque les jeux installés sur ton PC Window
 <table>
   <tr>
     <td width="50%"><img src="docs/captures/fr/bibliotheque.png" alt="Tous les jeux en grille : jaquettes, avancement des succès et filtres par launcher"><br><sub>Bibliothèque en grille, filtres par launcher, genre, tag et ambiance</sub></td>
-    <td width="50%"><img src="docs/captures/fr/fiche.png" alt="Fiche de Rocket League, onglet Aperçu : temps de jeu, succès, durée de vie, tags et configuration requise"><br><sub>Fiche d'un jeu (onglet Aperçu)</sub></td>
+    <td width="50%"><img src="docs/captures/fr/fiche.png" alt="Fiche de Hades, onglet Aperçu : temps de jeu, succès, durée de vie, taille et tags"><br><sub>Fiche d'un jeu (onglet Aperçu)</sub></td>
   </tr>
   <tr>
     <td width="50%"><img src="docs/captures/fr/mode-canape.png" alt="Mode canapé : grandes jaquettes en rangées sur l'image du jeu choisi"><br><sub>Mode canapé pour la TV, à la manette</sub></td>
-    <td width="50%"><img src="docs/captures/fr/statistiques.png" alt="Statistiques : jeux les plus joués, temps par launcher et par genre"><br><sub>Statistiques de jeu</sub></td>
+    <td width="50%"><img src="docs/captures/fr/statistiques.png" alt="Statistiques : heures et succès par mois, jeux les plus joués, temps par launcher"><br><sub>Statistiques de jeu</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/captures/fr/vitrine.png" alt="Vitrine des succès Steam : succès les plus rares, jeux à 100 % et derniers déblocages"><br><sub>Vitrine des succès Steam</sub></td>
+    <td width="50%"><img src="docs/captures/fr/vitrine.png" alt="Vitrine des succès Steam et GOG : succès les plus rares, jeux à 100 % et derniers déblocages"><br><sub>Vitrine des succès Steam et GOG</sub></td>
     <td width="50%"><img src="docs/captures/fr/theme-clair.png" alt="Fiche de Terraria dans le thème clair"><br><sub>Thème clair</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/captures/fr/recherche-rapide.png" alt="Recherche rapide : fenêtre flottante qui trouve les jeux Football Manager en tapant « foot »"><br><sub>Recherche rapide (Alt+Espace)</sub></td>
+    <td width="50%"><img src="docs/captures/fr/recherche-rapide.png" alt="Recherche rapide : fenêtre flottante qui propose Stardew Valley et Stray en tapant « st »"><br><sub>Recherche rapide (Alt+Espace)</sub></td>
   </tr>
 </table>
+
+<sub>Bibliothèque d'exemple : temps de jeu et succès inventés. Les images des jeux appartiennent à leurs éditeurs.</sub>
 
 ## Installation
 
