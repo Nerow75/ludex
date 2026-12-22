@@ -2412,6 +2412,7 @@ button.fgame:hover, button.fgame:focus-visible { background: var(--lx-surface); 
 .adds__acts { display: flex; flex-wrap: wrap; gap: var(--lx-space-2); }
 .builds { max-height: 280px; overflow-y: auto; }
 .gimg { width: min(860px, 100%); }
+.gimg :is(.set__note, .set__msg) { margin-inline: 0; }
 .gimg__slots { display: grid; grid-template-columns: auto minmax(0, 1fr) minmax(0, 0.7fr); gap: var(--lx-space-3); }
 .gimg__slot {
   display: flex; flex-direction: column; justify-content: space-between; gap: var(--lx-space-2); min-width: 0; padding: var(--lx-space-2); text-align: left; color: var(--lx-text-2);
@@ -2458,8 +2459,8 @@ button.fgame:hover, button.fgame:focus-visible { background: var(--lx-surface); 
 .gimg__controls { flex: 1 1 240px; display: flex; flex-direction: column; gap: var(--lx-space-3); }
 .gimg__slider { display: grid; grid-template-columns: 88px minmax(0, 1fr); align-items: center; gap: var(--lx-space-3); font-size: var(--lx-fs-s); color: var(--lx-text-2); }
 .gimg__slider input { width: 100%; accent-color: var(--lx-accent); }
-.gimg__batch { list-style: none; display: flex; flex-direction: column; gap: var(--lx-space-2); margin: 0; padding: 0; }
-.gimg__batch li { display: grid; grid-template-columns: 96px minmax(0, 1fr) minmax(0, 220px) auto; align-items: center; gap: var(--lx-space-3); }
+.gimg__batch { list-style: none; display: grid; grid-template-columns: 96px minmax(0, 1fr) minmax(0, 220px) auto; gap: var(--lx-space-2) var(--lx-space-3); margin: 0; padding: 0; }
+.gimg__batch li { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; align-items: center; }
 .gimg__batch .gimg__frame { height: var(--lx-space-14); width: auto; justify-self: center; max-width: 100%; }
 .gimg__batch .bar__select { width: 100%; height: var(--lx-control-l); }
 .gimg__file { display: flex; flex-direction: column; min-width: 0; }
@@ -2472,6 +2473,7 @@ button.fgame:hover, button.fgame:focus-visible { background: var(--lx-surface); 
 }
 @media (max-width: 720px) {
   .gimg__slots { grid-template-columns: auto minmax(0, 1fr); }
+  .gimg__batch { display: flex; flex-direction: column; }
   .gimg__batch li { grid-template-columns: 96px minmax(0, 1fr); }
 }
 
