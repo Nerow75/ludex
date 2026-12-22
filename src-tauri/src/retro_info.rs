@@ -20,7 +20,7 @@ const MAX_BODY: u64 = 24 << 20;
 const MAX_CACHE: u64 = 32 << 20;
 const BASE: &str = "https://raw.githubusercontent.com/libretro/libretro-database/master/rdb/";
 const SHARED_SCREEN: u32 = 24;
-const HANDHELDS: &[&str] = &["gb", "gbc", "gba", "nds", "n3ds", "psp", "gg", "switch"];
+const HANDHELDS: &[&str] = &["gb", "gbc", "gba", "nds", "n3ds", "psp", "gg", "switch", "ngp", "ngpc", "vb", "pokemini", "gw", "psvita", "wswan", "wswanc", "lynx", "supervision", "arduboy"];
 
 pub static BUSY: AtomicBool = AtomicBool::new(false);
 
@@ -274,20 +274,27 @@ mod tests {
     #[ignore]
     fn retro_info_online() {
         let agent = crate::net::agent(Duration::from_secs(60));
-        for system in systems::SYSTEMS {
-            let Some(repo) = system.repo else { continue };
-            let games = fetch(&agent, repo).unwrap();
-            let share = |f: fn(&Facts) -> bool| 100 * games.values().filter(|g| f(g)).count() / games.len().max(1);
-            let size = serde_json::to_vec(&games).unwrap().len() / 1024;
-            println!(
-                "{:10} {:6} titres, {size:5} Ko, genre {:3} %, année {:3} %, studio {:3} %",
-                system.id,
-                games.len(),
-                share(|f| !rdb::tags(&f.genres).is_empty()),
-                share(|f| f.year.is_some()),
-                share(|f| !f.developers.is_empty())
-            );
-        }
+        let mut repos: Vec<&str> = systems::SYSTEMS.iter().filter_map(|s| s.repo).collect();
+        repos.sort_unstable();
+        repos.dedup();
+        std::thread::scope(|scope| {
+            for part in repos.chunks(repos.len().div_ceil(6)) {
+                let agent = &agent;
+                scope.spawn(move || {
+                    for repo in part {
+                        let games = fetch(agent, repo).unwrap_or_else(|e| panic!("{repo} : {e}"));
+                        let share = |f: fn(&Facts) -> bool| 100 * games.values().filter(|g| f(g)).count() / games.len().max(1);
+                        println!(
+                            "{repo:50} {:6} titres, genre {:3} %, année {:3} %, studio {:3} %",
+                            games.len(),
+                            share(|f| !rdb::tags(&f.genres).is_empty()),
+                            share(|f| f.year.is_some()),
+                            share(|f| !f.developers.is_empty())
+                        );
+                    }
+                });
+            }
+        });
         for (repo, name) in [
             ("Nintendo_-_GameCube", "Legend of Zelda, The - The Wind Waker (Europe) (En,Fr,De,Es,It)"),
             ("Sony_-_PlayStation", "Final Fantasy VII (France) (Disc 1)"),

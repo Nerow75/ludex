@@ -16,7 +16,7 @@ pub struct Found {
     pub protected: Vec<PathBuf>,
 }
 
-const KEEPS_STATES: &[&str] = &["nes", "snes", "n64", "gb", "gbc", "gba", "nds", "md", "sms", "gg", "pce", "a2600"];
+const KEEPS_STATES: &[&str] = &["nes", "snes", "n64", "gb", "gbc", "gba", "nds", "md", "sms", "gg", "pce", "a2600", "supergrafx", "ngp", "ngpc", "s32x", "sg1000", "vb", "pokemini", "wswan", "wswanc", "a5200", "a7800", "lynx", "coleco", "intv", "vectrex"];
 const RETROARCH_FILES: &[&str] = &["srm", "sav", "rtc", "eep", "sra", "fla", "mpk", "dsv", "bkr", "bcr", "smpc", "mcr", "?.mcr"];
 const RETROARCH_UNKNOWN: &[&str] = &["ps2", "n3ds", "dreamcast"];
 const PROJECT64_FILES: &[&str] = &["eep", "sra", "fla", "mpk"];
@@ -97,11 +97,19 @@ impl<'a> Context<'a> {
             "snes9x" => own(self.snes9x()),
             "mesen" => own(self.mesen()),
             "project64" => self.project64(),
+            "desmume" => own(self.desmume()),
+            "fceux" => own([self.named(&self.exe_dir.join("sav"), &[".sav"]), self.named(&self.exe_dir.join("fcs"), &[".fc?"])].concat()),
+            "sameboy" => own(self.named(&self.rom_dir, &[".sav"])),
+            "vbam" => own(self.vbam()),
+            "mednafen" => own(self.named(&self.exe_dir.join("sav"), &[&format!(".{}.*", "?".repeat(32))])),
             "dolphin" => self.dolphin(),
+            "primehack" if self.exe_dir.join("User").is_dir() => self.dolphin(),
             "pcsx2" | "pcsx2-legacy" => Some((self.pcsx2(), true)),
             "duckstation" => Some(self.duckstation()),
             "ppsspp" => own(self.ppsspp()?),
             "rpcs3" => own(self.rpcs3()?),
+            "shadps4" | "shadps4-launcher" => own(self.shadps4()?),
+            "vita3k" => own(self.vita3k()?),
             "cemu" => own(self.cemu()?),
             "ryujinx" => own(self.ryujinx()?),
             "eden" => own(self.yuzu("eden")?),
@@ -210,6 +218,19 @@ impl<'a> Context<'a> {
         [self.named(&dir("dir:sram"), &[".srm", ".rtc"]), self.named(&dir("dir:savestates"), &[".00?"])].concat()
     }
 
+    fn desmume(&self) -> Vec<String> {
+        let ini = read_ini(&self.exe_dir.join("desmume.ini"));
+        let dir = |name: &str, default: &str| resolve(&self.exe_dir, value(&ini, "pathsettings", name).filter(|v| !v.is_empty()).unwrap_or(default));
+        [self.named(&dir("battery", "Battery"), &[".dsv"]), self.named(&dir("states", "States"), &[".ds?"])].concat()
+    }
+
+    fn vbam(&self) -> Vec<String> {
+        let config = [self.exe_dir.join("vbam.ini"), self.local_app_data.join("visualboyadvance-m").join("vbam.ini")].into_iter().find(|p| p.is_file());
+        let ini = config.as_deref().map(read_ini).unwrap_or_default();
+        let dir = value(&ini, "general", "batterydir").filter(|v| !v.is_empty() && !v.contains("%s")).map_or_else(|| self.rom_dir.clone(), |v| resolve(&self.exe_dir, v));
+        self.named(&dir, &[".sav"])
+    }
+
     fn mesen(&self) -> Vec<String> {
         let portable = self.exe_dir.join("settings.json");
         let home = if portable.is_file() { self.exe_dir.clone() } else { self.documents.join("Mesen2") };
@@ -236,7 +257,7 @@ impl<'a> Context<'a> {
 
     fn dolphin(&self) -> Option<(Vec<String>, bool)> {
         let id = disc::nintendo(&self.rom)?;
-        let homes = if self.exe_dir.join("portable.txt").is_file() {
+        let homes = if self.exe_dir.join("portable.txt").is_file() || self.info.emulator_key == "primehack" {
             vec![self.exe_dir.join("User")]
         } else {
             vec![self.app_data.join("Dolphin Emulator"), self.documents.join("Dolphin Emulator"), self.exe_dir.join("User")]
@@ -325,7 +346,7 @@ impl<'a> Context<'a> {
     }
 
     fn rpcs3(&self) -> Option<Vec<String>> {
-        let id = self.title_id.filter(|id| id.len() == 9 && id.bytes().all(|b| b.is_ascii_alphanumeric()))?.to_uppercase();
+        let id = self.sony_id()?;
         let vfs = [self.exe_dir.join("config").join("vfs.yml"), self.exe_dir.join("vfs.yml")].into_iter().find_map(|p| read_text(&p, 1 << 20));
         let drive = vfs
             .as_deref()
@@ -334,6 +355,29 @@ impl<'a> Context<'a> {
             .filter(|v| !v.is_empty())
             .map_or_else(|| self.exe_dir.join("dev_hdd0"), |v| v.strip_prefix("$(EmulatorDir)").map_or_else(|| PathBuf::from(v), |rest| self.exe_dir.join(rest)));
         Some(vec![under(&drive, &format!("home/*/savedata/{id}*"))])
+    }
+
+    fn sony_id(&self) -> Option<String> {
+        self.title_id.filter(|id| id.len() == 9 && id.bytes().all(|b| b.is_ascii_alphanumeric())).map(str::to_uppercase)
+    }
+
+    fn shadps4(&self) -> Option<Vec<String>> {
+        let id = self.sony_id()?;
+        let homes = [self.exe_dir.join("user"), self.app_data.join("shadPS4")];
+        Some(homes.iter().flat_map(|h| [under(h, &format!("home/*/savedata/{id}")), under(h, &format!("savedata/*/{id}"))]).collect())
+    }
+
+    fn vita3k(&self) -> Option<Vec<String>> {
+        let id = self.sony_id()?;
+        let default = self.app_data.join("Vita3K").join("Vita3K");
+        let chosen = [self.exe_dir.join("config.yml"), default.join("config.yml")].into_iter().find_map(|p| {
+            let text = read_text(&p, 1 << 20)?;
+            let path = text.lines().find_map(|l| l.strip_prefix("pref-path:"))?.trim().trim_matches(['"', '\'']).to_string();
+            (!path.is_empty()).then(|| PathBuf::from(path))
+        });
+        let portable = self.exe_dir.join("portable");
+        let root = if portable.is_dir() { portable.join("fs") } else { chosen.unwrap_or(default) };
+        Some(vec![under(&root, &format!("ux0/user/*/savedata/{id}"))])
     }
 
     fn cemu(&self) -> Option<Vec<String>> {
@@ -659,6 +703,34 @@ mod tests {
         let save = "Roaming/Azahar/sdmc/Nintendo 3DS/00000000000000000000000000000000/00000000000000000000000000000000/title/00040000/00055d00/data";
         pc.put(&format!("{save}/00000001/main"), "x");
         assert_eq!(pc.found(&pc.game("azahar", "n3ds", "x", "Pokemon X.3ds")), own(&[save]));
+    }
+
+    #[test]
+    fn more_emulators() {
+        let pc = Pc::new("more");
+        let md5 = "0123456789abcdef0123456789abcdef";
+        let mednafen = format!("emu/sav/Pokemon.{md5}.sav");
+        for file in [
+            "emu/Battery/Pokemon.dsv",
+            "emu/States/Pokemon.ds1",
+            "emu/sav/Pokemon.sav",
+            "emu/fcs/Pokemon.fc0",
+            "roms/Pokemon.sav",
+            mednafen.as_str(),
+            "Roaming/shadPS4/home/1000/savedata/CUSA00900/SPRJ0005/save.dat",
+            "emu/user/savedata/1/CUSA00900/save.dat",
+            "Roaming/Vita3K/Vita3K/ux0/user/00/savedata/PCSB00074/save.dat",
+        ] {
+            pc.put(file, "x");
+        }
+        assert_eq!(pc.found(&pc.game("desmume", "nds", "p", "Pokemon.nds")), own(&["emu/Battery/Pokemon.dsv", "emu/States/Pokemon.ds1"]));
+        assert_eq!(pc.found(&pc.game("fceux", "nes", "p", "Pokemon.nes")), own(&["emu/fcs/Pokemon.fc0", "emu/sav/Pokemon.sav"]));
+        assert_eq!(pc.found(&pc.game("sameboy", "gb", "p", "Pokemon.gb")), own(&["roms/Pokemon.sav"]));
+        assert_eq!(pc.found(&pc.game("vbam", "gba", "p", "Pokemon.gba")), own(&["roms/Pokemon.sav"]));
+        assert_eq!(pc.found(&pc.game("mednafen", "gb", "p", "Pokemon.gb")), own(&[&mednafen]));
+        assert_eq!(pc.found(&pc.game("shadps4", "ps4", "cusa00900", "eboot.bin")), own(&["Roaming/shadPS4/home/1000/savedata/CUSA00900", "emu/user/savedata/1/CUSA00900"]));
+        assert_eq!(pc.found(&pc.game("vita3k", "psvita", "pcsb00074", "eboot.bin")), own(&["Roaming/Vita3K/Vita3K/ux0/user/00/savedata/PCSB00074"]));
+        assert_eq!(pc.found(&pc.game("primehack", "gc", "p", "Pokemon.iso")), own(&["inconnu"]));
     }
 
     #[test]
