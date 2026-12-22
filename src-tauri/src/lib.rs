@@ -3525,7 +3525,15 @@ pub fn run() {
             community::hub_queue,
             community::hub_moderate,
             community::hub_set_moderator,
-            community::hub_rules
+            community::hub_rules,
+            community::guides::hub_game_guides,
+            community::guides::hub_my_guides,
+            community::guides::hub_write_guide,
+            community::guides::hub_edit_guide,
+            community::guides::hub_delete_guide,
+            community::guides::hub_vote_guide,
+            community::guides::hub_report_guide,
+            community::guides::hub_moderate_guide
         ])
         .build(context)
         .expect("error while running tauri application")

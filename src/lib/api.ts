@@ -1985,7 +1985,36 @@ export interface HubReported {
   earlier: number;
   reports: { reason: string; detail: string | null; at: number }[];
 }
+export interface PlayerGuide {
+  id: string;
+  author: string;
+  mine: boolean;
+  game: string;
+  achievement: string | null;
+  achievementName: string | null;
+  title: string;
+  body: string;
+  lang: string;
+  useful: number;
+  voted: boolean;
+  hidden: boolean;
+  removedReason: string | null;
+  updatedAt: number;
+}
+export const GUIDE_REASONS = ["copied", "spam", "insult", "hate", "sexual", "other"] as const;
+export type GuideReason = (typeof GUIDE_REASONS)[number];
+export interface HubReportedGuide {
+  id: string;
+  game: string;
+  achievement: string | null;
+  title: string;
+  body: string;
+  author: string;
+  hidden: boolean;
+  reports: HubReported["reports"];
+}
 export interface HubDecision {
+  guide: string | null;
   moderator: string | null;
   target: string | null;
   targetId: string;
@@ -1996,6 +2025,7 @@ export interface HubDecision {
 }
 export interface HubQueue {
   reported: HubReported[];
+  guides: HubReportedGuide[];
   log: HubDecision[];
 }
 export const loadHub = () => invoke<HubView>("hub");
@@ -2018,3 +2048,11 @@ export const hubQueue = () => invoke<HubQueue>("hub_queue");
 export const hubModerate = (id: string, action: HubModeration, reason: string, days: number | null) => invoke<HubQueue>("hub_moderate", { id, action, reason, days });
 export const hubSetModerator = (id: string, moderator: boolean) => invoke<HubView>("hub_set_moderator", { id, moderator });
 export const openHubRules = () => invoke<void>("hub_rules");
+export const hubGameGuides = (id: string) => invoke<PlayerGuide[]>("hub_game_guides", { id });
+export const hubMyGuides = () => invoke<PlayerGuide[]>("hub_my_guides");
+export const hubWriteGuide = (id: string, achievement: string | null, title: string, body: string) => invoke<PlayerGuide>("hub_write_guide", { id, achievement, title, body });
+export const hubEditGuide = (guide: string, title: string, body: string) => invoke<PlayerGuide>("hub_edit_guide", { guide, title, body });
+export const hubDeleteGuide = (guide: string) => invoke<void>("hub_delete_guide", { guide });
+export const hubVoteGuide = (guide: string, useful: boolean) => invoke<PlayerGuide>("hub_vote_guide", { guide, useful });
+export const hubReportGuide = (guide: string, reason: GuideReason, detail: string) => invoke<void>("hub_report_guide", { guide, reason, detail });
+export const hubModerateGuide = (guide: string, remove: boolean, reason: string) => invoke<HubQueue>("hub_moderate_guide", { guide, remove, reason });

@@ -1,4 +1,5 @@
 use crate::gog_online::vault::HubKey;
+pub use crate::gog_online::vault::HubKey as Key;
 use crate::library::manual::clean_text;
 use crate::net;
 use serde::de::DeserializeOwned;
@@ -11,6 +12,7 @@ const TIMEOUT: Duration = Duration::from_secs(8);
 const MAX_BODY: u64 = 2 * 1024 * 1024;
 const KEY_HEADER: &str = "X-Ludex-Key";
 const SERVICE: &str = "ludex-hub";
+const MAX_GUIDE: usize = 4000;
 pub const PROTOCOL: u32 = 1;
 
 #[derive(Clone, Debug, PartialEq, Eq)]
@@ -46,6 +48,12 @@ impl Failure {
             "yourself" => tr!("C'est ton propre profil.", "This is your own profile."),
             "not_allowed" => tr!("Action réservée aux modérateurs.", "Moderators only."),
             "reason_needed" => tr!("Écris une raison : elle sera montrée au joueur.", "Write a reason: it will be shown to the player."),
+            "guide_title" => tr!("Titre de 3 à 80 signes.", "Title of 3 to 80 characters."),
+            "guide_body" => tr!("Guide de 20 à 4 000 signes.", "Guide of 20 to 4,000 characters."),
+            "guide_link" => tr!("Pas de lien dans un guide : écris l'astuce avec tes mots.", "No links in a guide: write the tip in your own words."),
+            "guide_exists" => tr!("Ce texte est déjà publié. Un guide s'écrit avec ses propres mots.", "This text is already published. A guide is written in your own words."),
+            "guide_not_found" => tr!("Ce guide n'existe plus.", "This guide no longer exists."),
+            "own_guide" => tr!("C'est ton propre guide.", "This is your own guide."),
             "too_many" => tr!("Trop de demandes aujourd'hui. Réessaie demain.", "Too many requests today. Try again tomorrow."),
             "too_many_invites" => tr!("Tu as déjà toutes tes invitations en cours.", "All your invitations are already in use."),
             "too_many_friends" => tr!("Liste d'amis pleine.", "Friends list full."),
@@ -208,6 +216,69 @@ pub struct Reported {
     pub reports: Vec<Report>,
 }
 
+#[derive(Clone, Debug, PartialEq, Eq, Serialize)]
+pub struct Subject {
+    pub steam: Option<i32>,
+    pub title_key: String,
+    pub game: String,
+    pub achievement: Option<String>,
+    pub achievement_name: Option<String>,
+}
+
+#[derive(Clone, Debug, PartialEq, Eq, Serialize)]
+pub struct GuideText {
+    pub title: String,
+    pub body: String,
+    pub lang: String,
+}
+
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub struct Guide {
+    pub id: String,
+    pub author: String,
+    pub mine: bool,
+    pub game: String,
+    #[serde(default)]
+    pub achievement: Option<String>,
+    #[serde(default)]
+    pub achievement_name: Option<String>,
+    pub title: String,
+    pub body: String,
+    pub lang: String,
+    pub useful: u32,
+    pub voted: bool,
+    pub hidden: bool,
+    #[serde(default)]
+    pub removed_reason: Option<String>,
+    pub updated_at: u64,
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub enum GuideReason {
+    Copied,
+    Insult,
+    Hate,
+    Sexual,
+    Spam,
+    #[serde(other)]
+    Other,
+}
+
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+pub struct ReportedGuide {
+    pub id: String,
+    pub game: String,
+    #[serde(default)]
+    pub achievement: Option<String>,
+    pub title: String,
+    pub body: String,
+    pub author: String,
+    pub hidden: bool,
+    pub reports: Vec<Report>,
+}
+
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
 pub struct Decision {
@@ -218,6 +289,8 @@ pub struct Decision {
     pub target_id: String,
     pub action: String,
     #[serde(default)]
+    pub guide: Option<String>,
+    #[serde(default)]
     pub reason: Option<String>,
     pub at: u64,
     pub suspended: bool,
@@ -226,6 +299,8 @@ pub struct Decision {
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
 pub struct Queue {
     pub reported: Vec<Reported>,
+    #[serde(default)]
+    pub guides: Vec<ReportedGuide>,
     pub log: Vec<Decision>,
 }
 
@@ -272,6 +347,25 @@ fn tidy_top(top: &mut Vec<TopGame>) {
         }
         None => false,
     });
+}
+
+fn lines(raw: &str) -> String {
+    let kept: String = raw.chars().filter(|c| *c == '\n' || !c.is_control()).take(MAX_GUIDE).collect();
+    kept.lines().map(|l| clean_text(l, MAX_GUIDE).unwrap_or_default()).collect::<Vec<_>>().join("\n").trim().to_string()
+}
+
+fn tidy_guide(mut g: Guide) -> Option<Guide> {
+    if !valid_id(&g.id) {
+        return None;
+    }
+    g.author = clean_text(&g.author, 20)?;
+    g.game = clean_text(&g.game, 120)?;
+    g.title = clean_text(&g.title, 80)?;
+    g.body = lines(&g.body);
+    g.lang = g.lang.chars().filter(char::is_ascii_lowercase).take(2).collect();
+    short(&mut g.achievement_name, 120);
+    short(&mut g.removed_reason, 300);
+    (!g.body.is_empty()).then_some(g)
 }
 
 fn tidy_person(mut p: Person) -> Option<Person> {
@@ -467,7 +561,19 @@ impl Client {
             r.name = clean_text(&r.name, 20).unwrap_or_default();
             valid_id(&r.id) && !r.name.is_empty()
         });
+        queue.guides.retain_mut(|g| {
+            for report in &mut g.reports {
+                short(&mut report.detail, 300);
+            }
+            short(&mut g.achievement, 120);
+            g.game = clean_text(&g.game, 120).unwrap_or_default();
+            g.title = clean_text(&g.title, 80).unwrap_or_default();
+            g.author = clean_text(&g.author, 20).unwrap_or_default();
+            g.body = lines(&g.body);
+            valid_id(&g.id)
+        });
         for d in &mut queue.log {
+            short(&mut d.guide, 80);
             short(&mut d.moderator, 20);
             short(&mut d.target, 20);
             short(&mut d.reason, 300);
@@ -477,6 +583,62 @@ impl Client {
 
     pub fn moderate(&self, key: &HubKey, id: &str, action: Action, reason: Option<&str>, days: Option<u32>) -> Result<(), Failure> {
         self.run(key, "mod_act", json!({ "member": id, "action": action, "reason": reason, "days": days }))
+    }
+
+    fn guides(&self, key: Option<&HubKey>, name: &str, body: Value) -> Result<Vec<Guide>, Failure> {
+        let raw: Vec<Guide> = serde_json::from_value(self.send(key, name, &body)?).map_err(|_| Failure::Outdated)?;
+        Ok(raw.into_iter().filter_map(tidy_guide).collect())
+    }
+
+    fn guide(&self, key: &HubKey, name: &str, body: Value) -> Result<Guide, Failure> {
+        tidy_guide(self.call(key, name, body)?).ok_or(Failure::Outdated)
+    }
+
+    pub fn game_guides(&self, key: Option<&HubKey>, about: &Subject) -> Result<Vec<Guide>, Failure> {
+        self.guides(key, "game_guides", json!({ "steam": about.steam, "title_key": about.title_key }))
+    }
+
+    pub fn my_guides(&self, key: &HubKey) -> Result<Vec<Guide>, Failure> {
+        self.guides(Some(key), "my_guides", json!({}))
+    }
+
+    pub fn write_guide(&self, key: &HubKey, about: &Subject, text: &GuideText) -> Result<Guide, Failure> {
+        self.guide(
+            key,
+            "save_guide",
+            json!({
+                "guide": null, "steam": about.steam, "title_key": about.title_key, "game": about.game,
+                "achievement": about.achievement, "achievement_name": about.achievement_name,
+                "title": text.title, "body": text.body, "lang": text.lang
+            }),
+        )
+    }
+
+    pub fn edit_guide(&self, key: &HubKey, guide: &str, text: &GuideText) -> Result<Guide, Failure> {
+        self.guide(
+            key,
+            "save_guide",
+            json!({
+                "guide": guide, "steam": null, "title_key": null, "game": null, "achievement": null, "achievement_name": null,
+                "title": text.title, "body": text.body, "lang": text.lang
+            }),
+        )
+    }
+
+    pub fn delete_guide(&self, key: &HubKey, guide: &str) -> Result<(), Failure> {
+        self.run(key, "delete_guide", json!({ "guide": guide }))
+    }
+
+    pub fn vote_guide(&self, key: &HubKey, guide: &str, useful: bool) -> Result<Guide, Failure> {
+        self.guide(key, "vote_guide", json!({ "guide": guide, "useful": useful }))
+    }
+
+    pub fn report_guide(&self, key: &HubKey, guide: &str, reason: GuideReason, detail: Option<&str>) -> Result<(), Failure> {
+        self.run(key, "report_guide", json!({ "guide": guide, "reason": reason, "detail": detail }))
+    }
+
+    pub fn moderate_guide(&self, key: &HubKey, guide: &str, remove: bool, reason: Option<&str>) -> Result<(), Failure> {
+        self.run(key, "mod_guide", json!({ "guide": guide, "remove": remove, "reason": reason }))
     }
 
     pub fn set_moderator(&self, key: &HubKey, id: &str, moderator: bool) -> Result<(), Failure> {

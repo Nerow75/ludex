@@ -144,7 +144,7 @@ begin
       returning * into saved;
   else
     perform ludex.limit_daily(me.id, 'guide_edit', 100);
-    update ludex.guides g set title = tidy_title, body = tidy_body, lang = lang, fingerprint = mark, updated_at = now()
+    update ludex.guides g set title = tidy_title, body = tidy_body, lang = coalesce(lang, g.lang), fingerprint = mark, updated_at = now()
       where g.id = guide and g.author = me.id returning * into saved;
     if saved.id is null then
       perform ludex.fail(404, 'guide_not_found');

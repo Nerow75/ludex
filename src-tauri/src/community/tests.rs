@@ -1,4 +1,4 @@
-use super::client::{Relation, Role, Visibility};
+use super::client::{GuideReason, GuideText, Relation, Role, Visibility};
 use super::*;
 use crate::collections::Status;
 use crate::library::{AchievementStore, Achievements, Launch};
@@ -43,7 +43,7 @@ fn key() -> HubKey {
 fn play_counts_visible_games_once() {
     let mut hades = game(Platform::Steam, "1", "Hades", 100);
     hades.status = Some(Status::Done);
-    hades.achievements = Some(Achievements { store: AchievementStore::Steam, unlocked: 49, total: 49, last_unlocked: None, unlock_times: vec![] });
+    hades.achievements = Some(Achievements { store: AchievementStore::Steam, unlocked: 49, total: 49, last_unlocked: None, unlock_times: Vec::new(), manual: Vec::new() });
     let mut hidden = game(Platform::Steam, "2", "Secret", 9000);
     hidden.hidden = true;
     let mut tool = game(Platform::Steam, "3", "Outil", 9000);
@@ -155,6 +155,20 @@ fn full_exchange_with_a_local_server() {
     assert_eq!((edited.person.bio.as_deref(), edited.person.stats.unwrap().minutes), (Some("Bonjour"), None));
     hub.report(&bob, &me.person.id, Reason::Spam, Some("essai")).unwrap();
     assert_eq!(hub.queue(&bob), Err(Failure::Refused("not_allowed".into())));
+    let about = guides::subject(&game(Platform::Steam, "1145360", "Hades™ Deluxe Edition", 1), None).unwrap();
+    let body = format!("Garde un appel de la mort pour le boss.\n\nEssai {mark}.");
+    let text = GuideText { title: "Bien finir".into(), body: body.clone(), lang: "fr".into() };
+    let guide = hub.write_guide(&ana, &about, &text).unwrap();
+    assert_eq!((guide.body.as_str(), guide.mine, guide.useful), (body.as_str(), true, 0));
+    assert_eq!(hub.write_guide(&bob, &about, &text), Err(Failure::Refused("guide_exists".into())));
+    assert_eq!(hub.vote_guide(&bob, &guide.id, true).unwrap().useful, 1);
+    let elsewhere = guides::subject(&game(Platform::Gog, "9", "Hades", 1), None).unwrap();
+    assert!(hub.game_guides(None, &elsewhere).unwrap().iter().any(|g| g.id == guide.id && g.useful == 1 && !g.voted && !g.mine));
+    hub.report_guide(&bob, &guide.id, GuideReason::Copied, None).unwrap();
+    assert_eq!(hub.edit_guide(&ana, &guide.id, &GuideText { title: "Mieux finir".into(), ..text }).unwrap().title, "Mieux finir");
+    assert_eq!(hub.my_guides(&ana).unwrap().len(), 1);
+    hub.delete_guide(&ana, &guide.id).unwrap();
+    assert!(hub.my_guides(&ana).unwrap().is_empty());
     hub.block(&ana, &other.person.id, true).unwrap();
     assert_eq!(hub.find(&bob, &me.friend_code), Ok(None));
     assert_eq!(hub.people(&ana).unwrap().blocked.len(), 1);
@@ -167,4 +181,28 @@ fn full_exchange_with_a_local_server() {
         hub.delete(k).unwrap();
         assert!(hub.me(k).unwrap_err().gone());
     }
+}
+
+#[test]
+fn a_guide_finds_the_same_game_in_another_store() {
+    let of = |platform, id: &str, title: &str| guides::subject(&game(platform, id, title, 0), None);
+    let steam = of(Platform::Steam, "1145360", "Hades™ Deluxe Edition").unwrap();
+    assert_eq!((steam.steam, steam.title_key.as_str(), steam.game.as_str()), (Some(1145360), "hades", "Hades™ Deluxe Edition"));
+    let gog = of(Platform::Gog, "77", "HADES").unwrap();
+    assert_eq!((gog.steam, gog.title_key.as_str()), (None, "hades"));
+    assert_eq!(of(Platform::Other, "x", "™ !"), None);
+}
+
+#[test]
+fn received_guides_are_cleaned() {
+    let (base, seen) = serve(
+        "200 OK",
+        r#"[{"id":"11111111-1111-1111-1111-111111111111","author":"Ana","mine":false,"game":"Hades","achievement":"A","achievementName":"Fuite","title":" Bien   finir ","body":"Un\u0007  pas.\n\nDeux.","lang":"fr<","useful":3,"voted":false,"hidden":false,"removedReason":null,"updatedAt":5},
+            {"id":"../x","author":"Ana","mine":false,"game":"Hades","title":"T","body":"b","lang":"fr","useful":0,"voted":false,"hidden":false,"updatedAt":5}]"#,
+    );
+    let list = Client::new(base).game_guides(None, &guides::subject(&game(Platform::Steam, "1", "Hades", 0), None).unwrap()).unwrap();
+    assert_eq!(list.len(), 1);
+    assert_eq!((list[0].title.as_str(), list[0].body.as_str(), list[0].lang.as_str()), ("Bien finir", "Un pas.\n\nDeux.", "fr"));
+    let request = seen.join().unwrap();
+    assert!(request.starts_with("POST /rpc/game_guides ") && !request.contains("X-Ludex-Key"));
 }

@@ -1,4 +1,5 @@
 mod client;
+pub mod guides;
 
 use crate::gog_online::vault::{self, HubKey};
 use crate::library::manual::clean_text;

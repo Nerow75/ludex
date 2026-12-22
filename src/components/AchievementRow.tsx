@@ -1,4 +1,4 @@
-import { useId, useState } from "react";
+import { useId, useState, type ReactNode } from "react";
 import { rarityStore } from "../lib/achievements";
 import { difficultyOf, traitsOf } from "../lib/advice";
 import type { Achievement, AchievementMark, HelpTarget } from "../lib/api";
@@ -29,6 +29,7 @@ export interface RowActions {
   onReveal: () => void;
   onDone?: () => void;
   onRemove?: () => void;
+  onWrite?: () => void;
 }
 
 interface Props {
@@ -38,9 +39,11 @@ interface Props {
   showTodo: boolean;
   steamGuides: boolean;
   actions?: RowActions;
+  guideCount?: number;
+  guides?: ReactNode;
 }
 
-function Details({ id, a, mark, steamGuides, actions }: { id: string; a: Achievement; mark?: AchievementMark; steamGuides: boolean; actions: RowActions }) {
+function Details({ id, a, mark, steamGuides, actions, guides }: { id: string; a: Achievement; mark?: AchievementMark; steamGuides: boolean; actions: RowActions; guides?: ReactNode }) {
   const text = t.fiche.achievements;
   const [editing, setEditing] = useState(false);
   const secret = isSecret(a);
@@ -85,17 +88,23 @@ function Details({ id, a, mark, steamGuides, actions }: { id: string; a: Achieve
         <button type="button" className="ach__act" data-nav aria-label={text.videoLabel(label)} title={text.videoLabel(label)} onClick={() => actions.onHelp("video")}>
           {text.video}
         </button>
+        {!goal && !secret && actions.onWrite && (
+          <button type="button" className="ach__act" data-nav aria-label={t.activity.hub.guides.writeFor(label)} onClick={actions.onWrite}>
+            {t.activity.hub.guides.write}
+          </button>
+        )}
         {goal && actions.onRemove && (
           <button type="button" className="ach__act" data-nav aria-label={text.goalRemoveLabel(label)} onClick={actions.onRemove}>
             {text.goalRemove}
           </button>
         )}
       </div>
+      {guides}
     </div>
   );
 }
 
-export function AchievementRow({ a, mark, todo, showTodo, steamGuides, actions }: Props) {
+export function AchievementRow({ a, mark, todo, showTodo, steamGuides, actions, guideCount = 0, guides }: Props) {
   const id = useId();
   const [open, setOpen] = useState(false);
   const text = t.fiche.achievements;
@@ -116,11 +125,12 @@ export function AchievementRow({ a, mark, todo, showTodo, steamGuides, actions }
       <span className="ach__text">
         <span className="ach__name">{label}</span>
         <span className="ach__desc">{secret ? text.hiddenDesc : isGoal(a) ? text.goal : a.description}</span>
-        {(traits.length > 0 || mark?.note) && (
+        {(traits.length > 0 || mark?.note || guideCount > 0) && (
           <span className="ach__tags">
             {traits.map((id) => (
               <span key={id} className={`ach__tag ach__tag--${id}`}>{id === "missable" && mark?.missable ? text.missable : text.traits[id]}</span>
             ))}
+            {guideCount > 0 && <span className="ach__tag">{t.activity.hub.guides.count(guideCount)}</span>}
             {mark?.note && !open && <span className="ach__tag ach__tag--note">{mark.note}</span>}
           </span>
         )}
@@ -152,7 +162,7 @@ export function AchievementRow({ a, mark, todo, showTodo, steamGuides, actions }
           </button>
         </span>
       )}
-      {open && actions && <Details id={id} a={a} mark={mark} steamGuides={steamGuides} actions={actions} />}
+      {open && actions && <Details id={id} a={a} mark={mark} steamGuides={steamGuides} actions={actions} guides={guides} />}
     </li>
   );
 }

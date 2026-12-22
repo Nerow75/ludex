@@ -25,10 +25,12 @@ import {
 import { formatPercent } from "../lib/format";
 import { completionHours, GOAL_MAX, GUIDE_MODE_KEY, GUIDE_MODES, isGoal, progressOf, shown, todoCount, type GuideMode } from "../lib/guide";
 import { t } from "../lib/i18n";
+import { guidesFor } from "../lib/playerGuides";
 import { remember, remembered } from "../lib/library";
 import { AchievementRow, type RowActions } from "./AchievementRow";
 import { TrophyIcon } from "./Icons";
 import { InlineInput } from "./InlineInput";
+import { GuideCards, PlayerGuides, usePlayerGuides } from "./PlayerGuides";
 
 export { AchievementIcon } from "./AchievementRow";
 
@@ -143,6 +145,7 @@ export function AchievementList({ game, expanded = false }: { game: Game; expand
   const total = game.achievements?.total ?? 0;
   const manual = !game.achievements || game.achievements.store === "manual";
   const guideMode = expanded && mode !== "all";
+  const shared = usePlayerGuides(game, expanded);
 
   useEffect(() => {
     if (!open) return;
@@ -210,6 +213,7 @@ export function AchievementList({ game, expanded = false }: { game: Game; expand
           onNote: (note) => void setAchievementNote(game.id, a.apiName, note).then(setMarks).catch(fail),
           onMissable: () => void setAchievementMissable(game.id, a.apiName, !marks[a.apiName]?.missable).then(setMarks).catch(fail),
           onReveal: () => void revealAchievement(game.id, a.apiName).then((full) => setRevealed((r) => ({ ...r, [a.apiName]: full }))).catch(fail),
+          onWrite: shared.canWrite ? () => shared.write(a.apiName) : undefined,
           onDone: manual ? () => void setAchievementDone(game.id, a.apiName, !a.unlocked).then(setMarks).catch(fail) : undefined,
           onRemove: manual && isGoal(a) ? () => void removeAchievementGoal(game.id, a.apiName).then((next) => setLoad({ state: "ready", list: next })).catch(fail) : undefined,
         }
@@ -223,9 +227,22 @@ export function AchievementList({ game, expanded = false }: { game: Game; expand
   const listed = list.some((a) => !isGoal(a));
   const origin = !expanded || !manual || !ready ? null : !listed ? text.manualNone : game.platform === "steam" ? text.manualSteam : text.manualList(PLATFORM_LABEL[game.platform]);
   const guidesPanel = load.state !== "loading" && <GuidesPanel game={game} load={guides} onError={setNotice} />;
-  const row = (a: Achievement) => (
-    <AchievementRow key={a.apiName} a={a} mark={marks[a.apiName]} todo={todo.has(a.apiName)} showTodo={guideMode} steamGuides={steamGuides} actions={actionsFor(a)} />
-  );
+  const row = (a: Achievement) => {
+    const written = guidesFor(shared.guides, a);
+    return (
+      <AchievementRow
+        key={a.apiName}
+        a={a}
+        mark={marks[a.apiName]}
+        todo={todo.has(a.apiName)}
+        showTodo={guideMode}
+        steamGuides={steamGuides}
+        actions={actionsFor(a)}
+        guideCount={written.length}
+        guides={written.length > 0 && <GuideCards guides={written} shared={shared} list={list} inRow />}
+      />
+    );
+  };
 
   return (
     <div className="achs">
@@ -263,6 +280,7 @@ export function AchievementList({ game, expanded = false }: { game: Game; expand
         </div>
       )}
       {guideMode && mode !== "plan" && guidesPanel}
+      <PlayerGuides game={game} shared={shared} list={list} />
       {notice && <p className="achs__note achs__note--warn" role="status">{notice}</p>}
       {empty && <p className="achs__note">{empty}</p>}
       {open && rows.length > 0 && mode !== "plan" && (

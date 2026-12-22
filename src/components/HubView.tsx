@@ -11,6 +11,7 @@ import {
   hubInvite,
   hubInviteNeeded,
   hubModerate,
+  hubModerateGuide,
   hubOpenKey,
   hubQueue,
   hubReport,
@@ -37,6 +38,7 @@ import { friendCodeText, groupPeople, personLine, statTiles } from "../lib/hub";
 import { t } from "../lib/i18n";
 import { useDialog } from "./focus";
 import { CloseIcon } from "./Icons";
+import { MyGuides } from "./PlayerGuides";
 import { Switch } from "./SettingsView";
 import { EmptyState } from "./States";
 
@@ -220,6 +222,7 @@ export function HubView({ hub, onHub }: { hub: Hub; onHub: (hub: Hub) => void })
               </ul>
             )}
           </section>
+          <MyGuides disabled={off} />
           {asked.length > 0 && (
             <section className="hub__tiles" aria-label={tx.askedList}>
               <h3>{tx.askedList}</h3>
@@ -402,7 +405,7 @@ function Suspended({ me, busy, onAppeal }: { me: HubMe; busy: boolean; onAppeal:
   );
 }
 
-function Sheet({ id, title, onClose, children }: { id: string; title: string; onClose: () => void; children: ReactNode }) {
+export function Sheet({ id, title, onClose, children }: { id: string; title: string; onClose: () => void; children: ReactNode }) {
   const root = useRef<HTMLDivElement>(null);
   const close = t.activity.hub.close;
   useDialog(root, onClose);
@@ -656,6 +659,7 @@ function ModerationDialog({ onClose }: { onClose: () => void }) {
   const [error, setError] = useState<string | null>(null);
   const tx = t.activity.hub;
   const reasonName = (r: string) => (r in tx.reasons ? tx.reasons[r as keyof typeof tx.reasons] : tx.reasons.other);
+  const guideReason = (r: string) => (r in tx.guides.reasons ? tx.guides.reasons[r as keyof typeof tx.guides.reasons] : reasonName(r));
   const actionName = (a: string) => (a in tx.mod.actions ? tx.mod.actions[a as keyof typeof tx.mod.actions] : a);
 
   const read = (task: Promise<HubQueue>) => {
@@ -673,7 +677,7 @@ function ModerationDialog({ onClose }: { onClose: () => void }) {
   return (
     <Sheet id="hub-mod" title={tx.mod.title} onClose={onClose}>
       {error && <p className="set__msg is-error" role="alert">{error}</p>}
-      {queue?.reported.length === 0 && <p className="friends__note">{tx.mod.empty}</p>}
+      {queue?.reported.length === 0 && queue.guides.length === 0 && <p className="friends__note">{tx.mod.empty}</p>}
       {queue?.reported.map((r) => (
         <section key={r.id} className="hub__panel" aria-label={r.name}>
           <h3>{r.name}</h3>
@@ -700,6 +704,29 @@ function ModerationDialog({ onClose }: { onClose: () => void }) {
           </div>
         </section>
       ))}
+      {queue?.guides.map((g) => (
+        <section key={g.id} className="hub__panel" aria-label={g.title}>
+          <h3>{g.title}</h3>
+          <p className="friends__note">{[g.game, g.achievement, tx.guides.by(g.author), tx.mod.count(g.reports.length), g.hidden && tx.mod.hidden].filter(Boolean).join(" · ")}</p>
+          <p className="pguide__body">{g.body}</p>
+          <ul className="hub__top">
+            {g.reports.map((x, i) => (
+              <li key={i}>
+                <span>{[guideReason(x.reason), x.detail].filter(Boolean).join(" : ")}</span>
+                <small>{formatDate(x.at)}</small>
+              </li>
+            ))}
+          </ul>
+          <label className="pcard__name">
+            <span>{tx.mod.reason}</span>
+            <input className="inline-input" value={reasons[g.id] ?? ""} maxLength={300} onChange={(e) => setReasons((all) => ({ ...all, [g.id]: e.target.value }))} />
+          </label>
+          <div className="friends__acts">
+            <button type="button" className="btn-ghost set__small" disabled={busy} onClick={() => read(hubModerateGuide(g.id, false, reasons[g.id] ?? ""))}>{tx.guides.keep}</button>
+            <button type="button" className="btn-ghost btn-ghost--danger set__small" disabled={busy || !reasons[g.id]?.trim()} onClick={() => read(hubModerateGuide(g.id, true, reasons[g.id] ?? ""))}>{tx.guides.take}</button>
+          </div>
+        </section>
+      ))}
       {queue && queue.log.length > 0 && (
         <section className="pcard" aria-label={tx.mod.log}>
           <h3>{tx.mod.log}</h3>
@@ -709,7 +736,7 @@ function ModerationDialog({ onClose }: { onClose: () => void }) {
                 <span>
                   {d.target ?? tx.mod.gone} : {actionName(d.action)}
                   <br />
-                  <small className="friends__note">{[tx.mod.by(d.moderator, formatDate(d.at)), d.reason].filter(Boolean).join(" · ")}</small>
+                  <small className="friends__note">{[d.guide, tx.mod.by(d.moderator, formatDate(d.at)), d.reason].filter(Boolean).join(" · ")}</small>
                 </span>
                 {d.suspended && (d.action === "suspend" || d.action === "ban") && <button type="button" className="btn-ghost set__small" disabled={busy} onClick={() => act(d.targetId, "lift")}>{tx.mod.actions.lift}</button>}
               </li>
