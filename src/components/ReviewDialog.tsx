@@ -18,6 +18,7 @@ import {
   verdictOf,
   withScore,
 } from "../lib/review";
+import { remember, remembered } from "../lib/library";
 import { useDialog } from "./focus";
 import { CloseIcon } from "./Icons";
 import { CARD_FORMATS, CARD_SIZE, CARD_STYLES, cardPng, drawReviewCard, loadCardArt, type CardArt, type CardFormat, type CardStyle } from "./reviewImage";
@@ -67,8 +68,8 @@ function ScoreSlider({ label, help, score, onScore, onClear, clearLabel, strong 
 
 export function ReviewDialog({ game, onSave, onClose }: Props) {
   const [draft, setDraft] = useState(() => draftOf(game.review));
-  const [format, setFormat] = useState<CardFormat>("story");
-  const [style, setStyle] = useState<CardStyle>("cover");
+  const [format, setFormat] = useState(() => remembered<CardFormat>("cardFormat", CARD_FORMATS, "story"));
+  const [style, setStyle] = useState(() => remembered<CardStyle>("cardStyle", CARD_STYLES, "cover"));
   const [art, setArt] = useState<CardArt | null>(null);
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState<{ text: string; error: boolean } | null>(null);
@@ -223,8 +224,14 @@ export function ReviewDialog({ game, onSave, onClose }: Props) {
           </section>
           <section className="review__side" aria-label={share.title}>
             <div className="review__picks">
-              {choice(share.format, CARD_FORMATS, share.formats, format, setFormat)}
-              {choice(share.style, CARD_STYLES, share.styles, style, setStyle)}
+              {choice(share.format, CARD_FORMATS, share.formats, format, (f) => {
+                setFormat(f);
+                remember("cardFormat", f);
+              })}
+              {choice(share.style, CARD_STYLES, share.styles, style, (s) => {
+                setStyle(s);
+                remember("cardStyle", s);
+              })}
             </div>
             <div className="review__stage">
               {score === null ? (
