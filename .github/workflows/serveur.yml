@@ -1,0 +1,46 @@
+name: Serveur
+
+on:
+  push:
+    branches: ["**"]
+    paths:
+      - "server/**"
+      - "src-tauri/src/community/**"
+      - ".github/workflows/serveur.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: serveur-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  serveur:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Services
+        working-directory: server
+        run: |
+          printf 'DB_PASSWORD=%s\nAPI_PASSWORD=%s\n' "$(openssl rand -hex 24)" "$(openssl rand -hex 24)" > .env
+          docker compose -f compose.yaml -f tests/compose.local.yaml up -d
+
+      - name: Essai complet
+        working-directory: server
+        env:
+          COMPOSE_FILE: compose.yaml:tests/compose.local.yaml
+        run: sh tests/smoke.sh
+
+      - name: Règles d'accès
+        working-directory: server
+        run: |
+          docker run -d --name essai -e POSTGRES_HOST_AUTH_METHOD=trust -v "$PWD:/srv/hub:ro" postgres:17
+          timeout 60 sh -c 'until docker exec essai pg_isready -h 127.0.0.1 -U postgres; do sleep 1; done'
+          docker exec -u postgres essai sh /srv/hub/tests/run.sh
+
+      - name: Journaux
+        if: failure()
+        working-directory: server
+        run: docker compose logs --tail 80
