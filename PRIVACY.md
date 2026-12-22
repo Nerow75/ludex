@@ -2,7 +2,7 @@
 
 **Français** · [English](PRIVACY.en.md)
 
-Ludex est un lanceur de jeux local. Il n'a ni serveur ni télémétrie et ne demande aucun compte (les comptes GOG et Epic Games et la clé Web API Steam sont facultatifs et coupés par défaut) : aucune statistique d'usage, aucun rapport de plantage, aucun identifiant de ton PC n'est envoyé. Ce document liste tout ce que Ludex contacte sur Internet et ce qu'il y envoie. Il est tenu à jour à partir du code (version 0.2.0).
+Ludex est un lanceur de jeux local. Il n'a ni serveur ni télémétrie et ne demande aucun compte (les comptes GOG et Epic Games, la clé Web API Steam et la clé SteamGridDB sont facultatifs et coupés par défaut) : aucune statistique d'usage, aucun rapport de plantage, aucun identifiant de ton PC n'est envoyé. Ce document liste tout ce que Ludex contacte sur Internet et ce qu'il y envoie. Il est tenu à jour à partir du code (version 0.2.0).
 
 ## Ce que Ludex lit sur ton PC
 
@@ -48,10 +48,11 @@ Toutes les requêtes partent directement de ton PC vers le service, en HTTPS, sa
 | --- | --- | --- |
 | `store.steampowered.com/api/storesearch` | Après un scan, pour chaque jeu hors Steam sans jaquette | Titre du jeu, langue, pays `FR` |
 | `store.steampowered.com/api/storesearch` | À l'ouverture de « Pas installés », pour chaque jeu Ubisoft ou Amazon Games possédé dont l'image n'est pas connue (80 au plus à la fois, chaque titre gardé) | Titre du jeu, langue, pays `FR` |
+| `store.steampowered.com/api/storesearch` | À l'ouverture de la fenêtre « Images » d'un jeu et à chaque recherche dedans, pour proposer des images (tous les jeux, ceux d'émulateur et ceux ajoutés à la main compris) | Titre du jeu ou texte tapé (100 caractères au plus), langue, pays `FR` |
 | `store.steampowered.com/api/storesearch` | Quand tu cherches un jeu dans la liste de souhaits | Le texte tapé (une ligne, 100 caractères au plus), langue, pays `FR` |
 | `store.steampowered.com/api/appdetails` | À l'ouverture de l'onglet Aperçu d'un jeu (configuration requise, gardée 30 jours) | Numéro Steam du jeu (appid), langue |
 | `store.steampowered.com/api/appdetails` | Une fois par jour au plus (prix de la liste de souhaits) | Numéros Steam des jeux de la liste, pays `fr` |
-| `api.steampowered.com/IStoreBrowseService/GetItems` | Après un scan (fiches des jeux, chemins des images), gardé 30 jours | Numéros Steam des jeux, langue, pays `FR` |
+| `api.steampowered.com/IStoreBrowseService/GetItems` | Après un scan (fiches des jeux, chemins des images), gardé 30 jours ; dans la fenêtre « Images » d'un jeu, pour les jeux trouvés | Numéros Steam des jeux, langue, pays `FR` |
 | `api.steampowered.com/IStoreService/GetTagList` | Tous les 30 jours au plus | Langue |
 | `api.steampowered.com/ISteamNews/GetNewsForApp` | À l'ouverture d'une fiche (si les annonces ont plus de 6 h), et une fois par jour pour les jeux « En cours » | Numéro Steam du jeu |
 | `api.steampowered.com/ISteamUserStats/GetGlobalAchievementPercentagesForApp` | Vitrine et liste des succès, gardé 7 jours | Numéro Steam du jeu |
@@ -113,6 +114,17 @@ Avec la clé, l'onglet Succès liste aussi les six guides « Achievements » les
 
 « Obtenir une clé » ouvre `steamcommunity.com/dev/apikey` dans ton navigateur. « Installer dans Steam » ouvre Steam sur le jeu (`steam://install/<numéro>`) : Ludex ne télécharge rien pour Steam.
 
+### Clé SteamGridDB facultative (absente par défaut)
+
+Seulement si tu colles ta clé SteamGridDB personnelle dans la fenêtre « Images » d'un jeu, Ludex y propose aussi des images de cette base tenue par des joueurs. La clé est vérifiée par une recherche du mot « Portal », puis chiffrée pour ton compte Windows (DPAPI) dans `comptes.bin`, jamais montrée à l'interface, dans le journal, le Diagnostic ni l'export. « Retirer la clé » l'efface.
+
+| Hôte | Quand | Envoyé |
+| --- | --- | --- |
+| `www.steamgriddb.com/api/v2` | À l'enregistrement de la clé, à l'ouverture de la fenêtre « Images » d'un jeu et à chaque recherche dedans | Ta clé, le titre du jeu ou le texte tapé (100 caractères au plus), puis le numéro SteamGridDB du jeu trouvé |
+| `cdn2.steamgriddb.com` | Affichage des images proposées, puis téléchargement de celle que tu choisis | Adresse de l'image, sans la clé |
+
+« Obtenir une clé » ouvre `www.steamgriddb.com/profile/preferences/api` dans ton navigateur. Tes propres images, choisies, collées ou déposées, restent sur ton PC.
+
 ### Images
 
 Ces adresses sont construites par Ludex à partir d'un numéro Steam ou d'un nom d'image ; Ludex télécharge certaines images dans son cache, l'interface en affiche d'autres directement.
@@ -137,7 +149,7 @@ Ces adresses sont construites par Ludex à partir d'un numéro Steam ou d'un nom
 
 ## Ce qui part seulement si tu le fais
 
-- **Titres** : le titre envoyé à Steam, au Microsoft Store, à HowLongToBeat et à Wikidata est celui que Ludex affiche. Pour un jeu « Autres », il vient du nom de l'exécutable ou du dossier ; si tu renommes un jeu, c'est le nouveau titre qui est utilisé. Les alias de recherche, eux, restent sur ton PC.
+- **Titres** : le titre envoyé à Steam, au Microsoft Store, à HowLongToBeat, à Wikidata et à SteamGridDB est celui que Ludex affiche. Pour un jeu « Autres », il vient du nom de l'exécutable ou du dossier ; si tu renommes un jeu, c'est le nouveau titre qui est utilisé. Les alias de recherche, eux, restent sur ton PC.
 - **Liens** : « Voir le dépôt », « Lire sur Steam », « Voir dans Steam », « Voir sur Epic » ouvrent ton navigateur, Steam ou le launcher Epic sur une adresse fixée par Ludex.
 - **Don** : « Ouvrir Ko-fi » (Paramètres, À propos) ouvre `ko-fi.com/nerow` dans ton navigateur. Ludex n'y transmet rien et ne sait pas si tu as donné ; le don se fait entièrement sur Ko-fi, selon ses propres règles.
 - **Rapport de diagnostic** : copié dans le presse-papiers seulement quand tu cliques sur « Copier le rapport ». Il est anonymisé (dossier et nom d'utilisateur remplacés par `%USERPROFILE%` et `%USERNAME%`, compte Steam masqué) ; tu choisis à qui l'envoyer.

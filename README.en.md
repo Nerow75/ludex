@@ -50,6 +50,7 @@ Ludex brings the games installed on your Windows PC into a single library, whate
 - Collections, by hand or automatic: pick criteria (genre, time to beat, play history, status, launcher, tag…) and the collection keeps itself up to date, for example "RPGs of 20 h or less, never launched".
 - "For you" home: tonight's game, games to resume, ideas by mood, backlog of games never started.
 - A page for every game: playtime, sessions, Steam and GOG achievements (ticked by hand for other stores), advice for reaching 100%, screenshots, saves, system requirements compared with your PC, news, mods, performance.
+- Your own images on every game (cover, background, logo): file, paste, drag and drop, crop, screenshots, or images suggested by Steam and, with your free key, SteamGridDB.
 - Playtime measured by Ludex for launchers that don't keep it (Epic, Ubisoft, Riot, Xbox…), even for games launched outside Ludex while Ludex is open, history, journal, weekly, monthly and yearly recap, stats.
 - Automatic save backups at the end of a session (locations from the community Ludusavi database, and emulator folders) and restore.
 - Couch mode for the TV, fully usable with a controller, search and filters included.
@@ -132,7 +133,7 @@ To try new features earlier, turn on "Get beta versions" in Settings > About. Wi
 
 ## Privacy
 
-Ludex creates no account and sends no telemetry. It only contacts the public services below, without any identifier (except the GOG and Epic Games accounts and the Steam Web API key, optional and off by default), always straight from your PC (no Ludex server in between). Each service sees your IP address, as with any connection. The request-by-request detail is in [PRIVACY.en.md](PRIVACY.en.md).
+Ludex creates no account and sends no telemetry. It only contacts the public services below, without any identifier (except the GOG and Epic Games accounts, the Steam Web API key and the SteamGridDB key, optional and off by default), always straight from your PC (no Ludex server in between). Each service sees your IP address, as with any connection. The request-by-request detail is in [PRIVACY.en.md](PRIVACY.en.md).
 
 | Service | Why | What is sent |
 | --- | --- | --- |
@@ -141,7 +142,7 @@ Ludex creates no account and sends no telemetry. It only contacts the public ser
 | `api.github.com`, `raw.githubusercontent.com` | Emulated game covers ([libretro-thumbnails](https://github.com/libretro-thumbnails)) | Console name, then the address of the matching cover |
 | `raw.githubusercontent.com` | Genre, year and studio of emulated games ([libretro-database](https://github.com/libretro/libretro-database)) | Console name |
 | `www.wikidata.org`, `fr.wikipedia.org`, `en.wikipedia.org` | Description of emulated games | Titles and consoles of those games |
-| `store.steampowered.com` | Covers, system requirements, wishlist | Titles of games that need artwork, Steam numbers (appids), text searched in the wishlist |
+| `store.steampowered.com` | Covers, suggested images, system requirements, wishlist | Titles of games that need artwork, Steam numbers (appids), text searched in the wishlist |
 | `api.steampowered.com` | Game details, tags, news, achievement lists and rarity, mods | Steam numbers of games and mods, language |
 | `displaycatalog.mp.microsoft.com` | Covers of games not on Steam | Titles of those games |
 | `howlongtobeat.com` | Time to beat | Game titles |
@@ -150,6 +151,7 @@ Ludex creates no account and sends no telemetry. It only contacts the public ser
 | GOG (`auth.gog.com`, `embed.gog.com`, `api.gog.com`, `gameplay.gog.com`), only with the account connected | GOG games not installed, installer, GOG achievements | GOG's tokens (encrypted on your PC), GOG game numbers |
 | Epic Games (`*.epicgames.com`), only with the account connected | Epic games not installed | Epic's tokens (encrypted on your PC), game catalog numbers |
 | Steam Web API (`api.steampowered.com`), only with a key saved | Full list of owned Steam games, community achievement guides | Your Web API key (encrypted on your PC), the account's Steam ID, the games' Steam numbers |
+| [SteamGridDB](https://www.steamgriddb.com) (`www.steamgriddb.com`, `cdn2.steamgriddb.com`), only with a key saved | Suggested images for a game | Your key (encrypted on your PC), game title or searched text |
 
 Never sent: Windows user name, folder paths, Steam account identifier (except with the optional Web API key), playtime, favorites, notes, collections, contents of your files. The error log and the diagnostics report stay on your PC (the report is only copied when you click "Copy report" or "Copy message", and it is anonymized). "Report a problem" opens a GitHub page filled with a summary without folders or game titles, shown before it opens.
 
@@ -187,6 +189,6 @@ Ludex is free software released under the GNU General Public License (GPL), vers
 
 ## Notices
 
-Ludex is an independent project. It isn't affiliated with any of the launchers or services mentioned (Valve, Epic Games, GOG, Ubisoft, Electronic Arts, Blizzard, Rockstar Games, Microsoft, Riot Games, Amazon, itch.io, Heroic, Mojang, HoYoverse, Wargaming, Humble Bundle, IndieGala, Legacy Games, Game Jolt, Meta, Big Fish Games, Arc Games, Plarium, Smilegate, DMM, Nexon, Gameforge, HTC, Google, Tencent, NVIDIA, Moonlight, CurseForge, Modrinth, HowLongToBeat, Discord…). Their names, logos and trademarks belong to their respective owners and are only used to show where each game comes from.
+Ludex is an independent project. It isn't affiliated with any of the launchers or services mentioned (Valve, Epic Games, GOG, Ubisoft, Electronic Arts, Blizzard, Rockstar Games, Microsoft, Riot Games, Amazon, itch.io, Heroic, Mojang, HoYoverse, Wargaming, Humble Bundle, IndieGala, Legacy Games, Game Jolt, Meta, Big Fish Games, Arc Games, Plarium, Smilegate, DMM, Nexon, Gameforge, HTC, Google, Tencent, NVIDIA, Moonlight, CurseForge, Modrinth, HowLongToBeat, SteamGridDB, Discord…). Their names, logos and trademarks belong to their respective owners and are only used to show where each game comes from.
 
 Launcher logos from [Simple Icons](https://simpleicons.org) (CC0) when available there. Save locations: [Ludusavi Manifest](https://github.com/mtkennerly/ludusavi-manifest). Time to beat: [HowLongToBeat](https://howlongtobeat.com). Emulated game covers: [libretro-thumbnails](https://github.com/libretro-thumbnails). Emulated game details: [libretro-database](https://github.com/libretro/libretro-database) (CC BY-SA 4.0), [Wikidata](https://www.wikidata.org) (CC0) and [Wikipedia](https://en.wikipedia.org) (CC BY-SA 4.0). Arcade game names: [ES-DE](https://es-de.org) (MIT), from [MAME](https://www.mamedev.org) and [FinalBurn Neo](https://github.com/finalburnneo/FBNeo).

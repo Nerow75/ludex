@@ -29,7 +29,7 @@ Une instance de Ludex déjà ouverte empêche d'en lancer une seconde, `tauri de
 - Le front n'envoie qu'un id de jeu (ou une clé d'une liste fermée). Commande de lancement, dossier et URI sont reconstruits côté Rust depuis l'état. Ne jamais exposer de commande qui prend un chemin ou une URI arbitraire venant du front.
 - Options de lancement : validées et découpées côté Rust, passées en arguments du processus ou encodées dans l'URI Steam, jamais une chaîne de shell.
 - Les liens `ludex://` peuvent venir de n'importe quelle page ou fichier : seul un id de jeu en sort.
-- Les jetons GOG et Epic et la clé Steam ne sortent jamais de Rust.
+- Les jetons GOG et Epic, la clé Steam et la clé SteamGridDB ne sortent jamais de Rust.
 - CSP stricte dans `tauri.conf.json` (`csp` et `devCsp`) ; toute nouvelle origine d'image va dans `img-src`.
 - Le front n'a que `core:default`, plus `core:window:allow-start-dragging` pour la fenêtre principale. Les plugins Tauri s'utilisent depuis Rust, sans permission au front.
 
@@ -67,7 +67,7 @@ Chaque fichier garde les règles et les choix de son domaine. Un renvoi « voir 
 | touches aux dossiers de jeux choisis, aux versions d'un build, à l'ajout de fichiers ou de raccourcis, au glisser-déposer ou à la recherche de jeux sur le PC | `docs/claude/jeux-sans-launcher.md` |
 | touches aux émulateurs, aux ROMs, à leurs jaquettes ou à leurs fiches | `docs/claude/emulation.md` |
 | touches au temps de jeu, à l'historique des sessions, au relevé de performances ou aux images par seconde | `docs/claude/temps-de-jeu.md` |
-| touches aux jaquettes, captures d'écran, fiches, ambiances, durées de vie, configuration requise ou corrections par jeu | `docs/claude/images-et-fiches.md` |
+| touches aux jaquettes, images perso, SteamGridDB, captures d'écran, fiches, ambiances, durées de vie, configuration requise ou corrections par jeu | `docs/claude/images-et-fiches.md` |
 | touches aux actualités, aux mods Workshop, à la liste de souhaits ou aux jeux gratuits d'Epic | `docs/claude/boutiques.md` |
 | touches aux comptes GOG, Epic ou Steam, aux listes locales d'Ubisoft, Amazon Games ou itch.io, ou à la section « Pas installés » | `docs/claude/comptes.md` |
 | touches aux succès (Steam, GOG), aux guides pour platiner ou à la vitrine | `docs/claude/succes.md` |

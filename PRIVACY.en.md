@@ -2,7 +2,7 @@
 
 [Français](PRIVACY.md) · **English**
 
-Ludex is a local game launcher. It has no server and no telemetry and asks for no account (the GOG and Epic Games accounts and the Steam Web API key are optional and off by default): no usage statistics, no crash report and no identifier of your PC is ever sent. This document lists everything Ludex contacts on the Internet and what it sends there. It is kept up to date from the code (version 0.2.0).
+Ludex is a local game launcher. It has no server and no telemetry and asks for no account (the GOG and Epic Games accounts, the Steam Web API key and the SteamGridDB key are optional and off by default): no usage statistics, no crash report and no identifier of your PC is ever sent. This document lists everything Ludex contacts on the Internet and what it sends there. It is kept up to date from the code (version 0.2.0).
 
 ## What Ludex reads on your PC
 
@@ -48,10 +48,11 @@ Every request goes straight from your PC to the service, over HTTPS, without coo
 | --- | --- | --- |
 | `store.steampowered.com/api/storesearch` | After a scan, for each non-Steam game without a cover | Game title, language, country `FR` |
 | `store.steampowered.com/api/storesearch` | When "Not installed" opens, for each owned Ubisoft or Amazon Games title whose image isn't known (80 at most at a time, each title kept) | Game title, language, country `FR` |
+| `store.steampowered.com/api/storesearch` | When a game's "Images" window opens and at each search in it, to suggest images (every game, including emulated games and games added by hand) | Game title or the text you typed (100 characters at most), language, country `FR` |
 | `store.steampowered.com/api/storesearch` | When you search for a game in the wishlist | The text you typed (one line, 100 characters at most), language, country `FR` |
 | `store.steampowered.com/api/appdetails` | When a game's Overview tab opens (system requirements, kept 30 days) | The game's Steam number (appid), language |
 | `store.steampowered.com/api/appdetails` | At most once a day (wishlist prices) | Steam numbers of the wishlist games, country `fr` |
-| `api.steampowered.com/IStoreBrowseService/GetItems` | After a scan (game details, image paths), kept 30 days | Steam numbers of the games, language, country `FR` |
+| `api.steampowered.com/IStoreBrowseService/GetItems` | After a scan (game details, image paths), kept 30 days; in a game's "Images" window, for the games found | Steam numbers of the games, language, country `FR` |
 | `api.steampowered.com/IStoreService/GetTagList` | At most every 30 days | Language |
 | `api.steampowered.com/ISteamNews/GetNewsForApp` | When a game page opens (if its news is over 6 h old), and once a day for "Playing" games | The game's Steam number |
 | `api.steampowered.com/ISteamUserStats/GetGlobalAchievementPercentagesForApp` | Showcase and achievement list, kept 7 days | The game's Steam number |
@@ -113,6 +114,17 @@ With the key, the Achievements tab also lists the game's six top rated "Achievem
 
 "Get a key" opens `steamcommunity.com/dev/apikey` in your browser. "Install in Steam" opens Steam on the game (`steam://install/<number>`): Ludex downloads nothing for Steam.
 
+### Optional SteamGridDB key (none by default)
+
+Only if you paste your personal SteamGridDB key in a game's "Images" window does Ludex also suggest images from this community-run database. The key is checked by searching for the word "Portal", then encrypted for your Windows account (DPAPI) in `comptes.bin`, never shown to the interface, the log, the Diagnostic or the export. "Remove key" erases it.
+
+| Host | When | Sent |
+| --- | --- | --- |
+| `www.steamgriddb.com/api/v2` | When the key is saved, when a game's "Images" window opens and at each search in it | Your key, the game title or the text you typed (100 characters at most), then the SteamGridDB number of the game found |
+| `cdn2.steamgriddb.com` | Showing the suggested images, then downloading the one you pick | The image address, without the key |
+
+"Get a key" opens `www.steamgriddb.com/profile/preferences/api` in your browser. Your own images, chosen, pasted or dropped, stay on your PC.
+
 ### Images
 
 These addresses are built by Ludex from a Steam number or an image name; Ludex downloads some images to its cache, the interface shows others directly.
@@ -137,7 +149,7 @@ These addresses are built by Ludex from a Steam number or an image name; Ludex d
 
 ## Only sent if you do it
 
-- **Titles**: the title sent to Steam, the Microsoft Store, HowLongToBeat and Wikidata is the one Ludex shows. For an "Other" game it comes from the executable or folder name; if you rename a game, the new title is used. Search aliases stay on your PC.
+- **Titles**: the title sent to Steam, the Microsoft Store, HowLongToBeat, Wikidata and SteamGridDB is the one Ludex shows. For an "Other" game it comes from the executable or folder name; if you rename a game, the new title is used. Search aliases stay on your PC.
 - **Links**: "Open the repository", "Read on Steam", "View in Steam", "View on Epic" open your browser, Steam or the Epic launcher on an address set by Ludex.
 - **Donation**: "Open Ko-fi" (Settings, About) opens `ko-fi.com/nerow` in your browser. Ludex passes nothing to it and can't tell whether you donated; the donation happens entirely on Ko-fi, under its own rules.
 - **Diagnostics report**: copied to the clipboard only when you click "Copy report". It is anonymized (folder and user name replaced by `%USERPROFILE%` and `%USERNAME%`, Steam account hidden); you decide who to send it to.

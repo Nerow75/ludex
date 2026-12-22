@@ -397,6 +397,7 @@ export default {
       },
       wikipedia: { name: "Wikidata and Wikipedia", sent: "Titles and consoles of emulated games, for their description, studio and year." },
       epic: { name: "Epic Games Store (free games)", sent: "Nothing: reads the public list of free games, in French or English, country France." },
+      gridDb: { name: "SteamGridDB (optional, with your key)", sent: "Your key (encrypted on this PC) and the game title or searched text, when you open a game's \"Images\" window." },
       images: { name: "Steam, Microsoft Store and Epic images", sent: "The address of each image shown, nothing else." },
       accounts: {
         name: "GOG and Epic Games accounts, Steam Web API key (optional, off by default)",

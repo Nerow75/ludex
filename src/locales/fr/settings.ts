@@ -399,6 +399,7 @@ export default {
       },
       wikipedia: { name: "Wikidata et Wikipédia", sent: "Titres et consoles des jeux d'émulateur, pour leur description, leur studio et leur année." },
       epic: { name: "Boutique Epic Games (jeux gratuits)", sent: "Rien : lecture de la liste publique des jeux offerts, en français ou en anglais, pays France." },
+      gridDb: { name: "SteamGridDB (facultatif, avec ta clé)", sent: "Ta clé (chiffrée sur ce PC) et le titre du jeu ou le texte cherché, quand tu ouvres la fenêtre « Images » d'un jeu." },
       images: { name: "Images de Steam, du Microsoft Store et d'Epic", sent: "Adresse de chaque image affichée, rien d'autre." },
       accounts: {
         name: "Comptes GOG et Epic Games, clé Web API Steam (facultatifs, coupés par défaut)",

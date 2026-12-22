@@ -2472,9 +2472,10 @@ button.fgame:hover, button.fgame:focus-visible { background: var(--lx-surface); 
   border: 1px solid var(--lx-border); border-radius: var(--lx-radius-m); background: var(--lx-surface); box-shadow: var(--lx-elev-2); font-size: var(--lx-fs-l); font-weight: var(--lx-weight-medium);
 }
 @media (max-width: 720px) {
-  .gimg__slots { grid-template-columns: auto minmax(0, 1fr); }
-  .gimg__batch { display: flex; flex-direction: column; }
-  .gimg__batch li { grid-template-columns: 96px minmax(0, 1fr); }
+  .gimg__slot .gimg__frame { height: var(--lx-space-18); }
+  .gimg__batch { grid-template-columns: 96px minmax(0, 1fr) auto; row-gap: var(--lx-space-4); }
+  .gimg__batch .gimg__frame { grid-row: span 2; }
+  .gimg__file { grid-column: 2 / -1; }
 }
 
 .dropzone {
