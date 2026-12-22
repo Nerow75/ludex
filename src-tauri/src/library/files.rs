@@ -110,6 +110,69 @@ pub fn installed(platform: Platform, id: &str, title: &str, dir: &Path, launch: 
     game
 }
 
+#[derive(Clone, Debug, Default)]
+pub struct Program {
+    pub key: String,
+    pub name: String,
+    pub dir: String,
+    pub icon: String,
+    pub uninstaller: String,
+}
+
+pub fn programs() -> Vec<Program> {
+    #[cfg(windows)]
+    {
+        use super::reg;
+        let paths = [r"SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall", r"SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall"];
+        let roots = paths.iter().filter_map(|p| reg::hklm(p)).chain(reg::hkcu(paths[0]));
+        roots
+            .flat_map(|root| reg::children(&root))
+            .map(|(key, values)| {
+                let s = |name: &str| reg::string(&values, name);
+                Program {
+                    key,
+                    name: s("DisplayName").unwrap_or_default(),
+                    dir: s("InstallLocation").or_else(|| s("InstallPath")).unwrap_or_default(),
+                    icon: s("DisplayIcon").unwrap_or_default(),
+                    uninstaller: s("UninstallString").unwrap_or_default(),
+                }
+            })
+            .collect()
+    }
+    #[cfg(not(windows))]
+    Vec::new()
+}
+
+pub fn icon_file(raw: &str) -> PathBuf {
+    let raw = raw.trim();
+    let file = match raw.rsplit_once(',') {
+        Some((file, index)) if index.trim().parse::<i32>().is_ok() => file,
+        _ => raw,
+    };
+    PathBuf::from(native(file))
+}
+
+pub fn unity_name(exe: &Path) -> Option<String> {
+    let data = format!("{}_Data", exe.file_stem()?.to_string_lossy());
+    let info = text(&exe.with_file_name(data).join("app.info")).ok()?;
+    info.lines().nth(1).map(|l| l.trim().to_string()).filter(|l| !l.is_empty())
+}
+
+pub fn start_menu(base: &Path) -> PathBuf {
+    base.join("Microsoft").join("Windows").join("Start Menu").join("Programs")
+}
+
+pub fn shortcuts(dir: &Path) -> Vec<PathBuf> {
+    let mut list: Vec<PathBuf> = std::fs::read_dir(dir).map(|it| it.flatten().map(|e| e.path()).filter(|p| super::lnk::is_shortcut(p)).collect()).unwrap_or_default();
+    list.sort();
+    list
+}
+
+pub fn exe_title(dir: &Path) -> Option<String> {
+    let exe = super::local::main_exe(dir)?;
+    super::local::product_name(&exe).or_else(|| unity_name(&exe))
+}
+
 pub fn collect(found: impl IntoIterator<Item = (String, Result<Game, &'static str>)>) -> Vec<Game> {
     let mut seen = HashSet::new();
     let mut games = Vec::new();
@@ -166,6 +229,14 @@ mod tests {
         assert_eq!(existing_dir(""), None);
         assert_eq!(existing_dir("/"), None);
         let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn reads_the_file_behind_an_icon() {
+        let sep = MAIN_SEPARATOR_STR;
+        assert_eq!(icon_file("\"C:/Jeux/a.exe\",0"), PathBuf::from(format!("C:{sep}Jeux{sep}a.exe")));
+        assert_eq!(icon_file("C:/Jeux, etc/a.exe"), PathBuf::from(format!("C:{sep}Jeux, etc{sep}a.exe")));
+        assert_eq!(icon_file("C:/a.exe,-101"), PathBuf::from(format!("C:{sep}a.exe")));
     }
 
     #[test]

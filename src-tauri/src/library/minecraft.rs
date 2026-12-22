@@ -1,5 +1,5 @@
 use super::files::{self, installed, json, local_data, native, program_files, roaming, slug, subdirs};
-use super::{Game, Launch, Platform, art_url};
+use super::{Game, Launch, Platform, art_url, modpacks};
 use serde::Deserialize;
 use std::path::{Path, PathBuf};
 
@@ -63,7 +63,7 @@ fn setting(ini: &str, key: &str) -> Option<String> {
     ini.lines().filter_map(|l| l.split_once('=')).find(|(k, _)| k.trim() == key).map(|(_, v)| unescape(v)).filter(|v| !v.is_empty())
 }
 
-fn title(name: &str) -> String {
+pub(super) fn title(name: &str) -> String {
     if name.to_lowercase().contains("minecraft") { name.to_string() } else { format!("Minecraft: {name}") }
 }
 
@@ -124,18 +124,41 @@ fn official(exe: &Path) -> Option<Game> {
     Some(game)
 }
 
-fn scan_in(official_exe: &Path, prism_root: &Path, prism_exe: Option<&Path>, at_root: &Path) -> Option<Vec<Game>> {
-    if !official_exe.is_file() && !prism_root.is_dir() && prism_exe.is_none() && !at_root.is_dir() {
-        return None;
+struct Roots {
+    official_exe: PathBuf,
+    prism: PathBuf,
+    prism_exe: Option<PathBuf>,
+    at: PathBuf,
+    curse: PathBuf,
+    modrinth: PathBuf,
+}
+
+fn scan_in(roots: &Roots) -> Result<Option<Vec<Game>>, String> {
+    let folders = [&roots.prism, &roots.at, &roots.curse, &roots.modrinth];
+    if !roots.official_exe.is_file() && roots.prism_exe.is_none() && !folders.iter().any(|d| d.is_dir()) {
+        return Ok(None);
     }
-    let mut found: Vec<_> = official(official_exe).map(|g| (g.title.clone(), Ok(g))).into_iter().collect();
-    found.extend(prism(prism_root, prism_exe));
-    found.extend(atlauncher(at_root));
-    Some(files::collect(found))
+    let mut found: Vec<_> = official(&roots.official_exe).map(|g| (g.title.clone(), Ok(g))).into_iter().collect();
+    found.extend(prism(&roots.prism, roots.prism_exe.as_deref()));
+    found.extend(atlauncher(&roots.at));
+    found.extend(modpacks::curseforge(&roots.curse));
+    match modpacks::modrinth(&roots.modrinth) {
+        Ok(list) => found.extend(list),
+        Err(why) if found.is_empty() => return Err(why),
+        Err(why) => super::skip("Modrinth App", &why),
+    }
+    Ok(Some(files::collect(found)))
 }
 
 pub fn scan() -> Result<Option<Vec<Game>>, String> {
-    Ok(scan_in(&official_exe(), &prism_root(), prism_exe().as_deref(), &at_root()))
+    scan_in(&Roots {
+        official_exe: official_exe(),
+        prism: prism_root(),
+        prism_exe: prism_exe(),
+        at: at_root(),
+        curse: modpacks::curse_root(),
+        modrinth: modpacks::modrinth_root(),
+    })
 }
 
 #[cfg(test)]
@@ -158,17 +181,32 @@ mod tests {
         write(&at.join("ATLauncher.exe"), "");
         write(&at.join("instances").join("SkyFactory4").join("instance.json"), r#"{"id":"1.12.2","launcher":{"name":"SkyFactory 4","pack":"SkyFactory 4"}}"#);
 
-        let games = scan_in(&official, &prism_root, Some(&exe), &at).unwrap();
-        assert_eq!(games.iter().map(|g| g.title.as_str()).collect::<Vec<_>>(), ["Minecraft", "Minecraft: Fabulously, Optimisé", "Minecraft: SkyFactory 4"]);
+        let curse = root.join("curseforge");
+        write(&curse.join("Instances").join("rlcraft").join("minecraftinstance.json"), r#"{"guid":"abc-1","name":"RLCraft","gameTypeID":432}"#);
+        let modrinth = root.join("ModrinthApp");
+        write(&modrinth.join("app.db"), "abîmée, mais les autres instances restent lues par Ludex");
+
+        let roots = Roots { official_exe: official.clone(), prism: prism_root.clone(), prism_exe: Some(exe), at, curse, modrinth };
+        let games = scan_in(&roots).unwrap().unwrap();
+        assert_eq!(games.iter().map(|g| g.title.as_str()).collect::<Vec<_>>(), ["Minecraft", "Minecraft: Fabulously, Optimisé", "Minecraft: SkyFactory 4", "Minecraft: RLCraft"]);
         assert_eq!(games[0].id, "minecraft:launcher");
         assert_eq!(games[1].launch_label, "prismlauncher.exe --launch Fabulously Optimized");
         assert_eq!((games[1].playtime_minutes, games[1].last_played), (Some(121), Some(1_700_000_000)));
         assert_eq!(games[2].launch_label, "ATLauncher.exe --launch SkyFactory 4");
         assert_eq!(games[2].playtime_minutes, None);
-        assert!(games.iter().all(|g| g.via_launcher));
+        assert!(games[..3].iter().all(|g| g.via_launcher));
 
-        assert!(scan_in(&root.join("a.exe"), &root.join("b"), None, &root.join("c")).is_none());
-        assert_eq!(scan_in(&root.join("a.exe"), &prism_root, None, &root.join("c")).unwrap().len(), 0);
+        let absent = || Roots {
+            official_exe: root.join("a.exe"),
+            prism: root.join("b"),
+            prism_exe: None,
+            at: root.join("c"),
+            curse: root.join("d"),
+            modrinth: root.join("e"),
+        };
+        assert!(scan_in(&absent()).unwrap().is_none());
+        assert_eq!(scan_in(&Roots { prism: prism_root, ..absent() }).unwrap().unwrap().len(), 0);
+        assert!(scan_in(&Roots { modrinth: roots.modrinth, ..absent() }).is_err());
         let _ = std::fs::remove_dir_all(&root);
     }
 

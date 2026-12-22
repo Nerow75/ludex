@@ -260,6 +260,8 @@ pub(super) const LAUNCHER_APPS: &[&str] = &[
     "ankamalauncher", "hoyoplay", "unityhub", "contentmanager", "amazongames", "itch",
     "heroic", "humbleapp", "igclient", "legacygameslauncher", "wgc", "prismlauncher", "atlauncher", "minecraftlauncher", "gamejoltclient",
     "plariumplay", "bfgclient", "oculusclient",
+    "stove", "stovelauncher", "dmmgameplayer", "nexonlauncher", "gfclient", "gameforgeclient", "viveport", "googleplaygames", "wegame",
+    "geforcenow", "moonlight", "modrinthapp",
 ];
 /// Dossiers où l'exécutable du jeu ne se trouve jamais.
 pub const NOT_GAME_DIR: &[&str] = &[

@@ -4,12 +4,12 @@ import { live, t, type Lang, type LanguageSetting } from "./i18n";
 import type { CustomTheme } from "./customTheme";
 import type { VersionPrefs } from "./versions";
 
-export type Platform = "steam" | "epic" | "gog" | "ubisoft" | "rockstar" | "xbox" | "riot" | "battlenet" | "ea" | "amazon" | "itch" | "heroic" | "minecraft" | "hoyoplay" | "wargaming" | "humble" | "indiegala" | "legacy" | "gamejolt" | "meta" | "bigfish" | "arc" | "plarium" | "emulation" | "other";
+export type Platform = "steam" | "epic" | "gog" | "ubisoft" | "rockstar" | "xbox" | "riot" | "battlenet" | "ea" | "amazon" | "itch" | "heroic" | "minecraft" | "hoyoplay" | "wargaming" | "humble" | "indiegala" | "legacy" | "gamejolt" | "meta" | "bigfish" | "arc" | "plarium" | "stove" | "dmm" | "nexon" | "gameforge" | "viveport" | "googleplay" | "wegame" | "geforcenow" | "moonlight" | "emulation" | "other";
 export type PlaytimeSource = "launcher" | "ludex";
 /** `detecting` : lancé, le jeu n'est pas encore visible ; `running` : en jeu ; `ended` : terminé. */
 export type SessionPhase = "detecting" | "running" | "ended";
 
-export const PLATFORMS: readonly Platform[] = ["steam", "epic", "gog", "ubisoft", "ea", "battlenet", "rockstar", "xbox", "riot", "amazon", "itch", "heroic", "minecraft", "hoyoplay", "wargaming", "humble", "indiegala", "legacy", "gamejolt", "meta", "bigfish", "arc", "plarium", "emulation", "other"];
+export const PLATFORMS: readonly Platform[] = ["steam", "epic", "gog", "ubisoft", "ea", "battlenet", "rockstar", "xbox", "riot", "amazon", "itch", "heroic", "minecraft", "hoyoplay", "wargaming", "humble", "indiegala", "legacy", "gamejolt", "meta", "bigfish", "arc", "plarium", "stove", "dmm", "nexon", "gameforge", "viveport", "googleplay", "wegame", "geforcenow", "moonlight", "emulation", "other"];
 
 /** Ambiance tirée des tags Steam et des catégories de la boutique (`moods.rs`). */
 export type Mood = "chill" | "intense" | "story" | "friends";

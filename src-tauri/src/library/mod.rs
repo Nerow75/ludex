@@ -6,6 +6,7 @@ pub(crate) mod amazon;
 mod arc;
 mod battlenet;
 mod bigfish;
+mod dmm;
 mod ea;
 pub mod emulation;
 mod engines;
@@ -13,8 +14,11 @@ mod epic;
 mod files;
 pub mod finder;
 pub mod folders;
+mod gameforge;
 mod gamejolt;
+mod geforce_now;
 mod gog;
+mod google_play;
 mod heroic;
 mod hoyoplay;
 mod humble;
@@ -30,14 +34,20 @@ pub use local::exe_icon;
 pub mod manual;
 mod meta;
 mod minecraft;
+mod modpacks;
+mod moonlight;
+mod nexon;
 mod plarium;
 mod riot;
 mod rockstar;
 mod steam;
+mod stove;
 mod ubisoft;
 pub(crate) mod vdf;
 pub mod versions;
+mod viveport;
 mod wargaming;
+mod wegame;
 mod xbox;
 
 use serde::{Deserialize, Serialize};
@@ -71,6 +81,15 @@ pub enum Platform {
     Bigfish,
     Arc,
     Plarium,
+    Stove,
+    Dmm,
+    Nexon,
+    Gameforge,
+    Viveport,
+    Googleplay,
+    Wegame,
+    Geforcenow,
+    Moonlight,
     /// Jeux d'émulateurs : ROMs lancées par un émulateur installé (`emulation/`).
     Emulation,
     /// Lanceurs tiers et jeux sans launcher, trouvés dans les dossiers de jeux.
@@ -87,7 +106,7 @@ pub enum Launch {
 }
 
 impl Platform {
-    /// Nom du launcher, dans la langue de Ludex (seul « Autres » change).
+    /// Nom du launcher, dans la langue de Ludex (quelques noms changent).
     pub fn label(self) -> &'static str {
         match self {
             Platform::Steam => "Steam",
@@ -113,6 +132,15 @@ impl Platform {
             Platform::Bigfish => "Big Fish Games",
             Platform::Arc => "Arc",
             Platform::Plarium => "Plarium Play",
+            Platform::Stove => "STOVE",
+            Platform::Dmm => "DMM Game Player",
+            Platform::Nexon => "Nexon Launcher",
+            Platform::Gameforge => "Gameforge",
+            Platform::Viveport => "Viveport",
+            Platform::Googleplay => tr_str!("Google Play Jeux", "Google Play Games"),
+            Platform::Wegame => "WeGame",
+            Platform::Geforcenow => "GeForce NOW",
+            Platform::Moonlight => "Moonlight",
             Platform::Emulation => tr_str!("Émulation", "Emulation"),
             Platform::Other => tr_str!("Dossiers de jeux (Autres)", "Game folders (Other)"),
         }
@@ -345,6 +373,15 @@ impl Game {
             Platform::Bigfish => "bigfish",
             Platform::Arc => "arc",
             Platform::Plarium => "plarium",
+            Platform::Stove => "stove",
+            Platform::Dmm => "dmm",
+            Platform::Nexon => "nexon",
+            Platform::Gameforge => "gameforge",
+            Platform::Viveport => "viveport",
+            Platform::Googleplay => "googleplay",
+            Platform::Wegame => "wegame",
+            Platform::Geforcenow => "geforcenow",
+            Platform::Moonlight => "moonlight",
             Platform::Emulation => "emu",
             Platform::Other => "other",
         };
@@ -540,7 +577,7 @@ pub fn scan() -> ScanResult {
 
 /// Sources dans l'ordre de priorité : un jeu vu par deux launchers (même dossier) reste au premier.
 /// « Autres » passe en dernier : un dossier déjà lu par un launcher n'y est jamais repris.
-const SOURCES: [(Platform, SourceFn); 25] = [
+const SOURCES: [(Platform, SourceFn); 34] = [
     (Platform::Steam, steam::scan),
     (Platform::Epic, epic::scan),
     (Platform::Gog, gog::scan),
@@ -564,6 +601,15 @@ const SOURCES: [(Platform, SourceFn); 25] = [
     (Platform::Bigfish, bigfish::scan),
     (Platform::Arc, arc::scan),
     (Platform::Plarium, plarium::scan),
+    (Platform::Stove, stove::scan),
+    (Platform::Dmm, dmm::scan),
+    (Platform::Nexon, nexon::scan),
+    (Platform::Gameforge, gameforge::scan),
+    (Platform::Viveport, viveport::scan),
+    (Platform::Googleplay, google_play::scan),
+    (Platform::Wegame, wegame::scan),
+    (Platform::Geforcenow, geforce_now::scan),
+    (Platform::Moonlight, moonlight::scan),
     (Platform::Emulation, emulation::scan),
     (Platform::Other, local::scan),
 ];

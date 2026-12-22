@@ -2,11 +2,13 @@
 //! diagnostic. Relus à la demande, sans scanner : seulement des tests d'existence.
 
 use super::{
-    amazon, arc, bigfish, epic, gamejolt, heroic, hoyoplay, humble, indiegala, itch, legacy, local, meta, minecraft, plarium, program_data, riot, steam, wargaming,
-    Platform,
+    amazon, arc, bigfish, dmm, epic, gamejolt, geforce_now, google_play, heroic, hoyoplay, humble, indiegala, itch, legacy, local, meta, minecraft, modpacks, moonlight,
+    nexon, plarium, program_data, riot, steam, stove, viveport, wargaming, wegame, Platform,
 };
 use serde::Serialize;
 use std::path::Path;
+
+const UNINSTALL: &str = r"SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall";
 
 /// Un dossier, un fichier ou une clé du registre lu par une source.
 #[derive(Clone, Debug, Serialize, PartialEq, Eq)]
@@ -100,6 +102,8 @@ pub fn locations(platform: Platform) -> Vec<Location> {
             path("Minecraft Launcher", &minecraft::official_exe()),
             path("Prism Launcher", &minecraft::prism_root()),
             path("ATLauncher", &minecraft::at_root()),
+            path("CurseForge", &modpacks::curse_root()),
+            path("Modrinth App", &modpacks::modrinth_root()),
         ],
         Platform::Hoyoplay => hoyoplay::ROOTS.iter().map(|root| key("HoYoPlay", "HKCU", root)).collect(),
         Platform::Wargaming => vec![path("Wargaming Game Center", &wargaming::root_dir()), path(tr_str!("Jeux", "Games"), &wargaming::root_dir().join("apps"))],
@@ -123,6 +127,35 @@ pub fn locations(platform: Platform) -> Vec<Location> {
             let root = plarium::root_dir();
             vec![path("Plarium Play", &root), path(tr_str!("Jeux installés", "Installed games"), &plarium::storage(&root))]
         }
+        Platform::Stove => vec![
+            path("STOVE", &stove::root_dir()),
+            path(tr_str!("Réglages de STOVE", "STOVE settings"), &stove::config()),
+            key(tr_str!("Programmes installés", "Installed programs"), "HKLM", UNINSTALL),
+        ],
+        Platform::Dmm => {
+            let root = dmm::root_dir();
+            vec![path("DMM Game Player", &root), path(tr_str!("Jeux installés", "Installed games"), &dmm::config(&root))]
+        }
+        Platform::Nexon => {
+            let root = nexon::root_dir();
+            vec![path("Nexon Launcher", &root), path(tr_str!("Jeux installés", "Installed games"), &nexon::installed_file(&root))]
+        }
+        Platform::Gameforge => vec![key(tr_str!("Programmes installés", "Installed programs"), "HKLM", UNINSTALL)],
+        Platform::Viveport => {
+            let root = viveport::root_dir();
+            vec![path("Viveport", &root), path(tr_str!("Jeux installés", "Installed games"), &viveport::installed_file(&root))]
+        }
+        Platform::Googleplay => vec![
+            path(tr_str!("Google Play Jeux", "Google Play Games"), &google_play::root_dir()),
+            path(tr_str!("Raccourcis des jeux", "Game shortcuts"), &google_play::shortcuts_dir()),
+        ],
+        Platform::Wegame => vec![key("WeGame", "HKCU", wegame::CLIENT), key(tr_str!("Jeux", "Games"), "HKCU", wegame::GAMES)],
+        Platform::Geforcenow => {
+            let shortcuts = geforce_now::shortcut_dirs();
+            let shortcuts = shortcuts.iter().map(|d| path(tr_str!("Raccourcis des jeux", "Game shortcuts"), d));
+            std::iter::once(path("GeForce NOW", &geforce_now::root_dir())).chain(shortcuts).collect()
+        }
+        Platform::Moonlight => vec![key(tr_str!("Jeux des autres PC", "Games on other PCs"), "HKCU", moonlight::KEY)],
         Platform::Emulation => {
             // Émulateurs et dossiers de ROMs du dernier scan (la recherche parcourt les disques).
             let mut list: Vec<Location> = super::emulation::summary()
@@ -159,9 +192,9 @@ pub fn locations(platform: Platform) -> Vec<Location> {
                 });
             }
             list.extend(super::folders::chosen().iter().map(|d| path(tr_str!("Dossier de jeux choisi", "Chosen game folder"), d)));
-            list.push(key(tr_str!("Programmes installés", "Installed programs"), "HKLM", r"SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall"));
+            list.push(key(tr_str!("Programmes installés", "Installed programs"), "HKLM", UNINSTALL));
             list.push(key(tr_str!("Programmes installés (32 bits)", "Installed programs (32-bit)"), "HKLM", r"SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall"));
-            list.push(key(tr_str!("Programmes de l'utilisateur", "User programs"), "HKCU", r"SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall"));
+            list.push(key(tr_str!("Programmes de l'utilisateur", "User programs"), "HKCU", UNINSTALL));
             list
         }
     }

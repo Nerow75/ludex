@@ -33,12 +33,6 @@ pub(super) fn storage(root: &Path) -> PathBuf {
     root.join("gamestorage.gsfn")
 }
 
-fn unity_name(exe: &Path) -> Option<String> {
-    let data = format!("{}_Data", exe.file_stem()?.to_string_lossy());
-    let info = files::text(&exe.with_file_name(data).join("app.info")).ok()?;
-    info.lines().nth(1).map(|l| l.trim().to_string()).filter(|l| !l.is_empty())
-}
-
 fn build(root: &Path, key: &str, entry: &Entry) -> Result<Game, &'static str> {
     let id = match &entry.id {
         Some(Value::String(s)) => s.clone(),
@@ -58,7 +52,7 @@ fn build(root: &Path, key: &str, entry: &Entry) -> Result<Game, &'static str> {
     if !client.is_file() {
         return Err(tr_str!("Plarium Play introuvable", "Plarium Play not found"));
     }
-    let title = local::main_exe(&dir).and_then(|exe| unity_name(&exe)).unwrap_or_else(|| local::pretty_folder(name));
+    let title = local::main_exe(&dir).and_then(|exe| files::unity_name(&exe)).unwrap_or_else(|| local::pretty_folder(name));
     let launch = Launch::Exec { path: client, args: vec![format!("-gameid={id}"), "-tray-start".into()] };
     let mut game = installed(Platform::Plarium, &id, &title, &dir, launch);
     game.via_launcher = true;

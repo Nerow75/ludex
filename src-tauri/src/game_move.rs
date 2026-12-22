@@ -548,7 +548,7 @@ fn rename(g: &mut Game, other_pid: &str) {
     g.id = format!("other:{other_pid}");
 }
 
-const ONCE_OTHER: [Platform; 12] = [
+const ONCE_OTHER: [Platform; 17] = [
     Platform::Heroic,
     Platform::Minecraft,
     Platform::Hoyoplay,
@@ -561,6 +561,11 @@ const ONCE_OTHER: [Platform; 12] = [
     Platform::Bigfish,
     Platform::Arc,
     Platform::Plarium,
+    Platform::Stove,
+    Platform::Dmm,
+    Platform::Gameforge,
+    Platform::Viveport,
+    Platform::Wegame,
 ];
 
 pub fn keep_other_ids(games: &mut [Game], data: &UserData) {
