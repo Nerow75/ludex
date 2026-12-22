@@ -44,17 +44,19 @@ impl WhatsNew {
     }
 }
 
-/// `x.y.z` d'une version, sans son suffixe : les bêtas et la version finale d'un même numéro
-/// partagent leurs notes.
+/// `x.y.z` d'une version, sans son suffixe : les bêtas d'un même numéro partagent leurs notes.
 fn number(version: &str) -> Option<[u64; 3]> {
     let parts: Vec<u64> = version.split(['-', '+']).next()?.split('.').map(|p| p.parse().ok()).collect::<Option<_>>()?;
     parts.try_into().ok()
 }
 
-/// Notes à montrer : numéro plus haut que le dernier vu. Rien de vu chez un habitué : il vient
-/// d'une version d'avant cet écran.
+/// Notes à montrer : numéro plus haut que le dernier vu, ou version finale après une bêta du même
+/// numéro (les notes ont grandi entre-temps). Rien de vu chez un habitué : il vient d'une version
+/// d'avant cet écran.
 fn is_due(seen: Option<&str>, current: &str, new_user: bool) -> bool {
-    !new_user && number(current) > seen.and_then(number)
+    let (last, now) = (seen.and_then(number), number(current));
+    let finished = now.is_some() && now == last && seen.is_some_and(|v| v.contains('-')) && !current.contains('-');
+    !new_user && (now > last || finished)
 }
 
 /// Retient `current`, sans jamais redescendre (retour à une version plus ancienne). Vrai si changé.
@@ -108,9 +110,9 @@ mod tests {
         assert!(is_due(Some("0.2.0"), "0.3.0", false));
         assert!(is_due(Some("0.9.0"), "0.10.0", false));
         assert!(!is_due(Some("0.3.0"), "0.3.0", false));
-        // Mêmes notes pour les bêtas et la version finale.
         assert!(!is_due(Some("0.3.0-beta.1"), "0.3.0-beta.2", false));
-        assert!(!is_due(Some("0.3.0-beta.2"), "0.3.0", false));
+        assert!(is_due(Some("0.3.0-beta.2"), "0.3.0", false));
+        assert!(!is_due(Some("0.3.0"), "0.3.0-beta.2", false));
         assert!(is_due(Some("0.3.0"), "0.4.0-beta.1", false));
         // Retour à une version plus ancienne.
         assert!(!is_due(Some("0.4.0"), "0.3.0", false));
@@ -127,7 +129,8 @@ mod tests {
     fn seen_version_never_goes_down() {
         let mut s = Settings::default();
         assert!(mark_seen(&mut s, "0.3.0-beta.1"));
-        assert!(!mark_seen(&mut s, "0.3.0"));
+        assert!(mark_seen(&mut s, "0.3.0"));
+        assert!(!mark_seen(&mut s, "0.3.0-beta.2"));
         assert!(mark_seen(&mut s, "0.4.0"));
         assert!(!mark_seen(&mut s, "0.3.0"));
         assert_eq!(s.whats_new_seen.as_deref(), Some("0.4.0"));
