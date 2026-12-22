@@ -1,6 +1,6 @@
 // Textes de l'export et de l'import des données perso (section « Données » des Paramètres).
 import type { ImportPreview, TransferSummary } from "./api";
-import { formatDate, formatDay } from "./format";
+import { formatDate, formatDay, ludexVersion } from "./format";
 import { t } from "./i18n";
 
 /** Éléments d'un résumé, dans l'ordre d'importance. */
@@ -45,5 +45,5 @@ export function copiesText(days: string[]): string {
 
 /** « Export de Ludex 0.2.0 du 19 novembre 2026 » (« Ludex 0.2.0 export from Nov 19, 2026 »). */
 export function previewOrigin(p: ImportPreview): string {
-  return t.settings.transfer.origin(p.ludexVersion, p.created > 0 ? formatDate(p.created) : "");
+  return t.settings.transfer.origin(ludexVersion(p.ludexVersion), p.created > 0 ? formatDate(p.created) : "");
 }

@@ -61,6 +61,7 @@ import { ThemeGallery } from "./ThemeGallery";
 import { BellIcon, CheckIcon, GridIcon, InfoIcon, PaletteIcon, SaveIcon, SlidersIcon, UserIcon } from "./Icons";
 import { NOTIFICATION_ROWS } from "../lib/notifications";
 import { discordHelp } from "../lib/discord";
+import { ludexVersion } from "../lib/format";
 import { DiagnosticPanel } from "./DiagnosticPanel";
 import { DataCopies } from "./DataCopies";
 import { DataPlace } from "./DataPlace";
@@ -739,9 +740,9 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, upd
             <h3 id="set-about">{tx.about.title}</h3>
             <div className="set__row">
               <span className="set__text">
-                <span>Ludex {info.version}</span>
+                <span>Ludex {ludexVersion(info.version)}</span>
                 <small aria-live="polite">
-                  {update ? tx.about.available(update.version) : checking ? tx.about.checking : updateMsg ?? tx.about.schedule}
+                  {update ? tx.about.available(ludexVersion(update.version)) : checking ? tx.about.checking : updateMsg ?? tx.about.schedule}
                 </small>
               </span>
               {update ? (

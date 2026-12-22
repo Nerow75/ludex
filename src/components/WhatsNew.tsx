@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { openReleasePage, type WhatsNewInfo } from "../lib/api";
 import { t, useLang } from "../lib/i18n";
+import { ludexVersion } from "../lib/format";
 import { releaseNotes, type NoteSpan } from "../lib/releaseNotes";
 import { currentFocus, trapTab } from "./focus";
 import { LudexMark } from "./Icons";
@@ -93,7 +94,7 @@ export default function WhatsNew({ info, pad, onClose }: Props) {
       <div className="welcome__panel whatsnew__panel">
         <span className="welcome__brand"><LudexMark size={32} />Ludex</span>
         <header className="welcome__head">
-          <h1 id="whatsnew-title">{w.title} <b>{info.version}</b></h1>
+          <h1 id="whatsnew-title">{w.title} <b>{ludexVersion(info.version)}</b></h1>
         </header>
         <div ref={body} className="whatsnew__body" tabIndex={0} role="region" aria-labelledby="whatsnew-title">
           {blocks.map((b, i) =>

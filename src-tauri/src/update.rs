@@ -143,6 +143,10 @@ fn on_beta_channel(app: &AppHandle) -> bool {
     follows_beta(choice, &app.package_info().version)
 }
 
+pub fn shown(version: &str) -> &str {
+    version.strip_suffix(".0").filter(|v| v.split('.').count() == 2 && !v.contains('-')).unwrap_or(version)
+}
+
 fn is_prerelease(version: &str) -> bool {
     Version::parse(version).is_ok_and(|v| !v.pre.is_empty())
 }
@@ -331,6 +335,12 @@ mod tests {
         assert_eq!(manifest_url(&version("0.3.0-beta.2")), "https://github.com/Nerow75/ludex/releases/download/v0.3.0-beta.2/latest.json");
         let path = REPOSITORY.strip_prefix("https://github.com/").unwrap();
         assert!(RELEASES_API.starts_with(&format!("https://api.github.com/repos/{path}/releases?")));
+    }
+
+    #[test]
+    fn stable_versions_are_shown_with_two_numbers() {
+        assert_eq!(["0.3.0", "0.10.0", "1.0.0"].map(shown), ["0.3", "0.10", "1.0"]);
+        assert_eq!(["0.3.1", "0.3.0-beta.2", "0.3.0-beta.1.0", "0.3", ""].map(shown), ["0.3.1", "0.3.0-beta.2", "0.3.0-beta.1.0", "0.3", ""]);
     }
 
     #[test]

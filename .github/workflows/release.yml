@@ -38,6 +38,7 @@ jobs:
             echo "::error::Notes de version absentes : $file"
             exit 1
           fi
+          echo "title=Ludex $(sed -E 's/^([0-9]+\.[0-9]+)\.0$/\1/' <<< "$version")" >> "$GITHUB_OUTPUT"
           {
             echo "body<<LUDEX_NOTES"
             tr -d '\r' < "$file"
@@ -65,7 +66,7 @@ jobs:
           TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
         with:
           tagName: ${{ github.ref_name }}
-          releaseName: "Ludex __VERSION__"
+          releaseName: ${{ steps.notes.outputs.title }}
           releaseBody: ${{ steps.notes.outputs.body }}
           releaseDraft: false
           prerelease: ${{ contains(github.ref_name, '-') }}

@@ -10,6 +10,7 @@ import {
   formatDateTime,
   formatDay,
   formatDuration,
+  ludexVersion,
   formatPercent,
   formatPlaytime,
   formatSize,
@@ -332,5 +333,15 @@ describe("en anglais", () => {
     setLang("en");
     expect(genreLabel("Course")).toBe("Racing");
     expect(genreLabel("Inconnu")).toBe("Inconnu");
+  });
+});
+
+describe("ludexVersion", () => {
+  it("affiche une version stable avec deux nombres", () => {
+    expect(["0.3.0", "0.10.0", "1.0.0"].map(ludexVersion)).toEqual(["0.3", "0.10", "1.0"]);
+  });
+
+  it("garde entières les bêtas, les corrections et les valeurs inconnues", () => {
+    expect(["0.3.0-beta.2", "0.3.1", ""].map(ludexVersion)).toEqual(["0.3.0-beta.2", "0.3.1", ""]);
   });
 });

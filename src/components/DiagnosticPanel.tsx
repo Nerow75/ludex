@@ -8,7 +8,7 @@ import { problems, serviceState, sourceDetail, sourceState, sourceTone } from ".
 import { discordState } from "../lib/discord";
 import { gogDiagState } from "../lib/gog";
 import { epicDiagState, steamKeyDiagState } from "../lib/notInstalled";
-import { relativeTime } from "../lib/format";
+import { ludexVersion, relativeTime } from "../lib/format";
 import { t } from "../lib/i18n";
 import { ChevronRightIcon } from "./Icons";
 
@@ -146,7 +146,7 @@ export function DiagnosticPanel({ scan, onScan }: Props) {
         <span className="set__text">
           <span>{count ? d.problems(count) : d.noError}</span>
           <small>
-            Ludex {diag.version} · {diag.windows} · WebView2 {diag.webview ?? d.unknownWebview}
+            Ludex {ludexVersion(diag.version)} · {diag.windows} · WebView2 {diag.webview ?? d.unknownWebview}
             {` · ${diag.scannedAt ? d.lastScan(relativeTime(diag.scannedAt)) : d.noScan}`}
           </small>
         </span>

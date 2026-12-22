@@ -183,7 +183,7 @@ import { outsideLaunchScreen } from "./lib/launch";
 import { WindowControls } from "./components/WindowControls";
 import { rememberSettingsPage } from "./lib/settingsPages";
 import { formatNumber, t, useLang } from "./lib/i18n";
-import { genreLabel } from "./lib/format";
+import { genreLabel, ludexVersion } from "./lib/format";
 
 interface Toast {
   title: string;
@@ -711,7 +711,7 @@ export default function App() {
   const [updating, setUpdating] = useState(false);
   const runUpdate = useCallback(async (info: UpdateInfo) => {
     setUpdating(true);
-    showToast({ spin: true, title: t.app.toast.updating(info.version), detail: t.app.toast.updatingDetail }, 10 * 60_000);
+    showToast({ spin: true, title: t.app.toast.updating(ludexVersion(info.version)), detail: t.app.toast.updatingDetail }, 10 * 60_000);
     try {
       await installUpdate(); // sous Windows, Ludex se ferme ici
     } catch (e) {
@@ -726,8 +726,8 @@ export default function App() {
       if (!alive) return;
       setUpdate(info);
       showToast({
-        title: t.app.toast.updateAvailable(info.version),
-        detail: t.app.toast.currentVersion(info.currentVersion),
+        title: t.app.toast.updateAvailable(ludexVersion(info.version)),
+        detail: t.app.toast.currentVersion(ludexVersion(info.currentVersion)),
         action: { label: t.app.toast.installAndRestart, run: () => runUpdate(info) },
       }, 12_000);
     };
@@ -1853,8 +1853,8 @@ export default function App() {
             <button
               type="button"
               className="top__update"
-              aria-label={t.app.top.updateLabel(update.version)}
-              title={t.app.top.updateTitle(update.version)}
+              aria-label={t.app.top.updateLabel(ludexVersion(update.version))}
+              title={t.app.top.updateTitle(ludexVersion(update.version))}
               onClick={() => runUpdate(update)}
               disabled={updating}
             >

@@ -59,7 +59,7 @@ describe("previewOrigin", () => {
   it("version et date de l'export", () => {
     // 19 novembre 2026 à midi, heure de Paris.
     expect(previewOrigin({ ...base, ludexVersion: "0.2.0", created: Date.UTC(2026, 10, 19, 11) / 1000 })).toBe(
-      "Export de Ludex 0.2.0 du 19 novembre 2026",
+      "Export de Ludex 0.2 du 19 novembre 2026",
     );
   });
 
@@ -106,7 +106,7 @@ describe("en anglais", () => {
     setLang("en");
     const base = { file: "ludex-export-2026-11-19.zip", summary: vide };
     expect(previewOrigin({ ...base, ludexVersion: "", created: 0 })).toBe("Ludex export");
-    expect(previewOrigin({ ...base, ludexVersion: "0.2.0", created: 0 })).toBe("Ludex 0.2.0 export");
-    expect(previewOrigin({ ...base, ludexVersion: "0.2.0", created: Date.UTC(2026, 10, 19, 11) / 1000 })).toMatch(/^Ludex 0\.2\.0 export from \S/);
+    expect(previewOrigin({ ...base, ludexVersion: "0.2.0", created: 0 })).toBe("Ludex 0.2 export");
+    expect(previewOrigin({ ...base, ludexVersion: "0.2.0", created: Date.UTC(2026, 10, 19, 11) / 1000 })).toMatch(/^Ludex 0\.2 export from \S/);
   });
 });

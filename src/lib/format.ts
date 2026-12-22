@@ -191,3 +191,5 @@ export const argsExample = (platform: Game["platform"]) => (platform === "steam"
 export function genreLabel(name: string): string {
   return Object.prototype.hasOwnProperty.call(t.common.genre, name) ? t.common.genre[name] : name;
 }
+
+export const ludexVersion = (version: string) => version.replace(/^(\d+\.\d+)\.0$/, "$1");

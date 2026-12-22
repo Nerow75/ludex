@@ -285,10 +285,11 @@ pub fn low_disk_notes(disks: &[crate::storage::DiskUsage], day: &str) -> Vec<Not
 
 /// Mise à jour de Ludex trouvée.
 pub fn update_note(version: &str) -> Note {
+    let shown = crate::update::shown(version);
     Note {
         kind: Kind::Update,
         key: format!("update:{version}"),
-        title: tr!("Ludex {version} est disponible", "Ludex {version} is available"),
+        title: tr!("Ludex {shown} est disponible", "Ludex {shown} is available"),
         body: tr!("Ouvre Ludex pour l'installer et le relancer.", "Open Ludex to install it and restart."),
         target: Target::Window,
     }
@@ -839,12 +840,12 @@ mod tests {
         assert_eq!((d.title.as_str(), d.body.as_str()), ("Counter-Strike 2 est prêt", "Mise à jour Steam terminée."));
         assert_eq!(download_note("steam:730", "CS2", false).body, "Téléchargement Steam terminé.");
         assert_eq!(downloads_note(3).title, "3 jeux Steam installés");
-        assert_eq!(update_note("0.3.0").title, "Ludex 0.3.0 est disponible");
+        assert_eq!(update_note("0.3.0").title, "Ludex 0.3 est disponible");
         let s = saves_error_note("steam:105600", "Terraria", "Disque plein.");
         let en = crate::i18n::with(crate::i18n::Lang::En, || download_note("steam:730", "Counter-Strike 2", true));
         assert_eq!((en.title.as_str(), en.body.as_str()), ("Counter-Strike 2 is ready", "Steam update finished."));
         let en = crate::i18n::with(crate::i18n::Lang::En, || update_note("0.3.0"));
-        assert_eq!((en.title.as_str(), en.body.as_str()), ("Ludex 0.3.0 is available", "Open Ludex to install it and restart."));
+        assert_eq!((en.title.as_str(), en.body.as_str()), ("Ludex 0.3 is available", "Open Ludex to install it and restart."));
         assert_eq!(s.target, Target::Game { id: "steam:105600".into(), tab: Some("saves".into()) });
         assert_eq!(s.key, "savesError:steam:105600");
     }
