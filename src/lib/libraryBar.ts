@@ -14,6 +14,7 @@ export function fittingItems(widths: readonly number[], gap: number, available: 
   return [...shown, active];
 }
 
+export const LETTERS_MIN = 60;
 export const JUMP_LETTERS: readonly string[] = ["#", ..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"];
 
 export function titleLetter(title: string): string {

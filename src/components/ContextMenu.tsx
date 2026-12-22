@@ -3,14 +3,14 @@ import { createPortal } from "react-dom";
 import { placeMenu, placeSubmenu, stepEntry, type MenuAction, type MenuEntry, type Point } from "../lib/contextMenu";
 import { CheckIcon, ChevronRightIcon } from "./Icons";
 
-interface Props {
-  entries: MenuEntry[];
+interface Props<A> {
+  entries: MenuEntry<A>[];
   /** Point d'ouverture (clic droit, ou milieu de l'élément au clavier et à la manette). */
   at: Point;
   label: string;
   /** Ouvert au clavier ou à la manette : la première entrée est active d'emblée. */
   keyboard: boolean;
-  onAction: (action: MenuAction) => void;
+  onAction: (action: A) => void;
   /** `restore` : rendre le focus à l'élément d'origine (fermé au clavier ou par une action). */
   onClose: (restore: boolean) => void;
 }
@@ -22,7 +22,7 @@ interface Sub {
   focus: boolean;
 }
 
-const roleOf = (e: Extract<MenuEntry, { kind: "item" }>) =>
+const roleOf = (e: Extract<MenuEntry<unknown>, { kind: "item" }>) =>
   e.role === "checkbox" ? "menuitemcheckbox" : e.role === "radio" ? "menuitemradio" : "menuitem";
 
 /**
@@ -30,7 +30,7 @@ const roleOf = (e: Extract<MenuEntry, { kind: "item" }>) =>
  * Clavier : ↑ ↓ Début Fin, → ou Entrée ouvrent un sous-menu, ← ou Échap en sortent, Échap ou Tab
  * ferment le menu. Aucune touche ne remonte aux raccourcis globaux pendant qu'il est ouvert.
  */
-export function ContextMenu({ entries, at, label, keyboard, onAction, onClose }: Props) {
+export function ContextMenu<A = MenuAction>({ entries, at, label, keyboard, onAction, onClose }: Props<A>) {
   const [active, setActive] = useState(() => (keyboard ? stepEntry(entries, -1, 1) : -1));
   const [sub, setSub] = useState<Sub | null>(null);
   const [pos, setPos] = useState<Point | null>(null);
@@ -89,7 +89,7 @@ export function ContextMenu({ entries, at, label, keyboard, onAction, onClose }:
     };
   }, []);
 
-  const run = (action: MenuAction) => {
+  const run = (action: A) => {
     close.current(true);
     onAction(action);
   };
@@ -144,7 +144,7 @@ export function ContextMenu({ entries, at, label, keyboard, onAction, onClose }:
     e.preventDefault();
   };
 
-  const renderEntry = (entry: MenuEntry, i: number, inSub: boolean) => {
+  const renderEntry = (entry: MenuEntry<A>, i: number, inSub: boolean) => {
     if (entry.kind === "separator") return <li key={entry.key} role="separator" className="cmenu__sep" />;
     const isActive = inSub ? sub?.active === i : active === i;
     const hover = () => {

@@ -44,6 +44,7 @@ export interface SectionContext {
   showWholeJournal: () => void;
   /** Toast de 5 s avec « Annuler » (le même que pour un favori ou un statut). */
   showUndo: (title: string, undo: () => void) => void;
+  notify: (notice: { title: string; detail?: string; error?: boolean }) => void;
   /** Ouvre les Paramètres (compte GOG à connecter). */
   openSettings: () => void;
 }

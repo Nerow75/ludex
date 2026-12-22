@@ -13,10 +13,11 @@ interface Props<T extends string> {
   label: string;
   items: Item<T>[];
   active: T;
+  nav?: boolean;
   onPick: (id: T) => void;
 }
 
-export function FilterRow<T extends string>({ label, items, active, onPick }: Props<T>) {
+export function FilterRow<T extends string>({ label, items, active, nav, onPick }: Props<T>) {
   const rowRef = useRef<HTMLDivElement>(null);
   const ghostRef = useRef<HTMLDivElement>(null);
   const [shown, setShown] = useState<number[]>(() => items.map((_, i) => i));
@@ -55,7 +56,7 @@ export function FilterRow<T extends string>({ label, items, active, onPick }: Pr
         {visible.map((n) => {
           const i = items[n];
           return (
-            <button key={i.id} type="button" aria-pressed={i.id === active} onClick={() => onPick(i.id)}>
+            <button key={i.id} type="button" aria-pressed={i.id === active} data-nav={nav || undefined} onClick={() => onPick(i.id)}>
               {content(i)}
             </button>
           );

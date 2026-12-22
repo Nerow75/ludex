@@ -123,6 +123,7 @@ import {
 import { collectionSections, MINE_GROUP, SECTIONS, worksWithoutGames, type Section, type SectionContext } from "./lib/sections";
 import { formatScore, overallScore, scoreChoices, scoreFilterLabel, type ScoreFilter } from "./lib/review";
 import { matchesRules, NO_RULES, rulesFromFilters, rulesSummary } from "./lib/smart";
+import { LETTERS_MIN } from "./lib/libraryBar";
 import { gameMenu, type MenuAction, type Point } from "./lib/contextMenu";
 import { addToast } from "./lib/addGames";
 import { awaitingGames, libraryToast, nextScan, splitSources, welcomeReady } from "./lib/scan";
@@ -230,7 +231,6 @@ const FILTERS: readonly Filter[] = ["all", "favorites", ...PLATFORMS, "hidden"];
 const filterLabel = (f: Filter): string =>
   f === "all" || f === "favorites" || f === "hidden" ? t.app.filter[f] : PLATFORM_LABEL[f];
 
-const LETTERS_MIN = 60;
 const SIZE_ICON: Record<CoverSize, () => React.JSX.Element> = { small: GridSmallIcon, medium: GridIcon, large: GridLargeIcon };
 
 export default function App() {
@@ -1655,7 +1655,7 @@ export default function App() {
       if (key) (document.activeElement ?? document.body).dispatchEvent(new KeyboardEvent("keydown", { key, bubbles: true }));
       return;
     }
-    if (menuRef.current) {
+    if (menuRef.current || document.querySelector(".cmenu-layer")) {
       const key = PAD_MENU_KEYS[action];
       const target = document.activeElement?.closest(".cmenu-layer") ? document.activeElement : document.querySelector(".cmenu");
       if (key) target?.dispatchEvent(new KeyboardEvent("keydown", { key, bubbles: true }));
@@ -1714,7 +1714,7 @@ export default function App() {
   const launchedCard = launching ? cardOf(launching.id) : null;
   const launched = launchedCard && ficheOf(launchedCard);
   const journalGame = cardOf(journalGameId);
-  const sectionContext: SectionContext = { games, cards, partial: !!scan?.partial, playing: cardPlaying, openGame, play, showTag, showMood, showGenre, setStatus: changeStatus, journalGame, showWholeJournal: () => setJournalGameId(null), showUndo, openSettings: () => { rememberSettingsPage("accounts"); goTo(SETTINGS_ID); } };
+  const sectionContext: SectionContext = { games, cards, partial: !!scan?.partial, playing: cardPlaying, openGame, play, showTag, showMood, showGenre, setStatus: changeStatus, journalGame, showWholeJournal: () => setJournalGameId(null), showUndo, notify: (notice) => showToast(notice, notice.error ? 6000 : 3600), openSettings: () => { rememberSettingsPage("accounts"); goTo(SETTINGS_ID); } };
   const changeStatusFilter = (f: StatusFilter) => {
     setStatusFilter(f);
     setOpen(false);

@@ -1329,28 +1329,55 @@ kbd {
 .freebie__text { min-width: 0; display: flex; flex-direction: column; gap: var(--lx-space-1); }
 .freebie__actions { margin-top: auto; display: flex; align-items: center; gap: var(--lx-space-2); flex-wrap: wrap; }
 
-/* ---------- Pas installés : jeux GOG possédés, installation par l'installeur officiel ---------- */
-.gog__img { aspect-ratio: 16 / 9; }
-.gog__job { flex-basis: 100%; display: flex; align-items: center; gap: var(--lx-space-3); flex-wrap: wrap; padding: var(--lx-space-2) var(--lx-space-3); border-radius: var(--lx-radius-m); background: var(--lx-surface); border: 1px solid var(--lx-card-border); box-shadow: var(--lx-card-shadow); }
+/* ---------- Pas installés ---------- */
+.gog__job { margin-bottom: var(--lx-space-5); display: flex; align-items: center; gap: var(--lx-space-3); flex-wrap: wrap; padding: var(--lx-space-2) var(--lx-space-3); border-radius: var(--lx-radius-m); background: var(--lx-surface); border: 1px solid var(--lx-card-border); box-shadow: var(--lx-card-shadow); }
 .gog__bar { flex: 1 1 100%; height: 4px; border-radius: var(--lx-radius-xs); background: var(--lx-surface-2); overflow: hidden; }
 .gog__bar > span { display: block; height: 100%; background: var(--lx-accent); }
 .gog__job.is-paused .gog__bar > span { background: var(--lx-warning); }
+.gog__title { font-size: var(--lx-fs-m); font-weight: var(--lx-weight-medium); }
 .gog__state { flex: 1 1 240px; margin: 0; font-size: var(--lx-fs-s); color: var(--lx-text-2); font-variant-numeric: tabular-nums; }
 .gog__job.is-failed .gog__state { color: var(--lx-danger); }
 .gog__job.is-done .gog__state { color: var(--lx-accent-text); }
 .gog__actions { flex: none; display: flex; gap: var(--lx-space-2); margin-left: auto; }
-.gog__error { color: var(--lx-danger); }
 @media (forced-colors: active) {
-  .gog__bar > span { background: Highlight; }
+  .gog__bar > span, .owned__bar > span { background: Highlight; }
 }
-/* Groupes par boutique (GOG, Epic) de la section « Pas installés ». */
-.ni__group { display: flex; flex-direction: column; gap: var(--lx-space-2); }
-.ni__group + .ni__group { margin-top: var(--lx-space-4); padding-top: var(--lx-space-4); border-top: 1px solid var(--lx-border); }
-.ni__head { display: flex; align-items: center; justify-content: space-between; gap: var(--lx-space-3); flex-wrap: wrap; }
-.ni__head h3 { margin: 0; font-size: var(--lx-fs-l); font-weight: var(--lx-weight-strong); color: var(--lx-text); }
-.ni__count { color: var(--lx-text-3); font-variant-numeric: tabular-nums; font-weight: var(--lx-weight-regular); }
-.ni__off { display: flex; align-items: center; gap: var(--lx-space-2); flex-wrap: wrap; }
+.ni__search { justify-self: auto; width: 320px; height: var(--lx-control-xl); gap: var(--lx-space-2); padding: 0 var(--lx-space-3); border-radius: var(--lx-radius-m); }
+.ni__search input { font-size: var(--lx-fs-m); }
+.ni__search input::-webkit-search-cancel-button { display: none; }
+.ni__fresh { flex: none; font-size: var(--lx-fs-s); color: var(--lx-text-3); white-space: nowrap; }
+.ni__notes { display: flex; flex-direction: column; gap: var(--lx-space-2); margin-bottom: var(--lx-space-5); }
+.ni__notes:empty { display: none; }
+.ni__notes--end { margin: var(--lx-space-8) 0 0; }
+.ni__note { display: flex; align-items: center; gap: var(--lx-space-2); }
+.ni__note svg { flex: none; }
+.ni__note .btn-ghost { flex: none; }
 .ni__warn { color: var(--lx-warning); }
+.owned-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(var(--tile-min), 1fr)); gap: var(--lx-space-6) var(--gap-x); }
+.owned { min-width: 0; }
+.owned__hit { display: flex; flex-direction: column; width: 100%; padding: 0; border: 0; border-radius: var(--lx-radius-s); background: none; color: var(--lx-text); text-align: left; }
+.owned__hit:focus-visible { outline: none; }
+.owned__art { position: relative; aspect-ratio: 460 / 215; border-radius: var(--lx-radius-s); overflow: hidden; background: var(--lx-surface-2); outline: 2px solid transparent; outline-offset: 2px; transition: outline-color var(--lx-dur-2) var(--lx-ease); }
+.owned__hit:focus-visible .owned__art { outline-color: var(--lx-focus); }
+.owned__art img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.owned__none { display: grid; place-items: center; height: 100%; padding: var(--lx-space-3); overflow: hidden; text-align: center; font-size: var(--lx-fs-m); color: var(--lx-text-2); }
+.owned__stores { position: absolute; top: var(--lx-space-2); right: var(--lx-space-2); display: flex; gap: var(--lx-space-1); padding: var(--lx-space-1); border-radius: var(--lx-radius-full); background: var(--lx-art-badge); color: var(--lx-on-art); }
+.owned__go {
+  position: absolute; right: var(--lx-space-2); bottom: var(--lx-space-2); display: inline-flex; align-items: center; gap: var(--lx-space-2); height: var(--lx-control-m); padding: 0 var(--lx-space-3);
+  border-radius: var(--lx-radius-full); background: var(--lx-on-art); color: var(--lx-art-deep); box-shadow: var(--lx-elev-1); font-size: var(--lx-fs-s); font-weight: var(--lx-weight-medium);
+  opacity: 0; transform: translateY(4px); transition: opacity var(--lx-dur-2) var(--lx-ease), transform var(--lx-dur-2) var(--lx-ease);
+}
+.owned__hit:is(:hover, :focus-visible) .owned__go { opacity: 1; transform: none; }
+.owned__hit:active .owned__go { transform: scale(.96); }
+.owned__go svg { width: 16px; height: 16px; }
+.owned__bar { position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: var(--lx-art-badge); }
+.owned__bar > span { display: block; height: 100%; background: var(--lx-accent); }
+.owned__bar.is-paused > span { background: var(--lx-warning); }
+.owned__title { margin-top: var(--lx-space-2); font-size: var(--lx-fs-m); font-weight: var(--lx-weight-medium); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.owned__meta { font-size: var(--lx-fs-xs); color: var(--lx-text-3); font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.owned__meta:is(.is-preparing, .is-downloading, .is-paused, .is-verifying, .is-installing) { color: var(--lx-warning); }
+.owned__meta.is-failed { color: var(--lx-danger); }
+.owned__meta.is-done { color: var(--lx-accent-text); }
 /* Clé Web API Steam (Paramètres > Comptes) : champ sur toute la largeur, bouton à droite. */
 .steamkey { gap: var(--lx-space-2); }
 .steamkey__input { flex: 1; font-family: var(--lx-font-mono); }

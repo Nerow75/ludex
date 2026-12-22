@@ -1,14 +1,13 @@
 import { useMemo } from "react";
-import type { Game } from "../lib/api";
 import { firstByLetter, JUMP_LETTERS } from "../lib/libraryBar";
 import { t } from "../lib/i18n";
 
-interface Props {
-  games: Game[];
-  onJump: (game: Game) => void;
+interface Props<T> {
+  games: readonly T[];
+  onJump: (game: T) => void;
 }
 
-export function LetterRail({ games, onJump }: Props) {
+export function LetterRail<T extends { title: string }>({ games, onJump }: Props<T>) {
   const first = useMemo(() => firstByLetter(games), [games]);
   return (
     <nav className="letters" aria-label={t.app.bar.letters}>

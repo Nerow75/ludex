@@ -13,8 +13,8 @@ const GAP_X = 16;
 const TEXT_H = 46;
 
 /** Nombre de colonnes réel de la grille : même calcul que `repeat(auto-fill, minmax(<taille>, 1fr))`. */
-function useColumns(cardMin: number) {
-  const ref = useRef<HTMLDivElement>(null);
+export function useColumns<E extends HTMLElement = HTMLDivElement>(cardMin: number) {
+  const ref = useRef<E>(null);
   const [width, setWidth] = useState(0);
   useLayoutEffect(() => {
     const el = ref.current;

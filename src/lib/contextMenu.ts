@@ -22,10 +22,10 @@ export type MenuAction =
   | { kind: "images" }
   | { kind: "hide" };
 
-export type MenuEntry =
+export type MenuEntry<A = MenuAction> =
   /** `checked` : case (collection) ou choix unique (statut) ; absent = entrée simple. */
-  | { kind: "item"; key: string; label: string; action: MenuAction; role?: "checkbox" | "radio"; checked?: boolean }
-  | { kind: "submenu"; key: string; label: string; children: MenuEntry[] }
+  | { kind: "item"; key: string; label: string; action: A; role?: "checkbox" | "radio"; checked?: boolean }
+  | { kind: "submenu"; key: string; label: string; children: MenuEntry<A>[] }
   | { kind: "separator"; key: string };
 
 /**
@@ -143,7 +143,7 @@ export function placeSubmenu(item: Rect, menu: Size, view: Size): Point {
  * Entrée suivante (ou précédente) qu'on peut atteindre au clavier, en boucle, séparateurs sautés.
  * `from` = -1 : aucune entrée active (la première ou la dernière selon le sens).
  */
-export function stepEntry(entries: readonly MenuEntry[], from: number, delta: 1 | -1): number {
+export function stepEntry(entries: readonly MenuEntry<unknown>[], from: number, delta: 1 | -1): number {
   const n = entries.length;
   if (!entries.some((e) => e.kind !== "separator")) return -1;
   let i = from < 0 ? (delta > 0 ? -1 : n) : from;

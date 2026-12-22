@@ -1,6 +1,6 @@
 import { afterAll, afterEach, beforeAll, describe, expect, it, vi } from "vitest";
 import type { GogAccount, GogLibrary, GogProgress } from "./api";
-import { accountText, gogDiagState, gogPercent, gogProgressText, gogRemaining, jobActive, librarySummary } from "./gog";
+import { accountText, gogDiagState, gogPercent, gogProgressText, gogRemaining, gogShortText, jobActive, librarySummary } from "./gog";
 import { setLang } from "./i18n";
 import { espaces, maintenant } from "../test/jeu";
 
@@ -106,5 +106,18 @@ describe("gogDiagState", () => {
     expect(gogDiagState("connected")).toEqual({ text: "Connecté", tone: "ok" });
     expect(gogDiagState("off")).toEqual({ text: "Non connecté", tone: "off" });
     expect(gogDiagState("expired").tone).toBe("warn");
+  });
+});
+
+describe("gogShortText", () => {
+  it("pourcentage et temps restant pendant le téléchargement", () => {
+    expect(espaces(gogShortText(avancement()))).toBe("Téléchargement 42 %, 8 min");
+    expect(espaces(gogShortText(avancement({ speed: null })))).toBe("Téléchargement 42 %");
+    expect(espaces(gogShortText(avancement({ received: 10.1 * GO })))).toBe("Téléchargement 99 %, moins d'une minute");
+  });
+
+  it("sinon le texte complet de l'étape", () => {
+    expect(espaces(gogShortText(avancement({ phase: "paused" })))).toBe("En pause, 42 %");
+    expect(gogShortText(avancement({ phase: "failed", error: "disque plein" }))).toBe("Échec : disque plein");
   });
 });

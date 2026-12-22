@@ -52,6 +52,13 @@ export function gogProgressText(p: GogProgress): string {
   }
 }
 
+export function gogShortText(p: GogProgress): string {
+  const left = p.phase === "downloading" ? gogRemaining(p) : null;
+  if (p.phase !== "downloading") return gogProgressText(p);
+  const text = t.library.gog.downloading(gogPercent(p));
+  return left === null ? text : `${text}, ${left < 60 ? t.common.install.underAMinute : formatDuration(left)}`;
+}
+
 /** État du compte dans les Paramètres. */
 export function accountText(a: GogAccount): string {
   const c = t.settings.accounts;
