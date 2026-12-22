@@ -161,9 +161,18 @@ pub struct Work {
     queries: Vec<Query>,
 }
 
+fn without_version(title: &str) -> String {
+    let words: Vec<&str> = title.split_whitespace().filter(|w| !w.eq_ignore_ascii_case("version")).collect();
+    words.join(" ")
+}
+
+fn name_key(name: &str) -> String {
+    key(&without_version(name))
+}
+
 fn words(title: &str) -> String {
     let plain: String = title.chars().map(|c| if c.is_alphanumeric() || c == '\'' { c } else { ' ' }).collect();
-    plain.split_whitespace().collect::<Vec<_>>().join(" ").chars().take(MAX_WORDS).collect()
+    without_version(&plain).chars().take(MAX_WORDS).collect()
 }
 
 fn queries(games: &[Game], dir: &Path) -> Vec<Query> {
@@ -171,7 +180,7 @@ fn queries(games: &[Game], dir: &Path) -> Vec<Query> {
     let mut seen = BTreeSet::new();
     let all = games.iter().filter_map(|g| {
         let info = emulated(g)?;
-        Some(Query { id: page_id(info, &g.title)?, key: key(&g.title), words: words(&g.title), platform: platform(info.system)? })
+        Some(Query { id: page_id(info, &g.title)?, key: name_key(&g.title), words: words(&g.title), platform: platform(info.system)? })
     });
     let all: Vec<Query> = all.filter(|q| seen.insert(q.id.clone())).collect();
     with_pages(dir, |p| all.into_iter().filter(|q| !p.pages.get(&q.id).is_some_and(|page| page.fresh(now))).collect())
@@ -349,9 +358,9 @@ fn pick<'a>(q: &Query, entities: impl Iterator<Item = &'a Value>) -> Vec<&'a Val
     for entity in entities {
         let labels = || entity["labels"].as_object().into_iter().flat_map(|l| l.values()).filter_map(|v| v["value"].as_str());
         let aliases = || entity["aliases"].as_object().into_iter().flat_map(|l| l.values().flat_map(items)).filter_map(|v| v["value"].as_str());
-        let labelled = labels().any(|t| key(t) == q.key);
-        let named = labelled || aliases().any(|t| key(t) == q.key);
-        if named || labels().any(|t| halves(t).iter().any(|h| key(h) == q.key)) {
+        let labelled = labels().any(|t| name_key(t) == q.key);
+        let named = labelled || aliases().any(|t| name_key(t) == q.key);
+        if named || labels().any(|t| halves(t).iter().any(|h| name_key(h) == q.key)) {
             let linked = entity["sitelinks"].as_object().is_some_and(|s| !s.is_empty());
             found.push(((!named, !linked, !labelled), entity));
         }
@@ -488,7 +497,7 @@ mod tests {
     }
 
     fn query(system: &'static str, title: &str) -> Query {
-        Query { id: format!("{system}/{}", key(title)), key: key(title), words: words(title), platform: platform(system).unwrap() }
+        Query { id: format!("{system}/{}", key(title)), key: name_key(title), words: words(title), platform: platform(system).unwrap() }
     }
 
     fn claim(id: &str) -> Value {
@@ -595,6 +604,11 @@ mod tests {
         assert!(pick(&query("switch", "Violet"), all.iter()).is_empty());
         assert!(halves("Pokémon: Let's Go, Pikachu! and Let's Go, Eevee!").iter().any(|h| key(h) == key("Pokemon Let's Go Eevee")));
         assert!(halves("Ratchet and Clank").is_empty());
+        let gold = json!({ "labels": { "en": { "value": "Pokémon Gold and Silver" }, "fr": { "value": "Pokémon Or et Argent" } } });
+        for name in ["Pokemon - Version Or", "Pokemon - Version Argent", "Pokemon - Gold Version"] {
+            assert_eq!(pick(&query("gbc", name), [&gold].into_iter()), [&gold]);
+        }
+        assert_eq!(words("Pokemon - Version Or"), "Pokemon Or");
     }
 
     #[test]
