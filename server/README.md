@@ -47,6 +47,8 @@ Sur le NAS : `docker compose -f compose.yaml -f tests/compose.local.yaml up -d` 
 4. Dans le tunnel, Add route > Published application : un sous-domaine (`ludex.<domaine>`), adresse du service `http://web:8080`.
 5. Dans le domaine, Security > règle de limite de débit : chemin qui commence par `/rpc/`, 50 requêtes par 10 secondes et par adresse IP, blocage 10 secondes (l'offre gratuite permet une seule règle, avec ces durées). La base a aussi ses propres limites par profil.
 
+« Bot Fight Mode » doit être coupé sur ce domaine : il vaut pour tout le domaine, ne se contourne pas sur l'offre gratuite et peut bloquer Ludex.
+
 Fermer tout de suite : `docker compose stop tunnel`. Ludex affiche alors que l'espace en ligne ne répond pas, et le reste marche.
 
 ## Administrer

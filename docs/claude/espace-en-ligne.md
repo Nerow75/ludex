@@ -20,10 +20,7 @@ Lire avant de toucher à `server/`, `src-tauri/src/community/`, `HubView.tsx`, `
 
 ## À changer dans le même commit que l'adresse
 
-- `PRIVACY.md` et `PRIVACY.en.md` : la première phrase (« Il n'a ni serveur… ») et une rubrique « Espace en ligne » avec l'hôte, quand et quoi.
-- Les deux README : « Aucun compte obligatoire », la ligne « Amis » et le tableau des services.
-- `settings.about.services` et le texte qui dit que rien n'est envoyé, dans les deux langues.
-- `hub-cache.json` dans la liste des fichiers écrits, `docs/releases/<version>.md`.
+Textes prêts et étapes dans `espace-en-ligne-ouverture.md` : `PRIVACY.md`, `PRIVACY.en.md`, les deux README, `settings.about.services`, puis `docs/releases/<version>.md`.
 
 ## Vérifié et pas vérifié
 
