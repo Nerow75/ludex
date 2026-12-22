@@ -1,4 +1,9 @@
-# Ludex
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo/ludex-lockup.svg">
+    <img src="assets/logo/ludex-lockup-light.svg" alt="Ludex" height="64">
+  </picture>
+</h1>
 
 [Français](README.md) · **English**
 

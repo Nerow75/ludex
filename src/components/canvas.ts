@@ -75,31 +75,34 @@ export function ellipsis(ctx: Ctx, text: string, width: number): string {
 }
 
 export interface MarkColors {
-  side: string;
-  face: string;
-  ink: string;
+  fur: string;
+  tail: string;
+  eyes: string;
 }
 
-/** Logo de Ludex (même dessin que `LudexMark`, boîte de 64). */
+const MARK_BODY = "M7 57V10l9 7.5h12.5L37.5 10v22H44a13 13 0 0 1 13 13v12z";
+const MARK_TAIL = "M56.5 53.5H31";
+
 export function drawMark(ctx: Ctx, c: MarkColors, x: number, y: number, size: number) {
   const k = size / 64;
   ctx.save();
   ctx.translate(x, y);
   ctx.scale(k, k);
-  ctx.fillStyle = c.side;
-  ctx.beginPath();
-  ctx.roundRect(2, 2, 60, 60, 14);
-  ctx.fill();
-  ctx.fillStyle = c.face;
-  ctx.beginPath();
-  ctx.roundRect(7, 5, 50, 46, 10);
-  ctx.fill();
-  const play = new Path2D("M37 11.5v17l14-8.5z");
-  ctx.fillStyle = c.ink;
-  ctx.strokeStyle = c.ink;
-  ctx.lineWidth = 1.5;
   ctx.lineJoin = "round";
-  ctx.fill(play);
-  ctx.stroke(play);
+  ctx.lineCap = "round";
+  const body = new Path2D(MARK_BODY);
+  ctx.fillStyle = c.fur;
+  ctx.strokeStyle = c.fur;
+  ctx.lineWidth = 6;
+  ctx.fill(body);
+  ctx.stroke(body);
+  ctx.fillStyle = c.eyes;
+  ctx.beginPath();
+  ctx.roundRect(12.5, 25, 6, 10.5, 3);
+  ctx.roundRect(26, 25, 6, 10.5, 3);
+  ctx.fill();
+  ctx.strokeStyle = c.tail;
+  ctx.lineWidth = 7;
+  ctx.stroke(new Path2D(MARK_TAIL));
   ctx.restore();
 }

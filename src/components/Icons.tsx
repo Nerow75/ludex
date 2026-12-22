@@ -20,12 +20,18 @@ export const DownloadIcon = () => (
 export const SearchIcon = () => (
   <svg {...base}><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4 4" /></svg>
 );
-/** Marque Ludex : une touche de clavier avec le triangle « Jouer » (source : assets/logo/ludex-mark.svg). */
-export const LudexMark = ({ size = 24 }: { size?: number }) => (
-  <svg width={size} height={size} viewBox="0 0 64 64" aria-hidden>
-    <rect x="2" y="2" width="60" height="60" rx="14" fill="var(--lx-brand-deep)" />
-    <rect x="7" y="5" width="50" height="46" rx="10" fill="var(--lx-brand)" />
-    <path d="M37 11.5v17l14-8.5z" fill="var(--lx-on-brand)" stroke="var(--lx-on-brand)" strokeWidth="1.5" strokeLinejoin="round" />
+export const LudexMark = ({ size = 24, asleep = false }: { size?: number; asleep?: boolean }) => (
+  <svg className={`cat ${asleep ? "is-asleep" : ""}`} width={size} height={size} viewBox="0 0 64 64" aria-hidden>
+    <path className="cat__legs" fill="var(--lx-brand-deep)" d="M17 44h7v12a3 3 0 0 1-3 3h-1a3 3 0 0 1-3-3zM40 44h7v12a3 3 0 0 1-3 3h-1a3 3 0 0 1-3-3z" />
+    <path className="cat__legs" fill="var(--lx-brand)" d="M6 44h8v12a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3zM50 44h8v12a3 3 0 0 1-3 3h-2a3 3 0 0 1-3-3z" />
+    <g className="cat__body">
+      <path fill="var(--lx-brand)" stroke="var(--lx-brand)" strokeWidth="6" strokeLinejoin="round" d="M7 57V10l9 7.5h12.5L37.5 10v22H44a13 13 0 0 1 13 13v12z" />
+      <g className="cat__eyes" fill="var(--lx-on-brand)">
+        <rect x="12.5" y="25" width="6" height="10.5" rx="3" />
+        <rect x="26" y="25" width="6" height="10.5" rx="3" />
+      </g>
+      <path className="cat__tail" fill="none" stroke="var(--lx-brand-deep)" strokeWidth="7" strokeLinecap="round" d="M56.5 53.5H31" />
+    </g>
   </svg>
 );
 

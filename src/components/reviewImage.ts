@@ -224,7 +224,7 @@ class Card {
 
   footer() {
     const y = this.frame.bottom - FOOTER;
-    drawMark(this.ctx, { side: token("--lx-brand-deep", "teal"), face: token("--lx-brand", "teal"), ink: token("--lx-on-brand", "black") }, PAD, y, FOOTER);
+    drawMark(this.ctx, { tail: token("--lx-brand-deep", "teal"), fur: token("--lx-brand", "teal"), eyes: token("--lx-on-brand", "black") }, PAD, y, FOOTER);
     this.write(t.review.share.footer, PAD + FOOTER + 18, y + FOOTER / 2 + 11, 32, 500, this.ink.soft);
   }
 

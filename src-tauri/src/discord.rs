@@ -30,7 +30,7 @@ use std::time::{Duration, Instant, SystemTime, UNIX_EPOCH};
 pub const DISCORD_APP_ID: &str = "";
 
 /// Logo de Ludex, fichier public du dépôt : aucune image à téléverser dans l'application Discord.
-pub const LOGO_URL: &str = "https://raw.githubusercontent.com/Nerow75/ludex/main/src-tauri/icons/icon.png";
+pub const LOGO_URL: &str = "https://raw.githubusercontent.com/Nerow75/ludex/main/assets/logo/ludex-avatar.png";
 
 /// Au plus une tentative de connexion pendant ce délai.
 pub const RETRY: Duration = Duration::from_secs(30);

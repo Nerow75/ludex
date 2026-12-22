@@ -109,7 +109,7 @@ export async function drawStoryPage(page: StoryPage, byId: Map<string, Game>): P
 
   // Marque en haut.
   ctx.textBaseline = "middle";
-  drawMark(ctx, { side: c.accentDeep, face: c.accent, ink: c.onAccent }, PAD, PAD, 64);
+  drawMark(ctx, { tail: c.accentDeep, fur: c.accent, eyes: c.onAccent }, PAD, PAD, 64);
   ctx.fillStyle = c.onArt;
   ctx.font = `600 ${44}px ${c.body}`;
   ctx.fillText("Ludex", PAD + 64 + 20, PAD + 32);
