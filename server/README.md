@@ -1,75 +1,78 @@
 # Serveur de l'espace en ligne de Ludex
 
-Profils, demandes d'amis et heures de jeu, facultatifs. Ludex marche en entier sans ce serveur, et une version de Ludex construite sans son adresse ne montre rien et n'envoie rien.
+Profils, demandes d'amis, heures de jeu et guides des joueurs, facultatifs. Ludex marche en entier sans ce serveur, et une version de Ludex construite sans son adresse ne montre rien et n'envoie rien.
 
-## Ce qui tourne
+## Où vont les données
 
-| Service | Rôle | Joignable depuis |
+Dans un Supabase auto-hébergé déjà en place, sous un schéma à part nommé `ludex`. Rien n'est ajouté aux autres schémas.
+
+| Service ajouté | Rôle | Joignable depuis |
 |---|---|---|
-| `db` | PostgreSQL, une base à part | le réseau interne seulement |
-| `api` | PostgREST, qui n'expose que les fonctions du schéma `api` | le réseau interne seulement |
-| `web` | Caddy : laisse passer `POST /rpc/<fonction>` (16 Ko au plus) et la page des règles | le tunnel |
-| `tunnel` | Cloudflare Tunnel, connexion sortante, aucun port ouvert sur la box | Internet |
-| `backup` | une copie par jour, 14 gardées, et le ménage des vieilles données | le réseau interne seulement |
+| `api` | PostgREST propre à Ludex, qui n'expose que les fonctions permises du schéma `ludex` | le réseau interne seulement |
+| `web` | Caddy : laisse passer `POST /rpc/<fonction>` (32 Ko au plus) et la page des règles | le tunnel |
+| `tunnel` | Cloudflare Tunnel, connexion sortante, aucun port ouvert sur la box. Éteint par défaut | Internet |
+| `backup` | une copie du schéma `ludex` par jour, 14 jours gardés, et le ménage des vieilles données | le réseau interne seulement |
 
-C'est le même moteur que Supabase (PostgreSQL et PostgREST), mais dans une pile séparée : un inconnu qui parle à Ludex ne touche jamais aux autres projets du NAS. Dans un Supabase partagé, les comptes, le secret des jetons et la clé `service_role` sont communs à tous les projets.
+## Ce qui protège les autres projets
 
-## Installer sur le NAS
+- L'API, les comptes et les clés de Supabase ne servent pas à Ludex et ne sont pas exposés par lui. Les profils Ludex ne sont pas des utilisateurs de `auth.users`.
+- Trois rôles à part : `ludex_owner` (possède le schéma), `ludex_api` (connexion de l'API), `ludex_guest` (exécute les fonctions permises). Aucun ne peut lire une table d'un autre schéma, ni `auth`, `storage` ou `vault`.
+- Dans l'autre sens, `anon`, `authenticated` et `service_role` ne lisent rien dans `ludex`.
+- `tests/isolation.sh` vérifie ces trois points sur la vraie base.
 
-Il faut Docker avec Compose, et un domaine géré par Cloudflare. Les secrets restent dans `.env` sur le NAS : jamais dans le dépôt, une conversation ou une capture.
+Ce qui reste partagé : le processus PostgreSQL. Une panne, un disque plein ou une faille de PostgreSQL toucherait tous les projets de la base. L'API de Ludex garde 6 connexions au plus.
+
+## Installer
+
+Il faut Docker avec Compose 2 et un Supabase auto-hébergé (PostgreSQL 15 ou 17 testés). Les secrets restent dans `.env` sur le NAS : jamais dans le dépôt, une conversation ou une capture. Si le conteneur de la base ne s'appelle pas `supabase-db`, ajouter `SUPABASE_DB=<nom>` devant chaque commande.
 
 1. Copier le dossier `server` sur le NAS et s'y placer.
-2. Créer les mots de passe :
+2. `sh first-backup.sh` : copie complète de la base existante, en lecture seule, dans `data/avant-ludex/`. Elle contient des mots de passe et des clés : la garder privée, avec un double hors du NAS. Les fichiers de Supabase Storage n'y sont pas.
+3. `sh install.sh` : refuse de démarrer sans copie de moins d'un jour. Il répète l'installation dans une base vide et temporaire de la même image, puis l'applique à la vraie en une seule transaction. Une erreur laisse la base comme avant. Il finit par une invitation pour le premier profil.
 
-   ```sh
-   printf 'DB_PASSWORD=%s\nAPI_PASSWORD=%s\nTUNNEL_TOKEN=\n' "$(openssl rand -hex 24)" "$(openssl rand -hex 24)" > .env
-   chmod 600 .env
-   ```
+Rien n'est visible depuis Internet à ce stade.
 
-3. Remplacer `A_REMPLIR_CONTACT` et `A_REMPLIR_EDITEUR` dans `web/site/index.html`.
-4. Démarrer sans Internet : `docker compose up -d`, puis `docker compose ps` (tout doit être « running », `db` « healthy »).
-5. Dans le tableau de bord Cloudflare, Networking > Tunnels > Create Tunnel. Copier le jeton de la commande Docker proposée dans `TUNNEL_TOKEN` du fichier `.env`.
-6. Ouvrir : `docker compose --profile internet up -d`.
-7. Dans le tunnel, Add route > Published application : un sous-domaine (`ludex.<domaine>`), adresse du service `http://web:8080`.
-8. Dans le domaine, Security > règle de limite de débit : chemin qui commence par `/rpc/`, 50 requêtes par 10 secondes et par adresse IP, blocage 10 secondes (l'offre gratuite permet une seule règle, avec ces durées). La base a aussi ses propres limites par profil.
+### Essayer depuis son PC, sans Internet
+
+Sur le NAS : `docker compose -f compose.yaml -f tests/compose.local.yaml up -d` (écoute sur `127.0.0.1:8099` du NAS seulement). Sur le PC : `ssh -L 8099:127.0.0.1:8099 <nas>`, puis une version de développement de Ludex lancée avec `LUDEX_HUB_URL=http://127.0.0.1:8099`. Revenir à l'état fermé : `docker compose up -d`.
+
+### Ouvrir à Internet
+
+1. Remplacer `A_REMPLIR_CONTACT` et `A_REMPLIR_EDITEUR` dans `web/site/index.html`.
+2. Dans le tableau de bord Cloudflare, Networking > Tunnels > Create Tunnel. Copier le jeton de la commande Docker proposée dans `TUNNEL_TOKEN` du fichier `.env`.
+3. `docker compose --profile internet up -d`.
+4. Dans le tunnel, Add route > Published application : un sous-domaine (`ludex.<domaine>`), adresse du service `http://web:8080`.
+5. Dans le domaine, Security > règle de limite de débit : chemin qui commence par `/rpc/`, 50 requêtes par 10 secondes et par adresse IP, blocage 10 secondes (l'offre gratuite permet une seule règle, avec ces durées). La base a aussi ses propres limites par profil.
 
 Fermer tout de suite : `docker compose stop tunnel`. Ludex affiche alors que l'espace en ligne ne répond pas, et le reste marche.
 
-## Premiers comptes
+## Administrer
 
 ```sh
-docker compose exec db psql -U ludex_owner -d ludex -c "select hub.first_invite()"
-docker compose exec db psql -U ludex_owner -d ludex -c "select hub.make_admin('Pseudo')"
+docker exec supabase-db psql -h 127.0.0.1 -U postgres -d postgres -c "select ludex.first_invite(1)"
+docker exec supabase-db psql -h 127.0.0.1 -U postgres -d postgres -c "select ludex.make_admin('Pseudo')"
 ```
 
-La première commande donne une invitation pour s'inscrire dans Ludex. La seconde rend ce profil admin ; un admin nomme ensuite les modérateurs dans Ludex.
+La première commande donne une invitation. La seconde rend ce profil admin ; un admin nomme ensuite les modérateurs dans Ludex.
 
-## Réglages
+Réglages dans la table `ludex.settings` : `signup` (`invite`, `open`, `closed`), `invites_per_member`, `reports_to_hide`, `inactive_months`. Mots refusés dans les pseudos : table `ludex.banned_words`, à compléter sur le NAS plutôt que dans ce dépôt public.
 
-Table `hub.settings` : `signup` (`invite`, `open`, `closed`), `invites_per_member`, `reports_to_hide`, `inactive_months`. Mots refusés dans les pseudos : table `hub.banned_words`, à compléter sur le NAS plutôt que dans ce dépôt public.
+## Revenir en arrière
 
-## Copies et retour en arrière
+- Remettre une copie de Ludex : `sh restore.sh data/backups/ludex-AAAA-MM-JJ.dump`. L'état actuel est copié avant, et le reste de la base ne change pas. Un profil supprimé depuis la copie réapparaît : le supprimer à nouveau.
+- Tout retirer : `sh remove.sh`. Une dernière copie est faite, puis le schéma, les rôles et les services disparaissent. La structure de la base redevient celle d'avant.
 
-Les copies sont dans `data/backups`. Elles contiennent des données personnelles : les garder chiffrées si elles sortent du NAS, et 14 jours au plus. Garder une copie hors du NAS, sinon une panne de disque emporte tout.
-
-```sh
-docker compose stop api
-docker compose exec db createdb -U ludex_owner ludex_retour
-docker compose exec -T db pg_restore -U ludex_owner -d ludex_retour --exit-on-error < data/backups/ludex-AAAA-MM-JJ.dump
-docker compose exec db psql -U ludex_owner -d postgres -c 'alter database ludex rename to ludex_avant' -c 'alter database ludex_retour rename to ludex'
-docker compose start api
-```
-
-La base d'avant reste sous le nom `ludex_avant`. Après un retour en arrière, un profil supprimé depuis la copie réapparaît : le supprimer à nouveau.
+Les copies contiennent des données personnelles : chiffrées si elles sortent du NAS, et 14 jours au plus. Sans double hors du NAS, une panne de disque emporte tout.
 
 ## Mettre à jour
 
-`docker compose pull && docker compose up -d` pour les corrections de sécurité. Les fichiers de `db/` ne sont lus qu'au tout premier démarrage : un changement de la base s'écrit dans un nouveau fichier `db/1xx-*.sql`, à passer à la main avec `psql`, après une copie.
+`docker compose pull && docker compose up -d` pour les corrections de sécurité. Les fichiers `db/0*.sql` ne servent qu'à l'installation : un changement de la base s'écrit dans un nouveau fichier `db/1xx-*.sql`, à passer à la main avec `psql`, après une copie.
 
 ## Tester
 
 - `tests/run.sh` : règles d'accès, sur un PostgreSQL local (utilisateur `postgres`).
-- `tests/smoke.sh` : la pile entière, démarrée avec `-f compose.yaml -f tests/compose.local.yaml`.
+- `tests/supabase.sh <dossier> <image>` : démarre un vrai Supabase jetable.
+- `tests/smoke.sh`, `tests/isolation.sh`, `tests/restore.sh` : la pile entière, avec `-f compose.yaml -f tests/compose.local.yaml`.
 - `cargo test full_exchange_with_a_local_server -- --ignored` : le client de Ludex contre cette pile.
 
-Le workflow `Serveur` lance les trois à chaque changement.
+Le workflow `Serveur` lance tout à chaque changement, sur PostgreSQL 15 et 17, et vérifie après `remove.sh` que la base est redevenue comme avant.

@@ -45,6 +45,7 @@ jobs:
         run: |
           sh tests/smoke.sh
           sh tests/isolation.sh
+          sh tests/restore.sh
 
       - uses: dtolnay/rust-toolchain@stable
         if: startsWith(matrix.image, 'supabase/postgres:17')
