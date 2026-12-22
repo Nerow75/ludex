@@ -156,6 +156,7 @@ export default {
     journal: "Journal",
     recap: "Recap",
     stats: "Stats",
+    friends: "Friends",
     showcase: "Showcase",
     screenshots: "Screenshots",
     saves: "Saves",

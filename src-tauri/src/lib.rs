@@ -49,6 +49,7 @@ mod news;
 mod notify;
 mod quick;
 mod performance;
+mod player_card;
 mod playnite;
 mod problem_report;
 mod session;
@@ -3079,6 +3080,7 @@ pub fn run() {
             // Jeux gratuits d'Epic : état à part (cache, fournée en attente), vérification horaire.
             app.manage(epic_free::State::load(&dir));
             epic_free::start(app.handle().clone());
+            app.manage(player_card::State::load(&dir));
             app.manage(AppState {
                 games: Mutex::default(),
                 data: Mutex::new(data),
@@ -3407,7 +3409,12 @@ pub fn run() {
             daily_copy::open_data_copy,
             playnite::import_playnite,
             playnite::cancel_playnite,
-            playnite::apply_playnite
+            playnite::apply_playnite,
+            player_card::friends,
+            player_card::save_player_card,
+            player_card::add_friend,
+            player_card::remove_friend,
+            player_card::restore_friend
         ])
         .build(context)
         .expect("error while running tauri application")

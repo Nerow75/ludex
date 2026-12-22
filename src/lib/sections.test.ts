@@ -123,6 +123,7 @@ describe("en anglais", () => {
       "Journal",
       "Recap",
       "Stats",
+      "Friends",
       "Showcase",
       "Screenshots",
       "Saves",

@@ -1718,3 +1718,41 @@ export const emulationInfo = () => invoke<EmulationInfo>("emulation_info");
 export const addRomDir = () => invoke<EmulationUpdate | null>("add_rom_dir");
 export const removeRomDir = (path: string) => invoke<EmulationUpdate>("remove_rom_dir", { path });
 export const setEmulatorChoice = (system: string, emulator: string | null) => invoke<EmulationUpdate>("set_emulator_choice", { system, emulator });
+
+export interface CardOptions {
+  playtime: boolean;
+  progress: boolean;
+  achievements: boolean;
+  unlisted: boolean;
+}
+export interface FriendGame {
+  title: string;
+  platform: Platform | null;
+  minutes: number | null;
+  status: Status | null;
+  favorite: boolean;
+  achievements: [number, number] | null;
+  mine: string[];
+}
+export interface Friend {
+  id: string;
+  name: string;
+  created: number;
+  games: FriendGame[];
+}
+export interface Friends {
+  name: string;
+  options: CardOptions;
+  friends: Friend[];
+}
+export interface FriendAdded {
+  id: string;
+  updated: boolean;
+  view: Friends;
+}
+export const MAX_CARD_NAME = 30;
+export const loadFriends = () => invoke<Friends>("friends");
+export const savePlayerCard = (name: string, options: CardOptions) => invoke<string | null>("save_player_card", { name, options });
+export const addFriend = () => invoke<FriendAdded | null>("add_friend");
+export const removeFriend = (id: string) => invoke<Friends>("remove_friend", { id });
+export const restoreFriend = () => invoke<Friends>("restore_friend");

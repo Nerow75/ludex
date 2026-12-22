@@ -4,10 +4,11 @@ import { t } from "./i18n";
 import { titleOrder, type Filter } from "./library";
 import { inCollection } from "./smart";
 import { versionsOf } from "./versions";
+import { FriendsView } from "../components/FriendsView";
 import { HistoryList } from "../components/HistoryList";
 import { HomeView } from "../components/HomeView";
 import { ProgressBoard } from "../components/ProgressBoard";
-import { BoardIcon, ChartIcon, ClockIcon, DownloadIcon, GridIcon, HeartIcon, HomeIcon, ImageIcon, JournalIcon, PieIcon, SaveIcon, SparkIcon, StackIcon, StarIcon, StorageIcon, TagIcon, TrophyIcon } from "../components/Icons";
+import { BoardIcon, ChartIcon, ClockIcon, DownloadIcon, FriendsIcon, GridIcon, HeartIcon, HomeIcon, ImageIcon, JournalIcon, PieIcon, SaveIcon, SparkIcon, StackIcon, StarIcon, StorageIcon, TagIcon, TrophyIcon } from "../components/Icons";
 import { JournalView } from "../components/JournalView";
 import { SavesPage } from "../components/SavesPage";
 import { ScreenshotsPage } from "../components/ScreenshotsPage";
@@ -163,6 +164,13 @@ export const SECTIONS: readonly Section[] = [
     icon: PieIcon,
     group: ACTIVITY_GROUP,
     render: (ctx) => <StatsView {...ctx} />,
+  },
+  {
+    id: "friends",
+    get label() { return text().friends; },
+    icon: FriendsIcon,
+    group: ACTIVITY_GROUP,
+    render: (ctx) => <FriendsView {...ctx} games={ctx.cards} />,
   },
   // Succès Steam : total, jeux à 100 %, les plus rares, derniers déblocages.
   {

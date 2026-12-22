@@ -79,6 +79,7 @@ Chaque fichier garde les règles et les choix de son domaine. Un renvoi « voir 
 | touches aux Paramètres, au premier lancement, au diagnostic ou au journal d'erreurs | `docs/claude/parametres.md` |
 | touches à la grille, la vue liste, la recherche, la fiche à onglets, les versions d'un même jeu, le menu contextuel, la barre latérale, la barre de titre, les collections ou le mode canapé | `docs/claude/interface.md` |
 | touches à « Pour toi », au récap, au journal des jours ou aux statistiques | `docs/claude/recap-et-stats.md` |
+| touches à la section « Amis », à la carte joueur ou à un partage entre joueurs | `docs/claude/amis.md` |
 | touches aux couleurs, thèmes, accents, logos, espacements, rayons, composants, ou crées un écran | `DESIGN.md` (système), puis `docs/claude/design.md` (accessibilité, thèmes) |
 | ajoutes ou traduis un texte, ou touches au choix de langue | `docs/claude/langue.md` |
 | publies une version, touches à l'installeur, aux mises à jour, à « Quoi de neuf » ou à la signature | `docs/claude/publication.md` |

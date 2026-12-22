@@ -1,0 +1,12 @@
+# Amis et carte joueur
+
+Lire avant de toucher à `player_card.rs`, `FriendsView.tsx` ou `src/lib/friends.ts`.
+
+- **Carte joueur** (`src-tauri/src/player_card.rs`, `src/components/FriendsView.tsx`, calculs dans `src/lib/friends.ts`, textes `activity.friends`, section `friends` du groupe « Activité ») : premier pas de la partie communautaire, sans compte ni serveur. L'utilisateur enregistre un fichier, l'envoie lui-même, un ami l'ouvre dans son Ludex. Aucune requête réseau : la promesse de `PRIVACY.md` ne change pas. Un partage qui passerait par un serveur est une autre décision, à prendre avec Nerow.
+  - Format : JSON lisible `ludex-carte-<pseudo>.json` : `format` = `ludex-card`, `formatVersion` 1, `owner` (32 caractères hexadécimaux tirés au hasard une fois, sans lien avec le PC ni un compte), `name` (30 caractères), `created` (secondes Unix), `games` (`title`, `platform`, `steam` = appid s'il est connu, `minutes`, `status`, `favorite`, `achievements` = `[débloqués, total]`). Un champ ajouté plus tard doit rester facultatif ; `formatVersion` ne monte que si une ancienne version de Ludex lirait mal le fichier.
+  - Jamais dans la carte : jeux masqués, outils, dossiers, ids de jeux, notes perso, dates de parties, liste des succès. Jeux « Autres » et d'émulateur : seulement si l'option est cochée (leur titre peut venir d'un nom de dossier). Temps de jeu, statuts et favoris, succès : une option chacun.
+  - La carte est construite par Rust depuis l'état. Le front n'envoie que le pseudo et quatre booléens ; les sélecteurs de fichiers natifs sont ouverts par Rust, aucun chemin ne passe par le front.
+  - Lecture : 4 Mo et 10 000 jeux au plus, textes renettoyés (`clean_text`), jeu illisible ignoré seul, launcher inconnu de cette version = jeu gardé sans launcher, date future ramenée à maintenant.
+  - `friends.json` du dossier de données (`%APPDATA%/com.ludex.app`) : identité, pseudo, options, cartes reçues (100 au plus). Une carte du même `owner` remplace la précédente si elle est plus récente ; sa propre carte est refusée.
+  - Comparaison : d'abord l'appid Steam (`mine` : ids des jeux d'ici, posés par Rust), puis le titre par `baseKey` (`versions.ts`). Une ligne par jeu, versions réunies. Un jeu masqué ici n'est montré dans aucune des trois listes.
+  - Limites : jeux installés seulement, pas ceux de « Pas installés ». `friends.json` n'est ni dans l'export ni dans les copies automatiques : sur un nouveau PC, l'identité change et un ami voit une deuxième carte, à retirer à la main.

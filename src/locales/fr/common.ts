@@ -171,6 +171,7 @@ export default {
     journal: "Journal",
     recap: "Récap",
     stats: "Statistiques",
+    friends: "Amis",
     showcase: "Vitrine",
     screenshots: "Captures",
     saves: "Sauvegardes",
