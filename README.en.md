@@ -41,6 +41,7 @@ Ludex brings the games installed on your Windows PC into a single library, whate
 ## Main features
 
 - Library as a grid or a list, sorting, filters by launcher, genre, tag and mood, typo-tolerant search ("gta5", "fm20", "rocet").
+- A game found on several launchers or consoles gets a single card: you choose which version to launch, and you can separate or group by hand.
 - Collections, by hand or automatic: pick criteria (genre, time to beat, play history, status, launcher, tag…) and the collection keeps itself up to date, for example "RPGs of 20 h or less, never launched".
 - "For you" home: tonight's game, games to resume, ideas by mood, backlog of games never started.
 - A page for every game: playtime, sessions, Steam and GOG achievements, screenshots, saves, system requirements compared with your PC, news, mods, performance.

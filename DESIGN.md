@@ -233,6 +233,7 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 - États communs : focus `--lx-focus` 2 px décalé de 2 px (3 px en Contraste élevé), désactivé à `--lx-opacity-disabled` (0,5) sans survol, occupé `aria-busy` (curseur d'attente, icône qui tourne `.is-spinning`).
 
 ### Choix
+- **Choix de version** (`.versions__switch`) : un Segment à côté de Jouer, `role=radiogroup`, logo et nom du launcher ou de la console ; absent s'il n'y a qu'une version. Sur une jaquette, les logos des launchers partagent la même pastille (`.card__plat`).
 - **Segment** (`.seg`) : 40 px, filet, rayon m, options à rayon `inner` ; option choisie `--lx-surface-2` (`aria-pressed` ou `role=radio` + `aria-checked`), entourée en Contraste élevé.
 - **Puce** (`.chip`) : 32 px, filet, rayon s ; cochée `--lx-accent-soft` et contour d'accent ; ambiance en texte d'accent ; `--add` en pointillés.
 - **Pastille de filtre** (`.pill`) : 32 px, × pour retirer.

@@ -77,7 +77,7 @@ Chaque fichier garde les règles et les choix de son domaine. Un renvoi « voir 
 | touches au lancement d'un jeu : options, écran de lancement, lien `ludex://`, raccourci, Jump List | `docs/claude/lancement.md` |
 | touches à la recherche rapide, aux notifications, à Discord, à la zone de notification, au démarrage avec Windows ou à l'instance unique | `docs/claude/integration-windows.md` |
 | touches aux Paramètres, au premier lancement, au diagnostic ou au journal d'erreurs | `docs/claude/parametres.md` |
-| touches à la grille, la vue liste, la recherche, la fiche à onglets, le menu contextuel, la barre latérale, la barre de titre, les collections ou le mode canapé | `docs/claude/interface.md` |
+| touches à la grille, la vue liste, la recherche, la fiche à onglets, les versions d'un même jeu, le menu contextuel, la barre latérale, la barre de titre, les collections ou le mode canapé | `docs/claude/interface.md` |
 | touches à « Pour toi », au récap, au journal des jours ou aux statistiques | `docs/claude/recap-et-stats.md` |
 | touches aux couleurs, thèmes, accents, logos, espacements, rayons, composants, ou crées un écran | `DESIGN.md` (système), puis `docs/claude/design.md` (accessibilité, thèmes) |
 | ajoutes ou traduis un texte, ou touches au choix de langue | `docs/claude/langue.md` |
