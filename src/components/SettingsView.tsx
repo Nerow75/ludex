@@ -56,6 +56,7 @@ import {
 } from "../lib/api";
 import { activeCustomTheme, applyAccent, applyCustomTheme, applyTheme, hasOwnAccent, withThemeFade } from "../lib/theme";
 import { CustomThemes } from "./CustomThemes";
+import { EditionsPanel } from "./EditionsPanel";
 import { ThemeGallery } from "./ThemeGallery";
 import { BellIcon, CheckIcon, GridIcon, InfoIcon, PaletteIcon, SaveIcon, SlidersIcon, UserIcon } from "./Icons";
 import { NOTIFICATION_ROWS } from "../lib/notifications";
@@ -442,6 +443,7 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, upd
               </span>
               <ThemeGallery value={info.customTheme ? null : info.theme} accent={info.accent} games={games} onChange={changeTheme} labelledBy="set-theme" />
             </div>
+            {info.editions && <EditionsPanel info={info} editions={info.editions} setInfo={setInfo} games={games} />}
             <div className="set__row">
               <span className="set__text">
                 <span id="set-accent">{tx.look.accent}</span>

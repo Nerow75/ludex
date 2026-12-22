@@ -11,6 +11,7 @@ mod collections;
 mod corrections;
 mod covers;
 mod custom_theme;
+mod editions;
 mod daily_copy;
 mod deeplink;
 mod diagnostic;
@@ -2899,6 +2900,15 @@ fn serve_art<R: Runtime>(app: &tauri::AppHandle<R>, uri_path: &str, if_none_matc
     serve_file(&file, if_none_match, |f| read_art(f, kind))
 }
 
+fn serve_edition(id: &str) -> Response<Vec<u8>> {
+    let Some((bytes, mime)) = editions::image(id) else { return not_found() };
+    Response::builder()
+        .header(header::CACHE_CONTROL, "no-store")
+        .header(header::CONTENT_TYPE, mime)
+        .body(bytes)
+        .unwrap_or_else(|_| not_found())
+}
+
 fn not_found() -> Response<Vec<u8>> {
     Response::builder().status(StatusCode::NOT_FOUND).body(Vec::new()).unwrap_or_default()
 }
@@ -3067,6 +3077,8 @@ pub fn run() {
                     serve_capture(&app, rest, if_none_match.as_deref(), range.as_deref())
                 } else if let Some(rest) = path.strip_prefix("/waiting/") {
                     game_images::waiting_file(rest).map_or_else(not_found, |f| serve_file(&f, if_none_match.as_deref(), |f| read_art(f, "cover")))
+                } else if let Some(id) = path.strip_prefix("/edition/") {
+                    serve_edition(id)
                 } else {
                     serve_art(&app, &path, if_none_match.as_deref())
                 };
@@ -3086,6 +3098,7 @@ pub fn run() {
             let data_path = store::file_in(dir.clone());
             let handle = app.handle().clone();
             let data = UserData::load(&data_path);
+            editions::load(&dir);
             // Langue choisie (ou celle de Windows) avant tout texte montré.
             i18n::set(i18n::resolve(data.settings.language));
             // Cache des images dans le dossier choisi pour les données lourdes, s'il y en a un.
@@ -3419,6 +3432,8 @@ pub fn run() {
             custom_theme::delete_custom_theme,
             custom_theme::set_custom_theme,
             custom_theme::set_couch_backdrop,
+            editions::add_editions,
+            editions::remove_editions,
             settings::set_language,
             settings::set_notification,
             settings::set_launch_screen,

@@ -61,6 +61,15 @@ export default {
     },
   },
 
+  editions: {
+    title: "Editions",
+    help: "Themes with their own backdrop. The backdrop only moves while Ludex is in front.",
+    emptyHelp: "Themes with their own backdrop, added from a file. Everything else in Ludex works without them.",
+    add: "Add a pack",
+    replace: "Change pack",
+    remove: "Remove the pack",
+  },
+
   themes: {
     title: "Custom themes",
     help: "Four colors, corner shape and title font, the rest is computed. Contrast is checked and fixed when needed.",

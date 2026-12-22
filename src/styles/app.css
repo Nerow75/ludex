@@ -147,6 +147,21 @@ kbd {
 .btn-ghost:hover { background: var(--lx-surface-2); }
 .empty__acts { display: flex; gap: var(--lx-space-2); flex-wrap: wrap; justify-content: center; }
 
+/* ---------- Éditions ---------- */
+[data-edition] .app::before, [data-edition] .app::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+[data-edition] .app::before { background: var(--lx-edition-image) var(--lx-edition-anchor) / cover; }
+[data-edition] .app::after { background: color-mix(in srgb, var(--lx-bg) var(--lx-edition-veil), transparent); }
+[data-edition] .side:not(.is-float) { background: color-mix(in srgb, var(--lx-bg) var(--lx-edition-veil), transparent); }
+[data-edition] .side__foot { background: none; }
+[data-edition="drift"] .app::before { animation: edition-drift 80s var(--lx-ease) infinite alternate; will-change: transform; }
+[data-edition="drift"][data-away] .app::before { animation-play-state: paused; }
+@keyframes edition-drift { from { transform: scale(1.02); } to { transform: scale(1.1) translate(-1.5%, 1.5%); } }
+[data-platinum] .card__art:has(.card__ach)::before {
+  content: ""; position: absolute; inset: calc(var(--lx-space-1) * -1); border-radius: calc(var(--lx-radius-s) + var(--lx-space-1));
+  background: conic-gradient(from 210deg, var(--lx-platinum-2), var(--lx-platinum-1) 12%, var(--lx-platinum-2) 22%, var(--lx-platinum-3) 34%, var(--lx-platinum-1) 48%, var(--lx-platinum-2) 60%, var(--lx-platinum-1) 72%, var(--lx-platinum-3) 86%, var(--lx-platinum-2));
+}
+[data-platinum] .card__art:has(.card__ach) .card__hit { position: relative; }
+
 /* ---------- Raccourcis ---------- */
 .keys {
   position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; height: 40px; overflow: hidden;
@@ -2167,6 +2182,7 @@ button.jgame__head:hover, button.jgame__head:focus-visible { background: var(--l
 .tcard__name svg { flex: none; width: 14px; height: 14px; stroke-width: 2.5; color: var(--lx-accent-text); }
 .tcard small { font-size: var(--lx-fs-xs); line-height: 1.35; color: var(--lx-text-3); }
 .tmini { position: absolute; inset: 0; display: grid; grid-template-columns: 18% 1fr; overflow: hidden; background: var(--lx-bg); color: var(--lx-text); }
+.tmini--edition { background: linear-gradient(color-mix(in srgb, var(--lx-bg) var(--lx-edition-veil), transparent) 0 0), var(--lx-edition-image) var(--lx-edition-anchor) / cover; }
 .tmini--half { clip-path: polygon(100% 0, 100% 100%, 0 100%); }
 .tmini i { display: block; }
 .tmini__side { display: flex; flex-direction: column; gap: var(--lx-space-1); padding: var(--lx-space-2) var(--lx-space-1); border-right: 1px solid var(--lx-border); }

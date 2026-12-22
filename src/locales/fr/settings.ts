@@ -61,6 +61,15 @@ export default {
     },
   },
 
+  editions: {
+    title: "Éditions",
+    help: "Des thèmes avec leur décor. Le décor ne bouge que quand Ludex est au premier plan.",
+    emptyHelp: "Des thèmes avec leur décor, ajoutés par un fichier. Tout le reste de Ludex marche sans eux.",
+    add: "Ajouter un pack",
+    replace: "Changer de pack",
+    remove: "Retirer le pack",
+  },
+
   themes: {
     title: "Thèmes perso",
     help: "Quatre couleurs, la forme des coins et la police des titres, le reste est calculé. Les contrastes sont vérifiés et corrigés au besoin.",

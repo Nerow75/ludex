@@ -31,6 +31,9 @@
 
   /* Succès tous débloqués : ambre clair posé sur le voile sombre des jaquettes, même valeur dans les deux thèmes. */
   --lx-perfect: #F3BD55;
+  --lx-platinum-1: #F7FBFF;
+  --lx-platinum-2: #A3B6C6;
+  --lx-platinum-3: #6F8496;
   /* Sur les images (jaquettes, visuels larges) : mêmes valeurs dans tous les thèmes, l'image reste
      sombre sous le texte. Base des jaquettes générées, texte, voile, pastilles et ombres. */
   --lx-art-base: #0B0B0B;

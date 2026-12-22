@@ -2394,6 +2394,7 @@ dependencies = [
  "image",
  "log",
  "ludex-tr",
+ "minisign-verify",
  "notify",
  "pelite",
  "ring",

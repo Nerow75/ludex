@@ -2,6 +2,7 @@ import { invoke } from "@tauri-apps/api/core";
 import { listen, type UnlistenFn } from "@tauri-apps/api/event";
 import { live, t, type Lang, type LanguageSetting } from "./i18n";
 import type { CustomTheme } from "./customTheme";
+import type { Editions } from "./editions";
 import type { VersionPrefs } from "./versions";
 
 export type Platform = "steam" | "epic" | "gog" | "ubisoft" | "rockstar" | "xbox" | "riot" | "battlenet" | "ea" | "amazon" | "itch" | "heroic" | "minecraft" | "hoyoplay" | "wargaming" | "humble" | "indiegala" | "legacy" | "gamejolt" | "meta" | "bigfish" | "arc" | "plarium" | "stove" | "dmm" | "nexon" | "gameforge" | "viveport" | "googleplay" | "wegame" | "geforcenow" | "moonlight" | "emulation" | "other";
@@ -1219,6 +1220,7 @@ export interface SettingsInfo {
   customTheme: string | null;
   /** Fond animé du mode canapé. */
   couchBackdrop: CouchBackdrop;
+  editions: Editions | null;
 }
 /** Fond du mode canapé : image fixe (par défaut), dérive lente, particules, dégradé qui respire. */
 export type CouchBackdrop = "still" | "drift" | "particles" | "breathe";
@@ -1230,6 +1232,8 @@ export const saveCustomTheme = (theme: ThemeInput) => invoke<SettingsInfo>("save
 export const deleteCustomTheme = (id: string) => invoke<SettingsInfo>("delete_custom_theme", { id });
 /** Applique un thème perso ; `null` : retour au thème de base. */
 export const setCustomTheme = (id: string | null) => invoke<SettingsInfo>("set_custom_theme", { id });
+export const addEditions = () => invoke<SettingsInfo | null>("add_editions");
+export const removeEditions = () => invoke<SettingsInfo>("remove_editions");
 export const setCouchBackdrop = (backdrop: CouchBackdrop) => invoke<SettingsInfo>("set_couch_backdrop", { backdrop });
 /** Types de notifications Windows (`notify.rs`). */
 export type NotificationKind = "download" | "news" | "lowDisk" | "update" | "savesError" | "sale" | "freeGames";

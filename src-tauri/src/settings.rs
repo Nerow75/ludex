@@ -69,6 +69,11 @@ pub struct SettingsInfo {
     custom_theme: Option<String>,
     /// Fond animé du mode canapé.
     couch_backdrop: crate::custom_theme::CouchBackdrop,
+    editions: Option<crate::editions::Editions>,
+}
+
+fn active_theme(s: &Settings) -> Option<crate::custom_theme::CustomTheme> {
+    crate::custom_theme::active(s).cloned().or_else(|| crate::editions::active(s))
 }
 
 fn info<R: Runtime>(app: &AppHandle<R>) -> Result<SettingsInfo, String> {
@@ -100,7 +105,8 @@ fn info<R: Runtime>(app: &AppHandle<R>) -> Result<SettingsInfo, String> {
         discord_hide_name: s.discord_hide_name,
         discord_available: crate::discord::available(),
         custom_themes: s.custom_themes.clone(),
-        custom_theme: crate::custom_theme::active(s).map(|t| t.id.clone()),
+        custom_theme: active_theme(s).map(|t| t.id),
+        editions: crate::editions::info(),
         couch_backdrop: s.couch_backdrop,
     })
 }
@@ -132,7 +138,7 @@ pub fn window_theme(theme: Theme) -> Option<tauri::Theme> {
 /// Thème des fenêtres natives d'après les réglages : celui du thème perso appliqué (sombre ou
 /// clair selon son fond), sinon celui du thème de base.
 pub fn settings_window_theme(s: &Settings) -> Option<tauri::Theme> {
-    match crate::custom_theme::active(s) {
+    match active_theme(s) {
         Some(t) if crate::custom_theme::is_dark(&t.bg) => Some(tauri::Theme::Dark),
         Some(_) => Some(tauri::Theme::Light),
         None => window_theme(s.theme),
@@ -440,6 +446,7 @@ mod tests {
             custom_themes: Vec::new(),
             custom_theme: None,
             couch_backdrop: crate::custom_theme::CouchBackdrop::Breathe,
+            editions: None,
         };
         let text = serde_json::to_string(&info).unwrap();
         for part in [r#""theme":"system""#, r#""accent":"pink""#, r#""language":"en""#, r#""languageResolved":"en""#, r#""quickShortcutLabel":"Alt+Espace""#, r#""disabledSources":["epic"]"#, r#""hiddenGames":2"#, r#""betaUpdates":true"#, r#""launchScreen":false"#, r#""news":false"#, r#""notificationsBlocked":true"#, r#""discordPresence":true"#, r#""discordHideName":false"#, r#""discordAvailable":false"#, r#""customThemes":[]"#, r#""customTheme":null"#, r#""couchBackdrop":"breathe""#] {

@@ -60,7 +60,7 @@ const ratio = (r: number) => `${formatNumber(Math.floor(r * 10) / 10, { minimumF
 
 export function CustomThemes({ info, setInfo, onToast, games }: Props) {
   const tx = t.settings.themes;
-  const active = activeCustomTheme(info);
+  const active = info.customThemes.find((th) => th.id === info.customTheme) ?? null;
   const [draft, setDraft] = useState<Draft | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [confirmDelete, setConfirmDelete] = useState(false);
@@ -97,7 +97,7 @@ export function CustomThemes({ info, setInfo, onToast, games }: Props) {
       .then(setInfo)
       .catch((e) => {
         setError(String(e));
-        applyCustomTheme(active);
+        applyCustomTheme(activeCustomTheme(info));
       });
   };
 

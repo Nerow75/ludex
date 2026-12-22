@@ -7,7 +7,7 @@ import { CheckIcon } from "./Icons";
 const COVERS = 3;
 
 interface MiniProps {
-  theme: Theme;
+  theme?: Theme;
   accent?: Accent;
   covers: readonly string[];
   style?: CSSProperties;
@@ -15,7 +15,7 @@ interface MiniProps {
 }
 
 export function ThemeMini({ theme, accent, covers, style, className = "" }: MiniProps) {
-  const tint = accent && accent !== ACCENTS[0] && !OWN_ACCENT_THEMES.includes(theme) ? accent : undefined;
+  const tint = accent && accent !== ACCENTS[0] && theme && !OWN_ACCENT_THEMES.includes(theme) ? accent : undefined;
   return (
     <span className={`tmini ${className}`} data-theme={theme} data-accent={tint} style={style} aria-hidden>
       <span className="tmini__side">

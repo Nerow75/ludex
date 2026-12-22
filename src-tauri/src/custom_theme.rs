@@ -251,7 +251,7 @@ pub fn merge(here: &mut Vec<CustomTheme>, incoming: Vec<CustomTheme>) {
 }
 
 /// Change les réglages, les enregistre (erreur renvoyée), applique le thème des fenêtres et publie.
-fn change<T>(app: &AppHandle, edit: impl FnOnce(&mut Settings) -> Result<T, String>) -> Result<SettingsInfo, String> {
+pub(crate) fn change<T>(app: &AppHandle, edit: impl FnOnce(&mut Settings) -> Result<T, String>) -> Result<SettingsInfo, String> {
     let state = app.state::<AppState>();
     let settings_now = {
         let mut data = lock(&state.data)?;
@@ -294,6 +294,7 @@ pub fn set_custom_theme(app: AppHandle, id: Option<String>) -> Result<SettingsIn
     change(&app, |s| {
         if let Some(id) = &id
             && !s.custom_themes.iter().any(|t| &t.id == id)
+            && !crate::editions::known(id)
         {
             return Err(tr!("Thème introuvable.", "Theme not found."));
         }

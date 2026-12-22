@@ -4,6 +4,7 @@
 // la réponse.
 import { ACCENTS, onSettingsChanged, OWN_ACCENT_THEMES, settings, THEMES, type Accent, type Theme } from "./api";
 import { baseAttribute, deriveTheme, knownCustomTheme, setThemeVars, type CustomTheme, type ThemeStart } from "./customTheme";
+import { asEdition, chosenTheme, EDITION_VARS, editionTheme, editionVars, type Edition, type ThemeChoice } from "./editions";
 
 const KEY = "ludex.theme";
 const ACCENT_KEY = "ludex.accent";
@@ -82,6 +83,8 @@ export function applyTheme(theme: Theme) {
  */
 export function applyCustomTheme(theme: CustomTheme | null) {
   custom = theme;
+  const edition = asEdition(theme);
+  applyEdition(edition);
   try {
     if (theme) localStorage.setItem(CUSTOM_KEY, JSON.stringify(theme));
     else localStorage.removeItem(CUSTOM_KEY);
@@ -94,8 +97,23 @@ export function applyCustomTheme(theme: CustomTheme | null) {
     applyTheme(current);
     return;
   }
-  setThemeVars(root, deriveTheme(theme.base, theme));
+  setThemeVars(root, edition ? editionTheme(edition) : deriveTheme(theme.base, theme));
   setAttribute("theme", baseAttribute(theme.base));
+}
+
+function applyEdition(edition: Edition | null) {
+  const root = document.documentElement;
+  if (!edition) {
+    delete root.dataset.edition;
+    EDITION_VARS.forEach((name) => root.style.removeProperty(name));
+    return;
+  }
+  root.dataset.edition = edition.motion;
+  Object.entries(editionVars(edition)).forEach(([name, value]) => root.style.setProperty(name, value));
+}
+
+function applyPlatinumFrame(on: boolean) {
+  document.documentElement.toggleAttribute("data-platinum", on);
 }
 
 export function showThemeDraft(theme: ThemeStart | null) {
@@ -104,6 +122,7 @@ export function showThemeDraft(theme: ThemeStart | null) {
     applyCustomTheme(custom);
     return;
   }
+  applyEdition(null);
   setThemeVars(root, deriveTheme(theme.base, theme));
   setAttribute("theme", baseAttribute(theme.base));
 }
@@ -122,10 +141,8 @@ function recallCustom(): CustomTheme | null {
   }
 }
 
-/** Thème perso actif des réglages (id connu de la liste), sinon `null`. */
-export function activeCustomTheme(s: { customTheme: string | null; customThemes: CustomTheme[] }): CustomTheme | null {
-  return s.customTheme ? s.customThemes.find((t) => t.id === s.customTheme) ?? null : null;
-}
+/** Thème perso ou édition des réglages (id connu), sinon `null`. */
+export const activeCustomTheme: (s: ThemeChoice) => CustomTheme | null = chosenTheme;
 
 export function applyAccent(accent: Accent) {
   currentAccent = accent;
@@ -139,7 +156,8 @@ export function startTheme() {
   applyAccent(knownAccent(recall(ACCENT_KEY)));
   const kept = recallCustom();
   if (kept) applyCustomTheme(kept);
-  const apply = (s: { theme: Theme; accent: Accent; customTheme: string | null; customThemes: CustomTheme[] }) => {
+  const apply = (s: ThemeChoice & { theme: Theme; accent: Accent }) => {
+    applyPlatinumFrame(s.editions?.platinumFrame ?? false);
     applyTheme(s.theme);
     applyAccent(knownAccent(s.accent));
     const next = activeCustomTheme(s);
@@ -150,5 +168,8 @@ export function startTheme() {
     .catch(() => {}); // sans réponse, le thème retenu reste
   onSettingsChanged(apply).catch(() => {});
   // Windows passe du clair au sombre (ou l'inverse) : suivi seulement en « Comme Windows ».
+  const away = () => document.documentElement.toggleAttribute("data-away", !document.hasFocus());
+  window.addEventListener("blur", away);
+  window.addEventListener("focus", away);
   window.matchMedia?.(LIGHT).addEventListener("change", () => current === "system" && !custom && applyTheme("system"));
 }
