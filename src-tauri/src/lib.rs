@@ -29,6 +29,7 @@ mod journal;
 mod jumplist;
 mod launch_args;
 mod library;
+mod local_owned;
 mod logfile;
 mod metadata;
 mod net;
@@ -236,6 +237,30 @@ fn resolve_art(app: tauri::AppHandle) {
         // leur fiche peut être demandée.
         resolve_images(app.clone());
         resolve_details(app.clone());
+        resolve_hltb(app.clone());
+    });
+}
+
+fn resolve_owned_art(app: tauri::AppHandle, titles: Vec<String>, max: usize) {
+    let Some(state) = app.try_state::<AppState>() else { return };
+    let titles = lock(&state.art).map(|cache| cache.unknown_titles(titles, max)).unwrap_or_default();
+    if titles.is_empty() || state.art_busy.swap(true, Ordering::SeqCst) {
+        return;
+    }
+    let dir = state.data_dir.clone();
+    std::thread::spawn(move || {
+        let Some(state) = app.try_state::<AppState>() else { return };
+        let mut search = art::ArtCache::load(&dir);
+        let mut found = false;
+        search.resolve(titles, |_| found = true);
+        if let Ok(mut cache) = lock(&state.art) {
+            *cache = art::ArtCache::load(&dir);
+        }
+        state.art_busy.store(false, Ordering::SeqCst);
+        if found {
+            let _ = app.emit(local_owned::EVENT, ());
+        }
+        resolve_art(app.clone());
         resolve_hltb(app.clone());
     });
 }
@@ -3111,6 +3136,8 @@ pub fn run() {
             steam_owned::steam_key_remove,
             steam_owned::steam_key_page,
             steam_owned::steam_install,
+            local_owned::local_owned,
+            local_owned::local_owned_install,
             launch_game,
             open_install_dir,
             set_favorite,

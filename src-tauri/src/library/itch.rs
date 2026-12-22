@@ -17,12 +17,12 @@ use std::path::{Component, Path, PathBuf};
 use std::time::Duration;
 
 /// Dossier de l'appli itch (`%APPDATA%\itch`).
-pub(super) fn root_dir() -> PathBuf {
+pub(crate) fn root_dir() -> PathBuf {
     std::env::var_os("APPDATA").map(PathBuf::from).unwrap_or_default().join("itch")
 }
 
 /// Base de butler, dans le dossier de l'appli.
-pub(super) fn database(root: &Path) -> PathBuf {
+pub(crate) fn database(root: &Path) -> PathBuf {
     root.join(r"db\butler.db")
 }
 
@@ -121,7 +121,7 @@ fn windows_exe(dir: &Path, verdict: &Verdict) -> Option<PathBuf> {
 }
 
 /// Contenus d'itch.io qui ne se jouent pas.
-const NOT_GAMES: &[&str] = &["soundtrack", "assets", "comic", "book", "physical_game"];
+pub(crate) const NOT_GAMES: &[&str] = &["soundtrack", "assets", "comic", "book", "physical_game"];
 
 /// Jeu tiré d'une ligne, ou la raison de l'écarter (page de diagnostic).
 fn build(cave: &Cave) -> Result<Game, &'static str> {

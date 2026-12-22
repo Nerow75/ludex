@@ -29,6 +29,8 @@ sysinfo = { version = "0.40.3", default-features = false, features = ["system", 
 ureq = "2"
 # Adresses du compte GOG (`gog_online`) : déjà dans l'arbre par Tauri.
 url = "2"
+# Cache chiffré d'Ubisoft Connect (`local_owned/vdat.rs`) : déjà dans l'arbre par `ureq`.
+ring = "0.17"
 notify = "8.2.2"
 # Journal d'erreurs sur disque (`logfile.rs`) : macros `log::error!`… et logger maison. Déjà dans
 # l'arbre des dépendances par Tauri.

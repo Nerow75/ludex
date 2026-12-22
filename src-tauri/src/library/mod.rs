@@ -2,7 +2,7 @@
 //! Chaque source lit uniquement des fichiers locaux : aucune connexion à un compte n'est nécessaire.
 
 mod achievements;
-mod amazon;
+pub(crate) mod amazon;
 mod arc;
 mod battlenet;
 mod bigfish;
@@ -19,7 +19,7 @@ mod heroic;
 mod hoyoplay;
 mod humble;
 mod indiegala;
-mod itch;
+pub(crate) mod itch;
 mod kvbin;
 mod legacy;
 pub mod lnk;

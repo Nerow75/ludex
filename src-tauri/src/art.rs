@@ -363,15 +363,31 @@ impl ArtCache {
         let mut titles: Vec<String> = games
             .iter()
             .filter(|g| needs_art(g) && delisted(&g.title).is_none())
-            .filter(|g| match self.titles.get(&compact(&g.title)) {
-                None => true,
-                Some(e) => e.appid.is_none() && e.store.is_none() && now().saturating_sub(e.checked) > RETRY_AFTER,
-            })
+            .filter(|g| self.due(&g.title))
             .map(|g| g.title.clone())
             .collect();
         titles.sort();
         titles.dedup();
         titles
+    }
+
+    pub fn steam_match(&self, title: &str) -> Option<u32> {
+        delisted(title).or_else(|| self.titles.get(&compact(title))?.appid)
+    }
+
+    pub fn unknown_titles(&self, titles: Vec<String>, max: usize) -> Vec<String> {
+        let mut list: Vec<String> = titles.into_iter().filter(|t| delisted(t).is_none() && self.due(t)).collect();
+        list.sort();
+        list.dedup();
+        list.truncate(max);
+        list
+    }
+
+    fn due(&self, title: &str) -> bool {
+        match self.titles.get(&compact(title)) {
+            None => true,
+            Some(e) => e.appid.is_none() && e.store.is_none() && now().saturating_sub(e.checked) > RETRY_AFTER,
+        }
     }
 
     /// Cherche les titres un par un (pause entre deux requêtes) et enregistre au fur et à mesure.
@@ -447,6 +463,19 @@ mod tests {
         assert!(!same_game("Dofus 3", "DOFUS"));
         assert!(!same_game("GO", "Rocket League GO"));
         assert!(DELISTED.iter().any(|(n, _)| same_game("Aassassins Creed Unity", n)));
+    }
+
+    #[test]
+    fn finds_owned_titles_without_a_game() {
+        let mut cache = ArtCache::default();
+        cache.titles.insert("anno1800".into(), Entry { appid: Some(916440), checked: now(), cover: None, hero: None, store: None });
+        cache.titles.insert("trackmania".into(), Entry { appid: None, checked: now(), cover: None, hero: None, store: None });
+        assert_eq!(cache.steam_match("Anno 1800"), Some(916440));
+        assert_eq!(cache.steam_match("Assassin's Creed Unity"), Some(289650));
+        assert_eq!(cache.steam_match("Trackmania"), None);
+        let asked = ["Zeta", "Anno 1800", "Trackmania", "Alpha", "Alpha", "Assassin's Creed Unity"].map(String::from).to_vec();
+        assert_eq!(cache.unknown_titles(asked.clone(), 10), ["Alpha", "Zeta"]);
+        assert_eq!(cache.unknown_titles(asked, 1), ["Alpha"]);
     }
 
     #[test]

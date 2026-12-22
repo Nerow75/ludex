@@ -164,29 +164,45 @@ pub fn erase(path: &Path) -> Result<(), String> {
 
 #[cfg(windows)]
 fn protect(plain: &[u8]) -> Result<Vec<u8>, String> {
-    dpapi(plain, true)
+    dpapi(plain, true, Some(ENTROPY))
 }
 
 #[cfg(windows)]
 fn unprotect(sealed: &[u8]) -> Result<Vec<u8>, String> {
-    dpapi(sealed, false)
+    dpapi(sealed, false, Some(ENTROPY))
+}
+
+#[cfg(windows)]
+pub(crate) fn unprotect_foreign(sealed: &[u8]) -> Option<Vec<u8>> {
+    dpapi(sealed, false, None).ok()
+}
+
+#[cfg(not(windows))]
+pub(crate) fn unprotect_foreign(_: &[u8]) -> Option<Vec<u8>> {
+    None
+}
+
+#[cfg(all(test, windows))]
+pub(crate) fn protect_foreign(plain: &[u8]) -> Vec<u8> {
+    dpapi(plain, true, None).unwrap()
 }
 
 /// Chiffre ou déchiffre par DPAPI, sans interface (`CRYPTPROTECT_UI_FORBIDDEN`).
 #[cfg(windows)]
-fn dpapi(input: &[u8], seal: bool) -> Result<Vec<u8>, String> {
+fn dpapi(input: &[u8], seal: bool, entropy: Option<&[u8]>) -> Result<Vec<u8>, String> {
     use windows::Win32::Foundation::{LocalFree, HLOCAL};
     use windows::Win32::Security::Cryptography::{CryptProtectData, CryptUnprotectData, CRYPTPROTECT_UI_FORBIDDEN, CRYPT_INTEGER_BLOB};
     let blob_in = CRYPT_INTEGER_BLOB { cbData: input.len() as u32, pbData: input.as_ptr() as *mut u8 };
-    let entropy = CRYPT_INTEGER_BLOB { cbData: ENTROPY.len() as u32, pbData: ENTROPY.as_ptr() as *mut u8 };
+    let entropy = entropy.map(|e| CRYPT_INTEGER_BLOB { cbData: e.len() as u32, pbData: e.as_ptr() as *mut u8 });
+    let entropy = entropy.as_ref().map(std::ptr::from_ref);
     let mut out = CRYPT_INTEGER_BLOB::default();
     // SAFETY : les tampons d'entrée vivent jusqu'au retour ; celui de sortie est alloué par Windows
     // puis copié et libéré par `LocalFree`.
     let done = unsafe {
         if seal {
-            CryptProtectData(&blob_in, None, Some(&entropy), None, None, CRYPTPROTECT_UI_FORBIDDEN, &mut out)
+            CryptProtectData(&blob_in, None, entropy, None, None, CRYPTPROTECT_UI_FORBIDDEN, &mut out)
         } else {
-            CryptUnprotectData(&blob_in, None, Some(&entropy), None, None, CRYPTPROTECT_UI_FORBIDDEN, &mut out)
+            CryptUnprotectData(&blob_in, None, entropy, None, None, CRYPTPROTECT_UI_FORBIDDEN, &mut out)
         }
     };
     if done.is_err() || out.pbData.is_null() {

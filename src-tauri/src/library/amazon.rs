@@ -10,12 +10,12 @@ use std::path::{Path, PathBuf};
 use std::time::Duration;
 
 /// Dossier de l'appli Amazon Games (`%LOCALAPPDATA%\Amazon Games`).
-pub(super) fn root_dir() -> PathBuf {
+pub(crate) fn root_dir() -> PathBuf {
     std::env::var_os("LOCALAPPDATA").map(PathBuf::from).unwrap_or_default().join("Amazon Games")
 }
 
 /// Base des jeux installés, dans le dossier de l'appli.
-pub(super) fn database(root: &Path) -> PathBuf {
+pub(crate) fn database(root: &Path) -> PathBuf {
     root.join(r"Data\Games\Sql\GameInstallInfo.sqlite")
 }
 
