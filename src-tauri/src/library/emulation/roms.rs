@@ -290,7 +290,7 @@ fn xbox360_package(head: &[u8]) -> Option<Package> {
     }
     let be32 = |o: usize| head.get(o..o + 4).map(|b| u32::from_be_bytes([b[0], b[1], b[2], b[3]]));
     let text = |o: usize| {
-        let units: Vec<u16> = head.get(o..o + 0x80).unwrap_or_default().chunks_exact(2).map(|b| u16::from_be_bytes([b[0], b[1]])).take_while(|&u| u != 0).collect();
+        let units: Vec<u16> = head.get(o..o + 0x80).unwrap_or_default().as_chunks::<2>().0.iter().map(|b| u16::from_be_bytes(*b)).take_while(|&u| u != 0).collect();
         String::from_utf16_lossy(&units).split_whitespace().collect::<Vec<_>>().join(" ")
     };
     let game = matches!(be32(0x344)?, 0x4000 | 0x7000 | 0x8_0000 | 0xD_0000);
