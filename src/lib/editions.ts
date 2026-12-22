@@ -1,6 +1,7 @@
 import { deriveTheme, ensureContrast, type CustomTheme, type DerivedTheme } from "./customTheme";
 
 export type EditionMotion = "still" | "drift";
+export type CardFinish = "platinum" | "holo";
 export type EditionAnchor = "top" | "center";
 
 export interface Edition extends CustomTheme {
@@ -14,6 +15,7 @@ export interface Editions {
   installed: boolean;
   list: Edition[];
   platinumFrame: boolean;
+  cardFinishes: CardFinish[];
 }
 
 export interface ThemeChoice {

@@ -160,7 +160,7 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 
 ### États
 - **Succès** (#5EE08F), **attention** (#F3BD55, aussi `--lx-perfect` pour les succès tous débloqués), **danger** (#FF7A7A). Jamais d'accent ambre, orange ou rouge : ils se confondraient avec ces trois-là.
-- **Platine** (`--lx-platinum-1` à `3`) : cadre métallique des jeux à 100 % quand un pack d'éditions le demande. Nulle part ailleurs.
+- **Platine** (`--lx-platinum-1` à `3`) : cadre métallique des jeux à 100 % quand un pack d'éditions le demande. Aussi le bord de la finition « Platine » des cartes à partager, comme **irisé** (`--lx-holo-1` à `5`) pour « Holographique ». Nulle part ailleurs.
 
 ### Accents et thèmes
 - Accents au choix sous Sombre, Clair, Comme Windows, Noir OLED et Contraste élevé : turquoise, bleu, violet, rose, vert (`[data-accent]`, quatre tokens par accent et par thème, rapports en commentaire de `tokens.css`).

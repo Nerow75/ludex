@@ -4,7 +4,7 @@ import { asEdition, chosenTheme, editionTheme, editionVars, type Edition, type E
 
 const perso: CustomTheme = { id: "t-1", name: "Nuit", base: "dark", bg: "#101418", surface: "#1B2128", text: "#F2F2F2", accent: "#E0A030", corners: "standard", font: "geist" };
 const aube: Edition = { ...perso, id: "e-aube", name: "Aube", image: "ludex://localhost/edition/e-aube", veil: 60, anchor: "center", motion: "drift" };
-const pack: Editions = { installed: true, list: [aube], platinumFrame: true };
+const pack: Editions = { installed: true, list: [aube], platinumFrame: true, cardFinishes: [] };
 
 describe("chosenTheme", () => {
   it("trouve un thème perso ou une édition par son id", () => {

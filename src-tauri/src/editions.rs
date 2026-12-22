@@ -46,6 +46,13 @@ pub enum Anchor {
     Center,
 }
 
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "lowercase")]
+pub enum CardFinish {
+    Platinum,
+    Holo,
+}
+
 #[derive(Debug, Deserialize)]
 #[serde(rename_all = "camelCase")]
 struct Manifest {
@@ -53,6 +60,8 @@ struct Manifest {
     editions: Vec<Entry>,
     #[serde(default)]
     platinum_frame: bool,
+    #[serde(default)]
+    card_finishes: Vec<serde_json::Value>,
 }
 
 #[derive(Debug, Deserialize)]
@@ -92,6 +101,7 @@ struct Edition {
 struct Pack {
     editions: Vec<Edition>,
     platinum_frame: bool,
+    card_finishes: Vec<CardFinish>,
 }
 
 #[derive(Debug, Clone, Serialize)]
@@ -111,6 +121,7 @@ pub struct Editions {
     installed: bool,
     list: Vec<EditionInfo>,
     platinum_frame: bool,
+    card_finishes: Vec<CardFinish>,
 }
 
 fn key() -> Option<String> {
@@ -183,6 +194,16 @@ fn edition(raw: Entry, archive: &mut ZipArchive<Cursor<&[u8]>>) -> Option<Editio
     })
 }
 
+fn finishes(raw: Vec<serde_json::Value>) -> Vec<CardFinish> {
+    let mut known: Vec<CardFinish> = Vec::new();
+    for finish in raw.into_iter().filter_map(|v| serde_json::from_value(v).ok()) {
+        if !known.contains(&finish) {
+            known.push(finish);
+        }
+    }
+    known
+}
+
 fn read(bytes: &[u8], key: &str) -> Result<Pack, String> {
     let mut outer = ZipArchive::new(Cursor::new(bytes)).map_err(|_| invalid())?;
     let signature = entry(&mut outer, SIGNATURE, MAX_TEXT).and_then(|b| String::from_utf8(b).ok()).ok_or_else(invalid)?;
@@ -208,7 +229,7 @@ fn read(bytes: &[u8], key: &str) -> Result<Pack, String> {
     if editions.is_empty() {
         return Err(invalid());
     }
-    Ok(Pack { editions, platinum_frame: manifest.platinum_frame })
+    Ok(Pack { editions, platinum_frame: manifest.platinum_frame, card_finishes: finishes(manifest.card_finishes) })
 }
 
 fn read_file(path: &Path, key: &str) -> Result<(Vec<u8>, Pack), String> {
@@ -272,6 +293,7 @@ pub fn info() -> Option<Editions> {
             })
             .collect(),
         platinum_frame: pack.platinum_frame,
+        card_finishes: pack.card_finishes.clone(),
     })
 }
 
@@ -396,5 +418,12 @@ mod tests {
     #[test]
     fn published_key_is_empty_or_valid() {
         assert!(PUBLIC_KEY.is_empty() || PublicKey::from_base64(PUBLIC_KEY).is_ok());
+    }
+
+    #[test]
+    fn keeps_known_card_finishes_once() {
+        let raw = serde_json::from_str(r#"["holo", "velours", 3, "platinum", "holo"]"#).unwrap();
+        assert_eq!(finishes(raw), [CardFinish::Holo, CardFinish::Platinum]);
+        assert!(finishes(Vec::new()).is_empty());
     }
 }

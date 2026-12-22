@@ -62,6 +62,8 @@ export default {
     formats: { story: "Story", post: "Post" },
     style: "Style",
     styles: { cover: "Cover", full: "Full bleed", plain: "Plain" },
+    finish: "Finish",
+    finishes: { none: "No finish", platinum: "Platinum", holo: "Holographic" },
     copy: "Copy image",
     copied: "Image copied",
     copyFailed: "Windows refused the copy. Save the image instead.",

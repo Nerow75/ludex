@@ -61,6 +61,8 @@ export default {
     formats: { story: "Story", post: "Publication" },
     style: "Style",
     styles: { cover: "Jaquette", full: "Plein cadre", plain: "Sobre" },
+    finish: "Finition",
+    finishes: { none: "Sans finition", platinum: "Platine", holo: "Holographique" },
     copy: "Copier l'image",
     copied: "Image copiée",
     copyFailed: "Copie refusée par Windows. Enregistre plutôt l'image.",

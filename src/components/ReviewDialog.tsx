@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { openInstagram, saveReviewImage, type Criterion, type Game, type Review } from "../lib/api";
+import { openInstagram, saveReviewImage, settings, type Criterion, type Game, type Review } from "../lib/api";
+import type { CardFinish } from "../lib/editions";
 import { t } from "../lib/i18n";
 import {
   averageScore,
@@ -21,7 +22,7 @@ import {
 import { remember, remembered } from "../lib/library";
 import { useDialog } from "./focus";
 import { CloseIcon } from "./Icons";
-import { CARD_FORMATS, CARD_SIZE, CARD_STYLES, cardPng, drawReviewCard, loadCardArt, type CardArt, type CardFormat, type CardStyle } from "./reviewImage";
+import { CARD_FINISHES, CARD_FORMATS, CARD_SIZE, CARD_STYLES, cardPng, drawReviewCard, loadCardArt, type CardArt, type CardFormat, type CardStyle } from "./reviewImage";
 
 interface Props {
   game: Game;
@@ -70,6 +71,8 @@ export function ReviewDialog({ game, onSave, onClose }: Props) {
   const [draft, setDraft] = useState(() => draftOf(game.review));
   const [format, setFormat] = useState(() => remembered<CardFormat>("cardFormat", CARD_FORMATS, "story"));
   const [style, setStyle] = useState(() => remembered<CardStyle>("cardStyle", CARD_STYLES, "cover"));
+  const [picked, setPicked] = useState(() => remembered<CardFinish | "none">("cardFinish", CARD_FINISHES, "none"));
+  const [finishes, setFinishes] = useState<CardFinish[]>([]);
   const [art, setArt] = useState<CardArt | null>(null);
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState<{ text: string; error: boolean } | null>(null);
@@ -79,6 +82,7 @@ export function ReviewDialog({ game, onSave, onClose }: Props) {
   const tx = t.review.dialog;
   const share = t.review.share;
 
+  const finish = picked !== "none" && finishes.includes(picked) ? picked : null;
   const review = reviewOf(draft);
   const score = overallScore(draft);
   const dirty = !sameReview(review, game.review);
@@ -101,6 +105,16 @@ export function ReviewDialog({ game, onSave, onClose }: Props) {
 
   useEffect(() => {
     let alive = true;
+    settings()
+      .then((s) => alive && setFinishes(s.editions?.cardFinishes ?? []))
+      .catch(() => {});
+    return () => {
+      alive = false;
+    };
+  }, []);
+
+  useEffect(() => {
+    let alive = true;
     loadCardArt(game).then((loaded) => alive && setArt(loaded));
     return () => {
       alive = false;
@@ -110,11 +124,11 @@ export function ReviewDialog({ game, onSave, onClose }: Props) {
   useEffect(() => {
     if (!art || score === null || !canvasRef.current) return;
     try {
-      drawReviewCard(canvasRef.current, game, draft, art, format, style);
+      drawReviewCard(canvasRef.current, game, draft, art, format, style, finish);
     } catch (e) {
       setMsg({ text: String(e), error: true });
     }
-  }, [art, draft, format, style, game.title, score]);
+  }, [art, draft, finish, format, style, game.title, score]);
 
   const run = async (action: () => Promise<string | null>, failed?: string) => {
     if (busy) return;
@@ -232,6 +246,11 @@ export function ReviewDialog({ game, onSave, onClose }: Props) {
                 setStyle(s);
                 remember("cardStyle", s);
               })}
+              {finishes.length > 0 &&
+                choice(share.finish, ["none", ...finishes], share.finishes, finish ?? "none", (f) => {
+                  setPicked(f);
+                  remember("cardFinish", f);
+                })}
             </div>
             <div className="review__stage">
               {score === null ? (

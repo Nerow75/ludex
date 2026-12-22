@@ -1,5 +1,6 @@
 import type { Game } from "../lib/api";
 import { ambientFromImage, titleColor } from "../lib/color";
+import type { CardFinish } from "../lib/editions";
 import { cleanTitle } from "../lib/format";
 import { t } from "../lib/i18n";
 import { cleanReviewText, CRITERION_LABEL, formatScore, overallScore, ratedCriteria, verdictOf, type ReviewDraft } from "../lib/review";
@@ -9,6 +10,7 @@ export type CardFormat = "story" | "post";
 export type CardStyle = "cover" | "full" | "plain";
 export const CARD_FORMATS: readonly CardFormat[] = ["story", "post"];
 export const CARD_STYLES: readonly CardStyle[] = ["cover", "full", "plain"];
+export const CARD_FINISHES: readonly (CardFinish | "none")[] = ["none", "platinum", "holo"];
 
 interface Frame {
   width: number;
@@ -27,6 +29,13 @@ const COLUMN_GAP = 56;
 const BLUR_SCALE = 10;
 const HERO_ROOM = 640;
 const COMMA = 0.19;
+const FRAME_WIDTH = 22;
+const FRAME_RADIUS = 34;
+const SHEEN = 0.16;
+const FINISH_TOKENS: Record<CardFinish, readonly string[]> = {
+  platinum: [2, 1, 2, 3, 1, 2, 1, 3, 2].map((n) => `--lx-platinum-${n}`),
+  holo: [1, 2, 3, 4, 5, 1, 2, 3, 4, 5, 1].map((n) => `--lx-holo-${n}`),
+};
 
 export interface CardArt {
   cover: HTMLImageElement | null;
@@ -69,6 +78,7 @@ class Card {
     readonly draft: ReviewDraft,
     readonly art: CardArt,
     readonly ink: Ink,
+    readonly finish: CardFinish | null,
   ) {
     this.width = frame.width - 2 * PAD;
     this.score = overallScore(draft) ?? 0;
@@ -187,6 +197,31 @@ class Card {
     this.write(verdictOf(this.score), x, baseline + size * COMMA + text, text, 600, this.ink.fill);
   }
 
+  private paint(gradient: CanvasGradient, opacity: number): CanvasGradient {
+    const stops = this.finish ? FINISH_TOKENS[this.finish] : [];
+    stops.forEach((name, i) => gradient.addColorStop(i / (stops.length - 1), alpha(this.ctx, token(name, "white"), opacity)));
+    return gradient;
+  }
+
+  sheen() {
+    if (this.finish !== "holo") return;
+    const { width, height } = this.frame;
+    this.ctx.fillStyle = this.paint(this.ctx.createLinearGradient(0, 0, width, height), SHEEN);
+    this.ctx.fillRect(0, 0, width, height);
+  }
+
+  border() {
+    if (!this.finish) return;
+    const { ctx } = this;
+    const { width, height } = this.frame;
+    const metal = this.paint(ctx.createConicGradient(Math.PI * 0.66, width / 2, height / 2), 1);
+    ctx.beginPath();
+    ctx.rect(0, 0, width, height);
+    ctx.roundRect(FRAME_WIDTH, FRAME_WIDTH, width - 2 * FRAME_WIDTH, height - 2 * FRAME_WIDTH, FRAME_RADIUS);
+    ctx.fillStyle = metal;
+    ctx.fill("evenodd");
+  }
+
   footer() {
     const y = this.frame.bottom - FOOTER;
     drawMark(this.ctx, { side: token("--lx-brand-deep", "teal"), face: token("--lx-brand", "teal"), ink: token("--lx-on-brand", "black") }, PAD, y, FOOTER);
@@ -242,6 +277,7 @@ function washed(ctx: Ctx, frame: Frame, { cover, hero, tint }: CardArt) {
 function drawCover(card: Card) {
   const { ctx, frame, art } = card;
   washed(ctx, frame, art);
+  card.sheen();
   const rest = present([card.title([68, 60, 54]), card.criteria(), card.review()]);
   const room = frame.bottom - FOOTER - GAP - frame.top;
   const height = Math.min(690, Math.max(280, room - heightOf(rest) - GAP));
@@ -285,6 +321,7 @@ function drawFull(card: Card) {
   }
   const from = top - Math.min(420, top * 0.6);
   fade(ctx, frame, from, top + 220, [[0, alpha(ctx, base, 0)], [0.45, alpha(ctx, base, 0.62)], [0.75, alpha(ctx, base, 0.9)], [1, base]]);
+  card.sheen();
   card.stack(blocks, top);
   card.footer();
 }
@@ -293,6 +330,7 @@ function drawPlain(card: Card) {
   const { ctx, frame, art } = card;
   ctx.fillStyle = token("--lx-bg", "black");
   ctx.fillRect(0, 0, frame.width, frame.height);
+  card.sheen();
   const thumb = frame.height > 1500 ? 220 : 176;
   card.picture(art.cover ?? art.hero, frame.width - PAD - thumb, frame.top, thumb, thumb * 1.5, 18);
   const title = card.title([84, 74, 64, 56, 48], card.width - thumb - 56, 3);
@@ -309,7 +347,7 @@ function drawPlain(card: Card) {
   card.footer();
 }
 
-export function drawReviewCard(canvas: HTMLCanvasElement, game: Game, draft: ReviewDraft, art: CardArt, format: CardFormat, style: CardStyle) {
+export function drawReviewCard(canvas: HTMLCanvasElement, game: Game, draft: ReviewDraft, art: CardArt, format: CardFormat, style: CardStyle, finish: CardFinish | null = null) {
   const frame = CARD_SIZE[format];
   canvas.width = frame.width;
   canvas.height = frame.height;
@@ -317,10 +355,11 @@ export function drawReviewCard(canvas: HTMLCanvasElement, game: Game, draft: Rev
   if (!ctx) throw new Error(t.review.share.canvasUnavailable);
   const text = token("--lx-text", "white");
   const ink = style === "plain" ? { text, soft: token("--lx-text-2", text), track: token("--lx-surface-2", "gray"), fill: token("--lx-accent-text", text) } : artInk(ctx, art.tint);
-  const card = new Card(ctx, frame, game, draft, art, ink);
+  const card = new Card(ctx, frame, game, draft, art, ink, finish);
   if (style === "cover") drawCover(card);
   else if (style === "full") drawFull(card);
   else drawPlain(card);
+  card.border();
 }
 
 export async function cardPng(canvas: HTMLCanvasElement): Promise<Blob> {
