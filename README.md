@@ -60,6 +60,7 @@ Ludex réunit dans une seule bibliothèque les jeux installés sur ton PC Window
 - Copie automatique des sauvegardes en fin de partie (emplacements de la base communautaire Ludusavi, et dossiers des émulateurs) et restauration.
 - Mode canapé pour la TV, entièrement à la manette, recherche et filtres compris.
 - Avis par jeu : une note par critère, un texte court, et une image à partager (story ou publication), faite sur ton PC.
+- Statut Discord facultatif : le jeu en cours, sa jaquette et le temps écoulé, désactivé par défaut.
 - Recherche rapide de n'importe où (Alt+Espace par défaut), zone de notification, Jump List et raccourcis sur le Bureau.
 - Stockage : place des jeux par disque et jeux à désinstaller.
 - Liste de souhaits Steam avec alertes de promo, sans compte.

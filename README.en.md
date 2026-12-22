@@ -60,6 +60,7 @@ Ludex brings the games installed on your Windows PC into a single library, whate
 - Automatic save backups at the end of a session (locations from the community Ludusavi database, and emulator folders) and restore.
 - Couch mode for the TV, fully usable with a controller, search and filters included.
 - Reviews: a score per category, a short text, and an image to share (story or post), made on your PC.
+- Optional Discord status: the current game, its cover and the elapsed time, off by default.
 - Quick search from anywhere (Alt+Space by default), tray icon, Jump List and desktop shortcuts.
 - Storage: space used by games on each drive and games to uninstall.
 - Steam wishlist with sale alerts, without an account.

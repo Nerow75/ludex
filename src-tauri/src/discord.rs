@@ -8,9 +8,8 @@
 //! l'effacer). Discord efface aussi l'activité dès que la connexion se ferme ou que le processus
 //! nommé par `pid` s'arrête : Ludex quitté ou planté, plus rien n'est affiché.
 //!
-//! Désactivé tant que `DISCORD_APP_ID` est vide (application à créer par le propriétaire de Ludex
-//! dans le Discord Developer Portal, voir `docs/claude/integration-windows.md`) et tant que le réglage `discordPresence` est
-//! faux (par défaut : choix de l'utilisateur pour sa vie privée).
+//! Désactivé tant que le réglage `discordPresence` est faux (par défaut : choix de l'utilisateur
+//! pour sa vie privée), ou si `DISCORD_APP_ID` est vide.
 //!
 //! Tout se passe dans un fil à part (`ludex-discord`) : le fil des sessions ne fait qu'envoyer un
 //! message. Discord fermé ou absent : nouvel essai au plus toutes les 30 s, et seulement pendant
@@ -27,7 +26,7 @@ use std::time::{Duration, Instant, SystemTime, UNIX_EPOCH};
 
 /// Identifiant de l'application Discord « Ludex » (Discord Developer Portal > Applications >
 /// Ludex > General Information > Application ID). Vide : statut Discord désactivé partout.
-pub const DISCORD_APP_ID: &str = "";
+pub const DISCORD_APP_ID: &str = "1584944616057077792";
 
 /// Logo de Ludex, fichier public du dépôt : aucune image à téléverser dans l'application Discord.
 pub const LOGO_URL: &str = "https://raw.githubusercontent.com/Nerow75/ludex/main/assets/logo/ludex-avatar.png";
@@ -161,8 +160,8 @@ impl Client {
         }
     }
 
-    /// Pose (ou efface, `None`) l'activité, et attend la réponse qui porte le même `nonce`.
-    pub fn set_activity(&mut self, pid: u32, activity: Option<&Value>) -> Result<(), Error> {
+    /// Pose (ou efface, `None`) l'activité, et attend la réponse qui porte le même `nonce` : l'activité retenue par Discord.
+    pub fn set_activity(&mut self, pid: u32, activity: Option<&Value>) -> Result<Value, Error> {
         self.nonce += 1;
         let nonce = format!("ludex-{}", self.nonce);
         let command = json!({ "cmd": "SET_ACTIVITY", "args": { "pid": pid, "activity": activity }, "nonce": nonce });
@@ -171,7 +170,7 @@ impl Client {
         loop {
             match read_frame(self.pipe.as_mut(), deadline)? {
                 (OP_FRAME, v) if v.get("nonce").and_then(Value::as_str) == Some(nonce.as_str()) => {
-                    return if v.get("evt").and_then(Value::as_str) == Some("ERROR") { Err(Error::Refused(message_of(&v))) } else { Ok(()) };
+                    return if v.get("evt").and_then(Value::as_str) == Some("ERROR") { Err(Error::Refused(message_of(&v))) } else { Ok(v["data"].clone()) };
                 }
                 (OP_CLOSE, v) => return Err(Error::Io(format!("Discord a fermé la connexion : {}", message_of(&v)))),
                 (OP_PING, v) => send(self.pipe.as_mut(), OP_PONG, &v)?,
@@ -540,7 +539,7 @@ impl Core {
             }
             let Some(client) = self.client.as_mut() else { return Some(RETRY) };
             match client.set_activity(self.pid, Some(&wanted)) {
-                Ok(()) => {
+                Ok(_) => {
                     self.sent = Some(wanted);
                     self.status = Status { state: State::Connected, error: None };
                     return None;
@@ -1050,13 +1049,14 @@ mod tests {
     }
 
     /// Vrai client Discord de ce PC : `cargo test discord_this_pc -- --ignored --nocapture`.
-    /// Sans `LUDEX_DISCORD_ID`, identifiant bidon : Discord doit refuser la poignée de main (rien
-    /// n'est affiché). Avec l'identifiant de l'application, « Hades » est montré 15 s puis effacé.
+    /// Trois jeux d'essai (Steam, émulé, sans jaquette) montrés dans le vrai statut, 15 s chacun ou
+    /// `LUDEX_DISCORD_SECONDS`, puis effacés. `LUDEX_DISCORD_ID` remplace l'identifiant de Ludex.
     #[cfg(windows)]
     #[test]
     #[ignore]
     fn discord_this_pc() {
-        let id = std::env::var("LUDEX_DISCORD_ID").unwrap_or_else(|_| "1".to_string());
+        let id = std::env::var("LUDEX_DISCORD_ID").unwrap_or_else(|_| DISCORD_APP_ID.to_string());
+        let seconds = std::env::var("LUDEX_DISCORD_SECONDS").ok().and_then(|s| s.parse().ok()).unwrap_or(15);
         let started = Instant::now();
         let pipe = match open_pipe(DISCORD_PIPE) {
             Ok(p) => p,
@@ -1066,9 +1066,18 @@ mod tests {
             Err(e) => println!("Poignée de main en {:?} : {e:?}", started.elapsed()),
             Ok(mut client) => {
                 println!("Connecté en {:?}", started.elapsed());
-                let a = activity(Some(&hades()), unix_now(), false, true);
-                println!("Activité : {:?}", client.set_activity(std::process::id(), Some(&a)));
-                std::thread::sleep(Duration::from_secs(15));
+                let steam = "https://cdn.cloudflare.steamstatic.com/steam/apps/1145360/library_600x900_2x.jpg";
+                let retro = "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Mario%20World%20%28USA%29.png";
+                let samples = [
+                    Shown { cover: Some(steam.into()), ..plain("Hades", Platform::Steam) },
+                    Shown { cover: Some(retro.into()), console: Some("Super Nintendo"), ..plain("Super Mario World", Platform::Emulation) },
+                    plain("Jeu sans jaquette", Platform::Other),
+                ];
+                for shown in &samples {
+                    let a = activity(Some(shown), unix_now(), false, true);
+                    println!("{} : {:?}", shown.title, client.set_activity(std::process::id(), Some(&a)));
+                    std::thread::sleep(Duration::from_secs(seconds));
+                }
                 println!("Effacée : {:?}", client.set_activity(std::process::id(), None));
             }
         }
