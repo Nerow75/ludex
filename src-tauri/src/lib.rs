@@ -1934,7 +1934,7 @@ async fn showcase(app: AppHandle) -> Result<showcase::Showcase, String> {
     blocking(move || {
         let state = app.state::<AppState>();
         // Jeux Steam et GOG (succès déjà lus par le compte GOG, aucune requête de plus).
-        let games: Vec<Game> = lock(&state.games)?.iter().filter(|g| !g.hidden && g.achievements.is_some()).cloned().collect();
+        let games: Vec<Game> = lock(&state.games)?.iter().filter(|g| !g.hidden && achievement_marks::in_showcase(g)).cloned().collect();
         let unlocked: Vec<&Game> = games.iter().filter(|g| g.achievements.as_ref().is_some_and(|a| a.unlocked > 0)).collect();
         let appids: Vec<u32> = unlocked
             .iter()

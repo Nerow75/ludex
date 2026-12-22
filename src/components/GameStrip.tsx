@@ -841,7 +841,7 @@ export function GameStrip({
   const lifespan = lifespanStat(game);
 
   // Le journal a de quoi montrer dès qu'il y a une session, une capture ou un succès daté.
-  const journalData = (history?.length ?? 0) > 0 || (shots?.length ?? 0) > 0 || (achievements?.unlocked ?? 0) > 0;
+  const journalData = (history?.length ?? 0) > 0 || (shots?.length ?? 0) > 0 || (achievements !== null && achievements.store !== "manual" && achievements.unlocked > 0);
   // Ce que chaque onglet a à montrer : `null` pendant une lecture (onglet montré seulement s'il est retenu).
   const has: Record<Tab, boolean | null> = {
     overview: true,

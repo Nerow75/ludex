@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { rarityStore } from "../lib/achievements";
 import { hoursLeft, outlookOf, planOf, trophySites } from "../lib/advice";
 import {
   achievementGuides,
@@ -120,7 +121,7 @@ function GuideHeader({ game, list, marks }: { game: Game; list: Achievement[]; m
       <p className="achs__note">{p.left === 0 ? text.done : text.left(p.left)}</p>
       {p.left > 0 && outlook.level && outlook.rarest !== null && (
         <p className="achs__outlook">
-          <strong>{text.outlook[outlook.level]}</strong> · {text.outlookWhy(formatPercent(outlook.rarest))}
+          <strong>{text.outlook[outlook.level]}</strong> · {text.outlookWhy(formatPercent(outlook.rarest), rarityStore(list[0].store))}
         </p>
       )}
       {p.left > 0 && facts.length > 0 && <p className="achs__note">{facts.join(" · ")}</p>}
@@ -221,6 +222,7 @@ export function AchievementList({ game, expanded = false }: { game: Game; expand
   const empty = ready && list.length > 0 && rows.length === 0 ? (mode === "todo" ? text.noTodo : text.done) : null;
   const listed = list.some((a) => !isGoal(a));
   const origin = !expanded || !manual || !ready ? null : !listed ? text.manualNone : game.platform === "steam" ? text.manualSteam : text.manualList(PLATFORM_LABEL[game.platform]);
+  const guidesPanel = load.state !== "loading" && <GuidesPanel game={game} load={guides} onError={setNotice} />;
   const row = (a: Achievement) => (
     <AchievementRow key={a.apiName} a={a} mark={marks[a.apiName]} todo={todo.has(a.apiName)} showTodo={guideMode} steamGuides={steamGuides} actions={actionsFor(a)} />
   );
@@ -260,7 +262,7 @@ export function AchievementList({ game, expanded = false }: { game: Game; expand
           )}
         </div>
       )}
-      {guideMode && load.state !== "loading" && <GuidesPanel game={game} load={guides} onError={setNotice} />}
+      {guideMode && mode !== "plan" && guidesPanel}
       {notice && <p className="achs__note achs__note--warn" role="status">{notice}</p>}
       {empty && <p className="achs__note">{empty}</p>}
       {open && rows.length > 0 && mode !== "plan" && (
@@ -282,6 +284,7 @@ export function AchievementList({ game, expanded = false }: { game: Game; expand
           ))}
         </div>
       )}
+      {guideMode && mode === "plan" && guidesPanel}
     </div>
   );
 }

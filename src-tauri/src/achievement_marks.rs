@@ -130,6 +130,10 @@ fn by_hand(game: &Game) -> bool {
     game.achievements.as_ref().is_none_or(|a| a.store == AchievementStore::Manual)
 }
 
+pub fn in_showcase(game: &Game) -> bool {
+    game.achievements.as_ref().is_some_and(|a| a.store != AchievementStore::Manual || a.manual.iter().any(|a| !a.api_name.starts_with(GOAL_PREFIX)))
+}
+
 fn compose(data: &UserData, game: &Game, items: &[Item]) -> Vec<Achievement> {
     let goals = data.achievement_goals.get(&game.id).map_or(&[][..], Vec::as_slice);
     build(lists::source_of(game).unwrap_or(0), items, goals, data.achievement_marks.get(&game.id))
@@ -427,6 +431,7 @@ mod tests {
         apply(&mut games, &data);
         assert_eq!(games[0].achievements.as_ref().map(|a| (a.store, a.unlocked)), Some((AchievementStore::Steam, 3)));
         assert_eq!(games[1].achievements.as_ref().map(|a| (a.store, a.unlocked)), Some((AchievementStore::Manual, 1)));
+        assert_eq!(games.each_ref().map(in_showcase), [true, false], "des objectifs perso seuls ne font pas un jeu à 100 %");
         data.set_achievement_marks(&games[1].id.clone(), Marks::new());
         apply(&mut games, &data);
         assert_eq!(games[1].achievements, None);

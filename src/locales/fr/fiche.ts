@@ -240,7 +240,7 @@ export default {
       hard: "100 % exigeant",
       extreme: "100 % très exigeant",
     },
-    outlookWhy: (percent: string) => `au mieux ${percent} des joueurs Steam ou GOG ont tout`,
+    outlookWhy: (percent: string, store: string) => `au mieux ${percent} des joueurs ${store} ont tout`,
     hoursLeft: (hours: number) => `encore ${frNum(hours)} h environ, d'après HowLongToBeat et ton temps de jeu`,
     missableCount: (n: number) => (n > 1 ? `${frNum(n)} succès peut-être ratables` : "1 succès peut-être ratable"),
     onlineCount: (n: number) => (n > 1 ? `${frNum(n)} succès en ligne` : "1 succès en ligne"),

@@ -238,7 +238,7 @@ export default {
       hard: "Demanding 100%",
       extreme: "Very demanding 100%",
     },
-    outlookWhy: (percent: string) => `at best ${percent} of Steam or GOG players have everything`,
+    outlookWhy: (percent: string, store: string) => `at best ${percent} of ${store} players have everything`,
     hoursLeft: (hours: number) => `about ${enNum(hours)}h to go, based on HowLongToBeat and your playtime`,
     missableCount: (n: number) => (n > 1 ? `${enNum(n)} achievements possibly missable` : "1 achievement possibly missable"),
     onlineCount: (n: number) => (n > 1 ? `${enNum(n)} online achievements` : "1 online achievement"),
