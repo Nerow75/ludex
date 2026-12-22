@@ -212,6 +212,9 @@ pub struct Game {
     pub version: Option<String>,
     #[serde(serialize_with = "count")]
     pub builds: Vec<versions::Build>,
+    pub link: Option<String>,
+    pub separate: bool,
+    pub preferred: bool,
 }
 
 fn count<S: serde::Serializer>(builds: &[versions::Build], s: S) -> Result<S::Ok, S::Error> {
@@ -383,6 +386,9 @@ impl Game {
             emulation: None,
             version: None,
             builds: Vec::new(),
+            link: None,
+            separate: false,
+            preferred: false,
         }
     }
 

@@ -438,6 +438,12 @@ fn sanitize(mut data: UserData) -> UserData {
         .map(|(id, list)| (id, crate::store::clean_todo(&list)))
         .filter(|(_, list)| !list.is_empty())
         .collect();
+    data.versions = std::mem::take(&mut data.versions)
+        .into_iter()
+        .filter(|(id, _)| valid_id(id))
+        .map(|(id, pref)| (id, pref.clean()))
+        .filter(|(_, pref)| !pref.is_empty())
+        .collect();
     data.wishlist = crate::wishlist::clean(std::mem::take(&mut data.wishlist));
     let mut ids: BTreeSet<String> = BTreeSet::new();
     data.manual = std::mem::take(&mut data.manual)
@@ -564,6 +570,7 @@ pub fn combine(current: &UserData, incoming: UserData, mode: Mode, seed: u64) ->
             fill(&mut out.status, incoming.status);
             fill(&mut out.notes, incoming.notes);
             fill(&mut out.launch_args, incoming.launch_args);
+            fill(&mut out.versions, incoming.versions);
             for (id, list) in incoming.achievement_todo {
                 let mine = out.achievement_todo.entry(id).or_default();
                 mine.extend(list);
@@ -1201,6 +1208,25 @@ mod tests {
         assert!(valid_collection_id(&d.collections[1].id));
         assert_eq!(d.settings.quick_shortcut, crate::quick::DEFAULT_SHORTCUT);
         assert_eq!(e.sessions, [session("steam:730", 5, 60)]);
+    }
+
+    #[test]
+    fn version_choices_follow_the_export_and_this_pc_wins() {
+        use crate::store::VersionPref;
+        let separate = VersionPref { separate: true, ..VersionPref::default() };
+        let preferred = VersionPref { preferred: true, ..VersionPref::default() };
+        let mut here = UserData::default();
+        here.versions.insert("steam:1".into(), separate.clone());
+        let mut there = UserData::default();
+        there.versions.insert("steam:1".into(), preferred.clone());
+        there.versions.insert("epic:a".into(), preferred.clone());
+        there.versions.insert("gog:1".into(), VersionPref { link: Some("C:\\x".into()), ..VersionPref::default() });
+        there.versions.insert("bad\n".into(), preferred.clone());
+        let there = sanitize(there);
+        assert_eq!(there.versions.len(), 2);
+        let merged = combine(&here, there.clone(), Mode::Merge, 0);
+        assert_eq!((&merged.versions["steam:1"], &merged.versions["epic:a"]), (&separate, &preferred));
+        assert_eq!(combine(&here, there.clone(), Mode::Replace, 0).versions, there.versions);
     }
 
     #[test]

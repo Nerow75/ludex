@@ -62,6 +62,48 @@ pub struct UserData {
     pub moved_ids: BTreeMap<String, String>,
     #[serde(deserialize_with = "todo_lists", skip_serializing_if = "BTreeMap::is_empty")]
     pub achievement_todo: BTreeMap<String, Vec<String>>,
+    #[serde(deserialize_with = "version_prefs", skip_serializing_if = "BTreeMap::is_empty")]
+    pub versions: BTreeMap<String, VersionPref>,
+}
+
+#[derive(Debug, Clone, Default, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(default)]
+pub struct VersionPref {
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub link: Option<String>,
+    #[serde(skip_serializing_if = "std::ops::Not::not")]
+    pub separate: bool,
+    #[serde(skip_serializing_if = "std::ops::Not::not")]
+    pub preferred: bool,
+}
+
+const MAX_LINK: usize = 32;
+
+impl VersionPref {
+    pub fn clean(mut self) -> Self {
+        self.link = self.link.filter(|l| valid_link(l));
+        self
+    }
+
+    pub fn is_empty(&self) -> bool {
+        *self == Self::default()
+    }
+}
+
+pub fn valid_link(link: &str) -> bool {
+    link.len() <= MAX_LINK
+        && link.strip_prefix("v-").is_some_and(|r| !r.is_empty() && r.bytes().all(|b| b.is_ascii_lowercase() || b.is_ascii_digit()))
+}
+
+fn version_prefs<'de, D: Deserializer<'de>>(d: D) -> Result<BTreeMap<String, VersionPref>, D::Error> {
+    let raw = BTreeMap::<String, serde_json::Value>::deserialize(d)?;
+    Ok(raw
+        .into_iter()
+        .filter_map(|(id, v)| {
+            let pref = serde_json::from_value::<VersionPref>(v).ok()?.clean();
+            (!pref.is_empty()).then_some((id, pref))
+        })
+        .collect())
 }
 
 pub fn clean_todo(list: &[String]) -> Vec<String> {
@@ -366,7 +408,8 @@ impl UserData {
             && self.notes.is_empty()
             && self.collections.is_empty()
             && self.wishlist.is_empty()
-            && self.moved_ids.is_empty())
+            && self.moved_ids.is_empty()
+            && self.versions.is_empty())
     }
 
     pub fn set_favorite(&mut self, id: &str, value: bool) {
@@ -505,6 +548,14 @@ impl UserData {
         }
     }
 
+    pub fn set_version(&mut self, id: &str, pref: VersionPref) {
+        if pref.is_empty() {
+            self.versions.remove(id);
+        } else {
+            self.versions.insert(id.to_string(), pref);
+        }
+    }
+
     /// Options de lancement d'un jeu, déjà validées. `None` : options effacées.
     pub fn set_launch_args(&mut self, id: &str, args: Option<String>) {
         match args {
@@ -627,6 +678,10 @@ impl UserData {
         game.status = self.status.get(&game.id).copied();
         game.note = self.notes.get(&game.id).cloned();
         game.aliases = self.aliases.get(&game.id).cloned().unwrap_or_default();
+        let version = self.versions.get(&game.id).cloned().unwrap_or_default();
+        game.link = version.link;
+        game.separate = version.separate;
+        game.preferred = version.preferred;
         // Options gardées même si le launcher les refuse aujourd'hui (Galaxy installé depuis),
         // mais ni montrées ni utilisées tant qu'il les refuse.
         game.launch_args_refusal = crate::launch_args::refusal(game).map(String::from);
@@ -828,6 +883,45 @@ mod tests {
         let mut other = game("440", false);
         data.apply(&mut other);
         assert_eq!(other.playtime_minutes, None);
+    }
+
+    #[test]
+    fn grouping_versions_never_touches_the_other_data() {
+        let mut data = UserData::default();
+        data.set_favorite("epic:Min", true);
+        data.set_status("steam:1145360", Some(Status::Done));
+        data.set_note("epic:Min", Some("save Epic".into()));
+        data.add_playtime("epic:Min", 7200);
+        let before = serde_json::to_value(&data).unwrap();
+        assert!(before.get("versions").is_none());
+
+        let link = VersionPref { link: Some("v-abc".into()), ..VersionPref::default() };
+        data.set_version("epic:Min", VersionPref { preferred: true, ..link.clone() });
+        data.set_version("steam:1145360", link);
+        let mut game = Game::new(Platform::Epic, "Min", "Hades", Launch::Uri(String::new()));
+        data.apply(&mut game);
+        assert_eq!((game.link.as_deref(), game.separate, game.preferred), (Some("v-abc"), false, true));
+        assert_eq!(game.playtime_minutes, Some(120));
+
+        let mut grouped = serde_json::to_value(&data).unwrap();
+        grouped.as_object_mut().unwrap().remove("versions");
+        assert_eq!(grouped, before);
+
+        data.set_version("epic:Min", VersionPref::default());
+        data.set_version("steam:1145360", VersionPref::default());
+        assert_eq!(serde_json::to_value(&data).unwrap(), before);
+    }
+
+    #[test]
+    fn unreadable_version_choices_are_ignored_alone() {
+        let data: UserData = serde_json::from_str(
+            r#"{"favorites":["steam:1"],"versions":{"steam:1":{"link":"v-ok1"},"steam:2":{"link":"../x","separate":true},"steam:3":{"link":"V-NON"},"steam:4":12,"steam:5":{"preferred":true,"later":1}}}"#,
+        )
+        .unwrap();
+        assert!(data.favorites.contains("steam:1"));
+        assert_eq!(data.versions.keys().collect::<Vec<_>>(), ["steam:1", "steam:2", "steam:5"]);
+        assert_eq!(data.versions["steam:2"], VersionPref { separate: true, ..VersionPref::default() });
+        assert!(!valid_link("v-") && !valid_link(&format!("v-{}", "a".repeat(40))));
     }
 
     #[test]

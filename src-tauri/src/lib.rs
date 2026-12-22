@@ -67,7 +67,7 @@ mod wishlist;
 mod workshop;
 
 use library::{manual, Game, Launch, Platform, PlaytimeSource, ScanResult};
-use serde::Serialize;
+use serde::{Deserialize, Serialize};
 use session::{Phase, Tracker};
 use std::path::{Path, PathBuf};
 use std::sync::atomic::{AtomicBool, AtomicUsize, Ordering};
@@ -1996,6 +1996,39 @@ fn set_status(state: State<'_, AppState>, id: String, status: Option<collections
     update_data(&state, &id, |data, game| data.set_status(&game.id, status))
 }
 
+#[derive(Clone, Deserialize)]
+struct VersionChange {
+    id: String,
+    link: Option<String>,
+    separate: bool,
+    preferred: bool,
+}
+
+const MAX_VERSION_CHANGES: usize = 200;
+
+#[tauri::command]
+fn set_versions(state: State<'_, AppState>, changes: Vec<VersionChange>) -> Result<(), String> {
+    if changes.len() > MAX_VERSION_CHANGES || changes.iter().any(|c| c.link.as_deref().is_some_and(|l| !store::valid_link(l))) {
+        return Err(tr!("Regroupement refusé : demande illisible.", "Grouping refused: unreadable request."));
+    }
+    for change in &changes {
+        find_game(&state, &change.id)?;
+    }
+    let mut data = lock(&state.data)?;
+    let before = data.versions.clone();
+    for VersionChange { id, link, separate, preferred } in changes.iter().cloned() {
+        data.set_version(&id, store::VersionPref { link, separate, preferred });
+    }
+    if let Err(e) = data.save(&state.data_path) {
+        data.versions = before;
+        return Err(e);
+    }
+    for game in lock(&state.games)?.iter_mut().filter(|g| changes.iter().any(|c| c.id == g.id)) {
+        data.apply(game);
+    }
+    Ok(())
+}
+
 /// Note perso d'un jeu, nettoyée ici ; renvoie la note enregistrée (`None` : effacée).
 #[tauri::command]
 fn set_note(state: State<'_, AppState>, id: String, note: String) -> Result<Option<String>, String> {
@@ -3215,6 +3248,7 @@ pub fn run() {
             set_auto_saves,
             saves_overview,
             set_status,
+            set_versions,
             set_note,
             set_launch_args,
             set_aliases,
