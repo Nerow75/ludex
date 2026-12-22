@@ -39,6 +39,7 @@ Toutes les requêtes partent directement de ton PC vers le service, en HTTPS, sa
 | Hôte et adresse | Quand | Envoyé |
 | --- | --- | --- |
 | `store.steampowered.com/api/storesearch` | Après un scan, pour chaque jeu hors Steam sans jaquette | Titre du jeu, langue, pays `FR` |
+| `store.steampowered.com/api/storesearch` | À l'ouverture de « Pas installés », pour chaque jeu Ubisoft ou Amazon Games possédé dont l'image n'est pas connue (80 au plus à la fois, chaque titre gardé) | Titre du jeu, langue, pays `FR` |
 | `store.steampowered.com/api/storesearch` | Quand tu cherches un jeu dans la liste de souhaits | Le texte tapé (une ligne, 100 caractères au plus), langue, pays `FR` |
 | `store.steampowered.com/api/appdetails` | À l'ouverture de l'onglet Aperçu d'un jeu (configuration requise, gardée 30 jours) | Numéro Steam du jeu (appid), langue |
 | `store.steampowered.com/api/appdetails` | Une fois par jour au plus (prix de la liste de souhaits) | Numéros Steam des jeux de la liste, pays `fr` |
@@ -52,7 +53,7 @@ Toutes les requêtes partent directement de ton PC vers le service, en HTTPS, sa
 
 | Hôte | Quand | Envoyé |
 | --- | --- | --- |
-| `displaycatalog.mp.microsoft.com` | Après un scan, pour un jeu sans jaquette introuvable sur Steam | Titre du jeu, puis numéro du produit trouvé ; marché `FR`, langue `fr-fr` |
+| `displaycatalog.mp.microsoft.com` | Après un scan ou à l'ouverture de « Pas installés », pour un jeu sans image introuvable sur Steam | Titre du jeu, puis numéro du produit trouvé ; marché `FR`, langue `fr-fr` |
 
 ### Jeux gratuits d'Epic (sans compte)
 
@@ -84,6 +85,10 @@ Seulement si tu connectes ces comptes dans Paramètres > Comptes, pour la sectio
 | `catalog-public-service-prod06.ol.epicgames.com` | Fiches des jeux possédés (titre, type, plateforme, image), gardées 30 jours | Numéros de catalogue des jeux ; le jeton d'accès d'Epic |
 
 Ludex ne télécharge rien pour Epic : « Installer dans Epic » ouvre le launcher Epic de ton PC sur le jeu.
+
+### Jeux Ubisoft, Amazon Games et itch.io pas installés (sans compte)
+
+La section « Pas installés » lit en lecture seule la liste que l'appli garde déjà sur ton PC : cache d'Ubisoft Connect (jeux et numéros possédés seulement, jamais les clés d'activation que ce fichier peut contenir), bases locales d'Amazon Games et d'itch.io. Quand Ubisoft Connect chiffre son cache pour ton compte Windows, Ludex le déchiffre en mémoire et ne garde ni la clé ni le contenu. Rien n'est envoyé à ces boutiques ; seuls les titres sans image sont cherchés sur Steam puis sur le Microsoft Store (tableaux plus haut), jamais ceux d'itch.io.
 
 ### Clé Web API Steam facultative (absente par défaut)
 

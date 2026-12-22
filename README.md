@@ -51,7 +51,7 @@ Ludex réunit dans une seule bibliothèque les jeux installés sur ton PC Window
 - Stockage : place des jeux par disque et jeux à désinstaller.
 - Liste de souhaits Steam avec alertes de promo, sans compte.
 - Jeux gratuits de la semaine sur l'Epic Games Store (en cours et à venir), avec une notification à chaque nouvelle fournée ; Ludex ne récupère jamais le jeu à ta place.
-- « Pas installés » : jeux possédés qui ne sont pas sur ce PC. Steam sans compte (jeux déjà lancés sur ton compte, ou tous avec une clé Web API facultative), GOG et Epic Games par des comptes facultatifs ; installation par Steam, par l'installeur officiel de GOG ou par le launcher Epic qu'ouvre Ludex.
+- « Pas installés » : jeux possédés qui ne sont pas sur ce PC. Steam sans compte (jeux déjà lancés sur ton compte, ou tous avec une clé Web API facultative), GOG et Epic Games par des comptes facultatifs, Ubisoft, Amazon Games et itch.io d'après la liste que leur appli garde sur ce PC ; installation par l'appli de la boutique qu'ouvre Ludex, ou par l'installeur officiel de GOG. EA, Battle.net et Xbox ne sont pas couverts.
 - Thèmes sombre, clair, noir OLED et contraste élevé, cinq couleurs d'accent, interface en français et en anglais.
 
 <table>

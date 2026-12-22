@@ -39,6 +39,7 @@ Every request goes straight from your PC to the service, over HTTPS, without coo
 | Host and address | When | Sent |
 | --- | --- | --- |
 | `store.steampowered.com/api/storesearch` | After a scan, for each non-Steam game without a cover | Game title, language, country `FR` |
+| `store.steampowered.com/api/storesearch` | When "Not installed" opens, for each owned Ubisoft or Amazon Games title whose image isn't known (80 at most at a time, each title kept) | Game title, language, country `FR` |
 | `store.steampowered.com/api/storesearch` | When you search for a game in the wishlist | The text you typed (one line, 100 characters at most), language, country `FR` |
 | `store.steampowered.com/api/appdetails` | When a game's Overview tab opens (system requirements, kept 30 days) | The game's Steam number (appid), language |
 | `store.steampowered.com/api/appdetails` | At most once a day (wishlist prices) | Steam numbers of the wishlist games, country `fr` |
@@ -52,7 +53,7 @@ Every request goes straight from your PC to the service, over HTTPS, without coo
 
 | Host | When | Sent |
 | --- | --- | --- |
-| `displaycatalog.mp.microsoft.com` | After a scan, for a game without a cover that isn't on Steam | Game title, then the number of the product found; market `FR`, language `fr-fr` |
+| `displaycatalog.mp.microsoft.com` | After a scan or when "Not installed" opens, for a game without an image that isn't on Steam | Game title, then the number of the product found; market `FR`, language `fr-fr` |
 
 ### Epic free games (no account)
 
@@ -84,6 +85,10 @@ Only if you connect these accounts in Settings > Accounts, for the "Not installe
 | `catalog-public-service-prod06.ol.epicgames.com` | Owned game details (title, type, platform, image), kept 30 days | Catalog numbers of the games; Epic's access token |
 
 Ludex downloads nothing for Epic: "Install in Epic" opens the Epic launcher on your PC on the game.
+
+### Ubisoft, Amazon Games and itch.io games that aren't installed (no account)
+
+The "Not installed" section reads, read only, the list the app already keeps on your PC: the Ubisoft Connect cache (games and owned numbers only, never the activation keys that file may hold), the local databases of Amazon Games and itch.io. When Ubisoft Connect encrypts its cache for your Windows account, Ludex decrypts it in memory and keeps neither the key nor the content. Nothing is sent to these stores; only titles without an image are searched on Steam, then on the Microsoft Store (tables above), never those of itch.io.
 
 ### Optional Steam Web API key (none by default)
 
