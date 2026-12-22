@@ -37,6 +37,7 @@ mod minecraft;
 mod modpacks;
 mod moonlight;
 mod nexon;
+mod online;
 mod plarium;
 mod riot;
 mod rockstar;

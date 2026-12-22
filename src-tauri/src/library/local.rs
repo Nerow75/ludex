@@ -10,7 +10,7 @@
 
 use super::folders::{self, Content};
 use super::versions::{self, Build};
-use super::{art_url, engines, Game, Launch, LocalArt, Platform};
+use super::{art_url, engines, online, Game, Launch, LocalArt, Platform};
 use std::collections::HashSet;
 use std::fs;
 use std::path::{Path, PathBuf};
@@ -623,8 +623,10 @@ pub fn scan() -> Result<Option<Vec<Game>>, String> {
     let mut games = known_launchers();
     let chosen = found().chosen;
     let is_chosen = |dir: &Path| chosen.games.iter().any(|d| same_dir(d, dir)) && !folders::chosen().iter().any(|root| same_dir(root, dir));
+    let online: Vec<(PathBuf, Game)> = online::scan().into_iter().filter(|(dir, _)| !chosen.games.iter().any(|d| online::overlaps(d, dir))).collect();
+    let is_online = |dir: &Path| online.iter().any(|(known, _)| online::overlaps(known, dir));
     let mut built = Vec::new();
-    for dir in candidates().iter().filter(|d| kind(d) == Kind::Other) {
+    for dir in candidates().iter().filter(|d| kind(d) == Kind::Other && !is_online(d)) {
         // Dossier d'un émulateur (source « Émulation ») : ses jeux sont les ROMs, pas lui.
         if super::emulation::is_emulator_dir(dir) {
             let folder = dir.file_name().map(|n| n.to_string_lossy().into_owned()).unwrap_or_default();
@@ -647,6 +649,7 @@ pub fn scan() -> Result<Option<Vec<Game>>, String> {
     for library in &chosen.libraries {
         built.extend(chosen.files.iter().filter(|f| f.parent() == Some(library.as_path())).filter_map(|f| folders::single_file(library, f)));
     }
+    games.extend(online.into_iter().map(|(_, game)| game));
     games.extend(folders::group(built));
     let games = merge_titles(games);
     Ok(Some(games))
