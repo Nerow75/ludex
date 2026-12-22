@@ -9,6 +9,16 @@ export default {
   title: "Settings",
   loading: "Loading settings…",
   cancel: "Cancel",
+  pagesLabel: "Settings categories",
+  pages: {
+    look: "Appearance",
+    general: "General",
+    library: "Library",
+    accounts: "Accounts and Discord",
+    notifications: "Notifications",
+    data: "Saves and data",
+    about: "About",
+  },
 
   look: {
     title: "Appearance",

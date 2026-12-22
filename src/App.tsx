@@ -164,6 +164,7 @@ import CouchMode from "./components/CouchMode";
 import { LaunchScreen } from "./components/LaunchScreen";
 import { outsideLaunchScreen } from "./lib/launch";
 import { WindowControls } from "./components/WindowControls";
+import { rememberSettingsPage } from "./lib/settingsPages";
 import { formatNumber, t, useLang } from "./lib/i18n";
 import { genreLabel } from "./lib/format";
 
@@ -1309,9 +1310,10 @@ export default function App() {
   const sideItems = () => [...document.querySelectorAll<HTMLElement>(".side__item")];
   const inSidebar = () => !!document.activeElement?.closest(".side");
   const focusSidebar = () => sideItems().find((b) => b.getAttribute("aria-current") === "page")?.focus();
+  const navItems = () => [...(scrollRef.current?.querySelectorAll<HTMLElement>("[data-nav]") ?? [])].filter((el) => el.offsetParent !== null);
   const focusContent = () => {
     const s = live.current;
-    if (s.custom) scrollRef.current?.querySelector<HTMLElement>("[data-nav]")?.focus();
+    if (s.custom) navItems()[0]?.focus();
     else if (s.selected) focusCard(s.selected.id);
     else (document.activeElement as HTMLElement | null)?.blur(); // grille vide : la barre rend la main
   };
@@ -1356,7 +1358,7 @@ export default function App() {
       if (dir === "right") focusContent();
       else if (dir !== "left") stepSidebar(dir === "down" ? 1 : -1);
     } else if (live.current.custom) {
-      const items = [...(scrollRef.current?.querySelectorAll<HTMLElement>("[data-nav]") ?? [])];
+      const items = navItems();
       const current = document.activeElement as HTMLElement;
       const i = items.indexOf(current);
       // Écran en rangées (« Pour toi ») : l'élément voisin à l'écran ; à gauche du premier, la barre.
@@ -1648,7 +1650,7 @@ export default function App() {
   const launchedCard = launching ? cardOf(launching.id) : null;
   const launched = launchedCard && ficheOf(launchedCard);
   const journalGame = cardOf(journalGameId);
-  const sectionContext: SectionContext = { games, cards, partial: !!scan?.partial, playing: cardPlaying, openGame, play, showTag, showMood, showGenre, setStatus: changeStatus, journalGame, showWholeJournal: () => setJournalGameId(null), showUndo, openSettings: () => goTo(SETTINGS_ID) };
+  const sectionContext: SectionContext = { games, cards, partial: !!scan?.partial, playing: cardPlaying, openGame, play, showTag, showMood, showGenre, setStatus: changeStatus, journalGame, showWholeJournal: () => setJournalGameId(null), showUndo, openSettings: () => { rememberSettingsPage("accounts"); goTo(SETTINGS_ID); } };
   const changeStatusFilter = (f: StatusFilter) => {
     setStatusFilter(f);
     setOpen(false);

@@ -255,6 +255,9 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 - Pied (`.side__foot`) collant en bas, sur `--lx-bg` : quand la liste déborde (rail, groupes ouverts), elle défile dessous et Mode canapé et Paramètres restent visibles.
 - Fenêtre de moins de 900 px : rail forcé ; Ctrl+B ou le bouton l'ouvre par-dessus le contenu (`.is-float`, `--lx-elev-2`), fermée par Échap, un clic ailleurs, un choix ou la sortie du focus.
 
+### Paramètres
+- Pages à gauche (`.set__nav`, 232 px, collant, entrées `.set__tab` de 40 px comme la barre latérale), réglages à droite (760 px au plus) ; sous 1 100 px, les pages passent en ligne au-dessus. Groupes espacés de 32 px, titre 16 px, sans filet. Listes longues d'interrupteurs en deux colonnes (`.set__tiles`).
+
 ### Menus, toasts, états
 - **Menu contextuel** (`.cmenu`) : surface levée, filet, rayon m, `--lx-elev-2` ; entrées 32 px à rayon `inner`.
 - **Dialogue** (`.report`) : voile du fond à 72 %, boîte de 600 px au plus sur `--lx-surface`, filet, rayon l, `--lx-elev-3` ; titre 18 px et fermeture en haut, un seul bouton d'accent.

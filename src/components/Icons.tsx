@@ -180,3 +180,15 @@ export const ExternalIcon = () => (
 export const MoveIcon = () => (
   <svg {...base}><path d="M4 15h16v4.5H4zM17 17.25h.01M5 9.5h11m-3.5-3.5L16 9.5 12.5 13" /></svg>
 );
+export const PaletteIcon = () => (
+  <svg {...base}><path d="M12 3.5a8.5 8.5 0 1 0 0 17c1.2 0 1.8-.8 1.8-1.7 0-1.3-1-1.6-1-2.7 0-.8.7-1.4 1.6-1.4h2.1a4 4 0 0 0 4-4C20.5 6.7 16.7 3.5 12 3.5zM7.5 12v.01M9.5 8v.01M14.5 8v.01" /></svg>
+);
+export const UserIcon = () => (
+  <svg {...base}><circle cx="12" cy="8.5" r="3.8" /><path d="M4.5 20c.8-3.7 3.8-5.7 7.5-5.7s6.7 2 7.5 5.7" /></svg>
+);
+export const BellIcon = () => (
+  <svg {...base}><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 1.5h-15zM10 20.5h4" /></svg>
+);
+export const InfoIcon = () => (
+  <svg {...base}><circle cx="12" cy="12" r="8.5" /><path d="M12 11v5M12 8v.01" /></svg>
+);

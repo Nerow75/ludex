@@ -9,6 +9,16 @@ export default {
   title: "Paramètres",
   loading: "Lecture des réglages…",
   cancel: "Annuler",
+  pagesLabel: "Catégories des paramètres",
+  pages: {
+    look: "Apparence",
+    general: "Général",
+    library: "Bibliothèque",
+    accounts: "Comptes et Discord",
+    notifications: "Notifications",
+    data: "Sauvegardes et données",
+    about: "À propos",
+  },
 
   look: {
     title: "Apparence",

@@ -54,13 +54,14 @@ import {
 } from "../lib/api";
 import { activeCustomTheme, applyAccent, applyCustomTheme, applyTheme, hasOwnAccent } from "../lib/theme";
 import { CustomThemes } from "./CustomThemes";
-import { CheckIcon } from "./Icons";
+import { BellIcon, CheckIcon, GridIcon, InfoIcon, PaletteIcon, SaveIcon, SlidersIcon, UserIcon } from "./Icons";
 import { NOTIFICATION_ROWS } from "../lib/notifications";
 import { discordHelp } from "../lib/discord";
 import { DiagnosticPanel } from "./DiagnosticPanel";
 import { DataCopies } from "./DataCopies";
 import { DataPlace } from "./DataPlace";
 import { PlayniteImport } from "./PlayniteImport";
+import { knownSettingsPage, rememberSettingsPage, type SettingsPage } from "../lib/settingsPages";
 import { previewOrigin, summaryText } from "../lib/transfer";
 import { LANGUAGE_SETTINGS, t, type LanguageSetting } from "../lib/i18n";
 
@@ -84,6 +85,16 @@ interface Props {
   onReport: () => void;
   onToast: (toast: { title: string; detail?: string; error?: boolean }) => void;
 }
+
+const SETTINGS_PAGES: readonly { id: SettingsPage; icon: () => ReactNode }[] = [
+  { id: "look", icon: PaletteIcon },
+  { id: "general", icon: SlidersIcon },
+  { id: "library", icon: GridIcon },
+  { id: "accounts", icon: UserIcon },
+  { id: "notifications", icon: BellIcon },
+  { id: "data", icon: SaveIcon },
+  { id: "about", icon: InfoIcon },
+];
 
 const DEFAULT_SHORTCUT = "Alt+Space";
 /** Services en ligne listés dans « À propos », dans cet ordre (textes dans `settings.about.services`). */
@@ -127,6 +138,13 @@ export function Switch({ label, icon, detail, checked, disabled, onChange }: { l
 export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, update, onInstallUpdate, onImported, onReport, onAddGames, onToast }: Props) {
   const [info, setInfo] = useState<SettingsInfo | null>(null);
   const [error, setError] = useState<string | null>(null);
+  const [page, setPage] = useState<SettingsPage>(knownSettingsPage);
+  const top = useRef<HTMLElement>(null);
+  const choosePage = (next: SettingsPage) => {
+    setPage(next);
+    rememberSettingsPage(next);
+    top.current?.closest(".scroll")?.scrollTo({ top: 0 });
+  };
   // Saisie du raccourci : `null` hors saisie, sinon les modificateurs tenus.
   const [capture, setCapture] = useState<string | null>(null);
   const [shortcutMsg, setShortcutMsg] = useState<{ text: string; error: boolean } | null>(null);
@@ -389,7 +407,7 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, upd
   const customTheme = info ? activeCustomTheme(info) : null;
 
   return (
-    <section className="set" aria-label={tx.title}>
+    <section className="set" aria-label={tx.title} data-nav-2d ref={top}>
       <div className="bar">
         <h2>{tx.title}</h2>
         <button type="button" className="btn-ghost set__small" data-nav onClick={onReport}>{tx.report.title}</button>
@@ -398,8 +416,17 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, upd
       {!info ? (
         <p className="set__note">{tx.loading}</p>
       ) : (
-        <>
-          <section className="set__group" aria-labelledby="set-look">
+        <div className="set__body">
+          <nav className="set__nav" aria-label={tx.pagesLabel}>
+            {SETTINGS_PAGES.map(({ id, icon }) => (
+              <button key={id} type="button" className="set__tab" data-nav aria-current={page === id ? "page" : undefined} onClick={() => choosePage(id)}>
+                {icon()}
+                <span>{tx.pages[id]}</span>
+              </button>
+            ))}
+          </nav>
+          <div className="set__page">
+          <section className="set__group" aria-labelledby="set-look" hidden={page !== "look"}>
             <h3 id="set-look">{tx.look.title}</h3>
             <div className="set__row set__row--stack">
               <span className="set__text">
@@ -489,7 +516,7 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, upd
             </div>
           </section>
 
-          <section className="set__group" aria-labelledby="set-quick">
+          <section className="set__group" aria-labelledby="set-quick" hidden={page !== "general"}>
             <h3 id="set-quick">{tx.quick.title}</h3>
             <div className="set__row">
               <span className="set__text">
@@ -522,7 +549,7 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, upd
             {shortcutMsg && <p className={`set__msg ${shortcutMsg.error ? "is-error" : ""}`} role="status">{shortcutMsg.text}</p>}
           </section>
 
-          <section className="set__group" aria-labelledby="set-start">
+          <section className="set__group" aria-labelledby="set-start" hidden={page !== "general"}>
             <h3 id="set-start">{tx.startup.title}</h3>
             <Switch
               label={tx.startup.launchAtStartup}
@@ -538,7 +565,7 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, upd
             />
           </section>
 
-          <section className="set__group" aria-labelledby="set-saves">
+          <section className="set__group" aria-labelledby="set-saves" hidden={page !== "data"}>
             <h3 id="set-saves">{tx.saves.title}</h3>
             <div className="set__row">
               <span className="set__text">
@@ -555,7 +582,7 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, upd
             />
           </section>
 
-          <section className="set__group" aria-labelledby="set-place">
+          <section className="set__group" aria-labelledby="set-place" hidden={page !== "data"}>
             <h3 id="set-place">{tx.storage.title}</h3>
             <p className="set__note">{tx.storage.note}</p>
             <DataPlace
@@ -568,7 +595,7 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, upd
             />
           </section>
 
-          <section className="set__group" aria-labelledby="set-notes">
+          <section className="set__group" aria-labelledby="set-notes" hidden={page !== "notifications"}>
             <h3 id="set-notes">{tx.notifications.title}</h3>
             <p className="set__note">{tx.notifications.note}</p>
             {info.notificationsBlocked && (
@@ -585,7 +612,7 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, upd
             ))}
           </section>
 
-          <section className="set__group" aria-labelledby="set-discord">
+          <section className="set__group" aria-labelledby="set-discord" hidden={page !== "accounts"}>
             <h3 id="set-discord">{tx.discord.title}</h3>
             <Switch
               label={tx.discord.show}
@@ -604,13 +631,13 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, upd
             )}
           </section>
 
-          <AccountsPanel onToast={(title) => onToast({ title })} />
+          {page === "accounts" && <AccountsPanel onToast={(title) => onToast({ title })} />}
 
-          <section className="set__group" aria-labelledby="set-sources">
+          <section className="set__group" aria-labelledby="set-sources" hidden={page !== "library"}>
             <h3 id="set-sources">{tx.sources.title}</h3>
             <p className="set__note">{tx.sources.note}</p>
             {sources.length === 0 && <p className="set__note">{tx.sources.reading}</p>}
-            {split.here.map(sourceSwitch)}
+            <div className="set__tiles">{split.here.map(sourceSwitch)}</div>
             {split.absent.length > 0 && (
               <details className="disk__list">
                 <summary data-nav>{tx.sources.absentCount(split.absent.length)}</summary>
@@ -619,11 +646,11 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, upd
             )}
           </section>
 
-          <GameFoldersPanel scan={scan} onScan={onScan} onToast={onToast} onMore={onAddGames} />
+          {page === "library" && <GameFoldersPanel scan={scan} onScan={onScan} onToast={onToast} onMore={onAddGames} />}
 
-          <EmulationPanel scan={scan} onScan={onScan} onToast={(title) => onToast({ title })} />
+          {page === "library" && <EmulationPanel scan={scan} onScan={onScan} onToast={(title) => onToast({ title })} />}
 
-          <section className="set__group" aria-labelledby="set-library">
+          <section className="set__group" aria-labelledby="set-library" hidden={page !== "library"}>
             <h3 id="set-library">{tx.library.title}</h3>
             <div className="set__row">
               <span className="set__text">
@@ -654,7 +681,7 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, upd
             </div>
           </section>
 
-          <section className="set__group" aria-labelledby="set-data">
+          <section className="set__group" aria-labelledby="set-data" hidden={page !== "data"}>
             <h3 id="set-data">{tx.data.title}</h3>
             <div className="set__row">
               <span className="set__text">
@@ -699,7 +726,7 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, upd
             <PlayniteImport onImported={onImported} onToast={onToast} />
           </section>
 
-          <section className="set__group" aria-labelledby="set-about">
+          <section className="set__group" aria-labelledby="set-about" hidden={page !== "about"}>
             <h3 id="set-about">{tx.about.title}</h3>
             <div className="set__row">
               <span className="set__text">
@@ -751,7 +778,7 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, upd
             <p className="set__note">{tx.about.notAffiliated}</p>
           </section>
 
-          <section className="set__group" aria-labelledby="set-diag">
+          <section className="set__group" aria-labelledby="set-diag" hidden={page !== "about"}>
             <h3 id="set-diag">{tx.diagSection.title}</h3>
             {showDiag ? (
               <DiagnosticPanel scan={scan} onScan={onScan} />
@@ -765,7 +792,8 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, upd
               </div>
             )}
           </section>
-        </>
+          </div>
+        </div>
       )}
     </section>
   );
