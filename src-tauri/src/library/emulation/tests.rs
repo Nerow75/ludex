@@ -280,6 +280,8 @@ fn reads_vita_ps4_and_xbox_360_folders() {
     let vita = sfo(&[("CATEGORY", "gd"), ("TITLE", "Gravity Rush"), ("TITLE_ID", "PCSF00024")]);
     let ps4 = sfo(&[("CATEGORY", "gd"), ("TITLE", "Bloodborne"), ("TITLE_ID", "CUSA00207")]);
     let patch = sfo(&[("CATEGORY", "gp"), ("TITLE", "Bloodborne"), ("TITLE_ID", "CUSA00207")]);
+    let mut disc = vec![0u8; 0x10020];
+    disc[0x10000..0x10014].copy_from_slice(b"MICROSOFT*XBOX*MEDIA");
     let root = tree("sony", &[
         ("Emus/Vita3K/Vita3K.exe", b""),
         ("Emus/Vita3K/portable/fs/ux0/app/PCSF00024/eboot.bin", b""),
@@ -291,6 +293,8 @@ fn reads_vita_ps4_and_xbox_360_folders() {
         ("PS4/CUSA00207-patch/sce_sys/param.sfo", &patch),
         ("Emus/Xenia/xenia_canary.exe", b""),
         ("Xbox 360/Blue Dragon/default.xex", b""),
+        ("Xbox 360/Fable II.iso", &disc),
+        ("Xbox 360/Film.iso", b"pas un jeu"),
     ]);
     let found = found_in(&root, &["Emus/Vita3K", "Emus/shadPS4", "Emus/Xenia"]);
     let installed = found.iter().find(|f| f.def.key == "vita3k").unwrap().rom_dirs[0].clone();
@@ -302,7 +306,8 @@ fn reads_vita_ps4_and_xbox_360_folders() {
     assert_eq!(bloodborne.title, "Bloodborne");
     assert!(launch(bloodborne).1[1].ends_with("eboot.bin"));
     assert!(launch(get("emu:xbox360-blue-dragon")).1[0].ends_with("default.xex"));
-    assert_eq!((games.len(), skipped.len()), (3, 1));
+    assert!(launch(get("emu:xbox360-fable-ii")).1[0].ends_with("Fable II.iso"));
+    assert_eq!((games.len(), skipped.len()), (4, 2));
     let _ = fs::remove_dir_all(root);
 }
 

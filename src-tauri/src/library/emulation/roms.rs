@@ -335,6 +335,13 @@ fn boot_sector(buf: &[u8]) -> Option<&'static str> {
 /// propre, sinon en-tête du disque, sinon dossier.
 fn file_system(file: &Path, ext: &str, hint: Option<&'static System>) -> Option<&'static System> {
     if let Some(s) = hint.filter(|s| s.takes(ext)) {
+        if s.id == "xbox360" && ext == "iso" {
+            return match disc_header(file) {
+                Disc::System("xbox") => Some(s),
+                Disc::System(id) => systems::find(id),
+                _ => None,
+            };
+        }
         return Some(s);
     }
     if let Some(s) = systems::by_ext(ext) {
