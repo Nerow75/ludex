@@ -108,7 +108,7 @@ import {
 import { collectionSections, MINE_GROUP, SECTIONS, worksWithoutGames, type Section, type SectionContext } from "./lib/sections";
 import { matchesRules, NO_RULES, rulesFromFilters, rulesSummary } from "./lib/smart";
 import { gameMenu, type MenuAction, type Point } from "./lib/contextMenu";
-import { awaitingGames, libraryToast, nextScan, welcomeReady } from "./lib/scan";
+import { awaitingGames, libraryToast, nextScan, splitSources, welcomeReady } from "./lib/scan";
 import { ContextMenu } from "./components/ContextMenu";
 import { ficheNext, GameStrip, type FicheEdit } from "./components/GameStrip";
 import { Sidebar, SIDEBAR_NARROW } from "./components/Sidebar";
@@ -1696,7 +1696,7 @@ export default function App() {
             {" "}
             {t.app.empty.next}
             <span className="empty__sources">
-              {scan.sources.map((s) => (
+              {splitSources(scan.sources).here.map((s) => (
                 <span key={s.platform}>{t.app.empty.source(PLATFORM_LABEL[s.platform], s.disabled ? t.app.empty.disabled : s.installed ? t.app.empty.count(s.count) : t.app.empty.notDetected)}</span>
               ))}
             </span>

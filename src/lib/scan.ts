@@ -1,6 +1,6 @@
 // Scan progressif du démarrage : premier affichage partiel (sources rapides), puis complément
 // (EA, Battle.net, « Autres ») annoncé par `library-changed`.
-import type { LibraryEvent, ScanResult } from "./api";
+import type { LibraryEvent, ScanResult, SourceReport } from "./api";
 import { t } from "./i18n";
 
 /** Scan à garder quand un nouveau arrive : un scan complet n'est jamais remplacé par un partiel
@@ -33,4 +33,9 @@ export function libraryToast({ added, removed, complement }: LibraryEvent): { ti
     return { title, detail: detail || undefined };
   }
   return removed.length ? { title: gone, detail: list(removed) } : null;
+}
+
+export function splitSources(sources: SourceReport[]): { here: SourceReport[]; absent: SourceReport[] } {
+  const isAbsent = (s: SourceReport) => !s.installed && !s.disabled && !s.error;
+  return { here: sources.filter((s) => !isAbsent(s)), absent: sources.filter(isAbsent) };
 }

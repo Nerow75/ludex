@@ -137,6 +137,8 @@ export function DiagnosticPanel({ scan, onScan }: Props) {
     return error ? <p className="set__msg is-error" role="alert">{error}</p> : <p className="set__note">{d.loading}</p>;
   }
   const count = problems(diag);
+  const absent = diag.sources.filter((s) => s.state === "absent");
+  const row = (s: DiagSource) => <SourceRow key={s.id} source={s} open={open.has(s.id)} onToggle={() => toggle(s.id)} />;
 
   return (
     <div className="diag">
@@ -161,10 +163,14 @@ export function DiagnosticPanel({ scan, onScan }: Props) {
       {showText && <textarea className="diag__text" readOnly value={diag.report} aria-label={d.report} onFocus={(e) => e.currentTarget.select()} />}
 
       <ul className="diag__srcs" aria-label={d.launchers}>
-        {diag.sources.map((s) => (
-          <SourceRow key={s.id} source={s} open={open.has(s.id)} onToggle={() => toggle(s.id)} />
-        ))}
+        {diag.sources.filter((s) => s.state !== "absent").map(row)}
       </ul>
+      {absent.length > 0 && (
+        <details className="disk__list">
+          <summary data-nav>{t.settings.sources.absentCount(absent.length)}</summary>
+          <ul className="diag__srcs" aria-label={d.launchers}>{absent.map(row)}</ul>
+        </details>
+      )}
 
       <h4 className="diag__title">{d.services}</h4>
       <ul className="diag__srcs" aria-label={d.services}>

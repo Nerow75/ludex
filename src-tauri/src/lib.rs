@@ -2303,6 +2303,17 @@ fn hide_quick(app: AppHandle) {
     quick::hide(&app);
 }
 
+const NEEDS_ADMIN: i32 = 740;
+
+fn start_as_admin(path: &Path, args: &[String]) -> Result<(), String> {
+    let command = footprint::Command { exe: path.to_path_buf(), args: launch_args::join(args) };
+    footprint::shell_start(&command).map_err(|e| match e {
+        footprint::ShellError::Canceled => tr!("Windows n'a pas reçu l'autorisation administrateur", "Windows didn't get administrator permission"),
+        footprint::ShellError::Failed(why) => why,
+        footprint::ShellError::NotWindows => tr!("Autorisation administrateur demandée", "Administrator permission required"),
+    })
+}
+
 /// Lance un jeu connu, démarre son suivi et note la date : commun au front et à la zone de
 /// notification. Renvoie l'heure du lancement (secondes Unix).
 fn launch<R: Runtime>(app: &AppHandle<R>, state: &AppState, id: &str) -> Result<u64, String> {
@@ -2325,6 +2336,7 @@ fn launch<R: Runtime>(app: &AppHandle<R>, state: &AppState, id: &str) -> Result<
             .current_dir(path.parent().unwrap_or(path))
             .spawn()
             .map(|child| Some(child.id()))
+            .or_else(|e| if e.raw_os_error() == Some(NEEDS_ADMIN) { start_as_admin(path, args).map(|()| None) } else { Err(e.to_string()) })
             .map_err(|e| tr!("Impossible de démarrer {} : {e}", "Couldn't start {}: {e}", path.display())),
     }?;
 

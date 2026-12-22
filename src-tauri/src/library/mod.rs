@@ -3,23 +3,36 @@
 
 mod achievements;
 mod amazon;
+mod arc;
 mod battlenet;
+mod bigfish;
 mod ea;
 pub mod emulation;
 mod epic;
+mod files;
+mod gamejolt;
 mod gog;
+mod heroic;
+mod hoyoplay;
+mod humble;
+mod indiegala;
 mod itch;
 mod kvbin;
+mod legacy;
 mod local;
 mod locations;
 pub use locations::{locations, Location};
 pub use local::exe_icon;
 pub mod manual;
+mod meta;
+mod minecraft;
+mod plarium;
 mod riot;
 mod rockstar;
 mod steam;
 mod ubisoft;
 pub(crate) mod vdf;
+mod wargaming;
 mod xbox;
 
 use serde::{Deserialize, Serialize};
@@ -41,6 +54,18 @@ pub enum Platform {
     Amazon,
     /// Appli itch (itch.io).
     Itch,
+    Heroic,
+    Minecraft,
+    Hoyoplay,
+    Wargaming,
+    Humble,
+    Indiegala,
+    Legacy,
+    Gamejolt,
+    Meta,
+    Bigfish,
+    Arc,
+    Plarium,
     /// Jeux d'émulateurs : ROMs lancées par un émulateur installé (`emulation/`).
     Emulation,
     /// Lanceurs tiers et jeux sans launcher, trouvés dans les dossiers de jeux.
@@ -71,6 +96,18 @@ impl Platform {
             Platform::Ea => "EA",
             Platform::Amazon => "Amazon Games",
             Platform::Itch => "itch.io",
+            Platform::Heroic => "Heroic",
+            Platform::Minecraft => "Minecraft",
+            Platform::Hoyoplay => "HoYoPlay",
+            Platform::Wargaming => "Wargaming",
+            Platform::Humble => "Humble App",
+            Platform::Indiegala => "IndieGala",
+            Platform::Legacy => "Legacy Games",
+            Platform::Gamejolt => "Game Jolt",
+            Platform::Meta => "Meta Quest Link",
+            Platform::Bigfish => "Big Fish Games",
+            Platform::Arc => "Arc",
+            Platform::Plarium => "Plarium Play",
             Platform::Emulation => tr_str!("Émulation", "Emulation"),
             Platform::Other => tr_str!("Dossiers de jeux (Autres)", "Game folders (Other)"),
         }
@@ -280,6 +317,18 @@ impl Game {
             Platform::Ea => "ea",
             Platform::Amazon => "amazon",
             Platform::Itch => "itch",
+            Platform::Heroic => "heroic",
+            Platform::Minecraft => "minecraft",
+            Platform::Hoyoplay => "hoyoplay",
+            Platform::Wargaming => "wargaming",
+            Platform::Humble => "humble",
+            Platform::Indiegala => "indiegala",
+            Platform::Legacy => "legacy",
+            Platform::Gamejolt => "gamejolt",
+            Platform::Meta => "meta",
+            Platform::Bigfish => "bigfish",
+            Platform::Arc => "arc",
+            Platform::Plarium => "plarium",
             Platform::Emulation => "emu",
             Platform::Other => "other",
         };
@@ -461,7 +510,7 @@ pub fn scan() -> ScanResult {
 
 /// Sources dans l'ordre de priorité : un jeu vu par deux launchers (même dossier) reste au premier.
 /// « Autres » passe en dernier : un dossier déjà lu par un launcher n'y est jamais repris.
-const SOURCES: [(Platform, SourceFn); 13] = [
+const SOURCES: [(Platform, SourceFn); 25] = [
     (Platform::Steam, steam::scan),
     (Platform::Epic, epic::scan),
     (Platform::Gog, gog::scan),
@@ -473,9 +522,25 @@ const SOURCES: [(Platform, SourceFn); 13] = [
     (Platform::Riot, riot::scan),
     (Platform::Amazon, amazon::scan),
     (Platform::Itch, itch::scan),
+    (Platform::Heroic, heroic::scan),
+    (Platform::Minecraft, minecraft::scan),
+    (Platform::Hoyoplay, hoyoplay::scan),
+    (Platform::Wargaming, wargaming::scan),
+    (Platform::Humble, humble::scan),
+    (Platform::Indiegala, indiegala::scan),
+    (Platform::Legacy, legacy::scan),
+    (Platform::Gamejolt, gamejolt::scan),
+    (Platform::Meta, meta::scan),
+    (Platform::Bigfish, bigfish::scan),
+    (Platform::Arc, arc::scan),
+    (Platform::Plarium, plarium::scan),
     (Platform::Emulation, emulation::scan),
     (Platform::Other, local::scan),
 ];
+
+pub fn platforms() -> impl Iterator<Item = Platform> {
+    SOURCES.iter().map(|&(platform, _)| platform)
+}
 
 /// Sources lentes, lues après le premier affichage au démarrage (`scan_fast` puis `finish`) :
 /// EA, Battle.net et « Autres » parcourent les dossiers de jeux de tous les disques

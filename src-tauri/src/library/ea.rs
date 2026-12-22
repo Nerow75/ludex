@@ -10,7 +10,7 @@ use std::fs;
 use std::path::Path;
 
 /// Blocs `<tag>…</tag>` successifs d'un XML simple.
-fn blocks<'a>(xml: &'a str, tag: &str) -> Vec<&'a str> {
+pub(super) fn blocks<'a>(xml: &'a str, tag: &str) -> Vec<&'a str> {
     let (open, close) = (format!("<{tag}"), format!("</{tag}>"));
     let mut out = Vec::new();
     let mut from = 0;
@@ -29,7 +29,7 @@ fn blocks<'a>(xml: &'a str, tag: &str) -> Vec<&'a str> {
 }
 
 /// Texte du premier `<tag>`, éventuellement filtré sur sa langue.
-fn text(xml: &str, tag: &str, locale: Option<&str>) -> Option<String> {
+pub(super) fn text(xml: &str, tag: &str, locale: Option<&str>) -> Option<String> {
     let open = format!("<{tag}");
     let mut from = 0;
     while let Some(i) = xml[from..].find(&open) {

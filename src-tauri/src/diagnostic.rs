@@ -225,23 +225,6 @@ pub struct Inputs<'a> {
     pub steam_key: crate::gog_online::AccountState,
 }
 
-/// Sources dans l'ordre du scan.
-const PLATFORMS: [Platform; 13] = [
-    Platform::Steam,
-    Platform::Epic,
-    Platform::Gog,
-    Platform::Ubisoft,
-    Platform::Ea,
-    Platform::Battlenet,
-    Platform::Rockstar,
-    Platform::Xbox,
-    Platform::Riot,
-    Platform::Amazon,
-    Platform::Itch,
-    Platform::Emulation,
-    Platform::Other,
-];
-
 fn platform_id(p: Platform) -> String {
     serde_json::to_value(p).ok().and_then(|v| v.as_str().map(String::from)).unwrap_or_default()
 }
@@ -296,9 +279,8 @@ pub fn build(input: Inputs, locations: impl Fn(Platform) -> Vec<Location>, when:
         Some((at, reports)) => (Some(at), reports),
         None => (None, Vec::new()),
     };
-    let mut sources: Vec<SourceDiag> = PLATFORMS
-        .iter()
-        .map(|&p| {
+    let mut sources: Vec<SourceDiag> = crate::library::platforms()
+        .map(|p| {
             let tools = input.games.iter().filter(|g| g.platform == p && g.is_tool && !g.manual).map(|g| g.title.clone()).collect();
             source_diag(p, reports.iter().find(|r| r.platform == p), locations(p), tools)
         })
@@ -790,7 +772,7 @@ mod tests {
         assert!(!text.contains('\u{2014}'), "pas de tiret cadratin");
         // La page garde les vrais chemins (affichés sur ce PC seulement).
         assert!(d.data_dir.contains("Anne"));
-        assert_eq!(d.sources.len(), 14); // 13 sources (Émulation comprise) + jeux ajoutés à la main
+        assert_eq!(d.sources.len(), crate::library::platforms().count() + 1);
     }
 
     #[test]

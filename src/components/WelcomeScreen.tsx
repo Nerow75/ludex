@@ -16,7 +16,7 @@ import {
 } from "../lib/api";
 import { applyTheme } from "../lib/theme";
 import { positionText } from "../lib/a11y";
-import { STEPS, stepAfter, summarize } from "../lib/welcome";
+import { STEPS, sourceList, stepAfter, summarize } from "../lib/welcome";
 import { formatNumber, t, useLang } from "../lib/i18n";
 import { DataPlace } from "./DataPlace";
 import { LudexMark } from "./Icons";
@@ -119,7 +119,7 @@ export default function WelcomeScreen({ scan, info, pad, onDone, onShowHidden, o
 
   const others = [
     s.empty.length > 0 && w.empty(s.empty.join(", ")),
-    s.missing.length > 0 && w.missing(s.missing.join(", ")),
+    s.missing.length > 0 && w.missing(sourceList(s.missing)),
     s.failed.length > 0 && w.failed(s.failed.join(", ")),
   ].filter(Boolean) as string[];
 

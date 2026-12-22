@@ -585,10 +585,28 @@ impl UserData {
         old
     }
 
+    pub fn knows(&self, id: &str) -> bool {
+        self.favorites.contains(id)
+            || self.hidden.contains(id)
+            || self.shown.contains(id)
+            || self.launched.contains_key(id)
+            || self.playtime.contains_key(id)
+            || self.titles.contains_key(id)
+            || self.aliases.contains_key(id)
+            || self.genres.contains_key(id)
+            || self.covers.contains_key(id)
+            || self.status.contains_key(id)
+            || self.notes.contains_key(id)
+            || self.launch_args.contains_key(id)
+            || self.achievement_todo.contains_key(id)
+            || self.collections.iter().any(|c| c.games.iter().any(|g| g == id))
+    }
+
     /// Jeux manuels et corrections de l'utilisateur, appliqués à une bibliothèque scannée.
     pub fn customize(&self, games: &mut Vec<Game>) {
         // D'abord l'id d'origine des jeux déplacés : les corrections suivantes sont rangées par id.
         crate::game_move::apply_moved(games, &self.moved_ids);
+        crate::game_move::keep_other_ids(games, self);
         manual::customize(games, &Custom { manual: &self.manual, exes: &self.exes, titles: &self.titles });
     }
 
@@ -881,7 +899,7 @@ mod tests {
         // Fichier d'une version future : le thème inconnu revient au défaut, le launcher inconnu est
         // oublié, et le reste du fichier (favoris, autres réglages) est gardé.
         let future: UserData = serde_json::from_str(
-            r#"{"favorites":["steam:730"],"settings":{"theme":"sepia","disabledSources":["humble","gog"],"autoSaves":false,"notifications":{"promos":true,"news":false}}}"#,
+            r#"{"favorites":["steam:730"],"settings":{"theme":"sepia","disabledSources":["inconnu","gog"],"autoSaves":false,"notifications":{"promos":true,"news":false}}}"#,
         )
         .unwrap();
         assert_eq!(future.settings.theme, Theme::Dark);

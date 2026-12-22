@@ -200,7 +200,7 @@ pub fn refusal(game: &Game) -> Option<&'static str> {
             "Ce jeu passe par son propre lanceur, qui ne transmet pas d'options.",
             "This game goes through its own launcher, which doesn't pass options on."
         )),
-        (Platform::Other | Platform::Ea | Platform::Battlenet | Platform::Rockstar | Platform::Itch, Launch::Exec { .. }) => None,
+        (_, Launch::Exec { .. }) => None,
         (_, Launch::Uri(_)) => Some(tr_str!(
             "Ce lanceur ne transmet pas d'options de lancement.",
             "This launcher doesn't pass launch options on."
@@ -299,7 +299,7 @@ mod tests {
     #[test]
     fn refus_par_launcher() {
         assert_eq!(refusal(&steam()), None);
-        for p in [Platform::Other, Platform::Ea, Platform::Battlenet, Platform::Rockstar, Platform::Gog, Platform::Itch] {
+        for p in [Platform::Other, Platform::Ea, Platform::Battlenet, Platform::Rockstar, Platform::Gog, Platform::Itch, Platform::Wargaming, Platform::Humble] {
             assert_eq!(refusal(&exec(p)), None, "{p:?}");
         }
         let mut galaxy = exec(Platform::Gog);
@@ -317,6 +317,7 @@ mod tests {
             (Platform::Battlenet, "battlenet://S2"),
             (Platform::Amazon, "amazon-games://play/amzn1.adg.product.x"),
             (Platform::Itch, "itch://install?game_id=1&launch"),
+            (Platform::Heroic, "heroic://launch?appName=Sugar&runner=legendary"),
         ] {
             assert!(refusal(&Game::new(p, "x", "Jeu", Launch::Uri(uri.into()))).is_some(), "{p:?}");
         }

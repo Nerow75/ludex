@@ -230,6 +230,8 @@ const LAUNCHER_APPS: &[&str] = &[
     "ubisoftconnect", "ubisoftgamelauncher", "steam", "epicgameslauncher", "eaapp", "eadesktop", "origin", "battlenet",
     "goggalaxy", "rockstargameslauncher", "riotclient", "battleyelauncher", "paradoxlauncher", "curseforge", "overwolf",
     "ankamalauncher", "hoyoplay", "unityhub", "contentmanager", "amazongames", "itch",
+    "heroic", "humbleapp", "igclient", "legacygameslauncher", "wgc", "prismlauncher", "atlauncher", "minecraftlauncher", "gamejoltclient",
+    "plariumplay", "bfgclient", "oculusclient",
 ];
 /// Dossiers où l'exécutable du jeu ne se trouve jamais.
 pub const NOT_GAME_DIR: &[&str] = &[

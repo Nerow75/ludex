@@ -110,7 +110,7 @@ export default {
     title: "Aucun jeu trouvé sur ce PC",
     rescan: "Rescanner",
     sources:
-      "Ludex lit les jeux installés par Steam, Epic Games, GOG, Ubisoft, EA, Battle.net, Rockstar, Xbox, Riot, Amazon Games et itch.io, ainsi que les dossiers « Jeux » et « Games » de tes disques, sans connexion à tes comptes.",
+      "Ludex lit les jeux installés par Steam, Epic Games, GOG, Ubisoft, EA, Battle.net, Rockstar, Xbox, Riot, Amazon Games, itch.io, Heroic, Minecraft, HoYoPlay, Wargaming et huit autres launchers, ainsi que les dossiers « Jeux » et « Games » de tes disques, sans connexion à tes comptes.",
     next: "Installe un jeu avec l'un d'eux puis relance un scan, ou ajoute un jeu rangé ailleurs en choisissant son exécutable.",
     source: (launcher: string, state: string) => `${launcher} : ${state}`,
     disabled: "désactivé dans les Paramètres",

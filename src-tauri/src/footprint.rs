@@ -316,8 +316,24 @@ pub fn system_dir() -> PathBuf {
 
 /// Lance le désinstalleur comme le fait Windows (`ShellExecuteExW`, sans interpréteur de commandes) :
 /// Windows demande lui-même l'autorisation administrateur si le programme en a besoin.
-#[cfg(windows)]
 pub fn launch(cmd: &Command) -> Result<(), String> {
+    shell_start(cmd).map_err(|e| match e {
+        ShellError::Canceled => tr!("Désinstallation annulée : Windows n'a pas reçu l'autorisation.", "Uninstall canceled: Windows didn't get permission."),
+        ShellError::Failed(why) => tr!("Impossible de lancer le désinstalleur : {why}", "Couldn't start the uninstaller: {why}"),
+        ShellError::NotWindows => tr!("Désinstalleur disponible sous Windows seulement.", "Uninstaller only available on Windows."),
+    })
+}
+
+#[allow(dead_code)]
+#[derive(Debug, PartialEq, Eq)]
+pub enum ShellError {
+    Canceled,
+    Failed(String),
+    NotWindows,
+}
+
+#[cfg(windows)]
+pub fn shell_start(cmd: &Command) -> Result<(), ShellError> {
     use windows::core::{HSTRING, PCWSTR};
     use windows::Win32::UI::Shell::{ShellExecuteExW, SEE_MASK_FLAG_NO_UI, SEE_MASK_NOASYNC, SHELLEXECUTEINFOW};
     let file = HSTRING::from(cmd.exe.as_os_str());
@@ -335,16 +351,16 @@ pub fn launch(cmd: &Command) -> Result<(), String> {
     // SAFETY : `info` et les chaînes qu'il désigne vivent jusqu'au retour de l'appel.
     unsafe { ShellExecuteExW(&mut info) }.map_err(|e| {
         if e.code() == windows::core::HRESULT::from_win32(1223) {
-            tr!("Désinstallation annulée : Windows n'a pas reçu l'autorisation.", "Uninstall canceled: Windows didn't get permission.")
+            ShellError::Canceled
         } else {
-            tr!("Impossible de lancer le désinstalleur : {}", "Couldn't start the uninstaller: {}", e.message())
+            ShellError::Failed(e.message())
         }
     })
 }
 
 #[cfg(not(windows))]
-pub fn launch(_: &Command) -> Result<(), String> {
-    Err(tr!("Désinstalleur disponible sous Windows seulement.", "Uninstaller only available on Windows."))
+pub fn shell_start(_: &Command) -> Result<(), ShellError> {
+    Err(ShellError::NotWindows)
 }
 
 // ---------------------------------------------------------------------------------------------

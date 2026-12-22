@@ -524,16 +524,48 @@ pub fn apply_moved(games: &mut [Game], moved: &BTreeMap<String, String>) {
         if old == &g.id || old_pid.is_empty() || taken.contains(old) {
             continue;
         }
-        let before = format!("{ART_ORIGIN}/other/{}/", g.platform_id);
-        let after = format!("{ART_ORIGIN}/other/{old_pid}/");
-        for url in [&mut g.cover_url, &mut g.hero_url, &mut g.logo_url, &mut g.icon_url].into_iter().flatten() {
-            if url.starts_with(&before) {
-                *url = url.replacen(&before, &after, 1);
-            }
-        }
         taken.insert(old.clone());
-        g.platform_id = old_pid.to_string();
-        g.id = old.clone();
+        rename(g, old_pid);
+    }
+}
+
+fn rename(g: &mut Game, other_pid: &str) {
+    let before = format!("{ART_ORIGIN}/{}/", g.id.replacen(':', "/", 1));
+    let after = format!("{ART_ORIGIN}/other/{other_pid}/");
+    for url in [&mut g.cover_url, &mut g.hero_url, &mut g.logo_url, &mut g.icon_url].into_iter().flatten() {
+        if url.starts_with(&before) {
+            *url = url.replacen(&before, &after, 1);
+        }
+    }
+    g.platform_id = other_pid.to_string();
+    g.id = format!("other:{other_pid}");
+}
+
+const ONCE_OTHER: [Platform; 12] = [
+    Platform::Heroic,
+    Platform::Minecraft,
+    Platform::Hoyoplay,
+    Platform::Wargaming,
+    Platform::Humble,
+    Platform::Indiegala,
+    Platform::Legacy,
+    Platform::Gamejolt,
+    Platform::Meta,
+    Platform::Bigfish,
+    Platform::Arc,
+    Platform::Plarium,
+];
+
+pub fn keep_other_ids(games: &mut [Game], data: &UserData) {
+    let mut taken: HashSet<String> = games.iter().map(|g| g.id.clone()).collect();
+    for g in games.iter_mut().filter(|g| ONCE_OTHER.contains(&g.platform) && !data.knows(&g.id)) {
+        let Some(dir) = g.install_dir.as_deref() else { continue };
+        let found = format!("other:{}", library::path_id(Path::new(dir)));
+        let id = data.moved_ids.get(&found).unwrap_or(&found);
+        let Some(pid) = id.strip_prefix("other:").filter(|p| !p.is_empty()) else { continue };
+        if data.knows(id) && taken.insert(id.clone()) {
+            rename(g, pid);
+        }
     }
 }
 
@@ -1386,6 +1418,39 @@ mod tests {
         record_move(&mut data, &games[0], c, e);
         assert!(data.moved_ids.is_empty());
         assert_eq!(data.exes["other:e-jeux-frostpunk"], PathBuf::from(r"E:\Jeux\Frostpunk\bin\fp.exe"));
+    }
+
+    #[test]
+    fn a_game_claimed_by_its_launcher_keeps_what_the_user_set() {
+        let heroic = |pid: &str, dir: &str| {
+            let mut g = Game::new(Platform::Heroic, pid, pid, library::Launch::Uri(String::new()));
+            g.install_dir = Some(dir.into());
+            g.icon_url = Some(library::art_url(&g, "icon"));
+            g
+        };
+        let mut data = UserData::default();
+        data.set_favorite("other:e-jeux-hades", true);
+        data.add_playtime("other:c-ancien-celeste", 600);
+        data.moved_ids.insert("other:e-jeux-celeste".into(), "other:c-ancien-celeste".into());
+        data.set_favorite("other:e-jeux-deja", true);
+        data.set_favorite("heroic:legendary-deja", true);
+        let mut games = vec![
+            heroic("legendary-hades", r"E:\Jeux\Hades"),
+            heroic("gog-celeste", r"E:\Jeux\Celeste"),
+            heroic("gog-neuf", r"E:\Jeux\Neuf"),
+            heroic("legendary-deja", r"E:\Jeux\Deja"),
+        ];
+        keep_other_ids(&mut games, &data);
+        let ids: Vec<&str> = games.iter().map(|g| g.id.as_str()).collect();
+        assert_eq!(ids, ["other:e-jeux-hades", "other:c-ancien-celeste", "heroic:gog-neuf", "heroic:legendary-deja"]);
+        assert_eq!(games[0].platform, Platform::Heroic);
+        assert_eq!(games[0].icon_url.as_deref(), Some(library::art_url(&games[0], "icon").as_str()));
+
+        let mut steam = Game::new(Platform::Steam, "620", "Portal 2", library::Launch::Uri(String::new()));
+        steam.install_dir = Some(r"E:\Jeux\Hades".into());
+        let mut games = vec![steam, heroic("a", r"E:\Jeux\Hades"), heroic("b", r"E:\Jeux\Hades")];
+        keep_other_ids(&mut games, &data);
+        assert_eq!(games.iter().map(|g| g.id.as_str()).collect::<Vec<_>>(), ["steam:620", "other:e-jeux-hades", "heroic:b"]);
     }
 
     #[test]

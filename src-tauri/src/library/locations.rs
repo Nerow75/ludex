@@ -1,7 +1,10 @@
 //! Emplacements que chaque source lit (dossiers, fichiers, clés du registre), pour la page de
 //! diagnostic. Relus à la demande, sans scanner : seulement des tests d'existence.
 
-use super::{amazon, epic, itch, local, program_data, riot, steam, Platform};
+use super::{
+    amazon, arc, bigfish, epic, gamejolt, heroic, hoyoplay, humble, indiegala, itch, legacy, local, meta, minecraft, plarium, program_data, riot, steam, wargaming,
+    Platform,
+};
 use serde::Serialize;
 use std::path::Path;
 
@@ -89,6 +92,37 @@ pub fn locations(platform: Platform) -> Vec<Location> {
             let root = itch::root_dir();
             vec![path(tr_str!("Appli itch", "itch app"), &root), path(tr_str!("Jeux installés (butler)", "Installed games (butler)"), &itch::database(&root))]
         }
+        Platform::Heroic => {
+            let root = heroic::root_dir();
+            vec![path("Heroic Games Launcher", &root), path(tr_str!("Temps de jeu", "Playtime"), &root.join(r"store\timestamp.json"))]
+        }
+        Platform::Minecraft => vec![
+            path("Minecraft Launcher", &minecraft::official_exe()),
+            path("Prism Launcher", &minecraft::prism_root()),
+            path("ATLauncher", &minecraft::at_root()),
+        ],
+        Platform::Hoyoplay => hoyoplay::ROOTS.iter().map(|root| key("HoYoPlay", "HKCU", root)).collect(),
+        Platform::Wargaming => vec![path("Wargaming Game Center", &wargaming::root_dir()), path(tr_str!("Jeux", "Games"), &wargaming::root_dir().join("apps"))],
+        Platform::Humble => {
+            let root = humble::root_dir();
+            vec![path("Humble App", &root), path(tr_str!("Jeux installés", "Installed games"), &humble::config(&root))]
+        }
+        Platform::Indiegala => {
+            let root = indiegala::root_dir();
+            vec![path("IndieGala Client", &root), path(tr_str!("Jeux installés", "Installed games"), &indiegala::installed_file(&root))]
+        }
+        Platform::Legacy => vec![path("Legacy Games Launcher", &legacy::root_dir()), key(tr_str!("Jeux", "Games"), "HKCU", legacy::KEY)],
+        Platform::Gamejolt => {
+            let root = gamejolt::root_dir();
+            vec![path("Game Jolt", &root), path(tr_str!("Jeux installés", "Installed games"), &gamejolt::packages_file(&root))]
+        }
+        Platform::Meta => vec![key("Meta Quest Link", "HKLM", meta::APP), key(tr_str!("Bibliothèques", "Libraries"), "HKCU", meta::LIBRARIES)],
+        Platform::Bigfish => vec![key("Big Fish Games", "HKLM", bigfish::KEY)],
+        Platform::Arc => vec![key(tr_str!("Jeux", "Games"), "HKLM", arc::KEY)],
+        Platform::Plarium => {
+            let root = plarium::root_dir();
+            vec![path("Plarium Play", &root), path(tr_str!("Jeux installés", "Installed games"), &plarium::storage(&root))]
+        }
         Platform::Emulation => {
             // Émulateurs et dossiers de ROMs du dernier scan (la recherche parcourt les disques).
             let mut list: Vec<Location> = super::emulation::summary()
@@ -138,21 +172,7 @@ mod tests {
 
     #[test]
     fn every_source_lists_where_it_reads() {
-        for p in [
-            Platform::Steam,
-            Platform::Epic,
-            Platform::Gog,
-            Platform::Ubisoft,
-            Platform::Ea,
-            Platform::Battlenet,
-            Platform::Rockstar,
-            Platform::Xbox,
-            Platform::Riot,
-            Platform::Amazon,
-            Platform::Itch,
-            Platform::Emulation,
-            Platform::Other,
-        ] {
+        for p in super::super::platforms() {
             let list = locations(p);
             // Steam absent : au moins ses deux clés du registre.
             assert!(!list.is_empty(), "{p:?}");

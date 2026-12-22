@@ -248,6 +248,7 @@ export default {
     absent: "Pas sur ce PC",
     games: (n: number) => count(n, "jeu", "jeux"),
     empty: "Installé, aucun jeu",
+    absentCount: (n: number) => `${count(n, "autre launcher reconnu", "autres launchers reconnus")}, pas sur ce PC`,
   },
 
   library: {

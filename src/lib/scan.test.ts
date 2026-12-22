@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, it } from "vitest";
 import { setLang } from "./i18n";
-import { awaitingGames, libraryToast, nextScan, welcomeReady } from "./scan";
-import type { ScanResult } from "./api";
+import { awaitingGames, libraryToast, nextScan, splitSources, welcomeReady } from "./scan";
+import type { ScanResult, SourceReport } from "./api";
 import { jeu } from "../test/jeu";
 
 const scan = (partial: boolean, games = [jeu()]): ScanResult => ({ games, sources: [], partial });
@@ -64,5 +64,18 @@ describe("libraryToast en anglais", () => {
     expect(libraryToast(changement(["Hades", "Celeste", "Portal"], []))).toEqual({ title: "3 new games", detail: "Hades, Celeste, Portal" });
     expect(libraryToast(changement(["Hades"], ["Portal"]))).toEqual({ title: "New game: Hades", detail: "Game removed: Portal" });
     expect(libraryToast(changement([], ["Portal", "Celeste"]))).toEqual({ title: "2 games removed", detail: "Portal, Celeste" });
+  });
+});
+
+describe("splitSources", () => {
+  it("met à part les launchers absents, sauf s'ils sont désactivés ou en erreur", () => {
+    const source = (platform: SourceReport["platform"], champs: Partial<SourceReport> = {}): SourceReport => ({ platform, installed: false, count: 0, error: null, disabled: false, ...champs });
+    const steam = source("steam", { installed: true, count: 3 });
+    const heroic = source("heroic");
+    const gog = source("gog", { disabled: true });
+    const humble = source("humble", { error: "illisible" });
+    const arc = source("arc");
+    expect(splitSources([steam, heroic, gog, humble, arc])).toEqual({ here: [steam, gog, humble], absent: [heroic, arc] });
+    expect(splitSources([])).toEqual({ here: [], absent: [] });
   });
 });

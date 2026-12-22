@@ -1,6 +1,7 @@
 // Écran Paramètres (Ctrl+, ou bas de la barre latérale). Réglages gardés et appliqués côté Rust
 // (`settings.rs`) : la page n'envoie que des valeurs fermées, des booléens et le texte d'un raccourci.
 import { useCallback, useEffect, useId, useRef, useState, type ReactNode } from "react";
+import { splitSources } from "../lib/scan";
 import { LauncherIcon } from "./LauncherIcon";
 import { AccountsPanel } from "./AccountsPanel";
 import { EmulationPanel } from "./EmulationPanel";
@@ -370,7 +371,19 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, upd
   };
 
   const sources = scan?.sources ?? [];
+  const split = splitSources(sources);
   const tx = t.settings;
+  const sourceSwitch = (s: SourceReport) => (
+    <Switch
+      key={s.platform}
+      label={s.platform === "other" ? tx.sources.other : PLATFORM_LABEL[s.platform]}
+      icon={<LauncherIcon platform={s.platform} size={16} />}
+      detail={busySource === s.platform ? tx.sources.readingLibrary : sourceState(s)}
+      checked={!s.disabled}
+      disabled={busySource !== null}
+      onChange={(v) => toggleSource(s.platform, v)}
+    />
+  );
   const customTheme = info ? activeCustomTheme(info) : null;
 
   return (
@@ -595,17 +608,13 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, upd
             <h3 id="set-sources">{tx.sources.title}</h3>
             <p className="set__note">{tx.sources.note}</p>
             {sources.length === 0 && <p className="set__note">{tx.sources.reading}</p>}
-            {sources.map((s) => (
-              <Switch
-                key={s.platform}
-                label={s.platform === "other" ? tx.sources.other : PLATFORM_LABEL[s.platform]}
-                icon={<LauncherIcon platform={s.platform} size={16} />}
-                detail={busySource === s.platform ? tx.sources.readingLibrary : sourceState(s)}
-                checked={!s.disabled}
-                disabled={busySource !== null}
-                onChange={(v) => toggleSource(s.platform, v)}
-              />
-            ))}
+            {split.here.map(sourceSwitch)}
+            {split.absent.length > 0 && (
+              <details className="disk__list">
+                <summary data-nav>{tx.sources.absentCount(split.absent.length)}</summary>
+                {split.absent.map(sourceSwitch)}
+              </details>
+            )}
           </section>
 
           <EmulationPanel scan={scan} onScan={onScan} onToast={(title) => onToast({ title })} />

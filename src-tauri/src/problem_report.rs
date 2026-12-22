@@ -268,10 +268,7 @@ mod tests {
     fn adresse_fixe_et_assez_courte() {
         let mut d = diag();
         // Tous les launchers installés, tous les services en erreur, journal rempli : le pire cas.
-        d.sources = ["Steam", "Epic Games", "GOG Galaxy", "Ubisoft Connect", "EA App", "Battle.net", "Rockstar Games", "Xbox", "Riot Games", "Amazon Games", "itch.io", "Émulateurs", "Autres"]
-            .iter()
-            .map(|l| source("x", l, SourceState::Games, 1234))
-            .collect();
+        d.sources = crate::library::platforms().map(|p| source("x", p.label(), SourceState::Games, 1234)).collect();
         let many: Vec<String> = (0..50).map(|n| format!("2026-12-21 10:00:00 AVERTISSEMENT [gog_online::module_{n}] x")).collect();
         for lang in [Lang::Fr, Lang::En] {
             d.services = with(lang, || Service::ALL.iter().map(|&s| service(s, None, Some(1))).collect());
