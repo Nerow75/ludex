@@ -263,7 +263,7 @@ export default {
     summary: (n: number, owned: number) => `${games(n)} to install out of ${enNum(owned)} owned.`,
     allInstalled: (owned: number) => (owned === 0 ? "No owned games in this list." : `${games(owned)} owned, nothing to install.`),
     updated: (store: string, when: string) => `List updated by ${store} ${when}.`,
-    elsewhere: (n: number) => `${games(n)} more ${n === 1 ? "comes" : "come"} from another store, such as Steam, and ${n === 1 ? "isn't" : "aren't"} counted here.`,
+    elsewhere: (n: number) => (n === 1 ? "1 more game comes from another store, such as Steam, and isn't counted here." : `${enNum(n)} more games come from another store, such as Steam, and aren't counted here.`),
     source: {
       ubisoft: "A recent purchase shows up after you open Ubisoft Connect.",
       amazon: "A recently claimed game shows up after you open Amazon Games.",

@@ -210,5 +210,7 @@ describe("boutiques lues sur le PC", () => {
     expect(elsewhereNote(locale({ elsewhere: 1 }))).toBe("1 jeu de plus vient d'une autre boutique, comme Steam, et n'est pas compté ici.");
     expect(elsewhereNote(locale({ elsewhere: 17 }))).toBe("17 jeux de plus viennent d'une autre boutique, comme Steam, et ne sont pas comptés ici.");
     expect(elsewhereNote(locale({ state: "unreadable", elsewhere: 3 }))).toBeNull();
+    setLang("en");
+    expect(elsewhereNote(locale({ elsewhere: 17 }))).toBe("17 more games come from another store, such as Steam, and aren't counted here.");
   });
 });
