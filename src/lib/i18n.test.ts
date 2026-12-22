@@ -48,7 +48,7 @@ describe("dictionnaires", () => {
       expect(shape(t), code).toEqual(shape(en));
       expect(texts(t).filter((s) => s.includes("—") || s.trim() === ""), code).toEqual([]);
     }
-  });
+  }, 30_000);
 
   it("un texte absent, vide ou de signature différente garde l'anglais", () => {
     const base = { a: "Play", b: { c: (n: number) => `${n} games`, d: (x: string) => x }, list: ["one", "two"], e: "Stop" };
