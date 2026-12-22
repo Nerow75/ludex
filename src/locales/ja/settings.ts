@@ -60,6 +60,15 @@ export default {
     },
   },
 
+  editions: {
+    title: "エディション",
+    help: "専用の背景が付いたテーマです。背景が動くのは、Ludexが最前面にあるときだけです。",
+    emptyHelp: "専用の背景が付いたテーマで、ファイルから追加します。なくても、Ludexのほかの機能はすべて使えます。",
+    add: "パックを追加",
+    replace: "パックを変更",
+    remove: "パックを削除",
+  },
+
   themes: {
     title: "カスタムテーマ",
     help: "4つの色、角の形、タイトルのフォントを選べば、残りは自動で計算されます。コントラストも確認し、必要に応じて補正します。",
@@ -325,7 +334,7 @@ export default {
     title: "データ",
     export: "データをエクスポート",
     exportHelp:
-      "お気に入り、ステータス、メモ、コレクション、記録したプレイ時間、セッション履歴、カスタム画像、設定を.zipアーカイブに保存し、別のPCでインポートできます。キャッシュとセーブデータのバックアップは含まれません。",
+      "お気に入り、ステータス、メモ、レビュー、コレクション、記録したプレイ時間、セッション履歴、カスタム画像、設定を.zipアーカイブに保存し、別のPCでインポートできます。キャッシュとセーブデータのバックアップは含まれません。",
     exportBtn: "エクスポート",
     exporting: "エクスポート中…",
     exported: (file: string, summary: string) => `「${file}」にエクスポートしました。内容: ${summary}。`,
@@ -341,7 +350,7 @@ export default {
     merge: "統合",
     replace: "置き換え…",
     replaceNote:
-      "このPCのお気に入り、ステータス、メモ、コレクション、追加したゲーム、履歴、設定が、アーカイブの内容に置き換えられます。バックアップフォルダーとWindows起動時の開始設定は、このPCのまま変わりません。",
+      "このPCのお気に入り、ステータス、メモ、レビュー、コレクション、追加したゲーム、履歴、設定が、アーカイブの内容に置き換えられます。バックアップフォルダーとWindows起動時の開始設定は、このPCのまま変わりません。",
     mergeNote:
       "「統合」はこのPCの設定を残したままアーカイブの内容を追加し、「置き換え」はアーカイブの内容を代わりに使います。このPCにないゲームのデータも保持され、インストールすると元に戻ります。",
     imported: (summary: string, backup: string) =>
@@ -373,12 +382,15 @@ export default {
     repo: "ソースコード",
     repoHelp: "github.com/Nerow75/ludex",
     openRepo: "リポジトリを開く",
+    support: "Ludexを支援",
+    supportHelp: "Ko-fiでの任意の寄付です。ブラウザーで開きます。寄付の有無にかかわらず、Ludexは無料で、すべての機能を使えます。",
+    openSupport: "Ko-fiを開く",
     servicesTitle: "接続するオンラインサービス",
     services: {
       updates: { name: "Ludexのアップデート（github.com、ベータ版はapi.github.com）", sent: "送信なし: 公開されている最新バージョンを確認し、インストーラーをダウンロードします。" },
       steam: {
         name: "Steamの公開ストアとAPI",
-        sent: "ゲーム（AppID）とMODのSteam番号、画像が必要なゲームのタイトル、ウィッシュリストで検索したテキスト。",
+        sent: "ゲーム（AppID）とMODのSteam番号、画像が必要なゲームのタイトル、ウィッシュリストで検索したテキスト。実績リストの取得に必要なのは、ゲームの番号と言語だけです。",
       },
       store: { name: "Microsoft Storeのカタログ", sent: "カバー画像を探すための、Steamにないゲームのタイトル。" },
       hltb: { name: "HowLongToBeat", sent: "クリア時間を調べるためのゲームのタイトル。" },
@@ -393,6 +405,7 @@ export default {
       },
       wikipedia: { name: "WikidataとWikipedia", sent: "説明、開発元、発売年を調べるための、エミュレーターのゲームのタイトルとゲーム機名。" },
       epic: { name: "Epic Gamesストア（無料ゲーム）", sent: "送信なし: 無料ゲームの公開リストをフランス語または英語、国はフランスで読み込みます。" },
+      gridDb: { name: "SteamGridDB（任意、自分のキーを使用）", sent: "ゲームの「画像」ウィンドウを開いたときのみ: キー（このPCで暗号化）と、ゲームのタイトルまたは検索したテキスト。" },
       images: { name: "Steam、Microsoft Store、Epicの画像", sent: "表示する各画像のアドレスのみ。" },
       accounts: {
         name: "GOGとEpic Gamesのアカウント、Steam Web APIキー（任意、初期設定はオフ）",
@@ -587,6 +600,7 @@ export default {
     collections: (n: number) => `コレクション${num(n)}個`,
     statuses: (n: number) => `ステータス${num(n)}件`,
     notes: (n: number) => `メモ${num(n)}件`,
+    reviews: (n: number) => `レビュー${num(n)}件`,
     playtimeGames: (n: number) => `プレイ時間の記録があるゲーム${num(n)}本`,
     sessions: (n: number) => `セッション${num(n)}回`,
     manualGames: (n: number) => `手動で追加したゲーム${num(n)}本`,

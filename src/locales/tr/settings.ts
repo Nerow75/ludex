@@ -58,6 +58,15 @@ export default {
     },
   },
 
+  editions: {
+    title: "Edisyonlar",
+    help: "Kendi arka planı olan temalar. Arka plan yalnızca Ludex ön plandayken hareket eder.",
+    emptyHelp: "Kendi arka planı olan, dosyadan eklenen temalar. Ludex'te geri kalan her şey onlar olmadan da çalışır.",
+    add: "Paket ekle",
+    replace: "Paketi değiştir",
+    remove: "Paketi kaldır",
+  },
+
   themes: {
     title: "Özel temalar",
     help: "Dört renk, köşe biçimi ve başlık yazı tipi; gerisi hesaplanır. Karşıtlık kontrol edilir ve gerektiğinde düzeltilir.",
@@ -323,7 +332,7 @@ export default {
     title: "Veriler",
     export: "Verilerimi dışa aktar",
     exportHelp:
-      "Favoriler, durumlar, notlar, koleksiyonlar, ölçülen oynama süresi, oturum geçmişi, özel görseller ve ayarlar; başka bir bilgisayarda içe aktarılacak bir .zip arşivinde. Önbellekler ve kayıt yedekleri dahil değildir.",
+      "Favoriler, durumlar, notlar, incelemeler, koleksiyonlar, ölçülen oynama süresi, oturum geçmişi, özel görseller ve ayarlar; başka bir bilgisayarda içe aktarılacak bir .zip arşivinde. Önbellekler ve kayıt yedekleri dahil değildir.",
     exportBtn: "Dışa aktar",
     exporting: "Dışa aktarılıyor…",
     exported: (file: string, summary: string) => `Dışa aktarılan dosya: “${file}”. İçerik: ${summary}.`,
@@ -339,7 +348,7 @@ export default {
     merge: "Birleştir",
     replace: "Değiştir…",
     replaceNote:
-      "Bu bilgisayardaki favoriler, durumlar, notlar, koleksiyonlar, eklenen oyunlar, geçmiş ve ayarlar arşivdekilerle değiştirilecek. Yedek klasörü ve Windows ile başlatma bu bilgisayardaki hâliyle kalır.",
+      "Bu bilgisayardaki favoriler, durumlar, notlar, incelemeler, koleksiyonlar, eklenen oyunlar, geçmiş ve ayarlar arşivdekilerle değiştirilecek. Yedek klasörü ve Windows ile başlatma bu bilgisayardaki hâliyle kalır.",
     mergeNote:
       "Birleştir, bu bilgisayardaki seçimlerinizi korur ve arşivdekileri ekler; Değiştir ise arşivdekileri kullanır. Bu bilgisayarda olmayan oyunların verileri saklanır ve oyun yüklenince geri gelir.",
     imported: (summary: string, backup: string) =>
@@ -371,12 +380,15 @@ export default {
     repo: "Kaynak kodu",
     repoHelp: "github.com/Nerow75/ludex",
     openRepo: "Depoyu aç",
+    support: "Ludex'i destekle",
+    supportHelp: "Ko-fi üzerinden, tarayıcınızda isteğe bağlı bir bağış. Bağış yapsanız da yapmasanız da Ludex ücretsiz ve eksiksiz kalır.",
+    openSupport: "Ko-fi'yi aç",
     servicesTitle: "Bağlanılan çevrimiçi hizmetler",
     services: {
       updates: { name: "Ludex güncellemeleri (github.com, beta sürümleri için api.github.com)", sent: "Hiçbir şey: yayımlanan son sürümü okur, sonra yükleyiciyi indirir." },
       steam: {
         name: "Steam herkese açık mağazası ve API'si",
-        sent: "Oyunların (appid) ve modların Steam numaraları, görsele ihtiyaç duyan oyunların adları, istek listesinde aranan metin.",
+        sent: "Oyunların (appid) ve modların Steam numaraları, görsele ihtiyaç duyan oyunların adları, istek listesinde aranan metin. Başarım listeleri için yalnızca oyunun numarası ve dil gerekir.",
       },
       store: { name: "Microsoft Store kataloğu", sent: "Kapak bulmak için Steam'de olmayan oyunların adları." },
       hltb: { name: "HowLongToBeat", sent: "Bitirme süresi için oyun adları." },
@@ -391,6 +403,7 @@ export default {
       },
       wikipedia: { name: "Wikidata ve Vikipedi", sent: "Açıklama, stüdyo ve yıl bilgisi için emülatör oyunlarının adları ve konsolları." },
       epic: { name: "Epic Games Store (ücretsiz oyunlar)", sent: "Hiçbir şey: herkese açık ücretsiz oyun listesini Fransızca veya İngilizce, ülke Fransa olarak okur." },
+      gridDb: { name: "SteamGridDB (isteğe bağlı, sizin anahtarınızla)", sent: "Bir oyunun “Görseller” penceresini açtığınızda anahtarınız (bu bilgisayarda şifreli) ve oyunun adı veya aranan metin." },
       images: { name: "Steam, Microsoft Store ve Epic görselleri", sent: "Gösterilen her görselin adresi, başka hiçbir şey." },
       accounts: {
         name: "GOG ve Epic Games hesapları, Steam Web API anahtarı (isteğe bağlı, varsayılan olarak kapalı)",
@@ -585,6 +598,7 @@ export default {
     collections: (n: number) => `${num(n)} koleksiyon`,
     statuses: (n: number) => `${num(n)} durum`,
     notes: (n: number) => `${num(n)} not`,
+    reviews: (n: number) => `${num(n)} inceleme`,
     playtimeGames: (n: number) => `oynama süresi ölçülen ${num(n)} oyun`,
     sessions: (n: number) => `${num(n)} oturum`,
     manualGames: (n: number) => `elle eklenen ${num(n)} oyun`,

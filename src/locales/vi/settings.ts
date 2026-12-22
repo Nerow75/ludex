@@ -59,6 +59,15 @@ export default {
     },
   },
 
+  editions: {
+    title: "Ấn bản",
+    help: "Các chủ đề có cảnh nền riêng. Cảnh nền chỉ chuyển động khi Ludex ở phía trước.",
+    emptyHelp: "Các chủ đề có cảnh nền riêng, được thêm từ một tệp. Mọi phần khác của Ludex vẫn hoạt động khi không có chúng.",
+    add: "Thêm gói",
+    replace: "Đổi gói",
+    remove: "Gỡ gói",
+  },
+
   themes: {
     title: "Chủ đề tùy chỉnh",
     help: "Bốn màu, kiểu góc và phông tiêu đề, phần còn lại được tính tự động. Độ tương phản được kiểm tra và chỉnh lại khi cần.",
@@ -324,7 +333,7 @@ export default {
     title: "Dữ liệu",
     export: "Xuất dữ liệu của tôi",
     exportHelp:
-      "Yêu thích, trạng thái, ghi chú, bộ sưu tập, thời gian chơi đã theo dõi, lịch sử phiên chơi, ảnh tùy chỉnh và cài đặt, gói trong một tệp .zip để nhập vào PC khác. Không gồm bộ nhớ đệm hay bản sao lưu.",
+      "Yêu thích, trạng thái, ghi chú, đánh giá, bộ sưu tập, thời gian chơi đã theo dõi, lịch sử phiên chơi, ảnh tùy chỉnh và cài đặt, gói trong một tệp .zip để nhập vào PC khác. Không gồm bộ nhớ đệm hay bản sao lưu.",
     exportBtn: "Xuất",
     exporting: "Đang xuất…",
     exported: (file: string, summary: string) => `Đã xuất ra “${file}”. Nội dung: ${summary}.`,
@@ -340,7 +349,7 @@ export default {
     merge: "Hợp nhất",
     replace: "Thay thế…",
     replaceNote:
-      "Yêu thích, trạng thái, ghi chú, bộ sưu tập, game đã thêm, lịch sử và cài đặt trên PC này sẽ bị thay bằng những gì có trong tệp xuất. Thư mục sao lưu và tùy chọn khởi động cùng Windows trên PC này giữ nguyên.",
+      "Yêu thích, trạng thái, ghi chú, đánh giá, bộ sưu tập, game đã thêm, lịch sử và cài đặt trên PC này sẽ bị thay bằng những gì có trong tệp xuất. Thư mục sao lưu và tùy chọn khởi động cùng Windows trên PC này giữ nguyên.",
     mergeNote:
       "Hợp nhất giữ lựa chọn của bạn trên PC này và thêm những gì có trong tệp xuất; Thay thế thì dùng lựa chọn trong tệp xuất. Game chưa có trên PC này vẫn giữ dữ liệu và lấy lại khi được cài.",
     imported: (summary: string, backup: string) =>
@@ -372,12 +381,15 @@ export default {
     repo: "Mã nguồn",
     repoHelp: "github.com/Nerow75/ludex",
     openRepo: "Mở kho mã nguồn",
+    support: "Ủng hộ Ludex",
+    supportHelp: "Quyên góp tùy tâm trên Ko-fi, trong trình duyệt của bạn. Dù có ủng hộ hay không, Ludex vẫn miễn phí và đầy đủ tính năng.",
+    openSupport: "Mở Ko-fi",
     servicesTitle: "Các dịch vụ trực tuyến được kết nối",
     services: {
       updates: { name: "Bản cập nhật Ludex (github.com, và api.github.com cho phiên bản beta)", sent: "Không gửi gì: đọc phiên bản mới nhất đã phát hành rồi tải trình cài đặt." },
       steam: {
         name: "Cửa hàng và API công khai của Steam",
-        sent: "Mã Steam của game (appid) và của mod, tên những game cần hình ảnh, nội dung tìm kiếm trong danh sách ước.",
+        sent: "Mã Steam của game (appid) và của mod, tên những game cần hình ảnh, nội dung tìm kiếm trong danh sách ước. Danh sách thành tựu chỉ cần mã số của game và ngôn ngữ.",
       },
       store: { name: "Danh mục Microsoft Store", sent: "Tên những game không có trên Steam, để tìm ảnh bìa." },
       hltb: { name: "HowLongToBeat", sent: "Tên game, để lấy thời gian phá đảo." },
@@ -392,6 +404,7 @@ export default {
       },
       wikipedia: { name: "Wikidata và Wikipedia", sent: "Tên và hệ máy của các game giả lập, để lấy mô tả, studio và năm phát hành." },
       epic: { name: "Epic Games Store (game miễn phí)", sent: "Không gửi gì: đọc danh sách công khai các game miễn phí, bằng tiếng Pháp hoặc tiếng Anh, quốc gia Pháp." },
+      gridDb: { name: "SteamGridDB (không bắt buộc, dùng khóa của bạn)", sent: "Khóa của bạn (được mã hóa trên PC này) và tên game hoặc nội dung tìm kiếm, khi bạn mở cửa sổ “Hình ảnh” của một game." },
       images: { name: "Hình ảnh của Steam, Microsoft Store và Epic", sent: "Địa chỉ của từng hình ảnh hiển thị, ngoài ra không có gì khác." },
       accounts: {
         name: "Tài khoản GOG và Epic Games, khóa Steam Web API (không bắt buộc, mặc định tắt)",
@@ -586,6 +599,7 @@ export default {
     collections: (n: number) => `${num(n)} bộ sưu tập`,
     statuses: (n: number) => `${num(n)} trạng thái`,
     notes: (n: number) => `${num(n)} ghi chú`,
+    reviews: (n: number) => `${num(n)} đánh giá`,
     playtimeGames: (n: number) => `${num(n)} game có thời gian chơi đã theo dõi`,
     sessions: (n: number) => `${num(n)} phiên chơi`,
     manualGames: (n: number) => `${num(n)} game tự thêm`,

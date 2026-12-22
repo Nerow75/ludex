@@ -59,6 +59,15 @@ export default {
     },
   },
 
+  editions: {
+    title: "特别版",
+    help: "带有专属背景的主题。只有 Ludex 在前台时，背景才会动。",
+    emptyHelp: "带有专属背景的主题，通过文件添加。没有它们，Ludex 的其他功能也完全可用。",
+    add: "添加主题包",
+    replace: "更换主题包",
+    remove: "移除主题包",
+  },
+
   themes: {
     title: "自定义主题",
     help: "只需四种颜色、圆角样式和标题字体，其余自动计算。对比度会自动检查，并在需要时修正。",
@@ -324,7 +333,7 @@ export default {
     title: "数据",
     export: "导出我的数据",
     exportHelp:
-      "将收藏、状态、备注、合集、记录的游戏时间、游玩历史、自定义图片和设置打包成 .zip 压缩包，可导入到另一台电脑。不包含缓存和存档备份。",
+      "将收藏、状态、备注、评价、合集、记录的游戏时间、游玩历史、自定义图片和设置打包成 .zip 压缩包，可导入到另一台电脑。不包含缓存和存档备份。",
     exportBtn: "导出",
     exporting: "正在导出…",
     exported: (file: string, summary: string) => `已导出到“${file}”。内容：${summary}。`,
@@ -340,7 +349,7 @@ export default {
     merge: "合并",
     replace: "替换…",
     replaceNote:
-      "这台电脑上的收藏、状态、备注、合集、添加的游戏、历史记录和设置将被压缩包中的内容替换。备份文件夹和开机启动设置保持不变。",
+      "这台电脑上的收藏、状态、备注、评价、合集、添加的游戏、历史记录和设置将被压缩包中的内容替换。备份文件夹和开机启动设置保持不变。",
     mergeNote:
       "“合并”会保留你在这台电脑上的选择，并添加压缩包中的内容；“替换”则改用压缩包中的内容。不在这台电脑上的游戏会保留其数据，安装后即可恢复。",
     imported: (summary: string, backup: string) =>
@@ -372,12 +381,15 @@ export default {
     repo: "源代码",
     repoHelp: "github.com/Nerow75/ludex",
     openRepo: "打开代码仓库",
+    support: "支持 Ludex",
+    supportHelp: "在浏览器中通过 Ko-fi 自愿捐助。无论是否捐助，Ludex 始终免费且功能完整。",
+    openSupport: "打开 Ko-fi",
     servicesTitle: "连接的在线服务",
     services: {
       updates: { name: "Ludex 更新（github.com，测试版另需 api.github.com）", sent: "不发送任何内容：读取最新发布的版本，然后下载安装程序。" },
       steam: {
         name: "Steam 公开商店和 API",
-        sent: "游戏 (appid) 和模组的 Steam 编号、需要图片的游戏名称、在愿望单中搜索的文字。",
+        sent: "游戏 (appid) 和模组的 Steam 编号、需要图片的游戏名称、在愿望单中搜索的文字。成就列表只需要游戏编号和语言。",
       },
       store: { name: "Microsoft Store 目录", sent: "不在 Steam 上的游戏的名称，用于查找封面。" },
       hltb: { name: "HowLongToBeat", sent: "游戏名称，用于获取通关时长。" },
@@ -392,6 +404,7 @@ export default {
       },
       wikipedia: { name: "Wikidata 和维基百科", sent: "模拟器游戏的名称和主机，用于获取简介、开发商和年份。" },
       epic: { name: "Epic Games Store（免费游戏）", sent: "不发送任何内容：读取公开的免费游戏列表，语言为法语或英语，国家为法国。" },
+      gridDb: { name: "SteamGridDB（可选，需要你的密钥）", sent: "你的密钥（在这台电脑上加密保存），以及游戏名称或搜索的文字，仅在你打开游戏的“图片”窗口时发送。" },
       images: { name: "Steam、Microsoft Store 和 Epic 图片", sent: "所显示的每张图片的地址，仅此而已。" },
       accounts: {
         name: "GOG 和 Epic Games 账户、Steam Web API 密钥（可选，默认关闭）",
@@ -586,6 +599,7 @@ export default {
     collections: (n: number) => `${num(n)} 个合集`,
     statuses: (n: number) => `${num(n)} 个状态`,
     notes: (n: number) => `${num(n)} 条备注`,
+    reviews: (n: number) => `${num(n)} 条评价`,
     playtimeGames: (n: number) => `${num(n)} 款有游戏时间记录的游戏`,
     sessions: (n: number) => `${num(n)} 次游玩`,
     manualGames: (n: number) => `${num(n)} 款手动添加的游戏`,

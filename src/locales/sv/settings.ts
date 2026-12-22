@@ -60,6 +60,15 @@ export default {
     },
   },
 
+  editions: {
+    title: "Utgåvor",
+    help: "Teman med en egen bakgrund. Bakgrunden rör sig bara när Ludex ligger i förgrunden.",
+    emptyHelp: "Teman med en egen bakgrund, som läggs till från en fil. Allt annat i Ludex fungerar utan dem.",
+    add: "Lägg till ett paket",
+    replace: "Byt paket",
+    remove: "Ta bort paketet",
+  },
+
   themes: {
     title: "Egna teman",
     help: "Fyra färger, hörnens form och rubrikernas typsnitt, resten räknas ut. Kontrasten kontrolleras och korrigeras vid behov.",
@@ -325,7 +334,7 @@ export default {
     title: "Data",
     export: "Exportera mina data",
     exportHelp:
-      "Favoriter, statusar, anteckningar, samlingar, registrerad speltid, spelpasshistorik, egna bilder och inställningar i ett .zip-arkiv som kan importeras på en annan dator. Varken cachefiler eller säkerhetskopior av sparfiler.",
+      "Favoriter, statusar, anteckningar, omdömen, samlingar, registrerad speltid, spelpasshistorik, egna bilder och inställningar i ett .zip-arkiv som kan importeras på en annan dator. Varken cachefiler eller säkerhetskopior av sparfiler.",
     exportBtn: "Exportera",
     exporting: "Exporterar…",
     exported: (file: string, summary: string) => `Exporterat till ”${file}”. Innehåll: ${summary}.`,
@@ -341,7 +350,7 @@ export default {
     merge: "Slå ihop",
     replace: "Ersätt…",
     replaceNote:
-      "Favoriter, statusar, anteckningar, samlingar, tillagda spel, historik och inställningar på den här datorn ersätts med dem i arkivet. Mappen för säkerhetskopior och starten med Windows behålls som de är på den här datorn.",
+      "Favoriter, statusar, anteckningar, omdömen, samlingar, tillagda spel, historik och inställningar på den här datorn ersätts med dem i arkivet. Mappen för säkerhetskopior och starten med Windows behålls som de är på den här datorn.",
     mergeNote:
       "Slå ihop behåller dina val på den här datorn och lägger till dem från arkivet; Ersätt använder arkivets i stället. Spel som inte finns på den här datorn behåller sina data och får tillbaka dem när de installeras.",
     imported: (summary: string, backup: string) =>
@@ -373,12 +382,15 @@ export default {
     repo: "Källkod",
     repoHelp: "github.com/Nerow75/ludex",
     openRepo: "Öppna kodarkivet",
+    support: "Stöd Ludex",
+    supportHelp: "En frivillig donation på Ko-fi, i din webbläsare. Ludex förblir gratis och komplett, med eller utan den.",
+    openSupport: "Öppna Ko-fi",
     servicesTitle: "Onlinetjänster som kontaktas",
     services: {
       updates: { name: "Ludex-uppdateringar (github.com, och api.github.com för betaversioner)", sent: "Inget: läser den senast publicerade versionen och laddar sedan ner installationsprogrammet." },
       steam: {
         name: "Steams offentliga butik och API",
-        sent: "Steam-nummer för spel (appid) och moddar, titlar på spel som behöver bilder, text som söks i önskelistan.",
+        sent: "Steam-nummer för spel (appid) och moddar, titlar på spel som behöver bilder, text som söks i önskelistan. Prestationslistor kräver bara spelets nummer och språket.",
       },
       store: { name: "Microsoft Store-katalogen", sent: "Titlar på spel som inte finns på Steam, för att hitta ett omslag." },
       hltb: { name: "HowLongToBeat", sent: "Speltitlar, för tiden det tar att klara dem." },
@@ -393,6 +405,7 @@ export default {
       },
       wikipedia: { name: "Wikidata och Wikipedia", sent: "Titlar och konsoler för emulerade spel, för beskrivning, studio och år." },
       epic: { name: "Epic Games Store (gratisspel)", sent: "Inget: läser den offentliga listan över gratisspel, på franska eller engelska, land Frankrike." },
+      gridDb: { name: "SteamGridDB (valfritt, med din nyckel)", sent: "Din nyckel (krypterad på den här datorn) och spelets titel eller söktexten, när du öppnar fönstret ”Bilder” för ett spel." },
       images: { name: "Bilder från Steam, Microsoft Store och Epic", sent: "Adressen till varje bild som visas, inget annat." },
       accounts: {
         name: "GOG- och Epic Games-konton, Steam Web API-nyckel (valfritt, av som standard)",
@@ -587,6 +600,7 @@ export default {
     collections: (n: number) => count(n, "samling", "samlingar"),
     statuses: (n: number) => count(n, "status", "statusar"),
     notes: (n: number) => count(n, "anteckning", "anteckningar"),
+    reviews: (n: number) => count(n, "omdöme", "omdömen"),
     playtimeGames: (n: number) => `${num(n)} spel med registrerad speltid`,
     sessions: (n: number) => `${num(n)} spelpass`,
     manualGames: (n: number) => `${num(n)} spel ${pl(n, { one: "tillagt", other: "tillagda" })} för hand`,

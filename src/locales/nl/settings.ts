@@ -60,6 +60,15 @@ export default {
     },
   },
 
+  editions: {
+    title: "Edities",
+    help: "Thema’s met een eigen achtergrond. De achtergrond beweegt alleen als Ludex op de voorgrond staat.",
+    emptyHelp: "Thema’s met een eigen achtergrond, toegevoegd via een bestand. De rest van Ludex werkt ook zonder.",
+    add: "Pakket toevoegen",
+    replace: "Ander pakket",
+    remove: "Pakket verwijderen",
+  },
+
   themes: {
     title: "Eigen thema’s",
     help: "Vier kleuren, de vorm van de hoeken en het lettertype van titels: de rest wordt berekend. Het contrast wordt gecontroleerd en zo nodig gecorrigeerd.",
@@ -325,7 +334,7 @@ export default {
     title: "Gegevens",
     export: "Mijn gegevens exporteren",
     exportHelp:
-      "Favorieten, statussen, notities, collecties, bijgehouden speeltijd, sessiegeschiedenis, eigen afbeeldingen en instellingen, in een .zip-archief om op een andere pc te importeren. Zonder caches of back-ups van savegames.",
+      "Favorieten, statussen, notities, reviews, collecties, bijgehouden speeltijd, sessiegeschiedenis, eigen afbeeldingen en instellingen, in een .zip-archief om op een andere pc te importeren. Zonder caches of back-ups van savegames.",
     exportBtn: "Exporteren",
     exporting: "Exporteren…",
     exported: (file: string, summary: string) => `Geëxporteerd naar “${file}”. Inhoud: ${summary}.`,
@@ -341,7 +350,7 @@ export default {
     merge: "Samenvoegen",
     replace: "Vervangen…",
     replaceNote:
-      "De favorieten, statussen, notities, collecties, toegevoegde games, geschiedenis en instellingen op deze pc worden vervangen door die uit het archief. De back-upmap en het starten met Windows blijven zoals ze op deze pc zijn.",
+      "De favorieten, statussen, notities, reviews, collecties, toegevoegde games, geschiedenis en instellingen op deze pc worden vervangen door die uit het archief. De back-upmap en het starten met Windows blijven zoals ze op deze pc zijn.",
     mergeNote:
       "Samenvoegen behoudt je keuzes op deze pc en voegt die uit het archief toe; Vervangen gebruikt in plaats daarvan die uit het archief. Games die niet op deze pc staan, behouden hun gegevens en krijgen ze terug zodra ze geïnstalleerd zijn.",
     imported: (summary: string, backup: string) =>
@@ -373,12 +382,15 @@ export default {
     repo: "Broncode",
     repoHelp: "github.com/Nerow75/ludex",
     openRepo: "Repository openen",
+    support: "Ludex steunen",
+    supportHelp: "Een vrijwillige donatie via Ko-fi, in je browser. Ludex blijft gratis en compleet, met of zonder donatie.",
+    openSupport: "Ko-fi openen",
     servicesTitle: "Onlinediensten waarmee contact wordt gemaakt",
     services: {
       updates: { name: "Updates van Ludex (github.com, en api.github.com voor bètaversies)", sent: "Niets: leest de laatst gepubliceerde versie en downloadt dan het installatieprogramma." },
       steam: {
         name: "Openbare winkel en API van Steam",
-        sent: "Steam-nummers van games (appids) en mods, titels van games die artwork nodig hebben, tekst waarmee je zoekt in de verlanglijst.",
+        sent: "Steam-nummers van games (appids) en mods, titels van games die artwork nodig hebben, tekst waarmee je zoekt in de verlanglijst. Voor lijsten met prestaties zijn alleen het nummer van de game en de taal nodig.",
       },
       store: { name: "Catalogus van de Microsoft Store", sent: "Titels van games die niet op Steam staan, om een cover te vinden." },
       hltb: { name: "HowLongToBeat", sent: "Titels van games, voor de uitspeeltijd." },
@@ -393,6 +405,7 @@ export default {
       },
       wikipedia: { name: "Wikidata en Wikipedia", sent: "Titels en consoles van geëmuleerde games, voor hun beschrijving, studio en jaar." },
       epic: { name: "Epic Games Store (gratis games)", sent: "Niets: leest de openbare lijst met gratis games, in het Frans of Engels, land Frankrijk." },
+      gridDb: { name: "SteamGridDB (optioneel, met je sleutel)", sent: "Je sleutel (versleuteld op deze pc) en de titel van de game of de tekst waarop je zoekt, als je het venster “Afbeeldingen” van een game opent." },
       images: { name: "Afbeeldingen van Steam, Microsoft Store en Epic", sent: "Het adres van elke getoonde afbeelding, verder niets." },
       accounts: {
         name: "GOG- en Epic Games-accounts, Steam Web API-sleutel (optioneel, standaard uit)",
@@ -587,6 +600,7 @@ export default {
     collections: (n: number) => count(n, "collectie", "collecties"),
     statuses: (n: number) => count(n, "status", "statussen"),
     notes: (n: number) => count(n, "notitie", "notities"),
+    reviews: (n: number) => count(n, "review", "reviews"),
     playtimeGames: (n: number) => count(n, "game met bijgehouden speeltijd", "games met bijgehouden speeltijd"),
     sessions: (n: number) => count(n, "sessie", "sessies"),
     manualGames: (n: number) => count(n, "zelf toegevoegde game", "zelf toegevoegde games"),

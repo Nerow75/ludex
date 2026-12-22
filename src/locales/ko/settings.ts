@@ -58,6 +58,15 @@ export default {
     },
   },
 
+  editions: {
+    title: "에디션",
+    help: "고유한 배경이 있는 테마입니다. 배경은 Ludex가 맨 앞에 있을 때만 움직입니다.",
+    emptyHelp: "고유한 배경이 있는 테마로, 파일로 추가합니다. 에디션이 없어도 Ludex의 나머지 기능은 모두 사용할 수 있습니다.",
+    add: "팩 추가",
+    replace: "팩 변경",
+    remove: "팩 제거",
+  },
+
   themes: {
     title: "사용자 테마",
     help: "색상 네 가지, 모서리 모양, 제목 글꼴만 고르면 나머지는 자동으로 계산됩니다. 대비를 확인하고 필요하면 보정합니다.",
@@ -323,7 +332,7 @@ export default {
     title: "데이터",
     export: "내 데이터 내보내기",
     exportHelp:
-      "즐겨찾기, 상태, 메모, 모음집, 기록된 플레이 시간, 세션 기록, 사용자 이미지, 설정을 .zip 파일로 저장해 다른 PC에서 가져올 수 있습니다. 캐시와 세이브 백업은 포함되지 않습니다.",
+      "즐겨찾기, 상태, 메모, 평가, 모음집, 기록된 플레이 시간, 세션 기록, 사용자 이미지, 설정을 .zip 파일로 저장해 다른 PC에서 가져올 수 있습니다. 캐시와 세이브 백업은 포함되지 않습니다.",
     exportBtn: "내보내기",
     exporting: "내보내는 중…",
     exported: (file: string, summary: string) => `“${file}” 파일로 내보냈습니다. 내용: ${summary}.`,
@@ -339,7 +348,7 @@ export default {
     merge: "병합",
     replace: "교체…",
     replaceNote:
-      "이 PC의 즐겨찾기, 상태, 메모, 모음집, 추가한 게임, 기록, 설정이 파일의 내용으로 교체됩니다. 백업 폴더와 Windows 시작 시 실행 설정은 이 PC의 값을 유지합니다.",
+      "이 PC의 즐겨찾기, 상태, 메모, 평가, 모음집, 추가한 게임, 기록, 설정이 파일의 내용으로 교체됩니다. 백업 폴더와 Windows 시작 시 실행 설정은 이 PC의 값을 유지합니다.",
     mergeNote:
       "‘병합’은 이 PC에서 선택한 내용을 유지하고 파일의 내용을 추가하며, ‘교체’는 파일의 내용을 대신 사용합니다. 이 PC에 없는 게임의 데이터는 보관되었다가 게임을 설치하면 다시 적용됩니다.",
     imported: (summary: string, backup: string) =>
@@ -371,12 +380,15 @@ export default {
     repo: "소스 코드",
     repoHelp: "github.com/Nerow75/ludex",
     openRepo: "저장소 열기",
+    support: "Ludex 후원하기",
+    supportHelp: "브라우저에서 Ko-fi로 자유롭게 후원할 수 있습니다. 후원 여부와 관계없이 Ludex는 무료이며 모든 기능을 사용할 수 있습니다.",
+    openSupport: "Ko-fi 열기",
     servicesTitle: "연결하는 온라인 서비스",
     services: {
       updates: { name: "Ludex 업데이트(github.com, 베타 버전은 api.github.com)", sent: "보내는 정보 없음: 최신 배포 버전을 확인한 뒤 설치 프로그램을 다운로드합니다." },
       steam: {
         name: "Steam 공개 상점 및 API",
-        sent: "게임(appid)과 모드의 Steam 번호, 이미지가 필요한 게임의 제목, 찜 목록에서 검색한 텍스트.",
+        sent: "게임(appid)과 모드의 Steam 번호, 이미지가 필요한 게임의 제목, 찜 목록에서 검색한 텍스트. 도전 과제 목록에는 게임 번호와 언어만 필요합니다.",
       },
       store: { name: "Microsoft Store 카탈로그", sent: "커버를 찾기 위한, Steam에 없는 게임의 제목." },
       hltb: { name: "HowLongToBeat", sent: "클리어 시간을 찾기 위한 게임 제목." },
@@ -391,6 +403,7 @@ export default {
       },
       wikipedia: { name: "Wikidata 및 Wikipedia", sent: "설명, 개발사, 연도를 찾기 위한 에뮬레이션 게임의 제목과 콘솔." },
       epic: { name: "Epic Games Store(무료 게임)", sent: "보내는 정보 없음: 공개된 무료 게임 목록을 프랑스어 또는 영어로, 국가는 프랑스로 읽습니다." },
+      gridDb: { name: "SteamGridDB(선택 사항, 내 키 사용)", sent: "게임의 ‘이미지’ 창을 열 때 내 키(이 PC에 암호화됨)와 게임 제목 또는 검색한 텍스트." },
       images: { name: "Steam, Microsoft Store, Epic 이미지", sent: "표시되는 각 이미지의 주소 외에는 없음." },
       accounts: {
         name: "GOG 및 Epic Games 계정, Steam Web API 키(선택 사항, 기본적으로 꺼짐)",
@@ -585,6 +598,7 @@ export default {
     collections: (n: number) => `모음집 ${num(n)}개`,
     statuses: (n: number) => `상태 ${num(n)}개`,
     notes: (n: number) => `메모 ${num(n)}개`,
+    reviews: (n: number) => `평가 ${num(n)}개`,
     playtimeGames: (n: number) => `플레이 시간이 기록된 게임 ${num(n)}개`,
     sessions: (n: number) => `세션 ${num(n)}회`,
     manualGames: (n: number) => `직접 추가한 게임 ${num(n)}개`,

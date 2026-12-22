@@ -4,6 +4,7 @@ import common from "./common";
 import extras from "./extras";
 import fiche from "./fiche";
 import library from "./library";
+import review from "./review";
 import settings from "./settings";
 
-export default { common, library, app, fiche, settings, activity, extras };
+export default { common, library, app, fiche, settings, activity, extras, review };

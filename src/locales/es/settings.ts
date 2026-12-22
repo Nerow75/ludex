@@ -61,6 +61,15 @@ export default {
     },
   },
 
+  editions: {
+    title: "Ediciones",
+    help: "Temas con su propio fondo decorado. El fondo solo se mueve mientras Ludex está en primer plano.",
+    emptyHelp: "Temas con su propio fondo decorado, que se añaden desde un archivo. Todo lo demás en Ludex funciona sin ellos.",
+    add: "Añadir un pack",
+    replace: "Cambiar de pack",
+    remove: "Quitar el pack",
+  },
+
   themes: {
     title: "Temas personalizados",
     help: "Cuatro colores, la forma de las esquinas y la fuente de los títulos; el resto se calcula. El contraste se comprueba y se corrige si hace falta.",
@@ -326,7 +335,7 @@ export default {
     title: "Datos",
     export: "Exportar mis datos",
     exportHelp:
-      "Favoritos, estados, notas, colecciones, tiempo de juego registrado, historial de sesiones, imágenes personalizadas y ajustes, en un archivo .zip para importarlo en otro PC. Sin cachés ni copias de partidas guardadas.",
+      "Favoritos, estados, notas, reseñas, colecciones, tiempo de juego registrado, historial de sesiones, imágenes personalizadas y ajustes, en un archivo .zip para importarlo en otro PC. Sin cachés ni copias de partidas guardadas.",
     exportBtn: "Exportar",
     exporting: "Exportando…",
     exported: (file: string, summary: string) => `Exportado en «${file}». Contenido: ${summary}.`,
@@ -342,7 +351,7 @@ export default {
     merge: "Combinar",
     replace: "Sustituir…",
     replaceNote:
-      "Los favoritos, estados, notas, colecciones, juegos añadidos, historial y ajustes de este PC se sustituirán por los del archivo. La carpeta de copias y el inicio con Windows se quedan como están en este PC.",
+      "Los favoritos, estados, notas, reseñas, colecciones, juegos añadidos, historial y ajustes de este PC se sustituirán por los del archivo. La carpeta de copias y el inicio con Windows se quedan como están en este PC.",
     mergeNote:
       "Combinar conserva lo que has elegido en este PC y añade lo del archivo; Sustituir usa lo del archivo en su lugar. Los juegos que no están en este PC conservan sus datos y los recuperan al instalarse.",
     imported: (summary: string, backup: string) =>
@@ -374,12 +383,15 @@ export default {
     repo: "Código fuente",
     repoHelp: "github.com/Nerow75/ludex",
     openRepo: "Abrir el repositorio",
+    support: "Apoyar a Ludex",
+    supportHelp: "Un donativo voluntario en Ko-fi, en tu navegador. Ludex sigue siendo gratis y completo, con o sin él.",
+    openSupport: "Abrir Ko-fi",
     servicesTitle: "Servicios en línea contactados",
     services: {
       updates: { name: "Actualizaciones de Ludex (github.com, y api.github.com para las versiones beta)", sent: "Nada: lee la última versión publicada y luego descarga el instalador." },
       steam: {
         name: "Tienda y API públicas de Steam",
-        sent: "Números de Steam de los juegos (appids) y de los mods, títulos de los juegos que necesitan imágenes, texto buscado en la lista de deseados.",
+        sent: "Números de Steam de los juegos (appids) y de los mods, títulos de los juegos que necesitan imágenes, texto buscado en la lista de deseados. Las listas de logros solo necesitan el número del juego y el idioma.",
       },
       store: { name: "Catálogo de Microsoft Store", sent: "Títulos de los juegos que no están en Steam, para encontrar una carátula." },
       hltb: { name: "HowLongToBeat", sent: "Títulos de los juegos, para saber su duración." },
@@ -394,6 +406,7 @@ export default {
       },
       wikipedia: { name: "Wikidata y Wikipedia", sent: "Títulos y consolas de los juegos emulados, para obtener su descripción, estudio y año." },
       epic: { name: "Epic Games Store (juegos gratis)", sent: "Nada: lee la lista pública de juegos gratis, en francés o en inglés, país Francia." },
+      gridDb: { name: "SteamGridDB (opcional, con tu clave)", sent: "Tu clave (cifrada en este PC) y el título del juego o el texto buscado, cuando abres la ventana «Imágenes» de un juego." },
       images: { name: "Imágenes de Steam, Microsoft Store y Epic", sent: "La dirección de cada imagen mostrada, nada más." },
       accounts: {
         name: "Cuentas de GOG y Epic Games, clave de Steam Web API (opcionales, desactivadas de forma predeterminada)",
@@ -588,6 +601,7 @@ export default {
     collections: (n: number) => count(n, "colección", "colecciones"),
     statuses: (n: number) => count(n, "estado", "estados"),
     notes: (n: number) => count(n, "nota", "notas"),
+    reviews: (n: number) => count(n, "reseña", "reseñas"),
     playtimeGames: (n: number) => count(n, "juego con tiempo registrado", "juegos con tiempo registrado"),
     sessions: (n: number) => count(n, "sesión", "sesiones"),
     manualGames: (n: number) => count(n, "juego añadido a mano", "juegos añadidos a mano"),

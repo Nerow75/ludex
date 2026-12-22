@@ -62,6 +62,15 @@ export default {
     },
   },
 
+  editions: {
+    title: "Edice",
+    help: "Motivy s vlastními kulisami. Kulisy se hýbou, jen když je Ludex v popředí.",
+    emptyHelp: "Motivy s vlastními kulisami, přidané ze souboru. Všechno ostatní v Ludexu funguje i bez nich.",
+    add: "Přidat balíček",
+    replace: "Změnit balíček",
+    remove: "Odebrat balíček",
+  },
+
   themes: {
     title: "Vlastní motivy",
     help: "Čtyři barvy, tvar rohů a písmo nadpisů, zbytek se dopočítá. Kontrast se kontroluje a v případě potřeby opraví.",
@@ -327,7 +336,7 @@ export default {
     title: "Data",
     export: "Exportovat má data",
     exportHelp:
-      "Oblíbené, stavy, poznámky, kolekce, naměřená herní doba, historie relací, vlastní obrázky a nastavení v archivu .zip, který naimportujete na jiném PC. Bez mezipaměti a záloh uložených pozic.",
+      "Oblíbené, stavy, poznámky, recenze, kolekce, naměřená herní doba, historie relací, vlastní obrázky a nastavení v archivu .zip, který naimportujete na jiném PC. Bez mezipaměti a záloh uložených pozic.",
     exportBtn: "Exportovat",
     exporting: "Exportuje se…",
     exported: (file: string, summary: string) => `Exportováno do „${file}“. Obsah: ${summary}.`,
@@ -343,7 +352,7 @@ export default {
     merge: "Sloučit",
     replace: "Nahradit…",
     replaceNote:
-      "Oblíbené, stavy, poznámky, kolekce, přidané hry, historie a nastavení na tomto PC se nahradí těmi z archivu. Složka pro zálohy a spouštění s Windows zůstanou tak, jak na tomto PC jsou.",
+      "Oblíbené, stavy, poznámky, recenze, kolekce, přidané hry, historie a nastavení na tomto PC se nahradí těmi z archivu. Složka pro zálohy a spouštění s Windows zůstanou tak, jak na tomto PC jsou.",
     mergeNote:
       "Sloučení zachová vaše volby na tomto PC a přidá ty z archivu; nahrazení použije místo nich ty z archivu. Hry, které na tomto PC nejsou, si data ponechají a po instalaci je získají zpět.",
     imported: (summary: string, backup: string) =>
@@ -375,12 +384,15 @@ export default {
     repo: "Zdrojový kód",
     repoHelp: "github.com/Nerow75/ludex",
     openRepo: "Otevřít repozitář",
+    support: "Podpořit Ludex",
+    supportHelp: "Dobrovolný příspěvek přes Ko-fi v prohlížeči. Ludex zůstává zdarma a kompletní, ať přispějete, nebo ne.",
+    openSupport: "Otevřít Ko-fi",
     servicesTitle: "Kontaktované online služby",
     services: {
       updates: { name: "Aktualizace Ludexu (github.com a pro betaverze api.github.com)", sent: "Nic: přečte se poslední vydaná verze a pak se stáhne instalátor." },
       steam: {
         name: "Veřejný obchod a API Steamu",
-        sent: "Čísla her (appid) a modů na Steamu, názvy her, kterým chybí obrázky, text hledaný v seznamu přání.",
+        sent: "Čísla her (appid) a modů na Steamu, názvy her, kterým chybí obrázky, text hledaný v seznamu přání. Seznamy achievementů potřebují jen číslo hry a jazyk.",
       },
       store: { name: "Katalog Microsoft Store", sent: "Názvy her, které nejsou na Steamu, kvůli nalezení obalu." },
       hltb: { name: "HowLongToBeat", sent: "Názvy her, kvůli délce hry." },
@@ -395,6 +407,7 @@ export default {
       },
       wikipedia: { name: "Wikidata a Wikipedie", sent: "Názvy a konzole emulovaných her, kvůli jejich popisu, studiu a roku." },
       epic: { name: "Epic Games Store (hry zdarma)", sent: "Nic: přečte se veřejný seznam her zdarma, francouzsky nebo anglicky, pro zemi Francie." },
+      gridDb: { name: "SteamGridDB (nepovinné, s vaším klíčem)", sent: "Váš klíč (na tomto PC zašifrovaný) a název hry nebo hledaný text, když u hry otevřete okno „Obrázky“." },
       images: { name: "Obrázky ze Steamu, Microsoft Storu a Epicu", sent: "Adresa každého zobrazeného obrázku, nic víc." },
       accounts: {
         name: "Účty GOG a Epic Games, klíč Steam Web API (nepovinné, ve výchozím stavu vypnuté)",
@@ -590,6 +603,7 @@ export default {
     collections: (n: number) => count(n, "kolekce", "kolekce", "kolekcí"),
     statuses: (n: number) => count(n, "stav", "stavy", "stavů"),
     notes: (n: number) => count(n, "poznámka", "poznámky", "poznámek"),
+    reviews: (n: number) => count(n, "recenze", "recenze", "recenzí"),
     playtimeGames: (n: number) => count(n, "hra s naměřenou dobou", "hry s naměřenou dobou", "her s naměřenou dobou"),
     sessions: (n: number) => count(n, "relace", "relace", "relací"),
     manualGames: (n: number) => count(n, "ručně přidaná hra", "ručně přidané hry", "ručně přidaných her"),

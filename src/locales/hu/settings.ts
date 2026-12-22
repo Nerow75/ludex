@@ -59,6 +59,15 @@ export default {
     },
   },
 
+  editions: {
+    title: "Különkiadások",
+    help: "Témák saját háttérrel. A háttér csak akkor mozog, amikor a Ludex előtérben van.",
+    emptyHelp: "Témák saját háttérrel, fájlból hozzáadva. A Ludexben minden más nélkülük is működik.",
+    add: "Csomag hozzáadása",
+    replace: "Csomag cseréje",
+    remove: "Csomag eltávolítása",
+  },
+
   themes: {
     title: "Egyéni témák",
     help: "Négy szín, a sarkok formája és a címek betűtípusa, a többit a Ludex számolja ki. A kontrasztot ellenőrzi, és szükség esetén javítja.",
@@ -324,7 +333,7 @@ export default {
     title: "Adatok",
     export: "Adataim exportálása",
     exportHelp:
-      "Kedvencek, állapotok, jegyzetek, gyűjtemények, mért játékidő, játékelőzmények, egyéni képek és beállítások egy .zip archívumban, amelyet egy másik PC-n importálhatsz. Gyorsítótárak és biztonsági mentések nélkül.",
+      "Kedvencek, állapotok, jegyzetek, értékelések, gyűjtemények, mért játékidő, játékelőzmények, egyéni képek és beállítások egy .zip archívumban, amelyet egy másik PC-n importálhatsz. Gyorsítótárak és biztonsági mentések nélkül.",
     exportBtn: "Exportálás",
     exporting: "Exportálás…",
     exported: (file: string, summary: string) => `Exportálva ide: „${file}”. Tartalma: ${summary}.`,
@@ -340,7 +349,7 @@ export default {
     merge: "Egyesítés",
     replace: "Lecserélés…",
     replaceNote:
-      "Ezen a PC-n a kedvencek, állapotok, jegyzetek, gyűjtemények, hozzáadott játékok, előzmények és beállítások helyére az archívumban lévők kerülnek. A biztonsági mentések mappája és az indítás a Windowszal úgy marad, ahogy ezen a PC-n van.",
+      "Ezen a PC-n a kedvencek, állapotok, jegyzetek, értékelések, gyűjtemények, hozzáadott játékok, előzmények és beállítások helyére az archívumban lévők kerülnek. A biztonsági mentések mappája és az indítás a Windowszal úgy marad, ahogy ezen a PC-n van.",
     mergeNote:
       "Az Egyesítés megtartja a PC-n lévő választásaidat, és hozzáadja az archívumban lévőket; a Lecserélés az archívumét használja helyettük. Az ezen a PC-n nem lévő játékok megtartják az adataikat, és telepítés után visszakapják őket.",
     imported: (summary: string, backup: string) =>
@@ -372,12 +381,15 @@ export default {
     repo: "Forráskód",
     repoHelp: "github.com/Nerow75/ludex",
     openRepo: "Tároló megnyitása",
+    support: "A Ludex támogatása",
+    supportHelp: "Önkéntes adomány a Ko-fin, a böngésződben. A Ludex adomány nélkül is ingyenes és teljes marad.",
+    openSupport: "Ko-fi megnyitása",
     servicesTitle: "Használt online szolgáltatások",
     services: {
       updates: { name: "Ludex-frissítések (github.com, bétaverzióknál api.github.com)", sent: "Semmi: beolvassa a legutóbb közzétett verziót, majd letölti a telepítőt." },
       steam: {
         name: "A Steam nyilvános áruháza és API-ja",
-        sent: "A játékok (appid) és modok Steam-számai, a képre váró játékok címei, a kívánságlistában keresett szöveg.",
+        sent: "A játékok (appid) és modok Steam-számai, a képre váró játékok címei, a kívánságlistában keresett szöveg. A teljesítménylistákhoz csak a játék száma és a nyelv kell.",
       },
       store: { name: "A Microsoft Store katalógusa", sent: "A Steamen nem szereplő játékok címei, borító kereséséhez." },
       hltb: { name: "HowLongToBeat", sent: "A játékok címei, a végigjátszási időhöz." },
@@ -392,6 +404,7 @@ export default {
       },
       wikipedia: { name: "Wikidata és Wikipédia", sent: "Az emulált játékok címei és konzoljai, a leíráshoz, a stúdióhoz és a megjelenési évhez." },
       epic: { name: "Epic Games Store (ingyenes játékok)", sent: "Semmi: beolvassa az ingyenes játékok nyilvános listáját, franciául vagy angolul, Franciaország országbeállítással." },
+      gridDb: { name: "SteamGridDB (nem kötelező, a saját kulcsoddal)", sent: "A kulcsod (ezen a PC-n titkosítva) és a játék címe vagy a keresett szöveg, amikor megnyitod egy játék „Képek” ablakát." },
       images: { name: "A Steam, a Microsoft Store és az Epic képei", sent: "Minden megjelenített kép címe, semmi más." },
       accounts: {
         name: "GOG- és Epic Games-fiók, Steam Web API-kulcs (nem kötelező, alapból kikapcsolva)",
@@ -586,6 +599,7 @@ export default {
     collections: (n: number) => count(n, "gyűjtemény"),
     statuses: (n: number) => count(n, "állapot"),
     notes: (n: number) => count(n, "jegyzet"),
+    reviews: (n: number) => count(n, "értékelés"),
     playtimeGames: (n: number) => count(n, "játék mért játékidővel"),
     sessions: (n: number) => count(n, "alkalom"),
     manualGames: (n: number) => count(n, "kézzel hozzáadott játék"),

@@ -60,6 +60,15 @@ export default {
     },
   },
 
+  editions: {
+    title: "Editionen",
+    help: "Designs mit eigener Kulisse. Sie bewegt sich nur, wenn Ludex im Vordergrund ist.",
+    emptyHelp: "Designs mit eigener Kulisse, die du per Datei hinzufügst. Alles andere in Ludex funktioniert auch ohne sie.",
+    add: "Paket hinzufügen",
+    replace: "Paket wechseln",
+    remove: "Paket entfernen",
+  },
+
   themes: {
     title: "Eigene Designs",
     help: "Vier Farben, Eckenform und Titelschrift, der Rest wird berechnet. Kontraste werden geprüft und bei Bedarf korrigiert.",
@@ -325,7 +334,7 @@ export default {
     title: "Daten",
     export: "Meine Daten exportieren",
     exportHelp:
-      "Favoriten, Status, Notizen, Kollektionen, erfasste Spielzeit, Sessionverlauf, eigene Bilder und Einstellungen in einem .zip-Archiv, das du auf einem anderen PC importieren kannst. Ohne Caches und ohne Sicherungen von Spielständen.",
+      "Favoriten, Status, Notizen, Bewertungen, Kollektionen, erfasste Spielzeit, Sessionverlauf, eigene Bilder und Einstellungen in einem .zip-Archiv, das du auf einem anderen PC importieren kannst. Ohne Caches und ohne Sicherungen von Spielständen.",
     exportBtn: "Exportieren",
     exporting: "Wird exportiert…",
     exported: (file: string, summary: string) => `Exportiert nach „${file}“. Inhalt: ${summary}.`,
@@ -341,7 +350,7 @@ export default {
     merge: "Zusammenführen",
     replace: "Ersetzen…",
     replaceNote:
-      "Favoriten, Status, Notizen, Kollektionen, hinzugefügte Spiele, Verlauf und Einstellungen auf diesem PC werden durch die aus dem Archiv ersetzt. Der Ordner für Sicherungen und der Start mit Windows bleiben, wie sie auf diesem PC sind.",
+      "Favoriten, Status, Notizen, Bewertungen, Kollektionen, hinzugefügte Spiele, Verlauf und Einstellungen auf diesem PC werden durch die aus dem Archiv ersetzt. Der Ordner für Sicherungen und der Start mit Windows bleiben, wie sie auf diesem PC sind.",
     mergeNote:
       "„Zusammenführen“ behält deine Auswahl auf diesem PC und ergänzt die aus dem Archiv; „Ersetzen“ übernimmt stattdessen die aus dem Archiv. Spiele, die nicht auf diesem PC sind, behalten ihre Daten und bekommen sie zurück, sobald sie installiert sind.",
     imported: (summary: string, backup: string) =>
@@ -373,12 +382,15 @@ export default {
     repo: "Quellcode",
     repoHelp: "github.com/Nerow75/ludex",
     openRepo: "Repository öffnen",
+    support: "Ludex unterstützen",
+    supportHelp: "Eine freiwillige Spende über Ko-fi, in deinem Browser. Ludex bleibt kostenlos und vollständig, ob mit oder ohne Spende.",
+    openSupport: "Ko-fi öffnen",
     servicesTitle: "Kontaktierte Onlinedienste",
     services: {
       updates: { name: "Ludex-Updates (github.com und api.github.com für Beta-Versionen)", sent: "Nichts: Die neueste veröffentlichte Version wird abgefragt, dann der Installer heruntergeladen." },
       steam: {
         name: "Öffentlicher Shop und öffentliche API von Steam",
-        sent: "Steam-Nummern von Spielen (AppIDs) und Mods, Titel von Spielen, denen Bilder fehlen, Suchtext aus der Wunschliste.",
+        sent: "Steam-Nummern von Spielen (AppIDs) und Mods, Titel von Spielen, denen Bilder fehlen, Suchtext aus der Wunschliste. Für Listen von Errungenschaften nur die Nummer des Spiels und die Sprache.",
       },
       store: { name: "Katalog des Microsoft Store", sent: "Titel von Spielen, die es nicht auf Steam gibt, um ein Cover zu finden." },
       hltb: { name: "HowLongToBeat", sent: "Spieltitel, für die Spiellänge." },
@@ -393,6 +405,7 @@ export default {
       },
       wikipedia: { name: "Wikidata und Wikipedia", sent: "Titel und Konsolen emulierter Spiele, für Beschreibung, Studio und Jahr." },
       epic: { name: "Epic Games Store (kostenlose Spiele)", sent: "Nichts: Die öffentliche Liste der kostenlosen Spiele wird gelesen, auf Französisch oder Englisch, Land Frankreich." },
+      gridDb: { name: "SteamGridDB (optional, mit deinem Schlüssel)", sent: "Dein Schlüssel (auf diesem PC verschlüsselt) und der Titel des Spiels oder dein Suchtext, wenn du das Fenster „Bilder“ eines Spiels öffnest." },
       images: { name: "Bilder von Steam, Microsoft Store und Epic", sent: "Die Adresse jedes angezeigten Bildes, sonst nichts." },
       accounts: {
         name: "Konten bei GOG und Epic Games, Steam-Web-API-Schlüssel (optional, standardmäßig aus)",
@@ -587,6 +600,7 @@ export default {
     collections: (n: number) => count(n, "Kollektion", "Kollektionen"),
     statuses: (n: number) => count(n, "Status", "Status"),
     notes: (n: number) => count(n, "Notiz", "Notizen"),
+    reviews: (n: number) => count(n, "Bewertung", "Bewertungen"),
     playtimeGames: (n: number) => count(n, "Spiel mit erfasster Spielzeit", "Spiele mit erfasster Spielzeit"),
     sessions: (n: number) => count(n, "Session", "Sessions"),
     manualGames: (n: number) => count(n, "von Hand hinzugefügtes Spiel", "von Hand hinzugefügte Spiele"),

@@ -60,6 +60,15 @@ export default {
     },
   },
 
+  editions: {
+    title: "特別版",
+    help: "具有專屬背景的佈景主題。只有當 Ludex 位於最前景時，背景才會動。",
+    emptyHelp: "具有專屬背景的佈景主題，透過檔案加入。不使用也不影響 Ludex 的其他功能。",
+    add: "新增套件",
+    replace: "更換套件",
+    remove: "移除套件",
+  },
+
   themes: {
     title: "自訂佈景主題",
     help: "設定四種顏色、邊角形狀與標題字型，其餘會自動計算。系統會檢查對比，並在必要時修正。",
@@ -325,7 +334,7 @@ export default {
     title: "資料",
     export: "匯出我的資料",
     exportHelp:
-      "我的最愛、狀態、筆記、收藏集、記錄的遊戲時數、遊玩歷史、自訂圖片與設定，打包成 .zip 檔案，可匯入另一台電腦。不含快取與存檔備份。",
+      "我的最愛、狀態、筆記、評價、收藏集、記錄的遊戲時數、遊玩歷史、自訂圖片與設定，打包成 .zip 檔案，可匯入另一台電腦。不含快取與存檔備份。",
     exportBtn: "匯出",
     exporting: "匯出中…",
     exported: (file: string, summary: string) => `已匯出至「${file}」。內容：${summary}。`,
@@ -341,7 +350,7 @@ export default {
     merge: "合併",
     replace: "取代…",
     replaceNote:
-      "這台電腦上的我的最愛、狀態、筆記、收藏集、新增的遊戲、歷史記錄與設定，都會被匯出檔中的內容取代。備份資料夾與「隨 Windows 啟動」則維持這台電腦目前的設定。",
+      "這台電腦上的我的最愛、狀態、筆記、評價、收藏集、新增的遊戲、歷史記錄與設定，都會被匯出檔中的內容取代。備份資料夾與「隨 Windows 啟動」則維持這台電腦目前的設定。",
     mergeNote:
       "「合併」會保留你在這台電腦上的選擇，並加入匯出檔中的內容；「取代」則改用匯出檔中的內容。不在這台電腦上的遊戲會保留其資料，安裝後即可取回。",
     imported: (summary: string, backup: string) =>
@@ -373,12 +382,15 @@ export default {
     repo: "原始碼",
     repoHelp: "github.com/Nerow75/ludex",
     openRepo: "開啟儲存庫",
+    support: "支持 Ludex",
+    supportHelp: "在瀏覽器中透過 Ko-fi 自由贊助。無論是否贊助，Ludex 始終免費且功能完整。",
+    openSupport: "開啟 Ko-fi",
     servicesTitle: "會連線的線上服務",
     services: {
       updates: { name: "Ludex 更新（github.com，測試版則為 api.github.com）", sent: "不傳送任何資料：讀取最新發布的版本，再下載安裝程式。" },
       steam: {
         name: "Steam 公開商店與 API",
-        sent: "遊戲的 Steam 編號 (appid) 與模組編號、需要圖片的遊戲名稱，以及在願望清單中搜尋的文字。",
+        sent: "遊戲的 Steam 編號 (appid) 與模組編號、需要圖片的遊戲名稱，以及在願望清單中搜尋的文字。成就清單只需要遊戲編號與語言。",
       },
       store: { name: "Microsoft Store 目錄", sent: "不在 Steam 上的遊戲名稱，用來尋找封面。" },
       hltb: { name: "HowLongToBeat", sent: "遊戲名稱，用來查詢破關時間。" },
@@ -393,6 +405,7 @@ export default {
       },
       wikipedia: { name: "Wikidata 與維基百科", sent: "模擬遊戲的名稱與主機，用來取得簡介、工作室與年份。" },
       epic: { name: "Epic Games Store（免費遊戲）", sent: "不傳送任何資料：以法文或英文讀取公開的免費遊戲清單，國家為法國。" },
+      gridDb: { name: "SteamGridDB（選用，需使用你的金鑰）", sent: "你的金鑰（已在這台電腦上加密），以及遊戲名稱或搜尋的文字，僅在你開啟遊戲的「圖片」視窗時傳送。" },
       images: { name: "Steam、Microsoft Store 與 Epic 圖片", sent: "所顯示圖片的網址，僅此而已。" },
       accounts: {
         name: "GOG 與 Epic Games 帳戶、Steam Web API 金鑰（選用，預設關閉）",
@@ -587,6 +600,7 @@ export default {
     collections: (n: number) => `${num(n)} 個收藏集`,
     statuses: (n: number) => `${num(n)} 個狀態`,
     notes: (n: number) => `${num(n)} 則筆記`,
+    reviews: (n: number) => `${num(n)} 則評價`,
     playtimeGames: (n: number) => `${games(n)}的時數紀錄`,
     sessions: (n: number) => `${num(n)} 筆遊玩紀錄`,
     manualGames: (n: number) => `${num(n)} 款手動新增的遊戲`,

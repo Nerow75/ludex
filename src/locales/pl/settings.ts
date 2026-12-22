@@ -63,6 +63,15 @@ export default {
     },
   },
 
+  editions: {
+    title: "Edycje",
+    help: "Motywy z własną scenerią. Sceneria porusza się tylko wtedy, gdy Ludex jest na pierwszym planie.",
+    emptyHelp: "Motywy z własną scenerią, dodawane z pliku. Cała reszta Ludex działa bez nich.",
+    add: "Dodaj pakiet",
+    replace: "Zmień pakiet",
+    remove: "Usuń pakiet",
+  },
+
   themes: {
     title: "Własne motywy",
     help: "Cztery kolory, kształt rogów i czcionka tytułów, reszta jest wyliczana. Kontrast jest sprawdzany i w razie potrzeby poprawiany.",
@@ -328,7 +337,7 @@ export default {
     title: "Dane",
     export: "Eksportuj moje dane",
     exportHelp:
-      "Ulubione, statusy, notatki, kolekcje, zmierzony czas gry, historia sesji, własne obrazy i ustawienia w archiwum .zip, które zaimportujesz na innym komputerze. Bez pamięci podręcznej i kopii zapisów.",
+      "Ulubione, statusy, notatki, recenzje, kolekcje, zmierzony czas gry, historia sesji, własne obrazy i ustawienia w archiwum .zip, które zaimportujesz na innym komputerze. Bez pamięci podręcznej i kopii zapisów.",
     exportBtn: "Eksportuj",
     exporting: "Eksportowanie…",
     exported: (file: string, summary: string) => `Wyeksportowano do „${file}”. Zawartość: ${summary}.`,
@@ -344,7 +353,7 @@ export default {
     merge: "Połącz",
     replace: "Zastąp…",
     replaceNote:
-      "Ulubione, statusy, notatki, kolekcje, dodane gry, historia i ustawienia na tym komputerze zostaną zastąpione tymi z archiwum. Folder kopii zapasowych i uruchamianie z systemem Windows pozostaną bez zmian.",
+      "Ulubione, statusy, notatki, recenzje, kolekcje, dodane gry, historia i ustawienia na tym komputerze zostaną zastąpione tymi z archiwum. Folder kopii zapasowych i uruchamianie z systemem Windows pozostaną bez zmian.",
     mergeNote:
       "„Połącz” zachowuje Twoje wybory na tym komputerze i dodaje te z archiwum, a „Zastąp” używa tych z archiwum. Gry, których nie ma na tym komputerze, zachowują swoje dane i odzyskują je po instalacji.",
     imported: (summary: string, backup: string) =>
@@ -376,12 +385,15 @@ export default {
     repo: "Kod źródłowy",
     repoHelp: "github.com/Nerow75/ludex",
     openRepo: "Otwórz repozytorium",
+    support: "Wesprzyj Ludex",
+    supportHelp: "Dobrowolna wpłata na Ko-fi, w przeglądarce. Z wpłatą czy bez, Ludex pozostaje darmowy i kompletny.",
+    openSupport: "Otwórz Ko-fi",
     servicesTitle: "Usługi online, z którymi łączy się Ludex",
     services: {
       updates: { name: "Aktualizacje Ludex (github.com oraz api.github.com dla wersji beta)", sent: "Nic: odczytuje ostatnią opublikowaną wersję, a potem pobiera instalator." },
       steam: {
         name: "Publiczny sklep i API Steam",
-        sent: "Numery gier (appid) i modów Steam, tytuły gier, którym brakuje grafiki, tekst wyszukiwany na liście życzeń.",
+        sent: "Numery gier (appid) i modów Steam, tytuły gier, którym brakuje grafiki, tekst wyszukiwany na liście życzeń. Listy osiągnięć wymagają tylko numeru gry i języka.",
       },
       store: { name: "Katalog Microsoft Store", sent: "Tytuły gier, których nie ma na Steam, żeby znaleźć okładkę." },
       hltb: { name: "HowLongToBeat", sent: "Tytuły gier, dla czasu przejścia." },
@@ -396,6 +408,7 @@ export default {
       },
       wikipedia: { name: "Wikidata i Wikipedia", sent: "Tytuły i konsole emulowanych gier, dla ich opisu, studia i roku." },
       epic: { name: "Epic Games Store (darmowe gry)", sent: "Nic: odczytuje publiczną listę darmowych gier, po francusku lub angielsku, dla kraju Francja." },
+      gridDb: { name: "SteamGridDB (opcjonalne, z Twoim kluczem)", sent: "Twój klucz (zaszyfrowany na tym komputerze) i tytuł gry lub wyszukiwany tekst, gdy otwierasz okno „Obrazy” danej gry." },
       images: { name: "Obrazy Steam, Microsoft Store i Epic", sent: "Adres każdego wyświetlanego obrazu, nic więcej." },
       accounts: {
         name: "Konta GOG i Epic Games, klucz Steam Web API (opcjonalne, domyślnie wyłączone)",
@@ -591,6 +604,7 @@ export default {
     collections: (n: number) => count(n, "kolekcja", "kolekcje", "kolekcji"),
     statuses: (n: number) => count(n, "status", "statusy", "statusów"),
     notes: (n: number) => count(n, "notatka", "notatki", "notatek"),
+    reviews: (n: number) => count(n, "recenzja", "recenzje", "recenzji"),
     playtimeGames: (n: number) => `${games(n)} ze zmierzonym czasem`,
     sessions: (n: number) => count(n, "sesja", "sesje", "sesji"),
     manualGames: (n: number) => count(n, "gra dodana ręcznie", "gry dodane ręcznie", "gier dodanych ręcznie"),
