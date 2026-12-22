@@ -1,0 +1,58 @@
+# Essai de l'installeur avant une release : mise à jour depuis la 0.2.0, puis premier lancement sur
+# un profil vierge. Rien n'est publié ; l'installeur et les captures sont joints au run.
+name: Essai de l'installeur
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ["chore/ludex-release-*"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: essai-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  essai:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+          cache: npm
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: "./src-tauri -> target"
+
+      - run: npm ci
+
+      - name: Installeur sans la clé des mises à jour
+        shell: pwsh
+        run: |
+          '{"bundle":{"createUpdaterArtifacts":false}}' | Set-Content essai.json
+          npx tauri build --config essai.json
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: installeur-essai
+          path: src-tauri/target/release/bundle/nsis/*-setup.exe
+
+      - name: Mise à jour puis premier lancement
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: ./scripts/essai-installeur.ps1
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: captures-essai
+          path: essai
