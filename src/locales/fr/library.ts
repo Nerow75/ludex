@@ -86,6 +86,7 @@ export default {
   },
 
   list: {
+    versions: (n: number) => `${n} versions`,
     columns: {
       title: "Titre",
       launcher: "Launcher",

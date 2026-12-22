@@ -37,6 +37,8 @@ function fold(s: string, camel = false): string[] {
     .filter(Boolean);
 }
 
+export const titleWords = (title: string): string[] => fold(title);
+
 interface Prepared {
   words: string[];
   joined: string;

@@ -2,6 +2,7 @@ import { afterEach, describe, expect, it } from "vitest";
 import { EDGE, gameMenu, placeMenu, placeSubmenu, stepEntry, type MenuEntry } from "./contextMenu";
 import type { Collection } from "./api";
 import { NO_RULES } from "./smart";
+import { groupVersions } from "./versions";
 import { jeu } from "../test/jeu";
 import { setLang } from "./i18n";
 
@@ -26,7 +27,7 @@ describe("gameMenu : entrées selon le jeu", () => {
   it("jeu ordinaire avec dossier", () => {
     const g = jeu({ installDir: "D:\\Jeux\\Hades" });
     const entries = gameMenu(g, collections);
-    expect(cles(entries)).toEqual(["play", "open", "sep-1", "favorite", "status", "collections", "sep-2", "folder", "shortcut", "rename", "hide"]);
+    expect(cles(entries)).toEqual(["play", "open", "sep-1", "favorite", "status", "collections", "sep-2", "link", "folder", "shortcut", "rename", "hide"]);
     const label = (key: string) => (entries.find((e) => e.key === key) as { label: string }).label;
     expect(label("favorite")).toBe("Ajouter aux favoris");
     expect(label("hide")).toBe("Masquer");
@@ -37,6 +38,17 @@ describe("gameMenu : entrées selon le jeu", () => {
     expect(entries.find((e) => e.key === "shortcut")).toMatchObject({ label: "Créer un raccourci sur le Bureau", action: { kind: "shortcut" } });
     expect(entries.find((e) => e.key === "favorite")).toMatchObject({ label: "Retirer des favoris" });
     expect(entries.find((e) => e.key === "hide")).toMatchObject({ label: "Afficher", action: { kind: "hide" } });
+  });
+  it("jeu en plusieurs versions : choisir celle à lancer, ou en séparer une", () => {
+    const card = groupVersions([jeu({ id: "steam:1", title: "Hades" }), jeu({ id: "epic:Min", title: "Hades", platform: "epic", lastPlayed: 5 })])[0];
+    const entries = gameMenu(card, [{ id: "c-1", name: "RPG", games: ["steam:1"] }]);
+    expect(cles(entries).slice(0, 3)).toEqual(["play", "versions", "open"]);
+    expect(sousMenu(entries, "versions")).toMatchObject([
+      { label: "Steam", role: "radio", checked: false, action: { kind: "playVersion", id: "steam:1" } },
+      { label: "Epic Games", role: "radio", checked: true, action: { kind: "playVersion", id: "epic:Min" } },
+    ]);
+    expect(sousMenu(entries, "separate")).toMatchObject([{ action: { kind: "separate", id: "steam:1" } }, { action: { kind: "separate", id: "epic:Min" } }]);
+    expect(sousMenu(entries, "collections")[0]).toMatchObject({ checked: true });
   });
   it("statut : quatre choix puis Aucun, le statut du jeu coché", () => {
     const statuts = sousMenu(gameMenu(jeu({ status: "done" }), []), "status");
@@ -110,7 +122,7 @@ describe("stepEntry", () => {
   });
   it("saute les séparateurs", () => {
     expect(stepEntry(entries, index("open"), 1)).toBe(index("favorite"));
-    expect(stepEntry(entries, index("folder"), -1)).toBe(index("collections"));
+    expect(stepEntry(entries, index("link"), -1)).toBe(index("collections"));
   });
   it("en boucle", () => {
     expect(stepEntry(entries, entries.length - 1, 1)).toBe(0);
@@ -133,6 +145,7 @@ describe("gameMenu en anglais", () => {
       "Remove from favorites",
       "Status",
       "Add to collection",
+      "Group with another game…",
       "Open folder",
       "Create desktop shortcut",
       "Rename",

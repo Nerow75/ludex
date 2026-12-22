@@ -61,6 +61,20 @@ export default {
     help: (max: number) =>
       `Separated by commas, ${max} at most: search finds them like the title, and an alias typed in full comes first.`,
   },
+  versions: {
+    title: "Versions",
+    choose: "Version to launch",
+    chooseTitle: (version: string) => `Show and launch the ${version} version`,
+    separate: (version: string) => `Separate the ${version} version`,
+    separateTitle: "Separate: this version gets its own card back",
+    link: "Group with another game",
+    search: (title: string) => `Game to group with ${title}`,
+    placeholder: "Game title",
+    found: "Games to group",
+    none: "No other game matches.",
+    type: "Type the title of the other version.",
+    help: "Each version keeps its own playtime, notes and saves. Nothing is mixed.",
+  },
   genres: {
     title: "Genres",
     fix: "Edit",

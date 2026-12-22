@@ -3,6 +3,7 @@ import { genreLabel } from "./format";
 import { neverPlayed } from "./home";
 import { t } from "./i18n";
 import { matchesStatus, STATUS_FILTER_LABEL, storyMinutes, type Facets, type Filter, type StatusFilter } from "./library";
+import { listed, platformsOf } from "./versions";
 
 /**
  * Collections automatiques : des critères gardés côté Rust (`collections.rs`), et les jeux qui les
@@ -54,7 +55,7 @@ const oneOf = <T>(wanted: readonly T[], has: readonly T[] | undefined) => !wante
 export function matchesRules(game: Game, r: SmartRules, now = Math.floor(Date.now() / 1000)): boolean {
   if (!hasRules(r)) return false;
   if (!oneOf(r.genres, game.details?.genres) || !oneOf(r.tags, game.details?.tags) || !oneOf(r.moods, game.details?.moods)) return false;
-  if (!oneOf(r.platforms, [game.platform])) return false;
+  if (!oneOf(r.platforms, platformsOf(game))) return false;
   if (r.statuses.length && !r.statuses.some((s) => matchesStatus(game, s))) return false;
   if (r.played && !matchesPlayed(game, r.played, now)) return false;
   if (r.storyMin !== null || r.storyMax !== null) {
@@ -65,7 +66,7 @@ export function matchesRules(game: Game, r: SmartRules, now = Math.floor(Date.no
 }
 
 /** Le jeu est dans la collection : rangé à la main, ou choisi par les critères. */
-export const inCollection = (c: Collection, game: Game): boolean => (c.rules ? matchesRules(game, c.rules) : c.games.includes(game.id));
+export const inCollection = (c: Collection, game: Game): boolean => (c.rules ? matchesRules(game, c.rules) : listed(c, game));
 
 /** Critères en quelques mots, un par entrée : « RPG », « 20 h au plus », « Jamais lancé »… */
 export function rulesSummary(r: SmartRules): string[] {

@@ -56,6 +56,7 @@ import {
   setGenres,
   setLaunchArgs,
   setStatus,
+  setVersions,
   STATUS_LABEL,
   type AddReport,
   type Collection,
@@ -126,6 +127,28 @@ import { LibraryList } from "./components/LibraryList";
 import { SHIFT_EVENT } from "./components/ProgressBoard";
 import { spatialNext } from "./lib/spatial";
 import { installPatch } from "./lib/install";
+import {
+  cardKey,
+  collectionTargets,
+  faceFor,
+  favoriteChanges,
+  ficheOf,
+  groupVersions,
+  hasVersion,
+  hiddenChanges,
+  inverse,
+  linkChanges,
+  onPlatform,
+  playingCards,
+  preferChanges,
+  separateChanges,
+  statusChanges,
+  versionLabel,
+  versionsOf,
+  withFace,
+  type Change,
+  type VersionPrefs,
+} from "./lib/versions";
 import { FAKE_GAMES, withFakeGames } from "./lib/fake";
 import { revealScroll } from "./lib/virtual";
 import { InlineInput } from "./components/InlineInput";
@@ -261,6 +284,15 @@ export default function App() {
   // Les applis masquées (Wallpaper Engine…) restent dans le scan mais n'apparaissent que dans « Masqués ».
   // Bibliothèque factice (mesures avec beaucoup de jeux) seulement dans une build faite pour : `FAKE_GAMES` vaut 0 sinon.
   const games = useMemo(() => (FAKE_GAMES ? withFakeGames(scan?.games ?? [], FAKE_GAMES) : scan?.games ?? []), [scan]);
+  const cards = useMemo(() => groupVersions(games), [games]);
+  const cardOf = useMemo(() => {
+    const byId = new Map(cards.flatMap((c) => versionsOf(c).map((v) => [v.id, c] as const)));
+    return (id: string | null | undefined): Game | null => {
+      const card = id ? byId.get(id) : undefined;
+      return card ? withFace(card, id) : null;
+    };
+  }, [cards]);
+  const cardPlaying = useMemo(() => playingCards(cards, playing), [cards, playing]);
   // Sections fixes, puis une par collection (après : les raccourcis Ctrl+1… des fixes ne bougent pas).
   const sections = useMemo<Section[]>(() => [...SECTIONS, ...collectionSections(collections, games)], [collections, games]);
   // Rendu appelé plus bas, une fois l'état (mise à jour, écran d'accueil) déclaré.
@@ -318,15 +350,23 @@ export default function App() {
   /** Paramètres affichés : toujours accessibles, même bibliothèque vide (tous les launchers désactivés). */
   const inSettings = custom && view.id === SETTINGS_ID;
   const scoped = useMemo(
-    () => (view.scope ? games.filter(view.scope) : games).filter((g) => !!draftSection || matchesStatus(g, statusFilter)),
-    [games, view, draftSection, statusFilter],
+    () => (view.scope ? cards.filter(view.scope) : cards).filter((g) => !!draftSection || matchesStatus(g, statusFilter)),
+    [cards, view, draftSection, statusFilter],
   );
   const activeFilter: Filter = view.filters && !view.filters(filter) ? "all" : filter;
-  const results = useMemo(() => selectGames(scoped, activeFilter, sort, query, draftSection ? NO_FACETS : facets), [scoped, activeFilter, sort, query, draftSection, facets]);
-  const recent = useMemo(() => recentGames(games, 4), [games]);
+  const found = useMemo(() => {
+    const list = selectGames(scoped, activeFilter, sort, query, draftSection ? NO_FACETS : facets);
+    if (activeFilter === "all" || activeFilter === "favorites" || activeFilter === "hidden") return list;
+    return list.map((g) => faceFor(g, activeFilter));
+  }, [scoped, activeFilter, sort, query, draftSection, facets]);
+  const results = useMemo(() => {
+    const i = found.findIndex((g) => g.id !== selectedId && hasVersion(g, selectedId));
+    return i < 0 ? found : found.map((g, n) => (n === i ? withFace(g, selectedId) : g));
+  }, [found, selectedId]);
+  const recent = useMemo(() => recentGames(cards, 4), [cards]);
   const selected =
     results.find((g) => g.id === selectedId) ??
-    (query ? results[0] : results.find((g) => g.id === recent[0]?.id) ?? results[0]) ??
+    (query ? results[0] : results.find((g) => hasVersion(g, recent[0]?.id)) ?? results[0]) ??
     null;
 
   const showToast = useCallback((next: Toast, ms = 3600) => {
@@ -383,7 +423,8 @@ export default function App() {
   }, []);
 
   /** Ouvre la fiche d'un jeu dans « Tous les jeux », avec un filtre qui le montre. */
-  const openGame = useCallback((game: Game) => {
+  const openGame = useCallback((target: Game) => {
+    const game = live.current.cardOf(target.id) ?? target;
     goTo("all");
     setQuery("");
     setFilter((f) => (game.hidden ? "hidden" : f !== "favorites" && matchesFilter(game, f) ? f : "all"));
@@ -738,44 +779,85 @@ export default function App() {
     setOpen(!(open && id === game.id));
   }, []);
 
-  const toggleFavorite = useCallback(async (game: Game) => {
-    const value = !game.favorite;
-    patchGame(game.id, { favorite: value });
+  const writeEach = useCallback(async <T,>(changes: readonly Change<T>[], patch: (value: T) => Partial<Game>, save: (id: string, value: T) => Promise<unknown>) => {
+    for (const c of changes) patchGame(c.id, patch(c.value));
+    const saved: Change<T>[] = [];
     try {
-      await setFavorite(game.id, value);
-      showUndo(value ? t.app.toast.favoriteAdded(game.title) : t.app.toast.favoriteRemoved(game.title), () => toggleFavorite({ ...game, favorite: value }));
+      for (const c of changes) {
+        await save(c.id, c.value);
+        saved.push(c);
+      }
     } catch (e) {
-      patchGame(game.id, { favorite: !value });
+      for (const c of changes) patchGame(c.id, patch(c.before));
+      for (const c of saved) await save(c.id, c.before).catch(() => {});
+      throw e;
+    }
+  }, [patchGame]);
+
+  const writeFavorites = useCallback(async (title: string, changes: Change<boolean>[]) => {
+    if (!changes.length) return;
+    try {
+      await writeEach(changes, (favorite) => ({ favorite }), setFavorite);
+      showUndo(changes[0].value ? t.app.toast.favoriteAdded(title) : t.app.toast.favoriteRemoved(title), () => writeFavorites(title, inverse(changes)));
+    } catch (e) {
       showToast({ title: t.app.toast.favoriteFailed, detail: String(e), error: true }, 5000);
     }
-  }, [patchGame, showToast, showUndo]);
+  }, [writeEach, showToast, showUndo]);
+  const toggleFavorite = useCallback((game: Game) => writeFavorites(game.title, favoriteChanges(game, !game.favorite)), [writeFavorites]);
 
-  const toggleHidden = useCallback(async (game: Game) => {
-    const value = !game.hidden;
-    patchGame(game.id, { hidden: value });
+  const writeHidden = useCallback(async (title: string, changes: Change<boolean>[]) => {
+    if (!changes.length) return;
+    const value = changes[0].value;
     try {
-      await setHidden(game.id, value);
+      await writeEach(changes, (hidden) => ({ hidden }), setHidden);
       if (value) setOpen(false);
-      showUndo(value ? t.app.toast.hidden(game.title) : t.app.toast.unhidden(game.title), () => toggleHidden({ ...game, hidden: value }));
+      showUndo(value ? t.app.toast.hidden(title) : t.app.toast.unhidden(title), () => writeHidden(title, inverse(changes)));
     } catch (e) {
-      patchGame(game.id, { hidden: !value });
       showToast({ title: t.app.toast.hiddenFailed, detail: String(e), error: true }, 5000);
     }
-  }, [patchGame, showToast, showUndo]);
+  }, [writeEach, showToast, showUndo]);
+  const toggleHidden = useCallback((game: Game) => writeHidden(game.title, hiddenChanges(game, !game.hidden)), [writeHidden]);
 
-  /** Statut de progression, affiché tout de suite, puis « Annuler » pendant 5 s. */
-  const changeStatus = useCallback(async (game: Game, status: Status | null) => {
-    const before = game.status;
-    if (before === status) return;
-    patchGame(game.id, { status });
+  const writeStatus = useCallback(async (title: string, status: Status | null, before: Status | null, changes: Change<Status | null>[]) => {
+    if (!changes.length) return;
     try {
-      await setStatus(game.id, status);
-      showUndo(status ? t.app.toast.status(game.title, STATUS_LABEL[status]) : t.app.toast.statusCleared(game.title), () => changeStatus({ ...game, status }, before));
+      await writeEach(changes, (value) => ({ status: value }), setStatus);
+      showUndo(status ? t.app.toast.status(title, STATUS_LABEL[status]) : t.app.toast.statusCleared(title), () => writeStatus(title, before, status, inverse(changes)));
     } catch (e) {
-      patchGame(game.id, { status: before });
       showToast({ title: t.app.toast.statusFailed, detail: String(e), error: true }, 5000);
     }
+  }, [writeEach, showToast, showUndo]);
+  /** Statut de progression, affiché tout de suite, puis « Annuler » pendant 5 s. */
+  const changeStatus = useCallback((game: Game, status: Status | null) => writeStatus(game.title, status, game.status, statusChanges(game, status)), [writeStatus]);
+
+  const writeVersions = useCallback(async (changes: Change<VersionPrefs>[], done?: { title: string; undone: string }) => {
+    if (!changes.length) return;
+    for (const c of changes) patchGame(c.id, c.value);
+    try {
+      await setVersions(changes.map((c) => ({ id: c.id, ...c.value })));
+      if (done) showUndo(done.title, () => writeVersions(inverse(changes), { title: done.undone, undone: done.title }));
+    } catch (e) {
+      for (const c of changes) patchGame(c.id, c.before);
+      showToast({ title: t.app.toast.versionsFailed, detail: String(e), error: true }, 5000);
+    }
   }, [patchGame, showToast, showUndo]);
+  const chooseVersion = useCallback((game: Game, id: string) => {
+    setSelectedId(id);
+    return writeVersions(preferChanges(game, id));
+  }, [writeVersions]);
+  const separateVersion = useCallback((game: Game, id: string) => {
+    const version = versionsOf(game).find((v) => v.id === id);
+    if (!version) return;
+    const text = t.app.toast;
+    return writeVersions(separateChanges(game, id), {
+      title: text.separated(version.title, versionLabel(version, versionsOf(game))),
+      undone: text.grouped(version.title),
+    });
+  }, [writeVersions]);
+  const linkGames = useCallback((game: Game, other: Game) => {
+    const text = t.app.toast;
+    return writeVersions(linkChanges(game, other, `v-${Date.now().toString(36)}`), { title: text.grouped(game.title), undone: text.ungrouped(game.title) });
+  }, [writeVersions]);
 
   const changeNote = useCallback(async (game: Game, note: string) => {
     patchGame(game.id, { note: note.trim() || null });
@@ -817,18 +899,19 @@ export default function App() {
 
   const setMine = (mine: Collection[]) => setCollections((c) => ({ steam: c?.steam ?? [], mine }));
 
-  /** Ajoute un jeu à une collection ou l'en retire, puis « Annuler » pendant 5 s. */
-  const toggleCollection = useCallback(async (game: Game, collection: Collection, value: boolean) => {
+  const writeCollection = useCallback(async (title: string, collection: Collection, ids: readonly string[], value: boolean) => {
     try {
-      setMine(await setInCollection(collection.id, game.id, value));
-      showUndo(
-        value ? t.app.toast.addedTo(game.title, collection.name) : t.app.toast.removedFrom(game.title, collection.name),
-        () => toggleCollection(game, collection, !value),
-      );
+      for (const id of ids) setMine(await setInCollection(collection.id, id, value));
+      showUndo(value ? t.app.toast.addedTo(title, collection.name) : t.app.toast.removedFrom(title, collection.name), () => writeCollection(title, collection, ids, !value));
     } catch (e) {
       showToast({ title: t.app.toast.collectionFailed, detail: String(e), error: true }, 5000);
     }
   }, [showToast, showUndo]);
+  /** Ajoute un jeu à une collection ou l'en retire, puis « Annuler » pendant 5 s. */
+  const toggleCollection = useCallback(async (game: Game, collection: Collection, value: boolean) => {
+    const ids = collectionTargets(collection, game, value);
+    if (ids.length) await writeCollection(game.title, collection, ids, value);
+  }, [writeCollection]);
 
   /** Nouvelle collection : depuis une fiche (le jeu y entre), ou depuis la barre (on l'ouvre). */
   const newCollection = useCallback(async (name: string, game: Game | null) => {
@@ -837,7 +920,7 @@ export default function App() {
       setMine(mine);
       const created = mine.find((c) => c.id === id);
       if (game && created) {
-        showUndo(t.app.toast.addedTo(game.title, created.name), () => toggleCollection(game, created, false));
+        showUndo(t.app.toast.addedTo(game.title, created.name), () => writeCollection(game.title, created, [game.id], false));
       } else if (game) {
         showToast({ title: t.app.toast.addedTo(game.title, name) });
       } else {
@@ -847,7 +930,7 @@ export default function App() {
     } catch (e) {
       showToast({ title: t.app.toast.collectionNotCreated, detail: String(e), error: true }, 5000);
     }
-  }, [goTo, showToast, showUndo, toggleCollection]);
+  }, [goTo, showToast, showUndo, writeCollection]);
 
   /** Ouvre l'éditeur : collection existante, ou nouvelle avec les critères donnés. */
   const editSmart = useCallback((next: SmartDraft) => {
@@ -1066,8 +1149,8 @@ export default function App() {
 
   // Raccourcis globaux. L'état courant passe par une ref pour n'abonner l'écouteur qu'une fois.
   const sectionIds = sections.map((s) => s.id);
-  const live = useRef({ draft, results, selected, open, query, facets, changeFacets, play, toggleFavorite, refresh, openAddGames, custom, sectionId: view.id, sectionIds, goTo, toggleSidebar, games, layout });
-  live.current = { draft, results, selected, open, query, facets, changeFacets, play, toggleFavorite, refresh, openAddGames, custom, sectionId: view.id, sectionIds, goTo, toggleSidebar, games, layout };
+  const live = useRef({ draft, results, selected, open, query, facets, changeFacets, play, toggleFavorite, refresh, openAddGames, custom, sectionId: view.id, sectionIds, goTo, toggleSidebar, cardOf, layout });
+  live.current = { draft, results, selected, open, query, facets, changeFacets, play, toggleFavorite, refresh, openAddGames, custom, sectionId: view.id, sectionIds, goTo, toggleSidebar, cardOf, layout };
 
   // Annonce récente d'un jeu « En cours » (vérifiée une fois par jour côté Rust) : toast, « Voir »
   // ouvre sa fiche sur l'onglet Actualités.
@@ -1077,7 +1160,7 @@ export default function App() {
       if (!news) return;
       const first = alerts[0];
       const show = () => {
-        const game = live.current.games.find((g) => g.id === first.id);
+        const game = live.current.cardOf(first.id);
         if (!game) return;
         remember("ficheTab", "news");
         openGame(game);
@@ -1114,7 +1197,7 @@ export default function App() {
       } else if (n.target === "wishlist") {
         live.current.goTo("wishlist");
       } else if (n.target === "game") {
-        const game = live.current.games.find((g) => g.id === n.id);
+        const game = live.current.cardOf(n.id);
         if (!game) return;
         if (n.tab) remember("ficheTab", n.tab);
         openGame(game);
@@ -1126,7 +1209,7 @@ export default function App() {
   /** Ouvre la fiche d'un jeu : sur place s'il est dans la grille affichée, sinon dans « Tous les jeux ». */
   const showFiche = (game: Game, edit?: FicheEdit) => {
     const s = live.current;
-    if (!s.custom && s.results.some((g) => g.id === game.id)) {
+    if (!s.custom && s.results.some((g) => hasVersion(g, game.id))) {
       setSelectedId(game.id);
       setOpen(true);
     } else {
@@ -1136,7 +1219,7 @@ export default function App() {
   };
 
   const openMenu = (m: MenuState) => {
-    if (!live.current.games.some((g) => g.id === m.gameId)) return;
+    if (!live.current.cardOf(m.gameId)) return;
     menuRef.current = m;
     setMenu(m);
   };
@@ -1169,6 +1252,14 @@ export default function App() {
     switch (a.kind) {
       case "play":
         return void play(game);
+      case "playVersion": {
+        const version = cardOf(a.id);
+        return void (version && play(version));
+      }
+      case "separate":
+        return void separateVersion(game, a.id);
+      case "link":
+        return showFiche(game, "link");
       case "open":
         return showFiche(game);
       case "favorite":
@@ -1191,7 +1282,7 @@ export default function App() {
         return void toggleHidden(game);
     }
   };
-  const menuGame = menu ? games.find((g) => g.id === menu.gameId) ?? null : null;
+  const menuGame = menu ? cardOf(menu.gameId) : null;
   const menuEntries = useMemo(() => (menuGame ? gameMenu(menuGame, collections?.mine ?? []) : []), [menuGame, collections]);
 
   // Clic droit : menu maison sur une jaquette, une tuile ou une ligne de l'historique ; ailleurs, le
@@ -1427,7 +1518,7 @@ export default function App() {
   const announceText = !scan || emptyLibrary
     ? ""
     : custom
-      ? scan.partial ? "" : t.app.announce.loaded(gamesCount(games.filter((g) => !g.hidden && !g.isTool).length))
+      ? scan.partial ? "" : t.app.announce.loaded(gamesCount(cards.filter((g) => !g.hidden && !g.isTool).length))
       : libraryAnnouncement({
           section: view.label,
           count: results.length,
@@ -1457,7 +1548,7 @@ export default function App() {
   // Un filtre par launcher qui a au moins un jeu (un launcher installé mais vide n'encombre pas la barre),
   // parmi ceux que la section propose.
   const filters = FILTERS.filter(
-    (f) => (view.filters?.(f) ?? true) && (f === "all" || f === "favorites" || f === "hidden" || f === activeFilter || scoped.some((g) => g.platform === f)),
+    (f) => (view.filters?.(f) ?? true) && (f === "all" || f === "favorites" || f === "hidden" || f === activeFilter || PLATFORMS.some((p) => p === f && scoped.some((g) => onPlatform(g, p)))),
   );
   const changeFilter = (f: Filter) => {
     setFilter(f);
@@ -1554,8 +1645,10 @@ export default function App() {
     }
   });
   const showPadHints = padConnected && padHints;
-  const journalGame = (journalGameId && games.find((g) => g.id === journalGameId)) || null;
-  const sectionContext: SectionContext = { games, partial: !!scan?.partial, playing, openGame, play, showTag, showMood, showGenre, setStatus: changeStatus, journalGame, showWholeJournal: () => setJournalGameId(null), showUndo, openSettings: () => goTo(SETTINGS_ID) };
+  const launchedCard = launching ? cardOf(launching.id) : null;
+  const launched = launchedCard && ficheOf(launchedCard);
+  const journalGame = cardOf(journalGameId);
+  const sectionContext: SectionContext = { games, cards, partial: !!scan?.partial, playing: cardPlaying, openGame, play, showTag, showMood, showGenre, setStatus: changeStatus, journalGame, showWholeJournal: () => setJournalGameId(null), showUndo, openSettings: () => goTo(SETTINGS_ID) };
   const changeStatusFilter = (f: StatusFilter) => {
     setStatusFilter(f);
     setOpen(false);
@@ -1570,8 +1663,12 @@ export default function App() {
     <GameStrip
       // Nouvelle ouverture par `openGame` (« Voir » d'une actualité, notification) : la fiche est
       // recréée et relit l'onglet demandé, même si elle était déjà ouverte sur ce jeu.
-      key={`strip-${g.id}-${reveal?.id === g.id ? reveal.key : 0}`}
-      game={g}
+      key={`strip-${cardKey(g)}-${reveal && hasVersion(g, reveal.id) ? reveal.key : 0}`}
+      game={ficheOf(g)}
+      cards={cards}
+      onVersion={chooseVersion}
+      onSeparate={separateVersion}
+      onLink={linkGames}
       notch={notch}
       playing={playing.has(g.id)}
       onPlay={play}
@@ -1760,7 +1857,7 @@ export default function App() {
               <SmartEditor
                 key={draft.id ?? "new"}
                 draft={draft}
-                games={games}
+                games={cards}
                 count={results.length}
                 saving={savingDraft}
                 onChange={setDraft}
@@ -1951,7 +2048,7 @@ export default function App() {
                 selectedId={selected?.id ?? null}
                 open={open}
                 sort={sort}
-                playing={playing}
+                playing={cardPlaying}
                 onSort={changeSort}
                 onSelect={select}
                 onPlay={play}
@@ -1963,7 +2060,7 @@ export default function App() {
                 selectedId={selected?.id ?? null}
                 open={open}
                 meta={meta}
-                playing={playing}
+                playing={cardPlaying}
                 onSelect={select}
                 onPlay={play}
                 onFavorite={toggleFavorite}
@@ -2042,8 +2139,8 @@ export default function App() {
 
       {showCouch && (
         <CouchMode
-          games={games}
-          playing={playing}
+          games={cards}
+          playing={cardPlaying}
           pad={showPadHints}
           onPlay={play}
           onFavorite={toggleFavorite}
@@ -2064,10 +2161,10 @@ export default function App() {
         />
       )}
 
-      {launching && games.some((g) => g.id === launching.id) && (
+      {launching && launched && (
         <LaunchScreen
           key={launching.key}
-          game={games.find((g) => g.id === launching.id)!}
+          game={launched}
           alreadyPlaying={launching.alreadyPlaying}
           error={launching.error}
           closeRef={launchClose}

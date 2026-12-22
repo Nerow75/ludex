@@ -2,6 +2,7 @@ import { MOODS, STATUSES, type Game, type Mood, type Platform, type Status } fro
 import { cleanTitle, formatAchievements, formatPlaytime, formatSize, relativeTime, releaseYear } from "./format";
 import { live, locale, t } from "./i18n";
 import { prepareQuery, searchRank } from "./search";
+import { onPlatform } from "./versions";
 
 export type Filter = "all" | "favorites" | "hidden" | Platform;
 export type Sort = "recent" | "playtime" | "title" | "size" | "year" | "achievements" | "lifespan";
@@ -105,7 +106,7 @@ export function matchesFilter(game: Game, filter: Filter): boolean {
   if (filter === "hidden") return game.hidden;
   if (game.hidden) return false;
   if (filter === "favorites") return game.favorite;
-  return filter === "all" || game.platform === filter;
+  return filter === "all" || onPlatform(game, filter);
 }
 
 export function matchesFacets(game: Game, { tag, mood, genre }: Facets): boolean {

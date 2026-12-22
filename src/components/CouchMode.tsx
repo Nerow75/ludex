@@ -9,11 +9,13 @@ import { couchTyped } from "../lib/couchSearch";
 import { formatAchievements, formatClock, formatDuration, formatPlaytime, genreLabel, installBadge, relativeTime, releaseYear } from "../lib/format";
 import { t, useLang } from "../lib/i18n";
 import { spatialNext } from "../lib/spatial";
+import { hasVersion, platformsLabel, versionLabel, versionsOf } from "../lib/versions";
 import { Art, Logo } from "./Art";
 import { CouchFx, useCouchBackdrop } from "./CouchBackdrop";
 import { CouchCard } from "./CouchCard";
 import { CouchSearch, type CouchSearchControl } from "./CouchSearch";
 import { lastSessionText, storyLeft, useLastSession } from "./GameStrip";
+import { LauncherIcon } from "./LauncherIcon";
 import { CloseIcon, LudexMark, PlayIcon, SearchIcon, StarIcon } from "./Icons";
 
 interface Props {
@@ -40,7 +42,7 @@ export default function CouchMode({ games, playing, pad, onPlay, onFavorite, onE
   // Titres des rangées dans la langue actuelle : recalculées au changement de langue.
   const lang = useLang();
   const rows = useMemo(() => couchRows(games, playing), [games, playing, lang]);
-  const byId = useMemo(() => new Map(games.map((g) => [g.id, g])), [games]);
+  const byId = useMemo(() => new Map(games.flatMap((g) => versionsOf(g).map((v) => [v.id, g] as const))), [games]);
   const [focusKey, setFocusKey] = useState<string | null>(() => initialFocus(rows, games, playing));
   const [ficheId, setFicheId] = useState<string | null>(null);
   /** Recherche ouverte, avec la lettre qui l'a ouverte ; `null` : les rangées. */
@@ -58,7 +60,7 @@ export default function CouchMode({ games, playing, pad, onPlay, onFavorite, onE
     const id = focusKey?.slice(focusKey.indexOf("/") + 1);
     return (
       keys.find((k) => k.key === focusKey) ??
-      keys.find((k) => k.game.id === id) ??
+      keys.find((k) => hasVersion(k.game, id)) ??
       keys.find((k) => k.key === initialFocus(rows, games, playing)) ??
       null
     );
@@ -364,7 +366,7 @@ function GameInfo({ game, live }: { game: Game; live: boolean }) {
   const install = installBadge(game.installState);
   const year = releaseYear(game.details?.releaseDate ?? null);
   const text = t.extras.couch;
-  const meta = [PLATFORM_LABEL[game.platform], ...(game.details?.genres.slice(0, 2).map(genreLabel) ?? []), year].filter(Boolean).join(" · ");
+  const meta = [platformsLabel(game), ...(game.details?.genres.slice(0, 2).map(genreLabel) ?? []), year].filter(Boolean).join(" · ");
   const facts = [
     game.playtimeMinutes !== null && game.playtimeMinutes > 0 ? text.played(formatPlaytime(game.playtimeMinutes)) : null,
     game.lastPlayed ? text.lastPlayed(relativeTime(game.lastPlayed)) : text.neverLaunched,
@@ -407,7 +409,12 @@ function CouchFiche({ game, live, onPlay, onFavorite }: { game: Game; live: bool
       <Logo game={game} className="couch__logo couch__logo--big" />
       {game.details?.description && <p className="couch__desc">{game.details.description}</p>}
       <div className="couch__acts">
-        <button type="button" className="btn-play" data-couch-btn onClick={() => onPlay(game)}><PlayIcon /> {text.play}</button>
+        <button type="button" className="btn-play" data-couch-btn onClick={() => onPlay(game)}><PlayIcon /> {game.versions ? text.playVersion(versionLabel(game, game.versions)) : text.play}</button>
+        {game.versions?.filter((v) => v.id !== game.id).map((v) => (
+          <button key={v.id} type="button" className="btn-ghost" data-couch-btn onClick={() => onPlay(v)}>
+            <LauncherIcon platform={v.platform} /> {text.playVersion(versionLabel(v, game.versions))}
+          </button>
+        ))}
         <button type="button" className="btn-ghost" data-couch-btn aria-pressed={game.favorite} onClick={() => onFavorite(game)}>
           <StarIcon filled={game.favorite} /> {game.favorite ? text.inFavorites : text.addFavorite}
         </button>

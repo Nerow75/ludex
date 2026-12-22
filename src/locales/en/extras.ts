@@ -38,6 +38,7 @@ export default {
     },
     today: "Today",
     todayTitle: "Sessions tracked by Ludex",
+    playVersion: (version: string) => `Play on ${version}`,
     played: (playtime: string) => `${playtime} played`,
     lastPlayed: (when: string) => `Played ${when}`,
     neverLaunched: "Never launched",
@@ -96,6 +97,9 @@ export default {
   menu: {
     play: "Play",
     open: "View details",
+    playVersion: "Play version",
+    separate: "Separate a version",
+    link: "Group with another game…",
     addFavorite: "Add to favorites",
     removeFavorite: "Remove from favorites",
     status: "Status",

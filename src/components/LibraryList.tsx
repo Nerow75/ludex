@@ -1,4 +1,5 @@
 import { Fragment, memo, useRef, type ReactNode } from "react";
+import { cardKey, platformsLabel, platformsOf } from "../lib/versions";
 import { PLATFORM_LABEL, type Game } from "../lib/api";
 import { formatAchievements, formatDate, formatPlaytime, formatSize, genreLabel, installBadge, relativeTime, releaseYear } from "../lib/format";
 import { t, useLang, type Messages } from "../lib/i18n";
@@ -71,7 +72,7 @@ export function LibraryList({ games, selectedId, open, sort, playing, onSort, on
     item: ":scope > .lrow",
   });
   const row = (g: Game) => (
-    <Fragment key={g.id}>
+    <Fragment key={cardKey(g)}>
       <ListRow game={g} selected={g.id === selectedId} expanded={open && g.id === selectedId} playing={playing.has(g.id)} onSelect={onSelect} onPlay={onPlay} />
       {open && g.id === selectedId && renderStrip(g, NOTCH)}
     </Fragment>
@@ -144,7 +145,7 @@ const ListRow = memo(function ListRow({ game, selected, expanded, playing, onSel
           {game.favorite && <span className="lrow__fav"><StarIcon filled /></span>}
           {playing ? <span className="live">{t.library.inGame}</span> : badge && <span className="live is-pending">{badge}</span>}
         </span>
-        <span className="lc--plat"><LauncherIcon platform={game.platform} />{PLATFORM_LABEL[game.platform]}</span>
+        <span className="lc--plat" title={platformsLabel(game)}>{platformsOf(game).map((p) => <LauncherIcon key={p} platform={p} />)}{game.versions ? list.versions(game.versions.length) : PLATFORM_LABEL[game.platform]}</span>
         <span className="lc--genres" title={genres}>
           {genres ? genres : <Missing />}
         </span>

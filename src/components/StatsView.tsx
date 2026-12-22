@@ -64,7 +64,7 @@ function Card({ id, area, title, source, children }: { id: string; area: string;
  * launcher, sinon cumul de Ludex) sert au top, aux launchers et aux genres ; les sessions mesurées
  * par Ludex (commande `stats`) servent aux mois et aux séries ; les succès viennent du cache de Steam.
  */
-export function StatsView({ games, playing, openGame, showGenre }: SectionContext) {
+export function StatsView({ games, cards, playing, openGame, showGenre }: SectionContext) {
   // Libellés des genres et des launchers relus au changement de langue.
   const language = useLang();
   const [info, setInfo] = useState<StatsInfo | null>(null);
@@ -86,7 +86,7 @@ export function StatsView({ games, playing, openGame, showGenre }: SectionContex
   }, [playing, unlocked]);
 
   const totals = useMemo(() => playtimeTotals(games), [games]);
-  const top = useMemo(() => topGames(games), [games, language]);
+  const top = useMemo(() => topGames(cards), [cards, language]);
   const launchers = useMemo(() => launcherShares(games), [games, language]);
   const genres = useMemo(() => genreStats(games), [games, language]);
   const a = t.activity;

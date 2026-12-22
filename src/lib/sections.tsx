@@ -3,6 +3,7 @@ import type { CollectionsInfo, Game, Mood, Status } from "./api";
 import { t } from "./i18n";
 import { titleOrder, type Filter } from "./library";
 import { inCollection } from "./smart";
+import { versionsOf } from "./versions";
 import { HistoryList } from "../components/HistoryList";
 import { HomeView } from "../components/HomeView";
 import { ProgressBoard } from "../components/ProgressBoard";
@@ -21,6 +22,7 @@ import { NotInstalledView } from "../components/NotInstalledView";
 /** Ce que l'écran d'une section reçoit de l'application. À compléter quand une section en a besoin. */
 export interface SectionContext {
   games: Game[];
+  cards: Game[];
   /** Premier affichage du démarrage : EA, Battle.net et « Autres » encore en lecture. */
   partial: boolean;
   /** Jeux dont une session est en cours. */
@@ -103,7 +105,7 @@ export const SECTIONS: readonly Section[] = [
     id: "for-you",
     get label() { return text().forYou; },
     icon: HomeIcon,
-    render: (ctx) => <HomeView {...ctx} />,
+    render: (ctx) => <HomeView {...ctx} games={ctx.cards} />,
   },
   {
     id: "all",
@@ -123,21 +125,21 @@ export const SECTIONS: readonly Section[] = [
     id: "tags",
     get label() { return text().tags; },
     icon: TagIcon,
-    render: (ctx) => <TagsView {...ctx} />,
+    render: (ctx) => <TagsView {...ctx} games={ctx.cards} />,
   },
   {
     id: "progress",
     get label() { return text().progress; },
     icon: BoardIcon,
     group: ACTIVITY_GROUP,
-    render: (ctx) => <ProgressBoard {...ctx} />,
+    render: (ctx) => <ProgressBoard {...ctx} games={ctx.cards} />,
   },
   {
     id: "history",
     get label() { return text().history; },
     icon: ClockIcon,
     group: ACTIVITY_GROUP,
-    render: (ctx) => <HistoryList {...ctx} />,
+    render: (ctx) => <HistoryList {...ctx} games={ctx.cards} />,
   },
   // Frise jour par jour : sessions, succès Steam et captures.
   {
@@ -244,12 +246,11 @@ const byName = (a: { name: string }, b: { name: string }) => titleOrder().compar
 export function collectionSections(info: CollectionsInfo | null, games: Game[]): Section[] {
   if (!info) return [];
   const mine = info.mine.map((c): Section => {
-    const ids = new Set(c.games);
     return {
       id: `col:${c.id}`,
       label: c.name,
       icon: c.rules ? SparkIcon : StackIcon,
-      scope: c.rules ? (g) => inCollection(c, g) : (g) => ids.has(g.id),
+      scope: (g) => inCollection(c, g),
       filters: launchersOnly,
       group: MINE_GROUP,
       collection: { id: c.id, kind: "mine" },
@@ -266,7 +267,7 @@ export function collectionSections(info: CollectionsInfo | null, games: Game[]):
         id: `steam-col:${c.id}`,
         label: c.name,
         icon: TagIcon,
-        scope: (g) => ids.has(g.id),
+        scope: (g) => versionsOf(g).some((v) => ids.has(v.id)),
         filters: launchersOnly,
         group: STEAM_GROUP,
         collection: { id: c.id, kind: "steam" },

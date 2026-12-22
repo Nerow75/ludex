@@ -52,6 +52,7 @@ import { FICHE_TAB_KEY } from "../lib/guide";
 import { remember, remembered } from "../lib/library";
 import { spatialNext, type Direction } from "../lib/spatial";
 import { inCollection } from "../lib/smart";
+import { listed } from "../lib/versions";
 import { AchievementList } from "./AchievementList";
 import { Art, Logo } from "./Art";
 import { gameSummary } from "./JournalView";
@@ -67,11 +68,16 @@ import { ModsPanel } from "./ModsPanel";
 import { PerformancePanel } from "./PerformancePanel";
 import { shownSessions } from "../lib/performance";
 import { SavesPanel } from "./SavesPanel";
+import { VersionsPanel, VersionSwitch } from "./VersionsPanel";
 import { RequirementsPanel } from "./RequirementsPanel";
 import { markFocus, restoreFocus } from "./focus";
 
 interface Props {
   game: Game;
+  cards: readonly Game[];
+  onVersion: (game: Game, id: string) => void;
+  onSeparate: (game: Game, id: string) => void;
+  onLink: (game: Game, other: Game) => void;
   /** Position horizontale (px) du centre de la jaquette, pour la flèche. */
   notch: number;
   /** Une session suivie par Ludex est en cours. */
@@ -121,7 +127,7 @@ interface Props {
 }
 
 /** Champ de la fiche qu'une autre partie de l'app peut ouvrir. */
-export type FicheEdit = "rename" | "collection";
+export type FicheEdit = "rename" | "collection" | "link";
 
 /** Onglets de la fiche, dans l'ordre de la barre. */
 const TABS = ["overview", "achievements", "shots", "saves", "sessions", "performance", "journal", "news", "mods"] as const;
@@ -706,6 +712,10 @@ export function ficheNext(fiche: HTMLElement, from: HTMLElement, dir: Direction)
 /** Fiche du jeu, dépliée sous la rangée de sa jaquette : en-tête, chiffres, onglets et colonne de droite. */
 export function GameStrip({
   game,
+  cards,
+  onVersion,
+  onSeparate,
+  onLink,
   notch,
   playing,
   onPlay,
@@ -740,11 +750,13 @@ export function GameStrip({
   const [editingNote, setEditingNote] = useState(false);
   const [showCollections, setShowCollections] = useState(false);
   const [creating, setCreating] = useState(false);
+  const [linking, setLinking] = useState(false);
   const [chosen, setChosen] = useState<Tab>(() => remembered(TAB_KEY, TABS, "overview"));
   // Demande venue du menu contextuel : le champ s'ouvre (et prend le focus) dès que la fiche est là.
   useEffect(() => {
     if (!edit) return;
     if (edit === "rename") setRenaming(true);
+    else if (edit === "link") setLinking(true);
     else {
       setShowCollections(true);
       setCreating(true);
@@ -821,6 +833,7 @@ export function GameStrip({
           {details && <p className="strip__meta" title={details.title}>{details.line}</p>}
           <div className="strip__acts">
             <button type="button" className="btn-play" data-nav onClick={() => onPlay(game)}><PlayIcon /> {t.fiche.play}</button>
+            <VersionSwitch game={game} onChoose={onVersion} />
             <button
               type="button"
               className="btn-icon"
@@ -989,13 +1002,13 @@ export function GameStrip({
                 aria-expanded={showCollections}
                 onClick={() => setShowCollections((v) => !v)}
               >
-                {showCollections ? t.fiche.close : manual.some((c) => c.games.includes(game.id)) ? t.fiche.collections.edit : t.fiche.collections.add}
+                {showCollections ? t.fiche.close : manual.some((c) => listed(c, game)) ? t.fiche.collections.edit : t.fiche.collections.add}
               </button>
             </div>
             {showCollections ? (
               <div className="strip__cols" role="group" aria-label={t.fiche.collections.title}>
                 {manual.map((c) => {
-                  const inside = c.games.includes(game.id);
+                  const inside = listed(c, game);
                   return (
                     <button key={c.id} type="button" className="chip" data-nav aria-pressed={inside} onClick={() => onToggleCollection(game, c, !inside)}>
                       {c.name}
@@ -1021,6 +1034,8 @@ export function GameStrip({
               <p className="strip__member">{member.length ? member.map((c) => t.fiche.collections.quoted(c.name)).join(", ") : t.fiche.collections.none}</p>
             )}
           </div>
+
+          <VersionsPanel game={game} cards={cards} linking={linking} onLinking={setLinking} onSeparate={onSeparate} onLink={onLink} />
 
           <Genres game={game} onGenres={onGenres} />
 

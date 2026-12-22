@@ -1,4 +1,5 @@
 import { Fragment, useLayoutEffect, useRef, useState, type ReactNode } from "react";
+import { cardKey } from "../lib/versions";
 import type { Game } from "../lib/api";
 import { virtualDisabled } from "../lib/fake";
 import { VIRTUAL_MIN } from "../lib/virtual";
@@ -65,7 +66,7 @@ export function LibraryGrid({ games, selectedId, open, meta, playing, onSelect, 
   });
 
   const card = (g: Game) => (
-    <GameCard key={g.id} game={g} selected={g.id === selectedId} expanded={showStrip && g.id === selectedId} meta={meta(g)} playing={playing.has(g.id)} onSelect={onSelect} onPlay={onPlay} onFavorite={onFavorite} />
+    <GameCard key={cardKey(g)} game={g} selected={g.id === selectedId} expanded={showStrip && g.id === selectedId} meta={meta(g)} playing={playing.has(g.id)} onSelect={onSelect} onPlay={onPlay} onFavorite={onFavorite} />
   );
 
   let content: ReactNode;
@@ -84,7 +85,7 @@ export function LibraryGrid({ games, selectedId, open, meta, playing, onSelect, 
     content = items;
   } else {
     content = games.map((g, i) => (
-      <Fragment key={g.id}>
+      <Fragment key={cardKey(g)}>
         {card(g)}
         {showStrip && i === rowEnd && renderStrip(games[index], notch)}
       </Fragment>

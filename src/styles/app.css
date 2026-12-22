@@ -554,8 +554,8 @@ kbd {
 /* Launcher : petit logo en haut à droite. Favori : étoile en haut à gauche, toujours là sur un favori,
    au survol (ou jaquette choisie) sinon ; un clic l'ajoute ou la retire (Annuler dans le toast). */
 .card__plat {
-  position: absolute; z-index: 1; right: var(--lx-space-2); top: var(--lx-space-2); width: 24px; height: 24px; border-radius: var(--lx-radius-full);
-  display: grid; place-items: center; background: var(--lx-art-badge); color: var(--lx-on-art-2);
+  position: absolute; z-index: 1; right: var(--lx-space-2); top: var(--lx-space-2); min-width: 24px; height: 24px; padding: 0 var(--lx-space-1); border-radius: var(--lx-radius-full);
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--lx-space-1); background: var(--lx-art-badge); color: var(--lx-on-art-2);
 }
 .card__star {
   position: absolute; z-index: 2; left: var(--lx-space-2); top: var(--lx-space-2); width: var(--lx-control-s); height: var(--lx-control-s); border: 0; border-radius: var(--lx-radius-full);
@@ -756,6 +756,21 @@ kbd {
   color: var(--lx-text-2); font-size: var(--lx-fs-xs); transition: background-color var(--lx-dur-2) var(--lx-ease), color var(--lx-dur-2) var(--lx-ease);
 }
 .fiche__link:hover { background: var(--lx-surface-2); color: var(--lx-text); }
+.strip__acts .versions__switch { flex-wrap: wrap; max-width: 100%; }
+.versions { display: flex; flex-direction: column; gap: var(--lx-space-1); margin: 0; padding: 0; list-style: none; }
+.versions__row, .versions__pick { display: flex; align-items: center; gap: var(--lx-space-2); min-width: 0; }
+.versions__row { min-height: var(--lx-control-l); color: var(--lx-text-2); }
+.versions__pick {
+  padding: var(--lx-space-1) var(--lx-space-2); border: 0; border-radius: var(--lx-radius-inner); background: none; color: var(--lx-text-2); text-align: left;
+  transition: background-color var(--lx-dur-2) var(--lx-ease);
+}
+.versions__pick:is(:hover, [aria-selected="true"]) { background: var(--lx-surface-2); }
+.versions__pick .versions__cover { flex: none; width: var(--lx-control-m); }
+.versions__text { display: flex; flex: 1; flex-direction: column; min-width: 0; }
+.versions__text :is(b, small) { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.versions__text b { color: var(--lx-text); font-size: var(--lx-fs-s); font-weight: var(--lx-weight-medium); }
+.versions__text small { color: var(--lx-text-3); font-size: var(--lx-fs-xs); }
+.versions__add { align-self: flex-start; }
 .strip__status { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .strip__status button { justify-content: center; }
 /* Note et champ de note : pleine largeur de la colonne (leur `flex` de ligne ne vaut rien en colonne). */

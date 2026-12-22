@@ -1,9 +1,10 @@
 // Textes pour les lecteurs d'écran (Narrateur, NVDA) : noms accessibles des jaquettes et des lignes,
 // annonces des changements de la bibliothèque. Fonctions pures, testées par Vitest.
-import { PLATFORM_LABEL, type Game } from "./api";
+import type { Game } from "./api";
 import { formatAchievements, formatPlaytime, installBadge, relativeTime } from "./format";
 import { t } from "./i18n";
 import { achievementPercent } from "./library";
+import { platformsLabel } from "./versions";
 
 /** « 1 jeu », « 12 jeux » (« 1 game », « 12 games »). */
 export const gamesCount = (n: number) => t.common.a11y.games(n);
@@ -22,7 +23,7 @@ function stateOf(game: Game, playing: boolean): string | null {
  */
 export function cardLabel(game: Game, playing: boolean, meta: string): string {
   const a11y = t.common.a11y;
-  const parts = [game.title, PLATFORM_LABEL[game.platform]];
+  const parts = [game.title, platformsLabel(game)];
   if (game.favorite) parts.push(a11y.favorite);
   const state = stateOf(game, playing);
   if (state) parts.push(state);
@@ -43,7 +44,7 @@ export function rowLabel(game: Game, playing: boolean): string {
   if (game.favorite) parts.push(a11y.favorite);
   const state = stateOf(game, playing);
   if (state) parts.push(state);
-  parts.push(PLATFORM_LABEL[game.platform]);
+  parts.push(platformsLabel(game));
   if (game.playtimeMinutes !== null && game.playtimeMinutes >= 1) parts.push(a11y.playtime(formatPlaytime(game.playtimeMinutes)));
   parts.push(game.lastPlayed ? a11y.played(relativeTime(game.lastPlayed)) : a11y.neverLaunched);
   const ach = game.achievements;

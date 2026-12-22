@@ -2,11 +2,15 @@
 // pour qu'elles restent simples à relire et à vérifier.
 import { STATUSES, STATUS_LABEL, type Collection, type Game, type Status } from "./api";
 import { t } from "./i18n";
+import { listed, versionLabel } from "./versions";
 
 /** Action d'une entrée, traduite en appel par `App` (aucune ne prend de chemin). */
 export type MenuAction =
   | { kind: "play" }
   | { kind: "open" }
+  | { kind: "playVersion"; id: string }
+  | { kind: "separate"; id: string }
+  | { kind: "link" }
   | { kind: "favorite" }
   | { kind: "status"; status: Status | null }
   | { kind: "collection"; id: string; value: boolean }
@@ -38,12 +42,13 @@ export function gameMenu(game: Game, collections: readonly Collection[]): MenuEn
     checked: game.status === s,
   }));
   const cols: MenuEntry[] = collections.filter((c) => !c.rules).map((c) => {
-    const inside = c.games.includes(game.id);
+    const inside = listed(c, game);
     return { kind: "item", key: `col-${c.id}`, label: c.name, action: { kind: "collection", id: c.id, value: !inside }, role: "checkbox", checked: inside };
   });
   if (cols.length) cols.push({ kind: "separator", key: "col-sep" });
   cols.push({ kind: "item", key: "col-new", label: text.newCollection, action: { kind: "newCollection" } });
 
+  const versions = game.versions ?? [];
   const entries: MenuEntry[] = [
     { kind: "item", key: "play", label: text.play, action: { kind: "play" } },
     { kind: "item", key: "open", label: text.open, action: { kind: "open" } },
@@ -53,6 +58,28 @@ export function gameMenu(game: Game, collections: readonly Collection[]): MenuEn
     { kind: "submenu", key: "collections", label: text.addToCollection, children: cols },
     { kind: "separator", key: "sep-2" },
   ];
+  if (versions.length) {
+    entries.splice(1, 0, {
+      kind: "submenu",
+      key: "versions",
+      label: text.playVersion,
+      children: versions.map((v) => ({
+        kind: "item",
+        key: `version-${v.id}`,
+        label: versionLabel(v, versions),
+        action: { kind: "playVersion", id: v.id },
+        role: "radio",
+        checked: v.id === game.id,
+      })),
+    });
+    entries.push({
+      kind: "submenu",
+      key: "separate",
+      label: text.separate,
+      children: versions.map((v) => ({ kind: "item", key: `separate-${v.id}`, label: versionLabel(v, versions), action: { kind: "separate", id: v.id } })),
+    });
+  }
+  entries.push({ kind: "item", key: "link", label: text.link, action: { kind: "link" } });
   if (game.installDir) entries.push({ kind: "item", key: "folder", label: text.openFolder, action: { kind: "folder" } });
   entries.push(
     { kind: "item", key: "shortcut", label: text.shortcut, action: { kind: "shortcut" } },

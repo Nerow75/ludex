@@ -60,6 +60,20 @@ export default {
     help: (max: number) =>
       `Séparés par des virgules, ${max} au plus : la recherche les trouve comme le titre, et un alias tapé en entier passe en tête.`,
   },
+  versions: {
+    title: "Versions",
+    choose: "Version à lancer",
+    chooseTitle: (version: string) => `Montrer et lancer la version ${version}`,
+    separate: (version: string) => `Séparer la version ${version}`,
+    separateTitle: "Séparer : cette version retrouve sa propre carte",
+    link: "Regrouper avec un autre jeu",
+    search: (title: string) => `Jeu à regrouper avec ${title}`,
+    placeholder: "Titre du jeu",
+    found: "Jeux à regrouper",
+    none: "Aucun autre jeu ne correspond.",
+    type: "Tape le titre de l'autre version.",
+    help: "Chaque version garde son temps de jeu, ses notes et ses sauvegardes. Rien n'est mélangé.",
+  },
   genres: {
     title: "Genres",
     fix: "Corriger",

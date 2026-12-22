@@ -1,9 +1,10 @@
 import { memo } from "react";
-import { PLATFORM_LABEL, type Game } from "../lib/api";
+import type { Game } from "../lib/api";
 import { installBadge } from "../lib/format";
 import { achievementPercent } from "../lib/library";
 import { cardLabel } from "../lib/a11y";
 import { t, useLang } from "../lib/i18n";
+import { platformsLabel, platformsOf } from "../lib/versions";
 import { Cover } from "./Cover";
 import { LauncherIcon } from "./LauncherIcon";
 import { PlayIcon, StarIcon } from "./Icons";
@@ -40,7 +41,7 @@ export const GameCard = memo(function GameCard({ game, selected, expanded, meta,
           onDoubleClick={() => onPlay(game)}
         >
           <Cover game={game} progress />
-          <span className="card__plat" title={PLATFORM_LABEL[game.platform]}><LauncherIcon platform={game.platform} size={13} /></span>
+          <span className="card__plat" title={platformsLabel(game)}>{platformsOf(game).map((p) => <LauncherIcon key={p} platform={p} size={13} />)}</span>
           {percent !== null && (
             <span className={`card__ach ${percent === 100 ? "is-perfect" : ""}`} title={card.achievements(game.achievements!.unlocked, game.achievements!.total)}>
               {t.library.percent(percent)}

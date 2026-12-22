@@ -2,6 +2,7 @@ import { invoke } from "@tauri-apps/api/core";
 import { listen, type UnlistenFn } from "@tauri-apps/api/event";
 import { live, t, type Lang, type LanguageSetting } from "./i18n";
 import type { CustomTheme } from "./customTheme";
+import type { VersionPrefs } from "./versions";
 
 export type Platform = "steam" | "epic" | "gog" | "ubisoft" | "rockstar" | "xbox" | "riot" | "battlenet" | "ea" | "amazon" | "itch" | "heroic" | "minecraft" | "hoyoplay" | "wargaming" | "humble" | "indiegala" | "legacy" | "gamejolt" | "meta" | "bigfish" | "arc" | "plarium" | "emulation" | "other";
 export type PlaytimeSource = "launcher" | "ludex";
@@ -124,6 +125,10 @@ export interface Game {
   emulation: EmuInfo | null;
   version: string | null;
   builds: number;
+  link: string | null;
+  separate: boolean;
+  preferred: boolean;
+  versions?: readonly Game[];
 }
 
 /** Console et émulateur d'un jeu d'émulateur (`library/emulation`). */
@@ -273,6 +278,7 @@ export const MAX_NOTE = 500;
 /** Longueur maximale des options de lancement (`launch_args::MAX_LEN`). */
 export const MAX_LAUNCH_ARGS = 256;
 export const MAX_COLLECTION_NAME = 40;
+export const setVersions = (changes: ({ id: string } & VersionPrefs)[]) => invoke<void>("set_versions", { changes });
 export const setStatus = (id: string, status: Status | null) => invoke<void>("set_status", { id, status });
 /** Renvoie la note enregistrée (nettoyée), `null` : effacée. */
 export const setNote = (id: string, note: string) => invoke<string | null>("set_note", { id, note });

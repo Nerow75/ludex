@@ -42,6 +42,7 @@ export default {
     },
     today: "Aujourd'hui",
     todayTitle: "Parties suivies par Ludex",
+    playVersion: (version: string) => `Jouer sur ${version}`,
     played: (playtime: string) => `${playtime} de jeu`,
     lastPlayed: (when: string) => `Joué ${when}`,
     neverLaunched: "Jamais lancé",
@@ -103,6 +104,9 @@ export default {
   menu: {
     play: "Jouer",
     open: "Ouvrir la fiche",
+    playVersion: "Jouer à la version",
+    separate: "Séparer une version",
+    link: "Regrouper avec un autre jeu…",
     addFavorite: "Ajouter aux favoris",
     removeFavorite: "Retirer des favoris",
     status: "Statut",
