@@ -13,12 +13,12 @@ if [ "${2:-}" != "--oui" ]; then
   [ "$word" = ludex ] || { echo "Rien n'a ete change."; exit 1; }
 fi
 mkdir -p data/backups
-last=data/backups/avant-retour-$(date +%Y-%m-%d-%Hh%M).dump
+last=data/backups/avant-retour-$(date +%Y-%m-%d-%Hh%Mm%S).dump
 docker exec "$db" pg_dump -h 127.0.0.1 -U postgres --role=ludex_owner -n ludex -Fc postgres >"$last"
 docker exec -i "$db" pg_restore -l <"$last" >/dev/null
 docker compose stop api
 result=0
-docker exec -i "$db" pg_restore -h 127.0.0.1 -U postgres -d postgres --clean --if-exists --single-transaction --exit-on-error <"$from" || result=1
+docker exec -i "$db" pg_restore -h 127.0.0.1 -U postgres -d postgres -n ludex --clean --if-exists --single-transaction --exit-on-error <"$from" || result=1
 docker compose start api
 [ $result = 0 ] || stop "le retour en arriere a echoue, les donnees sont restees comme avant."
 echo "REMIS. Les donnees d'avant sont dans $last"

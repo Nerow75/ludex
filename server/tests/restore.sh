@@ -27,7 +27,14 @@ call me '{}' | grep -q "$name" || fail "profil revenu"
 call my_guides '{}' | grep -q "$name" || fail "guide revenu"
 rights | diff /tmp/ludex-droits-avant - || fail "droits identiques"
 [ "$outside" = "$(others)" ] || fail "reste de la base identique"
+docker exec "$db" pg_dump -h 127.0.0.1 -U supabase_admin -Fc postgres >"$copy.entiere"
+call delete_account '{}' >/dev/null
+sh restore.sh "$copy.entiere" --oui
+until call about '{}' | grep -q ludex-hub; do sleep 1; done
+call my_guides '{}' | grep -q "$name" || fail "guide revenu depuis une copie de toute la base"
+rights | diff /tmp/ludex-droits-avant - || fail "droits identiques depuis une copie de toute la base"
+[ "$outside" = "$(others)" ] || fail "reste de la base identique depuis une copie de toute la base"
 if sh restore.sh compose.yaml --oui 2>/dev/null; then fail "mauvais fichier refuse"; fi
 call delete_account '{}' >/dev/null
-rm -f "$copy"
+rm -f "$copy" "$copy.entiere"
 echo "RETOUR EN ARRIERE BON"

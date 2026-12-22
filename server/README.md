@@ -65,7 +65,12 @@ Réglages dans la table `ludex.settings` : `signup` (`invite`, `open`, `closed`)
 - Remettre une copie de Ludex : `sh restore.sh data/backups/ludex-AAAA-MM-JJ.dump`. L'état actuel est copié avant, et le reste de la base ne change pas. Un profil supprimé depuis la copie réapparaît : le supprimer à nouveau.
 - Tout retirer : `sh remove.sh`. Une dernière copie est faite, puis le schéma, les rôles et les services disparaissent. La structure de la base redevient celle d'avant.
 
-Les copies contiennent des données personnelles : chiffrées si elles sortent du NAS, et 14 jours au plus. Sans double hors du NAS, une panne de disque emporte tout.
+Une sauvegarde qui copie déjà toute la base `postgres` prend aussi le schéma `ludex`, sans rien ajouter, mais pas les rôles. Pour en sortir Ludex, en format `pg_dump -Fc` :
+
+- Ludex est encore installé : `sh restore.sh <copie>`. Seul le schéma `ludex` est relu dans la copie.
+- Le NAS est à refaire : remettre d'abord les autres projets avec `pg_restore -N ludex`, puis `sh install.sh`, qui recrée les rôles et les mots de passe, puis `sh restore.sh <copie>`.
+
+Les copies contiennent des données personnelles : chiffrées si elles sortent du NAS, et 28 jours au plus (durée écrite dans la page des règles, à changer avec elle).
 
 ## Mettre à jour
 

@@ -28,5 +28,5 @@ Lire avant de toucher à `server/`, `src-tauri/src/community/`, `HubView.tsx`, `
 ## Vérifié et pas vérifié
 
 - 22/12/2026 : règles d'accès, installation, isolation, copie remise en place, client Rust et retrait complet, dans le workflow `Serveur` contre un vrai Supabase auto-hébergé (PostgreSQL 15 et 17). Écrans vus dans Chromium avec un faux Rust.
-- 22/12/2026 : copie complète de la base du NAS faite (PostgreSQL 17.6). Sa restauration n'a pas été essayée.
-- Jamais essayé : l'installation sur le NAS, Cloudflare (qui pourrait bloquer l'agent de Ludex), Windows avec le coffre DPAPI et les sélecteurs de fichiers, plusieurs vraies personnes.
+- 22/12/2026 : installé sur le NAS de Nerow (PostgreSQL 17.6), fermé à Internet, `check.sh` bon. Sa sauvegarde quotidienne copie toute la base, Ludex compris, chiffrée hors du NAS, 28 jours au plus. Restauration de cette sauvegarde jamais essayée.
+- Jamais essayé : Cloudflare (qui pourrait bloquer l'agent de Ludex), Windows avec le coffre DPAPI et les sélecteurs de fichiers, plusieurs vraies personnes.
