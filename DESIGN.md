@@ -186,7 +186,7 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 
 ## Typography
 
-**Interface :** Geist Variable (`--lx-font-body`), embarquée. **Chiffres, méta, touches :** Geist Mono Variable (`--lx-font-mono`). **Titres :** `--lx-font-title`, Geist sauf en Phosphore (Geist Mono), Arcade (Tektur), Velours (Bodoni Moda), Sorbet (Fredoka) et Cartouche (Pixelify Sans) ; polices embarquées, chargées seulement quand un thème s'en sert. Chiffres tabulaires partout.
+**Interface :** Geist Variable (`--lx-font-body`), embarquée. Chinois, japonais, coréen et thaï : police de Windows par `--lx-font-script`. **Chiffres, méta, touches :** Geist Mono Variable (`--lx-font-mono`). **Titres :** `--lx-font-title`, Geist sauf en Phosphore (Geist Mono), Arcade (Tektur), Velours (Bodoni Moda), Sorbet (Fredoka) et Cartouche (Pixelify Sans) ; polices embarquées, chargées seulement quand un thème s'en sert. Chiffres tabulaires partout.
 
 ### Hierarchy
 - **Display** (600, `--lx-fs-3xl` 28 px, `--lx-fs-4xl` 36 px pour « Ce soir ») : titre d'un jeu sur son visuel.

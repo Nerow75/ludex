@@ -8,7 +8,7 @@ Dépôt public sous GPL-3.0 : tout ce qui est versionné ici est lisible par tou
 
 - Tauri 2 (Rust, edition 2024) dans `src-tauri/`
 - React 19 + TypeScript + Vite dans `src/`
-- Interface en français (langue de référence, par défaut) et en anglais
+- Interface en français (langue de référence, par défaut), en anglais, et dans des langues traduites qui se replient sur l'anglais
 - Polices embarquées via @fontsource-variable : Geist (interface), Geist Mono (chiffres, méta, touches)
 
 ## Commandes
@@ -49,7 +49,7 @@ Une instance de Ludex déjà ouverte empêche d'en lancer une seconde, `tauri de
 
 ## Conventions
 
-- Interface et messages d'erreur dans les deux langues : tout nouveau texte va dans les dictionnaires (`src/locales/fr` et `en`) ou passe par `tr!` côté Rust, jamais en dur.
+- Interface et messages d'erreur dans les deux langues : tout nouveau texte va dans les dictionnaires (`src/locales/fr` et `en`) ou passe par `tr!` côté Rust, jamais en dur. Les autres langues ne se touchent pas en passant : texte absent = anglais.
 - Ne jamais utiliser le tiret cadratin dans les textes.
 - Couleurs, tailles, espacements, rayons, ombres et durées : toujours les tokens `--lx-*` de `src/styles/tokens.css` (décrits dans `DESIGN.md`), jamais de valeur en dur.
 - Une nouvelle fonction pure de `src/lib/` arrive avec ses tests Vitest (noms des tests en français), pas de script Node jetable. Pas de test des composants React.

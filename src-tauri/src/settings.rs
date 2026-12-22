@@ -344,6 +344,14 @@ pub fn open_repository(app: AppHandle) -> Result<(), String> {
         .map_err(|e| tr!("Impossible d'ouvrir le navigateur : {e}", "Can't open the browser: {e}"))
 }
 
+#[tauri::command]
+pub fn open_translation_guide(app: AppHandle) -> Result<(), String> {
+    use tauri_plugin_opener::OpenerExt;
+    app.opener()
+        .open_url(format!("{REPOSITORY}/blob/main/docs/TRANSLATING.md"), None::<&str>)
+        .map_err(|e| tr!("Impossible d'ouvrir le navigateur : {e}", "Can't open the browser: {e}"))
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;

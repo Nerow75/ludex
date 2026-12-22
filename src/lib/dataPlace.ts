@@ -1,6 +1,6 @@
 // Emplacement des données lourdes de Ludex (écran d'accueil et Paramètres) : fonctions pures.
 import type { DataLocation, DiskChoice } from "./api";
-import { lang, t } from "./i18n";
+import { t } from "./i18n";
 
 /** Place laissée libre en plus des données (comme `relocate::MARGIN`). */
 export const MARGIN = 64 * 1024 * 1024;
@@ -16,7 +16,7 @@ export function bytesLabel(bytes: number): string {
   const [size, unit] = units.find(([n]) => bytes >= n) ?? [1e3, u.kb];
   const value = bytes / size;
   const fixed = value.toFixed(1).replace(/\.0$/, "");
-  const text = value < 10 ? (lang() === "fr" ? fixed.replace(".", ",") : fixed) : String(Math.round(value));
+  const text = value < 10 ? fixed.replace(".", t.common.size.decimal) : String(Math.round(value));
   return `${text}\u00a0${unit}`;
 }
 

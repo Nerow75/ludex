@@ -1,4 +1,6 @@
 #[macro_use]
+extern crate ludex_tr;
+
 mod i18n;
 mod achievement_guides;
 mod art;
@@ -3388,6 +3390,7 @@ pub fn run() {
             settings::set_source_enabled,
             settings::show_all_hidden,
             settings::open_repository,
+            settings::open_translation_guide,
             diagnostic::diagnostic,
             logfile::open_log,
             problem_report::problem_report,

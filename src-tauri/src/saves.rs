@@ -954,8 +954,8 @@ pub struct Outcome {
     pub unchanged: bool,
 }
 
-/// Erreur « aucune sauvegarde trouvée » : renvoyée dans la langue de Ludex et reconnue dans les deux
-/// (`e == NOTHING_FOUND`), puisque les appelants la comparent au texte reçu.
+/// Erreur « aucune sauvegarde trouvée » : renvoyée dans la langue de Ludex et reconnue aussi en
+/// français et en anglais (`e == NOTHING_FOUND`), puisque les appelants la comparent au texte reçu.
 pub const NOTHING_FOUND: NothingFound = NothingFound;
 
 #[derive(Clone, Copy, Debug)]
@@ -965,14 +965,18 @@ impl NothingFound {
     const FR: &'static str = "Aucune sauvegarde trouvée sur ce PC pour ce jeu.";
     const EN: &'static str = "No saves found on this PC for this game.";
 
+    fn text() -> &'static str {
+        tr_str!("Aucune sauvegarde trouvée sur ce PC pour ce jeu.", "No saves found on this PC for this game.")
+    }
+
     fn matches(text: &str) -> bool {
-        text == Self::FR || text == Self::EN
+        text == Self::FR || text == Self::EN || text == Self::text()
     }
 }
 
 impl From<NothingFound> for String {
     fn from(_: NothingFound) -> String {
-        (if crate::i18n::english() { NothingFound::EN } else { NothingFound::FR }).to_string()
+        NothingFound::text().to_string()
     }
 }
 

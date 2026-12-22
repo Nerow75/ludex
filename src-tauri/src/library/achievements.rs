@@ -72,8 +72,8 @@ fn localized(node: &Kv) -> Option<String> {
         Some(Kv::Str(s)) => clean(s),
         _ => None,
     };
-    let (first, second) = if crate::i18n::english() { ("english", "french") } else { ("french", "english") };
-    lang(first).or_else(|| lang(second)).or_else(|| {
+    let first = lang(crate::i18n::steam_language());
+    first.or_else(|| lang("english")).or_else(|| lang("french")).or_else(|| {
         node.entries().iter().find_map(|(k, v)| match v {
             Kv::Str(s) if !k.eq_ignore_ascii_case("token") => clean(s),
             _ => None,

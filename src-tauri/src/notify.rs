@@ -360,7 +360,7 @@ pub fn free_games_note(games: &[crate::epic_free::Offer], until: &str) -> Option
 /// Prix lisible : « 7,99 € » en français (`wishlist::money`), « €7.99 » en anglais (autre monnaie :
 /// « 7.99 USD »), milliers séparés par une virgule.
 fn price(cents: u32, currency: &str) -> String {
-    if !crate::i18n::english() {
+    if crate::i18n::current() != crate::i18n::Lang::En {
         return crate::wishlist::money(cents, currency);
     }
     let digits = (cents / 100).to_string();
@@ -380,11 +380,11 @@ fn price(cents: u32, currency: &str) -> String {
 pub(crate) fn gigabytes(bytes: u64) -> String {
     let n = (bytes as f64 / 1e9).round() as u64;
     let digits = n.to_string();
-    let english = crate::i18n::english();
+    let separator = crate::i18n::current().thousands();
     let mut out = String::new();
     for (i, c) in digits.chars().enumerate() {
         if i > 0 && (digits.len() - i).is_multiple_of(3) {
-            out.push(if english { ',' } else { '\u{a0}' });
+            out.push(separator);
         }
         out.push(c);
     }
@@ -393,8 +393,7 @@ pub(crate) fn gigabytes(bytes: u64) -> String {
 
 /// « 8,4 » : une décimale, virgule française (« 8.4 » en anglais).
 fn decimal(value: f64) -> String {
-    let text = format!("{value:.1}");
-    if crate::i18n::english() { text } else { text.replace('.', ",") }
+    format!("{value:.1}").replace('.', &crate::i18n::current().decimal().to_string())
 }
 
 /// Texte coupé à `max` caractères, sur une ligne.

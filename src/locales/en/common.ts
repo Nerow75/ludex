@@ -45,7 +45,7 @@ export default {
     Occasionnel: "Casual",
     "Massivement multijoueur": "Massively multiplayer",
   },
-  language: { system: "Match Windows", fr: "Français", en: "English" },
+  language: { system: "Match Windows" },
 
   ago: {
     never: "Never launched",

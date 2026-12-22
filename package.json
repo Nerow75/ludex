@@ -9,7 +9,8 @@
     "build": "tsc && vite build",
     "preview": "vite preview",
     "tauri": "tauri",
-    "test": "vitest run"
+    "test": "vitest run",
+    "locales": "vitest run --config vitest.locales.config.ts"
   },
   "dependencies": {
     "@fontsource-variable/bodoni-moda": "^5.3.1",

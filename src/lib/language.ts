@@ -3,7 +3,7 @@
 // (`SettingsInfo.languageResolved`) ; une copie dans localStorage applique la langue dès le premier
 // rendu, sans passer par le français le temps de la réponse.
 import { onSettingsChanged, settings } from "./api";
-import { knownLang, langOf, setLang, type Lang } from "./i18n";
+import { knownLang, langOf, loadLang, setLang, type Lang } from "./i18n";
 
 const KEY = "ludex.lang";
 
@@ -23,19 +23,32 @@ function recall(): string | null {
   }
 }
 
-/** Applique une langue et la retient pour le prochain démarrage. */
-export function applyLang(value: Lang) {
-  remember(value);
-  setLang(value);
+let wanted: Lang | null = null;
+
+async function show(value: Lang) {
+  wanted = value;
+  await loadLang(value);
+  if (wanted === value) setLang(value);
 }
 
-/** À appeler avant le premier rendu : langue retenue (sinon celle du navigateur), puis celle des réglages et ses changements. */
-export function startLanguage() {
+/** Applique une langue et la retient pour le prochain démarrage. */
+export function applyLang(value: Lang): Promise<void> {
+  remember(value);
+  return show(value);
+}
+
+/**
+ * Langue retenue (sinon celle du navigateur), puis celle des réglages et ses changements. À attendre
+ * avant le premier rendu : la première langue est alors chargée.
+ */
+export function startLanguage(): Promise<void> {
   const saved = recall();
-  setLang(saved ? knownLang(saved) : langOf(typeof navigator === "undefined" ? null : navigator.language));
+  const first = show(saved ? knownLang(saved) : langOf(typeof navigator === "undefined" ? null : navigator.language));
   const apply = (s: { languageResolved: Lang }) => applyLang(knownLang(s.languageResolved));
-  settings()
+  first
+    .then(settings)
     .then(apply)
     .catch(() => {}); // sans réponse, la langue retenue reste
   onSettingsChanged(apply).catch(() => {});
+  return first;
 }

@@ -189,15 +189,14 @@ pub fn size_of(dir: &Path) -> u64 {
 /// « 512 Ko », « 6,3 Mo », « 1,2 Go » (unités de 1 000, comme le reste de Ludex) ; en anglais
 /// « 512 KB », « 6.3 MB », « 1.2 GB ».
 pub fn human(bytes: u64) -> String {
-    let english = crate::i18n::english();
     let (value, unit) = match bytes {
-        b if b >= 1_000_000_000 => (b as f64 / 1e9, if english { "GB" } else { "Go" }),
-        b if b >= 1_000_000 => (b as f64 / 1e6, if english { "MB" } else { "Mo" }),
-        b => (b as f64 / 1e3, if english { "KB" } else { "Ko" }),
+        b if b >= 1_000_000_000 => (b as f64 / 1e9, tr_str!("Go", "GB")),
+        b if b >= 1_000_000 => (b as f64 / 1e6, tr_str!("Mo", "MB")),
+        b => (b as f64 / 1e3, tr_str!("Ko", "KB")),
     };
-    let (point, zero) = if english { (".", ".0") } else { (",", ",0") };
-    let text = if value < 10.0 { format!("{value:.1}").replace('.', point) } else { format!("{value:.0}") };
-    format!("{}\u{a0}{unit}", text.trim_end_matches(zero))
+    let text = if value < 10.0 { format!("{value:.1}") } else { format!("{value:.0}") };
+    let text = text.strip_suffix(".0").unwrap_or(&text).replace('.', &crate::i18n::current().decimal().to_string());
+    format!("{text}\u{a0}{unit}")
 }
 
 /// Place suffisante : les données plus une marge.

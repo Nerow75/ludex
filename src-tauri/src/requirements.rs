@@ -1048,7 +1048,7 @@ fn now() -> u64 {
 /// Ludex. Toujours `Some` en cas de réponse : configuration vide si la boutique n'en a pas, marquée
 /// de la langue de la requête pour `ReqCache::record`.
 pub fn request(appid: u32) -> Result<Option<Html>, String> {
-    let lang = crate::i18n::current();
+    let lang = crate::i18n::french_or_english();
     let agent = ureq::AgentBuilder::new()
         .timeout(Duration::from_secs(10))
         .redirects(0)
@@ -1074,7 +1074,7 @@ pub fn request(appid: u32) -> Result<Option<Html>, String> {
 impl ReqCache {
     /// Cache de la langue actuelle de Ludex.
     pub fn load(dir: &Path) -> Self {
-        Self::load_for(dir, crate::i18n::current())
+        Self::load_for(dir, crate::i18n::french_or_english())
     }
 
     fn load_for(dir: &Path, lang: crate::i18n::Lang) -> Self {

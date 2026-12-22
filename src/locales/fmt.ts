@@ -1,4 +1,4 @@
-// Petits outils des dictionnaires (`fr/*.ts`, `en/*.ts`) : nombres écrits dans la langue du fichier.
+// Petits outils des dictionnaires (`<langue>/*.ts`) : nombres et accords dans la langue du fichier.
 // Les dictionnaires n'importent jamais `src/lib/i18n.ts` (qui les importe : boucle au chargement).
 const cache = new Map<string, Intl.NumberFormat>();
 
@@ -16,3 +16,13 @@ function format(locale: string, n: number, options: Intl.NumberFormatOptions = {
 export const frNum = (n: number, options?: Intl.NumberFormatOptions) => format("fr-FR", n, options);
 /** "1,240", "2.5": number in English. */
 export const enNum = (n: number, options?: Intl.NumberFormatOptions) => format("en-US", n, options);
+
+export type Forms = Partial<Record<Intl.LDMLPluralRule, string>>;
+
+export function speak(locale: string) {
+  const rules = new Intl.PluralRules(locale);
+  return {
+    num: (n: number, options?: Intl.NumberFormatOptions) => format(locale, n, options),
+    pl: (n: number, forms: Forms) => forms[rules.select(n)] ?? forms.other ?? forms.many ?? "",
+  };
+}

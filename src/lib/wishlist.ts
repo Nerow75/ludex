@@ -1,7 +1,7 @@
 // Textes de la liste de souhaits (section « Souhaits ») : prix, promos, résumé, toast.
 import type { WishHit, WishItem, WishPrice, WishSale } from "./api";
 import { relativeTime } from "./format";
-import { lang, locale, nf, t } from "./i18n";
+import { locale, nf, t } from "./i18n";
 
 const formats = new Map<string, Intl.NumberFormat>();
 
@@ -16,8 +16,7 @@ export function formatPrice(cents: number, currency: string): string {
     try {
       format = new Intl.NumberFormat(locale(), { style: "currency", currency });
     } catch {
-      const amount = (cents / 100).toFixed(2);
-      return `${lang() === "fr" ? amount.replace(".", ",") : nf({ minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(cents / 100)} ${currency}`;
+      return `${nf({ minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(cents / 100)} ${currency}`;
     }
     formats.set(key, format);
   }

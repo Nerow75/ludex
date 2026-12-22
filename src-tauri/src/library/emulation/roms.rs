@@ -4,6 +4,7 @@
 
 use super::arcade;
 use super::systems::{self, System};
+use crate::i18n::Lang;
 use std::collections::HashSet;
 use std::fs;
 use std::io::{Read, Seek, SeekFrom};
@@ -588,11 +589,35 @@ fn regions(stem: &str) -> Vec<String> {
     found
 }
 
+fn region_order(lang: Lang) -> [&'static str; 6] {
+    let european = |own| [own, "europe", "world", "usa", "canada", "uk"];
+    let other = |own| [own, "usa", "world", "europe", "uk", "australia"];
+    match lang {
+        Lang::En => ["usa", "world", "europe", "uk", "australia", "canada"],
+        Lang::Fr => european("france"),
+        Lang::Es => european("spain"),
+        Lang::De => european("germany"),
+        Lang::It => european("italy"),
+        Lang::Nl => european("netherlands"),
+        Lang::Sv => european("sweden"),
+        Lang::Pl => european("poland"),
+        Lang::Cs => european("czech"),
+        Lang::Hu => european("hungary"),
+        Lang::Ru | Lang::Uk => european("russia"),
+        Lang::Tr => european("turkey"),
+        Lang::PtBr => other("brazil"),
+        Lang::Ja => other("japan"),
+        Lang::Ko => other("korea"),
+        Lang::ZhCn => other("china"),
+        Lang::ZhTw => other("taiwan"),
+        Lang::Th | Lang::Vi => other("asia"),
+    }
+}
+
 /// Rang de la région pour la langue de Ludex (0 = préférée). Démos, prototypes et bêtas après.
 pub fn region_rank(stem: &str) -> u8 {
     let tags = regions(stem);
-    let english = crate::i18n::english();
-    let order: &[&str] = if english { &["usa", "world", "europe", "uk", "australia", "canada"] } else { &["france", "europe", "world", "usa", "canada", "uk"] };
+    let order = region_order(crate::i18n::current());
     let base = tags.iter().filter_map(|t| order.iter().position(|o| o == t)).min().map_or_else(
         || if tags.iter().any(|t| t == "japan") { 8 } else { 6 },
         |p| p as u8,

@@ -1,7 +1,10 @@
 import { afterEach, describe, expect, it } from "vitest";
 import { en } from "../locales/en";
 import { fr } from "../locales/fr";
-import { formatNumber, knownLang, knownLanguageSetting, lang, langOf, live, locale, plural, setLang, t } from "./i18n";
+import { speak } from "../locales/fmt";
+import { LANGUAGES } from "../locales/languages";
+import { overlay } from "../locales/pack";
+import { formatNumber, knownLang, knownLanguageSetting, lang, langOf, LANGS, live, loadLang, locale, plural, setLang, t } from "./i18n";
 
 /** Chemins de toutes les clés d'un dictionnaire, avec le type de chaque valeur (et l'arité des fonctions). */
 function shape(value: unknown, path = ""): string[] {
@@ -37,6 +40,40 @@ describe("dictionnaires", () => {
     }
   });
 
+  it("les langues traduites : ni tiret cadratin, ni texte vide, chacune chargeable", async () => {
+    for (const code of LANGS) {
+      await loadLang(code);
+      setLang(code);
+      expect(lang()).toBe(code);
+      expect(shape(t), code).toEqual(shape(en));
+      expect(texts(t).filter((s) => s.includes("—") || s.trim() === ""), code).toEqual([]);
+    }
+  });
+
+  it("un texte absent, vide ou de signature différente garde l'anglais", () => {
+    const base = { a: "Play", b: { c: (n: number) => `${n} games`, d: (x: string) => x }, list: ["one", "two"], e: "Stop" };
+    const mixed = overlay(base, { a: "Spielen", b: { c: (n: number, m: number) => `${n} ${m}`, d: (x: string) => `(${x})` }, list: ["eins"], e: " ", z: "?" });
+    expect(mixed.a).toBe("Spielen");
+    expect(mixed.b.c(3)).toBe("3 games");
+    expect(mixed.b.d("x")).toBe("(x)");
+    expect(mixed.list).toEqual(["one", "two"]);
+    expect(mixed.e).toBe("Stop");
+    expect(Object.keys(mixed)).toEqual(["a", "b", "list", "e"]);
+    expect(overlay(base, undefined)).toEqual(base);
+  });
+
+  it("les accords suivent les règles de chaque langue", () => {
+    const ru = speak("ru");
+    const games = (n: number) => `${ru.num(n)} ${ru.pl(n, { one: "игра", few: "игры", many: "игр" })}`;
+    expect([1, 3, 5, 11, 21, 104].map(games)).toEqual(["1 игра", "3 игры", "5 игр", "11 игр", "21 игра", "104 игры"]);
+    expect(speak("ja").pl(1, { other: "本" })).toBe("本");
+    expect(speak("de").num(1240.5)).toBe("1.240,5");
+  });
+
+  it("chaque langue a une locale connue d'Intl", () => {
+    for (const { locale: code } of Object.values(LANGUAGES)) expect(Intl.DateTimeFormat.supportedLocalesOf(code), code).toHaveLength(1);
+  });
+
   it("aucune chaîne anglaise vide", () => {
     expect(texts(en).filter((s) => s.trim() === "")).toEqual([]);
   });
@@ -55,13 +92,20 @@ describe("langue", () => {
 
   it("valeurs relues", () => {
     expect(knownLang("en")).toBe("en");
-    expect(knownLang("de")).toBe("fr");
+    expect(knownLang("de")).toBe("de");
+    expect(knownLang("klingon")).toBe("fr");
+    expect(knownLang("toString")).toBe("fr");
     expect(knownLang(null)).toBe("fr");
     expect(knownLanguageSetting("en")).toBe("en");
     expect(knownLanguageSetting("klingon")).toBe("system");
     expect(langOf("fr-CA")).toBe("fr");
     expect(langOf("en-GB")).toBe("en");
-    expect(langOf("de-DE")).toBe("en");
+    expect(langOf("de-AT")).toBe("de");
+    expect(langOf("pt-PT")).toBe("pt-BR");
+    expect(langOf("zh-HK")).toBe("zh-TW");
+    expect(langOf("zh-Hant-TW")).toBe("zh-TW");
+    expect(langOf("zh-SG")).toBe("zh-CN");
+    expect(langOf("eo")).toBe("en");
     expect(langOf(undefined)).toBe("en");
   });
 

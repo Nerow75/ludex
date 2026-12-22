@@ -12,7 +12,7 @@ export type NoteBlock =
   | { kind: "text"; spans: NoteSpan[] }
   | { kind: "list"; items: NoteSpan[][] };
 
-const HEADING: Record<Lang, string> = { fr: "## Français", en: "## English" };
+const heading = (lang: Lang) => (lang === "fr" ? "## Français" : "## English");
 
 /** Texte d'une ligne, découpé en morceaux simples, en gras ou en code. */
 export function noteSpans(line: string): NoteSpan[] {
@@ -30,7 +30,7 @@ export function noteSpans(line: string): NoteSpan[] {
 /** Lignes de la partie écrite dans `lang` (tout le texte si le fichier n'est pas partagé en langues). */
 function section(markdown: string, lang: Lang): string[] {
   const lines = markdown.split(/\r?\n/).map((l) => l.trimEnd());
-  const start = lines.indexOf(HEADING[lang]);
+  const start = lines.indexOf(heading(lang));
   if (start < 0) return lines.filter((l) => !l.startsWith("## "));
   const rest = lines.slice(start + 1);
   const end = rest.findIndex((l) => l.startsWith("## "));

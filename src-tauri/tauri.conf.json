@@ -72,7 +72,7 @@
     "windows": {
       "nsis": {
         "installMode": "currentUser",
-        "languages": ["English", "French"],
+        "languages": ["English", "French", "SimpChinese", "Russian", "Spanish", "PortugueseBR", "German", "Japanese", "Korean", "Turkish", "TradChinese", "Italian", "Ukrainian", "Dutch", "Swedish"],
         "displayLanguageSelector": false,
         "installerIcon": "icons/icon.ico"
       }

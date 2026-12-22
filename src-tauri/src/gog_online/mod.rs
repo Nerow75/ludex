@@ -690,7 +690,7 @@ fn run_job(app: &AppHandle, job: &Job, title: &str, target: &Path, downloads: &P
 fn install_steps(app: &AppHandle, job: &Job, title: &str, target: &Path, downloads: &Path) -> Result<Option<String>, Stop> {
     let agent = api::agent();
     let gog = app.state::<Gog>();
-    let language = crate::i18n::current().code();
+    let language = crate::i18n::current().gog();
     let installer = api::installer(&agent, &gog.ends, job.id, language)
         .map_err(|e| Stop::Failed(e.message()))?
         .ok_or_else(|| Stop::Failed(tr!("GOG ne propose pas d'installeur Windows pour « {} ».", "GOG has no Windows installer for \"{}\".", title)))?;

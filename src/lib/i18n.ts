@@ -1,9 +1,10 @@
-// Langue de l'interface : français (langue de référence, par défaut) ou anglais.
+// Langue de l'interface : français (langue de référence, par défaut), anglais, ou une langue traduite.
 //
 // Dictionnaires typés dans `src/locales/<langue>/<espace>.ts` : `t.<espace>.<clé>` donne une
 // chaîne, ou une fonction pour un texte qui prend des valeurs (`t.common.gameCount(3)`). Le
 // dictionnaire anglais a exactement les mêmes clés que le français (vérifié par TypeScript et par
-// `i18n.test.ts`).
+// `i18n.test.ts`). Les autres langues se chargent à la demande (`loadLang`) et se posent sur
+// l'anglais (`overlay`) : un texte absent ou dont la signature a changé s'affiche en anglais.
 //
 // `t` est une liaison vivante : `setLang` la remplace et les modules qui l'importent voient le
 // nouveau dictionnaire. Lire `t` au moment du rendu ou de l'appel, jamais au chargement d'un module
@@ -16,19 +17,31 @@
 import { useSyncExternalStore } from "react";
 import { en } from "../locales/en";
 import { fr, type Messages } from "../locales/fr";
+import { LANGUAGES, type Lang } from "../locales/languages";
+import { overlay, type Pack } from "../locales/pack";
 
-export type { Messages };
+export { LANGUAGES };
+export type { Lang, Messages };
 
-/** Langue effective de l'interface. */
-export type Lang = "fr" | "en";
-export const LANGS: readonly Lang[] = ["fr", "en"];
+const PACKS = import.meta.glob<{ default: Pack }>(["../locales/*/index.ts", "!../locales/fr/index.ts", "!../locales/en/index.ts"]);
+const packPath = (value: string) => `../locales/${value}/index.ts`;
+
+export const LANGS: readonly Lang[] = (Object.keys(LANGUAGES) as Lang[]).filter((l) => l === "fr" || l === "en" || packPath(l) in PACKS);
 
 /** Réglage `language` (`system` : la langue d'affichage de Windows, résolue côté Rust). */
-export type LanguageSetting = "system" | "fr" | "en";
-export const LANGUAGE_SETTINGS: readonly LanguageSetting[] = ["system", "fr", "en"];
+export type LanguageSetting = "system" | Lang;
+export const LANGUAGE_SETTINGS: readonly LanguageSetting[] = ["system", ...LANGS];
 
-const DICTS: Record<Lang, Messages> = { fr, en };
-const LOCALES: Record<Lang, string> = { fr: "fr-FR", en: "en-US" };
+/** Langue traduite par une machine, pas encore relue : ni le français, ni l'anglais. */
+export const translated = (value: Lang): boolean => value !== "fr" && value !== "en";
+
+const DICTS: Partial<Record<Lang, Messages>> = { fr, en };
+
+export async function loadLang(value: Lang): Promise<void> {
+  if (DICTS[value]) return;
+  const pack = await PACKS[packPath(value)]?.().catch(() => null);
+  if (pack) DICTS[value] = overlay(en, pack.default);
+}
 
 let current: Lang = "fr";
 
@@ -44,12 +57,12 @@ export function lang(): Lang {
 
 /** Locale de `Intl` et `toLocale…` de la langue actuelle (« fr-FR », « en-US »). */
 export function locale(): string {
-  return LOCALES[current];
+  return LANGUAGES[current].locale;
 }
 
 /** Langue relue (localStorage, réponse de Rust, version future…) : une langue connue, sinon le français. */
 export function knownLang(value: unknown): Lang {
-  return value === "en" ? "en" : "fr";
+  return typeof value === "string" && Object.prototype.hasOwnProperty.call(LANGUAGES, value) ? (value as Lang) : "fr";
 }
 
 /** Réglage relu : un réglage connu, sinon `system`. */
@@ -57,16 +70,19 @@ export function knownLanguageSetting(value: unknown): LanguageSetting {
   return typeof value === "string" && (LANGUAGE_SETTINGS as readonly string[]).includes(value) ? (value as LanguageSetting) : "system";
 }
 
-/** Langue d'un navigateur (`navigator.language`), à défaut de réponse de Rust : français s'il l'est, anglais sinon. */
+/** Langue d'un navigateur (`navigator.language`), à défaut de réponse de Rust : anglais si Ludex ne la parle pas. */
 export function langOf(tag: string | undefined | null): Lang {
-  return tag && tag.toLowerCase().startsWith("fr") ? "fr" : "en";
+  const wanted = (tag ?? "").toLowerCase();
+  const primary = wanted.split("-")[0];
+  if (primary === "zh") return /-(tw|hk|mo|hant)\b/.test(wanted) ? "zh-TW" : "zh-CN";
+  return (Object.keys(LANGUAGES) as Lang[]).find((l) => l.split("-")[0] === primary) ?? "en";
 }
 
-/** Change la langue de toute l'interface (sans effet si c'est déjà elle). */
+/** Change la langue de toute l'interface (sans effet si c'est déjà elle). Hors français et anglais, après `loadLang`. */
 export function setLang(next: Lang) {
   if (next === current) return;
   current = next;
-  t = DICTS[next];
+  t = DICTS[next] ?? en;
   if (typeof document !== "undefined") document.documentElement.lang = next;
   for (const listener of listeners) listener();
 }

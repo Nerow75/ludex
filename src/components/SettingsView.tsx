@@ -18,6 +18,7 @@ import {
   onSettingsChanged,
   openDataCopy,
   openRepository,
+  openTranslationGuide,
   pauseQuickShortcut,
   PLATFORM_LABEL,
   setAccent,
@@ -64,7 +65,7 @@ import { DataPlace } from "./DataPlace";
 import { PlayniteImport } from "./PlayniteImport";
 import { knownSettingsPage, rememberSettingsPage, type SettingsPage } from "../lib/settingsPages";
 import { previewOrigin, summaryText } from "../lib/transfer";
-import { LANGUAGE_SETTINGS, t, type LanguageSetting } from "../lib/i18n";
+import { knownLanguageSetting, LANGUAGE_SETTINGS, LANGUAGES, t, translated, type LanguageSetting } from "../lib/i18n";
 
 interface Props {
   scan: ScanResult | null;
@@ -477,22 +478,28 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, upd
                 <span id="set-language">{tx.look.language}</span>
                 <small id="set-language-help">{tx.look.languageHelp}</small>
               </span>
-              <div className="seg" role="radiogroup" aria-labelledby="set-language" aria-describedby="set-language-help">
+              <select
+                className="pick set__pick"
+                aria-labelledby="set-language"
+                aria-describedby="set-language-help"
+                data-nav
+                value={info.language}
+                onChange={(e) => changeLanguage(knownLanguageSetting(e.target.value))}
+              >
                 {LANGUAGE_SETTINGS.map((l) => (
-                  <button
-                    key={l}
-                    type="button"
-                    role="radio"
-                    aria-checked={info.language === l}
-                    // Chaque langue est écrite dans sa langue : prononcée comme telle par les lecteurs d'écran.
-                    lang={l === "system" ? undefined : l}
-                    data-nav
-                    onClick={() => changeLanguage(l)}
-                  >
-                    {t.common.language[l]}
-                  </button>
+                  <option key={l} value={l} lang={l === "system" ? undefined : l}>
+                    {l === "system" ? t.common.language.system : LANGUAGES[l].name}
+                  </option>
                 ))}
-              </div>
+              </select>
+              {translated(info.languageResolved) && (
+                <small className="set__translated">
+                  {tx.look.translated}{" "}
+                  <button type="button" className="fiche__link" data-nav onClick={() => openTranslationGuide().catch((e) => onToast({ title: String(e) }))}>
+                    {tx.look.improveTranslation}
+                  </button>
+                </small>
+              )}
             </div>
             <Switch
               label={tx.look.launchScreen}

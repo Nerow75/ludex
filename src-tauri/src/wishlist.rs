@@ -540,17 +540,18 @@ impl Picks {
 
 /// « 12,25 € », « 9,99 USD ».
 pub fn money(cents: u32, currency: &str) -> String {
+    let lang = crate::i18n::current();
     let units = cents / 100;
     let digits = units.to_string();
     let mut grouped = String::new();
     for (i, c) in digits.chars().enumerate() {
         if i > 0 && (digits.len() - i).is_multiple_of(3) {
-            grouped.push('\u{a0}');
+            grouped.push(lang.thousands());
         }
         grouped.push(c);
     }
     let sign = if currency == "EUR" { "€" } else { currency };
-    format!("{grouped},{:02}\u{a0}{sign}", cents % 100)
+    format!("{grouped}{}{:02}\u{a0}{sign}", lang.decimal(), cents % 100)
 }
 
 // ------------------------------------------------------------------------------------------------

@@ -432,14 +432,19 @@ fn plural(n: usize, one: &str, many: &str) -> String {
     format!("{n} {}", if n > 1 { many } else { one })
 }
 
-/// Nombre suivi du mot qui convient, dans la langue de Ludex (anglais : singulier pour 1
-/// seulement, « 0 games »).
-fn count(n: usize, fr: (&str, &str), en: (&str, &str)) -> String {
-    if crate::i18n::english() {
-        format!("{n} {}", if n == 1 { en.0 } else { en.1 })
-    } else {
-        plural(n, fr.0, fr.1)
-    }
+fn games_text(n: usize) -> String {
+    let fr = plural(n, "jeu", "jeux");
+    if n == 1 { tr!("{fr}", "{n} game") } else { tr!("{fr}", "{n} games") }
+}
+
+fn skipped_text(n: usize) -> String {
+    let fr = plural(n, "jeu écarté", "jeux écartés");
+    if n == 1 { tr!("{fr}", "{n} game skipped") } else { tr!("{fr}", "{n} games skipped") }
+}
+
+fn missing_text(n: usize) -> String {
+    let fr = plural(n, "exécutable introuvable", "exécutables introuvables");
+    if n == 1 { tr!("{fr}", "{n} executable not found") } else { tr!("{fr}", "{n} executables not found") }
 }
 
 /// État d'une source en une ligne, comme dans la page.
@@ -449,9 +454,9 @@ pub fn state_text(s: &SourceDiag) -> String {
         SourceState::Absent => tr!("Pas sur ce PC", "Not on this PC"),
         SourceState::Empty if s.id == "manual" => tr!("Aucun", "None"),
         SourceState::Empty => tr!("Installé, aucun jeu", "Installed, no games"),
-        SourceState::Games => count(s.count, ("jeu", "jeux"), ("game", "games")),
+        SourceState::Games => games_text(s.count),
         SourceState::Disabled if s.count > 0 => {
-            let skipped = count(s.count, ("jeu écarté", "jeux écartés"), ("game skipped", "games skipped"));
+            let skipped = skipped_text(s.count);
             tr!("Désactivé dans les Paramètres, {skipped}", "Turned off in Settings, {skipped}")
         }
         SourceState::Disabled => tr!("Désactivé dans les Paramètres", "Turned off in Settings"),
@@ -490,12 +495,7 @@ pub fn report(d: &Diagnostic, privacy: &Privacy, when: &dyn Fn(u64) -> String) -
         if s.id == "manual" {
             // Titres choisis par l'utilisateur : seulement le nombre.
             if !s.skipped.is_empty() {
-                let missing = count(
-                    s.skipped.len(),
-                    ("exécutable introuvable", "exécutables introuvables"),
-                    ("executable not found", "executables not found"),
-                );
-                out.push(format!("    {missing}"));
+                out.push(format!("    {}", missing_text(s.skipped.len())));
             }
             continue;
         }

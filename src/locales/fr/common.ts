@@ -46,7 +46,7 @@ export default {
     "Massivement multijoueur": "Massivement multijoueur",
   } as Record<string, string>,
   /** Réglage de langue (Paramètres) : chaque langue écrite dans sa propre langue. */
-  language: { system: "Comme Windows", fr: "Français", en: "English" },
+  language: { system: "Comme Windows" },
 
   /** Dates relatives d'un horodatage (`relativeTime` de `format.ts`). */
   ago: {

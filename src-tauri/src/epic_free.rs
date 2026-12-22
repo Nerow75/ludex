@@ -24,6 +24,7 @@
 //!   reconstruite ici depuis l'offre du cache ; le front n'envoie que l'id de l'offre. Ludex ne
 //!   récupère jamais un jeu à la place de l'utilisateur.
 
+use crate::i18n::Lang;
 use crate::library::Game;
 use crate::{diagnostic, lock};
 use serde::{Deserialize, Serialize};
@@ -238,7 +239,13 @@ pub fn parse(body: &str, now: u64) -> Result<Vec<Offer>, String> {
 
 /// Langue de la boutique : celle de Ludex.
 fn locale() -> &'static str {
-    if crate::i18n::english() { "en-US" } else { "fr" }
+    match crate::i18n::current() {
+        Lang::Fr => "fr",
+        Lang::ZhTw => "zh-Hant",
+        Lang::Es => "es-ES",
+        lang @ (Lang::ZhCn | Lang::Ru | Lang::PtBr | Lang::De | Lang::Ja | Lang::Ko | Lang::Pl | Lang::Tr | Lang::It | Lang::Th) => lang.code(),
+        _ => "en-US",
+    }
 }
 
 /// Lit les offres gratuites de la boutique (aucun compte).
@@ -410,10 +417,21 @@ pub fn until_text(end: u64) -> String {
 }
 
 fn day_month(day: u32, month: u32) -> String {
-    const FR: [&str; 12] = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
-    const EN: [&str; 12] = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
-    let i = (month.clamp(1, 12) - 1) as usize;
-    if crate::i18n::english() { format!("{} {day}", EN[i]) } else { format!("{day}{} {}", if day == 1 { "er" } else { "" }, FR[i]) }
+    let nth = if day == 1 { "1er".to_string() } else { day.to_string() };
+    match month {
+        1 => tr!("{nth} janvier", "January {day}"),
+        2 => tr!("{nth} février", "February {day}"),
+        3 => tr!("{nth} mars", "March {day}"),
+        4 => tr!("{nth} avril", "April {day}"),
+        5 => tr!("{nth} mai", "May {day}"),
+        6 => tr!("{nth} juin", "June {day}"),
+        7 => tr!("{nth} juillet", "July {day}"),
+        8 => tr!("{nth} août", "August {day}"),
+        9 => tr!("{nth} septembre", "September {day}"),
+        10 => tr!("{nth} octobre", "October {day}"),
+        11 => tr!("{nth} novembre", "November {day}"),
+        _ => tr!("{nth} décembre", "December {day}"),
+    }
 }
 
 // ------------------------------------------------------------------------------------------------

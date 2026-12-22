@@ -45,8 +45,9 @@
   --lx-ambient: #D8B35A;
   --lx-ambient-ink: 0%;
 
-  --lx-font-body: "Geist Variable", "Segoe UI", system-ui, sans-serif;
-  --lx-font-mono: "Geist Mono Variable", Consolas, ui-monospace, monospace;
+  --lx-font-script: "Segoe UI";
+  --lx-font-body: "Geist Variable", var(--lx-font-script), "Segoe UI", system-ui, sans-serif;
+  --lx-font-mono: "Geist Mono Variable", Consolas, var(--lx-font-script), ui-monospace, monospace;
   --lx-font-title: var(--lx-font-body);
   --lx-font-tektur: "Tektur Variable", var(--lx-font-body);
   --lx-font-pixelify: "Pixelify Sans Variable", var(--lx-font-mono);
@@ -116,6 +117,12 @@
   --lx-dur-4: 400ms;
   color-scheme: dark;
 }
+
+:root:lang(zh-CN) { --lx-font-script: "Microsoft YaHei UI", "Microsoft YaHei"; }
+:root:lang(zh-TW) { --lx-font-script: "Microsoft JhengHei UI", "Microsoft JhengHei"; }
+:root:lang(ja) { --lx-font-script: "Yu Gothic UI", "Meiryo UI"; }
+:root:lang(ko) { --lx-font-script: "Malgun Gothic"; }
+:root:lang(th) { --lx-font-script: "Leelawadee UI"; }
 
 [data-theme="light"] {
   --lx-ambient-ink: 50%;

@@ -53,7 +53,7 @@ fn now() -> u64 {
 
 /// Langue demandée à GOG (noms et descriptions), et gardée avec la liste.
 fn language() -> &'static str {
-    if crate::i18n::english() { "en-US" } else { "fr-FR" }
+    if crate::i18n::french() { "fr-FR" } else { "en-US" }
 }
 
 /// Un succès tel que gardé dans le cache, déjà nettoyé.

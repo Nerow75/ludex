@@ -13,7 +13,7 @@ import { startLanguage } from "./lib/language";
 import { startTheme } from "./lib/theme";
 
 startTheme();
-startLanguage();
+await startLanguage();
 
 ReactDOM.createRoot(document.getElementById("root") as HTMLElement).render(
   <React.StrictMode>

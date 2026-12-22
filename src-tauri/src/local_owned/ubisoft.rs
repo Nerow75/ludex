@@ -147,12 +147,11 @@ fn games(data: &[u8], owned: &HashSet<u64>, lang: &str) -> Option<(Vec<Owned>, u
     Some((list, elsewhere))
 }
 
-pub fn read_in(roots: &Roots, english: bool, unprotect: fn(&[u8]) -> Option<Vec<u8>>) -> Reading {
+pub fn read_in(roots: &Roots, lang: &str, unprotect: fn(&[u8]) -> Option<Vec<u8>>) -> Reading {
     if !roots.installed && !roots.caches.iter().any(|c| c.is_dir()) {
         return Reading::Absent;
     }
     let (Some(config), Some(ownership)) = (configurations(roots), ownership(roots)) else { return Reading::NoList };
-    let lang = if english { "en-US" } else { "fr-FR" };
     let read = || {
         let owned = owned_ids(&load(&ownership, &roots.keys, unprotect)?)?;
         games(&load(&config, &roots.keys, unprotect)?, &owned, lang)
@@ -164,7 +163,7 @@ pub fn read_in(roots: &Roots, english: bool, unprotect: fn(&[u8]) -> Option<Vec<
 }
 
 pub fn read() -> Reading {
-    read_in(&roots(), crate::i18n::english(), crate::gog_online::vault::unprotect_foreign)
+    read_in(&roots(), crate::i18n::current().locale(), crate::gog_online::vault::unprotect_foreign)
 }
 
 pub fn install_uri(id: &str) -> Option<String> {
@@ -235,9 +234,9 @@ mod tests {
         let (dir, roots) = setup("clair");
         std::fs::write(dir.join("cache/configuration/configurations"), configuration()).unwrap();
         std::fs::write(dir.join("cache/ownership/8f0c2a1e-0000-4000-8000-000000000000"), ownership_file(OWNED)).unwrap();
-        assert_eq!(titles(read_in(&roots, true, none)), (vec!["Anno 1800".to_string(), "Far Cry® 4".to_string()], 1));
-        assert_eq!(titles(read_in(&roots, false, none)).0[0], "Anno 1800 (FR)");
-        let Reading::List(list) = read_in(&roots, true, none) else { panic!() };
+        assert_eq!(titles(read_in(&roots, "en-US", none)), (vec!["Anno 1800".to_string(), "Far Cry® 4".to_string()], 1));
+        assert_eq!(titles(read_in(&roots, "fr-FR", none)).0[0], "Anno 1800 (FR)");
+        let Reading::List(list) = read_in(&roots, "en-US", none) else { panic!() };
         assert_eq!(list.games[1].alias.as_deref(), Some("857"));
         assert_eq!(list.games[0].alias, None);
         assert!(list.updated.is_some());
@@ -249,25 +248,25 @@ mod tests {
         let (dir, roots) = setup("scelle");
         std::fs::write(dir.join("cache/configuration/configurations.vdat"), seal(&configuration(), KEY_ID)).unwrap();
         std::fs::write(dir.join("cache/ownership/compte.vdat"), seal(&ownership_file(OWNED), KEY_ID)).unwrap();
-        assert!(matches!(read_in(&roots, true, same), Reading::Unreadable));
+        assert!(matches!(read_in(&roots, "en-US", same), Reading::Unreadable));
         std::fs::write(dir.join(format!("store/{KEY_ID}.bin")), KEY).unwrap();
-        assert_eq!(titles(read_in(&roots, true, same)).0.len(), 2);
-        assert!(matches!(read_in(&roots, true, none), Reading::Unreadable));
+        assert_eq!(titles(read_in(&roots, "en-US", same)).0.len(), 2);
+        assert!(matches!(read_in(&roots, "en-US", none), Reading::Unreadable));
         let _ = std::fs::remove_dir_all(dir);
     }
 
     #[test]
     fn says_when_there_is_nothing_to_read() {
         let (dir, mut roots) = setup("vide");
-        assert!(matches!(read_in(&roots, true, none), Reading::NoList));
+        assert!(matches!(read_in(&roots, "en-US", none), Reading::NoList));
         std::fs::write(dir.join("cache/configuration/configurations"), configuration()).unwrap();
-        assert!(matches!(read_in(&roots, true, none), Reading::NoList));
+        assert!(matches!(read_in(&roots, "en-US", none), Reading::NoList));
         std::fs::write(dir.join("cache/ownership/compte"), b"autre format").unwrap();
-        assert!(matches!(read_in(&roots, true, none), Reading::Unreadable));
+        assert!(matches!(read_in(&roots, "en-US", none), Reading::Unreadable));
         roots.caches = vec![dir.join("absent")];
-        assert!(matches!(read_in(&roots, true, none), Reading::NoList));
+        assert!(matches!(read_in(&roots, "en-US", none), Reading::NoList));
         roots.installed = false;
-        assert!(matches!(read_in(&roots, true, none), Reading::Absent));
+        assert!(matches!(read_in(&roots, "en-US", none), Reading::Absent));
         let _ = std::fs::remove_dir_all(dir);
     }
 
