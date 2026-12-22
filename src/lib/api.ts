@@ -1918,3 +1918,103 @@ export const savePlayerCard = (name: string, options: CardOptions) => invoke<str
 export const addFriend = () => invoke<FriendAdded | null>("add_friend");
 export const removeFriend = (id: string) => invoke<Friends>("remove_friend", { id });
 export const restoreFriend = () => invoke<Friends>("restore_friend");
+
+export type HubVisibility = "friends" | "everyone";
+export type HubRelation = "self" | "friend" | "asked" | "asking" | "none";
+export interface HubTopGame {
+  title: string;
+  minutes: number | null;
+}
+export interface HubStats {
+  minutes: number | null;
+  games: number | null;
+  finished: number | null;
+  perfect: number | null;
+  top: HubTopGame[];
+  syncedAt: number | null;
+}
+export interface HubPerson {
+  id: string;
+  name: string;
+  bio: string | null;
+  relation: HubRelation;
+  moderator: boolean;
+  stats: HubStats | null;
+}
+export interface HubMe extends HubPerson {
+  friendCode: string;
+  role: "member" | "moderator" | "admin";
+  visibility: HubVisibility;
+  shareTime: boolean;
+  shareTop: boolean;
+  hidden: boolean;
+  notice: string | null;
+  suspension: { until: number | null; reason: string | null; appealed: boolean } | null;
+}
+export interface HubSnapshot {
+  me: HubMe;
+  people: { people: HubPerson[]; blocked: { id: string; name: string }[] };
+  at: number;
+}
+export interface HubView {
+  available: boolean;
+  signedIn: boolean;
+  snapshot: HubSnapshot | null;
+  problem: string | null;
+  offline: boolean;
+}
+export interface HubProfile {
+  name: string;
+  bio: string | null;
+  visibility: HubVisibility;
+  shareTime: boolean;
+  shareTop: boolean;
+}
+export const HUB_REASONS = ["insult", "hate", "sexual", "spam", "impersonation", "other"] as const;
+export type HubReason = (typeof HUB_REASONS)[number];
+export type HubFriendAction = "ask" | "accept" | "refuse" | "remove" | "block" | "unblock";
+export type HubModeration = "keep" | "clear" | "rename" | "suspend" | "ban" | "lift";
+export interface HubReported {
+  id: string;
+  name: string;
+  bio: string | null;
+  top: HubTopGame[];
+  role: HubMe["role"];
+  hidden: boolean;
+  suspended: boolean;
+  earlier: number;
+  reports: { reason: string; detail: string | null; at: number }[];
+}
+export interface HubDecision {
+  moderator: string | null;
+  target: string | null;
+  targetId: string;
+  action: string;
+  reason: string | null;
+  at: number;
+  suspended: boolean;
+}
+export interface HubQueue {
+  reported: HubReported[];
+  log: HubDecision[];
+}
+export const loadHub = () => invoke<HubView>("hub");
+export const refreshHub = () => invoke<HubView>("hub_refresh");
+export const hubInviteNeeded = () => invoke<boolean>("hub_invite_needed");
+export const hubSignUp = (profile: HubProfile, invite: string, oldEnough: boolean) => invoke<HubView>("hub_sign_up", { profile, invite, oldEnough });
+export const hubOpenKey = () => invoke<HubView | null>("hub_open_key");
+export const hubSaveKey = () => invoke<string | null>("hub_save_key");
+export const hubChangeKey = () => invoke<void>("hub_change_key");
+export const hubSignOut = () => invoke<HubView>("hub_sign_out");
+export const hubDelete = () => invoke<HubView>("hub_delete");
+export const hubExport = () => invoke<string | null>("hub_export");
+export const hubUpdateProfile = (profile: HubProfile) => invoke<HubView>("hub_update_profile", { profile });
+export const hubFind = (query: string) => invoke<HubPerson | null>("hub_find", { query });
+export const hubFriend = (id: string, action: HubFriendAction) => invoke<HubView>("hub_friend", { id, action });
+export const hubReport = (id: string, reason: HubReason, detail: string) => invoke<void>("hub_report", { id, reason, detail });
+export const hubAppeal = (detail: string) => invoke<HubView>("hub_appeal", { detail });
+export const hubInvite = () => invoke<{ code: string; expiresAt: number }>("hub_invite");
+export const hubQueue = () => invoke<HubQueue>("hub_queue");
+export const hubModerate = (id: string, action: HubModeration, reason: string, days: number | null) => invoke<HubQueue>("hub_moderate", { id, action, reason, days });
+export const hubSetModerator = (id: string, moderator: boolean) => invoke<HubView>("hub_set_moderator", { id, moderator });
+export const openHubRules = () => invoke<void>("hub_rules");

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent } from "react";
 import { createPortal } from "react-dom";
-import { addFriend, loadFriends, MAX_CARD_NAME, removeFriend, restoreFriend, savePlayerCard, type CardOptions, type Friend, type Friends, type Game } from "../lib/api";
+import { addFriend, loadFriends, loadHub, MAX_CARD_NAME, removeFriend, restoreFriend, savePlayerCard, type CardOptions, type Friend, type Friends, type Game, type HubView as Hub } from "../lib/api";
 import { formatAchievements, formatDate, formatPlaytime } from "../lib/format";
 import { cardGameCount, commonPlatforms, compareGames, friendGameCount, longestPlay, samePlatforms, sharesPlaytime, theirDetail, theirPlatforms, type SharedGame, type TheirGame } from "../lib/friends";
 import { t } from "../lib/i18n";
@@ -8,6 +8,7 @@ import type { SectionContext } from "../lib/sections";
 import { platformsLabel } from "../lib/versions";
 import { Cover } from "./Cover";
 import { useDialog } from "./focus";
+import { HubView } from "./HubView";
 import { CloseIcon } from "./Icons";
 import { Switch } from "./SettingsView";
 import { EmptyState } from "./States";
@@ -22,6 +23,8 @@ export function FriendsView({ games, openGame, showUndo }: SectionContext) {
   const [said, setSaid] = useState("");
   const [chosen, setChosen] = useState<string | null>(null);
   const [writing, setWriting] = useState(false);
+  const [hub, setHub] = useState<Hub | null>(null);
+  const [tab, setTab] = useState<"online" | "cards">("online");
   const count = games.length;
   const tx = t.activity.friends;
 
@@ -34,6 +37,16 @@ export function FriendsView({ games, openGame, showUndo }: SectionContext) {
       alive = false;
     };
   }, [count]);
+
+  useEffect(() => {
+    let alive = true;
+    loadHub()
+      .then((h) => alive && setHub(h))
+      .catch(() => {});
+    return () => {
+      alive = false;
+    };
+  }, []);
 
   const add = () => {
     setError(null);
@@ -67,6 +80,7 @@ export function FriendsView({ games, openGame, showUndo }: SectionContext) {
   };
 
   const friends = info?.friends ?? [];
+  const online = hub?.available === true && tab === "online";
   const friend = friends.find((f) => f.id === chosen) ?? friends[0];
   const actions = (
     <>
@@ -80,21 +94,30 @@ export function FriendsView({ games, openGame, showUndo }: SectionContext) {
       <div className="bar">
         <h2>
           {tx.title}
-          {friends.length > 0 && (
+          {friends.length > 0 && !online && (
             <span>
               <span className="sr-only">, </span>
               {friends.length}
             </span>
           )}
         </h2>
-        {friends.length > 0 && <div className="friends__acts">{actions}</div>}
+        {friends.length > 0 && !online && <div className="friends__acts">{actions}</div>}
       </div>
+      {hub?.available && (
+        <div className="friends__bar">
+          <div className="seg" role="group" aria-label={t.activity.hub.tabs.label}>
+            <button type="button" data-nav aria-pressed={online} onClick={() => setTab("online")}>{t.activity.hub.tabs.online}</button>
+            <button type="button" data-nav aria-pressed={!online} onClick={() => setTab("cards")}>{t.activity.hub.tabs.cards}</button>
+          </div>
+        </div>
+      )}
+      {online && <HubView hub={hub} onHub={setHub} />}
       {error && <p className="set__msg is-error" role="alert">{error}</p>}
       <p className={said ? "friends__note" : "sr-only"} role="status">{said}</p>
-      {info && friends.length === 0 && (
+      {!online && info && friends.length === 0 && (
         <EmptyState title={tx.emptyTitle} action={<div className="empty__acts">{actions}</div>}>{tx.emptyBody}</EmptyState>
       )}
-      {friend && (
+      {!online && friend && (
         <>
           <ul className="friends__list" aria-label={tx.title}>
             {friends.map((f) => (

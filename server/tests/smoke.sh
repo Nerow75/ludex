@@ -34,4 +34,7 @@ want "envoi trop gros refuse" "$(curl -s -m 10 -o /dev/null -w '%{http_code}' -X
 want "page des regles" "$(curl -s -m 10 -o /dev/null -w '%{http_code}' "$url/")" '200'
 docker compose run --rm -T --entrypoint sh backup -c 'pg_dump -Fc -f /tmp/x && pg_restore -l /tmp/x | grep -q "TABLE DATA hub members"'
 echo "ok  copie relisible"
+docker compose exec -T db sh -c 'createdb -U ludex_owner essai_retour && pg_dump -U ludex_owner -Fc ludex | pg_restore -U ludex_owner -d essai_retour --exit-on-error'
+want "copie remise en place" "$(docker compose exec -T db psql -qtA -U ludex_owner -d essai_retour -c 'select count(*) from hub.members')" '2'
+docker compose exec -T db dropdb -U ludex_owner essai_retour
 echo "TOUT EST BON"
