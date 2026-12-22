@@ -1,3 +1,6 @@
+import { locale } from "../lib/i18n";
+import { ellipsize, wrapLines } from "../lib/lines";
+
 /** Une image qui ne répond pas ne bloque pas l'enregistrement. */
 const IMAGE_TIMEOUT_MS = 5000;
 
@@ -48,31 +51,10 @@ export function coverFit(ctx: Ctx, img: HTMLImageElement, x: number, y: number, 
 }
 
 /** Lignes d'un texte coupé aux mots, `max` lignes au plus (la dernière finie par « … »). */
-export function wrap(ctx: Ctx, text: string, width: number, max: number): string[] {
-  const words = text.split(/\s+/).filter(Boolean);
-  const lines: string[] = [];
-  let line = "";
-  for (const word of words) {
-    const tryLine = line ? `${line} ${word}` : word;
-    if (ctx.measureText(tryLine).width <= width || !line) line = tryLine;
-    else {
-      lines.push(line);
-      line = word;
-    }
-  }
-  if (line) lines.push(line);
-  if (lines.length <= max) return lines.map((l) => ellipsis(ctx, l, width));
-  const kept = lines.slice(0, max);
-  kept[max - 1] = ellipsis(ctx, `${kept[max - 1]} ${lines.slice(max).join(" ")}`, width);
-  return kept;
-}
+export const wrap = (ctx: Ctx, text: string, width: number, max: number): string[] =>
+  wrapLines(text, width, max, (line) => ctx.measureText(line).width, locale());
 
-export function ellipsis(ctx: Ctx, text: string, width: number): string {
-  if (ctx.measureText(text).width <= width) return text;
-  let t = text;
-  while (t.length > 1 && ctx.measureText(`${t}…`).width > width) t = t.slice(0, -1);
-  return `${t.trimEnd()}…`;
-}
+export const ellipsis = (ctx: Ctx, text: string, width: number): string => ellipsize(text, width, (line) => ctx.measureText(line).width);
 
 export interface MarkColors {
   fur: string;
