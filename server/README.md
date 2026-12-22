@@ -18,7 +18,8 @@ Dans un Supabase auto-hébergé déjà en place, sous un schéma à part nommé 
 - L'API, les comptes et les clés de Supabase ne servent pas à Ludex et ne sont pas exposés par lui. Les profils Ludex ne sont pas des utilisateurs de `auth.users`.
 - Trois rôles à part : `ludex_owner` (possède le schéma), `ludex_api` (connexion de l'API), `ludex_guest` (exécute les fonctions permises). Aucun ne peut lire une table d'un autre schéma, ni `auth`, `storage` ou `vault`.
 - Dans l'autre sens, `anon`, `authenticated` et `service_role` ne lisent rien dans `ludex`.
-- `tests/isolation.sh` vérifie ces trois points sur la vraie base.
+- `check.sh` vérifie ces points sur la vraie base, en lecture seule.
+- Exception venue de Supabase : l'extension `pg_net` ouvre ses deux tables (`net.http_request_queue`, `net._http_response`) à tous les rôles. `check.sh` le signale. Un joueur n'y accède pas : il ne peut appeler que les fonctions permises.
 
 Ce qui reste partagé : le processus PostgreSQL. Une panne, un disque plein ou une faille de PostgreSQL toucherait tous les projets de la base. L'API de Ludex garde 6 connexions au plus.
 
@@ -28,7 +29,9 @@ Il faut Docker avec Compose 2 et un Supabase auto-hébergé (PostgreSQL 15 ou 17
 
 1. Copier le dossier `server` sur le NAS et s'y placer.
 2. `sh first-backup.sh` : copie complète de la base existante, en lecture seule, dans `data/avant-ludex/`. Elle contient des mots de passe et des clés : la garder privée, avec un double hors du NAS. Les fichiers de Supabase Storage n'y sont pas.
-3. `sh install.sh` : refuse de démarrer sans copie de moins d'un jour. Il répète l'installation dans une base vide et temporaire de la même image, puis l'applique à la vraie en une seule transaction. Une erreur laisse la base comme avant. Il finit par une invitation pour le premier profil.
+3. `sh check.sh avant` : note la structure de la base, les rôles et les conteneurs en marche.
+4. `sh install.sh` : refuse de démarrer sans copie de moins d'un jour. Il répète l'installation dans une base vide et temporaire de la même image, puis l'applique à la vraie en une seule transaction. Une erreur laisse la base comme avant. Il finit par une invitation pour le premier profil.
+5. `sh check.sh` : compare avec la photo d'avant et contrôle les accès. Doit finir par « CONTROLE BON ».
 
 Rien n'est visible depuis Internet à ce stade.
 

@@ -37,7 +37,9 @@ jobs:
         working-directory: server
         run: |
           sh first-backup.sh
+          sh check.sh avant
           sh install.sh
+          sh check.sh
           docker compose -f compose.yaml -f tests/compose.local.yaml up -d
 
       - name: Essai complet
