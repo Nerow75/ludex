@@ -124,7 +124,7 @@ export default {
     title: "No games found on this PC",
     rescan: "Rescan",
     sources:
-      "Ludex reads games installed by Steam, Epic Games, GOG, Ubisoft, EA, Battle.net, Rockstar, Xbox, Riot, Amazon Games, itch.io, Heroic, Minecraft, HoYoPlay, Wargaming and eight other launchers, plus the “Jeux” and “Games” folders on your drives, without signing in to your accounts.",
+      "Ludex reads games installed by Steam, Epic Games, GOG, Ubisoft, EA, Battle.net, Rockstar, Xbox, Riot, Amazon Games, itch.io, Heroic, Minecraft, HoYoPlay, Wargaming and seventeen other launchers, plus the “Jeux” and “Games” folders on your drives, without signing in to your accounts.",
     next: "Install a game with one of them and scan again, or add a game stored elsewhere by picking its executable.",
     source: (launcher: string, state: string) => `${launcher}: ${state}`,
     disabled: "off in Settings",
