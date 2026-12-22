@@ -77,7 +77,7 @@ fn now() -> u64 {
 }
 
 /// Titre comparable : minuscules, lettres et chiffres seulement (« The Sims™ 4 » → « thesims4 »).
-fn compact(title: &str) -> String {
+pub(crate) fn compact(title: &str) -> String {
     title.chars().filter(|c| c.is_alphanumeric()).flat_map(char::to_lowercase).collect()
 }
 

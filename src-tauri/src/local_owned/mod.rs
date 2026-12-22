@@ -4,7 +4,8 @@ mod ubisoft;
 mod vdat;
 mod wire;
 
-use crate::library::Platform;
+use crate::art::compact;
+use crate::library::{Game, Platform};
 use crate::{blocking, lock, AppState};
 use rusqlite::{Connection, OpenFlags};
 use serde::{Deserialize, Serialize};
@@ -131,19 +132,39 @@ fn scheme_registered(_: &str) -> bool {
     false
 }
 
-fn not_installed(games: Vec<Owned>, installed: &HashSet<String>) -> Vec<Owned> {
+#[derive(Default)]
+struct Installed {
+    ids: HashSet<String>,
+    titles: HashSet<String>,
+}
+
+impl Installed {
+    fn of(games: &[Game], platform: Platform) -> Self {
+        let on_pc = games.iter().filter(|g| g.platform != Platform::Emulation);
+        Installed {
+            ids: games.iter().filter(|g| g.platform == platform).map(|g| g.platform_id.clone()).collect(),
+            titles: on_pc.map(|g| compact(&g.title)).filter(|t| !t.is_empty()).collect(),
+        }
+    }
+
+    fn has(&self, game: &Owned) -> bool {
+        self.ids.contains(&game.id) || game.alias.as_ref().is_some_and(|a| self.ids.contains(a)) || self.titles.contains(&compact(&game.title))
+    }
+}
+
+fn not_installed(games: Vec<Owned>, installed: &Installed) -> Vec<Owned> {
     let (mut ids, mut titles) = (HashSet::new(), HashSet::new());
     let mut list: Vec<Owned> = games
         .into_iter()
-        .filter(|g| !installed.contains(&g.id) && g.alias.as_ref().is_none_or(|a| !installed.contains(a)))
+        .filter(|g| !installed.has(g))
         .filter(|g| ids.insert(g.id.clone()) && titles.insert(g.title.to_lowercase()))
         .collect();
     list.sort_by_cached_key(|g| (g.title.to_lowercase(), g.id.clone()));
     list
 }
 
-fn installed_ids(state: &AppState, platform: Platform) -> HashSet<String> {
-    lock(&state.games).map(|games| games.iter().filter(|g| g.platform == platform).map(|g| g.platform_id.clone()).collect()).unwrap_or_default()
+fn installed_on(state: &AppState, platform: Platform) -> Installed {
+    lock(&state.games).map(|games| Installed::of(&games, platform)).unwrap_or_default()
 }
 
 fn library_of(app: &AppHandle, store: Store) -> Library {
@@ -158,7 +179,7 @@ fn library_of(app: &AppHandle, store: Store) -> Library {
     view.owned = list.games.len();
     view.elsewhere = list.elsewhere;
     view.updated = list.updated;
-    let missing = not_installed(list.games, &installed_ids(&app_state, store.platform()));
+    let missing = not_installed(list.games, &installed_on(&app_state, store.platform()));
     let art = lock(&app_state.art).ok();
     let image = |title: &str| art.as_ref().filter(|_| store != Store::Itch).and_then(|a| a.steam_match(title)).map(crate::wishlist::image_url);
     view.games = missing.into_iter().map(|g| LocalGame { image_url: image(&g.title), id: g.id, title: g.title }).collect();
@@ -197,6 +218,7 @@ pub async fn local_owned_install(app: AppHandle, store: Store, id: String) -> Re
 #[cfg(test)]
 mod tests {
     use super::*;
+    use crate::library::Launch;
 
     fn owned(id: &str, alias: Option<&str>, title: &str) -> Owned {
         Owned { id: id.into(), alias: alias.map(String::from), title: title.into() }
@@ -204,12 +226,23 @@ mod tests {
 
     #[test]
     fn drops_installed_games_and_doubles() {
-        let installed: HashSet<String> = ["856".to_string(), "42".to_string()].into();
+        let installed = Installed { ids: ["856".to_string(), "42".to_string()].into(), titles: HashSet::new() };
         let list = not_installed(
             vec![owned("9", None, "Trackmania"), owned("856", None, "Far Cry 4"), owned("7", Some("42"), "Steep"), owned("3", Some("4"), "Anno 1800"), owned("5", None, "ANNO 1800"), owned("9", None, "Autre")],
             &installed,
         );
         assert_eq!(list.iter().map(|g| g.title.as_str()).collect::<Vec<_>>(), ["Anno 1800", "Trackmania"]);
+    }
+
+    #[test]
+    fn drops_games_installed_from_another_store() {
+        let game = |platform, id: &str, title: &str| Game::new(platform, id, title, Launch::Uri(String::new()));
+        let library = [game(Platform::Steam, "298110", "Far Cry 4"), game(Platform::Emulation, "ps4-steep", "Steep"), game(Platform::Steam, "720", "Portal")];
+        let list = not_installed(
+            vec![owned("420", None, "Far Cry® 4"), owned("7", None, "Steep"), owned("720", None, "Assassin's Creed® Unity")],
+            &Installed::of(&library, Platform::Ubisoft),
+        );
+        assert_eq!(list.iter().map(|g| g.title.as_str()).collect::<Vec<_>>(), ["Assassin's Creed® Unity", "Steep"]);
     }
 
     #[test]
@@ -229,7 +262,7 @@ mod tests {
             match reading {
                 Reading::List(list) => {
                     println!("  {} jeux, {} rattachés à une autre boutique", list.games.len(), list.elsewhere);
-                    for game in not_installed(list.games, &HashSet::new()) {
+                    for game in not_installed(list.games, &Installed::default()) {
                         println!("  - {} ({})", game.title, store.install_uri(&game.id).unwrap_or_default());
                     }
                 }

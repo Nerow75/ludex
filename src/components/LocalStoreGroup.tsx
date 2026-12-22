@@ -20,7 +20,7 @@ export function LocalStoreGroup({ store, ctx, hideAbsent, onCount }: Props) {
   const [busy, setBusy] = useState(false);
   const l = t.library.localStore;
   const name = storeName(store);
-  const installedCount = ctx.games.filter((x) => x.platform === store).length;
+  const installedCount = ctx.games.length;
 
   const load = useCallback(() => {
     setBusy(true);
