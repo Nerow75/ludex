@@ -1,6 +1,6 @@
 # Amis et carte joueur
 
-Lire avant de toucher à `player_card.rs`, `FriendsView.tsx` ou `src/lib/friends.ts`.
+Lire avant de toucher à `player_card.rs`, `FriendsView.tsx` ou `src/lib/friends.ts`. Profils et demandes d'amis en ligne : `espace-en-ligne.md`.
 
 - **Carte joueur** (`src-tauri/src/player_card.rs`, `src/components/FriendsView.tsx`, calculs dans `src/lib/friends.ts`, textes `activity.friends`, section `friends` du groupe « Activité ») : premier pas de la partie communautaire, sans compte ni serveur. L'utilisateur enregistre un fichier, l'envoie lui-même, un ami l'ouvre dans son Ludex. Aucune requête réseau : la promesse de `PRIVACY.md` ne change pas. Un partage qui passerait par un serveur est une autre décision, à prendre avec Nerow.
   - Format : JSON lisible `ludex-carte-<pseudo>.json` : `format` = `ludex-card`, `formatVersion` 1, `owner` (32 caractères hexadécimaux tirés au hasard une fois, sans lien avec le PC ni un compte), `name` (30 caractères), `created` (secondes Unix), `games` (`title`, `platform`, `steam` = appid s'il est connu, `minutes`, `status`, `favorite`, `achievements` = `[débloqués, total]`). Un champ ajouté plus tard doit rester facultatif ; `formatVersion` ne monte que si une ancienne version de Ludex lirait mal le fichier.

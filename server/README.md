@@ -31,7 +31,7 @@ Il faut Docker avec Compose, et un domaine géré par Cloudflare. Les secrets re
 5. Dans le tableau de bord Cloudflare, Networking > Tunnels > Create Tunnel. Copier le jeton de la commande Docker proposée dans `TUNNEL_TOKEN` du fichier `.env`.
 6. Ouvrir : `docker compose --profile internet up -d`.
 7. Dans le tunnel, Add route > Published application : un sous-domaine (`ludex.<domaine>`), adresse du service `http://web:8080`.
-8. Dans le domaine, Security > règle de limite de débit : chemin qui commence par `/rpc/`, par adresse IP.
+8. Dans le domaine, Security > règle de limite de débit : chemin qui commence par `/rpc/`, 50 requêtes par 10 secondes et par adresse IP, blocage 10 secondes (l'offre gratuite permet une seule règle, avec ces durées). La base a aussi ses propres limites par profil.
 
 Fermer tout de suite : `docker compose stop tunnel`. Ludex affiche alors que l'espace en ligne ne répond pas, et le reste marche.
 
