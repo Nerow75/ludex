@@ -384,7 +384,7 @@ export default {
       updates: { name: "Mises à jour de Ludex (github.com, et api.github.com pour les versions bêta)", sent: "Rien : lecture de la dernière version publiée, puis téléchargement de l'installeur." },
       steam: {
         name: "Boutique et API publiques de Steam",
-        sent: "Numéros Steam des jeux (appids) et des mods, titres des jeux à habiller, texte cherché dans les souhaits.",
+        sent: "Numéros Steam des jeux (appids) et des mods, titres des jeux à habiller, texte cherché dans les souhaits. Les listes de succès ne demandent que le numéro du jeu et la langue.",
       },
       store: { name: "Catalogue du Microsoft Store", sent: "Titres des jeux absents de Steam, pour trouver une jaquette." },
       hltb: { name: "HowLongToBeat", sent: "Titres des jeux, pour la durée de vie." },

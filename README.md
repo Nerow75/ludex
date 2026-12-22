@@ -49,7 +49,7 @@ Ludex réunit dans une seule bibliothèque les jeux installés sur ton PC Window
 - Un jeu présent sur plusieurs launchers ou consoles n'a qu'une carte : tu choisis la version à lancer, et tu peux séparer ou regrouper à la main.
 - Collections à la main ou automatiques : des critères (genre, durée de vie, parties, statut, launcher, tag…) et la collection reste à jour toute seule, par exemple « RPG de 20 h au plus jamais lancés ».
 - Accueil « Pour toi » : jeu du soir, parties à reprendre, idées par ambiance, pile de jeux pas encore lancés.
-- Fiche de chaque jeu : temps de jeu, sessions, succès Steam et GOG, captures, sauvegardes, configuration requise comparée à ton PC, actualités, mods, performances.
+- Fiche de chaque jeu : temps de jeu, sessions, succès Steam et GOG (à cocher toi-même pour les autres boutiques), conseils pour le 100 %, captures, sauvegardes, configuration requise comparée à ton PC, actualités, mods, performances.
 - Temps de jeu mesuré par Ludex pour les launchers qui n'en gardent pas (Epic, Ubisoft, Riot, Xbox…), même pour un jeu lancé hors de Ludex tant que Ludex est ouvert, historique, journal, récap de la semaine, du mois et de l'année, statistiques.
 - Copie automatique des sauvegardes en fin de partie (emplacements de la base communautaire Ludusavi, et dossiers des émulateurs) et restauration.
 - Mode canapé pour la TV, entièrement à la manette, recherche et filtres compris.
@@ -142,7 +142,7 @@ Ludex ne crée aucun compte et n'envoie aucune télémétrie. Il contacte seulem
 | `raw.githubusercontent.com` | Genre, année et studio des jeux d'émulateur ([libretro-database](https://github.com/libretro/libretro-database)) | Nom de la console |
 | `www.wikidata.org`, `fr.wikipedia.org`, `en.wikipedia.org` | Description des jeux d'émulateur | Titres et consoles de ces jeux |
 | `store.steampowered.com` | Jaquettes, configuration requise, liste de souhaits | Titres des jeux à habiller, numéros Steam (appids), texte cherché dans les souhaits |
-| `api.steampowered.com` | Fiches, tags, actualités, rareté des succès, mods | Numéros Steam des jeux et des mods, langue |
+| `api.steampowered.com` | Fiches, tags, actualités, listes et rareté des succès, mods | Numéros Steam des jeux et des mods, langue |
 | `displaycatalog.mp.microsoft.com` | Jaquettes des jeux absents de Steam | Titres de ces jeux |
 | `howlongtobeat.com` | Durée de vie | Titres des jeux |
 | `store-site-backend-static.ak.epicgames.com` | Jeux gratuits d'Epic | Langue et pays seulement |

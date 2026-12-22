@@ -382,7 +382,7 @@ export default {
       updates: { name: "Ludex updates (github.com, and api.github.com for beta versions)", sent: "Nothing: reads the latest published version, then downloads the installer." },
       steam: {
         name: "Steam public store and API",
-        sent: "Steam numbers of games (appids) and mods, titles of games that need artwork, text searched in the wishlist.",
+        sent: "Steam numbers of games (appids) and mods, titles of games that need artwork, text searched in the wishlist. Achievement lists only need the game's number and the language.",
       },
       store: { name: "Microsoft Store catalog", sent: "Titles of games that aren't on Steam, to find a cover." },
       hltb: { name: "HowLongToBeat", sent: "Game titles, for the time to beat." },

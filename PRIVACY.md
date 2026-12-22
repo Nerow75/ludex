@@ -55,6 +55,7 @@ Toutes les requêtes partent directement de ton PC vers le service, en HTTPS, sa
 | `api.steampowered.com/IStoreService/GetTagList` | Tous les 30 jours au plus | Langue |
 | `api.steampowered.com/ISteamNews/GetNewsForApp` | À l'ouverture d'une fiche (si les annonces ont plus de 6 h), et une fois par jour pour les jeux « En cours » | Numéro Steam du jeu |
 | `api.steampowered.com/ISteamUserStats/GetGlobalAchievementPercentagesForApp` | Vitrine et liste des succès, gardé 7 jours | Numéro Steam du jeu |
+| `api.steampowered.com/IPlayerService/GetGameAchievements` | Onglet Succès d'un jeu dont la boutique ne donne pas ta progression, ou « Révéler » sur un succès caché, gardé 7 jours | Numéro Steam du jeu et langue |
 | `api.steampowered.com/ISteamRemoteStorage/GetPublishedFileDetails` | Onglet Mods d'un jeu Steam, gardé 30 jours | Numéros des mods Workshop installés |
 
 ### Microsoft Store (sans compte)
@@ -108,7 +109,7 @@ Sans clé, la section « Pas installés » montre les jeux Steam déjà lancés 
 | `api.steampowered.com/IPublishedFileService/QueryFiles` | Mode « Restants » ou « À faire » de l'onglet Succès d'une fiche, au plus une fois par semaine et par jeu | Ta clé Web API et le numéro Steam du jeu (aucun identifiant de compte) |
 | `api.steampowered.com/ISteamUser/GetPlayerSummaries` | Juste après, pour le pseudo des auteurs des guides | Ta clé Web API et les identifiants Steam publics des auteurs |
 
-Avec la clé, l'onglet Succès liste aussi les six guides « Achievements » les mieux notés du jeu par la communauté Steam : titre, pseudo de l'auteur, votes et vignette, mis en cache une semaine dans `achievement-guides.json`. Ludex ne lit jamais le texte d'un guide. Avec ou sans clé, « Guide », « Vidéo », « Tous les guides sur Steam » et « Vidéos du 100 % » ouvrent dans ton navigateur une adresse construite par Ludex : les guides du jeu sur `steamcommunity.com` (filtrés « Achievements », avec le nom du succès cherché) ou une recherche `youtube.com` (titre du jeu et nom du succès). Pour un succès caché pas encore débloqué, seul le titre du jeu sert. Les succès marqués « À faire » restent dans `user-data.json`.
+Avec la clé, l'onglet Succès liste aussi les six guides « Achievements » les mieux notés du jeu par la communauté Steam : titre, pseudo de l'auteur, votes et vignette, mis en cache une semaine dans `achievement-guides.json`. Ludex ne lit jamais le texte d'un guide. Avec ou sans clé, « Guide », « Vidéo », « Tous les guides sur Steam » et « Vidéos du 100 % » ouvrent dans ton navigateur une adresse construite par Ludex : les guides du jeu sur `steamcommunity.com` (filtrés « Achievements », avec le nom du succès cherché) ou une recherche `youtube.com` (titre du jeu et nom du succès). Pour un succès caché pas encore débloqué, seul le titre du jeu sert. Les succès marqués « À faire » ou cochés à la main, tes notes et tes objectifs restent dans `user-data.json`. Les boutons « Sites de trophées » ouvrent dans ton navigateur une recherche `duckduckgo.com` limitée au site choisi (PSTHC, PSNProfiles, PowerPyx, TrueAchievements ou RetroAchievements), avec le titre du jeu : Ludex ne contacte ni DuckDuckGo ni ces sites.
 
 « Obtenir une clé » ouvre `steamcommunity.com/dev/apikey` dans ton navigateur. « Installer dans Steam » ouvre Steam sur le jeu (`steam://install/<numéro>`) : Ludex ne télécharge rien pour Steam.
 

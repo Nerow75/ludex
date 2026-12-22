@@ -49,7 +49,7 @@ Ludex brings the games installed on your Windows PC into a single library, whate
 - A game found on several launchers or consoles gets a single card: you choose which version to launch, and you can separate or group by hand.
 - Collections, by hand or automatic: pick criteria (genre, time to beat, play history, status, launcher, tag…) and the collection keeps itself up to date, for example "RPGs of 20 h or less, never launched".
 - "For you" home: tonight's game, games to resume, ideas by mood, backlog of games never started.
-- A page for every game: playtime, sessions, Steam and GOG achievements, screenshots, saves, system requirements compared with your PC, news, mods, performance.
+- A page for every game: playtime, sessions, Steam and GOG achievements (ticked by hand for other stores), advice for reaching 100%, screenshots, saves, system requirements compared with your PC, news, mods, performance.
 - Playtime measured by Ludex for launchers that don't keep it (Epic, Ubisoft, Riot, Xbox…), even for games launched outside Ludex while Ludex is open, history, journal, weekly, monthly and yearly recap, stats.
 - Automatic save backups at the end of a session (locations from the community Ludusavi database, and emulator folders) and restore.
 - Couch mode for the TV, fully usable with a controller, search and filters included.
@@ -142,7 +142,7 @@ Ludex creates no account and sends no telemetry. It only contacts the public ser
 | `raw.githubusercontent.com` | Genre, year and studio of emulated games ([libretro-database](https://github.com/libretro/libretro-database)) | Console name |
 | `www.wikidata.org`, `fr.wikipedia.org`, `en.wikipedia.org` | Description of emulated games | Titles and consoles of those games |
 | `store.steampowered.com` | Covers, system requirements, wishlist | Titles of games that need artwork, Steam numbers (appids), text searched in the wishlist |
-| `api.steampowered.com` | Game details, tags, news, achievement rarity, mods | Steam numbers of games and mods, language |
+| `api.steampowered.com` | Game details, tags, news, achievement lists and rarity, mods | Steam numbers of games and mods, language |
 | `displaycatalog.mp.microsoft.com` | Covers of games not on Steam | Titles of those games |
 | `howlongtobeat.com` | Time to beat | Game titles |
 | `store-site-backend-static.ak.epicgames.com` | Epic free games | Language and country only |

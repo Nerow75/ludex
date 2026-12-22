@@ -55,6 +55,7 @@ Every request goes straight from your PC to the service, over HTTPS, without coo
 | `api.steampowered.com/IStoreService/GetTagList` | At most every 30 days | Language |
 | `api.steampowered.com/ISteamNews/GetNewsForApp` | When a game page opens (if its news is over 6 h old), and once a day for "Playing" games | The game's Steam number |
 | `api.steampowered.com/ISteamUserStats/GetGlobalAchievementPercentagesForApp` | Showcase and achievement list, kept 7 days | The game's Steam number |
+| `api.steampowered.com/IPlayerService/GetGameAchievements` | Achievements tab of a game whose store doesn't share your progress, or "Reveal" on a hidden achievement, kept 7 days | The game's Steam number and language |
 | `api.steampowered.com/ISteamRemoteStorage/GetPublishedFileDetails` | Mods tab of a Steam game, kept 30 days | Numbers of the installed Workshop mods |
 
 ### Microsoft Store (no account)
@@ -108,7 +109,7 @@ Without a key, the "Not installed" section shows Steam games already launched on
 | `api.steampowered.com/IPublishedFileService/QueryFiles` | "Remaining" or "To do" view of a game's Achievements tab, at most once a week per game | Your Web API key and the game's Steam number (no account identifier) |
 | `api.steampowered.com/ISteamUser/GetPlayerSummaries` | Right after, for the guide authors' names | Your Web API key and the authors' public Steam IDs |
 
-With the key, the Achievements tab also lists the game's six top rated "Achievements" guides from the Steam community: title, author name, votes and thumbnail, cached for a week in `achievement-guides.json`. Ludex never reads the text of a guide. With or without a key, "Guide", "Video", "All guides on Steam" and "100% videos" open in your browser an address built by Ludex: the game's guides on `steamcommunity.com` (filtered on "Achievements", searching the achievement's name) or a `youtube.com` search (game title and achievement name). For a hidden achievement not yet unlocked, only the game title is used. Achievements marked "To do" stay in `user-data.json`.
+With the key, the Achievements tab also lists the game's six top rated "Achievements" guides from the Steam community: title, author name, votes and thumbnail, cached for a week in `achievement-guides.json`. Ludex never reads the text of a guide. With or without a key, "Guide", "Video", "All guides on Steam" and "100% videos" open in your browser an address built by Ludex: the game's guides on `steamcommunity.com` (filtered on "Achievements", searching the achievement's name) or a `youtube.com` search (game title and achievement name). For a hidden achievement not yet unlocked, only the game title is used. Achievements marked "To do" or ticked by hand, your notes and your goals stay in `user-data.json`. The "Trophy sites" buttons open in your browser a `duckduckgo.com` search limited to the chosen site (PSTHC, PSNProfiles, PowerPyx, TrueAchievements or RetroAchievements), with the game's title: Ludex contacts neither DuckDuckGo nor these sites.
 
 "Get a key" opens `steamcommunity.com/dev/apikey` in your browser. "Install in Steam" opens Steam on the game (`steam://install/<number>`): Ludex downloads nothing for Steam.
 
