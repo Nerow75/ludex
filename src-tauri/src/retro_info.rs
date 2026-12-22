@@ -284,6 +284,26 @@ mod tests {
 
     #[test]
     #[ignore]
+    fn retro_info_this_pc() {
+        let dir = temp("this-pc");
+        fs::create_dir_all(&dir).unwrap();
+        let mut games = crate::library::scan().games;
+        games.retain(|g| emulated(g).is_some());
+        if let Some(work) = start(&games, &dir) {
+            run(work, &dir, || {});
+        }
+        if let Some(work) = wiki::start(&games, &dir) {
+            wiki::run(work, &dir, || {});
+        }
+        for game in &mut games {
+            apply(game, &dir, &MetaCache::default());
+            println!("{} : {:#?}", game.title, game.details);
+        }
+        let _ = fs::remove_dir_all(dir);
+    }
+
+    #[test]
+    #[ignore]
     fn retro_info_online() {
         let agent = crate::net::agent(Duration::from_secs(60));
         let mut repos: Vec<&str> = systems::SYSTEMS.iter().filter_map(|s| s.repo).collect();
