@@ -150,7 +150,7 @@ pub fn locations(platform: Platform) -> Vec<Location> {
             list
         }
         Platform::Other => {
-            let mut list: Vec<Location> = local::library_dirs().iter().map(|d| path(tr_str!("Dossier de jeux", "Game folder"), d)).collect();
+            let mut list: Vec<Location> = local::automatic_libraries().iter().map(|d| path(tr_str!("Dossier de jeux", "Game folder"), d)).collect();
             if list.is_empty() {
                 list.push(Location {
                     label: tr!("Dossier de jeux", "Game folder"),
@@ -158,6 +158,7 @@ pub fn locations(platform: Platform) -> Vec<Location> {
                     found: false,
                 });
             }
+            list.extend(super::folders::chosen().iter().map(|d| path(tr_str!("Dossier de jeux choisi", "Chosen game folder"), d)));
             list.push(key(tr_str!("Programmes installés", "Installed programs"), "HKLM", r"SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall"));
             list.push(key(tr_str!("Programmes installés (32 bits)", "Installed programs (32-bit)"), "HKLM", r"SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall"));
             list.push(key(tr_str!("Programmes de l'utilisateur", "User programs"), "HKCU", r"SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall"));

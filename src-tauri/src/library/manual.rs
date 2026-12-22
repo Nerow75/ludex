@@ -6,7 +6,7 @@
 //! l'exécutable a disparu (disque débranché, jeu supprimé) est écarté du scan mais reste enregistré :
 //! il revient avec son id, donc son temps de jeu, quand le fichier réapparaît.
 
-use super::{art_url, dir_key, is_inside, local, Game, Launch, Platform};
+use super::{art_url, dir_key, folders, is_inside, local, Game, Launch, Platform};
 use serde::{Deserialize, Serialize};
 use std::collections::BTreeMap;
 use std::fs::File;
@@ -106,6 +106,10 @@ pub fn guess_title(exe: &Path) -> String {
     clean_title(&title).unwrap_or_else(|| tr!("Jeu", "Game"))
 }
 
+pub fn has_no_product_name(exe: &Path) -> bool {
+    local::product_name(exe).is_none()
+}
+
 /// Caractères invisibles (largeur nulle, sens d'écriture) : jamais gardés dans un titre.
 pub(crate) fn is_invisible(c: char) -> bool {
     matches!(c, '\u{200B}'..='\u{200F}' | '\u{202A}'..='\u{202E}' | '\u{2060}'..='\u{206F}' | '\u{FEFF}')
@@ -174,7 +178,7 @@ pub fn same_exe<'a>(games: &'a [Game], exe: &Path, except: Option<&str>) -> Opti
 /// Jeu « Autres » détecté dont le dossier contient cet exécutable : mieux vaut corriger son
 /// exécutable que créer un second jeu.
 pub fn folder_owner<'a>(games: &'a [Game], exe: &Path) -> Option<&'a Game> {
-    games.iter().find(|g| g.platform == Platform::Other && !g.manual && g.install_dir.as_deref().is_some_and(|d| is_in_dir(exe, d)))
+    games.iter().find(|g| g.platform == Platform::Other && !g.manual && folders::holds(g, exe))
 }
 
 /// Corrections de l'utilisateur, appliquées après chaque scan (`store.rs` les garde).
@@ -192,8 +196,8 @@ pub struct Custom<'a> {
 pub fn customize(games: &mut Vec<Game>, custom: &Custom) {
     for g in games.iter_mut().filter(|g| g.platform == Platform::Other) {
         let Some(exe) = custom.exes.get(&g.id) else { continue };
-        let inside = g.install_dir.as_deref().is_some_and(|d| is_in_dir(exe, d));
-        if inside && exe.is_file() {
+        if folders::holds(g, exe) && exe.is_file() {
+            folders::select(g, exe);
             set_exe(g, exe, Vec::new());
         }
     }

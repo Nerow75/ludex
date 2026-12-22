@@ -185,6 +185,8 @@ pub struct Settings {
     /// choisi par console. Relu nettoyé : chemin invalide, console ou émulateur inconnu écartés.
     #[serde(deserialize_with = "emulation_prefs")]
     pub emulation: crate::library::emulation::Prefs,
+    #[serde(deserialize_with = "game_dirs")]
+    pub game_dirs: Vec<PathBuf>,
     /// Thèmes perso (`custom_theme.rs`) : couleurs `#RRGGBB` revérifiées à la relecture. Suivent l'export.
     #[serde(deserialize_with = "crate::custom_theme::read_list", skip_serializing_if = "Vec::is_empty")]
     pub custom_themes: Vec<crate::custom_theme::CustomTheme>,
@@ -235,6 +237,10 @@ fn emulation_prefs<'de, D: Deserializer<'de>>(d: D) -> Result<crate::library::em
     Ok(prefs.clean())
 }
 
+fn game_dirs<'de, D: Deserializer<'de>>(d: D) -> Result<Vec<PathBuf>, D::Error> {
+    Ok(crate::library::folders::clean(or_default(d)?))
+}
+
 /// Launchers relus sans doublon, en ignorant ceux qu'une version future aurait ajoutés.
 fn known_platforms<'de, D: Deserializer<'de>>(d: D) -> Result<Vec<Platform>, D::Error> {
     let raw = Vec::<serde_json::Value>::deserialize(d).unwrap_or_default();
@@ -270,6 +276,7 @@ impl Default for Settings {
             discord_presence: false,
             discord_hide_name: false,
             emulation: crate::library::emulation::Prefs::default(),
+            game_dirs: Vec::new(),
             custom_themes: Vec::new(),
             custom_theme: None,
             couch_backdrop: crate::custom_theme::CouchBackdrop::Still,
@@ -432,6 +439,10 @@ impl UserData {
             Some(m) => m.exe = exe,
             None => drop(self.exes.insert(id.to_string(), exe)),
         }
+    }
+
+    pub fn reset_exe(&mut self, id: &str) {
+        self.exes.remove(id);
     }
 
     /// Nouveau titre. `None` : retour au titre d'origine (détecté, ou deviné depuis l'exécutable

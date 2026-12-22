@@ -113,6 +113,10 @@ fn verdict(source: Source, kind: &EventKind, path: &Path, is_dir: impl FnOnce() 
     }
 }
 
+fn is_program(path: &Path) -> bool {
+    path.extension().and_then(|e| e.to_str()).is_some_and(|e| e.eq_ignore_ascii_case("exe"))
+}
+
 /// Manifeste d'un jeu : `appmanifest_<appid>.acf` de Steam ou `.item` d'Epic.
 fn is_manifest(source: Source, path: &Path) -> bool {
     let name = path.file_name().and_then(|n| n.to_str()).unwrap_or("").to_lowercase();
@@ -467,7 +471,7 @@ fn run(
                 }
                 for path in &event.paths {
                     for w in watched.iter().filter(|w| w.holds(path)) {
-                        let verdict = verdict(w.source, &event.kind, path, || path.is_dir());
+                        let verdict = verdict(w.source, &event.kind, path, || path.is_dir() || is_program(path));
                         // Manifeste Steam : relu tout de suite pour la progression, en plus du calme.
                         if verdict == Verdict::Manifest && w.source == Source::SteamApps && live.signal(now, path) {
                             live_read(path, &manifests, &mut live, now, &mut progress);

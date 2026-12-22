@@ -8,7 +8,9 @@
 //! - EA : `__Installer\installerdata.xml` (voir `ea.rs`) ;
 //! - Autres : exécutable principal choisi par score (nom proche du dossier, profondeur, taille).
 
-use super::{art_url, Game, Launch, LocalArt, Platform};
+use super::folders::{self, Content};
+use super::versions::{self, Build};
+use super::{art_url, engines, Game, Launch, LocalArt, Platform};
 use std::collections::HashSet;
 use std::fs;
 use std::path::{Path, PathBuf};
@@ -44,7 +46,7 @@ fn find_installer_data(dir: &Path) -> Option<PathBuf> {
     subdirs(dir).into_iter().map(|d| d.join(r"__Installer\installerdata.xml")).find(|p| p.is_file())
 }
 
-fn subdirs(dir: &Path) -> Vec<PathBuf> {
+pub(super) fn subdirs(dir: &Path) -> Vec<PathBuf> {
     let mut list: Vec<PathBuf> = fs::read_dir(dir)
         .map(|it| it.flatten().map(|e| e.path()).filter(|p| p.is_dir()).collect())
         .unwrap_or_default();
@@ -60,22 +62,30 @@ pub fn is_library_name(name: &str) -> bool {
 }
 
 /// Liste des dossiers candidats gardée pendant un scan, avec l'heure où elle a été établie.
-static CANDIDATES: std::sync::Mutex<Option<(std::time::Instant, Vec<PathBuf>)>> = std::sync::Mutex::new(None);
+static CANDIDATES: std::sync::Mutex<Option<(std::time::Instant, Found)>> = std::sync::Mutex::new(None);
+
+#[derive(Clone, Debug, Default)]
+struct Found {
+    dirs: Vec<PathBuf>,
+    chosen: Content,
+}
+
+fn found() -> Found {
+    let mut cache = CANDIDATES.lock().unwrap_or_else(|e| e.into_inner());
+    match cache.as_ref() {
+        Some((at, found)) if at.elapsed() < std::time::Duration::from_secs(10) => found.clone(),
+        _ => {
+            let found = find_candidates();
+            *cache = Some((std::time::Instant::now(), found.clone()));
+            found
+        }
+    }
+}
 
 /// Dossiers candidats. EA, Battle.net et « Autres » les demandent tour à tour pendant un même
 /// scan : la liste est gardée quelques secondes pour ne parcourir les disques qu'une fois.
 pub fn candidates() -> Vec<PathBuf> {
-    let list = {
-        let mut cache = CANDIDATES.lock().unwrap_or_else(|e| e.into_inner());
-        match cache.as_ref() {
-            Some((at, list)) if at.elapsed() < std::time::Duration::from_secs(10) => list.clone(),
-            _ => {
-                let list = find_candidates();
-                *cache = Some((std::time::Instant::now(), list.clone()));
-                list
-            }
-        }
-    };
+    let list = found().dirs;
     // Dossier d'un jeu GOG en cours d'installation : jamais pris pour un jeu « Autres » à moitié
     // écrit (la surveillance voit le dossier apparaître pendant l'installation).
     let installing = INSTALLING.lock().unwrap_or_else(|e| e.into_inner()).clone();
@@ -132,7 +142,7 @@ fn is_nested_library(dir: &Path) -> bool {
 
 /// Dossiers dont chaque sous-dossier direct est un jeu : bibliothèques à la racine des lecteurs
 /// et bibliothèques qu'elles contiennent. Surveillés pour repérer un jeu ajouté ou supprimé.
-pub fn library_dirs() -> Vec<PathBuf> {
+pub fn automatic_libraries() -> Vec<PathBuf> {
     let mut dirs = Vec::new();
     for root in drive_libraries() {
         let nested: Vec<PathBuf> = subdirs(&root).into_iter().filter(|d| is_nested_library(d)).collect();
@@ -142,8 +152,14 @@ pub fn library_dirs() -> Vec<PathBuf> {
     dirs
 }
 
+pub fn library_dirs() -> Vec<PathBuf> {
+    let mut seen = HashSet::new();
+    let chosen = folders::chosen().into_iter().flat_map(|root| folders::content(&root).libraries);
+    automatic_libraries().into_iter().chain(chosen).filter(|d| seen.insert(super::dir_key(&d.to_string_lossy()))).collect()
+}
+
 /// Sous-dossiers des bibliothèques de jeux, puis emplacements de la désinstallation Windows.
-fn find_candidates() -> Vec<PathBuf> {
+fn find_candidates() -> Found {
     let mut seen = HashSet::new();
     let mut found = Vec::new();
     let mut push = |dir: PathBuf, found: &mut Vec<PathBuf>| {
@@ -160,28 +176,40 @@ fn find_candidates() -> Vec<PathBuf> {
             }
         }
     }
+    let mut chosen = Content::default();
+    for root in folders::chosen() {
+        let content = folders::content(&root);
+        content.games.iter().for_each(|d| push(d.clone(), &mut found));
+        chosen.libraries.extend(content.libraries);
+        chosen.games.extend(content.games);
+        chosen.files.extend(content.files);
+    }
     for dir in uninstall_locations() {
         if kind(&dir) != Kind::Other || has_engine_marker(&dir) {
             push(dir, &mut found);
         }
     }
-    found
+    Found { dirs: found, chosen }
 }
 
 fn has_exe(dir: &Path) -> bool {
     fs::read_dir(dir).map(|it| it.flatten().any(|e| is_exe(&e.path()))).unwrap_or(false)
 }
 
+pub(super) fn loose_exes(dir: &Path) -> Vec<PathBuf> {
+    let mut list: Vec<PathBuf> = fs::read_dir(dir)
+        .map(|it| it.flatten().map(|e| e.path()).filter(|p| p.file_name().and_then(|n| n.to_str()).is_some_and(is_game_exe_name) && p.is_file()).collect())
+        .unwrap_or_default();
+    list.sort();
+    list
+}
+
 fn is_exe(path: &Path) -> bool {
     path.extension().and_then(|e| e.to_str()).is_some_and(|e| e.eq_ignore_ascii_case("exe")) && path.is_file()
 }
 
-/// Fichiers qui trahissent un moteur de jeu (Unity, Unreal, Steamworks, Godot).
 fn has_engine_marker(dir: &Path) -> bool {
-    const MARKERS: &[&str] = &["UnityPlayer.dll", "GameAssembly.dll", "steam_api64.dll", "steam_api.dll"];
-    MARKERS.iter().any(|m| dir.join(m).is_file())
-        || dir.join(r"Engine\Binaries").is_dir()
-        || subdirs(dir).iter().any(|d| MARKERS.iter().any(|m| d.join(m).is_file()) || d.join(r"Engine\Binaries").is_dir())
+    engines::detect(dir).is_some() || dir.join("Engine").join("Binaries").is_dir() || subdirs(dir).iter().any(|d| engines::detect(d).is_some())
 }
 
 /// Emplacements d'installation déclarés à Windows (programmes installés), hors dossiers trop larges.
@@ -226,7 +254,7 @@ pub fn is_game_exe_name(name: &str) -> bool {
 }
 
 /// Launchers installés comme des programmes : jamais présentés comme des jeux.
-const LAUNCHER_APPS: &[&str] = &[
+pub(super) const LAUNCHER_APPS: &[&str] = &[
     "ubisoftconnect", "ubisoftgamelauncher", "steam", "epicgameslauncher", "eaapp", "eadesktop", "origin", "battlenet",
     "goggalaxy", "rockstargameslauncher", "riotclient", "battleyelauncher", "paradoxlauncher", "curseforge", "overwolf",
     "ankamalauncher", "hoyoplay", "unityhub", "contentmanager", "amazongames", "itch",
@@ -259,10 +287,13 @@ fn score(exe: &Path, depth: usize, folder: &str) -> i64 {
     s
 }
 
-/// Exécutable principal d'un dossier de jeu.
 pub fn main_exe(dir: &Path) -> Option<PathBuf> {
+    ranked_exes(dir).into_iter().next()
+}
+
+pub(super) fn ranked_exes(dir: &Path) -> Vec<PathBuf> {
     let folder = dir.file_name().and_then(|n| n.to_str()).unwrap_or("");
-    let mut best: Option<(i64, PathBuf)> = None;
+    let mut found: Vec<(i64, PathBuf)> = Vec::new();
     let mut stack = vec![(dir.to_path_buf(), 0usize)];
     while let Some((current, depth)) = stack.pop() {
         let Ok(entries) = fs::read_dir(&current) else { continue };
@@ -274,14 +305,12 @@ pub fn main_exe(dir: &Path) -> Option<PathBuf> {
                     stack.push((path, depth + 1));
                 }
             } else if is_game_exe_name(&name) {
-                let s = score(&path, depth, folder);
-                if best.as_ref().is_none_or(|(b, p)| s > *b || (s == *b && path < *p)) {
-                    best = Some((s, path));
-                }
+                found.push((score(&path, depth, folder), path));
             }
         }
     }
-    best.map(|(_, p)| p)
+    found.sort_by(|a, b| b.0.cmp(&a.0).then_with(|| a.1.cmp(&b.1)));
+    found.into_iter().map(|(_, path)| path).collect()
 }
 
 /// « CrusaderKing » → « Crusader King », « Bus_Simulator-21 » → « Bus Simulator 21 », « PokeMMO » reste entier.
@@ -314,7 +343,7 @@ pub fn product_name(exe: &Path) -> Option<String> {
         let file = PeFile::from_bytes(&map).ok()?;
         let info = file.resources().ok()?.version_info().ok()?;
         let lang = *info.translation().first()?;
-        const GENERIC: &[&str] = &["unrealengine", "unrealgame", "bootstrappackagedgame", "unityplayer", "unity", "game", "launcher", "application"];
+        const GENERIC: &[&str] = &["unrealengine", "unrealgame", "bootstrappackagedgame", "unityplayer", "unity", "game", "launcher", "application", "myproject", "newunityproject", "godotengine", "nwjs", "rgssplayer", "electron"];
         let stem = compact(exe.file_stem()?.to_str()?);
         ["ProductName", "FileDescription"]
             .into_iter()
@@ -386,20 +415,39 @@ pub fn path_id(dir: &Path) -> String {
 pub(super) fn fallback_title(folder: &str, exe: &Path) -> String {
     let stem = exe.file_stem().and_then(|s| s.to_str()).unwrap_or("");
     let stem = stem.strip_suffix("_BE").unwrap_or(stem);
+    let name = versions::split(stem);
+    let stem = if name.sure && !name.base.is_empty() { name.base.as_str() } else { stem };
     if compact(stem).len() > compact(folder).len() { pretty_folder(stem) } else { pretty_folder(folder) }
 }
 
-/// Jeu « Autres » depuis un dossier : exécutable principal, titre du produit sinon du dossier.
-pub fn build(dir: &Path) -> Option<Game> {
-    let exe = main_exe(dir)?;
+pub(super) fn build_in(dir: &Path, chosen: bool) -> Option<Game> {
+    let versions = folders::versions_in(dir);
+    let exe = match versions.first() {
+        Some(build) => build.exe.clone(),
+        None => main_exe(dir)?,
+    };
     let folder = dir.file_name().and_then(|n| n.to_str()).unwrap_or("Jeu");
-    let title = product_name(&exe).unwrap_or_else(|| fallback_title(folder, &exe));
+    let name = versions::split(folder);
+    let parent = dir.parent().and_then(|p| p.file_name()).and_then(|n| n.to_str()).unwrap_or(folder);
+    let shown = match (chosen && name.label.is_some(), name.base.is_empty()) {
+        (true, true) => parent,
+        (true, false) if name.sure => name.base.as_str(),
+        _ => folder,
+    };
+    let title = product_name(&exe).unwrap_or_else(|| fallback_title(shown, &exe));
     let names = [compact(&title), compact(exe.file_stem().and_then(|s| s.to_str()).unwrap_or(""))];
     if names.iter().any(|n| LAUNCHER_APPS.contains(&n.as_str())) {
         return None; // un launcher installé dans le dossier des jeux n'est pas un jeu
     }
-    let mut game = Game::new(Platform::Other, &path_id(dir), &title, Launch::Exec { path: exe, args: Vec::new() });
+    let id = match dir.parent().filter(|_| chosen) {
+        Some(library) => folders::versioned_id(library, dir),
+        None => path_id(dir),
+    };
+    let label = name.label.unwrap_or_else(|| folder.to_string());
+    let mut game = Game::new(Platform::Other, &id, &title, Launch::Exec { path: exe.clone(), args: Vec::new() });
     game.install_dir = Some(dir.to_string_lossy().into_owned());
+    game.version = versions.first().map(|b| b.label.clone()).or_else(|| (chosen && name.sure).then(|| label.clone()));
+    game.builds = if versions.is_empty() { vec![Build { label, dir: Some(dir.to_path_buf()), exe }] } else { versions };
     Some(game)
 }
 
@@ -507,8 +555,24 @@ fn ankama_title(dir: &str) -> String {
     }
 }
 
+fn merge_titles(games: Vec<Game>) -> Vec<Game> {
+    let mut kept: Vec<Game> = Vec::new();
+    for game in games {
+        let title = compact(&game.title);
+        match kept.iter_mut().find(|g| compact(&g.title) == title) {
+            Some(first) if !first.builds.is_empty() && !game.builds.is_empty() => folders::add_builds(first, game.builds),
+            Some(_) => super::skip(&game.title, tr_str!("Même titre déjà vu dans un autre dossier", "Same title already found in another folder")),
+            None => kept.push(game),
+        }
+    }
+    kept
+}
+
 pub fn scan() -> Result<Option<Vec<Game>>, String> {
     let mut games = known_launchers();
+    let chosen = found().chosen;
+    let is_chosen = |dir: &Path| chosen.games.iter().any(|d| same_dir(d, dir)) && !folders::chosen().iter().any(|root| same_dir(root, dir));
+    let mut built = Vec::new();
     for dir in candidates().iter().filter(|d| kind(d) == Kind::Other) {
         // Dossier d'un émulateur (source « Émulation ») : ses jeux sont les ROMs, pas lui.
         if super::emulation::is_emulator_dir(dir) {
@@ -516,8 +580,8 @@ pub fn scan() -> Result<Option<Vec<Game>>, String> {
             super::skip(&folder, tr_str!("Émulateur (source Émulation)", "Emulator (Emulation source)"));
             continue;
         }
-        match build(dir) {
-            Some(game) => games.push(game),
+        match build_in(dir, is_chosen(dir)) {
+            Some(game) => built.push(game),
             None => {
                 let folder = dir.file_name().map(|n| n.to_string_lossy().into_owned()).unwrap_or_default();
                 let reason = if main_exe(dir).is_some() {
@@ -529,15 +593,11 @@ pub fn scan() -> Result<Option<Vec<Game>>, String> {
             }
         }
     }
-    // Le même jeu copié sur deux disques : le premier suffit.
-    let mut titles = HashSet::new();
-    games.retain(|g| {
-        let first = titles.insert(compact(&g.title));
-        if !first {
-            super::skip(&g.title, tr_str!("Même titre déjà vu dans un autre dossier", "Same title already found in another folder"));
-        }
-        first
-    });
+    for library in &chosen.libraries {
+        built.extend(chosen.files.iter().filter(|f| f.parent() == Some(library.as_path())).filter_map(|f| folders::single_file(library, f)));
+    }
+    games.extend(folders::group(built));
+    let games = merge_titles(games);
     Ok(Some(games))
 }
 
@@ -589,11 +649,11 @@ mod tests {
         assert_eq!(kind(&root.join("StarCraft II")), Kind::Battlenet);
         assert!(matches!(kind(&root.join("FIFA")), Kind::Ea(_)));
         assert_eq!(kind(&root.join("Frostpunk")), Kind::Other);
-        let game = build(&root.join("Frostpunk")).unwrap();
+        let game = build_in(&root.join("Frostpunk"), false).unwrap();
         assert_eq!(game.platform, Platform::Other);
         assert_eq!(game.title, "Frostpunk");
         assert!(game.id.starts_with("other:") && game.id.ends_with("frostpunk"));
-        assert!(build(&root.join("StarCraft II")).is_none()); // aucun exécutable
+        assert!(build_in(&root.join("StarCraft II"), false).is_none()); // aucun exécutable
         let _ = fs::remove_dir_all(&root);
     }
 

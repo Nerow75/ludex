@@ -132,6 +132,13 @@ pub fn mode(game: &Game, games: &[Game], libraries: &[PathBuf], entries: &[footp
             "This game is listed in Windows' Installed apps: once moved, its uninstaller would break. Uninstall it, then reinstall it on the other drive."
         ));
     }
+    let id = library::folders::folder_id(here);
+    if game.builds.iter().filter_map(|b| b.dir.as_deref()).any(|d| !same_path(d, here) && library::folders::folder_id(d) == id) {
+        return refused(tr!(
+            "Ce jeu a plusieurs versions dans des dossiers différents : déplace-les depuis l'Explorateur, puis relance un scan.",
+            "This game has several versions in different folders: move them from File Explorer, then run a new scan."
+        ));
+    }
     if !game.manual && !here.parent().is_some_and(|p| libraries.iter().any(|l| same_path(l, p))) {
         return refused(tr!(
             "Ludex ne déplace que les jeux rangés dans un dossier « Jeux » ou « Games » : ailleurs, il ne les retrouverait plus.",
@@ -500,7 +507,7 @@ pub fn record_move(data: &mut UserData, game: &Game, from: &Path, to: &Path) {
             m.exe = rebase(&m.exe, from, to);
         }
     } else {
-        let new_id = format!("other:{}", library::path_id(to));
+        let new_id = format!("other:{}", library::folders::folder_id(to));
         data.moved_ids.retain(|k, v| v != &game.id && k != &new_id);
         if new_id != game.id {
             data.moved_ids.insert(new_id, game.id.clone());
@@ -560,7 +567,7 @@ pub fn keep_other_ids(games: &mut [Game], data: &UserData) {
     let mut taken: HashSet<String> = games.iter().map(|g| g.id.clone()).collect();
     for g in games.iter_mut().filter(|g| ONCE_OTHER.contains(&g.platform) && !data.knows(&g.id)) {
         let Some(dir) = g.install_dir.as_deref() else { continue };
-        let found = format!("other:{}", library::path_id(Path::new(dir)));
+        let found = format!("other:{}", library::folders::folder_id(Path::new(dir)));
         let id = data.moved_ids.get(&found).unwrap_or(&found);
         let Some(pid) = id.strip_prefix("other:").filter(|p| !p.is_empty()) else { continue };
         if data.knows(id) && taken.insert(id.clone()) {

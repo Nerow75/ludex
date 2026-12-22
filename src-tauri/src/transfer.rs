@@ -535,6 +535,7 @@ pub fn combine(current: &UserData, incoming: UserData, mode: Mode, seed: u64) ->
             out.settings.beta_updates = here.beta_updates;
             // Dossiers de ROMs : chemins de ce PC. Le choix d'émulateur par console suit l'archive.
             out.settings.emulation.rom_dirs = here.emulation.rom_dirs.clone();
+            out.settings.game_dirs = here.game_dirs.clone();
             out
         }
         Mode::Merge => {
@@ -1057,13 +1058,16 @@ mod tests {
     fn emulation_settings_follow_the_rules_of_each_mode() {
         let mut here = UserData::default();
         here.settings.emulation.rom_dirs = vec![PathBuf::from(r"E:\Jeux Switch")];
+        here.settings.game_dirs = vec![PathBuf::from(r"E:\Builds")];
         here.settings.emulation.choices.insert("gba".into(), "mgba".into());
         let mut there = UserData::default();
         there.settings.emulation.rom_dirs = vec![PathBuf::from(r"Z:\ROMs")];
+        there.settings.game_dirs = vec![PathBuf::from(r"Z:\Builds")];
         there.settings.emulation.choices.insert("gba".into(), "retroarch".into());
         // Remplacement : dossiers de ce PC gardés, choix de l'archive.
         let out = combine(&here, there.clone(), Mode::Replace, 0);
         assert_eq!(out.settings.emulation.rom_dirs, vec![PathBuf::from(r"E:\Jeux Switch")]);
+        assert_eq!(out.settings.game_dirs, vec![PathBuf::from(r"E:\Builds")]);
         assert_eq!(out.settings.emulation.choices["gba"], "retroarch");
         // Fusion : ce PC l'emporte en tout.
         let out = combine(&here, there, Mode::Merge, 0);

@@ -2,6 +2,7 @@
 mod i18n;
 mod achievement_guides;
 mod art;
+mod builds;
 mod collections;
 mod corrections;
 mod covers;
@@ -1365,6 +1366,7 @@ fn rescan(app: &tauri::AppHandle, state: &AppState, scanning: MutexGuard<'_, ()>
 fn settings_for_scan(state: &AppState) -> Result<Vec<library::Platform>, String> {
     let data = lock(&state.data)?;
     library::emulation::configure(&data.settings.emulation);
+    library::folders::configure(&data.settings.game_dirs);
     Ok(data.settings.disabled_sources.clone())
 }
 
@@ -1915,33 +1917,6 @@ fn updated(id: String, scan: ScanResult) -> Result<LibraryUpdate, String> {
     Ok(LibraryUpdate { id, title, scan })
 }
 
-/// Ajoute un jeu à la main : sélecteur de fichier, validation, titre deviné (nom du produit, sinon
-/// dossier), enregistrement puis rescan. `None` : sélection annulée.
-#[tauri::command]
-async fn add_game(app: tauri::AppHandle, window: tauri::WebviewWindow) -> Result<Option<LibraryUpdate>, String> {
-    blocking(move || {
-        let Some(picked) = pick_exe(&window, tr_str!("Ajouter un jeu", "Add a game"), None) else { return Ok(None) };
-        let exe = manual::check_exe(&picked)?;
-        let state = app.state::<AppState>();
-        let scanning = wait_scan(&state);
-        {
-            let games = lock(&state.games)?;
-            check_unused(&games, &exe, None)?;
-            if let Some(g) = manual::folder_owner(&games, &exe) {
-                return Err(tr!(
-                    "Cet exécutable est dans le dossier de « {} », déjà dans la bibliothèque. Pour le lancer avec, ouvre sa fiche et choisis « Changer l'exécutable ».",
-                    "This executable is in the folder of \"{}\", already in the library. To launch the game with it, open its details and choose \"Change executable\".",
-                    g.title
-                ));
-            }
-        }
-        let title = manual::guess_title(&exe);
-        let (id, scan) = save_and_rescan(&app, &state, scanning, move |data| data.add_manual(exe, title))?;
-        updated(id, scan).map(Some)
-    })
-    .await
-}
-
 /// Remplace l'exécutable d'un jeu « Autres » (détecté ou ajouté à la main). Le sélecteur s'ouvre
 /// dans le dossier du jeu ; pour un jeu détecté, l'exécutable doit y rester (suivi des sessions).
 #[tauri::command]
@@ -1961,7 +1936,7 @@ async fn change_executable(app: tauri::AppHandle, window: tauri::WebviewWindow, 
         let exe = manual::check_exe(&picked)?;
         if !game.manual {
             let dir = game.install_dir.as_deref().ok_or(tr_str!("Dossier du jeu inconnu.", "Game folder unknown."))?;
-            if !manual::is_in_dir(&exe, dir) {
+            if !library::folders::holds(&game, &exe) {
                 return Err(tr!("Choisis un exécutable dans le dossier du jeu : {dir}", "Choose an executable in the game's folder: {dir}"));
             }
         }
@@ -3076,6 +3051,7 @@ pub fn run() {
                 api.prevent_close();
                 let _ = window.hide();
             }
+            tauri::WindowEvent::DragDrop(event) => builds::on_drag(window, window.app_handle(), event),
             // Fenêtre principale fermée pour de bon (« garder dans la zone de notification » coupé) :
             // la recherche rapide, cachée, ne doit pas garder Ludex ouvert.
             tauri::WindowEvent::Destroyed if window.label() == MAIN_WINDOW => window.app_handle().exit(0),
@@ -3187,7 +3163,14 @@ pub fn run() {
             open_apps_settings,
             update::available_update,
             update::install_update,
-            add_game,
+            builds::add_game,
+            builds::game_folders,
+            builds::add_game_folder,
+            builds::remove_game_folder,
+            builds::find_games,
+            builds::add_found_games,
+            builds::game_builds,
+            builds::choose_build,
             change_executable,
             rename_game,
             remove_game,

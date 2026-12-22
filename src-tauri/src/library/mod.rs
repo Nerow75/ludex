@@ -8,8 +8,11 @@ mod battlenet;
 mod bigfish;
 mod ea;
 pub mod emulation;
+mod engines;
 mod epic;
 mod files;
+pub mod finder;
+pub mod folders;
 mod gamejolt;
 mod gog;
 mod heroic;
@@ -19,6 +22,7 @@ mod indiegala;
 mod itch;
 mod kvbin;
 mod legacy;
+pub mod lnk;
 mod local;
 mod locations;
 pub use locations::{locations, Location};
@@ -32,6 +36,7 @@ mod rockstar;
 mod steam;
 mod ubisoft;
 pub(crate) mod vdf;
+pub mod versions;
 mod wargaming;
 mod xbox;
 
@@ -204,6 +209,13 @@ pub struct Game {
     pub hltb: Option<crate::hltb::Hltb>,
     /// Jeu d'émulateur : console et émulateur (`emulation/`), `None` pour les autres.
     pub emulation: Option<emulation::EmuInfo>,
+    pub version: Option<String>,
+    #[serde(serialize_with = "count")]
+    pub builds: Vec<versions::Build>,
+}
+
+fn count<S: serde::Serializer>(builds: &[versions::Build], s: S) -> Result<S::Ok, S::Error> {
+    s.serialize_u64(builds.len() as u64)
 }
 
 #[derive(Clone, Copy, Debug, Serialize, PartialEq, Eq)]
@@ -369,6 +381,8 @@ impl Game {
             custom_art: Vec::new(),
             hltb: None,
             emulation: None,
+            version: None,
+            builds: Vec::new(),
         }
     }
 
@@ -474,8 +488,16 @@ pub fn game_folders() -> Vec<PathBuf> {
     local::library_dirs()
 }
 
+pub fn automatic_folders() -> Vec<PathBuf> {
+    local::automatic_libraries()
+}
+
+pub fn executables(dir: &std::path::Path) -> Vec<PathBuf> {
+    local::ranked_exes(dir)
+}
+
 pub use local::set_installing;
-pub use local::{is_library_name, is_move_leftover, path_id, MOVE_SUFFIXES, NOT_GAME_DIR};
+pub use local::{is_library_name, is_move_leftover, MOVE_SUFFIXES, NOT_GAME_DIR};
 
 pub use achievements::Achievement;
 
@@ -657,9 +679,13 @@ fn combine(reads: Vec<Read>, disabled: &[Platform]) -> (Vec<Game>, Vec<SourceRep
         };
         match read {
             Ok(Some(mut found)) => {
-                found.retain(|g| {
-                    let Some(dir) = g.install_dir.as_deref() else { return true };
-                    let key = dir_key(dir);
+                found.retain_mut(|g| {
+                    let file = match &g.launch {
+                        Launch::Exec { path, .. } if platform == Platform::Other => Some(path.to_string_lossy()),
+                        _ => None,
+                    };
+                    let Some(place) = g.install_dir.as_deref().or(file.as_deref()) else { return true };
+                    let key = dir_key(place);
                     // Jeu d'émulateur : une ROM n'est pas une installation, plusieurs partagent un
                     // dossier. Jamais écarté, mais son dossier reste réservé contre « Autres ».
                     if platform == Platform::Emulation {
@@ -668,6 +694,13 @@ fn combine(reads: Vec<Read>, disabled: &[Platform]) -> (Vec<Game>, Vec<SourceRep
                     }
                     // Même dossier, ou dossier qui contient (ou est contenu dans) un jeu déjà vu.
                     let owner = dirs.iter().find(|(d, _, _)| d == &key || is_inside(&key, d) || is_inside(d, &key));
+                    if owner.is_none() {
+                        let taken = |b: &versions::Build| {
+                            let key = dir_key(&b.dir.as_deref().unwrap_or(&b.exe).to_string_lossy());
+                            dirs.iter().any(|(d, _, _)| d == &key || is_inside(&key, d) || is_inside(d, &key))
+                        };
+                        g.builds.retain(|b| !taken(b));
+                    }
                     match owner {
                         Some((_, by, title)) => {
                             skipped.push(Skipped { title: g.title.clone(), reason: tr!("Même dossier que {title} ({})", "Same folder as {title} ({})", by.label()) });

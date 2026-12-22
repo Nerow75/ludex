@@ -155,6 +155,13 @@ pub fn roots_for(game: &Game) -> Vec<String> {
         };
     }
     let mut roots = game.install_dir.as_deref().map(folder_roots).unwrap_or_default();
+    for build in &game.builds {
+        let found = match &build.dir {
+            Some(dir) => folder_roots(&dir.to_string_lossy()),
+            None => vec![normalize(&build.exe.to_string_lossy())],
+        };
+        roots.extend(found.into_iter().filter(|r| !roots.iter().any(|known| r.starts_with(known.as_str()))).collect::<Vec<_>>());
+    }
     if game.platform == Platform::Xbox
         && let Some(local) = std::env::var_os("LOCALAPPDATA")
     {
