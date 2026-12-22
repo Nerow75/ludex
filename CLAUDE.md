@@ -64,6 +64,7 @@ Chaque fichier garde les règles et les choix de son domaine. Un renvoi « voir 
 | lances un relevé réel, mesures avec une fausse bibliothèque, construis l'installeur, écris un test du front | `docs/claude/commandes.md` |
 | ajoutes une commande Tauri, touches à `lib.rs`, `App.tsx`, au scan progressif, aux raccourcis clavier ou manette, ou ajoutes une dépendance Rust | `docs/claude/architecture.md` |
 | touches à la détection d'un launcher, aux dossiers « Jeux », aux jeux ajoutés à la main, à l'état d'installation ou au rescan automatique | `docs/claude/sources-jeux.md` |
+| touches aux dossiers de jeux choisis, aux versions d'un build, à l'ajout de fichiers ou de raccourcis, au glisser-déposer ou à la recherche de jeux sur le PC | `docs/claude/jeux-sans-launcher.md` |
 | touches aux émulateurs, aux ROMs ou à leurs jaquettes | `docs/claude/emulation.md` |
 | touches au temps de jeu, à l'historique des sessions, au relevé de performances ou aux images par seconde | `docs/claude/temps-de-jeu.md` |
 | touches aux jaquettes, captures d'écran, fiches, ambiances, durées de vie, configuration requise ou corrections par jeu | `docs/claude/images-et-fiches.md` |

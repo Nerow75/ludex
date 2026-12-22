@@ -36,7 +36,7 @@ Ludex brings the games installed on your Windows PC into a single library, whate
 | Legacy Games, Big Fish Games, Arc | Registry |
 | Meta Quest Link (Oculus) | Library manifests |
 | Emulation | Installed emulators (Ryujinx, Eden, RetroArch, Dolphin, PCSX2, melonDS…), ROM folders from their settings or chosen in Settings |
-| Other | "Jeux" or "Games" folders on your drives, games added by hand, FiveM, RedM, Roblox, Ankama games… |
+| Other | "Jeux" or "Games" folders on your drives, folders picked in Settings (versions of the same game grouped), files, shortcuts and folders dropped on the window, FiveM, RedM, Roblox, Ankama games… |
 
 ## Main features
 
@@ -98,7 +98,7 @@ To try new features earlier, turn on "Get beta versions" in Settings > About. Wi
 | Space | Open or close the game page |
 | Esc | Close, clear the search |
 | Ctrl+D | Favorite |
-| Ctrl+N | Add a game |
+| Ctrl+N | Add games |
 | Menu key, Shift+F10 | Game menu |
 | Ctrl+1 to Ctrl+9 | Switch section |
 | Ctrl+, | Settings |

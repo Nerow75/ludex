@@ -36,7 +36,7 @@ Ludex réunit dans une seule bibliothèque les jeux installés sur ton PC Window
 | Legacy Games, Big Fish Games, Arc | Registre |
 | Meta Quest Link (Oculus) | Manifestes des bibliothèques |
 | Émulation | Émulateurs installés (Ryujinx, Eden, RetroArch, Dolphin, PCSX2, melonDS…), dossiers de ROMs de leurs réglages ou choisis dans les Paramètres |
-| Autres | Dossiers « Jeux » ou « Games » de tes disques, jeux ajoutés à la main, FiveM, RedM, Roblox, jeux Ankama… |
+| Autres | Dossiers « Jeux » ou « Games » de tes disques, dossiers choisis dans les Paramètres (versions d'un même jeu regroupées), fichiers, raccourcis et dossiers glissés dans la fenêtre, FiveM, RedM, Roblox, jeux Ankama… |
 
 ## Fonctions principales
 
@@ -98,7 +98,7 @@ Pour essayer les nouveautés plus tôt, active « Recevoir les versions bêta »
 | Espace | Ouvrir ou fermer la fiche |
 | Échap | Fermer, effacer la recherche |
 | Ctrl+D | Favori |
-| Ctrl+N | Ajouter un jeu |
+| Ctrl+N | Ajouter des jeux |
 | Touche Menu, Maj+F10 | Menu du jeu |
 | Ctrl+1 à Ctrl+9 | Changer de section |
 | Ctrl+, | Paramètres |
