@@ -33,6 +33,21 @@ jobs:
           COMPOSE_FILE: compose.yaml:tests/compose.local.yaml
         run: sh tests/smoke.sh
 
+      - uses: dtolnay/rust-toolchain@stable
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: "./src-tauri -> target"
+
+      - name: Client de Ludex contre ce serveur
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libwebkit2gtk-4.1-dev libayatana-appindicator3-dev librsvg2-dev libxdo-dev
+          mkdir -p dist
+          LUDEX_HUB_INVITE=$(docker compose -f server/compose.yaml exec -T db psql -qtA -U ludex_owner -d ludex -c 'select hub.first_invite(3)')
+          export LUDEX_HUB_INVITE LUDEX_HUB_URL=http://127.0.0.1:8099
+          cd src-tauri && cargo test --lib full_exchange_with_a_local_server -- --ignored
+
       - name: Règles d'accès
         working-directory: server
         run: |

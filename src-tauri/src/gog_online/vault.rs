@@ -51,6 +51,8 @@ struct Vault {
     griddb_key: Option<GridDbKey>,
     #[serde(default)]
     ggdeals_key: Option<GgDealsKey>,
+    #[serde(default)]
+    hub_key: Option<HubKey>,
 }
 
 #[derive(Clone, PartialEq, Eq, Serialize, Deserialize)]
@@ -70,6 +72,16 @@ pub struct GridDbKey(pub String);
 impl std::fmt::Debug for GridDbKey {
     fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
         f.write_str("GridDbKey(..)")
+    }
+}
+
+#[derive(Clone, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(transparent)]
+pub struct HubKey(pub String);
+
+impl std::fmt::Debug for HubKey {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        f.write_str("HubKey(..)")
     }
 }
 
@@ -101,7 +113,7 @@ impl Vault {
     }
 
     fn is_empty(&self) -> bool {
-        self.gog.is_none() && self.epic.is_none() && self.steam_key.is_none() && self.griddb_key.is_none() && self.ggdeals_key.is_none()
+        self.gog.is_none() && self.epic.is_none() && self.steam_key.is_none() && self.griddb_key.is_none() && self.ggdeals_key.is_none() && self.hub_key.is_none()
     }
 }
 
@@ -170,6 +182,14 @@ pub fn load_ggdeals_key(path: &Path) -> Result<Option<GgDealsKey>, String> {
 
 pub fn save_ggdeals_key(path: &Path, key: Option<&GgDealsKey>) -> Result<(), String> {
     update(path, |vault| vault.ggdeals_key = key.cloned())
+}
+
+pub fn load_hub_key(path: &Path) -> Result<Option<HubKey>, String> {
+    Ok(read_all(path)?.and_then(|v| v.hub_key))
+}
+
+pub fn save_hub_key(path: &Path, key: Option<&HubKey>) -> Result<(), String> {
+    update(path, |vault| vault.hub_key = key.cloned())
 }
 
 /// Relit le coffre, applique `change`, réécrit (ou efface s'il est vide).

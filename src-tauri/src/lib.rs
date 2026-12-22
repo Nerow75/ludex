@@ -11,6 +11,7 @@ mod art;
 mod big_library;
 mod builds;
 mod collections;
+mod community;
 mod corrections;
 mod covers;
 mod custom_theme;
@@ -3123,6 +3124,7 @@ pub fn run() {
             epic_free::start(app.handle().clone());
             app.manage(giveaways::State::load(&dir));
             app.manage(player_card::State::load(&dir));
+            app.manage(community::State::load(&dir));
             app.manage(AppState {
                 games: Mutex::default(),
                 data: Mutex::new(data),
@@ -3215,6 +3217,7 @@ pub fn run() {
             app.state::<AppState>().tracker.resume();
             update::spawn_check(app.handle().clone());
             daily_copy::start(app.handle().clone());
+            community::start(app.handle());
             // Le réglage enregistré reprend l'état réel du registre (entrée retirée par Windows…).
             let enabled = autostart_enabled(app.handle());
             update_settings(app.handle(), |s| s.launch_at_startup = enabled);
@@ -3502,7 +3505,27 @@ pub fn run() {
             player_card::save_player_card,
             player_card::add_friend,
             player_card::remove_friend,
-            player_card::restore_friend
+            player_card::restore_friend,
+            community::hub,
+            community::hub_refresh,
+            community::hub_invite_needed,
+            community::hub_sign_up,
+            community::hub_open_key,
+            community::hub_save_key,
+            community::hub_change_key,
+            community::hub_sign_out,
+            community::hub_delete,
+            community::hub_export,
+            community::hub_update_profile,
+            community::hub_find,
+            community::hub_friend,
+            community::hub_report,
+            community::hub_appeal,
+            community::hub_invite,
+            community::hub_queue,
+            community::hub_moderate,
+            community::hub_set_moderator,
+            community::hub_rules
         ])
         .build(context)
         .expect("error while running tauri application")
