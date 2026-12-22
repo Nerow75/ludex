@@ -1,6 +1,6 @@
 import type { Achievement, Hltb } from "./api";
 
-export const GUIDE_MODES = ["all", "remaining", "todo"] as const;
+export const GUIDE_MODES = ["all", "remaining", "plan", "todo"] as const;
 export type GuideMode = (typeof GUIDE_MODES)[number];
 export const GUIDE_MODE_KEY = "achsMode";
 export const FICHE_TAB_KEY = "ficheTab";
@@ -50,6 +50,12 @@ export function completionHours(hltb: Hltb | null | undefined): number | null {
   return Math.max(1, Math.round(minutes / 60));
 }
 
+export const GOAL_PREFIX = "ludex:";
+export const GOAL_MAX = 120;
+export const NOTE_MAX = 500;
+
+export const isGoal = (a: Achievement): boolean => a.apiName.startsWith(GOAL_PREFIX);
+
 export function isSecret(a: Achievement): boolean {
-  return a.hidden && !a.unlocked;
+  return a.hidden && !a.unlocked && a.name === "";
 }

@@ -845,7 +845,7 @@ export function GameStrip({
   // Ce que chaque onglet a à montrer : `null` pendant une lecture (onglet montré seulement s'il est retenu).
   const has: Record<Tab, boolean | null> = {
     overview: true,
-    achievements: achievements !== null,
+    achievements: achievements !== null || !game.isTool,
     shots: shots && shots.length > 0,
     saves: hasSaves,
     sessions: history && history.length > 0,

@@ -86,7 +86,7 @@ function makeCard(versions: readonly Game[], main: Game): Game {
     lastPlayed: played || null,
     playtimeMinutes: sum(versions.map((v) => v.playtimeMinutes)),
     sizeOnDisk: sum(versions.map((v) => v.sizeOnDisk)),
-    achievements: first((g) => g.achievements),
+    achievements: first((g) => (g.achievements?.store === "manual" ? null : g.achievements)) ?? first((g) => g.achievements),
     details: first((g) => g.details),
     hltb: first((g) => g.hltb),
     coverUrl: first((g) => g.coverUrl),

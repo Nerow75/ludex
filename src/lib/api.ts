@@ -50,7 +50,7 @@ export interface Hltb {
 }
 
 /** Boutique d'où viennent les succès d'un jeu (cache local de Steam, ou compte GOG connecté). */
-export type AchievementStore = "steam" | "gog";
+export type AchievementStore = "steam" | "gog" | "manual";
 /** Succès débloqués sur le total (Steam : cache local ; GOG : compte connecté). */
 export interface Achievements {
   store: AchievementStore;
@@ -509,11 +509,28 @@ export interface AchievementGuides {
   checked: number | null;
   error: string | null;
 }
-export type HelpTarget = "guides" | "video";
+export type TrophySite = "psthc" | "psnProfiles" | "powerPyx" | "trueAchievements" | "retroAchievements";
+export type HelpTarget = "guides" | "video" | TrophySite;
 export const achievementGuides = (id: string, force = false) => invoke<AchievementGuides>("achievement_guides", { id, force });
 export const openAchievementGuide = (id: string, guide: string) => invoke<void>("open_achievement_guide", { id, guide });
-export const openAchievementHelp = (id: string, target: HelpTarget, achievement: string | null = null) =>
-  invoke<void>("open_achievement_help", { id, target, achievement });
+export const openAchievementHelp = (id: string, target: HelpTarget, achievement: string | null = null, revealed = false) =>
+  invoke<void>("open_achievement_help", { id, target, achievement, revealed });
+export interface AchievementMark {
+  doneAt?: number;
+  note?: string;
+  missable?: boolean;
+}
+export type AchievementMarks = Record<string, AchievementMark>;
+export const achievementMarks = (id: string) => invoke<AchievementMarks>("achievement_marks", { id });
+export const setAchievementDone = (id: string, achievement: string, value: boolean) =>
+  invoke<AchievementMarks>("set_achievement_done", { id, achievement, value });
+export const setAchievementNote = (id: string, achievement: string, note: string) =>
+  invoke<AchievementMarks>("set_achievement_note", { id, achievement, note });
+export const setAchievementMissable = (id: string, achievement: string, value: boolean) =>
+  invoke<AchievementMarks>("set_achievement_missable", { id, achievement, value });
+export const revealAchievement = (id: string, achievement: string) => invoke<Achievement>("reveal_achievement", { id, achievement });
+export const addAchievementGoal = (id: string, name: string) => invoke<Achievement[]>("add_achievement_goal", { id, name });
+export const removeAchievementGoal = (id: string, goal: string) => invoke<Achievement[]>("remove_achievement_goal", { id, goal });
 export const achievementTodo = (id: string) => invoke<string[]>("achievement_todo", { id });
 export const setAchievementTodo = (id: string, achievement: string, value: boolean) =>
   invoke<string[]>("set_achievement_todo", { id, achievement, value });

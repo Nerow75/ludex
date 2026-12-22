@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it } from "vitest";
-import { storeName, withStore } from "./achievements";
+import { rarityStore, storeName, withStore } from "./achievements";
 import { setLang } from "./i18n";
 
 describe("boutique des succès", () => {
@@ -8,6 +8,12 @@ describe("boutique des succès", () => {
   it("nomme la boutique", () => {
     expect(storeName("steam")).toBe("Steam");
     expect(storeName("gog")).toBe("GOG");
+  });
+
+  it("dit « coché à la main », mais garde Steam comme source de la rareté", () => {
+    expect(storeName("manual")).toBe("coché à la main");
+    expect(rarityStore("manual")).toBe("Steam");
+    expect(rarityStore("gog")).toBe("GOG");
   });
 
   it("ajoute la boutique après le texte", () => {
