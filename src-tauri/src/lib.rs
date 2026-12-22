@@ -16,6 +16,7 @@ mod drives;
 mod epic_online;
 mod steam_owned;
 mod emulation;
+mod emu_saves;
 mod footprint;
 #[cfg(all(test, windows))]
 mod fresh_pc;
@@ -773,6 +774,11 @@ fn saves_entry(state: &AppState, id: &str) -> Result<(saves::Status, Option<save
 
 /// Emplacements des sauvegardes d'un jeu sur ce PC, reconstruits depuis la base (jamais depuis le front).
 fn saves_scope(state: &AppState, game: &Game) -> Result<saves::Scope, String> {
+    if let Some(info) = &game.emulation {
+        return emulator_scope(game, &saves::Env::system()).ok_or_else(|| {
+            tr!("Ludex ne sait pas où {} range les sauvegardes de ce jeu.", "Ludex doesn't know where {} keeps this game's saves.", info.emulator)
+        });
+    }
     match saves_entry(state, &game.id)? {
         (_, Some(entry)) => Ok(saves::Scope::new(&entry, game, &saves::Env::system())),
         (saves::Status::Loading, None) => Err(tr!(
@@ -789,6 +795,10 @@ fn saves_scope(state: &AppState, game: &Game) -> Result<saves::Scope, String> {
             game.title
         )),
     }
+}
+
+fn emulator_scope(game: &Game, env: &saves::Env) -> Option<saves::Scope> {
+    emu_saves::find(game, env).map(|found| saves::Scope::of_emulator(&found, game, env))
 }
 
 /// Copie les sauvegardes d'un jeu, puis ne garde que les copies les plus récentes.
@@ -822,10 +832,14 @@ fn auto_backup<R: Runtime>(app: &AppHandle<R>, game_id: &str) {
     if !lock(&state.data).is_ok_and(|d| d.settings.auto_saves) {
         return;
     }
-    if !lock(&state.saves).is_ok_and(|mut known| known.claim_backup(game_id)) {
+    let Ok(game) = find_game(&state, game_id) else { return };
+    if game.emulation.is_some() {
+        if emulator_scope(&game, &saves::Env::system()).is_none() {
+            return;
+        }
+    } else if !lock(&state.saves).is_ok_and(|mut known| known.claim_backup(game_id)) {
         return;
     }
-    let Ok(game) = find_game(&state, game_id) else { return };
     let event = match backup_game(&state, &game, saves::Reason::Auto) {
         Ok(o) => SavesEvent { id: game.id, title: game.title, copy: Some(o.copy), unchanged: o.unchanged, error: None },
         Err(e) if e == saves::NOTHING_FOUND => return,
@@ -847,6 +861,8 @@ struct GameSaves {
     name: Option<String>,
     /// Le jeu garde aussi des données dans le registre, non copiées.
     registry: bool,
+    shared: bool,
+    emulator: Option<&'static str>,
     locations: Vec<saves::Location>,
     copies: Vec<saves::CopySummary>,
     /// Dossier des copies (affichage seulement).
@@ -860,13 +876,21 @@ async fn game_saves(app: tauri::AppHandle, id: String) -> Result<GameSaves, Stri
         let state = app.state::<AppState>();
         let game = find_game(&state, &id)?;
         let root = saves_root(&state);
-        let (status, entry) = saves_entry(&state, &id)?;
-        let scope = entry.as_ref().map(|e| saves::Scope::new(e, &game, &saves::Env::system()));
+        let (status, name, scope) = if game.emulation.is_some() {
+            let scope = emulator_scope(&game, &saves::Env::system());
+            (saves::Status::Ready, scope.as_ref().map(|_| game.title.clone()), scope)
+        } else {
+            let (status, entry) = saves_entry(&state, &id)?;
+            let scope = entry.as_ref().map(|e| saves::Scope::new(e, &game, &saves::Env::system()));
+            (status, entry.map(|e| e.name), scope)
+        };
         let locations = scope.as_ref().map(|s| saves::measure(&s.locate(Some(&root)), Some(&root))).unwrap_or_default();
         Ok(GameSaves {
             status,
-            name: entry.map(|e| e.name),
-            registry: scope.is_some_and(|s| s.registry),
+            name,
+            registry: scope.as_ref().is_some_and(|s| s.registry),
+            shared: scope.is_some_and(|s| s.shared),
+            emulator: game.emulation.as_ref().map(|e| e.emulator),
             locations,
             copies: saves::list(&root, &id),
             dir: root.display().to_string(),
@@ -939,6 +963,9 @@ async fn restore_saves(app: tauri::AppHandle, id: String, backup_id: String) -> 
         let state = app.state::<AppState>();
         let game = find_game(&state, &id)?;
         if state.tracker.active().iter().any(|(g, _)| *g == id) || session::game_running(&game) {
+            if let Some(info) = &game.emulation {
+                return Err(tr!("{} est ouvert : ferme-le avant de restaurer des sauvegardes.", "{} is running: close it before restoring saves.", info.emulator));
+            }
             return Err(tr!("{} est ouvert : ferme le jeu avant de restaurer ses sauvegardes.", "{} is running: close the game before restoring its saves.", game.title));
         }
         let root = saves_root(&state);
@@ -1015,9 +1042,13 @@ async fn saves_overview(app: tauri::AppHandle) -> Result<SavesOverview, String> 
         let env = saves::Env::system();
         let mut out = Vec::new();
         for (game, entry) in games.into_iter().zip(entries) {
-            let scope = entry.map(|e| saves::Scope::new(&e, &game, &env));
-            let locations = scope.as_ref().map(|s| saves::measure(&s.locate(Some(&root)), Some(&root))).unwrap_or_default();
             let game_copies = copies.remove(&game.id).unwrap_or_default();
+            let scope = if game.emulation.is_some() {
+                emulator_scope(&game, &env).filter(|s| !s.shared || game.last_played.is_some() || !game_copies.is_empty())
+            } else {
+                entry.map(|e| saves::Scope::new(&e, &game, &env))
+            };
+            let locations = scope.as_ref().map(|s| saves::measure(&s.locate(Some(&root)), Some(&root))).unwrap_or_default();
             if locations.is_empty() && game_copies.is_empty() {
                 continue;
             }
@@ -1123,6 +1154,10 @@ fn uninstall_game(app: tauri::AppHandle, state: State<'_, AppState>, id: String)
 /// est prête), entrées de désinstallation et clés du registre relues maintenant.
 fn footprint_targets(state: &AppState, game: &Game) -> footprint::Targets {
     let saves = match saves_scope(state, game) {
+        Ok(scope) if scope.shared => footprint::Saves {
+            note: Some(tr!("Sauvegardes sur une carte mémoire partagée avec d'autres jeux.", "Saves on a memory card shared with other games.")),
+            ..footprint::Saves::default()
+        },
         Ok(scope) => footprint::Saves { paths: scope.locate(Some(&saves_root(state))), registry: scope.registry, note: None },
         Err(e) => footprint::Saves { note: Some(e), ..footprint::Saves::default() },
     };

@@ -928,6 +928,8 @@ export interface GameSaves {
   name: string | null;
   /** Le jeu garde aussi des données dans le registre, non copiées. */
   registry: boolean;
+  shared: boolean;
+  emulator: string | null;
   locations: SavesLocation[];
   /** La plus récente d'abord. */
   copies: SavesCopy[];

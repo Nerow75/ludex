@@ -82,7 +82,7 @@ export function SavesPanel({ gameId, playing = false }: Props) {
     <div className="saves">
       {saves.status === "loading" && !known && <p className="saves__note">{t.fiche.saves.loading}</p>}
       {saves.status === "unavailable" && !known && <p className="saves__note">{t.fiche.saves.unavailable}</p>}
-      {saves.status === "ready" && !known && <p className="saves__note">{t.fiche.saves.unknown}</p>}
+      {saves.status === "ready" && !known && <p className="saves__note">{saves.emulator ? t.fiche.saves.unknownEmulator(saves.emulator) : t.fiche.saves.unknown}</p>}
 
       {known && (
         <section>
@@ -103,6 +103,7 @@ export function SavesPanel({ gameId, playing = false }: Props) {
             </ul>
           )}
           {saves.registry && <p className="saves__note">{t.fiche.saves.registry}</p>}
+          {saves.shared && <p className="saves__note">{t.fiche.saves.shared}</p>}
         </section>
       )}
 
@@ -119,7 +120,7 @@ export function SavesPanel({ gameId, playing = false }: Props) {
                 </button>
                 {confirming === c.id ? (
                   <span className="saves__confirm">
-                    <span>{t.fiche.saves.confirm}</span>
+                    <span>{saves.shared ? t.fiche.saves.confirmShared : t.fiche.saves.confirm}</span>
                     <button type="button" className="btn-ghost" disabled={busy} onClick={() => restore(c)}>{t.fiche.saves.restore}</button>
                     <button type="button" className="btn-ghost" onClick={() => setConfirming(null)}>{t.fiche.saves.cancel}</button>
                   </span>

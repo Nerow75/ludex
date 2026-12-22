@@ -23,6 +23,8 @@ use std::path::{Path, PathBuf};
 use std::sync::Mutex;
 
 pub use emulators::EMULATORS;
+pub(crate) use emulators::{read_ini, read_text, subdirs, unescape};
+pub(crate) use roms::param_sfo;
 pub use roms::{clean_title, region_rank};
 
 /// Dossiers de ROMs ajoutés à la main : au plus.

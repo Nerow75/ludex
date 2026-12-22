@@ -492,6 +492,10 @@ impl Env {
             home,
         }
     }
+
+    fn folders(&self) -> impl Iterator<Item = &Path> {
+        [&self.home, &self.app_data, &self.local_app_data, &self.local_low, &self.documents, &self.public, &self.program_data, &self.win_dir].into_iter().flatten().map(PathBuf::as_path)
+    }
 }
 
 /// Dossier par défaut des copies : `Documents\Ludex\Sauvegardes`.
@@ -551,7 +555,7 @@ fn clean(path: &Path) -> PathBuf {
 }
 
 /// Valeur d'une variable de chemin pour un motif glob : caractères spéciaux échappés.
-fn path_var(path: &Path) -> String {
+pub(crate) fn path_var(path: &Path) -> String {
     glob::Pattern::escape(path.to_string_lossy().replace('\\', "/").trim_end_matches('/'))
 }
 
@@ -588,9 +592,17 @@ pub struct Scope {
     /// Dossiers jamais copiés ni restaurés en entier (profil, AppData, dossier du jeu…).
     protected: Vec<String>,
     pub registry: bool,
+    pub shared: bool,
 }
 
 impl Scope {
+    pub fn of_emulator(found: &crate::emu_saves::Found, game: &Game, env: &Env) -> Scope {
+        let patterns = found.patterns.iter().filter(|p| absolute_pattern(p)).filter_map(|p| glob::Pattern::new(p).ok()).collect();
+        let rom_dir = game.install_dir.as_deref().map(PathBuf::from);
+        let protected = env.folders().chain(rom_dir.as_deref()).chain(found.protected.iter().map(PathBuf::as_path)).map(path_key).collect();
+        Scope { patterns, protected, registry: false, shared: found.shared }
+    }
+
     pub fn new(entry: &Entry, game: &Game, env: &Env) -> Scope {
         let base = game.install_dir.as_deref().map(PathBuf::from);
         let game_dir = base.as_deref().and_then(Path::file_name).and_then(|n| n.to_str()).map(str::to_string).or_else(|| entry.install_dirs.first().cloned());
@@ -631,15 +643,11 @@ impl Scope {
             .filter(|p| absolute_pattern(p))
             .filter_map(|p| glob::Pattern::new(&p).ok())
             .collect();
-        let mut protected: Vec<String> = [&env.home, &env.app_data, &env.local_app_data, &env.local_low, &env.documents, &env.public, &env.program_data, &env.win_dir, &base, &root]
-            .into_iter()
-            .flatten()
-            .map(|p| path_key(p))
-            .collect();
+        let mut protected: Vec<String> = env.folders().chain(base.as_deref()).chain(root.as_deref()).map(path_key).collect();
         if let Some(r) = &root {
             protected.push(path_key(&r.join("userdata")));
         }
-        Scope { patterns, protected, registry: entry.registry }
+        Scope { patterns, protected, registry: entry.registry, shared: false }
     }
 
     /// Chemin trop large pour être copié ou restauré en entier : lecteur, dossier du profil,
