@@ -135,7 +135,7 @@ kbd {
 .sk--cover { aspect-ratio: 2 / 3; }
 .skeleton .resume__grid { margin: var(--lx-space-3) 0 0; }
 .empty { display: flex; flex-direction: column; align-items: center; text-align: center; gap: var(--lx-space-3); max-width: 540px; margin: 0 auto; padding: var(--lx-space-16) var(--lx-space-6); }
-.empty__icon { width: 40px; height: 40px; border-radius: var(--lx-radius-m); display: grid; place-items: center; background: var(--lx-surface); border: 1px solid var(--lx-border); color: var(--lx-text-3); }
+.empty__cat { padding: var(--lx-space-4) var(--lx-space-6) var(--lx-space-1); }
 .empty h3 { font-size: var(--lx-fs-2xl); }
 .empty p { color: var(--lx-text-2); font-size: var(--lx-fs-m); }
 .empty__sources { display: flex; gap: var(--lx-space-2); flex-wrap: wrap; justify-content: center; margin-top: var(--lx-space-3); }
@@ -146,6 +146,21 @@ kbd {
 }
 .btn-ghost:hover { background: var(--lx-surface-2); }
 .empty__acts { display: flex; gap: var(--lx-space-2); flex-wrap: wrap; justify-content: center; }
+
+/* ---------- Le chat ---------- */
+.cat { overflow: visible; flex: none; }
+.cat__eyes { transform-box: fill-box; transform-origin: center; }
+.cat__tail { transform-origin: 56.5px 53.5px; }
+.cat.is-asleep .cat__eyes { transform: translateY(2px) scaleY(.2); }
+@media (prefers-reduced-motion: no-preference) {
+  .cat__body, .cat__eyes, .cat__tail { transition: transform var(--lx-dur-4) var(--lx-ease); }
+  :is(.brand, .welcome__brand, .couch__brand, .empty__cat):hover .cat__body { transform: translateY(-10px); }
+  :is(.brand, .welcome__brand, .couch__brand, .empty__cat):hover .cat__eyes { transform: translateX(2px); animation: cat-blink var(--lx-dur-3) calc(var(--lx-dur-4) * 2) 2 alternate; }
+  :is(.brand, .welcome__brand, .couch__brand, .empty__cat):hover .cat__tail { transform: translateY(-12px) rotate(112deg); animation: cat-wag var(--lx-dur-4) var(--lx-dur-4) 6 alternate ease-in-out; }
+  .empty__cat:active .cat__body { transform: translateY(-2px); }
+}
+@keyframes cat-blink { to { transform: translateX(2px) scaleY(.1); } }
+@keyframes cat-wag { from { transform: translateY(-12px) rotate(112deg); } to { transform: translateY(-12px) rotate(84deg); } }
 
 /* ---------- Éditions ---------- */
 [data-edition] .app::before, [data-edition] .app::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; }

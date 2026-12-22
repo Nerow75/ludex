@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { t } from "../lib/i18n";
-import { GamepadIcon, SearchIcon } from "./Icons";
+import { LudexMark } from "./Icons";
 
 /** Squelette du premier scan : même géométrie que l'écran chargé, pour éviter les sauts. */
 export function LibrarySkeleton() {
@@ -25,16 +25,16 @@ export function LibrarySkeleton() {
 }
 
 interface EmptyProps {
-  icon?: "search" | "gamepad";
+  awake?: boolean;
   title: string;
   children?: ReactNode;
   action?: ReactNode;
 }
 
-export function EmptyState({ icon = "gamepad", title, children, action }: EmptyProps) {
+export function EmptyState({ awake = false, title, children, action }: EmptyProps) {
   return (
     <div className="empty" role="status">
-      <span className="empty__icon">{icon === "search" ? <SearchIcon /> : <GamepadIcon />}</span>
+      <span className="empty__cat"><LudexMark size={88} asleep={!awake} /></span>
       <h3>{title}</h3>
       {children && <p>{children}</p>}
       {action}

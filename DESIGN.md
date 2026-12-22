@@ -233,6 +233,7 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 - Durées : `--lx-dur-1` 120 ms (appui, info-bulle, fondu des libellés), `--lx-dur-2` 160 ms (survol, changement d'état), `--lx-dur-3` 220 ms (panneau, fiche, barre latérale, entrées), `--lx-dur-4` 400 ms (fondu d'image, entrée de l'écran d'accueil).
 - Les boucles d'ambiance (fonds du mode canapé, écran de lancement, chargement) gardent leurs durées longues.
 - `prefers-reduced-motion` : aucune animation ni transition (règle commune d'`app.css`).
+- Le chat du logo se lève au survol, une seule fois et sans boucle ; c'est la seule exception au « survol qui ne déplace rien ».
 
 ## Components
 
@@ -288,7 +289,7 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 - **Menu contextuel** (`.cmenu`) : surface levée, filet, rayon m, `--lx-elev-2` ; entrées 32 px à rayon `inner`.
 - **Dialogue** (`.report`) : voile du fond à 72 %, boîte de 600 px au plus (960 px pour « Noter ») sur `--lx-surface`, filet, rayon l, `--lx-elev-3` ; titre 18 px et fermeture en haut, un seul bouton d'accent.
 - **Toast** (`.toast`) : surface levée, rayon m, `--lx-elev-2` ; action « Annuler » en texte d'accent.
-- **Vide** (`.empty`) : icône dans un carré de 40 px, titre 22 px, texte doux, actions secondaires.
+- **Vide** (`.empty`) : le chat de Ludex en 88 px, endormi (réveillé après une recherche sans résultat), qui se lève au survol, titre 22 px, texte doux, actions secondaires.
 - **Chargement** (`.sk`) : reflet entre surface et surface levée, même forme que le contenu attendu.
 - **Erreur** (`.notice--error`) : texte `--lx-danger` et filet de danger à 40 %.
 

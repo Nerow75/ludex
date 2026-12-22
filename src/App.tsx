@@ -2348,7 +2348,7 @@ function NoResults({ filter, status, section, empty, query, facets, onClear, onC
   if (query) {
     return (
       <EmptyState
-        icon="search"
+        awake
         title={t.app.noResults.query(query)}
         action={<button type="button" className="btn-ghost" onClick={onClear}>{t.app.noResults.clearQuery}</button>}
       >
