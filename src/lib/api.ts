@@ -122,6 +122,8 @@ export interface Game {
   launchArgsRefusal: string | null;
   /** Jeu d'émulateur : console et émulateur qui le lance ; `null` pour les autres. */
   emulation: EmuInfo | null;
+  version: string | null;
+  builds: number;
 }
 
 /** Console et émulateur d'un jeu d'émulateur (`library/emulation`). */
@@ -215,11 +217,51 @@ export interface LibraryUpdate {
 }
 /** Titre libre : 80 caractères au plus (nettoyé côté Rust). */
 export const MAX_TITLE = 80;
-/**
- * Ouvre le sélecteur de fichier natif (côté Rust) et ajoute l'exécutable choisi.
- * `null` : sélection annulée. Aucun chemin ne passe par le front.
- */
-export const addGame = () => invoke<LibraryUpdate | null>("add_game");
+export interface AddReport {
+  added: { id: string; title: string }[];
+  folders: string[];
+  refused: { name: string; reason: string }[];
+  scan: ScanResult | null;
+}
+export const addGame = () => invoke<AddReport | null>("add_game");
+export const onGamesDropped = (handler: (report: AddReport) => void): Promise<UnlistenFn> => listen<AddReport>("games-dropped", (e) => handler(e.payload));
+export const onDropHover = (handler: (over: boolean) => void): Promise<UnlistenFn> => listen<boolean>("drop-hover", (e) => handler(e.payload));
+
+export interface GameFolder {
+  path: string;
+  chosen: boolean;
+  found: boolean;
+}
+export interface FoldersUpdate {
+  folders: GameFolder[];
+  scan: ScanResult;
+}
+export const gameFolders = () => invoke<GameFolder[]>("game_folders");
+export const addGameFolder = () => invoke<FoldersUpdate | null>("add_game_folder");
+export const removeGameFolder = (path: string) => invoke<FoldersUpdate>("remove_game_folder", { path });
+
+export interface FoundGame {
+  key: string;
+  title: string;
+  folder: string;
+  engine: string;
+}
+export const findGames = () => invoke<FoundGame[]>("find_games");
+export const addFoundGames = (keys: string[]) => invoke<AddReport>("add_found_games", { keys });
+
+export interface BuildChoice {
+  key: string;
+  label: string;
+  detail: string;
+  current: boolean;
+  version: boolean;
+}
+export interface BuildChoices {
+  automatic: boolean | null;
+  list: BuildChoice[];
+}
+export const gameBuilds = (id: string) => invoke<BuildChoices>("game_builds", { id });
+export const chooseBuild = (id: string, key: string | null) => invoke<LibraryUpdate>("choose_build", { id, key });
 /** Rouvre le sélecteur dans le dossier du jeu (« Autres » seulement). `null` : annulé. */
 export const changeExecutable = (id: string) => invoke<LibraryUpdate | null>("change_executable", { id });
 /** Titre vide : retour au titre d'origine. */

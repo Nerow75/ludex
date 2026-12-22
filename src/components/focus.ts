@@ -1,5 +1,6 @@
 // Gestion du focus partagée (accessibilité) : retour du focus après un champ sur place, piège à
 // focus des dialogues modaux. Touche au DOM, donc hors de `src/lib/` (la logique pure est dans a11y.ts).
+import { useEffect, useRef, type RefObject } from "react";
 import { trapNext } from "../lib/a11y";
 
 /** Élément qui a le focus maintenant (pas `body`), à garder pour le lui rendre plus tard. */
@@ -57,4 +58,40 @@ export function trapTab(e: KeyboardEvent, root: HTMLElement | null): boolean {
   e.preventDefault();
   if (next !== null) items[next].focus();
   return true;
+}
+
+export function useDialog(rootRef: RefObject<HTMLElement | null>, onClose: () => void) {
+  const close = useRef(onClose);
+  close.current = onClose;
+  useEffect(() => {
+    const before = document.activeElement as HTMLElement | null;
+    const controls = () => [...(rootRef.current?.querySelectorAll<HTMLButtonElement>("button:not(:disabled)") ?? [])];
+    controls()[0]?.focus();
+    document.documentElement.classList.add("has-dialog");
+    const onKey = (e: KeyboardEvent) => {
+      e.stopPropagation();
+      if (trapTab(e, rootRef.current)) return;
+      const active = document.activeElement;
+      if (e.key === "Escape") {
+        e.preventDefault();
+        close.current();
+      } else if (e.key === "F5") {
+        e.preventDefault();
+      } else if (e.key === "Enter" && active instanceof HTMLButtonElement) {
+        e.preventDefault();
+        if (!e.repeat) active.click();
+      } else if ((e.key === "ArrowDown" || e.key === "ArrowUp") && (active instanceof HTMLButtonElement || !e.isTrusted)) {
+        e.preventDefault();
+        const list = controls();
+        const at = list.indexOf(active as HTMLButtonElement) + (e.key === "ArrowDown" ? 1 : -1);
+        list[Math.min(Math.max(at, 0), list.length - 1)]?.focus();
+      }
+    };
+    window.addEventListener("keydown", onKey, true);
+    return () => {
+      window.removeEventListener("keydown", onKey, true);
+      document.documentElement.classList.remove("has-dialog");
+      before?.focus?.();
+    };
+  }, []);
 }

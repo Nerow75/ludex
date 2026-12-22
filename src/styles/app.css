@@ -2123,6 +2123,25 @@ button.diag__head:hover { border-color: var(--lx-border); }
 .report__box > .set__msg { position: sticky; bottom: calc(var(--lx-space-5) * -1); margin: 0; padding: var(--lx-space-2) 0; background: var(--lx-surface); }
 .report__text { margin: 0; overflow: auto; white-space: pre-wrap; user-select: text; }
 
+.adds__way { display: flex; flex-direction: row; align-items: center; justify-content: space-between; gap: var(--lx-space-4); width: 100%; }
+.adds__way > div { display: flex; flex-direction: column; gap: var(--lx-space-1); min-width: 0; }
+.adds__way > button { flex: none; }
+.adds__state { font-variant-numeric: tabular-nums; }
+.adds__state:empty { display: none; }
+.adds__list { width: 100%; max-height: 260px; overflow-y: auto; }
+.adds__list > li, .builds > li { padding: 0; }
+.adds__box { flex: none; display: grid; place-items: center; width: var(--lx-space-5); height: var(--lx-space-5); border: 1px solid var(--lx-text-3); border-radius: var(--lx-radius-xs); color: var(--lx-accent-text); }
+[aria-checked="true"] > .adds__box { border-color: var(--lx-accent); }
+.adds__box svg { width: var(--lx-icon-s); height: var(--lx-icon-s); }
+.adds__acts { display: flex; flex-wrap: wrap; gap: var(--lx-space-2); }
+.builds { max-height: 280px; overflow-y: auto; }
+.dropzone {
+  position: fixed; inset: var(--lx-space-4); z-index: 45; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--lx-space-2);
+  border: 2px dashed var(--lx-accent); border-radius: var(--lx-radius-l); background: color-mix(in srgb, var(--lx-bg) 88%, transparent); pointer-events: none;
+}
+.dropzone p { font-size: var(--lx-fs-2xl); font-weight: var(--lx-weight-medium); }
+.dropzone small { font-size: var(--lx-fs-m); color: var(--lx-text-2); }
+
 /* ---------- Actualités (onglet de la fiche) ---------- */
 .news { list-style: none; margin: 0; padding: 0 var(--lx-space-2) 0 0; display: flex; flex-direction: column; max-height: 640px; overflow-y: auto; }
 .news__item + .news__item { border-top: 1px solid var(--lx-border); }

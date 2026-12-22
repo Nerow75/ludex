@@ -56,6 +56,8 @@ import { AchievementList } from "./AchievementList";
 import { Art, Logo } from "./Art";
 import { gameSummary } from "./JournalView";
 import { ScreenshotViewer, ShotTile } from "./ScreenshotViewer";
+import { hasBuilds } from "../lib/addGames";
+import { BuildPicker } from "./BuildPicker";
 import { MovePanel } from "./MovePanel";
 import { CloseIcon, EyeOffIcon, FileIcon, FolderIcon, ImageIcon, JournalIcon, MoveIcon, NoteIcon, PencilIcon, PlayIcon, PlusIcon, SearchIcon, ShortcutIcon, SlidersIcon, StarIcon, TrashIcon, UndoIcon, WideImageIcon } from "./Icons";
 import { InlineInput } from "./InlineInput";
@@ -82,6 +84,7 @@ interface Props {
   onShortcut: (game: Game) => void;
   /** Jeux « Autres » : choisir un autre exécutable. */
   onChangeExe: (game: Game) => void;
+  onChooseBuild: (game: Game, key: string | null) => Promise<void>;
   /** Titre vide : retour au titre d'origine. */
   onRename: (game: Game, title: string) => void;
   /** Choisir une jaquette ou une image de fond perso (sélecteur ouvert côté Rust). */
@@ -711,6 +714,7 @@ export function GameStrip({
   onOpenFolder,
   onShortcut,
   onChangeExe,
+  onChooseBuild,
   onRename,
   onChooseArt,
   onResetArt,
@@ -911,6 +915,7 @@ export function GameStrip({
                       <div><dt>{t.fiche.overview.emulator}</dt><dd>{game.emulation.emulator}</dd></div>
                     </>
                   )}
+                  {game.version && <div><dt>{t.fiche.overview.version}</dt><dd>{game.version}</dd></div>}
                   {game.launchArgs && (
                     <div className="is-wide" title={game.launchArgs}>
                       <dt>{t.fiche.overview.options}</dt><dd className="args">{shortArgs(game.launchArgs, 60)}</dd>
@@ -1026,6 +1031,8 @@ export function GameStrip({
               <Lifespan game={game} />
             </div>
           )}
+
+          {hasBuilds(game) && <BuildPicker key={`builds-${game.id}`} game={game} onChoose={onChooseBuild} />}
 
           <LaunchArgs game={game} onLaunchArgs={onLaunchArgs} />
 

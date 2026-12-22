@@ -209,6 +209,21 @@ export default {
     steamDiagOn: "Saved",
   },
 
+  gameFolders: {
+    title: "Game folders",
+    note: "For games without a launcher: portable games, unzipped archives, demos, development builds. Each subfolder is a game, versions of the same game are grouped.",
+    chosen: "Added by you",
+    automatic: "Read automatically",
+    missing: "not found",
+    none: "No game folder yet.",
+    add: "Add a folder…",
+    more: "Search for more games…",
+    remove: "Remove",
+    removeLabel: (path: string) => `Remove the folder ${path}`,
+    added: "Game folder added",
+    removed: "Game folder removed",
+    removedDetail: "The files haven't moved",
+  },
   emulation: {
     title: "Emulation",
     note: "Ludex launches games from your installed emulators. It never downloads ROMs, BIOS, firmware or keys, and changes nothing in the emulators.",

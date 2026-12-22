@@ -211,6 +211,21 @@ export default {
     steamDiagOn: "Enregistrée",
   },
 
+  gameFolders: {
+    title: "Dossiers de jeux",
+    note: "Pour les jeux sans launcher : jeux portables, archives décompressées, démos, versions de développement. Chaque sous-dossier est un jeu, les versions d'un même jeu sont regroupées.",
+    chosen: "Ajouté par toi",
+    automatic: "Lu d'office",
+    missing: "introuvable",
+    none: "Aucun dossier de jeux pour l'instant.",
+    add: "Ajouter un dossier…",
+    more: "Chercher d'autres jeux…",
+    remove: "Retirer",
+    removeLabel: (path: string) => `Retirer le dossier ${path}`,
+    added: "Dossier de jeux ajouté",
+    removed: "Dossier de jeux retiré",
+    removedDetail: "Les fichiers n'ont pas bougé",
+  },
   emulation: {
     title: "Émulation",
     note: "Ludex lance les jeux de tes émulateurs installés. Il ne télécharge jamais de ROM, de BIOS, de firmware ni de clé, et ne modifie rien chez les émulateurs.",

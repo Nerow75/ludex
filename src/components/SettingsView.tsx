@@ -5,6 +5,7 @@ import { splitSources } from "../lib/scan";
 import { LauncherIcon } from "./LauncherIcon";
 import { AccountsPanel } from "./AccountsPanel";
 import { EmulationPanel } from "./EmulationPanel";
+import { GameFoldersPanel } from "./GameFoldersPanel";
 import {
   ACCENT_LABEL,
   ACCENTS,
@@ -65,6 +66,7 @@ import { LANGUAGE_SETTINGS, t, type LanguageSetting } from "../lib/i18n";
 
 interface Props {
   scan: ScanResult | null;
+  onAddGames: () => void;
   /** Bibliothèque relue après l'activation ou la désactivation d'un launcher. */
   onScan: (scan: ScanResult) => void;
   /** Jeux ré-affichés par « Ré-afficher tous les jeux masqués ». */
@@ -122,7 +124,7 @@ export function Switch({ label, icon, detail, checked, disabled, onChange }: { l
   );
 }
 
-export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, update, onInstallUpdate, onImported, onReport, onToast }: Props) {
+export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, update, onInstallUpdate, onImported, onReport, onAddGames, onToast }: Props) {
   const [info, setInfo] = useState<SettingsInfo | null>(null);
   const [error, setError] = useState<string | null>(null);
   // Saisie du raccourci : `null` hors saisie, sinon les modificateurs tenus.
@@ -616,6 +618,8 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, upd
               </details>
             )}
           </section>
+
+          <GameFoldersPanel scan={scan} onScan={onScan} onToast={onToast} onMore={onAddGames} />
 
           <EmulationPanel scan={scan} onScan={onScan} onToast={(title) => onToast({ title })} />
 

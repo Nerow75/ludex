@@ -37,6 +37,8 @@ export function jeu(fields: Partial<Game> = {}): Game {
     launchArgs: null,
     launchArgsRefusal: null,
     emulation: null,
+    version: null,
+    builds: 0,
     ...fields,
   };
 }

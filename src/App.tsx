@@ -1,8 +1,11 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   availableUpdate,
+  addFoundGames,
   addGame,
+  addGameFolder,
   changeExecutable,
+  chooseBuild,
   createCollection,
   createSmartCollection,
   deleteCollection,
@@ -14,6 +17,8 @@ import {
   getCollections,
   installUpdate,
   launchGame,
+  onDropHover,
+  onGamesDropped,
   onSettingsChanged,
   settings as readSettings,
   onGameArt,
@@ -52,6 +57,7 @@ import {
   setLaunchArgs,
   setStatus,
   STATUS_LABEL,
+  type AddReport,
   type Collection,
   type CollectionsInfo,
   type ArtKind,
@@ -108,6 +114,7 @@ import {
 import { collectionSections, MINE_GROUP, SECTIONS, worksWithoutGames, type Section, type SectionContext } from "./lib/sections";
 import { matchesRules, NO_RULES, rulesFromFilters, rulesSummary } from "./lib/smart";
 import { gameMenu, type MenuAction, type Point } from "./lib/contextMenu";
+import { addToast } from "./lib/addGames";
 import { awaitingGames, libraryToast, nextScan, splitSources, welcomeReady } from "./lib/scan";
 import { ContextMenu } from "./components/ContextMenu";
 import { ficheNext, GameStrip, type FicheEdit } from "./components/GameStrip";
@@ -123,6 +130,7 @@ import { FAKE_GAMES, withFakeGames } from "./lib/fake";
 import { revealScroll } from "./lib/virtual";
 import { InlineInput } from "./components/InlineInput";
 import { DownloadIcon, GridIcon, ListIcon, LudexMark, PencilIcon, PlusIcon, RefreshIcon, SearchIcon, SlidersIcon, SparkIcon, TrashIcon } from "./components/Icons";
+import { AddGames } from "./components/AddGames";
 import { ReportDialog } from "./components/ReportDialog";
 import { SettingsView } from "./components/SettingsView";
 import { EmptyState, LibrarySkeleton } from "./components/States";
@@ -277,6 +285,7 @@ export default function App() {
         update={update}
         onInstallUpdate={runUpdate}
         onReport={() => setReporting(true)}
+        onAddGames={openAddGames}
         onImported={(done) => {
           setScan(done.scan);
           loadCollections();
@@ -922,29 +931,68 @@ export default function App() {
     setSelectedId(u.id);
   }, []);
 
-  // Le sélecteur de fichier est ouvert côté Rust : un second Ctrl+N pendant ce temps ne fait rien.
-  const adding = useRef(false);
-  const addManualGame = useCallback(async () => {
-    if (adding.current) return;
-    adding.current = true;
-    try {
-      const u = await addGame();
-      if (!u) return; // sélection annulée
-      applyUpdate(u);
-      // Le nouveau jeu doit être visible : ni filtre qui l'exclut, ni recherche (ni tag : il n'a pas encore de fiche).
+  const showAdded = useCallback((report: AddReport) => {
+    if (report.scan) {
+      setScan(report.scan);
+      setScanError(null);
+    }
+    const [first] = report.added;
+    if (first) {
+      setSelectedId(first.id);
       setFilter((f) => (f === "all" || f === "other" ? f : "all"));
       changeFacets(NO_FACETS);
       setStatusFilter((f) => (f === "none" ? f : "any"));
       goTo(SECTIONS[0].id);
       setQuery("");
-      setOpen(true);
-      showToast({ title: t.app.toast.gameAdded(u.title), detail: t.app.toast.gameAddedDetail });
-    } catch (e) {
-      showToast({ title: t.app.toast.gameNotAdded, detail: String(e), error: true }, 6000);
-    } finally {
-      adding.current = false;
+      setOpen(report.added.length === 1);
     }
-  }, [applyUpdate, goTo, changeFacets, showToast]);
+    showToast(addToast(report), report.refused.length ? 8000 : 5000);
+  }, [goTo, changeFacets, showToast]);
+
+  const pickGames = useCallback(async () => {
+    const report = await addGame();
+    if (report) showAdded(report);
+    return !!report;
+  }, [showAdded]);
+
+  const pickFolder = useCallback(async () => {
+    const u = await addGameFolder();
+    if (!u) return false;
+    setScan(u.scan);
+    setScanError(null);
+    showToast({ title: t.settings.gameFolders.added, detail: t.app.toast.folderAddedDetail }, 5000);
+    return true;
+  }, [showToast]);
+
+  const addFound = useCallback(async (keys: string[]) => {
+    const report = await addFoundGames(keys);
+    showAdded(report);
+    return report;
+  }, [showAdded]);
+
+  const [addingGames, setAddingGames] = useState(false);
+  const openAddGames = useCallback(() => setAddingGames(true), []);
+
+  const [dropping, setDropping] = useState(false);
+  useEffect(() => {
+    const hover = onDropHover(setDropping);
+    const dropped = onGamesDropped((report) => {
+      setAddingGames(false);
+      showAdded(report);
+    });
+    return () => {
+      hover.then((stop) => stop()).catch(() => {});
+      dropped.then((stop) => stop()).catch(() => {});
+    };
+  }, [showAdded]);
+
+  const pickBuild = useCallback(async (game: Game, key: string | null) => {
+    const u = await chooseBuild(game.id, key);
+    applyUpdate(u);
+    const now = u.scan.games.find((g) => g.id === u.id);
+    const title = key === null ? t.app.toast.versionAutomatic(u.title) : t.app.toast.versionChosen(u.title, now?.version ?? now?.launchLabel ?? "");
+    showToast({ title });
+  }, [applyUpdate, showToast]);
 
   const changeExe = useCallback(async (game: Game) => {
     try {
@@ -1018,8 +1066,8 @@ export default function App() {
 
   // Raccourcis globaux. L'état courant passe par une ref pour n'abonner l'écouteur qu'une fois.
   const sectionIds = sections.map((s) => s.id);
-  const live = useRef({ draft, results, selected, open, query, facets, changeFacets, play, toggleFavorite, refresh, addManualGame, custom, sectionId: view.id, sectionIds, goTo, toggleSidebar, games, layout });
-  live.current = { draft, results, selected, open, query, facets, changeFacets, play, toggleFavorite, refresh, addManualGame, custom, sectionId: view.id, sectionIds, goTo, toggleSidebar, games, layout };
+  const live = useRef({ draft, results, selected, open, query, facets, changeFacets, play, toggleFavorite, refresh, openAddGames, custom, sectionId: view.id, sectionIds, goTo, toggleSidebar, games, layout });
+  live.current = { draft, results, selected, open, query, facets, changeFacets, play, toggleFavorite, refresh, openAddGames, custom, sectionId: view.id, sectionIds, goTo, toggleSidebar, games, layout };
 
   // Annonce récente d'un jeu « En cours » (vérifiée une fois par jour côté Rust) : toast, « Voir »
   // ouvre sa fiche sur l'onglet Actualités.
@@ -1313,7 +1361,7 @@ export default function App() {
         if (s.selected && !s.custom) s.toggleFavorite(s.selected);
       } else if (ctrl && key.toLowerCase() === "n") {
         e.preventDefault(); // sinon la WebView ouvre une nouvelle fenêtre
-        s.addManualGame();
+        s.openAddGames();
       } else if (ctrl && key === ",") {
         e.preventDefault();
         s.goTo(SETTINGS_ID);
@@ -1532,6 +1580,7 @@ export default function App() {
       onOpenFolder={openFolder}
       onShortcut={makeShortcut}
       onChangeExe={changeExe}
+      onChooseBuild={pickBuild}
       onRename={rename}
       onChooseArt={chooseArt}
       onResetArt={resetArt}
@@ -1557,7 +1606,7 @@ export default function App() {
   welcomeOpen.current = showWelcome;
   // Jamais en même temps que l'écran de premier lancement ni que celui d'un jeu qui démarre,
   // ni par-dessus un signalement en cours.
-  const showNews = !!newsInfo && !!scan && !welcomeInfo && !launching && !reporting;
+  const showNews = !!newsInfo && !!scan && !welcomeInfo && !launching && !reporting && !addingGames;
   newsOpen.current = showNews;
   // Après le premier scan, jamais par-dessus l'écran de premier lancement.
   // Ni pendant que l'écran est dû mais attend la fin du scan.
@@ -1648,7 +1697,7 @@ export default function App() {
               <DownloadIcon />
             </button>
           )}
-          <button type="button" className="top__add" title={t.app.top.addTitle} onClick={addManualGame}>
+          <button type="button" className="top__add" title={t.app.top.addTitle} onClick={openAddGames}>
             <PlusIcon />{t.app.top.add}
           </button>
           <button
@@ -1688,7 +1737,7 @@ export default function App() {
             action={
               <span className="empty__acts">
                 <button type="button" className="btn-ghost" onClick={() => refresh(true)}><RefreshIcon /> {t.app.empty.rescan}</button>
-                <button type="button" className="btn-ghost" onClick={addManualGame}><PlusIcon /> {t.app.top.add}</button>
+                <button type="button" className="btn-ghost" onClick={openAddGames}><PlusIcon /> {t.app.top.add}</button>
               </span>
             }
           >
@@ -1961,6 +2010,15 @@ export default function App() {
           onAction={(a) => runMenu(menuGame, a)}
           onClose={closeMenu}
         />
+      )}
+
+      {addingGames && <AddGames onFiles={pickGames} onFolder={pickFolder} onFound={addFound} onClose={() => setAddingGames(false)} />}
+
+      {dropping && (
+        <div className="dropzone" role="status">
+          <p>{t.app.drop.title}</p>
+          <small>{t.app.drop.detail}</small>
+        </div>
       )}
 
       {reporting && <ReportDialog onClose={() => setReporting(false)} />}

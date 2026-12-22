@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { openProblemReport, problemReport, type ProblemReport } from "../lib/api";
 import { t } from "../lib/i18n";
-import { trapTab } from "./focus";
+import { useDialog } from "./focus";
 import { CloseIcon } from "./Icons";
 
 export function ReportDialog({ onClose }: { onClose: () => void }) {
@@ -13,8 +13,6 @@ export function ReportDialog({ onClose }: { onClose: () => void }) {
   const [msg, setMsg] = useState<{ text: string; error: boolean } | null>(null);
   const [showText, setShowText] = useState(false);
   const rootRef = useRef<HTMLDivElement>(null);
-  const close = useRef(onClose);
-  close.current = onClose;
   const tx = t.settings.report;
 
   useEffect(() => {
@@ -23,39 +21,7 @@ export function ReportDialog({ onClose }: { onClose: () => void }) {
       .catch((e) => setMsg({ text: String(e), error: true }));
   }, []);
 
-  useEffect(() => {
-    const before = document.activeElement as HTMLElement | null;
-    const buttons = () => [...(rootRef.current?.querySelectorAll<HTMLButtonElement>("button:not(:disabled)") ?? [])];
-    buttons()[0]?.focus();
-    // La manette passe par ces mêmes touches (`has-dialog`, voir `useGamepad` dans App).
-    document.documentElement.classList.add("has-dialog");
-    const onKey = (e: KeyboardEvent) => {
-      // Phase de capture sur window : rien ne passe aux raccourcis de l'écran principal.
-      e.stopPropagation();
-      if (trapTab(e, rootRef.current)) return;
-      const active = document.activeElement;
-      if (e.key === "Escape") {
-        e.preventDefault();
-        close.current();
-      } else if (e.key === "F5") {
-        e.preventDefault(); // pas de rechargement de la WebView
-      } else if (e.key === "Enter" && active instanceof HTMLButtonElement) {
-        e.preventDefault();
-        if (!e.repeat) active.click();
-      } else if ((e.key === "ArrowDown" || e.key === "ArrowUp") && (active instanceof HTMLButtonElement || !e.isTrusted)) {
-        e.preventDefault();
-        const list = buttons();
-        const at = list.indexOf(active as HTMLButtonElement) + (e.key === "ArrowDown" ? 1 : -1);
-        list[Math.min(Math.max(at, 0), list.length - 1)]?.focus();
-      }
-    };
-    window.addEventListener("keydown", onKey, true);
-    return () => {
-      window.removeEventListener("keydown", onKey, true);
-      document.documentElement.classList.remove("has-dialog");
-      before?.focus?.();
-    };
-  }, []);
+  useDialog(rootRef, onClose);
 
   const openIssue = () =>
     openProblemReport()
