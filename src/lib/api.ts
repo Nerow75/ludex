@@ -188,7 +188,7 @@ export interface CollectionsInfo {
 }
 
 /** Image d'un jeu que l'utilisateur peut remplacer : jaquette ou image de fond. */
-export type ArtKind = "cover" | "hero";
+export type ArtKind = "cover" | "hero" | "logo";
 
 export interface SourceReport {
   platform: Platform;
@@ -867,6 +867,57 @@ export interface ArtEvent {
 export const chooseCover = (id: string, kind: ArtKind) => invoke<ArtEvent | null>("choose_cover", { id, kind });
 /** Retire l'image perso : l'image d'origine revient. */
 export const resetCover = (id: string, kind: ArtKind) => invoke<ArtEvent>("reset_cover", { id, kind });
+export interface CropArea {
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+}
+export interface ImageSlot {
+  kind: ArtKind;
+  sourceUrl: string | null;
+  area: CropArea | null;
+}
+export const gameImages = (id: string) => invoke<ImageSlot[]>("game_images", { id });
+export const cropImage = (id: string, kind: ArtKind, area: CropArea) => invoke<ArtEvent>("crop_image", { id, kind, area });
+export const pasteImage = (id: string, kind: ArtKind) => invoke<ArtEvent>("paste_image", { id, kind });
+export const screenshotAsImage = (id: string, kind: ArtKind, key: string) => invoke<ArtEvent>("screenshot_as_image", { id, kind, key });
+
+export interface ImageProposals {
+  images: { key: string; thumb: string; origin: "steam" | "steamgriddb"; label: string }[];
+  errors: string[];
+}
+export const proposeImages = (id: string, kind: ArtKind, text: string) => invoke<ImageProposals>("propose_images", { id, kind, text });
+export const useProposal = (id: string, kind: ArtKind, key: string) => invoke<ArtEvent>("use_proposal", { id, kind, key });
+
+export const gridDbKey = () => invoke<{ saved: boolean }>("griddb_key");
+export const gridDbKeySave = (key: string) => invoke<{ saved: boolean }>("griddb_key_save", { key });
+export const gridDbKeyRemove = () => invoke<{ saved: boolean }>("griddb_key_remove");
+export const gridDbKeyPage = () => invoke<void>("griddb_key_page");
+
+export interface WaitingImage {
+  index: number;
+  name: string;
+  url: string;
+  kind: ArtKind;
+  gameId: string | null;
+}
+export interface ImageBatch {
+  at: [number, number] | null;
+  images: WaitingImage[];
+  refused: { name: string; reason: string }[];
+}
+export interface PlacedImage {
+  index: number;
+  id: string;
+  kind: ArtKind;
+}
+export const pickImages = () => invoke<ImageBatch | null>("pick_images");
+export const placeImages = (items: PlacedImage[]) => invoke<{ done: number; refused: { name: string; reason: string }[] }>("place_images", { items });
+export const onImageDrag = (handler: (at: { x: number; y: number } | null) => void): Promise<UnlistenFn> =>
+  listen<{ x: number; y: number } | null>("image-drag", (e) => handler(e.payload));
+export const onImagesDropped = (handler: (batch: ImageBatch) => void): Promise<UnlistenFn> => listen<ImageBatch>("images-dropped", (e) => handler(e.payload));
+
 export const onGameArt = (handler: (event: ArtEvent) => void): Promise<UnlistenFn> =>
   listen<ArtEvent>("game-art", (e) => handler(e.payload));
 /** Fiche reçue après le scan (boutique Steam, en arrière-plan). */

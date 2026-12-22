@@ -118,6 +118,7 @@ export default {
     openFolder: "Ouvrir le dossier",
     shortcut: "Créer un raccourci sur le Bureau",
     rename: "Renommer",
+    images: "Personnaliser les images…",
     hide: "Masquer",
     unhide: "Afficher",
   },

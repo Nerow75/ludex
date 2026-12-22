@@ -20,7 +20,6 @@ import {
   PLATFORM_LABEL,
   STATUS_LABEL,
   STATUSES,
-  type ArtKind,
   type Collection,
   type Game,
   type JournalDay,
@@ -61,7 +60,7 @@ import { ScreenshotViewer, ShotTile } from "./ScreenshotViewer";
 import { hasBuilds } from "../lib/addGames";
 import { BuildPicker } from "./BuildPicker";
 import { MovePanel } from "./MovePanel";
-import { ChevronRightIcon, CloseIcon, EyeOffIcon, FileIcon, FolderIcon, ImageIcon, JournalIcon, MoveIcon, NoteIcon, PencilIcon, PlayIcon, PlusIcon, SearchIcon, ShortcutIcon, SlidersIcon, StarIcon, TrashIcon, UndoIcon, WideImageIcon } from "./Icons";
+import { ChevronRightIcon, CloseIcon, EyeOffIcon, FileIcon, FolderIcon, ImageIcon, JournalIcon, MoveIcon, NoteIcon, PencilIcon, PlayIcon, PlusIcon, SearchIcon, ShortcutIcon, SlidersIcon, StarIcon, TrashIcon, UndoIcon } from "./Icons";
 import { InlineInput } from "./InlineInput";
 import { NewsTab, useNews } from "./NewsPanel";
 import { newNewsCount } from "../lib/news";
@@ -95,10 +94,7 @@ interface Props {
   onChooseBuild: (game: Game, key: string | null) => Promise<void>;
   /** Titre vide : retour au titre d'origine. */
   onRename: (game: Game, title: string) => void;
-  /** Choisir une jaquette ou une image de fond perso (sélecteur ouvert côté Rust). */
-  onChooseArt: (game: Game, kind: ArtKind) => void;
-  /** Retirer les images perso du jeu : retour aux images d'origine. */
-  onResetArt: (game: Game) => void;
+  onImages: (game: Game) => void;
   /** Jeux ajoutés à la main seulement. */
   onRemove: (game: Game) => void;
   /** Montre les jeux d'un tag, ou d'une ambiance, dans « Tous les jeux ». */
@@ -498,12 +494,6 @@ export function lastSessionText(game: Game, last: PastSession | null): { text: s
   return { text: `${relativeTime(Math.max(end, launcherDate))}, ${formatDuration(last.secs)}`, title };
 }
 
-/** Libellé du retour aux images d'origine, selon ce qui a été remplacé. */
-function resetLabel(custom: ArtKind[]): string {
-  if (custom.length > 1) return t.fiche.art.resetBoth;
-  return custom[0] === "hero" ? t.fiche.art.resetHero : t.fiche.art.resetCover;
-}
-
 /** Captures du jeu (Steam, Xbox Game Bar), relues à l'ouverture de la fiche et à la fin d'une partie. `null` : lecture. */
 function useScreenshots(id: string, playing: boolean): Screenshot[] | null {
   const [shots, setShots] = useState<{ id: string; list: Screenshot[] } | null>(null);
@@ -781,8 +771,7 @@ export function GameStrip({
   onChangeExe,
   onChooseBuild,
   onRename,
-  onChooseArt,
-  onResetArt,
+  onImages,
   onRemove,
   onTag,
   onMood,
@@ -1102,9 +1091,7 @@ export function GameStrip({
                 onMouseDown={(e) => renaming && e.preventDefault()}
                 onClick={() => setRenaming((r) => !r)}
               />
-              <Tool icon={<ImageIcon />} label={t.fiche.actions.cover} onClick={() => onChooseArt(game, "cover")} />
-              <Tool icon={<WideImageIcon />} label={t.fiche.actions.hero} onClick={() => onChooseArt(game, "hero")} />
-              {game.customArt.length > 0 && <Tool icon={<UndoIcon />} label={resetLabel(game.customArt)} onClick={() => onResetArt(game)} />}
+              <Tool icon={<ImageIcon />} label={t.fiche.images.open} onClick={() => onImages(game)} />
               <Tool icon={<EyeOffIcon />} label={game.hidden ? t.fiche.actions.unhide : t.fiche.actions.hide} onClick={() => onHide(game)} />
             </div>
             <Genres game={game} onGenres={onGenres} />

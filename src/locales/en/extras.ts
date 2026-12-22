@@ -111,6 +111,7 @@ export default {
     openFolder: "Open folder",
     shortcut: "Create desktop shortcut",
     rename: "Rename",
+    images: "Customize images…",
     hide: "Hide",
     unhide: "Unhide",
   },

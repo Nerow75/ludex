@@ -19,6 +19,7 @@ export type MenuAction =
   | { kind: "folder" }
   | { kind: "shortcut" }
   | { kind: "rename" }
+  | { kind: "images" }
   | { kind: "hide" };
 
 export type MenuEntry =
@@ -86,6 +87,7 @@ export function gameMenu(game: Game, collections: readonly Collection[]): MenuEn
   entries.push(
     { kind: "item", key: "shortcut", label: text.shortcut, action: { kind: "shortcut" } },
     { kind: "item", key: "rename", label: text.rename, action: { kind: "rename" } },
+    { kind: "item", key: "images", label: text.images, action: { kind: "images" } },
     { kind: "item", key: "hide", label: game.hidden ? text.unhide : text.hide, action: { kind: "hide" } },
   );
   return entries;

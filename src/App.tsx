@@ -9,7 +9,6 @@ import {
   createCollection,
   createSmartCollection,
   deleteCollection,
-  chooseCover,
   enterCouchWindow,
   leaveCouchWindow,
   toggleCouchFullscreen,
@@ -18,6 +17,10 @@ import {
   installUpdate,
   launchGame,
   onDropHover,
+  onImageDrag,
+  onImagesDropped,
+  pickImages,
+  placeImages,
   onGamesDropped,
   onSettingsChanged,
   settings as readSettings,
@@ -45,7 +48,6 @@ import {
   removeGame,
   renameCollection,
   renameGame,
-  resetCover,
   scanLibrary,
   setFavorite,
   setHidden,
@@ -62,7 +64,9 @@ import {
   type AddReport,
   type Collection,
   type CollectionsInfo,
+  type ArtEvent,
   type ArtKind,
+  type ImageBatch as ImageBatchData,
   type Game,
   type Platform,
   type LibraryUpdate,
@@ -165,6 +169,9 @@ import { DownloadIcon, GridIcon, GridLargeIcon, GridSmallIcon, ListIcon, LudexMa
 import { AddGames } from "./components/AddGames";
 import { ReportDialog } from "./components/ReportDialog";
 import { ReviewDialog } from "./components/ReviewDialog";
+import { DragMark, dragTargetAt, type DragTarget } from "./components/DragMark";
+import { GameImages } from "./components/GameImages";
+import { ImageBatch } from "./components/ImageBatch";
 import { SettingsView } from "./components/SettingsView";
 import { EmptyState, LibrarySkeleton } from "./components/States";
 import WelcomeScreen from "./components/WelcomeScreen";
@@ -1124,34 +1131,50 @@ export default function App() {
     }
   }, [applyUpdate, patchGame, showToast]);
 
-  // Le sélecteur d'image est ouvert côté Rust : un second clic pendant ce temps ne fait rien.
-  const choosingArt = useRef(false);
-  const chooseArt = useCallback(async (game: Game, kind: ArtKind) => {
-    if (choosingArt.current) return;
-    choosingArt.current = true;
-    try {
-      const e = await chooseCover(game.id, kind);
-      if (!e) return; // sélection annulée
-      patchGame(e.id, { coverUrl: e.coverUrl, heroUrl: e.heroUrl, logoUrl: e.logoUrl, customArt: e.customArt });
-      showToast({ title: kind === "cover" ? t.app.toast.coverChanged(game.title) : t.app.toast.heroChanged(game.title), detail: t.app.toast.artCopied });
-    } catch (err) {
-      showToast({ title: kind === "cover" ? t.app.toast.coverNotChanged : t.app.toast.heroNotChanged, detail: String(err), error: true }, 6000);
-    } finally {
-      choosingArt.current = false;
-    }
-  }, [patchGame, showToast]);
+  const [imagesFor, setImagesFor] = useState<{ id: string; kind: ArtKind } | null>(null);
+  const [batch, setBatch] = useState<ImageBatchData | null>(null);
+  const [dragTarget, setDragTarget] = useState<DragTarget | null>(null);
+  const openImages = useCallback((game: Game, kind: ArtKind = "cover") => setImagesFor({ id: game.id, kind }), []);
+  const artChanged = useCallback(({ id, ...art }: ArtEvent) => patchGame(id, art), [patchGame]);
+  const pickSeveral = useCallback(async () => {
+    const picked = await pickImages();
+    if (!picked) return;
+    setImagesFor(null);
+    setBatch(picked);
+  }, []);
+  const imagesOpen = useRef(imagesFor);
+  imagesOpen.current = imagesFor;
 
-  const resetArt = useCallback(async (game: Game) => {
-    try {
-      for (const kind of game.customArt) {
-        const e = await resetCover(game.id, kind);
-        patchGame(e.id, { coverUrl: e.coverUrl, heroUrl: e.heroUrl, logoUrl: e.logoUrl, customArt: e.customArt });
+  useEffect(() => {
+    const drag = onImageDrag((at) => setDragTarget(at && dragTargetAt(at.x, at.y, imagesOpen.current?.id ?? null)));
+    const dropped = onImagesDropped(async (list) => {
+      setDragTarget(null);
+      const target = list.at && dragTargetAt(list.at[0], list.at[1], imagesOpen.current?.id ?? null);
+      const [image] = list.images;
+      if (!target?.gameId || list.images.length !== 1 || list.refused.length) {
+        if (list.images.length) {
+          setImagesFor(null);
+          setBatch(list);
+        } else if (list.refused.length) {
+          showToast({ title: t.fiche.images.notPlaced, detail: t.app.toast.refused(list.refused[0].name, list.refused[0].reason), error: true }, 6000);
+        }
+        return;
       }
-      showToast({ title: t.app.toast.artRestored(game.title) });
-    } catch (err) {
-      showToast({ title: t.app.toast.artNotRestored, detail: String(err), error: true }, 5000);
-    }
-  }, [patchGame, showToast]);
+      try {
+        const kind = target.kind ?? image.kind;
+        const result = await placeImages([{ index: image.index, id: target.gameId, kind }]);
+        if (result.refused.length) throw result.refused[0].reason;
+        if (imagesOpen.current) setImagesFor({ id: target.gameId, kind });
+        showToast({ title: t.fiche.images.changed[kind] });
+      } catch (e) {
+        showToast({ title: t.fiche.images.notPlaced, detail: String(e), error: true }, 6000);
+      }
+    });
+    return () => {
+      drag.then((stop) => stop()).catch(() => {});
+      dropped.then((stop) => stop()).catch(() => {});
+    };
+  }, [showToast]);
 
   const remove = useCallback(async (game: Game) => {
     try {
@@ -1302,10 +1325,13 @@ export default function App() {
         return void makeShortcut(game);
       case "rename":
         return showFiche(game, "rename");
+      case "images":
+        return openImages(game);
       case "hide":
         return void toggleHidden(game);
     }
   };
+  const imagesGame = imagesFor ? games.find((g) => g.id === imagesFor.id) : undefined;
   const menuGame = menu ? cardOf(menu.gameId) : null;
   const menuEntries = useMemo(() => (menuGame ? gameMenu(menuGame, collections?.mine ?? []) : []), [menuGame, collections]);
 
@@ -1719,8 +1745,7 @@ export default function App() {
       onChangeExe={changeExe}
       onChooseBuild={pickBuild}
       onRename={rename}
-      onChooseArt={chooseArt}
-      onResetArt={resetArt}
+      onImages={openImages}
       onRemove={remove}
       onTag={showTag}
       onMood={showMood}
@@ -1747,7 +1772,7 @@ export default function App() {
   welcomeOpen.current = showWelcome;
   // Jamais en même temps que l'écran de premier lancement ni que celui d'un jeu qui démarre,
   // ni par-dessus un signalement en cours.
-  const showNews = !!newsInfo && !!scan && !welcomeInfo && !launching && !reporting && !reviewing && !addingGames;
+  const showNews = !!newsInfo && !!scan && !welcomeInfo && !launching && !reporting && !reviewing && !addingGames && !imagesFor && !batch;
   newsOpen.current = showNews;
   // Après le premier scan, jamais par-dessus l'écran de premier lancement.
   // Ni pendant que l'écran est dû mais attend la fin du scan.
@@ -2181,6 +2206,19 @@ export default function App() {
       )}
 
       {reviewing && <ReviewDialog key={reviewing.id} game={reviewing} onSave={changeReview} onClose={() => setReviewId(null)} />}
+      {imagesGame && imagesFor && (
+        <GameImages
+          key={imagesGame.id}
+          game={imagesGame}
+          kind={imagesFor.kind}
+          onKind={(kind) => setImagesFor({ id: imagesGame.id, kind })}
+          onChanged={artChanged}
+          onSeveral={pickSeveral}
+          onClose={() => setImagesFor(null)}
+        />
+      )}
+      {batch && <ImageBatch key={batch.images[0]?.url ?? ""} batch={batch} games={games} onDone={(n) => showToast({ title: t.fiche.images.placed(n) })} onClose={() => setBatch(null)} />}
+      {dragTarget && <DragMark target={dragTarget} title={games.find((g) => g.id === dragTarget.gameId)?.title ?? null} />}
 
       {reporting && <ReportDialog onClose={() => setReporting(false)} />}
 
