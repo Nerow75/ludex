@@ -64,6 +64,10 @@ pub struct UserData {
     pub moved_ids: BTreeMap<String, String>,
     #[serde(deserialize_with = "todo_lists", skip_serializing_if = "BTreeMap::is_empty")]
     pub achievement_todo: BTreeMap<String, Vec<String>>,
+    #[serde(deserialize_with = "crate::achievement_marks::read_marks", skip_serializing_if = "BTreeMap::is_empty")]
+    pub achievement_marks: BTreeMap<String, crate::achievement_marks::Marks>,
+    #[serde(deserialize_with = "crate::achievement_marks::read_goals", skip_serializing_if = "BTreeMap::is_empty")]
+    pub achievement_goals: BTreeMap<String, Vec<crate::achievement_marks::Goal>>,
     #[serde(deserialize_with = "version_prefs", skip_serializing_if = "BTreeMap::is_empty")]
     pub versions: BTreeMap<String, VersionPref>,
 }
@@ -567,6 +571,22 @@ impl UserData {
         }
     }
 
+    pub fn set_achievement_marks(&mut self, id: &str, marks: crate::achievement_marks::Marks) {
+        if marks.is_empty() {
+            self.achievement_marks.remove(id);
+        } else {
+            self.achievement_marks.insert(id.to_string(), marks);
+        }
+    }
+
+    pub fn set_achievement_goals(&mut self, id: &str, goals: Vec<crate::achievement_marks::Goal>) {
+        if goals.is_empty() {
+            self.achievement_goals.remove(id);
+        } else {
+            self.achievement_goals.insert(id.to_string(), goals);
+        }
+    }
+
     pub fn set_version(&mut self, id: &str, pref: VersionPref) {
         if pref.is_empty() {
             self.versions.remove(id);
@@ -681,6 +701,8 @@ impl UserData {
             || self.reviews.contains_key(id)
             || self.launch_args.contains_key(id)
             || self.achievement_todo.contains_key(id)
+            || self.achievement_marks.contains_key(id)
+            || self.achievement_goals.contains_key(id)
             || self.collections.iter().any(|c| c.games.iter().any(|g| g == id))
     }
 

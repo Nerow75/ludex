@@ -32,13 +32,14 @@ pub enum Service {
     Steam,
     GogAchievements,
     SteamGuides,
+    AchievementLists,
     RetroArt,
     RetroInfo,
     Wikipedia,
 }
 
 impl Service {
-    pub const ALL: [Service; 18] = [
+    pub const ALL: [Service; 19] = [
         Service::Images,
         Service::Art,
         Service::Details,
@@ -54,6 +55,7 @@ impl Service {
         Service::Steam,
         Service::GogAchievements,
         Service::SteamGuides,
+        Service::AchievementLists,
         Service::RetroArt,
         Service::RetroInfo,
         Service::Wikipedia,
@@ -76,6 +78,7 @@ impl Service {
             Service::Steam => tr_str!("Jeux Steam possédés", "Owned Steam games"),
             Service::GogAchievements => tr_str!("Succès GOG", "GOG achievements"),
             Service::SteamGuides => tr_str!("Guides des succès Steam", "Steam achievement guides"),
+            Service::AchievementLists => tr_str!("Listes de succès", "Achievement lists"),
             Service::RetroArt => tr_str!("Jaquettes des jeux d'émulateur", "Emulated game covers"),
             Service::RetroInfo => tr_str!("Fiches des jeux d'émulateur", "Emulated game details"),
             Service::Wikipedia => tr_str!("Descriptions des jeux d'émulateur", "Emulated game descriptions"),
@@ -100,6 +103,7 @@ impl Service {
             Service::Steam => tr_str!("API Web de Steam (clé personnelle)", "Steam Web API (personal key)"),
             Service::GogAchievements => tr_str!("API gameplay de GOG", "GOG gameplay API"),
             Service::SteamGuides => tr_str!("API Web de Steam (clé personnelle)", "Steam Web API (personal key)"),
+            Service::AchievementLists => tr_str!("API publique de Steam", "Steam public API"),
             Service::RetroArt => tr_str!("libretro-thumbnails sur GitHub", "libretro-thumbnails on GitHub"),
             Service::RetroInfo => tr_str!("libretro-database sur GitHub", "libretro-database on GitHub"),
             Service::Wikipedia => tr_str!("Wikidata et Wikipédia", "Wikidata and Wikipedia"),
@@ -577,6 +581,7 @@ pub fn collect(app: &tauri::AppHandle) -> Result<(Diagnostic, Vec<String>), Stri
     .map(|(s, _)| s)
     .chain(crate::gog_achievements::get().filter(|g| g.busy()).map(|_| Service::GogAchievements))
     .chain(crate::achievement_guides::get().filter(|g| g.busy()).map(|_| Service::SteamGuides))
+    .chain(crate::achievement_lists::get().filter(|l| l.busy()).map(|_| Service::AchievementLists))
     .collect();
     let input = Inputs {
         version: app.package_info().version.to_string(),

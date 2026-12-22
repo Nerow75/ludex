@@ -51,7 +51,7 @@ const ICON_BASE: &str = "https://cdn.cloudflare.steamstatic.com/steamcommunity/p
 
 /// URL d'une icône : appid numérique et nom de fichier haché (lettres, chiffres, `.`, `_`, `-`),
 /// rien d'autre ne passe dans l'adresse.
-fn icon_url(appid: &str, file: &str) -> Option<String> {
+pub fn icon_url(appid: &str, file: &str) -> Option<String> {
     let file = file.trim();
     let safe = !file.is_empty()
         && file.len() <= 128
@@ -91,7 +91,7 @@ fn is_hidden(display: Option<&Kv>) -> bool {
 }
 
 /// Tous les succès du schéma, dans son ordre, avec la progression du compte.
-fn list(schema: &Kv, user: &Kv, appid: &str) -> Vec<Achievement> {
+fn list(schema: &Kv, user: &Kv, appid: &str, reveal: bool) -> Vec<Achievement> {
     let Some(stats) = schema.get(appid).and_then(|game| game.get("stats")) else { return Vec::new() };
     let cache = user.get("cache");
     let mut out = Vec::new();
@@ -122,7 +122,7 @@ fn list(schema: &Kv, user: &Kv, appid: &str) -> Vec<Achievement> {
             };
             let hidden = is_hidden(display);
             // Succès caché pas encore débloqué : rien qui le dévoile ne sort d'ici.
-            let secret = hidden && !unlocked;
+            let secret = hidden && !unlocked && !reveal;
             out.push(Achievement {
                 store: AchievementStore::Steam,
                 name: if secret { String::new() } else { text("name").unwrap_or_else(|| api_name.clone()) },
@@ -142,10 +142,10 @@ fn list(schema: &Kv, user: &Kv, appid: &str) -> Vec<Achievement> {
 
 /// Liste complète des succès d'un jeu pour un compte, lue à la demande. `None` : pas de succès,
 /// fichier absent ou illisible (même règle que `read` : sans progression, on ne dit pas « 0 »).
-pub fn details(stats_dir: &Path, account: u64, appid: &str) -> Option<Vec<Achievement>> {
+pub fn details(stats_dir: &Path, account: u64, appid: &str, reveal: bool) -> Option<Vec<Achievement>> {
     let schema = fs::read(stats_dir.join(format!("UserGameStatsSchema_{appid}.bin"))).ok()?;
     let user = fs::read(stats_dir.join(format!("UserGameStats_{account}_{appid}.bin"))).ok()?;
-    let all = list(&kvbin::parse(&schema)?, &kvbin::parse(&user)?, appid);
+    let all = list(&kvbin::parse(&schema)?, &kvbin::parse(&user)?, appid, reveal);
     (!all.is_empty()).then_some(all)
 }
 
@@ -191,7 +191,7 @@ fn progress(bits: &[(String, Vec<u32>)], user: &Kv) -> Option<Achievements> {
         }
     }
     unlock_times.sort_unstable();
-    Some(Achievements { store: AchievementStore::Steam, unlocked, total, last_unlocked: unlock_times.last().copied(), unlock_times })
+    Some(Achievements { store: AchievementStore::Steam, unlocked, total, last_unlocked: unlock_times.last().copied(), unlock_times, manual: Vec::new() })
 }
 
 /// Succès d'un jeu pour un compte. `None` : pas de succès, fichier absent ou illisible.
@@ -258,6 +258,7 @@ mod tests {
             total: 4,
             last_unlocked: Some(1_700_000_000),
             unlock_times: vec![1_600_000_000, 1_700_000_000],
+            manual: Vec::new(),
         }));
         // Aucun succès débloqué : 0 sur 4, sans date.
         let empty = Bytes::default().open("cache").i32("crc", 0).close().close().0;
@@ -334,9 +335,11 @@ mod tests {
         let _ = fs::remove_dir_all(&dir);
         fs::create_dir_all(&dir).unwrap();
         fs::write(dir.join("UserGameStatsSchema_440.bin"), &schema).unwrap();
-        assert_eq!(details(&dir, 5, "440"), None); // sans progression : inconnu
+        assert_eq!(details(&dir, 5, "440", false), None); // sans progression : inconnu
         fs::write(dir.join("UserGameStats_5_440.bin"), &user).unwrap();
-        let all = details(&dir, 5, "440").unwrap();
+        let all = details(&dir, 5, "440", false).unwrap();
+        let shown = details(&dir, 5, "440", true).unwrap();
+        assert_eq!((shown[1].name.as_str(), shown[1].unlocked), ("Secret", false));
         let _ = fs::remove_dir_all(&dir);
 
         assert_eq!(all.len(), 4);

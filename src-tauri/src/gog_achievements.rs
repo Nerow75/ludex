@@ -153,18 +153,23 @@ impl Cache {
             total: items.len() as u32,
             last_unlocked: unlock_times.last().copied(),
             unlock_times,
+            manual: Vec::new(),
         })
     }
 
     /// Liste complète, dans l'ordre de GOG, rareté comprise. Caché et pas encore débloqué : ni
     /// nom, ni description, ni icône (même règle que Steam).
     pub fn details(&self, product: u64) -> Option<Vec<Achievement>> {
+        self.list(product, false)
+    }
+
+    fn list(&self, product: u64, reveal: bool) -> Option<Vec<Achievement>> {
         let items = self.items(product)?;
         Some(
             items
                 .iter()
                 .map(|i| {
-                    let secret = !i.visible && !i.unlocked;
+                    let secret = !i.visible && !i.unlocked && !reveal;
                     Achievement {
                         store: AchievementStore::Gog,
                         api_name: i.key.clone(),
@@ -190,6 +195,11 @@ impl Cache {
             game.achievements = self.summary(product);
         }
     }
+}
+
+pub fn revealed(game: &Game, key: &str) -> Option<Achievement> {
+    let product = product_of(game)?;
+    get()?.with(|c| c.list(product, true))??.into_iter().find(|a| a.api_name == key)
 }
 
 /// Id de produit d'un jeu de la source GOG (numérique), sinon `None`.

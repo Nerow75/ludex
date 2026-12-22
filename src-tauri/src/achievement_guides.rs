@@ -21,6 +21,7 @@ const API_BASE: &str = "https://api.steampowered.com";
 const GUIDE_PAGE: &str = "https://steamcommunity.com/sharedfiles/filedetails/";
 const COMMUNITY_APP: &str = "https://steamcommunity.com/app/";
 const VIDEO_SEARCH: &str = "https://www.youtube.com/results";
+const WEB_SEARCH: &str = "https://duckduckgo.com/";
 const ALL_GUIDES: &str = "10";
 const RANKED_BY_VOTE: &str = "0";
 const ACHIEVEMENTS_TAG: &str = "Achievements";
@@ -136,7 +137,7 @@ pub fn parse_players(text: &str, asked: &HashSet<u64>) -> HashMap<u64, String> {
         .collect()
 }
 
-fn failure(e: ureq::Error) -> Failure {
+pub fn failure(e: ureq::Error) -> Failure {
     match e {
         ureq::Error::Status(401 | 403, _) => Failure::Refused,
         ureq::Error::Status(code, _) => Failure::Status(code),
@@ -144,7 +145,7 @@ fn failure(e: ureq::Error) -> Failure {
     }
 }
 
-fn agent() -> ureq::Agent {
+pub fn agent() -> ureq::Agent {
     ureq::AgentBuilder::new()
         .timeout_connect(Duration::from_secs(15))
         .timeout_read(Duration::from_secs(30))
@@ -153,7 +154,7 @@ fn agent() -> ureq::Agent {
         .build()
 }
 
-fn body(response: ureq::Response) -> Result<String, Failure> {
+pub fn body(response: ureq::Response) -> Result<String, Failure> {
     if response.status() != 200 {
         return Err(Failure::Status(response.status()));
     }
@@ -376,6 +377,31 @@ pub async fn open_achievement_guide(app: AppHandle, id: String, guide: String) -
 pub enum HelpTarget {
     Guides,
     Video,
+    Psthc,
+    PsnProfiles,
+    PowerPyx,
+    TrueAchievements,
+    RetroAchievements,
+}
+
+impl HelpTarget {
+    fn trophy_site(self) -> Option<&'static str> {
+        match self {
+            HelpTarget::Guides | HelpTarget::Video => None,
+            HelpTarget::Psthc => Some("psthc.fr"),
+            HelpTarget::PsnProfiles => Some("psnprofiles.com"),
+            HelpTarget::PowerPyx => Some("powerpyx.com"),
+            HelpTarget::TrueAchievements => Some("trueachievements.com"),
+            HelpTarget::RetroAchievements => Some("retroachievements.org"),
+        }
+    }
+}
+
+fn web_search(site: &str, title: &str, achievement: Option<&str>) -> Option<String> {
+    let query = [Some(title), achievement].into_iter().flatten().collect::<Vec<_>>().join(" ");
+    let mut url = url::Url::parse(WEB_SEARCH).ok()?;
+    url.query_pairs_mut().append_pair("q", &format!("site:{site} {query}"));
+    Some(url.into())
 }
 
 pub fn help_url(target: HelpTarget, appid: Option<u32>, title: &str, achievement: Option<&str>) -> Option<String> {
@@ -397,16 +423,12 @@ pub fn help_url(target: HelpTarget, appid: Option<u32>, title: &str, achievement
             url.query_pairs_mut().append_pair("search_query", &query);
             Some(url.into())
         }
+        site => web_search(site.trophy_site()?, title, achievement),
     }
 }
 
 pub fn api_name_ok(raw: &str) -> bool {
     !raw.is_empty() && raw.len() <= MAX_API_NAME && !raw.chars().any(char::is_control)
-}
-
-fn achievements_of(state: &AppState, game: &Game) -> Result<Vec<Achievement>, String> {
-    let steam = crate::library::SteamStats::locate();
-    Ok(crate::showcase::details_of(game, steam.as_ref(), &*lock(&state.global)?).unwrap_or_default())
 }
 
 pub fn searchable_name(list: &[Achievement], api: &str) -> Result<Option<String>, String> {
@@ -415,12 +437,13 @@ pub fn searchable_name(list: &[Achievement], api: &str) -> Result<Option<String>
 }
 
 #[tauri::command]
-pub async fn open_achievement_help(app: AppHandle, id: String, target: HelpTarget, achievement: Option<String>) -> Result<(), String> {
+pub async fn open_achievement_help(app: AppHandle, id: String, target: HelpTarget, achievement: Option<String>, revealed: bool) -> Result<(), String> {
     blocking(move || {
         let state = app.state::<AppState>();
         let game = crate::find_game(&state, &id)?;
         let name = match achievement.as_deref() {
-            Some(api) if api_name_ok(api) => searchable_name(&achievements_of(&state, &game)?, api)?,
+            Some(api) if api_name_ok(api) && revealed => Some(crate::achievement_marks::revealed(&state, &game, api)?.name),
+            Some(api) if api_name_ok(api) => searchable_name(&crate::achievement_marks::list_of(&state, &game)?, api)?,
             Some(_) => return Err(tr!("Ce succès n'est pas dans la liste de ce jeu.", "This achievement isn't in this game's list.")),
             None => None,
         };
@@ -456,7 +479,7 @@ pub async fn achievement_todo(app: AppHandle, id: String) -> Result<Vec<String>,
         if known.is_empty() {
             return Ok(known);
         }
-        let list = achievements_of(&state, &game)?;
+        let list = crate::achievement_marks::list_of(&state, &game)?;
         if list.is_empty() {
             return Ok(known);
         }
@@ -470,7 +493,7 @@ pub async fn set_achievement_todo(app: AppHandle, id: String, achievement: Strin
     blocking(move || {
         let state = app.state::<AppState>();
         let game = crate::find_game(&state, &id)?;
-        let list = achievements_of(&state, &game)?;
+        let list = crate::achievement_marks::list_of(&state, &game)?;
         let missing = || tr!("Ce succès n'est pas dans la liste de ce jeu.", "This achievement isn't in this game's list.");
         if !api_name_ok(&achievement) {
             return Err(missing());
@@ -659,6 +682,16 @@ mod tests {
             Some("https://www.youtube.com/results?search_query=Hades+Fin+%231+achievement")
         );
         assert_eq!(help_url(HelpTarget::Video, Some(1), "Hades", None).as_deref(), Some("https://www.youtube.com/results?search_query=Hades+100%25+achievement+guide"));
+    }
+
+    #[test]
+    fn cherche_sur_les_sites_de_trophees_sans_lire_leurs_pages() {
+        assert_eq!(help_url(HelpTarget::Psthc, None, "Hades", None).as_deref(), Some("https://duckduckgo.com/?q=site%3Apsthc.fr+Hades"));
+        assert_eq!(help_url(HelpTarget::PsnProfiles, Some(1), "Hades", Some("Fin & co")).as_deref(), Some("https://duckduckgo.com/?q=site%3Apsnprofiles.com+Hades+Fin+%26+co"));
+        for (key, site) in [("psthc", "psthc.fr"), ("psnProfiles", "psnprofiles.com"), ("powerPyx", "powerpyx.com"), ("trueAchievements", "trueachievements.com"), ("retroAchievements", "retroachievements.org")] {
+            let target: HelpTarget = serde_json::from_value(serde_json::json!(key)).unwrap();
+            assert_eq!(target.trophy_site(), Some(site));
+        }
         assert!(serde_json::from_str::<HelpTarget>(r#""video""#).is_ok());
         assert!(serde_json::from_str::<HelpTarget>(r#""https://evil.example""#).is_err());
     }

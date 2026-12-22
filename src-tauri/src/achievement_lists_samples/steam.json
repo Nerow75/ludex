@@ -1,0 +1,8 @@
+{"response":{"achievements":[
+{"internal_name":"AchFirstEscape","localized_name":"Hors des Enfers","localized_desc":"S'échapper des Enfers pour la première fois","icon":"0a1b2c3d4e5f60718293a4b5c6d7e8f901234567.jpg","icon_gray":"1a1b2c3d4e5f60718293a4b5c6d7e8f901234567.jpg","hidden":false,"player_percent_unlocked":"38.4"},
+{"internal_name":"AchSecret","localized_name":"  Un  secret ","localized_desc":"Choisir la fin secrète","icon":"2a1b2c3d4e5f60718293a4b5c6d7e8f901234567.jpg","icon_gray":"../x.jpg","hidden":true,"player_percent_unlocked":3.1},
+{"internal_name":"AchFirstEscape","localized_name":"Doublon"},
+{"internal_name":"","localized_name":"Sans clé"},
+{"internal_name":"ludex:objectif","localized_name":"Clé réservée"},
+{"internal_name":"AchBare","player_percent_unlocked":"140"}
+]}}

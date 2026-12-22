@@ -445,6 +445,18 @@ fn sanitize(mut data: UserData) -> UserData {
         .map(|(id, list)| (id, crate::store::clean_todo(&list)))
         .filter(|(_, list)| !list.is_empty())
         .collect();
+    data.achievement_marks = std::mem::take(&mut data.achievement_marks)
+        .into_iter()
+        .filter(|(id, _)| valid_id(id))
+        .map(|(id, marks)| (id, crate::achievement_marks::clean_marks(marks)))
+        .filter(|(_, marks)| !marks.is_empty())
+        .collect();
+    data.achievement_goals = std::mem::take(&mut data.achievement_goals)
+        .into_iter()
+        .filter(|(id, _)| valid_id(id))
+        .map(|(id, goals)| (id, crate::achievement_marks::clean_goals(&goals)))
+        .filter(|(_, goals)| !goals.is_empty())
+        .collect();
     data.versions = std::mem::take(&mut data.versions)
         .into_iter()
         .filter(|(id, _)| valid_id(id))
@@ -583,6 +595,14 @@ pub fn combine(current: &UserData, incoming: UserData, mode: Mode, seed: u64) ->
                 let mine = out.achievement_todo.entry(id).or_default();
                 mine.extend(list);
                 *mine = crate::store::clean_todo(mine);
+            }
+            for (id, marks) in incoming.achievement_marks {
+                crate::achievement_marks::merge_marks(out.achievement_marks.entry(id).or_default(), marks);
+            }
+            for (id, goals) in incoming.achievement_goals {
+                let mine = out.achievement_goals.entry(id).or_default();
+                mine.extend(goals);
+                *mine = crate::achievement_marks::clean_goals(mine);
             }
             for (id, art) in incoming.covers {
                 let mine: &mut CustomArt = out.covers.entry(id).or_default();
@@ -1240,6 +1260,26 @@ mod tests {
         let merged = combine(&here, there.clone(), Mode::Merge, 0);
         assert_eq!((&merged.versions["steam:1"], &merged.versions["epic:a"]), (&separate, &preferred));
         assert_eq!(combine(&here, there.clone(), Mode::Replace, 0).versions, there.versions);
+    }
+
+    #[test]
+    fn achievement_marks_and_goals_follow_the_export() {
+        use crate::achievement_marks::{Goal, Mark, Marks};
+        let mark = |done_at, note: Option<&str>| Mark { done_at, note: note.map(str::to_string), missable: false };
+        let goal = |name| Goal::new(name).unwrap();
+        let mut here = UserData::default();
+        here.set_achievement_marks("epic:a", Marks::from([("BOSS".into(), mark(None, Some("ma note")))]));
+        here.set_achievement_goals("epic:a", vec![goal("Tout finir")]);
+        let mut there = UserData::default();
+        there.set_achievement_marks("epic:a", Marks::from([("BOSS".into(), mark(Some(7), Some("autre")))]));
+        there.set_achievement_marks("bad\n", Marks::from([("BOSS".into(), mark(Some(7), None))]));
+        there.set_achievement_goals("epic:a", vec![goal("tout finir"), goal("Sans mourir")]);
+        let there = sanitize(there);
+        assert_eq!(there.achievement_marks.len(), 1);
+        let merged = combine(&here, there.clone(), Mode::Merge, 0);
+        assert_eq!(merged.achievement_marks["epic:a"]["BOSS"], mark(Some(7), Some("ma note")));
+        assert_eq!(merged.achievement_goals["epic:a"], vec![goal("Tout finir"), goal("Sans mourir")]);
+        assert_eq!(combine(&here, there.clone(), Mode::Replace, 0).achievement_marks, there.achievement_marks);
     }
 
     #[test]

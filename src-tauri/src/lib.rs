@@ -3,6 +3,8 @@ extern crate ludex_tr;
 
 mod i18n;
 mod achievement_guides;
+mod achievement_lists;
+mod achievement_marks;
 mod art;
 mod builds;
 mod collections;
@@ -1528,6 +1530,7 @@ fn store(state: &AppState, result: &mut ScanResult) -> Result<watch::Changes, St
     }
     // Succès GOG déjà lus par le compte GOG (aucune requête ici).
     gog_achievements::apply(&mut result.games);
+    achievement_marks::apply(&mut result.games, &*lock(&state.data)?);
     let mut games = lock(&state.games)?;
     let changes = watch::changes(&games, &result.games);
     *games = result.games.clone();
@@ -1762,7 +1765,12 @@ async fn game_achievements(app: AppHandle, id: String) -> Result<Vec<library::Ac
             gog_achievements::refresh_game(&app, &id);
         }
         let game = find_game(&state, &id)?;
-        let Some(store) = game.achievements.as_ref().map(|a| a.store) else { return Ok(Vec::new()) };
+        let store = game.achievements.as_ref().map_or(library::AchievementStore::Manual, |a| a.store);
+        if store == library::AchievementStore::Manual {
+            let mut list = achievement_marks::read_list(&app, &state, &game)?;
+            showcase::sort_for_display(&mut list);
+            return Ok(list);
+        }
         // Steam : une seule requête des pourcentages, demandée en ouvrant la liste, utile aussi sans
         // succès débloqué (les plus faciles en tête).
         if store == library::AchievementStore::Steam
@@ -3179,6 +3187,7 @@ pub fn run() {
             app.manage(steam_owned::SteamOwned::new(&app.state::<AppState>().data_dir));
             gog_achievements::init(&app.state::<AppState>().data_dir);
             achievement_guides::init(&app.state::<AppState>().data_dir);
+            achievement_lists::init(&app.state::<AppState>().data_dir);
             // Déplacement de jeux : dossiers de travail restés d'un lancement précédent supprimés.
             let mover = game_move::Mover::new(&app.state::<AppState>().data_dir);
             mover.clean_leftovers();
@@ -3306,6 +3315,13 @@ pub fn run() {
             achievement_guides::open_achievement_help,
             achievement_guides::achievement_todo,
             achievement_guides::set_achievement_todo,
+            achievement_marks::achievement_marks,
+            achievement_marks::set_achievement_done,
+            achievement_marks::set_achievement_note,
+            achievement_marks::set_achievement_missable,
+            achievement_marks::reveal_achievement,
+            achievement_marks::add_achievement_goal,
+            achievement_marks::remove_achievement_goal,
             game_requirements,
             game_news,
             open_news,

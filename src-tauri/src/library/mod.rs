@@ -288,10 +288,11 @@ pub enum AchievementStore {
     #[default]
     Steam,
     Gog,
+    Manual,
 }
 
 /// Progression des succès d'un jeu, lue chez le launcher.
-#[derive(Clone, Debug, Default, Serialize, PartialEq, Eq)]
+#[derive(Clone, Debug, Default, Serialize, PartialEq)]
 #[serde(rename_all = "camelCase")]
 pub struct Achievements {
     pub store: AchievementStore,
@@ -303,6 +304,8 @@ pub struct Achievements {
     /// Jamais envoyé au front : il n'a besoin que des compteurs.
     #[serde(skip)]
     pub unlock_times: Vec<u64>,
+    #[serde(skip)]
+    pub manual: Vec<Achievement>,
 }
 
 /// Fichiers image locaux d'un jeu. Jamais envoyés au front : il ne voit qu'une URL `ludex`.
@@ -545,7 +548,7 @@ pub fn executables(dir: &std::path::Path) -> Vec<PathBuf> {
 pub use local::set_installing;
 pub use local::{is_library_name, is_move_leftover, MOVE_SUFFIXES, NOT_GAME_DIR};
 
-pub use achievements::Achievement;
+pub use achievements::{icon_url as steam_achievement_icon, Achievement};
 
 /// Lecture à la demande du détail des succès Steam de ce PC (jamais pendant le scan).
 pub struct SteamStats {
@@ -561,7 +564,11 @@ impl SteamStats {
 
     /// Tous les succès d'un jeu Steam (appid), dans l'ordre du schéma, sans pourcentage mondial.
     pub fn details(&self, appid: &str) -> Option<Vec<Achievement>> {
-        achievements::details(&self.dir, self.account, appid)
+        achievements::details(&self.dir, self.account, appid, false)
+    }
+
+    pub fn revealed(&self, appid: &str, api_name: &str) -> Option<Achievement> {
+        achievements::details(&self.dir, self.account, appid, true)?.into_iter().find(|a| a.api_name == api_name)
     }
 }
 
