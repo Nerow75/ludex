@@ -723,6 +723,10 @@ kbd {
   /* Launcher retiré aussi : seulement si la colonne Genres l'est (même ordre que le gabarit). */
   .lib-list .lc--plat { display: none; }
 }
+@container (max-width: 880px) {
+  .lib-list :is(.lhead, .lrow__hit) { --lcols: 32px minmax(160px, 1fr) 72px 96px 120px 88px 80px; }
+  .lib-list .lc--num:nth-child(9) { display: none; }
+}
 @container (max-width: 760px) {
   .lib-list :is(.lhead, .lrow__hit) { --lcols: 32px minmax(140px, 1fr) 96px 120px; }
   .lib-list .lc--year, .lib-list .lc--num:nth-child(n + 8) { display: none; }
