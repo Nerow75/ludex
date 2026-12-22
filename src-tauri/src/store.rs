@@ -425,7 +425,11 @@ impl UserData {
             && self.collections.is_empty()
             && self.wishlist.is_empty()
             && self.moved_ids.is_empty()
-            && self.versions.is_empty())
+            && self.versions.is_empty()
+            && self.launch_args.is_empty()
+            && self.achievement_todo.is_empty()
+            && self.achievement_marks.is_empty()
+            && self.achievement_goals.is_empty())
     }
 
     pub fn set_favorite(&mut self, id: &str, value: bool) {
@@ -703,6 +707,7 @@ impl UserData {
             || self.achievement_todo.contains_key(id)
             || self.achievement_marks.contains_key(id)
             || self.achievement_goals.contains_key(id)
+            || self.versions.contains_key(id)
             || self.collections.iter().any(|c| c.games.iter().any(|g| g == id))
     }
 
@@ -781,6 +786,25 @@ mod tests {
         let mut names: Vec<String> = fs::read_dir(dir).unwrap().flatten().map(|e| e.file_name().to_string_lossy().into_owned()).collect();
         names.sort();
         names
+    }
+
+    #[test]
+    fn every_field_kept_by_game_counts_as_content() {
+        assert!(!UserData::default().has_content());
+        let goal = crate::achievement_marks::Goal::new("Finir sans mourir").unwrap();
+        for (field, value) in [
+            ("favorites", serde_json::json!(["steam:1"])),
+            ("playtime", serde_json::json!({ "steam:1": 60 })),
+            ("launchArgs", serde_json::json!({ "steam:1": "-windowed" })),
+            ("achievementTodo", serde_json::json!({ "steam:1": ["ACH_1"] })),
+            ("achievementMarks", serde_json::json!({ "steam:1": { "ACH_1": { "doneAt": 5 } } })),
+            ("achievementGoals", serde_json::json!({ "steam:1": [goal] })),
+            ("versions", serde_json::json!({ "steam:1": { "separate": true } })),
+        ] {
+            let data: UserData = serde_json::from_value(serde_json::json!({ field: value })).unwrap();
+            assert!(data.has_content(), "{field}");
+            assert!(data.knows("steam:1"), "{field}");
+        }
     }
 
     #[test]
