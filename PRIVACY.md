@@ -131,7 +131,7 @@ Ces adresses sont construites par Ludex à partir d'un numéro Steam ou d'un nom
 
 - Ton nom d'utilisateur Windows, tes chemins de dossiers, le nom de ton PC.
 - Ton identifiant de compte Steam (lu sur le disque pour trouver ton temps de jeu), sauf à `api.steampowered.com` si tu enregistres une clé Web API Steam.
-- Ton temps de jeu, ton historique, tes favoris, statuts, notes, collections, options de lancement.
+- Ton temps de jeu, ton historique, tes favoris, statuts, notes, avis, collections, options de lancement.
 - Le contenu de tes fichiers, de tes sauvegardes ou de tes captures.
 
 ## Ce qui part seulement si tu le fais
@@ -144,6 +144,7 @@ Ces adresses sont construites par Ludex à partir d'un numéro Steam ou d'un nom
 - **Export des données** : une archive `.zip` écrite là où tu le choisis, jamais envoyée.
 - **Carte joueur** (section « Amis ») : un fichier `.json` écrit là où tu le choisis, que tu envoies toi-même à un ami ; Ludex ne l'envoie jamais. Il contient le pseudo que tu tapes, un numéro tiré au hasard pour reconnaître tes cartes suivantes, la date et tes jeux installés (titre, launcher, numéro Steam) avec, selon tes choix, temps de jeu, statuts et favoris, nombre de succès. Jamais les jeux masqués, tes dossiers ni tes notes perso ; les jeux sans launcher et d'émulateur seulement si tu le demandes. Les cartes de tes amis restent sur ton PC.
 - **Statut Discord** (désactivé par défaut) : s'il est activé, Ludex parle au client Discord de ton PC par un canal local ; c'est Discord qui affiche alors à tes amis le titre du jeu, son launcher ou sa console, l'heure de début et sa jaquette publique (ou seulement « En jeu » si tu masques le nom), que le jeu soit lancé depuis Ludex ou ailleurs pendant que Ludex tourne. Un jeu masqué dans Ludex n'est jamais montré, et tes images perso ne sont jamais transmises : Discord reçoit seulement l'adresse publique d'une image (Steam, Microsoft Store ou libretro-thumbnails, et le logo de Ludex sur GitHub) et la charge lui-même. Ludex ne contacte pas les serveurs de Discord.
+- **Image de ton avis** : dessinée sur ton PC, puis copiée ou enregistrée là où tu le choisis. « Ouvrir Instagram » ouvre seulement `www.instagram.com` dans ton navigateur : Ludex n'envoie ni l'image ni ton avis.
 
 ## Installeur
 

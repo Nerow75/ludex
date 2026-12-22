@@ -257,6 +257,7 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 ### Champs
 - **Recherche** (`.search`) : 56 px, rayon l, filet qui passe à `--lx-focus` au focus.
 - **Champ sur place** (`.inline-input`) : 32 px, fond `--lx-bg`, rayon s ; Entrée valide, Échap annule et rend le focus.
+- **Réglette** (`.slider`) : piste de 4 px remplie à l'accent jusqu'à `--slider-fill`, curseur de 16 px sur `--lx-text` ; curseur gris tant que rien n'est choisi.
 
 ### Cartes et jaquettes
 - **Jaquette** (`.card`, `.cover`) : 2:3, rayon s, contour au survol `--lx-border`, au focus `--lx-focus`, sélection `--lx-ambient`. Jouer apparaît au survol en bas à droite. Rien d'autre qu'une coupe à 100 % ne se pose sur l'image en bas : l'avancement se lit sous le titre.
@@ -284,7 +285,7 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 
 ### Menus, toasts, états
 - **Menu contextuel** (`.cmenu`) : surface levée, filet, rayon m, `--lx-elev-2` ; entrées 32 px à rayon `inner`.
-- **Dialogue** (`.report`) : voile du fond à 72 %, boîte de 600 px au plus sur `--lx-surface`, filet, rayon l, `--lx-elev-3` ; titre 18 px et fermeture en haut, un seul bouton d'accent.
+- **Dialogue** (`.report`) : voile du fond à 72 %, boîte de 600 px au plus (960 px pour « Noter ») sur `--lx-surface`, filet, rayon l, `--lx-elev-3` ; titre 18 px et fermeture en haut, un seul bouton d'accent.
 - **Toast** (`.toast`) : surface levée, rayon m, `--lx-elev-2` ; action « Annuler » en texte d'accent.
 - **Vide** (`.empty`) : icône dans un carré de 40 px, titre 22 px, texte doux, actions secondaires.
 - **Chargement** (`.sk`) : reflet entre surface et surface levée, même forme que le contenu attendu.

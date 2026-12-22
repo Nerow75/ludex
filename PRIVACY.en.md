@@ -131,7 +131,7 @@ These addresses are built by Ludex from a Steam number or an image name; Ludex d
 
 - Your Windows user name, your folder paths, your PC's name.
 - Your Steam account identifier (read from disk to find your playtime), except to `api.steampowered.com` if you save a Steam Web API key.
-- Your playtime, history, favorites, statuses, notes, collections, launch options.
+- Your playtime, history, favorites, statuses, notes, reviews, collections, launch options.
 - The contents of your files, saves or screenshots.
 
 ## Only sent if you do it
@@ -144,6 +144,7 @@ These addresses are built by Ludex from a Steam number or an image name; Ludex d
 - **Data export**: a `.zip` archive written where you choose, never sent.
 - **Player card** ("Friends" section): a `.json` file written where you choose, which you send to a friend yourself; Ludex never sends it. It holds the nickname you type, a random number used to recognize your next cards, the date and your installed games (title, launcher, Steam number) with, depending on your choices, playtime, statuses and favorites, achievement counts. Never hidden games, your folders or your personal notes; games without a launcher and emulated games only if you ask for it. Your friends' cards stay on your PC.
 - **Discord status** (off by default): when on, Ludex talks to the Discord client on your PC through a local channel; Discord then shows your friends the game title, its launcher or console, the start time and its public cover (or just "In game" if you hide the name), whether the game was started from Ludex or elsewhere while Ludex is running. A game hidden in Ludex is never shown, and your own images are never passed on: Discord only gets the public address of an image (Steam, Microsoft Store or libretro-thumbnails, and the Ludex logo on GitHub) and loads it itself. Ludex doesn't contact Discord's servers.
+- **Image of your review**: drawn on your PC, then copied or saved where you choose. "Open Instagram" only opens `www.instagram.com` in your browser: Ludex sends neither the image nor your review.
 
 ## Installer
 
