@@ -5,7 +5,7 @@ import { t } from "../lib/i18n";
 import { linkCandidates, platformsLabel, versionLabel } from "../lib/versions";
 import { Cover } from "./Cover";
 import { LauncherIcon } from "./LauncherIcon";
-import { CloseIcon, PlusIcon } from "./Icons";
+import { PlusIcon } from "./Icons";
 import { markFocus, restoreFocus } from "./focus";
 
 interface SwitchProps {
@@ -71,13 +71,13 @@ export function VersionsPanel({ game, cards, linking, onLinking, onSeparate, onL
                 </span>
                 <button
                   type="button"
-                  className="btn-icon btn-icon--small"
+                  className="fiche__link"
                   data-nav
                   aria-label={text.separate(label)}
                   title={text.separateTitle}
                   onClick={() => onSeparate(game, v.id)}
                 >
-                  <CloseIcon />
+                  {text.separateShort}
                 </button>
               </li>
             );

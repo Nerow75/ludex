@@ -65,6 +65,7 @@ export default {
     choose: "Version à lancer",
     chooseTitle: (version: string) => `Montrer et lancer la version ${version}`,
     separate: (version: string) => `Séparer la version ${version}`,
+    separateShort: "Séparer",
     separateTitle: "Séparer : cette version retrouve sa propre carte",
     link: "Regrouper avec un autre jeu",
     search: (title: string) => `Jeu à regrouper avec ${title}`,

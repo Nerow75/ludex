@@ -66,6 +66,7 @@ export default {
     choose: "Version to launch",
     chooseTitle: (version: string) => `Show and launch the ${version} version`,
     separate: (version: string) => `Separate the ${version} version`,
+    separateShort: "Separate",
     separateTitle: "Separate: this version gets its own card back",
     link: "Group with another game",
     search: (title: string) => `Game to group with ${title}`,
