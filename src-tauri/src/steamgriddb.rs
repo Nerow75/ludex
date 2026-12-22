@@ -138,7 +138,7 @@ pub fn images(agent: &ureq::Agent, key: &GridDbKey, title: &str, kind: Kind) -> 
     let result = images_at(agent, API, key, title, kind);
     match &result {
         Ok(_) | Err(Failure::Missing) => diagnostic::ok(diagnostic::Service::GridDb),
-        Err(e) => diagnostic::failed(diagnostic::Service::GridDb, &e.message()),
+        Err(e) => diagnostic::failed(diagnostic::Service::GridDb, e.message()),
     }
     match result {
         Err(Failure::Missing) => Ok((None, Vec::new())),
