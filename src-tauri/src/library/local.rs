@@ -309,8 +309,15 @@ pub(super) fn ranked_exes(dir: &Path) -> Vec<PathBuf> {
             }
         }
     }
+    let paths: HashSet<PathBuf> = found.iter().map(|(_, path)| path.with_extension("").into_os_string().to_ascii_lowercase().into()).collect();
+    found.retain(|(_, path)| battleye_target(path).is_none_or(|game| paths.contains(&game)));
     found.sort_by(|a, b| b.0.cmp(&a.0).then_with(|| a.1.cmp(&b.1)));
     found.into_iter().map(|(_, path)| path).collect()
+}
+
+fn battleye_target(exe: &Path) -> Option<PathBuf> {
+    let path = exe.with_extension("").to_str()?.to_ascii_lowercase();
+    path.strip_suffix("_be").map(PathBuf::from)
 }
 
 /// « CrusaderKing » → « Crusader King », « Bus_Simulator-21 » → « Bus Simulator 21 », « PokeMMO » reste entier.
@@ -334,8 +341,21 @@ pub fn pretty_folder(name: &str) -> String {
     out.trim().to_string()
 }
 
-/// Nom du produit dans les informations de version de l'exécutable, s'il est parlant.
 pub fn product_name(exe: &Path) -> Option<String> {
+    let stem = compact(exe.file_stem()?.to_str()?);
+    declared_names(exe).into_iter().find(|name| compact(name) != stem)
+}
+
+fn same_name_as_folder(names: Vec<String>, folder: &str) -> Option<String> {
+    let folder = compact(folder);
+    names.into_iter().find(|name| compact(name) == folder)
+}
+
+fn declared_names(exe: &Path) -> Vec<String> {
+    version_names(exe).unwrap_or_default()
+}
+
+fn version_names(exe: &Path) -> Option<Vec<String>> {
     #[cfg(windows)]
     {
         use pelite::{FileMap, PeFile};
@@ -344,16 +364,16 @@ pub fn product_name(exe: &Path) -> Option<String> {
         let info = file.resources().ok()?.version_info().ok()?;
         let lang = *info.translation().first()?;
         const GENERIC: &[&str] = &["unrealengine", "unrealgame", "bootstrappackagedgame", "unityplayer", "unity", "game", "launcher", "application", "myproject", "newunityproject", "godotengine", "nwjs", "rgssplayer", "electron"];
-        let stem = compact(exe.file_stem()?.to_str()?);
-        ["ProductName", "FileDescription"]
+        let names = ["ProductName", "FileDescription"]
             .into_iter()
             .filter_map(|key| info.value(lang, key))
             .map(|v| v.trim().trim_end_matches('\0').trim().to_string())
-            .find(|v| {
-                let c = compact(v.strip_suffix(".exe").unwrap_or(v));
-                // Un nom égal à celui du fichier (« USF7 ») n'apprend rien : le dossier dira mieux.
-                !v.is_empty() && v.len() <= 60 && !GENERIC.contains(&c.as_str()) && !c.contains("battleye") && c != stem
+            .filter(|v| {
+                let c = compact(v);
+                !v.is_empty() && v.len() <= 60 && !v.to_lowercase().ends_with(".exe") && !GENERIC.contains(&c.as_str()) && !c.contains("battleye")
             })
+            .collect();
+        Some(names)
     }
     #[cfg(not(windows))]
     {
@@ -420,6 +440,29 @@ pub(super) fn fallback_title(folder: &str, exe: &Path) -> String {
     if compact(stem).len() > compact(folder).len() { pretty_folder(stem) } else { pretty_folder(folder) }
 }
 
+fn launcher_settings_title(dir: &Path) -> Option<String> {
+    const MAX_SETTINGS: u64 = 1024 * 1024;
+    let file = dir.join("launcher").join("launcher-settings.json");
+    if file.metadata().ok()?.len() > MAX_SETTINGS {
+        return None;
+    }
+    let text = fs::read_to_string(file).ok()?;
+    let settings: serde_json::Value = serde_json::from_str(text.trim_start_matches('\u{feff}')).ok()?;
+    super::manual::clean_title(settings.get("displayName")?.as_str()?)
+}
+
+fn own_folder(dir: &Path, exe: &Path) -> Option<String> {
+    if has_exe(dir) {
+        return None;
+    }
+    let own = super::manual::game_dir(exe);
+    let name = own.file_name()?.to_str()?;
+    let split = versions::split(name);
+    let (inner, outer) = (compact(name), compact(dir.file_name()?.to_str()?));
+    let related = inner.len() >= 4 && (outer.contains(&inner) || inner.contains(&outer));
+    (own.parent() == Some(dir) && related && !split.sure && !split.base.is_empty()).then(|| name.to_string())
+}
+
 pub(super) fn build_in(dir: &Path, chosen: bool) -> Option<Game> {
     let versions = folders::versions_in(dir);
     let exe = match versions.first() {
@@ -434,10 +477,16 @@ pub(super) fn build_in(dir: &Path, chosen: bool) -> Option<Game> {
         (true, false) if name.sure => name.base.as_str(),
         _ => folder,
     };
-    let title = product_name(&exe).unwrap_or_else(|| fallback_title(shown, &exe));
+    let title = product_name(&exe)
+        .or_else(|| launcher_settings_title(dir))
+        .or_else(|| same_name_as_folder(declared_names(&exe), shown))
+        .unwrap_or_else(|| {
+            let own = own_folder(dir, &exe).filter(|_| versions.is_empty());
+            fallback_title(own.as_deref().unwrap_or(shown), &exe)
+        });
     let names = [compact(&title), compact(exe.file_stem().and_then(|s| s.to_str()).unwrap_or(""))];
     if names.iter().any(|n| LAUNCHER_APPS.contains(&n.as_str())) {
-        return None; // un launcher installé dans le dossier des jeux n'est pas un jeu
+        return None;
     }
     let id = match dir.parent().filter(|_| chosen) {
         Some(library) => folders::versioned_id(library, dir),
@@ -606,7 +655,9 @@ mod tests {
     use super::*;
 
     fn tree(files: &[&str]) -> PathBuf {
-        let root = std::env::temp_dir().join(format!("ludex-local-{}-{}", std::process::id(), files.len()));
+        static NEXT: std::sync::atomic::AtomicUsize = std::sync::atomic::AtomicUsize::new(0);
+        let number = NEXT.fetch_add(1, std::sync::atomic::Ordering::Relaxed);
+        let root = std::env::temp_dir().join(format!("ludex-local-{}-{number}", std::process::id()));
         let _ = fs::remove_dir_all(&root);
         for f in files {
             let path = root.join(f);
@@ -635,6 +686,39 @@ mod tests {
     fn prefers_the_normal_exe_over_battleye() {
         let root = tree(&[r"EFT\EscapeFromTarkov.exe", r"EFT\EscapeFromTarkov_BE.exe", r"EFT\UnityCrashHandler64.exe"]);
         assert!(main_exe(&root.join("EFT")).unwrap().ends_with("EscapeFromTarkov.exe"));
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn a_battleye_launcher_alone_is_not_a_game() {
+        let root = tree(&[r"EFT\EscapeFromTarkov_BE.exe", r"EFT\UnityCrashHandler64.exe", r"EFT\NLog\NLog.dll", r"EFT\Logs\a.log"]);
+        assert_eq!(main_exe(&root.join("EFT")), None);
+        assert!(build_in(&root.join("EFT"), false).is_none());
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn titles_come_from_the_best_source() {
+        let root = tree(&[
+            r"CrusaderKing\binaries\ck3.exe",
+            r"CrusaderKing\launcher\launcher-settings.json",
+            r"Aassassins_Creed_Unity\Assassin's Creed Unity\ACU.exe",
+            r"Schedule\game\Schedule I.exe",
+            r"MonJeu\MonJeu 1.2.0\bin\mj.exe",
+            r"Autre\Outil Divers\zz.exe",
+        ]);
+        let settings = root.join(r"CrusaderKing\launcher\launcher-settings.json");
+        let title = |folder: &str| build_in(&root.join(folder), false).unwrap().title;
+        fs::write(&settings, r#"{"gameId":"ck3","displayName":"Crusader Kings III"}"#).unwrap();
+        assert_eq!(title("CrusaderKing"), "Crusader Kings III");
+        fs::write(&settings, r#"{"displayName":3}"#).unwrap();
+        assert_eq!(title("CrusaderKing"), "Crusader King");
+        assert_eq!(title("Aassassins_Creed_Unity"), "Assassin's Creed Unity");
+        assert_eq!(title("Schedule"), "Schedule I");
+        assert_eq!(title("MonJeu"), "Mon Jeu");
+        assert_eq!(title("Autre"), "Autre");
+        assert_eq!(same_name_as_folder(vec!["Bansight".into()], "BanSight").as_deref(), Some("Bansight"));
+        assert_eq!(same_name_as_folder(vec!["USF7".into()], "XDefiant"), None);
         let _ = fs::remove_dir_all(&root);
     }
 
