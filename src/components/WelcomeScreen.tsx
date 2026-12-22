@@ -7,10 +7,9 @@ import {
   setLaunchAtStartup,
   setTheme,
   settings as getSettings,
-  THEME_LABEL,
-  THEMES,
   type MoveDone,
   type ScanResult,
+  type Accent,
   type Theme,
   type WelcomeInfo,
 } from "../lib/api";
@@ -20,6 +19,7 @@ import { STEPS, sourceList, stepAfter, summarize } from "../lib/welcome";
 import { formatNumber, t, useLang } from "../lib/i18n";
 import { DataPlace } from "./DataPlace";
 import { LudexMark } from "./Icons";
+import { ThemeGallery } from "./ThemeGallery";
 import { Switch } from "./SettingsView";
 
 interface Props {
@@ -43,6 +43,7 @@ interface Prefs {
   launchAtStartup: boolean;
   keepInTray: boolean;
   theme: Theme;
+  accent: Accent;
 }
 
 export default function WelcomeScreen({ scan, info, pad, onDone, onShowHidden, onScan }: Props) {
@@ -69,7 +70,7 @@ export default function WelcomeScreen({ scan, info, pad, onDone, onShowHidden, o
 
   useEffect(() => {
     getSettings()
-      .then((st) => setPrefs({ launchAtStartup: st.launchAtStartup, keepInTray: st.keepInTray, theme: st.theme }))
+      .then((st) => setPrefs({ launchAtStartup: st.launchAtStartup, keepInTray: st.keepInTray, theme: st.theme, accent: st.accent }))
       .catch((e) => setPrefsError(String(e)));
   }, []);
 
@@ -231,16 +232,10 @@ export default function WelcomeScreen({ scan, info, pad, onDone, onShowHidden, o
                   />
                   <div className="set__row set__row--stack">
                     <span className="set__text">
-                      <span>{t.settings.look.theme}</span>
+                      <span id="welcome-theme">{t.settings.look.theme}</span>
                       <small>{w.themeHelp}</small>
                     </span>
-                    <div className="seg" role="radiogroup" aria-label={t.settings.look.theme}>
-                      {THEMES.map((th) => (
-                        <button key={th} type="button" role="radio" aria-checked={prefs.theme === th} data-nav onClick={() => changeTheme(th)}>
-                          {THEME_LABEL[th]}
-                        </button>
-                      ))}
-                    </div>
+                    <ThemeGallery value={prefs.theme} accent={prefs.accent} games={scan?.games ?? []} onChange={changeTheme} labelledBy="welcome-theme" strip />
                   </div>
                   {prefsError && <p className="place__msg is-error" role="alert">{prefsError}</p>}
                 </div>

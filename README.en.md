@@ -53,7 +53,7 @@ Ludex brings the games installed on your Windows PC into a single library, whate
 - Steam wishlist with sale alerts, without an account.
 - This week's free games on the Epic Games Store (current and upcoming), with a notification for each new batch; Ludex never claims the game for you.
 - "Not installed": games you own that aren't on this PC. Steam without an account (games already launched on your account, or all of them with an optional Web API key), GOG and Epic Games through optional accounts, Ubisoft, Amazon Games and itch.io from the list their app keeps on this PC; installed by the store's app that Ludex opens, or by GOG's official installer. EA, Battle.net and Xbox aren't covered.
-- Dark, light, OLED black and high contrast themes, five accent colors, interface in English and French.
+- Seventeen themes, from the Ludex dark one to the most colorful (Abyss, Arcade, Sorbet, Citrus…), five accent colors, custom themes built from a game if you like, interface in English and French.
 
 <table>
   <tr>

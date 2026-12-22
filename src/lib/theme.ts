@@ -3,7 +3,7 @@
 // localStorage les applique dès le premier rendu, sans passer par le sombre turquoise le temps de
 // la réponse.
 import { ACCENTS, onSettingsChanged, OWN_ACCENT_THEMES, settings, THEMES, type Accent, type Theme } from "./api";
-import { baseAttribute, deriveTheme, knownCustomTheme, setThemeVars, type CustomTheme } from "./customTheme";
+import { baseAttribute, deriveTheme, knownCustomTheme, setThemeVars, type CustomTheme, type ThemeStart } from "./customTheme";
 
 const KEY = "ludex.theme";
 const ACCENT_KEY = "ludex.accent";
@@ -96,6 +96,22 @@ export function applyCustomTheme(theme: CustomTheme | null) {
   }
   setThemeVars(root, deriveTheme(theme.base, theme));
   setAttribute("theme", baseAttribute(theme.base));
+}
+
+export function showThemeDraft(theme: ThemeStart | null) {
+  const root = document.documentElement;
+  if (!theme) {
+    applyCustomTheme(custom);
+    return;
+  }
+  setThemeVars(root, deriveTheme(theme.base, theme));
+  setAttribute("theme", baseAttribute(theme.base));
+}
+
+export function withThemeFade(change: () => void) {
+  const still = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches ?? true;
+  if (still || typeof document.startViewTransition !== "function") change();
+  else document.startViewTransition(change);
 }
 
 function recallCustom(): CustomTheme | null {

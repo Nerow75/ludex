@@ -112,8 +112,17 @@ pub fn publish<R: Runtime>(app: &AppHandle<R>) -> Result<SettingsInfo, String> {
 
 pub fn window_theme(theme: Theme) -> Option<tauri::Theme> {
     match theme {
-        Theme::Dark | Theme::Oled | Theme::Contrast | Theme::Dusk | Theme::Phosphor => Some(tauri::Theme::Dark),
-        Theme::Light | Theme::Mist => Some(tauri::Theme::Light),
+        Theme::Dark
+        | Theme::Oled
+        | Theme::Contrast
+        | Theme::Dusk
+        | Theme::Phosphor
+        | Theme::Abyss
+        | Theme::Ember
+        | Theme::Grove
+        | Theme::Arcade
+        | Theme::Velvet => Some(tauri::Theme::Dark),
+        Theme::Light | Theme::Mist | Theme::Sorbet | Theme::Lagoon | Theme::Citrus | Theme::Cartridge => Some(tauri::Theme::Light),
         Theme::System => None,
     }
 }
@@ -358,12 +367,18 @@ mod tests {
         assert_eq!(window_theme(Theme::Dusk), Some(tauri::Theme::Dark));
         assert_eq!(window_theme(Theme::Phosphor), Some(tauri::Theme::Dark));
         assert_eq!(window_theme(Theme::Mist), Some(tauri::Theme::Light));
+        for dark in [Theme::Abyss, Theme::Ember, Theme::Grove, Theme::Arcade, Theme::Velvet] {
+            assert_eq!(window_theme(dark), Some(tauri::Theme::Dark), "{dark:?}");
+        }
+        for light in [Theme::Sorbet, Theme::Lagoon, Theme::Citrus, Theme::Cartridge] {
+            assert_eq!(window_theme(light), Some(tauri::Theme::Light), "{light:?}");
+        }
     }
 
     #[test]
     fn custom_theme_sets_the_window_theme_from_its_background() {
         use crate::custom_theme::{Base, CustomTheme};
-        let light = CustomTheme { id: "t-1".into(), name: "Papier".into(), base: Base::Dark, bg: "#F5F0E6".into(), surface: "#EAE3D6".into(), text: "#1A1A1A".into(), accent: "#B4532A".into() };
+        let light = CustomTheme { id: "t-1".into(), name: "Papier".into(), base: Base::Dark, bg: "#F5F0E6".into(), surface: "#EAE3D6".into(), text: "#1A1A1A".into(), accent: "#B4532A".into(), corners: Default::default(), font: Default::default() };
         let mut s = Settings { theme: Theme::Oled, custom_themes: vec![light], custom_theme: Some("t-1".into()), ..Default::default() };
         assert_eq!(settings_window_theme(&s), Some(tauri::Theme::Light));
         s.custom_themes[0].bg = "#10141A".into();

@@ -1095,9 +1095,9 @@ export const whatsNewDone = () => invoke<void>("whats_new_done");
 /** Page GitHub de la version installée. */
 export const openReleasePage = () => invoke<void>("open_release_page");
 
-export type Theme = "dark" | "light" | "system" | "oled" | "contrast" | "dusk" | "phosphor" | "mist";
-export const THEMES: readonly Theme[] = ["dark", "light", "system", "oled", "contrast", "dusk", "phosphor", "mist"];
-export const OWN_ACCENT_THEMES: readonly Theme[] = ["dusk", "phosphor", "mist"];
+export type Theme = "dark" | "light" | "system" | "oled" | "contrast" | "dusk" | "phosphor" | "mist" | "abyss" | "ember" | "grove" | "arcade" | "velvet" | "sorbet" | "lagoon" | "citrus" | "cartridge";
+export const THEMES: readonly Theme[] = ["dark", "light", "system", "oled", "contrast", "dusk", "phosphor", "abyss", "ember", "grove", "arcade", "velvet", "mist", "sorbet", "lagoon", "citrus", "cartridge"];
+export const OWN_ACCENT_THEMES: readonly Theme[] = THEMES.filter((th) => !["dark", "light", "system", "oled", "contrast"].includes(th));
 export const THEME_LABEL: Record<Theme, string> = live(() => t.common.theme);
 
 /** Couleur d'accent de l'interface ; turquoise (celle du logo) par défaut. */

@@ -252,6 +252,15 @@ pub enum Theme {
     Dusk,
     Phosphor,
     Mist,
+    Abyss,
+    Ember,
+    Grove,
+    Arcade,
+    Velvet,
+    Sorbet,
+    Lagoon,
+    Citrus,
+    Cartridge,
 }
 
 /// Couleur d'accent de l'interface (focus, boutons, barres, pastilles cochées) : turquoise par
@@ -268,7 +277,7 @@ pub enum Accent {
 }
 
 /// Valeur relue en gardant la valeur par défaut si elle est illisible (fichier d'une version future).
-fn or_default<'de, D: Deserializer<'de>, T: Default + serde::de::DeserializeOwned>(d: D) -> Result<T, D::Error> {
+pub(crate) fn or_default<'de, D: Deserializer<'de>, T: Default + serde::de::DeserializeOwned>(d: D) -> Result<T, D::Error> {
     let raw = serde_json::Value::deserialize(d)?;
     Ok(serde_json::from_value(raw).unwrap_or_default())
 }
@@ -1021,6 +1030,15 @@ mod tests {
             ("dusk", Theme::Dusk),
             ("phosphor", Theme::Phosphor),
             ("mist", Theme::Mist),
+            ("abyss", Theme::Abyss),
+            ("ember", Theme::Ember),
+            ("grove", Theme::Grove),
+            ("arcade", Theme::Arcade),
+            ("velvet", Theme::Velvet),
+            ("sorbet", Theme::Sorbet),
+            ("lagoon", Theme::Lagoon),
+            ("citrus", Theme::Citrus),
+            ("cartridge", Theme::Cartridge),
         ] {
             let read: UserData = serde_json::from_str(&format!(r#"{{"settings":{{"theme":"{name}"}}}}"#)).unwrap();
             assert_eq!(read.settings.theme, theme);

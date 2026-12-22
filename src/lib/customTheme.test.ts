@@ -3,9 +3,12 @@ import {
   BASE_COLORS,
   CUSTOM_VARS,
   THEME_BASES,
+  BASE_STYLE,
+  CORNER_RADII,
   baseAttribute,
   cleanHex,
   cleanThemeName,
+  colorsFromHue,
   contrast,
   deriveTheme,
   ensureContrast,
@@ -13,8 +16,10 @@ import {
   knownCustomTheme,
   minContrast,
   mix,
+  parseHsl,
   parseShareCode,
   shareCode,
+  surpriseColors,
   textTarget,
 } from "./customTheme";
 
@@ -120,7 +125,7 @@ describe("thème calculé", () => {
 });
 
 describe("relecture et partage", () => {
-  const theme = { id: "t-1", name: "Nuit d'été", base: "oled" as const, bg: "#000000", surface: "#0A0A0A", text: "#FFFFFF", accent: "#FF8800" };
+  const theme = { id: "t-1", name: "Nuit d'été", base: "oled" as const, bg: "#000000", surface: "#0A0A0A", text: "#FFFFFF", accent: "#FF8800", corners: "standard" as const, font: "geist" as const };
 
   it("relit un thème gardé, refuse le reste", () => {
     expect(knownCustomTheme(theme)).toEqual(theme);
@@ -138,9 +143,24 @@ describe("relecture et partage", () => {
   it("fait l'aller-retour en texte court", () => {
     const code = shareCode(theme);
     expect(code).toBe("LUDEX:1:oled:000000:0A0A0A:FFFFFF:FF8800:Nuit d'été");
-    expect(parseShareCode(`  ${code}\n`)).toEqual({ name: "Nuit d'été", base: "oled", bg: "#000000", surface: "#0A0A0A", text: "#FFFFFF", accent: "#FF8800" });
+    expect(parseShareCode(`  ${code}\n`)).toEqual({ name: "Nuit d'été", base: "oled", bg: "#000000", surface: "#0A0A0A", text: "#FFFFFF", accent: "#FF8800", corners: "standard", font: "geist" });
     // Deux-points dans le nom gardés.
     expect(parseShareCode("ludex:1:dark:0b0b0b:1a1a1a:ffffff:14b8a6:A: B")?.name).toBe("A: B");
+  });
+
+  it("partage les coins et la police quand ils changent", () => {
+    const styled = { ...theme, corners: "round" as const, font: "fredoka" as const };
+    const code = shareCode(styled);
+    expect(code).toBe("LUDEX:2:oled:round:fredoka:000000:0A0A0A:FFFFFF:FF8800:Nuit d'été");
+    expect(parseShareCode(code)).toMatchObject({ name: "Nuit d'été", corners: "round", font: "fredoka", bg: "#000000" });
+    expect(parseShareCode("LUDEX:2:dark:wavy:comic:000000:0A0A0A:FFFFFF:FF8800:X")).toMatchObject(BASE_STYLE);
+    expect(parseShareCode("LUDEX:2:dark:000000:0A0A0A:FFFFFF:FF8800:X")).toBeNull();
+  });
+
+  it("relit un thème d'avant les coins et la police", () => {
+    const { corners: _c, font: _f, ...old } = theme;
+    expect(knownCustomTheme(old)).toEqual(theme);
+    expect(knownCustomTheme({ ...theme, corners: "wavy", font: 3 })).toEqual(theme);
   });
 
   it("refuse un texte de partage invalide", () => {
@@ -156,5 +176,38 @@ describe("relecture et partage", () => {
     ]) {
       expect(parseShareCode(bad), bad).toBeNull();
     }
+  });
+});
+
+describe("couleurs proposées", () => {
+  it("lit la teinte d'une jaquette", () => {
+    expect(parseHsl("hsl(210 62% 66%)")).toEqual({ hue: 210, saturation: 0.62 });
+    expect(parseHsl("hsl(360 50% 66%)")).toEqual({ hue: 0, saturation: 0.5 });
+    for (const bad of ["", "#123456", "rgb(0 0 0)", "hsl(a b c)"]) expect(parseHsl(bad), bad).toBeNull();
+  });
+
+  it("reste lisible pour chaque teinte et chaque base", () => {
+    for (const base of THEME_BASES) {
+      for (let hue = 0; hue < 360; hue += 15) {
+        for (const saturation of [0.5, 0.95]) {
+          const d = deriveTheme(base, colorsFromHue(hue, saturation, base));
+          expect(d.ok, `${base} ${hue}`).toBe(true);
+          expectReadable(base, d.vars);
+          expect(d.scheme).toBe(base === "light" ? "light" : "dark");
+        }
+      }
+    }
+  });
+
+  it("tire une palette lisible au hasard", () => {
+    for (const n of [0, 0.25, 0.5, 0.75, 0.999]) expect(deriveTheme("dark", surpriseColors("dark", () => n)).ok).toBe(true);
+    expect(surpriseColors("dark", () => 0.1)).not.toEqual(surpriseColors("dark", () => 0.6));
+  });
+
+  it("applique les coins et la police des titres", () => {
+    const d = deriveTheme("dark", { ...BASE_COLORS.dark, corners: "round", font: "bodoni" });
+    expect(d.vars["--lx-radius-l"]).toBe(CORNER_RADII.round[3]);
+    expect(d.vars["--lx-font-title"]).toBe("var(--lx-font-bodoni)");
+    expect(deriveTheme("dark", BASE_COLORS.dark).vars["--lx-font-title"]).toBe("var(--lx-font-body)");
   });
 });

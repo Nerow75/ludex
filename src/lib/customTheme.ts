@@ -8,6 +8,19 @@
 export type ThemeBase = "dark" | "light" | "oled" | "contrast";
 export const THEME_BASES: readonly ThemeBase[] = ["dark", "light", "oled", "contrast"];
 
+export type ThemeCorners = "standard" | "sharp" | "soft" | "round";
+export const THEME_CORNERS: readonly ThemeCorners[] = ["sharp", "standard", "soft", "round"];
+export const CORNER_RADII: Record<ThemeCorners, readonly [string, string, string, string]> = {
+  sharp: ["0px", "2px", "2px", "4px"],
+  standard: ["4px", "8px", "10px", "12px"],
+  soft: ["6px", "10px", "12px", "16px"],
+  round: ["10px", "14px", "18px", "24px"],
+};
+
+export type ThemeFont = "geist" | "mono" | "tektur" | "pixelify" | "fredoka" | "bodoni";
+export const THEME_FONTS: readonly ThemeFont[] = ["geist", "mono", "tektur", "pixelify", "fredoka", "bodoni"];
+export const fontVar = (font: ThemeFont) => `var(--lx-font-${font === "geist" ? "body" : font})`;
+
 /** Thème perso tel que Rust le garde (`CustomTheme`). */
 export interface CustomTheme {
   id: string;
@@ -17,11 +30,17 @@ export interface CustomTheme {
   surface: string;
   text: string;
   accent: string;
+  corners: ThemeCorners;
+  font: ThemeFont;
 }
 
 /** Les quatre couleurs choisies. */
 export type ThemeColors = Pick<CustomTheme, "bg" | "surface" | "text" | "accent">;
 export const COLOR_KEYS: readonly (keyof ThemeColors)[] = ["bg", "surface", "text", "accent"];
+
+export type ThemeStyle = Pick<CustomTheme, "corners" | "font">;
+export const BASE_STYLE: ThemeStyle = { corners: "standard", font: "geist" };
+export type ThemeStart = { base: ThemeBase } & ThemeColors & ThemeStyle;
 
 /** Couleurs de départ de chaque base : celles de `tokens.css` (accent turquoise). */
 export const BASE_COLORS: Record<ThemeBase, ThemeColors> = {
@@ -31,16 +50,25 @@ export const BASE_COLORS: Record<ThemeBase, ThemeColors> = {
   contrast: { bg: "#000000", surface: "#0F0F0F", text: "#FFFFFF", accent: "#2DD4BF" },
 };
 
-export const THEME_PRESETS: Readonly<Record<string, { base: ThemeBase } & ThemeColors>> = {
-  dusk: { base: "dark", bg: "#100D1C", surface: "#181430", text: "#F5F2FF", accent: "#F09BCB" },
-  phosphor: { base: "dark", bg: "#040806", surface: "#09120C", text: "#D9FFE3", accent: "#3DF58A" },
-  mist: { base: "light", bg: "#F2F5F9", surface: "#FFFFFF", text: "#0E1726", accent: "#3A5BD9" },
+export const THEME_PRESETS: Readonly<Record<string, ThemeStart>> = {
+  dusk: { base: "dark", bg: "#100D1C", surface: "#181430", text: "#F5F2FF", accent: "#F09BCB", corners: "soft", font: "geist" },
+  phosphor: { base: "dark", bg: "#040806", surface: "#09120C", text: "#D9FFE3", accent: "#3DF58A", corners: "sharp", font: "mono" },
+  abyss: { base: "dark", bg: "#03192B", surface: "#08263F", text: "#E9F7FF", accent: "#4FD8FF", corners: "soft", font: "geist" },
+  ember: { base: "dark", bg: "#1A100B", surface: "#281910", text: "#FFF1E8", accent: "#FF7A3C", corners: "sharp", font: "geist" },
+  grove: { base: "dark", bg: "#0B1D15", surface: "#12291E", text: "#F1F8E9", accent: "#D4E157", corners: "soft", font: "geist" },
+  arcade: { base: "dark", bg: "#12105C", surface: "#1C1980", text: "#FFFFFF", accent: "#FFE03D", corners: "sharp", font: "tektur" },
+  velvet: { base: "dark", bg: "#2E0719", surface: "#400E26", text: "#FFF0EE", accent: "#F2BFA0", corners: "sharp", font: "bodoni" },
+  mist: { base: "light", bg: "#F2F5F9", surface: "#FFFFFF", text: "#0E1726", accent: "#3A5BD9", corners: "soft", font: "geist" },
+  sorbet: { base: "light", bg: "#FFD9E4", surface: "#FFF4F7", text: "#3A0A20", accent: "#C2185B", corners: "round", font: "fredoka" },
+  lagoon: { base: "light", bg: "#BDEFE6", surface: "#EFFFFB", text: "#04282B", accent: "#BF4317", corners: "round", font: "geist" },
+  citrus: { base: "light", bg: "#FFDF3D", surface: "#FFFFFF", text: "#1C1600", accent: "#4B2BD6", corners: "standard", font: "geist" },
+  cartridge: { base: "light", bg: "#BCC98F", surface: "#CEDAA6", text: "#101F0C", accent: "#7B1F5C", corners: "sharp", font: "pixelify" },
 };
 
-export function themeStart(theme: string): { base: ThemeBase } & ThemeColors {
+export function themeStart(theme: string): ThemeStart {
   if (Object.prototype.hasOwnProperty.call(THEME_PRESETS, theme)) return { ...THEME_PRESETS[theme] };
   const base = (THEME_BASES as readonly string[]).includes(theme) ? (theme as ThemeBase) : "dark";
-  return { base, ...BASE_COLORS[base] };
+  return { base, ...BASE_COLORS[base], ...BASE_STYLE };
 }
 
 export interface Rgb {
@@ -195,6 +223,7 @@ export const CUSTOM_VARS = [
   "--lx-bg", "--lx-surface", "--lx-surface-2", "--lx-border", "--lx-text", "--lx-text-2", "--lx-text-3",
   "--lx-success", "--lx-warning", "--lx-danger", "--lx-accent", "--lx-on-accent", "--lx-accent-text",
   "--lx-accent-soft", "--lx-focus", "--lx-overlay",
+  "--lx-radius-xs", "--lx-radius-s", "--lx-radius-m", "--lx-radius-l", "--lx-font-title", "--lx-ambient-ink",
 ] as const;
 
 /** Couleurs d'état d'origine (sombre, clair, contraste élevé), corrigées au besoin. */
@@ -208,7 +237,8 @@ const STATE_COLORS = {
 export const textTarget = (base: ThemeBase) => (base === "contrast" ? 7 : 4.5);
 
 /** Tous les tokens d'un thème perso, avec les contrôles de contraste. */
-export function deriveTheme(base: ThemeBase, colors: ThemeColors): DerivedTheme {
+export function deriveTheme(base: ThemeBase, colors: ThemeColors & Partial<ThemeStyle>): DerivedTheme {
+  const radii = CORNER_RADII[colors.corners ?? BASE_STYLE.corners];
   const bg = cleanHex(colors.bg) ?? BASE_COLORS[base].bg;
   const surface = cleanHex(colors.surface) ?? BASE_COLORS[base].surface;
   const chosenText = cleanHex(colors.text) ?? BASE_COLORS[base].text;
@@ -282,6 +312,12 @@ export function deriveTheme(base: ThemeBase, colors: ThemeColors): DerivedTheme 
       "--lx-accent-soft": soft,
       "--lx-focus": accent.hex,
       "--lx-overlay": overlay,
+      "--lx-radius-xs": radii[0],
+      "--lx-radius-s": radii[1],
+      "--lx-radius-m": radii[2],
+      "--lx-radius-l": radii[3],
+      "--lx-font-title": fontVar(colors.font ?? BASE_STYLE.font),
+      "--lx-ambient-ink": dark ? "0%" : "70%",
     },
     scheme: dark ? "dark" : "light",
     checks,
@@ -302,7 +338,39 @@ export function knownCustomTheme(value: unknown): CustomTheme | null {
   const colors = COLOR_KEYS.map((k) => (typeof v[k] === "string" ? cleanHex(v[k] as string) : null));
   if (colors.some((c) => !c)) return null;
   const [bg, surface, text, accent] = colors as string[];
-  return { id: v.id, name: v.name, base: v.base as ThemeBase, bg, surface, text, accent };
+  return { id: v.id, name: v.name, base: v.base as ThemeBase, bg, surface, text, accent, corners: knownCorners(v.corners), font: knownFont(v.font) };
+}
+
+const knownCorners = (value: unknown): ThemeCorners => (THEME_CORNERS.includes(value as ThemeCorners) ? (value as ThemeCorners) : BASE_STYLE.corners);
+const knownFont = (value: unknown): ThemeFont => (THEME_FONTS.includes(value as ThemeFont) ? (value as ThemeFont) : BASE_STYLE.font);
+
+export const hexFromHsl = (h: number, s: number, l: number) => fromHsl((((h % 360) + 360) % 360) / 360, s, l);
+
+export function colorsFromHue(hue: number, saturation: number, base: ThemeBase, accentHue = hue): ThemeColors {
+  const s = Math.min(1, Math.max(0, saturation));
+  switch (base) {
+    case "light":
+      return { bg: hexFromHsl(hue, s * 0.9, 0.87), surface: hexFromHsl(hue, s, 0.97), text: hexFromHsl(hue, s * 0.7, 0.1), accent: hexFromHsl(accentHue, s, 0.38) };
+    case "oled":
+      return { bg: "#000000", surface: hexFromHsl(hue, s * 0.7, 0.06), text: hexFromHsl(hue, s * 0.5, 0.97), accent: hexFromHsl(accentHue, s, 0.62) };
+    case "contrast":
+      return { bg: "#000000", surface: hexFromHsl(hue, s * 0.6, 0.07), text: "#FFFFFF", accent: hexFromHsl(accentHue, s, 0.72) };
+    default:
+      return { bg: hexFromHsl(hue, s * 0.75, 0.09), surface: hexFromHsl(hue, s * 0.65, 0.14), text: hexFromHsl(hue, s * 0.6, 0.96), accent: hexFromHsl(accentHue, s, 0.64) };
+  }
+}
+
+export function parseHsl(value: string): { hue: number; saturation: number } | null {
+  const match = /^hsl\((\d+(?:\.\d+)?) (\d+(?:\.\d+)?)% \d+(?:\.\d+)?%\)$/.exec(value);
+  return match ? { hue: Number(match[1]) % 360, saturation: Math.min(100, Number(match[2])) / 100 } : null;
+}
+
+const HARMONIES = [0, 35, 150, 180, 210, 325] as const;
+
+export function surpriseColors(base: ThemeBase, random: () => number = Math.random): ThemeColors {
+  const hue = Math.floor(random() * 360);
+  const shift = HARMONIES[Math.min(HARMONIES.length - 1, Math.floor(random() * HARMONIES.length))];
+  return colorsFromHue(hue, 0.6 + random() * 0.35, base, hue + shift);
 }
 
 // ---------- Partage en texte court ----------
@@ -310,6 +378,7 @@ export function knownCustomTheme(value: unknown): CustomTheme | null {
 // est revérifié ici, puis par Rust à l'enregistrement.
 
 const SHARE_PREFIX = "LUDEX:1:";
+const STYLED_PREFIX = "LUDEX:2:";
 /** Au-delà, un texte collé est refusé sans être lu. */
 /** Thèmes gardés au plus (`MAX_THEMES` de `custom_theme.rs`). */
 export const MAX_THEMES = 20;
@@ -332,27 +401,31 @@ export function cleanThemeName(raw: string): string {
   return [...visible.split(/\s+/).filter(Boolean).join(" ")].slice(0, MAX_THEME_NAME).join("").trimEnd();
 }
 
-export function shareCode(theme: Pick<CustomTheme, "name" | "base"> & ThemeColors): string {
+export function shareCode(theme: Pick<CustomTheme, "name" | "base"> & ThemeColors & ThemeStyle): string {
   const colors = COLOR_KEYS.map((k) => (cleanHex(theme[k]) ?? "#000000").slice(1));
-  return `${SHARE_PREFIX}${theme.base}:${colors.join(":")}:${cleanThemeName(theme.name)}`;
+  const plain = theme.corners === BASE_STYLE.corners && theme.font === BASE_STYLE.font;
+  const head = plain ? `${SHARE_PREFIX}${theme.base}` : `${STYLED_PREFIX}${theme.base}:${theme.corners}:${theme.font}`;
+  return `${head}:${colors.join(":")}:${cleanThemeName(theme.name)}`;
 }
 
 /** Thème lu dans un texte de partage ; `null` s'il est illisible. */
-export function parseShareCode(raw: string): (Pick<CustomTheme, "name" | "base"> & ThemeColors) | null {
+export function parseShareCode(raw: string): (Pick<CustomTheme, "name"> & ThemeStart) | null {
   if (raw.length > MAX_SHARE) return null;
   const text = raw.trim();
-  if (!text.toUpperCase().startsWith(SHARE_PREFIX)) return null;
-  const parts = text.slice(SHARE_PREFIX.length).split(":");
-  if (parts.length < 6) return null;
-  const [base, ...rest] = parts;
-  const lower = base.toLowerCase() as ThemeBase;
-  if (!THEME_BASES.includes(lower)) return null;
+  const prefix = text.slice(0, SHARE_PREFIX.length).toUpperCase();
+  if (prefix !== SHARE_PREFIX && prefix !== STYLED_PREFIX) return null;
+  const [first, ...others] = text.slice(prefix.length).split(":");
+  const base = first.toLowerCase() as ThemeBase;
+  if (!THEME_BASES.includes(base)) return null;
+  const styled = prefix === STYLED_PREFIX;
+  const style = styled ? { corners: knownCorners(others[0]?.toLowerCase()), font: knownFont(others[1]?.toLowerCase()) } : BASE_STYLE;
+  const rest = styled ? others.slice(2) : others;
   const colors = rest.slice(0, 4).map((c) => cleanHex(c));
-  if (colors.some((c) => !c)) return null;
+  if (colors.length < 4 || colors.some((c) => !c)) return null;
   const name = cleanThemeName(rest.slice(4).join(":"));
   if (!name) return null;
   const [bg, surface, text2, accent] = colors as string[];
-  return { name, base: lower, bg, surface, text: text2, accent };
+  return { name, base, bg, surface, text: text2, accent, ...style };
 }
 
 /** Pose les variables d'un thème perso sur un élément (`null` : les retire). */

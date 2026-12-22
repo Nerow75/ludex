@@ -1,38 +1,52 @@
 // Thèmes perso (Paramètres > Apparence) : liste des thèmes gardés, éditeur avec aperçu en direct et
 // contrôle des contrastes, partage en texte court. Calculs dans `src/lib/customTheme.ts`,
 // validation et stockage côté Rust (`custom_theme.rs`).
-import { useId, useMemo, useRef, useState, type CSSProperties, type KeyboardEvent as ReactKeyboardEvent } from "react";
-import { deleteCustomTheme, saveCustomTheme, setCustomTheme, type SettingsInfo } from "../lib/api";
+import { useEffect, useId, useMemo, useRef, useState, type CSSProperties, type KeyboardEvent as ReactKeyboardEvent } from "react";
+import { deleteCustomTheme, saveCustomTheme, setCustomTheme, THEME_LABEL, type Game, type SettingsInfo } from "../lib/api";
+import { ambientFromImage } from "../lib/color";
 import {
   MAX_THEMES,
   BASE_COLORS,
   COLOR_KEYS,
+  colorsFromHue,
   THEME_BASES,
   cleanHex,
   cleanThemeName,
   deriveTheme,
+  fontVar,
   MAX_SHARE,
   MAX_THEME_NAME,
+  parseHsl,
   parseShareCode,
   shareCode,
+  surpriseColors,
+  THEME_CORNERS,
+  THEME_FONTS,
   themeStart,
   type CustomTheme,
   type DerivedTheme,
   type ThemeBase,
   type ThemeColors,
+  type ThemeStart,
 } from "../lib/customTheme";
 import { formatNumber, t } from "../lib/i18n";
-import { activeCustomTheme, applyCustomTheme } from "../lib/theme";
+import { activeCustomTheme, applyCustomTheme, showThemeDraft, withThemeFade } from "../lib/theme";
+import { previewCovers } from "../lib/themes";
 import { markFocus, restoreFocus, type FocusMark } from "./focus";
 import { CheckIcon, PencilIcon, PlusIcon, TrashIcon } from "./Icons";
+import { Cover } from "./Cover";
+import { ThemeMini } from "./ThemeGallery";
+
+const PICKABLE_GAMES = 12;
 
 interface Props {
   info: SettingsInfo;
   setInfo: (info: SettingsInfo) => void;
   onToast: (toast: { title: string; detail?: string; error?: boolean }) => void;
+  games: readonly Game[];
 }
 
-type Draft = ThemeColors & { id: string | null; name: string; base: ThemeBase };
+type Draft = ThemeStart & { id: string | null; name: string };
 
 /** Variables d'un thème calculé, posées sur l'aperçu (elles s'héritent comme sur `<html>`). */
 const previewStyle = (d: DerivedTheme): CSSProperties => ({ ...(d.vars as CSSProperties), colorScheme: d.scheme });
@@ -44,7 +58,7 @@ const keepKeys = (e: ReactKeyboardEvent) => {
 
 const ratio = (r: number) => `${formatNumber(Math.floor(r * 10) / 10, { minimumFractionDigits: 1, maximumFractionDigits: 1 })}:1`;
 
-export function CustomThemes({ info, setInfo, onToast }: Props) {
+export function CustomThemes({ info, setInfo, onToast, games }: Props) {
   const tx = t.settings.themes;
   const active = activeCustomTheme(info);
   const [draft, setDraft] = useState<Draft | null>(null);
@@ -55,11 +69,30 @@ export function CustomThemes({ info, setInfo, onToast }: Props) {
   const opener = useRef<FocusMark>(null);
   const listId = useId();
 
+  const [everywhere, setEverywhere] = useState(false);
+  const [picking, setPicking] = useState(false);
+
   const derived = useMemo(() => (draft ? deriveTheme(draft.base, draft) : null), [draft]);
+  const covers = useMemo(() => previewCovers(games, 3), [games]);
+  const pickable = useMemo(
+    () =>
+      games
+        .filter((g) => g.coverUrl && !g.hidden)
+        .sort((a, b) => (b.playtimeMinutes ?? 0) - (a.playtimeMinutes ?? 0))
+        .slice(0, PICKABLE_GAMES),
+    [games],
+  );
+
+  const shownDraft = everywhere && derived?.ok ? draft : null;
+  useEffect(() => {
+    if (!shownDraft) return;
+    showThemeDraft(shownDraft);
+    return () => showThemeDraft(null);
+  }, [shownDraft]);
 
   const choose = (theme: CustomTheme | null) => {
     setError(null);
-    applyCustomTheme(theme); // tout de suite, sans attendre Rust
+    withThemeFade(() => applyCustomTheme(theme)); // tout de suite, sans attendre Rust
     setCustomTheme(theme?.id ?? null)
       .then(setInfo)
       .catch((e) => {
@@ -74,6 +107,8 @@ export function CustomThemes({ info, setInfo, onToast }: Props) {
     setPaste(null);
     setShared(null);
     setConfirmDelete(false);
+    setPicking(false);
+    setEverywhere(false);
     setDraft(next);
   };
 
@@ -92,7 +127,7 @@ export function CustomThemes({ info, setInfo, onToast }: Props) {
     const name = cleanThemeName(draft.name);
     if (!name) return setError(tx.nameMissing);
     if (!derived.ok) return setError(tx.unreadable);
-    saveCustomTheme({ id: draft.id, name, base: draft.base, bg: draft.bg, surface: draft.surface, text: draft.text, accent: draft.accent })
+    saveCustomTheme({ id: draft.id, name, base: draft.base, bg: draft.bg, surface: draft.surface, text: draft.text, accent: draft.accent, corners: draft.corners, font: draft.font })
       .then((s) => {
         setInfo(s);
         applyCustomTheme(activeCustomTheme(s));
@@ -135,6 +170,16 @@ export function CustomThemes({ info, setInfo, onToast }: Props) {
   };
 
   const setBase = (base: ThemeBase) => draft && setDraft({ ...draft, base, ...BASE_COLORS[base] });
+  const fromGame = (game: Game) => {
+    if (!draft || !game.coverUrl) return;
+    const { base } = draft;
+    void ambientFromImage(game.coverUrl).then((color) => {
+      const tone = color ? parseHsl(color) : null;
+      if (!tone) return setError(tx.noGameColor(game.title));
+      setError(null);
+      setDraft((d) => d && { ...d, ...colorsFromHue(tone.hue, tone.saturation, base), name: d.name || cleanThemeName(game.title) });
+    });
+  };
   const setColor = (key: keyof ThemeColors, hex: string) => draft && setDraft({ ...draft, [key]: hex });
 
   return (
@@ -145,26 +190,26 @@ export function CustomThemes({ info, setInfo, onToast }: Props) {
       </span>
 
       {info.customThemes.length > 0 && (
-        <div className="tlist" role="radiogroup" aria-labelledby={listId}>
+        <div className="tgal__grid" role="radiogroup" aria-labelledby={listId}>
           {info.customThemes.map((theme) => (
             <button
               key={theme.id}
               type="button"
               role="radio"
-              className="tlist__item"
+              className="tcard"
               aria-checked={active?.id === theme.id}
               aria-label={tx.itemLabel(theme.name, t.common.theme[theme.base])}
               data-theme-id={theme.id}
               data-nav
               onClick={() => choose(active?.id === theme.id ? null : theme)}
             >
-              <span className="tlist__dots" aria-hidden>
-                {COLOR_KEYS.map((k) => (
-                  <i key={k} style={{ background: theme[k] }} />
-                ))}
+              <span className="tcard__view">
+                <ThemeMini theme={theme.base} covers={covers} style={previewStyle(deriveTheme(theme.base, theme))} />
               </span>
-              <span className="tlist__name">{theme.name}</span>
-              {active?.id === theme.id && <CheckIcon />}
+              <span className="tcard__name">
+                <span>{theme.name}</span>
+                {active?.id === theme.id && <CheckIcon />}
+              </span>
             </button>
           ))}
         </div>
@@ -174,7 +219,7 @@ export function CustomThemes({ info, setInfo, onToast }: Props) {
         {!draft && (
           <button type="button" className="btn-ghost set__small tlist__new" data-nav onClick={create} disabled={info.customThemes.length >= MAX_THEMES}>
             <PlusIcon />
-            {tx.create}
+            {active ? tx.create : tx.createFrom(THEME_LABEL[info.theme])}
           </button>
         )}
         {active && !draft && (
@@ -288,15 +333,60 @@ export function CustomThemes({ info, setInfo, onToast }: Props) {
               </div>
               <small id={`${listId}-base-help`}>{tx.baseHelp}</small>
             </div>
+            <div className="tedit__field">
+              <span id={`${listId}-ideas`}>{tx.ideas}</span>
+              <div className="set__acts set__acts--wrap" role="group" aria-labelledby={`${listId}-ideas`}>
+                {pickable.length > 0 && (
+                  <button type="button" className="btn-ghost set__small" data-nav aria-expanded={picking} onClick={() => setPicking(!picking)}>
+                    {tx.fromGame}
+                  </button>
+                )}
+                <button type="button" className="btn-ghost set__small" data-nav onClick={() => setDraft({ ...draft, ...surpriseColors(draft.base) })}>
+                  {tx.surprise}
+                </button>
+              </div>
+              {picking && (
+                <div className="tedit__games" role="group" aria-label={tx.fromGame}>
+                  {pickable.map((g) => (
+                    <button key={g.id} type="button" className="tedit__game" data-nav aria-label={tx.useGame(g.title)} title={g.title} onClick={() => fromGame(g)}>
+                      <Cover game={g} />
+                    </button>
+                  ))}
+                </div>
+              )}
+            </div>
             <div className="tedit__colors">
               {COLOR_KEYS.map((k) => (
                 <ColorField key={k} label={tx.colors[k]} value={draft[k]} onChange={(hex) => setColor(k, hex)} />
               ))}
             </div>
+            <div className="tedit__field">
+              <span id={`${listId}-corners`}>{tx.corners}</span>
+              <div className="seg" role="radiogroup" aria-labelledby={`${listId}-corners`}>
+                {THEME_CORNERS.map((c) => (
+                  <button key={c} type="button" role="radio" aria-checked={draft.corners === c} data-nav onClick={() => setDraft({ ...draft, corners: c })}>
+                    {tx.cornerNames[c]}
+                  </button>
+                ))}
+              </div>
+            </div>
+            <div className="tedit__field">
+              <span id={`${listId}-font`}>{tx.font}</span>
+              <div className="seg" role="radiogroup" aria-labelledby={`${listId}-font`}>
+                {THEME_FONTS.map((f) => (
+                  <button key={f} type="button" role="radio" aria-checked={draft.font === f} style={{ fontFamily: fontVar(f) }} data-nav onClick={() => setDraft({ ...draft, font: f })}>
+                    {tx.fontNames[f]}
+                  </button>
+                ))}
+              </div>
+            </div>
           </div>
 
           <div className="tedit__side">
-            <Preview derived={derived} name={cleanThemeName(draft.name) || tx.namePlaceholder} />
+            <Preview derived={derived} base={draft.base} name={cleanThemeName(draft.name) || tx.namePlaceholder} />
+            <button type="button" className="chip tedit__live" aria-pressed={everywhere} data-nav onClick={() => setEverywhere(!everywhere)} disabled={!derived.ok}>
+              {tx.everywhere}
+            </button>
             <Checks derived={derived} />
           </div>
 
@@ -361,10 +451,10 @@ function ColorField({ label, value, onChange }: { label: string; value: string; 
 }
 
 /** Aperçu en direct : les vrais tokens calculés, posés sur un petit morceau d'interface. */
-function Preview({ derived, name }: { derived: DerivedTheme; name: string }) {
+function Preview({ derived, base, name }: { derived: DerivedTheme; base: ThemeBase; name: string }) {
   const tx = t.settings.themes.preview;
   return (
-    <div className="tprev" style={previewStyle(derived)} aria-label={tx.label} role="img">
+    <div className="tprev" data-theme={base} style={previewStyle(derived)} aria-label={tx.label} role="img">
       <div className="tprev__side">
         <i className="is-on" />
         <i />

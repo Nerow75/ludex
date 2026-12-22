@@ -38,7 +38,6 @@ import {
   settings as getSettings,
   showAllHidden,
   THEME_LABEL,
-  THEMES,
   welcomeAgain,
   whatsNew,
   type ImportDone,
@@ -46,14 +45,16 @@ import {
   type ImportPreview,
   type Platform,
   type ScanResult,
+  type Game,
   type SettingsInfo,
   type SourceReport,
   type UpdateInfo,
   type WelcomeInfo,
   type WhatsNewInfo,
 } from "../lib/api";
-import { activeCustomTheme, applyAccent, applyCustomTheme, applyTheme, hasOwnAccent } from "../lib/theme";
+import { activeCustomTheme, applyAccent, applyCustomTheme, applyTheme, hasOwnAccent, withThemeFade } from "../lib/theme";
 import { CustomThemes } from "./CustomThemes";
+import { ThemeGallery } from "./ThemeGallery";
 import { BellIcon, CheckIcon, GridIcon, InfoIcon, PaletteIcon, SaveIcon, SlidersIcon, UserIcon } from "./Icons";
 import { NOTIFICATION_ROWS } from "../lib/notifications";
 import { discordHelp } from "../lib/discord";
@@ -97,6 +98,7 @@ const SETTINGS_PAGES: readonly { id: SettingsPage; icon: () => ReactNode }[] = [
 ];
 
 const DEFAULT_SHORTCUT = "Alt+Space";
+const NO_GAMES: readonly Game[] = [];
 /** Services en ligne listés dans « À propos », dans cet ordre (textes dans `settings.about.services`). */
 const ABOUT_SERVICES = ["updates", "steam", "store", "hltb", "saves", "retro", "retroInfo", "wikipedia", "epic", "images", "accounts"] as const;
 const MODIFIER_CODES = new Set(["ControlLeft", "ControlRight", "AltLeft", "AltRight", "ShiftLeft", "ShiftRight", "MetaLeft", "MetaRight", "OSLeft", "OSRight"]);
@@ -242,8 +244,10 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, upd
   };
 
   const changeTheme = (theme: SettingsInfo["theme"]) => {
-    applyCustomTheme(null); // un thème de base quitte le thème perso
-    applyTheme(theme); // tout de suite, sans attendre Rust
+    withThemeFade(() => {
+      applyCustomTheme(null); // un thème de base quitte le thème perso
+      applyTheme(theme); // tout de suite, sans attendre Rust
+    });
     setInfo((i) => i && { ...i, theme, customTheme: null });
     setTheme(theme).then(setInfo).catch(fail);
   };
@@ -405,6 +409,7 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, upd
     />
   );
   const customTheme = info ? activeCustomTheme(info) : null;
+  const games = scan?.games ?? NO_GAMES;
 
   return (
     <section className="set" aria-label={tx.title} data-nav-2d ref={top}>
@@ -430,16 +435,10 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, upd
             <h3 id="set-look">{tx.look.title}</h3>
             <div className="set__row set__row--stack">
               <span className="set__text">
-                <span>{tx.look.theme}</span>
+                <span id="set-theme">{tx.look.theme}</span>
                 <small>{tx.look.themeHelp}</small>
               </span>
-              <div className="seg" role="radiogroup" aria-label={tx.look.theme}>
-                {THEMES.map((th) => (
-                  <button key={th} type="button" role="radio" aria-checked={info.theme === th && !info.customTheme} data-nav onClick={() => changeTheme(th)}>
-                    {THEME_LABEL[th]}
-                  </button>
-                ))}
-              </div>
+              <ThemeGallery value={info.customTheme ? null : info.theme} accent={info.accent} games={games} onChange={changeTheme} labelledBy="set-theme" />
             </div>
             <div className="set__row">
               <span className="set__text">
@@ -472,7 +471,7 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, upd
                 ))}
               </div>
             </div>
-            <CustomThemes info={info} setInfo={setInfo} onToast={onToast} />
+            <CustomThemes info={info} setInfo={setInfo} onToast={onToast} games={games} />
             <div className="set__row set__row--stack">
               <span className="set__text">
                 <span id="set-language">{tx.look.language}</span>

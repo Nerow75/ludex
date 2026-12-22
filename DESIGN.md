@@ -139,7 +139,7 @@ Rejeté : dégradés décoratifs, verre dépoli, texte en dégradé, majuscules 
 **Key Characteristics :**
 - Base monochrome, un seul accent, couleur du jeu réservée à la sélection.
 - Échelles courtes de tokens `--lx-*` (`src/styles/tokens.css`) : aucune valeur en dur dans `app.css` ni `quick.css`.
-- Huit thèmes : Sombre (défaut), Clair, Comme Windows, Noir OLED, Contraste élevé, Crépuscule, Phosphore, Brume, plus les thèmes perso.
+- Dix-sept thèmes : cinq essentiels (Sombre par défaut, Clair, Comme Windows, Noir OLED, Contraste élevé), sept sombres et colorés, cinq clairs et colorés, plus les thèmes perso. Aucun n'est verrouillé.
 - Texte à 4,5:1 au moins sur les trois fonds de chaque thème (7:1 en Contraste élevé), accent et focus à 3:1.
 
 ## Colors
@@ -167,16 +167,26 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
   - **Crépuscule** (`dusk`, sombre) : fond #100D1C, surfaces #181430 et #221C3E, texte #F5F2FF, accent rose poudré #F09BCB ; rayons 6, 10, 12, 16 ; ombres teintées d'indigo.
   - **Phosphore** (`phosphor`, sombre) : fond #040806, surfaces #09120C et #0F1D13, texte #D9FFE3, accent #3DF58A, succès en cyan #7FE6FF ; titres en Geist Mono (`--lx-font-title`), rayons 0, 2, 2, 4 ; halo vert sur les cartes et les menus.
   - **Brume** (`mist`, clair) : fond #F2F5F9, cartes blanches #FFFFFF sans contour (`--lx-card-border: transparent`) et ombre bleutée, texte #0E1726, accent #3A5BD9 ; rayons 6, 10, 12, 18.
-- Rapports WCAG de chaque thème en commentaire de `tokens.css`, revérifiés par `src/lib/themeTokens.test.ts`.
+  - **Abysse** (`abyss`, sombre) : bleu des profondeurs #03192B, accent cyan #4FD8FF, coins doux, lueur cyan sous les menus.
+  - **Sous-bois** (`grove`, sombre) : vert forêt #0B1D15, accent jeune pousse #D4E157, coins doux.
+  - **Braise** (`ember`, sombre) : charbon brun #1A100B, accent flamme #FF7A3C, coins droits ; attention en jaune, danger en rose pour ne pas se confondre avec l'accent.
+  - **Velours** (`velvet`, sombre) : bordeaux de théâtre #2E0719, accent or rose #F2BFA0, coins droits, titres en Bodoni Moda.
+  - **Arcade** (`arcade`, sombre) : bleu de borne #12105C, accent jaune #FFE03D, coins droits, titres en Tektur.
+  - **Lagon** (`lagoon`, clair) : eau claire #BDEFE6, cartes #EFFFFB sans contour, accent corail #BF4317, coins ronds.
+  - **Sorbet** (`sorbet`, clair) : rose glacé #FFD9E4, cartes sans contour, accent framboise #C2185B, coins ronds, titres en Fredoka.
+  - **Agrume** (`citrus`, clair) : jaune citron #FFDF3D, cartes blanches au contour d'encre, accent violet #4B2BD6, coins normaux.
+  - **Cartouche** (`cartridge`, clair) : écran vert de console portable #BCC98F, accent prune #7B1F5C, coins droits, titres en Pixelify Sans.
+- Contour de sélection sur un fond clair : `--lx-ambient` foncé par `--lx-text` à hauteur de `--lx-ambient-ink` (0 % en sombre, 50 à 70 % en clair), pour garder 3:1 quelle que soit la couleur du jeu.
+- Rapports WCAG de chaque thème vérifiés par `src/lib/themeTokens.test.ts`.
 
 ### Named Rules
-**La règle de la seule lumière.** La couleur saturée vient des jaquettes et de l'accent. Aucun autre aplat coloré.
+**La règle de la seule lumière.** Dans les thèmes essentiels, la couleur saturée vient des jaquettes et de l'accent, aucun autre aplat coloré. Un thème coloré teinte tout son fond d'une seule teinte, avec un seul accent : jamais une deuxième couleur de décor.
 
 **La règle de l'ambiance réservée.** `--lx-ambient` (couleur du jeu sélectionné) ne sert qu'au contour de sélection.
 
 ## Typography
 
-**Interface :** Geist Variable (`--lx-font-body`), embarquée. **Chiffres, méta, touches :** Geist Mono Variable (`--lx-font-mono`). **Titres :** `--lx-font-title`, Geist sauf en Phosphore (Geist Mono). Chiffres tabulaires partout.
+**Interface :** Geist Variable (`--lx-font-body`), embarquée. **Chiffres, méta, touches :** Geist Mono Variable (`--lx-font-mono`). **Titres :** `--lx-font-title`, Geist sauf en Phosphore (Geist Mono), Arcade (Tektur), Velours (Bodoni Moda), Sorbet (Fredoka) et Cartouche (Pixelify Sans) ; polices embarquées, chargées seulement quand un thème s'en sert. Chiffres tabulaires partout.
 
 ### Hierarchy
 - **Display** (600, `--lx-fs-3xl` 28 px, `--lx-fs-4xl` 36 px pour « Ce soir ») : titre d'un jeu sur son visuel.
@@ -240,6 +250,8 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 - **Liste déroulante** (`.pick`, `.bar__select`, `select`) : 40 px ; liste ouverte en `--lx-elev-2`, option cochée en texte d'accent.
 - **Interrupteur** (`.switch`, `role=switch`) : 24 px, rayon plein.
 
+- **Carte de thème** (`.tcard`, `ThemeGallery.tsx`) : `role=radio`, miniature de Ludex (`.tmini`) dessinée avec les vrais tokens du thème par `data-theme` et les jaquettes des jeux les plus joués ; choisie : contour du texte et coche.
+
 ### Champs
 - **Recherche** (`.search`) : 56 px, rayon l, filet qui passe à `--lx-focus` au focus.
 - **Champ sur place** (`.inline-input`) : 32 px, fond `--lx-bg`, rayon s ; Entrée valide, Échap annule et rend le focus.
@@ -270,10 +282,10 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 
 ### Do:
 - **Do** passer par un token `--lx-*` pour toute couleur, taille de texte, graisse, espacement, rayon, hauteur de contrôle, ombre et durée ; un token manquant s'ajoute à `tokens.css` et ici.
-- **Do** tenir 4,5:1 pour le texte et 3:1 pour l'accent et le focus sur `--lx-bg`, `--lx-surface` et `--lx-surface-2` de chaque thème, et noter les rapports en commentaire de `tokens.css`.
+- **Do** tenir 4,5:1 pour le texte et 3:1 pour l'accent et le focus sur `--lx-bg`, `--lx-surface` et `--lx-surface-2` de chaque thème, vérifiés par `themeTokens.test.ts`.
 - **Do** donner à un nouveau contrôle ses états : survol, focus visible, désactivé, occupé, vide et erreur quand ils ont un sens.
 - **Do** utiliser `--lx-radius-inner` pour un élément posé dans un contrôle à 4 px du bord.
-- **Do** ajouter un nouveau thème à identité propre dans `Theme` (Rust), `THEMES` et `OWN_ACCENT_THEMES` (`api.ts`), `THEME_PRESETS` (`customTheme.ts`), les dictionnaires et `themeTokens.test.ts`.
+- **Do** ajouter un nouveau thème à identité propre dans `Theme` et `window_theme` (Rust), `THEMES` (`api.ts`), `THEME_FAMILIES` (`themes.ts`), `THEME_PRESETS` (`customTheme.ts`) et les dictionnaires (nom et phrase de la galerie) ; `themeTokens.test.ts` le vérifie tout seul.
 
 ### Don't:
 - **Don't** écrire une valeur en px, une couleur ou une durée en dur dans `app.css` ou `quick.css` (dimensions de mise en page exceptées).

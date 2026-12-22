@@ -9,7 +9,7 @@
 
 use crate::library::manual::clean_text;
 use crate::settings::{self, SettingsInfo};
-use crate::store::Settings;
+use crate::store::{Settings, or_default};
 use crate::{AppState, lock};
 use serde::{Deserialize, Deserializer, Serialize};
 use tauri::{AppHandle, Manager};
@@ -33,6 +33,28 @@ pub enum Base {
     Contrast,
 }
 
+#[derive(Debug, Clone, Copy, Default, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "lowercase")]
+pub enum Corners {
+    Sharp,
+    #[default]
+    Standard,
+    Soft,
+    Round,
+}
+
+#[derive(Debug, Clone, Copy, Default, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "lowercase")]
+pub enum TitleFont {
+    #[default]
+    Geist,
+    Mono,
+    Tektur,
+    Pixelify,
+    Fredoka,
+    Bodoni,
+}
+
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
 pub struct CustomTheme {
@@ -47,6 +69,10 @@ pub struct CustomTheme {
     pub text: String,
     /// Accent (`--lx-accent`, avant correction du contraste).
     pub accent: String,
+    #[serde(default, deserialize_with = "or_default")]
+    pub corners: Corners,
+    #[serde(default, deserialize_with = "or_default")]
+    pub font: TitleFont,
 }
 
 /// Thème saisi dans l'éditeur : sans id, un nouveau thème.
@@ -60,6 +86,10 @@ pub struct ThemeInput {
     pub surface: String,
     pub text: String,
     pub accent: String,
+    #[serde(default)]
+    pub corners: Corners,
+    #[serde(default)]
+    pub font: TitleFont,
 }
 
 /// Fond animé du mode canapé. Fixe par défaut (image du jeu sans mouvement, comme avant) ; coupé
@@ -102,6 +132,8 @@ pub fn clean(t: CustomTheme) -> Option<CustomTheme> {
         text: clean_hex(&t.text)?,
         accent: clean_hex(&t.accent)?,
         base: t.base,
+        corners: t.corners,
+        font: t.font,
         id: valid_id(&t.id).then_some(t.id)?,
     })
 }
@@ -189,7 +221,7 @@ pub fn upsert(s: &mut Settings, input: ThemeInput, seed: u64) -> Result<String, 
         }
         None => new_id(&s.custom_themes, seed),
     };
-    let theme = CustomTheme { id: id.clone(), name, base: input.base, bg, surface, text, accent };
+    let theme = CustomTheme { id: id.clone(), name, base: input.base, bg, surface, text, accent, corners: input.corners, font: input.font };
     match s.custom_themes.iter_mut().find(|t| t.id == id) {
         Some(known) => *known = theme,
         None => s.custom_themes.push(theme),
@@ -284,11 +316,11 @@ mod tests {
     use super::*;
 
     fn theme(id: &str, name: &str) -> CustomTheme {
-        CustomTheme { id: id.into(), name: name.into(), base: Base::Dark, bg: "#101418".into(), surface: "#1B2128".into(), text: "#F2F2F2".into(), accent: "#E0A030".into() }
+        CustomTheme { id: id.into(), name: name.into(), base: Base::Dark, bg: "#101418".into(), surface: "#1B2128".into(), text: "#F2F2F2".into(), accent: "#E0A030".into(), corners: Corners::Standard, font: TitleFont::Geist }
     }
 
     fn input(id: Option<&str>, name: &str) -> ThemeInput {
-        ThemeInput { id: id.map(Into::into), name: name.into(), base: Base::Light, bg: "fafafa".into(), surface: "#eeeeee".into(), text: "#111111".into(), accent: "#3366CC".into() }
+        ThemeInput { id: id.map(Into::into), name: name.into(), base: Base::Light, bg: "fafafa".into(), surface: "#eeeeee".into(), text: "#111111".into(), accent: "#3366CC".into(), corners: Corners::Round, font: TitleFont::Fredoka }
     }
 
     #[test]
@@ -340,6 +372,19 @@ mod tests {
     }
 
     #[test]
+    fn corners_and_font_survive_old_and_future_files() {
+        let read = |extra: &str| -> CustomTheme {
+            serde_json::from_str(&format!(r##"{{"id":"t-1","name":"Nuit","base":"dark","bg":"#000000","surface":"#0A0A0A","text":"#FFFFFF","accent":"#FF8800"{extra}}}"##)).unwrap()
+        };
+        assert_eq!((read("").corners, read("").font), (Corners::Standard, TitleFont::Geist));
+        let styled = read(r#","corners":"sharp","font":"tektur""#);
+        assert_eq!((styled.corners, styled.font), (Corners::Sharp, TitleFont::Tektur));
+        let future = read(r#","corners":"wavy","font":3"#);
+        assert_eq!((future.corners, future.font), (Corners::Standard, TitleFont::Geist));
+        assert_eq!(clean(styled.clone()), Some(styled));
+    }
+
+    #[test]
     fn active_theme_needs_a_known_id() {
         let mut s = Settings { custom_themes: vec![theme("t-1", "Nuit")], custom_theme: Some("t-9".into()), ..Default::default() };
         assert!(active(&s).is_none());
@@ -354,6 +399,7 @@ mod tests {
         assert_eq!(id, "t-16");
         let t = &s.custom_themes[0];
         assert_eq!((t.name.as_str(), t.bg.as_str(), t.base), ("Jour doux", "#FAFAFA", Base::Light));
+        assert_eq!((t.corners, t.font), (Corners::Round, TitleFont::Fredoka));
         // Même id : remplacé sur place.
         upsert(&mut s, input(Some(&id), "Jour"), 0).unwrap();
         assert_eq!(s.custom_themes.len(), 1);

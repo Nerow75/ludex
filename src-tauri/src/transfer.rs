@@ -924,6 +924,8 @@ mod tests {
             surface: "#EAE3D6".into(),
             text: "#3A3A3A".into(),
             accent: "#0D9488".into(),
+            corners: crate::custom_theme::Corners::Round,
+            font: crate::custom_theme::TitleFont::Bodoni,
         }];
         d.settings.custom_theme = Some("t-ab".into());
         d.settings.couch_backdrop = crate::custom_theme::CouchBackdrop::Particles;
@@ -1268,6 +1270,8 @@ mod tests {
             surface: "#1B2128".into(),
             text: "#FFFFFF".into(),
             accent: accent.into(),
+            corners: Default::default(),
+            font: Default::default(),
         };
         here.settings.custom_themes = vec![theme("t-1", "Nuit", "#14B8A6")];
         here.settings.custom_theme = Some("t-1".into());

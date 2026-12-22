@@ -69,7 +69,7 @@ describe("knownAccent", () => {
 
 describe("thèmes à accent propre", () => {
   it("reconnaît Crépuscule, Phosphore et Brume, pas les autres", () => {
-    expect(THEMES.filter(hasOwnAccent)).toEqual(["dusk", "phosphor", "mist"]);
+    expect(THEMES.filter(hasOwnAccent)).toEqual(["dusk", "phosphor", "abyss", "ember", "grove", "arcade", "velvet", "mist", "sorbet", "lagoon", "citrus", "cartridge"]);
   });
 
   it("retire data-accent sous un thème à accent propre", () => {
