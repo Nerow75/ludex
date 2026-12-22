@@ -264,7 +264,7 @@ pub fn set_notification(app: AppHandle, kind: crate::notify::Kind, value: bool) 
 #[tauri::command]
 pub fn set_discord_presence(app: AppHandle, value: bool) -> Result<SettingsInfo, String> {
     update_settings(&app, |s| s.discord_presence = value);
-    refresh_discord(&app);
+    refresh_tray(&app, false);
     publish(&app)
 }
 

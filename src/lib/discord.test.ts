@@ -4,8 +4,9 @@ import type { DiscordState } from "./api";
 
 describe("discordHelp", () => {
   it("dit ce qui est montré, avec ou sans le nom du jeu", () => {
-    expect(discordHelp(true, false)).toContain("le jeu, son launcher");
+    expect(discordHelp(true, false)).toContain("le jeu en cours, son launcher");
     expect(discordHelp(true, true)).toContain("sans le nom du jeu");
+    for (const text of [discordHelp(true, false), discordHelp(true, true)]) expect(text).toContain("Les jeux masqués n'apparaissent jamais");
     expect(discordHelp(false, false)).toBe("Pas encore disponible dans cette version de Ludex.");
     for (const text of [discordHelp(true, false), discordHelp(true, true), discordHelp(false, true)]) expect(text).not.toContain("—");
   });

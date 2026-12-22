@@ -1,4 +1,4 @@
-//! Statut Discord (Rich Presence) des parties lancées depuis Ludex.
+//! Statut Discord (Rich Presence) des parties suivies par Ludex, lancées depuis Ludex ou ailleurs.
 //!
 //! Discord ne reconnaît pas tout seul beaucoup de jeux (« Autres », Riot, Xbox…) : Ludex lui dit
 //! ce qui tourne, d'après son propre suivi des sessions (`session.rs`). Connexion au client Discord
@@ -9,7 +9,7 @@
 //! nommé par `pid` s'arrête : Ludex quitté ou planté, plus rien n'est affiché.
 //!
 //! Désactivé tant que `DISCORD_APP_ID` est vide (application à créer par le propriétaire de Ludex
-//! dans le Discord Developer Portal, voir `CLAUDE.md`) et tant que le réglage `discordPresence` est
+//! dans le Discord Developer Portal, voir `docs/claude/integration-windows.md`) et tant que le réglage `discordPresence` est
 //! faux (par défaut : choix de l'utilisateur pour sa vie privée).
 //!
 //! Tout se passe dans un fil à part (`ludex-discord`) : le fil des sessions ne fait qu'envoyer un
@@ -29,8 +29,8 @@ use std::time::{Duration, Instant, SystemTime, UNIX_EPOCH};
 /// Ludex > General Information > Application ID). Vide : statut Discord désactivé partout.
 pub const DISCORD_APP_ID: &str = "";
 
-/// Nom de l'image du logo téléversée dans Rich Presence > Art Assets de l'application.
-pub const LOGO_ASSET: &str = "ludex";
+/// Logo de Ludex, fichier public du dépôt : aucune image à téléverser dans l'application Discord.
+pub const LOGO_URL: &str = "https://raw.githubusercontent.com/Nerow75/ludex/main/src-tauri/icons/icon.png";
 
 /// Au plus une tentative de connexion pendant ce délai.
 pub const RETRY: Duration = Duration::from_secs(30);
@@ -42,6 +42,8 @@ const MAX_FRAME: usize = 64 * 1024;
 const PIPES: u32 = 10;
 /// Longueur maximale d'un texte de l'activité (Discord en accepte 128).
 const MAX_TEXT: usize = 120;
+/// Adresse d'image plus longue : pas envoyée, Discord refuserait l'activité entière.
+const MAX_URL: usize = 256;
 
 const OP_HANDSHAKE: u32 = 0;
 const OP_FRAME: u32 = 1;
@@ -243,12 +245,29 @@ const DISCORD_PIPE: &str = r"\\.\pipe\discord-ipc";
 pub struct Shown {
     pub title: String,
     pub platform: Platform,
-    pub steam_appid: Option<u32>,
+    pub console: Option<&'static str>,
+    pub cover: Option<String>,
+    pub hidden: bool,
 }
 
 impl Shown {
-    pub fn of(game: &Game) -> Self {
-        Shown { title: game.title.clone(), platform: game.platform, steam_appid: game.steam_appid }
+    /// `source` : adresse publique d'où vient la jaquette en cache (`ImageCache::source`).
+    pub fn of(game: &Game, source: Option<String>) -> Self {
+        Shown {
+            title: game.title.clone(),
+            platform: game.platform,
+            console: game.emulation.as_ref().map(|e| e.system_name),
+            cover: source.or_else(|| game.steam_appid.filter(|&a| a > 0).map(cover_url)).filter(|u| u.len() <= MAX_URL),
+            hidden: game.hidden,
+        }
+    }
+
+    fn line(&self) -> String {
+        match self.console {
+            Some("Arcade") => tr!("Jeu d'arcade", "Arcade game"),
+            Some(console) => tr!("Sur {console}", "On {console}"),
+            None => launcher_line(self.platform).to_string(),
+        }
     }
 }
 
@@ -279,7 +298,7 @@ pub fn launcher_line(platform: Platform) -> &'static str {
         Platform::Arc => tr_str!("Sur Arc", "On Arc"),
         Platform::Plarium => tr_str!("Sur Plarium Play", "On Plarium Play"),
         Platform::Emulation => tr_str!("Sur un émulateur", "On an emulator"),
-        Platform::Other => tr_str!("Lancé depuis Ludex", "Launched from Ludex"),
+        Platform::Other => tr_str!("Sur PC", "On PC"),
     }
 }
 
@@ -299,42 +318,34 @@ pub fn field(text: &str) -> String {
     }
 }
 
-/// Image du jeu : en-tête de la boutique Steam, adresse publique https reconstruite depuis l'appid
-/// (même forme que la liste de souhaits, répond aussi pour les jeux aux images hachées). Jamais
-/// une image locale (Discord ne peut pas la lire), jamais une adresse venue d'ailleurs.
+/// Image de secours d'un jeu sans jaquette en cache : en-tête de la boutique Steam, adresse publique
+/// reconstruite depuis l'appid (répond aussi pour les jeux aux images hachées).
 pub fn cover_url(appid: u32) -> String {
     format!("https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/{appid}/header.jpg")
 }
 
 /// Activité envoyée à Discord. `start` en secondes Unix (compteur « écoulé » de Discord).
-/// `rich` : forme complète (nom du jeu dans la liste des membres par `status_display_type`, image
-/// du jeu) ; faux après un refus de Discord, logo et textes seulement.
+/// `rich` : forme complète (nom du jeu dans la liste des membres par `status_display_type`, images) ;
+/// faux après un refus de Discord, textes seulement (Discord montre alors l'icône de l'application).
 pub fn activity(shown: Option<&Shown>, start: u64, hide_name: bool, rich: bool) -> Value {
-    let timestamps = json!({ "start": start.saturating_mul(1000) });
-    let Some(shown) = shown.filter(|_| !hide_name) else {
-        // Nom caché (ou jeu pas encore relu) : ni titre, ni launcher, ni image du jeu.
-        return json!({
-            "details": tr_str!("En jeu", "In game"),
-            "timestamps": timestamps,
-            "assets": { "large_image": LOGO_ASSET, "large_text": "Ludex" },
-            "instance": false,
-        });
-    };
-    let title = field(&shown.title);
     let mut value = json!({
-        "details": title,
-        "state": launcher_line(shown.platform),
-        "timestamps": timestamps,
-        "assets": { "large_image": LOGO_ASSET, "large_text": "Ludex" },
+        "details": tr_str!("En jeu", "In game"),
+        "timestamps": { "start": start.saturating_mul(1000) },
         "instance": false,
     });
     if rich {
-        // « Joue à Hades » dans la liste des membres, plutôt que « Joue à Ludex ».
+        value["assets"] = json!({ "large_image": LOGO_URL, "large_text": "Ludex" });
+    }
+    let Some(shown) = shown.filter(|_| !hide_name) else { return value };
+    let title = field(&shown.title);
+    value["state"] = json!(shown.line());
+    if rich {
         value["status_display_type"] = json!(2);
-        if let Some(appid) = shown.steam_appid.filter(|&a| a > 0) {
-            value["assets"] = json!({ "large_image": cover_url(appid), "large_text": title, "small_image": LOGO_ASSET, "small_text": "Ludex" });
+        if let Some(cover) = &shown.cover {
+            value["assets"] = json!({ "large_image": cover, "large_text": title, "small_image": LOGO_URL, "small_text": "Ludex" });
         }
     }
+    value["details"] = json!(title);
     value
 }
 
@@ -403,7 +414,7 @@ pub struct Core {
     client_id: String,
     pid: u32,
     prefs: Prefs,
-    /// Parties en cours, dans l'ordre où elles ont commencé : la dernière est montrée.
+    /// Parties en cours, dans l'ordre où elles ont commencé : la dernière est montrée, hors jeux masqués.
     playing: Vec<Playing>,
     client: Option<Client>,
     /// Activité que Discord montre (d'après sa dernière réponse), `None` = rien.
@@ -476,7 +487,7 @@ impl Core {
         if self.client_id.is_empty() || !self.prefs.enabled {
             return None;
         }
-        let p = self.playing.last()?;
+        let p = self.playing.iter().rev().find(|p| p.shown.as_ref().is_none_or(|s| !s.hidden))?;
         Some(activity(p.shown.as_ref(), p.start, self.prefs.hide_name, self.rich))
     }
 
@@ -744,7 +755,11 @@ mod tests {
     }
 
     fn hades() -> Shown {
-        Shown { title: "Hades".into(), platform: Platform::Steam, steam_appid: Some(1_145_360) }
+        Shown { cover: Some(cover_url(1_145_360)), ..plain("Hades", Platform::Steam) }
+    }
+
+    fn plain(title: &str, platform: Platform) -> Shown {
+        Shown { title: title.into(), platform, console: None, cover: None, hidden: false }
     }
 
     fn on() -> Prefs {
@@ -768,19 +783,58 @@ mod tests {
         assert_eq!(a["timestamps"]["start"], 1_700_000_000_000u64);
         assert_eq!(a["status_display_type"], 2);
         assert_eq!(a["assets"]["large_image"], "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/header.jpg");
-        assert_eq!(a["assets"]["small_image"], LOGO_ASSET);
+        assert_eq!(a["assets"]["small_image"], LOGO_URL);
         assert_eq!(a["assets"]["large_text"], "Hades");
 
         // Sans appid : logo de Ludex, pas d'image du jeu.
-        let riot = Shown { title: "League of Legends".into(), platform: Platform::Riot, steam_appid: None };
+        let riot = plain("League of Legends", Platform::Riot);
         let a = activity(Some(&riot), 10, false, true);
-        assert_eq!(a["assets"], json!({ "large_image": LOGO_ASSET, "large_text": "Ludex" }));
+        assert_eq!(a["assets"], json!({ "large_image": LOGO_URL, "large_text": "Ludex" }));
         assert_eq!(a["state"], "Sur Riot Games");
 
-        // Forme simple : ni image du jeu, ni nom dans la liste des membres.
+        // Forme simple : ni image, ni nom dans la liste des membres.
         let a = activity(Some(&hades()), 10, false, false);
-        assert!(a.get("status_display_type").is_none());
-        assert_eq!(a["assets"]["large_image"], LOGO_ASSET);
+        assert!(a.get("status_display_type").is_none() && a.get("assets").is_none());
+    }
+
+    #[test]
+    fn shown_takes_the_public_cover_then_the_steam_header() {
+        let mut g = Game::new(Platform::Epic, "1", "Hades", crate::library::Launch::Uri(String::new()));
+        assert_eq!(Shown::of(&g, None).cover, None);
+        g.steam_appid = Some(0);
+        assert_eq!(Shown::of(&g, None).cover, None);
+        g.steam_appid = Some(1_145_360);
+        assert_eq!(Shown::of(&g, None).cover, Some(cover_url(1_145_360)));
+        let public = "https://store-images.s-microsoft.com/image/apps.1?w=600".to_string();
+        assert_eq!(Shown::of(&g, Some(public.clone())).cover, Some(public));
+        assert_eq!(Shown::of(&g, Some(format!("https://exemple.fr/{}", "a".repeat(300)))).cover, None);
+        assert!(!Shown::of(&g, None).hidden);
+        g.hidden = true;
+        assert!(Shown::of(&g, None).hidden);
+    }
+
+    #[test]
+    fn emulated_game_shows_its_console() {
+        let mut shown = Shown { console: Some("Game Boy Color"), ..plain("Pokémon Or", Platform::Emulation) };
+        assert_eq!(activity(Some(&shown), 10, false, true)["state"], "Sur Game Boy Color");
+        shown.console = Some("Arcade");
+        assert_eq!(activity(Some(&shown), 10, false, true)["state"], "Jeu d'arcade");
+        assert_eq!(crate::i18n::with(crate::i18n::Lang::En, || shown.line()), "Arcade game");
+        shown.console = None;
+        assert_eq!(activity(Some(&shown), 10, false, true)["state"], "Sur un émulateur");
+    }
+
+    #[test]
+    fn hidden_game_is_never_shown() {
+        let mut core = Core::new("123", 1);
+        core.set_prefs(on());
+        core.running("a", 100, Some(hades()));
+        core.running("b", 200, Some(Shown { hidden: true, ..plain("Secret", Platform::Other) }));
+        assert_eq!(core.wanted().unwrap()["details"], "Hades");
+        core.ended("a");
+        assert_eq!(core.wanted(), None);
+        core.reresolve(&|_| Some(plain("Secret", Platform::Other)));
+        assert_eq!(core.wanted().unwrap()["details"], "Secret");
     }
 
     #[test]
@@ -788,7 +842,7 @@ mod tests {
         let a = activity(Some(&hades()), 10, true, true);
         assert_eq!(a["details"], "En jeu");
         assert!(a.get("state").is_none() && a.get("status_display_type").is_none());
-        assert_eq!(a["assets"]["large_image"], LOGO_ASSET);
+        assert_eq!(a["assets"]["large_image"], LOGO_URL);
         assert!(!a.to_string().contains("Hades") && !a.to_string().contains("1145360"));
         // Jeu pas encore relu (reprise avant le premier scan) : même forme.
         assert_eq!(activity(None, 10, false, true)["details"], "En jeu");
@@ -803,7 +857,7 @@ mod tests {
         let cut = field(&long);
         assert_eq!(cut.chars().count(), MAX_TEXT);
         assert!(cut.ends_with('…'));
-        assert_eq!(launcher_line(Platform::Other), "Lancé depuis Ludex");
+        assert_eq!(launcher_line(Platform::Other), "Sur PC");
     }
 
     #[test]
@@ -844,8 +898,8 @@ mod tests {
         core.set_prefs(on());
         let l = log.clone();
         let mut connect = move || Ok(fake(&l, discord(false)));
-        core.running("a", 100, Some(Shown { title: "Premier".into(), platform: Platform::Epic, steam_appid: None }));
-        core.running("b", 200, Some(Shown { title: "Second".into(), platform: Platform::Xbox, steam_appid: None }));
+        core.running("a", 100, Some(plain("Premier", Platform::Epic)));
+        core.running("b", 200, Some(plain("Second", Platform::Xbox)));
         core.sync(Instant::now(), &mut connect);
         assert_eq!(core.sent.as_ref().unwrap()["details"], "Second");
         // Le premier qui redevient « running » (temps ajouté) ne passe pas devant.
@@ -902,7 +956,7 @@ mod tests {
         if let Some(client) = core.client.as_mut() {
             client.pipe = Box::new(Fake { inbox: VecDeque::new(), log: log.clone(), script: discord(false), broken: true });
         }
-        core.running("b", 2, Some(Shown { title: "Autre".into(), platform: Platform::Gog, steam_appid: None }));
+        core.running("b", 2, Some(plain("Autre", Platform::Gog)));
         assert_eq!(core.sync(t0 + RETRY * 2, &mut connect), None);
         assert_eq!(*opened.borrow(), 2);
         assert_eq!(core.sent.as_ref().unwrap()["details"], "Autre");
@@ -920,7 +974,7 @@ mod tests {
         assert_eq!(core.status().state, State::Connected);
         let sent = core.sent.clone().unwrap();
         assert!(sent.get("status_display_type").is_none());
-        assert_eq!(sent["assets"]["large_image"], LOGO_ASSET);
+        assert!(sent.get("assets").is_none());
     }
 
     #[test]

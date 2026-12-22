@@ -1285,10 +1285,8 @@ fn on_session_update<R: Runtime>(app: &tauri::AppHandle<R>, update: session::Upd
         let (app, id) = (app.clone(), update.game_id.clone());
         std::thread::spawn(move || auto_backup(&app, &id));
     }
-    // Statut Discord : message au fil `ludex-discord`, jamais d'attente ici. Seulement les jeux
-    // lancés depuis Ludex, comme l'annonce le réglage.
-    if !update.outside
-        && let Some(presence) = app.try_state::<discord::Presence>() {
+    // Statut Discord : message au fil `ludex-discord`, jamais d'attente ici.
+    if let Some(presence) = app.try_state::<discord::Presence>() {
         presence.session(&update.game_id, update.phase, update.start);
     }
     // Partie ouverte hors de Ludex : le jeu passe quand même dans les récents.
@@ -2614,13 +2612,14 @@ fn refresh_tray<R: Runtime>(app: &AppHandle<R>, force: bool) {
         presence.refresh();
     }
     let (Some(state), Some(_)) = (app.try_state::<AppState>(), app.tray_by_id(tray::TRAY_ID)) else { return };
-    let keep = lock(&state.data).map(|d| d.settings.keep_in_tray).unwrap_or(true);
+    let (keep, discord) = lock(&state.data).map(|d| (d.settings.keep_in_tray, d.settings.discord_presence)).unwrap_or((true, false));
+    let discord = discord::available().then_some(discord);
     let autostart = autostart_enabled(app);
     let Ok(entries) = lock(&state.games).map(|games| {
         let recent = tray::recent(&games, tray::RECENT_COUNT);
         // Mêmes jeux dans la Jump List (son fil ne la repose que si elle change).
         state.jump_list.set(&recent);
-        tray::entries(&recent, autostart, keep)
+        tray::entries(&recent, autostart, keep, discord)
     }) else {
         return;
     };
@@ -2704,6 +2703,11 @@ fn on_tray_menu<R: Runtime>(app: &AppHandle<R>, id: &str) {
         }
         Some(tray::Action::ToggleKeepInTray) => {
             update_settings(app, |s| s.keep_in_tray = !s.keep_in_tray);
+            refresh_tray(app, true);
+            let _ = settings::publish(app);
+        }
+        Some(tray::Action::ToggleDiscord) => {
+            update_settings(app, |s| s.discord_presence = !s.discord_presence);
             refresh_tray(app, true);
             let _ = settings::publish(app);
         }
@@ -3133,8 +3137,9 @@ pub fn run() {
             app.manage(discord::Presence::spawn(
                 move |id| {
                     let state = games.try_state::<AppState>()?;
-                    let games = lock(&state.games).ok()?;
-                    games.iter().find(|g| g.id == id).map(discord::Shown::of)
+                    let game = find_game(&state, id).ok()?;
+                    let source = lock(&state.images).ok().and_then(|images| images.source(&game, "cover").map(str::to_string));
+                    Some(discord::Shown::of(&game, source))
                 },
                 move || {
                     prefs

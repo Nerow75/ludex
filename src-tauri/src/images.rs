@@ -303,6 +303,11 @@ impl ImageCache {
         EXTENSIONS.iter().map(|ext| base.join(format!("{kind}.{ext}"))).find(|p| p.is_file())
     }
 
+    /// Adresse publique d'où vient l'image en cache d'un jeu, jamais celle d'une image locale ou perso.
+    pub fn source(&self, game: &Game, kind: &str) -> Option<&str> {
+        self.index.sources.get(&format!("{}/{kind}", game_dir(game))).map(String::as_str).filter(|u| allowed(u))
+    }
+
     /// Remplace les images distantes déjà en cache par leur URL `ludex`. Les images locales du
     /// launcher restent prioritaires. Renvoie vrai si le jeu a changé.
     pub fn apply(&self, game: &mut Game) -> bool {
@@ -561,6 +566,20 @@ mod tests {
         assert!(game.logo_url.as_deref().unwrap().starts_with(crate::library::ART_ORIGIN));
         assert!(cache.to_download(&[game]).is_empty());
         let _ = fs::remove_dir_all(root);
+    }
+
+    #[test]
+    fn source_is_the_public_address_of_a_cached_image() {
+        let mut cache = ImageCache::load(temp_root("source"));
+        let mut game = steam_game();
+        let public = format!("{CDN}/library_600x900_2x.jpg");
+        assert_eq!(cache.source(&game, "cover"), None);
+        cache.record(&job(&game, "cover", &public));
+        game.cover_url = Some(art_url(&game, "cover"));
+        assert_eq!(cache.source(&game, "cover"), Some(public.as_str()));
+        assert_eq!(cache.source(&game, "hero"), None);
+        cache.record(&job(&game, "cover", "https://ailleurs.example/image.jpg"));
+        assert_eq!(cache.source(&game, "cover"), None);
     }
 
     #[test]

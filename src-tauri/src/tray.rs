@@ -17,6 +17,7 @@ const GAME_PREFIX: &str = "game:";
 const OPEN: &str = "open";
 const AUTOSTART: &str = "autostart";
 const KEEP_IN_TRAY: &str = "keep-in-tray";
+const DISCORD: &str = "discord";
 const QUIT: &str = "quit";
 const NO_RECENT: &str = "no-recent";
 /// Au-delà, le titre est coupé : le menu garde une largeur raisonnable.
@@ -37,6 +38,7 @@ pub enum Action {
     Open,
     ToggleAutostart,
     ToggleKeepInTray,
+    ToggleDiscord,
     Quit,
 }
 
@@ -85,7 +87,8 @@ fn item(id: &str, label: &str) -> Entry {
 }
 
 /// Contenu du menu : jeux récents, puis Ludex et ses réglages, puis « Quitter ».
-pub fn entries(recent: &[&Game], autostart: bool, keep_in_tray: bool) -> Vec<Entry> {
+/// `discord` : statut Discord activé ou non, `None` s'il n'existe pas dans cette version.
+pub fn entries(recent: &[&Game], autostart: bool, keep_in_tray: bool, discord: Option<bool>) -> Vec<Entry> {
     let mut list: Vec<Entry> = recent
         .iter()
         .map(|g| Entry::Item { id: format!("{GAME_PREFIX}{}", g.id), label: game_label(&g.title), enabled: true })
@@ -105,9 +108,11 @@ pub fn entries(recent: &[&Game], autostart: bool, keep_in_tray: bool) -> Vec<Ent
             ),
             checked: keep_in_tray,
         },
-        Entry::Separator,
-        item(QUIT, tr_str!("Quitter", "Quit")),
     ]);
+    if let Some(checked) = discord {
+        list.push(Entry::Check { id: DISCORD.to_string(), label: tr!("Montrer mes parties dans Discord", "Show my games in Discord"), checked });
+    }
+    list.extend([Entry::Separator, item(QUIT, tr_str!("Quitter", "Quit"))]);
     list
 }
 
@@ -120,6 +125,7 @@ pub fn action(id: &str) -> Option<Action> {
         OPEN => Some(Action::Open),
         AUTOSTART => Some(Action::ToggleAutostart),
         KEEP_IN_TRAY => Some(Action::ToggleKeepInTray),
+        DISCORD => Some(Action::ToggleDiscord),
         QUIT => Some(Action::Quit),
         _ => None,
     }
@@ -185,7 +191,7 @@ mod tests {
     #[test]
     fn menu_lists_games_then_settings_then_quit() {
         let g = game("730", "Counter-Strike 2", Some(1));
-        let list = entries(&[&g], true, false);
+        let list = entries(&[&g], true, false, None);
         assert_eq!(list[0], Entry::Item { id: "game:steam:730".into(), label: "Counter-Strike 2".into(), enabled: true });
         assert_eq!(list[1], Entry::Separator);
         assert_eq!(list[2], item(OPEN, "Ouvrir Ludex"));
@@ -197,8 +203,16 @@ mod tests {
     }
 
     #[test]
+    fn discord_switch_only_when_available() {
+        let list = entries(&[], false, true, Some(true));
+        assert!(matches!(&list[5], Entry::Check { id, checked: true, label } if id == DISCORD && label == "Montrer mes parties dans Discord"));
+        assert_eq!(list[6], Entry::Separator);
+        assert_eq!(list.len(), 8);
+    }
+
+    #[test]
     fn empty_menu_says_no_recent_game() {
-        let list = entries(&[], false, true);
+        let list = entries(&[], false, true, None);
         assert!(matches!(&list[0], Entry::Item { enabled: false, .. }));
         assert_eq!(list.len(), 7);
     }
@@ -206,20 +220,20 @@ mod tests {
     #[test]
     fn menu_speaks_english() {
         use crate::i18n::{Lang, with};
-        let list = with(Lang::En, || entries(&[], true, true));
+        let list = with(Lang::En, || entries(&[], true, true, None));
         assert_eq!(list[0], Entry::Item { id: NO_RECENT.into(), label: "No recent games".into(), enabled: false });
         assert_eq!(list[2], item(OPEN, "Open Ludex"));
         assert!(matches!(&list[3], Entry::Check { label, .. } if label == "Start with Windows"));
         assert!(matches!(&list[4], Entry::Check { label, .. } if label == "Keep Ludex in the system tray when closed"));
         assert_eq!(list[6], item(QUIT, "Quit"));
         // Le même menu en français : un changement de langue le fait reconstruire.
-        assert_ne!(list, with(Lang::Fr, || entries(&[], true, true)));
+        assert_ne!(list, with(Lang::Fr, || entries(&[], true, true, None)));
     }
 
     #[test]
     fn every_entry_maps_to_its_action() {
         let g = game("730", "CS2", Some(1));
-        let actions: Vec<Option<Action>> = entries(&[&g], false, true)
+        let actions: Vec<Option<Action>> = entries(&[&g], false, true, Some(false))
             .into_iter()
             .filter_map(|e| match e {
                 Entry::Item { id, .. } | Entry::Check { id, .. } => Some(action(&id)),
@@ -233,6 +247,7 @@ mod tests {
                 Some(Action::Open),
                 Some(Action::ToggleAutostart),
                 Some(Action::ToggleKeepInTray),
+                Some(Action::ToggleDiscord),
                 Some(Action::Quit)
             ]
         );
