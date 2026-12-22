@@ -3,6 +3,7 @@ import { chooseSavesDir, onSavesBackup, savesOverview, setAutoSaves, type SavesO
 import { formatBytes, relativeTime } from "../lib/format";
 import { t } from "../lib/i18n";
 import { SavesPanel } from "./SavesPanel";
+import { Switch } from "./SettingsView";
 import { EmptyState } from "./States";
 
 const copies = (n: number) => t.fiche.saves.count(n);
@@ -63,10 +64,7 @@ export function SavesPage() {
           <p className="saves__note">
             {t.fiche.saves.copiesIn} <span className="path" title={overview.dir}>{overview.dir}</span>{t.fiche.saves.kept}
           </p>
-          <label className="saves-page__auto">
-            <input type="checkbox" checked={overview.auto} onChange={(e) => toggleAuto(e.target.checked)} />
-            {t.fiche.saves.auto}
-          </label>
+          <Switch label={t.fiche.saves.auto} checked={overview.auto} onChange={toggleAuto} />
           {overview.status === "loading" && <p className="saves__note">{t.fiche.saves.loading}</p>}
           {overview.status === "unavailable" && <p className="saves__note">{t.fiche.saves.unavailable}</p>}
         </div>

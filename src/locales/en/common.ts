@@ -77,7 +77,7 @@ export default {
     notTracked: "Not tracked",
     neverPlayed: "Never played",
     minutes: (n: string) => `${n} min`,
-    hours: (n: string) => `${n} h`,
+    hours: (n: string) => `${n}h`,
     hoursMinutes: (h: number, m: number) => (m === 0 ? `${h}h` : `${h}h ${m}m`),
     dateAt: (date: string, clock: string) => `${date} at ${clock}`,
   },

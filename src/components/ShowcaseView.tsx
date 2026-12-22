@@ -99,7 +99,7 @@ export function ShowcaseView({ games, openGame }: SectionContext) {
                 ))}
               </ol>
               {rest.length > 0 && (
-                <ol className="vitrine__list" start={4}>
+                <ol className="vitrine__list vitrine__list--ranked" start={4}>
                   {rest.map((u, i) => (
                     <li key={`${u.gameId}/${u.apiName}`}>
                       <UnlockRow u={u} rank={i + 4} onOpen={open} side={u.percent !== null ? formatPercent(u.percent) : ""} />

@@ -325,10 +325,10 @@ describe("en anglais", () => {
       details: fiche({ releaseDate: Date.UTC(2020, 5, 1) / 1000 }),
     });
     expect(sortMeta(g, "size")).toBe("2.5 GB");
-    expect(sortMeta(g, "playtime")).toBe("1.5 h");
+    expect(sortMeta(g, "playtime")).toBe("1.5h");
     expect(sortMeta(g, "year")).toBe("2020");
     expect(sortMeta(g, "achievements")).toBe("3 / 10 achievements");
-    expect(sortMeta(g, "lifespan")).toBe("Main story: 10 h");
+    expect(sortMeta(g, "lifespan")).toBe("Main story: 10h");
     expect(sortMeta(g, "recent")).toBe("Never launched");
     const vide = jeu();
     expect(sortMeta(vide, "year")).toBe("Unknown year");

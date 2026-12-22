@@ -153,7 +153,7 @@ export function ScreenshotsPage({ onOpenGame }: Props) {
     <section className="shots-page" aria-label={text.title} aria-busy={loading} data-nav-2d>
       <div className="bar">
         <h2>
-          {text.title}{folders && <span><span className="sr-only">, </span>{shotCount(total)}</span>}
+          {text.title}{folders && <span><span className="sr-only">, </span>{total}</span>}
         </h2>
         {showKinds && (
           <div className="seg" role="group" aria-label={text.kindGroup}>

@@ -133,7 +133,7 @@ describe("en anglais", () => {
       lastPlayed: now - 2 * 86400,
       achievements: { store: "steam", unlocked: 40, total: 49, lastUnlocked: null },
     });
-    expect(rowLabel(g, false)).toBe("Hades, favorite, Steam, playtime 12 h, played 2 days ago, achievements 40 / 49");
+    expect(rowLabel(g, false)).toBe("Hades, favorite, Steam, playtime 12h, played 2 days ago, achievements 40 / 49");
     expect(rowLabel(jeu({ title: "Portal" }), true)).toBe("Portal, in game, Steam, never launched");
   });
   it("libraryAnnouncement et positionText", () => {

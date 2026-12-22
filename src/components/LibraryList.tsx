@@ -92,7 +92,7 @@ export function LibraryList({ games, selectedId, open, sort, playing, onSort, on
               title={t.library.list.sortBy(SORT_LABEL[c.sort])}
               onClick={() => onSort(c.sort!)}
             >
-              {t.library.list.columns[c.id]}
+              <span className="lhead__label">{t.library.list.columns[c.id]}</span>
               {sort === c.sort && <span className="lhead__dir" aria-hidden>{ASCENDING.has(c.sort) ? "↑" : "↓"}</span>}
             </button>
           ) : (
@@ -148,7 +148,7 @@ const ListRow = memo(function ListRow({ game, selected, expanded, playing, onSel
           {score !== null && <span className="lrow__score" title={t.common.sortMeta.rating(formatScore(score))}>{formatScore(score)}</span>}
           {playing ? <span className="live">{t.library.inGame}</span> : badge && <span className="live is-pending">{badge}</span>}
         </span>
-        <span className="lc--plat" title={platformsLabel(game)}>{platformsOf(game).map((p) => <LauncherIcon key={p} platform={p} />)}{game.versions ? list.versions(game.versions.length) : PLATFORM_LABEL[game.platform]}</span>
+        <span className="lc--plat" title={platformsLabel(game)}>{platformsOf(game).map((p) => <LauncherIcon key={p} platform={p} />)}<span className="lrow__plat">{game.versions ? list.versions(game.versions.length) : PLATFORM_LABEL[game.platform]}</span></span>
         <span className="lc--genres" title={genres}>
           {genres ? genres : <Missing />}
         </span>

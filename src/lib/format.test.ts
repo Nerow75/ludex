@@ -271,8 +271,8 @@ describe("en anglais", () => {
     expect(formatPlaytime(null)).toBe("Not tracked");
     expect(formatPlaytime(0)).toBe("Never played");
     expect(formatPlaytime(45)).toBe("45 min");
-    expect(formatPlaytime(150)).toBe("2.5 h");
-    expect(formatPlaytime(1240 * 60)).toBe("1,240 h");
+    expect(formatPlaytime(150)).toBe("2.5h");
+    expect(formatPlaytime(1240 * 60)).toBe("1,240h");
     expect(formatDuration(45 * 60)).toBe("45 min");
     expect(formatDuration(80 * 60)).toBe("1h 20m");
     expect(formatDuration(65 * 60)).toBe("1h 5m");
