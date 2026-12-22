@@ -33,10 +33,11 @@ pub enum Service {
     GogAchievements,
     SteamGuides,
     RetroArt,
+    RetroInfo,
 }
 
 impl Service {
-    pub const ALL: [Service; 16] = [
+    pub const ALL: [Service; 17] = [
         Service::Images,
         Service::Art,
         Service::Details,
@@ -53,6 +54,7 @@ impl Service {
         Service::GogAchievements,
         Service::SteamGuides,
         Service::RetroArt,
+        Service::RetroInfo,
     ];
 
     pub fn label(self) -> &'static str {
@@ -73,6 +75,7 @@ impl Service {
             Service::GogAchievements => tr_str!("Succès GOG", "GOG achievements"),
             Service::SteamGuides => tr_str!("Guides des succès Steam", "Steam achievement guides"),
             Service::RetroArt => tr_str!("Jaquettes des jeux d'émulateur", "Emulated game covers"),
+            Service::RetroInfo => tr_str!("Fiches des jeux d'émulateur", "Emulated game details"),
         }
     }
 
@@ -95,6 +98,7 @@ impl Service {
             Service::GogAchievements => tr_str!("API gameplay de GOG", "GOG gameplay API"),
             Service::SteamGuides => tr_str!("API Web de Steam (clé personnelle)", "Steam Web API (personal key)"),
             Service::RetroArt => tr_str!("libretro-thumbnails sur GitHub", "libretro-thumbnails on GitHub"),
+            Service::RetroInfo => tr_str!("libretro-database sur GitHub", "libretro-database on GitHub"),
         }
     }
 
@@ -561,6 +565,7 @@ pub fn collect(app: &tauri::AppHandle) -> Result<(Diagnostic, Vec<String>), Stri
         (Service::News, &state.news_busy),
         (Service::Workshop, &state.workshop_busy),
         (Service::RetroArt, &crate::retro_art::BUSY),
+        (Service::RetroInfo, &crate::retro_info::BUSY),
     ]
     .into_iter()
     .filter(|(_, flag)| flag.load(Ordering::SeqCst))

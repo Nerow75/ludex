@@ -37,6 +37,7 @@ mod recap;
 mod relocate;
 mod requirements;
 mod retro_art;
+mod retro_info;
 mod screenshots;
 mod stats;
 mod saves;
@@ -432,6 +433,7 @@ fn publish_details(app: &tauri::AppHandle, state: &AppState, fresh: &metadata::M
         for g in games.iter_mut() {
             let before = g.details.clone();
             fresh.apply(g);
+            retro_info::apply(g, &state.data_dir, fresh);
             corrections::apply_genres(g, genres.get(&g.id));
             if g.details != before
                 && let Some(details) = &g.details
@@ -452,7 +454,7 @@ fn publish_details(app: &tauri::AppHandle, state: &AppState, fresh: &metadata::M
 fn details_to_fetch(state: &AppState) -> Option<(metadata::MetaCache, Vec<u32>)> {
     let (cache, games) = (lock(&state.meta).ok()?, lock(&state.games).ok()?);
     let appids = cache.to_fetch(&games);
-    (!appids.is_empty()).then(|| (cache.clone(), appids))
+    (!appids.is_empty() || cache.needs_names(&games)).then(|| (cache.clone(), appids))
 }
 
 /// Demande en arrière-plan les fiches manquantes, puis met à jour l'état et le front lot par lot.
@@ -474,6 +476,37 @@ fn resolve_details(app: tauri::AppHandle) {
         // Les années de sortie départagent les homonymes : les durées sont cherchées après les fiches.
         resolve_hltb(app.clone());
     });
+}
+
+fn resolve_retro_info(app: tauri::AppHandle) {
+    let Some(state) = app.try_state::<AppState>() else { return };
+    let Ok(games) = lock(&state.games).map(|g| g.clone()) else { return };
+    let Some(work) = retro_info::start(&games, &state.data_dir) else { return };
+    std::thread::spawn(move || {
+        let Some(state) = app.try_state::<AppState>() else { return };
+        retro_info::run(work, &state.data_dir, || publish_retro_info(&app, &state));
+        resolve_hltb(app.clone());
+    });
+}
+
+fn publish_retro_info(app: &tauri::AppHandle, state: &AppState) {
+    let mut events = Vec::new();
+    let genres = lock(&state.data).map(|d| d.genres.clone()).unwrap_or_default();
+    if let (Ok(meta), Ok(mut games)) = (lock(&state.meta), lock(&state.games)) {
+        for g in games.iter_mut() {
+            let before = g.details.clone();
+            retro_info::apply(g, &state.data_dir, &meta);
+            corrections::apply_genres(g, genres.get(&g.id));
+            if g.details != before
+                && let Some(details) = &g.details
+            {
+                events.push(DetailsEvent { id: g.id.clone(), details: details.clone() });
+            }
+        }
+    }
+    for e in events {
+        let _ = app.emit(DETAILS_EVENT, e);
+    }
 }
 
 /// Événement `game-hltb` : durée de vie reçue pour un jeu après le scan.
@@ -517,7 +550,7 @@ fn hltb_to_fetch(state: &AppState) -> Option<(hltb::HltbCache, Vec<hltb::Query>)
 /// retrouvés, années de sortie) : leurs fils rappellent cette fonction en finissant.
 fn resolve_hltb(app: tauri::AppHandle) {
     let Some(state) = app.try_state::<AppState>() else { return };
-    if state.art_busy.load(Ordering::SeqCst) || state.meta_busy.load(Ordering::SeqCst) {
+    if state.art_busy.load(Ordering::SeqCst) || state.meta_busy.load(Ordering::SeqCst) || retro_info::BUSY.load(Ordering::SeqCst) {
         return;
     }
     if hltb_to_fetch(&state).is_none() || state.hltb_busy.swap(true, Ordering::SeqCst) {
@@ -1436,6 +1469,7 @@ fn store(state: &AppState, result: &mut ScanResult) -> Result<watch::Changes, St
             data.apply(g);
             art.apply(g);
             meta.apply(g);
+            retro_info::apply(g, &state.data_dir, &meta);
             // Les genres choisis par l'utilisateur, par-dessus ceux de la fiche.
             data.correct_genres(g);
             // Après la fiche : son année de sortie fait partie de la clé.
@@ -1470,6 +1504,7 @@ fn after_scan(app: &tauri::AppHandle, state: &AppState) {
     }
     resolve_art(app.clone());
     resolve_retro_art(app.clone());
+    resolve_retro_info(app.clone());
     resolve_images(app.clone());
     resolve_details(app.clone());
     resolve_hltb(app.clone());
@@ -2073,7 +2108,11 @@ fn set_genres(state: State<'_, AppState>, id: String, genres: Vec<String>) -> Re
     // Fiche refaite depuis le cache (genres de Steam), puis la correction s'il y en a une. Le cache
     // est relâché avant de prendre la bibliothèque (`publish_details` les prend dans l'autre sens).
     fresh.details = None;
-    lock(&state.meta)?.apply(&mut fresh);
+    {
+        let meta = lock(&state.meta)?;
+        meta.apply(&mut fresh);
+        retro_info::apply(&mut fresh, &state.data_dir, &meta);
+    }
     data.correct_genres(&mut fresh);
     if let Some(g) = lock(&state.games)?.iter_mut().find(|g| g.id == id) {
         g.details = fresh.details.clone();

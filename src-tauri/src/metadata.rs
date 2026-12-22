@@ -88,24 +88,24 @@ pub struct Details {
 /// Ce que la boutique dit d'un jeu, gardé tel quel dans le cache.
 #[derive(Clone, Debug, Default, PartialEq, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
-struct Item {
+pub(crate) struct Item {
     /// Identifiants des tags, du plus voté au moins voté (`TAG_COUNT` au plus).
     #[serde(default)]
-    tags: Vec<u32>,
+    pub(crate) tags: Vec<u32>,
     /// Catégories « joueurs » : solo, coop, écran partagé…
     #[serde(default)]
-    players: Vec<u32>,
+    pub(crate) players: Vec<u32>,
     /// Catégories « manette ».
     #[serde(default)]
-    controller: Vec<u32>,
+    pub(crate) controller: Vec<u32>,
     #[serde(default)]
-    developers: Vec<String>,
+    pub(crate) developers: Vec<String>,
     #[serde(default)]
-    publishers: Vec<String>,
+    pub(crate) publishers: Vec<String>,
     #[serde(default)]
-    release_date: Option<u64>,
+    pub(crate) release_date: Option<u64>,
     #[serde(default)]
-    description: Option<String>,
+    pub(crate) description: Option<String>,
 }
 
 #[derive(Clone, Debug, Serialize, Deserialize)]
@@ -428,6 +428,14 @@ impl MetaCache {
         fs::rename(&tmp, &self.path).map_err(|e| e.to_string())
     }
 
+    pub(crate) fn describe(&self, item: Item) -> Details {
+        item.details(&self.tag_names)
+    }
+
+    pub fn needs_names(&self, games: &[Game]) -> bool {
+        self.names_stale() && crate::retro_info::has_emulated(games)
+    }
+
     /// Reporte la fiche connue du jeu. Renvoie vrai si elle a changé.
     pub fn apply(&self, game: &mut Game) -> bool {
         let details = game
@@ -499,6 +507,12 @@ impl MetaCache {
                     return false;
                 }
             }
+        }
+        if appids.is_empty() && !self.outdated() {
+            if let Err(e) = self.save() {
+                log::warn!("Cache des fiches non enregistré : {e}");
+            }
+            on_batch(self);
         }
         for (i, batch) in appids.chunks(BATCH).enumerate() {
             if i > 0 {
