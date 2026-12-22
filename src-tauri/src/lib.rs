@@ -490,6 +490,17 @@ fn resolve_retro_info(app: tauri::AppHandle) {
     });
 }
 
+fn resolve_wiki(app: tauri::AppHandle) {
+    let Some(state) = app.try_state::<AppState>() else { return };
+    let Ok(games) = lock(&state.games).map(|g| g.clone()) else { return };
+    let Some(work) = retro_info::wiki::start(&games, &state.data_dir) else { return };
+    std::thread::spawn(move || {
+        let Some(state) = app.try_state::<AppState>() else { return };
+        retro_info::wiki::run(work, &state.data_dir, || publish_retro_info(&app, &state));
+        resolve_hltb(app.clone());
+    });
+}
+
 fn publish_retro_info(app: &tauri::AppHandle, state: &AppState) {
     let mut events = Vec::new();
     let genres = lock(&state.data).map(|d| d.genres.clone()).unwrap_or_default();
@@ -542,7 +553,7 @@ fn publish_hltb(app: &tauri::AppHandle, state: &AppState, fresh: &hltb::HltbCach
 /// Titres sans durée ou dont la durée a plus de 30 jours, avec une copie du cache à compléter.
 fn hltb_to_fetch(state: &AppState) -> Option<(hltb::HltbCache, Vec<hltb::Query>)> {
     let (cache, games) = (lock(&state.hltb).ok()?, lock(&state.games).ok()?);
-    let queries = cache.to_fetch(&games);
+    let queries = cache.to_fetch(games.iter().filter(|g| !retro_info::wiki::awaited(g, &state.data_dir)));
     (!queries.is_empty()).then(|| (cache.clone(), queries))
 }
 
@@ -1540,6 +1551,7 @@ fn after_scan(app: &tauri::AppHandle, state: &AppState) {
     resolve_art(app.clone());
     resolve_retro_art(app.clone());
     resolve_retro_info(app.clone());
+    resolve_wiki(app.clone());
     resolve_images(app.clone());
     resolve_details(app.clone());
     resolve_hltb(app.clone());
@@ -1901,6 +1913,13 @@ fn open_mod_page(app: tauri::AppHandle, state: State<'_, AppState>, id: String, 
     app.opener()
         .open_url(format!("steam://url/CommunityFilePage/{wanted}"), None::<&str>)
         .map_err(|e| tr!("Steam n'a pas répondu : {e}", "Steam didn't respond: {e}"))
+}
+
+#[tauri::command]
+fn open_wiki_page(app: tauri::AppHandle, state: State<'_, AppState>, id: String) -> Result<(), String> {
+    let page = find_game(&state, &id)?.details.and_then(|d| d.wiki);
+    let url = page.and_then(|p| retro_info::wiki::address(p.lang, &p.title)).ok_or(tr_str!("Aucun article Wikipédia pour ce jeu.", "No Wikipedia article for this game."))?;
+    app.opener().open_url(url, None::<&str>).map_err(|e| tr!("Navigateur non ouvert : {e}", "Browser not opened: {e}"))
 }
 
 /// Section « Vitrine » : total des succès, jeux à 100 %, dix plus rares, derniers déblocages.
@@ -3278,6 +3297,7 @@ pub fn run() {
             wishlist::wishlist_add,
             wishlist::wishlist_remove,
             wishlist::open_store_page,
+            open_wiki_page,
             epic_free::epic_free_games,
             epic_free::open_epic_free,
             showcase,

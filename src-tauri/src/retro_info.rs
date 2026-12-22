@@ -1,4 +1,5 @@
 mod rdb;
+pub mod wiki;
 
 use crate::library::emulation::{EmuInfo, clean_title, systems};
 use crate::library::{Game, Platform};
@@ -110,23 +111,34 @@ fn noon(year: u16, month: Option<u8>) -> Option<u64> {
     u64::try_from(day.and_hms_opt(12, 0, 0)?.and_utc().timestamp()).ok()
 }
 
-fn details(info: &EmuInfo, facts: &Facts, meta: &MetaCache) -> metadata::Details {
+fn details(info: &EmuInfo, facts: &Facts, page: Option<&wiki::Page>, meta: &MetaCache) -> metadata::Details {
     let together = facts.players.is_some_and(|p| p > 1) && !HANDHELDS.contains(&info.system);
-    meta.describe(metadata::Item {
+    let article = page.and_then(wiki::Page::article);
+    let details = meta.describe(metadata::Item {
         tags: rdb::tags(&facts.genres),
         players: if together { vec![SHARED_SCREEN] } else { Vec::new() },
         developers: facts.developers.clone(),
         publishers: facts.publishers.clone(),
         release_date: facts.year.and_then(|y| noon(y, facts.month)),
+        description: article.map(|(_, a)| a.text.clone()),
         ..metadata::Item::default()
-    })
+    });
+    metadata::Details {
+        wiki: article.map(|(lang, a)| metadata::WikiPage { lang, title: a.title.clone() }),
+        other_title: page.and_then(|p| p.name.clone()),
+        ..details
+    }
 }
 
 pub fn apply(game: &mut Game, dir: &Path, meta: &MetaCache) {
     let Some(info) = emulated(game) else { return };
-    if let Some(facts) = known(info, &game.title, dir) {
-        game.details = Some(details(info, &facts, meta));
+    let page = wiki::known(info, &game.title, dir).filter(|p| p.name.is_some());
+    let facts = known(info, &game.title, dir);
+    if page.is_none() && facts.is_none() {
+        return;
     }
+    let facts = facts.unwrap_or_default().or(page.as_ref().map(|p| &p.facts));
+    game.details = Some(details(info, &facts, page.as_ref(), meta));
 }
 
 pub struct Work {

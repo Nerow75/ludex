@@ -33,6 +33,23 @@ impl Facts {
     pub fn is_empty(&self) -> bool {
         self.year.is_none() && self.genres.is_empty() && self.developers.is_empty() && self.publishers.is_empty()
     }
+
+    pub fn or(mut self, other: Option<&Facts>) -> Facts {
+        let Some(other) = other else { return self };
+        if self.year.is_none() {
+            (self.year, self.month) = (other.year, other.month);
+        }
+        if tags(&self.genres).is_empty() {
+            self.genres.clone_from(&other.genres);
+        }
+        if self.developers.is_empty() {
+            self.developers.clone_from(&other.developers);
+        }
+        if self.publishers.is_empty() {
+            self.publishers.clone_from(&other.publishers);
+        }
+        self
+    }
 }
 
 struct Reader<'a> {
@@ -262,6 +279,33 @@ const GENRE_TAGS: &[(&str, &[u32])] = &[
     ("interactive fiction", &[11014, 21]),
     ("interactive movie", &[18594, 21]),
     ("dating", &[9551]),
+    ("role-playing", &[122]),
+    ("japanese role-playing", &[4434, 122]),
+    ("tactical role-playing", &[21725, 122, 9]),
+    ("massively multiplayer online role-playing", &[1754, 128, 122]),
+    ("action-adventure", &[4106, 19, 21]),
+    ("first-person shooter", &[1663, 19]),
+    ("third-person shooter", &[3814, 19]),
+    ("run and gun", &[1774, 19]),
+    ("shoot 'em up", &[4255, 19]),
+    ("stealth", &[1687, 19]),
+    ("metroidvania", &[1628, 19, 21]),
+    ("open world", &[1695]),
+    ("real-time strategy", &[1676, 9]),
+    ("turn-based strategy", &[1741, 9]),
+    ("social simulation", &[10235, 599]),
+    ("life simulation", &[10235, 599]),
+    ("farm life sim", &[87918, 10235, 599]),
+    ("city-building", &[4328, 599]),
+    ("vehicle simulation", &[599]),
+    ("sim racing", &[699, 599]),
+    ("kart racing", &[699]),
+    ("arcade racing", &[699]),
+    ("association football", &[701]),
+    ("horror", &[1667]),
+    ("graphic adventure", &[1698, 21]),
+    ("point-and-click adventure", &[1698, 21]),
+    ("falling block puzzle", &[1664, 597]),
 ];
 
 pub fn tags(genres: &[String]) -> Vec<u32> {
@@ -269,7 +313,8 @@ pub fn tags(genres: &[String]) -> Vec<u32> {
         .iter()
         .flat_map(|g| g.split(['/', ',', ';']))
         .filter_map(|g| {
-            let name = g.trim().to_lowercase();
+            let lower = g.trim().to_lowercase();
+            let name = [" video game", " game", " video"].iter().find_map(|end| lower.strip_suffix(end)).unwrap_or(&lower);
             GENRE_TAGS.iter().find(|(n, _)| *n == name).map(|(_, t)| *t)
         })
         .collect();

@@ -46,7 +46,7 @@ Ludex réunit dans une seule bibliothèque les jeux installés sur ton PC Window
 - Accueil « Pour toi » : jeu du soir, parties à reprendre, idées par ambiance, pile de jeux pas encore lancés.
 - Fiche de chaque jeu : temps de jeu, sessions, succès Steam et GOG, captures, sauvegardes, configuration requise comparée à ton PC, actualités, mods, performances.
 - Temps de jeu mesuré par Ludex pour les launchers qui n'en gardent pas (Epic, Ubisoft, Riot, Xbox…), même pour un jeu lancé hors de Ludex tant que Ludex est ouvert, historique, journal, récap de la semaine, du mois et de l'année, statistiques.
-- Copie automatique des sauvegardes en fin de partie (emplacements de la base communautaire Ludusavi) et restauration.
+- Copie automatique des sauvegardes en fin de partie (emplacements de la base communautaire Ludusavi, et dossiers des émulateurs) et restauration.
 - Mode canapé pour la TV, entièrement à la manette, recherche et filtres compris.
 - Recherche rapide de n'importe où (Alt+Espace par défaut), zone de notification, Jump List et raccourcis sur le Bureau.
 - Stockage : place des jeux par disque et jeux à désinstaller.
@@ -132,6 +132,8 @@ Ludex ne crée aucun compte et n'envoie aucune télémétrie. Il contacte seulem
 | `github.com`, `api.github.com` (versions bêta seulement) | Mises à jour de Ludex | Rien (lecture de la dernière version, puis téléchargement de l'installeur) |
 | `raw.githubusercontent.com` | Base des sauvegardes Ludusavi | Rien (téléchargement de la liste, une fois par semaine au plus) |
 | `api.github.com`, `raw.githubusercontent.com` | Jaquettes des jeux d'émulateur ([libretro-thumbnails](https://github.com/libretro-thumbnails)) | Nom de la console, puis adresse de la jaquette retenue |
+| `raw.githubusercontent.com` | Genre, année et studio des jeux d'émulateur ([libretro-database](https://github.com/libretro/libretro-database)) | Nom de la console |
+| `www.wikidata.org`, `fr.wikipedia.org`, `en.wikipedia.org` | Description des jeux d'émulateur | Titres et consoles de ces jeux |
 | `store.steampowered.com` | Jaquettes, configuration requise, liste de souhaits | Titres des jeux à habiller, numéros Steam (appids), texte cherché dans les souhaits |
 | `api.steampowered.com` | Fiches, tags, actualités, rareté des succès, mods | Numéros Steam des jeux et des mods, langue |
 | `displaycatalog.mp.microsoft.com` | Jaquettes des jeux absents de Steam | Titres de ces jeux |
@@ -176,4 +178,4 @@ Ludex est un logiciel libre distribué sous la licence publique générale GNU (
 
 Ludex est un projet indépendant. Il n'est affilié à aucun des launchers ni des services cités (Valve, Epic Games, GOG, Ubisoft, Electronic Arts, Blizzard, Rockstar Games, Microsoft, Riot Games, Amazon, itch.io, Heroic, Mojang, HoYoverse, Wargaming, Humble Bundle, IndieGala, Legacy Games, Game Jolt, Meta, Big Fish Games, Arc Games, Plarium, HowLongToBeat, Discord…). Leurs noms, logos et marques appartiennent à leurs propriétaires respectifs et ne sont utilisés que pour indiquer d'où vient chaque jeu.
 
-Logos des launchers tirés de [Simple Icons](https://simpleicons.org) (CC0) quand ils y figurent. Emplacements des sauvegardes : [Ludusavi Manifest](https://github.com/mtkennerly/ludusavi-manifest). Durées de vie : [HowLongToBeat](https://howlongtobeat.com). Jaquettes des jeux d'émulateur : [libretro-thumbnails](https://github.com/libretro-thumbnails). Noms des jeux d'arcade : [ES-DE](https://es-de.org) (MIT), d'après [MAME](https://www.mamedev.org) et [FinalBurn Neo](https://github.com/finalburnneo/FBNeo).
+Logos des launchers tirés de [Simple Icons](https://simpleicons.org) (CC0) quand ils y figurent. Emplacements des sauvegardes : [Ludusavi Manifest](https://github.com/mtkennerly/ludusavi-manifest). Durées de vie : [HowLongToBeat](https://howlongtobeat.com). Jaquettes des jeux d'émulateur : [libretro-thumbnails](https://github.com/libretro-thumbnails). Fiches des jeux d'émulateur : [libretro-database](https://github.com/libretro/libretro-database) (CC BY-SA 4.0), [Wikidata](https://www.wikidata.org) (CC0) et [Wikipédia](https://fr.wikipedia.org) (CC BY-SA 4.0). Noms des jeux d'arcade : [ES-DE](https://es-de.org) (MIT), d'après [MAME](https://www.mamedev.org) et [FinalBurn Neo](https://github.com/finalburnneo/FBNeo).

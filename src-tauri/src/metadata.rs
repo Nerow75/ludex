@@ -83,6 +83,16 @@ pub struct Details {
     /// Première sortie (secondes Unix) : la sortie d'origine pour un jeu arrivé plus tard sur Steam.
     pub release_date: Option<u64>,
     pub description: Option<String>,
+    pub wiki: Option<WikiPage>,
+    #[serde(skip)]
+    pub other_title: Option<String>,
+}
+
+#[derive(Clone, Debug, PartialEq, Serialize)]
+pub struct WikiPage {
+    pub lang: &'static str,
+    #[serde(skip)]
+    pub title: String,
 }
 
 /// Ce que la boutique dit d'un jeu, gardé tel quel dans le cache.
@@ -297,6 +307,7 @@ impl Item {
             publishers: self.publishers.clone(),
             release_date: self.release_date,
             description: self.description.clone(),
+            ..Details::default()
         }
     }
 }

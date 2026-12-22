@@ -65,13 +65,13 @@ Chaque fichier garde les règles et les choix de son domaine. Un renvoi « voir 
 | ajoutes une commande Tauri, touches à `lib.rs`, `App.tsx`, au scan progressif, aux raccourcis clavier ou manette, ou ajoutes une dépendance Rust | `docs/claude/architecture.md` |
 | touches à la détection d'un launcher, aux dossiers « Jeux », aux jeux ajoutés à la main, à l'état d'installation ou au rescan automatique | `docs/claude/sources-jeux.md` |
 | touches aux dossiers de jeux choisis, aux versions d'un build, à l'ajout de fichiers ou de raccourcis, au glisser-déposer ou à la recherche de jeux sur le PC | `docs/claude/jeux-sans-launcher.md` |
-| touches aux émulateurs, aux ROMs ou à leurs jaquettes | `docs/claude/emulation.md` |
+| touches aux émulateurs, aux ROMs, à leurs jaquettes ou à leurs fiches | `docs/claude/emulation.md` |
 | touches au temps de jeu, à l'historique des sessions, au relevé de performances ou aux images par seconde | `docs/claude/temps-de-jeu.md` |
 | touches aux jaquettes, captures d'écran, fiches, ambiances, durées de vie, configuration requise ou corrections par jeu | `docs/claude/images-et-fiches.md` |
 | touches aux actualités, aux mods Workshop, à la liste de souhaits ou aux jeux gratuits d'Epic | `docs/claude/boutiques.md` |
 | touches aux comptes GOG, Epic ou Steam, aux listes locales d'Ubisoft, Amazon Games ou itch.io, ou à la section « Pas installés » | `docs/claude/comptes.md` |
 | touches aux succès (Steam, GOG), aux guides pour platiner ou à la vitrine | `docs/claude/succes.md` |
-| touches à la copie ou à la restauration des sauvegardes de jeux | `docs/claude/sauvegardes.md` |
+| touches à la copie ou à la restauration des sauvegardes de jeux, émulateurs compris | `docs/claude/sauvegardes.md` |
 | touches au stockage, à « Désinstaller… », au déplacement d'un jeu ou des données lourdes | `docs/claude/stockage.md` |
 | ajoutes un champ à `user-data.json`, ou touches à l'export, à l'import ou à l'import depuis Playnite | `docs/claude/donnees-utilisateur.md` |
 | touches au lancement d'un jeu : options, écran de lancement, lien `ludex://`, raccourci, Jump List | `docs/claude/lancement.md` |

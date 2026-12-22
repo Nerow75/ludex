@@ -345,6 +345,11 @@ export default {
         name: "Jaquettes libretro-thumbnails (GitHub)",
         sent: "Nom de la console d'un jeu d'émulateur pour lire la liste des jaquettes (une fois par mois au plus), puis le nom de la jaquette retenue.",
       },
+      retroInfo: {
+        name: "Base de jeux libretro-database (GitHub)",
+        sent: "Nom de la console d'un jeu d'émulateur, pour lire la liste des genres, années et studios (une fois par mois au plus).",
+      },
+      wikipedia: { name: "Wikidata et Wikipédia", sent: "Titres et consoles des jeux d'émulateur, pour leur description, leur studio et leur année." },
       epic: { name: "Boutique Epic Games (jeux gratuits)", sent: "Rien : lecture de la liste publique des jeux offerts, en français ou en anglais, pays France." },
       images: { name: "Images de Steam, du Microsoft Store et d'Epic", sent: "Adresse de chaque image affichée, rien d'autre." },
       accounts: {

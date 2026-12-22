@@ -46,7 +46,7 @@ Ludex brings the games installed on your Windows PC into a single library, whate
 - "For you" home: tonight's game, games to resume, ideas by mood, backlog of games never started.
 - A page for every game: playtime, sessions, Steam and GOG achievements, screenshots, saves, system requirements compared with your PC, news, mods, performance.
 - Playtime measured by Ludex for launchers that don't keep it (Epic, Ubisoft, Riot, Xbox…), even for games launched outside Ludex while Ludex is open, history, journal, weekly, monthly and yearly recap, stats.
-- Automatic save backups at the end of a session (locations from the community Ludusavi database) and restore.
+- Automatic save backups at the end of a session (locations from the community Ludusavi database, and emulator folders) and restore.
 - Couch mode for the TV, fully usable with a controller, search and filters included.
 - Quick search from anywhere (Alt+Space by default), tray icon, Jump List and desktop shortcuts.
 - Storage: space used by games on each drive and games to uninstall.
@@ -132,6 +132,8 @@ Ludex creates no account and sends no telemetry. It only contacts the public ser
 | `github.com`, `api.github.com` (beta versions only) | Ludex updates | Nothing (reads the latest version, then downloads the installer) |
 | `raw.githubusercontent.com` | Ludusavi save database | Nothing (downloads the list, once a week at most) |
 | `api.github.com`, `raw.githubusercontent.com` | Emulated game covers ([libretro-thumbnails](https://github.com/libretro-thumbnails)) | Console name, then the address of the matching cover |
+| `raw.githubusercontent.com` | Genre, year and studio of emulated games ([libretro-database](https://github.com/libretro/libretro-database)) | Console name |
+| `www.wikidata.org`, `fr.wikipedia.org`, `en.wikipedia.org` | Description of emulated games | Titles and consoles of those games |
 | `store.steampowered.com` | Covers, system requirements, wishlist | Titles of games that need artwork, Steam numbers (appids), text searched in the wishlist |
 | `api.steampowered.com` | Game details, tags, news, achievement rarity, mods | Steam numbers of games and mods, language |
 | `displaycatalog.mp.microsoft.com` | Covers of games not on Steam | Titles of those games |
@@ -176,4 +178,4 @@ Ludex is free software released under the GNU General Public License (GPL), vers
 
 Ludex is an independent project. It isn't affiliated with any of the launchers or services mentioned (Valve, Epic Games, GOG, Ubisoft, Electronic Arts, Blizzard, Rockstar Games, Microsoft, Riot Games, Amazon, itch.io, Heroic, Mojang, HoYoverse, Wargaming, Humble Bundle, IndieGala, Legacy Games, Game Jolt, Meta, Big Fish Games, Arc Games, Plarium, HowLongToBeat, Discord…). Their names, logos and trademarks belong to their respective owners and are only used to show where each game comes from.
 
-Launcher logos from [Simple Icons](https://simpleicons.org) (CC0) when available there. Save locations: [Ludusavi Manifest](https://github.com/mtkennerly/ludusavi-manifest). Time to beat: [HowLongToBeat](https://howlongtobeat.com). Emulated game covers: [libretro-thumbnails](https://github.com/libretro-thumbnails). Arcade game names: [ES-DE](https://es-de.org) (MIT), from [MAME](https://www.mamedev.org) and [FinalBurn Neo](https://github.com/finalburnneo/FBNeo).
+Launcher logos from [Simple Icons](https://simpleicons.org) (CC0) when available there. Save locations: [Ludusavi Manifest](https://github.com/mtkennerly/ludusavi-manifest). Time to beat: [HowLongToBeat](https://howlongtobeat.com). Emulated game covers: [libretro-thumbnails](https://github.com/libretro-thumbnails). Emulated game details: [libretro-database](https://github.com/libretro/libretro-database) (CC BY-SA 4.0), [Wikidata](https://www.wikidata.org) (CC0) and [Wikipedia](https://en.wikipedia.org) (CC BY-SA 4.0). Arcade game names: [ES-DE](https://es-de.org) (MIT), from [MAME](https://www.mamedev.org) and [FinalBurn Neo](https://github.com/finalburnneo/FBNeo).

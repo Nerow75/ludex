@@ -57,6 +57,7 @@ export function fiche(fields: Partial<GameDetails> = {}): GameDetails {
     publishers: [],
     releaseDate: null,
     description: null,
+    wiki: null,
     ...fields,
   };
 }

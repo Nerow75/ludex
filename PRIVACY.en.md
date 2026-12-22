@@ -34,6 +34,14 @@ Every request goes straight from your PC to the service, over HTTPS, without coo
 | `api.github.com` | After a scan, for each console with emulated games, once a month at most (no redirects) | The console's repository name at [libretro-thumbnails](https://github.com/libretro-thumbnails) ("Nintendo_-_Game_Boy_Advance"): reads the list of covers |
 | `raw.githubusercontent.com` | For a game whose name matches a cover in the list | The image address (console and cover name) |
 
+### Emulated game details
+
+| Host | When | Sent |
+| --- | --- | --- |
+| `raw.githubusercontent.com` | After a scan, for each console with emulated games, once a month at most (no redirects) | The name of the console's database at [libretro-database](https://github.com/libretro/libretro-database): the whole database is downloaded, then games are looked up on your PC |
+| `www.wikidata.org` | After a scan, once per title (read again after six months if found, a month and a half otherwise), one request per second at most (no redirects) | The game title and its console's Wikidata number, then the numbers of the entries found |
+| `fr.wikipedia.org`, `en.wikipedia.org` | When a game found on Wikidata has an article (no redirects) | The article title, to read its introduction |
+
 ### Steam (no account)
 
 | Host and address | When | Sent |
@@ -65,7 +73,7 @@ Every request goes straight from your PC to the service, over HTTPS, without coo
 
 | Host | When | Sent |
 | --- | --- | --- |
-| `howlongtobeat.com` | After a scan, one request every 1.2 s, each title kept 30 days | A request for a search token (`init`), then the words of the game title; if the search address has changed, the home page and its scripts are read to find it again |
+| `howlongtobeat.com` | After a scan, one request every 1.2 s, each title kept 30 days | A request for a search token (`init`), then the words of the game title (and, for an emulated game that isn't found, those of its English title); if the search address has changed, the home page and its scripts are read to find it again |
 
 ### Optional accounts: GOG and Epic Games (off by default)
 
@@ -128,7 +136,7 @@ These addresses are built by Ludex from a Steam number or an image name; Ludex d
 
 ## Only sent if you do it
 
-- **Titles**: the title sent to Steam, the Microsoft Store and HowLongToBeat is the one Ludex shows. For an "Other" game it comes from the executable or folder name; if you rename a game, the new title is used. Search aliases stay on your PC.
+- **Titles**: the title sent to Steam, the Microsoft Store, HowLongToBeat and Wikidata is the one Ludex shows. For an "Other" game it comes from the executable or folder name; if you rename a game, the new title is used. Search aliases stay on your PC.
 - **Links**: "Open the repository", "Read on Steam", "View in Steam", "View on Epic" open your browser, Steam or the Epic launcher on an address set by Ludex.
 - **Diagnostics report**: copied to the clipboard only when you click "Copy report". It is anonymized (folder and user name replaced by `%USERPROFILE%` and `%USERNAME%`, Steam account hidden); you decide who to send it to.
 - **Report a problem**: "Open GitHub" opens a `github.com/Nerow75/ludex/issues/new` page in your browser, already filled with the text shown in Ludex, so that text is passed to GitHub when the page opens and published only if you submit it there: Ludex, Windows and WebView2 versions, launchers found with their number of games, services with errors, module of the latest log errors. No folders, game titles or error texts. "Copy message" puts the full diagnostics report in the clipboard, to send privately: it mentions folders and game titles.

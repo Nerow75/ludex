@@ -91,6 +91,7 @@ pub struct Query {
     key: String,
     title: String,
     year: Option<i32>,
+    other: Option<String>,
 }
 
 fn now() -> u64 {
@@ -139,6 +140,11 @@ fn terms(title: &str) -> Vec<String> {
 fn release_year(game: &Game) -> Option<i32> {
     let secs = game.details.as_ref()?.release_date?;
     chrono::DateTime::from_timestamp(i64::try_from(secs).ok()?, 0).map(|d| d.year())
+}
+
+fn other_title(game: &Game) -> Option<String> {
+    let other = game.details.as_ref()?.other_title.clone()?;
+    (compact(&other) != compact(&game.title)).then_some(other)
 }
 
 fn key(title: &str, year: Option<i32>) -> String {
@@ -490,14 +496,14 @@ impl HltbCache {
     }
 
     /// Titres jamais cherchés, ou cherchés il y a plus de 30 jours (outils exceptés).
-    pub fn to_fetch(&self, games: &[Game]) -> Vec<Query> {
+    pub fn to_fetch<'a>(&self, games: impl IntoIterator<Item = &'a Game>) -> Vec<Query> {
         let mut seen = BTreeSet::new();
         games
-            .iter()
+            .into_iter()
             .filter(|g| !g.is_tool)
             .map(|g| {
                 let year = release_year(g);
-                Query { key: key(&g.title, year), title: g.title.clone(), year }
+                Query { key: key(&g.title, year), title: g.title.clone(), year, other: other_title(g) }
             })
             .filter(|q| compact(&q.title).len() >= 2)
             .filter(|q| self.titles.get(&q.key).is_none_or(|e| now().saturating_sub(e.checked) > REFRESH_AFTER))
@@ -520,10 +526,13 @@ impl HltbCache {
             if limit.is_some_and(|l| client.requests >= l) {
                 break;
             }
-            match client.search(&q.title, &mut moved) {
-                Ok(items) => {
+            let mut result = client.search(&q.title, &mut moved).map(|items| pick(&items, &q.title, q.year));
+            if let (Ok(None), Some(other)) = (&result, &q.other) {
+                result = client.search(other, &mut moved).map(|items| pick(&items, other, q.year));
+            }
+            match result {
+                Ok(times) => {
                     crate::diagnostic::ok(crate::diagnostic::Service::Hltb);
-                    let times = pick(&items, &q.title, q.year);
                     let found = times.is_some();
                     self.record(q.key, times);
                     if moved {

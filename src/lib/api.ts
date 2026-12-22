@@ -34,6 +34,7 @@ export interface GameDetails {
   /** Première sortie (secondes Unix). */
   releaseDate: number | null;
   description: string | null;
+  wiki: { lang: "fr" | "en" } | null;
 }
 
 /** Durées moyennes HowLongToBeat, en minutes (`null` : pas assez de joueurs). */
@@ -1512,6 +1513,7 @@ export const wishlistAdd = (appid: number) => invoke<Wishlist>("wishlist_add", {
 export const wishlistRemove = (appid: number) => invoke<Wishlist>("wishlist_remove", { appid });
 /** Page du jeu dans Steam (`steam://store/<appid>` reconstruit côté Rust). */
 export const openStorePage = (appid: number) => invoke<void>("open_store_page", { appid });
+export const openWikiPage = (id: string) => invoke<void>("open_wiki_page", { id });
 export const onWishlistChanged = (handler: (list: Wishlist) => void): Promise<UnlistenFn> =>
   listen<Wishlist>("wishlist-changed", (e) => handler(e.payload));
 export const onWishlistSale = (handler: (sales: WishSale[]) => void): Promise<UnlistenFn> =>

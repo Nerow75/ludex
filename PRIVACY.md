@@ -34,6 +34,14 @@ Toutes les requêtes partent directement de ton PC vers le service, en HTTPS, sa
 | `api.github.com` | Après un scan, pour chaque console qui a des jeux d'émulateur, au plus une fois par mois (sans redirection) | Nom du dépôt de la console chez [libretro-thumbnails](https://github.com/libretro-thumbnails) (« Nintendo_-_Game_Boy_Advance ») : lecture de la liste des jaquettes |
 | `raw.githubusercontent.com` | Pour un jeu dont le nom correspond à une jaquette de la liste | Adresse de l'image (nom de la console et de la jaquette) |
 
+### Fiches des jeux d'émulateur
+
+| Hôte | Quand | Envoyé |
+| --- | --- | --- |
+| `raw.githubusercontent.com` | Après un scan, pour chaque console qui a des jeux d'émulateur, au plus une fois par mois (sans redirection) | Nom de la base de la console chez [libretro-database](https://github.com/libretro/libretro-database) : la base entière est téléchargée, puis les jeux y sont cherchés sur ton PC |
+| `www.wikidata.org` | Après un scan, une fois par titre (relu au bout de six mois s'il est trouvé, d'un mois et demi sinon), une requête par seconde au plus (sans redirection) | Titre du jeu et numéro Wikidata de sa console, puis numéros des fiches trouvées |
+| `fr.wikipedia.org`, `en.wikipedia.org` | Quand un jeu trouvé sur Wikidata a un article (sans redirection) | Titre de l'article, pour lire son introduction |
+
 ### Steam (sans compte)
 
 | Hôte et adresse | Quand | Envoyé |
@@ -65,7 +73,7 @@ Toutes les requêtes partent directement de ton PC vers le service, en HTTPS, sa
 
 | Hôte | Quand | Envoyé |
 | --- | --- | --- |
-| `howlongtobeat.com` | Après un scan, une requête toutes les 1,2 s, chaque titre gardé 30 jours | Une demande de jeton de recherche (`init`), puis les mots du titre du jeu ; si l'adresse de recherche a changé, lecture de la page d'accueil et de ses scripts pour la retrouver |
+| `howlongtobeat.com` | Après un scan, une requête toutes les 1,2 s, chaque titre gardé 30 jours | Une demande de jeton de recherche (`init`), puis les mots du titre du jeu (et, pour un jeu d'émulateur introuvable, ceux de son titre anglais) ; si l'adresse de recherche a changé, lecture de la page d'accueil et de ses scripts pour la retrouver |
 
 ### Comptes facultatifs : GOG et Epic Games (désactivés par défaut)
 
@@ -128,7 +136,7 @@ Ces adresses sont construites par Ludex à partir d'un numéro Steam ou d'un nom
 
 ## Ce qui part seulement si tu le fais
 
-- **Titres** : le titre envoyé à Steam, au Microsoft Store et à HowLongToBeat est celui que Ludex affiche. Pour un jeu « Autres », il vient du nom de l'exécutable ou du dossier ; si tu renommes un jeu, c'est le nouveau titre qui est utilisé. Les alias de recherche, eux, restent sur ton PC.
+- **Titres** : le titre envoyé à Steam, au Microsoft Store, à HowLongToBeat et à Wikidata est celui que Ludex affiche. Pour un jeu « Autres », il vient du nom de l'exécutable ou du dossier ; si tu renommes un jeu, c'est le nouveau titre qui est utilisé. Les alias de recherche, eux, restent sur ton PC.
 - **Liens** : « Voir le dépôt », « Lire sur Steam », « Voir dans Steam », « Voir sur Epic » ouvrent ton navigateur, Steam ou le launcher Epic sur une adresse fixée par Ludex.
 - **Rapport de diagnostic** : copié dans le presse-papiers seulement quand tu cliques sur « Copier le rapport ». Il est anonymisé (dossier et nom d'utilisateur remplacés par `%USERPROFILE%` et `%USERNAME%`, compte Steam masqué) ; tu choisis à qui l'envoyer.
 - **Signaler un problème** : « Ouvrir GitHub » ouvre dans ton navigateur une page `github.com/Nerow75/ludex/issues/new` déjà remplie avec le texte affiché dans Ludex, donc transmis à GitHub à l'ouverture et publié seulement si tu valides là-bas : versions de Ludex, de Windows et de WebView2, launchers présents avec leur nombre de jeux, services en erreur, module des dernières erreurs du journal. Aucun dossier, titre de jeu ni texte d'erreur. « Copier le message » met le rapport de diagnostic complet dans le presse-papiers, à envoyer en privé : il cite des dossiers et des titres de jeux.

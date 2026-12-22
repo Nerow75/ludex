@@ -16,6 +16,7 @@ import {
   MAX_NOTE,
   MAX_TITLE,
   MOOD_LABEL,
+  openWikiPage,
   PLATFORM_LABEL,
   STATUS_LABEL,
   STATUSES,
@@ -415,7 +416,7 @@ function detailsLine(game: Game): { line: string; title: string } | null {
   const title = [
     d.developers.length > 0 && t.fiche.details.developers(d.developers.join(", ")),
     d.publishers.length > 0 && t.fiche.details.publishers(d.publishers.join(", ")),
-    d.releaseDate && t.fiche.details.release(formatDate(d.releaseDate)),
+    d.releaseDate && t.fiche.details.release(game.emulation ? String(year) : formatDate(d.releaseDate)),
   ]
     .filter(Boolean)
     .join("\n");
@@ -597,6 +598,22 @@ function SessionsTab({ game, history }: { game: Game; history: PastSession[] | n
 
 /** Jours montrés dans l'onglet « Journal » avant le lien vers le journal complet. */
 const TAB_DAYS = 5;
+
+function WikiSource({ id }: { id: string }) {
+  const [error, setError] = useState<string | null>(null);
+  const open = () => {
+    setError(null);
+    openWikiPage(id).catch((e) => setError(String(e)));
+  };
+  return (
+    <>
+      <button type="button" className="btn-ghost fiche__more" data-nav title={t.fiche.overview.wikiTitle} onClick={open}>
+        {t.fiche.overview.wiki}
+      </button>
+      {error && <p className="fiche__note" role="status">{error}</p>}
+    </>
+  );
+}
 
 /** Onglet « Journal » : derniers jours actifs du jeu, lus à l'ouverture, puis le journal complet. */
 function JournalTab({ game, playing, onJournal }: { game: Game; playing: boolean; onJournal: (game: Game) => void }) {
@@ -892,7 +909,8 @@ export function GameStrip({
           <div className="fiche__panel" role="tabpanel" id={tabId(active)} aria-labelledby={`${tabId(active)}-tab`}>
             {active === "overview" && (
               <>
-                {d?.description && <p className="fiche__desc">{d.description}</p>}
+                {d?.description && <p className="fiche__desc" lang={d.wiki?.lang}>{d.description}</p>}
+                {d?.description && d.wiki && <WikiSource key={game.id} id={game.id} />}
                 {(moods.length > 0 || tags.length > 0) && (
                   <ul className="chips" aria-label={t.fiche.overview.chips}>
                     {moods.map((m) => (
@@ -915,7 +933,7 @@ export function GameStrip({
                   )}
                   {d && d.developers.length > 0 && <div><dt>{t.fiche.overview.studio}</dt><dd>{d.developers.join(", ")}</dd></div>}
                   {d && d.publishers.length > 0 && <div><dt>{t.fiche.overview.publisher}</dt><dd>{d.publishers.join(", ")}</dd></div>}
-                  {d?.releaseDate && <div><dt>{t.fiche.overview.release}</dt><dd title={formatDate(d.releaseDate)}>{releaseYear(d.releaseDate)}</dd></div>}
+                  {d?.releaseDate && <div><dt>{t.fiche.overview.release}</dt><dd title={game.emulation ? undefined : formatDate(d.releaseDate)}>{releaseYear(d.releaseDate)}</dd></div>}
                   {d?.controller && (
                     <div title={t.fiche.overview.controllerTitle}>
                       <dt>{t.fiche.overview.controller}</dt><dd>{d.controller === "full" ? t.fiche.overview.controllerFull : t.fiche.overview.controllerPartial}</dd>
@@ -936,7 +954,7 @@ export function GameStrip({
                   )}
                   {game.installDir && <div className="is-wide"><dt>{t.fiche.overview.folder}</dt><dd className="path" title={game.installDir}>{game.installDir}</dd></div>}
                 </dl>
-                {!steamFiche && <p className="fiche__note">{t.fiche.overview.noFiche(!!game.customGenres)}</p>}
+                {!steamFiche && <p className="fiche__note">{t.fiche.overview.noFiche(!!game.customGenres, !!game.emulation)}</p>}
                 <RequirementsPanel key={`reqs-${game.id}`} gameId={game.id} />
               </>
             )}

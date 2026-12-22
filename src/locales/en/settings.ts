@@ -343,6 +343,11 @@ export default {
         name: "libretro-thumbnails covers (GitHub)",
         sent: "The console of an emulated game, to read its list of covers (once a month at most), then the name of the matching cover.",
       },
+      retroInfo: {
+        name: "libretro-database game database (GitHub)",
+        sent: "The console of an emulated game, to read its list of genres, years and studios (once a month at most).",
+      },
+      wikipedia: { name: "Wikidata and Wikipedia", sent: "Titles and consoles of emulated games, for their description, studio and year." },
       epic: { name: "Epic Games Store (free games)", sent: "Nothing: reads the public list of free games, in French or English, country France." },
       images: { name: "Steam, Microsoft Store and Epic images", sent: "The address of each image shown, nothing else." },
       accounts: {
