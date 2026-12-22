@@ -40,7 +40,7 @@ pub enum Service {
 }
 
 impl Service {
-    pub const ALL: [Service; 19] = [
+    pub const ALL: [Service; 20] = [
         Service::Images,
         Service::Art,
         Service::Details,
