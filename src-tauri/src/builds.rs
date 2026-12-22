@@ -157,6 +157,9 @@ pub fn on_drag<R: Runtime>(window: &tauri::Window<R>, app: &AppHandle, event: &D
     if window.label() != MAIN_WINDOW {
         return;
     }
+    if crate::game_images::on_drag(app, window.scale_factor().unwrap_or(1.0), event) {
+        return;
+    }
     match event {
         DragDropEvent::Enter { paths, .. } => drop(app.emit_to(MAIN_WINDOW, HOVER_EVENT, !paths.is_empty())),
         DragDropEvent::Leave => drop(app.emit_to(MAIN_WINDOW, HOVER_EVENT, false)),

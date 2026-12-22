@@ -25,10 +25,12 @@ mod footprint;
 #[cfg(all(test, windows))]
 mod fresh_pc;
 mod gog_achievements;
+mod game_images;
 mod game_move;
 mod gog_online;
 mod history;
 mod hltb;
+mod image_edit;
 mod images;
 mod journal;
 mod jumplist;
@@ -60,6 +62,7 @@ mod story;
 mod settings;
 mod shortcut;
 mod showcase;
+mod steamgriddb;
 mod storage;
 mod store;
 mod update;
@@ -2353,28 +2356,7 @@ async fn choose_cover(app: tauri::AppHandle, window: tauri::WebviewWindow, id: S
         let game = find_game(&state, &id)?;
         let Some(picked) = pick_image(&window, &tr!("{} de {}", "{} for {}", kind.title(), game.title)) else { return Ok(None) };
         let (bytes, ext) = covers::check_image(&picked)?;
-        // Un scan en cours remplacerait l'état sans ce choix : on attend sa fin.
-        let _scanning = wait_scan(&state);
-        let root = lock(&state.images)?.root().to_path_buf();
-        let file = covers::save(&root, &id, kind, &bytes, ext)?;
-        let choice = covers::Picked { ext: ext.to_string(), at: covers::stamp() };
-        {
-            let mut data = lock(&state.data)?;
-            let old = data.set_cover(&id, kind, Some(choice.clone()));
-            if let Err(e) = data.save(&state.data_path) {
-                data.set_cover(&id, kind, old);
-                return Err(e);
-            }
-        }
-        let event = {
-            let mut games = lock(&state.games)?;
-            let mut originals = lock(&state.originals)?;
-            let g = games.iter_mut().find(|g| g.id == id).ok_or_else(not_in_library)?;
-            covers::set(g, kind, file, &choice, &mut originals);
-            ArtEvent::of(g)
-        };
-        let _ = app.emit(ART_EVENT, event.clone());
-        Ok(Some(event))
+        game_images::put(&app, &id, kind, bytes, ext).map(Some)
     })
     .await
 }
@@ -2906,6 +2888,9 @@ fn serve_art<R: Runtime>(app: &tauri::AppHandle<R>, uri_path: &str, if_none_matc
     };
     let id = format!("{platform}:{platform_id}");
     let Some(state) = app.try_state::<AppState>() else { return not_found() };
+    if let Some(kind) = kind.strip_suffix("-source") {
+        return game_images::source(&state, &id, kind).map_or_else(not_found, |f| serve_file(&f, if_none_match, |f| read_art(f, kind)));
+    }
     let file = match lock(&state.games) {
         Ok(games) => games.iter().find(|g| g.id == id).and_then(|g| g.local_art.get(kind).cloned()),
         Err(_) => None,
@@ -3078,9 +3063,12 @@ pub fn run() {
             let if_none_match = text(header::IF_NONE_MATCH);
             let range = text(header::RANGE);
             tauri::async_runtime::spawn_blocking(move || {
-                let response = match path.strip_prefix("/capture/") {
-                    Some(rest) => serve_capture(&app, rest, if_none_match.as_deref(), range.as_deref()),
-                    None => serve_art(&app, &path, if_none_match.as_deref()),
+                let response = if let Some(rest) = path.strip_prefix("/capture/") {
+                    serve_capture(&app, rest, if_none_match.as_deref(), range.as_deref())
+                } else if let Some(rest) = path.strip_prefix("/waiting/") {
+                    game_images::waiting_file(rest).map_or_else(not_found, |f| serve_file(&f, if_none_match.as_deref(), |f| read_art(f, "cover")))
+                } else {
+                    serve_art(&app, &path, if_none_match.as_deref())
                 };
                 responder.respond(response)
             });
@@ -3186,6 +3174,7 @@ pub fn run() {
             app.manage(epic_online::Epic::new(&app.state::<AppState>().data_dir));
             app.manage(steam_owned::SteamOwned::new(&app.state::<AppState>().data_dir));
             gog_achievements::init(&app.state::<AppState>().data_dir);
+            steamgriddb::init(&app.state::<AppState>().data_dir);
             achievement_guides::init(&app.state::<AppState>().data_dir);
             achievement_lists::init(&app.state::<AppState>().data_dir);
             // Déplacement de jeux : dossiers de travail restés d'un lancement précédent supprimés.
@@ -3366,6 +3355,18 @@ pub fn run() {
             rename_game,
             remove_game,
             choose_cover,
+            game_images::game_images,
+            game_images::crop_image,
+            game_images::paste_image,
+            game_images::screenshot_as_image,
+            game_images::pick_images,
+            game_images::place_images,
+            game_images::propose_images,
+            game_images::use_proposal,
+            steamgriddb::griddb_key,
+            steamgriddb::griddb_key_save,
+            steamgriddb::griddb_key_remove,
+            steamgriddb::griddb_key_page,
             reset_cover,
             game_screenshots,
             all_screenshots,

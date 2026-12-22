@@ -1177,7 +1177,7 @@ mod tests {
     fn custom_covers_are_set_reset_and_saved() {
         let path = std::env::temp_dir().join(format!("ludex-test-covers-{}.json", std::process::id()));
         let mut data = UserData::default();
-        let picked = |at| Picked { ext: "png".into(), at };
+        let picked = |at| Picked::new("png", at);
         assert_eq!(data.set_cover("riot:valorant", Kind::Cover, Some(picked(1))), None);
         assert_eq!(data.set_cover("riot:valorant", Kind::Cover, Some(picked(2))), Some(picked(1)));
         data.set_cover("riot:valorant", Kind::Hero, Some(picked(3)));

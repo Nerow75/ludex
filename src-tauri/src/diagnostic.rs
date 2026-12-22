@@ -36,6 +36,7 @@ pub enum Service {
     RetroArt,
     RetroInfo,
     Wikipedia,
+    GridDb,
 }
 
 impl Service {
@@ -59,6 +60,7 @@ impl Service {
         Service::RetroArt,
         Service::RetroInfo,
         Service::Wikipedia,
+        Service::GridDb,
     ];
 
     pub fn label(self) -> &'static str {
@@ -82,6 +84,7 @@ impl Service {
             Service::RetroArt => tr_str!("Jaquettes des jeux d'émulateur", "Emulated game covers"),
             Service::RetroInfo => tr_str!("Fiches des jeux d'émulateur", "Emulated game details"),
             Service::Wikipedia => tr_str!("Descriptions des jeux d'émulateur", "Emulated game descriptions"),
+            Service::GridDb => tr_str!("Images proposées", "Suggested images"),
         }
     }
 
@@ -107,6 +110,7 @@ impl Service {
             Service::RetroArt => tr_str!("libretro-thumbnails sur GitHub", "libretro-thumbnails on GitHub"),
             Service::RetroInfo => tr_str!("libretro-database sur GitHub", "libretro-database on GitHub"),
             Service::Wikipedia => tr_str!("Wikidata et Wikipédia", "Wikidata and Wikipedia"),
+            Service::GridDb => tr_str!("SteamGridDB (clé personnelle)", "SteamGridDB (personal key)"),
         }
     }
 

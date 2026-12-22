@@ -43,7 +43,8 @@ use zip::{CompressionMethod, ZipArchive, ZipWriter};
 /// Valeur de `format` dans `manifest.json`.
 pub const FORMAT: &str = "ludex-export";
 /// Version du format : un export plus récent que ce que cette version sait lire est refusé.
-pub const FORMAT_VERSION: u32 = 1;
+pub const FORMAT_VERSION: u32 = 2;
+const VERSION_WITHOUT_LOGO: u32 = 1;
 /// Taille maximale d'une archive importée.
 pub const MAX_ARCHIVE: u64 = 256 * 1024 * 1024;
 /// Taille maximale de `user-data.json` et de `sessions.json` dans l'archive.
@@ -199,11 +200,13 @@ fn write_archive<W: Write + Seek>(
             let file = format!("{COVERS_DIR}{:04}.{ext}", entries.len() + 1);
             entries.push(CoverEntry { file: file.clone(), game: id.clone(), kind, at: picked.at });
             files.push((file, bytes));
-            data_out.covers.entry(id.clone()).or_default().set(kind, Some(Picked { ext: ext.to_string(), at: picked.at }));
+            data_out.covers.entry(id.clone()).or_default().set(kind, Some(Picked::new(ext, picked.at)));
         }
     }
+    let logos = entries.iter().any(|e| e.kind == Kind::Logo);
+    let format_version = if logos { FORMAT_VERSION } else { VERSION_WITHOUT_LOGO };
     let manifest =
-        Manifest { format: FORMAT.into(), format_version: FORMAT_VERSION, ludex_version: version.into(), created, covers: entries };
+        Manifest { format: FORMAT.into(), format_version, ludex_version: version.into(), created, covers: entries };
     let opts = SimpleFileOptions::default().compression_method(CompressionMethod::Stored);
     let mut zip = ZipWriter::new(out);
     let parts: [(&str, String); 3] = [
@@ -367,7 +370,7 @@ fn read_archive<R: Read + Seek>(input: R, size: u64) -> Result<Export, String> {
     // Jaquettes perso : seulement celles vérifiées ci-dessus, quoi que dise `user-data.json`.
     data.covers = BTreeMap::new();
     for img in &images {
-        data.covers.entry(img.game.clone()).or_default().set(img.kind, Some(Picked { ext: img.ext.to_string(), at: img.at }));
+        data.covers.entry(img.game.clone()).or_default().set(img.kind, Some(Picked::new(img.ext, img.at)));
     }
     Ok(Export {
         ludex_version: manifest.ludex_version.chars().take(32).collect(),
@@ -842,6 +845,7 @@ pub async fn apply_import(app: AppHandle, mode: Mode) -> Result<ImportDone, Stri
         // Jaquettes : copiées d'abord (tmp + renommage), celles que le remplacement abandonne retirées.
         for img in covers_to_write(&export.covers, &result) {
             covers::save(&root, &img.game, img.kind, &img.bytes, img.ext)?;
+            covers::remove_source(&root, &img.game, img.kind);
         }
         if mode == Mode::Replace {
             for (id, art) in &current.covers {
@@ -964,11 +968,11 @@ mod tests {
         d.settings.discord_hide_name = true;
         d.settings.notifications.set(crate::notify::Kind::News, false);
         d.settings.saves_dir = Some(PathBuf::from(r"D:\Copies"));
-        let picked = Picked { ext: "png".into(), at: 42 };
+        let picked = Picked::new("png", 42);
         covers::save(root, "riot:valorant", Kind::Cover, &png(600, 900), "png").unwrap();
         d.set_cover("riot:valorant", Kind::Cover, Some(picked));
         // Choix dont le fichier a disparu : absent de l'export.
-        d.set_cover("riot:lol", Kind::Hero, Some(Picked { ext: "jpg".into(), at: 7 }));
+        d.set_cover("riot:lol", Kind::Hero, Some(Picked::new("jpg", 7)));
         d
     }
 
@@ -1048,7 +1052,7 @@ mod tests {
         assert_eq!(back.covers.len(), 1);
         assert_eq!(back.covers[0].bytes, png(600, 900));
         assert_eq!(back.data.covers.len(), 1);
-        assert_eq!(back.data.covers["riot:valorant"].get(Kind::Cover), Some(&Picked { ext: "png".into(), at: 42 }));
+        assert_eq!(back.data.covers["riot:valorant"].get(Kind::Cover), Some(&Picked::new("png", 42)));
         let s = summarize(&back.data, &back.sessions);
         assert_eq!((s.favorites, s.collections, s.manual_games, s.sessions, s.covers), (1, 1, 1, 2, 1));
         assert_eq!((s.aliases, s.genres, s.wishes), (1, 1, 1));
@@ -1296,7 +1300,7 @@ mod tests {
         here.settings.accent = crate::store::Accent::Pink;
         let coop = here.create_collection("Coop", 1).unwrap();
         here.set_in_collection(&coop, "steam:730", true).unwrap();
-        here.set_cover("riot:valorant", Kind::Cover, Some(Picked { ext: "png".into(), at: 1 }));
+        here.set_cover("riot:valorant", Kind::Cover, Some(Picked::new("png", 1)));
         let dolphin = here.add_manual(PathBuf::from(r"D:\Emu\Dolphin.exe"), "Dolphin".into());
 
         let mut there = UserData::default();
@@ -1330,7 +1334,7 @@ mod tests {
         there.settings.custom_theme = Some("t-3".into());
         there.collections.push(Collection { id: coop.clone(), name: "COOP".into(), games: vec!["steam:440".into()], rules: None });
         there.collections.push(Collection { id: coop.clone(), name: "Solo".into(), games: vec!["steam:620".into()], rules: None });
-        there.covers.insert("riot:valorant".into(), CustomArt { cover: Some(Picked { ext: "jpg".into(), at: 9 }), hero: Some(Picked { ext: "jpg".into(), at: 9 }) });
+        there.covers.insert("riot:valorant".into(), CustomArt { cover: Some(Picked::new("jpg", 9)), hero: Some(Picked::new("jpg", 9)), logo: None });
         there.manual.push(ManualGame { id: dolphin.clone(), exe: PathBuf::from(r"F:\Dolphin.exe"), title: "Ailleurs".into(), args: vec![] });
         there.add_manual(PathBuf::from(r"D:\Emu\Pcsx2.exe"), "PCSX2".into());
         let wish = |appid: u32, title: &str| crate::wishlist::Wish { appid, title: title.into(), added: 1, price: None };

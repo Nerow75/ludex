@@ -52,6 +52,7 @@ tauri-plugin-global-shortcut = "2"
 # seulement. Déjà dans l'arbre avec ces mêmes fonctions par `tauri-plugin-updater`.
 zip = { version = "9", default-features = false }
 flate2 = "1"
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "webp"] }
 
 [features]
 # Affichage forcé de l'écran de premier lancement par `LUDEX_WELCOME=1` dans une build de release
@@ -65,6 +66,7 @@ notify-preview = []
 [target.'cfg(windows)'.dependencies]
 pelite = "0.10"
 winreg = "0.55"
+arboard = { version = "3.7", default-features = false, features = ["image-data"] }
 # Jump List de la barre des tâches (`jumplist.rs`) : déjà dans l'arbre des dépendances par Tauri.
 # Cartes graphiques, niveau DirectX et mémoire installée (`requirements.rs`) : DXGI, Direct3D 11,
 # SystemInformation. Notifications Windows (`notify.rs`) : toasts WinRT et leur clic. Charge de la

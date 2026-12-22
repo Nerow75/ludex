@@ -32,21 +32,23 @@ pub const EXTENSIONS: [&str; 4] = ["png", "jpg", "jpeg", "webp"];
 const MIN_SIDE: u32 = 16;
 const MAX_SIDE: u32 = 16_384;
 
-/// Image remplaçable. Valeur fermée reçue du front (`"cover"` ou `"hero"`).
+/// Image remplaçable. Valeur fermée reçue du front (`"cover"`, `"hero"` ou `"logo"`).
 #[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord, Serialize, Deserialize)]
 #[serde(rename_all = "lowercase")]
 pub enum Kind {
     Cover,
     Hero,
+    Logo,
 }
 
 impl Kind {
-    pub const ALL: [Kind; 2] = [Kind::Cover, Kind::Hero];
+    pub const ALL: [Kind; 3] = [Kind::Cover, Kind::Hero, Kind::Logo];
 
     pub fn as_str(self) -> &'static str {
         match self {
             Kind::Cover => "cover",
             Kind::Hero => "hero",
+            Kind::Logo => "logo",
         }
     }
 
@@ -55,6 +57,7 @@ impl Kind {
         match self {
             Kind::Cover => tr_str!("Jaquette", "Cover"),
             Kind::Hero => tr_str!("Image de fond", "Background image"),
+            Kind::Logo => "Logo",
         }
     }
 }
@@ -64,6 +67,42 @@ impl Kind {
 pub struct Picked {
     pub ext: String,
     pub at: u64,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub cropped: Option<Cropped>,
+}
+
+impl Picked {
+    pub fn new(ext: impl Into<String>, at: u64) -> Self {
+        Picked { ext: ext.into(), at, cropped: None }
+    }
+}
+
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+pub struct Cropped {
+    pub source: String,
+    pub area: Crop,
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
+pub struct Crop {
+    pub x: u32,
+    pub y: u32,
+    pub w: u32,
+    pub h: u32,
+}
+
+impl Crop {
+    pub const FULL: u32 = 10_000;
+    const MIN: u32 = 200;
+
+    pub fn checked(self) -> Result<Self, String> {
+        let fits = |start: u32, len: u32| (Self::MIN..=Self::FULL).contains(&len) && start <= Self::FULL - len;
+        if fits(self.x, self.w) && fits(self.y, self.h) { Ok(self) } else { Err(tr!("Cadrage invalide.", "Invalid framing.")) }
+    }
+
+    pub fn is_whole(self) -> bool {
+        self.w == Self::FULL && self.h == Self::FULL
+    }
 }
 
 /// Images perso d'un jeu, telles qu'enregistrées dans `user-data.json`.
@@ -74,6 +113,8 @@ pub struct CustomArt {
     pub cover: Option<Picked>,
     #[serde(skip_serializing_if = "Option::is_none")]
     pub hero: Option<Picked>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub logo: Option<Picked>,
 }
 
 impl CustomArt {
@@ -81,6 +122,7 @@ impl CustomArt {
         match kind {
             Kind::Cover => self.cover.as_ref(),
             Kind::Hero => self.hero.as_ref(),
+            Kind::Logo => self.logo.as_ref(),
         }
     }
 
@@ -88,11 +130,12 @@ impl CustomArt {
         match kind {
             Kind::Cover => self.cover = value,
             Kind::Hero => self.hero = value,
+            Kind::Logo => self.logo = value,
         }
     }
 
     pub fn is_empty(&self) -> bool {
-        self.cover.is_none() && self.hero.is_none()
+        self.cover.is_none() && self.hero.is_none() && self.logo.is_none()
     }
 }
 
@@ -225,12 +268,34 @@ pub fn save(root: &Path, id: &str, kind: Kind, bytes: &[u8], ext: &str) -> Resul
     images::store(&folder(root, id), kind.as_str(), bytes, ext).map_err(|e| tr!("Copie de l'image impossible : {e}", "Couldn't copy the image: {e}"))
 }
 
+fn source_name(kind: Kind) -> String {
+    format!("{}-source", kind.as_str())
+}
+
+pub fn source_file(root: &Path, id: &str, kind: Kind, picked: &Picked) -> Option<PathBuf> {
+    let ext = picked.cropped.as_ref()?.source.as_str();
+    images::EXTENSIONS.contains(&ext).then(|| folder(root, id).join(format!("{}.{ext}", source_name(kind))))
+}
+
+pub fn save_source(root: &Path, id: &str, kind: Kind, bytes: &[u8], ext: &str) -> Result<PathBuf, String> {
+    images::store(&folder(root, id), &source_name(kind), bytes, ext).map_err(|e| tr!("Copie de l'image impossible : {e}", "Couldn't copy the image: {e}"))
+}
+
+fn remove_named(dir: &Path, name: &str) {
+    for ext in images::EXTENSIONS.iter().chain(["tmp"].iter()) {
+        let _ = fs::remove_file(dir.join(format!("{name}.{ext}")));
+    }
+}
+
+pub fn remove_source(root: &Path, id: &str, kind: Kind) {
+    remove_named(&folder(root, id), &source_name(kind));
+}
+
 /// Retire une image perso (toutes extensions), puis le dossier du jeu s'il est vide.
 pub fn remove(root: &Path, id: &str, kind: Kind) {
     let dir = folder(root, id);
-    for ext in images::EXTENSIONS.iter().chain(["tmp"].iter()) {
-        let _ = fs::remove_file(dir.join(format!("{}.{ext}", kind.as_str())));
-    }
+    remove_named(&dir, kind.as_str());
+    remove_named(&dir, &source_name(kind));
     let _ = fs::remove_dir(&dir); // échoue s'il reste une image : voulu
 }
 
@@ -248,10 +313,12 @@ fn slots(game: &mut Game, kind: Kind) -> (&mut Option<PathBuf>, &mut Option<Stri
     let local = match kind {
         Kind::Cover => &mut game.local_art.cover,
         Kind::Hero => &mut game.local_art.hero,
+        Kind::Logo => &mut game.local_art.logo,
     };
     let url = match kind {
         Kind::Cover => &mut game.cover_url,
         Kind::Hero => &mut game.hero_url,
+        Kind::Logo => &mut game.logo_url,
     };
     (local, url)
 }
@@ -436,9 +503,9 @@ mod tests {
         // Une nouvelle image d'un autre type remplace l'ancienne version.
         let jpg = save(&root, "riot:valorant", Kind::Cover, &jpeg(600, 900), "jpg").unwrap();
         assert!(jpg.is_file() && !file.exists());
-        let picked = Picked { ext: "jpg".into(), at: 1 };
+        let picked = Picked::new("jpg", 1);
         assert_eq!(super::file(&root, "riot:valorant", Kind::Cover, &picked), Some(jpg.clone()));
-        assert_eq!(super::file(&root, "riot:valorant", Kind::Cover, &Picked { ext: "../x".into(), at: 1 }), None);
+        assert_eq!(super::file(&root, "riot:valorant", Kind::Cover, &Picked::new("../x", 1)), None);
         remove(&root, "riot:valorant", Kind::Cover);
         assert!(!jpg.exists() && !folder(&root, "riot:valorant").exists());
         let _ = fs::remove_dir_all(root);
@@ -455,9 +522,9 @@ mod tests {
         game.hero_url = Some(cdn_hero.clone());
         let launcher = game.clone();
 
-        let picked = Picked { ext: "png".into(), at: 42 };
+        let picked = Picked::new("png", 42);
         let cover = save(&root, &game.id, Kind::Cover, &png(600, 900), "png").unwrap();
-        let custom = CustomArt { cover: Some(picked.clone()), hero: None };
+        let custom = CustomArt { cover: Some(picked.clone()), hero: None, logo: None };
         let mut originals = Originals::new();
         assert!(apply(&mut game, Some(&custom), &root, &mut originals));
         assert_eq!(game.local_art.cover.as_ref(), Some(&cover));
@@ -473,7 +540,7 @@ mod tests {
         assert!(images.to_download(std::slice::from_ref(&game)).iter().all(|j| j.kind != "cover"));
 
         // Nouveau choix : l'origine reste celle du launcher.
-        let again = Picked { ext: "png".into(), at: 43 };
+        let again = Picked::new("png", 43);
         set(&mut game, Kind::Cover, cover.clone(), &again, &mut originals);
         assert!(game.cover_url.as_deref().unwrap().ends_with("?v=43"));
         assert_eq!(game.custom_art, vec![Kind::Cover]);
@@ -494,7 +561,7 @@ mod tests {
 
         // Fichier perso disparu : le jeu garde ses images.
         let mut lost = launcher.clone();
-        let gone = CustomArt { cover: None, hero: Some(Picked { ext: "png".into(), at: 1 }) };
+        let gone = CustomArt { cover: None, hero: Some(Picked::new("png", 1)), logo: None };
         assert!(!apply(&mut lost, Some(&gone), &root, &mut Originals::new()));
         assert_eq!(lost.hero_url.as_deref(), Some(cdn_hero.as_str()));
         let _ = fs::remove_dir_all(root);
@@ -516,10 +583,39 @@ mod tests {
     #[test]
     fn kind_is_a_closed_value() {
         assert_eq!(serde_json::from_str::<Kind>("\"hero\"").unwrap(), Kind::Hero);
-        assert!(serde_json::from_str::<Kind>("\"logo\"").is_err());
+        assert!(serde_json::from_str::<Kind>("\"icon\"").is_err());
         assert!(serde_json::from_str::<Kind>("\"../cover\"").is_err());
         let stored: CustomArt = serde_json::from_str(r#"{"cover":{"ext":"png","at":5}}"#).unwrap();
         assert_eq!(stored.get(Kind::Cover).map(|p| p.at), Some(5));
         assert_eq!(serde_json::to_string(&CustomArt::default()).unwrap(), "{}");
+        assert_eq!(serde_json::to_string(&stored).unwrap(), r#"{"cover":{"ext":"png","at":5}}"#);
+    }
+
+    #[test]
+    fn a_crop_stays_inside_the_image() {
+        let crop = |x, y, w, h| Crop { x, y, w, h }.checked();
+        assert!(crop(0, 0, 10_000, 10_000).unwrap().is_whole());
+        assert!(crop(2_000, 0, 8_000, 5_000).is_ok());
+        assert!(crop(2_001, 0, 8_000, 5_000).is_err());
+        assert!(crop(0, 0, 0, 5_000).is_err());
+        assert!(crop(u32::MAX, 0, 500, 500).is_err());
+        assert!(crop(0, 0, u32::MAX, 500).is_err());
+    }
+
+    #[test]
+    fn the_source_of_a_crop_leaves_with_the_image() {
+        let root = temp_root("source");
+        let id = "riot:valorant";
+        save(&root, id, Kind::Cover, &jpeg(600, 900), "jpg").unwrap();
+        let kept = save_source(&root, id, Kind::Cover, &png(1920, 1080), "png").unwrap();
+        let mut picked = Picked::new("jpg", 1);
+        assert_eq!(source_file(&root, id, Kind::Cover, &picked), None);
+        picked.cropped = Some(Cropped { source: "png".into(), area: Crop { x: 0, y: 0, w: 5_000, h: 10_000 } });
+        assert_eq!(source_file(&root, id, Kind::Cover, &picked), Some(kept.clone()));
+        picked.cropped = Some(Cropped { source: "../png".into(), area: Crop { x: 0, y: 0, w: 5_000, h: 10_000 } });
+        assert_eq!(source_file(&root, id, Kind::Cover, &picked), None);
+        remove(&root, id, Kind::Cover);
+        assert!(!kept.exists() && !folder(&root, id).exists());
+        let _ = fs::remove_dir_all(root);
     }
 }

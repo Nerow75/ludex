@@ -176,27 +176,56 @@ fn search(agent: &ureq::Agent, title: &str) -> Result<Option<u32>, String> {
     Ok(result.items.into_iter().find(|i| i.r#type == "app" && same_game(title, &i.name)).map(|i| i.id))
 }
 
+fn store_items(agent: &ureq::Agent, appids: &[u32]) -> Result<Vec<serde_json::Value>, String> {
+    let ids = appids.iter().map(|id| format!(r#"{{"appid":{id}}}"#)).collect::<Vec<_>>().join(",");
+    let input = format!(r#"{{"ids":[{ids}],"context":{{"language":"french","country_code":"FR"}},"data_request":{{"include_assets":true}}}}"#);
+    let mut body = get_json(agent.get(ITEMS).query("input_json", &input))?;
+    Ok(body["response"]["store_items"].as_array_mut().map(std::mem::take).unwrap_or_default())
+}
+
+/// Nom de fichier simple ou « <hash>/<fichier> » : jamais de « .. » ni d'adresse complète.
+fn asset(item: &serde_json::Value, key: &str) -> Option<String> {
+    item["assets"][key]
+        .as_str()
+        .filter(|f| !f.is_empty() && !f.contains("..") && f.chars().all(|c| c.is_ascii_alphanumeric() || "/_-.".contains(c)))
+        .map(String::from)
+}
+
 /// Chemins des images d'une appli (jaquette, image de fond) via l'API publique de la boutique.
 fn assets(agent: &ureq::Agent, appid: u32) -> Result<(Option<String>, Option<String>), String> {
-    let input = format!(r#"{{"ids":[{{"appid":{appid}}}],"context":{{"language":"french","country_code":"FR"}},"data_request":{{"include_assets":true}}}}"#);
-    let body: serde_json::Value = agent
-        .get(ITEMS)
-        .query("input_json", &input)
-        .call()
-        .map_err(|e| e.to_string())
-        .and_then(|r| crate::net::checked(r, &[]))?
-        .into_string()
-        .map_err(|e| e.to_string())
-        .and_then(|b| serde_json::from_str(&b).map_err(|e| e.to_string()))?;
-    let assets = &body["response"]["store_items"][0]["assets"];
-    // Nom de fichier simple ou « <hash>/<fichier> » : jamais de « .. » ni d'adresse complète.
-    let file = |key: &str| {
-        assets[key]
-            .as_str()
-            .filter(|f| !f.is_empty() && !f.contains("..") && f.chars().all(|c| c.is_ascii_alphanumeric() || "/_-.".contains(c)))
-            .map(String::from)
-    };
+    let items = store_items(agent, &[appid])?;
+    let file = |key: &str| items.first().and_then(|item| asset(item, key));
     Ok((file("library_capsule_2x").or_else(|| file("library_capsule")), file("library_hero")))
+}
+
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct Official {
+    pub appid: u32,
+    pub kind: crate::covers::Kind,
+    pub url: String,
+    pub thumb: String,
+}
+
+fn official_of(items: &[serde_json::Value]) -> Vec<Official> {
+    use crate::covers::Kind;
+    let mut out = Vec::new();
+    for item in items {
+        let Some(appid) = item["appid"].as_u64().and_then(|id| u32::try_from(id).ok()).filter(|&id| id > 0) else { continue };
+        let mut add = |kind, best: &str, small: &str| {
+            let Some(full) = asset(item, best).or_else(|| asset(item, small)) else { return };
+            let thumb = asset(item, small).unwrap_or_else(|| full.clone());
+            out.push(Official { appid, kind, url: format!("{ASSETS}/{appid}/{full}"), thumb: format!("{ASSETS}/{appid}/{thumb}") });
+        };
+        add(Kind::Cover, "library_capsule_2x", "library_capsule");
+        add(Kind::Hero, "library_hero_2x", "library_hero");
+        let logo = format!("{CDN}/{appid}/logo.png");
+        out.push(Official { appid, kind: Kind::Logo, url: logo.clone(), thumb: logo });
+    }
+    out
+}
+
+pub fn official_images(agent: &ureq::Agent, appids: &[u32]) -> Result<Vec<Official>, String> {
+    if appids.is_empty() { Ok(Vec::new()) } else { Ok(official_of(&store_items(agent, appids)?)) }
 }
 
 /// Mentions de plateforme retirées du nom d'un produit du Microsoft Store (« Roblox - Windows »).
@@ -446,6 +475,25 @@ impl ArtCache {
 
 #[cfg(test)]
 mod tests {
+    #[test]
+    fn official_images_come_from_checked_file_names() {
+        use crate::covers::Kind;
+        let items: Vec<serde_json::Value> = serde_json::from_str(
+            r#"[{"appid":1145360,"assets":{"library_capsule":"ab/library_600x900.jpg","library_capsule_2x":"ab/library_600x900_2x.jpg","library_hero":"library_hero.jpg"}},
+                {"appid":5,"assets":{"library_capsule":"../../x.jpg","library_hero":"https://a.b/c.jpg"}},
+                {"appid":0,"assets":{"library_capsule":"a.jpg"}}]"#,
+        )
+        .unwrap();
+        let found = super::official_of(&items);
+        let of = |appid, kind| found.iter().find(|o| o.appid == appid && o.kind == kind);
+        let cover = of(1145360, Kind::Cover).unwrap();
+        assert!(cover.url.ends_with("/1145360/ab/library_600x900_2x.jpg") && cover.thumb.ends_with("/1145360/ab/library_600x900.jpg"));
+        assert!(of(1145360, Kind::Hero).unwrap().url.ends_with("/library_hero.jpg"));
+        assert!(of(5, Kind::Cover).is_none() && of(5, Kind::Hero).is_none());
+        assert!(of(0, Kind::Cover).is_none());
+        assert!(found.iter().all(|o| crate::images::allowed(&o.url) && crate::images::allowed(&o.thumb)));
+    }
+
     use super::*;
     use crate::library::Launch;
 

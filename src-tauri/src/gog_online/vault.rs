@@ -47,6 +47,18 @@ struct Vault {
     /// Clé Web API Steam personnelle (facultative), jamais renvoyée au front.
     #[serde(default)]
     steam_key: Option<SteamKey>,
+    #[serde(default)]
+    griddb_key: Option<GridDbKey>,
+}
+
+#[derive(Clone, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(transparent)]
+pub struct GridDbKey(pub String);
+
+impl std::fmt::Debug for GridDbKey {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        f.write_str("GridDbKey(..)")
+    }
 }
 
 /// Clé Web API Steam : 32 chiffres hexadécimaux, gardée seulement en mémoire et dans le coffre.
@@ -77,7 +89,7 @@ impl Vault {
     }
 
     fn is_empty(&self) -> bool {
-        self.gog.is_none() && self.epic.is_none() && self.steam_key.is_none()
+        self.gog.is_none() && self.epic.is_none() && self.steam_key.is_none() && self.griddb_key.is_none()
     }
 }
 
@@ -130,6 +142,14 @@ pub fn load_steam_key(path: &Path) -> Result<Option<SteamKey>, String> {
 /// Enregistre la clé Web API Steam (`None` l'efface), sans toucher aux comptes.
 pub fn save_steam_key(path: &Path, key: Option<&SteamKey>) -> Result<(), String> {
     update(path, |vault| vault.steam_key = key.cloned())
+}
+
+pub fn load_griddb_key(path: &Path) -> Result<Option<GridDbKey>, String> {
+    Ok(read_all(path)?.and_then(|v| v.griddb_key))
+}
+
+pub fn save_griddb_key(path: &Path, key: Option<&GridDbKey>) -> Result<(), String> {
+    update(path, |vault| vault.griddb_key = key.cloned())
 }
 
 /// Relit le coffre, applique `change`, réécrit (ou efface s'il est vide).
