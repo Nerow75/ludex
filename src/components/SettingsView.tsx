@@ -19,6 +19,7 @@ import {
   openDataCopy,
   openRepository,
   openTranslationGuide,
+  openSupport,
   pauseQuickShortcut,
   PLATFORM_LABEL,
   setAccent,
@@ -326,9 +327,9 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, upd
       .finally(() => setChecking(false));
   };
 
-  const openRepo = () => {
+  const openPage = (open: () => Promise<void>) => {
     setRepoError(null);
-    openRepository().catch((e) => setRepoError(String(e)));
+    open().catch((e) => setRepoError(String(e)));
   };
 
   const exportNow = () => {
@@ -768,7 +769,14 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, upd
                 <span>{tx.about.repo}</span>
                 <small>{tx.about.repoHelp}</small>
               </span>
-              <button type="button" className="btn-ghost set__small" data-nav onClick={openRepo}>{tx.about.openRepo}</button>
+              <button type="button" className="btn-ghost set__small" data-nav onClick={() => openPage(openRepository)}>{tx.about.openRepo}</button>
+            </div>
+            <div className="set__row">
+              <span className="set__text">
+                <span>{tx.about.support}</span>
+                <small>{tx.about.supportHelp}</small>
+              </span>
+              <button type="button" className="btn-ghost set__small" data-nav onClick={() => openPage(openSupport)}>{tx.about.openSupport}</button>
             </div>
             {repoError && <p className="set__msg is-error" role="alert">{repoError}</p>}
             <h4 className="set__sub" id="set-services">{tx.about.servicesTitle}</h4>

@@ -376,6 +376,9 @@ export default {
     repo: "Code source",
     repoHelp: "github.com/Nerow75/ludex",
     openRepo: "Voir le dépôt",
+    support: "Soutenir Ludex",
+    supportHelp: "Un don libre sur Ko-fi, dans ton navigateur. Ludex reste gratuit et complet, avec ou sans don.",
+    openSupport: "Ouvrir Ko-fi",
     servicesTitle: "Services en ligne contactés",
     services: {
       updates: { name: "Mises à jour de Ludex (github.com, et api.github.com pour les versions bêta)", sent: "Rien : lecture de la dernière version publiée, puis téléchargement de l'installeur." },

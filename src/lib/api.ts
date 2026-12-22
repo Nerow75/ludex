@@ -1271,6 +1271,7 @@ export const openProblemReport = () => invoke<void>("open_problem_report");
 /** Page du dépôt de Ludex (« À propos ») : adresse fixée côté Rust. */
 export const openTranslationGuide = () => invoke<void>("open_translation_guide");
 export const openRepository = () => invoke<void>("open_repository");
+export const openSupport = () => invoke<void>("open_support");
 
 /** Contenu d'un export de données (`transfer.rs`), en nombres d'éléments. */
 export interface TransferSummary {

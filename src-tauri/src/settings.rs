@@ -20,6 +20,8 @@ pub const EVENT: &str = "settings-changed";
 /// le front n'envoie rien, la commande ouvre toujours celle-ci.
 pub const REPOSITORY: &str = "https://github.com/Nerow75/ludex";
 
+const SUPPORT: &str = "https://ko-fi.com/nerow";
+
 /// Au-delà, le texte d'un raccourci est refusé avant toute lecture.
 const MAX_SHORTCUT: usize = 64;
 
@@ -352,6 +354,14 @@ pub fn open_translation_guide(app: AppHandle) -> Result<(), String> {
         .map_err(|e| tr!("Impossible d'ouvrir le navigateur : {e}", "Can't open the browser: {e}"))
 }
 
+#[tauri::command]
+pub fn open_support(app: AppHandle) -> Result<(), String> {
+    use tauri_plugin_opener::OpenerExt;
+    app.opener()
+        .open_url(SUPPORT, None::<&str>)
+        .map_err(|e| tr!("Impossible d'ouvrir le navigateur : {e}", "Can't open the browser: {e}"))
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -363,6 +373,12 @@ mod tests {
         let endpoint = conf["plugins"]["updater"]["endpoints"][0].as_str().unwrap();
         assert!(endpoint.starts_with(&format!("{REPOSITORY}/releases/")), "{endpoint}");
         assert!(REPOSITORY.starts_with("https://github.com/") && !REPOSITORY.ends_with('/'));
+    }
+
+    #[test]
+    fn support_matches_the_funding_file() {
+        let handle = SUPPORT.strip_prefix("https://ko-fi.com/").unwrap();
+        assert_eq!(include_str!("../../.github/FUNDING.yml").trim(), format!("ko_fi: {handle}"));
     }
 
     #[test]

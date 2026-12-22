@@ -3393,6 +3393,7 @@ pub fn run() {
             settings::show_all_hidden,
             settings::open_repository,
             settings::open_translation_guide,
+            settings::open_support,
             diagnostic::diagnostic,
             logfile::open_log,
             problem_report::problem_report,

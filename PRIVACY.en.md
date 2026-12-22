@@ -138,6 +138,7 @@ These addresses are built by Ludex from a Steam number or an image name; Ludex d
 
 - **Titles**: the title sent to Steam, the Microsoft Store, HowLongToBeat and Wikidata is the one Ludex shows. For an "Other" game it comes from the executable or folder name; if you rename a game, the new title is used. Search aliases stay on your PC.
 - **Links**: "Open the repository", "Read on Steam", "View in Steam", "View on Epic" open your browser, Steam or the Epic launcher on an address set by Ludex.
+- **Donation**: "Open Ko-fi" (Settings, About) opens `ko-fi.com/nerow` in your browser. Ludex passes nothing to it and can't tell whether you donated; the donation happens entirely on Ko-fi, under its own rules.
 - **Diagnostics report**: copied to the clipboard only when you click "Copy report". It is anonymized (folder and user name replaced by `%USERPROFILE%` and `%USERNAME%`, Steam account hidden); you decide who to send it to.
 - **Report a problem**: "Open GitHub" opens a `github.com/Nerow75/ludex/issues/new` page in your browser, already filled with the text shown in Ludex, so that text is passed to GitHub when the page opens and published only if you submit it there: Ludex, Windows and WebView2 versions, launchers found with their number of games, services with errors, module of the latest log errors. No folders, game titles or error texts. "Copy message" puts the full diagnostics report in the clipboard, to send privately: it mentions folders and game titles.
 - **Data export**: a `.zip` archive written where you choose, never sent.

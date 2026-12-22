@@ -169,6 +169,10 @@ cargo test
 
 Architecture and conventions: see [CLAUDE.md](CLAUDE.md) (in French). Stack: Tauri 2 (Rust) in `src-tauri/`, React 19 and TypeScript in `src/`.
 
+## Support Ludex
+
+Ludex is free. If you want to help its development, you can make an optional donation on [Ko-fi](https://ko-fi.com/nerow). A donation unlocks nothing: every feature stays the same for everyone.
+
 ## License
 
 Copyright © 2026 NRW.
