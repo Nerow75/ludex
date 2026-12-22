@@ -23,7 +23,8 @@ export function addToast(report: AddReport): AddToast {
   if (added.length === 0) {
     return { title: folders.length === 1 ? tx.folderAdded(folders[0]) : tx.foldersAdded(folders.length), detail: refused ?? tx.folderAddedDetail };
   }
-  return { title: added.length === 1 ? tx.gameAdded(added[0].title) : tx.gamesAdded(added.length), detail: refused ?? tx.gameAddedDetail };
+  if (added.length === 1) return { title: tx.gameAdded(added[0].title), detail: refused ?? tx.gameAddedDetail };
+  return { title: tx.gamesAdded(added.length), detail: refused ?? tx.gamesAddedDetail };
 }
 
 export function folderOrigin(folder: GameFolder): string {

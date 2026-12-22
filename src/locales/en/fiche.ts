@@ -48,7 +48,7 @@ export default {
     list: "Versions and executables",
     versions: (n: number) => `${n} versions`,
     automatic: "Automatic",
-    automaticHelp: "The latest version, picked by Ludex",
+    automaticHelp: "The latest one",
     loading: "Reading the folder…",
     single: "Only one executable in this folder.",
   },

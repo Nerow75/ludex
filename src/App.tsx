@@ -942,7 +942,7 @@ export default function App() {
       setFilter((f) => (f === "all" || f === "other" ? f : "all"));
       changeFacets(NO_FACETS);
       setStatusFilter((f) => (f === "none" ? f : "any"));
-      goTo(SECTIONS[0].id);
+      goTo("all");
       setQuery("");
       setOpen(report.added.length === 1);
     }

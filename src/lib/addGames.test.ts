@@ -12,7 +12,7 @@ describe("ajout de jeux", () => {
   it("annonce un jeu, plusieurs jeux ou un dossier", () => {
     const un = { id: "other:a", title: "Hades" };
     expect(addToast(bilan({ added: [un] }))).toEqual({ title: "Hades ajouté", detail: "Rangé dans « Autres »" });
-    expect(addToast(bilan({ added: [un, un, un], folders: ["Builds"] })).title).toBe("3 jeux ajoutés");
+    expect(addToast(bilan({ added: [un, un, un], folders: ["Builds"] }))).toEqual({ title: "3 jeux ajoutés", detail: "Rangés dans « Autres »" });
     expect(addToast(bilan({ folders: ["Builds"] })).title).toBe("Dossier de jeux « Builds » ajouté");
     expect(addToast(bilan({ folders: ["A", "B"] })).title).toBe("2 dossiers de jeux ajoutés");
     setLang("en");
