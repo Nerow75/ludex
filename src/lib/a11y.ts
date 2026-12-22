@@ -2,7 +2,7 @@
 // annonces des changements de la bibliothèque. Fonctions pures, testées par Vitest.
 import type { Game } from "./api";
 import { formatAchievements, formatPlaytime, installBadge, relativeTime } from "./format";
-import { t } from "./i18n";
+import { locale, t } from "./i18n";
 import { achievementPercent } from "./library";
 import { formatScore, scoreOf } from "./review";
 import { platformsLabel } from "./versions";
@@ -14,7 +14,7 @@ export const gamesCount = (n: number) => t.common.a11y.games(n);
 function stateOf(game: Game, playing: boolean): string | null {
   if (playing) return t.common.a11y.inGame;
   const badge = installBadge(game.installState);
-  return badge ? badge.toLowerCase() : null;
+  return badge ? badge.toLocaleLowerCase(locale()) : null;
 }
 
 /**

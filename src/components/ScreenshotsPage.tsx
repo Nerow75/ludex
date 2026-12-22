@@ -208,7 +208,7 @@ export function ScreenshotsPage({ onOpenGame }: Props) {
                 id={f.key}
                 title={f.title}
                 meta={`${shotCount(f.shots.length, activeKind)} · ${shortDate(f.shots[0].taken)}`}
-                hint={f.note ? `${f.title} (${f.note.toLowerCase()})` : f.title}
+                hint={f.note ? `${f.title} (${f.note.toLocaleLowerCase(locale())})` : f.title}
                 shot={f.shots[0]}
                 current={key === f.key}
                 onChoose={() => choose(f.key)}

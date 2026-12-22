@@ -33,7 +33,7 @@ pub fn clean_alias_list<'a>(pieces: impl IntoIterator<Item = &'a str>) -> Vec<St
 
 /// Alias saisis d'un bloc, séparés par des virgules (« cod, call of duty »).
 pub fn clean_aliases(text: &str) -> Vec<String> {
-    clean_alias_list(text.split(','))
+    clean_alias_list(text.split([',', '，', '、']))
 }
 
 /// Nom d'un genre de la liste de Ludex, casse et espaces autour ignorés. `None` : genre inconnu.
