@@ -32,13 +32,6 @@ export default {
     newCollectionPlaceholder: "Nom de la collection",
     couch: "Mode canapé",
     couchHint: "Mode canapé, pour la TV (F11)",
-    noSession: "Aucune partie",
-    lastDays: (days: number) => `${frNum(days)} derniers jours`,
-    sessions: (n: number) => `${frNum(n)} session${s(n)}`,
-    recentTitle: (days: number, time: string, sessions: number) =>
-      `${frNum(days)} derniers jours : ${time}${sessions ? `, ${frNum(sessions)} session${s(sessions)}` : ""}. Parties suivies par Ludex.`,
-    lastLaunched: "Dernier lancé",
-    lastLaunchedLabel: (title: string) => `Dernier jeu lancé : ${title}, ouvrir sa fiche`,
     report: "Signaler un problème",
     settings: "Paramètres",
     settingsHint: "Paramètres (Ctrl+,)",

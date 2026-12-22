@@ -1356,12 +1356,6 @@ fn game_performance(state: State<'_, AppState>, id: String) -> Vec<performance::
     state.tracker.performance(&id)
 }
 
-/// Temps de jeu des 14 derniers jours, tiré de l'historique (bas de la barre latérale).
-#[tauri::command]
-fn recent_playtime(state: State<'_, AppState>) -> history::RecentPlaytime {
-    state.tracker.recent_playtime()
-}
-
 /// Dernière session de chaque jeu, la plus récente d'abord (section « Historique »).
 #[tauri::command]
 fn last_sessions(state: State<'_, AppState>) -> Vec<history::PastSession> {
@@ -3276,7 +3270,6 @@ pub fn run() {
             game_sessions,
             game_history,
             game_performance,
-            recent_playtime,
             last_sessions,
             install_dates,
             recap,

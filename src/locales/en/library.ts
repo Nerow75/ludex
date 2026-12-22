@@ -31,13 +31,6 @@ export default {
     newCollectionPlaceholder: "Collection name",
     couch: "Couch mode",
     couchHint: "Couch mode, for the TV (F11)",
-    noSession: "Nothing played",
-    lastDays: (days: number) => `Last ${enNum(days)} days`,
-    sessions: (n: number) => `${enNum(n)} session${s(n)}`,
-    recentTitle: (days: number, time: string, sessions: number) =>
-      `Last ${enNum(days)} days: ${time}${sessions ? `, ${enNum(sessions)} session${s(sessions)}` : ""}. Sessions tracked by Ludex.`,
-    lastLaunched: "Last launched",
-    lastLaunchedLabel: (title: string) => `Last launched game: ${title}, open details`,
     report: "Report a problem",
     settings: "Settings",
     settingsHint: "Settings (Ctrl+,)",

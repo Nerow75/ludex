@@ -7,7 +7,7 @@ import { t, useLang } from "../lib/i18n";
 import { platformsLabel, platformsOf } from "../lib/versions";
 import { Cover } from "./Cover";
 import { LauncherIcon } from "./LauncherIcon";
-import { PlayIcon, StarIcon } from "./Icons";
+import { PlayIcon, StarIcon, TrophyIcon } from "./Icons";
 
 interface Props {
   game: Game;
@@ -42,10 +42,8 @@ export const GameCard = memo(function GameCard({ game, selected, expanded, meta,
         >
           <Cover game={game} progress />
           <span className="card__plat" title={platformsLabel(game)}>{platformsOf(game).map((p) => <LauncherIcon key={p} platform={p} size={13} />)}</span>
-          {percent !== null && (
-            <span className={`card__ach ${percent === 100 ? "is-perfect" : ""}`} title={card.achievements(game.achievements!.unlocked, game.achievements!.total)}>
-              {t.library.percent(percent)}
-            </span>
+          {percent === 100 && (
+            <span className="card__ach" title={card.achievements(game.achievements!.unlocked, game.achievements!.total)}><TrophyIcon /></span>
           )}
         </button>
         {/* Hors du bouton de la jaquette (pas de bouton dans un bouton) ; toujours visible sur un favori. */}
@@ -69,7 +67,8 @@ export const GameCard = memo(function GameCard({ game, selected, expanded, meta,
       <div className="card__text" aria-hidden="true" onClick={() => onSelect(game)} onDoubleClick={() => onPlay(game)}>
         <span className="card__title">{game.title}</span>
         <span className="card__meta">
-          {playing ? <span className="live">{t.library.inGame}</span> : badge ? <span className="live is-pending">{badge}</span> : meta}
+          {playing ? <span className="live">{t.library.inGame}</span> : badge ? <span className="live is-pending">{badge}</span> : <span className="card__info">{meta}</span>}
+          {percent !== null && percent < 100 && !playing && !badge && <span className="card__percent">{t.library.percent(percent)}</span>}
         </span>
       </div>
     </div>

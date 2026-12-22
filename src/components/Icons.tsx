@@ -85,6 +85,12 @@ export const TvIcon = () => (
 export const GridIcon = () => (
   <svg {...base}><rect x="4" y="4" width="6.5" height="6.5" rx="1.5" /><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5" /><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5" /><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5" /></svg>
 );
+export const GridSmallIcon = () => (
+  <svg {...base}><path d="M5 5h2v2H5zM11 5h2v2h-2zM17 5h2v2h-2zM5 11h2v2H5zM11 11h2v2h-2zM17 11h2v2h-2zM5 17h2v2H5zM11 17h2v2h-2zM17 17h2v2h-2z" /></svg>
+);
+export const GridLargeIcon = () => (
+  <svg {...base}><rect x="4" y="4.5" width="16" height="15" rx="2" /></svg>
+);
 export const ListIcon = () => (
   <svg {...base}><path d="M9 6.5h11M9 12h11M9 17.5h11" /><rect x="4" y="5" width="3" height="3" rx="1" /><rect x="4" y="10.5" width="3" height="3" rx="1" /><rect x="4" y="16" width="3" height="3" rx="1" /></svg>
 );

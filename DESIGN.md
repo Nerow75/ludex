@@ -202,9 +202,9 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 ## Layout
 
 - Grille de 4 px : `--lx-space-half` (2) puis `--lx-space-1` (4) à `--lx-space-18` (72), indice = multiple de 4. Les écarts entre icône et texte sont de 8 px.
-- Fenêtre : barre latérale à gauche (224 px ouverte, 64 px repliée), recherche en haut (56 px, 640 px au plus), section dessous avec 40 px de marge latérale ; barre des raccourcis de 40 px en bas.
+- Fenêtre : barre latérale à gauche (224 px ouverte, 64 px repliée), recherche en haut (56 px, 640 px au plus), section dessous avec 40 px de marge latérale . Barre des raccourcis de 40 px par-dessus le bas du contenu, seulement pendant la navigation au clavier ou à la manette.
 - Sous 900 px de large, la barre latérale passe en rail ; Ctrl+B l'ouvre alors par-dessus le contenu.
-- Grille des jaquettes : `repeat(auto-fill, minmax(140px, 1fr))`, gouttière de 16 px.
+- Grille des jaquettes : `repeat(auto-fill, minmax(<taille>, 1fr))`, 104, 144 ou 196 px au choix, gouttière de 16 px.
 - Hauteurs de contrôle : `--lx-control-xs` 24 (puce, interrupteur), `s` 28 (bouton de liste), `m` 32 (bouton compact, filtre, champ sur place), `l` 36 (outils, réglages), `xl` 40 (bouton, barre latérale, onglet, sélecteur), `2xl` 44 (Jouer, bouton icône principal).
 - Les dimensions de mise en page (colonnes, largeurs maximales, tailles de jaquette) restent écrites dans la règle qui les porte : ce ne sont pas des échelles.
 
@@ -245,9 +245,11 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 ### Choix
 - **Choix de version** (`.versions__switch`) : un Segment à côté de Jouer, `role=radiogroup`, logo et nom du launcher ou de la console ; absent s'il n'y a qu'une version. Sur une jaquette, les logos des launchers partagent la même pastille (`.card__plat`).
 - **Segment** (`.seg`) : 40 px, filet, rayon m, options à rayon `inner` ; option choisie `--lx-surface-2` (`aria-pressed` ou `role=radio` + `aria-checked`), entourée en Contraste élevé.
+- **Barre des launchers** (`.filter-row`) : un Segment d'une seule ligne ; ce qui ne tient pas va dans « + N », le choix en cours reste visible.
+- **Index A à Z** (`.letters`) : colonne de lettres de 11 px à droite de la grille, dans la marge ; lettre sans jeu à `--lx-opacity-disabled`.
 - **Puce** (`.chip`) : 32 px, filet, rayon s ; cochée `--lx-accent-soft` et contour d'accent ; ambiance en texte d'accent ; `--add` en pointillés.
 - **Pastille de filtre** (`.pill`) : 32 px, × pour retirer.
-- **Liste déroulante** (`.pick`, `.bar__select`, `select`) : 40 px ; liste ouverte en `--lx-elev-2`, option cochée en texte d'accent.
+- **Liste déroulante** (`.pick`, `.bar__select`, `select`) : 40 px ; liste ouverte en `--lx-elev-2`, option cochée en texte d'accent. Un filtre actif prend `--lx-accent-soft` et un contour d'accent (`.is-on`), chevron fin de 7 px.
 - **Interrupteur** (`.switch`, `role=switch`) : 24 px, rayon plein.
 
 - **Carte de thème** (`.tcard`, `ThemeGallery.tsx`) : `role=radio`, miniature de Ludex (`.tmini`) dessinée avec les vrais tokens du thème par `data-theme` et les jaquettes des jeux les plus joués ; choisie : contour du texte et coche.
@@ -257,14 +259,14 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 - **Champ sur place** (`.inline-input`) : 32 px, fond `--lx-bg`, rayon s ; Entrée valide, Échap annule et rend le focus.
 
 ### Cartes et jaquettes
-- **Jaquette** (`.card`, `.cover`) : 2:3, rayon s, contour au survol `--lx-border`, au focus `--lx-focus`, sélection `--lx-ambient`. Jouer apparaît au survol en bas à droite.
+- **Jaquette** (`.card`, `.cover`) : 2:3, rayon s, contour au survol `--lx-border`, au focus `--lx-focus`, sélection `--lx-ambient`. Jouer apparaît au survol en bas à droite. Rien d'autre qu'une coupe à 100 % ne se pose sur l'image en bas : l'avancement se lit sous le titre.
 - **Carte** (`.disk`, `.foot`, `.tonight`, `.strip`, `.perf__card`, `.jday`…) : `--lx-surface`, contour `--lx-card-border`, rayon l, ombre `--lx-card-shadow`.
 
 ### Barre latérale (signature)
 - Rail fixe : 224 px ouverte, 64 px repliée (Ctrl+B, état retenu dans `ludex.sidebar`). La largeur glisse en 220 ms par-dessus le contenu, la grille passe tout de suite à sa largeur finale ; les libellés s'effacent en 120 ms ; les icônes ne bougent pas (marge `--side-inset` calculée pour centrer l'icône dans le rail).
 - Entrée (`.side__item`) : 40 px, texte discret ; survol surface ; section en cours `--lx-surface-2` et icône en texte d'accent.
-- Repliée : titres de catégorie remplacés par un filet de même hauteur, stats et dernier jeu cachés, Mode canapé et Paramètres en icônes, info-bulle (`.side-tip`, `--lx-elev-1`) au survol et au focus avec le raccourci (`kbd`).
-- Pied (`.side__foot`) collant en bas, sur `--lx-bg` : quand la liste déborde (rail, groupes ouverts), elle défile dessous et Mode canapé et Paramètres restent visibles.
+- Repliée : titres de catégorie remplacés par un filet de même hauteur, icônes du pied empilées, info-bulle (`.side-tip`, `--lx-elev-1`) au survol et au focus avec le raccourci (`kbd`).
+- Pied (`.side__foot`) collant en bas, sur `--lx-bg`, une seule rangée : Paramètres, puis Mode canapé et Signaler un problème en icônes de 32 px (`.side__extra`). Quand la liste déborde, elle défile dessous.
 - Fenêtre de moins de 900 px : rail forcé ; Ctrl+B ou le bouton l'ouvre par-dessus le contenu (`.is-float`, `--lx-elev-2`), fermée par Échap, un clic ailleurs, un choix ou la sortie du focus.
 
 ### Paramètres

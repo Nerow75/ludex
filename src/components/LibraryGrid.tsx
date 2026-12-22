@@ -2,17 +2,18 @@ import { Fragment, useLayoutEffect, useRef, useState, type ReactNode } from "rea
 import { cardKey } from "../lib/versions";
 import type { Game } from "../lib/api";
 import { virtualDisabled } from "../lib/fake";
+import type { CoverSize } from "../lib/library";
 import { VIRTUAL_MIN } from "../lib/virtual";
 import { GameCard } from "./GameCard";
 import { useVirtualRows } from "./useVirtualRows";
 
-const CARD_MIN = 140;
+const CARD_MIN: Record<CoverSize, number> = { small: 104, medium: 144, large: 196 };
 const GAP_X = 16;
 /** Hauteur du titre et de la ligne sous la jaquette (estimation avant la première mesure). */
 const TEXT_H = 46;
 
-/** Nombre de colonnes réel de la grille : même calcul que `repeat(auto-fill, minmax(140px, 1fr))`. */
-function useColumns() {
+/** Nombre de colonnes réel de la grille : même calcul que `repeat(auto-fill, minmax(<taille>, 1fr))`. */
+function useColumns(cardMin: number) {
   const ref = useRef<HTMLDivElement>(null);
   const [width, setWidth] = useState(0);
   useLayoutEffect(() => {
@@ -24,12 +25,13 @@ function useColumns() {
     ro.observe(el);
     return () => ro.disconnect();
   }, []);
-  const cols = Math.max(1, Math.floor((width + GAP_X) / (CARD_MIN + GAP_X)));
+  const cols = Math.max(1, Math.floor((width + GAP_X) / (cardMin + GAP_X)));
   return { ref, width, cols };
 }
 
 interface Props {
   games: Game[];
+  size: CoverSize;
   selectedId: string | null;
   open: boolean;
   meta: (game: Game) => string;
@@ -47,8 +49,8 @@ interface Props {
  * les rangées proches de l'écran et celle du jeu choisi sont rendues (`useVirtualRows`), les autres
  * remplacées par des cales `.vgap` : les colonnes calculées ici doivent donc rester celles du CSS.
  */
-export function LibraryGrid({ games, selectedId, open, meta, playing, onSelect, onPlay, onFavorite, renderStrip }: Props) {
-  const { ref, width, cols } = useColumns();
+export function LibraryGrid({ games, size, selectedId, open, meta, playing, onSelect, onPlay, onFavorite, renderStrip }: Props) {
+  const { ref, width, cols } = useColumns(CARD_MIN[size]);
   const index = games.findIndex((g) => g.id === selectedId);
   const selRow = index < 0 ? -1 : Math.floor(index / cols);
   const rowEnd = index < 0 ? -1 : Math.min(games.length - 1, selRow * cols + cols - 1);
@@ -97,7 +99,8 @@ export function LibraryGrid({ games, selectedId, open, meta, playing, onSelect, 
       className="grid"
       ref={ref}
       data-cols={cols}
-      style={{ ["--card-min" as string]: `${CARD_MIN}px`, ["--gap-x" as string]: `${GAP_X}px` }}
+      data-size={size}
+      style={{ ["--card-min" as string]: `${CARD_MIN[size]}px`, ["--gap-x" as string]: `${GAP_X}px` }}
     >
       {content}
     </div>

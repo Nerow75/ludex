@@ -22,6 +22,8 @@ export const SORTS: readonly Sort[] = ["recent", "playtime", "title", "size", "y
 /** Bibliothèque en grille de jaquettes ou en liste dense. */
 export type Layout = "grid" | "list";
 export const LAYOUTS: readonly Layout[] = ["grid", "list"];
+export type CoverSize = "small" | "medium" | "large";
+export const COVER_SIZES: readonly CoverSize[] = ["small", "medium", "large"];
 
 // Un seul collateur par langue : `localeCompare` avec des options en recrée un à chaque comparaison
 // (des centaines de millisecondes pour trier quelques milliers de jeux). Même ordre.

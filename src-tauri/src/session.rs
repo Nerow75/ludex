@@ -596,12 +596,6 @@ impl Tracker {
         self.perf.sessions(game_id)
     }
 
-    /// Temps de jeu des derniers jours (sessions terminées).
-    pub fn recent_playtime(&self) -> crate::history::RecentPlaytime {
-        let sessions = self.history.lock().map(|all| all.clone()).unwrap_or_default();
-        crate::history::recent_playtime(&sessions, unix_now(), crate::history::RECENT_DAYS)
-    }
-
     /// Toutes les sessions terminées (récap).
     pub fn sessions(&self) -> Vec<PastSession> {
         self.history.lock().map(|all| all.clone()).unwrap_or_default()

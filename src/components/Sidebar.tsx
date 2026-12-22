@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState, type FocusEvent, type PointerEvent as ReactPointerEvent } from "react";
-import { MAX_COLLECTION_NAME, recentPlaytime, type Game, type RecentPlaytime } from "../lib/api";
-import { formatPlaytime, relativeTime } from "../lib/format";
+import { MAX_COLLECTION_NAME } from "../lib/api";
 import { t } from "../lib/i18n";
 import { ACTIVITY_GROUP, groupOpen, MEMORIES_GROUP, MINE_GROUP, OPEN_GROUPS_DEFAULT, sideGroups, STEAM_GROUP, TOOLS_GROUP, type Section } from "../lib/sections";
 import { ChevronRightIcon, PlusIcon, ReportIcon, SidebarIcon, SparkIcon, SlidersIcon, TvIcon } from "./Icons";
@@ -16,10 +15,6 @@ interface Props {
   floating: boolean;
   onToggle: () => void;
   onFloatClose: () => void;
-  lastGame: Game | null;
-  onOpenGame: (game: Game) => void;
-  playing: ReadonlySet<string>;
-  historyKey: number;
   onCreateCollection: (name: string) => void;
   /** Ouvre l'éditeur d'une nouvelle collection automatique. */
   onCreateSmart: () => void;
@@ -35,8 +30,6 @@ interface Tip {
   top: number;
   left: number;
 }
-
-const recentText = (r: RecentPlaytime | null) => (!r ? "…" : r.secs < 60 ? t.library.sidebar.noSession : formatPlaytime(r.secs / 60));
 
 function groupLabel(group: string): string {
   const names = t.library.sidebar.groups;
@@ -83,8 +76,7 @@ export function useNarrowWindow(): boolean {
   return narrow;
 }
 
-export function Sidebar({ sections, active, onSelect, collapsed, floating, onToggle, onFloatClose, lastGame, onOpenGame, playing, historyKey, onCreateCollection, onCreateSmart, settingsActive, onSettings, onReport, onCouch }: Props) {
-  const [recent, setRecent] = useState<RecentPlaytime | null>(null);
+export function Sidebar({ sections, active, onSelect, collapsed, floating, onToggle, onFloatClose, onCreateCollection, onCreateSmart, settingsActive, onSettings, onReport, onCouch }: Props) {
   const [creating, setCreating] = useState(false);
   const [opened, setOpened] = useState(readOpenGroups);
   const [tip, setTip] = useState<Tip | null>(null);
@@ -92,16 +84,6 @@ export function Sidebar({ sections, active, onSelect, collapsed, floating, onTog
   const narrow = useNarrowWindow();
   const float = narrow && floating;
   const rail = narrow ? !floating : collapsed;
-
-  useEffect(() => {
-    let alive = true;
-    recentPlaytime()
-      .then((r) => alive && setRecent(r))
-      .catch(() => alive && setRecent(null));
-    return () => {
-      alive = false;
-    };
-  }, [playing, historyKey]);
 
   useEffect(() => {
     if (!rail) setTip(null);
@@ -150,9 +132,7 @@ export function Sidebar({ sections, active, onSelect, collapsed, floating, onTog
     if (float) onFloatClose();
   };
 
-  const days = recent?.days ?? 14;
   const side = t.library.sidebar;
-  const recentTitle = recent ? side.recentTitle(days, recentText(recent), recent.sessions) : undefined;
   const hint = (label: string, keys: string | null) => (rail ? undefined : keys ? `${label} (${keys})` : label);
 
   const item = (s: Section) => {
@@ -228,7 +208,7 @@ export function Sidebar({ sections, active, onSelect, collapsed, floating, onTog
                   >
                     <ChevronRightIcon />
                     <span>{groupLabel(group)}</span>
-                    {!open && members.length > 0 && <em>{members.length}</em>}
+                    {!open && members.length > 0 && (group === MINE_GROUP || group === STEAM_GROUP) && <em>{members.length}</em>}
                   </button>
                   {group === MINE_GROUP && (
                     <button
@@ -281,43 +261,6 @@ export function Sidebar({ sections, active, onSelect, collapsed, floating, onTog
         <div className="side__foot">
           <button
             type="button"
-            className="side__couch"
-            onClick={() => pick(onCouch)}
-            aria-label={side.couch}
-            data-tip={side.couch}
-            data-keys="F11"
-            title={rail ? undefined : side.couchHint}
-          >
-            <TvIcon />
-            <span>{side.couch}</span>
-          </button>
-          <div className="side__stats" title={recentTitle}>
-            <small>{side.lastDays(days)}</small>
-            <b>{recentText(recent)}</b>
-            {recent && recent.sessions > 0 && (
-              <span>
-                {side.sessions(recent.sessions)} · {t.library.gameCount(recent.games)}
-              </span>
-            )}
-          </div>
-          {lastGame && (
-            <button
-              type="button"
-              className="side__last"
-              onClick={() => pick(() => onOpenGame(lastGame))}
-              aria-label={side.lastLaunchedLabel(lastGame.title)}
-              title={`${lastGame.title}, ${relativeTime(lastGame.lastPlayed)}`}
-            >
-              <small>{side.lastLaunched}</small>
-              <b>{lastGame.title}</b>
-            </button>
-          )}
-          <button type="button" className="side__couch" onClick={() => pick(onReport)} aria-label={side.report} data-tip={side.report}>
-            <ReportIcon />
-            <span>{side.report}</span>
-          </button>
-          <button
-            type="button"
             className="side__item"
             data-section="settings"
             data-tip={side.settings}
@@ -329,6 +272,27 @@ export function Sidebar({ sections, active, onSelect, collapsed, floating, onTog
           >
             <SlidersIcon />
             <span>{side.settings}</span>
+          </button>
+          <button
+            type="button"
+            className="side__extra"
+            onClick={() => pick(onCouch)}
+            aria-label={side.couch}
+            data-tip={side.couch}
+            data-keys="F11"
+            title={rail ? undefined : side.couchHint}
+          >
+            <TvIcon />
+          </button>
+          <button
+            type="button"
+            className="side__extra"
+            onClick={() => pick(onReport)}
+            aria-label={side.report}
+            data-tip={side.report}
+            title={rail ? undefined : side.report}
+          >
+            <ReportIcon />
           </button>
         </div>
       </nav>

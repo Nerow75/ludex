@@ -85,6 +85,8 @@ import { useGamepad, type PadAction } from "./lib/gamepad";
 import { COUCH_KEY, COUCH_VALUES, couchPadAction, type CouchAction } from "./lib/couch";
 import {
   hasFacets,
+  COVER_SIZES,
+  type CoverSize,
   LAYOUTS,
   libraryGenres,
   libraryMoods,
@@ -123,6 +125,9 @@ import { Sidebar, SIDEBAR_NARROW } from "./components/Sidebar";
 import { SmartEditor, type SmartDraft } from "./components/SmartEditor";
 import { LauncherIcon } from "./components/LauncherIcon";
 import { LibraryGrid } from "./components/LibraryGrid";
+import { showKeyHints, useInputMode } from "./components/useInputMode";
+import { FilterRow } from "./components/FilterRow";
+import { LetterRail } from "./components/LetterRail";
 import { LibraryList } from "./components/LibraryList";
 import { SHIFT_EVENT } from "./components/ProgressBoard";
 import { spatialNext } from "./lib/spatial";
@@ -152,7 +157,7 @@ import {
 import { FAKE_GAMES, withFakeGames } from "./lib/fake";
 import { revealScroll } from "./lib/virtual";
 import { InlineInput } from "./components/InlineInput";
-import { DownloadIcon, GridIcon, ListIcon, LudexMark, PencilIcon, PlusIcon, RefreshIcon, SearchIcon, SlidersIcon, SparkIcon, TrashIcon } from "./components/Icons";
+import { DownloadIcon, GridIcon, GridLargeIcon, GridSmallIcon, ListIcon, LudexMark, PencilIcon, PlusIcon, RefreshIcon, SearchIcon, SlidersIcon, SparkIcon, TrashIcon } from "./components/Icons";
 import { AddGames } from "./components/AddGames";
 import { ReportDialog } from "./components/ReportDialog";
 import { SettingsView } from "./components/SettingsView";
@@ -213,6 +218,9 @@ const FILTERS: readonly Filter[] = ["all", "favorites", ...PLATFORMS, "hidden"];
 const filterLabel = (f: Filter): string =>
   f === "all" || f === "favorites" || f === "hidden" ? t.app.filter[f] : PLATFORM_LABEL[f];
 
+const LETTERS_MIN = 60;
+const SIZE_ICON: Record<CoverSize, () => React.JSX.Element> = { small: GridSmallIcon, medium: GridIcon, large: GridLargeIcon };
+
 export default function App() {
   // Toute l'interface se redessine au changement de langue.
   useLang();
@@ -224,13 +232,12 @@ export default function App() {
   /** Jeu ouvert depuis ailleurs (`openGame`) : jaquette et fiche à amener à l'écran, avec le focus. */
   const [reveal, setReveal] = useState<{ id: string; key: number } | null>(null);
   const revealing = useRef(false);
-  /** Historique remplacé par un import : la barre latérale relit son temps récent. */
-  const [historyKey, setHistoryKey] = useState(0);
   const [query, setQuery] = useState("");
   const [filter, setFilter] = useState<Filter>(() => remembered("filter", FILTERS, "all"));
   const [sort, setSort] = useState<Sort>(() => remembered("sort", SORTS, "recent"));
   // Grille de jaquettes ou liste dense.
   const [layout, setLayout] = useState<Layout>(() => remembered("layout", LAYOUTS, "grid"));
+  const [coverSize, setCoverSize] = useState<CoverSize>(() => remembered("coverSize", COVER_SIZES, "medium"));
   // Tag Steam, ambiance et genre choisis, en plus du filtre par launcher.
   const [facets, setFacets] = useState<Facets>(rememberedFacets);
   const [statusFilter, setStatusFilter] = useState<StatusFilter>(() => remembered("status", STATUS_FILTERS, "any"));
@@ -322,7 +329,6 @@ export default function App() {
         onImported={(done) => {
           setScan(done.scan);
           loadCollections();
-          setHistoryKey((k) => k + 1);
         }}
         onToast={showToast}
       />
@@ -1408,6 +1414,7 @@ export default function App() {
 
   // Indices de la barre du bas : ceux de la manette après une action à la manette, ceux du clavier sinon.
   const [padHints, setPadHints] = useState(false);
+  useInputMode();
   useEffect(() => {
     const toKeyboard = () => setPadHints(false);
     // Phase de capture : vu aussi quand un écran par-dessus (bienvenue, mode canapé) arrête les touches.
@@ -1565,12 +1572,24 @@ export default function App() {
     setLayout(l);
     remember("layout", l);
   };
+  const changeCoverSize = (size: CoverSize) => {
+    setCoverSize(size);
+    remember("coverSize", size);
+    changeLayout("grid");
+  };
+  const jumpTo = (g: Game) => {
+    setOpen(false);
+    setSelectedId(g.id);
+    revealing.current = true;
+    setReveal((r) => ({ id: g.id, key: (r?.key ?? 0) + 1 }));
+  };
   /** Passe au filtre ou au tri voisin, en boucle. */
   const cycle = <T,>(list: readonly T[], current: T, delta: number) =>
     list[(Math.max(0, list.indexOf(current)) + delta + list.length) % list.length];
 
   const padConnected = useGamepad((action) => {
     setPadHints(true);
+    showKeyHints();
     const s = live.current;
     // Écran de lancement : n'importe quel bouton le ferme.
     if (launchingRef.current) {
@@ -1747,10 +1766,6 @@ export default function App() {
         floating={sideFloat}
         onToggle={toggleSidebar}
         onFloatClose={closeSideFloat}
-        lastGame={recent[0] ?? null}
-        onOpenGame={openGame}
-        playing={playing}
-        historyKey={historyKey}
         onCreateCollection={(name) => newCollection(name, null)}
         onCreateSmart={() => editSmart({ id: null, name: "", rules: NO_RULES })}
         settingsActive={view.id === SETTINGS_ID}
@@ -1776,12 +1791,14 @@ export default function App() {
               setOpen(false);
             }}
             onKeyDown={onSearchKey}
-            placeholder={t.app.top.searchPlaceholder}
+            placeholder={scan ? t.app.top.searchPlaceholder : t.app.hint.scanning}
             aria-label={t.app.top.searchLabel}
             spellCheck={false}
             autoComplete="off"
           />
-          {query ? <kbd>{t.app.key.enter}</kbd> : <><kbd>Ctrl</kbd><kbd>K</kbd></>}
+          {!query
+            ? <><kbd>Ctrl</kbd><kbd>K</kbd></>
+            : scan && <span className="search__go">{selected ? <><kbd>{t.app.key.enter}</kbd> {t.app.hint.launches} <b>{selected.title}</b></> : t.app.hint.noMatch}</span>}
         </label>
         <div className="top__tools">
           {update && (
@@ -1812,16 +1829,6 @@ export default function App() {
         </div>
       </header>
       <p className="sr-only" aria-live="polite" aria-atomic="true">{announce}</p>
-      <p className="hint" data-tauri-drag-region="deep">
-        {!scan
-          ? t.app.hint.scanning
-          : query && selected
-            ? <><kbd>{t.app.key.enter}</kbd> {t.app.hint.launches} <b>{selected.title}</b></>
-            : query
-              ? t.app.hint.noMatch
-              : t.app.hint.typeAnywhere}
-      </p>
-
       <main className="scroll" ref={scrollRef}>
         {scanError && <p className="notice notice--error">{t.app.scanFailed(scanError)}</p>}
         {errors.map((s) => (
@@ -1919,68 +1926,19 @@ export default function App() {
                   </span>
                 )
               )}
-              {!draft && (
-                <div className="seg" role="group" aria-label={t.app.bar.filters}>
-                  {filters.map((f) => (
-                    <button key={f} type="button" aria-pressed={activeFilter === f} onClick={() => changeFilter(f)}>
-                      {f in PLATFORM_LABEL && <LauncherIcon platform={f as Platform} />}
-                      {filterLabel(f)} <em>{formatNumber(count(f))}</em>
-                    </button>
-                  ))}
-                </div>
-              )}
-              {/* Listes, tri et affichage : un seul bloc qui passe à la ligne d'un coup quand la place manque. */}
               <div className="bar__opts">
                 {!draft && (
-                  <>
                     <select
-                      className="pick"
-                      aria-label={t.app.bar.moodLabel}
-                      value={facets.mood ?? ""}
-                      onChange={(e) => changeFacets({ ...facets, mood: (e.target.value || null) as Mood | null })}
-                    >
-                      <option value="">{t.app.bar.mood}</option>
-                      {moodChoices.map(({ mood, count }) => (
-                        <option key={mood} value={mood}>{t.app.bar.choice(MOOD_LABEL[mood], count)}</option>
-                      ))}
-                    </select>
-                    <select
-                      className="pick"
-                      aria-label={t.app.bar.tagLabel}
-                      value={facets.tag ?? ""}
-                      onChange={(e) => changeFacets({ ...facets, tag: e.target.value || null })}
-                    >
-                      <option value="">{t.app.bar.tag}</option>
-                      {/* Tag retenu absent de la liste (autre section, jeu disparu) : gardé pour rester affiché. */}
-                      {facets.tag && !tagChoices.some((c) => c.name === facets.tag) && <option value={facets.tag}>{t.app.bar.choice(facets.tag, 0)}</option>}
-                      {tagChoices.map(({ name, count }) => (
-                        <option key={name} value={name}>{t.app.bar.choice(name, count)}</option>
-                      ))}
-                    </select>
-                    <select
-                      className="pick"
-                      aria-label={t.app.bar.genreLabel}
-                      value={facets.genre ?? ""}
-                      onChange={(e) => changeFacets({ ...facets, genre: e.target.value || null })}
-                    >
-                      <option value="">{t.app.bar.genre}</option>
-                      {facets.genre && !genreChoices.some((c) => c.name === facets.genre) && <option value={facets.genre}>{t.app.bar.choice(genreLabel(facets.genre), 0)}</option>}
-                      {genreChoices.map(({ name, count }) => (
-                        <option key={name} value={name}>{t.app.bar.choice(genreLabel(name), count)}</option>
-                      ))}
-                    </select>
-                    <select
-                      className="bar__select"
+                      className={`bar__select${statusFilter !== "any" ? " is-on" : ""}`}
                       value={statusFilter}
                       aria-label={t.app.bar.statusLabel}
                       onChange={(e) => changeStatusFilter(e.target.value as StatusFilter)}
-                      onKeyDown={(e) => e.stopPropagation()} // les flèches et lettres restent au menu
+                      onKeyDown={(e) => e.stopPropagation()}
                     >
                       {STATUS_FILTERS.map((f) => (
                         <option key={f} value={f}>{STATUS_FILTER_LABEL[f]}</option>
                       ))}
                     </select>
-                  </>
                 )}
                 <select
                   className="bar__select"
@@ -1994,11 +1952,69 @@ export default function App() {
                   ))}
                 </select>
                 <div className="seg seg--icons" role="group" aria-label={t.app.bar.layout}>
-                  <button type="button" aria-pressed={layout === "grid"} aria-label={t.app.bar.grid} title={t.app.bar.grid} onClick={() => changeLayout("grid")}><GridIcon /></button>
+                  {COVER_SIZES.map((size) => {
+                    const Icon = SIZE_ICON[size];
+                    return (
+                      <button key={size} type="button" aria-pressed={layout === "grid" && coverSize === size} aria-label={t.app.bar.sizes[size]} title={t.app.bar.sizes[size]} onClick={() => changeCoverSize(size)}><Icon /></button>
+                    );
+                  })}
                   <button type="button" aria-pressed={layout === "list"} aria-label={t.app.bar.list} title={t.app.bar.list} onClick={() => changeLayout("list")}><ListIcon /></button>
                 </div>
               </div>
             </div>
+            {!draft && (
+              <div className="filters">
+                <FilterRow
+                  label={t.app.bar.filters}
+                  active={activeFilter}
+                  onPick={changeFilter}
+                  items={filters.map((f) => ({
+                    id: f,
+                    label: filterLabel(f),
+                    count: formatNumber(count(f)),
+                    icon: f in PLATFORM_LABEL ? <LauncherIcon platform={f as Platform} /> : undefined,
+                  }))}
+                />
+                <div className="filters__picks">
+                    <select
+                      className={`pick${facets.mood ? " is-on" : ""}`}
+                      aria-label={t.app.bar.moodLabel}
+                      value={facets.mood ?? ""}
+                      onChange={(e) => changeFacets({ ...facets, mood: (e.target.value || null) as Mood | null })}
+                    >
+                      <option value="">{t.app.bar.mood}</option>
+                      {moodChoices.map(({ mood, count }) => (
+                        <option key={mood} value={mood}>{t.app.bar.choice(MOOD_LABEL[mood], count)}</option>
+                      ))}
+                    </select>
+                    <select
+                      className={`pick${facets.tag ? " is-on" : ""}`}
+                      aria-label={t.app.bar.tagLabel}
+                      value={facets.tag ?? ""}
+                      onChange={(e) => changeFacets({ ...facets, tag: e.target.value || null })}
+                    >
+                      <option value="">{t.app.bar.tag}</option>
+                      {/* Tag retenu absent de la liste (autre section, jeu disparu) : gardé pour rester affiché. */}
+                      {facets.tag && !tagChoices.some((c) => c.name === facets.tag) && <option value={facets.tag}>{t.app.bar.choice(facets.tag, 0)}</option>}
+                      {tagChoices.map(({ name, count }) => (
+                        <option key={name} value={name}>{t.app.bar.choice(name, count)}</option>
+                      ))}
+                    </select>
+                    <select
+                      className={`pick${facets.genre ? " is-on" : ""}`}
+                      aria-label={t.app.bar.genreLabel}
+                      value={facets.genre ?? ""}
+                      onChange={(e) => changeFacets({ ...facets, genre: e.target.value || null })}
+                    >
+                      <option value="">{t.app.bar.genre}</option>
+                      {facets.genre && !genreChoices.some((c) => c.name === facets.genre) && <option value={facets.genre}>{t.app.bar.choice(genreLabel(facets.genre), 0)}</option>}
+                      {genreChoices.map(({ name, count }) => (
+                        <option key={name} value={name}>{t.app.bar.choice(genreLabel(name), count)}</option>
+                      ))}
+                    </select>
+                </div>
+              </div>
+            )}
             {mineRules && !query && (
               <p className="bar__rules"><span className="sr-only">{t.app.smart.criteria} </span>{rulesSummary(mineRules).join(" · ")}</p>
             )}
@@ -2059,6 +2075,7 @@ export default function App() {
             ) : (
               <LibraryGrid
                 games={results}
+                size={coverSize}
                 selectedId={selected?.id ?? null}
                 open={open}
                 meta={meta}
@@ -2072,6 +2089,7 @@ export default function App() {
           </section>
         )}
       </main>
+      {scan && !emptyLibrary && !custom && !query && sort === "title" && results.length >= LETTERS_MIN && <LetterRail games={results} onJump={jumpTo} />}
 
       {showPadHints ? (
         <footer className="keys keys--pad" aria-hidden>
