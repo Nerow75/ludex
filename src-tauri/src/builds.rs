@@ -85,8 +85,8 @@ fn add_items(app: &AppHandle, items: Vec<(String, Result<Item, String>)>) -> Res
     let mut programs: Vec<(PathBuf, String, String)> = Vec::new();
     let mut dirs: Vec<PathBuf> = Vec::new();
     {
-        let games = lock(&state.games)?;
         let known = lock(&state.data)?.settings.game_dirs.clone();
+        let games = lock(&state.games)?;
         for (name, item) in items {
             let checked = item.and_then(|item| match item {
                 Item::Program { exe, args, title } => {
