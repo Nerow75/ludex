@@ -251,7 +251,34 @@ export default {
     offNote: (store: string) => `Compte ${store} non connecté.`,
     expiredNote: (store: string) => `${store} a refusé la connexion enregistrée.`,
     connect: "Connecter dans les Paramètres",
-    nothing: "Steam introuvable sur ce PC et aucun compte connecté. Connecte GOG ou Epic Games dans les Paramètres pour voir tes jeux pas installés.",
+    nothing: "Aucune boutique lisible sur ce PC et aucun compte connecté. Connecte GOG ou Epic Games dans les Paramètres pour voir tes jeux pas installés.",
+    notCovered: "Les jeux EA, Battle.net et Xbox pas installés n'apparaissent pas ici : Ludex n'a pas de moyen sûr de lire cette liste sans te demander un compte.",
+  },
+
+  localStore: {
+    list: (store: string) => `Tes jeux ${store} qui ne sont pas sur ce PC`,
+    loading: (store: string) => `Lecture de tes jeux ${store}…`,
+    install: (store: string) => `Installer dans ${store}`,
+    installLabel: (store: string, title: string) => `Installer ${title} dans ${store}`,
+    opened: (store: string, title: string) => `${store} ouvert pour ${title}`,
+    noLauncher: (store: string) => `L'appli ${store} n'est pas installée sur ce PC : installe-la pour télécharger ces jeux.`,
+    absent: (store: string) => `L'appli ${store} n'est pas sur ce PC.`,
+    empty: (store: string) => `${store} n'a pas encore de liste sur ce PC : ouvre son appli une fois, connecté à ton compte.`,
+    unreadable: (store: string) => `Ludex ne sait pas lire la liste de l'appli ${store} gardée sur ce PC (chiffrée, ou d'une autre version de l'appli).`,
+    summary: (n: number, owned: number) => `${jeux(n)} à installer sur ${frNum(owned)} possédé${s(owned)}.`,
+    allInstalled: (owned: number) => (owned === 0 ? "Aucun jeu possédé dans cette liste." : `${jeux(owned)} possédé${s(owned)}, rien à installer.`),
+    updated: (store: string, when: string) => `Liste mise à jour par ${store} ${when}.`,
+    elsewhere: (n: number) => n > 1 ? `${jeux(n)} de plus viennent d'une autre boutique, comme Steam, et ne sont pas comptés ici.` : "1 jeu de plus vient d'une autre boutique, comme Steam, et n'est pas compté ici.",
+    source: {
+      ubisoft: "Un achat récent apparaît après avoir ouvert Ubisoft Connect.",
+      amazon: "Un jeu récupéré récemment apparaît après avoir ouvert Amazon Games.",
+      itch: "Seulement les jeux achetés ou réclamés, vus dans l'appli itch.",
+    },
+    hint: {
+      ubisoft: "Ubisoft Connect s'ouvre sur le jeu : il demande le dossier et télécharge lui-même.",
+      amazon: "Amazon Games s'ouvre : lance l'installation depuis son appli.",
+      itch: "L'appli itch s'ouvre sur le jeu : elle demande le dossier et télécharge elle-même.",
+    },
   },
 
   steam: {

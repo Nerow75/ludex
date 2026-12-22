@@ -1667,6 +1667,25 @@ export const steamInstall = (appid: number) => invoke<void>("steam_install", { a
 export const onSteamKey = (handler: (key: SteamKeyView) => void): Promise<UnlistenFn> =>
   listen<SteamKeyView>("steam-key", (e) => handler(e.payload));
 
+export type LocalStore = "ubisoft" | "amazon" | "itch";
+export interface LocalOwnedGame {
+  id: string;
+  title: string;
+  imageUrl: string | null;
+}
+export interface LocalOwnedLibrary {
+  store: LocalStore;
+  state: "absent" | "empty" | "unreadable" | "ready";
+  games: LocalOwnedGame[];
+  owned: number;
+  elsewhere: number;
+  updated: number | null;
+  launcher: boolean;
+}
+export const localOwned = (store: LocalStore) => invoke<LocalOwnedLibrary>("local_owned", { store });
+export const localInstall = (store: LocalStore, id: string) => invoke<void>("local_owned_install", { store, id });
+export const onLocalOwned = (handler: () => void): Promise<UnlistenFn> => listen("local-owned", () => handler());
+
 /** Émulation (Paramètres) : émulateurs, consoles et dossiers de ROMs vus au dernier scan. */
 export interface EmulationInfo {
   /** Faux avant le premier scan complet. */

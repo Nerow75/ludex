@@ -1,11 +1,15 @@
 import { afterAll, afterEach, beforeAll, describe, expect, it, vi } from "vitest";
-import type { EpicLibrary, GogAccount, SteamOwnedLibrary } from "./api";
+import type { EpicLibrary, GogAccount, LocalOwnedLibrary, SteamOwnedLibrary } from "./api";
 import { setLang } from "./i18n";
 import {
   accountNote,
+  elsewhereNote,
   epicAccountText,
   epicDiagState,
   epicSummary,
+  filterStores,
+  localNote,
+  localSummary,
   readStoreFilter,
   saveStoreFilter,
   steamKeyDiagState,
@@ -74,7 +78,9 @@ describe("filtre par boutique", () => {
   });
 
   it("boutiques montrées", () => {
-    expect(visibleStores("all")).toEqual(["steam", "gog", "epic"]);
+    expect(visibleStores("all")).toEqual(["steam", "gog", "epic", "ubisoft", "amazon", "itch"]);
+    expect(visibleStores("itch")).toEqual(["itch"]);
+    expect(storeName("ubisoft")).toBe("Ubisoft");
     expect(visibleStores("steam")).toEqual(["steam"]);
     expect(storeName("steam")).toBe("Steam");
     expect(visibleStores("gog")).toEqual(["gog"]);
@@ -159,5 +165,50 @@ describe("groupe Steam", () => {
     expect(steamKeyDiagState("expired").tone).toBe("warn");
     setLang("en");
     expect(steamKeyText("off")).toBe("No key: local list");
+  });
+});
+
+const locale = (champs: Partial<LocalOwnedLibrary> = {}): LocalOwnedLibrary => ({
+  store: "ubisoft",
+  state: "ready",
+  games: [
+    { id: "1843", title: "Anno 1800", imageUrl: null },
+    { id: "5595", title: "Trackmania", imageUrl: null },
+  ],
+  owned: 9,
+  elsewhere: 0,
+  updated: null,
+  launcher: true,
+  ...champs,
+});
+
+describe("boutiques lues sur le PC", () => {
+  it("filtres : une appli absente ou pas encore lue n'est pas proposée, sauf si elle est choisie", () => {
+    expect(filterStores("all", {})).toEqual(["steam", "gog", "epic"]);
+    expect(filterStores("all", { ubisoft: 9, amazon: null, itch: 0 })).toEqual(["steam", "gog", "epic", "ubisoft", "itch"]);
+    expect(filterStores("amazon", { ubisoft: 9, amazon: null })).toEqual(["steam", "gog", "epic", "ubisoft", "amazon"]);
+  });
+
+  it("résumé et date de la liste", () => {
+    expect(localSummary(locale())).toBe("2 jeux à installer sur 9 possédés.");
+    expect(localSummary(locale({ updated: maintenant() - 2 * 3600 }))).toBe("2 jeux à installer sur 9 possédés. Liste mise à jour par Ubisoft il y a 2 h.");
+    expect(localSummary(locale({ games: [], owned: 1 }))).toBe("1 jeu possédé, rien à installer.");
+    expect(localSummary(locale({ games: [], owned: 0 }))).toBe("Aucun jeu possédé dans cette liste.");
+    setLang("en");
+    expect(localSummary(locale({ store: "itch", updated: maintenant() - 2 * 3600 }))).toMatch(/^2 games to install out of 9 owned\. List updated by itch\.io /);
+  });
+
+  it("raison quand il n'y a pas de liste", () => {
+    expect(localNote(locale())).toBeNull();
+    expect(localNote(locale({ store: "amazon", state: "absent" }))).toBe("L'appli Amazon Games n'est pas sur ce PC.");
+    expect(localNote(locale({ state: "empty" }))).toContain("ouvre son appli une fois");
+    expect(localNote(locale({ store: "amazon", state: "unreadable" }))).toContain("Ludex ne sait pas lire la liste de l'appli Amazon Games");
+  });
+
+  it("jeux rattachés à une autre boutique", () => {
+    expect(elsewhereNote(locale())).toBeNull();
+    expect(elsewhereNote(locale({ elsewhere: 1 }))).toBe("1 jeu de plus vient d'une autre boutique, comme Steam, et n'est pas compté ici.");
+    expect(elsewhereNote(locale({ elsewhere: 17 }))).toBe("17 jeux de plus viennent d'une autre boutique, comme Steam, et ne sont pas comptés ici.");
+    expect(elsewhereNote(locale({ state: "unreadable", elsewhere: 3 }))).toBeNull();
   });
 });

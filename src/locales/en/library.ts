@@ -246,7 +246,34 @@ export default {
     offNote: (store: string) => `${store} account not signed in.`,
     expiredNote: (store: string) => `${store} refused the saved sign-in.`,
     connect: "Sign in from Settings",
-    nothing: "Steam wasn't found on this PC and no account is signed in. Sign in to GOG or Epic Games in Settings to see your games that aren't installed.",
+    nothing: "No readable store on this PC and no account is signed in. Sign in to GOG or Epic Games in Settings to see your games that aren't installed.",
+    notCovered: "EA, Battle.net and Xbox games that aren't installed don't show up here: Ludex has no safe way to read that list without asking for an account.",
+  },
+
+  localStore: {
+    list: (store: string) => `Your ${store} games that aren't on this PC`,
+    loading: (store: string) => `Reading your ${store} games…`,
+    install: (store: string) => `Install in ${store}`,
+    installLabel: (store: string, title: string) => `Install ${title} in ${store}`,
+    opened: (store: string, title: string) => `${store} opened for ${title}`,
+    noLauncher: (store: string) => `The ${store} app isn't installed on this PC: install it to download these games.`,
+    absent: (store: string) => `The ${store} app isn't on this PC.`,
+    empty: (store: string) => `${store} has no list on this PC yet: open its app once, signed in to your account.`,
+    unreadable: (store: string) => `Ludex can't read the list ${store} keeps on this PC (encrypted, or from another version of the app).`,
+    summary: (n: number, owned: number) => `${games(n)} to install out of ${enNum(owned)} owned.`,
+    allInstalled: (owned: number) => (owned === 0 ? "No owned games in this list." : `${games(owned)} owned, nothing to install.`),
+    updated: (store: string, when: string) => `List updated by ${store} ${when}.`,
+    elsewhere: (n: number) => `${games(n)} more ${n === 1 ? "comes" : "come"} from another store, such as Steam, and ${n === 1 ? "isn't" : "aren't"} counted here.`,
+    source: {
+      ubisoft: "A recent purchase shows up after you open Ubisoft Connect.",
+      amazon: "A recently claimed game shows up after you open Amazon Games.",
+      itch: "Only bought or claimed games seen in the itch app.",
+    },
+    hint: {
+      ubisoft: "Ubisoft Connect opens on the game: it asks for the folder and downloads by itself.",
+      amazon: "Amazon Games opens: start the install from its app.",
+      itch: "The itch app opens on the game: it asks for the folder and downloads by itself.",
+    },
   },
 
   steam: {

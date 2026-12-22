@@ -1,12 +1,13 @@
 // Section « Pas installés » : boutiques montrées, filtre retenu, textes des groupes Steam et Epic,
 // du compte Epic et de la clé Web API Steam. Calculs purs (testés par Vitest), le reste dans `GogView.tsx`, `EpicGroup.tsx` et
 // `SteamGroup.tsx`, `NotInstalledView.tsx`.
-import type { EpicLibrary, GogAccount, GogAccountState, SteamOwnedLibrary } from "./api";
+import { PLATFORM_LABEL, type EpicLibrary, type GogAccount, type GogAccountState, type LocalOwnedLibrary, type LocalStore, type SteamOwnedLibrary } from "./api";
 import { relativeTime } from "./format";
 import { t } from "./i18n";
 
 /** Boutiques de la section, dans l'ordre d'affichage. */
-export const STORES = ["steam", "gog", "epic"] as const;
+export const LOCAL_STORES = ["ubisoft", "amazon", "itch"] as const satisfies readonly LocalStore[];
+export const STORES = ["steam", "gog", "epic", ...LOCAL_STORES] as const;
 export type Store = (typeof STORES)[number];
 export type StoreFilter = Store | "all";
 
@@ -38,7 +39,29 @@ export function visibleStores(filter: StoreFilter): Store[] {
 
 /** Nom affiché d'une boutique. */
 export function storeName(store: Store): string {
-  return store === "steam" ? "Steam" : store === "gog" ? "GOG" : "Epic Games";
+  return PLATFORM_LABEL[store];
+}
+
+export function filterStores(filter: StoreFilter, counts: Partial<Record<Store, number | null>>): Store[] {
+  const local: readonly string[] = LOCAL_STORES;
+  return STORES.filter((s) => s === filter || !local.includes(s) || typeof counts[s] === "number");
+}
+
+export function localNote(lib: LocalOwnedLibrary): string | null {
+  const l = t.library.localStore;
+  const name = storeName(lib.store);
+  if (lib.state === "ready") return null;
+  return lib.state === "absent" ? l.absent(name) : lib.state === "empty" ? l.empty(name) : l.unreadable(name);
+}
+
+export function localSummary(lib: LocalOwnedLibrary): string {
+  const l = t.library.localStore;
+  const base = lib.games.length === 0 ? l.allInstalled(lib.owned) : l.summary(lib.games.length, lib.owned);
+  return lib.updated ? `${base} ${l.updated(storeName(lib.store), relativeTime(lib.updated))}` : base;
+}
+
+export function elsewhereNote(lib: LocalOwnedLibrary): string | null {
+  return lib.state === "ready" && lib.elsewhere > 0 ? t.library.localStore.elsewhere(lib.elsewhere) : null;
 }
 
 /** Ligne d'un groupe dont le compte n'est pas connecté, `null` s'il l'est. */

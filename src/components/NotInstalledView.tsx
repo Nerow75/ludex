@@ -1,18 +1,20 @@
 import { useCallback, useEffect, useState } from "react";
-import { epicAccount, gogAccount, onEpicAccount, onGogAccount, type GogAccountState } from "../lib/api";
+import { epicAccount, gogAccount, onEpicAccount, onGogAccount, type GogAccountState, type LocalStore } from "../lib/api";
 import { t } from "../lib/i18n";
-import { readStoreFilter, saveStoreFilter, STORES, storeName, visibleStores, type Store, type StoreFilter } from "../lib/notInstalled";
+import { filterStores, LOCAL_STORES, readStoreFilter, saveStoreFilter, storeName, visibleStores, type Store, type StoreFilter } from "../lib/notInstalled";
 import type { SectionContext } from "../lib/sections";
 import { EpicGroup } from "./EpicGroup";
 import { GogGroup } from "./GogView";
+import { LocalStoreGroup } from "./LocalStoreGroup";
 import { SteamGroup } from "./SteamGroup";
 import { EmptyState } from "./States";
 
 /**
- * Section « Pas installés » : jeux possédés dans une boutique (Steam, GOG, Epic) qui ne sont pas
+ * Section « Pas installés » : jeux possédés dans une boutique qui ne sont pas
  * sur ce PC, un groupe par boutique, filtre par boutique retenu dans `ludex.notInstalledStore`.
  * Steam sans compte (liste locale, clé Web API facultative) ; GOG et Epic par des comptes
- * facultatifs, connectés dans les Paramètres. Sans Steam ni aucun compte, un état vide y renvoie.
+ * facultatifs, connectés dans les Paramètres ; Ubisoft, Amazon Games et itch.io d'après la liste que
+ * leur appli garde sur ce PC. Sans aucune boutique, un état vide renvoie aux Paramètres.
  */
 export function NotInstalledView(ctx: SectionContext) {
   const [filter, setFilter] = useState<StoreFilter>(readStoreFilter);
@@ -36,13 +38,15 @@ export function NotInstalledView(ctx: SectionContext) {
   const onGogCount = useCallback((c: number | null) => setCounts((x) => ({ ...x, gog: c })), []);
   const onEpicCount = useCallback((c: number | null) => setCounts((x) => ({ ...x, epic: c })), []);
 
+  const onLocalCount = useCallback((store: LocalStore, c: number | null) => setCounts((x) => ({ ...x, [store]: c })), []);
+
   const choose = (f: StoreFilter) => {
     setFilter(f);
     saveStoreFilter(f);
   };
 
   // `counts.steam` : `undefined` pendant la lecture, `null` si Steam est absent de ce PC.
-  const none = accounts.gog === "off" && accounts.epic === "off" && counts.steam === null;
+  const none = accounts.gog === "off" && accounts.epic === "off" && counts.steam === null && LOCAL_STORES.every((s) => counts[s] === null);
   const shown = visibleStores(filter);
   const total = shown.reduce((sum, s) => sum + (counts[s] ?? 0), 0);
 
@@ -60,7 +64,7 @@ export function NotInstalledView(ctx: SectionContext) {
         </h2>
         {!none && (
           <div className="seg" role="radiogroup" aria-label={n.filter}>
-            {(["all", ...STORES] as StoreFilter[]).map((f) => (
+            {(["all", ...filterStores(filter, counts)] as StoreFilter[]).map((f) => (
               <button key={f} type="button" role="radio" aria-checked={filter === f} data-nav onClick={() => choose(f)}>
                 {f === "all" ? n.all : storeName(f)}
               </button>
@@ -85,6 +89,10 @@ export function NotInstalledView(ctx: SectionContext) {
           {shown.includes("steam") && <SteamGroup ctx={ctx} onCount={onSteamCount} />}
           {shown.includes("gog") && <GogGroup ctx={ctx} onCount={onGogCount} />}
           {shown.includes("epic") && <EpicGroup ctx={ctx} onCount={onEpicCount} />}
+          {LOCAL_STORES.filter((s) => shown.includes(s)).map((s) => (
+            <LocalStoreGroup key={s} store={s} ctx={ctx} hideAbsent={filter === "all"} onCount={onLocalCount} />
+          ))}
+          {filter === "all" && <p className="wishes__note">{n.notCovered}</p>}
         </>
       )}
     </section>
