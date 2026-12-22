@@ -756,6 +756,7 @@ kbd {
   color: var(--lx-text-2); font-size: var(--lx-fs-xs); transition: background-color var(--lx-dur-2) var(--lx-ease), color var(--lx-dur-2) var(--lx-ease);
 }
 .fiche__link:hover { background: var(--lx-surface-2); color: var(--lx-text); }
+.fiche__source { align-self: flex-start; margin: calc(var(--lx-space-2) * -1) 0 0 calc(var(--lx-space-2) * -1); }
 .strip__acts .versions__switch { flex-wrap: wrap; max-width: 100%; }
 .versions { display: flex; flex-direction: column; gap: var(--lx-space-1); margin: 0; padding: 0; list-style: none; }
 .versions__row, .versions__pick { display: flex; align-items: center; gap: var(--lx-space-2); min-width: 0; }

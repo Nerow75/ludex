@@ -607,7 +607,7 @@ function WikiSource({ id }: { id: string }) {
   };
   return (
     <>
-      <button type="button" className="btn-ghost fiche__more" data-nav title={t.fiche.overview.wikiTitle} onClick={open}>
+      <button type="button" className="fiche__link fiche__source" data-nav title={t.fiche.overview.wikiTitle} onClick={open}>
         {t.fiche.overview.wiki}
       </button>
       {error && <p className="fiche__note" role="status">{error}</p>}

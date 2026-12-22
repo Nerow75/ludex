@@ -25,6 +25,7 @@ const TRIES: usize = 4;
 const BATCH: usize = 10;
 const HITS: usize = 5;
 const LABELS: usize = 50;
+const EXTRACTS: usize = 20;
 const MAX_PEOPLE: usize = 3;
 const MAX_WORDS: usize = 100;
 const LONGEST: usize = 520;
@@ -266,9 +267,10 @@ fn read(batch: &[Query], mut ask: impl FnMut(&str, &[(&str, &str)]) -> Result<Va
             ],
         )?,
     };
-    let chosen: Vec<Option<&Value>> = batch.iter().zip(&hits).map(|(q, hits)| pick(q, hits.iter().map(|id| &entities["entities"][id.as_str()]))).collect();
+    let matches: Vec<Vec<&Value>> = batch.iter().zip(&hits).map(|(q, hits)| pick(q, hits.iter().map(|id| &entities["entities"][id.as_str()]))).collect();
+    let chosen: Vec<&Value> = matches.iter().filter_map(|m| m.first().copied()).collect();
 
-    let related = distinct(chosen.iter().flatten().flat_map(|e| ["P136", "P178", "P123"].into_iter().flat_map(|p| linked(e, p))).collect::<Vec<_>>().iter());
+    let related = distinct(chosen.iter().flat_map(|e| ["P136", "P178", "P123"].into_iter().flat_map(|p| linked(e, p))).collect::<Vec<_>>().iter());
     let mut names: BTreeMap<String, String> = BTreeMap::new();
     for part in related.chunks(LABELS) {
         let answer = ask(DATA, &[("action", "wbgetentities"), ("ids", &part.join("|")), ("props", "labels"), ("languages", "en|mul|fr")])?;
@@ -277,17 +279,24 @@ fn read(batch: &[Query], mut ask: impl FnMut(&str, &[(&str, &str)]) -> Result<Va
 
     let mut texts: BTreeMap<(&str, String), String> = BTreeMap::new();
     for lang in ["fr", "en"] {
-        let titles = distinct(chosen.iter().flatten().filter_map(|e| site(e, lang)).collect::<Vec<_>>().iter());
+        let mut titles = distinct(matches.iter().flatten().filter_map(|e| site(e, lang)).collect::<Vec<_>>().iter());
         if titles.is_empty() {
             continue;
         }
+        titles.truncate(EXTRACTS);
         let answer = ask(
             &format!("{lang}.wikipedia.org"),
-            &[("action", "query"), ("prop", "extracts"), ("exintro", "1"), ("explaintext", "1"), ("exlimit", "max"), ("titles", &titles.join("|"))],
+            &[("action", "query"), ("prop", "extracts"), ("exintro", "1"), ("explaintext", "1"), ("exlimit", "max"), ("redirects", "1"), ("titles", &titles.join("|"))],
         )?;
         for page in items(&answer["query"]["pages"]) {
             if let (Some(title), Some(text)) = (page["title"].as_str(), page["extract"].as_str().and_then(shorten)) {
                 texts.insert((lang, title.to_string()), text);
+            }
+        }
+        for moved in items(&answer["query"]["redirects"]) {
+            let (Some(from), Some(to)) = (moved["from"].as_str(), moved["to"].as_str()) else { continue };
+            if let Some(text) = texts.get(&(lang, to.to_string())).cloned() {
+                texts.insert((lang, from.to_string()), text);
             }
         }
     }
@@ -295,20 +304,18 @@ fn read(batch: &[Query], mut ask: impl FnMut(&str, &[(&str, &str)]) -> Result<Va
     let checked = now();
     Ok(batch
         .iter()
-        .zip(chosen)
-        .map(|(q, entity)| {
-            let page = entity.map(|e| Page {
+        .zip(matches)
+        .map(|(q, matches)| {
+            let article = |lang: &str, e: &Value| {
+                let title = site(e, lang)?;
+                let text = texts.iter().find(|((l, t), _)| *l == lang && *t == title)?.1.clone();
+                Some((lang.to_string(), Article { title, text }))
+            };
+            let page = matches.first().map(|e| Page {
                 checked,
                 name: label(e),
                 facts: facts(e, q.platform, &names),
-                articles: ["fr", "en"]
-                    .into_iter()
-                    .filter_map(|lang| {
-                        let title = site(e, lang)?;
-                        let text = texts.get(&(lang, title.clone()))?.clone();
-                        Some((lang.to_string(), Article { title, text }))
-                    })
-                    .collect(),
+                articles: ["fr", "en"].into_iter().filter_map(|lang| matches.iter().find_map(|e| article(lang, e))).collect(),
             });
             (q.id.clone(), page.unwrap_or(Page { checked, ..Page::default() }))
         })
@@ -337,22 +344,30 @@ fn site(entity: &Value, lang: &str) -> Option<String> {
     entity["sitelinks"][format!("{lang}wiki")]["title"].as_str().filter(|t| !t.contains('|')).map(str::to_string)
 }
 
-fn pick<'a>(q: &Query, entities: impl Iterator<Item = &'a Value>) -> Option<&'a Value> {
-    let mut best: Option<((usize, usize), &Value)> = None;
+fn pick<'a>(q: &Query, entities: impl Iterator<Item = &'a Value>) -> Vec<&'a Value> {
+    let mut found: Vec<((bool, bool, bool), &Value)> = Vec::new();
     for entity in entities {
-        let same = |text: &Value| text.as_str().is_some_and(|t| key(t) == q.key);
-        let labelled = entity["labels"].as_object().is_some_and(|l| l.values().any(|v| same(&v["value"])));
-        let aliased = entity["aliases"].as_object().is_some_and(|l| l.values().flat_map(items).any(|v| same(&v["value"])));
-        if !labelled && !aliased {
-            continue;
-        }
-        let sites = entity["sitelinks"].as_object().map_or(0, |s| s.len());
-        let rank = (usize::from(sites > 0), usize::from(labelled));
-        if best.is_none_or(|(b, _)| rank > b) {
-            best = Some((rank, entity));
+        let labels = || entity["labels"].as_object().into_iter().flat_map(|l| l.values()).filter_map(|v| v["value"].as_str());
+        let aliases = || entity["aliases"].as_object().into_iter().flat_map(|l| l.values().flat_map(items)).filter_map(|v| v["value"].as_str());
+        let labelled = labels().any(|t| key(t) == q.key);
+        let named = labelled || aliases().any(|t| key(t) == q.key);
+        if named || labels().any(|t| halves(t).iter().any(|h| key(h) == q.key)) {
+            let linked = entity["sitelinks"].as_object().is_some_and(|s| !s.is_empty());
+            found.push(((!named, !linked, !labelled), entity));
         }
     }
-    best.map(|(_, e)| e)
+    found.sort_by_key(|(rank, _)| *rank);
+    found.into_iter().map(|(_, e)| e).collect()
+}
+
+fn halves(name: &str) -> Vec<String> {
+    let Some((first, second)) = [" and ", " et ", " & "].iter().find_map(|word| name.split_once(word)) else { return Vec::new() };
+    let start: Vec<&str> = first.split_whitespace().collect();
+    if start.len() < 2 {
+        return Vec::new();
+    }
+    let ends = (1..start.len()).map(|n| format!("{} {second}", start[..n].join(" ")));
+    std::iter::once(first.to_string()).chain(ends).collect()
 }
 
 fn statements<'a>(entity: &'a Value, property: &str) -> Vec<&'a Value> {
@@ -523,7 +538,7 @@ mod tests {
                 "search" if params[2].1.starts_with("Pokemon Scarlet haswbstatement:P400=Q19610114") => json!({ "query": { "search": [{ "title": "Q1" }, { "title": "Q2" }, { "title": "P31" }] } }),
                 "search" => json!({ "query": { "search": [{ "title": "Q1" }] } }),
                 "extracts" if host.starts_with("fr") => json!({ "query": { "pages": [{ "title": "Jeu écarlate", "extract": INTRO }] } }),
-                "extracts" => json!({ "query": { "pages": [{ "title": "Scarlet Game", "missing": true }] } }),
+                "extracts" => json!({ "query": { "redirects": [{ "from": "Scarlet Game", "to": "Scarlet Series" }], "pages": [{ "title": "Scarlet Series", "extract": INTRO }] } }),
                 _ => entities(),
             })
         })
@@ -535,8 +550,8 @@ mod tests {
         assert_eq!((page.facts.year, page.facts.month), (Some(2022), Some(11)));
         assert_eq!(page.facts.developers, ["Game Freak"]);
         assert_eq!(super::super::rdb::tags(&page.facts.genres), [122, 4106, 19, 21]);
-        for lang in [Lang::Fr, Lang::En] {
-            i18n::with(lang, || assert_eq!(page.article(), Some(("fr", &Article { title: "Jeu écarlate".into(), text: INTRO.into() }))));
+        for (lang, code, title) in [(Lang::Fr, "fr", "Jeu écarlate"), (Lang::En, "en", "Scarlet Game")] {
+            i18n::with(lang, || assert_eq!(page.article(), Some((code, &Article { title: title.into(), text: INTRO.into() }))));
         }
         assert_eq!(pages[1].1.name, None);
         assert!(read(&[query("nes", "A b")], |_, _| Err("coupé".into())).is_err());
@@ -568,6 +583,18 @@ mod tests {
         assert_eq!(shorten(&long).unwrap(), format!("{INTRO} Il sort chez Nintendo Co. Ltd. en novembre."));
         let endless = shorten(&"mot, ".repeat(200)).unwrap();
         assert!(endless.ends_with("mot…") && endless.chars().count() <= LONGEST + 1);
+    }
+
+    #[test]
+    fn finds_paired_versions() {
+        let pair = json!({ "labels": { "en": { "value": "Pokémon Scarlet and Violet" }, "fr": { "value": "Pokémon Écarlate et Violet" } }, "sitelinks": { "frwiki": { "title": "Pokémon Écarlate et Violet" } } });
+        let alone = json!({ "labels": { "mul": { "value": "Pokémon Violet" } } });
+        let all = [pair.clone(), alone.clone()];
+        assert_eq!(pick(&query("switch", "Pokemon Violet"), all.iter()), [&alone, &pair]);
+        assert_eq!(pick(&query("switch", "Pokemon Ecarlate"), all.iter()), [&pair]);
+        assert!(pick(&query("switch", "Violet"), all.iter()).is_empty());
+        assert!(halves("Pokémon: Let's Go, Pikachu! and Let's Go, Eevee!").iter().any(|h| key(h) == key("Pokemon Let's Go Eevee")));
+        assert!(halves("Ratchet and Clank").is_empty());
     }
 
     #[test]
