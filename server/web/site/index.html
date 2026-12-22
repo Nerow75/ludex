@@ -43,9 +43,9 @@ section + section { border-top: 1px solid var(--line); margin-top: 48px; padding
 <h2>Qui y a accès</h2>
 <p>Tes amis, ou tous les inscrits si tu le choisis. Tes guides sont lisibles par tous les joueurs, avec ton pseudo. Les modérateurs voient les profils et les guides signalés, sans le nom de la personne qui signale. Les données sont en France, chez l'éditeur, avec une copie de secours chiffrée chez Cloudflare. Cloudflare transmet les échanges et voit donc ton adresse IP ; le service ne la garde pas.</p>
 <h2>Tes droits</h2>
-<p>Télécharger, corriger et supprimer tes données se fait dans Ludex, section Amis. Pour le reste, ou si tu es le parent d'un inscrit mineur et que tu veux faire supprimer son profil : A_REMPLIR_CONTACT. Tu peux aussi saisir la <a href="https://www.cnil.fr/fr/plaintes">CNIL</a>.</p>
+<p>Télécharger, corriger et supprimer tes données se fait dans Ludex, section Amis. Pour le reste, ou si tu es le parent d'un inscrit mineur et que tu veux faire supprimer son profil : {{env "CONTACT" | html}}. Tu peux aussi saisir la <a href="https://www.cnil.fr/fr/plaintes">CNIL</a>.</p>
 <h2>Signaler un contenu, éditeur</h2>
-<p>Chaque profil et chaque guide a un bouton « Signaler ». Sans compte, écris à A_REMPLIR_CONTACT. Service non commercial édité par A_REMPLIR_EDITEUR.</p>
+<p>Chaque profil et chaque guide a un bouton « Signaler ». Sans compte, écris à {{env "CONTACT" | html}}. Service non commercial édité par {{env "PUBLISHER" | html}}.</p>
 </section>
 <section id="en" lang="en">
 <h1>Ludex online</h1>
@@ -73,9 +73,9 @@ section + section { border-top: 1px solid var(--line); margin-top: 48px; padding
 <h2>Who can see it</h2>
 <p>Your friends, or every member if you choose so. Your guides can be read by all players, with your nickname. Moderators see reported profiles and guides, without the name of the person who reported. The data is in France, at the publisher's home, with an encrypted backup at Cloudflare. Cloudflare carries the traffic and therefore sees your IP address; the service does not keep it.</p>
 <h2>Your rights</h2>
-<p>You can download, correct and delete your data in Ludex, in the Friends section. For anything else, or if you are the parent of an underage member and want their profile deleted: A_REMPLIR_CONTACT. You can also complain to the <a href="https://www.cnil.fr/en">CNIL</a>.</p>
+<p>You can download, correct and delete your data in Ludex, in the Friends section. For anything else, or if you are the parent of an underage member and want their profile deleted: {{env "CONTACT" | html}}. You can also complain to the <a href="https://www.cnil.fr/en">CNIL</a>.</p>
 <h2>Report content, publisher</h2>
-<p>Every profile and every guide has a "Report" button. Without an account, write to A_REMPLIR_CONTACT. Non-commercial service published by A_REMPLIR_EDITEUR.</p>
+<p>Every profile and every guide has a "Report" button. Without an account, write to {{env "CONTACT" | html}}. Non-commercial service published by {{env "PUBLISHER" | html}}.</p>
 </section>
 </body>
 </html>

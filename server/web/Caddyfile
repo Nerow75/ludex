@@ -24,6 +24,7 @@
 	}
 	handle {
 		root * /srv
+		templates
 		file_server
 	}
 	header X-Content-Type-Options nosniff

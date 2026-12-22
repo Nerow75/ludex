@@ -21,6 +21,9 @@ services:
     image: caddy:2
     restart: unless-stopped
     depends_on: [api]
+    environment:
+      PUBLISHER: ${PUBLISHER:-(à compléter)}
+      CONTACT: ${CONTACT:-(à compléter)}
     volumes:
       - ./web/Caddyfile:/etc/caddy/Caddyfile:ro
       - ./web/site:/srv:ro

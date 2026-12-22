@@ -41,11 +41,12 @@ Sur le NAS : `docker compose -f compose.yaml -f tests/compose.local.yaml up -d` 
 
 ### Ouvrir à Internet
 
-1. Remplacer `A_REMPLIR_CONTACT` et `A_REMPLIR_EDITEUR` dans `web/site/index.html`.
-2. Dans le tableau de bord Cloudflare, Networking > Tunnels > Create Tunnel. Copier le jeton de la commande Docker proposée dans `TUNNEL_TOKEN` du fichier `.env`.
-3. `docker compose --profile internet up -d`.
-4. Dans le tunnel, Add route > Published application : un sous-domaine (`ludex.<domaine>`), adresse du service `http://web:8080`.
-5. Dans le domaine, Security > règle de limite de débit : chemin qui commence par `/rpc/`, 50 requêtes par 10 secondes et par adresse IP, blocage 10 secondes (l'offre gratuite permet une seule règle, avec ces durées). La base a aussi ses propres limites par profil.
+Un tunnel à part, même s'il en existe déjà un pour d'autres sites : Ludex reste hors de leur réseau Docker, et le fermer ne coupe que lui.
+
+1. Tableau de bord Cloudflare, Networking > Tunnels > Create Tunnel, nom `ludex`. Copier la commande proposée sous « Install and Run », sans la lancer : elle contient le jeton.
+2. Sur le NAS, dans le dossier : `sh open.sh`. Il demande le nom et le contact affichés sur la page des règles, puis le jeton (coller la commande entière convient, rien ne s'affiche). Les trois restent dans `.env`. Sans réponse de Cloudflare en une minute, il referme le tunnel.
+3. Dans le tunnel `ludex`, Routes > Add route > Published application : le sous-domaine (`ludex.<domaine>`), adresse du service `http://web:8080`. C'est cette étape qui rend l'adresse publique.
+4. Facultatif, si la règle gratuite du domaine est libre : Security > limite de débit, hôte du sous-domaine et chemin qui commence par `/rpc/`, 50 requêtes par 10 secondes et par adresse IP, blocage 10 secondes. La base a aussi ses propres limites par profil.
 
 « Bot Fight Mode » doit être coupé sur ce domaine : il vaut pour tout le domaine, ne se contourne pas sur l'offre gratuite et peut bloquer Ludex.
 
