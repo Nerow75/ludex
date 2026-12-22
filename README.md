@@ -28,6 +28,13 @@ Ludex réunit dans une seule bibliothèque les jeux installés sur ton PC Window
 | Riot Games | Fichiers du client Riot |
 | Amazon Games | Base locale de l'appli (lecture seule) |
 | itch.io | Base locale de l'appli (lecture seule) |
+| Heroic Games Launcher | Fichiers de l'appli (jeux Epic, GOG, Amazon et ajoutés à la main), temps de jeu |
+| Minecraft | Minecraft Launcher, instances de Prism Launcher (avec leur temps de jeu) et d'ATLauncher |
+| HoYoPlay | Registre (Genshin Impact, Honkai: Star Rail, Zenless Zone Zero…) |
+| Wargaming Game Center | Fiches des jeux installés |
+| Humble App, IndieGala, Game Jolt, Plarium Play | Fichier des jeux installés de l'appli |
+| Legacy Games, Big Fish Games, Arc | Registre |
+| Meta Quest Link (Oculus) | Manifestes des bibliothèques |
 | Émulation | Émulateurs installés (Ryujinx, Eden, RetroArch, Dolphin, PCSX2, melonDS…), dossiers de ROMs de leurs réglages ou choisis dans les Paramètres |
 | Autres | Dossiers « Jeux » ou « Games » de tes disques, jeux ajoutés à la main, FiveM, RedM, Roblox, jeux Ankama… |
 
@@ -166,6 +173,6 @@ Ludex est un logiciel libre distribué sous la licence publique générale GNU (
 
 ## Mentions
 
-Ludex est un projet indépendant. Il n'est affilié à aucun des launchers ni des services cités (Valve, Epic Games, GOG, Ubisoft, Electronic Arts, Blizzard, Rockstar Games, Microsoft, Riot Games, Amazon, itch.io, HowLongToBeat, Discord…). Leurs noms, logos et marques appartiennent à leurs propriétaires respectifs et ne sont utilisés que pour indiquer d'où vient chaque jeu.
+Ludex est un projet indépendant. Il n'est affilié à aucun des launchers ni des services cités (Valve, Epic Games, GOG, Ubisoft, Electronic Arts, Blizzard, Rockstar Games, Microsoft, Riot Games, Amazon, itch.io, Heroic, Mojang, HoYoverse, Wargaming, Humble Bundle, IndieGala, Legacy Games, Game Jolt, Meta, Big Fish Games, Arc Games, Plarium, HowLongToBeat, Discord…). Leurs noms, logos et marques appartiennent à leurs propriétaires respectifs et ne sont utilisés que pour indiquer d'où vient chaque jeu.
 
 Logos des launchers tirés de [Simple Icons](https://simpleicons.org) (CC0) quand ils y figurent. Emplacements des sauvegardes : [Ludusavi Manifest](https://github.com/mtkennerly/ludusavi-manifest). Durées de vie : [HowLongToBeat](https://howlongtobeat.com). Jaquettes des jeux d'émulateur : [libretro-thumbnails](https://github.com/libretro-thumbnails).

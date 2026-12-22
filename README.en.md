@@ -28,6 +28,13 @@ Ludex brings the games installed on your Windows PC into a single library, whate
 | Riot Games | Riot Client files |
 | Amazon Games | The app's local database (read only) |
 | itch.io | The app's local database (read only) |
+| Heroic Games Launcher | The app's files (Epic, GOG, Amazon and manually added games), playtime |
+| Minecraft | Minecraft Launcher, Prism Launcher instances (with their playtime) and ATLauncher instances |
+| HoYoPlay | Registry (Genshin Impact, Honkai: Star Rail, Zenless Zone Zero…) |
+| Wargaming Game Center | Records of installed games |
+| Humble App, IndieGala, Game Jolt, Plarium Play | The app's list of installed games |
+| Legacy Games, Big Fish Games, Arc | Registry |
+| Meta Quest Link (Oculus) | Library manifests |
 | Emulation | Installed emulators (Ryujinx, Eden, RetroArch, Dolphin, PCSX2, melonDS…), ROM folders from their settings or chosen in Settings |
 | Other | "Jeux" or "Games" folders on your drives, games added by hand, FiveM, RedM, Roblox, Ankama games… |
 
@@ -166,6 +173,6 @@ Ludex is free software released under the GNU General Public License (GPL), vers
 
 ## Notices
 
-Ludex is an independent project. It isn't affiliated with any of the launchers or services mentioned (Valve, Epic Games, GOG, Ubisoft, Electronic Arts, Blizzard, Rockstar Games, Microsoft, Riot Games, Amazon, itch.io, HowLongToBeat, Discord…). Their names, logos and trademarks belong to their respective owners and are only used to show where each game comes from.
+Ludex is an independent project. It isn't affiliated with any of the launchers or services mentioned (Valve, Epic Games, GOG, Ubisoft, Electronic Arts, Blizzard, Rockstar Games, Microsoft, Riot Games, Amazon, itch.io, Heroic, Mojang, HoYoverse, Wargaming, Humble Bundle, IndieGala, Legacy Games, Game Jolt, Meta, Big Fish Games, Arc Games, Plarium, HowLongToBeat, Discord…). Their names, logos and trademarks belong to their respective owners and are only used to show where each game comes from.
 
 Launcher logos from [Simple Icons](https://simpleicons.org) (CC0) when available there. Save locations: [Ludusavi Manifest](https://github.com/mtkennerly/ludusavi-manifest). Time to beat: [HowLongToBeat](https://howlongtobeat.com). Emulated game covers: [libretro-thumbnails](https://github.com/libretro-thumbnails).

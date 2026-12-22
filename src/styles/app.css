@@ -299,7 +299,8 @@ kbd {
 .disk__list { margin-top: var(--lx-space-3); }
 .disk__list > summary { display: inline-flex; align-items: center; gap: var(--lx-space-2); padding: var(--lx-space-1) var(--lx-space-2); margin-left: calc(var(--lx-space-2) * -1); border-radius: var(--lx-radius-s); font-size: var(--lx-fs-s); color: var(--lx-text-2); cursor: pointer; }
 .disk__list > summary:hover { color: var(--lx-text); }
-.disk__list > .store { margin-top: var(--lx-space-2); }
+.disk__list > .store, .disk__list > .diag__srcs, .disk__list > .set__row { margin-top: var(--lx-space-2); }
+.disk__list > .set__row + .set__row { margin-top: var(--lx-space-1); }
 .move .path { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .move--banner { margin: 0 0 var(--lx-space-3); }
 .move__job { display: flex; flex-direction: column; gap: var(--lx-space-2); }

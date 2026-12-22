@@ -1,6 +1,6 @@
 # Ludex
 
-Launcher hub pour Windows : détecte les jeux installés de tous les launchers (Steam, Epic, GOG, Ubisoft, EA, Battle.net, Rockstar, Xbox, Riot, Amazon, itch.io, émulateurs, « Autres ») et les lance depuis une seule interface. Objectif : plus moderne et plus beau que Playnite ou GOG Galaxy.
+Launcher hub pour Windows : détecte les jeux installés de tous les launchers (Steam, Epic, GOG, Ubisoft, EA, Battle.net, Rockstar, Xbox, Riot, Amazon, itch.io, Heroic, Minecraft, HoYoPlay, Wargaming et huit autres, émulateurs, « Autres ») et les lance depuis une seule interface. Objectif : plus moderne et plus beau que Playnite ou GOG Galaxy.
 
 Dépôt public sous GPL-3.0 : tout ce qui est versionné ici est lisible par tous, cette documentation comprise.
 
