@@ -232,9 +232,16 @@ pub fn local_account_apps() -> Option<(u64, Vec<u32>)> {
     Some((id3.checked_add(STEAMID64_BASE)?, apps))
 }
 
-/// Fichier `appcache/appinfo.vdf` du client Steam (noms et types des applications).
-pub fn appinfo_file() -> Option<PathBuf> {
-    Some(steam_root()?.join("appcache").join("appinfo.vdf"))
+pub fn appinfo_files() -> Vec<PathBuf> {
+    steam_root().map(|root| appinfo_files_in(&root.join("appcache"))).unwrap_or_default()
+}
+
+fn appinfo_files_in(appcache: &Path) -> Vec<PathBuf> {
+    let single = appcache.join("appinfo.vdf");
+    if single.is_file() {
+        return vec![single];
+    }
+    (0..=u8::MAX).map(|shard| appcache.join("appinfo").join(format!("appinfo_{shard:02x}.vdf"))).filter(|p| p.is_file()).collect()
 }
 
 /// Temps de jeu d'une application dans `localconfig.vdf`.
@@ -425,10 +432,25 @@ pub fn scan() -> Result<Option<Vec<Game>>, String> {
 #[cfg(test)]
 mod tests {
     use super::{
-        account_ids, account_of, install_state, is_tool, listed, local_art, localconfig_path, parse_playtimes, playtimes, AppTimes,
+        account_ids, account_of, appinfo_files_in, install_state, is_tool, listed, local_art, localconfig_path, parse_playtimes, playtimes, AppTimes,
     };
     use crate::library::vdf;
     use std::fs;
+
+    #[test]
+    fn finds_the_single_appinfo_file_or_its_shards() {
+        let dir = std::env::temp_dir().join(format!("ludex-appinfo-{}", std::process::id()));
+        let _ = fs::remove_dir_all(&dir);
+        assert!(appinfo_files_in(&dir).is_empty());
+        fs::create_dir_all(dir.join("appinfo")).unwrap();
+        for name in ["appinfo_00.vdf", "appinfo_ff.vdf"] {
+            fs::write(dir.join("appinfo").join(name), b"").unwrap();
+        }
+        assert_eq!(appinfo_files_in(&dir).len(), 2);
+        fs::write(dir.join("appinfo.vdf"), b"").unwrap();
+        assert_eq!(appinfo_files_in(&dir), [dir.join("appinfo.vdf")]);
+        let _ = fs::remove_dir_all(dir);
+    }
 
     #[test]
     fn orders_accounts_most_recent_then_timestamp() {

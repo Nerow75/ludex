@@ -100,7 +100,7 @@ La section « Pas installés » lit en lecture seule la liste que l'appli garde 
 
 ### Clé Web API Steam facultative (absente par défaut)
 
-Sans clé, la section « Pas installés » montre les jeux Steam déjà lancés sur ton compte, lus sur ton PC (`localconfig.vdf` et `appinfo.vdf` de Steam) : rien n'est envoyé. Seulement si tu colles ta clé Web API Steam personnelle dans Paramètres > Comptes, Ludex demande la liste complète de tes jeux à Steam. La clé est vérifiée par cette même requête, puis chiffrée pour ton compte Windows (DPAPI) dans `comptes.bin`, jamais montrée à l'interface, dans le journal, le Diagnostic ni l'export. « Retirer la clé » l'efface avec la liste.
+Sans clé, la section « Pas installés » montre les jeux Steam déjà lancés sur ton compte, lus sur ton PC (`localconfig.vdf` et les fichiers `appinfo` de Steam) : rien n'est envoyé. Seulement si tu colles ta clé Web API Steam personnelle dans Paramètres > Comptes, Ludex demande la liste complète de tes jeux à Steam. La clé est vérifiée par cette même requête, puis chiffrée pour ton compte Windows (DPAPI) dans `comptes.bin`, jamais montrée à l'interface, dans le journal, le Diagnostic ni l'export. « Retirer la clé » l'efface avec la liste.
 
 | Hôte | Quand | Envoyé |
 | --- | --- | --- |

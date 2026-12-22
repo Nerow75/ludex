@@ -256,10 +256,8 @@ impl Cache {
     }
 }
 
-/// `appinfo.vdf` lu, gardé tant que sa taille et sa date ne changent pas.
 struct AppinfoCache {
-    len: u64,
-    modified: SystemTime,
+    stamps: Vec<(u64, SystemTime)>,
     apps: Arc<HashMap<u32, AppInfo>>,
 }
 
@@ -347,30 +345,41 @@ impl SteamOwned {
         }
     }
 
-    /// Noms et types de `appinfo.vdf`, relu seulement si le fichier a changé ; vide s'il manque.
     fn appinfo(&self) -> Arc<HashMap<u32, AppInfo>> {
-        let Some(path) = crate::library::steam_appinfo_file() else { return Arc::default() };
-        let Some((len, modified)) = std::fs::metadata(&path).ok().and_then(|m| Some((m.len(), m.modified().ok()?))) else { return Arc::default() };
+        let files = crate::library::steam_appinfo_files();
+        let stamps = appinfo_stamps(&files);
         let Ok(mut cached) = lock(&self.appinfo) else { return Arc::default() };
-        if let Some(c) = cached.as_ref().filter(|c| c.len == len && c.modified == modified) {
+        if let Some(c) = cached.as_ref().filter(|c| c.stamps == stamps) {
             return c.apps.clone();
         }
-        let apps = if len > MAX_APPINFO {
-            log::warn!("appinfo.vdf trop gros ({len} octets) : types des jeux Steam inconnus");
-            HashMap::new()
-        } else {
-            match std::fs::read(&path).ok().as_deref().and_then(appinfo::parse) {
-                Some(apps) => apps,
-                None => {
-                    log::warn!("appinfo.vdf illisible (version inconnue ?) : types des jeux Steam inconnus");
-                    HashMap::new()
-                }
-            }
-        };
-        let apps = Arc::new(apps);
-        *cached = Some(AppinfoCache { len, modified, apps: apps.clone() });
+        let apps = Arc::new(read_appinfo(&files));
+        *cached = Some(AppinfoCache { stamps, apps: apps.clone() });
         apps
     }
+}
+
+fn appinfo_stamps(files: &[PathBuf]) -> Vec<(u64, SystemTime)> {
+    files.iter().filter_map(|p| std::fs::metadata(p).ok()).filter_map(|m| Some((m.len(), m.modified().ok()?))).collect()
+}
+
+fn read_appinfo(files: &[PathBuf]) -> HashMap<u32, AppInfo> {
+    let size: u64 = files.iter().filter_map(|p| std::fs::metadata(p).ok()).map(|m| m.len()).sum();
+    if size > MAX_APPINFO {
+        log::warn!("appinfo de Steam trop gros ({size} octets) : types des jeux Steam inconnus");
+        return HashMap::new();
+    }
+    let mut apps = HashMap::new();
+    let mut unreadable = 0;
+    for file in files {
+        match std::fs::read(file).ok().as_deref().and_then(appinfo::parse) {
+            Some(read) => apps.extend(read),
+            None => unreadable += 1,
+        }
+    }
+    if files.is_empty() || unreadable > 0 {
+        log::warn!("appinfo de Steam : {unreadable} fichiers illisibles sur {} : types de jeux Steam inconnus", files.len());
+    }
+    apps
 }
 
 fn emit(app: &AppHandle, owned: &SteamOwned) {
@@ -701,12 +710,11 @@ mod tests {
     #[ignore]
     fn steam_owned_this_pc() {
         let start = std::time::Instant::now();
-        let path = crate::library::steam_appinfo_file().expect("Steam absent");
-        let bytes = std::fs::read(&path).expect("appinfo.vdf illisible");
-        let read = start.elapsed();
-        let info = appinfo::parse(&bytes).expect("version d'appinfo.vdf inconnue");
-        println!("appinfo.vdf : {} Mo, version 0x{:02x}, {} applications ({} jeux), lu en {:?}, analysé en {:?}",
-            bytes.len() / 1_048_576, bytes[0], info.len(), info.values().filter(|i| i.is_game()).count(), read, start.elapsed() - read);
+        let files = crate::library::steam_appinfo_files();
+        assert!(!files.is_empty(), "aucun fichier appinfo de Steam");
+        let info = read_appinfo(&files);
+        println!("appinfo : {} fichiers, {} applications ({} jeux), lu en {:?}",
+            files.len(), info.len(), info.values().filter(|i| i.is_game()).count(), start.elapsed());
         let mut kinds: HashMap<&str, usize> = HashMap::new();
         for i in info.values() {
             *kinds.entry(i.kind.as_str()).or_default() += 1;

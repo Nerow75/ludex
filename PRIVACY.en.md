@@ -100,7 +100,7 @@ The "Not installed" section reads, read only, the list the app already keeps on 
 
 ### Optional Steam Web API key (none by default)
 
-Without a key, the "Not installed" section shows Steam games already launched on your account, read on your PC (Steam's `localconfig.vdf` and `appinfo.vdf`): nothing is sent. Only if you paste your personal Steam Web API key in Settings > Accounts does Ludex ask Steam for the full list of your games. The key is checked by that same request, then encrypted for your Windows account (DPAPI) in `comptes.bin`, never shown to the interface, the log, the Diagnostic or the export. "Remove key" erases it along with the list.
+Without a key, the "Not installed" section shows Steam games already launched on your account, read on your PC (Steam's `localconfig.vdf` and `appinfo` files): nothing is sent. Only if you paste your personal Steam Web API key in Settings > Accounts does Ludex ask Steam for the full list of your games. The key is checked by that same request, then encrypted for your Windows account (DPAPI) in `comptes.bin`, never shown to the interface, the log, the Diagnostic or the export. "Remove key" erases it along with the list.
 
 | Host | When | Sent |
 | --- | --- | --- |

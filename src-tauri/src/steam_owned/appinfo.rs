@@ -29,6 +29,10 @@ impl AppInfo {
 }
 
 const MAGIC_BASE: u32 = 0x0756_4400;
+const SHARD_VERSION: u32 = 0x2a;
+const SHARD_HEADER: usize = 44;
+const SHARD_COUNTS_AT: usize = 16;
+const SHA1: usize = 20;
 const MAX_DEPTH: usize = 32;
 /// Nom et type plus longs : écartés (jamais vus, protège la mémoire).
 const MAX_TEXT: usize = 512;
@@ -130,11 +134,44 @@ fn string_table(data: &[u8], offset: usize) -> Option<Vec<&str>> {
     Some(names)
 }
 
-/// Lit `appinfo.vdf`. `None` : version inconnue ou en-tête illisible ; sinon les applications
-/// lues jusqu'à la fin (ou jusqu'au premier écart), celles sans nom écartées.
+fn parse_shard(data: &[u8]) -> Option<HashMap<u32, AppInfo>> {
+    let mut header = Reader { data, pos: SHARD_COUNTS_AT, names: None };
+    let count = header.u32()?;
+    let index_size = header.u32()? as usize;
+    header.u32()?;
+    let names_size = header.u32()? as usize;
+    let names_at = SHARD_HEADER.checked_add(index_size)?;
+    let entries_at = names_at.checked_add(names_size)?;
+    let names: Vec<&str> = data.get(names_at..entries_at)?.split(|&b| b == 0).map(|n| std::str::from_utf8(n).unwrap_or("")).collect();
+    let mut index = Reader { data: &data[..names_at], pos: SHARD_HEADER, names: None };
+    let mut entry = Reader { data, pos: 0, names: Some(names) };
+    let mut apps = HashMap::new();
+    for _ in 0..count {
+        let (Some(appid), Some(offset), Some(size), Some(summary)) = (index.u32(), index.u32(), index.u32(), index.u32()) else { break };
+        if index.skip(summary as usize).is_none() {
+            break;
+        }
+        let start = entries_at.saturating_add(offset as usize);
+        let end = start.saturating_add(size as usize);
+        let Some(bounded) = data.get(..end).filter(|_| size as usize > SHA1) else { continue };
+        entry.data = bounded;
+        entry.pos = start + SHA1;
+        let mut found = (None, None);
+        if entry.object(0, 0, &mut found).is_some()
+            && let Some(name) = found.0.filter(|n| !n.is_empty())
+        {
+            apps.insert(appid, AppInfo { name, kind: found.1.unwrap_or_default() });
+        }
+    }
+    Some(apps)
+}
+
 pub fn parse(data: &[u8]) -> Option<HashMap<u32, AppInfo>> {
     let mut r = Reader { data, pos: 0, names: None };
-    let version = r.u32()?.checked_sub(MAGIC_BASE).filter(|v| (0x27..=0x29).contains(v))?;
+    let version = r.u32()?.checked_sub(MAGIC_BASE).filter(|v| (0x27..=SHARD_VERSION).contains(v))?;
+    if version == SHARD_VERSION {
+        return parse_shard(data);
+    }
     r.u32()?; // univers
     // Fin des entrées : table des chaînes (version 29) ou fin du fichier.
     let mut end = data.len();
@@ -256,6 +293,68 @@ pub(crate) mod tests {
             assert!(terraria.is_game());
             assert_eq!(parsed[&1_000_000].kind, "music");
             assert!(!parsed[&431960].is_game());
+        }
+    }
+
+    pub fn build_shard(apps: &[(u32, &str, &str)], extra: u32) -> Vec<u8> {
+        let names = ["appinfo", "common", "name", "type"];
+        let key = |name: &str| (names.iter().position(|n| *n == name).unwrap() as u32).to_le_bytes();
+        let (mut index, mut entries) = (Vec::new(), Vec::new());
+        for (appid, name, kind) in apps {
+            let mut entry = vec![0u8; SHA1];
+            for object in ["appinfo", "common"] {
+                entry.push(0);
+                entry.extend(key(object));
+            }
+            for (k, value) in [("name", name), ("type", kind)] {
+                entry.push(1);
+                entry.extend(key(k));
+                entry.extend(value.as_bytes());
+                entry.push(0);
+            }
+            entry.extend([8, 8, 8]);
+            let summary = 64 + 4 * extra;
+            for value in [*appid, entries.len() as u32, entry.len() as u32, summary] {
+                index.extend(value.to_le_bytes());
+            }
+            index.extend(vec![0u8; summary as usize]);
+            entries.extend(entry);
+        }
+        let table: Vec<u8> = names.iter().flat_map(|n| n.bytes().chain([0])).collect();
+        let sizes = [apps.len(), index.len(), names.len(), table.len(), entries.len()].map(|n| n as u32);
+        let mut out = Vec::new();
+        for value in [MAGIC_BASE + SHARD_VERSION, 1, 0, 256].into_iter().chain(sizes).chain([0, 0]) {
+            out.extend(value.to_le_bytes());
+        }
+        out.extend(index);
+        out.extend(table);
+        out.extend(entries);
+        out
+    }
+
+    #[test]
+    fn reads_a_shard_with_and_without_additional_content() {
+        for extra in [0, 1, 3] {
+            let parsed = parse(&build_shard(&[(620, "Portal 2", "Game"), (1_000_000, "Bande originale", "Music")], extra)).unwrap();
+            assert_eq!(parsed.len(), 2, "{extra} contenus");
+            assert_eq!(parsed[&620].name, "Portal 2");
+            assert!(parsed[&620].is_game());
+            assert_eq!(parsed[&1_000_000].kind, "music");
+        }
+    }
+
+    #[test]
+    fn broken_shards_never_panic() {
+        let full = build_shard(&[(620, "Portal 2", "game"), (730, "Counter-Strike 2", "game")], 0);
+        let cut = parse(&full[..full.len() - 5]).unwrap();
+        assert_eq!(cut.keys().collect::<Vec<_>>(), [&620]);
+        for len in 0..full.len() {
+            let _ = parse(&full[..len]);
+        }
+        for at in 0..full.len() {
+            let mut bad = full.clone();
+            bad[at] = 0xff;
+            let _ = parse(&bad);
         }
     }
 
