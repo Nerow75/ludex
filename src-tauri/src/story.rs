@@ -15,15 +15,15 @@ use tauri::ipc::{InvokeBody, Request};
 use tauri::{AppHandle, Manager, WebviewWindow};
 use tauri_plugin_dialog::DialogExt;
 
-/// Dimensions imposées de l'image (format story 9:16).
-pub const WIDTH: u32 = 1080;
-pub const HEIGHT: u32 = 1920;
+const STORY: (u32, u32) = (1080, 1920);
+const POST: (u32, u32) = (1080, 1350);
+const INSTAGRAM: &str = "https://www.instagram.com/";
 /// Taille maximale acceptée : une page dessinée pèse quelques Mo au plus.
 pub const MAX_BYTES: usize = 16 * 1024 * 1024;
 const SIGNATURE: [u8; 8] = [0x89, b'P', b'N', b'G', b'\r', b'\n', 0x1a, b'\n'];
 
-/// Vérifie les octets : signature PNG, premier bloc `IHDR` de 13 octets, 1080 × 1920, taille.
-pub fn check_png(bytes: &[u8]) -> Result<(), String> {
+/// Vérifie les octets : signature PNG, premier bloc `IHDR` de 13 octets, dimensions permises, taille.
+pub fn check_png(bytes: &[u8], sizes: &[(u32, u32)]) -> Result<(), String> {
     if bytes.len() > MAX_BYTES {
         return Err(tr!("Image trop lourde.", "Image too large."));
     }
@@ -34,8 +34,9 @@ pub fn check_png(bytes: &[u8]) -> Result<(), String> {
     if be(8) != 13 || &bytes[12..16] != b"IHDR" {
         return Err(tr!("Image PNG illisible.", "Unreadable PNG image."));
     }
-    if be(16) != WIDTH || be(20) != HEIGHT {
-        return Err(tr!("L'image doit mesurer {WIDTH} × {HEIGHT} pixels.", "The image must be {WIDTH} × {HEIGHT} pixels."));
+    if !sizes.contains(&(be(16), be(20))) {
+        let wanted = sizes.iter().map(|(w, h)| format!("{w} × {h}")).collect::<Vec<_>>().join(" / ");
+        return Err(tr!("L'image doit mesurer {wanted} pixels.", "The image must be {wanted} pixels."));
     }
     // Fin du fichier : le bloc `IEND` (image complète).
     if bytes.len() < 12 || &bytes[bytes.len() - 8..bytes.len() - 4] != b"IEND" {
@@ -55,23 +56,40 @@ fn write_file(path: &Path, bytes: &[u8]) -> Result<(), String> {
 }
 
 /// Nom proposé dans le sélecteur.
-fn file_name(stamp: &str) -> String {
-    format!("ludex-recap-{stamp}.png")
+fn file_name(kind: &str, stamp: &str) -> String {
+    format!("ludex-{kind}-{stamp}.png")
 }
 
 /// Enregistre la page affichée de la story. Corps de l'appel = octets du PNG (rien d'autre). Le
 /// sélecteur natif est ouvert ici ; renvoie le nom du fichier écrit (sans dossier), `None` si annulé.
 #[tauri::command]
 pub async fn save_story_image(window: WebviewWindow, request: Request<'_>) -> Result<Option<String>, String> {
+    save_png(window, request, "recap", &[STORY]).await
+}
+
+#[tauri::command]
+pub async fn save_review_image(window: WebviewWindow, request: Request<'_>) -> Result<Option<String>, String> {
+    save_png(window, request, "avis", &[STORY, POST]).await
+}
+
+#[tauri::command]
+pub fn open_instagram(app: AppHandle) -> Result<(), String> {
+    use tauri_plugin_opener::OpenerExt;
+    app.opener()
+        .open_url(INSTAGRAM, None::<&str>)
+        .map_err(|e| tr!("Impossible d'ouvrir le navigateur : {e}", "Can't open the browser: {e}"))
+}
+
+async fn save_png(window: WebviewWindow, request: Request<'_>, kind: &'static str, sizes: &[(u32, u32)]) -> Result<Option<String>, String> {
     let InvokeBody::Raw(bytes) = request.body() else { return Err(tr!("Image attendue.", "Image expected.")) };
-    check_png(bytes)?;
+    check_png(bytes, sizes)?;
     let bytes = bytes.clone();
     blocking(move || {
-        let name = file_name(&chrono::Local::now().format("%Y-%m-%d_%H-%M-%S").to_string());
+        let name = file_name(kind, &chrono::Local::now().format("%Y-%m-%d_%H-%M-%S").to_string());
         let picked = window
             .dialog()
             .file()
-            .set_title(tr!("Enregistrer la page en image", "Save the page as an image"))
+            .set_title(tr!("Enregistrer l'image", "Save the image"))
             .add_filter(tr!("Image PNG", "PNG image"), &["png"])
             .set_file_name(&name)
             .set_parent(&window)
@@ -187,7 +205,11 @@ mod tests {
 
     #[test]
     fn accepte_seulement_un_png_de_la_bonne_taille() {
+        let check_png = |bytes: &[u8]| check_png(bytes, &[STORY]);
         assert!(check_png(&png(1080, 1920)).is_ok());
+        assert!(check_png(&png(1080, 1350)).is_err());
+        assert!(super::check_png(&png(1080, 1350), &[STORY, POST]).is_ok());
+        assert!(super::check_png(&png(1350, 1080), &[STORY, POST]).unwrap_err().contains("1080 × 1920 / 1080 × 1350"));
         assert!(check_png(&png(1920, 1080)).unwrap_err().contains("1080 × 1920"));
         assert!(check_png(&png(1080, 1921)).is_err());
         let mut jpeg = png(1080, 1920);
@@ -209,7 +231,7 @@ mod tests {
         let end = big.split_off(big.len() - 12);
         big.resize(MAX_BYTES + 1, 0);
         big.extend_from_slice(&end);
-        assert_eq!(check_png(&big).unwrap_err(), "Image trop lourde.");
+        assert_eq!(check_png(&big, &[STORY]).unwrap_err(), "Image trop lourde.");
     }
 
     #[test]
@@ -221,7 +243,7 @@ mod tests {
         assert_eq!(fs::read(&path).unwrap(), png(1080, 1920));
         assert!(!path.with_extension("png.tmp").exists());
         fs::remove_dir_all(&dir).unwrap();
-        assert_eq!(file_name("2026-11-21_10-00-00"), "ludex-recap-2026-11-21_10-00-00.png");
+        assert_eq!(file_name("recap", "2026-11-21_10-00-00"), "ludex-recap-2026-11-21_10-00-00.png");
     }
 
     struct Utc;

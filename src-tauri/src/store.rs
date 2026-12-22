@@ -50,6 +50,8 @@ pub struct UserData {
     pub status: BTreeMap<String, Status>,
     /// Note perso, par id de jeu (nettoyée, `collections::MAX_NOTE` caractères au plus).
     pub notes: BTreeMap<String, String>,
+    #[serde(deserialize_with = "crate::review::read_map", skip_serializing_if = "BTreeMap::is_empty")]
+    pub reviews: BTreeMap<String, crate::review::Review>,
     /// Collections de l'utilisateur, dans l'ordre de création.
     pub collections: Vec<Collection>,
     /// Options de lancement par id de jeu, déjà validées (`launch_args.rs`).
@@ -415,6 +417,7 @@ impl UserData {
             && self.covers.is_empty()
             && self.status.is_empty()
             && self.notes.is_empty()
+            && self.reviews.is_empty()
             && self.collections.is_empty()
             && self.wishlist.is_empty()
             && self.moved_ids.is_empty()
@@ -549,6 +552,13 @@ impl UserData {
         }
     }
 
+    pub fn set_review(&mut self, id: &str, review: Option<crate::review::Review>) {
+        match review {
+            Some(r) => drop(self.reviews.insert(id.to_string(), r)),
+            None => drop(self.reviews.remove(id)),
+        }
+    }
+
     pub fn set_achievement_todo(&mut self, id: &str, todo: Vec<String>) {
         if todo.is_empty() {
             self.achievement_todo.remove(id);
@@ -668,6 +678,7 @@ impl UserData {
             || self.covers.contains_key(id)
             || self.status.contains_key(id)
             || self.notes.contains_key(id)
+            || self.reviews.contains_key(id)
             || self.launch_args.contains_key(id)
             || self.achievement_todo.contains_key(id)
             || self.collections.iter().any(|c| c.games.iter().any(|g| g == id))
@@ -686,6 +697,7 @@ impl UserData {
         game.favorite = self.favorites.contains(&game.id);
         game.status = self.status.get(&game.id).copied();
         game.note = self.notes.get(&game.id).cloned();
+        game.review = self.reviews.get(&game.id).cloned();
         game.aliases = self.aliases.get(&game.id).cloned().unwrap_or_default();
         let version = self.versions.get(&game.id).cloned().unwrap_or_default();
         game.link = version.link;
@@ -1119,11 +1131,15 @@ mod tests {
         data.set_status("steam:730", Some(Status::Playing));
         data.set_status("steam:440", Some(Status::Done));
         data.set_note("steam:730", collections::clean_note("  Rang  Or \n visé "));
+        data.set_review("steam:730", crate::review::Review { overall: Some(90), ..Default::default() }.clean());
         data.save(&path).unwrap();
 
         let mut loaded = UserData::load(&path);
         let mut g = game("730", false);
         loaded.apply(&mut g);
+        assert_eq!(g.review.as_ref().and_then(|r| r.overall), Some(90));
+        loaded.set_review("steam:730", None);
+        assert!(loaded.reviews.is_empty());
         assert_eq!(g.status, Some(Status::Playing));
         assert_eq!(g.note.as_deref(), Some("Rang Or visé"));
         assert!(fs::read_to_string(&path).unwrap().contains(r#""steam:440": "done""#));

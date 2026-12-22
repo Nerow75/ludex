@@ -39,6 +39,7 @@ mod net;
 mod recap;
 mod relocate;
 mod requirements;
+mod review;
 mod retro_art;
 mod retro_info;
 mod screenshots;
@@ -2123,6 +2124,22 @@ fn set_note(state: State<'_, AppState>, id: String, note: String) -> Result<Opti
     Ok(saved)
 }
 
+#[tauri::command]
+fn set_review(state: State<'_, AppState>, id: String, review: Option<review::Review>) -> Result<Option<review::Review>, String> {
+    let review = match review {
+        Some(r) => {
+            collections::check_input(r.text.as_deref().unwrap_or_default())?;
+            let updated = std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).map(|d| d.as_secs()).unwrap_or(0);
+            let clean = review::Review { updated, ..r }.clean();
+            Some(clean.ok_or_else(|| tr!("Donne au moins une note.", "Give at least one score."))?)
+        }
+        None => None,
+    };
+    let saved = review.clone();
+    update_data(&state, &id, move |data, game| data.set_review(&game.id, review))?;
+    Ok(saved)
+}
+
 /// Alias de recherche d'un jeu, séparés par des virgules, nettoyés ici
 /// (`corrections::clean_aliases`) ; renvoie la liste enregistrée (vide : alias effacés).
 #[tauri::command]
@@ -3280,6 +3297,8 @@ pub fn run() {
             stats,
             story::recap_rarest,
             story::save_story_image,
+            story::save_review_image,
+            story::open_instagram,
             journal,
             game_achievements,
             achievement_guides::achievement_guides,
@@ -3346,6 +3365,7 @@ pub fn run() {
             set_status,
             set_versions,
             set_note,
+            set_review,
             set_launch_args,
             set_aliases,
             set_genres,

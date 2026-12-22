@@ -107,6 +107,8 @@ pub struct SmartRules {
     pub story_min: Option<u32>,
     #[serde(deserialize_with = "known_value")]
     pub story_max: Option<u32>,
+    #[serde(deserialize_with = "known_value", skip_serializing_if = "Option::is_none")]
+    pub score_min: Option<u8>,
 }
 
 impl SmartRules {
@@ -127,6 +129,7 @@ impl SmartRules {
             played: self.played,
             story_min: min,
             story_max: max,
+            score_min: self.score_min.filter(|s| (1..=crate::review::MAX_SCORE).contains(s)),
         }
     }
 

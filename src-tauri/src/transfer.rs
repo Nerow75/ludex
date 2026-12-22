@@ -128,6 +128,7 @@ pub struct Summary {
     hidden: usize,
     statuses: usize,
     notes: usize,
+    reviews: usize,
     collections: usize,
     manual_games: usize,
     titles: usize,
@@ -146,6 +147,7 @@ fn summarize(data: &UserData, sessions: &[PastSession]) -> Summary {
         hidden: data.hidden.len(),
         statuses: data.status.len(),
         notes: data.notes.len(),
+        reviews: data.reviews.len(),
         collections: data.collections.len(),
         manual_games: data.manual.len(),
         titles: data.titles.len(),
@@ -427,6 +429,11 @@ fn sanitize(mut data: UserData) -> UserData {
         .filter(|(id, _)| valid_id(id))
         .filter_map(|(id, n)| Some((id, collections::clean_note(&n)?)))
         .collect();
+    data.reviews = std::mem::take(&mut data.reviews)
+        .into_iter()
+        .filter(|(id, _)| valid_id(id))
+        .filter_map(|(id, r)| Some((id, r.clean()?)))
+        .collect();
     data.launch_args = std::mem::take(&mut data.launch_args)
         .into_iter()
         .filter(|(id, _)| valid_id(id))
@@ -569,6 +576,7 @@ pub fn combine(current: &UserData, incoming: UserData, mode: Mode, seed: u64) ->
             fill(&mut out.genres, incoming.genres);
             fill(&mut out.status, incoming.status);
             fill(&mut out.notes, incoming.notes);
+            fill(&mut out.reviews, incoming.reviews);
             fill(&mut out.launch_args, incoming.launch_args);
             fill(&mut out.versions, incoming.versions);
             for (id, list) in incoming.achievement_todo {
@@ -899,6 +907,7 @@ mod tests {
         d.hidden.insert("steam:440".into());
         d.set_status("steam:730", Some(Status::Playing));
         d.set_note("steam:730", Some("Rang Or".into()));
+        d.set_review("steam:730", crate::review::Review { overall: Some(85), text: Some("Encore une".into()), updated: 9, ..Default::default() }.clean());
         d.titles.insert("other:e-jeux-ck".into(), "Crusader Kings III".into());
         d.set_aliases("steam:1938090", vec!["cod".into(), "Call of Duty".into()]);
         d.set_genres("steam:431960", vec!["Occasionnel".into()]);
@@ -1001,6 +1010,8 @@ mod tests {
         assert_eq!(back.data.favorites, data.favorites);
         assert_eq!(back.data.status, data.status);
         assert_eq!(back.data.notes, data.notes);
+        assert_eq!(back.data.reviews, data.reviews);
+        assert_eq!(back.data.reviews.len(), 1);
         assert_eq!(back.data.titles, data.titles);
         assert_eq!(back.data.aliases, data.aliases);
         assert_eq!(back.data.genres, data.genres);

@@ -203,6 +203,7 @@ pub struct Game {
     pub status: Option<crate::collections::Status>,
     /// Note perso de l'utilisateur, déjà nettoyée.
     pub note: Option<String>,
+    pub review: Option<crate::review::Review>,
     /// Images choisies par l'utilisateur (`covers.rs`) : jaquette, image de fond.
     pub custom_art: Vec<crate::covers::Kind>,
     /// Durée de vie moyenne (HowLongToBeat, `hltb.rs`), `None` tant qu'inconnue.
@@ -379,6 +380,7 @@ impl Game {
             details: None,
             status: None,
             note: None,
+            review: None,
             custom_genres: false,
             aliases: Vec::new(),
             custom_art: Vec::new(),
