@@ -1,16 +1,18 @@
 //! ROMs d'un dossier : console, titre lisible, disques regroupés, mises à jour écartées.
-//! Seuls l'en-tête d'une image disque, une liste `.m3u`/`.cue`/`.gdi`, un `meta.xml` (Wii U) ou un
-//! `PARAM.SFO` (PS3) sont lus, pour reconnaître le jeu. Rien n'est jamais écrit.
+//! Seuls l'en-tête d'une image disque ou d'un paquet Xbox 360, une liste `.m3u`/`.cue`/`.gdi`, un
+//! `.conf` de DOSBox, un `meta.xml` (Wii U) ou un `PARAM.SFO` (PS3, PS4, PS Vita) sont lus, pour reconnaître le jeu. Rien n'est jamais écrit.
 
+use super::arcade;
 use super::systems::{self, System};
 use std::collections::HashSet;
 use std::fs;
-use std::io::Read;
+use std::io::{Read, Seek, SeekFrom};
 use std::path::{Path, PathBuf};
 
 /// Profondeur maximale sous un dossier de ROMs.
 pub const MAX_DEPTH: usize = 4;
-/// Nombre maximal d'entrées lues sous un même dossier de ROMs.
+/// Nombre maximal d'entrées lues sous un même dossier de ROMs, ou sous chacun de ses sous-dossiers
+/// nommés d'après une console.
 pub const MAX_ENTRIES: usize = 20_000;
 
 /// Jeu reconnu dans un dossier de ROMs.
@@ -29,6 +31,8 @@ pub struct Rom {
     pub size: u64,
     /// Dossier du jeu : celui de la ROM, ou le dossier du jeu (Wii U, PS3).
     pub dir: PathBuf,
+    pub target: Option<String>,
+    pub only: Option<&'static str>,
 }
 
 impl Rom {
@@ -78,6 +82,13 @@ fn walk(dir: &Path, depth: usize, hint: Option<&'static System>, seen: &mut Hash
         out.extend(found);
         return;
     }
+    if depth > 0
+        && hint.is_some_and(|s| s.id == "dos")
+        && let Some(found) = dos_game(dir, skipped)
+    {
+        out.extend(found);
+        return;
+    }
     let Ok(entries) = fs::read_dir(dir) else { return };
     let mut files = Vec::new();
     let mut dirs = Vec::new();
@@ -104,11 +115,13 @@ fn walk(dir: &Path, depth: usize, hint: Option<&'static System>, seen: &mut Hash
     }
     for sub in dirs {
         let name = sub.file_name().and_then(|n| n.to_str()).unwrap_or("");
-        if skip_dir(name) {
+        if skip_dir(name) || (hint.is_some_and(|s| s.id == "xbox360") && name.to_ascii_lowercase().ends_with(".data")) {
             continue;
         }
-        let hint = systems::by_folder(name).or(hint);
-        walk(&sub, depth + 1, hint, seen, budget, out, skipped);
+        let named = systems::by_folder(name);
+        let mut own = MAX_ENTRIES;
+        let budget = if depth == 0 && named.is_some() { &mut own } else { &mut *budget };
+        walk(&sub, depth + 1, named.or(hint), seen, budget, out, skipped);
     }
 }
 
@@ -152,7 +165,7 @@ fn read_files(dir: &Path, files: &[PathBuf], hint: Option<&'static System>, out:
             "gdi" => systems::find("dreamcast"),
             // Disques d'un `.m3u` : console de la première piste.
             "m3u" => file_system(present[0], &ext_of(present[0]), hint),
-            _ => hint.filter(|s| matches!(s.id, "ps1" | "ps2" | "saturn" | "pce" | "dreamcast" | "psp")),
+            _ => cue_hint(hint).or_else(|| track_system(present[0])),
         };
         let Some(system) = system else {
             skipped.push((file_name(file), tr!("Console inconnue (dossier sans nom de console)", "Unknown console (folder without a console name)")));
@@ -163,11 +176,15 @@ fn read_files(dir: &Path, files: &[PathBuf], hint: Option<&'static System>, out:
     }
     for file in files {
         let ext = ext_of(file);
+        if ext.is_empty() && hint.is_some_and(|s| s.id == "xbox360") {
+            read_package(file, dir, out, skipped);
+            continue;
+        }
         if ext.is_empty() || matches!(ext.as_str(), "m3u" | "cue" | "gdi") || used.contains(&super::path_key(file)) {
             continue;
         }
         let unique = systems::by_ext(&ext);
-        if unique.is_none() && !AMBIGUOUS.contains(&ext.as_str()) {
+        if unique.is_none() && !AMBIGUOUS.contains(&ext.as_str()) && !hint.is_some_and(|s| s.takes(&ext)) {
             continue;
         }
         let Some(system) = file_system(file, &ext, hint) else {
@@ -176,6 +193,10 @@ fn read_files(dir: &Path, files: &[PathBuf], hint: Option<&'static System>, out:
             }
             continue;
         };
+        if system.is_arcade() && matches!(ext.as_str(), "zip" | "7z" | "lst") {
+            read_arcade(file, system, dir, out, skipped);
+            continue;
+        }
         let mut title_id = None;
         if system.id == "switch" {
             match switch_kind(&stem_of(file)) {
@@ -205,11 +226,117 @@ fn push(out: &mut Vec<Rom>, file: &Path, system: &'static System, size: u64, tit
         title_id,
         size,
         dir: dir.to_path_buf(),
+        target: None,
+        only: None,
     });
 }
 
-/// Console d'un fichier : extension propre, sinon en-tête du disque, sinon dossier.
+fn read_arcade(file: &Path, system: &'static System, dir: &Path, out: &mut Vec<Rom>, skipped: &mut Vec<Skip>) {
+    let set = stem_of(file);
+    match arcade::find(&set) {
+        Some(arcade::Set::Game { family, title, parent }) => out.push(Rom {
+            path: file.to_path_buf(),
+            system,
+            title: clean_title(arcade::short_title(title)),
+            stem: title.to_string(),
+            title_id: Some(family.to_string()),
+            rank: (if parent { 0 } else { region_rank(title).saturating_add(1) }, 1),
+            size: size_of(file),
+            dir: dir.to_path_buf(),
+            target: Some(set),
+            only: None,
+        }),
+        Some(arcade::Set::Bios) => skipped.push((file_name(file), tr!("BIOS ou composant, pas un jeu", "BIOS or device, not a game"))),
+        None => skipped.push((file_name(file), tr!("Nom de jeu d'arcade inconnu", "Unknown arcade game name"))),
+    }
+}
+
+fn read_package(file: &Path, dir: &Path, out: &mut Vec<Rom>, skipped: &mut Vec<Skip>) {
+    let mut head = Vec::new();
+    if fs::File::open(file).and_then(|f| f.take(0x1800).read_to_end(&mut head)).is_err() {
+        return;
+    }
+    let (Some(package), Some(system)) = (xbox360_package(&head), systems::find("xbox360")) else { return };
+    if !package.game {
+        skipped.push((if package.title.is_empty() { file_name(file) } else { package.title }, tr!("Mise à jour ou contenu additionnel", "Update or additional content")));
+        return;
+    }
+    let title = if package.title.is_empty() { file_name(file) } else { package.title };
+    let data = file.with_file_name(format!("{}.data", file_name(file)));
+    let parts: u64 = fs::read_dir(data).map(|it| it.flatten().filter_map(|e| e.metadata().ok()).map(|m| m.len()).sum()).unwrap_or(0);
+    out.push(Rom {
+        path: file.to_path_buf(),
+        system,
+        stem: title.clone(),
+        title,
+        title_id: Some(package.id),
+        rank: (0, 1),
+        size: size_of(file) + parts,
+        dir: dir.to_path_buf(),
+        target: None,
+        only: None,
+    });
+}
+
+struct Package {
+    id: String,
+    title: String,
+    game: bool,
+}
+
+fn xbox360_package(head: &[u8]) -> Option<Package> {
+    if !matches!(head.get(..4)?, b"LIVE" | b"PIRS" | b"CON ") {
+        return None;
+    }
+    let be32 = |o: usize| head.get(o..o + 4).map(|b| u32::from_be_bytes([b[0], b[1], b[2], b[3]]));
+    let text = |o: usize| {
+        let units: Vec<u16> = head.get(o..o + 0x80).unwrap_or_default().chunks_exact(2).map(|b| u16::from_be_bytes([b[0], b[1]])).take_while(|&u| u != 0).collect();
+        String::from_utf16_lossy(&units).split_whitespace().collect::<Vec<_>>().join(" ")
+    };
+    let game = matches!(be32(0x344)?, 0x4000 | 0x7000 | 0x8_0000 | 0xD_0000);
+    let title = Some(text(0x1691)).filter(|t| !t.is_empty()).unwrap_or_else(|| text(0x411));
+    Some(Package { id: format!("{:08x}", be32(0x360)?), title, game })
+}
+
+fn cue_hint(hint: Option<&'static System>) -> Option<&'static System> {
+    hint.filter(|s| matches!(s.id, "ps1" | "ps2" | "saturn" | "pce" | "dreamcast" | "psp") || s.takes("cue"))
+}
+
+fn track_system(track: &Path) -> Option<&'static System> {
+    let mut head = Vec::new();
+    fs::File::open(track).and_then(|f| f.take(0x9400).read_to_end(&mut head)).ok()?;
+    raw_track(&head).and_then(systems::find)
+}
+
+fn raw_track(head: &[u8]) -> Option<&'static str> {
+    let at = |off: usize, len: usize| head.get(off..off + len);
+    if let Some(id) = [0, 0x10].into_iter().find_map(|base| boot_sector(head.get(base..)?)) {
+        return Some(id);
+    }
+    [16 * 2352 + 16, 16 * 2352 + 24, 16 * 2048]
+        .into_iter()
+        .any(|base| at(base + 1, 5) == Some(b"CD001") && at(base + 8, 11) == Some(b"PLAYSTATION"))
+        .then_some("ps1")
+}
+
+fn boot_sector(buf: &[u8]) -> Option<&'static str> {
+    if buf.starts_with(b"SEGADISCSYSTEM") {
+        Some("segacd")
+    } else if buf.starts_with(b"SEGA SEGASATURN") {
+        Some("saturn")
+    } else if buf.starts_with(&[1, 0x5A, 0x5A, 0x5A, 0x5A, 0x5A, 1]) {
+        Some("3do")
+    } else {
+        None
+    }
+}
+
+/// Console d'un fichier : dossier qui accepte cette extension (`systems::System::takes`), extension
+/// propre, sinon en-tête du disque, sinon dossier.
 fn file_system(file: &Path, ext: &str, hint: Option<&'static System>) -> Option<&'static System> {
+    if let Some(s) = hint.filter(|s| s.takes(ext)) {
+        return Some(s);
+    }
     if let Some(s) = systems::by_ext(ext) {
         return Some(s);
     }
@@ -225,7 +352,8 @@ fn file_system(file: &Path, ext: &str, hint: Option<&'static System>) -> Option<
                 _ => matches!(s.id, "ps1" | "ps2" | "psp" | "xbox" | "saturn" | "pce" | "gc" | "wii" | "dreamcast"),
             }).or_else(|| (ext == "cso").then(|| systems::find("psp")).flatten()),
         },
-        "chd" | "cue" => hint.filter(|s| matches!(s.id, "ps1" | "ps2" | "saturn" | "pce" | "dreamcast" | "psp")),
+        "chd" => cue_hint(hint),
+        "cue" => cue_hint(hint).or_else(|| track_system(list_refs(file, ext, file.parent()?).first()?)),
         "pbp" => hint.filter(|s| s.id == "ps1" || s.id == "psp").or_else(|| systems::find("psp")),
         "zip" | "7z" => hint.filter(|s| ZIPPED.contains(&s.id)),
         "bin" => hint.filter(|s| matches!(s.id, "md" | "a2600")),
@@ -240,13 +368,25 @@ enum Disc {
     Unknown,
 }
 
-/// Lit le début d'une image disque (64 Ko au plus) pour reconnaître sa console.
+/// Lit le début d'une image disque (64 Ko au plus) pour reconnaître sa console, puis la partition
+/// de jeu d'un disque Xbox 360 complet, plus loin dans l'image.
 fn disc_header(file: &Path) -> Disc {
     let mut buf = Vec::new();
-    if fs::File::open(file).and_then(|f| f.take(0x10020).read_to_end(&mut buf)).is_err() {
+    let Ok(mut f) = fs::File::open(file) else { return Disc::Unknown };
+    if (&mut f).take(0x10020).read_to_end(&mut buf).is_err() {
         return Disc::Unknown;
     }
-    header_system(&buf)
+    match header_system(&buf) {
+        Disc::Unknown if XGD_PARTITIONS.iter().any(|&at| magic_at(&mut f, at + 0x10000)) => Disc::System("xbox360"),
+        found => found,
+    }
+}
+
+const XGD_PARTITIONS: [u64; 2] = [0x0FD9_0000, 0x0208_0000];
+
+fn magic_at(file: &mut fs::File, at: u64) -> bool {
+    let mut magic = [0u8; 20];
+    file.seek(SeekFrom::Start(at)).is_ok() && file.read_exact(&mut magic).is_ok() && &magic == b"MICROSOFT*XBOX*MEDIA"
 }
 
 fn header_system(buf: &[u8]) -> Disc {
@@ -263,6 +403,9 @@ fn header_system(buf: &[u8]) -> Disc {
         }
     };
     if let Some(id) = nintendo(0) {
+        return Disc::System(id);
+    }
+    if let Some(id) = boot_sector(buf) {
         return Disc::System(id);
     }
     // RVZ et WIA (Dolphin) : type de disque à 0x48, 1 = GameCube, 2 = Wii.
@@ -459,8 +602,52 @@ pub fn disc_number(stem: &str) -> u32 {
         .unwrap_or(1)
 }
 
+fn dos_game(dir: &Path, skipped: &mut Vec<Skip>) -> Option<Vec<Rom>> {
+    const TOOLS: &[&str] = &["setup", "install", "config", "setsound", "sound", "uninst", "readme", "help", "dos4gw", "cwsdpmi", "register", "order", "catalog", "sndset", "dosbox", "update", "patch", "view", "test"];
+    let mut files: Vec<PathBuf> = fs::read_dir(dir).ok()?.flatten().filter(|e| e.file_type().is_ok_and(|t| t.is_file())).map(|e| e.path()).collect();
+    files.sort();
+    let folder = dir.file_name().map(|n| n.to_string_lossy().into_owned()).unwrap_or_default();
+    let name = systems::compact(&clean_title(&folder));
+    let of = |f: &Path| systems::compact(&stem_of(f));
+    let scripts = files.iter().filter(|f| ext_of(f) == "conf" && super::emulators::read_text(f, 1 << 20).is_some_and(|t| t.to_lowercase().contains("[autoexec]")));
+    let programs: Vec<&PathBuf> = files.iter().filter(|f| matches!(ext_of(f).as_str(), "exe" | "com" | "bat")).collect();
+    let chosen = match scripts.min_by_key(|f| (of(f) != name, file_name(f).len())) {
+        Some(conf) => Some(conf),
+        None if programs.is_empty() => return None,
+        None => {
+            let games: Vec<&PathBuf> = programs.iter().copied().filter(|f| !TOOLS.iter().any(|t| of(f).starts_with(t))).collect();
+            let alike = |f: &&PathBuf| {
+                let stem = of(f);
+                stem.len() >= 2 && (name.starts_with(&stem) || stem.starts_with(&name))
+            };
+            let kind = |f: &Path| ["bat", "exe", "com"].iter().position(|e| *e == ext_of(f)).unwrap_or(3);
+            match games.as_slice() {
+                [one] => Some(*one),
+                _ => games.iter().copied().filter(alike).min_by_key(|f| (std::cmp::Reverse(of(f).len()), kind(f))),
+            }
+        }
+    };
+    let Some(chosen) = chosen else {
+        skipped.push((folder, tr!("Plusieurs programmes DOS : garde un fichier .bat ou .conf du nom du dossier", "Several DOS programs: keep a .bat or .conf file named after the folder")));
+        return Some(Vec::new());
+    };
+    Some(vec![Rom {
+        path: chosen.clone(),
+        system: systems::find("dos")?,
+        title: clean_title(&folder),
+        rank: (region_rank(&folder), 1),
+        stem: folder,
+        title_id: None,
+        size: 0,
+        dir: dir.to_path_buf(),
+        target: None,
+        only: None,
+    }])
+}
+
 /// Jeu rangé en dossier : Wii U (`code\*.rpx` et `meta\meta.xml`), PS3 sur disque
-/// (`PS3_GAME\PARAM.SFO`) ou installé (`PARAM.SFO` de catégorie `HG`).
+/// (`PS3_GAME\PARAM.SFO`) ou installé (`PARAM.SFO` de catégorie `HG`), PS4 et PS Vita
+/// (`sce_sys\param.sfo` et `eboot.bin`), Xbox 360 extrait (`default.xex`).
 fn folder_game(dir: &Path, skipped: &mut Vec<Skip>) -> Option<Vec<Rom>> {
     let folder = dir.file_name().map(|n| n.to_string_lossy().into_owned()).unwrap_or_default();
     let meta = dir.join(r"meta\meta.xml");
@@ -475,7 +662,16 @@ fn folder_game(dir: &Path, skipped: &mut Vec<Skip>) -> Option<Vec<Rom>> {
         let rpx = fs::read_dir(dir.join("code")).ok()?.flatten().map(|e| e.path()).find(|p| ext_of(p) == "rpx")?;
         let title = xml_value(&xml, "longname_en").map(|t| t.split_whitespace().collect::<Vec<_>>().join(" ")).filter(|t| !t.is_empty()).unwrap_or_else(|| clean_title(&folder));
         let system = systems::find("wiiu")?;
-        return Some(vec![Rom { path: rpx, system, title, stem: folder.clone(), title_id: id, rank: (region_rank(&folder), 1), size: 0, dir: dir.to_path_buf() }]);
+        return Some(vec![Rom { path: rpx, system, title, stem: folder.clone(), title_id: id, rank: (region_rank(&folder), 1), size: 0, dir: dir.to_path_buf(), target: None, only: None }]);
+    }
+    let sony = dir.join("sce_sys").join("param.sfo");
+    if sony.is_file() && dir.join("eboot.bin").is_file() {
+        return sony_game(dir, &folder, &sony, skipped);
+    }
+    let xex = dir.join("default.xex");
+    if xex.is_file() {
+        let system = systems::find("xbox360")?;
+        return Some(vec![Rom { path: xex, system, title: clean_title(&folder), rank: (region_rank(&folder), 1), stem: folder, title_id: None, size: 0, dir: dir.to_path_buf(), target: None, only: None }]);
     }
     let (sfo, eboot) = if dir.join(r"PS3_GAME\PARAM.SFO").is_file() {
         (dir.join(r"PS3_GAME\PARAM.SFO"), dir.join(r"PS3_GAME\USRDIR\EBOOT.BIN"))
@@ -497,11 +693,35 @@ fn folder_game(dir: &Path, skipped: &mut Vec<Skip>) -> Option<Vec<Rom>> {
     let title = get("TITLE").map(|t| t.split_whitespace().collect::<Vec<_>>().join(" ")).filter(|t| !t.is_empty()).unwrap_or_else(|| clean_title(&folder));
     let system = systems::find("ps3")?;
     let id = get("TITLE_ID").filter(|i| i.chars().all(|c| c.is_ascii_alphanumeric())).map(|i| i.to_ascii_lowercase());
-    Some(vec![Rom { path: eboot, system, stem: title.clone(), title, title_id: id, rank: (0, 1), size: 0, dir: dir.to_path_buf() }])
+    Some(vec![Rom { path: eboot, system, stem: title.clone(), title, title_id: id, rank: (0, 1), size: 0, dir: dir.to_path_buf(), target: None, only: None }])
+}
+
+fn sony_game(dir: &Path, folder: &str, sfo: &Path, skipped: &mut Vec<Skip>) -> Option<Vec<Rom>> {
+    let fields = param_sfo(&fs::read(sfo).ok().filter(|b| b.len() <= 256 << 10)?);
+    let get = |k: &str| fields.iter().find(|(key, _)| key == k).map(|(_, v)| v.trim().to_string()).filter(|v| !v.is_empty());
+    let id = get("TITLE_ID").filter(|i| i.len() <= 16 && i.chars().all(|c| c.is_ascii_alphanumeric()));
+    let vita = get("PSP2_DISP_VER").is_some() || id.as_deref().is_some_and(|i| i.starts_with("PCS"));
+    if !get("CATEGORY").is_some_and(|c| c.starts_with("gd")) {
+        skipped.push((folder.to_string(), tr!("Mise à jour ou contenu additionnel", "Update or additional content")));
+        return Some(Vec::new());
+    }
+    let title = get("TITLE").map(|t| t.split_whitespace().collect::<Vec<_>>().join(" ")).unwrap_or_else(|| clean_title(folder));
+    Some(vec![Rom {
+        path: dir.join("eboot.bin"),
+        system: systems::find(if vita { "psvita" } else { "ps4" })?,
+        stem: title.clone(),
+        title,
+        title_id: id.map(|i| i.to_ascii_lowercase()),
+        rank: (0, 1),
+        size: 0,
+        dir: dir.to_path_buf(),
+        target: vita.then(|| folder.to_string()),
+        only: None,
+    }])
 }
 
 /// Texte d'un élément XML simple (`<longname_en type="string">Titre</longname_en>`).
-fn xml_value(xml: &str, element: &str) -> Option<String> {
+pub fn xml_value(xml: &str, element: &str) -> Option<String> {
     let start = xml.find(&format!("<{element}"))?;
     let rest = &xml[start..];
     let open_end = rest.find('>')?;
@@ -510,7 +730,7 @@ fn xml_value(xml: &str, element: &str) -> Option<String> {
     Some(super::emulators::unescape(body[..end].trim()))
 }
 
-/// Champs texte d'un `PARAM.SFO` (PS3) : `TITLE`, `TITLE_ID`, `CATEGORY`…
+/// Champs texte d'un `PARAM.SFO` (PS3, PS4, PS Vita) : `TITLE`, `TITLE_ID`, `CATEGORY`…
 pub fn param_sfo(data: &[u8]) -> Vec<(String, String)> {
     let u16le = |o: usize| data.get(o..o + 2).map(|b| u16::from_le_bytes([b[0], b[1]]) as usize);
     let u32le = |o: usize| data.get(o..o + 4).map(|b| u32::from_le_bytes([b[0], b[1], b[2], b[3]]) as usize);
@@ -600,6 +820,43 @@ mod tests {
         xbox[0x10000..0x10014].copy_from_slice(b"MICROSOFT*XBOX*MEDIA");
         assert_eq!(header_system(&xbox), Disc::System("xbox"));
         assert_eq!(header_system(&[0u8; 16]), Disc::Unknown);
+    }
+
+    #[test]
+    fn reads_tracks_of_a_cue() {
+        let mut saturn = vec![0u8; 0x100];
+        saturn[0x10..0x1F].copy_from_slice(b"SEGA SEGASATURN");
+        assert_eq!(raw_track(&saturn), Some("saturn"));
+        let mut mega = vec![0u8; 0x100];
+        mega[..14].copy_from_slice(b"SEGADISCSYSTEM");
+        assert_eq!(raw_track(&mega), Some("segacd"));
+        assert_eq!(header_system(&mega), Disc::System("segacd"));
+        let mut ps1 = vec![0u8; 0x9400];
+        let base = 16 * 2352 + 24;
+        ps1[base + 1..base + 6].copy_from_slice(b"CD001");
+        ps1[base + 8..base + 19].copy_from_slice(b"PLAYSTATION");
+        assert_eq!(raw_track(&ps1), Some("ps1"));
+        assert_eq!(raw_track(&[0u8; 0x9400]), None);
+        assert_eq!(raw_track(&[]), None);
+    }
+
+    #[test]
+    fn reads_xbox_360_packages() {
+        let package = |kind: u32| {
+            let mut head = vec![0u8; 0x1800];
+            head[..4].copy_from_slice(b"LIVE");
+            head[0x344..0x348].copy_from_slice(&kind.to_be_bytes());
+            head[0x360..0x364].copy_from_slice(&0x5841_0A3Fu32.to_be_bytes());
+            for (i, unit) in "Geometry  Wars".encode_utf16().enumerate() {
+                head[0x411 + i * 2..0x413 + i * 2].copy_from_slice(&unit.to_be_bytes());
+            }
+            xbox360_package(&head).unwrap()
+        };
+        let arcade = package(0xD_0000);
+        assert_eq!((arcade.id.as_str(), arcade.title.as_str(), arcade.game), ("58410a3f", "Geometry Wars", true));
+        assert!(!package(0xB_0000).game);
+        assert!(xbox360_package(b"PK\x03\x04").is_none());
+        assert!(xbox360_package(b"LIVE").is_none());
     }
 
     #[test]

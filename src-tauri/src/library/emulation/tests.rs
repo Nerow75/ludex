@@ -94,9 +94,9 @@ fn builds_games_from_rom_folders() {
         ]);
         let found = found_in(&root, &[r"Emus\RetroArch", r"Emus\mGBA", r"Emus\Ryujinx"]);
         // Dossier des ROMs déclaré par RetroArch.
-        let roms = Root { dir: root.join("ROMs"), system: None, owner: Some("retroarch"), origin: "emulator" };
+        let roms = Root { dir: root.join("ROMs"), system: None, owner: Some("retroarch"), origin: "emulator", front_end: None };
         let ryujinx = found.iter().find(|f| f.def.key == "ryujinx").unwrap();
-        let switch = Root { dir: ryujinx.rom_dirs[0].clone(), system: systems::find("switch"), owner: Some("ryujinx"), origin: "emulator" };
+        let switch = Root { dir: ryujinx.rom_dirs[0].clone(), system: systems::find("switch"), owner: Some("ryujinx"), origin: "emulator", front_end: None };
         let ((games, summary), skipped) = with_skips(|| build(&found, &[roms, switch], &Prefs::default()));
         let ids: Vec<&str> = games.iter().map(|g| g.id.as_str()).collect();
         assert_eq!(ids.len(), 3, "{ids:?}");
@@ -139,7 +139,7 @@ fn builds_games_from_rom_folders() {
 
         // Choix dans les Paramètres : mGBA pour la GBA.
         let prefs = Prefs { rom_dirs: Vec::new(), choices: [("gba".to_string(), "mgba".to_string())].into() };
-        let roms = Root { dir: root.join("ROMs"), system: None, owner: Some("retroarch"), origin: "emulator" };
+        let roms = Root { dir: root.join("ROMs"), system: None, owner: Some("retroarch"), origin: "emulator", front_end: None };
         let (games2, summary2) = build(&found, &[roms], &prefs);
         let rubis = games2.iter().find(|g| g.id == "emu:gba-pokemon-version-rubis").unwrap();
         let Launch::Exec { path, args } = &rubis.launch else { panic!() };
@@ -171,8 +171,8 @@ fn prefers_disc_one_and_reads_folder_games() {
     ]);
     let found = found_in(&root, &[r"Emus\Cemu", r"Emus\DuckStation"]);
     let roots = [
-        Root { dir: root.join("Wii U"), system: None, owner: None, origin: "user" },
-        Root { dir: root.join("PS1"), system: None, owner: None, origin: "user" },
+        Root { dir: root.join("Wii U"), system: None, owner: None, origin: "user", front_end: None },
+        Root { dir: root.join("PS1"), system: None, owner: None, origin: "user", front_end: None },
     ];
     let (games, _) = build(&found, &roots, &Prefs::default());
     let mario = games.iter().find(|g| g.id == "emu:wiiu-0005000010145d00").expect("Wii U");
@@ -209,6 +209,170 @@ fn cleans_settings_and_refuses_wide_folders() {
     let _ = fs::remove_dir_all(root);
     assert_eq!(slug("Pokémon - Version Or"), "pokemon-version-or");
     assert_eq!(slug("!!!").len(), 16);
+}
+
+fn launch(game: &Game) -> (String, Vec<String>) {
+    let Launch::Exec { path, args } = &game.launch else { panic!() };
+    (path.file_name().unwrap().to_string_lossy().into_owned(), args.clone())
+}
+
+fn user_root(dir: PathBuf) -> Root {
+    Root { dir, system: None, owner: None, origin: "user", front_end: None }
+}
+
+fn sfo(fields: &[(&str, &str)]) -> Vec<u8> {
+    let (mut keys, mut values, mut entries) = (Vec::new(), Vec::new(), Vec::new());
+    for (key, value) in fields {
+        entries.extend((keys.len() as u16).to_le_bytes());
+        entries.extend(0x0204u16.to_le_bytes());
+        entries.extend((value.len() as u32 + 1).to_le_bytes());
+        entries.extend((value.len() as u32 + 1).to_le_bytes());
+        entries.extend((values.len() as u32).to_le_bytes());
+        keys.extend(key.bytes().chain([0]));
+        values.extend(value.bytes().chain([0]));
+    }
+    let start = 20 + entries.len();
+    let mut data = b"\0PSF\x01\x01\0\0".to_vec();
+    data.extend((start as u32).to_le_bytes());
+    data.extend(((start + keys.len()) as u32).to_le_bytes());
+    data.extend((fields.len() as u32).to_le_bytes());
+    data.extend(entries);
+    data.extend(keys);
+    data.extend(values);
+    data
+}
+
+#[test]
+fn names_arcade_games_and_checks_the_folders_of_fbneo() {
+    let root = tree("arcade", &[
+        ("Emus/MAME/mame.exe", b""),
+        ("Emus/MAME/mame.ini", b"rompath                   roms;bios\n"),
+        ("Emus/FBNeo/fbneo64.exe", b""),
+        ("Emus/FBNeo/config/fbneo64.ini", b"szAppRomPaths[0] roms\\\n"),
+        ("Emus/FBNeo/roms/mslug.zip", b""),
+        ("ROMs/arcade/sf2.zip", b"parent"),
+        ("ROMs/arcade/sf2ua.zip", b"clone"),
+        ("ROMs/arcade/qsound.zip", b""),
+        ("ROMs/arcade/vacances.zip", b""),
+    ]);
+    let both = found_in(&root, &["Emus/MAME", "Emus/FBNeo"]);
+    let ((games, _), skipped) = with_skips(|| build(&both, &[user_root(root.join("ROMs"))], &Prefs::default()));
+    assert_eq!(games.len(), 1);
+    assert_eq!((games[0].id.as_str(), games[0].title.as_str()), ("emu:arcade-sf2", "Street Fighter II: The World Warrior"));
+    let (exe, args) = launch(&games[0]);
+    assert_eq!(exe, "mame.exe");
+    assert_eq!((args[0].as_str(), args[2].as_str()), ("-rompath", "sf2"));
+    assert!(args[1].starts_with(root.join("ROMs").join("arcade").to_str().unwrap()) && args[1].contains(';'), "{}", args[1]);
+    assert_eq!(skipped.len(), 3);
+
+    let fbneo = found_in(&root, &["Emus/FBNeo"]);
+    let ((games, _), skipped) = with_skips(|| build(&fbneo, &[user_root(root.join("ROMs"))], &Prefs::default()));
+    assert!(games.is_empty());
+    assert!(skipped.iter().any(|s| s.title == "sf2.zip" && s.reason.contains("FinalBurn Neo")));
+    let neogeo = Root { dir: root.join("Emus").join("FBNeo").join("roms"), system: systems::find("neogeo"), owner: None, origin: "user", front_end: None };
+    let (games, _) = build(&fbneo, &[neogeo], &Prefs::default());
+    assert_eq!(launch(&games[0]), ("fbneo64.exe".to_string(), vec!["mslug".to_string()]));
+    let _ = fs::remove_dir_all(root);
+}
+
+#[test]
+fn reads_vita_ps4_and_xbox_360_folders() {
+    let vita = sfo(&[("CATEGORY", "gd"), ("TITLE", "Gravity Rush"), ("TITLE_ID", "PCSF00024")]);
+    let ps4 = sfo(&[("CATEGORY", "gd"), ("TITLE", "Bloodborne"), ("TITLE_ID", "CUSA00207")]);
+    let patch = sfo(&[("CATEGORY", "gp"), ("TITLE", "Bloodborne"), ("TITLE_ID", "CUSA00207")]);
+    let root = tree("sony", &[
+        ("Emus/Vita3K/Vita3K.exe", b""),
+        ("Emus/Vita3K/portable/fs/ux0/app/PCSF00024/eboot.bin", b""),
+        ("Emus/Vita3K/portable/fs/ux0/app/PCSF00024/sce_sys/param.sfo", &vita),
+        ("Emus/shadPS4/shadPS4.exe", b""),
+        ("PS4/CUSA00207/eboot.bin", b""),
+        ("PS4/CUSA00207/sce_sys/param.sfo", &ps4),
+        ("PS4/CUSA00207-patch/eboot.bin", b""),
+        ("PS4/CUSA00207-patch/sce_sys/param.sfo", &patch),
+        ("Emus/Xenia/xenia_canary.exe", b""),
+        ("Xbox 360/Blue Dragon/default.xex", b""),
+    ]);
+    let found = found_in(&root, &["Emus/Vita3K", "Emus/shadPS4", "Emus/Xenia"]);
+    let installed = found.iter().find(|f| f.def.key == "vita3k").unwrap().rom_dirs[0].clone();
+    let roots = [user_root(installed), user_root(root.join("PS4")), user_root(root.join("Xbox 360"))];
+    let ((games, _), skipped) = with_skips(|| build(&found, &roots, &Prefs::default()));
+    let get = |id: &str| games.iter().find(|g| g.id == id).unwrap_or_else(|| panic!("{id}"));
+    assert_eq!(launch(get("emu:psvita-pcsf00024")), ("Vita3K.exe".to_string(), vec!["-r".to_string(), "PCSF00024".to_string()]));
+    let bloodborne = get("emu:ps4-cusa00207");
+    assert_eq!(bloodborne.title, "Bloodborne");
+    assert!(launch(bloodborne).1[1].ends_with("eboot.bin"));
+    assert!(launch(get("emu:xbox360-blue-dragon")).1[0].ends_with("default.xex"));
+    assert_eq!((games.len(), skipped.len()), (3, 1));
+    let _ = fs::remove_dir_all(root);
+}
+
+#[test]
+fn reads_scummvm_games_and_dos_folders() {
+    let root = tree("dos", &[
+        ("Emus/DOSBox Staging/dosbox.exe", b""),
+        ("Emus/ScummVM/scummvm.exe", b""),
+        ("Point and click/monkey2/monkey2.000", b""),
+        ("DOS/Commander Keen/KEEN4E.EXE", b""),
+        ("DOS/Commander Keen/SETUP.EXE", b""),
+        ("DOS/Doom/dosbox.conf", b"[sdl]\nfullscreen=true\n[autoexec]\nmount c .\n"),
+        ("DOS/Doom/DOOM.EXE", b""),
+        ("DOS/Recueil/A1.EXE", b""),
+        ("DOS/Recueil/B2.EXE", b""),
+        ("Dune/DOSBOX/dosbox.exe", b""),
+        ("Dune/dune.exe", b""),
+    ]);
+    let monkey = root.join("Point and click").join("monkey2");
+    let ini = format!("[scummvm]\nversioninfo=2.9\n[monkey2-fr]\ngameid=monkey2\ndescription=Monkey Island 2: LeChuck's Revenge (CD/DOS/French)\npath={}\n[absent]\ngameid=dig\npath={}\n", monkey.display(), root.join("absent").display());
+    fs::write(root.join("Emus").join("ScummVM").join("scummvm.ini"), ini).unwrap();
+    let found = found_in(&root, &["Emus/DOSBox Staging", "Emus/ScummVM", "Dune"]);
+    assert_eq!(found.iter().map(|f| f.def.key).collect::<Vec<_>>(), ["dosbox-staging", "scummvm"]);
+    let ((games, _), skipped) = with_skips(|| build(&found, &[user_root(root.join("DOS"))], &Prefs::default()));
+    let get = |id: &str| games.iter().find(|g| g.id == id).unwrap_or_else(|| panic!("{id}"));
+    let scumm = get("emu:scummvm-monkey-island-2-lechuck-s-revenge");
+    assert_eq!(launch(scumm), ("scummvm.exe".to_string(), vec!["monkey2-fr".to_string()]));
+    assert_eq!(scumm.install_dir.as_deref(), monkey.to_str());
+    let keen = launch(get("emu:dos-commander-keen")).1;
+    assert!(keen[0].ends_with("KEEN4E.EXE") && keen[1] == "-exit");
+    let doom = launch(get("emu:dos-doom")).1;
+    assert!(doom[0] == "-conf" && doom[1].ends_with("dosbox.conf"));
+    assert_eq!((games.len(), skipped.len()), (3, 1));
+    let _ = fs::remove_dir_all(root);
+}
+
+#[test]
+fn reads_folders_of_front_ends() {
+    let root = tree("front", &[
+        ("LaunchBox/LaunchBox.exe", b""),
+        ("LaunchBox/Data/Emulators.xml", b"<LaunchBox><Emulator><ApplicationPath>Emulators\\Snes\\snes9x-x64.exe</ApplicationPath></Emulator></LaunchBox>"),
+        ("LaunchBox/Data/Platforms.xml", b"<LaunchBox><Platform><Name>Mes cartouches</Name><ScrapeAs>Super Nintendo Entertainment System</ScrapeAs><Folder>Games/Mes cartouches</Folder></Platform><Platform><Name>Windows</Name><Folder>Games/Windows</Folder></Platform></LaunchBox>"),
+        ("LaunchBox/Data/Platforms/Sega Saturn.xml", b"<LaunchBox><Game><ApplicationPath>../Disques/Nights.chd</ApplicationPath></Game></LaunchBox>"),
+        ("LaunchBox/Games/Mes cartouches/a.sfc", b""),
+        ("LaunchBox/Games/Windows/b.exe", b""),
+        ("Disques/Nights.chd", b""),
+        ("RetroBat/retrobat.exe", b""),
+        ("RetroBat/emulators/ares/ares.exe", b""),
+        ("RetroBat/roms/snes/c.sfc", b""),
+        ("ES-DE/ES-DE.exe", b""),
+        ("ES-DE/ES-DE/settings/es_settings.xml", b"<string name=\"ROMDirectory\" value=\"\" />"),
+        ("ES-DE/ROMs/nes/d.nes", b""),
+    ]);
+    let found = front_ends::find(&[root.join("LaunchBox"), root.join("RetroBat"), root.join("ES-DE")]);
+    let system = |dir: PathBuf| found.roots.iter().find(|r| path_key(&r.dir) == path_key(&dir)).map(|r| (r.name, r.system.map(|s| s.id)));
+    assert_eq!(system(root.join("LaunchBox").join("Games").join("Mes cartouches")), Some(("LaunchBox", Some("snes"))));
+    assert_eq!(system(root.join("Disques")), Some(("LaunchBox", Some("saturn"))));
+    assert_eq!(system(root.join("LaunchBox").join("Games").join("Windows")), None);
+    assert_eq!(system(root.join("RetroBat").join("roms")), Some(("RetroBat", None)));
+    assert_eq!(system(root.join("ES-DE").join("ROMs")), Some(("ES-DE", None)));
+    assert!(found.emulators.contains(&root.join("RetroBat").join("emulators").join("ares")));
+    let _ = fs::remove_dir_all(root);
+}
+
+#[test]
+fn finds_every_program_of_vice() {
+    let root = tree("vice", &[("GTK3VICE-3.9-win64/bin/x64sc.exe", b""), ("GTK3VICE-3.9-win64/bin/xvic.exe", b""), ("GTK3VICE-3.9-win64/bin/xplus4.exe", b"")]);
+    let found = found_in(&root, &["GTK3VICE-3.9-win64"]);
+    assert_eq!(found.iter().map(|f| f.def.key).collect::<Vec<_>>(), ["vice-c64", "vice-vic20", "vice-plus4"]);
+    let _ = fs::remove_dir_all(root);
 }
 
 /// Relevé réel de ce PC, en lecture seule : émulateurs, dossiers de ROMs, jeux par console, écarts.

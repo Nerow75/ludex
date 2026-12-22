@@ -1,5 +1,6 @@
 //! Jeux d'émulateurs : émulateurs installés sur ce PC (RetroArch et ses cœurs, Dolphin, PCSX2,
-//! DuckStation, PPSSPP, Cemu, RPCS3, xemu, Ryujinx et ses successeurs, Azahar, melonDS, mGBA…),
+//! DuckStation, PPSSPP, Cemu, RPCS3, xemu, Ryujinx et ses successeurs, Azahar, melonDS, mGBA, MAME,
+//! Xenia, shadPS4, Vita3K, ScummVM, DOSBox…) ou rangés par une interface (`front_ends.rs`),
 //! puis ROMs des dossiers que leur configuration déclare, des dossiers de jeux nommés d'après une
 //! console (« Jeux Switch ») et des dossiers choisis dans les Paramètres.
 //!
@@ -8,7 +9,9 @@
 //! Lancement : l'exécutable de l'émulateur, ses options, puis le chemin de la ROM en argument du
 //! processus (jamais une chaîne de shell), reconstruits ici depuis l'état.
 
+mod arcade;
 mod emulators;
+mod front_ends;
 mod roms;
 pub mod systems;
 
@@ -157,16 +160,20 @@ struct Root {
     system: Option<&'static systems::System>,
     owner: Option<&'static str>,
     origin: &'static str,
+    front_end: Option<&'static str>,
 }
 
 pub fn scan() -> Result<Option<Vec<Game>>, String> {
     let prefs = prefs();
     let drives = crate::drives::ready();
     let libraries = super::local::library_dirs();
-    let search = emulators::search_dirs(&drives, &libraries, &super::local::uninstall_locations());
+    let mut search = emulators::search_dirs(&drives, &libraries, &super::local::uninstall_locations());
+    let front_ends = front_ends::find(&search);
+    search.extend(front_ends.emulators.iter().cloned());
     let found = find_emulators(&search);
     *EMULATOR_DIRS.lock().unwrap_or_else(|e| e.into_inner()) = found.iter().map(|f| path_key(f.dir())).collect();
-    let roots = rom_roots(&found, &prefs, &drives, &libraries);
+    let mut roots = rom_roots(&found, &prefs, &drives, &libraries);
+    roots.extend(front_ends.roots.into_iter().map(|r| Root { dir: r.dir, system: r.system, owner: None, origin: "emulator", front_end: Some(r.name) }));
     let (games, summary) = build(&found, &roots, &prefs);
     let present = !found.is_empty() || !prefs.rom_dirs.is_empty();
     *LAST.lock().unwrap_or_else(|e| e.into_inner()) = Some(summary);
@@ -178,10 +185,10 @@ fn find_emulators(dirs: &[PathBuf]) -> Vec<Found> {
     let mut seen = HashSet::new();
     let mut found = Vec::new();
     for dir in dirs {
-        if let Some((def, exe)) = emulators::detect(dir)
-            && seen.insert(path_key(&exe))
-        {
-            found.push(emulators::inspect(def, exe));
+        for (def, exe) in emulators::detect(dir) {
+            if seen.insert(path_key(&exe)) {
+                found.push(emulators::inspect(def, exe));
+            }
         }
     }
     let order = |f: &Found| EMULATORS.iter().position(|e| e.key == f.def.key).unwrap_or(usize::MAX);
@@ -211,12 +218,12 @@ fn usable_root(dir: &Path) -> bool {
 fn rom_roots(found: &[Found], prefs: &Prefs, drives: &[PathBuf], libraries: &[PathBuf]) -> Vec<Root> {
     let mut roots = Vec::new();
     for dir in &prefs.rom_dirs {
-        roots.push(Root { dir: dir.clone(), system: None, owner: None, origin: "user" });
+        roots.push(Root { dir: dir.clone(), system: None, owner: None, origin: "user", front_end: None });
     }
     for f in found {
         let single = (f.def.systems.len() == 1).then(|| systems::find(f.def.systems[0])).flatten();
         for dir in &f.rom_dirs {
-            roots.push(Root { dir: dir.clone(), system: single, owner: Some(f.def.key), origin: "emulator" });
+            roots.push(Root { dir: dir.clone(), system: single, owner: Some(f.def.key), origin: "emulator", front_end: None });
         }
     }
     let emulator_dirs: Vec<String> = found.iter().map(|f| path_key(f.dir())).collect();
@@ -226,7 +233,7 @@ fn rom_roots(found: &[Found], prefs: &Prefs, drives: &[PathBuf], libraries: &[Pa
             return; // dossier d'un émulateur : ses dossiers de jeux viennent de lui
         }
         if let Some(system) = dir.file_name().and_then(|n| n.to_str()).and_then(systems::by_folder) {
-            roots.push(Root { dir, system: Some(system), owner: None, origin: "folder" });
+            roots.push(Root { dir, system: Some(system), owner: None, origin: "folder", front_end: None });
         }
     };
     for lib in libraries {
@@ -240,7 +247,7 @@ fn rom_roots(found: &[Found], prefs: &Prefs, drives: &[PathBuf], libraries: &[Pa
         for dir in emulators::subdirs(drive) {
             let name = dir.file_name().and_then(|n| n.to_str()).map(systems::compact).unwrap_or_default();
             if ROM_DIRS.contains(&name.as_str()) {
-                roots.push(Root { dir, system: None, owner: None, origin: "folder" });
+                roots.push(Root { dir, system: None, owner: None, origin: "folder", front_end: None });
             }
         }
     }
@@ -263,7 +270,7 @@ fn build(found: &[Found], roots: &[Root], prefs: &Prefs) -> (Vec<Game>, Summary)
             folders.push(FolderView {
                 path: root.dir.to_string_lossy().into_owned(),
                 origin: root.origin,
-                emulator: root.owner.and_then(emulators::find).map(|e| e.name),
+                emulator: root.owner.and_then(emulators::find).map(|e| e.name).or(root.front_end),
                 found: usable,
             });
         }
@@ -274,6 +281,9 @@ fn build(found: &[Found], roots: &[Root], prefs: &Prefs) -> (Vec<Game>, Summary)
         roms::scan_root(&root.dir, root.system, &mut seen_dirs, &mut out, &mut skipped);
         all.extend(out.into_iter().map(|r| (r, root.owner)));
     }
+    for f in found {
+        all.extend(f.listed.iter().map(|r| (r.clone(), Some(f.def.key))));
+    }
     // Une version par jeu : région préférée, premier disque, chemin le plus court.
     all.sort_by(|(a, _), (b, _)| a.key().cmp(&b.key()).then(a.rank.cmp(&b.rank)).then(a.path.as_os_str().len().cmp(&b.path.as_os_str().len())).then(a.path.cmp(&b.path)));
     let mut keys = HashSet::new();
@@ -282,14 +292,22 @@ fn build(found: &[Found], roots: &[Root], prefs: &Prefs) -> (Vec<Game>, Summary)
     let mut per_system: BTreeMap<&'static str, usize> = BTreeMap::new();
     for (rom, owner) in all {
         let name = rom.path.file_name().map(|n| n.to_string_lossy().into_owned()).unwrap_or_default();
-        if !keys.insert(rom.key()) {
+        if keys.contains(&rom.key()) {
             skipped.push((name, tr!("Autre version du même jeu déjà retenue", "Another version of the same game already kept")));
             continue;
         }
-        let Some(emulator) = pick(found, rom.system.id, owner, prefs) else {
-            skipped.push((name, tr!("Aucun émulateur installé pour {}", "No emulator installed for {}", rom.system.name)));
+        let Some(emulator) = pick(found, &rom, owner, prefs) else {
+            let elsewhere = found.iter().find(|f| f.opens(&rom));
+            skipped.push((
+                name,
+                match elsewhere {
+                    Some(f) => tr!("Dossier absent des réglages de {}", "Folder missing from the settings of {}", f.def.name),
+                    None => tr!("Aucun émulateur installé pour {}", "No emulator installed for {}", rom.system.name),
+                },
+            ));
             continue;
         };
+        keys.insert(rom.key());
         match make_game(&rom, emulator) {
             Some(game) if ids.insert(game.id.clone()) => {
                 *per_system.entry(rom.system.id).or_default() += 1;
@@ -309,12 +327,12 @@ fn build(found: &[Found], roots: &[Root], prefs: &Prefs) -> (Vec<Game>, Summary)
     (games, summarize(found, prefs, &per_system, folders))
 }
 
-/// Émulateur d'une console : celui choisi dans les Paramètres, sinon celui dont la configuration
+/// Émulateur d'un jeu, parmi ceux qui savent ouvrir ce fichier : celui choisi dans les Paramètres, sinon celui dont la configuration
 /// déclare le dossier, sinon le premier de la table.
-fn pick<'a>(found: &'a [Found], system: &str, owner: Option<&str>, prefs: &Prefs) -> Option<&'a Found> {
-    let able: Vec<&Found> = found.iter().filter(|f| f.supports(system)).collect();
+fn pick<'a>(found: &'a [Found], rom: &roms::Rom, owner: Option<&str>, prefs: &Prefs) -> Option<&'a Found> {
+    let able: Vec<&Found> = found.iter().filter(|f| f.opens(rom) && f.knows_folder(rom)).collect();
     let by_key = |key: &str| able.iter().copied().find(|f| f.def.key == key);
-    prefs.choices.get(system).and_then(|k| by_key(k)).or_else(|| owner.and_then(by_key)).or_else(|| able.first().copied())
+    prefs.choices.get(rom.system.id).and_then(|k| by_key(k)).or_else(|| owner.and_then(by_key)).or_else(|| able.first().copied())
 }
 
 /// Identifiant lisible tiré du titre : `zelda-a-link-to-the-past`.
@@ -336,16 +354,7 @@ pub fn slug(title: &str) -> String {
 
 /// Jeu de la bibliothèque : émulateur, options puis ROM en arguments du processus.
 fn make_game(rom: &roms::Rom, emulator: &Found) -> Option<Game> {
-    let rom_path = rom.path.to_str()?.to_string();
-    let mut args: Vec<String> = match emulator.def.args {
-        Args::Plain => Vec::new(),
-        Args::Before(before) => before.iter().map(|s| s.to_string()).collect(),
-        Args::RetroArch => {
-            let core = emulator.core_for_rom(&rom.path, rom.system.id)?;
-            vec!["-L".to_string(), core.to_str()?.to_string()]
-        }
-    };
-    args.push(rom_path);
+    let args = emulator.args_for(rom)?;
     let id = match &rom.title_id {
         Some(t) => format!("{}-{t}", rom.system.id),
         None => format!("{}-{}", rom.system.id, slug(&rom.title)),
@@ -355,7 +364,10 @@ fn make_game(rom: &roms::Rom, emulator: &Found) -> Option<Game> {
     game.install_dir = Some(rom.dir.to_string_lossy().into_owned());
     game.size_on_disk = (rom.size > 0).then_some(rom.size);
     let exe_name = exe.file_name().map(|n| n.to_string_lossy().into_owned()).unwrap_or_default();
-    let rom_name = rom.path.file_name().map(|n| n.to_string_lossy().into_owned()).unwrap_or_default();
+    let rom_name = match &rom.target {
+        Some(target) => target.clone(),
+        None => rom.path.file_name().map(|n| n.to_string_lossy().into_owned()).unwrap_or_default(),
+    };
     game.launch_label = format!("{exe_name} {rom_name}");
     game.local_art.icon = Some(exe);
     game.icon_url = Some(art_url(&game, "icon"));
