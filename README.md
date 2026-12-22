@@ -35,7 +35,7 @@ Ludex réunit dans une seule bibliothèque les jeux installés sur ton PC Window
 | Humble App, IndieGala, Game Jolt, Plarium Play | Fichier des jeux installés de l'appli |
 | Legacy Games, Big Fish Games, Arc | Registre |
 | Meta Quest Link (Oculus) | Manifestes des bibliothèques |
-| Émulation | Émulateurs installés (Ryujinx, Eden, RetroArch, Dolphin, PCSX2, melonDS…), dossiers de ROMs de leurs réglages ou choisis dans les Paramètres |
+| Émulation | Plus de 80 émulateurs (RetroArch, Dolphin, PCSX2, Ryujinx, MAME, Xenia, shadPS4, Vita3K, ScummVM, DOSBox…) et plus de 80 consoles et ordinateurs, dossiers de ROMs de leurs réglages, de LaunchBox, RetroBat, EmuDeck et ES-DE, ou choisis dans les Paramètres |
 | Autres | Dossiers « Jeux » ou « Games » de tes disques, dossiers choisis dans les Paramètres (versions d'un même jeu regroupées), fichiers, raccourcis et dossiers glissés dans la fenêtre, FiveM, RedM, Roblox, jeux Ankama… |
 
 ## Fonctions principales
@@ -176,4 +176,4 @@ Ludex est un logiciel libre distribué sous la licence publique générale GNU (
 
 Ludex est un projet indépendant. Il n'est affilié à aucun des launchers ni des services cités (Valve, Epic Games, GOG, Ubisoft, Electronic Arts, Blizzard, Rockstar Games, Microsoft, Riot Games, Amazon, itch.io, Heroic, Mojang, HoYoverse, Wargaming, Humble Bundle, IndieGala, Legacy Games, Game Jolt, Meta, Big Fish Games, Arc Games, Plarium, HowLongToBeat, Discord…). Leurs noms, logos et marques appartiennent à leurs propriétaires respectifs et ne sont utilisés que pour indiquer d'où vient chaque jeu.
 
-Logos des launchers tirés de [Simple Icons](https://simpleicons.org) (CC0) quand ils y figurent. Emplacements des sauvegardes : [Ludusavi Manifest](https://github.com/mtkennerly/ludusavi-manifest). Durées de vie : [HowLongToBeat](https://howlongtobeat.com). Jaquettes des jeux d'émulateur : [libretro-thumbnails](https://github.com/libretro-thumbnails).
+Logos des launchers tirés de [Simple Icons](https://simpleicons.org) (CC0) quand ils y figurent. Emplacements des sauvegardes : [Ludusavi Manifest](https://github.com/mtkennerly/ludusavi-manifest). Durées de vie : [HowLongToBeat](https://howlongtobeat.com). Jaquettes des jeux d'émulateur : [libretro-thumbnails](https://github.com/libretro-thumbnails). Noms des jeux d'arcade : [ES-DE](https://es-de.org) (MIT), d'après [MAME](https://www.mamedev.org) et [FinalBurn Neo](https://github.com/finalburnneo/FBNeo).
