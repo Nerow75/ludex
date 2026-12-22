@@ -29,14 +29,19 @@ Ludex réunit dans une seule bibliothèque les jeux installés sur ton PC Window
 | Amazon Games | Base locale de l'appli (lecture seule) |
 | itch.io | Base locale de l'appli (lecture seule) |
 | Heroic Games Launcher | Fichiers de l'appli (jeux Epic, GOG, Amazon et ajoutés à la main), temps de jeu |
-| Minecraft | Minecraft Launcher, instances de Prism Launcher (avec leur temps de jeu) et d'ATLauncher |
+| Minecraft | Minecraft Launcher, instances de Prism Launcher et Modrinth (avec leur temps de jeu), de CurseForge et d'ATLauncher |
 | HoYoPlay | Registre (Genshin Impact, Honkai: Star Rail, Zenless Zone Zero…) |
 | Wargaming Game Center | Fiches des jeux installés |
-| Humble App, IndieGala, Game Jolt, Plarium Play | Fichier des jeux installés de l'appli |
-| Legacy Games, Big Fish Games, Arc | Registre |
+| Humble App, IndieGala, Game Jolt, Plarium Play, DMM Game Player, Nexon Launcher, Viveport | Fichier des jeux installés de l'appli |
+| STOVE | Fiches des jeux installés, programmes installés |
+| Gameforge | Programmes installés (Ludex ouvre la page du jeu dans le client) |
+| Google Play Jeux | Raccourcis créés par l'appli |
+| Legacy Games, Big Fish Games, Arc, WeGame | Registre |
 | Meta Quest Link (Oculus) | Manifestes des bibliothèques |
+| GeForce NOW | Raccourcis de jeux créés par l'appli |
+| Moonlight | Jeux des PC associés à l'appli |
 | Émulation | Plus de 80 émulateurs (RetroArch, Dolphin, PCSX2, Ryujinx, MAME, Xenia, shadPS4, Vita3K, ScummVM, DOSBox…) et plus de 80 consoles et ordinateurs, dossiers de ROMs de leurs réglages, de LaunchBox, RetroBat, EmuDeck et ES-DE, ou choisis dans les Paramètres |
-| Autres | Dossiers « Jeux » ou « Games » de tes disques, dossiers choisis dans les Paramètres (versions d'un même jeu regroupées), fichiers, raccourcis et dossiers glissés dans la fenêtre, FiveM, RedM, Roblox, jeux Ankama… |
+| Autres | Dossiers « Jeux » ou « Games » de tes disques, dossiers choisis dans les Paramètres (versions d'un même jeu regroupées), fichiers, raccourcis et dossiers glissés dans la fenêtre, FiveM, RedM, Roblox, jeux Ankama, jeux en ligne sans boutique (Guild Wars 2, Path of Exile, Escape from Tarkov, Final Fantasy XIV, Star Citizen, War Thunder, Warframe, osu!…) |
 
 ## Fonctions principales
 
@@ -182,6 +187,6 @@ Ludex est un logiciel libre distribué sous la licence publique générale GNU (
 
 ## Mentions
 
-Ludex est un projet indépendant. Il n'est affilié à aucun des launchers ni des services cités (Valve, Epic Games, GOG, Ubisoft, Electronic Arts, Blizzard, Rockstar Games, Microsoft, Riot Games, Amazon, itch.io, Heroic, Mojang, HoYoverse, Wargaming, Humble Bundle, IndieGala, Legacy Games, Game Jolt, Meta, Big Fish Games, Arc Games, Plarium, HowLongToBeat, Discord…). Leurs noms, logos et marques appartiennent à leurs propriétaires respectifs et ne sont utilisés que pour indiquer d'où vient chaque jeu.
+Ludex est un projet indépendant. Il n'est affilié à aucun des launchers ni des services cités (Valve, Epic Games, GOG, Ubisoft, Electronic Arts, Blizzard, Rockstar Games, Microsoft, Riot Games, Amazon, itch.io, Heroic, Mojang, HoYoverse, Wargaming, Humble Bundle, IndieGala, Legacy Games, Game Jolt, Meta, Big Fish Games, Arc Games, Plarium, Smilegate, DMM, Nexon, Gameforge, HTC, Google, Tencent, NVIDIA, Moonlight, CurseForge, Modrinth, HowLongToBeat, Discord…). Leurs noms, logos et marques appartiennent à leurs propriétaires respectifs et ne sont utilisés que pour indiquer d'où vient chaque jeu.
 
 Logos des launchers tirés de [Simple Icons](https://simpleicons.org) (CC0) quand ils y figurent. Emplacements des sauvegardes : [Ludusavi Manifest](https://github.com/mtkennerly/ludusavi-manifest). Durées de vie : [HowLongToBeat](https://howlongtobeat.com). Jaquettes des jeux d'émulateur : [libretro-thumbnails](https://github.com/libretro-thumbnails). Fiches des jeux d'émulateur : [libretro-database](https://github.com/libretro/libretro-database) (CC BY-SA 4.0), [Wikidata](https://www.wikidata.org) (CC0) et [Wikipédia](https://fr.wikipedia.org) (CC BY-SA 4.0). Noms des jeux d'arcade : [ES-DE](https://es-de.org) (MIT), d'après [MAME](https://www.mamedev.org) et [FinalBurn Neo](https://github.com/finalburnneo/FBNeo).

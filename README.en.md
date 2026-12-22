@@ -29,14 +29,19 @@ Ludex brings the games installed on your Windows PC into a single library, whate
 | Amazon Games | The app's local database (read only) |
 | itch.io | The app's local database (read only) |
 | Heroic Games Launcher | The app's files (Epic, GOG, Amazon and manually added games), playtime |
-| Minecraft | Minecraft Launcher, Prism Launcher instances (with their playtime) and ATLauncher instances |
+| Minecraft | Minecraft Launcher, Prism Launcher and Modrinth instances (with their playtime), CurseForge and ATLauncher instances |
 | HoYoPlay | Registry (Genshin Impact, Honkai: Star Rail, Zenless Zone Zero…) |
 | Wargaming Game Center | Records of installed games |
-| Humble App, IndieGala, Game Jolt, Plarium Play | The app's list of installed games |
-| Legacy Games, Big Fish Games, Arc | Registry |
+| Humble App, IndieGala, Game Jolt, Plarium Play, DMM Game Player, Nexon Launcher, Viveport | The app's list of installed games |
+| STOVE | Records of installed games, installed programs |
+| Gameforge | Installed programs (Ludex opens the game's page in the client) |
+| Google Play Games | Shortcuts made by the app |
+| Legacy Games, Big Fish Games, Arc, WeGame | Registry |
 | Meta Quest Link (Oculus) | Library manifests |
+| GeForce NOW | Game shortcuts made by the app |
+| Moonlight | Games of the PCs paired with the app |
 | Emulation | Over 80 emulators (RetroArch, Dolphin, PCSX2, Ryujinx, MAME, Xenia, shadPS4, Vita3K, ScummVM, DOSBox…) and over 80 consoles and computers, ROM folders from their settings, from LaunchBox, RetroBat, EmuDeck and ES-DE, or chosen in Settings |
-| Other | "Jeux" or "Games" folders on your drives, folders picked in Settings (versions of the same game grouped), files, shortcuts and folders dropped on the window, FiveM, RedM, Roblox, Ankama games… |
+| Other | "Jeux" or "Games" folders on your drives, folders picked in Settings (versions of the same game grouped), files, shortcuts and folders dropped on the window, FiveM, RedM, Roblox, Ankama games, online games without a store (Guild Wars 2, Path of Exile, Escape from Tarkov, Final Fantasy XIV, Star Citizen, War Thunder, Warframe, osu!…) |
 
 ## Main features
 
@@ -182,6 +187,6 @@ Ludex is free software released under the GNU General Public License (GPL), vers
 
 ## Notices
 
-Ludex is an independent project. It isn't affiliated with any of the launchers or services mentioned (Valve, Epic Games, GOG, Ubisoft, Electronic Arts, Blizzard, Rockstar Games, Microsoft, Riot Games, Amazon, itch.io, Heroic, Mojang, HoYoverse, Wargaming, Humble Bundle, IndieGala, Legacy Games, Game Jolt, Meta, Big Fish Games, Arc Games, Plarium, HowLongToBeat, Discord…). Their names, logos and trademarks belong to their respective owners and are only used to show where each game comes from.
+Ludex is an independent project. It isn't affiliated with any of the launchers or services mentioned (Valve, Epic Games, GOG, Ubisoft, Electronic Arts, Blizzard, Rockstar Games, Microsoft, Riot Games, Amazon, itch.io, Heroic, Mojang, HoYoverse, Wargaming, Humble Bundle, IndieGala, Legacy Games, Game Jolt, Meta, Big Fish Games, Arc Games, Plarium, Smilegate, DMM, Nexon, Gameforge, HTC, Google, Tencent, NVIDIA, Moonlight, CurseForge, Modrinth, HowLongToBeat, Discord…). Their names, logos and trademarks belong to their respective owners and are only used to show where each game comes from.
 
 Launcher logos from [Simple Icons](https://simpleicons.org) (CC0) when available there. Save locations: [Ludusavi Manifest](https://github.com/mtkennerly/ludusavi-manifest). Time to beat: [HowLongToBeat](https://howlongtobeat.com). Emulated game covers: [libretro-thumbnails](https://github.com/libretro-thumbnails). Emulated game details: [libretro-database](https://github.com/libretro/libretro-database) (CC BY-SA 4.0), [Wikidata](https://www.wikidata.org) (CC0) and [Wikipedia](https://en.wikipedia.org) (CC BY-SA 4.0). Arcade game names: [ES-DE](https://es-de.org) (MIT), from [MAME](https://www.mamedev.org) and [FinalBurn Neo](https://github.com/finalburnneo/FBNeo).
