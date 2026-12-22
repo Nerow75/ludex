@@ -38,6 +38,8 @@ export default {
   },
 
   home: {
+    shelfBack: "Jeux précédents",
+    shelfNext: "Jeux suivants",
     reason: {
       live: "En jeu",
       playing: "En cours dans ta progression",

@@ -1,7 +1,8 @@
-import { useEffect, useId, useMemo, useState, type ReactNode } from "react";
+import { Children, useEffect, useId, useMemo, useRef, useState, type ReactNode } from "react";
 import { installDates, MOOD_LABEL, PLATFORM_LABEL, recap, STATUS_LABEL, type Game } from "../lib/api";
 import { formatDuration, formatPlaytime, installBadge, relativeTime } from "../lib/format";
 import { downloads, keepTonight, lastAchievement, moodIdeas, pickTonight, pileGames, TONIGHT_WAIT_MS, tonightSettled, type Tonight } from "../lib/home";
+import { downloadDetail, progressBar } from "../lib/install";
 import { t } from "../lib/i18n";
 import { recentGames } from "../lib/library";
 import type { SectionContext } from "../lib/sections";
@@ -33,11 +34,7 @@ export function HomeView({ games, partial, playing, openGame, play, showMood }: 
       <Facts games={games} playing={playing} openGame={openGame} />
       <ResumeRow games={resume} playing={playing} onSelect={openGame} onPlay={play} nav />
       {pending.length > 0 && (
-        <Shelf title={home.downloads} count={pending.length}>
-          {pending.map((g) => (
-            <ShelfItem key={g.id} game={g} meta={<span className="live is-pending">{installBadge(g.installState)}</span>} openGame={openGame} play={play} />
-          ))}
-        </Shelf>
+        <Downloads games={pending} openGame={openGame} />
       )}
       {ideas.map(({ mood, count, games: list }) => (
         <Shelf
@@ -173,6 +170,63 @@ function Facts({ games, playing, openGame }: Pick<SectionContext, "games" | "pla
   );
 }
 
+function Downloads({ games, openGame }: { games: Game[] } & Pick<SectionContext, "openGame">) {
+  return (
+    <ul className="loads" aria-label={t.library.home.downloads}>
+      {games.map((g) => {
+        const bar = progressBar(g.installState);
+        const detail = downloadDetail(g.download);
+        return (
+          <li key={g.id} data-game={g.id}>
+            <button type="button" className="loads__item" data-nav onClick={() => openGame(g)}>
+              <Cover game={g} />
+              <span className="loads__text">
+                <b>{g.title}</b>
+                <span className="loads__state">
+                  <span className="live is-pending">{installBadge(g.installState)}</span>
+                  {detail && <span>{detail}</span>}
+                </span>
+                {bar !== null && (
+                  <span className={`loads__track${g.installState.kind === "paused" ? " is-paused" : ""}`} aria-hidden="true"><span style={{ width: `${bar}%` }} /></span>
+                )}
+              </span>
+            </button>
+          </li>
+        );
+      })}
+    </ul>
+  );
+}
+
+function useShelfMoves(count: number) {
+  const ref = useRef<HTMLUListElement>(null);
+  const [edges, setEdges] = useState({ start: true, end: true });
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const read = () => {
+      const start = el.scrollLeft <= 1;
+      const end = el.scrollLeft + el.clientWidth >= el.scrollWidth - 1;
+      setEdges((e) => (e.start === start && e.end === end ? e : { start, end }));
+    };
+    read();
+    el.addEventListener("scroll", read, { passive: true });
+    const ro = new ResizeObserver(read);
+    ro.observe(el);
+    return () => {
+      el.removeEventListener("scroll", read);
+      ro.disconnect();
+    };
+  }, [count]);
+  const move = (dir: 1 | -1) => {
+    const el = ref.current;
+    if (!el) return;
+    const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    el.scrollBy({ left: dir * el.clientWidth * 0.8, behavior: calm ? "auto" : "smooth" });
+  };
+  return { ref, edges, move };
+}
+
 interface ShelfProps {
   title: string;
   count: number;
@@ -185,6 +239,7 @@ interface ShelfProps {
 
 /** Rangée horizontale de jaquettes, avec son titre. */
 function Shelf({ title, count, note, onTitle, titleHint, children }: ShelfProps) {
+  const { ref, edges, move } = useShelfMoves(Children.count(children));
   const head = (
     <>
       {title}<em><span className="sr-only">, </span>{count}</em>
@@ -203,8 +258,14 @@ function Shelf({ title, count, note, onTitle, titleHint, children }: ShelfProps)
           <h3 className="shelf__title">{head}</h3>
         )}
         {note && <span className="shelf__note">{note}</span>}
+        {!(edges.start && edges.end) && (
+          <span className="shelf__moves">
+            <button type="button" tabIndex={-1} disabled={edges.start} aria-label={t.library.home.shelfBack} title={t.library.home.shelfBack} onClick={() => move(-1)}><ChevronRightIcon /></button>
+            <button type="button" tabIndex={-1} disabled={edges.end} aria-label={t.library.home.shelfNext} title={t.library.home.shelfNext} onClick={() => move(1)}><ChevronRightIcon /></button>
+          </span>
+        )}
       </div>
-      <ul className="shelf__row">{children}</ul>
+      <ul className="shelf__row" ref={ref}>{children}</ul>
     </section>
   );
 }

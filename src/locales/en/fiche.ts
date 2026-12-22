@@ -151,8 +151,6 @@ export default {
     chips: "Moods and tags",
     moodTitle: (mood: string) => `Games with the "${mood}" mood`,
     tagTitle: (tag: string) => `Games tagged "${tag}"`,
-    genresCustom: "Genres you chose instead of the original ones",
-    genres: "Genres",
     studio: "Developer",
     publisher: "Publisher",
     release: "Released",
@@ -160,7 +158,6 @@ export default {
     controller: "Controller",
     controllerFull: "Full",
     controllerPartial: "Partial",
-    launcher: "Launcher",
     console: "Console",
     version: "Version",
     emulator: "Emulator",
@@ -172,6 +169,8 @@ export default {
   },
   side: {
     label: "Tracking and actions",
+    customize: "Customize",
+    install: "Install and launch",
     progress: "Progress",
     statusAgain: "Click again to clear the status",
   },
@@ -193,7 +192,6 @@ export default {
     none: "Not in any collection",
   },
   actions: {
-    title: "Actions",
     openFolder: "Open folder",
     shortcut: "Create a desktop shortcut",
     changeExe: "Change executable",

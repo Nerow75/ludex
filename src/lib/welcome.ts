@@ -69,3 +69,17 @@ export function stepAfter(step: number, delta: 1 | -1): number | null {
   const to = step + delta;
   return to >= 0 && to < STEPS.length ? to : null;
 }
+
+const WALL_COLUMNS = 4;
+const WALL_ROWS = 6;
+const WALL_MIN_ROWS = 3;
+
+export function coverWall<T extends Pick<Game, "coverUrl" | "hidden" | "isTool" | "lastPlayed">>(games: readonly T[]): T[][] {
+  const shown = games
+    .filter((g) => g.coverUrl && !g.hidden && !g.isTool)
+    .sort((a, b) => (b.lastPlayed ?? 0) - (a.lastPlayed ?? 0))
+    .slice(0, WALL_COLUMNS * WALL_ROWS);
+  const rows = Math.floor(shown.length / WALL_COLUMNS);
+  if (rows < WALL_MIN_ROWS) return [];
+  return Array.from({ length: WALL_COLUMNS }, (_, c) => Array.from({ length: rows }, (_, r) => shown[r * WALL_COLUMNS + c]));
+}

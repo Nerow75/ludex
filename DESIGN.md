@@ -262,6 +262,16 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 - **Jaquette** (`.card`, `.cover`) : 2:3, rayon s, contour au survol `--lx-border`, au focus `--lx-focus`, sélection `--lx-ambient`. Jouer apparaît au survol en bas à droite. Rien d'autre qu'une coupe à 100 % ne se pose sur l'image en bas : l'avancement se lit sous le titre.
 - **Carte** (`.disk`, `.foot`, `.tonight`, `.strip`, `.perf__card`, `.jday`…) : `--lx-surface`, contour `--lx-card-border`, rayon l, ombre `--lx-card-shadow`.
 
+- **Rangée** (`.shelf`) : jaquettes de 132 px qui défilent en largeur, boutons précédent et suivant de 32 px (`.shelf__moves`) à droite du titre quand tout ne tient pas, éteints au bout. Pas de barre de défilement.
+- **Téléchargement** (`.loads__item`) : carte basse, petite jaquette de 40 px, état et débit, barre de 4 px.
+
+### Fiche
+- Haut : launcher, logo ou titre, une ligne de méta, Jouer. Colonne de droite de 296 px : ce qu'on change souvent (statut, note, collections), puis des volets repliés (`.fold`) pour le reste.
+- **Volet** (`.fold__head`) : titre 14 px, chevron qui tourne, 36 px. **Action** (`.strip__tool`) : ligne de 36 px, icône et texte. Une icône sans texte est réservée à la barre du haut et aux gestes connus (favori, fermer).
+
+### Premier lancement et ajout de jeux
+- Accueil : texte à gauche, mur des jaquettes trouvées à droite, fondu vers `--lx-bg` à gauche et sous les boutons de la fenêtre. Ajout : une ligne par façon d'ajouter, icône d'accent sur pastille de 40 px, zone de dépôt en pointillés.
+
 ### Barre latérale (signature)
 - Rail fixe : 224 px ouverte, 64 px repliée (Ctrl+B, état retenu dans `ludex.sidebar`). La largeur glisse en 220 ms par-dessus le contenu, la grille passe tout de suite à sa largeur finale ; les libellés s'effacent en 120 ms ; les icônes ne bougent pas (marge `--side-inset` calculée pour centrer l'icône dans le rail).
 - Entrée (`.side__item`) : 40 px, texte discret ; survol surface ; section en cours `--lx-surface-2` et icône en texte d'accent.

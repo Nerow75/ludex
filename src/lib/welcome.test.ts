@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it } from "vitest";
-import { sourceList, STEPS, stepAfter, summarize } from "./welcome";
+import { coverWall, sourceList, STEPS, stepAfter, summarize } from "./welcome";
 import { setLang } from "./i18n";
 import type { Platform, SourceReport } from "./api";
 import { jeu } from "../test/jeu";
@@ -114,5 +114,24 @@ describe("en anglais", () => {
     expect(STEPS[0]).toBe("What Ludex found");
     setLang("fr");
     expect(STEPS[0]).toBe("Ce que Ludex a trouvé");
+  });
+});
+
+describe("coverWall", () => {
+  const avecJaquette = (n: number) => Array.from({ length: n }, (_, i) => jeu({ title: `J${i}`, coverUrl: `https://exemple/${i}.jpg`, lastPlayed: 1000 - i }));
+
+  it("remplit quatre colonnes de même hauteur, les jeux récents en haut", () => {
+    const mur = coverWall(avecJaquette(14));
+    expect(mur.map((c) => c.map((g) => g.title))).toEqual([["J0", "J4", "J8"], ["J1", "J5", "J9"], ["J2", "J6", "J10"], ["J3", "J7", "J11"]]);
+  });
+
+  it("s'arrête à vingt-quatre jaquettes", () => {
+    expect(coverWall(avecJaquette(60)).flat()).toHaveLength(24);
+  });
+
+  it("reste vide avec trop peu de jaquettes, sans compter les jeux masqués, les outils et les jeux sans image", () => {
+    expect(coverWall(avecJaquette(11))).toEqual([]);
+    const ecartes = [jeu({ coverUrl: "a", hidden: true }), jeu({ coverUrl: "b", isTool: true }), jeu()];
+    expect(coverWall([...avecJaquette(11), ...ecartes])).toEqual([]);
   });
 });

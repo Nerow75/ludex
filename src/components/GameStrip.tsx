@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useState, type MouseEvent as ReactMouseEvent, type ReactNode } from "react";
 import { LauncherIcon } from "./LauncherIcon";
 import {
   gameHistory,
@@ -61,7 +61,7 @@ import { ScreenshotViewer, ShotTile } from "./ScreenshotViewer";
 import { hasBuilds } from "../lib/addGames";
 import { BuildPicker } from "./BuildPicker";
 import { MovePanel } from "./MovePanel";
-import { CloseIcon, EyeOffIcon, FileIcon, FolderIcon, ImageIcon, JournalIcon, MoveIcon, NoteIcon, PencilIcon, PlayIcon, PlusIcon, SearchIcon, ShortcutIcon, SlidersIcon, StarIcon, TrashIcon, UndoIcon, WideImageIcon } from "./Icons";
+import { ChevronRightIcon, CloseIcon, EyeOffIcon, FileIcon, FolderIcon, ImageIcon, JournalIcon, MoveIcon, NoteIcon, PencilIcon, PlayIcon, PlusIcon, SearchIcon, ShortcutIcon, SlidersIcon, StarIcon, TrashIcon, UndoIcon, WideImageIcon } from "./Icons";
 import { InlineInput } from "./InlineInput";
 import { NewsTab, useNews } from "./NewsPanel";
 import { newNewsCount } from "../lib/news";
@@ -397,6 +397,42 @@ function Genres({ game, onGenres }: { game: Game; onGenres: Props["onGenres"] })
         </p>
       )}
     </div>
+  );
+}
+
+const FOLD_STATES = ["closed", "open"] as const;
+
+function Fold({ id, title, children }: { id: string; title: string; children: ReactNode }) {
+  const [open, setOpen] = useState(() => remembered(`fold.${id}`, FOLD_STATES, "closed") === "open");
+  const toggle = () => {
+    remember(`fold.${id}`, open ? "closed" : "open");
+    setOpen(!open);
+  };
+  return (
+    <div className="fiche__block fold">
+      <button type="button" className="fold__head" data-nav aria-expanded={open} onClick={toggle}>
+        <span>{title}</span>
+        <ChevronRightIcon />
+      </button>
+      {open && <div className="fold__body">{children}</div>}
+    </div>
+  );
+}
+
+interface ToolProps {
+  icon: ReactNode;
+  label: string;
+  pressed?: boolean;
+  onMouseDown?: (e: ReactMouseEvent) => void;
+  onClick: () => void;
+}
+
+function Tool({ icon, label, pressed, onMouseDown, onClick }: ToolProps) {
+  return (
+    <button type="button" className="strip__tool" data-nav aria-pressed={pressed} onMouseDown={onMouseDown} onClick={onClick}>
+      {icon}
+      <span>{label}</span>
+    </button>
   );
 }
 
@@ -925,12 +961,8 @@ export function GameStrip({
                     ))}
                   </ul>
                 )}
+                <Lifespan game={game} />
                 <dl className="fiche__facts">
-                  {d && d.genres.length > 0 && (
-                    <div title={game.customGenres ? t.fiche.overview.genresCustom : undefined}>
-                      <dt>{t.fiche.overview.genres}</dt><dd>{d.genres.map(genreLabel).join(", ")}</dd>
-                    </div>
-                  )}
                   {d && d.developers.length > 0 && <div><dt>{t.fiche.overview.studio}</dt><dd>{d.developers.join(", ")}</dd></div>}
                   {d && d.publishers.length > 0 && <div><dt>{t.fiche.overview.publisher}</dt><dd>{d.publishers.join(", ")}</dd></div>}
                   {d?.releaseDate && <div><dt>{t.fiche.overview.release}</dt><dd title={game.emulation ? undefined : formatDate(d.releaseDate)}>{releaseYear(d.releaseDate)}</dd></div>}
@@ -939,7 +971,6 @@ export function GameStrip({
                       <dt>{t.fiche.overview.controller}</dt><dd>{d.controller === "full" ? t.fiche.overview.controllerFull : t.fiche.overview.controllerPartial}</dd>
                     </div>
                   )}
-                  <div><dt>{t.fiche.overview.launcher}</dt><dd className="with-icon"><LauncherIcon platform={game.platform} />{PLATFORM_LABEL[game.platform]}</dd></div>
                   {game.emulation && (
                     <>
                       <div><dt>{t.fiche.overview.console}</dt><dd>{game.emulation.systemName}</dd></div>
@@ -1055,91 +1086,37 @@ export function GameStrip({
 
           <VersionsPanel game={game} cards={cards} linking={linking} onLinking={setLinking} onSeparate={onSeparate} onLink={onLink} />
 
-          <Genres game={game} onGenres={onGenres} />
-
-          <Aliases game={game} onAliases={onAliases} />
-
-          {game.hltb && (
-            <div className="fiche__block">
-              <Lifespan game={game} />
-            </div>
-          )}
-
           {hasBuilds(game) && <BuildPicker key={`builds-${game.id}`} game={game} onChoose={onChooseBuild} />}
 
-          <LaunchArgs game={game} onLaunchArgs={onLaunchArgs} />
-
-          <div className="fiche__block">
-            <p className="fiche__label" role="heading" aria-level={3}>{t.fiche.actions.title}</p>
+          <Fold id="customize" title={t.fiche.side.customize}>
             <div className="strip__tools">
-              {game.installDir && (
-                <button type="button" className="btn-icon" data-nav aria-label={t.fiche.actions.openFolder} title={t.fiche.actions.openFolder} onClick={() => onOpenFolder(game)}>
-                  <FolderIcon />
-                </button>
-              )}
-              <button type="button" className="btn-icon" data-nav aria-label={t.fiche.actions.shortcut} title={t.fiche.actions.shortcut} onClick={() => onShortcut(game)}>
-                <ShortcutIcon />
-              </button>
-              {game.installDir && (
-                <button
-                  type="button"
-                  className="btn-icon"
-                  data-nav
-                  aria-pressed={moving}
-                  aria-label={t.fiche.move.action}
-                  title={t.fiche.move.action}
-                  onClick={() => setMoving((v) => !v)}
-                >
-                  <MoveIcon />
-                </button>
-              )}
-              {game.platform === "other" && (
-                <button type="button" className="btn-icon" data-nav aria-label={t.fiche.actions.changeExe} title={t.fiche.actions.changeExe} onClick={() => onChangeExe(game)}>
-                  <FileIcon />
-                </button>
-              )}
-              <button
-                type="button"
-                className="btn-icon"
-                data-nav
-                aria-pressed={renaming}
-                aria-label={t.fiche.actions.rename}
-                title={t.fiche.actions.rename}
-                // Sans ceci, le clic ferme d'abord l'éditeur (perte du focus) puis le rouvre.
+              <Tool
+                icon={<PencilIcon />}
+                label={t.fiche.actions.rename}
+                pressed={renaming}
                 onMouseDown={(e) => renaming && e.preventDefault()}
                 onClick={() => setRenaming((r) => !r)}
-              >
-                <PencilIcon />
-              </button>
-              <button type="button" className="btn-icon" data-nav aria-label={t.fiche.actions.cover} title={t.fiche.actions.cover} onClick={() => onChooseArt(game, "cover")}>
-                <ImageIcon />
-              </button>
-              <button type="button" className="btn-icon" data-nav aria-label={t.fiche.actions.hero} title={t.fiche.actions.hero} onClick={() => onChooseArt(game, "hero")}>
-                <WideImageIcon />
-              </button>
-              {game.customArt.length > 0 && (
-                <button type="button" className="btn-icon" data-nav aria-label={resetLabel(game.customArt)} title={resetLabel(game.customArt)} onClick={() => onResetArt(game)}>
-                  <UndoIcon />
-                </button>
-              )}
-              <button
-                type="button"
-                className="btn-icon"
-                data-nav
-                aria-label={game.hidden ? t.fiche.actions.unhide : t.fiche.actions.hide}
-                title={game.hidden ? t.fiche.actions.unhide : t.fiche.actions.hide}
-                onClick={() => onHide(game)}
-              >
-                <EyeOffIcon />
-              </button>
-              {game.manual && (
-                <button type="button" className="btn-icon" data-nav aria-label={t.fiche.actions.remove} title={t.fiche.actions.remove} onClick={() => onRemove(game)}>
-                  <TrashIcon />
-                </button>
-              )}
+              />
+              <Tool icon={<ImageIcon />} label={t.fiche.actions.cover} onClick={() => onChooseArt(game, "cover")} />
+              <Tool icon={<WideImageIcon />} label={t.fiche.actions.hero} onClick={() => onChooseArt(game, "hero")} />
+              {game.customArt.length > 0 && <Tool icon={<UndoIcon />} label={resetLabel(game.customArt)} onClick={() => onResetArt(game)} />}
+              <Tool icon={<EyeOffIcon />} label={game.hidden ? t.fiche.actions.unhide : t.fiche.actions.hide} onClick={() => onHide(game)} />
             </div>
-            {moving && game.installDir && <MovePanel key={`move-${game.id}`} id={game.id} title={game.title} />}
-          </div>
+            <Genres game={game} onGenres={onGenres} />
+            <Aliases game={game} onAliases={onAliases} />
+          </Fold>
+
+          <Fold id="install" title={t.fiche.side.install}>
+            <div className="strip__tools">
+              {game.installDir && <Tool icon={<FolderIcon />} label={t.fiche.actions.openFolder} onClick={() => onOpenFolder(game)} />}
+              <Tool icon={<ShortcutIcon />} label={t.fiche.actions.shortcut} onClick={() => onShortcut(game)} />
+              {game.platform === "other" && <Tool icon={<FileIcon />} label={t.fiche.actions.changeExe} onClick={() => onChangeExe(game)} />}
+              {game.installDir && <Tool icon={<MoveIcon />} label={t.fiche.move.action} pressed={moving} onClick={() => setMoving((v) => !v)} />}
+              {moving && game.installDir && <MovePanel key={`move-${game.id}`} id={game.id} title={game.title} />}
+              {game.manual && <Tool icon={<TrashIcon />} label={t.fiche.actions.remove} onClick={() => onRemove(game)} />}
+            </div>
+            <LaunchArgs game={game} onLaunchArgs={onLaunchArgs} />
+          </Fold>
         </aside>
       </div>
 

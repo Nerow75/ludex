@@ -153,8 +153,6 @@ export default {
     chips: "Ambiances et tags",
     moodTitle: (mood: string) => `Jeux de l'ambiance « ${mood} »`,
     tagTitle: (tag: string) => `Jeux du tag « ${tag} »`,
-    genresCustom: "Genres choisis par toi à la place de ceux d'origine",
-    genres: "Genres",
     studio: "Studio",
     publisher: "Édition",
     release: "Sortie",
@@ -162,7 +160,6 @@ export default {
     controller: "Manette",
     controllerFull: "Complète",
     controllerPartial: "Partielle",
-    launcher: "Launcher",
     console: "Console",
     version: "Version",
     emulator: "Émulateur",
@@ -174,6 +171,8 @@ export default {
   },
   side: {
     label: "Suivi et actions",
+    customize: "Personnaliser",
+    install: "Installation et lancement",
     progress: "Progression",
     statusAgain: "Cliquer de nouveau retire le statut",
   },
@@ -195,7 +194,6 @@ export default {
     none: "Dans aucune collection",
   },
   actions: {
-    title: "Actions",
     openFolder: "Ouvrir le dossier",
     shortcut: "Créer un raccourci sur le Bureau",
     changeExe: "Changer l'exécutable",

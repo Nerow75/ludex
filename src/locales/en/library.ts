@@ -37,6 +37,8 @@ export default {
   },
 
   home: {
+    shelfBack: "Previous games",
+    shelfNext: "Next games",
     reason: {
       live: "In game",
       playing: "Marked as playing",

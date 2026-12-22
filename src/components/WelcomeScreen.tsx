@@ -15,8 +15,9 @@ import {
 } from "../lib/api";
 import { applyTheme } from "../lib/theme";
 import { positionText } from "../lib/a11y";
-import { STEPS, sourceList, stepAfter, summarize } from "../lib/welcome";
+import { coverWall, STEPS, sourceList, stepAfter, summarize } from "../lib/welcome";
 import { formatNumber, t, useLang } from "../lib/i18n";
+import { Cover } from "./Cover";
 import { DataPlace } from "./DataPlace";
 import { LudexMark } from "./Icons";
 import { ThemeGallery } from "./ThemeGallery";
@@ -51,6 +52,7 @@ export default function WelcomeScreen({ scan, info, pad, onDone, onShowHidden, o
   const language = useLang();
   const s = useMemo(() => summarize(scan), [scan, language]);
   const w = t.settings.welcome;
+  const wall = useMemo(() => coverWall(scan.games), [scan]);
   const root = useRef<HTMLDivElement>(null);
   const next = useRef<HTMLButtonElement>(null);
   const [step, setStep] = useState(0);
@@ -134,7 +136,7 @@ export default function WelcomeScreen({ scan, info, pad, onDone, onShowHidden, o
   return createPortal(
     <div
       ref={root}
-      className={`welcome ${leaving ? "is-leaving" : ""}`}
+      className={`welcome ${wall.length > 0 ? "has-wall" : ""} ${leaving ? "is-leaving" : ""}`}
       role="dialog"
       aria-modal="true"
       aria-labelledby="welcome-title"
@@ -142,6 +144,13 @@ export default function WelcomeScreen({ scan, info, pad, onDone, onShowHidden, o
       onClick={(e) => e.stopPropagation()}
       onMouseDown={(e) => e.stopPropagation()}
     >
+      {wall.length > 0 && (
+        <div className="welcome__wall" aria-hidden="true">
+          {wall.map((column, i) => (
+            <ul key={i}>{column.map((g) => <li key={g.id}><Cover game={g} /></li>)}</ul>
+          ))}
+        </div>
+      )}
       <div className="welcome__panel">
         <div className="welcome__top">
           <span className="welcome__brand"><LudexMark size={32} />Ludex</span>

@@ -4,7 +4,7 @@ import { toggled } from "../lib/addGames";
 import { findGames, type AddReport, type FoundGame } from "../lib/api";
 import { t } from "../lib/i18n";
 import { useDialog } from "./focus";
-import { CheckIcon, CloseIcon } from "./Icons";
+import { CheckIcon, CloseIcon, DownloadIcon, FileIcon, FolderIcon, SearchIcon } from "./Icons";
 
 interface Props {
   onFiles: () => Promise<boolean>;
@@ -63,6 +63,7 @@ export function AddGames({ onFiles, onFolder, onFound, onClose }: Props) {
           </button>
         </header>
         <section className="report__way adds__way" aria-labelledby="add-files">
+          <span className="adds__icon" aria-hidden><FileIcon /></span>
           <div>
             <h3 id="add-files">{tx.files}</h3>
             <p>{tx.filesHelp}</p>
@@ -70,6 +71,7 @@ export function AddGames({ onFiles, onFolder, onFound, onClose }: Props) {
           <button type="button" className="btn-ghost set__small" disabled={busy !== null} onClick={() => pick(onFiles)}>{tx.filesBtn}</button>
         </section>
         <section className="report__way adds__way" aria-labelledby="add-folder">
+          <span className="adds__icon" aria-hidden><FolderIcon /></span>
           <div>
             <h3 id="add-folder">{tx.folder}</h3>
             <p>{tx.folderHelp}</p>
@@ -78,6 +80,7 @@ export function AddGames({ onFiles, onFolder, onFound, onClose }: Props) {
         </section>
         <section className="report__way" aria-labelledby="add-search">
           <div className="adds__way">
+            <span className="adds__icon" aria-hidden><SearchIcon /></span>
             <div>
               <h3 id="add-search">{tx.search}</h3>
               <p>{tx.searchHelp}</p>
@@ -121,7 +124,7 @@ export function AddGames({ onFiles, onFolder, onFound, onClose }: Props) {
             </>
           )}
         </section>
-        <p className="set__note">{tx.drop}</p>
+        <p className="adds__drop"><DownloadIcon /><span>{tx.drop}</span></p>
         {error && <p className="set__msg is-error" role="alert">{error}</p>}
       </div>
     </div>,
