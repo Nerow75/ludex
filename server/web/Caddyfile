@@ -11,7 +11,7 @@
 	}
 	handle @calls {
 		request_body {
-			max_size 16KB
+			max_size 32KB
 		}
 		reverse_proxy api:3000 {
 			header_up -Authorization

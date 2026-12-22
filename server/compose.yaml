@@ -1,41 +1,19 @@
-name: ludex-hub
+name: ludex
 
 services:
-  db:
-    image: postgres:17
-    restart: unless-stopped
-    environment:
-      POSTGRES_USER: ludex_owner
-      POSTGRES_DB: ludex
-      POSTGRES_PASSWORD: ${DB_PASSWORD:?}
-      API_PASSWORD: ${API_PASSWORD:?}
-      POSTGRES_INITDB_ARGS: --encoding=UTF8 --locale=C.UTF-8 --data-checksums
-    volumes:
-      - ./data/db:/var/lib/postgresql/data
-      - ./db:/docker-entrypoint-initdb.d:ro
-    networks: [inside]
-    mem_limit: 512m
-    healthcheck:
-      test: ["CMD", "pg_isready", "-U", "ludex_owner", "-d", "ludex", "-h", "127.0.0.1"]
-      interval: 10s
-      timeout: 5s
-      retries: 12
-
   api:
     image: postgrest/postgrest:v16.5
     restart: unless-stopped
-    depends_on:
-      db:
-        condition: service_healthy
     environment:
-      PGRST_DB_URI: postgres://ludex_api:${API_PASSWORD:?}@db:5432/ludex
-      PGRST_DB_SCHEMAS: api
+      PGRST_DB_URI: postgres://ludex_api:${API_PASSWORD:?}@${DB_HOST:?}:${DB_PORT:-5432}/postgres
+      PGRST_DB_SCHEMAS: ludex
       PGRST_DB_ANON_ROLE: ludex_guest
-      PGRST_DB_POOL: 10
+      PGRST_DB_CONFIG: "false"
+      PGRST_DB_POOL: 6
       PGRST_DB_MAX_ROWS: 1000
       PGRST_OPENAPI_MODE: disabled
       PGRST_LOG_LEVEL: error
-    networks: [inside]
+    networks: [supabase, inside]
     mem_limit: 256m
     security_opt: ["no-new-privileges:true"]
 
@@ -63,25 +41,26 @@ services:
     profiles: [internet]
 
   backup:
-    image: postgres:17
+    image: postgres:${PG_MAJOR:?}
     restart: unless-stopped
-    depends_on:
-      db:
-        condition: service_healthy
     environment:
-      PGHOST: db
+      PGHOST: ${DB_HOST:?}
+      PGPORT: ${DB_PORT:-5432}
       PGUSER: ludex_owner
-      PGDATABASE: ludex
-      PGPASSWORD: ${DB_PASSWORD:?}
+      PGDATABASE: postgres
+      PGPASSWORD: ${OWNER_PASSWORD:?}
       KEEP_DAYS: 14
     entrypoint: ["/bin/sh", "/backup.sh"]
     volumes:
       - ./backup.sh:/backup.sh:ro
       - ./data/backups:/backups
-    networks: [inside]
+    networks: [supabase]
     mem_limit: 128m
 
 networks:
+  supabase:
+    external: true
+    name: ${DB_NETWORK:?}
   inside:
     internal: true
   edge:

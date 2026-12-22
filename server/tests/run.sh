@@ -1,9 +1,10 @@
 #!/bin/sh
 set -eu
 cd "$(dirname "$0")/.."
-base=ludex_hub_essai
-psql -q -d postgres -c "drop database if exists $base" -c "create database $base template template0 encoding 'UTF8' lc_collate 'C.UTF-8' lc_ctype 'C.UTF-8'"
-psql -q -d postgres -tAc "select 1 from pg_roles where rolname = 'ludex_guest'" | grep -q 1 && psql -q -d postgres -c "drop role ludex_guest"
-psql -q -d "$base" -f db/010-hub.sql
-psql -q -d "$base" -f tests/hub.sql
-psql -q -d postgres -c "drop database $base" -c "drop role ludex_guest"
+base=ludex_essai
+drop() { psql -q -d postgres -c "drop database if exists $base" -c "drop role if exists ludex_api, ludex_guest, ludex_owner" 2>/dev/null; }
+drop
+psql -q -d postgres -c "create database $base template template0 encoding 'UTF8' lc_collate 'C.UTF-8' lc_ctype 'C.UTF-8'"
+psql -q -1 -v ON_ERROR_STOP=1 -v owner_password=essai -v api_password=essai -d "$base" -f db/010-ludex.sql -f db/020-guides.sql -f db/030-access.sql
+psql -q -d "$base" -f tests/rules.sql
+drop

@@ -3,7 +3,7 @@ set -u
 umask 077
 while true; do
   stamp=$(date +%Y-%m-%d)
-  if psql -qtAc 'select hub.purge()' >/dev/null && pg_dump -Fc -f "/backups/.ludex-$stamp.tmp" && pg_restore -l "/backups/.ludex-$stamp.tmp" >/dev/null; then
+  if psql -qtAc 'select ludex.purge()' >/dev/null && pg_dump -n ludex -Fc -f "/backups/.ludex-$stamp.tmp" && pg_restore -l "/backups/.ludex-$stamp.tmp" >/dev/null; then
     mv "/backups/.ludex-$stamp.tmp" "/backups/ludex-$stamp.dump"
     find /backups -name 'ludex-*.dump' -mtime +"$KEEP_DAYS" -delete
     echo "copie du $stamp faite"

@@ -16,46 +16,76 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  serveur:
+  supabase:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        image: ["supabase/postgres:17.6.1.136", "supabase/postgres:15.8.1.085"]
     steps:
       - uses: actions/checkout@v4
 
-      - name: Services
+      - name: Supabase auto-hébergé
+        run: sh server/tests/supabase.sh "$RUNNER_TEMP/supabase" "${{ matrix.image }}"
+
+      - name: État avant
+        run: |
+          docker exec supabase-db pg_dump -h 127.0.0.1 -U supabase_admin -s postgres | grep -v '^\\' > "$RUNNER_TEMP/avant.sql"
+          docker exec supabase-db pg_dumpall -h 127.0.0.1 -U supabase_admin --globals-only | grep -v '^\\\|^--' > "$RUNNER_TEMP/avant-roles.sql"
+
+      - name: Copie puis installation
         working-directory: server
         run: |
-          printf 'DB_PASSWORD=%s\nAPI_PASSWORD=%s\n' "$(openssl rand -hex 24)" "$(openssl rand -hex 24)" > .env
+          sh first-backup.sh
+          sh install.sh
           docker compose -f compose.yaml -f tests/compose.local.yaml up -d
 
       - name: Essai complet
         working-directory: server
-        env:
-          COMPOSE_FILE: compose.yaml:tests/compose.local.yaml
-        run: sh tests/smoke.sh
+        run: |
+          sh tests/smoke.sh
+          sh tests/isolation.sh
 
       - uses: dtolnay/rust-toolchain@stable
+        if: startsWith(matrix.image, 'supabase/postgres:17')
 
       - uses: Swatinem/rust-cache@v2
+        if: startsWith(matrix.image, 'supabase/postgres:17')
         with:
           workspaces: "./src-tauri -> target"
 
       - name: Client de Ludex contre ce serveur
+        if: startsWith(matrix.image, 'supabase/postgres:17')
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq libwebkit2gtk-4.1-dev libayatana-appindicator3-dev librsvg2-dev libxdo-dev
           mkdir -p dist
-          LUDEX_HUB_INVITE=$(docker compose -f server/compose.yaml exec -T db psql -qtA -U ludex_owner -d ludex -c 'select hub.first_invite(3)')
+          LUDEX_HUB_INVITE=$(docker exec supabase-db psql -h 127.0.0.1 -U postgres -d postgres -qtAc 'select ludex.first_invite(3)')
           export LUDEX_HUB_INVITE LUDEX_HUB_URL=http://127.0.0.1:8099
           cd src-tauri && cargo test --lib full_exchange_with_a_local_server -- --ignored
 
-      - name: Règles d'accès
+      - name: Retrait, tout redevient comme avant
         working-directory: server
         run: |
-          docker run -d --name essai -e POSTGRES_HOST_AUTH_METHOD=trust -v "$PWD:/srv/hub:ro" postgres:17
-          timeout 60 sh -c 'until docker exec essai pg_isready -h 127.0.0.1 -U postgres; do sleep 1; done'
-          docker exec -u postgres essai sh /srv/hub/tests/run.sh
+          sh remove.sh --oui
+          docker exec supabase-db pg_dump -h 127.0.0.1 -U supabase_admin -s postgres | grep -v '^\\' | diff "$RUNNER_TEMP/avant.sql" -
+          docker exec supabase-db pg_dumpall -h 127.0.0.1 -U supabase_admin --globals-only | grep -v '^\\\|^--' | diff "$RUNNER_TEMP/avant-roles.sql" -
 
       - name: Journaux
         if: failure()
         working-directory: server
-        run: docker compose logs --tail 80
+        run: |
+          docker compose logs --tail 80
+          docker logs supabase-db --tail 40
+
+  regles:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Règles d'accès
+        working-directory: server
+        run: |
+          docker run -d --name essai -e POSTGRES_HOST_AUTH_METHOD=trust -v "$PWD:/srv/ludex:ro" postgres:17
+          timeout 60 sh -c 'until docker exec essai pg_isready -h 127.0.0.1 -U postgres; do sleep 1; done'
+          docker exec -u postgres essai sh /srv/ludex/tests/run.sh
