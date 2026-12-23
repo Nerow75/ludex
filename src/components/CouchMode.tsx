@@ -12,6 +12,7 @@ import { t, useLang } from "../lib/i18n";
 import { spatialNext } from "../lib/spatial";
 import { hasVersion, platformsLabel, versionsOf } from "../lib/versions";
 import { Art, Logo } from "./Art";
+import { reveal } from "./couchFocus";
 import { CouchFx, useCouchBackdrop } from "./CouchBackdrop";
 import { CouchCard } from "./CouchCard";
 import { CouchFiche } from "./CouchFiche";
@@ -157,7 +158,7 @@ export default function CouchMode({ games, collections, playing, scanning, actio
   useEffect(() => {
     if (!fiche || idle) return;
     const buttons = ficheButtons();
-    (buttons.find((b) => b.dataset.couchBtn === ficheButton.current) ?? buttons[0])?.focus({ preventScroll: true });
+    focusButton(buttons.find((b) => b.dataset.couchBtn === ficheButton.current) ?? buttons[0]);
   }, [fiche?.id, idle]);
   // Jeu de la fiche disparu (rescan) : retour aux rangées.
   useEffect(() => {
@@ -166,6 +167,11 @@ export default function CouchMode({ games, collections, playing, scanning, actio
     setPanels([]);
   }, [ficheId, byId]);
 
+  const focusButton = (el: HTMLElement | null | undefined) => {
+    if (!el) return;
+    el.focus({ preventScroll: true });
+    reveal(el);
+  };
   const ficheButtons = () => [...(root.current?.querySelectorAll<HTMLElement>(".couch__fiche [data-couch-btn]") ?? [])];
   const cards = () => [...(root.current?.querySelectorAll<HTMLElement>(".couch__card") ?? [])];
   const focusEl = (el: HTMLElement | null | undefined) => el?.dataset.key && setFocusKey(el.dataset.key);
@@ -192,7 +198,7 @@ export default function CouchMode({ games, collections, playing, scanning, actio
         case "right": {
           const next = from && spatialNext(buttons, from, a);
           if (next?.dataset.couchBtn) ficheButton.current = next.dataset.couchBtn;
-          return next?.focus({ preventScroll: true });
+          return focusButton(next);
         }
         default:
           return;

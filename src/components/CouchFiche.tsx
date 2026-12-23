@@ -48,14 +48,14 @@ export function CouchFiche({ game, live, collections, onPlay, onFavorite, onOpen
   if (a) stats.push([text.stats.achievements, formatAchievements(a.unlocked, a.total), a.total ? text.percent(Math.floor((a.unlocked * 100) / a.total)) : null]);
   if (h && h.main !== null) stats.push([text.stats.lifespan, text.stats.story(formatPlaytime(h.main)), storyLeft(h.main, game.playtimeMinutes)]);
   const inside = collections.filter((c) => !c.rules && listed(c, game)).length;
-  const choice = (kind: CouchPanelKind, icon: ReactNode, label: string, value?: string | null) => (
-    <button type="button" className="btn-ghost" data-couch-btn={kind} onClick={() => onOpen(kind)}>
+  const choice = (kind: CouchPanelKind, icon: ReactNode, label: string, value?: string | null, spoken?: string) => (
+    <button type="button" className="btn-ghost" data-couch-btn={kind} aria-label={spoken} onClick={() => onOpen(kind)}>
       {icon} {label}
       {value && <em>{value}</em>}
     </button>
   );
   return (
-    <section className="couch__fiche" aria-label={text.ficheLabel(game.title)}>
+    <section className="couch__fiche" data-scroll aria-label={text.ficheLabel(game.title)}>
       <p className="couch__meta">
         {live && <span className="live">{text.inGame}</span>}
         <span>{PLATFORM_LABEL[game.platform]}{game.details?.developers[0] ? ` · ${game.details.developers[0]}` : ""}</span>
@@ -68,7 +68,7 @@ export function CouchFiche({ game, live, collections, onPlay, onFavorite, onOpen
         </button>
         {(game.versions || (hasBuilds(game) && game.builds > 1)) &&
           choice("versions", game.versions ? <LauncherIcon platform={game.platform} /> : <ChevronRightIcon />, text.panels.versions, formatNumber(game.versions?.length ?? game.builds))}
-        <button type="button" className="btn-ghost" data-couch-btn="favorite" aria-pressed={game.favorite} onClick={() => onFavorite(game)}>
+        <button type="button" className={`btn-ghost ${game.favorite ? "is-on" : ""}`} data-couch-btn="favorite" onClick={() => onFavorite(game)}>
           <StarIcon filled={game.favorite} /> {game.favorite ? text.inFavorites : text.addFavorite}
         </button>
         {install && <span className="live is-pending">{install}</span>}
@@ -76,7 +76,7 @@ export function CouchFiche({ game, live, collections, onPlay, onFavorite, onOpen
       <div className="couch__acts couch__acts--more">
         {a && a.total > 0 && choice("achievements", <TrophyIcon />, text.stats.achievements)}
         {choice("saves", <SaveIcon />, text.panels.saves)}
-        {choice("status", <BoardIcon />, game.status ? STATUS_LABEL[game.status] : text.panels.status)}
+        {choice("status", <BoardIcon />, game.status ? STATUS_LABEL[game.status] : text.panels.status, null, game.status ? `${text.panels.status}, ${STATUS_LABEL[game.status]}` : undefined)}
         {choice("collections", <StackIcon />, text.panels.collections, inside ? formatNumber(inside) : null)}
         {shots > 0 && choice("shots", <ImageIcon />, text.panels.shots, formatNumber(shots))}
       </div>

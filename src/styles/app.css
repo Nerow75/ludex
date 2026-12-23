@@ -1930,7 +1930,7 @@ button.jgame__head:hover, button.jgame__head:focus-visible { background: var(--l
   outline: 4px solid transparent; outline-offset: 4px; transition: outline-color var(--lx-dur-2) var(--lx-ease), background-color var(--lx-dur-2) var(--lx-ease);
 }
 .couch__acts .btn-ghost { background: color-mix(in srgb, var(--lx-bg) 60%, transparent); }
-.couch__acts .btn-ghost[aria-pressed="true"] svg { color: var(--lx-ambient); }
+.couch__acts .btn-ghost.is-on svg { color: var(--lx-ambient); }
 .couch__acts :is(.btn-play, .btn-ghost):focus { outline-color: color-mix(in srgb, var(--lx-ambient), var(--lx-text) var(--lx-ambient-ink)); }
 .couch__acts svg { width: 1.2em; height: 1.2em; }
 .couch__acts .live { font-size: .9em; }
@@ -2792,12 +2792,24 @@ button.fgame:hover, button.fgame:focus-visible { background: var(--lx-surface); 
   .scroll { padding-inline: var(--lx-space-5); }
 }
 @media (max-width: 600px) {
+  .couch__search { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--lx-space-4); }
   .top { padding-top: var(--caption-h); }
   .top__tools { margin-right: 0; }
   .filters { flex-wrap: wrap; }
   .filter-row { flex-basis: 100%; }
 }
 @media (max-height: 480px) {
+  .couch { --couch-cover: clamp(96px, 32vh, 150px); }
+  .couch__top { padding-top: var(--lx-space-3); }
+  .couch__keys, .couch__info .couch__meta { display: none; }
+  .couch__info { height: auto; padding-top: var(--lx-space-2); }
+  .couch__game { gap: var(--lx-space-1); max-width: none; }
+  .couch__logo, .couch__logo--big { height: var(--lx-space-10); }
+  .couch__logo .game-logo__text { font-size: var(--lx-fs-2xl); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .couch__shelves { padding-block: var(--lx-space-2); }
+  .couch__fiche { max-width: none; padding-block: var(--lx-space-3); overflow-y: auto; scrollbar-width: none; }
+  .couch__fiche > .couch__logo--big { flex: none; }
+  .couch__side-head { padding-block: var(--lx-space-4) var(--lx-space-1); }
   .report { place-items: safe center; padding: var(--lx-space-4); border-top: var(--caption-h) solid transparent; overflow-y: auto; }
   .report__box { max-height: none; }
 }
