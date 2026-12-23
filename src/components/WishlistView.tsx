@@ -82,7 +82,9 @@ export function WishlistView(ctx: SectionContext) {
   };
 
   useEffect(() => {
-    if (ctx.shopQuery) void search();
+    if (!ctx.shopQuery) return;
+    field.current?.focus({ preventScroll: true });
+    void search();
   }, []);
 
   const submit = (e: FormEvent) => {
