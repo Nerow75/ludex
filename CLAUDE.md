@@ -17,6 +17,7 @@ Dépôt public sous GPL-3.0 : tout ce qui est versionné ici est lisible par tou
 - `npx tsc --noEmit`, `npm test` puis `npm run build` : vérif front
 - `cd src-tauri && cargo test` : tests Rust
 - `cd src-tauri && cargo clippy --all-targets` : doit rester sans avertissement (la CI échoue au premier)
+- `npm run site` puis `npm run site:preview` : site de présentation, construit dans `dist-site/`
 - `npx tauri build --no-bundle` : build de release sans installeur, seule façon de tester la CSP
 - `cd src-tauri && cargo test <nom>_this_pc -- --ignored --nocapture` : relevés réels sur ce PC, un par domaine, liste dans `docs/claude/commandes.md`
 
@@ -84,6 +85,7 @@ Chaque fichier garde les règles et les choix de son domaine. Un renvoi « voir 
 | touches au serveur (`server/`), aux profils en ligne, aux demandes d'amis, aux guides des joueurs ou à la modération | `docs/claude/espace-en-ligne.md` |
 | touches aux couleurs, thèmes, accents, logos, espacements, rayons, composants, ou crées un écran | `DESIGN.md` (système), puis `docs/claude/design.md` (accessibilité, thèmes) |
 | ajoutes ou traduis un texte, ou touches au choix de langue | `docs/claude/langue.md` |
+| touches au site de présentation (`site/`), à ses textes ou à sa mise en ligne | `docs/claude/site.md` |
 | publies une version, touches à l'installeur, aux mises à jour, à « Quoi de neuf » ou à la signature | `docs/claude/publication.md` |
 | reprends une fonctionnalité existante : ce qui a été testé, jamais vu à l'écran, et ses limites connues (chercher son nom, ne pas lire en entier) | `docs/claude/historique.md`, `docs/claude/historique-2.md`, `docs/claude/historique-3.md` |
 

@@ -8,6 +8,8 @@
     "dev": "vite",
     "build": "tsc && vite build",
     "preview": "vite preview",
+    "site": "vite build --config vite.site.config.ts",
+    "site:preview": "vite preview --config vite.site.config.ts --port 4180",
     "tauri": "tauri",
     "test": "vitest run",
     "locales": "vitest run --config vitest.locales.config.ts"
