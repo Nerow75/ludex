@@ -10,7 +10,7 @@ use crate::i18n::{self, Lang, Language};
 use crate::library::{Platform, ScanResult};
 use crate::store::{Accent, Settings, Theme};
 use crate::{AppState, blocking, lock, quick, refresh_tray, save_and_rescan, saves_root, update_settings, wait_scan};
-use serde::Serialize;
+use serde::{Deserialize, Serialize};
 use tauri::{AppHandle, Emitter, Manager, Runtime};
 
 /// Événement `settings-changed` : réglages complets, après tout changement.
@@ -73,6 +73,8 @@ pub struct SettingsInfo {
     text_size: crate::accessibility::TextSize,
     motion: crate::accessibility::Motion,
     editions: Option<crate::editions::Editions>,
+    watch_giveaways: bool,
+    watch_prices: bool,
 }
 
 fn active_theme(s: &Settings) -> Option<crate::custom_theme::CustomTheme> {
@@ -114,6 +116,8 @@ fn info<R: Runtime>(app: &AppHandle<R>) -> Result<SettingsInfo, String> {
         couch_fullscreen: s.couch_fullscreen,
         text_size: s.text_size,
         motion: s.motion,
+        watch_giveaways: s.watch_giveaways,
+        watch_prices: s.watch_prices,
     })
 }
 
@@ -279,6 +283,31 @@ pub fn set_launch_screen(app: AppHandle, value: bool) -> Result<SettingsInfo, St
 #[tauri::command]
 pub fn set_notification(app: AppHandle, kind: crate::notify::Kind, value: bool) -> Result<SettingsInfo, String> {
     update_settings(&app, |s| s.notifications.set(kind, value));
+    publish(&app)
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub enum StoreWatch {
+    Giveaways,
+    Prices,
+}
+
+#[tauri::command]
+pub fn set_store_watch(app: AppHandle, kind: StoreWatch, value: bool) -> Result<SettingsInfo, String> {
+    update_settings(&app, |s| match kind {
+        StoreWatch::Giveaways => s.watch_giveaways = value,
+        StoreWatch::Prices => s.watch_prices = value,
+    });
+    if value {
+        match kind {
+            StoreWatch::Giveaways => {
+                crate::epic_free::resolve(app.clone());
+                crate::giveaways::resolve(app.clone());
+            }
+            StoreWatch::Prices => crate::wishlist::resolve(app.clone()),
+        }
+    }
     publish(&app)
 }
 
@@ -453,6 +482,8 @@ mod tests {
             couch_fullscreen: true,
             text_size: crate::accessibility::TextSize::P130,
             motion: crate::accessibility::Motion::Reduced,
+            watch_giveaways: true,
+            watch_prices: false,
             editions: None,
         };
         let text = serde_json::to_string(&info).unwrap();

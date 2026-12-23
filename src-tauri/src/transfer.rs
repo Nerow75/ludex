@@ -976,7 +976,7 @@ mod tests {
             appid: 1426210,
             title: "It Takes Two".into(),
             added: 1_700_000_000,
-            price: Some(crate::wishlist::Price { currency: "EUR".into(), initial: 3999, now: 799, discount: 80 }),
+            price: Some(crate::wishlist::Price { currency: "EUR".into(), initial: 3999, now: 799, discount: 80, until: None }),
         });
         d.add_playtime("epic:Sugar", 4200);
         d.launched.insert("epic:Sugar".into(), 100);

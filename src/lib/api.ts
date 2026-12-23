@@ -1245,7 +1245,11 @@ export interface SettingsInfo {
   textSize: TextSize;
   motion: Motion;
   editions: Editions | null;
+  watchGiveaways: boolean;
+  watchPrices: boolean;
 }
+export type StoreWatch = "giveaways" | "prices";
+export const setStoreWatch = (kind: StoreWatch, value: boolean) => invoke<SettingsInfo>("set_store_watch", { kind, value });
 /** Fond du mode canapé : image fixe (par défaut), dérive lente, particules, dégradé qui respire. */
 export type CouchBackdrop = "still" | "drift" | "particles" | "breathe";
 export const COUCH_BACKDROPS: readonly CouchBackdrop[] = ["still", "drift", "particles", "breathe"];
@@ -1329,7 +1333,7 @@ export interface DiagSource {
   /** Applis masquées d'office. */
   tools: string[];
 }
-export type DiagServiceId = "images" | "art" | "details" | "hltb" | "saves" | "requirements" | "news" | "workshop" | "wishlist" | "gog" | "epicfree" | "epic" | "steam" | "retroart";
+export type DiagServiceId = "images" | "art" | "details" | "hltb" | "saves" | "requirements" | "news" | "workshop" | "wishlist" | "gog" | "epicfree" | "epic" | "steam" | "retroart" | "giveaways" | "ggdeals";
 export interface DiagService {
   id: DiagServiceId;
   label: string;
@@ -1570,8 +1574,14 @@ export interface WishPrice {
   currency: string;
   initial: number;
   final: number;
-  /** Remise en %, 0 sans promo. */
+  /** Remise en %, 0 sans promo, 100 pour un jeu offert. */
   discount: number;
+  until?: number;
+}
+export interface WishDeal {
+  price: number;
+  lowest?: number;
+  currency: string;
 }
 /** Jeu de la liste de souhaits. */
 export interface WishItem {
@@ -1591,11 +1601,14 @@ export interface WishItem {
   imageUrl: string;
   /** Id du jeu dans la bibliothèque : « Déjà à toi ». */
   owned: string | null;
+  deal: WishDeal | null;
 }
 export interface Wishlist {
   items: WishItem[];
   /** Dernière relecture complète des prix. */
   checked: number | null;
+  watching: boolean;
+  compared: boolean;
 }
 /** Résultat de la recherche de la boutique Steam. */
 export interface WishHit {
@@ -1649,6 +1662,7 @@ export interface FreeGames {
   checked: number | null;
   /** Une lecture tourne (`epic-free-changed` à la fin). */
   loading: boolean;
+  off: boolean;
 }
 /** Jeux gratuits d'Epic depuis le cache ; relecture en fond si elle est due. */
 export const epicFreeGames = () => invoke<FreeGames>("epic_free_games");
@@ -1659,6 +1673,33 @@ export const onEpicFreeChanged = (handler: (free: FreeGames) => void): Promise<U
 /** Nouvelle fournée (titres), quand aucune notification Windows n'est partie. */
 export const onEpicFreeNew = (handler: (titles: string[]) => void): Promise<UnlistenFn> =>
   listen<string[]>("epic-free-new", (e) => handler(e.payload));
+
+export type GiftShop = "steam" | "gog" | "ubisoft" | "ea" | "battlenet" | "itch" | "drmfree";
+export interface Gift {
+  id: string;
+  title: string;
+  shop: GiftShop;
+  end: number | null;
+  imageUrl: string | null;
+  owned: string | null;
+}
+export interface Giveaways {
+  items: Gift[];
+  checked: number | null;
+  loading: boolean;
+  off: boolean;
+}
+export const giveaways = () => invoke<Giveaways>("giveaways");
+export const openGiveaway = (id: string | null) => invoke<void>("open_giveaway", { id });
+export const onGiveawaysChanged = (handler: (list: Giveaways) => void): Promise<UnlistenFn> => listen<Giveaways>("giveaways-changed", (e) => handler(e.payload));
+export const onGiveawaysNew = (handler: (gifts: Pick<Gift, "title" | "shop">[]) => void): Promise<UnlistenFn> =>
+  listen<Pick<Gift, "title" | "shop">[]>("giveaways-new", (e) => handler(e.payload));
+
+export const ggDealsKey = () => invoke<{ saved: boolean }>("ggdeals_key");
+export const ggDealsKeySave = (key: string) => invoke<{ saved: boolean }>("ggdeals_key_save", { key });
+export const ggDealsKeyRemove = () => invoke<{ saved: boolean }>("ggdeals_key_remove");
+export const ggDealsKeyPage = () => invoke<void>("ggdeals_key_page");
+export const openGgDeals = (appid: number | null) => invoke<void>("open_ggdeals", { appid });
 
 // Compte GOG facultatif (`gog_online`) : connexion par la page de GOG, jeux possédés pas installés,
 // installation par l'installeur hors ligne officiel. Aucun jeton ne vient jusqu'ici ; le front

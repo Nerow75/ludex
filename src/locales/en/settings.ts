@@ -221,7 +221,27 @@ export default {
       update: { label: "New Ludex version", detail: "A Ludex update is ready to install." },
       savesError: { label: "Save backup failed", detail: "The automatic backup after a session failed." },
       sale: { label: "Wishlist sale", detail: "A game on your wishlist goes on sale, prices checked once a day." },
-      freeGames: { label: "Free games on Epic", detail: "New games given away by the Epic Games Store, once a week. When off, the store is only read when you open the Wishlist section." },
+      freeGames: { label: "Games given away", detail: "New games given away by Epic, Steam, GOG and the other major stores. When off, the stores are only read when you open the Wishlist section." },
+    },
+  },
+
+  stores: {
+    title: "Giveaways and sales",
+    note: "No account and no affiliate links. When off, Ludex no longer reads these lists or prices.",
+    giveaways: "Show games given away",
+    giveawaysHelp: "Epic, Steam and, through GamerPower's list, GOG, Ubisoft, itch.io and more.",
+    prices: "Track the prices of my wishlist",
+    pricesHelp: "Steam prices are read once a day, with an alert when a game goes on sale or becomes free.",
+    ggdeals: {
+      on: "GG.deals is on with your key: the best price from official stores shows under each wishlist game.",
+      off: "GG.deals compares prices from the other official stores, with a free key in your name.",
+      add: "Add my key",
+      remove: "Remove key",
+      label: "GG.deals key",
+      placeholder: "Paste your key here",
+      save: "Save",
+      checking: "Checking…",
+      get: "Get a key",
     },
   },
 
@@ -442,6 +462,8 @@ export default {
       wikipedia: { name: "Wikidata and Wikipedia", sent: "Titles and consoles of emulated games, for their description, studio and year." },
       epic: { name: "Epic Games Store (free games)", sent: "Nothing: reads the public list of free games, in French or English, country France." },
       gridDb: { name: "SteamGridDB (optional, with your key)", sent: "Your key (encrypted on this PC) and the game title or searched text, when you open a game's \"Images\" window." },
+      giveaways: { name: "GamerPower (games given away outside Steam and Epic)", sent: "Nothing: reads the public list of games given away." },
+      ggDeals: { name: "GG.deals (optional, with your key)", sent: "Your key (encrypted on this PC) and the Steam numbers of your wishlist games, once a day." },
       images: { name: "Steam, Microsoft Store and Epic images", sent: "The address of each image shown, nothing else." },
       accounts: {
         name: "GOG and Epic Games accounts, Steam Web API key (optional, off by default)",

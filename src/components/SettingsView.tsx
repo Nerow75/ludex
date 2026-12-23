@@ -6,6 +6,7 @@ import { LauncherIcon } from "./LauncherIcon";
 import { AccountsPanel } from "./AccountsPanel";
 import { EmulationPanel } from "./EmulationPanel";
 import { GameFoldersPanel } from "./GameFoldersPanel";
+import { GgDealsKey } from "./GgDealsKey";
 import {
   ACCENT_LABEL,
   ACCENTS,
@@ -39,6 +40,7 @@ import {
   setQuickShortcut,
   setSourceEnabled,
   setCustomTheme,
+  setStoreWatch,
   setTheme,
   settings as getSettings,
   showAllHidden,
@@ -109,7 +111,7 @@ const SETTINGS_PAGES: readonly { id: SettingsPage; icon: () => ReactNode }[] = [
 const DEFAULT_SHORTCUT = "Alt+Space";
 const NO_GAMES: readonly Game[] = [];
 /** Services en ligne listés dans « À propos », dans cet ordre (textes dans `settings.about.services`). */
-const ABOUT_SERVICES = ["updates", "steam", "store", "hltb", "saves", "retro", "retroInfo", "wikipedia", "epic", "gridDb", "images", "accounts"] as const;
+const ABOUT_SERVICES = ["updates", "steam", "store", "hltb", "saves", "retro", "retroInfo", "wikipedia", "epic", "giveaways", "ggDeals", "gridDb", "images", "accounts"] as const;
 const MODIFIER_CODES = new Set(["ControlLeft", "ControlRight", "AltLeft", "AltRight", "ShiftLeft", "ShiftRight", "MetaLeft", "MetaRight", "OSLeft", "OSRight"]);
 
 /** Modificateurs tenus, pour l'aperçu pendant la saisie. */
@@ -735,6 +737,24 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, upd
                 onChange={(v) => toggle({ discordHideName: v }, () => setDiscordHideName(v))}
               />
             )}
+          </section>
+
+          <section className="set__group" aria-labelledby="set-stores" hidden={page !== "accounts"}>
+            <h3 id="set-stores">{tx.stores.title}</h3>
+            <p className="set__note">{tx.stores.note}</p>
+            <Switch
+              label={tx.stores.giveaways}
+              detail={tx.stores.giveawaysHelp}
+              checked={info.watchGiveaways}
+              onChange={(v) => toggle({ watchGiveaways: v }, () => setStoreWatch("giveaways", v))}
+            />
+            <Switch
+              label={tx.stores.prices}
+              detail={tx.stores.pricesHelp}
+              checked={info.watchPrices}
+              onChange={(v) => toggle({ watchPrices: v }, () => setStoreWatch("prices", v))}
+            />
+            {page === "accounts" && info.watchPrices && <div className="set__row set__row--stack"><GgDealsKey /></div>}
           </section>
 
           {page === "accounts" && <AccountsPanel onToast={(title) => onToast({ title })} />}

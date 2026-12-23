@@ -14,8 +14,8 @@
 //! - Cache `epic-free-cache.json` (dossier de données) : offres vérifiées, date de lecture, langue,
 //!   dernière fournée signalée. Relu au plus toutes les 6 h, ou 30 min après la fin d'une offre ou
 //!   le début d'une offre à venir. En fond (après un scan, puis toutes les heures) seulement si la
-//!   notification « Jeux gratuits sur Epic » est active ; à l'ouverture de la section Souhaits
-//!   sinon.
+//!   notification des jeux gratuits est active ; à l'ouverture de la section Souhaits sinon. Rien
+//!   n'est lu si l'utilisateur a coupé les jeux offerts (`watch_giveaways`).
 //! - Images : seulement `https://cdn1.epicgames.com/<offer|spt-assets|…>/…` ou
 //!   `https://cdn2.unrealengine.com/<fichier>`, sans requête ni `..` ; réduction du CDN ajoutée par
 //!   Ludex (`?h=270&quality=medium&resize=1&w=480`, ~30 Ko).
@@ -388,6 +388,7 @@ pub struct FreeGames {
     pub checked: Option<u64>,
     /// Une lecture tourne.
     pub loading: bool,
+    pub off: bool,
 }
 
 pub fn view(cache: &Cache, games: &[Game], now: u64, loading: bool) -> FreeGames {
@@ -406,7 +407,7 @@ pub fn view(cache: &Cache, games: &[Game], now: u64, loading: bool) -> FreeGames
         })
         .collect();
     items.sort_by(|a, b| b.current.cmp(&a.current).then(if a.current { a.end.cmp(&b.end) } else { a.start.cmp(&b.start) }).then(a.title.cmp(&b.title)));
-    FreeGames { items, checked: (cache.checked > 0).then_some(cache.checked), loading }
+    FreeGames { items, checked: (cache.checked > 0).then_some(cache.checked), loading, off: false }
 }
 
 /// Fin de la gratuité en toutes lettres, date locale : « 26 novembre », « November 26 ».
@@ -453,17 +454,24 @@ impl State {
     }
 }
 
-fn games_of<R: Runtime>(app: &AppHandle<R>) -> Vec<Game> {
+pub fn games_of<R: Runtime>(app: &AppHandle<R>) -> Vec<Game> {
     app.try_state::<crate::AppState>().and_then(|s| lock(&s.games).ok().map(|g| g.clone())).unwrap_or_default()
 }
 
 fn current_view<R: Runtime>(app: &AppHandle<R>, state: &State) -> Result<FreeGames, String> {
+    if !watched(app) {
+        return Ok(FreeGames { items: Vec::new(), checked: None, loading: false, off: true });
+    }
     let games = games_of(app);
     let cache = lock(&state.cache)?;
     Ok(view(&cache, &games, now(), state.busy.load(Ordering::SeqCst)))
 }
 
-fn notifications_on<R: Runtime>(app: &AppHandle<R>) -> bool {
+pub fn watched<R: Runtime>(app: &AppHandle<R>) -> bool {
+    app.try_state::<crate::AppState>().is_some_and(|s| lock(&s.data).is_ok_and(|d| d.settings.watch_giveaways))
+}
+
+pub fn notifications_on<R: Runtime>(app: &AppHandle<R>) -> bool {
     app.try_state::<crate::AppState>().is_some_and(|s| lock(&s.data).is_ok_and(|d| d.settings.notifications.free_games))
 }
 
@@ -517,6 +525,7 @@ pub fn start(app: AppHandle) {
         loop {
             std::thread::sleep(TICK);
             resolve(app.clone());
+            crate::giveaways::resolve(app.clone());
         }
     });
 }
@@ -530,7 +539,7 @@ pub fn resolve(app: AppHandle) {
 
 /// Relit les offres si c'est dû, dans un fil.
 fn refresh(app: &AppHandle) {
-    let Some(state) = app.try_state::<State>() else { return };
+    let Some(state) = app.try_state::<State>().filter(|_| watched(app)) else { return };
     let due = lock(&state.cache).is_ok_and(|c| c.due(now(), locale()));
     if !due || state.busy.swap(true, Ordering::SeqCst) {
         return;
@@ -569,7 +578,7 @@ fn read(state: &State) {
 /// Nouvelle fournée : notification Windows, sinon toast de l'appli (fenêtre à l'écran), sinon en
 /// attente du retour sur la fenêtre. Rien si la notification est coupée.
 fn announce(app: &AppHandle, state: &State) {
-    if !notifications_on(app) {
+    if !notifications_on(app) || !watched(app) {
         return;
     }
     let games = games_of(app);

@@ -223,7 +223,27 @@ export default {
       update: { label: "Nouvelle version de Ludex", detail: "Une mise à jour de Ludex est prête à installer." },
       savesError: { label: "Copie des sauvegardes ratée", detail: "La copie automatique de fin de partie a échoué." },
       sale: { label: "Promo d'un souhait", detail: "Un jeu de ta liste de souhaits passe en promo, prix relus une fois par jour." },
-      freeGames: { label: "Jeux gratuits sur Epic", detail: "Nouveaux jeux offerts par l'Epic Games Store, une fois par semaine. Coupée, la boutique n'est lue qu'à l'ouverture de la section Souhaits." },
+      freeGames: { label: "Jeux offerts", detail: "Nouveaux jeux offerts par Epic, Steam, GOG et les autres grandes boutiques. Coupée, les boutiques ne sont lues qu'à l'ouverture de la section Souhaits." },
+    },
+  },
+
+  stores: {
+    title: "Jeux offerts et promos",
+    note: "Sans compte et sans lien d'affiliation. Coupé, Ludex ne lit plus ces listes ni ces prix.",
+    giveaways: "Montrer les jeux offerts",
+    giveawaysHelp: "Epic, Steam et, par la liste de GamerPower, GOG, Ubisoft, itch.io et d'autres.",
+    prices: "Suivre les prix de mes souhaits",
+    pricesHelp: "Prix Steam relus une fois par jour, avec une alerte quand un jeu passe en promo ou devient gratuit.",
+    ggdeals: {
+      on: "GG.deals est activé avec ta clé : le meilleur prix des boutiques officielles s'affiche sous chaque souhait.",
+      off: "GG.deals compare les prix des autres boutiques officielles, avec une clé gratuite à ton nom.",
+      add: "Ajouter ma clé",
+      remove: "Retirer la clé",
+      label: "Clé GG.deals",
+      placeholder: "Colle ta clé ici",
+      save: "Enregistrer",
+      checking: "Vérification…",
+      get: "Obtenir une clé",
     },
   },
 
@@ -444,6 +464,8 @@ export default {
       wikipedia: { name: "Wikidata et Wikipédia", sent: "Titres et consoles des jeux d'émulateur, pour leur description, leur studio et leur année." },
       epic: { name: "Boutique Epic Games (jeux gratuits)", sent: "Rien : lecture de la liste publique des jeux offerts, en français ou en anglais, pays France." },
       gridDb: { name: "SteamGridDB (facultatif, avec ta clé)", sent: "Ta clé (chiffrée sur ce PC) et le titre du jeu ou le texte cherché, quand tu ouvres la fenêtre « Images » d'un jeu." },
+      giveaways: { name: "GamerPower (jeux offerts hors Steam et Epic)", sent: "Rien : lecture de la liste publique des jeux offerts." },
+      ggDeals: { name: "GG.deals (facultatif, avec ta clé)", sent: "Ta clé (chiffrée sur ce PC) et les numéros Steam des jeux de ta liste de souhaits, une fois par jour." },
       images: { name: "Images de Steam, du Microsoft Store et d'Epic", sent: "Adresse de chaque image affichée, rien d'autre." },
       accounts: {
         name: "Comptes GOG et Epic Games, clé Web API Steam (facultatifs, coupés par défaut)",

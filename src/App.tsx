@@ -35,6 +35,7 @@ import {
   onNotificationOpen,
   onWishlistSale,
   onEpicFreeNew,
+  onGiveawaysNew,
   onGameSession,
   onLibraryChanged,
   onUpdateAvailable,
@@ -88,6 +89,7 @@ import {
 import { newsToast } from "./lib/news";
 import { saleToast } from "./lib/wishlist";
 import { freeToast } from "./lib/freeGames";
+import { giftToast } from "./lib/giveaways";
 import { ambientFromImage, titleColor } from "./lib/color";
 import { useGamepad, type PadAction } from "./lib/gamepad";
 import { COUCH_KEY, COUCH_VALUES, couchPadAction, type CouchAction } from "./lib/couch";
@@ -1240,6 +1242,14 @@ export default function App() {
     const unlisten = onEpicFreeNew((titles) => {
       const free = freeToast(titles);
       if (free) showToast({ ...free, action: { label: t.app.toast.see, run: () => live.current.goTo("wishlist") } }, 8000);
+    });
+    return () => void unlisten.then((stop) => stop()).catch(() => {});
+  }, [showToast]);
+
+  useEffect(() => {
+    const unlisten = onGiveawaysNew((gifts) => {
+      const toast = giftToast(gifts);
+      if (toast) showToast({ ...toast, action: { label: t.app.toast.see, run: () => live.current.goTo("wishlist") } }, 8000);
     });
     return () => void unlisten.then((stop) => stop()).catch(() => {});
   }, [showToast]);

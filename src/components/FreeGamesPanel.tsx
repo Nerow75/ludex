@@ -5,10 +5,22 @@ import { t } from "../lib/i18n";
 import type { SectionContext } from "../lib/sections";
 
 /** Vignette d'Epic ; cadre vide si elle ne se charge pas. */
-function Thumb({ url }: { url: string | null }) {
+export function OfferImage({ url }: { url: string | null }) {
   const [failed, setFailed] = useState(false);
   if (!url || failed) return <span className="freebie__img" aria-hidden="true" />;
   return <img className="freebie__img" src={url} alt="" loading="lazy" decoding="async" onError={() => setFailed(true)} />;
+}
+
+export function OfferOwned({ id, ctx }: { id: string | null; ctx: SectionContext }) {
+  if (!id) return null;
+  const game = ctx.games.find((g) => g.id === id);
+  const w = t.library.wishlist;
+  if (!game) return <span className="wish__owned">{w.owned}</span>;
+  return (
+    <button type="button" className="wish__owned is-link" data-nav onClick={() => ctx.openGame(game)} aria-label={w.ownedOpen(game.title)}>
+      {w.owned}
+    </button>
+  );
 }
 
 /**
@@ -38,7 +50,7 @@ export function FreeGamesPanel({ ctx }: { ctx: SectionContext }) {
   const open = (offer: FreeOffer) => {
     openEpicFree(offer.id).catch((err) => setError(String(err)));
   };
-  if (!free || (items.length === 0 && !free.loading && !error && free.checked)) return null;
+  if (!free || free.off || (items.length === 0 && !free.loading && !error && free.checked)) return null;
 
   return (
     <section className="freebies" aria-labelledby="freebies-title">
@@ -56,33 +68,23 @@ export function FreeGamesPanel({ ctx }: { ctx: SectionContext }) {
       )}
       {items.length > 0 && (
         <ul className="freebies__list">
-          {items.map((o) => {
-            const game = o.owned ? ctx.games.find((g) => g.id === o.owned) : undefined;
-            return (
-              <li key={`${o.id}-${o.start}`} className={o.current ? "freebie is-now" : "freebie"}>
-                <span className="sr-only">{offerLabel(o)}</span>
-                <Thumb url={o.imageUrl} />
-                <span className="freebie__badge" aria-hidden="true">{o.current ? f.now : f.soon}</span>
-                <div className="freebie__text" aria-hidden="true">
-                  <span className="wish__title">{o.title}</span>
-                  <span className="wish__meta">{offerMeta(o)}</span>
-                </div>
-                <div className="freebie__actions">
-                  {o.owned &&
-                    (game ? (
-                      <button type="button" className="wish__owned is-link" data-nav onClick={() => ctx.openGame(game)} aria-label={t.library.wishlist.ownedOpen(game.title)}>
-                        {t.library.wishlist.owned}
-                      </button>
-                    ) : (
-                      <span className="wish__owned">{t.library.wishlist.owned}</span>
-                    ))}
-                  <button type="button" className="btn-ghost" data-nav onClick={() => open(o)} aria-label={f.openLabel(o.title)}>
-                    {f.open}
-                  </button>
-                </div>
-              </li>
-            );
-          })}
+          {items.map((o) => (
+            <li key={`${o.id}-${o.start}`} className={o.current ? "freebie is-now" : "freebie"}>
+              <span className="sr-only">{offerLabel(o)}</span>
+              <OfferImage url={o.imageUrl} />
+              <span className="freebie__badge" aria-hidden="true">{o.current ? f.now : f.soon}</span>
+              <div className="freebie__text" aria-hidden="true">
+                <span className="wish__title">{o.title}</span>
+                <span className="wish__meta">{offerMeta(o)}</span>
+              </div>
+              <div className="freebie__actions">
+                <OfferOwned id={o.owned} ctx={ctx} />
+                <button type="button" className="btn-ghost" data-nav onClick={() => open(o)} aria-label={f.openLabel(o.title)}>
+                  {f.open}
+                </button>
+              </div>
+            </li>
+          ))}
         </ul>
       )}
     </section>

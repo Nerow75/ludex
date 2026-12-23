@@ -1,0 +1,133 @@
+{
+ "response": {
+  "metadata": {
+   "total_matching_records": 5,
+   "start": 0,
+   "count": 5
+  },
+  "ids": [
+   {
+    "appid": 222621
+   },
+   {
+    "appid": 844890
+   },
+   {
+    "appid": 5557680
+   },
+   {
+    "appid": 4680240
+   },
+   {
+    "appid": 24010
+   }
+  ],
+  "store_items": [
+   {
+    "item_type": 0,
+    "id": 222621,
+    "success": 1,
+    "visible": true,
+    "name": "The Holiday Express",
+    "appid": 222621,
+    "type": 4,
+    "is_free": true,
+    "best_purchase_option": {
+     "packageid": 1998885,
+     "purchase_option_name": "Train Simulator: The Holiday Express Limited Free Promotional Package - Dec 2026",
+     "final_price_in_cents": "0",
+     "original_price_in_cents": "699",
+     "discount_pct": 100,
+     "is_free_to_keep": true,
+     "lowest_recent_price_in_cents": "699",
+     "free_to_keep_ends": 1799085600
+    }
+   },
+   {
+    "item_type": 0,
+    "id": 844890,
+    "success": 1,
+    "visible": true,
+    "name": "World of Warships — Pack de démarrage : Ishizuchi",
+    "appid": 844890,
+    "type": 4,
+    "is_free": true,
+    "best_purchase_option": {
+     "packageid": 1919031,
+     "purchase_option_name": "World of Warships — Starter Pack: Ishizuchi Limited Free Promotional Package - Dec 2026",
+     "final_price_in_cents": "0",
+     "original_price_in_cents": "2178",
+     "discount_pct": 100,
+     "is_free_to_keep": true,
+     "lowest_recent_price_in_cents": "217",
+     "free_to_keep_ends": 1798221600
+    }
+   },
+   {
+    "item_type": 0,
+    "id": 5557680,
+    "success": 1,
+    "visible": true,
+    "name": "Avatar Legends: The Fighting Game - Tagah Character Pack",
+    "appid": 5557680,
+    "type": 4,
+    "is_free": true,
+    "best_purchase_option": {
+     "packageid": 1999404,
+     "purchase_option_name": "Avatar Legends: The Fighting Game - Tagah Character Pack Limited Free Promotional Package - Dec 2026",
+     "final_price_in_cents": "0",
+     "original_price_in_cents": "699",
+     "discount_pct": 100,
+     "is_free_to_keep": true,
+     "lowest_recent_price_in_cents": "699",
+     "free_to_keep_ends": 1798477200
+    }
+   },
+   {
+    "item_type": 0,
+    "id": 4680240,
+    "success": 1,
+    "visible": true,
+    "name": "Train Sim World® 7: Metrolink Holiday Train Pack",
+    "appid": 4680240,
+    "type": 4,
+    "is_free": true,
+    "best_purchase_option": {
+     "packageid": 1946142,
+     "purchase_option_name": "Train Sim World® 7: Metrolink Holiday Train Pack Limited Free Promotional Package - Dec 2026",
+     "final_price_in_cents": "0",
+     "original_price_in_cents": "599",
+     "discount_pct": 100,
+     "is_free_to_keep": true,
+     "lowest_recent_price_in_cents": "299",
+     "free_to_keep_ends": 1799085600
+    }
+   },
+   {
+    "item_type": 0,
+    "id": 24010,
+    "success": 1,
+    "visible": true,
+    "name": "Train Simulator Classic",
+    "appid": 24010,
+    "type": 0,
+    "is_free": true,
+    "best_purchase_option": {
+     "packageid": 1300437,
+     "purchase_option_name": "Train Simulator Classic",
+     "final_price_in_cents": "599",
+     "original_price_in_cents": "2999",
+     "discount_pct": 80,
+     "active_discounts": [
+      {
+       "discount_amount": "2400",
+       "discount_description": "#discount_desc_preset_special",
+       "discount_end_date": 1799085600
+      }
+     ],
+     "lowest_recent_price_in_cents": "599"
+    }
+   }
+  ]
+ }
+}

@@ -175,6 +175,17 @@ export default {
     salesTitle: (n: number) => `${n} jeux de ta liste en promo`,
     saleItem: (title: string, discount: number) => `${title} -${discount} %`,
     salesMore: (n: number) => ` et ${n} autre${s(n)}`,
+    free: "Offert",
+    freeUntil: (date: string) => `Offert jusqu'au ${date}`,
+    saleUntil: (date: string) => `Promo jusqu'au ${date}`,
+    freeTitle: (title: string) => `Offert sur Steam : ${title}`,
+    freeDetail: "À récupérer dans Steam.",
+    deal: (price: string) => `Meilleur prix officiel : ${price}`,
+    dealLowest: (price: string) => `plus bas historique ${price}`,
+    dealOpen: (title: string) => `Voir les prix de ${title} sur GG.deals`,
+    dealSource: "Prix comparés par GG.deals",
+    unwatched: "Suivi des prix coupé.",
+    settings: "Ouvrir les réglages",
   },
 
   /** Jeux gratuits d'Epic, en tête de la section Souhaits (`FreeGames`, `freeGames.ts`). */
@@ -194,6 +205,22 @@ export default {
     toastMany: (n: number) => `${frNum(n)} jeux gratuits sur Epic`,
     toastDetail: "À récupérer dans la section Souhaits.",
     ownedLabel: "déjà à toi",
+  },
+
+  giveaways: {
+    title: "Offerts sur les autres boutiques",
+    help: "Jeux payants offerts en ce moment, à garder. Ludex ne récupère rien à ta place.",
+    loading: "Lecture des jeux offerts…",
+    unreachable: "Aucune réponse pour l'instant. Nouvel essai plus tard.",
+    drmFree: "Sans DRM",
+    noEnd: "Date de fin inconnue",
+    open: "Voir l'offre",
+    openLabel: (title: string, shop: string) => `Voir l'offre de ${title}, ${shop}`,
+    source: "Hors Steam, liste tenue par GamerPower",
+    more: (n: number) => `Voir ${n > 1 ? `les ${frNum(n)} autres` : "l'autre"}`,
+    less: "Réduire",
+    toastOne: (title: string, shop: string) => `Offert sur ${shop} : ${title}`,
+    toastMany: (n: number) => `${frNum(n)} jeux offerts`,
   },
 
   gog: {

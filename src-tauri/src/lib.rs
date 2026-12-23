@@ -17,6 +17,8 @@ mod daily_copy;
 mod deeplink;
 mod diagnostic;
 mod epic_free;
+mod ggdeals;
+mod giveaways;
 mod discord;
 mod drives;
 mod epic_online;
@@ -1566,6 +1568,7 @@ fn after_scan(app: &tauri::AppHandle, state: &AppState) {
     resolve_news(app.clone());
     wishlist::resolve(app.clone());
     epic_free::resolve(app.clone());
+    giveaways::resolve(app.clone());
     gog_achievements::resolve(app.clone());
     refresh_tray(app, false);
     check_disks(app);
@@ -3108,6 +3111,7 @@ pub fn run() {
             // Jeux gratuits d'Epic : état à part (cache, fournée en attente), vérification horaire.
             app.manage(epic_free::State::load(&dir));
             epic_free::start(app.handle().clone());
+            app.manage(giveaways::State::load(&dir));
             app.manage(player_card::State::load(&dir));
             app.manage(AppState {
                 games: Mutex::default(),
@@ -3190,6 +3194,7 @@ pub fn run() {
             app.manage(steam_owned::SteamOwned::new(&app.state::<AppState>().data_dir));
             gog_achievements::init(&app.state::<AppState>().data_dir);
             steamgriddb::init(&app.state::<AppState>().data_dir);
+            ggdeals::init(&app.state::<AppState>().data_dir);
             achievement_guides::init(&app.state::<AppState>().data_dir);
             achievement_lists::init(&app.state::<AppState>().data_dir);
             // Déplacement de jeux : dossiers de travail restés d'un lancement précédent supprimés.
@@ -3254,6 +3259,7 @@ pub fn run() {
                     flush_news(window.app_handle());
                     wishlist::flush(window.app_handle());
                     epic_free::flush(window.app_handle());
+                    giveaways::flush(window.app_handle());
                 }
                 if window.app_handle().try_state::<AppState>().is_some_and(|s| is_stale(&s)) {
                     let app = window.app_handle().clone();
@@ -3344,6 +3350,14 @@ pub fn run() {
             open_wiki_page,
             epic_free::epic_free_games,
             epic_free::open_epic_free,
+            giveaways::giveaways,
+            giveaways::open_giveaway,
+            ggdeals::ggdeals_key,
+            ggdeals::ggdeals_key_save,
+            ggdeals::ggdeals_key_remove,
+            ggdeals::ggdeals_key_page,
+            ggdeals::open_ggdeals,
+            settings::set_store_watch,
             showcase,
             storage,
             uninstall_game,

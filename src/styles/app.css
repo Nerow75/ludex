@@ -1352,6 +1352,13 @@ kbd {
 .freebie__badge { position: absolute; top: var(--lx-space-2); left: var(--lx-space-2); padding: var(--lx-space-half) var(--lx-space-2); border-radius: var(--lx-radius-inner); font-size: var(--lx-fs-xs); font-weight: var(--lx-weight-strong); color: var(--lx-on-art); background: var(--lx-art-badge); }
 .freebie.is-now .freebie__badge { color: var(--lx-on-accent); background: var(--lx-accent); }
 .freebie__text { min-width: 0; display: flex; flex-direction: column; gap: var(--lx-space-1); }
+.freebies__foot { display: flex; align-items: center; gap: var(--lx-space-3); flex-wrap: wrap; }
+.wish__source, .wish__deal { padding: 0; border: 0; background: none; font-size: var(--lx-fs-s); text-align: left; cursor: pointer; }
+.wish__source { color: var(--lx-accent-text); }
+.wish__source:hover, .wish__deal:hover { text-decoration: underline; }
+.wishes__note .wish__source { margin-left: var(--lx-space-2); }
+.wish__deal { align-self: flex-start; color: var(--lx-text-3); font-variant-numeric: tabular-nums; }
+.wish__deal.is-cheaper { color: var(--lx-accent-text); font-weight: var(--lx-weight-medium); }
 .freebie__actions { margin-top: auto; display: flex; align-items: center; gap: var(--lx-space-2); flex-wrap: wrap; }
 
 /* ---------- Pas installés ---------- */

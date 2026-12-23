@@ -322,6 +322,18 @@ pub fn sale_note(sales: &[crate::wishlist::Sale]) -> Option<Note> {
             tr!("{} jeux de ta liste en promo", "{} wishlist games on sale", sales.len()),
             format!("{}{more}.", list.join(", ")),
         )
+    } else if first.price.now == 0 {
+        let body = match first.price.until.map(crate::epic_free::until_text) {
+            Some(until) => tr!("À récupérer jusqu'au {until}.", "Claim it until {until}."),
+            None => tr!("À récupérer dans Steam.", "Claim it in Steam."),
+        };
+        (format!("sale:{}:offert", first.appid), tr!("Offert sur Steam : {}", "Free on Steam: {}", first.title), body)
+    } else if let Some(until) = first.price.until.map(crate::epic_free::until_text) {
+        (
+            format!("sale:{}", first.appid),
+            tr!("{} en promo : -{}\u{a0}%", "{} on sale: -{}%", first.title, first.price.discount),
+            tr!("{} au lieu de {}, jusqu'au {until}.", "{} instead of {}, until {until}.", money(first.price.now, first), money(first.price.initial, first)),
+        )
     } else {
         (
             format!("sale:{}", first.appid),
@@ -354,6 +366,28 @@ pub fn free_games_note(games: &[crate::epic_free::Offer], until: &str) -> Option
             tr!("Gratuit sur Epic : {}", "Free on Epic: {}", first.title),
             tr!("À récupérer jusqu'au {until}.", "Claim it until {until}."),
         )
+    };
+    Some(Note { kind: Kind::FreeGames, key: format!("freeGames:{}", ids.join(",")), title, body, target: Target::Wishlist })
+}
+
+pub fn gifts_note(gifts: &[crate::giveaways::Gift]) -> Option<Note> {
+    let first = gifts.first()?;
+    let mut ids: Vec<&str> = gifts.iter().map(|g| g.id.as_str()).collect();
+    ids.sort_unstable();
+    let (title, body) = if gifts.len() > 1 {
+        let names: Vec<&str> = gifts.iter().take(3).map(|g| g.title.as_str()).collect();
+        let more = match gifts.len() {
+            n if n > 4 => tr!(" et {} autres", " and {} more", n - 3),
+            4 => tr!(" et 1 autre", " and 1 more"),
+            _ => String::new(),
+        };
+        (tr!("{} jeux offerts", "{} games given away", gifts.len()), format!("{}{more}.", names.join(", ")))
+    } else {
+        let body = match first.end.map(crate::epic_free::until_text) {
+            Some(until) => tr!("À récupérer jusqu'au {until}.", "Claim it until {until}."),
+            None => tr!("À récupérer sans tarder.", "Claim it soon."),
+        };
+        (tr!("Offert sur {} : {}", "Free on {}: {}", first.shop.label(), first.title), body)
     };
     Some(Note { kind: Kind::FreeGames, key: format!("freeGames:{}", ids.join(",")), title, body, target: Target::Wishlist })
 }
@@ -812,12 +846,18 @@ mod tests {
         let sale = |appid: u32, title: &str, discount: u8| Sale {
             appid,
             title: title.into(),
-            price: Price { currency: "EUR".into(), initial: 3999, now: 799, discount },
+            price: Price { currency: "EUR".into(), initial: 3999, now: 799, discount, until: None },
         };
         let one = sale_note(&[sale(1426210, "It Takes Two", 80)]).unwrap();
         assert_eq!(one.title, "It Takes Two en promo : -80\u{a0}%");
         assert_eq!(one.body, "7,99\u{a0}€ au lieu de 39,99\u{a0}€.");
         assert_eq!((one.key.as_str(), &one.target), ("sale:1426210", &Target::Wishlist));
+        let mut dated = sale(1426210, "It Takes Two", 80);
+        dated.price.until = Some(1_799_085_600);
+        assert_eq!(sale_note(std::slice::from_ref(&dated)).unwrap().body, "7,99\u{a0}€ au lieu de 39,99\u{a0}€, jusqu'au 4 janvier.");
+        dated.price = Price { now: 0, discount: 100, ..dated.price };
+        let free = sale_note(&[dated]).unwrap();
+        assert_eq!((free.title.as_str(), free.body.as_str()), ("Offert sur Steam : It Takes Two", "À récupérer jusqu'au 4 janvier."));
         let many = sale_note(&[sale(1, "A", 10), sale(2, "B", 20), sale(3, "C", 30), sale(4, "D", 40)]).unwrap();
         assert_eq!(many.title, "4 jeux de ta liste en promo");
         assert_eq!(many.body, "A -10\u{a0}%, B -20\u{a0}%, C -30\u{a0}% et 1 autre.");
