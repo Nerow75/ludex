@@ -21,8 +21,7 @@ import { reducedMotion } from "../lib/accessibility";
 import { formatNumber, t, useLang } from "../lib/i18n";
 import { cleanName, sameProfile } from "../lib/profile";
 import { applyAccent, applyTheme, hasOwnAccent } from "../lib/theme";
-import { fillWall, foundSoFar, scanSettled, shownCovers, stepAfter, STEPS, summarize, wallGames, type WelcomeStep } from "../lib/welcome";
-import { Cover } from "./Cover";
+import { fillWall, foundSoFar, keepPlaces, scanSettled, shownCovers, stepAfter, STEPS, summarize, wallGames, type WelcomeStep } from "../lib/welcome";
 import { CheckIcon, EyeOffIcon, LudexMark, SearchIcon, SlidersIcon } from "./Icons";
 import { LauncherIcon } from "./LauncherIcon";
 import { Avatar, ProfileForm } from "./ProfileForm";
@@ -46,6 +45,17 @@ const LEAVE_MS = 160;
 const TICK_MS = 260;
 
 type Phase = "ask" | "looking" | "done";
+
+function WallCard({ title, url }: { title: string; url: string | null }) {
+  const [failed, setFailed] = useState<string | null>(null);
+  const [loaded, setLoaded] = useState<string | null>(null);
+  return (
+    <div className="welcome__card">
+      <span>{title}</span>
+      {url && failed !== url && <img key={url} className={loaded === url ? "is-loaded" : ""} src={url} alt="" draggable={false} onLoad={() => setLoaded(url)} onError={() => setFailed(url)} />}
+    </div>
+  );
+}
 
 export default function WelcomeScreen({ scan, info, profile, start, scanning, scanError, onProfile, onSearch, onDone, onAdd, onShowHidden }: Props) {
   const language = useLang();
@@ -126,11 +136,22 @@ export default function WelcomeScreen({ scan, info, profile, start, scanning, sc
 
   const fresh = phase !== "ask" && scan !== before.current && !scan.waiting;
   const complete = fresh && !scan.partial && !scanning;
-  const visible = useMemo(() => wallGames(fresh ? scan.games : []), [scan, fresh]);
+  const pool = useMemo(
+    () => (fresh ? scan.games : phase === "ask" ? [] : (before.current?.games ?? []).filter((g) => read.includes(g.platform))),
+    [scan, fresh, phase, read],
+  );
+  const ranked = useMemo(() => wallGames(pool), [pool]);
+  const placed = useRef<readonly string[]>([]);
+  const visible = keepPlaces(placed.current, pool, ranked);
   const summary = useMemo(() => summarize(scan), [scan, language]);
   const installed = complete ? summary.found.map((f) => f.platform) : read;
   const progress = { ticks, complete, installed: installed.length, covers: visible.length };
   const settled = scanSettled(progress);
+
+  const posed = phase === "done" ? visible.length : shownCovers(progress);
+  useEffect(() => {
+    placed.current = visible.slice(0, posed).map((g) => g.id);
+  });
 
   useEffect(() => {
     if (phase !== "looking") return;
@@ -148,6 +169,7 @@ export default function WelcomeScreen({ scan, info, profile, start, scanning, sc
 
   const search = () => {
     before.current = scan;
+    placed.current = [];
     setTicks(0);
     setRead([]);
     setReading(null);
@@ -187,9 +209,9 @@ export default function WelcomeScreen({ scan, info, profile, start, scanning, sc
     if (!info.preview) setAccent(accent).catch((e) => setError(String(e)));
   };
 
-  const found = foundSoFar(fresh ? scan.games : [], installed.slice(0, phase === "done" ? undefined : ticks));
+  const found = foundSoFar(pool, installed.slice(0, phase === "done" ? undefined : ticks));
   const total = phase === "done" ? summary.total : found.reduce((n, f) => n + f.count, 0);
-  const slots = fillWall(visible.slice(0, phase === "done" ? undefined : shownCovers(progress)));
+  const slots = fillWall(visible.slice(0, posed));
 
   const facts = [
     summary.empty.length > 0 && w.empty(summary.empty.join(", ")),
@@ -309,7 +331,7 @@ export default function WelcomeScreen({ scan, info, profile, start, scanning, sc
   if (step === "games") {
     stage = (
       <ul className={`welcome__wall is-${phase}`}>
-        {slots.map((game, i) => <li key={i}>{game && <Cover key={game.id} game={game} />}</li>)}
+        {slots.map((game, i) => <li key={i}>{game && <WallCard key={game.id} title={game.title} url={game.coverUrl} />}</li>)}
       </ul>
     );
   }
