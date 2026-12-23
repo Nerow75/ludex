@@ -401,7 +401,7 @@ export default function CouchMode({ games, collections, playing, scanning, actio
       aria-label={t.extras.couch.dialog}
       style={ambient ? ({ ["--lx-ambient" as string]: ambient } as React.CSSProperties) : undefined}
     >
-      <div className={`couch__backdrop${fx.paused ? " is-paused" : ""}`} data-backdrop={fx.kind} aria-hidden>
+      <div className={`couch__backdrop${fx.paused || playing.size > 0 ? " is-paused" : ""}`} data-backdrop={fx.kind} aria-hidden>
         {backdrop.map(({ game: g, n }) => <Art key={n} game={g} className="couch__art" />)}
         <CouchFx kind={fx.kind} />
       </div>

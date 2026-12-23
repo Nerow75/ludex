@@ -254,6 +254,7 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 - **Puce** (`.chip`) : 32 px, filet, rayon s ; cochée `--lx-accent-soft` et contour d'accent ; ambiance en texte d'accent ; `--add` en pointillés.
 - **Pastille de filtre** (`.pill`) : 32 px, × pour retirer.
 - **Liste déroulante** (`.pick`, `.bar__select`, `select`) : 40 px ; liste ouverte en `--lx-elev-2`, option cochée en texte d'accent. Un filtre actif prend `--lx-accent-soft` et un contour d'accent (`.is-on`), chevron fin de 7 px.
+- **Panneau de filtres** (`.fmenu`) : bouton de 40 px avec le nombre de filtres actifs en pastille d'accent, panneau de 680 px au plus en `--lx-surface`, rayon l, `--lx-elev-2`, une rangée de pastilles par critère, pied avec le nombre de jeux. Au-delà de deux listes de filtres côte à côte, utiliser ce panneau.
 - **Interrupteur** (`.switch`, `role=switch`) : 24 px, rayon plein.
 
 - **Carte de thème** (`.tcard`, `ThemeGallery.tsx`) : `role=radio`, miniature de Ludex (`.tmini`) dessinée avec les vrais tokens du thème par `data-theme` et les jaquettes des jeux les plus joués ; choisie : contour du texte et coche.
@@ -264,13 +265,14 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 - **Réglette** (`.slider`) : piste de 4 px remplie à l'accent jusqu'à `--slider-fill`, curseur de 16 px sur `--lx-text` ; curseur gris tant que rien n'est choisi.
 
 ### Cartes et jaquettes
-- **Jaquette** (`.card`, `.cover`) : 2:3, rayon s, contour au survol `--lx-border`, au focus `--lx-focus`, sélection `--lx-ambient`. Jouer apparaît au survol en bas à droite, en `--lx-on-art` sur `--lx-art-deep` dans tous les thèmes : l'image, pas le thème, décide du contraste. Rien d'autre qu'une coupe à 100 % ne se pose sur l'image en bas : l'avancement se lit sous le titre.
+- **Jaquette** (`.card`, `.cover`) : 2:3, rayon s, contour au survol `--lx-border`, au focus `--lx-focus`, sélection `--lx-ambient`. Au repos, rien d'autre qu'une coupe à 100 % ne se pose en bas de l'image : l'avancement se lit sous le titre, avec un petit trophée. Au survol ou au focus (`.card__over`), un fondu `--lx-art-deep` porte deux lignes de texte, Jouer (`--lx-on-art`, texte `--lx-art-deep`, dans tous les thèmes : l'image, pas le thème, décide du contraste) et « ⋯ », qui ouvre le menu du clic droit.
 - **Carte** (`.disk`, `.foot`, `.tonight`, `.strip`, `.perf__card`, `.jday`…) : `--lx-surface`, contour `--lx-card-border`, rayon l, ombre `--lx-card-shadow`.
 
 - **Rangée** (`.shelf`) : jaquettes de 132 px qui défilent en largeur, boutons précédent et suivant de 32 px (`.shelf__moves`) à droite du titre quand tout ne tient pas, éteints au bout. Pas de barre de défilement.
 - **Téléchargement** (`.loads__item`) : carte basse, petite jaquette de 40 px, état et débit, barre de 4 px.
 
 ### Fiche
+- **Chiffre** (`.stat`) : libellé 12 px, valeur 14 px et précision à côté, barre de 3 px en bas quand il y a un but à atteindre (accent, `--lx-perfect` à 100 % des succès). Un chiffre qui a son onglet est un bouton : fond `--lx-surface-2` et chevron au survol.
 - Haut : launcher, logo ou titre, une ligne de méta, Jouer. Colonne de droite de 296 px : ce qu'on change souvent (statut, note, collections), courte, puis des volets repliés (`.fold`) pour le reste. Ce qui se lit (durée de vie, avis) va à gauche dans Aperçu, côte à côte (`.fiche__pair`), pour que les deux colonnes finissent à peu près à la même hauteur. Fenêtre de 901 à 1360 px : les onglets prennent toute la largeur, au-dessus des deux colonnes, pour qu'aucun ne soit caché.
 - **Volet** (`.fold__head`) : titre 14 px, chevron qui tourne, 36 px. **Action** (`.strip__tool`) : ligne de 36 px, icône et texte. Une icône sans texte est réservée à la barre du haut et aux gestes connus (favori, fermer).
 

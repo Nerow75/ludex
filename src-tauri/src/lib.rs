@@ -49,6 +49,7 @@ mod net;
 mod recap;
 mod relocate;
 mod requirements;
+mod rest;
 mod review;
 mod retro;
 mod retro_art;
@@ -1631,7 +1632,7 @@ fn start_watch(app: &tauri::AppHandle) {
     let (handle, live) = (app.clone(), app.clone());
     app.state::<AppState>()
         .watch
-        .get_or_init(|| watch::Watch::spawn(move || auto_rescan(&handle, false), move |p| install_progress(&live, &p)));
+        .get_or_init(|| watch::Watch::spawn(move || !in_game(&handle) && auto_rescan(&handle, false), move |p| install_progress(&live, &p)));
 }
 
 /// Événement `game-install` : progression d'un téléchargement ou d'une mise à jour Steam, relue
@@ -1665,6 +1666,11 @@ fn install_progress(app: &tauri::AppHandle, progress: &watch::Progress) {
         notify_user(app, note);
         check_disks(app);
     }
+}
+
+fn in_game(app: &tauri::AppHandle) -> bool {
+    app.try_state::<AppState>().is_some_and(|s| s.tracker.active().iter().any(|(_, phase)| *phase == Phase::Running))
+        && !matches!(presence(app), notify::Presence::Focused)
 }
 
 fn is_stale(state: &AppState) -> bool {
@@ -2528,8 +2534,10 @@ fn show_main<R: Runtime>(app: &AppHandle<R>) {
         state.hide_pending.store(false, Ordering::SeqCst);
     }
     if let Some(w) = app.get_webview_window(MAIN_WINDOW) {
+        rest::wake(&w);
         let _ = w.unminimize();
         let _ = w.show();
+        rest::sync(app, MAIN_WINDOW);
         let _ = w.set_focus();
     }
 }
@@ -2847,17 +2855,17 @@ fn hide_to_tray<R: Runtime>(window: &tauri::Window<R>, state: &AppState) {
         }
         first
     });
+    let Some(window) = window.app_handle().get_webview_window(window.label()) else { return };
     if !first || window.emit(TRAY_HINT_EVENT, ()).is_err() {
-        let _ = window.hide();
+        rest::hide(&window);
         return;
     }
     state.hide_pending.store(true, Ordering::SeqCst);
-    let window = window.clone();
     std::thread::spawn(move || {
         std::thread::sleep(HINT_DELAY);
         // Fenêtre ré-affichée entre-temps (icône, nouvelle instance) : elle reste visible.
         if window.app_handle().try_state::<AppState>().is_some_and(|s| s.hide_pending.swap(false, Ordering::SeqCst)) {
-            let _ = window.hide();
+            rest::hide(&window);
         }
     });
 }
@@ -3229,20 +3237,21 @@ pub fn run() {
                 open_links(app.handle(), urls.iter().map(|u| u.to_string()).collect());
             }
             // Fenêtre créée cachée : lancé avec Windows, Ludex reste dans la zone de notification.
-            if !std::env::args().any(|a| a == tray::MINIMIZED_ARG) {
+            if std::env::args().any(|a| a == tray::MINIMIZED_ARG) {
+                rest::sync(app.handle(), MAIN_WINDOW);
+            } else {
                 show_main(app.handle());
             }
             Ok(())
         })
         .on_window_event(|window, event| match event {
             // Recherche rapide : cachée dès qu'on clique ailleurs, jamais fermée (Alt+F4 la cache).
-            tauri::WindowEvent::Focused(false) if window.label() == quick::LABEL => {
-                let _ = window.hide();
-            }
+            tauri::WindowEvent::Focused(false) if window.label() == quick::LABEL => quick::hide(window.app_handle()),
             tauri::WindowEvent::CloseRequested { api, .. } if window.label() == quick::LABEL => {
                 api.prevent_close();
-                let _ = window.hide();
+                quick::hide(window.app_handle());
             }
+            tauri::WindowEvent::Resized(_) => rest::sync(window.app_handle(), window.label()),
             tauri::WindowEvent::DragDrop(event) => builds::on_drag(window, window.app_handle(), event),
             // Fenêtre principale fermée pour de bon (« garder dans la zone de notification » coupé) :
             // la recherche rapide, cachée, ne doit pas garder Ludex ouvert.
@@ -3257,6 +3266,7 @@ pub fn run() {
             // Retour sur Ludex : annonces en attente, et après un long moment, relecture des
             // launchers sans surveillance.
             tauri::WindowEvent::Focused(true) => {
+                rest::sync(window.app_handle(), window.label());
                 if window.label() == MAIN_WINDOW {
                     flush_news(window.app_handle());
                     wishlist::flush(window.app_handle());

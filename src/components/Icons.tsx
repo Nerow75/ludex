@@ -35,6 +35,10 @@ export const LudexMark = ({ size = 24, asleep = false }: { size?: number; asleep
   </svg>
 );
 
+export const MoreIcon = () => (
+  <svg {...base} strokeWidth={2.5}><path d="M6 12h.01M12 12h.01M18 12h.01" /></svg>
+);
+
 /** Triangle plein : un glyphe, pas une icône au trait. */
 export const PlayIcon = () => (
   <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden><path d="M4 2.5v11l9-5.5z" /></svg>

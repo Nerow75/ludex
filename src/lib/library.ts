@@ -131,6 +131,9 @@ export function matchesFacets(game: Game, { tag, mood, genre, score }: Facets): 
 
 export const hasFacets = (f: Facets) => f.tag !== null || f.mood !== null || f.genre !== null || f.score !== null;
 
+export const filterCount = (status: StatusFilter, f: Facets) =>
+  [f.tag, f.mood, f.genre, f.score].filter((v) => v !== null).length + (status === "any" ? 0 : 1);
+
 /**
  * Jeux du filtre et des tags ou ambiances choisis. Pendant une recherche, classés par `searchRank`
  * (préfixe du titre, initiales, début d'un mot, sous-chaîne, fautes de frappe, puis studio,

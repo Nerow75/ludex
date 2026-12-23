@@ -103,7 +103,7 @@ export default {
     playtime: "Temps de jeu",
     lastSession: "Dernière session",
     achievements: "Succès",
-    lifespan: "Durée de vie",
+    ofStory: (time: string) => `sur ${time} d'histoire`,
     lifespanTitle: (name: string) => `Histoire, moyenne HowLongToBeat pour « ${name} »`,
     size: "Taille",
     lastUnlocked: (when: string) => `Dernier succès débloqué ${when}`,

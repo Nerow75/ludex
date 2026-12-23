@@ -104,7 +104,7 @@ export default {
     playtime: "Playtime",
     lastSession: "Last session",
     achievements: "Achievements",
-    lifespan: "Time to beat",
+    ofStory: (time: string) => `of a ${time} story`,
     lifespanTitle: (name: string) => `Main story, HowLongToBeat average for "${name}"`,
     size: "Size",
     lastUnlocked: (when: string) => `Last achievement unlocked ${when}`,

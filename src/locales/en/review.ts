@@ -77,7 +77,6 @@ export default {
     imageFailed: "The image could not be created.",
   },
   filter: {
-    label: "Filter by score",
     any: "Score",
     atLeast: (score: string) => `${score} and up`,
     none: "Not rated",
