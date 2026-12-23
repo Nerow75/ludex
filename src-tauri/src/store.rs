@@ -188,9 +188,9 @@ pub struct Settings {
     /// Raccourci clavier global qui ouvre la recherche rapide (`quick.rs`), au format du plugin
     /// (« Alt+Space », « Ctrl+Shift+L »). Vide : désactivé. Modifiable plus tard par un écran Paramètres.
     pub quick_shortcut: String,
-    /// Vrai plein écran permis dans le mode canapé (F11 une fois dedans). Faux par défaut : le mode
+    /// Mode canapé ouvert en vrai plein écran (F11 le quitte et y revient). Faux par défaut : le mode
     /// occupe la fenêtre agrandie, car certains écrans VRR (Samsung Odyssey G9) clignotent dès qu'une
-    /// appli passe en plein écran. Modifiable plus tard par un écran Paramètres.
+    /// appli passe en plein écran. Se change dans les réglages du mode canapé.
     pub couch_fullscreen: bool,
     /// Écran de lancement « cinéma » montré au clic sur Jouer (image du jeu, logo, état de la
     /// partie). Actif par défaut ; coupé, un simple toast comme avant. Préférence de l'utilisateur :

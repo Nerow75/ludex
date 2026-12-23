@@ -1,7 +1,8 @@
-import { useCallback, useEffect, useState } from "react";
-import { backupSaves, gameSaves, onSavesBackup, openSaveCopy, openSaveLocation, restoreSaves, type BackupReason, type GameSaves, type SavesCopy } from "../lib/api";
+import { useState } from "react";
+import { openSaveCopy, openSaveLocation, type BackupReason, type SavesCopy } from "../lib/api";
 import { formatBytes, formatDateTime } from "../lib/format";
 import { live, t } from "../lib/i18n";
+import { useSaves } from "./useSaves";
 
 const REASON: Record<BackupReason, string> = live(() => t.fiche.saves.reason);
 
@@ -13,68 +14,15 @@ interface Props {
   playing?: boolean;
 }
 
-type Message = { text: string; error?: boolean } | null;
-
 /** Sauvegardes d'un jeu : emplacements trouvés, copies, copie manuelle et restauration confirmée. */
 export function SavesPanel({ gameId, playing = false }: Props) {
-  const [saves, setSaves] = useState<GameSaves | null>(null);
-  const [busy, setBusy] = useState(false);
+  const { saves, busy, message, fail, backup, restore: replace } = useSaves(gameId, playing);
   const [confirming, setConfirming] = useState<string | null>(null);
-  const [message, setMessage] = useState<Message>(null);
-
-  const reload = useCallback(() => {
-    let alive = true;
-    gameSaves(gameId)
-      .then((s) => alive && setSaves(s))
-      .catch((e) => alive && setMessage({ text: String(e), error: true }));
-    return () => {
-      alive = false;
-    };
-  }, [gameId]);
-
-  useEffect(() => reload(), [reload, playing]);
-
-  // Copie automatique de fin de partie : liste relue.
-  useEffect(() => {
-    const off = onSavesBackup((e) => {
-      if (e.id === gameId) reload();
-    });
-    return () => {
-      off.then((f) => f());
-    };
-  }, [gameId, reload]);
-
-  const backup = async () => {
-    setBusy(true);
-    setMessage(null);
-    try {
-      const out = await backupSaves(gameId);
-      setMessage({ text: out.unchanged ? t.fiche.saves.unchanged : t.fiche.saves.done(files(out.copy.files), formatBytes(out.copy.size)) });
-      reload();
-    } catch (e) {
-      setMessage({ text: String(e), error: true });
-    } finally {
-      setBusy(false);
-    }
-  };
-
-  const restore = async (copy: SavesCopy) => {
-    setBusy(true);
+  const restore = (copy: SavesCopy) => {
     setConfirming(null);
-    setMessage(null);
-    try {
-      const out = await restoreSaves(gameId, copy.id);
-      const safety = out.safety ? t.fiche.saves.safety : "";
-      setMessage({ text: t.fiche.saves.restored(formatDateTime(copy.created), files(out.restored), safety) });
-      reload();
-    } catch (e) {
-      setMessage({ text: String(e), error: true });
-    } finally {
-      setBusy(false);
-    }
+    void replace(copy);
   };
-
-  const reveal = (open: Promise<void>) => open.catch((e) => setMessage({ text: String(e), error: true }));
+  const reveal = (open: Promise<void>) => open.catch(fail);
 
   if (!saves) return <p className="saves__note">{message?.text ?? t.fiche.saves.searching}</p>;
   const known = saves.name !== null;

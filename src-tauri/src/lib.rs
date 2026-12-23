@@ -3453,6 +3453,7 @@ pub fn run() {
             window_controls::window_enter_couch,
             window_controls::window_leave_couch,
             window_controls::window_couch_fullscreen,
+            window_controls::window_set_couch_fullscreen,
             create_shortcut,
             transfer::export_data,
             transfer::import_data,

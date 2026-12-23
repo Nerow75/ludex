@@ -1221,6 +1221,7 @@ export interface SettingsInfo {
   customTheme: string | null;
   /** Fond animé du mode canapé. */
   couchBackdrop: CouchBackdrop;
+  couchFullscreen: boolean;
   editions: Editions | null;
 }
 /** Fond du mode canapé : image fixe (par défaut), dérive lente, particules, dégradé qui respire. */
@@ -1275,6 +1276,7 @@ export const enterCouchWindow = () => invoke<void>("window_enter_couch");
 export const leaveCouchWindow = () => invoke<void>("window_leave_couch");
 /** F11 dans le mode canapé : nouvel état du plein écran, `null` si le réglage l'interdit. */
 export const toggleCouchFullscreen = () => invoke<boolean | null>("window_couch_fullscreen");
+export const setCouchFullscreen = (value: boolean) => invoke<SettingsInfo>("window_set_couch_fullscreen", { value });
 
 /** Page de diagnostic des launchers (`diagnostic.rs`), d'après le dernier scan. */
 export type DiagSourceState = "unknown" | "absent" | "empty" | "games" | "disabled" | "error";
