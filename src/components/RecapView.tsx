@@ -8,6 +8,7 @@ import { Cover } from "./Cover";
 import { ChevronLeftIcon, ChevronRightIcon } from "./Icons";
 import { ScreenTabs } from "./ScreenTabs";
 import { EmptyState } from "./States";
+import { RetroView } from "./RetroView";
 import { StoryView } from "./StoryView";
 
 const PERIODS: RecapPeriod[] = ["week", "month", "year"];
@@ -163,11 +164,12 @@ export function RecapView({ games, playing, openGame, screens }: SectionContext)
           <ChevronRightIcon />
         </button>
       </div>
-      {data && hasStory(data) && (
+      {data && (hasStory(data) || (data.period === "year" && data.achievements > 0)) && (
         <button type="button" className="btn-ghost recap__story" data-nav onClick={() => setStory(true)}>
-          {tr.viewStory}
+          {data.period === "year" ? a.retro.open(periodTitle(data)) : tr.viewStory}
         </button>
       )}
+      {data && story && (data.period === "year" ? <RetroView back={data.back} year={periodTitle(data)} games={games} onClose={closeStory} /> : <StoryView recap={data} byId={byId} onClose={closeStory} />)}
     </div>
   );
 
@@ -199,7 +201,6 @@ export function RecapView({ games, playing, openGame, screens }: SectionContext)
   return (
     <section aria-labelledby="recap-title" className="recap">
       {header}
-      {story && <StoryView recap={r} byId={byId} onClose={closeStory} />}
       <p className="recap__period">
         <span>{r.back === 0 ? a.period[r.period].currentTitle : capitalize(periodTitle(r))}</span>
         {r.back === 0 && <span className="recap__dim">{periodTitle(r)}</span>}

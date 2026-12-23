@@ -1,7 +1,7 @@
 import { afterAll, afterEach, beforeAll, describe, expect, it, vi } from "vitest";
 import type { WishItem, WishPrice, WishSale } from "./api";
 import { setLang } from "./i18n";
-import { addedText, checkedText, formatPrice, hitPrice, lowestText, priceView, saleToast, wishLabel, wishSummary } from "./wishlist";
+import { addedText, checkedText, dealView, endText, formatPrice, hitPrice, lowestText, priceView, saleToast, wishLabel, wishSummary } from "./wishlist";
 import { espaces, JOUR, maintenant } from "../test/jeu";
 
 beforeAll(() => {
@@ -24,6 +24,7 @@ const souhait = (champs: Partial<WishItem> = {}): WishItem => ({
   checked: maintenant(),
   imageUrl: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header.jpg",
   owned: null,
+  deal: null,
   ...champs,
 });
 
@@ -56,6 +57,42 @@ describe("priceView", () => {
     expect(priceView(souhait({ offer: "noPrice", price: null })).note).toBe("Gratuit ou pas encore en vente");
     expect(priceView(souhait({ offer: "unavailable", price: null })).note).toBe("Pas en vente en France");
     expect(priceView(souhait({ offer: "unknown", price: null })).note).toBe("Prix pas encore lu");
+  });
+});
+
+describe("jeu offert et fin de promo", () => {
+  const fin = Date.parse("2027-01-04T18:00:00Z") / 1000;
+  const offert = { ...prix(3999, 0, 100), until: fin };
+
+  it("remplace le prix par « Offert », prix d'origine barré", () => {
+    const v = priceView(souhait({ price: offert }));
+    expect([v.now, v.discount, espaces(v.was!)]).toEqual(["Offert", null, "39,99 €"]);
+    expect(hitPrice({ price: offert })).toBe("Offert jusqu'au 4 janvier");
+    expect(hitPrice({ price: prix(3999, 0, 100) })).toBe("Offert");
+    expect(saleToast([{ appid: 1, title: "It Takes Two", price: offert }])).toEqual({ title: "Offert sur Steam : It Takes Two", detail: "À récupérer dans Steam." });
+  });
+
+  it("dit quand la promo s'arrête, seulement pendant la promo", () => {
+    expect(endText({ ...prix(3999, 799, 80), until: fin })).toBe("Promo jusqu'au 4 janvier");
+    expect(endText(offert)).toBe("Offert jusqu'au 4 janvier");
+    expect(endText(prix(3999, 799, 80))).toBeNull();
+    expect(endText({ ...prix(3999, 3999, 0), until: fin })).toBeNull();
+    expect(endText(null)).toBeNull();
+  });
+});
+
+describe("prix comparés de GG.deals", () => {
+  it("signale un prix plus bas qu'à Steam et le plus bas historique", () => {
+    const v = dealView(souhait({ deal: { price: 650, lowest: 499, currency: "EUR" } }))!;
+    expect(espaces(v.text)).toBe("Meilleur prix officiel : 6,50 €, plus bas historique 4,99 €");
+    expect(v.cheaper).toBe(true);
+  });
+
+  it("reste discret quand Steam est aussi bas, ou dans une autre monnaie", () => {
+    expect(dealView(souhait())).toBeNull();
+    expect(dealView(souhait({ deal: { price: 900, lowest: 499, currency: "EUR" } }))).toBeNull();
+    expect(dealView(souhait({ deal: { price: 799, lowest: 799, currency: "EUR" } }))).toMatchObject({ cheaper: false });
+    expect(dealView(souhait({ deal: { price: 100, currency: "USD" } }))!.cheaper).toBe(false);
   });
 });
 

@@ -188,7 +188,7 @@ export function CouchPanel({ title, subtitle, field, sections, tabs, message, pa
   return (
     <>
       <div className="couch__shade" onClick={onBack} aria-hidden />
-      <section ref={root} className="couch__side" role="dialog" aria-label={title} tabIndex={-1}>
+      <section ref={root} className="couch__side" role="dialog" aria-modal="true" aria-label={title} tabIndex={-1}>
         <header className="couch__side-head">
           <h2>{title}</h2>
           {subtitle && <p>{subtitle}</p>}
@@ -244,6 +244,7 @@ function PanelButton({ item, layout, on, onPress }: { item: PanelItem; layout: "
       tabIndex={on ? 0 : -1}
       aria-pressed={item.pressed}
       aria-label={layout === "shots" ? item.label : undefined}
+      aria-description={item.extra && `${t.extras.keys.space} : ${item.extra.label}`}
       disabled={item.disabled}
       onClick={onPress}
     >

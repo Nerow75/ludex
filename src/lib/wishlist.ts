@@ -1,6 +1,7 @@
 // Textes de la liste de souhaits (section « Souhaits ») : prix, promos, résumé, toast.
 import type { WishHit, WishItem, WishPrice, WishSale } from "./api";
 import { relativeTime } from "./format";
+import { freeDay } from "./freeGames";
 import { locale, nf, t } from "./i18n";
 
 const formats = new Map<string, Intl.NumberFormat>();
@@ -25,6 +26,29 @@ export function formatPrice(cents: number, currency: string): string {
 
 export const onSale = (p: WishPrice | null): boolean => !!p && p.discount > 0 && p.final < p.initial;
 
+export const isFree = (p: WishPrice | null): boolean => !!p && p.final === 0 && p.initial > 0;
+
+export function endText(p: WishPrice | null): string | null {
+  if (!p?.until || !onSale(p)) return null;
+  const w = t.library.wishlist;
+  return isFree(p) ? w.freeUntil(freeDay(p.until)) : w.saleUntil(freeDay(p.until));
+}
+
+export interface DealView {
+  text: string;
+  cheaper: boolean;
+}
+
+export function dealView(item: Pick<WishItem, "deal" | "price">): DealView | null {
+  const d = item.deal;
+  const steam = item.price && item.price.currency === d?.currency ? item.price.final : null;
+  if (!d || (steam !== null && steam < d.price)) return null;
+  const w = t.library.wishlist;
+  const text = w.deal(formatPrice(d.price, d.currency));
+  const lowest = d.lowest !== undefined && d.lowest < d.price ? w.dealLowest(formatPrice(d.lowest, d.currency)) : null;
+  return { text: lowest ? `${text}, ${lowest}` : text, cheaper: steam !== null && d.price < steam };
+}
+
 /** Ce que la ligne d'un jeu affiche à droite : prix, remise, prix d'origine barré, ou une note. */
 export interface PriceView {
   now: string | null;
@@ -40,6 +64,7 @@ export function priceView(item: Pick<WishItem, "price" | "offer">): PriceView {
   const p = item.price;
   if (item.offer === "price" && p) {
     const sale = onSale(p);
+    if (isFree(p)) return { now: t.library.wishlist.free, discount: null, was: formatPrice(p.initial, p.currency), note: null };
     return {
       now: formatPrice(p.final, p.currency),
       discount: sale ? t.library.wishlist.discount(p.discount) : null,
@@ -56,6 +81,7 @@ export function priceView(item: Pick<WishItem, "price" | "offer">): PriceView {
 export function hitPrice(hit: Pick<WishHit, "price">): string {
   const p = hit.price;
   if (!p) return t.library.wishlist.hitNoPrice;
+  if (isFree(p)) return endText(p) ?? t.library.wishlist.free;
   return onSale(p) ? `${formatPrice(p.final, p.currency)} (${t.library.wishlist.discount(p.discount)})` : formatPrice(p.final, p.currency);
 }
 
@@ -92,6 +118,8 @@ export function wishLabel(item: WishItem): string {
   const parts = [item.title];
   if (p.now) parts.push(p.discount && p.was ? t.library.wishlist.instead(p.now, p.discount, p.was) : p.now);
   if (p.note) parts.push(p.note);
+  const end = endText(item.price);
+  if (end) parts.push(end);
   const lowest = lowestText(item);
   if (lowest) parts.push(lowest);
   if (item.owned) parts.push(t.library.wishlist.ownedLabel);
@@ -104,6 +132,7 @@ export function saleToast(sales: readonly WishSale[]): { title: string; detail: 
   const w = t.library.wishlist;
   if (sales.length === 1) {
     const s = sales[0];
+    if (isFree(s.price)) return { title: w.freeTitle(s.title), detail: w.freeDetail };
     return {
       title: w.saleTitle(s.title, s.price.discount),
       detail: w.saleDetail(formatPrice(s.price.final, s.price.currency), formatPrice(s.price.initial, s.price.currency)),

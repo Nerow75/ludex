@@ -213,6 +213,12 @@ fn favorite(values: &[u64]) -> Option<usize> {
 
 /// Calcule le récap. `unlocks` : dates de déblocage des succès de chaque jeu (secondes Unix).
 pub fn compute(sessions: &[PastSession], unlocks: &[(String, Vec<u64>)], now: u64, period: Period, back: u32, zone: &impl Zone) -> Recap {
+    let mut recap = compute_all(sessions, unlocks, now, period, back, zone);
+    recap.top.truncate(TOP);
+    recap
+}
+
+pub(crate) fn compute_all(sessions: &[PastSession], unlocks: &[(String, Vec<u64>)], now: u64, period: Period, back: u32, zone: &impl Zone) -> Recap {
     let back = back.min(MAX_BACK);
     let now = i64::try_from(now).unwrap_or(i64::MAX / 2);
     let today = local_day(now, zone);
@@ -260,7 +266,6 @@ pub fn compute(sessions: &[PastSession], unlocks: &[(String, Vec<u64>)], now: u6
     let mut top: Vec<GameStat> = per_game.into_values().collect();
     top.sort_by(|a, b| b.secs.cmp(&a.secs).then_with(|| b.sessions.cmp(&a.sessions)).then_with(|| a.game_id.cmp(&b.game_id)));
     let games = top.len();
-    top.truncate(TOP);
 
     // Série la plus longue dans la période.
     let mut best_streak = 0u32;

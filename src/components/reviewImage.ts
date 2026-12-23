@@ -4,7 +4,7 @@ import type { CardFinish } from "../lib/editions";
 import { cleanTitle } from "../lib/format";
 import { t } from "../lib/i18n";
 import { cleanReviewText, CRITERION_LABEL, formatScore, overallScore, ratedCriteria, verdictOf, type ReviewDraft } from "../lib/review";
-import { alpha, coverFit, drawMark, ellipsis, loadImage, token, wrap, type Ctx } from "./canvas";
+import { alpha, coverFit, drawMark, ellipsis, fade, heightOf, loadImage, Sheet, token, wash, type Block, type Ctx } from "./canvas";
 
 export type CardFormat = "story" | "post";
 export type CardStyle = "cover" | "full" | "plain";
@@ -26,7 +26,6 @@ const PAD = 72;
 const GAP = 44;
 const FOOTER = 56;
 const COLUMN_GAP = 56;
-const BLUR_SCALE = 10;
 const HERO_ROOM = 640;
 const COMMA = 0.19;
 const FRAME_WIDTH = 22;
@@ -61,18 +60,12 @@ interface Ink {
   fill: string;
 }
 
-interface Block {
-  height: number;
-  draw: (y: number) => void;
-}
-
-class Card {
+class Card extends Sheet {
   readonly width: number;
   readonly score: number;
-  readonly font = token("--lx-font-body", "sans-serif");
 
   constructor(
-    readonly ctx: Ctx,
+    ctx: Ctx,
     readonly frame: Frame,
     readonly game: Game,
     readonly draft: ReviewDraft,
@@ -80,42 +73,9 @@ class Card {
     readonly ink: Ink,
     readonly finish: CardFinish | null,
   ) {
+    super(ctx, PAD);
     this.width = frame.width - 2 * PAD;
     this.score = overallScore(draft) ?? 0;
-  }
-
-  write(text: string, x: number, y: number, size: number, weight: number, color: string, spacing = 0) {
-    this.set(size, weight, spacing);
-    this.ctx.fillStyle = color;
-    this.ctx.fillText(text, x, y);
-    this.ctx.letterSpacing = "0px";
-  }
-
-  set(size: number, weight: number, spacing = 0) {
-    this.ctx.font = `${weight} ${size}px ${this.font}`;
-    this.ctx.letterSpacing = `${spacing * size}px`;
-  }
-
-  measure(text: string, size: number, weight: number, spacing = 0): number {
-    this.set(size, weight, spacing);
-    const { width } = this.ctx.measureText(text);
-    this.ctx.letterSpacing = "0px";
-    return width;
-  }
-
-  paragraph(text: string, sizes: readonly number[], weight: number, color: string, width: number, lines: number, leading: number, spacing = 0): Block {
-    let size = sizes[0];
-    let rows: string[] = [];
-    for (const s of sizes) {
-      size = s;
-      this.set(size, weight, spacing);
-      rows = wrap(this.ctx, text, width, 99);
-      if (rows.length <= lines) break;
-    }
-    if (rows.length > lines) rows = wrap(this.ctx, text, width, lines);
-    this.ctx.letterSpacing = "0px";
-    const step = size * leading;
-    return { height: rows.length * step, draw: (y) => rows.forEach((row, i) => this.write(row, PAD, y + step * i + (step + size * 0.72) / 2, size, weight, color, spacing)) };
   }
 
   title(sizes: readonly number[], width = this.width, lines = 2): Block {
@@ -156,13 +116,6 @@ class Card {
     if (share > 0) this.round(x, y, Math.max(height, width * share), height, height / 2, this.ink.fill);
   }
 
-  round(x: number, y: number, width: number, height: number, radius: number, color: string) {
-    this.ctx.fillStyle = color;
-    this.ctx.beginPath();
-    this.ctx.roundRect(x, y, width, height, radius);
-    this.ctx.fill();
-  }
-
   bigScore(x: number, baseline: number, size: number) {
     const value = formatScore(this.score);
     this.write(value, x, baseline, size, 600, this.ink.text, -0.05);
@@ -170,27 +123,8 @@ class Card {
     this.write(t.review.outOf, x + width + size * 0.08, baseline, size * 0.24, 500, this.ink.soft);
   }
 
-  picture(img: HTMLImageElement | null, x: number, y: number, width: number, height: number, radius: number) {
-    const { ctx } = this;
-    ctx.save();
-    ctx.shadowColor = alpha(ctx, token("--lx-shadow", "black"), 0.5);
-    ctx.shadowBlur = 60;
-    ctx.shadowOffsetY = 24;
-    this.round(x, y, width, height, radius, token("--lx-art-base", "black"));
-    ctx.restore();
-    ctx.save();
-    ctx.beginPath();
-    ctx.roundRect(x, y, width, height, radius);
-    ctx.clip();
-    if (img) coverFit(ctx, img, x, y, width, height);
-    else {
-      ctx.fillStyle = alpha(ctx, this.art.tint, 0.5);
-      ctx.fillRect(x, y, width, height);
-      this.set(height * 0.09, 600);
-      const lines = wrap(ctx, cleanTitle(this.game.title), width * 0.8, 4);
-      lines.forEach((line, i) => this.write(line, x + width * 0.1, y + height * (0.88 - 0.1 * (lines.length - 1 - i)), height * 0.09, 600, token("--lx-on-art", "white")));
-    }
-    ctx.restore();
+  poster(img: HTMLImageElement | null, x: number, y: number, width: number, height: number, radius: number) {
+    this.picture(img, x, y, width, height, radius, { tint: this.art.tint, title: cleanTitle(this.game.title) });
   }
 
   verdictBelow(x: number, baseline: number, size: number, text: number) {
@@ -227,63 +161,24 @@ class Card {
     drawMark(this.ctx, { tail: token("--lx-brand-deep", "teal"), fur: token("--lx-brand", "teal"), eyes: token("--lx-on-brand", "black") }, PAD, y, FOOTER);
     this.write(t.review.share.footer, PAD + FOOTER + 18, y + FOOTER / 2 + 11, 32, 500, this.ink.soft);
   }
-
-  stack(blocks: readonly Block[], top: number, gap = GAP) {
-    let y = top;
-    for (const b of blocks) {
-      b.draw(y);
-      y += b.height + gap;
-    }
-  }
 }
 
 const present = (blocks: readonly (Block | null)[]): Block[] => blocks.filter((b): b is Block => b !== null);
-const heightOf = (blocks: readonly Block[], gap = GAP) => blocks.reduce((h, b) => h + b.height, 0) + gap * Math.max(0, blocks.length - 1);
-
 const artInk = (ctx: Ctx, tint: string): Ink => {
   const text = token("--lx-on-art", "white");
   return { text, soft: token("--lx-on-art-2", text), track: alpha(ctx, text, 0.18), fill: tint };
 };
 
-function fade(ctx: Ctx, frame: Frame, from: number, to: number, stops: readonly (readonly [number, string])[]) {
-  const g = ctx.createLinearGradient(0, from, 0, to);
-  for (const [at, color] of stops) g.addColorStop(at, color);
-  ctx.fillStyle = g;
-  ctx.fillRect(0, from, frame.width, frame.height - from);
-}
-
-function washed(ctx: Ctx, frame: Frame, { cover, hero, tint }: CardArt) {
-  const base = token("--lx-art-base", "black");
-  ctx.fillStyle = base;
-  ctx.fillRect(0, 0, frame.width, frame.height);
-  const image = cover ?? hero;
-  if (image) {
-    const small = document.createElement("canvas");
-    small.width = frame.width / BLUR_SCALE;
-    small.height = frame.height / BLUR_SCALE;
-    const blurred = small.getContext("2d");
-    if (blurred) {
-      blurred.filter = "blur(9px) saturate(1.3) brightness(0.55)";
-      coverFit(blurred, image, -18, -18, small.width + 36, small.height + 36);
-      ctx.imageSmoothingQuality = "high";
-      ctx.drawImage(small, 0, 0, frame.width, frame.height);
-    }
-  } else {
-    fade(ctx, frame, 0, frame.height, [[0, alpha(ctx, tint, 0.45)], [1, alpha(ctx, tint, 0.08)]]);
-  }
-  fade(ctx, frame, 0, frame.height, [[0, alpha(ctx, base, 0.1)], [1, alpha(ctx, base, 0.62)]]);
-}
-
 function drawCover(card: Card) {
   const { ctx, frame, art } = card;
-  washed(ctx, frame, art);
+  wash(ctx, frame.width, frame.height, art.cover ?? art.hero, art.tint);
   card.sheen();
   const rest = present([card.title([68, 60, 54]), card.criteria(), card.review()]);
   const room = frame.bottom - FOOTER - GAP - frame.top;
-  const height = Math.min(690, Math.max(280, room - heightOf(rest) - GAP));
+  const height = Math.min(690, Math.max(280, room - heightOf(rest, GAP) - GAP));
   const width = (height * 2) / 3;
-  const top = frame.top + Math.max(0, (room - height - GAP - heightOf(rest)) / 2);
-  card.picture(art.cover ?? art.hero, PAD, top, width, height, 24);
+  const top = frame.top + Math.max(0, (room - height - GAP - heightOf(rest, GAP)) / 2);
+  card.poster(art.cover ?? art.hero, PAD, top, width, height, 24);
   const x = PAD + width + 52;
   const space = frame.width - PAD - x;
   const value = formatScore(card.score);
@@ -292,7 +187,7 @@ function drawCover(card: Card) {
   const middle = top + height / 2;
   card.bigScore(x - size * 0.03, middle + size * 0.26, size);
   card.verdictBelow(x, middle + size * 0.26, size, 44);
-  card.stack(rest, top + height + GAP);
+  card.stack(rest, top + height + GAP, GAP);
   card.footer();
 }
 
@@ -311,18 +206,18 @@ function drawFull(card: Card) {
     },
   };
   const blocks = present([card.title([80, 70, 60]), score, card.criteria(), card.review()]);
-  const top = frame.bottom - FOOTER - GAP - heightOf(blocks);
+  const top = frame.bottom - FOOTER - GAP - heightOf(blocks, GAP);
   const wide = top < HERO_ROOM ? art.hero : null;
   const image = wide ?? art.cover ?? art.hero;
   if (image) {
     coverFit(ctx, image, 0, 0, frame.width, image === art.cover ? frame.width * 1.5 : top + 220);
   } else {
-    fade(ctx, frame, 0, frame.height, [[0, alpha(ctx, art.tint, 0.6)], [1, alpha(ctx, art.tint, 0)]]);
+    fade(ctx, frame.width, frame.height, 0, frame.height, [[0, alpha(ctx, art.tint, 0.6)], [1, alpha(ctx, art.tint, 0)]]);
   }
   const from = top - Math.min(420, top * 0.6);
-  fade(ctx, frame, from, top + 220, [[0, alpha(ctx, base, 0)], [0.45, alpha(ctx, base, 0.62)], [0.75, alpha(ctx, base, 0.9)], [1, base]]);
+  fade(ctx, frame.width, frame.height, from, top + 220, [[0, alpha(ctx, base, 0)], [0.45, alpha(ctx, base, 0.62)], [0.75, alpha(ctx, base, 0.9)], [1, base]]);
   card.sheen();
-  card.stack(blocks, top);
+  card.stack(blocks, top, GAP);
   card.footer();
 }
 
@@ -332,18 +227,18 @@ function drawPlain(card: Card) {
   ctx.fillRect(0, 0, frame.width, frame.height);
   card.sheen();
   const thumb = frame.height > 1500 ? 220 : 176;
-  card.picture(art.cover ?? art.hero, frame.width - PAD - thumb, frame.top, thumb, thumb * 1.5, 18);
+  card.poster(art.cover ?? art.hero, frame.width - PAD - thumb, frame.top, thumb, thumb * 1.5, 18);
   const title = card.title([84, 74, 64, 56, 48], card.width - thumb - 56, 3);
   title.draw(frame.top - 8);
   const rest = present([card.criteria(), card.review()]);
-  const bottom = frame.bottom - FOOTER - GAP - heightOf(rest);
+  const bottom = frame.bottom - FOOTER - GAP - heightOf(rest, GAP);
   const head = frame.top + Math.max(thumb * 1.5, title.height);
   const room = (rest.length ? bottom - GAP : frame.bottom - FOOTER - GAP) - head;
   const size = Math.min(460, Math.max(120, (room - 90) / (0.72 + COMMA)));
   const baseline = head + (room - size * (0.72 + COMMA) - 52) / 2 + size * 0.72;
   card.bigScore(PAD - size * 0.04, baseline, size);
   card.verdictBelow(PAD, baseline, size, 52);
-  card.stack(rest, bottom);
+  card.stack(rest, bottom, GAP);
   card.footer();
 }
 
@@ -360,10 +255,4 @@ export function drawReviewCard(canvas: HTMLCanvasElement, game: Game, draft: Rev
   else if (style === "full") drawFull(card);
   else drawPlain(card);
   card.border();
-}
-
-export async function cardPng(canvas: HTMLCanvasElement): Promise<Blob> {
-  const blob = await new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, "image/png"));
-  if (!blob) throw new Error(t.review.share.imageFailed);
-  return blob;
 }

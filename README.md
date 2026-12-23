@@ -63,7 +63,8 @@ Ludex réunit dans une seule bibliothèque les jeux installés sur ton PC Window
 - Statut Discord facultatif : le jeu en cours, sa jaquette et le temps écoulé, désactivé par défaut.
 - Recherche rapide de n'importe où (Alt+Espace par défaut), zone de notification, Jump List et raccourcis sur le Bureau.
 - Stockage : place des jeux par disque et jeux à désinstaller.
-- Liste de souhaits Steam avec alertes de promo, sans compte.
+- Liste de souhaits Steam avec alertes de promo et date de fin, sans compte ; avec ta clé gratuite GG.deals, le meilleur prix des autres boutiques officielles.
+- Jeux payants offerts en ce moment sur Steam, GOG, Ubisoft, EA, Battle.net et itch.io, sans lien d'affiliation ajouté.
 - « Amis » : compare ta bibliothèque avec un ami par un fichier que vous vous envoyez (jeux en commun, temps de jeu, succès), sans compte ni serveur.
 - Jeux gratuits de la semaine sur l'Epic Games Store (en cours et à venir), avec une notification à chaque nouvelle fournée ; Ludex ne récupère jamais le jeu à ta place.
 - « Pas installés » : jeux possédés qui ne sont pas sur ce PC. Steam sans compte (jeux déjà lancés sur ton compte, ou tous avec une clé Web API facultative), GOG et Epic Games par des comptes facultatifs, Ubisoft, Amazon Games et itch.io d'après la liste que leur appli garde sur ce PC ; installation par l'appli de la boutique qu'ouvre Ludex, ou par l'installeur officiel de GOG. EA, Battle.net et Xbox ne sont pas couverts.
@@ -118,6 +119,7 @@ Pour essayer les nouveautés plus tôt, active « Recevoir les versions bêta »
 | Ctrl+N | Ajouter des jeux |
 | Touche Menu, Maj+F10 | Menu du jeu |
 | Ctrl+1 à Ctrl+9 | Changer de section |
+| Ctrl et +, Ctrl et -, Ctrl et 0 | Agrandir, réduire ou rétablir le texte |
 | Ctrl+, | Paramètres |
 | F5 | Relire les launchers |
 | F11 | Mode canapé |
@@ -141,7 +143,7 @@ Pour essayer les nouveautés plus tôt, active « Recevoir les versions bêta »
 
 ## Confidentialité
 
-Ludex ne crée aucun compte et n'envoie aucune télémétrie. Il contacte seulement les services publics ci-dessous, sans identifiant (sauf les comptes GOG et Epic Games, la clé Web API Steam et la clé SteamGridDB, facultatifs et coupés par défaut), et toujours depuis ton PC (aucun serveur de Ludex au milieu). Chaque service voit ton adresse IP, comme pour toute connexion. Le détail, requête par requête, est dans [PRIVACY.md](PRIVACY.md).
+Ludex ne crée aucun compte et n'envoie aucune télémétrie. Il contacte seulement les services publics ci-dessous, sans identifiant (sauf les comptes GOG et Epic Games, la clé Web API Steam, la clé SteamGridDB et la clé GG.deals, facultatifs et coupés par défaut), et toujours depuis ton PC (aucun serveur de Ludex au milieu). Chaque service voit ton adresse IP, comme pour toute connexion. Le détail, requête par requête, est dans [PRIVACY.md](PRIVACY.md).
 
 | Service | Pourquoi | Ce qui est envoyé |
 | --- | --- | --- |
@@ -150,16 +152,18 @@ Ludex ne crée aucun compte et n'envoie aucune télémétrie. Il contacte seulem
 | `api.github.com`, `raw.githubusercontent.com` | Jaquettes des jeux d'émulateur ([libretro-thumbnails](https://github.com/libretro-thumbnails)) | Nom de la console, puis adresse de la jaquette retenue |
 | `raw.githubusercontent.com` | Genre, année et studio des jeux d'émulateur ([libretro-database](https://github.com/libretro/libretro-database)) | Nom de la console |
 | `www.wikidata.org`, `fr.wikipedia.org`, `en.wikipedia.org` | Description des jeux d'émulateur | Titres et consoles de ces jeux |
-| `store.steampowered.com` | Jaquettes, images proposées, configuration requise, liste de souhaits | Titres des jeux à habiller, numéros Steam (appids), texte cherché dans les souhaits |
-| `api.steampowered.com` | Fiches, tags, actualités, listes et rareté des succès, mods | Numéros Steam des jeux et des mods, langue |
+| `store.steampowered.com` | Jaquettes, configuration requise | Titres des jeux à habiller, numéros Steam (appids) |
+| `api.steampowered.com` | Fiches, images proposées, tags, actualités, listes et rareté des succès, mods, liste de souhaits et ses prix, jeux offerts sur Steam | Numéros Steam des jeux et des mods, titre ou texte cherché, langue et pays |
 | `displaycatalog.mp.microsoft.com` | Jaquettes des jeux absents de Steam | Titres de ces jeux |
 | `howlongtobeat.com` | Durée de vie | Titres des jeux |
 | `store-site-backend-static.ak.epicgames.com` | Jeux gratuits d'Epic | Langue et pays seulement |
+| [GamerPower](https://www.gamerpower.com) (`www.gamerpower.com`) | Jeux offerts par GOG, Ubisoft, EA, Battle.net, itch.io | Rien (la même liste pour tout le monde) |
 | CDN d'images de Steam, du Microsoft Store et d'Epic | Jaquettes, images, vignettes | Adresse de chaque image |
 | GOG (`auth.gog.com`, `embed.gog.com`, `api.gog.com`, `gameplay.gog.com`), seulement compte connecté | Jeux GOG pas installés, installeur, succès GOG | Jetons de GOG (chiffrés sur ton PC), numéros GOG des jeux |
 | Epic Games (`*.epicgames.com`), seulement compte connecté | Jeux Epic pas installés | Jetons d'Epic (chiffrés sur ton PC), numéros de catalogue des jeux |
 | API Web de Steam (`api.steampowered.com`), seulement clé enregistrée | Liste complète des jeux Steam possédés, guides des succès de la communauté | Ta clé Web API (chiffrée sur ton PC), identifiant Steam du compte, numéros Steam des jeux |
 | [SteamGridDB](https://www.steamgriddb.com) (`www.steamgriddb.com`, `cdn2.steamgriddb.com`), seulement clé enregistrée | Images proposées pour un jeu | Ta clé (chiffrée sur ton PC), titre du jeu ou texte cherché |
+| [GG.deals](https://gg.deals) (`api.gg.deals`), seulement clé enregistrée | Prix des souhaits dans les autres boutiques officielles | Ta clé (chiffrée sur ton PC), numéros Steam des jeux suivis |
 
 Jamais envoyés : nom d'utilisateur Windows, chemins de dossiers, identifiant de compte Steam (sauf avec la clé Web API facultative), temps de jeu, favoris, notes, collections, contenu de tes fichiers. Le journal d'erreurs et le rapport de diagnostic restent sur ton PC (le rapport n'est copié que si tu cliques sur « Copier le rapport » ou « Copier le message », et il est anonymisé). « Signaler un problème » ouvre une page GitHub remplie d'un résumé sans dossier ni titre de jeu, montré avant l'ouverture.
 
@@ -197,6 +201,6 @@ Ludex est un logiciel libre distribué sous la licence publique générale GNU (
 
 ## Mentions
 
-Ludex est un projet indépendant. Il n'est affilié à aucun des launchers ni des services cités (Valve, Epic Games, GOG, Ubisoft, Electronic Arts, Blizzard, Rockstar Games, Microsoft, Riot Games, Amazon, itch.io, Heroic, Mojang, HoYoverse, Wargaming, Humble Bundle, IndieGala, Legacy Games, Game Jolt, Meta, Big Fish Games, Arc Games, Plarium, Smilegate, DMM, Nexon, Gameforge, HTC, Google, Tencent, NVIDIA, Moonlight, CurseForge, Modrinth, HowLongToBeat, SteamGridDB, Discord…). Leurs noms, logos et marques appartiennent à leurs propriétaires respectifs et ne sont utilisés que pour indiquer d'où vient chaque jeu.
+Ludex est un projet indépendant. Il n'est affilié à aucun des launchers ni des services cités (Valve, Epic Games, GOG, Ubisoft, Electronic Arts, Blizzard, Rockstar Games, Microsoft, Riot Games, Amazon, itch.io, Heroic, Mojang, HoYoverse, Wargaming, Humble Bundle, IndieGala, Legacy Games, Game Jolt, Meta, Big Fish Games, Arc Games, Plarium, Smilegate, DMM, Nexon, Gameforge, HTC, Google, Tencent, NVIDIA, Moonlight, CurseForge, Modrinth, HowLongToBeat, SteamGridDB, GamerPower, GG.deals, Discord…). Leurs noms, logos et marques appartiennent à leurs propriétaires respectifs et ne sont utilisés que pour indiquer d'où vient chaque jeu.
 
 Logos des launchers tirés de [Simple Icons](https://simpleicons.org) (CC0) quand ils y figurent. Emplacements des sauvegardes : [Ludusavi Manifest](https://github.com/mtkennerly/ludusavi-manifest). Durées de vie : [HowLongToBeat](https://howlongtobeat.com). Jaquettes des jeux d'émulateur : [libretro-thumbnails](https://github.com/libretro-thumbnails). Fiches des jeux d'émulateur : [libretro-database](https://github.com/libretro/libretro-database) (CC BY-SA 4.0), [Wikidata](https://www.wikidata.org) (CC0) et [Wikipédia](https://fr.wikipedia.org) (CC BY-SA 4.0). Noms des jeux d'arcade : [ES-DE](https://es-de.org) (MIT), d'après [MAME](https://www.mamedev.org) et [FinalBurn Neo](https://github.com/finalburnneo/FBNeo).

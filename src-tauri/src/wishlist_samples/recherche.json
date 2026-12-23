@@ -1,1 +1,82 @@
-{"total":3,"items":[{"type":"app","name":"It Takes Two","id":1426210,"price":{"currency":"EUR","initial":3999,"final":799},"tiny_image":"https:\/\/shared.akamai.steamstatic.com\/store_item_assets\/steam\/apps\/1426210\/capsule_231x87.jpg?t=1777395376","metascore":"89","platforms":{"windows":true,"mac":false,"linux":false},"streamingvideo":false,"controller_support":"full"},{"type":"app","name":"It Takes Two - Bande originale","id":4110940,"price":{"currency":"EUR","initial":999,"final":999},"tiny_image":"https:\/\/shared.akamai.steamstatic.com\/store_item_assets\/steam\/apps\/4110940\/6ed597e72d92973b485a0c58f76dc2322838e030\/capsule_231x87.jpg?t=1763481559","metascore":"","platforms":{"windows":true,"mac":false,"linux":false},"streamingvideo":false},{"type":"app","name":"It Takes Two Friend's Pass","id":2995920,"tiny_image":"https:\/\/shared.akamai.steamstatic.com\/store_item_assets\/steam\/apps\/2995920\/capsule_231x87.jpg?t=1795044408","metascore":"","platforms":{"windows":true,"mac":false,"linux":false},"streamingvideo":false,"controller_support":"full"}]}
+{
+ "response": {
+  "metadata": {
+   "total_matching_records": 4,
+   "start": 0,
+   "count": 4
+  },
+  "ids": [
+   {
+    "appid": 1426210
+   },
+   {
+    "appid": 4110940
+   },
+   {
+    "appid": 2995920
+   },
+   {
+    "appid": 4377440
+   }
+  ],
+  "store_items": [
+   {
+    "item_type": 0,
+    "id": 1426210,
+    "success": 1,
+    "visible": true,
+    "name": "It Takes Two",
+    "appid": 1426210,
+    "type": 0,
+    "best_purchase_option": {
+     "packageid": 500812,
+     "purchase_option_name": "It Takes Two",
+     "final_price_in_cents": "799",
+     "original_price_in_cents": "3999",
+     "discount_pct": 80,
+     "active_discounts": [
+      {
+       "discount_amount": "3200",
+       "discount_description": "#discount_desc_preset_special",
+       "discount_end_date": 1799085600
+      }
+     ],
+     "lowest_recent_price_in_cents": "799"
+    }
+   },
+   {
+    "item_type": 0,
+    "id": 4110940,
+    "success": 1,
+    "visible": true,
+    "name": "It Takes Two - Bande originale",
+    "appid": 4110940,
+    "type": 11,
+    "best_purchase_option": {
+     "packageid": 1440463,
+     "purchase_option_name": "It Takes Two - Bande originale",
+     "final_price_in_cents": "999"
+    }
+   },
+   {
+    "item_type": 0,
+    "id": 2995920,
+    "success": 1,
+    "visible": true,
+    "name": "It Takes Two Friend's Pass",
+    "appid": 2995920,
+    "type": 0,
+    "is_free": true
+   },
+   {
+    "item_type": 0,
+    "id": 4377440,
+    "success": 1,
+    "visible": true,
+    "name": "It Takes Another Two",
+    "appid": 4377440,
+    "type": 0
+   }
+  ]
+ }
+}

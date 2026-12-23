@@ -37,10 +37,12 @@ pub enum Service {
     RetroInfo,
     Wikipedia,
     GridDb,
+    Giveaways,
+    GgDeals,
 }
 
 impl Service {
-    pub const ALL: [Service; 20] = [
+    pub const ALL: [Service; 22] = [
         Service::Images,
         Service::Art,
         Service::Details,
@@ -61,6 +63,8 @@ impl Service {
         Service::RetroInfo,
         Service::Wikipedia,
         Service::GridDb,
+        Service::Giveaways,
+        Service::GgDeals,
     ];
 
     pub fn label(self) -> &'static str {
@@ -85,6 +89,8 @@ impl Service {
             Service::RetroInfo => tr_str!("Fiches des jeux d'émulateur", "Emulated game details"),
             Service::Wikipedia => tr_str!("Descriptions des jeux d'émulateur", "Emulated game descriptions"),
             Service::GridDb => tr_str!("Images proposées", "Suggested images"),
+            Service::Giveaways => tr_str!("Jeux offerts", "Games given away"),
+            Service::GgDeals => tr_str!("Prix comparés", "Compared prices"),
         }
     }
 
@@ -99,7 +105,7 @@ impl Service {
             Service::Requirements => tr_str!("boutique Steam", "Steam store"),
             Service::News => tr_str!("annonces Steam", "Steam announcements"),
             Service::Workshop => tr_str!("API publique de Steam", "Steam public API"),
-            Service::Wishlist => tr_str!("boutique Steam", "Steam store"),
+            Service::Wishlist => tr_str!("API publique de Steam", "Steam public API"),
             Service::Gog => tr_str!("API de GOG", "GOG API"),
             Service::EpicFree => tr_str!("boutique Epic Games", "Epic Games Store"),
             Service::Epic => tr_str!("API d'Epic Games", "Epic Games API"),
@@ -111,6 +117,8 @@ impl Service {
             Service::RetroInfo => tr_str!("libretro-database sur GitHub", "libretro-database on GitHub"),
             Service::Wikipedia => tr_str!("Wikidata et Wikipédia", "Wikidata and Wikipedia"),
             Service::GridDb => tr_str!("SteamGridDB (clé personnelle)", "SteamGridDB (personal key)"),
+            Service::Giveaways => tr_str!("API publique de Steam, GamerPower", "Steam public API, GamerPower"),
+            Service::GgDeals => tr_str!("GG.deals (clé personnelle)", "GG.deals (personal key)"),
         }
     }
 

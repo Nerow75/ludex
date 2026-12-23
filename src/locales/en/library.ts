@@ -173,6 +173,17 @@ export default {
     salesTitle: (n: number) => `${n} wishlist games on sale`,
     saleItem: (title: string, discount: number) => `${title} -${discount}%`,
     salesMore: (n: number) => ` and ${n} more`,
+    free: "Free",
+    freeUntil: (date: string) => `Free until ${date}`,
+    saleUntil: (date: string) => `Sale ends ${date}`,
+    freeTitle: (title: string) => `Free on Steam: ${title}`,
+    freeDetail: "Claim it in Steam.",
+    deal: (price: string) => `Best official price: ${price}`,
+    dealLowest: (price: string) => `all-time low ${price}`,
+    dealOpen: (title: string) => `See ${title} prices on GG.deals`,
+    dealSource: "Prices compared by GG.deals",
+    unwatched: "Price tracking is off.",
+    settings: "Open settings",
   },
 
   freeGames: {
@@ -191,6 +202,22 @@ export default {
     toastMany: (n: number) => `${enNum(n)} free games on Epic`,
     toastDetail: "Claim them from the Wishlist section.",
     ownedLabel: "already yours",
+  },
+
+  giveaways: {
+    title: "Given away by other stores",
+    help: "Paid games given away right now, yours to keep. Ludex never claims anything for you.",
+    loading: "Reading the games given away…",
+    unreachable: "No answer for now. Ludex will try again later.",
+    drmFree: "DRM-free",
+    noEnd: "End date unknown",
+    open: "View offer",
+    openLabel: (title: string, shop: string) => `View the ${title} offer, ${shop}`,
+    source: "Outside Steam, list maintained by GamerPower",
+    more: (n: number) => `Show ${n > 1 ? `the ${enNum(n)} others` : "the other one"}`,
+    less: "Show less",
+    toastOne: (title: string, shop: string) => `Free on ${shop}: ${title}`,
+    toastMany: (n: number) => `${enNum(n)} games given away`,
   },
 
   gog: {

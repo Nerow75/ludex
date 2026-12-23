@@ -68,7 +68,7 @@ Chaque fichier garde les règles et les choix de son domaine. Un renvoi « voir 
 | touches aux émulateurs, aux ROMs, à leurs jaquettes ou à leurs fiches | `docs/claude/emulation.md` |
 | touches au temps de jeu, à l'historique des sessions, au relevé de performances ou aux images par seconde | `docs/claude/temps-de-jeu.md` |
 | touches aux jaquettes, images perso, SteamGridDB, captures d'écran, fiches, ambiances, durées de vie, configuration requise ou corrections par jeu | `docs/claude/images-et-fiches.md` |
-| touches aux actualités, aux mods Workshop, à la liste de souhaits ou aux jeux gratuits d'Epic | `docs/claude/boutiques.md` |
+| touches aux actualités, aux mods Workshop, à la liste de souhaits, aux prix comparés ou aux jeux offerts | `docs/claude/boutiques.md` |
 | touches aux comptes GOG, Epic ou Steam, aux listes locales d'Ubisoft, Amazon Games ou itch.io, ou à la section « Pas installés » | `docs/claude/comptes.md` |
 | touches aux succès (Steam, GOG), aux guides pour platiner ou à la vitrine | `docs/claude/succes.md` |
 | touches à la copie ou à la restauration des sauvegardes de jeux, émulateurs compris | `docs/claude/sauvegardes.md` |
@@ -78,7 +78,7 @@ Chaque fichier garde les règles et les choix de son domaine. Un renvoi « voir 
 | touches à la recherche rapide, aux notifications, à Discord, à la zone de notification, au démarrage avec Windows ou à l'instance unique | `docs/claude/integration-windows.md` |
 | touches aux Paramètres, au premier lancement, au diagnostic ou au journal d'erreurs | `docs/claude/parametres.md` |
 | touches à la grille, la vue liste, la recherche, la fiche à onglets, les versions d'un même jeu, le menu contextuel, la barre latérale, la barre de titre, les collections ou le mode canapé | `docs/claude/interface.md` |
-| touches à « Pour toi », au récap, au journal des jours ou aux statistiques | `docs/claude/recap-et-stats.md` |
+| touches à « Pour toi », au récap, à la rétro de l'année, au journal des jours ou aux statistiques | `docs/claude/recap-et-stats.md` |
 | touches à la section « Amis », à la carte joueur ou à un partage entre joueurs | `docs/claude/amis.md` |
 | touches aux avis (notes par critère), au tri par note ou à l'image à partager | `docs/claude/avis.md` |
 | touches aux couleurs, thèmes, accents, logos, espacements, rayons, composants, ou crées un écran | `DESIGN.md` (système), puis `docs/claude/design.md` (accessibilité, thèmes) |

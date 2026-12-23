@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type FormEvent, type KeyboardEvent } from "react";
 import {
   onWishlistChanged,
+  openGgDeals,
   openStorePage,
   wishlist as readWishlist,
   wishlistAdd,
@@ -12,8 +13,9 @@ import {
 } from "../lib/api";
 import { t } from "../lib/i18n";
 import type { SectionContext } from "../lib/sections";
-import { addedText, checkedText, hitPrice, lowestText, priceView, wishLabel, wishSummary } from "../lib/wishlist";
-import { FreeGamesPanel } from "./FreeGamesPanel";
+import { addedText, checkedText, dealView, endText, hitPrice, lowestText, priceView, wishLabel, wishSummary } from "../lib/wishlist";
+import { FreeGamesPanel, OfferOwned } from "./FreeGamesPanel";
+import { GiveawaysPanel } from "./GiveawaysPanel";
 import { SearchIcon } from "./Icons";
 import { EmptyState } from "./States";
 
@@ -25,22 +27,11 @@ function Header({ url, small }: { url: string; small?: boolean }) {
   return <img className={cls} src={url} alt="" loading="lazy" decoding="async" onError={() => setFailed(true)} />;
 }
 
-/** Bloc « Déjà à toi » : ouvre la fiche du jeu de la bibliothèque. */
-function Owned({ id, ctx }: { id: string; ctx: SectionContext }) {
-  const game = ctx.games.find((g) => g.id === id);
-  const w = t.library.wishlist;
-  if (!game) return <span className="wish__owned">{w.owned}</span>;
-  return (
-    <button type="button" className="wish__owned is-link" data-nav onClick={() => ctx.openGame(game)} aria-label={w.ownedOpen(game.title)}>
-      {w.owned}
-    </button>
-  );
-}
-
 /**
  * Section « Souhaits » : liste de souhaits locale (aucun compte Steam). Recherche dans la boutique
  * Steam et ajout sur place, prix relus par Ludex une fois par jour, promos signalées. En tête, les
- * jeux gratuits de la semaine sur l'Epic Games Store (`FreeGamesPanel`).
+ * jeux gratuits de la semaine sur l'Epic Games Store (`FreeGamesPanel`), puis ceux des autres
+ * boutiques (`GiveawaysPanel`).
  */
 export function WishlistView(ctx: SectionContext) {
   const [list, setList] = useState<Wishlist | null>(null);
@@ -113,6 +104,10 @@ export function WishlistView(ctx: SectionContext) {
     openStorePage(appid).catch((err) => setError(String(err)));
   };
 
+  const compare = (appid: number | null) => {
+    openGgDeals(appid).catch((err) => setError(String(err)));
+  };
+
   // Flèche bas depuis le champ : premier élément sous lui ; Échap vide la recherche.
   const onFieldKey = (e: KeyboardEvent<HTMLInputElement>) => {
     if (e.key === "ArrowDown") {
@@ -149,6 +144,7 @@ export function WishlistView(ctx: SectionContext) {
       </div>
 
       <FreeGamesPanel ctx={ctx} />
+      <GiveawaysPanel ctx={ctx} />
 
       <form className="wishes__search" role="search" onSubmit={search}>
         <label className="search wishes__field">
@@ -187,7 +183,7 @@ export function WishlistView(ctx: SectionContext) {
                       <span className="wish__title">{h.title}</span>
                       <span className="wish__meta">{hitPrice(h)}</span>
                     </div>
-                    {h.owned && <Owned id={h.owned} ctx={ctx} />}
+                    <OfferOwned id={h.owned} ctx={ctx} />
                     <button type="button" className="btn-ghost" data-nav onClick={() => store(h.appid)} aria-label={w.viewInSteamLabel(h.title)}>
                       {w.viewInSteam}
                     </button>
@@ -205,7 +201,9 @@ export function WishlistView(ctx: SectionContext) {
       {error && <p className="wishes__msg" role="alert">{error}</p>}
       {list && items.length > 0 && (
         <p className="wishes__note">
-          {wishSummary(items)}. {checkedText(list.checked)}
+          {wishSummary(items)}. {list.watching ? checkedText(list.checked) : w.unwatched}
+          {!list.watching && <button type="button" className="wish__source" data-nav onClick={ctx.openSettings}>{w.settings}</button>}
+          {list.compared && <button type="button" className="wish__source" data-nav onClick={() => compare(null)}>{w.dealSource}</button>}
         </p>
       )}
       {list && items.length === 0 && !hits && (
@@ -214,7 +212,7 @@ export function WishlistView(ctx: SectionContext) {
       {items.length > 0 && (
         <ul className="wishes__list" aria-label={w.yours}>
           {items.map((item) => (
-            <WishRow key={item.appid} item={item} ctx={ctx} onStore={store} onRemove={remove} />
+            <WishRow key={item.appid} item={item} ctx={ctx} onStore={store} onDeal={compare} onRemove={remove} />
           ))}
         </ul>
       )}
@@ -222,20 +220,23 @@ export function WishlistView(ctx: SectionContext) {
   );
 }
 
-function WishRow({ item, ctx, onStore, onRemove }: { item: WishItem; ctx: SectionContext; onStore: (appid: number) => void; onRemove: (appid: number, title: string) => void }) {
+function WishRow({ item, ctx, onStore, onDeal, onRemove }: { item: WishItem; ctx: SectionContext; onStore: (appid: number) => void; onDeal: (appid: number) => void; onRemove: (appid: number, title: string) => void }) {
   const p = priceView(item);
-  const lowest = lowestText(item);
+  const notes = [addedText(item), endText(item.price), lowestText(item)].filter(Boolean).join(" · ");
+  const deal = dealView(item);
   const w = t.library.wishlist;
   return (
-    <li className={p.discount ? "wish is-sale" : "wish"}>
+    <li className={p.was ? "wish is-sale" : "wish"}>
       <div className="wish__main" role="group" aria-label={wishLabel(item)}>
         <Header url={item.imageUrl} />
         <div className="wish__text">
           <span className="wish__title">{item.title}</span>
-          <span className="wish__meta">
-            {addedText(item)}
-            {lowest && ` · ${lowest}`}
-          </span>
+          <span className="wish__meta">{notes}</span>
+          {deal && (
+            <button type="button" className={deal.cheaper ? "wish__deal is-cheaper" : "wish__deal"} data-nav onClick={() => onDeal(item.appid)} aria-label={`${deal.text}. ${w.dealOpen(item.title)}`}>
+              {deal.text}
+            </button>
+          )}
         </div>
         <div className="wish__price" aria-hidden="true">
           {p.discount && <span className="wish__discount">{p.discount}</span>}
@@ -249,7 +250,7 @@ function WishRow({ item, ctx, onStore, onRemove }: { item: WishItem; ctx: Sectio
         </div>
       </div>
       <div className="wish__actions">
-        {item.owned && <Owned id={item.owned} ctx={ctx} />}
+        <OfferOwned id={item.owned} ctx={ctx} />
         <button type="button" className="btn-ghost" data-nav onClick={() => onStore(item.appid)} aria-label={w.viewInSteamLabel(item.title)}>
           {w.viewInSteam}
         </button>

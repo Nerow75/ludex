@@ -163,6 +163,12 @@ describe("profil de joueur", () => {
     expect(p.line).toBe("4 h 30 par session en moyenne, 6 h pour la plus longue");
   });
 
+  it("seuils d'une autre période, sauf pour les succès", () => {
+    const annee = recap({ period: "year", totalSecs: 40 * H, sessions: 30, games: 3, bestStreak: 11, achievements: 60, momentSecs: [0, 0, 20 * H, 20 * H] });
+    expect(playerProfile(annee, titre).id).not.toBe("regular");
+    expect(playerProfile(annee, titre, "month").id).toBe("regular");
+  });
+
   it("l'explorateur quand beaucoup de jeux sont nouveaux", () => {
     const news = [1, 2, 3].map((i) => ({ gameId: `steam:${i}`, firstPlayed: i }));
     const p = playerProfile(recap({ totalSecs: 3 * H, sessions: 3, games: 3, newGames: news, momentSecs: [0, 0, H, 2 * H] }), titre);

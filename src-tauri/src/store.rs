@@ -244,6 +244,14 @@ pub struct Settings {
     /// Fond animé du mode canapé. Valeur inconnue : fixe, sans perdre le reste. Suit l'export.
     #[serde(deserialize_with = "or_default")]
     pub couch_backdrop: crate::custom_theme::CouchBackdrop,
+    #[serde(deserialize_with = "or_default")]
+    pub text_size: crate::accessibility::TextSize,
+    #[serde(deserialize_with = "or_default")]
+    pub motion: crate::accessibility::Motion,
+    #[serde(deserialize_with = "or_on")]
+    pub watch_giveaways: bool,
+    #[serde(deserialize_with = "or_on")]
+    pub watch_prices: bool,
 }
 
 #[derive(Debug, Clone, Copy, Default, PartialEq, Eq, Serialize, Deserialize)]
@@ -286,6 +294,10 @@ pub enum Accent {
 pub(crate) fn or_default<'de, D: Deserializer<'de>, T: Default + serde::de::DeserializeOwned>(d: D) -> Result<T, D::Error> {
     let raw = serde_json::Value::deserialize(d)?;
     Ok(serde_json::from_value(raw).unwrap_or_default())
+}
+
+fn or_on<'de, D: Deserializer<'de>>(d: D) -> Result<bool, D::Error> {
+    Ok(serde_json::Value::deserialize(d)?.as_bool().unwrap_or(true))
 }
 
 /// Réglages de l'émulation relus et nettoyés (illisibles = vides).
@@ -337,6 +349,10 @@ impl Default for Settings {
             custom_themes: Vec::new(),
             custom_theme: None,
             couch_backdrop: crate::custom_theme::CouchBackdrop::Still,
+            text_size: crate::accessibility::TextSize::P100,
+            motion: crate::accessibility::Motion::System,
+            watch_giveaways: true,
+            watch_prices: true,
         }
     }
 }
@@ -1175,6 +1191,15 @@ mod tests {
         // Fichier d'avant ce réglage : turquoise.
         let old: UserData = serde_json::from_str(r#"{"settings":{"theme":"dark"}}"#).unwrap();
         assert_eq!(old.settings.accent, Accent::Turquoise);
+    }
+
+    #[test]
+    fn stores_are_watched_unless_turned_off() {
+        let old: UserData = serde_json::from_str(r#"{"settings":{"theme":"light"}}"#).unwrap();
+        assert!(old.settings.watch_giveaways && old.settings.watch_prices);
+        let off: UserData = serde_json::from_str(r#"{"settings":{"watchGiveaways":false,"watchPrices":"non"}}"#).unwrap();
+        assert!(!off.settings.watch_giveaways && off.settings.watch_prices);
+        assert!(serde_json::to_string(&off).unwrap().contains(r#""watchGiveaways":false"#));
     }
 
     #[test]

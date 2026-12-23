@@ -10,8 +10,8 @@ export function ReviewPanel({ game, onReview }: { game: Game; onReview: (game: G
   return (
     <div className="fiche__block">
       <div className="fiche__row">
-        <p className="fiche__label" role="heading" aria-level={3}>{tx.title}</p>
-        {score !== null && <button type="button" className="fiche__link" data-nav onClick={open}>{tx.edit}</button>}
+        <p className="fiche__label" role="heading" aria-level={3} id="review-block">{tx.title}</p>
+        {score !== null && <button type="button" className="fiche__link" id="review-edit" aria-labelledby="review-edit review-block" data-nav onClick={open}>{tx.edit}</button>}
       </div>
       {score === null || !game.review ? (
         <button type="button" className="strip__note is-empty" data-nav onClick={open}>

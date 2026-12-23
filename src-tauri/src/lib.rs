@@ -2,6 +2,7 @@
 extern crate ludex_tr;
 
 mod i18n;
+mod accessibility;
 mod achievement_guides;
 mod achievement_lists;
 mod achievement_marks;
@@ -18,6 +19,8 @@ mod daily_copy;
 mod deeplink;
 mod diagnostic;
 mod epic_free;
+mod ggdeals;
+mod giveaways;
 mod discord;
 mod drives;
 mod epic_online;
@@ -47,6 +50,7 @@ mod recap;
 mod relocate;
 mod requirements;
 mod review;
+mod retro;
 mod retro_art;
 mod retro_info;
 mod screenshots;
@@ -1566,6 +1570,7 @@ fn after_scan(app: &tauri::AppHandle, state: &AppState) {
     resolve_news(app.clone());
     wishlist::resolve(app.clone());
     epic_free::resolve(app.clone());
+    giveaways::resolve(app.clone());
     gog_achievements::resolve(app.clone());
     refresh_tray(app, false);
     check_disks(app);
@@ -3108,6 +3113,7 @@ pub fn run() {
             // Jeux gratuits d'Epic : état à part (cache, fournée en attente), vérification horaire.
             app.manage(epic_free::State::load(&dir));
             epic_free::start(app.handle().clone());
+            app.manage(giveaways::State::load(&dir));
             app.manage(player_card::State::load(&dir));
             app.manage(AppState {
                 games: Mutex::default(),
@@ -3190,6 +3196,7 @@ pub fn run() {
             app.manage(steam_owned::SteamOwned::new(&app.state::<AppState>().data_dir));
             gog_achievements::init(&app.state::<AppState>().data_dir);
             steamgriddb::init(&app.state::<AppState>().data_dir);
+            ggdeals::init(&app.state::<AppState>().data_dir);
             achievement_guides::init(&app.state::<AppState>().data_dir);
             achievement_lists::init(&app.state::<AppState>().data_dir);
             // Déplacement de jeux : dossiers de travail restés d'un lancement précédent supprimés.
@@ -3207,6 +3214,7 @@ pub fn run() {
             // Thème choisi dans les Paramètres (la fenêtre est créée sombre par `tauri.conf.json`).
             let theme = lock(&app.state::<AppState>().data).map(|d| d.settings.clone()).unwrap_or_default();
             settings::apply_theme(app.handle(), &theme);
+            accessibility::apply(app.handle(), &theme);
             let shortcut = lock(&app.state::<AppState>().data).map(|d| d.settings.quick_shortcut.clone()).unwrap_or_default();
             quick::setup(app.handle(), &shortcut);
             // Liens `ludex://` : schéma enregistré par l'installeur ; en debug, vers cet exécutable.
@@ -3253,6 +3261,7 @@ pub fn run() {
                     flush_news(window.app_handle());
                     wishlist::flush(window.app_handle());
                     epic_free::flush(window.app_handle());
+                    giveaways::flush(window.app_handle());
                 }
                 if window.app_handle().try_state::<AppState>().is_some_and(|s| is_stale(&s)) {
                     let app = window.app_handle().clone();
@@ -3311,6 +3320,8 @@ pub fn run() {
             story::recap_rarest,
             story::save_story_image,
             story::save_review_image,
+            story::save_retro_image,
+            retro::retro,
             story::open_instagram,
             journal,
             game_achievements,
@@ -3341,6 +3352,14 @@ pub fn run() {
             open_wiki_page,
             epic_free::epic_free_games,
             epic_free::open_epic_free,
+            giveaways::giveaways,
+            giveaways::open_giveaway,
+            ggdeals::ggdeals_key,
+            ggdeals::ggdeals_key_save,
+            ggdeals::ggdeals_key_remove,
+            ggdeals::ggdeals_key_page,
+            ggdeals::open_ggdeals,
+            settings::set_store_watch,
             showcase,
             storage,
             uninstall_game,
@@ -3434,6 +3453,8 @@ pub fn run() {
             custom_theme::delete_custom_theme,
             custom_theme::set_custom_theme,
             custom_theme::set_couch_backdrop,
+            accessibility::set_text_size,
+            accessibility::set_motion,
             editions::add_editions,
             editions::remove_editions,
             settings::set_language,

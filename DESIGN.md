@@ -8,7 +8,7 @@ colors:
   line: "#333333"
   text: "#FFFFFF"
   text-soft: "#D9D9D9"
-  text-quiet: "#8A8A8A"
+  text-quiet: "#8B8B8B"
   ludex-teal: "#14B8A6"
   teal-text: "#2DD4BF"
   teal-soft: "#0F3B36"
@@ -156,7 +156,7 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 - **Surface** (#1A1A1A, `--lx-surface`) : cartes, survol des éléments sans fond.
 - **Surface levée** (#242424, `--lx-surface-2`) : élément en cours, survol sur une surface, info-bulle.
 - **Filet** (#333333, `--lx-border`) : contours et séparateurs, décoratifs (pas de seuil de contraste, sauf en Contraste élevé).
-- **Texte, texte doux, texte discret** (#FFFFFF, #D9D9D9, #8A8A8A).
+- **Texte, texte doux, texte discret** (#FFFFFF, #D9D9D9, #8B8B8B).
 
 ### États
 - **Succès** (#5EE08F), **attention** (#F3BD55, aussi `--lx-perfect` pour les succès tous débloqués), **danger** (#FF7A7A). Jamais d'accent ambre, orange ou rouge : ils se confondraient avec ces trois-là.
@@ -232,7 +232,7 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 - Une seule courbe : `--lx-ease` (`cubic-bezier(0.22, 1, 0.36, 1)`, sortie exponentielle).
 - Durées : `--lx-dur-1` 120 ms (appui, info-bulle, fondu des libellés), `--lx-dur-2` 160 ms (survol, changement d'état), `--lx-dur-3` 220 ms (panneau, fiche, barre latérale, entrées), `--lx-dur-4` 400 ms (fondu d'image, entrée de l'écran d'accueil).
 - Les boucles d'ambiance (fonds du mode canapé, écran de lancement, chargement) gardent leurs durées longues.
-- `prefers-reduced-motion` : aucune animation ni transition (règle commune d'`app.css`).
+- Animations réduites : aucune animation ni transition (règle commune d'`app.css`). Un seul signal, `data-motion="reduced"` sur `<html>`, posé par `applyMotion` (réglage « Animations » de Ludex, ou Windows) : jamais `@media (prefers-reduced-motion)` dans le CSS, `reducedMotion()` et `scrollBehavior()` de `src/lib/accessibility.ts` dans le code.
 - Le chat du logo se lève au survol, une seule fois et sans boucle ; c'est la seule exception au « survol qui ne déplace rien ».
 
 ## Components

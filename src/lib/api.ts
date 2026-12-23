@@ -1,3 +1,4 @@
+import type { Motion, TextSize } from "./accessibility";
 import { invoke } from "@tauri-apps/api/core";
 import { listen, type UnlistenFn } from "@tauri-apps/api/event";
 import { live, t, type Lang, type LanguageSetting } from "./i18n";
@@ -474,6 +475,25 @@ export const recapRarest = (period: RecapPeriod, back: number) => invoke<RareUnl
  * Rust les vérifie et ouvre lui-même le sélecteur d'enregistrement. Renvoie le nom du fichier, `null` si annulé.
  */
 export const saveStoryImage = (png: Uint8Array) => invoke<string | null>("save_story_image", png);
+export interface RetroMonth {
+  secs: number;
+  days: number;
+  achievements: number;
+  top: RecapGame | null;
+}
+export interface Retro {
+  recap: Recap;
+  countedFrom: string | null;
+  months: RetroMonth[];
+  hourSecs: number[];
+  playedDays: number;
+  perfect: { gameId: string; completedAt: number }[];
+  rarest: RareUnlock | null;
+  gone: { gameId: string; title: string; coverUrl: string }[];
+  leftOut: boolean;
+}
+export const retro = (back: number) => invoke<Retro>("retro", { back });
+export const saveRetroImage = (png: Uint8Array) => invoke<string | null>("save_retro_image", png);
 export const saveReviewImage = (png: Uint8Array) => invoke<string | null>("save_review_image", png);
 export const openInstagram = () => invoke<void>("open_instagram");
 /** Un succès (Steam ou GOG) avec la progression du compte (liste lue à la demande, pas pendant le scan). */
@@ -1222,8 +1242,14 @@ export interface SettingsInfo {
   /** Fond animé du mode canapé. */
   couchBackdrop: CouchBackdrop;
   couchFullscreen: boolean;
+  textSize: TextSize;
+  motion: Motion;
   editions: Editions | null;
+  watchGiveaways: boolean;
+  watchPrices: boolean;
 }
+export type StoreWatch = "giveaways" | "prices";
+export const setStoreWatch = (kind: StoreWatch, value: boolean) => invoke<SettingsInfo>("set_store_watch", { kind, value });
 /** Fond du mode canapé : image fixe (par défaut), dérive lente, particules, dégradé qui respire. */
 export type CouchBackdrop = "still" | "drift" | "particles" | "breathe";
 export const COUCH_BACKDROPS: readonly CouchBackdrop[] = ["still", "drift", "particles", "breathe"];
@@ -1236,6 +1262,8 @@ export const deleteCustomTheme = (id: string) => invoke<SettingsInfo>("delete_cu
 export const setCustomTheme = (id: string | null) => invoke<SettingsInfo>("set_custom_theme", { id });
 export const addEditions = () => invoke<SettingsInfo | null>("add_editions");
 export const removeEditions = () => invoke<SettingsInfo>("remove_editions");
+export const setTextSize = (size: TextSize) => invoke<SettingsInfo>("set_text_size", { size });
+export const setMotion = (motion: Motion) => invoke<SettingsInfo>("set_motion", { motion });
 export const setCouchBackdrop = (backdrop: CouchBackdrop) => invoke<SettingsInfo>("set_couch_backdrop", { backdrop });
 /** Types de notifications Windows (`notify.rs`). */
 export type NotificationKind = "download" | "news" | "lowDisk" | "update" | "savesError" | "sale" | "freeGames";
@@ -1305,7 +1333,7 @@ export interface DiagSource {
   /** Applis masquées d'office. */
   tools: string[];
 }
-export type DiagServiceId = "images" | "art" | "details" | "hltb" | "saves" | "requirements" | "news" | "workshop" | "wishlist" | "gog" | "epicfree" | "epic" | "steam" | "retroart";
+export type DiagServiceId = "images" | "art" | "details" | "hltb" | "saves" | "requirements" | "news" | "workshop" | "wishlist" | "gog" | "epicfree" | "epic" | "steam" | "retroart" | "giveaways" | "ggdeals";
 export interface DiagService {
   id: DiagServiceId;
   label: string;
@@ -1546,8 +1574,14 @@ export interface WishPrice {
   currency: string;
   initial: number;
   final: number;
-  /** Remise en %, 0 sans promo. */
+  /** Remise en %, 0 sans promo, 100 pour un jeu offert. */
   discount: number;
+  until?: number;
+}
+export interface WishDeal {
+  price: number;
+  lowest?: number;
+  currency: string;
 }
 /** Jeu de la liste de souhaits. */
 export interface WishItem {
@@ -1567,11 +1601,14 @@ export interface WishItem {
   imageUrl: string;
   /** Id du jeu dans la bibliothèque : « Déjà à toi ». */
   owned: string | null;
+  deal: WishDeal | null;
 }
 export interface Wishlist {
   items: WishItem[];
   /** Dernière relecture complète des prix. */
   checked: number | null;
+  watching: boolean;
+  compared: boolean;
 }
 /** Résultat de la recherche de la boutique Steam. */
 export interface WishHit {
@@ -1625,6 +1662,7 @@ export interface FreeGames {
   checked: number | null;
   /** Une lecture tourne (`epic-free-changed` à la fin). */
   loading: boolean;
+  off: boolean;
 }
 /** Jeux gratuits d'Epic depuis le cache ; relecture en fond si elle est due. */
 export const epicFreeGames = () => invoke<FreeGames>("epic_free_games");
@@ -1635,6 +1673,33 @@ export const onEpicFreeChanged = (handler: (free: FreeGames) => void): Promise<U
 /** Nouvelle fournée (titres), quand aucune notification Windows n'est partie. */
 export const onEpicFreeNew = (handler: (titles: string[]) => void): Promise<UnlistenFn> =>
   listen<string[]>("epic-free-new", (e) => handler(e.payload));
+
+export type GiftShop = "steam" | "gog" | "ubisoft" | "ea" | "battlenet" | "itch" | "drmfree";
+export interface Gift {
+  id: string;
+  title: string;
+  shop: GiftShop;
+  end: number | null;
+  imageUrl: string | null;
+  owned: string | null;
+}
+export interface Giveaways {
+  items: Gift[];
+  checked: number | null;
+  loading: boolean;
+  off: boolean;
+}
+export const giveaways = () => invoke<Giveaways>("giveaways");
+export const openGiveaway = (id: string | null) => invoke<void>("open_giveaway", { id });
+export const onGiveawaysChanged = (handler: (list: Giveaways) => void): Promise<UnlistenFn> => listen<Giveaways>("giveaways-changed", (e) => handler(e.payload));
+export const onGiveawaysNew = (handler: (gifts: Pick<Gift, "title" | "shop">[]) => void): Promise<UnlistenFn> =>
+  listen<Pick<Gift, "title" | "shop">[]>("giveaways-new", (e) => handler(e.payload));
+
+export const ggDealsKey = () => invoke<{ saved: boolean }>("ggdeals_key");
+export const ggDealsKeySave = (key: string) => invoke<{ saved: boolean }>("ggdeals_key_save", { key });
+export const ggDealsKeyRemove = () => invoke<{ saved: boolean }>("ggdeals_key_remove");
+export const ggDealsKeyPage = () => invoke<void>("ggdeals_key_page");
+export const openGgDeals = (appid: number | null) => invoke<void>("open_ggdeals", { appid });
 
 // Compte GOG facultatif (`gog_online`) : connexion par la page de GOG, jeux possédés pas installés,
 // installation par l'installeur hors ligne officiel. Aucun jeton ne vient jusqu'ici ; le front

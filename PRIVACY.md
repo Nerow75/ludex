@@ -2,7 +2,7 @@
 
 **Français** · [English](PRIVACY.en.md)
 
-Ludex est un lanceur de jeux local. Il n'a ni serveur ni télémétrie et ne demande aucun compte (les comptes GOG et Epic Games, la clé Web API Steam et la clé SteamGridDB sont facultatifs et coupés par défaut) : aucune statistique d'usage, aucun rapport de plantage, aucun identifiant de ton PC n'est envoyé. Ce document liste tout ce que Ludex contacte sur Internet et ce qu'il y envoie. Il est tenu à jour à partir du code (version 0.3).
+Ludex est un lanceur de jeux local. Il n'a ni serveur ni télémétrie et ne demande aucun compte (les comptes GOG et Epic Games, la clé Web API Steam, la clé SteamGridDB et la clé GG.deals sont facultatifs et coupés par défaut) : aucune statistique d'usage, aucun rapport de plantage, aucun identifiant de ton PC n'est envoyé. Ce document liste tout ce que Ludex contacte sur Internet et ce qu'il y envoie. Il est tenu à jour à partir du code (version 0.3).
 
 ## Ce que Ludex lit sur ton PC
 
@@ -12,7 +12,7 @@ Ce que Ludex écrit reste dans `%APPDATA%\com.ludex.app` (préférences, histori
 
 ## Services contactés
 
-Toutes les requêtes partent directement de ton PC vers le service, en HTTPS, sans cookie ni identifiant. Chaque service voit ton adresse IP et l'en-tête `User-Agent` de Ludex (`Ludex (lanceur de jeux)`, avec le numéro de version pour HowLongToBeat, `Ludex` seul pour la base des sauvegardes), comme pour toute connexion. Les redirections sont refusées pour les images, HowLongToBeat, les actualités, la configuration requise, les succès, les mods et la liste de souhaits ; elles sont suivies pour les mises à jour (fichiers des releases GitHub), la base des sauvegardes, la recherche de jaquettes et les fiches Steam.
+Toutes les requêtes partent directement de ton PC vers le service, en HTTPS, sans cookie ni identifiant. Chaque service voit ton adresse IP et l'en-tête `User-Agent` de Ludex (`Ludex (lanceur de jeux)`, avec le numéro de version pour HowLongToBeat, `Ludex` seul pour la base des sauvegardes), comme pour toute connexion. Les redirections sont refusées pour les images, HowLongToBeat, les actualités, la configuration requise, les succès, les mods, la liste de souhaits, les jeux offerts et GG.deals ; elles sont suivies pour les mises à jour (fichiers des releases GitHub), la base des sauvegardes, la recherche de jaquettes et les fiches Steam.
 
 ### Mises à jour de Ludex
 
@@ -48,10 +48,10 @@ Toutes les requêtes partent directement de ton PC vers le service, en HTTPS, sa
 | --- | --- | --- |
 | `store.steampowered.com/api/storesearch` | Après un scan, pour chaque jeu hors Steam sans jaquette | Titre du jeu, langue, pays `FR` |
 | `store.steampowered.com/api/storesearch` | À l'ouverture de « Pas installés », pour chaque jeu Ubisoft ou Amazon Games possédé dont l'image n'est pas connue (80 au plus à la fois, chaque titre gardé) | Titre du jeu, langue, pays `FR` |
-| `store.steampowered.com/api/storesearch` | À l'ouverture de la fenêtre « Images » d'un jeu et à chaque recherche dedans, pour proposer des images (tous les jeux, ceux d'émulateur et ceux ajoutés à la main compris) | Titre du jeu ou texte tapé (100 caractères au plus), langue, pays `FR` |
-| `store.steampowered.com/api/storesearch` | Quand tu cherches un jeu dans la liste de souhaits | Le texte tapé (une ligne, 100 caractères au plus), langue, pays `FR` |
+| `api.steampowered.com/IStoreQueryService/SearchSuggestions` | À l'ouverture de la fenêtre « Images » d'un jeu et à chaque recherche dedans, pour proposer des images (tous les jeux, ceux d'émulateur et ceux ajoutés à la main compris) | Titre du jeu ou texte tapé (100 caractères au plus), langue, pays `FR` |
+| `api.steampowered.com/IStoreQueryService/SearchSuggestions` | Quand tu cherches un jeu dans la liste de souhaits | Le texte tapé (une ligne, 100 caractères au plus), langue, pays `FR` |
 | `store.steampowered.com/api/appdetails` | À l'ouverture de l'onglet Aperçu d'un jeu (configuration requise, gardée 30 jours) | Numéro Steam du jeu (appid), langue |
-| `store.steampowered.com/api/appdetails` | Une fois par jour au plus (prix de la liste de souhaits) | Numéros Steam des jeux de la liste, pays `fr` |
+| `api.steampowered.com/IStoreBrowseService/GetItems` | Prix de la liste de souhaits : une fois par jour, et peu après la fin d'une promo connue ; jamais si tu coupes « Suivre les prix de mes souhaits » | Numéros Steam des jeux de la liste, langue, pays `FR` |
 | `api.steampowered.com/IStoreBrowseService/GetItems` | Après un scan (fiches des jeux, chemins des images), gardé 30 jours ; dans la fenêtre « Images » d'un jeu, pour les jeux trouvés | Numéros Steam des jeux, langue, pays `FR` |
 | `api.steampowered.com/IStoreService/GetTagList` | Tous les 30 jours au plus | Langue |
 | `api.steampowered.com/ISteamNews/GetNewsForApp` | À l'ouverture d'une fiche (si les annonces ont plus de 6 h), et une fois par jour pour les jeux « En cours » | Numéro Steam du jeu |
@@ -70,6 +70,15 @@ Toutes les requêtes partent directement de ton PC vers le service, en HTTPS, sa
 | Hôte | Quand | Envoyé |
 | --- | --- | --- |
 | `store-site-backend-static.ak.epicgames.com/freeGamesPromotions` | À l'ouverture de la section « Souhaits », et en fond (toutes les 6 h au plus, peu après le début ou la fin d'une offre) si la notification « Jeux gratuits sur Epic » est activée | Langue de Ludex (`fr` ou `en-US`) et pays `FR` ; rien d'autre |
+
+### Jeux offerts par les autres boutiques (sans compte)
+
+| Hôte | Quand | Envoyé |
+| --- | --- | --- |
+| `api.steampowered.com/IStoreQueryService/Query` | Aux mêmes moments que les jeux gratuits d'Epic (toutes les 6 h au plus) | Rien sur toi : la question « quels jeux payants sont offerts en ce moment », langue, pays `FR` |
+| `www.gamerpower.com/api/giveaways` | Aux mêmes moments | Rien : adresse fixe, la même pour tout le monde |
+
+[GamerPower](https://www.gamerpower.com) est un site indépendant qui tient la liste des jeux offerts (GOG, Ubisoft, EA, Battle.net, itch.io, jeux sans DRM). Sa page s'ouvre dans ton navigateur seulement si tu cliques sur « Voir l'offre » ou sur son nom ; il peut y toucher une commission sur ses propres liens, Ludex n'en ajoute aucun et ne touche rien. « Montrer les jeux offerts » (Paramètres, Comptes et Discord) coupe toutes ces lectures, celle d'Epic comprise.
 
 ### HowLongToBeat
 
@@ -125,6 +134,16 @@ Seulement si tu colles ta clé SteamGridDB personnelle dans la fenêtre « Image
 
 « Obtenir une clé » ouvre `www.steamgriddb.com/profile/preferences/api` dans ton navigateur. Tes propres images, choisies, collées ou déposées, restent sur ton PC.
 
+### Clé GG.deals facultative (absente par défaut)
+
+Seulement si tu colles ta clé GG.deals personnelle dans Paramètres > Comptes et Discord, Ludex montre pour chaque souhait le meilleur prix des boutiques officielles et le plus bas historique, lus sur [GG.deals](https://gg.deals). La clé est vérifiée en demandant le prix de Portal 2, puis chiffrée pour ton compte Windows (DPAPI) dans `comptes.bin`, jamais montrée à l'interface, dans le journal, le Diagnostic ni l'export. « Retirer la clé » l'efface avec les prix gardés. GG.deals peut relier cette clé à ton compte chez lui, donc savoir quels jeux tu suis.
+
+| Hôte | Quand | Envoyé |
+| --- | --- | --- |
+| `api.gg.deals/v1/prices/by-steam-app-id` | À l'enregistrement de la clé, puis une fois par jour au plus et par jeu suivi, tant que le suivi des prix est actif | Ta clé, les numéros Steam des jeux de la liste, région `fr` |
+
+« Obtenir une clé » ouvre `gg.deals/api` dans ton navigateur ; un clic sur le prix comparé ouvre la page du jeu sur `gg.deals`.
+
 ### Images
 
 Ces adresses sont construites par Ludex à partir d'un numéro Steam ou d'un nom d'image ; Ludex télécharge certaines images dans son cache, l'interface en affiche d'autres directement.
@@ -136,7 +155,8 @@ Ces adresses sont construites par Ludex à partir d'un numéro Steam ou d'un nom
 | `clan.akamai.steamstatic.com`, `clan.fastly.steamstatic.com` | Images des actualités Steam | Adresse de l'image |
 | `images.steamusercontent.com` | Vignettes des mods Workshop | Adresse de la vignette |
 | `cdn1.epicgames.com`, `cdn2.unrealengine.com` | Images des jeux gratuits d'Epic, vignettes des jeux Epic pas installés (compte Epic connecté) | Adresse de l'image (réduite par le CDN) |
-| `shared.akamai.steamstatic.com` | En-têtes des jeux Steam pas installés | Adresse de l'image (numéro Steam du jeu dedans) |
+| `www.gamerpower.com` | Images des jeux offerts par les autres boutiques | Adresse de l'image |
+| `shared.akamai.steamstatic.com` | En-têtes des jeux Steam pas installés ou offerts | Adresse de l'image (numéro Steam du jeu dedans) |
 | `images.gog-statics.com` | Vignettes des jeux GOG pas installés (compte GOG connecté) | Adresse de la vignette |
 | `raw.githubusercontent.com` | Jaquettes des jeux d'émulateur (libretro-thumbnails) | Adresse de l'image |
 
@@ -150,7 +170,7 @@ Ces adresses sont construites par Ludex à partir d'un numéro Steam ou d'un nom
 ## Ce qui part seulement si tu le fais
 
 - **Titres** : le titre envoyé à Steam, au Microsoft Store, à HowLongToBeat, à Wikidata et à SteamGridDB est celui que Ludex affiche. Pour un jeu « Autres », il vient du nom de l'exécutable ou du dossier ; si tu renommes un jeu, c'est le nouveau titre qui est utilisé. Les alias de recherche, eux, restent sur ton PC.
-- **Liens** : « Voir le dépôt », « Lire sur Steam », « Voir dans Steam », « Voir sur Epic » ouvrent ton navigateur, Steam ou le launcher Epic sur une adresse fixée par Ludex.
+- **Liens** : « Voir le dépôt », « Lire sur Steam », « Voir dans Steam », « Voir sur Epic », « Voir l'offre » ouvrent ton navigateur, Steam ou le launcher Epic sur une adresse fixée par Ludex.
 - **Don** : « Ouvrir Ko-fi » (Paramètres, À propos) ouvre `ko-fi.com/nerow` dans ton navigateur. Ludex n'y transmet rien et ne sait pas si tu as donné ; le don se fait entièrement sur Ko-fi, selon ses propres règles.
 - **Rapport de diagnostic** : copié dans le presse-papiers seulement quand tu cliques sur « Copier le rapport ». Il est anonymisé (dossier et nom d'utilisateur remplacés par `%USERPROFILE%` et `%USERNAME%`, compte Steam masqué) ; tu choisis à qui l'envoyer.
 - **Signaler un problème** : « Ouvrir GitHub » ouvre dans ton navigateur une page `github.com/Nerow75/ludex/issues/new` déjà remplie avec le texte affiché dans Ludex, donc transmis à GitHub à l'ouverture et publié seulement si tu valides là-bas : versions de Ludex, de Windows et de WebView2, launchers présents avec leur nombre de jeux, services en erreur, module des dernières erreurs du journal. Aucun dossier, titre de jeu ni texte d'erreur. « Copier le message » met le rapport de diagnostic complet dans le presse-papiers, à envoyer en privé : il cite des dossiers et des titres de jeux.

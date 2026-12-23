@@ -155,7 +155,7 @@ pub fn on_shortcut<R: Runtime>(app: &AppHandle<R>, _shortcut: &Shortcut, event: 
 }
 
 fn create<R: Runtime>(app: &AppHandle<R>) -> tauri::Result<WebviewWindow<R>> {
-    WebviewWindowBuilder::new(app, LABEL, WebviewUrl::App("quick.html".into()))
+    let window = WebviewWindowBuilder::new(app, LABEL, WebviewUrl::App("quick.html".into()))
         .title(tr!("Ludex : recherche rapide", "Ludex: quick search"))
         .inner_size(WIDTH, HEIGHT)
         .resizable(false)
@@ -170,7 +170,13 @@ fn create<R: Runtime>(app: &AppHandle<R>) -> tauri::Result<WebviewWindow<R>> {
         .center()
         .theme(crate::settings::current_window_theme(app))
         .background_color(Color(0x1A, 0x1A, 0x1A, 0xFF))
-        .build()
+        .build()?;
+    window.set_zoom(crate::accessibility::zoom())?;
+    Ok(window)
+}
+
+fn size(zoom: f64, area_width: f64, area_height: f64) -> (f64, f64) {
+    ((WIDTH * zoom).min(area_width), (HEIGHT * zoom).min(area_height))
 }
 
 /// Affiche la fenêtre sur l'écran de la souris, ou la cache si elle est déjà là.
@@ -202,11 +208,12 @@ fn show<R: Runtime>(app: &AppHandle<R>, window: &WebviewWindow<R>) {
         Some(m) => {
             let area = m.work_area();
             let scale = m.scale_factor();
-            let (w, h) = ((WIDTH * scale).round() as u32, (HEIGHT * scale).round() as u32);
+            let (width, height) = size(crate::accessibility::zoom(), f64::from(area.size.width) / scale, f64::from(area.size.height) / scale);
+            let (w, h) = ((width * scale).round() as u32, (height * scale).round() as u32);
             let (x, y) = place(area.position.x, area.position.y, area.size.width, area.size.height, w, h);
             let _ = window.set_position(PhysicalPosition::new(x, y));
             // Écran d'une autre échelle : la taille logique est reprise après le déplacement.
-            let _ = window.set_size(LogicalSize::new(WIDTH, HEIGHT));
+            let _ = window.set_size(LogicalSize::new(width, height));
         }
         None => {
             let _ = window.center();
@@ -228,6 +235,13 @@ pub fn hide<R: Runtime>(app: &AppHandle<R>) {
 mod tests {
     use super::*;
     use tauri_plugin_global_shortcut::Code;
+
+    #[test]
+    fn window_grows_with_the_text_and_stays_on_screen() {
+        assert_eq!(size(1.0, 1920.0, 1040.0), (640.0, 448.0));
+        assert_eq!(size(1.5, 1920.0, 1040.0), (960.0, 672.0));
+        assert_eq!(size(2.0, 1280.0, 680.0), (1280.0, 680.0));
+    }
 
     #[test]
     fn default_shortcut_is_alt_space() {
