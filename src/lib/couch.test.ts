@@ -1,7 +1,10 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { couchKey, dustParticles, couchKeyAction, couchPadAction, couchRows, initialFocus, localDate, stepRow, todaySecs } from "./couch";
+import { achievementsOwner, couchKey, dustParticles, couchKeyAction, couchPadAction, couchRows, initialFocus, letterStep, localDate, nameFrom, neighbour, stepRow, todaySecs } from "./couch";
 import { jeu, jeuAmbiance, JOUR, maintenant } from "../test/jeu";
+import type { Collection } from "./api";
 import { setLang } from "./i18n";
+import { NO_RULES } from "./smart";
+import { groupVersions } from "./versions";
 
 beforeEach(() => {
   vi.useFakeTimers();
@@ -67,10 +70,25 @@ describe("couchRows : rangées du mode canapé", () => {
 
   it("rangées limitées, sauf « Tous les jeux »", () => {
     const games = Array.from({ length: 30 }, (_, i) => jeu({ favorite: true, lastPlayed: ilYa(i + 1) }));
-    const rows = couchRows(games, aucun, 5);
+    const rows = couchRows(games, aucun, [], 5);
     expect(rangee(rows, "favorites")!.games).toHaveLength(5);
     expect(rangee(rows, "recent")!.games).toHaveLength(5);
     expect(rangee(rows, "all")!.games).toHaveLength(30);
+  });
+
+  it("collections après Récents, complètes et de A à Z, vides et jeux masqués absents", () => {
+    const b = jeu({ title: "B", lastPlayed: ilYa(1) });
+    const a = jeu({ title: "A" });
+    const cache = jeu({ title: "C", hidden: true });
+    const collection = (id: string, name: string, games: string[]): Collection => ({ id, name, games });
+    const auto: Collection = { id: "auto", name: "Jamais lancés", games: [], rules: { ...NO_RULES, played: "never" } };
+    const rows = couchRows([b, a, cache], aucun, [collection("1", "Soirées", [b.id, a.id, cache.id]), collection("2", "Vide", [cache.id]), auto], 1);
+    expect(rows.map((r) => [r.id, r.title, titres(r.games), !!r.sorted])).toEqual([
+      ["recent", "Récents", ["B"], false],
+      ["col:1", "Soirées", ["A", "B"], true],
+      ["col:auto", "Jamais lancés", ["A"], true],
+      ["all", "Tous les jeux", ["A", "B"], true],
+    ]);
   });
 });
 
@@ -93,15 +111,17 @@ describe("initialFocus : jaquette choisie à l'ouverture", () => {
 
 describe("couchKeyAction : clavier", () => {
   it("touches reconnues", () => {
-    const touches = ["ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Enter", " ", "PageUp", "PageDown", "Home", "End", "Escape", "Backspace", "F11"];
+    const touches = ["ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Enter", " ", "PageUp", "PageDown", "Home", "End", "Escape", "Backspace", "F11", "F10", "ContextMenu"];
     expect(touches.map((key) => couchKeyAction({ key }))).toEqual([
-      "up", "down", "left", "right", "confirm", "fiche", "prevRow", "nextRow", "first", "last", "back", "back", "fullscreen",
+      "up", "down", "left", "right", "confirm", "fiche", "prevRow", "nextRow", "first", "last", "back", "back", "fullscreen", "menu", "menu",
     ]);
   });
   it("Ctrl+D favori, Ctrl+F recherche, autres raccourcis ignorés", () => {
     expect(couchKeyAction({ key: "d", ctrlKey: true })).toBe("favorite");
     expect(couchKeyAction({ key: "D", ctrlKey: true })).toBe("favorite");
     expect(couchKeyAction({ key: "f", ctrlKey: true })).toBe("search");
+    expect(couchKeyAction({ key: "ArrowLeft", ctrlKey: true })).toBe("prevFilter");
+    expect(couchKeyAction({ key: "ArrowRight", ctrlKey: true })).toBe("nextFilter");
     expect(couchKeyAction({ key: "k", ctrlKey: true })).toBeNull();
     expect(couchKeyAction({ key: "Enter", altKey: true })).toBeNull();
     expect(couchKeyAction({ key: "a" })).toBeNull();
@@ -114,8 +134,8 @@ describe("couchPadAction : manette", () => {
       "confirm", "fiche", "favorite", "back", "prevRow", "nextRow", "exit", "left",
     ]);
   });
-  it("Vue recherche, gâchettes launcher de la recherche, Menu seul : rien", () => {
-    expect(["nextSort", "prevFilter", "nextFilter", "menu"].map((a) => couchPadAction(a as never))).toEqual(["search", "prevFilter", "nextFilter", null]);
+  it("Vue recherche, gâchettes lettre ou filtre voisin, Menu menu", () => {
+    expect(["nextSort", "prevFilter", "nextFilter", "menu"].map((a) => couchPadAction(a as never))).toEqual(["search", "prevFilter", "nextFilter", "menu"]);
   });
 });
 
@@ -134,7 +154,50 @@ describe("todaySecs : temps de jeu du jour", () => {
   });
 });
 
+describe("letterStep : saut de lettre en lettre", () => {
+  const liste = ["2048", "Abzu", "Aragami", "Éden", "Etherlords", "Zelda"].map((title) => ({ title }));
+  it("vers la première jaquette de la lettre suivante, accents compris", () => {
+    expect(letterStep(liste, 0, 1)).toBe(1);
+    expect(letterStep(liste, 1, 1)).toBe(3);
+    expect(letterStep(liste, 4, 1)).toBe(5);
+  });
+  it("en arrière : début de la lettre, puis lettre précédente", () => {
+    expect(letterStep(liste, 4, -1)).toBe(3);
+    expect(letterStep(liste, 3, -1)).toBe(1);
+    expect(letterStep(liste, 1, -1)).toBe(0);
+  });
+  it("aux bouts : reste dans la liste", () => {
+    expect(letterStep(liste, 5, 1)).toBe(5);
+    expect(letterStep(liste, 0, -1)).toBe(0);
+    expect(letterStep([{ title: "Abzu" }, { title: "Aragami" }], 0, 1)).toBe(1);
+    expect(letterStep([], 0, 1)).toBe(-1);
+  });
+});
+
+describe("achievementsOwner : version qui porte les succès", () => {
+  it("la version Steam quand la carte montre celle d'Epic", () => {
+    const steam = jeu({ title: "Hades", achievements: { store: "steam", total: 49, unlocked: 3, lastUnlocked: null } });
+    const epic = jeu({ id: "epic:1", title: "Hades", platform: "epic", lastPlayed: ilYa(1) });
+    const [carte] = groupVersions([steam, epic]);
+    expect(carte.id).toBe("epic:1");
+    expect(achievementsOwner(carte).id).toBe(steam.id);
+  });
+  it("le jeu lui-même sans succès ou sans autre version", () => {
+    const seul = jeu();
+    expect(achievementsOwner(seul)).toBe(seul);
+  });
+});
+
 describe("divers", () => {
+  it("nameFrom : majuscule au début, espaces retirés", () => {
+    expect(nameFrom("soirées ")).toBe("Soirées");
+    expect(nameFrom("élite")).toBe("Élite");
+    expect(nameFrom(" ")).toBe("");
+  });
+  it("neighbour : en boucle", () => {
+    expect(neighbour(["a", "b", "c"], "c", 1)).toBe("a");
+    expect(neighbour(["a", "b", "c"], "a", -1)).toBe("c");
+  });
   it("localDate", () => {
     expect(localDate(new Date(2026, 0, 5))).toBe("2026-01-05");
   });

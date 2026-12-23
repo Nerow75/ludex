@@ -27,6 +27,8 @@ import { formatPlaytime } from "../lib/format";
 import { formatNumber, t, useLang } from "../lib/i18n";
 import { spatialNext } from "../lib/spatial";
 import { CouchCard } from "./CouchCard";
+import { reveal } from "./couchFocus";
+import { CouchHints, hint, type PanelHint } from "./CouchPanel";
 import { ChevronRightIcon, SearchIcon } from "./Icons";
 
 /** Ce que `CouchMode` relaie à la recherche : actions de la manette et touches du clavier. */
@@ -44,6 +46,7 @@ interface Props {
   initial: string;
   /** Fiche ouverte par-dessus : la recherche reste en place, cachée. */
   hidden: boolean;
+  idle: boolean;
   onPlay: (game: Game) => void;
   onFiche: (game: Game) => void;
   onFavorite: (game: Game) => void;
@@ -57,21 +60,7 @@ interface Props {
 const FIRST = "g:";
 const FIRST_KEY = `k:${COUCH_LETTERS[0]}`;
 
-const scrollBehavior = (): ScrollBehavior => (window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth");
-
-/** Garde un élément entier dans sa zone qui défile (`data-scroll`), avec la place du contour. */
-function reveal(el: HTMLElement) {
-  const area = el.closest<HTMLElement>("[data-scroll]");
-  if (!area) return;
-  const margin = parseFloat(getComputedStyle(area).paddingTop) || 0;
-  const top = el.getBoundingClientRect().top - area.getBoundingClientRect().top + area.scrollTop;
-  const high = top - margin;
-  const low = top + el.offsetHeight + margin - area.clientHeight;
-  const y = high < area.scrollTop ? high : low > area.scrollTop ? low : null;
-  if (y !== null) area.scrollTo({ top: y, behavior: scrollBehavior() });
-}
-
-export function CouchSearch({ games, playing, pad, initial, hidden, onPlay, onFiche, onFavorite, onChosen, onClose, control }: Props) {
+export function CouchSearch({ games, playing, pad, initial, hidden, idle, onPlay, onFiche, onFavorite, onChosen, onClose, control }: Props) {
   const lang = useLang();
   const text = t.extras.couch.search;
   const [query, setQuery] = useState(initial);
@@ -103,12 +92,12 @@ export function CouchSearch({ games, playing, pad, initial, hidden, onPlay, onFi
   useEffect(() => onChosen(chosen), [chosen, onChosen]);
 
   useEffect(() => {
-    if (hidden || !current) return;
+    if (hidden || idle || !current) return;
     const el = root.current?.querySelector<HTMLElement>(`[data-key="${CSS.escape(current)}"]`);
     if (!el) return;
     el.focus({ preventScroll: true });
     reveal(el);
-  }, [current, hidden, picker, results]);
+  }, [current, hidden, idle, picker, results]);
 
   const items = (zone: string) => [...(root.current?.querySelectorAll<HTMLElement>(`${zone} [data-key]`) ?? [])];
   const panelItems = () => items(".couch__panel");
@@ -241,6 +230,26 @@ export function CouchSearch({ games, playing, pad, initial, hidden, onPlay, onFi
 
   const hints = t.extras.couch.hints;
   const names = t.extras.keys;
+  const picked = chosen !== null && focus !== FIRST;
+  const footer: PanelHint[] = pad
+    ? [
+        hint(["A"], [], chosen ? hints.play : hints.confirm),
+        ...(picker
+          ? []
+          : [
+              hint(["X"], [], chosen ? hints.fiche : text.erase),
+              hint(["Y"], [], chosen ? hints.favorite : text.space),
+              hint(["LT", "RT"], [], text.hints.launcher),
+            ]),
+        ...(onGames ? [hint(["view"], [], text.hints.keyboard)] : []),
+        hint(["B"], [], picker ? hints.back : text.hints.close),
+      ]
+    : [
+        hint([], ["A", "…", "Z"], text.hints.type),
+        hint([], [names.enter], chosen ? hints.play : hints.confirm),
+        ...(picked ? [hint([], [names.space], hints.fiche), hint([], ["Ctrl", "D"], hints.favorite)] : []),
+        hint([], [names.esc], picker ? hints.back : text.hints.close),
+      ];
   return (
     <>
       <section ref={root} className="couch__search" role="search" aria-label={text.label} hidden={hidden}>
@@ -327,28 +336,7 @@ export function CouchSearch({ games, playing, pad, initial, hidden, onPlay, onFi
         </div>
       </section>
 
-      {!hidden && (
-        <footer className="couch__keys" aria-hidden>
-          {pad ? (
-            <>
-              <span><kbd className="pad">A</kbd> {chosen ? hints.play : hints.confirm}</span>
-              {!picker && <span><kbd className="pad">X</kbd> {chosen ? hints.fiche : text.erase}</span>}
-              {!picker && <span><kbd className="pad">Y</kbd> {chosen ? hints.favorite : text.space}</span>}
-              {!picker && <span><kbd>LT</kbd><kbd>RT</kbd> {text.hints.launcher}</span>}
-              {onGames && <span><kbd>{t.app.key.view}</kbd> {text.hints.keyboard}</span>}
-              <span><kbd className="pad">B</kbd> {picker ? hints.back : text.hints.close}</span>
-            </>
-          ) : (
-            <>
-              <span><kbd>A</kbd>…<kbd>Z</kbd> {text.hints.type}</span>
-              <span><kbd>{names.enter}</kbd> {chosen ? hints.play : hints.confirm}</span>
-              {chosen && focus !== FIRST && <span><kbd>{names.space}</kbd> {hints.fiche}</span>}
-              {chosen && focus !== FIRST && <span><kbd>Ctrl</kbd><kbd>D</kbd> {hints.favorite}</span>}
-              <span><kbd>{names.esc}</kbd> {picker ? hints.back : text.hints.close}</span>
-            </>
-          )}
-        </footer>
-      )}
+      {!hidden && <CouchHints pad={pad} hints={footer} hidden={idle} />}
     </>
   );
 }

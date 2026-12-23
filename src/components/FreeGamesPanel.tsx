@@ -59,7 +59,8 @@ export function FreeGamesPanel({ ctx }: { ctx: SectionContext }) {
           {items.map((o) => {
             const game = o.owned ? ctx.games.find((g) => g.id === o.owned) : undefined;
             return (
-              <li key={`${o.id}-${o.start}`} className={o.current ? "freebie is-now" : "freebie"} role="group" aria-label={offerLabel(o)}>
+              <li key={`${o.id}-${o.start}`} className={o.current ? "freebie is-now" : "freebie"}>
+                <span className="sr-only">{offerLabel(o)}</span>
                 <Thumb url={o.imageUrl} />
                 <span className="freebie__badge" aria-hidden="true">{o.current ? f.now : f.soon}</span>
                 <div className="freebie__text" aria-hidden="true">

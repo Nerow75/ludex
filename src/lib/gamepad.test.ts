@@ -1,11 +1,32 @@
 import { describe, expect, it } from "vitest";
-import { PadReader, type PadSnapshot } from "./gamepad";
+import { padFamily, padName, PadReader, type PadSnapshot } from "./gamepad";
 
 /** Relevé : boutons enfoncés (numéros du « standard mapping ») et stick gauche. */
 const releve = (boutons: number[] = [], x = 0, y = 0): PadSnapshot => {
   const pressed = Array.from({ length: 17 }, (_, i) => boutons.includes(i));
   return { pressed, axes: [x, y, 0, 0] };
 };
+
+describe("padFamily et padName : noms des boutons selon la manette", () => {
+  it("reconnaît la manette à son nom ou à son fabricant", () => {
+    expect(padFamily("Xbox 360 Controller (XInput STANDARD GAMEPAD)")).toBe("xbox");
+    expect(padFamily("DualSense Wireless Controller (STANDARD GAMEPAD Vendor: 054c Product: 0ce6)")).toBe("playstation");
+    expect(padFamily("Wireless Controller (STANDARD GAMEPAD Vendor: 054c Product: 09cc)")).toBe("playstation");
+    expect(padFamily("Pro Controller (STANDARD GAMEPAD Vendor: 057e Product: 2009)")).toBe("nintendo");
+    expect(padFamily("")).toBe("xbox");
+  });
+  it("le bouton du bas est ✕ chez Sony et B chez Nintendo", () => {
+    expect((["A", "B", "RB"] as const).map((k) => padName(k, "xbox"))).toEqual(["A", "B", "RB"]);
+    expect((["A", "B", "RB"] as const).map((k) => padName(k, "playstation"))).toEqual(["✕", "○", "R1"]);
+    expect((["A", "B", "RB"] as const).map((k) => padName(k, "nintendo"))).toEqual(["B", "A", "R"]);
+  });
+  it("Vue et Menu : nom traduit quand la manette n'en a pas d'autre", () => {
+    expect(padName("menu", "xbox")).toBeNull();
+    expect(padName("view", "playstation")).toBeNull();
+    expect(padName("menu", "playstation")).toBe("Options");
+    expect(padName("view", "nintendo")).toBe("−");
+  });
+});
 
 describe("PadReader", () => {
   it("un bouton agit à l'appui, pas tant qu'il reste enfoncé", () => {

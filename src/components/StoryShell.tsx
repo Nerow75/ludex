@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { createPortal } from "react-dom";
+import { reducedMotion } from "../lib/accessibility";
 import { t } from "../lib/i18n";
 import { stepPage, storyAction } from "../lib/story";
 import { ChevronLeftIcon, ChevronRightIcon } from "./Icons";
@@ -17,8 +18,6 @@ interface Props {
   onPage?: (index: number) => void;
   onClose: () => void;
 }
-
-const reducedMotion = () => typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 export function StoryShell({ label, count, pageMs, tint, busy, message, backdrop, children, tools, onPage, onClose }: Props) {
   const [at, setAt] = useState(0);

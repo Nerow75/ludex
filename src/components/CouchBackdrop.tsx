@@ -1,7 +1,7 @@
 // Fonds animés du mode canapé (réglage `couchBackdrop`) : dérive lente de l'image du jeu,
 // particules discrètes, dégradé qui respire dans la couleur du jeu (`--lx-ambient`). Tout en
 // animations CSS sur `transform` et `opacity` (composées par la carte graphique, aucune boucle JS),
-// mises en pause quand la fenêtre est cachée ou réduite et coupées par `prefers-reduced-motion` (règle
+// mises en pause quand la fenêtre est cachée ou réduite et coupées par `data-motion="reduced"` (règle
 // commune d'`app.css` ; les particules disparaissent). WebView2 garde `document.hidden` faux et continue
 // de dessiner quand Tauri cache la fenêtre (zone de notification, `--minimized`) : l'état est donc lu
 // par Tauri à chaque changement de focus ou de taille (une fenêtre cachée ou réduite perd le focus),

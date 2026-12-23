@@ -3,16 +3,21 @@
 // localStorage les applique dès le premier rendu, sans passer par le sombre turquoise le temps de
 // la réponse.
 import { ACCENTS, onSettingsChanged, OWN_ACCENT_THEMES, settings, THEMES, type Accent, type Theme } from "./api";
+import { knownMotion, knownTextSize, motionReduced, reducedMotion, type Motion, type TextSize } from "./accessibility";
 import { baseAttribute, deriveTheme, knownCustomTheme, setThemeVars, type CustomTheme, type ThemeStart } from "./customTheme";
 import { asEdition, chosenTheme, EDITION_VARS, editionTheme, editionVars, type Edition, type ThemeChoice } from "./editions";
 
 const KEY = "ludex.theme";
 const ACCENT_KEY = "ludex.accent";
 const CUSTOM_KEY = "ludex.customTheme";
+const MOTION_KEY = "ludex.motion";
 const LIGHT = "(prefers-color-scheme: light)";
+const CALM = "(prefers-reduced-motion: reduce)";
 
 let current: Theme = "dark";
 let currentAccent: Accent = "turquoise";
+let currentMotion: Motion = "system";
+let currentTextSize: TextSize = "100";
 /** Thème perso appliqué : il décide de `data-theme` (sa base) tant qu'il est là. */
 let custom: CustomTheme | null = null;
 
@@ -128,8 +133,7 @@ export function showThemeDraft(theme: ThemeStart | null) {
 }
 
 export function withThemeFade(change: () => void) {
-  const still = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches ?? true;
-  if (still || typeof document.startViewTransition !== "function") change();
+  if (reducedMotion() || typeof document.startViewTransition !== "function") change();
   else document.startViewTransition(change);
 }
 
@@ -150,16 +154,32 @@ export function applyAccent(accent: Accent) {
   setAttribute("accent", themeAccentAttribute(current, accent));
 }
 
+export function applyMotion(motion: Motion) {
+  currentMotion = motion;
+  remember(MOTION_KEY, motion);
+  const reduced = motionReduced(motion, window.matchMedia?.(CALM).matches ?? false);
+  if (reduced) document.documentElement.dataset.motion = "reduced";
+  else delete document.documentElement.dataset.motion;
+}
+
+export const textSize = () => currentTextSize;
+export const noteTextSize = (size: TextSize) => {
+  currentTextSize = size;
+};
+
 /** À appeler avant le premier rendu : thème et accent retenus, puis ceux des réglages et leurs changements. */
 export function startTheme() {
   applyTheme(knownTheme(recall(KEY)));
   applyAccent(knownAccent(recall(ACCENT_KEY)));
+  applyMotion(knownMotion(recall(MOTION_KEY)));
   const kept = recallCustom();
   if (kept) applyCustomTheme(kept);
-  const apply = (s: ThemeChoice & { theme: Theme; accent: Accent }) => {
+  const apply = (s: ThemeChoice & { theme: Theme; accent: Accent; motion: Motion; textSize: TextSize }) => {
     applyPlatinumFrame(s.editions?.platinumFrame ?? false);
     applyTheme(s.theme);
     applyAccent(knownAccent(s.accent));
+    applyMotion(knownMotion(s.motion));
+    noteTextSize(knownTextSize(s.textSize));
     const next = activeCustomTheme(s);
     if (JSON.stringify(next) !== JSON.stringify(custom)) applyCustomTheme(next);
   };
@@ -171,5 +191,6 @@ export function startTheme() {
   const away = () => document.documentElement.toggleAttribute("data-away", !document.hasFocus());
   window.addEventListener("blur", away);
   window.addEventListener("focus", away);
+  window.matchMedia?.(CALM).addEventListener("change", () => applyMotion(currentMotion));
   window.matchMedia?.(LIGHT).addEventListener("change", () => current === "system" && !custom && applyTheme("system"));
 }

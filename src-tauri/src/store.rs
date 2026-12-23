@@ -188,9 +188,9 @@ pub struct Settings {
     /// Raccourci clavier global qui ouvre la recherche rapide (`quick.rs`), au format du plugin
     /// (« Alt+Space », « Ctrl+Shift+L »). Vide : désactivé. Modifiable plus tard par un écran Paramètres.
     pub quick_shortcut: String,
-    /// Vrai plein écran permis dans le mode canapé (F11 une fois dedans). Faux par défaut : le mode
+    /// Mode canapé ouvert en vrai plein écran (F11 le quitte et y revient). Faux par défaut : le mode
     /// occupe la fenêtre agrandie, car certains écrans VRR (Samsung Odyssey G9) clignotent dès qu'une
-    /// appli passe en plein écran. Modifiable plus tard par un écran Paramètres.
+    /// appli passe en plein écran. Se change dans les réglages du mode canapé.
     pub couch_fullscreen: bool,
     /// Écran de lancement « cinéma » montré au clic sur Jouer (image du jeu, logo, état de la
     /// partie). Actif par défaut ; coupé, un simple toast comme avant. Préférence de l'utilisateur :
@@ -244,6 +244,10 @@ pub struct Settings {
     /// Fond animé du mode canapé. Valeur inconnue : fixe, sans perdre le reste. Suit l'export.
     #[serde(deserialize_with = "or_default")]
     pub couch_backdrop: crate::custom_theme::CouchBackdrop,
+    #[serde(deserialize_with = "or_default")]
+    pub text_size: crate::accessibility::TextSize,
+    #[serde(deserialize_with = "or_default")]
+    pub motion: crate::accessibility::Motion,
 }
 
 #[derive(Debug, Clone, Copy, Default, PartialEq, Eq, Serialize, Deserialize)]
@@ -337,6 +341,8 @@ impl Default for Settings {
             custom_themes: Vec::new(),
             custom_theme: None,
             couch_backdrop: crate::custom_theme::CouchBackdrop::Still,
+            text_size: crate::accessibility::TextSize::P100,
+            motion: crate::accessibility::Motion::System,
         }
     }
 }

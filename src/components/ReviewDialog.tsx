@@ -60,7 +60,7 @@ function ScoreSlider({ label, help, score, onScore, onClear, clearLabel, strong 
         onChange={(e) => onScore(Number(e.target.value))}
         onClick={(e) => score === null && onScore(Number(e.currentTarget.value))}
       />
-      <output className="rate__value">{score === null ? "·" : formatScore(score)}</output>
+      <span className="rate__value" aria-hidden="true">{score === null ? "·" : formatScore(score)}</span>
       <button type="button" className="btn-icon btn-icon--small rate__clear" disabled={!onClear} aria-label={clearLabel} title={clearLabel} onClick={onClear}>
         <CloseIcon />
       </button>
@@ -225,13 +225,15 @@ export function ReviewDialog({ game, onSave, onClose }: Props) {
             <label className="review__field">
               <span className="review__caption">
                 {tx.text}
-                <small>{tx.left(Math.max(0, MAX_REVIEW_TEXT - [...draft.text].length))}</small>
+                <small id="review-left">{tx.left(Math.max(0, MAX_REVIEW_TEXT - [...draft.text].length))}</small>
               </span>
               <textarea
                 className="inline-input review__input"
                 rows={4}
                 value={draft.text}
                 maxLength={MAX_REVIEW_TEXT}
+                aria-label={tx.text}
+                aria-describedby="review-left"
                 placeholder={tx.textPlaceholder}
                 onChange={(e) => change({ ...draft, text: e.target.value })}
               />

@@ -1,3 +1,4 @@
+import type { Motion, TextSize } from "./accessibility";
 import { invoke } from "@tauri-apps/api/core";
 import { listen, type UnlistenFn } from "@tauri-apps/api/event";
 import { live, t, type Lang, type LanguageSetting } from "./i18n";
@@ -1240,6 +1241,9 @@ export interface SettingsInfo {
   customTheme: string | null;
   /** Fond animé du mode canapé. */
   couchBackdrop: CouchBackdrop;
+  couchFullscreen: boolean;
+  textSize: TextSize;
+  motion: Motion;
   editions: Editions | null;
 }
 /** Fond du mode canapé : image fixe (par défaut), dérive lente, particules, dégradé qui respire. */
@@ -1254,6 +1258,8 @@ export const deleteCustomTheme = (id: string) => invoke<SettingsInfo>("delete_cu
 export const setCustomTheme = (id: string | null) => invoke<SettingsInfo>("set_custom_theme", { id });
 export const addEditions = () => invoke<SettingsInfo | null>("add_editions");
 export const removeEditions = () => invoke<SettingsInfo>("remove_editions");
+export const setTextSize = (size: TextSize) => invoke<SettingsInfo>("set_text_size", { size });
+export const setMotion = (motion: Motion) => invoke<SettingsInfo>("set_motion", { motion });
 export const setCouchBackdrop = (backdrop: CouchBackdrop) => invoke<SettingsInfo>("set_couch_backdrop", { backdrop });
 /** Types de notifications Windows (`notify.rs`). */
 export type NotificationKind = "download" | "news" | "lowDisk" | "update" | "savesError" | "sale" | "freeGames";
@@ -1294,6 +1300,7 @@ export const enterCouchWindow = () => invoke<void>("window_enter_couch");
 export const leaveCouchWindow = () => invoke<void>("window_leave_couch");
 /** F11 dans le mode canapé : nouvel état du plein écran, `null` si le réglage l'interdit. */
 export const toggleCouchFullscreen = () => invoke<boolean | null>("window_couch_fullscreen");
+export const setCouchFullscreen = (value: boolean) => invoke<SettingsInfo>("window_set_couch_fullscreen", { value });
 
 /** Page de diagnostic des launchers (`diagnostic.rs`), d'après le dernier scan. */
 export type DiagSourceState = "unknown" | "absent" | "empty" | "games" | "disabled" | "error";

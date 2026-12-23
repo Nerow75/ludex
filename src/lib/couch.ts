@@ -1,8 +1,11 @@
-import { MOOD_LABEL, type Game } from "./api";
+import { MOOD_LABEL, type Collection, type Game } from "./api";
 import type { PadAction } from "./gamepad";
 import { moodIdeas, pickTonight, pileGames } from "./home";
 import { t } from "./i18n";
 import { recentGames, selectGames } from "./library";
+import { titleLetter } from "./libraryBar";
+import { inCollection } from "./smart";
+import { versionsOf } from "./versions";
 
 /** Calculs du mode canapé, à partir des jeux déjà chargés et des calculs de « Pour toi ». */
 
@@ -10,19 +13,21 @@ import { recentGames, selectGames } from "./library";
 export const COUCH_PER_ROW = 20;
 
 export interface CouchRow {
-  /** `resume`, `recent`, `favorites`, `mood:<ambiance>`, `all`. */
+  /** `resume`, `recent`, `favorites`, `col:<collection>`, `mood:<ambiance>`, `all`. */
   id: string;
   title: string;
   games: Game[];
+  sorted?: boolean;
 }
 
 /**
  * Rangées du mode canapé, dans l'ordre : Reprendre (parties en cours et jeux « En cours »),
- * Favoris, Récents (sans ceux de Reprendre), une rangée par ambiance, Tous les jeux (A → Z).
+ * Favoris, Récents (sans ceux de Reprendre), les collections de l'utilisateur (complètes, A → Z), une
+ * rangée par ambiance, Tous les jeux (A → Z).
  * Rangée vide = absente. Jeux masqués jamais proposés, outils seulement dans « Tous les jeux »
  * s'ils ont été ré-affichés (comme la bibliothèque).
  */
-export function couchRows(games: Game[], playing: ReadonlySet<string>, perRow = COUCH_PER_ROW): CouchRow[] {
+export function couchRows(games: Game[], playing: ReadonlySet<string>, collections: readonly Collection[] = [], perRow = COUCH_PER_ROW): CouchRow[] {
   const visible = games.filter((g) => !g.hidden && !g.isTool);
   const byRecent = (a: Game, b: Game) => (b.lastPlayed ?? 0) - (a.lastPlayed ?? 0);
   const resume = visible
@@ -33,12 +38,15 @@ export function couchRows(games: Game[], playing: ReadonlySet<string>, perRow = 
   const recent = recentGames(visible, perRow + resume.length).filter((g) => !inResume.has(g.id)).slice(0, perRow);
   const favorites = selectGames(visible, "favorites", "recent", "").slice(0, perRow);
   const moods = moodIdeas(games, perRow, new Set()).map((m) => ({ id: `mood:${m.mood}`, title: MOOD_LABEL[m.mood], games: m.games }));
+  const byTitle = selectGames(games, "all", "title", "");
+  const mine = collections.map((c) => ({ id: `col:${c.id}`, title: c.name, games: byTitle.filter((g) => !g.isTool && inCollection(c, g)), sorted: true }));
   const rows: CouchRow[] = [
     { id: "resume", title: t.extras.couch.rows.resume, games: resume },
     { id: "favorites", title: t.extras.couch.rows.favorites, games: favorites },
     { id: "recent", title: t.extras.couch.rows.recent, games: recent },
+    ...mine,
     ...moods,
-    { id: "all", title: t.extras.couch.rows.all, games: selectGames(games, "all", "title", "") },
+    { id: "all", title: t.extras.couch.rows.all, games: byTitle, sorted: true },
   ];
   return rows.filter((r) => r.games.length > 0);
 }
@@ -76,6 +84,7 @@ export type CouchAction =
   | "erase"
   | "prevFilter"
   | "nextFilter"
+  | "menu"
   | "back"
   | "fullscreen"
   | "exit";
@@ -89,14 +98,14 @@ export interface KeyLike {
 
 /**
  * Touche du clavier : flèches, Entrée (jouer, ou le bouton choisi dans la fiche), Espace (fiche),
- * Ctrl+D (favori, comme dans la bibliothèque), Ctrl+F (recherche), Page précédente / suivante (rangée), Début / Fin
- * (bout de la rangée), Échap ou Retour arrière (retour, puis sortie), F11 (vrai plein écran si le
- * réglage le permet, sinon sortie). `null` : rien.
+ * Ctrl+D (favori, comme dans la bibliothèque), Ctrl+F (recherche), Ctrl+gauche / droite (lettre ou filtre voisin), Page précédente / suivante (rangée), Début / Fin
+ * (bout de la rangée), Échap ou Retour arrière (retour, puis menu), F10 ou touche Menu (menu), F11 (vrai
+ * plein écran si le réglage le permet, sinon sortie). `null` : rien.
  */
 export function couchKeyAction(e: KeyLike): CouchAction | null {
   const ctrl = !!(e.ctrlKey || e.metaKey);
   if (e.altKey) return null;
-  if (ctrl) return ({ d: "favorite", f: "search" } as const)[e.key.toLowerCase()] ?? null;
+  if (ctrl) return ({ d: "favorite", f: "search", arrowleft: "prevFilter", arrowright: "nextFilter" } as const)[e.key.toLowerCase()] ?? null;
   switch (e.key) {
     case "ArrowUp": return "up";
     case "ArrowDown": return "down";
@@ -111,13 +120,15 @@ export function couchKeyAction(e: KeyLike): CouchAction | null {
     case "Escape":
     case "Backspace": return "back";
     case "F11": return "fullscreen";
+    case "F10":
+    case "ContextMenu": return "menu";
     default: return null;
   }
 }
 
 /**
  * Bouton de la manette : A jouer, X fiche, Y favori, B retour, LB / RB rangée, Vue recherche, LT / RT
- * launcher (dans la recherche seulement), Guide ou Vue + Menu sortie. Menu seul : rien.
+ * lettre voisine (launcher dans la recherche, filtre dans les succès), Menu menu, Guide ou Vue + Menu sortie.
  */
 export function couchPadAction(a: PadAction): CouchAction | null {
   switch (a) {
@@ -136,6 +147,7 @@ export function couchPadAction(a: PadAction): CouchAction | null {
     case "prevFilter":
     case "nextFilter":
       return a;
+    case "menu": return "menu";
     case "couch": return "exit";
     default: return null;
   }
@@ -161,6 +173,35 @@ export function todaySecs(recap: { start: string; days: number[] }, today: Date)
 export function stepRow(count: number, current: number, delta: number): number | null {
   const next = current + delta;
   return next >= 0 && next < count ? next : null;
+}
+
+export function letterStep(games: readonly Pick<Game, "title">[], index: number, delta: 1 | -1): number {
+  if (!games.length) return -1;
+  const at = Math.min(games.length - 1, Math.max(0, index));
+  const letter = (i: number) => titleLetter(games[i].title);
+  const start = (i: number) => {
+    let first = i;
+    while (first > 0 && letter(first - 1) === letter(i)) first -= 1;
+    return first;
+  };
+  if (delta > 0) {
+    let next = at;
+    while (next < games.length && letter(next) === letter(at)) next += 1;
+    return next < games.length ? next : games.length - 1;
+  }
+  const first = start(at);
+  return first < at || first === 0 ? first : start(first - 1);
+}
+
+export const achievementsOwner = (game: Game): Game => versionsOf(game).find((v) => v.achievements !== null && v.achievements === game.achievements) ?? game;
+
+export const nameFrom = (typed: string): string => {
+  const name = typed.trim();
+  return name.charAt(0).toUpperCase() + name.slice(1);
+};
+
+export function neighbour<T>(list: readonly T[], current: T, delta: 1 | -1): T {
+  return list[(Math.max(0, list.indexOf(current)) + delta + list.length) % list.length];
 }
 
 /** Préférence retenue : Ludex rouvert en mode canapé s'il a été quitté ainsi. */

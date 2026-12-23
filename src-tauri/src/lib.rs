@@ -2,6 +2,7 @@
 extern crate ludex_tr;
 
 mod i18n;
+mod accessibility;
 mod achievement_guides;
 mod achievement_lists;
 mod achievement_marks;
@@ -3206,6 +3207,7 @@ pub fn run() {
             // Thème choisi dans les Paramètres (la fenêtre est créée sombre par `tauri.conf.json`).
             let theme = lock(&app.state::<AppState>().data).map(|d| d.settings.clone()).unwrap_or_default();
             settings::apply_theme(app.handle(), &theme);
+            accessibility::apply(app.handle(), &theme);
             let shortcut = lock(&app.state::<AppState>().data).map(|d| d.settings.quick_shortcut.clone()).unwrap_or_default();
             quick::setup(app.handle(), &shortcut);
             // Liens `ludex://` : schéma enregistré par l'installeur ; en debug, vers cet exécutable.
@@ -3435,6 +3437,8 @@ pub fn run() {
             custom_theme::delete_custom_theme,
             custom_theme::set_custom_theme,
             custom_theme::set_couch_backdrop,
+            accessibility::set_text_size,
+            accessibility::set_motion,
             editions::add_editions,
             editions::remove_editions,
             settings::set_language,
@@ -3456,6 +3460,7 @@ pub fn run() {
             window_controls::window_enter_couch,
             window_controls::window_leave_couch,
             window_controls::window_couch_fullscreen,
+            window_controls::window_set_couch_fullscreen,
             create_shortcut,
             transfer::export_data,
             transfer::import_data,

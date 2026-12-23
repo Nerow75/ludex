@@ -48,6 +48,7 @@ function DiskGames({ disk, byId, openGame }: { disk: DiskUsage; byId: Map<string
                 data-nav
                 aria-expanded={open === g.id}
                 title={m.storageHint}
+                aria-label={`${open === g.id ? m.close : m.storageAction} ${g.title}`}
                 onClick={() => setOpen((o) => (o === g.id ? null : g.id))}
               >
                 {open === g.id ? m.close : m.storageAction}
@@ -228,6 +229,7 @@ export function StorageView({ games, openGame }: SectionContext) {
                     aria-expanded={open?.c.id === c.id && open.kind === "move"}
                     onClick={() => toggle(c, g, index, "move")}
                     title={t.fiche.move.storageHint}
+                    aria-label={`${open?.c.id === c.id && open.kind === "move" ? st.close : t.fiche.move.storageAction} ${c.title}`}
                   >
                     {open?.c.id === c.id && open.kind === "move" ? st.close : t.fiche.move.storageAction}
                   </button>
@@ -239,6 +241,7 @@ export function StorageView({ games, openGame }: SectionContext) {
                   aria-expanded={open?.c.id === c.id && open.kind === "uninstall"}
                   onClick={() => toggle(c, g, index, "uninstall")}
                   title={st.uninstallHint}
+                  aria-label={`${open?.c.id === c.id && open.kind === "uninstall" ? st.close : st.uninstall} ${c.title}`}
                 >
                   {open?.c.id === c.id && open.kind === "uninstall" ? st.close : st.uninstall}
                 </button>

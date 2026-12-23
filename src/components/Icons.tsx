@@ -190,6 +190,9 @@ export const MoveIcon = () => (
 export const PaletteIcon = () => (
   <svg {...base}><path d="M12 3.5a8.5 8.5 0 1 0 0 17c1.2 0 1.8-.8 1.8-1.7 0-1.3-1-1.6-1-2.7 0-.8.7-1.4 1.6-1.4h2.1a4 4 0 0 0 4-4C20.5 6.7 16.7 3.5 12 3.5zM7.5 12v.01M9.5 8v.01M14.5 8v.01" /></svg>
 );
+export const AccessibilityIcon = () => (
+  <svg {...base}><circle cx="12" cy="12" r="8.5" /><path d="M12 7.5v.01M8 10.3l4 .8 4-.8M12 11.1v2.7l-2 3.2M12 13.8l2 3.2" /></svg>
+);
 export const UserIcon = () => (
   <svg {...base}><circle cx="12" cy="8.5" r="3.8" /><path d="M4.5 20c.8-3.7 3.8-5.7 7.5-5.7s6.7 2 7.5 5.7" /></svg>
 );

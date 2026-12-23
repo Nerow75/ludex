@@ -2,25 +2,46 @@
 // grande image de fond du jeu choisi, rangées de grandes jaquettes, fiche simplifiée en grand.
 // Manette d'abord (relayée par App), clavier aussi ; la souris n'est jamais obligatoire.
 import { useEffect, useMemo, useRef, useState, type MutableRefObject } from "react";
-import { PLATFORM_LABEL, recap, type Game } from "../lib/api";
+import { scrollBehavior } from "../lib/accessibility";
+import { recap, type Collection, type Game } from "../lib/api";
 import { ambientFromImage, titleColor } from "../lib/color";
-import { couchKey, couchKeyAction, couchRows, initialFocus, stepRow, todaySecs, type CouchAction } from "../lib/couch";
+import { couchKey, couchKeyAction, couchRows, initialFocus, letterStep, stepRow, todaySecs, type CouchAction } from "../lib/couch";
 import { couchTyped } from "../lib/couchSearch";
 import { formatAchievements, formatClock, formatDuration, formatPlaytime, genreLabel, installBadge, relativeTime, releaseYear } from "../lib/format";
 import { t, useLang } from "../lib/i18n";
 import { spatialNext } from "../lib/spatial";
-import { hasVersion, platformsLabel, versionLabel, versionsOf } from "../lib/versions";
+import { hasVersion, platformsLabel, versionsOf } from "../lib/versions";
 import { Art, Logo } from "./Art";
 import { CouchFx, useCouchBackdrop } from "./CouchBackdrop";
 import { CouchCard } from "./CouchCard";
+import { CouchFiche } from "./CouchFiche";
+import { CouchHints, hint, type CouchPanelControl, type PanelHint } from "./CouchPanel";
+import {
+  CouchAchievements,
+  CouchBackdrops,
+  CouchCollections,
+  CouchMenu,
+  CouchNewCollection,
+  CouchRowsPanel,
+  CouchSaves,
+  CouchSettings,
+  CouchShots,
+  CouchStatus,
+  CouchThemes,
+  CouchVersions,
+  type CouchActions,
+  type CouchPanelKind,
+  type PanelBase,
+} from "./CouchPanels";
 import { CouchSearch, type CouchSearchControl } from "./CouchSearch";
-import { lastSessionText, storyLeft, useLastSession } from "./GameStrip";
-import { LauncherIcon } from "./LauncherIcon";
-import { CloseIcon, LudexMark, PlayIcon, SearchIcon, StarIcon } from "./Icons";
+import { CloseIcon, ListIcon, LudexMark, SearchIcon, StarIcon } from "./Icons";
 
 interface Props {
   games: Game[];
+  collections: readonly Collection[];
   playing: ReadonlySet<string>;
+  scanning: boolean;
+  actions: CouchActions;
   /** Indices de la manette plutôt que du clavier. */
   pad: boolean;
   onPlay: (game: Game) => void;
@@ -35,13 +56,10 @@ interface Props {
 /** Image de fond changée seulement quand la sélection se pose : défiler vite ne fait pas clignoter. */
 const BACKDROP_DELAY = 140;
 
-const reducedMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-const scrollBehavior = (): ScrollBehavior => (reducedMotion() ? "auto" : "smooth");
-
-export default function CouchMode({ games, playing, pad, onPlay, onFavorite, onExit, onFullscreen, control }: Props) {
+export default function CouchMode({ games, collections, playing, scanning, actions, pad, onPlay, onFavorite, onExit, onFullscreen, control }: Props) {
   // Titres des rangées dans la langue actuelle : recalculées au changement de langue.
   const lang = useLang();
-  const rows = useMemo(() => couchRows(games, playing), [games, playing, lang]);
+  const rows = useMemo(() => couchRows(games, playing, collections), [games, playing, collections, lang]);
   const byId = useMemo(() => new Map(games.flatMap((g) => versionsOf(g).map((v) => [v.id, g] as const))), [games]);
   const [focusKey, setFocusKey] = useState<string | null>(() => initialFocus(rows, games, playing));
   const [ficheId, setFicheId] = useState<string | null>(null);
@@ -50,6 +68,10 @@ export default function CouchMode({ games, playing, pad, onPlay, onFavorite, onE
   /** Jeu choisi dans la recherche, montré en fond. */
   const [found, setFound] = useState<Game | null>(null);
   const searchControl = useRef<CouchSearchControl | null>(null);
+  const [panels, setPanels] = useState<readonly CouchPanelKind[]>([]);
+  const panelControl = useRef<CouchPanelControl | null>(null);
+  const panelFocus = useRef(new Map<CouchPanelKind, string>());
+  const ficheButton = useRef("play");
   const root = useRef<HTMLDivElement>(null);
   const shelves = useRef<HTMLDivElement>(null);
 
@@ -67,6 +89,20 @@ export default function CouchMode({ games, playing, pad, onPlay, onFavorite, onE
   }, [rows, focusKey, games, playing]);
   const game = current?.game ?? null;
   const fiche = ficheId ? byId.get(ficheId) ?? null : null;
+  const panel = panels[panels.length - 1] ?? null;
+  const idle = panel !== null;
+
+  const openPanel = (kind: CouchPanelKind, first?: string) => {
+    if (first) panelFocus.current.set(kind, first);
+    else panelFocus.current.delete(kind);
+    setPanels((list) => [...list, kind]);
+  };
+  const closePanel = () => setPanels((list) => list.slice(0, -1));
+  const closePanels = () => setPanels([]);
+  const openFiche = (id: string) => {
+    ficheButton.current = "play";
+    setFicheId(id);
+  };
 
   // Image de fond et couleur du contour : posées un instant après la sélection.
   // Couches numérotées : revenir au jeu d'avant refait le fondu au lieu de déplacer l'ancienne couche.
@@ -96,7 +132,7 @@ export default function CouchMode({ games, playing, pad, onPlay, onFavorite, onE
 
   // Focus réel sur la jaquette choisie, rangée remontée en haut de la zone, jaquette gardée visible.
   useEffect(() => {
-    if (fiche || search !== null || !current) return;
+    if (fiche || idle || search !== null || !current) return;
     const el = root.current?.querySelector<HTMLElement>(`[data-key="${CSS.escape(couchKey(current.row, current.game.id))}"]`);
     if (!el) return;
     el.focus({ preventScroll: true });
@@ -116,47 +152,56 @@ export default function CouchMode({ games, playing, pad, onPlay, onFavorite, onE
       const top = row.offsetTop - (parseFloat(getComputedStyle(area).paddingTop) || 0);
       if (Math.abs(area.scrollTop - top) > 1) area.scrollTo({ top, behavior });
     }
-  }, [current?.row, current?.game.id, fiche, search, rows]);
+  }, [current?.row, current?.game.id, fiche, idle, search, rows]);
 
-  // Fiche : Jouer a le focus à l'ouverture ; fermée, le focus revient à la jaquette (effet ci-dessus).
   useEffect(() => {
-    if (fiche) root.current?.querySelector<HTMLElement>(".couch__fiche [data-couch-btn]")?.focus({ preventScroll: true });
-  }, [fiche?.id]);
+    if (!fiche || idle) return;
+    const buttons = ficheButtons();
+    (buttons.find((b) => b.dataset.couchBtn === ficheButton.current) ?? buttons[0])?.focus({ preventScroll: true });
+  }, [fiche?.id, idle]);
   // Jeu de la fiche disparu (rescan) : retour aux rangées.
   useEffect(() => {
-    if (ficheId && !byId.has(ficheId)) setFicheId(null);
+    if (!ficheId || byId.has(ficheId)) return;
+    setFicheId(null);
+    setPanels([]);
   }, [ficheId, byId]);
 
+  const ficheButtons = () => [...(root.current?.querySelectorAll<HTMLElement>(".couch__fiche [data-couch-btn]") ?? [])];
   const cards = () => [...(root.current?.querySelectorAll<HTMLElement>(".couch__card") ?? [])];
   const focusEl = (el: HTMLElement | null | undefined) => el?.dataset.key && setFocusKey(el.dataset.key);
 
   const act = (a: CouchAction) => {
+    if (a === "exit") return onExit();
+    if (a === "fullscreen") return onFullscreen();
+    if (a === "menu") return panel ? closePanels() : openPanel("menu");
+    if (panel) return panelControl.current?.act(a);
     if (fiche) {
-      const buttons = [...(root.current?.querySelectorAll<HTMLElement>(".couch__fiche [data-couch-btn]") ?? [])];
-      const i = buttons.indexOf(document.activeElement as HTMLElement);
+      const buttons = ficheButtons();
+      const from = buttons.find((b) => b === document.activeElement) ?? buttons[0];
       switch (a) {
         case "back":
         case "fiche":
           return setFicheId(null);
         case "confirm":
-          return void (i >= 0 ? buttons[i].click() : onPlay(fiche));
+          return void (from ? from.click() : onPlay(fiche));
         case "favorite":
           return onFavorite(fiche);
+        case "up":
+        case "down":
         case "left":
-        case "right":
-          return buttons[Math.min(buttons.length - 1, Math.max(0, (i < 0 ? 0 : i) + (a === "right" ? 1 : -1)))]?.focus();
-        case "exit":
-          return onExit();
-        case "fullscreen":
-          return onFullscreen();
+        case "right": {
+          const next = from && spatialNext(buttons, from, a);
+          if (next?.dataset.couchBtn) ficheButton.current = next.dataset.couchBtn;
+          return next?.focus({ preventScroll: true });
+        }
         default:
           return;
       }
     }
-    if (a === "fullscreen") return onFullscreen();
-    if (search !== null && a !== "exit") return searchControl.current?.act(a);
+    if (search !== null) return searchControl.current?.act(a);
     if (a === "search") return setSearch("");
-    if (!current) return a === "back" || a === "exit" ? onExit() : undefined;
+    if (a === "back") return openPanel("menu", "quit");
+    if (!current) return;
     const from = root.current?.querySelector<HTMLElement>(`[data-key="${CSS.escape(couchKey(current.row, current.game.id))}"]`);
     const rowIndex = rows.findIndex((r) => r.id === current.row);
     switch (a) {
@@ -179,18 +224,23 @@ export default function CouchMode({ games, playing, pad, onPlay, onFavorite, onE
       case "confirm":
         return onPlay(current.game);
       case "fiche":
-        return setFicheId(current.game.id);
+        return openFiche(current.game.id);
       case "favorite":
         return onFavorite(current.game);
-      case "back":
-      case "exit":
-        return onExit();
+      case "prevFilter":
+      case "nextFilter": {
+        const { games: list, sorted } = rows[rowIndex];
+        const delta = a === "nextFilter" ? 1 : -1;
+        const at = sorted ? letterStep(list, list.indexOf(current.game), delta) : delta > 0 ? list.length - 1 : 0;
+        return setFocusKey(couchKey(current.row, list[at].id));
+      }
     }
   };
   const actRef = useRef(act);
   actRef.current = act;
   /** Touche écrite : dans la recherche, ou une lettre qui l'ouvre depuis les rangées. */
   const typed = (e: KeyboardEvent): boolean => {
+    if (panel) return panelControl.current?.key(e) ?? false;
     if (fiche) return false;
     if (search !== null) return searchControl.current?.key(e) ?? false;
     const letter = couchTyped(e);
@@ -226,7 +276,121 @@ export default function CouchMode({ games, playing, pad, onPlay, onFavorite, onE
 
   const fx = useCouchBackdrop();
   const hints = t.extras.couch.hints;
+  const own = t.extras.couch.panels;
   const keys = t.extras.keys;
+  const row = rows.find((r) => r.id === current?.row) ?? null;
+  const footer: PanelHint[] = fiche
+    ? [
+        hint(["A"], [keys.enter], hints.confirm),
+        hint(["Y"], ["Ctrl", "D"], hints.favorite),
+        hint(["menu"], ["F10"], t.extras.couch.menu.title),
+        hint(["B"], [keys.esc], hints.back),
+      ]
+    : [
+        hint(["A"], [keys.enter], hints.play),
+        hint(["X"], [keys.space], hints.fiche),
+        hint(["Y"], ["Ctrl", "D"], hints.favorite),
+        hint(["LB", "RB"], [keys.pageUp, keys.pageDown], hints.row),
+        ...(row?.sorted ? [hint(["LT", "RT"], ["Ctrl", "←", "→"], own.letter)] : []),
+        hint(["view"], ["A", "…", "Z"], hints.search),
+        hint(["menu"], [keys.esc], t.extras.couch.menu.title),
+      ];
+  const base: PanelBase = {
+    pad,
+    first: panel ? panelFocus.current.get(panel) ?? null : null,
+    onFocusItem: (id) => panel && panelFocus.current.set(panel, id),
+    onBack: closePanel,
+    control: panelControl,
+  };
+  const goToRow = (id: string, first: string) => {
+    closePanels();
+    setFicheId(null);
+    setSearch(null);
+    setFocusKey(couchKey(id, first));
+  };
+  const panelView = () => {
+    switch (panel) {
+      case null:
+        return null;
+      case "menu":
+        return (
+          <CouchMenu
+            base={base}
+            rowTitle={row?.title ?? null}
+            scanning={scanning}
+            onOpen={openPanel}
+            onSearch={() => {
+              closePanels();
+              setFicheId(null);
+              setSearch((s) => s ?? "");
+            }}
+            onRefresh={actions.onRefresh}
+            onExit={onExit}
+            onCloseApp={actions.onCloseApp}
+          />
+        );
+      case "rows":
+        return <CouchRowsPanel base={base} rows={rows} current={current?.row ?? null} onRow={(r) => goToRow(r.id, r.games[0].id)} />;
+      case "settings":
+        return <CouchSettings base={base} onOpen={openPanel} />;
+      case "theme":
+        return <CouchThemes base={base} />;
+      case "backdrop":
+        return <CouchBackdrops base={base} />;
+    }
+    if (!fiche) return null;
+    switch (panel) {
+      case "status":
+        return (
+          <CouchStatus
+            base={base}
+            game={fiche}
+            onStatus={(status) => {
+              actions.onStatus(fiche, status);
+              closePanel();
+            }}
+          />
+        );
+      case "versions":
+        return (
+          <CouchVersions
+            base={base}
+            game={fiche}
+            playing={playing}
+            onVersion={(id) => {
+              actions.onVersion(fiche, id);
+              ficheButton.current = "play";
+              closePanel();
+            }}
+            onBuild={(key) =>
+              actions.onBuild(fiche, key).then(() => {
+                ficheButton.current = "play";
+                setPanels((list) => list.filter((k) => k !== "versions"));
+              })
+            }
+          />
+        );
+      case "collections":
+        return <CouchCollections base={base} game={fiche} collections={collections} onToggle={(c, value) => actions.onToggleCollection(fiche, c, value)} onNew={() => openPanel("newCollection")} />;
+      case "newCollection":
+        return (
+          <CouchNewCollection
+            base={base}
+            game={fiche}
+            onCreate={(name) => {
+              actions.onCreateCollection(name, fiche);
+              closePanel();
+            }}
+          />
+        );
+      case "achievements":
+        return <CouchAchievements base={base} game={fiche} />;
+      case "saves":
+        return <CouchSaves base={base} game={fiche} live={playing.has(fiche.id)} />;
+      case "shots":
+        return <CouchShots base={base} game={fiche} />;
+    }
+  };
   return (
     <div
       ref={root}
@@ -249,6 +413,9 @@ export default function CouchMode({ games, playing, pad, onPlay, onFavorite, onE
             <SearchIcon />
           </button>
         )}
+        <button type="button" className="couch__quit" tabIndex={-1} onClick={() => openPanel("menu")} aria-label={t.extras.couch.menu.open} title={t.extras.couch.menu.openTitle}>
+          <ListIcon />
+        </button>
         <button type="button" className="couch__quit" tabIndex={-1} onClick={onExit} aria-label={t.extras.couch.quit} title={t.extras.couch.quitTitle}>
           <CloseIcon />
         </button>
@@ -261,15 +428,28 @@ export default function CouchMode({ games, playing, pad, onPlay, onFavorite, onE
           pad={pad}
           initial={search}
           hidden={fiche !== null}
+          idle={idle}
           onPlay={onPlay}
-          onFiche={(g) => setFicheId(g.id)}
+          onFiche={(g) => openFiche(g.id)}
           onFavorite={onFavorite}
           onChosen={setFound}
           onClose={() => setSearch(null)}
           control={searchControl}
         />
       )}
-      {fiche && <CouchFiche game={fiche} live={playing.has(fiche.id)} onPlay={onPlay} onFavorite={onFavorite} />}
+      {fiche && (
+        <CouchFiche
+          game={fiche}
+          live={playing.has(fiche.id)}
+          collections={collections}
+          onPlay={onPlay}
+          onFavorite={onFavorite}
+          onOpen={(kind) => {
+            ficheButton.current = kind;
+            openPanel(kind);
+          }}
+        />
+      )}
       {!fiche && search === null && (
         <>
           <section className="couch__info" aria-live="polite">{game && <GameInfo game={game} live={playing.has(game.id)} />}</section>
@@ -290,7 +470,7 @@ export default function CouchMode({ games, playing, pad, onPlay, onFavorite, onE
                           on={on}
                           live={playing.has(g.id)}
                           onChoose={() => setFocusKey(key)}
-                          onFiche={() => setFicheId(g.id)}
+                          onFiche={() => openFiche(g.id)}
                           onPlay={onPlay}
                         />
                       </li>
@@ -303,27 +483,8 @@ export default function CouchMode({ games, playing, pad, onPlay, onFavorite, onE
         </>
       )}
 
-      {(fiche || search === null) && <footer className="couch__keys" aria-hidden>
-        {pad ? (
-          <>
-            <span><kbd className="pad">A</kbd> {fiche ? hints.confirm : hints.play}</span>
-            <span><kbd className="pad">X</kbd> {fiche ? hints.closeFiche : hints.fiche}</span>
-            <span><kbd className="pad">Y</kbd> {hints.favorite}</span>
-            {!fiche && <span><kbd>LB</kbd><kbd>RB</kbd> {hints.row}</span>}
-            {!fiche && <span><kbd>{t.app.key.view}</kbd> {hints.search}</span>}
-            <span><kbd className="pad">B</kbd> {fiche ? hints.back : hints.quit}</span>
-          </>
-        ) : (
-          <>
-            <span><kbd>{keys.enter}</kbd> {fiche ? hints.confirm : hints.play}</span>
-            <span><kbd>{keys.space}</kbd> {fiche ? hints.closeFiche : hints.fiche}</span>
-            <span><kbd>Ctrl</kbd><kbd>D</kbd> {hints.favorite}</span>
-            {!fiche && <span><kbd>{keys.pageUp}</kbd><kbd>{keys.pageDown}</kbd> {hints.row}</span>}
-            {!fiche && <span><kbd>A</kbd>…<kbd>Z</kbd> {hints.search}</span>}
-            <span><kbd>{keys.esc}</kbd> {fiche ? hints.back : hints.quit}</span>
-          </>
-        )}
-      </footer>}
+      {(fiche || search === null) && <CouchHints pad={pad} hints={footer} hidden={idle} />}
+      {panelView()}
     </div>
   );
 }
@@ -383,52 +544,5 @@ function GameInfo({ game, live }: { game: Game; live: boolean }) {
       </p>
       <p className="couch__facts">{facts.join(" · ")}</p>
     </div>
-  );
-}
-
-/** Fiche simplifiée en grand : Jouer, favori, temps de jeu, dernière session, succès, durée de vie. */
-function CouchFiche({ game, live, onPlay, onFavorite }: { game: Game; live: boolean; onPlay: (g: Game) => void; onFavorite: (g: Game) => void }) {
-  const last = lastSessionText(game, useLastSession(game.id, live));
-  const install = installBadge(game.installState);
-  const a = game.achievements;
-  const h = game.hltb;
-  const left = h ? storyLeft(h.main, game.playtimeMinutes) : null;
-  const text = t.extras.couch;
-  const stats: [string, string, string | null][] = [
-    [text.stats.playtime, formatPlaytime(game.playtimeMinutes), game.playtimeSource === "ludex" ? text.stats.tracked : null],
-    [text.stats.lastSession, game.lastPlayed ? last.text : text.neverLaunched, null],
-  ];
-  if (a) stats.push([text.stats.achievements, formatAchievements(a.unlocked, a.total), a.total ? text.percent(Math.round((a.unlocked / a.total) * 100)) : null]);
-  if (h && h.main !== null) stats.push([text.stats.lifespan, text.stats.story(formatPlaytime(h.main)), left]);
-  return (
-    <section className="couch__fiche" aria-label={text.ficheLabel(game.title)}>
-      <p className="couch__meta">
-        {live && <span className="live">{text.inGame}</span>}
-        <span>{PLATFORM_LABEL[game.platform]}{game.details?.developers[0] ? ` · ${game.details.developers[0]}` : ""}</span>
-      </p>
-      <Logo game={game} className="couch__logo couch__logo--big" />
-      {game.details?.description && <p className="couch__desc">{game.details.description}</p>}
-      <div className="couch__acts">
-        <button type="button" className="btn-play" data-couch-btn onClick={() => onPlay(game)}><PlayIcon /> {game.versions ? text.playVersion(versionLabel(game, game.versions)) : text.play}</button>
-        {game.versions?.filter((v) => v.id !== game.id).map((v) => (
-          <button key={v.id} type="button" className="btn-ghost" data-couch-btn onClick={() => onPlay(v)}>
-            <LauncherIcon platform={v.platform} /> {text.playVersion(versionLabel(v, game.versions))}
-          </button>
-        ))}
-        <button type="button" className="btn-ghost" data-couch-btn aria-pressed={game.favorite} onClick={() => onFavorite(game)}>
-          <StarIcon filled={game.favorite} /> {game.favorite ? text.inFavorites : text.addFavorite}
-        </button>
-        {install && <span className="live is-pending">{install}</span>}
-      </div>
-      <dl className="couch__stats">
-        {stats.map(([label, value, note]) => (
-          <div key={label}>
-            <dt>{label}</dt>
-            <dd>{value}</dd>
-            {note && <dd className="couch__note">{note}</dd>}
-          </div>
-        ))}
-      </dl>
-    </section>
   );
 }

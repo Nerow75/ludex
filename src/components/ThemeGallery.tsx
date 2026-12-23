@@ -57,8 +57,8 @@ export function ThemeGallery({ value, accent, games, onChange, labelledBy, strip
   return (
     <div className={`tgal ${strip ? "tgal--strip" : ""}`} role="radiogroup" aria-labelledby={labelledBy}>
       {THEME_FAMILIES.map((family) => (
-        <div key={family.id} className="tgal__family" role="group" aria-labelledby={`${id}-${family.id}`}>
-          <span id={`${id}-${family.id}`} className="tgal__name">{tx.families[family.id]}</span>
+        <div key={family.id} className="tgal__family" role="group" aria-labelledby={`${id}-family-${family.id}`}>
+          <span id={`${id}-family-${family.id}`} className="tgal__name">{tx.families[family.id]}</span>
           <div className="tgal__grid">
             {family.themes.map((th) => (
               <button

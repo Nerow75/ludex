@@ -5,7 +5,7 @@ import { LudexMark } from "./Icons";
 /** Squelette du premier scan : même géométrie que l'écran chargé, pour éviter les sauts. */
 export function LibrarySkeleton() {
   return (
-    <div className="skeleton" aria-busy="true" aria-label={t.common.skeleton}>
+    <div className="skeleton" role="status" aria-busy="true" aria-label={t.common.skeleton}>
       <div className="sk sk--line" style={{ width: 120 }} />
       <div className="resume__grid">
         {Array.from({ length: 4 }, (_, i) => <div key={i} className="sk sk--tile" />)}
