@@ -36,26 +36,33 @@ function Assert-Version([string]$Voulue) {
     if ($lue -ne $Voulue) { throw "Version installée $lue, attendue $Voulue" }
 }
 
-gh release download v0.2.0 --pattern '*-setup.exe' --dir "$env:RUNNER_TEMP\ancienne"
-Install (Get-ChildItem "$env:RUNNER_TEMP\ancienne\*.exe").FullName
-Assert-Version '0.2.0'
-Open-Ludex '1-ancienne' 25
+function Clear-Ludex {
+    Start-Process $desinstalleur '/S' -Wait
+    Start-Sleep -Seconds 5
+    if (Test-Path $exe) { throw 'Ludex est resté après la désinstallation' }
+    Remove-Item $donnees, (Join-Path $env:LOCALAPPDATA 'com.ludex.app') -Recurse -Force -ErrorAction SilentlyContinue
+}
 
+$anciennes = '0.2.0', '0.3.0-beta.2'
 $fichier = Join-Path $donnees 'user-data.json'
-$contenu = if (Test-Path $fichier) { Get-Content $fichier -Raw | ConvertFrom-Json -AsHashtable } else { @{} }
-$contenu['favorites'] = @('steam:620')
-$contenu | ConvertTo-Json -Depth 20 | Set-Content $fichier -Encoding utf8NoBOM
+foreach ($ancienne in $anciennes) {
+    $dossier = Join-Path $env:RUNNER_TEMP "ludex-$ancienne"
+    gh release download "v$ancienne" --pattern '*-setup.exe' --dir $dossier
+    Install (Get-ChildItem "$dossier\*.exe").FullName
+    Assert-Version $ancienne
+    Open-Ludex "$ancienne-1-avant" 25
+
+    $contenu = if (Test-Path $fichier) { Get-Content $fichier -Raw | ConvertFrom-Json -AsHashtable } else { @{} }
+    $contenu['favorites'] = @('steam:620')
+    $contenu | ConvertTo-Json -Depth 20 | Set-Content $fichier -Encoding utf8NoBOM
+
+    Install $nouveau
+    Assert-Version $attendue
+    Open-Ludex "$ancienne-2-apres" 40
+    if ((Get-Content $fichier -Raw | ConvertFrom-Json).favorites -notcontains 'steam:620') { throw "Favori perdu à la mise à jour depuis la $ancienne" }
+    Clear-Ludex
+}
 
 Install $nouveau
-Assert-Version $attendue
-Open-Ludex '2-mise-a-jour' 40
-if ((Get-Content $fichier -Raw | ConvertFrom-Json).favorites -notcontains 'steam:620') { throw 'Favori perdu à la mise à jour' }
-
-Start-Process $desinstalleur '/S' -Wait
-Start-Sleep -Seconds 5
-if (Test-Path $exe) { throw 'Ludex est resté après la désinstallation' }
-Remove-Item $donnees, (Join-Path $env:LOCALAPPDATA 'com.ludex.app') -Recurse -Force -ErrorAction SilentlyContinue
-
-Install $nouveau
-Open-Ludex '3-premier-lancement' 40
-"Ludex $attendue : mise à jour depuis la 0.2.0, désinstallation et premier lancement réussis." | Tee-Object $env:GITHUB_STEP_SUMMARY -Append
+Open-Ludex 'premier-lancement' 40
+"Ludex $attendue : mise à jour depuis $($anciennes -join ' et '), désinstallation et premier lancement réussis." | Tee-Object $env:GITHUB_STEP_SUMMARY -Append
