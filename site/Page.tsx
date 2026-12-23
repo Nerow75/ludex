@@ -3,7 +3,7 @@ import { LauncherIcon } from "../src/components/LauncherIcon";
 import { ThemeMini } from "../src/components/ThemeGallery";
 import { PLATFORM_LABEL, THEME_LABEL, type Platform } from "../src/lib/api";
 import { THEME_FAMILIES } from "../src/lib/themes";
-import { LINKS } from "./links";
+import { LINKS, NEXT_VERSION_PENDING } from "./links";
 import { TEXTS, type Item, type SiteLang } from "./texts";
 
 const LAUNCHERS = (Object.keys(PLATFORM_LABEL) as Platform[]).filter((p) => p !== "emulation" && p !== "other");
@@ -33,7 +33,7 @@ export function Page({ lang }: { lang: SiteLang }) {
   const download = (
     <a className="btn btn--main" href={LINKS.download}>
       <DownloadIcon />
-      {x.download}
+      {NEXT_VERSION_PENDING ? x.pending.download : x.download}
     </a>
   );
 
@@ -63,6 +63,7 @@ export function Page({ lang }: { lang: SiteLang }) {
               {download}
               <a className="btn" href={LINKS.repo}>{x.source}</a>
             </div>
+            {NEXT_VERSION_PENDING && <p className="pending">{x.pending.text}</p>}
             <p className="note">{x.hero.note} <a href="#installer">{x.hero.noteLink}</a>.</p>
           </div>
           <div className="hero__cat" aria-hidden="true"><LudexMark size={64} /></div>
@@ -175,6 +176,7 @@ export function Page({ lang }: { lang: SiteLang }) {
           <div className="end__cat" aria-hidden="true"><LudexMark size={64} asleep /></div>
           <h2>{x.end.title}</h2>
           {download}
+          {NEXT_VERSION_PENDING && <p className="pending">{x.pending.end}</p>}
         </section>
       </main>
 
@@ -187,6 +189,7 @@ export function Page({ lang }: { lang: SiteLang }) {
             <a href={LINKS.privacy[lang]}>{x.footer.privacy}</a>
             <a href={LINKS.licence}>{x.footer.licence}</a>
             <a href={LINKS.support}>{x.footer.support}</a>
+            <a href={LINKS.online[lang]}>{x.footer.online}</a>
           </nav>
           <p>{x.footer.captures}</p>
           <p>{x.footer.marks}</p>

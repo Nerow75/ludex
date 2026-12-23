@@ -63,6 +63,7 @@ main > * + * { margin-top: var(--site-gap); }
 .hero h1 { max-width: 14em; }
 .lead { max-width: 35em; margin-top: var(--lx-space-6); font-size: var(--site-lead); }
 .acts { display: flex; flex-wrap: wrap; gap: var(--lx-space-3); margin-top: var(--lx-space-8); }
+.pending { max-width: 34em; margin-top: var(--lx-space-5); color: var(--lx-text); }
 .note { margin-top: var(--lx-space-5); color: var(--lx-text-3); font-size: var(--site-note); }
 .hero__cat { position: relative; z-index: 1; margin: 0 clamp(16px, 5vw, 80px) calc(var(--site-cat) * -.0625) var(--lx-space-8); }
 .hero__cat svg { display: block; width: var(--site-cat); height: var(--site-cat); }

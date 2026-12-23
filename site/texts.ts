@@ -14,6 +14,11 @@ const fr = {
   nav: { label: "Sections de la page", features: "Fonctions", themes: "Thèmes", privacy: "Confidentialité", install: "Installer" },
   otherLang: "English",
   download: "Télécharger pour Windows",
+  pending: {
+    download: "Télécharger la 0.2",
+    text: "Cette page présente la 0.3, qui arrive bientôt. Le bouton mène à la 0.2, la dernière version sortie : elle n'a pas encore tout ce que tu vois ici.",
+    end: "C'est la 0.2. La 0.3 présentée ici arrive bientôt.",
+  },
   source: "Voir le code",
   hero: {
     title: "Tous tes jeux PC dans une seule bibliothèque",
@@ -116,6 +121,7 @@ const fr = {
     privacy: "Confidentialité",
     licence: "Licence GPL-3.0",
     support: "Faire un don",
+    online: "Espace en ligne, éditeur et contact",
     captures: "Les captures montrent une bibliothèque d'exemple : temps de jeu et succès sont inventés. Les images des jeux appartiennent à leurs éditeurs.",
     marks: "Ludex est un projet indépendant, sans lien avec les launchers et services cités. Leurs noms et logos appartiennent à leurs propriétaires et servent seulement à dire d'où vient chaque jeu.",
   },
@@ -130,6 +136,11 @@ const en: SiteTexts = {
   nav: { label: "Page sections", features: "Features", themes: "Themes", privacy: "Privacy", install: "Install" },
   otherLang: "Français",
   download: "Download for Windows",
+  pending: {
+    download: "Download version 0.2",
+    text: "This page shows version 0.3, which is coming soon. The button leads to 0.2, the latest release: it doesn't have everything you see here yet.",
+    end: "This is version 0.2. The 0.3 shown here is coming soon.",
+  },
   source: "See the code",
   hero: {
     title: "All your PC games in one library",
@@ -232,6 +243,7 @@ const en: SiteTexts = {
     privacy: "Privacy",
     licence: "GPL-3.0 license",
     support: "Donate",
+    online: "Online space, publisher and contact",
     captures: "Screenshots show an example library: playtime and achievements are made up. Game images belong to their publishers.",
     marks: "Ludex is an independent project, not affiliated with the launchers and services mentioned. Their names and logos belong to their owners and are only used to show where each game comes from.",
   },

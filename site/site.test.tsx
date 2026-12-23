@@ -1,5 +1,6 @@
+import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
-import { LINKS } from "./links";
+import { LINKS, NEXT_VERSION_PENDING } from "./links";
 import { render } from "./render";
 import { TEXTS } from "./texts";
 
@@ -53,6 +54,15 @@ describe.each(LANGS)("page du site (%s)", (lang) => {
       expect(img).toContain(`captures/${lang}/`);
       expect(img).toMatch(/alt="[^"]+"/);
     }
+  });
+
+  it("dit quelle version le bouton télécharge tant que la suivante n'est pas sortie", () => {
+    const { pending } = TEXTS[lang];
+    for (const text of [pending.download, pending.text, pending.end]) expect(html.includes(renderToStaticMarkup(text))).toBe(NEXT_VERSION_PENDING);
+  });
+
+  it("mène aux règles de l'espace en ligne", () => {
+    expect(html).toContain(`href="${LINKS.online[lang]}"`);
   });
 
   it("ne charge rien depuis un autre site", () => {
