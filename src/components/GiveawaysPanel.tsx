@@ -49,7 +49,8 @@ export function GiveawaysPanel({ ctx }: { ctx: SectionContext }) {
       {shown.length > 0 && (
         <ul className="freebies__list">
           {shown.map((gift) => (
-            <li key={gift.id} className="freebie" role="group" aria-label={giftLabel(gift)}>
+            <li key={gift.id} className="freebie">
+              <span className="sr-only">{giftLabel(gift)}</span>
               <OfferImage url={gift.imageUrl} />
               <span className="freebie__badge" aria-hidden="true">{shopLabel(gift.shop)}</span>
               <div className="freebie__text" aria-hidden="true">

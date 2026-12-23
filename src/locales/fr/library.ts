@@ -180,7 +180,7 @@ export default {
     saleUntil: (date: string) => `Promo jusqu'au ${date}`,
     freeTitle: (title: string) => `Offert sur Steam : ${title}`,
     freeDetail: "À récupérer dans Steam.",
-    deal: (price: string) => `Meilleur prix officiel : ${price}`,
+    deal: (price: string) => `Meilleur prix officiel : ${price}`,
     dealLowest: (price: string) => `plus bas historique ${price}`,
     dealOpen: (title: string) => `Voir les prix de ${title} sur GG.deals`,
     dealSource: "Prix comparés par GG.deals",
