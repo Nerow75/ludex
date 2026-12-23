@@ -2,7 +2,7 @@
 
 **Français** · [English](PRIVACY.en.md)
 
-Ludex est un lanceur de jeux local. Il n'a ni serveur ni télémétrie et ne demande aucun compte (les comptes GOG et Epic Games, la clé Web API Steam, la clé SteamGridDB et la clé GG.deals sont facultatifs et coupés par défaut) : aucune statistique d'usage, aucun rapport de plantage, aucun identifiant de ton PC n'est envoyé. Ce document liste tout ce que Ludex contacte sur Internet et ce qu'il y envoie. Il est tenu à jour à partir du code (version 0.3).
+Ludex est un lanceur de jeux local. Il n'a ni serveur ni télémétrie et ne demande aucun compte (les comptes GOG et Epic Games, la clé Web API Steam, la clé SteamGridDB et la clé GG.deals sont facultatifs et coupés par défaut) : aucune statistique d'usage, aucun rapport de plantage, aucun identifiant de ton PC n'est envoyé. Ce document liste tout ce que Ludex contacte sur Internet et ce qu'il y envoie. Il est tenu à jour à partir du code (version 0.4).
 
 ## Ce que Ludex lit sur ton PC
 

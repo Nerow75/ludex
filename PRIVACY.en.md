@@ -2,7 +2,7 @@
 
 [Français](PRIVACY.md) · **English**
 
-Ludex is a local game launcher. It has no server and no telemetry and asks for no account (the GOG and Epic Games accounts, the Steam Web API key, the SteamGridDB key and the GG.deals key are optional and off by default): no usage statistics, no crash report and no identifier of your PC is ever sent. This document lists everything Ludex contacts on the Internet and what it sends there. It is kept up to date from the code (version 0.3).
+Ludex is a local game launcher. It has no server and no telemetry and asks for no account (the GOG and Epic Games accounts, the Steam Web API key, the SteamGridDB key and the GG.deals key are optional and off by default): no usage statistics, no crash report and no identifier of your PC is ever sent. This document lists everything Ludex contacts on the Internet and what it sends there. It is kept up to date from the code (version 0.4).
 
 ## What Ludex reads on your PC
 
