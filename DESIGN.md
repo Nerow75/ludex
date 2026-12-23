@@ -254,6 +254,7 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 - **Puce** (`.chip`) : 32 px, filet, rayon s ; cochée `--lx-accent-soft` et contour d'accent ; ambiance en texte d'accent ; `--add` en pointillés.
 - **Pastille de filtre** (`.pill`) : 32 px, × pour retirer.
 - **Liste déroulante** (`.pick`, `.bar__select`, `select`) : 40 px ; liste ouverte en `--lx-elev-2`, option cochée en texte d'accent. Un filtre actif prend `--lx-accent-soft` et un contour d'accent (`.is-on`), chevron fin de 7 px.
+- **Panneau de filtres** (`.fmenu`) : bouton de 40 px avec le nombre de filtres actifs en pastille d'accent, panneau de 680 px au plus en `--lx-surface`, rayon l, `--lx-elev-2`, une rangée de pastilles par critère, pied avec le nombre de jeux. Au-delà de deux listes de filtres côte à côte, utiliser ce panneau.
 - **Interrupteur** (`.switch`, `role=switch`) : 24 px, rayon plein.
 
 - **Carte de thème** (`.tcard`, `ThemeGallery.tsx`) : `role=radio`, miniature de Ludex (`.tmini`) dessinée avec les vrais tokens du thème par `data-theme` et les jaquettes des jeux les plus joués ; choisie : contour du texte et coche.

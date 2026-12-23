@@ -412,8 +412,19 @@ kbd {
 .seg em { font-style: normal; font-family: var(--lx-font-mono); font-size: var(--lx-fs-xs); color: var(--lx-text-3); }
 .seg--icons button { width: var(--lx-control-l); padding: 0; justify-content: center; }
 .filters { display: flex; align-items: center; gap: var(--lx-space-3); margin-bottom: var(--lx-space-5); }
-.filters__picks { display: flex; align-items: center; gap: var(--lx-space-2); flex: none; }
-.filters .pick { max-width: 144px; }
+.fmenu { position: relative; flex: none; }
+.fmenu__open { display: inline-flex; align-items: center; gap: var(--lx-space-2); padding: 0 var(--lx-space-3); white-space: nowrap; }
+.fmenu__open[aria-expanded="true"] { color: var(--lx-text); border-color: var(--lx-text-3); }
+.fmenu__open em { min-width: 1.6em; padding: 0 .4em; border-radius: var(--lx-radius-full); background: var(--lx-accent); color: var(--lx-on-accent); font: var(--lx-weight-medium) var(--lx-fs-xs)/1.6 var(--lx-font-body); text-align: center; }
+.fmenu__panel {
+  position: absolute; z-index: 5; right: 0; top: calc(100% + var(--lx-space-2)); width: min(680px, 100vw - 2 * var(--lx-space-12)); display: flex; flex-direction: column;
+  border: 1px solid var(--lx-border); border-radius: var(--lx-radius-l); background: var(--lx-surface); box-shadow: var(--lx-elev-2); animation: fade-in var(--lx-dur-2) var(--lx-ease);
+}
+.fmenu__rows { display: flex; flex-direction: column; gap: var(--lx-space-4); padding: var(--lx-space-4); max-height: min(60vh, 560px); overflow-y: auto; }
+.fmenu__rows .smart__row { grid-template-columns: 88px minmax(0, 1fr); }
+.fmenu__rows .smart__choices { gap: var(--lx-space-1); }
+.fmenu__rows .chip { display: inline-flex; align-items: center; gap: var(--lx-space-2); }
+.fmenu__foot { display: flex; align-items: center; justify-content: space-between; gap: var(--lx-space-3); padding: var(--lx-space-3) var(--lx-space-4); border-top: 1px solid var(--lx-border); font-size: var(--lx-fs-s); color: var(--lx-text-2); font-variant-numeric: tabular-nums; }
 .filter-row { position: relative; flex: 1; min-width: 0; }
 .filter-row button { flex: none; white-space: nowrap; }
 .filter-row__ghost { position: absolute; left: 0; top: 0; visibility: hidden; pointer-events: none; }

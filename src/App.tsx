@@ -94,6 +94,7 @@ import { ambientFromImage, titleColor } from "./lib/color";
 import { useGamepad, type PadAction } from "./lib/gamepad";
 import { COUCH_KEY, COUCH_VALUES, couchPadAction, type CouchAction } from "./lib/couch";
 import {
+  filterCount,
   hasFacets,
   COVER_SIZES,
   type CoverSize,
@@ -125,7 +126,7 @@ import {
   type StatusFilter,
 } from "./lib/library";
 import { collectionSections, entryId, MINE_GROUP, screenOf, sectionOf, SECTIONS, worksWithoutGames, type Section, type SectionContext } from "./lib/sections";
-import { formatScore, overallScore, scoreChoices, scoreFilterLabel, type ScoreFilter } from "./lib/review";
+import { formatScore, overallScore, scoreChoices, scoreFilterLabel } from "./lib/review";
 import { matchesRules, NO_RULES, rulesFromFilters, rulesSummary } from "./lib/smart";
 import { LETTERS_MIN } from "./lib/libraryBar";
 import { gameMenu, type MenuAction, type Point } from "./lib/contextMenu";
@@ -138,6 +139,7 @@ import { SmartEditor, type SmartDraft } from "./components/SmartEditor";
 import { LauncherIcon } from "./components/LauncherIcon";
 import { LibraryGrid } from "./components/LibraryGrid";
 import { showKeyHints, useInputMode } from "./components/useInputMode";
+import { FilterMenu } from "./components/FilterMenu";
 import { FilterRow } from "./components/FilterRow";
 import { LetterRail } from "./components/LetterRail";
 import { LibraryList } from "./components/LibraryList";
@@ -2023,19 +2025,6 @@ export default function App() {
                 )
               )}
               <div className="bar__opts">
-                {!draft && (
-                    <select
-                      className={`bar__select${statusFilter !== "any" ? " is-on" : ""}`}
-                      value={statusFilter}
-                      aria-label={t.app.bar.statusLabel}
-                      onChange={(e) => changeStatusFilter(e.target.value as StatusFilter)}
-                      onKeyDown={(e) => e.stopPropagation()}
-                    >
-                      {STATUS_FILTERS.map((f) => (
-                        <option key={f} value={f}>{STATUS_FILTER_LABEL[f]}</option>
-                      ))}
-                    </select>
-                )}
                 <select
                   className="bar__select"
                   value={sort}
@@ -2071,64 +2060,30 @@ export default function App() {
                     icon: f in PLATFORM_LABEL ? <LauncherIcon platform={f as Platform} /> : undefined,
                   }))}
                 />
-                <div className="filters__picks">
-                    <select
-                      className={`pick${facets.mood ? " is-on" : ""}`}
-                      aria-label={t.app.bar.moodLabel}
-                      value={facets.mood ?? ""}
-                      onChange={(e) => changeFacets({ ...facets, mood: (e.target.value || null) as Mood | null })}
-                    >
-                      <option value="">{t.app.bar.mood}</option>
-                      {moodChoices.map(({ mood, count }) => (
-                        <option key={mood} value={mood}>{t.app.bar.choice(MOOD_LABEL[mood], count)}</option>
-                      ))}
-                    </select>
-                    <select
-                      className={`pick${facets.tag ? " is-on" : ""}`}
-                      aria-label={t.app.bar.tagLabel}
-                      value={facets.tag ?? ""}
-                      onChange={(e) => changeFacets({ ...facets, tag: e.target.value || null })}
-                    >
-                      <option value="">{t.app.bar.tag}</option>
-                      {/* Tag retenu absent de la liste (autre section, jeu disparu) : gardé pour rester affiché. */}
-                      {facets.tag && !tagChoices.some((c) => c.name === facets.tag) && <option value={facets.tag}>{t.app.bar.choice(facets.tag, 0)}</option>}
-                      {tagChoices.map(({ name, count }) => (
-                        <option key={name} value={name}>{t.app.bar.choice(name, count)}</option>
-                      ))}
-                    </select>
-                    <select
-                      className={`pick${facets.genre ? " is-on" : ""}`}
-                      aria-label={t.app.bar.genreLabel}
-                      value={facets.genre ?? ""}
-                      onChange={(e) => changeFacets({ ...facets, genre: e.target.value || null })}
-                    >
-                      <option value="">{t.app.bar.genre}</option>
-                      {facets.genre && !genreChoices.some((c) => c.name === facets.genre) && <option value={facets.genre}>{t.app.bar.choice(genreLabel(facets.genre), 0)}</option>}
-                      {genreChoices.map(({ name, count }) => (
-                        <option key={name} value={name}>{t.app.bar.choice(genreLabel(name), count)}</option>
-                      ))}
-                    </select>
-                    {ratings.length > 0 && (
-                      <select
-                        className={`pick${facets.score ? " is-on" : ""}`}
-                        aria-label={t.review.filter.label}
-                        value={facets.score ?? ""}
-                        onChange={(e) => changeFacets({ ...facets, score: (e.target.value || null) as ScoreFilter | null })}
-                      >
-                        <option value="">{t.review.filter.any}</option>
-                        {ratings.map(({ filter, count }) => (
-                          <option key={filter} value={filter}>{t.app.bar.choice(scoreFilterLabel(filter), count)}</option>
-                        ))}
-                      </select>
-                    )}
-                </div>
+                <FilterMenu
+                  status={statusFilter}
+                  facets={facets}
+                  moods={moodChoices}
+                  genres={genreChoices}
+                  tags={tagChoices}
+                  scores={ratings}
+                  results={results.length}
+                  onStatus={changeStatusFilter}
+                  onFacets={changeFacets}
+                />
               </div>
             )}
             {mineRules && !query && (
               <p className="bar__rules"><span className="sr-only">{t.app.smart.criteria} </span>{rulesSummary(mineRules).join(" · ")}</p>
             )}
-            {hasFacets(facets) && !draft && (
+            {filterCount(statusFilter, facets) > 0 && !draft && (
               <ul className="pills" aria-label={t.app.pills.label}>
+                {statusFilter !== "any" && (
+                  <li className="pill">
+                    {t.app.pills.status(STATUS_FILTER_LABEL[statusFilter])}
+                    <button type="button" aria-label={t.app.pills.remove(STATUS_FILTER_LABEL[statusFilter])} title={t.app.pills.removeTitle} onClick={() => changeStatusFilter("any")}>×</button>
+                  </li>
+                )}
                 {facets.mood && (
                   <li className="pill">
                     {t.app.pills.mood(MOOD_LABEL[facets.mood])}

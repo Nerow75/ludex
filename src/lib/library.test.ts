@@ -3,6 +3,7 @@ import { setLang } from "./i18n";
 import {
   countGames,
   achievementPercent,
+  filterCount,
   hasFacets,
   libraryGenres,
   libraryMoods,
@@ -26,6 +27,14 @@ import {
 import { fiche, jeu, jeuAmbiance } from "../test/jeu";
 
 const titres = (games: { title: string }[]) => games.map((g) => g.title);
+
+describe("filterCount", () => {
+  it("compte chaque filtre actif, statut compris", () => {
+    expect(filterCount("any", NO_FACETS)).toBe(0);
+    expect(filterCount("none", NO_FACETS)).toBe(1);
+    expect(filterCount("done", { ...NO_FACETS, tag: "Solo", genre: "RPG" })).toBe(3);
+  });
+});
 
 describe("matchesFilter", () => {
   const steam = jeu({ platform: "steam" });

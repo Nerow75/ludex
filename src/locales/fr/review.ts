@@ -76,7 +76,6 @@ export default {
     imageFailed: "L'image n'a pas pu être créée.",
   },
   filter: {
-    label: "Filtrer par note",
     any: "Note",
     atLeast: (score: string) => `${score} et plus`,
     none: "Pas noté",
