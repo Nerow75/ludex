@@ -1,4 +1,4 @@
-import { locale } from "../lib/i18n";
+import { locale, t } from "../lib/i18n";
 import { ellipsize, wrapLines } from "../lib/lines";
 
 /** Une image qui ne répond pas ne bloque pas l'enregistrement. */
@@ -87,4 +87,128 @@ export function drawMark(ctx: Ctx, c: MarkColors, x: number, y: number, size: nu
   ctx.lineWidth = 7;
   ctx.stroke(new Path2D(MARK_TAIL));
   ctx.restore();
+}
+
+export interface Block {
+  height: number;
+  draw: (y: number) => void;
+}
+
+export const heightOf = (blocks: readonly Block[], gap: number) => blocks.reduce((h, b) => h + b.height, 0) + gap * Math.max(0, blocks.length - 1);
+
+export function fade(ctx: Ctx, width: number, height: number, from: number, to: number, stops: readonly (readonly [number, string])[]) {
+  const g = ctx.createLinearGradient(0, from, 0, to);
+  for (const [at, color] of stops) g.addColorStop(at, color);
+  ctx.fillStyle = g;
+  ctx.fillRect(0, from, width, height - from);
+}
+
+const BLUR_SCALE = 10;
+
+export function wash(ctx: Ctx, width: number, height: number, image: HTMLImageElement | null, tint: string) {
+  const base = token("--lx-art-base", "black");
+  ctx.fillStyle = base;
+  ctx.fillRect(0, 0, width, height);
+  if (image) {
+    const small = document.createElement("canvas");
+    small.width = width / BLUR_SCALE;
+    small.height = height / BLUR_SCALE;
+    const blurred = small.getContext("2d");
+    if (blurred) {
+      blurred.filter = "blur(9px) saturate(1.3) brightness(0.55)";
+      coverFit(blurred, image, -18, -18, small.width + 36, small.height + 36);
+      ctx.imageSmoothingQuality = "high";
+      ctx.drawImage(small, 0, 0, width, height);
+    }
+  } else {
+    fade(ctx, width, height, 0, height, [[0, alpha(ctx, tint, 0.45)], [1, alpha(ctx, tint, 0.08)]]);
+  }
+  fade(ctx, width, height, 0, height, [[0, alpha(ctx, base, 0.1)], [1, alpha(ctx, base, 0.62)]]);
+}
+
+export class Sheet {
+  readonly font = token("--lx-font-body", "sans-serif");
+
+  constructor(
+    readonly ctx: Ctx,
+    readonly left: number,
+  ) {}
+
+  set(size: number, weight: number, spacing = 0) {
+    this.ctx.font = `${weight} ${size}px ${this.font}`;
+    this.ctx.letterSpacing = `${spacing * size}px`;
+  }
+
+  write(text: string, x: number, y: number, size: number, weight: number, color: string, spacing = 0) {
+    this.set(size, weight, spacing);
+    this.ctx.fillStyle = color;
+    this.ctx.fillText(text, x, y);
+    this.ctx.letterSpacing = "0px";
+  }
+
+  measure(text: string, size: number, weight: number, spacing = 0): number {
+    this.set(size, weight, spacing);
+    const { width } = this.ctx.measureText(text);
+    this.ctx.letterSpacing = "0px";
+    return width;
+  }
+
+  paragraph(text: string, sizes: readonly number[], weight: number, color: string, width: number, lines: number, leading: number, spacing = 0): Block {
+    let size = sizes[0];
+    let rows: string[] = [];
+    for (const s of sizes) {
+      size = s;
+      this.set(size, weight, spacing);
+      rows = wrap(this.ctx, text, width, 99);
+      if (rows.length <= lines) break;
+    }
+    if (rows.length > lines) rows = wrap(this.ctx, text, width, lines);
+    this.ctx.letterSpacing = "0px";
+    const step = size * leading;
+    return { height: rows.length * step, draw: (y) => rows.forEach((row, i) => this.write(row, this.left, y + step * i + (step + size * 0.72) / 2, size, weight, color, spacing)) };
+  }
+
+  round(x: number, y: number, width: number, height: number, radius: number, color: string) {
+    this.ctx.fillStyle = color;
+    this.ctx.beginPath();
+    this.ctx.roundRect(x, y, width, height, radius);
+    this.ctx.fill();
+  }
+
+  picture(img: HTMLImageElement | null, x: number, y: number, width: number, height: number, radius: number, empty: { tint: string; title: string }) {
+    const { ctx } = this;
+    ctx.save();
+    ctx.shadowColor = alpha(ctx, token("--lx-shadow", "black"), 0.5);
+    ctx.shadowBlur = 60;
+    ctx.shadowOffsetY = 24;
+    this.round(x, y, width, height, radius, token("--lx-art-base", "black"));
+    ctx.restore();
+    ctx.save();
+    ctx.beginPath();
+    ctx.roundRect(x, y, width, height, radius);
+    ctx.clip();
+    if (img) coverFit(ctx, img, x, y, width, height);
+    else {
+      ctx.fillStyle = alpha(ctx, empty.tint, 0.5);
+      ctx.fillRect(x, y, width, height);
+      this.set(height * 0.09, 600);
+      const lines = wrap(ctx, empty.title, width * 0.8, 4);
+      lines.forEach((line, i) => this.write(line, x + width * 0.1, y + height * (0.88 - 0.1 * (lines.length - 1 - i)), height * 0.09, 600, token("--lx-on-art", "white")));
+    }
+    ctx.restore();
+  }
+
+  stack(blocks: readonly Block[], top: number, gap: number) {
+    let y = top;
+    for (const b of blocks) {
+      b.draw(y);
+      y += b.height + gap;
+    }
+  }
+}
+
+export async function canvasPng(canvas: HTMLCanvasElement): Promise<Blob> {
+  const blob = await new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, "image/png"));
+  if (!blob) throw new Error(t.review.share.imageFailed);
+  return blob;
 }

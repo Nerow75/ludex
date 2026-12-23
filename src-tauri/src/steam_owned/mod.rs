@@ -335,6 +335,19 @@ impl SteamOwned {
         lock(&self.key).ok().and_then(|k| k.clone())
     }
 
+    pub fn names(&self, appids: &[u32]) -> HashMap<u32, String> {
+        let info = self.appinfo();
+        let cache = lock(&self.cache).ok();
+        appids
+            .iter()
+            .filter_map(|id| {
+                let known = info.get(id).map(|i| i.name.as_str()).filter(|n| !n.is_empty());
+                let name = known.or_else(|| cache.as_ref()?.games.iter().find(|g| g.appid == *id).map(|g| g.name.as_str()))?;
+                Some((*id, crate::library::manual::clean_text(name, 120)?))
+            })
+            .collect()
+    }
+
     fn view(&self) -> KeyView {
         KeyView { state: self.state(), error: lock(&self.last_error).ok().and_then(|e| e.clone()) }
     }

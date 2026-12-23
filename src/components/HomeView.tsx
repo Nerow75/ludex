@@ -1,16 +1,18 @@
-import { Children, useEffect, useId, useMemo, useRef, useState, type ReactNode } from "react";
+import { Children, useCallback, useEffect, useId, useMemo, useRef, useState, type ReactNode } from "react";
 import { installDates, MOOD_LABEL, PLATFORM_LABEL, recap, STATUS_LABEL, type Game } from "../lib/api";
 import { formatDuration, formatPlaytime, installBadge, relativeTime } from "../lib/format";
 import { downloads, keepTonight, lastAchievement, moodIdeas, pickTonight, pileGames, TONIGHT_WAIT_MS, tonightSettled, type Tonight } from "../lib/home";
 import { downloadDetail, progressBar } from "../lib/install";
 import { t } from "../lib/i18n";
 import { recentGames } from "../lib/library";
+import { retroSeason } from "../lib/retro";
 import type { SectionContext } from "../lib/sections";
 import { Art, Logo } from "./Art";
 import { Cover } from "./Cover";
 import { lastSessionText, useLastSession } from "./GameStrip";
 import { ChevronRightIcon, PlayIcon } from "./Icons";
 import { ResumeRow } from "./ResumeRow";
+import { RetroView } from "./RetroView";
 
 /** Jeux par rangée d'ambiance et dans « Ta pile ». */
 const PER_ROW = 10;
@@ -148,6 +150,9 @@ function Facts({ games, playing, openGame }: Pick<SectionContext, "games" | "pla
     };
   }, [playing]);
   const achievement = useMemo(() => lastAchievement(games), [games]);
+  const season = retroSeason(new Date());
+  const [retro, setRetro] = useState(false);
+  const closeRetro = useCallback(() => setRetro(false), []);
   if (!(week && week.secs > 0) && !achievement) return null;
   const home = t.library.home;
   return (
@@ -164,6 +169,15 @@ function Facts({ games, playing, openGame }: Pick<SectionContext, "games" | "pla
             {home.lastAchievement} <b>{achievement.game.title}</b>
             <span>{relativeTime(achievement.at)}</span>
           </button>
+        </li>
+      )}
+      {season && (
+        <li>
+          <button type="button" data-nav onClick={() => setRetro(true)}>
+            <b>{t.activity.retro.home(season.year)}</b>
+            <span>{t.activity.retro.homeHint}</span>
+          </button>
+          {retro && <RetroView back={season.back} year={season.year} games={games} onClose={closeRetro} />}
         </li>
       )}
     </ul>

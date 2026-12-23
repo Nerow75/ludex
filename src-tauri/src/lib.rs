@@ -45,6 +45,7 @@ mod recap;
 mod relocate;
 mod requirements;
 mod review;
+mod retro;
 mod retro_art;
 mod retro_info;
 mod screenshots;
@@ -3309,6 +3310,8 @@ pub fn run() {
             story::recap_rarest,
             story::save_story_image,
             story::save_review_image,
+            story::save_retro_image,
+            retro::retro,
             story::open_instagram,
             journal,
             game_achievements,
