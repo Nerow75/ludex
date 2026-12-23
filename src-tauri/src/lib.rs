@@ -64,6 +64,7 @@ mod notify;
 mod quick;
 mod performance;
 mod player_card;
+mod profile;
 mod playnite;
 mod problem_report;
 mod session;
@@ -1466,13 +1467,28 @@ fn lock<T>(m: &Mutex<T>) -> Result<MutexGuard<'_, T>, String> {
 /// images et fiches manquantes. Le verrou `scanning` (pris par l'appelant) empêche deux scans à la
 /// fois. Renvoie aussi les jeux apparus et disparus depuis le scan précédent.
 fn rescan(app: &tauri::AppHandle, state: &AppState, scanning: MutexGuard<'_, ()>) -> Result<(ScanResult, watch::Changes), String> {
+    rescan_telling(app, state, scanning, &|_| ())
+}
+
+const SCAN_STEP_EVENT: &str = "scan-step";
+
+fn tell_step(app: &tauri::AppHandle) -> impl Fn(library::ScanStep) {
+    move |step| drop(app.emit_to(MAIN_WINDOW, SCAN_STEP_EVENT, step))
+}
+
+fn rescan_telling(app: &tauri::AppHandle, state: &AppState, scanning: MutexGuard<'_, ()>, step: library::OnStep) -> Result<(ScanResult, watch::Changes), String> {
     // Launchers désactivés dans les Paramètres : lus, mais leurs jeux écartés.
     let disabled = settings_for_scan(state)?;
-    let mut result = library::scan_except(&disabled);
+    let waiting = welcome::scan_waiting(app);
+    let mut result = if waiting { library::nothing_read() } else { library::scan_except(&disabled, step) };
     let changes = store(state, &mut result)?;
-    *lock(&state.last_scan)? = Some(Instant::now());
+    if !waiting {
+        *lock(&state.last_scan)? = Some(Instant::now());
+    }
     drop(scanning);
-    after_scan(app, state);
+    if !waiting || !result.games.is_empty() {
+        after_scan(app, state);
+    }
     Ok((result, changes))
 }
 
@@ -1493,11 +1509,12 @@ fn settings_for_scan(state: &AppState) -> Result<Vec<library::Platform>, String>
 /// surveillance, menu, Jump List, date du dernier scan) attend la bibliothèque complète.
 fn progressive_scan(app: &tauri::AppHandle, state: &AppState, scanning: MutexGuard<'_, ()>, shown: impl FnOnce(ScanResult)) -> Result<(), String> {
     let disabled = settings_for_scan(state)?;
-    let (mut first, pending) = library::scan_fast(&disabled);
+    let step = tell_step(app);
+    let (mut first, pending) = library::scan_fast(&disabled, &step);
     // Dans l'état aussi : un jeu déjà affiché peut être lancé ou ouvert pendant la suite.
     store(state, &mut first)?;
     shown(first);
-    let mut result = library::finish(pending);
+    let mut result = library::finish(pending, &step);
     let changes = store(state, &mut result)?;
     *lock(&state.last_scan)? = Some(Instant::now());
     drop(scanning);
@@ -1583,10 +1600,10 @@ async fn scan_library(app: tauri::AppHandle) -> Result<ScanResult, String> {
     let handle = app.clone();
     let result = tauri::async_runtime::spawn_blocking(move || {
         let state = handle.state::<AppState>();
-        if !state.first_scan.swap(false, Ordering::SeqCst) {
+        if welcome::scan_waiting(&handle) || !state.first_scan.swap(false, Ordering::SeqCst) {
             // Un rescan automatique en cours : on attend sa fin plutôt que de scanner en même temps.
             let scanning = wait_scan(&state);
-            return rescan(&handle, &state, scanning).map(|(result, _)| result);
+            return rescan_telling(&handle, &state, scanning, &tell_step(&handle)).map(|(result, _)| result);
         }
         // Premier scan : la suite (sources lentes) continue dans son propre fil, qui garde le verrou.
         let (tx, rx) = std::sync::mpsc::channel();
@@ -1606,7 +1623,9 @@ async fn scan_library(app: tauri::AppHandle) -> Result<ScanResult, String> {
     })
     .await
     .map_err(|e| tr!("Le scan a échoué : {e}", "The scan failed: {e}"))??;
-    start_watch(&app);
+    if !result.waiting {
+        start_watch(&app);
+    }
     Ok(result)
 }
 
@@ -2245,7 +2264,8 @@ struct CollectionsInfo {
 async fn collections(app: tauri::AppHandle) -> Result<CollectionsInfo, String> {
     blocking(move || {
         let mine = lock(&app.state::<AppState>().data)?.collections.clone();
-        Ok(CollectionsInfo { mine, steam: collections::steam_collections() })
+        let steam = if welcome::scan_waiting(&app) { Vec::new() } else { collections::steam_collections() };
+        Ok(CollectionsInfo { mine, steam })
     })
     .await
 }
@@ -3093,6 +3113,9 @@ pub fn run() {
                     serve_capture(&app, rest, if_none_match.as_deref(), range.as_deref())
                 } else if let Some(rest) = path.strip_prefix("/waiting/") {
                     game_images::waiting_file(rest).map_or_else(not_found, |f| serve_file(&f, if_none_match.as_deref(), |f| read_art(f, "cover")))
+                } else if let Some(which) = path.strip_prefix("/profile/") {
+                    let file = app.try_state::<AppState>().and_then(|s| profile::file(&s.data_dir, which));
+                    file.map_or_else(not_found, |f| serve_file(&f, if_none_match.as_deref(), |f| read_art(f, "cover")))
                 } else if let Some(id) = path.strip_prefix("/edition/") {
                     serve_edition(id)
                 } else {
@@ -3450,6 +3473,10 @@ pub fn run() {
             window_controls::window_toggle_maximize,
             window_controls::window_close,
             welcome::welcome_again,
+            welcome::allow_scan,
+            profile::profile,
+            profile::save_profile,
+            profile::choose_profile_photo,
             whats_new::whats_new,
             whats_new::whats_new_done,
             whats_new::open_release_page,

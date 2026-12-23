@@ -87,6 +87,16 @@ pub fn crop(bytes: &[u8], area: Crop, kind: Kind) -> Result<(Vec<u8>, &'static s
     }
 }
 
+pub fn square(bytes: &[u8], side: u32) -> Result<Vec<u8>, String> {
+    let picture = decode(bytes)?;
+    let side = side.min(picture.width()).min(picture.height()).max(1);
+    let mut out = Vec::new();
+    PngEncoder::new(&mut out)
+        .write_image(&picture.resize_to_fill(side, side, FilterType::CatmullRom).to_rgba8(), side, side, image::ExtendedColorType::Rgba8)
+        .map_err(|_| unreadable())?;
+    Ok(out)
+}
+
 #[cfg(any(windows, test))]
 pub fn png_of(width: usize, height: usize, rgba: &[u8]) -> Result<Vec<u8>, String> {
     let (w, h) = (u32::try_from(width).map_err(|_| unreadable())?, u32::try_from(height).map_err(|_| unreadable())?);
@@ -133,6 +143,15 @@ mod tests {
         let picture = decode(&bytes).unwrap().to_rgb8();
         assert!(picture.pixels().all(|p| p.0[2] > 200 && p.0[0] < 60));
         assert!(crop(&halves(800, 400), Crop { x: 9_000, y: 0, w: 5_000, h: 10_000 }, Kind::Cover).is_err());
+    }
+
+    #[test]
+    fn a_profile_picture_is_a_centered_square() {
+        assert_eq!(covers::dimensions(&square(&halves(1000, 600), 384).unwrap()), Some((384, 384)));
+        assert_eq!(covers::dimensions(&square(&halves(90, 200), 384).unwrap()), Some((90, 90)));
+        let picture = decode(&square(&halves(800, 400), 200).unwrap()).unwrap().to_rgb8();
+        assert!(picture.get_pixel(5, 100).0[0] > 200 && picture.get_pixel(195, 100).0[2] > 200);
+        assert!(square(b"pas une image", 384).is_err());
     }
 
     #[test]

@@ -72,18 +72,35 @@ pub struct Card {
     games: Vec<CardGame>,
 }
 
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "lowercase")]
+pub enum Avatar {
+    #[default]
+    Mint,
+    Ginger,
+    Night,
+    Snow,
+    Rose,
+    Violet,
+    Sky,
+    Gold,
+    Photo,
+}
+
 #[derive(Clone, Debug, Default, PartialEq, Serialize, Deserialize)]
 #[serde(default, rename_all = "camelCase")]
 pub struct Saved {
     owner: String,
     name: String,
     options: CardOptions,
+    #[serde(deserialize_with = "known", skip_serializing_if = "Option::is_none")]
+    avatar: Option<Avatar>,
     friends: Vec<Card>,
 }
 
 impl Saved {
     pub fn is_empty(&self) -> bool {
-        self.name.is_empty() && self.friends.is_empty()
+        self.name.is_empty() && self.avatar.is_none() && self.friends.is_empty()
     }
 
     pub fn count(&self) -> usize {
@@ -105,6 +122,7 @@ pub fn combine(mine: &Saved, theirs: Saved, mode: Mode) -> Saved {
         out.owner = theirs.owner;
         out.name = theirs.name;
         out.options = theirs.options;
+        out.avatar = theirs.avatar.filter(|&a| a != Avatar::Photo).or(mine.avatar);
     }
     if mode == Mode::Replace {
         out.friends.clear();
@@ -135,6 +153,20 @@ impl State {
 
     pub fn saved(&self) -> Result<Saved, String> {
         Ok(lock(&self.saved)?.clone())
+    }
+
+    pub fn profile(&self) -> Result<(String, Avatar), String> {
+        let saved = lock(&self.saved)?;
+        Ok((saved.name.clone(), saved.avatar.unwrap_or_default()))
+    }
+
+    pub fn set_profile(&self, name: &str, avatar: Avatar) -> Result<(String, Avatar), String> {
+        let saved = self.change(|s| {
+            s.name = clean_name(name).unwrap_or_default();
+            s.avatar = Some(avatar);
+            Ok(())
+        })?;
+        Ok((saved.name, avatar))
     }
 
     pub fn import(&self, theirs: Saved, mode: Mode) -> Result<(), String> {
@@ -608,17 +640,21 @@ mod tests {
     #[test]
     fn import_brings_back_friends_and_identity() {
         const NEW: &str = "00000000000000000000000000000001";
-        let theirs = Saved { owner: ANA.into(), name: "Ana".into(), options: BARE, friends: vec![card(BOB, NOW)] };
+        let theirs = Saved { owner: ANA.into(), name: "Ana".into(), options: BARE, avatar: Some(Avatar::Rose), friends: vec![card(BOB, NOW)] };
         let fresh = Saved { owner: NEW.into(), ..Saved::default() };
         for mode in [Mode::Merge, Mode::Replace] {
             assert_eq!(combine(&fresh, theirs.clone(), mode), theirs, "nouveau PC");
         }
 
-        let mine = Saved { owner: NEW.into(), name: "Moi".into(), options: ALL, friends: vec![card(BOB, NOW + 10), card(ANA, NOW)] };
+        let mine = Saved { owner: NEW.into(), name: "Moi".into(), options: ALL, avatar: Some(Avatar::Gold), friends: vec![card(BOB, NOW + 10), card(ANA, NOW)] };
         let merged = combine(&mine, theirs.clone(), Mode::Merge);
         assert_eq!((merged.owner.as_str(), merged.name.as_str(), merged.options), (NEW, "Moi", ALL));
         assert_eq!(merged.friends, mine.friends, "la carte la plus récente reste");
         assert_eq!(combine(&mine, theirs.clone(), Mode::Replace), theirs);
+
+        let pictured = Saved { avatar: Some(Avatar::Photo), ..theirs.clone() };
+        assert_eq!(combine(&mine, pictured.clone(), Mode::Replace).avatar, Some(Avatar::Gold), "la photo reste sur l'autre PC");
+        assert_eq!(combine(&fresh, pictured, Mode::Replace).avatar, None);
 
         let anonymous = Saved { name: String::new(), ..theirs };
         let replaced = combine(&mine, anonymous, Mode::Replace);
@@ -633,6 +669,17 @@ mod tests {
         let read = serde_json::from_value::<Saved>(value).unwrap().cleaned();
         assert_eq!(read.count(), 1);
         assert_eq!((read.friends[0].games.len(), read.friends[0].games[0].platform, read.friends[0].games[0].status), (3, None, None));
+    }
+
+    #[test]
+    fn the_profile_picture_is_kept_apart_from_the_card() {
+        let saved = Saved { owner: BOB.into(), name: "Bob".into(), avatar: Some(Avatar::Violet), ..Saved::default() };
+        let text = serde_json::to_string(&saved).unwrap();
+        assert!(text.contains(r#""avatar":"violet""#));
+        assert_eq!(serde_json::from_str::<Saved>(&text).unwrap().avatar, Some(Avatar::Violet));
+        assert_eq!(serde_json::from_str::<Saved>(r#"{"avatar":"licorne"}"#).unwrap().avatar, None);
+        assert!(!serde_json::to_string(&build(&[], BOB, "Bob", ALL, NOW)).unwrap().contains("avatar"));
+        assert!(!Saved { avatar: Some(Avatar::Mint), ..Saved::default() }.is_empty());
     }
 
     #[test]

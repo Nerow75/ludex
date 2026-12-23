@@ -6,7 +6,7 @@ import { t } from "./i18n";
 /** Scan à garder quand un nouveau arrive : un scan complet n'est jamais remplacé par un partiel
  * (le complément peut arriver avant la réponse du premier `scan_library`). */
 export function nextScan(current: ScanResult | null, incoming: ScanResult): ScanResult {
-  return current && !current.partial && incoming.partial ? current : incoming;
+  return current && !current.partial && !current.waiting && incoming.partial ? current : incoming;
 }
 
 /** Bibliothèque encore en lecture : rien de reçu, ou premier affichage sans aucun jeu (les

@@ -587,6 +587,7 @@ pub fn combine(current: &UserData, incoming: UserData, mode: Mode, seed: u64) ->
             out.settings.data_dir = here.data_dir.clone();
             out.settings.launch_at_startup = here.launch_at_startup;
             out.settings.welcome_shown = here.welcome_shown.or(Some(true));
+            out.settings.scan_allowed = here.scan_allowed;
             out.settings.whats_new_seen = here.whats_new_seen.clone();
             out.settings.tray_hint_shown = here.tray_hint_shown;
             out.settings.beta_updates = here.beta_updates;

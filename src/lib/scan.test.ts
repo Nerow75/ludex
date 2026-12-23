@@ -17,6 +17,12 @@ describe("nextScan", () => {
     const autre = scan(false);
     expect(nextScan(complet, autre)).toBe(autre);
   });
+  it("avant l'autorisation, le premier affichage remplace la bibliothèque vide", () => {
+    const attente = { ...scan(false, []), waiting: true };
+    const partiel = scan(true);
+    expect(nextScan(attente, partiel)).toBe(partiel);
+    expect(awaitingGames(attente)).toBe(false);
+  });
 });
 
 describe("awaitingGames", () => {

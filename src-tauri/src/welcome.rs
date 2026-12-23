@@ -3,7 +3,7 @@
 //! drapeau (préférences, caches dans le dossier de données) ne le voit jamais.
 
 use crate::store::UserData;
-use crate::{AppState, library};
+use crate::{AppState, library, lock};
 use serde::Serialize;
 use std::path::Path;
 use std::sync::atomic::{AtomicBool, Ordering};
@@ -29,23 +29,31 @@ pub struct Welcome {
     pending: AtomicBool,
     /// Affichage forcé : « C'est parti » n'enregistre rien.
     forced: bool,
+    scan_waiting: AtomicBool,
 }
 
 impl Welcome {
+    fn new(pending: bool, forced: bool, scan_waiting: bool) -> Self {
+        Welcome { pending: AtomicBool::new(pending), forced, scan_waiting: AtomicBool::new(scan_waiting) }
+    }
+
     /// À appeler au démarrage, avant toute écriture dans le dossier de données (le réglage du
     /// lancement avec Windows enregistre `user-data.json`, le suivi des sessions ses fichiers).
     pub fn detect(state: &AppState) -> Self {
         if forced() {
-            return Welcome { pending: AtomicBool::new(true), forced: true };
+            return Welcome::new(true, true, true);
         }
         let Ok(mut data) = state.data.lock() else {
-            return Welcome { pending: AtomicBool::new(false), forced: false };
+            return Welcome::new(false, false, false);
         };
         let pending = match data.settings.welcome_shown {
             Some(shown) => !shown,
             None => {
                 let new = !returning(&data, &state.data_dir);
                 data.settings.welcome_shown = Some(!new);
+                if new {
+                    data.settings.scan_allowed = Some(false);
+                }
                 // Nouvel utilisateur : la décision est gardée tout de suite, même si Ludex est fermé
                 // avant la fin du premier scan (ses caches feraient sinon croire à un habitué).
                 // Un habitué l'enregistrera avec la prochaine écriture des préférences.
@@ -55,7 +63,7 @@ impl Welcome {
                 new
             }
         };
-        Welcome { pending: AtomicBool::new(pending), forced: false }
+        Welcome::new(pending, false, data.settings.scan_allowed == Some(false))
     }
 }
 
@@ -69,6 +77,28 @@ impl Welcome {
     pub fn pending(&self) -> bool {
         self.pending.load(Ordering::SeqCst)
     }
+
+    pub fn scan_waiting(&self) -> bool {
+        self.scan_waiting.load(Ordering::SeqCst)
+    }
+}
+
+pub fn scan_waiting(app: &AppHandle) -> bool {
+    app.try_state::<Welcome>().is_some_and(|w| w.scan_waiting())
+}
+
+#[tauri::command]
+pub fn allow_scan(app: AppHandle) -> Result<(), String> {
+    let welcome = app.state::<Welcome>();
+    if !welcome.forced {
+        let state = app.state::<AppState>();
+        lock(&state.data)?.change(&state.data_path, |data| {
+            data.settings.scan_allowed = Some(true);
+            Ok(())
+        })?;
+    }
+    welcome.scan_waiting.store(false, Ordering::SeqCst);
+    Ok(())
 }
 
 fn forced() -> bool {
@@ -96,7 +126,11 @@ pub async fn welcome(app: AppHandle) -> Result<Option<WelcomeInfo>, String> {
     if !app.state::<Welcome>().pending.load(Ordering::SeqCst) {
         return Ok(None);
     }
-    let folders = tauri::async_runtime::spawn_blocking(library::game_folders).await.map_err(|e| e.to_string())?;
+    let folders = if scan_waiting(&app) {
+        Vec::new()
+    } else {
+        tauri::async_runtime::spawn_blocking(library::game_folders).await.map_err(|e| e.to_string())?
+    };
     let preview = app.state::<Welcome>().forced;
     Ok(Some(WelcomeInfo { folders: folders.iter().map(|d| d.display().to_string()).collect(), preview }))
 }

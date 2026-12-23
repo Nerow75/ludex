@@ -7,8 +7,9 @@ import fiche from "./fiche";
 import library from "./library";
 import review from "./review";
 import settings from "./settings";
+import welcome from "./welcome";
 
-export const fr = { common, library, app, fiche, settings, activity, extras, review };
+export const fr = { common, library, app, fiche, settings, activity, extras, review, welcome };
 
 /** Forme de tout dictionnaire : mêmes espaces, mêmes clés, mêmes signatures que le français. */
 export type Messages = typeof fr;

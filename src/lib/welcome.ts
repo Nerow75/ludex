@@ -1,6 +1,6 @@
 // Résumé du premier scan pour l'écran de premier lancement : fonctions pures.
 import { PLATFORM_LABEL, type Game, type Platform, type ScanResult } from "./api";
-import { live, locale, t } from "./i18n";
+import { locale, t } from "./i18n";
 
 export interface SourceCount {
   platform: Platform;
@@ -17,8 +17,6 @@ export interface WelcomeSummary {
   found: SourceCount[];
   /** Launchers installés sans jeu. */
   empty: string[];
-  /** Launchers absents de ce PC. */
-  missing: string[];
   /** Launchers présents mais illisibles. */
   failed: string[];
   /** Applis (Wallpaper Engine…) masquées d'office. */
@@ -55,31 +53,55 @@ export function summarize({ games, sources }: Pick<ScanResult, "games" | "source
     found,
     // Un launcher dont tous les jeux sont masqués (outils) n'est pas « sans jeu ».
     empty: names(launchers.filter((s) => s.installed && !s.error && s.count === 0)),
-    missing: names(launchers.filter((s) => !s.installed)),
     failed: names(launchers.filter((s) => s.error)),
     tools: games.filter((g) => g.isTool && g.hidden).length,
   };
 }
 
-/** Étapes de l'accueil, dans l'ordre (noms lus par les lecteurs d'écran, dans la langue actuelle). */
-export const STEPS: readonly string[] = live(() => t.settings.welcome.steps);
+export const STEPS = ["profile", "theme", "games"] as const;
+export type WelcomeStep = (typeof STEPS)[number];
 
-/** Étape suivante (`1`) ou précédente (`-1`) ; `null` au-delà des bords (après la dernière : fin). */
-export function stepAfter(step: number, delta: 1 | -1): number | null {
-  const to = step + delta;
-  return to >= 0 && to < STEPS.length ? to : null;
+export function stepAfter(step: WelcomeStep, delta: 1 | -1): WelcomeStep | null {
+  return STEPS[STEPS.indexOf(step) + delta] ?? null;
 }
 
-const WALL_COLUMNS = 4;
-const WALL_ROWS = 6;
-const WALL_MIN_ROWS = 3;
+export const WALL_COLUMNS = 5;
+export const WALL_ROWS = 4;
+const WALL_SLOTS = WALL_COLUMNS * WALL_ROWS;
+const WALL_STRIDE = 7;
 
-export function coverWall<T extends Pick<Game, "coverUrl" | "hidden" | "isTool" | "lastPlayed">>(games: readonly T[]): T[][] {
-  const shown = games
-    .filter((g) => g.coverUrl && !g.hidden && !g.isTool)
-    .sort((a, b) => (b.lastPlayed ?? 0) - (a.lastPlayed ?? 0))
-    .slice(0, WALL_COLUMNS * WALL_ROWS);
-  const rows = Math.floor(shown.length / WALL_COLUMNS);
-  if (rows < WALL_MIN_ROWS) return [];
-  return Array.from({ length: WALL_COLUMNS }, (_, c) => Array.from({ length: rows }, (_, r) => shown[r * WALL_COLUMNS + c]));
+export function wallGames<T extends Pick<Game, "coverUrl" | "hidden" | "isTool" | "lastPlayed">>(games: readonly T[]): T[] {
+  return games
+    .filter((g) => !g.hidden && !g.isTool)
+    .sort((a, b) => Number(!!b.coverUrl) - Number(!!a.coverUrl) || (b.lastPlayed ?? 0) - (a.lastPlayed ?? 0))
+    .slice(0, WALL_SLOTS);
+}
+
+export function fillWall<T>(games: readonly T[]): (T | null)[] {
+  const slots: (T | null)[] = Array(WALL_SLOTS).fill(null);
+  games.slice(0, WALL_SLOTS).forEach((g, i) => {
+    slots[(i * WALL_STRIDE + 1) % WALL_SLOTS] = g;
+  });
+  return slots;
+}
+
+const MIN_TICKS = 9;
+const COVERS_PER_TICK = 2;
+
+export interface ScanProgress {
+  ticks: number;
+  complete: boolean;
+  installed: number;
+  covers: number;
+}
+
+export const shownCovers = ({ ticks, covers }: Pick<ScanProgress, "ticks" | "covers">): number => Math.min(covers, ticks * COVERS_PER_TICK);
+
+export const scanSettled = (p: ScanProgress): boolean =>
+  p.complete && p.ticks >= Math.max(MIN_TICKS, p.installed) && shownCovers(p) >= p.covers;
+
+export function foundSoFar(games: readonly Pick<Game, "platform" | "hidden">[], installed: readonly Platform[]): SourceCount[] {
+  const counts = new Map<Platform, number>();
+  games.forEach((g) => !g.hidden && counts.set(g.platform, (counts.get(g.platform) ?? 0) + 1));
+  return installed.map((platform) => ({ platform, label: sourceLabel(platform), count: counts.get(platform) ?? 0 })).filter((s) => s.count > 0);
 }

@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it } from "vitest";
-import { coverWall, sourceList, STEPS, stepAfter, summarize } from "./welcome";
+import { fillWall, foundSoFar, scanSettled, shownCovers, sourceList, STEPS, stepAfter, summarize, WALL_COLUMNS, WALL_ROWS, wallGames } from "./welcome";
 import { setLang } from "./i18n";
 import type { Platform, SourceReport } from "./api";
 import { jeu } from "../test/jeu";
@@ -48,7 +48,7 @@ describe("summarize", () => {
   });
   it("sans jeu : phrase vide", () => {
     const s = summarize({ games: [], sources: [source("steam", false, 0)] });
-    expect(s).toMatchObject({ total: 0, where: "", found: [], missing: ["Steam"] });
+    expect(s).toMatchObject({ total: 0, where: "", found: [] });
   });
   it("launchers sans jeu, absents, illisibles ; « Autres » jamais listé comme launcher", () => {
     const s = summarize({
@@ -64,7 +64,6 @@ describe("summarize", () => {
     });
     // Steam n'a qu'un outil masqué : il n'est pas « sans jeu ».
     expect(s.empty).toEqual(["Epic Games", "Ubisoft"]);
-    expect(s.missing).toEqual(["GOG"]);
     expect(s.failed).toEqual(["Xbox"]);
     expect(s.total).toBe(0);
     expect(s.where).toBe("");
@@ -77,12 +76,12 @@ describe("summarize", () => {
 });
 
 describe("stepAfter", () => {
-  it("avance et recule dans les quatre étapes, null aux bords", () => {
-    expect(STEPS).toHaveLength(4);
-    expect(stepAfter(0, 1)).toBe(1);
-    expect(stepAfter(2, -1)).toBe(1);
-    expect(stepAfter(0, -1)).toBeNull();
-    expect(stepAfter(STEPS.length - 1, 1)).toBeNull();
+  it("profil, thème, jeux, null aux bords", () => {
+    expect(STEPS).toEqual(["profile", "theme", "games"]);
+    expect(stepAfter("profile", 1)).toBe("theme");
+    expect(stepAfter("games", -1)).toBe("theme");
+    expect(stepAfter("profile", -1)).toBeNull();
+    expect(stepAfter("games", 1)).toBeNull();
   });
 });
 
@@ -107,31 +106,65 @@ describe("en anglais", () => {
     setLang("fr");
     expect(summarize({ games, sources }).where).toBe("trouvés dans Steam, tes dossiers de jeux et 2 autres");
   });
+});
 
-  it("noms des étapes", () => {
-    setLang("en");
-    expect(STEPS).toHaveLength(4);
-    expect(STEPS[0]).toBe("What Ludex found");
-    setLang("fr");
-    expect(STEPS[0]).toBe("Ce que Ludex a trouvé");
+const PLACES = WALL_COLUMNS * WALL_ROWS;
+
+describe("wallGames", () => {
+  it("les jeux avec jaquette d'abord, du plus récent au plus ancien", () => {
+    const jeux = [jeu({ title: "Sans", lastPlayed: 9 }), jeu({ title: "Vieux", coverUrl: "a", lastPlayed: 1 }), jeu({ title: "Récent", coverUrl: "b", lastPlayed: 5 })];
+    expect(wallGames(jeux).map((g) => g.title)).toEqual(["Récent", "Vieux", "Sans"]);
+  });
+
+  it("écarte les jeux masqués et les outils, s'arrête au nombre de places", () => {
+    expect(wallGames([jeu({ hidden: true }), jeu({ isTool: true })])).toEqual([]);
+    expect(wallGames(Array.from({ length: 60 }, () => jeu()))).toHaveLength(PLACES);
   });
 });
 
-describe("coverWall", () => {
-  const avecJaquette = (n: number) => Array.from({ length: n }, (_, i) => jeu({ title: `J${i}`, coverUrl: `https://exemple/${i}.jpg`, lastPlayed: 1000 - i }));
-
-  it("remplit quatre colonnes de même hauteur, les jeux récents en haut", () => {
-    const mur = coverWall(avecJaquette(14));
-    expect(mur.map((c) => c.map((g) => g.title))).toEqual([["J0", "J4", "J8"], ["J1", "J5", "J9"], ["J2", "J6", "J10"], ["J3", "J7", "J11"]]);
+describe("fillWall", () => {
+  it("chaque jeu a sa place, les autres restent vides", () => {
+    const mur = fillWall(["a", "b", "c"]);
+    expect(mur).toHaveLength(PLACES);
+    expect(mur.filter(Boolean).sort()).toEqual(["a", "b", "c"]);
   });
 
-  it("s'arrête à vingt-quatre jaquettes", () => {
-    expect(coverWall(avecJaquette(60)).flat()).toHaveLength(24);
+  it("un jeu déjà posé ne bouge plus quand d'autres arrivent", () => {
+    const debut = fillWall(["a", "b", "c"]);
+    const suite = fillWall(["a", "b", "c", "d", "e"]);
+    debut.forEach((g, i) => g && expect(suite[i]).toBe(g));
   });
 
-  it("reste vide avec trop peu de jaquettes, sans compter les jeux masqués, les outils et les jeux sans image", () => {
-    expect(coverWall(avecJaquette(11))).toEqual([]);
-    const ecartes = [jeu({ coverUrl: "a", hidden: true }), jeu({ coverUrl: "b", isTool: true }), jeu()];
-    expect(coverWall([...avecJaquette(11), ...ecartes])).toEqual([]);
+  it("se remplit en entier, sans doublon", () => {
+    const tous = Array.from({ length: PLACES + 5 }, (_, i) => i);
+    expect(new Set(fillWall(tous)).size).toBe(PLACES);
+    expect(fillWall(tous)).not.toContain(null);
+  });
+});
+
+describe("avancée de la recherche", () => {
+  it("les jaquettes arrivent au fil du temps, jamais plus que de jeux", () => {
+    expect(shownCovers({ ticks: 0, covers: 10 })).toBe(0);
+    expect(shownCovers({ ticks: 2, covers: 10 })).toBe(4);
+    expect(shownCovers({ ticks: 50, covers: 10 })).toBe(10);
+  });
+
+  it("finie seulement quand tout est lu et que tout a été montré", () => {
+    const fini = { ticks: 30, complete: true, installed: 6, covers: 20 };
+    expect(scanSettled(fini)).toBe(true);
+    expect(scanSettled({ ...fini, complete: false })).toBe(false);
+    expect(scanSettled({ ...fini, ticks: 2 })).toBe(false);
+    expect(scanSettled({ ...fini, installed: 40 })).toBe(false);
+    expect(scanSettled({ ticks: 9, complete: true, installed: 0, covers: 0 })).toBe(true);
+  });
+});
+
+describe("foundSoFar", () => {
+  it("les launchers lus qui ont des jeux, dans l'ordre de lecture", () => {
+    const jeux = [jeu({ platform: "gog" }), jeu({ platform: "steam" }), jeu({ platform: "steam" }), jeu({ platform: "ea" }), jeu({ platform: "riot", hidden: true })];
+    expect(foundSoFar(jeux, ["steam", "epic", "gog", "riot"])).toEqual([
+      { platform: "steam", label: "Steam", count: 2 },
+      { platform: "gog", label: "GOG", count: 1 },
+    ]);
   });
 });

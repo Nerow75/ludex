@@ -17,6 +17,13 @@
   --lx-brand: #14B8A6;
   --lx-brand-deep: #0E8F81; /* flanc de la touche du logo */
   --lx-on-brand: #0B0B0B;
+  --lx-cat-ginger: #F08A3C; --lx-cat-ginger-deep: #C4641C; --lx-cat-ginger-eyes: #1F1208;
+  --lx-cat-night: #3B4160; --lx-cat-night-deep: #252A42; --lx-cat-night-eyes: #FFE27A;
+  --lx-cat-snow: #F4F1EA; --lx-cat-snow-deep: #C9C2B4; --lx-cat-snow-eyes: #26313A;
+  --lx-cat-rose: #F27BA8; --lx-cat-rose-deep: #C9537F; --lx-cat-rose-eyes: #2B0E1A;
+  --lx-cat-violet: #9B7BF2; --lx-cat-violet-deep: #7454CC; --lx-cat-violet-eyes: #160D2E;
+  --lx-cat-sky: #5AA9F5; --lx-cat-sky-deep: #3781CC; --lx-cat-sky-eyes: #0A1B2B;
+  --lx-cat-gold: #F2C340; --lx-cat-gold-deep: #C4971B; --lx-cat-gold-eyes: #2B2006;
   /* Accent (--lx-accent, --lx-on-accent, --lx-accent-text, --lx-accent-soft) : blocs « Accents ». */
   --lx-success: #5EE08F;
   --lx-warning: #F3BD55;

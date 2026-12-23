@@ -207,6 +207,7 @@ export interface ScanResult {
   /** Premier affichage du démarrage : EA, Battle.net et « Autres » encore en lecture (absents de
    * `games` et `sources`), complément annoncé par `library-changed`. */
   partial: boolean;
+  waiting?: boolean;
 }
 
 /** Session d'un jeu suivi par Ludex, lancé d'ici ou non. Le temps de jeu n'accompagne que les mises à jour du cumul. */
@@ -220,6 +221,12 @@ export interface SessionEvent {
 export const PLATFORM_LABEL: Record<Platform, string> = live(() => t.common.platform);
 
 export const scanLibrary = () => invoke<ScanResult>("scan_library");
+export const allowScan = () => invoke<void>("allow_scan");
+export interface ScanStep {
+  platform: Platform;
+  installed: boolean | null;
+}
+export const onScanStep = (handler: (step: ScanStep) => void): Promise<UnlistenFn> => listen<ScanStep>("scan-step", (e) => handler(e.payload));
 /** Renvoie l'heure du lancement (secondes Unix). */
 export const launchGame = (id: string) => invoke<number>("launch_game", { id });
 export const setFavorite = (id: string, value: boolean) => invoke<void>("set_favorite", { id, value });
@@ -1913,6 +1920,14 @@ export interface FriendAdded {
   view: Friends;
 }
 export const MAX_CARD_NAME = 30;
+export interface Profile {
+  name: string;
+  avatar: string;
+  photo: string | null;
+}
+export const loadProfile = () => invoke<Profile>("profile");
+export const saveProfile = (name: string, avatar: string) => invoke<Profile>("save_profile", { name, avatar });
+export const chooseProfilePhoto = () => invoke<Profile | null>("choose_profile_photo");
 export const loadFriends = () => invoke<Friends>("friends");
 export const savePlayerCard = (name: string, options: CardOptions) => invoke<string | null>("save_player_card", { name, options });
 export const addFriend = () => invoke<FriendAdded | null>("add_friend");

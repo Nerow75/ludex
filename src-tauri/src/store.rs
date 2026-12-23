@@ -200,6 +200,8 @@ pub struct Settings {
     /// démarrage par `welcome.rs` (un habitué ne le voit pas).
     #[serde(skip_serializing_if = "Option::is_none")]
     pub welcome_shown: Option<bool>,
+    #[serde(deserialize_with = "or_default", skip_serializing_if = "Option::is_none")]
+    pub scan_allowed: Option<bool>,
     /// Versions bêta proposées en mise à jour (`update.rs`). `None` : pas de choix, le canal suit la
     /// version installée. Propre à ce PC (jamais repris d'un import).
     #[serde(deserialize_with = "or_default", skip_serializing_if = "Option::is_none")]
@@ -337,6 +339,7 @@ impl Default for Settings {
             couch_fullscreen: false,
             launch_screen: true,
             welcome_shown: None,
+            scan_allowed: None,
             beta_updates: None,
             whats_new_seen: None,
             theme: Theme::Dark,
@@ -1097,7 +1100,7 @@ mod tests {
     fn settings_default_to_tray_without_autostart() {
         let s = UserData::default().settings;
         assert!(s.keep_in_tray && !s.launch_at_startup && !s.tray_hint_shown);
-        assert!(s.auto_saves && s.saves_dir.is_none() && s.data_dir.is_none() && s.welcome_shown.is_none());
+        assert!(s.auto_saves && s.saves_dir.is_none() && s.data_dir.is_none() && s.welcome_shown.is_none() && s.scan_allowed.is_none());
         assert!(!s.couch_fullscreen && s.launch_screen && s.beta_updates.is_none());
         assert_eq!(s.quick_shortcut, "Alt+Space");
         assert!(!UserData::default().has_history());
@@ -1373,6 +1376,7 @@ mod tests {
         data.settings.auto_saves = false;
         data.settings.quick_shortcut = "Ctrl+Shift+L".to_string();
         data.settings.welcome_shown = Some(true);
+        data.settings.scan_allowed = Some(false);
         data.settings.whats_new_seen = Some("0.3.0".to_string());
         data.settings.couch_fullscreen = true;
         data.settings.launch_screen = false;
