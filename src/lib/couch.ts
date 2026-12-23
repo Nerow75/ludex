@@ -6,6 +6,7 @@ import { recentGames, selectGames } from "./library";
 import { titleLetter } from "./libraryBar";
 import { inCollection } from "./smart";
 import { versionsOf } from "./versions";
+import { plan, type Segment } from "./virtual";
 
 /** Calculs du mode canapé, à partir des jeux déjà chargés et des calculs de « Pour toi ». */
 
@@ -51,8 +52,26 @@ export function couchRows(games: Game[], playing: ReadonlySet<string>, collectio
   return rows.filter((r) => r.games.length > 0);
 }
 
+export const SHELF_WHOLE = 60;
+const SHELF_AROUND = 24;
+
+export function shelfPlan(count: number, at: number, focus: number): Segment[] {
+  const rows = { count, size: 1, gap: 0, extra: null };
+  if (count <= SHELF_WHOLE) return plan(rows, [0, count - 1]);
+  const near = focus < 0 ? [] : Array.from({ length: SHELF_AROUND * 2 + 1 }, (_, i) => focus - SHELF_AROUND + i);
+  return plan(rows, [at - SHELF_AROUND, at + SHELF_AROUND], near);
+}
+
 /** Clé d'une jaquette : un même jeu peut être dans plusieurs rangées. */
 export const couchKey = (rowId: string, gameId: string) => `${rowId}/${gameId}`;
+
+export function cardAt(rows: readonly CouchRow[], test: (game: Game, row: string) => boolean): { row: string; game: Game } | null {
+  for (const row of rows) {
+    const game = row.games.find((g) => test(g, row.id));
+    if (game) return { row: row.id, game };
+  }
+  return null;
+}
 
 /**
  * Jaquette qui a le focus à l'ouverture : le jeu de la bannière « Ce soir » de « Pour toi »

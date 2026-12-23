@@ -5,7 +5,7 @@ import { useEffect, useMemo, useRef, useState, type MutableRefObject } from "rea
 import { scrollBehavior } from "../lib/accessibility";
 import { recap, type Collection, type Game } from "../lib/api";
 import { ambientFromImage, titleColor } from "../lib/color";
-import { couchKey, couchKeyAction, couchRows, initialFocus, letterStep, stepRow, todaySecs, type CouchAction } from "../lib/couch";
+import { cardAt, couchKey, couchKeyAction, couchRows, initialFocus, letterStep, stepRow, todaySecs, type CouchAction } from "../lib/couch";
 import { couchTyped } from "../lib/couchSearch";
 import { formatAchievements, formatClock, formatDuration, formatPlaytime, genreLabel, installBadge, relativeTime, releaseYear } from "../lib/format";
 import { t, useLang } from "../lib/i18n";
@@ -14,7 +14,6 @@ import { hasVersion, platformsLabel, versionsOf } from "../lib/versions";
 import { Art, Logo } from "./Art";
 import { reveal } from "./couchFocus";
 import { CouchFx, useCouchBackdrop } from "./CouchBackdrop";
-import { CouchCard } from "./CouchCard";
 import { CouchFiche } from "./CouchFiche";
 import { CouchHints, hint, type CouchPanelControl, type PanelHint } from "./CouchPanel";
 import {
@@ -35,6 +34,7 @@ import {
   type PanelBase,
 } from "./CouchPanels";
 import { CouchSearch, type CouchSearchControl } from "./CouchSearch";
+import { CouchShelf } from "./CouchShelf";
 import { CloseIcon, ListIcon, LudexMark, SearchIcon, StarIcon } from "./Icons";
 
 interface Props {
@@ -79,14 +79,9 @@ export default function CouchMode({ games, collections, playing, scanning, actio
   // Jaquette choisie : celle retenue si elle existe encore (rescan, jeu masqué), sinon le même jeu
   // dans une autre rangée, sinon la jaquette de départ.
   const current = useMemo(() => {
-    const keys = rows.flatMap((r) => r.games.map((g) => ({ key: couchKey(r.id, g.id), row: r.id, game: g })));
     const id = focusKey?.slice(focusKey.indexOf("/") + 1);
-    return (
-      keys.find((k) => k.key === focusKey) ??
-      keys.find((k) => hasVersion(k.game, id)) ??
-      keys.find((k) => k.key === initialFocus(rows, games, playing)) ??
-      null
-    );
+    const at = (key: string | null) => cardAt(rows, (g, row) => couchKey(row, g.id) === key);
+    return at(focusKey) ?? cardAt(rows, (g) => hasVersion(g, id)) ?? at(initialFocus(rows, games, playing));
   }, [rows, focusKey, games, playing]);
   const game = current?.game ?? null;
   const fiche = ficheId ? byId.get(ficheId) ?? null : null;
@@ -464,25 +459,14 @@ export default function CouchMode({ games, collections, playing, scanning, actio
             {rows.map((row) => (
               <section key={row.id} className="couch__row" aria-label={row.title}>
                 <h2>{row.title}<em><span className="sr-only">, </span>{row.games.length}</em></h2>
-                <ul className="couch__list">
-                  {row.games.map((g) => {
-                    const key = couchKey(row.id, g.id);
-                    const on = current?.row === row.id && current.game.id === g.id;
-                    return (
-                      <li key={g.id}>
-                        <CouchCard
-                          game={g}
-                          id={key}
-                          on={on}
-                          live={playing.has(g.id)}
-                          onChoose={() => setFocusKey(key)}
-                          onFiche={() => openFiche(g.id)}
-                          onPlay={onPlay}
-                        />
-                      </li>
-                    );
-                  })}
-                </ul>
+                <CouchShelf
+                  row={row}
+                  focused={current?.row === row.id ? current.game.id : null}
+                  playing={playing}
+                  onChoose={setFocusKey}
+                  onFiche={(g) => openFiche(g.id)}
+                  onPlay={onPlay}
+                />
               </section>
             ))}
           </div>

@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { achievementsOwner, couchKey, dustParticles, couchKeyAction, couchPadAction, couchRows, initialFocus, letterStep, localDate, nameFrom, neighbour, stepRow, todaySecs } from "./couch";
+import { achievementsOwner, cardAt, couchKey, dustParticles, couchKeyAction, couchPadAction, couchRows, initialFocus, letterStep, localDate, nameFrom, neighbour, shelfPlan, stepRow, todaySecs } from "./couch";
 import { jeu, jeuAmbiance, JOUR, maintenant } from "../test/jeu";
 import type { Collection } from "./api";
 import { setLang } from "./i18n";
@@ -249,5 +249,39 @@ describe("particules du fond", () => {
     expect(a.filter((p) => p.left >= 50).length).toBeGreaterThan(5);
     expect(dustParticles(0)).toEqual([]);
     expect(dustParticles(-3)).toEqual([]);
+  });
+});
+
+describe("shelfPlan : jaquettes rendues d'une longue rangée", () => {
+  const places = (count: number, at: number, focus: number) =>
+    shelfPlan(count, at, focus).map((p) => (p.kind === "space" ? p.size : [p.first, p.last]));
+
+  it("rend une rangée courte en entier", () => {
+    expect(places(60, 0, 59)).toEqual([[0, 59]]);
+    expect(places(0, 0, -1)).toEqual([]);
+  });
+
+  it("ne rend que les jaquettes proches de l'écran et du jeu choisi", () => {
+    expect(places(5000, 0, 3000)).toEqual([[0, 24], 2951, [2976, 3024], 1975]);
+    expect(places(5000, 100, -1)).toEqual([76, [76, 124], 4875]);
+  });
+
+  it("garde la place de toutes les jaquettes, où que l'on soit", () => {
+    for (const [at, focus] of [[0, 0], [0, 4999], [4999, 4999], [2500, 2510], [30, 80]]) {
+      const total = shelfPlan(5000, at, focus).reduce((n, p) => n + (p.kind === "space" ? p.size : p.last - p.first + 1), 0);
+      expect(total).toBe(5000);
+      expect(shelfPlan(5000, at, focus).some((p) => p.kind === "rows" && p.first <= focus && focus <= p.last)).toBe(true);
+    }
+  });
+});
+
+describe("cardAt : première jaquette qui convient", () => {
+  const [a, b] = [jeu({ id: "a" }), jeu({ id: "b" })];
+  const rows = [{ id: "recent", title: "", games: [a] }, { id: "all", title: "", games: [a, b] }];
+
+  it("suit l'ordre des rangées", () => {
+    expect(cardAt(rows, (g) => g.id === "a")).toEqual({ row: "recent", game: a });
+    expect(cardAt(rows, (g, row) => row === "all" && g.id === "a")).toEqual({ row: "all", game: a });
+    expect(cardAt(rows, (g) => g.id === "c")).toBeNull();
   });
 });
