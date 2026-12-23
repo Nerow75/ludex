@@ -16,8 +16,8 @@ const fr = {
   download: "Télécharger pour Windows",
   pending: {
     download: "Télécharger la 0.2",
-    text: "Cette page présente la 0.3, qui arrive bientôt. Le bouton mène à la 0.2, la dernière version sortie : elle n'a pas encore tout ce que tu vois ici.",
-    end: "C'est la 0.2. La 0.3 présentée ici arrive bientôt.",
+    text: "Cette page présente la 0.4, qui arrive bientôt. Le bouton mène à la 0.2, la dernière version sortie : elle n'a pas encore tout ce que tu vois ici.",
+    end: "C'est la 0.2. La 0.4 présentée ici arrive bientôt.",
   },
   source: "Voir le code",
   hero: {
@@ -138,8 +138,8 @@ const en: SiteTexts = {
   download: "Download for Windows",
   pending: {
     download: "Download version 0.2",
-    text: "This page shows version 0.3, which is coming soon. The button leads to 0.2, the latest release: it doesn't have everything you see here yet.",
-    end: "This is version 0.2. The 0.3 shown here is coming soon.",
+    text: "This page shows version 0.4, which is coming soon. The button leads to 0.2, the latest release: it doesn't have everything you see here yet.",
+    end: "This is version 0.2. The 0.4 shown here is coming soon.",
   },
   source: "See the code",
   hero: {
