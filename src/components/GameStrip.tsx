@@ -49,7 +49,8 @@ import {
 import { downloadDetail } from "../lib/install";
 import { live, t } from "../lib/i18n";
 import { FICHE_TAB_KEY } from "../lib/guide";
-import { remember, remembered } from "../lib/library";
+import { achievementPercent, remember, remembered } from "../lib/library";
+import { storyProgress } from "../lib/card";
 import { spatialNext, type Direction } from "../lib/spatial";
 import { inCollection } from "../lib/smart";
 import { listed } from "../lib/versions";
@@ -60,7 +61,7 @@ import { ScreenshotViewer, ShotTile } from "./ScreenshotViewer";
 import { hasBuilds } from "../lib/addGames";
 import { BuildPicker } from "./BuildPicker";
 import { MovePanel } from "./MovePanel";
-import { ChevronRightIcon, CloseIcon, EyeOffIcon, FileIcon, FolderIcon, ImageIcon, JournalIcon, MoveIcon, NoteIcon, PencilIcon, PlayIcon, PlusIcon, SearchIcon, ShortcutIcon, SlidersIcon, StackIcon, StarIcon, TrashIcon, UndoIcon } from "./Icons";
+import { ChevronRightIcon, CloseIcon, EyeOffIcon, FileIcon, FolderIcon, ImageIcon, JournalIcon, MoreIcon, MoveIcon, NoteIcon, PencilIcon, PlayIcon, PlusIcon, SearchIcon, ShortcutIcon, SlidersIcon, StackIcon, StarIcon, TrashIcon, UndoIcon } from "./Icons";
 import { InlineInput } from "./InlineInput";
 import { NewsTab, useNews } from "./NewsPanel";
 import { newNewsCount } from "../lib/news";
@@ -85,6 +86,7 @@ interface Props {
   playing: boolean;
   onPlay: (game: Game) => void;
   onFavorite: (game: Game) => void;
+  onMenu: (game: Game, from: HTMLElement) => void;
   onHide: (game: Game) => void;
   onOpenFolder: (game: Game) => void;
   /** Raccourci sur le Bureau qui lance le jeu par `ludex://launch/<id>`. */
@@ -719,11 +721,31 @@ function Lifespan({ game }: { game: Game }) {
   );
 }
 
-/** Chiffre « Durée de vie » de la ligne du haut : l'histoire, sinon la première durée connue. */
-function lifespanStat(game: Game): string | null {
-  const h = game.hltb;
-  const minutes = h ? (h.main ?? h.plus ?? h.full) : null;
-  return minutes === null ? null : formatPlaytime(minutes);
+interface StatProps {
+  label: string;
+  value: string;
+  note?: string;
+  title?: string;
+  ratio?: number | null;
+  perfect?: boolean;
+  onOpen?: () => void;
+}
+
+function Stat({ label, value, note, title, ratio, perfect, onOpen }: StatProps) {
+  const body = (
+    <>
+      <span className="stat__label">{label}{onOpen && <ChevronRightIcon />}</span>
+      <span className="stat__value"><strong>{value}</strong>{note && <span>{note}</span>}</span>
+      {typeof ratio === "number" && (
+        <span className="stat__track" aria-hidden="true"><span className={`stat__fill ${perfect ? "is-perfect" : ""}`} style={{ width: `${ratio * 100}%` }} /></span>
+      )}
+    </>
+  );
+  return onOpen ? (
+    <button type="button" className="stat" tabIndex={-1} title={title} onClick={onOpen}>{body}</button>
+  ) : (
+    <div className="stat" title={title}>{body}</div>
+  );
 }
 
 /**
@@ -765,6 +787,7 @@ export function GameStrip({
   playing,
   onPlay,
   onFavorite,
+  onMenu,
   onHide,
   onOpenFolder,
   onShortcut,
@@ -827,7 +850,8 @@ export function GameStrip({
   const install = installNote(game.installState, PLATFORM_LABEL[game.platform]);
   const rate = downloadDetail(game.download);
   const achievements = game.achievements && game.achievements.total > 0 ? game.achievements : null;
-  const lifespan = lifespanStat(game);
+  const story = storyProgress(game);
+  const percent = achievementPercent(game);
 
   // Le journal a de quoi montrer dès qu'il y a une session, une capture ou un succès daté.
   const journalData = (history?.length ?? 0) > 0 || (shots?.length ?? 0) > 0 || (achievements !== null && achievements.store !== "manual" && achievements.unlocked > 0);
@@ -890,26 +914,36 @@ export function GameStrip({
             >
               <StarIcon filled={game.favorite} />
             </button>
+            <button type="button" className="btn-icon" data-nav aria-haspopup="menu" aria-label={t.library.card.more(game.title)} title={t.library.card.moreHint} onClick={(e) => onMenu(game, e.currentTarget)}>
+              <MoreIcon />
+            </button>
             {install && <span className="live is-pending">{install}{rate && ` · ${rate}`}</span>}
           </div>
         </div>
       </header>
 
-      <dl className="stats strip__stats">
-        <div title={playtimeOrigin(game)}><dt>{t.fiche.stats.playtime}</dt><dd>{formatPlaytime(game.playtimeMinutes)}</dd></div>
-        <div title={lastSession.title}><dt>{t.fiche.stats.lastSession}</dt><dd>{lastSession.text}</dd></div>
+      <div className="stats strip__stats">
+        <Stat
+          label={t.fiche.stats.playtime}
+          value={formatPlaytime(game.playtimeMinutes)}
+          note={story ? t.fiche.stats.ofStory(formatPlaytime(story.target)) : undefined}
+          title={[playtimeOrigin(game), story && t.fiche.stats.lifespanTitle(game.hltb!.name)].filter(Boolean).join("\n")}
+          ratio={story?.ratio}
+        />
+        <Stat label={t.fiche.stats.lastSession} value={lastSession.text} title={lastSession.title} onOpen={has.sessions ? () => choose("sessions") : undefined} />
         {achievements && (
-          <div title={lastAchievement(achievements.lastUnlocked)}>
-            <dt>{t.fiche.stats.achievements}</dt><dd>{formatAchievements(achievements.unlocked, achievements.total)}</dd>
-          </div>
+          <Stat
+            label={t.fiche.stats.achievements}
+            value={formatAchievements(achievements.unlocked, achievements.total)}
+            note={percent === null ? undefined : t.library.percent(percent)}
+            title={lastAchievement(achievements.lastUnlocked)}
+            ratio={percent === null ? null : percent / 100}
+            perfect={percent === 100}
+            onOpen={() => choose("achievements")}
+          />
         )}
-        {lifespan && (
-          <div title={t.fiche.stats.lifespanTitle(game.hltb!.name)}>
-            <dt>{t.fiche.stats.lifespan}</dt><dd>{lifespan}</dd>
-          </div>
-        )}
-        <div><dt>{t.fiche.stats.size}</dt><dd>{formatSize(game.sizeOnDisk)}</dd></div>
-      </dl>
+        <Stat label={t.fiche.stats.size} value={formatSize(game.sizeOnDisk)} />
+      </div>
 
       <div className="strip__body">
         <div className="strip__main" data-nav-zone="main">

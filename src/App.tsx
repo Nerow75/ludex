@@ -1786,6 +1786,7 @@ export default function App() {
       playing={playing.has(g.id)}
       onPlay={play}
       onFavorite={toggleFavorite}
+      onMenu={menuFromButton}
       onHide={toggleHidden}
       onOpenFolder={openFolder}
       onShortcut={makeShortcut}
@@ -2197,9 +2198,9 @@ export default function App() {
                 onSelect={select}
                 onPlay={play}
                 onFavorite={toggleFavorite}
-                renderStrip={renderStrip}
                 onMenu={menuFromButton}
                 oneLauncher={activeFilter !== "all" && activeFilter !== "favorites" && activeFilter !== "hidden"}
+                renderStrip={renderStrip}
               />
             )}
           </section>

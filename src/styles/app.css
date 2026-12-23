@@ -853,6 +853,18 @@ kbd {
 .stats dt { font-size: var(--lx-fs-xs); color: var(--lx-text-3); }
 .stats dd { margin: var(--lx-space-half) 0 0; font-size: var(--lx-fs-m); font-weight: var(--lx-weight-medium); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-variant-numeric: tabular-nums; }
 .strip__stats { margin: 0 var(--lx-space-6); }
+.stat { position: relative; display: block; min-width: 0; padding: var(--lx-space-2) var(--lx-space-3) var(--lx-space-3); border: 0; background: var(--lx-surface); color: inherit; font: inherit; text-align: left; }
+button.stat { cursor: pointer; transition: background-color var(--lx-dur-2) var(--lx-ease); }
+button.stat:hover { background: var(--lx-surface-2); }
+.stat__label { display: flex; align-items: center; justify-content: space-between; gap: var(--lx-space-2); font-size: var(--lx-fs-xs); color: var(--lx-text-3); }
+.stat__label svg { flex: none; width: var(--lx-icon-s); height: var(--lx-icon-s); opacity: 0; transition: opacity var(--lx-dur-2) var(--lx-ease); }
+button.stat:hover .stat__label svg { opacity: 1; }
+.stat__value { display: flex; align-items: baseline; gap: var(--lx-space-2); margin-top: var(--lx-space-half); min-width: 0; font-variant-numeric: tabular-nums; }
+.stat__value > strong { flex: none; max-width: 100%; font-size: var(--lx-fs-m); font-weight: var(--lx-weight-medium); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.stat__value > span { min-width: 0; font-size: var(--lx-fs-xs); color: var(--lx-text-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.stat__track { position: absolute; left: var(--lx-space-3); right: var(--lx-space-3); bottom: var(--lx-space-1); height: 3px; border-radius: var(--lx-radius-full); background: var(--lx-surface-2); overflow: hidden; }
+.stat__fill { display: block; height: 100%; border-radius: inherit; background: var(--lx-accent); }
+.stat__fill.is-perfect { background: var(--lx-perfect); }
 .strip__body { display: grid; grid-template-columns: minmax(0, 1fr) 296px; gap: var(--lx-space-8); padding: var(--lx-space-4) var(--lx-space-6) var(--lx-space-6); }
 .strip__main { display: flex; flex-direction: column; gap: var(--lx-space-4); min-width: 0; }
 .fiche__tabs { display: flex; gap: var(--lx-space-1); border-bottom: 1px solid var(--lx-border); overflow-x: auto; scrollbar-width: none; }
@@ -1453,7 +1465,7 @@ kbd {
   .resume__grid .tile:nth-child(4) { display: none; }
   .strip { grid-template-columns: 240px minmax(0, 1fr); }
   .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-flow: row; }
-  .stats div:last-child:nth-child(odd) { grid-column: span 2; }
+  .stats > :last-child:nth-child(odd) { grid-column: span 2; }
   .fiche__tab { padding: 0 var(--lx-space-2); }
   .fiche__tab::after { left: var(--lx-space-2); right: var(--lx-space-2); }
   .board { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -2761,7 +2773,7 @@ button.fgame:hover, button.fgame:focus-visible { background: var(--lx-surface); 
 [data-theme="contrast"] .disk__other, [data-theme="contrast"] .disk__key--other::before {
   background: repeating-linear-gradient(135deg, var(--lx-text-3) 0 2px, transparent 2px 4px);
 }
-[data-theme="contrast"] :is(.lifespan__track, .recap__meter) { border: 1px solid var(--lx-border); }
+[data-theme="contrast"] :is(.stat__track, .lifespan__track, .recap__meter) { border: 1px solid var(--lx-border); }
 /* Texte posé sur les visuels larges : fond plein sous le texte, l'image ne reste visible qu'à droite. */
 [data-theme="contrast"] .strip__hero::after {
   background:
@@ -2790,9 +2802,9 @@ button.fgame:hover, button.fgame:focus-visible { background: var(--lx-surface); 
    ne tenait qu'à une couleur de fond (barres, interrupteurs, choix en cours, sélection) passe aux
    couleurs système pour rester visible. */
 @media (forced-colors: active) {
-  .disk__games, .disk__key--games::before, .lifespan__fill, .recap__bar, .recap__meter span, .live::before { background: Highlight; }
+  .disk__games, .disk__key--games::before, .stat__fill, .lifespan__fill, .recap__bar, .recap__meter span, .live::before { background: Highlight; }
   .disk__other, .disk__key--other::before { background: GrayText; }
-  .disk__bar, .lifespan__track, .recap__meter, .recap__track { border: 1px solid CanvasText; }
+  .disk__bar, .stat__track, .lifespan__track, .recap__meter, .recap__track { border: 1px solid CanvasText; }
   .fiche__tab[aria-selected="true"]::after { background: Highlight; }
   :is(.side__item[aria-current="page"], .set__tab[aria-current="page"], .seg button[aria-pressed="true"], .seg button[role="radio"][aria-checked="true"], .quick__item.is-selected, .cmenu__item.is-active) {
     outline: 2px solid Highlight; outline-offset: -2px;
