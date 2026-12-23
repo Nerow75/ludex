@@ -1,3 +1,4 @@
+import type { Motion, TextSize } from "./accessibility";
 import { invoke } from "@tauri-apps/api/core";
 import { listen, type UnlistenFn } from "@tauri-apps/api/event";
 import { live, t, type Lang, type LanguageSetting } from "./i18n";
@@ -1222,6 +1223,8 @@ export interface SettingsInfo {
   /** Fond animé du mode canapé. */
   couchBackdrop: CouchBackdrop;
   couchFullscreen: boolean;
+  textSize: TextSize;
+  motion: Motion;
   editions: Editions | null;
 }
 /** Fond du mode canapé : image fixe (par défaut), dérive lente, particules, dégradé qui respire. */
@@ -1236,6 +1239,8 @@ export const deleteCustomTheme = (id: string) => invoke<SettingsInfo>("delete_cu
 export const setCustomTheme = (id: string | null) => invoke<SettingsInfo>("set_custom_theme", { id });
 export const addEditions = () => invoke<SettingsInfo | null>("add_editions");
 export const removeEditions = () => invoke<SettingsInfo>("remove_editions");
+export const setTextSize = (size: TextSize) => invoke<SettingsInfo>("set_text_size", { size });
+export const setMotion = (motion: Motion) => invoke<SettingsInfo>("set_motion", { motion });
 export const setCouchBackdrop = (backdrop: CouchBackdrop) => invoke<SettingsInfo>("set_couch_backdrop", { backdrop });
 /** Types de notifications Windows (`notify.rs`). */
 export type NotificationKind = "download" | "news" | "lowDisk" | "update" | "savesError" | "sale" | "freeGames";

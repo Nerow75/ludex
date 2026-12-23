@@ -4,6 +4,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { recapRarest, saveStoryImage, type Game, type RareUnlock, type Recap } from "../lib/api";
+import { reducedMotion } from "../lib/accessibility";
 import { titleColor } from "../lib/color";
 import { t, useLang } from "../lib/i18n";
 import { rarityText, STORY_PAGE_MS, stepPage, storyAction, storyPages, type StoryPage } from "../lib/story";
@@ -18,7 +19,6 @@ interface Props {
   onClose: () => void;
 }
 
-const reducedMotion = () => typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 /** Image de fond d'une page : image large du jeu, sinon sa jaquette (plus floutée), sinon une teinte. */
 function backdrop(game: Game | undefined) {

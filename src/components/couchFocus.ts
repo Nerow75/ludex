@@ -1,4 +1,4 @@
-export const scrollBehavior = (): ScrollBehavior => (window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth");
+import { scrollBehavior } from "../lib/accessibility";
 
 export function reveal(el: HTMLElement) {
   const area = el.closest<HTMLElement>("[data-scroll]");

@@ -83,6 +83,7 @@ import {
   welcomeDone,
   whatsNew as getWhatsNew,
   whatsNewDone,
+  setTextSize,
 } from "./lib/api";
 import { newsToast } from "./lib/news";
 import { saleToast } from "./lib/wishlist";
@@ -179,6 +180,9 @@ import { EmptyState, LibrarySkeleton } from "./components/States";
 import WelcomeScreen from "./components/WelcomeScreen";
 import WhatsNew from "./components/WhatsNew";
 import { gamesCount, libraryAnnouncement } from "./lib/a11y";
+import { nextTextSize, scrollBehavior } from "./lib/accessibility";
+import { digitOf, textStep } from "./lib/shortcuts";
+import { noteTextSize, textSize } from "./lib/theme";
 import CouchMode from "./components/CouchMode";
 import { LaunchScreen } from "./components/LaunchScreen";
 import { outsideLaunchScreen } from "./lib/launch";
@@ -554,10 +558,10 @@ export default function App() {
     if (document.activeElement?.closest(".smart")) return;
     if (open && selected) {
       const r = blockScrollRef.current(box, selected.id);
-      if (r && Math.abs(r.next - box.scrollTop) > 1) box.scrollTo({ top: r.next, behavior: "smooth" });
+      if (r && Math.abs(r.next - box.scrollTop) > 1) box.scrollTo({ top: r.next, behavior: scrollBehavior() });
       return;
     }
-    box.querySelector(".card.is-sel, .lrow.is-sel")?.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    box.querySelector(".card.is-sel, .lrow.is-sel")?.scrollIntoView({ block: "nearest", behavior: scrollBehavior() });
   }, [selected?.id, open]);
 
   // Jeu ouvert depuis ailleurs (Historique, Vitrine, notification…) : la grille ou la liste vient d'être
@@ -1499,10 +1503,17 @@ export default function App() {
       } else if (key === "F11") {
         e.preventDefault();
         setCouchMode(true); // la sortie (F11, Échap) est gérée par le mode canapé
-      } else if (ctrl && key >= "1" && key <= "9") {
+      } else if (ctrl && digitOf(e)) {
         e.preventDefault(); // Ctrl+1, Ctrl+2… : section de la barre latérale
-        const id = s.sectionIds[Number(key) - 1];
+        const id = s.sectionIds[digitOf(e)! - 1];
         if (id) s.goTo(id);
+      } else if (ctrl && textStep(e)) {
+        e.preventDefault();
+        const size = nextTextSize(textSize(), textStep(e)!);
+        noteTextSize(size);
+        setTextSize(size)
+          .then(() => showToast({ title: t.settings.accessibility.textSizeToast(size) }))
+          .catch((reason) => showToast({ title: String(reason), error: true }));
       } else if (ctrl && key.toLowerCase() === "b") {
         e.preventDefault();
         s.toggleSidebar();
@@ -1572,12 +1583,12 @@ export default function App() {
   const showsWithoutGames = inSettings || (custom && scan !== null && worksWithoutGames(view));
 
   // Annonce pour les lecteurs d'écran (région `aria-live` discrète) : nombre de jeux à chaque
-  // recherche, filtre ou section de bibliothèque, et fin du scan complet sur un écran à part.
+  // recherche, filtre ou section de bibliothèque, fin du premier scan puis nom de la section sur un écran à part.
   // Attendue 500 ms : une recherche tapée n'est lue qu'une fois la frappe posée.
   const announceText = !scan || emptyLibrary
     ? ""
     : custom
-      ? scan.partial ? "" : t.app.announce.loaded(gamesCount(cards.filter((g) => !g.hidden && !g.isTool).length))
+      ? scan.partial ? "" : view.label
       : libraryAnnouncement({
           section: view.label,
           count: results.length,
@@ -1592,10 +1603,18 @@ export default function App() {
           ].filter((x): x is string => !!x),
         }) + (query.trim() && selected ? t.app.announce.enterLaunches(selected.title) : "");
   const [announce, setAnnounce] = useState("");
+  const loadSaid = useRef(false);
+  const loadedCount = useRef("");
+  loadedCount.current = gamesCount(cards.filter((g) => !g.hidden && !g.isTool).length);
   useEffect(() => {
-    const timer = window.setTimeout(() => setAnnounce(announceText), 500);
+    if (!announceText) return;
+    const timer = window.setTimeout(() => {
+      const first = custom && !loadSaid.current;
+      loadSaid.current = true;
+      setAnnounce(first ? t.app.announce.loaded(loadedCount.current) : announceText);
+    }, 500);
     return () => window.clearTimeout(timer);
-  }, [announceText]);
+  }, [announceText, custom]);
   const meta = useCallback((g: Game) => sortMeta(g, sort), [sort]);
   // Comptes des pastilles mémorisés : refaits à chaque rendu (chaque flèche), ils coûtaient ~250 ms avec 3 000 jeux.
   const counts = useMemo(() => new Map(FILTERS.map((f) => [f, countGames(scoped, f, facets)])), [scoped, facets]);
@@ -1839,7 +1858,7 @@ export default function App() {
       {/* Mode canapé : pas de boutons de fenêtre (le mode a son ×) ; on en sort par Échap, B, Guide ou Vue + Menu. */}
       {!showCouch && <WindowControls />}
       <header className="top" data-tauri-drag-region>
-        <h1 className="brand" data-tauri-drag-region="deep"><LudexMark />Ludex</h1>
+        <h1 className="brand" data-tauri-drag-region="deep"><LudexMark /><span className="brand__name">Ludex</span></h1>
         <label className="search">
           <SearchIcon />
           <input
@@ -1874,7 +1893,7 @@ export default function App() {
             </button>
           )}
           <button type="button" className="top__add" title={t.app.top.addTitle} onClick={openAddGames}>
-            <PlusIcon />{t.app.top.add}
+            <PlusIcon /><span>{t.app.top.add}</span>
           </button>
           <button
             type="button"
@@ -1890,9 +1909,9 @@ export default function App() {
       </header>
       <p className="sr-only" aria-live="polite" aria-atomic="true">{announce}</p>
       <main className="scroll" ref={scrollRef}>
-        {scanError && <p className="notice notice--error">{t.app.scanFailed(scanError)}</p>}
+        {scanError && <p className="notice notice--error" role="alert">{t.app.scanFailed(scanError)}</p>}
         {errors.map((s) => (
-          <p key={s.platform} className="notice notice--error">{t.app.sourceError(PLATFORM_LABEL[s.platform], s.error ?? "")}</p>
+          <p key={s.platform} className="notice notice--error" role="alert">{t.app.sourceError(PLATFORM_LABEL[s.platform], s.error ?? "")}</p>
         ))}
 
         {awaitingGames(scan) && !scanError && !showsWithoutGames && <LibrarySkeleton />}

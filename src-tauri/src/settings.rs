@@ -70,6 +70,8 @@ pub struct SettingsInfo {
     /// Fond animé du mode canapé.
     couch_backdrop: crate::custom_theme::CouchBackdrop,
     couch_fullscreen: bool,
+    text_size: crate::accessibility::TextSize,
+    motion: crate::accessibility::Motion,
     editions: Option<crate::editions::Editions>,
 }
 
@@ -110,6 +112,8 @@ fn info<R: Runtime>(app: &AppHandle<R>) -> Result<SettingsInfo, String> {
         editions: crate::editions::info(),
         couch_backdrop: s.couch_backdrop,
         couch_fullscreen: s.couch_fullscreen,
+        text_size: s.text_size,
+        motion: s.motion,
     })
 }
 
@@ -447,10 +451,12 @@ mod tests {
             custom_theme: None,
             couch_backdrop: crate::custom_theme::CouchBackdrop::Breathe,
             couch_fullscreen: true,
+            text_size: crate::accessibility::TextSize::P130,
+            motion: crate::accessibility::Motion::Reduced,
             editions: None,
         };
         let text = serde_json::to_string(&info).unwrap();
-        for part in [r#""theme":"system""#, r#""accent":"pink""#, r#""language":"en""#, r#""languageResolved":"en""#, r#""quickShortcutLabel":"Alt+Espace""#, r#""disabledSources":["epic"]"#, r#""hiddenGames":2"#, r#""betaUpdates":true"#, r#""launchScreen":false"#, r#""news":false"#, r#""notificationsBlocked":true"#, r#""discordPresence":true"#, r#""discordHideName":false"#, r#""discordAvailable":false"#, r#""customThemes":[]"#, r#""customTheme":null"#, r#""couchBackdrop":"breathe""#, r#""couchFullscreen":true"#] {
+        for part in [r#""theme":"system""#, r#""accent":"pink""#, r#""language":"en""#, r#""languageResolved":"en""#, r#""quickShortcutLabel":"Alt+Espace""#, r#""disabledSources":["epic"]"#, r#""hiddenGames":2"#, r#""betaUpdates":true"#, r#""launchScreen":false"#, r#""news":false"#, r#""notificationsBlocked":true"#, r#""discordPresence":true"#, r#""discordHideName":false"#, r#""discordAvailable":false"#, r#""customThemes":[]"#, r#""customTheme":null"#, r#""couchBackdrop":"breathe""#, r#""couchFullscreen":true"#, r#""textSize":"130""#, r#""motion":"reduced""#] {
             assert!(text.contains(part), "{text}");
         }
     }

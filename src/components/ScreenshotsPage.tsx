@@ -234,7 +234,7 @@ export function ScreenshotsPage({ onOpenGame }: Props) {
                 <section key={m.key} className="shots-month" aria-label={m.label}>
                   <h4>
                     {m.label}
-                    <span>{m.shots.length}</span>
+                    <span><span className="sr-only">, </span>{m.shots.length}</span>
                   </h4>
                   <div className="shots-row">
                     {m.shots.map((s, i) => (

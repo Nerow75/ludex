@@ -244,6 +244,10 @@ pub struct Settings {
     /// Fond animé du mode canapé. Valeur inconnue : fixe, sans perdre le reste. Suit l'export.
     #[serde(deserialize_with = "or_default")]
     pub couch_backdrop: crate::custom_theme::CouchBackdrop,
+    #[serde(deserialize_with = "or_default")]
+    pub text_size: crate::accessibility::TextSize,
+    #[serde(deserialize_with = "or_default")]
+    pub motion: crate::accessibility::Motion,
 }
 
 #[derive(Debug, Clone, Copy, Default, PartialEq, Eq, Serialize, Deserialize)]
@@ -337,6 +341,8 @@ impl Default for Settings {
             custom_themes: Vec::new(),
             custom_theme: None,
             couch_backdrop: crate::custom_theme::CouchBackdrop::Still,
+            text_size: crate::accessibility::TextSize::P100,
+            motion: crate::accessibility::Motion::System,
         }
     }
 }

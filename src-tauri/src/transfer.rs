@@ -901,6 +901,7 @@ pub async fn apply_import(app: AppHandle, mode: Mode) -> Result<ImportDone, Stri
         let theme = result.settings.clone();
         let ((), scan) = save_and_rescan(&app, &state, scanning, |data| *data = result)?;
         settings::apply_theme(&app, &theme);
+        crate::accessibility::apply(&app, &theme);
         settings::apply_language(&app);
         settings::refresh_discord(&app);
         settings::publish(&app)?;
@@ -997,6 +998,8 @@ mod tests {
         }];
         d.settings.custom_theme = Some("t-ab".into());
         d.settings.couch_backdrop = crate::custom_theme::CouchBackdrop::Particles;
+        d.settings.text_size = crate::accessibility::TextSize::P150;
+        d.settings.motion = crate::accessibility::Motion::Reduced;
         d.settings.launch_screen = false;
         d.settings.beta_updates = Some(true);
         d.settings.discord_presence = true;
@@ -1121,6 +1124,7 @@ mod tests {
         assert_eq!(result.settings.custom_themes.len(), 1);
         assert_eq!(result.settings.custom_theme.as_deref(), Some("t-ab"));
         assert_eq!(result.settings.couch_backdrop, crate::custom_theme::CouchBackdrop::Particles);
+        assert_eq!((result.settings.text_size, result.settings.motion), (crate::accessibility::TextSize::P150, crate::accessibility::Motion::Reduced));
         // Écran de lancement coupé : préférence de l'utilisateur, elle suit l'archive.
         assert!(!result.settings.launch_screen);
         // Notifications : préférence de l'utilisateur, pas de ce PC (elles suivent l'archive).

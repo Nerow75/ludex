@@ -2,6 +2,7 @@
 // grande image de fond du jeu choisi, rangées de grandes jaquettes, fiche simplifiée en grand.
 // Manette d'abord (relayée par App), clavier aussi ; la souris n'est jamais obligatoire.
 import { useEffect, useMemo, useRef, useState, type MutableRefObject } from "react";
+import { scrollBehavior } from "../lib/accessibility";
 import { recap, type Collection, type Game } from "../lib/api";
 import { ambientFromImage, titleColor } from "../lib/color";
 import { couchKey, couchKeyAction, couchRows, initialFocus, letterStep, stepRow, todaySecs, type CouchAction } from "../lib/couch";
@@ -14,7 +15,6 @@ import { Art, Logo } from "./Art";
 import { CouchFx, useCouchBackdrop } from "./CouchBackdrop";
 import { CouchCard } from "./CouchCard";
 import { CouchFiche } from "./CouchFiche";
-import { scrollBehavior } from "./couchFocus";
 import { CouchHints, hint, type CouchPanelControl, type PanelHint } from "./CouchPanel";
 import {
   CouchAchievements,

@@ -118,6 +118,7 @@ Pour essayer les nouveautés plus tôt, active « Recevoir les versions bêta »
 | Ctrl+N | Ajouter des jeux |
 | Touche Menu, Maj+F10 | Menu du jeu |
 | Ctrl+1 à Ctrl+9 | Changer de section |
+| Ctrl et +, Ctrl et -, Ctrl et 0 | Agrandir, réduire ou rétablir le texte |
 | Ctrl+, | Paramètres |
 | F5 | Relire les launchers |
 | F11 | Mode canapé |

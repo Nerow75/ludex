@@ -1,5 +1,6 @@
 import { Children, useEffect, useId, useMemo, useRef, useState, type ReactNode } from "react";
 import { installDates, MOOD_LABEL, PLATFORM_LABEL, recap, STATUS_LABEL, type Game } from "../lib/api";
+import { scrollBehavior } from "../lib/accessibility";
 import { formatDuration, formatPlaytime, installBadge, relativeTime } from "../lib/format";
 import { downloads, keepTonight, lastAchievement, moodIdeas, pickTonight, pileGames, TONIGHT_WAIT_MS, tonightSettled, type Tonight } from "../lib/home";
 import { downloadDetail, progressBar } from "../lib/install";
@@ -221,8 +222,7 @@ function useShelfMoves(count: number) {
   const move = (dir: 1 | -1) => {
     const el = ref.current;
     if (!el) return;
-    const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    el.scrollBy({ left: dir * el.clientWidth * 0.8, behavior: calm ? "auto" : "smooth" });
+    el.scrollBy({ left: dir * el.clientWidth * 0.8, behavior: scrollBehavior() });
   };
   return { ref, edges, move };
 }

@@ -33,9 +33,12 @@ import {
   setLanguage,
   setLaunchAtStartup,
   setLaunchScreen,
+  setMotion,
+  setTextSize,
   setNotification,
   setQuickShortcut,
   setSourceEnabled,
+  setCustomTheme,
   setTheme,
   settings as getSettings,
   showAllHidden,
@@ -55,10 +58,11 @@ import {
   type WhatsNewInfo,
 } from "../lib/api";
 import { activeCustomTheme, applyAccent, applyCustomTheme, applyTheme, hasOwnAccent, withThemeFade } from "../lib/theme";
+import { MOTIONS, TEXT_SIZES } from "../lib/accessibility";
 import { CustomThemes } from "./CustomThemes";
 import { EditionsPanel } from "./EditionsPanel";
 import { ThemeGallery } from "./ThemeGallery";
-import { BellIcon, CheckIcon, GridIcon, InfoIcon, PaletteIcon, SaveIcon, SlidersIcon, UserIcon } from "./Icons";
+import { AccessibilityIcon, BellIcon, CheckIcon, GridIcon, InfoIcon, PaletteIcon, SaveIcon, SlidersIcon, UserIcon } from "./Icons";
 import { NOTIFICATION_ROWS } from "../lib/notifications";
 import { discordHelp } from "../lib/discord";
 import { ludexVersion } from "../lib/format";
@@ -93,6 +97,7 @@ interface Props {
 
 const SETTINGS_PAGES: readonly { id: SettingsPage; icon: () => ReactNode }[] = [
   { id: "look", icon: PaletteIcon },
+  { id: "accessibility", icon: AccessibilityIcon },
   { id: "general", icon: SlidersIcon },
   { id: "library", icon: GridIcon },
   { id: "accounts", icon: UserIcon },
@@ -114,6 +119,28 @@ const heldLabel = (e: KeyboardEvent) =>
 /** Combinaison au format du plugin (`Ctrl+Shift+KeyL`), validée ensuite côté Rust. */
 const comboText = (e: KeyboardEvent) =>
   [e.ctrlKey && "Ctrl", e.altKey && "Alt", e.shiftKey && "Shift", e.metaKey && "Super", e.code].filter(Boolean).join("+");
+
+function shortcutRows(): { label: string; keys: string[][] }[] {
+  const text = t.settings.accessibility.actions;
+  const key = t.app.key;
+  return [
+    { label: text.move, keys: [["↑", "↓", "←", "→"]] },
+    { label: text.play, keys: [[key.enter]] },
+    { label: text.sheet, keys: [[key.space]] },
+    { label: text.actions, keys: [[key.shift, "F10"]] },
+    { label: text.favorite, keys: [["Ctrl", "D"]] },
+    { label: text.search, keys: [["Ctrl", "K"], ["/"]] },
+    { label: text.section, keys: [["Ctrl", "1…9"]] },
+    { label: text.sidebar, keys: [["Ctrl", "B"]] },
+    { label: text.text, keys: [["Ctrl", "+"], ["Ctrl", "-"], ["Ctrl", "0"]] },
+    { label: text.add, keys: [["Ctrl", "N"]] },
+    { label: text.rescan, keys: [["F5"]] },
+    { label: text.couch, keys: [["F11"]] },
+    { label: text.settings, keys: [["Ctrl", ","]] },
+    { label: text.undo, keys: [["Ctrl", "Z"]] },
+    { label: text.close, keys: [[key.escape]] },
+  ];
+}
 
 /** État d'un launcher, en une ligne. */
 function sourceState(s: SourceReport): string {
@@ -253,7 +280,25 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, upd
       applyTheme(theme); // tout de suite, sans attendre Rust
     });
     setInfo((i) => i && { ...i, theme, customTheme: null });
-    setTheme(theme).then(setInfo).catch(fail);
+    return setTheme(theme).then(setInfo).catch(fail);
+  };
+
+  const beforeContrast = useRef<Pick<SettingsInfo, "theme" | "customTheme"> | null>(null);
+  const contrastOn = info?.theme === "contrast" && !info.customTheme;
+  const toggleContrast = (on: boolean) => {
+    if (on) {
+      beforeContrast.current = info && { theme: info.theme, customTheme: info.customTheme };
+      return void changeTheme("contrast");
+    }
+    const previous = beforeContrast.current;
+    beforeContrast.current = null;
+    const back = changeTheme(previous && previous.theme !== "contrast" ? previous.theme : "dark");
+    const custom = previous?.customTheme;
+    if (!custom) return;
+    back.then(() => setCustomTheme(custom)).then((s) => {
+      setInfo(s);
+      withThemeFade(() => applyCustomTheme(activeCustomTheme(s)));
+    }).catch(fail);
   };
 
   const changeAccent = (accent: SettingsInfo["accent"]) => {
@@ -524,6 +569,57 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, upd
                 ))}
               </div>
             </div>
+          </section>
+
+          <section className="set__group" aria-labelledby="set-access" hidden={page !== "accessibility"}>
+            <h3 id="set-access">{tx.accessibility.title}</h3>
+            <div className="set__row set__row--stack">
+              <span className="set__text">
+                <span id="set-text-size">{tx.accessibility.textSize}</span>
+                <small id="set-text-size-help">{tx.accessibility.textSizeHelp}</small>
+              </span>
+              <div className="seg" role="radiogroup" aria-labelledby="set-text-size" aria-describedby="set-text-size-help">
+                {TEXT_SIZES.map((size) => (
+                  <button key={size} type="button" role="radio" aria-checked={info.textSize === size} data-nav onClick={() => toggle({ textSize: size }, () => setTextSize(size))}>
+                    {tx.accessibility.percent(size)}
+                  </button>
+                ))}
+              </div>
+            </div>
+            <div className="set__row set__row--stack">
+              <span className="set__text">
+                <span id="set-motion">{tx.accessibility.motion}</span>
+                <small id="set-motion-help">{tx.accessibility.motionHelp}</small>
+              </span>
+              <div className="seg" role="radiogroup" aria-labelledby="set-motion" aria-describedby="set-motion-help">
+                {MOTIONS.map((motion) => (
+                  <button key={motion} type="button" role="radio" aria-checked={info.motion === motion} data-nav onClick={() => toggle({ motion }, () => setMotion(motion))}>
+                    {tx.accessibility.motions[motion]}
+                  </button>
+                ))}
+              </div>
+            </div>
+            <Switch label={THEME_LABEL.contrast} detail={tx.accessibility.contrastHelp} checked={contrastOn} onChange={toggleContrast} />
+          </section>
+
+          <section className="set__group" aria-labelledby="set-keys" hidden={page !== "accessibility"}>
+            <h3 id="set-keys">{tx.accessibility.keys}</h3>
+            <p className="set__note">{tx.accessibility.keysNote}</p>
+            <dl className="set__keys">
+              {shortcutRows().map(({ label, keys }) => (
+                <div key={label}>
+                  <dt>{label}</dt>
+                  <dd>
+                    {keys.map((combo, i) => (
+                      <span key={combo.join("+")}>
+                        {i > 0 && <span className="sr-only">, </span>}
+                        {combo.map((key) => <kbd key={key}>{key}</kbd>)}
+                      </span>
+                    ))}
+                  </dd>
+                </div>
+              ))}
+            </dl>
           </section>
 
           <section className="set__group" aria-labelledby="set-quick" hidden={page !== "general"}>

@@ -118,6 +118,7 @@ To try new features earlier, turn on "Get beta versions" in Settings > About. Wi
 | Ctrl+N | Add games |
 | Menu key, Shift+F10 | Game menu |
 | Ctrl+1 to Ctrl+9 | Switch section |
+| Ctrl and +, Ctrl and -, Ctrl and 0 | Make the text bigger, smaller or normal |
 | Ctrl+, | Settings |
 | F5 | Rescan the launchers |
 | F11 | Couch mode |
