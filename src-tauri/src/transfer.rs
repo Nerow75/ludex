@@ -3,7 +3,8 @@
 //! Exporté : ce que l'utilisateur a saisi ou que Ludex a mesuré, et qu'on ne peut relire nulle part
 //! ailleurs : `user-data.json` (favoris, masqués, statuts, notes, collections, titres, options de
 //! lancement, jeux ajoutés à la main, exécutables choisis, temps mesuré, réglages), `sessions.json`
-//! (historique des parties) et les jaquettes perso (`images/custom/`). Jamais les caches (jaquettes
+//! (historique des parties), `friends.json` (pseudo et cartes des amis) et les jaquettes perso
+//! (`images/custom/`). Jamais les caches (jaquettes
 //! en ligne, fiches, durées de vie, tailles, manifeste des sauvegardes) ni les copies de sauvegardes.
 //!
 //! Format : une archive `.zip` sans compression (`ludex-export-AAAA-MM-JJ.zip`), lisible avec
@@ -28,6 +29,7 @@ use crate::covers::{self, CustomArt, Kind, Picked};
 use crate::history::{self, PastSession};
 use crate::library::ScanResult;
 use crate::library::manual::{self, ManualGame};
+use crate::player_card::{self, Saved};
 use crate::store::UserData;
 use crate::{AppState, blocking, lock, quick, save_and_rescan, settings, wait_scan};
 use serde::{Deserialize, Serialize};
@@ -43,13 +45,15 @@ use zip::{CompressionMethod, ZipArchive, ZipWriter};
 /// Valeur de `format` dans `manifest.json`.
 pub const FORMAT: &str = "ludex-export";
 /// Version du format : un export plus récent que ce que cette version sait lire est refusé.
-pub const FORMAT_VERSION: u32 = 2;
+pub const FORMAT_VERSION: u32 = 3;
+const VERSION_WITH_LOGO: u32 = 2;
 const VERSION_WITHOUT_LOGO: u32 = 1;
 /// Taille maximale d'une archive importée.
 pub const MAX_ARCHIVE: u64 = 256 * 1024 * 1024;
 /// Taille maximale de `user-data.json` et de `sessions.json` dans l'archive.
 const MAX_JSON: u64 = 16 * 1024 * 1024;
 const MAX_MANIFEST: u64 = 1024 * 1024;
+const MAX_FRIENDS_FILE: u64 = 32 * 1024 * 1024;
 /// Nombre maximal de jaquettes perso dans une archive (deux par jeu).
 const MAX_COVERS: usize = 4000;
 const MAX_ID: usize = 256;
@@ -66,6 +70,7 @@ const KEEP_BACKUPS: usize = 5;
 const MANIFEST: &str = "manifest.json";
 const USER_DATA: &str = "user-data.json";
 const SESSIONS: &str = "sessions.json";
+const FRIENDS: &str = "friends.json";
 const COVERS_DIR: &str = "jaquettes/";
 
 /// Contenu de `manifest.json`.
@@ -118,6 +123,7 @@ pub struct Export {
     created: u64,
     data: UserData,
     sessions: Vec<PastSession>,
+    friends: Option<Saved>,
     covers: Vec<CoverImage>,
 }
 
@@ -139,10 +145,11 @@ pub struct Summary {
     wishes: usize,
     playtime_games: usize,
     sessions: usize,
+    friends: usize,
     covers: usize,
 }
 
-fn summarize(data: &UserData, sessions: &[PastSession]) -> Summary {
+fn summarize(data: &UserData, sessions: &[PastSession], friends: Option<&Saved>) -> Summary {
     Summary {
         favorites: data.favorites.len(),
         hidden: data.hidden.len(),
@@ -158,6 +165,7 @@ fn summarize(data: &UserData, sessions: &[PastSession]) -> Summary {
         wishes: data.wishlist.len(),
         playtime_games: data.playtime.values().filter(|&&s| s > 0).count(),
         sessions: sessions.len(),
+        friends: friends.map_or(0, Saved::count),
         covers: data.covers.values().map(|c| Kind::ALL.iter().filter(|&&k| c.get(k).is_some()).count()).sum(),
     }
 }
@@ -183,6 +191,7 @@ fn write_archive<W: Write + Seek>(
     out: W,
     data: &UserData,
     sessions: &[PastSession],
+    friends: &Saved,
     images_root: &Path,
     version: &str,
     created: u64,
@@ -203,17 +212,30 @@ fn write_archive<W: Write + Seek>(
             data_out.covers.entry(id.clone()).or_default().set(kind, Some(Picked::new(ext, picked.at)));
         }
     }
-    let logos = entries.iter().any(|e| e.kind == Kind::Logo);
-    let format_version = if logos { FORMAT_VERSION } else { VERSION_WITHOUT_LOGO };
+    let cards = if friends.is_empty() { None } else { Some(serde_json::to_string(friends).map_err(|e| e.to_string())?) };
+    let cards = cards.filter(|text| {
+        let fits = text.len() as u64 <= MAX_FRIENDS_FILE;
+        if !fits {
+            log::warn!("Cartes des amis trop lourdes, laissées hors de l'archive : {} octets", text.len());
+        }
+        fits
+    });
+    let format_version = match &cards {
+        Some(_) => FORMAT_VERSION,
+        None if entries.iter().any(|e| e.kind == Kind::Logo) => VERSION_WITH_LOGO,
+        None => VERSION_WITHOUT_LOGO,
+    };
     let manifest =
         Manifest { format: FORMAT.into(), format_version, ludex_version: version.into(), created, covers: entries };
     let opts = SimpleFileOptions::default().compression_method(CompressionMethod::Stored);
     let mut zip = ZipWriter::new(out);
-    let parts: [(&str, String); 3] = [
+    let summary = summarize(&data_out, sessions, cards.as_ref().map(|_| friends));
+    let mut parts: Vec<(&str, String)> = vec![
         (MANIFEST, pretty(&manifest)?),
         (USER_DATA, pretty(&data_out)?),
         (SESSIONS, pretty(&SessionsFile { sessions: sessions.to_vec() })?),
     ];
+    parts.extend(cards.map(|text| (FRIENDS, text)));
     for (name, text) in parts.iter() {
         zip.start_file(*name, opts).map_err(zip_err)?;
         zip.write_all(text.as_bytes()).map_err(|e| tr!("Écriture de l'archive impossible : {e}", "Couldn't write the archive: {e}"))?;
@@ -223,7 +245,7 @@ fn write_archive<W: Write + Seek>(
         zip.write_all(bytes).map_err(|e| tr!("Écriture de l'archive impossible : {e}", "Couldn't write the archive: {e}"))?;
     }
     zip.finish().map_err(zip_err)?;
-    Ok(summarize(&data_out, sessions))
+    Ok(summary)
 }
 
 fn pretty<T: Serialize>(value: &T) -> Result<String, String> {
@@ -231,12 +253,12 @@ fn pretty<T: Serialize>(value: &T) -> Result<String, String> {
 }
 
 /// Écrit l'archive dans `path` : fichier temporaire, puis renommage (jamais d'archive à moitié écrite).
-pub(crate) fn write_file(path: &Path, data: &UserData, sessions: &[PastSession], images_root: &Path, version: &str) -> Result<Summary, String> {
+pub(crate) fn write_file(path: &Path, data: &UserData, sessions: &[PastSession], friends: &Saved, images_root: &Path, version: &str) -> Result<Summary, String> {
     let tmp = path.with_extension("zip.tmp");
     let result = (|| {
         let file = fs::File::create(&tmp).map_err(|e| tr!("Écriture impossible : {e}", "Couldn't write the file: {e}"))?;
         let mut out = std::io::BufWriter::new(file);
-        let summary = write_archive(&mut out, data, sessions, images_root, version, now_secs())?;
+        let summary = write_archive(&mut out, data, sessions, friends, images_root, version, now_secs())?;
         let file = out.into_inner().map_err(|e| tr!("Écriture impossible : {e}", "Couldn't write the file: {e}"))?;
         file.sync_all().map_err(|e| tr!("Écriture impossible : {e}", "Couldn't write the file: {e}"))?;
         drop(file);
@@ -271,13 +293,14 @@ fn is_cover_name(name: &str) -> bool {
 /// Noms attendus seulement : jamais de chemin absolu, de `..`, de barre oblique inverse ni de
 /// dossier ; un nom inconnu fait refuser toute l'archive.
 fn expected_name(name: &str) -> bool {
-    matches!(name, MANIFEST | USER_DATA | SESSIONS) || is_cover_name(name)
+    matches!(name, MANIFEST | USER_DATA | SESSIONS | FRIENDS) || is_cover_name(name)
 }
 
 fn limit_for(name: &str) -> u64 {
     match name {
         MANIFEST => MAX_MANIFEST,
         USER_DATA | SESSIONS => MAX_JSON,
+        FRIENDS => MAX_FRIENDS_FILE,
         _ => covers::MAX_BYTES,
     }
 }
@@ -289,7 +312,7 @@ fn read_archive<R: Read + Seek>(input: R, size: u64) -> Result<Export, String> {
     }
     let not_export = tr_str!("Ce fichier n'est pas un export de Ludex.", "This file isn't a Ludex export.");
     let mut archive = ZipArchive::new(input).map_err(|_| not_export.to_string())?;
-    if archive.len() > MAX_COVERS + 3 {
+    if archive.len() > MAX_COVERS + 4 {
         return Err(tr!("Archive refusée : trop de fichiers.", "Archive refused: too many files."));
     }
     let mut parts: HashMap<String, Vec<u8>> = HashMap::new();
@@ -344,6 +367,11 @@ fn read_archive<R: Read + Seek>(input: R, size: u64) -> Result<Export, String> {
     let sessions: SessionsFile =
         serde_json::from_slice(parts.get(SESSIONS).ok_or_else(|| tr!("sessions.json manque dans l'archive.", "sessions.json is missing from the archive."))?)
             .map_err(|e| tr!("sessions.json illisible : {e}", "Unreadable sessions.json: {e}"))?;
+    let friends: Option<Saved> = parts
+        .get(FRIENDS)
+        .map(|bytes| serde_json::from_slice(bytes))
+        .transpose()
+        .map_err(|e| tr!("friends.json illisible : {e}", "Unreadable friends.json: {e}"))?;
 
     // Jaquettes : chacune référencée une fois par le manifeste, vérifiée comme au choix d'une image.
     if manifest.covers.len() > MAX_COVERS {
@@ -377,6 +405,7 @@ fn read_archive<R: Read + Seek>(input: R, size: u64) -> Result<Export, String> {
         created: manifest.created,
         data: sanitize(data),
         sessions: sanitize_sessions(sessions.sessions),
+        friends: friends.map(Saved::cleaned).filter(|f| !f.is_empty()),
         covers: images,
     })
 }
@@ -676,7 +705,7 @@ fn rotate_backups(dir: &Path) {
 }
 
 /// Copie de sécurité de l'état actuel avant un import, dans `<données>/exports/`. Renvoie son nom.
-fn backup(data_dir: &Path, stamp: &str, data: &UserData, sessions: &[PastSession], images_root: &Path, version: &str) -> Result<String, String> {
+fn backup(data_dir: &Path, stamp: &str, data: &UserData, sessions: &[PastSession], friends: &Saved, images_root: &Path, version: &str) -> Result<String, String> {
     let dir = copies_dir(data_dir);
     fs::create_dir_all(&dir).map_err(|e| tr!("Copie de sécurité impossible : {e}", "Couldn't make a safety copy: {e}"))?;
     let mut path = dir.join(format!("{BACKUP_PREFIX}{stamp}.zip"));
@@ -685,7 +714,7 @@ fn backup(data_dir: &Path, stamp: &str, data: &UserData, sessions: &[PastSession
         path = dir.join(format!("{BACKUP_PREFIX}{stamp}-{n}.zip"));
         n += 1;
     }
-    write_file(&path, data, sessions, images_root, version).map_err(|e| tr!("Copie de sécurité impossible : {e}", "Couldn't make a safety copy: {e}"))?;
+    write_file(&path, data, sessions, friends, images_root, version).map_err(|e| tr!("Copie de sécurité impossible : {e}", "Couldn't make a safety copy: {e}"))?;
     rotate_backups(&dir);
     Ok(path.file_name().map(|n| n.to_string_lossy().into_owned()).unwrap_or_default())
 }
@@ -694,7 +723,8 @@ fn backup(data_dir: &Path, stamp: &str, data: &UserData, sessions: &[PastSession
 pub fn safety_copy(app: &AppHandle, state: &AppState) -> Result<String, String> {
     let root = lock(&state.images)?.root().to_path_buf();
     let data = lock(&state.data)?.clone();
-    backup(&state.data_dir, &local_stamp("%Y-%m-%d_%H-%M-%S"), &data, &state.tracker.sessions(), &root, &app.package_info().version.to_string())
+    let friends = app.state::<player_card::State>().saved()?;
+    backup(&state.data_dir, &local_stamp("%Y-%m-%d_%H-%M-%S"), &data, &state.tracker.sessions(), &friends, &root, &app.package_info().version.to_string())
 }
 
 // ------------------------------------------------------------------------------------------------
@@ -759,7 +789,8 @@ pub async fn export_data(app: AppHandle, window: WebviewWindow) -> Result<Option
         let data = lock(&state.data)?.clone();
         let sessions = state.tracker.sessions();
         let root = lock(&state.images)?.root().to_path_buf();
-        let summary = write_file(&path, &data, &sessions, &root, &app.package_info().version.to_string())?;
+        let friends = app.state::<player_card::State>().saved()?;
+        let summary = write_file(&path, &data, &sessions, &friends, &root, &app.package_info().version.to_string())?;
         let file = path.file_name().map(|n| n.to_string_lossy().into_owned()).unwrap_or_default();
         Ok(Some(ExportInfo { file, summary }))
     })
@@ -778,7 +809,7 @@ pub(crate) fn open_archive(path: &Path) -> Result<(Export, ImportPreview), Strin
         file: path.file_name().map(|n| n.to_string_lossy().into_owned()).unwrap_or_default(),
         ludex_version: export.ludex_version.clone(),
         created: export.created,
-        summary: summarize(&export.data, &export.sessions),
+        summary: summarize(&export.data, &export.sessions, export.friends.as_ref()),
     };
     Ok((export, preview))
 }
@@ -836,9 +867,10 @@ pub async fn apply_import(app: AppHandle, mode: Mode) -> Result<ImportDone, Stri
         let root = lock(&state.images)?.root().to_path_buf();
         let current = lock(&state.data)?.clone();
         let current_sessions = state.tracker.sessions();
-        let backup_name = backup(&state.data_dir, &local_stamp("%Y-%m-%d_%H-%M-%S"), &current, &current_sessions, &root, &version)?;
+        let friends = app.state::<player_card::State>();
+        let backup_name = backup(&state.data_dir, &local_stamp("%Y-%m-%d_%H-%M-%S"), &current, &current_sessions, &friends.saved()?, &root, &version)?;
 
-        let summary = summarize(&export.data, &export.sessions);
+        let summary = summarize(&export.data, &export.sessions, export.friends.as_ref());
         let mut result = combine(&current, export.data, mode, covers::stamp());
         let sessions = combine_sessions(&current_sessions, export.sessions, mode);
 
@@ -857,6 +889,9 @@ pub async fn apply_import(app: AppHandle, mode: Mode) -> Result<ImportDone, Stri
             }
         }
         state.tracker.replace_history(sessions, |list| history::write_history(&state.data_dir, list))?;
+        if let Some(theirs) = export.friends {
+            friends.import(theirs, mode)?;
+        }
 
         // Raccourci de la recherche rapide : celui de l'archive s'il est libre ici, sinon l'actuel.
         let previous = current.settings.quick_shortcut.clone();
@@ -978,7 +1013,7 @@ mod tests {
 
     fn export_bytes(data: &UserData, sessions: &[PastSession], root: &Path) -> Vec<u8> {
         let mut out = Cursor::new(Vec::new());
-        write_archive(&mut out, data, sessions, root, "0.2.0", 1_700_000_000).unwrap();
+        write_archive(&mut out, data, sessions, &Saved::default(), root, "0.2.0", 1_700_000_000).unwrap();
         out.into_inner()
     }
 
@@ -1053,7 +1088,7 @@ mod tests {
         assert_eq!(back.covers[0].bytes, png(600, 900));
         assert_eq!(back.data.covers.len(), 1);
         assert_eq!(back.data.covers["riot:valorant"].get(Kind::Cover), Some(&Picked::new("png", 42)));
-        let s = summarize(&back.data, &back.sessions);
+        let s = summarize(&back.data, &back.sessions, back.friends.as_ref());
         assert_eq!((s.favorites, s.collections, s.manual_games, s.sessions, s.covers), (1, 1, 1, 2, 1));
         assert_eq!((s.aliases, s.genres, s.wishes), (1, 1, 1));
 
@@ -1122,12 +1157,46 @@ mod tests {
     fn export_file_is_written_atomically() {
         let root = temp_dir("file");
         let path = root.join("ludex-export-2026-11-19.zip");
-        let summary = write_file(&path, &sample(&root), &[], &root, "0.2.0").unwrap();
+        let summary = write_file(&path, &sample(&root), &[], &Saved::default(), &root, "0.2.0").unwrap();
         assert_eq!(summary.covers, 1);
         assert!(path.is_file() && !path.with_extension("zip.tmp").exists());
         let len = fs::metadata(&path).unwrap().len();
         assert!(read_archive(fs::File::open(&path).unwrap(), len).is_ok());
         assert_eq!(export_name("2026-11-19"), "ludex-export-2026-11-19.zip");
+        let _ = fs::remove_dir_all(root);
+    }
+
+    #[test]
+    fn friends_travel_with_the_export() {
+        let root = temp_dir("friends");
+        let owner = "0123456789abcdef0123456789abcdef";
+        let friends: Saved = serde_json::from_value(serde_json::json!({
+            "owner": owner,
+            "name": "Ana",
+            "friends": [{ "format": "ludex-card", "formatVersion": 1, "owner": "fedcba9876543210fedcba9876543210", "name": "Bob", "created": 5, "games": [{ "title": "Hades" }] }]
+        }))
+        .unwrap();
+        let archive = |friends: &Saved| {
+            let mut out = Cursor::new(Vec::new());
+            let summary = write_archive(&mut out, &UserData::default(), &[], friends, &root, "0.4.0", 1).unwrap();
+            (out.into_inner(), summary)
+        };
+        let version = |bytes: &[u8]| {
+            let mut zip = ZipArchive::new(Cursor::new(bytes)).unwrap();
+            let manifest: Manifest = serde_json::from_reader(zip.by_name(MANIFEST).unwrap()).unwrap();
+            manifest.format_version
+        };
+        let (bytes, summary) = archive(&friends);
+        assert_eq!((version(&bytes), summary.friends), (FORMAT_VERSION, 1));
+        assert_eq!(read(bytes).unwrap().friends, Some(friends));
+
+        let (bytes, summary) = archive(&Saved::default());
+        assert_eq!((version(&bytes), summary.friends), (VERSION_WITHOUT_LOGO, 0), "une archive sans ami reste lisible par une version plus ancienne");
+        assert_eq!(read(bytes).unwrap().friends, None);
+
+        let m = manifest("");
+        let broken = raw_zip(&[("manifest.json", &m), ("user-data.json", b"{}"), ("sessions.json", b"{}"), ("friends.json", b"[")], CompressionMethod::Stored);
+        assert!(read(broken).unwrap_err().contains("friends.json"));
         let _ = fs::remove_dir_all(root);
     }
 
@@ -1393,12 +1462,12 @@ mod tests {
         let dir = temp_dir("backup");
         let root = dir.join("images");
         let data = UserData::default();
-        let first = backup(&dir, "2026-11-19_10-00-00", &data, &[], &root, "0.2.0").unwrap();
-        let second = backup(&dir, "2026-11-19_10-00-00", &data, &[], &root, "0.2.0").unwrap();
+        let first = backup(&dir, "2026-11-19_10-00-00", &data, &[], &Saved::default(), &root, "0.2.0").unwrap();
+        let second = backup(&dir, "2026-11-19_10-00-00", &data, &[], &Saved::default(), &root, "0.2.0").unwrap();
         assert_eq!(first, "avant-import-2026-11-19_10-00-00.zip");
         assert_eq!(second, "avant-import-2026-11-19_10-00-00-2.zip");
         for h in 11..18 {
-            backup(&dir, &format!("2026-11-19_{h}-00-00"), &data, &[], &root, "0.2.0").unwrap();
+            backup(&dir, &format!("2026-11-19_{h}-00-00"), &data, &[], &Saved::default(), &root, "0.2.0").unwrap();
         }
         let mut left: Vec<String> =
             fs::read_dir(dir.join(BACKUP_DIR)).unwrap().map(|e| e.unwrap().file_name().to_string_lossy().into_owned()).collect();

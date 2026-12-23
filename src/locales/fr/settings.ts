@@ -337,7 +337,7 @@ export default {
     title: "Données",
     export: "Exporter mes données",
     exportHelp:
-      "Favoris, statuts, notes, avis, collections, temps mesuré, historique des parties, images perso et réglages, dans une archive .zip à importer sur un autre PC. Ni les caches ni les copies de sauvegardes.",
+      "Favoris, statuts, notes, avis, collections, temps mesuré, historique des parties, cartes des amis, images perso et réglages, dans une archive .zip à importer sur un autre PC. Ni les caches ni les copies de sauvegardes.",
     exportBtn: "Exporter",
     exporting: "Export…",
     exported: (file: string, summary: string) => `Exporté dans « ${file} ». Contenu : ${summary}.`,
@@ -621,6 +621,7 @@ export default {
     genres: (n: number) => count(n, "jeu aux genres corrigés", "jeux aux genres corrigés"),
     launchArgs: (n: number) => count(n, "option de lancement", "options de lancement"),
     wishes: (n: number) => count(n, "souhait", "souhaits"),
+    friends: (n: number) => count(n, "carte d'ami", "cartes d'amis"),
     covers: (n: number) => count(n, "image perso", "images perso"),
     hidden: (n: number) => count(n, "jeu masqué", "jeux masqués"),
     settingsOnly: "réglages seulement",

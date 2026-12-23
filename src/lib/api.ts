@@ -1375,6 +1375,7 @@ export interface TransferSummary {
   wishes: number;
   playtimeGames: number;
   sessions: number;
+  friends: number;
   covers: number;
 }
 /** Export écrit : nom du fichier (sans dossier) et contenu. */

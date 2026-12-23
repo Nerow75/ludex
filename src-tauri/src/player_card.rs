@@ -1,8 +1,11 @@
 use crate::collections::Status;
 use crate::library::manual::clean_text;
 use crate::library::{Game, Platform};
+use crate::transfer::Mode;
 use crate::{AppState, blocking, lock, store};
-use serde::{Deserialize, Serialize};
+use serde::de::DeserializeOwned;
+use serde::{Deserialize, Deserializer, Serialize};
+use std::collections::HashSet;
 use std::fs;
 use std::hash::{BuildHasher, Hasher, RandomState};
 use std::io::Read;
@@ -40,18 +43,22 @@ impl Default for CardOptions {
 #[serde(rename_all = "camelCase")]
 pub struct CardGame {
     title: String,
-    #[serde(default, skip_serializing_if = "Option::is_none")]
+    #[serde(default, deserialize_with = "known", skip_serializing_if = "Option::is_none")]
     platform: Option<Platform>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
     steam: Option<u32>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
     minutes: Option<u64>,
-    #[serde(default, skip_serializing_if = "Option::is_none")]
+    #[serde(default, deserialize_with = "known", skip_serializing_if = "Option::is_none")]
     status: Option<Status>,
     #[serde(default, skip_serializing_if = "std::ops::Not::not")]
     favorite: bool,
     #[serde(default, skip_serializing_if = "Option::is_none")]
     achievements: Option<(u32, u32)>,
+}
+
+fn known<'de, D: Deserializer<'de>, T: DeserializeOwned>(d: D) -> Result<Option<T>, D::Error> {
+    Ok(serde_json::from_value(serde_json::Value::deserialize(d)?).ok())
 }
 
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
@@ -67,11 +74,47 @@ pub struct Card {
 
 #[derive(Clone, Debug, Default, PartialEq, Serialize, Deserialize)]
 #[serde(default, rename_all = "camelCase")]
-struct Saved {
+pub struct Saved {
     owner: String,
     name: String,
     options: CardOptions,
     friends: Vec<Card>,
+}
+
+impl Saved {
+    pub fn is_empty(&self) -> bool {
+        self.name.is_empty() && self.friends.is_empty()
+    }
+
+    pub fn count(&self) -> usize {
+        self.friends.len()
+    }
+
+    pub fn cleaned(mut self) -> Self {
+        let mut seen = HashSet::new();
+        self.name = clean_name(&self.name).unwrap_or_default();
+        self.friends = std::mem::take(&mut self.friends).into_iter().filter_map(|c| clean(c, u64::MAX)).filter(|c| seen.insert(c.owner.clone())).take(MAX_FRIENDS).collect();
+        self
+    }
+}
+
+pub fn combine(mine: &Saved, theirs: Saved, mode: Mode) -> Saved {
+    let mut out = mine.clone();
+    let named = !theirs.name.is_empty() && valid_owner(&theirs.owner);
+    if named && (mode == Mode::Replace || mine.name.is_empty()) {
+        out.owner = theirs.owner;
+        out.name = theirs.name;
+        out.options = theirs.options;
+    }
+    if mode == Mode::Replace {
+        out.friends.clear();
+    }
+    let owner = out.owner.clone();
+    out.friends.retain(|f| f.owner != owner);
+    for card in theirs.friends {
+        let _ = insert(&mut out, card);
+    }
+    out
 }
 
 pub struct State {
@@ -83,12 +126,23 @@ pub struct State {
 impl State {
     pub fn load(dir: &Path) -> Self {
         let path = dir.join(FILE);
-        let mut saved: Saved = store::load_or_keep(&path);
-        saved.friends = std::mem::take(&mut saved.friends).into_iter().filter_map(|c| clean(c, u64::MAX)).take(MAX_FRIENDS).collect();
+        let mut saved = store::load_or_keep::<Saved>(&path).cleaned();
         if !valid_owner(&saved.owner) {
             saved.owner = new_owner();
         }
         State { path, saved: Mutex::new(saved), removed: Mutex::default() }
+    }
+
+    pub fn saved(&self) -> Result<Saved, String> {
+        Ok(lock(&self.saved)?.clone())
+    }
+
+    pub fn import(&self, theirs: Saved, mode: Mode) -> Result<(), String> {
+        self.change(|s| {
+            *s = combine(s, theirs, mode);
+            Ok(())
+        })
+        .map(|_| ())
     }
 
     fn change(&self, edit: impl FnOnce(&mut Saved) -> Result<(), String>) -> Result<Saved, String> {
@@ -211,16 +265,6 @@ struct RawCard {
     games: Vec<serde_json::Value>,
 }
 
-fn read_game(mut value: serde_json::Value) -> Option<CardGame> {
-    let known = |v: &serde_json::Value| serde_json::from_value::<Platform>(v.clone()).is_ok();
-    if let Some(fields) = value.as_object_mut()
-        && fields.get("platform").is_some_and(|p| !known(p))
-    {
-        fields.remove("platform");
-    }
-    serde_json::from_value(value).ok()
-}
-
 fn parse(bytes: &[u8], now: u64) -> Result<Card, String> {
     let not_card = || tr!("Ce fichier n'est pas une carte joueur de Ludex.", "This file isn't a Ludex player card.");
     let raw: RawCard = serde_json::from_slice(bytes).map_err(|_| not_card())?;
@@ -239,7 +283,7 @@ fn parse(bytes: &[u8], now: u64) -> Result<Card, String> {
         owner: raw.owner,
         name: raw.name,
         created: raw.created,
-        games: raw.games.into_iter().take(MAX_GAMES).filter_map(read_game).collect(),
+        games: raw.games.into_iter().take(MAX_GAMES).filter_map(|g| serde_json::from_value(g).ok()).collect(),
     };
     clean(card, now).ok_or_else(not_card)
 }
@@ -559,6 +603,36 @@ mod tests {
         let saved = lock(&again.saved).unwrap().clone();
         assert_eq!((saved.owner, saved.friends.len()), (owner, 1));
         fs::remove_dir_all(&dir).unwrap();
+    }
+
+    #[test]
+    fn import_brings_back_friends_and_identity() {
+        const NEW: &str = "00000000000000000000000000000001";
+        let theirs = Saved { owner: ANA.into(), name: "Ana".into(), options: BARE, friends: vec![card(BOB, NOW)] };
+        let fresh = Saved { owner: NEW.into(), ..Saved::default() };
+        for mode in [Mode::Merge, Mode::Replace] {
+            assert_eq!(combine(&fresh, theirs.clone(), mode), theirs, "nouveau PC");
+        }
+
+        let mine = Saved { owner: NEW.into(), name: "Moi".into(), options: ALL, friends: vec![card(BOB, NOW + 10), card(ANA, NOW)] };
+        let merged = combine(&mine, theirs.clone(), Mode::Merge);
+        assert_eq!((merged.owner.as_str(), merged.name.as_str(), merged.options), (NEW, "Moi", ALL));
+        assert_eq!(merged.friends, mine.friends, "la carte la plus récente reste");
+        assert_eq!(combine(&mine, theirs.clone(), Mode::Replace), theirs);
+
+        let anonymous = Saved { name: String::new(), ..theirs };
+        let replaced = combine(&mine, anonymous, Mode::Replace);
+        assert_eq!((replaced.owner.as_str(), replaced.name.as_str(), replaced.friends.len()), (NEW, "Moi", 1));
+    }
+
+    #[test]
+    fn a_saved_list_from_a_newer_version_stays_readable() {
+        let mut value = serde_json::to_value(Saved { owner: BOB.into(), friends: vec![card(ANA, NOW), card(ANA, NOW)], ..Saved::default() }).unwrap();
+        value["friends"][0]["games"][0]["platform"] = "nouveau-launcher".into();
+        value["friends"][0]["games"][0]["status"] = "nouveau-statut".into();
+        let read = serde_json::from_value::<Saved>(value).unwrap().cleaned();
+        assert_eq!(read.count(), 1);
+        assert_eq!((read.friends[0].games.len(), read.friends[0].games[0].platform, read.friends[0].games[0].status), (3, None, None));
     }
 
     #[test]

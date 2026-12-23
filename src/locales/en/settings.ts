@@ -335,7 +335,7 @@ export default {
     title: "Data",
     export: "Export my data",
     exportHelp:
-      "Favorites, statuses, notes, reviews, collections, tracked playtime, session history, custom images and settings, in a .zip archive to import on another PC. No caches or save backups.",
+      "Favorites, statuses, notes, reviews, collections, tracked playtime, session history, friends' cards, custom images and settings, in a .zip archive to import on another PC. No caches or save backups.",
     exportBtn: "Export",
     exporting: "Exporting…",
     exported: (file: string, summary: string) => `Exported to "${file}". Contents: ${summary}.`,
@@ -610,6 +610,7 @@ export default {
     genres: (n: number) => count(n, "game with corrected genres", "games with corrected genres"),
     launchArgs: (n: number) => count(n, "game with launch options", "games with launch options"),
     wishes: (n: number) => count(n, "wishlist game", "wishlist games"),
+    friends: (n: number) => count(n, "friend's card", "friends' cards"),
     covers: (n: number) => count(n, "custom image", "custom images"),
     hidden: (n: number) => count(n, "hidden game", "hidden games"),
     settingsOnly: "settings only",

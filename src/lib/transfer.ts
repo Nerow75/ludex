@@ -18,6 +18,7 @@ const PARTS = [
   "genres",
   "launchArgs",
   "wishes",
+  "friends",
   "covers",
   "hidden",
 ] as const satisfies readonly (keyof TransferSummary)[];

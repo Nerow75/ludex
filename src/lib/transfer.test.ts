@@ -18,13 +18,14 @@ const vide: TransferSummary = {
   wishes: 0,
   playtimeGames: 0,
   sessions: 0,
+  friends: 0,
   covers: 0,
 };
 
 describe("summaryParts", () => {
   it("ne garde que ce qui n'est pas vide, au singulier ou au pluriel", () => {
     expect(summaryParts(vide)).toEqual([]);
-    expect(summaryParts({ ...vide, favorites: 1, covers: 2, manualGames: 1 })).toEqual(["1 favori", "1 jeu ajouté à la main", "2 images perso"]);
+    expect(summaryParts({ ...vide, favorites: 1, covers: 2, manualGames: 1, friends: 2 })).toEqual(["1 favori", "1 jeu ajouté à la main", "2 cartes d'amis", "2 images perso"]);
   });
 
   it("sépare les milliers comme en français", () => {

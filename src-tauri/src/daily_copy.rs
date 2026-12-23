@@ -9,6 +9,7 @@
 //! L'archive passe ensuite par l'import en attente (aperçu, puis fusion ou remplacement).
 
 use crate::history::PastSession;
+use crate::player_card::{self, Saved};
 use crate::store::UserData;
 use crate::transfer::{self, ImportPreview};
 use crate::{AppState, blocking, lock, notify, wait_scan};
@@ -57,12 +58,12 @@ fn rotate(dir: &Path, today: &str) {
 }
 
 /// Écrit la copie de `today`, puis retire les plus anciennes. Faux : rien à copier.
-fn copy(dir: &Path, today: &str, data: &UserData, sessions: &[PastSession], images_root: &Path, version: &str) -> Result<bool, String> {
-    if !data.has_content() && sessions.is_empty() {
+fn copy(dir: &Path, today: &str, data: &UserData, sessions: &[PastSession], friends: &Saved, images_root: &Path, version: &str) -> Result<bool, String> {
+    if !data.has_content() && sessions.is_empty() && friends.is_empty() {
         return Ok(false);
     }
     fs::create_dir_all(dir).map_err(|e| tr!("Écriture impossible : {e}", "Couldn't write the file: {e}"))?;
-    transfer::write_file(&file_of(dir, today), data, sessions, images_root, version)?;
+    transfer::write_file(&file_of(dir, today), data, sessions, friends, images_root, version)?;
     rotate(dir, today);
     Ok(true)
 }
@@ -74,14 +75,14 @@ fn run(app: &AppHandle) -> Result<(), String> {
     if file_of(&dir, &today).exists() {
         return Ok(());
     }
-    let (data, sessions, root) = {
+    let (data, sessions, friends, root) = {
         // Ni pendant un import ni pendant un scan : préférences et historique du même moment.
         let _scanning = wait_scan(&state);
         let data = lock(&state.data)?.clone();
         let root = lock(&state.images)?.root().to_path_buf();
-        (data, state.tracker.sessions(), root)
+        (data, state.tracker.sessions(), app.state::<player_card::State>().saved()?, root)
     };
-    copy(&dir, &today, &data, &sessions, &root, &app.package_info().version.to_string()).map(|_| ())
+    copy(&dir, &today, &data, &sessions, &friends, &root, &app.package_info().version.to_string()).map(|_| ())
 }
 
 /// Copie du jour en arrière-plan. Un échec va au journal et la copie est retentée une heure après.
@@ -137,7 +138,7 @@ mod tests {
         let root = temp_dir("rotate");
         let dir = root.join("exports");
         for d in 1..=9 {
-            assert!(copy(&dir, &format!("2026-12-{d:02}"), &with_favorite(), &[], &root, "0.3.0").unwrap());
+            assert!(copy(&dir, &format!("2026-12-{d:02}"), &with_favorite(), &[], &Saved::default(), &root, "0.3.0").unwrap());
         }
         let left = days(&dir);
         assert_eq!(left.len(), KEEP);
@@ -149,7 +150,7 @@ mod tests {
     #[test]
     fn a_copy_reads_back_like_an_export() {
         let root = temp_dir("read");
-        copy(&root, "2026-12-21", &with_favorite(), &[], &root, "0.3.0").unwrap();
+        copy(&root, "2026-12-21", &with_favorite(), &[], &Saved::default(), &root, "0.3.0").unwrap();
         let (_, preview) = transfer::open_archive(&file_of(&root, "2026-12-21")).unwrap();
         let preview = serde_json::to_value(preview).unwrap();
         assert_eq!(preview["file"], "auto-2026-12-21.zip");
@@ -161,15 +162,17 @@ mod tests {
     #[test]
     fn an_empty_profile_never_replaces_a_copy() {
         let root = temp_dir("empty");
-        copy(&root, "2026-12-20", &with_favorite(), &[], &root, "0.3.0").unwrap();
+        copy(&root, "2026-12-20", &with_favorite(), &[], &Saved::default(), &root, "0.3.0").unwrap();
         // Préférences perdues, seule l'explication de la zone de notification a été revue.
         let mut lost = UserData::default();
         lost.settings.tray_hint_shown = true;
-        assert!(!copy(&root, "2026-12-21", &lost, &[], &root, "0.3.0").unwrap());
+        assert!(!copy(&root, "2026-12-21", &lost, &[], &Saved::default(), &root, "0.3.0").unwrap());
         assert_eq!(days(&root), ["2026-12-20"]);
         // L'historique seul mérite une copie.
         let session = PastSession { game_id: "steam:730".into(), start: 1, secs: 60, launcher: false, merged: false };
-        assert!(copy(&root, "2026-12-21", &lost, &[session], &root, "0.3.0").unwrap());
+        assert!(copy(&root, "2026-12-21", &lost, &[session], &Saved::default(), &root, "0.3.0").unwrap());
+        let friend: Saved = serde_json::from_value(serde_json::json!({ "name": "Ana" })).unwrap();
+        assert!(copy(&root, "2026-12-22", &lost, &[], &friend, &root, "0.3.0").unwrap());
         let _ = fs::remove_dir_all(root);
     }
 
@@ -183,7 +186,7 @@ mod tests {
         fs::create_dir(root.join("auto-2026-12-02.zip")).unwrap();
         assert!(days(&root).is_empty());
         for d in 10..=20 {
-            copy(&root, &format!("2026-12-{d}"), &with_favorite(), &[], &root, "0.3.0").unwrap();
+            copy(&root, &format!("2026-12-{d}"), &with_favorite(), &[], &Saved::default(), &root, "0.3.0").unwrap();
         }
         assert!(others.iter().all(|name| root.join(name).exists()));
         assert!(days(&root.join("absent")).is_empty());
@@ -194,9 +197,9 @@ mod tests {
     fn a_clock_set_back_keeps_the_copy_of_the_day() {
         let root = temp_dir("clock");
         for d in 1..=7 {
-            copy(&root, &format!("2030-01-{d:02}"), &with_favorite(), &[], &root, "0.3.0").unwrap();
+            copy(&root, &format!("2030-01-{d:02}"), &with_favorite(), &[], &Saved::default(), &root, "0.3.0").unwrap();
         }
-        copy(&root, "2026-12-21", &with_favorite(), &[], &root, "0.3.0").unwrap();
+        copy(&root, "2026-12-21", &with_favorite(), &[], &Saved::default(), &root, "0.3.0").unwrap();
         assert!(days(&root).contains(&"2026-12-21".to_string()));
         let _ = fs::remove_dir_all(root);
     }
