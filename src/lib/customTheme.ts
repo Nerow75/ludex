@@ -10,11 +10,11 @@ export const THEME_BASES: readonly ThemeBase[] = ["dark", "light", "oled", "cont
 
 export type ThemeCorners = "standard" | "sharp" | "soft" | "round";
 export const THEME_CORNERS: readonly ThemeCorners[] = ["sharp", "standard", "soft", "round"];
-export const CORNER_RADII: Record<ThemeCorners, readonly [string, string, string, string]> = {
-  sharp: ["0px", "2px", "2px", "4px"],
-  standard: ["4px", "8px", "10px", "12px"],
-  soft: ["6px", "10px", "12px", "16px"],
-  round: ["10px", "14px", "18px", "24px"],
+export const CORNER_RADII: Record<ThemeCorners, readonly [string, string, string, string, string]> = {
+  sharp: ["0px", "2px", "2px", "4px", "2px"],
+  standard: ["4px", "8px", "10px", "12px", "10px"],
+  soft: ["6px", "10px", "12px", "16px", "12px"],
+  round: ["6px", "14px", "18px", "24px", "22px"],
 };
 
 export type ThemeFont = "geist" | "mono" | "tektur" | "pixelify" | "fredoka" | "bodoni";
@@ -40,6 +40,7 @@ export const COLOR_KEYS: readonly (keyof ThemeColors)[] = ["bg", "surface", "tex
 
 export type ThemeStyle = Pick<CustomTheme, "corners" | "font">;
 export const BASE_STYLE: ThemeStyle = { corners: "standard", font: "geist" };
+export const START_STYLE: ThemeStyle = { corners: "round", font: "geist" };
 export type ThemeStart = { base: ThemeBase } & ThemeColors & ThemeStyle;
 
 /** Couleurs de départ de chaque base : celles de `tokens.css` (accent turquoise). */
@@ -51,14 +52,14 @@ export const BASE_COLORS: Record<ThemeBase, ThemeColors> = {
 };
 
 export const THEME_PRESETS: Readonly<Record<string, ThemeStart>> = {
-  dusk: { base: "dark", bg: "#100D1C", surface: "#181430", text: "#F5F2FF", accent: "#F09BCB", corners: "soft", font: "geist" },
+  dusk: { base: "dark", bg: "#100D1C", surface: "#181430", text: "#F5F2FF", accent: "#F09BCB", corners: "round", font: "geist" },
   phosphor: { base: "dark", bg: "#040806", surface: "#09120C", text: "#D9FFE3", accent: "#3DF58A", corners: "sharp", font: "mono" },
-  abyss: { base: "dark", bg: "#03192B", surface: "#08263F", text: "#E9F7FF", accent: "#4FD8FF", corners: "soft", font: "geist" },
+  abyss: { base: "dark", bg: "#03192B", surface: "#08263F", text: "#E9F7FF", accent: "#4FD8FF", corners: "round", font: "geist" },
   ember: { base: "dark", bg: "#1A100B", surface: "#281910", text: "#FFF1E8", accent: "#FF7A3C", corners: "sharp", font: "geist" },
-  grove: { base: "dark", bg: "#0B1D15", surface: "#12291E", text: "#F1F8E9", accent: "#D4E157", corners: "soft", font: "geist" },
+  grove: { base: "dark", bg: "#0B1D15", surface: "#12291E", text: "#F1F8E9", accent: "#D4E157", corners: "round", font: "geist" },
   arcade: { base: "dark", bg: "#12105C", surface: "#1C1980", text: "#FFFFFF", accent: "#FFE03D", corners: "sharp", font: "tektur" },
   velvet: { base: "dark", bg: "#2E0719", surface: "#400E26", text: "#FFF0EE", accent: "#F2BFA0", corners: "sharp", font: "bodoni" },
-  mist: { base: "light", bg: "#F2F5F9", surface: "#FFFFFF", text: "#0E1726", accent: "#3A5BD9", corners: "soft", font: "geist" },
+  mist: { base: "light", bg: "#F2F5F9", surface: "#FFFFFF", text: "#0E1726", accent: "#3A5BD9", corners: "round", font: "geist" },
   sorbet: { base: "light", bg: "#FFD9E4", surface: "#FFF4F7", text: "#3A0A20", accent: "#C2185B", corners: "round", font: "fredoka" },
   lagoon: { base: "light", bg: "#BDEFE6", surface: "#EFFFFB", text: "#04282B", accent: "#BF4317", corners: "round", font: "geist" },
   citrus: { base: "light", bg: "#FFDF3D", surface: "#FFFFFF", text: "#1C1600", accent: "#4B2BD6", corners: "standard", font: "geist" },
@@ -68,7 +69,7 @@ export const THEME_PRESETS: Readonly<Record<string, ThemeStart>> = {
 export function themeStart(theme: string): ThemeStart {
   if (Object.prototype.hasOwnProperty.call(THEME_PRESETS, theme)) return { ...THEME_PRESETS[theme] };
   const base = (THEME_BASES as readonly string[]).includes(theme) ? (theme as ThemeBase) : "dark";
-  return { base, ...BASE_COLORS[base], ...BASE_STYLE };
+  return { base, ...BASE_COLORS[base], ...START_STYLE };
 }
 
 export interface Rgb {
@@ -223,7 +224,7 @@ export const CUSTOM_VARS = [
   "--lx-bg", "--lx-surface", "--lx-surface-2", "--lx-border", "--lx-text", "--lx-text-2", "--lx-text-3",
   "--lx-success", "--lx-warning", "--lx-danger", "--lx-accent", "--lx-on-accent", "--lx-accent-text",
   "--lx-accent-soft", "--lx-focus", "--lx-overlay",
-  "--lx-radius-xs", "--lx-radius-s", "--lx-radius-m", "--lx-radius-l", "--lx-font-title", "--lx-ambient-ink",
+  "--lx-radius-xs", "--lx-radius-s", "--lx-radius-m", "--lx-radius-l", "--lx-radius-control", "--lx-control-hover", "--lx-control-on", "--lx-font-title", "--lx-ambient-ink",
 ] as const;
 
 /** Couleurs d'état d'origine (sombre, clair, contraste élevé), corrigées au besoin. */
@@ -290,6 +291,8 @@ export function deriveTheme(base: ThemeBase, colors: ThemeColors & Partial<Theme
   // Pastille cochée sous le texte : un fond teinté par l'accent, au contraste du texte.
   const soft = ensureContrast(mix(accent.hex, bg, dark ? 0.72 : 0.82), [text.hex], T).hex;
 
+  const control = (step: number) => ensureContrast(mix(surface2, text.hex, step), [text.hex], T).hex;
+
   const states = STATE_COLORS[base === "contrast" && dark ? "contrast" : dark ? "dark" : "light"].map((c) => ensureContrast(c, backs, T).hex);
   const { r, g, b } = parseHex(bg);
   const overlay = `rgba(${r}, ${g}, ${b}, ${base === "contrast" ? 0.88 : base === "oled" ? 0.72 : 0.6})`;
@@ -316,6 +319,9 @@ export function deriveTheme(base: ThemeBase, colors: ThemeColors & Partial<Theme
       "--lx-radius-s": radii[1],
       "--lx-radius-m": radii[2],
       "--lx-radius-l": radii[3],
+      "--lx-radius-control": radii[4],
+      "--lx-control-hover": control(0.08),
+      "--lx-control-on": control(0.14),
       "--lx-font-title": fontVar(colors.font ?? BASE_STYLE.font),
       "--lx-ambient-ink": dark ? "0%" : "70%",
     },

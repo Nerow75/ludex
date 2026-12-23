@@ -9,7 +9,7 @@ Dépôt public sous GPL-3.0 : tout ce qui est versionné ici est lisible par tou
 - Tauri 2 (Rust, edition 2024) dans `src-tauri/`
 - React 19 + TypeScript + Vite dans `src/`
 - Interface en français (langue de référence, par défaut), en anglais, et dans des langues traduites qui se replient sur l'anglais
-- Polices embarquées via @fontsource-variable : Geist (interface), Geist Mono (chiffres, méta, touches)
+- Polices embarquées via @fontsource-variable : SN Pro (interface et chiffres), Geist Mono (chemins, options, codes)
 
 ## Commandes
 

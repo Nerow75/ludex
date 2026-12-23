@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import css from "../styles/tokens.css?raw";
 import { OWN_ACCENT_THEMES, THEMES } from "./api";
-import { BASE_COLORS, BASE_STYLE, CORNER_RADII, fontVar, parseHex, contrast, deriveTheme, hexFromHsl, minContrast, mix, THEME_PRESETS, themeStart } from "./customTheme";
+import { BASE_COLORS, START_STYLE, CORNER_RADII, fontVar, parseHex, contrast, deriveTheme, hexFromHsl, minContrast, mix, THEME_PRESETS, themeStart } from "./customTheme";
 import { THEME_FAMILIES } from "./themes";
 
 function block(theme: string): Record<string, string> {
@@ -44,6 +44,10 @@ describe("thèmes à identité propre de tokens.css", () => {
       for (const key of ["accent", "on-accent", "accent-text", "accent-soft", "focus", "radius-m", "elev-2"]) expect(v[key], key).toBeTruthy();
     });
 
+    it(`${theme} : le texte reste à 4,5:1 sur un bouton survolé et sur un choix coché`, () => {
+      for (const step of [0.08, 0.14]) expect(contrast(v.text, mix(v["surface-2"], v.text, step)), String(step)).toBeGreaterThanOrEqual(4.5);
+    });
+
     it(`${theme} : l'accent et les trois états ne se confondent pas`, () => {
       const couleurs = [v.accent, v.success, v.warning, v.danger];
       couleurs.forEach((a, i) => couleurs.slice(i + 1).forEach((b) => expect(ecart(a, b), `${a} ${b}`).toBeGreaterThanOrEqual(0.08)));
@@ -53,7 +57,7 @@ describe("thèmes à identité propre de tokens.css", () => {
       const start = THEME_PRESETS[theme];
       expect([start.bg, start.surface, start.text, start.accent]).toEqual([v.bg, v.surface, v.text, v.accent]);
       expect(fontVar(start.font).replace("body", "geist")).toBe((v["font-title"] ?? "var(--lx-font-geist)").trim());
-      if (theme !== "mist") expect([v["radius-xs"], v["radius-s"], v["radius-m"], v["radius-l"]]).toEqual(CORNER_RADII[start.corners]);
+      expect([v["radius-xs"], v["radius-s"], v["radius-m"], v["radius-l"], v["radius-control"] ?? CORNER_RADII.round[4]]).toEqual(CORNER_RADII[start.corners]);
       expect(deriveTheme(start.base, start).checks.some((c) => c.status === "fail")).toBe(false);
     });
   }
@@ -67,9 +71,17 @@ describe("themeStart", () => {
   });
 
   it("part de la base pour les thèmes de base, du sombre sinon", () => {
-    expect(themeStart("oled")).toEqual({ base: "oled", ...BASE_COLORS.oled, ...BASE_STYLE });
-    expect(themeStart("system")).toEqual({ base: "dark", ...BASE_COLORS.dark, ...BASE_STYLE });
-    expect(themeStart("inconnu")).toEqual({ base: "dark", ...BASE_COLORS.dark, ...BASE_STYLE });
+    expect(themeStart("oled")).toEqual({ base: "oled", ...BASE_COLORS.oled, ...START_STYLE });
+    expect(themeStart("system")).toEqual({ base: "dark", ...BASE_COLORS.dark, ...START_STYLE });
+    expect(themeStart("inconnu")).toEqual({ base: "dark", ...BASE_COLORS.dark, ...START_STYLE });
+  });
+});
+
+describe("style de base", () => {
+  it("les thèmes de base ont les coins « Ronds » d'un thème perso", () => {
+    const racine = css.match(/:root, \[data-theme\] \{([\s\S]*?)\n\}/)?.[1] ?? "";
+    const rayon = (nom: string) => racine.match(new RegExp(`--lx-radius-${nom}: (\\d+px);`))?.[1];
+    expect(["xs", "s", "m", "l", "control"].map(rayon)).toEqual(CORNER_RADII.round);
   });
 });
 

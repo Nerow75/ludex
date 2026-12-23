@@ -5,7 +5,7 @@ colors:
   ink: "#0B0B0B"
   surface: "#1A1A1A"
   surface-raised: "#242424"
-  line: "#333333"
+  line: "#2E2E2E"
   text: "#FFFFFF"
   text-soft: "#D9D9D9"
   text-quiet: "#8B8B8B"
@@ -17,32 +17,32 @@ colors:
   danger: "#FF7A7A"
 typography:
   display:
-    fontFamily: "Geist Variable, Segoe UI, system-ui, sans-serif"
-    fontSize: "28px"
-    fontWeight: 600
+    fontFamily: "SN Pro Variable, Segoe UI, system-ui, sans-serif"
+    fontSize: "32px"
+    fontWeight: 700
     lineHeight: 1.1
   headline:
-    fontFamily: "Geist Variable, Segoe UI, system-ui, sans-serif"
-    fontSize: "22px"
-    fontWeight: 500
+    fontFamily: "SN Pro Variable, Segoe UI, system-ui, sans-serif"
+    fontSize: "26px"
+    fontWeight: 600
     lineHeight: 1.15
   title:
-    fontFamily: "Geist Variable, Segoe UI, system-ui, sans-serif"
-    fontSize: "18px"
-    fontWeight: 500
+    fontFamily: "SN Pro Variable, Segoe UI, system-ui, sans-serif"
+    fontSize: "20px"
+    fontWeight: 600
     lineHeight: 1.3
   body:
-    fontFamily: "Geist Variable, Segoe UI, system-ui, sans-serif"
+    fontFamily: "SN Pro Variable, Segoe UI, system-ui, sans-serif"
     fontSize: "14px"
     fontWeight: 400
     lineHeight: 1.5
   control:
-    fontFamily: "Geist Variable, Segoe UI, system-ui, sans-serif"
+    fontFamily: "SN Pro Variable, Segoe UI, system-ui, sans-serif"
     fontSize: "13px"
     fontWeight: 400
     lineHeight: 1.5
   label:
-    fontFamily: "Geist Variable, Segoe UI, system-ui, sans-serif"
+    fontFamily: "SN Pro Variable, Segoe UI, system-ui, sans-serif"
     fontSize: "12px"
     fontWeight: 400
     lineHeight: 1.4
@@ -52,11 +52,13 @@ typography:
     fontWeight: 400
     lineHeight: 1.4
 rounded:
-  xs: "4px"
-  inner: "6px"
-  s: "8px"
-  m: "10px"
-  l: "12px"
+  xs: "6px"
+  inner: "14px"
+  s: "14px"
+  m: "18px"
+  l: "24px"
+  control: "22px"
+  control-inner: "18px"
   full: "999px"
 spacing:
   half: "2px"
@@ -77,38 +79,38 @@ components:
   button-play:
     backgroundColor: "{colors.text}"
     textColor: "{colors.ink}"
-    rounded: "{rounded.m}"
+    rounded: "{rounded.control}"
     height: "44px"
   button-ghost:
-    backgroundColor: "transparent"
+    backgroundColor: "{colors.surface-raised}"
     textColor: "{colors.text}"
-    rounded: "{rounded.m}"
+    rounded: "{rounded.control}"
     height: "40px"
     padding: "0 16px"
   button-icon:
-    backgroundColor: "transparent"
+    backgroundColor: "{colors.surface-raised}"
     textColor: "{colors.text-soft}"
-    rounded: "{rounded.m}"
+    rounded: "{rounded.control}"
     size: "44px"
   segmented:
-    backgroundColor: "{colors.surface}"
-    rounded: "{rounded.m}"
+    backgroundColor: "{colors.surface-raised}"
+    rounded: "{rounded.control}"
     height: "40px"
   segmented-option-on:
-    backgroundColor: "{colors.surface-raised}"
+    backgroundColor: "#434343"
     textColor: "{colors.text}"
-    rounded: "{rounded.inner}"
+    rounded: "{rounded.control-inner}"
   chip:
-    backgroundColor: "transparent"
+    backgroundColor: "{colors.surface-raised}"
     textColor: "{colors.text-soft}"
-    rounded: "{rounded.s}"
+    rounded: "{rounded.control}"
     height: "32px"
   chip-on:
     backgroundColor: "{colors.teal-soft}"
     textColor: "{colors.text}"
   sidebar-item:
     textColor: "{colors.text-quiet}"
-    rounded: "{rounded.m}"
+    rounded: "{rounded.control}"
     height: "40px"
   sidebar-item-current:
     backgroundColor: "{colors.surface-raised}"
@@ -120,7 +122,7 @@ components:
   input:
     backgroundColor: "{colors.ink}"
     textColor: "{colors.text}"
-    rounded: "{rounded.s}"
+    rounded: "{rounded.control}"
     height: "32px"
 ---
 
@@ -131,6 +133,8 @@ components:
 **Creative North Star : « La vitrine dans le noir »**
 
 Ludex est un meuble sombre et calme où les jaquettes sont la seule lumière. L'interface est monochrome, ses gris ne servent qu'à ranger : fond, surface, surface levée, filet. La couleur arrive par les images des jeux et par une seule teinte d'action, le turquoise du logo (ou l'accent choisi). Le jeu sélectionné prête sa couleur au contour de sa jaquette, et à rien d'autre.
+
+Le style s'appelle « Doux » (choisi le 23 décembre 2026) : lettres rondes, boutons en pilule, grands arrondis, comme le chat du logo. Une surface se détache par son ton, presque jamais par un trait.
 
 L'appli se pilote à la souris, au clavier et à la manette, sur un bureau comme sur une TV (mode canapé). Tout ce qui se clique a donc un focus visible, une cible d'au moins 24 px et un état choisi lisible sans couleur. Le survol éclaircit un fond ou un contour, il ne déplace rien ; seul l'appui fait un léger `scale`.
 
@@ -152,10 +156,10 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 - **Pastille cochée** (#0F3B36, `--lx-accent-soft`) : fond d'une puce choisie, texte `--lx-text` dessus.
 
 ### Neutral
-- **Encre** (#0B0B0B, `--lx-bg`) : fond de la fenêtre, de la barre latérale, des champs.
+- **Encre** (#0B0B0B, `--lx-bg`) : fond de la fenêtre et des champs. La barre latérale est un cran plus claire (`--lx-side`), sans filet.
 - **Surface** (#1A1A1A, `--lx-surface`) : cartes, survol des éléments sans fond.
-- **Surface levée** (#242424, `--lx-surface-2`) : élément en cours, survol sur une surface, info-bulle.
-- **Filet** (#333333, `--lx-border`) : contours et séparateurs, décoratifs (pas de seuil de contraste, sauf en Contraste élevé).
+- **Surface levée** (#242424, `--lx-surface-2`) : élément en cours, survol sur une surface, info-bulle, fond des contrôles (`--lx-control-bg`). Survolé : `--lx-control-hover` (8 % de texte en plus) ; choisi : `--lx-control-on` (14 %).
+- **Filet** (#2E2E2E, `--lx-border`) : séparateurs entre les lignes d'une liste et bord de ce qui flotte (menu, dialogue, toast), décoratifs (pas de seuil de contraste, sauf en Contraste élevé).
 - **Texte, texte doux, texte discret** (#FFFFFF, #D9D9D9, #8B8B8B).
 
 ### États
@@ -165,18 +169,19 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 ### Accents et thèmes
 - Accents au choix sous Sombre, Clair, Comme Windows, Noir OLED et Contraste élevé : turquoise, bleu, violet, rose, vert (`[data-accent]`, quatre tokens par accent et par thème, rapports en commentaire de `tokens.css`).
 - Thèmes à identité propre, chacun avec son accent (pastilles grisées, `data-accent` retiré par `themeAccentAttribute`) :
-  - **Crépuscule** (`dusk`, sombre) : fond #100D1C, surfaces #181430 et #221C3E, texte #F5F2FF, accent rose poudré #F09BCB ; rayons 6, 10, 12, 16 ; ombres teintées d'indigo.
-  - **Phosphore** (`phosphor`, sombre) : fond #040806, surfaces #09120C et #0F1D13, texte #D9FFE3, accent #3DF58A, succès en cyan #7FE6FF ; titres en Geist Mono (`--lx-font-title`), rayons 0, 2, 2, 4 ; halo vert sur les cartes et les menus.
-  - **Brume** (`mist`, clair) : fond #F2F5F9, cartes blanches #FFFFFF sans contour (`--lx-card-border: transparent`) et ombre bleutée, texte #0E1726, accent #3A5BD9 ; rayons 6, 10, 12, 18.
-  - **Abysse** (`abyss`, sombre) : bleu des profondeurs #03192B, accent cyan #4FD8FF, coins doux, lueur cyan sous les menus.
-  - **Sous-bois** (`grove`, sombre) : vert forêt #0B1D15, accent jeune pousse #D4E157, coins doux.
+  - **Crépuscule** (`dusk`, sombre) : fond #100D1C, surfaces #181430 et #221C3E, texte #F5F2FF, accent rose poudré #F09BCB ; ombres teintées d'indigo.
+  - **Phosphore** (`phosphor`, sombre) : fond #040806, surfaces #09120C et #0F1D13, texte #D9FFE3, accent #3DF58A, succès en cyan #7FE6FF ; titres en Geist Mono (`--lx-font-title`) et chiffres aussi (`--lx-font-figure`), coins droits ; halo vert sur les cartes et les menus.
+  - **Brume** (`mist`, clair) : fond #F2F5F9, cartes blanches #FFFFFF sans contour (`--lx-card-border: transparent`) et ombre bleutée, texte #0E1726, accent #3A5BD9.
+  - **Abysse** (`abyss`, sombre) : bleu des profondeurs #03192B, accent cyan #4FD8FF, lueur cyan sous les menus.
+  - **Sous-bois** (`grove`, sombre) : vert forêt #0B1D15, accent jeune pousse #D4E157.
   - **Braise** (`ember`, sombre) : charbon brun #1A100B, accent flamme #FF7A3C, coins droits ; attention en jaune, danger en rose pour ne pas se confondre avec l'accent.
   - **Velours** (`velvet`, sombre) : bordeaux de théâtre #2E0719, accent or rose #F2BFA0, coins droits, titres en Bodoni Moda.
   - **Arcade** (`arcade`, sombre) : bleu de borne #12105C, accent jaune #FFE03D, coins droits, titres en Tektur.
-  - **Lagon** (`lagoon`, clair) : eau claire #BDEFE6, cartes #EFFFFB sans contour, accent corail #BF4317, coins ronds.
-  - **Sorbet** (`sorbet`, clair) : rose glacé #FFD9E4, cartes sans contour, accent framboise #C2185B, coins ronds, titres en Fredoka.
+  - **Lagon** (`lagoon`, clair) : eau claire #BDEFE6, cartes #EFFFFB sans contour, accent corail #BF4317.
+  - **Sorbet** (`sorbet`, clair) : rose glacé #FFD9E4, cartes sans contour, accent framboise #C2185B, titres en Fredoka.
   - **Agrume** (`citrus`, clair) : jaune citron #FFDF3D, cartes blanches au contour d'encre, accent violet #4B2BD6, coins normaux.
   - **Cartouche** (`cartridge`, clair) : écran vert de console portable #BCC98F, accent prune #7B1F5C, coins droits, titres en Pixelify Sans.
+- Coins : ceux du style « Doux » partout, sauf les thèmes à coins droits (Phosphore, Braise, Velours, Arcade, Cartouche : 0, 2, 2, 4, contrôles 2) et Agrume (4, 8, 10, 12, contrôles 10). Ces six-là gardent aussi leurs contours (`--lx-card-border`, `--lx-control-border`), qui font leur identité.
 - Contour de sélection sur un fond clair : `--lx-ambient` foncé par `--lx-text` à hauteur de `--lx-ambient-ink` (0 % en sombre, 50 à 70 % en clair), pour garder 3:1 quelle que soit la couleur du jeu.
 - Rapports WCAG de chaque thème vérifiés par `src/lib/themeTokens.test.ts`.
 
@@ -187,17 +192,17 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 
 ## Typography
 
-**Interface :** Geist Variable (`--lx-font-body`), embarquée. Chinois, japonais, coréen et thaï : police de Windows par `--lx-font-script`. **Chiffres, méta, touches :** Geist Mono Variable (`--lx-font-mono`). **Titres :** `--lx-font-title`, Geist sauf en Phosphore (Geist Mono), Arcade (Tektur), Velours (Bodoni Moda), Sorbet (Fredoka) et Cartouche (Pixelify Sans) ; polices embarquées, chargées seulement quand un thème s'en sert. Chiffres tabulaires partout.
+**Interface et chiffres :** SN Pro Variable (`--lx-font-body`, `--lx-font-figure`), embarquée, licence OFL. Chinois, japonais, coréen et thaï : police de Windows par `--lx-font-script` ; le grec, absent de SN Pro, prend Segoe UI. **Chemins, options de lancement, codes :** Geist Mono Variable (`--lx-font-mono`), et rien d'autre. **Titres :** `--lx-font-title`, SN Pro sauf en Phosphore (Geist Mono), Arcade (Tektur), Velours (Bodoni Moda), Sorbet (Fredoka) et Cartouche (Pixelify Sans) ; polices embarquées, chargées seulement quand un thème s'en sert. Chiffres tabulaires partout : ceux de SN Pro n'ont pas la même largeur par défaut.
 
 ### Hierarchy
-- **Display** (600, `--lx-fs-3xl` 28 px, `--lx-fs-4xl` 36 px pour « Ce soir ») : titre d'un jeu sur son visuel.
-- **Headline** (500, `--lx-fs-2xl` 22 px) : titre de la fiche, état de l'écran de lancement, titre d'un écran vide.
-- **Title** (500, `--lx-fs-xl` 18 px, `--lx-fs-l` 16 px) : titre de section, titre de bloc et de carte.
+- **Display** (700 ou 600, `--lx-fs-3xl` 32 px, `--lx-fs-4xl` 40 px pour « Ce soir ») : titre d'un jeu sur son visuel.
+- **Headline** (600, `--lx-fs-2xl` 26 px) : titre de la fiche, état de l'écran de lancement, titre d'un écran vide.
+- **Title** (600, `--lx-fs-xl` 20 px, `--lx-fs-l` 16 px) : titre de section, titre de bloc et de carte.
 - **Body** (400, `--lx-fs-m` 14 px, interligne 1,5) : texte courant.
 - **Control** (`--lx-fs-s` 13 px) : boutons, listes, filtres, barre latérale repliée en info-bulle.
 - **Label** (`--lx-fs-xs` 12 px) : légendes, méta, titres de catégorie.
-- **Mono** (`--lx-fs-2xs` 11 px) : touches `kbd`, compteurs. Une phrase qui contient un chiffre (« Ajouté il y a 9 jours ») reste en Geist, chiffres tabulaires.
-- Graisses : `--lx-weight-regular` 400, `--lx-weight-medium` 500, `--lx-weight-strong` 600, rien d'autre.
+- **Petit** (`--lx-fs-2xs` 11 px) : touches `kbd`, compteurs.
+- Graisses : `--lx-weight-regular` 400, `--lx-weight-medium` 600, `--lx-weight-strong` 700, rien d'autre.
 - Le mode canapé, la vitrine partageable et les jaquettes générées gardent une échelle fluide (`clamp`, `em`, `cqw`) qui suit la taille de l'écran ou de l'image.
 
 ## Layout
@@ -211,7 +216,7 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 
 ## Elevation & Depth
 
-À plat par défaut : les niveaux se lisent par le ton (fond, surface, surface levée) et par le filet. L'ombre est réservée à ce qui flotte au-dessus du contenu.
+À plat par défaut : les niveaux se lisent par le ton (fond, surface, surface levée), sans contour. L'ombre est réservée à ce qui flotte au-dessus du contenu.
 
 ### Shadow Vocabulary
 - `--lx-elev-1` (`0 4px 12px -4px`, ombre à 60 %) : info-bulle, bouton Jouer posé sur une jaquette, éventail de l'Explorer.
@@ -222,9 +227,10 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 
 ## Shapes
 
-- Rayons : `--lx-radius-xs` 4 (touches, barres, petites marques), `--lx-radius-s` 8 (jaquettes, petits blocs, champs), `--lx-radius-m` 10 (boutons, contrôles, menus, toasts), `--lx-radius-l` 12 (cartes, fiche, recherche), `--lx-radius-full` (interrupteurs, pastilles rondes).
-- `--lx-radius-inner` = `--lx-radius-m` moins 4 px : un élément posé dans un contrôle à 4 px du bord (option d'un `.seg`, entrée de menu, option de liste) garde des coins concentriques.
-- Contours de 1 px (`--lx-border`, `--lx-card-border` sur les cartes), 2 px en Contraste élevé.
+- Rayons : `--lx-radius-xs` 6 (touches, barres, jaquettes de moins de 50 px), `--lx-radius-s` 14 (jaquettes, chiffres, petits blocs), `--lx-radius-m` 18 (menus, toasts, lignes survolées), `--lx-radius-l` 24 (cartes, fiche, dialogues), `--lx-radius-full` (interrupteurs, pastilles rondes).
+- `--lx-radius-control` 22 : tout ce qui se clique et tient sur une ligne (bouton, filtre, puce, champ, liste déroulante, onglet, entrée de la barre latérale). 22 px font une pilule jusqu'à 44 px de haut, et de grands coins réguliers quand un `.seg` passe sur deux lignes : ne pas le remplacer par `full`.
+- `--lx-radius-inner` = `--lx-radius-m` moins 4 px (entrée de menu, option de liste) et `--lx-radius-control-inner` = `--lx-radius-control` moins 4 px (option d'un `.seg`) : un élément posé à 4 px du bord garde des coins concentriques.
+- Contours : `--lx-control-border` sur les contrôles et `--lx-card-border` sur les cartes, transparents dans le style « Doux », visibles en Contraste élevé et dans les thèmes à contours ; Noir OLED garde celui des cartes, dont la surface est presque noire. Toujours écrire la bordure avec son token, même transparente : les couleurs forcées de Windows la rendent visible.
 - Icônes au trait de 1,5, 18 px (`--lx-icon`), 14 px pour les chevrons (`--lx-icon-s`).
 
 ## Motion
@@ -238,20 +244,20 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 ## Components
 
 ### Boutons
-- **Jouer** (`.btn-play`) : blanc cassé (`--lx-text` sur `--lx-bg`), 44 px, rayon m ; survol `--lx-text-2`, appui `scale(.98)`.
-- **Secondaire** (`.btn-ghost`) : transparent, filet, 40 px, rayon m ; survol `--lx-surface-2` ; variante `--danger`.
-- **Icône** (`.btn-icon`, `.btn-icon--small` 32 px) : transparent, filet, 44 px ; survol `--lx-surface-2` ; `aria-pressed` = texte plein.
+- **Jouer** (`.btn-play`) : blanc cassé (`--lx-text` sur `--lx-bg`), 44 px, rayon control ; survol `--lx-text-2`, appui `scale(.98)`.
+- **Secondaire** (`.btn-ghost`) : `--lx-control-bg`, 40 px, rayon control ; survol `--lx-control-hover` ; variante `--danger` (texte de danger). Sur une image, le même fond à 80 %.
+- **Icône** (`.btn-icon`, `.btn-icon--small` 32 px) : comme le secondaire, rond, 44 px ; `aria-pressed` = texte plein.
 - **Outil** (`.top__tools button`, `.side__toggle`) : sans fond, 36 px, texte discret ; survol surface.
 - États communs : focus `--lx-focus` 2 px décalé de 2 px (3 px en Contraste élevé), désactivé à `--lx-opacity-disabled` (0,5) sans survol, occupé `aria-busy` (curseur d'attente, icône qui tourne `.is-spinning`).
 
 ### Choix
 - **Choix de version** (`.versions__switch`) : un Segment à côté de Jouer, `role=radiogroup`, logo et nom du launcher ou de la console ; absent s'il n'y a qu'une version. Sur une jaquette, les logos des launchers partagent la même pastille (`.card__plat`).
-- **Segment** (`.seg`) : 40 px, filet, rayon m, options à rayon `inner` ; option choisie `--lx-surface-2` (`aria-pressed` ou `role=radio` + `aria-checked`), entourée en Contraste élevé.
+- **Segment** (`.seg`) : 40 px, `--lx-control-bg`, rayon control, options à rayon `control-inner` ; option choisie `--lx-control-on` (`aria-pressed` ou `role=radio` + `aria-checked`), entourée en Contraste élevé.
 - **Titres en onglets** (`.screens`) : deux écrans proches sous une seule entrée de la barre latérale. Taille d'un titre de page, écran affiché en `--lx-text` souligné de 2 px d'accent, l'autre en `--lx-text-3`. Deux ou trois écrans, pas plus.
 - **Barre des launchers** (`.filter-row`) : un Segment d'une seule ligne ; ce qui ne tient pas va dans « + N », le choix en cours reste visible.
 - **Index A à Z** (`.letters`) : colonne de lettres de 11 px à droite de la grille, dans la marge ; lettre sans jeu à `--lx-opacity-disabled`.
 - **Tuile large** (`.owned`, « Pas installés ») : image 460/215 à `--lx-radius-s`, 208 px au moins, logos des launchers sur `--lx-art-badge` en haut à droite, pastille « Installer » (texte `--lx-art-deep` sur `--lx-on-art`) au survol et au focus seulement, titre puis launchers dessous. Toute la tuile est un seul bouton. Sans image, le titre prend sa place.
-- **Puce** (`.chip`) : 32 px, filet, rayon s ; cochée `--lx-accent-soft` et contour d'accent ; ambiance en texte d'accent ; `--add` en pointillés.
+- **Puce** (`.chip`) : 32 px, `--lx-control-bg`, rayon control ; cochée `--lx-accent-soft` et contour d'accent ; ambiance en texte d'accent sur `--lx-accent-soft`, sans contour ; `--add` en pointillés.
 - **Pastille de filtre** (`.pill`) : 32 px, × pour retirer.
 - **Liste déroulante** (`.pick`, `.bar__select`, `select`) : 40 px ; liste ouverte en `--lx-elev-2`, option cochée en texte d'accent. Un filtre actif prend `--lx-accent-soft` et un contour d'accent (`.is-on`), chevron fin de 7 px.
 - **Panneau de filtres** (`.fmenu`) : bouton de 40 px avec le nombre de filtres actifs en pastille d'accent, panneau de 680 px au plus en `--lx-surface`, rayon l, `--lx-elev-2`, une rangée de pastilles par critère, pied avec le nombre de jeux. Au-delà de deux listes de filtres côte à côte, utiliser ce panneau.
@@ -260,8 +266,8 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 - **Carte de thème** (`.tcard`, `ThemeGallery.tsx`) : `role=radio`, miniature de Ludex (`.tmini`) dessinée avec les vrais tokens du thème par `data-theme` et les jaquettes des jeux les plus joués ; choisie : contour du texte et coche.
 
 ### Champs
-- **Recherche** (`.search`) : 56 px, rayon l, filet qui passe à `--lx-focus` au focus.
-- **Champ sur place** (`.inline-input`) : 32 px, fond `--lx-bg`, rayon s ; Entrée valide, Échap annule et rend le focus.
+- **Recherche** (`.search`) : 56 px, en pilule, contour `--lx-focus` au focus.
+- **Champ sur place** (`.inline-input`) : 32 px, fond `--lx-bg`, filet, rayon control ; Entrée valide, Échap annule et rend le focus.
 - **Réglette** (`.slider`) : piste de 4 px remplie à l'accent jusqu'à `--slider-fill`, curseur de 16 px sur `--lx-text` ; curseur gris tant que rien n'est choisi.
 
 ### Cartes et jaquettes
@@ -272,7 +278,8 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 - **Téléchargement** (`.loads__item`) : carte basse, petite jaquette de 40 px, état et débit, barre de 4 px.
 
 ### Fiche
-- **Chiffre** (`.stat`) : libellé 12 px, valeur 14 px et précision à côté, barre de 3 px en bas quand il y a un but à atteindre (accent, `--lx-perfect` à 100 % des succès). Un chiffre qui a son onglet est un bouton : fond `--lx-surface-2` et chevron au survol.
+- **Chiffre** (`.stat`) : tuile `--lx-surface-2` à rayon s, 8 px entre deux ; libellé 12 px, valeur 14 px et précision à côté, barre de 3 px en bas quand il y a un but à atteindre (accent, `--lx-perfect` à 100 % des succès). Un chiffre qui a son onglet est un bouton : fond `--lx-control-hover` et chevron au survol.
+- **Onglets** (`.fiche__tab`) : pilules de 36 px sans fond, onglet affiché en `--lx-control-on`. Pas de ligne dessous.
 - Haut : launcher, logo ou titre, une ligne de méta, Jouer. Colonne de droite de 296 px : ce qu'on change souvent (statut, note, collections), courte, puis des volets repliés (`.fold`) pour le reste. Ce qui se lit (durée de vie, avis) va à gauche dans Aperçu, côte à côte (`.fiche__pair`), pour que les deux colonnes finissent à peu près à la même hauteur. Fenêtre de 901 à 1360 px : les onglets prennent toute la largeur, au-dessus des deux colonnes, pour qu'aucun ne soit caché.
 - **Volet** (`.fold__head`) : titre 14 px, chevron qui tourne, 36 px. **Action** (`.strip__tool`) : ligne de 36 px, icône et texte. Une icône sans texte est réservée à la barre du haut et aux gestes connus (favori, fermer).
 
@@ -283,7 +290,7 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 - Rail fixe : 224 px ouverte, 64 px repliée (Ctrl+B, état retenu dans `ludex.sidebar`). La largeur glisse en 220 ms par-dessus le contenu, la grille passe tout de suite à sa largeur finale ; les libellés s'effacent en 120 ms ; les icônes ne bougent pas (marge `--side-inset` calculée pour centrer l'icône dans le rail).
 - Entrée (`.side__item`) : 40 px, texte discret ; survol surface ; section en cours `--lx-surface-2` et icône en texte d'accent.
 - Repliée : titres de catégorie remplacés par un filet de même hauteur, icônes du pied empilées, info-bulle (`.side-tip`, `--lx-elev-1`) au survol et au focus avec le raccourci (`kbd`).
-- Pied (`.side__foot`) collant en bas, sur `--lx-bg`, une seule rangée : Paramètres, puis Mode canapé et Signaler un problème en icônes de 32 px (`.side__extra`). Quand la liste déborde, elle défile dessous.
+- Pied (`.side__foot`) collant en bas, sur `--lx-side`, une seule rangée : Paramètres, puis Mode canapé et Signaler un problème en icônes de 32 px (`.side__extra`). Quand la liste déborde, elle défile dessous.
 - Fenêtre de moins de 900 px : rail forcé ; Ctrl+B ou le bouton l'ouvre par-dessus le contenu (`.is-float`, `--lx-elev-2`), fermée par Échap, un clic ailleurs, un choix ou la sortie du focus.
 
 ### Paramètres
@@ -291,9 +298,9 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 
 ### Menus, toasts, états
 - **Menu contextuel** (`.cmenu`) : surface levée, filet, rayon m, `--lx-elev-2` ; entrées 32 px à rayon `inner`.
-- **Dialogue** (`.report`) : voile du fond à 72 %, boîte de 600 px au plus (960 px pour « Noter ») sur `--lx-surface`, filet, rayon l, `--lx-elev-3` ; titre 18 px et fermeture en haut, un seul bouton d'accent.
+- **Dialogue** (`.report`) : voile du fond à 72 %, boîte de 600 px au plus (960 px pour « Noter ») sur `--lx-surface`, filet, rayon l, `--lx-elev-3` ; titre 20 px et fermeture en haut, un seul bouton d'accent.
 - **Toast** (`.toast`) : surface levée, rayon m, `--lx-elev-2` ; action « Annuler » en texte d'accent.
-- **Vide** (`.empty`) : le chat de Ludex en 88 px, endormi (réveillé après une recherche sans résultat), qui se lève au survol, titre 22 px, texte doux, actions secondaires.
+- **Vide** (`.empty`) : le chat de Ludex en 88 px, endormi (réveillé après une recherche sans résultat), qui se lève au survol, titre 26 px, texte doux, actions secondaires.
 - **Chargement** (`.sk`) : reflet entre surface et surface levée, même forme que le contenu attendu.
 - **Erreur** (`.notice--error`) : texte `--lx-danger` et filet de danger à 40 %.
 
@@ -311,4 +318,5 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 - **Don't** déplacer un élément au survol, ni animer autre chose que `transform`, `opacity`, couleurs et largeur de la barre latérale.
 - **Don't** poser une barre de couleur sur un seul côté d'une boîte : fond teinté ou contour complet.
 - **Don't** utiliser l'accent pour le logo, ni l'ambiance du jeu ailleurs que sur le contour de sélection.
+- **Don't** entourer d'un trait un bouton ou une carte : son fond suffit. Un trait sert à séparer des lignes, à border ce qui flotte ou à marquer un choix.
 - **Don't** ajouter une troisième taille de rayon proche des autres : choisir dans l'échelle.

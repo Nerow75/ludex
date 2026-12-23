@@ -47,7 +47,7 @@ const colors = (): StoryColors => ({
   accentDeep: token("--lx-accent-deep", "#0E8F81"),
   onAccent: token("--lx-on-accent", "#0B0B0B"),
   body: token("--lx-font-body", "sans-serif"),
-  mono: token("--lx-font-mono", "monospace"),
+  mono: token("--lx-font-figure", "sans-serif"),
 });
 
 /** Dessine une page et renvoie les octets du PNG. */

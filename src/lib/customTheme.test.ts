@@ -207,7 +207,16 @@ describe("couleurs proposées", () => {
   it("applique les coins et la police des titres", () => {
     const d = deriveTheme("dark", { ...BASE_COLORS.dark, corners: "round", font: "bodoni" });
     expect(d.vars["--lx-radius-l"]).toBe(CORNER_RADII.round[3]);
+    expect(d.vars["--lx-radius-control"]).toBe(CORNER_RADII.round[4]);
+    expect(deriveTheme("dark", { ...BASE_COLORS.dark, corners: "standard" }).vars["--lx-radius-control"]).toBe("10px");
     expect(d.vars["--lx-font-title"]).toBe("var(--lx-font-bodoni)");
     expect(deriveTheme("dark", BASE_COLORS.dark).vars["--lx-font-title"]).toBe("var(--lx-font-body)");
+  });
+
+  it("garde le texte lisible sur un bouton survolé et sur un choix coché", () => {
+    for (const base of THEME_BASES) {
+      const d = deriveTheme(base, { ...BASE_COLORS[base], text: "#808080" });
+      for (const name of ["--lx-control-hover", "--lx-control-on"]) expect(contrast(d.vars["--lx-text"], d.vars[name]), `${base} ${name}`).toBeGreaterThanOrEqual(textTarget(base) - 0.05);
+    }
   });
 });
