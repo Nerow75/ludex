@@ -33,7 +33,7 @@ fn game(i: usize) -> Game {
             g.hero_url = Some(format!("https://cdn.cloudflare.steamstatic.com/steam/apps/{appid}/library_hero.jpg"));
             g.logo_url = Some(format!("https://cdn.cloudflare.steamstatic.com/steam/apps/{appid}/logo.png"));
             g.size_on_disk = Some(1_000_000_000 + i as u64);
-            g.set_launcher_playtime(i as u64 % 900, (i % 3 == 0).then(|| now() - i as u64 * 600));
+            g.set_launcher_playtime(i as u64 % 900, i.is_multiple_of(3).then(|| now() - i as u64 * 600));
             g
         }
         6 | 7 => {
@@ -103,7 +103,7 @@ fn caches(dir: &Path, games: &[Game]) {
     let repos: Map<String, Value> = CONSOLES
         .iter()
         .map(|s| {
-            let mut names: Vec<String> = (0..8000).map(|i| format!("{} ({})", title(i), if i % 2 == 0 { "USA" } else { "Europe" })).collect();
+            let mut names: Vec<String> = (0..8000).map(|i| format!("{} ({})", title(i), if i.is_multiple_of(2) { "USA" } else { "Europe" })).collect();
             names.sort_unstable();
             (systems::find(s).unwrap().repo.unwrap().to_string(), json!({ "checked": t, "names": names }))
         })

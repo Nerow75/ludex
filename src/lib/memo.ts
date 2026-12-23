@@ -1,4 +1,5 @@
 export const MEMO_LIMIT = 50_000;
+const FEW = 64;
 
 export function memo<T>(make: (text: string) => T, limit = MEMO_LIMIT): (text: string) => T {
   const known = new Map<string, T>();
@@ -13,6 +14,7 @@ export function memo<T>(make: (text: string) => T, limit = MEMO_LIMIT): (text: s
 }
 
 export function firstOf<T>(list: readonly T[], n: number, compare: (a: T, b: T) => number): T[] {
+  if (n >= Math.min(list.length, FEW)) return [...list].sort(compare).slice(0, n);
   const best: T[] = [];
   if (n <= 0) return best;
   for (const item of list) {
