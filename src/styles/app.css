@@ -1336,7 +1336,7 @@ kbd {
 .wish__actions { flex: none; display: flex; align-items: center; gap: var(--lx-space-2); margin-left: auto; }
 .wish__owned { flex: none; padding: var(--lx-space-1) var(--lx-space-3); border-radius: var(--lx-radius-inner); font-size: var(--lx-fs-xs); color: var(--lx-text-2); border: 1px solid var(--lx-border); background: none; }
 .wish__owned.is-link:hover { background: var(--lx-surface-2); color: var(--lx-text); }
-@container (max-width: 640px) {
+@container (max-width: 720px) {
   .wish--hit { flex-wrap: wrap; }
   .wish__img { width: 96px; }
   .wish__main { flex-basis: 100%; }

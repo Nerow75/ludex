@@ -754,7 +754,7 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, upd
               checked={info.watchPrices}
               onChange={(v) => toggle({ watchPrices: v }, () => setStoreWatch("prices", v))}
             />
-            {page === "accounts" && info.watchPrices && <div className="set__row set__row--stack"><GgDealsKey /></div>}
+            {page === "accounts" && info.watchPrices && <div className="set__row"><GgDealsKey /></div>}
           </section>
 
           {page === "accounts" && <AccountsPanel onToast={(title) => onToast({ title })} />}

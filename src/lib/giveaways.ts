@@ -2,7 +2,7 @@ import type { Gift, GiftShop } from "./api";
 import { freeDay } from "./freeGames";
 import { t } from "./i18n";
 
-export const GIFTS_SHOWN = 6;
+export const GIFTS_SHOWN = 4;
 
 const SHOPS: Record<Exclude<GiftShop, "drmfree">, string> = {
   steam: "Steam",
