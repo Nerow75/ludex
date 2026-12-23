@@ -1,9 +1,10 @@
 import { MOODS, STATUSES, type Game, type Mood, type Platform, type Status } from "./api";
 import { cleanTitle, formatAchievements, formatPlaytime, formatSize, relativeTime, releaseYear } from "./format";
 import { live, locale, t } from "./i18n";
+import { firstOf, memo } from "./memo";
 import { formatScore, matchesScore, SCORE_FILTERS, scoreOf, type ScoreFilter } from "./review";
 import { prepareQuery, searchRank } from "./search";
-import { onPlatform } from "./versions";
+import { onPlatform, versionPlatforms } from "./versions";
 
 export type Filter = "all" | "favorites" | "hidden" | Platform;
 export type Sort = "recent" | "playtime" | "title" | "size" | "year" | "achievements" | "lifespan" | "rating";
@@ -40,8 +41,9 @@ export function titleOrder(): Intl.Collator {
   }
   return c;
 }
+const sortTitle = memo(cleanTitle);
 /** Ordre des titres (sans ®/™, accents ni casse), partagé par la bibliothèque, « Pour toi », la recherche rapide, Progression. */
-export const byTitle = (a: Game, b: Game) => titleOrder().compare(cleanTitle(a.title), cleanTitle(b.title));
+export const byTitle = (a: Game, b: Game) => titleOrder().compare(sortTitle(a.title), sortTitle(b.title));
 
 /** Compare deux valeurs : celle qui manque (`null`) va toujours en fin de liste. */
 function known(a: number | null, b: number | null, desc: boolean): number {
@@ -154,16 +156,34 @@ export function countGames(games: Game[], filter: Filter, facets: Facets = NO_FA
   return n;
 }
 
+export function countFilters(games: readonly Game[], facets: Facets = NO_FACETS): Map<Filter, number> {
+  const counts = new Map<Filter, number>();
+  const add = (f: Filter) => counts.set(f, (counts.get(f) ?? 0) + 1);
+  for (const g of games) {
+    if (!matchesFacets(g, facets)) continue;
+    if (g.hidden) {
+      add("hidden");
+      continue;
+    }
+    add("all");
+    if (g.favorite) add("favorites");
+    versionPlatforms(g).forEach(add);
+  }
+  return counts;
+}
+
 /** Les derniers jeux joués, hors jeux masqués. */
 export const recentGames = (games: Game[], n: number) =>
-  games.filter((g) => !g.hidden && g.lastPlayed).sort(COMPARE.recent).slice(0, n);
+  firstOf(games.filter((g) => !g.hidden && g.lastPlayed), n, COMPARE.recent);
 
 /** Nombre de jeux (non masqués) par valeur, du plus fréquent au moins fréquent puis par nom. */
 function tally(games: Game[], values: (g: Game) => readonly string[]): { name: string; count: number }[] {
   const counts = new Map<string, number>();
   for (const g of games) {
     if (g.hidden) continue;
-    for (const v of new Set(values(g))) counts.set(v, (counts.get(v) ?? 0) + 1);
+    values(g).forEach((v, i, all) => {
+      if (all.indexOf(v) === i) counts.set(v, (counts.get(v) ?? 0) + 1);
+    });
   }
   return [...counts]
     .map(([name, count]) => ({ name, count }))

@@ -1,4 +1,5 @@
 import { PLATFORM_LABEL, PLATFORMS, type Collection, type Game, type Platform, type Review, type Status } from "./api";
+import { memo } from "./memo";
 import { sameReview } from "./review";
 import { titleRank, titleWords } from "./search";
 
@@ -25,20 +26,13 @@ interface Keys {
   base: string;
 }
 
-const keys = new Map<string, Keys>();
-
-function keysOf(title: string): Keys {
-  const known = keys.get(title);
-  if (known) return known;
+const keysOf = memo((title: string): Keys => {
   const words = titleWords(title);
   const bare = words.length > 1 && ARTICLES.has(words[0]) ? words.slice(1) : words;
   const full = bare.map((w, i) => (i > 0 ? NUMERALS[w] ?? w : w)).join(" ");
   const edition = EDITIONS.find((e) => full.endsWith(` ${e}`));
-  const made = { title: full, base: edition ? full.slice(0, -edition.length - 1) : full };
-  if (keys.size > 8000) keys.clear();
-  keys.set(title, made);
-  return made;
-}
+  return { title: full, base: edition ? full.slice(0, -edition.length - 1) : full };
+});
 
 export const titleKey = (title: string): string => keysOf(title).title;
 export const baseKey = (title: string): string => keysOf(title).base;
@@ -46,6 +40,8 @@ export const baseKey = (title: string): string => keysOf(title).base;
 export const versionsOf = (game: Game): readonly Game[] => game.versions ?? [game];
 export const hasVersion = (game: Game, id: string | null | undefined): boolean => versionsOf(game).some((v) => v.id === id);
 export const onPlatform = (game: Game, platform: Platform): boolean => versionsOf(game).some((v) => v.platform === platform);
+export const versionPlatforms = (game: Game): readonly Platform[] =>
+  game.versions ? [...new Set(game.versions.map((v) => v.platform))] : [game.platform];
 export const cardKey = (game: Game): string => versionsOf(game).reduce((min, v) => (v.id < min ? v.id : min), game.id);
 
 const slot = (g: Game) => `${g.platform}/${g.emulation?.system ?? ""}`;

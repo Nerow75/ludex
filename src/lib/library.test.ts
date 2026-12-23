@@ -1,6 +1,7 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { setLang } from "./i18n";
 import {
+  countFilters,
   countGames,
   achievementPercent,
   hasFacets,
@@ -184,7 +185,17 @@ describe("selectGames : filtre, facettes et recherche", () => {
   });
   it("recherche faite d'espaces : pas de recherche", () => {
     expect(selectGames(tous, "all", "title", "   ")).toHaveLength(3);
-  });  it("countGames compte les mêmes jeux que selectGames sans recherche", () => {
+  });
+  it("countFilters donne en une fois les mêmes comptes que countGames", () => {
+    const tous = [
+      jeu({ id: "1", platform: "steam", favorite: true }),
+      jeu({ id: "2", platform: "gog", hidden: true, favorite: true }),
+      jeu({ id: "3", platform: "epic", versions: [jeu({ id: "3", platform: "epic" }), jeu({ id: "4", platform: "steam" }), jeu({ id: "5", platform: "steam" })] }),
+    ];
+    const comptes = countFilters(tous);
+    for (const f of ["all", "favorites", "hidden", "steam", "epic", "gog", "ubisoft"] as const) expect(comptes.get(f) ?? 0).toBe(countGames(tous, f));
+  });
+  it("countGames compte les mêmes jeux que selectGames sans recherche", () => {
     const facettes = [NO_FACETS, { tag: "Sport", mood: null, genre: null, score: null }, { tag: "Football", mood: null, genre: null, score: null }];
     for (const f of ["all", "favorites", "hidden", "riot", "ea", "steam"] as const)
       for (const fa of facettes) expect(countGames(tous, f, fa)).toBe(selectGames(tous, f, "recent", "", fa).length);

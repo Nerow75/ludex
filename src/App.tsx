@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type SetStateAction } from "react";
 import {
   availableUpdate,
   addFoundGames,
@@ -109,7 +109,7 @@ import {
   rememberedFacets,
   rememberedText,
   selectGames,
-  countGames,
+  countFilters,
   SORT_LABEL,
   sortMeta,
   SORTS,
@@ -127,6 +127,7 @@ import { matchesRules, NO_RULES, rulesFromFilters, rulesSummary } from "./lib/sm
 import { LETTERS_MIN } from "./lib/libraryBar";
 import { gameMenu, type MenuAction, type Point } from "./lib/contextMenu";
 import { addToast } from "./lib/addGames";
+import { addPatch, applyPatches, PATCH_WAIT_MS, type Patches } from "./lib/patches";
 import { awaitingGames, libraryToast, nextScan, splitSources, welcomeReady } from "./lib/scan";
 import { ContextMenu } from "./components/ContextMenu";
 import { ficheNext, GameStrip, type FicheEdit } from "./components/GameStrip";
@@ -152,7 +153,7 @@ import {
   hiddenChanges,
   inverse,
   linkChanges,
-  onPlatform,
+  versionPlatforms,
   reviewChanges,
   playingCards,
   preferChanges,
@@ -238,7 +239,28 @@ const SIZE_ICON: Record<CoverSize, () => React.JSX.Element> = { small: GridSmall
 export default function App() {
   // Toute l'interface se redessine au changement de langue.
   useLang();
-  const [scan, setScan] = useState<ScanResult | null>(null);
+  const [scan, setScanNow] = useState<ScanResult | null>(null);
+  const waiting = useRef<Patches>(new Map());
+  const waitTimer = useRef<number | undefined>(undefined);
+  const applyWaiting = useCallback(() => {
+    window.clearTimeout(waitTimer.current);
+    waitTimer.current = undefined;
+    if (!waiting.current.size) return;
+    const patches = waiting.current;
+    waiting.current = new Map();
+    setScanNow((s) => {
+      const games = s && applyPatches(s.games, patches);
+      return !s || !games || games === s.games ? s : { ...s, games };
+    });
+  }, []);
+  const setScan = useCallback((next: SetStateAction<ScanResult | null>) => {
+    applyWaiting();
+    setScanNow(next);
+  }, [applyWaiting]);
+  const patchSoon = useCallback((id: string, patch: Partial<Game>) => {
+    addPatch(waiting.current, id, patch);
+    waitTimer.current ??= window.setTimeout(applyWaiting, PATCH_WAIT_MS);
+  }, [applyWaiting]);
   const [scanning, setScanning] = useState(false);
   const [scanError, setScanError] = useState<string | null>(null);
   const [selectedId, setSelectedId] = useState<string | null>(null);
@@ -641,9 +663,9 @@ export default function App() {
 
   // Jaquettes retrouvées en arrière-plan après le scan : elles remplacent la jaquette générée.
   useEffect(() => {
-    const unlisten = onGameArt(({ id, coverUrl, heroUrl, logoUrl, customArt }) => patchGame(id, { coverUrl, heroUrl, logoUrl, customArt }));
+    const unlisten = onGameArt(({ id, coverUrl, heroUrl, logoUrl, customArt }) => patchSoon(id, { coverUrl, heroUrl, logoUrl, customArt }));
     return () => void unlisten.then((stop) => stop()).catch(() => {});
-  }, [patchGame]);
+  }, [patchSoon]);
 
   // Rescan fait tout seul par Ludex (jeu installé ou désinstallé) : bibliothèque remplacée sans
   // spinner, toast seulement si des jeux sont apparus ou ont disparu.
@@ -685,33 +707,33 @@ export default function App() {
 
   // Fiches (genres, studio, sortie) reçues en arrière-plan après le scan.
   useEffect(() => {
-    const unlisten = onGameDetails(({ id, details }) => patchGame(id, { details }));
+    const unlisten = onGameDetails(({ id, details }) => patchSoon(id, { details }));
     return () => void unlisten.then((stop) => stop()).catch(() => {});
-  }, [patchGame]);
+  }, [patchSoon]);
 
   // Tailles mesurées par Ludex (jeux sans taille du launcher) : tri « Taille » et section Stockage.
   useEffect(() => {
-    const unlisten = onGameSize(({ id, sizeOnDisk }) => patchGame(id, { sizeOnDisk }));
+    const unlisten = onGameSize(({ id, sizeOnDisk }) => patchSoon(id, { sizeOnDisk }));
     return () => void unlisten.then((stop) => stop()).catch(() => {});
-  }, [patchGame]);
+  }, [patchSoon]);
 
   // Téléchargements et mises à jour Steam suivis en direct (manifeste relu, sans rescan ni spinner).
   useEffect(() => {
-    const unlisten = onGameInstall((e) => patchGame(e.id, installPatch(e)));
+    const unlisten = onGameInstall((e) => patchSoon(e.id, installPatch(e)));
     return () => void unlisten.then((stop) => stop()).catch(() => {});
-  }, [patchGame]);
+  }, [patchSoon]);
 
   // Durées de vie (HowLongToBeat) reçues en arrière-plan après le scan.
   useEffect(() => {
-    const unlisten = onGameHltb(({ id, hltb }) => patchGame(id, { hltb }));
+    const unlisten = onGameHltb(({ id, hltb }) => patchSoon(id, { hltb }));
     return () => void unlisten.then((stop) => stop()).catch(() => {});
-  }, [patchGame]);
+  }, [patchSoon]);
 
   // Succès GOG relus en arrière-plan (compte GOG connecté), ou retirés à la déconnexion.
   useEffect(() => {
-    const unlisten = onGameAchievements(({ id, achievements }) => patchGame(id, { achievements }));
+    const unlisten = onGameAchievements(({ id, achievements }) => patchSoon(id, { achievements }));
     return () => void unlisten.then((stop) => stop()).catch(() => {});
-  }, [patchGame]);
+  }, [patchSoon]);
 
   // Mise à jour de Ludex : toast à l'arrivée, puis bouton dans la barre du haut tant qu'elle attend.
   const [update, setUpdate] = useState<UpdateInfo | null>(null);
@@ -1598,7 +1620,8 @@ export default function App() {
   }, [announceText]);
   const meta = useCallback((g: Game) => sortMeta(g, sort), [sort]);
   // Comptes des pastilles mémorisés : refaits à chaque rendu (chaque flèche), ils coûtaient ~250 ms avec 3 000 jeux.
-  const counts = useMemo(() => new Map(FILTERS.map((f) => [f, countGames(scoped, f, facets)])), [scoped, facets]);
+  const counts = useMemo(() => countFilters(scoped, facets), [scoped, facets]);
+  const present = useMemo(() => new Set<Filter>(scoped.flatMap(versionPlatforms)), [scoped]);
   const count = (f: Filter) => counts.get(f) ?? 0;
   // Choix des listes Tag, Ambiance et Genre : jeux de la section et du filtre par launcher.
   const facetPool = useMemo(() => scoped.filter((g) => matchesFilter(g, activeFilter)), [scoped, activeFilter]);
@@ -1609,7 +1632,7 @@ export default function App() {
   // Un filtre par launcher qui a au moins un jeu (un launcher installé mais vide n'encombre pas la barre),
   // parmi ceux que la section propose.
   const filters = FILTERS.filter(
-    (f) => (view.filters?.(f) ?? true) && (f === "all" || f === "favorites" || f === "hidden" || f === activeFilter || PLATFORMS.some((p) => p === f && scoped.some((g) => onPlatform(g, p)))),
+    (f) => (view.filters?.(f) ?? true) && (f === "all" || f === "favorites" || f === "hidden" || f === activeFilter || present.has(f)),
   );
   const changeFilter = (f: Filter) => {
     setFilter(f);
