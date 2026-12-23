@@ -518,6 +518,30 @@ pub fn record_move(data: &mut UserData, game: &Game, from: &Path, to: &Path) {
     }
 }
 
+pub fn keep_folder_ids(data: &mut UserData, games: &[Game], before: &[PathBuf]) {
+    let after = data.settings.game_dirs.clone();
+    let mut changed: Vec<(String, String)> = Vec::new();
+    for game in games.iter().filter(|g| g.platform == Platform::Other && !g.manual) {
+        let Some(dir) = game.install_dir.as_deref().map(Path::new) else { continue };
+        let [old, new] = [before, &after].map(|roots| format!("other:{}", library::folders::folder_id_in(roots, dir)));
+        let from_folder = data.moved_ids.get(&old).unwrap_or(&old) == &game.id;
+        if old != new && from_folder {
+            changed.push((new, game.id.clone()));
+        }
+    }
+    changed.sort_by_key(|(_, id)| !data.knows(id));
+    let mut seen = HashSet::new();
+    for (new, id) in changed {
+        if !seen.insert(new.clone()) || (data.knows(&new) && !data.knows(&id)) {
+            continue;
+        }
+        data.moved_ids.retain(|k, v| v != &id && k != &new);
+        if new != id {
+            data.moved_ids.insert(new, id);
+        }
+    }
+}
+
 /// Après un scan : un jeu « Autres » trouvé au nouvel endroit reprend son id d'origine (et ses
 /// adresses d'images locales). Ignoré si un autre jeu porte déjà cet id.
 pub fn apply_moved(games: &mut [Game], moved: &BTreeMap<String, String>) {
@@ -1430,6 +1454,44 @@ mod tests {
         record_move(&mut data, &games[0], c, e);
         assert!(data.moved_ids.is_empty());
         assert_eq!(data.exes["other:e-jeux-frostpunk"], PathBuf::from(r"E:\Jeux\Frostpunk\bin\fp.exe"));
+    }
+
+    #[test]
+    fn choosing_or_leaving_a_folder_keeps_the_games_known_in_it() {
+        let root = library::folders::testing::tree("ids-dossier", &["Builds/MonJeu-1.0/MonJeu.exe", "Builds/MonJeu-1.1/MonJeu.exe", "Builds/Autre/Autre.exe"]);
+        let builds = root.join("Builds");
+        let roots = vec![builds.clone()];
+        let id_of = |roots: &[PathBuf], name: &str| library::folders::folder_id_in(roots, &builds.join(name));
+        let game = |roots: &[PathBuf], name: &str| other(&id_of(roots, name), &builds.join(name));
+        let (old, new) = (format!("other:{}", id_of(&[], "MonJeu-1.0")), format!("other:{}", id_of(&roots, "MonJeu-1.0")));
+        assert_ne!(old, new);
+
+        let mut data = UserData::default();
+        data.set_favorite(&old, true);
+        let known = [game(&[], "MonJeu-1.1"), game(&[], "MonJeu-1.0"), game(&[], "Autre")];
+        data.settings.game_dirs = roots.clone();
+        keep_folder_ids(&mut data, &known, &[]);
+        assert_eq!(data.moved_ids, BTreeMap::from([(new.clone(), old.clone())]), "la version qui a des données l'emporte");
+        let mut scanned = vec![game(&roots, "MonJeu-1.1"), game(&roots, "Autre")];
+        apply_moved(&mut scanned, &data.moved_ids);
+        assert_eq!(scanned[0].id, old);
+
+        data.settings.game_dirs.clear();
+        keep_folder_ids(&mut data, &scanned, &roots);
+        let mut scanned = vec![game(&[], "MonJeu-1.1")];
+        apply_moved(&mut scanned, &data.moved_ids);
+        assert_eq!(scanned[0].id, old, "dossier retiré, jeu encore connu de Windows");
+
+        let mut data = UserData::default();
+        data.set_favorite(&new, true);
+        data.settings.game_dirs = roots.clone();
+        keep_folder_ids(&mut data, &known, &[]);
+        assert!(data.moved_ids.is_empty(), "des données existent déjà sous le nouvel id");
+        data.favorites.clear();
+        let fixed = other("fivem", &builds.join("MonJeu-1.0"));
+        keep_folder_ids(&mut data, &[fixed], &[]);
+        assert!(data.moved_ids.is_empty(), "id fixe, sans lien avec le dossier");
+        let _ = fs::remove_dir_all(&root);
     }
 
     #[test]

@@ -9,8 +9,8 @@ export interface FolderRow {
   /** « Ajouté par toi », « Connu de RetroArch »… */
   origin: string;
   found: boolean;
-  /** Dossier choisi par l'utilisateur : il peut le retirer. */
-  removable: boolean;
+  /** Clé d'un dossier choisi par l'utilisateur, qu'il peut retirer ; `null` pour les autres. */
+  key: string | null;
 }
 
 /** « 6 émulateurs trouvés : Ryujinx, Eden, melonDS, mGBA, RetroArch » (noms sans doublon). */
@@ -25,19 +25,19 @@ export function emulatorSummary(info: EmulationInfo): string {
  * (scan en cours) est montré quand même. */
 export function folderRows(info: EmulationInfo): FolderRow[] {
   const tx = t.settings.emulation;
-  const key = (p: string) => p.replace(/[\\/]+$/, "").replace(/\//g, "\\").toLowerCase();
-  const mine = new Set(info.romDirs.map(key));
-  const rows: FolderRow[] = info.romDirs.map((path) => {
-    const seen = info.folders.find((f) => key(f.path) === key(path));
-    return { path, origin: tx.originUser, found: seen?.found ?? true, removable: true };
+  const same = (p: string) => p.replace(/[\\/]+$/, "").replace(/\//g, "\\").toLowerCase();
+  const mine = new Set(info.romDirs.map((d) => same(d.path)));
+  const rows: FolderRow[] = info.romDirs.map(({ key, path }) => {
+    const seen = info.folders.find((f) => same(f.path) === same(path));
+    return { path, origin: tx.originUser, found: seen?.found ?? true, key };
   });
   for (const f of info.folders) {
-    if (mine.has(key(f.path))) continue;
+    if (mine.has(same(f.path))) continue;
     const origin = f.origin === "emulator" && f.emulator ? tx.originEmulator(f.emulator) : f.origin === "user" ? tx.originUser : tx.originFolder;
-    rows.push({ path: f.path, origin, found: f.found, removable: false });
+    rows.push({ path: f.path, origin, found: f.found, key: null });
   }
   // Dossiers lus avant les absents (disque débranché, dossier d'un ancien réglage).
-  return rows.sort((a, b) => Number(b.removable) - Number(a.removable) || Number(b.found) - Number(a.found));
+  return rows.sort((a, b) => Number(b.key !== null) - Number(a.key !== null) || Number(b.found) - Number(a.found));
 }
 
 /** Consoles où choisir l'émulateur : au moins deux émulateurs installés, celles qui ont des jeux d'abord. */

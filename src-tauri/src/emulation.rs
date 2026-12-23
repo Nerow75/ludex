@@ -2,14 +2,13 @@
 //! émulateur par console. La source elle-même est dans `library/emulation/`.
 //!
 //! Le front n'envoie jamais de chemin à ouvrir ou à lire : un dossier s'ajoute par le sélecteur
-//! natif ouvert ici, se retire par son texte s'il est déjà dans la liste, et un choix
+//! natif ouvert ici, se retire par une clé tirée de son chemin, et un choix
 //! d'émulateur est un couple d'identifiants vérifié contre les tables de Ludex.
 
 use crate::library::emulation::{self, MAX_ROM_DIRS, Summary};
-use crate::library::ScanResult;
+use crate::library::{ScanResult, path_token};
 use crate::{AppState, blocking, lock, save_and_rescan, wait_scan};
 use serde::Serialize;
-use std::path::PathBuf;
 use tauri::{AppHandle, Manager};
 use tauri_plugin_dialog::DialogExt;
 
@@ -22,7 +21,13 @@ pub struct EmulationInfo {
     scanned: bool,
     #[serde(flatten)]
     summary: Summary,
-    rom_dirs: Vec<String>,
+    rom_dirs: Vec<RomDir>,
+}
+
+#[derive(Serialize)]
+pub struct RomDir {
+    key: String,
+    path: String,
 }
 
 /// Réponse d'un changement : réglages relus et bibliothèque rescannée.
@@ -34,7 +39,7 @@ pub struct EmulationUpdate {
 }
 
 fn info(state: &AppState) -> Result<EmulationInfo, String> {
-    let rom_dirs = lock(&state.data)?.settings.emulation.rom_dirs.iter().map(|d| d.display().to_string()).collect();
+    let rom_dirs = lock(&state.data)?.settings.emulation.rom_dirs.iter().map(|d| RomDir { key: path_token(d), path: d.display().to_string() }).collect();
     let summary = emulation::summary();
     Ok(EmulationInfo { scanned: summary.is_some(), summary: summary.unwrap_or_default(), rom_dirs })
 }
@@ -75,18 +80,16 @@ pub async fn add_rom_dir(app: AppHandle, window: tauri::WebviewWindow) -> Result
     .await
 }
 
-/// Retire un dossier choisi (texte reçu de `emulation_info`), puis rescanne.
+/// Retire un dossier choisi (clé reçue de `emulation_info`), puis rescanne.
 #[tauri::command]
-pub async fn remove_rom_dir(app: AppHandle, path: String) -> Result<EmulationUpdate, String> {
-    crate::collections::check_input(&path)?;
+pub async fn remove_rom_dir(app: AppHandle, key: String) -> Result<EmulationUpdate, String> {
     blocking(move || {
         let state = app.state::<AppState>();
-        let key = emulation::path_key(&PathBuf::from(&path));
-        if !lock(&state.data)?.settings.emulation.rom_dirs.iter().any(|d| emulation::path_key(d) == key) {
+        if !lock(&state.data)?.settings.emulation.rom_dirs.iter().any(|d| path_token(d) == key) {
             return Err(tr!("Dossier introuvable dans la liste.", "Folder not found in the list."));
         }
         let scanning = wait_scan(&state);
-        let ((), scan) = save_and_rescan(&app, &state, scanning, |data| data.settings.emulation.rom_dirs.retain(|d| emulation::path_key(d) != key))?;
+        let ((), scan) = save_and_rescan(&app, &state, scanning, |data| data.settings.emulation.rom_dirs.retain(|d| path_token(d) != key))?;
         Ok(EmulationUpdate { info: info(&state)?, scan })
     })
     .await

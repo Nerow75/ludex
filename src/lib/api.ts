@@ -245,6 +245,7 @@ export const onGamesDropped = (handler: (report: AddReport) => void): Promise<Un
 export const onDropHover = (handler: (over: boolean) => void): Promise<UnlistenFn> => listen<boolean>("drop-hover", (e) => handler(e.payload));
 
 export interface GameFolder {
+  key: string;
   path: string;
   chosen: boolean;
   found: boolean;
@@ -255,7 +256,7 @@ export interface FoldersUpdate {
 }
 export const gameFolders = () => invoke<GameFolder[]>("game_folders");
 export const addGameFolder = () => invoke<FoldersUpdate | null>("add_game_folder");
-export const removeGameFolder = (path: string) => invoke<FoldersUpdate>("remove_game_folder", { path });
+export const removeGameFolder = (key: string) => invoke<FoldersUpdate>("remove_game_folder", { key });
 
 export interface FoundGame {
   key: string;
@@ -1784,8 +1785,8 @@ export interface EmulationInfo {
   systems: EmuSystem[];
   /** Dossiers parcourus : choisis (`user`), déclarés par un émulateur, ou trouvés d'après leur nom. */
   folders: { path: string; origin: "user" | "emulator" | "folder"; emulator: string | null; found: boolean }[];
-  /** Dossiers choisis dans les Paramètres (texte seulement). */
-  romDirs: string[];
+  /** Dossiers choisis dans les Paramètres : clé à renvoyer pour en retirer un, chemin à montrer. */
+  romDirs: { key: string; path: string }[];
 }
 export interface EmuSystem {
   id: string;
@@ -1803,7 +1804,7 @@ export interface EmulationUpdate {
 export const emulationInfo = () => invoke<EmulationInfo>("emulation_info");
 /** Sélecteur de dossier côté Rust ; `null` si annulé. */
 export const addRomDir = () => invoke<EmulationUpdate | null>("add_rom_dir");
-export const removeRomDir = (path: string) => invoke<EmulationUpdate>("remove_rom_dir", { path });
+export const removeRomDir = (key: string) => invoke<EmulationUpdate>("remove_rom_dir", { key });
 export const setEmulatorChoice = (system: string, emulator: string | null) => invoke<EmulationUpdate>("set_emulator_choice", { system, emulator });
 
 export interface CardOptions {

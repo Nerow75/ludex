@@ -1,7 +1,9 @@
+use crate::game_move::keep_folder_ids;
 use crate::library::finder::{self, Suggestion};
 use crate::library::folders;
 use crate::library::versions::{self, Build};
 use crate::library::{self, lnk, manual, Game, Platform, ScanResult};
+use crate::store::UserData;
 use crate::{AppState, LibraryUpdate, MAIN_WINDOW, blocking, check_unused, find_game, launch_args, lock, save_and_rescan, updated, wait_scan};
 use serde::Serialize;
 use std::path::{Path, PathBuf};
@@ -115,8 +117,9 @@ fn add_items(app: &AppHandle, items: Vec<(String, Result<Item, String>)>) -> Res
         return Ok(AddReport { added: Vec::new(), folders: Vec::new(), refused, scan: None });
     }
     let names = dirs.iter().map(|d| short_name(d)).collect();
+    let games = lock(&state.games)?.clone();
     let (ids, scan) = save_and_rescan(app, &state, scanning, |data| {
-        data.settings.game_dirs.extend(dirs);
+        change_folders(data, &games, |list| list.extend(dirs));
         programs
             .into_iter()
             .map(|(exe, args, title)| {
@@ -130,6 +133,12 @@ fn add_items(app: &AppHandle, items: Vec<(String, Result<Item, String>)>) -> Res
     })?;
     let added = ids.into_iter().filter_map(|id| scan.games.iter().find(|g| g.id == id).map(|g| AddedGame { id, title: g.title.clone() })).collect();
     Ok(AddReport { added, folders: names, refused, scan: Some(scan) })
+}
+
+fn change_folders(data: &mut UserData, games: &[Game], edit: impl FnOnce(&mut Vec<PathBuf>)) {
+    let before = data.settings.game_dirs.clone();
+    edit(&mut data.settings.game_dirs);
+    keep_folder_ids(data, games, &before);
 }
 
 fn read_paths(paths: &[PathBuf]) -> Vec<(String, Result<Item, String>)> {
@@ -186,6 +195,7 @@ pub fn on_drag<R: Runtime>(window: &tauri::Window<R>, app: &AppHandle, event: &D
 #[derive(Serialize)]
 #[serde(rename_all = "camelCase")]
 pub struct GameFolder {
+    key: String,
     path: String,
     chosen: bool,
     found: bool,
@@ -200,7 +210,7 @@ pub struct FoldersUpdate {
 
 fn folder_list(state: &AppState) -> Result<Vec<GameFolder>, String> {
     let chosen = lock(&state.data)?.settings.game_dirs.clone();
-    let row = |dir: PathBuf, chosen: bool| GameFolder { path: dir.display().to_string(), chosen, found: dir.is_dir() };
+    let row = |dir: PathBuf, chosen: bool| GameFolder { key: library::path_token(&dir), path: dir.display().to_string(), chosen, found: dir.is_dir() };
     Ok(chosen.into_iter().map(|d| row(d, true)).chain(library::automatic_folders().into_iter().map(|d| row(d, false))).collect())
 }
 
@@ -223,23 +233,24 @@ pub async fn add_game_folder(app: AppHandle, window: tauri::WebviewWindow) -> Re
         let Some(picked) = picked else { return Ok(None) };
         let dir = folders::check(&picked, &lock(&state.data)?.settings.game_dirs.clone(), &library::automatic_folders())?;
         let scanning = wait_scan(&state);
-        let ((), scan) = save_and_rescan(&app, &state, scanning, |data| data.settings.game_dirs.push(dir))?;
+        let games = lock(&state.games)?.clone();
+        let ((), scan) = save_and_rescan(&app, &state, scanning, |data| change_folders(data, &games, |list| list.push(dir)))?;
         Ok(Some(FoldersUpdate { folders: folder_list(&state)?, scan }))
     })
     .await
 }
 
 #[tauri::command]
-pub async fn remove_game_folder(app: AppHandle, path: String) -> Result<FoldersUpdate, String> {
-    crate::collections::check_input(&path)?;
+pub async fn remove_game_folder(app: AppHandle, key: String) -> Result<FoldersUpdate, String> {
     blocking(move || {
         let state = app.state::<AppState>();
-        let same = |d: &PathBuf| library::dir_key(&d.to_string_lossy()) == library::dir_key(&path);
+        let same = |d: &PathBuf| library::path_token(d) == key;
         if !lock(&state.data)?.settings.game_dirs.iter().any(same) {
             return Err(tr!("Dossier introuvable dans la liste.", "Folder not found in the list."));
         }
         let scanning = wait_scan(&state);
-        let ((), scan) = save_and_rescan(&app, &state, scanning, |data| data.settings.game_dirs.retain(|d| !same(d)))?;
+        let games = lock(&state.games)?.clone();
+        let ((), scan) = save_and_rescan(&app, &state, scanning, |data| change_folders(data, &games, |list| list.retain(|d| !same(d))))?;
         Ok(FoldersUpdate { folders: folder_list(&state)?, scan })
     })
     .await

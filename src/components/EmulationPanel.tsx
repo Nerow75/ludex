@@ -64,14 +64,14 @@ export function EmulationPanel({ scan, onScan, onToast }: { scan: ScanResult | n
             <span className="path" title={f.path}>{f.path}</span>
             <small>{f.found ? f.origin : `${f.origin}, ${tx.missing}`}</small>
           </span>
-          {f.removable && (
+          {f.key !== null && (
             <button
               type="button"
               className="btn-ghost set__small"
               data-nav
               disabled={busy}
               aria-label={tx.removeLabel(f.path)}
-              onClick={() => run(() => removeRomDir(f.path), tx.removed)}
+              onClick={() => run(() => removeRomDir(f.key!), tx.removed)}
             >
               {tx.remove}
             </button>

@@ -14,7 +14,7 @@ impl Build {
 }
 
 pub fn exe_key(exe: &std::path::Path) -> String {
-    format!("{:016x}", crate::images::fnv(&super::dir_key(&exe.to_string_lossy())))
+    super::path_token(exe)
 }
 
 #[derive(Clone, Debug, Default, PartialEq, Eq, PartialOrd, Ord)]

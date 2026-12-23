@@ -58,7 +58,7 @@ export function GameFoldersPanel({ scan, onScan, onToast, onMore }: Props) {
               data-nav
               disabled={busy}
               aria-label={tx.removeLabel(f.path)}
-              onClick={() => run(() => removeGameFolder(f.path), { title: tx.removed, detail: tx.removedDetail })}
+              onClick={() => run(() => removeGameFolder(f.key), { title: tx.removed, detail: tx.removedDetail })}
             >
               {tx.remove}
             </button>

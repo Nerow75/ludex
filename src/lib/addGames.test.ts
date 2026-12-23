@@ -37,9 +37,9 @@ describe("ajout de jeux", () => {
 
 describe("dossiers de jeux", () => {
   it("distingue les dossiers choisis, lus d'office et absents", () => {
-    expect(folderOrigin({ path: "D:\\Builds", chosen: true, found: true })).toBe("Ajouté par toi");
-    expect(folderOrigin({ path: "E:\\Jeux", chosen: false, found: true })).toBe("Lu d'office");
-    expect(folderOrigin({ path: "Z:\\Builds", chosen: true, found: false })).toBe("Ajouté par toi, introuvable");
+    expect(folderOrigin({ key: "a1", path: "D:\\Builds", chosen: true, found: true })).toBe("Ajouté par toi");
+    expect(folderOrigin({ key: "a1", path: "E:\\Jeux", chosen: false, found: true })).toBe("Lu d'office");
+    expect(folderOrigin({ key: "a1", path: "Z:\\Builds", chosen: true, found: false })).toBe("Ajouté par toi, introuvable");
   });
 });
 

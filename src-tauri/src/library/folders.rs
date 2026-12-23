@@ -146,13 +146,17 @@ pub fn content(root: &Path) -> Content {
     out
 }
 
-fn is_library(dir: &Path) -> bool {
+fn is_library(dir: &Path, roots: &[PathBuf]) -> bool {
     let wanted = key(dir);
-    chosen().iter().any(|root| key(root) == wanted || (is_inside(&wanted, &key(root)) && dir.parent().is_some_and(|p| key(p) == key(root)) && is_category(dir)))
+    roots.iter().any(|root| key(root) == wanted || (is_inside(&wanted, &key(root)) && dir.parent().is_some_and(|p| key(p) == key(root)) && is_category(dir)))
 }
 
 pub fn folder_id(path: &Path) -> String {
-    let Some(parent) = path.parent().filter(|p| is_library(p)) else { return local::path_id(path) };
+    folder_id_in(&chosen(), path)
+}
+
+pub fn folder_id_in(roots: &[PathBuf], path: &Path) -> String {
+    let Some(parent) = path.parent().filter(|p| is_library(p, roots)) else { return local::path_id(path) };
     versioned_id(parent, path)
 }
 

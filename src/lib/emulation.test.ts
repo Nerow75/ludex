@@ -24,7 +24,7 @@ const infos = (champs: Partial<EmulationInfo> = {}): EmulationInfo => ({
     { path: "E:\\Jeux Switch", origin: "folder", emulator: null, found: true },
     { path: "D:\\ROMs\\GBA", origin: "user", emulator: null, found: true },
   ],
-  romDirs: ["D:\\ROMs\\GBA", "F:\\Retro"],
+  romDirs: [{ key: "a1", path: "D:\\ROMs\\GBA" }, { key: "b2", path: "F:\\Retro" }],
   ...champs,
 });
 
@@ -39,16 +39,16 @@ describe("émulation", () => {
 
   it("montre les dossiers choisis d'abord, puis les lus, puis les absents", () => {
     const rows = folderRows(infos());
-    expect(rows.map((r) => [r.path, r.origin, r.found, r.removable])).toEqual([
-      ["D:\\ROMs\\GBA", "Ajouté par toi", true, true],
+    expect(rows.map((r) => [r.path, r.origin, r.found, r.key])).toEqual([
+      ["D:\\ROMs\\GBA", "Ajouté par toi", true, "a1"],
       // Choisi, pas encore lu par un scan : montré quand même.
-      ["F:\\Retro", "Ajouté par toi", true, true],
-      ["E:\\Jeux\\EmuSwitch\\games", "Connu de Ryujinx", true, false],
-      ["E:\\Jeux Switch", "Nommé d'après une console", true, false],
-      ["Z:\\ROMs", "Connu de RetroArch", false, false],
+      ["F:\\Retro", "Ajouté par toi", true, "b2"],
+      ["E:\\Jeux\\EmuSwitch\\games", "Connu de Ryujinx", true, null],
+      ["E:\\Jeux Switch", "Nommé d'après une console", true, null],
+      ["Z:\\ROMs", "Connu de RetroArch", false, null],
     ]);
     // Même dossier écrit autrement (casse, barre finale, `/`) : une seule ligne.
-    const autre = folderRows(infos({ romDirs: ["d:/roms/gba/"] }));
+    const autre = folderRows(infos({ romDirs: [{ key: "a1", path: "d:/roms/gba/" }] }));
     expect(autre.filter((r) => r.path.toLowerCase().includes("gba"))).toHaveLength(1);
     setLang("en");
     expect(folderRows(infos())[2].origin).toBe("Known to Ryujinx");

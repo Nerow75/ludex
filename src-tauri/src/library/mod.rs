@@ -52,7 +52,7 @@ mod wegame;
 mod xbox;
 
 use serde::{Deserialize, Serialize};
-use std::path::PathBuf;
+use std::path::{Path, PathBuf};
 
 #[derive(Clone, Copy, Debug, Serialize, Deserialize, PartialEq, Eq)]
 #[serde(rename_all = "lowercase")]
@@ -1005,6 +1005,10 @@ fn is_inside(dir: &str, parent: &str) -> bool {
 /// Clé de comparaison d'un dossier : casse et séparateurs ignorés.
 pub(crate) fn dir_key(dir: &str) -> String {
     dir.replace('/', "\\").trim_end_matches('\\').to_lowercase()
+}
+
+pub(crate) fn path_token(path: &Path) -> String {
+    format!("{:016x}", crate::images::fnv(&dir_key(&path.to_string_lossy())))
 }
 
 /// Valeur d'un attribut dans la première balise `<element …>` d'un XML simple
