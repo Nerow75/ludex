@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { lastSessions, PLATFORM_LABEL, type PastSession } from "../lib/api";
 import { formatDate } from "../lib/format";
-import { historyGroups } from "../lib/history";
+import { firstGames, historyGroups } from "../lib/history";
 import { t, useLang } from "../lib/i18n";
 import { recentGames } from "../lib/library";
 import type { SectionContext } from "../lib/sections";
@@ -11,6 +11,7 @@ import { lastSessionText } from "./GameStrip";
 import { PlayIcon } from "./Icons";
 import { ScreenTabs } from "./ScreenTabs";
 import { EmptyState } from "./States";
+import { useGrowing } from "./useGrowing";
 
 /**
  * Section « Historique » : les jeux lancés, du plus récent au plus ancien (date du launcher ou de
@@ -22,6 +23,8 @@ export function HistoryList({ games, playing, openGame, play, screens }: Section
   // Libellés des périodes (« Aujourd'hui ») relus au changement de langue.
   // eslint-disable-next-line react-hooks/exhaustive-deps
   const groups = useMemo(() => historyGroups(list), [list, language]);
+  const { shown, more } = useGrowing(list.length);
+  const visible = useMemo(() => firstGames(groups, shown), [groups, shown]);
   const [sessions, setSessions] = useState<ReadonlyMap<string, PastSession>>(() => new Map());
 
   // Relu à l'ouverture et quand une partie commence ou se termine.
@@ -52,11 +55,11 @@ export function HistoryList({ games, playing, openGame, play, screens }: Section
       </div>
       {/* Par période, en grille qui suit la largeur ; flèches à l'écran (`data-nav-2d`). */}
       <div className="hist-groups" data-nav-2d>
-        {groups.map((group) => (
+        {visible.map(({ group, games: part }) => (
           <section key={group.label} className="hist-group" aria-label={group.label}>
             <h3 className="hist-group__h">{group.label}<span><span className="sr-only">, </span>{group.games.length}</span></h3>
             <ol className="hist">
-              {group.games.map((g) => {
+              {part.map((g) => {
                 const live = playing.has(g.id);
                 const last = lastSessionText(g, sessions.get(g.id) ?? null);
                 return (
@@ -84,6 +87,7 @@ export function HistoryList({ games, playing, openGame, play, screens }: Section
           </section>
         ))}
       </div>
+      <div ref={more} aria-hidden="true" />
     </section>
   );
 }
