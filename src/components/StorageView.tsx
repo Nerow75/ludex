@@ -2,10 +2,12 @@ import { Fragment, useEffect, useMemo, useState, type ReactNode } from "react";
 import { PLATFORM_LABEL, storageReport, type DiskUsage, type Game, type StorageReport, type UninstallCandidate } from "../lib/api";
 import { formatDate, formatSize, relativeTime } from "../lib/format";
 import { t } from "../lib/i18n";
+import { byTitle } from "../lib/library";
 import type { SectionContext } from "../lib/sections";
 import { Cover } from "./Cover";
 import { LauncherIcon } from "./LauncherIcon";
 import { EmptyState } from "./States";
+import { useGrowing } from "./useGrowing";
 import { FootprintPanel } from "./FootprintPanel";
 import { MoveJobView, MovePanel, useMoveJob } from "./MovePanel";
 import { moveActive } from "../lib/gameMove";
@@ -19,16 +21,17 @@ const share = (part: number, total: number) => (total > 0 ? Math.min(100, Math.m
  */
 function DiskGames({ disk, byId, openGame }: { disk: DiskUsage; byId: Map<string, Game>; openGame: (game: Game) => void }) {
   const [open, setOpen] = useState<string | null>(null);
-  const list = disk.ids
-    .flatMap((id) => (byId.has(id) ? [byId.get(id) as Game] : []))
-    .sort((a, b) => (b.sizeOnDisk ?? 0) - (a.sizeOnDisk ?? 0) || a.title.localeCompare(b.title));
+  const [unfolded, setUnfolded] = useState(false);
+  const list = useMemo(() => disk.ids.flatMap((id) => byId.get(id) ?? []), [disk, byId]);
+  const sorted = useMemo(() => (unfolded ? [...list].sort((a, b) => (b.sizeOnDisk ?? 0) - (a.sizeOnDisk ?? 0) || byTitle(a, b)) : []), [list, unfolded]);
+  const { shown, more } = useGrowing(sorted.length);
   if (list.length === 0) return null;
   const m = t.fiche.move;
   return (
-    <details className="disk__list">
+    <details className="disk__list" onToggle={(e) => setUnfolded(e.currentTarget.open)}>
       <summary data-nav>{m.diskGames(list.length)}</summary>
       <ol className="hist store">
-        {list.map((g) => (
+        {sorted.slice(0, shown).map((g) => (
           <Fragment key={g.id}>
             <li className="hist__item store__item">
               <button type="button" className="hist__row store__row" data-nav onClick={() => openGame(g)}>
@@ -61,6 +64,7 @@ function DiskGames({ disk, byId, openGame }: { disk: DiskUsage; byId: Map<string
           </Fragment>
         ))}
       </ol>
+      <div ref={more} aria-hidden="true" />
     </details>
   );
 }
@@ -155,6 +159,7 @@ export function StorageView({ games, openGame }: SectionContext) {
     out.splice(Math.min(open.index, out.length), 0, [open.c, open.g] as const);
     return out;
   }, [list, open]);
+  const { shown, more } = useGrowing(rows.length);
   const toggle = (c: UninstallCandidate, g: Game, index: number, kind: "uninstall" | "move") =>
     setOpen((o) => (o?.c.id === c.id && o.kind === kind ? null : { c, g, index, kind }));
   // Déplacement en cours ou fini : bandeau en haut, sauf si son panneau est déjà ouvert plus bas.
@@ -197,7 +202,7 @@ export function StorageView({ games, openGame }: SectionContext) {
         <>
           <p className="storage__intro">{st.intro}</p>
           <ol className="hist store">
-            {rows.map(([c, g], index) => (
+            {rows.slice(0, shown).map(([c, g], index) => (
               <Fragment key={c.id}>
               <li className={`hist__item store__item${byId.has(c.id) ? " store__item--two" : ""}`}>
                 <button
@@ -256,6 +261,7 @@ export function StorageView({ games, openGame }: SectionContext) {
               </Fragment>
             ))}
           </ol>
+          <div ref={more} aria-hidden="true" />
         </>
       )}
     </section>

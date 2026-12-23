@@ -40,3 +40,14 @@ export function historyGroups(games: readonly Game[], now = Date.now()): History
   }
   return groups;
 }
+
+export function firstGames(groups: readonly HistoryGroup[], count: number): { group: HistoryGroup; games: readonly Game[] }[] {
+  const parts: { group: HistoryGroup; games: readonly Game[] }[] = [];
+  let left = count;
+  for (const group of groups) {
+    if (left <= 0) break;
+    parts.push({ group, games: group.games.length <= left ? group.games : group.games.slice(0, left) });
+    left -= group.games.length;
+  }
+  return parts;
+}

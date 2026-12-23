@@ -5,6 +5,7 @@ import { t } from "../lib/i18n";
 import type { SectionContext } from "../lib/sections";
 import { Cover } from "./Cover";
 import { EmptyState } from "./States";
+import { useGrowing } from "./useGrowing";
 
 /** Événement envoyé par la manette (LT/RT) à l'élément qui a le focus : `detail` = -1 ou 1. */
 export const SHIFT_EVENT = "ludex-shift";
@@ -29,6 +30,7 @@ export function ProgressBoard({ games, playing, openGame, play, setStatus }: Sec
     return by;
   }, [games]);
   const total = [...columns.values()].reduce((n, list) => n + list.length, 0);
+  const { shown, more, showAtLeast } = useGrowing(Math.max(...[...columns.values()].map((list) => list.length)), 60);
 
   // Le focus suit le jeu dans sa nouvelle colonne (l'ancien bouton disparaît au changement).
   const follow = useRef<string | null>(null);
@@ -36,9 +38,11 @@ export function ProgressBoard({ games, playing, openGame, play, setStatus }: Sec
   useEffect(() => {
     const id = follow.current;
     if (!id) return;
+    const at = Math.max(...[...columns.values()].map((list) => list.findIndex((g) => g.id === id)));
+    if (at >= shown) return showAtLeast(at + 1);
     follow.current = null;
     root.current?.querySelector<HTMLElement>(`[data-progress="${CSS.escape(id)}"]`)?.focus();
-  }, [games]);
+  }, [columns, shown, showAtLeast]);
 
   const move = (game: Game, delta: number) => {
     if (!game.status) return;
@@ -102,7 +106,7 @@ export function ProgressBoard({ games, playing, openGame, play, setStatus }: Sec
                 <p className="board__empty">{text.noGame}</p>
               ) : (
                 <ul>
-                  {list.map((g) => (
+                  {list.slice(0, shown).map((g) => (
                     <li key={g.id}>
                       <button
                         type="button"
@@ -129,6 +133,7 @@ export function ProgressBoard({ games, playing, openGame, play, setStatus }: Sec
           );
         })}
       </div>
+      <div ref={more} aria-hidden="true" />
     </section>
   );
 }

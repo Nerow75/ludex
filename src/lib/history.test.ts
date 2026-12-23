@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { setLang } from "./i18n";
-import { historyGroups } from "./history";
+import { firstGames, historyGroups } from "./history";
 import { jeu, JOUR, maintenant } from "../test/jeu";
 
 beforeEach(() => {
@@ -55,5 +55,21 @@ describe("historyGroups en anglais", () => {
       jeu({ title: "F", lastPlayed: ilYa(730 * JOUR) }),
     ];
     expect(resume(games).map(([label]) => label)).toEqual(["Today", "Yesterday", "Last 7 days", "Last 30 days", "Last 12 months", "Older"]);
+  });
+});
+
+describe("firstGames", () => {
+  const groups = [
+    { label: "Aujourd'hui", games: [jeu({ id: "a" }), jeu({ id: "b" })] },
+    { label: "Hier", games: [jeu({ id: "c" }), jeu({ id: "d" }), jeu({ id: "e" })] },
+  ];
+  const ids = (count: number) => firstGames(groups, count).map((p) => p.games.map((g) => g.id).join(""));
+
+  it("coupe la liste au nombre demandé, sans période vide", () => {
+    expect([ids(1), ids(2), ids(4), ids(9)]).toEqual([["a"], ["ab"], ["ab", "cd"], ["ab", "cde"]]);
+  });
+
+  it("garde la période entière pour son nombre de jeux", () => {
+    expect(firstGames(groups, 3)[1].group.games).toHaveLength(3);
   });
 });
