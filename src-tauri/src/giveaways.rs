@@ -463,7 +463,7 @@ fn announce(app: &AppHandle, state: &State) {
         return;
     }
     if let Ok(mut pending) = lock(&state.pending) {
-        *pending = gifts.into_iter().map(|g| Fresh { title: g.title, shop: g.shop }).collect();
+        pending.extend(gifts.into_iter().map(|g| Fresh { title: g.title, shop: g.shop }));
     }
     flush(app);
 }
