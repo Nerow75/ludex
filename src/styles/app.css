@@ -1837,11 +1837,13 @@ button.jgame__head:hover, button.jgame__head:focus-visible { background: var(--l
 }
 .couch__row h2 em { font-style: normal; font-size: .7em; font-family: var(--lx-font-mono); color: var(--lx-text-3); }
 .couch__list {
-  position: relative; list-style: none; margin: 0; display: flex; gap: clamp(12px, 1.1vw, 28px);
+  --couch-gap: clamp(12px, 1.1vw, 28px);
+  position: relative; list-style: none; margin: 0; display: flex; gap: var(--couch-gap);
   /* Place pour le contour du focus, en haut et en bas. */
   padding: var(--lx-space-3) var(--couch-gutter); overflow-x: auto; scrollbar-width: none;
 }
 .couch__list li { flex: none; }
+.couch__space { width: calc(var(--couch-missing) * (var(--couch-cover) + var(--couch-gap)) - var(--couch-gap)); }
 .couch__card {
   position: relative; display: block; width: var(--couch-cover); padding: 0; border: 0; background: none;
   border-radius: var(--lx-radius-l); outline: 4px solid transparent; outline-offset: 4px;
