@@ -1,9 +1,11 @@
 import { useEffect, useRef, useState, type FocusEvent, type PointerEvent as ReactPointerEvent } from "react";
-import { MAX_COLLECTION_NAME } from "../lib/api";
+import { MAX_COLLECTION_NAME, type Profile } from "../lib/api";
 import { t } from "../lib/i18n";
 import { ACTIVITY_GROUP, groupOpen, MEMORIES_GROUP, MINE_GROUP, OPEN_GROUPS_DEFAULT, sideGroups, STEAM_GROUP, TOOLS_GROUP, type Section } from "../lib/sections";
 import { ChevronRightIcon, PlusIcon, ReportIcon, SidebarIcon, SparkIcon, SlidersIcon, TvIcon } from "./Icons";
 import { InlineInput } from "./InlineInput";
+import { Avatar } from "./ProfileForm";
+import { hasProfile } from "../lib/profile";
 
 export const SIDEBAR_NARROW = "(max-width: 900px)";
 
@@ -22,6 +24,8 @@ interface Props {
   onSettings: () => void;
   onReport: () => void;
   onCouch: () => void;
+  profile: Profile;
+  onProfile: () => void;
 }
 
 interface Tip {
@@ -76,7 +80,7 @@ export function useNarrowWindow(): boolean {
   return narrow;
 }
 
-export function Sidebar({ sections, active, onSelect, collapsed, floating, onToggle, onFloatClose, onCreateCollection, onCreateSmart, settingsActive, onSettings, onReport, onCouch }: Props) {
+export function Sidebar({ sections, active, onSelect, collapsed, floating, onToggle, onFloatClose, onCreateCollection, onCreateSmart, settingsActive, onSettings, onReport, onCouch, profile, onProfile }: Props) {
   const [creating, setCreating] = useState(false);
   const [opened, setOpened] = useState(readOpenGroups);
   const [tip, setTip] = useState<Tip | null>(null);
@@ -157,6 +161,7 @@ export function Sidebar({ sections, active, onSelect, collapsed, floating, onTog
       </li>
     );
   };
+  const me = profile.name || (hasProfile(profile) ? t.welcome.profile.edit : t.welcome.profile.create);
   const fixed = sections.filter((s) => !s.group);
   const toggleLabel = rail ? side.expand : side.collapse;
 
@@ -189,6 +194,10 @@ export function Sidebar({ sections, active, onSelect, collapsed, floating, onTog
             <SidebarIcon />
           </button>
         </div>
+        <button type="button" className="side__item side__me" data-group="profile" data-tip={me} aria-label={profile.name ? `${t.welcome.profile.edit}, ${profile.name}` : me} title={rail ? undefined : t.welcome.profile.edit} onClick={() => pick(onProfile)}>
+          <Avatar profile={profile} size={28} />
+          <span>{me}</span>
+        </button>
         <ul className="side__list">{fixed.map(item)}</ul>
         {sideGroups(sections).map((group) => {
           const open = rail || groupOpen(group, opened, sections, active);

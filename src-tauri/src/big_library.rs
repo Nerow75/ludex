@@ -170,7 +170,7 @@ fn big_library() {
     r.time("scan : copie de la bibliothèque", || games.clone());
     r.time("scan : jeux apparus et disparus", || crate::watch::changes(&games, &games));
     r.time("scan : dossiers à suivre", || session::outside::watch_list(&games).len());
-    let sent = r.time("scan : texte envoyé à l'interface", || serde_json::to_string(&ScanResult { games: games.clone(), sources: Vec::new(), partial: false }).unwrap());
+    let sent = r.time("scan : texte envoyé à l'interface", || serde_json::to_string(&ScanResult { games: games.clone(), sources: Vec::new(), partial: false, waiting: false }).unwrap());
     println!("{:<52} {:>10.1} Mo", "  taille du texte", sent.len() as f64 / 1_048_576.0);
     r.time("menu de la zone de notification", || tray::recent(&games, tray::RECENT_COUNT).len());
 

@@ -85,6 +85,8 @@ interface Props {
   onShown: (ids: string[]) => void;
   /** « Revoir l'écran de premier lancement ». */
   onWelcome: (info: WelcomeInfo) => void;
+  tips: boolean;
+  onTips: (on: boolean) => void;
   /** « Quoi de neuf » de la version installée. */
   onWhatsNew: (info: WhatsNewInfo) => void;
   /** Mise à jour déjà trouvée (barre du haut), et son installation. */
@@ -170,7 +172,7 @@ export function Switch({ label, icon, detail, checked, disabled, onChange }: { l
   );
 }
 
-export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, update, onInstallUpdate, onImported, onReport, onAddGames, onToast }: Props) {
+export function SettingsView({ scan, onScan, onShown, onWelcome, tips, onTips, onWhatsNew, update, onInstallUpdate, onImported, onReport, onAddGames, onToast }: Props) {
   const [info, setInfo] = useState<SettingsInfo | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [page, setPage] = useState<SettingsPage>(knownSettingsPage);
@@ -809,10 +811,11 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, upd
             <div className="set__row">
               <span className="set__text">
                 <span>{tx.library.welcome}</span>
-                <small>{tx.library.welcomeHelp}</small>
+                <small>{tx.library.welcomeAbout}</small>
               </span>
               <button type="button" className="btn-ghost set__small" data-nav onClick={() => welcomeAgain().then(onWelcome).catch(fail)}>{tx.library.again}</button>
             </div>
+            <Switch label={t.welcome.tour.settings} detail={t.welcome.tour.settingsHelp} checked={tips} onChange={onTips} />
           </section>
 
           <section className="set__group" aria-labelledby="set-data" hidden={page !== "data"}>

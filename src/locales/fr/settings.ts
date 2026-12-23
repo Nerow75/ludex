@@ -386,7 +386,7 @@ export default {
     unhide: (n: number) => `Ré-afficher ${count(n, "jeu", "jeux")}`,
     unhideAll: "Tout ré-afficher",
     welcome: "Écran de premier lancement",
-    welcomeHelp: "Ce que Ludex a trouvé et les raccourcis essentiels.",
+    welcomeAbout: "Ton profil, ton thème et la recherche de tes jeux.",
     again: "Revoir",
   },
 
@@ -589,7 +589,6 @@ export default {
 
   /** Écran de premier lancement (`WelcomeScreen`, `welcome.ts`). */
   welcome: {
-    steps: ["Ce que Ludex a trouvé", "Données de Ludex", "Réglages", "Raccourcis"],
     stepsLabel: "Étapes",
     step: "Étape",
     /** Entre « Étape 2 sur 4 » et son nom. */
@@ -606,37 +605,12 @@ export default {
     noneLead: "Installe un jeu avec ton launcher habituel, Ludex le verra tout seul. Un jeu rangé ailleurs s'ajoute avec son exécutable.",
     bySource: "Jeux par source",
     empty: (list: string) => `Installés sans jeu : ${list}`,
-    missing: (list: string) => `Pas sur ce PC : ${list}`,
     failed: (list: string) => `Lecture impossible : ${list}`,
     tools: (n: number) => `${count(n, "appli masquée", "applis masquées")} : ce ne sont pas des jeux (fonds d'écran, éditeurs, serveurs).`,
     seeThem: (n: number): string => (n > 1 ? "Les voir" : "La voir"),
     folders: (n: number): string => (n > 1 ? "Dossiers de jeux lus :" : "Dossier de jeux lu :"),
-    noFolders: "Aucun dossier « Jeux » ou « Games » à la racine de tes disques : un jeu rangé ailleurs s'ajoute avec ",
-    noFoldersEnd: ".",
-    dataTitle: "Où ranger les données de Ludex ?",
-    dataLead:
-      "Ludex garde les images des jeux et la base des sauvegardes, et copie tes sauvegardes à la fin des parties. Tout va sur le disque de Windows par défaut ; un autre disque évite de le remplir. Modifiable plus tard dans les Paramètres.",
-    prefsTitle: "Quelques réglages",
-    prefsLead: "Tous modifiables plus tard dans les Paramètres (",
-    prefsLeadEnd: ").",
-    themeHelp: "« Comme Windows » suit le mode clair ou sombre de Windows.",
-    keysTitle: "Trois raccourcis à retenir",
-    search: "Chercher un jeu",
-    searchHow: "Tape n'importe où, ou ",
-    play: "Jouer au jeu choisi",
-    details: "Ouvrir sa fiche",
-    or: " ou ",
-    enter: "Entrée",
-    space: "Espace",
-    padBefore: "Manette branchée : la croix se déplace partout, ",
-    padMiddle: " changent de section, ",
-    padEnd: " ferme.",
     preview: "Aperçu : rien n'est enregistré ni déplacé.",
-    go: "C'est parti",
-    continue: "Continuer",
-    next: "Suivant",
     back: "Retour",
-    skip: "Passer l'accueil",
   },
 
   /** Nouveautés après une mise à jour (`WhatsNew`). Le numéro de version suit le titre. */

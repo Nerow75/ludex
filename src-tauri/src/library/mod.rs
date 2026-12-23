@@ -511,6 +511,19 @@ pub struct ScanResult {
     /// Premier affichage du démarrage : sources lentes (EA, Battle.net, « Autres ») encore en
     /// lecture, absentes de `games` et de `sources`. Le complément arrive par `library-changed`.
     pub partial: bool,
+    pub waiting: bool,
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize)]
+pub struct ScanStep {
+    platform: Platform,
+    installed: Option<bool>,
+}
+
+pub type OnStep<'a> = &'a dyn Fn(ScanStep);
+
+pub fn nothing_read() -> ScanResult {
+    ScanResult { games: Vec::new(), sources: Vec::new(), partial: false, waiting: true }
 }
 
 /// `Ok(None)` : launcher absent. `Ok(Some(..))` : launcher présent, liste (éventuellement vide).
@@ -581,7 +594,7 @@ pub use steam::{cloud_storage_file, manifest_installed, read_manifest as read_st
 /// Scan de toutes les sources (relevés réels des tests).
 #[cfg(test)]
 pub fn scan() -> ScanResult {
-    scan_except(&[])
+    scan_except(&[], &|_| ())
 }
 
 /// Sources dans l'ordre de priorité : un jeu vu par deux launchers (même dossier) reste au premier.
@@ -635,23 +648,23 @@ const SLOW: [Platform; 4] = [Platform::Ea, Platform::Battlenet, Platform::Emulat
 
 /// Scan sans les jeux des launchers désactivés dans les Paramètres. Un launcher désactivé est lu
 /// quand même : ses dossiers restent réservés, donc « Autres » ne reprend pas ses jeux.
-pub fn scan_except(disabled: &[Platform]) -> ScanResult {
+pub fn scan_except(disabled: &[Platform], step: OnStep) -> ScanResult {
     // Un jeu peut avoir été installé depuis le dernier scan : les disques sont relus.
     local::forget_candidates();
-    let (games, reports) = gather(&SOURCES, disabled);
+    let (games, reports) = gather(&SOURCES, disabled, step);
     complete(games, reports)
 }
 
 /// Scan progressif, première moitié : les sources rapides seulement, résultat marqué `partial`.
 /// Les lectures sont gardées dans `Pending` pour que `finish` donne exactement le résultat d'un
 /// scan complet (même ordre de priorité, mêmes écarts).
-pub fn scan_fast(disabled: &[Platform]) -> (ScanResult, Pending) {
+pub fn scan_fast(disabled: &[Platform], step: OnStep) -> (ScanResult, Pending) {
     local::forget_candidates();
-    let reads = read_fast(&SOURCES, &SLOW);
+    let reads = read_fast(&SOURCES, &SLOW, step);
     let (mut games, sources) = combine(reads.clone(), disabled);
     games.iter_mut().for_each(add_icon);
     games.sort_by_key(|g| g.title.to_lowercase());
-    (ScanResult { games, sources, partial: true }, Pending { reads, disabled: disabled.to_vec() })
+    (ScanResult { games, sources, partial: true, waiting: false }, Pending { reads, disabled: disabled.to_vec() })
 }
 
 /// Lectures des sources rapides, en attendant les sources lentes.
@@ -662,8 +675,8 @@ pub struct Pending {
 
 /// Scan progressif, seconde moitié : lit les sources lentes, puis refait l'agrégation de toutes
 /// les sources dans l'ordre de priorité. Identique à `scan_except` avec les mêmes lectures.
-pub fn finish(pending: Pending) -> ScanResult {
-    let reads = read_rest(&SOURCES, &SLOW, pending.reads);
+pub fn finish(pending: Pending, step: OnStep) -> ScanResult {
+    let reads = read_rest(&SOURCES, &SLOW, pending.reads, step);
     let (games, reports) = combine(reads, &pending.disabled);
     complete(games, reports)
 }
@@ -679,7 +692,7 @@ fn complete(mut games: Vec<Game>, reports: Vec<SourceReport>) -> ScanResult {
     }
     games.iter_mut().for_each(add_icon);
     games.sort_by_key(|g| g.title.to_lowercase());
-    ScanResult { games, sources: reports, partial: false }
+    ScanResult { games, sources: reports, partial: false, waiting: false }
 }
 
 /// Lecture brute d'une source, avant l'écart des dossiers déjà vus.
@@ -692,34 +705,36 @@ struct Read {
 }
 
 /// Lit une source en notant sa durée et les jeux qu'elle écarte elle-même.
-fn read(platform: Platform, source: SourceFn) -> Read {
+fn read(platform: Platform, source: SourceFn, step: OnStep) -> Read {
+    step(ScanStep { platform, installed: None });
     SKIPPED.with(|s| *s.borrow_mut() = Some(Vec::new()));
     let start = std::time::Instant::now();
     let result = source();
     let millis = u64::try_from(start.elapsed().as_millis()).unwrap_or(u64::MAX);
     let skipped = SKIPPED.with(|s| s.borrow_mut().take()).unwrap_or_default();
+    step(ScanStep { platform, installed: Some(!matches!(result, Ok(None))) });
     Read { platform, result, millis, skipped }
 }
 
 /// Sources hors de `slow`, dans l'ordre de priorité.
-fn read_fast(sources: &[(Platform, SourceFn)], slow: &[Platform]) -> Vec<Read> {
-    sources.iter().filter(|(p, _)| !slow.contains(p)).map(|&(p, s)| read(p, s)).collect()
+fn read_fast(sources: &[(Platform, SourceFn)], slow: &[Platform], step: OnStep) -> Vec<Read> {
+    sources.iter().filter(|(p, _)| !slow.contains(p)).map(|&(p, s)| read(p, s, step)).collect()
 }
 
 /// Toutes les sources dans l'ordre de priorité : celles de `slow` lues maintenant, les autres
 /// reprises de `fast` (lues par `read_fast`, dans le même ordre).
-fn read_rest(sources: &[(Platform, SourceFn)], slow: &[Platform], fast: Vec<Read>) -> Vec<Read> {
+fn read_rest(sources: &[(Platform, SourceFn)], slow: &[Platform], fast: Vec<Read>, step: OnStep) -> Vec<Read> {
     let mut fast = fast.into_iter();
     sources
         .iter()
-        .map(|&(p, s)| if slow.contains(&p) { read(p, s) } else { fast.next().filter(|r| r.platform == p).unwrap_or_else(|| read(p, s)) })
+        .map(|&(p, s)| if slow.contains(&p) { read(p, s, step) } else { fast.next().filter(|r| r.platform == p).unwrap_or_else(|| read(p, s, step)) })
         .collect()
 }
 
 /// Lit les sources dans l'ordre de priorité et écarte les jeux dont le dossier est déjà vu.
 /// Note aussi la durée de chaque source et les jeux écartés (page de diagnostic).
-fn gather(sources: &[(Platform, SourceFn)], disabled: &[Platform]) -> (Vec<Game>, Vec<SourceReport>) {
-    combine(sources.iter().map(|&(p, s)| read(p, s)).collect(), disabled)
+fn gather(sources: &[(Platform, SourceFn)], disabled: &[Platform], step: OnStep) -> (Vec<Game>, Vec<SourceReport>) {
+    combine(sources.iter().map(|&(p, s)| read(p, s, step)).collect(), disabled)
 }
 
 #[cfg(test)]
@@ -863,12 +878,12 @@ mod tests {
     #[test]
     fn disabled_source_keeps_its_folders_but_not_its_games() {
         let ids = |games: &[Game]| games.iter().map(|g| g.id.clone()).collect::<Vec<_>>();
-        let (games, reports) = super::gather(&FAKE, &[]);
+        let (games, reports) = super::gather(&FAKE, &[], &|_| ());
         assert_eq!(ids(&games), ["steam:620", "other:dofus"]);
         assert!(reports.iter().all(|r| !r.disabled));
 
         // Steam désactivé : Portal 2 n'apparaît pas non plus sous « Autres ».
-        let (games, reports) = super::gather(&FAKE, &[Platform::Steam, Platform::Epic]);
+        let (games, reports) = super::gather(&FAKE, &[Platform::Steam, Platform::Epic], &|_| ());
         assert_eq!(ids(&games), ["other:dofus"]);
         let steam = &reports[0];
         assert!(steam.disabled && steam.installed && steam.count == 1);
@@ -903,9 +918,9 @@ mod tests {
             reports.iter().map(|r| (r.platform, r.installed, r.count, r.error.clone(), r.disabled, r.skipped.clone())).collect::<Vec<_>>()
         };
         for disabled in [vec![], vec![Platform::Ea], vec![Platform::Rockstar, Platform::Other]] {
-            let (full_games, full_reports) = super::gather(&PROGRESSIVE, &disabled);
+            let (full_games, full_reports) = super::gather(&PROGRESSIVE, &disabled, &|_| ());
 
-            let fast = super::read_fast(&PROGRESSIVE, &SLOW);
+            let fast = super::read_fast(&PROGRESSIVE, &SLOW, &|_| ());
             assert_eq!(fast.iter().map(|r| r.platform).collect::<Vec<_>>(), [Platform::Steam, Platform::Rockstar, Platform::Epic]);
             let (first, first_reports) = super::combine(fast.clone(), &disabled);
             assert!(first_reports.iter().all(|r| !SLOW.contains(&r.platform)));
@@ -914,12 +929,42 @@ mod tests {
                 assert!(ids(&first).contains(&"rockstar:gtav".to_string()));
             }
 
-            let (games, reports) = super::combine(super::read_rest(&PROGRESSIVE, &SLOW, fast), &disabled);
+            let (games, reports) = super::combine(super::read_rest(&PROGRESSIVE, &SLOW, fast, &|_| ()), &disabled);
             assert_eq!(ids(&games), ids(&full_games), "désactivés : {disabled:?}");
             assert_eq!(summary(&reports), summary(&full_reports), "désactivés : {disabled:?}");
         }
-        let (games, _) = super::gather(&PROGRESSIVE, &[]);
+        let (games, _) = super::gather(&PROGRESSIVE, &[], &|_| ());
         assert_eq!(ids(&games), ["steam:620", "ea:gta", "rockstar:rdr2", "other:dofus"]);
+    }
+
+    #[test]
+    fn every_source_says_when_it_starts_and_whether_it_is_there() {
+        use super::ScanStep;
+        fn absent() -> Result<Option<Vec<Game>>, String> {
+            Ok(None)
+        }
+        let sources: [(Platform, SourceFn); 3] = [(Platform::Steam, fake_steam), (Platform::Gog, absent), (Platform::Battlenet, fake_battlenet)];
+        let seen = std::cell::RefCell::new(Vec::new());
+        super::gather(&sources, &[], &|step| seen.borrow_mut().push(step));
+        let step = |platform, installed| ScanStep { platform, installed };
+        assert_eq!(
+            seen.into_inner(),
+            [
+                step(Platform::Steam, None),
+                step(Platform::Steam, Some(true)),
+                step(Platform::Gog, None),
+                step(Platform::Gog, Some(false)),
+                step(Platform::Battlenet, None),
+                step(Platform::Battlenet, Some(true)),
+            ]
+        );
+    }
+
+    #[test]
+    fn before_consent_no_source_is_read() {
+        let result = super::nothing_read();
+        assert!(result.games.is_empty() && result.sources.is_empty());
+        assert!(result.waiting && !result.partial);
     }
 
     /// Scan progressif réel : `cargo test progressive_this_pc -- --ignored --nocapture`
@@ -929,9 +974,9 @@ mod tests {
     fn progressive_this_pc() {
         let ids = |games: &[Game]| games.iter().map(|g| g.id.clone()).collect::<Vec<_>>();
         let start = std::time::Instant::now();
-        let (first, pending) = super::scan_fast(&[]);
+        let (first, pending) = super::scan_fast(&[], &|_| ());
         let shown = start.elapsed();
-        let done = super::finish(pending);
+        let done = super::finish(pending, &|_| ());
         let total = start.elapsed();
         println!("Premier affichage : {} ms, {} jeux", shown.as_millis(), first.games.len());
         println!("Scan complet : {} ms, {} jeux", total.as_millis(), done.games.len());

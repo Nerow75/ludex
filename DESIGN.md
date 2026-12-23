@@ -284,7 +284,10 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 - **Volet** (`.fold__head`) : titre 14 px, chevron qui tourne, 36 px. **Action** (`.strip__tool`) : ligne de 36 px, icône et texte. Une icône sans texte est réservée à la barre du haut et aux gestes connus (favori, fermer).
 
 ### Premier lancement et ajout de jeux
-- Accueil : texte à gauche, mur des jaquettes trouvées à droite, fondu vers `--lx-bg` à gauche et sous les boutons de la fenêtre. Ajout : une ligne par façon d'ajouter, icône d'accent sur pastille de 40 px, zone de dépôt en pointillés.
+- Accueil : une chose à faire par étape, à gauche (600 px au plus) ; à droite, son effet en grand : le chat ou la photo, l'aperçu du thème, le mur de 20 places qui se remplit. Bouton principal en pilule pleine, « Passer cette étape » à côté, « Tout passer » en lien au bout de la ligne.
+- **Avatar** (`.avatar`, composant `Avatar`) : rond, chat Ludex sur fond teinté (`--lx-cat-<nom>`, `-deep`, `-eyes`, huit chats, les mêmes dans tous les thèmes) ou photo de l'utilisateur.
+- **Astuce** (`.tour`) : carte levée de 420 px au plus en bas à droite, chat, titre, une phrase ; contour d'accent autour de l'élément visé. Ne cache jamais une action urgente, ne prend jamais le focus.
+- Ajout de jeux : une ligne par façon d'ajouter, icône d'accent sur pastille de 40 px, zone de dépôt en pointillés.
 
 ### Barre latérale (signature)
 - Rail fixe : 224 px ouverte, 64 px repliée (Ctrl+B, état retenu dans `ludex.sidebar`). La largeur glisse en 220 ms par-dessus le contenu, la grille passe tout de suite à sa largeur finale ; les libellés s'effacent en 120 ms ; les icônes ne bougent pas (marge `--side-inset` calculée pour centrer l'icône dans le rail).

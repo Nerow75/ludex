@@ -50,6 +50,9 @@ import {
   removeGame,
   renameCollection,
   renameGame,
+  allowScan,
+  loadProfile,
+  type Profile,
   scanLibrary,
   setFavorite,
   setHidden,
@@ -81,6 +84,7 @@ import {
   type WelcomeInfo,
   type WhatsNewInfo,
   welcome as getWelcome,
+  welcomeAgain,
   welcomeDone,
   whatsNew as getWhatsNew,
   whatsNewDone,
@@ -183,6 +187,11 @@ import { ImageBatch } from "./components/ImageBatch";
 import { SettingsView } from "./components/SettingsView";
 import { EmptyState, LibrarySkeleton } from "./components/States";
 import WelcomeScreen from "./components/WelcomeScreen";
+import { ProfileDialog } from "./components/ProfileForm";
+import { TourCard } from "./components/TourCard";
+import { NO_PROFILE } from "./lib/profile";
+import { dueTour, freshTour, readTour, saveTour, withSeen, type TourState } from "./lib/tour";
+import type { WelcomeStep } from "./lib/welcome";
 import WhatsNew from "./components/WhatsNew";
 import { gamesCount, libraryAnnouncement } from "./lib/a11y";
 import { nextTextSize, scrollBehavior } from "./lib/accessibility";
@@ -366,7 +375,12 @@ export default function App() {
           setScan((s) => s && { ...s, games: s.games.map((g) => (shown.has(g.id) ? { ...g, hidden: false } : g)) });
           if (ids.length) showToast({ title: t.app.toast.gamesBack(ids.length) });
         }}
-        onWelcome={setWelcomeInfo}
+        onWelcome={(next) => {
+          setWelcomeStart("profile");
+          setWelcomeInfo(next);
+        }}
+        tips={tour.on}
+        onTips={(on) => changeTour((s) => (on ? freshTour(true) : { ...s, on: false }))}
         onWhatsNew={setNewsInfo}
         update={update}
         onInstallUpdate={runUpdate}
@@ -788,6 +802,24 @@ export default function App() {
 
   // Premier lancement : écran montré une fois, après le premier scan. `null` : déjà vu.
   const [welcomeInfo, setWelcomeInfo] = useState<WelcomeInfo | null>(null);
+  const [welcomeStart, setWelcomeStart] = useState<WelcomeStep>("profile");
+  const [searching, setSearching] = useState(false);
+  const [profile, setProfile] = useState<Profile>(NO_PROFILE);
+  const [editingProfile, setEditingProfile] = useState(false);
+  const [tour, setTour] = useState<TourState>(readTour);
+  const changeTour = useCallback((next: (state: TourState) => TourState) => {
+    setTour((current) => {
+      const state = next(current);
+      if (state !== current) saveTour(state);
+      return state;
+    });
+  }, []);
+  const tourSeen = useCallback((id: string) => changeTour((s) => withSeen(s, id)), [changeTour]);
+  useEffect(() => {
+    loadProfile()
+      .then(setProfile)
+      .catch(() => {});
+  }, [view.id === "friends"]);
   const welcomeOpen = useRef(false);
   useEffect(() => {
     getWelcome()
@@ -1622,7 +1654,7 @@ export default function App() {
 
   const errors = scan?.sources.filter((s) => s.error) ?? [];
   const emptyLibrary = scan !== null && games.every((g) => g.isTool);
-  const showsWithoutGames = inSettings || (custom && scan !== null && worksWithoutGames(view));
+  const showsWithoutGames = inSettings || (custom && scan !== null && worksWithoutGames(view) && !(scan.waiting && view.id === "gog"));
 
   // Annonce pour les lecteurs d'écran (région `aria-live` discrète) : nombre de jeux à chaque
   // recherche, filtre ou section de bibliothèque, fin du premier scan puis nom de la section sur un écran à part.
@@ -1749,7 +1781,7 @@ export default function App() {
         // Dans la barre : entrer dans la section. Dans une section à elle : l'élément choisi (fiche du jeu).
         if (inSidebar()) {
           // Sur un titre de catégorie : l'ouvrir ou la fermer, le focus reste dans la barre.
-          const head = document.activeElement?.closest<HTMLElement>(".side__item--group");
+          const head = document.activeElement?.closest<HTMLElement>(".side__item[data-group]");
           if (head) head.click();
           else focusContent();
         } else if (s.custom) (document.activeElement?.closest<HTMLElement>("[data-nav]") ?? null)?.click();
@@ -1843,7 +1875,7 @@ export default function App() {
   const reviewCard = cardOf(reviewId);
   const reviewing = reviewCard && ficheOf(reviewCard);
 
-  const showWelcome = welcomeReady(scan, !!welcomeInfo);
+  const showWelcome = welcomeReady(scan, !!welcomeInfo) || (!!welcomeInfo && !!scan && searching);
   welcomeOpen.current = showWelcome;
   // Jamais en même temps que l'écran de premier lancement ni que celui d'un jeu qui démarre,
   // ni par-dessus un signalement en cours.
@@ -1868,9 +1900,31 @@ export default function App() {
       .then((on) => on === null && leaveCouch())
       .catch((e) => console.error("Plein écran :", e));
   };
+  const searchGames = () => {
+    setSearching(true);
+    allowScan()
+      .then(() => refresh())
+      .then(getWelcome)
+      .then((info) => setWelcomeInfo((shown) => shown && info))
+      .catch((e) => setScanError(String(e)));
+  };
+  const askForGames = () => {
+    welcomeAgain()
+      .then((info) => {
+        setWelcomeStart("games");
+        setWelcomeInfo(info);
+      })
+      .catch((e) => showToast({ title: String(e), error: true }, 5000));
+  };
+  const tourId = scan && !scan.partial && !scan.waiting && !welcomeInfo && !showNews && !showCouch && !launching && !reporting && !reviewing && !addingGames && !imagesFor && !batch && !editingProfile && !query
+    ? dueTour(tour, view.id, open && !!selected && !custom)
+    : null;
   /** Écran de premier lancement fermé : il ne reviendra plus, puis `then` (section à ouvrir). */
   const closeWelcome = (then: () => void) => {
     setWelcomeInfo(null);
+    setWelcomeStart("profile");
+    setSearching(false);
+    if (!welcomeInfo?.preview) changeTour((s) => (s.on ? s : freshTour(true)));
     welcomeDone().catch((e) => showToast({ title: t.app.toast.welcomeNotSaved, detail: String(e), error: true }, 5000));
     then();
     requestAnimationFrame(focusContent);
@@ -1894,6 +1948,8 @@ export default function App() {
         settingsActive={view.id === SETTINGS_ID}
         onSettings={() => goTo(SETTINGS_ID)}
         onReport={() => setReporting(true)}
+        profile={profile}
+        onProfile={() => setEditingProfile(true)}
         onCouch={() => setCouchMode(true)}
       />
 
@@ -1960,7 +2016,21 @@ export default function App() {
 
         {awaitingGames(scan) && !scanError && !showsWithoutGames && <LibrarySkeleton />}
 
-        {scan && emptyLibrary && !scan.partial && !showsWithoutGames && (
+        {scan?.waiting && !showsWithoutGames && (
+          <EmptyState
+            title={t.welcome.waiting.title}
+            action={
+              <span className="empty__acts">
+                <button type="button" className="btn-play" onClick={askForGames}><SearchIcon /> {t.welcome.games.start}</button>
+                <button type="button" className="btn-ghost" onClick={openAddGames}><PlusIcon /> {t.app.top.add}</button>
+              </span>
+            }
+          >
+            {t.welcome.waiting.body}
+          </EmptyState>
+        )}
+
+        {scan && emptyLibrary && !scan.partial && !scan.waiting && !showsWithoutGames && (
           <EmptyState
             title={t.app.empty.title}
             action={
@@ -2258,8 +2328,13 @@ export default function App() {
         <WelcomeScreen
           scan={scan!}
           info={welcomeInfo!}
-          pad={padConnected}
-          onScan={(result) => setScan(result)}
+          profile={profile}
+          start={welcomeStart}
+          scanning={scanning}
+          scanError={scanError}
+          onProfile={setProfile}
+          onSearch={searchGames}
+          onAdd={() => closeWelcome(() => { goTo("all"); openAddGames(); })}
           onDone={() => closeWelcome(() => goTo("for-you"))}
           onShowHidden={() =>
             closeWelcome(() => {
@@ -2268,6 +2343,19 @@ export default function App() {
               changeFilter("hidden");
             })
           }
+        />
+      )}
+
+      {editingProfile && <ProfileDialog profile={profile} onSaved={setProfile} onClose={() => setEditingProfile(false)} />}
+      {tourId && (
+        <TourCard
+          key={tourId}
+          id={tourId}
+          onSeen={tourSeen}
+          onStop={() => {
+            changeTour((s) => ({ ...s, on: false }));
+            showToast({ title: t.welcome.tour.stopped, detail: t.welcome.tour.stoppedDetail }, 5000);
+          }}
         />
       )}
 
