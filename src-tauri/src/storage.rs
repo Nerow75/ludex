@@ -11,9 +11,9 @@
 //! Ludex ne supprime aucun fichier : la désinstallation passe par le launcher (Steam) ou par le
 //! dossier du jeu, ouvert dans l'explorateur.
 
-use crate::library::{Game, Platform};
+use crate::library::{parents, Game, Platform};
 use serde::{Deserialize, Serialize};
-use std::collections::BTreeMap;
+use std::collections::{BTreeMap, HashSet};
 use std::fs;
 use std::path::{Path, PathBuf};
 use std::time::{SystemTime, UNIX_EPOCH};
@@ -48,16 +48,13 @@ fn is_under(dir: &str, parent: &str) -> bool {
 
 /// Dossier qu'on peut mesurer pour ce jeu : ni trop large (même règle que le suivi des sessions),
 /// ni parent du dossier d'un autre jeu (ce jeu-là serait compté deux fois).
-pub fn measurable(dir: &str, games: &[Game]) -> bool {
-    if crate::session::root_key(dir).is_none() {
-        return false;
-    }
-    let k = key(dir);
-    !games
-        .iter()
-        .filter_map(|g| g.install_dir.as_deref())
-        .map(key)
-        .any(|other| other != k && is_under(&other, &k))
+fn measurable(dir: &str, above: &HashSet<String>) -> bool {
+    crate::session::root_key(dir).is_some() && !above.contains(&key(dir))
+}
+
+fn above_games(games: &[Game]) -> HashSet<String> {
+    let dirs = games.iter().filter_map(|g| g.install_dir.as_deref()).map(key);
+    dirs.flat_map(|k| parents(&k).map(str::to_string).collect::<Vec<_>>()).collect()
 }
 
 /// Taille des fichiers d'un dossier et de ses sous-dossiers, en octets. Liens symboliques et
@@ -150,16 +147,19 @@ impl SizeCache {
     /// Dossiers à mesurer : jeux sans taille du launcher dont le dossier n'a jamais été mesuré, a
     /// changé depuis, ou a été mesuré il y a plus de 7 jours. `modified` lit la date d'un dossier.
     pub fn to_measure(&self, games: &[Game], now: u64, modified: impl Fn(&Path) -> Option<u64>) -> Vec<Job> {
+        let above = above_games(games);
+        let mut taken = HashSet::new();
         let mut jobs: Vec<Job> = Vec::new();
         for g in games.iter().filter(|g| g.size_on_disk.is_none() || g.size_measured) {
-            let Some(dir) = g.install_dir.as_deref().filter(|d| measurable(d, games)) else { continue };
+            let Some(dir) = g.install_dir.as_deref().filter(|d| measurable(d, &above)) else { continue };
             let k = key(dir);
-            if jobs.iter().any(|j| j.key == k) {
+            if taken.contains(&k) {
                 continue;
             }
             let Some(m) = modified(Path::new(dir)) else { continue };
             let fresh = self.dirs.get(&k).is_some_and(|e| e.modified == m && now.saturating_sub(e.checked) < MAX_AGE);
             if !fresh {
+                taken.insert(k.clone());
                 jobs.push(Job { key: k, dir: PathBuf::from(dir), modified: m });
             }
         }
@@ -173,7 +173,7 @@ impl SizeCache {
     /// Oublie les mesures des dossiers absents de la bibliothèque depuis longtemps (disque
     /// débranché quelques jours : la mesure reste).
     pub fn forget_old(&mut self, games: &[Game], now: u64) {
-        let present: Vec<String> = games.iter().filter_map(|g| g.install_dir.as_deref()).map(key).collect();
+        let present: HashSet<String> = games.iter().filter_map(|g| g.install_dir.as_deref()).map(key).collect();
         self.dirs.retain(|k, e| present.contains(k) || now.saturating_sub(e.checked) < FORGET_AFTER);
     }
 }
@@ -475,11 +475,11 @@ mod tests {
             game(Platform::Other, "b", r"E:\Jeux\Dofus", None, None),
             game(Platform::Other, "c", r"E:\Jeux\Dofus Retro", None, None),
         ];
-        assert!(!measurable(r"E:\", &games));
-        assert!(!measurable(r"C:\Program Files", &games));
-        assert!(!measurable(r"E:\Jeux", &games), "contient Dofus");
-        assert!(measurable(r"E:\Jeux\Dofus", &games), "« Dofus Retro » n'est pas dessous");
-        assert!(measurable(r"E:\Jeux\Dofus Retro\", &games));
+        assert!(!measurable(r"E:\", &above_games(&games)));
+        assert!(!measurable(r"C:\Program Files", &above_games(&games)));
+        assert!(!measurable(r"E:\Jeux", &above_games(&games)), "contient Dofus");
+        assert!(measurable(r"E:\Jeux\Dofus", &above_games(&games)), "« Dofus Retro » n'est pas dessous");
+        assert!(measurable(r"E:\Jeux\Dofus Retro\", &above_games(&games)));
     }
 
     #[test]
@@ -581,7 +581,7 @@ mod tests {
             .iter()
             .filter(|g| g.size_on_disk.is_none())
             .filter_map(|g| g.install_dir.as_deref())
-            .filter(|d| !measurable(d, &games))
+            .filter(|d| !measurable(d, &above_games(&games)))
             .collect();
         println!("{} jeux (scan {:.1} s), {} dossiers à mesurer, {} refusés {refused:?}", games.len(), scanned.as_secs_f32(), jobs.len(), refused.len());
         let measuring = std::time::Instant::now();

@@ -52,6 +52,7 @@ mod wegame;
 mod xbox;
 
 use serde::{Deserialize, Serialize};
+use std::collections::HashMap;
 use std::path::{Path, PathBuf};
 
 #[derive(Clone, Copy, Debug, Serialize, Deserialize, PartialEq, Eq)]
@@ -721,13 +722,40 @@ fn gather(sources: &[(Platform, SourceFn)], disabled: &[Platform]) -> (Vec<Game>
     combine(sources.iter().map(|&(p, s)| read(p, s)).collect(), disabled)
 }
 
+#[cfg(test)]
+pub fn merge(found: Vec<(Platform, Vec<Game>)>) -> Vec<Game> {
+    combine(found.into_iter().map(|(platform, games)| Read { platform, result: Ok(Some(games)), millis: 0, skipped: Vec::new() }).collect(), &[]).0
+}
+
+#[derive(Default)]
+struct Places {
+    owners: Vec<(Platform, String)>,
+    exact: HashMap<String, usize>,
+    above: HashMap<String, usize>,
+}
+
+impl Places {
+    fn add(&mut self, key: &str, platform: Platform, title: &str) {
+        let n = self.owners.len();
+        self.owners.push((platform, title.to_string()));
+        self.exact.entry(key.to_string()).or_insert(n);
+        for parent in parents(key) {
+            self.above.entry(parent.to_string()).or_insert(n);
+        }
+    }
+
+    fn owner(&self, key: &str) -> Option<&(Platform, String)> {
+        let around = [self.exact.get(key), self.above.get(key)].into_iter().flatten();
+        around.chain(parents(key).filter_map(|p| self.exact.get(p))).min().map(|&n| &self.owners[n])
+    }
+}
+
 /// Agrège des lectures déjà faites, dans leur ordre : un jeu dont le dossier (ou un dossier parent
 /// ou enfant) est déjà pris par une lecture précédente est écarté.
 fn combine(reads: Vec<Read>, disabled: &[Platform]) -> (Vec<Game>, Vec<SourceReport>) {
     let mut games = Vec::new();
     let mut reports = Vec::new();
-    // Dossier déjà vu, avec le launcher et le titre du jeu qui l'occupe.
-    let mut dirs: Vec<(String, Platform, String)> = Vec::new();
+    let mut places = Places::default();
     for Read { platform, result: read, millis, mut skipped } in reads {
         let off = disabled.contains(&platform);
         let report = |installed: bool, count: usize, error: Option<String>, skipped: Vec<Skipped>| SourceReport {
@@ -751,25 +779,25 @@ fn combine(reads: Vec<Read>, disabled: &[Platform]) -> (Vec<Game>, Vec<SourceRep
                     // Jeu d'émulateur : une ROM n'est pas une installation, plusieurs partagent un
                     // dossier. Jamais écarté, mais son dossier reste réservé contre « Autres ».
                     if platform == Platform::Emulation {
-                        dirs.push((key, platform, g.title.clone()));
+                        places.add(&key, platform, &g.title);
                         return true;
                     }
                     // Même dossier, ou dossier qui contient (ou est contenu dans) un jeu déjà vu.
-                    let owner = dirs.iter().find(|(d, _, _)| d == &key || is_inside(&key, d) || is_inside(d, &key));
+                    let owner = places.owner(&key);
                     if owner.is_none() {
                         let taken = |b: &versions::Build| {
                             let key = dir_key(&b.dir.as_deref().unwrap_or(&b.exe).to_string_lossy());
-                            dirs.iter().any(|(d, _, _)| d == &key || is_inside(&key, d) || is_inside(d, &key))
+                            places.owner(&key).is_some()
                         };
                         g.builds.retain(|b| !taken(b));
                     }
                     match owner {
-                        Some((_, by, title)) => {
+                        Some((by, title)) => {
                             skipped.push(Skipped { title: g.title.clone(), reason: tr!("Même dossier que {title} ({})", "Same folder as {title} ({})", by.label()) });
                             false
                         }
                         None => {
-                            dirs.push((key, platform, g.title.clone()));
+                            places.add(&key, platform, &g.title);
                             true
                         }
                     }
@@ -957,6 +985,24 @@ mod tests {
     }
 
     #[test]
+    fn first_owner_of_a_place_matches_a_full_search() {
+        let around = |a: &str, b: &str| a == b || super::is_inside(a, b) || super::is_inside(b, a);
+        let keys = [r"d:\jeux\a\b", r"d:\jeux\ab", r"e:\x", r"d:\jeux\a", r"d:\jeux\a\b\c", r"\\nas\jeux\a", r"e:\x\y", "", r"d:\jeux", "e:"];
+        for start in 0..keys.len() {
+            let mut places = super::Places::default();
+            let mut added: Vec<&str> = Vec::new();
+            for key in keys.iter().cycle().skip(start).take(keys.len()) {
+                places.add(key, Platform::Other, key);
+                added.push(key);
+                for wanted in keys {
+                    let expected = added.iter().find(|k| around(wanted, k)).copied();
+                    assert_eq!(places.owner(wanted).map(|(_, title)| title.as_str()), expected, "{wanted}");
+                }
+            }
+        }
+    }
+
+    #[test]
     #[ignore]
     fn scan_this_pc() {
         let start = std::time::Instant::now();
@@ -995,6 +1041,10 @@ mod tests {
             println!("  [{:?}] {}  ·  {:?}", g.platform, g.title, g.install_state);
         }
     }
+}
+
+pub(crate) fn parents(key: &str) -> impl Iterator<Item = &str> {
+    key.match_indices('\\').map(|(i, _)| &key[..i])
 }
 
 /// `dir` est-il un sous-dossier de `parent` ? (clés de `dir_key`)

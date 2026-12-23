@@ -7,6 +7,8 @@ mod achievement_guides;
 mod achievement_lists;
 mod achievement_marks;
 mod art;
+#[cfg(test)]
+mod big_library;
 mod builds;
 mod collections;
 mod corrections;
@@ -340,7 +342,7 @@ fn tidy_images(state: &AppState) {
 fn publish_image(app: &tauri::AppHandle, state: &AppState, job: &images::Job, file: PathBuf) {
     if let Ok(mut cache) = lock(&state.images) {
         cache.record(job);
-        if let Err(e) = cache.save() {
+        if let Err(e) = cache.save_regularly() {
             log::warn!("Index des images non enregistré : {e}");
         }
     }

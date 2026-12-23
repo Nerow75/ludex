@@ -19,11 +19,11 @@
 
 use crate::library::{art_url, Game};
 use serde::{Deserialize, Serialize};
-use std::collections::BTreeMap;
+use std::collections::{BTreeMap, HashSet};
 use std::fs;
 use std::io::Read;
 use std::path::{Path, PathBuf};
-use std::time::{Duration, SystemTime, UNIX_EPOCH};
+use std::time::{Duration, Instant, SystemTime, UNIX_EPOCH};
 
 /// Hôtes autorisés, comparés à l'identique (aucun sous-domaine, aucun port).
 const HOSTS: &[&str] = &["cdn.cloudflare.steamstatic.com", "shared.akamai.steamstatic.com", STORE_HOST];
@@ -32,6 +32,7 @@ pub const STORE_HOST: &str = "store-images.s-microsoft.com";
 const MAX_BYTES: u64 = 8 * 1024 * 1024;
 const RETRY_MISSING: u64 = 7 * 24 * 3600;
 const PURGE_AFTER: u64 = 60 * 24 * 3600;
+const SAVE_EVERY: Duration = Duration::from_secs(5);
 /// Images gardées en cache, de la plus visible à la moins visible (ordre des téléchargements).
 pub const KINDS: [&str; 3] = ["cover", "hero", "logo"];
 pub const EXTENSIONS: [&str; 3] = ["jpg", "png", "webp"];
@@ -268,6 +269,7 @@ struct Index {
 pub struct ImageCache {
     root: PathBuf,
     index: Index,
+    saved: Option<Instant>,
 }
 
 impl ImageCache {
@@ -279,7 +281,7 @@ impl ImageCache {
             // Fichiers sans URL d'origine connue : retéléchargés, puis remplacés.
             index = Index { version: INDEX_VERSION, ..Index::default() };
         }
-        ImageCache { root, index }
+        ImageCache { root, index, saved: None }
     }
 
     pub fn root(&self) -> &Path {
@@ -292,6 +294,14 @@ impl ImageCache {
         let tmp = path.with_extension("json.tmp");
         fs::write(&tmp, serde_json::to_vec(&self.index).map_err(|e| e.to_string())?).map_err(|e| e.to_string())?;
         fs::rename(&tmp, &path).map_err(|e| e.to_string())
+    }
+
+    pub fn save_regularly(&mut self) -> Result<(), String> {
+        if self.saved.is_some_and(|at| at.elapsed() < SAVE_EVERY) {
+            return Ok(());
+        }
+        self.saved = Some(Instant::now());
+        self.save()
     }
 
     /// Fichier en cache d'une image, s'il vient bien de cette URL.
@@ -332,6 +342,7 @@ impl ImageCache {
     /// d'abord.
     pub fn to_download(&self, games: &[Game]) -> Vec<Job> {
         let mut jobs: Vec<Job> = Vec::new();
+        let mut taken = HashSet::new();
         for kind in KINDS {
             for game in games {
                 let dir = game_dir(game);
@@ -340,7 +351,7 @@ impl ImageCache {
                     continue;
                 }
                 let job = Job { game_id: game.id.clone(), dir, kind, url: url.to_string() };
-                if !jobs.iter().any(|j| j.key() == job.key()) {
+                if taken.insert(job.key()) {
                     jobs.push(job);
                 }
             }

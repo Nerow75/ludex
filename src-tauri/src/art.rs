@@ -22,7 +22,7 @@ use std::time::{Duration, SystemTime, UNIX_EPOCH};
 const RETRY_AFTER: u64 = 30 * 24 * 3600;
 /// À augmenter quand les règles de correspondance ou le contenu du cache changent : tous les
 /// titres sont alors cherchés de nouveau.
-const MATCHING_VERSION: u32 = 4;
+pub(crate) const MATCHING_VERSION: u32 = 4;
 const SEARCH: &str = "https://store.steampowered.com/api/storesearch/";
 const CDN: &str = "https://cdn.cloudflare.steamstatic.com/steam/apps";
 const ITEMS: &str = "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/";
