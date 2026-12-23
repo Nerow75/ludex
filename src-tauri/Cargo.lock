@@ -2416,6 +2416,7 @@ dependencies = [
  "time",
  "ureq",
  "url",
+ "webview2-com",
  "windows",
  "winreg 0.55.0",
  "zip",

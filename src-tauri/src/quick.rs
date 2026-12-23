@@ -142,8 +142,9 @@ pub fn setup<R: Runtime>(app: &AppHandle<R>, text: &str) {
     if let Err(e) = app.global_shortcut().register(shortcut) {
         return log::warn!("Recherche rapide désactivée : le raccourci « {text} » est peut-être déjà pris par une autre application ({e}).");
     }
-    if let Err(e) = create(app) {
-        log::warn!("Fenêtre de recherche rapide non créée : {e}");
+    match create(app) {
+        Ok(window) => crate::rest::hide(&window),
+        Err(e) => log::warn!("Fenêtre de recherche rapide non créée : {e}"),
     }
 }
 
@@ -192,7 +193,7 @@ pub fn toggle<R: Runtime>(app: &AppHandle<R>) {
         return;
     };
     if window.is_visible().unwrap_or(false) && window.is_focused().unwrap_or(false) {
-        let _ = window.hide();
+        crate::rest::hide(&window);
     } else {
         show(app, &window);
     }
@@ -219,7 +220,9 @@ fn show<R: Runtime>(app: &AppHandle<R>, window: &WebviewWindow<R>) {
             let _ = window.center();
         }
     }
+    crate::rest::wake(window);
     let _ = window.show();
+    crate::rest::sync(app, LABEL);
     let _ = window.set_focus();
     let _ = app.emit_to(LABEL, SHOW_EVENT, ());
 }
@@ -227,7 +230,7 @@ fn show<R: Runtime>(app: &AppHandle<R>, window: &WebviewWindow<R>) {
 /// Cache la fenêtre (Échap, jeu lancé, perte du focus).
 pub fn hide<R: Runtime>(app: &AppHandle<R>) {
     if let Some(window) = app.get_webview_window(LABEL) {
-        let _ = window.hide();
+        crate::rest::hide(&window);
     }
 }
 
