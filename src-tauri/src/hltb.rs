@@ -30,7 +30,7 @@ use std::time::{Duration, Instant, SystemTime, UNIX_EPOCH};
 const REFRESH_AFTER: u64 = 30 * 24 * 3600;
 /// À augmenter quand les règles de correspondance ou le contenu du cache changent : tous les
 /// titres sont alors redemandés.
-const CACHE_VERSION: u32 = 1;
+pub(crate) const CACHE_VERSION: u32 = 1;
 const SITE: &str = "https://howlongtobeat.com";
 /// Point d'entrée de la recherche connu à ce jour.
 const DEFAULT_ENDPOINT: &str = "/api/search/site";
@@ -147,7 +147,7 @@ fn other_title(game: &Game) -> Option<String> {
     (compact(&other) != compact(&game.title)).then_some(other)
 }
 
-fn key(title: &str, year: Option<i32>) -> String {
+pub(crate) fn key(title: &str, year: Option<i32>) -> String {
     match year {
         Some(y) => format!("{}@{y}", compact(title)),
         None => compact(title),
@@ -475,7 +475,7 @@ impl HltbCache {
         cache
     }
 
-    fn save(&self) -> Result<(), String> {
+    pub(crate) fn save(&self) -> Result<(), String> {
         if let Some(dir) = self.path.parent() {
             fs::create_dir_all(dir).map_err(|e| e.to_string())?;
         }

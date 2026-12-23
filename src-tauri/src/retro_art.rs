@@ -72,18 +72,15 @@ impl Repo {
     /// Image d'une ROM : même nom, sinon même titre nettoyé avec la meilleure région.
     fn best(&self, stem: &str) -> Option<&str> {
         let exact = file_safe(stem);
-        if let Some(name) = self.names.iter().find(|n| **n == exact) {
+        let same_title = |k: &str| self.index.get(k).into_iter().flatten().map(|&i| self.names[i].as_str());
+        if let Some(name) = same_title(&key(&exact)).find(|n| **n == exact) {
             return Some(name);
         }
         let k = key(stem);
         if k.len() < 2 {
             return None;
         }
-        self.index
-            .get(&k)?
-            .iter()
-            .map(|&i| self.names[i].as_str())
-            .min_by_key(|n| (region_rank(n), n.len()))
+        same_title(&k).min_by_key(|n| (region_rank(n), n.len()))
     }
 }
 

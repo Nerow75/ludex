@@ -24,7 +24,7 @@ use std::time::{Duration, SystemTime, UNIX_EPOCH};
 
 const REFRESH_AFTER: u64 = 30 * 24 * 3600;
 /// À augmenter quand le contenu du cache change : tout est alors redemandé.
-const CACHE_VERSION: u32 = 2;
+pub(crate) const CACHE_VERSION: u32 = 2;
 const ITEMS: &str = "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/";
 const TAG_LIST: &str = "https://api.steampowered.com/IStoreService/GetTagList/v1/";
 /// Appids par requête.
@@ -430,7 +430,7 @@ impl MetaCache {
         self.lang.is_some_and(|l| l != crate::i18n::current())
     }
 
-    fn save(&self) -> Result<(), String> {
+    pub(crate) fn save(&self) -> Result<(), String> {
         if let Some(dir) = self.path.parent() {
             fs::create_dir_all(dir).map_err(|e| e.to_string())?;
         }

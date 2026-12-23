@@ -660,7 +660,7 @@ pub fn game_running(game: &Game) -> bool {
     running_processes(&mut None).iter().any(|p| session.owns(&p.exe))
 }
 
-mod outside;
+pub(crate) mod outside;
 
 #[cfg(all(test, windows))]
 mod rehearsal;
