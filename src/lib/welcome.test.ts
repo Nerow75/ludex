@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it } from "vitest";
-import { fillWall, foundSoFar, scanSettled, shownCovers, sourceList, STEPS, stepAfter, summarize, WALL_COLUMNS, WALL_ROWS, wallGames } from "./welcome";
+import { fillWall, foundSoFar, keepPlaces, scanSettled, shownCovers, sourceList, STEPS, stepAfter, summarize, WALL_COLUMNS, WALL_ROWS, wallGames } from "./welcome";
 import { setLang } from "./i18n";
 import type { Platform, SourceReport } from "./api";
 import { jeu } from "../test/jeu";
@@ -119,6 +119,21 @@ describe("wallGames", () => {
   it("écarte les jeux masqués et les outils, s'arrête au nombre de places", () => {
     expect(wallGames([jeu({ hidden: true }), jeu({ isTool: true })])).toEqual([]);
     expect(wallGames(Array.from({ length: 60 }, () => jeu()))).toHaveLength(PLACES);
+  });
+});
+
+describe("keepPlaces", () => {
+  it("un jeu déjà montré garde sa place quand la jaquette d'un autre arrive", () => {
+    const [a, b, c] = [jeu({ id: "a" }), jeu({ id: "b" }), jeu({ id: "c", coverUrl: "c.jpg" })];
+    expect(keepPlaces(["a", "b"], [a, b, c], wallGames([a, b, c])).map((g) => g.id)).toEqual(["a", "b", "c"]);
+  });
+
+  it("reprend la fiche à jour, oublie un jeu disparu, s'arrête au nombre de places", () => {
+    const vieux = jeu({ id: "a" });
+    const neuf = { ...vieux, coverUrl: "a.jpg" };
+    expect(keepPlaces(["a", "parti"], [neuf], [neuf])).toEqual([neuf]);
+    const beaucoup = Array.from({ length: 60 }, () => jeu());
+    expect(keepPlaces([beaucoup[59].id], beaucoup, beaucoup)).toHaveLength(PLACES);
   });
 });
 

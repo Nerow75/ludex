@@ -77,6 +77,13 @@ export function wallGames<T extends Pick<Game, "coverUrl" | "hidden" | "isTool" 
     .slice(0, WALL_SLOTS);
 }
 
+export function keepPlaces<T extends { id: string }>(placed: readonly string[], games: readonly T[], ranked: readonly T[]): T[] {
+  const byId = new Map(games.map((g) => [g.id, g]));
+  const kept = placed.flatMap((id) => byId.get(id) ?? []);
+  const taken = new Set(kept.map((g) => g.id));
+  return [...kept, ...ranked.filter((g) => !taken.has(g.id))].slice(0, WALL_SLOTS);
+}
+
 export function fillWall<T>(games: readonly T[]): (T | null)[] {
   const slots: (T | null)[] = Array(WALL_SLOTS).fill(null);
   games.slice(0, WALL_SLOTS).forEach((g, i) => {
