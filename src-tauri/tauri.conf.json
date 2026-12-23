@@ -74,7 +74,8 @@
         "installMode": "currentUser",
         "languages": ["English", "French", "SimpChinese", "Russian", "Spanish", "PortugueseBR", "German", "Japanese", "Korean", "Turkish", "TradChinese", "Italian", "Ukrainian", "Dutch", "Swedish"],
         "displayLanguageSelector": false,
-        "installerIcon": "icons/icon.ico"
+        "installerIcon": "icons/icon.ico",
+        "installerHooks": "nsis/hooks.nsh"
       }
     }
   },
