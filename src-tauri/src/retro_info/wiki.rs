@@ -1,5 +1,5 @@
 use super::rdb::Facts;
-use super::{emulated, key, now, usable};
+use super::{Failure, emulated, key, now, usable};
 use crate::i18n::{self, Lang};
 use crate::library::Game;
 use crate::library::emulation::EmuInfo;
@@ -18,6 +18,8 @@ const FILE: &str = "wikipedia.json";
 const MAX_CACHE: u64 = 32 << 20;
 const FOUND_STALE: u64 = 180 * 86_400;
 const MISSING_STALE: u64 = 45 * 86_400;
+const REFUSED_PAUSE: u64 = 86_400;
+const MAX_REFUSED: usize = 3;
 const MAX_ANSWER: u64 = 16 << 20;
 const PAUSE: Duration = Duration::from_millis(1100);
 const LONGEST_WAIT: u64 = 90;
@@ -76,12 +78,18 @@ pub struct Article {
 #[serde(default, rename_all = "camelCase")]
 pub struct Page {
     checked: u64,
+    #[serde(skip_serializing_if = "is_zero")]
+    refused: u64,
     #[serde(skip_serializing_if = "Option::is_none")]
     pub name: Option<String>,
     #[serde(skip_serializing_if = "Facts::is_empty")]
     pub facts: Facts,
     #[serde(skip_serializing_if = "BTreeMap::is_empty")]
     articles: BTreeMap<String, Article>,
+}
+
+fn is_zero(value: &u64) -> bool {
+    *value == 0
 }
 
 impl Page {
@@ -92,7 +100,7 @@ impl Page {
 
     fn fresh(&self, now: u64) -> bool {
         let limit = if self.name.is_some() { FOUND_STALE } else { MISSING_STALE };
-        now.saturating_sub(self.checked) <= limit
+        now.saturating_sub(self.checked) <= limit || now.saturating_sub(self.refused) <= REFUSED_PAUSE
     }
 }
 
@@ -193,27 +201,65 @@ pub fn start(games: &[Game], dir: &Path) -> Option<Work> {
 
 pub fn run(work: Work, dir: &Path, mut done: impl FnMut()) {
     let mut client = Client { agent: crate::net::agent(Duration::from_secs(20)), started: false };
-    for batch in work.queries.chunks(BATCH) {
-        match read(batch, |host, params| client.ask(host, params)) {
-            Ok(pages) => {
-                crate::diagnostic::ok(crate::diagnostic::Service::Wikipedia);
-                let saved = with_pages(dir, |p| {
-                    p.pages.extend(pages);
-                    save(p)
-                });
-                if let Err(e) = saved {
-                    log::warn!("Descriptions Wikipédia non enregistrées : {e}");
-                }
-                done();
-            }
-            Err(e) => {
-                crate::diagnostic::failed(crate::diagnostic::Service::Wikipedia, &e);
-                log::warn!("Descriptions Wikipédia interrompues : {e}");
-                break;
-            }
+    let result = each(&work.queries, |batch| read(batch, |host, params| client.ask(host, params)), |pages| {
+        let saved = with_pages(dir, |p| {
+            store(p, pages);
+            save(p)
+        });
+        if let Err(e) = saved {
+            log::warn!("Descriptions Wikipédia non enregistrées : {e}");
+        }
+        done();
+    });
+    match result {
+        Ok(()) => crate::diagnostic::ok(crate::diagnostic::Service::Wikipedia),
+        Err(e) => {
+            crate::diagnostic::failed(crate::diagnostic::Service::Wikipedia, &e);
+            log::warn!("Descriptions Wikipédia interrompues : {e}");
         }
     }
     BUSY.store(false, Ordering::SeqCst);
+}
+
+fn store(pages: &mut Pages, read: Vec<(String, Page)>) {
+    for (id, page) in read {
+        match pages.pages.get_mut(&id) {
+            Some(known) if page.refused > 0 => known.refused = page.refused,
+            _ => drop(pages.pages.insert(id, page)),
+        }
+    }
+}
+
+fn each(queries: &[Query], mut read: impl FnMut(&[Query]) -> Result<Vec<(String, Page)>, Failure>, mut keep: impl FnMut(Vec<(String, Page)>)) -> Result<(), String> {
+    let mut in_a_row = 0;
+    for batch in queries.chunks(BATCH) {
+        match read(batch) {
+            Ok(pages) => {
+                in_a_row = 0;
+                keep(pages);
+                continue;
+            }
+            Err(Failure::Down(e)) => return Err(e),
+            Err(Failure::Refused(e)) => log::warn!("Descriptions Wikipédia, lot refusé, repris jeu par jeu : {e}"),
+        }
+        for query in batch {
+            match read(std::slice::from_ref(query)) {
+                Ok(pages) => {
+                    in_a_row = 0;
+                    keep(pages);
+                }
+                Err(Failure::Down(e)) => return Err(e),
+                Err(Failure::Refused(e)) => {
+                    in_a_row += 1;
+                    keep(vec![(query.id.clone(), Page { refused: now(), ..Page::default() })]);
+                    if in_a_row >= MAX_REFUSED {
+                        return Err(e);
+                    }
+                }
+            }
+        }
+    }
+    Ok(())
 }
 
 struct Client {
@@ -222,7 +268,7 @@ struct Client {
 }
 
 impl Client {
-    fn ask(&mut self, host: &str, params: &[(&str, &str)]) -> Result<Value, String> {
+    fn ask(&mut self, host: &str, params: &[(&str, &str)]) -> Result<Value, Failure> {
         for _ in 0..TRIES {
             if self.started {
                 std::thread::sleep(PAUSE);
@@ -233,7 +279,10 @@ impl Client {
                 request = request.query(name, value);
             }
             let answer = match request.call() {
-                Ok(response) => serde_json::from_reader::<_, Value>(crate::net::checked(response, &[])?.into_reader().take(MAX_ANSWER)).map_err(|e| e.to_string())?,
+                Ok(response) => {
+                    let body = crate::net::checked(response, &[]).map_err(Failure::Down)?.into_reader().take(MAX_ANSWER);
+                    serde_json::from_reader::<_, Value>(body).map_err(|e| if e.is_io() { Failure::Down(e.to_string()) } else { Failure::Refused(e.to_string()) })?
+                }
                 Err(ureq::Error::Status(429, response)) => {
                     let wait = response.header("Retry-After").and_then(|v| v.trim().parse::<u64>().ok()).unwrap_or(30);
                     if wait > LONGEST_WAIT {
@@ -242,19 +291,19 @@ impl Client {
                     std::thread::sleep(Duration::from_secs(wait + 1));
                     continue;
                 }
-                Err(ureq::Error::Status(code, _)) => return Err(tr!("réponse {code} de {host}", "{host} answered {code}")),
-                Err(e) => return Err(e.to_string()),
+                Err(ureq::Error::Status(code, _)) => return Err(Failure::Refused(tr!("réponse {code} de {host}", "{host} answered {code}"))),
+                Err(e) => return Err(Failure::Down(e.to_string())),
             };
             return match answer["error"]["code"].as_str() {
-                Some(code) => Err(tr!("{host} a refusé la demande : {code}", "{host} refused the request: {code}")),
+                Some(code) => Err(Failure::Refused(tr!("{host} a refusé la demande : {code}", "{host} refused the request: {code}"))),
                 None => Ok(answer),
             };
         }
-        Err(tr!("{host} demande d'attendre", "{host} asks to wait"))
+        Err(Failure::Down(tr!("{host} demande d'attendre", "{host} asks to wait")))
     }
 }
 
-fn read(batch: &[Query], mut ask: impl FnMut(&str, &[(&str, &str)]) -> Result<Value, String>) -> Result<Vec<(String, Page)>, String> {
+fn read(batch: &[Query], mut ask: impl FnMut(&str, &[(&str, &str)]) -> Result<Value, Failure>) -> Result<Vec<(String, Page)>, Failure> {
     let mut hits: Vec<Vec<String>> = Vec::new();
     for q in batch {
         let search = format!("{} haswbstatement:P400=Q{}", q.words, q.platform);
@@ -322,6 +371,7 @@ fn read(batch: &[Query], mut ask: impl FnMut(&str, &[(&str, &str)]) -> Result<Va
             };
             let page = matches.first().map(|e| Page {
                 checked,
+                refused: 0,
                 name: label(e),
                 facts: facts(e, q.platform, &names),
                 articles: ["fr", "en"].into_iter().filter_map(|lang| matches.iter().find_map(|e| article(lang, e))).collect(),
@@ -563,7 +613,52 @@ mod tests {
             i18n::with(lang, || assert_eq!(page.article(), Some((code, &Article { title: title.into(), text: INTRO.into() }))));
         }
         assert_eq!(pages[1].1.name, None);
-        assert!(read(&[query("nes", "A b")], |_, _| Err("coupé".into())).is_err());
+        assert!(read(&[query("nes", "A b")], |_, _| Err(Failure::Down("coupé".into()))).is_err());
+    }
+
+    #[test]
+    fn a_refused_game_no_longer_blocks_the_next_ones() {
+        let all: Vec<Query> = (0..25).map(|n| query("snes", &format!("Jeu {n}"))).collect();
+        let run = |bad: &[usize], down: Option<usize>| {
+            let has = |batch: &[Query], n: usize| batch.iter().any(|q| q.id == all[n].id);
+            let (mut found, mut refused, mut asked) = (0, Vec::new(), 0);
+            let result = each(
+                &all,
+                |batch| {
+                    asked += 1;
+                    if down.is_some_and(|n| has(batch, n)) {
+                        return Err(Failure::Down("coupé".into()));
+                    }
+                    if bad.iter().any(|&n| has(batch, n)) {
+                        return Err(Failure::Refused("réponse 500".into()));
+                    }
+                    Ok(batch.iter().map(|q| (q.id.clone(), Page { checked: 1, ..Page::default() })).collect())
+                },
+                |pages| {
+                    found += pages.iter().filter(|(_, p)| p.refused == 0).count();
+                    refused.extend(pages.into_iter().filter(|(_, p)| p.refused > 0).map(|(id, _)| id));
+                },
+            );
+            (found, refused, asked, result.is_ok())
+        };
+        assert_eq!(run(&[], None), (25, vec![], 3, true));
+        assert_eq!(run(&[3], None), (24, vec!["snes/jeu3".to_string()], 13, true));
+        assert_eq!(run(&[], Some(12)), (10, vec![], 2, false));
+        let everything: Vec<usize> = (0..25).collect();
+        let (found, refused, asked, whole) = run(&everything, None);
+        assert_eq!((found, refused.len(), asked, whole), (0, MAX_REFUSED, 1 + MAX_REFUSED, false));
+    }
+
+    #[test]
+    fn a_refusal_waits_a_day_and_keeps_the_known_page() {
+        let known = Page { checked: 5, name: Some("Kirby".into()), ..Page::default() };
+        let mut pages = Pages { pages: BTreeMap::from([("gb/kirby".to_string(), known)]), ..Pages::default() };
+        let refusal = Page { refused: now(), ..Page::default() };
+        store(&mut pages, vec![("gb/kirby".into(), refusal.clone()), ("gb/autre".into(), refusal)]);
+        assert_eq!(pages.pages["gb/kirby"].name.as_deref(), Some("Kirby"));
+        assert!(pages.pages.values().all(|p| p.fresh(now()) && !p.fresh(now() + REFUSED_PAUSE + 10)));
+        store(&mut pages, vec![("gb/kirby".into(), Page { checked: 9, ..Page::default() })]);
+        assert_eq!(pages.pages["gb/kirby"], Page { checked: 9, ..Page::default() });
     }
 
     #[test]
@@ -640,10 +735,10 @@ mod tests {
                         println!("{host} {:?} → {}", params[2], answer.to_string().chars().take(300).collect::<String>());
                         return Ok(answer);
                     }
-                    Err(e) => println!("{host} : {e}"),
+                    Err(e) => println!("{host} : {e:?}"),
                 }
             }
-            Err("abandon".into())
+            Err(Failure::Down("abandon".into()))
         });
         for (id, page) in pages.unwrap() {
             println!("{id} → {page:#?}");

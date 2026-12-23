@@ -141,6 +141,12 @@ pub fn apply(game: &mut Game, dir: &Path, meta: &MetaCache) {
     game.details = Some(details(info, &facts, page.as_ref(), meta));
 }
 
+#[derive(Debug)]
+enum Failure {
+    Refused(String),
+    Down(String),
+}
+
 pub struct Work {
     systems: Vec<&'static systems::System>,
 }
@@ -175,7 +181,11 @@ pub fn run(work: Work, dir: &Path, mut done: impl FnMut()) {
                 }
                 done();
             }
-            Err(e) => {
+            Err(Failure::Refused(e)) => {
+                crate::diagnostic::failed(crate::diagnostic::Service::RetroInfo, &e);
+                log::warn!("Fiches libretro, base illisible ({}) : {e}", system.id);
+            }
+            Err(Failure::Down(e)) => {
                 crate::diagnostic::failed(crate::diagnostic::Service::RetroInfo, &e);
                 log::warn!("Fiches libretro ({}) : {e}", system.id);
                 break;
@@ -189,19 +199,19 @@ fn address(repo: &str) -> String {
     format!("{BASE}{}.rdb", repo.replace('_', "%20"))
 }
 
-fn fetch(agent: &ureq::Agent, repo: &str) -> Result<BTreeMap<String, Facts>, String> {
+fn fetch(agent: &ureq::Agent, repo: &str) -> Result<BTreeMap<String, Facts>, Failure> {
     let response = match agent.get(&address(repo)).call() {
-        Ok(response) => crate::net::checked(response, &[])?,
+        Ok(response) => crate::net::checked(response, &[]).map_err(Failure::Down)?,
         Err(ureq::Error::Status(404, _)) => return Ok(BTreeMap::new()),
-        Err(ureq::Error::Status(code, _)) => return Err(tr!("réponse {code} de GitHub", "GitHub answered {code}")),
-        Err(e) => return Err(e.to_string()),
+        Err(ureq::Error::Status(code, _)) => return Err(Failure::Down(tr!("réponse {code} de GitHub", "GitHub answered {code}"))),
+        Err(e) => return Err(Failure::Down(e.to_string())),
     };
     let mut body = Vec::new();
-    response.into_reader().take(MAX_BODY + 1).read_to_end(&mut body).map_err(|e| e.to_string())?;
+    response.into_reader().take(MAX_BODY + 1).read_to_end(&mut body).map_err(|e| Failure::Down(e.to_string()))?;
     if body.len() as u64 > MAX_BODY {
-        return Err(tr!("base libretro trop volumineuse", "libretro database too large"));
+        return Err(Failure::Refused(tr!("base libretro trop volumineuse", "libretro database too large")));
     }
-    rdb::parse(&body)
+    rdb::parse(&body).map_err(Failure::Refused)
 }
 
 #[cfg(test)]
@@ -314,7 +324,7 @@ mod tests {
                 let agent = &agent;
                 scope.spawn(move || {
                     for repo in part {
-                        let games = fetch(agent, repo).unwrap_or_else(|e| panic!("{repo} : {e}"));
+                        let games = fetch(agent, repo).unwrap_or_else(|e| panic!("{repo} : {e:?}"));
                         let share = |f: fn(&Facts) -> bool| 100 * games.values().filter(|g| f(g)).count() / games.len().max(1);
                         println!(
                             "{repo:50} {:6} titres, genre {:3} %, année {:3} %, studio {:3} %",
