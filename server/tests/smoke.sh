@@ -37,7 +37,7 @@ want "guide copie refuse" "$(call b save_guide "$tip")" '409 *guide_exists*'
 want "guide lu sans compte" "$(curl -sS -m 10 -X POST "$url/rpc/game_guides" -H 'Content-Type: application/json' -d '{"steam":null,"title_key":"hades"}')" '*forgeron*'
 head -c 60000 /dev/zero | tr '\0' 'a' >/tmp/ludex-big
 want "envoi trop gros refuse" "$(curl -s -m 10 -o /dev/null -w '%{http_code}' -X POST "$url/rpc/report" -H 'Content-Type: application/json' --data-binary @/tmp/ludex-big)" '4*'
-want "page des regles" "$(curl -s -m 10 -o /dev/null -w '%{http_code}' "$url/")" '200'
+want "page des regles" "$(curl -s -m 10 -o /dev/null -w '%{http_code}' "$url/regles/")" '200'
 docker compose exec -T backup sh -c 'pg_dump -n ludex -Fc -f /tmp/x && pg_restore -l /tmp/x | grep -q "TABLE DATA ludex members"'
 owner "create database essai_retour" >/dev/null
 docker compose exec -T backup cat /tmp/x | docker exec -i "${SUPABASE_DB:-supabase-db}" pg_restore -h 127.0.0.1 -U postgres -d essai_retour --exit-on-error

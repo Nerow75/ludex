@@ -9,7 +9,7 @@ Dans un Supabase auto-hébergé déjà en place, sous un schéma à part nommé 
 | Service ajouté | Rôle | Joignable depuis |
 |---|---|---|
 | `api` | PostgREST propre à Ludex, qui n'expose que les fonctions permises du schéma `ludex` | le réseau interne seulement |
-| `web` | Caddy : laisse passer `POST /rpc/<fonction>` (32 Ko au plus) et la page des règles | le tunnel |
+| `web` | Caddy : laisse passer `POST /rpc/<fonction>` (32 Ko au plus) et les pages de `web/site` : règles à `/regles/`, accueil à `/` | le tunnel |
 | `tunnel` | Cloudflare Tunnel, connexion sortante, aucun port ouvert sur la box. Éteint par défaut | Internet |
 | `backup` | une copie du schéma `ludex` par jour, 14 jours gardés, et le ménage des vieilles données | le réseau interne seulement |
 
@@ -51,6 +51,10 @@ Un tunnel à part, même s'il en existe déjà un pour d'autres sites : Ludex re
 « Bot Fight Mode » doit être coupé sur ce domaine : il vaut pour tout le domaine, ne se contourne pas sur l'offre gratuite et peut bloquer Ludex.
 
 Fermer tout de suite : `docker compose stop tunnel`. Ludex affiche alors que l'espace en ligne ne répond pas, et le reste marche.
+
+## Site en page d'accueil
+
+Sans site, `/` renvoie vers `/regles/`. Pour y mettre le site de Ludex : `SITE_URL=https://<hôte> npm run site` sur un PC, copier `dist-site/` sur le NAS, puis dans le dossier `sh publish-site.sh DOSSIER`. L'ancienne version reste dans `data/site-precedent`. Aucun conteneur ne redémarre, et `/rpc/` et `/regles/` ne changent pas.
 
 ## Administrer
 

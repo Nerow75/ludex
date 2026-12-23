@@ -470,7 +470,7 @@ pub async fn hub_set_moderator(app: AppHandle, id: String, moderator: bool) -> R
 #[tauri::command]
 pub fn hub_rules(app: AppHandle) -> Result<(), String> {
     let state = app.state::<State>();
-    app.opener().open_url(state.client()?.base(), None::<&str>).map_err(|e| tr!("Impossible d'ouvrir le navigateur : {e}", "Couldn't open the browser: {e}"))
+    app.opener().open_url(format!("{}/regles/", state.client()?.base()), None::<&str>).map_err(|e| tr!("Impossible d'ouvrir le navigateur : {e}", "Couldn't open the browser: {e}"))
 }
 
 #[cfg(test)]

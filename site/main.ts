@@ -1,4 +1,4 @@
-import "@fontsource-variable/geist";
+import "@fontsource-variable/sn-pro";
 import "@fontsource-variable/geist-mono";
 import "@fontsource-variable/tektur";
 import "@fontsource-variable/pixelify-sans";
