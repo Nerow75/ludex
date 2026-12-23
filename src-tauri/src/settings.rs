@@ -327,12 +327,10 @@ pub fn show_all_hidden(app: AppHandle) -> Result<Vec<String>, String> {
     let state = app.state::<AppState>();
     let ids = {
         let mut data = lock(&state.data)?;
-        let ids = data.show_all_hidden();
-        if ids.is_empty() {
-            return Ok(ids);
+        if data.hidden.is_empty() {
+            return Ok(Vec::new());
         }
-        data.save(&state.data_path)?;
-        ids
+        data.change(&state.data_path, |data| Ok(data.show_all_hidden()))?
     };
     for g in lock(&state.games)?.iter_mut().filter(|g| ids.contains(&g.id)) {
         g.hidden = false;

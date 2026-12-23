@@ -465,8 +465,10 @@ fn save_todo(state: &AppState, game: &Game, todo: Vec<String>) -> Result<Vec<Str
     if data.achievement_todo.get(&game.id).map_or(todo.is_empty(), |known| *known == todo) {
         return Ok(todo);
     }
-    data.set_achievement_todo(&game.id, todo.clone());
-    data.save(&state.data_path)?;
+    data.change(&state.data_path, |data| {
+        data.set_achievement_todo(&game.id, todo.clone());
+        Ok(())
+    })?;
     Ok(todo)
 }
 

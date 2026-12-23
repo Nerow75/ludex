@@ -401,6 +401,15 @@ impl UserData {
         fs::rename(&tmp, path).map_err(|e| tr!("Enregistrement impossible : {e}", "Couldn't save: {e}"))
     }
 
+    pub fn change<R>(&mut self, path: &Path, edit: impl FnOnce(&mut UserData) -> Result<R, String>) -> Result<R, String> {
+        let before = self.clone();
+        let result = edit(self).and_then(|out| self.save(path).map(|()| out));
+        if result.is_err() {
+            *self = before;
+        }
+        result
+    }
+
     /// Ludex a déjà servi : une préférence retenue, ou l'explication de la zone de notification vue.
     pub fn has_history(&self) -> bool {
         self.settings.tray_hint_shown || self.has_content()
@@ -696,6 +705,7 @@ impl UserData {
             || self.shown.contains(id)
             || self.launched.contains_key(id)
             || self.playtime.contains_key(id)
+            || self.exes.contains_key(id)
             || self.titles.contains_key(id)
             || self.aliases.contains_key(id)
             || self.genres.contains_key(id)
@@ -786,6 +796,32 @@ mod tests {
         let mut names: Vec<String> = fs::read_dir(dir).unwrap().flatten().map(|e| e.file_name().to_string_lossy().into_owned()).collect();
         names.sort();
         names
+    }
+
+    #[test]
+    fn a_change_refused_or_not_written_leaves_the_memory_as_it_was() {
+        let dir = temp("change");
+        fs::create_dir_all(&dir).unwrap();
+        let file = dir.join("user-data.json");
+        let mut data = UserData::default();
+        let like = |id: &'static str| {
+            move |d: &mut UserData| {
+                d.set_favorite(id, true);
+                Ok(())
+            }
+        };
+        data.change(&file, like("steam:1")).unwrap();
+        assert!(UserData::load(&file).favorites.contains("steam:1"));
+
+        let refused: Result<(), String> = data.change(&file, |d| {
+            d.set_favorite("steam:2", true);
+            Err("non".into())
+        });
+        assert_eq!(refused, Err("non".into()));
+        assert!(data.change(&file.join("impossible.json"), like("steam:3")).is_err());
+        assert_eq!(data.favorites, BTreeSet::from(["steam:1".to_string()]));
+        assert_eq!(UserData::load(&file).favorites, data.favorites);
+        let _ = fs::remove_dir_all(dir);
     }
 
     #[test]

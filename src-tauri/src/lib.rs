@@ -1011,9 +1011,10 @@ async fn choose_saves_dir(app: tauri::AppHandle, window: tauri::WebviewWindow) -
         let Some(picked) = dialog.blocking_pick_folder().and_then(|f| f.into_path().ok()) else { return Ok(None) };
         let dir = saves::check_dir(&picked)?;
         let shown = dir.display().to_string();
-        let mut data = lock(&state.data)?;
-        data.settings.saves_dir = Some(dir);
-        data.save(&state.data_path)?;
+        lock(&state.data)?.change(&state.data_path, |data| {
+            data.settings.saves_dir = Some(dir);
+            Ok(())
+        })?;
         Ok(Some(shown))
     })
     .await
@@ -1702,8 +1703,10 @@ fn auto_rescan(app: &tauri::AppHandle, only_if_stale: bool) -> bool {
 fn update_data(state: &AppState, id: &str, change: impl FnOnce(&mut UserData, &Game)) -> Result<(), String> {
     let game = find_game(state, id)?;
     let mut data = lock(&state.data)?;
-    change(&mut data, &game);
-    data.save(&state.data_path)?;
+    data.change(&state.data_path, |data| {
+        change(data, &game);
+        Ok(())
+    })?;
     if let Some(g) = lock(&state.games)?.iter_mut().find(|g| g.id == id) {
         data.apply(g);
     }
@@ -2015,12 +2018,7 @@ fn save_and_rescan<R>(
     scanning: MutexGuard<'_, ()>,
     change: impl FnOnce(&mut UserData) -> R,
 ) -> Result<(R, ScanResult), String> {
-    let out = {
-        let mut data = lock(&state.data)?;
-        let out = change(&mut data);
-        data.save(&state.data_path)?;
-        out
-    };
+    let out = lock(&state.data)?.change(&state.data_path, |data| Ok(change(data)))?;
     let (scan, _) = rescan(app, state, scanning)?;
     Ok((out, scan))
 }
@@ -2181,8 +2179,10 @@ fn set_genres(state: State<'_, AppState>, id: String, genres: Vec<String>) -> Re
     let genres = corrections::clean_genres(&genres)?;
     let mut fresh = find_game(&state, &id)?;
     let mut data = lock(&state.data)?;
-    data.set_genres(&fresh.id, genres);
-    data.save(&state.data_path)?;
+    data.change(&state.data_path, |data| {
+        data.set_genres(&fresh.id, genres);
+        Ok(())
+    })?;
     // Fiche refaite depuis le cache (genres de Steam), puis la correction s'il y en a une. Le cache
     // est relâché avant de prendre la bibliothèque (`publish_details` les prend dans l'autre sens).
     fresh.details = None;

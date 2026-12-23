@@ -202,15 +202,13 @@ fn change(app: &AppHandle, id: &str, achievement: &str, edit: impl FnOnce(&Game,
     let state = app.state::<AppState>();
     let game = crate::find_game(&state, id)?;
     check_listed(&state, &game, achievement)?;
-    let marks = {
-        let mut data = lock(&state.data)?;
+    let marks = lock(&state.data)?.change(&state.data_path, |data| {
         let mut marks = data.achievement_marks.get(&game.id).cloned().unwrap_or_default();
         edit(&game, marks.entry(achievement.to_string()).or_default())?;
         let marks = clean_marks(marks);
         data.set_achievement_marks(&game.id, marks.clone());
-        data.save(&state.data_path)?;
-        marks
-    };
+        Ok(marks)
+    })?;
     publish(app, &state, id)?;
     Ok(marks)
 }
@@ -307,8 +305,7 @@ fn change_goals(app: &AppHandle, id: &str, edit: impl FnOnce(&mut Vec<Goal>) -> 
     if !by_hand(&game) {
         return Err(tr!("La boutique de ce jeu tient déjà le compte de ses succès.", "This game's store already keeps track of its achievements."));
     }
-    {
-        let mut data = lock(&state.data)?;
+    lock(&state.data)?.change(&state.data_path, |data| {
         let mut goals = data.achievement_goals.get(&game.id).cloned().unwrap_or_default();
         let gone = edit(&mut goals)?;
         data.set_achievement_goals(&game.id, goals);
@@ -317,8 +314,8 @@ fn change_goals(app: &AppHandle, id: &str, edit: impl FnOnce(&mut Vec<Goal>) -> 
             marks.remove(&key);
             data.set_achievement_marks(&game.id, marks);
         }
-        data.save(&state.data_path)?;
-    }
+        Ok(())
+    })?;
     publish(app, &state, id)?;
     let mut list = list_of(&state, &game)?;
     crate::showcase::sort_for_display(&mut list);
