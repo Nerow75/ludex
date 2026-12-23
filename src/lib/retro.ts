@@ -76,7 +76,7 @@ const ordinal = (s: string) => (lang() === "fr" ? s.replace(/(^|\s)1 /, "$11er "
 const dayMonth = (d: Date) => ordinal(write(d, { day: "numeric", month: "long" }));
 const longDay = (d: Date) => capitalize(ordinal(write(d, { weekday: "long", day: "numeric", month: "long" })));
 const clock = (d: Date) => write(d, lang() === "en" ? { hour: "numeric", minute: "2-digit" } : { hour: "2-digit", minute: "2-digit" });
-export const hourName = (h: number) => write(new Date(2026, 0, 1, h), { hour: "numeric" }).replace(/^0(?=\d)/, "");
+export const hourName = (h: number) => (lang() === "fr" ? `${h}\u00a0h` : write(new Date(2026, 0, 1, h), { hour: "numeric" }).replace(/^0(?=\d)/, ""));
 const sum = (values: readonly number[]) => values.reduce((a, b) => a + b, 0);
 
 export const yearOf = (r: Retro): string => r.recap.start.slice(0, 4);
