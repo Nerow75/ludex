@@ -2,7 +2,7 @@
 
 [Français](PRIVACY.md) · **English**
 
-Ludex is a local game launcher. It has no server and no telemetry and asks for no account (the GOG and Epic Games accounts, the Steam Web API key and the SteamGridDB key are optional and off by default): no usage statistics, no crash report and no identifier of your PC is ever sent. This document lists everything Ludex contacts on the Internet and what it sends there. It is kept up to date from the code (version 0.3).
+Ludex is a local game launcher. It has no server and no telemetry and asks for no account (the GOG and Epic Games accounts, the Steam Web API key, the SteamGridDB key and the GG.deals key are optional and off by default): no usage statistics, no crash report and no identifier of your PC is ever sent. This document lists everything Ludex contacts on the Internet and what it sends there. It is kept up to date from the code (version 0.3).
 
 ## What Ludex reads on your PC
 
@@ -12,7 +12,7 @@ What Ludex writes stays in `%APPDATA%\com.ludex.app` (preferences, play history,
 
 ## Services contacted
 
-Every request goes straight from your PC to the service, over HTTPS, without cookies or identifiers. Each service sees your IP address and Ludex's `User-Agent` header (`Ludex (lanceur de jeux)`, with the version number for HowLongToBeat, plain `Ludex` for the save database), as with any connection. Redirects are refused for images, HowLongToBeat, news, system requirements, achievements, mods and the wishlist; they are followed for updates (GitHub release files), the save database, the cover search and Steam game details.
+Every request goes straight from your PC to the service, over HTTPS, without cookies or identifiers. Each service sees your IP address and Ludex's `User-Agent` header (`Ludex (lanceur de jeux)`, with the version number for HowLongToBeat, plain `Ludex` for the save database), as with any connection. Redirects are refused for images, HowLongToBeat, news, system requirements, achievements, mods, the wishlist, game giveaways and GG.deals; they are followed for updates (GitHub release files), the save database, the cover search and Steam game details.
 
 ### Ludex updates
 
@@ -48,10 +48,10 @@ Every request goes straight from your PC to the service, over HTTPS, without coo
 | --- | --- | --- |
 | `store.steampowered.com/api/storesearch` | After a scan, for each non-Steam game without a cover | Game title, language, country `FR` |
 | `store.steampowered.com/api/storesearch` | When "Not installed" opens, for each owned Ubisoft or Amazon Games title whose image isn't known (80 at most at a time, each title kept) | Game title, language, country `FR` |
-| `store.steampowered.com/api/storesearch` | When a game's "Images" window opens and at each search in it, to suggest images (every game, including emulated games and games added by hand) | Game title or the text you typed (100 characters at most), language, country `FR` |
-| `store.steampowered.com/api/storesearch` | When you search for a game in the wishlist | The text you typed (one line, 100 characters at most), language, country `FR` |
+| `api.steampowered.com/IStoreQueryService/SearchSuggestions` | When a game's "Images" window opens and at each search in it, to suggest images (every game, including emulated games and games added by hand) | Game title or the text you typed (100 characters at most), language, country `FR` |
+| `api.steampowered.com/IStoreQueryService/SearchSuggestions` | When you search for a game in the wishlist | The text you typed (one line, 100 characters at most), language, country `FR` |
 | `store.steampowered.com/api/appdetails` | When a game's Overview tab opens (system requirements, kept 30 days) | The game's Steam number (appid), language |
-| `store.steampowered.com/api/appdetails` | At most once a day (wishlist prices) | Steam numbers of the wishlist games, country `fr` |
+| `api.steampowered.com/IStoreBrowseService/GetItems` | Wishlist prices: once a day, and shortly after a known sale ends; never if you turn off "Track the prices of my wishlist" | Steam numbers of the wishlist games, language, country `FR` |
 | `api.steampowered.com/IStoreBrowseService/GetItems` | After a scan (game details, image paths), kept 30 days; in a game's "Images" window, for the games found | Steam numbers of the games, language, country `FR` |
 | `api.steampowered.com/IStoreService/GetTagList` | At most every 30 days | Language |
 | `api.steampowered.com/ISteamNews/GetNewsForApp` | When a game page opens (if its news is over 6 h old), and once a day for "Playing" games | The game's Steam number |
@@ -70,6 +70,15 @@ Every request goes straight from your PC to the service, over HTTPS, without coo
 | Host | When | Sent |
 | --- | --- | --- |
 | `store-site-backend-static.ak.epicgames.com/freeGamesPromotions` | When the "Wishlist" section opens, and in the background (every 6 h at most, shortly after an offer starts or ends) if the "Free games on Epic" notification is on | Ludex language (`fr` or `en-US`) and country `FR`; nothing else |
+
+### Games given away by other stores (no account)
+
+| Host | When | Sent |
+| --- | --- | --- |
+| `api.steampowered.com/IStoreQueryService/Query` | At the same moments as Epic free games (every 6 h at most) | Nothing about you: the question "which paid games are given away right now", language, country `FR` |
+| `www.gamerpower.com/api/giveaways` | At the same moments | Nothing: a fixed address, the same for everyone |
+
+[GamerPower](https://www.gamerpower.com) is an independent site that keeps the list of games given away (GOG, Ubisoft, EA, Battle.net, itch.io, DRM-free games). Its page opens in your browser only if you click "View offer" or its name; it may earn a commission there on its own links, Ludex adds none and earns nothing. "Show games given away" (Settings, Accounts and Discord) turns off all these reads, Epic's included.
 
 ### HowLongToBeat
 
@@ -125,6 +134,16 @@ Only if you paste your personal SteamGridDB key in a game's "Images" window does
 
 "Get a key" opens `www.steamgriddb.com/profile/preferences/api` in your browser. Your own images, chosen, pasted or dropped, stay on your PC.
 
+### Optional GG.deals key (none by default)
+
+Only if you paste your personal GG.deals key in Settings > Accounts and Discord does Ludex show, for each wish, the best price among official stores and the all-time low, read from [GG.deals](https://gg.deals). The key is checked by asking for the price of Portal 2, then encrypted for your Windows account (DPAPI) in `comptes.bin`, never shown to the interface, the log, the Diagnostic or the export. "Remove key" erases it along with the stored prices. GG.deals can link this key to your account there, and so know which games you follow.
+
+| Host | When | Sent |
+| --- | --- | --- |
+| `api.gg.deals/v1/prices/by-steam-app-id` | When the key is saved, then at most once a day per followed game, as long as price tracking is on | Your key, the Steam numbers of the wishlist games, region `fr` |
+
+"Get a key" opens `gg.deals/api` in your browser; clicking a compared price opens the game's page on `gg.deals`.
+
 ### Images
 
 These addresses are built by Ludex from a Steam number or an image name; Ludex downloads some images to its cache, the interface shows others directly.
@@ -136,7 +155,8 @@ These addresses are built by Ludex from a Steam number or an image name; Ludex d
 | `clan.akamai.steamstatic.com`, `clan.fastly.steamstatic.com` | Steam news images | The image address |
 | `images.steamusercontent.com` | Workshop mod thumbnails | The thumbnail address |
 | `cdn1.epicgames.com`, `cdn2.unrealengine.com` | Images of Epic free games, thumbnails of Epic games not installed (Epic account connected) | The image address (resized by the CDN) |
-| `shared.akamai.steamstatic.com` | Headers of Steam games not installed | Image address (with the game's Steam number) |
+| `www.gamerpower.com` | Images of games given away by other stores | The image address |
+| `shared.akamai.steamstatic.com` | Headers of Steam games not installed or given away | Image address (with the game's Steam number) |
 | `images.gog-statics.com` | Thumbnails of GOG games not installed (GOG account connected) | The thumbnail address |
 | `raw.githubusercontent.com` | Emulated game covers (libretro-thumbnails) | The image address |
 
@@ -150,7 +170,7 @@ These addresses are built by Ludex from a Steam number or an image name; Ludex d
 ## Only sent if you do it
 
 - **Titles**: the title sent to Steam, the Microsoft Store, HowLongToBeat, Wikidata and SteamGridDB is the one Ludex shows. For an "Other" game it comes from the executable or folder name; if you rename a game, the new title is used. Search aliases stay on your PC.
-- **Links**: "Open the repository", "Read on Steam", "View in Steam", "View on Epic" open your browser, Steam or the Epic launcher on an address set by Ludex.
+- **Links**: "Open the repository", "Read on Steam", "View in Steam", "View on Epic", "View offer" open your browser, Steam or the Epic launcher on an address set by Ludex.
 - **Donation**: "Open Ko-fi" (Settings, About) opens `ko-fi.com/nerow` in your browser. Ludex passes nothing to it and can't tell whether you donated; the donation happens entirely on Ko-fi, under its own rules.
 - **Diagnostics report**: copied to the clipboard only when you click "Copy report". It is anonymized (folder and user name replaced by `%USERPROFILE%` and `%USERNAME%`, Steam account hidden); you decide who to send it to.
 - **Report a problem**: "Open GitHub" opens a `github.com/Nerow75/ludex/issues/new` page in your browser, already filled with the text shown in Ludex, so that text is passed to GitHub when the page opens and published only if you submit it there: Ludex, Windows and WebView2 versions, launchers found with their number of games, services with errors, module of the latest log errors. No folders, game titles or error texts. "Copy message" puts the full diagnostics report in the clipboard, to send privately: it mentions folders and game titles.
