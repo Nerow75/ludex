@@ -20,9 +20,10 @@ import {
   withScore,
 } from "../lib/review";
 import { remember, remembered } from "../lib/library";
+import { canvasPng } from "./canvas";
 import { useDialog } from "./focus";
 import { CloseIcon } from "./Icons";
-import { CARD_FINISHES, CARD_FORMATS, CARD_SIZE, CARD_STYLES, cardPng, drawReviewCard, loadCardArt, type CardArt, type CardFormat, type CardStyle } from "./reviewImage";
+import { CARD_FINISHES, CARD_FORMATS, CARD_SIZE, CARD_STYLES, drawReviewCard, loadCardArt, type CardArt, type CardFormat, type CardStyle } from "./reviewImage";
 
 interface Props {
   game: Game;
@@ -146,12 +147,12 @@ export function ReviewDialog({ game, onSave, onClose }: Props) {
   };
   const copy = () =>
     run(async () => {
-      await navigator.clipboard.write([new ClipboardItem({ "image/png": cardPng(canvasRef.current!) })]);
+      await navigator.clipboard.write([new ClipboardItem({ "image/png": canvasPng(canvasRef.current!) })]);
       return share.copied;
     }, share.copyFailed);
   const saveImage = () =>
     run(async () => {
-      const png = await cardPng(canvasRef.current!);
+      const png = await canvasPng(canvasRef.current!);
       const file = await saveReviewImage(new Uint8Array(await png.arrayBuffer()));
       return file && share.saved(file);
     });

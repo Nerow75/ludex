@@ -127,9 +127,9 @@ export function storyComparison(r: Recap): string | null {
  * seuil (1 = seuil tout juste atteint) ; le plus haut score l'emporte, l'ordre de la liste départage.
  * Aucun seuil atteint : « Le joueur tranquille ».
  */
-export function playerProfile(r: Recap, title: (gameId: string) => string): Profile {
+export function playerProfile(r: Recap, title: (gameId: string) => string, scale: RecapPeriod = r.period): Profile {
   const w = words(r.period);
-  const s = THRESHOLDS[r.period];
+  const s = THRESHOLDS[scale];
   const p = t.activity.profile;
   const when = r.back === 0 ? w.current : w.past;
   const moments = sum(r.momentSecs);
@@ -159,7 +159,7 @@ export function playerProfile(r: Recap, title: (gameId: string) => string): Prof
       profile: { id: "explorer", title: p.explorer.title, line: p.explorer.line(news, when) },
     },
     {
-      score: r.achievements / s.hunter,
+      score: r.achievements / THRESHOLDS[r.period].hunter,
       profile: { id: "hunter", title: p.hunter.title, line: p.hunter.line(r.achievements, when) },
     },
     {

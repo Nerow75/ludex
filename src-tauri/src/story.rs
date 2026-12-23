@@ -73,6 +73,11 @@ pub async fn save_review_image(window: WebviewWindow, request: Request<'_>) -> R
 }
 
 #[tauri::command]
+pub async fn save_retro_image(window: WebviewWindow, request: Request<'_>) -> Result<Option<String>, String> {
+    save_png(window, request, "retro", &[STORY, POST]).await
+}
+
+#[tauri::command]
 pub fn open_instagram(app: AppHandle) -> Result<(), String> {
     use tauri_plugin_opener::OpenerExt;
     app.opener()
@@ -163,25 +168,24 @@ pub async fn recap_rarest(app: AppHandle, period: Period, back: Option<u32>) -> 
     blocking(move || {
         let state = app.state::<AppState>();
         let now = std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).map(|d| d.as_secs()).unwrap_or(0);
-        let zone = recap::LocalZone;
-        let (first, last) = recap::span(period, now, back.unwrap_or(0), &zone);
-        let in_period = |t: u64| (first..=last).contains(&recap::local_day(i64::try_from(t).unwrap_or(i64::MAX / 2), &zone));
-        // Steam et GOG : détail lu dans les caches seulement.
-        let wanted: Vec<Game> = lock(&state.games)?
-            .iter()
-            .filter(|g| g.achievements.as_ref().is_some_and(|a| a.unlock_times.iter().any(|&t| in_period(t))))
-            .cloned()
-            .collect();
-        if wanted.is_empty() {
-            return Ok(None);
-        }
-        let stats = SteamStats::locate();
-        let cache = lock(&state.global)?;
-        let lists: Vec<(String, Vec<Achievement>)> =
-            wanted.iter().filter_map(|g| Some((g.id.clone(), crate::showcase::details_of(g, stats.as_ref(), &cache)?))).collect();
-        Ok(rarest(&lists, first, last, &zone))
+        let games = lock(&state.games)?.clone();
+        rarest_among(&state, &games, recap::span(period, now, back.unwrap_or(0), &recap::LocalZone))
     })
     .await
+}
+
+pub(crate) fn rarest_among(state: &AppState, games: &[Game], (first, last): (i64, i64)) -> Result<Option<Rare>, String> {
+    let zone = recap::LocalZone;
+    let in_period = |t: u64| (first..=last).contains(&recap::local_day(i64::try_from(t).unwrap_or(i64::MAX / 2), &zone));
+    let mut wanted = games.iter().filter(|g| g.achievements.as_ref().is_some_and(|a| a.unlock_times.iter().any(|&t| in_period(t)))).peekable();
+    if wanted.peek().is_none() {
+        return Ok(None);
+    }
+    let stats = SteamStats::locate();
+    let cache = lock(&state.global)?;
+    let lists: Vec<(String, Vec<Achievement>)> =
+        wanted.filter_map(|g| Some((g.id.clone(), crate::showcase::details_of(g, stats.as_ref(), &cache)?))).collect();
+    Ok(rarest(&lists, first, last, &zone))
 }
 
 #[cfg(test)]

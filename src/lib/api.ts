@@ -475,6 +475,25 @@ export const recapRarest = (period: RecapPeriod, back: number) => invoke<RareUnl
  * Rust les vérifie et ouvre lui-même le sélecteur d'enregistrement. Renvoie le nom du fichier, `null` si annulé.
  */
 export const saveStoryImage = (png: Uint8Array) => invoke<string | null>("save_story_image", png);
+export interface RetroMonth {
+  secs: number;
+  days: number;
+  achievements: number;
+  top: RecapGame | null;
+}
+export interface Retro {
+  recap: Recap;
+  countedFrom: string | null;
+  months: RetroMonth[];
+  hourSecs: number[];
+  playedDays: number;
+  perfect: { gameId: string; completedAt: number }[];
+  rarest: RareUnlock | null;
+  gone: { gameId: string; title: string; coverUrl: string }[];
+  leftOut: boolean;
+}
+export const retro = (back: number) => invoke<Retro>("retro", { back });
+export const saveRetroImage = (png: Uint8Array) => invoke<string | null>("save_retro_image", png);
 export const saveReviewImage = (png: Uint8Array) => invoke<string | null>("save_review_image", png);
 export const openInstagram = () => invoke<void>("open_instagram");
 /** Un succès (Steam ou GOG) avec la progression du compte (liste lue à la demande, pas pendant le scan). */
