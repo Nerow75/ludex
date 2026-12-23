@@ -477,6 +477,7 @@ export default {
     emptyTitle: "No saves found",
     emptyText: "Ludex finds your game saves using the Ludusavi community database and your emulators' settings.",
     nothingHere: "Nothing on this PC",
+    sort: { copied: "Latest backup", uncopied: "No backup first" },
     last: (when: string) => `, latest ${when}`,
   },
   footprint: {

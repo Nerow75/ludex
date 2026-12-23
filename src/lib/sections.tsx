@@ -218,7 +218,7 @@ export const SECTIONS: readonly Section[] = [
     get label() { return text().saves; },
     icon: SaveIcon,
     group: TOOLS_GROUP,
-    render: () => <SavesPage />,
+    render: (ctx) => <SavesPage games={ctx.games} />,
   },
   {
     id: "storage",

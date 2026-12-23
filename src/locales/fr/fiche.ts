@@ -481,6 +481,7 @@ export default {
     emptyTitle: "Aucune sauvegarde trouvée",
     emptyText: "Ludex cherche les sauvegardes de tes jeux grâce à la base communautaire Ludusavi et aux réglages de tes émulateurs.",
     nothingHere: "Rien sur ce PC",
+    sort: { copied: "Dernière copie", uncopied: "Sans copie d'abord" },
     last: (when: string) => `, la dernière ${when}`,
   },
   footprint: {

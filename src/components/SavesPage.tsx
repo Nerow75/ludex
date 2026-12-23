@@ -1,22 +1,31 @@
-import { useCallback, useEffect, useState } from "react";
-import { chooseSavesDir, onSavesBackup, savesOverview, setAutoSaves, type SavesOverview } from "../lib/api";
+import { useCallback, useEffect, useMemo, useState } from "react";
+import { chooseSavesDir, onSavesBackup, PLATFORM_LABEL, savesOverview, setAutoSaves, type Game, type SavesOverview } from "../lib/api";
 import { formatBytes, relativeTime } from "../lib/format";
 import { t } from "../lib/i18n";
+import { knownSavesSort, rememberSavesSort, SAVES_SORT_LABEL, SAVES_SORTS, sortSaves, type SavesSort } from "../lib/saves";
+import { Cover } from "./Cover";
+import { ChevronRightIcon } from "./Icons";
+import { LauncherIcon } from "./LauncherIcon";
 import { SavesPanel } from "./SavesPanel";
 import { Switch } from "./SettingsView";
 import { EmptyState } from "./States";
-
-const copies = (n: number) => t.fiche.saves.count(n);
 
 /**
  * Page « Sauvegardes » autonome : jeux de la bibliothèque dont des sauvegardes sont trouvées sur ce
  * PC ou déjà copiées, dossier des copies et copie automatique. Chaque jeu se déplie sur ses
  * emplacements et ses copies (même panneau que la fiche).
  */
-export function SavesPage() {
+export function SavesPage({ games }: { games: readonly Game[] }) {
   const [overview, setOverview] = useState<SavesOverview | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [open, setOpen] = useState<string | null>(null);
+  const [sort, setSort] = useState(knownSavesSort);
+  const byId = useMemo(() => new Map(games.map((g) => [g.id, g])), [games]);
+  const rows = useMemo(() => sortSaves(overview?.games ?? [], sort), [overview, sort]);
+  const changeSort = (value: SavesSort) => {
+    setSort(value);
+    rememberSavesSort(value);
+  };
 
   const reload = useCallback(() => {
     savesOverview()
@@ -57,7 +66,12 @@ export function SavesPage() {
     <section className="saves-page" aria-label={t.fiche.saves.page}>
       <div className="bar">
         <h2>{t.fiche.saves.page}{overview && <span><span className="sr-only">, </span>{overview.games.length}</span>}</h2>
-        <button type="button" className="btn-ghost" onClick={chooseDir}>{t.fiche.saves.changeDir}</button>
+        {rows.length > 1 && (
+          <select className="bar__select" value={sort} aria-label={t.app.bar.sortLabel} onChange={(e) => changeSort(e.target.value as SavesSort)} onKeyDown={(e) => e.stopPropagation()}>
+            {SAVES_SORTS.map((s) => <option key={s} value={s}>{SAVES_SORT_LABEL[s]}</option>)}
+          </select>
+        )}
+        <button type="button" className="btn-ghost" data-nav onClick={chooseDir}>{t.fiche.saves.changeDir}</button>
       </div>
       {overview && (
         <div className="saves-page__settings">
@@ -78,20 +92,28 @@ export function SavesPage() {
       )}
       {overview && overview.games.length > 0 && (
         <ul className="saves-page__list">
-          {overview.games.map((g) => (
-            <li key={g.id} className={open === g.id ? "is-open" : undefined}>
-              <button type="button" className="saves-page__row" aria-expanded={open === g.id} onClick={() => setOpen(open === g.id ? null : g.id)}>
-                <span className="saves-page__title">{g.title}</span>
-                <span className="saves__meta">
-                  {g.locations > 0 ? formatBytes(g.size) : t.fiche.saves.nothingHere}
-                  {" · "}
-                  {copies(g.copies)}
-                  {g.lastCopy ? t.fiche.saves.last(relativeTime(g.lastCopy)) : ""}
-                </span>
-              </button>
-              {open === g.id && <SavesPanel gameId={g.id} />}
-            </li>
-          ))}
+          {rows.map((g) => {
+            const game = byId.get(g.id);
+            const expanded = open === g.id;
+            return (
+              <li key={g.id} data-game={game ? g.id : undefined} className={expanded ? "is-open" : undefined}>
+                <button type="button" className="saves-page__row" data-nav aria-expanded={expanded} onClick={() => setOpen(expanded ? null : g.id)}>
+                  {game ? <Cover game={game} className="hist__cover" /> : <span className="hist__cover recap__nocover" />}
+                  <span className="saves-page__name">
+                    <span className="saves-page__title">{g.title}</span>
+                    {game && <span className="hist__meta"><LauncherIcon platform={game.platform} size={12} />{game.emulation?.systemName ?? PLATFORM_LABEL[game.platform]}</span>}
+                  </span>
+                  <span className={`saves-page__copies${g.copies > 0 ? "" : " is-none"}`}>
+                    {t.fiche.saves.count(g.copies)}
+                    {g.lastCopy ? t.fiche.saves.last(relativeTime(g.lastCopy)) : ""}
+                  </span>
+                  <span className="saves-page__size">{g.locations > 0 ? formatBytes(g.size) : t.fiche.saves.nothingHere}</span>
+                  <ChevronRightIcon />
+                </button>
+                {expanded && <SavesPanel gameId={g.id} />}
+              </li>
+            );
+          })}
         </ul>
       )}
     </section>
