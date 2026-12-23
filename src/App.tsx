@@ -1297,6 +1297,12 @@ export default function App() {
     if (restore && m?.origin?.isConnected) m.origin.focus({ preventScroll: true });
   }, []);
 
+  const menuFromButton = useCallback((game: Game, from: HTMLElement) => {
+    const r = from.getBoundingClientRect();
+    const holder = from.closest<HTMLElement>("[data-game]");
+    openMenu({ gameId: game.id, at: { x: r.left, y: r.bottom + 4 }, keyboard: from.matches(":focus-visible"), origin: holder ? focusTarget(holder) : from });
+  }, []);
+
   /**
    * Touche Menu, Maj+F10 ou bouton Menu de la manette : menu du jeu qui a le focus (jaquette, tuile,
    * ligne de l'historique), sinon du jeu sélectionné dans la grille, ouvert au milieu de son élément.
@@ -2192,6 +2198,8 @@ export default function App() {
                 onPlay={play}
                 onFavorite={toggleFavorite}
                 renderStrip={renderStrip}
+                onMenu={menuFromButton}
+                oneLauncher={activeFilter !== "all" && activeFilter !== "favorites" && activeFilter !== "hidden"}
               />
             )}
           </section>

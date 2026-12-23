@@ -264,7 +264,7 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 - **Réglette** (`.slider`) : piste de 4 px remplie à l'accent jusqu'à `--slider-fill`, curseur de 16 px sur `--lx-text` ; curseur gris tant que rien n'est choisi.
 
 ### Cartes et jaquettes
-- **Jaquette** (`.card`, `.cover`) : 2:3, rayon s, contour au survol `--lx-border`, au focus `--lx-focus`, sélection `--lx-ambient`. Jouer apparaît au survol en bas à droite, en `--lx-on-art` sur `--lx-art-deep` dans tous les thèmes : l'image, pas le thème, décide du contraste. Rien d'autre qu'une coupe à 100 % ne se pose sur l'image en bas : l'avancement se lit sous le titre.
+- **Jaquette** (`.card`, `.cover`) : 2:3, rayon s, contour au survol `--lx-border`, au focus `--lx-focus`, sélection `--lx-ambient`. Au repos, rien d'autre qu'une coupe à 100 % ne se pose en bas de l'image : l'avancement se lit sous le titre, avec un petit trophée. Au survol ou au focus (`.card__over`), un fondu `--lx-art-deep` porte deux lignes de texte, Jouer (`--lx-on-art`, texte `--lx-art-deep`, dans tous les thèmes : l'image, pas le thème, décide du contraste) et « ⋯ », qui ouvre le menu du clic droit.
 - **Carte** (`.disk`, `.foot`, `.tonight`, `.strip`, `.perf__card`, `.jday`…) : `--lx-surface`, contour `--lx-card-border`, rayon l, ombre `--lx-card-shadow`.
 
 - **Rangée** (`.shelf`) : jaquettes de 132 px qui défilent en largeur, boutons précédent et suivant de 32 px (`.shelf__moves`) à droite du titre quand tout ne tient pas, éteints au bout. Pas de barre de défilement.

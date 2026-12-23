@@ -676,14 +676,41 @@ kbd {
   box-shadow: var(--lx-elev-1);
   opacity: 0; transform: translateY(4px); transition: opacity var(--lx-dur-2) var(--lx-ease), transform var(--lx-dur-2) var(--lx-ease);
 }
-:is(.card, .tile) .card__play { background: var(--lx-on-art); color: var(--lx-art-deep); }
-.card:hover .card__play, .card.is-sel .card__play { opacity: 1; transform: none; }
-.card .card__play:active, .tile .card__play:active { transform: scale(.96); }
+.tile .card__play { background: var(--lx-on-art); color: var(--lx-art-deep); }
+.card__over {
+  position: absolute; z-index: 1; inset: auto 0 0; padding: var(--lx-space-12) var(--lx-space-2) var(--lx-space-2); border-radius: 0 0 var(--lx-radius-s) var(--lx-radius-s);
+  display: flex; flex-direction: column; gap: var(--lx-space-2); pointer-events: none;
+  background: linear-gradient(to top, color-mix(in srgb, var(--lx-art-deep) 94%, transparent) 60%, transparent);
+  opacity: 0; transition: opacity var(--lx-dur-2) var(--lx-ease);
+}
+.card__art:hover .card__over, .card__art:has(.card__hit:focus-visible) .card__over { opacity: 1; }
+.card__art:hover .card__over button { pointer-events: auto; }
+.card__ach { transition: opacity var(--lx-dur-2) var(--lx-ease); }
+.card__art:has(.card__over):is(:hover, :has(.card__hit:focus-visible)) .card__ach { opacity: 0; }
+.card__facts { display: flex; flex-direction: column; font-size: var(--lx-fs-xs); line-height: 1.35; color: var(--lx-on-art-2); }
+.card__facts span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.card__facts span:first-child { color: var(--lx-on-art); font-weight: var(--lx-weight-medium); }
+.card__acts { display: flex; gap: var(--lx-space-1); }
+.card__acts button {
+  height: var(--lx-control-m); padding: 0; border: 0; border-radius: var(--lx-radius-inner);
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--lx-space-2);
+  font-size: var(--lx-fs-s); font-weight: var(--lx-weight-medium); transition: background-color var(--lx-dur-2) var(--lx-ease);
+}
+.card__acts button:active { transform: scale(.97); }
+.card__go { flex: 1; min-width: 0; background: var(--lx-on-art); color: var(--lx-art-deep); }
+.card__go:hover { background: color-mix(in srgb, var(--lx-on-art) 88%, var(--lx-art-deep)); }
+.card__go svg { flex: none; width: var(--lx-icon-s); height: var(--lx-icon-s); }
+.card__more { flex: none; width: var(--lx-control-m); background: color-mix(in srgb, var(--lx-on-art) 18%, transparent); color: var(--lx-on-art); }
+.card__more:hover { background: color-mix(in srgb, var(--lx-on-art) 32%, transparent); }
+.grid[data-size="small"] .card__go span { display: none; }
+.grid[data-size="small"] .card__facts span { white-space: normal; }
+.tile .card__play:active { transform: scale(.96); }
 .card__text { display: flex; flex-direction: column; min-width: 0; cursor: pointer; }
 .card__title { font-size: var(--lx-fs-m); font-weight: var(--lx-weight-medium); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .card__meta { display: flex; align-items: center; gap: var(--lx-space-2); font-size: var(--lx-fs-xs); color: var(--lx-text-3); white-space: nowrap; overflow: hidden; }
 .card__info { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
-.card__percent { margin-left: auto; font-size: var(--lx-fs-2xs); font-family: var(--lx-font-mono); font-variant-numeric: tabular-nums; }
+.card__percent svg { width: 1.2em; height: 1.2em; }
+.card__percent { margin-left: auto; display: inline-flex; align-items: center; gap: var(--lx-space-1); font-size: var(--lx-fs-2xs); font-family: var(--lx-font-mono); font-variant-numeric: tabular-nums; }
 
 /* ---------- Liste ---------- */
 /* Bibliothèque en liste dense : mêmes colonnes pour l'en-tête et les lignes, colonnes secondaires

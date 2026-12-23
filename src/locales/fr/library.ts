@@ -106,6 +106,11 @@ export default {
     removeFavorite: (title: string) => `Retirer ${title} des favoris`,
     addFavoriteHint: "Ajouter aux favoris (Ctrl+D)",
     removeFavoriteHint: "Retirer des favoris (Ctrl+D)",
+    played: (time: string) => `${time} de jeu`,
+    left: (time: string) => `encore ${time} d'histoire`,
+    story: (time: string) => `${time} d'histoire`,
+    more: (title: string) => `Actions pour ${title}`,
+    moreHint: "Plus d'actions (clic droit)",
   },
 
   storage: {

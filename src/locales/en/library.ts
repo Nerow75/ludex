@@ -105,6 +105,11 @@ export default {
     removeFavorite: (title: string) => `Remove ${title} from favorites`,
     addFavoriteHint: "Add to favorites (Ctrl+D)",
     removeFavoriteHint: "Remove from favorites (Ctrl+D)",
+    played: (time: string) => `${time} played`,
+    left: (time: string) => `${time} of story left`,
+    story: (time: string) => `${time} story`,
+    more: (title: string) => `Actions for ${title}`,
+    moreHint: "More actions (right-click)",
   },
 
   storage: {
