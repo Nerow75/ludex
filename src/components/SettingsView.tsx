@@ -113,7 +113,7 @@ const SETTINGS_PAGES: readonly { id: SettingsPage; icon: () => ReactNode }[] = [
 const DEFAULT_SHORTCUT = "Alt+Space";
 const NO_GAMES: readonly Game[] = [];
 /** Services en ligne listés dans « À propos », dans cet ordre (textes dans `settings.about.services`). */
-const ABOUT_SERVICES = ["updates", "steam", "store", "hltb", "saves", "retro", "retroInfo", "wikipedia", "epic", "giveaways", "ggDeals", "gridDb", "images", "accounts"] as const;
+const ABOUT_SERVICES = ["updates", "steam", "store", "hltb", "saves", "retro", "retroInfo", "wikipedia", "epic", "giveaways", "ggDeals", "gridDb", "hub", "images", "accounts"] as const;
 const MODIFIER_CODES = new Set(["ControlLeft", "ControlRight", "AltLeft", "AltRight", "ShiftLeft", "ShiftRight", "MetaLeft", "MetaRight", "OSLeft", "OSRight"]);
 
 /** Modificateurs tenus, pour l'aperçu pendant la saisie. */

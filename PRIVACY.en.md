@@ -2,13 +2,13 @@
 
 [Français](PRIVACY.md) · **English**
 
-Ludex is a local game launcher. It has no server and no telemetry and asks for no account (the GOG and Epic Games accounts, the Steam Web API key, the SteamGridDB key and the GG.deals key are optional and off by default): no usage statistics, no crash report and no identifier of your PC is ever sent. This document lists everything Ludex contacts on the Internet and what it sends there. It is kept up to date from the code (version 0.4).
+Ludex is a local game launcher. It has no telemetry and asks for no account (the online space, the GOG and Epic Games accounts, the Steam Web API key, the SteamGridDB key and the GG.deals key are optional and off by default): no usage statistics, no crash report and no identifier of your PC is ever sent. This document lists everything Ludex contacts on the Internet and what it sends there. It is kept up to date from the code (version 0.4).
 
 ## What Ludex reads on your PC
 
 On first launch, Ludex asks before looking for your games; until you agree, it opens no launcher file. To find your games, Ludex reads, read only, the files and registry keys of the installed launchers (Steam libraries, Epic manifests, the local databases of GOG Galaxy, Amazon Games and itch.io, files of Heroic, Minecraft, Wargaming, Humble, IndieGala, Game Jolt, Plarium Play, STOVE, DMM, Nexon, Viveport, CurseForge and Modrinth, Ubisoft, Rockstar, Xbox, HoYoPlay, WeGame and Moonlight registry entries…, the list of installed programs, GeForce NOW and Google Play Games shortcuts in the Start menu and on the desktop), the "Jeux" or "Games" folders on your drives, the settings of installed emulators and of LaunchBox, RetroBat, EmuDeck and ES-DE (game folders and game list only) and known save folders. For emulated games, Ludex reads file names and, to recognize the console and the title, a few header bytes of a disc or the small info file shipped with the game; never the rest of a ROM, nor BIOS, firmware or keys. While it is open, Ludex also compares the list of running programs with your game folders, to track your sessions; it only keeps sessions of games in your library. None of this leaves your PC.
 
-What Ludex writes stays in `%APPDATA%\com.ludex.app` (preferences, play history, their last 7 daily copies, your friends' cards, your nickname and profile picture, caches, error log) and, for save backups, in the folder you pick (`Documents\Ludex\Sauvegardes` by default).
+What Ludex writes stays in `%APPDATA%\com.ludex.app` (preferences, play history, their last 7 daily copies, your friends' cards, the last state of the online space, your nickname and profile picture, caches, error log) and, for save backups, in the folder you pick (`Documents\Ludex\Sauvegardes` by default).
 
 ## Services contacted
 
@@ -144,6 +144,23 @@ Only if you paste your personal GG.deals key in Settings > Accounts and Discord 
 
 "Get a key" opens `gg.deals/api` in your browser; clicking a compared price, or "Compare prices" (offered even without a key), opens the game's page on `gg.deals`. That site may earn a commission on its own links to the stores; Ludex adds none and earns nothing.
 
+### Optional online space (no profile by default)
+
+A profile to find your friends and share your guides. Until you create one, Ludex sends nothing about you to this server, and the rest of Ludex works the same. There is no email and no password: a random key, encrypted for your Windows account (DPAPI) in `comptes.bin`, never shown to the interface, in the log, the Diagnostics or the export. The server only keeps a fingerprint of it.
+
+| Host | When | Sent |
+| --- | --- | --- |
+| `ludex.a-nerow.fr` | When you open the sign-up form | Nothing: Ludex asks whether an invitation is needed |
+| `ludex.a-nerow.fr` | When you sign up and when you edit your profile | Nickname, introduction, sharing settings, invitation, "15 or older" (checked, not kept) |
+| `ludex.a-nerow.fr` | With a profile: when "Friends" opens, 2 min after Ludex starts, then every 6 h | Number of games, finished games and games at 100%; total hours and your five most played games if you share them |
+| `ludex.a-nerow.fr` | Search, friend request, block, report | What you type or pick |
+| `ludex.a-nerow.fr` | With a profile: when a game's Achievements tab opens. Without a profile, or for an "Other" or emulated game: only after you click "See player guides" | The game's title and Steam number, not kept |
+| `ludex.a-nerow.fr` | When you publish, edit or vote for a guide | The guide, the game and achievement it is about; your vote |
+
+Never sent: hidden games, the details of your sessions, your full game list. An "Other" or emulated game is never among your most played games.
+
+The server is run by the author of Ludex, in France. Cloudflare carries the traffic and sees your IP address; an encrypted backup is kept there for 28 days at most. Your friends see your profile, or every member if you choose so; your guides can be read by everyone. You can download or delete your profile in the "Friends" section. The full rules are at `https://ludex.a-nerow.fr`.
+
 ### Images
 
 These addresses are built by Ludex from a Steam number or an image name; Ludex downloads some images to its cache, the interface shows others directly.
@@ -164,7 +181,7 @@ These addresses are built by Ludex from a Steam number or an image name; Ludex d
 
 - Your Windows user name, your folder paths, your PC's name.
 - Your Steam account identifier (read from disk to find your playtime), except to `api.steampowered.com` if you save a Steam Web API key.
-- Your playtime, history, favorites, statuses, notes, reviews, collections, launch options.
+- Your history, favorites, statuses, notes, reviews, collections, launch options. Nor your playtime, except the total and the five games you choose to share in the online space.
 - The contents of your files, saves or screenshots.
 
 ## Only sent if you do it

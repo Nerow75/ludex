@@ -59,6 +59,16 @@ jobs:
 
       - run: npm ci
 
+      - name: Adresse de l'espace en ligne
+        shell: bash
+        run: |
+          url="$(tr -d '\r\n' < server/address.txt)"
+          if [[ ! "$url" =~ ^https://[a-z0-9.-]+$ ]]; then
+            echo "::error::server/address.txt illisible"
+            exit 1
+          fi
+          echo "LUDEX_HUB_URL=$url" >> "$GITHUB_ENV"
+
       - uses: tauri-apps/tauri-action@v0
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

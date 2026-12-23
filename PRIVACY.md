@@ -2,13 +2,13 @@
 
 **Français** · [English](PRIVACY.en.md)
 
-Ludex est un lanceur de jeux local. Il n'a ni serveur ni télémétrie et ne demande aucun compte (les comptes GOG et Epic Games, la clé Web API Steam, la clé SteamGridDB et la clé GG.deals sont facultatifs et coupés par défaut) : aucune statistique d'usage, aucun rapport de plantage, aucun identifiant de ton PC n'est envoyé. Ce document liste tout ce que Ludex contacte sur Internet et ce qu'il y envoie. Il est tenu à jour à partir du code (version 0.4).
+Ludex est un lanceur de jeux local. Il n'a pas de télémétrie et ne demande aucun compte (l'espace en ligne, les comptes GOG et Epic Games, la clé Web API Steam, la clé SteamGridDB et la clé GG.deals sont facultatifs et coupés par défaut) : aucune statistique d'usage, aucun rapport de plantage, aucun identifiant de ton PC n'est envoyé. Ce document liste tout ce que Ludex contacte sur Internet et ce qu'il y envoie. Il est tenu à jour à partir du code (version 0.4).
 
 ## Ce que Ludex lit sur ton PC
 
 Au premier lancement, Ludex demande ton accord avant de chercher tes jeux ; avant, il n'ouvre aucun fichier de launcher. Pour trouver tes jeux, Ludex lit en lecture seule les fichiers et les clés du registre des launchers installés (bibliothèques Steam, manifestes Epic, bases locales de GOG Galaxy, Amazon Games et itch.io, fichiers de Heroic, Minecraft, Wargaming, Humble, IndieGala, Game Jolt, Plarium Play, STOVE, DMM, Nexon, Viveport, CurseForge et Modrinth, registre d'Ubisoft, Rockstar, Xbox, HoYoPlay, WeGame, Moonlight…, liste des programmes installés, raccourcis de jeux de GeForce NOW et Google Play Jeux dans le menu Démarrer et sur le Bureau), les dossiers « Jeux » ou « Games » de tes disques, les réglages des émulateurs installés et des interfaces LaunchBox, RetroBat, EmuDeck et ES-DE (dossiers et liste de jeux seulement) et les dossiers de sauvegardes connus. Pour les jeux d'émulateur, Ludex lit les noms des fichiers et, pour reconnaître la console et le titre, quelques octets de l'en-tête d'un disque ou la petite fiche livrée avec le jeu ; jamais le reste d'une ROM, ni BIOS, firmware ou clés. Tant qu'il est ouvert, Ludex compare aussi la liste des programmes en cours aux dossiers de tes jeux, pour suivre tes parties ; il ne garde que les parties des jeux de ta bibliothèque. Rien de tout cela ne quitte ton PC.
 
-Ce que Ludex écrit reste dans `%APPDATA%\com.ludex.app` (préférences, historique des parties, leurs 7 dernières copies quotidiennes, cartes de tes amis, ton pseudo et ton image de profil, caches, journal d'erreurs) et, pour les copies de sauvegardes, dans le dossier que tu choisis (`Documents\Ludex\Sauvegardes` par défaut).
+Ce que Ludex écrit reste dans `%APPDATA%\com.ludex.app` (préférences, historique des parties, leurs 7 dernières copies quotidiennes, cartes de tes amis, dernier état de l'espace en ligne, ton pseudo et ton image de profil, caches, journal d'erreurs) et, pour les copies de sauvegardes, dans le dossier que tu choisis (`Documents\Ludex\Sauvegardes` par défaut).
 
 ## Services contactés
 
@@ -144,6 +144,23 @@ Seulement si tu colles ta clé GG.deals personnelle dans Paramètres > Comptes e
 
 « Obtenir une clé » ouvre `gg.deals/api` dans ton navigateur ; un clic sur un prix comparé, ou sur « Comparer les prix » (proposé même sans clé), ouvre la page du jeu sur `gg.deals`. Ce site peut toucher une commission sur ses propres liens vers les boutiques ; Ludex n'en ajoute aucun et ne touche rien.
 
+### Espace en ligne facultatif (aucun profil par défaut)
+
+Un profil pour retrouver tes amis et partager tes guides. Tant que tu n'en crées pas, Ludex n'envoie rien de toi à ce serveur, et tout le reste de Ludex marche pareil. Il n'y a ni e-mail ni mot de passe : une clé tirée au hasard, chiffrée pour ton compte Windows (DPAPI) dans `comptes.bin`, jamais montrée à l'interface, dans le journal, le Diagnostic ni l'export. Le serveur n'en garde qu'une empreinte.
+
+| Hôte | Quand | Envoyé |
+| --- | --- | --- |
+| `ludex.a-nerow.fr` | Quand tu ouvres le formulaire d'inscription | Rien : Ludex demande si une invitation est nécessaire |
+| `ludex.a-nerow.fr` | À l'inscription et quand tu modifies ton profil | Pseudo, présentation, réglages de partage, invitation, « 15 ans ou plus » (vérifié, pas gardé) |
+| `ludex.a-nerow.fr` | Avec un profil : à l'ouverture de « Amis », 2 min après le lancement de Ludex, puis toutes les 6 h | Nombre de jeux, de jeux terminés et de jeux à 100 % ; total d'heures et cinq jeux les plus joués si tu les partages |
+| `ludex.a-nerow.fr` | Recherche, demande d'ami, blocage, signalement | Ce que tu tapes ou choisis |
+| `ludex.a-nerow.fr` | Avec un profil : à l'ouverture de l'onglet Succès d'un jeu. Sans profil, ou pour un jeu « Autres » ou d'émulateur : seulement après ton clic sur « Voir les guides des joueurs » | Titre et numéro Steam du jeu, pas gardés |
+| `ludex.a-nerow.fr` | Quand tu publies, modifies ou votes pour un guide | Le guide, le jeu et le succès dont il parle ; ton vote |
+
+Jamais envoyés : les jeux masqués, le détail de tes parties, ta liste de jeux complète. Un jeu « Autres » ou d'émulateur n'est jamais dans tes jeux les plus joués.
+
+Le serveur est tenu par l'auteur de Ludex, en France. Cloudflare transmet les échanges et voit ton adresse IP ; une copie de secours chiffrée y est gardée 28 jours au plus. Tes amis voient ton profil, ou tous les inscrits si tu le choisis ; tes guides sont lisibles par tous. Tu peux télécharger ou supprimer ton profil dans la section « Amis ». Les règles complètes sont sur `https://ludex.a-nerow.fr`.
+
 ### Images
 
 Ces adresses sont construites par Ludex à partir d'un numéro Steam ou d'un nom d'image ; Ludex télécharge certaines images dans son cache, l'interface en affiche d'autres directement.
@@ -164,7 +181,7 @@ Ces adresses sont construites par Ludex à partir d'un numéro Steam ou d'un nom
 
 - Ton nom d'utilisateur Windows, tes chemins de dossiers, le nom de ton PC.
 - Ton identifiant de compte Steam (lu sur le disque pour trouver ton temps de jeu), sauf à `api.steampowered.com` si tu enregistres une clé Web API Steam.
-- Ton temps de jeu, ton historique, tes favoris, statuts, notes, avis, collections, options de lancement.
+- Ton historique, tes favoris, statuts, notes, avis, collections, options de lancement. Ton temps de jeu non plus, sauf le total et les cinq jeux que tu choisis de partager dans l'espace en ligne.
 - Le contenu de tes fichiers, de tes sauvegardes ou de tes captures.
 
 ## Ce qui part seulement si tu le fais

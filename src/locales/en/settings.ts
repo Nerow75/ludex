@@ -466,6 +466,7 @@ export default {
       gridDb: { name: "SteamGridDB (optional, with your key)", sent: "Your key (encrypted on this PC) and the game title or searched text, when you open a game's \"Images\" window." },
       giveaways: { name: "GamerPower (games given away outside Steam and Epic)", sent: "Nothing: reads the public list of games given away." },
       ggDeals: { name: "GG.deals (optional, with your key)", sent: "Your key (encrypted on this PC) and the Steam numbers of your wishlist games, once a day, and of the games you search for in the stores." },
+      hub: { name: "Ludex online space (optional, ludex.a-nerow.fr)", sent: "Without a profile: only the title of a game whose guides you ask for. With a profile: nickname, the figures you share, friend requests and guides." },
       images: { name: "Steam, Microsoft Store and Epic images", sent: "The address of each image shown, nothing else." },
       accounts: {
         name: "GOG and Epic Games accounts, Steam Web API key (optional, off by default)",
