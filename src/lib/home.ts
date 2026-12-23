@@ -1,5 +1,6 @@
 import { MOODS, type Game, type Mood } from "./api";
 import { byTitle } from "./library";
+import { firstOf } from "./memo";
 
 /** Calculs de « Pour toi », à partir des jeux déjà chargés. */
 
@@ -35,7 +36,7 @@ export function pickTonight(games: Game[], playing: ReadonlySet<string>, pile: G
   const since = now() - PLAYING_RECENT_DAYS * DAY;
   const current = list.filter((g) => g.status === "playing" && (g.lastPlayed ?? 0) >= since).sort(byRecent)[0];
   if (current) return { game: current, reason: "playing" };
-  const last = list.filter((g) => g.lastPlayed).sort(byRecent)[0];
+  const last = firstOf(list.filter((g) => g.lastPlayed), 1, byRecent)[0];
   if (last) return { game: last, reason: "last" };
   return pile[0] ? { game: pile[0], reason: "new" } : null;
 }
@@ -82,15 +83,15 @@ export function moodIdeas(games: Game[], perMood: number, exclude: ReadonlySet<s
   const list = visible(games);
   return MOODS.map((mood) => {
     const all = list.filter((g) => g.details?.moods.includes(mood));
-    const picked = all
-      .filter((g) => g.status !== "dropped" && !exclude.has(g.id))
-      .sort((a, b) =>
+    const picked = firstOf(
+      all.filter((g) => g.status !== "dropped" && !exclude.has(g.id)),
+      perMood,
+      (a, b) =>
         Number(shown.has(a.id)) - Number(shown.has(b.id)) ||
         rank(a) - rank(b) ||
         (a.lastPlayed ?? 0) - (b.lastPlayed ?? 0) ||
         byTitle(a, b),
-      )
-      .slice(0, perMood);
+    );
     for (const g of picked) shown.add(g.id);
     return { mood, count: all.length, games: picked };
   }).filter((m) => m.games.length > 0);

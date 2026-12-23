@@ -1,5 +1,6 @@
 import type { Game } from "./api";
 import { t } from "./i18n";
+import { memo } from "./memo";
 
 /*
  * Recherche tolérante. Rang d'un jeu pour une recherche, du meilleur au moins bon :
@@ -45,6 +46,8 @@ interface Prepared {
   compact: string;
   /** Sans article de tête (« The Witcher 3 » → « witcher 3 »), sinon `joined`. */
   bare: string;
+  bareCompact: string;
+  letters: number;
   /** Mots pour les initiales (« StarCraft II » → star, craft, ii). */
   acronym: string[];
 }
@@ -53,20 +56,13 @@ function prepare(s: string, camel = false): Prepared {
   const words = fold(s);
   const joined = words.join(" ");
   const bare = words.length > 1 && ARTICLES.has(words[0]) ? words.slice(1).join(" ") : joined;
-  return { words, joined, compact: words.join(""), bare, acronym: camel ? fold(s, true) : words };
+  const compact = words.join("");
+  return { words, joined, compact, bare, bareCompact: bare.replace(/ /g, ""), letters: compact.replace(/\d/g, "").length, acronym: camel ? fold(s, true) : words };
 }
 
 // Titres déjà préparés : la recherche relit les mêmes à chaque touche.
-const titles = new Map<string, Prepared>();
-function prepareTitle(title: string): Prepared {
-  let p = titles.get(title);
-  if (!p) {
-    if (titles.size > 4000) titles.clear();
-    p = prepare(title, true);
-    titles.set(title, p);
-  }
-  return p;
-}
+const prepareTitle = memo((title) => prepare(title, true));
+const paddedWords = memo((text) => ` ${fold(text).join(" ")}`);
 
 /** Valeur d'un mot nombre (« 2020 », « ii » hors premier mot), `null` sinon. */
 function numberOf(word: string, index: number): string | null {
@@ -102,6 +98,8 @@ function initialsMatch(t: Prepared, q: Prepared): boolean {
   return w.length > 1 && ARTICLES.has(w[0]) && followsInitials(w, 1, q.compact, 0);
 }
 
+const rows: [number[], number[], number[]] = [[0], [0], [0]];
+
 /**
  * Distance d'édition (transpositions comprises) entre `a` et le début le plus proche de `b`
  * d'au moins `minLen` lettres (ou `b` entier s'il est plus court).
@@ -109,17 +107,22 @@ function initialsMatch(t: Prepared, q: Prepared): boolean {
 export function prefixDistance(a: string, b: string, minLen = 0): number {
   const m = a.length;
   const n = b.length;
-  // d[i][j] : distance entre a[0..i] et b[0..j].
-  const d: number[][] = Array.from({ length: m + 1 }, (_, i) => Array.from({ length: n + 1 }, (_, j) => (i === 0 ? j : j === 0 ? i : 0)));
+  while (rows[0].length <= n) rows.forEach((row) => row.push(0));
+  let [before, above, row] = rows;
+  for (let j = 0; j <= n; j++) row[j] = j;
   for (let i = 1; i <= m; i++) {
+    [before, above, row] = [above, row, before];
+    row[0] = i;
     for (let j = 1; j <= n; j++) {
-      const cost = a[i - 1] === b[j - 1] ? 0 : 1;
-      let v = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + cost);
-      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) v = Math.min(v, d[i - 2][j - 2] + 1);
-      d[i][j] = v;
+      const same = a.charCodeAt(i - 1) === b.charCodeAt(j - 1);
+      let v = Math.min(above[j] + 1, row[j - 1] + 1, above[j - 1] + (same ? 0 : 1));
+      if (i > 1 && j > 1 && a.charCodeAt(i - 1) === b.charCodeAt(j - 2) && a.charCodeAt(i - 2) === b.charCodeAt(j - 1)) v = Math.min(v, before[j - 2] + 1);
+      row[j] = v;
     }
   }
-  return Math.min(...d[m].slice(Math.min(minLen, n)));
+  let best = Infinity;
+  for (let j = Math.min(minLen, n); j <= n; j++) best = Math.min(best, row[j]);
+  return best;
 }
 
 /**
@@ -142,12 +145,12 @@ function wordTypos(token: string, word: string): number | null {
 
 /** Fautes de frappe : nombre de fautes (1 ou 2), `null` si trop loin ou non permis. */
 function typoMatch(t: Prepared, q: Prepared): number | null {
-  const letters = q.compact.replace(/\d/g, "").length;
+  const { letters } = q;
   if (letters < 4) return null;
   let best: number | null = null;
   // Le titre tapé d'un bloc, espaces ignorés (« rocketleage »), seulement sans chiffre.
-  if (!/\d/.test(q.compact)) {
-    for (const target of [t.compact, t.bare.replace(/ /g, "")]) {
+  if (letters === q.compact.length) {
+    for (const target of t.bareCompact === t.compact ? [t.compact] : [t.compact, t.bareCompact]) {
       if (target[0] !== q.compact[0]) continue;
       const d = prefixDistance(q.compact, target, minPrefix(q.compact.length));
       if (d > 0 && d <= maxTypos(q.compact.length)) best = best === null ? d : Math.min(best, d);
@@ -160,9 +163,13 @@ function typoMatch(t: Prepared, q: Prepared): number | null {
     if (isDigit(tok[0])) {
       if (!t.words.some((w, i) => numberOf(w, i) === tok)) ok = false;
     } else {
-      const ds = t.words.map((w) => wordTypos(tok, w)).filter((d): d is number => d !== null);
-      if (ds.length === 0) ok = false;
-      else total += Math.min(...ds);
+      let least: number | null = null;
+      for (const w of t.words) {
+        const d = wordTypos(tok, w);
+        if (d !== null && (least === null || d < least)) least = d;
+      }
+      if (least === null) ok = false;
+      else total += least;
     }
     if (!ok) break;
   }
@@ -193,11 +200,14 @@ function shownGenre(name: string): string | null {
 function metaMatch(game: Game, q: Prepared): boolean {
   const d = game.details;
   if (!d || !q.joined) return false;
-  const genres = d.genres.flatMap((g) => {
-    const shown = shownGenre(g);
-    return shown && shown !== g ? [g, shown] : [g];
-  });
-  return [...d.developers, ...d.publishers, ...genres, ...d.tags].some((v) => ` ${prepare(v).joined}`.includes(` ${q.joined}`));
+  const wanted = ` ${q.joined}`;
+  const has = (text: string) => paddedWords(text).includes(wanted);
+  return (
+    d.developers.some(has) ||
+    d.publishers.some(has) ||
+    d.genres.some((g) => has(g) || has(shownGenre(g) ?? g)) ||
+    d.tags.some(has)
+  );
 }
 
 export type Query = Prepared;
