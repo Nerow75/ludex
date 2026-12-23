@@ -1,0 +1,143 @@
+name: Impact en jeu
+
+on:
+  workflow_dispatch:
+    inputs:
+      reference:
+        description: "Numéro d'une exécution passée à comparer"
+        required: false
+
+permissions:
+  contents: read
+  actions: read
+
+env:
+  REFERENCE: ${{ inputs.reference || '51087888829' }}
+
+concurrency:
+  group: impact-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+          cache: npm
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: "./src-tauri -> target"
+
+      - run: npm ci
+
+      - name: Build de Ludex
+        run: npx tauri build --no-bundle
+
+      - name: Faux jeu déjà construit
+        id: faux-jeu
+        uses: actions/cache@v4
+        with:
+          path: faux-jeu
+          key: faux-jeu-${{ hashFiles('src-tauri/examples/faux_jeu.rs') }}
+
+      - name: Faux jeu
+        if: steps.faux-jeu.outputs.cache-hit != 'true'
+        shell: pwsh
+        run: |
+          cargo build --release --example faux_jeu --manifest-path src-tauri/Cargo.toml
+          New-Item -ItemType Directory -Force faux-jeu | Out-Null
+          Copy-Item src-tauri/target/release/examples/faux_jeu.exe faux-jeu
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ludex-essai
+          path: |
+            src-tauri/target/release/ludex.exe
+            scripts/impact/mesurer.ps1
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: faux-jeu
+          path: faux-jeu
+
+  mesure:
+    needs: build
+    runs-on: windows-latest
+    timeout-minutes: 80
+    strategy:
+      fail-fast: false
+      matrix:
+        partie: [retours, avant, apres]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: ludex-essai
+          path: essai
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: faux-jeu
+          path: faux-jeu
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: ludex-essai
+          run-id: ${{ env.REFERENCE }}
+          github-token: ${{ github.token }}
+          path: reference
+
+      - name: PresentMon
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download --repo GameTechDev/PresentMon --pattern 'PresentMon-*-x64.exe' --dir "$env:RUNNER_TEMP\presentmon"
+          Get-ChildItem "$env:RUNNER_TEMP\presentmon"
+
+      - name: Mesure
+        shell: pwsh
+        run: |
+          ./scripts/impact/preparer-ci.ps1 -FauxJeu (Resolve-Path faux-jeu\faux_jeu.exe)
+          $apres = (Get-ChildItem essai -Recurse -Filter ludex.exe | Select-Object -First 1).FullName
+          $avant = (Get-ChildItem reference -Recurse -Filter ludex.exe | Select-Object -First 1).FullName
+          foreach ($exe in $avant, $apres) { New-NetFirewallRule -DisplayName "Hors ligne $exe" -Direction Outbound -Action Block -Program $exe | Out-Null }
+          $presentMon = (Get-ChildItem "$env:RUNNER_TEMP\presentmon\*.exe" | Select-Object -First 1).FullName
+          Start-Process 'C:\LudexImpact\Jeux\Essai 0\faux_jeu.exe'
+          Start-Sleep -Seconds 5
+          $communs = @{ PresentMon = $presentMon; Captures = $true; Jeu = 'faux_jeu'; Duree = 40; Repos = 15 }
+          if ('${{ matrix.partie }}' -eq 'retours') {
+            ./scripts/impact/mesurer.ps1 @communs -Ludex $apres -Retours -Tours 0 -Sortie impact\retours
+            exit 0
+          }
+          $communs.Duree = 420
+          $exe = if ('${{ matrix.partie }}' -eq 'avant') { $avant } else { $apres }
+          ./scripts/impact/mesurer.ps1 @communs -Ludex $exe -Etats sans, zone, demarrage -Tours 2 -Sortie 'impact\${{ matrix.partie }}'
+          Get-Content 'impact\${{ matrix.partie }}\resultats.md' | Out-File $env:GITHUB_STEP_SUMMARY -Append
+
+      - name: Captures dans le journal
+        if: always()
+        shell: pwsh
+        run: |
+          Add-Type -AssemblyName System.Drawing
+          foreach ($fichier in Get-ChildItem impact -Recurse -Filter *.png) {
+            $image = [System.Drawing.Image]::FromFile($fichier.FullName)
+            $petite = [System.Drawing.Bitmap]::new($image, 640, [int](640 * $image.Height / $image.Width))
+            $flux = [IO.MemoryStream]::new()
+            $petite.Save($flux, [System.Drawing.Imaging.ImageFormat]::Jpeg)
+            "CAPTURE $($fichier.BaseName) $([Convert]::ToBase64String($flux.ToArray()))"
+          }
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ matrix.partie }}
+          path: impact
