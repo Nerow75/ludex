@@ -2174,6 +2174,14 @@ button.jgame__head:hover, button.jgame__head:focus-visible { background: var(--l
 .set__text { display: flex; flex-direction: column; min-width: 0; }
 .set__text small { font-size: var(--lx-fs-s); color: var(--lx-text-3); }
 .set__text .path { font: var(--lx-fs-xs) var(--lx-font-mono); color: var(--lx-text-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.account { flex: 1; align-items: flex-start; gap: var(--lx-space-1); }
+.account__head { display: flex; align-items: center; flex-wrap: wrap; gap: var(--lx-space-half) var(--lx-space-3); }
+.account__state { font-size: var(--lx-fs-s); color: var(--lx-text-3); }
+.account__state.is-on { color: var(--lx-accent-text); }
+.account small { max-width: 72ch; }
+.account__more { display: inline-flex; align-items: center; gap: var(--lx-space-1); margin: 0 0 0 calc(var(--lx-space-2) * -1); }
+.account__more svg { width: var(--lx-icon-s); height: var(--lx-icon-s); transition: rotate var(--lx-dur-2) var(--lx-ease); }
+.account__more[aria-expanded="true"] svg { rotate: 90deg; }
 .set__acts { flex: none; display: flex; align-items: center; gap: var(--lx-space-2); }
 .set__acts--wrap { flex: 1; flex-wrap: wrap; }
 .set__small { flex: none; height: var(--lx-control-l); padding: 0 var(--lx-space-3); font-size: var(--lx-fs-s); }

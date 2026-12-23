@@ -21,6 +21,7 @@ import { accountText } from "../lib/gog";
 import { t } from "../lib/i18n";
 import { epicAccountText, steamKeyText } from "../lib/notInstalled";
 import type { UnlistenFn } from "@tauri-apps/api/event";
+import { ChevronRightIcon } from "./Icons";
 import { LauncherIcon } from "./LauncherIcon";
 
 /** Ce qui change d'un compte à l'autre (commandes et textes). */
@@ -28,6 +29,7 @@ interface AccountKind {
   key: string;
   platform: Platform;
   name: string;
+  short: string;
   help: string;
   connect: string;
   showWindow: string;
@@ -48,6 +50,7 @@ function kinds(): AccountKind[] {
       key: "gog",
       platform: "gog",
       name: c.gogName,
+      short: c.gogShort,
       help: c.gogHelp,
       connect: c.connect,
       showWindow: c.showWindow,
@@ -64,6 +67,7 @@ function kinds(): AccountKind[] {
       key: "epic",
       platform: "epic",
       name: c.epicName,
+      short: c.epicShort,
       help: c.epicHelp,
       connect: c.epicConnect,
       showWindow: c.epicShowWindow,
@@ -77,6 +81,24 @@ function kinds(): AccountKind[] {
       listen: onEpicAccount,
     },
   ];
+}
+
+function AccountText({ id, platform, name, state, on, short, help }: { id: string; platform: Platform; name: string; state: string; on: boolean; short: string; help: string }) {
+  const [open, setOpen] = useState(false);
+  return (
+    <span className="set__text account">
+      <span className="account__head">
+        <span className="with-icon"><LauncherIcon platform={platform} size={16} />{name}</span>
+        <span className={`account__state${on ? " is-on" : ""}`}>{state}</span>
+      </span>
+      <small id={id}>{short}</small>
+      <button type="button" className="fiche__link account__more" data-nav aria-expanded={open} aria-controls={open ? `${id}-more` : undefined} aria-label={`${t.fiche.achievements.more}, ${name}`} onClick={() => setOpen(!open)}>
+        {t.fiche.achievements.more}
+        <ChevronRightIcon />
+      </button>
+      {open && <small id={`${id}-more`}>{help}</small>}
+    </span>
+  );
 }
 
 /** Une ligne de compte : état, connexion dans la fenêtre de la boutique, déconnexion. */
@@ -124,12 +146,7 @@ function AccountRow({ kind, onToast }: { kind: AccountKind; onToast?: (title: st
   return (
     <>
       <div className="set__row">
-        <span className="set__text">
-          <span className="with-icon"><LauncherIcon platform={kind.platform} size={16} />{kind.name}</span>
-          <small id={help}>
-            {account ? kind.text(account) : "…"}. {kind.help}
-          </small>
-        </span>
+        <AccountText id={help} platform={kind.platform} name={kind.name} state={account ? kind.text(account) : "…"} on={state === "connected"} short={kind.short} help={kind.help} />
         <div className="set__acts">
           {state === "connected" ? (
             <button type="button" className="btn-ghost set__small" data-nav disabled={busy} title={kind.disconnectHint} onClick={() => run(kind.logout, kind.signedOut)}>
@@ -215,12 +232,7 @@ function SteamKeyRow({ onToast }: { onToast?: (title: string) => void }) {
   return (
     <>
       <div className="set__row">
-        <span className="set__text">
-          <span className="with-icon"><LauncherIcon platform="steam" size={16} />{c.steamName}</span>
-          <small id="set-steam-help">
-            {view ? steamKeyText(state) : "…"}. {c.steamHelp}
-          </small>
-        </span>
+        <AccountText id="set-steam-help" platform="steam" name={c.steamName} state={view ? steamKeyText(state) : "…"} on={state === "connected"} short={c.steamShort} help={c.steamHelp} />
         <div className="set__acts">
           {state !== "off" && (
             <button type="button" className="btn-ghost set__small" data-nav disabled={busy} title={c.steamRemoveHint} onClick={remove}>
