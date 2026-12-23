@@ -1623,6 +1623,10 @@ kbd {
 .story__tools button[aria-pressed="true"] { background: var(--lx-on-art); color: var(--lx-art-base); }
 .story :focus-visible { outline: 3px solid var(--lx-accent); outline-offset: 2px; }
 .story__message { grid-column: 1 / -1; grid-row: 3; margin: 0; min-height: 18px; font-size: var(--lx-fs-xs); color: var(--lx-on-art-2); text-align: center; }
+@media (max-width: 560px) {
+  .story__tools { flex-wrap: wrap; justify-content: center; }
+  .story__count { display: none; }
+}
 .retro__backdrop { background: radial-gradient(70% 60% at 50% 45%, color-mix(in srgb, var(--art-tint) 16%, var(--lx-art-deep)), var(--lx-art-deep)); }
 .retro__page { position: absolute; inset: 0; margin: auto; width: 100%; height: auto; }
 .retro__status { position: absolute; inset: 0; display: grid; place-items: center; margin: 0; padding: var(--lx-space-8); text-align: center; color: var(--lx-on-art-2); }
