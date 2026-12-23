@@ -247,6 +247,7 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 ### Choix
 - **Choix de version** (`.versions__switch`) : un Segment à côté de Jouer, `role=radiogroup`, logo et nom du launcher ou de la console ; absent s'il n'y a qu'une version. Sur une jaquette, les logos des launchers partagent la même pastille (`.card__plat`).
 - **Segment** (`.seg`) : 40 px, filet, rayon m, options à rayon `inner` ; option choisie `--lx-surface-2` (`aria-pressed` ou `role=radio` + `aria-checked`), entourée en Contraste élevé.
+- **Titres en onglets** (`.screens`) : deux écrans proches sous une seule entrée de la barre latérale. Taille d'un titre de page, écran affiché en `--lx-text` souligné de 2 px d'accent, l'autre en `--lx-text-3`. Deux ou trois écrans, pas plus.
 - **Barre des launchers** (`.filter-row`) : un Segment d'une seule ligne ; ce qui ne tient pas va dans « + N », le choix en cours reste visible.
 - **Index A à Z** (`.letters`) : colonne de lettres de 11 px à droite de la grille, dans la marge ; lettre sans jeu à `--lx-opacity-disabled`.
 - **Tuile large** (`.owned`, « Pas installés ») : image 460/215 à `--lx-radius-s`, 208 px au moins, logos des launchers sur `--lx-art-badge` en haut à droite, pastille « Installer » (texte `--lx-art-deep` sur `--lx-on-art`) au survol et au focus seulement, titre puis launchers dessous. Toute la tuile est un seul bouton. Sans image, le titre prend sa place.

@@ -120,7 +120,7 @@ import {
   type Sort,
   type StatusFilter,
 } from "./lib/library";
-import { collectionSections, MINE_GROUP, SECTIONS, worksWithoutGames, type Section, type SectionContext } from "./lib/sections";
+import { collectionSections, entryId, MINE_GROUP, screenOf, sectionOf, SECTIONS, worksWithoutGames, type Section, type SectionContext } from "./lib/sections";
 import { formatScore, overallScore, scoreChoices, scoreFilterLabel, type ScoreFilter } from "./lib/review";
 import { matchesRules, NO_RULES, rulesFromFilters, rulesSummary } from "./lib/smart";
 import { LETTERS_MIN } from "./lib/libraryBar";
@@ -365,8 +365,10 @@ export default function App() {
         : null,
     [draftRules, draftId],
   );
-  const view = draftSection ?? (sectionId === SETTINGS_ID ? settingsSection : sections.find((s) => s.id === sectionId) ?? sections[0]);
-  const custom = !query && !!view.render;
+  const view = draftSection ?? (sectionId === SETTINGS_ID ? settingsSection : sectionOf(sections, sectionId) ?? sections[0]);
+  const screen = screenOf(view, sectionId);
+  const render = screen?.render ?? view.render;
+  const custom = !query && !!render;
   /** Paramètres affichés : toujours accessibles, même bibliothèque vide (tous les launchers désactivés). */
   const inSettings = custom && view.id === SETTINGS_ID;
   const scoped = useMemo(
@@ -412,7 +414,10 @@ export default function App() {
     showToast({ title, action: { label: t.app.toast.undo, run: undo, undo: true } }, UNDO_MS);
   }, [showToast]);
 
-  const goTo = useCallback((id: string) => {
+  const goTo = useCallback((target: string) => {
+    const id = entryId(SECTIONS, target, (section) => rememberedText(`screen.${section}`));
+    const owner = sectionOf(SECTIONS, id);
+    if (owner?.screens) remember(`screen.${owner.id}`, id);
     setSectionId(id);
     setDraft(null); // une collection automatique pas enregistrée s'oublie en changeant de section
     setJournalGameId(null);
@@ -1714,7 +1719,12 @@ export default function App() {
   const launchedCard = launching ? cardOf(launching.id) : null;
   const launched = launchedCard && ficheOf(launchedCard);
   const journalGame = cardOf(journalGameId);
-  const sectionContext: SectionContext = { games, cards, partial: !!scan?.partial, playing: cardPlaying, openGame, play, showTag, showMood, showGenre, setStatus: changeStatus, journalGame, showWholeJournal: () => setJournalGameId(null), showUndo, notify: (notice) => showToast(notice, notice.error ? 6000 : 3600), openSettings: () => { rememberSettingsPage("accounts"); goTo(SETTINGS_ID); } };
+  const openScreen = (id: string) => {
+    goTo(id);
+    requestAnimationFrame(() => document.querySelector<HTMLElement>(`[data-screen="${CSS.escape(id)}"]`)?.focus({ preventScroll: true }));
+  };
+  const screens = view.screens && screen ? { label: view.label, list: view.screens, active: screen.id, onSelect: openScreen } : null;
+  const sectionContext: SectionContext = { screens, games, cards, partial: !!scan?.partial, playing: cardPlaying, openGame, play, showTag, showMood, showGenre, setStatus: changeStatus, journalGame, showWholeJournal: () => setJournalGameId(null), showUndo, notify: (notice) => showToast(notice, notice.error ? 6000 : 3600), openSettings: () => { rememberSettingsPage("accounts"); goTo(SETTINGS_ID); } };
   const changeStatusFilter = (f: StatusFilter) => {
     setStatusFilter(f);
     setOpen(false);
@@ -1906,7 +1916,7 @@ export default function App() {
           </EmptyState>
         )}
 
-        {custom && (showsWithoutGames || (scan && !emptyLibrary)) && view.render?.(sectionContext)}
+        {custom && (showsWithoutGames || (scan && !emptyLibrary)) && render?.(sectionContext)}
 
         {scan && !emptyLibrary && !custom && (
           <section aria-labelledby="lib-title">
@@ -2118,7 +2128,7 @@ export default function App() {
               <NoResults
                 filter={activeFilter}
                 status={statusFilter}
-                section={view.render ? null : view.label}
+                section={render ? null : view.label}
                 empty={view.empty}
                 query={query}
                 facets={facets}

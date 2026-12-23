@@ -8,7 +8,7 @@ import { FriendsView } from "../components/FriendsView";
 import { HistoryList } from "../components/HistoryList";
 import { HomeView } from "../components/HomeView";
 import { ProgressBoard } from "../components/ProgressBoard";
-import { BoardIcon, ChartIcon, ClockIcon, DownloadIcon, FriendsIcon, GridIcon, HeartIcon, HomeIcon, ImageIcon, JournalIcon, PieIcon, SaveIcon, SparkIcon, StackIcon, StarIcon, StorageIcon, TagIcon, TrophyIcon } from "../components/Icons";
+import { BoardIcon, ChartIcon, ClockIcon, DownloadIcon, FriendsIcon, GridIcon, HeartIcon, HomeIcon, ImageIcon, SaveIcon, SparkIcon, StackIcon, StarIcon, StorageIcon, TagIcon, TrophyIcon } from "../components/Icons";
 import { JournalView } from "../components/JournalView";
 import { SavesPage } from "../components/SavesPage";
 import { ScreenshotsPage } from "../components/ScreenshotsPage";
@@ -47,6 +47,20 @@ export interface SectionContext {
   notify: (notice: { title: string; detail?: string; error?: boolean }) => void;
   /** Ouvre les Paramètres (compte GOG à connecter). */
   openSettings: () => void;
+  screens: SectionScreens | null;
+}
+
+export interface SectionScreen {
+  id: string;
+  label: string;
+  render: (ctx: SectionContext) => ReactNode;
+}
+
+export interface SectionScreens {
+  label: string;
+  list: readonly SectionScreen[];
+  active: string;
+  onSelect: (id: string) => void;
 }
 
 /**
@@ -73,6 +87,18 @@ export interface Section {
   /** Texte de la grille vide (sans recherche ni filtre). */
   empty?: string;
   withoutGames?: boolean;
+  screens?: readonly SectionScreen[];
+}
+
+export const sectionOf = (sections: readonly Section[], id: string): Section | undefined =>
+  sections.find((s) => s.id === id || s.screens?.some((screen) => screen.id === id));
+
+export const screenOf = (section: Section, id: string): SectionScreen | undefined =>
+  section.screens?.find((screen) => screen.id === id) ?? section.screens?.[0];
+
+export function entryId(sections: readonly Section[], id: string, lastScreen: (section: string) => string | null): string {
+  const section = sections.find((s) => s.id === id);
+  return section?.screens ? screenOf(section, lastScreen(id) ?? "")!.id : id;
 }
 
 export const worksWithoutGames = (section: Section): boolean => section.withoutGames === true;
@@ -137,34 +163,24 @@ export const SECTIONS: readonly Section[] = [
     render: (ctx) => <ProgressBoard {...ctx} games={ctx.cards} />,
   },
   {
-    id: "history",
+    id: "past",
     get label() { return text().history; },
     icon: ClockIcon,
     group: ACTIVITY_GROUP,
-    render: (ctx) => <HistoryList {...ctx} games={ctx.cards} />,
-  },
-  // Frise jour par jour : sessions, succès Steam et captures.
-  {
-    id: "journal",
-    get label() { return text().journal; },
-    icon: JournalIcon,
-    group: ACTIVITY_GROUP,
-    render: (ctx) => <JournalView {...ctx} />,
+    screens: [
+      { id: "history", get label() { return text().history; }, render: (ctx) => <HistoryList {...ctx} games={ctx.cards} /> },
+      { id: "journal", get label() { return text().journal; }, render: (ctx) => <JournalView {...ctx} /> },
+    ],
   },
   {
-    id: "recap",
-    get label() { return text().recap; },
+    id: "figures",
+    get label() { return text().stats; },
     icon: ChartIcon,
     group: ACTIVITY_GROUP,
-    render: (ctx) => <RecapView {...ctx} />,
-  },
-  // Heures par mois, launchers, genres, top 10, séries et succès par mois.
-  {
-    id: "stats",
-    get label() { return text().stats; },
-    icon: PieIcon,
-    group: ACTIVITY_GROUP,
-    render: (ctx) => <StatsView {...ctx} />,
+    screens: [
+      { id: "stats", get label() { return text().stats; }, render: (ctx) => <StatsView {...ctx} /> },
+      { id: "recap", get label() { return text().recap; }, render: (ctx) => <RecapView {...ctx} /> },
+    ],
   },
   {
     id: "friends",

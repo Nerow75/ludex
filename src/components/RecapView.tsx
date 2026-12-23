@@ -6,6 +6,7 @@ import type { SectionContext } from "../lib/sections";
 import { hasStory, parseDay, periodTitle } from "../lib/story";
 import { Cover } from "./Cover";
 import { ChevronLeftIcon, ChevronRightIcon } from "./Icons";
+import { ScreenTabs } from "./ScreenTabs";
 import { EmptyState } from "./States";
 import { StoryView } from "./StoryView";
 
@@ -106,7 +107,7 @@ function Stat({ label, value, note, title }: { label: string; value: string; not
  * Section « Récap » : temps de jeu d'une semaine, d'un mois ou d'une année, calculé côté Rust depuis
  * l'historique des parties mesurées par Ludex. Le front n'envoie que la période et le recul.
  */
-export function RecapView({ games, playing, openGame }: SectionContext) {
+export function RecapView({ games, playing, openGame, screens }: SectionContext) {
   const [period, setPeriod] = useState<RecapPeriod>("week");
   const [back, setBack] = useState(0);
   const [data, setData] = useState<Recap | null>(null);
@@ -146,7 +147,7 @@ export function RecapView({ games, playing, openGame }: SectionContext) {
 
   const header = (
     <div className="bar">
-      <h2 id="recap-title">{tr.title}</h2>
+      <ScreenTabs screens={screens} titleId="recap-title" title={tr.title} />
       <div className="seg" role="group" aria-label={tr.periodGroup}>
         {PERIODS.map((p) => (
           <button key={p} type="button" data-nav aria-pressed={p === period} onClick={() => choose(p)}>

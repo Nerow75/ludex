@@ -7,6 +7,7 @@ import { rarityStore } from "../lib/achievements";
 import { AchievementIcon } from "./AchievementList";
 import { Cover } from "./Cover";
 import { CloseIcon } from "./Icons";
+import { ScreenTabs } from "./ScreenTabs";
 import { ScreenshotViewer, ShotTile } from "./ScreenshotViewer";
 import { EmptyState } from "./States";
 
@@ -52,7 +53,7 @@ interface Viewing {
  * jours plus anciens arrivent par pages quand on atteint le bas de la liste. Avec `journalGame`,
  * seulement l'histoire de ce jeu.
  */
-export function JournalView({ games, playing, openGame, journalGame, showWholeJournal }: SectionContext) {
+export function JournalView({ games, playing, openGame, journalGame, showWholeJournal, screens }: SectionContext) {
   const byId = useMemo(() => new Map(games.map((g) => [g.id, g])), [games]);
   // Relu quand un rescan change le nombre de succès débloqués, ou quand une partie commence ou finit.
   const unlockedSum = useMemo(() => games.reduce((n, g) => n + (g.achievements?.unlocked ?? 0), 0), [games]);
@@ -99,7 +100,7 @@ export function JournalView({ games, playing, openGame, journalGame, showWholeJo
   const tj = t.activity.journal;
   const heading = (
     <div className="bar">
-      <h2 id="journal-title">{journalGame ? tj.titleOf(journalGame.title) : tj.title}</h2>
+      <ScreenTabs screens={screens} titleId="journal-title" title={journalGame ? tj.titleOf(journalGame.title) : tj.title} />
       {journalGame && (
         <button type="button" className="btn-ghost journal__all" data-nav onClick={showWholeJournal}>
           <CloseIcon /> {tj.all}

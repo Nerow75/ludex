@@ -9,13 +9,14 @@ import { Cover } from "./Cover";
 import { LauncherIcon } from "./LauncherIcon";
 import { lastSessionText } from "./GameStrip";
 import { PlayIcon } from "./Icons";
+import { ScreenTabs } from "./ScreenTabs";
 import { EmptyState } from "./States";
 
 /**
  * Section « Historique » : les jeux lancés, du plus récent au plus ancien (date du launcher ou de
  * Ludex), avec la durée de la dernière session quand Ludex l'a mesurée et qu'elle est la dernière connue.
  */
-export function HistoryList({ games, playing, openGame, play }: SectionContext) {
+export function HistoryList({ games, playing, openGame, play, screens }: SectionContext) {
   const list = useMemo(() => recentGames(games, games.length), [games]);
   const language = useLang();
   // Libellés des périodes (« Aujourd'hui ») relus au changement de langue.
@@ -35,12 +36,19 @@ export function HistoryList({ games, playing, openGame, play }: SectionContext) 
   }, [playing]);
 
   if (list.length === 0) {
-    return <EmptyState title={t.library.history.emptyTitle}>{t.library.history.emptyBody}</EmptyState>;
+    return (
+      <section aria-labelledby="history-title">
+        <div className="bar">
+          <ScreenTabs screens={screens} titleId="history-title" title={t.library.history.title} />
+        </div>
+        <EmptyState title={t.library.history.emptyTitle}>{t.library.history.emptyBody}</EmptyState>
+      </section>
+    );
   }
   return (
     <section aria-labelledby="history-title">
       <div className="bar">
-        <h2 id="history-title">{t.library.history.title}<span><span className="sr-only">, </span>{list.length}</span></h2>
+        <ScreenTabs screens={screens} titleId="history-title" title={t.library.history.title} count={list.length} />
       </div>
       {/* Par période, en grille qui suit la largeur ; flèches à l'écran (`data-nav-2d`). */}
       <div className="hist-groups" data-nav-2d>

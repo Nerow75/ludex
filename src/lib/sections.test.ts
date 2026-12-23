@@ -3,10 +3,13 @@ import { setLang } from "./i18n";
 import {
   ACTIVITY_GROUP,
   collectionSections,
+  entryId,
   groupOpen,
   MEMORIES_GROUP,
   MINE_GROUP,
   OPEN_GROUPS_DEFAULT,
+  screenOf,
+  sectionOf,
   SECTIONS,
   sideGroups,
   STEAM_GROUP,
@@ -33,7 +36,7 @@ describe("SECTIONS", () => {
     expect(SECTIONS.filter((s) => worksWithoutGames(s)).map((s) => s.id)).toEqual(["wishlist", "gog"]);
   });
   it("catégorie ouverte par l'utilisateur ou parce qu'elle contient la section affichée", () => {
-    expect(groupOpen(ACTIVITY_GROUP, new Set(), SECTIONS, "journal")).toBe(true);
+    expect(groupOpen(ACTIVITY_GROUP, new Set(), SECTIONS, "past")).toBe(true);
     expect(groupOpen(ACTIVITY_GROUP, new Set(), SECTIONS, "all")).toBe(false);
     expect(groupOpen(TOOLS_GROUP, new Set([TOOLS_GROUP]), SECTIONS, "all")).toBe(true);
     expect(OPEN_GROUPS_DEFAULT).toEqual([MINE_GROUP]);
@@ -51,6 +54,33 @@ describe("SECTIONS", () => {
     expect(all.scope).toBeUndefined();
     expect(all.filters!("favorites")).toBe(false);
     expect(all.filters!("hidden")).toBe(true);
+  });
+});
+
+describe("écrans réunis dans une section", () => {
+  const rien = () => null;
+
+  it("les anciens ids mènent toujours à leur écran", () => {
+    for (const [ecran, section] of [["history", "past"], ["journal", "past"], ["stats", "figures"], ["recap", "figures"]]) {
+      expect(entryId(SECTIONS, ecran, rien)).toBe(ecran);
+      expect(sectionOf(SECTIONS, ecran)!.id).toBe(section);
+      expect(screenOf(sectionOf(SECTIONS, ecran)!, ecran)!.id).toBe(ecran);
+    }
+  });
+  it("la barre latérale rouvre le dernier écran vu, le premier sinon", () => {
+    expect(entryId(SECTIONS, "past", rien)).toBe("history");
+    expect(entryId(SECTIONS, "past", (s) => (s === "past" ? "journal" : null))).toBe("journal");
+    expect(entryId(SECTIONS, "past", () => "recap")).toBe("history");
+  });
+  it("section sans écrans ou inconnue : l'id reste tel quel", () => {
+    expect(entryId(SECTIONS, "saves", () => "journal")).toBe("saves");
+    expect(entryId(SECTIONS, "col:c-1", rien)).toBe("col:c-1");
+    expect(sectionOf(SECTIONS, "col:c-1")).toBeUndefined();
+    expect(screenOf(sectionOf(SECTIONS, "saves")!, "saves")).toBeUndefined();
+  });
+  it("aucun id partagé entre une section et un écran", () => {
+    const ids = SECTIONS.flatMap((s) => [s.id, ...(s.screens ?? []).map((e) => e.id)]);
+    expect(new Set(ids).size).toBe(ids.length);
   });
 });
 
@@ -120,8 +150,6 @@ describe("en anglais", () => {
       "Explore",
       "Progress",
       "History",
-      "Journal",
-      "Recap",
       "Stats",
       "Friends",
       "Showcase",
@@ -132,7 +160,9 @@ describe("en anglais", () => {
       "Not installed",
     ]);
     expect(section("favorites").empty).toContain("Ctrl+D");
-    expect(section("journal").group).toBe(ACTIVITY_GROUP);
+    expect(section("past").screens!.map((s) => s.label)).toEqual(["History", "Journal"]);
+    expect(section("figures").screens!.map((s) => s.label)).toEqual(["Stats", "Recap"]);
+    expect(section("past").group).toBe(ACTIVITY_GROUP);
     expect(ACTIVITY_GROUP).toBe("Activité");
   });
   it("textes des collections vides", () => {

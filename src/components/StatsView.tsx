@@ -7,6 +7,7 @@ import { genreStats, launcherShares, monthBars, peak, playtimeTotals, sourceLabe
 import { parseDay } from "../lib/story";
 import { Cover } from "./Cover";
 import { LauncherIcon } from "./LauncherIcon";
+import { ScreenTabs } from "./ScreenTabs";
 import { EmptyState } from "./States";
 
 /** « 68 jeux, temps des launchers », « 60 par le launcher, 8 par Ludex ». */
@@ -64,7 +65,7 @@ function Card({ id, area, title, source, children }: { id: string; area: string;
  * launcher, sinon cumul de Ludex) sert au top, aux launchers et aux genres ; les sessions mesurées
  * par Ludex (commande `stats`) servent aux mois et aux séries ; les succès viennent du cache de Steam.
  */
-export function StatsView({ games, cards, playing, openGame, showGenre }: SectionContext) {
+export function StatsView({ games, cards, playing, openGame, showGenre, screens }: SectionContext) {
   // Libellés des genres et des launchers relus au changement de langue.
   const language = useLang();
   const [info, setInfo] = useState<StatsInfo | null>(null);
@@ -94,7 +95,7 @@ export function StatsView({ games, cards, playing, openGame, showGenre }: Sectio
 
   const header = (
     <div className="bar">
-      <h2 id="stats-title">{ts.title}</h2>
+      <ScreenTabs screens={screens} titleId="stats-title" title={ts.title} />
     </div>
   );
   if (error) {
