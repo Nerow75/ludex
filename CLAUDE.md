@@ -46,6 +46,7 @@ Une instance de Ludex déjà ouverte empêche d'en lancer une seconde, `tauri de
 - Clé privée des mises à jour : `%USERPROFILE%\.tauri\ludex-updater.key`, hors du dépôt. Ne jamais la committer. La perdre interdit toute mise à jour des versions installées.
 - Version identique dans `src-tauri/tauri.conf.json`, `src-tauri/Cargo.toml` et `package.json`.
 - Un nouveau service en ligne se déclare dans `PRIVACY.md`, `PRIVACY.en.md`, le tableau des deux README et `settings.about.services`.
+- Quand une version stable est publiée (ni bêta, ni correction), ajouter une très courte ligne à la page Sorties du portfolio (www.a-nerow.fr/sorties). Autre dépôt, `Nerow75/PortFolio` : une entrée en haut de `app/data/sorties.ts` avec `slug: 'ludex'`, la date, la version (`0.3`) et une seule phrase simple, en français et en anglais, en suivant le `CLAUDE.md` de ce dépôt. S'il n'est pas accessible, donner à Nerow l'entrée prête à coller.
 
 ## Conventions
 
