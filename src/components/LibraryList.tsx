@@ -9,6 +9,7 @@ import { formatScore, scoreOf } from "../lib/review";
 import { VIRTUAL_MIN } from "../lib/virtual";
 import { rowLabel } from "../lib/a11y";
 import { Cover } from "./Cover";
+import { MenuButton } from "./CoverActions";
 import { LauncherIcon } from "./LauncherIcon";
 import { PlayIcon, StarIcon } from "./Icons";
 import { useVirtualRows } from "./useVirtualRows";
@@ -49,6 +50,7 @@ interface Props {
   onSort: (sort: Sort) => void;
   onSelect: (game: Game) => void;
   onPlay: (game: Game) => void;
+  onMenu: (game: Game, from: HTMLElement) => void;
   /** Fiche à insérer sous la ligne du jeu sélectionné ; reçoit la position de la flèche. */
   renderStrip: (game: Game, notch: number) => ReactNode;
 }
@@ -61,7 +63,7 @@ const ROW_H = 50;
  * Au-delà de `VIRTUAL_MIN` jeux, seules les lignes proches de l'écran et celle du jeu choisi sont
  * rendues (`useVirtualRows`), les autres remplacées par des cales `.vgap`.
  */
-export function LibraryList({ games, selectedId, open, sort, playing, onSort, onSelect, onPlay, renderStrip }: Props) {
+export function LibraryList({ games, selectedId, open, sort, playing, onSort, onSelect, onPlay, onMenu, renderStrip }: Props) {
   const ref = useRef<HTMLDivElement>(null);
   const index = games.findIndex((g) => g.id === selectedId);
   const segments = useVirtualRows(ref, {
@@ -74,7 +76,7 @@ export function LibraryList({ games, selectedId, open, sort, playing, onSort, on
   });
   const row = (g: Game) => (
     <Fragment key={cardKey(g)}>
-      <ListRow game={g} selected={g.id === selectedId} expanded={open && g.id === selectedId} playing={playing.has(g.id)} onSelect={onSelect} onPlay={onPlay} />
+      <ListRow game={g} selected={g.id === selectedId} expanded={open && g.id === selectedId} playing={playing.has(g.id)} onSelect={onSelect} onPlay={onPlay} onMenu={onMenu} />
       {open && g.id === selectedId && renderStrip(g, NOTCH)}
     </Fragment>
   );
@@ -118,9 +120,10 @@ interface RowProps {
   playing: boolean;
   onSelect: (game: Game) => void;
   onPlay: (game: Game) => void;
+  onMenu: (game: Game, from: HTMLElement) => void;
 }
 
-const ListRow = memo(function ListRow({ game, selected, expanded, playing, onSelect, onPlay }: RowProps) {
+const ListRow = memo(function ListRow({ game, selected, expanded, playing, onSelect, onPlay, onMenu }: RowProps) {
   useLang();
   const list = t.library.list;
   const genres = game.details?.genres.map(genreLabel).join(", ");
@@ -167,6 +170,7 @@ const ListRow = memo(function ListRow({ game, selected, expanded, playing, onSel
         </span>
         <span className="lc--num">{game.sizeOnDisk ? formatSize(game.sizeOnDisk) : <Missing />}</span>
       </button>
+      <MenuButton game={game} className="card__menu" onMenu={onMenu} />
       <button type="button" className="card__play" tabIndex={-1} aria-label={t.library.playGame(game.title)} onClick={() => onPlay(game)}>
         <PlayIcon />
       </button>

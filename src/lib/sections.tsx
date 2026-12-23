@@ -30,6 +30,7 @@ export interface SectionContext {
   playing: ReadonlySet<string>;
   /** Ouvre la fiche d'un jeu dans « Tous les jeux ». */
   openGame: (game: Game) => void;
+  openMenu: (game: Game, from: HTMLElement) => void;
   play: (game: Game) => void;
   /** Montre les jeux d'un tag Steam, ou d'une ambiance, dans « Tous les jeux ». */
   showTag: (tag: string) => void;

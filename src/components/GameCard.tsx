@@ -3,12 +3,12 @@ import type { Game } from "../lib/api";
 import { installBadge } from "../lib/format";
 import { achievementPercent } from "../lib/library";
 import { cardLabel } from "../lib/a11y";
-import { cardFacts } from "../lib/card";
 import { t, useLang } from "../lib/i18n";
 import { platformsLabel, platformsOf } from "../lib/versions";
 import { Cover } from "./Cover";
+import { CoverActions } from "./CoverActions";
 import { LauncherIcon } from "./LauncherIcon";
-import { MoreIcon, PlayIcon, StarIcon, TrophyIcon } from "./Icons";
+import { StarIcon, TrophyIcon } from "./Icons";
 
 interface Props {
   game: Game;
@@ -32,7 +32,6 @@ export const GameCard = memo(function GameCard({ game, selected, expanded, meta,
   const card = t.library.card;
   const badge = installBadge(game.installState);
   const percent = achievementPercent(game);
-  const facts = cardFacts(game);
   const platforms = platformsOf(game);
   return (
     <div className={`card ${selected ? "is-sel" : ""}`} data-game={game.id}>
@@ -66,18 +65,7 @@ export const GameCard = memo(function GameCard({ game, selected, expanded, meta,
         >
           <StarIcon filled={game.favorite} badge />
         </button>
-        <div className="card__over">
-          {facts.length > 0 && <p className="card__facts" aria-hidden="true">{facts.map((f) => <span key={f}>{f}</span>)}</p>}
-          <div className="card__acts">
-            <button type="button" className="card__go" tabIndex={-1} aria-label={t.library.playGame(game.title)} onClick={() => onPlay(game)}>
-              <PlayIcon />
-              <span>{t.fiche.play}</span>
-            </button>
-            <button type="button" className="card__more" tabIndex={-1} aria-haspopup="menu" aria-label={card.more(game.title)} title={card.moreHint} onClick={(e) => onMenu(game, e.currentTarget)}>
-              <MoreIcon />
-            </button>
-          </div>
-        </div>
+        <CoverActions game={game} onPlay={onPlay} onMenu={onMenu} />
       </div>
       {/* Déjà dans le nom de la jaquette : caché aux lecteurs d'écran pour ne pas tout lire deux fois. */}
       <div className="card__text" aria-hidden="true" onClick={() => onSelect(game)} onDoubleClick={() => onPlay(game)}>

@@ -282,7 +282,7 @@ kbd {
 .hist-group .hist { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: var(--lx-space-2); max-width: none; }
 .hist-group .hist__row {
   grid-template-columns: 48px minmax(0, 1fr); grid-template-rows: auto auto auto; column-gap: var(--lx-space-3); row-gap: var(--lx-space-half);
-  height: 100%; padding: var(--lx-space-2) var(--lx-space-14) var(--lx-space-2) var(--lx-space-2); border: 1px solid var(--lx-card-border); background: var(--lx-surface);
+  height: 100%; padding: var(--lx-space-2) calc(var(--lx-space-5) + var(--lx-control-l) + var(--lx-control-m)) var(--lx-space-2) var(--lx-space-2); border: 1px solid var(--lx-card-border); background: var(--lx-surface);
   transition: border-color var(--lx-dur-2) var(--lx-ease); box-shadow: var(--lx-card-shadow);
 }
 .hist-group .hist__row:hover, .hist-group .hist__row:focus-visible { background: var(--lx-surface); border-color: var(--lx-text-3); }
@@ -301,8 +301,9 @@ kbd {
 .hist__title { font-weight: var(--lx-weight-medium); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .hist__meta { font-size: var(--lx-fs-s); color: var(--lx-text-3); }
 .hist__when { font-size: var(--lx-fs-s); color: var(--lx-text-2); }
-.hist__item .card__play { right: var(--lx-space-3); top: 50%; bottom: auto; width: var(--lx-control-l); height: var(--lx-control-l); margin-top: -18px; }
-.hist__item:hover .card__play, .hist__item:focus-within .card__play { opacity: 1; transform: none; }
+.hist__item .card__play { right: var(--lx-space-3); top: 50%; bottom: auto; width: var(--lx-control-l); height: var(--lx-control-l); margin-top: calc(var(--lx-control-l) / -2); }
+.hist__item .card__menu { right: calc(var(--lx-space-4) + var(--lx-control-l)); top: 50%; margin-top: calc(var(--lx-control-m) / -2); }
+.hist__item:is(:hover, :focus-within) :is(.card__play, .card__menu) { opacity: 1; transform: none; }
 
 /* ---------- Stockage ---------- */
 .storage { max-width: 1280px; }
@@ -523,7 +524,9 @@ kbd {
 .tile--first .game-logo__text { font-size: var(--lx-fs-3xl); }
 .tile small { position: absolute; left: var(--lx-space-4); bottom: var(--lx-space-3); font-size: var(--lx-fs-xs); color: var(--lx-on-art-2); }
 .tile .card__play { right: var(--lx-space-3); bottom: var(--lx-space-3); }
-.tile:hover .card__play, .tile--first .card__play { opacity: 1; transform: none; }
+.tile .card__menu { right: var(--lx-space-3); top: var(--lx-space-3); background: var(--lx-art-badge); color: var(--lx-on-art); }
+.tile .card__menu:hover { background: color-mix(in srgb, var(--lx-art-badge) 70%, var(--lx-on-art)); }
+.tile:hover :is(.card__play, .card__menu), .tile--first .card__play { opacity: 1; transform: none; }
 
 /* ---------- Pour toi : bannière « Ce soir », ligne d'infos, rangées ---------- */
 /* Sobre, à reprendre avec les thèmes. Texte de la bannière sur un fondu de --lx-bg : lisible en clair comme en sombre. */
@@ -597,7 +600,10 @@ kbd {
   list-style: none; display: grid; grid-auto-flow: column; grid-auto-columns: 132px; gap: var(--lx-space-4);
   margin: 0 calc(var(--lx-space-1) * -1); padding: var(--lx-space-1); overflow-x: auto; scroll-padding-inline: var(--lx-space-1); scrollbar-width: none;
 }
-.shelf__item { min-width: 0; }
+.shelf__item { position: relative; min-width: 0; }
+.shelf__over { position: absolute; inset: 0 0 auto; aspect-ratio: 2 / 3; pointer-events: none; }
+.shelf__item:is(:hover, :has(.shelf__hit:focus-visible)) .card__over { opacity: 1; }
+.shelf__item:hover .card__over button { pointer-events: auto; }
 .shelf__hit {
   display: flex; flex-direction: column; gap: var(--lx-space-1); width: 100%; padding: 0; border: 0; border-radius: var(--lx-radius-s);
   background: none; text-align: left; transition: transform var(--lx-dur-1) var(--lx-ease);
@@ -687,6 +693,12 @@ kbd {
   box-shadow: var(--lx-elev-1);
   opacity: 0; transform: translateY(4px); transition: opacity var(--lx-dur-2) var(--lx-ease), transform var(--lx-dur-2) var(--lx-ease);
 }
+.card__menu {
+  position: absolute; z-index: 2; width: var(--lx-control-m); height: var(--lx-control-m); padding: 0; border: 0; border-radius: var(--lx-radius-full);
+  display: grid; place-items: center; background: none; color: var(--lx-text-2); opacity: 0;
+  transition: opacity var(--lx-dur-2) var(--lx-ease), background-color var(--lx-dur-2) var(--lx-ease), color var(--lx-dur-2) var(--lx-ease);
+}
+.card__menu:hover { background: var(--lx-surface-2); color: var(--lx-text); }
 .tile .card__play { background: var(--lx-on-art); color: var(--lx-art-deep); }
 .card__over {
   position: absolute; z-index: 1; inset: auto 0 0; padding: var(--lx-space-12) var(--lx-space-2) var(--lx-space-2); border-radius: 0 0 var(--lx-radius-s) var(--lx-radius-s);
@@ -714,7 +726,7 @@ kbd {
 .card__more { flex: none; width: var(--lx-control-m); background: color-mix(in srgb, var(--lx-on-art) 18%, transparent); color: var(--lx-on-art); }
 .card__more:hover { background: color-mix(in srgb, var(--lx-on-art) 32%, transparent); }
 .grid[data-size="small"] .card__go span { display: none; }
-.grid[data-size="small"] .card__facts span { white-space: normal; }
+:is(.grid[data-size="small"], .shelf__over) .card__facts span { white-space: normal; }
 .tile .card__play:active { transform: scale(.96); }
 .card__text { display: flex; flex-direction: column; min-width: 0; cursor: pointer; }
 .card__title { font-size: var(--lx-fs-m); font-weight: var(--lx-weight-medium); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -731,7 +743,7 @@ kbd {
   --lcols: 32px minmax(200px, 1fr) 112px minmax(120px, 180px) 72px 96px 120px 88px 80px 80px;
 }
 .lib-list > .strip { margin: var(--lx-space-2) 0 var(--lx-space-4); }
-.lhead, .lrow__hit { display: grid; grid-template-columns: var(--lcols); align-items: center; gap: var(--lx-space-3); padding: 0 var(--lx-space-14) 0 var(--lx-space-2); }
+.lhead, .lrow__hit { display: grid; grid-template-columns: var(--lcols); align-items: center; gap: var(--lx-space-3); padding: 0 var(--lx-space-18) 0 var(--lx-space-2); }
 .lhead { height: var(--lx-control-m); font-size: var(--lx-fs-xs); color: var(--lx-text-3); border-bottom: 1px solid var(--lx-border); margin-bottom: var(--lx-space-1); }
 .lhead > span, .lhead__sort { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .lhead__sort {
@@ -765,8 +777,9 @@ kbd {
 .lrow .lc--year { font-variant-numeric: tabular-nums; }
 .lrow .lc--num.is-perfect { color: var(--lx-warning); }
 .lrow__none { color: var(--lx-text-3); }
-.lrow .card__play { right: var(--lx-space-2); top: 50%; bottom: auto; width: var(--lx-control-l); height: var(--lx-control-l); margin-top: -18px; }
-.lrow:hover .card__play, .lrow.is-sel .card__play { opacity: 1; transform: none; }
+.lrow .card__play { right: var(--lx-space-2); top: 50%; bottom: auto; width: var(--lx-control-m); height: var(--lx-control-m); margin-top: calc(var(--lx-control-m) / -2); box-shadow: none; }
+.lrow .card__menu { right: calc(var(--lx-space-2) + var(--lx-control-m)); top: 50%; margin-top: calc(var(--lx-control-m) / -2); }
+.lrow:is(:hover, .is-sel) :is(.card__play, .card__menu) { opacity: 1; transform: none; }
 /* Une requête @container vise les descendants du conteneur : le gabarit réduit va donc sur l'en-tête et les lignes. */
 @container (max-width: 1240px) {
   .lib-list :is(.lhead, .lrow__hit) { --lcols: 32px minmax(200px, 1fr) 112px 72px 96px 120px 88px 80px 80px; }

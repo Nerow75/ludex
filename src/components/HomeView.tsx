@@ -10,6 +10,7 @@ import { retroSeason } from "../lib/retro";
 import type { SectionContext } from "../lib/sections";
 import { Art, Logo } from "./Art";
 import { Cover } from "./Cover";
+import { CoverActions } from "./CoverActions";
 import { lastSessionText, useLastSession } from "./GameStrip";
 import { ChevronRightIcon, PlayIcon } from "./Icons";
 import { ResumeRow } from "./ResumeRow";
@@ -19,7 +20,7 @@ import { RetroView } from "./RetroView";
 const PER_ROW = 10;
 const PILE_ROW = 12;
 
-export function HomeView({ games, partial, playing, openGame, play, showMood }: SectionContext) {
+export function HomeView({ games, partial, playing, openGame, openMenu, play, showMood }: SectionContext) {
   const home = t.library.home;
   const installed = useInstallDates(games);
   const pile = useMemo(() => pileGames(games, installed), [games, installed]);
@@ -35,7 +36,7 @@ export function HomeView({ games, partial, playing, openGame, play, showMood }: 
       {tonight && !settled && <section className="tonight" aria-hidden="true" />}
       {tonight && settled && <TonightBanner tonight={tonight} live={playing.has(tonight.game.id)} openGame={openGame} play={play} />}
       <Facts games={games} playing={playing} openGame={openGame} />
-      <ResumeRow games={resume} playing={playing} onSelect={openGame} onPlay={play} nav />
+      <ResumeRow games={resume} playing={playing} onSelect={openGame} onPlay={play} onMenu={openMenu} nav />
       {pending.length > 0 && (
         <Downloads games={pending} openGame={openGame} />
       )}
@@ -48,7 +49,7 @@ export function HomeView({ games, partial, playing, openGame, play, showMood }: 
           titleHint={home.moodHint(MOOD_LABEL[mood])}
         >
           {list.map((g) => (
-            <ShelfItem key={g.id} game={g} meta={playing.has(g.id) ? <span className="live">{t.library.inGame}</span> : relativeTime(g.lastPlayed)} openGame={openGame} play={play} />
+            <ShelfItem key={g.id} game={g} meta={playing.has(g.id) ? <span className="live">{t.library.inGame}</span> : relativeTime(g.lastPlayed)} openGame={openGame} openMenu={openMenu} play={play} />
           ))}
         </Shelf>
       ))}
@@ -60,6 +61,7 @@ export function HomeView({ games, partial, playing, openGame, play, showMood }: 
               game={g}
               meta={g.status === "todo" ? STATUS_LABEL.todo : installed.has(g.id) ? home.installed(relativeTime(installed.get(g.id)!)) : PLATFORM_LABEL[g.platform]}
               openGame={openGame}
+              openMenu={openMenu}
               play={play}
             />
           ))}
@@ -285,7 +287,7 @@ function Shelf({ title, count, note, onTitle, titleHint, children }: ShelfProps)
 }
 
 /** Jaquette d'une rangée : clic = fiche, double clic = jouer. */
-function ShelfItem({ game, meta, openGame, play }: { game: Game; meta: ReactNode } & Pick<SectionContext, "openGame" | "play">) {
+function ShelfItem({ game, meta, openGame, openMenu, play }: { game: Game; meta: ReactNode } & Pick<SectionContext, "openGame" | "openMenu" | "play">) {
   // Nom = titre, description = la ligne sous la jaquette (dernière partie, état d'installation…).
   const metaId = useId();
   return (
@@ -295,6 +297,7 @@ function ShelfItem({ game, meta, openGame, play }: { game: Game; meta: ReactNode
         <span className="shelf__name">{game.title}</span>
         <span className="shelf__meta" id={metaId}>{meta}</span>
       </button>
+      <div className="shelf__over"><CoverActions game={game} onPlay={play} onMenu={openMenu} /></div>
     </li>
   );
 }

@@ -6,6 +6,7 @@ import { t, useLang } from "../lib/i18n";
 import { recentGames } from "../lib/library";
 import type { SectionContext } from "../lib/sections";
 import { Cover } from "./Cover";
+import { MenuButton } from "./CoverActions";
 import { LauncherIcon } from "./LauncherIcon";
 import { lastSessionText } from "./GameStrip";
 import { PlayIcon } from "./Icons";
@@ -17,7 +18,7 @@ import { useGrowing } from "./useGrowing";
  * Section « Historique » : les jeux lancés, du plus récent au plus ancien (date du launcher ou de
  * Ludex), avec la durée de la dernière session quand Ludex l'a mesurée et qu'elle est la dernière connue.
  */
-export function HistoryList({ games, playing, openGame, play, screens }: SectionContext) {
+export function HistoryList({ games, playing, openGame, openMenu, play, screens }: SectionContext) {
   const list = useMemo(() => recentGames(games, games.length), [games]);
   const language = useLang();
   // Libellés des périodes (« Aujourd'hui ») relus au changement de langue.
@@ -77,6 +78,7 @@ export function HistoryList({ games, playing, openGame, play, screens }: Section
                       <span className="hist__meta"><LauncherIcon platform={g.platform} size={12} />{PLATFORM_LABEL[g.platform]}</span>
                       <span className="hist__when">{live ? <span className="live">{t.library.inGame}</span> : last.text}</span>
                     </button>
+                    <MenuButton game={g} className="card__menu" onMenu={openMenu} />
                     <button type="button" className="card__play" tabIndex={-1} aria-label={t.library.playGame(g.title)} onClick={() => play(g)}>
                       <PlayIcon />
                     </button>

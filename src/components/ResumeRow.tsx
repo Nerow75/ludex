@@ -2,6 +2,7 @@ import type { Game } from "../lib/api";
 import { relativeTime } from "../lib/format";
 import { t } from "../lib/i18n";
 import { Art, Logo } from "./Art";
+import { MenuButton } from "./CoverActions";
 import { PlayIcon } from "./Icons";
 
 interface Props {
@@ -10,12 +11,13 @@ interface Props {
   playing: ReadonlySet<string>;
   onSelect: (game: Game) => void;
   onPlay: (game: Game) => void;
+  onMenu: (game: Game, from: HTMLElement) => void;
   /** Tuiles navigables d'une section à elle (`data-nav`, « Pour toi »). */
   nav?: boolean;
 }
 
 /** Les derniers jeux joués, en tuiles larges : le premier est mis en avant. */
-export function ResumeRow({ games, playing, onSelect, onPlay, nav = false }: Props) {
+export function ResumeRow({ games, playing, onSelect, onPlay, onMenu, nav = false }: Props) {
   if (games.length === 0) return null;
   return (
     <section className="resume" aria-labelledby="resume-title">
@@ -37,6 +39,7 @@ export function ResumeRow({ games, playing, onSelect, onPlay, nav = false }: Pro
                 <Logo game={g} />
                 <small>{live ? <span className="live">{t.common.inGame}</span> : relativeTime(g.lastPlayed)}</small>
               </button>
+              <MenuButton game={g} className="card__menu" onMenu={onMenu} />
               <button type="button" className="card__play" tabIndex={-1} aria-label={t.common.playGame(g.title)} onClick={() => onPlay(g)}>
                 <PlayIcon />
               </button>

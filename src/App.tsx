@@ -1786,7 +1786,7 @@ export default function App() {
     requestAnimationFrame(() => document.querySelector<HTMLElement>(`[data-screen="${CSS.escape(id)}"]`)?.focus({ preventScroll: true }));
   };
   const screens = view.screens && screen ? { label: view.label, list: view.screens, active: screen.id, onSelect: openScreen } : null;
-  const sectionContext: SectionContext = { screens, games, cards, partial: !!scan?.partial, playing: cardPlaying, openGame, play, showTag, showMood, showGenre, setStatus: changeStatus, journalGame, showWholeJournal: () => setJournalGameId(null), showUndo, notify: (notice) => showToast(notice, notice.error ? 6000 : 3600), openSettings: () => { rememberSettingsPage("accounts"); goTo(SETTINGS_ID); } };
+  const sectionContext: SectionContext = { screens, games, cards, partial: !!scan?.partial, playing: cardPlaying, openGame, openMenu: menuFromButton, play, showTag, showMood, showGenre, setStatus: changeStatus, journalGame, showWholeJournal: () => setJournalGameId(null), showUndo, notify: (notice) => showToast(notice, notice.error ? 6000 : 3600), openSettings: () => { rememberSettingsPage("accounts"); goTo(SETTINGS_ID); } };
   const changeStatusFilter = (f: StatusFilter) => {
     setStatusFilter(f);
     setOpen(false);
@@ -2163,6 +2163,7 @@ export default function App() {
                 onSort={changeSort}
                 onSelect={select}
                 onPlay={play}
+                onMenu={menuFromButton}
                 renderStrip={renderStrip}
               />
             ) : (
