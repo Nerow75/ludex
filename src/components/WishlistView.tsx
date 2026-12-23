@@ -5,11 +5,14 @@ import {
   openStorePage,
   wishlist as readWishlist,
   wishlistAdd,
+  wishlistCompare,
   wishlistRemove,
   wishlistSearch,
+  type WishDeal,
   type WishHit,
   type WishItem,
   type Wishlist,
+  type WishPrice,
 } from "../lib/api";
 import { t } from "../lib/i18n";
 import type { SectionContext } from "../lib/sections";
@@ -36,8 +39,9 @@ function Header({ url, small }: { url: string; small?: boolean }) {
 export function WishlistView(ctx: SectionContext) {
   const [list, setList] = useState<Wishlist | null>(null);
   const [error, setError] = useState<string | null>(null);
-  const [query, setQuery] = useState("");
+  const [query, setQuery] = useState(ctx.shopQuery ?? "");
   const [hits, setHits] = useState<WishHit[] | null>(null);
+  const [deals, setDeals] = useState<Map<number, WishDeal>>(new Map());
   const [searching, setSearching] = useState(false);
   const [searchError, setSearchError] = useState<string | null>(null);
   const field = useRef<HTMLInputElement>(null);
@@ -59,19 +63,31 @@ export function WishlistView(ctx: SectionContext) {
 
   const wished = new Set(list?.items.map((i) => i.appid) ?? []);
 
-  const search = async (e: FormEvent) => {
-    e.preventDefault();
+  const search = async () => {
     if (!query.trim() || searching) return;
     setSearching(true);
     setSearchError(null);
+    setDeals(new Map());
     try {
       setHits(await wishlistSearch(query));
+      wishlistCompare()
+        .then((found) => setDeals(new Map(found.map((f) => [f.appid, f.deal]))))
+        .catch(() => {});
     } catch (err) {
       setHits(null);
       setSearchError(String(err));
     } finally {
       setSearching(false);
     }
+  };
+
+  useEffect(() => {
+    if (ctx.shopQuery) void search();
+  }, []);
+
+  const submit = (e: FormEvent) => {
+    e.preventDefault();
+    void search();
   };
 
   const add = async (hit: WishHit) => {
@@ -129,6 +145,7 @@ export function WishlistView(ctx: SectionContext) {
 
   const items = list?.items ?? [];
   const w = t.library.wishlist;
+  const source = <button type="button" className="wish__source" data-nav onClick={() => compare(null)}>{w.dealSource}</button>;
   return (
     <section className="wishes" aria-label={w.title} ref={root}>
       <div className="bar">
@@ -143,10 +160,7 @@ export function WishlistView(ctx: SectionContext) {
         </h2>
       </div>
 
-      <FreeGamesPanel ctx={ctx} />
-      <GiveawaysPanel ctx={ctx} />
-
-      <form className="wishes__search" role="search" onSubmit={search}>
+      <form className="wishes__search" role="search" onSubmit={submit}>
         <label className="search wishes__field">
           <SearchIcon />
           <span className="sr-only">{w.search}</span>
@@ -171,7 +185,9 @@ export function WishlistView(ctx: SectionContext) {
         <div className="wishes__hits">
           <p className="wishes__note" role="status">
             {hits.length === 0 ? w.noHit : w.hits(hits.length)}
+            {deals.size > 0 && source}
           </p>
+          {[...deals.values()].some((d) => d.keyshops) && <p className="wishes__note">{w.keyshopsNote}</p>}
           {hits.length > 0 && (
             <ul className="wishes__list">
               {hits.map((h) => {
@@ -182,6 +198,7 @@ export function WishlistView(ctx: SectionContext) {
                     <div className="wish__text">
                       <span className="wish__title">{h.title}</span>
                       <span className="wish__meta">{hitPrice(h)}</span>
+                      {!h.owned && <Compare title={h.title} deal={deals.get(h.appid) ?? null} price={h.price} onOpen={() => compare(h.appid)} />}
                     </div>
                     <OfferOwned id={h.owned} ctx={ctx} />
                     <button type="button" className="btn-ghost" data-nav onClick={() => store(h.appid)} aria-label={w.viewInSteamLabel(h.title)}>
@@ -198,14 +215,22 @@ export function WishlistView(ctx: SectionContext) {
         </div>
       )}
 
+      {!hits && !searching && (
+        <>
+          <FreeGamesPanel ctx={ctx} />
+          <GiveawaysPanel ctx={ctx} />
+        </>
+      )}
+
       {error && <p className="wishes__msg" role="alert">{error}</p>}
       {list && items.length > 0 && (
         <p className="wishes__note">
           {wishSummary(items)}. {list.watching ? checkedText(list.checked) : w.unwatched}
           {!list.watching && <button type="button" className="wish__source" data-nav onClick={ctx.openSettings}>{w.settings}</button>}
-          {list.compared && <button type="button" className="wish__source" data-nav onClick={() => compare(null)}>{w.dealSource}</button>}
+          {list.compared && source}
         </p>
       )}
+      {!hits && items.some((i) => i.deal?.keyshops) && <p className="wishes__note">{w.keyshopsNote}</p>}
       {list && items.length === 0 && !hits && (
         <EmptyState title={w.emptyTitle}>{w.emptyBody}</EmptyState>
       )}
@@ -220,10 +245,21 @@ export function WishlistView(ctx: SectionContext) {
   );
 }
 
+function Compare({ title, deal, price, onOpen }: { title: string; deal: WishDeal | null; price: WishPrice | null; onOpen: () => void }) {
+  const w = t.library.wishlist;
+  const view = dealView({ deal, price });
+  const quotes = [view?.official, view?.keyshops].filter((q) => !!q);
+  const label = w.compareLabel(title);
+  return (
+    <button type="button" className="wish__deal" data-nav onClick={onOpen} aria-label={[...quotes.map((q) => q.text), label].join(". ")} title={label}>
+      {quotes.length === 0 ? w.compare : quotes.map((q) => <span key={q.text} className={q.cheaper ? "is-cheaper" : undefined}>{q.text}</span>)}
+    </button>
+  );
+}
+
 function WishRow({ item, ctx, onStore, onDeal, onRemove }: { item: WishItem; ctx: SectionContext; onStore: (appid: number) => void; onDeal: (appid: number) => void; onRemove: (appid: number, title: string) => void }) {
   const p = priceView(item);
   const notes = [addedText(item), endText(item.price), lowestText(item)].filter(Boolean).join(" · ");
-  const deal = dealView(item);
   const w = t.library.wishlist;
   return (
     <li className={p.was ? "wish is-sale" : "wish"}>
@@ -232,11 +268,7 @@ function WishRow({ item, ctx, onStore, onDeal, onRemove }: { item: WishItem; ctx
         <div className="wish__text">
           <span className="wish__title">{item.title}</span>
           <span className="wish__meta">{notes}</span>
-          {deal && (
-            <button type="button" className={deal.cheaper ? "wish__deal is-cheaper" : "wish__deal"} data-nav onClick={() => onDeal(item.appid)} aria-label={`${deal.text}. ${w.dealOpen(item.title)}`}>
-              {deal.text}
-            </button>
-          )}
+          {!item.owned && <Compare title={item.title} deal={item.deal} price={item.price} onOpen={() => onDeal(item.appid)} />}
         </div>
         <div className="wish__price" aria-hidden="true">
           {p.discount && <span className="wish__discount">{p.discount}</span>}

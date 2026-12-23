@@ -252,6 +252,8 @@ pub struct Settings {
     pub watch_giveaways: bool,
     #[serde(deserialize_with = "or_on")]
     pub watch_prices: bool,
+    #[serde(deserialize_with = "or_on")]
+    pub show_keyshops: bool,
 }
 
 #[derive(Debug, Clone, Copy, Default, PartialEq, Eq, Serialize, Deserialize)]
@@ -353,6 +355,7 @@ impl Default for Settings {
             motion: crate::accessibility::Motion::System,
             watch_giveaways: true,
             watch_prices: true,
+            show_keyshops: true,
         }
     }
 }
@@ -1196,7 +1199,7 @@ mod tests {
     #[test]
     fn stores_are_watched_unless_turned_off() {
         let old: UserData = serde_json::from_str(r#"{"settings":{"theme":"light"}}"#).unwrap();
-        assert!(old.settings.watch_giveaways && old.settings.watch_prices);
+        assert!(old.settings.watch_giveaways && old.settings.watch_prices && old.settings.show_keyshops);
         let off: UserData = serde_json::from_str(r#"{"settings":{"watchGiveaways":false,"watchPrices":"non"}}"#).unwrap();
         assert!(!off.settings.watch_giveaways && off.settings.watch_prices);
         assert!(serde_json::to_string(&off).unwrap().contains(r#""watchGiveaways":false"#));

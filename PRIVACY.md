@@ -136,13 +136,13 @@ Seulement si tu colles ta clé SteamGridDB personnelle dans la fenêtre « Image
 
 ### Clé GG.deals facultative (absente par défaut)
 
-Seulement si tu colles ta clé GG.deals personnelle dans Paramètres > Comptes et Discord, Ludex montre pour chaque souhait le meilleur prix des boutiques officielles et le plus bas historique, lus sur [GG.deals](https://gg.deals). La clé est vérifiée en demandant le prix de Portal 2, puis chiffrée pour ton compte Windows (DPAPI) dans `comptes.bin`, jamais montrée à l'interface, dans le journal, le Diagnostic ni l'export. « Retirer la clé » l'efface avec les prix gardés. GG.deals peut relier cette clé à ton compte chez lui, donc savoir quels jeux tu suis.
+Seulement si tu colles ta clé GG.deals personnelle dans Paramètres > Comptes et Discord, Ludex montre pour chaque souhait et chaque jeu cherché dans la section « Souhaits » le meilleur prix des boutiques officielles, celui des revendeurs de clés et les plus bas historiques, lus sur [GG.deals](https://gg.deals). La clé est vérifiée en demandant le prix de Portal 2, puis chiffrée pour ton compte Windows (DPAPI) dans `comptes.bin`, jamais montrée à l'interface, dans le journal, le Diagnostic ni l'export. « Retirer la clé » l'efface avec les prix gardés. GG.deals peut relier cette clé à ton compte chez lui, donc savoir quels jeux tu suis ou cherches. « Montrer aussi les revendeurs de clés » (mêmes Paramètres) cache leurs prix ; la requête reste la même.
 
 | Hôte | Quand | Envoyé |
 | --- | --- | --- |
-| `api.gg.deals/v1/prices/by-steam-app-id` | À l'enregistrement de la clé, puis une fois par jour au plus et par jeu suivi, tant que le suivi des prix est actif | Ta clé, les numéros Steam des jeux de la liste, région `fr` |
+| `api.gg.deals/v1/prices/by-steam-app-id` | À l'enregistrement de la clé, puis une fois par jour au plus et par jeu suivi ou trouvé par une recherche, tant que le suivi des prix est actif | Ta clé, les numéros Steam de ces jeux, région `fr` |
 
-« Obtenir une clé » ouvre `gg.deals/api` dans ton navigateur ; un clic sur le prix comparé ouvre la page du jeu sur `gg.deals`.
+« Obtenir une clé » ouvre `gg.deals/api` dans ton navigateur ; un clic sur un prix comparé, ou sur « Comparer les prix » (proposé même sans clé), ouvre la page du jeu sur `gg.deals`. Ce site peut toucher une commission sur ses propres liens vers les boutiques ; Ludex n'en ajoute aucun et ne touche rien.
 
 ### Images
 

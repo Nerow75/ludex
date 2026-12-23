@@ -66,6 +66,10 @@ impl Shop {
         .find_map(|(shop, wanted)| has(wanted).then_some(shop))
     }
 
+    fn needs_end(self) -> bool {
+        matches!(self, Shop::Itch | Shop::DrmFree)
+    }
+
     fn announced(self) -> bool {
         !matches!(self, Shop::Itch | Shop::DrmFree)
     }
@@ -188,11 +192,16 @@ fn parse_gamerpower(body: &str, now: u64) -> Result<Vec<Gift>, String> {
                 return None;
             }
             let id = g.get("id")?.as_u64().filter(|&id| id > 0)?;
+            let shop = Shop::of_platforms(text("platforms")?)?;
+            let end = text("end_date").and_then(end_of);
+            if shop.needs_end() && end.is_none() {
+                return None;
+            }
             Some(Gift {
                 id: format!("gp:{id}"),
                 title: game_title(raw)?,
-                shop: Shop::of_platforms(text("platforms")?)?,
-                end: text("end_date").and_then(end_of),
+                shop,
+                end,
                 slug: Some(valid_slug(text("gamerpower_url")?.strip_prefix(GAMERPOWER_SITE)?)?.to_string()),
                 image: text("thumbnail").and_then(safe_image),
             })
@@ -478,6 +487,7 @@ mod tests {
     use crate::library::{Launch, Platform};
 
     const STEAM_BODY: &str = include_str!("giveaways_samples/steam.json");
+    const GAMERPOWER_BODY: &str = include_str!("giveaways_samples/gamerpower.json");
     const NOW: u64 = 1_798_019_000;
 
     fn gift(id: &str, title: &str, shop: Shop, end: Option<u64>) -> Gift {
@@ -510,7 +520,8 @@ mod tests {
             "[{}]",
             [
                 entry(1, "Lone Ruin (GOG) Giveaway", "Game", "PC, GOG", "2026-12-26 23:59:00", &format!("{site}lone-ruin-gog-giveaway")),
-                entry(2, "Petit jeu (Itch.io) Giveaway", "Game", "PC, Itch.io, DRM-Free", "N/A", &format!("{site}petit-jeu")),
+                entry(2, "Petit jeu (Itch.io) Giveaway", "Game", "PC, Itch.io, DRM-Free", "2027-01-05 23:59:59", &format!("{site}petit-jeu")),
+                entry(10, "Gratuit depuis toujours (IndieGala) Giveaway", "Game", "PC, DRM-Free", "N/A", &format!("{site}toujours")),
                 entry(3, "Skin", "DLC", "PC, GOG", "N/A", &format!("{site}skin")),
                 entry(4, "Autre (GOG) Key Giveaway", "Game", "PC, GOG", "N/A", &format!("{site}autre")),
                 entry(5, "Chez Epic (Epic Games) Giveaway", "Game", "PC, Epic Games Store", "N/A", &format!("{site}epic")),
@@ -525,9 +536,15 @@ mod tests {
         assert_eq!(gifts.iter().map(|g| (g.id.as_str(), g.title.as_str(), g.shop)).collect::<Vec<_>>(), [("gp:1", "Lone Ruin", Shop::Gog), ("gp:2", "Petit jeu", Shop::Itch)]);
         assert_eq!(gifts[0].page().as_deref(), Some("https://www.gamerpower.com/lone-ruin-gog-giveaway"));
         assert_eq!(gifts[0].image_url().as_deref(), Some("https://www.gamerpower.com/offers/1/abc1.jpg"));
-        assert_eq!((gifts[0].end.is_some(), gifts[1].end), (true, None));
         assert!(parse_gamerpower(r#"{"status":0,"status_message":"No active giveaways available at the moment"}"#, NOW).unwrap().is_empty());
         assert!(parse_gamerpower("{}", NOW).is_err());
+    }
+
+    #[test]
+    fn gamerpower_real_list() {
+        let gifts = parse_gamerpower(GAMERPOWER_BODY, NOW).unwrap();
+        assert_eq!(gifts.iter().map(|g| (g.id.as_str(), g.title.as_str(), g.shop)).collect::<Vec<_>>(), [("gp:3861", "Rulebound", Shop::Itch), ("gp:1482", "Will Glow the Wisp", Shop::Itch)]);
+        assert!(gifts.iter().all(|g| g.end.is_some() && g.image_url().is_some() && g.page().is_some()));
     }
 
     #[test]

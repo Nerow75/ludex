@@ -63,7 +63,7 @@ Ludex réunit dans une seule bibliothèque les jeux installés sur ton PC Window
 - Statut Discord facultatif : le jeu en cours, sa jaquette et le temps écoulé, désactivé par défaut.
 - Recherche rapide de n'importe où (Alt+Espace par défaut), zone de notification, Jump List et raccourcis sur le Bureau.
 - Stockage : place des jeux par disque et jeux à désinstaller.
-- Liste de souhaits Steam avec alertes de promo et date de fin, sans compte ; avec ta clé gratuite GG.deals, le meilleur prix des autres boutiques officielles.
+- Liste de souhaits Steam avec alertes de promo et date de fin, sans compte ; avec ta clé gratuite GG.deals, le meilleur prix des autres boutiques officielles et, à part, celui des revendeurs de clés, pour tes souhaits comme pour un jeu que tu cherches.
 - Jeux payants offerts en ce moment sur Steam, GOG, Ubisoft, EA, Battle.net et itch.io, sans lien d'affiliation ajouté.
 - « Amis » : compare ta bibliothèque avec un ami par un fichier que vous vous envoyez (jeux en commun, temps de jeu, succès), sans compte ni serveur.
 - Jeux gratuits de la semaine sur l'Epic Games Store (en cours et à venir), avec une notification à chaque nouvelle fournée ; Ludex ne récupère jamais le jeu à ta place.
@@ -163,7 +163,7 @@ Ludex ne crée aucun compte et n'envoie aucune télémétrie. Il contacte seulem
 | Epic Games (`*.epicgames.com`), seulement compte connecté | Jeux Epic pas installés | Jetons d'Epic (chiffrés sur ton PC), numéros de catalogue des jeux |
 | API Web de Steam (`api.steampowered.com`), seulement clé enregistrée | Liste complète des jeux Steam possédés, guides des succès de la communauté | Ta clé Web API (chiffrée sur ton PC), identifiant Steam du compte, numéros Steam des jeux |
 | [SteamGridDB](https://www.steamgriddb.com) (`www.steamgriddb.com`, `cdn2.steamgriddb.com`), seulement clé enregistrée | Images proposées pour un jeu | Ta clé (chiffrée sur ton PC), titre du jeu ou texte cherché |
-| [GG.deals](https://gg.deals) (`api.gg.deals`), seulement clé enregistrée | Prix des souhaits dans les autres boutiques officielles | Ta clé (chiffrée sur ton PC), numéros Steam des jeux suivis |
+| [GG.deals](https://gg.deals) (`api.gg.deals`), seulement clé enregistrée | Prix des souhaits et des jeux cherchés, boutiques officielles et revendeurs de clés | Ta clé (chiffrée sur ton PC), numéros Steam de ces jeux |
 
 Jamais envoyés : nom d'utilisateur Windows, chemins de dossiers, identifiant de compte Steam (sauf avec la clé Web API facultative), temps de jeu, favoris, notes, collections, contenu de tes fichiers. Le journal d'erreurs et le rapport de diagnostic restent sur ton PC (le rapport n'est copié que si tu cliques sur « Copier le rapport » ou « Copier le message », et il est anonymisé). « Signaler un problème » ouvre une page GitHub remplie d'un résumé sans dossier ni titre de jeu, montré avant l'ouverture.
 

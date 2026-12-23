@@ -48,6 +48,7 @@ export interface SectionContext {
   notify: (notice: { title: string; detail?: string; error?: boolean }) => void;
   /** Ouvre les Paramètres (compte GOG à connecter). */
   openSettings: () => void;
+  shopQuery: string | null;
   screens: SectionScreens | null;
 }
 

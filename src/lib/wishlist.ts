@@ -1,5 +1,5 @@
 // Textes de la liste de souhaits (section « Souhaits ») : prix, promos, résumé, toast.
-import type { WishHit, WishItem, WishPrice, WishSale } from "./api";
+import type { WishDeal, WishHit, WishItem, WishPrice, WishQuote, WishSale } from "./api";
 import { relativeTime } from "./format";
 import { freeDay } from "./freeGames";
 import { locale, nf, t } from "./i18n";
@@ -34,19 +34,30 @@ export function endText(p: WishPrice | null): string | null {
   return isFree(p) ? w.freeUntil(freeDay(p.until)) : w.saleUntil(freeDay(p.until));
 }
 
-export interface DealView {
+export interface QuoteView {
   text: string;
   cheaper: boolean;
 }
 
-export function dealView(item: Pick<WishItem, "deal" | "price">): DealView | null {
+export interface DealView {
+  official: QuoteView | null;
+  keyshops: QuoteView | null;
+}
+
+export function dealView(item: { deal: WishDeal | null; price: WishPrice | null }): DealView | null {
   const d = item.deal;
-  const steam = item.price && item.price.currency === d?.currency ? item.price.final : null;
-  if (!d || (steam !== null && steam < d.price)) return null;
+  if (!d) return null;
   const w = t.library.wishlist;
-  const text = w.deal(formatPrice(d.price, d.currency));
-  const lowest = d.lowest !== undefined && d.lowest < d.price ? w.dealLowest(formatPrice(d.lowest, d.currency)) : null;
-  return { text: lowest ? `${text}, ${lowest}` : text, cheaper: steam !== null && d.price < steam };
+  const steam = item.price?.currency === d.currency ? item.price.final : null;
+  const view = (quote: WishQuote | undefined, label: (price: string) => string): QuoteView | null => {
+    if (!quote || (steam !== null && steam < quote.price)) return null;
+    const text = label(formatPrice(quote.price, d.currency));
+    const low = quote.lowest !== undefined && quote.lowest < quote.price ? w.dealLowest(formatPrice(quote.lowest, d.currency)) : null;
+    return { text: low ? `${text} ${low}` : text, cheaper: steam !== null && quote.price < steam };
+  };
+  const official = view(d.official, w.deal);
+  const keyshops = view(d.keyshops, w.dealKeyshops);
+  return official || keyshops ? { official, keyshops } : null;
 }
 
 /** Ce que la ligne d'un jeu affiche à droite : prix, remise, prix d'origine barré, ou une note. */

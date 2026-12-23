@@ -234,9 +234,11 @@ export default {
     giveawaysHelp: "Epic, Steam et, par la liste de GamerPower, GOG, Ubisoft, itch.io et d'autres.",
     prices: "Suivre les prix de mes souhaits",
     pricesHelp: "Prix Steam relus une fois par jour, avec une alerte quand un jeu passe en promo ou devient gratuit.",
+    keyshops: "Montrer aussi les revendeurs de clés",
+    keyshopsHelp: "Instant Gaming, Eneba, Kinguin… Leurs clés ne viennent pas toutes de l'éditeur. Affichés à part des boutiques officielles.",
     ggdeals: {
-      on: "GG.deals est activé avec ta clé : le meilleur prix des boutiques officielles s'affiche sous chaque souhait.",
-      off: "GG.deals compare les prix des autres boutiques officielles, avec une clé gratuite à ton nom.",
+      on: "GG.deals est activé avec ta clé : les prix s'affichent sous chaque souhait et chaque jeu cherché.",
+      off: "GG.deals compare les prix d'autres boutiques, avec une clé gratuite à ton nom.",
       add: "Ajouter ma clé",
       remove: "Retirer la clé",
       label: "Clé GG.deals",
@@ -465,7 +467,7 @@ export default {
       epic: { name: "Boutique Epic Games (jeux gratuits)", sent: "Rien : lecture de la liste publique des jeux offerts, en français ou en anglais, pays France." },
       gridDb: { name: "SteamGridDB (facultatif, avec ta clé)", sent: "Ta clé (chiffrée sur ce PC) et le titre du jeu ou le texte cherché, quand tu ouvres la fenêtre « Images » d'un jeu." },
       giveaways: { name: "GamerPower (jeux offerts hors Steam et Epic)", sent: "Rien : lecture de la liste publique des jeux offerts." },
-      ggDeals: { name: "GG.deals (facultatif, avec ta clé)", sent: "Ta clé (chiffrée sur ce PC) et les numéros Steam des jeux de ta liste de souhaits, une fois par jour." },
+      ggDeals: { name: "GG.deals (facultatif, avec ta clé)", sent: "Ta clé (chiffrée sur ce PC) et les numéros Steam des jeux de ta liste de souhaits, une fois par jour, et des jeux que tu cherches dans les boutiques." },
       images: { name: "Images de Steam, du Microsoft Store et d'Epic", sent: "Adresse de chaque image affichée, rien d'autre." },
       accounts: {
         name: "Comptes GOG et Epic Games, clé Web API Steam (facultatifs, coupés par défaut)",

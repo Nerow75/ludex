@@ -1420,8 +1420,8 @@ button.stat:hover .stat__label svg { opacity: 1; }
 .wish__source { color: var(--lx-accent-text); }
 .wish__source:hover, .wish__deal:hover { text-decoration: underline; }
 .wishes__note .wish__source { margin-left: var(--lx-space-2); }
-.wish__deal { align-self: flex-start; color: var(--lx-text-3); font-variant-numeric: tabular-nums; }
-.wish__deal.is-cheaper { color: var(--lx-accent-text); font-weight: var(--lx-weight-medium); }
+.wish__deal { align-self: flex-start; display: flex; flex-wrap: wrap; column-gap: var(--lx-space-4); color: var(--lx-text-2); font-variant-numeric: tabular-nums; }
+.wish__deal .is-cheaper { color: var(--lx-accent-text); font-weight: var(--lx-weight-medium); }
 .freebie__actions { margin-top: auto; display: flex; align-items: center; gap: var(--lx-space-2); flex-wrap: wrap; }
 
 /* ---------- Pas installés ---------- */

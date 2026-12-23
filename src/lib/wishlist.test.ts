@@ -82,17 +82,29 @@ describe("jeu offert et fin de promo", () => {
 });
 
 describe("prix comparés de GG.deals", () => {
-  it("signale un prix plus bas qu'à Steam et le plus bas historique", () => {
-    const v = dealView(souhait({ deal: { price: 650, lowest: 499, currency: "EUR" } }))!;
-    expect(espaces(v.text)).toBe("Meilleur prix officiel : 6,50 €, plus bas historique 4,99 €");
-    expect(v.cheaper).toBe(true);
+  const deal = (official?: number, keyshops?: number, currency = "EUR") => ({
+    ...(official === undefined ? {} : { official: { price: official, lowest: 499 } }),
+    ...(keyshops === undefined ? {} : { keyshops: { price: keyshops } }),
+    currency,
   });
 
-  it("reste discret quand Steam est aussi bas, ou dans une autre monnaie", () => {
+  it("sépare les boutiques officielles des revendeurs de clés", () => {
+    const v = dealView(souhait({ deal: deal(650, 520) }))!;
+    expect(espaces(v.official!.text)).toBe("Boutiques officielles : 6,50 € (plus bas : 4,99 €)");
+    expect(espaces(v.keyshops!.text)).toBe("Revendeurs de clés : 5,20 €");
+    expect([v.official!.cheaper, v.keyshops!.cheaper]).toEqual([true, true]);
+  });
+
+  it("cache un prix au-dessus de Steam, l'un sans l'autre", () => {
+    expect(dealView(souhait({ deal: deal(900, 520) }))).toMatchObject({ official: null, keyshops: { cheaper: true } });
+    expect(dealView(souhait({ deal: deal(650, 900) }))).toMatchObject({ keyshops: null });
+    expect(dealView(souhait({ deal: deal(900, 900) }))).toBeNull();
     expect(dealView(souhait())).toBeNull();
-    expect(dealView(souhait({ deal: { price: 900, lowest: 499, currency: "EUR" } }))).toBeNull();
-    expect(dealView(souhait({ deal: { price: 799, lowest: 799, currency: "EUR" } }))).toMatchObject({ cheaper: false });
-    expect(dealView(souhait({ deal: { price: 100, currency: "USD" } }))!.cheaper).toBe(false);
+  });
+
+  it("ne crie pas au bon prix à égalité, ou dans une autre monnaie", () => {
+    expect(dealView(souhait({ deal: deal(799) }))!.official!.cheaper).toBe(false);
+    expect(dealView(souhait({ deal: deal(100, 50, "USD") }))).toMatchObject({ official: { cheaper: false }, keyshops: { cheaper: false } });
   });
 });
 

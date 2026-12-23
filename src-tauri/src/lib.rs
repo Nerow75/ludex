@@ -3364,6 +3364,7 @@ pub fn run() {
             epic_free::open_epic_free,
             giveaways::giveaways,
             giveaways::open_giveaway,
+            wishlist::wishlist_compare,
             ggdeals::ggdeals_key,
             ggdeals::ggdeals_key_save,
             ggdeals::ggdeals_key_remove,

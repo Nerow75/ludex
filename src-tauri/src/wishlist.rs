@@ -625,9 +625,9 @@ impl State {
 
 /// Liste affichée (liste, cache, bibliothèque ; verrous pris l'un après l'autre).
 fn current(state: &AppState) -> Result<Wishlist, String> {
-    let (list, watching) = {
+    let (list, watching, keyshops) = {
         let data = lock(&state.data)?;
-        (data.wishlist.clone(), data.settings.watch_prices)
+        (data.wishlist.clone(), data.settings.watch_prices, data.settings.show_keyshops)
     };
     let cache = lock(&state.wishlist.cache)?;
     let games = lock(&state.games)?;
@@ -636,7 +636,7 @@ fn current(state: &AppState) -> Result<Wishlist, String> {
     view.compared = watching && crate::ggdeals::on();
     if view.compared {
         for item in &mut view.items {
-            item.deal = crate::ggdeals::deal(item.appid);
+            item.deal = crate::ggdeals::deal(item.appid, keyshops);
         }
     }
     Ok(view)
@@ -723,11 +723,43 @@ pub fn wishlist_remove(state: tauri::State<'_, AppState>, appid: u32) -> Result<
 }
 
 /// Ouvre dans Steam la page d'un jeu de la liste ou de la dernière recherche : adresse
+#[derive(Clone, Debug, PartialEq, Eq, Serialize)]
+pub struct Compared {
+    appid: u32,
+    deal: crate::ggdeals::Deal,
+}
+
+#[tauri::command]
+pub async fn wishlist_compare(app: AppHandle) -> Result<Vec<Compared>, String> {
+    crate::blocking(move || {
+        let state = app.state::<AppState>();
+        let (watching, keyshops) = {
+            let data = lock(&state.data)?;
+            (data.settings.watch_prices, data.settings.show_keyshops)
+        };
+        if !watching || !crate::ggdeals::on() {
+            return Ok(Vec::new());
+        }
+        let appids: Vec<u32> = lock(&state.wishlist.picks)?.hits.iter().map(|h| h.appid).collect();
+        crate::ggdeals::compare(&appids);
+        Ok(appids.into_iter().filter_map(|appid| Some(Compared { appid, deal: crate::ggdeals::deal(appid, keyshops)? })).collect())
+    })
+    .await
+}
+
+fn known_in(state: &AppState, appid: u32) -> Result<bool, String> {
+    let wished = lock(&state.data)?.wishlist.iter().any(|w| w.appid == appid);
+    Ok(wished || lock(&state.wishlist.picks)?.knows(appid))
+}
+
+pub fn known(app: &AppHandle, appid: u32) -> Result<bool, String> {
+    known_in(&app.state::<AppState>(), appid)
+}
+
 /// `steam://store/<appid>` reconstruite ici.
 #[tauri::command]
 pub fn open_store_page(app: AppHandle, state: tauri::State<'_, AppState>, appid: u32) -> Result<(), String> {
-    let known = lock(&state.data)?.wishlist.iter().any(|w| w.appid == appid) || lock(&state.wishlist.picks)?.knows(appid);
-    if !known {
+    if !known_in(&state, appid)? {
         return Err(tr!("Jeu inconnu : relance la recherche.", "Unknown game: search again."));
     }
     app.opener().open_url(format!("steam://store/{appid}"), None::<&str>).map_err(|e| tr!("Impossible d'ouvrir Steam : {e}", "Can't open Steam: {e}"))

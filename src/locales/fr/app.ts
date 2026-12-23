@@ -222,6 +222,7 @@ export default {
     facetsNote: "Les tags et les ambiances viennent de la boutique Steam : les jeux sans fiche Steam n'en ont pas",
     query: (query: string) => `Aucun jeu ne correspond à « ${query} »`,
     clearQuery: "Effacer la recherche",
+    searchShops: "Chercher dans les boutiques",
     queryNote: (section: string | null, filter: string | null, status: string | null) =>
       `La recherche porte sur le titre, le studio et les tags${section ? ` dans « ${section} »` : ""}${filter ? ` dans « ${filter} »` : ""}${status ? `, statut « ${status} »` : ""}. Vérifie l'orthographe ou élargis le filtre`,
     status: (status: string, section: string | null) => `Aucun jeu « ${status} »${section ? ` dans « ${section} »` : ""}`,

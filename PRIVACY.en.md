@@ -136,13 +136,13 @@ Only if you paste your personal SteamGridDB key in a game's "Images" window does
 
 ### Optional GG.deals key (none by default)
 
-Only if you paste your personal GG.deals key in Settings > Accounts and Discord does Ludex show, for each wish, the best price among official stores and the all-time low, read from [GG.deals](https://gg.deals). The key is checked by asking for the price of Portal 2, then encrypted for your Windows account (DPAPI) in `comptes.bin`, never shown to the interface, the log, the Diagnostic or the export. "Remove key" erases it along with the stored prices. GG.deals can link this key to your account there, and so know which games you follow.
+Only if you paste your personal GG.deals key in Settings > Accounts and Discord does Ludex show, for each wish and each game searched in the "Wishlist" section, the best price among official stores, the best among key resellers and the all-time lows, read from [GG.deals](https://gg.deals). The key is checked by asking for the price of Portal 2, then encrypted for your Windows account (DPAPI) in `comptes.bin`, never shown to the interface, the log, the Diagnostic or the export. "Remove key" erases it along with the stored prices. GG.deals can link this key to your account there, and so know which games you follow or search for. "Show key resellers too" (same Settings) hides their prices; the request stays the same.
 
 | Host | When | Sent |
 | --- | --- | --- |
-| `api.gg.deals/v1/prices/by-steam-app-id` | When the key is saved, then at most once a day per followed game, as long as price tracking is on | Your key, the Steam numbers of the wishlist games, region `fr` |
+| `api.gg.deals/v1/prices/by-steam-app-id` | When the key is saved, then at most once a day per game followed or found by a search, as long as price tracking is on | Your key, the Steam numbers of these games, region `fr` |
 
-"Get a key" opens `gg.deals/api` in your browser; clicking a compared price opens the game's page on `gg.deals`.
+"Get a key" opens `gg.deals/api` in your browser; clicking a compared price, or "Compare prices" (offered even without a key), opens the game's page on `gg.deals`. That site may earn a commission on its own links to the stores; Ludex adds none and earns nothing.
 
 ### Images
 

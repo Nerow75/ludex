@@ -21,7 +21,8 @@ const BATCH: usize = 100;
 const BATCH_GAP: Duration = Duration::from_secs(65);
 const REFRESH_EVERY: u64 = 24 * 3600;
 const RETRY_AFTER: u64 = 15 * 60;
-const CACHE_VERSION: u32 = 1;
+const GAME: &str = "https://gg.deals/steam/app/";
+const CACHE_VERSION: u32 = 2;
 
 static KEY: Mutex<Option<GgDealsKey>> = Mutex::new(None);
 static CACHE: Mutex<Option<Cache>> = Mutex::new(None);
@@ -50,10 +51,25 @@ impl Failure {
 
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
-pub struct Deal {
+pub struct Quote {
     pub price: u32,
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub lowest: Option<u32>,
+}
+
+impl Quote {
+    fn read(prices: &Value, now: &str, lowest: &str) -> Option<Quote> {
+        Some(Quote { price: cents(&prices[now])?, lowest: cents(&prices[lowest]) })
+    }
+}
+
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub struct Deal {
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub official: Option<Quote>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub keyshops: Option<Quote>,
     pub currency: String,
     #[serde(skip_serializing_if = "String::is_empty", default)]
     url: String,
@@ -110,6 +126,12 @@ impl Cache {
     }
 }
 
+impl Cache {
+    fn tidy(&mut self, wished: &[u32], now: u64) {
+        self.items.retain(|id, e| wished.contains(id) || now.saturating_sub(e.checked) < REFRESH_EVERY);
+    }
+}
+
 fn with_cache<T: Default>(change: impl FnOnce(&mut Cache) -> T) -> T {
     CACHE.lock().unwrap_or_else(|e| e.into_inner()).as_mut().map(change).unwrap_or_default()
 }
@@ -130,12 +152,13 @@ fn cents(value: &Value) -> Option<u32> {
 fn read_deal(game: &Value) -> Option<Deal> {
     let prices = &game["prices"];
     let deal = Deal {
-        price: cents(&prices["currentRetail"])?,
-        lowest: cents(&prices["historicalRetail"]),
+        official: Quote::read(prices, "currentRetail", "historicalRetail"),
+        keyshops: Quote::read(prices, "currentKeyshops", "historicalKeyshops"),
         currency: prices["currency"].as_str()?.to_string(),
         url: game["url"].as_str()?.to_string(),
     };
-    (page_ok(&deal.url) && currency_ok(&deal.currency)).then_some(deal)
+    let priced = deal.official.is_some() || deal.keyshops.is_some();
+    (priced && page_ok(&deal.url) && currency_ok(&deal.currency)).then_some(deal)
 }
 
 fn parse(body: &str, asked: &[u32]) -> Result<BTreeMap<u32, Option<Deal>>, Failure> {
@@ -186,9 +209,37 @@ pub fn on() -> bool {
     key().is_some()
 }
 
-pub fn deal(appid: u32) -> Option<Deal> {
-    let deal = with_cache(|c| c.items.get(&appid).and_then(|e| e.deal.clone()))?;
-    Some(Deal { url: String::new(), ..deal })
+pub fn deal(appid: u32, keyshops: bool) -> Option<Deal> {
+    with_cache(|c| c.items.get(&appid).and_then(|e| e.deal.clone())).and_then(|d| shown(d, keyshops))
+}
+
+fn shown(deal: Deal, keyshops: bool) -> Option<Deal> {
+    let deal = Deal { url: String::new(), keyshops: deal.keyshops.filter(|_| keyshops), ..deal };
+    (deal.official.is_some() || deal.keyshops.is_some()).then_some(deal)
+}
+
+pub fn compare(appids: &[u32]) {
+    let Some(key) = key() else { return };
+    let due = with_cache(|c| c.due(appids, wishlist::now()));
+    if due.is_empty() {
+        return;
+    }
+    if let Err(e) = keep(&key, &due[..due.len().min(BATCH)]) {
+        log::warn!("Prix de GG.deals non lus pour la recherche : {}", e.message());
+    }
+}
+
+fn keep(key: &GgDealsKey, appids: &[u32]) -> Result<(), Failure> {
+    let deals = fetch(key, appids);
+    let now = wishlist::now();
+    with_cache(|c| match &deals {
+        Ok(deals) => {
+            c.items.extend(deals.iter().map(|(id, deal)| (*id, Entry { checked: now, deal: deal.clone() })));
+            c.save();
+        }
+        Err(_) => c.retry = now + RETRY_AFTER,
+    });
+    deals.map(|_| ())
 }
 
 pub fn refresh(app: &AppHandle) {
@@ -214,18 +265,10 @@ pub fn refresh(app: &AppHandle) {
             if !on() {
                 break;
             }
-            match fetch(&key, chunk) {
-                Ok(deals) => with_cache(|c| {
-                    let now = wishlist::now();
-                    c.items.extend(deals.into_iter().map(|(id, deal)| (id, Entry { checked: now, deal })));
-                    c.items.retain(|id, _| wished.contains(id));
-                    c.save();
-                }),
-                Err(e) => {
-                    log::warn!("Prix de GG.deals non relus : {}", e.message());
-                    with_cache(|c| c.retry = wishlist::now() + RETRY_AFTER);
-                    break;
-                }
+            with_cache(|c| c.tidy(&wished, wishlist::now()));
+            if let Err(e) = keep(&key, chunk) {
+                log::warn!("Prix de GG.deals non relus : {}", e.message());
+                break;
             }
         }
         BUSY.store(false, Ordering::SeqCst);
@@ -292,9 +335,10 @@ pub fn ggdeals_key_page(app: AppHandle) -> Result<(), String> {
 pub fn open_ggdeals(app: AppHandle, appid: Option<u32>) -> Result<(), String> {
     let url = match appid {
         None => SITE.to_string(),
-        Some(appid) => with_cache(|c| c.items.get(&appid).and_then(|e| e.deal.as_ref()).map(|d| d.url.clone()))
+        Some(appid) if wishlist::known(&app, appid)? => with_cache(|c| c.items.get(&appid).and_then(|e| e.deal.as_ref()).map(|d| d.url.clone()))
             .filter(|url| page_ok(url))
-            .ok_or_else(|| tr!("Prix introuvable sur GG.deals.", "Price not found on GG.deals."))?,
+            .unwrap_or_else(|| format!("{GAME}{appid}/")),
+        Some(_) => return Err(tr!("Jeu inconnu : relance la recherche.", "Unknown game: search again.")),
     };
     open(&app, url)
 }
@@ -334,10 +378,16 @@ mod tests {
     }
 
     #[test]
-    fn official_shops_only() {
+    fn official_shops_and_key_resellers_stay_apart() {
         let deals = parse(BODY, &[620, 400, 10, 20, 99]).unwrap();
         let portal = deals[&620].as_ref().unwrap();
-        assert_eq!((portal.price, portal.lowest, portal.currency.as_str()), (193, Some(97), "EUR"), "jamais le prix des revendeurs de clés");
+        assert_eq!(portal.official, Some(Quote { price: 193, lowest: Some(97) }));
+        assert_eq!(portal.keyshops, Some(Quote { price: 99, lowest: Some(50) }));
+        assert_eq!(portal.currency, "EUR");
+        let official = shown(portal.clone(), false).unwrap();
+        assert_eq!((official.keyshops, official.official.is_some(), official.url.as_str()), (None, true, ""), "revendeurs coupés");
+        let resold = Deal { official: None, ..portal.clone() };
+        assert!(shown(resold.clone(), true).is_some() && shown(resold, false).is_none());
         assert!(deals[&400].is_none() && deals[&10].is_none() && deals[&20].is_none() && deals[&99].is_none());
         assert_eq!(parse(r#"{"success":false}"#, &[1]), Err(Failure::Invalid));
         assert_eq!(parse("<html>", &[1]), Err(Failure::Invalid));
@@ -372,6 +422,10 @@ mod tests {
         cache.items.insert(1, Entry { checked: 1_000_000, deal: None });
         assert_eq!(cache.due(&[1, 2], 1_000_100), [2]);
         assert_eq!(cache.due(&[1, 2], 1_000_000 + REFRESH_EVERY), [1, 2]);
+        cache.items.insert(3, Entry { checked: 1_000_000 + REFRESH_EVERY, deal: None });
+        cache.tidy(&[], 1_000_000 + REFRESH_EVERY);
+        assert_eq!(cache.items.keys().copied().collect::<Vec<_>>(), [3], "un prix cherché reste un jour, un souhait retiré s'efface");
+        cache.items.insert(1, Entry { checked: 1_000_000, deal: None });
         cache.retry = 1_000_500;
         assert!(cache.due(&[1, 2], 1_000_100).is_empty());
     }

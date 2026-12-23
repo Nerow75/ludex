@@ -232,9 +232,11 @@ export default {
     giveawaysHelp: "Epic, Steam and, through GamerPower's list, GOG, Ubisoft, itch.io and more.",
     prices: "Track the prices of my wishlist",
     pricesHelp: "Steam prices are read once a day, with an alert when a game goes on sale or becomes free.",
+    keyshops: "Show key resellers too",
+    keyshopsHelp: "Instant Gaming, Eneba, Kinguin… Not all their keys come from the publisher. Shown apart from official stores.",
     ggdeals: {
-      on: "GG.deals is on with your key: the best price from official stores shows under each wishlist game.",
-      off: "GG.deals compares prices from the other official stores, with a free key in your name.",
+      on: "GG.deals is on with your key: prices show under each wishlist game and each game you search.",
+      off: "GG.deals compares prices from other stores, with a free key in your name.",
       add: "Add my key",
       remove: "Remove key",
       label: "GG.deals key",
@@ -463,7 +465,7 @@ export default {
       epic: { name: "Epic Games Store (free games)", sent: "Nothing: reads the public list of free games, in French or English, country France." },
       gridDb: { name: "SteamGridDB (optional, with your key)", sent: "Your key (encrypted on this PC) and the game title or searched text, when you open a game's \"Images\" window." },
       giveaways: { name: "GamerPower (games given away outside Steam and Epic)", sent: "Nothing: reads the public list of games given away." },
-      ggDeals: { name: "GG.deals (optional, with your key)", sent: "Your key (encrypted on this PC) and the Steam numbers of your wishlist games, once a day." },
+      ggDeals: { name: "GG.deals (optional, with your key)", sent: "Your key (encrypted on this PC) and the Steam numbers of your wishlist games, once a day, and of the games you search for in the stores." },
       images: { name: "Steam, Microsoft Store and Epic images", sent: "The address of each image shown, nothing else." },
       accounts: {
         name: "GOG and Epic Games accounts, Steam Web API key (optional, off by default)",

@@ -216,6 +216,7 @@ export default {
     facetsNote: "Tags and moods come from the Steam store: games without a Steam page don't have any",
     query: (query: string) => `No games match “${query}”`,
     clearQuery: "Clear search",
+    searchShops: "Search the stores",
     queryNote: (section: string | null, filter: string | null, status: string | null) =>
       `Search looks at the title, studio and tags${section ? ` in “${section}”` : ""}${filter ? ` in “${filter}”` : ""}${status ? `, status “${status}”` : ""}. Check the spelling or widen the filter`,
     status: (status: string, section: string | null) => `No games with status “${status}”${section ? ` in “${section}”` : ""}`,

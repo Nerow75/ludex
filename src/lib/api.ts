@@ -1247,8 +1247,9 @@ export interface SettingsInfo {
   editions: Editions | null;
   watchGiveaways: boolean;
   watchPrices: boolean;
+  showKeyshops: boolean;
 }
-export type StoreWatch = "giveaways" | "prices";
+export type StoreWatch = "giveaways" | "prices" | "keyshops";
 export const setStoreWatch = (kind: StoreWatch, value: boolean) => invoke<SettingsInfo>("set_store_watch", { kind, value });
 /** Fond du mode canapé : image fixe (par défaut), dérive lente, particules, dégradé qui respire. */
 export type CouchBackdrop = "still" | "drift" | "particles" | "breathe";
@@ -1578,9 +1579,13 @@ export interface WishPrice {
   discount: number;
   until?: number;
 }
-export interface WishDeal {
+export interface WishQuote {
   price: number;
   lowest?: number;
+}
+export interface WishDeal {
+  official?: WishQuote;
+  keyshops?: WishQuote;
   currency: string;
 }
 /** Jeu de la liste de souhaits. */
@@ -1699,6 +1704,7 @@ export const ggDealsKey = () => invoke<{ saved: boolean }>("ggdeals_key");
 export const ggDealsKeySave = (key: string) => invoke<{ saved: boolean }>("ggdeals_key_save", { key });
 export const ggDealsKeyRemove = () => invoke<{ saved: boolean }>("ggdeals_key_remove");
 export const ggDealsKeyPage = () => invoke<void>("ggdeals_key_page");
+export const wishlistCompare = () => invoke<{ appid: number; deal: WishDeal }[]>("wishlist_compare");
 export const openGgDeals = (appid: number | null) => invoke<void>("open_ggdeals", { appid });
 
 // Compte GOG facultatif (`gog_online`) : connexion par la page de GOG, jeux possédés pas installés,

@@ -754,6 +754,14 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, onWhatsNew, upd
               checked={info.watchPrices}
               onChange={(v) => toggle({ watchPrices: v }, () => setStoreWatch("prices", v))}
             />
+            {info.watchPrices && (
+              <Switch
+                label={tx.stores.keyshops}
+                detail={tx.stores.keyshopsHelp}
+                checked={info.showKeyshops}
+                onChange={(v) => toggle({ showKeyshops: v }, () => setStoreWatch("keyshops", v))}
+              />
+            )}
             {page === "accounts" && info.watchPrices && <div className="set__row"><GgDealsKey /></div>}
           </section>
 

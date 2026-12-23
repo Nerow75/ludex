@@ -75,6 +75,7 @@ pub struct SettingsInfo {
     editions: Option<crate::editions::Editions>,
     watch_giveaways: bool,
     watch_prices: bool,
+    show_keyshops: bool,
 }
 
 fn active_theme(s: &Settings) -> Option<crate::custom_theme::CustomTheme> {
@@ -118,6 +119,7 @@ fn info<R: Runtime>(app: &AppHandle<R>) -> Result<SettingsInfo, String> {
         motion: s.motion,
         watch_giveaways: s.watch_giveaways,
         watch_prices: s.watch_prices,
+        show_keyshops: s.show_keyshops,
     })
 }
 
@@ -291,6 +293,7 @@ pub fn set_notification(app: AppHandle, kind: crate::notify::Kind, value: bool) 
 pub enum StoreWatch {
     Giveaways,
     Prices,
+    Keyshops,
 }
 
 #[tauri::command]
@@ -298,6 +301,7 @@ pub fn set_store_watch(app: AppHandle, kind: StoreWatch, value: bool) -> Result<
     update_settings(&app, |s| match kind {
         StoreWatch::Giveaways => s.watch_giveaways = value,
         StoreWatch::Prices => s.watch_prices = value,
+        StoreWatch::Keyshops => s.show_keyshops = value,
     });
     if value {
         match kind {
@@ -306,6 +310,7 @@ pub fn set_store_watch(app: AppHandle, kind: StoreWatch, value: bool) -> Result<
                 crate::giveaways::resolve(app.clone());
             }
             StoreWatch::Prices => crate::wishlist::resolve(app.clone()),
+            StoreWatch::Keyshops => {}
         }
     }
     publish(&app)
@@ -484,6 +489,7 @@ mod tests {
             motion: crate::accessibility::Motion::Reduced,
             watch_giveaways: true,
             watch_prices: false,
+            show_keyshops: true,
             editions: None,
         };
         let text = serde_json::to_string(&info).unwrap();

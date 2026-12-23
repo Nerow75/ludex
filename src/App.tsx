@@ -287,6 +287,7 @@ export default function App() {
   const [statusFilter, setStatusFilter] = useState<StatusFilter>(() => remembered("status", STATUS_FILTERS, "any"));
   // Barre latérale : section affichée et barre repliée (icônes seules), gardées entre deux lancements.
   // Une section de collection est vérifiée à l'affichage (collection supprimée : première section).
+  const [shopQuery, setShopQuery] = useState<string | null>(null);
   const [sectionId, setSectionId] = useState(() => rememberedText("section") ?? SECTIONS[0].id);
   /** Collections de l'utilisateur et de Steam, relues avec la bibliothèque. */
   const [collections, setCollections] = useState<CollectionsInfo | null>(null);
@@ -453,6 +454,7 @@ export default function App() {
     setSectionId(id);
     setDraft(null); // une collection automatique pas enregistrée s'oublie en changeant de section
     setJournalGameId(null);
+    setShopQuery(null);
     setOpen(false);
     // Les Paramètres ne sont pas rouverts au lancement suivant.
     if (id !== SETTINGS_ID) remember("section", id);
@@ -1786,7 +1788,7 @@ export default function App() {
     requestAnimationFrame(() => document.querySelector<HTMLElement>(`[data-screen="${CSS.escape(id)}"]`)?.focus({ preventScroll: true }));
   };
   const screens = view.screens && screen ? { label: view.label, list: view.screens, active: screen.id, onSelect: openScreen } : null;
-  const sectionContext: SectionContext = { screens, games, cards, partial: !!scan?.partial, playing: cardPlaying, openGame, openMenu: menuFromButton, play, showTag, showMood, showGenre, setStatus: changeStatus, journalGame, showWholeJournal: () => setJournalGameId(null), showUndo, notify: (notice) => showToast(notice, notice.error ? 6000 : 3600), openSettings: () => { rememberSettingsPage("accounts"); goTo(SETTINGS_ID); } };
+  const sectionContext: SectionContext = { screens, shopQuery, games, cards, partial: !!scan?.partial, playing: cardPlaying, openGame, openMenu: menuFromButton, play, showTag, showMood, showGenre, setStatus: changeStatus, journalGame, showWholeJournal: () => setJournalGameId(null), showUndo, notify: (notice) => showToast(notice, notice.error ? 6000 : 3600), openSettings: () => { rememberSettingsPage("accounts"); goTo(SETTINGS_ID); } };
   const changeStatusFilter = (f: StatusFilter) => {
     setStatusFilter(f);
     setOpen(false);
@@ -2149,6 +2151,7 @@ export default function App() {
                 query={query}
                 facets={facets}
                 onClear={() => setQuery("")}
+                onShops={() => { goTo("wishlist"); setShopQuery(query.trim()); setQuery(""); }}
                 onClearStatus={() => changeStatusFilter("any")}
                 onClearFacets={() => changeFacets(NO_FACETS)}
               />
@@ -2362,11 +2365,12 @@ interface NoResultsProps {
   query: string;
   facets: Facets;
   onClear: () => void;
+  onShops: () => void;
   onClearStatus: () => void;
   onClearFacets: () => void;
 }
 
-function NoResults({ filter, status, section, empty, query, facets, onClear, onClearStatus, onClearFacets }: NoResultsProps) {
+function NoResults({ filter, status, section, empty, query, facets, onClear, onShops, onClearStatus, onClearFacets }: NoResultsProps) {
   if (!query && hasFacets(facets)) {
     const what = [
       facets.mood && t.app.noResults.moodWhat(MOOD_LABEL[facets.mood]),
@@ -2390,7 +2394,12 @@ function NoResults({ filter, status, section, empty, query, facets, onClear, onC
       <EmptyState
         awake
         title={t.app.noResults.query(query)}
-        action={<button type="button" className="btn-ghost" onClick={onClear}>{t.app.noResults.clearQuery}</button>}
+        action={
+          <>
+            <button type="button" className="btn-ghost" onClick={onShops}>{t.app.noResults.searchShops}</button>
+            <button type="button" className="btn-ghost" onClick={onClear}>{t.app.noResults.clearQuery}</button>
+          </>
+        }
       >
         {t.app.noResults.queryNote(section, filter !== "all" ? filterLabel(filter) : null, status !== "any" ? STATUS_FILTER_LABEL[status] : null)}
       </EmptyState>
