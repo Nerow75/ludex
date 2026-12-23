@@ -252,7 +252,10 @@ pub fn refresh(app: &AppHandle) {
         data.wishlist.iter().map(|w| w.appid).collect()
     };
     let Some(key) = key() else { return };
-    let due = with_cache(|c| c.due(&wished, wishlist::now()));
+    let due = with_cache(|c| {
+        c.tidy(&wished, wishlist::now());
+        c.due(&wished, wishlist::now())
+    });
     if due.is_empty() || BUSY.swap(true, Ordering::SeqCst) {
         return;
     }
@@ -265,7 +268,6 @@ pub fn refresh(app: &AppHandle) {
             if !on() {
                 break;
             }
-            with_cache(|c| c.tidy(&wished, wishlist::now()));
             if let Err(e) = keep(&key, chunk) {
                 log::warn!("Prix de GG.deals non relus : {}", e.message());
                 break;

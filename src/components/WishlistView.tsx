@@ -71,7 +71,7 @@ export function WishlistView(ctx: SectionContext) {
     try {
       setHits(await wishlistSearch(query));
       wishlistCompare()
-        .then((found) => setDeals(new Map(found.map((f) => [f.appid, f.deal]))))
+        .then((found) => setDeals((known) => new Map([...known, ...found.map((f) => [f.appid, f.deal] as const)])))
         .catch(() => {});
     } catch (err) {
       setHits(null);

@@ -722,7 +722,6 @@ pub fn wishlist_remove(state: tauri::State<'_, AppState>, appid: u32) -> Result<
     current(&state)
 }
 
-/// Ouvre dans Steam la page d'un jeu de la liste ou de la dernière recherche : adresse
 #[derive(Clone, Debug, PartialEq, Eq, Serialize)]
 pub struct Compared {
     appid: u32,
@@ -756,6 +755,7 @@ pub fn known(app: &AppHandle, appid: u32) -> Result<bool, String> {
     known_in(&app.state::<AppState>(), appid)
 }
 
+/// Ouvre dans Steam la page d'un jeu de la liste ou de la dernière recherche : adresse
 /// `steam://store/<appid>` reconstruite ici.
 #[tauri::command]
 pub fn open_store_page(app: AppHandle, state: tauri::State<'_, AppState>, appid: u32) -> Result<(), String> {
