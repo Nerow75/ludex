@@ -60,7 +60,7 @@ import { ScreenshotViewer, ShotTile } from "./ScreenshotViewer";
 import { hasBuilds } from "../lib/addGames";
 import { BuildPicker } from "./BuildPicker";
 import { MovePanel } from "./MovePanel";
-import { ChevronRightIcon, CloseIcon, EyeOffIcon, FileIcon, FolderIcon, ImageIcon, JournalIcon, MoveIcon, NoteIcon, PencilIcon, PlayIcon, PlusIcon, SearchIcon, ShortcutIcon, SlidersIcon, StarIcon, TrashIcon, UndoIcon } from "./Icons";
+import { ChevronRightIcon, CloseIcon, EyeOffIcon, FileIcon, FolderIcon, ImageIcon, JournalIcon, MoveIcon, NoteIcon, PencilIcon, PlayIcon, PlusIcon, SearchIcon, ShortcutIcon, SlidersIcon, StackIcon, StarIcon, TrashIcon, UndoIcon } from "./Icons";
 import { InlineInput } from "./InlineInput";
 import { NewsTab, useNews } from "./NewsPanel";
 import { newNewsCount } from "../lib/news";
@@ -953,7 +953,10 @@ export function GameStrip({
                     ))}
                   </ul>
                 )}
-                <Lifespan game={game} />
+                <div className="fiche__pair">
+                  <Lifespan game={game} />
+                  <ReviewPanel game={game} onReview={onReview} />
+                </div>
                 <dl className="fiche__facts">
                   {d && d.developers.length > 0 && <div><dt>{t.fiche.overview.studio}</dt><dd>{d.developers.join(", ")}</dd></div>}
                   {d && d.publishers.length > 0 && <div><dt>{t.fiche.overview.publisher}</dt><dd>{d.publishers.join(", ")}</dd></div>}
@@ -1033,8 +1036,6 @@ export function GameStrip({
             )}
           </div>
 
-          <ReviewPanel game={game} onReview={onReview} />
-
           <div className="fiche__block">
             <div className="fiche__row">
               <p className="fiche__label" role="heading" aria-level={3}>{t.fiche.collections.title}</p>
@@ -1078,7 +1079,9 @@ export function GameStrip({
             )}
           </div>
 
-          <VersionsPanel game={game} cards={cards} linking={linking} onLinking={setLinking} onSeparate={onSeparate} onLink={onLink} />
+          {(game.versions || linking) && (
+            <VersionsPanel game={game} cards={cards} linking={linking} onLinking={setLinking} onSeparate={onSeparate} onLink={onLink} />
+          )}
 
           {hasBuilds(game) && <BuildPicker key={`builds-${game.id}`} game={game} onChoose={onChooseBuild} />}
 
@@ -1092,6 +1095,7 @@ export function GameStrip({
                 onClick={() => setRenaming((r) => !r)}
               />
               <Tool icon={<ImageIcon />} label={t.fiche.images.open} onClick={() => onImages(game)} />
+              {!game.versions && <Tool icon={<StackIcon />} label={t.fiche.versions.link} pressed={linking} onClick={() => setLinking((v) => !v)} />}
               <Tool icon={<EyeOffIcon />} label={game.hidden ? t.fiche.actions.unhide : t.fiche.actions.hide} onClick={() => onHide(game)} />
             </div>
             <Genres game={game} onGenres={onGenres} />

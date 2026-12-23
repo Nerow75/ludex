@@ -271,7 +271,7 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 - **Téléchargement** (`.loads__item`) : carte basse, petite jaquette de 40 px, état et débit, barre de 4 px.
 
 ### Fiche
-- Haut : launcher, logo ou titre, une ligne de méta, Jouer. Colonne de droite de 296 px : ce qu'on change souvent (statut, note, collections), puis des volets repliés (`.fold`) pour le reste. Fenêtre de 901 à 1360 px : les onglets prennent toute la largeur, au-dessus des deux colonnes, pour qu'aucun ne soit caché.
+- Haut : launcher, logo ou titre, une ligne de méta, Jouer. Colonne de droite de 296 px : ce qu'on change souvent (statut, note, collections), courte, puis des volets repliés (`.fold`) pour le reste. Ce qui se lit (durée de vie, avis) va à gauche dans Aperçu, côte à côte (`.fiche__pair`), pour que les deux colonnes finissent à peu près à la même hauteur. Fenêtre de 901 à 1360 px : les onglets prennent toute la largeur, au-dessus des deux colonnes, pour qu'aucun ne soit caché.
 - **Volet** (`.fold__head`) : titre 14 px, chevron qui tourne, 36 px. **Action** (`.strip__tool`) : ligne de 36 px, icône et texte. Une icône sans texte est réservée à la barre du haut et aux gestes connus (favori, fermer).
 
 ### Premier lancement et ajout de jeux

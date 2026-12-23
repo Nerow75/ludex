@@ -851,6 +851,9 @@ kbd {
 .fiche__panel .achs__list { max-height: 420px; }
 .strip__side { display: flex; flex-direction: column; gap: var(--lx-space-5); min-width: 0; }
 .fiche__block { display: flex; flex-direction: column; gap: var(--lx-space-2); min-width: 0; }
+.fiche__pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); align-items: start; gap: var(--lx-space-6) var(--lx-space-8); padding: var(--lx-space-4) 0; border-block: 1px solid var(--lx-border); }
+.fiche__pair > * { max-width: 480px; }
+.fiche__pair .lifespan__head, .fiche__pair .fiche__row { display: flex; align-items: center; min-height: var(--lx-control-xs); }
 .fiche__block + .fiche__block { padding-top: var(--lx-space-5); border-top: 1px solid var(--lx-border); }
 .fiche__label { font-size: var(--lx-fs-xs); color: var(--lx-text-3); }
 .fiche__row { display: flex; align-items: center; justify-content: space-between; gap: var(--lx-space-2); }
@@ -878,7 +881,7 @@ kbd {
 .strip__status { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .strip__status button { justify-content: center; }
 /* Note et champ de note : pleine largeur de la colonne (leur `flex` de ligne ne vaut rien en colonne). */
-.strip__side .strip__note { flex: none; margin: 0 calc(var(--lx-space-2) * -1); }
+:is(.strip__side, .fiche__pair) .strip__note { flex: none; margin: 0 calc(var(--lx-space-2) * -1); }
 .strip__side .strip__note-input { flex: none; }
 /* Options de lancement : texte en chasse fixe, aide et erreur sous le champ. */
 .strip__side .strip__args { flex: none; margin: 0 calc(var(--lx-space-2) * -1); }
