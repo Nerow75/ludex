@@ -9,6 +9,7 @@ import {
   createCollection,
   createSmartCollection,
   deleteCollection,
+  closeWindow,
   enterCouchWindow,
   leaveCouchWindow,
   toggleCouchFullscreen,
@@ -197,6 +198,7 @@ interface Toast {
 
 /** Durée du « Annuler » des actions réversibles (masquer, favori, statut, collection). */
 const UNDO_MS = 5000;
+const NO_COLLECTIONS: readonly Collection[] = [];
 
 /** Menu contextuel ouvert sur un jeu ; `origin` reprend le focus à la fermeture. */
 interface MenuState {
@@ -2252,7 +2254,18 @@ export default function App() {
       {showCouch && (
         <CouchMode
           games={cards}
+          collections={collections?.mine ?? NO_COLLECTIONS}
           playing={cardPlaying}
+          scanning={scanning}
+          actions={{
+            onStatus: changeStatus,
+            onVersion: chooseVersion,
+            onBuild: pickBuild,
+            onToggleCollection: toggleCollection,
+            onCreateCollection: newCollection,
+            onRefresh: () => void refresh(true),
+            onCloseApp: () => void closeWindow().catch((e) => showToast({ title: String(e), error: true }, 5000)),
+          }}
           pad={showPadHints}
           onPlay={play}
           onFavorite={toggleFavorite}

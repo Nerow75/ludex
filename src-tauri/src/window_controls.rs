@@ -7,7 +7,7 @@
 //! `core:window:allow-start-dragging`, capability `main-window`) et le double clic par
 //! `internal_toggle_maximize`, déjà dans `core:default`.
 //!
-//! Mode canapé : trois commandes sans argument plutôt que les permissions
+//! Mode canapé : commandes sans argument (sauf le oui ou non du réglage) plutôt que les permissions
 //! `core:window:allow-maximize` / `allow-set-fullscreen`. Même raison que les boutons : la fenêtre
 //! visée est fixée côté Rust (jamais la recherche rapide), le front reste à `core:default` plus le
 //! déplacement, et le vrai plein écran dépend d'un réglage lu ici (`couchFullscreen`, faux par
@@ -15,7 +15,7 @@
 
 use std::sync::atomic::{AtomicBool, Ordering};
 
-use tauri::{Runtime, State, WebviewWindow};
+use tauri::{Manager, Runtime, State, WebviewWindow};
 
 /// Refuse toute autre fenêtre que la principale.
 fn main_only<R: Runtime>(window: &WebviewWindow<R>) -> Result<(), String> {
@@ -53,11 +53,11 @@ pub fn window_close<R: Runtime>(window: WebviewWindow<R>) -> Result<(), String> 
 /// Une seule fenêtre principale, donc un seul drapeau.
 static COUCH_MAXIMIZED: AtomicBool = AtomicBool::new(false);
 
-/// Entrée dans le mode canapé : la fenêtre principale est agrandie (pas de plein écran, voir le
-/// réglage `couchFullscreen`). Fenêtre cachée (démarrage avec `--minimized`) : laissée telle quelle,
+/// Entrée dans le mode canapé : la fenêtre principale est agrandie, puis mise en plein écran si le
+/// réglage `couchFullscreen` le demande. Fenêtre cachée (démarrage avec `--minimized`) : laissée telle quelle,
 /// l'agrandir l'afficherait.
 #[tauri::command]
-pub fn window_enter_couch<R: Runtime>(window: WebviewWindow<R>) -> Result<(), String> {
+pub fn window_enter_couch<R: Runtime>(window: WebviewWindow<R>, state: State<'_, crate::AppState>) -> Result<(), String> {
     main_only(&window)?;
     if !window.is_visible().unwrap_or(false) || window.is_fullscreen().unwrap_or(false) {
         return Ok(());
@@ -69,7 +69,8 @@ pub fn window_enter_couch<R: Runtime>(window: WebviewWindow<R>) -> Result<(), St
         window.maximize().map_err(|e| tr!("Fenêtre non agrandie : {e}", "Window not maximized: {e}"))?;
         COUCH_MAXIMIZED.store(true, Ordering::Relaxed);
     }
-    Ok(())
+    let wanted = crate::lock(&state.data)?.settings.couch_fullscreen;
+    if wanted { fullscreen(&window, true) } else { Ok(()) }
 }
 
 /// Sortie du mode canapé : quitte le plein écran s'il a été demandé, puis rend sa taille à la
@@ -99,8 +100,21 @@ pub fn window_couch_fullscreen<R: Runtime>(
         return Ok(None);
     }
     let on = !window.is_fullscreen().unwrap_or(false);
-    window.set_fullscreen(on).map_err(|e| tr!("Plein écran impossible : {e}", "Couldn't go full screen: {e}"))?;
+    fullscreen(&window, on)?;
     Ok(Some(on))
+}
+
+fn fullscreen<R: Runtime>(window: &WebviewWindow<R>, on: bool) -> Result<(), String> {
+    window.set_fullscreen(on).map_err(|e| tr!("Plein écran impossible : {e}", "Couldn't go full screen: {e}"))
+}
+
+#[tauri::command]
+pub fn window_set_couch_fullscreen<R: Runtime>(window: WebviewWindow<R>, value: bool) -> Result<crate::settings::SettingsInfo, String> {
+    main_only(&window)?;
+    fullscreen(&window, value)?;
+    let app = window.app_handle();
+    crate::update_settings(app, |s| s.couch_fullscreen = value);
+    crate::settings::publish(app)
 }
 
 #[cfg(test)]

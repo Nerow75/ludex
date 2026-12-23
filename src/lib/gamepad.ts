@@ -18,6 +18,26 @@ export type PadAction =
   | "menu"
   | "couch";
 
+export type PadFamily = "xbox" | "playstation" | "nintendo";
+
+export type PadKey = "A" | "B" | "X" | "Y" | "LB" | "RB" | "LT" | "RT" | "view" | "menu";
+
+const PAD_NAMES: Record<Exclude<PadFamily, "xbox">, Partial<Record<PadKey, string>>> = {
+  playstation: { A: "✕", B: "○", X: "□", Y: "△", LB: "L1", RB: "R1", LT: "L2", RT: "R2", menu: "Options" },
+  nintendo: { A: "B", B: "A", X: "Y", Y: "X", LB: "L", RB: "R", LT: "ZL", RT: "ZR", view: "−", menu: "+" },
+};
+
+export function padFamily(id: string): PadFamily {
+  if (/054c|dualsense|dualshock|playstation/i.test(id)) return "playstation";
+  if (/057e|nintendo|joy-con/i.test(id)) return "nintendo";
+  return "xbox";
+}
+
+export const padName = (key: PadKey, family: PadFamily): string | null => (family === "xbox" ? (key === "view" || key === "menu" ? null : key) : PAD_NAMES[family][key] ?? null);
+
+let lastPad: PadFamily = "xbox";
+export const lastPadFamily = (): PadFamily => lastPad;
+
 type Direction = "up" | "down" | "left" | "right";
 
 /**
@@ -151,7 +171,10 @@ export function useGamepad(onAction: (action: PadAction) => void): boolean {
         let reader = readers.get(pad.index);
         if (!reader) readers.set(pad.index, (reader = new PadReader()));
         const actions = reader.update(snapshot(pad), now);
-        if (active) actions.forEach((a) => handler.current(a));
+        if (active && actions.length) {
+          lastPad = padFamily(pad.id);
+          actions.forEach((a) => handler.current(a));
+        }
       }
       frame = requestAnimationFrame(loop);
     };

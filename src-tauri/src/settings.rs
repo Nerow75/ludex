@@ -69,6 +69,7 @@ pub struct SettingsInfo {
     custom_theme: Option<String>,
     /// Fond animé du mode canapé.
     couch_backdrop: crate::custom_theme::CouchBackdrop,
+    couch_fullscreen: bool,
     editions: Option<crate::editions::Editions>,
 }
 
@@ -108,6 +109,7 @@ fn info<R: Runtime>(app: &AppHandle<R>) -> Result<SettingsInfo, String> {
         custom_theme: active_theme(s).map(|t| t.id),
         editions: crate::editions::info(),
         couch_backdrop: s.couch_backdrop,
+        couch_fullscreen: s.couch_fullscreen,
     })
 }
 
@@ -444,10 +446,11 @@ mod tests {
             custom_themes: Vec::new(),
             custom_theme: None,
             couch_backdrop: crate::custom_theme::CouchBackdrop::Breathe,
+            couch_fullscreen: true,
             editions: None,
         };
         let text = serde_json::to_string(&info).unwrap();
-        for part in [r#""theme":"system""#, r#""accent":"pink""#, r#""language":"en""#, r#""languageResolved":"en""#, r#""quickShortcutLabel":"Alt+Espace""#, r#""disabledSources":["epic"]"#, r#""hiddenGames":2"#, r#""betaUpdates":true"#, r#""launchScreen":false"#, r#""news":false"#, r#""notificationsBlocked":true"#, r#""discordPresence":true"#, r#""discordHideName":false"#, r#""discordAvailable":false"#, r#""customThemes":[]"#, r#""customTheme":null"#, r#""couchBackdrop":"breathe""#] {
+        for part in [r#""theme":"system""#, r#""accent":"pink""#, r#""language":"en""#, r#""languageResolved":"en""#, r#""quickShortcutLabel":"Alt+Espace""#, r#""disabledSources":["epic"]"#, r#""hiddenGames":2"#, r#""betaUpdates":true"#, r#""launchScreen":false"#, r#""news":false"#, r#""notificationsBlocked":true"#, r#""discordPresence":true"#, r#""discordHideName":false"#, r#""discordAvailable":false"#, r#""customThemes":[]"#, r#""customTheme":null"#, r#""couchBackdrop":"breathe""#, r#""couchFullscreen":true"#] {
             assert!(text.contains(part), "{text}");
         }
     }

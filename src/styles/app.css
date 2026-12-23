@@ -1809,6 +1809,8 @@ button.jgame__head:hover, button.jgame__head:focus-visible { background: var(--l
   width: var(--lx-control-2xl); height: var(--lx-control-2xl); display: grid; place-items: center; border: 0; border-radius: var(--lx-radius-m);
   background: transparent; color: var(--lx-text-3); transition: color var(--lx-dur-2) var(--lx-ease), background-color var(--lx-dur-2) var(--lx-ease);
 }
+.couch__top .couch__quit { width: max(var(--lx-control-2xl), 2.4em); height: max(var(--lx-control-2xl), 2.4em); }
+.couch__top .couch__quit svg { width: max(var(--lx-space-4), 1em); height: max(var(--lx-space-4), 1em); }
 .couch__quit:hover { color: var(--lx-text); background: color-mix(in srgb, var(--lx-surface-2) 80%, transparent); }
 
 .couch__info { padding: clamp(16px, 3vh, 48px) var(--couch-gutter) 0; height: clamp(200px, 34vh, 640px); display: flex; align-items: flex-end; }
@@ -1816,6 +1818,8 @@ button.jgame__head:hover, button.jgame__head:focus-visible { background: var(--l
 .couch__logo { height: clamp(80px, 15vh, 280px); max-width: min(46vw, 900px); }
 .couch__logo .game-logo__text { font-size: clamp(36px, 3.4vw, 88px); font-weight: var(--lx-weight-strong); color: var(--lx-text); text-shadow: none; }
 .couch__logo--big { height: clamp(100px, 20vh, 360px); }
+.couch__fiche > * { flex: none; }
+.couch__fiche > .couch__logo--big { flex: 0 1 auto; min-height: 1.2em; }
 .couch__meta { display: flex; align-items: center; flex-wrap: wrap; gap: var(--lx-space-2) var(--lx-space-5); color: var(--lx-text-2); }
 .couch__meta .live { font-size: 1em; }
 .couch__fav { display: inline-flex; align-items: center; gap: var(--lx-space-2); color: var(--lx-text); }
@@ -1911,7 +1915,7 @@ button.jgame__head:hover, button.jgame__head:focus-visible { background: var(--l
 
 .couch__fiche {
   grid-row: 2 / 4; align-self: end; display: flex; flex-direction: column; gap: clamp(16px, 2.2vh, 32px);
-  max-width: min(64vw, 1300px); padding: 0 var(--couch-gutter) clamp(24px, 5vh, 96px);
+  max-width: min(76vw, 1700px); max-height: 100%; padding: 0 var(--couch-gutter) clamp(16px, 4vh, 96px);
   animation: fade-in var(--lx-dur-3) var(--lx-ease);
 }
 .couch__desc { max-width: 60ch; color: var(--lx-text-2); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
@@ -1925,6 +1929,9 @@ button.jgame__head:hover, button.jgame__head:focus-visible { background: var(--l
 .couch__acts :is(.btn-play, .btn-ghost):focus { outline-color: color-mix(in srgb, var(--lx-ambient), var(--lx-text) var(--lx-ambient-ink)); }
 .couch__acts svg { width: 1.2em; height: 1.2em; }
 .couch__acts .live { font-size: .9em; }
+.couch__acts em { font-style: normal; font-family: var(--lx-font-mono); font-size: .85em; color: var(--lx-text-2); }
+.couch__acts--more { gap: var(--lx-space-3); }
+.couch__acts--more .btn-ghost { height: clamp(44px, 2.7vw, 72px); padding: 0 clamp(16px, 1.2vw, 32px); font-size: 1em; }
 .couch__stats { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(clamp(180px, 13vw, 340px), 1fr)); gap: var(--lx-space-4); }
 .couch__stats > div {
   display: flex; flex-direction: column; gap: var(--lx-space-1); padding: clamp(14px, 1.2vw, 28px);
@@ -1938,12 +1945,62 @@ button.jgame__head:hover, button.jgame__head:focus-visible { background: var(--l
   display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 12px clamp(20px, 2vw, 48px);
   padding: 16px var(--couch-gutter) clamp(16px, 2.4vh, 40px); color: var(--lx-text-2); font-size: .9em;
 }
+.couch__keys.is-hidden { visibility: hidden; }
 .couch__keys span { display: inline-flex; align-items: center; gap: var(--lx-space-2); }
 .couch__keys kbd { font-size: .8em; padding: var(--lx-space-half) var(--lx-space-2); }
 .couch__keys kbd.pad { width: 1.6em; height: 1.6em; padding: 0; border-radius: var(--lx-radius-full); display: inline-grid; place-items: center; font-weight: var(--lx-weight-strong); }
 
+.couch__shade { position: absolute; inset: 0; background: color-mix(in srgb, var(--lx-bg) 55%, transparent); animation: fade-in var(--lx-dur-2) var(--lx-ease); }
+.couch__side {
+  position: absolute; inset: 0 0 0 auto; width: clamp(420px, 36vw, 1040px); outline: none;
+  display: grid; grid-template-rows: auto minmax(0, 1fr) auto auto; background: var(--lx-bg); border-left: 1px solid var(--lx-border); box-shadow: var(--lx-elev-3);
+  animation: couch-side var(--lx-dur-3) var(--lx-ease);
+}
+@keyframes couch-side { from { opacity: 0; transform: translateX(var(--lx-space-8)); } }
+.couch__side-head { display: flex; flex-direction: column; gap: var(--lx-space-2); padding: clamp(24px, 2.6vw, 64px) clamp(24px, 2vw, 56px) clamp(8px, 1vh, 20px); }
+.couch__side-head h2 { font-size: 1.5em; font-weight: var(--lx-weight-strong); }
+.couch__side-head > p:not(.couch__field) { color: var(--lx-text-2); }
+.couch__side-head .couch__field { margin-top: var(--lx-space-2); }
+.couch__tabs { display: flex; flex-wrap: wrap; gap: var(--lx-space-2); margin-top: var(--lx-space-2); }
+.couch__tabs button {
+  height: clamp(32px, 4vh, 72px); padding: 0 1em; border: 0; border-radius: var(--lx-radius-full); background: var(--lx-surface); color: var(--lx-text-2); font-size: .9em;
+}
+.couch__tabs button[aria-pressed="true"] { background: var(--lx-accent-soft); color: var(--lx-text); font-weight: var(--lx-weight-medium); }
+.couch__side-list {
+  position: relative; overflow-y: auto; scrollbar-width: none; overscroll-behavior: contain; display: flex; flex-direction: column; gap: clamp(12px, 2vh, 36px);
+  padding: var(--lx-space-3) clamp(24px, 2vw, 56px);
+}
+.couch__group { flex: none; display: grid; gap: clamp(6px, .5vw, 14px); }
+.couch__group:not(:has(*)) { display: none; }
+.couch__group--letters { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.couch__group--shots { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(12px, 1vw, 28px); }
+.couch__group > :is(h3, .couch__side-note) { grid-column: 1 / -1; }
+.couch__group h3 { font-size: 1.05em; font-weight: var(--lx-weight-medium); color: var(--lx-text-2); }
+.couch__side-note { color: var(--lx-text-2); font-size: .95em; }
+.couch__key--item { display: flex; align-items: center; gap: var(--lx-space-4); height: auto; min-height: clamp(48px, 6vh, 104px); padding: .55em 1em; text-align: left; }
+.couch__key--item > svg { flex: none; width: 1.2em; height: 1.2em; color: var(--lx-text-2); }
+.couch__key--item > b { flex: none; max-width: 45%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: var(--lx-weight-regular); color: var(--lx-text-2); font-variant-numeric: tabular-nums; }
+.couch__key--item .ach-icon { flex: none; width: 2.6em; height: 2.6em; }
+.couch__item-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: var(--lx-space-half); overflow-wrap: anywhere; }
+.couch__item-text small { font-size: .85em; font-weight: var(--lx-weight-regular); color: var(--lx-text-2); }
+.couch__key--item[aria-pressed="true"] > svg:not(:first-child) { color: var(--lx-text); }
+.couch__key:disabled { opacity: var(--lx-opacity-disabled); }
+.couch__key--shot { height: auto; aspect-ratio: 16 / 9; overflow: hidden; }
+.couch__key--shot img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.couch__side-msg { padding: var(--lx-space-3) clamp(24px, 2vw, 56px) 0; color: var(--lx-text); }
+.couch__side-msg.is-error { color: var(--lx-danger); }
+.couch__keys--side { justify-content: flex-start; padding: 16px clamp(24px, 2vw, 56px) clamp(16px, 2.4vh, 40px); }
+.couch__photo {
+  position: absolute; inset: 0; margin: 0; display: grid; grid-template-rows: minmax(0, 1fr) auto; background: var(--lx-bg); animation: fade-in var(--lx-dur-2) var(--lx-ease);
+}
+.couch__photo img { width: 100%; height: 100%; min-height: 0; object-fit: contain; }
+.couch__photo figcaption { display: flex; align-items: center; justify-content: space-between; gap: var(--lx-space-6); padding: 0 var(--couch-gutter); color: var(--lx-text-2); }
+.couch__photo .couch__keys--side { padding-inline: 0; }
+
 /* Toasts (lancement, favori) lisibles de loin. */
 .app.is-couch .toast { right: clamp(32px, 4vw, 96px); bottom: 96px; max-width: min(720px, calc(100vw - 96px)); padding: var(--lx-space-4) var(--lx-space-6); }
+.app.is-couch .toast__action { display: none; }
+.app.is-couch:has(.couch__side) .toast { right: auto; left: clamp(32px, 4vw, 96px); }
 .app.is-couch .toast b { font-size: clamp(16px, 1.2vw, 30px); }
 .app.is-couch .toast code { font-size: clamp(13px, .9vw, var(--lx-fs-2xl)); }
 
