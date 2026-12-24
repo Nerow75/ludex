@@ -6,6 +6,7 @@ const attendre = (ms) => new Promise((r) => setTimeout(r, ms));
 const milieu = (l) => [...l].sort((a, b) => a - b)[Math.floor(l.length / 2)];
 
 const RELEVE = `(() => {
+  localStorage.setItem("ludex.section", "all");
   if (!window.__releve) {
     const r = (window.__releve = { premiers: null, fin: null, nombre: 0 });
     r.minuteur = setInterval(() => {
@@ -22,15 +23,17 @@ const RELEVE = `(() => {
 })()`;
 
 async function page() {
-  for (let i = 0; i < 3000; i++) {
+  let vu = "aucune réponse";
+  for (let i = 0; i < 1500; i++) {
     try {
       const liste = await (await fetch(`http://127.0.0.1:${PORT}/json`)).json();
       const p = liste.find((x) => x.type === "page" && !x.url.includes("quick.html") && x.url.includes("tauri"));
       if (p) return p.webSocketDebuggerUrl;
+      vu = liste.map((x) => x.url).join(" ");
     } catch {}
     await attendre(5);
   }
-  throw new Error("page introuvable");
+  throw new Error(`page introuvable (${vu}) : lancer ce script sans droits d'administrateur, WebView2 ignore sinon le port de débogage`);
 }
 
 async function lancer(exe) {

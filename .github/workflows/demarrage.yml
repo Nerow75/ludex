@@ -8,40 +8,14 @@ on:
 
 permissions:
   contents: read
+  actions: read
 
 concurrency:
   group: demarrage-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
-  build:
-    runs-on: windows-latest
-    strategy:
-      matrix:
-        include:
-          - { nom: avant, ref: main }
-          - { nom: apres, ref: "" }
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: ${{ matrix.ref }}
-      - uses: actions/setup-node@v4
-        with:
-          node-version: lts/*
-          cache: npm
-      - uses: dtolnay/rust-toolchain@stable
-      - uses: Swatinem/rust-cache@v2
-        with:
-          workspaces: "./src-tauri -> target"
-      - run: npm ci
-      - run: npx tauri build --no-bundle
-      - uses: actions/upload-artifact@v4
-        with:
-          name: ludex-${{ matrix.nom }}
-          path: src-tauri/target/release/ludex.exe
-
   mesure:
-    needs: build
     runs-on: windows-latest
     timeout-minutes: 30
     steps:
@@ -52,22 +26,57 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           path: essai
+          run-id: 51623258409
+          github-token: ${{ github.token }}
       - name: Bibliothèque d'essai
         shell: pwsh
         run: |
           ./scripts/impact/preparer-ci.ps1 -FauxJeu $env:SystemRoot\System32\where.exe -Version 0.4.0
+          $csc = "$env:SystemRoot\Microsoft.NET\Framework64\v4.0.30319\csc.exe"
+          $source = Join-Path $env:RUNNER_TEMP 'jeu.cs'
           foreach ($i in 1..120) {
             $dossier = "C:\Jeux\Aventure $i"
             New-Item -ItemType Directory -Force $dossier | Out-Null
-            Copy-Item $env:SystemRoot\System32\notepad.exe "$dossier\Aventure$i.exe"
+            Set-Content $source "[assembly: System.Reflection.AssemblyProduct(`"Aventure $i`")] class Jeu { static void Main() {} }"
+            & $csc /nologo /target:winexe "/out:$dossier\Aventure$i.exe" $source
           }
-          $donnees = Join-Path $env:APPDATA 'com.ludex.app'
-          Get-ChildItem $donnees
-          foreach ($exe in 'avant', 'apres') { New-NetFirewallRule -DisplayName "Hors ligne $exe" -Direction Outbound -Action Block -Program (Resolve-Path "essai\ludex-$exe\ludex.exe") | Out-Null }
+      - name: Compte sans droits d'administrateur
+        shell: pwsh
+        run: |
+          $code = ConvertTo-SecureString ('Lx-' + [guid]::NewGuid()) -AsPlainText -Force
+          New-LocalUser essai -Password $code | Out-Null
+          Add-LocalGroupMember -Group Users -Member essai
+          $compte = [pscredential]::new('essai', $code)
+          Start-Process cmd.exe '/c exit' -Credential $compte -LoadUserProfile -WorkingDirectory C:\ -Wait
+          $compte | Export-Clixml (Join-Path $env:RUNNER_TEMP 'compte.xml')
+          New-Item -ItemType Directory -Force C:\Essai, C:\Users\essai\AppData\Local\Temp | Out-Null
+          Copy-Item (Join-Path $env:APPDATA 'com.ludex.app') C:\Users\essai\AppData\Roaming -Recurse
+          Copy-Item essai\*, scripts\impact\demarrage.mjs C:\Essai -Recurse
+          Copy-Item (Get-Command node).Source C:\Essai\node.exe
+          Set-Content C:\Essai\mesure.cmd @'
+          @echo off
+          set USERPROFILE=C:\Users\essai
+          set APPDATA=C:\Users\essai\AppData\Roaming
+          set LOCALAPPDATA=C:\Users\essai\AppData\Local
+          set TEMP=C:\Users\essai\AppData\Local\Temp
+          set TMP=C:\Users\essai\AppData\Local\Temp
+          C:\Essai\node.exe C:\Essai\demarrage.mjs 7 avant=C:\Essai\ludex-avant\ludex.exe apres=C:\Essai\ludex-apres\ludex.exe
+          '@
+          icacls C:\Users\essai\AppData /grant 'essai:(OI)(CI)F' /T /Q | Out-Null
+          icacls C:\Essai /grant 'essai:(OI)(CI)RX' /T /Q | Out-Null
+          foreach ($exe in 'avant', 'apres') { New-NetFirewallRule -DisplayName "Hors ligne $exe" -Direction Outbound -Action Block -Program "C:\Essai\ludex-$exe\ludex.exe" | Out-Null }
       - name: Mesure
         shell: pwsh
-        run: node scripts/impact/demarrage.mjs 7 "avant=$(Resolve-Path essai\ludex-avant\ludex.exe)" "apres=$(Resolve-Path essai\ludex-apres\ludex.exe)"
+        run: |
+          $compte = Import-Clixml (Join-Path $env:RUNNER_TEMP 'compte.xml')
+          $sortie = Join-Path $env:RUNNER_TEMP 'sortie.txt'
+          $erreurs = Join-Path $env:RUNNER_TEMP 'erreurs.txt'
+          $p = Start-Process C:\Essai\mesure.cmd -Credential $compte -LoadUserProfile -WorkingDirectory C:\Essai -RedirectStandardOutput $sortie -RedirectStandardError $erreurs -PassThru
+          $null = $p.Handle
+          $p.WaitForExit()
+          Get-Content $sortie, $erreurs -Encoding utf8
+          exit $p.ExitCode
       - name: Journal de Ludex
         if: always()
         shell: pwsh
-        run: Get-ChildItem (Join-Path $env:APPDATA 'com.ludex.app') -Filter *.log -Recurse | ForEach-Object { Get-Content $_.FullName -Tail 60 }
+        run: Get-ChildItem C:\Users\essai\AppData\Roaming\com.ludex.app -Filter *.log -Recurse | ForEach-Object { Get-Content $_.FullName -Tail 60 }
