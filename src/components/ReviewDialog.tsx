@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { openInstagram, saveReviewImage, settings, type Criterion, type Game, type Review } from "../lib/api";
+import { hubMyReview, hubPublishReview, hubWithdrawReview, loadHub, openInstagram, saveReviewImage, settings, type Criterion, type Game, type PlayerReview, type Review } from "../lib/api";
 import type { CardFinish } from "../lib/editions";
 import { t } from "../lib/i18n";
+import { AUDIENCES, type Audience } from "../lib/playerReviews";
 import {
   averageScore,
   CRITERIA,
@@ -12,6 +13,7 @@ import {
   formatScore,
   MAX_REVIEW_TEXT,
   MAX_SCORE,
+  MAX_SPOILER_TEXT,
   overallScore,
   reviewOf,
   sameReview,
@@ -23,6 +25,7 @@ import { remember, remembered } from "../lib/library";
 import { canvasPng } from "./canvas";
 import { useDialog } from "./focus";
 import { CloseIcon } from "./Icons";
+import { forgetReviews } from "./PlayerReviews";
 import { CARD_FINISHES, CARD_FORMATS, CARD_SIZE, CARD_STYLES, drawReviewCard, loadCardArt, type CardArt, type CardFormat, type CardStyle } from "./reviewImage";
 
 interface Props {
@@ -77,16 +80,23 @@ export function ReviewDialog({ game, onSave, onClose }: Props) {
   const [art, setArt] = useState<CardArt | null>(null);
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState<{ text: string; error: boolean } | null>(null);
+  const [access, setAccess] = useState<"none" | "signedOut" | "ready">("none");
+  const [online, setOnline] = useState<PlayerReview | null>(null);
+  const [picking, setPicking] = useState<Audience | null>(null);
   const warned = useRef(false);
   const rootRef = useRef<HTMLDivElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const tx = t.review.dialog;
   const share = t.review.share;
+  const pub = t.review.players.publish;
 
   const finish = picked !== "none" && finishes.includes(picked) ? picked : null;
   const review = reviewOf(draft);
   const score = overallScore(draft);
-  const dirty = !sameReview(review, game.review);
+  const published: Audience = online?.audience ?? "me";
+  const audience = picking ?? published;
+  const changed = !sameReview(review, game.review);
+  const dirty = changed || audience !== published;
   const chosen = draft.overall !== null;
   const average = averageScore(draft.scores);
 
@@ -116,6 +126,24 @@ export function ReviewDialog({ game, onSave, onClose }: Props) {
 
   useEffect(() => {
     let alive = true;
+    loadHub()
+      .then(async (hub) => {
+        if (!alive || !hub.available) return;
+        if (!hub.signedIn) return setAccess("signedOut");
+        if (hub.offline || hub.snapshot?.me.suspension) return;
+        const mine = await hubMyReview(game.id);
+        if (!alive) return;
+        setOnline(mine);
+        setAccess("ready");
+      })
+      .catch(() => {});
+    return () => {
+      alive = false;
+    };
+  }, [game.id]);
+
+  useEffect(() => {
+    let alive = true;
     loadCardArt(game).then((loaded) => alive && setArt(loaded));
     return () => {
       alive = false;
@@ -137,7 +165,7 @@ export function ReviewDialog({ game, onSave, onClose }: Props) {
     setMsg(null);
     try {
       const text = await action();
-      if (dirty && review) await onSave(game, review);
+      if (changed && review) await onSave(game, review);
       setMsg(text ? { text, error: false } : null);
     } catch (e) {
       setMsg({ text: failed ?? String(e), error: true });
@@ -160,11 +188,21 @@ export function ReviewDialog({ game, onSave, onClose }: Props) {
   const store = async (next: Review | null) => {
     if (busy) return;
     setBusy(true);
+    const keep = next !== null && audience !== "me";
+    let stage: "local" | "online" = "local";
     try {
-      await onSave(game, next);
+      if (!sameReview(next, game.review)) await onSave(game, next);
+      stage = "online";
+      if (keep) setOnline(await hubPublishReview(game.id, audience));
+      else if (online) {
+        await hubWithdrawReview(online.id);
+        setOnline(null);
+      }
+      if (keep || online) forgetReviews();
       onClose();
     } catch (e) {
-      setMsg({ text: String(e), error: true });
+      const failed = keep ? pub.failed : pub.withdrawFailed;
+      setMsg({ text: stage === "local" ? String(e) : failed(String(e)), error: true });
       setBusy(false);
     }
   };
@@ -238,6 +276,24 @@ export function ReviewDialog({ game, onSave, onClose }: Props) {
                 onChange={(e) => change({ ...draft, text: e.target.value })}
               />
             </label>
+            {(access !== "none" || draft.spoiler) && (
+              <label className="review__field">
+                <span className="review__caption">
+                  {pub.spoiler}
+                  <small id="review-spoiler-left">{tx.left(Math.max(0, MAX_SPOILER_TEXT - [...draft.spoiler].length))}</small>
+                </span>
+                <textarea
+                  className="inline-input review__input"
+                  rows={3}
+                  value={draft.spoiler}
+                  maxLength={MAX_SPOILER_TEXT}
+                  aria-label={pub.spoiler}
+                  aria-describedby="review-spoiler-left"
+                  placeholder={pub.spoilerPlaceholder}
+                  onChange={(e) => change({ ...draft, spoiler: e.target.value })}
+                />
+              </label>
+            )}
           </section>
           <section className="review__side" aria-label={share.title}>
             <div className="review__picks">
@@ -271,9 +327,20 @@ export function ReviewDialog({ game, onSave, onClose }: Props) {
           </section>
         </div>
         <footer className="review__foot">
-          <p className={`set__msg ${msg?.error ? "is-error" : ""}`} role="status">{msg?.text ?? tx.local}</p>
+          {access === "signedOut" && <p className="review__help review__who">{pub.signUp}</p>}
+          {access === "ready" && (
+            <div className="review__who">
+              <span>{pub.label}</span>
+              {choice(pub.label, AUDIENCES, pub.audiences, audience, (a) => {
+                warned.current = false;
+                setMsg(null);
+                setPicking(a);
+              })}
+            </div>
+          )}
+          <p className={`set__msg ${msg?.error ? "is-error" : ""}`} role="status">{msg?.text ?? (audience === "me" ? tx.local : pub.sent(game.title, audience === "friends"))}</p>
           {game.review && <button type="button" className="btn-ghost set__small" disabled={busy} onClick={() => store(null)}>{tx.remove}</button>}
-          <button type="button" className="btn-ghost set__small is-primary" disabled={!review || !dirty || busy} onClick={() => store(review)}>{tx.save}</button>
+          <button type="button" className="btn-ghost set__small is-primary" disabled={!review || !dirty || busy} onClick={() => store(review)}>{audience === "me" ? tx.save : pub.save}</button>
         </footer>
       </div>
     </div>,
