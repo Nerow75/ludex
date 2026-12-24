@@ -12,6 +12,7 @@ import {
   hubInviteNeeded,
   hubModerate,
   hubModerateGuide,
+  hubModerateReview,
   hubOpenKey,
   hubQueue,
   hubReport,
@@ -22,6 +23,7 @@ import {
   hubUpdateProfile,
   openHubRules,
   refreshHub,
+  type Game,
   type HubFriendAction,
   type HubMe,
   type HubModeration,
@@ -32,6 +34,7 @@ import {
   type HubStats,
   type HubTopGame,
   type HubView as Hub,
+  type ReviewDecision,
 } from "../lib/api";
 import { formatDate, formatPlaytime } from "../lib/format";
 import { friendCodeText, groupPeople, personLine, statTiles } from "../lib/hub";
@@ -39,6 +42,7 @@ import { t } from "../lib/i18n";
 import { useDialog } from "./focus";
 import { CloseIcon } from "./Icons";
 import { MyGuides } from "./PlayerGuides";
+import { FriendReviews, MemberReviewList } from "./PlayerReviews";
 import { Switch } from "./SettingsView";
 import { EmptyState } from "./States";
 
@@ -48,7 +52,7 @@ const setKeySaved = (saved: boolean) => (saved ? localStorage.setItem(KEY_SAVED,
 
 type Open = { kind: "form" } | { kind: "account" } | { kind: "mod" } | { kind: "person"; person: HubPerson } | null;
 
-export function HubView({ hub, onHub }: { hub: Hub; onHub: (hub: Hub) => void }) {
+export function HubView({ hub, onHub, games, openGame }: { hub: Hub; onHub: (hub: Hub) => void; games: readonly Game[]; openGame: (game: Game) => void }) {
   const [open, setOpen] = useState<Open>(null);
   const [error, setError] = useState<string | null>(null);
   const [said, setSaid] = useState("");
@@ -222,6 +226,8 @@ export function HubView({ hub, onHub }: { hub: Hub; onHub: (hub: Hub) => void })
               </ul>
             )}
           </section>
+          {friends.length > 0 && <FriendReviews games={games} canAct={!off} onGame={openGame} />}
+          <MemberReviewList member={null} games={games} canAct={!off} onGame={openGame} />
           <MyGuides disabled={off} />
           {asked.length > 0 && (
             <section className="hub__tiles" aria-label={tx.askedList}>
@@ -255,6 +261,8 @@ export function HubView({ hub, onHub }: { hub: Hub; onHub: (hub: Hub) => void })
         <PersonDialog
           person={shown}
           admin={me.role === "admin"}
+          games={games}
+          onGame={openGame}
           disabled={off}
           onClose={() => setOpen(null)}
           onAct={async (action) => {
@@ -511,7 +519,7 @@ function ProfileForm({ me, onClose, onDone }: { me: HubMe | null; onClose: () =>
   );
 }
 
-function PersonDialog({ person, admin, disabled, onClose, onAct, onRole }: { person: HubPerson; admin: boolean; disabled: boolean; onClose: () => void; onAct: (action: HubFriendAction) => void; onRole: (moderator: boolean) => void }) {
+function PersonDialog({ person, admin, games, onGame, disabled, onClose, onAct, onRole }: { person: HubPerson; admin: boolean; games: readonly Game[]; onGame: (game: Game) => void; disabled: boolean; onClose: () => void; onAct: (action: HubFriendAction) => void; onRole: (moderator: boolean) => void }) {
   const [reporting, setReporting] = useState(false);
   const [reason, setReason] = useState<HubReason>("insult");
   const [detail, setDetail] = useState("");
@@ -541,6 +549,7 @@ function PersonDialog({ person, admin, disabled, onClose, onAct, onRole }: { per
         ) : (
           <p className="friends__note">{tx.noStats}</p>
         )}
+        <MemberReviewList member={person.id} games={games} canAct={!disabled} onGame={(game) => { onClose(); onGame(game); }} />
         {reporting ? (
           <form className="pcard" onSubmit={send} aria-label={tx.reportTitle(person.name)}>
             <p>{tx.reportHelp}</p>
@@ -650,6 +659,7 @@ function AccountDialog({ blocked, disabled, onClose, onUnblock, onKeySaved, onLe
 }
 
 const SUSPEND_DAYS = 7;
+const REVIEW_DECISIONS: readonly ReviewDecision[] = ["keep", "spoiler", "remove"];
 const DECISIONS: readonly HubModeration[] = ["keep", "clear", "rename", "suspend", "ban"];
 
 function ModerationDialog({ onClose }: { onClose: () => void }) {
@@ -677,7 +687,7 @@ function ModerationDialog({ onClose }: { onClose: () => void }) {
   return (
     <Sheet id="hub-mod" title={tx.mod.title} onClose={onClose}>
       {error && <p className="set__msg is-error" role="alert">{error}</p>}
-      {queue?.reported.length === 0 && queue.guides.length === 0 && <p className="friends__note">{tx.mod.empty}</p>}
+      {queue?.reported.length === 0 && queue.guides.length === 0 && queue.reviews.length === 0 && <p className="friends__note">{tx.mod.empty}</p>}
       {queue?.reported.map((r) => (
         <section key={r.id} className="hub__panel" aria-label={r.name}>
           <h3>{r.name}</h3>
@@ -727,6 +737,31 @@ function ModerationDialog({ onClose }: { onClose: () => void }) {
           </div>
         </section>
       ))}
+      {queue?.reviews.map((r) => (
+        <section key={r.id} className="hub__panel" aria-label={r.game}>
+          <h3>{r.game}</h3>
+          <p className="friends__note">{[tx.guides.by(r.author), tx.mod.count(r.reports.length), r.hidden && tx.mod.hidden].filter(Boolean).join(" · ")}</p>
+          {r.body && <p className="preview__body">{r.body}</p>}
+          {r.spoiler && <p className="preview__body">{`${t.review.players.spoiler} : ${r.spoiler}`}</p>}
+          <ul className="hub__top">
+            {r.reports.map((x, i) => (
+              <li key={i}>
+                <span>{[x.reason in t.review.players.reasons ? t.review.players.reasons[x.reason as keyof typeof t.review.players.reasons] : reasonName(x.reason), x.detail].filter(Boolean).join(" : ")}</span>
+                <small>{formatDate(x.at)}</small>
+              </li>
+            ))}
+          </ul>
+          <label className="pcard__name">
+            <span>{tx.mod.reason}</span>
+            <input className="inline-input" value={reasons[r.id] ?? ""} maxLength={300} onChange={(e) => setReasons((all) => ({ ...all, [r.id]: e.target.value }))} />
+          </label>
+          <div className="friends__acts">
+            {REVIEW_DECISIONS.map((d) => (
+              <button key={d} type="button" className={`btn-ghost set__small ${d === "remove" ? "btn-ghost--danger" : ""}`} disabled={busy || (d === "remove" && !reasons[r.id]?.trim())} onClick={() => read(hubModerateReview(r.id, d, reasons[r.id] ?? ""))}>{t.review.players.mod[d]}</button>
+            ))}
+          </div>
+        </section>
+      ))}
       {queue && queue.log.length > 0 && (
         <section className="pcard" aria-label={tx.mod.log}>
           <h3>{tx.mod.log}</h3>
@@ -736,7 +771,7 @@ function ModerationDialog({ onClose }: { onClose: () => void }) {
                 <span>
                   {d.target ?? tx.mod.gone} : {actionName(d.action)}
                   <br />
-                  <small className="friends__note">{[d.guide, tx.mod.by(d.moderator, formatDate(d.at)), d.reason].filter(Boolean).join(" · ")}</small>
+                  <small className="friends__note">{[d.guide ?? d.review, tx.mod.by(d.moderator, formatDate(d.at)), d.reason].filter(Boolean).join(" · ")}</small>
                 </span>
                 {d.suspended && (d.action === "suspend" || d.action === "ban") && <button type="button" className="btn-ghost set__small" disabled={busy} onClick={() => act(d.targetId, "lift")}>{tx.mod.actions.lift}</button>}
               </li>

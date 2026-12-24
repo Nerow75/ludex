@@ -416,7 +416,7 @@ export default {
       hidden: "Text hidden",
       suspended: "Suspended",
       reason: "Reason, shown to the player",
-      actions: { keep: "Nothing wrong", clear: "Erase the text", rename: "Change the nickname", suspend: "Suspend for 7 days", ban: "Exclude", lift: "Lift the suspension", promote: "Made moderator", demote: "No longer a moderator", guide_keep: "Guide kept", guide_remove: "Guide removed" },
+      actions: { keep: "Nothing wrong", clear: "Erase the text", rename: "Change the nickname", suspend: "Suspend for 7 days", ban: "Exclude", lift: "Lift the suspension", promote: "Made moderator", demote: "No longer a moderator", guide_keep: "Guide kept", guide_remove: "Guide removed", review_keep: "Review kept", review_spoiler: "Review marked as spoiler", review_remove: "Review text removed" },
       log: "Latest decisions",
       by: (who: string | null, date: string) => `${who ?? "Former moderator"}, on ${date}`,
       gone: "Deleted profile",

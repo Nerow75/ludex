@@ -435,7 +435,7 @@ export default {
       hidden: "Texte masqué",
       suspended: "Suspendu",
       reason: "Raison, montrée au joueur",
-      actions: { keep: "Rien à signaler", clear: "Effacer le texte", rename: "Changer le pseudo", suspend: "Suspendre 7 jours", ban: "Exclure", lift: "Lever la suspension", promote: "Nommé modérateur", demote: "N'est plus modérateur", guide_keep: "Guide gardé", guide_remove: "Guide retiré" },
+      actions: { keep: "Rien à signaler", clear: "Effacer le texte", rename: "Changer le pseudo", suspend: "Suspendre 7 jours", ban: "Exclure", lift: "Lever la suspension", promote: "Nommé modérateur", demote: "N'est plus modérateur", guide_keep: "Guide gardé", guide_remove: "Guide retiré", review_keep: "Avis gardé", review_spoiler: "Avis marqué spoiler", review_remove: "Texte d'un avis retiré" },
       log: "Dernières décisions",
       by: (who: string | null, date: string) => `${who ?? "Modérateur parti"}, le ${date}`,
       gone: "Profil supprimé",

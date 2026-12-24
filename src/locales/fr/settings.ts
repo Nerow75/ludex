@@ -468,7 +468,7 @@ export default {
       gridDb: { name: "SteamGridDB (facultatif, avec ta clé)", sent: "Ta clé (chiffrée sur ce PC) et le titre du jeu ou le texte cherché, quand tu ouvres la fenêtre « Images » d'un jeu." },
       giveaways: { name: "GamerPower (jeux offerts hors Steam et Epic)", sent: "Rien : lecture de la liste publique des jeux offerts." },
       ggDeals: { name: "GG.deals (facultatif, avec ta clé)", sent: "Ta clé (chiffrée sur ce PC) et les numéros Steam des jeux de ta liste de souhaits, une fois par jour, et des jeux que tu cherches dans les boutiques." },
-      hub: { name: "Espace en ligne de Ludex (facultatif, ludex.a-nerow.fr)", sent: "Sans profil : seulement le titre du jeu dont tu demandes les guides. Avec un profil : pseudo, chiffres que tu partages, demandes d'amis et guides." },
+      hub: { name: "Espace en ligne de Ludex (facultatif, ludex.a-nerow.fr)", sent: "Sans profil : seulement le titre du jeu dont tu demandes les guides ou les avis. Avec un profil : pseudo, chiffres que tu partages, demandes d'amis, guides, avis publiés et titre des jeux dont tu ouvres la fiche." },
       images: { name: "Images de Steam, du Microsoft Store et d'Epic", sent: "Adresse de chaque image affichée, rien d'autre." },
       accounts: {
         name: "Comptes GOG et Epic Games, clé Web API Steam (facultatifs, coupés par défaut)",

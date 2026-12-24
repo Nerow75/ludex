@@ -64,8 +64,8 @@ describe("saisie d'un avis", () => {
     expect(withScore(note, "sound", null).scores).toEqual({});
   });
   it("un texte sans aucune note n'est pas un avis", () => {
-    expect(reviewOf({ scores: {}, overall: null, text: "Super" })).toBeNull();
-    expect(reviewOf({ scores: {}, overall: 60, text: "  " })).toEqual({ scores: {}, overall: 60, text: null, updated: 0 });
+    expect(reviewOf({ scores: {}, overall: null, text: "Super", spoiler: "" })).toBeNull();
+    expect(reviewOf({ scores: {}, overall: 60, text: "  ", spoiler: " Le  boss final\n" })).toEqual({ scores: {}, overall: 60, text: null, spoiler: "Le boss final", updated: 0 });
   });
   it("met le texte sur une ligne et le coupe à la longueur permise", () => {
     expect(cleanReviewText("  Un\n grand   jeu ")).toBe("Un grand jeu");
@@ -74,6 +74,7 @@ describe("saisie d'un avis", () => {
   it("reconnaît un avis inchangé, champs absents compris", () => {
     expect(sameReview(avis(), reviewOf(draftOf(avis())))).toBe(true);
     expect(sameReview(avis(), avis({ text: "Bien" }))).toBe(false);
+    expect(sameReview(avis(), avis({ spoiler: "La fin" }))).toBe(false);
     expect(sameReview(avis(), avis({ scores: { story: 90 } }))).toBe(false);
     expect(sameReview(avis(), null)).toBe(false);
     expect(sameReview(null, null)).toBe(true);

@@ -71,6 +71,7 @@ import { shownSessions } from "../lib/performance";
 import { SavesPanel } from "./SavesPanel";
 import { VersionsPanel, VersionSwitch } from "./VersionsPanel";
 import { RequirementsPanel } from "./RequirementsPanel";
+import { PlayerReviews } from "./PlayerReviews";
 import { ReviewPanel } from "./ReviewPanel";
 import { markFocus, restoreFocus } from "./focus";
 
@@ -991,6 +992,7 @@ export function GameStrip({
                   <Lifespan game={game} />
                   <ReviewPanel game={game} onReview={onReview} />
                 </div>
+                <PlayerReviews key={`previews-${game.id}`} game={game} onReview={onReview} />
                 <dl className="fiche__facts">
                   {d && d.developers.length > 0 && <div><dt>{t.fiche.overview.studio}</dt><dd>{d.developers.join(", ")}</dd></div>}
                   {d && d.publishers.length > 0 && <div><dt>{t.fiche.overview.publisher}</dt><dd>{d.publishers.join(", ")}</dd></div>}
