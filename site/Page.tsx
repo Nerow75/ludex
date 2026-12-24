@@ -1,5 +1,5 @@
 import type { CSSProperties } from "react";
-import { DownloadIcon, PlayIcon, SearchIcon } from "../src/components/Icons";
+import { DownloadIcon, LudexMark, PlayIcon, SearchIcon } from "../src/components/Icons";
 import { LauncherIcon } from "../src/components/LauncherIcon";
 import { PLATFORM_LABEL, THEME_LABEL, type Platform } from "../src/lib/api";
 import { THEME_FAMILIES } from "../src/lib/themes";
@@ -45,7 +45,7 @@ export function Page({ lang }: { lang: SiteLang }) {
       <header className="top">
         <div className="wrap">
           <a className="brand" href={lang === "fr" ? "./" : "../en/"}>
-            <img src={`${up}img/cat/mark.svg`} alt="" width={32} height={32} />
+            <LudexMark size={28} />
             Ludex
           </a>
           <nav aria-label={x.nav.label}>
