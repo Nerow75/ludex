@@ -1,6 +1,6 @@
-import { useCallback, useEffect, useLayoutEffect, useRef, useState, type RefObject } from "react";
+import { startTransition, useCallback, useEffect, useLayoutEffect, useRef, useState, type RefObject } from "react";
 import { flushSync } from "react-dom";
-import { plan, rowsBetween, rowTop, type Rows, type Segment } from "../lib/virtual";
+import { nextRange, plan, rowsBetween, rowTop, type Rows, type Segment } from "../lib/virtual";
 
 interface Options {
   /** Virtualisation active (au-delà de `VIRTUAL_MIN` jeux) ; sinon `null` : tout est rendu. */
@@ -36,6 +36,7 @@ const near = (a: number, b: number) => Math.abs(a - b) < 0.5;
  */
 export function useVirtualRows(ref: RefObject<HTMLElement | null>, o: Options): Segment[] | null {
   const [range, setRange] = useState<[number, number]>([0, 0]);
+  const shown = useRef(range);
   const [size, setSize] = useState(0);
   const [gap, setGap] = useState(0);
   const [extraSize, setExtraSize] = useState(0);
@@ -60,10 +61,14 @@ export function useVirtualRows(ref: RefObject<HTMLElement | null>, o: Options): 
     if (!el || !o.enabled) return;
     const top = el.scrollTop - origin.current;
     const view = el.clientHeight;
-    const next = rowsBetween(rows, top - view, top + 2 * view);
-    const apply = () => setRange((r) => (r[0] === next[0] && r[1] === next[1] ? r : next));
-    if (sync) flushSync(apply);
-    else apply();
+    const next = nextRange(rows, shown.current, top, view);
+    if (next[0] === shown.current[0] && next[1] === shown.current[1]) return;
+    const before = shown.current;
+    shown.current = next;
+    if (!sync) return setRange(next);
+    const [first, last] = rowsBetween(rows, top, top + view);
+    if (before[0] <= first && before[1] >= last) startTransition(() => setRange(next));
+    else flushSync(() => setRange(next));
   }, []);
 
   /** Relit les hauteurs et la position de la rangée 0, puis les rangées à rendre. */

@@ -24,6 +24,7 @@ mod hoyoplay;
 mod humble;
 mod indiegala;
 pub(crate) mod itch;
+pub mod kept;
 mod kvbin;
 mod legacy;
 pub mod lnk;
@@ -252,7 +253,7 @@ fn count<S: serde::Serializer>(builds: &[versions::Build], s: S) -> Result<S::Ok
     s.serialize_u64(builds.len() as u64)
 }
 
-#[derive(Clone, Copy, Debug, Serialize, PartialEq, Eq)]
+#[derive(Clone, Copy, Debug, Serialize, Deserialize, PartialEq, Eq)]
 #[serde(rename_all = "lowercase")]
 pub enum PlaytimeSource {
     /// Chiffre lu dans les fichiers du launcher.
@@ -264,7 +265,7 @@ pub enum PlaytimeSource {
 /// État de l'installation chez le launcher. Le jeu reste lançable dans tous les cas :
 /// le launcher termine lui-même la mise à jour ou la réparation au lancement.
 /// Sérialisé `{ "kind": "updating", "progress": 42 }`, progression en % si connue.
-#[derive(Clone, Copy, Debug, Default, Serialize, PartialEq, Eq)]
+#[derive(Clone, Copy, Debug, Default, Serialize, Deserialize, PartialEq, Eq)]
 #[serde(tag = "kind", rename_all = "snake_case")]
 pub enum InstallState {
     #[default]
@@ -283,7 +284,7 @@ pub enum InstallState {
 
 /// Boutique d'où viennent les succès d'un jeu (fiche, vitrine, journal : chaque succès dit sa
 /// boutique). Steam : cache local du client ; GOG : compte GOG connecté (`gog_achievements.rs`).
-#[derive(Clone, Copy, Debug, Default, Serialize, PartialEq, Eq)]
+#[derive(Clone, Copy, Debug, Default, Serialize, Deserialize, PartialEq, Eq)]
 #[serde(rename_all = "lowercase")]
 pub enum AchievementStore {
     #[default]
@@ -511,6 +512,7 @@ pub struct ScanResult {
     /// Premier affichage du démarrage : sources lentes (EA, Battle.net, « Autres ») encore en
     /// lecture, absentes de `games` et de `sources`. Le complément arrive par `library-changed`.
     pub partial: bool,
+    pub remembered: bool,
     pub waiting: bool,
 }
 
@@ -523,7 +525,7 @@ pub struct ScanStep {
 pub type OnStep<'a> = &'a dyn Fn(ScanStep);
 
 pub fn nothing_read() -> ScanResult {
-    ScanResult { games: Vec::new(), sources: Vec::new(), partial: false, waiting: true }
+    ScanResult { games: Vec::new(), sources: Vec::new(), partial: false, remembered: false, waiting: true }
 }
 
 /// `Ok(None)` : launcher absent. `Ok(Some(..))` : launcher présent, liste (éventuellement vide).
@@ -664,7 +666,7 @@ pub fn scan_fast(disabled: &[Platform], step: OnStep) -> (ScanResult, Pending) {
     let (mut games, sources) = combine(reads.clone(), disabled);
     games.iter_mut().for_each(add_icon);
     games.sort_by_key(|g| g.title.to_lowercase());
-    (ScanResult { games, sources, partial: true, waiting: false }, Pending { reads, disabled: disabled.to_vec() })
+    (ScanResult { games, sources, partial: true, remembered: false, waiting: false }, Pending { reads, disabled: disabled.to_vec() })
 }
 
 /// Lectures des sources rapides, en attendant les sources lentes.
@@ -692,7 +694,7 @@ fn complete(mut games: Vec<Game>, reports: Vec<SourceReport>) -> ScanResult {
     }
     games.iter_mut().for_each(add_icon);
     games.sort_by_key(|g| g.title.to_lowercase());
-    ScanResult { games, sources: reports, partial: false, waiting: false }
+    ScanResult { games, sources: reports, partial: false, remembered: false, waiting: false }
 }
 
 /// Lecture brute d'une source, avant l'écart des dossiers déjà vus.

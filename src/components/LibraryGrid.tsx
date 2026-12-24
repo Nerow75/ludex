@@ -33,6 +33,7 @@ interface Props {
   games: Game[];
   size: CoverSize;
   selectedId: string | null;
+  ambient: string | null;
   meta: (game: Game) => string;
   /** Jeux dont une session est en cours. */
   playing: ReadonlySet<string>;
@@ -48,7 +49,7 @@ interface Props {
  * les rangées proches de l'écran et celle du jeu choisi sont rendues (`useVirtualRows`), les autres
  * remplacées par des cales `.vgap` : les colonnes calculées ici doivent donc rester celles du CSS.
  */
-export function LibraryGrid({ games, size, selectedId, meta, playing, onSelect, onPlay, onFavorite, onMenu, oneLauncher }: Props) {
+export function LibraryGrid({ games, size, selectedId, ambient, meta, playing, onSelect, onPlay, onFavorite, onMenu, oneLauncher }: Props) {
   const { ref, width, cols } = useColumns(CARD_MIN[size]);
   const index = games.findIndex((g) => g.id === selectedId);
   const selRow = index < 0 ? -1 : Math.floor(index / cols);
@@ -64,7 +65,7 @@ export function LibraryGrid({ games, size, selectedId, meta, playing, onSelect, 
   });
 
   const card = (g: Game) => (
-    <GameCard key={cardKey(g)} game={g} selected={g.id === selectedId} meta={meta(g)} playing={playing.has(g.id)} onSelect={onSelect} onPlay={onPlay} onFavorite={onFavorite} onMenu={onMenu} oneLauncher={oneLauncher} />
+    <GameCard key={cardKey(g)} game={g} selected={g.id === selectedId} ambient={g.id === selectedId ? ambient : null} meta={meta(g)} playing={playing.has(g.id)} onSelect={onSelect} onPlay={onPlay} onFavorite={onFavorite} onMenu={onMenu} oneLauncher={oneLauncher} />
   );
 
   let content: ReactNode;

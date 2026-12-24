@@ -4,7 +4,7 @@ import { awaitingGames, libraryToast, nextScan, splitSources, welcomeReady } fro
 import type { ScanResult, SourceReport } from "./api";
 import { jeu } from "../test/jeu";
 
-const scan = (partial: boolean, games = [jeu()]): ScanResult => ({ games, sources: [], partial });
+const scan = (partial: boolean, games = [jeu()]): ScanResult => ({ games, sources: [], partial, remembered: false });
 const changement = (added: string[], removed: string[], complement = false) => ({ added, removed, scan: scan(false), complement });
 
 describe("nextScan", () => {

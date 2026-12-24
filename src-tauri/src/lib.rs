@@ -1479,11 +1479,27 @@ fn tell_step(app: &tauri::AppHandle) -> impl Fn(library::ScanStep) {
     move |step| drop(app.emit_to(MAIN_WINDOW, SCAN_STEP_EVENT, step))
 }
 
+static STARTED: OnceLock<Instant> = OnceLock::new();
+
+fn log_first_games(scan: &ScanResult) {
+    let ms = STARTED.get().map_or(0, |t| t.elapsed().as_millis());
+    log::info!("Premiers jeux prêts en {ms} ms : {} jeux, {}", scan.games.len(), if scan.remembered { "liste retenue" } else { "sources rapides" });
+}
+
+fn keep_library(state: &AppState, result: &ScanResult) {
+    if let Err(e) = library::kept::save(&state.data_dir, result) {
+        log::warn!("Bibliothèque non retenue pour le prochain démarrage : {e}");
+    }
+}
+
 fn rescan_telling(app: &tauri::AppHandle, state: &AppState, scanning: MutexGuard<'_, ()>, step: library::OnStep) -> Result<(ScanResult, watch::Changes), String> {
     // Launchers désactivés dans les Paramètres : lus, mais leurs jeux écartés.
     let disabled = settings_for_scan(state)?;
     let waiting = welcome::scan_waiting(app);
     let mut result = if waiting { library::nothing_read() } else { library::scan_except(&disabled, step) };
+    if !waiting {
+        keep_library(state, &result);
+    }
     let changes = store(state, &mut result)?;
     if !waiting {
         *lock(&state.last_scan)? = Some(Instant::now());
@@ -1513,11 +1529,20 @@ fn settings_for_scan(state: &AppState) -> Result<Vec<library::Platform>, String>
 fn progressive_scan(app: &tauri::AppHandle, state: &AppState, scanning: MutexGuard<'_, ()>, shown: impl FnOnce(ScanResult)) -> Result<(), String> {
     let disabled = settings_for_scan(state)?;
     let step = tell_step(app);
-    let (mut first, pending) = library::scan_fast(&disabled, &step);
-    // Dans l'état aussi : un jeu déjà affiché peut être lancé ou ouvert pendant la suite.
-    store(state, &mut first)?;
-    shown(first);
-    let mut result = library::finish(pending, &step);
+    let mut result = if let Some(mut first) = library::kept::load(&state.data_dir, &disabled) {
+        store(state, &mut first)?;
+        log_first_games(&first);
+        shown(first);
+        library::scan_except(&disabled, &step)
+    } else {
+        let (mut first, pending) = library::scan_fast(&disabled, &step);
+        // Dans l'état aussi : un jeu déjà affiché peut être lancé ou ouvert pendant la suite.
+        store(state, &mut first)?;
+        log_first_games(&first);
+        shown(first);
+        library::finish(pending, &step)
+    };
+    keep_library(state, &result);
     let changes = store(state, &mut result)?;
     *lock(&state.last_scan)? = Some(Instant::now());
     drop(scanning);
@@ -3088,6 +3113,7 @@ async fn show_screenshot(app: tauri::AppHandle, id: Option<String>, key: String)
 
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
+    STARTED.get_or_init(Instant::now);
     // Journal d'erreurs et paniques avant tout le reste : dossier de données de cet identifiant
     // (`%APPDATA%\com.ludex.app`), le même que `app_data_dir`.
     let context = tauri::generate_context!();

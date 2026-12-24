@@ -55,8 +55,28 @@ function readImage<T>(url: string, read: (img: HTMLImageElement) => T | null): P
   });
 }
 
+export const ambientStyle = (color: string | null) => (color ? { ["--lx-ambient" as string]: color } : undefined);
+
+export const AMBIENT_DELAY_MS = 140;
+const AMBIENT_KEPT = 500;
+const ambients = new Map<string, string>();
+
+export const knownAmbient = (url: string): string | null => ambients.get(url) ?? null;
+
+export function keepAmbient(url: string, color: string) {
+  ambients.delete(url);
+  ambients.set(url, color);
+  if (ambients.size > AMBIENT_KEPT) ambients.delete(ambients.keys().next().value!);
+}
+
 export function ambientFromImage(url: string): Promise<string | null> {
-  return readImage(url, dominant);
+  const known = knownAmbient(url);
+  if (known) return Promise.resolve(known);
+  return readImage(url, (img) => {
+    const color = dominant(img);
+    if (color) keepAmbient(url, color);
+    return color;
+  });
 }
 
 export type LogoTone = "dark" | "light" | "mixed";

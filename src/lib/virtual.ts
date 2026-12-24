@@ -56,6 +56,14 @@ export function rowsBetween(rows: Rows, top: number, bottom: number): [number, n
   return [first, Math.max(first, rowAt(rows, bottom))];
 }
 
+export function nextRange(rows: Rows, current: [number, number], top: number, view: number): [number, number] {
+  const wanted = rowsBetween(rows, top - view, top + 2 * view);
+  const needed = rowsBetween(rows, top - view / 2, top + 1.5 * view);
+  const covers = current[0] <= needed[0] && current[1] >= needed[1];
+  const spare = wanted[1] - wanted[0] - (needed[1] - needed[0]);
+  return covers && current[0] >= wanted[0] - spare && current[1] <= wanted[1] + spare ? current : wanted;
+}
+
 /** Morceau à rendre : des rangées (bornes comprises) ou une cale de cette hauteur. */
 export type Segment = { kind: "rows"; first: number; last: number } | { kind: "space"; size: number };
 

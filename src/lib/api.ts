@@ -208,6 +208,7 @@ export interface ScanResult {
   /** Premier affichage du démarrage : EA, Battle.net et « Autres » encore en lecture (absents de
    * `games` et `sources`), complément annoncé par `library-changed`. */
   partial: boolean;
+  remembered: boolean;
   waiting?: boolean;
 }
 

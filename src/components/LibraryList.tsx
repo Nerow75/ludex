@@ -7,6 +7,7 @@ import { virtualDisabled } from "../lib/fake";
 import { achievementPercent, SORT_LABEL, storyMinutes, type Sort } from "../lib/library";
 import { formatScore, scoreOf } from "../lib/review";
 import { VIRTUAL_MIN } from "../lib/virtual";
+import { ambientStyle } from "../lib/color";
 import { rowLabel } from "../lib/a11y";
 import { Cover } from "./Cover";
 import { MenuButton } from "./CoverActions";
@@ -41,6 +42,7 @@ const Missing = () => <span className="lrow__none" aria-hidden="true">·</span>;
 interface Props {
   games: Game[];
   selectedId: string | null;
+  ambient: string | null;
   sort: Sort;
   playing: ReadonlySet<string>;
   onSort: (sort: Sort) => void;
@@ -57,7 +59,7 @@ const ROW_H = 50;
  * Au-delà de `VIRTUAL_MIN` jeux, seules les lignes proches de l'écran et celle du jeu choisi sont
  * rendues (`useVirtualRows`), les autres remplacées par des cales `.vgap`.
  */
-export function LibraryList({ games, selectedId, sort, playing, onSort, onSelect, onPlay, onMenu }: Props) {
+export function LibraryList({ games, selectedId, ambient, sort, playing, onSort, onSelect, onPlay, onMenu }: Props) {
   const ref = useRef<HTMLDivElement>(null);
   const index = games.findIndex((g) => g.id === selectedId);
   const segments = useVirtualRows(ref, {
@@ -69,7 +71,7 @@ export function LibraryList({ games, selectedId, sort, playing, onSort, onSelect
     item: ":scope > .lrow",
   });
   const row = (g: Game) => (
-    <ListRow key={cardKey(g)} game={g} selected={g.id === selectedId} playing={playing.has(g.id)} onSelect={onSelect} onPlay={onPlay} onMenu={onMenu} />
+    <ListRow key={cardKey(g)} game={g} selected={g.id === selectedId} ambient={g.id === selectedId ? ambient : null} playing={playing.has(g.id)} onSelect={onSelect} onPlay={onPlay} onMenu={onMenu} />
   );
   return (
     <div className="lib-list" ref={ref}>
@@ -106,13 +108,14 @@ export function LibraryList({ games, selectedId, sort, playing, onSort, onSelect
 interface RowProps {
   game: Game;
   selected: boolean;
+  ambient: string | null;
   playing: boolean;
   onSelect: (game: Game) => void;
   onPlay: (game: Game) => void;
   onMenu: (game: Game, from: HTMLElement) => void;
 }
 
-const ListRow = memo(function ListRow({ game, selected, playing, onSelect, onPlay, onMenu }: RowProps) {
+const ListRow = memo(function ListRow({ game, selected, ambient, playing, onSelect, onPlay, onMenu }: RowProps) {
   useLang();
   const list = t.library.list;
   const genres = game.details?.genres.map(genreLabel).join(", ");
@@ -123,7 +126,7 @@ const ListRow = memo(function ListRow({ game, selected, playing, onSelect, onPla
   const story = storyMinutes(game);
   const score = scoreOf(game);
   return (
-    <div className={`lrow ${selected ? "is-sel" : ""}`} data-game={game.id}>
+    <div className={`lrow ${selected ? "is-sel" : ""}`} style={ambientStyle(ambient)} data-game={game.id}>
       <button
         type="button"
         className="lrow__hit"

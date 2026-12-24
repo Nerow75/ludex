@@ -21,11 +21,11 @@ const PER_ROW = 10;
 const PILE_ROW = 12;
 const ITEM_WIDTH = 148;
 
-export function HomeView({ games, partial, playing, openGame, openMenu, play, showMood }: SectionContext) {
+export function HomeView({ games, partial, remembered, playing, openGame, openMenu, play, showMood }: SectionContext) {
   const home = t.library.home;
   const installed = useInstallDates(games);
   const pile = useMemo(() => pileGames(games, installed), [games, installed]);
-  const { tonight, settled } = useTonight(games, playing, pile, partial);
+  const { tonight, settled } = useTonight(games, playing, pile, partial, remembered);
   const tonightId = tonight?.game.id;
   const resume = useMemo(() => recentGames(games, 5).filter((g) => g.id !== tonightId).slice(0, 4), [games, tonightId]);
   const root = useRef<HTMLDivElement>(null);
@@ -89,12 +89,12 @@ function useFitting(root: RefObject<HTMLElement | null>): number {
   return fitting;
 }
 
-function useTonight(games: Game[], playing: ReadonlySet<string>, pile: Game[], partial: boolean) {
+function useTonight(games: Game[], playing: ReadonlySet<string>, pile: Game[], partial: boolean, remembered: boolean) {
   const [waited, setWaited] = useState(() => performance.now() >= TONIGHT_WAIT_MS);
   const [kept, setKept] = useState<Tonight | null>(null);
   const pick = useMemo(() => pickTonight(games, playing, pile), [games, playing, pile]);
   const tonight = useMemo(() => keepTonight(pick, kept, games), [pick, kept, games]);
-  const settled = tonightSettled(tonight, partial, waited);
+  const settled = tonightSettled(tonight, partial && !remembered, waited);
 
   useEffect(() => {
     if (!partial || waited) return;
@@ -244,7 +244,6 @@ function useShelfMoves(count: number) {
       const end = el.scrollLeft + el.clientWidth >= el.scrollWidth - 1;
       setEdges((e) => (e.start === start && e.end === end ? e : { start, end }));
     };
-    read();
     el.addEventListener("scroll", read, { passive: true });
     const ro = new ResizeObserver(read);
     ro.observe(el);

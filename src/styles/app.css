@@ -655,7 +655,7 @@ kbd {
 }
 .shelf__item { position: relative; min-width: 0; }
 .shelf__over { position: absolute; inset: 0 0 auto; aspect-ratio: 2 / 3; pointer-events: none; }
-.shelf__item:is(:hover, :has(.shelf__hit:focus-visible)) .card__over { opacity: 1; }
+.shelf__item:is(:hover, :has(.shelf__hit:focus-visible)) .card__over { opacity: 1; visibility: visible; }
 .shelf__item:hover .card__over button { pointer-events: auto; }
 .shelf__hit {
   display: flex; flex-direction: column; gap: var(--lx-space-1); width: 100%; padding: 0; border: 0; border-radius: var(--lx-radius-s);
@@ -725,9 +725,9 @@ kbd {
 .card__star {
   position: absolute; z-index: 2; left: var(--lx-space-2); top: var(--lx-space-2); width: var(--lx-control-s); height: var(--lx-control-s); border: 0; border-radius: var(--lx-radius-full);
   display: grid; place-items: center; background: var(--lx-art-badge); color: var(--lx-on-art);
-  opacity: 0; transition: opacity var(--lx-dur-2) var(--lx-ease), background-color var(--lx-dur-2) var(--lx-ease);
+  opacity: 0; visibility: hidden; transition: opacity var(--lx-dur-2) var(--lx-ease), visibility var(--lx-dur-2), background-color var(--lx-dur-2) var(--lx-ease);
 }
-.card:hover .card__star, .card.is-sel .card__star, .card__star.is-on { opacity: 1; }
+.card:hover .card__star, .card.is-sel .card__star, .card__star.is-on { opacity: 1; visibility: visible; }
 .card__star:hover { background: color-mix(in srgb, var(--lx-art-badge) 70%, var(--lx-on-art)); }
 .card__star:active { transform: scale(.94); }
 /* Logo de launcher à côté d'un texte (filtres, fiche, liste, réglages). */
@@ -755,9 +755,9 @@ kbd {
   position: absolute; z-index: 1; inset: auto 0 0; padding: var(--lx-space-12) var(--lx-space-2) var(--lx-space-2); border-radius: 0 0 var(--lx-radius-s) var(--lx-radius-s);
   display: flex; flex-direction: column; gap: var(--lx-space-2); pointer-events: none;
   background: linear-gradient(to top, color-mix(in srgb, var(--lx-art-deep) 94%, transparent) 60%, transparent);
-  opacity: 0; transition: opacity var(--lx-dur-2) var(--lx-ease);
+  opacity: 0; visibility: hidden; transition: opacity var(--lx-dur-2) var(--lx-ease), visibility var(--lx-dur-2);
 }
-.card__art:hover .card__over, .card__art:has(.card__hit:focus-visible) .card__over { opacity: 1; }
+.card__art:hover .card__over, .card__art:has(.card__hit:focus-visible) .card__over { opacity: 1; visibility: visible; }
 .card__art:hover .card__over button { pointer-events: auto; }
 .card__ach { transition: opacity var(--lx-dur-2) var(--lx-ease); }
 .card__art:has(.card__over):is(:hover, :has(.card__hit:focus-visible)) .card__ach { opacity: 0; }
@@ -830,7 +830,8 @@ kbd {
 .lrow__none { display: inline-block; width: var(--lx-space-2); height: 2px; border-radius: 1px; background: var(--lx-text-3); vertical-align: middle; }
 .lrow .card__play { right: var(--lx-space-2); top: 50%; bottom: auto; width: var(--lx-control-m); height: var(--lx-control-m); margin-top: calc(var(--lx-control-m) / -2); box-shadow: none; }
 .lrow .card__menu { right: calc(var(--lx-space-2) + var(--lx-control-m)); top: 50%; margin-top: calc(var(--lx-control-m) / -2); }
-.lrow:is(:hover, .is-sel) :is(.card__play, .card__menu) { opacity: 1; transform: none; }
+.lrow :is(.card__play, .card__menu) { visibility: hidden; }
+.lrow:is(:hover, .is-sel) :is(.card__play, .card__menu) { opacity: 1; visibility: visible; transform: none; }
 /* Une requête @container vise les descendants du conteneur : le gabarit réduit va donc sur l'en-tête et les lignes. */
 @container (max-width: 1240px) {
   .lib-list :is(.lhead, .lrow__hit) { --lcols: 32px minmax(200px, 1fr) 112px 72px 96px 136px 88px 80px 80px; }

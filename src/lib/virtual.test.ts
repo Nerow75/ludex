@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { plan, revealScroll, rowAt, rowEnd, rowsBetween, rowTop, totalHeight, type Rows, type Segment } from "./virtual";
+import { nextRange, plan, revealScroll, rowAt, rowEnd, rowsBetween, rowTop, totalHeight, type Rows, type Segment } from "./virtual";
 
 // Grille : rangées de 250 px séparées de 24 px (pas de 274 px).
 const grille: Rows = { count: 100, size: 250, gap: 24, extra: null };
@@ -182,5 +182,34 @@ describe("revealScroll", () => {
   });
   it("ne descend jamais sous zéro", () => {
     expect(revealScroll(400, 4, 300, view, 16, 56)).toBe(0);
+  });
+});
+
+describe("nextRange", () => {
+  const pas = 274;
+  const vue = 840;
+
+  it("ne change rien tant qu'il reste une demi-hauteur d'écran d'avance", () => {
+    const depart = nextRange(grille, [0, 0], 20 * pas, vue);
+    expect(nextRange(grille, depart, 20 * pas + 200, vue)).toBe(depart);
+    expect(nextRange(grille, depart, 20 * pas - 200, vue)).toBe(depart);
+  });
+
+  it("couvre toujours l'écran, dans les deux sens et après un saut", () => {
+    let rangees: [number, number] = [0, 0];
+    let changements = 0;
+    for (const y of [...Array.from({ length: 200 }, (_, i) => i * 90), ...Array.from({ length: 200 }, (_, i) => 18000 - i * 90), 25000, 0]) {
+      const suivantes = nextRange(fiche, rangees, y, vue);
+      if (suivantes !== rangees) changements++;
+      rangees = suivantes;
+      const [premiere, derniere] = rowsBetween(fiche, y, y + vue);
+      expect(rangees[0]).toBeLessThanOrEqual(premiere);
+      expect(rangees[1]).toBeGreaterThanOrEqual(derniere);
+    }
+    expect(changements).toBeLessThan(110);
+  });
+
+  it("rend moins de rangées quand trop sont affichées", () => {
+    expect(nextRange(grille, [0, 99], 0, vue)).toEqual(rowsBetween(grille, -vue, 2 * vue));
   });
 });

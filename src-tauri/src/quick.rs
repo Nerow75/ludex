@@ -3,8 +3,11 @@
 //! Entrée lance le jeu, Échap ou un clic ailleurs la cache. Le plugin `global-shortcut` n'est
 //! utilisé que d'ici : le front n'a aucune de ses permissions.
 //!
-//! La fenêtre est créée cachée au démarrage (premier affichage immédiat), sans décorations,
+//! La fenêtre est créée cachée peu après le démarrage (premier affichage immédiat), sans décorations,
 //! toujours au premier plan, absente de la barre des tâches, et cachée dès qu'elle perd le focus.
+
+use std::sync::Mutex;
+use std::time::Duration;
 
 use tauri::webview::Color;
 use tauri::{AppHandle, Emitter, LogicalSize, Manager, PhysicalPosition, Runtime, WebviewUrl, WebviewWindow, WebviewWindowBuilder};
@@ -22,6 +25,8 @@ const WIDTH: f64 = 640.0;
 const HEIGHT: f64 = 448.0;
 /// Hauteur du haut de la fenêtre dans la zone de travail de l'écran : un peu au-dessus du centre.
 const TOP_RATIO: f64 = 0.22;
+const PREPARE_AFTER: Duration = Duration::from_secs(3);
+static CREATING: Mutex<()> = Mutex::new(());
 
 /// Raccourci lu dans les réglages : `None` si vide (désactivé). Refusé sans Ctrl, Alt ni Windows :
 /// une lettre seule ou Maj+lettre capturerait la frappe dans toutes les applis.
@@ -142,9 +147,22 @@ pub fn setup<R: Runtime>(app: &AppHandle<R>, text: &str) {
     if let Err(e) = app.global_shortcut().register(shortcut) {
         return log::warn!("Recherche rapide désactivée : le raccourci « {text} » est peut-être déjà pris par une autre application ({e}).");
     }
-    match create(app) {
-        Ok(window) => crate::rest::hide(&window),
-        Err(e) => log::warn!("Fenêtre de recherche rapide non créée : {e}"),
+    let app = app.clone();
+    std::thread::spawn(move || {
+        std::thread::sleep(PREPARE_AFTER);
+        match ready(&app) {
+            Ok((window, true)) => crate::rest::hide(&window),
+            Ok(_) => {}
+            Err(e) => log::warn!("Fenêtre de recherche rapide non créée : {e}"),
+        }
+    });
+}
+
+fn ready<R: Runtime>(app: &AppHandle<R>) -> tauri::Result<(WebviewWindow<R>, bool)> {
+    let _one_at_a_time = CREATING.lock().unwrap_or_else(|e| e.into_inner());
+    match app.get_webview_window(LABEL) {
+        Some(window) => Ok((window, false)),
+        None => create(app).map(|window| (window, true)),
     }
 }
 
@@ -186,8 +204,8 @@ pub fn toggle<R: Runtime>(app: &AppHandle<R>) {
         // Fenêtre fermée par Windows ou jamais créée : recréée hors du fil principal (une création
         // depuis le fil de la boucle d'événements peut bloquer sous Windows), puis affichée.
         let app = app.clone();
-        std::thread::spawn(move || match create(&app) {
-            Ok(window) => show(&app, &window),
+        std::thread::spawn(move || match ready(&app) {
+            Ok((window, _)) => show(&app, &window),
             Err(e) => log::warn!("Fenêtre de recherche rapide non créée : {e}"),
         });
         return;

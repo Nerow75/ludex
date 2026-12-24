@@ -2,6 +2,7 @@ import { memo } from "react";
 import type { Game } from "../lib/api";
 import { installBadge } from "../lib/format";
 import { achievementPercent } from "../lib/library";
+import { ambientStyle } from "../lib/color";
 import { cardLabel } from "../lib/a11y";
 import { t, useLang } from "../lib/i18n";
 import { platformsLabel, platformsOf } from "../lib/versions";
@@ -13,6 +14,7 @@ import { StarIcon, TrophyIcon } from "./Icons";
 interface Props {
   game: Game;
   selected: boolean;
+  ambient: string | null;
   /** Information contextuelle sous le titre (dernière session, taille…). */
   meta: string;
   /** Une session suivie par Ludex est en cours : remplace l'information sous le titre. */
@@ -25,14 +27,14 @@ interface Props {
   oneLauncher: boolean;
 }
 
-export const GameCard = memo(function GameCard({ game, selected, meta, playing, onSelect, onPlay, onFavorite, onMenu, oneLauncher }: Props) {
+export const GameCard = memo(function GameCard({ game, selected, ambient, meta, playing, onSelect, onPlay, onFavorite, onMenu, oneLauncher }: Props) {
   useLang();
   const card = t.library.card;
   const badge = installBadge(game.installState);
   const percent = achievementPercent(game);
   const platforms = platformsOf(game);
   return (
-    <div className={`card ${selected ? "is-sel" : ""}`} data-game={game.id}>
+    <div className={`card ${selected ? "is-sel" : ""}`} style={ambientStyle(ambient)} data-game={game.id}>
       <div className="card__art">
         <button
           type="button"

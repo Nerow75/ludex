@@ -95,7 +95,7 @@ import { newsToast } from "./lib/news";
 import { saleToast } from "./lib/wishlist";
 import { freeToast } from "./lib/freeGames";
 import { giftToast } from "./lib/giveaways";
-import { ambientFromImage, titleColor } from "./lib/color";
+import { AMBIENT_DELAY_MS, ambientFromImage, knownAmbient, titleColor } from "./lib/color";
 import { useGamepad, type PadAction } from "./lib/gamepad";
 import { COUCH_KEY, COUCH_VALUES, couchPadAction, type CouchAction } from "./lib/couch";
 import {
@@ -605,14 +605,15 @@ export default function App() {
   // Couleur ambiante : teinte de la jaquette, sinon couleur dérivée du titre.
   useEffect(() => {
     if (!selected) return;
-    let alive = true;
-    setAmbient(titleColor(selected.title));
     const image = selected.coverUrl ?? selected.iconUrl;
-    if (image) {
-      ambientFromImage(image).then((c) => alive && c && setAmbient(c));
-    }
+    const known = image ? knownAmbient(image) : null;
+    setAmbient(known ?? titleColor(selected.title));
+    if (!image || known) return;
+    let alive = true;
+    const timer = window.setTimeout(() => ambientFromImage(image).then((c) => alive && c && setAmbient(c)), AMBIENT_DELAY_MS);
     return () => {
       alive = false;
+      window.clearTimeout(timer);
     };
   }, [selected?.id, selected?.coverUrl]);
 
@@ -1716,7 +1717,7 @@ export default function App() {
   }, []);
 
   const emptyLibrary = scan !== null && games.every((g) => g.isTool);
-  const showIdeas = inSearch && !query && !draft && scan !== null && !scan.partial && !emptyLibrary;
+  const showIdeas = inSearch && !query && !draft && scan !== null && (!scan.partial || scan.remembered) && !emptyLibrary;
   const ideas = useMemo(() => (showIdeas ? searchIdeas(cards, 4) : null), [showIdeas, cards]);
   const ideaCount = ideas ? ideas.suggestions.length + ideas.phrases.length : 0;
   const changeQuery = (next: string) => {
@@ -1955,7 +1956,7 @@ export default function App() {
   const launchedCard = launching ? cardOf(launching.id) : null;
   const launched = launchedCard && ficheOf(launchedCard);
   const journalGame = cardOf(journalGameId);
-  const sectionContext: SectionContext = { shopQuery, games, cards, partial: !!scan?.partial, playing: cardPlaying, openGame, openMenu: menuFromButton, play, showTag, showMood, showGenre, setStatus: changeStatus, journalGame, showWholeJournal: () => setJournalGameId(null), showUndo, notify: (notice) => showToast(notice, notice.error ? 6000 : 3600), openSettings: () => { rememberSettingsPage("accounts"); goTo(SETTINGS_ID); } };
+  const sectionContext: SectionContext = { shopQuery, games, cards, partial: !!scan?.partial, remembered: !!scan?.remembered, playing: cardPlaying, openGame, openMenu: menuFromButton, play, showTag, showMood, showGenre, setStatus: changeStatus, journalGame, showWholeJournal: () => setJournalGameId(null), showUndo, notify: (notice) => showToast(notice, notice.error ? 6000 : 3600), openSettings: () => { rememberSettingsPage("accounts"); goTo(SETTINGS_ID); } };
   const changeStatusFilter = (f: StatusFilter) => {
     setStatusFilter(f);
     setFiche(null);
@@ -2088,7 +2089,6 @@ export default function App() {
   return (
     <div
       className={`app ${collapsed ? "is-side-collapsed" : ""} ${showCouch ? "is-couch" : ""} ${ficheGame ? "has-fiche" : ""}`}
-      style={ambient ? ({ ["--lx-ambient" as string]: ambient } as React.CSSProperties) : undefined}
     >
       <Sidebar
         sections={sections}
@@ -2386,6 +2386,7 @@ export default function App() {
               <LibraryList
                 games={results}
                 selectedId={selected?.id ?? null}
+                ambient={ambient}
                 sort={sort}
                 playing={cardPlaying}
                 onSort={changeSort}
@@ -2398,6 +2399,7 @@ export default function App() {
                 games={results}
                 size={coverSize}
                 selectedId={selected?.id ?? null}
+                ambient={ambient}
                 meta={meta}
                 playing={cardPlaying}
                 onSelect={openGame}

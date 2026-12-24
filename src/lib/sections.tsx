@@ -28,6 +28,7 @@ export interface SectionContext {
   cards: Game[];
   /** Premier affichage du démarrage : EA, Battle.net et « Autres » encore en lecture. */
   partial: boolean;
+  remembered: boolean;
   /** Jeux dont une session est en cours. */
   playing: ReadonlySet<string>;
   /** Ouvre la fiche d'un jeu dans « Tous les jeux ». */
