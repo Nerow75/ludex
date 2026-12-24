@@ -2,20 +2,43 @@ name: Démarrage
 
 on:
   workflow_dispatch:
-  push:
-    branches: [claude/project-thread-zxh0cs]
-    paths: [.github/workflows/demarrage.yml, scripts/impact/demarrage.mjs]
 
 permissions:
   contents: read
-  actions: read
 
 concurrency:
   group: demarrage-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
+  build:
+    runs-on: windows-latest
+    strategy:
+      matrix:
+        include:
+          - { nom: avant, ref: main }
+          - { nom: apres, ref: "" }
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ matrix.ref }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+          cache: npm
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: "./src-tauri -> target"
+      - run: npm ci
+      - run: npx tauri build --no-bundle
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ludex-${{ matrix.nom }}
+          path: src-tauri/target/release/ludex.exe
+
   mesure:
+    needs: build
     runs-on: windows-latest
     timeout-minutes: 30
     steps:
@@ -26,8 +49,6 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           path: essai
-          run-id: 51623258409
-          github-token: ${{ github.token }}
       - name: Bibliothèque d'essai
         shell: pwsh
         run: |
