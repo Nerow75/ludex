@@ -1,6 +1,6 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import type { Game } from "../lib/api";
-import { titleColor } from "../lib/color";
+import { knownLogoTone, readLogoTone, titleColor } from "../lib/color";
 import { cleanTitle } from "../lib/format";
 
 /** Visuel large du jeu (library_hero), sinon dégradé teinté par le titre. */
@@ -18,10 +18,21 @@ export function Art({ game, className = "" }: { game: Game; className?: string }
 export function Logo({ game, className = "" }: { game: Game; className?: string }) {
   const [failed, setFailed] = useState<string | null>(null);
   const show = game.logoUrl && failed !== game.logoUrl;
+  const url = game.logoUrl;
+  const [, setRead] = useState<string | null>(null);
+  const tone = knownLogoTone(url);
+  useEffect(() => {
+    if (!url || tone) return;
+    let alive = true;
+    readLogoTone(url).then(() => alive && setRead(url));
+    return () => {
+      alive = false;
+    };
+  }, [url, tone]);
   return (
     <div className={`game-logo ${className}`}>
       {show ? (
-        <img key={game.id} src={game.logoUrl!} alt={game.title} draggable={false} onError={() => setFailed(game.logoUrl)} />
+        <img key={game.id} src={game.logoUrl!} data-tone={tone ?? "unread"} alt={game.title} draggable={false} onError={() => setFailed(game.logoUrl)} />
       ) : (
         <span className="game-logo__text">{cleanTitle(game.title)}</span>
       )}

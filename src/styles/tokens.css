@@ -127,6 +127,9 @@
   --lx-elev-2: 0 20px 40px -10px color-mix(in srgb, var(--lx-shadow) 60%, transparent);
   --lx-elev-3: 0 24px 80px color-mix(in srgb, var(--lx-shadow) 60%, transparent);
   --lx-art-drop: drop-shadow(0 6px 24px color-mix(in srgb, var(--lx-shadow) 50%, transparent));
+  --lx-logo-flip: invert(1) hue-rotate(180deg);
+  --lx-logo-dark: var(--lx-logo-flip);
+  --lx-logo-light: var(--lx-art-drop);
   --lx-art-glow: 0 4px 30px color-mix(in srgb, var(--lx-shadow) 50%, transparent);
 
   --lx-opacity-disabled: 0.5;
@@ -166,6 +169,8 @@
   --lx-danger: #C21F1F;
   --lx-focus: var(--lx-accent-text);
   --lx-overlay: rgba(255, 255, 255, 0.6);
+  --lx-logo-dark: none;
+  --lx-logo-light: var(--lx-logo-flip);
   color-scheme: light;
 }
 
@@ -410,6 +415,8 @@
   --lx-elev-1: 0 2px 8px color-mix(in srgb, var(--lx-shadow) 12%, transparent);
   --lx-elev-2: 0 12px 32px -8px color-mix(in srgb, var(--lx-shadow) 22%, transparent);
   --lx-elev-3: 0 24px 64px color-mix(in srgb, var(--lx-shadow) 26%, transparent);
+  --lx-logo-dark: none;
+  --lx-logo-light: var(--lx-logo-flip);
   color-scheme: light;
 }
 
@@ -608,6 +615,8 @@
   --lx-elev-1: 0 2px 8px color-mix(in srgb, var(--lx-shadow) 16%, transparent);
   --lx-elev-2: 0 12px 32px -8px color-mix(in srgb, var(--lx-shadow) 30%, transparent);
   --lx-elev-3: 0 24px 64px color-mix(in srgb, var(--lx-shadow) 32%, transparent);
+  --lx-logo-dark: none;
+  --lx-logo-light: var(--lx-logo-flip);
   color-scheme: light;
 }
 
@@ -639,6 +648,8 @@
   --lx-elev-1: 0 2px 8px color-mix(in srgb, var(--lx-shadow) 16%, transparent);
   --lx-elev-2: 0 12px 32px -8px color-mix(in srgb, var(--lx-shadow) 30%, transparent);
   --lx-elev-3: 0 24px 64px color-mix(in srgb, var(--lx-shadow) 32%, transparent);
+  --lx-logo-dark: none;
+  --lx-logo-light: var(--lx-logo-flip);
   color-scheme: light;
 }
 
@@ -673,6 +684,8 @@
   --lx-elev-1: 0 2px 8px color-mix(in srgb, var(--lx-shadow) 16%, transparent);
   --lx-elev-2: 0 12px 32px -8px color-mix(in srgb, var(--lx-shadow) 30%, transparent);
   --lx-elev-3: 0 24px 64px color-mix(in srgb, var(--lx-shadow) 32%, transparent);
+  --lx-logo-dark: none;
+  --lx-logo-light: var(--lx-logo-flip);
   color-scheme: light;
 }
 
@@ -707,5 +720,7 @@
   --lx-elev-1: 0 2px 8px color-mix(in srgb, var(--lx-shadow) 16%, transparent);
   --lx-elev-2: 0 12px 32px -8px color-mix(in srgb, var(--lx-shadow) 30%, transparent);
   --lx-elev-3: 0 24px 64px color-mix(in srgb, var(--lx-shadow) 32%, transparent);
+  --lx-logo-dark: none;
+  --lx-logo-light: var(--lx-logo-flip);
   color-scheme: light;
 }

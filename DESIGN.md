@@ -224,6 +224,7 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 - `--lx-elev-3` (`0 24px 80px`, 60 %) : vitrine partageable, dialogue.
 - `--lx-card-shadow` : ombre des cartes, aucune en Sombre, Clair, OLED et Contraste élevé ; indigo en Crépuscule, halo vert en Phosphore, ombre bleutée en Brume.
 - `--lx-art-drop`, `--lx-art-glow` : logo et titre posés sur une image.
+- `--lx-logo-dark`, `--lx-logo-light` : traitement d'un logo de jeu tout noir ou tout clair selon le fond. Sur un fond de la même teinte, `--lx-logo-flip` inverse la clarté et garde les couleurs. Un logo qui se lit sur les deux fonds n'est jamais touché.
 
 ## Shapes
 
