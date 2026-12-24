@@ -273,15 +273,16 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 
 ### Cartes et jaquettes
 - **Jaquette** (`.card`, `.cover`) : 2:3, rayon s, contour au survol `--lx-border`, au focus `--lx-focus`, sélection `--lx-ambient`. Au repos, rien d'autre qu'une coupe à 100 % ne se pose en bas de l'image : l'avancement se lit sous le titre, avec un petit trophée. Au survol ou au focus (`.card__over`), un fondu `--lx-art-deep` porte deux lignes de texte, Jouer (`--lx-on-art`, texte `--lx-art-deep`, dans tous les thèmes : l'image, pas le thème, décide du contraste) et « ⋯ », qui ouvre le menu du clic droit.
-- **Carte** (`.disk`, `.foot`, `.tonight`, `.strip`, `.perf__card`, `.jday`…) : `--lx-surface`, contour `--lx-card-border`, rayon l, ombre `--lx-card-shadow`.
+- **Carte** (`.disk`, `.foot`, `.tonight`, `.strip__side`, `.perf__card`, `.jday`…) : `--lx-surface`, contour `--lx-card-border`, rayon l, ombre `--lx-card-shadow`.
 
 - **Rangée** (`.shelf`) : jaquettes de 132 px qui défilent en largeur, boutons précédent et suivant de 32 px (`.shelf__moves`) à droite du titre quand tout ne tient pas, éteints au bout. Pas de barre de défilement.
 - **Téléchargement** (`.loads__item`) : carte basse, petite jaquette de 40 px, état et débit, barre de 4 px.
 
 ### Fiche
-- **Chiffre** (`.stat`) : tuile `--lx-surface-2` à rayon s, 8 px entre deux ; libellé 12 px, valeur 14 px et précision à côté, barre de 3 px en bas quand il y a un but à atteindre (accent, `--lx-perfect` à 100 % des succès). Un chiffre qui a son onglet est un bouton : fond `--lx-control-hover` et chevron au survol.
+- **Page** (`.sheet`) : l'image du jeu occupe 78 % de la hauteur, bord à bord, et se fond dans `--lx-bg`. Les boutons posés dessus ont un fond `--lx-surface` à 82 %. En défilant, un voile `--lx-bg` passe sous la barre du haut.
+- **Chiffre** (`.stat`) : tuile `--lx-surface` à 88 % et rayon m, 8 px entre deux ; libellé 12 px, valeur 20 px et précision à côté, barre de 3 px en bas quand il y a un but à atteindre (accent, `--lx-perfect` à 100 % des succès). Un chiffre qui a son onglet est un bouton : fond `--lx-control-hover` et chevron au survol.
 - **Onglets** (`.fiche__tab`) : pilules de 36 px sans fond, onglet affiché en `--lx-control-on`. Pas de ligne dessous.
-- Haut : launcher, logo ou titre, une ligne de méta, Jouer. Colonne de droite de 296 px : ce qu'on change souvent (statut, note, collections), courte, puis des volets repliés (`.fold`) pour le reste. Ce qui se lit (durée de vie, avis) va à gauche dans Aperçu, côte à côte (`.fiche__pair`), pour que les deux colonnes finissent à peu près à la même hauteur. Fenêtre de 901 à 1360 px : les onglets prennent toute la largeur, au-dessus des deux colonnes, pour qu'aucun ne soit caché.
+- Haut : launcher, logo ou titre, une ligne de méta, Jouer. Colonne de droite en carte de 340 px (300 px jusqu'à 1360 px) : ce qu'on change souvent (statut, note, collections), courte, puis des volets repliés (`.fold`) pour le reste. Ce qui se lit (durée de vie, avis) va à gauche dans Aperçu, côte à côte (`.fiche__pair`), pour que les deux colonnes finissent à peu près à la même hauteur. Fenêtre de 901 à 1360 px : les onglets prennent toute la largeur, au-dessus des deux colonnes, pour qu'aucun ne soit caché.
 - **Volet** (`.fold__head`) : titre 14 px, chevron qui tourne, 36 px. **Action** (`.strip__tool`) : ligne de 36 px, icône et texte. Une icône sans texte est réservée à la barre du haut et aux gestes connus (favori, fermer).
 
 ### Premier lancement et ajout de jeux

@@ -224,6 +224,8 @@ export default {
     details: "fiche",
     favorite: "favori",
     section: "section",
+    game: "jeu",
+    back: "retour",
     filter: "filtre",
     sort: "tri",
     actions: "actions",

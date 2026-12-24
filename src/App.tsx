@@ -107,7 +107,6 @@ import {
   libraryGenres,
   libraryMoods,
   libraryTags,
-  matchesFacets,
   matchesFilter,
   matchesStatus,
   NO_FACETS,
@@ -140,6 +139,7 @@ import { addToast } from "./lib/addGames";
 import { addPatch, applyPatches, PATCH_WAIT_MS, type Patches } from "./lib/patches";
 import { awaitingGames, libraryToast, nextScan, splitSources, welcomeReady } from "./lib/scan";
 import { ContextMenu } from "./components/ContextMenu";
+import { GamePage } from "./components/GamePage";
 import { ficheNext, GameStrip, type FicheEdit } from "./components/GameStrip";
 import { Sidebar, SIDEBAR_NARROW } from "./components/Sidebar";
 import { OwnedHint } from "./components/OwnedHint";
@@ -245,6 +245,8 @@ const PAD_MENU_KEYS: Partial<Record<PadAction, string>> = {
 };
 
 /** Élément d'un jeu qui reçoit le focus : sa jaquette, sa tuile ou sa ligne. */
+const FICHE_SETTLES_MS = 400;
+
 const focusTarget = (holder: HTMLElement) => holder.querySelector<HTMLElement>("button") ?? holder;
 
 /** Section des Paramètres : hors de la liste (ni Ctrl+chiffre ni LB/RB), ouverte par Ctrl+, ou le bas de la barre. */
@@ -287,8 +289,10 @@ export default function App() {
   const [scanning, setScanning] = useState(false);
   const [scanError, setScanError] = useState<string | null>(null);
   const [selectedId, setSelectedId] = useState<string | null>(null);
-  const [open, setOpen] = useState(false);
-  /** Jeu ouvert depuis ailleurs (`openGame`) : jaquette et fiche à amener à l'écran, avec le focus. */
+  const [fiche, setFiche] = useState<{ id: string; key: number; settled: boolean; leaving: boolean } | null>(null);
+  const ficheCount = useRef(0);
+  const ficheOrigin = useRef<HTMLElement | null>(null);
+  /** Jeu visé par l'index des lettres : jaquette à amener à l'écran, avec le focus. */
   const [reveal, setReveal] = useState<{ id: string; key: number } | null>(null);
   const revealing = useRef(false);
   const [query, setQuery] = useState("");
@@ -462,6 +466,10 @@ export default function App() {
     (query ? results[0] : results.find((g) => hasVersion(g, recent[0]?.id)) ?? results[0]) ??
     null;
 
+  const ficheGame = fiche && cardOf(fiche.id);
+  const ficheRank = ficheGame && !custom ? results.findIndex((g) => hasVersion(g, ficheGame.id)) : -1;
+  const covered = !!ficheGame && !!fiche && fiche.settled && !fiche.leaving;
+
   const showToast = useCallback((next: Toast, ms = 3600) => {
     setToast(next);
     toastLive.current = { toast: next, ms };
@@ -493,7 +501,7 @@ export default function App() {
     setDraft(null); // une collection automatique pas enregistrée s'oublie en changeant de section
     setJournalGameId(null);
     setShopQuery(null);
-    setOpen(false);
+    setFiche(null);
     // Les Paramètres ne sont pas rouverts au lancement suivant.
     if (id !== SETTINGS_ID) remember("section", id);
     scrollRef.current?.scrollTo({ top: 0 });
@@ -515,27 +523,38 @@ export default function App() {
 
   const changeFacets = useCallback((f: Facets) => {
     setFacets(f);
-    setOpen(false);
+    setFiche(null);
     rememberFacets(f);
   }, []);
 
-  /** Ouvre la fiche d'un jeu dans « Tous les jeux », avec un filtre qui le montre. */
+  /** Ouvre la fiche d'un jeu en pleine page, par-dessus l'écran affiché, qui garde sa place dessous. */
   const openGame = useCallback((target: Game) => {
-    const game = live.current.cardOf(target.id) ?? target;
-    goTo("all");
-    setQuery("");
-    setFilter((f) => (game.hidden ? "hidden" : f !== "favorites" && matchesFilter(game, f) ? f : "all"));
-    setFacets((f) => {
-      if (matchesFacets(game, f)) return f;
-      rememberFacets(NO_FACETS);
-      return NO_FACETS;
-    });
-    setStatusFilter((f) => (matchesStatus(game, f) ? f : "any"));
-    setSelectedId(game.id);
-    setOpen(true);
-    revealing.current = true;
-    setReveal((r) => ({ id: game.id, key: (r?.key ?? 0) + 1 }));
-  }, [goTo]);
+    const holder = document.activeElement?.closest<HTMLElement>("[data-game]") ?? null;
+    ficheOrigin.current = holder && scrollRef.current?.contains(holder) ? holder : null;
+    setSelectedId(target.id);
+    setFiche({ id: target.id, key: ++ficheCount.current, settled: false, leaving: false });
+  }, []);
+  const closeFiche = useCallback(() => setFiche((f) => f && { ...f, leaving: true }), []);
+
+  useEffect(() => {
+    if (!fiche || fiche.settled) return;
+    const timer = window.setTimeout(() => setFiche((f) => f && { ...f, settled: true }), FICHE_SETTLES_MS);
+    return () => window.clearTimeout(timer);
+  }, [fiche?.key]);
+
+  const ficheHolder = (game: Game | null): HTMLElement | null => {
+    const box = scrollRef.current;
+    if (!game || !box) return null;
+    const ids = versionsOf(game).map((v) => v.id);
+    const origin = ficheOrigin.current;
+    if (origin?.isConnected && ids.includes(origin.dataset.game ?? "")) return origin;
+    const area = box.getBoundingClientRect();
+    return [...box.querySelectorAll<HTMLElement>("[data-game]")].find((el) => {
+      const r = el.getBoundingClientRect();
+      return ids.includes(el.dataset.game ?? "") && r.height > 0 && r.bottom > area.top && r.top < area.bottom;
+    }) ?? null;
+  };
+  const ficheSource = () => ficheHolder(ficheGame)?.querySelector(".cover, .art") ?? null;
 
   /** Jeux d'un tag ou d'une ambiance (page Tags, fiche) : « Tous les jeux », tous launchers confondus. */
   const showFacets = useCallback((f: Facets) => {
@@ -597,43 +616,31 @@ export default function App() {
     };
   }, [selected?.id, selected?.coverUrl]);
 
-  /**
-   * Défilement qui montre la jaquette (ou la ligne) d'un jeu et la fiche dépliée dessous (`revealScroll`) ;
-   * `null` si la jaquette n'est pas rendue. `ready` : la fiche est là.
-   */
-  const blockScroll = (box: HTMLElement, id: string) => {
+  /** Défilement qui montre la jaquette (ou la ligne) d'un jeu (`revealScroll`) ; `null` si elle n'est pas rendue. */
+  const cardScroll = (box: HTMLElement, id: string) => {
     const item = box.querySelector<HTMLElement>(`[data-game="${CSS.escape(id)}"]`);
     if (!item) return null;
-    const strip = box.querySelector<HTMLElement>(":scope .strip");
     const origin = box.getBoundingClientRect().top - box.scrollTop;
-    const top = item.getBoundingClientRect().top - origin;
-    const bottom = (strip ?? item).getBoundingClientRect().bottom - origin;
+    const { top, bottom } = item.getBoundingClientRect();
     const pad = getComputedStyle(box);
-    const next = revealScroll(box.scrollTop, top, bottom, box.clientHeight, parseFloat(pad.scrollPaddingTop) || 0, parseFloat(pad.scrollPaddingBottom) || 0);
-    return { item, top, next, ready: !!strip };
+    const next = revealScroll(box.scrollTop, top - origin, bottom - origin, box.clientHeight, parseFloat(pad.scrollPaddingTop) || 0, parseFloat(pad.scrollPaddingBottom) || 0);
+    return { item, top: top - origin, next };
   };
-  const blockScrollRef = useRef(blockScroll);
-  blockScrollRef.current = blockScroll;
 
-  // Garde la jaquette sélectionnée visible, avec sa fiche dépliée dessous : la fiche est souvent plus
-  // haute que l'écran, la viser seule laissait la jaquette au-dessus. Pendant `reveal`, c'est lui qui défile.
+  // Garde la jaquette sélectionnée visible, sans animation sous une fiche ouverte. Pendant `reveal`, c'est lui qui défile.
+  const underFiche = useRef(false);
+  underFiche.current = !!fiche;
   useEffect(() => {
     const box = scrollRef.current;
     if (revealing.current || !box) return;
     // Critères en cours de choix : la grille change à chaque clic, l'éditeur ne doit pas quitter l'écran.
     if (document.activeElement?.closest(".smart")) return;
-    if (open && selected) {
-      const r = blockScrollRef.current(box, selected.id);
-      if (r && Math.abs(r.next - box.scrollTop) > 1) box.scrollTo({ top: r.next, behavior: scrollBehavior() });
-      return;
-    }
-    box.querySelector(".card.is-sel, .lrow.is-sel")?.scrollIntoView({ block: "nearest", behavior: scrollBehavior() });
-  }, [selected?.id, open]);
+    box.querySelector(".card.is-sel, .lrow.is-sel")?.scrollIntoView({ block: "nearest", behavior: underFiche.current ? "auto" : scrollBehavior() });
+  }, [selected?.id]);
 
-  // Jeu ouvert depuis ailleurs (Historique, Vitrine, notification…) : la grille ou la liste vient d'être
-  // rendue, ses colonnes et (virtualisée) ses hauteurs se corrigent sur quelques images. Jaquette et
-  // fiche ramenées à l'écran à chaque image jusqu'à ce que leur place ne bouge plus (sans animation :
-  // le saut peut faire des milliers de pixels), focus sur la jaquette. Arrêté par une touche, un clic
+  // Saut à une lettre : la grille ou la liste (virtualisée) corrige ses hauteurs sur quelques images.
+  // Jaquette ramenée à l'écran à chaque image jusqu'à ce que sa place ne bouge plus (sans animation :
+  // le saut peut faire des milliers de pixels), focus dessus. Arrêté par une touche, un clic
   // ou la molette (l'utilisateur reprend la main).
   useEffect(() => {
     if (!reveal) return;
@@ -655,13 +662,13 @@ export default function App() {
       revealing.current = false;
     };
     const step = () => {
-      const r = blockScrollRef.current(box, reveal.id);
+      const r = cardScroll(box, reveal.id);
       if (r) {
         if (Math.abs(r.next - box.scrollTop) > 1) box.scrollTop = r.next;
         const hit = r.item.querySelector<HTMLElement>(".card__hit, .lrow__hit");
         if (hit && document.activeElement !== hit) hit.focus({ preventScroll: true });
-        // Place stable (fiche comprise) sur trois images de suite : fini.
-        still = r.ready && Math.abs(r.top - last) < 1 ? still + 1 : 0;
+        // Place stable sur trois images de suite : fini.
+        still = Math.abs(r.top - last) < 1 ? still + 1 : 0;
         last = r.top;
       }
       if (still >= 3 || ++count > 60) finish();
@@ -721,7 +728,7 @@ export default function App() {
     const unlisten = onLibraryChanged((e) => {
       // Complément du premier scan : la jaquette choisie par défaut reste la même (le premier jeu
       // de la liste ou le dernier lancé peut changer avec les jeux « Autres »).
-      if (e.complement) setSelectedId((id) => id ?? current.current.id ?? null);
+      if (e.complement) setSelectedId((id) => id ?? current.current ?? null);
       setScan(e.scan);
       setScanError(null);
       loadCollections();
@@ -889,14 +896,8 @@ export default function App() {
     }
   }, [patchGame, showToast]);
 
-  // Cliquer le jeu déjà ouvert replie sa fiche.
-  const current = useRef({ id: selected?.id, open });
-  current.current = { id: selected?.id, open };
-  const select = useCallback((game: Game) => {
-    const { id, open } = current.current;
-    setSelectedId(game.id);
-    setOpen(!(open && id === game.id));
-  }, []);
+  const current = useRef(selected?.id);
+  current.current = selected?.id;
 
   const writeEach = useCallback(async <T,>(changes: readonly Change<T>[], patch: (value: T) => Partial<Game>, save: (id: string, value: T) => Promise<unknown>) => {
     for (const c of changes) patchGame(c.id, patch(c.value));
@@ -929,7 +930,7 @@ export default function App() {
     const value = changes[0].value;
     try {
       await writeEach(changes, (hidden) => ({ hidden }), setHidden);
-      if (value) setOpen(false);
+      if (value) closeFiche();
       showUndo(value ? t.app.toast.hidden(title) : t.app.toast.unhidden(title), () => writeHidden(title, inverse(changes)));
     } catch (e) {
       showToast({ title: t.app.toast.hiddenFailed, detail: String(e), error: true }, 5000);
@@ -971,6 +972,7 @@ export default function App() {
   }, [patchGame, showToast, showUndo]);
   const chooseVersion = useCallback((game: Game, id: string) => {
     setSelectedId(id);
+    setFiche((f) => f && { ...f, id });
     return writeVersions(preferChanges(game, id));
   }, [writeVersions]);
   const separateVersion = useCallback((game: Game, id: string) => {
@@ -1064,12 +1066,12 @@ export default function App() {
   const editSmart = useCallback((next: SmartDraft) => {
     setDraft(next);
     setQuery("");
-    setOpen(false);
+    setFiche(null);
     scrollRef.current?.scrollTo({ top: 0 });
   }, []);
   const closeDraft = useCallback(() => {
     setDraft(null);
-    setOpen(false);
+    setFiche(null);
   }, []);
   const saveSmart = useCallback(async (name: string) => {
     if (!draft) return;
@@ -1155,7 +1157,7 @@ export default function App() {
       setStatusFilter((f) => (f === "none" ? f : "any"));
       goTo("all");
       setQuery("");
-      setOpen(report.added.length === 1);
+      if (report.added.length === 1) setFiche({ id: first.id, key: ++ficheCount.current, settled: false, leaving: false });
     }
     showToast(addToast(report), report.refused.length ? 8000 : 5000);
   }, [goTo, changeFacets, showToast]);
@@ -1278,7 +1280,7 @@ export default function App() {
   const remove = useCallback(async (game: Game) => {
     try {
       setScan(await removeGame(game.id));
-      setOpen(false);
+      setFiche(null);
       showToast({ title: t.app.toast.removed(game.title), detail: t.app.toast.removedDetail });
     } catch (e) {
       showToast({ title: t.app.toast.notRemoved, detail: String(e), error: true }, 5000);
@@ -1293,8 +1295,8 @@ export default function App() {
 
   // Raccourcis globaux. L'état courant passe par une ref pour n'abonner l'écouteur qu'une fois.
   const sectionIds = sections.map((s) => s.id);
-  const live = useRef({ draft, results, selected, open, query, facets, changeFacets, play, toggleFavorite, refresh, openAddGames, custom, sectionId: view.id, sectionIds, goTo, toggleSidebar, cardOf, layout });
-  live.current = { draft, results, selected, open, query, facets, changeFacets, play, toggleFavorite, refresh, openAddGames, custom, sectionId: view.id, sectionIds, goTo, toggleSidebar, cardOf, layout };
+  const live = useRef({ draft, results, selected, custom, fiche: fiche && !fiche.leaving ? ficheGame : null, query, facets, changeFacets, play, toggleFavorite, refresh, openAddGames, sectionId: view.id, sectionIds, goTo, toggleSidebar, cardOf, layout });
+  live.current = { draft, results, selected, custom, fiche: fiche && !fiche.leaving ? ficheGame : null, query, facets, changeFacets, play, toggleFavorite, refresh, openAddGames, sectionId: view.id, sectionIds, goTo, toggleSidebar, cardOf, layout };
 
   // Annonce récente d'un jeu « En cours » (vérifiée une fois par jour côté Rust) : toast, « Voir »
   // ouvre sa fiche sur l'onglet Actualités.
@@ -1360,17 +1362,28 @@ export default function App() {
     return () => void unlisten.then((stop) => stop()).catch(() => {});
   }, [openGame]);
 
-  /** Ouvre la fiche d'un jeu : sur place s'il est dans la grille affichée, sinon dans « Tous les jeux ». */
+  /** Ouvre la fiche d'un jeu (menu contextuel), avec un champ prêt à remplir ; déjà ouverte, elle reste en place. */
   const showFiche = (game: Game, edit?: FicheEdit) => {
-    const s = live.current;
-    if (!s.custom && s.results.some((g) => hasVersion(g, game.id))) {
-      setSelectedId(game.id);
-      setOpen(true);
-    } else {
-      openGame(game);
-    }
+    if (!hasVersion(game, live.current.fiche?.id ?? null)) openGame(game);
     setFicheEdit(edit ? { id: game.id, kind: edit } : null);
   };
+  const stepFiche = (delta: number) => {
+    const s = live.current;
+    if (!s.fiche || s.custom) return;
+    const i = s.results.findIndex((g) => hasVersion(g, s.fiche!.id));
+    const next = i < 0 ? undefined : s.results[i + delta];
+    if (!next) return;
+    ficheOrigin.current = null;
+    setSelectedId(next.id);
+    setFiche((f) => f && { ...f, id: next.id });
+  };
+  const leaveFiche = () => {
+    const holder = ficheHolder(live.current.fiche);
+    closeFiche();
+    requestAnimationFrame(() => holder?.isConnected && focusTarget(holder).focus({ preventScroll: true }));
+  };
+  const focusFiche = () => document.querySelector<HTMLElement>(".sheet .btn-play")?.focus();
+  const clickStep = (delta: number) => document.querySelector<HTMLElement>(`.sheet [data-step="${delta}"]`)?.click();
 
   const openMenu = (m: MenuState) => {
     if (!live.current.cardOf(m.gameId)) return;
@@ -1397,6 +1410,7 @@ export default function App() {
    */
   const menuFromFocus = () => {
     const s = live.current;
+    if (s.fiche) return document.querySelector<HTMLElement>(".sheet .strip__acts [aria-haspopup]")?.click();
     const focused = document.activeElement?.closest<HTMLElement>("[data-game]");
     const holder = focused && scrollRef.current?.contains(focused) ? focused : null;
     const id = holder?.dataset.game ?? (s.custom ? undefined : s.selected?.id);
@@ -1488,6 +1502,7 @@ export default function App() {
   };
   const focusContent = () => {
     const s = live.current;
+    if (s.fiche) return focusFiche();
     if (s.custom) {
       const items = navItems();
       (items.find((el) => !el.closest(".page-head")) ?? items[0])?.focus();
@@ -1523,20 +1538,19 @@ export default function App() {
   /** Flèche ou croix : barre latérale, élément `[data-nav]` d'une section à elle, ou grille. */
   const navigate = (dir: "up" | "down" | "left" | "right", pad = false) => {
     const current = document.activeElement as HTMLElement | null;
+    if (live.current.fiche && !inSidebar()) {
+      const page = current?.closest<HTMLElement>(".sheet");
+      if (!page || !current?.matches("[data-nav]")) return focusFiche();
+      const next = ficheNext(page, current, dir);
+      if (next) next.focus();
+      else if (dir === "left") focusSidebar();
+      return;
+    }
     if (!live.current.custom && current?.closest("[data-tools]")) {
       const next = spatialNext(toolItems(pad), current, dir);
       if (next) next.focus();
       else if (dir === "down") focusContent();
       else if (dir === "left") focusSidebar();
-      return;
-    }
-    // Dans la fiche à onglets : onglet voisin, élément voisin, retour à la jaquette ou rangée suivante.
-    const fiche = live.current.custom ? null : current?.closest<HTMLElement>(".strip");
-    if (fiche && current) {
-      const next = ficheNext(fiche, current, dir);
-      if (next === "card") focusCard(live.current.selected?.id);
-      else if (next === "out") moveSelection("down");
-      else next?.focus();
       return;
     }
     if (inSidebar()) {
@@ -1571,24 +1585,17 @@ export default function App() {
     const i = Math.max(0, s.results.findIndex((g) => g.id === s.selected?.id));
     if (dir === "left" && i % cols === 0) return focusSidebar();
     if (dir === "up" && i < cols) return focusTools(pad);
-    // Fiche ouverte sous la rangée : bas y entre (Jouer) avant la rangée suivante.
-    const fromFiche = !!document.activeElement?.closest(".strip");
-    const ficheStart = s.open && !fromFiche ? scrollRef.current?.querySelector<HTMLElement>(".strip [data-nav]") : null;
-    if (dir === "down" && ficheStart) return void ficheStart.focus();
     const step = { left: -1, right: 1, up: -cols, down: cols }[dir];
     const next = s.results[Math.min(s.results.length - 1, Math.max(0, i + step))];
     setSelectedId(next.id);
     focusCard(next.id);
   };
 
-  /** Échap ou B : replie la fiche, sinon efface la recherche, sinon retire le tag et l'ambiance. */
+  /** Échap ou B : ferme la fiche, sinon efface la recherche, sinon retire le tag et l'ambiance. */
   const back = () => {
     const s = live.current;
-    if (s.open) {
-      // Le focus était dans la fiche : il revient sur la jaquette au lieu de se perdre.
-      if (document.activeElement?.closest(".strip")) focusCard(s.selected?.id);
-      setOpen(false);
-    } else if (s.query) setQuery("");
+    if (s.fiche) leaveFiche();
+    else if (s.query) setQuery("");
     else if (s.draft) closeDraft();
     else if (!s.custom && hasFacets(s.facets)) s.changeFacets(NO_FACETS);
   };
@@ -1620,7 +1627,8 @@ export default function App() {
       const target = e.target as HTMLElement;
       const inInput = target instanceof HTMLInputElement;
       // Une section à elle (Historique…) n'a pas de jeu sélectionné visible : Entrée, Espace et Ctrl+D n'y agissent pas.
-      const onGame = !s.custom && (target === document.body || target.matches(".card__hit, .tile__hit, .lrow__hit"));
+      const game = s.fiche ?? (s.custom ? null : s.selected);
+      const onGame = !!game && (target === document.body || target.matches(".card__hit, .tile__hit, .lrow__hit"));
       const onNav = target === document.body || target.matches(".card__hit, .tile__hit, .lrow__hit, .side__item, [data-nav], [data-tools] button");
       const ctrl = e.ctrlKey || e.metaKey;
       const key = e.key;
@@ -1653,7 +1661,7 @@ export default function App() {
         s.toggleSidebar();
       } else if (ctrl && key.toLowerCase() === "d") {
         e.preventDefault();
-        if (s.selected && !s.custom) s.toggleFavorite(s.selected);
+        if (game) s.toggleFavorite(game);
       } else if (ctrl && key.toLowerCase() === "n") {
         e.preventDefault(); // sinon la WebView ouvre une nouvelle fenêtre
         s.openAddGames();
@@ -1668,7 +1676,10 @@ export default function App() {
         toastLive.current = { toast: null, ms: 0 };
         run();
       } else if (inInput) {
-        if (key === "ArrowDown" && s.selected) {
+        if (key === "ArrowDown" && s.fiche) {
+          e.preventDefault();
+          focusFiche();
+        } else if (key === "ArrowDown" && s.selected) {
           e.preventDefault();
           setSelectedId(s.selected.id);
           focusCard(s.selected.id);
@@ -1676,6 +1687,9 @@ export default function App() {
       } else if (key === "ContextMenu" || (e.shiftKey && key === "F10")) {
         e.preventDefault(); // sinon le menu natif de la WebView
         menuFromFocus();
+      } else if (s.fiche && ctrl && (key === "ArrowLeft" || key === "ArrowRight")) {
+        e.preventDefault();
+        clickStep(key === "ArrowLeft" ? -1 : 1);
       } else if (key === "Escape") {
         back();
       } else if (key.length === 1 && key !== " " && !ctrl && !e.altKey) {
@@ -1688,10 +1702,10 @@ export default function App() {
         if (!target.dataset.group) requestAnimationFrame(focusContent);
       } else if (onGame && key === "Enter") {
         e.preventDefault();
-        if (s.selected) s.play(s.selected);
-      } else if (onGame && key === " ") {
+        s.play(game);
+      } else if (onGame && !s.fiche && key === " ") {
         e.preventDefault();
-        setOpen((o) => !o);
+        openGame(game);
       } else if (onNav && key.startsWith("Arrow")) {
         e.preventDefault();
         navigate(key.slice(5).toLowerCase() as "up" | "down" | "left" | "right");
@@ -1708,7 +1722,7 @@ export default function App() {
   const changeQuery = (next: string) => {
     setQuery(next);
     setSelectedId(null);
-    setOpen(false);
+    setFiche(null);
     setIdea(-1);
   };
   const openIdea = (game: Game) => {
@@ -1730,9 +1744,9 @@ export default function App() {
       const game = ideas.suggestions[idea]?.game;
       if (game) openIdea(game);
       else tryPhrase(ideas.phrases[idea - ideas.suggestions.length]);
-    } else if (e.key === "Enter" && selected) {
+    } else if (e.key === "Enter" && (ficheGame ?? selected)) {
       e.preventDefault();
-      play(selected);
+      play((ficheGame ?? selected)!);
     } else if (e.key === "Escape") {
       e.preventDefault();
       if (query) setQuery("");
@@ -1798,7 +1812,7 @@ export default function App() {
   );
   const changeFilter = (f: Filter) => {
     setFilter(f);
-    setOpen(false);
+    setFiche(null);
     remember("filter", f);
   };
   const changeSort = (s: Sort) => {
@@ -1815,7 +1829,6 @@ export default function App() {
     changeLayout("grid");
   };
   const jumpTo = (g: Game) => {
-    setOpen(false);
     setSelectedId(g.id);
     revealing.current = true;
     setReveal((r) => ({ id: g.id, key: (r?.key ?? 0) + 1 }));
@@ -1876,7 +1889,7 @@ export default function App() {
       (at && filterPanel.contains(at) ? at : filterPanel).dispatchEvent(new KeyboardEvent("keydown", { key: PAD_MENU_KEYS[action], bubbles: true }));
       return;
     }
-    const tool = inTools() && !s.custom ? (document.activeElement as HTMLElement) : null;
+    const tool = inTools() && !s.custom && !s.fiche ? (document.activeElement as HTMLElement) : null;
     if (tool && (action === "confirm" || action === "details")) return activate(tool);
     if (tool && action === "back") return focusContent();
     switch (action) {
@@ -1901,20 +1914,26 @@ export default function App() {
           const head = document.activeElement?.closest<HTMLElement>(".side__item[data-group]");
           if (head) head.click();
           else focusContent();
+        }
+        // Dans la fiche, A agit sur l'élément choisi (onglet, statut, action) ; X la referme toujours.
+        else if (s.fiche) {
+          const at = document.activeElement?.closest<HTMLElement>(".sheet [data-nav]");
+          if (action === "details") leaveFiche();
+          else if (at) at.click();
+          else focusFiche();
         } else if (s.custom) {
           const at = document.activeElement?.closest<HTMLElement>("[data-nav], [data-nav-pad]");
           if (at) activate(at);
         }
-        // Dans la fiche, A agit sur l'élément choisi (onglet, statut, action) ; X la referme toujours.
-        else if (action === "confirm" && document.activeElement?.closest(".strip [data-nav]")) (document.activeElement as HTMLElement).click();
         else if (action === "confirm" && s.selected) s.play(s.selected);
-        else if (s.selected) setOpen((o) => !o);
+        else if (s.selected) openGame(s.selected);
         break;
       case "back":
         back();
         break;
       case "favorite":
-        if (s.selected && !s.custom) s.toggleFavorite(s.selected);
+        if (s.fiche) s.toggleFavorite(s.fiche);
+        else if (s.selected && !s.custom) s.toggleFavorite(s.selected);
         break;
       case "prevSection":
       case "nextSection":
@@ -1922,12 +1941,13 @@ export default function App() {
         break;
       case "prevFilter":
       case "nextFilter":
+        if (s.fiche) clickStep(action === "nextFilter" ? 1 : -1);
         // Dans une section à elle (Progression…), LT/RT agissent sur l'élément qui a le focus.
-        if (s.custom) document.activeElement?.dispatchEvent(new CustomEvent(SHIFT_EVENT, { detail: action === "nextFilter" ? 1 : -1, bubbles: true }));
+        else if (s.custom) document.activeElement?.dispatchEvent(new CustomEvent(SHIFT_EVENT, { detail: action === "nextFilter" ? 1 : -1, bubbles: true }));
         else changeFilter(cycle(filters, activeFilter, action === "nextFilter" ? 1 : -1));
         break;
       case "nextSort":
-        if (!s.custom) changeSort(cycle(SORTS, sort, 1));
+        if (!s.custom && !s.fiche) changeSort(cycle(SORTS, sort, 1));
         break;
     }
   });
@@ -1938,25 +1958,21 @@ export default function App() {
   const sectionContext: SectionContext = { shopQuery, games, cards, partial: !!scan?.partial, playing: cardPlaying, openGame, openMenu: menuFromButton, play, showTag, showMood, showGenre, setStatus: changeStatus, journalGame, showWholeJournal: () => setJournalGameId(null), showUndo, notify: (notice) => showToast(notice, notice.error ? 6000 : 3600), openSettings: () => { rememberSettingsPage("accounts"); goTo(SETTINGS_ID); } };
   const changeStatusFilter = (f: StatusFilter) => {
     setStatusFilter(f);
-    setOpen(false);
+    setFiche(null);
     remember("status", f);
   };
   const mineCollection = view.collection?.kind === "mine" ? collections?.mine.find((c) => c.id === view.collection?.id) : undefined;
 
   const mineRules = mineCollection?.rules;
 
-  /** Fiche dépliée sous la rangée (grille) ou la ligne (liste) du jeu sélectionné. */
-  const renderStrip = (g: Game, notch: number) => (
+  const renderStrip = (g: Game) => (
     <GameStrip
-      // Nouvelle ouverture par `openGame` (« Voir » d'une actualité, notification) : la fiche est
-      // recréée et relit l'onglet demandé, même si elle était déjà ouverte sur ce jeu.
-      key={`strip-${cardKey(g)}-${reveal && hasVersion(g, reveal.id) ? reveal.key : 0}`}
+      key={cardKey(g)}
       game={ficheOf(g)}
       cards={cards}
       onVersion={chooseVersion}
       onSeparate={separateVersion}
       onLink={linkGames}
-      notch={notch}
       playing={playing.has(g.id)}
       onPlay={play}
       onFavorite={toggleFavorite}
@@ -1972,7 +1988,6 @@ export default function App() {
       onTag={showTag}
       onMood={showMood}
       onJournal={openJournal}
-      onClose={() => setOpen(false)}
       collections={collections?.mine ?? []}
       onStatus={changeStatus}
       onNote={changeNote}
@@ -2032,7 +2047,7 @@ export default function App() {
       .catch((e) => showToast({ title: String(e), error: true }, 5000));
   };
   const tourId = scan && !scan.partial && !scan.waiting && !welcomeInfo && !showNews && !showCouch && !launching && !reporting && !reviewing && !addingGames && !imagesFor && !batch && !editingProfile && !query
-    ? dueTour(tour, place.id, open && !!selected && !custom)
+    ? dueTour(tour, place.id, covered)
     : null;
   const tabbed = !!scan && !query && !!screen;
   const options = (
@@ -2072,7 +2087,7 @@ export default function App() {
 
   return (
     <div
-      className={`app ${collapsed ? "is-side-collapsed" : ""} ${showCouch ? "is-couch" : ""}`}
+      className={`app ${collapsed ? "is-side-collapsed" : ""} ${showCouch ? "is-couch" : ""} ${ficheGame ? "has-fiche" : ""}`}
       style={ambient ? ({ ["--lx-ambient" as string]: ambient } as React.CSSProperties) : undefined}
     >
       <Sidebar
@@ -2155,7 +2170,7 @@ export default function App() {
         </div>
       </header>
       <p className="sr-only" aria-live="polite" aria-atomic="true">{announce}</p>
-      <main className="scroll" ref={scrollRef}>
+      <main className={`scroll ${covered ? "is-covered" : ""}`} ref={scrollRef} inert={covered}>
         {scanError && <p className="notice notice--error" role="alert">{t.app.scanFailed(scanError)}</p>}
         {errors.map((s) => (
           <p key={s.platform} className="notice notice--error" role="alert">{t.app.sourceError(PLATFORM_LABEL[s.platform], s.error ?? "")}</p>
@@ -2371,60 +2386,75 @@ export default function App() {
               <LibraryList
                 games={results}
                 selectedId={selected?.id ?? null}
-                open={open}
                 sort={sort}
                 playing={cardPlaying}
                 onSort={changeSort}
-                onSelect={select}
+                onSelect={openGame}
                 onPlay={play}
                 onMenu={menuFromButton}
-                renderStrip={renderStrip}
               />
             ) : (
               <LibraryGrid
                 games={results}
                 size={coverSize}
                 selectedId={selected?.id ?? null}
-                open={open}
                 meta={meta}
                 playing={cardPlaying}
-                onSelect={select}
+                onSelect={openGame}
                 onPlay={play}
                 onFavorite={toggleFavorite}
                 onMenu={menuFromButton}
                 oneLauncher={activeFilter !== "all" && activeFilter !== "favorites" && activeFilter !== "hidden"}
-                renderStrip={renderStrip}
               />
             )}
           </section>
         )}
         </PageToolsSlot>
       </main>
-      {scan && !emptyLibrary && !custom && !query && sort === "title" && results.length >= LETTERS_MIN && <LetterRail games={results} onJump={jumpTo} />}
+      {ficheGame && fiche && (
+        <GamePage
+          key={fiche.key}
+          game={ficheGame}
+          from={query ? t.app.bar.results : view.label}
+          previous={ficheRank > 0 ? results[ficheRank - 1] : null}
+          next={ficheRank >= 0 ? results[ficheRank + 1] ?? null : null}
+          moving={!fiche.settled}
+          leaving={fiche.leaving}
+          source={ficheSource}
+          onStep={stepFiche}
+          onBack={leaveFiche}
+          onLeft={() => setFiche(null)}
+        >
+          {renderStrip(ficheGame)}
+        </GamePage>
+      )}
+      {!ficheGame && scan && !emptyLibrary && !custom && !query && sort === "title" && results.length >= LETTERS_MIN && <LetterRail games={results} onJump={jumpTo} />}
 
       {showPadHints ? (
         <footer className="keys keys--pad" aria-hidden>
           <span><kbd>{t.app.key.dpad}</kbd> {t.app.keys.navigate}</span>
-          <span><kbd className="pad">A</kbd> {choosing ? t.app.keys.choose : t.app.keys.play}</span>
-          {!choosing && <span><kbd className="pad">X</kbd> {t.app.keys.details}</span>}
+          <span><kbd className="pad">A</kbd> {choosing || ficheGame ? t.app.keys.choose : t.app.keys.play}</span>
+          {!choosing && !ficheGame && <span><kbd className="pad">X</kbd> {t.app.keys.details}</span>}
           {!choosing && <span><kbd className="pad">Y</kbd> {t.app.keys.favorite}</span>}
           <span><kbd>LB</kbd><kbd>RB</kbd> {t.app.keys.section}</span>
-          <span><kbd>LT</kbd><kbd>RT</kbd> {t.app.keys.filter}</span>
-          <span><kbd>{t.app.key.view}</kbd> {t.app.keys.sort}</span>
+          <span><kbd>LT</kbd><kbd>RT</kbd> {ficheGame ? t.app.keys.game : t.app.keys.filter}</span>
+          {!ficheGame && <span><kbd>{t.app.key.view}</kbd> {t.app.keys.sort}</span>}
           <span><kbd>{t.app.key.menu}</kbd> {t.app.keys.actions}</span>
-          <span><kbd className="pad">B</kbd> {t.app.keys.close}</span>
+          <span><kbd className="pad">B</kbd> {ficheGame ? t.app.keys.back : t.app.keys.close}</span>
         </footer>
       ) : (
         <footer className="keys" aria-hidden>
           <span><kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd> {t.app.keys.navigate}</span>
           <span><kbd>{t.app.key.enter}</kbd> {t.app.keys.play}</span>
-          <span><kbd>{t.app.key.space}</kbd> {t.app.keys.details}</span>
+          {ficheGame
+            ? <span><kbd>Ctrl</kbd><kbd>←</kbd><kbd>→</kbd> {t.app.keys.game}</span>
+            : <span><kbd>{t.app.key.space}</kbd> {t.app.keys.details}</span>}
           <span><kbd>Ctrl</kbd><kbd>D</kbd> {t.app.keys.favorite}</span>
           <span><kbd>{t.app.key.shift}</kbd><kbd>F10</kbd> {t.app.keys.actions}</span>
           <span><kbd>Ctrl</kbd><kbd>1</kbd>…<kbd>{Math.min(9, sections.length)}</kbd> {t.app.keys.section}</span>
           <span><kbd>Ctrl</kbd><kbd>N</kbd> {t.app.keys.add}</span>
           <span><kbd>F5</kbd> {t.app.keys.rescan}</span>
-          <span><kbd>{t.app.key.escape}</kbd> {t.app.keys.close}</span>
+          <span><kbd>{t.app.key.escape}</kbd> {ficheGame ? t.app.keys.back : t.app.keys.close}</span>
         </footer>
       )}
 

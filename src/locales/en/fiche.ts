@@ -26,8 +26,12 @@ export default {
   favoriteAddTitle: "Add to favorites (Ctrl+D)",
   favoriteRemoveTitle: "Remove from favorites (Ctrl+D)",
   close: "Close",
-  closeFiche: "Close details",
-  closeTitle: "Close (Esc)",
+  page: {
+    label: "Browse games",
+    backTitle: "Go back (Esc)",
+    previous: (title: string | null) => (title ? `Previous game: ${title} (Ctrl+←)` : "Previous game"),
+    next: (title: string | null) => (title ? `Next game: ${title} (Ctrl+→)` : "Next game"),
+  },
   rename: {
     label: (title: string) => `New title for ${title}`,
     hint: "Enter to confirm, Esc to cancel. Empty: original title",

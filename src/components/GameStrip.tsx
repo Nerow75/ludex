@@ -61,7 +61,7 @@ import { ScreenshotViewer, ShotTile } from "./ScreenshotViewer";
 import { hasBuilds } from "../lib/addGames";
 import { BuildPicker } from "./BuildPicker";
 import { MovePanel } from "./MovePanel";
-import { ChevronRightIcon, CloseIcon, EyeOffIcon, FileIcon, FolderIcon, ImageIcon, JournalIcon, MoreIcon, MoveIcon, NoteIcon, PencilIcon, PlayIcon, PlusIcon, SearchIcon, ShortcutIcon, SlidersIcon, StackIcon, StarIcon, TrashIcon, UndoIcon } from "./Icons";
+import { ChevronRightIcon, EyeOffIcon, FileIcon, FolderIcon, ImageIcon, JournalIcon, MoreIcon, MoveIcon, NoteIcon, PencilIcon, PlayIcon, PlusIcon, SearchIcon, ShortcutIcon, SlidersIcon, StackIcon, StarIcon, TrashIcon, UndoIcon } from "./Icons";
 import { InlineInput } from "./InlineInput";
 import { NewsTab, useNews } from "./NewsPanel";
 import { newNewsCount } from "../lib/news";
@@ -82,8 +82,6 @@ interface Props {
   onVersion: (game: Game, id: string) => void;
   onSeparate: (game: Game, id: string) => void;
   onLink: (game: Game, other: Game) => void;
-  /** Position horizontale (px) du centre de la jaquette, pour la flèche. */
-  notch: number;
   /** Une session suivie par Ludex est en cours. */
   playing: boolean;
   onPlay: (game: Game) => void;
@@ -106,7 +104,6 @@ interface Props {
   onMood: (mood: Mood) => void;
   /** Journal de ce jeu (section « Journal » restreinte). */
   onJournal?: (game: Game) => void;
-  onClose: () => void;
   /** Collections de l'utilisateur, pour y ajouter le jeu ou l'en retirer. */
   collections: Collection[];
   /** `null` : aucun statut. */
@@ -753,11 +750,10 @@ function Stat({ label, value, note, title, ratio, perfect, onOpen }: StatProps) 
 /**
  * Élément suivant de la fiche pour les flèches et la croix de la manette. Onglets : gauche et droite
  * passent à l'onglet voisin (qui s'affiche au focus). Ailleurs : l'élément voisin à l'écran, haut et
- * bas restant dans la même zone (haut de fiche, onglets, colonne de droite). `"card"` : retour à la
- * jaquette (haut depuis le haut de la fiche) ; `"out"` : sortie par le bas, vers la rangée suivante.
+ * bas restant d'abord dans la même zone (barre du haut, haut de fiche, onglets, colonne de droite).
  */
-export function ficheNext(fiche: HTMLElement, from: HTMLElement, dir: Direction): HTMLElement | "card" | "out" | null {
-  const items = [...fiche.querySelectorAll<HTMLElement>("[data-nav]")];
+export function ficheNext(fiche: HTMLElement, from: HTMLElement, dir: Direction): HTMLElement | null {
+  const items = [...fiche.querySelectorAll<HTMLElement>("[data-nav]:not(:disabled)")];
   if (from.getAttribute("role") === "tab" && (dir === "left" || dir === "right")) {
     const tabs = items.filter((el) => el.getAttribute("role") === "tab");
     return tabs[tabs.indexOf(from) + (dir === "right" ? 1 : -1)] ?? null;
@@ -771,21 +767,18 @@ export function ficheNext(fiche: HTMLElement, from: HTMLElement, dir: Direction)
   const zone = from.closest("[data-nav-zone]");
   const inZone = spatialNext(items.filter((el) => el.closest("[data-nav-zone]") === zone), from, dir);
   if (inZone) return settle(inZone);
-  // Bas d'une colonne (onglets ou colonne de droite) : rangée suivante, sans sauter dans l'autre colonne.
-  if (dir === "down" && zone?.getAttribute("data-nav-zone") !== "hero") return "out";
-  // Bas du haut de fiche : les onglets ; haut d'une colonne : le haut de la fiche, puis la jaquette.
-  const other = settle(spatialNext(items.filter((el) => el.closest("[data-nav-zone]") !== zone), from, dir));
-  return other ?? (dir === "down" ? "out" : "card");
+  const column = zone?.getAttribute("data-nav-zone");
+  if (dir === "down" && (column === "main" || column === "side")) return null;
+  return settle(spatialNext(items.filter((el) => el.closest("[data-nav-zone]") !== zone), from, dir));
 }
 
-/** Fiche du jeu, dépliée sous la rangée de sa jaquette : en-tête, chiffres, onglets et colonne de droite. */
+/** Fiche du jeu, affichée par `GamePage` : en-tête, chiffres, onglets et colonne de droite. */
 export function GameStrip({
   game,
   cards,
   onVersion,
   onSeparate,
   onLink,
-  notch,
   playing,
   onPlay,
   onFavorite,
@@ -801,7 +794,6 @@ export function GameStrip({
   onTag,
   onMood,
   onJournal,
-  onClose,
   collections,
   onStatus,
   onNote,
@@ -888,7 +880,7 @@ export function GameStrip({
   const tabId = (t: Tab) => `fiche-${t}`;
 
   return (
-    <section className="strip" aria-label={t.fiche.ariaLabel(game.title)} style={{ ["--notch" as string]: `${notch}px` }}>
+    <section className="strip" aria-label={t.fiche.ariaLabel(game.title)}>
       <header className="strip__hero" data-nav-zone="hero">
         <Art game={game} className="strip__art" />
         <div className="strip__head">
@@ -1156,10 +1148,6 @@ export function GameStrip({
           </Fold>
         </aside>
       </div>
-
-      <button type="button" className="strip__close" aria-label={t.fiche.closeFiche} title={t.fiche.closeTitle} onClick={onClose}>
-        <CloseIcon />
-      </button>
     </section>
   );
 }

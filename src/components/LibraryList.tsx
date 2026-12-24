@@ -1,4 +1,4 @@
-import { Fragment, memo, useRef, type ReactNode } from "react";
+import { memo, useRef } from "react";
 import { cardKey, platformsLabel, platformsOf } from "../lib/versions";
 import { PLATFORM_LABEL, type Game } from "../lib/api";
 import { formatAchievements, formatDate, formatPlaytime, formatSize, genreLabel, installBadge, relativeTime, releaseYear } from "../lib/format";
@@ -35,50 +35,41 @@ const COLUMNS: { id: Column; sort: Sort | null; className: string }[] = [
 /** Tris du plus petit au plus grand ; les autres vont du plus grand au plus petit. */
 const ASCENDING: ReadonlySet<Sort> = new Set(["title", "lifespan"]);
 
-/** Position de la flèche de la fiche : sous la petite jaquette. */
-const NOTCH = 28;
-
 /** Donnée absente : un point discret plutôt qu'un texte (le nom de la ligne dit déjà ce qui est connu). */
 const Missing = () => <span className="lrow__none" aria-hidden="true">·</span>;
 
 interface Props {
   games: Game[];
   selectedId: string | null;
-  open: boolean;
   sort: Sort;
   playing: ReadonlySet<string>;
   onSort: (sort: Sort) => void;
   onSelect: (game: Game) => void;
   onPlay: (game: Game) => void;
   onMenu: (game: Game, from: HTMLElement) => void;
-  /** Fiche à insérer sous la ligne du jeu sélectionné ; reçoit la position de la flèche. */
-  renderStrip: (game: Game, notch: number) => ReactNode;
 }
 
 /** Hauteur d'une ligne (estimation avant la première mesure). */
 const ROW_H = 50;
 
 /**
- * Bibliothèque en liste dense : une ligne par jeu, en-têtes qui trient, fiche dépliée sous la ligne.
+ * Bibliothèque en liste dense : une ligne par jeu, en-têtes qui trient.
  * Au-delà de `VIRTUAL_MIN` jeux, seules les lignes proches de l'écran et celle du jeu choisi sont
  * rendues (`useVirtualRows`), les autres remplacées par des cales `.vgap`.
  */
-export function LibraryList({ games, selectedId, open, sort, playing, onSort, onSelect, onPlay, onMenu, renderStrip }: Props) {
+export function LibraryList({ games, selectedId, sort, playing, onSort, onSelect, onPlay, onMenu }: Props) {
   const ref = useRef<HTMLDivElement>(null);
   const index = games.findIndex((g) => g.id === selectedId);
   const segments = useVirtualRows(ref, {
     enabled: games.length >= VIRTUAL_MIN && !virtualDisabled(),
     count: games.length,
     keep: index,
-    extraRow: open ? index : -1,
+    extraRow: -1,
     estimate: ROW_H,
     item: ":scope > .lrow",
   });
   const row = (g: Game) => (
-    <Fragment key={cardKey(g)}>
-      <ListRow game={g} selected={g.id === selectedId} expanded={open && g.id === selectedId} playing={playing.has(g.id)} onSelect={onSelect} onPlay={onPlay} onMenu={onMenu} />
-      {open && g.id === selectedId && renderStrip(g, NOTCH)}
-    </Fragment>
+    <ListRow key={cardKey(g)} game={g} selected={g.id === selectedId} playing={playing.has(g.id)} onSelect={onSelect} onPlay={onPlay} onMenu={onMenu} />
   );
   return (
     <div className="lib-list" ref={ref}>
@@ -115,15 +106,13 @@ export function LibraryList({ games, selectedId, open, sort, playing, onSort, on
 interface RowProps {
   game: Game;
   selected: boolean;
-  /** Fiche dépliée sous la ligne. */
-  expanded: boolean;
   playing: boolean;
   onSelect: (game: Game) => void;
   onPlay: (game: Game) => void;
   onMenu: (game: Game, from: HTMLElement) => void;
 }
 
-const ListRow = memo(function ListRow({ game, selected, expanded, playing, onSelect, onPlay, onMenu }: RowProps) {
+const ListRow = memo(function ListRow({ game, selected, playing, onSelect, onPlay, onMenu }: RowProps) {
   useLang();
   const list = t.library.list;
   const genres = game.details?.genres.map(genreLabel).join(", ");
@@ -139,7 +128,6 @@ const ListRow = memo(function ListRow({ game, selected, expanded, playing, onSel
         type="button"
         className="lrow__hit"
         data-nav
-        aria-expanded={expanded}
         aria-label={rowLabel(game, playing)}
         onClick={() => onSelect(game)}
         onDoubleClick={() => onPlay(game)}

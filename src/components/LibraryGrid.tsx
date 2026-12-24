@@ -1,4 +1,4 @@
-import { Fragment, useLayoutEffect, useRef, useState, type ReactNode } from "react";
+import { useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import { cardKey } from "../lib/versions";
 import type { Game } from "../lib/api";
 import { virtualDisabled } from "../lib/fake";
@@ -33,7 +33,6 @@ interface Props {
   games: Game[];
   size: CoverSize;
   selectedId: string | null;
-  open: boolean;
   meta: (game: Game) => string;
   /** Jeux dont une session est en cours. */
   playing: ReadonlySet<string>;
@@ -42,35 +41,30 @@ interface Props {
   onFavorite: (game: Game) => void;
   onMenu: (game: Game, from: HTMLElement) => void;
   oneLauncher: boolean;
-  /** Fiche à insérer sous la rangée du jeu sélectionné ; reçoit la position de la flèche. */
-  renderStrip: (game: Game, notch: number) => ReactNode;
 }
 
 /**
- * Grille de jaquettes, fiche insérée sous la rangée du jeu choisi. Au-delà de `VIRTUAL_MIN` jeux, seules
+ * Grille de jaquettes. Au-delà de `VIRTUAL_MIN` jeux, seules
  * les rangées proches de l'écran et celle du jeu choisi sont rendues (`useVirtualRows`), les autres
  * remplacées par des cales `.vgap` : les colonnes calculées ici doivent donc rester celles du CSS.
  */
-export function LibraryGrid({ games, size, selectedId, open, meta, playing, onSelect, onPlay, onFavorite, onMenu, oneLauncher, renderStrip }: Props) {
+export function LibraryGrid({ games, size, selectedId, meta, playing, onSelect, onPlay, onFavorite, onMenu, oneLauncher }: Props) {
   const { ref, width, cols } = useColumns(CARD_MIN[size]);
   const index = games.findIndex((g) => g.id === selectedId);
   const selRow = index < 0 ? -1 : Math.floor(index / cols);
-  const rowEnd = index < 0 ? -1 : Math.min(games.length - 1, selRow * cols + cols - 1);
   const cardWidth = (width - (cols - 1) * GAP_X) / cols;
-  const notch = (index % cols) * (cardWidth + GAP_X) + cardWidth / 2;
-  const showStrip = open && index >= 0 && width > 0;
 
   const segments = useVirtualRows(ref, {
     enabled: games.length >= VIRTUAL_MIN && !virtualDisabled(),
     count: Math.ceil(games.length / cols),
     keep: selRow,
-    extraRow: showStrip ? selRow : -1,
+    extraRow: -1,
     estimate: Math.max(200, cardWidth * 1.5 + TEXT_H),
     item: ":scope > .card",
   });
 
   const card = (g: Game) => (
-    <GameCard key={cardKey(g)} game={g} selected={g.id === selectedId} expanded={showStrip && g.id === selectedId} meta={meta(g)} playing={playing.has(g.id)} onSelect={onSelect} onPlay={onPlay} onFavorite={onFavorite} onMenu={onMenu} oneLauncher={oneLauncher} />
+    <GameCard key={cardKey(g)} game={g} selected={g.id === selectedId} meta={meta(g)} playing={playing.has(g.id)} onSelect={onSelect} onPlay={onPlay} onFavorite={onFavorite} onMenu={onMenu} oneLauncher={oneLauncher} />
   );
 
   let content: ReactNode;
@@ -81,19 +75,11 @@ export function LibraryGrid({ games, size, selectedId, open, meta, playing, onSe
         items.push(<div key={`vgap-${n}`} className="vgap" style={{ height: s.size }} aria-hidden />);
         return;
       }
-      for (let r = s.first; r <= s.last; r++) {
-        for (const g of games.slice(r * cols, r * cols + cols)) items.push(card(g));
-        if (showStrip && r === selRow) items.push(renderStrip(games[index], notch));
-      }
+      items.push(...games.slice(s.first * cols, (s.last + 1) * cols).map(card));
     });
     content = items;
   } else {
-    content = games.map((g, i) => (
-      <Fragment key={cardKey(g)}>
-        {card(g)}
-        {showStrip && i === rowEnd && renderStrip(games[index], notch)}
-      </Fragment>
-    ));
+    content = games.map(card);
   }
 
   return (

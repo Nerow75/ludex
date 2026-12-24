@@ -25,8 +25,12 @@ export default {
   favoriteAddTitle: "Ajouter aux favoris (Ctrl+D)",
   favoriteRemoveTitle: "Retirer des favoris (Ctrl+D)",
   close: "Fermer",
-  closeFiche: "Fermer la fiche",
-  closeTitle: "Fermer (Échap)",
+  page: {
+    label: "Navigation entre les jeux",
+    backTitle: "Revenir (Échap)",
+    previous: (title: string | null) => (title ? `Jeu précédent : ${title} (Ctrl+←)` : "Jeu précédent"),
+    next: (title: string | null) => (title ? `Jeu suivant : ${title} (Ctrl+→)` : "Jeu suivant"),
+  },
   rename: {
     label: (title: string) => `Nouveau titre de ${title}`,
     hint: "Entrée pour valider, Échap pour annuler. Vide : titre d'origine",

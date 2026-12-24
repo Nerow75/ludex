@@ -218,6 +218,8 @@ export default {
     details: "details",
     favorite: "favorite",
     section: "section",
+    game: "game",
+    back: "back",
     filter: "filter",
     sort: "sort",
     actions: "actions",

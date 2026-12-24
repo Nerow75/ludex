@@ -13,8 +13,6 @@ import { StarIcon, TrophyIcon } from "./Icons";
 interface Props {
   game: Game;
   selected: boolean;
-  /** Fiche du jeu dépliée sous sa rangée (annoncée « développé » par le lecteur d'écran). */
-  expanded: boolean;
   /** Information contextuelle sous le titre (dernière session, taille…). */
   meta: string;
   /** Une session suivie par Ludex est en cours : remplace l'information sous le titre. */
@@ -27,7 +25,7 @@ interface Props {
   oneLauncher: boolean;
 }
 
-export const GameCard = memo(function GameCard({ game, selected, expanded, meta, playing, onSelect, onPlay, onFavorite, onMenu, oneLauncher }: Props) {
+export const GameCard = memo(function GameCard({ game, selected, meta, playing, onSelect, onPlay, onFavorite, onMenu, oneLauncher }: Props) {
   useLang();
   const card = t.library.card;
   const badge = installBadge(game.installState);
@@ -39,7 +37,6 @@ export const GameCard = memo(function GameCard({ game, selected, expanded, meta,
         <button
           type="button"
           className="card__hit"
-          aria-expanded={expanded}
           aria-label={cardLabel(game, playing, meta)}
           onClick={() => onSelect(game)}
           onDoubleClick={() => onPlay(game)}
