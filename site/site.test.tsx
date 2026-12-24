@@ -1,8 +1,9 @@
-import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
-import { LINKS, NEXT_VERSION_PENDING } from "./links";
+import { find } from "./find";
+import { COUCH, END_SHELF, SHELF } from "./games";
+import { LINKS, NEXT_VERSION, RELEASE } from "./links";
 import { render } from "./render";
-import { TEXTS } from "./texts";
+import { fill, TEXTS } from "./texts";
 
 const SHELL = "<html><head><!--head--></head><body><!--page--></body></html>";
 const PAGES = { fr: render(SHELL, "fr"), en: render(SHELL, "en") };
@@ -48,17 +49,28 @@ describe.each(LANGS)("page du site (%s)", (lang) => {
   });
 
   it("décrit chaque capture dans sa langue", () => {
-    const captures = html.match(/<img[^>]+captures[^>]+>/g) ?? [];
+    const captures = html.match(/<img[^>]+img\/(?:app|share|themes)\/[^>]+>/g) ?? [];
     expect(captures.length).toBeGreaterThan(0);
     for (const img of captures) {
-      expect(img).toContain(`captures/${lang}/`);
+      expect(img).toMatch(new RegExp(`img/(app|share|themes)/${lang}/`));
       expect(img).toMatch(/alt="[^"]+"/);
     }
   });
 
   it("dit quelle version le bouton télécharge tant que la suivante n'est pas sortie", () => {
-    const { pending } = TEXTS[lang];
-    for (const text of [pending.download, pending.text, pending.end]) expect(html.includes(renderToStaticMarkup(text))).toBe(NEXT_VERSION_PENDING);
+    expect(html.includes('class="pending"')).toBe(NEXT_VERSION !== null);
+  });
+
+  it("télécharge l'installeur de la version annoncée", () => {
+    expect(LINKS.download).toMatch(new RegExp(`/v${RELEASE.tag}/Ludex_${RELEASE.tag}_x64-setup\\.exe$`));
+    expect(RELEASE.tag).toBe(`${RELEASE.version}.0`);
+    expect(html).toContain(`Ludex ${RELEASE.version}`);
+  });
+
+  it("ne laisse aucune valeur à remplir dans le texte", () => {
+    const visible = html.replace(/ data-started="[^"]*"/, "");
+    expect(visible).not.toMatch(/\{[a-z]+\}/);
+    for (const text of strings(TEXTS[lang])) expect(fill(text, lang)).not.toMatch(/\{(version|next|count|size)\}/);
   });
 
   it("mène aux règles de l'espace en ligne", () => {
@@ -81,5 +93,21 @@ describe("adresse du site", () => {
     const html = render(SHELL, "en", "https://exemple.fr/ludex");
     expect(html).toContain('<link rel="canonical" href="https://exemple.fr/ludex/en/" />');
     expect(html).toContain('hreflang="fr" href="https://exemple.fr/ludex/"');
+  });
+});
+
+describe("bibliothèque d'exemple", () => {
+  it("a tous les jeux des étagères et du mode canapé", () => {
+    for (const game of [...SHELF.left, ...SHELF.right, ...END_SHELF, ...COUCH]) expect(game?.title).toBeTruthy();
+  });
+
+  it("retrouve un jeu mal tapé avec la recherche de l'appli", () => {
+    expect(find("rocet")[0].title).toBe("Rocket League");
+    expect(find("gta5")[0].title).toBe("Grand Theft Auto V");
+    expect(find("witcer")[0].title).toBe("The Witcher 3: Wild Hunt");
+    expect(find("rdr2")[0].title).toBe("Red Dead Redemption 2");
+    expect(find("supergiant")[0].title).toBe("Hades");
+    expect(find(" ")).toEqual([]);
+    expect(find("zzzz")).toEqual([]);
   });
 });
