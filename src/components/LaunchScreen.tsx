@@ -21,6 +21,7 @@ import {
 } from "../lib/launch";
 import { Logo } from "./Art";
 import { LauncherIcon } from "./LauncherIcon";
+import { Mascot } from "./Mascot";
 
 interface Props {
   game: Game;
@@ -36,6 +37,12 @@ interface Props {
 
 /** Touches seules qui ne ferment pas l'écran (Alt+Tab, Ctrl…). */
 const MODIFIERS = new Set(["Alt", "AltGraph", "Control", "Shift", "Meta", "OS", "CapsLock", "NumLock"]);
+
+const CAT: Record<LaunchView["phase"], React.ReactNode> = {
+  launching: <Mascot key="launching" scene="launch" next="run" loops={8} />,
+  running: <Mascot key="running" scene="hello" />,
+  error: <Mascot key="error" scene="lost" />,
+};
 
 export function LaunchScreen({ game, alreadyPlaying, error, onClosed, closeRef }: Props) {
   const [view, setView] = useState<LaunchView>(() => startLaunch(game, alreadyPlaying, Date.now()));
@@ -152,6 +159,7 @@ export function LaunchScreen({ game, alreadyPlaying, error, onClosed, closeRef }
           <LauncherIcon platform={game.platform} size={16} />
           {launcherLine(game)}
         </p>
+        <span className="launch__cat">{CAT[view.phase]}</span>
         <div className="launch__status" role="status" aria-live="polite">
           <span className="launch__state">{status}</span>
           {view.phase !== "error" && <span className="launch__line" aria-hidden />}

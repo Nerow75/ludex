@@ -14,6 +14,7 @@ export const STORY_HEIGHT = 1920;
 /** 1 cqw du cadre affiché, en pixels de l'image. */
 const U = STORY_WIDTH / 100;
 const PAD = 72;
+const MARK = 56;
 const BOTTOM = 140;
 const CONTENT = STORY_WIDTH - 2 * PAD;
 const GAP = 24;
@@ -30,8 +31,6 @@ export interface StoryColors {
   scrim: string;
   badge: string;
   accent: string;
-  accentDeep: string;
-  onAccent: string;
   body: string;
   mono: string;
 }
@@ -44,8 +43,6 @@ const colors = (): StoryColors => ({
   scrim: token("--lx-art-scrim", "rgba(0, 0, 0, 0.78)"),
   badge: token("--lx-art-badge", "rgba(0, 0, 0, 0.7)"),
   accent: token("--lx-accent", "#14B8A6"),
-  accentDeep: token("--lx-accent-deep", "#0E8F81"),
-  onAccent: token("--lx-on-accent", "#0B0B0B"),
   body: token("--lx-font-body", "sans-serif"),
   mono: token("--lx-font-figure", "sans-serif"),
 });
@@ -109,10 +106,10 @@ export async function drawStoryPage(page: StoryPage, byId: Map<string, Game>): P
 
   // Marque en haut.
   ctx.textBaseline = "middle";
-  drawMark(ctx, { tail: c.accentDeep, fur: c.accent, eyes: c.onAccent }, PAD, PAD, 64);
+  drawMark(ctx, PAD, PAD, MARK);
   ctx.fillStyle = c.onArt;
   ctx.font = `600 ${44}px ${c.body}`;
-  ctx.fillText("Ludex", PAD + 64 + 20, PAD + 32);
+  ctx.fillText("Ludex", PAD + MARK + 20, PAD + MARK / 2);
   ctx.fillStyle = c.onArt2;
   ctx.font = `500 ${36}px ${c.body}`;
   ctx.textAlign = "right";

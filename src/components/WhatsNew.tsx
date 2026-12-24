@@ -92,7 +92,7 @@ export default function WhatsNew({ info, pad, onClose }: Props) {
       onMouseDown={(e) => e.stopPropagation()}
     >
       <div className="welcome__panel whatsnew__panel">
-        <span className="welcome__brand"><LudexMark size={32} />Ludex</span>
+        <span className="welcome__brand"><LudexMark size={28} />Ludex</span>
         <header className="welcome__head">
           <h1 id="whatsnew-title">{w.title} <b>{ludexVersion(info.version)}</b></h1>
         </header>

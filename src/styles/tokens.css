@@ -15,7 +15,8 @@
   --lx-text-3: #8B8B8B;
   /* Logo et icône de l'app : toujours turquoise, quelle que soit la couleur d'accent. */
   --lx-brand: #14B8A6;
-  --lx-brand-deep: #0E8F81; /* flanc de la touche du logo */
+  --lx-brand-deep: #0E8F81;
+  --lx-brand-light: #2DD4BF; --lx-brand-shine: #7FF0DF; --lx-brand-dark: #0A6A60; --lx-brand-line: #05403A; --lx-brand-blush: #F79AA6; --lx-brand-glint: #FFFFFF;
   --lx-on-brand: #0B0B0B;
   --lx-cat-ginger: #F08A3C; --lx-cat-ginger-deep: #C4641C; --lx-cat-ginger-eyes: #1F1208;
   --lx-cat-night: #3B4160; --lx-cat-night-deep: #252A42; --lx-cat-night-eyes: #FFE27A;
@@ -203,6 +204,7 @@
   --lx-text-3: #BDBDBD;
   --lx-brand: #2DD4BF;
   --lx-brand-deep: #14B8A6;
+  --lx-brand-light: #5EEAD4; --lx-brand-shine: #B6FFF3; --lx-brand-dark: #0E8F81;
   --lx-on-brand: #000000;
   --lx-success: #7CF5A8;
   --lx-warning: #FFD27A;

@@ -30,6 +30,7 @@ import { remember, remembered } from "../lib/library";
 import { AchievementRow, type RowActions } from "./AchievementRow";
 import { TrophyIcon } from "./Icons";
 import { InlineInput } from "./InlineInput";
+import { Mascot } from "./Mascot";
 import { GuideCards, PlayerGuides, usePlayerGuides } from "./PlayerGuides";
 
 export { AchievementIcon } from "./AchievementRow";
@@ -116,6 +117,7 @@ function GuideHeader({ game, list, marks }: { game: Game; list: Achievement[]; m
   ].filter(Boolean);
   return (
     <div className="achs__head">
+      {p.total > 0 && p.left === 0 && <span className="achs__cat"><Mascot scene="success" hover="success" /></span>}
       <p className="achs__summary">{summary}</p>
       <div className="achs__meter" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={p.percent} aria-label={summary}>
         <span style={{ width: `${p.percent}%` }} />
@@ -258,7 +260,7 @@ export function AchievementList({ game, expanded = false }: { game: Game; expand
       {origin && <p className="achs__note achs__origin">{origin}</p>}
       {expanded && list.length > 0 && (
         <>
-          {(guideMode || manual) && <GuideHeader game={game} list={list} marks={marks} />}
+          {(guideMode || manual || p.left === 0) && <GuideHeader game={game} list={list} marks={marks} />}
           <div className="seg achs__modes" role="radiogroup" aria-label={text.modeLabel}>
             {GUIDE_MODES.map((m) => (
               <button key={m} type="button" role="radio" aria-checked={mode === m} data-nav onClick={() => choose(m)}>

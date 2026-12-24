@@ -348,7 +348,7 @@ export default function WelcomeScreen({ scan, info, profile, start, scanning, sc
     >
       <div className="welcome__panel">
         <div className="welcome__top">
-          <span className="welcome__brand"><LudexMark size={32} />Ludex</span>
+          <span className="welcome__brand"><LudexMark size={28} />Ludex</span>
           <ol className="welcome__steps" aria-label={w.stepsLabel}>
             {STEPS.map((s, i) => (
               <li key={s} className={s === step ? "is-current" : i < STEPS.indexOf(step) ? "is-done" : ""} aria-current={s === step ? "step" : undefined}>

@@ -1,5 +1,6 @@
 import { locale, t } from "../lib/i18n";
 import { ellipsize, wrapLines } from "../lib/lines";
+import { MARK_TOKENS, markArt } from "../lib/mark";
 
 /** Une image qui ne répond pas ne bloque pas l'enregistrement. */
 const IMAGE_TIMEOUT_MS = 5000;
@@ -56,37 +57,15 @@ export const wrap = (ctx: Ctx, text: string, width: number, max: number): string
 
 export const ellipsis = (ctx: Ctx, text: string, width: number): string => ellipsize(text, width, (line) => ctx.measureText(line).width);
 
-export interface MarkColors {
-  fur: string;
-  tail: string;
-  eyes: string;
-}
-
-const MARK_BODY = "M7 57V10l9 7.5h12.5L37.5 10v22H44a13 13 0 0 1 13 13v12z";
-const MARK_TAIL = "M56.5 53.5H31";
-
-export function drawMark(ctx: Ctx, c: MarkColors, x: number, y: number, size: number) {
-  const k = size / 64;
-  ctx.save();
-  ctx.translate(x, y);
-  ctx.scale(k, k);
-  ctx.lineJoin = "round";
-  ctx.lineCap = "round";
-  const body = new Path2D(MARK_BODY);
-  ctx.fillStyle = c.fur;
-  ctx.strokeStyle = c.fur;
-  ctx.lineWidth = 6;
-  ctx.fill(body);
-  ctx.stroke(body);
-  ctx.fillStyle = c.eyes;
-  ctx.beginPath();
-  ctx.roundRect(12.5, 25, 6, 10.5, 3);
-  ctx.roundRect(26, 25, 6, 10.5, 3);
-  ctx.fill();
-  ctx.strokeStyle = c.tail;
-  ctx.lineWidth = 7;
-  ctx.stroke(new Path2D(MARK_TAIL));
-  ctx.restore();
+export function drawMark(ctx: Ctx, x: number, y: number, size: number) {
+  const { grid, body, eyes } = markArt(size);
+  const pixel = size / grid;
+  for (const rect of [...body, ...eyes]) {
+    const left = Math.round(rect.x * pixel);
+    const top = Math.round(rect.y * pixel);
+    ctx.fillStyle = token(MARK_TOKENS[rect.color], "teal");
+    ctx.fillRect(x + left, y + top, Math.round((rect.x + rect.width) * pixel) - left, Math.round((rect.y + 1) * pixel) - top);
+  }
 }
 
 export interface Block {

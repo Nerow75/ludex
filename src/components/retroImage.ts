@@ -124,7 +124,7 @@ class Page extends Sheet {
       const size = this.fit(this.note, NOTE, 500, this.width);
       this.write(this.note, PAD, y - 28, size, 500, this.soft);
     }
-    drawMark(this.ctx, { tail: token("--lx-brand-deep", "teal"), fur: token("--lx-brand", "teal"), eyes: token("--lx-on-brand", "black") }, PAD, y, FOOTER);
+    drawMark(this.ctx, PAD, y, FOOTER);
     this.write(t.activity.retro.footer, PAD + FOOTER + 18, y + FOOTER / 2 + 11, 32, 500, this.soft);
   }
 

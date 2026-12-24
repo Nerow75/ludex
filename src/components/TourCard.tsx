@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { scrollBehavior } from "../lib/accessibility";
 import { t } from "../lib/i18n";
 import { TOURS, type TourPoint } from "../lib/tour";
-import { LudexMark } from "./Icons";
+import { Mascot } from "./Mascot";
 
 const SETTLE_MS = 700;
 const ON_SCREEN = 0.8;
@@ -49,7 +49,7 @@ export function TourCard({ id, onSeen, onStop }: Props) {
   const last = at === points.length - 1;
   return (
     <aside className="tour" aria-label={tx.label}>
-      <span className="tour__cat"><LudexMark size={40} /></span>
+      <span className="tour__cat"><Mascot scene="hello" next="idle" scale={1} /></span>
       <div className="tour__text" role="status">
         <b>{text.title}</b>
         <p>{text.body}</p>

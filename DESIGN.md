@@ -134,7 +134,7 @@ components:
 
 Ludex est un meuble sombre et calme où les jaquettes sont la seule lumière. L'interface est monochrome, ses gris ne servent qu'à ranger : fond, surface, surface levée, filet. La couleur arrive par les images des jeux et par une seule teinte d'action, le turquoise du logo (ou l'accent choisi). Le jeu sélectionné prête sa couleur au contour de sa jaquette, et à rien d'autre.
 
-Le style s'appelle « Doux » (choisi le 23 décembre 2026) : lettres rondes, boutons en pilule, grands arrondis, comme le chat du logo. Une surface se détache par son ton, presque jamais par un trait.
+Le style s'appelle « Doux » (choisi le 23 décembre 2026) : lettres rondes, boutons en pilule, grands arrondis. Le chat du logo, en pixels, est le seul dessin anguleux. Une surface se détache par son ton, presque jamais par un trait.
 
 L'appli se pilote à la souris, au clavier et à la manette, sur un bureau comme sur une TV (mode canapé). Tout ce qui se clique a donc un focus visible, une cible d'au moins 24 px et un état choisi lisible sans couleur. Le survol éclaircit un fond ou un contour, il ne déplace rien ; seul l'appui fait un léger `scale`.
 
@@ -240,7 +240,7 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 - Durées : `--lx-dur-1` 120 ms (appui, info-bulle, fondu des libellés), `--lx-dur-2` 160 ms (survol, changement d'état), `--lx-dur-3` 220 ms (panneau, fiche, barre latérale, entrées), `--lx-dur-4` 400 ms (fondu d'image, entrée de l'écran d'accueil, entrée d'une page, fond de l'entrée ou de l'onglet choisi).
 - Les boucles d'ambiance (fonds du mode canapé, écran de lancement, chargement) gardent leurs durées longues.
 - Animations réduites : aucune animation ni transition (règle commune d'`app.css`). Un seul signal, `data-motion="reduced"` sur `<html>`, posé par `applyMotion` (réglage « Animations » de Ludex, ou Windows) : jamais `@media (prefers-reduced-motion)` dans le CSS, `reducedMotion()` et `scrollBehavior()` de `src/lib/accessibility.ts` dans le code.
-- Le chat du logo se lève au survol, une seule fois et sans boucle ; c'est la seule exception au « survol qui ne déplace rien ».
+- Le chat du logo sautille au survol, deux fois et sans boucle ; c'est la seule exception au « survol qui ne déplace rien ».
 
 ## Components
 
@@ -305,7 +305,7 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 - **Menu contextuel** (`.cmenu`) : surface levée, filet, rayon m, `--lx-elev-2` ; entrées 32 px à rayon `inner`.
 - **Dialogue** (`.report`) : voile du fond à 72 %, boîte de 600 px au plus (960 px pour « Noter ») sur `--lx-surface`, filet, rayon l, `--lx-elev-3` ; titre 20 px et fermeture en haut, un seul bouton d'accent.
 - **Toast** (`.toast`) : surface levée, rayon m, `--lx-elev-2` ; action « Annuler » en texte d'accent.
-- **Vide** (`.empty`) : le chat de Ludex en 88 px, endormi (réveillé après une recherche sans résultat), qui se lève au survol, titre 26 px, texte doux, actions secondaires.
+- **Vide** (`.empty`) : le chat animé de Ludex (`Mascot`), endormi (perdu après une recherche sans résultat), qui dit bonjour au survol puis s'arrête, titre 26 px, texte doux, actions secondaires.
 - **Chargement** (`.sk`) : reflet entre surface et surface levée, même forme que le contenu attendu.
 - **Erreur** (`.notice--error`) : texte `--lx-danger` et filet de danger à 40 %.
 

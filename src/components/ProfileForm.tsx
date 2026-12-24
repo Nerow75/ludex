@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { chooseProfilePhoto, MAX_CARD_NAME, saveProfile, type Profile } from "../lib/api";
 import { t } from "../lib/i18n";
+import { markSize } from "../lib/mark";
 import { CATS, cleanName, PHOTO, shownCat, shownPhoto } from "../lib/profile";
 import { useDialog } from "./focus";
 import { CloseIcon, ImageIcon, LudexMark } from "./Icons";
@@ -10,7 +11,7 @@ export function Avatar({ profile, size, className = "" }: { profile: Profile; si
   const photo = shownPhoto(profile);
   return (
     <span className={`avatar ${className}`} data-cat={photo ? undefined : shownCat(profile.avatar)} style={{ width: size, height: size }} aria-hidden="true">
-      {photo ? <img src={photo} alt="" draggable={false} /> : <LudexMark size={Math.round(size * 0.66)} />}
+      {photo ? <img src={photo} alt="" draggable={false} /> : <LudexMark size={markSize(size * 0.75)} />}
     </span>
   );
 }
