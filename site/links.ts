@@ -1,6 +1,6 @@
 const REPO = "https://github.com/Nerow75/ludex";
 
-export const NEXT_VERSION_PENDING = true;
+export const NEXT_VERSION_PENDING = false;
 
 export const LINKS = {
   repo: REPO,
