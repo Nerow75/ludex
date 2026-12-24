@@ -81,8 +81,8 @@ Chaque fichier garde les règles et les choix de son domaine. Un renvoi « voir 
 | touches à la grille, la vue liste, la recherche, la fiche à onglets, les versions d'un même jeu, le menu contextuel, la barre latérale, la barre de titre, les collections ou le mode canapé | `docs/claude/interface.md` |
 | touches à « Pour toi », au récap, à la rétro de l'année, au journal des jours ou aux statistiques | `docs/claude/recap-et-stats.md` |
 | touches à la section « Amis », à la carte joueur ou à un partage entre joueurs | `docs/claude/amis.md` |
-| touches aux avis (notes par critère), au tri par note ou à l'image à partager | `docs/claude/avis.md` |
-| touches au serveur (`server/`), aux profils en ligne, aux demandes d'amis, aux guides des joueurs ou à la modération | `docs/claude/espace-en-ligne.md` |
+| touches aux avis (notes par critère, avis des joueurs, anti-spoil), au tri par note ou à l'image à partager | `docs/claude/avis.md` |
+| touches au serveur (`server/`), aux profils en ligne, aux demandes d'amis, aux guides et avis des joueurs ou à la modération | `docs/claude/espace-en-ligne.md` |
 | touches aux couleurs, thèmes, accents, logos, espacements, rayons, composants, ou crées un écran | `DESIGN.md` (système), puis `docs/claude/design.md` (accessibilité, thèmes) |
 | ajoutes ou traduis un texte, ou touches au choix de langue | `docs/claude/langue.md` |
 | touches au site de présentation (`site/`), à ses textes ou à sa mise en ligne | `docs/claude/site.md` |

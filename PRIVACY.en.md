@@ -146,7 +146,7 @@ Only if you paste your personal GG.deals key in Settings > Accounts and Discord 
 
 ### Optional online space (no profile by default)
 
-A profile to find your friends and share your guides. Until you create one, Ludex sends nothing about you to this server, and the rest of Ludex works the same. There is no email and no password: a random key, encrypted for your Windows account (DPAPI) in `comptes.bin`, never shown to the interface, in the log, the Diagnostics or the export. The server only keeps a fingerprint of it.
+A profile to find your friends and share your guides and reviews. Until you create one, Ludex sends nothing about you to this server, and the rest of Ludex works the same. There is no email and no password: a random key, encrypted for your Windows account (DPAPI) in `comptes.bin`, never shown to the interface, in the log, the Diagnostics or the export. The server only keeps a fingerprint of it.
 
 | Host | When | Sent |
 | --- | --- | --- |
@@ -156,10 +156,12 @@ A profile to find your friends and share your guides. Until you create one, Lude
 | `ludex.a-nerow.fr` | Search, friend request, block, report | What you type or pick |
 | `ludex.a-nerow.fr` | With a profile: when a game's Achievements tab opens. Without a profile, or for an "Other" or emulated game: only after you click "See player guides" | The game's title and Steam number, not kept |
 | `ludex.a-nerow.fr` | When you publish, edit or vote for a guide | The guide, the game and achievement it is about; your vote |
+| `ludex.a-nerow.fr` | With a profile: when a game's page opens, then at most every 10 minutes for that game. Without a profile, or for an "Other" or emulated game: only after you click "See reviews" | The game's title and Steam number, not kept |
+| `ludex.a-nerow.fr` | When you choose to show a review to your friends or to all players, then each time you save it; when you vote for a review or report it | The game, your scores, your texts, whether you finished it, your playtime on that game if your profile shows it; your vote or report |
 
 Never sent: hidden games, the details of your sessions, your full game list. An "Other" or emulated game is never among your most played games.
 
-The server is run by the author of Ludex, in France. Cloudflare carries the traffic and sees your IP address; an encrypted backup is kept there for 28 days at most. Your friends see your profile, or every member if you choose so; your guides can be read by everyone. You can download or delete your profile in the "Friends" section. The full rules are at `https://ludex.a-nerow.fr`.
+The server is run by the author of Ludex, in France. Cloudflare carries the traffic and sees your IP address; an encrypted backup is kept there for 28 days at most. Your friends see your profile, or every member if you choose so; your guides can be read by everyone, and each review by your friends or by everyone, as you choose. A review you never publish stays on your PC. You can download or delete your profile in the "Friends" section. The full rules are at `https://ludex.a-nerow.fr`.
 
 ### Images
 
