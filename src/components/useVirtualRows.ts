@@ -7,10 +7,8 @@ interface Options {
   enabled: boolean;
   /** Nombre de rangées (grille) ou de lignes (liste). */
   count: number;
-  /** Rangée toujours rendue (jeu choisi : son focus, sa fiche, le défilement vers lui), -1 : aucune. */
+  /** Rangée toujours rendue (jeu choisi : son focus, le défilement vers lui), -1 : aucune. */
   keep: number;
-  /** Rangée sous laquelle la fiche est dépliée, -1 : aucune. */
-  extraRow: number;
   /** Hauteur estimée d'une rangée avant la première mesure. */
   estimate: number;
   /** Sélecteur d'une rangée rendue, enfant direct du conteneur (`:scope > .card`). */
@@ -30,7 +28,7 @@ const near = (a: number, b: number) => Math.abs(a - b) < 0.5;
 /**
  * Rangées à rendre d'une grille ou d'une liste longue : celles qui touchent l'écran plus une hauteur
  * d'écran de marge de chaque côté, et la rangée `keep`. Hauteurs mesurées sur le DOM (première rangée
- * rendue, écart du conteneur, fiche marges comprises), relues à chaque rendu et quand le conteneur change
+ * rendue, écart du conteneur), relues à chaque rendu et quand le conteneur change
  * de taille. Le plan suit le défilement : nouveau rendu seulement quand les rangées changent, fait avant
  * l'affichage de l'image suivante pour ne jamais montrer de vide.
  */
@@ -39,7 +37,6 @@ export function useVirtualRows(ref: RefObject<HTMLElement | null>, o: Options): 
   const shown = useRef(range);
   const [size, setSize] = useState(0);
   const [gap, setGap] = useState(0);
-  const [extraSize, setExtraSize] = useState(0);
   /** Haut de la rangée 0 dans le contenu de l'ancêtre qui défile. */
   const origin = useRef(0);
   const scroller = useRef<HTMLElement | null>(null);
@@ -48,11 +45,10 @@ export function useVirtualRows(ref: RefObject<HTMLElement | null>, o: Options): 
     count: o.count,
     size: size || o.estimate,
     gap,
-    extra: o.extraRow >= 0 && o.extraRow < o.count ? { row: o.extraRow, size: extraSize } : null,
   };
   const segments = o.enabled ? plan(rows, range, o.keep >= 0 ? [o.keep] : []) : null;
-  const live = useRef({ rows, segments, o, extraSize });
-  live.current = { rows, segments, o, extraSize };
+  const live = useRef({ rows, segments, o });
+  live.current = { rows, segments, o };
 
   /** Rangées proches de l'écran ; `sync` : rendu immédiat (défilement), avant que l'image soit peinte. */
   const update = useCallback((sync: boolean) => {
@@ -74,7 +70,7 @@ export function useVirtualRows(ref: RefObject<HTMLElement | null>, o: Options): 
   /** Relit les hauteurs et la position de la rangée 0, puis les rangées à rendre. */
   const measure = useCallback(() => {
     const box = ref.current;
-    const { rows, segments, o, extraSize } = live.current;
+    const { rows, segments, o } = live.current;
     if (!box || !o.enabled) return;
     const el = (scroller.current ??= scrollParent(box));
     const first = box.querySelector<HTMLElement>(o.item);
@@ -83,14 +79,6 @@ export function useVirtualRows(ref: RefObject<HTMLElement | null>, o: Options): 
     if (h && Math.abs(h - rows.size) > 0.01) setSize(h);
     const g = parseFloat(getComputedStyle(box).rowGap) || 0;
     if (!near(g, rows.gap)) setGap(g);
-    const strip = box.querySelector<HTMLElement>(":scope > .strip");
-    if (strip) {
-      const cs = getComputedStyle(strip);
-      const e = strip.getBoundingClientRect().height + (parseFloat(cs.marginTop) || 0) + (parseFloat(cs.marginBottom) || 0);
-      if (!near(e, extraSize)) setExtraSize(e);
-    }
-    // La première rangée rendue est toujours avant la fiche (la rangée de la fiche est gardée) :
-    // sa position ne dépend donc pas de la hauteur de la fiche.
     const firstRow = segments?.find((s) => s.kind === "rows");
     if (first && firstRow?.kind === "rows") {
       const y = first.getBoundingClientRect().top - el.getBoundingClientRect().top + el.scrollTop;
@@ -104,7 +92,7 @@ export function useVirtualRows(ref: RefObject<HTMLElement | null>, o: Options): 
     measure();
   });
 
-  // Défilement et changements de taille (fenêtre, fiche qui change d'onglet, colonnes).
+  // Défilement et changements de taille (fenêtre, colonnes).
   useEffect(() => {
     const box = ref.current;
     if (!o.enabled || !box) return;

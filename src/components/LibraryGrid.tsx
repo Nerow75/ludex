@@ -59,7 +59,6 @@ export function LibraryGrid({ games, size, selectedId, ambient, meta, playing, o
     enabled: games.length >= VIRTUAL_MIN && !virtualDisabled(),
     count: Math.ceil(games.length / cols),
     keep: selRow,
-    extraRow: -1,
     estimate: Math.max(200, cardWidth * 1.5 + TEXT_H),
     item: ":scope > .card",
   });

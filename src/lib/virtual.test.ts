@@ -2,9 +2,7 @@ import { describe, expect, it } from "vitest";
 import { nextRange, plan, revealScroll, rowAt, rowEnd, rowsBetween, rowTop, totalHeight, type Rows, type Segment } from "./virtual";
 
 // Grille : rangées de 250 px séparées de 24 px (pas de 274 px).
-const grille: Rows = { count: 100, size: 250, gap: 24, extra: null };
-// Même grille, fiche de 600 px sous la rangée 10.
-const fiche: Rows = { ...grille, extra: { row: 10, size: 600 } };
+const grille: Rows = { count: 100, size: 250, gap: 24 };
 
 /** Hauteur rendue d'un plan : rangées et cales, un écart entre deux éléments. */
 function rendu(rows: Rows, segments: Segment[]): number {
@@ -18,10 +16,6 @@ function rendu(rows: Rows, segments: Segment[]): number {
       for (let i = s.first; i <= s.last; i++) {
         h += rows.size;
         items += 1;
-        if (rows.extra?.row === i) {
-          h += rows.extra.size;
-          items += 1;
-        }
       }
     }
   }
@@ -39,7 +33,6 @@ function hautRendu(rows: Rows, segments: Segment[], row: number): number | null 
     for (let i = s.first; i <= s.last; i++) {
       if (i === row) return y;
       y += rows.size + rows.gap;
-      if (rows.extra?.row === i) y += rows.extra.size + rows.gap;
     }
   }
   return null;
@@ -54,13 +47,6 @@ describe("positions des rangées", () => {
     expect(totalHeight({ ...grille, count: 0 })).toBe(0);
   });
 
-  it("décale les rangées qui suivent la fiche", () => {
-    expect(rowTop(fiche, 10)).toBe(2740);
-    expect(rowEnd(fiche, 10)).toBe(2740 + 250 + 24 + 600);
-    expect(rowTop(fiche, 11)).toBe(11 * 274 + 624);
-    expect(totalHeight(fiche)).toBe(totalHeight(grille) + 624);
-  });
-
   it("retrouve la rangée sous une hauteur", () => {
     expect(rowAt(grille, 0)).toBe(0);
     expect(rowAt(grille, 249)).toBe(0);
@@ -71,18 +57,9 @@ describe("positions des rangées", () => {
     expect(rowAt(grille, 1e9)).toBe(99);
   });
 
-  it("compte la fiche avec sa rangée", () => {
-    expect(rowAt(fiche, rowTop(fiche, 10) + 10)).toBe(10);
-    expect(rowAt(fiche, rowTop(fiche, 10) + 700)).toBe(10);
-    expect(rowAt(fiche, rowTop(fiche, 11) - 10)).toBe(11);
-    expect(rowAt(fiche, rowTop(fiche, 11) + 5)).toBe(11);
-    expect(rowAt(fiche, rowTop(fiche, 40) + 5)).toBe(40);
-    for (let i = 0; i < 100; i++) expect(rowAt(fiche, rowTop(fiche, i))).toBe(i);
-  });
-
-  it("gère la fiche sous la dernière rangée", () => {
-    const fin: Rows = { ...grille, extra: { row: 99, size: 600 } };
-    expect(rowAt(fin, totalHeight(fin) - 1)).toBe(99);
+  it("retrouve chaque rangée depuis son haut", () => {
+    expect(rowAt(grille, rowTop(grille, 40) + 5)).toBe(40);
+    for (let i = 0; i < 100; i++) expect(rowAt(grille, rowTop(grille, i))).toBe(i);
   });
 
   it("donne les rangées d'un intervalle", () => {
@@ -110,8 +87,8 @@ describe("plan", () => {
     expect(hautRendu(grille, p, 30)).toBe(rowTop(grille, 30));
   });
 
-  it("garde la rangée choisie, loin de l'écran, avec sa fiche", () => {
-    const p = plan(fiche, [60, 70], [10]);
+  it("garde la rangée choisie, loin de l'écran", () => {
+    const p = plan(grille, [60, 70], [10]);
     expect(p).toEqual([
       { kind: "space", size: 10 * 250 + 9 * 24 },
       { kind: "rows", first: 10, last: 10 },
@@ -119,8 +96,8 @@ describe("plan", () => {
       { kind: "rows", first: 60, last: 70 },
       { kind: "space", size: 29 * 250 + 28 * 24 },
     ]);
-    expect(rendu(fiche, p)).toBe(totalHeight(fiche));
-    for (const r of [10, 60, 65, 70]) expect(hautRendu(fiche, p, r)).toBe(rowTop(fiche, r));
+    expect(rendu(grille, p)).toBe(totalHeight(grille));
+    for (const r of [10, 60, 65, 70]) expect(hautRendu(grille, p, r)).toBe(rowTop(grille, r));
   });
 
   it("fond une rangée gardée voisine de l'intervalle", () => {
@@ -133,10 +110,10 @@ describe("plan", () => {
   });
 
   it("garde une rangée après l'intervalle", () => {
-    const p = plan(fiche, [0, 4], [10]);
+    const p = plan(grille, [0, 4], [10]);
     expect(p.map((s) => s.kind)).toEqual(["rows", "space", "rows", "space"]);
-    expect(rendu(fiche, p)).toBe(totalHeight(fiche));
-    expect(hautRendu(fiche, p, 10)).toBe(rowTop(fiche, 10));
+    expect(rendu(grille, p)).toBe(totalHeight(grille));
+    expect(hautRendu(grille, p, 10)).toBe(rowTop(grille, 10));
   });
 
   it("ignore les rangées hors bornes et une liste vide", () => {
@@ -149,10 +126,10 @@ describe("plan", () => {
 
   it("tombe juste pour n'importe quel intervalle", () => {
     for (const [a, b, k] of [[0, 0, 99], [99, 99, 0], [40, 41, 42], [12, 80, 11], [50, 52, 10]] as const) {
-      const p = plan(fiche, [a, b], [k]);
-      expect(rendu(fiche, p)).toBe(totalHeight(fiche));
-      expect(hautRendu(fiche, p, k)).toBe(rowTop(fiche, k));
-      expect(hautRendu(fiche, p, a)).toBe(rowTop(fiche, a));
+      const p = plan(grille, [a, b], [k]);
+      expect(rendu(grille, p)).toBe(totalHeight(grille));
+      expect(hautRendu(grille, p, k)).toBe(rowTop(grille, k));
+      expect(hautRendu(grille, p, a)).toBe(rowTop(grille, a));
     }
   });
 });
@@ -169,7 +146,7 @@ describe("revealScroll", () => {
   it("aligne aussi en haut un bloc situé en dessous", () => {
     expect(revealScroll(0, 20000, 20500, view, 16, 56)).toBe(19984);
   });
-  it("ne bouge plus une fois le haut aligné, même si la fiche grandit au-delà de l'écran", () => {
+  it("ne bouge plus une fois le haut aligné, même si le bloc grandit au-delà de l'écran", () => {
     expect(revealScroll(19984, 20000, 20500, view, 16, 56)).toBe(19984);
     expect(revealScroll(19984, 20000, 21500, view, 16, 56)).toBe(19984);
   });
@@ -199,10 +176,10 @@ describe("nextRange", () => {
     let rangees: [number, number] = [0, 0];
     let changements = 0;
     for (const y of [...Array.from({ length: 200 }, (_, i) => i * 90), ...Array.from({ length: 200 }, (_, i) => 18000 - i * 90), 25000, 0]) {
-      const suivantes = nextRange(fiche, rangees, y, vue);
+      const suivantes = nextRange(grille, rangees, y, vue);
       if (suivantes !== rangees) changements++;
       rangees = suivantes;
-      const [premiere, derniere] = rowsBetween(fiche, y, y + vue);
+      const [premiere, derniere] = rowsBetween(grille, y, y + vue);
       expect(rangees[0]).toBeLessThanOrEqual(premiere);
       expect(rangees[1]).toBeGreaterThanOrEqual(derniere);
     }

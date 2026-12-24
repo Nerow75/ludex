@@ -56,7 +56,7 @@ export const SHELF_WHOLE = 60;
 const SHELF_AROUND = 24;
 
 export function shelfPlan(count: number, at: number, focus: number): Segment[] {
-  const rows = { count, size: 1, gap: 0, extra: null };
+  const rows = { count, size: 1, gap: 0 };
   if (count <= SHELF_WHOLE) return plan(rows, [0, count - 1]);
   const near = focus < 0 ? [] : Array.from({ length: SHELF_AROUND * 2 + 1 }, (_, i) => focus - SHELF_AROUND + i);
   return plan(rows, [at - SHELF_AROUND, at + SHELF_AROUND], near);

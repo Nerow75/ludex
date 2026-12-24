@@ -66,7 +66,6 @@ export function LibraryList({ games, selectedId, ambient, sort, playing, onSort,
     enabled: games.length >= VIRTUAL_MIN && !virtualDisabled(),
     count: games.length,
     keep: index,
-    extraRow: -1,
     estimate: ROW_H,
     item: ":scope > .lrow",
   });

@@ -43,7 +43,6 @@ export function OwnedGrid({ games, filter, job, label, onInstall, handle }: Prop
     enabled: games.length >= VIRTUAL_MIN,
     count: Math.ceil(games.length / cols),
     keep: index < 0 ? -1 : Math.floor(index / cols),
-    extraRow: -1,
     estimate: Math.max(120, (tileWidth * 215) / 460 + TEXT_H),
     item: ":scope > .owned",
   });

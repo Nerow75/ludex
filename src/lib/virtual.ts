@@ -5,27 +5,21 @@
 /** Nombre de jeux à partir duquel la grille et la liste ne rendent que les rangées proches de l'écran. */
 export const VIRTUAL_MIN = 300;
 
-/**
- * Rangées de la grille (ou lignes de la liste) : toutes de même hauteur `size`, séparées par `gap`.
- * `extra` : élément inséré sous une rangée (la fiche dépliée), de hauteur `size`, suivi lui aussi de `gap`.
- */
+/** Rangées de la grille (ou lignes de la liste) : toutes de même hauteur `size`, séparées par `gap`. */
 export interface Rows {
   count: number;
   size: number;
   gap: number;
-  extra: { row: number; size: number } | null;
 }
 
 /** Haut d'une rangée, depuis le haut de la première. */
 export function rowTop(rows: Rows, i: number): number {
-  const { size, gap, extra } = rows;
-  return i * (size + gap) + (extra && i > extra.row ? extra.size + gap : 0);
+  return i * (rows.size + rows.gap);
 }
 
-/** Bas d'une rangée, fiche comprise si elle est dessous. */
+/** Bas d'une rangée. */
 export function rowEnd(rows: Rows, i: number): number {
-  const { size, gap, extra } = rows;
-  return rowTop(rows, i) + size + (extra && extra.row === i ? gap + extra.size : 0);
+  return rowTop(rows, i) + rows.size;
 }
 
 /** Hauteur totale des rangées. */
@@ -35,18 +29,11 @@ export function totalHeight(rows: Rows): number {
 
 /** Rangée qui occupe la hauteur `y` (un écart compte pour la rangée qui le suit), bornée aux rangées existantes. */
 export function rowAt(rows: Rows, y: number): number {
-  const { count, size, gap, extra } = rows;
+  const { count, size, gap } = rows;
   if (count <= 0) return 0;
   const step = size + gap;
   if (step <= 0) return 0;
-  const last = count - 1;
-  if (extra && extra.row < last) {
-    // Sous la fiche, les rangées sont décalées de sa hauteur.
-    const after = rowTop(rows, extra.row + 1);
-    if (y >= after - gap) return Math.min(last, extra.row + 1 + Math.max(0, Math.floor((y - after + gap) / step)));
-    if (y >= rowTop(rows, extra.row)) return extra.row;
-  }
-  return Math.min(last, Math.max(0, Math.floor((y + gap) / step)));
+  return Math.min(count - 1, Math.max(0, Math.floor((y + gap) / step)));
 }
 
 /** Première et dernière rangées qui touchent l'intervalle `[top, bottom]` (coordonnées des rangées). */
@@ -68,7 +55,7 @@ export function nextRange(rows: Rows, current: [number, number], top: number, vi
 export type Segment = { kind: "rows"; first: number; last: number } | { kind: "space"; size: number };
 
 /**
- * Plan de rendu : rangées `[first, last]` plus les rangées `keep` (jeu choisi : son focus, sa fiche),
+ * Plan de rendu : rangées `[first, last]` plus les rangées `keep` (jeu choisi : son focus),
  * les rangées absentes remplacées par des cales. Une cale occupe la place d'une rangée de la grille,
  * donc elle a un écart de chaque côté : sa hauteur les déduit pour que tout tombe au pixel.
  */
@@ -101,11 +88,10 @@ export function plan(rows: Rows, [first, last]: [number, number], keep: readonly
 }
 
 /**
- * Défilement qui montre un bloc (jaquette et fiche dépliée dessous) : `top` et `bottom` dans le contenu
+ * Défilement qui montre un bloc (jaquette ou ligne) : `top` et `bottom` dans le contenu
  * de l'ancêtre qui défile, `view` sa hauteur visible, `padTop` et `padBottom` ses marges de défilement.
  * Bloc déjà entier à l'écran = défilement inchangé ; sinon haut du bloc aligné en haut de l'écran, d'où
- * qu'il vienne : la fiche a toute la place dessous, et une fiche qui grandit ensuite (onglets lus après
- * coup) ne fait plus bouger la jaquette. Jamais négatif.
+ * qu'il vienne. Jamais négatif.
  */
 export function revealScroll(scroll: number, top: number, bottom: number, view: number, padTop = 0, padBottom = 0): number {
   if (top >= scroll + padTop && bottom <= scroll + view - padBottom) return scroll;
