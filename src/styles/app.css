@@ -156,6 +156,7 @@ kbd {
 .sk--tile:has(.mascot) { display: grid; place-items: center; }
 .skeleton .resume__grid { margin: var(--lx-space-3) 0 0; }
 .empty { display: flex; flex-direction: column; align-items: center; text-align: center; gap: var(--lx-space-3); max-width: 540px; margin: 0 auto; padding: var(--lx-space-16) var(--lx-space-6); }
+.crash { display: grid; place-items: center; min-height: 100vh; }
 .empty__cat { margin-top: calc(var(--lx-space-10) * -1); }
 .empty h3 { font-size: var(--lx-fs-2xl); }
 .empty p { color: var(--lx-text-2); font-size: var(--lx-fs-m); }

@@ -277,5 +277,10 @@ export default {
   inGame: "En jeu",
   playGame: (title: string) => `Jouer à ${title}`,
   skeleton: "Recherche de tes jeux",
+  crash: {
+    title: "Cet écran n'a pas pu s'afficher",
+    body: "Tes jeux et tes données ne sont pas touchés. Recharge l'affichage pour revenir à l'accueil.",
+    reload: "Recharger l'affichage",
+  },
   inlineInputHint: "Entrée pour valider, Échap pour annuler",
 };

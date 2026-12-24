@@ -175,6 +175,15 @@ describe("dates", () => {
     expect(formatDateTime(ts)).toBe("10 décembre 2020 à 14:23");
     expect(formatClock(ts)).toBe("14:23");
   });
+  it("une date impossible donne un texte vide, jamais une erreur", () => {
+    for (const impossible of [18446744073709551615, NaN, Infinity]) {
+      expect(formatDate(impossible)).toBe("");
+      expect(formatDateTime(impossible)).toBe("");
+      expect(formatClock(impossible)).toBe("");
+    }
+    expect(formatDay("pas-une-date")).toBe("");
+    expect(formatMonthShort(new Date(NaN))).toBe("");
+  });
   it("formatClock passe à l'heure d'été", () => {
     expect(formatClock(Date.UTC(2026, 6, 1, 12, 5) / 1000)).toBe("14:05");
   });

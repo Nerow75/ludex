@@ -260,5 +260,10 @@ export default {
   inGame: "In game",
   playGame: (title: string) => `Play ${title}`,
   skeleton: "Looking for your games",
+  crash: {
+    title: "This screen couldn't be displayed",
+    body: "Your games and data are untouched. Reload the display to go back to the home screen.",
+    reload: "Reload the display",
+  },
   inlineInputHint: "Enter to confirm, Esc to cancel",
 } satisfies typeof fr;

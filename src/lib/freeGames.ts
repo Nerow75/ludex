@@ -1,7 +1,7 @@
 // Textes des jeux gratuits d'Epic (bloc « Gratuits sur Epic » de l'écran « Jeux offerts ») et du toast
 // d'une nouvelle fournée.
 import type { FreeOffer } from "./api";
-import { relativeTime } from "./format";
+import { relativeTime, writeDate } from "./format";
 import { locale, t } from "./i18n";
 
 const formats = new Map<string, Intl.DateTimeFormat>();
@@ -16,12 +16,12 @@ function df(options: Intl.DateTimeFormatOptions): Intl.DateTimeFormat {
 }
 
 /** « 26 novembre » (« November 26 »). */
-export const freeDay = (ts: number): string => df({ day: "numeric", month: "long" }).format(new Date(ts * 1000));
+export const freeDay = (ts: number): string => writeDate(df({ day: "numeric", month: "long" }), new Date(ts * 1000));
 
 /** « jeudi 26 novembre, 17:00 » : fin d'une offre en cours, heure comprise (Epic change le jeudi). */
 export const freeDeadline = (ts: number): string => {
   const date = new Date(ts * 1000);
-  return `${df({ weekday: "long", day: "numeric", month: "long" }).format(date)}, ${df({ hour: "2-digit", minute: "2-digit" }).format(date)}`;
+  return Number.isNaN(date.getTime()) ? "" : `${df({ weekday: "long", day: "numeric", month: "long" }).format(date)}, ${df({ hour: "2-digit", minute: "2-digit" }).format(date)}`;
 };
 
 /** Ligne sous le titre : « Gratuit jusqu'au … » ou « Gratuit du 26 novembre au 3 décembre ». */

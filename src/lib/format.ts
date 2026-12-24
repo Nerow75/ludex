@@ -96,7 +96,9 @@ function df(options: Intl.DateTimeFormatOptions): Intl.DateTimeFormat {
   return format;
 }
 
-export const formatMonthShort = (date: Date): string => df({ month: "short" }).format(date).replace(".", "").replace("Tháng ", "Th");
+export const writeDate = (format: Intl.DateTimeFormat, date: Date): string => (Number.isNaN(date.getTime()) ? "" : format.format(date));
+
+export const formatMonthShort = (date: Date): string => writeDate(df({ month: "short" }), date).replace(".", "").replace("Tháng ", "Th");
 
 const FULL_DATE: Intl.DateTimeFormatOptions = { day: "numeric", month: "long", year: "numeric" };
 const CLOCK: Intl.DateTimeFormatOptions = { hour: "2-digit", minute: "2-digit" };
@@ -128,12 +130,12 @@ export function installNote(state: InstallState, launcher: string): string | nul
 }
 
 /** « 10 décembre 2020 » (« December 10, 2020 » en anglais). */
-export const formatDate = (ts: number) => df(FULL_DATE).format(new Date(ts * 1000));
+export const formatDate = (ts: number) => writeDate(df(FULL_DATE), new Date(ts * 1000));
 
 /** « 10 décembre 2020 à 14:23 » (« December 10, 2020 at 02:23 PM » en anglais). */
 export const formatDateTime = (ts: number) => {
   const date = new Date(ts * 1000);
-  return t.common.time.dateAt(df(FULL_DATE).format(date), df(CLOCK).format(date));
+  return Number.isNaN(date.getTime()) ? "" : t.common.time.dateAt(df(FULL_DATE).format(date), df(CLOCK).format(date));
 };
 
 /** Petites tailles comprises : « 12 Ko », « 1,4 Mo », « 2,1 Go » (« 1.4 MB » en anglais). */
@@ -169,10 +171,10 @@ export function relativeDay(date: string): string {
 }
 
 /** « mercredi 18 novembre 2026 » (« Wednesday, November 18, 2026 »), pour une date `AAAA-MM-JJ`. */
-export const formatDay = (date: string) => df({ weekday: "long", day: "numeric", month: "long", year: "numeric" }).format(dayOf(date));
+export const formatDay = (date: string) => writeDate(df({ weekday: "long", day: "numeric", month: "long", year: "numeric" }), dayOf(date));
 
 /** « 14:05 » (« 02:05 PM » en anglais). */
-export const formatClock = (ts: number) => df(CLOCK).format(new Date(ts * 1000));
+export const formatClock = (ts: number) => writeDate(df(CLOCK), new Date(ts * 1000));
 
 /** Options de lancement pour une mention courte : coupées à `max` caractères (entre deux options si possible). */
 export function shortArgs(text: string, max = 40): string {

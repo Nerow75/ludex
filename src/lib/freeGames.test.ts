@@ -33,6 +33,10 @@ describe("dates des offres", () => {
     expect(offerMeta(offre())).toBe("Gratuit jusqu'au jeudi 26 novembre, 17:00");
   });
 
+  it("une date impossible donne un texte vide, jamais une erreur", () => {
+    expect(freeDay(Infinity)).toBe("");
+    expect(freeDeadline(18446744073709551615)).toBe("");
+  });
   it("donne la période d'une offre à venir", () => {
     expect(offerMeta(bientot)).toBe("Gratuit du 26 novembre au 3 décembre");
   });

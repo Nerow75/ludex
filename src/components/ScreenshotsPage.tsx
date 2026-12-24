@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type FocusEvent } from "react";
 import { allScreenshots, type Screenshot, type ScreenshotGroup } from "../lib/api";
-import { formatDate } from "../lib/format";
+import { formatDate, writeDate } from "../lib/format";
 import { locale, t, useLang } from "../lib/i18n";
 import { remember, remembered } from "../lib/library";
 import {
@@ -34,7 +34,7 @@ function shortDate(ts: number): string {
     f = new Intl.DateTimeFormat(loc, { day: "numeric", month: "short", year: "numeric" });
     shortFormats.set(loc, f);
   }
-  return f.format(new Date(ts * 1000));
+  return writeDate(f, new Date(ts * 1000));
 }
 
 /** Entrée « Toutes les captures » en tête de la liste. */
