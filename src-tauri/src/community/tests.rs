@@ -1,4 +1,4 @@
-use super::client::{GuideReason, GuideText, Relation, Role, Visibility};
+use super::client::{GuideReason, GuideText, PlayerReview, Relation, ReviewReason, Role, Visibility};
 use super::*;
 use crate::collections::Status;
 use crate::library::{AchievementStore, Achievements, Launch};
@@ -169,6 +169,26 @@ fn full_exchange_with_a_local_server() {
     assert_eq!(hub.my_guides(&ana).unwrap().len(), 1);
     hub.delete_guide(&ana, &guide.id).unwrap();
     assert!(hub.my_guides(&ana).unwrap().is_empty());
+    let mut rated = game(Platform::Steam, "1145360", "Hades", 300);
+    rated.status = Some(Status::Done);
+    rated.review = serde_json::from_str::<crate::review::Review>(r#"{"scores":{"story":90,"sound":85},"text":"Un grand jeu","spoiler":"La fin"}"#).unwrap().clean();
+    let note = reviews::text_of(&rated, Visibility::Friends, true).unwrap();
+    assert_eq!((note.overall, note.minutes, note.finished), (88, Some(300), true));
+    let mine = hub.save_review(&ana, &about, &note).unwrap();
+    assert_eq!((mine.mine, mine.minutes, mine.spoiler.as_deref()), (true, None, Some("La fin")));
+    assert!(hub.game_reviews(None, &elsewhere).unwrap().reviews.iter().all(|r| r.id != mine.id));
+    let seen = hub.friend_reviews(&bob).unwrap();
+    assert_eq!((seen.len(), seen[0].overall, seen[0].friend), (1, 88, true));
+    let open = hub.save_review(&ana, &elsewhere, &client::ReviewText { audience: Visibility::Everyone, ..note }).unwrap();
+    assert_eq!(open.id, mine.id);
+    let all = hub.game_reviews(None, &elsewhere).unwrap();
+    assert!(all.count >= 1 && all.average.is_some() && all.reviews.iter().any(|r| r.id == mine.id));
+    assert_eq!(hub.vote_review(&bob, &mine.id, true).unwrap().useful, 1);
+    hub.report_review(&bob, &mine.id, ReviewReason::Spoiler, None).unwrap();
+    let theirs = hub.member_reviews(&bob, Some(&me.person.id)).unwrap();
+    assert_eq!((theirs.reviews.len(), theirs.common, theirs.agreement), (1, 0, None));
+    hub.delete_review(&ana, &mine.id).unwrap();
+    assert!(hub.member_reviews(&ana, None).unwrap().reviews.is_empty());
     hub.block(&ana, &other.person.id, true).unwrap();
     assert_eq!(hub.find(&bob, &me.friend_code), Ok(None));
     assert_eq!(hub.people(&ana).unwrap().blocked.len(), 1);
@@ -205,4 +225,47 @@ fn received_guides_are_cleaned() {
     assert_eq!((list[0].title.as_str(), list[0].body.as_str(), list[0].lang.as_str()), ("Bien finir", "Un pas.\n\nDeux.", "fr"));
     let request = seen.join().unwrap();
     assert!(request.starts_with("POST /rpc/game_guides ") && !request.contains("X-Ludex-Key"));
+}
+
+fn received(steam: Option<i32>, title_key: &str) -> PlayerReview {
+    serde_json::from_value(serde_json::json!({
+        "id": ID, "author": "Ana", "mine": false, "friend": true, "steam": steam, "titleKey": title_key, "game": "Hades", "audience": "everyone",
+        "overall": 90, "bodySpoiler": false, "hidden": false, "lang": "fr", "finished": true, "useful": 0, "voted": false, "updatedAt": 5
+    }))
+    .unwrap()
+}
+
+#[test]
+fn a_review_is_tied_to_my_own_copy_of_the_game() {
+    let mut hidden = game(Platform::Steam, "7", "Secret", 0);
+    hidden.hidden = true;
+    let games = vec![game(Platform::Gog, "9", "Hades", 0), game(Platform::Steam, "1145360", "Hades", 0), game(Platform::Steam, "20", "Doom", 0), hidden];
+    let mut found = vec![received(Some(1145360), "hades"), received(None, "hades"), received(Some(21), "doom"), received(None, "secret"), received(None, "autre")];
+    reviews::place(&mut found, &games);
+    let ids: Vec<Option<&str>> = found.iter().map(|r| r.game_id.as_deref()).collect();
+    assert_eq!(ids, vec![Some(games[1].id.as_str()), Some(games[0].id.as_str()), None, None, None]);
+}
+
+#[test]
+fn a_review_without_any_score_is_not_sent() {
+    let mut g = game(Platform::Steam, "1", "Hades", 60);
+    assert_eq!(reviews::text_of(&g, Visibility::Everyone, true), None);
+    g.review = crate::review::Review { overall: Some(70), ..Default::default() }.clean();
+    let sent = reviews::text_of(&g, Visibility::Everyone, false).unwrap();
+    assert_eq!((sent.overall, sent.minutes, sent.finished, sent.body), (70, None, false, None));
+}
+
+#[test]
+fn received_reviews_are_cleaned() {
+    let (base, seen) = serve(
+        "200 OK",
+        r#"{"count":1,"average":250,"scores":{"story":80,"sound":101},"reviews":[{"id":"11111111-1111-1111-1111-111111111111","author":"Ana\u202e","mine":false,"friend":false,"steam":1,"titleKey":"hades","game":"Hades","audience":"everyone","overall":90,"scores":{"story":90},"body":" Un\u0007  pas ","spoiler":null,"bodySpoiler":true,"hidden":false,"removedReason":null,"lang":"fr<","minutes":null,"finished":false,"useful":2,"voted":false,"updatedAt":5,"later":1}]}"#,
+    );
+    let found = Client::new(base).game_reviews(None, &guides::subject(&game(Platform::Steam, "1", "Hades", 0), None).unwrap()).unwrap();
+    assert_eq!((found.average, found.scores.len()), (None, 1));
+    let r = &found.reviews[0];
+    assert_eq!((r.author.as_str(), r.body.as_deref(), r.lang.as_str(), r.body_spoiler), ("Ana", Some("Un pas"), "fr", true));
+    assert!(seen.join().unwrap().starts_with("POST /rpc/game_reviews "));
+    let shown = serde_json::to_value(r).unwrap();
+    assert!(shown.get("titleKey").is_none() && shown.get("steam").is_none());
 }
