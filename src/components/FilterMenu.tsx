@@ -39,14 +39,14 @@ export function FilterMenu({ status, facets, moods, genres, tags, scores, result
   useEffect(() => {
     if (!open) return;
     const outside = (e: Event) => {
-      if (!root.current?.contains(e.target as Node)) setOpen(false);
+      if (!root.current?.contains(e.target as Node) && !(e.target as Element).closest?.(".cmenu-layer")) setOpen(false);
     };
     document.addEventListener("pointerdown", outside, true);
     return () => document.removeEventListener("pointerdown", outside, true);
   }, [open]);
 
   useEffect(() => {
-    if (open && button.current?.matches(":focus-visible")) panel.current?.querySelector<HTMLElement>("button")?.focus();
+    if (open && (document.documentElement.dataset.input === "keys" || button.current?.matches(":focus-visible"))) panel.current?.querySelector<HTMLElement>("button")?.focus();
   }, [open]);
 
   const close = () => {
@@ -90,7 +90,7 @@ export function FilterMenu({ status, facets, moods, genres, tags, scores, result
       className="fmenu"
       ref={root}
       onBlur={(e) => {
-        if (e.relatedTarget && !root.current?.contains(e.relatedTarget)) setOpen(false);
+        if (e.relatedTarget && !root.current?.contains(e.relatedTarget) && !e.relatedTarget.closest(".cmenu-layer")) setOpen(false);
       }}
     >
       <button ref={button} type="button" className={`pick fmenu__open${active > 0 ? " is-on" : ""}`} aria-expanded={open} aria-haspopup="dialog" onClick={() => setOpen((v) => !v)}>

@@ -67,6 +67,7 @@ export function FilterRow<T extends string>({ label, items, active, nav, onPick 
             value=""
             aria-label={t.app.bar.moreLabel}
             title={t.app.bar.moreLabel}
+            data-nav-pad={nav || undefined}
             onChange={(e) => onPick(e.target.value as T)}
             onKeyDown={(e) => e.stopPropagation()}
           >

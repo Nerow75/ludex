@@ -212,6 +212,7 @@ export default {
   },
   keys: {
     navigate: "navigate",
+    choose: "choose",
     play: "play",
     details: "details",
     favorite: "favorite",

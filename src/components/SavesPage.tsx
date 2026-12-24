@@ -67,7 +67,7 @@ export function SavesPage({ games }: { games: readonly Game[] }) {
       <div className="bar">
         <h2>{t.fiche.saves.page}{overview && <span><span className="sr-only">, </span>{overview.games.length}</span>}</h2>
         {rows.length > 1 && (
-          <select className="bar__select" value={sort} aria-label={t.app.bar.sortLabel} onChange={(e) => changeSort(e.target.value as SavesSort)} onKeyDown={(e) => e.stopPropagation()}>
+          <select className="bar__select" data-nav-pad value={sort} aria-label={t.app.bar.sortLabel} onChange={(e) => changeSort(e.target.value as SavesSort)} onKeyDown={(e) => e.stopPropagation()}>
             {SAVES_SORTS.map((s) => <option key={s} value={s}>{SAVES_SORT_LABEL[s]}</option>)}
           </select>
         )}

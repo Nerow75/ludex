@@ -1,7 +1,27 @@
-import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState, type FC } from "react";
 import { createPortal } from "react-dom";
 import { placeMenu, placeSubmenu, stepEntry, type MenuAction, type MenuEntry, type Point } from "../lib/contextMenu";
-import { CheckIcon, ChevronRightIcon } from "./Icons";
+import { BoardIcon, CheckIcon, ChevronRightIcon, EyeOffIcon, FolderIcon, ImageIcon, InfoIcon, ListIcon, NoteIcon, PencilIcon, PlayIcon, PlusIcon, ShortcutIcon, StackIcon, StarIcon, TagIcon, UndoIcon } from "./Icons";
+
+const ENTRY_ICON: Record<string, FC> = {
+  play: PlayIcon,
+  versions: ListIcon,
+  open: InfoIcon,
+  favorite: () => <StarIcon />,
+  status: BoardIcon,
+  review: NoteIcon,
+  collections: TagIcon,
+  separate: UndoIcon,
+  link: StackIcon,
+  folder: FolderIcon,
+  shortcut: ShortcutIcon,
+  rename: PencilIcon,
+  images: ImageIcon,
+  hide: EyeOffIcon,
+  "col-new": PlusIcon,
+};
+
+const hasMark = (e: MenuEntry<unknown>) => e.kind !== "separator" && (e.key in ENTRY_ICON || (e.kind === "item" && !!e.role));
 
 interface Props<A> {
   entries: MenuEntry<A>[];
@@ -69,6 +89,7 @@ export function ContextMenu<A = MenuAction>({ entries, at, label, keyboard, onAc
           ? root.current?.children[active]?.firstElementChild
           : root.current;
     (target as HTMLElement | null | undefined)?.focus({ preventScroll: true });
+    if (target !== root.current) target?.scrollIntoView({ block: "nearest" });
   }, [pos, subPos, active, sub?.active, sub?.focus]);
 
   // Clic ailleurs, fenêtre qui perd le focus, redimensionnée ou défilée : le menu se ferme.
@@ -144,8 +165,15 @@ export function ContextMenu<A = MenuAction>({ entries, at, label, keyboard, onAc
     e.preventDefault();
   };
 
+  const marked = { root: entries.some(hasMark), sub: children.some(hasMark) };
+
   const renderEntry = (entry: MenuEntry<A>, i: number, inSub: boolean) => {
     if (entry.kind === "separator") return <li key={entry.key} role="separator" className="cmenu__sep" />;
+    const Icon = ENTRY_ICON[entry.key];
+    const checked = entry.kind === "item" && !!entry.checked;
+    const mark = (inSub ? marked.sub : marked.root) && (
+      <span className={`cmenu__check ${checked ? "is-on" : ""}`}>{checked ? <CheckIcon /> : Icon && <Icon />}</span>
+    );
     const isActive = inSub ? sub?.active === i : active === i;
     const hover = () => {
       if (inSub) setSub((s) => s && { ...s, active: i, focus: true });
@@ -168,7 +196,7 @@ export function ContextMenu<A = MenuAction>({ entries, at, label, keyboard, onAc
             onPointerMove={() => !open && hover()}
             onClick={() => choose(i, false)}
           >
-            <span className="cmenu__check" />
+            {mark}
             <span className="cmenu__label">{entry.label}</span>
             <ChevronRightIcon />
           </button>
@@ -186,8 +214,9 @@ export function ContextMenu<A = MenuAction>({ entries, at, label, keyboard, onAc
           onPointerMove={() => !isActive && hover()}
           onClick={() => choose(i, inSub)}
         >
-          <span className="cmenu__check">{entry.checked && <CheckIcon />}</span>
+          {mark}
           <span className="cmenu__label">{entry.label}</span>
+          {entry.keys && <span className="cmenu__keys" aria-hidden="true">{entry.keys.map((k) => <kbd key={k}>{k}</kbd>)}</span>}
         </button>
       </li>
     );

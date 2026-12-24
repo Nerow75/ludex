@@ -133,7 +133,7 @@ import { formatScore, overallScore, scoreChoices, scoreFilterLabel } from "./lib
 import { matchesRules, NO_RULES, rulesFromFilters, rulesSummary } from "./lib/smart";
 import { completions, findGames, mindOf, refinements, searchIdeas } from "./lib/understand";
 import { LETTERS_MIN } from "./lib/libraryBar";
-import { gameMenu, type MenuAction, type Point } from "./lib/contextMenu";
+import { gameMenu, selectEntries, type MenuAction, type MenuEntry, type Point } from "./lib/contextMenu";
 import { addToast } from "./lib/addGames";
 import { addPatch, applyPatches, PATCH_WAIT_MS, type Patches } from "./lib/patches";
 import { awaitingGames, libraryToast, nextScan, splitSources, welcomeReady } from "./lib/scan";
@@ -1428,7 +1428,7 @@ export default function App() {
   };
   const imagesGame = imagesFor ? games.find((g) => g.id === imagesFor.id) : undefined;
   const menuGame = menu ? cardOf(menu.gameId) : null;
-  const menuEntries = useMemo(() => (menuGame ? gameMenu(menuGame, collections?.mine ?? []) : []), [menuGame, collections]);
+  const menuEntries = useMemo(() => (menuGame ? gameMenu(menuGame, collections?.mine ?? [], !custom) : []), [menuGame, collections, custom]);
 
   // Clic droit : menu maison sur une jaquette, une tuile ou une ligne de l'historique ; ailleurs, le
   // menu natif de la WebView (Recharger, Inspecter…) est coupé, sauf dans les champs de saisie
@@ -1454,7 +1454,18 @@ export default function App() {
   const sideItems = () => [...document.querySelectorAll<HTMLElement>(".side__item")];
   const inSidebar = () => !!document.activeElement?.closest(".side");
   const focusSidebar = () => sideItems().find((b) => b.getAttribute("aria-current") === "page")?.focus();
-  const navItems = () => [...(scrollRef.current?.querySelectorAll<HTMLElement>("[data-nav]") ?? [])].filter((el) => el.offsetParent !== null);
+  const navItems = (pad = false) => [...(scrollRef.current?.querySelectorAll<HTMLElement>(pad ? "[data-nav], [data-nav-pad]" : "[data-nav]") ?? [])].filter((el) => el.offsetParent !== null);
+  const toolItems = (pad: boolean) =>
+    [...(scrollRef.current?.querySelectorAll<HTMLElement>(`[data-tools] button${pad ? ", [data-tools] select" : ""}`) ?? [])].filter(
+      (el) => el.offsetParent !== null && el.tabIndex >= 0 && !el.matches(":disabled") && !el.closest(".fmenu__panel"),
+    );
+  const inTools = () => !!document.activeElement?.closest("[data-tools]");
+  const focusTools = (pad: boolean) => {
+    const items = toolItems(pad);
+    const card = document.activeElement?.closest<HTMLElement>("[data-game]");
+    const target = (card && spatialNext(items, card, "up")) ?? items.find((el) => el.getAttribute("aria-pressed") === "true") ?? items[0];
+    target?.focus();
+  };
   const focusContent = () => {
     const s = live.current;
     if (s.custom) navItems()[0]?.focus();
@@ -1487,8 +1498,15 @@ export default function App() {
   };
 
   /** Flèche ou croix : barre latérale, élément `[data-nav]` d'une section à elle, ou grille. */
-  const navigate = (dir: "up" | "down" | "left" | "right") => {
+  const navigate = (dir: "up" | "down" | "left" | "right", pad = false) => {
     const current = document.activeElement as HTMLElement | null;
+    if (!live.current.custom && current?.closest("[data-tools]")) {
+      const next = spatialNext(toolItems(pad), current, dir);
+      if (next) next.focus();
+      else if (dir === "down") focusContent();
+      else if (dir === "left") focusSidebar();
+      return;
+    }
     // Dans la fiche à onglets : onglet voisin, élément voisin, retour à la jaquette ou rangée suivante.
     const fiche = live.current.custom ? null : current?.closest<HTMLElement>(".strip");
     if (fiche && current) {
@@ -1502,7 +1520,7 @@ export default function App() {
       if (dir === "right") focusContent();
       else if (dir !== "left") stepSidebar(dir === "down" ? 1 : -1);
     } else if (live.current.custom) {
-      const items = navItems();
+      const items = navItems(pad);
       const current = document.activeElement as HTMLElement;
       const i = items.indexOf(current);
       // Écran en rangées (« Pour toi ») : l'élément voisin à l'écran ; à gauche du premier, la barre.
@@ -1513,14 +1531,14 @@ export default function App() {
       } else if (dir === "left") focusSidebar();
       else items[i < 0 ? 0 : Math.min(items.length - 1, Math.max(0, i + (dir === "up" ? -1 : 1)))]?.focus();
     } else {
-      moveSelection(dir);
+      moveSelection(dir, pad);
     }
   };
 
   /** Déplace la sélection dans la grille, comme les flèches du clavier. */
-  const moveSelection = (dir: "up" | "down" | "left" | "right") => {
+  const moveSelection = (dir: "up" | "down" | "left" | "right", pad = false) => {
     const s = live.current;
-    if (!s.results.length) return void (dir === "left" && focusSidebar());
+    if (!s.results.length) return void (dir === "left" ? focusSidebar() : dir === "up" && focusTools(pad));
     // Liste : une seule colonne, droite ne fait rien.
     if (s.layout === "list" && dir === "right") return;
     // Colonnes calculées par la grille (une grille virtualisée ne rend pas toutes ses jaquettes).
@@ -1528,6 +1546,7 @@ export default function App() {
     const cols = s.layout === "list" ? 1 : Math.max(1, Number(grid?.dataset.cols) || 1);
     const i = Math.max(0, s.results.findIndex((g) => g.id === s.selected?.id));
     if (dir === "left" && i % cols === 0) return focusSidebar();
+    if (dir === "up" && i < cols) return focusTools(pad);
     // Fiche ouverte sous la rangée : bas y entre (Jouer) avant la rangée suivante.
     const fromFiche = !!document.activeElement?.closest(".strip");
     const ficheStart = s.open && !fromFiche ? scrollRef.current?.querySelector<HTMLElement>(".strip [data-nav]") : null;
@@ -1552,13 +1571,20 @@ export default function App() {
 
   // Indices de la barre du bas : ceux de la manette après une action à la manette, ceux du clavier sinon.
   const [padHints, setPadHints] = useState(false);
+  const [choosing, setChoosing] = useState(false);
+  const [picking, setPicking] = useState<{ select: HTMLSelectElement; at: Point } | null>(null);
   useInputMode();
   useEffect(() => {
-    const toKeyboard = () => setPadHints(false);
+    const toKeyboard = (e: Event) => {
+      if (e.isTrusted) setPadHints(false);
+    };
     // Phase de capture : vu aussi quand un écran par-dessus (bienvenue, mode canapé) arrête les touches.
     window.addEventListener("keydown", toKeyboard, true);
     window.addEventListener("pointerdown", toKeyboard, true);
+    const onFocus = (e: FocusEvent) => setChoosing(!!(e.target as Element).closest?.("[data-tools], .cmenu-layer"));
+    window.addEventListener("focusin", onFocus);
     return () => {
+      window.removeEventListener("focusin", onFocus);
       window.removeEventListener("keydown", toKeyboard, true);
       window.removeEventListener("pointerdown", toKeyboard, true);
     };
@@ -1571,7 +1597,7 @@ export default function App() {
       const inInput = target instanceof HTMLInputElement;
       // Une section à elle (Historique…) n'a pas de jeu sélectionné visible : Entrée, Espace et Ctrl+D n'y agissent pas.
       const onGame = !s.custom && (target === document.body || target.matches(".card__hit, .tile__hit, .lrow__hit"));
-      const onNav = target === document.body || target.matches(".card__hit, .tile__hit, .lrow__hit, .side__item, [data-nav]");
+      const onNav = target === document.body || target.matches(".card__hit, .tile__hit, .lrow__hit, .side__item, [data-nav], [data-tools] button");
       const ctrl = e.ctrlKey || e.metaKey;
       const key = e.key;
       // Liste déroulante (tag, ambiance, genre, tri) : ses touches lui reviennent, sauf les raccourcis avec Ctrl et F5.
@@ -1728,7 +1754,11 @@ export default function App() {
   }, [announceText, custom]);
   const meta = useCallback((g: Game) => sortMeta(g, sort), [sort]);
   // Comptes des pastilles mémorisés : refaits à chaque rendu (chaque flèche), ils coûtaient ~250 ms avec 3 000 jeux.
-  const counts = useMemo(() => countFilters(scoped, facets), [scoped, facets]);
+  const counts = useMemo(() => {
+    if (!query.trim()) return countFilters(scoped, facets);
+    const among = (f: Filter) => (f === activeFilter ? search.games : findGames(scoped, f, sort, query, facets, () => mindOf(cards)).games);
+    return countFilters([...among("all"), ...(scoped.some((g) => g.hidden) ? among("hidden") : [])]);
+  }, [scoped, facets, query, search, activeFilter, sort, cards]);
   const present = useMemo(() => new Set<Filter>(scoped.flatMap(versionPlatforms)), [scoped]);
   const count = (f: Filter) => counts.get(f) ?? 0;
   // Choix des listes Tag, Ambiance et Genre : jeux de la section et du filtre par launcher.
@@ -1740,7 +1770,7 @@ export default function App() {
   // Un filtre par launcher qui a au moins un jeu (un launcher installé mais vide n'encombre pas la barre),
   // parmi ceux que la section propose.
   const filters = FILTERS.filter(
-    (f) => (view.filters?.(f) ?? true) && (f === "all" || f === "favorites" || f === "hidden" || f === activeFilter || present.has(f)),
+    (f) => (view.filters?.(f) ?? true) && (f === "all" || f === "favorites" || f === activeFilter || (f === "hidden" ? count(f) > 0 : present.has(f))),
   );
   const changeFilter = (f: Filter) => {
     setFilter(f);
@@ -1770,6 +1800,20 @@ export default function App() {
   const cycle = <T,>(list: readonly T[], current: T, delta: number) =>
     list[(Math.max(0, list.indexOf(current)) + delta + list.length) % list.length];
 
+  const activate = (el: HTMLElement) => {
+    if (!(el instanceof HTMLSelectElement)) return el.click();
+    const r = el.getBoundingClientRect();
+    setPicking({ select: el, at: { x: r.left, y: r.bottom } });
+  };
+  const pickEntries = useMemo<MenuEntry<string>[]>(
+    () => (picking ? selectEntries([...picking.select.options].map((o) => ({ value: o.value, label: o.label, hidden: !!o.hidden })), picking.select.value) : []),
+    [picking],
+  );
+  const pick = (value: string) => {
+    if (!picking) return;
+    picking.select.value = value;
+    picking.select.dispatchEvent(new Event("change", { bubbles: true }));
+  };
   const padConnected = useGamepad((action) => {
     setPadHints(true);
     showKeyHints();
@@ -1799,6 +1843,18 @@ export default function App() {
       if (key) target?.dispatchEvent(new KeyboardEvent("keydown", { key, bubbles: true }));
       return;
     }
+    const filterPanel = document.querySelector<HTMLElement>(".fmenu__panel");
+    if (filterPanel && (action === "confirm" || PAD_MENU_KEYS[action])) {
+      const at = document.activeElement as HTMLElement | null;
+      if (!at || !filterPanel.contains(at)) {
+        if (action !== "back" && action !== "menu") return filterPanel.querySelector<HTMLElement>("button")?.focus();
+      } else if (action === "confirm" || action === "details") return activate(at);
+      (at && filterPanel.contains(at) ? at : filterPanel).dispatchEvent(new KeyboardEvent("keydown", { key: PAD_MENU_KEYS[action], bubbles: true }));
+      return;
+    }
+    const tool = inTools() && !s.custom ? (document.activeElement as HTMLElement) : null;
+    if (tool && (action === "confirm" || action === "details")) return activate(tool);
+    if (tool && action === "back") return focusContent();
     switch (action) {
       case "couch":
         setCouchMode(true);
@@ -1811,7 +1867,7 @@ export default function App() {
       case "left":
       case "right":
         // La sélection quitte le champ de recherche pour la grille (ou la barre, ou la section).
-        navigate(action);
+        navigate(action, true);
         break;
       case "confirm":
       case "details":
@@ -1821,7 +1877,10 @@ export default function App() {
           const head = document.activeElement?.closest<HTMLElement>(".side__item[data-group]");
           if (head) head.click();
           else focusContent();
-        } else if (s.custom) (document.activeElement?.closest<HTMLElement>("[data-nav]") ?? null)?.click();
+        } else if (s.custom) {
+          const at = document.activeElement?.closest<HTMLElement>("[data-nav], [data-nav-pad]");
+          if (at) activate(at);
+        }
         // Dans la fiche, A agit sur l'élément choisi (onglet, statut, action) ; X la referme toujours.
         else if (action === "confirm" && document.activeElement?.closest(".strip [data-nav]")) (document.activeElement as HTMLElement).click();
         else if (action === "confirm" && s.selected) s.play(s.selected);
@@ -2164,7 +2223,7 @@ export default function App() {
                   </span>
                 )
               )}
-              <div className="bar__opts">
+              <div className="bar__opts" data-tools>
                 <select
                   className="bar__select"
                   value={sort}
@@ -2188,7 +2247,7 @@ export default function App() {
               </div>
             </div>
             {!draft && (
-              <div className="filters">
+              <div className="filters" data-tools>
                 <FilterRow
                   label={t.app.bar.filters}
                   active={activeFilter}
@@ -2225,7 +2284,7 @@ export default function App() {
               onKeep={view.id === "all" && !draft && activeFilter === "all" && filterCount(statusFilter, facets) === 0 ? (rules) => editSmart({ id: null, name: "", rules }) : null}
             />
             {filterCount(statusFilter, facets) > 0 && !draft && (
-              <ul className="pills" aria-label={t.app.pills.label}>
+              <ul className="pills" data-tools aria-label={t.app.pills.label}>
                 {statusFilter !== "any" && (
                   <li className="pill">
                     {t.app.pills.status(STATUS_FILTER_LABEL[statusFilter])}
@@ -2319,9 +2378,9 @@ export default function App() {
       {showPadHints ? (
         <footer className="keys keys--pad" aria-hidden>
           <span><kbd>{t.app.key.dpad}</kbd> {t.app.keys.navigate}</span>
-          <span><kbd className="pad">A</kbd> {t.app.keys.play}</span>
-          <span><kbd className="pad">X</kbd> {t.app.keys.details}</span>
-          <span><kbd className="pad">Y</kbd> {t.app.keys.favorite}</span>
+          <span><kbd className="pad">A</kbd> {choosing ? t.app.keys.choose : t.app.keys.play}</span>
+          {!choosing && <span><kbd className="pad">X</kbd> {t.app.keys.details}</span>}
+          {!choosing && <span><kbd className="pad">Y</kbd> {t.app.keys.favorite}</span>}
           <span><kbd>LB</kbd><kbd>RB</kbd> {t.app.keys.section}</span>
           <span><kbd>LT</kbd><kbd>RT</kbd> {t.app.keys.filter}</span>
           <span><kbd>{t.app.key.view}</kbd> {t.app.keys.sort}</span>
@@ -2351,6 +2410,20 @@ export default function App() {
           keyboard={menu.keyboard}
           onAction={(a) => runMenu(menuGame, a)}
           onClose={closeMenu}
+        />
+      )}
+
+      {picking && (
+        <ContextMenu
+          entries={pickEntries}
+          at={picking.at}
+          label={picking.select.getAttribute("aria-label") ?? ""}
+          keyboard
+          onAction={pick}
+          onClose={() => {
+            picking.select.focus();
+            setPicking(null);
+          }}
         />
       )}
 

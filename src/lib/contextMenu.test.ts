@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it } from "vitest";
-import { EDGE, gameMenu, placeMenu, placeSubmenu, stepEntry, type MenuEntry } from "./contextMenu";
+import { EDGE, gameMenu, placeMenu, placeSubmenu, selectEntries, stepEntry, type MenuEntry } from "./contextMenu";
 import type { Collection } from "./api";
 import { NO_RULES } from "./smart";
 import { groupVersions } from "./versions";
@@ -131,6 +131,30 @@ describe("stepEntry", () => {
   it("que des séparateurs ou rien : -1", () => {
     expect(stepEntry([], -1, 1)).toBe(-1);
     expect(stepEntry([{ kind: "separator", key: "s" }], -1, 1)).toBe(-1);
+  });
+});
+
+describe("gameMenu : touches affichées", () => {
+  it("rappelle les touches seulement quand elles agissent", () => {
+    const avec = gameMenu(jeu(), [], true);
+    expect(avec.find((e) => e.key === "play")).toMatchObject({ keys: ["Entrée"] });
+    expect(avec.find((e) => e.key === "favorite")).toMatchObject({ keys: ["Ctrl", "D"] });
+    expect(gameMenu(jeu(), []).some((e) => "keys" in e)).toBe(false);
+  });
+});
+
+describe("selectEntries", () => {
+  it("garde les choix visibles et coche le choix en cours", () => {
+    const choix = [
+      { value: "", label: "Autre tag…" },
+      { value: "rpg", label: "RPG" },
+      { value: "caché", label: "Caché", hidden: true },
+      { value: "coop", label: "Coop" },
+    ];
+    expect(selectEntries(choix, "coop")).toMatchObject([
+      { key: "option-rpg", action: "rpg", checked: false },
+      { key: "option-coop", action: "coop", checked: true },
+    ]);
   });
 });
 

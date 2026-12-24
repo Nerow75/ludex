@@ -24,7 +24,7 @@ export type MenuAction =
 
 export type MenuEntry<A = MenuAction> =
   /** `checked` : case (collection) ou choix unique (statut) ; absent = entrée simple. */
-  | { kind: "item"; key: string; label: string; action: A; role?: "checkbox" | "radio"; checked?: boolean }
+  | { kind: "item"; key: string; label: string; action: A; role?: "checkbox" | "radio"; checked?: boolean; keys?: string[] }
   | { kind: "submenu"; key: string; label: string; children: MenuEntry<A>[] }
   | { kind: "separator"; key: string };
 
@@ -33,8 +33,10 @@ export type MenuEntry<A = MenuAction> =
  * un ; « Créer un raccourci sur le Bureau » pour tous ; « Masquer » devient « Afficher » pour un jeu masqué ; le sous-menu des collections liste les
  * collections perso (cochées si le jeu y est, sans les automatiques : on n'y range rien à la main) puis « Nouvelle collection… ».
  */
-export function gameMenu(game: Game, collections: readonly Collection[]): MenuEntry[] {
+export function gameMenu(game: Game, collections: readonly Collection[], withKeys = false): MenuEntry[] {
   const text = t.extras.menu;
+  const key = t.app.key;
+  const keys = (...list: string[]) => (withKeys ? { keys: list } : {});
   const statuses: MenuEntry[] = [...STATUSES, null].map((s) => ({
     kind: "item",
     key: `status-${s ?? "none"}`,
@@ -52,10 +54,10 @@ export function gameMenu(game: Game, collections: readonly Collection[]): MenuEn
 
   const versions = game.versions ?? [];
   const entries: MenuEntry[] = [
-    { kind: "item", key: "play", label: text.play, action: { kind: "play" } },
-    { kind: "item", key: "open", label: text.open, action: { kind: "open" } },
+    { kind: "item", key: "play", label: text.play, action: { kind: "play" }, ...keys(key.enter) },
+    { kind: "item", key: "open", label: text.open, action: { kind: "open" }, ...keys(key.space) },
     { kind: "separator", key: "sep-1" },
-    { kind: "item", key: "favorite", label: game.favorite ? text.removeFavorite : text.addFavorite, action: { kind: "favorite" } },
+    { kind: "item", key: "favorite", label: game.favorite ? text.removeFavorite : text.addFavorite, action: { kind: "favorite" }, ...keys("Ctrl", "D") },
     { kind: "submenu", key: "status", label: text.status, children: statuses },
     { kind: "item", key: "review", label: game.review ? text.editReview : text.review, action: { kind: "review" } },
     { kind: "submenu", key: "collections", label: text.addToCollection, children: cols },
@@ -91,6 +93,12 @@ export function gameMenu(game: Game, collections: readonly Collection[]): MenuEn
     { kind: "item", key: "hide", label: game.hidden ? text.unhide : text.hide, action: { kind: "hide" } },
   );
   return entries;
+}
+
+export function selectEntries(options: readonly { value: string; label: string; hidden?: boolean }[], current: string): MenuEntry<string>[] {
+  return options
+    .filter((o) => !o.hidden && o.label && o.value !== "")
+    .map((o) => ({ kind: "item", key: `option-${o.value}`, label: o.label, action: o.value, role: "radio", checked: o.value === current }));
 }
 
 export interface Point {

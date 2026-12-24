@@ -218,6 +218,7 @@ export default {
   /** Barre des raccourcis du bas. */
   keys: {
     navigate: "naviguer",
+    choose: "choisir",
     play: "jouer",
     details: "fiche",
     favorite: "favori",
