@@ -6,7 +6,7 @@
 //   existe, sinon le cumul mesuré par Ludex (`playtimeSource`). Sert au top, aux launchers et aux genres ;
 // - `StatsInfo.months` : sessions de `sessions.json`, découpées au fuseau local. Sert aux mois et aux séries.
 import { PLATFORM_LABEL, type Game, type Platform, type PlaytimeSource, type StatsInfo } from "./api";
-import { genreLabel } from "./format";
+import { formatMonthShort, genreLabel } from "./format";
 import { locale, t } from "./i18n";
 
 /** Taille du classement des jeux. */
@@ -141,11 +141,11 @@ export interface MonthBar {
 }
 
 /** Formats des mois de la langue actuelle, gardés par locale. */
-const monthFormats = new Map<string, { short: Intl.DateTimeFormat; long: Intl.DateTimeFormat }>();
+const monthFormats = new Map<string, Intl.DateTimeFormat>();
 function monthFormat() {
   let f = monthFormats.get(locale());
   if (!f) {
-    f = { short: new Intl.DateTimeFormat(locale(), { month: "short" }), long: new Intl.DateTimeFormat(locale(), { month: "long", year: "numeric" }) };
+    f = new Intl.DateTimeFormat(locale(), { month: "long", year: "numeric" });
     monthFormats.set(locale(), f);
   }
   return f;
@@ -164,8 +164,8 @@ export function monthBars(months: StatsInfo["months"], pick: (m: StatsInfo["mont
   return months.map((m, i) => {
     const d = parseMonth(m.month);
     return {
-      label: f.short.format(d).replace(".", ""),
-      title: capitalize(f.long.format(d)),
+      label: formatMonthShort(d),
+      title: capitalize(f.format(d)),
       value: pick(m),
       current: i === months.length - 1,
     };

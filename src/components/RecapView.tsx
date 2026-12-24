@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { recap as loadRecap, type Game, type Recap, type RecapPeriod } from "../lib/api";
-import { formatDate, formatDuration } from "../lib/format";
+import { formatDate, formatDuration, formatMonthShort } from "../lib/format";
 import { formatNumber, locale, t } from "../lib/i18n";
 import type { SectionContext } from "../lib/sections";
 import { hasStory, parseDay, periodTitle } from "../lib/story";
@@ -16,14 +16,13 @@ const PERIODS: RecapPeriod[] = ["week", "month", "year"];
 const FEW_SESSIONS = 3;
 
 /** Formats de dates de la langue actuelle, gardés par locale. */
-const dateFormats = new Map<string, { monthYear: Intl.DateTimeFormat; dayFull: Intl.DateTimeFormat; monthShort: Intl.DateTimeFormat }>();
+const dateFormats = new Map<string, { monthYear: Intl.DateTimeFormat; dayFull: Intl.DateTimeFormat }>();
 function dates() {
   let f = dateFormats.get(locale());
   if (!f) {
     f = {
       monthYear: new Intl.DateTimeFormat(locale(), { month: "long", year: "numeric" }),
       dayFull: new Intl.DateTimeFormat(locale(), { weekday: "long", day: "numeric", month: "long" }),
-      monthShort: new Intl.DateTimeFormat(locale(), { month: "short" }),
     };
     dateFormats.set(locale(), f);
   }
@@ -62,7 +61,7 @@ function bars(r: Recap): Bar[] {
   if (r.period === "year") {
     const months: Bar[] = Array.from({ length: 12 }, (_, m) => {
       const d = new Date(start.getFullYear(), m, 1);
-      return { label: f.monthShort.format(d).replace(".", ""), title: capitalize(f.monthYear.format(d)), secs: 0, future: true };
+      return { label: formatMonthShort(d), title: capitalize(f.monthYear.format(d)), secs: 0, future: true };
     });
     r.days.forEach((secs, i) => {
       const m = months[day(i).getMonth()];

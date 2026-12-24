@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { setLang } from "./i18n";
+import { loadLang, setLang } from "./i18n";
 import {
   argsExample,
   cleanTitle,
@@ -10,6 +10,7 @@ import {
   formatDateTime,
   formatDay,
   formatDuration,
+  formatMonthShort,
   ludexVersion,
   formatPercent,
   formatPlaytime,
@@ -343,5 +344,16 @@ describe("ludexVersion", () => {
 
   it("garde entières les bêtas, les corrections et les valeurs inconnues", () => {
     expect(["0.3.0-beta.2", "0.3.1", ""].map(ludexVersion)).toEqual(["0.3.0-beta.2", "0.3.1", ""]);
+  });
+});
+
+describe("formatMonthShort", () => {
+  afterEach(() => setLang("fr"));
+
+  it("raccourcit le mois pour tenir sous une barre", async () => {
+    expect(formatMonthShort(new Date(2026, 0, 1))).toBe("janv");
+    await loadLang("vi");
+    setLang("vi");
+    expect(formatMonthShort(new Date(2026, 11, 1))).toBe("Th12");
   });
 });

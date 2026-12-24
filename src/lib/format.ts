@@ -96,6 +96,8 @@ function df(options: Intl.DateTimeFormatOptions): Intl.DateTimeFormat {
   return format;
 }
 
+export const formatMonthShort = (date: Date): string => df({ month: "short" }).format(date).replace(".", "").replace("Tháng ", "Th");
+
 const FULL_DATE: Intl.DateTimeFormatOptions = { day: "numeric", month: "long", year: "numeric" };
 const CLOCK: Intl.DateTimeFormatOptions = { hour: "2-digit", minute: "2-digit" };
 
