@@ -78,7 +78,6 @@ export default {
     imageFailed: "Görsel oluşturulamadı.",
   },
   filter: {
-    label: "Puana göre filtrele",
     any: "Puan",
     atLeast: (score: string) => `${score} ve üzeri`,
     none: "Puan yok",

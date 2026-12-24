@@ -103,7 +103,7 @@ export default {
     playtime: "Herní doba",
     lastSession: "Poslední relace",
     achievements: "Achievementy",
-    lifespan: "Délka hry",
+    ofStory: (time: string) => `z ${time} příběhu`,
     lifespanTitle: (name: string) => `Hlavní příběh, průměr HowLongToBeat pro „${name}“`,
     size: "Velikost",
     lastUnlocked: (when: string) => `Poslední achievement odemčen ${when}`,
@@ -476,6 +476,7 @@ export default {
     emptyTitle: "Žádné uložené pozice se nenašly",
     emptyText: "Ludex hledá uložené pozice pomocí komunitní databáze Ludusavi a nastavení vašich emulátorů.",
     nothingHere: "Na tomto PC nic není",
+    sort: { copied: "Poslední záloha", uncopied: "Nejdřív bez zálohy" },
     last: (when: string) => `, poslední ${when}`,
   },
   footprint: {

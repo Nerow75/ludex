@@ -102,7 +102,7 @@ export default {
     playtime: "游戏时间",
     lastSession: "上次游玩",
     achievements: "成就",
-    lifespan: "通关时长",
+    ofStory: (time: string) => `主线共 ${time}`,
     lifespanTitle: (name: string) => `主线，HowLongToBeat 上“${name}”的平均时长`,
     size: "大小",
     lastUnlocked: (when: string) => `上次解锁成就：${when}`,
@@ -475,6 +475,7 @@ export default {
     emptyTitle: "没有找到存档",
     emptyText: "Ludex 通过 Ludusavi 社区数据库和你的模拟器设置来查找游戏存档。",
     nothingHere: "这台电脑上没有",
+    sort: { copied: "最近备份", uncopied: "无备份优先" },
     last: (when: string) => `，最近一次：${when}`,
   },
   footprint: {

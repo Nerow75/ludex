@@ -78,7 +78,6 @@ export default {
     imageFailed: "สร้างภาพไม่ได้",
   },
   filter: {
-    label: "กรองตามคะแนน",
     any: "คะแนน",
     atLeast: (score: string) => `${score} ขึ้นไป`,
     none: "ยังไม่ให้คะแนน",

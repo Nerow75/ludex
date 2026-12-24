@@ -78,7 +78,6 @@ export default {
     imageFailed: "Impossibile creare l'immagine.",
   },
   filter: {
-    label: "Filtra per voto",
     any: "Voto",
     atLeast: (score: string) => `${score} o più`,
     none: "Senza voto",

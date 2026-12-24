@@ -102,7 +102,7 @@ export default {
     playtime: "플레이 시간",
     lastSession: "마지막 세션",
     achievements: "도전 과제",
-    lifespan: "클리어 시간",
+    ofStory: (time: string) => `메인 스토리 ${time} 중`,
     lifespanTitle: (name: string) => `메인 스토리, “${name}”의 HowLongToBeat 평균`,
     size: "용량",
     lastUnlocked: (when: string) => `최근 도전 과제 달성: ${when}`,
@@ -475,6 +475,7 @@ export default {
     emptyTitle: "세이브를 찾지 못했습니다",
     emptyText: "Ludex는 Ludusavi 커뮤니티 데이터베이스와 에뮬레이터 설정을 이용해 게임 세이브를 찾습니다.",
     nothingHere: "이 PC에 없음",
+    sort: { copied: "최근 백업순", uncopied: "백업 없는 게임 먼저" },
     last: (when: string) => `, 최근 ${when}`,
   },
   footprint: {

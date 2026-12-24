@@ -102,7 +102,7 @@ export default {
     playtime: "Thời gian chơi",
     lastSession: "Lần chơi gần nhất",
     achievements: "Thành tựu",
-    lifespan: "Thời gian phá đảo",
+    ofStory: (time: string) => `trên ${time} cốt truyện`,
     lifespanTitle: (name: string) => `Cốt truyện chính, trung bình trên HowLongToBeat cho “${name}”`,
     size: "Dung lượng",
     lastUnlocked: (when: string) => `Mở khóa thành tựu gần nhất ${when}`,
@@ -475,6 +475,7 @@ export default {
     emptyTitle: "Không tìm thấy bản lưu nào",
     emptyText: "Ludex tìm bản lưu game của bạn nhờ cơ sở dữ liệu cộng đồng Ludusavi và thiết lập của các trình giả lập.",
     nothingHere: "Không có gì trên PC này",
+    sort: { copied: "Sao lưu gần nhất", uncopied: "Chưa sao lưu trước" },
     last: (when: string) => `, gần nhất ${when}`,
   },
   footprint: {

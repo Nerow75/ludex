@@ -78,7 +78,6 @@ export default {
     imageFailed: "無法建立圖片。",
   },
   filter: {
-    label: "依評分篩選",
     any: "評分",
     atLeast: (score: string) => `${score} 分以上`,
     none: "未評分",

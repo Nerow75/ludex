@@ -78,7 +78,6 @@ export default {
     imageFailed: "Obrázek se nepodařilo vytvořit.",
   },
   filter: {
-    label: "Filtrovat podle hodnocení",
     any: "Hodnocení",
     atLeast: (score: string) => `${score} a více`,
     none: "Bez hodnocení",

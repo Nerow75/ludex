@@ -78,7 +78,6 @@ export default {
     imageFailed: "Det gick inte att skapa bilden.",
   },
   filter: {
-    label: "Filtrera efter betyg",
     any: "Betyg",
     atLeast: (score: string) => `${score} och uppåt`,
     none: "Inget betyg",

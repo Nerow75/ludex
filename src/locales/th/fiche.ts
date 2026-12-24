@@ -102,7 +102,7 @@ export default {
     playtime: "เวลาเล่น",
     lastSession: "เซสชันล่าสุด",
     achievements: "รางวัลความสำเร็จ",
-    lifespan: "เวลาเล่นจนจบ",
+    ofStory: (time: string) => `จากเนื้อเรื่อง ${time}`,
     lifespanTitle: (name: string) => `เนื้อเรื่องหลัก ค่าเฉลี่ยจาก HowLongToBeat สำหรับ “${name}”`,
     size: "ขนาด",
     lastUnlocked: (when: string) => `ปลดล็อกรางวัลความสำเร็จล่าสุด${when}`,
@@ -475,6 +475,7 @@ export default {
     emptyTitle: "ไม่พบเซฟเกม",
     emptyText: "Ludex หาเซฟเกมของคุณด้วยฐานข้อมูลชุมชน Ludusavi และการตั้งค่าของอีมูเลเตอร์",
     nothingHere: "ไม่มีในพีซีเครื่องนี้",
+    sort: { copied: "สำรองล่าสุด", uncopied: "ยังไม่สำรองขึ้นก่อน" },
     last: (when: string) => ` ล่าสุด${when}`,
   },
   footprint: {

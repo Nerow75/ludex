@@ -104,7 +104,7 @@ export default {
     playtime: "Время в игре",
     lastSession: "Последняя сессия",
     achievements: "Достижения",
-    lifespan: "Длительность",
+    ofStory: (time: string) => `из ${time} сюжета`,
     lifespanTitle: (name: string) => `Основной сюжет, среднее по HowLongToBeat для «${name}»`,
     size: "Размер",
     lastUnlocked: (when: string) => `Последнее достижение получено ${when}`,
@@ -477,6 +477,7 @@ export default {
     emptyTitle: "Сохранений не найдено",
     emptyText: "Ludex ищет сохранения игр по базе сообщества Ludusavi и настройкам ваших эмуляторов.",
     nothingHere: "На этом ПК ничего нет",
+    sort: { copied: "Последняя копия", uncopied: "Сначала без копий" },
     last: (when: string) => `, последняя ${when}`,
   },
   footprint: {

@@ -80,7 +80,6 @@ export default {
     imageFailed: "Не удалось создать картинку.",
   },
   filter: {
-    label: "Фильтр по оценке",
     any: "Оценка",
     atLeast: (score: string) => `${score} и выше`,
     none: "Без оценки",

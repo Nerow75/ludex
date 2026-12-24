@@ -104,7 +104,7 @@ export default {
     playtime: "Tempo de jogo",
     lastSession: "Última sessão",
     achievements: "Conquistas",
-    lifespan: "Tempo para zerar",
+    ofStory: (time: string) => `de ${time} de história`,
     lifespanTitle: (name: string) => `História principal, média do HowLongToBeat para “${name}”`,
     size: "Tamanho",
     lastUnlocked: (when: string) => `Última conquista desbloqueada ${when}`,
@@ -477,6 +477,7 @@ export default {
     emptyTitle: "Nenhum save encontrado",
     emptyText: "O Ludex encontra os saves dos seus jogos com o banco de dados comunitário Ludusavi e as configurações dos seus emuladores.",
     nothingHere: "Nada neste PC",
+    sort: { copied: "Último backup", uncopied: "Sem backup primeiro" },
     last: (when: string) => `, o mais recente ${when}`,
   },
   footprint: {

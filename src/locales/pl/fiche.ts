@@ -104,7 +104,7 @@ export default {
     playtime: "Czas gry",
     lastSession: "Ostatnia sesja",
     achievements: "Osiągnięcia",
-    lifespan: "Czas przejścia",
+    ofStory: (time: string) => `z ${time} fabuły`,
     lifespanTitle: (name: string) => `Główny wątek, średnia HowLongToBeat dla „${name}”`,
     size: "Rozmiar",
     lastUnlocked: (when: string) => `Ostatnie osiągnięcie odblokowano ${when}`,
@@ -480,6 +480,7 @@ export default {
     emptyTitle: "Nie znaleziono zapisów",
     emptyText: "Ludex znajduje zapisy gier dzięki społecznościowej bazie Ludusavi i ustawieniom Twoich emulatorów.",
     nothingHere: "Nic na tym komputerze",
+    sort: { copied: "Ostatnia kopia", uncopied: "Najpierw bez kopii" },
     last: (when: string) => `, ostatnia ${when}`,
   },
   footprint: {

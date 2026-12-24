@@ -102,7 +102,7 @@ export default {
     playtime: "Játékidő",
     lastSession: "Utolsó játék",
     achievements: "Teljesítmények",
-    lifespan: "Végigjátszási idő",
+    ofStory: (time: string) => `a fő történet ${time}`,
     lifespanTitle: (name: string) => `Fő történet, HowLongToBeat-átlag ehhez: „${name}”`,
     size: "Méret",
     lastUnlocked: (when: string) => `Legutóbbi teljesítmény feloldva ${when}`,
@@ -475,6 +475,7 @@ export default {
     emptyTitle: "Nem található játékállás",
     emptyText: "A Ludex a közösségi Ludusavi-adatbázis és az emulátoraid beállításai alapján keresi meg a játékállásaidat.",
     nothingHere: "Semmi ezen a PC-n",
+    sort: { copied: "Legutóbbi mentés", uncopied: "Mentés nélküliek elöl" },
     last: (when: string) => `, a legutóbbi ${when}`,
   },
   footprint: {

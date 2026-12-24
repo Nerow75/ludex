@@ -78,7 +78,6 @@ export default {
     imageFailed: "画像を作成できませんでした。",
   },
   filter: {
-    label: "評価で絞り込む",
     any: "評価",
     atLeast: (score: string) => `${score}以上`,
     none: "未評価",

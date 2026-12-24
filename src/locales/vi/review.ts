@@ -78,7 +78,6 @@ export default {
     imageFailed: "Không tạo được ảnh.",
   },
   filter: {
-    label: "Lọc theo điểm",
     any: "Điểm",
     atLeast: (score: string) => `Từ ${score} trở lên`,
     none: "Chưa chấm",

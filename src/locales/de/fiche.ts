@@ -104,7 +104,7 @@ export default {
     playtime: "Spielzeit",
     lastSession: "Letzte Session",
     achievements: "Errungenschaften",
-    lifespan: "Spiellänge",
+    ofStory: (time: string) => `von ${time} Hauptstory`,
     lifespanTitle: (name: string) => `Hauptstory, HowLongToBeat-Durchschnitt für „${name}“`,
     size: "Größe",
     lastUnlocked: (when: string) => `Letzte Errungenschaft ${when} freigeschaltet`,
@@ -477,6 +477,7 @@ export default {
     emptyTitle: "Keine Spielstände gefunden",
     emptyText: "Ludex findet deine Spielstände über die Community-Datenbank Ludusavi und die Einstellungen deiner Emulatoren.",
     nothingHere: "Nichts auf diesem PC",
+    sort: { copied: "Letzte Sicherung", uncopied: "Ohne Sicherung zuerst" },
     last: (when: string) => `, zuletzt ${when}`,
   },
   footprint: {

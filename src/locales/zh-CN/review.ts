@@ -78,7 +78,6 @@ export default {
     imageFailed: "无法生成图片。",
   },
   filter: {
-    label: "按评分筛选",
     any: "评分",
     atLeast: (score: string) => `${score} 分及以上`,
     none: "未评分",

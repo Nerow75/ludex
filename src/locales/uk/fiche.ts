@@ -102,7 +102,7 @@ export default {
     playtime: "Час у грі",
     lastSession: "Остання сесія",
     achievements: "Досягнення",
-    lifespan: "Час проходження",
+    ofStory: (time: string) => `із ${time} сюжету`,
     lifespanTitle: (name: string) => `Основний сюжет, середнє значення HowLongToBeat для «${name}»`,
     size: "Розмір",
     lastUnlocked: (when: string) => `Останнє досягнення здобуто ${when}`,
@@ -477,6 +477,7 @@ export default {
     emptyTitle: "Збережень не знайдено",
     emptyText: "Ludex шукає збереження ваших ігор за базою спільноти Ludusavi та налаштуваннями ваших емуляторів.",
     nothingHere: "На цьому ПК нічого",
+    sort: { copied: "Остання копія", uncopied: "Спершу без копій" },
     last: (when: string) => `, остання ${when}`,
   },
   footprint: {

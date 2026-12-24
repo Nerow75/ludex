@@ -78,7 +78,6 @@ export default {
     imageFailed: "Kan de afbeelding niet maken.",
   },
   filter: {
-    label: "Filteren op cijfer",
     any: "Cijfer",
     atLeast: (score: string) => `${score} en hoger`,
     none: "Geen cijfer",

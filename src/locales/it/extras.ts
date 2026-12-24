@@ -1,6 +1,7 @@
 import { speak } from "../fmt";
 
 const { num, pl } = speak("it");
+const of = (date: string) => (/^(8|11)\b/.test(date) ? `dell'${date}` : `del ${date}`);
 
 export default {
   keys: { enter: "Invio", esc: "Esc", space: "Spazio", pageUp: "Pag↑", pageDown: "Pag↓", shift: "Maiusc", del: "Canc" },
@@ -22,7 +23,7 @@ export default {
     dialog: "Modalità divano",
     quit: "Esci dalla modalità divano",
     quitTitle: "Esci dalla modalità divano (Esc)",
-    empty: "Nessun gioco da mostrare. Esci dalla modalità divano per aggiungere un gioco o ripetere la scansione.",
+    empty: "Nessun gioco da mostrare. Apri il menu per aggiornare la libreria, oppure esci dalla modalità divano per aggiungere un gioco.",
     inGame: "In gioco",
     favorite: "Preferito",
     hints: {
@@ -56,6 +57,52 @@ export default {
       story: (time: string) => `${time} per la storia principale`,
     },
     percent: (n: number) => `${num(n)}%`,
+    createKey: "Crea",
+    menu: {
+      title: "Menu",
+      open: "Apri il menu",
+      openTitle: "Apri il menu (F10)",
+      rows: "Vai a una riga",
+      rescan: "Aggiorna la libreria",
+      rescanning: "In corso…",
+      settings: "Impostazioni",
+      close: "Chiudi Ludex",
+    },
+    settings: {
+      on: "Sì",
+      off: "No",
+      fullscreen: "Schermo intero",
+      fullscreenNote: "Nasconde la barra delle applicazioni. Lascia No se lo schermo sfarfalla.",
+      autoSaves: "Backup dei salvataggi",
+      autoSavesNote: "Alla fine di ogni sessione.",
+      more: "Le altre opzioni sono nelle Impostazioni, fuori dalla modalità divano.",
+      failed: (error: string) => `Impostazione non salvata: ${error}`,
+    },
+    panels: {
+      status: "Stato",
+      noStatus: "Nessuno stato",
+      versions: "Versione",
+      collections: "Collezioni",
+      newCollection: "Nuova collezione",
+      collectionName: "Nome della collezione",
+      createCollection: "Crea e aggiungi il gioco",
+      noCollection: "Ancora nessuna collezione.",
+      saves: "Salvataggi",
+      shots: "Screenshot",
+      noShots: "Nessuno screenshot per questo gioco.",
+      shotsError: "Al momento non è possibile leggere gli screenshot.",
+      restoreTitle: (date: string) => `Ripristinare il backup ${of(date)}?`,
+      keep: "Mantieni lo stato attuale",
+      filter: "Filtro",
+      letter: "Lettera",
+      check: "Spunta",
+      uncheck: "Togli la spunta",
+      markTodo: "Segna come da fare",
+      unmarkTodo: "Togli da «Da fare»",
+      see: "Ingrandisci",
+      noTodo: "Nessun achievement da fare. Segna quelli che ti interessano in «Mancanti».",
+      share: (store: string) => `La percentuale è la quota di giocatori di ${store} che l'hanno ottenuto.`,
+    },
     search: {
       label: "Cerca",
       open: "Cerca un gioco",

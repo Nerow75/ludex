@@ -78,7 +78,6 @@ export default {
     imageFailed: "이미지를 만들지 못했습니다.",
   },
   filter: {
-    label: "평점으로 필터링",
     any: "평점",
     atLeast: (score: string) => `${score}점 이상`,
     none: "평가 안 함",

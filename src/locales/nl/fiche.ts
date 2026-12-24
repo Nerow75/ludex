@@ -102,7 +102,7 @@ export default {
     playtime: "Speeltijd",
     lastSession: "Laatste sessie",
     achievements: "Prestaties",
-    lifespan: "Uitspeeltijd",
+    ofStory: (time: string) => `van ${time} verhaal`,
     lifespanTitle: (name: string) => `Hoofdverhaal, gemiddelde van HowLongToBeat voor “${name}”`,
     size: "Grootte",
     lastUnlocked: (when: string) => `Laatste prestatie ontgrendeld: ${when}`,
@@ -475,6 +475,7 @@ export default {
     emptyTitle: "Geen savegames gevonden",
     emptyText: "Ludex vindt je savegames met de communitydatabase Ludusavi en de instellingen van je emulators.",
     nothingHere: "Niets op deze pc",
+    sort: { copied: "Laatste back-up", uncopied: "Eerst zonder back-up" },
     last: (when: string) => `, laatste: ${when}`,
   },
   footprint: {

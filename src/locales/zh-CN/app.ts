@@ -135,13 +135,13 @@ export default {
     renameCollection: "重命名合集",
     deleteCollection: "删除合集",
     filters: "筛选",
-    moodLabel: "按氛围筛选",
     mood: "氛围",
     tagLabel: "按 Steam 标签筛选",
     tag: "标签",
-    genreLabel: "按类型筛选",
     genre: "类型",
-    statusLabel: "按状态筛选",
+    allFilters: "筛选",
+    status: "状态",
+    otherTag: "其他标签…",
     sortLabel: "排序",
     layout: "视图",
     sizes: { small: "小封面", medium: "中封面", large: "大封面" },
@@ -182,6 +182,7 @@ export default {
   },
   pills: {
     label: "已启用的筛选条件",
+    status: (label: string) => `状态：${label}`,
     mood: (label: string) => `氛围：${label}`,
     tag: (name: string) => `标签：${name}`,
     genre: (name: string) => `类型：${name}`,
@@ -215,6 +216,7 @@ export default {
     facetsNote: "标签和氛围来自 Steam 商店：没有 Steam 页面的游戏不会有这些信息",
     query: (query: string) => `没有与“${query}”匹配的游戏`,
     clearQuery: "清除搜索",
+    searchShops: "在商店中搜索",
     queryNote: (section: string | null, filter: string | null, status: string | null) => {
       const scope = [section && `“${section}”`, filter && `“${filter}”`, status && `状态“${status}”`].filter(Boolean).join("、");
       return `搜索范围包括名称、开发商和标签${scope ? `，仅限${scope}` : ""}。请检查拼写或放宽筛选条件`;

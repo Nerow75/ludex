@@ -102,7 +102,7 @@ export default {
     playtime: "Tiempo de juego",
     lastSession: "Última sesión",
     achievements: "Logros",
-    lifespan: "Duración",
+    ofStory: (time: string) => `de una historia de ${time}`,
     lifespanTitle: (name: string) => `Historia principal, media de HowLongToBeat para «${name}»`,
     size: "Tamaño",
     lastUnlocked: (when: string) => `Último logro desbloqueado ${when}`,
@@ -475,6 +475,7 @@ export default {
     emptyTitle: "No se encontraron partidas guardadas",
     emptyText: "Ludex encuentra tus partidas guardadas con la base de datos comunitaria de Ludusavi y la configuración de tus emuladores.",
     nothingHere: "Nada en este PC",
+    sort: { copied: "Última copia", uncopied: "Sin copia primero" },
     last: (when: string) => `, la última ${when}`,
   },
   footprint: {

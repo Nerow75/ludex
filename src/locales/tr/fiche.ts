@@ -102,7 +102,7 @@ export default {
     playtime: "Oynama süresi",
     lastSession: "Son oturum",
     achievements: "Başarımlar",
-    lifespan: "Bitirme süresi",
+    ofStory: (time: string) => `ana hikâye: ${time}`,
     lifespanTitle: (name: string) => `Ana hikâye, “${name}” için HowLongToBeat ortalaması`,
     size: "Boyut",
     lastUnlocked: (when: string) => `Son kazanılan başarım: ${when}`,
@@ -475,6 +475,7 @@ export default {
     emptyTitle: "Kayıt bulunamadı",
     emptyText: "Ludex, oyun kayıtlarınızı Ludusavi topluluk veritabanı ve emülatörlerinizin ayarları sayesinde bulur.",
     nothingHere: "Bu bilgisayarda bir şey yok",
+    sort: { copied: "Son yedek", uncopied: "Önce yedeği olmayanlar" },
     last: (when: string) => `, sonuncusu ${when}`,
   },
   footprint: {

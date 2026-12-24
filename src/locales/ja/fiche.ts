@@ -102,7 +102,7 @@ export default {
     playtime: "プレイ時間",
     lastSession: "前回のセッション",
     achievements: "実績",
-    lifespan: "クリア時間",
+    ofStory: (time: string) => `/ ストーリー ${time}`,
     lifespanTitle: (name: string) => `メインストーリー、「${name}」のHowLongToBeat平均`,
     size: "サイズ",
     lastUnlocked: (when: string) => `最後に解除した実績: ${when}`,
@@ -472,6 +472,7 @@ export default {
     emptyTitle: "セーブデータが見つかりません",
     emptyText: "Ludexは、コミュニティによるLudusaviのデータベースとエミュレーターの設定を使って、ゲームのセーブデータを探します。",
     nothingHere: "このPCにはありません",
+    sort: { copied: "バックアップが新しい順", uncopied: "未バックアップを先頭に" },
     last: (when: string) => `、最新: ${when}`,
   },
   footprint: {

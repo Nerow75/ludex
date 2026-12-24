@@ -78,7 +78,6 @@ export default {
     imageFailed: "Не вдалося створити зображення.",
   },
   filter: {
-    label: "Фільтр за оцінкою",
     any: "Оцінка",
     atLeast: (score: string) => `від ${score}`,
     none: "Без оцінки",

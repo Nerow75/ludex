@@ -78,7 +78,6 @@ export default {
     imageFailed: "No se pudo crear la imagen.",
   },
   filter: {
-    label: "Filtrar por puntuación",
     any: "Puntuación",
     atLeast: (score: string) => `${score} o más`,
     none: "Sin puntuar",

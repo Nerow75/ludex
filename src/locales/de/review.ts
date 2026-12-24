@@ -78,7 +78,6 @@ export default {
     imageFailed: "Das Bild konnte nicht erstellt werden.",
   },
   filter: {
-    label: "Nach Wertung filtern",
     any: "Wertung",
     atLeast: (score: string) => `${score} oder höher`,
     none: "Nicht bewertet",

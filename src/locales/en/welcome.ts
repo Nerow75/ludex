@@ -74,7 +74,7 @@ export default {
     points: {
       home: { title: "Your home", body: "Ludex suggests a game for tonight, the ones to pick back up and the ones still waiting." },
       search: { title: "Just type", body: "Type a game's name from anywhere, then press Enter to play it." },
-      sidebar: { title: "Everything else is on the left", body: "Open \"Activity\", \"Achievements and captures\" or \"Tools\" when you need them." },
+      sidebar: { title: "Everything else is on the left", body: "Open \"Activity\", \"Highlights\" or \"Tools\" when you need them." },
       grid: { title: "One click opens the details", body: "Hover a cover to play right away, right-click for every action." },
       filters: { title: "Sort it your way", body: "By launcher on the left, by genre, mood or rating with \"Filters\"." },
       add: { title: "Missing a game?", body: "The Add button takes a folder, an executable or a shortcut." },

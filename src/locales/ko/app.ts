@@ -135,13 +135,13 @@ export default {
     renameCollection: "모음집 이름 바꾸기",
     deleteCollection: "모음집 삭제",
     filters: "필터",
-    moodLabel: "분위기로 필터링",
     mood: "분위기",
     tagLabel: "Steam 태그로 필터링",
     tag: "태그",
-    genreLabel: "장르로 필터링",
     genre: "장르",
-    statusLabel: "상태로 필터링",
+    allFilters: "필터",
+    status: "상태",
+    otherTag: "다른 태그…",
     sortLabel: "정렬",
     layout: "보기 방식",
     sizes: { small: "작은 커버", medium: "중간 커버", large: "큰 커버" },
@@ -182,6 +182,7 @@ export default {
   },
   pills: {
     label: "적용된 필터",
+    status: (label: string) => `상태: ${label}`,
     mood: (label: string) => `분위기: ${label}`,
     tag: (name: string) => `태그: ${name}`,
     genre: (name: string) => `장르: ${name}`,
@@ -215,6 +216,7 @@ export default {
     facetsNote: "태그와 분위기는 Steam 상점에서 가져오므로, Steam 페이지가 없는 게임에는 표시되지 않습니다",
     query: (query: string) => `“${query}” 검색 결과가 없습니다`,
     clearQuery: "검색어 지우기",
+    searchShops: "스토어에서 검색",
     queryNote: (section: string | null, filter: string | null, status: string | null) => {
       const scope = [section, filter, status].filter(Boolean).map((name) => `“${name}”`).join(", ");
       return `제목, 개발사, 태그에서 검색합니다${scope ? `(범위: ${scope})` : ""}. 철자를 확인하거나 필터 범위를 넓혀 보세요`;

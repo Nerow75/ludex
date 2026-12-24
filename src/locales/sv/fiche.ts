@@ -102,7 +102,7 @@ export default {
     playtime: "Speltid",
     lastSession: "Senaste spelpasset",
     achievements: "Prestationer",
-    lifespan: "Tid att klara",
+    ofStory: (time: string) => `av ${time} huvudstory`,
     lifespanTitle: (name: string) => `Huvudstory, genomsnitt från HowLongToBeat för ”${name}”`,
     size: "Storlek",
     lastUnlocked: (when: string) => `Senaste prestationen upplåst ${when}`,
@@ -475,6 +475,7 @@ export default {
     emptyTitle: "Inga sparfiler hittades",
     emptyText: "Ludex hittar dina sparfiler med hjälp av den gemensamma databasen Ludusavi och inställningarna i dina emulatorer.",
     nothingHere: "Inget på den här datorn",
+    sort: { copied: "Senast kopierade", uncopied: "Utan kopia först" },
     last: (when: string) => `, senaste ${when}`,
   },
   footprint: {

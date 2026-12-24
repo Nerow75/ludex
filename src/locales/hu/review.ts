@@ -78,7 +78,6 @@ export default {
     imageFailed: "A képet nem sikerült létrehozni.",
   },
   filter: {
-    label: "Szűrés pontszám szerint",
     any: "Pontszám",
     atLeast: (score: string) => `${score} vagy több`,
     none: "Nincs értékelve",
