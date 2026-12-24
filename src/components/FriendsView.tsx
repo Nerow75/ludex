@@ -111,7 +111,7 @@ export function FriendsView({ games, openGame, showUndo }: SectionContext) {
           </div>
         </div>
       )}
-      {online && <HubView hub={hub} onHub={setHub} />}
+      {online && <HubView hub={hub} onHub={setHub} games={games} openGame={openGame} />}
       {error && <p className="set__msg is-error" role="alert">{error}</p>}
       <p className={said ? "friends__note" : "sr-only"} role="status">{said}</p>
       {!online && info && friends.length === 0 && (

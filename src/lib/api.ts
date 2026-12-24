@@ -172,6 +172,7 @@ export interface Review {
   scores: Partial<Record<Criterion, number>>;
   overall?: number | null;
   text?: string | null;
+  spoiler?: string | null;
   updated: number;
 }
 
@@ -2053,7 +2054,54 @@ export interface HubReportedGuide {
   hidden: boolean;
   reports: HubReported["reports"];
 }
+export interface PlayerReview {
+  id: string;
+  author: string;
+  mine: boolean;
+  friend: boolean;
+  game: string;
+  gameId: string | null;
+  audience: HubVisibility;
+  overall: number;
+  scores: Partial<Record<Criterion, number>>;
+  body: string | null;
+  spoiler: string | null;
+  bodySpoiler: boolean;
+  hidden: boolean;
+  removedReason: string | null;
+  lang: string;
+  minutes: number | null;
+  finished: boolean;
+  useful: number;
+  voted: boolean;
+  updatedAt: number;
+}
+export interface GameReviews {
+  count: number;
+  average: number | null;
+  scores: Partial<Record<Criterion, number>>;
+  reviews: PlayerReview[];
+}
+export interface MemberReviews {
+  common: number;
+  agreement: number | null;
+  reviews: PlayerReview[];
+}
+export const REVIEW_REASONS = ["spoiler", "insult", "hate", "sexual", "spam", "other"] as const;
+export type ReviewReason = (typeof REVIEW_REASONS)[number];
+export type ReviewDecision = "keep" | "spoiler" | "remove";
+export interface HubReportedReview {
+  id: string;
+  game: string;
+  body: string | null;
+  spoiler: string | null;
+  bodySpoiler: boolean;
+  author: string;
+  hidden: boolean;
+  reports: HubReported["reports"];
+}
 export interface HubDecision {
+  review: string | null;
   guide: string | null;
   moderator: string | null;
   target: string | null;
@@ -2066,6 +2114,7 @@ export interface HubDecision {
 export interface HubQueue {
   reported: HubReported[];
   guides: HubReportedGuide[];
+  reviews: HubReportedReview[];
   log: HubDecision[];
 }
 export const loadHub = () => invoke<HubView>("hub");
@@ -2096,3 +2145,12 @@ export const hubDeleteGuide = (guide: string) => invoke<void>("hub_delete_guide"
 export const hubVoteGuide = (guide: string, useful: boolean) => invoke<PlayerGuide>("hub_vote_guide", { guide, useful });
 export const hubReportGuide = (guide: string, reason: GuideReason, detail: string) => invoke<void>("hub_report_guide", { guide, reason, detail });
 export const hubModerateGuide = (guide: string, remove: boolean, reason: string) => invoke<HubQueue>("hub_moderate_guide", { guide, remove, reason });
+export const hubGameReviews = (id: string) => invoke<GameReviews>("hub_game_reviews", { id });
+export const hubFriendReviews = () => invoke<PlayerReview[]>("hub_friend_reviews");
+export const hubMemberReviews = (member: string | null) => invoke<MemberReviews>("hub_member_reviews", { member });
+export const hubMyReview = (id: string) => invoke<PlayerReview | null>("hub_my_review", { id });
+export const hubPublishReview = (id: string, audience: HubVisibility) => invoke<PlayerReview>("hub_publish_review", { id, audience });
+export const hubWithdrawReview = (review: string) => invoke<void>("hub_withdraw_review", { review });
+export const hubVoteReview = (review: string, useful: boolean) => invoke<PlayerReview>("hub_vote_review", { review, useful });
+export const hubReportReview = (review: string, reason: ReviewReason, detail: string) => invoke<void>("hub_report_review", { review, reason, detail });
+export const hubModerateReview = (review: string, decision: ReviewDecision, reason: string) => invoke<HubQueue>("hub_moderate_review", { review, decision, reason });

@@ -6,6 +6,7 @@ export const MAX_SCORE = 100;
 export const SCORE_STEP = 5;
 export const FIRST_SCORE = 70;
 export const MAX_REVIEW_TEXT = 280;
+export const MAX_SPOILER_TEXT = 1000;
 
 export const CRITERION_LABEL: Record<Criterion, string> = live(() => t.review.criteria);
 
@@ -15,6 +16,7 @@ export interface ReviewDraft {
   scores: Scores;
   overall: number | null;
   text: string;
+  spoiler: string;
 }
 
 export const averageScore = (scores: Scores): number | null => {
@@ -48,6 +50,7 @@ export const draftOf = (review: Review | null): ReviewDraft => ({
   scores: { ...review?.scores },
   overall: review?.overall ?? null,
   text: review?.text ?? "",
+  spoiler: review?.spoiler ?? "",
 });
 
 export const withScore = (draft: ReviewDraft, criterion: Criterion, score: number | null): ReviewDraft => {
@@ -57,16 +60,16 @@ export const withScore = (draft: ReviewDraft, criterion: Criterion, score: numbe
   return { ...draft, scores };
 };
 
-export const cleanReviewText = (text: string): string => [...text.replace(/\s+/g, " ").trim()].slice(0, MAX_REVIEW_TEXT).join("").trim();
+export const cleanReviewText = (text: string, max = MAX_REVIEW_TEXT): string => [...text.replace(/\s+/g, " ").trim()].slice(0, max).join("").trim();
 
 export function reviewOf(draft: ReviewDraft): Review | null {
   if (overallScore(draft) === null) return null;
-  return { scores: draft.scores, overall: draft.overall, text: cleanReviewText(draft.text) || null, updated: 0 };
+  return { scores: draft.scores, overall: draft.overall, text: cleanReviewText(draft.text) || null, spoiler: cleanReviewText(draft.spoiler, MAX_SPOILER_TEXT) || null, updated: 0 };
 }
 
 export function sameReview(a: Review | null, b: Review | null): boolean {
   if (!a || !b) return a === b;
-  return (a.overall ?? null) === (b.overall ?? null) && (a.text ?? null) === (b.text ?? null) && CRITERIA.every((c) => a.scores[c] === b.scores[c]);
+  return (a.overall ?? null) === (b.overall ?? null) && (a.text ?? null) === (b.text ?? null) && (a.spoiler ?? null) === (b.spoiler ?? null) && CRITERIA.every((c) => a.scores[c] === b.scores[c]);
 }
 
 export type ScoreFilter = "90" | "80" | "70" | "50" | "none";
