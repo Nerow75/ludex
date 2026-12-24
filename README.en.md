@@ -14,7 +14,7 @@ Ludex brings the games installed on your Windows PC into a single library, whate
 ## Principles
 
 - **Local reading**: Ludex reads the files and registry entries of the installed launchers, read only. A game is always started by its own launcher (or by its executable when it has none).
-- **No account required**: the library is read without signing in to Steam, Epic, GOG or anything else. Only the "Not installed" section and GOG achievements can use, if you choose, your GOG or Epic Games account (off by default, sign-in on the store's own page: Ludex never sees your password) or your Steam Web API key. The online space (profile, friends, guides) is optional too.
+- **No account required**: the library is read without signing in to Steam, Epic, GOG or anything else. Only the "Not installed" section and GOG achievements can use, if you choose, your GOG or Epic Games account (off by default, sign-in on the store's own page: Ludex never sees your password) or your Steam Web API key. The online space (profile, friends, guides, reviews) is optional too.
 - **No telemetry**: no usage statistics, no crash report sent. The few public services contacted (images, game details, time to beat, updates) are listed below, with what is sent to them.
 - **Your data stays with you**: favorites, collections, notes, measured playtime and settings live in `%APPDATA%\com.ludex.app`. Ludex keeps one copy a day (the last 7), and you can export them to an archive to move to another PC. Coming from Playnite? Ludex brings over your playtime, statuses and favorites.
 
@@ -66,7 +66,7 @@ Ludex brings the games installed on your Windows PC into a single library, whate
 - Steam wishlist with sale alerts and end dates, without an account; with your free GG.deals key, the best price among the other official stores and, shown apart, among key resellers, for your wishlist and for any game you search.
 - Discover: games you don't own, picked for your taste, with the reason ("Because you like Hades"), reviews, price and one-click wishlisting. Nothing is asked of Steam until you agree.
 - Paid games given away right now on Steam, GOG, Ubisoft, EA, Battle.net and itch.io, with no affiliate link added.
-- "Friends": compare your library with a friend through a file you send each other (games in common, playtime, achievements), without an account or a server, or create an optional profile, by invitation, to meet online and share your guides.
+- "Friends": compare your library with a friend through a file you send each other (games in common, playtime, achievements), without an account or a server, or create an optional profile, by invitation, to meet online and share your guides and reviews, with spoilers hidden.
 - This week's free games on the Epic Games Store (current and upcoming), with a notification for each new batch; Ludex never claims the game for you.
 - "Not installed": games you own that aren't on this PC. Steam without an account (games already launched on your account, or all of them with an optional Web API key), GOG and Epic Games through optional accounts, Ubisoft, Amazon Games and itch.io from the list their app keeps on this PC; installed by the store's app that Ludex opens, or by GOG's official installer. EA, Battle.net and Xbox aren't covered.
 - Seventeen themes, from the Ludex dark one to the most colorful (Abyss, Arcade, Sorbet, Citrus…), five accent colors, custom themes built from a game if you like, interface in English, French and eighteen AI-translated languages ([fix a text](docs/TRANSLATING.md)).
@@ -165,7 +165,7 @@ Ludex sends no telemetry and only creates an online profile if you ask for one. 
 | Steam Web API (`api.steampowered.com`), only with a key saved | Full list of owned Steam games, community achievement guides | Your Web API key (encrypted on your PC), the account's Steam ID, the games' Steam numbers |
 | [SteamGridDB](https://www.steamgriddb.com) (`www.steamgriddb.com`, `cdn2.steamgriddb.com`), only with a key saved | Suggested images for a game | Your key (encrypted on your PC), game title or searched text |
 | [GG.deals](https://gg.deals) (`api.gg.deals`), only with a key saved | Prices of wishlist and searched games, official stores and key resellers | Your key (encrypted on your PC), Steam numbers of these games |
-| [Ludex online space](https://ludex.a-nerow.fr/en/) (`ludex.a-nerow.fr`), only if you use it | Profile, friends and player guides | Nickname, the figures you share, guides, title of the game whose guides you open |
+| [Ludex online space](https://ludex.a-nerow.fr/en/) (`ludex.a-nerow.fr`), only if you use it | Profile, friends, player guides and reviews | Nickname, the figures you share, guides, reviews you publish, title of the game whose page or guides you open |
 
 Never sent: Windows user name, folder paths, Steam account identifier (except with the optional Web API key), playtime (except what you share in the online space), favorites, notes, collections, contents of your files. The error log and the diagnostics report stay on your PC (the report is only copied when you click "Copy report" or "Copy message", and it is anonymized). "Report a problem" opens a GitHub page filled with a summary without folders or game titles, shown before it opens.
 
