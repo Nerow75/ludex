@@ -1,4 +1,4 @@
-import type { Game, GameReviews, PlayerReview } from "./api";
+import { REVIEW_REASONS, type Game, type GameReviews, type PlayerReview, type ReviewReason } from "./api";
 
 export type SpoilerGuard = "marked" | "all";
 export const SPOILER_GUARDS: readonly SpoilerGuard[] = ["marked", "all"];
@@ -35,4 +35,8 @@ export function friendsAverage(found: GameReviews): { score: number; count: numb
 
 export const scoreGap = (mine: number | null, average: number | null): number | null => (mine === null || average === null ? null : mine - average);
 
-export const canReport = (review: PlayerReview): boolean => !review.mine && (!!review.body || !!review.spoiler);
+export function reportReasons(review: PlayerReview, withGame: boolean): readonly ReviewReason[] {
+  if (review.mine) return [];
+  if (review.body || review.spoiler) return REVIEW_REASONS;
+  return withGame ? REVIEW_REASONS.filter((r) => r !== "spoiler") : [];
+}
