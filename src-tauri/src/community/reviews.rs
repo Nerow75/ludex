@@ -92,6 +92,19 @@ pub async fn hub_member_reviews(app: AppHandle, member: Option<String>) -> Resul
 }
 
 #[tauri::command]
+pub async fn hub_my_review(app: AppHandle, id: String) -> Result<Option<PlayerReview>, String> {
+    blocking(move || {
+        let game = find_game(&app.state::<AppState>(), &id)?;
+        let state = app.state::<State>();
+        let (client, key) = state.session()?;
+        let about = subject(&game, None).ok_or_else(nameless)?;
+        let mine = client.member_reviews(&key, None)?.reviews;
+        Ok(mine.into_iter().filter(|r| same_game((r.steam, &r.title_key), &about)).max_by_key(|r| r.steam == about.steam))
+    })
+    .await
+}
+
+#[tauri::command]
 pub async fn hub_publish_review(app: AppHandle, id: String, audience: Visibility) -> Result<PlayerReview, String> {
     blocking(move || {
         let game = find_game(&app.state::<AppState>(), &id)?;

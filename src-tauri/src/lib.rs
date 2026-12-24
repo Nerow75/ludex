@@ -3592,6 +3592,7 @@ pub fn run() {
             community::reviews::hub_game_reviews,
             community::reviews::hub_friend_reviews,
             community::reviews::hub_member_reviews,
+            community::reviews::hub_my_review,
             community::reviews::hub_publish_review,
             community::reviews::hub_withdraw_review,
             community::reviews::hub_vote_review,
