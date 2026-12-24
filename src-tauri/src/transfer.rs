@@ -471,6 +471,12 @@ fn sanitize(mut data: UserData) -> UserData {
         .filter(|(id, _)| valid_id(id))
         .filter_map(|(id, a)| Some((id, crate::launch_args::clean(&a).ok()??)))
         .collect();
+    data.screens = std::mem::take(&mut data.screens)
+        .into_iter()
+        .filter(|(id, _)| valid_id(id))
+        .map(|(id, prefs)| (id, prefs.clean()))
+        .filter(|(_, prefs)| !prefs.is_empty())
+        .collect();
     data.achievement_todo = std::mem::take(&mut data.achievement_todo)
         .into_iter()
         .filter(|(id, _)| valid_id(id))
@@ -625,6 +631,7 @@ pub fn combine(current: &UserData, incoming: UserData, mode: Mode, seed: u64) ->
             fill(&mut out.notes, incoming.notes);
             fill(&mut out.reviews, incoming.reviews);
             fill(&mut out.launch_args, incoming.launch_args);
+            fill(&mut out.screens, incoming.screens);
             fill(&mut out.versions, incoming.versions);
             for (id, list) in incoming.achievement_todo {
                 let mine = out.achievement_todo.entry(id).or_default();
@@ -976,6 +983,7 @@ mod tests {
         d.set_aliases("steam:1938090", vec!["cod".into(), "Call of Duty".into()]);
         d.set_genres("steam:431960", vec!["Occasionnel".into()]);
         d.launch_args.insert("steam:730".into(), "-novid".into());
+        d.screens.insert("steam:730".into(), crate::screen::ScreenPrefs { hdr: Some(true), rate: Some(144), output: None });
         d.wishlist.push(crate::wishlist::Wish {
             appid: 1426210,
             title: "It Takes Two".into(),
@@ -1082,6 +1090,7 @@ mod tests {
         assert_eq!(back.data.aliases, data.aliases);
         assert_eq!(back.data.genres, data.genres);
         assert_eq!(back.data.launch_args, data.launch_args);
+        assert_eq!(back.data.screens, data.screens);
         assert_eq!(back.data.wishlist, data.wishlist);
         assert_eq!(back.data.playtime, data.playtime);
         assert_eq!(back.data.manual, data.manual);

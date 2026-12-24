@@ -76,7 +76,7 @@ Chaque fichier garde les règles et les choix de son domaine. Un renvoi « voir 
 | touches à la copie ou à la restauration des sauvegardes de jeux, émulateurs compris | `docs/claude/sauvegardes.md` |
 | touches au stockage, à « Désinstaller… », au déplacement d'un jeu ou des données lourdes | `docs/claude/stockage.md` |
 | ajoutes un champ à `user-data.json`, ou touches à l'export, à l'import ou à l'import depuis Playnite | `docs/claude/donnees-utilisateur.md` |
-| touches au lancement d'un jeu : options, écran de lancement, lien `ludex://`, raccourci, Jump List | `docs/claude/lancement.md` |
+| touches au lancement d'un jeu : options, écran et son par jeu, écran de lancement, lien `ludex://`, raccourci, Jump List | `docs/claude/lancement.md` |
 | touches à la recherche rapide, aux notifications, à Discord, à la zone de notification, au démarrage avec Windows ou à l'instance unique | `docs/claude/integration-windows.md` |
 | touches aux Paramètres, au premier lancement, au diagnostic ou au journal d'erreurs | `docs/claude/parametres.md` |
 | touches à la grille, la vue liste, la recherche, la fiche à onglets, les versions d'un même jeu, le menu contextuel, la barre latérale, la barre de titre, les collections ou le mode canapé | `docs/claude/interface.md` |

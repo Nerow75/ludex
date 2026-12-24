@@ -56,6 +56,8 @@ pub struct UserData {
     pub collections: Vec<Collection>,
     /// Options de lancement par id de jeu, déjà validées (`launch_args.rs`).
     pub launch_args: BTreeMap<String, String>,
+    #[serde(deserialize_with = "crate::screen::read_map", skip_serializing_if = "BTreeMap::is_empty")]
+    pub screens: BTreeMap<String, crate::screen::ScreenPrefs>,
     /// Liste de souhaits (`wishlist.rs`) : jeux de la boutique Steam suivis, dans l'ordre d'ajout.
     #[serde(deserialize_with = "crate::wishlist::read_list")]
     pub wishlist: Vec<crate::wishlist::Wish>,
@@ -464,6 +466,7 @@ impl UserData {
             && self.moved_ids.is_empty()
             && self.versions.is_empty()
             && self.launch_args.is_empty()
+            && self.screens.is_empty()
             && self.achievement_todo.is_empty()
             && self.achievement_marks.is_empty()
             && self.achievement_goals.is_empty())
@@ -644,6 +647,14 @@ impl UserData {
         }
     }
 
+    pub fn set_screen(&mut self, id: &str, prefs: crate::screen::ScreenPrefs) {
+        if prefs.is_empty() {
+            self.screens.remove(id);
+        } else {
+            self.screens.insert(id.to_string(), prefs);
+        }
+    }
+
     fn collection_mut(&mut self, id: &str) -> Result<&mut Collection, String> {
         self.collections.iter_mut().find(|c| c.id == id).ok_or_else(collection_gone)
     }
@@ -742,6 +753,7 @@ impl UserData {
             || self.notes.contains_key(id)
             || self.reviews.contains_key(id)
             || self.launch_args.contains_key(id)
+            || self.screens.contains_key(id)
             || self.achievement_todo.contains_key(id)
             || self.achievement_marks.contains_key(id)
             || self.achievement_goals.contains_key(id)
@@ -860,6 +872,7 @@ mod tests {
             ("favorites", serde_json::json!(["steam:1"])),
             ("playtime", serde_json::json!({ "steam:1": 60 })),
             ("launchArgs", serde_json::json!({ "steam:1": "-windowed" })),
+            ("screens", serde_json::json!({ "steam:1": { "hdr": true } })),
             ("achievementTodo", serde_json::json!({ "steam:1": ["ACH_1"] })),
             ("achievementMarks", serde_json::json!({ "steam:1": { "ACH_1": { "doneAt": 5 } } })),
             ("achievementGoals", serde_json::json!({ "steam:1": [goal] })),

@@ -39,6 +39,7 @@ import {
   onGameSession,
   onLibraryChanged,
   onUpdateAvailable,
+  onScreenProblem,
   onTrayHint,
   onTrayLaunch,
   openInstallDir,
@@ -746,9 +747,11 @@ export default function App() {
     const hint = onTrayHint(() =>
       showToast({ title: t.app.toast.trayTitle, detail: t.app.toast.trayDetail }, 3600),
     );
+    const screen = onScreenProblem((detail) => showToast({ title: t.app.toast.screenProblem, detail, error: true }, 8000));
     return () => {
       launched.then((stop) => stop()).catch(() => {});
       hint.then((stop) => stop()).catch(() => {});
+      screen.then((stop) => stop()).catch(() => {});
     };
   }, [patchGame, showToast]);
 

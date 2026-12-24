@@ -69,6 +69,7 @@ import { ModsPanel } from "./ModsPanel";
 import { PerformancePanel } from "./PerformancePanel";
 import { shownSessions } from "../lib/performance";
 import { SavesPanel } from "./SavesPanel";
+import { ScreenPanel } from "./ScreenPanel";
 import { VersionsPanel, VersionSwitch } from "./VersionsPanel";
 import { RequirementsPanel } from "./RequirementsPanel";
 import { ReviewPanel } from "./ReviewPanel";
@@ -1134,6 +1135,10 @@ export function GameStrip({
             </div>
             <Genres game={game} onGenres={onGenres} />
             <Aliases game={game} onAliases={onAliases} />
+          </Fold>
+
+          <Fold id="screen" title={t.fiche.screen.title}>
+            <ScreenPanel key={game.id} game={game} playing={playing} />
           </Fold>
 
           <Fold id="install" title={t.fiche.side.install}>

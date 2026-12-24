@@ -68,6 +68,7 @@ mod player_card;
 mod profile;
 mod playnite;
 mod problem_report;
+mod screen;
 mod session;
 mod story;
 mod settings;
@@ -1306,6 +1307,7 @@ fn on_session_update<R: Runtime>(app: &tauri::AppHandle<R>, update: session::Upd
         let (app, id) = (app.clone(), update.game_id.clone());
         std::thread::spawn(move || auto_backup(&app, &id));
     }
+    screen::on_session(app, &update);
     // Statut Discord : message au fil `ludex-discord`, jamais d'attente ici.
     if let Some(presence) = app.try_state::<discord::Presence>() {
         presence.session(&update.game_id, update.phase, update.start);
@@ -2440,15 +2442,19 @@ async fn reset_cover(app: tauri::AppHandle, id: String, kind: covers::Kind) -> R
 /// fenêtre se cache et la fenêtre principale reçoit la date du lancement (`tray-launch`) ; une
 /// erreur reste affichée dans la recherche rapide.
 #[tauri::command]
-fn launch_game(app: AppHandle, window: tauri::Window, state: State<'_, AppState>, id: String) -> Result<u64, String> {
-    let launched = launch(&app, &state, &id)?;
-    if window.label() == quick::LABEL {
-        quick::hide(&app);
-        let title = find_game(&state, &id).map(|g| g.title).unwrap_or_default();
-        let event = TrayLaunchEvent { id, title, last_played: Some(launched), error: None, shown: main_shown(&app) };
-        let _ = app.emit_to(MAIN_WINDOW, TRAY_LAUNCH_EVENT, event);
-    }
-    Ok(launched)
+async fn launch_game(app: AppHandle, window: tauri::Window, id: String) -> Result<u64, String> {
+    blocking(move || {
+        let state = app.state::<AppState>();
+        let launched = launch(&app, &state, &id)?;
+        if window.label() == quick::LABEL {
+            quick::hide(&app);
+            let title = find_game(&state, &id).map(|g| g.title).unwrap_or_default();
+            let event = TrayLaunchEvent { id, title, last_played: Some(launched), error: None, shown: main_shown(&app) };
+            let _ = app.emit_to(MAIN_WINDOW, TRAY_LAUNCH_EVENT, event);
+        }
+        Ok(launched)
+    })
+    .await
 }
 
 /// Fenêtre principale (label par défaut de Tauri).
@@ -2488,7 +2494,8 @@ fn launch<R: Runtime>(app: &AppHandle<R>, state: &AppState, id: &str) -> Result<
     // Lancement reconstruit ici depuis l'état, options de l'utilisateur comprises.
     let launch = launch_args::launch_for(&game)?;
 
-    let pid = match &launch {
+    let changed_screen = screen::before_launch(app, id);
+    let started = match &launch {
         Launch::Uri(uri) => app
             .opener()
             .open_url(uri, None::<&str>)
@@ -2502,7 +2509,11 @@ fn launch<R: Runtime>(app: &AppHandle<R>, state: &AppState, id: &str) -> Result<
             .map(|child| Some(child.id()))
             .or_else(|e| if e.raw_os_error() == Some(NEEDS_ADMIN) { start_as_admin(path, args).map(|()| None) } else { Err(e.to_string()) })
             .map_err(|e| tr!("Impossible de démarrer {} : {e}", "Couldn't start {}: {e}", path.display())),
-    }?;
+    };
+    if started.is_err() && changed_screen {
+        screen::launch_failed(app, id);
+    }
+    let pid = started?;
 
     // Surveille le jeu pour l'état « En jeu » et, si son launcher ne le fait pas, son temps de jeu.
     // Jeu d'émulateur : seul le processus lancé ici compte (l'émulateur peut déjà tourner pour
@@ -2719,20 +2730,24 @@ fn set_autostart<R: Runtime>(app: &AppHandle<R>, value: bool) -> Result<(), Stri
     result.map_err(|e| tr!("Lancement avec Windows non modifié : {e}", "Start with Windows not changed: {e}"))
 }
 
+fn launch_from_tray<R: Runtime>(app: &AppHandle<R>, game: String) {
+    let Some(state) = app.try_state::<AppState>() else { return };
+    let title = find_game(&state, &game).map_or_else(|_| this_game(), |g| g.title);
+    let event = match launch(app, &state, &game) {
+        Ok(ts) => TrayLaunchEvent { id: game, title, last_played: Some(ts), error: None, shown: main_shown(app) },
+        Err(e) => {
+            show_main(app);
+            TrayLaunchEvent { id: game, title, last_played: None, error: Some(e), shown: true }
+        }
+    };
+    let _ = app.emit(TRAY_LAUNCH_EVENT, event);
+}
+
 fn on_tray_menu<R: Runtime>(app: &AppHandle<R>, id: &str) {
     match tray::action(id) {
         Some(tray::Action::Launch(game)) => {
-            let Some(state) = app.try_state::<AppState>() else { return };
-            let title = find_game(&state, &game).map_or_else(|_| this_game(), |g| g.title);
-            let event = match launch(app, &state, &game) {
-                Ok(ts) => TrayLaunchEvent { id: game, title, last_played: Some(ts), error: None, shown: main_shown(app) },
-                Err(e) => {
-                    // L'erreur s'affiche dans la fenêtre : elle doit être visible.
-                    show_main(app);
-                    TrayLaunchEvent { id: game, title, last_played: None, error: Some(e), shown: true }
-                }
-            };
-            let _ = app.emit(TRAY_LAUNCH_EVENT, event);
+            let app = app.clone();
+            std::thread::spawn(move || launch_from_tray(&app, game));
         }
         Some(tray::Action::Open) => show_main(app),
         Some(tray::Action::ToggleAutostart) => {
@@ -3076,6 +3091,9 @@ pub fn run() {
     // Journal d'erreurs et paniques avant tout le reste : dossier de données de cet identifiant
     // (`%APPDATA%\com.ludex.app`), le même que `app_data_dir`.
     let context = tauri::generate_context!();
+    if screen::restore_only(&context.config().identifier) {
+        return;
+    }
     logfile::init(logfile::data_dir(&context.config().identifier));
     logfile::install_panic_hook();
     // Avant toute fenêtre : même identifiant que les raccourcis de l'installeur (Jump List).
@@ -3150,6 +3168,7 @@ pub fn run() {
             app.manage(discover::State::load(&dir));
             app.manage(player_card::State::load(&dir));
             app.manage(community::State::load(&dir));
+            app.manage(screen::Screen::start(&dir));
             app.manage(AppState {
                 games: Mutex::default(),
                 data: Mutex::new(data),
@@ -3461,6 +3480,9 @@ pub fn run() {
             set_note,
             set_review,
             set_launch_args,
+            screen::game_screen,
+            screen::set_game_screen,
+            screen::restore_screen,
             set_aliases,
             set_genres,
             genre_choices,

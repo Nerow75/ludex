@@ -306,6 +306,30 @@ export const setNote = (id: string, note: string) => invoke<string | null>("set_
 export const setReview = (id: string, review: Review | null) => invoke<Review | null>("set_review", { id, review });
 /** Options de lancement d'un jeu, validées et normalisées côté Rust ; renvoie le texte enregistré (`null` : effacées). */
 export const setLaunchArgs = (id: string, text: string) => invoke<string | null>("set_launch_args", { id, text });
+export interface AudioOutput {
+  id: string;
+  name: string;
+}
+export interface ScreenPrefs {
+  hdr?: boolean;
+  rate?: number;
+  output?: AudioOutput;
+}
+export interface ScreenChoices {
+  prefs: ScreenPrefs;
+  refusal: string | null;
+  hdr: boolean | null;
+  rate: number;
+  rates: number[];
+  output: string | null;
+  outputs: AudioOutput[];
+  changed: boolean;
+}
+export const gameScreen = (id: string) => invoke<ScreenChoices>("game_screen", { id });
+export const setGameScreen = (id: string, prefs: ScreenPrefs) =>
+  invoke<ScreenPrefs>("set_game_screen", { id, hdr: prefs.hdr ?? null, rate: prefs.rate ?? null, output: prefs.output?.id ?? null });
+export const restoreScreen = () => invoke<void>("restore_screen");
+export const onScreenProblem = (handler: (message: string) => void): Promise<UnlistenFn> => listen<string>("screen-problem", (e) => handler(e.payload));
 /** Alias de recherche, séparés par des virgules (nettoyés côté Rust) ; renvoie la liste enregistrée (vide : effacés). */
 export const setAliases = (id: string, text: string) => invoke<string[]>("set_aliases", { id, text });
 /** Longueur d'un alias et nombre d'alias par jeu (`corrections.rs`). */

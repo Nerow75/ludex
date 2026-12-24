@@ -1001,6 +1001,8 @@ button.stat:hover .stat__label svg { opacity: 1; }
 .strip__args:disabled { cursor: default; background: none; }
 .strip__args-help { font-size: var(--lx-fs-xs); line-height: 18px; color: var(--lx-text-3); }
 .strip__args-error { font-size: var(--lx-fs-xs); line-height: 18px; color: var(--lx-danger); }
+.screen__row { display: flex; flex-direction: column; gap: var(--lx-space-1); min-width: 0; }
+.screen__row .pick { width: 100%; max-width: none; justify-content: space-between; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .strip__tools { display: flex; flex-direction: column; margin: 0 calc(var(--lx-space-2) * -1); }
 .strip__tool {
   display: flex; align-items: center; gap: var(--lx-space-3); width: 100%; min-height: var(--lx-control-l); padding: var(--lx-space-1) var(--lx-space-2); border: 0; border-radius: var(--lx-radius-s);

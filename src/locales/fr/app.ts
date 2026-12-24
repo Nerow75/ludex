@@ -9,6 +9,7 @@ export default {
   /** Noms des touches affichés dans l'interface. */
   key: { enter: "Entrée", space: "Espace", shift: "Maj", escape: "Échap", dpad: "Croix", view: "Vue", menu: "Menu" },
   toast: {
+    screenProblem: "Écran et son",
     undo: "Annuler",
     undoTitle: "Annuler (Ctrl+Z)",
     see: "Voir",

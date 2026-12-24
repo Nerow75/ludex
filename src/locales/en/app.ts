@@ -7,6 +7,7 @@ export default {
   filter: { all: "All", favorites: "Favorites", hidden: "Hidden" },
   key: { enter: "Enter", space: "Space", shift: "Shift", escape: "Esc", dpad: "D-pad", view: "View", menu: "Menu" },
   toast: {
+    screenProblem: "Display and sound",
     undo: "Undo",
     undoTitle: "Undo (Ctrl+Z)",
     see: "View",
