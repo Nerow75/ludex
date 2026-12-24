@@ -117,59 +117,6 @@ begin
   return (select coalesce(jsonb_agg(ludex.guide_view(me.id, g) order by g.updated_at desc), '[]') from ludex.guides g where g.author = me.id);
 end $$;
 
-create function ludex.save_guide(guide uuid, steam integer, title_key text, game text, achievement text, achievement_name text, title text, body text, lang text) returns jsonb
-language plpgsql volatile security definer set search_path = '' as $$
-#variable_conflict use_variable
-declare
-  me ludex.members := ludex.current_member();
-  tidy_title text := ludex.clean(title);
-  tidy_body text := ludex.clean_lines(body);
-  mark bytea;
-  saved ludex.guides;
-begin
-  if tidy_title is null or char_length(tidy_title) not between 3 and 80 then
-    perform ludex.fail(400, 'guide_title');
-  end if;
-  if tidy_body is null or char_length(tidy_body) not between 20 and 4000 then
-    perform ludex.fail(400, 'guide_body');
-  end if;
-  if ludex.has_link(tidy_title) or ludex.has_link(tidy_body) then
-    perform ludex.fail(400, 'guide_link');
-  end if;
-  mark := sha256(convert_to(ludex.folded(tidy_body), 'UTF8'));
-  if guide is null then
-    perform ludex.limit_daily(me.id, 'guide', 20);
-    insert into ludex.guides (author, steam, title_key, game, achievement, achievement_name, title, body, lang, fingerprint)
-      values (me.id, steam, title_key, left(ludex.clean(game), 120), achievement, left(ludex.clean(achievement_name), 120), tidy_title, tidy_body, lang, mark)
-      returning * into saved;
-  else
-    perform ludex.limit_daily(me.id, 'guide_edit', 100);
-    update ludex.guides g set title = tidy_title, body = tidy_body, lang = coalesce(lang, g.lang), fingerprint = mark, updated_at = now()
-      where g.id = guide and g.author = me.id returning * into saved;
-    if saved.id is null then
-      perform ludex.fail(404, 'guide_not_found');
-    end if;
-    if saved.removed_reason is not null then
-      insert into ludex.guide_reports (reporter, guide, reason) values (me.id, saved.id, 'appeal') on conflict do nothing;
-    end if;
-  end if;
-  return ludex.guide_view(me.id, saved);
-exception
-  when unique_violation then
-    perform ludex.fail(409, 'guide_exists');
-  when check_violation or not_null_violation then
-    perform ludex.fail(400, 'invalid');
-end $$;
-
-create function ludex.delete_guide(guide uuid) returns void
-language plpgsql volatile security definer set search_path = '' as $$
-#variable_conflict use_variable
-declare
-  me ludex.members := ludex.current_member(true);
-begin
-  delete from ludex.guides g where g.id = guide and g.author = me.id;
-end $$;
-
 create function ludex.vote_guide(guide uuid, useful boolean) returns jsonb
 language plpgsql volatile security definer set search_path = '' as $$
 #variable_conflict use_variable
@@ -215,34 +162,6 @@ begin
 exception
   when check_violation or not_null_violation then
     perform ludex.fail(400, 'invalid');
-end $$;
-
-create function ludex.mod_guide(guide uuid, remove boolean, reason text default null) returns void
-language plpgsql volatile security definer set search_path = '' as $$
-#variable_conflict use_variable
-declare
-  me ludex.members := ludex.moderator();
-  keep boolean := remove is false;
-  wanted ludex.guides;
-  why text := left(ludex.clean(reason), 300);
-begin
-  select * into wanted from ludex.guides g where g.id = guide for update;
-  if wanted.id is null then
-    perform ludex.fail(404, 'guide_not_found');
-  end if;
-  if wanted.author = me.id then
-    perform ludex.fail(403, 'not_allowed');
-  end if;
-  if not keep and why is null then
-    perform ludex.fail(400, 'reason_needed');
-  end if;
-  update ludex.guides g set
-    hidden_at = case when keep then null else coalesce(g.hidden_at, now()) end,
-    removed_reason = case when keep then null else why end
-    where g.id = wanted.id;
-  update ludex.guide_reports r set closed_at = now() where r.guide = wanted.id and r.closed_at is null;
-  insert into ludex.moderation_log (moderator, target, guide, guide_title, action, reason)
-    values (me.id, wanted.author, wanted.id, wanted.title, case when keep then 'guide_keep' else 'guide_remove' end, why);
 end $$;
 
 reset role;
