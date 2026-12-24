@@ -1,8 +1,9 @@
 import { describe, expect, it } from "vitest";
-import { find } from "./find";
 import { COUCH, END_SHELF, SHELF } from "./games";
 import { LINKS, NEXT_VERSION, RELEASE } from "./links";
 import { render } from "./render";
+import { PIECES, WINDOWS } from "./layout";
+import { head, robots, sitemap } from "./seo";
 import { fill, TEXTS } from "./texts";
 
 const SHELL = "<html><head><!--head--></head><body><!--page--></body></html>";
@@ -64,13 +65,13 @@ describe.each(LANGS)("page du site (%s)", (lang) => {
   it("télécharge l'installeur de la version annoncée", () => {
     expect(LINKS.download).toMatch(new RegExp(`/v${RELEASE.tag}/Ludex_${RELEASE.tag}_x64-setup\\.exe$`));
     expect(RELEASE.tag).toBe(`${RELEASE.version}.0`);
-    expect(html).toContain(`Ludex ${RELEASE.version}`);
+    expect(html).toContain(`ersion ${RELEASE.version}`);
   });
 
   it("ne laisse aucune valeur à remplir dans le texte", () => {
     const visible = html.replace(/ data-started="[^"]*"/, "");
     expect(visible).not.toMatch(/\{[a-z]+\}/);
-    for (const text of strings(TEXTS[lang])) expect(fill(text, lang)).not.toMatch(/\{(version|next|count|size)\}/);
+    for (const text of strings(TEXTS[lang])) expect(fill(text, lang)).not.toMatch(/\{(version|next|size|launchers|more|themes)\}/);
   });
 
   it("mène aux règles de l'espace en ligne", () => {
@@ -81,6 +82,32 @@ describe.each(LANGS)("page du site (%s)", (lang) => {
     expect(html).not.toMatch(/ src="https?:/);
     const known = [...Object.values(LINKS).filter((l) => typeof l === "string"), LINKS.privacy[lang]];
     for (const link of all(html, /href="(https?:[^"]+)"/g)) expect(known).toContain(link);
+  });
+});
+
+describe("référencement", () => {
+  it("garde un titre et une description assez courts pour les résultats de recherche", () => {
+    for (const lang of LANGS) {
+      expect(TEXTS[lang].title.length).toBeLessThanOrEqual(60);
+      expect(TEXTS[lang].description.length).toBeLessThanOrEqual(160);
+    }
+  });
+
+  it("décrit l'appli en données structurées lisibles, sans note inventée", () => {
+    for (const lang of LANGS) {
+      const json = head(lang, "https://exemple.fr").match(/ld\+json">(.+)<\/script>/)![1];
+      const [site, app] = JSON.parse(json)["@graph"];
+      expect(site).toMatchObject({ "@type": "WebSite", name: "Ludex", url: "https://exemple.fr/" });
+      expect(app).toMatchObject({ "@type": "SoftwareApplication", softwareVersion: RELEASE.version });
+      expect(json).not.toContain("aggregateRating");
+    }
+  });
+
+  it("donne le plan des deux langues aux moteurs de recherche", () => {
+    const plan = sitemap("https://exemple.fr");
+    expect(all(plan, /<loc>([^<]+)</g)).toEqual(["https://exemple.fr/", "https://exemple.fr/en/"]);
+    expect(all(plan, /hreflang="([^"]+)"/g)).toEqual(["fr", "en", "x-default", "fr", "en", "x-default"]);
+    expect(robots("https://exemple.fr/")).toContain("Sitemap: https://exemple.fr/sitemap.xml");
   });
 });
 
@@ -101,13 +128,17 @@ describe("bibliothèque d'exemple", () => {
     for (const game of [...SHELF.left, ...SHELF.right, ...END_SHELF, ...COUCH]) expect(game?.title).toBeTruthy();
   });
 
-  it("retrouve un jeu mal tapé avec la recherche de l'appli", () => {
-    expect(find("rocet")[0].title).toBe("Rocket League");
-    expect(find("gta5")[0].title).toBe("Grand Theft Auto V");
-    expect(find("witcer")[0].title).toBe("The Witcher 3: Wild Hunt");
-    expect(find("rdr2")[0].title).toBe("Red Dead Redemption 2");
-    expect(find("supergiant")[0].title).toBe("Hades");
-    expect(find(" ")).toEqual([]);
-    expect(find("zzzz")).toEqual([]);
+  it("range chaque jeu de la démonstration dans la fenêtre de son launcher", () => {
+    expect(PIECES).toHaveLength(12);
+    for (const { game } of PIECES) expect(WINDOWS.map((w) => w.platform)).toContain(game.platform);
+  });
+
+  it("garde les jeux et les fenêtres de la démonstration dans le cadre", () => {
+    for (const view of ["wide", "tall"] as const) {
+      for (const item of [...PIECES, ...WINDOWS]) {
+        expect(item[view].x).toBeGreaterThanOrEqual(0);
+        expect(item[view].x + item[view].width).toBeLessThanOrEqual(100);
+      }
+    }
   });
 });

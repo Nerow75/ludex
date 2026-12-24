@@ -4,10 +4,7 @@ import "@fontsource-variable/tektur";
 import "@fontsource-variable/pixelify-sans";
 import "@fontsource-variable/fredoka";
 import "@fontsource-variable/bodoni-moda/opsz.css";
-import { find } from "./find";
-import type { SiteGame } from "./games";
 
-const COVERS = import.meta.glob<string>("./img/covers/*.webp", { eager: true, query: "?url", import: "default" });
 const HEROES = import.meta.glob<string>("./img/heroes/*.webp", { eager: true, query: "?url", import: "default" });
 const LOGOS = import.meta.glob<string>("./img/logos/*.webp", { eager: true, query: "?url", import: "default" });
 const VIEWS = import.meta.glob<string>("./img/themes/*/*.webp", { eager: true, query: "?url", import: "default" });
@@ -38,56 +35,6 @@ function themes() {
   }
 }
 
-function search() {
-  const box = one("[data-search]");
-  const field = one<HTMLInputElement>("input", box);
-  const list = one("ol", box);
-  const status = one("[role=status]", box);
-  const line = (game: SiteGame) => {
-    const row = document.createElement("li");
-    const cover = new Image(300, 450);
-    cover.src = COVERS[`./img/covers/${game.id}.webp`];
-    cover.alt = "";
-    const title = document.createElement("strong");
-    title.textContent = game.title;
-    const about = document.createElement("span");
-    about.textContent = `${game.studio}, ${game.year}`;
-    const text = document.createElement("div");
-    text.append(title, about);
-    row.append(cover, text);
-    return row;
-  };
-  const show = (announce: boolean) => {
-    const games = find(field.value, 4);
-    list.replaceChildren(...games.map(line));
-    if (!games.length && field.value.trim()) {
-      const none = document.createElement("li");
-      none.className = "is-none";
-      none.textContent = box.dataset.none!;
-      list.append(none);
-    }
-    if (announce) status.textContent = games.length ? `${box.dataset.found} ${games.map((game) => game.title).join(", ")}` : box.dataset.none!;
-  };
-  field.addEventListener("input", () => show(true));
-  let typing = 0;
-  for (const button of many("[data-try]")) {
-    button.addEventListener("click", () => {
-      const word = button.dataset.try!;
-      const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
-      clearInterval(typing);
-      let n = still ? word.length : 1;
-      const type = () => {
-        field.value = word.slice(0, n);
-        show(n === word.length);
-        if (n++ >= word.length) clearInterval(typing);
-      };
-      typing = window.setInterval(type, 90);
-      type();
-    });
-  }
-  show(false);
-}
-
 function act(pet: HTMLElement, scene: "is-hello" | "is-jump") {
   if (pet.matches(".is-hello, .is-jump") || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   pet.classList.add(scene);
@@ -100,6 +47,27 @@ function pets() {
     pet.addEventListener("click", () => act(pet, "is-hello"));
   }
   window.setTimeout(() => act(one("[data-pet]"), "is-hello"), 1400);
+}
+
+function gather() {
+  const box = one("[data-gather]");
+  const apart = one<HTMLInputElement>("[value=apart]", box);
+  const together = one<HTMLInputElement>("[value=together]", box);
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches || box.getBoundingClientRect().top < innerHeight / 2) return;
+  apart.checked = true;
+  let touched = false;
+  box.addEventListener("change", () => (touched = true));
+  const seen = new IntersectionObserver(
+    ([entry]) => {
+      if (!entry.isIntersecting) return;
+      seen.disconnect();
+      window.setTimeout(() => {
+        if (!touched) together.checked = true;
+      }, 1100);
+    },
+    { threshold: 0.6 },
+  );
+  seen.observe(one(".gather__stage", box));
 }
 
 function couch() {
@@ -189,7 +157,7 @@ function links() {
 }
 
 themes();
-search();
+gather();
 pets();
 couch();
 shelves();

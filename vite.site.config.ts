@@ -14,18 +14,20 @@ const pages: Plugin = {
   },
 };
 
-const light: Plugin = {
-  name: "ludex-site-search",
-  enforce: "pre",
-  resolveId(source, importer) {
-    if (source === "./i18n" && importer?.endsWith("/src/lib/search.ts")) return this.resolve("/i18n.ts", undefined, { skipSelf: true });
+const search: Plugin = {
+  name: "ludex-site-search-engines",
+  async generateBundle() {
+    if (!process.env.SITE_URL) return;
+    const { module } = await runnerImport<typeof import("./site/seo")>("./site/seo.ts");
+    this.emitFile({ type: "asset", fileName: "robots.txt", source: module.robots(process.env.SITE_URL) });
+    this.emitFile({ type: "asset", fileName: "sitemap.xml", source: module.sitemap(process.env.SITE_URL) });
   },
 };
 
 export default defineConfig({
   root: "site",
   base: "./",
-  plugins: [pages, light],
+  plugins: [pages, search],
   build: {
     outDir: "../dist-site",
     emptyOutDir: true,

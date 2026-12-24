@@ -1,17 +1,14 @@
 import type { CSSProperties } from "react";
-import { DownloadIcon, LudexMark, PlayIcon, SearchIcon } from "../src/components/Icons";
+import { DownloadIcon, LudexMark, PlayIcon } from "../src/components/Icons";
 import { LauncherIcon } from "../src/components/LauncherIcon";
-import { PLATFORM_LABEL, THEME_LABEL, type Platform } from "../src/lib/api";
-import { THEME_FAMILIES } from "../src/lib/themes";
+import { PLATFORM_LABEL, THEME_LABEL } from "../src/lib/api";
+import { LAUNCHERS, THEMES } from "./app";
 import { COUCH, END_SHELF, SHELF } from "./games";
+import { Gather } from "./Gather";
 import { LINKS, NEXT_VERSION } from "./links";
 import { Pet } from "./Pet";
 import { Shelf } from "./Shelf";
 import { fill, TEXTS, type Item, type SiteLang } from "./texts";
-
-const LAUNCHERS = (Object.keys(PLATFORM_LABEL) as Platform[]).filter((p) => p !== "emulation" && p !== "other");
-const THEMES = THEME_FAMILIES.flatMap((family) => family.themes).filter((theme) => theme !== "system");
-const TRIES = ["gta5", "rocet", "witcer", "rdr2", "supergiant"];
 
 function Items({ items, className = "" }: { items: readonly Item[]; className?: string }) {
   return (
@@ -49,10 +46,10 @@ export function Page({ lang }: { lang: SiteLang }) {
             Ludex
           </a>
           <nav aria-label={x.nav.label}>
-            <a href="#fonctions">{x.nav.features}</a>
+            <a href="#comment">{x.nav.how}</a>
+            <a href="#apercu">{x.nav.tour}</a>
             <a href="#canape">{x.nav.couch}</a>
             <a href="#themes">{x.nav.themes}</a>
-            <a href="#confidentialite">{x.nav.privacy}</a>
             <a href="#questions">{x.nav.faq}</a>
           </nav>
           <a className="top__lang" href={lang === "fr" ? "./en/" : "../"} hrefLang={other} lang={other}>{x.otherLang}</a>
@@ -68,7 +65,7 @@ export function Page({ lang }: { lang: SiteLang }) {
               <p className="lead">{x.hero.text}</p>
               <div className="acts">
                 {download(x.download)}
-                <a className="btn" href={LINKS.repo}>{x.source}</a>
+                <a className="btn" href="#comment">{x.source}</a>
                 <button className="btn" type="button" data-share hidden>{x.sendLink}</button>
               </div>
               <p className="note">{say(x.hero.note)}</p>
@@ -80,7 +77,20 @@ export function Page({ lang }: { lang: SiteLang }) {
           </Shelf>
         </section>
 
-        <section className="wrap tour" id="fonctions">
+        <section className="wrap how" id="comment">
+          <div className="intro">
+            <h2>{x.how.title}</h2>
+            <p>{x.how.text}</p>
+          </div>
+          <Gather up={up} label={x.how.figure} legend={x.how.legend} apart={x.how.apart} together={x.how.together} />
+          <ol className="items items--three how__steps">
+            {x.how.steps.map((step) => (
+              <li key={step.title}><h3>{step.title}</h3><p>{step.text}</p></li>
+            ))}
+          </ol>
+        </section>
+
+        <section className="wrap tour" id="apercu">
           <div className="intro">
             <h2>{x.tour.title}</h2>
             <p>{x.tour.text}</p>
@@ -108,8 +118,8 @@ export function Page({ lang }: { lang: SiteLang }) {
 
         <section className="wrap launchers">
           <div className="intro">
-            <h2>{x.launchers.title}</h2>
-            <p>{x.launchers.text}</p>
+            <h2>{say(x.launchers.title)}</h2>
+            <p>{say(x.launchers.text)}</p>
           </div>
           <ul className="names">
             {LAUNCHERS.map((p) => (
@@ -117,28 +127,6 @@ export function Page({ lang }: { lang: SiteLang }) {
             ))}
           </ul>
           <Items items={x.launchers.items} className="items--three" />
-        </section>
-
-        <section className="band search">
-          <div className="wrap">
-            <div className="search__text">
-              <h2>{x.search.title}</h2>
-              <p>{say(x.search.text)}</p>
-              <div className="tries">
-                <span>{x.search.tries}</span>
-                {TRIES.map((word) => <button key={word} type="button" data-try={word}>{word}</button>)}
-              </div>
-            </div>
-            <div className="quick" data-search data-none={x.search.none} data-found={x.search.found}>
-              <label className="quick__field">
-                <span className="sr-only">{x.search.label}</span>
-                <SearchIcon />
-                <input type="text" placeholder={x.search.placeholder} defaultValue="rocet" autoComplete="off" autoCapitalize="off" spellCheck={false} enterKeyHint="search" />
-              </label>
-              <ol className="quick__list" />
-              <p className="sr-only" role="status" />
-            </div>
-          </div>
         </section>
 
         <section className="couch" id="canape">
@@ -170,6 +158,11 @@ export function Page({ lang }: { lang: SiteLang }) {
           <p className="wrap couch__hint" role="status" data-hint>{x.couch.hint}</p>
         </section>
 
+        <section className="wrap more">
+          <h2>{x.more.title}</h2>
+          <Items items={x.more.items} className="items--three" />
+        </section>
+
         <section className="wrap share">
           <div className="intro">
             <h2>{x.share.title}</h2>
@@ -182,16 +175,11 @@ export function Page({ lang }: { lang: SiteLang }) {
           </ul>
         </section>
 
-        <section className="wrap more">
-          <h2>{x.more.title}</h2>
-          <Items items={x.more.items} className="items--three" />
-        </section>
-
         <section className="band themes" id="themes">
           <div className="wrap">
             <div className="themes__text">
               <h2>{x.themes.title}</h2>
-              <p>{x.themes.text}</p>
+              <p>{say(x.themes.text)}</p>
               <fieldset>
                 <legend className="sr-only">{x.themes.legend}</legend>
                 {THEMES.map((theme) => (
