@@ -17,8 +17,13 @@ const SHOTS_SHOWN = 6;
 type Load = { state: "loading" } | { state: "error"; message: string } | { state: "ready"; days: JournalDay[]; next: string | null };
 
 /** « 14:05, 1 h 20 », « Depuis la veille, 40 min », « Plusieurs sessions, 3 h » (entrée regroupée). */
+function sessionStart(s: JournalSession): string {
+  const tj = t.activity.journal;
+  return s.start === null ? tj.severalSessions : s.continued ? tj.sinceYesterday : tj.startedAt(formatClock(s.start));
+}
+
 function sessionText(s: JournalSession): string {
-  const when = s.start === null ? t.activity.journal.severalSessions : s.continued ? t.activity.journal.sinceYesterday : formatClock(s.start);
+  const when = s.start === null || s.continued ? sessionStart(s) : formatClock(s.start);
   return `${when}, ${formatDuration(s.secs)}`;
 }
 
@@ -30,10 +35,11 @@ function achievementTitle(a: Achievement): string {
 }
 
 /** Résumé d'un jeu dans un jour : « 2 sessions · 3 succès · 1 capture » (aussi dans l'onglet Journal de la fiche). */
-export function gameSummary(g: JournalGame): string {
+export function gameSummary(g: JournalGame, startOfOnly = false): string {
   const tj = t.activity.journal;
+  const only = startOfOnly && g.sessions.length === 1 ? g.sessions[0] : null;
   return [
-    g.sessions.length > 0 && tj.sessions(g.sessions.length),
+    only ? sessionStart(only) : g.sessions.length > 0 && tj.sessions(g.sessions.length),
     g.unlocked > 0 && tj.achievements(g.unlocked),
     g.shots.length > 0 && tj.shots(g.shots.length),
   ]
@@ -151,7 +157,7 @@ export function JournalView({ games, playing, openGame, journalGame, showWholeJo
                   <>
                     {game ? <Cover game={game} className="jgame__cover" /> : <span className="jgame__cover jgame__cover--none" />}
                     <span className="jgame__title">{g.title}</span>
-                    <span className="jgame__meta">{gameSummary(g)}</span>
+                    <span className="jgame__meta">{gameSummary(g, true)}</span>
                     {g.secs > 0 && <span className="jgame__time">{formatDuration(g.secs)}</span>}
                   </>
                 );
@@ -164,7 +170,7 @@ export function JournalView({ games, playing, openGame, journalGame, showWholeJo
                     ) : (
                       <div className="jgame__head">{head}</div>
                     )}
-                    {g.sessions.length > 0 && (
+                    {g.sessions.length > 1 && (
                       <p className="jgame__sessions">{g.sessions.map(sessionText).join(" · ")}</p>
                     )}
                     {g.achievements.length > 0 && (

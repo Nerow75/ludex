@@ -228,6 +228,7 @@ export default {
     emptyTitle: "No games tracked yet",
     emptyText: "Open a game's details and pick a status: Backlog, Playing, Finished or Dropped. It will show up here, in its column",
     title: "Progress",
+    hintDrag: "Drag a game from one column to another",
     hintOr: " or ",
     hintChange: " changes the status, ",
     hintRemove: " removes it",

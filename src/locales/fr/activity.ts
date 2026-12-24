@@ -268,6 +268,7 @@ export default {
     emptyBody: "Les parties suivies par Ludex, les succès débloqués et les captures d'écran apparaîtront ici, jour par jour",
     severalSessions: "Plusieurs sessions",
     sinceYesterday: "Depuis la veille",
+    startedAt: (time: string) => `À ${time}`,
     ofPlayers: (percent: string, store: string) => `${percent} des joueurs ${store}`,
     unlockedAt: (time: string) => `Débloqué à ${time}`,
     /** Résumé d'un jeu dans un jour (nombres écrits tels quels). */

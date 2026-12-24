@@ -1,4 +1,4 @@
-import { Children, useCallback, useEffect, useId, useMemo, useRef, useState, type ReactNode } from "react";
+import { Children, useCallback, useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type ReactNode, type RefObject } from "react";
 import { installDates, MOOD_LABEL, PLATFORM_LABEL, recap, STATUS_LABEL, type Game } from "../lib/api";
 import { scrollBehavior } from "../lib/accessibility";
 import { formatDuration, formatPlaytime, installBadge, relativeTime } from "../lib/format";
@@ -19,6 +19,7 @@ import { RetroView } from "./RetroView";
 /** Jeux par rangée d'ambiance et dans « Ta pile ». */
 const PER_ROW = 10;
 const PILE_ROW = 12;
+const ITEM_WIDTH = 148;
 
 export function HomeView({ games, partial, playing, openGame, openMenu, play, showMood }: SectionContext) {
   const home = t.library.home;
@@ -27,12 +28,15 @@ export function HomeView({ games, partial, playing, openGame, openMenu, play, sh
   const { tonight, settled } = useTonight(games, playing, pile, partial);
   const tonightId = tonight?.game.id;
   const resume = useMemo(() => recentGames(games, 5).filter((g) => g.id !== tonightId).slice(0, 4), [games, tonightId]);
-  const ideas = useMemo(() => moodIdeas(games, PER_ROW, new Set(tonightId ? [tonightId] : [])), [games, tonightId]);
+  const root = useRef<HTMLDivElement>(null);
+  const fitting = useFitting(root);
+  const perRow = Math.max(PER_ROW, fitting);
+  const ideas = useMemo(() => moodIdeas(games, perRow, new Set(tonightId ? [tonightId] : [])), [games, tonightId, perRow]);
   const pending = useMemo(() => downloads(games), [games]);
-  const pileShown = pile.filter((g) => g.id !== tonightId).slice(0, PILE_ROW);
+  const pileShown = pile.filter((g) => g.id !== tonightId).slice(0, Math.max(PILE_ROW, fitting));
 
   return (
-    <div className="home" data-nav-2d>
+    <div className="home" data-nav-2d ref={root}>
       {tonight && !settled && <section className="tonight" aria-hidden="true" />}
       {tonight && settled && <TonightBanner tonight={tonight} live={playing.has(tonight.game.id)} openGame={openGame} play={play} />}
       <Facts games={games} playing={playing} openGame={openGame} />
@@ -69,6 +73,20 @@ export function HomeView({ games, partial, playing, openGame, openMenu, play, sh
       )}
     </div>
   );
+}
+
+function useFitting(root: RefObject<HTMLElement | null>): number {
+  const [fitting, setFitting] = useState(0);
+  useLayoutEffect(() => {
+    const el = root.current;
+    if (!el) return;
+    const read = () => setFitting(Math.ceil(el.clientWidth / ITEM_WIDTH));
+    read();
+    const ro = new ResizeObserver(read);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [root]);
+  return fitting;
 }
 
 function useTonight(games: Game[], playing: ReadonlySet<string>, pile: Game[], partial: boolean) {

@@ -65,12 +65,9 @@ export function GameFoldersPanel({ scan, onScan, onToast, onMore }: Props) {
           )}
         </div>
       ))}
-      <div className="set__row">
-        <span />
-        <div className="set__acts">
-          <button type="button" className="btn-ghost set__small" data-nav disabled={busy} onClick={() => run(addGameFolder, { title: tx.added })}>{tx.add}</button>
-          <button type="button" className="btn-ghost set__small" data-nav disabled={busy} onClick={onMore}>{tx.more}</button>
-        </div>
+      <div className="set__acts set__acts--wrap">
+        <button type="button" className="btn-ghost set__small" data-nav disabled={busy} onClick={() => run(addGameFolder, { title: tx.added })}>{tx.add}</button>
+        <button type="button" className="btn-ghost set__small" data-nav disabled={busy} onClick={onMore}>{tx.more}</button>
       </div>
       {error && <p className="set__msg is-error" role="alert">{error}</p>}
     </section>

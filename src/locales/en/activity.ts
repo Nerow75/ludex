@@ -250,6 +250,7 @@ export default {
     emptyBody: "Sessions tracked by Ludex, unlocked achievements and screenshots will show up here, day by day",
     severalSessions: "Several sessions",
     sinceYesterday: "Since the day before",
+    startedAt: (time: string) => `At ${time}`,
     ofPlayers: (percent: string, store: string) => `${percent} of ${store} players`,
     unlockedAt: (time: string) => `Unlocked at ${time}`,
     sessions: (n: number) => `${n} session${n === 1 ? "" : "s"}`,

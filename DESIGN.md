@@ -196,8 +196,8 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 
 ### Hierarchy
 - **Display** (700 ou 600, `--lx-fs-3xl` 32 px, `--lx-fs-4xl` 40 px pour « Ce soir ») : titre d'un jeu sur son visuel.
-- **Headline** (600, `--lx-fs-2xl` 26 px) : titre de la fiche, état de l'écran de lancement, titre d'un écran vide.
-- **Title** (600, `--lx-fs-xl` 20 px, `--lx-fs-l` 16 px) : titre de section, titre de bloc et de carte.
+- **Headline** (600, `--lx-fs-2xl` 26 px) : titre de page (`.bar h2`, `.screens__tab`), titre de la fiche, état de l'écran de lancement, titre d'un écran vide.
+- **Title** (600, `--lx-fs-xl` 20 px, `--lx-fs-l` 16 px) : titre de rangée, titre de bloc et de carte. Toujours plus petit que le titre de page.
 - **Body** (400, `--lx-fs-m` 14 px, interligne 1,5) : texte courant.
 - **Control** (`--lx-fs-s` 13 px) : boutons, listes, filtres, barre latérale repliée en info-bulle.
 - **Label** (`--lx-fs-xs` 12 px) : légendes, méta, titres de catégorie.

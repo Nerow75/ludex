@@ -241,6 +241,7 @@ export default {
     emptyText: "Ouvre la fiche d'un jeu et choisis un statut : À faire, En cours, Terminé ou Abandonné. Il apparaîtra ici, rangé dans sa colonne",
     title: "Progression",
     /** Indice « Maj ← → ou LT RT change le statut, Suppr le retire » (morceaux entre les touches). */
+    hintDrag: "Glisse un jeu d'une colonne à l'autre",
     hintOr: " ou ",
     hintChange: " change le statut, ",
     hintRemove: " le retire",

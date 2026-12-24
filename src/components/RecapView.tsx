@@ -200,88 +200,95 @@ export function RecapView({ games, playing, openGame, screens }: SectionContext)
   return (
     <section aria-labelledby="recap-title" className="recap">
       {header}
-      <p className="recap__period">
-        <span>{r.back === 0 ? a.period[r.period].currentTitle : capitalize(periodTitle(r))}</span>
-        {r.back === 0 && <span className="recap__dim">{periodTitle(r)}</span>}
-      </p>
-      {r.historySessions < FEW_SESSIONS && (
-        <p className="recap__note">{tr.shortHistory(r.historySince ? formatDate(r.historySince) : null)}</p>
-      )}
+      <div className="recap__body">
+        <div>
+          <p className="recap__period">
+            <span>{r.back === 0 ? a.period[r.period].currentTitle : capitalize(periodTitle(r))}</span>
+            {r.back === 0 && <span className="recap__dim">{periodTitle(r)}</span>}
+          </p>
+          {r.historySessions < FEW_SESSIONS && (
+            <p className="recap__note">{tr.shortHistory(r.historySince ? formatDate(r.historySince) : null)}</p>
+          )}
 
-      <div className="recap__hero">
-        <b>{r.totalSecs > 0 ? formatDuration(r.totalSecs) : a.zero}</b>
-        <span>{r.totalSecs > 0 ? compare : tr.noneMeasured}</span>
-      </div>
-
-      <Histogram data={bars(r)} />
-
-      <div className="recap__stats">
-        <Stat label={tr.statSessions} value={formatNumber(r.sessions)} note={a.games(r.games)} />
-        <Stat
-          label={tr.statStreak}
-          value={a.days(r.bestStreak)}
-          note={r.back === 0 ? (r.currentStreak > 0 ? tr.streakRunning(a.days(r.currentStreak)) : tr.noStreak) : tr.longestOfPeriod}
-        />
-        <Stat
-          label={tr.statDay}
-          value={weekday ? capitalize(weekday) : tr.none}
-          note={r.favoriteWeekday === null ? null : formatDuration(r.weekdaySecs[r.favoriteWeekday])}
-        />
-        <Stat
-          label={tr.statMoment}
-          value={moment === null ? tr.none : a.momentNames[moment]}
-          note={moment === null ? null : a.momentHours[moment]}
-        />
-        <Stat
-          label={tr.statLongest}
-          value={longest ? formatDuration(longest.secs) : tr.noneFem}
-          note={longest ? title(longest.gameId) : null}
-          title={longest ? formatDate(longest.start) : undefined}
-        />
-        <Stat
-          label={tr.statAchievements}
-          value={formatNumber(r.achievements)}
-          note={r.achievementGames.length ? r.achievementGames.slice(0, 2).map((u) => `${title(u.gameId)} (${u.count})`).join(", ") : tr.noneUnlocked}
-        />
-      </div>
-
-      {r.top.length > 0 && (
-        <>
-          <h3 className="recap__h3">{tr.mostPlayed}</h3>
-          <ol className="recap__top">
-            {r.top.map((g, i) => {
-              const game: Game | undefined = byId.get(g.gameId);
-              return (
-                <li key={g.gameId}>
-                  <button type="button" className="recap__row" {...nav(!!game)} disabled={!game} onClick={() => open(g.gameId)}>
-                    <span className="recap__rank">{i + 1}</span>
-                    {game ? <Cover game={game} className="hist__cover" /> : <span className="hist__cover recap__nocover" />}
-                    <span className="recap__name">
-                      <span>{title(g.gameId)}</span>
-                      <span className="recap__meter"><span style={{ width: `${(g.secs / maxTop) * 100}%` }} /></span>
-                    </span>
-                    <span className="recap__num">{formatDuration(g.secs)}</span>
-                    <span className="recap__dim">{a.sessions(g.sessions)}</span>
-                  </button>
-                </li>
-              );
-            })}
-          </ol>
-        </>
-      )}
-
-      {r.newGames.length > 0 && (
-        <>
-          <h3 className="recap__h3">{tr.newGames}<span className="sr-only">, </span><span>{r.newGames.length}</span></h3>
-          <div className="recap__chips">
-            {r.newGames.map((g) => (
-              <button key={g.gameId} type="button" className="recap__chip" {...nav(byId.has(g.gameId))} disabled={!byId.has(g.gameId)} onClick={() => open(g.gameId)} title={tr.firstPlayed(formatDate(g.firstPlayed))}>
-                {title(g.gameId)}
-              </button>
-            ))}
+          <div className="recap__hero">
+            <b>{r.totalSecs > 0 ? formatDuration(r.totalSecs) : a.zero}</b>
+            <span>{r.totalSecs > 0 ? compare : tr.noneMeasured}</span>
           </div>
-        </>
-      )}
+
+          <Histogram data={bars(r)} />
+
+          <div className="recap__stats">
+            <Stat label={tr.statSessions} value={formatNumber(r.sessions)} note={a.games(r.games)} />
+            <Stat
+              label={tr.statStreak}
+              value={a.days(r.bestStreak)}
+              note={r.back === 0 ? (r.currentStreak > 0 ? tr.streakRunning(a.days(r.currentStreak)) : tr.noStreak) : tr.longestOfPeriod}
+            />
+            <Stat
+              label={tr.statDay}
+              value={weekday ? capitalize(weekday) : tr.none}
+              note={r.favoriteWeekday === null ? null : formatDuration(r.weekdaySecs[r.favoriteWeekday])}
+            />
+            <Stat
+              label={tr.statMoment}
+              value={moment === null ? tr.none : a.momentNames[moment]}
+              note={moment === null ? null : a.momentHours[moment]}
+            />
+            <Stat
+              label={tr.statLongest}
+              value={longest ? formatDuration(longest.secs) : tr.noneFem}
+              note={longest ? title(longest.gameId) : null}
+              title={longest ? formatDate(longest.start) : undefined}
+            />
+            <Stat
+              label={tr.statAchievements}
+              value={formatNumber(r.achievements)}
+              note={r.achievementGames.length ? r.achievementGames.slice(0, 2).map((u) => `${title(u.gameId)} (${u.count})`).join(", ") : tr.noneUnlocked}
+            />
+          </div>
+        </div>
+        {(r.top.length > 0 || r.newGames.length > 0) && (
+          <div>
+            {r.top.length > 0 && (
+              <>
+                <h3 className="recap__h3">{tr.mostPlayed}</h3>
+                <ol className="recap__top">
+                  {r.top.map((g, i) => {
+                    const game: Game | undefined = byId.get(g.gameId);
+                    return (
+                      <li key={g.gameId}>
+                        <button type="button" className="recap__row" {...nav(!!game)} disabled={!game} onClick={() => open(g.gameId)}>
+                          <span className="recap__rank">{i + 1}</span>
+                          {game ? <Cover game={game} className="hist__cover" /> : <span className="hist__cover recap__nocover" />}
+                          <span className="recap__name">
+                            <span>{title(g.gameId)}</span>
+                            <span className="recap__meter"><span style={{ width: `${(g.secs / maxTop) * 100}%` }} /></span>
+                          </span>
+                          <span className="recap__num">{formatDuration(g.secs)}</span>
+                          <span className="recap__dim">{a.sessions(g.sessions)}</span>
+                        </button>
+                      </li>
+                    );
+                  })}
+                </ol>
+              </>
+            )}
+
+            {r.newGames.length > 0 && (
+              <>
+                <h3 className="recap__h3">{tr.newGames}<span className="sr-only">, </span><span>{r.newGames.length}</span></h3>
+                <div className="recap__chips">
+                  {r.newGames.map((g) => (
+                    <button key={g.gameId} type="button" className="recap__chip" {...nav(byId.has(g.gameId))} disabled={!byId.has(g.gameId)} onClick={() => open(g.gameId)} title={tr.firstPlayed(formatDate(g.firstPlayed))}>
+                      {title(g.gameId)}
+                    </button>
+                  ))}
+                </div>
+              </>
+            )}
+          </div>
+        )}
+      </div>
     </section>
   );
 }

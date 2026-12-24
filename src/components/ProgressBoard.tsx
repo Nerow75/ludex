@@ -1,16 +1,27 @@
 import { useEffect, useMemo, useRef } from "react";
+import { createPortal } from "react-dom";
 import { PLATFORM_LABEL, STATUS_LABEL, STATUSES, type Game, type Status } from "../lib/api";
+import { formatAchievements, formatPlaytime } from "../lib/format";
 import { byTitle } from "../lib/library";
 import { t } from "../lib/i18n";
 import type { SectionContext } from "../lib/sections";
 import { Cover } from "./Cover";
 import { EmptyState } from "./States";
+import { useCardDrag } from "./useCardDrag";
 import { useGrowing } from "./useGrowing";
 
 /** Événement envoyé par la manette (LT/RT) à l'élément qui a le focus : `detail` = -1 ou 1. */
 export const SHIFT_EVENT = "ludex-shift";
 
 const byRecent = (a: Game, b: Game) => (b.lastPlayed ?? 0) - (a.lastPlayed ?? 0) || byTitle(a, b);
+
+function progressLine(g: Game): string {
+  const facts = [
+    g.playtimeMinutes ? formatPlaytime(g.playtimeMinutes) : null,
+    g.achievements?.total ? t.common.sortMeta.achievements(formatAchievements(g.achievements.unlocked, g.achievements.total)) : null,
+  ].filter(Boolean);
+  return facts.length ? facts.join(" · ") : PLATFORM_LABEL[g.platform];
+}
 
 /** Statut voisin dans l'ordre des colonnes ; rien avant « À faire » ni après « Abandonné ». */
 function neighbour(status: Status, delta: number): Status | null {
@@ -79,6 +90,13 @@ export function ProgressBoard({ games, playing, openGame, play, setStatus }: Sec
     }
   };
 
+  const { drag, grab } = useCardDrag("data-column", (id, over) => {
+    const game = games.find((g) => g.id === id);
+    const status = STATUSES.find((s) => s === over);
+    if (game && status && game.status !== status) setStatus(game, status);
+  });
+  const dragged = drag && games.find((g) => g.id === drag.id);
+
   const text = t.extras.progress;
   const keys = t.extras.keys;
   if (total === 0) {
@@ -92,7 +110,8 @@ export function ProgressBoard({ games, playing, openGame, play, setStatus }: Sec
     <section aria-labelledby="progress-title" ref={root}>
       <div className="bar">
         <h2 id="progress-title">{text.title}<span><span className="sr-only">, </span>{total}</span></h2>
-        <p className="board__hint">
+        <p className="board__hint board__hint--mouse">{text.hintDrag}</p>
+        <p className="board__hint board__hint--keys">
           <kbd>{keys.shift}</kbd><kbd>←</kbd><kbd>→</kbd>{text.hintOr}<kbd>LT</kbd><kbd>RT</kbd>{text.hintChange}<kbd>{keys.del}</kbd>{text.hintRemove}
         </p>
       </div>
@@ -100,7 +119,7 @@ export function ProgressBoard({ games, playing, openGame, play, setStatus }: Sec
         {STATUSES.map((status) => {
           const list = columns.get(status) ?? [];
           return (
-            <section key={status} className="board__col" aria-labelledby={`board-${status}`}>
+            <section key={status} data-column={status} className={`board__col${dragged && drag.over === status && dragged.status !== status ? " is-over" : ""}`} aria-labelledby={`board-${status}`}>
               <h3 id={`board-${status}`}>{STATUS_LABEL[status]}<span><span className="sr-only">, </span>{list.length}</span></h3>
               {list.length === 0 ? (
                 <p className="board__empty">{text.noGame}</p>
@@ -110,9 +129,10 @@ export function ProgressBoard({ games, playing, openGame, play, setStatus }: Sec
                     <li key={g.id}>
                       <button
                         type="button"
-                        className="board__item"
+                        className={`board__item${drag?.id === g.id ? " is-dragged" : ""}`}
                         data-nav
                         data-progress={g.id}
+                        onPointerDown={grab(g.id)}
                         onClick={() => openGame(g)}
                         onDoubleClick={() => play(g)}
                         onKeyDown={onKeyDown(g)}
@@ -122,7 +142,7 @@ export function ProgressBoard({ games, playing, openGame, play, setStatus }: Sec
                         <Cover game={g} className="board__cover" />
                         <span className="board__text">
                           <b>{g.title}</b>
-                          <small>{playing.has(g.id) ? <span className="live">{text.inGame}</span> : g.note ?? PLATFORM_LABEL[g.platform]}</small>
+                          <small>{playing.has(g.id) ? <span className="live">{text.inGame}</span> : g.note ?? progressLine(g)}</small>
                         </span>
                       </button>
                     </li>
@@ -134,6 +154,13 @@ export function ProgressBoard({ games, playing, openGame, play, setStatus }: Sec
         })}
       </div>
       <div ref={more} aria-hidden="true" />
+      {dragged && createPortal(
+        <div className="board__ghost" style={{ left: drag.x, top: drag.y }} aria-hidden="true">
+          <Cover game={dragged} className="board__cover" />
+          <b>{dragged.title}</b>
+        </div>,
+        document.body,
+      )}
     </section>
   );
 }
