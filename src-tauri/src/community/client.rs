@@ -2,9 +2,11 @@ use crate::gog_online::vault::HubKey;
 pub use crate::gog_online::vault::HubKey as Key;
 use crate::library::manual::clean_text;
 use crate::net;
+use crate::review::{Criterion, MAX_SCORE, MAX_SPOILER, MAX_TEXT};
 use serde::de::DeserializeOwned;
 use serde::{Deserialize, Serialize};
 use serde_json::{Value, json};
+use std::collections::BTreeMap;
 use std::io::Read;
 use std::time::Duration;
 
@@ -54,6 +56,11 @@ impl Failure {
             "guide_exists" => tr!("Ce texte est déjà publié. Un guide s'écrit avec ses propres mots.", "This text is already published. A guide is written in your own words."),
             "guide_not_found" => tr!("Ce guide n'existe plus.", "This guide no longer exists."),
             "own_guide" => tr!("C'est ton propre guide.", "This is your own guide."),
+            "review_too_long" => tr!("Avis trop long.", "Review too long."),
+            "review_link" => tr!("Pas de lien dans un avis.", "No links in a review."),
+            "review_not_found" => tr!("Cet avis n'existe plus.", "This review no longer exists."),
+            "review_no_text" => tr!("Cet avis n'a pas de texte à signaler.", "This review has no text to report."),
+            "own_review" => tr!("C'est ton propre avis.", "This is your own review."),
             "too_many" => tr!("Trop de demandes aujourd'hui. Réessaie demain.", "Too many requests today. Try again tomorrow."),
             "too_many_invites" => tr!("Tu as déjà toutes tes invitations en cours.", "All your invitations are already in use."),
             "too_many_friends" => tr!("Liste d'amis pleine.", "Friends list full."),
@@ -279,6 +286,106 @@ pub struct ReportedGuide {
     pub reports: Vec<Report>,
 }
 
+#[derive(Clone, Debug, PartialEq, Eq, Serialize)]
+pub struct ReviewText {
+    pub audience: Visibility,
+    pub overall: u8,
+    pub scores: BTreeMap<Criterion, u8>,
+    pub body: Option<String>,
+    pub spoiler: Option<String>,
+    pub lang: String,
+    pub minutes: Option<u64>,
+    pub finished: bool,
+}
+
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub struct PlayerReview {
+    pub id: String,
+    pub author: String,
+    pub mine: bool,
+    pub friend: bool,
+    #[serde(default, skip_serializing)]
+    pub steam: Option<i32>,
+    #[serde(skip_serializing)]
+    pub title_key: String,
+    pub game: String,
+    #[serde(default, skip_deserializing)]
+    pub game_id: Option<String>,
+    pub audience: Visibility,
+    pub overall: u8,
+    #[serde(default)]
+    pub scores: BTreeMap<Criterion, u8>,
+    #[serde(default)]
+    pub body: Option<String>,
+    #[serde(default)]
+    pub spoiler: Option<String>,
+    pub body_spoiler: bool,
+    pub hidden: bool,
+    #[serde(default)]
+    pub removed_reason: Option<String>,
+    pub lang: String,
+    #[serde(default)]
+    pub minutes: Option<u64>,
+    pub finished: bool,
+    pub useful: u32,
+    pub voted: bool,
+    pub updated_at: u64,
+}
+
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+pub struct GameReviews {
+    pub count: u32,
+    #[serde(default)]
+    pub average: Option<u8>,
+    #[serde(default)]
+    pub scores: BTreeMap<Criterion, u8>,
+    pub reviews: Vec<PlayerReview>,
+}
+
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+pub struct MemberReviews {
+    pub common: u32,
+    #[serde(default)]
+    pub agreement: Option<u8>,
+    pub reviews: Vec<PlayerReview>,
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub enum ReviewReason {
+    Spoiler,
+    Insult,
+    Hate,
+    Sexual,
+    Spam,
+    #[serde(other)]
+    Other,
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub enum ReviewDecision {
+    Keep,
+    Spoiler,
+    Remove,
+}
+
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub struct ReportedReview {
+    pub id: String,
+    pub game: String,
+    #[serde(default)]
+    pub body: Option<String>,
+    #[serde(default)]
+    pub spoiler: Option<String>,
+    pub body_spoiler: bool,
+    pub author: String,
+    pub hidden: bool,
+    pub reports: Vec<Report>,
+}
+
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
 pub struct Decision {
@@ -291,6 +398,8 @@ pub struct Decision {
     #[serde(default)]
     pub guide: Option<String>,
     #[serde(default)]
+    pub review: Option<String>,
+    #[serde(default)]
     pub reason: Option<String>,
     pub at: u64,
     pub suspended: bool,
@@ -301,6 +410,8 @@ pub struct Queue {
     pub reported: Vec<Reported>,
     #[serde(default)]
     pub guides: Vec<ReportedGuide>,
+    #[serde(default)]
+    pub reviews: Vec<ReportedReview>,
     pub log: Vec<Decision>,
 }
 
@@ -366,6 +477,24 @@ fn tidy_guide(mut g: Guide) -> Option<Guide> {
     short(&mut g.achievement_name, 120);
     short(&mut g.removed_reason, 300);
     (!g.body.is_empty()).then_some(g)
+}
+
+fn tidy_review(mut r: PlayerReview) -> Option<PlayerReview> {
+    if !valid_id(&r.id) || r.overall > MAX_SCORE {
+        return None;
+    }
+    r.author = clean_text(&r.author, 20)?;
+    r.game = clean_text(&r.game, 120)?;
+    r.scores.retain(|_, s| *s <= MAX_SCORE);
+    short(&mut r.body, MAX_TEXT);
+    short(&mut r.spoiler, MAX_SPOILER);
+    short(&mut r.removed_reason, 300);
+    r.lang = r.lang.chars().filter(char::is_ascii_lowercase).take(2).collect();
+    Some(r)
+}
+
+fn tidy_reviews(raw: Vec<PlayerReview>) -> Vec<PlayerReview> {
+    raw.into_iter().filter_map(tidy_review).collect()
 }
 
 fn tidy_person(mut p: Person) -> Option<Person> {
@@ -572,7 +701,18 @@ impl Client {
             g.body = lines(&g.body);
             valid_id(&g.id)
         });
+        queue.reviews.retain_mut(|r| {
+            for report in &mut r.reports {
+                short(&mut report.detail, 300);
+            }
+            short(&mut r.body, MAX_TEXT);
+            short(&mut r.spoiler, MAX_SPOILER);
+            r.game = clean_text(&r.game, 120).unwrap_or_default();
+            r.author = clean_text(&r.author, 20).unwrap_or_default();
+            valid_id(&r.id)
+        });
         for d in &mut queue.log {
+            short(&mut d.review, 120);
             short(&mut d.guide, 80);
             short(&mut d.moderator, 20);
             short(&mut d.target, 20);
@@ -639,6 +779,57 @@ impl Client {
 
     pub fn moderate_guide(&self, key: &HubKey, guide: &str, remove: bool, reason: Option<&str>) -> Result<(), Failure> {
         self.run(key, "mod_guide", json!({ "guide": guide, "remove": remove, "reason": reason }))
+    }
+
+    pub fn game_reviews(&self, key: Option<&HubKey>, about: &Subject) -> Result<GameReviews, Failure> {
+        let mut found: GameReviews = serde_json::from_value(self.send(key, "game_reviews", &json!({ "steam": about.steam, "title_key": about.title_key }))?).map_err(|_| Failure::Outdated)?;
+        found.scores.retain(|_, s| *s <= MAX_SCORE);
+        found.average = found.average.filter(|a| *a <= MAX_SCORE);
+        found.reviews = tidy_reviews(found.reviews);
+        Ok(found)
+    }
+
+    pub fn friend_reviews(&self, key: &HubKey) -> Result<Vec<PlayerReview>, Failure> {
+        self.call(key, "friend_reviews", json!({})).map(tidy_reviews)
+    }
+
+    pub fn member_reviews(&self, key: &HubKey, member: Option<&str>) -> Result<MemberReviews, Failure> {
+        let mut found: MemberReviews = self.call(key, "member_reviews", json!({ "member": member }))?;
+        found.agreement = found.agreement.filter(|a| *a <= 100);
+        found.reviews = tidy_reviews(found.reviews);
+        Ok(found)
+    }
+
+    fn review(&self, key: &HubKey, name: &str, body: Value) -> Result<PlayerReview, Failure> {
+        tidy_review(self.call(key, name, body)?).ok_or(Failure::Outdated)
+    }
+
+    pub fn save_review(&self, key: &HubKey, about: &Subject, r: &ReviewText) -> Result<PlayerReview, Failure> {
+        self.review(
+            key,
+            "save_review",
+            json!({
+                "steam": about.steam, "title_key": about.title_key, "game": about.game, "audience": r.audience,
+                "overall": r.overall, "scores": r.scores, "body": r.body, "spoiler": r.spoiler, "lang": r.lang,
+                "minutes": r.minutes, "finished": r.finished
+            }),
+        )
+    }
+
+    pub fn delete_review(&self, key: &HubKey, review: &str) -> Result<(), Failure> {
+        self.run(key, "delete_review", json!({ "review": review }))
+    }
+
+    pub fn vote_review(&self, key: &HubKey, review: &str, useful: bool) -> Result<PlayerReview, Failure> {
+        self.review(key, "vote_review", json!({ "review": review, "useful": useful }))
+    }
+
+    pub fn report_review(&self, key: &HubKey, review: &str, reason: ReviewReason, detail: Option<&str>) -> Result<(), Failure> {
+        self.run(key, "report_review", json!({ "review": review, "reason": reason, "detail": detail }))
+    }
+
+    pub fn moderate_review(&self, key: &HubKey, review: &str, decision: ReviewDecision, reason: Option<&str>) -> Result<(), Failure> {
+        self.run(key, "mod_review", json!({ "review": review, "decision": decision, "reason": reason }))
     }
 
     pub fn set_moderator(&self, key: &HubKey, id: &str, moderator: bool) -> Result<(), Failure> {

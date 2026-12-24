@@ -16,6 +16,7 @@ pub enum Criterion {
 pub const MAX_SCORE: u8 = 100;
 pub const SCORE_STEP: u8 = 5;
 pub const MAX_TEXT: usize = 280;
+pub const MAX_SPOILER: usize = 1000;
 
 #[derive(Clone, Debug, Default, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(default, rename_all = "camelCase")]
@@ -26,6 +27,8 @@ pub struct Review {
     pub overall: Option<u8>,
     #[serde(deserialize_with = "known", skip_serializing_if = "Option::is_none")]
     pub text: Option<String>,
+    #[serde(deserialize_with = "known", skip_serializing_if = "Option::is_none")]
+    pub spoiler: Option<String>,
     #[serde(deserialize_with = "known")]
     pub updated: u64,
 }
@@ -41,7 +44,12 @@ impl Review {
         if scores.is_empty() && overall.is_none() {
             return None;
         }
-        Some(Review { scores, overall, text: self.text.and_then(|t| clean_text(&t, MAX_TEXT)), updated: self.updated })
+        Some(Review { scores, overall, text: self.text.and_then(|t| clean_text(&t, MAX_TEXT)), spoiler: self.spoiler.and_then(|t| clean_text(&t, MAX_SPOILER)), updated: self.updated })
+    }
+
+    pub fn global(&self) -> Option<u8> {
+        let given = self.scores.len() as u32;
+        self.overall.or_else(|| (given > 0).then(|| ((self.scores.values().map(|s| u32::from(*s)).sum::<u32>() * 2 + given) / (given * 2)) as u8))
     }
 }
 
@@ -97,5 +105,14 @@ mod tests {
     fn long_texts_are_cut() {
         let r = Review { overall: Some(50), text: Some("é".repeat(400)), ..Review::default() }.clean().unwrap();
         assert_eq!(r.text.unwrap().chars().count(), MAX_TEXT);
+        let r = Review { overall: Some(50), spoiler: Some("é".repeat(1200)), ..Review::default() }.clean().unwrap();
+        assert_eq!((r.text, r.spoiler.unwrap().chars().count()), (None, MAX_SPOILER));
+    }
+
+    #[test]
+    fn global_score_matches_the_interface() {
+        assert_eq!(read(r#"{"scores":{"story":85,"sound":80}}"#).unwrap().global(), Some(83));
+        assert_eq!(read(r#"{"scores":{"story":85},"overall":40}"#).unwrap().global(), Some(40));
+        assert_eq!(Review::default().global(), None);
     }
 }

@@ -25,15 +25,19 @@ pub(super) fn subject(game: &Game, achievement: Option<&Achievement>) -> Option<
     })
 }
 
-fn nameless() -> String {
-    tr!("Ce jeu n'a pas de titre utilisable pour les guides.", "This game has no usable title for guides.")
+pub(super) fn nameless() -> String {
+    tr!("Ce jeu n'a pas de titre utilisable en ligne.", "This game has no usable title online.")
+}
+
+pub(super) fn lang() -> String {
+    i18n::current().locale().chars().take(2).collect::<String>().to_lowercase()
 }
 
 fn text_of(title: String, body: String) -> Result<GuideText, String> {
     if title.len() > MAX_INPUT || body.len() > MAX_INPUT {
         return Err(Failure::Refused("guide_body".into()).message());
     }
-    Ok(GuideText { title, body, lang: i18n::current().locale().chars().take(2).collect::<String>().to_lowercase() })
+    Ok(GuideText { title, body, lang: lang() })
 }
 
 fn known(guide: &str) -> Result<(), String> {
