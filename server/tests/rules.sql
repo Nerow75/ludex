@@ -51,7 +51,7 @@ begin
   perform t.eq('clé inconnue', t.as('Fantome', 'ludex.me()') ->> 'error', 'PT401 unknown_key');
   perform t.eq('table illisible par le public', left(t.as('Nerow', '(select * from ludex.members limit 1)') ->> 'error', 5), '42501');
   perform t.eq('fonction interne interdite', left(t.as('Nerow', 'ludex.first_invite()') ->> 'error', 5), '42501');
-  perform t.eq('fonctions ouvertes : la liste prévue, rien d''autre', (select string_agg(p.proname, ' ' order by p.proname) from pg_proc p where p.pronamespace = 'ludex'::regnamespace and has_function_privilege('ludex_guest', p.oid, 'execute')), 'about answer_friend appeal ask_friend change_key create_invite delete_account delete_guide export_account find_member friends game_guides me mod_act mod_guide mod_queue mod_set_moderator my_guides remove_friend report report_guide save_guide set_block sign_up sync_play update_profile vote_guide');
+  perform t.eq('fonctions ouvertes : la liste prévue, rien d''autre', (select string_agg(p.proname, ' ' order by p.proname) from pg_proc p where p.pronamespace = 'ludex'::regnamespace and has_function_privilege('ludex_guest', p.oid, 'execute')), 'about answer_friend appeal ask_friend change_key create_invite delete_account delete_guide delete_review export_account find_member friend_reviews friends game_guides game_reviews me member_reviews mod_act mod_guide mod_queue mod_review mod_set_moderator my_guides remove_friend report report_guide report_review save_guide save_review set_block sign_up sync_play update_profile vote_guide vote_review');
   perform t.eq('aucune table ouverte', (select count(*) from pg_class c where c.relnamespace = 'ludex'::regnamespace and c.relkind in ('r', 'v', 'S') and has_table_privilege('ludex_guest', c.oid, 'select, insert, update, delete')), 0::bigint);
   perform t.eq('aucune colonne ouverte', (select count(*) from pg_class c where c.relnamespace = 'ludex'::regnamespace and c.relkind = 'r' and has_any_column_privilege('ludex_guest', c.oid, 'select, insert, update')), 0::bigint);
   perform t.eq('sécurité par ligne partout', (select count(*) from pg_class c where c.relnamespace = 'ludex'::regnamespace and c.relkind = 'r' and not c.relrowsecurity), 0::bigint);
@@ -275,5 +275,123 @@ begin
   perform t.eq('vingt guides par jour au plus', t.as('Eva', format(write, null, 1, 'x', 'X', null, null, 'Un de trop', 'encore un texte assez long')) ->> 'error', 'PT429 too_many');
   perform ludex.purge();
   perform t.eq('le ménage garde les guides', (select count(*) from ludex.guides), 20::bigint);
+end $$;
+do $$
+declare
+  r jsonb;
+  one uuid;
+  two uuid;
+  write text := 'ludex.save_review(%s, %L, %L, %L, %s, %L, %L, %L, ''fr'', %s, %L)';
+  hades text := 'ludex.game_reviews(1145360, ''hades'')';
+begin
+  delete from ludex.members;
+  delete from ludex.moderation_log;
+  perform t.join(x) from unnest(array['Ana', 'Ben', 'Cleo', 'Dan', 'Eva', 'Modo']) x;
+  perform ludex.make_admin('Modo');
+  perform t.as('Ana', format('ludex.ask_friend(%L)', t.id('Ben')));
+  perform t.as('Ben', format('ludex.ask_friend(%L)', t.id('Ana')));
+
+  perform t.eq('avis : sans compte, publication refusée', t.as(null, format(write, 1145360, 'hades', 'Hades', 'everyone', 90, '{}', null, null, 60, true)) ->> 'error', 'PT401 signed_out');
+  perform t.eq('avis : lien refusé, même dans la partie cachée', t.as('Ana', format(write, 1145360, 'hades', 'Hades', 'everyone', 90, '{}', 'Bien', 'voir https://exemple.fr', 60, true)) ->> 'error', 'PT400 review_link');
+  perform t.eq('avis : texte trop long', t.as('Ana', format(write, 1145360, 'hades', 'Hades', 'everyone', 90, '{}', repeat('a', 281), null, 60, true)) ->> 'error', 'PT400 review_too_long');
+  perform t.eq('avis : note impossible', t.as('Ana', format(write, 1145360, 'hades', 'Hades', 'everyone', 101, '{}', null, null, 60, true)) ->> 'error', 'PT400 invalid');
+  perform t.eq('avis : note obligatoire', t.as('Ana', format(write, 1145360, 'hades', 'Hades', 'everyone', 'null', '{}', null, null, 60, true)) ->> 'error', 'PT400 invalid');
+  perform t.eq('avis : public inventé', t.as('Ana', format(write, 1145360, 'hades', 'Hades', 'tous', 90, '{}', null, null, 60, true)) ->> 'error', 'PT400 invalid');
+
+  r := t.as('Ana', format(write, 1145360, 'hades', 'Hades', 'friends', 90, '{"story":93,"gameplay":"dix","sound":250,"visuals":80,"cadeau":50}', '  Un  grand jeu ', 'Le père meurt', 600, true));
+  one := (r ->> 'id')::uuid;
+  perform t.eq('avis publié, texte rangé', r ->> 'body', 'Un grand jeu');
+  perform t.eq('notes inconnues ou impossibles laissées de côté', r -> 'scores', '{"story":95,"visuals":80}'::jsonb);
+  perform t.eq('heures de l''avis', (r ->> 'minutes')::int, 600);
+  perform t.eq('avis entre amis : lu par un ami', t.as('Ben', hades) -> 'reviews' -> 0 ->> 'spoiler', 'Le père meurt');
+  perform t.eq('avis entre amis : inconnu des autres', t.as('Cleo', hades) -> 'reviews', '[]'::jsonb);
+  perform t.eq('avis entre amis : inconnu sans compte', t.as(null, hades) -> 'reviews', '[]'::jsonb);
+  perform t.eq('avis entre amis : hors de la moyenne', t.as('Ben', hades) -> 'average', 'null'::jsonb);
+  perform t.eq('avis entre amis : pas signalable par un inconnu', t.as('Cleo', format('ludex.report_review(%L, ''spam'')', one)) ->> 'error', 'PT404 review_not_found');
+
+  r := t.as('Ana', format(write, 1145360, 'hades', 'Hades', 'everyone', 80, '{"story":80}', 'Un grand jeu', 'Le père meurt', 600, true));
+  perform t.eq('un seul avis par jeu et par joueur', (r ->> 'id')::uuid, one);
+  perform t.as('Ben', format(write, 'null', 'hades', 'HADES', 'everyone', 61, '{"story":60,"sound":70}', null, null, 30, false));
+  r := t.as(null, hades);
+  perform t.eq('moyenne des joueurs, autre boutique comprise', (r ->> 'average') || '/' || (r ->> 'count'), '71/2');
+  perform t.eq('moyenne par critère', r -> 'scores', '{"story":70,"sound":70}'::jsonb);
+  perform t.eq('mon avis d''abord, puis mes amis', (select string_agg(x ->> 'author', ' ') from jsonb_array_elements(t.as('Ben', hades) -> 'reviews') x), 'Ben Ana');
+  perform t.eq('la clé d''un profil n''apparaît jamais dans un avis', r::text ~ 'hash|friend_code', false);
+  perform t.as('Cleo', format(write, 5, 'hades', 'Hades', 'everyone', 10, '{}', null, null, 0, false));
+  perform t.eq('un autre jeu du même nom ne se mélange pas', (t.as(null, hades) ->> 'count')::int, 2);
+  perform t.as('Cleo', format('ludex.delete_review(%L)', (select id from ludex.reviews where author = t.id('Cleo'))));
+
+  perform t.eq('avis utile', (t.as('Cleo', format('ludex.vote_review(%L, true)', one)) ->> 'useful')::int, 1);
+  perform t.eq('pas utile à soi-même', t.as('Ana', format('ludex.vote_review(%L, true)', one)) ->> 'error', 'PT400 own_review');
+  perform t.as('Ben', format('ludex.delete_review(%L)', one));
+  perform t.eq('avis supprimé par un autre : sans effet', (select count(*) from ludex.reviews), 2::bigint);
+
+  perform t.eq('derniers avis des amis', (select string_agg(x ->> 'author', ' ') from jsonb_array_elements(t.as('Ana', 'ludex.friend_reviews()')) x), 'Ben');
+  perform t.eq('pas d''ami, pas d''avis', t.as('Cleo', 'ludex.friend_reviews()'), '[]'::jsonb);
+  for i in 1..2 loop
+    perform t.as('Ana', format(write, i, 'jeu' || i, 'Jeu ' || i, 'everyone', 50 + i * 10, '{}', null, null, 0, false));
+    perform t.as('Ben', format(write, i, 'jeu' || i, 'Jeu ' || i, 'everyone', 50, '{}', null, null, 0, false));
+    if i = 1 then
+      perform t.eq('goûts : rien sous trois jeux en commun', t.as('Ben', format('ludex.member_reviews(%L)', t.id('Ana'))) -> 'agreement', 'null'::jsonb);
+    end if;
+  end loop;
+  r := t.as('Ben', format('ludex.member_reviews(%L)', t.id('Ana')));
+  perform t.eq('goûts en commun', (r ->> 'agreement') || '/' || (r ->> 'common'), '84/3');
+  perform t.eq('avis d''un joueur', jsonb_array_length(r -> 'reviews'), 3);
+  perform t.eq('mes avis', jsonb_array_length(t.as('Ana', 'ludex.member_reviews()') -> 'reviews'), 3);
+
+  perform t.as('Cleo', format('ludex.set_block(%L, true)', t.id('Ana')));
+  perform t.eq('auteur bloqué : avis caché', (select string_agg(x ->> 'author', ' ') from jsonb_array_elements(t.as('Cleo', hades) -> 'reviews') x), 'Ben');
+  perform t.eq('auteur bloqué : sa page aussi', t.as('Cleo', format('ludex.member_reviews(%L)', t.id('Ana'))) ->> 'error', 'PT404 not_found');
+  perform t.as('Cleo', format('ludex.set_block(%L, false)', t.id('Ana')));
+
+  perform t.as('Ana', 'ludex.update_profile(''Ana'', null, ''friends'', false, true)');
+  perform t.eq('heures coupées : effacées des avis', (select count(*) from ludex.reviews where author = t.id('Ana') and minutes is not null), 0::bigint);
+  r := t.as('Ana', format(write, 1145360, 'hades', 'Hades', 'everyone', 80, '{"story":80}', 'Un grand jeu', 'Le père meurt', 600, true));
+  perform t.eq('heures coupées : jamais reprises dans un avis', r -> 'minutes', 'null'::jsonb);
+
+  two := (select id from ludex.reviews where author = t.id('Ben') and title_key = 'hades');
+  perform t.eq('une note seule ne se signale pas', t.as('Cleo', format('ludex.report_review(%L, ''spam'')', two)) ->> 'error', 'PT400 review_no_text');
+  perform t.as(x, format('ludex.report_review(%L, ''spoiler'')', one)) from unnest(array['Ben', 'Cleo']) x;
+  perform t.eq('comptes du jour : ne cachent rien', (select body_spoiler from ludex.reviews where id = one), false);
+  update ludex.members set created_at = now() - interval '3 days';
+  perform t.as('Cleo', format('ludex.report_review(%L, ''spoiler'')', one));
+  r := t.as('Dan', hades) -> 'reviews' -> 0;
+  perform t.eq('deux joueurs crient au spoiler : texte à dévoiler, pas retiré', (r ->> 'bodySpoiler') || ' ' || (r ->> 'body'), 'true Un grand jeu');
+  perform t.as(x, format('ludex.report_review(%L, ''insult'')', one)) from unnest(array['Ben', 'Cleo', 'Dan']) x;
+  r := t.as('Eva', hades);
+  perform t.eq('texte masqué après trois signalements', (select x ->> 'body' from jsonb_array_elements(r -> 'reviews') x where x ->> 'author' = 'Ana'), null);
+  perform t.eq('partie cachée masquée aussi', (select x ->> 'spoiler' from jsonb_array_elements(r -> 'reviews') x where x ->> 'author' = 'Ana'), null);
+  perform t.eq('la note reste, des signalements n''effacent pas une opinion', (r ->> 'count')::int, 2);
+  perform t.eq('son auteur le lit encore', t.as('Ana', hades) -> 'reviews' -> 0 ->> 'body', 'Un grand jeu');
+  perform t.eq('modération réservée', t.as('Ben', format('ludex.mod_review(%L, ''keep'')', one)) ->> 'error', 'PT403 not_allowed');
+  r := t.as('Modo', 'ludex.mod_queue()');
+  perform t.eq('avis dans la file', r -> 'reviews' -> 0 ->> 'game', 'Hades');
+  perform t.eq('jamais le nom de qui signale un avis', (r -> 'reviews')::text ~ 'Ben|Cleo|Dan', false);
+  perform t.eq('retrait sans raison refusé', t.as('Modo', format('ludex.mod_review(%L, ''remove'')', one)) ->> 'error', 'PT400 reason_needed');
+  perform t.eq('décision inventée refusée', t.as('Modo', format('ludex.mod_review(%L, ''brûler'')', one)) ->> 'error', 'PT400 invalid');
+  perform t.as('Modo', format('ludex.mod_review(%L, ''keep'')', one));
+  perform t.eq('gardé : texte lisible, sans voile', (select body_spoiler or hidden_at is not null from ludex.reviews where id = one), false);
+  perform t.as(x, format('ludex.report_review(%L, ''insult'')', one)) from unnest(array['Ben', 'Cleo', 'Dan']) x;
+  perform t.eq('déjà jugé : pas remasqué par un groupe', (select hidden_at is null from ludex.reviews where id = one), true);
+  perform t.as('Modo', format('ludex.mod_review(%L, ''spoiler'')', one));
+  perform t.eq('voilé par un modérateur', (select body_spoiler from ludex.reviews where id = one), true);
+  r := t.as('Ana', format(write, 1145360, 'hades', 'Hades', 'everyone', 85, '{}', 'Un grand jeu', 'Le père meurt', 600, true));
+  perform t.eq('texte inchangé : reste voilé', (r ->> 'bodySpoiler')::boolean, true);
+  perform t.as('Modo', format('ludex.mod_review(%L, ''remove'', ''insulte'')', one));
+  perform t.eq('retiré : raison donnée à l''auteur', t.as('Ana', hades) -> 'reviews' -> 0 ->> 'removedReason', 'insulte');
+  perform t.eq('retiré : raison cachée aux autres', (select x ->> 'removedReason' from jsonb_array_elements(t.as('Eva', hades) -> 'reviews') x where x ->> 'author' = 'Ana'), null);
+  r := t.as('Ana', format(write, 1145360, 'hades', 'Hades', 'everyone', 85, '{}', 'Texte plus calme', null, 600, true));
+  perform t.eq('réécrit : toujours caché', (r ->> 'hidden')::boolean, true);
+  perform t.eq('réécrit : revient dans la file', t.as('Modo', 'ludex.mod_queue()') -> 'reviews' -> 0 -> 'reports' -> 0 ->> 'reason', 'appeal');
+  perform t.eq('décision sur un avis au journal', t.as('Modo', 'ludex.mod_queue()') -> 'log' -> 0 ->> 'review', 'Hades');
+
+  perform t.as('Modo', format('ludex.mod_act(%L, ''suspend'', ''pub'', 7)', t.id('Ben')));
+  perform t.eq('auteur suspendu : hors de la moyenne', (t.as(null, hades) ->> 'average') || '/' || (t.as(null, hades) ->> 'count'), '85/1');
+  perform t.eq('suspendu : ne publie pas', t.as('Ben', format(write, 9, 'x', 'X', 'everyone', 50, '{}', null, null, 0, false)) ->> 'error', 'PT403 suspended');
+  perform t.eq('suspendu : retire son avis', t.as('Ben', format('ludex.delete_review(%L)', two)) ? 'error', false);
+  perform t.eq('export : mes avis', jsonb_array_length(t.as('Ana', 'ludex.export_account()') -> 'reviews'), 3);
+  perform t.as('Ana', 'ludex.delete_account()');
+  perform t.eq('compte effacé : ses avis aussi', (select count(*) from ludex.reviews where game = 'Hades'), 0::bigint);
 end $$;
 \echo TOUT EST BON

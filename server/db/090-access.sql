@@ -20,7 +20,8 @@ begin
     'about', 'sign_up', 'me', 'update_profile', 'sync_play', 'change_key', 'export_account', 'delete_account',
     'find_member', 'friends', 'ask_friend', 'answer_friend', 'remove_friend', 'set_block', 'create_invite',
     'game_guides', 'my_guides', 'save_guide', 'delete_guide', 'vote_guide',
-    'report', 'report_guide', 'appeal', 'mod_queue', 'mod_act', 'mod_guide', 'mod_set_moderator'
+    'game_reviews', 'friend_reviews', 'member_reviews', 'save_review', 'delete_review', 'vote_review',
+    'report', 'report_guide', 'report_review', 'appeal', 'mod_queue', 'mod_act', 'mod_guide', 'mod_review', 'mod_set_moderator'
   ] loop
     execute (select format('grant execute on function %s to ludex_guest', p.oid::regprocedure) from pg_proc p where p.pronamespace = 'ludex'::regnamespace and p.proname = item);
   end loop;

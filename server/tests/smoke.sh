@@ -35,6 +35,10 @@ want "guide sans compte refuse" "$(curl -sS -m 10 -X POST "$url/rpc/save_guide" 
 want "guide publie" "$(call a save_guide "$tip")" '200 *Bien finir*'
 want "guide copie refuse" "$(call b save_guide "$tip")" '409 *guide_exists*'
 want "guide lu sans compte" "$(curl -sS -m 10 -X POST "$url/rpc/game_guides" -H 'Content-Type: application/json' -d '{"steam":null,"title_key":"hades"}')" '*forgeron*'
+note='{"steam":1145360,"title_key":"hades","game":"Hades","audience":"everyone","overall":85,"scores":{"story":90},"body":"Un grand jeu","spoiler":"Le père meurt","lang":"fr","minutes":60,"finished":true}'
+want "avis sans compte refuse" "$(curl -sS -m 10 -X POST "$url/rpc/save_review" -H 'Content-Type: application/json' -d "$note")" '*signed_out*'
+want "avis publie" "$(call a save_review "$note")" '200 *Un grand jeu*'
+want "avis lu sans compte" "$(curl -sS -m 10 -X POST "$url/rpc/game_reviews" -H 'Content-Type: application/json' -d '{"steam":null,"title_key":"hades"}')" '*"average": 85*'
 head -c 60000 /dev/zero | tr '\0' 'a' >/tmp/ludex-big
 want "envoi trop gros refuse" "$(curl -s -m 10 -o /dev/null -w '%{http_code}' -X POST "$url/rpc/report" -H 'Content-Type: application/json' --data-binary @/tmp/ludex-big)" '4*'
 want "page des regles" "$(curl -s -m 10 -o /dev/null -w '%{http_code}' "$url/regles/")" '200'
