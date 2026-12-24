@@ -21,6 +21,7 @@ import {
   openedText,
   readStoreFilter,
   saveStoreFilter,
+  ownedMatch,
   searchOwned,
   steamKeyDiagState,
   steamKeyText,
@@ -277,6 +278,11 @@ describe("recherche et filtre de la grille", () => {
     expect(searchOwned(jeux, "witcher").map((g) => g.title)).toEqual(["The Witcher III: Wild Hunt"]);
     expect(searchOwned(jeux, "zzzz")).toEqual([]);
     expect(searchOwned(jeux, "  ")).toEqual(jeux);
+  });
+  it("retrouve un jeu possédé quand la bibliothèque ne donne rien, sans deviner sur deux lettres", () => {
+    expect(ownedMatch(jeux, "witcher")?.title).toBe("The Witcher III: Wild Hunt");
+    expect(ownedMatch(jeux, "wi")).toBeNull();
+    expect(ownedMatch(jeux, "zzzz")).toBeNull();
   });
 
   it("compte par boutique : un jeu en double compte dans les deux", () => {

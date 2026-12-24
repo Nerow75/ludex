@@ -106,6 +106,15 @@ export function searchOwned(games: readonly OwnedGame[], query: string): OwnedGa
     .map((x) => x.game);
 }
 
+const HINT_LETTERS = 3;
+const HINT_RANK = 4;
+
+export function ownedMatch(games: readonly OwnedGame[], query: string): OwnedGame | null {
+  if (query.trim().length < HINT_LETTERS) return null;
+  const first = searchOwned(games, query)[0];
+  return first && (titleRank(first.title, query) ?? Infinity) <= HINT_RANK ? first : null;
+}
+
 export const inStore = (game: OwnedGame, filter: StoreFilter): boolean => filter === "all" || game.copies.some((c) => c.store === filter);
 
 export function storeCounts(games: readonly OwnedGame[]): Record<Store, number> {

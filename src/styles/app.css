@@ -103,6 +103,26 @@ kbd {
   background: var(--lx-surface); transition: border-color var(--lx-dur-2) var(--lx-ease);
 }
 .search:focus-within { border-color: var(--lx-focus); }
+.top__search { position: relative; justify-self: center; width: min(640px, 100%); }
+.top__search > .search { width: 100%; }
+.ideas {
+  position: absolute; z-index: 6; left: 0; right: 0; top: calc(100% + var(--lx-space-2)); display: flex; flex-direction: column; gap: var(--lx-space-3); padding: var(--lx-space-3);
+  max-height: 70vh; overflow-y: auto; border: 1px solid var(--lx-border); border-radius: var(--lx-radius-l); background: var(--lx-surface); box-shadow: var(--lx-elev-2); animation: fade-in var(--lx-dur-2) var(--lx-ease);
+}
+.ideas__title { padding: var(--lx-space-1) var(--lx-space-2); font-size: var(--lx-fs-s); color: var(--lx-text-3); }
+.ideas__game { display: flex; align-items: center; gap: var(--lx-space-3); padding: var(--lx-space-2); border-radius: var(--lx-radius-m); cursor: pointer; }
+.ideas__game.is-active { background: var(--lx-surface-2); }
+.ideas__cover.cover { flex: none; width: 36px; font-size: var(--lx-fs-cover); border-radius: var(--lx-radius-xs); }
+.ideas__cover .cover__title { display: none; }
+.ideas__text { display: flex; flex-direction: column; min-width: 0; }
+.ideas__name { font-size: var(--lx-fs-m); font-weight: var(--lx-weight-medium); color: var(--lx-text); overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.ideas__why { font-size: var(--lx-fs-s); color: var(--lx-text-2); }
+.ideas__phrases { display: flex; flex-wrap: wrap; gap: var(--lx-space-2); padding: var(--lx-space-1) var(--lx-space-2) var(--lx-space-2); }
+.ideas__phrase { cursor: pointer; }
+.ideas__phrase.is-active { background: var(--lx-control-hover); color: var(--lx-text); border-color: var(--lx-accent); }
+.understood .pills { align-items: center; margin: 0 0 var(--lx-space-3); }
+.understood__lead { display: inline-flex; align-items: center; gap: var(--lx-space-1); font-size: var(--lx-fs-s); color: var(--lx-text-2); }
+.understood__ignored { font-size: var(--lx-fs-s); color: var(--lx-text-2); }
 .search input {
   flex: 1; min-width: 0; border: 0; outline: none; background: none;
   color: var(--lx-text); font: inherit; font-size: var(--lx-fs-l);

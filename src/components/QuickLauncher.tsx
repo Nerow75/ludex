@@ -3,11 +3,12 @@ import { gamesCount } from "../lib/a11y";
 import { launchGame, PLATFORM_LABEL, type Game } from "../lib/api";
 import { cleanTitle, installBadge, relativeTime } from "../lib/format";
 import { t, useLang } from "../lib/i18n";
-import { hideQuick, onLibraryChanged, onQuickShow, quickGames, quickResults } from "../lib/quick";
+import { hideQuick, onLibraryChanged, onQuickShow, quickGames, quickSearch } from "../lib/quick";
 import { groupVersions } from "../lib/versions";
 import { Cover } from "./Cover";
 import { LauncherIcon } from "./LauncherIcon";
-import { LudexMark } from "./Icons";
+import { reasonText } from "./SearchIdeas";
+import { LudexMark, SparkIcon } from "./Icons";
 
 const errorText = (e: unknown) => (typeof e === "string" ? e : e instanceof Error ? e.message : t.extras.quick.unknownError);
 
@@ -26,7 +27,7 @@ export function QuickLauncher() {
   const input = useRef<HTMLInputElement>(null);
   const list = useRef<HTMLDivElement>(null);
 
-  const results = useMemo(() => quickResults(games ?? [], query), [games, query]);
+  const { games: results, reasons, understood } = useMemo(() => quickSearch(games ?? [], query), [games, query]);
   const current = results[Math.min(selected, results.length - 1)] ?? null;
 
   const load = useCallback(() => {
@@ -152,6 +153,7 @@ export function QuickLauncher() {
           <strong>{error.title}</strong> {error.detail}
         </p>
       )}
+      {understood.length > 0 && <p className="quick__understood"><SparkIcon />{understood.join(" · ")}</p>}
       <p className="sr-only" aria-live="polite">{query.trim() ? (results.length ? gamesCount(results.length) : empty) : ""}</p>
       <div className="quick__list" id="quick-list" role="listbox" aria-label={query.trim() ? text.results : text.recent} ref={list}>
         {empty && <p className="quick__empty">{empty}</p>}
@@ -174,7 +176,7 @@ export function QuickLauncher() {
               <span className="quick__text">
                 <span className="quick__title">{cleanTitle(g.title)}</span>
                 <span className="quick__meta">
-                  <LauncherIcon platform={g.platform} size={12} />{PLATFORM_LABEL[g.platform]}{g.versions ? ` +${g.versions.length - 1}` : ""} · {badge ? <span className="is-pending">{badge}</span> : relativeTime(g.lastPlayed)}
+                  <LauncherIcon platform={g.platform} size={12} />{PLATFORM_LABEL[g.platform]}{g.versions ? ` +${g.versions.length - 1}` : ""} · {badge ? <span className="is-pending">{badge}</span> : reasons.has(g.id) ? reasonText(reasons.get(g.id)!) : relativeTime(g.lastPlayed)}
                 </span>
               </span>
               {/* « Entrée » est une aide visuelle : hors du nom de l'option ; « Lancement… » reste lu. */}

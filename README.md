@@ -50,7 +50,7 @@ Ludex réunit dans une seule bibliothèque les jeux installés sur ton PC Window
 
 ## Fonctions principales
 
-- Bibliothèque en grille ou en liste, tris, filtres par launcher, genre, tag et ambiance, recherche tolérante aux fautes (« gta5 », « fm20 », « rocet »).
+- Bibliothèque en grille ou en liste, tris, filtres par launcher, genre, tag et ambiance, recherche tolérante aux fautes (« gta5 », « fm20 », « rocet ») et qui comprend une phrase (« rpg court jamais lancé », « comme Hades »).
 - Un jeu présent sur plusieurs launchers ou consoles n'a qu'une carte : tu choisis la version à lancer, et tu peux séparer ou regrouper à la main.
 - Collections à la main ou automatiques : des critères (genre, durée de vie, parties, statut, launcher, tag…) et la collection reste à jour toute seule, par exemple « RPG de 20 h au plus jamais lancés ».
 - Accueil « Pour toi » : jeu du soir, parties à reprendre, idées par ambiance, pile de jeux pas encore lancés.

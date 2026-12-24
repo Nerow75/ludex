@@ -4,7 +4,9 @@ import { genreLabel } from "../lib/format";
 import { t } from "../lib/i18n";
 import { libraryGenres, libraryTags, STATUS_FILTER_LABEL, STATUS_FILTERS } from "../lib/library";
 import { SCORE_FLOORS, scoreFloorLabel } from "../lib/review";
-import { hasRules, parseHours, PLAYED, suggestedName, toggled } from "../lib/smart";
+import { hasRules, parseHours, PLAYED, rulesSummary, suggestedName, toggled } from "../lib/smart";
+import { mindOf, rulesOf, understand } from "../lib/understand";
+import { SparkIcon } from "./Icons";
 import { markFocus, restoreFocus } from "./focus";
 import { LauncherIcon } from "./LauncherIcon";
 
@@ -52,6 +54,18 @@ export function SmartEditor({ draft, games, count, saving, onChange, onSave, onC
   const set = (patch: Partial<SmartRules>) => onChange({ ...draft, rules: { ...rules, ...patch } });
   const ready = hasRules(rules) && !saving;
   const proposed = suggestedName(rules);
+  const described = useMemo(() => {
+    const intent = draft.name.trim() ? understand(draft.name, mindOf(games)) : null;
+    const wanted = intent && rulesOf(intent);
+    return wanted && JSON.stringify(wanted) !== JSON.stringify(rules) ? wanted : null;
+  }, [draft.name, games, rules]);
+  const applyDescribed = () => {
+    if (!described) return;
+    setMin(described.storyMin?.toString() ?? "");
+    setMax(described.storyMax?.toString() ?? "");
+    onChange({ ...draft, rules: described });
+    nameRef.current?.focus();
+  };
   const save = () => {
     if (ready) onSave(draft.name.trim() || proposed);
   };
@@ -115,6 +129,14 @@ export function SmartEditor({ draft, games, count, saving, onChange, onSave, onC
         <button type="button" className="btn-ghost smart__save" disabled={!ready} onClick={save}>{draft.id ? text.save : text.create}</button>
       </div>
       <p className="smart__hint">{text.hint}</p>
+      {described && (
+        <div className="smart__row">
+          <span className="smart__label">{t.app.understood.lead}</span>
+          <div className="smart__choices">
+            <button type="button" className="chip" onClick={applyDescribed}><SparkIcon />{text.useDescribed(rulesSummary(described).join(" · "))}</button>
+          </div>
+        </div>
+      )}
       {(genres.length > 0 || rules.genres.length > 0) &&
         row(text.genres, withChosen(genres, rules.genres).map((g) => chip(g, genreLabel(g), rules.genres.includes(g), () => set({ genres: toggled(rules.genres, g) }))))}
       {row(text.moods, MOODS.map((m) => chip(m, MOOD_LABEL[m], rules.moods.includes(m), () => set({ moods: toggled(rules.moods, m) }))))}

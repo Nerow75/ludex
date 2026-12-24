@@ -116,7 +116,6 @@ import {
   remembered,
   rememberedFacets,
   rememberedText,
-  selectGames,
   countFilters,
   SORT_LABEL,
   sortMeta,
@@ -132,6 +131,7 @@ import {
 import { collectionSections, entryId, MINE_GROUP, screenOf, sectionOf, SECTIONS, worksWithoutGames, type Section, type SectionContext } from "./lib/sections";
 import { formatScore, overallScore, scoreChoices, scoreFilterLabel } from "./lib/review";
 import { matchesRules, NO_RULES, rulesFromFilters, rulesSummary } from "./lib/smart";
+import { completions, findGames, mindOf, refinements, searchIdeas } from "./lib/understand";
 import { LETTERS_MIN } from "./lib/libraryBar";
 import { gameMenu, type MenuAction, type Point } from "./lib/contextMenu";
 import { addToast } from "./lib/addGames";
@@ -140,6 +140,9 @@ import { awaitingGames, libraryToast, nextScan, splitSources, welcomeReady } fro
 import { ContextMenu } from "./components/ContextMenu";
 import { ficheNext, GameStrip, type FicheEdit } from "./components/GameStrip";
 import { Sidebar, SIDEBAR_NARROW } from "./components/Sidebar";
+import { OwnedHint } from "./components/OwnedHint";
+import { ideaId, SearchIdeas } from "./components/SearchIdeas";
+import { Understood } from "./components/Understood";
 import { SmartEditor, type SmartDraft } from "./components/SmartEditor";
 import { LauncherIcon } from "./components/LauncherIcon";
 import { LibraryGrid } from "./components/LibraryGrid";
@@ -423,11 +426,16 @@ export default function App() {
     [cards, view, draftSection, statusFilter],
   );
   const activeFilter: Filter = view.filters && !view.filters(filter) ? "all" : filter;
+  const search = useMemo(
+    () => findGames(scoped, activeFilter, sort, query, draftSection ? NO_FACETS : facets, () => mindOf(cards)),
+    [scoped, activeFilter, sort, query, draftSection, facets, cards],
+  );
   const found = useMemo(() => {
-    const list = selectGames(scoped, activeFilter, sort, query, draftSection ? NO_FACETS : facets);
-    if (activeFilter === "all" || activeFilter === "favorites" || activeFilter === "hidden") return list;
-    return list.map((g) => faceFor(g, activeFilter));
-  }, [scoped, activeFilter, sort, query, draftSection, facets]);
+    if (activeFilter === "all" || activeFilter === "favorites" || activeFilter === "hidden") return search.games;
+    return search.games.map((g) => faceFor(g, activeFilter));
+  }, [search, activeFilter]);
+  const completing = useMemo(() => (query.trim() ? completions(query, scoped, 4, mindOf(cards)) : []), [query, scoped, cards]);
+  const refining = useMemo(() => (query.trim() && !completing.length ? refinements(query, search, 4, mindOf(cards)) : []), [query, completing, search, cards]);
   const results = useMemo(() => {
     const i = found.findIndex((g) => g.id !== selectedId && hasVersion(g, selectedId));
     return i < 0 ? found : found.map((g, n) => (n === i ? withFace(g, selectedId) : g));
@@ -804,6 +812,8 @@ export default function App() {
   const [welcomeInfo, setWelcomeInfo] = useState<WelcomeInfo | null>(null);
   const [welcomeStart, setWelcomeStart] = useState<WelcomeStep>("profile");
   const [searching, setSearching] = useState(false);
+  const [inSearch, setInSearch] = useState(false);
+  const [idea, setIdea] = useState(-1);
   const [profile, setProfile] = useState<Profile>(NO_PROFILE);
   const [editingProfile, setEditingProfile] = useState(false);
   const [tour, setTour] = useState<TourState>(readTour);
@@ -1641,8 +1651,36 @@ export default function App() {
     return () => window.removeEventListener("keydown", onKey);
   }, []);
 
+  const emptyLibrary = scan !== null && games.every((g) => g.isTool);
+  const showIdeas = inSearch && !query && !draft && scan !== null && !scan.partial && !emptyLibrary;
+  const ideas = useMemo(() => (showIdeas ? searchIdeas(cards, 4) : null), [showIdeas, cards]);
+  const ideaCount = ideas ? ideas.suggestions.length + ideas.phrases.length : 0;
+  const changeQuery = (next: string) => {
+    setQuery(next);
+    setSelectedId(null);
+    setOpen(false);
+    setIdea(-1);
+  };
+  const openIdea = (game: Game) => {
+    searchRef.current?.blur();
+    openGame(game);
+  };
+  const tryPhrase = (phrase: string) => {
+    changeQuery(phrase);
+    searchRef.current?.focus();
+  };
+
   const onSearchKey = (e: React.KeyboardEvent<HTMLInputElement>) => {
-    if (e.key === "Enter" && selected) {
+    if (ideas && ideaCount && (e.key === "ArrowDown" || e.key === "ArrowUp")) {
+      e.preventDefault();
+      e.stopPropagation();
+      setIdea((i) => (e.key === "ArrowDown" ? (i + 1) % ideaCount : i <= 0 ? ideaCount - 1 : i - 1));
+    } else if (ideas && idea >= 0 && idea < ideaCount && e.key === "Enter") {
+      e.preventDefault();
+      const game = ideas.suggestions[idea]?.game;
+      if (game) openIdea(game);
+      else tryPhrase(ideas.phrases[idea - ideas.suggestions.length]);
+    } else if (e.key === "Enter" && selected) {
       e.preventDefault();
       play(selected);
     } else if (e.key === "Escape") {
@@ -1653,7 +1691,6 @@ export default function App() {
   };
 
   const errors = scan?.sources.filter((s) => s.error) ?? [];
-  const emptyLibrary = scan !== null && games.every((g) => g.isTool);
   const showsWithoutGames = inSettings || (custom && scan !== null && worksWithoutGames(view) && !(scan.waiting && view.id === "gog"));
 
   // Annonce pour les lecteurs d'écran (région `aria-live` discrète) : nombre de jeux à chaque
@@ -1959,26 +1996,34 @@ export default function App() {
       {!showCouch && <WindowControls />}
       <header className="top" data-tauri-drag-region>
         <h1 className="brand" data-tauri-drag-region="deep"><LudexMark /><span className="brand__name">Ludex</span></h1>
-        <label className="search">
-          <SearchIcon />
-          <input
-            ref={searchRef}
-            value={query}
-            onChange={(e) => {
-              setQuery(e.target.value);
-              setSelectedId(null);
-              setOpen(false);
-            }}
-            onKeyDown={onSearchKey}
-            placeholder={scan ? t.app.top.searchPlaceholder : t.app.hint.scanning}
-            aria-label={t.app.top.searchLabel}
-            spellCheck={false}
-            autoComplete="off"
-          />
-          {!query
-            ? <><kbd>Ctrl</kbd><kbd>K</kbd></>
-            : scan && <span className="search__go">{selected ? <><kbd>{t.app.key.enter}</kbd> {t.app.hint.launches} <b>{selected.title}</b></> : t.app.hint.noMatch}</span>}
-        </label>
+        <div className="top__search">
+          <label className="search">
+            <SearchIcon />
+            <input
+              ref={searchRef}
+              value={query}
+              onChange={(e) => changeQuery(e.target.value)}
+              onFocus={() => setInSearch(true)}
+              onBlur={() => {
+                setInSearch(false);
+                setIdea(-1);
+              }}
+              onKeyDown={onSearchKey}
+              role="combobox"
+              aria-expanded={ideaCount > 0}
+              aria-controls="search-ideas"
+              aria-activedescendant={ideas && idea >= 0 && idea < ideaCount ? ideaId(idea) : undefined}
+              placeholder={scan ? t.app.top.searchPlaceholder : t.app.hint.scanning}
+              aria-label={t.app.top.searchLabel}
+              spellCheck={false}
+              autoComplete="off"
+            />
+            {!query
+              ? <><kbd>Ctrl</kbd><kbd>K</kbd></>
+              : scan && <span className="search__go">{selected ? <><kbd>{t.app.key.enter}</kbd> {t.app.hint.launches} <b>{selected.title}</b></> : t.app.hint.noMatch}</span>}
+          </label>
+          {ideas && ideaCount > 0 && <SearchIdeas ideas={ideas} active={idea} known={mindOf(cards).taste.known} onActive={setIdea} onGame={openIdea} onPhrase={tryPhrase} />}
+        </div>
         <div className="top__tools">
           {update && (
             <button
@@ -2171,6 +2216,14 @@ export default function App() {
             {mineRules && !query && (
               <p className="bar__rules"><span className="sr-only">{t.app.smart.criteria} </span>{rulesSummary(mineRules).join(" · ")}</p>
             )}
+            <Understood
+              query={query}
+              found={search}
+              offers={completing.length ? completing : refining}
+              completing={completing.length > 0}
+              onQuery={tryPhrase}
+              onKeep={view.id === "all" && !draft && activeFilter === "all" && filterCount(statusFilter, facets) === 0 ? (rules) => editSmart({ id: null, name: "", rules }) : null}
+            />
             {filterCount(statusFilter, facets) > 0 && !draft && (
               <ul className="pills" aria-label={t.app.pills.label}>
                 {statusFilter !== "any" && (
@@ -2219,8 +2272,11 @@ export default function App() {
                 section={render ? null : view.label}
                 empty={view.empty}
                 query={query}
+                understood={search.intent !== null}
                 facets={facets}
                 onClear={() => setQuery("")}
+                games={games}
+                onOwned={(title) => { goTo("gog"); setShopQuery(title); setQuery(""); }}
                 onShops={() => { goTo("wishlist"); setShopQuery(query.trim()); setQuery(""); }}
                 onClearStatus={() => changeStatusFilter("any")}
                 onClearFacets={() => changeFacets(NO_FACETS)}
@@ -2451,14 +2507,17 @@ interface NoResultsProps {
   /** Texte de la section vide (sans recherche ni filtre). */
   empty?: string;
   query: string;
+  understood: boolean;
   facets: Facets;
   onClear: () => void;
+  games: readonly Game[];
+  onOwned: (title: string) => void;
   onShops: () => void;
   onClearStatus: () => void;
   onClearFacets: () => void;
 }
 
-function NoResults({ filter, status, section, empty, query, facets, onClear, onShops, onClearStatus, onClearFacets }: NoResultsProps) {
+function NoResults({ filter, status, section, empty, query, understood, facets, onClear, games, onOwned, onShops, onClearStatus, onClearFacets }: NoResultsProps) {
   if (!query && hasFacets(facets)) {
     const what = [
       facets.mood && t.app.noResults.moodWhat(MOOD_LABEL[facets.mood]),
@@ -2484,12 +2543,13 @@ function NoResults({ filter, status, section, empty, query, facets, onClear, onS
         title={t.app.noResults.query(query)}
         action={
           <>
-            <button type="button" className="btn-ghost" onClick={onShops}>{t.app.noResults.searchShops}</button>
+            {!understood && <OwnedHint query={query} games={games} onOpen={onOwned} />}
+            {!understood && <button type="button" className="btn-ghost" onClick={onShops}>{t.app.noResults.searchShops}</button>}
             <button type="button" className="btn-ghost" onClick={onClear}>{t.app.noResults.clearQuery}</button>
           </>
         }
       >
-        {t.app.noResults.queryNote(section, filter !== "all" ? filterLabel(filter) : null, status !== "any" ? STATUS_FILTER_LABEL[status] : null)}
+        {understood ? t.app.understood.none : t.app.noResults.queryNote(section, filter !== "all" ? filterLabel(filter) : null, status !== "any" ? STATUS_FILTER_LABEL[status] : null)}
       </EmptyState>
     );
   }

@@ -103,7 +103,7 @@ function summaryOf(libs: OwnedLibraries, store: Store): string | null {
 export function NotInstalledView(ctx: SectionContext) {
   const { libs, errors, busy, job, setJob, load } = useOwnedLibraries(ctx.games);
   const [saved, setSaved] = useState<StoreFilter>(readStoreFilter);
-  const [query, setQuery] = useState("");
+  const [query, setQuery] = useState(ctx.shopQuery ?? "");
   const [choice, setChoice] = useState<Choice | null>(null);
   const [frame, setFrame] = useState<Element | null>(null);
   const root = useRef<HTMLElement>(null);

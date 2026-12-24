@@ -6,7 +6,10 @@ body { background: var(--lx-surface); }
   border: 1px solid var(--lx-border); background: var(--lx-surface);
 }
 .quick > * { flex: none; }
-.quick > .quick__list { flex: 1; min-height: 0; }
+.quick > .quick__understood { display: flex; align-items: center; gap: var(--lx-space-2); padding: var(--lx-space-2) var(--lx-space-5); font-size: var(--lx-fs-s); color: var(--lx-text-2); border-bottom: 1px solid var(--lx-border); }
+.quick__understood svg { flex: none; }
+
+.quick__list { flex: 1; min-height: 0; }
 
 .quick__search {
   display: flex; align-items: center; gap: var(--lx-space-3); padding: var(--lx-space-4) var(--lx-space-5);

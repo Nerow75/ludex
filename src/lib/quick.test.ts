@@ -2,8 +2,8 @@ import { afterEach, describe, expect, it } from "vitest";
 import { cleanTitle } from "./format";
 import { setLang } from "./i18n";
 import { byTitle } from "./library";
-import { quickResults } from "./quick";
-import { jeu } from "../test/jeu";
+import { quickResults, quickSearch } from "./quick";
+import { fiche, jeu, JOUR, maintenant } from "../test/jeu";
 
 const titres = (games: { title: string }[]) => games.map((g) => g.title);
 
@@ -26,6 +26,24 @@ describe("quickResults : recherche rapide", () => {
   it("avec recherche : même classement que la bibliothèque, jeux masqués exclus", () => {
     expect(titres(quickResults(tous, "h"))).toEqual(["Hades"]);
     expect(titres(quickResults(tous, "ba"))).toEqual(["Baba Is You"]);
+  });
+});
+
+describe("quickSearch : conseils et phrases", () => {
+  const rogue = fiche({ genres: ["Action"], tags: ["Roguelike"] });
+  const joues = [1, 2, 3, 4, 5].map((n) => jeu({ title: `Joué ${n}`, lastPlayed: maintenant() - n * JOUR, playtimeMinutes: 600, favorite: n === 1, details: rogue }));
+  const neuf = jeu({ title: "Neuf", details: rogue });
+  const tous = [...joues, neuf];
+
+  it("sans recherche : quatre récents, puis un conseil avec sa raison, sans doublon", () => {
+    const found = quickSearch(tous, "");
+    expect(titres(found.games)).toEqual(["Joué 1", "Joué 2", "Joué 3", "Joué 4", "Neuf", "Joué 5"]);
+    expect(found.reasons.get(neuf.id)).toEqual({ kind: "like", game: joues[0] });
+  });
+  it("une phrase est comprise ici aussi", () => {
+    const found = quickSearch(tous, "roguelike jamais lancé");
+    expect(titres(found.games)).toEqual(["Neuf"]);
+    expect(found.understood).toEqual(["Roguelike", "Jamais lancé"]);
   });
 });
 
