@@ -120,7 +120,7 @@ impl FrameStats {
 
     /// Images par seconde en moyenne : images / temps qu'elles couvrent.
     pub fn average(&self) -> Option<f64> {
-        (self.n > 0 && self.sum_ms > 0.0).then(|| 1000.0 * self.n as f64 / self.sum_ms)
+        (self.n > 0 && self.sum_ms > 0.0).then_some(1000.0 * self.n as f64 / self.sum_ms)
     }
 
     /// « 1 % low » : images par seconde au 99ᵉ centile du temps d'image (le 1 % d'images le plus
