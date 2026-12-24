@@ -333,10 +333,10 @@ fn crash_text() -> &'static str {
     tr_str!(
         "Ludex a rencontré un problème imprévu et doit se fermer.
 
-Le détail est noté dans le journal de Ludex (ludex.log). Au prochain lancement, clique sur « Signaler un problème » en bas de la barre latérale.",
+Le détail est noté dans le journal de Ludex (ludex.log). Au prochain lancement, clique sur « Signaler un problème » en haut des Paramètres.",
         "Ludex ran into an unexpected problem and has to close.
 
-The details are in the Ludex log (ludex.log). Next time you open Ludex, click \"Report a problem\" at the bottom of the sidebar."
+The details are in the Ludex log (ludex.log). Next time you open Ludex, click \"Report a problem\" at the top of the Settings."
     )
 }
 

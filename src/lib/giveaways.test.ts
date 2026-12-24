@@ -40,7 +40,7 @@ describe("jeux offerts", () => {
 
   it("annonce un jeu, puis plusieurs", () => {
     expect(giftToast([])).toBeNull();
-    expect(giftToast([offert({ shop: "gog" })])).toEqual({ title: "Offert sur GOG : Lone Ruin", detail: "À récupérer dans la section Souhaits." });
-    expect(giftToast(["A", "B", "C", "D"].map((title) => offert({ title })))).toEqual({ title: "4 jeux offerts", detail: "A, B, C et 1 autre. À récupérer dans la section Souhaits." });
+    expect(giftToast([offert({ shop: "gog" })])).toEqual({ title: "Offert sur GOG : Lone Ruin", detail: "À récupérer dans Découvrir, Jeux offerts." });
+    expect(giftToast(["A", "B", "C", "D"].map((title) => offert({ title })))).toEqual({ title: "4 jeux offerts", detail: "A, B, C et 1 autre. À récupérer dans Découvrir, Jeux offerts." });
   });
 });

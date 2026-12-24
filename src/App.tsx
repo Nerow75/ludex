@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState, type SetStateAction } from "react";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type SetStateAction } from "react";
 import {
   availableUpdate,
   addFoundGames,
@@ -128,7 +128,8 @@ import {
   type Sort,
   type StatusFilter,
 } from "./lib/library";
-import { collectionSections, entryId, MINE_GROUP, screenOf, sectionOf, SECTIONS, worksWithoutGames, type Section, type SectionContext } from "./lib/sections";
+import { pageIn, pageMove } from "./lib/pageMotion";
+import { arrangeSections, collectionFaces, collectionSections, entryId, MINE_GROUP, screenOf, sectionOf, SECTIONS, worksWithoutGames, type Section, type SectionContext } from "./lib/sections";
 import { formatScore, overallScore, scoreChoices, scoreFilterLabel } from "./lib/review";
 import { matchesRules, NO_RULES, rulesFromFilters, rulesSummary } from "./lib/smart";
 import { completions, findGames, mindOf, refinements, searchIdeas } from "./lib/understand";
@@ -180,7 +181,8 @@ import {
 import { FAKE_GAMES, withFakeGames } from "./lib/fake";
 import { revealScroll } from "./lib/virtual";
 import { InlineInput } from "./components/InlineInput";
-import { DownloadIcon, GridIcon, GridLargeIcon, GridSmallIcon, ListIcon, LudexMark, PencilIcon, PlusIcon, RefreshIcon, SearchIcon, SlidersIcon, SparkIcon, TrashIcon } from "./components/Icons";
+import { DownloadIcon, GridIcon, GridLargeIcon, GridSmallIcon, ListIcon, PencilIcon, PlusIcon, RefreshIcon, SearchIcon, SlidersIcon, SparkIcon, TrashIcon } from "./components/Icons";
+import { PageHead, PageTools, PageToolsSlot } from "./components/PageHead";
 import { AddGames } from "./components/AddGames";
 import { ReportDialog } from "./components/ReportDialog";
 import { ReviewDialog } from "./components/ReviewDialog";
@@ -360,7 +362,7 @@ export default function App() {
   }, [cards]);
   const cardPlaying = useMemo(() => playingCards(cards, playing), [cards, playing]);
   // Sections fixes, puis une par collection (après : les raccourcis Ctrl+1… des fixes ne bougent pas).
-  const sections = useMemo<Section[]>(() => [...SECTIONS, ...collectionSections(collections, games)], [collections, games]);
+  const sections = useMemo<Section[]>(() => arrangeSections(collectionSections(collections, games)), [collections, games]);
   // Rendu appelé plus bas, une fois l'état (mise à jour, écran d'accueil) déclaré.
   const settingsSection: Section = {
     id: SETTINGS_ID,
@@ -417,15 +419,28 @@ export default function App() {
   );
   const view = draftSection ?? (sectionId === SETTINGS_ID ? settingsSection : sectionOf(sections, sectionId) ?? sections[0]);
   const screen = screenOf(view, sectionId);
-  const render = screen?.render ?? view.render;
+  const place = screen ?? view;
+  const render = place.render;
   const custom = !query && !!render;
   /** Paramètres affichés : toujours accessibles, même bibliothèque vide (tous les launchers désactivés). */
   const inSettings = custom && view.id === SETTINGS_ID;
+  const lastPlace = useRef(place.id);
+  useLayoutEffect(() => {
+    const from = lastPlace.current;
+    lastPlace.current = place.id;
+    if (from !== place.id && scrollRef.current) pageIn(scrollRef.current, pageMove(SECTIONS, from, place.id));
+  }, [place.id]);
+  const [toolsSlot, setToolsSlot] = useState<HTMLElement | null>(null);
+  const tabCounts = useMemo(() => {
+    const shown = cards.filter((g) => !g.hidden);
+    return { all: shown.length, favorites: shown.filter((g) => g.favorite).length };
+  }, [cards]);
+  const faces = useMemo(() => collectionFaces(sections, cards), [sections, cards]);
   const scoped = useMemo(
-    () => (view.scope ? cards.filter(view.scope) : cards).filter((g) => !!draftSection || matchesStatus(g, statusFilter)),
-    [cards, view, draftSection, statusFilter],
+    () => (place.scope ? cards.filter(place.scope) : cards).filter((g) => !!draftSection || matchesStatus(g, statusFilter)),
+    [cards, place, draftSection, statusFilter],
   );
-  const activeFilter: Filter = view.filters && !view.filters(filter) ? "all" : filter;
+  const activeFilter: Filter = place.filters && !place.filters(filter) ? "all" : filter;
   const search = useMemo(
     () => findGames(scoped, activeFilter, sort, query, draftSection ? NO_FACETS : facets, () => mindOf(cards)),
     [scoped, activeFilter, sort, query, draftSection, facets, cards],
@@ -1309,7 +1324,7 @@ export default function App() {
   useEffect(() => {
     const unlisten = onEpicFreeNew((titles) => {
       const free = freeToast(titles);
-      if (free) showToast({ ...free, action: { label: t.app.toast.see, run: () => live.current.goTo("wishlist") } }, 8000);
+      if (free) showToast({ ...free, action: { label: t.app.toast.see, run: () => live.current.goTo("offers") } }, 8000);
     });
     return () => void unlisten.then((stop) => stop()).catch(() => {});
   }, [showToast]);
@@ -1317,7 +1332,7 @@ export default function App() {
   useEffect(() => {
     const unlisten = onGiveawaysNew((gifts) => {
       const toast = giftToast(gifts);
-      if (toast) showToast({ ...toast, action: { label: t.app.toast.see, run: () => live.current.goTo("wishlist") } }, 8000);
+      if (toast) showToast({ ...toast, action: { label: t.app.toast.see, run: () => live.current.goTo("offers") } }, 8000);
     });
     return () => void unlisten.then((stop) => stop()).catch(() => {});
   }, [showToast]);
@@ -1330,6 +1345,8 @@ export default function App() {
         live.current.goTo("storage");
       } else if (n.target === "wishlist") {
         live.current.goTo("wishlist");
+      } else if (n.target === "offers") {
+        live.current.goTo("offers");
       } else if (n.target === "game") {
         const game = live.current.cardOf(n.id);
         if (!game) return;
@@ -1468,7 +1485,10 @@ export default function App() {
   };
   const focusContent = () => {
     const s = live.current;
-    if (s.custom) navItems()[0]?.focus();
+    if (s.custom) {
+      const items = navItems();
+      (items.find((el) => !el.closest(".page-head")) ?? items[0])?.focus();
+    }
     else if (s.selected) focusCard(s.selected.id);
     else (document.activeElement as HTMLElement | null)?.blur(); // grille vide : la barre rend la main
   };
@@ -1529,7 +1549,8 @@ export default function App() {
         if (next) next.focus();
         else if (dir === "left") focusSidebar();
       } else if (dir === "left") focusSidebar();
-      else items[i < 0 ? 0 : Math.min(items.length - 1, Math.max(0, i + (dir === "up" ? -1 : 1)))]?.focus();
+      else if (i < 0) focusContent();
+      else items[Math.min(items.length - 1, Math.max(0, i + (dir === "up" ? -1 : 1)))]?.focus();
     } else {
       moveSelection(dir, pad);
     }
@@ -1717,7 +1738,7 @@ export default function App() {
   };
 
   const errors = scan?.sources.filter((s) => s.error) ?? [];
-  const showsWithoutGames = inSettings || (custom && scan !== null && worksWithoutGames(view) && !(scan.waiting && view.id === "gog"));
+  const showsWithoutGames = inSettings || (custom && scan !== null && worksWithoutGames(place) && !(scan.waiting && place.id === "gog"));
 
   // Annonce pour les lecteurs d'écran (région `aria-live` discrète) : nombre de jeux à chaque
   // recherche, filtre ou section de bibliothèque, fin du premier scan puis nom de la section sur un écran à part.
@@ -1725,9 +1746,9 @@ export default function App() {
   const announceText = !scan || emptyLibrary
     ? ""
     : custom
-      ? scan.partial ? "" : view.label
+      ? scan.partial ? "" : place.label
       : libraryAnnouncement({
-          section: view.label,
+          section: place.label,
           count: results.length,
           query,
           filter: activeFilter === "all" ? null : filterLabel(activeFilter),
@@ -1770,7 +1791,7 @@ export default function App() {
   // Un filtre par launcher qui a au moins un jeu (un launcher installé mais vide n'encombre pas la barre),
   // parmi ceux que la section propose.
   const filters = FILTERS.filter(
-    (f) => (view.filters?.(f) ?? true) && (f === "all" || f === "favorites" || f === activeFilter || (f === "hidden" ? count(f) > 0 : present.has(f))),
+    (f) => (place.filters?.(f) ?? true) && (f === "all" || f === "favorites" || f === activeFilter || (f === "hidden" ? count(f) > 0 : present.has(f))),
   );
   const changeFilter = (f: Filter) => {
     setFilter(f);
@@ -1911,12 +1932,7 @@ export default function App() {
   const launchedCard = launching ? cardOf(launching.id) : null;
   const launched = launchedCard && ficheOf(launchedCard);
   const journalGame = cardOf(journalGameId);
-  const openScreen = (id: string) => {
-    goTo(id);
-    requestAnimationFrame(() => document.querySelector<HTMLElement>(`[data-screen="${CSS.escape(id)}"]`)?.focus({ preventScroll: true }));
-  };
-  const screens = view.screens && screen ? { label: view.label, list: view.screens, active: screen.id, onSelect: openScreen } : null;
-  const sectionContext: SectionContext = { screens, shopQuery, games, cards, partial: !!scan?.partial, playing: cardPlaying, openGame, openMenu: menuFromButton, play, showTag, showMood, showGenre, setStatus: changeStatus, journalGame, showWholeJournal: () => setJournalGameId(null), showUndo, notify: (notice) => showToast(notice, notice.error ? 6000 : 3600), openSettings: () => { rememberSettingsPage("accounts"); goTo(SETTINGS_ID); } };
+  const sectionContext: SectionContext = { shopQuery, games, cards, partial: !!scan?.partial, playing: cardPlaying, openGame, openMenu: menuFromButton, play, showTag, showMood, showGenre, setStatus: changeStatus, journalGame, showWholeJournal: () => setJournalGameId(null), showUndo, notify: (notice) => showToast(notice, notice.error ? 6000 : 3600), openSettings: () => { rememberSettingsPage("accounts"); goTo(SETTINGS_ID); } };
   const changeStatusFilter = (f: StatusFilter) => {
     setStatusFilter(f);
     setOpen(false);
@@ -2013,8 +2029,33 @@ export default function App() {
       .catch((e) => showToast({ title: String(e), error: true }, 5000));
   };
   const tourId = scan && !scan.partial && !scan.waiting && !welcomeInfo && !showNews && !showCouch && !launching && !reporting && !reviewing && !addingGames && !imagesFor && !batch && !editingProfile && !query
-    ? dueTour(tour, view.id, open && !!selected && !custom)
+    ? dueTour(tour, place.id, open && !!selected && !custom)
     : null;
+  const tabbed = !!scan && !query && !!screen;
+  const options = (
+    <div className="bar__opts" data-tools>
+      <select
+        className="bar__select"
+        value={sort}
+        aria-label={t.app.bar.sortLabel}
+        onChange={(e) => changeSort(e.target.value as Sort)}
+        onKeyDown={(e) => e.stopPropagation()}
+      >
+        {SORTS.map((s) => (
+          <option key={s} value={s}>{SORT_LABEL[s]}</option>
+        ))}
+      </select>
+      <div className="seg seg--icons" role="group" aria-label={t.app.bar.layout}>
+        {COVER_SIZES.map((size) => {
+          const Icon = SIZE_ICON[size];
+          return (
+            <button key={size} type="button" aria-pressed={layout === "grid" && coverSize === size} aria-label={t.app.bar.sizes[size]} title={t.app.bar.sizes[size]} onClick={() => changeCoverSize(size)}><Icon /></button>
+          );
+        })}
+        <button type="button" aria-pressed={layout === "list"} aria-label={t.app.bar.list} title={t.app.bar.list} onClick={() => changeLayout("list")}><ListIcon /></button>
+      </div>
+    </div>
+  );
   /** Écran de premier lancement fermé : il ne reviendra plus, puis `then` (section à ouvrir). */
   const closeWelcome = (then: () => void) => {
     setWelcomeInfo(null);
@@ -2043,7 +2084,7 @@ export default function App() {
         onCreateSmart={() => editSmart({ id: null, name: "", rules: NO_RULES })}
         settingsActive={view.id === SETTINGS_ID}
         onSettings={() => goTo(SETTINGS_ID)}
-        onReport={() => setReporting(true)}
+        faces={faces}
         profile={profile}
         onProfile={() => setEditingProfile(true)}
         onCouch={() => setCouchMode(true)}
@@ -2054,7 +2095,6 @@ export default function App() {
       {/* Mode canapé : pas de boutons de fenêtre (le mode a son ×) ; on en sort par Échap, B, Guide ou Vue + Menu. */}
       {!showCouch && <WindowControls />}
       <header className="top" data-tauri-drag-region>
-        <h1 className="brand" data-tauri-drag-region="deep"><LudexMark /><span className="brand__name">Ludex</span></h1>
         <div className="top__search">
           <label className="search">
             <SearchIcon />
@@ -2155,10 +2195,12 @@ export default function App() {
           </EmptyState>
         )}
 
+        <PageToolsSlot value={toolsSlot}>
+        {tabbed && screen && view.screens && <PageHead title={view.label} screens={view.screens} active={screen.id} counts={tabCounts} onSelect={goTo} onSlot={setToolsSlot} />}
         {custom && (showsWithoutGames || (scan && !emptyLibrary)) && render?.(sectionContext)}
 
         {scan && !emptyLibrary && !custom && (
-          <section aria-labelledby="lib-title">
+          <section aria-labelledby={tabbed ? undefined : "lib-title"} aria-label={tabbed ? place.label : undefined}>
             {draft && !query && (
               <SmartEditor
                 key={draft.id ?? "new"}
@@ -2171,6 +2213,7 @@ export default function App() {
                 onCancel={closeDraft}
               />
             )}
+            {tabbed ? <PageTools>{options}</PageTools> : (
             <div className="bar">
               {renamingCollection && mineCollection && !query ? (
                 <InlineInput
@@ -2183,7 +2226,7 @@ export default function App() {
                 />
               ) : (
                 <h2 id="lib-title" title={view.collection?.kind === "steam" ? t.app.bar.steamCollection : undefined}>
-                  {query ? t.app.bar.results : view.label}<span><span className="sr-only">, </span>{formatNumber(results.length)}</span>
+                  {query ? t.app.bar.results : place.label}<span><span className="sr-only">, </span>{formatNumber(results.length)}</span>
                 </h2>
               )}
               {mineCollection && !query && (
@@ -2223,29 +2266,9 @@ export default function App() {
                   </span>
                 )
               )}
-              <div className="bar__opts" data-tools>
-                <select
-                  className="bar__select"
-                  value={sort}
-                  aria-label={t.app.bar.sortLabel}
-                  onChange={(e) => changeSort(e.target.value as Sort)}
-                  onKeyDown={(e) => e.stopPropagation()}
-                >
-                  {SORTS.map((s) => (
-                    <option key={s} value={s}>{SORT_LABEL[s]}</option>
-                  ))}
-                </select>
-                <div className="seg seg--icons" role="group" aria-label={t.app.bar.layout}>
-                  {COVER_SIZES.map((size) => {
-                    const Icon = SIZE_ICON[size];
-                    return (
-                      <button key={size} type="button" aria-pressed={layout === "grid" && coverSize === size} aria-label={t.app.bar.sizes[size]} title={t.app.bar.sizes[size]} onClick={() => changeCoverSize(size)}><Icon /></button>
-                    );
-                  })}
-                  <button type="button" aria-pressed={layout === "list"} aria-label={t.app.bar.list} title={t.app.bar.list} onClick={() => changeLayout("list")}><ListIcon /></button>
-                </div>
-              </div>
+              {options}
             </div>
+            )}
             {!draft && (
               <div className="filters" data-tools>
                 <FilterRow
@@ -2281,7 +2304,7 @@ export default function App() {
               offers={completing.length ? completing : refining}
               completing={completing.length > 0}
               onQuery={tryPhrase}
-              onKeep={view.id === "all" && !draft && activeFilter === "all" && filterCount(statusFilter, facets) === 0 ? (rules) => editSmart({ id: null, name: "", rules }) : null}
+              onKeep={place.id === "all" && !draft && activeFilter === "all" && filterCount(statusFilter, facets) === 0 ? (rules) => editSmart({ id: null, name: "", rules }) : null}
             />
             {filterCount(statusFilter, facets) > 0 && !draft && (
               <ul className="pills" data-tools aria-label={t.app.pills.label}>
@@ -2315,7 +2338,7 @@ export default function App() {
                     <button type="button" aria-label={t.app.pills.remove(scoreFilterLabel(facets.score))} title={t.app.pills.removeTitle} onClick={() => changeFacets({ ...facets, score: null })}>×</button>
                   </li>
                 )}
-                {view.id === "all" && !query && facets.score !== "none" && (
+                {place.id === "all" && !query && facets.score !== "none" && (
                   <li>
                     <button type="button" className="chip chip--add" onClick={() => editSmart({ id: null, name: "", rules: rulesFromFilters(activeFilter, statusFilter, facets) })}>
                       <SparkIcon />{t.app.smart.fromFilters}
@@ -2328,8 +2351,8 @@ export default function App() {
               <NoResults
                 filter={activeFilter}
                 status={statusFilter}
-                section={render ? null : view.label}
-                empty={view.empty}
+                section={render ? null : place.label}
+                empty={place.empty}
                 query={query}
                 understood={search.intent !== null}
                 facets={facets}
@@ -2372,6 +2395,7 @@ export default function App() {
             )}
           </section>
         )}
+        </PageToolsSlot>
       </main>
       {scan && !emptyLibrary && !custom && !query && sort === "title" && results.length >= LETTERS_MIN && <LetterRail games={results} onJump={jumpTo} />}
 

@@ -14,7 +14,7 @@
 //! - Cache `epic-free-cache.json` (dossier de données) : offres vérifiées, date de lecture, langue,
 //!   dernière fournée signalée. Relu au plus toutes les 6 h, ou 30 min après la fin d'une offre ou
 //!   le début d'une offre à venir. En fond (après un scan, puis toutes les heures) seulement si la
-//!   notification des jeux gratuits est active ; à l'ouverture de la section Souhaits sinon. Rien
+//!   notification des jeux gratuits est active ; à l'ouverture de l'écran « Jeux offerts » sinon. Rien
 //!   n'est lu si l'utilisateur a coupé les jeux offerts (`watch_giveaways`).
 //! - Images : seulement `https://cdn1.epicgames.com/<offer|spt-assets|…>/…` ou
 //!   `https://cdn2.unrealengine.com/<fichier>`, sans requête ni `..` ; réduction du CDN ajoutée par
@@ -817,7 +817,7 @@ mod tests {
             let one = crate::notify::free_games_note(&[offer('a', "Mark of the Deep", 0, 1)], "26 novembre").unwrap();
             assert_eq!(one.title, "Gratuit sur Epic : Mark of the Deep");
             assert_eq!(one.body, "À récupérer jusqu'au 26 novembre.");
-            assert_eq!(one.target, crate::notify::Target::Wishlist);
+            assert_eq!(one.target, crate::notify::Target::Offers);
             assert_eq!(one.kind, crate::notify::Kind::FreeGames);
             let many = crate::notify::free_games_note(
                 &[offer('b', "B", 0, 1), offer('a', "A", 0, 1), offer('c', "C", 0, 1), offer('d', "D", 0, 1)],

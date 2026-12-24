@@ -175,7 +175,13 @@ export default {
   },
   /** Sections fixes de la barre latérale et leurs catégories (`sections.tsx`). */
   sections: {
-    forYou: "Pour toi",
+    home: "Accueil",
+    library: "Bibliothèque",
+    finds: "Découvrir",
+    offers: "Jeux offerts",
+    activity: "Activité",
+    trophies: "Succès",
+    care: "Stockage et sauvegardes",
     all: "Tous les jeux",
     favorites: "Favoris",
     tags: "Explorer",

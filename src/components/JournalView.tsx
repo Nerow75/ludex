@@ -7,7 +7,7 @@ import { rarityStore } from "../lib/achievements";
 import { AchievementIcon } from "./AchievementList";
 import { Cover } from "./Cover";
 import { CloseIcon } from "./Icons";
-import { ScreenTabs } from "./ScreenTabs";
+import { PageTools } from "./PageHead";
 import { ScreenshotViewer, ShotTile } from "./ScreenshotViewer";
 import { EmptyState } from "./States";
 
@@ -59,7 +59,7 @@ interface Viewing {
  * jours plus anciens arrivent par pages quand on atteint le bas de la liste. Avec `journalGame`,
  * seulement l'histoire de ce jeu.
  */
-export function JournalView({ games, playing, openGame, journalGame, showWholeJournal, screens }: SectionContext) {
+export function JournalView({ games, playing, openGame, journalGame, showWholeJournal }: SectionContext) {
   const byId = useMemo(() => new Map(games.map((g) => [g.id, g])), [games]);
   // Relu quand un rescan change le nombre de succès débloqués, ou quand une partie commence ou finit.
   const unlockedSum = useMemo(() => games.reduce((n, g) => n + (g.achievements?.unlocked ?? 0), 0), [games]);
@@ -104,23 +104,24 @@ export function JournalView({ games, playing, openGame, journalGame, showWholeJo
   }, [next, more, loadMore]);
 
   const tj = t.activity.journal;
-  const heading = (
-    <div className="bar">
-      <ScreenTabs screens={screens} titleId="journal-title" title={journalGame ? tj.titleOf(journalGame.title) : tj.title} />
-      {journalGame && (
+  const label = journalGame ? tj.titleOf(journalGame.title) : tj.title;
+  const heading = journalGame && (
+    <>
+      <PageTools>
         <button type="button" className="btn-ghost journal__all" data-nav onClick={showWholeJournal}>
           <CloseIcon /> {tj.all}
         </button>
-      )}
-    </div>
+      </PageTools>
+      <h3 className="journal__of">{label}</h3>
+    </>
   );
 
   if (load.state === "loading") {
-    return <section aria-labelledby="journal-title">{heading}<p className="journal__note" aria-busy="true">{tj.loading}</p></section>;
+    return <section aria-label={label}>{heading}<p className="journal__note" aria-busy="true">{tj.loading}</p></section>;
   }
   if (load.state === "error") {
     return (
-      <section aria-labelledby="journal-title">
+      <section aria-label={label}>
         {heading}
         <EmptyState title={tj.unavailable}>{load.message}</EmptyState>
       </section>
@@ -128,7 +129,7 @@ export function JournalView({ games, playing, openGame, journalGame, showWholeJo
   }
   if (load.days.length === 0) {
     return (
-      <section aria-labelledby="journal-title">
+      <section aria-label={label}>
         {heading}
         <EmptyState title={tj.emptyTitle}>{tj.emptyBody}</EmptyState>
       </section>
@@ -138,7 +139,7 @@ export function JournalView({ games, playing, openGame, journalGame, showWholeJo
   const viewed = viewing && load.days[viewing.day]?.games[viewing.game];
 
   return (
-    <section className="journal" aria-labelledby="journal-title" data-nav-2d>
+    <section className="journal" aria-label={label} data-nav-2d>
       {heading}
       <ol className="journal__days">
         {load.days.map((day, di) => (

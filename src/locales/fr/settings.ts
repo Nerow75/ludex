@@ -223,7 +223,7 @@ export default {
       update: { label: "Nouvelle version de Ludex", detail: "Une mise à jour de Ludex est prête à installer." },
       savesError: { label: "Copie des sauvegardes ratée", detail: "La copie automatique de fin de partie a échoué." },
       sale: { label: "Promo d'un souhait", detail: "Un jeu de ta liste de souhaits passe en promo, prix relus une fois par jour." },
-      freeGames: { label: "Jeux offerts", detail: "Nouveaux jeux offerts par Epic, Steam, GOG et les autres grandes boutiques. Coupée, les boutiques ne sont lues qu'à l'ouverture de la section Souhaits." },
+      freeGames: { label: "Jeux offerts", detail: "Nouveaux jeux offerts par Epic, Steam, GOG et les autres grandes boutiques. Coupée, les boutiques ne sont lues qu'à l'ouverture de l'onglet Jeux offerts." },
     },
   },
 

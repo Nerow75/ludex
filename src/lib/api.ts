@@ -1279,7 +1279,7 @@ export type NotificationPrefs = Record<NotificationKind, boolean>;
 export const settings = () => invoke<SettingsInfo>("settings");
 export const setNotification = (kind: NotificationKind, value: boolean) => invoke<SettingsInfo>("set_notification", { kind, value });
 /** Clic sur une notification Windows : la fenêtre est déjà affichée, le front ouvre la cible. */
-export type NotificationTarget = { target: "game"; id: string; tab: string | null } | { target: "storage" } | { target: "wishlist" } | { target: "window" };
+export type NotificationTarget = { target: "game"; id: string; tab: string | null } | { target: "storage" } | { target: "wishlist" } | { target: "offers" } | { target: "window" };
 export const onNotificationOpen = (handler: (target: NotificationTarget) => void): Promise<UnlistenFn> =>
   listen<NotificationTarget>("notification-open", (e) => handler(e.payload));
 export const setTheme = (theme: Theme) => invoke<SettingsInfo>("set_theme", { theme });

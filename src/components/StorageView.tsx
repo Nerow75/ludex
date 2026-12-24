@@ -10,6 +10,7 @@ import { EmptyState } from "./States";
 import { useGrowing } from "./useGrowing";
 import { FootprintPanel } from "./FootprintPanel";
 import { MoveJobView, MovePanel, useMoveJob } from "./MovePanel";
+import { PageTools } from "./PageHead";
 import { moveActive } from "../lib/gameMove";
 
 /** Part d'un total, en % borné (largeur d'un segment de barre). */
@@ -175,11 +176,8 @@ export function StorageView({ games, openGame }: SectionContext) {
     return <EmptyState title={st.emptyTitle}>{st.emptyBody}</EmptyState>;
   }
   return (
-    <section aria-labelledby="storage-title" className="storage">
-      <div className="bar">
-        <h2 id="storage-title">{st.title}<span><span className="sr-only">, </span>{st.disks(disks.length)}</span></h2>
-        {report.measuring && <span className="storage__busy">{st.measuring}</span>}
-      </div>
+    <section aria-label={st.title} className="storage">
+      {report.measuring && <PageTools><span className="storage__busy">{st.measuring}</span></PageTools>}
       {error && <p className="notice notice--error">{error}</p>}
       {banner && (
         <div className="foot move move--banner">

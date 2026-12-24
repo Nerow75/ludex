@@ -24,10 +24,10 @@ export function OfferOwned({ id, ctx }: { id: string | null; ctx: SectionContext
 }
 
 /**
- * Jeux gratuits de la semaine sur l'Epic Games Store, en tête de la section Souhaits : liste lue
+ * Jeux gratuits de la semaine sur l'Epic Games Store, écran « Jeux offerts » : liste lue
  * par Rust (aucun compte), page ouverte dans le launcher Epic. Caché s'il n'y a rien à montrer.
  */
-export function FreeGamesPanel({ ctx }: { ctx: SectionContext }) {
+export function FreeGamesPanel({ ctx, onShown }: { ctx: SectionContext; onShown: (shown: boolean) => void }) {
   const [free, setFree] = useState<FreeGames | null>(null);
   const [error, setError] = useState<string | null>(null);
   // Les jeux de la bibliothèque changent : « Déjà à toi » relu.
@@ -50,7 +50,12 @@ export function FreeGamesPanel({ ctx }: { ctx: SectionContext }) {
   const open = (offer: FreeOffer) => {
     openEpicFree(offer.id).catch((err) => setError(String(err)));
   };
-  if (!free || free.off || (items.length === 0 && !free.loading && !error && free.checked)) return null;
+  const hidden = !free || free.off || (items.length === 0 && !free.loading && !error && !!free.checked);
+  const known = !!free || !!error;
+  useEffect(() => {
+    if (known) onShown(!hidden);
+  }, [known, hidden]);
+  if (hidden) return null;
 
   return (
     <section className="freebies" aria-labelledby="freebies-title">

@@ -20,9 +20,6 @@ export default {
     expandHint: "Déplier la barre (Ctrl+B)",
     collapseHint: "Replier la barre (Ctrl+B)",
     groups: {
-      activity: "Activité",
-      memories: "Succès et captures",
-      tools: "Outils",
       mine: "Mes collections",
       steam: "Collections Steam",
     },
@@ -32,7 +29,6 @@ export default {
     newCollectionPlaceholder: "Nom de la collection",
     couch: "Mode canapé",
     couchHint: "Mode canapé, pour la TV (F11)",
-    report: "Signaler un problème",
     settings: "Paramètres",
     settingsHint: "Paramètres (Ctrl+,)",
   },
@@ -196,7 +192,7 @@ export default {
     settings: "Ouvrir les réglages",
   },
 
-  /** Jeux gratuits d'Epic, en tête de la section Souhaits (`FreeGames`, `freeGames.ts`). */
+  /** Jeux gratuits d'Epic, écran « Jeux offerts » (`FreeGames`, `freeGames.ts`). */
   freeGames: {
     title: "Gratuits sur Epic",
     help: "Offerts par l'Epic Games Store. Ludex ne récupère rien à ta place : la page s'ouvre dans le launcher Epic.",
@@ -211,8 +207,13 @@ export default {
     checked: (when: string) => `Liste relue ${when}.`,
     toastOne: (title: string) => `Gratuit sur Epic : ${title}`,
     toastMany: (n: number) => `${frNum(n)} jeux gratuits sur Epic`,
-    toastDetail: "À récupérer dans la section Souhaits.",
+    toastDetail: "À récupérer dans Découvrir, Jeux offerts.",
     ownedLabel: "déjà à toi",
+  },
+
+  offers: {
+    emptyTitle: "Aucun jeu offert en ce moment",
+    emptyBody: "Les jeux gratuits d'Epic et d'ailleurs arrivent ici dès qu'il y en a. Tu peux couper ou rouvrir ce suivi dans les Paramètres.",
   },
 
   giveaways: {

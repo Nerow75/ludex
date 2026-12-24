@@ -94,7 +94,7 @@ interface Props {
   onInstallUpdate: (info: UpdateInfo) => void;
   /** Données importées : bibliothèque relue (collections, statuts, jeux manuels…). */
   onImported: (done: Pick<ImportDone, "scan">) => void;
-  /** « Signaler un problème », aussi en bas de la barre latérale. */
+  /** « Signaler un problème ». */
   onReport: () => void;
   onToast: (toast: { title: string; detail?: string; error?: boolean }) => void;
 }

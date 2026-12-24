@@ -1,11 +1,11 @@
 import { afterEach, describe, expect, it } from "vitest";
 import { setLang } from "./i18n";
 import {
-  ACTIVITY_GROUP,
+  arrangeSections,
+  collectionFaces,
   collectionSections,
   entryId,
   groupOpen,
-  MEMORIES_GROUP,
   MINE_GROUP,
   OPEN_GROUPS_DEFAULT,
   screenOf,
@@ -13,7 +13,6 @@ import {
   SECTIONS,
   sideGroups,
   STEAM_GROUP,
-  TOOLS_GROUP,
   worksWithoutGames,
 } from "./sections";
 import type { CollectionsInfo } from "./api";
@@ -28,21 +27,27 @@ describe("SECTIONS", () => {
     expect(new Set(ids).size).toBe(ids.length);
     expect(ids[0]).toBe("for-you");
   });
-  it("quatre entrées hors catégorie, les autres rangées", () => {
-    expect(SECTIONS.filter((s) => !s.group).map((s) => s.id)).toEqual(["for-you", "all", "favorites", "tags"]);
-    expect(sideGroups(SECTIONS)).toEqual([ACTIVITY_GROUP, MEMORIES_GROUP, TOOLS_GROUP, MINE_GROUP]);
+  it("six entrées en haut, le stockage et les sauvegardes au pied", () => {
+    expect(SECTIONS.filter((s) => !s.foot).map((s) => s.id)).toEqual(["for-you", "library", "finds", "activity", "trophies", "friends"]);
+    expect(SECTIONS.filter((s) => s.foot).map((s) => s.id)).toEqual(["care"]);
+    expect(sideGroups(SECTIONS)).toEqual([MINE_GROUP]);
+  });
+  it("chaque entrée a un écran ou des onglets, jamais les deux", () => {
+    for (const s of SECTIONS) expect(!!s.render).toBe(!s.screens);
   });
   it("sans aucun jeu, seuls les écrans qui servent à en trouver restent ouverts", () => {
-    expect(SECTIONS.filter((s) => worksWithoutGames(s)).map((s) => s.id)).toEqual(["wishlist", "gog"]);
+    const ecrans = SECTIONS.flatMap((s) => s.screens ?? [s]);
+    expect(ecrans.filter((s) => worksWithoutGames(s)).map((s) => s.id)).toEqual(["gog", "wishlist", "offers"]);
   });
-  it("catégorie ouverte par l'utilisateur ou parce qu'elle contient la section affichée", () => {
-    expect(groupOpen(ACTIVITY_GROUP, new Set(), SECTIONS, "past")).toBe(true);
-    expect(groupOpen(ACTIVITY_GROUP, new Set(), SECTIONS, "all")).toBe(false);
-    expect(groupOpen(TOOLS_GROUP, new Set([TOOLS_GROUP]), SECTIONS, "all")).toBe(true);
+  it("collections ouvertes par l'utilisateur ou parce qu'elles contiennent la section affichée", () => {
+    const zen = collectionSections({ mine: [{ id: "c-1", name: "Zen", games: [] }], steam: [] }, []);
+    expect(groupOpen(MINE_GROUP, new Set(), zen, "col:c-1")).toBe(true);
+    expect(groupOpen(MINE_GROUP, new Set(), zen, "library")).toBe(false);
+    expect(groupOpen(MINE_GROUP, new Set([MINE_GROUP]), zen, "library")).toBe(true);
     expect(OPEN_GROUPS_DEFAULT).toEqual([MINE_GROUP]);
   });
   it("« Favoris » : favoris seulement, sans filtres Favoris ni Masqués", () => {
-    const fav = section("favorites");
+    const fav = screenOf(section("library"), "favorites")!;
     expect(fav.scope!(jeu({ favorite: true }))).toBe(true);
     expect(fav.scope!(jeu())).toBe(false);
     expect(fav.filters!("favorites")).toBe(false);
@@ -50,7 +55,7 @@ describe("SECTIONS", () => {
     expect(fav.filters!("steam")).toBe(true);
   });
   it("« Tous les jeux » : pas de filtre Favoris", () => {
-    const all = section("all");
+    const all = screenOf(section("library"), "all")!;
     expect(all.scope).toBeUndefined();
     expect(all.filters!("favorites")).toBe(false);
     expect(all.filters!("hidden")).toBe(true);
@@ -61,22 +66,22 @@ describe("écrans réunis dans une section", () => {
   const rien = () => null;
 
   it("les anciens ids mènent toujours à leur écran", () => {
-    for (const [ecran, section] of [["history", "past"], ["journal", "past"], ["stats", "figures"], ["recap", "figures"]]) {
+    for (const [ecran, section] of [["all", "library"], ["favorites", "library"], ["tags", "library"], ["gog", "library"], ["wishlist", "finds"], ["progress", "activity"], ["history", "activity"], ["journal", "activity"], ["stats", "activity"], ["recap", "activity"], ["showcase", "trophies"], ["screenshots", "trophies"], ["saves", "care"], ["storage", "care"]]) {
       expect(entryId(SECTIONS, ecran, rien)).toBe(ecran);
       expect(sectionOf(SECTIONS, ecran)!.id).toBe(section);
       expect(screenOf(sectionOf(SECTIONS, ecran)!, ecran)!.id).toBe(ecran);
     }
   });
   it("la barre latérale rouvre le dernier écran vu, le premier sinon", () => {
-    expect(entryId(SECTIONS, "past", rien)).toBe("history");
-    expect(entryId(SECTIONS, "past", (s) => (s === "past" ? "journal" : null))).toBe("journal");
-    expect(entryId(SECTIONS, "past", () => "recap")).toBe("history");
+    expect(entryId(SECTIONS, "activity", rien)).toBe("progress");
+    expect(entryId(SECTIONS, "activity", (s) => (s === "activity" ? "journal" : null))).toBe("journal");
+    expect(entryId(SECTIONS, "activity", () => "favorites")).toBe("progress");
   });
   it("section sans écrans ou inconnue : l'id reste tel quel", () => {
-    expect(entryId(SECTIONS, "saves", () => "journal")).toBe("saves");
+    expect(entryId(SECTIONS, "friends", () => "journal")).toBe("friends");
     expect(entryId(SECTIONS, "col:c-1", rien)).toBe("col:c-1");
     expect(sectionOf(SECTIONS, "col:c-1")).toBeUndefined();
-    expect(screenOf(sectionOf(SECTIONS, "saves")!, "saves")).toBeUndefined();
+    expect(screenOf(sectionOf(SECTIONS, "friends")!, "friends")).toBeUndefined();
   });
   it("aucun id partagé entre une section et un écran", () => {
     const ids = SECTIONS.flatMap((s) => [s.id, ...(s.screens ?? []).map((e) => e.id)]);
@@ -132,7 +137,17 @@ describe("collectionSections", () => {
     const sections = collectionSections(info, jeux);
     expect(sections.map((s) => s.id)).toEqual(["col:c-1", "steam-col:uc-1", "steam-col:uc-3"]);
     expect(sections[1]).toMatchObject({ group: STEAM_GROUP, collection: { id: "uc-1", kind: "steam" } });
-    expect(sideGroups([...SECTIONS, ...sections])).toEqual([ACTIVITY_GROUP, MEMORIES_GROUP, TOOLS_GROUP, MINE_GROUP, STEAM_GROUP]);
+    expect(sideGroups([...SECTIONS, ...sections])).toEqual([MINE_GROUP, STEAM_GROUP]);
+    const ordre = arrangeSections(sections).map((s) => s.id);
+    expect(ordre.slice(5)).toEqual(["friends", "col:c-1", "steam-col:uc-1", "steam-col:uc-3", "care"]);
+  });
+  it("aperçu : nombre de jeux visibles et quatre jaquettes au plus", () => {
+    const beaucoup = Array.from({ length: 6 }, (_, i) => jeu({ id: `steam:${i}`, hidden: i === 0 }));
+    const sections = collectionSections({ mine: [{ id: "c-1", name: "Zen", games: beaucoup.map((g) => g.id) }, { id: "c-2", name: "Vide", games: [] }], steam: [] }, beaucoup);
+    const faces = collectionFaces([...SECTIONS, ...sections], beaucoup);
+    expect([...faces.keys()]).toEqual(["col:c-1", "col:c-2"]);
+    expect(faces.get("col:c-1")).toMatchObject({ count: 5, covers: beaucoup.slice(1, 5) });
+    expect(faces.get("col:c-2")).toEqual({ count: 0, covers: [] });
   });
 });
 
@@ -141,29 +156,12 @@ describe("en anglais", () => {
   const section = (id: string) => SECTIONS.find((s) => s.id === id)!;
 
   it("libellés relus dans la langue actuelle, ids et catégories inchangés", () => {
-    expect(section("for-you").label).toBe("Pour toi");
+    expect(section("for-you").label).toBe("Accueil");
     setLang("en");
-    expect(SECTIONS.map((s) => s.label)).toEqual([
-      "For you",
-      "All games",
-      "Favorites",
-      "Explore",
-      "Progress",
-      "History",
-      "Stats",
-      "Friends",
-      "Showcase",
-      "Screenshots",
-      "Saves",
-      "Storage",
-      "Wishlist",
-      "Not installed",
-    ]);
-    expect(section("favorites").empty).toContain("Ctrl+D");
-    expect(section("past").screens!.map((s) => s.label)).toEqual(["History", "Journal"]);
-    expect(section("figures").screens!.map((s) => s.label)).toEqual(["Stats", "Recap"]);
-    expect(section("past").group).toBe(ACTIVITY_GROUP);
-    expect(ACTIVITY_GROUP).toBe("Activité");
+    expect(SECTIONS.map((s) => s.label)).toEqual(["Home", "Library", "Discover", "Activity", "Achievements", "Friends", "Storage and saves"]);
+    expect(screenOf(section("library"), "favorites")!.empty).toContain("Ctrl+D");
+    expect(section("library").screens!.map((s) => s.label)).toEqual(["All games", "Favorites", "Explore", "Not installed"]);
+    expect(section("activity").screens!.map((s) => s.label)).toEqual(["Progress", "History", "Journal", "Stats", "Recap"]);
   });
   it("textes des collections vides", () => {
     const info: CollectionsInfo = { mine: [{ id: "c-1", name: "Zen", games: [] }], steam: [] };

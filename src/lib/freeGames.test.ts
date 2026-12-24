@@ -51,8 +51,8 @@ describe("dates des offres", () => {
 describe("toast d'une nouvelle fournée", () => {
   it("un jeu, puis plusieurs", () => {
     expect(freeToast([])).toBeNull();
-    expect(freeToast(["Mark of the Deep"])).toEqual({ title: "Gratuit sur Epic : Mark of the Deep", detail: "À récupérer dans la section Souhaits." });
-    expect(freeToast(["A", "B", "C", "D", "E"])).toEqual({ title: "5 jeux gratuits sur Epic", detail: "A, B, C et 2 autres. À récupérer dans la section Souhaits." });
+    expect(freeToast(["Mark of the Deep"])).toEqual({ title: "Gratuit sur Epic : Mark of the Deep", detail: "À récupérer dans Découvrir, Jeux offerts." });
+    expect(freeToast(["A", "B", "C", "D", "E"])).toEqual({ title: "5 jeux gratuits sur Epic", detail: "A, B, C et 2 autres. À récupérer dans Découvrir, Jeux offerts." });
   });
 });
 
@@ -62,6 +62,6 @@ describe("en anglais", () => {
     expect(freeDay(FIN)).toBe("November 26");
     expect(espaces(offerMeta(offre()))).toBe("Free until Thursday, November 26, 05:00 PM");
     expect(offerMeta(bientot)).toBe("Free from November 26 to December 3");
-    expect(freeToast(["A", "B"])).toEqual({ title: "2 free games on Epic", detail: "A, B. Claim them from the Wishlist section." });
+    expect(freeToast(["A", "B"])).toEqual({ title: "2 free games on Epic", detail: "A, B. Claim them from Discover, Free games." });
   });
 });

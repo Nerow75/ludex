@@ -6,7 +6,7 @@ import { t } from "../lib/i18n";
 import type { SectionContext } from "../lib/sections";
 import { OfferImage, OfferOwned } from "./FreeGamesPanel";
 
-export function GiveawaysPanel({ ctx }: { ctx: SectionContext }) {
+export function GiveawaysPanel({ ctx, onShown }: { ctx: SectionContext; onShown: (shown: boolean) => void }) {
   const [list, setList] = useState<Giveaways | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [open, setOpen] = useState(false);
@@ -24,7 +24,12 @@ export function GiveawaysPanel({ ctx }: { ctx: SectionContext }) {
     };
   }, [count]);
 
-  if (!list || list.off || (list.items.length === 0 && !list.loading && !error && list.checked)) return null;
+  const hidden = !list || list.off || (list.items.length === 0 && !list.loading && !error && !!list.checked);
+  const known = !!list || !!error;
+  useEffect(() => {
+    if (known) onShown(!hidden);
+  }, [known, hidden]);
+  if (hidden) return null;
   const g = t.library.giveaways;
   const shown = open ? list.items : list.items.slice(0, GIFTS_SHOWN);
   const rest = list.items.length - GIFTS_SHOWN;

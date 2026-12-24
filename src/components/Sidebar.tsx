@@ -1,8 +1,10 @@
 import { useEffect, useRef, useState, type FocusEvent, type PointerEvent as ReactPointerEvent } from "react";
 import { MAX_COLLECTION_NAME, type Profile } from "../lib/api";
 import { t } from "../lib/i18n";
-import { ACTIVITY_GROUP, groupOpen, MEMORIES_GROUP, MINE_GROUP, OPEN_GROUPS_DEFAULT, sideGroups, STEAM_GROUP, TOOLS_GROUP, type Section } from "../lib/sections";
-import { ChevronRightIcon, PlusIcon, ReportIcon, SidebarIcon, SparkIcon, SlidersIcon, TvIcon } from "./Icons";
+import { groupOpen, GROUP_FACES, MINE_GROUP, OPEN_GROUPS_DEFAULT, sideGroups, STEAM_GROUP, type CollectionFace, type Section } from "../lib/sections";
+import { Cover } from "./Cover";
+import { Glide } from "./Glide";
+import { ChevronRightIcon, LudexMark, PlusIcon, SidebarIcon, SparkIcon, SlidersIcon, TvIcon } from "./Icons";
 import { InlineInput } from "./InlineInput";
 import { Avatar } from "./ProfileForm";
 import { hasProfile } from "../lib/profile";
@@ -22,7 +24,7 @@ interface Props {
   onCreateSmart: () => void;
   settingsActive: boolean;
   onSettings: () => void;
-  onReport: () => void;
+  faces: ReadonlyMap<string, CollectionFace>;
   onCouch: () => void;
   profile: Profile;
   onProfile: () => void;
@@ -38,9 +40,6 @@ interface Tip {
 function groupLabel(group: string): string {
   const names = t.library.sidebar.groups;
   const known: Record<string, string> = {
-    [ACTIVITY_GROUP]: names.activity,
-    [MEMORIES_GROUP]: names.memories,
-    [TOOLS_GROUP]: names.tools,
     [MINE_GROUP]: names.mine,
     [STEAM_GROUP]: names.steam,
   };
@@ -80,7 +79,17 @@ export function useNarrowWindow(): boolean {
   return narrow;
 }
 
-export function Sidebar({ sections, active, onSelect, collapsed, floating, onToggle, onFloatClose, onCreateCollection, onCreateSmart, settingsActive, onSettings, onReport, onCouch, profile, onProfile }: Props) {
+function Faces({ face, icon }: { face: CollectionFace; icon: Section["icon"] }) {
+  if (face.covers.length === 0) return <span className="side__faces side__faces--none">{icon()}</span>;
+  const covers = face.covers.length < GROUP_FACES ? face.covers.slice(0, 1) : face.covers;
+  return (
+    <span className={covers.length === 1 ? "side__faces side__faces--one" : "side__faces"} aria-hidden="true">
+      {covers.map((g) => <Cover key={g.id} game={g} />)}
+    </span>
+  );
+}
+
+export function Sidebar({ sections, active, onSelect, collapsed, floating, onToggle, onFloatClose, onCreateCollection, onCreateSmart, settingsActive, onSettings, faces, onCouch, profile, onProfile }: Props) {
   const [creating, setCreating] = useState(false);
   const [opened, setOpened] = useState(readOpenGroups);
   const [tip, setTip] = useState<Tip | null>(null);
@@ -139,30 +148,36 @@ export function Sidebar({ sections, active, onSelect, collapsed, floating, onTog
   const side = t.library.sidebar;
   const hint = (label: string, keys: string | null) => (rail ? undefined : keys ? `${label} (${keys})` : label);
 
+  const mark = <Glide group="side" className="side__pill" />;
   const item = (s: Section) => {
     const i = sections.indexOf(s);
-    const keys = i < 9 ? `Ctrl+${i + 1}` : null;
+    const keys = i < 9 && !s.foot ? `Ctrl+${i + 1}` : null;
+    const face = faces.get(s.id);
+    const name = face ? `${s.label}, ${t.library.gameCount(face.count)}` : s.label;
+    const current = s.id === active;
     return (
       <li key={s.id}>
+        {current && mark}
         <button
           type="button"
-          className="side__item"
+          className={face ? "side__item side__col" : "side__item"}
           data-section={s.id}
           data-tip={s.label}
           data-keys={keys ?? undefined}
-          aria-current={s.id === active ? "page" : undefined}
-          aria-label={s.label}
+          aria-current={current ? "page" : undefined}
+          aria-label={name}
           title={hint(s.label, keys)}
           onClick={() => pick(() => onSelect(s.id))}
         >
-          {s.icon()}
-          <span>{s.label}</span>
+          {face ? <Faces face={face} icon={s.icon} /> : s.icon()}
+          <span className="side__label">{s.label}{face && <small>{t.library.gameCount(face.count)}</small>}</span>
         </button>
       </li>
     );
   };
   const me = profile.name || (hasProfile(profile) ? t.welcome.profile.edit : t.welcome.profile.create);
-  const fixed = sections.filter((s) => !s.group);
+  const fixed = sections.filter((s) => !s.group && !s.foot);
+  const foot = sections.filter((s) => s.foot);
   const toggleLabel = rail ? side.expand : side.collapse;
 
   return (
@@ -179,8 +194,10 @@ export function Sidebar({ sections, active, onSelect, collapsed, floating, onTog
           if (float && !navRef.current?.contains(e.relatedTarget as Node | null)) onFloatClose();
         }}
         onScroll={hideTip}
+        data-glide
       >
         <div className="side__top" data-tauri-drag-region>
+          <h1 className="brand" data-tauri-drag-region="deep"><LudexMark /><span className="brand__name">Ludex</span></h1>
           <button
             type="button"
             className="side__toggle"
@@ -194,10 +211,6 @@ export function Sidebar({ sections, active, onSelect, collapsed, floating, onTog
             <SidebarIcon />
           </button>
         </div>
-        <button type="button" className="side__item side__me" data-group="profile" data-tip={me} aria-label={profile.name ? `${t.welcome.profile.edit}, ${profile.name}` : me} title={rail ? undefined : t.welcome.profile.edit} onClick={() => pick(onProfile)}>
-          <Avatar profile={profile} size={28} />
-          <span>{me}</span>
-        </button>
         <ul className="side__list">{fixed.map(item)}</ul>
         {sideGroups(sections).map((group) => {
           const open = rail || groupOpen(group, opened, sections, active);
@@ -268,9 +281,31 @@ export function Sidebar({ sections, active, onSelect, collapsed, floating, onTog
           );
         })}
         <div className="side__foot">
+          <button type="button" className="side__item side__me" data-group="profile" data-tip={me} aria-label={profile.name ? `${t.welcome.profile.edit}, ${profile.name}` : me} title={rail ? undefined : t.welcome.profile.edit} onClick={() => pick(onProfile)}>
+            <Avatar profile={profile} size={28} />
+            <span className="side__label">{me}</span>
+          </button>
+          {foot.map((s) => (
+            <button
+              key={s.id}
+              type="button"
+              className="side__item side__extra"
+              data-section={s.id}
+              data-tip={s.label}
+              aria-current={s.id === active ? "page" : undefined}
+              aria-label={s.label}
+              title={hint(s.label, null)}
+              onClick={() => pick(() => onSelect(s.id))}
+            >
+              {s.icon()}
+            </button>
+          ))}
+          <button type="button" className="side__item side__extra" data-group="couch" onClick={() => pick(onCouch)} aria-label={side.couch} data-tip={side.couch} data-keys="F11" title={rail ? undefined : side.couchHint}>
+            <TvIcon />
+          </button>
           <button
             type="button"
-            className="side__item"
+            className="side__item side__extra"
             data-section="settings"
             data-tip={side.settings}
             data-keys="Ctrl+,"
@@ -280,28 +315,6 @@ export function Sidebar({ sections, active, onSelect, collapsed, floating, onTog
             onClick={() => pick(onSettings)}
           >
             <SlidersIcon />
-            <span>{side.settings}</span>
-          </button>
-          <button
-            type="button"
-            className="side__extra"
-            onClick={() => pick(onCouch)}
-            aria-label={side.couch}
-            data-tip={side.couch}
-            data-keys="F11"
-            title={rail ? undefined : side.couchHint}
-          >
-            <TvIcon />
-          </button>
-          <button
-            type="button"
-            className="side__extra"
-            onClick={() => pick(onReport)}
-            aria-label={side.report}
-            data-tip={side.report}
-            title={rail ? undefined : side.report}
-          >
-            <ReportIcon />
           </button>
         </div>
       </nav>

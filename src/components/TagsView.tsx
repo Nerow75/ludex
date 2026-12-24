@@ -49,10 +49,7 @@ export function TagsView({ games, showMood, showGenre }: SectionContext) {
   const withMood = (mood: Mood) => visible.filter((g) => g.details?.moods.includes(mood));
   const withGenre = (genre: string) => visible.filter((g) => g.details?.genres.includes(genre));
   return (
-    <section aria-labelledby="explore-title" className="explore" data-nav-2d>
-      <div className="bar">
-        <h2 id="explore-title">{explore.title}</h2>
-      </div>
+    <section aria-label={explore.title} className="explore" data-nav-2d>
       {moods.length > 0 && (
         <>
           <h3 className="explore__h">{explore.byMood}</h3>

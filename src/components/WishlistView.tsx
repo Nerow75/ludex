@@ -17,8 +17,7 @@ import {
 import { t } from "../lib/i18n";
 import type { SectionContext } from "../lib/sections";
 import { addedText, checkedText, dealView, endText, hitPrice, lowestText, priceView, wishLabel, wishSummary } from "../lib/wishlist";
-import { FreeGamesPanel, OfferOwned } from "./FreeGamesPanel";
-import { GiveawaysPanel } from "./GiveawaysPanel";
+import { OfferOwned } from "./FreeGamesPanel";
 import { SearchIcon } from "./Icons";
 import { EmptyState } from "./States";
 
@@ -150,18 +149,6 @@ export function WishlistView(ctx: SectionContext) {
   const source = <button type="button" className="wish__source" data-nav onClick={() => compare(null)}>{w.dealSource}</button>;
   return (
     <section className="wishes" aria-label={w.title} ref={root}>
-      <div className="bar">
-        <h2>
-          {w.title}
-          {list && (
-            <span>
-              <span className="sr-only">, </span>
-              {items.length}
-            </span>
-          )}
-        </h2>
-      </div>
-
       <form className="wishes__search" role="search" onSubmit={submit}>
         <label className="search wishes__field">
           <SearchIcon />
@@ -215,13 +202,6 @@ export function WishlistView(ctx: SectionContext) {
             </ul>
           )}
         </div>
-      )}
-
-      {!hits && !searching && (
-        <>
-          <FreeGamesPanel ctx={ctx} />
-          <GiveawaysPanel ctx={ctx} />
-        </>
       )}
 
       {error && <p className="wishes__msg" role="alert">{error}</p>}

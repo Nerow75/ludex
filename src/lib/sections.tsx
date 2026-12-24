@@ -8,8 +8,9 @@ import { FriendsView } from "../components/FriendsView";
 import { HistoryList } from "../components/HistoryList";
 import { HomeView } from "../components/HomeView";
 import { ProgressBoard } from "../components/ProgressBoard";
-import { BoardIcon, ChartIcon, ClockIcon, DownloadIcon, FriendsIcon, GridIcon, HeartIcon, HomeIcon, ImageIcon, SaveIcon, SparkIcon, StackIcon, StarIcon, StorageIcon, TagIcon, TrophyIcon } from "../components/Icons";
+import { ChartIcon, CompassIcon, FriendsIcon, GridIcon, HomeIcon, SparkIcon, StackIcon, StorageIcon, TagIcon, TrophyIcon } from "../components/Icons";
 import { JournalView } from "../components/JournalView";
+import { OffersView } from "../components/OffersView";
 import { SavesPage } from "../components/SavesPage";
 import { ScreenshotsPage } from "../components/ScreenshotsPage";
 import { RecapView } from "../components/RecapView";
@@ -49,20 +50,16 @@ export interface SectionContext {
   /** Ouvre les Paramètres (compte GOG à connecter). */
   openSettings: () => void;
   shopQuery: string | null;
-  screens: SectionScreens | null;
 }
 
 export interface SectionScreen {
   id: string;
   label: string;
-  render: (ctx: SectionContext) => ReactNode;
-}
-
-export interface SectionScreens {
-  label: string;
-  list: readonly SectionScreen[];
-  active: string;
-  onSelect: (id: string) => void;
+  render?: (ctx: SectionContext) => ReactNode;
+  scope?: (game: Game) => boolean;
+  filters?: (filter: Filter) => boolean;
+  empty?: string;
+  withoutGames?: boolean;
 }
 
 /**
@@ -89,7 +86,11 @@ export interface Section {
   /** Texte de la grille vide (sans recherche ni filtre). */
   empty?: string;
   withoutGames?: boolean;
+  /** Écrans réunis sous l'entrée, en onglets en haut de la page. L'écran affiché décide alors seul
+      de `render`, `scope`, `filters`, `empty` et `withoutGames`. */
   screens?: readonly SectionScreen[];
+  /** Entrée du pied de la barre, en icône. */
+  foot?: boolean;
 }
 
 export const sectionOf = (sections: readonly Section[], id: string): Section | undefined =>
@@ -103,19 +104,16 @@ export function entryId(sections: readonly Section[], id: string, lastScreen: (s
   return section?.screens ? screenOf(section, lastScreen(id) ?? "")!.id : id;
 }
 
-export const worksWithoutGames = (section: Section): boolean => section.withoutGames === true;
+export const worksWithoutGames = (section: SectionScreen): boolean => section.withoutGames === true;
 
 /** Filtres par launcher seulement : « Favoris » et « Masqués » n'ont pas de sens dans ces sections. */
 const launchersOnly = (f: Filter) => f !== "favorites" && f !== "hidden";
 
 /**
- * Catégories repliables de la barre, pour ne pas montrer quinze entrées d'un coup. Ces noms
+ * Catégories repliables de la barre, sous les entrées fixes : les collections. Ces noms
  * français sont des identifiants (`Section.group`, catégories ouvertes gardées dans
  * `ludex.sideGroups`) : la barre latérale les traduit à l'affichage, ne pas les traduire ici.
  */
-export const ACTIVITY_GROUP = "Activité";
-export const MEMORIES_GROUP = "Succès et captures";
-export const TOOLS_GROUP = "Outils";
 export const MINE_GROUP = "Mes collections";
 export const STEAM_GROUP = "Collections Steam";
 /** Catégories ouvertes au premier lancement : les collections perso, où l'on crée. */
@@ -125,133 +123,127 @@ export const OPEN_GROUPS_DEFAULT: readonly string[] = [MINE_GROUP];
 const text = () => t.common.sections;
 
 /**
- * Sections fixes, dans l'ordre de la barre (et des raccourcis Ctrl+1, Ctrl+2…) : quatre entrées
- * toujours visibles, puis les catégories. Nouvelle section : une entrée ici, à côté de sa catégorie.
+ * Sections fixes, dans l'ordre de la barre (et des raccourcis Ctrl+1, Ctrl+2…). Les écrans d'une
+ * même famille sont des onglets (`screens`) : un nouvel écran se range dans l'une d'elles.
  * Libellés et textes en accesseurs : relus dans la langue actuelle, ids inchangés.
  */
 export const SECTIONS: readonly Section[] = [
   // Accueil : bannière « Ce soir », Reprendre, idées par ambiance, pile des jeux pas commencés.
   {
     id: "for-you",
-    get label() { return text().forYou; },
+    get label() { return text().home; },
     icon: HomeIcon,
     render: (ctx) => <HomeView {...ctx} games={ctx.cards} />,
   },
   {
-    id: "all",
-    get label() { return text().all; },
+    id: "library",
+    get label() { return text().library; },
     icon: GridIcon,
-    filters: (f) => f !== "favorites",
-  },
-  {
-    id: "favorites",
-    get label() { return text().favorites; },
-    icon: () => <StarIcon />,
-    scope: (g) => g.favorite,
-    filters: launchersOnly,
-    get empty() { return text().favoritesEmpty; },
-  },
-  {
-    id: "tags",
-    get label() { return text().tags; },
-    icon: TagIcon,
-    render: (ctx) => <TagsView {...ctx} games={ctx.cards} />,
-  },
-  {
-    id: "progress",
-    get label() { return text().progress; },
-    icon: BoardIcon,
-    group: ACTIVITY_GROUP,
-    render: (ctx) => <ProgressBoard {...ctx} games={ctx.cards} />,
-  },
-  {
-    id: "past",
-    get label() { return text().history; },
-    icon: ClockIcon,
-    group: ACTIVITY_GROUP,
     screens: [
-      { id: "history", get label() { return text().history; }, render: (ctx) => <HistoryList {...ctx} games={ctx.cards} /> },
-      { id: "journal", get label() { return text().journal; }, render: (ctx) => <JournalView {...ctx} /> },
+      { id: "all", get label() { return text().all; }, filters: (f) => f !== "favorites" },
+      {
+        id: "favorites",
+        get label() { return text().favorites; },
+        scope: (g) => g.favorite,
+        filters: launchersOnly,
+        get empty() { return text().favoritesEmpty; },
+      },
+      { id: "tags", get label() { return text().tags; }, render: (ctx) => <TagsView {...ctx} games={ctx.cards} /> },
+      { id: "gog", get label() { return text().gog; }, withoutGames: true, render: (ctx) => <NotInstalledView {...ctx} /> },
     ],
   },
   {
-    id: "figures",
-    get label() { return text().stats; },
-    icon: ChartIcon,
-    group: ACTIVITY_GROUP,
+    id: "finds",
+    get label() { return text().finds; },
+    icon: CompassIcon,
     screens: [
+      { id: "wishlist", get label() { return text().wishlist; }, withoutGames: true, render: (ctx) => <WishlistView {...ctx} /> },
+      { id: "offers", get label() { return text().offers; }, withoutGames: true, render: (ctx) => <OffersView {...ctx} /> },
+    ],
+  },
+  {
+    id: "activity",
+    get label() { return text().activity; },
+    icon: ChartIcon,
+    screens: [
+      { id: "progress", get label() { return text().progress; }, render: (ctx) => <ProgressBoard {...ctx} games={ctx.cards} /> },
+      { id: "history", get label() { return text().history; }, render: (ctx) => <HistoryList {...ctx} games={ctx.cards} /> },
+      { id: "journal", get label() { return text().journal; }, render: (ctx) => <JournalView {...ctx} /> },
       { id: "stats", get label() { return text().stats; }, render: (ctx) => <StatsView {...ctx} /> },
       { id: "recap", get label() { return text().recap; }, render: (ctx) => <RecapView {...ctx} /> },
+    ],
+  },
+  {
+    id: "trophies",
+    get label() { return text().trophies; },
+    icon: TrophyIcon,
+    screens: [
+      // Succès Steam : total, jeux à 100 %, les plus rares, derniers déblocages.
+      { id: "showcase", get label() { return text().showcase; }, render: (ctx) => <ShowcaseView {...ctx} /> },
+      // Captures Steam et Xbox Game Bar, jeu par jeu.
+      {
+        id: "screenshots",
+        get label() { return text().screenshots; },
+        render: (ctx) => (
+          <ScreenshotsPage
+            onOpenGame={(id) => {
+              const game = ctx.games.find((g) => g.id === id);
+              if (game) ctx.openGame(game);
+            }}
+          />
+        ),
+      },
     ],
   },
   {
     id: "friends",
     get label() { return text().friends; },
     icon: FriendsIcon,
-    group: ACTIVITY_GROUP,
     render: (ctx) => <FriendsView {...ctx} games={ctx.cards} />,
   },
-  // Succès Steam : total, jeux à 100 %, les plus rares, derniers déblocages.
   {
-    id: "showcase",
-    get label() { return text().showcase; },
-    icon: TrophyIcon,
-    group: MEMORIES_GROUP,
-    render: (ctx) => <ShowcaseView {...ctx} />,
-  },
-  // Captures Steam et Xbox Game Bar, jeu par jeu.
-  {
-    id: "screenshots",
-    get label() { return text().screenshots; },
-    icon: ImageIcon,
-    group: MEMORIES_GROUP,
-    render: (ctx) => (
-      <ScreenshotsPage
-        onOpenGame={(id) => {
-          const game = ctx.games.find((g) => g.id === id);
-          if (game) ctx.openGame(game);
-        }}
-      />
-    ),
-  },
-  // Copies de sécurité des sauvegardes (base Ludusavi).
-  {
-    id: "saves",
-    get label() { return text().saves; },
-    icon: SaveIcon,
-    group: TOOLS_GROUP,
-    render: (ctx) => <SavesPage games={ctx.games} />,
-  },
-  {
-    id: "storage",
-    get label() { return text().storage; },
+    id: "care",
+    get label() { return text().care; },
     icon: StorageIcon,
-    group: TOOLS_GROUP,
-    render: (ctx) => <StorageView {...ctx} />,
-  },
-  {
-    id: "wishlist",
-    get label() { return text().wishlist; },
-    icon: HeartIcon,
-    group: TOOLS_GROUP,
-    withoutGames: true,
-    render: (ctx) => <WishlistView {...ctx} />,
-  },
-  {
-    id: "gog",
-    get label() { return text().gog; },
-    icon: DownloadIcon,
-    group: TOOLS_GROUP,
-    withoutGames: true,
-    render: (ctx) => <NotInstalledView {...ctx} />,
+    foot: true,
+    screens: [
+      { id: "storage", get label() { return text().storage; }, render: (ctx) => <StorageView {...ctx} /> },
+      // Copies de sécurité des sauvegardes (base Ludusavi).
+      { id: "saves", get label() { return text().saves; }, render: (ctx) => <SavesPage games={ctx.games} /> },
+    ],
   },
 ];
 
-/** Ordre des catégories dans la barre : celles des sections fixes, puis les collections. */
+/** Sections dans l'ordre de la barre : les fixes, les collections, puis le pied. */
+export const arrangeSections = (collections: readonly Section[]): Section[] => [
+  ...SECTIONS.filter((s) => !s.foot),
+  ...collections,
+  ...SECTIONS.filter((s) => s.foot),
+];
+
+/** Catégories de la barre : les collections de l'utilisateur, toujours là pour en créer, puis les autres. */
 export function sideGroups(sections: readonly Section[]): string[] {
-  const fixed = [...new Set(sections.filter((s) => !s.collection && s.group).map((s) => s.group!))];
-  const rest = [...new Set(sections.filter((s) => s.collection).map((s) => s.group!))].filter((g) => g !== MINE_GROUP);
-  return [...fixed, MINE_GROUP, ...rest];
+  return [...new Set([MINE_GROUP, ...sections.flatMap((s) => s.group ?? [])])];
+}
+
+export const GROUP_FACES = 4;
+
+export interface CollectionFace {
+  count: number;
+  covers: Game[];
+}
+
+/** Aperçu des collections dans la barre : combien de jeux, et les jaquettes des premiers. */
+export function collectionFaces(sections: readonly Section[], cards: readonly Game[]): Map<string, CollectionFace> {
+  const shown = cards.filter((g) => !g.hidden);
+  return new Map(
+    sections
+      .filter((s) => s.collection)
+      .map((s) => {
+        const games = shown.filter((g) => s.scope?.(g) ?? true);
+        return [s.id, { count: games.length, covers: games.slice(0, GROUP_FACES) }] as const;
+      }),
+  );
 }
 
 /**

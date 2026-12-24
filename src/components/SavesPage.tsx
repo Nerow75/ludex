@@ -9,6 +9,7 @@ import { LauncherIcon } from "./LauncherIcon";
 import { SavesPanel } from "./SavesPanel";
 import { Switch } from "./SettingsView";
 import { EmptyState } from "./States";
+import { PageTools } from "./PageHead";
 
 /**
  * Page « Sauvegardes » autonome : jeux de la bibliothèque dont des sauvegardes sont trouvées sur ce
@@ -64,15 +65,14 @@ export function SavesPage({ games }: { games: readonly Game[] }) {
 
   return (
     <section className="saves-page" aria-label={t.fiche.saves.page}>
-      <div className="bar">
-        <h2>{t.fiche.saves.page}{overview && <span><span className="sr-only">, </span>{overview.games.length}</span>}</h2>
+      <PageTools>
         {rows.length > 1 && (
           <select className="bar__select" data-nav-pad value={sort} aria-label={t.app.bar.sortLabel} onChange={(e) => changeSort(e.target.value as SavesSort)} onKeyDown={(e) => e.stopPropagation()}>
             {SAVES_SORTS.map((s) => <option key={s} value={s}>{SAVES_SORT_LABEL[s]}</option>)}
           </select>
         )}
         <button type="button" className="btn-ghost" data-nav onClick={chooseDir}>{t.fiche.saves.changeDir}</button>
-      </div>
+      </PageTools>
       {overview && (
         <div className="saves-page__settings">
           <p className="saves__note">

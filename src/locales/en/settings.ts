@@ -221,7 +221,7 @@ export default {
       update: { label: "New Ludex version", detail: "A Ludex update is ready to install." },
       savesError: { label: "Save backup failed", detail: "The automatic backup after a session failed." },
       sale: { label: "Wishlist sale", detail: "A game on your wishlist goes on sale, prices checked once a day." },
-      freeGames: { label: "Games given away", detail: "New games given away by Epic, Steam, GOG and the other major stores. When off, the stores are only read when you open the Wishlist section." },
+      freeGames: { label: "Games given away", detail: "New games given away by Epic, Steam, GOG and the other major stores. When off, the stores are only read when you open the Free games tab." },
     },
   },
 

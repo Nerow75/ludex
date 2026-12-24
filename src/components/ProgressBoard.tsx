@@ -9,6 +9,7 @@ import { Cover } from "./Cover";
 import { EmptyState } from "./States";
 import { useCardDrag } from "./useCardDrag";
 import { useGrowing } from "./useGrowing";
+import { PageTools } from "./PageHead";
 
 /** Événement envoyé par la manette (LT/RT) à l'élément qui a le focus : `detail` = -1 ou 1. */
 export const SHIFT_EVENT = "ludex-shift";
@@ -107,14 +108,13 @@ export function ProgressBoard({ games, playing, openGame, play, setStatus }: Sec
     );
   }
   return (
-    <section aria-labelledby="progress-title" ref={root}>
-      <div className="bar">
-        <h2 id="progress-title">{text.title}<span><span className="sr-only">, </span>{total}</span></h2>
+    <section aria-label={text.title} ref={root}>
+      <PageTools>
         <p className="board__hint board__hint--mouse">{text.hintDrag}</p>
         <p className="board__hint board__hint--keys">
           <kbd>{keys.shift}</kbd><kbd>←</kbd><kbd>→</kbd>{text.hintOr}<kbd>LT</kbd><kbd>RT</kbd>{text.hintChange}<kbd>{keys.del}</kbd>{text.hintRemove}
         </p>
-      </div>
+      </PageTools>
       <div className="board">
         {STATUSES.map((status) => {
           const list = columns.get(status) ?? [];

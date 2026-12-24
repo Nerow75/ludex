@@ -42,7 +42,7 @@ describe("withSeen", () => {
 
 describe("TOURS", () => {
   it("chaque astuce vise une vraie section et a ses textes", () => {
-    const connues = new Set([...SECTIONS.map((s) => s.id), "settings", FICHE_TOUR]);
+    const connues = new Set([...SECTIONS.flatMap((s) => (s.screens ?? [s]).map((e) => e.id)), "settings", FICHE_TOUR]);
     Object.entries(TOURS).forEach(([id, points]) => {
       expect(connues, id).toContain(id);
       points.forEach((p) => {

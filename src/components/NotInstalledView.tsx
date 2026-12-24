@@ -47,6 +47,7 @@ import { LetterRail } from "./LetterRail";
 import { OwnedGrid, type OwnedGridHandle } from "./OwnedGrid";
 import { EmptyState } from "./States";
 import { useOwnedLibraries } from "./useOwnedLibraries";
+import { PageTools } from "./PageHead";
 
 interface Choice {
   game: OwnedGame;
@@ -215,11 +216,7 @@ export function NotInstalledView(ctx: SectionContext) {
 
   return (
     <section className="ni" aria-label={n.title} data-nav-2d ref={root}>
-      <div className="bar">
-        <h2>
-          {n.title}
-          {games.length > 0 && <span><span className="sr-only">, </span>{games.length}</span>}
-        </h2>
+      <PageTools>
         {games.length > 0 && (
           <label className="search ni__search" role="search">
             <SearchIcon />
@@ -227,7 +224,7 @@ export function NotInstalledView(ctx: SectionContext) {
             <input data-nav type="search" value={query} maxLength={100} placeholder={n.search} onChange={(e) => setQuery(e.target.value)} onKeyDown={onSearchKey} />
           </label>
         )}
-      </div>
+      </PageTools>
 
       {games.length > 0 && (
         <div className="filters">

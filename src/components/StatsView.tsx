@@ -7,7 +7,6 @@ import { genreStats, launcherShares, monthBars, peak, playtimeTotals, sourceLabe
 import { parseDay } from "../lib/story";
 import { Cover } from "./Cover";
 import { LauncherIcon } from "./LauncherIcon";
-import { ScreenTabs } from "./ScreenTabs";
 import { EmptyState } from "./States";
 
 /** « 68 jeux, temps des launchers », « 60 par le launcher, 8 par Ludex ». */
@@ -65,7 +64,7 @@ function Card({ id, area, title, source, children }: { id: string; area: string;
  * launcher, sinon cumul de Ludex) sert au top, aux launchers et aux genres ; les sessions mesurées
  * par Ludex (commande `stats`) servent aux mois et aux séries ; les succès viennent du cache de Steam.
  */
-export function StatsView({ games, cards, playing, openGame, showGenre, screens }: SectionContext) {
+export function StatsView({ games, cards, playing, openGame, showGenre }: SectionContext) {
   // Libellés des genres et des launchers relus au changement de langue.
   const language = useLang();
   const [info, setInfo] = useState<StatsInfo | null>(null);
@@ -93,24 +92,17 @@ export function StatsView({ games, cards, playing, openGame, showGenre, screens 
   const a = t.activity;
   const ts = a.stats;
 
-  const header = (
-    <div className="bar">
-      <ScreenTabs screens={screens} titleId="stats-title" title={ts.title} />
-    </div>
-  );
   if (error) {
     return (
-      <section aria-labelledby="stats-title">
-        {header}
+      <section aria-label={ts.title}>
         <EmptyState title={ts.unavailable}>{error}</EmptyState>
       </section>
     );
   }
-  if (!info) return <section aria-labelledby="stats-title">{header}</section>;
+  if (!info) return <section aria-label={ts.title} aria-busy="true" />;
   if (statsEmpty(games, info)) {
     return (
-      <section aria-labelledby="stats-title">
-        {header}
+      <section aria-label={ts.title}>
         <EmptyState title={ts.emptyTitle}>{ts.emptyBody}</EmptyState>
       </section>
     );
@@ -128,9 +120,7 @@ export function StatsView({ games, cards, playing, openGame, showGenre, screens 
   const percent = nf({ style: "percent", maximumFractionDigits: 0 });
 
   return (
-    <section aria-labelledby="stats-title" className="statpage">
-      {header}
-
+    <section aria-label={ts.title} className="statpage">
       <div className="recap__stats statpage__tiles">
         <Tile
           label={ts.knownTime}

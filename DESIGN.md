@@ -196,7 +196,7 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 
 ### Hierarchy
 - **Display** (700 ou 600, `--lx-fs-3xl` 32 px, `--lx-fs-4xl` 40 px pour « Ce soir ») : titre d'un jeu sur son visuel.
-- **Headline** (600, `--lx-fs-2xl` 26 px) : titre de page (`.bar h2`, `.screens__tab`), titre de la fiche, état de l'écran de lancement, titre d'un écran vide.
+- **Headline** (600, `--lx-fs-2xl` 26 px) : titre de page (`.bar h2`, `.page-head h2`), titre de la fiche, état de l'écran de lancement, titre d'un écran vide.
 - **Title** (600, `--lx-fs-xl` 20 px, `--lx-fs-l` 16 px) : titre de rangée, titre de bloc et de carte. Toujours plus petit que le titre de page.
 - **Body** (400, `--lx-fs-m` 14 px, interligne 1,5) : texte courant.
 - **Control** (`--lx-fs-s` 13 px) : boutons, listes, filtres, barre latérale repliée en info-bulle.
@@ -208,7 +208,7 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 ## Layout
 
 - Grille de 4 px : `--lx-space-half` (2) puis `--lx-space-1` (4) à `--lx-space-18` (72), indice = multiple de 4. Les écarts entre icône et texte sont de 8 px.
-- Fenêtre : barre latérale à gauche (224 px ouverte, 64 px repliée), recherche en haut (56 px, 640 px au plus), section dessous avec 40 px de marge latérale . Barre des raccourcis de 40 px par-dessus le bas du contenu, seulement pendant la navigation au clavier ou à la manette.
+- Fenêtre : barre latérale à gauche (240 px ouverte, 92 px repliée), recherche en haut à gauche (56 px, 640 px au plus), section dessous avec 40 px de marge latérale . Barre des raccourcis de 40 px par-dessus le bas du contenu, seulement pendant la navigation au clavier ou à la manette.
 - Sous 900 px de large, la barre latérale passe en rail ; Ctrl+B l'ouvre alors par-dessus le contenu.
 - Grille des jaquettes : `repeat(auto-fill, minmax(<taille>, 1fr))`, 104, 144 ou 196 px au choix, gouttière de 16 px.
 - Hauteurs de contrôle : `--lx-control-xs` 24 (puce, interrupteur), `s` 28 (bouton de liste), `m` 32 (bouton compact, filtre, champ sur place), `l` 36 (outils, réglages), `xl` 40 (bouton, barre latérale, onglet, sélecteur), `2xl` 44 (Jouer, bouton icône principal).
@@ -236,7 +236,7 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 ## Motion
 
 - Une seule courbe : `--lx-ease` (`cubic-bezier(0.22, 1, 0.36, 1)`, sortie exponentielle).
-- Durées : `--lx-dur-1` 120 ms (appui, info-bulle, fondu des libellés), `--lx-dur-2` 160 ms (survol, changement d'état), `--lx-dur-3` 220 ms (panneau, fiche, barre latérale, entrées), `--lx-dur-4` 400 ms (fondu d'image, entrée de l'écran d'accueil).
+- Durées : `--lx-dur-1` 120 ms (appui, info-bulle, fondu des libellés), `--lx-dur-2` 160 ms (survol, changement d'état), `--lx-dur-3` 220 ms (panneau, fiche, barre latérale, entrées), `--lx-dur-4` 400 ms (fondu d'image, entrée de l'écran d'accueil, entrée d'une page, fond de l'entrée ou de l'onglet choisi).
 - Les boucles d'ambiance (fonds du mode canapé, écran de lancement, chargement) gardent leurs durées longues.
 - Animations réduites : aucune animation ni transition (règle commune d'`app.css`). Un seul signal, `data-motion="reduced"` sur `<html>`, posé par `applyMotion` (réglage « Animations » de Ludex, ou Windows) : jamais `@media (prefers-reduced-motion)` dans le CSS, `reducedMotion()` et `scrollBehavior()` de `src/lib/accessibility.ts` dans le code.
 - Le chat du logo se lève au survol, une seule fois et sans boucle ; c'est la seule exception au « survol qui ne déplace rien ».
@@ -253,7 +253,7 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 ### Choix
 - **Choix de version** (`.versions__switch`) : un Segment à côté de Jouer, `role=radiogroup`, logo et nom du launcher ou de la console ; absent s'il n'y a qu'une version. Sur une jaquette, les logos des launchers partagent la même pastille (`.card__plat`).
 - **Segment** (`.seg`) : 40 px, `--lx-control-bg`, rayon control, options à rayon `control-inner` ; option choisie `--lx-control-on` (`aria-pressed` ou `role=radio` + `aria-checked`), entourée en Contraste élevé.
-- **Titres en onglets** (`.screens`) : deux écrans proches sous une seule entrée de la barre latérale. Taille d'un titre de page, écran affiché en `--lx-text` souligné de 2 px d'accent, l'autre en `--lx-text-3`. Deux ou trois écrans, pas plus.
+- **Onglets de page** (`.page-head`, `.tabs`) : titre de la page, puis ses écrans dans un sélecteur segmenté dont le fond glisse d'un onglet à l'autre, puis à droite les boutons de l'écran. Deux à cinq onglets ; la rangée défile quand la fenêtre est trop étroite.
 - **Barre des launchers** (`.filter-row`) : un Segment d'une seule ligne ; ce qui ne tient pas va dans « + N », le choix en cours reste visible.
 - **Index A à Z** (`.letters`) : colonne de lettres de 11 px à droite de la grille, dans la marge ; lettre sans jeu à `--lx-opacity-disabled`.
 - **Tuile large** (`.owned`, « Pas installés ») : image 460/215 à `--lx-radius-s`, 208 px au moins, logos des launchers sur `--lx-art-badge` en haut à droite, pastille « Installer » (texte `--lx-art-deep` sur `--lx-on-art`) au survol et au focus seulement, titre puis launchers dessous. Toute la tuile est un seul bouton. Sans image, le titre prend sa place.
@@ -290,10 +290,11 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 - Ajout de jeux : une ligne par façon d'ajouter, icône d'accent sur pastille de 40 px, zone de dépôt en pointillés.
 
 ### Barre latérale (signature)
-- Rail fixe : 224 px ouverte, 64 px repliée (Ctrl+B, état retenu dans `ludex.sidebar`). La largeur glisse en 220 ms par-dessus le contenu, la grille passe tout de suite à sa largeur finale ; les libellés s'effacent en 120 ms ; les icônes ne bougent pas (marge `--side-inset` calculée pour centrer l'icône dans le rail).
-- Entrée (`.side__item`) : 40 px, texte discret ; survol surface ; section en cours `--lx-surface-2` et icône en texte d'accent.
-- Repliée : titres de catégorie remplacés par un filet de même hauteur, icônes du pied empilées, info-bulle (`.side-tip`, `--lx-elev-1`) au survol et au focus avec le raccourci (`kbd`).
-- Pied (`.side__foot`) collant en bas, sur `--lx-side`, une seule rangée : Paramètres, puis Mode canapé et Signaler un problème en icônes de 32 px (`.side__extra`). Quand la liste déborde, elle défile dessous.
+- 240 px ouverte, 92 px repliée (Ctrl+B, état retenu dans `ludex.sidebar`). La largeur glisse en 220 ms par-dessus le contenu, la grille passe tout de suite à sa largeur finale. Six entrées au plus, sans groupe à déplier ; le reste est en onglets dans les pages.
+- Entrée (`.side__item`) : 44 px, `--lx-text-2` ; survol surface ; section en cours en 600, icône en texte d'accent, sur un fond `--lx-surface-2` qui glisse d'une entrée à l'autre en 400 ms.
+- Collection : 52 px, mosaïque de quatre jaquettes (36 px), nom et nombre de jeux.
+- Repliée : icône et nom en 11 px dessous, collections en mosaïque seule sous un filet, icônes du pied empilées, info-bulle (`.side-tip`, `--lx-elev-1`) au survol et au focus avec le raccourci (`kbd`).
+- Pied (`.side__foot`) collant en bas, sur `--lx-side`, une seule rangée : profil, puis Stockage et sauvegardes, Mode canapé et Paramètres en icônes de 36 px (`.side__extra`). Quand la liste déborde, elle défile dessous.
 - Fenêtre de moins de 900 px : rail forcé ; Ctrl+B ou le bouton l'ouvre par-dessus le contenu (`.is-float`, `--lx-elev-2`), fermée par Échap, un clic ailleurs, un choix ou la sortie du focus.
 
 ### Paramètres

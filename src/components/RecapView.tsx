@@ -6,7 +6,7 @@ import type { SectionContext } from "../lib/sections";
 import { hasStory, parseDay, periodTitle } from "../lib/story";
 import { Cover } from "./Cover";
 import { ChevronLeftIcon, ChevronRightIcon } from "./Icons";
-import { ScreenTabs } from "./ScreenTabs";
+import { PageTools } from "./PageHead";
 import { EmptyState } from "./States";
 import { RetroView } from "./RetroView";
 import { StoryView } from "./StoryView";
@@ -107,7 +107,7 @@ function Stat({ label, value, note, title }: { label: string; value: string; not
  * Section « Récap » : temps de jeu d'une semaine, d'un mois ou d'une année, calculé côté Rust depuis
  * l'historique des parties mesurées par Ludex. Le front n'envoie que la période et le recul.
  */
-export function RecapView({ games, playing, openGame, screens }: SectionContext) {
+export function RecapView({ games, playing, openGame }: SectionContext) {
   const [period, setPeriod] = useState<RecapPeriod>("week");
   const [back, setBack] = useState(0);
   const [data, setData] = useState<Recap | null>(null);
@@ -146,8 +146,7 @@ export function RecapView({ games, playing, openGame, screens }: SectionContext)
   };
 
   const header = (
-    <div className="bar">
-      <ScreenTabs screens={screens} titleId="recap-title" title={tr.title} />
+    <PageTools>
       <div className="seg" role="group" aria-label={tr.periodGroup}>
         {PERIODS.map((p) => (
           <button key={p} type="button" data-nav aria-pressed={p === period} onClick={() => choose(p)}>
@@ -169,21 +168,21 @@ export function RecapView({ games, playing, openGame, screens }: SectionContext)
         </button>
       )}
       {data && story && (data.period === "year" ? <RetroView back={data.back} year={periodTitle(data)} games={games} onClose={closeStory} /> : <StoryView recap={data} byId={byId} onClose={closeStory} />)}
-    </div>
+    </PageTools>
   );
 
   if (error) {
     return (
-      <section aria-labelledby="recap-title">
+      <section aria-label={tr.title}>
         {header}
         <EmptyState title={tr.unavailable}>{error}</EmptyState>
       </section>
     );
   }
-  if (!data) return <section aria-labelledby="recap-title">{header}</section>;
+  if (!data) return <section aria-label={tr.title}>{header}</section>;
   if (data.historySessions === 0) {
     return (
-      <section aria-labelledby="recap-title">
+      <section aria-label={tr.title}>
         {header}
         <EmptyState title={tr.emptyTitle}>{tr.emptyBody}</EmptyState>
       </section>
@@ -198,7 +197,7 @@ export function RecapView({ games, playing, openGame, screens }: SectionContext)
   const maxTop = Math.max(1, ...r.top.map((g) => g.secs));
 
   return (
-    <section aria-labelledby="recap-title" className="recap">
+    <section aria-label={tr.title} className="recap">
       {header}
       <div className="recap__body">
         <div>

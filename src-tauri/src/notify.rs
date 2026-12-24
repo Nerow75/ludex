@@ -182,8 +182,10 @@ pub enum Target {
     Game { id: String, tab: Option<String> },
     /// Section Stockage.
     Storage,
-    /// Section Souhaits (liste et jeux gratuits d'Epic).
+    /// Écran « Souhaits ».
     Wishlist,
+    /// Écran « Jeux offerts ».
+    Offers,
     /// La fenêtre seulement.
     Window,
 }
@@ -367,7 +369,7 @@ pub fn free_games_note(games: &[crate::epic_free::Offer], until: &str) -> Option
             tr!("À récupérer jusqu'au {until}.", "Claim it until {until}."),
         )
     };
-    Some(Note { kind: Kind::FreeGames, key: format!("freeGames:{}", ids.join(",")), title, body, target: Target::Wishlist })
+    Some(Note { kind: Kind::FreeGames, key: format!("freeGames:{}", ids.join(",")), title, body, target: Target::Offers })
 }
 
 pub fn gifts_note(gifts: &[crate::giveaways::Gift]) -> Option<Note> {
@@ -389,7 +391,7 @@ pub fn gifts_note(gifts: &[crate::giveaways::Gift]) -> Option<Note> {
         };
         (tr!("Offert sur {} : {}", "Free on {}: {}", first.shop.label(), first.title), body)
     };
-    Some(Note { kind: Kind::FreeGames, key: format!("freeGames:{}", ids.join(",")), title, body, target: Target::Wishlist })
+    Some(Note { kind: Kind::FreeGames, key: format!("freeGames:{}", ids.join(",")), title, body, target: Target::Offers })
 }
 
 /// Prix lisible : « 7,99 € » en français (`wishlist::money`), « €7.99 » en anglais (autre monnaie :
@@ -911,6 +913,7 @@ mod tests {
         let t = serde_json::to_string(&Target::Game { id: "steam:1".into(), tab: Some("news".into()) }).unwrap();
         assert_eq!(t, r#"{"target":"game","id":"steam:1","tab":"news"}"#);
         assert_eq!(serde_json::to_string(&Target::Storage).unwrap(), r#"{"target":"storage"}"#);
+        assert_eq!(serde_json::to_string(&Target::Offers).unwrap(), r#"{"target":"offers"}"#);
     }
 
     /// Montre une seule vraie notification d'essai (et déclare `com.ludex.app` dans la clé de

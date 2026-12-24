@@ -1,4 +1,4 @@
-// Textes des jeux gratuits d'Epic (bloc « Gratuits sur Epic » de la section Souhaits) et du toast
+// Textes des jeux gratuits d'Epic (bloc « Gratuits sur Epic » de l'écran « Jeux offerts ») et du toast
 // d'une nouvelle fournée.
 import type { FreeOffer } from "./api";
 import { relativeTime } from "./format";

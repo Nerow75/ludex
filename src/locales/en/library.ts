@@ -19,9 +19,6 @@ export default {
     expandHint: "Expand sidebar (Ctrl+B)",
     collapseHint: "Collapse sidebar (Ctrl+B)",
     groups: {
-      activity: "Activity",
-      memories: "Highlights",
-      tools: "Tools",
       mine: "My collections",
       steam: "Steam collections",
     },
@@ -31,7 +28,6 @@ export default {
     newCollectionPlaceholder: "Collection name",
     couch: "Couch mode",
     couchHint: "Couch mode, for the TV (F11)",
-    report: "Report a problem",
     settings: "Settings",
     settingsHint: "Settings (Ctrl+,)",
   },
@@ -208,8 +204,13 @@ export default {
     checked: (when: string) => `List checked ${when}.`,
     toastOne: (title: string) => `Free on Epic: ${title}`,
     toastMany: (n: number) => `${enNum(n)} free games on Epic`,
-    toastDetail: "Claim them from the Wishlist section.",
+    toastDetail: "Claim them from Discover, Free games.",
     ownedLabel: "already yours",
+  },
+
+  offers: {
+    emptyTitle: "No free game right now",
+    emptyBody: "Free games from Epic and elsewhere show up here as soon as there are some. You can turn this off or back on in Settings.",
   },
 
   giveaways: {

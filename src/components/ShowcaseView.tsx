@@ -64,10 +64,7 @@ export function ShowcaseView({ games, openGame }: SectionContext) {
   const rate = s.total > 0 ? Math.round((s.unlocked / s.total) * 100) : 0;
 
   return (
-    <section className="vitrine" aria-labelledby="vitrine-title" data-nav-2d>
-      <div className="bar">
-        <h2 id="vitrine-title">{text.title}</h2>
-      </div>
+    <section className="vitrine" aria-label={text.title} data-nav-2d>
       <dl className="stats vitrine__stats">
         <div><dt>{text.unlocked}</dt><dd>{formatAchievements(s.unlocked, s.total)}</dd></div>
         <div><dt>{text.progress}</dt><dd>{text.percent(rate)}</dd></div>

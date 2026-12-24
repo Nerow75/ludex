@@ -1,4 +1,4 @@
-// « Signaler un problème » (bas de la barre latérale, haut des Paramètres) : ouvre une issue GitHub
+// « Signaler un problème » (haut des Paramètres) : ouvre une issue GitHub
 // déjà remplie, ou copie un message pour qui n'a pas de compte. Les deux textes viennent de Rust
 // (`problem_report.rs`) : celui de l'issue, publique, est montré en entier avant l'ouverture.
 import { useEffect, useRef, useState } from "react";

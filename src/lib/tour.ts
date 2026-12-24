@@ -17,7 +17,7 @@ export const TOURS: Readonly<Record<string, readonly TourPoint[]>> = {
   "for-you": [
     { id: "home", target: ".tonight" },
     { id: "search", target: ".top .search" },
-    { id: "sidebar", target: ".side" },
+    { id: "menu", target: ".side" },
   ],
   all: [
     { id: "grid", target: ".grid .card, .lrow" },
@@ -30,8 +30,8 @@ export const TOURS: Readonly<Record<string, readonly TourPoint[]>> = {
   ],
   tags: [{ id: "explore", target: ".explore__grid" }],
   progress: [{ id: "progress", target: ".board" }],
-  past: [{ id: "past", target: ".screens" }],
-  figures: [{ id: "figures", target: ".screens" }],
+  history: [{ id: "past", target: ".tabs" }],
+  stats: [{ id: "figures", target: ".tabs" }],
   friends: [{ id: "friends", target: ".empty__acts, .friends__acts" }],
   showcase: [{ id: "showcase", target: ".vitrine__stats" }],
   screenshots: [{ id: "screenshots", target: ".shots-list" }],

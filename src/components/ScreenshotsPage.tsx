@@ -18,6 +18,7 @@ import {
 } from "../lib/screenshots";
 import { ImageIcon, PlayIcon, RefreshIcon } from "./Icons";
 import { ScreenshotViewer, ShotTile } from "./ScreenshotViewer";
+import { PageTools } from "./PageHead";
 
 interface Props {
   /** Clic sur « Voir la fiche » d'un jeu : ouvrir sa fiche (facultatif). */
@@ -151,10 +152,7 @@ export function ScreenshotsPage({ onOpenGame }: Props) {
 
   return (
     <section className="shots-page" aria-label={text.title} aria-busy={loading} data-nav-2d>
-      <div className="bar">
-        <h2>
-          {text.title}{folders && <span><span className="sr-only">, </span>{total}</span>}
-        </h2>
+      <PageTools>
         {showKinds && (
           <div className="seg" role="group" aria-label={text.kindGroup}>
             {SHOT_KINDS.map((k) => (
@@ -176,7 +174,7 @@ export function ScreenshotsPage({ onOpenGame }: Props) {
         <button type="button" className="btn-icon" data-nav aria-label={text.reload} title={text.reload} disabled={loading} onClick={load}>
           <RefreshIcon />
         </button>
-      </div>
+      </PageTools>
 
       {error && <p className="shots-page__error" role="alert">{error}</p>}
 
