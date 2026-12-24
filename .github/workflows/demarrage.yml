@@ -1,0 +1,73 @@
+name: Démarrage
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-zxh0cs]
+    paths: [.github/workflows/demarrage.yml, scripts/impact/demarrage.mjs]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: demarrage-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: windows-latest
+    strategy:
+      matrix:
+        include:
+          - { nom: avant, ref: main }
+          - { nom: apres, ref: "" }
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ matrix.ref }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+          cache: npm
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: "./src-tauri -> target"
+      - run: npm ci
+      - run: npx tauri build --no-bundle
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ludex-${{ matrix.nom }}
+          path: src-tauri/target/release/ludex.exe
+
+  mesure:
+    needs: build
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: actions/download-artifact@v4
+        with:
+          path: essai
+      - name: Bibliothèque d'essai
+        shell: pwsh
+        run: |
+          ./scripts/impact/preparer-ci.ps1 -FauxJeu $env:SystemRoot\System32\where.exe -Version 0.4.0
+          foreach ($i in 1..120) {
+            $dossier = "C:\Jeux\Aventure $i"
+            New-Item -ItemType Directory -Force $dossier | Out-Null
+            Copy-Item $env:SystemRoot\System32\notepad.exe "$dossier\Aventure$i.exe"
+          }
+          $donnees = Join-Path $env:APPDATA 'com.ludex.app'
+          Get-ChildItem $donnees
+          foreach ($exe in 'avant', 'apres') { New-NetFirewallRule -DisplayName "Hors ligne $exe" -Direction Outbound -Action Block -Program (Resolve-Path "essai\ludex-$exe\ludex.exe") | Out-Null }
+      - name: Mesure
+        shell: pwsh
+        run: node scripts/impact/demarrage.mjs 7 "avant=$(Resolve-Path essai\ludex-avant\ludex.exe)" "apres=$(Resolve-Path essai\ludex-apres\ludex.exe)"
+      - name: Journal de Ludex
+        if: always()
+        shell: pwsh
+        run: Get-ChildItem (Join-Path $env:APPDATA 'com.ludex.app') -Filter *.log -Recurse | ForEach-Object { Get-Content $_.FullName -Tail 60 }
