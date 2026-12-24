@@ -4,6 +4,7 @@ import { t } from "./i18n";
 import { titleOrder, type Filter } from "./library";
 import { inCollection } from "./smart";
 import { versionsOf } from "./versions";
+import { DiscoverView } from "../components/DiscoverView";
 import { FriendsView } from "../components/FriendsView";
 import { HistoryList } from "../components/HistoryList";
 import { HomeView } from "../components/HomeView";
@@ -157,6 +158,7 @@ export const SECTIONS: readonly Section[] = [
     get label() { return text().finds; },
     icon: CompassIcon,
     screens: [
+      { id: "discover", get label() { return text().discover; }, render: (ctx) => <DiscoverView {...ctx} /> },
       { id: "wishlist", get label() { return text().wishlist; }, withoutGames: true, render: (ctx) => <WishlistView {...ctx} /> },
       { id: "offers", get label() { return text().offers; }, withoutGames: true, render: (ctx) => <OffersView {...ctx} /> },
     ],

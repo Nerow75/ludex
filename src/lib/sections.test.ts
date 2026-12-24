@@ -66,7 +66,7 @@ describe("écrans réunis dans une section", () => {
   const rien = () => null;
 
   it("les anciens ids mènent toujours à leur écran", () => {
-    for (const [ecran, section] of [["all", "library"], ["favorites", "library"], ["tags", "library"], ["gog", "library"], ["wishlist", "finds"], ["progress", "activity"], ["history", "activity"], ["journal", "activity"], ["stats", "activity"], ["recap", "activity"], ["showcase", "trophies"], ["screenshots", "trophies"], ["saves", "care"], ["storage", "care"]]) {
+    for (const [ecran, section] of [["all", "library"], ["favorites", "library"], ["tags", "library"], ["gog", "library"], ["discover", "finds"], ["wishlist", "finds"], ["progress", "activity"], ["history", "activity"], ["journal", "activity"], ["stats", "activity"], ["recap", "activity"], ["showcase", "trophies"], ["screenshots", "trophies"], ["saves", "care"], ["storage", "care"]]) {
       expect(entryId(SECTIONS, ecran, rien)).toBe(ecran);
       expect(sectionOf(SECTIONS, ecran)!.id).toBe(section);
       expect(screenOf(sectionOf(SECTIONS, ecran)!, ecran)!.id).toBe(ecran);
@@ -161,6 +161,7 @@ describe("en anglais", () => {
     expect(SECTIONS.map((s) => s.label)).toEqual(["Home", "Library", "Discover", "Activity", "Achievements", "Friends", "Storage and saves"]);
     expect(screenOf(section("library"), "favorites")!.empty).toContain("Ctrl+D");
     expect(section("library").screens!.map((s) => s.label)).toEqual(["All games", "Favorites", "Explore", "Not installed"]);
+    expect(section("finds").screens!.map((s) => s.label)).toEqual(["Ideas", "Wishlist", "Free games"]);
     expect(section("activity").screens!.map((s) => s.label)).toEqual(["Progress", "History", "Journal", "Stats", "Recap"]);
   });
   it("textes des collections vides", () => {

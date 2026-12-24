@@ -340,6 +340,10 @@ fn item(store: StoreItem) -> Item {
     }
 }
 
+pub(crate) fn read_item(value: &serde_json::Value) -> Option<Item> {
+    StoreItem::deserialize(value).ok().map(item)
+}
+
 /// Lit la réponse de `GetItems` : données de chaque appid demandé, `None` si la boutique ne le
 /// connaît pas (ou ne l'a pas renvoyé).
 fn parse(body: &str, asked: &[u32]) -> Result<Vec<(u32, Option<Item>)>, String> {
@@ -437,6 +441,24 @@ impl MetaCache {
         let tmp = self.path.with_extension("json.tmp");
         fs::write(&tmp, serde_json::to_vec_pretty(self).map_err(|e| e.to_string())?).map_err(|e| e.to_string())?;
         fs::rename(&tmp, &self.path).map_err(|e| e.to_string())
+    }
+
+    #[cfg(test)]
+    pub(crate) fn sample(apps: &[(u32, &[u32])], names: &[(u32, &str)]) -> MetaCache {
+        let entry = |tags: &[u32]| Entry { checked: now(), item: Some(Item { tags: tags.to_vec(), ..Item::default() }) };
+        MetaCache {
+            apps: apps.iter().map(|&(id, tags)| (id, entry(tags))).collect(),
+            tag_names: names.iter().map(|&(id, name)| (id, name.to_string())).collect(),
+            ..MetaCache::default()
+        }
+    }
+
+    pub(crate) fn tags_of(&self, appid: u32) -> &[u32] {
+        self.apps.get(&appid).and_then(|e| e.item.as_ref()).map_or(&[], |item| &item.tags)
+    }
+
+    pub(crate) fn tag_name(&self, tag: u32) -> Option<String> {
+        self.tag_names.get(&tag).cloned()
     }
 
     pub(crate) fn describe(&self, item: Item) -> Details {

@@ -76,6 +76,7 @@ pub struct SettingsInfo {
     watch_giveaways: bool,
     watch_prices: bool,
     show_keyshops: bool,
+    discover: bool,
 }
 
 fn active_theme(s: &Settings) -> Option<crate::custom_theme::CustomTheme> {
@@ -120,6 +121,7 @@ fn info<R: Runtime>(app: &AppHandle<R>) -> Result<SettingsInfo, String> {
         watch_giveaways: s.watch_giveaways,
         watch_prices: s.watch_prices,
         show_keyshops: s.show_keyshops,
+        discover: s.discover,
     })
 }
 
@@ -294,6 +296,7 @@ pub enum StoreWatch {
     Giveaways,
     Prices,
     Keyshops,
+    Discover,
 }
 
 #[tauri::command]
@@ -302,7 +305,11 @@ pub fn set_store_watch(app: AppHandle, kind: StoreWatch, value: bool) -> Result<
         StoreWatch::Giveaways => s.watch_giveaways = value,
         StoreWatch::Prices => s.watch_prices = value,
         StoreWatch::Keyshops => s.show_keyshops = value,
+        StoreWatch::Discover => s.discover = value,
     });
+    if kind == StoreWatch::Discover && !value {
+        app.state::<crate::discover::State>().forget();
+    }
     if value {
         match kind {
             StoreWatch::Giveaways => {
@@ -310,7 +317,7 @@ pub fn set_store_watch(app: AppHandle, kind: StoreWatch, value: bool) -> Result<
                 crate::giveaways::resolve(app.clone());
             }
             StoreWatch::Prices => crate::wishlist::resolve(app.clone()),
-            StoreWatch::Keyshops => {}
+            StoreWatch::Keyshops | StoreWatch::Discover => {}
         }
     }
     publish(&app)
@@ -490,6 +497,7 @@ mod tests {
             watch_giveaways: true,
             watch_prices: false,
             show_keyshops: true,
+            discover: false,
             editions: None,
         };
         let text = serde_json::to_string(&info).unwrap();

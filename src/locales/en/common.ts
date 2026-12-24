@@ -180,6 +180,7 @@ export default {
     screenshots: "Screenshots",
     saves: "Saves",
     storage: "Storage",
+    discover: "Ideas",
     wishlist: "Wishlist",
     gog: "Not installed",
     favoritesEmpty: "Open a game's details and click the star, or press Ctrl+D when it's selected",

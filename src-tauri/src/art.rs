@@ -184,11 +184,15 @@ fn store_items(agent: &ureq::Agent, appids: &[u32]) -> Result<Vec<serde_json::Va
 }
 
 /// Nom de fichier simple ou « <hash>/<fichier> » : jamais de « .. » ni d'adresse complète.
-fn asset(item: &serde_json::Value, key: &str) -> Option<String> {
+pub(crate) fn asset(item: &serde_json::Value, key: &str) -> Option<String> {
     item["assets"][key]
         .as_str()
-        .filter(|f| !f.is_empty() && !f.contains("..") && f.chars().all(|c| c.is_ascii_alphanumeric() || "/_-.".contains(c)))
+        .filter(|f| safe_asset(f))
         .map(String::from)
+}
+
+pub(crate) fn safe_asset(file: &str) -> bool {
+    !file.is_empty() && !file.contains("..") && file.chars().all(|c| c.is_ascii_alphanumeric() || "/_-.".contains(c))
 }
 
 /// Chemins des images d'une appli (jaquette, image de fond) via l'API publique de la boutique.

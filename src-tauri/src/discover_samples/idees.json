@@ -1,0 +1,761 @@
+{
+ "response": {
+  "metadata": {
+   "total_matching_records": 4367,
+   "start": 0,
+   "count": 40
+  },
+  "store_items": [
+   {
+    "item_type": 0,
+    "id": 1145350,
+    "success": 1,
+    "visible": true,
+    "name": "Hades II",
+    "store_url_path": "app/1145350/Hades_II",
+    "store_url_slug": "Hades_II",
+    "appid": 1145350,
+    "type": 0,
+    "categories": {
+     "supported_player_categoryids": [
+      2
+     ],
+     "feature_categoryids": [
+      22,
+      29,
+      13,
+      23,
+      62
+     ],
+     "controller_categoryids": [
+      28,
+      55,
+      56,
+      57,
+      58
+     ]
+    },
+    "reviews": {
+     "summary_filtered": {
+      "review_count": 117614,
+      "percent_positive": 95,
+      "review_score": 9,
+      "review_score_label": "extrêmement positives"
+     },
+     "summary_language_specific": {
+      "review_count": 4688,
+      "percent_positive": 98,
+      "review_score": 9,
+      "review_score_label": "extrêmement positives"
+     }
+    },
+    "basic_info": {
+     "short_description": "Frayez-vous un chemin vers et au-delà des Enfers et affrontez le Titan du Temps dans ce deuxième volet ensorcelant du dungeon crawler de type rogue-like multiprimé.",
+     "publishers": [
+      {
+       "name": "Supergiant Games",
+       "creator_clan_account_id": 3584665
+      }
+     ],
+     "developers": [
+      {
+       "name": "Supergiant Games",
+       "creator_clan_account_id": 3584665
+      }
+     ],
+     "franchises": [
+      {
+       "name": "Hades"
+      }
+     ],
+     "featured_creator_home_clan_account_ids": [
+      3584665
+     ],
+     "first_franchise_clan_account_id": 3584665
+    },
+    "tags": [
+     {
+      "tagid": 19,
+      "weight": 792
+     },
+     {
+      "tagid": 1716,
+      "weight": 761
+     },
+     {
+      "tagid": 3959,
+      "weight": 723
+     },
+     {
+      "tagid": 1646,
+      "weight": 699
+     },
+     {
+      "tagid": 16094,
+      "weight": 637
+     },
+     {
+      "tagid": 42804,
+      "weight": 629
+     },
+     {
+      "tagid": 7208,
+      "weight": 606
+     },
+     {
+      "tagid": 122,
+      "weight": 569
+     }
+    ],
+    "release": {
+     "steam_release_date": 1758816089,
+     "original_steam_release_date": 1715014173
+    },
+    "best_purchase_option": {
+     "packageid": 390036,
+     "purchase_option_name": "Hades II",
+     "final_price_in_cents": "1739",
+     "original_price_in_cents": "2899",
+     "formatted_final_price": "17,39€",
+     "formatted_original_price": "28,99€",
+     "discount_pct": 40,
+     "active_discounts": [
+      {
+       "discount_amount": "1160",
+       "discount_description": "#discount_desc_preset_special",
+       "discount_end_date": 1799085600
+      }
+     ],
+     "user_can_purchase_as_gift": true,
+     "hide_discount_pct_for_compliance": false,
+     "included_game_count": 1,
+     "lowest_recent_price_in_cents": "1739",
+     "must_purchase_as_set": false,
+     "package_group": "default",
+     "price_cannot_be_displayed_as_discount": false,
+     "formatted_lowest_recent_price": "17,39€"
+    },
+    "assets": {
+     "asset_url_format": "steam/apps/1145350/${FILENAME}?t=1779901265",
+     "header": "91ac334a2c137d08968ccc0bc474a02579602100/header.jpg",
+     "library_hero": "2d2e4115cc8ef9a9f64164714a6f18112dd4831a/library_hero.jpg"
+    }
+   },
+   {
+    "item_type": 0,
+    "id": 250900,
+    "success": 1,
+    "visible": true,
+    "name": "The Binding of Isaac: Rebirth",
+    "store_url_path": "app/250900/The_Binding_of_Isaac_Rebirth",
+    "store_url_slug": "The_Binding_of_Isaac_Rebirth",
+    "appid": 250900,
+    "type": 0,
+    "content_descriptorids": [
+     5
+    ],
+    "categories": {
+     "supported_player_categoryids": [
+      2,
+      1,
+      24
+     ],
+     "feature_categoryids": [
+      22,
+      29,
+      23,
+      43,
+      44,
+      62
+     ],
+     "controller_categoryids": [
+      28
+     ]
+    },
+    "reviews": {
+     "summary_filtered": {
+      "review_count": 434394,
+      "percent_positive": 96,
+      "review_score": 9,
+      "review_score_label": "extrêmement positives"
+     },
+     "summary_language_specific": {
+      "review_count": 10953,
+      "percent_positive": 98,
+      "review_score": 9,
+      "review_score_label": "extrêmement positives"
+     }
+    },
+    "basic_info": {
+     "short_description": "The Binding of Isaac: Rebirth is a randomly generated action RPG shooter with heavy Rogue-like elements. Following Isaac on his journey players will find bizarre treasures that change Isaac’s form giving him super human abilities and enabling him to fight off droves of mysterious creatures, discover secrets and fight his way to safety.",
+     "publishers": [
+      {
+       "name": "Nicalis, Inc.",
+       "creator_clan_account_id": 6877158
+      }
+     ],
+     "developers": [
+      {
+       "name": "Nicalis, Inc.",
+       "creator_clan_account_id": 6877158
+      },
+      {
+       "name": "Edmund McMillen"
+      }
+     ],
+     "franchises": [
+      {
+       "name": "Binding of Isaac"
+      }
+     ],
+     "featured_creator_home_clan_account_ids": [
+      6877158
+     ]
+    },
+    "tags": [
+     {
+      "tagid": 42804,
+      "weight": 1076
+     },
+     {
+      "tagid": 1716,
+      "weight": 977
+     },
+     {
+      "tagid": 492,
+      "weight": 835
+     },
+     {
+      "tagid": 4711,
+      "weight": 802
+     },
+     {
+      "tagid": 4026,
+      "weight": 720
+     },
+     {
+      "tagid": 3964,
+      "weight": 599
+     },
+     {
+      "tagid": 1720,
+      "weight": 514
+     },
+     {
+      "tagid": 1756,
+      "weight": 463
+     }
+    ],
+    "release": {
+     "steam_release_date": 1415124000,
+     "original_release_date": 0
+    },
+    "best_purchase_option": {
+     "packageid": 56355,
+     "purchase_option_name": "The Binding of Isaac: Rebirth",
+     "final_price_in_cents": "494",
+     "original_price_in_cents": "1499",
+     "formatted_final_price": "4,94€",
+     "formatted_original_price": "14,99€",
+     "discount_pct": 67,
+     "active_discounts": [
+      {
+       "discount_amount": "1005",
+       "discount_description": "#discount_desc_preset_special",
+       "discount_end_date": 1799085600
+      }
+     ],
+     "user_can_purchase_as_gift": true,
+     "hide_discount_pct_for_compliance": false,
+     "included_game_count": 1,
+     "lowest_recent_price_in_cents": "494",
+     "must_purchase_as_set": false,
+     "package_group": "default",
+     "price_cannot_be_displayed_as_discount": false,
+     "formatted_lowest_recent_price": "4,94€"
+    },
+    "assets": {
+     "asset_url_format": "steam/apps/250900/${FILENAME}?t=1731977365",
+     "header": "header.jpg",
+     "library_hero": "library_hero.jpg"
+    }
+   },
+   {
+    "item_type": 0,
+    "id": 1145360,
+    "success": 1,
+    "visible": true,
+    "name": "Hades",
+    "store_url_path": "app/1145360/Hades",
+    "store_url_slug": "Hades",
+    "appid": 1145360,
+    "type": 0,
+    "categories": {
+     "supported_player_categoryids": [
+      2
+     ],
+     "feature_categoryids": [
+      22,
+      29,
+      13,
+      23,
+      41,
+      42,
+      43,
+      62
+     ],
+     "controller_categoryids": [
+      28
+     ]
+    },
+    "reviews": {
+     "summary_filtered": {
+      "review_count": 289325,
+      "percent_positive": 97,
+      "review_score": 9,
+      "review_score_label": "extrêmement positives"
+     },
+     "summary_language_specific": {
+      "review_count": 7163,
+      "percent_positive": 98,
+      "review_score": 9,
+      "review_score_label": "extrêmement positives"
+     }
+    },
+    "basic_info": {
+     "short_description": "Défiez le dieu des morts et frayez-vous un chemin hors des Enfers dans ce rogue-like en mode dungeon crawler développé par les créateurs de Bastion, Transistor et Pyre.",
+     "publishers": [
+      {
+       "name": "Supergiant Games",
+       "creator_clan_account_id": 3584665
+      }
+     ],
+     "developers": [
+      {
+       "name": "Supergiant Games",
+       "creator_clan_account_id": 3584665
+      }
+     ],
+     "franchises": [
+      {
+       "name": "Hades"
+      }
+     ],
+     "featured_creator_home_clan_account_ids": [
+      3584665
+     ],
+     "first_franchise_clan_account_id": 3584665
+    },
+    "tags": [
+     {
+      "tagid": 42804,
+      "weight": 1049
+     },
+     {
+      "tagid": 3959,
+      "weight": 766
+     },
+     {
+      "tagid": 1646,
+      "weight": 749
+     },
+     {
+      "tagid": 492,
+      "weight": 733
+     },
+     {
+      "tagid": 16094,
+      "weight": 732
+     },
+     {
+      "tagid": 19,
+      "weight": 636
+     },
+     {
+      "tagid": 1716,
+      "weight": 622
+     },
+     {
+      "tagid": 4182,
+      "weight": 578
+     }
+    ],
+    "release": {
+     "steam_release_date": 1600353507,
+     "original_steam_release_date": 1575997560
+    },
+    "best_purchase_option": {
+     "packageid": 415372,
+     "purchase_option_name": "Hades",
+     "final_price_in_cents": "612",
+     "original_price_in_cents": "2450",
+     "formatted_final_price": "6,12€",
+     "formatted_original_price": "24,50€",
+     "discount_pct": 75,
+     "active_discounts": [
+      {
+       "discount_amount": "1838",
+       "discount_description": "#discount_desc_preset_special",
+       "discount_end_date": 1799085600
+      }
+     ],
+     "user_can_purchase_as_gift": true,
+     "hide_discount_pct_for_compliance": true,
+     "included_game_count": 1,
+     "lowest_recent_price_in_cents": "612",
+     "must_purchase_as_set": false,
+     "package_group": "default",
+     "price_cannot_be_displayed_as_discount": false,
+     "formatted_lowest_recent_price": "6,12€"
+    },
+    "assets": {
+     "asset_url_format": "steam/apps/1145360/${FILENAME}?t=1758127023",
+     "header": "header.jpg",
+     "library_hero": "library_hero.jpg"
+    }
+   },
+   {
+    "item_type": 0,
+    "id": 2605790,
+    "success": 1,
+    "visible": true,
+    "name": "Deep Rock Galactic: Rogue Core",
+    "store_url_path": "app/2605790/Deep_Rock_Galactic_Rogue_Core",
+    "store_url_slug": "Deep_Rock_Galactic_Rogue_Core",
+    "appid": 2605790,
+    "type": 0,
+    "is_early_access": true,
+    "content_descriptorids": [
+     5
+    ],
+    "categories": {
+     "supported_player_categoryids": [
+      2,
+      1,
+      9,
+      38
+     ],
+     "feature_categoryids": [
+      22,
+      13,
+      65,
+      66,
+      67,
+      68,
+      69,
+      74,
+      23,
+      62
+     ],
+     "controller_categoryids": [
+      28,
+      55,
+      56,
+      57,
+      58
+     ]
+    },
+    "reviews": {
+     "summary_filtered": {
+      "review_count": 17096,
+      "percent_positive": 65,
+      "review_score": 5,
+      "review_score_label": "moyennes"
+     },
+     "summary_language_specific": {
+      "review_count": 333,
+      "percent_positive": 79,
+      "review_score": 6,
+      "review_score_label": "plutôt positives"
+     }
+    },
+    "basic_info": {
+     "short_description": "DEEP ROCK GALACTIC: ROGUE CORE est un jeu d'action roguelite de tir à la première personne en coopération pour 1 à 4 joueurs, mettant en scène des nains de science-fiction, des créatures extraterrestres terrifiantes et des cavernes générées de manière procédurale. Rejoignez les Vindicateurs, une unité d'élite naine, et frayez-vous un chemin à travers des installations minières périlleuses infestées d'engeances du Noyau mortelles. Pour Rock and stone !",
+     "publishers": [
+      {
+       "name": "Ghost Ship Publishing",
+       "creator_clan_account_id": 25371855
+      },
+      {
+       "name": "Coffee Stain Publishing",
+       "creator_clan_account_id": 32965813
+      }
+     ],
+     "developers": [
+      {
+       "name": "Ghost Ship Games"
+      }
+     ],
+     "featured_creator_home_clan_account_ids": [
+      25371855
+     ],
+     "first_franchise_clan_account_id": 25371855,
+     "featured_creator_home_apps": [
+      {
+       "appid": 548430
+      },
+      {
+       "appid": 2321470
+      }
+     ],
+     "featured_creator_home_sort": 1,
+     "featured_creator_home_first_app_reason": 5
+    },
+    "tags": [
+     {
+      "tagid": 1663,
+      "weight": 630
+     },
+     {
+      "tagid": 1685,
+      "weight": 627
+     },
+     {
+      "tagid": 4535,
+      "weight": 624
+     },
+     {
+      "tagid": 6730,
+      "weight": 599
+     },
+     {
+      "tagid": 3959,
+      "weight": 543
+     },
+     {
+      "tagid": 42804,
+      "weight": 539
+     },
+     {
+      "tagid": 1774,
+      "weight": 502
+     },
+     {
+      "tagid": 1734,
+      "weight": 495
+     }
+    ],
+    "release": {
+     "steam_release_date": 1779292819,
+     "is_early_access": true
+    },
+    "best_purchase_option": {
+     "packageid": 935035,
+     "purchase_option_name": "Deep Rock Galactic: Rogue Core",
+     "final_price_in_cents": "1499",
+     "original_price_in_cents": "2999",
+     "formatted_final_price": "14,99€",
+     "formatted_original_price": "29,99€",
+     "discount_pct": 50,
+     "active_discounts": [
+      {
+       "discount_amount": "1500",
+       "discount_description": "#discount_desc_preset_special",
+       "discount_end_date": 1799085600
+      }
+     ],
+     "user_can_purchase_as_gift": true,
+     "hide_discount_pct_for_compliance": true,
+     "included_game_count": 1,
+     "lowest_recent_price_in_cents": "1499",
+     "must_purchase_as_set": false,
+     "package_group": "default",
+     "price_cannot_be_displayed_as_discount": false,
+     "formatted_lowest_recent_price": "14,99€"
+    },
+    "assets": {
+     "asset_url_format": "steam/apps/2605790/${FILENAME}?t=1796815812",
+     "header": "1498eb566e5126a35617f8fd492774897d9b4345/header_alt_assets_2.jpg",
+     "library_hero": "3eee8a6ee8f3e3eeaeb140113b1d986db587ba95/library_hero.jpg"
+    }
+   },
+   {
+    "item_type": 0,
+    "id": 1407200,
+    "success": 1,
+    "visible": true,
+    "name": "World of Tanks",
+    "store_url_path": "app/1407200/World_of_Tanks",
+    "store_url_slug": "World_of_Tanks",
+    "appid": 1407200,
+    "type": 0,
+    "is_free": true,
+    "categories": {
+     "supported_player_categoryids": [
+      1,
+      20,
+      49,
+      36
+     ],
+     "feature_categoryids": [
+      22,
+      29,
+      35,
+      66,
+      68,
+      69,
+      70,
+      74,
+      62
+     ]
+    },
+    "reviews": {
+     "summary_filtered": {
+      "review_count": 103712,
+      "percent_positive": 79,
+      "review_score": 6,
+      "review_score_label": "plutôt positives"
+     },
+     "summary_language_specific": {
+      "review_count": 2168,
+      "percent_positive": 79,
+      "review_score": 6,
+      "review_score_label": "plutôt positives"
+     },
+     "counts_all_purchases": true
+    },
+    "basic_info": {
+     "short_description": "World of Tanks est un jeu d'action tactique avec un gameplay très différent selon le type et le rôle du véhicule. Outre le mode JcJ standard, il y a des modes compétitifs et entre clans, des évènements spéciaux JcE et JcJcE, etc. Que ce soit pour dominer ou apprécier votre sortie, vous serez ravi.",
+     "publishers": [
+      {
+       "name": "Wargaming Group Limited",
+       "creator_clan_account_id": 32977250
+      }
+     ],
+     "developers": [
+      {
+       "name": "Wargaming Group Limited",
+       "creator_clan_account_id": 32977250
+      }
+     ],
+     "franchises": [
+      {
+       "name": "World of Tanks",
+       "creator_clan_account_id": 46016445
+      }
+     ],
+     "featured_creator_home_clan_account_ids": [
+      32977250
+     ],
+     "first_franchise_clan_account_id": 46016445
+    },
+    "tags": [
+     {
+      "tagid": 13276,
+      "weight": 703
+     },
+     {
+      "tagid": 11104,
+      "weight": 554
+     },
+     {
+      "tagid": 1775,
+      "weight": 554
+     },
+     {
+      "tagid": 3859,
+      "weight": 554
+     },
+     {
+      "tagid": 1708,
+      "weight": 554
+     },
+     {
+      "tagid": 113,
+      "weight": 553
+     },
+     {
+      "tagid": 4168,
+      "weight": 553
+     },
+     {
+      "tagid": 1678,
+      "weight": 553
+     }
+    ],
+    "release": {
+     "steam_release_date": 1619668800
+    },
+    "assets": {
+     "asset_url_format": "steam/apps/1407200/${FILENAME}?t=1797596666",
+     "header": "d5229c10d2982f9f43471eb6184a2f89da960169/header_alt_assets_29.jpg",
+     "library_hero": "1063fe1a216a32bb115692ea34171ea6ff747932/library_hero.jpg"
+    }
+   },
+   {
+    "item_type": 0,
+    "id": 999000,
+    "success": 1,
+    "visible": true,
+    "name": "Jeu réservé aux adultes",
+    "appid": 999000,
+    "type": 0,
+    "is_free": true,
+    "content_descriptorids": [
+     1,
+     3,
+     4,
+     5
+    ],
+    "categories": {
+     "supported_player_categoryids": [
+      2
+     ],
+     "feature_categoryids": [
+      22,
+      35,
+      68,
+      74,
+      62
+     ]
+    },
+    "reviews": {
+     "summary_filtered": {
+      "review_count": 5000,
+      "percent_positive": 95
+     }
+    },
+    "basic_info": {
+     "short_description": "Exemple."
+    },
+    "tags": [
+     {
+      "tagid": 12095,
+      "weight": 1801
+     },
+     {
+      "tagid": 6650,
+      "weight": 1238
+     },
+     {
+      "tagid": 9130,
+      "weight": 1194
+     },
+     {
+      "tagid": 7926,
+      "weight": 973
+     },
+     {
+      "tagid": 113,
+      "weight": 815
+     },
+     {
+      "tagid": 615955,
+      "weight": 436
+     },
+     {
+      "tagid": 597,
+      "weight": 429
+     },
+     {
+      "tagid": 1684,
+      "weight": 328
+     }
+    ],
+    "release": {
+     "steam_release_date": 1790346015
+    }
+   }
+  ]
+ }
+}

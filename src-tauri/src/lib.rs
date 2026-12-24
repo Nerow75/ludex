@@ -21,6 +21,7 @@ mod deeplink;
 mod diagnostic;
 mod epic_free;
 mod ggdeals;
+mod discover;
 mod giveaways;
 mod discord;
 mod drives;
@@ -3146,6 +3147,7 @@ pub fn run() {
             app.manage(epic_free::State::load(&dir));
             epic_free::start(app.handle().clone());
             app.manage(giveaways::State::load(&dir));
+            app.manage(discover::State::load(&dir));
             app.manage(player_card::State::load(&dir));
             app.manage(community::State::load(&dir));
             app.manage(AppState {
@@ -3390,6 +3392,10 @@ pub fn run() {
             epic_free::open_epic_free,
             giveaways::giveaways,
             giveaways::open_giveaway,
+            discover::discover_plan,
+            discover::discover,
+            discover::discover_skip,
+            discover::discover_skip_none,
             wishlist::wishlist_compare,
             ggdeals::ggdeals_key,
             ggdeals::ggdeals_key_save,

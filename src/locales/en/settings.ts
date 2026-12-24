@@ -234,6 +234,8 @@ export default {
     pricesHelp: "Steam prices are read once a day, with an alert when a game goes on sale or becomes free.",
     keyshops: "Show key resellers too",
     keyshopsHelp: "Instant Gaming, Eneba, Kinguin… Not all their keys come from the publisher. Shown apart from official stores.",
+    discover: "Suggest games to discover",
+    discoverHelp: "Discover page: Steam gets the genres you like, never your games. Read once a day at most, only when you open the page.",
     ggdeals: {
       on: "GG.deals is on with your key: prices show under each wishlist game and each game you search.",
       off: "GG.deals compares prices from other stores, with a free key in your name.",
@@ -448,7 +450,7 @@ export default {
       updates: { name: "Ludex updates (github.com, and api.github.com for beta versions)", sent: "Nothing: reads the latest published version, then downloads the installer." },
       steam: {
         name: "Steam public store and API",
-        sent: "Steam numbers of games (appids) and mods, titles of games that need artwork, text searched in the wishlist. Achievement lists only need the game's number and the language.",
+        sent: "Steam numbers of games (appids) and mods, titles of games that need artwork, text searched in the wishlist, genres you like if you turn on Discover. Achievement lists only need the game's number and the language.",
       },
       store: { name: "Microsoft Store catalog", sent: "Titles of games that aren't on Steam, to find a cover." },
       hltb: { name: "HowLongToBeat", sent: "Game titles, for the time to beat." },

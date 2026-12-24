@@ -264,6 +264,7 @@ function useShelfMoves(count: number) {
 interface ShelfProps {
   title: string;
   count: number;
+  lead?: ReactNode;
   note?: string;
   /** Titre cliquable (ambiance : ses jeux dans « Tous les jeux »). */
   onTitle?: () => void;
@@ -272,11 +273,11 @@ interface ShelfProps {
 }
 
 /** Rangée horizontale de jaquettes, avec son titre. */
-function Shelf({ title, count, note, onTitle, titleHint, children }: ShelfProps) {
+export function Shelf({ title, count, lead, note, onTitle, titleHint, children }: ShelfProps) {
   const { ref, edges, move } = useShelfMoves(Children.count(children));
   const head = (
     <>
-      {title}<em><span className="sr-only">, </span>{count}</em>
+      {lead}{title}<em><span className="sr-only">, </span>{count}</em>
       {onTitle && <ChevronRightIcon />}
     </>
   );

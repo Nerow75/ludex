@@ -15,8 +15,8 @@
 //! - Promo nouvelle : remise qui apparaît, ou prix encore plus bas qu'à la dernière alerte. Une
 //!   promo déjà là à l'ajout n'est jamais signalée (l'utilisateur la voit).
 //!
-//! Images : `header.jpg` du CDN de Steam, adresse reconstruite depuis l'appid seul (elle répond
-//! aussi pour les jeux récents aux images hachées) ; aucune adresse venue du réseau n'est gardée.
+//! Images : CDN de Steam, adresse reconstruite depuis l'appid et le nom de fichier vérifié que
+//! donne l'API ; aucune adresse venue du réseau n'est gardée.
 
 use crate::library::Game;
 use crate::{AppState, diagnostic, lock};
@@ -103,7 +103,7 @@ impl Price {
         Some(Price { currency: currency.to_string(), initial, now, discount, until: None })
     }
 
-    fn read(item: &serde_json::Value) -> Option<Price> {
+    pub(crate) fn read(item: &serde_json::Value) -> Option<Price> {
         let option = item.get("best_purchase_option")?;
         let cents = |key: &str| {
             let value = option.get(key)?;
@@ -116,7 +116,7 @@ impl Price {
         Some(Price { until, ..price })
     }
 
-    fn at(&self, now: u64) -> Price {
+    pub(crate) fn at(&self, now: u64) -> Price {
         if self.until.is_some_and(|end| end <= now) {
             return Price { currency: self.currency.clone(), initial: self.initial, now: self.initial, discount: 0, until: None };
         }
@@ -185,6 +185,10 @@ pub fn image_url(appid: u32) -> String {
     format!("{IMAGES}/{appid}/header.jpg")
 }
 
+pub fn picture_url(appid: u32, file: Option<&str>) -> String {
+    file.filter(|f| crate::art::safe_asset(f)).map_or_else(|| image_url(appid), |file| format!("{IMAGES}/{appid}/{file}"))
+}
+
 /// Texte de recherche : `MAX_QUERY` caractères, sur une ligne. Erreur : rien à chercher.
 pub fn clean_query(raw: &str) -> Result<String, String> {
     crate::collections::check_input(raw)?;
@@ -200,6 +204,7 @@ pub struct Hit {
     pub appid: u32,
     pub title: String,
     pub price: Option<Price>,
+    pub image: Option<String>,
 }
 
 /// Réponse de la boutique illisible (forme inattendue).
@@ -236,7 +241,7 @@ pub fn parse_search(body: &str) -> Result<Vec<Hit>, String> {
             continue;
         }
         let Some(title) = item.get("name").and_then(|n| n.as_str()).and_then(clean_title) else { continue };
-        hits.push(Hit { appid, title, price: Price::read(item) });
+        hits.push(Hit { appid, title, price: Price::read(item), image: crate::art::asset(item, "header") });
         if hits.len() >= MAX_RESULTS {
             break;
         }
@@ -262,7 +267,7 @@ pub fn search(agent: &ureq::Agent, query: &str) -> Result<Vec<Hit>, String> {
         "max_results": MAX_RESULTS * 2,
         "use_spellcheck": true,
         "context": context(),
-        "data_request": { "include_basic_info": false },
+        "data_request": { "include_basic_info": false, "include_assets": true },
     });
     parse_search(&get(agent.get(SEARCH).query("input_json", &input.to_string()))?)
 }
@@ -301,11 +306,19 @@ pub fn parse_prices(body: &str, asked: &[u32]) -> Result<BTreeMap<u32, Offer>, S
     Ok(out)
 }
 
+type Priced = (BTreeMap<u32, Offer>, BTreeMap<u32, String>);
+
 /// Prix d'un lot d'appids (`BATCH` au plus).
-pub fn fetch_prices(agent: &ureq::Agent, appids: &[u32]) -> Result<BTreeMap<u32, Offer>, String> {
+pub fn fetch_prices(agent: &ureq::Agent, appids: &[u32]) -> Result<Priced, String> {
     let ids: Vec<serde_json::Value> = appids.iter().map(|id| serde_json::json!({ "appid": id })).collect();
-    let input = serde_json::json!({ "ids": ids, "context": context(), "data_request": { "include_basic_info": false } });
-    parse_prices(&get(agent.get(ITEMS).query("input_json", &input.to_string()))?, appids)
+    let input = serde_json::json!({ "ids": ids, "context": context(), "data_request": { "include_basic_info": false, "include_assets": true } });
+    let body = get(agent.get(ITEMS).query("input_json", &input.to_string()))?;
+    Ok((parse_prices(&body, appids)?, parse_images(&body, appids)?))
+}
+
+fn parse_images(body: &str, asked: &[u32]) -> Result<BTreeMap<u32, String>, String> {
+    let response = response(body)?;
+    Ok(items(&response).filter(|(appid, _)| asked.contains(appid)).filter_map(|(appid, item)| Some((appid, crate::art::asset(item, "header")?))).collect())
 }
 
 // ------------------------------------------------------------------------------------------------
@@ -324,6 +337,8 @@ struct Entry {
     /// Prix payé de la dernière promo signalée (ou déjà là à l'ajout) ; `None` hors promo.
     #[serde(default, skip_serializing_if = "Option::is_none")]
     alerted: Option<u32>,
+    #[serde(default, skip_serializing_if = "Option::is_none", deserialize_with = "crate::store::or_default")]
+    image: Option<String>,
 }
 
 /// Promo à signaler.
@@ -420,6 +435,12 @@ impl WishCache {
         fresh
     }
 
+    pub fn picture(&mut self, appid: u32, image: Option<String>) {
+        if image.is_some() {
+            self.items.entry(appid).or_default().image = image;
+        }
+    }
+
     /// Oublie les jeux qui ne sont plus dans la liste.
     pub fn retain(&mut self, list: &[Wish]) {
         self.items.retain(|appid, _| list.iter().any(|w| w.appid == *appid));
@@ -490,7 +511,7 @@ pub fn view(list: &[Wish], cache: &WishCache, games: &[Game]) -> Wishlist {
                 offer,
                 lowest,
                 checked: entry.map(|e| e.checked).filter(|&c| c > 0),
-                image_url: image_url(w.appid),
+                image_url: picture_url(w.appid, entry.and_then(|e| e.image.as_deref())),
                 owned: owned(games, w.appid),
                 deal: None,
             }
@@ -522,7 +543,7 @@ pub fn hit_views(hits: &[Hit], list: &[Wish], games: &[Game]) -> Vec<HitView> {
             appid: h.appid,
             title: h.title.clone(),
             price: h.price.clone(),
-            image_url: image_url(h.appid),
+            image_url: picture_url(h.appid, h.image.as_deref()),
             owned: owned(games, h.appid),
             wished: list.iter().any(|w| w.appid == h.appid),
         })
@@ -534,6 +555,7 @@ pub fn hit_views(hits: &[Hit], list: &[Wish], games: &[Game]) -> Vec<HitView> {
 #[derive(Debug, Default)]
 pub struct Picks {
     hits: Vec<Hit>,
+    offers: Vec<Hit>,
     removed: Vec<Wish>,
 }
 
@@ -544,7 +566,11 @@ impl Picks {
 
     /// Appid connu de la dernière recherche ou de la liste : sa page peut s'ouvrir.
     pub fn knows(&self, appid: u32) -> bool {
-        self.hits.iter().any(|h| h.appid == appid)
+        self.hits.iter().chain(&self.offers).any(|h| h.appid == appid)
+    }
+
+    fn image(&self, appid: u32) -> Option<String> {
+        self.hits.iter().chain(&self.offers).find(|h| h.appid == appid)?.image.clone()
     }
 
     /// Ajoute un jeu de la dernière recherche, ou remet un jeu retiré (même date d'ajout). Renvoie
@@ -560,7 +586,7 @@ impl Picks {
             list.push(self.removed.remove(i));
             return Ok(None);
         }
-        let hit = self.hits.iter().find(|h| h.appid == appid).ok_or_else(|| tr!("Jeu introuvable : relance la recherche.", "Game not found: search again."))?;
+        let hit = self.hits.iter().chain(&self.offers).find(|h| h.appid == appid).ok_or_else(|| tr!("Jeu introuvable : relance la recherche.", "Game not found: search again."))?;
         list.push(Wish { appid, title: hit.title.clone(), added: at, price: hit.price.clone() });
         Ok(Some(match &hit.price {
             Some(price) => Offer::Price { price: price.clone() },
@@ -620,6 +646,15 @@ pub struct State {
 impl State {
     pub fn load(dir: &Path) -> State {
         State { cache: Mutex::new(WishCache::load(dir)), ..State::default() }
+    }
+
+    pub fn offer(&self, offers: Vec<Hit>) -> Result<(), String> {
+        lock(&self.picks)?.offers = offers;
+        Ok(())
+    }
+
+    pub fn offers(&self, appid: u32) -> Result<bool, String> {
+        Ok(lock(&self.picks)?.offers.iter().any(|h| h.appid == appid))
     }
 }
 
@@ -699,11 +734,13 @@ pub async fn wishlist_search(app: AppHandle, text: String) -> Result<Vec<HitView
 /// Ajoute un jeu de la dernière recherche (ou remet un jeu retiré : « Annuler »).
 #[tauri::command]
 pub fn wishlist_add(app: AppHandle, state: tauri::State<'_, AppState>, appid: u32) -> Result<Wishlist, String> {
+    let image = lock(&state.wishlist.picks)?.image(appid);
     let offer = store_list(&state, |list, picks| picks.add(list, appid, now()))?;
     // Prix de la recherche noté tout de suite ; une promo déjà là n'est jamais signalée.
     if let Some(offer) = offer {
         let mut cache = lock(&state.wishlist.cache)?;
         cache.record(appid, offer, now(), false);
+        cache.picture(appid, image);
         if let Err(e) = cache.save() {
             log::warn!("Cache de la liste de souhaits non enregistré : {e}");
         }
@@ -793,9 +830,12 @@ fn sweep(app: &AppHandle, state: &AppState) {
         }
         let appids: Vec<u32> = chunk.iter().map(|w| w.appid).collect();
         match fetch_prices(&agent, &appids) {
-            Ok(offers) => {
+            Ok((offers, images)) => {
                 diagnostic::ok(diagnostic::Service::Wishlist);
                 let Ok(mut cache) = lock(&state.wishlist.cache) else { return };
+                for (appid, image) in images {
+                    cache.picture(appid, Some(image));
+                }
                 for (appid, offer) in offers {
                     if let Some(price) = cache.record(appid, offer, now(), true)
                         && let Some(w) = chunk.iter().find(|w| w.appid == appid)
@@ -887,6 +927,20 @@ mod tests {
         assert_eq!(offers[&222621], Offer::Price { price: until(SOLDES, price("EUR", 699, 0, 100)) }, "offert à garder");
         assert!(!offers.contains_key(&42));
         assert_eq!(parse_prices(PRICES, &[730]).unwrap().len(), 1);
+    }
+
+    #[test]
+    fn image_au_chemin_donne_par_steam() {
+        let body = r#"{"response":{"store_items":[{"id":5,"assets":{"header":"ab12/header.jpg"}},{"id":6,"assets":{"header":"../../x.jpg"}},{"id":7,"assets":{"header":"header.jpg"}}]}}"#;
+        let images = parse_images(body, &[5, 6]).unwrap();
+        assert_eq!(images, BTreeMap::from([(5, "ab12/header.jpg".to_string())]));
+        let mut cache = WishCache::default();
+        cache.picture(5, images.get(&5).cloned());
+        cache.picture(5, None);
+        let shown = view(&[wish(5, "Récent", 1), wish(8, "Ancien", 2)], &cache, &[]);
+        let urls: Vec<&str> = shown.items.iter().map(|i| i.image_url.as_str()).collect();
+        assert!(urls.contains(&format!("{IMAGES}/5/ab12/header.jpg").as_str()) && urls.contains(&format!("{IMAGES}/8/header.jpg").as_str()));
+        assert_eq!(picture_url(5, Some("https://ailleurs.example/x.jpg")), image_url(5));
     }
 
     #[test]
@@ -1073,7 +1127,7 @@ mod tests {
         assert_eq!(v.items[0].lowest, None);
         assert_eq!(v.items[3].offer, "unknown");
         assert_eq!(v.items[0].image_url, "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3/header.jpg");
-        let hits = hit_views(&[Hit { appid: 3, title: "En promo".into(), price: None }], &list, &games);
+        let hits = hit_views(&[Hit { appid: 3, title: "En promo".into(), price: None, image: Some("ab12/header.jpg".into()) }], &list, &games);
         assert!(hits[0].wished && hits[0].owned.is_none());
     }
 
@@ -1118,7 +1172,7 @@ mod tests {
                 std::thread::sleep(BATCH_GAP);
             }
             let t = std::time::Instant::now();
-            let offers = fetch_prices(&agent, chunk).unwrap();
+            let (offers, _) = fetch_prices(&agent, chunk).unwrap();
             println!("Lot de {} appids : {} réponses en {:?}", chunk.len(), offers.len(), t.elapsed());
             for (appid, offer) in offers {
                 let sale = cache.record(appid, offer.clone(), now(), true);

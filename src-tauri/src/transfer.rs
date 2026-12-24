@@ -496,6 +496,7 @@ fn sanitize(mut data: UserData) -> UserData {
         .filter(|(_, pref)| !pref.is_empty())
         .collect();
     data.wishlist = crate::wishlist::clean(std::mem::take(&mut data.wishlist));
+    data.not_for_me = crate::discover::clean_skipped(std::mem::take(&mut data.not_for_me));
     let mut ids: BTreeSet<String> = BTreeSet::new();
     data.manual = std::mem::take(&mut data.manual)
         .into_iter()
@@ -594,6 +595,7 @@ pub fn combine(current: &UserData, incoming: UserData, mode: Mode, seed: u64) ->
             // Dossiers de ROMs : chemins de ce PC. Le choix d'émulateur par console suit l'archive.
             out.settings.emulation.rom_dirs = here.emulation.rom_dirs.clone();
             out.settings.game_dirs = here.game_dirs.clone();
+            out.settings.discover = here.discover;
             out
         }
         Mode::Merge => {
@@ -649,6 +651,7 @@ pub fn combine(current: &UserData, incoming: UserData, mode: Mode, seed: u64) ->
                 add_collection(&mut out.collections, c, seed);
             }
             crate::wishlist::merge(&mut out.wishlist, incoming.wishlist);
+            out.not_for_me = crate::discover::clean_skipped(incoming.not_for_me.into_iter().chain(out.not_for_me));
             crate::custom_theme::merge(&mut out.settings.custom_themes, incoming.settings.custom_themes);
             out
         }

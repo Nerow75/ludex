@@ -1255,8 +1255,9 @@ export interface SettingsInfo {
   watchGiveaways: boolean;
   watchPrices: boolean;
   showKeyshops: boolean;
+  discover: boolean;
 }
-export type StoreWatch = "giveaways" | "prices" | "keyshops";
+export type StoreWatch = "giveaways" | "prices" | "keyshops" | "discover";
 export const setStoreWatch = (kind: StoreWatch, value: boolean) => invoke<SettingsInfo>("set_store_watch", { kind, value });
 /** Fond du mode canapé : image fixe (par défaut), dérive lente, particules, dégradé qui respire. */
 export type CouchBackdrop = "still" | "drift" | "particles" | "breathe";
@@ -1341,7 +1342,7 @@ export interface DiagSource {
   /** Applis masquées d'office. */
   tools: string[];
 }
-export type DiagServiceId = "images" | "art" | "details" | "hltb" | "saves" | "requirements" | "news" | "workshop" | "wishlist" | "gog" | "epicfree" | "epic" | "steam" | "retroart" | "giveaways" | "ggdeals";
+export type DiagServiceId = "images" | "art" | "details" | "hltb" | "saves" | "requirements" | "news" | "workshop" | "wishlist" | "gog" | "epicfree" | "epic" | "steam" | "retroart" | "giveaways" | "ggdeals" | "discover";
 export interface DiagService {
   id: DiagServiceId;
   label: string;
@@ -1647,6 +1648,30 @@ export const wishlistRemove = (appid: number) => invoke<Wishlist>("wishlist_remo
 /** Page du jeu dans Steam (`steam://store/<appid>` reconstruit côté Rust). */
 export const openStorePage = (appid: number) => invoke<void>("open_store_page", { appid });
 export const openWikiPage = (id: string) => invoke<void>("open_wiki_page", { id });
+export interface DiscoverFind {
+  appid: number;
+  title: string;
+  details: GameDetails;
+  reviews: { count: number; positive: number };
+  price: WishPrice | null;
+  imageUrl: string;
+  heroUrl: string | null;
+  wished: boolean;
+}
+export interface Discover {
+  finds: DiscoverFind[];
+  checked: number | null;
+  partial: boolean;
+  skipped: number;
+}
+export interface DiscoverPlan {
+  on: boolean;
+  searches: { id: string; tags: string[] }[];
+}
+export const discoverPlan = (likes: string[]) => invoke<DiscoverPlan>("discover_plan", { likes });
+export const discover = (likes: string[]) => invoke<Discover>("discover", { likes });
+export const discoverSkip = (appid: number, value: boolean) => invoke<number>("discover_skip", { appid, value });
+export const discoverSkipNone = () => invoke<void>("discover_skip_none");
 export const onWishlistChanged = (handler: (list: Wishlist) => void): Promise<UnlistenFn> =>
   listen<Wishlist>("wishlist-changed", (e) => handler(e.payload));
 export const onWishlistSale = (handler: (sales: WishSale[]) => void): Promise<UnlistenFn> =>

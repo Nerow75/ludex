@@ -195,6 +195,7 @@ export default {
     screenshots: "Captures",
     saves: "Sauvegardes",
     storage: "Stockage",
+    discover: "Idées",
     wishlist: "Souhaits",
     gog: "Pas installés",
     favoritesEmpty: "Ouvre la fiche d'un jeu et clique l'étoile, ou appuie sur Ctrl+D quand il est sélectionné",

@@ -59,6 +59,8 @@ pub struct UserData {
     /// Liste de souhaits (`wishlist.rs`) : jeux de la boutique Steam suivis, dans l'ordre d'ajout.
     #[serde(deserialize_with = "crate::wishlist::read_list")]
     pub wishlist: Vec<crate::wishlist::Wish>,
+    #[serde(deserialize_with = "crate::discover::read_skipped", skip_serializing_if = "Vec::is_empty")]
+    pub not_for_me: Vec<u32>,
     /// Jeux « Autres » déplacés par Ludex (`game_move.rs`) : id tiré du nouveau dossier → id
     /// d'origine, que le jeu garde (temps, collections, sauvegardes… restent attachés).
     pub moved_ids: BTreeMap<String, String>,
@@ -256,6 +258,8 @@ pub struct Settings {
     pub watch_prices: bool,
     #[serde(deserialize_with = "or_on")]
     pub show_keyshops: bool,
+    #[serde(deserialize_with = "or_default")]
+    pub discover: bool,
 }
 
 #[derive(Debug, Clone, Copy, Default, PartialEq, Eq, Serialize, Deserialize)]
@@ -359,6 +363,7 @@ impl Default for Settings {
             watch_giveaways: true,
             watch_prices: true,
             show_keyshops: true,
+            discover: false,
         }
     }
 }
@@ -455,6 +460,7 @@ impl UserData {
             && self.reviews.is_empty()
             && self.collections.is_empty()
             && self.wishlist.is_empty()
+            && self.not_for_me.is_empty()
             && self.moved_ids.is_empty()
             && self.versions.is_empty()
             && self.launch_args.is_empty()

@@ -70,7 +70,7 @@ Chaque fichier garde les règles et les choix de son domaine. Un renvoi « voir 
 | touches aux émulateurs, aux ROMs, à leurs jaquettes ou à leurs fiches | `docs/claude/emulation.md` |
 | touches au temps de jeu, à l'historique des sessions, au relevé de performances ou aux images par seconde | `docs/claude/temps-de-jeu.md` |
 | touches aux jaquettes, images perso, SteamGridDB, captures d'écran, fiches, ambiances, durées de vie, configuration requise ou corrections par jeu | `docs/claude/images-et-fiches.md` |
-| touches aux actualités, aux mods Workshop, à la liste de souhaits, aux prix comparés ou aux jeux offerts | `docs/claude/boutiques.md` |
+| touches aux actualités, aux mods Workshop, à la page Découvrir, à la liste de souhaits, aux prix comparés ou aux jeux offerts | `docs/claude/boutiques.md` |
 | touches aux comptes GOG, Epic ou Steam, aux listes locales d'Ubisoft, Amazon Games ou itch.io, ou à la section « Pas installés » | `docs/claude/comptes.md` |
 | touches aux succès (Steam, GOG), aux guides pour platiner ou à la vitrine | `docs/claude/succes.md` |
 | touches à la copie ou à la restauration des sauvegardes de jeux, émulateurs compris | `docs/claude/sauvegardes.md` |

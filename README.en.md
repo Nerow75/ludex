@@ -64,6 +64,7 @@ Ludex brings the games installed on your Windows PC into a single library, whate
 - Quick search from anywhere (Alt+Space by default), tray icon, Jump List and desktop shortcuts.
 - Storage: space used by games on each drive and games to uninstall.
 - Steam wishlist with sale alerts and end dates, without an account; with your free GG.deals key, the best price among the other official stores and, shown apart, among key resellers, for your wishlist and for any game you search.
+- Discover: games you don't own, picked for your taste, with the reason ("Because you like Hades"), reviews, price and one-click wishlisting. Nothing is asked of Steam until you agree.
 - Paid games given away right now on Steam, GOG, Ubisoft, EA, Battle.net and itch.io, with no affiliate link added.
 - "Friends": compare your library with a friend through a file you send each other (games in common, playtime, achievements), without an account or a server, or create an optional profile, by invitation, to meet online and share your guides.
 - This week's free games on the Epic Games Store (current and upcoming), with a notification for each new batch; Ludex never claims the game for you.
@@ -153,7 +154,7 @@ Ludex sends no telemetry and only creates an online profile if you ask for one. 
 | `raw.githubusercontent.com` | Genre, year and studio of emulated games ([libretro-database](https://github.com/libretro/libretro-database)) | Console name |
 | `www.wikidata.org`, `fr.wikipedia.org`, `en.wikipedia.org` | Description of emulated games | Titles and consoles of those games |
 | `store.steampowered.com` | Covers, system requirements | Titles of games that need artwork, Steam numbers (appids) |
-| `api.steampowered.com` | Game details, suggested images, tags, news, achievement lists and rarity, mods, wishlist and its prices, games given away on Steam | Steam numbers of games and mods, title or searched text, language and country |
+| `api.steampowered.com` | Game details, suggested images, tags, news, achievement lists and rarity, mods, wishlist and its prices, games given away on Steam, Discover ideas (after you agree) | Steam numbers of games and mods, title or searched text, language and country; for Discover, the genres you like |
 | `displaycatalog.mp.microsoft.com` | Covers of games not on Steam | Titles of those games |
 | `howlongtobeat.com` | Time to beat | Game titles |
 | `store-site-backend-static.ak.epicgames.com` | Epic free games | Language and country only |

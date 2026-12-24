@@ -64,6 +64,7 @@ Ludex réunit dans une seule bibliothèque les jeux installés sur ton PC Window
 - Recherche rapide de n'importe où (Alt+Espace par défaut), zone de notification, Jump List et raccourcis sur le Bureau.
 - Stockage : place des jeux par disque et jeux à désinstaller.
 - Liste de souhaits Steam avec alertes de promo et date de fin, sans compte ; avec ta clé gratuite GG.deals, le meilleur prix des autres boutiques officielles et, à part, celui des revendeurs de clés, pour tes souhaits comme pour un jeu que tu cherches.
+- Découvrir : des jeux que tu n'as pas, choisis selon tes goûts, avec la raison (« Parce que tu aimes Hades »), les avis, le prix et l'ajout aux souhaits. Rien n'est demandé à Steam avant ton accord.
 - Jeux payants offerts en ce moment sur Steam, GOG, Ubisoft, EA, Battle.net et itch.io, sans lien d'affiliation ajouté.
 - « Amis » : compare ta bibliothèque avec un ami par un fichier que vous vous envoyez (jeux en commun, temps de jeu, succès), sans compte ni serveur, ou crée un profil facultatif, sur invitation, pour vous retrouver en ligne et partager vos guides.
 - Jeux gratuits de la semaine sur l'Epic Games Store (en cours et à venir), avec une notification à chaque nouvelle fournée ; Ludex ne récupère jamais le jeu à ta place.
@@ -153,7 +154,7 @@ Ludex n'envoie aucune télémétrie et ne crée un profil en ligne que si tu le 
 | `raw.githubusercontent.com` | Genre, année et studio des jeux d'émulateur ([libretro-database](https://github.com/libretro/libretro-database)) | Nom de la console |
 | `www.wikidata.org`, `fr.wikipedia.org`, `en.wikipedia.org` | Description des jeux d'émulateur | Titres et consoles de ces jeux |
 | `store.steampowered.com` | Jaquettes, configuration requise | Titres des jeux à habiller, numéros Steam (appids) |
-| `api.steampowered.com` | Fiches, images proposées, tags, actualités, listes et rareté des succès, mods, liste de souhaits et ses prix, jeux offerts sur Steam | Numéros Steam des jeux et des mods, titre ou texte cherché, langue et pays |
+| `api.steampowered.com` | Fiches, images proposées, tags, actualités, listes et rareté des succès, mods, liste de souhaits et ses prix, jeux offerts sur Steam, idées de Découvrir (après ton accord) | Numéros Steam des jeux et des mods, titre ou texte cherché, langue et pays ; pour Découvrir, les genres que tu aimes |
 | `displaycatalog.mp.microsoft.com` | Jaquettes des jeux absents de Steam | Titres de ces jeux |
 | `howlongtobeat.com` | Durée de vie | Titres des jeux |
 | `store-site-backend-static.ak.epicgames.com` | Jeux gratuits d'Epic | Langue et pays seulement |

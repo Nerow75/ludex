@@ -236,6 +236,8 @@ export default {
     pricesHelp: "Prix Steam relus une fois par jour, avec une alerte quand un jeu passe en promo ou devient gratuit.",
     keyshops: "Montrer aussi les revendeurs de clés",
     keyshopsHelp: "Instant Gaming, Eneba, Kinguin… Leurs clés ne viennent pas toutes de l'éditeur. Affichés à part des boutiques officielles.",
+    discover: "Proposer des jeux à découvrir",
+    discoverHelp: "Page Découvrir : Steam reçoit les genres que tu aimes, jamais tes jeux. Relu une fois par jour au plus, seulement quand tu ouvres la page.",
     ggdeals: {
       on: "GG.deals est activé avec ta clé : les prix s'affichent sous chaque souhait et chaque jeu cherché.",
       off: "GG.deals compare les prix d'autres boutiques, avec une clé gratuite à ton nom.",
@@ -450,7 +452,7 @@ export default {
       updates: { name: "Mises à jour de Ludex (github.com, et api.github.com pour les versions bêta)", sent: "Rien : lecture de la dernière version publiée, puis téléchargement de l'installeur." },
       steam: {
         name: "Boutique et API publiques de Steam",
-        sent: "Numéros Steam des jeux (appids) et des mods, titres des jeux à habiller, texte cherché dans les souhaits. Les listes de succès ne demandent que le numéro du jeu et la langue.",
+        sent: "Numéros Steam des jeux (appids) et des mods, titres des jeux à habiller, texte cherché dans les souhaits, genres que tu aimes si tu actives Découvrir. Les listes de succès ne demandent que le numéro du jeu et la langue.",
       },
       store: { name: "Catalogue du Microsoft Store", sent: "Titres des jeux absents de Steam, pour trouver une jaquette." },
       hltb: { name: "HowLongToBeat", sent: "Titres des jeux, pour la durée de vie." },

@@ -28,9 +28,11 @@ export interface Suggestion {
   reason: SuggestionReason;
 }
 
+type Described = Pick<Game, "details">;
+
 const wanted = (g: Game) => !g.hidden && !g.isTool;
 
-export function traitsOf(game: Game): string[] {
+export function traitsOf(game: Described): string[] {
   const d = game.details;
   if (!d) return [];
   return [...new Set([...d.genres.map((g) => `genre:${g}`), ...d.tags.slice(0, TAG_LIMIT).map((x) => `tag:${x}`), ...d.moods.map((m) => `mood:${m}`), ...d.developers.map((x) => `studio:${x}`)])];
@@ -76,13 +78,13 @@ export function readTaste(games: readonly Game[], now = Math.floor(Date.now() / 
   return { weights, rarity, loved, known: loved.some((g) => g.details !== null) };
 }
 
-export function affinity(game: Game, taste: Taste): number {
+export function affinity(game: Described, taste: Taste): number {
   const traits = traitsOf(game);
   if (!traits.length) return 0;
   return traits.reduce((sum, x) => sum + (taste.weights.get(x) ?? 0), 0) / Math.sqrt(traits.length);
 }
 
-export function likeness(a: Game, b: Game, rarity: ReadonlyMap<string, number>): number {
+export function likeness(a: Described, b: Described, rarity: ReadonlyMap<string, number>): number {
   const mine = traitsOf(a);
   const theirs = new Set(traitsOf(b));
   if (!mine.length || !theirs.size) return 0;
