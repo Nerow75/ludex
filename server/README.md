@@ -1,6 +1,6 @@
 # Serveur de l'espace en ligne de Ludex
 
-Profils, demandes d'amis, heures de jeu et guides des joueurs, facultatifs. Ludex marche en entier sans ce serveur, et une version de Ludex construite sans son adresse ne montre rien et n'envoie rien.
+Profils, demandes d'amis, heures de jeu, guides et avis des joueurs, facultatifs. Ludex marche en entier sans ce serveur, et une version de Ludex construite sans son adresse ne montre rien et n'envoie rien.
 
 ## Où vont les données
 
@@ -81,7 +81,17 @@ Les copies contiennent des données personnelles : chiffrées si elles sortent d
 
 ## Mettre à jour
 
-`docker compose pull && docker compose up -d` pour les corrections de sécurité. Les fichiers `db/0*.sql` ne servent qu'à l'installation : un changement de la base s'écrit dans un nouveau fichier `db/1xx-*.sql`, à passer à la main avec `psql`, après une copie.
+`docker compose pull && docker compose up -d` pour les corrections de sécurité.
+
+Pour un nouveau contenu de la base : copier le dossier `server` sur le NAS sans toucher à `.env` ni à `data`, puis `sh first-backup.sh`, `sh update.sh` et `sh check.sh`. `update.sh` passe en une seule transaction les fichiers ajoutés depuis l'installation, puis relance l'API. Une erreur laisse la base comme avant, et le relancer ne fait rien.
+
+| Fichier | Contenu | Sur une base déjà installée |
+|---|---|---|
+| `010`, `020` | profils, guides (Ludex 0.4) | ne plus changer |
+| `040` | avis des joueurs (Ludex 0.5) | passé par `update.sh` |
+| `090` | liste des fonctions ouvertes au public | repassé à chaque mise à jour |
+
+Le serveur se met à jour avant la version de Ludex qui en a besoin : une version plus ancienne continue de marcher.
 
 ## Tester
 
