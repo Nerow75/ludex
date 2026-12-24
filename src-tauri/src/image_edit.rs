@@ -26,6 +26,9 @@ fn decode(bytes: &[u8]) -> Result<DynamicImage, String> {
     limits.max_alloc = Some(MAX_ALLOC);
     reader.limits(limits);
     let mut decoder = reader.into_decoder().map_err(|_| unreadable())?;
+    if decoder.total_bytes() > MAX_ALLOC {
+        return Err(tr!("Image trop grande pour être ouverte.", "Image too large to open."));
+    }
     let orientation = decoder.orientation().ok();
     let mut picture = DynamicImage::from_decoder(decoder).map_err(|_| unreadable())?;
     if let Some(orientation) = orientation {
@@ -118,6 +121,19 @@ mod tests {
         let mut out = Vec::new();
         PngEncoder::new(&mut out).write_image(&picture, w, h, image::ExtendedColorType::Rgb8).unwrap();
         out
+    }
+
+    #[test]
+    fn a_picture_that_would_fill_the_memory_is_refused() {
+        let mut bytes = Vec::new();
+        PngEncoder::new(&mut bytes).write_image(&[0; 4], 1, 1, image::ExtendedColorType::Rgba8).unwrap();
+        bytes[16..20].copy_from_slice(&16_384u32.to_be_bytes());
+        bytes[20..24].copy_from_slice(&16_384u32.to_be_bytes());
+        let mut crc = flate2::Crc::new();
+        crc.update(&bytes[12..29]);
+        bytes[29..33].copy_from_slice(&crc.sum().to_be_bytes());
+        assert!(covers::check_bytes("piege.png", &bytes).is_ok());
+        assert_eq!(decode(&bytes).unwrap_err(), "Image trop grande pour être ouverte.");
     }
 
     #[test]

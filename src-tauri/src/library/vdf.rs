@@ -99,7 +99,23 @@ fn tokenize(input: &str) -> Vec<Token> {
     tokens
 }
 
-fn parse_obj(tokens: &mut std::iter::Peekable<std::vec::IntoIter<Token>>) -> Vec<(String, Vdf)> {
+const MAX_DEPTH: usize = 64;
+
+fn skip_obj(tokens: &mut impl Iterator<Item = Token>) {
+    let mut open = 1usize;
+    for token in tokens {
+        match token {
+            Token::Open => open += 1,
+            Token::Close => open -= 1,
+            Token::Str(_) => {}
+        }
+        if open == 0 {
+            return;
+        }
+    }
+}
+
+fn parse_obj(tokens: &mut std::iter::Peekable<std::vec::IntoIter<Token>>, depth: usize) -> Vec<(String, Vdf)> {
     let mut entries = Vec::new();
     while let Some(tok) = tokens.next() {
         match tok {
@@ -107,7 +123,8 @@ fn parse_obj(tokens: &mut std::iter::Peekable<std::vec::IntoIter<Token>>) -> Vec
             Token::Open => continue,
             Token::Str(key) => match tokens.next() {
                 Some(Token::Str(value)) => entries.push((key, Vdf::Str(value))),
-                Some(Token::Open) => entries.push((key, Vdf::Obj(parse_obj(tokens)))),
+                Some(Token::Open) if depth >= MAX_DEPTH => skip_obj(tokens),
+                Some(Token::Open) => entries.push((key, Vdf::Obj(parse_obj(tokens, depth + 1)))),
                 Some(Token::Close) | None => break,
             },
         }
@@ -120,12 +137,21 @@ pub fn parse(input: &str) -> Vdf {
     // Un BOM UTF-8 en tête serait lu comme une clé et décalerait tout le document.
     let input = input.strip_prefix('\u{feff}').unwrap_or(input);
     let mut tokens = tokenize(input).into_iter().peekable();
-    Vdf::Obj(parse_obj(&mut tokens))
+    Vdf::Obj(parse_obj(&mut tokens, 0))
 }
 
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn endless_nesting_is_cut_without_losing_the_rest() {
+        let deep = 200_000;
+        let doc = parse(&format!("{}{} \"après\" \"lu\"", "a {".repeat(deep), "}".repeat(deep)));
+        assert_eq!(doc.str("après"), Some("lu"));
+        assert!(doc.get("a").is_some());
+        parse(&"a {".repeat(deep));
+    }
 
     #[test]
     fn parses_library_folders() {

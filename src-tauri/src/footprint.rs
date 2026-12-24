@@ -242,13 +242,13 @@ pub struct Command {
 }
 
 /// Programmes qui exécutent du texte (scripts, commandes) : jamais lancés par Ludex.
-const INTERPRETERS: &[&str] = &[
+pub const INTERPRETERS: &[&str] = &[
     "cmd.exe", "powershell.exe", "pwsh.exe", "wscript.exe", "cscript.exe", "mshta.exe", "rundll32.exe", "regsvr32.exe",
     "explorer.exe", "conhost.exe", "wsl.exe", "bash.exe", "msbuild.exe", "installutil.exe",
 ];
 
 /// Chemin absolu sur un lecteur local (`C:\…`).
-fn on_local_drive(p: &str) -> bool {
+pub fn on_local_drive(p: &str) -> bool {
     let b = p.as_bytes();
     b.len() > 3 && b[0].is_ascii_alphabetic() && b[1] == b':' && b[2] == b'\\'
 }

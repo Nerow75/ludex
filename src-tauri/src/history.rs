@@ -20,6 +20,8 @@ use std::sync::{Arc, Mutex};
 /// Nombre de sessions gardées : plusieurs années de jeu, quelques centaines de Ko.
 const MAX_SESSIONS: usize = 5000;
 const DAY: u64 = 86_400;
+pub const LATEST: u64 = 4_102_444_800;
+const MAX_SECS: u64 = 366 * DAY;
 
 /// Session terminée.
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
@@ -144,7 +146,8 @@ pub struct Journal {
 impl Journal {
     pub fn open(dir: &Path) -> Self {
         let history_path = dir.join("sessions.json");
-        let sessions = crate::store::load_or_keep::<HistoryFile>(&history_path).sessions;
+        let mut sessions = crate::store::load_or_keep::<HistoryFile>(&history_path).sessions;
+        sessions.retain(|s| s.start <= LATEST && s.secs <= MAX_SECS);
         Journal {
             history_path,
             open_path: dir.join("session-en-cours.json"),
@@ -326,6 +329,16 @@ mod tests {
         compact(&mut daily, 15);
         assert_eq!(daily.len(), 15);
         assert_eq!(daily[0].start, 5 * DAY);
+    }
+
+    #[test]
+    fn impossible_sessions_are_left_out_when_the_history_is_read() {
+        let dir = temp_dir("impossible");
+        let good = past("steam:730", 1_700_000_000, 3600);
+        let sessions = [good.clone(), past("steam:730", u64::MAX, 60), past("steam:730", i64::MAX as u64, 60), past("steam:730", 1_700_100_000, u64::MAX)];
+        write_history(&dir, &sessions).unwrap();
+        assert_eq!(*Journal::open(&dir).shared().lock().unwrap(), vec![good]);
+        fs::remove_dir_all(&dir).unwrap();
     }
 
     #[test]

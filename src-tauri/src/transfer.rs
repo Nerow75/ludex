@@ -26,6 +26,7 @@
 use crate::collections::{self, Collection, SmartRules};
 use crate::corrections;
 use crate::covers::{self, CustomArt, Kind, Picked};
+use crate::footprint;
 use crate::history::{self, PastSession};
 use crate::library::ScanResult;
 use crate::library::manual::{self, ManualGame};
@@ -36,7 +37,7 @@ use serde::{Deserialize, Serialize};
 use std::collections::{BTreeMap, BTreeSet, HashMap};
 use std::fs;
 use std::io::{Read, Seek, Write};
-use std::path::{Component, Path, PathBuf};
+use std::path::{Path, PathBuf};
 use tauri::{AppHandle, Manager, WebviewWindow};
 use tauri_plugin_dialog::DialogExt;
 use zip::write::SimpleFileOptions;
@@ -61,6 +62,7 @@ const MAX_PATH: usize = 1024;
 const MAX_MANUAL: usize = 2000;
 /// Au-delà, une session est jugée invalide (le suivi plafonne à 24 h, une entrée fusionnée à un jour).
 const MAX_SESSION_SECS: u64 = 2 * 86_400;
+const MAX_PLAYTIME_SECS: u64 = 100 * 365 * 86_400;
 /// Dossier des copies de sécurité faites avant un import et des copies automatiques
 /// (`daily_copy.rs`), dans le dossier de données.
 const BACKUP_DIR: &str = "exports";
@@ -417,12 +419,16 @@ fn valid_id(id: &str) -> bool {
     !id.is_empty() && id.len() <= MAX_ID && !id.chars().any(|c| c.is_control() || manual::is_invisible(c))
 }
 
-/// Exécutable venu d'un autre PC : chemin absolu vers un `.exe`, sans `..`. Il peut manquer ici.
 fn valid_exe(path: &Path) -> bool {
-    path.is_absolute()
-        && path.as_os_str().len() <= MAX_PATH
-        && path.extension().is_some_and(|e| e.eq_ignore_ascii_case("exe"))
-        && !path.components().any(|c| matches!(c, Component::ParentDir))
+    let Some(text) = path.to_str().filter(|t| t.len() <= MAX_PATH && footprint::on_local_drive(t)) else { return false };
+    let text = text.to_lowercase();
+    let parts: Vec<&str> = text[3..].split(['\\', '/']).filter(|p| !p.is_empty()).collect();
+    let Some((name, folders)) = parts.split_last() else { return false };
+    let windows = footprint::system_dir().parent().and_then(|d| d.file_name()).map(|n| n.to_string_lossy().to_lowercase());
+    name.ends_with(".exe")
+        && !footprint::INTERPRETERS.contains(name)
+        && !parts.iter().any(|p| p.ends_with(['.', ' ']) || p.contains(':'))
+        && !folders.first().is_some_and(|f| *f == "windows" || f.starts_with("window~") || windows.as_deref() == Some(f))
 }
 
 fn valid_collection_id(id: &str) -> bool {
@@ -433,8 +439,8 @@ fn sanitize(mut data: UserData) -> UserData {
     data.favorites.retain(|id| valid_id(id));
     data.hidden.retain(|id| valid_id(id));
     data.shown.retain(|id| valid_id(id));
-    data.launched.retain(|id, _| valid_id(id));
-    data.playtime.retain(|id, _| valid_id(id));
+    data.launched.retain(|id, at| valid_id(id) && *at <= history::LATEST);
+    data.playtime.retain(|id, secs| valid_id(id) && *secs <= MAX_PLAYTIME_SECS);
     data.status.retain(|id, _| valid_id(id));
     data.exes.retain(|id, exe| valid_id(id) && valid_exe(exe));
     // Jeux déplacés : deux ids « Autres » valides, jamais un id qui renvoie à lui-même.
@@ -570,7 +576,7 @@ fn sanitize_sessions(sessions: Vec<PastSession>) -> Vec<PastSession> {
     let mut seen: BTreeSet<(String, u64)> = BTreeSet::new();
     let mut list: Vec<PastSession> = sessions
         .into_iter()
-        .filter(|s| valid_id(&s.game_id) && s.start > 0 && s.secs <= MAX_SESSION_SECS)
+        .filter(|s| valid_id(&s.game_id) && (1..=history::LATEST).contains(&s.start) && s.secs <= MAX_SESSION_SECS)
         .filter(|s| seen.insert((s.game_id.clone(), s.start)))
         .collect();
     list.sort_by_key(|s| s.start);
@@ -944,6 +950,45 @@ mod tests {
 
     fn session(game: &str, start: u64, secs: u64) -> PastSession {
         PastSession { game_id: game.into(), start, secs, launcher: false, merged: false }
+    }
+
+    #[test]
+    fn imported_programs_are_plain_games_on_a_local_drive() {
+        for good in [r"D:\Jeux\Celeste\Celeste.exe", r"C:\Program Files (x86)\GOG\Game.EXE", r"E:\Windows Games\a.exe"] {
+            assert!(valid_exe(Path::new(good)), "{good}");
+        }
+        for bad in [
+            "",
+            r"D:\",
+            r"Jeux\a.exe",
+            r"\\serveur\partage\a.exe",
+            r"\\?\UNC\serveur\partage\a.exe",
+            r"D:\Jeux\a.bat",
+            r"D:\Jeux\..\a.exe",
+            r"D:\Jeux\a.txt:b.exe",
+            r"D:\Outils\mshta.exe",
+            r"C:\Program Files\PowerShell\7\PWSH.EXE",
+            r"C:\Windows\System32\forfiles.exe",
+            r"c:\\WINDOWS\notepad.exe",
+            r"C:\Windows.\notepad.exe",
+            r"C:\WINDOW~1\notepad.exe",
+            r"C:/Windows/notepad.exe",
+        ] {
+            assert!(!valid_exe(Path::new(bad)), "{bad}");
+        }
+    }
+
+    #[test]
+    fn impossible_dates_and_times_are_not_imported() {
+        let mut data = UserData::default();
+        data.launched = [("steam:1".to_string(), u64::MAX), ("steam:2".to_string(), 1_700_000_000)].into();
+        data.playtime = [("steam:1".to_string(), u64::MAX), ("steam:2".to_string(), 60)].into();
+        let data = sanitize(data);
+        assert_eq!(data.launched.keys().collect::<Vec<_>>(), ["steam:2"]);
+        assert_eq!(data.playtime.keys().collect::<Vec<_>>(), ["steam:2"]);
+        let good = session("steam:1", 1_700_000_000, 60);
+        let read = sanitize_sessions(vec![session("steam:1", u64::MAX, 60), good.clone(), session("steam:1", i64::MAX as u64, 60)]);
+        assert_eq!(read, vec![good]);
     }
 
     #[test]
