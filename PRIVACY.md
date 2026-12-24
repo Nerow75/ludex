@@ -147,7 +147,7 @@ Seulement si tu colles ta clé GG.deals personnelle dans Paramètres > Comptes e
 
 ### Espace en ligne facultatif (aucun profil par défaut)
 
-Un profil pour retrouver tes amis et partager tes guides. Tant que tu n'en crées pas, Ludex n'envoie rien de toi à ce serveur, et tout le reste de Ludex marche pareil. Il n'y a ni e-mail ni mot de passe : une clé tirée au hasard, chiffrée pour ton compte Windows (DPAPI) dans `comptes.bin`, jamais montrée à l'interface, dans le journal, le Diagnostic ni l'export. Le serveur n'en garde qu'une empreinte.
+Un profil pour retrouver tes amis et partager tes guides et tes avis. Tant que tu n'en crées pas, Ludex n'envoie rien de toi à ce serveur, et tout le reste de Ludex marche pareil. Il n'y a ni e-mail ni mot de passe : une clé tirée au hasard, chiffrée pour ton compte Windows (DPAPI) dans `comptes.bin`, jamais montrée à l'interface, dans le journal, le Diagnostic ni l'export. Le serveur n'en garde qu'une empreinte.
 
 | Hôte | Quand | Envoyé |
 | --- | --- | --- |
@@ -157,10 +157,12 @@ Un profil pour retrouver tes amis et partager tes guides. Tant que tu n'en crée
 | `ludex.a-nerow.fr` | Recherche, demande d'ami, blocage, signalement | Ce que tu tapes ou choisis |
 | `ludex.a-nerow.fr` | Avec un profil : à l'ouverture de l'onglet Succès d'un jeu. Sans profil, ou pour un jeu « Autres » ou d'émulateur : seulement après ton clic sur « Voir les guides des joueurs » | Titre et numéro Steam du jeu, pas gardés |
 | `ludex.a-nerow.fr` | Quand tu publies, modifies ou votes pour un guide | Le guide, le jeu et le succès dont il parle ; ton vote |
+| `ludex.a-nerow.fr` | Avec un profil : à l'ouverture de la fiche d'un jeu, puis au plus toutes les 10 minutes pour ce jeu. Sans profil, ou pour un jeu « Autres » ou d'émulateur : seulement après ton clic sur « Voir les avis » | Titre et numéro Steam du jeu, pas gardés |
+| `ludex.a-nerow.fr` | Quand tu choisis de montrer un avis à tes amis ou à tous les joueurs, puis à chaque enregistrement ; quand tu votes pour un avis ou le signales | Le jeu, tes notes, tes textes, si tu l'as terminé, tes heures sur ce jeu si ton profil les montre ; ton vote ou ton signalement |
 
 Jamais envoyés : les jeux masqués, le détail de tes parties, ta liste de jeux complète. Un jeu « Autres » ou d'émulateur n'est jamais dans tes jeux les plus joués.
 
-Le serveur est tenu par l'auteur de Ludex, en France. Cloudflare transmet les échanges et voit ton adresse IP ; une copie de secours chiffrée y est gardée 28 jours au plus. Tes amis voient ton profil, ou tous les inscrits si tu le choisis ; tes guides sont lisibles par tous. Tu peux télécharger ou supprimer ton profil dans la section « Amis ». Les règles complètes sont sur `https://ludex.a-nerow.fr`.
+Le serveur est tenu par l'auteur de Ludex, en France. Cloudflare transmet les échanges et voit ton adresse IP ; une copie de secours chiffrée y est gardée 28 jours au plus. Tes amis voient ton profil, ou tous les inscrits si tu le choisis ; tes guides sont lisibles par tous, et chaque avis par tes amis ou par tous, comme tu le choisis. Un avis jamais publié reste sur ton PC. Tu peux télécharger ou supprimer ton profil dans la section « Amis ». Les règles complètes sont sur `https://ludex.a-nerow.fr`.
 
 ### Images
 
