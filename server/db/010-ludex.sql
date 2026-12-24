@@ -131,16 +131,6 @@ language sql immutable as $$
   select nullif(btrim(regexp_replace(regexp_replace(normalize(raw, NFKC), '[\u0000-\u001F\u007F-\u009F\u00AD\u061C\u200B-\u200F\u2028-\u202E\u2060-\u206F\uFEFF]', ' ', 'g'), '\s+', ' ', 'g')), '')
 $$;
 
-create function ludex.has_link(raw text) returns boolean
-language sql immutable as $$
-  select coalesce(raw ~* '(https?:|www\.|[[:alnum:]-]+\.(com|net|org|fr|gg|io|ru|xyz|me|tv|link|shop|site|top|co)([^[:alnum:]]|$))', false)
-$$;
-
-create function ludex.folded(raw text) returns text
-language sql immutable as $$
-  select translate(regexp_replace(lower(normalize(raw, NFKD)), '[^[:alnum:]]', '', 'g'), '013457', 'oieast')
-$$;
-
 create function ludex.current_member(allow_suspended boolean default false) returns ludex.members
 language plpgsql volatile as $$
 declare
@@ -185,23 +175,6 @@ begin
   if reached > most then
     perform ludex.fail(429, 'too_many');
   end if;
-end $$;
-
-create function ludex.checked_name(raw text, self uuid) returns text
-language plpgsql stable as $$
-declare
-  tidy text := ludex.clean(raw);
-begin
-  if tidy is null or char_length(tidy) not between 3 and 20 or tidy !~ '^[[:alnum:]]([[:alnum:]]|[ ._-](?![ ._-]))*[[:alnum:]]$' then
-    perform ludex.fail(400, 'name_invalid');
-  end if;
-  if exists (select from ludex.banned_words where position(ludex.folded(word) in ludex.folded(tidy)) > 0) then
-    perform ludex.fail(400, 'name_refused');
-  end if;
-  if exists (select from ludex.members where lower(name) = lower(tidy) and id is distinct from self) then
-    perform ludex.fail(409, 'name_taken');
-  end if;
-  return tidy;
 end $$;
 
 create function ludex.checked_bio(raw text) returns text
@@ -283,80 +256,10 @@ language sql stable security definer set search_path = '' as $$
   select jsonb_build_object('service', 'ludex-hub', 'version', schema_version, 'signup', signup) from ludex.settings
 $$;
 
-create function ludex.sign_up(name text, invite text default null, adult_enough boolean default false, visibility text default 'friends', share_time boolean default true, share_top boolean default true) returns jsonb
-language plpgsql volatile security definer set search_path = '' as $$
-#variable_conflict use_variable
-declare
-  given text := nullif(current_setting('request.headers', true), '')::json ->> 'x-ludex-key';
-  mode text := (select s.signup from ludex.settings s);
-  tidy text;
-  me ludex.members;
-begin
-  if given is null or given !~ '^[0-9a-f]{64}$' then
-    perform ludex.fail(401, 'signed_out');
-  end if;
-  select * into me from ludex.members m where m.key_hash = sha256(decode(given, 'hex'));
-  if me.id is not null then
-    return ludex.own_profile(me);
-  end if;
-  if mode = 'closed' then
-    perform ludex.fail(403, 'signup_closed');
-  end if;
-  if adult_enough is not true then
-    perform ludex.fail(400, 'too_young');
-  end if;
-  tidy := ludex.checked_name(name, null);
-  if mode = 'invite' then
-    update ludex.invites i set uses_left = i.uses_left - 1
-      where i.code = upper(regexp_replace(coalesce(invite, ''), '[^A-Za-z0-9]', '', 'g')) and i.uses_left > 0 and i.expires_at > now();
-    if not found then
-      perform ludex.fail(403, 'invite_invalid');
-    end if;
-  end if;
-  insert into ludex.members (name, friend_code, key_hash, visibility, share_time, share_top)
-    values (tidy, ludex.random_code(8), sha256(decode(given, 'hex')), coalesce(visibility, 'friends'), coalesce(share_time, true), coalesce(share_top, true))
-    returning * into me;
-  return ludex.own_profile(me);
-exception
-  when unique_violation then
-    perform ludex.fail(409, 'name_taken');
-  when check_violation then
-    perform ludex.fail(400, 'invalid');
-end $$;
-
 create function ludex.me() returns jsonb
 language plpgsql volatile security definer set search_path = '' as $$
 begin
   return ludex.own_profile(ludex.current_member(true));
-end $$;
-
-create function ludex.update_profile(name text, bio text, visibility text, share_time boolean, share_top boolean) returns jsonb
-language plpgsql volatile security definer set search_path = '' as $$
-#variable_conflict use_variable
-declare
-  me ludex.members := ludex.current_member();
-  tidy_name text := ludex.checked_name(name, me.id);
-  tidy_bio text := ludex.checked_bio(bio);
-begin
-  if tidy_name <> me.name then
-    perform ludex.limit_daily(me.id, 'rename', 3);
-  end if;
-  update ludex.members m set
-    name = tidy_name,
-    bio = tidy_bio,
-    visibility = visibility,
-    share_time = share_time,
-    share_top = share_top,
-    minutes = case when share_time then m.minutes end,
-    top = case when share_top then m.top else '[]'::jsonb end,
-    notice = null
-    where m.id = me.id returning * into me;
-  return ludex.own_profile(me);
-exception
-  when unique_violation then
-    perform ludex.fail(409, 'name_taken');
-  when check_violation or not_null_violation then
-    perform ludex.fail(400, 'invalid');
 end $$;
 
 create function ludex.sync_play(minutes bigint, games integer, finished integer, perfect integer, top jsonb) returns jsonb
@@ -624,17 +527,6 @@ begin
     perform ludex.fail(404, 'not_found');
   end if;
   insert into ludex.moderation_log (moderator, target, action) values (me.id, member, case when moderator then 'promote' else 'demote' end);
-end $$;
-
-create function ludex.purge() returns void
-language plpgsql volatile set search_path = '' as $$
-begin
-  delete from ludex.members m where m.role = 'member' and m.seen_on < current_date - make_interval(months => (select s.inactive_months from ludex.settings s));
-  delete from ludex.reports r where r.closed_at < now() - interval '6 months';
-  delete from ludex.moderation_log l where l.created_at < now() - interval '12 months';
-  delete from ludex.invites i where i.expires_at < now() or i.uses_left = 0;
-  delete from ludex.counters c where c.day < current_date;
-  delete from ludex.guide_reports r where r.closed_at < now() - interval '6 months';
 end $$;
 
 create function ludex.make_admin(who text) returns text

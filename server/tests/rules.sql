@@ -394,4 +394,79 @@ begin
   perform t.as('Ana', 'ludex.delete_account()');
   perform t.eq('compte effacé : ses avis aussi', (select count(*) from ludex.reviews where game = 'Hades'), 0::bigint);
 end $$;
+truncate ludex.members cascade;
+update ludex.settings set signup = 'invite';
+
+do $$
+declare
+  guide text := 'ludex.save_guide(%L, %L::integer, %L, %L, null, null, %L, %L, ''fr'')';
+  review text := 'ludex.save_review(%L::integer, %L, %L, %L, %L, %L::jsonb, %L, %L, ''fr'', %L, %L)';
+  words text := 'Commence par la porte de gauche, puis garde tes clés pour la fin.';
+  r jsonb;
+  pass text;
+  one uuid;
+begin
+  perform t.join(x) from unnest(array['Modo', 'Ana', 'Ben']) x;
+  update ludex.members set role = 'admin' where name = 'Modo';
+
+  perform t.eq('sans invitation : un pseudo pris ne se devine pas', t.as('Zed', 'ludex.sign_up(''Ana'', ''ABCDEFGHJK'', true)') ->> 'error', 'PT403 invite_invalid');
+  pass := ludex.first_invite();
+  perform t.eq('pseudo pris : refusé', t.as('Zed', format('ludex.sign_up(''Ana'', %L, true)', pass)) ->> 'error', 'PT409 name_taken');
+  perform t.eq('pseudo pris : l''invitation resservira', (select uses_left from ludex.invites i where i.code = pass), 1);
+  perform t.eq('pseudo sosie refusé : ' || x, t.as('Zed', format('ludex.sign_up(%L, %L, true)', x, pass)) ->> 'error', 'PT400 name_refused')
+    from unnest(array[U&'\0410lice', U&'\1D00\1D05\1D0D\026A\0274', U&'\1D00dmin', U&'adm\0131n', U&'B\03BFb', U&'l\0251la']) x;
+  perform t.eq('i sans point : le même pseudo', t.as('Zed', format('ludex.sign_up(%L, %L, true)', U&'N\0131na', pass)) ->> 'name', U&'N\0131na');
+  perform t.eq('i sans point : pas de double', t.as('Yan', format('ludex.sign_up(''Nina'', %L, true)', ludex.first_invite())) ->> 'error', 'PT409 name_taken');
+  perform t.eq('pseudo accepté : ' || x, ludex.checked_name(x, null), x)
+    from unnest(array['Zoé', 'Łukasz', 'Şeyma', 'Nguyễn Anh', 'Сергей', 'Ελένη', '桜の木', '김민준', '王小明', 'Sami桜', 'محمد', 'Max_75', 'Joueur-AB23CD']) x;
+
+  pass := t.as('Ben', 'ludex.create_invite()') ->> 'code';
+  perform t.as('Modo', format('ludex.mod_act(%L, ''ban'', ''triche'')', t.id('Ben')));
+  perform t.eq('banni : son invitation ne sert plus', t.as('Bis', format('ludex.sign_up(''Bis'', %L, true)', pass)) ->> 'error', 'PT403 invite_invalid');
+  perform t.as('Modo', format('ludex.mod_act(%L, ''lift'')', t.id('Ben')));
+  perform t.eq('sanction levée : son invitation resert', t.as('Bis', format('ludex.sign_up(''Bis'', %L, true)', pass)) ->> 'name', 'Bis');
+
+  perform t.as('Ana', 'ludex.sync_play(600, 3, 1, 0, ''[{"title":"Hades","minutes":500},{"title":"Celeste","minutes":100}]'')');
+  r := t.as('Ana', 'ludex.update_profile(''Ana'', null, ''everyone'', false, true)') -> 'stats';
+  perform t.eq('heures coupées : effacées des jeux préférés aussi', r ->> 'top', '[{"title": "Hades", "minutes": null}, {"title": "Celeste", "minutes": null}]');
+
+  perform t.eq('lien refusé : ' || x, ludex.has_link(x), true)
+    from unnest(array['va sur bit.ly/abc', 'truc.zone/x', 'hxxp://truc', 'evil . com', 'evil[.]com', 'evil (dot) com', 'evil(point)zone', 'HTTPS://x']) x;
+  perform t.eq('phrase acceptée : ' || x, ludex.has_link(x), false)
+    from unnest(array['Fini. Net et sans bavure', 'Un 8.5/10 pour moi', 'Super . Top du top', 'Attention...com on y va', 'Le boss (point faible) est dur', 'et/ou bien']) x;
+
+  r := t.as('Ana', format(guide, null, 1145360, 'hades', 'Hades', 'Bien finir', words));
+  perform t.eq('guide lisible au départ', jsonb_array_length(t.as('Ben', 'ludex.game_guides(1145360, ''hades'')')), 1);
+  perform t.as('Modo', format('ludex.mod_guide(%L, true, ''pub'')', r ->> 'id'));
+  perform t.as('Ana', format('ludex.delete_guide(%L)', r ->> 'id'));
+  r := t.as('Ana', format(guide, null, 1145360, 'hades', 'Hades', 'Bien finir', words));
+  perform t.eq('guide retiré, effacé, republié : caché', (r ->> 'hidden') || ' ' || (r ->> 'removedReason'), 'true pub');
+  perform t.eq('guide republié : invisible aux autres', t.as('Ben', 'ludex.game_guides(1145360, ''hades'')'), '[]'::jsonb);
+  perform t.eq('guide republié : dans la file', t.as('Modo', 'ludex.mod_queue()') -> 'guides' -> 0 -> 'reports' -> 0 ->> 'reason', 'appeal');
+  perform t.eq('sans numéro Steam : caché aussi', t.as('Ana', format(guide, null, null, 'hades', 'Hades', 'Autre titre', words || ' Et voilà.')) ->> 'hidden', 'true');
+  perform t.eq('un autre jeu reste libre', t.as('Ana', format(guide, null, 5, 'celeste', 'Celeste', 'Grimper', words || ' Respire.')) ->> 'hidden', 'false');
+  perform t.eq('la retenue est dans mes données', t.as('Ana', 'ludex.export_account()') -> 'heldGames' -> 0 ->> 'reason', 'pub');
+  perform t.as('Modo', format('ludex.mod_guide(%L, false)', r ->> 'id'));
+  perform t.eq('guide accepté : lisible', jsonb_array_length(t.as('Ben', 'ludex.game_guides(1145360, ''hades'')')), 1);
+  perform t.eq('guide accepté : le suivant est libre', t.as('Ana', format(guide, null, 1145360, 'hades', 'Hades', 'La suite', words || ' Et la suite.')) ->> 'hidden', 'false');
+
+  one := (t.as('Ana', format(review, 1145360, 'hades', 'Hades', 'everyone', 90, '{}', 'Bande de nuls', null, 0, false)) ->> 'id')::uuid;
+  perform t.as('Modo', format('ludex.mod_review(%L, ''remove'', ''insulte'')', one));
+  perform t.as('Ana', format('ludex.delete_review(%L)', one));
+  perform t.eq('avis retiré, effacé : la note seule reste libre', t.as('Ana', format(review, 1145360, 'hades', 'Hades', 'everyone', 90, '{}', null, null, 0, false)) ->> 'hidden', 'false');
+  r := t.as('Ana', format(review, 1145360, 'hades', 'Hades', 'everyone', 90, '{}', 'Bande de nuls', null, 0, false));
+  perform t.eq('avis republié : caché avec sa raison', (r ->> 'hidden') || ' ' || (r ->> 'removedReason'), 'true insulte');
+  perform t.eq('avis republié : texte invisible, note comptée', (select (x ->> 'body') is null and (x ->> 'overall')::int = 90 from jsonb_array_elements(t.as('Ben', 'ludex.game_reviews(1145360, ''hades'')') -> 'reviews') x), true);
+  perform t.eq('avis republié : dans la file', t.as('Modo', 'ludex.mod_queue()') -> 'reviews' -> 0 ->> 'body', 'Bande de nuls');
+  perform t.as('Modo', format('ludex.mod_review(%L, ''keep'')', r ->> 'id'));
+  perform t.eq('avis accepté : la suite est libre', t.as('Ana', format(review, 1145360, 'hades', 'Hades', 'everyone', 90, '{}', 'Un très bon jeu', null, 0, false)) ->> 'hidden', 'false');
+
+  one := (select id from ludex.reviews where author = t.id('Ana'));
+  update ludex.reviews set hidden_at = now() where id = one;
+  perform t.as('Ana', format('ludex.delete_review(%L)', one));
+  perform t.eq('avis masqué par signalements, effacé, republié : reste masqué', t.as('Ana', format(review, 1145360, 'hades', 'Hades', 'everyone', 90, '{}', 'Un très bon jeu', null, 0, false)) ->> 'hidden', 'true');
+  update ludex.held_games set created_at = now() - interval '13 months';
+  perform ludex.purge();
+  perform t.eq('retenues oubliées après douze mois', (select count(*) from ludex.held_games), 0::bigint);
+end $$;
 \echo TOUT EST BON
