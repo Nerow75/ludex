@@ -102,6 +102,10 @@ impl State {
         Ok(())
     }
 
+    fn next_key(&self) -> Option<HubKey> {
+        vault::load_hub_next(&self.vault).ok().flatten().filter(|k| client::valid_key(&k.0))
+    }
+
     fn leave(&self) -> Result<(), String> {
         vault::save_hub_key(&self.vault, None)?;
         *lock(&self.key)? = None;
@@ -185,8 +189,25 @@ fn refresh(app: &AppHandle) -> Result<HubView, String> {
             state.keep(snapshot)?;
             state.view(None)
         }
-        Err(problem) => state.view(Some(problem)),
+        Err(problem) => {
+            if problem.gone()
+                && let Some(next) = state.next_key()
+                && client.me(&next).is_ok()
+            {
+                state.enter(next)?;
+                return refresh(app);
+            }
+            state.view(Some(problem))
+        }
     }
+}
+
+fn switch_key(client: &Client, key: &HubKey, next: &HubKey) -> Result<(), Failure> {
+    let Err(problem) = client.change_key(key, next) else { return Ok(()) };
+    if (problem == Failure::Offline || problem.gone()) && client.me(next).is_ok() {
+        return Ok(());
+    }
+    Err(problem)
 }
 
 pub fn start(app: &AppHandle) {
@@ -315,8 +336,17 @@ pub async fn hub_change_key(app: AppHandle) -> Result<(), String> {
     blocking(move || {
         let state = app.state::<State>();
         let (client, key) = state.session()?;
-        let next = client::new_key()?;
-        client.change_key(&key, &next)?;
+        let next = match state.next_key() {
+            Some(next) => next,
+            None => client::new_key()?,
+        };
+        vault::save_hub_next(&state.vault, Some(&next))?;
+        if let Err(problem) = switch_key(client, &key, &next) {
+            if problem != Failure::Offline && !problem.gone() {
+                let _ = vault::save_hub_next(&state.vault, None);
+            }
+            return Err(problem.message());
+        }
         state.enter(next)
     })
     .await

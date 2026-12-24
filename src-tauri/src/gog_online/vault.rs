@@ -53,6 +53,8 @@ struct Vault {
     ggdeals_key: Option<GgDealsKey>,
     #[serde(default)]
     hub_key: Option<HubKey>,
+    #[serde(default)]
+    hub_next: Option<HubKey>,
 }
 
 #[derive(Clone, PartialEq, Eq, Serialize, Deserialize)]
@@ -113,7 +115,7 @@ impl Vault {
     }
 
     fn is_empty(&self) -> bool {
-        self.gog.is_none() && self.epic.is_none() && self.steam_key.is_none() && self.griddb_key.is_none() && self.ggdeals_key.is_none() && self.hub_key.is_none()
+        self.gog.is_none() && self.epic.is_none() && self.steam_key.is_none() && self.griddb_key.is_none() && self.ggdeals_key.is_none() && self.hub_key.is_none() && self.hub_next.is_none()
     }
 }
 
@@ -189,7 +191,18 @@ pub fn load_hub_key(path: &Path) -> Result<Option<HubKey>, String> {
 }
 
 pub fn save_hub_key(path: &Path, key: Option<&HubKey>) -> Result<(), String> {
-    update(path, |vault| vault.hub_key = key.cloned())
+    update(path, |vault| {
+        vault.hub_key = key.cloned();
+        vault.hub_next = None;
+    })
+}
+
+pub fn load_hub_next(path: &Path) -> Result<Option<HubKey>, String> {
+    Ok(read_all(path)?.and_then(|v| v.hub_next))
+}
+
+pub fn save_hub_next(path: &Path, next: Option<&HubKey>) -> Result<(), String> {
+    update(path, |vault| vault.hub_next = next.cloned())
 }
 
 /// Relit le coffre, applique `change`, réécrit (ou efface s'il est vide).

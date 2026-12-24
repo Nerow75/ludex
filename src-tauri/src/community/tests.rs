@@ -16,22 +16,31 @@ fn game(platform: Platform, id: &str, title: &str, minutes: u64) -> Game {
 fn serve(status: &'static str, body: &'static str) -> (String, std::thread::JoinHandle<String>) {
     let listener = TcpListener::bind("127.0.0.1:0").unwrap();
     let base = format!("http://{}", listener.local_addr().unwrap());
-    let seen = std::thread::spawn(move || {
-        let (mut stream, _) = listener.accept().unwrap();
-        let mut text = String::new();
-        let mut buf = [0u8; 4096];
-        loop {
-            let n = stream.read(&mut buf).unwrap();
-            text.push_str(&String::from_utf8_lossy(&buf[..n]));
-            let Some((head, sent)) = text.split_once("\r\n\r\n") else { continue };
-            let length = head.lines().find_map(|l| l.to_ascii_lowercase().strip_prefix("content-length: ").and_then(|v| v.parse::<usize>().ok())).unwrap_or(0);
-            if n == 0 || sent.len() >= length {
-                break;
-            }
+    let seen = std::thread::spawn(move || answer(&listener, status, body));
+    (base, seen)
+}
+
+fn answer(listener: &TcpListener, status: &str, body: &str) -> String {
+    let (mut stream, _) = listener.accept().unwrap();
+    let mut text = String::new();
+    let mut buf = [0u8; 4096];
+    loop {
+        let n = stream.read(&mut buf).unwrap();
+        text.push_str(&String::from_utf8_lossy(&buf[..n]));
+        let Some((head, sent)) = text.split_once("\r\n\r\n") else { continue };
+        let length = head.lines().find_map(|l| l.to_ascii_lowercase().strip_prefix("content-length: ").and_then(|v| v.parse::<usize>().ok())).unwrap_or(0);
+        if n == 0 || sent.len() >= length {
+            break;
         }
-        write!(stream, "HTTP/1.1 {status}\r\nContent-Type: application/json\r\nContent-Length: {}\r\nConnection: close\r\n\r\n{body}", body.len()).unwrap();
-        text
-    });
+    }
+    write!(stream, "HTTP/1.1 {status}\r\nContent-Type: application/json\r\nContent-Length: {}\r\nConnection: close\r\n\r\n{body}", body.len()).unwrap();
+    text
+}
+
+fn serve_each(answers: &'static [(&'static str, &'static str)]) -> (String, std::thread::JoinHandle<Vec<String>>) {
+    let listener = TcpListener::bind("127.0.0.1:0").unwrap();
+    let base = format!("http://{}", listener.local_addr().unwrap());
+    let seen = std::thread::spawn(move || answers.iter().map(|(status, body)| answer(&listener, status, body)).collect());
     (base, seen)
 }
 
@@ -75,6 +84,25 @@ fn key_file_round_trip() {
     assert_eq!(key_in(&key_text("Zoé", &made)), Some(made));
     assert_eq!(key_in("rien ici"), None);
     assert_eq!(format!("{:?}", key()), "HubKey(..)");
+}
+
+#[test]
+fn a_key_change_survives_a_lost_answer() {
+    const ME: &str = r#"{"id":"0b9f6a0e-1c2d-4e3f-8a9b-0c1d2e3f4a5b","name":"Zoé","relation":"self","moderator":false,"stats":null,"friendCode":"ABCD2345","role":"member","visibility":"friends","shareTime":true,"shareTop":true,"hidden":false,"notice":null,"suspension":null}"#;
+    const LOST: (&str, &str) = ("530 Origin Down", "");
+    const UNKNOWN: (&str, &str) = ("401 Unauthorized", r#"{"code":"PT401","message":"unknown_key"}"#);
+    let next = HubKey("cd".repeat(32));
+    let switch = |answers| {
+        let (base, seen) = serve_each(answers);
+        let result = switch_key(&Client::new(base), &key(), &next);
+        (result, seen.join().unwrap())
+    };
+    let (result, asked) = switch(&[LOST, ("200 OK", ME)]);
+    assert_eq!(result, Ok(()));
+    assert!(asked[1].starts_with("POST /rpc/me ") && asked[1].contains(&next.0));
+    assert_eq!(switch(&[UNKNOWN, ("200 OK", ME)]).0, Ok(()));
+    assert_eq!(switch(&[LOST, UNKNOWN]).0, Err(Failure::Offline));
+    assert_eq!(switch(&[("409 Conflict", r#"{"code":"PT409","message":"key_taken"}"#)]).0, Err(Failure::Refused("key_taken".into())));
 }
 
 #[test]
