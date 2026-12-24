@@ -565,64 +565,12 @@ begin
   update ludex.members m set key_hash = sha256(decode(new_key, 'hex')) where m.id = me.id;
 end $$;
 
-create function ludex.export_account() returns jsonb
-language plpgsql volatile security definer set search_path = '' as $$
-declare
-  me ludex.members := ludex.current_member(true);
-begin
-  perform ludex.limit_daily(me.id, 'export', 20);
-  return jsonb_build_object(
-    'profile', to_jsonb(me) - 'key_hash',
-    'friends', (select coalesce(jsonb_agg(jsonb_build_object('name', m.name, 'askedByYou', f.asked_by = me.id, 'askedAt', f.created_at, 'acceptedAt', f.accepted_at)), '[]')
-      from ludex.friendships f join ludex.members m on m.id = case when f.low = me.id then f.high else f.low end where me.id in (f.low, f.high)),
-    'blocked', (select coalesce(jsonb_agg(m.name), '[]') from ludex.blocks b join ludex.members m on m.id = b.blocked where b.blocker = me.id),
-    'reportsSent', (select coalesce(jsonb_agg(jsonb_build_object('reason', r.reason, 'detail', r.detail, 'at', r.created_at, 'closedAt', r.closed_at)), '[]') from ludex.reports r where r.reporter = me.id),
-    'guides', (select coalesce(jsonb_agg(to_jsonb(g) - 'author' - 'fingerprint'), '[]') from ludex.guides g where g.author = me.id),
-    'guidesFoundUseful', (select coalesce(jsonb_agg(g.title), '[]') from ludex.guide_votes v join ludex.guides g on g.id = v.guide where v.member = me.id),
-    'guideReportsSent', (select coalesce(jsonb_agg(jsonb_build_object('reason', r.reason, 'detail', r.detail, 'at', r.created_at, 'closedAt', r.closed_at)), '[]') from ludex.guide_reports r where r.reporter = me.id),
-    'decisions', (select coalesce(jsonb_agg(jsonb_build_object('action', l.action, 'guide', l.guide_title, 'reason', l.reason, 'at', l.created_at)), '[]') from ludex.moderation_log l where l.target = me.id));
-end $$;
-
 create function ludex.delete_account() returns void
 language plpgsql volatile security definer set search_path = '' as $$
 declare
   me ludex.members := ludex.current_member(true);
 begin
   delete from ludex.members m where m.id = me.id;
-end $$;
-
-create function ludex.mod_queue() returns jsonb
-language plpgsql volatile security definer set search_path = '' as $$
-declare
-  me ludex.members := ludex.moderator();
-begin
-  return jsonb_build_object(
-    'reported', (
-      select coalesce(jsonb_agg(item order by first_at), '[]') from (
-        select min(r.created_at) as first_at, jsonb_build_object(
-          'id', m.id, 'name', m.name, 'bio', m.bio, 'top', m.top, 'role', m.role,
-          'hidden', m.hidden_at is not null,
-          'suspended', coalesce(m.suspended_until > now(), false),
-          'earlier', (select count(*) from ludex.moderation_log l where l.target = m.id and l.action not in ('keep', 'lift', 'promote', 'demote', 'guide_keep')),
-          'reports', jsonb_agg(jsonb_build_object('reason', r.reason, 'detail', r.detail, 'at', extract(epoch from r.created_at)::bigint) order by r.created_at)) as item
-        from ludex.reports r join ludex.members m on m.id = r.target
-        where r.closed_at is null and m.id <> me.id
-        group by m.id order by min(r.created_at) limit 50) queue),
-    'guides', (
-      select coalesce(jsonb_agg(item order by first_at), '[]') from (
-        select min(r.created_at) as first_at, jsonb_build_object(
-          'id', g.id, 'game', g.game, 'achievement', g.achievement_name, 'title', g.title, 'body', g.body,
-          'author', m.name, 'hidden', g.hidden_at is not null,
-          'reports', jsonb_agg(jsonb_build_object('reason', r.reason, 'detail', r.detail, 'at', extract(epoch from r.created_at)::bigint) order by r.created_at)) as item
-        from ludex.guide_reports r join ludex.guides g on g.id = r.guide join ludex.members m on m.id = g.author
-        where r.closed_at is null and m.id <> me.id
-        group by g.id, m.id order by min(r.created_at) limit 50) queue),
-    'log', (
-      select coalesce(jsonb_agg(entry order by at desc), '[]') from (
-        select l.created_at as at, jsonb_build_object('moderator', who.name, 'target', m.name, 'targetId', l.target, 'action', l.action, 'guide', l.guide_title, 'reason', l.reason, 'at', extract(epoch from l.created_at)::bigint,
-          'suspended', coalesce(m.suspended_until > now(), false)) as entry
-        from ludex.moderation_log l left join ludex.members who on who.id = l.moderator left join ludex.members m on m.id = l.target
-        order by l.created_at desc, l.id desc limit 50) recent));
 end $$;
 
 create function ludex.mod_act(member uuid, action text, reason text default null, days integer default null) returns void
