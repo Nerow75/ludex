@@ -1,10 +1,11 @@
 import type { CSSProperties } from "react";
-import { DownloadIcon, LudexMark, PlayIcon, SearchIcon } from "../src/components/Icons";
+import { DownloadIcon, PlayIcon, SearchIcon } from "../src/components/Icons";
 import { LauncherIcon } from "../src/components/LauncherIcon";
 import { PLATFORM_LABEL, THEME_LABEL, type Platform } from "../src/lib/api";
 import { THEME_FAMILIES } from "../src/lib/themes";
 import { COUCH, END_SHELF, SHELF } from "./games";
 import { LINKS, NEXT_VERSION } from "./links";
+import { Pet } from "./Pet";
 import { Shelf } from "./Shelf";
 import { fill, TEXTS, type Item, type SiteLang } from "./texts";
 
@@ -44,7 +45,7 @@ export function Page({ lang }: { lang: SiteLang }) {
       <header className="top">
         <div className="wrap">
           <a className="brand" href={lang === "fr" ? "./" : "../en/"}>
-            <LudexMark size={32} />
+            <img src={`${up}img/cat/mark.svg`} alt="" width={32} height={32} />
             Ludex
           </a>
           <nav aria-label={x.nav.label}>
@@ -74,7 +75,7 @@ export function Page({ lang }: { lang: SiteLang }) {
               {pending}
             </div>
           </div>
-          <Shelf left={SHELF.left} right={SHELF.right} up={up} cat={<LudexMark size={64} />} label={x.hero.shelf}>
+          <Shelf left={SHELF.left} right={SHELF.right} up={up} cat={<Pet />} label={x.hero.shelf}>
             {LAUNCHERS.map((p) => <LauncherIcon key={p} platform={p} size={20} />)}
           </Shelf>
         </section>
@@ -146,7 +147,7 @@ export function Page({ lang }: { lang: SiteLang }) {
             <p>{x.couch.text}</p>
           </div>
           <div className="tv" data-couch data-started={x.couch.started} data-pad={x.couch.pad} style={{ "--box": COUCH[0].color } as CSSProperties}>
-            <div className="tv__cat" aria-hidden="true"><LudexMark size={64} /></div>
+            <div className="tv__cat" aria-hidden="true"><Pet /></div>
             <div className="tv__screen">
               <img className="tv__back" src={`${up}img/heroes/${COUCH[0].id}.webp`} alt="" width={1600} height={517} loading="lazy" decoding="async" />
               <div className="tv__info">
@@ -268,7 +269,7 @@ export function Page({ lang }: { lang: SiteLang }) {
             <p className="note">{say(x.hero.note)}</p>
             {pending}
           </div>
-          <Shelf left={END_SHELF.slice(0, 3)} right={END_SHELF.slice(3)} up={up} cat={<LudexMark size={64} asleep />} />
+          <Shelf left={END_SHELF.slice(0, 3)} right={END_SHELF.slice(3)} up={up} cat={<Pet asleep />} />
         </section>
       </main>
 

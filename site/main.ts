@@ -88,6 +88,20 @@ function search() {
   show(false);
 }
 
+function act(pet: HTMLElement, scene: "is-hello" | "is-jump") {
+  if (pet.matches(".is-hello, .is-jump") || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  pet.classList.add(scene);
+  pet.addEventListener("animationend", () => pet.classList.remove(scene), { once: true });
+}
+
+function pets() {
+  for (const pet of many("[data-pet]:not(.is-asleep)")) {
+    pet.addEventListener("pointerenter", () => act(pet, "is-hello"));
+    pet.addEventListener("click", () => act(pet, "is-hello"));
+  }
+  window.setTimeout(() => act(one("[data-pet]"), "is-hello"), 1400);
+}
+
 function couch() {
   const tv = one("[data-couch]");
   const hint = one("[data-hint]");
@@ -114,6 +128,7 @@ function couch() {
   };
   const start = () => {
     hint.textContent = tv.dataset.started!.replace("{game}", buttons[current].ariaLabel ?? "");
+    act(one("[data-pet]", tv.parentElement!), "is-jump");
   };
   buttons.forEach((button, i) =>
     button.addEventListener("click", () => {
@@ -175,6 +190,7 @@ function links() {
 
 themes();
 search();
+pets();
 couch();
 shelves();
 links();
