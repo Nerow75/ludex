@@ -10,7 +10,7 @@ function Box({ game, up, front, order }: { game: SiteGame; up: string; front: bo
         <b>{game.title}</b>
         <LauncherIcon platform={game.platform} size={20} />
       </span>
-      <img className="box__cover" src={`${up}img/covers/${game.id}.webp`} alt="" width={300} height={450} decoding="async" />
+      <img className="box__cover" src={`${up}img/covers/${game.id}.webp`} alt="" width={300} height={450} loading={front ? undefined : "lazy"} decoding="async" />
     </li>
   );
 }

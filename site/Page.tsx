@@ -94,10 +94,10 @@ export function Page({ lang }: { lang: SiteLang }) {
             ))}
           </fieldset>
           <div className="tour__views">
-            {x.tour.screens.map((screen, i) => (
+            {x.tour.screens.map((screen) => (
               <article key={screen.id} data-screen={screen.id}>
                 <div className="shot">
-                  <img src={`${up}img/app/${lang}/${screen.id}.webp`} alt={screen.alt} width={2400} height={1500} loading={i ? "lazy" : undefined} decoding="async" />
+                  <img src={`${up}img/app/${lang}/${screen.id}.webp`} alt={screen.alt} width={2400} height={1500} loading="lazy" decoding="async" />
                 </div>
                 <Items items={screen.items} className="items--three" />
               </article>
