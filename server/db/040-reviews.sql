@@ -1,33 +1,5 @@
 set role ludex_owner;
 
-create table ludex.held_games (
-  member uuid not null references ludex.members on delete cascade,
-  kind text not null check (kind in ('guide', 'review')),
-  steam integer,
-  title_key text not null,
-  reason text,
-  created_at timestamptz not null default now(),
-  primary key (member, kind, title_key)
-);
-
-create function ludex.hold_game(who uuid, what text, steam integer, title_key text, why text) returns void
-language sql volatile as $$
-  insert into ludex.held_games as h (member, kind, steam, title_key, reason) values (who, what, steam, title_key, why)
-    on conflict on constraint held_games_pkey do update set steam = coalesce(excluded.steam, h.steam), reason = coalesce(excluded.reason, h.reason), created_at = now()
-$$;
-
-create function ludex.held_game(who uuid, what text, wanted_steam integer, wanted_key text) returns ludex.held_games
-language sql stable as $$
-  select h from ludex.held_games h
-    where h.member = who and h.kind = what and (h.steam = wanted_steam or h.title_key = wanted_key)
-    order by h.created_at desc limit 1
-$$;
-
-create function ludex.release_game(who uuid, what text, wanted_steam integer, wanted_key text) returns void
-language sql volatile as $$
-  delete from ludex.held_games h where h.member = who and h.kind = what and (h.steam = wanted_steam or h.title_key = wanted_key)
-$$;
-
 create table ludex.reviews (
   id uuid primary key default gen_random_uuid(),
   author uuid not null references ludex.members on delete cascade,
@@ -90,6 +62,11 @@ language sql immutable as $$
   select one_steam = other_steam or (one_key = other_key and (one_steam is null or other_steam is null))
 $$;
 
+create function ludex.review_marks(r ludex.reviews) returns bytea[]
+language sql stable as $$
+  select case when r.body is null and r.spoiler is null then ludex.text_marks(r.game) else ludex.text_marks(r.body, r.spoiler) end
+$$;
+
 create function ludex.checked_scores(raw jsonb) returns jsonb
 language sql immutable as $$
   select coalesce(jsonb_object_agg(key, round(value::numeric / 5)::integer * 5), '{}')
@@ -107,7 +84,7 @@ language sql stable as $$
     'friend', coalesce(ludex.friends_with(viewer, r.author), false),
     'steam', r.steam,
     'titleKey', r.title_key,
-    'game', r.game,
+    'game', case when r.hidden_at is null or viewer = r.author then r.game else '' end,
     'audience', r.audience,
     'overall', r.overall,
     'scores', r.scores,
@@ -152,8 +129,13 @@ declare
 begin
   return (
     with public_ones as materialized (
-      select r.overall, r.scores from ludex.reviews r join ludex.members m on m.id = r.author
+      select distinct on (r.author) r.overall, r.scores from ludex.reviews r join ludex.members m on m.id = r.author
       where ludex.same_game(r.steam, r.title_key, steam, title_key) and r.audience = 'everyone' and (m.suspended_until is null or m.suspended_until <= now())
+      order by r.author, r.updated_at desc, r.id
+    ), readable as materialized (
+      select distinct on (r.author) r from ludex.reviews r
+      where ludex.same_game(r.steam, r.title_key, steam, title_key) and ludex.readable_review(viewer, r)
+      order by r.author, r.updated_at desc, r.id
     )
     select jsonb_build_object(
       'count', (select count(*) from public_ones),
@@ -161,11 +143,10 @@ begin
       'scores', (select coalesce(jsonb_object_agg(c.key, c.mean), '{}') from (
         select s.key, round(avg(s.value::numeric))::integer as mean from public_ones p, jsonb_each(p.scores) s group by s.key) c),
       'reviews', (select coalesce(jsonb_agg(ludex.review_view(viewer, best.r) order by best.rank desc, best.useful desc, (best.r).updated_at desc), '[]') from (
-        select r, case when r.author = viewer then 2 when coalesce(ludex.friends_with(viewer, r.author), false) then 1 else 0 end as rank,
-          (select count(*) from ludex.review_votes v where v.review = r.id) as useful
-        from ludex.reviews r
-        where ludex.same_game(r.steam, r.title_key, steam, title_key) and ludex.readable_review(viewer, r)
-        order by 2 desc, 3 desc, r.updated_at desc limit 60) best)));
+        select o.r, case when (o.r).author = viewer then 2 when coalesce(ludex.friends_with(viewer, (o.r).author), false) then 1 else 0 end as rank,
+          (select count(*) from ludex.review_votes v where v.review = (o.r).id) as useful
+        from readable o
+        order by 2 desc, 3 desc, (o.r).updated_at desc limit 60) best)));
 end $$;
 
 create function ludex.friend_reviews() returns jsonb
@@ -177,7 +158,7 @@ begin
     select coalesce(jsonb_agg(ludex.review_view(me.id, recent.r) order by (recent.r).updated_at desc), '[]') from (
       select r from ludex.friendships f
       join ludex.reviews r on r.author = case when f.low = me.id then f.high else f.low end
-      where me.id in (f.low, f.high) and f.accepted_at is not null and ludex.readable_review(me.id, r)
+      where me.id in (f.low, f.high) and f.accepted_at is not null and r.hidden_at is null and ludex.readable_review(me.id, r)
       order by r.updated_at desc limit 20) recent);
 end $$;
 
@@ -205,7 +186,7 @@ begin
       'common', (select count(*) from common),
       'agreement', (select round(100 - avg(gap))::integer from common having count(*) >= 3),
       'reviews', (select coalesce(jsonb_agg(ludex.review_view(me.id, recent.r) order by (recent.r).updated_at desc), '[]')
-        from (select t.r from theirs t order by (t.r).updated_at desc limit 100) recent)));
+        from (select t.r from theirs t where wanted = me.id or (t.r).hidden_at is null order by (t.r).updated_at desc limit 100) recent)));
 end $$;
 
 create function ludex.save_review(steam integer, title_key text, game text, audience text, overall integer, scores jsonb, body text, spoiler text, lang text, minutes bigint, finished boolean) returns jsonb
@@ -219,6 +200,8 @@ declare
   old ludex.reviews;
   saved ludex.reviews;
   held ludex.held_games;
+  veiled ludex.held_games;
+  asks boolean := false;
 begin
   if char_length(tidy_body) > 280 or char_length(tidy_spoiler) > 1000 then
     perform ludex.fail(400, 'review_too_long');
@@ -233,7 +216,7 @@ begin
     order by (r.steam is not distinct from steam) desc, r.updated_at desc limit 1;
   if old.id is null then
     insert into ludex.reviews (author, steam, title_key, game, audience, overall, scores, body, spoiler, lang, minutes, finished)
-      values (me.id, steam, title_key, left(ludex.clean(game), 120), audience, overall, ludex.checked_scores(scores), tidy_body, tidy_spoiler, lang, played, coalesce(finished, false))
+      values (me.id, steam, title_key, ludex.safe_title(game, 120), audience, overall, ludex.checked_scores(scores), tidy_body, tidy_spoiler, lang, played, coalesce(finished, false))
       returning * into saved;
   else
     update ludex.reviews r set
@@ -243,17 +226,25 @@ begin
       scores = ludex.checked_scores(scores),
       body = tidy_body,
       spoiler = tidy_spoiler,
-      body_spoiler = r.body_spoiler and r.body is not distinct from tidy_body,
       lang = lang,
       minutes = played,
       finished = coalesce(finished, false),
       updated_at = now()
       where r.id = old.id returning * into saved;
   end if;
-  if (old.body, old.spoiler) is distinct from (saved.body, saved.spoiler) and (saved.body is not null or saved.spoiler is not null) then
-    held := ludex.held_game(me.id, 'review', saved.steam, saved.title_key);
-    if held.member is not null or saved.removed_reason is not null then
-      update ludex.reviews r set hidden_at = coalesce(r.hidden_at, now()), removed_reason = coalesce(r.removed_reason, held.reason)
+  if (old.id, old.body, old.spoiler) is distinct from (saved.id, saved.body, saved.spoiler) then
+    if saved.body is null and saved.spoiler is null then
+      held := ludex.held_game(me.id, 'review', null, null, ludex.review_marks(saved));
+    else
+      held := ludex.held_game(me.id, 'review', saved.steam, saved.title_key, ludex.review_marks(saved));
+      veiled := ludex.held_game(me.id, 'review', saved.steam, saved.title_key, ludex.review_marks(saved), true);
+      asks := saved.body_spoiler or veiled.id is not null or saved.removed_reason is not null;
+    end if;
+    if held.id is not null or asks then
+      update ludex.reviews r set
+        hidden_at = case when held.id is not null or r.removed_reason is not null then coalesce(r.hidden_at, now()) else r.hidden_at end,
+        removed_reason = coalesce(r.removed_reason, held.reason),
+        body_spoiler = r.body_spoiler or veiled.id is not null
         where r.id = saved.id returning * into saved;
       insert into ludex.review_reports (reporter, review, reason) values (me.id, saved.id, 'appeal') on conflict do nothing;
     end if;
@@ -273,7 +264,10 @@ declare
 begin
   delete from ludex.reviews r where r.id = review and r.author = me.id returning * into gone;
   if gone.hidden_at is not null then
-    perform ludex.hold_game(me.id, 'review', gone.steam, gone.title_key, gone.removed_reason);
+    perform ludex.hold_game(me.id, 'review', gone.steam, gone.title_key, ludex.review_marks(gone), gone.removed_reason);
+  end if;
+  if gone.body_spoiler then
+    perform ludex.hold_game(me.id, 'review', gone.steam, gone.title_key, ludex.review_marks(gone), null, true);
   end if;
 end $$;
 
@@ -309,7 +303,7 @@ begin
   if wanted.author = me.id or reason = 'appeal' then
     perform ludex.fail(400, 'own_review');
   end if;
-  if wanted.body is null and wanted.spoiler is null then
+  if wanted.body is null and wanted.spoiler is null and reason = 'spoiler' then
     perform ludex.fail(400, 'review_no_text');
   end if;
   perform ludex.limit_daily(me.id, 'report', 20);
@@ -362,9 +356,9 @@ begin
     where r.id = wanted.id;
   update ludex.review_reports r set closed_at = now() where r.review = wanted.id and r.closed_at is null;
   if decision = 'remove' then
-    perform ludex.hold_game(wanted.author, 'review', wanted.steam, wanted.title_key, why);
-  elsif wanted.hidden_at is not null then
-    perform ludex.release_game(wanted.author, 'review', wanted.steam, wanted.title_key);
+    perform ludex.hold_game(wanted.author, 'review', wanted.steam, wanted.title_key, ludex.review_marks(wanted), why);
+  elsif wanted.hidden_at is not null or (decision = 'keep' and wanted.body_spoiler) then
+    perform ludex.release_game(wanted.author, 'review', wanted.steam, wanted.title_key, ludex.review_marks(wanted));
   end if;
   insert into ludex.moderation_log (moderator, target, review, review_game, action, reason)
     values (me.id, wanted.author, wanted.id, wanted.game, 'review_' || decision, why);
@@ -388,7 +382,7 @@ begin
     'reviews', (select coalesce(jsonb_agg(to_jsonb(v) - 'author'), '[]') from ludex.reviews v where v.author = me.id),
     'reviewsFoundUseful', (select coalesce(jsonb_agg(r.game), '[]') from ludex.review_votes v join ludex.reviews r on r.id = v.review where v.member = me.id),
     'reviewReportsSent', (select coalesce(jsonb_agg(jsonb_build_object('reason', r.reason, 'detail', r.detail, 'at', r.created_at, 'closedAt', r.closed_at)), '[]') from ludex.review_reports r where r.reporter = me.id),
-    'heldGames', (select coalesce(jsonb_agg(to_jsonb(h) - 'member'), '[]') from ludex.held_games h where h.member = me.id),
+    'heldGames', (select coalesce(jsonb_agg(to_jsonb(h) - 'member' - 'id' - 'marks'), '[]') from ludex.held_games h where h.member = me.id),
     'decisions', (select coalesce(jsonb_agg(jsonb_build_object('action', l.action, 'guide', l.guide_title, 'review', l.review_game, 'reason', l.reason, 'at', l.created_at)), '[]') from ludex.moderation_log l where l.target = me.id));
 end $$;
 

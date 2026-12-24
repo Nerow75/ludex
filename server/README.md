@@ -88,6 +88,7 @@ Pour un nouveau contenu de la base : copier le dossier `server` sur le NAS sans 
 | Fichier | Contenu | Sur une base déjà installée |
 |---|---|---|
 | `010`, `020` | profils, guides (Ludex 0.4) | ne plus changer |
+| `035` | textes retenus après un retrait, liens (Ludex 0.5) | passé par `update.sh` |
 | `040` | avis des joueurs (Ludex 0.5) | passé par `update.sh` |
 | `050` | règles renforcées (Ludex 0.5) | passé par `update.sh` |
 | `090` | liste des fonctions ouvertes au public | repassé à chaque mise à jour |

@@ -11,7 +11,7 @@ docker inspect "$db" >/dev/null 2>&1 || stop "pas de conteneur \"$db\", ou Docke
 [ -n "$(find data/avant-ludex -name complete -mtime -1 2>/dev/null)" ] || stop "fais d'abord une copie de ta base : sh first-backup.sh"
 
 started=$(ask 'select pg_postmaster_start_time()')
-cat db/040-reviews.sql db/050-hardening.sql db/090-access.sql | docker exec -i "$db" psql -h 127.0.0.1 -U postgres -d postgres -q -1 -v ON_ERROR_STOP=1 >/dev/null || stop "la mise a jour a echoue, la base est revenue comme avant."
+cat db/035-holds.sql db/040-reviews.sql db/050-hardening.sql db/090-access.sql | docker exec -i "$db" psql -h 127.0.0.1 -U postgres -d postgres -q -1 -v ON_ERROR_STOP=1 >/dev/null || stop "la mise a jour a echoue, la base est revenue comme avant."
 [ "$(ask 'select pg_postmaster_start_time()')" = "$started" ] || stop "la base a redemarre pendant la mise a jour : sh check.sh"
 docker compose restart api
 i=0

@@ -7,7 +7,6 @@ import {
   hubVoteReview,
   hubWithdrawReview,
   loadHub,
-  REVIEW_REASONS,
   type Game,
   type GameReviews,
   type MemberReviews,
@@ -18,7 +17,7 @@ import { formatPlaytime } from "../lib/format";
 import { formatNumber, lang, t } from "../lib/i18n";
 import { remember, remembered } from "../lib/library";
 import { sendsTitleOnOpen } from "../lib/playerGuides";
-import { bodyVeil, canReport, friendsAverage, isFinished, putReview, scoreGap, sortPlayerReviews, SPOILER_GUARDS, type SpoilerGuard } from "../lib/playerReviews";
+import { bodyVeil, friendsAverage, isFinished, putReview, reportReasons, scoreGap, sortPlayerReviews, SPOILER_GUARDS, type SpoilerGuard } from "../lib/playerReviews";
 import { CRITERION_LABEL, formatScore, ratedCriteria, scoreOf, verdictOf } from "../lib/review";
 
 const FIRST = 4;
@@ -195,10 +194,11 @@ interface CardProps {
 }
 
 export function ReviewCard({ review: r, guard, finished, canAct, onChange, onEdit, onGame, withGame = false, withAuthor = true }: CardProps) {
+  const reasons = reportReasons(r, withGame);
   const [read, setRead] = useState(false);
   const [spoiled, setSpoiled] = useState(false);
   const [asking, setAsking] = useState<"report" | "withdraw" | null>(null);
-  const [reason, setReason] = useState<ReviewReason>("spoiler");
+  const [reason, setReason] = useState<ReviewReason>(reasons[0] ?? "other");
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState<{ text: string; error: boolean } | null>(null);
   const tx = t.review.players;
@@ -272,7 +272,7 @@ export function ReviewCard({ review: r, guard, finished, canAct, onChange, onEdi
         {asking === "report" && (
           <form className="ach__acts" onSubmit={report}>
             <select className="pick" aria-label={hub.reasonLabel} value={reason} onChange={(e) => setReason(e.target.value as ReviewReason)}>
-              {REVIEW_REASONS.map((x) => <option key={x} value={x}>{tx.reasons[x]}</option>)}
+              {reasons.map((x) => <option key={x} value={x}>{tx.reasons[x]}</option>)}
             </select>
             <button type="submit" className="ach__act" data-nav disabled={busy}>{hub.send}</button>
             <button type="button" className="ach__act" data-nav onClick={() => setAsking(null)}>{hub.cancel}</button>
@@ -295,7 +295,7 @@ export function ReviewCard({ review: r, guard, finished, canAct, onChange, onEdi
             ) : (
               <>
                 <button type="button" className="ach__act ach__act--toggle" data-nav aria-pressed={r.voted} disabled={busy} onClick={vote}>{r.useful > 0 ? tx.usefulCount(r.useful) : tx.useful}</button>
-                {canReport(r) && <button type="button" className="ach__act" data-nav onClick={() => setAsking("report")}>{tx.report}</button>}
+                {reasons.length > 0 && <button type="button" className="ach__act" data-nav onClick={() => setAsking("report")}>{tx.report}</button>}
               </>
             )}
           </div>

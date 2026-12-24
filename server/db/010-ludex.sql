@@ -262,33 +262,6 @@ begin
   return ludex.own_profile(ludex.current_member(true));
 end $$;
 
-create function ludex.sync_play(minutes bigint, games integer, finished integer, perfect integer, top jsonb) returns jsonb
-language plpgsql volatile security definer set search_path = '' as $$
-#variable_conflict use_variable
-declare
-  me ludex.members := ludex.current_member();
-  kept jsonb := '[]';
-begin
-  perform ludex.limit_daily(me.id, 'sync', 200);
-  if me.share_top and jsonb_typeof(top) = 'array' then
-    select coalesce(jsonb_agg(jsonb_build_object('title', left(ludex.clean(e ->> 'title'), 120), 'minutes', case when me.share_time then least(greatest((e ->> 'minutes')::numeric, 0), 21081600)::bigint end)), '[]')
-      into kept
-      from (select e from jsonb_array_elements(top) with ordinality x(e, n) where jsonb_typeof(e) = 'object' and ludex.clean(e ->> 'title') is not null order by n limit 5) firsts;
-  end if;
-  update ludex.members m set
-    minutes = case when m.share_time then minutes end,
-    games = games,
-    finished = finished,
-    perfect = perfect,
-    top = kept,
-    synced_at = now()
-    where m.id = me.id returning * into me;
-  return ludex.own_profile(me);
-exception
-  when check_violation or invalid_text_representation or numeric_value_out_of_range then
-    perform ludex.fail(400, 'invalid');
-end $$;
-
 create function ludex.find_member(query text) returns jsonb
 language plpgsql volatile security definer set search_path = '' as $$
 #variable_conflict use_variable

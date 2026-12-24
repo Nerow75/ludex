@@ -351,7 +351,7 @@ begin
   perform t.eq('heures coupées : jamais reprises dans un avis', r -> 'minutes', 'null'::jsonb);
 
   two := (select id from ludex.reviews where author = t.id('Ben') and title_key = 'hades');
-  perform t.eq('une note seule ne se signale pas', t.as('Cleo', format('ludex.report_review(%L, ''spam'')', two)) ->> 'error', 'PT400 review_no_text');
+  perform t.eq('une note seule n''a pas de spoiler', t.as('Cleo', format('ludex.report_review(%L, ''spoiler'')', two)) ->> 'error', 'PT400 review_no_text');
   perform t.as(x, format('ludex.report_review(%L, ''spoiler'')', one)) from unnest(array['Ben', 'Cleo']) x;
   perform t.eq('comptes du jour : ne cachent rien', (select body_spoiler from ludex.reviews where id = one), false);
   update ludex.members set created_at = now() - interval '3 days';
@@ -468,5 +468,61 @@ begin
   update ludex.held_games set created_at = now() - interval '13 months';
   perform ludex.purge();
   perform t.eq('retenues oubliées après douze mois', (select count(*) from ludex.held_games), 0::bigint);
+  perform t.join(x) from unnest(array['Cleo', 'Dan', 'Eva']) x;
+  delete from ludex.reviews;
+  delete from ludex.held_games;
+  perform t.as('Ben', format(review, null, 'tunic', 'Tunic', 'everyone', 100, '{"story":100}', null, null, 0, false));
+  perform t.as('Cleo', format(review, 553420, 'tunic', 'Tunic', 'everyone', 90, '{"story":90}', null, null, 0, false));
+  perform t.as('Ana', format(review, n, 'tunic', 'Tunic', 'everyone', 0, '{"story":0}', null, null, 0, false)) from generate_series(1, 40) n;
+  r := t.as('Dan', 'ludex.game_reviews(null, ''tunic'')');
+  perform t.eq('une voix par joueur : quarante notes n''en font qu''une', (r ->> 'count') || ' ' || (r ->> 'average') || ' ' || (r -> 'scores' ->> 'story'), '3 63 63');
+  perform t.eq('une voix par joueur : une ligne aussi', jsonb_array_length(r -> 'reviews'), 3);
+  perform t.as('Cleo', format(review, null, 'tunic', 'Tunic', 'everyone', 0, '{}', null, null, 0, false));
+  perform t.as('Cleo', format(review, 553420, 'autre', 'Tunic', 'everyone', 0, '{}', null, null, 0, false));
+  r := t.as('Dan', 'ludex.game_reviews(553420, ''tunic'')');
+  perform t.eq('deux façons de nommer le jeu : une seule voix', (select count(*) from jsonb_array_elements(r -> 'reviews') x where x ->> 'author' = 'Cleo'), 1::bigint);
+
+  delete from ludex.reviews;
+  r := t.as('Ana', format(review, null, 'tunic', 'Tunic', 'everyone', 90, '{}', 'Bande de nuls', null, 0, false));
+  perform t.as('Modo', format('ludex.mod_review(%L, ''remove'', ''insulte'')', r ->> 'id'));
+  perform t.eq('même texte sous un autre nom de jeu : caché', t.as('Ana', format(review, 553420, 'autre', 'Autre', 'everyone', 90, '{}', 'BANDE, de nuls !', null, 0, false)) ->> 'hidden', 'true');
+  perform t.eq('même texte glissé dans la partie cachée : caché', t.as('Ana', format(review, 77, 'encore', 'Encore', 'everyone', 90, '{}', 'Bon jeu', 'bande de nuls', 0, false)) ->> 'hidden', 'true');
+  perform t.eq('un autre texte ailleurs reste libre', t.as('Ana', format(review, 78, 'libre', 'Libre', 'everyone', 90, '{}', 'Bon jeu', null, 0, false)) ->> 'hidden', 'false');
+  r := t.as('Ana', format(guide, null, 9, 'outer', 'Outer Wilds', 'Le début', words || ' Regarde les étoiles.'));
+  perform t.as('Modo', format('ludex.mod_guide(%L, true, ''pub'')', r ->> 'id'));
+  perform t.as('Ana', format('ludex.delete_guide(%L)', r ->> 'id'));
+  perform t.eq('guide retiré, sous un autre nom de jeu : caché', t.as('Ana', format(guide, null, 10, 'ailleurs', 'Ailleurs', 'Le début', words || ' Regarde les étoiles.')) ->> 'hidden', 'true');
+
+  delete from ludex.reviews;
+  delete from ludex.held_games;
+  r := t.as('Ana', format(review, 5, 'celeste', 'Celeste', 'everyone', 90, '{}', 'Elle arrive au sommet', null, 0, false));
+  one := (r ->> 'id')::uuid;
+  perform t.as('Modo', format('ludex.mod_review(%L, ''spoiler'')', one));
+  r := t.as('Ana', format(review, 5, 'celeste', 'Celeste', 'everyone', 90, '{}', 'Elle arrive au sommet.', null, 0, false));
+  perform t.eq('voile d''un modérateur : une lettre de plus ne l''enlève pas', (r ->> 'bodySpoiler') || ' ' || (r ->> 'hidden'), 'true false');
+  perform t.eq('texte voilé modifié : revient dans la file', t.as('Modo', 'ludex.mod_queue()') -> 'reviews' -> 0 -> 'reports' -> 0 ->> 'reason', 'appeal');
+  perform t.as('Ana', format('ludex.delete_review(%L)', one));
+  r := t.as('Ana', format(review, 5, 'celeste', 'Celeste', 'everyone', 90, '{}', 'Elle arrive tout en haut', null, 0, false));
+  perform t.eq('texte voilé, effacé, republié : voilé, pas caché', (r ->> 'bodySpoiler') || ' ' || (r ->> 'hidden'), 'true false');
+  perform t.as('Modo', format('ludex.mod_review(%L, ''keep'')', r ->> 'id'));
+  r := t.as('Ana', format(review, 5, 'celeste', 'Celeste', 'everyone', 90, '{}', 'Une belle montée', null, 0, false));
+  perform t.eq('voile levé par un modérateur : la suite est libre', (r ->> 'bodySpoiler') || ' ' || (r ->> 'hidden'), 'false false');
+
+  perform t.eq('titre de jeu : pas de lien', t.as('Ana', format(review, 6, 'pub', 'va sur evil.com/x', 'everyone', 90, '{}', null, null, 0, false)) ->> 'game', 'va sur evil com x');
+  perform t.eq('titre de jeu : lien séparé refusé aussi', ludex.has_link(ludex.safe_title(x, 120)), false) from unnest(array['evil . com', 'hxxps://evil.com', 'www.evil.com', 'evil[.]com', 'a.b.com']) x;
+  perform t.eq('titre de jeu : les vrais restent lisibles', ludex.safe_title(x, 120), y) from (values ('Agar.io', 'Agar io'), ('S.T.A.L.K.E.R. 2', 'S.T.A.L.K.E.R. 2'), ('NieR:Automata', 'NieR:Automata'), ('Baldur''s Gate 3', 'Baldur''s Gate 3')) v(x, y);
+  perform t.eq('titre dans un guide : pas de lien', t.as('Ana', format(guide, null, 6, 'pub', 'truc.gg', 'Un guide', words || ' Encore un.')) ->> 'game', 'truc gg');
+  perform t.eq('titre dans les jeux préférés : pas de lien', t.as('Cleo', 'ludex.sync_play(1, 1, 0, 0, ''[{"title":"truc.gg","minutes":1}]'')') -> 'stats' -> 'top' -> 0 ->> 'title', 'truc gg');
+  r := t.as('Ana', format(review, null, 'insulte', 'Cleo est nulle', 'everyone', 10, '{}', null, null, 0, false));
+  one := (r ->> 'id')::uuid;
+  perform t.eq('note seule : pas de spoiler à signaler', t.as('Cleo', format('ludex.report_review(%L, ''spoiler'')', one)) ->> 'error', 'PT400 review_no_text');
+  update ludex.members set created_at = now() - interval '3 days';
+  perform t.as(x, format('ludex.report_review(%L, ''insult'')', one)) from unnest(array['Cleo', 'Dan', 'Eva']) x;
+  r := t.as('Dan', 'ludex.game_reviews(null, ''insulte'')');
+  perform t.eq('titre signalé : caché, la note reste', (r ->> 'count') || (r -> 'reviews' -> 0 ->> 'game'), '1');
+  perform t.eq('titre signalé : absent de la page du joueur', (select count(*) from jsonb_array_elements(t.as('Dan', format('ludex.member_reviews(%L)', t.id('Ana'))) -> 'reviews') x where x ->> 'id' = one::text), 0::bigint);
+  perform t.eq('titre signalé : son auteur le voit', (select x ->> 'game' from jsonb_array_elements(t.as('Ana', 'ludex.member_reviews()') -> 'reviews') x where x ->> 'id' = one::text), 'Cleo est nulle');
+  perform t.as('Ana', format('ludex.delete_review(%L)', one));
+  perform t.eq('titre signalé, effacé, republié : caché', t.as('Ana', format(review, null, 'insulte', 'Cleo est nulle', 'everyone', 10, '{}', null, null, 0, false)) ->> 'hidden', 'true');
 end $$;
 \echo TOUT EST BON

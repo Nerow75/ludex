@@ -12,19 +12,6 @@ language sql immutable as $$
     or raw ~ '^[\u10A0-\u10FF0-9 ._-]+$'
 $$;
 
-create or replace function ludex.has_link(raw text) returns boolean
-language sql immutable as $$
-  select coalesce(
-    raw ~* '(h(tt|xx)ps?:|www\.|[[:alnum:]-]+\.(com|net|org|fr|gg|io|ru|xyz|me|tv|link|shop|site|top|co|ly|cc|app|dev|info|biz|eu)([^[:alnum:]]|$))'
-    or raw ~* '[[:alnum:]-]\.[a-z]{2,}/[^[:space:]]'
-    or raw ~* '[[:alnum:]-]( +\. *(com|net|org|gg|io|ru|xyz)| *[[({] *(\.|dot|point) *[])}] *[a-z]{2,})([^[:alnum:]]|$)', false)
-$$;
-
-create or replace function ludex.folded(raw text) returns text
-language sql immutable as $$
-  select translate(regexp_replace(lower(normalize(raw, NFKD)), '[^[:alnum:]]', '', 'g'), '013457ı', 'oieasti')
-$$;
-
 create or replace function ludex.checked_name(raw text, self uuid) returns text
 language plpgsql stable as $$
 declare
@@ -120,6 +107,33 @@ exception
     perform ludex.fail(400, 'invalid');
 end $$;
 
+create or replace function ludex.sync_play(minutes bigint, games integer, finished integer, perfect integer, top jsonb) returns jsonb
+language plpgsql volatile security definer set search_path = '' as $$
+#variable_conflict use_variable
+declare
+  me ludex.members := ludex.current_member();
+  kept jsonb := '[]';
+begin
+  perform ludex.limit_daily(me.id, 'sync', 200);
+  if me.share_top and jsonb_typeof(top) = 'array' then
+    select coalesce(jsonb_agg(jsonb_build_object('title', ludex.safe_title(e ->> 'title', 120), 'minutes', case when me.share_time then least(greatest((e ->> 'minutes')::numeric, 0), 21081600)::bigint end)), '[]')
+      into kept
+      from (select e from jsonb_array_elements(top) with ordinality x(e, n) where jsonb_typeof(e) = 'object' and ludex.safe_title(e ->> 'title', 120) is not null order by n limit 5) firsts;
+  end if;
+  update ludex.members m set
+    minutes = case when m.share_time then minutes end,
+    games = games,
+    finished = finished,
+    perfect = perfect,
+    top = kept,
+    synced_at = now()
+    where m.id = me.id returning * into me;
+  return ludex.own_profile(me);
+exception
+  when check_violation or invalid_text_representation or numeric_value_out_of_range then
+    perform ludex.fail(400, 'invalid');
+end $$;
+
 create or replace function ludex.purge() returns void
 language plpgsql volatile set search_path = '' as $$
 begin
@@ -157,10 +171,10 @@ begin
   if guide is null then
     perform ludex.limit_daily(me.id, 'guide', 20);
     insert into ludex.guides (author, steam, title_key, game, achievement, achievement_name, title, body, lang, fingerprint)
-      values (me.id, steam, title_key, left(ludex.clean(game), 120), achievement, left(ludex.clean(achievement_name), 120), tidy_title, tidy_body, lang, mark)
+      values (me.id, steam, title_key, ludex.safe_title(game, 120), achievement, ludex.safe_title(achievement_name, 120), tidy_title, tidy_body, lang, mark)
       returning * into saved;
-    held := ludex.held_game(me.id, 'guide', steam, title_key);
-    if held.member is not null then
+    held := ludex.held_game(me.id, 'guide', steam, title_key, array[mark]);
+    if held.id is not null then
       update ludex.guides g set hidden_at = now(), removed_reason = held.reason where g.id = saved.id returning * into saved;
       insert into ludex.guide_reports (reporter, guide, reason) values (me.id, saved.id, 'appeal');
     end if;
@@ -192,7 +206,7 @@ declare
 begin
   delete from ludex.guides g where g.id = guide and g.author = me.id returning * into gone;
   if gone.hidden_at is not null then
-    perform ludex.hold_game(me.id, 'guide', gone.steam, gone.title_key, gone.removed_reason);
+    perform ludex.hold_game(me.id, 'guide', gone.steam, gone.title_key, array[gone.fingerprint], gone.removed_reason);
   end if;
 end $$;
 
@@ -221,9 +235,9 @@ begin
     where g.id = wanted.id;
   update ludex.guide_reports r set closed_at = now() where r.guide = wanted.id and r.closed_at is null;
   if not keep then
-    perform ludex.hold_game(wanted.author, 'guide', wanted.steam, wanted.title_key, why);
+    perform ludex.hold_game(wanted.author, 'guide', wanted.steam, wanted.title_key, array[wanted.fingerprint], why);
   elsif wanted.hidden_at is not null then
-    perform ludex.release_game(wanted.author, 'guide', wanted.steam, wanted.title_key);
+    perform ludex.release_game(wanted.author, 'guide', wanted.steam, wanted.title_key, array[wanted.fingerprint]);
   end if;
   insert into ludex.moderation_log (moderator, target, guide, guide_title, action, reason)
     values (me.id, wanted.author, wanted.id, wanted.title, case when keep then 'guide_keep' else 'guide_remove' end, why);

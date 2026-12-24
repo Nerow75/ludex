@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { GameReviews, PlayerReview } from "./api";
-import { bodyVeil, canReport, friendsAverage, isFinished, putReview, scoreGap, sortPlayerReviews } from "./playerReviews";
+import { bodyVeil, friendsAverage, isFinished, putReview, reportReasons, scoreGap, sortPlayerReviews } from "./playerReviews";
 
 const avis = (id: string, over: Partial<PlayerReview> = {}): PlayerReview => ({
   id, author: "Ana", mine: false, friend: false, game: "Hades", gameId: null, audience: "everyone", overall: 80, scores: {}, body: "Bien", spoiler: null,
@@ -39,7 +39,13 @@ describe("avis des joueurs", () => {
     expect(friendsAverage(found([avis("c")]))).toBeNull();
     expect([scoreGap(85, 70), scoreGap(null, 70), scoreGap(85, null)]).toEqual([15, null, null]);
   });
-  it("ne signale ni mon avis ni une note sans texte", () => {
-    expect([avis("a"), avis("a", { mine: true }), avis("a", { body: null }), avis("a", { body: null, spoiler: "fin" })].map(canReport)).toEqual([true, false, false, true]);
+  it("propose les motifs de signalement selon ce qui est affiché", () => {
+    const seul = avis("a", { body: null });
+    expect(reportReasons(avis("a"), false)).toContain("spoiler");
+    expect(reportReasons(avis("a", { body: null, spoiler: "fin" }), false)).toContain("spoiler");
+    expect(reportReasons(avis("a", { mine: true }), true)).toEqual([]);
+    expect(reportReasons(seul, false)).toEqual([]);
+    expect(reportReasons(seul, true)).toContain("insult");
+    expect(reportReasons(seul, true)).not.toContain("spoiler");
   });
 });
