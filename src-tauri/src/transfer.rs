@@ -980,10 +980,11 @@ mod tests {
 
     #[test]
     fn impossible_dates_and_times_are_not_imported() {
-        let mut data = UserData::default();
-        data.launched = [("steam:1".to_string(), u64::MAX), ("steam:2".to_string(), 1_700_000_000)].into();
-        data.playtime = [("steam:1".to_string(), u64::MAX), ("steam:2".to_string(), 60)].into();
-        let data = sanitize(data);
+        let data = sanitize(UserData {
+            launched: [("steam:1".to_string(), u64::MAX), ("steam:2".to_string(), 1_700_000_000)].into(),
+            playtime: [("steam:1".to_string(), u64::MAX), ("steam:2".to_string(), 60)].into(),
+            ..Default::default()
+        });
         assert_eq!(data.launched.keys().collect::<Vec<_>>(), ["steam:2"]);
         assert_eq!(data.playtime.keys().collect::<Vec<_>>(), ["steam:2"]);
         let good = session("steam:1", 1_700_000_000, 60);
