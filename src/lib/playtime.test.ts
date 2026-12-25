@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { jeu } from "../test/jeu";
-import { ludexCounts, onlyDigits, sessionSecs, timeFields, totalMinutes, typedMinutes } from "./playtime";
+import { ludexCounts, onlyDigits, sessionSecs, stepTime, timeFields, totalMinutes, typedMinutes } from "./playtime";
 
 describe("durée saisie", () => {
   it("heures et minutes, un champ vide vaut zéro", () => {
@@ -32,6 +32,18 @@ describe("sessionSecs", () => {
   it("sessions regroupées de plus de 24 heures : la durée mesurée reste permise", () => {
     expect(sessionSecs({ hours: "30", minutes: "0" }, 30 * 3600)).toBe(30 * 3600);
     expect(sessionSecs({ hours: "31", minutes: "0" }, 30 * 3600)).toBeNull();
+  });
+});
+
+describe("durée changée sans clavier", () => {
+  it("une heure ou cinq minutes à la fois, avec la retenue", () => {
+    expect(stepTime({ hours: "1", minutes: "30" }, "hours", 1)).toEqual({ hours: "2", minutes: "30" });
+    expect(stepTime({ hours: "1", minutes: "58" }, "minutes", 1)).toEqual({ hours: "2", minutes: "3" });
+    expect(stepTime({ hours: "2", minutes: "0" }, "minutes", -1)).toEqual({ hours: "1", minutes: "55" });
+  });
+  it("jamais sous zéro, champ vide compté comme zéro", () => {
+    expect(stepTime({ hours: "0", minutes: "3" }, "minutes", -1)).toEqual({ hours: "0", minutes: "0" });
+    expect(stepTime({ hours: "", minutes: "" }, "hours", 1)).toEqual({ hours: "1", minutes: "0" });
   });
 });
 

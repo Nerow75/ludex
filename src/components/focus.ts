@@ -32,17 +32,24 @@ export function markFocus(): FocusMark {
  * Rend le focus à l'élément relevé par `markFocus` après la fermeture d'un champ sur place (Entrée
  * ou Échap), une fois que React a retiré le champ (`setTimeout` plutôt que `requestAnimationFrame`,
  * freiné quand la fenêtre est en arrière-plan). S'il a disparu (bouton remplacé par le champ puis
- * recréé), l'élément revenu au même endroit du DOM le reçoit. Rien si le focus est déjà ailleurs.
+ * recréé), l'élément revenu au même endroit du DOM le reçoit, ou son voisin le plus proche si la
+ * ligne a été supprimée. Rien si le focus est déjà ailleurs.
  */
 export function restoreFocus(mark: FocusMark) {
   if (!mark) return;
   window.setTimeout(() => {
     if (currentFocus()) return;
     if (mark.el.isConnected) return mark.el.focus();
-    let back: Element | undefined = document.body;
-    for (const i of mark.path) back = back?.children[i];
-    const target = back instanceof HTMLElement && back.matches(FOCUSABLE) ? back : back?.querySelector<HTMLElement>(FOCUSABLE);
-    target?.focus();
+    const chain: Element[] = [document.body];
+    for (const i of mark.path) {
+      const { children } = chain[0];
+      if (!children.length) break;
+      chain.unshift(children[Math.min(i, children.length - 1)]);
+    }
+    for (const at of chain) {
+      const target = at.matches(FOCUSABLE) ? at : at.querySelector(FOCUSABLE);
+      if (target instanceof HTMLElement) return target.focus();
+    }
   }, 0);
 }
 

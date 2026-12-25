@@ -468,7 +468,7 @@ kbd {
 .fmenu__open[aria-expanded="true"] { color: var(--lx-text); background: var(--lx-control-hover); }
 .fmenu__open em { min-width: 1.6em; padding: 0 .4em; border-radius: var(--lx-radius-full); background: var(--lx-accent); color: var(--lx-on-accent); font: var(--lx-weight-medium) var(--lx-fs-xs)/1.6 var(--lx-font-body); text-align: center; }
 .fmenu__panel {
-  position: absolute; z-index: 5; right: 0; top: calc(100% + var(--lx-space-2)); width: min(680px, 100vw - 2 * var(--lx-space-12)); display: flex; flex-direction: column;
+  position: absolute; z-index: 5; right: 0; top: calc(100% + var(--lx-space-2)); width: min(672px, 100vw - 2 * var(--lx-space-12)); display: flex; flex-direction: column;
   border: 1px solid var(--lx-border); border-radius: var(--lx-radius-l); background: var(--lx-surface); box-shadow: var(--lx-elev-2); animation: fade-in var(--lx-dur-2) var(--lx-ease);
 }
 .fmenu__rows { display: flex; flex-direction: column; gap: var(--lx-space-4); padding: var(--lx-space-4); max-height: min(60vh, 560px); overflow-y: auto; }
@@ -1089,11 +1089,14 @@ button.stat:hover .stat__label svg { opacity: 1; }
 .sessions__fix { align-self: center; border-color: transparent; background: none; }
 .sessions__secs + .sessions__fix { margin-left: calc(-1 * var(--lx-space-1)); }
 .sessions-panel { display: flex; flex-direction: column; gap: var(--lx-space-3); min-width: 0; }
+.sessions-panel > .saves__msg:empty { display: none; }
+.sessions-panel .sessions__row { align-items: center; flex-wrap: wrap; }
+.sessions-panel .sessions__row > span:first-child { white-space: nowrap; }
 .sessions__total { display: flex; align-items: center; flex-wrap: wrap; gap: var(--lx-space-3); }
 .sessions__total strong { font-size: var(--lx-fs-l); font-weight: var(--lx-weight-medium); font-variant-numeric: tabular-nums; }
 .sessions__total .btn-ghost, .time-form .btn-ghost { height: var(--lx-control-m); padding: 0 var(--lx-space-3); font-size: var(--lx-fs-s); }
 .time-form { display: flex; align-items: center; flex-wrap: wrap; gap: var(--lx-space-2); }
-.sessions__row .time-form { margin-left: auto; justify-content: flex-end; }
+.sessions__row .time-form { flex: 1 1 360px; justify-content: flex-end; }
 .time-form__field { display: inline-flex; align-items: center; gap: var(--lx-space-1); color: var(--lx-text-3); font-size: var(--lx-fs-s); }
 .time-form__input { width: 64px; text-align: center; font-family: var(--lx-font-figure); }
 .time-form__input[aria-invalid="true"] { border-color: var(--lx-danger); }
@@ -1291,14 +1294,14 @@ button.stat:hover .stat__label svg { opacity: 1; }
 .saves__list .path { flex: 1 1 200px; min-width: 0; }
 .saves__list .btn-ghost, .saves__acts .btn-ghost { height: var(--lx-control-m); padding: 0 var(--lx-space-3); font-size: var(--lx-fs-s); }
 .saves__list > li > .btn-ghost { margin-left: auto; }
-.saves__copy { flex: 1 1 240px; min-width: 0; display: flex; flex-direction: column; }
+.saves__copy { flex: 1 1 240px; min-width: 0; padding: var(--lx-space-1) 0; display: flex; flex-direction: column; }
 .saves__name { overflow-wrap: anywhere; }
 .saves__list .is-kept .saves__name { font-weight: var(--lx-weight-medium); }
 .saves__tools { display: inline-flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; gap: var(--lx-space-2); margin-left: auto; }
 .btn-ghost:disabled { opacity: var(--lx-opacity-disabled); }
 .btn-ghost:disabled:hover { background: var(--lx-control-bg); }
 .saves__meta { font-size: var(--lx-fs-s); color: var(--lx-text-3); font-variant-numeric: tabular-nums; }
-.saves__confirm { display: inline-flex; align-items: center; gap: var(--lx-space-2); margin-left: auto; flex-wrap: wrap; color: var(--lx-warning); }
+.saves__confirm { display: inline-flex; align-items: center; gap: var(--lx-space-2); margin-left: auto; flex-wrap: wrap; justify-content: flex-end; color: var(--lx-warning); }
 .saves__acts { display: flex; align-items: center; gap: var(--lx-space-3); flex-wrap: wrap; }
 .saves__note { font-size: var(--lx-fs-xs); color: var(--lx-text-3); min-width: 0; overflow: hidden; text-overflow: ellipsis; }
 .saves__note .path { display: inline; }

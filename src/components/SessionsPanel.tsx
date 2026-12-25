@@ -1,10 +1,10 @@
-import { useState, type KeyboardEvent, type ReactNode } from "react";
+import { useEffect, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
 import { editSession, PLATFORM_LABEL, setPlaytime, type CorrectedPlaytime, type Game, type PastSession } from "../lib/api";
 import { formatDate, formatDateTime, formatDuration, formatPlaytime } from "../lib/format";
 import { t } from "../lib/i18n";
-import { ludexCounts, onlyDigits, sessionSecs, timeFields, totalMinutes, type TimeFields } from "../lib/playtime";
+import { ludexCounts, onlyDigits, sessionSecs, stepTime, timeFields, totalMinutes, type TimeFields } from "../lib/playtime";
 import { PencilIcon } from "./Icons";
-import { markFocus, restoreFocus } from "./focus";
+import { markFocus, restoreFocus, type FocusMark } from "./focus";
 
 const SHOWN = 50;
 const TOTAL = "total";
@@ -43,6 +43,7 @@ function TimeForm({ label, minutes, maxHours, busy, read, onSave, onCancel, chil
     <label className="time-form__field">
       <input
         className="inline-input time-form__input"
+        data-nav-pad
         inputMode="numeric"
         maxLength={max}
         value={fields[key]}
@@ -51,6 +52,11 @@ function TimeForm({ label, minutes, maxHours, busy, read, onSave, onCancel, chil
         aria-label={`${label}, ${name}`}
         aria-invalid={value === null}
         autoComplete="off"
+        onKeyDown={(e) => {
+          if (e.key !== "ArrowUp" && e.key !== "ArrowDown") return;
+          e.preventDefault();
+          setFields(stepTime(fields, key, e.key === "ArrowUp" ? 1 : -1));
+        }}
         onChange={(e) => setFields({ ...fields, [key]: onlyDigits(e.target.value) })}
       />
       <span aria-hidden="true">{key === "hours" ? text.hoursShort : text.minutesShort}</span>
@@ -76,22 +82,22 @@ interface Props {
 export function SessionsPanel({ game, history, onCorrected }: Props) {
   const text = t.fiche.sessions;
   const [editing, setEditing] = useState<string | null>(null);
-  const [opener, setOpener] = useState<ReturnType<typeof markFocus>>(null);
+  const opener = useRef<FocusMark>(null);
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState<{ text: string; error?: boolean } | null>(null);
+  useEffect(() => {
+    if (editing === null) restoreFocus(opener.current);
+  }, [editing]);
   if (!history) return <p className="fiche__note">{text.loading}</p>;
 
   const total = history.reduce((n, s) => n + s.secs, 0);
   const counted = ludexCounts(game);
   const open = (key: string) => {
-    setOpener(markFocus());
+    opener.current = markFocus();
     setMessage(null);
     setEditing(key);
   };
-  const close = () => {
-    setEditing(null);
-    restoreFocus(opener);
-  };
+  const close = () => setEditing(null);
   const correct = async (job: Promise<CorrectedPlaytime>, done: string) => {
     setBusy(true);
     try {
@@ -131,7 +137,7 @@ export function SessionsPanel({ game, history, onCorrected }: Props) {
         </div>
       )}
       <p className="fiche__note">{history.length ? text.summary(history.length, formatDuration(total)) : text.none}</p>
-      {message && <p className={message.error ? "saves__msg is-error" : "saves__msg"} role="status">{message.text}</p>}
+      <p className={message?.error ? "saves__msg is-error" : "saves__msg"} role="status">{message?.text}</p>
       {history.length > 0 && (
         <ol className="sessions" aria-label={text.label(game.title)}>
           {history.slice(0, SHOWN).map((s) => {

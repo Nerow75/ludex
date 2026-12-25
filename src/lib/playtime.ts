@@ -21,6 +21,11 @@ export function typedMinutes({ hours, minutes }: TimeFields): number | null {
   return Number(hours || 0) * 60 + Number(minutes || 0);
 }
 
+const STEP: Record<keyof TimeFields, number> = { hours: 60, minutes: 5 };
+
+export const stepTime = (fields: TimeFields, field: keyof TimeFields, way: 1 | -1): TimeFields =>
+  timeFields(Math.max(0, (typedMinutes(fields) ?? 0) + way * STEP[field]));
+
 export function sessionSecs(fields: TimeFields, measured: number): number | null {
   const minutes = typedMinutes(fields);
   if (minutes === null || minutes < 1) return null;

@@ -1,8 +1,9 @@
-import { useState } from "react";
+import { useEffect, useRef, useState, type MouseEvent } from "react";
 import { MAX_COPY_NAME, openSaveCopy, openSaveLocation, type BackupReason, type SavesCopy } from "../lib/api";
 import { formatBytes, formatDateTime } from "../lib/format";
 import { live, t } from "../lib/i18n";
 import { PencilIcon, TrashIcon } from "./Icons";
+import { markFocus, restoreFocus, type FocusMark } from "./focus";
 import { InlineInput } from "./InlineInput";
 import { copyTitle, useSaves } from "./useSaves";
 
@@ -22,21 +23,27 @@ export function SavesPanel({ gameId, playing = false }: Props) {
   const [confirming, setConfirming] = useState<{ id: string; act: "restore" | "delete" } | null>(null);
   const [naming, setNaming] = useState<string | null>(null);
   const text = t.fiche.saves;
+  const opener = useRef<FocusMark>(null);
+  const rememberOpener = (e: MouseEvent<HTMLElement>) => {
+    if (e.target instanceof Element && !e.target.closest(".saves__confirm, input")) opener.current = markFocus();
+  };
+  useEffect(() => {
+    if (!busy) restoreFocus(opener.current);
+  }, [busy, naming, confirming]);
   const confirm = (copy: SavesCopy) => () => {
     const act = confirming?.act;
     setConfirming(null);
     void (act === "delete" ? remove(copy) : replace(copy));
   };
   const toggleKept = async (copy: SavesCopy) => {
-    await keep(copy, !copy.kept, "");
-    setNaming(copy.kept ? null : copy.id);
+    if (await keep(copy, !copy.kept, "")) setNaming(copy.kept ? null : copy.id);
   };
   const reveal = (open: Promise<void>) => open.catch(fail);
 
   if (!saves) return <p className="saves__note">{message?.text ?? t.fiche.saves.searching}</p>;
   const known = saves.name !== null;
   return (
-    <div className="saves">
+    <div className="saves" onClickCapture={rememberOpener}>
       {saves.status === "loading" && !known && <p className="saves__note">{t.fiche.saves.loading}</p>}
       {saves.status === "unavailable" && !known && <p className="saves__note">{t.fiche.saves.unavailable}</p>}
       {saves.status === "ready" && !known && <p className="saves__note">{saves.emulator ? t.fiche.saves.unknownEmulator(saves.emulator) : t.fiche.saves.unknown}</p>}
@@ -86,7 +93,16 @@ export function SavesPanel({ gameId, playing = false }: Props) {
                   <span className="saves__meta">{c.name ? `${formatDateTime(c.created)}, ` : ""}{REASON[c.reason]}, {files(c.files)}, {formatBytes(c.size)}</span>
                 </span>
                 {confirming?.id === c.id ? (
-                  <span className="saves__confirm">
+                  <span
+                    key="confirm"
+                    className="saves__confirm"
+                    onKeyDown={(e) => {
+                      if (e.key !== "Escape") return;
+                      e.preventDefault();
+                      e.stopPropagation();
+                      setConfirming(null);
+                    }}
+                  >
                     <span>{confirming.act === "delete" ? text.confirmDelete : saves.shared ? text.confirmShared : text.confirm}</span>
                     <button type="button" className={`btn-ghost${confirming.act === "delete" ? " btn-ghost--danger" : ""}`} data-nav disabled={busy} onClick={confirm(c)}>
                       {confirming.act === "delete" ? text.delete : text.restore}
@@ -94,7 +110,7 @@ export function SavesPanel({ gameId, playing = false }: Props) {
                     <button type="button" className="btn-ghost" data-nav onClick={() => setConfirming(null)}>{text.cancel}</button>
                   </span>
                 ) : (
-                  <span className="saves__tools">
+                  <span key="tools" className="saves__tools">
                     {c.kept && (
                       <button type="button" className="btn-icon btn-icon--small" data-nav disabled={busy} aria-label={text.nameLabel(formatDateTime(c.created))} title={text.rename} onClick={() => setNaming(c.id)}>
                         <PencilIcon />

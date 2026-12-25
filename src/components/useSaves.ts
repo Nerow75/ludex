@@ -12,8 +12,8 @@ export interface SavesState {
   fail: (e: unknown) => void;
   backup: () => Promise<void>;
   restore: (copy: SavesCopy) => Promise<void>;
-  keep: (copy: SavesCopy, kept: boolean, name: string) => Promise<void>;
-  remove: (copy: SavesCopy) => Promise<void>;
+  keep: (copy: SavesCopy, kept: boolean, name: string) => Promise<boolean>;
+  remove: (copy: SavesCopy) => Promise<boolean>;
 }
 
 export const copyTitle = (copy: SavesCopy): string => copy.name ?? formatDateTime(copy.created);
@@ -58,15 +58,17 @@ export function useSaves(gameId: string, playing: boolean): SavesState {
     }
   };
 
-  const change = async (job: Promise<SavesCopy[]>, done: string | null) => {
+  const change = async (job: Promise<SavesCopy[]>, done: string) => {
     setBusy(true);
     setMessage(null);
     try {
       const copies = await job;
       setSaves((s) => s && { ...s, copies });
-      if (done) setMessage({ text: done });
+      setMessage({ text: done });
+      return true;
     } catch (e) {
       fail(e);
+      return false;
     } finally {
       setBusy(false);
     }

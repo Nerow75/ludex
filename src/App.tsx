@@ -2167,6 +2167,15 @@ export default function App() {
       (at && filterPanel.contains(at) ? at : filterPanel).dispatchEvent(new KeyboardEvent("keydown", { key: PAD_MENU_KEYS[action], bubbles: true }));
       return;
     }
+    const field = s.fiche && document.activeElement?.closest<HTMLElement>(".sheet :is(.inline-input, .time-form, .saves__confirm)");
+    if (field) {
+      const typing = document.activeElement instanceof HTMLInputElement;
+      const timed = typing && field.matches(".time-form__input") && (action === "up" || action === "down");
+      if (action === "back" || timed || (typing && action === "confirm")) {
+        document.activeElement?.dispatchEvent(new KeyboardEvent("keydown", { key: PAD_MENU_KEYS[action], bubbles: true, cancelable: true }));
+        return;
+      }
+    }
     const tool = inTools() && !s.custom && !s.fiche ? (document.activeElement as HTMLElement) : null;
     if (tool && (action === "confirm" || action === "details")) return activate(tool);
     if (tool && action === "back") return focusContent();

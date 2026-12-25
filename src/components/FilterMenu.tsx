@@ -137,6 +137,7 @@ export function FilterMenu({ statuses, facets, moods, genres, tags, scores, resu
               onClick={() => {
                 onStatuses([]);
                 onFacets(NO_FACETS);
+                panel.current?.querySelector<HTMLElement>("button")?.focus();
               }}
             >
               {t.app.noResults.clearFacets}
