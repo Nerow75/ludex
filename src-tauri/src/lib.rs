@@ -1404,6 +1404,55 @@ fn game_history(state: State<'_, AppState>, id: String) -> Vec<history::PastSess
     state.tracker.history(&id)
 }
 
+#[derive(Serialize)]
+#[serde(rename_all = "camelCase")]
+struct CorrectedPlaytime {
+    history: Vec<history::PastSession>,
+    playtime_minutes: Option<u64>,
+    playtime_source: Option<PlaytimeSource>,
+}
+
+fn counted_by_launcher(game: &Game) -> bool {
+    game.launcher_tracks_playtime || game.playtime_source == Some(PlaytimeSource::Launcher)
+}
+
+fn corrected(state: &AppState, id: &str, edit: impl FnOnce(&mut UserData)) -> Result<CorrectedPlaytime, String> {
+    let mut data = lock(&state.data)?;
+    data.change(&state.data_path, |data| {
+        edit(data);
+        Ok(())
+    })?;
+    let mut games = lock(&state.games)?;
+    let game = games.iter_mut().find(|g| g.id == id).ok_or_else(|| tr!("Jeu introuvable.", "Game not found."))?;
+    data.apply(game);
+    Ok(CorrectedPlaytime { history: state.tracker.history(id), playtime_minutes: game.playtime_minutes, playtime_source: game.playtime_source })
+}
+
+#[tauri::command]
+fn edit_session(state: State<'_, AppState>, id: String, start: u64, secs: Option<u64>) -> Result<CorrectedPlaytime, String> {
+    find_game(&state, &id)?;
+    let dir = state.data_path.parent().ok_or_else(|| tr!("Dossier de données introuvable.", "Data folder not found."))?.to_path_buf();
+    let before = state.tracker.edit_session(&id, start, secs, |all| history::write_history(&dir, all))?;
+    corrected(&state, &id, |data| {
+        if !before.launcher {
+            data.correct_playtime(&id, before.secs, secs.unwrap_or(0));
+        }
+    })
+}
+
+const MAX_PLAYTIME_HOURS: u64 = 100_000;
+
+#[tauri::command]
+fn set_playtime(state: State<'_, AppState>, id: String, minutes: u64) -> Result<CorrectedPlaytime, String> {
+    if counted_by_launcher(&find_game(&state, &id)?) {
+        return Err(tr!("Le temps de ce jeu est compté par son launcher.", "This game's playtime is counted by its launcher."));
+    }
+    if minutes > MAX_PLAYTIME_HOURS * 60 {
+        return Err(tr!("Durée trop longue.", "Duration too long."));
+    }
+    corrected(&state, &id, |data| data.set_playtime(&id, minutes * 60))
+}
+
 /// Performances des dernières parties d'un jeu suivies par Ludex (processeur, mémoire, carte
 /// graphique), la plus récente d'abord. Lues en mémoire, rien n'est relevé ici.
 #[tauri::command]
@@ -3460,6 +3509,8 @@ pub fn run() {
             set_hidden,
             game_sessions,
             game_history,
+            edit_session,
+            set_playtime,
             game_performance,
             last_sessions,
             play_habits,
@@ -3564,6 +3615,8 @@ pub fn run() {
             open_save_location,
             open_save_copy,
             restore_saves,
+            keep_save_copy,
+            delete_save_copy,
             choose_saves_dir,
             set_auto_saves,
             saves_overview,
@@ -3615,8 +3668,6 @@ pub fn run() {
             settings::set_accent,
             custom_theme::save_custom_theme,
             custom_theme::delete_custom_theme,
-            keep_save_copy,
-            delete_save_copy,
             custom_theme::set_custom_theme,
             custom_theme::set_couch_backdrop,
             accessibility::set_text_size,

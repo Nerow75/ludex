@@ -196,7 +196,6 @@ pub struct Game {
     pub install_state: InstallState,
     /// Le launcher compte lui-même le temps de jeu (Steam, GOG Galaxy) : Ludex ne le mesure pas,
     /// pour ne jamais compter deux fois une session.
-    #[serde(skip)]
     pub launcher_tracks_playtime: bool,
     /// Application ou outil plutôt qu'un jeu (masqué par défaut).
     pub is_tool: bool,

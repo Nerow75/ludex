@@ -414,7 +414,25 @@ impl Store {
         list.push(perf);
         list.sort_by_key(|s| std::cmp::Reverse(s.start));
         list.truncate(KEEP);
-        let text = serde_json::to_string(&*file).map_err(|e| tr!("Performances illisibles : {e}", "Unreadable performance data: {e}"))?;
+        self.write(&file)
+    }
+
+    pub fn forget(&self, game_id: &str, start: u64) -> Result<(), String> {
+        let mut file = self.file.lock().map_err(|_| tr!("Performances indisponibles.", "Performance data unavailable."))?;
+        let Some(list) = file.games.get_mut(game_id) else { return Ok(()) };
+        let before = list.len();
+        list.retain(|s| s.start != start);
+        if list.len() == before {
+            return Ok(());
+        }
+        if list.is_empty() {
+            file.games.remove(game_id);
+        }
+        self.write(&file)
+    }
+
+    fn write(&self, file: &PerfFile) -> Result<(), String> {
+        let text = serde_json::to_string(file).map_err(|e| tr!("Performances illisibles : {e}", "Unreadable performance data: {e}"))?;
         write_atomic(&self.path, &text)
     }
 }
@@ -892,6 +910,14 @@ mod tests {
         assert_eq!(starts(&again), vec![900, 800, 700, 600, 500, 300]);
         assert_eq!(again.sessions("epic:Sugar").len(), 1);
         assert_eq!(again.sessions("steam:1")[0], perf(900));
+
+        again.forget("steam:1", 700).unwrap();
+        again.forget("steam:1", 1).unwrap();
+        again.forget("riot:val", 50).unwrap();
+        again.forget("epic:Sugar", 50).unwrap();
+        let last = Store::open(&dir);
+        assert_eq!(starts(&last), vec![900, 800, 600, 500, 300]);
+        assert!(last.sessions("epic:Sugar").is_empty());
 
         fs::write(dir.join("performances.json"), r#"{"version":99,"games":{"steam:1":[]}}"#).unwrap();
         assert!(Store::open(&dir).sessions("epic:Sugar").is_empty());

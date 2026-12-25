@@ -93,6 +93,7 @@ export interface Game {
   playtimeMinutes: number | null;
   /** Chiffre du launcher (Steam, GOG Galaxy) ou sessions mesurées par Ludex : jamais additionnés. */
   playtimeSource: PlaytimeSource | null;
+  launcherTracksPlaytime?: boolean;
   /** `null` : pas de succès, ou progression inconnue (Steam seulement pour l'instant). */
   achievements: Achievements | null;
   /** Mise à jour ou téléchargement en attente, `ready` sinon. */
@@ -392,6 +393,13 @@ export interface PastSession {
 }
 /** Historique d'un jeu, la session la plus récente d'abord. */
 export const gameHistory = (id: string) => invoke<PastSession[]>("game_history", { id });
+export interface CorrectedPlaytime {
+  history: PastSession[];
+  playtimeMinutes: number | null;
+  playtimeSource: PlaytimeSource | null;
+}
+export const editSession = (id: string, start: number, secs: number | null) => invoke<CorrectedPlaytime>("edit_session", { id, start, secs });
+export const setPlaytime = (id: string, minutes: number) => invoke<CorrectedPlaytime>("set_playtime", { id, minutes });
 /** Mesure relevée pendant une partie : processeur et carte graphique en %, mémoires en Mo. */
 export type PerfMetric = "cpu" | "memory" | "gpu" | "vram";
 /** Moyenne et pic sur les relevés de 5 s. */
@@ -1070,7 +1078,10 @@ export interface SavesCopy {
   reason: BackupReason;
   size: number;
   files: number;
+  kept: boolean;
+  name: string | null;
 }
+export const MAX_COPY_NAME = 60;
 /** Emplacement de sauvegarde trouvé sur ce PC (affichage seulement). */
 export interface SavesLocation {
   path: string;
@@ -1081,7 +1092,6 @@ export interface GameSaves {
   status: SavesStatus;
   /** Nom du jeu dans la base, `null` : jeu inconnu de la base. */
   name: string | null;
-export const MAX_COPY_NAME = 60;
   /** Le jeu garde aussi des données dans le registre, non copiées. */
   registry: boolean;
   shared: boolean;
@@ -1123,6 +1133,8 @@ export const gameSaves = (id: string) => invoke<GameSaves>("game_saves", { id })
 export const backupSaves = (id: string) => invoke<BackupOutcome>("backup_saves", { id });
 /** Refusée si le jeu tourne. L'état actuel est copié avant d'être remplacé. */
 export const restoreSaves = (id: string, backupId: string) => invoke<RestoreOutcome>("restore_saves", { id, backupId });
+export const keepSaveCopy = (id: string, backupId: string, kept: boolean, name: string) => invoke<SavesCopy[]>("keep_save_copy", { id, backupId, kept, name });
+export const deleteSaveCopy = (id: string, backupId: string) => invoke<SavesCopy[]>("delete_save_copy", { id, backupId });
 /** Ouvre un emplacement trouvé par Ludex (Rust revérifie qu'il fait partie des emplacements du jeu). */
 export const openSaveLocation = (id: string, path: string) => invoke<void>("open_save_location", { id, path });
 /** Montre une copie dans l'Explorateur. */
@@ -1133,8 +1145,6 @@ export const setAutoSaves = (value: boolean) => invoke<void>("set_auto_saves", {
 /** Jeux avec des sauvegardes trouvées ou des copies, par titre. */
 export const savesOverview = () => invoke<SavesOverview>("saves_overview");
 /** Copie automatique faite (ou ratée) à la fin d'une partie. */
-export const keepSaveCopy = (id: string, backupId: string, kept: boolean, name: string) => invoke<SavesCopy[]>("keep_save_copy", { id, backupId, kept, name });
-export const deleteSaveCopy = (id: string, backupId: string) => invoke<SavesCopy[]>("delete_save_copy", { id, backupId });
 export interface SavesEvent {
   id: string;
   title: string;

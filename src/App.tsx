@@ -2278,6 +2278,7 @@ export default function App() {
       collections={collections?.mine ?? []}
       onStatus={changeStatus}
       onNote={changeNote}
+      onPlaytime={(game, { playtimeMinutes, playtimeSource }) => patchGame(game.id, { playtimeMinutes, playtimeSource })}
       onReview={(game) => setReviewId(game.id)}
       onResume={changeResume}
       onQuietResume={quiet}

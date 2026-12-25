@@ -611,6 +611,20 @@ impl Tracker {
         Ok(())
     }
 
+    pub fn edit_session(&self, game_id: &str, start: u64, secs: Option<u64>, write: impl FnOnce(&[PastSession]) -> Result<(), String>) -> Result<PastSession, String> {
+        let mut all = self.history.lock().map_err(|_| tr!("Historique indisponible.", "History unavailable."))?;
+        let mut next = all.clone();
+        let before = crate::history::edit(&mut next, game_id, start, secs)?;
+        write(&next)?;
+        *all = next;
+        if secs.is_none()
+            && let Err(e) = self.perf.forget(game_id, start)
+        {
+            log::error!("Performances de la session retirée non effacées : {e}");
+        }
+        Ok(before)
+    }
+
     /// Dernière session de chaque jeu, la plus récente d'abord.
     pub fn last_sessions(&self) -> Vec<PastSession> {
         self.history.lock().map(|all| crate::history::last_sessions(&all)).unwrap_or_default()

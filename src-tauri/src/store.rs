@@ -522,6 +522,16 @@ impl UserData {
         }
     }
 
+    pub fn set_playtime(&mut self, id: &str, secs: u64) {
+        self.playtime.insert(id.to_string(), secs);
+    }
+
+    pub fn correct_playtime(&mut self, id: &str, before: u64, after: u64) {
+        if let Some(total) = self.playtime.get_mut(id) {
+            *total = total.saturating_sub(before).saturating_add(after);
+        }
+    }
+
     /// Ajoute un jeu à la main et renvoie son id. Le même exécutable ajouté de nouveau (jeu
     /// écarté parce que son fichier avait disparu) reprend son entrée et son id.
     pub fn add_manual(&mut self, exe: PathBuf, title: String) -> String {
@@ -1082,6 +1092,18 @@ mod tests {
         assert_eq!(data.versions.keys().collect::<Vec<_>>(), ["steam:1", "steam:2", "steam:5"]);
         assert_eq!(data.versions["steam:2"], VersionPref { separate: true, ..VersionPref::default() });
         assert!(!valid_link("v-") && !valid_link(&format!("v-{}", "a".repeat(40))));
+    }
+
+    #[test]
+    fn a_corrected_session_moves_the_total() {
+        let mut data = UserData::default();
+        data.correct_playtime("epic:Sugar", 600, 60);
+        assert!(data.playtime.is_empty());
+        data.set_playtime("epic:Sugar", 10_000);
+        data.correct_playtime("epic:Sugar", 9000, 1200);
+        assert_eq!(data.playtime.get("epic:Sugar"), Some(&2200));
+        data.correct_playtime("epic:Sugar", 9000, 0);
+        assert_eq!(data.playtime.get("epic:Sugar"), Some(&0));
     }
 
     #[test]

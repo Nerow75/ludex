@@ -21,6 +21,7 @@ import {
   STATUS_LABEL,
   STATUSES,
   type Collection,
+  type CorrectedPlaytime,
   type Game,
   type JournalDay,
   type Mood,
@@ -34,7 +35,6 @@ import {
   argsExample,
   formatAchievements,
   formatDate,
-  formatDateTime,
   formatDay,
   formatDuration,
   formatPlaytime,
@@ -51,6 +51,7 @@ import { downloadDetail } from "../lib/install";
 import { live, t } from "../lib/i18n";
 import { FICHE_TAB_KEY } from "../lib/guide";
 import { achievementPercent, remember, remembered } from "../lib/library";
+import { ludexCounts } from "../lib/playtime";
 import { showsResume } from "../lib/resume";
 import { storyProgress } from "../lib/card";
 import { spatialNext, type Direction } from "../lib/spatial";
@@ -72,6 +73,7 @@ import { PerformancePanel } from "./PerformancePanel";
 import { shownSessions } from "../lib/performance";
 import { SavesPanel } from "./SavesPanel";
 import { ScreenPanel } from "./ScreenPanel";
+import { SessionsPanel } from "./SessionsPanel";
 import { VersionsPanel, VersionSwitch } from "./VersionsPanel";
 import { useHabits } from "./useHabits";
 import { RequirementsPanel } from "./RequirementsPanel";
@@ -114,6 +116,7 @@ interface Props {
   onStatus: (game: Game, status: Status | null) => void;
   /** Note vide : note effacée. */
   onNote: (game: Game, note: string) => void;
+  onPlaytime: (game: Game, result: CorrectedPlaytime) => void;
   onReview: (game: Game) => void;
   onResume: (game: Game, at: number | null, text: string) => Promise<boolean>;
   onQuietResume: (game: Game, value: boolean) => void;
@@ -471,12 +474,12 @@ function lastAchievement(lastUnlocked: number | null): string {
 
 /** Dernière session mesurée par Ludex, relue à l'ouverture de la fiche et à la fin d'une partie. */
 export function useLastSession(id: string, playing: boolean): PastSession | null {
-  const history = useHistory(id, playing);
+  const [history] = useHistory(id, playing);
   return history?.[0] ?? null;
 }
 
 /** Historique du jeu (sessions terminées, la plus récente d'abord), `null` pendant la lecture. */
-function useHistory(id: string, playing: boolean): PastSession[] | null {
+function useHistory(id: string, playing: boolean): [PastSession[] | null, (list: PastSession[]) => void] {
   const [history, setHistory] = useState<{ id: string; list: PastSession[] } | null>(null);
   useEffect(() => {
     let alive = true;
@@ -487,7 +490,7 @@ function useHistory(id: string, playing: boolean): PastSession[] | null {
       alive = false;
     };
   }, [id, playing]);
-  return history?.id === id ? history.list.filter((s) => s.gameId === id) : null;
+  return [history?.id === id ? history.list.filter((s) => s.gameId === id) : null, (list) => setHistory({ id, list })];
 }
 
 /** « il y a 2 jours, 1 h 20 » : la durée n'est ajoutée que si la session mesurée est la dernière connue. */
@@ -600,33 +603,6 @@ function ShotsTab({ game, shots }: { game: Game; shots: Screenshot[] | null }) {
       {open !== null && open < shots.length && (
         <ScreenshotViewer shots={shots} index={open} title={game.title} onIndex={setOpen} onClose={() => setOpen(null)} />
       )}
-    </>
-  );
-}
-
-/** Sessions montrées dans l'onglet ; les plus anciennes restent dans le journal. */
-const TAB_SESSIONS = 50;
-
-/** Onglet « Sessions » : historique mesuré par Ludex, la plus récente d'abord. */
-function SessionsTab({ game, history }: { game: Game; history: PastSession[] | null }) {
-  if (!history) return <p className="fiche__note">{t.fiche.sessions.loading}</p>;
-  const total = history.reduce((n, s) => n + s.secs, 0);
-  return (
-    <>
-      <p className="fiche__note">{t.fiche.sessions.summary(history.length, formatDuration(total))}</p>
-      <ol className="sessions" aria-label={t.fiche.sessions.label(game.title)}>
-        {history.slice(0, TAB_SESSIONS).map((s) => (
-          <li
-            key={`${s.start}-${s.secs}`}
-            className="sessions__row"
-            title={s.launcher ? t.fiche.session.observed(PLATFORM_LABEL[game.platform]) : undefined}
-          >
-            <span>{s.merged ? t.fiche.sessions.merged(formatDate(s.start)) : formatDateTime(s.start)}</span>
-            <span className="sessions__secs">{formatDuration(s.secs)}</span>
-          </li>
-        ))}
-      </ol>
-      {history.length > TAB_SESSIONS && <p className="fiche__note">{t.fiche.sessions.older(history.length - TAB_SESSIONS)}</p>}
     </>
   );
 }
@@ -812,6 +788,7 @@ export function GameStrip({
   collections,
   onStatus,
   onNote,
+  onPlaytime,
   onReview,
   onResume,
   onQuietResume,
@@ -842,7 +819,7 @@ export function GameStrip({
     }
     onEditStarted?.();
   }, [edit]);
-  const history = useHistory(game.id, playing);
+  const [history, setHistory] = useHistory(game.id, playing);
   const shots = useScreenshots(game.id, playing);
   const hasSaves = useHasSaves(game.id, playing);
   const news = useNews(game.id);
@@ -872,7 +849,7 @@ export function GameStrip({
     achievements: achievements !== null || !game.isTool,
     shots: shots && shots.length > 0,
     saves: hasSaves,
-    sessions: history && history.length > 0,
+    sessions: history && (history.length > 0 || ludexCounts(game)),
     performance: perf && perf.length > 0,
     journal: !onJournal ? false : journalData ? true : history === null || shots === null ? null : false,
     news: news && news.length > 0,
@@ -940,6 +917,7 @@ export function GameStrip({
           note={story ? t.fiche.stats.ofStory(formatPlaytime(story.target)) : undefined}
           title={[playtimeOrigin(game), story && t.fiche.stats.lifespanTitle(game.hltb!.name)].filter(Boolean).join("\n")}
           ratio={story?.ratio}
+          onOpen={has.sessions && ludexCounts(game) ? () => choose("sessions") : undefined}
         />
         <Stat label={t.fiche.stats.lastSession} value={lastSession.text} title={lastSession.title} onOpen={has.sessions ? () => choose("sessions") : undefined} />
         {achievements && (
@@ -1037,7 +1015,17 @@ export function GameStrip({
             {active === "achievements" && <AchievementList key={`achs-${game.id}`} game={game} expanded />}
             {active === "shots" && <ShotsTab key={`shots-${game.id}`} game={game} shots={shots} />}
             {active === "saves" && <SavesPanel key={`saves-${game.id}`} gameId={game.id} playing={playing} />}
-            {active === "sessions" && <SessionsTab key={`sessions-${game.id}`} game={game} history={history} />}
+            {active === "sessions" && (
+              <SessionsPanel
+                key={`sessions-${game.id}`}
+                game={game}
+                history={history}
+                onCorrected={(result) => {
+                  setHistory(result.history);
+                  onPlaytime(game, result);
+                }}
+              />
+            )}
             {active === "performance" && perf && <PerformancePanel key={`perf-${game.id}`} sessions={perf} />}
             {active === "journal" && onJournal && <JournalTab key={`journal-${game.id}`} game={game} playing={playing} onJournal={onJournal} />}
             {active === "news" && <NewsTab key={`news-${game.id}`} game={game} news={news} />}
