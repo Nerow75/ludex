@@ -1081,6 +1081,7 @@ export interface GameSaves {
   status: SavesStatus;
   /** Nom du jeu dans la base, `null` : jeu inconnu de la base. */
   name: string | null;
+export const MAX_COPY_NAME = 60;
   /** Le jeu garde aussi des données dans le registre, non copiées. */
   registry: boolean;
   shared: boolean;
@@ -1132,6 +1133,8 @@ export const setAutoSaves = (value: boolean) => invoke<void>("set_auto_saves", {
 /** Jeux avec des sauvegardes trouvées ou des copies, par titre. */
 export const savesOverview = () => invoke<SavesOverview>("saves_overview");
 /** Copie automatique faite (ou ratée) à la fin d'une partie. */
+export const keepSaveCopy = (id: string, backupId: string, kept: boolean, name: string) => invoke<SavesCopy[]>("keep_save_copy", { id, backupId, kept, name });
+export const deleteSaveCopy = (id: string, backupId: string) => invoke<SavesCopy[]>("delete_save_copy", { id, backupId });
 export interface SavesEvent {
   id: string;
   title: string;

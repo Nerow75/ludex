@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
-import { backupSaves, gameSaves, onSavesBackup, restoreSaves, type GameSaves, type SavesCopy } from "../lib/api";
+import { backupSaves, deleteSaveCopy, gameSaves, keepSaveCopy, onSavesBackup, restoreSaves, type GameSaves, type SavesCopy } from "../lib/api";
 import { formatBytes, formatDateTime } from "../lib/format";
 import { t } from "../lib/i18n";
 
@@ -12,7 +12,11 @@ export interface SavesState {
   fail: (e: unknown) => void;
   backup: () => Promise<void>;
   restore: (copy: SavesCopy) => Promise<void>;
+  keep: (copy: SavesCopy, kept: boolean, name: string) => Promise<void>;
+  remove: (copy: SavesCopy) => Promise<void>;
 }
+
+export const copyTitle = (copy: SavesCopy): string => copy.name ?? formatDateTime(copy.created);
 
 export function useSaves(gameId: string, playing: boolean): SavesState {
   const [saves, setSaves] = useState<GameSaves | null>(null);
@@ -54,6 +58,20 @@ export function useSaves(gameId: string, playing: boolean): SavesState {
     }
   };
 
+  const change = async (job: Promise<SavesCopy[]>, done: string | null) => {
+    setBusy(true);
+    setMessage(null);
+    try {
+      const copies = await job;
+      setSaves((s) => s && { ...s, copies });
+      if (done) setMessage({ text: done });
+    } catch (e) {
+      fail(e);
+    } finally {
+      setBusy(false);
+    }
+  };
+
   const text = t.fiche.saves;
   return {
     saves,
@@ -70,5 +88,7 @@ export function useSaves(gameId: string, playing: boolean): SavesState {
         const out = await restoreSaves(gameId, copy.id);
         return text.restored(formatDateTime(copy.created), text.files(out.restored), out.safety ? text.safety : "");
       }),
+    keep: (copy, kept, name) => change(keepSaveCopy(gameId, copy.id, kept, name), kept ? (name.trim() ? text.named(name.trim()) : text.keptDone) : text.releasedDone),
+    remove: (copy) => change(deleteSaveCopy(gameId, copy.id), text.deleted),
   };
 }

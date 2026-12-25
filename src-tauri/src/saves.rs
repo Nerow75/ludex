@@ -22,6 +22,7 @@
 
 use crate::library::{Game, Platform};
 use serde::de::{IgnoredAny, MapAccess, Visitor};
+use crate::library::manual::clean_text;
 use serde::{Deserialize, Deserializer, Serialize};
 use std::collections::{BTreeMap, HashMap, HashSet};
 use std::fs;
@@ -732,6 +733,10 @@ pub struct CopyInfo {
     pub created: u64,
     pub reason: Reason,
     pub size: u64,
+    #[serde(default, skip_serializing_if = "std::ops::Not::not")]
+    pub kept: bool,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub name: Option<String>,
     pub files: Vec<CopiedFile>,
 }
 
@@ -745,6 +750,8 @@ pub struct CopySummary {
     pub reason: Reason,
     pub size: u64,
     pub files: usize,
+    pub kept: bool,
+    pub name: Option<String>,
 }
 
 struct Copy {
@@ -755,7 +762,15 @@ struct Copy {
 
 impl Copy {
     fn summary(&self) -> CopySummary {
-        CopySummary { id: self.id.clone(), created: self.info.created, reason: self.info.reason, size: self.info.size, files: self.info.files.len() }
+        CopySummary {
+            id: self.id.clone(),
+            created: self.info.created,
+            reason: self.info.reason,
+            size: self.info.size,
+            files: self.info.files.len(),
+            kept: self.info.kept,
+            name: self.info.name.clone(),
+        }
     }
 }
 
@@ -1042,6 +1057,8 @@ fn write_copy(tmp: &Path, game_id: &str, title: &str, files: &[FileItem], reason
         created,
         reason,
         size: copied.iter().map(|f| f.size).sum(),
+        kept: false,
+        name: None,
         files: copied,
     };
     let bytes = serde_json::to_vec_pretty(&info).map_err(|e| e.to_string())?;
@@ -1049,15 +1066,39 @@ fn write_copy(tmp: &Path, game_id: &str, title: &str, files: &[FileItem], reason
     Ok(info)
 }
 
-/// Garde les `keep` copies les plus récentes d'un jeu. Les copies de `protect` ne sont jamais
-/// supprimées (copie qui vient d'être restaurée, copie de sécurité). Renvoie le nombre supprimé.
+/// Garde les `keep` copies les plus récentes d'un jeu. Les copies gardées par l'utilisateur ne
+/// comptent pas et restent, comme celles de `protect` (copie qui vient d'être restaurée, copie de
+/// sécurité). Renvoie le nombre supprimé.
 pub fn rotate(root: &Path, game_id: &str, keep: usize, protect: &[&str]) -> usize {
     copies_of(root, game_id)
         .iter()
+        .filter(|c| !c.info.kept)
         .skip(keep)
         .filter(|c| !protect.contains(&c.id.as_str()))
         .filter(|c| fs::remove_dir_all(&c.dir).is_ok())
         .count()
+}
+
+pub const MAX_COPY_NAME: usize = 60;
+
+fn copy_of(root: &Path, game_id: &str, copy_id: &str) -> Result<Copy, String> {
+    if !valid_copy_id(copy_id) {
+        return Err(tr!("Copie inconnue.", "Unknown copy."));
+    }
+    copies_of(root, game_id).into_iter().find(|c| c.id == copy_id).ok_or_else(|| tr!("Cette copie n'existe plus.", "This copy no longer exists."))
+}
+
+pub fn keep(root: &Path, game_id: &str, copy_id: &str, kept: bool, name: &str) -> Result<(), String> {
+    let mut copy = copy_of(root, game_id, copy_id)?;
+    copy.info.kept = kept;
+    copy.info.name = if kept { clean_text(name, MAX_COPY_NAME) } else { None };
+    let bytes = serde_json::to_vec_pretty(&copy.info).map_err(|e| e.to_string())?;
+    write_atomic(&copy.dir.join(INFO_FILE), &bytes)
+}
+
+pub fn delete(root: &Path, game_id: &str, copy_id: &str) -> Result<(), String> {
+    let copy = copy_of(root, game_id, copy_id)?;
+    fs::remove_dir_all(&copy.dir).map_err(|e| tr!("Suppression impossible : {e}", "Couldn't delete: {e}"))
 }
 
 // ---------------------------------------------------------------------------------------------
@@ -1130,10 +1171,7 @@ pub struct Restored {
 /// Restaure une copie : vérifie tout d'abord, copie l'état actuel (copie de sécurité), puis écrit.
 /// Le jeu doit être fermé (vérifié par l'appelant).
 pub fn restore(root: &Path, game_id: &str, title: &str, copy_id: &str, scope: &Scope, stamp: &Stamp) -> Result<Restored, String> {
-    if !valid_copy_id(copy_id) {
-        return Err(tr!("Copie inconnue.", "Unknown copy."));
-    }
-    let copy = copies_of(root, game_id).into_iter().find(|c| c.id == copy_id).ok_or_else(|| tr!("Cette copie n'existe plus.", "This copy no longer exists."))?;
+    let copy = copy_of(root, game_id, copy_id)?;
     let plan = copy
         .info
         .files
@@ -1399,6 +1437,57 @@ Vide: null
         let entry = Entry { name: "Portal 2".into(), files: vec![rule("<winDocuments>/My Games/Portal")], ..Entry::default() };
         let scope = Scope::new(&entry, &game, &env);
         (dir, env, game, scope, saves)
+    }
+
+    #[test]
+    fn a_kept_copy_outlives_the_rotation_until_it_is_released() {
+        let (dir, _, game, scope, saves) = setup("keep");
+        let root = dir.join("Copies");
+        let play = |i: u64| {
+            write(&saves.join("slot1.sav"), &format!("partie {i}"));
+            touch(&saves.join("slot1.sav"), 1_000 + i);
+            backup(&root, &game.id, &game.title, &scope.locate(Some(&root)), Reason::Auto, &stamp(100 + i)).unwrap().copy.id
+        };
+        let first = play(0);
+        keep(&root, &game.id, &first, true, "  Avant \u{200b} le boss \n final ").unwrap();
+        for i in 1..=KEEP as u64 + 1 {
+            play(i);
+        }
+        assert_eq!(rotate(&root, &game.id, KEEP, &[]), 1);
+        let left = list(&root, &game.id);
+        assert_eq!(left.len(), KEEP + 1);
+        let kept = left.last().unwrap();
+        assert_eq!((kept.id.as_str(), kept.kept, kept.name.as_deref()), (first.as_str(), true, Some("Avant le boss final")));
+        assert_eq!(left.iter().filter(|c| c.kept).count(), 1);
+
+        restore(&root, &game.id, &game.title, &first, &scope, &stamp(900)).unwrap();
+        assert_eq!(fs::read_to_string(saves.join("slot1.sav")).unwrap(), "partie 0");
+
+        keep(&root, &game.id, &first, false, "oublié").unwrap();
+        let released = list(&root, &game.id).into_iter().find(|c| c.id == first).unwrap();
+        assert_eq!((released.kept, released.name), (false, None));
+        assert_eq!(rotate(&root, &game.id, KEEP, &[]), 1);
+        assert!(list(&root, &game.id).iter().all(|c| c.id != first));
+        let _ = fs::remove_dir_all(dir);
+    }
+
+    #[test]
+    fn deletes_one_copy_and_nothing_else() {
+        let (dir, _, game, scope, saves) = setup("delete");
+        let root = dir.join("Copies");
+        let found = scope.locate(Some(&root));
+        let old = backup(&root, &game.id, &game.title, &found, Reason::Auto, &stamp(100)).unwrap().copy.id;
+        write(&saves.join("slot1.sav"), "niveau 22");
+        let recent = backup(&root, &game.id, &game.title, &found, Reason::Manual, &stamp(200)).unwrap().copy.id;
+        for unknown in ["..", "", "2020-01-01_00-00-00", "../../Portal"] {
+            assert!(delete(&root, &game.id, unknown).is_err());
+            assert!(keep(&root, &game.id, unknown, true, "").is_err());
+        }
+        assert!(delete(&root, "steam:1", &old).is_err());
+        delete(&root, &game.id, &old).unwrap();
+        assert_eq!(list(&root, &game.id).iter().map(|c| c.id.clone()).collect::<Vec<_>>(), vec![recent]);
+        assert_eq!(fs::read_to_string(saves.join("slot1.sav")).unwrap(), "niveau 22");
+        let _ = fs::remove_dir_all(dir);
     }
 
     #[test]

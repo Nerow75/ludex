@@ -1,8 +1,10 @@
 import { useState } from "react";
-import { openSaveCopy, openSaveLocation, type BackupReason, type SavesCopy } from "../lib/api";
+import { MAX_COPY_NAME, openSaveCopy, openSaveLocation, type BackupReason, type SavesCopy } from "../lib/api";
 import { formatBytes, formatDateTime } from "../lib/format";
 import { live, t } from "../lib/i18n";
-import { useSaves } from "./useSaves";
+import { PencilIcon, TrashIcon } from "./Icons";
+import { InlineInput } from "./InlineInput";
+import { copyTitle, useSaves } from "./useSaves";
 
 const REASON: Record<BackupReason, string> = live(() => t.fiche.saves.reason);
 
@@ -16,11 +18,18 @@ interface Props {
 
 /** Sauvegardes d'un jeu : emplacements trouvés, copies, copie manuelle et restauration confirmée. */
 export function SavesPanel({ gameId, playing = false }: Props) {
-  const { saves, busy, message, fail, backup, restore: replace } = useSaves(gameId, playing);
-  const [confirming, setConfirming] = useState<string | null>(null);
-  const restore = (copy: SavesCopy) => {
+  const { saves, busy, message, fail, backup, restore: replace, keep, remove } = useSaves(gameId, playing);
+  const [confirming, setConfirming] = useState<{ id: string; act: "restore" | "delete" } | null>(null);
+  const [naming, setNaming] = useState<string | null>(null);
+  const text = t.fiche.saves;
+  const confirm = (copy: SavesCopy) => () => {
+    const act = confirming?.act;
     setConfirming(null);
-    void replace(copy);
+    void (act === "delete" ? remove(copy) : replace(copy));
+  };
+  const toggleKept = async (copy: SavesCopy) => {
+    await keep(copy, !copy.kept, "");
+    setNaming(copy.kept ? null : copy.id);
   };
   const reveal = (open: Promise<void>) => open.catch(fail);
 
@@ -60,28 +69,55 @@ export function SavesPanel({ gameId, playing = false }: Props) {
           <h4>{t.fiche.saves.copies}</h4>
           <ul className="saves__list">
             {saves.copies.map((c) => (
-              <li key={c.id}>
-                <span>{formatDateTime(c.created)}</span>
-                <span className="saves__meta">{REASON[c.reason]}, {files(c.files)}, {formatBytes(c.size)}</span>
-                <button type="button" className="btn-ghost saves__open" data-nav title={t.fiche.saves.showCopy} onClick={() => reveal(openSaveCopy(gameId, c.id))}>
-                  {t.fiche.saves.open}
-                </button>
-                {confirming === c.id ? (
+              <li key={c.id} className={c.kept ? "is-kept" : undefined}>
+                <span className="saves__copy">
+                  {naming === c.id ? (
+                    <InlineInput
+                      initial={c.name ?? ""}
+                      maxLength={MAX_COPY_NAME}
+                      label={text.nameLabel(formatDateTime(c.created))}
+                      placeholder={text.namePlaceholder}
+                      onSubmit={(name) => void keep(c, true, name)}
+                      onDone={() => setNaming(null)}
+                    />
+                  ) : (
+                    <span className="saves__name">{copyTitle(c)}</span>
+                  )}
+                  <span className="saves__meta">{c.name ? `${formatDateTime(c.created)}, ` : ""}{REASON[c.reason]}, {files(c.files)}, {formatBytes(c.size)}</span>
+                </span>
+                {confirming?.id === c.id ? (
                   <span className="saves__confirm">
-                    <span>{saves.shared ? t.fiche.saves.confirmShared : t.fiche.saves.confirm}</span>
-                    <button type="button" className="btn-ghost" disabled={busy} onClick={() => restore(c)}>{t.fiche.saves.restore}</button>
-                    <button type="button" className="btn-ghost" onClick={() => setConfirming(null)}>{t.fiche.saves.cancel}</button>
+                    <span>{confirming.act === "delete" ? text.confirmDelete : saves.shared ? text.confirmShared : text.confirm}</span>
+                    <button type="button" className={`btn-ghost${confirming.act === "delete" ? " btn-ghost--danger" : ""}`} data-nav disabled={busy} onClick={confirm(c)}>
+                      {confirming.act === "delete" ? text.delete : text.restore}
+                    </button>
+                    <button type="button" className="btn-ghost" data-nav onClick={() => setConfirming(null)}>{text.cancel}</button>
                   </span>
                 ) : (
-                  <button
-                    type="button"
-                    className="btn-ghost"
-                    disabled={busy || !known}
-                    title={playing ? t.fiche.saves.closeGame : undefined}
-                    onClick={() => setConfirming(c.id)}
-                  >
-                    {t.fiche.saves.restore}
-                  </button>
+                  <span className="saves__tools">
+                    {c.kept && (
+                      <button type="button" className="btn-icon btn-icon--small" data-nav disabled={busy} aria-label={text.nameLabel(formatDateTime(c.created))} title={text.rename} onClick={() => setNaming(c.id)}>
+                        <PencilIcon />
+                      </button>
+                    )}
+                    <button type="button" className="chip" data-nav aria-pressed={c.kept} disabled={busy} title={c.kept ? text.releaseTitle : text.keepTitle} onClick={() => toggleKept(c)}>
+                      {c.kept ? text.keptBadge : text.keepCopy}
+                    </button>
+                    <button type="button" className="btn-ghost" data-nav title={text.showCopy} onClick={() => reveal(openSaveCopy(gameId, c.id))}>{text.open}</button>
+                    <button
+                      type="button"
+                      className="btn-ghost"
+                      data-nav
+                      disabled={busy || !known}
+                      title={playing ? text.closeGame : undefined}
+                      onClick={() => setConfirming({ id: c.id, act: "restore" })}
+                    >
+                      {text.restore}
+                    </button>
+                    <button type="button" className="btn-icon btn-icon--small" data-nav disabled={busy} aria-label={text.deleteLabel(copyTitle(c))} title={text.deleteTitle} onClick={() => setConfirming({ id: c.id, act: "delete" })}>
+                      <TrashIcon />
+                    </button>
+                  </span>
                 )}
               </li>
             ))}

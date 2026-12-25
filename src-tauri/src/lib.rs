@@ -987,6 +987,33 @@ async fn backup_saves(app: tauri::AppHandle, id: String) -> Result<saves::Outcom
     .await
 }
 
+#[tauri::command]
+async fn keep_save_copy(app: tauri::AppHandle, id: String, backup_id: String, kept: bool, name: String) -> Result<Vec<saves::CopySummary>, String> {
+    collections::check_input(&name)?;
+    blocking(move || {
+        let state = app.state::<AppState>();
+        find_game(&state, &id)?;
+        let root = saves_root(&state);
+        let _busy = lock(&state.saves_lock)?;
+        saves::keep(&root, &id, &backup_id, kept, &name)?;
+        Ok(saves::list(&root, &id))
+    })
+    .await
+}
+
+#[tauri::command]
+async fn delete_save_copy(app: tauri::AppHandle, id: String, backup_id: String) -> Result<Vec<saves::CopySummary>, String> {
+    blocking(move || {
+        let state = app.state::<AppState>();
+        find_game(&state, &id)?;
+        let root = saves_root(&state);
+        let _busy = lock(&state.saves_lock)?;
+        saves::delete(&root, &id, &backup_id)?;
+        Ok(saves::list(&root, &id))
+    })
+    .await
+}
+
 /// Restaure une copie, après une copie de sécurité de l'état actuel. Refusée si le jeu tourne.
 #[tauri::command]
 async fn restore_saves(app: tauri::AppHandle, id: String, backup_id: String) -> Result<saves::Restored, String> {
@@ -3588,6 +3615,8 @@ pub fn run() {
             settings::set_accent,
             custom_theme::save_custom_theme,
             custom_theme::delete_custom_theme,
+            keep_save_copy,
+            delete_save_copy,
             custom_theme::set_custom_theme,
             custom_theme::set_couch_backdrop,
             accessibility::set_text_size,

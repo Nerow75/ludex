@@ -47,7 +47,7 @@ import { CloseIcon, PlusIcon, RefreshIcon, SaveIcon, SearchIcon, SlidersIcon, St
 import { LauncherIcon } from "./LauncherIcon";
 import { shotMeta } from "./ScreenshotViewer";
 import { useGameScreen } from "./useGameScreen";
-import { useSaves } from "./useSaves";
+import { copyTitle, useSaves } from "./useSaves";
 
 export type CouchPanelKind =
   | "menu"
@@ -472,7 +472,7 @@ export function CouchSaves({ base, game, live }: GamePanel & { live: boolean }) 
         key="confirm"
         first="keep"
         onFocusItem={undefined}
-        title={own.restoreTitle(formatDateTime(copy.created))}
+        title={own.restoreTitle(copyTitle(copy))}
         subtitle={game.title}
         sections={[
           {
@@ -520,8 +520,8 @@ export function CouchSaves({ base, game, live }: GamePanel & { live: boolean }) 
                 note: live ? text.closeGame : null,
                 items: saves.copies.map((c) => ({
                   id: c.id,
-                  label: formatDateTime(c.created),
-                  detail: `${text.reason[c.reason]}, ${text.files(c.files)}, ${formatBytes(c.size)}`,
+                  label: copyTitle(c),
+                  detail: `${c.name ? `${formatDateTime(c.created)}, ` : ""}${text.reason[c.reason]}, ${text.files(c.files)}, ${formatBytes(c.size)}`,
                   action: text.restore,
                   onPress: busy || live || !known ? undefined : () => {
                     setAsked(c.id);
