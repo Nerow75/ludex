@@ -2321,6 +2321,8 @@ export default function App() {
   };
   const uncluttered = !!scan && !scan.waiting && !welcomeInfo && !showNews && !showCouch && !launching && !reporting && !reviewing && !addingGames && !imagesFor && !batch && !editingProfile;
   const asked = uncluttered && asking ? games.find((g) => g.id === asking.id) : undefined;
+  const couchAsked = showCouch && !launching && asking ? games.find((g) => g.id === asking.id) : undefined;
+  const couchAsking = couchAsked && asking ? { game: couchAsked, secs: asking.secs } : null;
   const tourId = uncluttered && !scan.partial && !asked && !query
     ? dueTour(tour, place.id, covered)
     : null;
@@ -2875,9 +2877,13 @@ export default function App() {
             onBuild: pickBuild,
             onToggleCollection: toggleCollection,
             onCreateCollection: newCollection,
+            onWriteNote: changeResume,
+            onQuiet: (game, value) => void quiet(game, value),
             onRefresh: () => void refresh(true),
             onCloseApp: () => void closeWindow().catch((e) => showToast({ title: String(e), error: true }, 5000)),
           }}
+          asking={couchAsking}
+          onAsked={() => setAsking(null)}
           pad={showPadHints}
           onPlay={play}
           onFavorite={toggleFavorite}

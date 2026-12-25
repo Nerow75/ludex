@@ -12,6 +12,8 @@ export interface CouchPanelControl {
   key: (e: KeyboardEvent) => boolean;
 }
 
+type PanelLayout = "list" | "letters" | "shots" | "phrases";
+
 export interface PanelItem {
   id: string;
   label: string;
@@ -24,6 +26,7 @@ export interface PanelItem {
   dim?: boolean;
   action?: string;
   onPress?: () => void;
+  then?: string;
   extra?: { label: string; run: () => void };
 }
 
@@ -31,7 +34,7 @@ export interface PanelSection {
   id: string;
   title?: string;
   note?: string | null;
-  layout?: "list" | "letters" | "shots";
+  layout?: PanelLayout;
   items: PanelItem[];
 }
 
@@ -53,6 +56,8 @@ interface Props {
   title: string;
   subtitle?: string | null;
   field?: string | null;
+  placeholder?: string;
+  longField?: boolean;
   sections: PanelSection[];
   tabs?: PanelTabs;
   message?: { text: string; error?: boolean } | null;
@@ -97,7 +102,7 @@ export function CouchHint({ pad, hint: h }: { pad: boolean; hint: PanelHint }) {
   );
 }
 
-export function CouchPanel({ title, subtitle, field, sections, tabs, message, pad, first = null, hints = [], onFocusItem, onAct, onKey, onBack, control }: Props) {
+export function CouchPanel({ title, subtitle, field, placeholder, longField = false, sections, tabs, message, pad, first = null, hints = [], onFocusItem, onAct, onKey, onBack, control }: Props) {
   const [focus, setFocus] = useState<string | null>(first);
   const [limit, setLimit] = useState(COUCH_BATCH);
   const lastIndex = useRef(0);
@@ -128,7 +133,7 @@ export function CouchPanel({ title, subtitle, field, sections, tabs, message, pa
 
   const press = (item: PanelItem | null) => {
     if (!item || item.disabled) return;
-    setFocus(item.id);
+    setFocus(item.then ?? item.id);
     item.onPress?.();
   };
 
@@ -192,7 +197,7 @@ export function CouchPanel({ title, subtitle, field, sections, tabs, message, pa
         <header className="couch__side-head">
           <h2>{title}</h2>
           {subtitle && <p>{subtitle}</p>}
-          {field !== undefined && field !== null && <p className="couch__field" aria-live="polite"><span>{field}</span></p>}
+          {field !== undefined && field !== null && <p className={`couch__field ${longField ? "couch__field--long" : ""} ${field ? "" : "is-empty"}`} aria-live="polite"><span>{field || placeholder}</span></p>}
           {tabs && (
             <div className="couch__tabs" role="group" aria-label={tabs.label}>
               {tabs.list.map((tab) => (
@@ -234,8 +239,8 @@ export function CouchPanel({ title, subtitle, field, sections, tabs, message, pa
   );
 }
 
-function PanelButton({ item, layout, on, onPress }: { item: PanelItem; layout: "list" | "letters" | "shots"; on: boolean; onPress: () => void }) {
-  const kind = layout === "list" ? "couch__key--item" : layout === "shots" ? "couch__key--shot" : [...item.label].length > 1 ? "couch__key--wide" : "";
+function PanelButton({ item, layout, on, onPress }: { item: PanelItem; layout: PanelLayout; on: boolean; onPress: () => void }) {
+  const kind = layout === "list" || layout === "phrases" ? "couch__key--item" : layout === "shots" ? "couch__key--shot" : [...item.label].length > 1 ? "couch__key--wide" : "";
   return (
     <button
       type="button"
@@ -250,7 +255,7 @@ function PanelButton({ item, layout, on, onPress }: { item: PanelItem; layout: "
     >
       {item.art}
       {layout === "letters" && item.label}
-      {layout === "list" && (
+      {(layout === "list" || layout === "phrases") && (
         <>
           <span className="couch__item-text">
             <span>{item.label}</span>

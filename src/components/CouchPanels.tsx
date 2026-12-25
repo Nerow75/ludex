@@ -27,22 +27,26 @@ import {
   type Collection,
   type Game,
   type Screenshot,
+  type ScreenChoices,
+  type ScreenPrefs,
   type SettingsInfo,
   type Status,
 } from "../lib/api";
 import { achievementsOwner, nameFrom, neighbour, type CouchAction, type CouchRow } from "../lib/couch";
-import { COUCH_LETTERS, couchSearchKey, eraseText, typeText } from "../lib/couchSearch";
 import { chosenTheme } from "../lib/editions";
 import { formatBytes, formatDateTime, formatPercent, formatPlaytime, relativeTime } from "../lib/format";
 import { isSecret, progressOf, shown, todoCount, type GuideMode } from "../lib/guide";
 import { formatNumber, t } from "../lib/i18n";
+import { canSetHdr, HDR_CHOICES, hdrChoice, outputList, rateList, withHdr } from "../lib/screen";
 import { activeCustomTheme, applyCustomTheme, applyTheme, withThemeFade } from "../lib/theme";
 import { listed, versionLabel, versionsOf } from "../lib/versions";
 import { AchievementIcon } from "./AchievementRow";
+import { useCouchKeyboard } from "./CouchKeyboard";
 import { CouchHint, CouchPanel, hint, type CouchPanelControl, type PanelItem, type PanelSection } from "./CouchPanel";
 import { CloseIcon, PlusIcon, RefreshIcon, SaveIcon, SearchIcon, SlidersIcon, StackIcon, TvIcon } from "./Icons";
 import { LauncherIcon } from "./LauncherIcon";
 import { shotMeta } from "./ScreenshotViewer";
+import { useGameScreen } from "./useGameScreen";
 import { useSaves } from "./useSaves";
 
 export type CouchPanelKind =
@@ -57,7 +61,9 @@ export type CouchPanelKind =
   | "newCollection"
   | "achievements"
   | "saves"
-  | "shots";
+  | "shots"
+  | "notes"
+  | "screen";
 
 export interface CouchActions {
   onStatus: (game: Game, status: Status | null) => void;
@@ -65,6 +71,8 @@ export interface CouchActions {
   onBuild: (game: Game, key: string | null) => Promise<void>;
   onToggleCollection: (game: Game, collection: Collection, value: boolean) => void;
   onCreateCollection: (name: string, game: Game) => void;
+  onWriteNote: (game: Game, at: number | null, text: string) => Promise<boolean>;
+  onQuiet: (game: Game, value: boolean) => void;
   onRefresh: () => void;
   onCloseApp: () => void;
 }
@@ -77,7 +85,7 @@ export interface PanelBase {
   control: RefObject<CouchPanelControl | null>;
 }
 
-interface GamePanel {
+export interface GamePanel {
   base: PanelBase;
   game: Game;
 }
@@ -325,50 +333,55 @@ export function CouchCollections({ base, game, collections, onToggle, onNew }: G
 
 export function CouchNewCollection({ base, game, onCreate }: GamePanel & { onCreate: (name: string) => void }) {
   const [typed, setTyped] = useState("");
-  const text = t.extras.couch;
+  const text = t.extras.couch.panels;
   const name = nameFrom(typed);
-  const erase = () => setTyped(eraseText);
-  const write = (more: string) => setTyped((v) => typeText(v, more));
   const create = () => name && onCreate(name);
+  const keyboard = useCouchKeyboard(setTyped);
   return (
     <CouchPanel
       {...base}
-      title={text.panels.newCollection}
+      title={text.newCollection}
       subtitle={game.title}
-      field={name || text.panels.collectionName}
+      field={name}
+      placeholder={text.collectionName}
       sections={[
-        {
-          id: "letters",
-          layout: "letters",
-          items: [
-            ...COUCH_LETTERS.map((l) => ({ id: `k:${l}`, label: l.toUpperCase(), onPress: () => write(l) })),
-            { id: "k:space", label: text.search.space, onPress: () => write(" ") },
-            { id: "k:erase", label: text.search.erase, onPress: erase },
-            { id: "k:clear", label: text.search.clear, onPress: () => setTyped("") },
-          ],
-        },
-        { id: "create", items: [{ id: "create", label: text.panels.createCollection, art: <PlusIcon />, disabled: !name, onPress: create }] },
+        keyboard.section,
+        { id: "create", items: [{ id: "create", label: text.createCollection, art: <PlusIcon />, disabled: !name, onPress: create }] },
       ]}
-      hints={[
-        hint(["X"], [], text.search.erase),
-        hint(["Y"], [], text.search.space),
-      ]}
-      onAct={(a) => {
-        if (a === "fiche") erase();
-        else if (a === "favorite") write(" ");
-        else return false;
-        return true;
-      }}
-      onKey={(e) => {
-        const input = couchSearchKey(e, false);
-        if (!input) return false;
-        if ("text" in input) write(input.text);
-        else if (input.action === "erase") erase();
-        else return false;
-        return true;
-      }}
+      hints={keyboard.hints}
+      onAct={keyboard.onAct}
+      onKey={keyboard.onKey}
     />
   );
+}
+
+export function CouchScreen({ base, game, live }: GamePanel & { live: boolean }) {
+  const { choices, error, change, restore } = useGameScreen(game.id, live);
+  const text = t.fiche.screen;
+  const section = (id: string, title: string, none: string | null, items: PanelItem[]): PanelSection[] =>
+    items.length || none ? [{ id, title, note: items.length ? null : none, items }] : [];
+  const build = (found: ScreenChoices): PanelSection[] => {
+    const { prefs } = found;
+    const hdr = canSetHdr(found) ? HDR_CHOICES : [];
+    const outputs = outputList(found);
+    const rates = rateList(found);
+    const keep = (id: string, pressed: boolean, next: ScreenPrefs): PanelItem => ({ id, label: text.keep, pressed, onPress: () => change(next) });
+    return [
+      ...(found.changed ? [{ id: "restore", items: [{ id: "restore", label: text.restore, art: <RefreshIcon />, onPress: restore }] }] : []),
+      ...section("hdr", text.hdr, text.noHdr, hdr.map((value) => ({ id: `hdr:${value}`, label: text[value], pressed: hdrChoice(prefs) === value, onPress: () => change(withHdr(prefs, value)) }))),
+      ...section("output", text.output, null, outputs.length ? [
+        keep("output:", !prefs.output, { ...prefs, output: undefined }),
+        ...outputs.map(({ value, missing }) => ({ id: `output:${value.id}`, label: missing ? text.missing(value.name) : value.name, pressed: prefs.output?.id === value.id, onPress: () => change({ ...prefs, output: value }) })),
+      ] : []),
+      ...section("rate", text.rate, null, rates.length ? [
+        keep("rate:", prefs.rate === undefined, { ...prefs, rate: undefined }),
+        ...rates.map(({ value, missing }) => ({ id: `rate:${value}`, label: missing ? text.missing(text.hertz(value)) : text.hertz(value), pressed: prefs.rate === value, onPress: () => change({ ...prefs, rate: value }) })),
+      ] : []),
+    ];
+  };
+  const waiting = (note: string): PanelSection[] => [{ id: "wait", note, items: [] }];
+  const sections = !choices ? (error ? [] : waiting(text.loading)) : choices.refusal ? waiting(choices.refusal) : build(choices);
+  return <CouchPanel {...base} title={text.title} subtitle={choices && !choices.refusal ? text.help : game.title} sections={sections} message={errorMessage(error)} />;
 }
 
 const MODES = ["all", "remaining", "todo"] as const satisfies readonly GuideMode[];

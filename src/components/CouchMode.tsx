@@ -5,16 +5,21 @@ import { useEffect, useMemo, useRef, useState, type MutableRefObject } from "rea
 import { scrollBehavior } from "../lib/accessibility";
 import { recap, type Collection, type Game } from "../lib/api";
 import { ambientFromImage, titleColor } from "../lib/color";
-import { cardAt, couchKey, couchKeyAction, couchRows, initialFocus, letterStep, stepRow, todaySecs, type CouchAction } from "../lib/couch";
+import { cardAt, couchKey, couchKeyAction, couchRows, initialFocus, letterStep, stepRow, TIME_ROW, todaySecs, withTimeRow, type CouchAction } from "../lib/couch";
 import { couchTyped } from "../lib/couchSearch";
 import { formatAchievements, formatClock, formatDuration, formatPlaytime, genreLabel, installBadge, relativeTime, releaseYear } from "../lib/format";
+import { DEFAULT_FREE_TIME, FREE_TIMES, fitText, nearestTime, timedIdeas, timeLabel, timesWithIdeas, whyText, type FreeTime, type TimedIdea } from "../lib/freeTime";
 import { t, useLang } from "../lib/i18n";
+import { remember, remembered } from "../lib/library";
+import { latestEntry } from "../lib/resume";
 import { spatialNext } from "../lib/spatial";
+import { readTaste } from "../lib/taste";
 import { hasVersion, platformsLabel, versionsOf } from "../lib/versions";
 import { Art, Logo } from "./Art";
 import { reveal } from "./couchFocus";
 import { CouchFx, useCouchBackdrop } from "./CouchBackdrop";
 import { CouchFiche } from "./CouchFiche";
+import { CouchAsk, CouchNotes } from "./CouchNotes";
 import { CouchHints, hint, type CouchPanelControl, type PanelHint } from "./CouchPanel";
 import {
   CouchAchievements,
@@ -24,6 +29,7 @@ import {
   CouchNewCollection,
   CouchRowsPanel,
   CouchSaves,
+  CouchScreen,
   CouchSettings,
   CouchShots,
   CouchStatus,
@@ -35,7 +41,8 @@ import {
 } from "./CouchPanels";
 import { CouchSearch, type CouchSearchControl } from "./CouchSearch";
 import { CouchShelf } from "./CouchShelf";
-import { CloseIcon, ListIcon, LudexMark, SearchIcon, StarIcon } from "./Icons";
+import { ClockIcon, CloseIcon, ListIcon, LudexMark, NoteIcon, SearchIcon, StarIcon } from "./Icons";
+import { useHabits } from "./useHabits";
 
 interface Props {
   games: Game[];
@@ -43,6 +50,8 @@ interface Props {
   playing: ReadonlySet<string>;
   scanning: boolean;
   actions: CouchActions;
+  asking: { game: Game; secs: number } | null;
+  onAsked: () => void;
   /** Indices de la manette plutôt que du clavier. */
   pad: boolean;
   onPlay: (game: Game) => void;
@@ -57,12 +66,20 @@ interface Props {
 /** Image de fond changée seulement quand la sélection se pose : défiler vite ne fait pas clignoter. */
 const BACKDROP_DELAY = 140;
 
-export default function CouchMode({ games, collections, playing, scanning, actions, pad, onPlay, onFavorite, onExit, onFullscreen, control }: Props) {
+export default function CouchMode({ games, collections, playing, scanning, actions, asking, onAsked, pad, onPlay, onFavorite, onExit, onFullscreen, control }: Props) {
   // Titres des rangées dans la langue actuelle : recalculées au changement de langue.
   const lang = useLang();
-  const rows = useMemo(() => couchRows(games, playing, collections), [games, playing, collections, lang]);
+  const plain = useMemo(() => couchRows(games, playing, collections), [games, playing, collections, lang]);
+  const habits = useHabits(playing);
+  const taste = useMemo(() => readTaste(games), [games]);
+  const [wanted, setWanted] = useState<FreeTime>(() => remembered("freeTime", FREE_TIMES, DEFAULT_FREE_TIME));
+  const times = useMemo(() => (habits ? timesWithIdeas(games, habits, playing) : []), [games, habits, playing]);
+  const time = nearestTime(times, wanted);
+  const ideasIn = (value: FreeTime) => timedIdeas(games, habits ?? {}, taste, Number(value), playing);
+  const ideas = useMemo(() => (time ? ideasIn(time) : []), [games, habits, taste, playing, time]);
+  const rows = useMemo(() => withTimeRow(plain, time, ideas.map((i) => i.game)), [plain, time, ideas]);
   const byId = useMemo(() => new Map(games.flatMap((g) => versionsOf(g).map((v) => [v.id, g] as const))), [games]);
-  const [focusKey, setFocusKey] = useState<string | null>(() => initialFocus(rows, games, playing));
+  const [focusKey, setFocusKey] = useState<string | null>(() => initialFocus(plain, games, playing));
   const [ficheId, setFicheId] = useState<string | null>(null);
   /** Recherche ouverte, avec la lettre qui l'a ouverte ; `null` : les rangées. */
   const [search, setSearch] = useState<string | null>(null);
@@ -81,12 +98,14 @@ export default function CouchMode({ games, collections, playing, scanning, actio
   const current = useMemo(() => {
     const id = focusKey?.slice(focusKey.indexOf("/") + 1);
     const at = (key: string | null) => cardAt(rows, (g, row) => couchKey(row, g.id) === key);
-    return at(focusKey) ?? cardAt(rows, (g) => hasVersion(g, id)) ?? at(initialFocus(rows, games, playing));
-  }, [rows, focusKey, games, playing]);
+    return at(focusKey) ?? cardAt(plain, (g) => hasVersion(g, id)) ?? at(initialFocus(plain, games, playing));
+  }, [plain, rows, focusKey, games, playing]);
   const game = current?.game ?? null;
   const fiche = ficheId ? byId.get(ficheId) ?? null : null;
   const panel = panels[panels.length - 1] ?? null;
-  const idle = panel !== null;
+  const ask = panel === null && search === null ? asking : null;
+  const idle = panel !== null || ask !== null;
+  const drafts = useRef(new Map<string, string>());
 
   const openPanel = (kind: CouchPanelKind, first?: string) => {
     if (first) panelFocus.current.set(kind, first);
@@ -171,11 +190,17 @@ export default function CouchMode({ games, collections, playing, scanning, actio
   const cards = () => [...(root.current?.querySelectorAll<HTMLElement>(".couch__card") ?? [])];
   const focusEl = (el: HTMLElement | null | undefined) => el?.dataset.key && setFocusKey(el.dataset.key);
 
+  const chooseTime = (value: FreeTime) => {
+    setWanted(value);
+    remember("freeTime", value);
+    setFocusKey(couchKey(TIME_ROW, ideasIn(value)[0].game.id));
+  };
+
   const act = (a: CouchAction) => {
     if (a === "exit") return onExit();
     if (a === "fullscreen") return onFullscreen();
-    if (a === "menu") return panel ? closePanels() : openPanel("menu");
-    if (panel) return panelControl.current?.act(a);
+    if (a === "menu") return ask ? onAsked() : panel ? closePanels() : openPanel("menu");
+    if (idle) return panelControl.current?.act(a);
     if (fiche) {
       const buttons = ficheButtons();
       const from = buttons.find((b) => b === document.activeElement) ?? buttons[0];
@@ -232,6 +257,10 @@ export default function CouchMode({ games, collections, playing, scanning, actio
       case "nextFilter": {
         const { games: list, sorted } = rows[rowIndex];
         const delta = a === "nextFilter" ? 1 : -1;
+        if (current.row === TIME_ROW && time) {
+          const next = stepRow(times.length, times.indexOf(time), delta);
+          return next === null ? undefined : chooseTime(times[next]);
+        }
         const at = sorted ? letterStep(list, list.indexOf(current.game), delta) : delta > 0 ? list.length - 1 : 0;
         return setFocusKey(couchKey(current.row, list[at].id));
       }
@@ -241,7 +270,7 @@ export default function CouchMode({ games, collections, playing, scanning, actio
   actRef.current = act;
   /** Touche écrite : dans la recherche, ou une lettre qui l'ouvre depuis les rangées. */
   const typed = (e: KeyboardEvent): boolean => {
-    if (panel) return panelControl.current?.key(e) ?? false;
+    if (idle) return panelControl.current?.key(e) ?? false;
     if (fiche) return false;
     if (search !== null) return searchControl.current?.key(e) ?? false;
     const letter = couchTyped(e);
@@ -292,6 +321,7 @@ export default function CouchMode({ games, collections, playing, scanning, actio
         hint(["X"], [keys.space], hints.fiche),
         hint(["Y"], ["Ctrl", "D"], hints.favorite),
         hint(["LB", "RB"], [keys.pageUp, keys.pageDown], hints.row),
+        ...(row?.id === TIME_ROW && times.length > 1 ? [hint(["LT", "RT"], ["Ctrl", "←", "→"], own.duration)] : []),
         ...(row?.sorted ? [hint(["LT", "RT"], ["Ctrl", "←", "→"], own.letter)] : []),
         hint(["view"], ["A", "…", "Z"], hints.search),
         hint(["menu"], [keys.esc], t.extras.couch.menu.title),
@@ -310,6 +340,22 @@ export default function CouchMode({ games, collections, playing, scanning, actio
     setFocusKey(couchKey(id, first));
   };
   const panelView = () => {
+    if (ask)
+      return (
+        <CouchAsk
+          key={ask.game.id}
+          base={{ ...base, onBack: onAsked }}
+          game={ask.game}
+          secs={ask.secs}
+          drafts={drafts.current}
+          onWrite={actions.onWriteNote}
+          onDone={onAsked}
+          onQuiet={() => {
+            onAsked();
+            actions.onQuiet(ask.game, true);
+          }}
+        />
+      );
     switch (panel) {
       case null:
         return null;
@@ -390,6 +436,10 @@ export default function CouchMode({ games, collections, playing, scanning, actio
         return <CouchSaves base={base} game={fiche} live={playing.has(fiche.id)} />;
       case "shots":
         return <CouchShots base={base} game={fiche} />;
+      case "notes":
+        return <CouchNotes base={base} game={fiche} drafts={drafts.current} onWrite={actions.onWriteNote} onQuiet={actions.onQuiet} />;
+      case "screen":
+        return <CouchScreen base={base} game={fiche} live={playing.has(fiche.id)} />;
     }
   };
   return (
@@ -442,6 +492,7 @@ export default function CouchMode({ games, collections, playing, scanning, actio
         <CouchFiche
           game={fiche}
           live={playing.has(fiche.id)}
+          habits={habits}
           collections={collections}
           onPlay={onPlay}
           onFavorite={onFavorite}
@@ -453,12 +504,23 @@ export default function CouchMode({ games, collections, playing, scanning, actio
       )}
       {!fiche && search === null && (
         <>
-          <section className="couch__info" aria-live="polite">{game && <GameInfo game={game} live={playing.has(game.id)} />}</section>
+          <section className="couch__info" aria-live="polite">{game && <GameInfo game={game} live={playing.has(game.id)} idea={current?.row === TIME_ROW ? ideas.find((i) => i.game.id === game.id) : undefined} />}</section>
           <div className="couch__shelves" ref={shelves}>
             {rows.length === 0 && <p className="couch__empty">{t.extras.couch.empty}</p>}
             {rows.map((row) => (
               <section key={row.id} className="couch__row" aria-label={row.title}>
-                <h2>{row.title}<em><span className="sr-only">, </span>{row.games.length}</em></h2>
+                {row.id === TIME_ROW ? (
+                  <div className="couch__row-head">
+                    <h2>{t.library.freeTime.title}<span className="sr-only"> {time && timeLabel(time)}</span></h2>
+                    <div className="couch__tabs" role="group" aria-label={t.library.freeTime.choose}>
+                      {FREE_TIMES.map((value) => (
+                        <button key={value} type="button" tabIndex={-1} aria-pressed={value === time} disabled={!times.includes(value)} onClick={() => chooseTime(value)}>{timeLabel(value)}</button>
+                      ))}
+                    </div>
+                  </div>
+                ) : (
+                  <h2>{row.title}<em><span className="sr-only">, </span>{row.games.length}</em></h2>
+                )}
                 <CouchShelf
                   row={row}
                   focused={current?.row === row.id ? current.game.id : null}
@@ -513,10 +575,11 @@ function useClock(): Date {
 }
 
 /** Jeu choisi, au-dessus des rangées : logo, launcher, genres, temps de jeu, dernière partie. */
-function GameInfo({ game, live }: { game: Game; live: boolean }) {
+function GameInfo({ game, live, idea }: { game: Game; live: boolean; idea?: TimedIdea }) {
   const install = installBadge(game.installState);
   const year = releaseYear(game.details?.releaseDate ?? null);
   const text = t.extras.couch;
+  const note = latestEntry(game);
   const meta = [platformsLabel(game), ...(game.details?.genres.slice(0, 2).map(genreLabel) ?? []), year].filter(Boolean).join(" · ");
   const facts = [
     game.playtimeMinutes !== null && game.playtimeMinutes > 0 ? text.played(formatPlaytime(game.playtimeMinutes)) : null,
@@ -533,6 +596,11 @@ function GameInfo({ game, live }: { game: Game; live: boolean }) {
         <span>{meta}</span>
       </p>
       <p className="couch__facts">{facts.join(" · ")}</p>
+      {idea ? (
+        <p className="couch__why"><ClockIcon /><span>{[fitText(idea.fit), whyText(idea, "")].filter(Boolean).join(" · ")}</span></p>
+      ) : (
+        note && <p className="couch__why"><NoteIcon /><span><span className="sr-only">{t.fiche.resume.title} : </span>{note.text}</span></p>
+      )}
     </div>
   );
 }

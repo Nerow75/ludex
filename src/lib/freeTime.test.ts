@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { Habit } from "./api";
-import { finishOf, finishText, fitOf, fitText, habitOf, pageOf, timedIdeas, whyText } from "./freeTime";
+import { finishOf, finishText, fitOf, fitText, habitOf, nearestTime, pageOf, timedIdeas, timesWithIdeas, whyText } from "./freeTime";
 import { readTaste } from "./taste";
 import { espaces, fiche, jeu, JOUR } from "../test/jeu";
 
@@ -81,6 +81,17 @@ describe("idées selon le temps libre", () => {
     ];
     expect(titres(non, 45)).toEqual([]);
     expect(titres([court], 45, new Set([court.id]))).toEqual([]);
+  });
+  it("les durées qui ont au moins une idée", () => {
+    expect(timesWithIdeas([court, long], habits)).toEqual(["45", "60", "120", "240"]);
+    expect(timesWithIdeas([long], habits)).toEqual(["240"]);
+    expect(timesWithIdeas([court], habits, new Set([court.id]))).toEqual([]);
+  });
+  it("sans idée pour la durée voulue, la plus proche au-dessus, sinon la plus longue", () => {
+    expect(nearestTime(["30", "45", "120"], "45")).toBe("45");
+    expect(nearestTime(["30", "120"], "45")).toBe("120");
+    expect(nearestTime(["15", "30"], "60")).toBe("30");
+    expect(nearestTime([], "45")).toBeNull();
   });
   it("les autres idées tournent sans jamais laisser de trou", () => {
     expect(pageOf([1, 2, 3, 4, 5], 0, 3)).toEqual([1, 2, 3]);

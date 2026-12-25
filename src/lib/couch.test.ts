@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { achievementsOwner, cardAt, couchKey, dustParticles, couchKeyAction, couchPadAction, couchRows, initialFocus, letterStep, localDate, nameFrom, neighbour, shelfPlan, stepRow, todaySecs } from "./couch";
+import { achievementsOwner, cardAt, couchKey, dustParticles, couchKeyAction, couchPadAction, couchRows, initialFocus, letterStep, localDate, nameFrom, neighbour, shelfPlan, stepRow, TIME_ROW, timeTitle, todaySecs, withPhrase, withTimeRow } from "./couch";
 import { jeu, jeuAmbiance, JOUR, maintenant } from "../test/jeu";
 import type { Collection } from "./api";
 import { setLang } from "./i18n";
@@ -19,6 +19,48 @@ const titres = (games: { title: string }[]) => games.map((g) => g.title);
 const aucun: ReadonlySet<string> = new Set();
 const ilYa = (jours: number) => maintenant() - jours * JOUR;
 const rangee = (rows: ReturnType<typeof couchRows>, id: string) => rows.find((r) => r.id === id);
+
+describe("withTimeRow : rangée « J'ai 45 min »", () => {
+  const rows = couchRows([jeu({ title: "En cours", status: "playing", lastPlayed: ilYa(1) }), jeu({ title: "B", favorite: true })], aucun);
+  const court = jeu({ title: "Court" });
+
+  it("juste après la première rangée, avec la durée dans le titre", () => {
+    const avec = withTimeRow(rows, "45", [court]);
+    expect(avec.map((r) => r.id)).toEqual(["resume", TIME_ROW, "favorites", "all"]);
+    expect(avec[1].title).toBe("J'ai 45 min");
+    expect(titres(avec[1].games)).toEqual(["Court"]);
+  });
+
+  it("absente sans idée ou sans durée possible", () => {
+    expect(withTimeRow(rows, "45", [])).toBe(rows);
+    expect(withTimeRow(rows, null, [court])).toBe(rows);
+  });
+
+  it("limitée comme les autres rangées", () => {
+    expect(withTimeRow(rows, "30", [court, jeu(), jeu()], 2)[1].games).toHaveLength(2);
+  });
+
+  it("la soirée a son propre titre, dans les deux langues", () => {
+    expect(timeTitle("240")).toBe("J'ai la soirée");
+    setLang("en");
+    expect(timeTitle("240")).toBe("I have all evening");
+  });
+});
+
+describe("withPhrase : phrase toute faite dans une note", () => {
+  it("seule dans une note vide, prête pour la suite", () => {
+    expect(withPhrase("  ", "Juste avant un boss")).toBe("Juste avant un boss ");
+  });
+
+  it("ajoutée après le texte tapé, avec un point au besoin", () => {
+    expect(withPhrase("Chapitre 3", "Juste avant un boss")).toBe("Chapitre 3. Juste avant un boss ");
+    expect(withPhrase("Chapitre 3 !", "Juste avant un boss")).toBe("Chapitre 3 ! Juste avant un boss ");
+  });
+
+  it("jamais deux fois la même", () => {
+    expect(withPhrase("Juste avant un boss", "Juste avant un boss")).toBe("Juste avant un boss");
+  });
+});
 
 describe("couchRows : rangées du mode canapé", () => {
   it("ordre des rangées, vides absentes", () => {

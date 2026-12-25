@@ -15,9 +15,9 @@ export const COUCH_LETTER_COLUMNS = 6;
 export const COUCH_QUERY_MAX = 40;
 
 /** Recherche avec un caractère de plus : pas d'espace en tête ni en double, longueur bornée. */
-export function typeText(query: string, text: string): string {
+export function typeText(query: string, text: string, max = COUCH_QUERY_MAX): string {
   if (text === " " && (query === "" || query.endsWith(" "))) return query;
-  return [...query, ...text].slice(0, COUCH_QUERY_MAX).join("");
+  return [...query, ...text].slice(0, max).join("");
 }
 
 /** Recherche sans son dernier caractère. */

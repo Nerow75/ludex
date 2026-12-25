@@ -1,6 +1,7 @@
 import type { AudioOutput, ScreenChoices, ScreenPrefs } from "./api";
 
-export type HdrChoice = "keep" | "on" | "off";
+export const HDR_CHOICES = ["keep", "on", "off"] as const;
+export type HdrChoice = (typeof HDR_CHOICES)[number];
 
 export const hdrChoice = (prefs: ScreenPrefs): HdrChoice => (prefs.hdr === undefined ? "keep" : prefs.hdr ? "on" : "off");
 

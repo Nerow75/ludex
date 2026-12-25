@@ -11,6 +11,8 @@ export const FREE_TIMES = ["15", "30", "45", "60", "120", "240"] as const;
 export type FreeTime = (typeof FREE_TIMES)[number];
 export const DEFAULT_FREE_TIME: FreeTime = "45";
 
+export const timeLabel = (value: FreeTime): string => (value === "240" ? t.library.freeTime.evening : formatDuration(Number(value) * 60));
+
 export type Habits = Readonly<Record<string, Habit>>;
 
 export type FitKind = "finish" | "whole" | "usual" | "quick" | "go" | "start";
@@ -85,6 +87,13 @@ export function fitOf(game: Game, habit: Habit, minutes: number): Fit | null {
 
 const candidate = (g: Game, playing: ReadonlySet<string>) =>
   !g.hidden && !g.isTool && g.status !== "done" && g.status !== "dropped" && g.installState.kind === "ready" && !versionsOf(g).some((v) => playing.has(v.id));
+
+export const timesWithIdeas = (games: readonly Game[], habits: Habits, playing: ReadonlySet<string> = new Set()): FreeTime[] =>
+  FREE_TIMES.filter((value) => games.some((g) => candidate(g, playing) && fitOf(g, habitOf(g, habits), Number(value)) !== null));
+
+export function nearestTime(available: readonly FreeTime[], wanted: FreeTime): FreeTime | null {
+  return available.find((value) => Number(value) >= Number(wanted)) ?? available[available.length - 1] ?? null;
+}
 
 function worthOf(game: Game, fit: Fit, minutes: number, liking: number): number {
   const filled = (FILL_WORTH[fit.kind] ?? 0) * Math.min(1, (fit.minutes ?? 0) / minutes);

@@ -1,6 +1,6 @@
 import { useId, useMemo, useRef, useState } from "react";
-import { formatDuration, relativeTime } from "../lib/format";
-import { DEFAULT_FREE_TIME, FREE_TIMES, fitText, pageOf, timedIdeas, whyText, type FreeTime as Minutes, type Habits, type TimedIdea } from "../lib/freeTime";
+import { relativeTime } from "../lib/format";
+import { DEFAULT_FREE_TIME, FREE_TIMES, fitText, pageOf, timedIdeas, timeLabel, whyText, type FreeTime as Minutes, type Habits, type TimedIdea } from "../lib/freeTime";
 import { t } from "../lib/i18n";
 import { remember, remembered } from "../lib/library";
 import type { SectionContext } from "../lib/sections";
@@ -13,8 +13,6 @@ const CARD_WIDTH = 340;
 const GAP = 12;
 const columnsIn = (width: number) => Math.max(1, Math.floor((width + GAP) / (CARD_WIDTH + GAP)));
 const ideasFor = (columns: number) => (columns < 3 ? columns * 2 : columns);
-
-const label = (value: Minutes) => (value === "240" ? t.library.freeTime.evening : formatDuration(Number(value) * 60));
 
 interface Props extends Pick<SectionContext, "games" | "playing" | "openGame" | "play"> {
   habits: Habits | null;
@@ -40,10 +38,10 @@ export function FreeTime({ games, playing, openGame, play, habits }: Props) {
   return (
     <section className="free" aria-labelledby="free-title" ref={root}>
       <div className="free__bar">
-        <h2 id="free-title">{text.title}<span className="sr-only"> {label(minutes)}</span></h2>
+        <h2 id="free-title">{text.title}<span className="sr-only"> {timeLabel(minutes)}</span></h2>
         <div className="seg" role="group" aria-label={text.choose}>
           {FREE_TIMES.map((value) => (
-            <button key={value} type="button" data-nav aria-pressed={minutes === value} onClick={() => choose(value)}>{label(value)}</button>
+            <button key={value} type="button" data-nav aria-pressed={minutes === value} onClick={() => choose(value)}>{timeLabel(value)}</button>
           ))}
         </div>
         {all && all.length > size && (

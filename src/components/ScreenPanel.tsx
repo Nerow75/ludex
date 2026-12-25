@@ -1,41 +1,17 @@
-import { useEffect, useState, type ReactNode } from "react";
-import { gameScreen, restoreScreen, setGameScreen, type Game, type ScreenChoices, type ScreenPrefs } from "../lib/api";
+import type { ReactNode } from "react";
+import type { Game } from "../lib/api";
 import { t } from "../lib/i18n";
 import { canSetHdr, hdrChoice, outputList, rateList, withHdr, type HdrChoice } from "../lib/screen";
+import { useGameScreen } from "./useGameScreen";
 
 export function ScreenPanel({ game, playing }: { game: Game; playing: boolean }) {
-  const [choices, setChoices] = useState<ScreenChoices | null>(null);
-  const [busy, setBusy] = useState(false);
-  const [error, setError] = useState<string | null>(null);
+  const { choices, busy, error, change, restore } = useGameScreen(game.id, playing);
   const tx = t.fiche.screen;
-
-  useEffect(() => {
-    let alive = true;
-    gameScreen(game.id)
-      .then((c) => alive && setChoices(c))
-      .catch((e) => alive && setError(String(e)));
-    return () => {
-      alive = false;
-    };
-  }, [game.id, playing]);
-
-  const run = (task: () => Promise<unknown>) => {
-    if (busy) return;
-    setBusy(true);
-    setError(null);
-    task()
-      .catch((e) => setError(String(e)))
-      .then(() => gameScreen(game.id))
-      .then(setChoices)
-      .catch((e) => setError(String(e)))
-      .finally(() => setBusy(false));
-  };
 
   if (!choices) return <p className={error ? "strip__args-error" : "strip__args-help"} role={error ? "alert" : undefined}>{error ?? tx.loading}</p>;
   if (choices.refusal) return <p className="strip__args-help">{choices.refusal}</p>;
 
   const { prefs } = choices;
-  const change = (next: ScreenPrefs) => run(() => setGameScreen(game.id, next));
   const rates = rateList(choices);
   const outputs = outputList(choices);
   return (
@@ -59,7 +35,7 @@ export function ScreenPanel({ game, playing }: { game: Game; playing: boolean })
       </Choice>
       <p className="strip__args-help">{tx.help}</p>
       {choices.changed && (
-        <button type="button" className="btn-ghost" data-nav disabled={busy} onClick={() => run(restoreScreen)}>{tx.restore}</button>
+        <button type="button" className="btn-ghost" data-nav disabled={busy} onClick={restore}>{tx.restore}</button>
       )}
       {error && <p className="strip__args-error" role="alert">{error}</p>}
     </>

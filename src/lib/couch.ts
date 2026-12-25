@@ -1,4 +1,5 @@
 import { MOOD_LABEL, type Collection, type Game } from "./api";
+import { timeLabel, type FreeTime } from "./freeTime";
 import type { PadAction } from "./gamepad";
 import { moodIdeas, pickTonight, pileGames } from "./home";
 import { t } from "./i18n";
@@ -14,7 +15,7 @@ import { plan, type Segment } from "./virtual";
 export const COUCH_PER_ROW = 20;
 
 export interface CouchRow {
-  /** `resume`, `recent`, `favorites`, `col:<collection>`, `mood:<ambiance>`, `all`. */
+  /** `resume`, `time`, `recent`, `favorites`, `col:<collection>`, `mood:<ambiance>`, `all`. */
   id: string;
   title: string;
   games: Game[];
@@ -50,6 +51,15 @@ export function couchRows(games: Game[], playing: ReadonlySet<string>, collectio
     { id: "all", title: t.extras.couch.rows.all, games: byTitle, sorted: true },
   ];
   return rows.filter((r) => r.games.length > 0);
+}
+
+export const TIME_ROW = "time";
+
+export const timeTitle = (value: FreeTime): string => (value === "240" ? t.extras.couch.rows.evening : t.extras.couch.rows.time(timeLabel(value)));
+
+export function withTimeRow(rows: CouchRow[], time: FreeTime | null, games: Game[], perRow = COUCH_PER_ROW): CouchRow[] {
+  if (time === null || games.length === 0) return rows;
+  return [...rows.slice(0, 1), { id: TIME_ROW, title: timeTitle(time), games: games.slice(0, perRow) }, ...rows.slice(1)];
 }
 
 export const SHELF_WHOLE = 60;
@@ -218,6 +228,13 @@ export const nameFrom = (typed: string): string => {
   const name = typed.trim();
   return name.charAt(0).toUpperCase() + name.slice(1);
 };
+
+export function withPhrase(typed: string, phrase: string): string {
+  const text = typed.trim();
+  if (!text) return `${phrase} `;
+  if (text.includes(phrase)) return typed;
+  return `${text}${/[.!?]$/.test(text) ? "" : "."} ${phrase} `;
+}
 
 export function neighbour<T>(list: readonly T[], current: T, delta: 1 | -1): T {
   return list[(Math.max(0, list.indexOf(current)) + delta + list.length) % list.length];

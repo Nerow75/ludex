@@ -2185,6 +2185,9 @@ button.jgame__head:hover, button.jgame__head:focus-visible { background: var(--l
 .couch__fav { display: inline-flex; align-items: center; gap: var(--lx-space-2); color: var(--lx-text); }
 .couch__fav svg { color: var(--lx-ambient); }
 .couch__facts { font-size: 1.15em; color: var(--lx-text); }
+.couch__why { display: flex; align-items: center; gap: var(--lx-space-2); color: var(--lx-text-2); }
+.couch__why > svg { flex: none; width: 1.1em; height: 1.1em; }
+.couch__why > span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
 .couch__shelves {
   position: relative; overflow-y: auto; scrollbar-width: none; overscroll-behavior: contain;
@@ -2196,6 +2199,9 @@ button.jgame__head:hover, button.jgame__head:focus-visible { background: var(--l
   font-size: 1.3em; font-weight: var(--lx-weight-medium);
 }
 .couch__row h2 em { font-style: normal; font-size: .7em; font-family: var(--lx-font-figure); color: var(--lx-text-3); }
+.couch__row-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 var(--lx-space-4); padding: 0 var(--couch-gutter) var(--lx-space-3); }
+.couch__row-head h2 { padding: 0; }
+.couch__row-head .couch__tabs { margin: 0; }
 .couch__list {
   --couch-gap: clamp(12px, 1.1vw, 28px);
   position: relative; list-style: none; margin: 0; display: flex; gap: var(--couch-gap);
@@ -2243,6 +2249,8 @@ button.jgame__head:hover, button.jgame__head:focus-visible { background: var(--l
 .couch__field svg { flex: none; width: 1.1em; height: 1.1em; color: var(--lx-text-2); }
 /* Texte plus long que le champ : la fin reste visible. */
 .couch__field span { min-width: 0; overflow: hidden; white-space: pre; display: flex; justify-content: flex-end; }
+.couch__field--long { height: auto; min-height: clamp(44px, 6.4vh, 112px); padding: .6em 1em; font-size: 1.1em; }
+.couch__field--long span { display: block; white-space: pre-wrap; overflow-wrap: anywhere; }
 .couch__field.is-empty { color: var(--lx-text-2); font-weight: var(--lx-weight-regular); }
 .couch__field.is-empty span { display: block; text-overflow: ellipsis; }
 .couch__letters { flex: none; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: clamp(4px, .45vw, 12px); }
@@ -2277,11 +2285,13 @@ button.jgame__head:hover, button.jgame__head:focus-visible { background: var(--l
 
 .couch__fiche {
   grid-row: 2 / 4; align-self: end; display: flex; flex-direction: column; gap: clamp(16px, 2.2vh, 32px);
-  max-width: min(76vw, 1700px); max-height: 100%; padding: 0 var(--couch-gutter) clamp(16px, 4vh, 96px);
+  max-height: 100%; padding: 0 var(--couch-gutter) clamp(16px, 4vh, 96px);
   animation: fade-in var(--lx-dur-3) var(--lx-ease);
 }
-.couch__resume { max-width: 60ch; font-size: var(--lx-fs-l); }
-.couch__resume > span { font-size: var(--lx-fs-s); color: var(--lx-text-2); }
+.couch__resume { max-width: 60ch; }
+.couch__resume > span { font-size: .85em; color: var(--lx-text-2); }
+.couch__resume > b { font-size: 1.1em; }
+:is(.couch__acts, .couch__stats) { max-width: calc(min(76vw, 1700px) - 2 * var(--couch-gutter)); }
 .couch__desc { max-width: 60ch; color: var(--lx-text-2); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .couch__acts { display: flex; align-items: center; flex-wrap: wrap; gap: var(--lx-space-4); }
 .couch__acts .btn-play, .couch__acts .btn-ghost {
@@ -2294,7 +2304,7 @@ button.jgame__head:hover, button.jgame__head:focus-visible { background: var(--l
 .couch__acts svg { width: 1.2em; height: 1.2em; }
 .couch__acts .live { font-size: .9em; }
 .couch__acts em { font-style: normal; font-family: var(--lx-font-figure); font-size: .85em; color: var(--lx-text-2); }
-.couch__acts--more { gap: var(--lx-space-3); }
+.couch__acts--more { gap: var(--lx-space-3); max-width: none; }
 .couch__acts--more .btn-ghost { height: clamp(44px, 2.7vw, 72px); padding: 0 clamp(16px, 1.2vw, 32px); font-size: 1em; }
 .couch__stats { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(clamp(180px, 13vw, 340px), 1fr)); gap: var(--lx-space-4); }
 .couch__stats > div {
@@ -2329,6 +2339,7 @@ button.jgame__head:hover, button.jgame__head:focus-visible { background: var(--l
 .couch__tabs button {
   height: clamp(32px, 4vh, 72px); padding: 0 1em; border: 0; border-radius: var(--lx-radius-full); background: var(--lx-surface); color: var(--lx-text-2); font-size: .9em;
 }
+.couch__tabs button:disabled { opacity: var(--lx-opacity-disabled); }
 .couch__tabs button[aria-pressed="true"] { background: var(--lx-accent-soft); color: var(--lx-text); font-weight: var(--lx-weight-medium); }
 .couch__side-list {
   position: relative; overflow-y: auto; scrollbar-width: none; overscroll-behavior: contain; display: flex; flex-direction: column; gap: clamp(12px, 2vh, 36px);
@@ -2337,6 +2348,7 @@ button.jgame__head:hover, button.jgame__head:focus-visible { background: var(--l
 .couch__group { flex: none; display: grid; gap: clamp(6px, .5vw, 14px); }
 .couch__group:not(:has(*)) { display: none; }
 .couch__group--letters { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.couch__group--phrases { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .couch__group--shots { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(12px, 1vw, 28px); }
 .couch__group > :is(h3, .couch__side-note) { grid-column: 1 / -1; }
 .couch__group h3 { font-size: 1.05em; font-weight: var(--lx-weight-medium); color: var(--lx-text-2); }

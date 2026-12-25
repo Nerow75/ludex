@@ -44,6 +44,7 @@ describe("texte tapé au clavier à l'écran", () => {
   it("longueur bornée", () => {
     const plein = "a".repeat(COUCH_QUERY_MAX);
     expect(typeText(plein, "b")).toBe(plein);
+    expect(typeText(plein, "b", plein.length + 1)).toBe(`${plein}b`);
   });
   it("efface un caractère entier, rien si vide", () => {
     expect(eraseText("cé")).toBe("c");

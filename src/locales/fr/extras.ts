@@ -22,7 +22,7 @@ export default {
 
   /** Mode canapé (`CouchMode.tsx`, `couch.ts`). */
   couch: {
-    rows: { resume: "Reprendre", favorites: "Favoris", recent: "Récents", all: "Tous les jeux" },
+    rows: { resume: "Reprendre", time: (time: string) => `J'ai ${time}`, evening: "J'ai la soirée", favorites: "Favoris", recent: "Récents", all: "Tous les jeux" },
     dialog: "Mode canapé",
     quit: "Quitter le mode canapé",
     quitTitle: "Quitter le mode canapé (Échap)",
@@ -98,6 +98,12 @@ export default {
       keep: "Garder l'état actuel",
       filter: "Filtre",
       letter: "Lettre",
+      duration: "Durée",
+      notes: "Où j'en suis",
+      saveNote: "Enregistrer la note",
+      eraseTitle: "Effacer cette note ?",
+      keepNote: "Garder la note",
+      phrases: ["Juste avant un boss", "Au milieu d'une quête", "Au début d'un niveau", "Je cherchais mon chemin", "J'améliorais mon équipement", "Prêt pour la suite de l'histoire"],
       check: "Cocher",
       uncheck: "Décocher",
       markTodo: "Mettre à faire",

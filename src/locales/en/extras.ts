@@ -18,7 +18,7 @@ export default {
   },
 
   couch: {
-    rows: { resume: "Jump back in", favorites: "Favorites", recent: "Recent", all: "All games" },
+    rows: { resume: "Jump back in", time: (time: string) => `I have ${time}`, evening: "I have all evening", favorites: "Favorites", recent: "Recent", all: "All games" },
     dialog: "Couch mode",
     quit: "Exit couch mode",
     quitTitle: "Exit couch mode (Esc)",
@@ -94,6 +94,12 @@ export default {
       keep: "Keep the current state",
       filter: "Filter",
       letter: "Letter",
+      duration: "Time",
+      notes: "Where I am",
+      saveNote: "Save the note",
+      eraseTitle: "Delete this note?",
+      keepNote: "Keep the note",
+      phrases: ["Right before a boss", "In the middle of a quest", "At the start of a level", "Looking for the way", "Upgrading my gear", "Ready for the next part of the story"],
       check: "Tick",
       uncheck: "Untick",
       markTodo: "Mark as to do",
