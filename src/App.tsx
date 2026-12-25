@@ -135,6 +135,7 @@ import {
   type StatusFilter,
 } from "./lib/library";
 import { pageIn, pageMove } from "./lib/pageMotion";
+import { leaveFor, NO_TRAIL, walk, wayOfButton, wayOfKey, type TrailWay } from "./lib/trail";
 import { arrangeSections, collectionFaces, collectionSections, entryId, hasOwnPage, MINE_GROUP, screenOf, sectionOf, SECTIONS, worksWithoutGames, type Section, type SectionContext } from "./lib/sections";
 import { formatScore, overallScore, scoreChoices, scoreFilterLabel } from "./lib/review";
 import { matchesRules, NO_RULES, rulesFromFilters, rulesSummary } from "./lib/smart";
@@ -520,8 +521,18 @@ export default function App() {
     showToast({ title, action: { label: t.app.toast.undo, run: undo, undo: true } }, UNDO_MS);
   }, [showToast]);
 
+  const here = useRef(sectionId);
+  const trail = useRef(NO_TRAIL);
+  const resumeAt = useRef(0);
   const goTo = useCallback((target: string) => {
     const id = entryId(SECTIONS, target, (section) => rememberedText(`screen.${section}`));
+    const top = scrollRef.current?.scrollTop ?? 0;
+    if (id !== here.current) trail.current = leaveFor(trail.current, { id: here.current, top });
+    openScreen(id, 0);
+  }, []);
+  const openScreen = useCallback((id: string, top: number) => {
+    here.current = id;
+    resumeAt.current = top;
     const owner = sectionOf(SECTIONS, id);
     if (owner?.screens) remember(`screen.${owner.id}`, id);
     setSectionId(id);
@@ -670,6 +681,33 @@ export default function App() {
     if (document.activeElement?.closest(".smart")) return;
     box.querySelector(".card.is-sel, .lrow.is-sel")?.scrollIntoView({ block: "nearest", behavior: underFiche.current ? "auto" : scrollBehavior() });
   }, [selected?.id]);
+
+  useLayoutEffect(() => {
+    const top = resumeAt.current;
+    const box = scrollRef.current;
+    resumeAt.current = 0;
+    if (!top || !box) return;
+    let frame = 0;
+    let count = 0;
+    revealing.current = true;
+    const stop = () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener("keydown", stop, true);
+      window.removeEventListener("pointerdown", stop, true);
+      box.removeEventListener("wheel", stop);
+      revealing.current = false;
+    };
+    const step = () => {
+      box.scrollTo({ top, behavior: "auto" });
+      if (++count > 40 || (count > 3 && Math.abs(box.scrollTop - top) <= 1)) stop();
+      else frame = requestAnimationFrame(step);
+    };
+    window.addEventListener("keydown", stop, true);
+    window.addEventListener("pointerdown", stop, true);
+    box.addEventListener("wheel", stop, { passive: true });
+    step();
+    return stop;
+  }, [sectionId]);
 
   // Saut à une lettre : la grille ou la liste (virtualisée) corrige ses hauteurs sur quelques images.
   // Jaquette ramenée à l'écran à chaque image jusqu'à ce que sa place ne bouge plus (sans animation :
@@ -1390,8 +1428,8 @@ export default function App() {
 
   // Raccourcis globaux. L'état courant passe par une ref pour n'abonner l'écouteur qu'une fois.
   const sectionIds = sections.map((s) => s.id);
-  const live = useRef({ draft, results, selected, custom, fiche: fiche && !fiche.leaving ? ficheGame : null, query, facets, changeFacets, play, toggleFavorite, refresh, openAddGames, sectionId: view.id, sectionIds, goTo, toggleSidebar, cardOf, layout, picked });
-  live.current = { draft, results, selected, custom, fiche: fiche && !fiche.leaving ? ficheGame : null, query, facets, changeFacets, play, toggleFavorite, refresh, openAddGames, sectionId: view.id, sectionIds, goTo, toggleSidebar, cardOf, layout, picked };
+  const live = useRef({ draft, results, selected, custom, fiche: fiche && !fiche.leaving ? ficheGame : null, query, facets, changeFacets, play, toggleFavorite, refresh, openAddGames, sectionId: view.id, sectionIds, goTo, toggleSidebar, cardOf, layout, picked, known: (id: string) => !!sectionOf(sections, id) });
+  live.current = { draft, results, selected, custom, fiche: fiche && !fiche.leaving ? ficheGame : null, query, facets, changeFacets, play, toggleFavorite, refresh, openAddGames, sectionId: view.id, sectionIds, goTo, toggleSidebar, cardOf, layout, picked, known: (id: string) => !!sectionOf(sections, id) };
 
   // Annonce récente d'un jeu « En cours » (vérifiée une fois par jour côté Rust) : toast, « Voir »
   // ouvre sa fiche sur l'onglet Actualités.
@@ -1782,6 +1820,32 @@ export default function App() {
     else if (!s.custom && hasFacets(s.facets)) s.changeFacets(NO_FACETS);
   };
 
+  const walkTrail = (way: TrailWay) => {
+    if (document.querySelector('[aria-modal="true"]')) return;
+    if (live.current.fiche && way === "back") return leaveFiche();
+    const step = walk(trail.current, way, { id: here.current, top: scrollRef.current?.scrollTop ?? 0 }, (id) => id === SETTINGS_ID || live.current.known(id));
+    if (!step) return;
+    trail.current = step.trail;
+    openScreen(step.to.id, step.to.top);
+  };
+  useEffect(() => {
+    const onDown = (e: MouseEvent) => {
+      if (wayOfButton(e.button)) e.preventDefault();
+    };
+    const onUp = (e: MouseEvent) => {
+      const way = wayOfButton(e.button);
+      if (!way) return;
+      e.preventDefault();
+      walkTrail(way);
+    };
+    window.addEventListener("mousedown", onDown);
+    window.addEventListener("mouseup", onUp);
+    return () => {
+      window.removeEventListener("mousedown", onDown);
+      window.removeEventListener("mouseup", onUp);
+    };
+  }, []);
+
   // Indices de la barre du bas : ceux de la manette après une action à la manette, ceux du clavier sinon.
   const [padHints, setPadHints] = useState(false);
   const [choosing, setChoosing] = useState(false);
@@ -1817,7 +1881,11 @@ export default function App() {
       // Liste déroulante (tag, ambiance, genre, tri) : ses touches lui reviennent, sauf les raccourcis avec Ctrl et F5.
       if (target instanceof HTMLSelectElement && !ctrl && key !== "F5") return;
 
-      if ((ctrl && key.toLowerCase() === "k") || (key === "/" && !inInput)) {
+      const way = wayOfKey(e);
+      if (way) {
+        e.preventDefault();
+        walkTrail(way);
+      } else if ((ctrl && key.toLowerCase() === "k") || (key === "/" && !inInput)) {
         e.preventDefault();
         searchRef.current?.focus();
         searchRef.current?.select();

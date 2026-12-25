@@ -62,6 +62,7 @@ export default {
       search: "Rechercher un jeu",
       section: "Aller à une section de la barre latérale",
       sidebar: "Replier ou ouvrir la barre latérale",
+      trail: "Revenir à l'écran d'avant, ou repartir",
       text: "Agrandir, réduire ou rétablir le texte",
       add: "Ajouter des jeux",
       rescan: "Rescanner la bibliothèque",

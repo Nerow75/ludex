@@ -143,6 +143,7 @@ function shortcutRows(): { label: string; keys: string[][] }[] {
     { label: text.search, keys: [["Ctrl", "K"], ["/"]] },
     { label: text.section, keys: [["Ctrl", "1…9"]] },
     { label: text.sidebar, keys: [["Ctrl", "B"]] },
+    { label: text.trail, keys: [["Alt", "←"], ["Alt", "→"]] },
     { label: text.text, keys: [["Ctrl", "+"], ["Ctrl", "-"], ["Ctrl", "0"]] },
     { label: text.add, keys: [["Ctrl", "N"]] },
     { label: text.rescan, keys: [["F5"]] },

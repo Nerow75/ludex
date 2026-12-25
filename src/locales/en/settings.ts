@@ -61,6 +61,7 @@ export default {
       pickAll: "Select every game shown",
       search: "Search for a game",
       section: "Go to a sidebar section",
+      trail: "Go back to the previous screen, or forward",
       sidebar: "Collapse or open the sidebar",
       text: "Enlarge, shrink or reset the text",
       add: "Add games",
