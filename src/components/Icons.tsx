@@ -109,6 +109,9 @@ export const GridSmallIcon = () => (
 export const GridLargeIcon = () => (
   <svg {...base}><rect x="4" y="4.5" width="16" height="15" rx="2" /></svg>
 );
+export const SortWayIcon = ({ up }: { up: boolean }) => (
+  <svg {...base}><path d={up ? "M7 20V5M3.5 8.5L7 5l3.5 3.5" : "M7 4v15M3.5 15.5L7 19l3.5-3.5"} /><path d={up ? "M14 8h2M14 12h4M14 16h6" : "M14 8h6M14 12h4M14 16h2"} /></svg>
+);
 export const ListIcon = () => (
   <svg {...base}><path d="M9 6.5h11M9 12h11M9 17.5h11" /><rect x="4" y="5" width="3" height="3" rx="1" /><rect x="4" y="10.5" width="3" height="3" rx="1" /><rect x="4" y="16" width="3" height="3" rx="1" /></svg>
 );

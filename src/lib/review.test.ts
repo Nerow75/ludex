@@ -91,7 +91,7 @@ describe("tri et filtre par note", () => {
   it("filtre par note minimale ou sans note", () => {
     expect(tous.filter((g) => matchesScore(g, "80"))).toEqual([bien, masque]);
     expect(tous.filter((g) => matchesScore(g, "none"))).toEqual([sans]);
-    expect(selectGames(tous, "all", "title", "", { tag: null, mood: null, genre: null, score: "50" })).toEqual([bien, moyen]);
+    expect(selectGames(tous, "all", "title", "", { tags: [], moods: [], genres: [], score: "50" })).toEqual([bien, moyen]);
   });
   it("range le mieux noté d'abord, les jeux sans note à la fin", () => {
     expect(selectGames(tous, "all", "rating", "")).toEqual([bien, moyen, sans]);

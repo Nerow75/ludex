@@ -43,7 +43,7 @@ export const hasCouchFilters = (f: CouchFilters) => COUCH_FILTER_KINDS.some((k) 
 /** Jeux trouvés : meilleur résultat d'abord pendant une recherche, sinon de A à Z. */
 export function couchSearch(games: Game[], query: string, f: CouchFilters): Game[] {
   const kept = f.status === "any" ? games : games.filter((g) => matchesStatus(g, f.status));
-  return findGames(kept, f.launcher, "title", query, { ...NO_FACETS, mood: f.mood, genre: f.genre }, () => mindOf(games)).games;
+  return findGames(kept, f.launcher, "title", query, { ...NO_FACETS, moods: f.mood ? [f.mood] : [], genres: f.genre ? [f.genre] : [] }, () => mindOf(games)).games;
 }
 
 /** Choix d'un filtre. `value` : texte sûr à poser dans une clé, vide pour « pas de filtre ». */

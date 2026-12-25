@@ -106,6 +106,7 @@ import { COUCH_KEY, COUCH_VALUES, couchPadAction, type CouchAction } from "./lib
 import {
   filterCount,
   hasFacets,
+  isAscending,
   COVER_SIZES,
   type CoverSize,
   LAYOUTS,
@@ -114,7 +115,7 @@ import {
   libraryTags,
   tagsBesidesGenres,
   matchesFilter,
-  matchesStatus,
+  matchesStatuses,
   NO_FACETS,
   recentGames,
   remember,
@@ -123,22 +124,24 @@ import {
   rememberedFacets,
   rememberedText,
   countFilters,
-  SORT_LABEL,
+  rememberedStatuses,
+  rememberStatuses,
+  sortLabel,
   sortMeta,
+  sortWay,
   SORTS,
   STATUS_FILTER_LABEL,
-  STATUS_FILTERS,
   type Facets,
   type Filter,
   type Layout,
   type Sort,
-  type StatusFilter,
+  type StatusChoice,
 } from "./lib/library";
 import { pageIn, pageMove } from "./lib/pageMotion";
 import { leaveFor, NO_TRAIL, walk, wayOfButton, wayOfKey, type TrailWay } from "./lib/trail";
 import { arrangeSections, collectionFaces, collectionSections, entryId, hasOwnPage, MINE_GROUP, screenOf, sectionOf, SECTIONS, worksWithoutGames, type Section, type SectionContext } from "./lib/sections";
 import { formatScore, overallScore, scoreChoices, scoreFilterLabel } from "./lib/review";
-import { matchesRules, NO_RULES, rulesFromFilters, rulesSummary } from "./lib/smart";
+import { matchesRules, NO_RULES, rulesFromFilters, rulesSummary, toggled } from "./lib/smart";
 import { completions, findGames, mindOf, refinements, searchIdeas } from "./lib/understand";
 import { LETTERS_MIN } from "./lib/libraryBar";
 import { gameMenu, selectEntries, type MenuAction, type MenuEntry, type Point } from "./lib/contextMenu";
@@ -193,7 +196,7 @@ import {
 import { FAKE_GAMES, withFakeGames } from "./lib/fake";
 import { revealScroll } from "./lib/virtual";
 import { InlineInput } from "./components/InlineInput";
-import { DownloadIcon, GridIcon, GridLargeIcon, GridSmallIcon, ListIcon, PencilIcon, PlusIcon, RefreshIcon, SearchIcon, SlidersIcon, SparkIcon, TrashIcon } from "./components/Icons";
+import { DownloadIcon, GridIcon, GridLargeIcon, GridSmallIcon, ListIcon, PencilIcon, PlusIcon, RefreshIcon, SearchIcon, SlidersIcon, SortWayIcon, SparkIcon, TrashIcon } from "./components/Icons";
 import { PageHead, PageTools, PageToolsSlot } from "./components/PageHead";
 import { AddGames } from "./components/AddGames";
 import { ReportDialog } from "./components/ReportDialog";
@@ -315,12 +318,13 @@ export default function App() {
   const [query, setQuery] = useState("");
   const [filter, setFilter] = useState<Filter>(() => remembered("filter", FILTERS, "all"));
   const [sort, setSort] = useState<Sort>(() => remembered("sort", SORTS, "recent"));
+  const [sortReversed, setSortReversed] = useState(() => remembered("sortReversed", ["yes", "no"], "no") === "yes");
   // Grille de jaquettes ou liste dense.
   const [layout, setLayout] = useState<Layout>(() => remembered("layout", LAYOUTS, "grid"));
   const [coverSize, setCoverSize] = useState<CoverSize>(() => remembered("coverSize", COVER_SIZES, "medium"));
   // Tag Steam, ambiance et genre choisis, en plus du filtre par launcher.
   const [facets, setFacets] = useState<Facets>(rememberedFacets);
-  const [statusFilter, setStatusFilter] = useState<StatusFilter>(() => remembered("status", STATUS_FILTERS, "any"));
+  const [statuses, setStatuses] = useState<StatusChoice[]>(rememberedStatuses);
   // Barre latérale : section affichée et barre repliée (icônes seules), gardées entre deux lancements.
   // Une section de collection est vérifiée à l'affichage (collection supprimée : première section).
   const [shopQuery, setShopQuery] = useState<string | null>(null);
@@ -468,13 +472,13 @@ export default function App() {
   }, [cards]);
   const faces = useMemo(() => collectionFaces(sections, cards), [sections, cards]);
   const scoped = useMemo(
-    () => (place.scope ? cards.filter(place.scope) : cards).filter((g) => !!draftSection || matchesStatus(g, statusFilter)),
-    [cards, place, draftSection, statusFilter],
+    () => (place.scope ? cards.filter(place.scope) : cards).filter((g) => !!draftSection || matchesStatuses(g, statuses)),
+    [cards, place, draftSection, statuses],
   );
   const activeFilter: Filter = place.filters && !place.filters(filter) ? "all" : filter;
   const search = useMemo(
-    () => findGames(scoped, activeFilter, sort, query, draftSection ? NO_FACETS : facets, () => mindOf(cards)),
-    [scoped, activeFilter, sort, query, draftSection, facets, cards],
+    () => findGames(scoped, activeFilter, sort, query, draftSection ? NO_FACETS : facets, () => mindOf(cards), sortReversed),
+    [scoped, activeFilter, sort, sortReversed, query, draftSection, facets, cards],
   );
   const found = useMemo(() => {
     if (activeFilter === "all" || activeFilter === "favorites" || activeFilter === "hidden") return search.games;
@@ -608,9 +612,9 @@ export default function App() {
     changeFacets(f);
     setSelectedId(null);
   }, [goTo, changeFacets]);
-  const showTag = useCallback((tag: string) => showFacets({ ...NO_FACETS, tag }), [showFacets]);
-  const showMood = useCallback((mood: Mood) => showFacets({ ...NO_FACETS, mood }), [showFacets]);
-  const showGenre = useCallback((genre: string) => showFacets({ ...NO_FACETS, genre }), [showFacets]);
+  const showTag = useCallback((tag: string) => showFacets({ ...NO_FACETS, tags: [tag] }), [showFacets]);
+  const showMood = useCallback((mood: Mood) => showFacets({ ...NO_FACETS, moods: [mood] }), [showFacets]);
+  const showGenre = useCallback((genre: string) => showFacets({ ...NO_FACETS, genres: [genre] }), [showFacets]);
   /** Collections relues (celles de Steam ont pu changer) ; sans elles, la barre n'a que les sections fixes. */
   const loadCollections = useCallback(() => {
     getCollections()
@@ -1287,7 +1291,7 @@ export default function App() {
       setSelectedId(first.id);
       setFilter((f) => (f === "all" || f === "other" ? f : "all"));
       changeFacets(NO_FACETS);
-      setStatusFilter((f) => (f === "none" ? f : "any"));
+      setStatuses((list) => (list.includes("none") ? list : []));
       goTo("all");
       setQuery("");
       if (report.added.length === 1) setFiche({ id: first.id, key: ++ficheCount.current, settled: false, leaving: false });
@@ -2039,11 +2043,11 @@ export default function App() {
           query,
           filter: activeFilter === "all" ? null : filterLabel(activeFilter),
           extra: [
-            facets.mood && t.app.announce.mood(MOOD_LABEL[facets.mood]),
-            facets.tag && t.app.announce.tag(facets.tag),
-            facets.genre && t.app.announce.genre(genreLabel(facets.genre)),
+            facets.moods.length && t.app.announce.mood(anyOf(facets.moods.map((m) => MOOD_LABEL[m]))),
+            facets.tags.length && t.app.announce.tag(anyOf(facets.tags)),
+            facets.genres.length && t.app.announce.genre(anyOf(facets.genres.map(genreLabel))),
             facets.score && t.app.announce.score(scoreFilterLabel(facets.score)),
-            statusFilter !== "any" && t.app.announce.status(STATUS_FILTER_LABEL[statusFilter]),
+            statuses.length && t.app.announce.status(anyOf(statuses.map((v) => STATUS_FILTER_LABEL[v]))),
           ].filter((x): x is string => !!x),
         }) + (query.trim() && selected ? t.app.announce.enterLaunches(selected.title) : "");
   const [announce, setAnnounce] = useState("");
@@ -2072,7 +2076,7 @@ export default function App() {
   const facetPool = useMemo(() => scoped.filter((g) => matchesFilter(g, activeFilter)), [scoped, activeFilter]);
   const genreChoices = useMemo(() => libraryGenres(facetPool), [facetPool]);
   const tagChoices = useMemo(() => tagsBesidesGenres(libraryTags(facetPool), genreChoices, genreLabel), [facetPool, genreChoices]);
-  const moodChoices = useMemo(() => libraryMoods(facetPool).filter((m) => m.count > 0 || m.mood === facets.mood), [facetPool, facets.mood]);
+  const moodChoices = useMemo(() => libraryMoods(facetPool).filter((m) => m.count > 0 || facets.moods.includes(m.mood)), [facetPool, facets.moods]);
   const ratings = useMemo(() => scoreChoices(facetPool, facets.score), [facetPool, facets.score]);
   // Un filtre par launcher qui a au moins un jeu (un launcher installé mais vide n'encombre pas la barre),
   // parmi ceux que la section propose.
@@ -2084,9 +2088,14 @@ export default function App() {
     setFiche(null);
     remember("filter", f);
   };
+  const reverseSort = (reversed: boolean) => {
+    setSortReversed(reversed);
+    remember("sortReversed", reversed ? "yes" : "no");
+  };
   const changeSort = (s: Sort) => {
     setSort(s);
     remember("sort", s);
+    reverseSort(false);
   };
   const changeLayout = (l: Layout) => {
     setLayout(l);
@@ -2227,11 +2236,18 @@ export default function App() {
   const launched = launchedCard && ficheOf(launchedCard);
   const journalGame = cardOf(journalGameId);
   const sectionContext: SectionContext = { shopQuery, games, cards, partial: !!scan?.partial, remembered: !!scan?.remembered, playing: cardPlaying, openGame, openMenu: menuFromButton, play, showTag, showMood, showGenre, setStatus: changeStatus, journalGame, showWholeJournal: () => setJournalGameId(null), showUndo, notify: (notice) => showToast(notice, notice.error ? 6000 : 3600), openSettings: () => { rememberSettingsPage("accounts"); goTo(SETTINGS_ID); } };
-  const changeStatusFilter = (f: StatusFilter) => {
-    setStatusFilter(f);
+  const changeStatuses = (list: StatusChoice[]) => {
+    setStatuses(list);
     setFiche(null);
-    remember("status", f);
+    rememberStatuses(list);
   };
+  const activePills = [
+    ...statuses.map((v) => ({ text: t.app.pills.status(STATUS_FILTER_LABEL[v]), name: STATUS_FILTER_LABEL[v], remove: () => changeStatuses(toggled(statuses, v)) })),
+    ...facets.moods.map((m) => ({ text: t.app.pills.mood(MOOD_LABEL[m]), name: MOOD_LABEL[m], remove: () => changeFacets({ ...facets, moods: toggled(facets.moods, m) }) })),
+    ...facets.tags.map((tag) => ({ text: t.app.pills.tag(tag), name: tag, remove: () => changeFacets({ ...facets, tags: toggled(facets.tags, tag) }) })),
+    ...facets.genres.map((g) => ({ text: t.app.pills.genre(genreLabel(g)), name: genreLabel(g), remove: () => changeFacets({ ...facets, genres: toggled(facets.genres, g) }) })),
+    ...(facets.score ? [{ text: t.app.pills.score(scoreFilterLabel(facets.score)), name: scoreFilterLabel(facets.score), remove: () => changeFacets({ ...facets, score: null }) }] : []),
+  ];
   const mineCollection = view.collection?.kind === "mine" ? collections?.mine.find((c) => c.id === view.collection?.id) : undefined;
 
   const mineRules = mineCollection?.rules;
@@ -2337,9 +2353,12 @@ export default function App() {
         onKeyDown={(e) => e.stopPropagation()}
       >
         {SORTS.map((s) => (
-          <option key={s} value={s}>{SORT_LABEL[s]}</option>
+          <option key={s} value={s}>{sortLabel(s, sortReversed && s === sort)}</option>
         ))}
       </select>
+      <button type="button" className="btn-icon bar__way" aria-label={t.app.bar.reverse(sortWay(sort, sortReversed))} title={t.app.bar.reverse(sortWay(sort, sortReversed))} onClick={() => reverseSort(!sortReversed)}>
+        <SortWayIcon up={isAscending(sort, sortReversed)} />
+      </button>
       <div className="seg seg--icons" role="group" aria-label={t.app.bar.layout}>
         {COVER_SIZES.map((size) => {
           const Icon = SIZE_ICON[size];
@@ -2577,14 +2596,14 @@ export default function App() {
                   }))}
                 />
                 <FilterMenu
-                  status={statusFilter}
+                  statuses={statuses}
                   facets={facets}
                   moods={moodChoices}
                   genres={genreChoices}
                   tags={tagChoices}
                   scores={ratings}
                   results={results.length}
-                  onStatus={changeStatusFilter}
+                  onStatuses={changeStatuses}
                   onFacets={changeFacets}
                 />
               </div>
@@ -2599,43 +2618,33 @@ export default function App() {
               offers={completing.length ? completing : refining}
               completing={completing.length > 0}
               onQuery={tryPhrase}
-              onKeep={place.id === "all" && !draft && activeFilter === "all" && filterCount(statusFilter, facets) === 0 ? (rules) => editSmart({ id: null, name: "", rules }) : null}
+              onKeep={place.id === "all" && !draft && activeFilter === "all" && filterCount(statuses, facets) === 0 ? (rules) => editSmart({ id: null, name: "", rules }) : null}
             />
-            {filterCount(statusFilter, facets) > 0 && !draft && (
+            {filterCount(statuses, facets) > 0 && !draft && (
               <ul className="pills" data-tools aria-label={t.app.pills.label}>
-                {statusFilter !== "any" && (
-                  <li className="pill">
-                    {t.app.pills.status(STATUS_FILTER_LABEL[statusFilter])}
-                    <button type="button" aria-label={t.app.pills.remove(STATUS_FILTER_LABEL[statusFilter])} title={t.app.pills.removeTitle} onClick={() => changeStatusFilter("any")}>×</button>
+                {activePills.map((p) => (
+                  <li key={p.text} className="pill">
+                    {p.text}
+                    <button type="button" aria-label={t.app.pills.remove(p.name)} title={t.app.pills.removeTitle} onClick={p.remove}>×</button>
                   </li>
-                )}
-                {facets.mood && (
-                  <li className="pill">
-                    {t.app.pills.mood(MOOD_LABEL[facets.mood])}
-                    <button type="button" aria-label={t.app.pills.remove(MOOD_LABEL[facets.mood])} title={t.app.pills.removeTitle} onClick={() => changeFacets({ ...facets, mood: null })}>×</button>
-                  </li>
-                )}
-                {facets.tag && (
-                  <li className="pill">
-                    {t.app.pills.tag(facets.tag)}
-                    <button type="button" aria-label={t.app.pills.remove(facets.tag)} title={t.app.pills.removeTitle} onClick={() => changeFacets({ ...facets, tag: null })}>×</button>
-                  </li>
-                )}
-                {facets.genre && (
-                  <li className="pill">
-                    {t.app.pills.genre(genreLabel(facets.genre))}
-                    <button type="button" aria-label={t.app.pills.remove(genreLabel(facets.genre))} title={t.app.pills.removeTitle} onClick={() => changeFacets({ ...facets, genre: null })}>×</button>
-                  </li>
-                )}
-                {facets.score && (
-                  <li className="pill">
-                    {t.app.pills.score(scoreFilterLabel(facets.score))}
-                    <button type="button" aria-label={t.app.pills.remove(scoreFilterLabel(facets.score))} title={t.app.pills.removeTitle} onClick={() => changeFacets({ ...facets, score: null })}>×</button>
+                ))}
+                {activePills.length > 1 && (
+                  <li>
+                    <button
+                      type="button"
+                      className="chip"
+                      onClick={() => {
+                        changeStatuses([]);
+                        changeFacets(NO_FACETS);
+                      }}
+                    >
+                      {t.app.noResults.clearFacets}
+                    </button>
                   </li>
                 )}
                 {place.id === "all" && !query && facets.score !== "none" && (
                   <li>
-                    <button type="button" className="chip chip--add" onClick={() => editSmart({ id: null, name: "", rules: rulesFromFilters(activeFilter, statusFilter, facets) })}>
+                    <button type="button" className="chip chip--add" onClick={() => editSmart({ id: null, name: "", rules: rulesFromFilters(activeFilter, statuses, facets) })}>
                       <SparkIcon />{t.app.smart.fromFilters}
                     </button>
                   </li>
@@ -2645,7 +2654,7 @@ export default function App() {
             {results.length === 0 && (!draft || query) && (
               <NoResults
                 filter={activeFilter}
-                status={statusFilter}
+                statuses={statuses}
                 section={render ? null : place.label}
                 empty={place.empty}
                 query={query}
@@ -2655,7 +2664,7 @@ export default function App() {
                 games={games}
                 onOwned={(title) => { goTo("gog"); setShopQuery(title); setQuery(""); }}
                 onShops={() => { goTo("wishlist"); setShopQuery(query.trim()); setQuery(""); }}
-                onClearStatus={() => changeStatusFilter("any")}
+                onClearStatus={() => changeStatuses([])}
                 onClearFacets={() => changeFacets(NO_FACETS)}
               />
             )}
@@ -2665,8 +2674,9 @@ export default function App() {
                 selectedId={selected?.id ?? null}
                 ambient={ambient}
                 sort={sort}
+                reversed={sortReversed}
                 playing={cardPlaying}
-                onSort={changeSort}
+                onSort={(s) => (s === sort ? reverseSort(!sortReversed) : changeSort(s))}
                 picks={picked.length ? picks : null}
                 onSelect={selectCard}
                 onPlay={play}
@@ -2954,9 +2964,11 @@ export default function App() {
   );
 }
 
+const anyOf = (labels: readonly string[]) => labels.join(t.common.smart.or);
+
 interface NoResultsProps {
   filter: Filter;
-  status: StatusFilter;
+  statuses: readonly StatusChoice[];
   section: string | null;
   /** Texte de la section vide (sans recherche ni filtre). */
   empty?: string;
@@ -2971,12 +2983,13 @@ interface NoResultsProps {
   onClearFacets: () => void;
 }
 
-function NoResults({ filter, status, section, empty, query, understood, facets, onClear, games, onOwned, onShops, onClearStatus, onClearFacets }: NoResultsProps) {
+function NoResults({ filter, statuses, section, empty, query, understood, facets, onClear, games, onOwned, onShops, onClearStatus, onClearFacets }: NoResultsProps) {
+  const status = anyOf(statuses.map((v) => STATUS_FILTER_LABEL[v]));
   if (!query && hasFacets(facets)) {
     const what = [
-      facets.mood && t.app.noResults.moodWhat(MOOD_LABEL[facets.mood]),
-      facets.tag && t.app.noResults.tagWhat(facets.tag),
-      facets.genre && t.app.noResults.genreWhat(genreLabel(facets.genre)),
+      facets.moods.length && t.app.noResults.moodWhat(anyOf(facets.moods.map((m) => MOOD_LABEL[m]))),
+      facets.tags.length && t.app.noResults.tagWhat(anyOf(facets.tags)),
+      facets.genres.length && t.app.noResults.genreWhat(anyOf(facets.genres.map(genreLabel))),
       facets.score && t.app.noResults.scoreWhat(scoreFilterLabel(facets.score)),
     ]
       .filter(Boolean)
@@ -2986,7 +2999,7 @@ function NoResults({ filter, status, section, empty, query, understood, facets, 
         title={t.app.noResults.facets(what)}
         action={<button type="button" className="btn-ghost" onClick={onClearFacets}>{t.app.noResults.clearFacets}</button>}
       >
-        {filter !== "all" ? t.app.noResults.inFilter(filterLabel(filter)) : ""}{facets.mood || facets.tag || facets.genre ? t.app.noResults.facetsNote : ""}
+        {filter !== "all" ? t.app.noResults.inFilter(filterLabel(filter)) : ""}{facets.moods.length || facets.tags.length || facets.genres.length ? t.app.noResults.facetsNote : ""}
       </EmptyState>
     );
   }
@@ -3003,14 +3016,14 @@ function NoResults({ filter, status, section, empty, query, understood, facets, 
           </>
         }
       >
-        {understood ? t.app.understood.none : t.app.noResults.queryNote(section, filter !== "all" ? filterLabel(filter) : null, status !== "any" ? STATUS_FILTER_LABEL[status] : null)}
+        {understood ? t.app.understood.none : t.app.noResults.queryNote(section, filter !== "all" ? filterLabel(filter) : null, status || null)}
       </EmptyState>
     );
   }
-  if (status !== "any") {
+  if (status) {
     return (
       <EmptyState
-        title={t.app.noResults.status(STATUS_FILTER_LABEL[status], section)}
+        title={t.app.noResults.status(status, section)}
         action={<button type="button" className="btn-ghost" onClick={onClearStatus}>{t.app.noResults.allStatuses}</button>}
       >
         {t.app.noResults.statusNote}

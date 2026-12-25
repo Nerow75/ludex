@@ -2,7 +2,7 @@ import { MAX_COLLECTION_NAME, MOOD_LABEL, PLATFORM_LABEL, type Collection, type 
 import { genreLabel } from "./format";
 import { neverPlayed } from "./home";
 import { t } from "./i18n";
-import { matchesStatus, STATUS_FILTER_LABEL, storyMinutes, type Facets, type Filter, type StatusFilter } from "./library";
+import { matchesStatus, STATUS_FILTER_LABEL, storyMinutes, type Facets, type Filter, type StatusChoice } from "./library";
 import { formatScore, scoreOf } from "./review";
 import { listed, platformsOf } from "./versions";
 
@@ -106,14 +106,14 @@ export function suggestedName(r: SmartRules): string {
 }
 
 /** Critères équivalents aux filtres de la bibliothèque (« Favoris » et « Masqués » n'en sont pas). */
-export function rulesFromFilters(filter: Filter, status: StatusFilter, { tag, mood, genre, score }: Facets): SmartRules {
+export function rulesFromFilters(filter: Filter, statuses: readonly StatusChoice[], { tags, moods, genres, score }: Facets): SmartRules {
   return {
     ...NO_RULES,
-    genres: genre ? [genre] : [],
-    tags: tag ? [tag] : [],
-    moods: mood ? [mood] : [],
+    genres: [...genres],
+    tags: [...tags],
+    moods: [...moods],
     platforms: filter === "all" || filter === "favorites" || filter === "hidden" ? [] : [filter],
-    statuses: status === "any" ? [] : [status],
+    statuses: [...statuses],
     scoreMin: score && score !== "none" ? Number(score) : null,
   };
 }

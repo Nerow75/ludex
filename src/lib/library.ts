@@ -9,14 +9,14 @@ import { onPlatform, versionPlatforms } from "./versions";
 export type Filter = "all" | "favorites" | "hidden" | Platform;
 export type Sort = "recent" | "playtime" | "title" | "size" | "year" | "achievements" | "lifespan" | "rating";
 
-/** Filtres en plus du launcher : un tag Steam, une ambiance, un genre, une note. `null` : pas de filtre. */
+/** Filtres en plus du launcher. Dans un critère, une des valeurs choisies suffit ; liste vide ou `null` : pas de filtre. */
 export interface Facets {
-  tag: string | null;
-  mood: Mood | null;
-  genre: string | null;
+  tags: readonly string[];
+  moods: readonly Mood[];
+  genres: readonly string[];
   score: ScoreFilter | null;
 }
-export const NO_FACETS: Facets = { tag: null, mood: null, genre: null, score: null };
+export const NO_FACETS: Facets = { tags: [], moods: [], genres: [], score: null };
 
 /** Libellés des tris, dans la langue actuelle (relus à chaque accès). */
 export const SORT_LABEL: Record<Sort, string> = live(() => t.common.sort);
@@ -45,7 +45,7 @@ const sortTitle = memo(cleanTitle);
 /** Ordre des titres (sans ®/™, accents ni casse), partagé par la bibliothèque, « Pour toi », la recherche rapide, Progression. */
 export const byTitle = (a: Game, b: Game) => titleOrder().compare(sortTitle(a.title), sortTitle(b.title));
 
-/** Compare deux valeurs : celle qui manque (`null`) va toujours en fin de liste. */
+/** Compare deux valeurs : celle qui manque (`null`) va toujours en fin de liste, dans les deux sens. */
 function known(a: number | null, b: number | null, desc: boolean): number {
   if (a === null || b === null) return a === b ? 0 : a === null ? 1 : -1;
   return desc ? b - a : a - b;
@@ -63,21 +63,30 @@ export function achievementPercent(game: Game): number | null {
 /** Durée de l'histoire principale (HowLongToBeat, minutes), `null` si inconnue. */
 export const storyMinutes = (g: Game) => g.hltb?.main ?? null;
 
-const COMPARE: Record<Sort, (a: Game, b: Game) => number> = {
-  recent: (a, b) => (b.lastPlayed ?? 0) - (a.lastPlayed ?? 0) || byTitle(a, b),
-  // Jamais joué (0) avant inconnu (null).
-  playtime: (a, b) => (b.playtimeMinutes ?? -1) - (a.playtimeMinutes ?? -1) || byTitle(a, b),
-  title: byTitle,
-  size: (a, b) => (b.sizeOnDisk ?? 0) - (a.sizeOnDisk ?? 0) || byTitle(a, b),
-  // Le plus récent d'abord.
-  year: (a, b) => known(a.details?.releaseDate ?? null, b.details?.releaseDate ?? null, true) || byTitle(a, b),
-  // Le plus avancé d'abord ; à égalité, le plus de succès débloqués.
-  achievements: (a, b) =>
-    known(achievementRatio(a), achievementRatio(b), true) || (b.achievements?.unlocked ?? 0) - (a.achievements?.unlocked ?? 0) || byTitle(a, b),
-  // Le plus court d'abord : de quoi choisir un jeu à finir.
-  lifespan: (a, b) => known(storyMinutes(a), storyMinutes(b), false) || byTitle(a, b),
-  rating: (a, b) => known(scoreOf(a), scoreOf(b), true) || byTitle(a, b),
+/** Tris du plus petit au plus grand ; les autres vont du plus grand au plus petit. */
+const ASCENDING: ReadonlySet<Sort> = new Set<Sort>(["title", "lifespan"]);
+export const isAscending = (sort: Sort, reversed: boolean) => ASCENDING.has(sort) !== reversed;
+
+const SORT_VALUE: Record<Exclude<Sort, "title">, (g: Game) => number | null> = {
+  recent: (g) => g.lastPlayed || null,
+  playtime: (g) => g.playtimeMinutes ?? null,
+  size: (g) => g.sizeOnDisk || null,
+  year: (g) => g.details?.releaseDate ?? null,
+  achievements: achievementRatio,
+  lifespan: storyMinutes,
+  rating: scoreOf,
 };
+
+function comparing(sort: Sort, reversed: boolean): (a: Game, b: Game) => number {
+  if (sort === "title") return reversed ? (a, b) => byTitle(b, a) : byTitle;
+  const value = SORT_VALUE[sort];
+  const desc = !isAscending(sort, reversed);
+  const unlocked = (g: Game) => g.achievements?.unlocked ?? 0;
+  return (a, b) => known(value(a), value(b), desc) || (sort === "achievements" ? known(unlocked(a), unlocked(b), desc) : 0) || byTitle(a, b);
+}
+
+export const sortLabel = (sort: Sort, reversed: boolean): string => (sort === "title" && reversed ? t.common.sortReversed.title : SORT_LABEL[sort]);
+export const sortWay = (sort: Sort, reversed: boolean): string => t.common.sortWay[sort][reversed ? 1 : 0];
 
 /** Information sous le titre d'une jaquette, selon le tri choisi. */
 export function sortMeta(game: Game, sort: Sort): string {
@@ -106,12 +115,16 @@ export function sortMeta(game: Game, sort: Sort): string {
 }
 
 /** Filtre par statut de progression, en plus du filtre par launcher. */
-export type StatusFilter = "any" | "none" | Status;
-export const STATUS_FILTERS: readonly StatusFilter[] = ["any", ...STATUSES, "none"];
+export type StatusChoice = "none" | Status;
+export type StatusFilter = "any" | StatusChoice;
+export const STATUS_CHOICES: readonly StatusChoice[] = [...STATUSES, "none"];
+export const STATUS_FILTERS: readonly StatusFilter[] = ["any", ...STATUS_CHOICES];
 export const STATUS_FILTER_LABEL: Record<StatusFilter, string> = live(() => ({ ...t.common.statusFilter, ...t.common.status }));
 
 export const matchesStatus = (game: Game, filter: StatusFilter) =>
   filter === "any" || (filter === "none" ? !game.status : game.status === filter);
+
+export const matchesStatuses = (game: Game, wanted: readonly StatusChoice[]) => !wanted.length || wanted.some((s) => matchesStatus(game, s));
 
 export function matchesFilter(game: Game, filter: Filter): boolean {
   if (filter === "hidden") return game.hidden;
@@ -120,26 +133,23 @@ export function matchesFilter(game: Game, filter: Filter): boolean {
   return filter === "all" || onPlatform(game, filter);
 }
 
-export function matchesFacets(game: Game, { tag, mood, genre, score }: Facets): boolean {
-  return (
-    (!tag || !!game.details?.tags.includes(tag)) &&
-    (!mood || !!game.details?.moods.includes(mood)) &&
-    (!genre || !!game.details?.genres.includes(genre)) &&
-    (!score || matchesScore(game, score))
-  );
+const oneOf = <T>(wanted: readonly T[], has: readonly T[] | undefined) => !wanted.length || !!has?.some((v) => wanted.includes(v));
+
+export function matchesFacets(game: Game, { tags, moods, genres, score }: Facets): boolean {
+  return oneOf(tags, game.details?.tags) && oneOf(moods, game.details?.moods) && oneOf(genres, game.details?.genres) && (!score || matchesScore(game, score));
 }
 
-export const hasFacets = (f: Facets) => f.tag !== null || f.mood !== null || f.genre !== null || f.score !== null;
+export const filterCount = (statuses: readonly StatusChoice[], f: Facets) => statuses.length + f.tags.length + f.moods.length + f.genres.length + (f.score ? 1 : 0);
 
-export const filterCount = (status: StatusFilter, f: Facets) =>
-  [f.tag, f.mood, f.genre, f.score].filter((v) => v !== null).length + (status === "any" ? 0 : 1);
+export const hasFacets = (f: Facets) => filterCount([], f) > 0;
 
 /**
  * Jeux du filtre et des tags ou ambiances choisis. Pendant une recherche, classés par `searchRank`
  * (préfixe du titre, initiales, début d'un mot, sous-chaîne, fautes de frappe, puis studio,
  * éditeur ou tag), à égalité le plus récemment joué, puis le tri choisi.
  */
-export function selectGames(games: Game[], filter: Filter, sort: Sort, query: string, facets: Facets = NO_FACETS): Game[] {
+export function selectGames(games: Game[], filter: Filter, sort: Sort, query: string, facets: Facets = NO_FACETS, reversed = false): Game[] {
+  const compare = comparing(sort, reversed);
   const q = query.trim() ? prepareQuery(query) : null;
   const rank = new Map<string, number>();
   for (const g of games) {
@@ -149,7 +159,7 @@ export function selectGames(games: Game[], filter: Filter, sort: Sort, query: st
   }
   return games
     .filter((g) => rank.has(g.id))
-    .sort((a, b) => rank.get(a.id)! - rank.get(b.id)! || (q ? (b.lastPlayed ?? 0) - (a.lastPlayed ?? 0) : 0) || COMPARE[sort](a, b));
+    .sort((a, b) => rank.get(a.id)! - rank.get(b.id)! || (q ? (b.lastPlayed ?? 0) - (a.lastPlayed ?? 0) : 0) || compare(a, b));
 }
 
 /** Nombre de jeux d'un filtre (pastilles de la barre) : mêmes jeux que `selectGames` sans recherche, sans les trier. */
@@ -177,7 +187,7 @@ export function countFilters(games: readonly Game[], facets: Facets = NO_FACETS)
 
 /** Les derniers jeux joués, hors jeux masqués. */
 export const recentGames = (games: Game[], n: number) =>
-  firstOf(games.filter((g) => !g.hidden && g.lastPlayed), n, COMPARE.recent);
+  firstOf(games.filter((g) => !g.hidden && g.lastPlayed), n, comparing("recent", false));
 
 export interface Tally {
   name: string;
@@ -242,17 +252,34 @@ export function remember(key: string, value: string) {
   }
 }
 
-/** Tag, ambiance et genre choisis, gardés entre deux lancements. Un tag ou un genre disparu de la
- * bibliothèque reste affiché en pastille (aucun jeu) jusqu'à ce qu'on le retire. */
-export function rememberedFacets(): Facets {
-  const mood = remembered<Mood | "">("mood", MOODS, "");
-  const score = remembered<ScoreFilter | "">("score", SCORE_FILTERS, "");
-  return { tag: rememberedText("tag") || null, mood: mood || null, genre: rememberedText("genre") || null, score: score || null };
+function rememberedList<T extends string>(key: string, old: string, allowed: readonly T[] | null): T[] {
+  const kept = rememberedText(key);
+  let list: unknown = [rememberedText(old)];
+  if (kept !== null) {
+    try {
+      list = JSON.parse(kept);
+    } catch {
+      list = [];
+    }
+  }
+  if (!Array.isArray(list)) return [];
+  const known = list.filter((v): v is T => typeof v === "string" && v !== "" && (!allowed || allowed.includes(v as T)));
+  return [...new Set(known)];
 }
 
-export function rememberFacets({ tag, mood, genre, score }: Facets) {
-  remember("tag", tag ?? "");
-  remember("mood", mood ?? "");
-  remember("genre", genre ?? "");
+/** Tags, ambiances et genres choisis, gardés entre deux lancements. Un tag ou un genre disparu de la
+ * bibliothèque reste affiché en pastille (aucun jeu) jusqu'à ce qu'on le retire. */
+export function rememberedFacets(): Facets {
+  const score = remembered<ScoreFilter | "">("score", SCORE_FILTERS, "");
+  return { tags: rememberedList("tags", "tag", null), moods: rememberedList("moods", "mood", MOODS), genres: rememberedList("genres", "genre", null), score: score || null };
+}
+
+export function rememberFacets({ tags, moods, genres, score }: Facets) {
+  remember("tags", JSON.stringify(tags));
+  remember("moods", JSON.stringify(moods));
+  remember("genres", JSON.stringify(genres));
   remember("score", score ?? "");
 }
+
+export const rememberedStatuses = (): StatusChoice[] => rememberedList("statuses", "status", STATUS_CHOICES);
+export const rememberStatuses = (statuses: readonly StatusChoice[]) => remember("statuses", JSON.stringify(statuses));

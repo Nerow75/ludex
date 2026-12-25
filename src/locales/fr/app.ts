@@ -152,6 +152,8 @@ export default {
     status: "Statut",
     otherTag: "Autre tag…",
     sortLabel: "Trier",
+    reverse: (way: string) => `${way}, inverser l'ordre`,
+    severalChoices: "Plusieurs choix possibles par ligne",
     layout: "Affichage",
     sizes: { small: "Petites jaquettes", medium: "Jaquettes moyennes", large: "Grandes jaquettes" },
     more: (n: number) => `+ ${frNum(n)}`,

@@ -128,6 +128,17 @@ export default {
     lifespan: "Durée de vie",
     rating: "Mieux notés",
   },
+  sortReversed: { title: "Z → A" },
+  sortWay: {
+    recent: ["Le plus récent d'abord", "Le plus ancien d'abord"],
+    playtime: ["Le plus joué d'abord", "Le moins joué d'abord"],
+    title: ["De A à Z", "De Z à A"],
+    size: ["Le plus lourd d'abord", "Le plus léger d'abord"],
+    year: ["Le plus récent d'abord", "Le plus ancien d'abord"],
+    achievements: ["Le plus avancé d'abord", "Le moins avancé d'abord"],
+    lifespan: ["Le plus court d'abord", "Le plus long d'abord"],
+    rating: ["Le mieux noté d'abord", "Le moins bien noté d'abord"],
+  },
   sortMeta: {
     unknownYear: "Année inconnue",
     achievements: (count: string) => `${count} succès`,

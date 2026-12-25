@@ -330,15 +330,15 @@ export interface Found {
   relaxed: Relaxed[];
 }
 
-export function findGames(games: Game[], filter: Filter, sort: Sort, query: string, facets: Facets = NO_FACETS, think: () => Mind = () => mindOf(games)): Found {
-  const byText = selectGames(games, filter, sort, query, facets);
+export function findGames(games: Game[], filter: Filter, sort: Sort, query: string, facets: Facets = NO_FACETS, think: () => Mind = () => mindOf(games), reversed = false): Found {
+  const byText = selectGames(games, filter, sort, query, facets, reversed);
   const plain: Found = { games: byText, intent: null, relaxed: [] };
   if (!query.trim()) return plain;
   const mind = think();
   let intent = understand(query, mind);
   if (!intent) return plain;
 
-  const pool = selectGames(games, filter, sort, "", facets);
+  const pool = selectGames(games, filter, sort, "", facets, reversed);
   let named = pool;
   if (intent.text) {
     const wanted = prepareQuery(intent.text);

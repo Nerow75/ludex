@@ -109,13 +109,17 @@ describe("note minimale", () => {
 
 describe("rulesFromFilters", () => {
   it("reprend launcher, statut, genre, tag et ambiance", () => {
-    expect(rulesFromFilters("gog", "todo", { tag: "Coop", mood: "chill", genre: "RPG", score: "80" })).toEqual(
+    expect(rulesFromFilters("gog", ["todo"], { tags: ["Coop"], moods: ["chill"], genres: ["RPG"], score: "80" })).toEqual(
       criteres({ platforms: ["gog"], statuses: ["todo"], tags: ["Coop"], moods: ["chill"], genres: ["RPG"], scoreMin: 80 }),
     );
-    expect(rulesFromFilters("all", "any", { ...NO_FACETS, score: "none" })).toEqual(NO_RULES);
+    expect(rulesFromFilters("all", [], { ...NO_FACETS, score: "none" })).toEqual(NO_RULES);
+  });
+  it("garde tous les choix d'un même critère, et trouve les mêmes jeux que les filtres", () => {
+    const facets = { ...NO_FACETS, genres: ["RPG", "Course"] };
+    expect(rulesFromFilters("all", ["todo", "none"], facets)).toEqual(criteres({ statuses: ["todo", "none"], genres: ["RPG", "Course"] }));
   });
   it("« Tous », « Favoris » et « Masqués » ne sont pas des critères", () => {
-    for (const f of ["all", "favorites", "hidden"] as const) expect(rulesFromFilters(f, "any", NO_FACETS)).toEqual(NO_RULES);
+    for (const f of ["all", "favorites", "hidden"] as const) expect(rulesFromFilters(f, [], NO_FACETS)).toEqual(NO_RULES);
   });
 });
 

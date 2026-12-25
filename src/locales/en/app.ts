@@ -149,6 +149,8 @@ export default {
     status: "Status",
     otherTag: "Other tag…",
     sortLabel: "Sort",
+    reverse: (way: string) => `${way}, reverse the order`,
+    severalChoices: "Pick as many as you like per row",
     layout: "View",
     sizes: { small: "Small covers", medium: "Medium covers", large: "Large covers" },
     more: (n: number) => `+ ${enNum(n)}`,

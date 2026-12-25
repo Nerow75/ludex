@@ -4,7 +4,7 @@ import { PLATFORM_LABEL, type Game } from "../lib/api";
 import { formatAchievements, formatDate, formatPlaytime, formatSize, genreLabel, installBadge, relativeTime, releaseYear } from "../lib/format";
 import { t, useLang, type Messages } from "../lib/i18n";
 import { virtualDisabled } from "../lib/fake";
-import { achievementPercent, SORT_LABEL, storyMinutes, type Sort } from "../lib/library";
+import { achievementPercent, isAscending, SORT_LABEL, sortWay, storyMinutes, type Sort } from "../lib/library";
 import { isPicked, type Picks } from "../lib/picks";
 import { formatScore, scoreOf } from "../lib/review";
 import { VIRTUAL_MIN } from "../lib/virtual";
@@ -34,9 +34,6 @@ const COLUMNS: { id: Column; sort: Sort | null; className: string }[] = [
   { id: "size", sort: "size", className: "lc--num" },
 ];
 
-/** Tris du plus petit au plus grand ; les autres vont du plus grand au plus petit. */
-const ASCENDING: ReadonlySet<Sort> = new Set(["title", "lifespan"]);
-
 /** Donnée absente : un point discret plutôt qu'un texte (le nom de la ligne dit déjà ce qui est connu). */
 const Missing = () => <span className="lrow__none" aria-hidden="true">·</span>;
 
@@ -46,6 +43,7 @@ interface Props {
   picks: Picks | null;
   ambient: string | null;
   sort: Sort;
+  reversed: boolean;
   playing: ReadonlySet<string>;
   onSort: (sort: Sort) => void;
   onSelect: (game: Game, e: MouseEvent) => void;
@@ -61,7 +59,7 @@ const ROW_H = 50;
  * Au-delà de `VIRTUAL_MIN` jeux, seules les lignes proches de l'écran et celle du jeu choisi sont
  * rendues (`useVirtualRows`), les autres remplacées par des cales `.vgap`.
  */
-export function LibraryList({ games, selectedId, picks, ambient, sort, playing, onSort, onSelect, onPlay, onMenu }: Props) {
+export function LibraryList({ games, selectedId, picks, ambient, sort, reversed, playing, onSort, onSelect, onPlay, onMenu }: Props) {
   const ref = useRef<HTMLDivElement>(null);
   const index = games.findIndex((g) => g.id === selectedId);
   const segments = useVirtualRows(ref, {
@@ -85,11 +83,11 @@ export function LibraryList({ games, selectedId, picks, ambient, sort, playing, 
               type="button"
               className={`lhead__sort ${c.className}`}
               aria-pressed={sort === c.sort}
-              title={t.library.list.sortBy(SORT_LABEL[c.sort])}
+              title={sort === c.sort ? sortWay(sort, reversed) : t.library.list.sortBy(SORT_LABEL[c.sort])}
               onClick={() => onSort(c.sort!)}
             >
               <span className="lhead__label">{t.library.list.columns[c.id]}</span>
-              {sort === c.sort && <span className="lhead__dir" aria-hidden>{ASCENDING.has(c.sort) ? "↑" : "↓"}</span>}
+              {sort === c.sort && <span className="lhead__dir" aria-hidden>{isAscending(c.sort, reversed) ? "↑" : "↓"}</span>}
             </button>
           ) : (
             <span key={c.id} className={c.className}>{t.library.list.columns[c.id]}</span>

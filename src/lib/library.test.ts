@@ -19,12 +19,19 @@ import {
   remembered,
   rememberedFacets,
   rememberFacets,
+  rememberedStatuses,
+  rememberStatuses,
+  matchesStatuses,
+  isAscending,
+  sortLabel,
+  sortWay,
   rememberedText,
   selectGames,
   sortMeta,
   SORTS,
   SORT_LABEL,
   STATUS_FILTER_LABEL,
+  type Sort,
 } from "./library";
 import { fiche, jeu, jeuAmbiance } from "../test/jeu";
 
@@ -32,9 +39,9 @@ const titres = (games: { title: string }[]) => games.map((g) => g.title);
 
 describe("filterCount", () => {
   it("compte chaque filtre actif, statut compris", () => {
-    expect(filterCount("any", NO_FACETS)).toBe(0);
-    expect(filterCount("none", NO_FACETS)).toBe(1);
-    expect(filterCount("done", { ...NO_FACETS, tag: "Solo", genre: "RPG" })).toBe(3);
+    expect(filterCount([], NO_FACETS)).toBe(0);
+    expect(filterCount(["none"], NO_FACETS)).toBe(1);
+    expect(filterCount(["done"], { ...NO_FACETS, tags: ["Solo"], genres: ["RPG"] })).toBe(3);
   });
 });
 
@@ -69,6 +76,11 @@ describe("matchesStatus", () => {
     expect(matchesStatus(afaire, "todo")).toBe(true);
     expect(matchesStatus(afaire, "done")).toBe(false);
   });
+  it("plusieurs statuts : un seul suffit, aucun choisi laisse tout passer", () => {
+    expect([afaire, aucun].filter((g) => matchesStatuses(g, ["none", "done"]))).toEqual([aucun]);
+    expect([afaire, aucun].filter((g) => matchesStatuses(g, ["none", "todo"]))).toEqual([afaire, aucun]);
+    expect([afaire, aucun].filter((g) => matchesStatuses(g, []))).toEqual([afaire, aucun]);
+  });
 });
 
 describe("facettes tag et ambiance", () => {
@@ -78,23 +90,25 @@ describe("facettes tag et ambiance", () => {
 
   it("sans facette, tout passe", () => {
     expect(hasFacets(NO_FACETS)).toBe(false);
+    expect([coop, calme, sansFiche].filter((g) => matchesFacets(g, { ...NO_FACETS, tags: ["Coop", "Inconnu"] }))).toEqual([coop]);
+    expect([coop, calme, sansFiche].filter((g) => matchesFacets(g, { ...NO_FACETS, tags: ["Coop"], moods: ["chill"] }))).toEqual([]);
     expect([coop, calme, sansFiche].every((g) => matchesFacets(g, NO_FACETS))).toBe(true);
   });
   it("tag et ambiance se cumulent ; un jeu sans fiche ne passe pas", () => {
-    expect(matchesFacets(coop, { tag: "Coop", mood: null, genre: null, score: null })).toBe(true);
-    expect(matchesFacets(coop, { tag: "Coop", mood: "chill", genre: null, score: null })).toBe(false);
-    expect(matchesFacets(calme, { tag: null, mood: "chill", genre: null, score: null })).toBe(true);
-    expect(matchesFacets(sansFiche, { tag: "Coop", mood: null, genre: null, score: null })).toBe(false);
-    expect(hasFacets({ tag: null, mood: "story", genre: null, score: null })).toBe(true);
+    expect(matchesFacets(coop, { tags: ["Coop"], moods: [], genres: [], score: null })).toBe(true);
+    expect(matchesFacets(coop, { tags: ["Coop"], moods: ["chill"], genres: [], score: null })).toBe(false);
+    expect(matchesFacets(calme, { tags: [], moods: ["chill"], genres: [], score: null })).toBe(true);
+    expect(matchesFacets(sansFiche, { tags: ["Coop"], moods: [], genres: [], score: null })).toBe(false);
+    expect(hasFacets({ tags: [], moods: ["story"], genres: [], score: null })).toBe(true);
   });
   it("genre : seulement les genres de la fiche, pas les tags", () => {
     const rpg = jeu({ details: fiche({ genres: ["RPG", "Action"], tags: ["Monde ouvert"] }) });
     const tagRpg = jeu({ details: fiche({ genres: ["Action"], tags: ["RPG"] }) });
-    const genre = { tag: null, mood: null, genre: "RPG", score: null };
+    const genre = { tags: [], moods: [], genres: ["RPG"], score: null };
     expect(hasFacets(genre)).toBe(true);
     expect([rpg, tagRpg, sansFiche].filter((g) => matchesFacets(g, genre))).toEqual([rpg]);
-    expect(matchesFacets(rpg, { tag: "Monde ouvert", mood: null, genre: "Action", score: null })).toBe(true);
-    expect(matchesFacets(rpg, { tag: "Coop", mood: null, genre: "RPG", score: null })).toBe(false);
+    expect(matchesFacets(rpg, { tags: ["Monde ouvert"], moods: [], genres: ["Action"], score: null })).toBe(true);
+    expect(matchesFacets(rpg, { tags: ["Coop"], moods: [], genres: ["RPG"], score: null })).toBe(false);
   });
 });
 
@@ -153,6 +167,19 @@ describe("selectGames : tri", () => {
     const inconnu = jeu({ title: "B inconnu" });
     expect(titres(selectGames([inconnu, long, sansHistoire, court], "all", "lifespan", ""))).toEqual(["Court", "Long", "A sans histoire", "B inconnu"]);
   });
+  it("sens inversé : le contraire, mais une donnée inconnue reste en dernier", () => {
+    const inverse = (sort: Sort) => titres(selectGames(tous, "all", sort, "", NO_FACETS, true));
+    expect(inverse("recent")).toEqual(["Alan Wake", "Baldur's Gate 3", "Ćamelot", "Celeste"]);
+    expect(inverse("playtime")).toEqual(["Alan Wake", "Ćamelot", "Baldur's Gate 3", "Celeste"]);
+    expect(inverse("size")).toEqual(["Alan Wake", "Ćamelot", "Baldur's Gate 3", "Celeste"]);
+    expect(inverse("title")).toEqual(["Celeste", "Ćamelot", "Baldur's Gate 3", "Alan Wake"]);
+  });
+  it("sens d'un tri : flèche et texte suivent l'inversion", () => {
+    expect([isAscending("title", false), isAscending("title", true), isAscending("size", false), isAscending("size", true)]).toEqual([true, false, false, true]);
+    expect(sortLabel("title", true)).toBe("Z → A");
+    expect(sortLabel("size", true)).toBe(SORT_LABEL.size);
+    for (const sort of SORTS) expect(sortWay(sort, true)).not.toBe(sortWay(sort, false));
+  });
   it("chaque tri a son libellé et finit par le titre à égalité", () => {
     const x = jeu({ title: "Xénon" });
     const y = jeu({ title: "Alpha" });
@@ -190,8 +217,8 @@ describe("selectGames : filtre, facettes et recherche", () => {
     expect(titres(selectGames(tous, "riot", "title", ""))).toEqual(["League of Legends"]);
   });
   it("recherche et facettes se cumulent", () => {
-    expect(titres(selectGames(tous, "all", "title", "", { tag: "Sport", mood: null, genre: null, score: null }))).toEqual(["EA SPORTS FC 24", "Rocket League"]);
-    expect(titres(selectGames(tous, "all", "title", "rocket", { tag: "Football", mood: null, genre: null, score: null }))).toEqual([]);
+    expect(titres(selectGames(tous, "all", "title", "", { tags: ["Sport"], moods: [], genres: [], score: null }))).toEqual(["EA SPORTS FC 24", "Rocket League"]);
+    expect(titres(selectGames(tous, "all", "title", "rocket", { tags: ["Football"], moods: [], genres: [], score: null }))).toEqual([]);
   });
   it("recherche faite d'espaces : pas de recherche", () => {
     expect(selectGames(tous, "all", "title", "   ")).toHaveLength(3);
@@ -206,7 +233,7 @@ describe("selectGames : filtre, facettes et recherche", () => {
     for (const f of ["all", "favorites", "hidden", "steam", "epic", "gog", "ubisoft"] as const) expect(comptes.get(f) ?? 0).toBe(countGames(tous, f));
   });
   it("countGames compte les mêmes jeux que selectGames sans recherche", () => {
-    const facettes = [NO_FACETS, { tag: "Sport", mood: null, genre: null, score: null }, { tag: "Football", mood: null, genre: null, score: null }];
+    const facettes = [NO_FACETS, { tags: ["Sport"], moods: [], genres: [], score: null }, { tags: ["Football"], moods: [], genres: [], score: null }];
     for (const f of ["all", "favorites", "hidden", "riot", "ea", "steam"] as const)
       for (const fa of facettes) expect(countGames(tous, f, fa)).toBe(selectGames(tous, f, "recent", "", fa).length);
   });
@@ -327,17 +354,43 @@ describe("préférences retenues", () => {
   });
   it("facettes : aller-retour, ambiance inconnue écartée, tag gardé tel quel", () => {
     const data = stockage();
-    rememberFacets({ tag: "Coop", mood: "chill", genre: null, score: null });
-    expect(rememberedFacets()).toEqual({ tag: "Coop", mood: "chill", genre: null, score: null });
+    rememberFacets({ tags: ["Coop"], moods: ["chill"], genres: [], score: null });
+    expect(rememberedFacets()).toEqual({ tags: ["Coop"], moods: ["chill"], genres: [], score: null });
     rememberFacets(NO_FACETS);
     expect(rememberedFacets()).toEqual(NO_FACETS);
-    rememberFacets({ tag: null, mood: null, genre: "RPG", score: null });
-    expect(data.get("ludex.genre")).toBe("RPG");
-    expect(rememberedFacets()).toEqual({ tag: null, mood: null, genre: "RPG", score: null });
-    data.set("ludex.genre", "");
+    data.set("ludex.moods", '["joyeux","chill","chill"]');
+    data.set("ludex.tags", '["Tag disparu"]');
+    expect(rememberedFacets()).toEqual({ tags: ["Tag disparu"], moods: ["chill"], genres: [], score: null });
+  });
+  it("facettes : plusieurs choix par critère gardés dans l'ordre", () => {
+    stockage();
+    const choix = { tags: ["Coop", "Solo"], moods: ["chill" as const, "story" as const], genres: ["RPG", "Course"], score: null };
+    rememberFacets(choix);
+    expect(rememberedFacets()).toEqual(choix);
+  });
+  it("facettes et statut d'avant (un seul choix) : repris, puis oubliés au premier changement", () => {
+    const data = stockage();
+    data.set("ludex.genre", "RPG");
     data.set("ludex.mood", "joyeux");
-    data.set("ludex.tag", "Tag disparu");
-    expect(rememberedFacets()).toEqual({ tag: "Tag disparu", mood: null, genre: null, score: null });
+    data.set("ludex.tag", "");
+    data.set("ludex.status", "todo");
+    expect(rememberedFacets()).toEqual({ tags: [], moods: [], genres: ["RPG"], score: null });
+    expect(rememberedStatuses()).toEqual(["todo"]);
+    rememberFacets(NO_FACETS);
+    rememberStatuses([]);
+    expect(rememberedFacets()).toEqual(NO_FACETS);
+    expect(rememberedStatuses()).toEqual([]);
+    data.set("ludex.status", "any");
+    data.delete("ludex.statuses");
+    expect(rememberedStatuses()).toEqual([]);
+  });
+  it("facettes illisibles : aucun filtre", () => {
+    const data = stockage();
+    data.set("ludex.tags", "[cassé");
+    data.set("ludex.genres", '{"a":1}');
+    data.set("ludex.statuses", '["done",3,null,"inconnu"]');
+    expect(rememberedFacets()).toEqual(NO_FACETS);
+    expect(rememberedStatuses()).toEqual(["done"]);
   });
 });
 

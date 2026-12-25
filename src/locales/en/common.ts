@@ -118,6 +118,17 @@ export default {
     lifespan: "Time to beat",
     rating: "Top rated",
   },
+  sortReversed: { title: "Z → A" },
+  sortWay: {
+    recent: ["Most recent first", "Oldest first"],
+    playtime: ["Most played first", "Least played first"],
+    title: ["A to Z", "Z to A"],
+    size: ["Largest first", "Smallest first"],
+    year: ["Newest first", "Oldest first"],
+    achievements: ["Furthest along first", "Least complete first"],
+    lifespan: ["Shortest first", "Longest first"],
+    rating: ["Top rated first", "Lowest rated first"],
+  },
   sortMeta: {
     unknownYear: "Unknown year",
     achievements: (count: string) => `${count} achievements`,
