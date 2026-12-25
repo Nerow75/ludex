@@ -1,10 +1,12 @@
-import { spawn, execSync } from "node:child_process";
+import { spawn, execFileSync, execSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const [exe, sortie] = process.argv.slice(2);
 const PORT = Number(process.env.LUDEX_PORT ?? 9333);
 const PARTIE = Number(process.env.LUDEX_PARTIE ?? 0);
+const STEAM = process.env.LUDEX_STEAM === "1";
+const OUTIL = process.env.LUDEX_OUTIL;
 const DONNEES = process.env.APPDATA && join(process.env.APPDATA, "com.ludex.app", "user-data.json");
 const NOTE = "Devant la porte du nord, il manque la clé.";
 const attendre = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -57,6 +59,7 @@ const lire = async (code) => {
   return r.result.value;
 };
 const texte = (cible) => lire(`document.querySelector(${JSON.stringify(cible)})?.innerText.replace(/\\s+/g, " ").trim() ?? null`);
+const nomDeFiche = () => lire(`(() => { const e = document.querySelector(".sheet .strip__title"); return e?.innerText.trim() || e?.querySelector("img")?.alt || null; })()`);
 const combien = (cible) => lire(`document.querySelectorAll(${JSON.stringify(cible)}).length`);
 const jusqua = async (test, ms = 8000) => {
   for (const fin = Date.now() + ms; Date.now() < fin; await attendre(100)) if (await test()) return true;
@@ -112,6 +115,28 @@ await etape("six entrées et le stockage", async () => {
   verifier(entrees.length === 7, entrees.join(", "));
   return entrees.join(", ");
 });
+if (STEAM) {
+  await etape("Découvrir avec les vraies réponses de Steam", async () => {
+    await souris(`.side__item[data-section="${entrees[2]}"]`);
+    verifier(await jusqua(() => combien(".tabs__tab[data-screen=discover]")), "pas d'onglet Idées");
+    await souris(".tabs__tab[data-screen=discover]");
+    verifier(await jusqua(() => combien(".discover__sent")), "pas de demande d'accord");
+    await attendre(800);
+    await photo("40-decouvrir-accord");
+    const genres = await texte(".discover__sent");
+    const debut = Date.now();
+    await souris(".discover .btn-play");
+    verifier(await jusqua(() => combien(".find"), 90000), `aucune idée : ${await texte(".discover")}`);
+    const duree = Date.now() - debut;
+    await attendre(5000);
+    await photo("41-decouvrir");
+    await lire(`[...document.querySelectorAll(".find")].at(-1).scrollIntoView()`);
+    await attendre(3000);
+    await photo("42-decouvrir-suite");
+    return `${duree} ms, ${genres}, ${await combien(".find")} idées : ${await lire(`[...document.querySelectorAll(".find")].slice(0, 12).map((e) => e.innerText.replace(/\\s+/g, " ")).join(" | ")`)}`;
+  });
+}
+
 let rang = 1;
 for (const entree of entrees) {
   const onglets = [];
@@ -146,9 +171,9 @@ await etape("fiche en pleine page", async () => {
   verifier(await jusqua(() => combien(".sheet .strip__title")), "la fiche ne s'ouvre pas");
   await attendre(900);
   await photo("50-fiche");
-  const titre = await texte(".sheet .strip__title");
+  const titre = await nomDeFiche();
   await souris(`.sheet__steps [data-step="1"]`);
-  verifier(await jusqua(async () => (await texte(".sheet .strip__title")) !== titre), "le jeu suivant ne vient pas");
+  verifier(await jusqua(async () => ![null, titre].includes(await nomDeFiche())), "le jeu suivant ne vient pas");
   await echap();
   verifier(await jusqua(async () => (await combien(".sheet")) === 0), "la fiche reste ouverte");
   return titre;
@@ -215,6 +240,106 @@ await etape("paramètres", async () => {
   await photo("55-parametres");
   await echap();
 });
+
+if (STEAM) {
+  await etape("J'ai 45 min", async () => {
+    await souris(`.side__item[data-section="${entrees[0]}"]`);
+    verifier(await jusqua(() => combien(".free .seg button")), "pas de choix de durée");
+    const lignes = [];
+    for (let i = 0; i < (await combien(".free .seg button")); i++) {
+      await souris(".free .seg button", { rang: i });
+      await attendre(900);
+      lignes.push(`${await lire(`document.querySelectorAll(".free .seg button")[${i}].innerText`)} : ${await lire(`[...document.querySelectorAll(".free__text")].map((e) => e.innerText.replace(/\\s+/g, " ")).join(" | ") || document.querySelector(".free__none")?.innerText`)}`);
+    }
+    await photo("43-temps-libre");
+    return lignes.join(" ; ");
+  });
+
+  await etape("fiche d'un jeu Steam", async () => {
+    await bibliotheque();
+    await souris(`.card[data-game="steam:1145360"]`);
+    verifier(await jusqua(() => combien(".sheet .strip__title")), "la fiche ne s'ouvre pas");
+    await attendre(6000);
+    await photo("44-fiche-steam");
+    const vu = [];
+    for (let i = 0; i < 6; i++) {
+      const bas = await lire(`(() => { const s = [document.querySelector(".sheet"), ...document.querySelectorAll(".sheet *")].find((e) => e.scrollHeight > e.clientHeight + 40 && /auto|scroll/.test(getComputedStyle(e).overflowY)); if (!s) return true; s.scrollTop += s.clientHeight * 0.85; return s.scrollTop + s.clientHeight >= s.scrollHeight - 2; })()`);
+      await attendre(1500);
+      await photo(`45-fiche-steam-${i}`);
+      if (bas) break;
+    }
+    vu.push(await texte(".sheet"));
+    await echap();
+    return vu.join(" ").slice(0, 1800);
+  });
+
+  await etape("jaquettes de la bibliothèque", async () => {
+    await bibliotheque();
+    await attendre(5000);
+    await photo("46-bibliotheque");
+    return lire(`(() => { const i = [...document.querySelectorAll(".card img")]; return i.length + " images, " + i.filter((e) => e.complete && !e.naturalWidth).length + " cassées, " + document.querySelectorAll(".card").length + " cartes"; })()`);
+  });
+
+  await etape("recherche par phrase", async () => {
+    const sorties = [];
+    for (const phrase of ["rpg court", "jeu détente jamais joué", "hads", "thème"]) {
+      await touche("k", "KeyK", 75, 2);
+      await demander("Input.insertText", { text: phrase });
+      await attendre(1500);
+      sorties.push(`${phrase} : ${await lire(`[...document.querySelectorAll("main .card")].map((e) => e.dataset.game + " " + (e.querySelector("img")?.alt || e.innerText).trim()).slice(0, 6).join(", ")`)} [${(await texte("main")).slice(0, 160)}]`);
+      await photo(`47-recherche-${sorties.length}`);
+      await echap();
+      await echap();
+    }
+    return sorties.join(" ; ");
+  });
+}
+
+if (OUTIL) {
+  const outil = (...args) => execFileSync(OUTIL, args, { encoding: "utf8" }).trim();
+  await etape("vrais boutons de côté de la souris", async () => {
+    await bibliotheque();
+    await souris(`.tabs__tab[data-screen="tags"]`);
+    verifier(await jusqua(async () => (await ecran()) === "tags"), "Tags ne s'ouvre pas");
+    const plan = outil("souris", "1");
+    outil("photo", join(sortie, "70-bureau.png"));
+    verifier(await jusqua(async () => (await ecran()) === "all"), `le bouton Précédent ne revient pas (${plan}), écran ${await ecran()}`);
+    outil("souris", "2");
+    verifier(await jusqua(async () => (await ecran()) === "tags"), `le bouton Suivant n'avance pas, écran ${await ecran()}`);
+    return plan;
+  });
+
+  await etape("écran et son changés pendant la partie, puis remis", async () => {
+    const avant = outil("etat");
+    await bibliotheque();
+    await souris(`.card[data-game="steam:1145360"]`);
+    verifier(await jusqua(() => combien(".sheet .fold__head")), "la fiche ne s'ouvre pas");
+    await attendre(900);
+    await lire(`[...document.querySelectorAll(".sheet .fold__head")].filter((e) => e.getAttribute("aria-expanded") === "false").forEach((e) => e.click())`);
+    verifier(await jusqua(() => combien(".screen__row select")), "aucun réglage d'écran");
+    const listes = await lire(`[...document.querySelectorAll(".screen__row select")].map((s) => [...s.options].map((o) => o.textContent).join(" / ")).join(" ; ")`);
+    for (const i of [0, 1, 2]) {
+      await lire(`(() => { const s = document.querySelectorAll(".screen__row select")[${i}]; const o = ${i} === 0 ? s.options[1] : s.options[s.options.length - 1]; if (s.disabled || !o || !o.value) return; s.value = o.value; s.dispatchEvent(new Event("change", { bubbles: true })); })()`);
+      await attendre(700);
+    }
+    const choisi = await lire(`[...document.querySelectorAll(".screen__row select")].map((s) => s.selectedOptions[0]?.textContent).join(" / ")`);
+    await photo("71-reglages");
+    await lire(`document.querySelector(".sheet").scrollTop = 0`);
+    await souris(".sheet .btn-play");
+    verifier(await jusqua(() => combien(".sheet .live"), 60000), "la partie n'est pas vue");
+    await attendre(6000);
+    const pendant = outil("etat");
+    outil("photo", join(sortie, "72-en-partie.png"));
+    verifier(await jusqua(async () => (await combien(".sheet .live")) === 0, 480000), "la fin de partie n'est pas vue");
+    await attendre(4000);
+    const apres = outil("etat");
+    await photo("73-apres-partie");
+    await echap();
+    const bilan = `${listes} | choisi ${choisi} | avant ${avant} | pendant ${pendant} | après ${apres}`;
+    verifier(apres === avant, `pas remis comme avant : ${bilan}`);
+    return bilan;
+  });
+}
 
 if (PARTIE) {
   await etape("vraie partie, puis carnet de reprise", async () => {

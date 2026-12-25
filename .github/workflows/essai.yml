@@ -154,3 +154,102 @@ jobs:
         with:
           name: captures-ecrans
           path: C:\Essai\captures
+
+  steam:
+    needs: installeur
+    runs-on: windows-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        langue: [fr, de, ja]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: installeur-essai
+          path: installeur
+
+      - name: Carte son simulée
+        shell: pwsh
+        run: |
+          Start-Service Audiosrv
+          git clone -q https://github.com/LABSN/sound-ci-helpers $env:RUNNER_TEMP\son
+          Set-Location $env:RUNNER_TEMP\son
+          git checkout -q 19599c3a177e6420c061a473b5aa63d1bc73c925
+          & .\windows\setup_sound.ps1
+
+      - name: Fausse bibliothèque Steam
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force C:\Essai\captures | Out-Null
+          $csc = "$env:SystemRoot\Microsoft.NET\Framework64\v4.0.30319\csc.exe"
+          Set-Content $env:RUNNER_TEMP\jeu.cs 'using System.Windows.Forms; static class Jeu { static void Main() { var f = new Form { Text = "Partie" }; var t = new Timer { Interval = 90000 }; t.Tick += delegate { f.Close(); }; t.Start(); Application.Run(f); } }'
+          Set-Content $env:RUNNER_TEMP\steam.cs 'using System.Diagnostics; static class Steam { static void Main(string[] a) { System.IO.File.AppendAllText(@"C:\Essai\steam.txt", string.Join(" ", a) + "\r\n"); if (a[0].Contains("rungameid/1145360")) Process.Start(@"C:\SteamEssai\steamapps\common\Hades\Hades.exe"); } }'
+          & $csc /nologo /target:winexe /r:System.Windows.Forms.dll "/out:$env:RUNNER_TEMP\jeu.exe" $env:RUNNER_TEMP\jeu.cs
+          & $csc /nologo /target:winexe /out:C:\Essai\steam.exe $env:RUNNER_TEMP\steam.cs
+          & $csc /nologo /codepage:65001 /r:System.Windows.Forms.dll /r:System.Drawing.dll /out:C:\Essai\outil.exe scripts\essai-outil.cs
+          C:\Essai\outil.exe etat
+          node scripts/essai-steam.mjs C:\SteamEssai C:\Essai\donnees "$env:RUNNER_TEMP\jeu.exe" ${{ matrix.langue }}
+
+      - name: Compte sans droits d'administrateur
+        shell: pwsh
+        run: |
+          $code = ConvertTo-SecureString ('Lx-' + [guid]::NewGuid()) -AsPlainText -Force
+          New-LocalUser essai -Password $code | Out-Null
+          Add-LocalGroupMember -Group Users -Member essai
+          $compte = [pscredential]::new('essai', $code)
+          Start-Process cmd.exe '/c exit' -Credential $compte -LoadUserProfile -WorkingDirectory C:\ -Wait
+          $compte | Export-Clixml (Join-Path $env:RUNNER_TEMP 'compte.xml')
+          New-Item -ItemType Directory -Force C:\Users\essai\AppData\Local\Temp, C:\Users\essai\AppData\Roaming\com.ludex.app | Out-Null
+          Copy-Item C:\Essai\donnees\* C:\Users\essai\AppData\Roaming\com.ludex.app
+          Copy-Item installeur\*-setup.exe C:\Essai\installeur.exe
+          Copy-Item scripts\essai-ecrans.mjs C:\Essai
+          Copy-Item (Get-Command node).Source C:\Essai\node.exe
+          Set-Content C:\Essai\essai.cmd @'
+          @echo off
+          set USERPROFILE=C:\Users\essai
+          set APPDATA=C:\Users\essai\AppData\Roaming
+          set LOCALAPPDATA=C:\Users\essai\AppData\Local
+          set TEMP=C:\Users\essai\AppData\Local\Temp
+          set TMP=C:\Users\essai\AppData\Local\Temp
+          set LUDEX_STEAM=1
+          set LUDEX_OUTIL=C:\Essai\outil.exe
+          reg add HKCU\Software\Valve\Steam /v SteamPath /d c:/steamessai /f
+          reg add HKCU\Software\Classes\steam /ve /d "URL:steam" /f
+          reg add HKCU\Software\Classes\steam /v "URL Protocol" /d "" /f
+          reg add HKCU\Software\Classes\steam\shell\open\command /ve /d "C:\Essai\steam.exe \"%%1\"" /f
+          start "" /wait C:\Essai\installeur.exe /S /D=C:\Users\essai\AppData\Local\Ludex
+          C:\Essai\node.exe C:\Essai\essai-ecrans.mjs C:\Users\essai\AppData\Local\Ludex\ludex.exe C:\Essai\captures
+          '@
+          icacls C:\Users\essai\AppData /grant 'essai:(OI)(CI)F' /T /Q | Out-Null
+          icacls C:\SteamEssai /grant 'essai:(OI)(CI)RX' /T /Q | Out-Null
+          icacls C:\Essai /grant 'essai:(OI)(CI)M' /T /Q | Out-Null
+
+      - name: Parcours
+        shell: pwsh
+        run: |
+          $compte = Import-Clixml (Join-Path $env:RUNNER_TEMP 'compte.xml')
+          $sortie = Join-Path $env:RUNNER_TEMP 'sortie.txt'
+          $erreurs = Join-Path $env:RUNNER_TEMP 'erreurs.txt'
+          $p = Start-Process C:\Essai\essai.cmd -Credential $compte -LoadUserProfile -WorkingDirectory C:\Essai -RedirectStandardOutput $sortie -RedirectStandardError $erreurs -PassThru
+          $null = $p.Handle
+          $p.WaitForExit()
+          Get-Content $sortie, $erreurs, C:\Essai\steam.txt -Encoding utf8 -ErrorAction SilentlyContinue
+          exit $p.ExitCode
+
+      - name: Journal de Ludex
+        if: always()
+        shell: pwsh
+        run: Get-ChildItem C:\Users\essai\AppData\Roaming\com.ludex.app -Filter *.log -Recurse | ForEach-Object { Get-Content $_.FullName -Tail 80 }
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: captures-steam-${{ matrix.langue }}
+          path: C:\Essai\captures
