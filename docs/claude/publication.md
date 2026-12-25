@@ -14,7 +14,15 @@ Lire avant de toucher à `update.rs`, au bundle NSIS ou à la release. Commandes
 
 ## Essai de l'installeur sur GitHub
 
-`.github/workflows/essai.yml` tourne à chaque push d'une branche `chore/ludex-release-*` : installeur construit sans la clé des mises à jour, 0.2.0 installée puis remplacée (favori gardé, version, processus vivant), désinstallation, premier lancement sur un profil vierge. Installeur et captures joints au run. Aucun vrai launcher ni jeu sur cette machine : l'essai sur un vrai PC reste à faire.
+`.github/workflows/essai.yml` tourne à chaque push d'une branche `chore/ludex-release-*`, ou à la main sur une autre branche (`workflow_dispatch`). Trois parties, l'installeur et les captures sont joints au run, rien n'est publié :
+
+- `installeur` : construit sans la clé des mises à jour, avec l'adresse de l'espace en ligne.
+- `mise-a-jour` (`scripts/essai-installeur.ps1`) : 0.2.0 puis 0.4.0 installées et remplacées (favori gardé, version, adresse de l'espace en ligne présente, processus vivant), désinstallation, premier lancement sur un profil vierge.
+- `ecrans` (`scripts/essai-ecrans.mjs`) : compte Windows sans droits d'administrateur, 61 jeux d'essai, chaque entrée et chaque onglet ouverts dans la vraie application, fiche, retour en arrière, choix de plusieurs jeux, écran et son, recherche, mode canapé, puis une vraie partie de 10 min 30 et la note du carnet de reprise relue dans `user-data.json`. Le résultat de chaque étape se lit dans le journal du run. Pour l'essayer sans Windows : `node scripts/essai-ecrans.mjs - <dossier>` sur une page déjà ouverte avec le port 9333.
+
+Aucun vrai launcher, ni manette, ni HDR, ni carte son sur cette machine : l'essai sur un vrai PC reste à faire.
+
+Version d'essai donnée à Nerow : numéro `x.y.0-beta.N`, sur la branche seulement. Elle suit le canal bêta, donc la version finale du même numéro lui est proposée toute seule ; une version d'essai déjà en `x.y.0` ne la verrait jamais.
 
 ## Tester une mise à jour
 

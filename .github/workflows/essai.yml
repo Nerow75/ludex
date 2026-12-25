@@ -1,5 +1,3 @@
-# Essai de l'installeur avant une release : mise à jour depuis la 0.2.0, puis premier lancement sur
-# un profil vierge. Rien n'est publié ; l'installeur et les captures sont joints au run.
 name: Essai de l'installeur
 
 on:
@@ -15,7 +13,7 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  essai:
+  installeur:
     runs-on: windows-latest
     timeout-minutes: 45
     steps:
@@ -55,6 +53,18 @@ jobs:
           name: installeur-essai
           path: src-tauri/target/release/bundle/nsis/*-setup.exe
 
+  mise-a-jour:
+    needs: installeur
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: installeur-essai
+          path: src-tauri/target/release/bundle/nsis
+
       - name: Mise à jour puis premier lancement
         shell: pwsh
         env:
@@ -66,3 +76,81 @@ jobs:
         with:
           name: captures-essai
           path: essai
+
+  ecrans:
+    needs: installeur
+    runs-on: windows-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: installeur-essai
+          path: installeur
+
+      - name: Bibliothèque et jeu d'essai
+        shell: pwsh
+        run: |
+          $source = Join-Path $env:RUNNER_TEMP 'jeu.cs'
+          $jeu = Join-Path $env:RUNNER_TEMP 'faux_jeu.exe'
+          Set-Content $source 'using System.Windows.Forms; static class Jeu { static void Main() { var f = new Form { Text = "Essai 0" }; var t = new Timer { Interval = 630000 }; t.Tick += delegate { f.Close(); }; t.Start(); Application.Run(f); } }'
+          & "$env:SystemRoot\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /nologo /target:winexe /r:System.Windows.Forms.dll "/out:$jeu" $source
+          ./scripts/impact/preparer-ci.ps1 -FauxJeu $jeu -Jeux 60 -Version 0.5.0
+
+      - name: Compte sans droits d'administrateur
+        shell: pwsh
+        run: |
+          $code = ConvertTo-SecureString ('Lx-' + [guid]::NewGuid()) -AsPlainText -Force
+          New-LocalUser essai -Password $code | Out-Null
+          Add-LocalGroupMember -Group Users -Member essai
+          $compte = [pscredential]::new('essai', $code)
+          Start-Process cmd.exe '/c exit' -Credential $compte -LoadUserProfile -WorkingDirectory C:\ -Wait
+          $compte | Export-Clixml (Join-Path $env:RUNNER_TEMP 'compte.xml')
+          New-Item -ItemType Directory -Force C:\Essai\captures, C:\Users\essai\AppData\Local\Temp | Out-Null
+          Copy-Item (Join-Path $env:APPDATA 'com.ludex.app') C:\Users\essai\AppData\Roaming -Recurse
+          Copy-Item installeur\*-setup.exe C:\Essai\installeur.exe
+          Copy-Item scripts\essai-ecrans.mjs C:\Essai
+          Copy-Item (Get-Command node).Source C:\Essai\node.exe
+          Set-Content C:\Essai\essai.cmd @'
+          @echo off
+          set USERPROFILE=C:\Users\essai
+          set APPDATA=C:\Users\essai\AppData\Roaming
+          set LOCALAPPDATA=C:\Users\essai\AppData\Local
+          set TEMP=C:\Users\essai\AppData\Local\Temp
+          set TMP=C:\Users\essai\AppData\Local\Temp
+          set LUDEX_PARTIE=630
+          set LUDEX_JEU=other:manual-0000000000000000
+          start "" /wait C:\Essai\installeur.exe /S /D=C:\Users\essai\AppData\Local\Ludex
+          C:\Essai\node.exe C:\Essai\essai-ecrans.mjs C:\Users\essai\AppData\Local\Ludex\ludex.exe C:\Essai\captures
+          '@
+          icacls C:\Users\essai\AppData /grant 'essai:(OI)(CI)F' /T /Q | Out-Null
+          icacls C:\LudexImpact /grant 'essai:(OI)(CI)RX' /T /Q | Out-Null
+          icacls C:\Essai /grant 'essai:(OI)(CI)M' /T /Q | Out-Null
+
+      - name: Parcours des écrans et vraie partie
+        shell: pwsh
+        run: |
+          $compte = Import-Clixml (Join-Path $env:RUNNER_TEMP 'compte.xml')
+          $sortie = Join-Path $env:RUNNER_TEMP 'sortie.txt'
+          $erreurs = Join-Path $env:RUNNER_TEMP 'erreurs.txt'
+          $p = Start-Process C:\Essai\essai.cmd -Credential $compte -LoadUserProfile -WorkingDirectory C:\Essai -RedirectStandardOutput $sortie -RedirectStandardError $erreurs -PassThru
+          $null = $p.Handle
+          $p.WaitForExit()
+          Get-Content $sortie, $erreurs -Encoding utf8
+          exit $p.ExitCode
+
+      - name: Journal de Ludex
+        if: always()
+        shell: pwsh
+        run: Get-ChildItem C:\Users\essai\AppData\Roaming\com.ludex.app -Filter *.log -Recurse | ForEach-Object { Get-Content $_.FullName -Tail 80 }
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: captures-ecrans
+          path: C:\Essai\captures

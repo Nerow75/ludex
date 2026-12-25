@@ -43,7 +43,13 @@ function Clear-Ludex {
     Remove-Item $donnees, (Join-Path $env:LOCALAPPDATA 'com.ludex.app') -Recurse -Force -ErrorAction SilentlyContinue
 }
 
-$anciennes = '0.2.0', '0.3.0-beta.2'
+function Assert-EspaceEnLigne {
+    $adresse = (Get-Content server/address.txt -Raw).Trim()
+    $contenu = [Text.Encoding]::Latin1.GetString([IO.File]::ReadAllBytes($exe))
+    if (-not $contenu.Contains($adresse)) { throw "L'espace en ligne manque dans cette version : elle effacerait un profil" }
+}
+
+$anciennes = '0.2.0', '0.4.0'
 $fichier = Join-Path $donnees 'user-data.json'
 foreach ($ancienne in $anciennes) {
     $dossier = Join-Path $env:RUNNER_TEMP "ludex-$ancienne"
@@ -58,6 +64,7 @@ foreach ($ancienne in $anciennes) {
 
     Install $nouveau
     Assert-Version $attendue
+    Assert-EspaceEnLigne
     Open-Ludex "$ancienne-2-apres" 40
     if ((Get-Content $fichier -Raw | ConvertFrom-Json).favorites -notcontains 'steam:620') { throw "Favori perdu à la mise à jour depuis la $ancienne" }
     Clear-Ludex
