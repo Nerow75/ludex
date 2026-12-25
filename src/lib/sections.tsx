@@ -106,6 +106,11 @@ export function entryId(sections: readonly Section[], id: string, lastScreen: (s
   return section?.screens ? screenOf(section, lastScreen(id) ?? "")!.id : id;
 }
 
+export function hasOwnPage(sections: readonly Section[], id: string): boolean {
+  const section = sectionOf(sections, id);
+  return !!section && !!(screenOf(section, id) ?? section).render;
+}
+
 export const worksWithoutGames = (section: SectionScreen): boolean => section.withoutGames === true;
 
 /** Filtres par launcher seulement : « Favoris » et « Masqués » n'ont pas de sens dans ces sections. */

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { spatialNext } from "./spatial";
+import { leftBehind, spatialNext } from "./spatial";
 
 /** Faux élément : seul `getBoundingClientRect` est lu. */
 function boite(nom: string, left: number, top: number, width = 100, height = 150) {
@@ -43,5 +43,22 @@ describe("spatialNext", () => {
   it("élément de départ absent de la liste : accepté", () => {
     const seul = boite("seul", 0, 100);
     expect(nom(spatialNext([a2], seul, "right"))).toBe("a2");
+  });
+});
+
+describe("leftBehind", () => {
+  const vue = { top: 100, bottom: 700 };
+
+  it("élément resté au-dessus : haut remonte d'abord la page, bas continue", () => {
+    expect(leftBehind({ top: 20, bottom: 60 }, vue, "up")).toBe(true);
+    expect(leftBehind({ top: 20, bottom: 60 }, vue, "down")).toBe(false);
+  });
+  it("élément resté en dessous : bas redescend d'abord la page", () => {
+    expect(leftBehind({ top: 800, bottom: 840 }, vue, "down")).toBe(true);
+    expect(leftBehind({ top: 800, bottom: 840 }, vue, "up")).toBe(false);
+  });
+  it("élément visible, même en partie, et flèches de côté : rien à rattraper", () => {
+    expect(leftBehind({ top: 90, bottom: 140 }, vue, "up")).toBe(false);
+    expect(leftBehind({ top: 20, bottom: 60 }, vue, "left")).toBe(false);
   });
 });

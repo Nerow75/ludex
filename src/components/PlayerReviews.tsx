@@ -271,7 +271,7 @@ export function ReviewCard({ review: r, guard, finished, canAct, onChange, onEdi
         {r.mine && r.bodySpoiler && !r.hidden && <p className="guides__note">{tx.marked}</p>}
         {asking === "report" && (
           <form className="ach__acts" onSubmit={report}>
-            <select className="pick" aria-label={hub.reasonLabel} value={reason} onChange={(e) => setReason(e.target.value as ReviewReason)}>
+            <select className="pick" data-nav-pad aria-label={hub.reasonLabel} value={reason} onChange={(e) => setReason(e.target.value as ReviewReason)}>
               {reasons.map((x) => <option key={x} value={x}>{tx.reasons[x]}</option>)}
             </select>
             <button type="submit" className="ach__act" data-nav disabled={busy}>{hub.send}</button>

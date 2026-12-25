@@ -535,7 +535,7 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, tips, onTips, o
                 className="pick set__pick"
                 aria-labelledby="set-language"
                 aria-describedby="set-language-help"
-                data-nav
+                data-nav-pad
                 value={info.language}
                 onChange={(e) => changeLanguage(knownLanguageSetting(e.target.value))}
               >

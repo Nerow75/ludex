@@ -1,5 +1,11 @@
 export type Direction = "up" | "down" | "left" | "right";
 
+export const SCROLL_STEP = 0.6;
+
+export function leftBehind(item: { top: number; bottom: number }, view: { top: number; bottom: number }, dir: Direction): boolean {
+  return (dir === "up" && item.bottom <= view.top) || (dir === "down" && item.top >= view.bottom);
+}
+
 /**
  * Élément voisin à l'écran dans une direction, pour les écrans en plusieurs rangées (« Pour toi ») :
  * gauche et droite restent dans la même rangée (éléments qui se chevauchent en hauteur), haut et bas

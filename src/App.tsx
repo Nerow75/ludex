@@ -129,7 +129,7 @@ import {
   type StatusFilter,
 } from "./lib/library";
 import { pageIn, pageMove } from "./lib/pageMotion";
-import { arrangeSections, collectionFaces, collectionSections, entryId, MINE_GROUP, screenOf, sectionOf, SECTIONS, worksWithoutGames, type Section, type SectionContext } from "./lib/sections";
+import { arrangeSections, collectionFaces, collectionSections, entryId, hasOwnPage, MINE_GROUP, screenOf, sectionOf, SECTIONS, worksWithoutGames, type Section, type SectionContext } from "./lib/sections";
 import { formatScore, overallScore, scoreChoices, scoreFilterLabel } from "./lib/review";
 import { matchesRules, NO_RULES, rulesFromFilters, rulesSummary } from "./lib/smart";
 import { completions, findGames, mindOf, refinements, searchIdeas } from "./lib/understand";
@@ -154,7 +154,7 @@ import { FilterRow } from "./components/FilterRow";
 import { LetterRail } from "./components/LetterRail";
 import { LibraryList } from "./components/LibraryList";
 import { SHIFT_EVENT } from "./components/ProgressBoard";
-import { spatialNext } from "./lib/spatial";
+import { leftBehind, SCROLL_STEP, spatialNext, type Direction } from "./lib/spatial";
 import { installPatch } from "./lib/install";
 import {
   cardKey,
@@ -501,6 +501,7 @@ export default function App() {
     setDraft(null); // une collection automatique pas enregistrée s'oublie en changeant de section
     setJournalGameId(null);
     setShopQuery(null);
+    if (id === SETTINGS_ID || hasOwnPage(SECTIONS, id)) setQuery("");
     setFiche(null);
     // Les Paramètres ne sont pas rouverts au lancement suivant.
     if (id !== SETTINGS_ID) remember("section", id);
@@ -535,6 +536,10 @@ export default function App() {
     setFiche({ id: target.id, key: ++ficheCount.current, settled: false, leaving: false });
   }, []);
   const closeFiche = useCallback(() => setFiche((f) => f && { ...f, leaving: true }), []);
+  const ficheLost = !!fiche && !ficheGame && scan !== null && !scan.partial && !scan.remembered;
+  useEffect(() => {
+    if (ficheLost) setFiche(null);
+  }, [ficheLost]);
 
   useEffect(() => {
     if (!fiche || fiche.settled) return;
@@ -1489,7 +1494,7 @@ export default function App() {
   const sideItems = () => [...document.querySelectorAll<HTMLElement>(".side__item")];
   const inSidebar = () => !!document.activeElement?.closest(".side");
   const focusSidebar = () => sideItems().find((b) => b.getAttribute("aria-current") === "page")?.focus();
-  const navItems = (pad = false) => [...(scrollRef.current?.querySelectorAll<HTMLElement>(pad ? "[data-nav], [data-nav-pad]" : "[data-nav]") ?? [])].filter((el) => el.offsetParent !== null);
+  const navItems = (pad = false) => [...(scrollRef.current?.querySelectorAll<HTMLElement>(pad ? "[data-nav], [data-nav-pad]" : "[data-nav]") ?? [])].filter((el) => el.offsetParent !== null && !el.matches(":disabled"));
   const toolItems = (pad: boolean) =>
     [...(scrollRef.current?.querySelectorAll<HTMLElement>(`[data-tools] button${pad ? ", [data-tools] select" : ""}`) ?? [])].filter(
       (el) => el.offsetParent !== null && el.tabIndex >= 0 && !el.matches(":disabled") && !el.closest(".fmenu__panel"),
@@ -1536,15 +1541,31 @@ export default function App() {
     if (next.dataset.section) live.current.goTo(next.dataset.section);
   };
 
+  const scrollOn = (page: HTMLElement, dir: Direction) => {
+    if (dir === "up" || dir === "down") page.scrollBy({ top: (dir === "down" ? 1 : -1) * page.clientHeight * SCROLL_STEP, behavior: scrollBehavior() });
+  };
+  const scrollBack = (page: HTMLElement, from: HTMLElement, dir: Direction) => {
+    const box = page.getBoundingClientRect();
+    if (!leftBehind(from.getBoundingClientRect(), box, dir)) return false;
+    scrollOn(page, dir);
+    return true;
+  };
+  const shownTab = (next: HTMLElement | null, from: HTMLElement, dir: Direction) => {
+    const tabs = dir === "up" || dir === "down" ? next?.closest(".tabs") : null;
+    return tabs && !tabs.contains(from) ? (tabs.querySelector<HTMLElement>("[aria-current]") ?? next) : next;
+  };
+
   /** Flèche ou croix : barre latérale, élément `[data-nav]` d'une section à elle, ou grille. */
   const navigate = (dir: "up" | "down" | "left" | "right", pad = false) => {
     const current = document.activeElement as HTMLElement | null;
     if (live.current.fiche && !inSidebar()) {
       const page = current?.closest<HTMLElement>(".sheet");
-      if (!page || !current?.matches("[data-nav]")) return focusFiche();
-      const next = ficheNext(page, current, dir);
+      if (!page || !current?.matches("[data-nav], [data-nav-pad]")) return focusFiche();
+      if (scrollBack(page, current, dir)) return;
+      const next = ficheNext(page, current, dir, pad);
       if (next) next.focus();
       else if (dir === "left") focusSidebar();
+      else scrollOn(page, dir);
       return;
     }
     if (!live.current.custom && current?.closest("[data-tools]")) {
@@ -1560,15 +1581,22 @@ export default function App() {
     } else if (live.current.custom) {
       const items = navItems(pad);
       const current = document.activeElement as HTMLElement;
+      const page = scrollRef.current!;
       const i = items.indexOf(current);
+      if (i >= 0 && scrollBack(page, current, dir)) return;
       // Écran en rangées (« Pour toi ») : l'élément voisin à l'écran ; à gauche du premier, la barre.
       if (i >= 0 && current.closest("[data-nav-2d]")) {
-        const next = spatialNext(items, current, dir);
+        const next = shownTab(spatialNext(items, current, dir), current, dir);
         if (next) next.focus();
         else if (dir === "left") focusSidebar();
+        else scrollOn(page, dir);
       } else if (dir === "left") focusSidebar();
       else if (i < 0) focusContent();
-      else items[Math.min(items.length - 1, Math.max(0, i + (dir === "up" ? -1 : 1)))]?.focus();
+      else {
+        const next = shownTab(items[i + (dir === "up" ? -1 : 1)] ?? null, current, dir);
+        if (next) next.focus();
+        else scrollOn(page, dir);
+      }
     } else {
       moveSelection(dir, pad);
     }
@@ -1745,9 +1773,9 @@ export default function App() {
       const game = ideas.suggestions[idea]?.game;
       if (game) openIdea(game);
       else tryPhrase(ideas.phrases[idea - ideas.suggestions.length]);
-    } else if (e.key === "Enter" && (ficheGame ?? selected)) {
+    } else if (e.key === "Enter" && query.trim() && selected) {
       e.preventDefault();
-      play((ficheGame ?? selected)!);
+      play(selected);
     } else if (e.key === "Escape") {
       e.preventDefault();
       if (query) setQuery("");
@@ -1918,9 +1946,9 @@ export default function App() {
         }
         // Dans la fiche, A agit sur l'élément choisi (onglet, statut, action) ; X la referme toujours.
         else if (s.fiche) {
-          const at = document.activeElement?.closest<HTMLElement>(".sheet [data-nav]");
+          const at = document.activeElement?.closest<HTMLElement>(".sheet :is([data-nav], [data-nav-pad])");
           if (action === "details") leaveFiche();
-          else if (at) at.click();
+          else if (at) activate(at);
           else focusFiche();
         } else if (s.custom) {
           const at = document.activeElement?.closest<HTMLElement>("[data-nav], [data-nav-pad]");
@@ -1953,6 +1981,7 @@ export default function App() {
     }
   });
   const showPadHints = padConnected && padHints;
+  const ownPage = custom && !ficheGame;
   const launchedCard = launching ? cardOf(launching.id) : null;
   const launched = launchedCard && ficheOf(launchedCard);
   const journalGame = cardOf(journalGameId);
@@ -2435,28 +2464,28 @@ export default function App() {
       {showPadHints ? (
         <footer className="keys keys--pad" aria-hidden>
           <span><kbd>{t.app.key.dpad}</kbd> {t.app.keys.navigate}</span>
-          <span><kbd className="pad">A</kbd> {choosing || ficheGame ? t.app.keys.choose : t.app.keys.play}</span>
-          {!choosing && !ficheGame && <span><kbd className="pad">X</kbd> {t.app.keys.details}</span>}
-          {!choosing && <span><kbd className="pad">Y</kbd> {t.app.keys.favorite}</span>}
+          <span><kbd className="pad">A</kbd> {choosing || ficheGame || ownPage ? t.app.keys.choose : t.app.keys.play}</span>
+          {!choosing && !ficheGame && !ownPage && <span><kbd className="pad">X</kbd> {t.app.keys.details}</span>}
+          {!choosing && !ownPage && <span><kbd className="pad">Y</kbd> {t.app.keys.favorite}</span>}
           <span><kbd>LB</kbd><kbd>RB</kbd> {t.app.keys.section}</span>
-          <span><kbd>LT</kbd><kbd>RT</kbd> {ficheGame ? t.app.keys.game : t.app.keys.filter}</span>
-          {!ficheGame && <span><kbd>{t.app.key.view}</kbd> {t.app.keys.sort}</span>}
+          {!ownPage && <span><kbd>LT</kbd><kbd>RT</kbd> {ficheGame ? t.app.keys.game : t.app.keys.filter}</span>}
+          {!ficheGame && !ownPage && <span><kbd>{t.app.key.view}</kbd> {t.app.keys.sort}</span>}
           <span><kbd>{t.app.key.menu}</kbd> {t.app.keys.actions}</span>
-          <span><kbd className="pad">B</kbd> {ficheGame ? t.app.keys.back : t.app.keys.close}</span>
+          {!ownPage && <span><kbd className="pad">B</kbd> {ficheGame ? t.app.keys.back : t.app.keys.close}</span>}
         </footer>
       ) : (
         <footer className="keys" aria-hidden>
           <span><kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd> {t.app.keys.navigate}</span>
-          <span><kbd>{t.app.key.enter}</kbd> {t.app.keys.play}</span>
-          {ficheGame
+          <span><kbd>{t.app.key.enter}</kbd> {ownPage ? t.app.keys.choose : t.app.keys.play}</span>
+          {ownPage ? null : ficheGame
             ? <span><kbd>Ctrl</kbd><kbd>←</kbd><kbd>→</kbd> {t.app.keys.game}</span>
             : <span><kbd>{t.app.key.space}</kbd> {t.app.keys.details}</span>}
-          <span><kbd>Ctrl</kbd><kbd>D</kbd> {t.app.keys.favorite}</span>
+          {!ownPage && <span><kbd>Ctrl</kbd><kbd>D</kbd> {t.app.keys.favorite}</span>}
           <span><kbd>{t.app.key.shift}</kbd><kbd>F10</kbd> {t.app.keys.actions}</span>
           <span><kbd>Ctrl</kbd><kbd>1</kbd>…<kbd>{Math.min(9, sections.length)}</kbd> {t.app.keys.section}</span>
           <span><kbd>Ctrl</kbd><kbd>N</kbd> {t.app.keys.add}</span>
           <span><kbd>F5</kbd> {t.app.keys.rescan}</span>
-          <span><kbd>{t.app.key.escape}</kbd> {ficheGame ? t.app.keys.back : t.app.keys.close}</span>
+          {!ownPage && <span><kbd>{t.app.key.escape}</kbd> {ficheGame ? t.app.keys.back : t.app.keys.close}</span>}
         </footer>
       )}
 

@@ -148,6 +148,7 @@ function Ideas({ ctx, games, taste, data, onError, onReload, onStop }: IdeasProp
   const d = t.library.discover;
   const { libs, busy } = useOwnedLibraries(games);
   const [waited, setWaited] = useState(false);
+  const neighbours = useRef<string[] | null>(null);
   const [gone, setGone] = useState<ReadonlySet<number>>(new Set());
   const [wishes, setWishes] = useState<ReadonlyMap<number, boolean>>(new Map());
   const [filter, setFilter] = useState<DiscoverFilter>("all");
@@ -163,6 +164,14 @@ function Ideas({ ctx, games, taste, data, onError, onReload, onStop }: IdeasProp
     setGone(new Set());
     setWishes(new Map());
   }, [data]);
+
+  useEffect(() => {
+    const ids = neighbours.current;
+    neighbours.current = null;
+    if (!ids || document.activeElement !== document.body) return;
+    const id = ids.find((i) => document.querySelector(`.discover [data-find="${i}"]`));
+    document.querySelector<HTMLElement>(id ? `.discover [data-find="${id}"] [data-nav]` : ".discover [data-nav]")?.focus({ preventScroll: true });
+  }, [gone]);
 
   const owned = useMemo(() => mergeOwned(libs), [libs]);
   const picks = useMemo(() => {
@@ -182,37 +191,47 @@ function Ideas({ ctx, games, taste, data, onError, onReload, onStop }: IdeasProp
 
   if (!waited && Object.values(busy).some(Boolean)) return <Loading />;
 
+  const failed = (e: unknown) => {
+    onError(String(e));
+    return false;
+  };
   const setWish = (find: DiscoverFind, value: boolean) => {
     onError(null);
     return (value ? wishlistAdd(find.appid) : wishlistRemove(find.appid))
-      .then(() => setWishes((m) => new Map(m).set(find.appid, value)))
-      .catch((e) => onError(String(e)));
+      .then(() => {
+        setWishes((m) => new Map(m).set(find.appid, value));
+        return true;
+      })
+      .catch(failed);
   };
   const setSkip = (find: DiscoverFind, value: boolean) => {
     onError(null);
     return discoverSkip(find.appid, value)
-      .then(() =>
+      .then(() => {
         setGone((g) => {
           const next = new Set(g);
           if (value) next.add(find.appid);
           else next.delete(find.appid);
           return next;
-        }),
-      )
-      .catch((e) => onError(String(e)));
+        });
+        return true;
+      })
+      .catch(failed);
   };
   const acts: Acts = {
     store: (find) => void openStorePage(find.appid).catch((e) => onError(String(e))),
     wish: (find) => {
       const value = !find.wished;
       const w = t.library.wishlist;
-      void setWish(find, value).then(() => ctx.showUndo(value ? w.added(find.title) : w.removed(find.title), () => void setWish(find, !value)));
+      void setWish(find, value).then((done) => done && ctx.showUndo(value ? w.added(find.title) : w.removed(find.title), () => void setWish(find, !value)));
     },
     skip: (find, from) => {
       const item = from.closest("li");
-      const next = (item?.nextElementSibling ?? item?.previousElementSibling)?.querySelector<HTMLElement>("[data-nav]");
-      void setSkip(find, true).then(() => {
-        next?.focus({ preventScroll: true });
+      const items = [...(from.closest(".discover")?.querySelectorAll("li[data-find]") ?? [])];
+      const at = item ? items.indexOf(item) : -1;
+      void setSkip(find, true).then((done) => {
+        if (!done) return;
+        neighbours.current = at < 0 ? [] : [...items.slice(at + 1), ...items.slice(0, at).reverse()].map((el) => el.getAttribute("data-find")!);
         ctx.showUndo(d.skipped(find.title), () => void setSkip(find, false));
       });
     },
@@ -336,7 +355,7 @@ function Card({ pick, taste, acts, why = false }: { pick: Pick; taste: Taste; ac
   const w = t.library.wishlist;
   const wish = find.wished ? w.removeLabel(find.title) : w.addLabel(find.title);
   return (
-    <li className="find">
+    <li className="find" data-find={find.appid}>
       <button type="button" className="find__hit" data-nav onClick={() => acts.store(find)} aria-label={d.openLabel(findLabel(pick))} title={find.details.description ?? w.viewInSteam}>
         {failed ? <span className="find__img" /> : <img className="find__img" src={find.imageUrl} alt="" loading="lazy" decoding="async" onError={() => setFailed(true)} />}
         <span className="find__title">{find.title}</span>

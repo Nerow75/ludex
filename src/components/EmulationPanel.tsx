@@ -95,7 +95,7 @@ export function EmulationPanel({ scan, onScan, onToast }: { scan: ScanResult | n
               </span>
               <select
                 className="pick"
-                data-nav
+                data-nav-pad
                 disabled={busy}
                 aria-label={tx.chooseLabel(s.name)}
                 value={s.chosen ?? ""}

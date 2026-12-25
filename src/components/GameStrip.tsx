@@ -763,8 +763,8 @@ function Stat({ label, value, note, title, ratio, perfect, onOpen }: StatProps) 
  * passent à l'onglet voisin (qui s'affiche au focus). Ailleurs : l'élément voisin à l'écran, haut et
  * bas restant d'abord dans la même zone (barre du haut, haut de fiche, onglets, colonne de droite).
  */
-export function ficheNext(fiche: HTMLElement, from: HTMLElement, dir: Direction): HTMLElement | null {
-  const items = [...fiche.querySelectorAll<HTMLElement>("[data-nav]:not(:disabled)")];
+export function ficheNext(fiche: HTMLElement, from: HTMLElement, dir: Direction, pad = false): HTMLElement | null {
+  const items = [...fiche.querySelectorAll<HTMLElement>(pad ? ":is([data-nav], [data-nav-pad]):not(:disabled)" : "[data-nav]:not(:disabled)")];
   if (from.getAttribute("role") === "tab" && (dir === "left" || dir === "right")) {
     const tabs = items.filter((el) => el.getAttribute("role") === "tab");
     return tabs[tabs.indexOf(from) + (dir === "right" ? 1 : -1)] ?? null;

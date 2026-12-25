@@ -208,7 +208,7 @@ function GuideCard({ guide: g, shared, spoiler, withGame, inRow }: { guide: Play
           {g.mine && g.hidden && !g.removedReason && <p className="achs__note achs__note--warn">{tx.hidden}</p>}
           {asking === "report" && (
             <form className="ach__acts" onSubmit={report}>
-              <select className="pick" aria-label={hub.reasonLabel} value={reason} onChange={(e) => setReason(e.target.value as GuideReason)}>
+              <select className="pick" data-nav-pad aria-label={hub.reasonLabel} value={reason} onChange={(e) => setReason(e.target.value as GuideReason)}>
                 {GUIDE_REASONS.map((r) => <option key={r} value={r}>{tx.reasons[r]}</option>)}
               </select>
               <button type="submit" className="ach__act" data-nav disabled={busy}>{hub.send}</button>

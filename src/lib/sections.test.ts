@@ -8,6 +8,7 @@ import {
   groupOpen,
   MINE_GROUP,
   OPEN_GROUPS_DEFAULT,
+  hasOwnPage,
   screenOf,
   sectionOf,
   SECTIONS,
@@ -38,6 +39,10 @@ describe("SECTIONS", () => {
   it("sans aucun jeu, seuls les écrans qui servent à en trouver restent ouverts", () => {
     const ecrans = SECTIONS.flatMap((s) => s.screens ?? [s]);
     expect(ecrans.filter((s) => worksWithoutGames(s)).map((s) => s.id)).toEqual(["gog", "wishlist", "offers"]);
+  });
+  it("un écran à lui ferme la recherche, la bibliothèque et les collections la gardent", () => {
+    for (const id of ["for-you", "tags", "wishlist", "history", "storage", "saves", "friends"]) expect(hasOwnPage(SECTIONS, id)).toBe(true);
+    for (const id of ["all", "favorites", "col:c-1", "inconnue"]) expect(hasOwnPage(SECTIONS, id)).toBe(false);
   });
   it("collections ouvertes par l'utilisateur ou parce qu'elles contiennent la section affichée", () => {
     const zen = collectionSections({ mine: [{ id: "c-1", name: "Zen", games: [] }], steam: [] }, []);
