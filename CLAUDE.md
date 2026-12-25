@@ -80,7 +80,7 @@ Chaque fichier garde les règles et les choix de son domaine. Un renvoi « voir 
 | touches à la recherche rapide, aux notifications, à Discord, à la zone de notification, au démarrage avec Windows ou à l'instance unique | `docs/claude/integration-windows.md` |
 | touches aux Paramètres, au premier lancement, au diagnostic ou au journal d'erreurs | `docs/claude/parametres.md` |
 | touches à la grille, la vue liste, la recherche, la fiche à onglets, les versions d'un même jeu, le menu contextuel, la barre latérale, la barre de titre, les collections ou le mode canapé | `docs/claude/interface.md` |
-| touches à « Pour toi », au récap, à la rétro de l'année, au journal des jours ou aux statistiques | `docs/claude/recap-et-stats.md` |
+| touches à « Pour toi », au temps libre (« J'ai 45 min »), au récap, à la rétro de l'année, au journal des jours ou aux statistiques | `docs/claude/recap-et-stats.md` |
 | touches à la section « Amis », à la carte joueur ou à un partage entre joueurs | `docs/claude/amis.md` |
 | touches aux avis (notes par critère, avis des joueurs, anti-spoil), au tri par note ou à l'image à partager | `docs/claude/avis.md` |
 | touches au serveur (`server/`), aux profils en ligne, aux demandes d'amis, aux guides et avis des joueurs ou à la modération | `docs/claude/espace-en-ligne.md` |

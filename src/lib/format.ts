@@ -132,6 +132,9 @@ export function installNote(state: InstallState, launcher: string): string | nul
 /** « 10 décembre 2020 » (« December 10, 2020 » en anglais). */
 export const formatDate = (ts: number) => writeDate(df(FULL_DATE), new Date(ts * 1000));
 
+export const formatDayMonth = (ts: number) => writeDate(df({ day: "numeric", month: "long" }), new Date(ts * 1000));
+export const formatMonthYear = (ts: number) => writeDate(df({ month: "long", year: "numeric" }), new Date(ts * 1000));
+
 /** « 10 décembre 2020 à 14:23 » (« December 10, 2020 at 02:23 PM » en anglais). */
 export const formatDateTime = (ts: number) => {
   const date = new Date(ts * 1000);

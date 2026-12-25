@@ -1385,6 +1385,12 @@ fn last_sessions(state: State<'_, AppState>) -> Vec<history::PastSession> {
     state.tracker.last_sessions()
 }
 
+#[tauri::command]
+fn play_habits(state: State<'_, AppState>) -> std::collections::HashMap<String, history::Habit> {
+    let now = std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).map(|d| d.as_secs()).unwrap_or(0);
+    history::habits(&state.tracker.sessions(), now)
+}
+
 /// Date d'installation de chaque jeu (création de son dossier, secondes Unix), pour « Ta pile » de
 /// « Pour toi ». Un jeu sans dossier ou dont la date est illisible n'y est pas.
 #[tauri::command]
@@ -3397,6 +3403,7 @@ pub fn run() {
             game_history,
             game_performance,
             last_sessions,
+            play_habits,
             install_dates,
             recap,
             stats,

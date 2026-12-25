@@ -1,7 +1,8 @@
-import { Children, useCallback, useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type ReactNode, type RefObject } from "react";
+import { Children, useCallback, useEffect, useId, useMemo, useRef, useState, type ReactNode } from "react";
 import { installDates, MOOD_LABEL, PLATFORM_LABEL, recap, STATUS_LABEL, type Game } from "../lib/api";
 import { scrollBehavior } from "../lib/accessibility";
 import { formatDuration, formatPlaytime, installBadge, relativeTime } from "../lib/format";
+import { finishOf, finishText, habitOf, type Habits } from "../lib/freeTime";
 import { downloads, keepTonight, lastAchievement, moodIdeas, pickTonight, pileGames, TONIGHT_WAIT_MS, tonightSettled, type Tonight } from "../lib/home";
 import { downloadDetail, progressBar } from "../lib/install";
 import { t } from "../lib/i18n";
@@ -11,15 +12,19 @@ import type { SectionContext } from "../lib/sections";
 import { Art, Logo } from "./Art";
 import { Cover } from "./Cover";
 import { CoverActions } from "./CoverActions";
+import { FreeTime } from "./FreeTime";
 import { lastSessionText, useLastSession } from "./GameStrip";
 import { ChevronRightIcon, PlayIcon } from "./Icons";
 import { ResumeRow } from "./ResumeRow";
 import { RetroView } from "./RetroView";
+import { useFitting } from "./useFitting";
+import { useHabits } from "./useHabits";
 
 /** Jeux par rangée d'ambiance et dans « Ta pile ». */
 const PER_ROW = 10;
 const PILE_ROW = 12;
 const ITEM_WIDTH = 148;
+const itemsIn = (width: number) => Math.ceil(width / ITEM_WIDTH);
 
 export function HomeView({ games, partial, remembered, playing, openGame, openMenu, play, showMood }: SectionContext) {
   const home = t.library.home;
@@ -29,7 +34,8 @@ export function HomeView({ games, partial, remembered, playing, openGame, openMe
   const tonightId = tonight?.game.id;
   const resume = useMemo(() => recentGames(games, 5).filter((g) => g.id !== tonightId).slice(0, 4), [games, tonightId]);
   const root = useRef<HTMLDivElement>(null);
-  const fitting = useFitting(root);
+  const fitting = useFitting(root, itemsIn);
+  const habits = useHabits(playing);
   const perRow = Math.max(PER_ROW, fitting);
   const ideas = useMemo(() => moodIdeas(games, perRow, new Set(tonightId ? [tonightId] : [])), [games, tonightId, perRow]);
   const pending = useMemo(() => downloads(games), [games]);
@@ -38,8 +44,9 @@ export function HomeView({ games, partial, remembered, playing, openGame, openMe
   return (
     <div className="home" data-nav-2d ref={root}>
       {tonight && !settled && <section className="tonight" aria-hidden="true" />}
-      {tonight && settled && <TonightBanner tonight={tonight} live={playing.has(tonight.game.id)} openGame={openGame} play={play} />}
+      {tonight && settled && <TonightBanner tonight={tonight} habits={habits} live={playing.has(tonight.game.id)} openGame={openGame} play={play} />}
       <Facts games={games} playing={playing} openGame={openGame} />
+      <FreeTime games={games} playing={playing} openGame={openGame} play={play} habits={habits} />
       <ResumeRow games={resume} playing={playing} onSelect={openGame} onPlay={play} onMenu={openMenu} nav />
       {pending.length > 0 && (
         <Downloads games={pending} openGame={openGame} />
@@ -73,20 +80,6 @@ export function HomeView({ games, partial, remembered, playing, openGame, openMe
       )}
     </div>
   );
-}
-
-function useFitting(root: RefObject<HTMLElement | null>): number {
-  const [fitting, setFitting] = useState(0);
-  useLayoutEffect(() => {
-    const el = root.current;
-    if (!el) return;
-    const read = () => setFitting(Math.ceil(el.clientWidth / ITEM_WIDTH));
-    read();
-    const ro = new ResizeObserver(read);
-    ro.observe(el);
-    return () => ro.disconnect();
-  }, [root]);
-  return fitting;
 }
 
 function useTonight(games: Game[], playing: ReadonlySet<string>, pile: Game[], partial: boolean, remembered: boolean) {
@@ -127,14 +120,16 @@ function useInstallDates(games: Game[]): ReadonlyMap<string, number> {
 }
 
 /** Bannière « Ce soir » : le jeu à reprendre, son temps de jeu, sa dernière session et Jouer. */
-function TonightBanner({ tonight, live, openGame, play }: { tonight: Tonight; live: boolean } & Pick<SectionContext, "openGame" | "play">) {
+function TonightBanner({ tonight, live, habits, openGame, play }: { tonight: Tonight; live: boolean; habits: Habits | null } & Pick<SectionContext, "openGame" | "play">) {
   const { game, reason } = tonight;
   const last = lastSessionText(game, useLastSession(game.id, live));
   const home = t.library.home;
+  const finish = habits && finishOf(game, habitOf(game, habits));
   const facts = [
     game.playtimeMinutes !== null && game.playtimeMinutes > 0 ? home.played(formatPlaytime(game.playtimeMinutes)) : null,
     game.lastPlayed ? home.lastSession(last.text) : null,
     game.status && reason !== "playing" ? STATUS_LABEL[game.status] : null,
+    finish ? finishText(finish) : null,
   ].filter(Boolean);
   const install = installBadge(game.installState);
   return (

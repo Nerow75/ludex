@@ -57,6 +57,28 @@ export default {
     openDetails: (title: string) => `Open ${title} details`,
   },
 
+  freeTime: {
+    title: "I have",
+    choose: "Free time",
+    evening: "All evening",
+    more: "Other ideas",
+    none: "Nothing to suggest for that time. Ludex learns how long your sessions last as you play.",
+    fit: {
+      finish: (time: string) => `About ${time} of story left`,
+      whole: (time: string) => `The whole story in about ${time}`,
+      usual: (time: string) => `Your sessions last about ${time}`,
+      quick: "Plays in short runs",
+      go: (time: string) => `In progress, ${time} of story left`,
+      start: (time: string) => `Time for a proper start, ${time} story`,
+    },
+    finish: {
+      day: (date: string) => `Story done around ${date}`,
+      month: (month: string) => `Story done around ${month}`,
+      next: "Story done next session",
+    },
+    pace: (time: string, parts: number | null) => `At your pace: ${time} a week${parts && parts > 1 ? `, ${enNum(parts)} more sessions` : ""}`,
+  },
+
   explore: {
     title: "Explore",
     hint: {

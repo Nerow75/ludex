@@ -614,6 +614,25 @@ kbd {
   transition: background-color var(--lx-dur-2) var(--lx-ease);
 }
 .facts button:hover { background: var(--lx-surface); }
+.free__bar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--lx-space-2) var(--lx-space-3); }
+.free__bar h2 { font-size: var(--lx-fs-xl); }
+.free__bar .seg { max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+.free__more { display: inline-flex; align-items: center; gap: var(--lx-space-2); margin-left: auto; }
+.free__list { list-style: none; display: grid; gap: var(--lx-space-3); margin: var(--lx-space-3) 0 0; padding: 0; }
+.free__card {
+  display: flex; align-items: center; min-width: 0; min-height: 108px; padding-right: var(--lx-space-4); border: 1px solid var(--lx-card-border); border-radius: var(--lx-radius-l); background: var(--lx-surface) padding-box;
+  box-shadow: var(--lx-card-shadow); transition: background-color var(--lx-dur-2) var(--lx-ease);
+}
+.free__card:hover { background-color: var(--lx-surface-2); }
+.free__hit { flex: 1; display: flex; align-items: center; gap: var(--lx-space-4); min-width: 0; padding: var(--lx-space-3); border: 0; border-radius: var(--lx-radius-l); background: none; text-align: left; }
+.free__cover.cover { flex: none; width: 56px; font-size: var(--lx-fs-cover); }
+.free__cover .cover__title { display: none; }
+.free__text { display: flex; flex-direction: column; gap: var(--lx-space-1); min-width: 0; }
+.free__text b { font-size: var(--lx-fs-m); font-weight: var(--lx-weight-medium); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.free__text > span { display: flex; flex-direction: column; font-size: var(--lx-fs-s); color: var(--lx-text-2); }
+.free__text small { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: var(--lx-fs-xs); color: var(--lx-text-3); }
+.free__play { flex: none; }
+.free__none { margin-top: var(--lx-space-3); font-size: var(--lx-fs-s); color: var(--lx-text-2); }
 .shelf__bar { display: flex; align-items: baseline; gap: var(--lx-space-3); margin-bottom: var(--lx-space-2); }
 .shelf__heading { margin: 0; font: inherit; }
 .shelf__title { display: inline-flex; align-items: center; gap: var(--lx-space-2); font-size: var(--lx-fs-xl); font-weight: var(--lx-weight-medium); }
@@ -1058,6 +1077,7 @@ button.stat:hover .stat__label svg { opacity: 1; }
 .lifespan__fill { display: block; height: 100%; border-radius: var(--lx-radius-xs); background: var(--lx-accent); }
 .lifespan__value { font: var(--lx-fs-xs) var(--lx-font-figure); font-variant-numeric: tabular-nums; color: var(--lx-text-2); text-align: right; }
 .lifespan__left { grid-column: 1 / -1; font-size: var(--lx-fs-s); color: var(--lx-text-2); }
+.lifespan__left small { display: block; font-size: var(--lx-fs-xs); color: var(--lx-text-3); }
 
 /* ---------- Succès (fiche) et Vitrine ---------- */
 .ach-icon {

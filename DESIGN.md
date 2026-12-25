@@ -276,6 +276,7 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 - **Carte** (`.disk`, `.foot`, `.tonight`, `.strip__side`, `.perf__card`, `.jday`…) : `--lx-surface`, contour `--lx-card-border`, rayon l, ombre `--lx-card-shadow`.
 
 - **Rangée** (`.shelf`) : jaquettes de 132 px qui défilent en largeur, boutons précédent et suivant de 32 px (`.shelf__moves`) à droite du titre quand tout ne tient pas, éteints au bout. Pas de barre de défilement.
+- **Idée de temps libre** (`.free__card`) : carte basse de 108 px au moins, jaquette de 56 px, titre, raison, précision discrète, Jouer en bouton icône ; de une à autant de colonnes de 340 px que la largeur en tient.
 - **Téléchargement** (`.loads__item`) : carte basse, petite jaquette de 40 px, état et débit, barre de 4 px.
 
 ### Fiche

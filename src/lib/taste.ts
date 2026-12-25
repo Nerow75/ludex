@@ -94,7 +94,7 @@ export function likeness(a: Described, b: Described, rarity: ReadonlyMap<string,
   return shared / (total(mine) * total(theirs));
 }
 
-function reasonFor(game: Game, taste: Taste): SuggestionReason {
+export function reasonFor(game: Game, taste: Taste): SuggestionReason {
   let best: Game | null = null;
   let closest = MIN_LIKENESS;
   for (const g of taste.loved) {

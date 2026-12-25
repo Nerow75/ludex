@@ -46,6 +46,7 @@ import {
   releaseYear,
   shortArgs,
 } from "../lib/format";
+import { finishOf, finishText, habitOf } from "../lib/freeTime";
 import { downloadDetail } from "../lib/install";
 import { live, t } from "../lib/i18n";
 import { FICHE_TAB_KEY } from "../lib/guide";
@@ -71,6 +72,7 @@ import { shownSessions } from "../lib/performance";
 import { SavesPanel } from "./SavesPanel";
 import { ScreenPanel } from "./ScreenPanel";
 import { VersionsPanel, VersionSwitch } from "./VersionsPanel";
+import { useHabits } from "./useHabits";
 import { RequirementsPanel } from "./RequirementsPanel";
 import { PlayerReviews } from "./PlayerReviews";
 import { ReviewPanel } from "./ReviewPanel";
@@ -690,7 +692,8 @@ export function storyLeft(main: number | null, played: number | null): string | 
 }
 
 /** Bloc « Durée de vie » : trois barres remplies selon le temps de jeu. Rien sans données. */
-function Lifespan({ game }: { game: Game }) {
+function Lifespan({ game, playing }: { game: Game; playing: boolean }) {
+  const habits = useHabits(playing);
   const h = game.hltb;
   if (!h) return null;
   const played = game.playtimeMinutes;
@@ -700,6 +703,8 @@ function Lifespan({ game }: { game: Game }) {
     [t.fiche.lifespan.full, h.full],
   ];
   const left = storyLeft(h.main, played);
+  const own = { ...game, versions: undefined };
+  const finish = habits && finishOf(own, habitOf(own, habits));
   return (
     <div className="lifespan" title={t.fiche.lifespan.source(h.name)}>
       <p className="lifespan__head" role="heading" aria-level={3}>{t.fiche.lifespan.title}</p>
@@ -716,6 +721,12 @@ function Lifespan({ game }: { game: Game }) {
         );
       })}
       {left && <p className="lifespan__left">{left}</p>}
+      {finish && (
+        <p className="lifespan__left">
+          {finishText(finish)}
+          <small>{t.library.freeTime.pace(formatDuration(finish.weeklySecs), finish.parts)}</small>
+        </p>
+      )}
     </div>
   );
 }
@@ -982,7 +993,7 @@ export function GameStrip({
                   </ul>
                 )}
                 <div className="fiche__pair">
-                  <Lifespan game={game} />
+                  <Lifespan game={game} playing={playing} />
                   <ReviewPanel game={game} onReview={onReview} />
                 </div>
                 <PlayerReviews key={`previews-${game.id}`} game={game} onReview={onReview} />

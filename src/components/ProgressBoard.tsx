@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef } from "react";
 import { createPortal } from "react-dom";
 import { PLATFORM_LABEL, STATUS_LABEL, STATUSES, type Game, type Status } from "../lib/api";
 import { formatAchievements, formatPlaytime } from "../lib/format";
+import { finishOf, finishText, habitOf, type Habits } from "../lib/freeTime";
 import { byTitle } from "../lib/library";
 import { t } from "../lib/i18n";
 import type { SectionContext } from "../lib/sections";
@@ -9,6 +10,7 @@ import { Cover } from "./Cover";
 import { EmptyState } from "./States";
 import { useCardDrag } from "./useCardDrag";
 import { useGrowing } from "./useGrowing";
+import { useHabits } from "./useHabits";
 import { PageTools } from "./PageHead";
 
 /** Événement envoyé par la manette (LT/RT) à l'élément qui a le focus : `detail` = -1 ou 1. */
@@ -22,6 +24,12 @@ function progressLine(g: Game): string {
     g.achievements?.total ? t.common.sortMeta.achievements(formatAchievements(g.achievements.unlocked, g.achievements.total)) : null,
   ].filter(Boolean);
   return facts.length ? facts.join(" · ") : PLATFORM_LABEL[g.platform];
+}
+
+function finishLine(g: Game, habits: Habits | null): string | null {
+  if (g.status !== "playing" || !habits) return null;
+  const finish = finishOf(g, habitOf(g, habits));
+  return finish && finishText(finish);
 }
 
 /** Statut voisin dans l'ordre des colonnes ; rien avant « À faire » ni après « Abandonné ». */
@@ -42,6 +50,7 @@ export function ProgressBoard({ games, playing, openGame, play, setStatus }: Sec
     return by;
   }, [games]);
   const total = [...columns.values()].reduce((n, list) => n + list.length, 0);
+  const habits = useHabits(playing);
   const { shown, more, showAtLeast } = useGrowing(Math.max(...[...columns.values()].map((list) => list.length)), 60);
 
   // Le focus suit le jeu dans sa nouvelle colonne (l'ancien bouton disparaît au changement).
@@ -143,6 +152,7 @@ export function ProgressBoard({ games, playing, openGame, play, setStatus }: Sec
                         <span className="board__text">
                           <b>{g.title}</b>
                           <small>{playing.has(g.id) ? <span className="live">{text.inGame}</span> : g.note ?? progressLine(g)}</small>
+                          {finishLine(g, habits) && <small>{finishLine(g, habits)}</small>}
                         </span>
                       </button>
                     </li>

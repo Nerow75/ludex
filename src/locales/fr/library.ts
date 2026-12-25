@@ -58,6 +58,28 @@ export default {
     openDetails: (title: string) => `Ouvrir la fiche de ${title}`,
   },
 
+  freeTime: {
+    title: "J'ai",
+    choose: "Temps libre",
+    evening: "La soirée",
+    more: "D'autres idées",
+    none: "Rien à proposer pour cette durée. Ludex apprend la durée de tes parties à mesure que tu joues.",
+    fit: {
+      finish: (time: string) => `Il reste environ ${time} d'histoire`,
+      whole: (time: string) => `Toute l'histoire en ${time} environ`,
+      usual: (time: string) => `Tes parties durent environ ${time}`,
+      quick: "Se joue par petites parties",
+      go: (time: string) => `En cours, encore ${time} d'histoire`,
+      start: (time: string) => `Le temps de bien commencer, ${time} d'histoire`,
+    },
+    finish: {
+      day: (date: string) => `Histoire finie vers le ${date}`,
+      month: (month: string) => `Histoire finie vers ${month}`,
+      next: "Histoire finie à la prochaine partie",
+    },
+    pace: (time: string, parts: number | null) => `À ton rythme : ${time} par semaine${parts && parts > 1 ? `, encore ${frNum(parts)} parties` : ""}`,
+  },
+
   explore: {
     title: "Explorer",
     hint: {

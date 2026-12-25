@@ -236,6 +236,55 @@ pub fn last_sessions(sessions: &[PastSession]) -> Vec<PastSession> {
     found
 }
 
+const PACE_DAYS: u64 = 28;
+const HABIT_SESSIONS: usize = 12;
+const MIN_HABIT_SECS: u64 = 300;
+
+#[derive(Clone, Debug, Default, PartialEq, Eq, Serialize)]
+#[serde(rename_all = "camelCase")]
+pub struct Habit {
+    pub sessions: usize,
+    pub typical_secs: u64,
+    pub recent_secs: u64,
+    pub first_start: u64,
+}
+
+fn median(values: &mut [u64]) -> u64 {
+    values.sort_unstable();
+    let half = values.len() / 2;
+    match values.len() {
+        0 => 0,
+        n if n % 2 == 1 => values[half],
+        _ => (values[half - 1] + values[half]) / 2,
+    }
+}
+
+pub fn habits(sessions: &[PastSession], now: u64) -> HashMap<String, Habit> {
+    let mut by_game: HashMap<&str, Vec<&PastSession>> = HashMap::new();
+    for s in crate::recap::unique(sessions) {
+        if s.start <= now {
+            by_game.entry(s.game_id.as_str()).or_default().push(s);
+        }
+    }
+    by_game
+        .into_iter()
+        .map(|(id, mut list)| {
+            list.sort_by_key(|s| std::cmp::Reverse(s.start));
+            let mut lengths: Vec<u64> =
+                list.iter().filter(|s| !s.merged && s.secs >= MIN_HABIT_SECS).take(HABIT_SESSIONS).map(|s| s.secs).collect();
+            let since = now.saturating_sub(PACE_DAYS * DAY);
+            let recent = list.iter().filter(|s| s.start >= since).fold(0u64, |sum, s| sum.saturating_add(s.secs));
+            let habit = Habit {
+                sessions: lengths.len(),
+                typical_secs: median(&mut lengths),
+                recent_secs: recent,
+                first_start: list.last().map_or(0, |s| s.start),
+            };
+            (id.to_string(), habit)
+        })
+        .collect()
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -354,5 +403,31 @@ mod tests {
         sessions.extend((1..=4).map(|d| past("steam:730", d * DAY, 60)));
         compact(&mut sessions, 5);
         assert_eq!(sessions.iter().filter(|s| s.launcher).count(), 1);
+    }
+
+    #[test]
+    fn habits_ignore_aborted_and_merged_sessions() {
+        let now = 100 * DAY;
+        let sessions = vec![
+            past("steam:1", now - 60 * DAY, 7200),
+            past("steam:1", now - 3 * DAY, 2400),
+            past("steam:1", now - 2 * DAY, 60),
+            past("steam:1", now - DAY, 3000),
+            past("steam:1", now - DAY, 3000),
+            PastSession { merged: true, ..past("steam:1", now - 70 * DAY, 30_000) },
+            past("steam:1", now + DAY, 9000),
+        ];
+        let found = habits(&sessions, now);
+        assert_eq!(found["steam:1"], Habit { sessions: 3, typical_secs: 3000, recent_secs: 5460, first_start: now - 70 * DAY });
+    }
+
+    #[test]
+    fn habits_follow_the_latest_sessions() {
+        let now = 400 * DAY;
+        let mut sessions: Vec<PastSession> = (0..20).map(|d| past("epic:Sugar", now - (100 + d) * DAY, 14_400)).collect();
+        sessions.extend((1..=12).map(|d| past("epic:Sugar", now - d * DAY, if d % 2 == 0 { 1800 } else { 2400 })));
+        let habit = &habits(&sessions, now)["epic:Sugar"];
+        assert_eq!((habit.sessions, habit.typical_secs, habit.recent_secs), (12, 2100, 25_200));
+        assert!(habits(&[], now).is_empty());
     }
 }

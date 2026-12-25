@@ -424,6 +424,13 @@ export type FpsMissing = "denied" | "unavailable" | "noFrames";
 export const gamePerformance = (id: string) => invoke<SessionPerf[]>("game_performance", { id });
 /** Dernière session de chaque jeu de l'historique, la plus récente d'abord. */
 export const lastSessions = () => invoke<PastSession[]>("last_sessions");
+export interface Habit {
+  sessions: number;
+  typicalSecs: number;
+  recentSecs: number;
+  firstStart: number;
+}
+export const playHabits = () => invoke<Record<string, Habit>>("play_habits");
 /** Date d'installation de chaque jeu (création de son dossier, secondes Unix) ; jeu absent : inconnue. */
 export const installDates = () => invoke<Record<string, number>>("install_dates");
 /** Période du récap : valeur fermée, seule chose (avec un recul entier) que le front envoie. */
