@@ -56,8 +56,11 @@ export default {
       sheet: "Abrir ou fechar os detalhes dele",
       actions: "Abrir o menu do jogo",
       favorite: "Adicionar ou remover dos favoritos",
+      pick: "Selecionar vários jogos",
+      pickAll: "Selecionar todos os jogos exibidos",
       search: "Buscar um jogo",
       section: "Ir para uma seção da barra lateral",
+      trail: "Voltar à tela anterior ou avançar",
       sidebar: "Recolher ou expandir a barra lateral",
       text: "Aumentar, diminuir ou restaurar o texto",
       add: "Adicionar jogos",
@@ -220,7 +223,7 @@ export default {
       update: { label: "Nova versão do Ludex", detail: "Uma atualização do Ludex está pronta para instalar." },
       savesError: { label: "Falha no backup de saves", detail: "O backup automático depois de uma sessão falhou." },
       sale: { label: "Promoção na lista de desejos", detail: "Um jogo da sua lista de desejos entra em promoção, com preços verificados uma vez por dia." },
-      freeGames: { label: "Jogos grátis", detail: "Novos jogos dados pela Epic, pela Steam, pela GOG e pelas outras grandes lojas. Se desativado, as lojas só são lidas quando você abre a seção Lista de desejos." },
+      freeGames: { label: "Jogos grátis", detail: "Novos jogos dados pela Epic, pela Steam, pela GOG e pelas outras grandes lojas. Se desativado, as lojas só são lidas quando você abre a aba Jogos grátis." },
     },
   },
 
@@ -233,6 +236,8 @@ export default {
     pricesHelp: "Os preços da Steam são lidos uma vez por dia, com um aviso quando um jogo entra em promoção ou fica grátis.",
     keyshops: "Mostrar também revendedores de chaves",
     keyshopsHelp: "Instant Gaming, Eneba, Kinguin… Nem todas as chaves deles vêm da distribuidora. Aparecem separados das lojas oficiais.",
+    discover: "Sugerir jogos para descobrir",
+    discoverHelp: "Página Descobrir: a Steam recebe os gêneros de que você gosta, nunca os seus jogos. Lida no máximo uma vez por dia, só quando você abre a página.",
     ggdeals: {
       on: "O GG.deals está ativado com a sua chave: os preços aparecem em cada jogo da lista de desejos e em cada jogo buscado.",
       off: "O GG.deals compara os preços de outras lojas, com uma chave gratuita em seu nome.",
@@ -375,6 +380,8 @@ export default {
   },
 
   library: {
+    askResume: "Continuar de onde parou",
+    askResumeHelp: "Depois de uma sessão de dez minutos ou mais, o Ludex pergunta onde você parou. Nada aparece por cima do jogo.",
     title: "Biblioteca",
     hidden: "Jogos ocultos",
     hiddenByYou: (n: number) => `${count(n, "jogo ocultado", "jogos ocultados")} por você.`,
@@ -447,7 +454,7 @@ export default {
       updates: { name: "Atualizações do Ludex (github.com, e api.github.com para as versões beta)", sent: "Nada: lê a última versão publicada e depois baixa o instalador." },
       steam: {
         name: "Loja e API públicas da Steam",
-        sent: "Números dos jogos (appids) e mods na Steam, títulos dos jogos que precisam de imagens, texto buscado na lista de desejos. As listas de conquistas só precisam do número do jogo e do idioma.",
+        sent: "Números dos jogos (appids) e mods na Steam, títulos dos jogos que precisam de imagens, texto buscado na lista de desejos, gêneros de que você gosta se você ativar o Descobrir. As listas de conquistas só precisam do número do jogo e do idioma.",
       },
       store: { name: "Catálogo da Microsoft Store", sent: "Títulos dos jogos que não estão na Steam, para encontrar uma capa." },
       hltb: { name: "HowLongToBeat", sent: "Títulos dos jogos, para o tempo para zerar." },
@@ -465,7 +472,7 @@ export default {
       gridDb: { name: "SteamGridDB (opcional, com a sua chave)", sent: "Sua chave (criptografada neste PC) e o título do jogo ou o texto buscado, quando você abre a janela “Imagens” de um jogo." },
       giveaways: { name: "GamerPower (jogos grátis fora da Steam e da Epic)", sent: "Nada: lê a lista pública de jogos grátis." },
       ggDeals: { name: "GG.deals (opcional, com a sua chave)", sent: "Sua chave (criptografada neste PC) e os números na Steam dos jogos da sua lista de desejos, uma vez por dia, e dos jogos que você busca nas lojas." },
-      hub: { name: "Espaço on-line do Ludex (opcional, ludex.a-nerow.fr)", sent: "Sem perfil: só o título de um jogo quando você pede os guias dele. Com perfil: apelido, os números que você compartilha, pedidos de amizade e guias." },
+      hub: { name: "Espaço on-line do Ludex (opcional, ludex.a-nerow.fr)", sent: "Sem perfil: só o título de um jogo quando você pede os guias ou as avaliações dele. Com perfil: apelido, os números que você compartilha, pedidos de amizade, guias, avaliações publicadas e o título dos jogos cujos detalhes você abre." },
       images: { name: "Imagens da Steam, da Microsoft Store e da Epic", sent: "O endereço de cada imagem exibida, nada mais." },
       accounts: {
         name: "Contas GOG e Epic Games, chave da API Web da Steam (opcionais, desativadas por padrão)",

@@ -18,9 +18,6 @@ export default {
     expandHint: "Zijbalk uitklappen (Ctrl+B)",
     collapseHint: "Zijbalk inklappen (Ctrl+B)",
     groups: {
-      activity: "Activiteit",
-      memories: "Hoogtepunten",
-      tools: "Extra",
       mine: "Mijn collecties",
       steam: "Steam-collecties",
     },
@@ -30,7 +27,6 @@ export default {
     newCollectionPlaceholder: "Naam van de collectie",
     couch: "Tv-modus",
     couchHint: "Tv-modus, voor op de bank (F11)",
-    report: "Probleem melden",
     settings: "Instellingen",
     settingsHint: "Instellingen (Ctrl+,)",
   },
@@ -60,8 +56,30 @@ export default {
     openDetails: (title: string) => `Details van ${title} openen`,
   },
 
+  freeTime: {
+    title: "Ik heb",
+    choose: "Vrije tijd",
+    evening: "Hele avond",
+    more: "Andere ideeën",
+    none: "Niets voor te stellen voor die tijd. Ludex leert hoelang je sessies duren terwijl je speelt.",
+    fit: {
+      finish: (time: string) => `Nog ongeveer ${time} verhaal`,
+      whole: (time: string) => `Het hele verhaal in ongeveer ${time}`,
+      usual: (time: string) => `Je sessies duren ongeveer ${time}`,
+      quick: "Speel je in korte potjes",
+      go: (time: string) => `Bezig, nog ${time} verhaal`,
+      start: (time: string) => `Tijd voor een goed begin, ${time} verhaal`,
+    },
+    finish: {
+      day: (date: string) => `Verhaal uit rond ${date}`,
+      month: (month: string) => `Verhaal uit rond ${month}`,
+      next: "Verhaal uit na je volgende sessie",
+    },
+    pace: (time: string, parts: number | null) => `In jouw tempo: ${time} per week${parts && parts > 1 ? `, nog ${num(parts)} sessies` : ""}`,
+  },
+
   explore: {
-    title: "Ontdekken",
+    title: "Verkennen",
     hint: {
       chill: "Relaxed, zonder druk",
       intense: "Actie en spanning",
@@ -69,7 +87,7 @@ export default {
       friends: "Co-op en splitscreen",
     },
     card: (title: string, count: number) => `${title}, ${games(count)}`,
-    emptyTitle: "Nog niets te ontdekken",
+    emptyTitle: "Nog niets om te verkennen",
     emptyBody:
       "Sferen en genres komen uit de Steam-winkel, voor Steam-games en de games die Ludex daar heeft gevonden. Ze verschijnen een paar seconden na de scan, met een internetverbinding",
     byMood: "Op sfeer",
@@ -133,6 +151,37 @@ export default {
     uninstallHint: "Wat de game op de pc achterlaat, en hoe je die verwijdert",
     close: "Sluiten",
     uninstall: "Verwijderen…",
+  },
+
+  discover: {
+    askTitle: "Games gekozen naar jouw smaak",
+    askBody: "Ludex vraagt Steam om goed beoordeelde games in de genres die je leuk vindt en sorteert ze daarna op deze pc. Er wordt niets verstuurd voordat je akkoord gaat.",
+    sent: "Wat Steam te zien krijgt",
+    askNote: "Niet je games, je speeltijd of je account. Steam ziet ook je IP-adres, zoals bij elke verbinding. Je kunt stoppen wanneer je wilt.",
+    allow: "Ideeën zoeken",
+    loading: "Ideeën zoeken op Steam…",
+    unknownTitle: "Ludex kent je smaak nog niet",
+    unknownBody: "Speel, geef games een cijfer of zet er een paar bij je favorieten: de ideeën komen voort uit wat je leuk vindt.",
+    noneTitle: "Even geen ideeën meer",
+    noneBody: "Je hebt de gevonden games al, of je hebt ze afgewezen. De lijst wordt één keer per dag opnieuw gelezen.",
+    partial: "Steam heeft niet alles doorgegeven: de lijst is onvolledig.",
+    retry: "Opnieuw proberen",
+    hero: "Idee van vandaag",
+    because: (title: string) => `Omdat je ${title} leuk vindt`,
+    taste: "Naar jouw smaak",
+    reviews: (percent: number, count: string) => `${percent}% positief van ${count} reviews`,
+    free: "Gratis",
+    wish: "Op verlanglijst zetten",
+    skip: "Niets voor mij",
+    skipLabel: (title: string) => `${title}: niets voor mij`,
+    skipped: (title: string) => `${title} wordt niet meer voorgesteld`,
+    openLabel: (text: string) => `${text}. Bekijken in Steam`,
+    filter: "Ideeën filteren",
+    filters: { all: "Alle", sale: "In de aanbieding", cheap: "Onder € 10", free: "Gratis", recent: "Afgelopen jaar verschenen" },
+    more: (n: number) => `Nog ${num(n)} tonen`,
+    source: "Prijzen en reviews uit de Steam-winkel.",
+    showSkipped: (n: number) => pl(n, { one: "De afgewezen game weer tonen", other: `De ${num(n)} afgewezen games weer tonen` }),
+    stop: "Steam niet meer vragen",
   },
 
   wishlist: {
@@ -207,8 +256,13 @@ export default {
     checked: (when: string) => `Lijst gecontroleerd: ${when}.`,
     toastOne: (title: string) => `Gratis op Epic: ${title}`,
     toastMany: (n: number) => `${num(n)} gratis games op Epic`,
-    toastDetail: "Claim ze via het onderdeel Verlanglijst.",
+    toastDetail: "Claim ze via Ontdekken, Gratis games.",
     ownedLabel: "al in bezit",
+  },
+
+  offers: {
+    emptyTitle: "Op dit moment geen gratis games",
+    emptyBody: "Gratis games van Epic en andere winkels verschijnen hier zodra ze er zijn. In Instellingen kun je dit uitzetten of weer aanzetten.",
   },
 
   giveaways: {

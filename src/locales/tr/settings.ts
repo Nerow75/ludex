@@ -54,8 +54,11 @@ export default {
       sheet: "Ayrıntılarını aç veya kapat",
       actions: "Oyunun menüsünü aç",
       favorite: "Favorilere ekle veya çıkar",
+      pick: "Birden fazla oyun seç",
+      pickAll: "Gösterilen tüm oyunları seç",
       search: "Oyun ara",
       section: "Kenar çubuğundaki bir bölüme git",
+      trail: "Önceki ekrana dön veya ileri git",
       sidebar: "Kenar çubuğunu daralt veya genişlet",
       text: "Metni büyüt, küçült veya sıfırla",
       add: "Oyun ekle",
@@ -218,7 +221,7 @@ export default {
       update: { label: "Yeni Ludex sürümü", detail: "Bir Ludex güncellemesi yüklenmeye hazır." },
       savesError: { label: "Kayıt yedeklenemedi", detail: "Oturum sonrası otomatik yedekleme başarısız oldu." },
       sale: { label: "İstek listesinde indirim", detail: "İstek listenizdeki bir oyun indirime girdi, fiyatlar günde bir kez kontrol edilir." },
-      freeGames: { label: "Hediye edilen oyunlar", detail: "Epic, Steam, GOG ve diğer büyük mağazaların hediye ettiği yeni oyunlar. Kapalıyken mağazalar yalnızca İstek listesi bölümünü açtığınızda okunur." },
+      freeGames: { label: "Hediye edilen oyunlar", detail: "Epic, Steam, GOG ve diğer büyük mağazaların hediye ettiği yeni oyunlar. Kapalıyken mağazalar yalnızca Ücretsiz oyunlar sekmesini açtığınızda okunur." },
     },
   },
 
@@ -231,6 +234,8 @@ export default {
     pricesHelp: "Steam fiyatları günde bir kez okunur; bir oyun indirime girdiğinde veya ücretsiz olduğunda haber verilir.",
     keyshops: "Anahtar satıcılarını da göster",
     keyshopsHelp: "Instant Gaming, Eneba, Kinguin… Anahtarlarının hepsi yayıncıdan gelmez. Resmî mağazalardan ayrı gösterilir.",
+    discover: "Keşfedilecek oyunlar öner",
+    discoverHelp: "Keşfet sayfası: Steam'e sevdiğiniz türler gönderilir, oyunlarınız asla gönderilmez. En fazla günde bir kez, yalnızca sayfayı açtığınızda okunur.",
     ggdeals: {
       on: "GG.deals, anahtarınızla etkin: fiyatlar istek listenizdeki ve aradığınız her oyunun altında görünür.",
       off: "GG.deals, adınıza alacağınız ücretsiz bir anahtarla diğer mağazaların fiyatlarını karşılaştırır.",
@@ -373,6 +378,8 @@ export default {
   },
 
   library: {
+    askResume: "Kaldığınız yer notları",
+    askResumeHelp: "On dakika veya daha uzun bir oturumdan sonra Ludex nerede kaldığınızı sorar. Oyunun üzerinde hiçbir şey gösterilmez.",
     title: "Kütüphane",
     hidden: "Gizli oyunlar",
     hiddenByYou: (n: number) => `Sizin gizlediğiniz ${num(n)} oyun.`,
@@ -445,7 +452,7 @@ export default {
       updates: { name: "Ludex güncellemeleri (github.com, beta sürümleri için api.github.com)", sent: "Hiçbir şey: yayımlanan son sürümü okur, sonra yükleyiciyi indirir." },
       steam: {
         name: "Steam herkese açık mağazası ve API'si",
-        sent: "Oyunların (appid) ve modların Steam numaraları, görsele ihtiyaç duyan oyunların adları, istek listesinde aranan metin. Başarım listeleri için yalnızca oyunun numarası ve dil gerekir.",
+        sent: "Oyunların (appid) ve modların Steam numaraları, görsele ihtiyaç duyan oyunların adları, istek listesinde aranan metin, Keşfet'i açarsanız sevdiğiniz türler. Başarım listeleri için yalnızca oyunun numarası ve dil gerekir.",
       },
       store: { name: "Microsoft Store kataloğu", sent: "Kapak bulmak için Steam'de olmayan oyunların adları." },
       hltb: { name: "HowLongToBeat", sent: "Bitirme süresi için oyun adları." },
@@ -463,7 +470,7 @@ export default {
       gridDb: { name: "SteamGridDB (isteğe bağlı, sizin anahtarınızla)", sent: "Bir oyunun “Görseller” penceresini açtığınızda anahtarınız (bu bilgisayarda şifreli) ve oyunun adı veya aranan metin." },
       giveaways: { name: "GamerPower (Steam ve Epic dışında hediye edilen oyunlar)", sent: "Hiçbir şey: hediye edilen oyunların herkese açık listesini okur." },
       ggDeals: { name: "GG.deals (isteğe bağlı, sizin anahtarınızla)", sent: "Anahtarınız (bu bilgisayarda şifreli) ile günde bir kez istek listenizdeki oyunların ve mağazalarda aradığınız oyunların Steam numaraları." },
-      hub: { name: "Ludex çevrimiçi alanı (isteğe bağlı, ludex.a-nerow.fr)", sent: "Profil yoksa: yalnızca rehberlerini istediğiniz oyunun adı. Profil varsa: takma ad, paylaştığınız istatistikler, arkadaşlık istekleri ve rehberler." },
+      hub: { name: "Ludex çevrimiçi alanı (isteğe bağlı, ludex.a-nerow.fr)", sent: "Profil yoksa: yalnızca rehberlerini veya incelemelerini istediğiniz oyunun adı. Profil varsa: takma ad, paylaştığınız istatistikler, arkadaşlık istekleri, rehberler, yayımlanan incelemeler ve sayfasını açtığınız oyunların adı." },
       images: { name: "Steam, Microsoft Store ve Epic görselleri", sent: "Gösterilen her görselin adresi, başka hiçbir şey." },
       accounts: {
         name: "GOG ve Epic Games hesapları, Steam Web API anahtarı (isteğe bağlı, varsayılan olarak kapalı)",

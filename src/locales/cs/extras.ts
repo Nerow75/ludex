@@ -18,7 +18,7 @@ export default {
   },
 
   couch: {
-    rows: { resume: "Pokračovat ve hraní", favorites: "Oblíbené", recent: "Nedávné", all: "Všechny hry" },
+    rows: { resume: "Pokračovat ve hraní", time: (time: string) => `Mám ${time}`, evening: "Mám celý večer", favorites: "Oblíbené", recent: "Nedávné", all: "Všechny hry" },
     dialog: "Gaučový režim",
     quit: "Ukončit gaučový režim",
     quitTitle: "Ukončit gaučový režim (Esc)",
@@ -94,6 +94,12 @@ export default {
       keep: "Ponechat současný stav",
       filter: "Filtr",
       letter: "Písmeno",
+      duration: "Čas",
+      notes: "Kde jsem",
+      saveNote: "Uložit poznámku",
+      eraseTitle: "Smazat tuto poznámku?",
+      keepNote: "Ponechat poznámku",
+      phrases: ["Těsně před bossem", "Uprostřed úkolu", "Na začátku úrovně", "Hledám cestu", "Vylepšuji si vybavení", "Můžu pokračovat v příběhu"],
       check: "Zaškrtnout",
       uncheck: "Odškrtnout",
       markTodo: "Přidat do plánu",
@@ -143,6 +149,7 @@ export default {
   menu: {
     play: "Hrát",
     open: "Zobrazit detaily",
+    pick: "Vybrat více her",
     playVersion: "Hrát verzi",
     separate: "Oddělit verzi",
     link: "Seskupit s jinou hrou…",
@@ -233,6 +240,7 @@ export default {
     emptyTitle: "Zatím žádné sledované hry",
     emptyText: "Otevřete detaily hry a vyberte stav: V plánu, Rozehráno, Dohráno nebo Nedohráno. Hra se objeví tady, ve svém sloupci",
     title: "Postup",
+    hintDrag: "Přetáhněte hru z jednoho sloupce do druhého",
     hintOr: " nebo ",
     hintChange: " mění stav, ",
     hintRemove: " ho odebere",

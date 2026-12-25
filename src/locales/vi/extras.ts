@@ -18,7 +18,7 @@ export default {
   },
 
   couch: {
-    rows: { resume: "Chơi tiếp", favorites: "Yêu thích", recent: "Gần đây", all: "Tất cả game" },
+    rows: { resume: "Chơi tiếp", time: (time: string) => `Tôi có ${time}`, evening: "Tôi có cả buổi tối", favorites: "Yêu thích", recent: "Gần đây", all: "Tất cả game" },
     dialog: "Chế độ sofa",
     quit: "Thoát chế độ sofa",
     quitTitle: "Thoát chế độ sofa (Esc)",
@@ -94,6 +94,12 @@ export default {
       keep: "Giữ trạng thái hiện tại",
       filter: "Bộ lọc",
       letter: "Chữ cái",
+      duration: "Thời gian",
+      notes: "Tôi đang ở đâu",
+      saveNote: "Lưu ghi chú",
+      eraseTitle: "Xóa ghi chú này?",
+      keepNote: "Giữ ghi chú",
+      phrases: ["Ngay trước trận đánh trùm", "Đang làm dở nhiệm vụ", "Mới vào đầu màn", "Đang tìm đường", "Đang nâng cấp trang bị", "Sẵn sàng cho phần tiếp theo của cốt truyện"],
       check: "Đánh dấu",
       uncheck: "Bỏ đánh dấu",
       markTodo: "Đánh dấu cần làm",
@@ -143,6 +149,7 @@ export default {
   menu: {
     play: "Chơi",
     open: "Xem chi tiết",
+    pick: "Chọn nhiều game",
     playVersion: "Chơi phiên bản",
     separate: "Tách một phiên bản",
     link: "Gộp với game khác…",
@@ -228,6 +235,7 @@ export default {
     emptyTitle: "Chưa theo dõi game nào",
     emptyText: "Mở trang chi tiết của game rồi chọn trạng thái: Sẽ chơi, Đang chơi, Đã phá đảo hoặc Bỏ dở. Game sẽ hiện ở đây, trong cột tương ứng",
     title: "Tiến độ",
+    hintDrag: "Kéo game từ cột này sang cột khác",
     hintOr: " hoặc ",
     hintChange: " đổi trạng thái, ",
     hintRemove: " xóa trạng thái",

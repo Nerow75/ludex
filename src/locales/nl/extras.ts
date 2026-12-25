@@ -18,7 +18,7 @@ export default {
   },
 
   couch: {
-    rows: { resume: "Verder spelen", favorites: "Favorieten", recent: "Recent", all: "Alle games" },
+    rows: { resume: "Verder spelen", time: (time: string) => `Ik heb ${time}`, evening: "Ik heb de hele avond", favorites: "Favorieten", recent: "Recent", all: "Alle games" },
     dialog: "Tv-modus",
     quit: "Tv-modus afsluiten",
     quitTitle: "Tv-modus afsluiten (Esc)",
@@ -94,6 +94,12 @@ export default {
       keep: "Huidige staat behouden",
       filter: "Filter",
       letter: "Letter",
+      duration: "Tijd",
+      notes: "Waar ik gebleven ben",
+      saveNote: "Notitie opslaan",
+      eraseTitle: "Deze notitie wissen?",
+      keepNote: "Notitie behouden",
+      phrases: ["Vlak voor een eindbaas", "Midden in een quest", "Aan het begin van een level", "Op zoek naar de juiste weg", "Mijn uitrusting aan het verbeteren", "Klaar voor het vervolg van het verhaal"],
       check: "Afvinken",
       uncheck: "Uitvinken",
       markTodo: "Markeren als te doen",
@@ -143,6 +149,7 @@ export default {
   menu: {
     play: "Spelen",
     open: "Details bekijken",
+    pick: "Meerdere games selecteren",
     playVersion: "Versie spelen",
     separate: "Versie loskoppelen",
     link: "Groeperen met een andere game…",
@@ -233,6 +240,7 @@ export default {
     emptyTitle: "Nog geen games met een status",
     emptyText: "Open de details van een game en kies een status: Backlog, Bezig, Uitgespeeld of Gestopt. De game verschijnt hier in de juiste kolom",
     title: "Voortgang",
+    hintDrag: "Sleep een game van de ene kolom naar de andere",
     hintOr: " of ",
     hintChange: " wijzigt de status, ",
     hintRemove: " wist die",

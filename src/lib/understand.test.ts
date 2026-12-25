@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import type { Game, Review } from "./api";
-import { setLang, t } from "./i18n";
+import { loadLang, setLang, t, type Lang } from "./i18n";
 import { PHRASE_IDS } from "./lexicon";
 import { completions, findGames, mindOf, refinements, rulesOf, searchIdeas, understand, withoutPart } from "./understand";
 import { NO_RULES } from "./smart";
@@ -171,5 +171,37 @@ describe("phrases proposées", () => {
       expect(intent?.parts, id).toHaveLength(1);
       expect(intent?.text, id).toBe("");
     }
+  });
+});
+
+describe("« comme un jeu » dans la langue de l'interface", () => {
+  it.each([
+    ["de", "wie hades"],
+    ["de", "Wie Hades rpg"],
+    ["ko", "hades 같은 게임"],
+    ["ja", "Hades みたいなゲーム"],
+    ["zh-CN", "类似《Hades》"],
+    ["tr", "hades gibi"],
+  ] as [Lang, string][])("en %s : %s", async (code, phrase) => {
+    await loadLang(code);
+    setLang(code);
+    const intent = understand(phrase, mindOf(jeux));
+    expect(intent?.like?.title).toBe("Hades");
+    expect(intent?.text).toBe("");
+  });
+
+  it("reste compris en français et en anglais, et ne prend pas un titre seul", async () => {
+    await loadLang("ko");
+    setLang("ko");
+    expect(understand("like hades", mindOf(jeux))?.like?.title).toBe("Hades");
+    expect(understand("hades", mindOf(jeux))).toBeNull();
+  });
+
+  it("le turc se tape avec ou sans son i sans point", async () => {
+    await loadLang("tr");
+    setLang("tr");
+    const kisa = t.common.searchPhrase.short;
+    expect(kisa).toContain("ı");
+    expect(understand(kisa.replace(/ı/g, "i"), mindOf(jeux))?.parts.map((p) => p.id)).toEqual(["length"]);
   });
 });

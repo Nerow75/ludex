@@ -55,8 +55,11 @@ export default {
       sheet: "Az adatlap megnyitása vagy bezárása",
       actions: "A játék menüjének megnyitása",
       favorite: "Kedvencekhez adás vagy eltávolítás",
+      pick: "Több játék kijelölése",
+      pickAll: "Az összes látható játék kijelölése",
       search: "Játék keresése",
       section: "Ugrás az oldalsáv egyik szekciójához",
+      trail: "Vissza az előző képernyőre, vagy újra előre",
       sidebar: "Oldalsáv összecsukása vagy kibontása",
       text: "Szöveg nagyítása, kicsinyítése vagy visszaállítása",
       add: "Játékok hozzáadása",
@@ -219,7 +222,7 @@ export default {
       update: { label: "Új Ludex-verzió", detail: "Egy Ludex-frissítés telepítésre kész." },
       savesError: { label: "Sikertelen biztonsági mentés", detail: "A játék utáni automatikus biztonsági mentés nem sikerült." },
       sale: { label: "Akció a kívánságlistádon", detail: "Akciós lett egy játék a kívánságlistádról; az árakat a Ludex naponta egyszer kérdezi le." },
-      freeGames: { label: "Ajándékjátékok", detail: "Az Epic, a Steam, a GOG és a többi nagy áruház új ajándékjátékai. Kikapcsolva az áruházakat csak a Kívánságlista szekció megnyitásakor olvassa be a Ludex." },
+      freeGames: { label: "Ajándékjátékok", detail: "Az Epic, a Steam, a GOG és a többi nagy áruház új ajándékjátékai. Kikapcsolva az áruházakat csak az Ingyenes játékok lap megnyitásakor olvassa be a Ludex." },
     },
   },
 
@@ -232,6 +235,8 @@ export default {
     pricesHelp: "A Steam-árakat naponta egyszer kérdezi le, és szól, ha egy játék akciós vagy ingyenes lesz.",
     keyshops: "Kulcsviszonteladók megjelenítése is",
     keyshopsHelp: "Instant Gaming, Eneba, Kinguin… Nem minden kulcsuk származik a kiadótól. A hivatalos áruházaktól külön jelennek meg.",
+    discover: "Felfedeznivaló játékok ajánlása",
+    discoverHelp: "Ajánló oldal: a Steam a kedvelt műfajaidat kapja meg, a játékaidat soha. Legfeljebb naponta egyszer frissül, és csak akkor, amikor megnyitod az oldalt.",
     ggdeals: {
       on: "A GG.deals be van kapcsolva a kulcsoddal: az árak a kívánságlistád játékai és a keresett játékok alatt jelennek meg.",
       off: "A GG.deals más áruházak árait hasonlítja össze, egy ingyenes, a nevedre szóló kulccsal.",
@@ -374,6 +379,8 @@ export default {
   },
 
   library: {
+    askResume: "Jegyzet a folytatáshoz",
+    askResumeHelp: "Legalább tízperces játék után a Ludex megkérdezi, hol hagytad abba. A játék fölött semmi sem jelenik meg.",
     title: "Könyvtár",
     hidden: "Rejtett játékok",
     hiddenByYou: (n: number) => `${count(n, "játékot")} rejtettél el.`,
@@ -446,7 +453,7 @@ export default {
       updates: { name: "Ludex-frissítések (github.com, bétaverzióknál api.github.com)", sent: "Semmi: beolvassa a legutóbb közzétett verziót, majd letölti a telepítőt." },
       steam: {
         name: "A Steam nyilvános áruháza és API-ja",
-        sent: "A játékok (appid) és modok Steam-számai, a képre váró játékok címei, a kívánságlistában keresett szöveg. A teljesítménylistákhoz csak a játék száma és a nyelv kell.",
+        sent: "A játékok (appid) és modok Steam-számai, a képre váró játékok címei, a kívánságlistában keresett szöveg, valamint a kedvelt műfajaid, ha bekapcsolod az Ajánlót. A teljesítménylistákhoz csak a játék száma és a nyelv kell.",
       },
       store: { name: "A Microsoft Store katalógusa", sent: "A Steamen nem szereplő játékok címei, borító kereséséhez." },
       hltb: { name: "HowLongToBeat", sent: "A játékok címei, a végigjátszási időhöz." },
@@ -464,7 +471,7 @@ export default {
       gridDb: { name: "SteamGridDB (nem kötelező, a saját kulcsoddal)", sent: "A kulcsod (ezen a PC-n titkosítva) és a játék címe vagy a keresett szöveg, amikor megnyitod egy játék „Képek” ablakát." },
       giveaways: { name: "GamerPower (ajándékjátékok a Steamen és az Epicen kívül)", sent: "Semmi: beolvassa az ajándékjátékok nyilvános listáját." },
       ggDeals: { name: "GG.deals (nem kötelező, a saját kulcsoddal)", sent: "A kulcsod (ezen a PC-n titkosítva) és a játékok Steam-számai: naponta egyszer a kívánságlistádon lévőké, valamint azoké, amelyekre az áruházakban rákeresel." },
-      hub: { name: "A Ludex online közössége (nem kötelező, ludex.a-nerow.fr)", sent: "Profil nélkül: csak annak a játéknak a címe, amelynek az útmutatóit kéred. Profillal: becenév, a megosztott számaid, barátjelölések és útmutatók." },
+      hub: { name: "A Ludex online közössége (nem kötelező, ludex.a-nerow.fr)", sent: "Profil nélkül: csak annak a játéknak a címe, amelynek az útmutatóit vagy az értékeléseit kéred. Profillal: becenév, a megosztott számaid, barátjelölések, útmutatók, a közzétett értékelések és azoknak a játékoknak a címe, amelyeknek az adatlapját megnyitod." },
       images: { name: "A Steam, a Microsoft Store és az Epic képei", sent: "Minden megjelenített kép címe, semmi más." },
       accounts: {
         name: "GOG- és Epic Games-fiók, Steam Web API-kulcs (nem kötelező, alapból kikapcsolva)",

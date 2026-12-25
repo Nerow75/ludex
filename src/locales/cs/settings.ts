@@ -58,8 +58,11 @@ export default {
       sheet: "Otevřít nebo zavřít její detaily",
       actions: "Otevřít nabídku hry",
       favorite: "Přidat do oblíbených nebo odebrat",
+      pick: "Vybrat více her",
+      pickAll: "Vybrat všechny zobrazené hry",
       search: "Hledat hru",
       section: "Přejít na sekci v postranním panelu",
+      trail: "Vrátit se na předchozí obrazovku, nebo jít zase vpřed",
       sidebar: "Sbalit nebo rozbalit postranní panel",
       text: "Zvětšit, zmenšit nebo obnovit text",
       add: "Přidat hry",
@@ -222,7 +225,7 @@ export default {
       update: { label: "Nová verze Ludexu", detail: "Aktualizace Ludexu je připravená k instalaci." },
       savesError: { label: "Záloha pozic se nezdařila", detail: "Automatická záloha po relaci se nepovedla." },
       sale: { label: "Sleva ze seznamu přání", detail: "Hra z vašeho seznamu přání je ve slevě, ceny se kontrolují jednou denně." },
-      freeGames: { label: "Hry zdarma", detail: "Nové hry, které rozdává Epic, Steam, GOG a další velké obchody. Když je volba vypnutá, obchody se čtou jen při otevření sekce Seznam přání." },
+      freeGames: { label: "Hry zdarma", detail: "Nové hry, které rozdává Epic, Steam, GOG a další velké obchody. Když je volba vypnutá, obchody se čtou jen při otevření karty Hry zdarma." },
     },
   },
 
@@ -235,6 +238,8 @@ export default {
     pricesHelp: "Ceny na Steamu se kontrolují jednou denně. Ludex upozorní, když je hra ve slevě nebo zdarma.",
     keyshops: "Ukazovat i přeprodejce klíčů",
     keyshopsHelp: "Instant Gaming, Eneba, Kinguin… Ne všechny jejich klíče pocházejí od vydavatele. Zobrazují se odděleně od oficiálních obchodů.",
+    discover: "Navrhovat hry k objevení",
+    discoverHelp: "Stránka Objevy: Steam dostane žánry, které máte rádi, nikdy vaše hry. Načítá se nejvýše jednou denně, jen když stránku otevřete.",
     ggdeals: {
       on: "GG.deals je zapnuté s vaším klíčem: ceny se ukazují u každé hry ze seznamu přání a u každé hledané hry.",
       off: "GG.deals porovnává ceny z dalších obchodů, stačí bezplatný klíč na vaše jméno.",
@@ -377,6 +382,8 @@ export default {
   },
 
   library: {
+    askResume: "Navázat tam, kde jste skončili",
+    askResumeHelp: "Po relaci trvající deset minut nebo déle se Ludex zeptá, kde jste přestali. Přes hru se nic nezobrazuje.",
     title: "Knihovna",
     hidden: "Skryté hry",
     hiddenByYou: (n: number) => `Skryli jste ${count(n, "hru", "hry", "her")}.`,
@@ -449,7 +456,7 @@ export default {
       updates: { name: "Aktualizace Ludexu (github.com a pro betaverze api.github.com)", sent: "Nic: přečte se poslední vydaná verze a pak se stáhne instalátor." },
       steam: {
         name: "Veřejný obchod a API Steamu",
-        sent: "Čísla her (appid) a modů na Steamu, názvy her, kterým chybí obrázky, text hledaný v seznamu přání. Seznamy achievementů potřebují jen číslo hry a jazyk.",
+        sent: "Čísla her (appid) a modů na Steamu, názvy her, kterým chybí obrázky, text hledaný v seznamu přání, žánry, které máte rádi, pokud zapnete Objevy. Seznamy achievementů potřebují jen číslo hry a jazyk.",
       },
       store: { name: "Katalog Microsoft Store", sent: "Názvy her, které nejsou na Steamu, kvůli nalezení obalu." },
       hltb: { name: "HowLongToBeat", sent: "Názvy her, kvůli délce hry." },
@@ -467,7 +474,7 @@ export default {
       gridDb: { name: "SteamGridDB (nepovinné, s vaším klíčem)", sent: "Váš klíč (na tomto PC zašifrovaný) a název hry nebo hledaný text, když u hry otevřete okno „Obrázky“." },
       giveaways: { name: "GamerPower (hry zdarma mimo Steam a Epic)", sent: "Nic: přečte se veřejný seznam her zdarma." },
       ggDeals: { name: "GG.deals (nepovinné, s vaším klíčem)", sent: "Váš klíč (na tomto PC zašifrovaný) a čísla her na Steamu: jednou denně her z vašeho seznamu přání a také her, které hledáte v obchodech." },
-      hub: { name: "Online prostor Ludexu (nepovinné, ludex.a-nerow.fr)", sent: "Bez profilu: jen název hry, jejíž návody si vyžádáte. S profilem: přezdívka, čísla, která sdílíte, žádosti o přátelství a návody." },
+      hub: { name: "Online prostor Ludexu (nepovinné, ludex.a-nerow.fr)", sent: "Bez profilu: jen název hry, jejíž návody nebo recenze si vyžádáte. S profilem: přezdívka, čísla, která sdílíte, žádosti o přátelství, návody, zveřejněné recenze a názvy her, jejichž detaily otevřete." },
       images: { name: "Obrázky ze Steamu, Microsoft Storu a Epicu", sent: "Adresa každého zobrazeného obrázku, nic víc." },
       accounts: {
         name: "Účty GOG a Epic Games, klíč Steam Web API (nepovinné, ve výchozím stavu vypnuté)",

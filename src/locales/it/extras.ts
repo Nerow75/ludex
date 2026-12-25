@@ -19,7 +19,7 @@ export default {
   },
 
   couch: {
-    rows: { resume: "Riprendi", favorites: "Preferiti", recent: "Recenti", all: "Tutti i giochi" },
+    rows: { resume: "Riprendi", time: (time: string) => `Ho ${time}`, evening: "Ho tutta la serata", favorites: "Preferiti", recent: "Recenti", all: "Tutti i giochi" },
     dialog: "Modalità divano",
     quit: "Esci dalla modalità divano",
     quitTitle: "Esci dalla modalità divano (Esc)",
@@ -95,6 +95,12 @@ export default {
       keep: "Mantieni lo stato attuale",
       filter: "Filtro",
       letter: "Lettera",
+      duration: "Tempo",
+      notes: "A che punto sono",
+      saveNote: "Salva la nota",
+      eraseTitle: "Eliminare questa nota?",
+      keepNote: "Mantieni la nota",
+      phrases: ["Subito prima di un boss", "Nel mezzo di una missione", "All'inizio di un livello", "Cercavo la strada", "Miglioravo l'equipaggiamento", "Tutto pronto per il seguito della storia"],
       check: "Spunta",
       uncheck: "Togli la spunta",
       markTodo: "Segna come da fare",
@@ -144,6 +150,7 @@ export default {
   menu: {
     play: "Gioca",
     open: "Apri la scheda",
+    pick: "Seleziona più giochi",
     playVersion: "Gioca alla versione",
     separate: "Separa una versione",
     link: "Raggruppa con un altro gioco…",
@@ -229,6 +236,7 @@ export default {
     emptyTitle: "Ancora nessun gioco seguito",
     emptyText: "Apri la scheda di un gioco e scegli uno stato: Da giocare, In corso, Finito o Abbandonato. Comparirà qui, nella sua colonna",
     title: "Progressi",
+    hintDrag: "Trascina un gioco da una colonna all'altra",
     hintOr: " o ",
     hintChange: " cambia lo stato, ",
     hintRemove: " lo rimuove",

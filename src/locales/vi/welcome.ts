@@ -76,9 +76,9 @@ export default {
     settings: "Mẹo khi mở lần đầu",
     settingsHelp: "Một thẻ nhỏ giải thích từng màn hình trong lần đầu bạn mở. Bật lại thì mọi mẹo sẽ hiện lại từ đầu.",
     points: {
-      home: { title: "Trang chính của bạn", body: "Ludex gợi ý một game cho tối nay, những game nên chơi tiếp và những game vẫn đang chờ bạn." },
+      home: { title: "Trang chủ của bạn", body: "Ludex gợi ý một game cho tối nay, những game nên chơi tiếp và những game vẫn đang chờ bạn." },
       search: { title: "Cứ gõ là ra", body: "Gõ tên game ở bất cứ đâu, rồi nhấn Enter để chơi." },
-      sidebar: { title: "Phần còn lại ở bên trái", body: "Mở “Hoạt động”, “Dấu ấn” hoặc “Công cụ” khi bạn cần." },
+      menu: { title: "Mọi thứ đều ở bên trái", body: "Mỗi mục có các thẻ ở đầu trang. Bộ sưu tập của bạn nằm ngay bên dưới." },
       grid: { title: "Nhấp một lần để xem chi tiết", body: "Rê chuột lên ảnh bìa để chơi ngay, nhấp chuột phải để xem mọi thao tác." },
       filters: { title: "Sắp xếp theo ý bạn", body: "Theo launcher ở bên trái, theo thể loại, tâm trạng hoặc điểm với “Bộ lọc”." },
       add: { title: "Thiếu game nào à?", body: "Nút Thêm nhận thư mục, tệp thực thi hoặc lối tắt." },

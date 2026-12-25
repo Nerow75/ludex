@@ -18,9 +18,6 @@ export default {
     expandHint: "サイドバーを展開 (Ctrl+B)",
     collapseHint: "サイドバーを折りたたむ (Ctrl+B)",
     groups: {
-      activity: "アクティビティ",
-      memories: "思い出",
-      tools: "ツール",
       mine: "コレクション",
       steam: "Steamコレクション",
     },
@@ -30,7 +27,6 @@ export default {
     newCollectionPlaceholder: "コレクション名",
     couch: "TVモード",
     couchHint: "TVモード: テレビ向けの全画面表示 (F11)",
-    report: "問題を報告",
     settings: "設定",
     settingsHint: "設定 (Ctrl+,)",
   },
@@ -58,6 +54,28 @@ export default {
     sessions: (n: number) => `セッション${num(n)}回`,
     lastAchievement: "最新の実績",
     openDetails: (title: string) => `${title}の詳細を開く`,
+  },
+
+  freeTime: {
+    title: "空き時間は",
+    choose: "空き時間",
+    evening: "今夜たっぷり",
+    more: "ほかの候補",
+    none: "この時間に合うゲームはまだありません。プレイを重ねると、Ludexが普段のプレイの長さを学習します。",
+    fit: {
+      finish: (time: string) => `ストーリーは残り約${time}`,
+      whole: (time: string) => `約${time}でストーリーを最後まで`,
+      usual: (time: string) => `普段のプレイは約${time}`,
+      quick: "短時間で遊べる",
+      go: (time: string) => `プレイ中、ストーリー残り${time}`,
+      start: (time: string) => `じっくり始められる、ストーリー${time}`,
+    },
+    finish: {
+      day: (date: string) => `${date}ごろにストーリークリア`,
+      month: (month: string) => `${month}ごろにストーリークリア`,
+      next: "次のプレイでストーリークリア",
+    },
+    pace: (time: string, parts: number | null) => `今のペース: 週に${time}${parts && parts > 1 ? `、あと${num(parts)}回` : ""}`,
   },
 
   explore: {
@@ -135,6 +153,37 @@ export default {
     uninstall: "アンインストール…",
   },
 
+  discover: {
+    askTitle: "好みに合わせて選んだゲーム",
+    askBody: "好みのジャンルで評価の高いゲームをLudexがSteamに問い合わせ、このPC上で選別します。同意するまで何も送信されません。",
+    sent: "Steamに伝わる内容",
+    askNote: "所有しているゲーム、プレイ時間、アカウントは伝わりません。通常の接続と同様に、IPアドレスはSteamに伝わります。いつでも停止できます。",
+    allow: "おすすめを探す",
+    loading: "Steamでおすすめを探しています…",
+    unknownTitle: "まだ好みがわかりません",
+    unknownBody: "ゲームをプレイしたり、評価やお気に入り登録をしたりすると、好きなゲームをもとにおすすめを表示します。",
+    noneTitle: "今のところ、新しいおすすめはありません",
+    noneBody: "見つかったゲームは、すでに所有しているか、「興味なし」にしたものです。リストは1日1回更新されます。",
+    partial: "Steamからすべての情報を取得できなかったため、リストは不完全です。",
+    retry: "再試行",
+    hero: "今日のおすすめ",
+    because: (title: string) => `「${title}」が好きなあなたに`,
+    taste: "好みにぴったり",
+    reviews: (percent: number, count: string) => `レビュー${count}件中${percent}%が好評`,
+    free: "無料",
+    wish: "ウィッシュリストに追加",
+    skip: "興味なし",
+    skipLabel: (title: string) => `${title}: 興味なし`,
+    skipped: (title: string) => `${title}は今後おすすめに表示されません`,
+    openLabel: (text: string) => `${text}。Steamで見る`,
+    filter: "おすすめを絞り込む",
+    filters: { all: "すべて", sale: "セール中", cheap: "10ユーロ未満", free: "無料", recent: "1年以内に発売" },
+    more: (n: number) => `さらに${num(n)}本を表示`,
+    source: "価格とレビューはSteamストアの情報です。",
+    showSkipped: (n: number) => `「興味なし」にした${games(n)}を再表示`,
+    stop: "Steamへの問い合わせをやめる",
+  },
+
   wishlist: {
     title: "ウィッシュリスト",
     owned: "所有済み",
@@ -207,8 +256,13 @@ export default {
     checked: (when: string) => `リストの確認: ${when}`,
     toastOne: (title: string) => `Epicで無料: ${title}`,
     toastMany: (n: number) => `Epicの無料ゲーム${num(n)}本`,
-    toastDetail: "「ウィッシュリスト」から入手できます。",
+    toastDetail: "「発見」の「無料ゲーム」から入手できます。",
     ownedLabel: "所有済み",
+  },
+
+  offers: {
+    emptyTitle: "現在、無料ゲームはありません",
+    emptyBody: "Epicなどのストアで無料ゲームが出ると、すぐここに表示されます。この機能は「設定」でオン、オフを切り替えられます。",
   },
 
   giveaways: {

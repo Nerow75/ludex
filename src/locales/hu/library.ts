@@ -17,9 +17,6 @@ export default {
     expandHint: "Oldalsáv kibontása (Ctrl+B)",
     collapseHint: "Oldalsáv összecsukása (Ctrl+B)",
     groups: {
-      activity: "Tevékenység",
-      memories: "Emlékek",
-      tools: "Eszközök",
       mine: "Gyűjteményeim",
       steam: "Steam-gyűjtemények",
     },
@@ -29,7 +26,6 @@ export default {
     newCollectionPlaceholder: "Gyűjtemény neve",
     couch: "Kanapémód",
     couchHint: "Kanapémód tévéhez (F11)",
-    report: "Hiba bejelentése",
     settings: "Beállítások",
     settingsHint: "Beállítások (Ctrl+,)",
   },
@@ -57,6 +53,28 @@ export default {
     sessions: (n: number) => `${num(n)} alkalom`,
     lastAchievement: "Legutóbbi teljesítmény",
     openDetails: (title: string) => `${title} adatlapjának megnyitása`,
+  },
+
+  freeTime: {
+    title: "Ennyi időm van",
+    choose: "Szabadidő",
+    evening: "Egész este",
+    more: "Más ötletek",
+    none: "Erre az időre nincs mit ajánlani. A Ludex játék közben tanulja meg, mennyi ideig szoktál játszani.",
+    fit: {
+      finish: (time: string) => `Nagyjából ${time} van hátra a történetből`,
+      whole: (time: string) => `A teljes történet nagyjából ${time}`,
+      usual: (time: string) => `Egy alkalom nálad nagyjából ${time}`,
+      quick: "Rövid menetekben is játszható",
+      go: (time: string) => `Folyamatban, még ${time} a történetből`,
+      start: (time: string) => `Van idő rendesen belekezdeni, a történet ${time}`,
+    },
+    finish: {
+      day: (date: string) => `A történet várható vége: ${date}`,
+      month: (month: string) => `A történet várható vége: ${month}`,
+      next: "A következő alkalommal végigérsz a történeten",
+    },
+    pace: (time: string, parts: number | null) => `A te tempódban: heti ${time}${parts && parts > 1 ? `, még ${num(parts)} alkalom` : ""}`,
   },
 
   explore: {
@@ -134,6 +152,37 @@ export default {
     uninstall: "Eltávolítás…",
   },
 
+  discover: {
+    askTitle: "Az ízlésedhez válogatott játékok",
+    askBody: "A Ludex lekéri a Steamtől a jól értékelt játékokat a kedvelt műfajaidban, majd ezen a PC-n rangsorolja őket. Amíg bele nem egyezel, semmi sem kerül elküldésre.",
+    sent: "Amit a Steam látni fog",
+    askNote: "A játékaidat, a játékidődet és a fiókodat nem kapja meg. Mint minden kapcsolatnál, a Steam az IP-címedet is látja. Bármikor leállíthatod.",
+    allow: "Ötletek keresése",
+    loading: "Ötletek keresése a Steamen…",
+    unknownTitle: "A Ludex még nem ismeri az ízlésedet",
+    unknownBody: "Játssz, értékelj játékokat, vagy jelölj meg néhányat kedvencként: az ötletek azokból születnek, amelyek tetszenek neked.",
+    noneTitle: "Most nincs több ötlet",
+    noneBody: "A talált játékok már megvannak neked, vagy elvetetted őket. A lista naponta egyszer frissül.",
+    partial: "A Steam nem adott vissza mindent: a lista hiányos.",
+    retry: "Újra",
+    hero: "A nap ötlete",
+    because: (title: string) => `Mert tetszik neked: ${title}`,
+    taste: "Neked való",
+    reviews: (percent: number, count: string) => `${percent}% pozitív, ${count} értékelés alapján`,
+    free: "Ingyenes",
+    wish: "Kívánságlistára",
+    skip: "Nem érdekel",
+    skipLabel: (title: string) => `${title}: nem érdekel`,
+    skipped: (title: string) => `A Ludex többé nem ajánlja: ${title}`,
+    openLabel: (text: string) => `${text}. Megnézem a Steamen`,
+    filter: "Ötletek szűrése",
+    filters: { all: "Mind", sale: "Akciós", cheap: "10 € alatt", free: "Ingyenes", recent: "Egy éven belüli" },
+    more: (n: number) => `További ${num(n)} megjelenítése`,
+    source: "Az árak és az értékelések a Steam áruházból származnak.",
+    showSkipped: (n: number) => (n === 1 ? "Az elvetett játék megjelenítése" : `${num(n)} elvetett játék megjelenítése`),
+    stop: "Ne kérdezze többé a Steamet",
+  },
+
   wishlist: {
     title: "Kívánságlista",
     owned: "Már a tiéd",
@@ -206,8 +255,13 @@ export default {
     checked: (when: string) => `Lista lekérdezve ${when}.`,
     toastOne: (title: string) => `Ingyenes az Epicen: ${title}`,
     toastMany: (n: number) => `${num(n)} ingyenes játék az Epicen`,
-    toastDetail: "A Kívánságlista szekcióból igényelheted őket.",
+    toastDetail: "Az Ajánló „Ingyenes játékok” lapján igényelheted őket.",
     ownedLabel: "már a tiéd",
+  },
+
+  offers: {
+    emptyTitle: "Most nincs ingyenes játék",
+    emptyBody: "Az Epic és mások ingyenes játékai itt jelennek meg, amint lesz ilyen. Ezt a Beállításokban ki- és visszakapcsolhatod.",
   },
 
   giveaways: {

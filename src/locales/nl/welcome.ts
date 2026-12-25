@@ -74,7 +74,7 @@ export default {
     points: {
       home: { title: "Je startpagina", body: "Ludex stelt een game voor vanavond voor, games om weer op te pakken en games die nog liggen te wachten." },
       search: { title: "Gewoon typen", body: "Typ waar je ook bent de naam van een game en druk op Enter om te spelen." },
-      sidebar: { title: "De rest staat links", body: "Open “Activiteit”, “Hoogtepunten” of “Extra” wanneer je ze nodig hebt." },
+      menu: { title: "Alles staat links", body: "Elk onderdeel heeft tabbladen boven aan de pagina. Je collecties staan er direct onder." },
       grid: { title: "Eén klik opent de details", body: "Wijs een cover aan om meteen te spelen, klik met rechts voor alle acties." },
       filters: { title: "Sorteer op jouw manier", body: "Links op launcher, en op genre, sfeer of cijfer met “Filters”." },
       add: { title: "Mis je een game?", body: "Met de knop Toevoegen kies je een map, een uitvoerbaar bestand of een snelkoppeling." },

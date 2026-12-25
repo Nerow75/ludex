@@ -132,7 +132,7 @@ export const LIKE_FORMS = [
 ];
 
 const elided = /^(?:d|l|j|s|n|m|t|qu)['’](?=.)/;
-export const wordOf = (raw: string): string => raw.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replace(elided, "").replace(/['’`´]/g, "");
+export const wordOf = (raw: string): string => raw.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replace(/ı/g, "i").replace(elided, "").replace(/['’`´]/g, "");
 
 export interface Token {
   word: string;
@@ -154,6 +154,22 @@ export function tokenize(text: string): Token[] {
 }
 
 export const phraseKey = (text: string): string => tokenize(text).map((x) => x.stem).join(" ");
+
+export interface LikeForms {
+  before: ReadonlySet<string>;
+  after: ReadonlySet<string>;
+}
+
+export function likeForms(): LikeForms {
+  const before = new Set<string>();
+  const after = new Set<string>();
+  for (const text of [t.common.understood.tryLike("0"), t.common.understood.like("0")]) {
+    const [head, tail] = text.split("0").map(phraseKey);
+    if (head) before.add(head);
+    else if (tail) after.add(tail);
+  }
+  return { before, after };
+}
 
 export type Lexicon = ReadonlyMap<string, Meaning>;
 

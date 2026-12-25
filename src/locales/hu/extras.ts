@@ -18,7 +18,7 @@ export default {
   },
 
   couch: {
-    rows: { resume: "Játssz tovább", favorites: "Kedvencek", recent: "Legutóbbi", all: "Minden játék" },
+    rows: { resume: "Játssz tovább", time: (time: string) => `Ennyi időm van: ${time}`, evening: "Egész este ráérek", favorites: "Kedvencek", recent: "Legutóbbi", all: "Minden játék" },
     dialog: "Kanapémód",
     quit: "Kilépés a kanapémódból",
     quitTitle: "Kilépés a kanapémódból (Esc)",
@@ -94,6 +94,12 @@ export default {
       keep: "Jelenlegi állapot megtartása",
       filter: "Szűrő",
       letter: "Betű",
+      duration: "Idő",
+      notes: "Hol tartok",
+      saveNote: "Jegyzet mentése",
+      eraseTitle: "Törlöd ezt a jegyzetet?",
+      keepNote: "Jegyzet megtartása",
+      phrases: ["Közvetlenül egy főellenség előtt", "Egy küldetés közepén", "Egy pálya elején", "Az utat keresem", "A felszerelésemet fejlesztem", "Jöhet a történet folytatása"],
       check: "Kipipálás",
       uncheck: "Pipa törlése",
       markTodo: "Teendőnek jelölés",
@@ -143,6 +149,7 @@ export default {
   menu: {
     play: "Játék",
     open: "Adatlap megnyitása",
+    pick: "Több játék kijelölése",
     playVersion: "Verzió indítása",
     separate: "Verzió különválasztása",
     link: "Csoportosítás másik játékkal…",
@@ -225,6 +232,7 @@ export default {
     emptyTitle: "Még nincs követett játék",
     emptyText: "Nyisd meg egy játék adatlapját, és válassz állapotot: Várólistán, Folyamatban, Befejezve vagy Félbehagyva. A játék itt, a megfelelő oszlopban jelenik meg",
     title: "Haladás",
+    hintDrag: "Húzz át egy játékot egyik oszlopból a másikba",
     hintOr: " vagy ",
     hintChange: " módosítja az állapotot, ",
     hintRemove: " törli",

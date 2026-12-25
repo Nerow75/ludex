@@ -18,9 +18,6 @@ export default {
     expandHint: "Kenar çubuğunu genişlet (Ctrl+B)",
     collapseHint: "Kenar çubuğunu daralt (Ctrl+B)",
     groups: {
-      activity: "Etkinlik",
-      memories: "Öne çıkanlar",
-      tools: "Araçlar",
       mine: "Koleksiyonlarım",
       steam: "Steam koleksiyonları",
     },
@@ -30,7 +27,6 @@ export default {
     newCollectionPlaceholder: "Koleksiyon adı",
     couch: "Koltuk modu",
     couchHint: "Koltuk modu, televizyon için (F11)",
-    report: "Sorun bildir",
     settings: "Ayarlar",
     settingsHint: "Ayarlar (Ctrl+,)",
   },
@@ -60,8 +56,30 @@ export default {
     openDetails: (title: string) => `${title} ayrıntılarını aç`,
   },
 
+  freeTime: {
+    title: "Vaktim",
+    choose: "Boş vakit",
+    evening: "Tüm akşam",
+    more: "Başka öneriler",
+    none: "Bu süre için önerilecek oyun yok. Siz oynadıkça Ludex oturumlarınızın ne kadar sürdüğünü öğrenir.",
+    fit: {
+      finish: (time: string) => `Hikâyenin bitmesine yaklaşık ${time} kaldı`,
+      whole: (time: string) => `Tüm hikâye yaklaşık ${time}`,
+      usual: (time: string) => `Oturumlarınız yaklaşık ${time} sürüyor`,
+      quick: "Kısa kısa oynanır",
+      go: (time: string) => `Oynanıyor, hikâyenin bitmesine ${time} var`,
+      start: (time: string) => `Başlamak için iyi bir vakit, hikâye ${time}`,
+    },
+    finish: {
+      day: (date: string) => `Hikâye ${date} civarında biter`,
+      month: (month: string) => `Hikâye ${month} civarında biter`,
+      next: "Hikâye bir sonraki oturumda biter",
+    },
+    pace: (time: string, parts: number | null) => `Bu tempoyla: haftada ${time}${parts && parts > 1 ? `, ${num(parts)} oturum daha` : ""}`,
+  },
+
   explore: {
-    title: "Keşfet",
+    title: "Göz at",
     hint: {
       chill: "Rahat, baskısız",
       intense: "Aksiyon ve gerilim",
@@ -69,7 +87,7 @@ export default {
       friends: "Eşli ve bölünmüş ekran",
     },
     card: (title: string, count: number) => `${title}, ${games(count)}`,
-    emptyTitle: "Henüz keşfedilecek bir şey yok",
+    emptyTitle: "Henüz göz atılacak bir şey yok",
     emptyBody:
       "Ruh hâlleri ve türler, Steam oyunları ile Ludex'in Steam mağazasında bulduğu oyunlar için bu mağazadan alınır. İnternet bağlantısı varsa taramadan birkaç saniye sonra görünürler",
     byMood: "Ruh hâline göre",
@@ -133,6 +151,37 @@ export default {
     uninstallHint: "Oyunun bilgisayarda bıraktıkları ve oyunu kaldırma yolu",
     close: "Kapat",
     uninstall: "Kaldır…",
+  },
+
+  discover: {
+    askTitle: "Zevkinize göre seçilmiş oyunlar",
+    askBody: "Ludex, Steam'den sevdiğiniz türlerdeki iyi puanlı oyunları ister, sonra bunları bu bilgisayarda sıralar. Siz onay vermeden hiçbir şey gönderilmez.",
+    sent: "Steam'in göreceği",
+    askNote: "Oyunlarınız, oynama süreniz veya hesabınız gönderilmez. Her bağlantıda olduğu gibi Steam IP adresinizi de görür. İstediğiniz zaman durdurabilirsiniz.",
+    allow: "Öneri bul",
+    loading: "Steam'de öneriler aranıyor…",
+    unknownTitle: "Ludex zevkinizi henüz bilmiyor",
+    unknownBody: "Oynayın, oyunlara puan verin veya bazılarını favorilere ekleyin: öneriler sevdiklerinizden yola çıkar.",
+    noneTitle: "Şimdilik başka öneri yok",
+    noneBody: "Bulunan oyunlar ya sizde zaten var ya da onları elediniz. Liste günde bir kez yeniden okunur.",
+    partial: "Steam her şeyi göndermedi: liste eksik.",
+    retry: "Yeniden dene",
+    hero: "Günün önerisi",
+    because: (title: string) => `${title} oyununu sevdiğiniz için`,
+    taste: "Tam size göre",
+    reviews: (percent: number, count: string) => `${count} incelemenin %${percent} kadarı olumlu`,
+    free: "Ücretsiz",
+    wish: "İstek listesine ekle",
+    skip: "Bana göre değil",
+    skipLabel: (title: string) => `${title}: bana göre değil`,
+    skipped: (title: string) => `${title} bir daha önerilmeyecek`,
+    openLabel: (text: string) => `${text}. Steam'de gör`,
+    filter: "Önerileri filtrele",
+    filters: { all: "Tümü", sale: "İndirimde", cheap: "10 € altı", free: "Ücretsiz", recent: "Son bir yılda çıkan" },
+    more: (n: number) => `${num(n)} oyun daha göster`,
+    source: "Fiyatlar ve incelemeler Steam mağazasından.",
+    showSkipped: (n: number) => (n === 1 ? "Elediğiniz oyunu göster" : `Elediğiniz ${num(n)} oyunu göster`),
+    stop: "Steam'e sormayı bırak",
   },
 
   wishlist: {
@@ -207,8 +256,13 @@ export default {
     checked: (when: string) => `Liste kontrolü: ${when}.`,
     toastOne: (title: string) => `Epic'te ücretsiz: ${title}`,
     toastMany: (n: number) => `Epic'te ${num(n)} ücretsiz oyun`,
-    toastDetail: "İstek listesi bölümünden alabilirsiniz.",
+    toastDetail: "Keşfet, Ücretsiz oyunlar sekmesinden alabilirsiniz.",
     ownedLabel: "zaten sizde var",
+  },
+
+  offers: {
+    emptyTitle: "Şu anda ücretsiz oyun yok",
+    emptyBody: "Epic'in ve diğer mağazaların ücretsiz oyunları çıkar çıkmaz burada görünür. Bunu Ayarlar'dan kapatabilir veya yeniden açabilirsiniz.",
   },
 
   giveaways: {

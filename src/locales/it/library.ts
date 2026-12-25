@@ -19,9 +19,6 @@ export default {
     expandHint: "Espandi la barra laterale (Ctrl+B)",
     collapseHint: "Riduci la barra laterale (Ctrl+B)",
     groups: {
-      activity: "Attività",
-      memories: "Ricordi",
-      tools: "Strumenti",
       mine: "Le mie collezioni",
       steam: "Collezioni di Steam",
     },
@@ -31,7 +28,6 @@ export default {
     newCollectionPlaceholder: "Nome della collezione",
     couch: "Modalità divano",
     couchHint: "Modalità divano, per la TV (F11)",
-    report: "Segnala un problema",
     settings: "Impostazioni",
     settingsHint: "Impostazioni (Ctrl+,)",
   },
@@ -59,6 +55,28 @@ export default {
     sessions: (n: number) => `${num(n)} ${pl(n, { one: "sessione", other: "sessioni" })}`,
     lastAchievement: "Ultimo achievement",
     openDetails: (title: string) => `Apri la scheda di ${title}`,
+  },
+
+  freeTime: {
+    title: "Ho",
+    choose: "Tempo libero",
+    evening: "Tutta la serata",
+    more: "Altre idee",
+    none: "Niente da proporre per questa durata. Ludex impara quanto durano le tue sessioni man mano che giochi.",
+    fit: {
+      finish: (time: string) => `Ancora circa ${time} di storia`,
+      whole: (time: string) => `Tutta la storia in circa ${time}`,
+      usual: (time: string) => `Le tue sessioni durano circa ${time}`,
+      quick: "Si gioca in partite brevi",
+      go: (time: string) => `In corso, ancora ${time} di storia`,
+      start: (time: string) => `Il tempo di iniziare bene, ${time} di storia`,
+    },
+    finish: {
+      day: (date: string) => `Storia finita verso ${/^(8|11)\b/.test(date) ? "l'" : "il "}${date}`,
+      month: (month: string) => `Storia finita verso ${month}`,
+      next: "Storia finita alla prossima sessione",
+    },
+    pace: (time: string, parts: number | null) => `Al tuo ritmo: ${time} a settimana${parts && parts > 1 ? `, ancora ${num(parts)} sessioni` : ""}`,
   },
 
   explore: {
@@ -136,6 +154,37 @@ export default {
     uninstall: "Disinstalla…",
   },
 
+  discover: {
+    askTitle: "Giochi scelti in base ai tuoi gusti",
+    askBody: "Ludex chiede a Steam i suoi giochi con buone recensioni nei generi che ti piacciono, poi li ordina su questo PC. Non viene inviato nulla senza il tuo consenso.",
+    sent: "Cosa vedrà Steam",
+    askNote: "Non i tuoi giochi, né il tuo tempo di gioco, né il tuo account. Steam vede anche il tuo indirizzo IP, come per qualsiasi connessione. Puoi smettere quando vuoi.",
+    allow: "Cerca idee",
+    loading: "Ricerca di idee su Steam…",
+    unknownTitle: "Ludex non conosce ancora i tuoi gusti",
+    unknownBody: "Gioca, valuta dei giochi o aggiungine ai preferiti: le idee nasceranno da quelli che ti piacciono.",
+    noneTitle: "Nessun'altra idea per ora",
+    noneBody: "Hai già i giochi trovati, oppure li hai scartati. L'elenco viene riletto una volta al giorno.",
+    partial: "Steam non ha fornito tutto: l'elenco è incompleto.",
+    retry: "Riprova",
+    hero: "L'idea del giorno",
+    because: (title: string) => `Perché ti piace ${title}`,
+    taste: "Secondo i tuoi gusti",
+    reviews: (percent: number, count: string) => `${percent}% positive su ${count} recensioni`,
+    free: "Gratis",
+    wish: "Aggiungi alla lista dei desideri",
+    skip: "Non fa per me",
+    skipLabel: (title: string) => `${title}: non fa per me`,
+    skipped: (title: string) => `${title} non verrà più proposto`,
+    openLabel: (text: string) => `${text}. Vedi su Steam`,
+    filter: "Filtra le idee",
+    filters: { all: "Tutti", sale: "In sconto", cheap: "Meno di 10 €", free: "Gratis", recent: "Usciti nell'ultimo anno" },
+    more: (n: number) => (n === 1 ? "Mostra un altro gioco" : `Mostra altri ${num(n)} giochi`),
+    source: "Prezzi e recensioni dal negozio di Steam.",
+    showSkipped: (n: number) => (n === 1 ? "Mostra di nuovo il gioco scartato" : `Mostra di nuovo i ${num(n)} giochi scartati`),
+    stop: "Non chiedere più a Steam",
+  },
+
   wishlist: {
     title: "Lista dei desideri",
     owned: "Già tuo",
@@ -208,8 +257,13 @@ export default {
     checked: (when: string) => `Elenco controllato ${when}.`,
     toastOne: (title: string) => `Gratis su Epic: ${title}`,
     toastMany: (n: number) => `${num(n)} giochi gratuiti su Epic`,
-    toastDetail: "Da riscattare nella sezione Lista dei desideri.",
+    toastDetail: "Da riscattare in Scopri, Giochi gratis.",
     ownedLabel: "già tuo",
+  },
+
+  offers: {
+    emptyTitle: "Nessun gioco gratis in questo momento",
+    emptyBody: "I giochi gratis di Epic e di altri negozi compaiono qui appena ce ne sono. Puoi disattivare o riattivare questa funzione nelle Impostazioni.",
   },
 
   giveaways: {

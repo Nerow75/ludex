@@ -18,9 +18,6 @@ export default {
     expandHint: "Desplegar la barra lateral (Ctrl+B)",
     collapseHint: "Contraer la barra lateral (Ctrl+B)",
     groups: {
-      activity: "Actividad",
-      memories: "Recuerdos",
-      tools: "Herramientas",
       mine: "Mis colecciones",
       steam: "Colecciones de Steam",
     },
@@ -30,7 +27,6 @@ export default {
     newCollectionPlaceholder: "Nombre de la colección",
     couch: "Modo sofá",
     couchHint: "Modo sofá, para la tele (F11)",
-    report: "Informar de un problema",
     settings: "Ajustes",
     settingsHint: "Ajustes (Ctrl+,)",
   },
@@ -58,6 +54,28 @@ export default {
     sessions: (n: number) => `${num(n)} ${pl(n, { one: "sesión", other: "sesiones" })}`,
     lastAchievement: "Último logro",
     openDetails: (title: string) => `Abrir la ficha de ${title}`,
+  },
+
+  freeTime: {
+    title: "Tengo",
+    choose: "Tiempo libre",
+    evening: "Toda la tarde",
+    more: "Otras ideas",
+    none: "Nada que proponer para ese tiempo. Ludex aprende cuánto duran tus sesiones a medida que juegas.",
+    fit: {
+      finish: (time: string) => `Cerca de ${time} de historia por jugar`,
+      whole: (time: string) => `Toda la historia en cerca de ${time}`,
+      usual: (time: string) => `Tus sesiones duran cerca de ${time}`,
+      quick: "Se juega en partidas cortas",
+      go: (time: string) => `En curso, ${time} de historia por jugar`,
+      start: (time: string) => `Da tiempo a empezarlo bien, ${time} de historia`,
+    },
+    finish: {
+      day: (date: string) => `Fin de la historia hacia el ${date}`,
+      month: (month: string) => `Fin de la historia hacia ${month}`,
+      next: "Fin de la historia en la próxima sesión",
+    },
+    pace: (time: string, parts: number | null) => `A tu ritmo: ${time} por semana${parts && parts > 1 ? `, ${num(parts)} sesiones más` : ""}`,
   },
 
   explore: {
@@ -135,6 +153,37 @@ export default {
     uninstall: "Desinstalar…",
   },
 
+  discover: {
+    askTitle: "Juegos elegidos según tus gustos",
+    askBody: "Ludex pide a Steam sus juegos bien valorados de los géneros que te gustan y luego los ordena en este PC. No se envía nada hasta que aceptes.",
+    sent: "Lo que verá Steam",
+    askNote: "Ni tus juegos, ni tu tiempo de juego, ni tu cuenta. Steam también ve tu dirección IP, como en cualquier conexión. Puedes dejarlo cuando quieras.",
+    allow: "Buscar ideas",
+    loading: "Buscando ideas en Steam…",
+    unknownTitle: "Ludex aún no conoce tus gustos",
+    unknownBody: "Juega, puntúa juegos o añade alguno a favoritos: las ideas saldrán de los que te gustan.",
+    noneTitle: "No hay más ideas por ahora",
+    noneBody: "Ya tienes los juegos encontrados, o los has descartado. La lista se vuelve a leer una vez al día.",
+    partial: "Steam no lo ha devuelto todo: la lista está incompleta.",
+    retry: "Reintentar",
+    hero: "La idea del día",
+    because: (title: string) => `Porque te gusta ${title}`,
+    taste: "A tu gusto",
+    reviews: (percent: number, count: string) => `${percent} % positivas de ${count} reseñas`,
+    free: "Gratis",
+    wish: "Añadir a deseados",
+    skip: "No es para mí",
+    skipLabel: (title: string) => `${title}: no es para mí`,
+    skipped: (title: string) => `${title} no se volverá a proponer`,
+    openLabel: (text: string) => `${text}. Ver en Steam`,
+    filter: "Filtrar las ideas",
+    filters: { all: "Todas", sale: "De oferta", cheap: "Menos de 10 €", free: "Gratis", recent: "Del último año" },
+    more: (n: number) => `Ver ${num(n)} más`,
+    source: "Precios y reseñas de la tienda de Steam.",
+    showSkipped: (n: number) => `Volver a mostrar ${pl(n, { one: "el juego descartado", other: `los ${num(n)} juegos descartados` })}`,
+    stop: "Dejar de preguntar a Steam",
+  },
+
   wishlist: {
     title: "Lista de deseados",
     owned: "Ya es tuyo",
@@ -207,8 +256,13 @@ export default {
     checked: (when: string) => `Lista consultada ${when}.`,
     toastOne: (title: string) => `Gratis en Epic: ${title}`,
     toastMany: (n: number) => `${num(n)} ${pl(n, { one: "juego", other: "juegos" })} gratis en Epic`,
-    toastDetail: "Consíguelos desde la sección Lista de deseados.",
+    toastDetail: "Consíguelos en Descubrir, Juegos gratis.",
     ownedLabel: "ya es tuyo",
+  },
+
+  offers: {
+    emptyTitle: "Ningún juego gratis ahora mismo",
+    emptyBody: "Los juegos gratis de Epic y de otros sitios aparecen aquí en cuanto los hay. Puedes desactivarlo o volver a activarlo en Ajustes.",
   },
 
   giveaways: {

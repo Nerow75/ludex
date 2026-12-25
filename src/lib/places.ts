@@ -58,11 +58,13 @@ export function allPlaces(sections: readonly Section[]): Place[] {
 
 const wordsOf = (text: string) => titleWords(text.replace(/['’]/g, " "));
 
+const DENSE = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u;
+
 const starts = (words: readonly string[], token: string) => words.some((w) => w.startsWith(token));
 
 export function findPlaces(query: string, places: readonly Place[], limit = 3): Place[] {
   const tokens = wordsOf(query);
-  if (!tokens.some((w) => w.length >= 3)) return [];
+  if (!tokens.some((w) => w.length >= (DENSE.test(w) ? 2 : 3))) return [];
   const ranked = places.flatMap((place, order) => {
     const label = wordsOf(place.label);
     if (tokens.every((w) => starts(label, w))) return [{ place, order, rank: label[0].startsWith(tokens[0]) ? 0 : 1 }];

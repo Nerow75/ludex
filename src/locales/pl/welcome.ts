@@ -78,7 +78,7 @@ export default {
     points: {
       home: { title: "Twój ekran główny", body: "Ludex podpowiada grę na dziś wieczór, te, do których warto wrócić, i te, które wciąż czekają." },
       search: { title: "Po prostu pisz", body: "Wpisz nazwę gry w dowolnym miejscu i naciśnij Enter, żeby zagrać." },
-      sidebar: { title: "Reszta jest po lewej", body: "Otwórz „Aktywność”, „Wspomnienia” lub „Narzędzia”, gdy ich potrzebujesz." },
+      menu: { title: "Wszystko jest po lewej", body: "Każda pozycja ma swoje karty u góry strony. Twoje kolekcje są tuż pod spodem." },
       grid: { title: "Jedno kliknięcie otwiera szczegóły", body: "Najedź na okładkę, żeby od razu zagrać, a prawy przycisk pokaże wszystkie akcje." },
       filters: { title: "Układaj po swojemu", body: "Według launchera po lewej, a według gatunku, klimatu lub oceny przez „Filtry”." },
       add: { title: "Brakuje jakiejś gry?", body: "Przycisk „Dodaj” przyjmuje folder, plik wykonywalny lub skrót." },

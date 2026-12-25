@@ -54,8 +54,11 @@ export default {
       sheet: "상세 정보 열기 또는 닫기",
       actions: "게임 메뉴 열기",
       favorite: "즐겨찾기에 추가 또는 제거",
+      pick: "여러 게임 선택",
+      pickAll: "표시된 게임 모두 선택",
       search: "게임 검색",
       section: "사이드바 섹션으로 이동",
+      trail: "이전 화면으로 돌아가기 또는 다시 앞으로",
       sidebar: "사이드바 접기 또는 펼치기",
       text: "텍스트 확대, 축소 또는 원래 크기로",
       add: "게임 추가",
@@ -218,7 +221,7 @@ export default {
       update: { label: "Ludex 새 버전", detail: "Ludex 업데이트를 설치할 수 있을 때." },
       savesError: { label: "세이브 백업 실패", detail: "세션 후 자동 백업에 실패했을 때." },
       sale: { label: "찜 목록 할인", detail: "찜 목록에 있는 게임이 할인을 시작했을 때. 가격은 하루에 한 번 확인합니다." },
-      freeGames: { label: "무료 배포 게임", detail: "Epic, Steam, GOG 등 주요 스토어에서 새로 무료 배포하는 게임. 끄면 ‘찜 목록’ 섹션을 열 때만 스토어를 읽습니다." },
+      freeGames: { label: "무료 배포 게임", detail: "Epic, Steam, GOG 등 주요 스토어에서 새로 무료 배포하는 게임. 끄면 ‘무료 게임’ 탭을 열 때만 스토어를 읽습니다." },
     },
   },
 
@@ -231,6 +234,8 @@ export default {
     pricesHelp: "Steam 가격을 하루에 한 번 확인하고, 게임이 할인을 시작하거나 무료가 되면 알려 드립니다.",
     keyshops: "키 리셀러도 표시",
     keyshopsHelp: "Instant Gaming, Eneba, Kinguin 등. 일부 키는 배급사에서 나온 것이 아닙니다. 공식 스토어와 따로 표시합니다.",
+    discover: "새로운 게임 추천",
+    discoverHelp: "‘발견’ 페이지: Steam에 좋아하는 장르를 보내며, 내 게임은 절대 보내지 않습니다. 페이지를 열 때만, 하루에 최대 한 번 읽습니다.",
     ggdeals: {
       on: "내 키로 GG.deals를 사용하는 중입니다. 찜 목록의 게임과 검색한 게임마다 가격이 표시됩니다.",
       off: "GG.deals는 다른 스토어의 가격을 비교해 줍니다. 개인용 무료 키가 필요합니다.",
@@ -373,6 +378,8 @@ export default {
   },
 
   library: {
+    askResume: "이어하기 메모",
+    askResumeHelp: "10분 이상 플레이한 뒤 세션이 끝나면 어디까지 했는지 Ludex가 묻습니다. 게임 화면 위에는 아무것도 표시하지 않습니다.",
     title: "라이브러리",
     hidden: "숨긴 게임",
     hiddenByYou: (n: number) => `직접 숨긴 게임 ${num(n)}개.`,
@@ -445,7 +452,7 @@ export default {
       updates: { name: "Ludex 업데이트(github.com, 베타 버전은 api.github.com)", sent: "보내는 정보 없음: 최신 배포 버전을 확인한 뒤 설치 프로그램을 다운로드합니다." },
       steam: {
         name: "Steam 공개 상점 및 API",
-        sent: "게임(appid)과 모드의 Steam 번호, 이미지가 필요한 게임의 제목, 찜 목록에서 검색한 텍스트. 도전 과제 목록에는 게임 번호와 언어만 필요합니다.",
+        sent: "게임(appid)과 모드의 Steam 번호, 이미지가 필요한 게임의 제목, 찜 목록에서 검색한 텍스트, ‘발견’을 켠 경우 좋아하는 장르. 도전 과제 목록에는 게임 번호와 언어만 필요합니다.",
       },
       store: { name: "Microsoft Store 카탈로그", sent: "커버를 찾기 위한, Steam에 없는 게임의 제목." },
       hltb: { name: "HowLongToBeat", sent: "클리어 시간을 찾기 위한 게임 제목." },
@@ -463,7 +470,7 @@ export default {
       gridDb: { name: "SteamGridDB(선택 사항, 내 키 사용)", sent: "게임의 ‘이미지’ 창을 열 때 내 키(이 PC에 암호화됨)와 게임 제목 또는 검색한 텍스트." },
       giveaways: { name: "GamerPower(Steam 및 Epic 외 무료 배포 게임)", sent: "보내는 정보 없음: 공개된 무료 배포 게임 목록을 읽습니다." },
       ggDeals: { name: "GG.deals(선택 사항, 내 키 사용)", sent: "내 키(이 PC에 암호화됨)와 찜 목록 게임의 Steam 번호(하루에 한 번), 스토어에서 검색한 게임의 Steam 번호." },
-      hub: { name: "Ludex 온라인 공간(선택 사항, ludex.a-nerow.fr)", sent: "프로필이 없는 경우: 가이드를 요청한 게임의 제목만. 프로필이 있는 경우: 닉네임, 공개한 기록, 친구 요청, 가이드." },
+      hub: { name: "Ludex 온라인 공간(선택 사항, ludex.a-nerow.fr)", sent: "프로필이 없는 경우: 가이드나 평가를 요청한 게임의 제목만. 프로필이 있는 경우: 닉네임, 공개한 기록, 친구 요청, 가이드, 게시한 평가, 상세 정보를 연 게임의 제목." },
       images: { name: "Steam, Microsoft Store, Epic 이미지", sent: "표시되는 각 이미지의 주소 외에는 없음." },
       accounts: {
         name: "GOG 및 Epic Games 계정, Steam Web API 키(선택 사항, 기본적으로 꺼짐)",

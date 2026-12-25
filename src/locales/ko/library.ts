@@ -18,9 +18,6 @@ export default {
     expandHint: "사이드바 펼치기(Ctrl+B)",
     collapseHint: "사이드바 접기(Ctrl+B)",
     groups: {
-      activity: "활동",
-      memories: "추억",
-      tools: "도구",
       mine: "내 모음집",
       steam: "Steam 모음집",
     },
@@ -30,7 +27,6 @@ export default {
     newCollectionPlaceholder: "모음집 이름",
     couch: "거실 모드",
     couchHint: "TV용 거실 모드(F11)",
-    report: "문제 신고",
     settings: "설정",
     settingsHint: "설정(Ctrl+,)",
   },
@@ -58,6 +54,28 @@ export default {
     sessions: (n: number) => `세션 ${num(n)}회`,
     lastAchievement: "최근 도전 과제",
     openDetails: (title: string) => `${title} 상세 정보 열기`,
+  },
+
+  freeTime: {
+    title: "여유 시간",
+    choose: "여유 시간 선택",
+    evening: "저녁 내내",
+    more: "다른 추천",
+    none: "이 시간에 맞는 추천 게임이 없습니다. 플레이할수록 Ludex가 평소 세션 길이를 알아 갑니다.",
+    fit: {
+      finish: (time: string) => `스토리 약 ${time} 남음`,
+      whole: (time: string) => `전체 스토리 약 ${time}`,
+      usual: (time: string) => `평소 세션 약 ${time}`,
+      quick: "짧게 즐기기 좋음",
+      go: (time: string) => `플레이 중, 스토리 ${time} 남음`,
+      start: (time: string) => `제대로 시작하기 좋은 시간, 스토리 ${time}`,
+    },
+    finish: {
+      day: (date: string) => `${date}경 스토리 완료 예상`,
+      month: (month: string) => `${month}경 스토리 완료 예상`,
+      next: "다음 세션에 스토리 완료 예상",
+    },
+    pace: (time: string, parts: number | null) => `내 페이스: 일주일에 ${time}${parts && parts > 1 ? `, 앞으로 세션 ${num(parts)}회` : ""}`,
   },
 
   explore: {
@@ -135,6 +153,37 @@ export default {
     uninstall: "제거…",
   },
 
+  discover: {
+    askTitle: "취향에 맞게 고른 게임",
+    askBody: "Ludex가 좋아하는 장르의 평가 좋은 게임을 Steam에 요청한 뒤, 이 PC에서 정렬합니다. 동의하기 전에는 아무것도 보내지 않습니다.",
+    sent: "Steam에 표시되는 정보",
+    askNote: "내 게임, 플레이 시간, 계정은 보내지 않습니다. 다른 모든 연결과 마찬가지로 Steam에 IP 주소도 표시됩니다. 언제든지 중단할 수 있습니다.",
+    allow: "추천 게임 찾기",
+    loading: "Steam에서 추천 게임을 찾는 중…",
+    unknownTitle: "Ludex가 아직 취향을 모릅니다",
+    unknownBody: "게임을 플레이하거나 평가하거나 즐겨찾기에 추가하세요. 좋아하는 게임을 바탕으로 추천해 드립니다.",
+    noneTitle: "지금은 추천할 게임이 더 없습니다",
+    noneBody: "찾은 게임을 이미 보유하고 있거나 관심 없음으로 표시했습니다. 목록은 하루에 한 번 다시 읽습니다.",
+    partial: "Steam에서 일부 정보를 받지 못해 목록이 완전하지 않습니다.",
+    retry: "다시 시도",
+    hero: "오늘의 추천",
+    because: (title: string) => `좋아하는 게임 기반: ${title}`,
+    taste: "내 취향",
+    reviews: (percent: number, count: string) => `평가 ${count}개 중 ${percent}% 긍정적`,
+    free: "무료",
+    wish: "찜 목록에 추가",
+    skip: "관심 없음",
+    skipLabel: (title: string) => `${title}: 관심 없음`,
+    skipped: (title: string) => `이제 추천하지 않음: ${title}`,
+    openLabel: (text: string) => `${text}. Steam에서 보기`,
+    filter: "추천 필터",
+    filters: { all: "전체", sale: "할인 중", cheap: "€10 미만", free: "무료", recent: "최근 1년 내 출시" },
+    more: (n: number) => `${num(n)}개 더 보기`,
+    source: "가격 및 평가 출처: Steam 상점.",
+    showSkipped: (n: number) => `관심 없음으로 표시한 게임 ${num(n)}개 보기`,
+    stop: "Steam에 요청 중단",
+  },
+
   wishlist: {
     title: "찜 목록",
     owned: "보유 중",
@@ -207,8 +256,13 @@ export default {
     checked: (when: string) => `목록 확인: ${when}.`,
     toastOne: (title: string) => `Epic 무료 게임: ${title}`,
     toastMany: (n: number) => `Epic 무료 게임 ${num(n)}개`,
-    toastDetail: "‘찜 목록’ 섹션에서 받을 수 있습니다.",
+    toastDetail: "‘발견’의 ‘무료 게임’에서 받으세요.",
     ownedLabel: "보유 중",
+  },
+
+  offers: {
+    emptyTitle: "지금은 무료 게임이 없습니다",
+    emptyBody: "Epic 등에서 무료 게임이 나오면 바로 여기에 표시됩니다. 설정에서 이 기능을 끄거나 다시 켤 수 있습니다.",
   },
 
   giveaways: {

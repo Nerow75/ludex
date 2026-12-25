@@ -20,7 +20,7 @@ export default {
   },
 
   couch: {
-    rows: { resume: "Weiterspielen", favorites: "Favoriten", recent: "Zuletzt gespielt", all: "Alle Spiele" },
+    rows: { resume: "Weiterspielen", time: (time: string) => `Ich habe ${time} Zeit`, evening: "Ich habe den ganzen Abend Zeit", favorites: "Favoriten", recent: "Zuletzt gespielt", all: "Alle Spiele" },
     dialog: "Couch-Modus",
     quit: "Couch-Modus beenden",
     quitTitle: "Couch-Modus beenden (Esc)",
@@ -96,6 +96,12 @@ export default {
       keep: "Aktuellen Stand behalten",
       filter: "Filter",
       letter: "Buchstabe",
+      duration: "Zeit",
+      notes: "Wo ich gerade bin",
+      saveNote: "Notiz speichern",
+      eraseTitle: "Diese Notiz löschen?",
+      keepNote: "Notiz behalten",
+      phrases: ["Kurz vor einem Boss", "Mitten in einer Quest", "Am Anfang eines Levels", "Auf der Suche nach dem Weg", "Beim Verbessern der Ausrüstung", "Bereit für den nächsten Teil der Story"],
       check: "Abhaken",
       uncheck: "Haken entfernen",
       markTodo: "Vormerken",
@@ -145,6 +151,7 @@ export default {
   menu: {
     play: "Spielen",
     open: "Details ansehen",
+    pick: "Mehrere Spiele auswählen",
     playVersion: "Version spielen",
     separate: "Version trennen",
     link: "Mit anderem Spiel zusammenfassen…",
@@ -231,6 +238,7 @@ export default {
     emptyTitle: "Noch keine Spiele im Blick",
     emptyText: "Öffne die Details eines Spiels und wähle einen Status: Backlog, Wird gespielt, Durchgespielt oder Abgebrochen. Es erscheint dann hier in der passenden Spalte",
     title: "Fortschritt",
+    hintDrag: "Zieh ein Spiel von einer Spalte in eine andere",
     hintOr: " oder ",
     hintChange: " ändert den Status, ",
     hintRemove: " entfernt ihn",

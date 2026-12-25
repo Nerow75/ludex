@@ -18,7 +18,7 @@ export default {
   },
 
   couch: {
-    rows: { resume: "繼續遊玩", favorites: "我的最愛", recent: "最近遊玩", all: "所有遊戲" },
+    rows: { resume: "繼續遊玩", time: (time: string) => `我有 ${time}`, evening: "我有整個晚上", favorites: "我的最愛", recent: "最近遊玩", all: "所有遊戲" },
     dialog: "沙發模式",
     quit: "離開沙發模式",
     quitTitle: "離開沙發模式 (Esc)",
@@ -94,6 +94,12 @@ export default {
       keep: "保留目前的狀態",
       filter: "篩選",
       letter: "字母",
+      duration: "時間",
+      notes: "目前進度",
+      saveNote: "儲存筆記",
+      eraseTitle: "要刪除這則筆記嗎？",
+      keepNote: "保留筆記",
+      phrases: ["正要打王", "任務進行到一半", "關卡剛開始", "正在找路", "正在強化裝備", "準備推進下一段劇情"],
       check: "勾選",
       uncheck: "取消勾選",
       markTodo: "設為目標",
@@ -143,6 +149,7 @@ export default {
   menu: {
     play: "開始遊戲",
     open: "檢視詳細資訊",
+    pick: "選取多款遊戲",
     playVersion: "選擇版本遊玩",
     separate: "將某個版本獨立出來",
     link: "與其他遊戲分為一組…",
@@ -225,6 +232,7 @@ export default {
     emptyTitle: "還沒有追蹤任何遊戲",
     emptyText: "開啟遊戲的詳細資訊並選擇狀態：待玩、遊玩中、已完成或已棄坑。遊戲就會出現在這裡對應的欄位中",
     title: "進度",
+    hintDrag: "將遊戲從一欄拖曳到另一欄",
     hintOr: " 或 ",
     hintChange: " 變更狀態，",
     hintRemove: " 移除狀態",

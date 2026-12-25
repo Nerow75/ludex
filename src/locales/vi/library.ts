@@ -17,9 +17,6 @@ export default {
     expandHint: "Mở rộng thanh bên (Ctrl+B)",
     collapseHint: "Thu gọn thanh bên (Ctrl+B)",
     groups: {
-      activity: "Hoạt động",
-      memories: "Dấu ấn",
-      tools: "Công cụ",
       mine: "Bộ sưu tập",
       steam: "Bộ sưu tập Steam",
     },
@@ -29,7 +26,6 @@ export default {
     newCollectionPlaceholder: "Tên bộ sưu tập",
     couch: "Chế độ sofa",
     couchHint: "Chế độ sofa, dành cho TV (F11)",
-    report: "Báo lỗi",
     settings: "Cài đặt",
     settingsHint: "Cài đặt (Ctrl+,)",
   },
@@ -59,8 +55,30 @@ export default {
     openDetails: (title: string) => `Mở trang chi tiết của ${title}`,
   },
 
+  freeTime: {
+    title: "Tôi có",
+    choose: "Thời gian rảnh",
+    evening: "Cả buổi tối",
+    more: "Gợi ý khác",
+    none: "Chưa có gợi ý nào cho khoảng thời gian này. Bạn càng chơi, Ludex càng biết rõ các phiên chơi của bạn kéo dài bao lâu.",
+    fit: {
+      finish: (time: string) => `Cốt truyện còn khoảng ${time}`,
+      whole: (time: string) => `Trọn cốt truyện trong khoảng ${time}`,
+      usual: (time: string) => `Bạn thường chơi khoảng ${time} mỗi lần`,
+      quick: "Hợp để chơi từng lượt ngắn",
+      go: (time: string) => `Đang chơi, cốt truyện còn ${time}`,
+      start: (time: string) => `Đủ thời gian để bắt đầu, cốt truyện ${time}`,
+    },
+    finish: {
+      day: (date: string) => `Xong cốt truyện khoảng ${date}`,
+      month: (month: string) => `Xong cốt truyện khoảng ${month}`,
+      next: "Xong cốt truyện ở phiên chơi tới",
+    },
+    pace: (time: string, parts: number | null) => `Theo nhịp chơi của bạn: ${time} mỗi tuần${parts && parts > 1 ? `, còn ${num(parts)} phiên chơi` : ""}`,
+  },
+
   explore: {
-    title: "Khám phá",
+    title: "Duyệt game",
     hint: {
       chill: "Nhẹ nhàng, không áp lực",
       intense: "Hành động và căng thẳng",
@@ -68,7 +86,7 @@ export default {
       friends: "Co-op và chia đôi màn hình",
     },
     card: (title: string, count: number) => `${title}, ${games(count)}`,
-    emptyTitle: "Chưa có gì để khám phá",
+    emptyTitle: "Chưa có gì để duyệt",
     emptyBody:
       "Tâm trạng và thể loại lấy từ cửa hàng Steam, cho game Steam và những game Ludex tìm thấy trên đó. Chúng sẽ hiện ra vài giây sau khi quét, nếu có kết nối Internet",
     byMood: "Theo tâm trạng",
@@ -132,6 +150,37 @@ export default {
     uninstallHint: "Xem game để lại những gì trên PC và cách gỡ cài đặt",
     close: "Đóng",
     uninstall: "Gỡ cài đặt…",
+  },
+
+  discover: {
+    askTitle: "Game được chọn theo gu của bạn",
+    askBody: "Ludex hỏi Steam những game được đánh giá cao thuộc các thể loại bạn thích, rồi sắp xếp ngay trên PC này. Không có gì được gửi đi trước khi bạn đồng ý.",
+    sent: "Steam sẽ thấy gì",
+    askNote: "Không gồm game, thời gian chơi hay tài khoản của bạn. Steam cũng thấy địa chỉ IP của bạn, như với mọi kết nối. Bạn có thể dừng bất cứ lúc nào.",
+    allow: "Tìm gợi ý",
+    loading: "Đang tìm gợi ý trên Steam…",
+    unknownTitle: "Ludex chưa biết gu của bạn",
+    unknownBody: "Hãy chơi, chấm điểm hoặc thêm vài game vào yêu thích: gợi ý sẽ dựa trên những game bạn thích.",
+    noneTitle: "Tạm thời hết gợi ý",
+    noneBody: "Bạn đã có những game tìm được, hoặc đã bỏ qua chúng. Danh sách được đọc lại mỗi ngày một lần.",
+    partial: "Steam không trả về đủ dữ liệu: danh sách chưa đầy đủ.",
+    retry: "Thử lại",
+    hero: "Gợi ý hôm nay",
+    because: (title: string) => `Vì bạn thích ${title}`,
+    taste: "Hợp gu của bạn",
+    reviews: (percent: number, count: string) => `${percent}% tích cực trong ${count} đánh giá`,
+    free: "Miễn phí",
+    wish: "Thêm vào danh sách ước",
+    skip: "Không hợp với tôi",
+    skipLabel: (title: string) => `${title}: không hợp với tôi`,
+    skipped: (title: string) => `Ludex sẽ không gợi ý ${title} nữa`,
+    openLabel: (text: string) => `${text}. Xem trên Steam`,
+    filter: "Lọc gợi ý",
+    filters: { all: "Tất cả", sale: "Đang giảm giá", cheap: "Dưới 10 €", free: "Miễn phí", recent: "Ra mắt trong năm qua" },
+    more: (n: number) => `Xem thêm ${num(n)} game`,
+    source: "Giá và đánh giá lấy từ cửa hàng Steam.",
+    showSkipped: (n: number) => `Hiện lại ${n === 1 ? "game" : `${num(n)} game`} bạn đã bỏ qua`,
+    stop: "Ngừng hỏi Steam",
   },
 
   wishlist: {
@@ -206,8 +255,13 @@ export default {
     checked: (when: string) => `Kiểm tra danh sách ${when}.`,
     toastOne: (title: string) => `Miễn phí trên Epic: ${title}`,
     toastMany: (n: number) => `${num(n)} game miễn phí trên Epic`,
-    toastDetail: "Vào mục Danh sách ước để nhận.",
+    toastDetail: "Vào Khám phá, Game miễn phí để nhận.",
     ownedLabel: "bạn đã có",
+  },
+
+  offers: {
+    emptyTitle: "Hiện chưa có game miễn phí nào",
+    emptyBody: "Game miễn phí từ Epic và những nơi khác sẽ hiện ở đây ngay khi có. Bạn có thể tắt hoặc bật lại mục này trong Cài đặt.",
   },
 
   giveaways: {

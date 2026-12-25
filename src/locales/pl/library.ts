@@ -21,9 +21,6 @@ export default {
     expandHint: "Rozwiń pasek boczny (Ctrl+B)",
     collapseHint: "Zwiń pasek boczny (Ctrl+B)",
     groups: {
-      activity: "Aktywność",
-      memories: "Wspomnienia",
-      tools: "Narzędzia",
       mine: "Moje kolekcje",
       steam: "Kolekcje Steam",
     },
@@ -33,7 +30,6 @@ export default {
     newCollectionPlaceholder: "Nazwa kolekcji",
     couch: "Tryb kanapowy",
     couchHint: "Tryb kanapowy, na telewizor (F11)",
-    report: "Zgłoś problem",
     settings: "Ustawienia",
     settingsHint: "Ustawienia (Ctrl+,)",
   },
@@ -63,8 +59,30 @@ export default {
     openDetails: (title: string) => `Otwórz szczegóły gry ${title}`,
   },
 
+  freeTime: {
+    title: "Mam",
+    choose: "Wolny czas",
+    evening: "Cały wieczór",
+    more: "Inne pomysły",
+    none: "Brak propozycji na taki czas. Im więcej grasz, tym lepiej Ludex wie, ile trwają Twoje sesje.",
+    fit: {
+      finish: (time: string) => `Zostało około ${time} fabuły`,
+      whole: (time: string) => `Cała fabuła w około ${time}`,
+      usual: (time: string) => `Twoje sesje trwają około ${time}`,
+      quick: "Dobra na krótkie sesje",
+      go: (time: string) => `W trakcie, zostało ${time} fabuły`,
+      start: (time: string) => `Wystarczy na dobry początek, ${time} fabuły`,
+    },
+    finish: {
+      day: (date: string) => `Koniec fabuły około ${date}`,
+      month: (month: string) => `Szacowany koniec fabuły: ${month}`,
+      next: "Koniec fabuły w następnej sesji",
+    },
+    pace: (time: string, parts: number | null) => `W Twoim tempie: ${time} tygodniowo${parts && parts > 1 ? `, jeszcze ${count(parts, "sesja", "sesje", "sesji")}` : ""}`,
+  },
+
   explore: {
-    title: "Odkrywaj",
+    title: "Przeglądaj",
     hint: {
       chill: "Spokojnie, bez presji",
       intense: "Akcja i napięcie",
@@ -72,7 +90,7 @@ export default {
       friends: "Kooperacja i podzielony ekran",
     },
     card: (title: string, count: number) => `${title}, ${games(count)}`,
-    emptyTitle: "Na razie nie ma czego odkrywać",
+    emptyTitle: "Na razie nie ma czego przeglądać",
     emptyBody:
       "Klimaty i gatunki pochodzą ze sklepu Steam: mają je gry Steam oraz te, które Ludex tam odnalazł. Pojawiają się kilka sekund po skanowaniu, jeśli jest połączenie z internetem",
     byMood: "Według klimatu",
@@ -136,6 +154,37 @@ export default {
     uninstallHint: "Co gra zostawia na komputerze, a potem jak ją odinstalować",
     close: "Zamknij",
     uninstall: "Odinstaluj…",
+  },
+
+  discover: {
+    askTitle: "Gry dobrane do Twojego gustu",
+    askBody: "Ludex pyta Steam o dobrze oceniane gry z gatunków, które lubisz, a potem układa je na tym komputerze. Bez Twojej zgody nic nie jest wysyłane.",
+    sent: "Co zobaczy Steam",
+    askNote: "Nie Twoje gry, czas gry ani konto. Steam widzi też Twój adres IP, jak przy każdym połączeniu. Możesz to wyłączyć, kiedy chcesz.",
+    allow: "Szukaj pomysłów",
+    loading: "Szukanie pomysłów na Steam…",
+    unknownTitle: "Ludex nie zna jeszcze Twojego gustu",
+    unknownBody: "Graj, oceniaj gry lub dodawaj je do ulubionych: pomysły wezmą się z tych, które lubisz.",
+    noneTitle: "Na razie nie ma więcej pomysłów",
+    noneBody: "Znalezione gry już masz albo zostały przez Ciebie odrzucone. Lista jest odczytywana ponownie raz dziennie.",
+    partial: "Steam nie zwrócił wszystkiego: lista jest niepełna.",
+    retry: "Spróbuj ponownie",
+    hero: "Pomysł na dziś",
+    because: (title: string) => `Bo lubisz ${title}`,
+    taste: "W Twoim guście",
+    reviews: (percent: number, count: string) => `${percent}% pozytywnych z ${count} recenzji`,
+    free: "Za darmo",
+    wish: "Dodaj do listy życzeń",
+    skip: "Nie dla mnie",
+    skipLabel: (title: string) => `${title}: nie dla mnie`,
+    skipped: (title: string) => `Ludex nie będzie już proponować gry ${title}`,
+    openLabel: (text: string) => `${text}. Zobacz w Steam`,
+    filter: "Filtruj pomysły",
+    filters: { all: "Wszystkie", sale: "W promocji", cheap: "Poniżej 10 €", free: "Darmowe", recent: "Z ostatniego roku" },
+    more: (n: number) => (n > 1 ? `Pokaż jeszcze ${num(n)}` : "Pokaż jeszcze jedną"),
+    source: "Ceny i recenzje ze sklepu Steam.",
+    showSkipped: (n: number) => (n === 1 ? "Pokaż odrzuconą grę" : `Pokaż odrzucone gry (${num(n)})`),
+    stop: "Przestań pytać Steam",
   },
 
   wishlist: {
@@ -210,8 +259,13 @@ export default {
     checked: (when: string) => `Listę sprawdzono ${when}.`,
     toastOne: (title: string) => `Za darmo na Epic: ${title}`,
     toastMany: (n: number) => `${count(n, "darmowa gra", "darmowe gry", "darmowych gier")} na Epic`,
-    toastDetail: "Odbierzesz je w sekcji „Lista życzeń”.",
+    toastDetail: "Odbierzesz je w „Odkrywaj”, na karcie „Darmowe gry”.",
     ownedLabel: "już ją masz",
+  },
+
+  offers: {
+    emptyTitle: "Teraz nie ma darmowych gier",
+    emptyBody: "Darmowe gry z Epic i innych sklepów pojawią się tu, gdy tylko będą dostępne. Możesz to wyłączyć lub włączyć ponownie w Ustawieniach.",
   },
 
   giveaways: {

@@ -20,9 +20,6 @@ export default {
     expandHint: "Rozbalit panel (Ctrl+B)",
     collapseHint: "Sbalit panel (Ctrl+B)",
     groups: {
-      activity: "Aktivita",
-      memories: "Achievementy a snímky",
-      tools: "Nástroje",
       mine: "Moje kolekce",
       steam: "Kolekce Steamu",
     },
@@ -32,7 +29,6 @@ export default {
     newCollectionPlaceholder: "Název kolekce",
     couch: "Gaučový režim",
     couchHint: "Gaučový režim pro televizi (F11)",
-    report: "Nahlásit problém",
     settings: "Nastavení",
     settingsHint: "Nastavení (Ctrl+,)",
   },
@@ -60,6 +56,28 @@ export default {
     sessions: (n: number) => `${num(n)} ${pl(n, { one: "relace", few: "relace", other: "relací" })}`,
     lastAchievement: "Poslední achievement",
     openDetails: (title: string) => `Otevřít detaily hry ${title}`,
+  },
+
+  freeTime: {
+    title: "Mám",
+    choose: "Volný čas",
+    evening: "Celý večer",
+    more: "Další tipy",
+    none: "Na tuto dobu není co navrhnout. Ludex se při hraní postupně učí, jak dlouhé jsou vaše relace.",
+    fit: {
+      finish: (time: string) => `Do konce příběhu asi ${time}`,
+      whole: (time: string) => `Celý příběh asi za ${time}`,
+      usual: (time: string) => `Vaše relace trvají asi ${time}`,
+      quick: "Dá se hrát po chvilkách",
+      go: (time: string) => `Rozehráno, do konce příběhu ${time}`,
+      start: (time: string) => `Čas se do ní pustit, příběh na ${time}`,
+    },
+    finish: {
+      day: (date: string) => `Konec příběhu kolem ${date}`,
+      month: (month: string) => `Konec příběhu asi: ${month}`,
+      next: "Konec příběhu už v příští relaci",
+    },
+    pace: (time: string, parts: number | null) => `Vaším tempem: ${time} týdně${parts && parts > 1 ? `, ještě ${num(parts)} ${pl(parts, { one: "relace", few: "relace", other: "relací" })}` : ""}`,
   },
 
   explore: {
@@ -137,6 +155,37 @@ export default {
     uninstall: "Odinstalovat…",
   },
 
+  discover: {
+    askTitle: "Hry vybrané podle vašeho vkusu",
+    askBody: "Ludex si od Steamu vyžádá dobře hodnocené hry v žánrech, které máte rádi, a pak je protřídí na tomto PC. Dokud nesouhlasíte, nic se neodešle.",
+    sent: "Co uvidí Steam",
+    askNote: "Vaše hry, herní dobu ani účet ne. Steam vidí také vaši IP adresu, jako při každém připojení. Vypnout to můžete, kdykoli chcete.",
+    allow: "Najít tipy",
+    loading: "Hledají se tipy na Steamu…",
+    unknownTitle: "Ludex zatím nezná váš vkus",
+    unknownBody: "Hrajte, hodnoťte hry nebo si některé přidejte do oblíbených: tipy vzejdou z těch, které máte rádi.",
+    noneTitle: "Další tipy teď nejsou",
+    noneBody: "Nalezené hry už máte, nebo jste je odmítli. Seznam se načítá znovu jednou denně.",
+    partial: "Steam neposlal všechno: seznam je neúplný.",
+    retry: "Zkusit znovu",
+    hero: "Tip dne",
+    because: (title: string) => `Protože se vám líbí ${title}`,
+    taste: "Podle vašeho vkusu",
+    reviews: (percent: number, count: string) => `${percent} % kladných recenzí z ${count}`,
+    free: "Zdarma",
+    wish: "Přidat na seznam přání",
+    skip: "Nic pro mě",
+    skipLabel: (title: string) => `${title}: nic pro mě`,
+    skipped: (title: string) => `Hru ${title} už Ludex nenavrhne`,
+    openLabel: (text: string) => `${text}. Zobrazit ve Steamu`,
+    filter: "Filtrovat tipy",
+    filters: { all: "Vše", sale: "Ve slevě", cheap: "Do 10 €", free: "Zdarma", recent: "Vydané za poslední rok" },
+    more: (n: number) => `Zobrazit ${num(n)} ${pl(n, { one: "další hru", few: "další hry", other: "dalších her" })}`,
+    source: "Ceny a recenze z obchodu Steam.",
+    showSkipped: (n: number) => `Znovu ukázat ${n === 1 ? "odmítnutou hru" : `${num(n)} ${pl(n, { few: "odmítnuté hry", other: "odmítnutých her" })}`}`,
+    stop: "Už se Steamu neptat",
+  },
+
   wishlist: {
     title: "Seznam přání",
     owned: "Už ji máte",
@@ -209,8 +258,13 @@ export default {
     checked: (when: string) => `Seznam načten ${when}.`,
     toastOne: (title: string) => `Zdarma na Epicu: ${title}`,
     toastMany: (n: number) => `${num(n)} ${pl(n, { one: "hra", few: "hry", other: "her" })} zdarma na Epicu`,
-    toastDetail: "Vyzvednete je v sekci Seznam přání.",
+    toastDetail: "Vyzvednete je v sekci Objevy, Hry zdarma.",
     ownedLabel: "už ji máte",
+  },
+
+  offers: {
+    emptyTitle: "Teď tu není žádná hra zdarma",
+    emptyBody: "Hry zdarma z Epicu i odjinud se tu objeví, jakmile nějaké budou. Vypnout nebo znovu zapnout to můžete v Nastavení.",
   },
 
   giveaways: {

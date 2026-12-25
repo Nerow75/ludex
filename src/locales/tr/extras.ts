@@ -18,7 +18,7 @@ export default {
   },
 
   couch: {
-    rows: { resume: "Kaldığınız yerden devam edin", favorites: "Favoriler", recent: "Son oynananlar", all: "Tüm oyunlar" },
+    rows: { resume: "Kaldığınız yerden devam edin", time: (time: string) => `${time} vaktim var`, evening: "Tüm akşam vaktim var", favorites: "Favoriler", recent: "Son oynananlar", all: "Tüm oyunlar" },
     dialog: "Koltuk modu",
     quit: "Koltuk modundan çık",
     quitTitle: "Koltuk modundan çık (Esc)",
@@ -94,6 +94,12 @@ export default {
       keep: "Şu anki durumu koru",
       filter: "Filtre",
       letter: "Harf",
+      duration: "Süre",
+      notes: "Nerede kaldım",
+      saveNote: "Notu kaydet",
+      eraseTitle: "Bu not silinsin mi?",
+      keepNote: "Notu koru",
+      phrases: ["Boss'tan hemen önce", "Bir görevin ortasında", "Bölümün başında", "Yolumu arıyordum", "Ekipmanımı geliştiriyordum", "Hikâyenin devamına hazırım"],
       check: "İşaretle",
       uncheck: "İşareti kaldır",
       markTodo: "Yapılacaklara ekle",
@@ -143,6 +149,7 @@ export default {
   menu: {
     play: "Oyna",
     open: "Ayrıntıları gör",
+    pick: "Birden fazla oyun seç",
     playVersion: "Şu sürümü oyna",
     separate: "Bir sürümü ayır",
     link: "Başka bir oyunla grupla…",
@@ -228,6 +235,7 @@ export default {
     emptyTitle: "Henüz takip edilen oyun yok",
     emptyText: "Bir oyunun ayrıntılarını açıp durum seçin: Oynanacak, Oynanıyor, Bitirildi veya Bırakıldı. Oyun burada, kendi sütununda görünecek",
     title: "İlerleme",
+    hintDrag: "Bir oyunu bir sütundan diğerine sürükleyin",
     hintOr: " veya ",
     hintChange: " durumu değiştirir, ",
     hintRemove: " kaldırır",

@@ -55,8 +55,11 @@ export default {
       sheet: "打开或关闭游戏详情",
       actions: "打开游戏菜单",
       favorite: "添加到收藏或取消收藏",
+      pick: "选择多款游戏",
+      pickAll: "选择显示的所有游戏",
       search: "搜索游戏",
       section: "前往侧边栏栏目",
+      trail: "返回上一个页面，或前进",
       sidebar: "收起或展开侧边栏",
       text: "放大、缩小或重置文字",
       add: "添加游戏",
@@ -219,7 +222,7 @@ export default {
       update: { label: "Ludex 新版本", detail: "Ludex 更新已可安装。" },
       savesError: { label: "存档备份失败", detail: "游玩结束后的自动备份失败。" },
       sale: { label: "愿望单打折", detail: "愿望单中的游戏开始打折，价格每天查询一次。" },
-      freeGames: { label: "免费赠送的游戏", detail: "Epic、Steam、GOG 和其他主要商店新赠送的游戏。关闭后，只有在你打开“愿望单”时才会读取这些商店。" },
+      freeGames: { label: "免费赠送的游戏", detail: "Epic、Steam、GOG 和其他主要商店新赠送的游戏。关闭后，只有在你打开“免费游戏”标签页时才会读取这些商店。" },
     },
   },
 
@@ -232,6 +235,8 @@ export default {
     pricesHelp: "Steam 价格每天读取一次，游戏开始打折或变为免费时会提醒你。",
     keyshops: "同时显示激活码转售商",
     keyshopsHelp: "Instant Gaming、Eneba、Kinguin… 它们的激活码并非全部来自发行商。与官方商店分开显示。",
+    discover: "推荐值得发现的游戏",
+    discoverHelp: "“发现”页面：Steam 会收到你喜欢的类型，绝不会收到你的游戏。每天最多读取一次，且仅在你打开该页面时读取。",
     ggdeals: {
       on: "已使用你的密钥启用 GG.deals：价格会显示在愿望单和搜索到的每款游戏下方。",
       off: "GG.deals 可比较其他商店的价格，只需一个属于你的免费密钥。",
@@ -374,6 +379,8 @@ export default {
   },
 
   library: {
+    askResume: "进度笔记",
+    askResumeHelp: "每次游玩达到十分钟或更久后，Ludex 会询问你玩到哪儿了。不会在游戏画面上显示任何内容。",
     title: "游戏库",
     hidden: "隐藏的游戏",
     hiddenByYou: (n: number) => `你隐藏了 ${games(n)}。`,
@@ -446,7 +453,7 @@ export default {
       updates: { name: "Ludex 更新（github.com，测试版另需 api.github.com）", sent: "不发送任何内容：读取最新发布的版本，然后下载安装程序。" },
       steam: {
         name: "Steam 公开商店和 API",
-        sent: "游戏 (appid) 和模组的 Steam 编号、需要图片的游戏名称、在愿望单中搜索的文字。成就列表只需要游戏编号和语言。",
+        sent: "游戏 (appid) 和模组的 Steam 编号、需要图片的游戏名称、在愿望单中搜索的文字，以及你喜欢的类型（如果你开启“发现”）。成就列表只需要游戏编号和语言。",
       },
       store: { name: "Microsoft Store 目录", sent: "不在 Steam 上的游戏的名称，用于查找封面。" },
       hltb: { name: "HowLongToBeat", sent: "游戏名称，用于获取通关时长。" },
@@ -464,7 +471,7 @@ export default {
       gridDb: { name: "SteamGridDB（可选，需要你的密钥）", sent: "你的密钥（在这台电脑上加密保存），以及游戏名称或搜索的文字，仅在你打开游戏的“图片”窗口时发送。" },
       giveaways: { name: "GamerPower（Steam 和 Epic 以外免费赠送的游戏）", sent: "不发送任何内容：读取公开的免费赠送游戏列表。" },
       ggDeals: { name: "GG.deals（可选，需要你的密钥）", sent: "你的密钥（在这台电脑上加密保存），以及愿望单游戏的 Steam 编号（每天一次）和你在商店中搜索的游戏的 Steam 编号。" },
-      hub: { name: "Ludex 在线空间（可选，ludex.a-nerow.fr）", sent: "没有个人资料：仅发送你查看指南的游戏的名称。有个人资料：昵称、你分享的数据、好友请求和指南。" },
+      hub: { name: "Ludex 在线空间（可选，ludex.a-nerow.fr）", sent: "没有个人资料：仅发送你查看指南或评价的游戏的名称。有个人资料：昵称、你分享的数据、好友请求、指南、已发布的评价，以及你打开详情的游戏的名称。" },
       images: { name: "Steam、Microsoft Store 和 Epic 图片", sent: "所显示的每张图片的地址，仅此而已。" },
       accounts: {
         name: "GOG 和 Epic Games 账户、Steam Web API 密钥（可选，默认关闭）",

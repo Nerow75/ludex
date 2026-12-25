@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it } from "vitest";
-import { setLang, t } from "./i18n";
+import { loadLang, setLang, t } from "./i18n";
 import { allPlaces, findPlaces } from "./places";
 import { arrangeSections, collectionSections } from "./sections";
 
@@ -55,5 +55,13 @@ describe("findPlaces : écrans et réglages", () => {
     const tous = allPlaces(arrangeSections([]));
     expect(new Set(tous.map((p) => p.id)).size).toBe(tous.length);
     expect(tous.every((p) => p.label && p.words)).toBe(true);
+  });
+
+  it("deux signes suffisent en chinois et en japonais", async () => {
+    await loadLang("ja");
+    setLang("ja");
+    expect(lieux("言語")).toContain(t.settings.look.language);
+    setLang("fr");
+    expect(lieux("la")).toEqual([]);
   });
 });

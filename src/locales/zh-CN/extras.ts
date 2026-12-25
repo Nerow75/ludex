@@ -18,7 +18,7 @@ export default {
   },
 
   couch: {
-    rows: { resume: "继续游戏", favorites: "收藏", recent: "最近", all: "所有游戏" },
+    rows: { resume: "继续游戏", time: (time: string) => `我有 ${time}`, evening: "我有一整晚", favorites: "收藏", recent: "最近", all: "所有游戏" },
     dialog: "客厅模式",
     quit: "退出客厅模式",
     quitTitle: "退出客厅模式 (Esc)",
@@ -94,6 +94,12 @@ export default {
       keep: "保留当前状态",
       filter: "筛选",
       letter: "字母",
+      duration: "时长",
+      notes: "玩到哪儿了",
+      saveNote: "保存笔记",
+      eraseTitle: "删除这条笔记？",
+      keepNote: "保留笔记",
+      phrases: ["马上要打 Boss", "任务做到一半", "刚进入新关卡", "正在找路", "正在升级装备", "准备推进主线"],
       check: "勾选",
       uncheck: "取消勾选",
       markTodo: "标记为待完成",
@@ -143,6 +149,7 @@ export default {
   menu: {
     play: "开始游戏",
     open: "查看详情",
+    pick: "选择多款游戏",
     playVersion: "启动指定版本",
     separate: "拆分版本",
     link: "与其他游戏合并…",
@@ -225,6 +232,7 @@ export default {
     emptyTitle: "还没有标记进度的游戏",
     emptyText: "打开游戏详情并选择状态：待玩、在玩、已通关或已弃坑。游戏会显示在这里对应的一列中",
     title: "进度",
+    hintDrag: "将游戏从一列拖到另一列",
     hintOr: " 或 ",
     hintChange: " 更改状态，",
     hintRemove: " 移除状态",

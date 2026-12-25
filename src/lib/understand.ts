@@ -2,7 +2,7 @@ import type { Game, SmartRules } from "./api";
 import { genreLabel } from "./format";
 import { lang, t } from "./i18n";
 import { NO_FACETS, selectGames, storyMinutes, type Facets, type Filter, type Sort } from "./library";
-import { LIKE_FORMS, makeLexicon, PHRASE_IDS, phraseKey, TASTE_FORMS, tokenize, type Lexicon, type Meaning, type PhraseId, type Token } from "./lexicon";
+import { LIKE_FORMS, likeForms, makeLexicon, PHRASE_IDS, phraseKey, TASTE_FORMS, tokenize, type Lexicon, type LikeForms, type Meaning, type PhraseId, type Token } from "./lexicon";
 import { scoreOf } from "./review";
 import { maxTypos, prefixDistance, prepareQuery, RANK_META, searchRank } from "./search";
 import { NO_RULES } from "./smart";
@@ -35,10 +35,11 @@ export interface Mind {
   games: readonly Game[];
   taste: Taste;
   lexicon: Lexicon;
+  like: LikeForms;
   now: number;
 }
 
-const makeMind = (games: readonly Game[], now = Math.floor(Date.now() / 1000)): Mind => ({ games, taste: readTaste(games, now), lexicon: makeLexicon(games), now });
+const makeMind = (games: readonly Game[], now = Math.floor(Date.now() / 1000)): Mind => ({ games, taste: readTaste(games, now), lexicon: makeLexicon(games), like: likeForms(), now });
 
 const minds = new WeakMap<readonly Game[], { mind: Mind; lang: string }>();
 export function mindOf(games: readonly Game[]): Mind {
@@ -213,10 +214,12 @@ function readMeaning(tokens: readonly Token[], at: number, mind: Mind): Read | n
 }
 
 function readLike(query: string, tokens: readonly Token[], at: number, mind: Mind): { game: Game; size: number } | null {
-  const lead = longest(tokens, at, LIKE);
-  if (!lead) return null;
+  const lead = Math.max(longest(tokens, at, LIKE), longest(tokens, at, mind.like.before));
+  if (!lead && !mind.like.after.size) return null;
   const start = at + lead;
   for (let n = Math.min(8, tokens.length - start); n > 0; n--) {
+    const trail = lead ? 0 : longest(tokens, start + n, mind.like.after);
+    if (!lead && !trail) continue;
     const wanted = prepareQuery(query.slice(tokens[start].from, tokens[start + n - 1].to));
     let best: Game | null = null;
     let least = TITLE_CLEAR;
@@ -227,7 +230,7 @@ function readLike(query: string, tokens: readonly Token[], at: number, mind: Min
       if (rank < least || !best || (g.lastPlayed ?? 0) > (best.lastPlayed ?? 0)) best = g;
       least = rank;
     }
-    if (best) return { game: best, size: lead + n };
+    if (best) return { game: best, size: lead + n + trail };
   }
   return null;
 }

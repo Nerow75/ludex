@@ -18,7 +18,7 @@ export default {
   },
 
   couch: {
-    rows: { resume: "続きからプレイ", favorites: "お気に入り", recent: "最近", all: "すべてのゲーム" },
+    rows: { resume: "続きからプレイ", time: (time: string) => `空き時間は${time}`, evening: "今夜はたっぷり遊べる", favorites: "お気に入り", recent: "最近", all: "すべてのゲーム" },
     dialog: "TVモード",
     quit: "TVモードを終了",
     quitTitle: "TVモードを終了 (Esc)",
@@ -94,6 +94,12 @@ export default {
       keep: "現在の状態のままにする",
       filter: "フィルター",
       letter: "頭文字",
+      duration: "空き時間",
+      notes: "進行メモ",
+      saveNote: "メモを保存",
+      eraseTitle: "このメモを削除しますか？",
+      keepNote: "メモを残す",
+      phrases: ["ボスの直前", "クエストの途中", "ステージの始め", "道を探している途中", "装備を強化中", "ストーリーの続きに進むところ"],
       check: "チェックする",
       uncheck: "チェックを外す",
       markTodo: "目標にする",
@@ -143,6 +149,7 @@ export default {
   menu: {
     play: "プレイ",
     open: "詳細を見る",
+    pick: "複数のゲームを選択",
     playVersion: "バージョンを選んでプレイ",
     separate: "バージョンを分離",
     link: "別のゲームとまとめる…",
@@ -225,6 +232,7 @@ export default {
     emptyTitle: "ステータスを付けたゲームはまだありません",
     emptyText: "ゲームの詳細を開いて、ステータス（積みゲー、プレイ中、クリア済み、断念）を選んでください。ここの対応する列に表示されます",
     title: "進行状況",
+    hintDrag: "ゲームをドラッグして別の列に移動",
     hintOr: " または ",
     hintChange: " でステータスを変更、",
     hintRemove: " で解除",

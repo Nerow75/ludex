@@ -17,9 +17,6 @@ export default {
     expandHint: "展开侧边栏 (Ctrl+B)",
     collapseHint: "收起侧边栏 (Ctrl+B)",
     groups: {
-      activity: "动态",
-      memories: "精彩时刻",
-      tools: "工具",
       mine: "我的合集",
       steam: "Steam 合集",
     },
@@ -29,7 +26,6 @@ export default {
     newCollectionPlaceholder: "合集名称",
     couch: "客厅模式",
     couchHint: "客厅模式，适合电视 (F11)",
-    report: "报告问题",
     settings: "设置",
     settingsHint: "设置 (Ctrl+,)",
   },
@@ -57,6 +53,28 @@ export default {
     sessions: (n: number) => `${num(n)} 次游玩`,
     lastAchievement: "最新成就",
     openDetails: (title: string) => `打开《${title}》的详情`,
+  },
+
+  freeTime: {
+    title: "我有",
+    choose: "空闲时间",
+    evening: "一整晚",
+    more: "换一批",
+    none: "这段时间没有可推荐的游戏。随着你不断游玩，Ludex 会了解你每次玩多久。",
+    fit: {
+      finish: (time: string) => `主线还剩约 ${time}`,
+      whole: (time: string) => `约 ${time}就能打完整个主线`,
+      usual: (time: string) => `你每次大约玩 ${time}`,
+      quick: "适合碎片时间",
+      go: (time: string) => `在玩，主线还剩 ${time}`,
+      start: (time: string) => `时间充裕，正好开坑，主线 ${time}`,
+    },
+    finish: {
+      day: (date: string) => `预计 ${date}前后通关主线`,
+      month: (month: string) => `预计 ${month}前后通关主线`,
+      next: "下次游玩即可通关主线",
+    },
+    pace: (time: string, parts: number | null) => `按你的节奏：每周 ${time}${parts && parts > 1 ? `，还需玩 ${num(parts)} 次` : ""}`,
   },
 
   explore: {
@@ -134,6 +152,37 @@ export default {
     uninstall: "卸载…",
   },
 
+  discover: {
+    askTitle: "根据你的口味挑选游戏",
+    askBody: "Ludex 会向 Steam 查询你喜欢的类型中的好评游戏，然后在这台电脑上筛选。在你同意之前，不会发送任何内容。",
+    sent: "Steam 会看到什么",
+    askNote: "不包括你的游戏、游戏时间和账户。与任何网络连接一样，Steam 也能看到你的 IP 地址。你可以随时停止。",
+    allow: "获取推荐",
+    loading: "正在 Steam 上寻找推荐…",
+    unknownTitle: "Ludex 还不了解你的口味",
+    unknownBody: "玩游戏、为游戏评分或收藏几款游戏：推荐会根据你喜欢的游戏生成。",
+    noneTitle: "暂时没有更多推荐",
+    noneBody: "找到的游戏你都已拥有，或已被你排除。列表每天重新读取一次。",
+    partial: "Steam 没有返回全部内容：列表不完整。",
+    retry: "重试",
+    hero: "今日推荐",
+    because: (title: string) => `因为你喜欢《${title}》`,
+    taste: "合你口味",
+    reviews: (percent: number, count: string) => `${percent}% 好评，共 ${count} 篇评测`,
+    free: "免费",
+    wish: "添加到愿望单",
+    skip: "不感兴趣",
+    skipLabel: (title: string) => `《${title}》：不感兴趣`,
+    skipped: (title: string) => `不会再推荐《${title}》`,
+    openLabel: (text: string) => `${text}。在 Steam 中查看`,
+    filter: "筛选推荐",
+    filters: { all: "全部", sale: "打折中", cheap: "低于 10 欧元", free: "免费", recent: "近一年发行" },
+    more: (n: number) => `显示另外 ${num(n)} 款`,
+    source: "价格和评测来自 Steam 商店。",
+    showSkipped: (n: number) => `显示你排除的 ${num(n)} 款游戏`,
+    stop: "不再向 Steam 查询",
+  },
+
   wishlist: {
     title: "愿望单",
     owned: "已拥有",
@@ -206,8 +255,13 @@ export default {
     checked: (when: string) => `列表更新于 ${when}。`,
     toastOne: (title: string) => `Epic 免费游戏：《${title}》`,
     toastMany: (n: number) => `Epic 上有 ${num(n)} 款免费游戏`,
-    toastDetail: "可在“愿望单”中前往领取。",
+    toastDetail: "可在“发现”的“免费游戏”中前往领取。",
     ownedLabel: "已拥有",
+  },
+
+  offers: {
+    emptyTitle: "目前没有免费游戏",
+    emptyBody: "Epic 和其他商店一有免费游戏，就会显示在这里。你可以在设置中关闭或重新开启。",
   },
 
   giveaways: {

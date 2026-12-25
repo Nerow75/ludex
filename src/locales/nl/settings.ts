@@ -56,8 +56,11 @@ export default {
       sheet: "Details openen of sluiten",
       actions: "Menu van de game openen",
       favorite: "Toevoegen aan of verwijderen uit favorieten",
+      pick: "Meerdere games selecteren",
+      pickAll: "Alle getoonde games selecteren",
       search: "Game zoeken",
       section: "Naar een onderdeel van de zijbalk",
+      trail: "Terug naar het vorige scherm, of weer vooruit",
       sidebar: "Zijbalk in- of uitklappen",
       text: "Tekst vergroten, verkleinen of herstellen",
       add: "Games toevoegen",
@@ -220,7 +223,7 @@ export default {
       update: { label: "Nieuwe versie van Ludex", detail: "Er staat een update van Ludex klaar om te installeren." },
       savesError: { label: "Back-up van savegames mislukt", detail: "De automatische back-up na een sessie is mislukt." },
       sale: { label: "Aanbieding op je verlanglijst", detail: "Een game van je verlanglijst is in de aanbieding, prijzen worden één keer per dag gecontroleerd." },
-      freeGames: { label: "Gratis games", detail: "Nieuwe games die worden weggegeven door Epic, Steam, GOG en de andere grote winkels. Als dit uitstaat, worden de winkels alleen gelezen als je het onderdeel Verlanglijst opent." },
+      freeGames: { label: "Gratis games", detail: "Nieuwe games die worden weggegeven door Epic, Steam, GOG en de andere grote winkels. Als dit uitstaat, worden de winkels alleen gelezen als je het tabblad Gratis games opent." },
     },
   },
 
@@ -233,6 +236,8 @@ export default {
     pricesHelp: "Steam-prijzen worden één keer per dag gecontroleerd, met een melding als een game in de aanbieding is of gratis wordt.",
     keyshops: "Ook keyshops tonen",
     keyshopsHelp: "Instant Gaming, Eneba, Kinguin… Niet al hun keys komen van de uitgever. Apart getoond van de officiële winkels.",
+    discover: "Games voorstellen om te ontdekken",
+    discoverHelp: "Pagina Ontdekken: Steam krijgt de genres die je leuk vindt, nooit je games. Wordt hooguit één keer per dag gelezen, alleen als je de pagina opent.",
     ggdeals: {
       on: "GG.deals is ingeschakeld met je sleutel: prijzen staan onder elke game op je verlanglijst en elke game die je zoekt.",
       off: "GG.deals vergelijkt prijzen van andere winkels, met een gratis sleutel op jouw naam.",
@@ -375,6 +380,8 @@ export default {
   },
 
   library: {
+    askResume: "Verder waar je gebleven was",
+    askResumeHelp: "Na een sessie van tien minuten of langer vraagt Ludex waar je bent gestopt. Er komt niets over de game heen te staan.",
     title: "Bibliotheek",
     hidden: "Verborgen games",
     hiddenByYou: (n: number) => `${count(n, "game", "games")} door jou verborgen.`,
@@ -447,7 +454,7 @@ export default {
       updates: { name: "Updates van Ludex (github.com, en api.github.com voor bètaversies)", sent: "Niets: leest de laatst gepubliceerde versie en downloadt dan het installatieprogramma." },
       steam: {
         name: "Openbare winkel en API van Steam",
-        sent: "Steam-nummers van games (appids) en mods, titels van games die artwork nodig hebben, tekst waarmee je zoekt in de verlanglijst. Voor lijsten met prestaties zijn alleen het nummer van de game en de taal nodig.",
+        sent: "Steam-nummers van games (appids) en mods, titels van games die artwork nodig hebben, tekst waarmee je zoekt in de verlanglijst en, als je Ontdekken inschakelt, de genres die je leuk vindt. Voor lijsten met prestaties zijn alleen het nummer van de game en de taal nodig.",
       },
       store: { name: "Catalogus van de Microsoft Store", sent: "Titels van games die niet op Steam staan, om een cover te vinden." },
       hltb: { name: "HowLongToBeat", sent: "Titels van games, voor de uitspeeltijd." },
@@ -465,7 +472,7 @@ export default {
       gridDb: { name: "SteamGridDB (optioneel, met je sleutel)", sent: "Je sleutel (versleuteld op deze pc) en de titel van de game of de tekst waarop je zoekt, als je het venster “Afbeeldingen” van een game opent." },
       giveaways: { name: "GamerPower (gratis games buiten Steam en Epic)", sent: "Niets: leest de openbare lijst met weggegeven games." },
       ggDeals: { name: "GG.deals (optioneel, met je sleutel)", sent: "Je sleutel (versleuteld op deze pc) en de Steam-nummers van de games op je verlanglijst, één keer per dag, en van de games die je in de winkels zoekt." },
-      hub: { name: "Online omgeving van Ludex (optioneel, ludex.a-nerow.fr)", sent: "Zonder profiel: alleen de titel van een game waarvan je de gidsen opvraagt. Met een profiel: bijnaam, de statistieken die je deelt, vriendschapsverzoeken en gidsen." },
+      hub: { name: "Online omgeving van Ludex (optioneel, ludex.a-nerow.fr)", sent: "Zonder profiel: alleen de titel van een game waarvan je de gidsen of reviews opvraagt. Met een profiel: bijnaam, de statistieken die je deelt, vriendschapsverzoeken, gidsen, gepubliceerde reviews en de titel van games waarvan je de details opent." },
       images: { name: "Afbeeldingen van Steam, Microsoft Store en Epic", sent: "Het adres van elke getoonde afbeelding, verder niets." },
       accounts: {
         name: "GOG- en Epic Games-accounts, Steam Web API-sleutel (optioneel, standaard uit)",

@@ -74,7 +74,7 @@ export default {
     points: {
       home: { title: "Deine Startseite", body: "Ludex schlägt dir ein Spiel für heute Abend vor, dazu die, die du fortsetzen kannst, und die, die noch warten." },
       search: { title: "Einfach lostippen", body: "Tipp von überall aus den Namen eines Spiels ein und drück Enter, um es zu spielen." },
-      sidebar: { title: "Alles andere ist links", body: "Öffne „Aktivität“, „Highlights“ oder „Werkzeuge“, wenn du sie brauchst." },
+      menu: { title: "Alles ist links", body: "Jeder Eintrag hat seine Tabs oben auf der Seite. Gleich darunter findest du deine Kollektionen." },
       grid: { title: "Ein Klick öffnet die Details", body: "Fahr mit der Maus über ein Cover, um direkt zu spielen. Ein Rechtsklick zeigt alle Aktionen." },
       filters: { title: "Sortiere, wie du willst", body: "Links nach Launcher, mit „Filter“ nach Genre, Stimmung oder Wertung." },
       add: { title: "Fehlt ein Spiel?", body: "Über „Hinzufügen“ nimmst du einen Ordner, eine Programmdatei oder eine Verknüpfung auf." },

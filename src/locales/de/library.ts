@@ -19,9 +19,6 @@ export default {
     expandHint: "Seitenleiste ausklappen (Ctrl+B)",
     collapseHint: "Seitenleiste einklappen (Ctrl+B)",
     groups: {
-      activity: "Aktivität",
-      memories: "Highlights",
-      tools: "Werkzeuge",
       mine: "Kollektionen",
       steam: "Steam-Kollektionen",
     },
@@ -31,7 +28,6 @@ export default {
     newCollectionPlaceholder: "Name der Kollektion",
     couch: "Couch-Modus",
     couchHint: "Couch-Modus für den Fernseher (F11)",
-    report: "Problem melden",
     settings: "Einstellungen",
     settingsHint: "Einstellungen (Ctrl+,)",
   },
@@ -61,8 +57,30 @@ export default {
     openDetails: (title: string) => `Details zu ${title} öffnen`,
   },
 
+  freeTime: {
+    title: "Ich habe",
+    choose: "Freie Zeit",
+    evening: "Den ganzen Abend",
+    more: "Andere Ideen",
+    none: "Kein Vorschlag für diese Zeit. Ludex lernt beim Spielen, wie lange deine Sessions dauern.",
+    fit: {
+      finish: (time: string) => `Noch etwa ${time} Story`,
+      whole: (time: string) => `Die ganze Story in etwa ${time}`,
+      usual: (time: string) => `Deine Sessions dauern etwa ${time}`,
+      quick: "Gut für kurze Runden",
+      go: (time: string) => `Angefangen, noch ${time} Story`,
+      start: (time: string) => `Genug Zeit für den Einstieg, ${time} Story`,
+    },
+    finish: {
+      day: (date: string) => `Story fertig um den ${date}`,
+      month: (month: string) => `Story fertig etwa im ${month}`,
+      next: "Story fertig in der nächsten Session",
+    },
+    pace: (time: string, parts: number | null) => `In deinem Tempo: ${time} pro Woche${parts && parts > 1 ? `, noch ${num(parts)} Sessions` : ""}`,
+  },
+
   explore: {
-    title: "Entdecken",
+    title: "Stöbern",
     hint: {
       chill: "Gemütlich, ganz ohne Druck",
       intense: "Action und Spannung",
@@ -70,7 +88,7 @@ export default {
       friends: "Koop und Splitscreen",
     },
     card: (title: string, count: number) => `${title}, ${games(count)}`,
-    emptyTitle: "Noch nichts zu entdecken",
+    emptyTitle: "Noch nichts zum Stöbern",
     emptyBody:
       "Stimmungen und Genres stammen aus dem Steam-Shop, für Steam-Spiele und für die, die Ludex dort gefunden hat. Sie erscheinen ein paar Sekunden nach dem Scan, sofern eine Internetverbindung besteht",
     byMood: "Nach Stimmung",
@@ -134,6 +152,37 @@ export default {
     uninstallHint: "Was das Spiel auf dem PC belegt und wie du es deinstallierst",
     close: "Schließen",
     uninstall: "Deinstallieren…",
+  },
+
+  discover: {
+    askTitle: "Spiele nach deinem Geschmack",
+    askBody: "Ludex fragt Steam nach gut bewerteten Spielen in den Genres, die du magst, und sortiert sie dann auf diesem PC. Es wird nichts gesendet, bevor du zustimmst.",
+    sent: "Was Steam sieht",
+    askNote: "Weder deine Spiele noch deine Spielzeit noch dein Konto. Wie bei jeder Verbindung sieht Steam auch deine IP-Adresse. Du kannst jederzeit damit aufhören.",
+    allow: "Ideen suchen",
+    loading: "Ideen werden auf Steam gesucht…",
+    unknownTitle: "Ludex kennt deinen Geschmack noch nicht",
+    unknownBody: "Spiel etwas, bewerte Spiele oder markiere Favoriten: Die Ideen richten sich nach denen, die dir gefallen.",
+    noneTitle: "Vorerst keine weiteren Ideen",
+    noneBody: "Die gefundenen Spiele hast du schon oder du hast sie abgelehnt. Die Liste wird einmal täglich neu abgerufen.",
+    partial: "Steam hat nicht alles geliefert: Die Liste ist unvollständig.",
+    retry: "Erneut versuchen",
+    hero: "Idee des Tages",
+    because: (title: string) => `Weil dir ${title} gefällt`,
+    taste: "Nach deinem Geschmack",
+    reviews: (percent: number, count: string) => `${percent} % von ${count} Rezensionen positiv`,
+    free: "Kostenlos",
+    wish: "Zur Wunschliste hinzufügen",
+    skip: "Nichts für mich",
+    skipLabel: (title: string) => `${title}: nichts für mich`,
+    skipped: (title: string) => `${title} wird nicht mehr vorgeschlagen`,
+    openLabel: (text: string) => `${text}. In Steam ansehen`,
+    filter: "Ideen filtern",
+    filters: { all: "Alle", sale: "Im Angebot", cheap: "Unter 10 €", free: "Kostenlos", recent: "Aus dem letzten Jahr" },
+    more: (n: number) => `${num(n)} weitere anzeigen`,
+    source: "Preise und Rezensionen aus dem Steam-Shop.",
+    showSkipped: (n: number) => (n === 1 ? "Das abgelehnte Spiel anzeigen" : `Die ${num(n)} abgelehnten Spiele anzeigen`),
+    stop: "Steam nicht mehr fragen",
   },
 
   wishlist: {
@@ -208,8 +257,13 @@ export default {
     checked: (when: string) => `Liste ${when} geprüft.`,
     toastOne: (title: string) => `Kostenlos bei Epic: ${title}`,
     toastMany: (n: number) => `${num(n)} kostenlose Spiele bei Epic`,
-    toastDetail: "Hol sie dir im Bereich „Wunschliste“.",
+    toastDetail: "Hol sie dir unter „Entdecken“, „Gratisspiele“.",
     ownedLabel: "schon in deinem Besitz",
+  },
+
+  offers: {
+    emptyTitle: "Gerade keine Gratisspiele",
+    emptyBody: "Gratisspiele von Epic und anderswo erscheinen hier, sobald es welche gibt. In den Einstellungen kannst du das aus- oder wieder einschalten.",
   },
 
   giveaways: {

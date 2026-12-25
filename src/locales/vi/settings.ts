@@ -55,8 +55,11 @@ export default {
       sheet: "Mở hoặc đóng trang chi tiết",
       actions: "Mở menu của game",
       favorite: "Thêm vào hoặc bỏ khỏi yêu thích",
+      pick: "Chọn nhiều game",
+      pickAll: "Chọn mọi game đang hiện",
       search: "Tìm game",
       section: "Đến một mục trên thanh bên",
+      trail: "Quay lại màn hình trước, hoặc đi tới",
       sidebar: "Thu gọn hoặc mở rộng thanh bên",
       text: "Phóng to, thu nhỏ hoặc đặt lại cỡ chữ",
       add: "Thêm game",
@@ -219,7 +222,7 @@ export default {
       update: { label: "Phiên bản Ludex mới", detail: "Đã có bản cập nhật Ludex sẵn sàng để cài." },
       savesError: { label: "Sao lưu thất bại", detail: "Không sao lưu tự động được sau một phiên chơi." },
       sale: { label: "Giảm giá trong danh sách ước", detail: "Một game trong danh sách ước của bạn giảm giá, giá được kiểm tra mỗi ngày một lần." },
-      freeGames: { label: "Game được tặng", detail: "Game mới do Epic, Steam, GOG và các cửa hàng lớn khác tặng. Khi tắt, Ludex chỉ đọc các cửa hàng lúc bạn mở mục Danh sách ước." },
+      freeGames: { label: "Game được tặng", detail: "Game mới do Epic, Steam, GOG và các cửa hàng lớn khác tặng. Khi tắt, Ludex chỉ đọc các cửa hàng lúc bạn mở thẻ Game miễn phí." },
     },
   },
 
@@ -232,6 +235,8 @@ export default {
     pricesHelp: "Giá trên Steam được đọc mỗi ngày một lần, có thông báo khi game giảm giá hoặc trở thành miễn phí.",
     keyshops: "Hiện cả các trang bán lại key",
     keyshopsHelp: "Instant Gaming, Eneba, Kinguin… Không phải key nào của họ cũng đến từ nhà phát hành. Hiện tách riêng với cửa hàng chính thức.",
+    discover: "Gợi ý game để khám phá",
+    discoverHelp: "Trang Khám phá: Steam nhận các thể loại bạn thích, không bao giờ nhận game của bạn. Đọc nhiều nhất mỗi ngày một lần, chỉ khi bạn mở trang.",
     ggdeals: {
       on: "GG.deals đang bật với khóa của bạn: giá hiện dưới từng game trong danh sách ước và từng game bạn tìm.",
       off: "GG.deals so sánh giá của các cửa hàng khác, chỉ cần một khóa miễn phí mang tên bạn.",
@@ -374,6 +379,8 @@ export default {
   },
 
   library: {
+    askResume: "Ghi lại chỗ đang chơi",
+    askResumeHelp: "Sau một phiên chơi từ mười phút trở lên, Ludex hỏi bạn dừng ở đâu. Không có gì hiện đè lên game.",
     title: "Thư viện",
     hidden: "Game đã ẩn",
     hiddenByYou: (n: number) => `Bạn đã ẩn ${games(n)}.`,
@@ -446,7 +453,7 @@ export default {
       updates: { name: "Bản cập nhật Ludex (github.com, và api.github.com cho phiên bản beta)", sent: "Không gửi gì: đọc phiên bản mới nhất đã phát hành rồi tải trình cài đặt." },
       steam: {
         name: "Cửa hàng và API công khai của Steam",
-        sent: "Mã Steam của game (appid) và của mod, tên những game cần hình ảnh, nội dung tìm kiếm trong danh sách ước. Danh sách thành tựu chỉ cần mã số của game và ngôn ngữ.",
+        sent: "Mã Steam của game (appid) và của mod, tên những game cần hình ảnh, nội dung tìm kiếm trong danh sách ước, các thể loại bạn thích nếu bạn bật Khám phá. Danh sách thành tựu chỉ cần mã số của game và ngôn ngữ.",
       },
       store: { name: "Danh mục Microsoft Store", sent: "Tên những game không có trên Steam, để tìm ảnh bìa." },
       hltb: { name: "HowLongToBeat", sent: "Tên game, để lấy thời gian phá đảo." },
@@ -464,7 +471,7 @@ export default {
       gridDb: { name: "SteamGridDB (không bắt buộc, dùng khóa của bạn)", sent: "Khóa của bạn (được mã hóa trên PC này) và tên game hoặc nội dung tìm kiếm, khi bạn mở cửa sổ “Hình ảnh” của một game." },
       giveaways: { name: "GamerPower (game được tặng ngoài Steam và Epic)", sent: "Không gửi gì: đọc danh sách công khai các game được tặng." },
       ggDeals: { name: "GG.deals (không bắt buộc, dùng khóa của bạn)", sent: "Khóa của bạn (được mã hóa trên PC này) và mã số Steam của các game trong danh sách ước, mỗi ngày một lần, cùng các game bạn tìm trên cửa hàng." },
-      hub: { name: "Không gian trực tuyến của Ludex (không bắt buộc, ludex.a-nerow.fr)", sent: "Không có hồ sơ: chỉ tên game mà bạn muốn xem hướng dẫn. Có hồ sơ: biệt danh, số liệu bạn chia sẻ, lời mời kết bạn và hướng dẫn." },
+      hub: { name: "Không gian trực tuyến của Ludex (không bắt buộc, ludex.a-nerow.fr)", sent: "Không có hồ sơ: chỉ tên game mà bạn muốn xem hướng dẫn hoặc đánh giá. Có hồ sơ: biệt danh, số liệu bạn chia sẻ, lời mời kết bạn, hướng dẫn, đánh giá đã đăng và tên những game bạn mở trang chi tiết." },
       images: { name: "Hình ảnh của Steam, Microsoft Store và Epic", sent: "Địa chỉ của từng hình ảnh hiển thị, ngoài ra không có gì khác." },
       accounts: {
         name: "Tài khoản GOG và Epic Games, khóa Steam Web API (không bắt buộc, mặc định tắt)",

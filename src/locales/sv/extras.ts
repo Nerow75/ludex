@@ -18,7 +18,7 @@ export default {
   },
 
   couch: {
-    rows: { resume: "Fortsätt spela", favorites: "Favoriter", recent: "Senaste", all: "Alla spel" },
+    rows: { resume: "Fortsätt spela", time: (time: string) => `Jag har ${time}`, evening: "Jag har hela kvällen", favorites: "Favoriter", recent: "Senaste", all: "Alla spel" },
     dialog: "Soffläge",
     quit: "Avsluta soffläget",
     quitTitle: "Avsluta soffläget (Esc)",
@@ -94,6 +94,12 @@ export default {
       keep: "Behåll nuvarande läge",
       filter: "Filter",
       letter: "Bokstav",
+      duration: "Tid",
+      notes: "Var jag är",
+      saveNote: "Spara anteckningen",
+      eraseTitle: "Radera anteckningen?",
+      keepNote: "Behåll anteckningen",
+      phrases: ["Precis före en boss", "Mitt i ett uppdrag", "I början av en bana", "Letar efter rätt väg", "Uppgraderar min utrustning", "Redo för nästa del av storyn"],
       check: "Bocka av",
       uncheck: "Ta bort bocken",
       markTodo: "Markera som att göra",
@@ -143,6 +149,7 @@ export default {
   menu: {
     play: "Spela",
     open: "Visa detaljer",
+    pick: "Markera flera spel",
     playVersion: "Spela version",
     separate: "Separera en version",
     link: "Gruppera med ett annat spel…",
@@ -233,6 +240,7 @@ export default {
     emptyTitle: "Inga spel att följa än",
     emptyText: "Öppna ett spels detaljer och välj en status: Att spela, Spelar, Klart eller Avbrutet. Spelet visas sedan här, i sin kolumn",
     title: "Framsteg",
+    hintDrag: "Dra ett spel från en kolumn till en annan",
     hintOr: " eller ",
     hintChange: " ändrar statusen, ",
     hintRemove: " tar bort den",

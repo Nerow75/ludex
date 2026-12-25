@@ -18,7 +18,7 @@ export default {
   },
 
   couch: {
-    rows: { resume: "Seguir jugando", favorites: "Favoritos", recent: "Recientes", all: "Todos los juegos" },
+    rows: { resume: "Seguir jugando", time: (time: string) => `Tengo ${time}`, evening: "Tengo toda la tarde", favorites: "Favoritos", recent: "Recientes", all: "Todos los juegos" },
     dialog: "Modo sofá",
     quit: "Salir del modo sofá",
     quitTitle: "Salir del modo sofá (Esc)",
@@ -94,6 +94,12 @@ export default {
       keep: "Conservar el estado actual",
       filter: "Filtro",
       letter: "Letra",
+      duration: "Tiempo",
+      notes: "Por dónde voy",
+      saveNote: "Guardar la nota",
+      eraseTitle: "¿Eliminar esta nota?",
+      keepNote: "Conservar la nota",
+      phrases: ["Justo antes de un jefe", "En mitad de una misión", "Al principio de un nivel", "Buscando el camino", "Mejorando mi equipo", "A punto de seguir con la historia"],
       check: "Marcar",
       uncheck: "Desmarcar",
       markTodo: "Añadir a «Por hacer»",
@@ -143,6 +149,7 @@ export default {
   menu: {
     play: "Jugar",
     open: "Ver la ficha",
+    pick: "Seleccionar varios juegos",
     playVersion: "Jugar a la versión",
     separate: "Separar una versión",
     link: "Agrupar con otro juego…",
@@ -229,6 +236,7 @@ export default {
     emptyTitle: "Aún no sigues ningún juego",
     emptyText: "Abre la ficha de un juego y elige un estado: Pendiente, Jugando, Terminado o Abandonado. Aparecerá aquí, en su columna",
     title: "Progreso",
+    hintDrag: "Arrastra un juego de una columna a otra",
     hintOr: " o ",
     hintChange: " cambia el estado, ",
     hintRemove: " lo quita",

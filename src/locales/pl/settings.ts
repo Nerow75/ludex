@@ -59,8 +59,11 @@ export default {
       sheet: "Otwórz lub zamknij jej szczegóły",
       actions: "Otwórz menu gry",
       favorite: "Dodaj do ulubionych lub usuń z nich",
+      pick: "Zaznacz kilka gier",
+      pickAll: "Zaznacz wszystkie wyświetlane gry",
       search: "Szukaj gry",
       section: "Przejdź do sekcji paska bocznego",
+      trail: "Wróć do poprzedniego ekranu lub przejdź dalej",
       sidebar: "Zwiń lub rozwiń pasek boczny",
       text: "Powiększ, zmniejsz lub przywróć tekst",
       add: "Dodaj gry",
@@ -223,7 +226,7 @@ export default {
       update: { label: "Nowa wersja Ludex", detail: "Aktualizacja Ludex jest gotowa do instalacji." },
       savesError: { label: "Błąd kopii zapisów", detail: "Automatyczna kopia zapasowa po sesji nie powiodła się." },
       sale: { label: "Promocja z listy życzeń", detail: "Gra z Twojej listy życzeń trafia do promocji, ceny są sprawdzane raz dziennie." },
-      freeGames: { label: "Rozdawane gry", detail: "Nowe gry rozdawane przez Epic, Steam, GOG i inne duże sklepy. Po wyłączeniu sklepy są odczytywane tylko po otwarciu sekcji „Lista życzeń”." },
+      freeGames: { label: "Rozdawane gry", detail: "Nowe gry rozdawane przez Epic, Steam, GOG i inne duże sklepy. Po wyłączeniu sklepy są odczytywane tylko po otwarciu karty „Darmowe gry”." },
     },
   },
 
@@ -236,6 +239,8 @@ export default {
     pricesHelp: "Ceny Steam są odczytywane raz dziennie, z powiadomieniem, gdy gra trafia do promocji lub staje się darmowa.",
     keyshops: "Pokazuj też sprzedawców kluczy",
     keyshopsHelp: "Instant Gaming, Eneba, Kinguin… Nie wszystkie ich klucze pochodzą od wydawcy. Widoczni osobno od oficjalnych sklepów.",
+    discover: "Proponuj gry do odkrycia",
+    discoverHelp: "Strona „Odkrywaj”: Steam dostaje gatunki, które lubisz, nigdy Twoje gry. Odczyt najwyżej raz dziennie, tylko gdy otwierasz tę stronę.",
     ggdeals: {
       on: "GG.deals działa z Twoim kluczem: ceny widać pod każdą grą z listy życzeń i każdą wyszukaną grą.",
       off: "GG.deals porównuje ceny z innych sklepów, dzięki darmowemu, osobistemu kluczowi.",
@@ -378,6 +383,8 @@ export default {
   },
 
   library: {
+    askResume: "Notatka po sesji",
+    askResumeHelp: "Po sesji trwającej co najmniej dziesięć minut Ludex pyta, na czym stanęło. Nic nie pojawia się nad grą.",
     title: "Biblioteka",
     hidden: "Ukryte gry",
     hiddenByYou: (n: number) => `${count(n, "gra ukryta", "gry ukryte", "gier ukrytych")} przez Ciebie.`,
@@ -450,7 +457,7 @@ export default {
       updates: { name: "Aktualizacje Ludex (github.com oraz api.github.com dla wersji beta)", sent: "Nic: odczytuje ostatnią opublikowaną wersję, a potem pobiera instalator." },
       steam: {
         name: "Publiczny sklep i API Steam",
-        sent: "Numery gier (appid) i modów Steam, tytuły gier, którym brakuje grafiki, tekst wyszukiwany na liście życzeń. Listy osiągnięć wymagają tylko numeru gry i języka.",
+        sent: "Numery gier (appid) i modów Steam, tytuły gier, którym brakuje grafiki, tekst wyszukiwany na liście życzeń, gatunki, które lubisz, jeśli włączysz „Odkrywaj”. Listy osiągnięć wymagają tylko numeru gry i języka.",
       },
       store: { name: "Katalog Microsoft Store", sent: "Tytuły gier, których nie ma na Steam, żeby znaleźć okładkę." },
       hltb: { name: "HowLongToBeat", sent: "Tytuły gier, dla czasu przejścia." },
@@ -468,7 +475,7 @@ export default {
       gridDb: { name: "SteamGridDB (opcjonalne, z Twoim kluczem)", sent: "Twój klucz (zaszyfrowany na tym komputerze) i tytuł gry lub wyszukiwany tekst, gdy otwierasz okno „Obrazy” danej gry." },
       giveaways: { name: "GamerPower (gry rozdawane poza Steam i Epic)", sent: "Nic: odczytuje publiczną listę rozdawanych gier." },
       ggDeals: { name: "GG.deals (opcjonalne, z Twoim kluczem)", sent: "Twój klucz (zaszyfrowany na tym komputerze) i numery Steam gier: raz dziennie tych z listy życzeń oraz tych, których szukasz w sklepach." },
-      hub: { name: "Strefa online Ludex (opcjonalna, ludex.a-nerow.fr)", sent: "Bez profilu: tylko tytuł gry, do której chcesz zobaczyć poradniki. Z profilem: nick, udostępniane statystyki, zaproszenia do znajomych i poradniki." },
+      hub: { name: "Strefa online Ludex (opcjonalna, ludex.a-nerow.fr)", sent: "Bez profilu: tylko tytuł gry, do której chcesz zobaczyć poradniki lub recenzje. Z profilem: nick, udostępniane statystyki, zaproszenia do znajomych, poradniki, opublikowane recenzje i tytuły gier, których szczegóły otwierasz." },
       images: { name: "Obrazy Steam, Microsoft Store i Epic", sent: "Adres każdego wyświetlanego obrazu, nic więcej." },
       accounts: {
         name: "Konta GOG i Epic Games, klucz Steam Web API (opcjonalne, domyślnie wyłączone)",

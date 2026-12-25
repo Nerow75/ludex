@@ -21,7 +21,7 @@ export default {
   },
 
   couch: {
-    rows: { resume: "Wróć do gry", favorites: "Ulubione", recent: "Ostatnie", all: "Wszystkie gry" },
+    rows: { resume: "Wróć do gry", time: (time: string) => `Mam ${time}`, evening: "Mam cały wieczór", favorites: "Ulubione", recent: "Ostatnie", all: "Wszystkie gry" },
     dialog: "Tryb kanapowy",
     quit: "Wyjdź z trybu kanapowego",
     quitTitle: "Wyjdź z trybu kanapowego (Esc)",
@@ -97,6 +97,12 @@ export default {
       keep: "Zachowaj obecny stan",
       filter: "Filtr",
       letter: "Litera",
+      duration: "Czas",
+      notes: "Na czym stanęło",
+      saveNote: "Zapisz notatkę",
+      eraseTitle: "Usunąć tę notatkę?",
+      keepNote: "Zachowaj notatkę",
+      phrases: ["Tuż przed bossem", "W środku zadania", "Na początku poziomu", "Szukam drogi", "Ulepszam ekwipunek", "Czas na dalszy ciąg fabuły"],
       check: "Zaznacz",
       uncheck: "Odznacz",
       markTodo: "Oznacz do zdobycia",
@@ -146,6 +152,7 @@ export default {
   menu: {
     play: "Graj",
     open: "Zobacz szczegóły",
+    pick: "Zaznacz kilka gier",
     playVersion: "Graj w wersję",
     separate: "Oddziel wersję",
     link: "Zgrupuj z inną grą…",
@@ -232,6 +239,7 @@ export default {
     emptyTitle: "Nie śledzisz jeszcze żadnej gry",
     emptyText: "Otwórz szczegóły gry i wybierz status: Do ogrania, W trakcie, Ukończone lub Porzucone. Gra pojawi się tu w swojej kolumnie",
     title: "Postęp",
+    hintDrag: "Przeciągnij grę z kolumny do kolumny",
     hintOr: " lub ",
     hintChange: " zmienia status, ",
     hintRemove: " go usuwa",

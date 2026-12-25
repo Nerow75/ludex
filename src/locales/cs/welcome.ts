@@ -78,7 +78,7 @@ export default {
     points: {
       home: { title: "Vaše úvodní stránka", body: "Ludex navrhne hru na dnešní večer, hry, ke kterým se vrátit, i ty, které ještě čekají." },
       search: { title: "Prostě pište", body: "Kdekoli napište název hry a stisknutím Enteru ji spustíte." },
-      sidebar: { title: "Všechno ostatní je vlevo", body: "Otevřete „Aktivitu“, „Achievementy a snímky“ nebo „Nástroje“, až je budete potřebovat." },
+      menu: { title: "Všechno je vlevo", body: "Každá položka má své karty nahoře na stránce. Vaše kolekce najdete hned níže." },
       grid: { title: "Kliknutím otevřete detaily", body: "Najeďte na obal a můžete hned hrát, pravým tlačítkem zobrazíte všechny akce." },
       filters: { title: "Uspořádejte si hry po svém", body: "Vlevo podle launcheru, tlačítkem „Filtry“ podle žánru, nálady nebo hodnocení." },
       add: { title: "Chybí vám některá hra?", body: "Tlačítkem Přidat vložíte složku, spustitelný soubor nebo zástupce." },

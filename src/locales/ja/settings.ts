@@ -56,8 +56,11 @@ export default {
       sheet: "ゲームの詳細を開く、閉じる",
       actions: "ゲームのメニューを開く",
       favorite: "お気に入りに追加、削除",
+      pick: "複数のゲームを選択",
+      pickAll: "表示中のゲームをすべて選択",
       search: "ゲームを検索",
       section: "サイドバーのセクションへ移動",
+      trail: "前の画面に戻る、次の画面に進む",
       sidebar: "サイドバーを折りたたむ、展開",
       text: "文字を拡大、縮小、元に戻す",
       add: "ゲームを追加",
@@ -220,7 +223,7 @@ export default {
       update: { label: "Ludexの新しいバージョン", detail: "Ludexのアップデートをインストールできるとき。" },
       savesError: { label: "セーブデータのバックアップ失敗", detail: "セッション後の自動バックアップに失敗したとき。" },
       sale: { label: "ウィッシュリストのセール", detail: "ウィッシュリストのゲームがセールになったとき（価格の確認は1日1回）。" },
-      freeGames: { label: "ゲームの無料配布", detail: "Epic、Steam、GOGなどの主要ストアで、新しいゲームの無料配布が始まったとき。オフの場合、「ウィッシュリスト」を開いたときにのみストアを確認します。" },
+      freeGames: { label: "ゲームの無料配布", detail: "Epic、Steam、GOGなどの主要ストアで、新しいゲームの無料配布が始まったとき。オフの場合、「無料ゲーム」タブを開いたときにのみストアを確認します。" },
     },
   },
 
@@ -233,6 +236,8 @@ export default {
     pricesHelp: "Steamの価格を1日1回確認し、ゲームがセールや無料になったらお知らせします。",
     keyshops: "キー再販サイトも表示",
     keyshopsHelp: "Instant Gaming、Eneba、Kinguinなど。すべてのキーがパブリッシャーから仕入れたものとは限りません。公式ストアとは分けて表示します。",
+    discover: "新しいゲームをおすすめ",
+    discoverHelp: "「発見」ページ: Steamに送信するのは好みのジャンルだけで、所有しているゲームは決して送信しません。確認は最大で1日1回、ページを開いたときのみです。",
     ggdeals: {
       on: "GG.dealsは自分のキーで有効になっています。ウィッシュリストのゲームと検索したゲームの下に価格が表示されます。",
       off: "GG.dealsなら、ほかのストアの価格も比較できます。自分専用の無料キーが必要です。",
@@ -375,6 +380,8 @@ export default {
   },
 
   library: {
+    askResume: "進行メモ",
+    askResumeHelp: "10分以上プレイした後、どこまで進んだかをLudexが尋ねます。ゲーム画面の上には何も表示されません。",
     title: "ライブラリ",
     hidden: "非表示のゲーム",
     hiddenByYou: (n: number) => `自分で非表示にした${games(n)}。`,
@@ -447,7 +454,7 @@ export default {
       updates: { name: "Ludexのアップデート（github.com、ベータ版はapi.github.com）", sent: "送信なし: 公開されている最新バージョンを確認し、インストーラーをダウンロードします。" },
       steam: {
         name: "Steamの公開ストアとAPI",
-        sent: "ゲーム（AppID）とMODのSteam番号、画像が必要なゲームのタイトル、ウィッシュリストで検索したテキスト。実績リストの取得に必要なのは、ゲームの番号と言語だけです。",
+        sent: "ゲーム（AppID）とMODのSteam番号、画像が必要なゲームのタイトル、ウィッシュリストで検索したテキスト、「発見」をオンにした場合は好みのジャンル。実績リストの取得に必要なのは、ゲームの番号と言語だけです。",
       },
       store: { name: "Microsoft Storeのカタログ", sent: "カバー画像を探すための、Steamにないゲームのタイトル。" },
       hltb: { name: "HowLongToBeat", sent: "クリア時間を調べるためのゲームのタイトル。" },
@@ -465,7 +472,7 @@ export default {
       gridDb: { name: "SteamGridDB（任意、自分のキーを使用）", sent: "ゲームの「画像」ウィンドウを開いたときのみ: キー（このPCで暗号化）と、ゲームのタイトルまたは検索したテキスト。" },
       giveaways: { name: "GamerPower（SteamとEpic以外の無料配布ゲーム）", sent: "送信なし: 無料配布のゲームの公開リストを読み込みます。" },
       ggDeals: { name: "GG.deals（任意、自分のキーを使用）", sent: "キー（このPCで暗号化）と、ウィッシュリストのゲームのSteam番号（1日1回）、ストアで検索したゲームのSteam番号。" },
-      hub: { name: "Ludexのオンラインスペース（任意、ludex.a-nerow.fr）", sent: "プロフィールがない場合: ガイドを表示しようとしたゲームのタイトルのみ。プロフィールがある場合: ニックネーム、共有するプレイ記録、フレンド申請、ガイド。" },
+      hub: { name: "Ludexのオンラインスペース（任意、ludex.a-nerow.fr）", sent: "プロフィールがない場合: ガイドまたはレビューを表示しようとしたゲームのタイトルのみ。プロフィールがある場合: ニックネーム、共有するプレイ記録、フレンド申請、ガイド、公開したレビュー、詳細ページを開いたゲームのタイトル。" },
       images: { name: "Steam、Microsoft Store、Epicの画像", sent: "表示する各画像のアドレスのみ。" },
       accounts: {
         name: "GOGとEpic Gamesのアカウント、Steam Web APIキー（任意、初期設定はオフ）",

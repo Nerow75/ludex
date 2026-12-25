@@ -20,7 +20,7 @@ export default {
   },
 
   couch: {
-    rows: { resume: "Continuar jogando", favorites: "Favoritos", recent: "Recentes", all: "Todos os jogos" },
+    rows: { resume: "Continuar jogando", time: (time: string) => `Tenho ${time}`, evening: "Tenho a noite toda", favorites: "Favoritos", recent: "Recentes", all: "Todos os jogos" },
     dialog: "Modo sofá",
     quit: "Sair do modo sofá",
     quitTitle: "Sair do modo sofá (Esc)",
@@ -96,6 +96,12 @@ export default {
       keep: "Manter o estado atual",
       filter: "Filtro",
       letter: "Letra",
+      duration: "Tempo",
+      notes: "Onde parei",
+      saveNote: "Salvar anotação",
+      eraseTitle: "Apagar esta anotação?",
+      keepNote: "Manter anotação",
+      phrases: ["Logo antes de um chefe", "No meio de uma missão", "No começo de uma fase", "Procurando o caminho", "Melhorando meu equipamento", "Tudo pronto para seguir a história"],
       check: "Marcar",
       uncheck: "Desmarcar",
       markTodo: "Pôr em “A fazer”",
@@ -145,6 +151,7 @@ export default {
   menu: {
     play: "Jogar",
     open: "Ver detalhes",
+    pick: "Selecionar vários jogos",
     playVersion: "Jogar a versão",
     separate: "Separar uma versão",
     link: "Agrupar com outro jogo…",
@@ -228,6 +235,7 @@ export default {
     emptyTitle: "Nenhum jogo acompanhado ainda",
     emptyText: "Abra os detalhes de um jogo e escolha um status: Backlog, Jogando, Zerado ou Abandonado. Ele vai aparecer aqui, na coluna certa",
     title: "Progresso",
+    hintDrag: "Arraste um jogo de uma coluna para outra",
     hintOr: " ou ",
     hintChange: " muda o status, ",
     hintRemove: " remove o status",

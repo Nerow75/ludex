@@ -74,7 +74,7 @@ export default {
     points: {
       home: { title: "A kezdőlapod", body: "A Ludex ajánl egy játékot ma estére, és megmutatja, mit folytathatsz, és mi vár még rád." },
       search: { title: "Csak kezdj el gépelni", body: "Írd be egy játék nevét bárhol, majd nyomd meg az Entert, és már játszhatsz is." },
-      sidebar: { title: "Minden más a bal oldalon van", body: "Nyisd meg a „Tevékenység”, az „Emlékek” vagy az „Eszközök” csoportot, amikor szükséged van rá." },
+      menu: { title: "Minden a bal oldalon van", body: "Minden menüpont lapjai az oldal tetején vannak. A gyűjteményeidet közvetlenül a menüpontok alatt találod." },
       grid: { title: "Egy kattintás, és nyílik az adatlap", body: "Vidd az egeret egy borítóra az azonnali játékhoz, vagy kattints jobb gombbal az összes műveletért." },
       filters: { title: "Rendezd a magad módján", body: "Bal oldalt indító szerint, a „Szűrők” gombbal pedig műfaj, hangulat vagy pontszám szerint." },
       add: { title: "Hiányzik egy játék?", body: "A Hozzáadás gombbal mappát, futtatható fájlt vagy parancsikont is felvehetsz." },

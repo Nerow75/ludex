@@ -56,8 +56,11 @@ export default {
       sheet: "Öppna eller stäng dess detaljer",
       actions: "Öppna spelets meny",
       favorite: "Lägg till i eller ta bort från favoriter",
+      pick: "Markera flera spel",
+      pickAll: "Markera alla spel som visas",
       search: "Sök efter ett spel",
       section: "Gå till ett avsnitt i sidofältet",
+      trail: "Gå tillbaka till föregående skärm, eller framåt igen",
       sidebar: "Fäll ihop eller ut sidofältet",
       text: "Förstora, förminska eller återställ texten",
       add: "Lägg till spel",
@@ -220,7 +223,7 @@ export default {
       update: { label: "Ny version av Ludex", detail: "En uppdatering av Ludex är redo att installeras." },
       savesError: { label: "Säkerhetskopieringen misslyckades", detail: "Den automatiska säkerhetskopieringen efter ett spelpass misslyckades." },
       sale: { label: "Rea i önskelistan", detail: "Ett spel i din önskelista är på rea, priserna kontrolleras en gång om dagen." },
-      freeGames: { label: "Gratisspel", detail: "Nya spel som ges bort av Epic, Steam, GOG och de andra stora butikerna. När detta är av läses butikerna bara när du öppnar Önskelista." },
+      freeGames: { label: "Gratisspel", detail: "Nya spel som ges bort av Epic, Steam, GOG och de andra stora butikerna. När detta är av läses butikerna bara när du öppnar fliken Gratisspel." },
     },
   },
 
@@ -233,6 +236,8 @@ export default {
     pricesHelp: "Steam-priserna läses en gång om dagen, och du får en avisering när ett spel går på rea eller blir gratis.",
     keyshops: "Visa även nyckelåterförsäljare",
     keyshopsHelp: "Instant Gaming, Eneba, Kinguin… Alla deras nycklar kommer inte från utgivaren. Visas skilt från officiella butiker.",
+    discover: "Föreslå spel att upptäcka",
+    discoverHelp: "Sidan Upptäck: Steam får genrerna du gillar, aldrig dina spel. Läses högst en gång om dagen, bara när du öppnar sidan.",
     ggdeals: {
       on: "GG.deals är på med din nyckel: priserna visas under varje spel i önskelistan och varje spel du söker efter.",
       off: "GG.deals jämför priser från andra butiker, med en gratis personlig nyckel.",
@@ -375,6 +380,8 @@ export default {
   },
 
   library: {
+    askResume: "Fortsätt där du slutade",
+    askResumeHelp: "Efter ett spelpass på minst tio minuter frågar Ludex var du slutade. Inget visas ovanpå spelet.",
     title: "Bibliotek",
     hidden: "Dolda spel",
     hiddenByYou: (n: number) => `${num(n)} spel ${pl(n, { one: "dolt", other: "dolda" })} av dig.`,
@@ -447,7 +454,7 @@ export default {
       updates: { name: "Ludex-uppdateringar (github.com, och api.github.com för betaversioner)", sent: "Inget: läser den senast publicerade versionen och laddar sedan ner installationsprogrammet." },
       steam: {
         name: "Steams offentliga butik och API",
-        sent: "Steam-nummer för spel (appid) och moddar, titlar på spel som behöver bilder, text som söks i önskelistan. Prestationslistor kräver bara spelets nummer och språket.",
+        sent: "Steam-nummer för spel (appid) och moddar, titlar på spel som behöver bilder, text som söks i önskelistan, genrer du gillar om du slår på Upptäck. Prestationslistor kräver bara spelets nummer och språket.",
       },
       store: { name: "Microsoft Store-katalogen", sent: "Titlar på spel som inte finns på Steam, för att hitta ett omslag." },
       hltb: { name: "HowLongToBeat", sent: "Speltitlar, för tiden det tar att klara dem." },
@@ -465,7 +472,7 @@ export default {
       gridDb: { name: "SteamGridDB (valfritt, med din nyckel)", sent: "Din nyckel (krypterad på den här datorn) och spelets titel eller söktexten, när du öppnar fönstret ”Bilder” för ett spel." },
       giveaways: { name: "GamerPower (spel som ges bort utanför Steam och Epic)", sent: "Inget: läser den offentliga listan över spel som ges bort." },
       ggDeals: { name: "GG.deals (valfritt, med din nyckel)", sent: "Din nyckel (krypterad på den här datorn) och Steam-numren för spelen i din önskelista, en gång om dagen, och för spelen du söker efter i butikerna." },
-      hub: { name: "Ludex onlinedel (valfritt, ludex.a-nerow.fr)", sent: "Utan profil: bara titeln på ett spel vars guider du ber om. Med profil: smeknamn, siffrorna du delar, vänförfrågningar och guider." },
+      hub: { name: "Ludex onlinedel (valfritt, ludex.a-nerow.fr)", sent: "Utan profil: bara titeln på ett spel vars guider eller omdömen du ber om. Med profil: smeknamn, siffrorna du delar, vänförfrågningar, guider, publicerade omdömen och titeln på de spel vars detaljer du öppnar." },
       images: { name: "Bilder från Steam, Microsoft Store och Epic", sent: "Adressen till varje bild som visas, inget annat." },
       accounts: {
         name: "GOG- och Epic Games-konton, Steam Web API-nyckel (valfritt, av som standard)",

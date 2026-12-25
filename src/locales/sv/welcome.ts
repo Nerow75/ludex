@@ -74,7 +74,7 @@ export default {
     points: {
       home: { title: "Din startsida", body: "Ludex föreslår ett spel för i kväll, spel att ta upp igen och de som fortfarande väntar." },
       search: { title: "Det är bara att skriva", body: "Skriv namnet på ett spel var du än är och tryck sedan på Enter för att spela." },
-      sidebar: { title: "Resten finns till vänster", body: "Öppna ”Aktivitet”, ”Höjdpunkter” eller ”Verktyg” när du behöver dem." },
+      menu: { title: "Allt finns till vänster", body: "Varje avsnitt har sina flikar högst upp på sidan. Dina samlingar finns precis under." },
       grid: { title: "Ett klick öppnar detaljerna", body: "Peka på ett omslag för att spela direkt, högerklicka för alla åtgärder." },
       filters: { title: "Sortera på ditt sätt", body: "Per launcher till vänster, per genre, stämning eller betyg med ”Filter”." },
       add: { title: "Saknas ett spel?", body: "Knappen Lägg till tar emot en mapp, en programfil eller en genväg." },

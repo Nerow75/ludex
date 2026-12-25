@@ -17,9 +17,6 @@ export default {
     expandHint: "Fäll ut sidofältet (Ctrl+B)",
     collapseHint: "Fäll ihop sidofältet (Ctrl+B)",
     groups: {
-      activity: "Aktivitet",
-      memories: "Höjdpunkter",
-      tools: "Verktyg",
       mine: "Mina samlingar",
       steam: "Steam-samlingar",
     },
@@ -29,7 +26,6 @@ export default {
     newCollectionPlaceholder: "Samlingens namn",
     couch: "Soffläge",
     couchHint: "Soffläge, för tv:n (F11)",
-    report: "Rapportera ett problem",
     settings: "Inställningar",
     settingsHint: "Inställningar (Ctrl+,)",
   },
@@ -57,6 +53,28 @@ export default {
     sessions: (n: number) => `${num(n)} spelpass`,
     lastAchievement: "Senaste prestationen",
     openDetails: (title: string) => `Öppna detaljer för ${title}`,
+  },
+
+  freeTime: {
+    title: "Jag har",
+    choose: "Ledig tid",
+    evening: "Hela kvällen",
+    more: "Andra idéer",
+    none: "Inget att föreslå för den tiden. Ludex lär sig hur långa dina spelpass är medan du spelar.",
+    fit: {
+      finish: (time: string) => `Ungefär ${time} kvar av storyn`,
+      whole: (time: string) => `Hela storyn på ungefär ${time}`,
+      usual: (time: string) => `Dina spelpass är ungefär ${time}`,
+      quick: "Spelas i korta omgångar",
+      go: (time: string) => `Påbörjat, ${time} kvar av storyn`,
+      start: (time: string) => `Tid att komma igång ordentligt, ${time} story`,
+    },
+    finish: {
+      day: (date: string) => `Storyn klar runt den ${date}`,
+      month: (month: string) => `Storyn klar runt ${month}`,
+      next: "Storyn klar nästa spelpass",
+    },
+    pace: (time: string, parts: number | null) => `I din takt: ${time} i veckan${parts && parts > 1 ? `, ${num(parts)} spelpass till` : ""}`,
   },
 
   explore: {
@@ -134,6 +152,37 @@ export default {
     uninstall: "Avinstallera…",
   },
 
+  discover: {
+    askTitle: "Spel utvalda efter din smak",
+    askBody: "Ludex ber Steam om välbetygsatta spel i genrerna du gillar och sorterar dem sedan på den här datorn. Inget skickas förrän du har godkänt det.",
+    sent: "Vad Steam får se",
+    askNote: "Inte dina spel, din speltid eller ditt konto. Steam ser också din IP-adress, som vid all anslutning. Du kan sluta när du vill.",
+    allow: "Hitta idéer",
+    loading: "Letar efter idéer på Steam…",
+    unknownTitle: "Ludex känner inte till din smak än",
+    unknownBody: "Spela, betygsätt spel eller markera några som favoriter: idéerna utgår från dem du gillar.",
+    noneTitle: "Inga fler idéer just nu",
+    noneBody: "Du har redan spelen som hittades, eller så har du tackat nej till dem. Listan läses om en gång om dagen.",
+    partial: "Steam skickade inte allt: listan är ofullständig.",
+    retry: "Försök igen",
+    hero: "Dagens idé",
+    because: (title: string) => `För att du gillar ${title}`,
+    taste: "Passar din smak",
+    reviews: (percent: number, count: string) => `${percent} % positiva av ${count} recensioner`,
+    free: "Gratis",
+    wish: "Lägg till i önskelistan",
+    skip: "Inget för mig",
+    skipLabel: (title: string) => `${title}: inget för mig`,
+    skipped: (title: string) => `${title} föreslås inte igen`,
+    openLabel: (text: string) => `${text}. Visa i Steam`,
+    filter: "Filtrera idéer",
+    filters: { all: "Alla", sale: "På rea", cheap: "Under 10 €", free: "Gratis", recent: "Utgivna senaste året" },
+    more: (n: number) => `Visa ${num(n)} till`,
+    source: "Priser och recensioner från Steam-butiken.",
+    showSkipped: (n: number) => `Visa ${pl(n, { one: "spelet", other: `de ${num(n)} spelen` })} du tackat nej till`,
+    stop: "Sluta fråga Steam",
+  },
+
   wishlist: {
     title: "Önskelista",
     owned: "Äger redan",
@@ -206,8 +255,13 @@ export default {
     checked: (when: string) => `Listan kontrollerades ${when}.`,
     toastOne: (title: string) => `Gratis på Epic: ${title}`,
     toastMany: (n: number) => `${num(n)} gratisspel på Epic`,
-    toastDetail: "Hämta dem från Önskelista.",
+    toastDetail: "Hämta dem under Upptäck, Gratisspel.",
     ownedLabel: "äger redan",
+  },
+
+  offers: {
+    emptyTitle: "Inga gratisspel just nu",
+    emptyBody: "Gratisspel från Epic och andra butiker visas här så fort det finns några. Du kan stänga av eller slå på det här i Inställningar.",
   },
 
   giveaways: {

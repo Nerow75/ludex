@@ -18,7 +18,7 @@ export default {
   },
 
   couch: {
-    rows: { resume: "이어서 하기", favorites: "즐겨찾기", recent: "최근 플레이", all: "모든 게임" },
+    rows: { resume: "이어서 하기", time: (time: string) => `여유 시간 ${time}`, evening: "저녁 내내 여유 있음", favorites: "즐겨찾기", recent: "최근 플레이", all: "모든 게임" },
     dialog: "거실 모드",
     quit: "거실 모드 종료",
     quitTitle: "거실 모드 종료(Esc)",
@@ -94,6 +94,12 @@ export default {
       keep: "현재 상태 유지",
       filter: "필터",
       letter: "글자",
+      duration: "시간",
+      notes: "어디까지 했나",
+      saveNote: "메모 저장",
+      eraseTitle: "이 메모를 삭제할까요?",
+      keepNote: "메모 유지",
+      phrases: ["보스전 직전", "퀘스트 진행 중", "스테이지 시작 부분", "길 찾는 중", "장비 강화하는 중", "다음 스토리로 넘어갈 차례"],
       check: "체크",
       uncheck: "체크 해제",
       markTodo: "할 일로 표시",
@@ -143,6 +149,7 @@ export default {
   menu: {
     play: "플레이",
     open: "상세 정보 보기",
+    pick: "여러 게임 선택",
     playVersion: "버전 선택 플레이",
     separate: "버전 분리",
     link: "다른 게임과 묶기…",
@@ -228,6 +235,7 @@ export default {
     emptyTitle: "아직 상태를 지정한 게임이 없습니다",
     emptyText: "게임 상세 정보에서 상태(플레이 예정, 플레이 중, 완료, 중단)를 선택하면 여기 해당 열에 표시됩니다",
     title: "진행 상황",
+    hintDrag: "게임을 다른 열로 끌어다 놓으세요",
     hintOr: " 또는 ",
     hintChange: " 상태 변경, ",
     hintRemove: " 상태 지우기",

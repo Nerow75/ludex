@@ -20,9 +20,6 @@ export default {
     expandHint: "Развернуть панель (Ctrl+B)",
     collapseHint: "Свернуть панель (Ctrl+B)",
     groups: {
-      activity: "Активность",
-      memories: "Яркие моменты",
-      tools: "Инструменты",
       mine: "Мои коллекции",
       steam: "Коллекции Steam",
     },
@@ -32,7 +29,6 @@ export default {
     newCollectionPlaceholder: "Название коллекции",
     couch: "Диванный режим",
     couchHint: "Диванный режим для телевизора (F11)",
-    report: "Сообщить о проблеме",
     settings: "Настройки",
     settingsHint: "Настройки (Ctrl+,)",
   },
@@ -60,6 +56,28 @@ export default {
     sessions: (n: number) => `${num(n)} ${word(n, "сессия", "сессии", "сессий")}`,
     lastAchievement: "Последнее достижение",
     openDetails: (title: string) => `Открыть страницу ${title}`,
+  },
+
+  freeTime: {
+    title: "У меня есть",
+    choose: "Свободное время",
+    evening: "Весь вечер",
+    more: "Другие идеи",
+    none: "На это время предложить нечего. Ludex узнаёт, сколько длятся ваши сессии, пока вы играете.",
+    fit: {
+      finish: (time: string) => `До конца сюжета около ${time}`,
+      whole: (time: string) => `Весь сюжет примерно за ${time}`,
+      usual: (time: string) => `Ваши сессии длятся около ${time}`,
+      quick: "Подходит для коротких сессий",
+      go: (time: string) => `Уже начата, до конца сюжета ${time}`,
+      start: (time: string) => `Хватит, чтобы втянуться, сюжет: ${time}`,
+    },
+    finish: {
+      day: (date: string) => `Конец сюжета: около ${date}`,
+      month: (month: string) => `Конец сюжета: примерно ${month}`,
+      next: "Конец сюжета: в следующей сессии",
+    },
+    pace: (time: string, parts: number | null) => `В вашем темпе: ${time} в неделю${parts && parts > 1 ? `, ещё ${num(parts)} ${word(parts, "сессия", "сессии", "сессий")}` : ""}`,
   },
 
   explore: {
@@ -137,6 +155,37 @@ export default {
     uninstall: "Удалить…",
   },
 
+  discover: {
+    askTitle: "Игры на ваш вкус",
+    askBody: "Ludex запрашивает у Steam игры с высокими оценками в жанрах, которые вам нравятся, а затем отбирает их на этом ПК. Без вашего согласия ничего не отправляется.",
+    sent: "Что увидит Steam",
+    askNote: "Ваши игры, время в игре и аккаунт не передаются. Steam также видит ваш IP-адрес, как при любом подключении. Прекратить это можно в любой момент.",
+    allow: "Найти идеи",
+    loading: "Ищем идеи в Steam…",
+    unknownTitle: "Ludex ещё не знает ваш вкус",
+    unknownBody: "Играйте, ставьте оценки или добавляйте игры в избранное: идеи появятся на основе тех, что вам нравятся.",
+    noneTitle: "Пока идей больше нет",
+    noneBody: "Найденные игры у вас уже есть, или вы их отклонили. Список обновляется раз в день.",
+    partial: "Steam передал не всё: список неполный.",
+    retry: "Повторить",
+    hero: "Идея дня",
+    because: (title: string) => `Потому что вам нравится ${title}`,
+    taste: "В вашем вкусе",
+    reviews: (percent: number, count: string) => `${percent}% положительных отзывов из ${count}`,
+    free: "Бесплатно",
+    wish: "В список желаемого",
+    skip: "Не для меня",
+    skipLabel: (title: string) => `${title}: не для меня`,
+    skipped: (title: string) => `${title}: больше не предлагаем`,
+    openLabel: (text: string) => `${text}. Открыть в Steam`,
+    filter: "Фильтр идей",
+    filters: { all: "Все", sale: "Со скидкой", cheap: "Дешевле 10 €", free: "Бесплатные", recent: "Вышли за последний год" },
+    more: (n: number) => `Показать ещё ${num(n)}`,
+    source: "Цены и отзывы из магазина Steam.",
+    showSkipped: (n: number) => (n === 1 ? "Показать отклонённую игру" : `Показать отклонённые игры (${num(n)})`),
+    stop: "Больше не запрашивать у Steam",
+  },
+
   wishlist: {
     title: "Список желаемого",
     owned: "Уже у вас",
@@ -209,8 +258,13 @@ export default {
     checked: (when: string) => `Список обновлён ${when}.`,
     toastOne: (title: string) => `Бесплатно в Epic: ${title}`,
     toastMany: (n: number) => `${num(n)} ${word(n, "бесплатная игра", "бесплатные игры", "бесплатных игр")} в Epic`,
-    toastDetail: "Заберите их в разделе «Список желаемого».",
+    toastDetail: "Заберите их в разделе «Находки», вкладка «Раздачи».",
     ownedLabel: "уже у вас",
+  },
+
+  offers: {
+    emptyTitle: "Сейчас раздач нет",
+    emptyBody: "Бесплатные игры Epic и других магазинов появляются здесь, как только начинается раздача. Выключить или снова включить это можно в настройках.",
   },
 
   giveaways: {

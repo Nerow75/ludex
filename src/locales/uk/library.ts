@@ -23,9 +23,6 @@ export default {
     expandHint: "Розгорнути панель (Ctrl+B)",
     collapseHint: "Згорнути панель (Ctrl+B)",
     groups: {
-      activity: "Активність",
-      memories: "Яскраві моменти",
-      tools: "Інструменти",
       mine: "Мої колекції",
       steam: "Колекції Steam",
     },
@@ -35,7 +32,6 @@ export default {
     newCollectionPlaceholder: "Назва колекції",
     couch: "Диванний режим",
     couchHint: "Диванний режим, для телевізора (F11)",
-    report: "Повідомити про проблему",
     settings: "Параметри",
     settingsHint: "Налаштування (Ctrl+,)",
   },
@@ -63,6 +59,29 @@ export default {
     sessions: (n: number) => `${num(n)} ${pl(n, { one: "сесія", few: "сесії", many: "сесій", other: "сесії" })}`,
     lastAchievement: "Останнє досягнення",
     openDetails: (title: string) => `Відкрити сторінку ${title}`,
+  },
+
+  freeTime: {
+    title: "У мене є",
+    choose: "Вільний час",
+    evening: "Увесь вечір",
+    more: "Інші ідеї",
+    none: "На такий час поки нічого порадити. Ludex дізнається, скільки тривають ваші сесії, поки ви граєте.",
+    fit: {
+      finish: (time: string) => `До кінця сюжету близько ${time}`,
+      whole: (time: string) => `Увесь сюжет приблизно за ${time}`,
+      usual: (time: string) => `Ваші сесії тривають близько ${time}`,
+      quick: "Підходить для коротких сесій",
+      go: (time: string) => `У процесі, ще ${time} сюжету`,
+      start: (time: string) => `Вистачить, щоб добре почати, сюжет: ${time}`,
+    },
+    finish: {
+      day: (date: string) => `Фінал сюжету: близько ${date}`,
+      month: (month: string) => `Фінал сюжету: приблизно ${month}`,
+      next: "Фінал сюжету: наступна сесія",
+    },
+    pace: (time: string, parts: number | null) =>
+      `У вашому темпі: ${time} на тиждень${parts && parts > 1 ? `, ще ${num(parts)} ${pl(parts, { one: "сесія", few: "сесії", many: "сесій", other: "сесії" })}` : ""}`,
   },
 
   explore: {
@@ -140,6 +159,37 @@ export default {
     uninstall: "Видалити…",
   },
 
+  discover: {
+    askTitle: "Ігри, підібрані на ваш смак",
+    askBody: "Ludex запитує у Steam ігри з високими оцінками в жанрах, які вам подобаються, а потім сортує їх на цьому ПК. Без вашої згоди нічого не надсилається.",
+    sent: "Що побачить Steam",
+    askNote: "Ваших ігор, часу в грі та акаунта там немає. Steam бачить також вашу IP-адресу, як і за будь-якого з’єднання. Вимкнути це можна будь-коли.",
+    allow: "Знайти ідеї",
+    loading: "Шукаємо ідеї у Steam…",
+    unknownTitle: "Ludex ще не знає ваших смаків",
+    unknownBody: "Грайте, оцінюйте ігри або додавайте їх в обране: ідеї з’являться на основі тих, які вам подобаються.",
+    noneTitle: "Поки що ідей більше немає",
+    noneBody: "Знайдені ігри у вас уже є, або ви їх відхилили. Список оновлюється раз на день.",
+    partial: "Steam передав не все: список неповний.",
+    retry: "Спробувати ще раз",
+    hero: "Ідея дня",
+    because: (title: string) => `Бо вам подобається ${title}`,
+    taste: "На ваш смак",
+    reviews: (percent: number, count: string) => `${percent}% схвальних відгуків із ${count}`,
+    free: "Безкоштовно",
+    wish: "Додати до бажаного",
+    skip: "Не для мене",
+    skipLabel: (title: string) => `${title}: не для мене`,
+    skipped: (title: string) => `Ludex більше не радитиме ${title}`,
+    openLabel: (text: string) => `${text}. Відкрити у Steam`,
+    filter: "Фільтрувати ідеї",
+    filters: { all: "Усі", sale: "Зі знижкою", cheap: "До 10 €", free: "Безкоштовні", recent: "Вийшли за останній рік" },
+    more: (n: number) => `Показати ще ${num(n)}`,
+    source: "Ціни та відгуки з крамниці Steam.",
+    showSkipped: (n: number) => (n === 1 ? "Показати відхилену гру" : `Показати ${num(n)} ${pl(n, { one: "відхилену гру", few: "відхилені гри", many: "відхилених ігор", other: "відхиленої гри" })}`),
+    stop: "Більше не звертатися до Steam",
+  },
+
   wishlist: {
     title: "Бажане",
     owned: "Уже ваша",
@@ -212,8 +262,13 @@ export default {
     checked: (when: string) => `Список перевірено ${when}.`,
     toastOne: (title: string) => `Безкоштовно в Epic: ${title}`,
     toastMany: (n: number) => `${num(n)} ${pl(n, { one: "безкоштовна гра", few: "безкоштовні гри", many: "безкоштовних ігор", other: "безкоштовної гри" })} в Epic`,
-    toastDetail: "Заберіть їх у розділі «Бажане».",
+    toastDetail: "Заберіть їх у розділі «Знахідки», вкладка «Безкоштовні ігри».",
     ownedLabel: "уже ваша",
+  },
+
+  offers: {
+    emptyTitle: "Зараз безкоштовних ігор немає",
+    emptyBody: "Безкоштовні ігри з Epic та інших крамниць з’являтимуться тут, щойно їх почнуть роздавати. Вимкнути або знову ввімкнути це можна в налаштуваннях.",
   },
 
   giveaways: {

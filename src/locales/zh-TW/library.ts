@@ -18,9 +18,6 @@ export default {
     expandHint: "展開側邊欄 (Ctrl+B)",
     collapseHint: "收合側邊欄 (Ctrl+B)",
     groups: {
-      activity: "動態",
-      memories: "精彩回憶",
-      tools: "工具",
       mine: "我的收藏集",
       steam: "Steam 收藏集",
     },
@@ -30,7 +27,6 @@ export default {
     newCollectionPlaceholder: "收藏集名稱",
     couch: "沙發模式",
     couchHint: "沙發模式，適合在電視上使用 (F11)",
-    report: "回報問題",
     settings: "設定",
     settingsHint: "設定 (Ctrl+,)",
   },
@@ -58,6 +54,28 @@ export default {
     sessions: (n: number) => `遊玩 ${num(n)} 次`,
     lastAchievement: "最新成就",
     openDetails: (title: string) => `開啟《${title}》的詳細資訊`,
+  },
+
+  freeTime: {
+    title: "我有",
+    choose: "空閒時間",
+    evening: "整個晚上",
+    more: "換一批",
+    none: "這段時間沒有適合推薦的遊戲。隨著你遊玩，Ludex 會逐漸了解你每次玩多久。",
+    fit: {
+      finish: (time: string) => `主線約剩 ${time}`,
+      whole: (time: string) => `約 ${time} 可玩完整個主線`,
+      usual: (time: string) => `你每次大約玩 ${time}`,
+      quick: "適合短時間玩幾場",
+      go: (time: string) => `進行中，主線還剩 ${time}`,
+      start: (time: string) => `時間夠你好好開始，主線 ${time}`,
+    },
+    finish: {
+      day: (date: string) => `預計 ${date}前後完成主線`,
+      month: (month: string) => `預計 ${month}前後完成主線`,
+      next: "下次遊玩就能完成主線",
+    },
+    pace: (time: string, parts: number | null) => `照你的步調：每週 ${time}${parts && parts > 1 ? `，還要玩 ${num(parts)} 次` : ""}`,
   },
 
   explore: {
@@ -135,6 +153,37 @@ export default {
     uninstall: "解除安裝…",
   },
 
+  discover: {
+    askTitle: "依你的口味挑選遊戲",
+    askBody: "Ludex 會向 Steam 查詢你喜歡的類型中評價良好的遊戲，再於這台電腦上進行篩選。在你同意之前，不會傳送任何資料。",
+    sent: "Steam 會看到的內容",
+    askNote: "不包含你的遊戲、遊戲時數或帳戶。與任何連線一樣，Steam 也會看到你的 IP 位址。你隨時可以停止。",
+    allow: "尋找推薦",
+    loading: "正在 Steam 上尋找推薦…",
+    unknownTitle: "Ludex 還不了解你的口味",
+    unknownBody: "玩遊戲、為遊戲評分，或將一些遊戲加入我的最愛：Ludex 會根據你喜歡的遊戲來推薦。",
+    noneTitle: "目前沒有更多推薦",
+    noneBody: "找到的遊戲你都已擁有，或已表示不感興趣。清單每天會重新讀取一次。",
+    partial: "Steam 沒有傳回所有資料：清單不完整。",
+    retry: "再試一次",
+    hero: "今日推薦",
+    because: (title: string) => `因為你喜歡《${title}》`,
+    taste: "合你口味",
+    reviews: (percent: number, count: string) => `${count} 則評論中有 ${percent}% 為好評`,
+    free: "免費",
+    wish: "加入願望清單",
+    skip: "不感興趣",
+    skipLabel: (title: string) => `對《${title}》不感興趣`,
+    skipped: (title: string) => `不會再推薦《${title}》`,
+    openLabel: (text: string) => `${text}。在 Steam 中檢視`,
+    filter: "篩選推薦",
+    filters: { all: "全部", sale: "特價中", cheap: "低於 €10", free: "免費", recent: "近一年推出" },
+    more: (n: number) => `再顯示 ${num(n)} 款`,
+    source: "價格與評論來自 Steam 商店。",
+    showSkipped: (n: number) => `重新顯示你不感興趣的 ${num(n)} 款遊戲`,
+    stop: "停止向 Steam 查詢",
+  },
+
   wishlist: {
     title: "願望清單",
     owned: "已擁有",
@@ -207,8 +256,13 @@ export default {
     checked: (when: string) => `清單查詢時間：${when}。`,
     toastOne: (title: string) => `Epic 免費遊戲：${title}`,
     toastMany: (n: number) => `Epic 有 ${num(n)} 款免費遊戲`,
-    toastDetail: "前往「願望清單」區段領取。",
+    toastDetail: "前往「發現」的「免費遊戲」領取。",
     ownedLabel: "已擁有",
+  },
+
+  offers: {
+    emptyTitle: "目前沒有免費遊戲",
+    emptyBody: "Epic 與其他商店一有免費遊戲，就會顯示在這裡。你可以在「設定」中關閉或重新開啟此功能。",
   },
 
   giveaways: {

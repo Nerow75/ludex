@@ -56,8 +56,11 @@ export default {
       sheet: "開啟或關閉遊戲的詳細資訊",
       actions: "開啟遊戲的選單",
       favorite: "加入我的最愛或從中移除",
+      pick: "選取多款遊戲",
+      pickAll: "選取目前顯示的所有遊戲",
       search: "搜尋遊戲",
       section: "前往側邊欄的區段",
+      trail: "回到上一個畫面，或前往下一個畫面",
       sidebar: "收合或展開側邊欄",
       text: "放大、縮小或重設文字",
       add: "新增遊戲",
@@ -220,7 +223,7 @@ export default {
       update: { label: "Ludex 新版本", detail: "Ludex 更新已可安裝。" },
       savesError: { label: "存檔備份失敗", detail: "遊玩結束後的自動備份失敗。" },
       sale: { label: "願望清單特價", detail: "願望清單中的遊戲開始特價，價格每天查詢一次。" },
-      freeGames: { label: "免費贈送的遊戲", detail: "Epic、Steam、GOG 與其他大型商店免費贈送的新遊戲。關閉時，只有在你開啟「願望清單」區段時才會讀取商店。" },
+      freeGames: { label: "免費贈送的遊戲", detail: "Epic、Steam、GOG 與其他大型商店免費贈送的新遊戲。關閉時，只有在你開啟「免費遊戲」分頁時才會讀取商店。" },
     },
   },
 
@@ -233,6 +236,8 @@ export default {
     pricesHelp: "Steam 價格每天查詢一次，遊戲開始特價或變成免費時會通知你。",
     keyshops: "同時顯示序號轉售商",
     keyshopsHelp: "Instant Gaming、Eneba、Kinguin 等，其序號並非全都來自發行商。會與官方商店分開顯示。",
+    discover: "推薦值得發現的遊戲",
+    discoverHelp: "「發現」頁面：Steam 會收到你喜歡的類型，但絕不會收到你的遊戲。每天最多讀取一次，而且只在你開啟該頁面時進行。",
     ggdeals: {
       on: "已使用你的金鑰啟用 GG.deals：願望清單中的每款遊戲，以及你搜尋的每款遊戲，下方都會顯示價格。",
       off: "GG.deals 可比較其他商店的價格，只需申請一組個人的免費金鑰。",
@@ -375,6 +380,8 @@ export default {
   },
 
   library: {
+    askResume: "記下玩到哪裡",
+    askResumeHelp: "遊玩滿十分鐘後，Ludex 會在結束時詢問你玩到哪裡。遊戲畫面上不會顯示任何內容。",
     title: "收藏庫",
     hidden: "隱藏的遊戲",
     hiddenByYou: (n: number) => `你隱藏了 ${games(n)}。`,
@@ -447,7 +454,7 @@ export default {
       updates: { name: "Ludex 更新（github.com，測試版則為 api.github.com）", sent: "不傳送任何資料：讀取最新發布的版本，再下載安裝程式。" },
       steam: {
         name: "Steam 公開商店與 API",
-        sent: "遊戲的 Steam 編號 (appid) 與模組編號、需要圖片的遊戲名稱，以及在願望清單中搜尋的文字。成就清單只需要遊戲編號與語言。",
+        sent: "遊戲的 Steam 編號 (appid) 與模組編號、需要圖片的遊戲名稱、在願望清單中搜尋的文字，以及你喜歡的類型（若你開啟「發現」）。成就清單只需要遊戲編號與語言。",
       },
       store: { name: "Microsoft Store 目錄", sent: "不在 Steam 上的遊戲名稱，用來尋找封面。" },
       hltb: { name: "HowLongToBeat", sent: "遊戲名稱，用來查詢破關時間。" },
@@ -465,7 +472,7 @@ export default {
       gridDb: { name: "SteamGridDB（選用，需使用你的金鑰）", sent: "你的金鑰（已在這台電腦上加密），以及遊戲名稱或搜尋的文字，僅在你開啟遊戲的「圖片」視窗時傳送。" },
       giveaways: { name: "GamerPower（Steam 與 Epic 以外免費贈送的遊戲）", sent: "不傳送任何資料：讀取公開的免費贈送遊戲清單。" },
       ggDeals: { name: "GG.deals（選用，需使用你的金鑰）", sent: "你的金鑰（已在這台電腦上加密），以及願望清單中遊戲的 Steam 編號（每天一次），還有你在商店中搜尋的遊戲的 Steam 編號。" },
-      hub: { name: "Ludex 線上空間（選用，ludex.a-nerow.fr）", sent: "沒有個人檔案時：只有你查詢指南的遊戲名稱。有個人檔案時：暱稱、你分享的數據、好友邀請與指南。" },
+      hub: { name: "Ludex 線上空間（選用，ludex.a-nerow.fr）", sent: "沒有個人檔案時：只有你查詢指南或評價的遊戲名稱。有個人檔案時：暱稱、你分享的數據、好友邀請、指南、已發布的評價，以及你開啟其頁面的遊戲名稱。" },
       images: { name: "Steam、Microsoft Store 與 Epic 圖片", sent: "所顯示圖片的網址，僅此而已。" },
       accounts: {
         name: "GOG 與 Epic Games 帳戶、Steam Web API 金鑰（選用，預設關閉）",

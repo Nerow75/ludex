@@ -18,9 +18,6 @@ export default {
     expandHint: "ขยายแถบด้านข้าง (Ctrl+B)",
     collapseHint: "ย่อแถบด้านข้าง (Ctrl+B)",
     groups: {
-      activity: "กิจกรรม",
-      memories: "ความทรงจำ",
-      tools: "เครื่องมือ",
       mine: "คอลเลกชัน",
       steam: "คอลเลกชัน Steam",
     },
@@ -30,7 +27,6 @@ export default {
     newCollectionPlaceholder: "ชื่อคอลเลกชัน",
     couch: "โหมดทีวี",
     couchHint: "โหมดทีวี เล่นเต็มจอบนทีวี (F11)",
-    report: "แจ้งปัญหา",
     settings: "การตั้งค่า",
     settingsHint: "การตั้งค่า (Ctrl+,)",
   },
@@ -58,6 +54,28 @@ export default {
     sessions: (n: number) => `${num(n)} เซสชัน`,
     lastAchievement: "รางวัลความสำเร็จล่าสุด",
     openDetails: (title: string) => `เปิดรายละเอียดของ ${title}`,
+  },
+
+  freeTime: {
+    title: "มีเวลา",
+    choose: "เวลาว่าง",
+    evening: "ทั้งเย็น",
+    more: "ไอเดียอื่น",
+    none: "ยังไม่มีเกมแนะนำสำหรับเวลานี้ ยิ่งคุณเล่น Ludex ยิ่งรู้ว่าเซสชันของคุณนานแค่ไหน",
+    fit: {
+      finish: (time: string) => `เหลือเนื้อเรื่องประมาณ ${time}`,
+      whole: (time: string) => `จบเนื้อเรื่องได้ในประมาณ ${time}`,
+      usual: (time: string) => `คุณเล่นครั้งละประมาณ ${time}`,
+      quick: "เล่นทีละสั้นๆ ได้",
+      go: (time: string) => `กำลังเล่น เหลือเนื้อเรื่อง ${time}`,
+      start: (time: string) => `มีเวลาเริ่มเล่นแบบจริงจัง เนื้อเรื่อง ${time}`,
+    },
+    finish: {
+      day: (date: string) => `น่าจะจบเนื้อเรื่องราว ${date}`,
+      month: (month: string) => `น่าจะจบเนื้อเรื่องราว ${month}`,
+      next: "จบเนื้อเรื่องได้ในเซสชันหน้า",
+    },
+    pace: (time: string, parts: number | null) => `ถ้าเล่นเท่าเดิม: สัปดาห์ละ ${time}${parts && parts > 1 ? ` อีก ${num(parts)} เซสชัน` : ""}`,
   },
 
   explore: {
@@ -135,6 +153,37 @@ export default {
     uninstall: "ถอนการติดตั้ง…",
   },
 
+  discover: {
+    askTitle: "เกมที่เลือกมาตามรสนิยมคุณ",
+    askBody: "Ludex จะขอรายชื่อเกมคะแนนดีในแนวที่คุณชอบจาก Steam แล้วคัดเลือกในพีซีเครื่องนี้ ไม่มีการส่งอะไรจนกว่าคุณจะอนุญาต",
+    sent: "สิ่งที่ Steam จะเห็น",
+    askNote: "ไม่รวมเกม เวลาเล่น หรือบัญชีของคุณ Steam จะเห็นที่อยู่ IP ของคุณด้วย เช่นเดียวกับการเชื่อมต่อทั่วไป หยุดได้ทุกเมื่อที่ต้องการ",
+    allow: "หาไอเดีย",
+    loading: "กำลังหาไอเดียบน Steam…",
+    unknownTitle: "Ludex ยังไม่รู้รสนิยมของคุณ",
+    unknownBody: "เล่นเกม ให้คะแนน หรือเพิ่มในรายการโปรด แล้วไอเดียจะมาจากเกมที่คุณชอบ",
+    noneTitle: "ตอนนี้ไม่มีไอเดียเพิ่มแล้ว",
+    noneBody: "เกมที่พบเป็นเกมที่คุณมีอยู่แล้วหรือเคยปัดทิ้งไป รายการจะถูกอ่านใหม่วันละครั้ง",
+    partial: "Steam ส่งข้อมูลมาไม่ครบ รายการนี้จึงไม่สมบูรณ์",
+    retry: "ลองอีกครั้ง",
+    hero: "ไอเดียประจำวัน",
+    because: (title: string) => `เพราะคุณชอบ ${title}`,
+    taste: "ตรงกับรสนิยมคุณ",
+    reviews: (percent: number, count: string) => `รีวิวแง่บวก ${percent}% จาก ${count} รีวิว`,
+    free: "ฟรี",
+    wish: "เพิ่มในสิ่งที่อยากได้",
+    skip: "ไม่ใช่แนวฉัน",
+    skipLabel: (title: string) => `${title}: ไม่ใช่แนวฉัน`,
+    skipped: (title: string) => `จะไม่แนะนำ ${title} อีก`,
+    openLabel: (text: string) => `${text} ดูใน Steam`,
+    filter: "กรองไอเดีย",
+    filters: { all: "ทั้งหมด", sale: "ลดราคา", cheap: "ต่ำกว่า €10", free: "ฟรี", recent: "ออกในปีที่ผ่านมา" },
+    more: (n: number) => `แสดงอีก ${num(n)} เกม`,
+    source: "ราคาและรีวิวจากร้านค้า Steam",
+    showSkipped: (n: number) => (n === 1 ? "แสดงเกมที่คุณปัดทิ้ง" : `แสดง ${num(n)} เกมที่คุณปัดทิ้ง`),
+    stop: "เลิกขอข้อมูลจาก Steam",
+  },
+
   wishlist: {
     title: "สิ่งที่อยากได้",
     owned: "มีอยู่แล้ว",
@@ -207,8 +256,13 @@ export default {
     checked: (when: string) => `ตรวจสอบรายการ${when}`,
     toastOne: (title: string) => `ฟรีบน Epic: ${title}`,
     toastMany: (n: number) => `เกมฟรี ${num(n)} เกมบน Epic`,
-    toastDetail: "กดรับได้จากส่วนสิ่งที่อยากได้",
+    toastDetail: "กดรับได้จาก “ค้นพบ” แท็บ “เกมแจกฟรี”",
     ownedLabel: "มีอยู่แล้ว",
+  },
+
+  offers: {
+    emptyTitle: "ตอนนี้ไม่มีเกมแจกฟรี",
+    emptyBody: "เกมฟรีจาก Epic และที่อื่นจะแสดงที่นี่ทันทีที่มี ปิดหรือเปิดการติดตามนี้ได้ในการตั้งค่า",
   },
 
   giveaways: {
