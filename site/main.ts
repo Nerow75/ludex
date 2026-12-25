@@ -1,9 +1,5 @@
 import "@fontsource-variable/sn-pro";
-import "@fontsource-variable/geist-mono";
-import "@fontsource-variable/tektur";
-import "@fontsource-variable/pixelify-sans";
-import "@fontsource-variable/fredoka";
-import "@fontsource-variable/bodoni-moda/opsz.css";
+import { offerShare } from "./share";
 
 const HEROES = import.meta.glob<string>("./img/heroes/*.webp", { eager: true, query: "?url", import: "default" });
 const LOGOS = import.meta.glob<string>("./img/logos/*.webp", { eager: true, query: "?url", import: "default" });
@@ -21,11 +17,25 @@ async function swap(img: HTMLImageElement, src: string) {
   if (img.dataset.next === src) img.src = src;
 }
 
+function fonts() {
+  const seen = new IntersectionObserver(([entry]) => {
+    if (!entry.isIntersecting) return;
+    seen.disconnect();
+    void import("./fonts");
+  }, { rootMargin: "900px" });
+  seen.observe(one("#themes"));
+}
+
 function themes() {
   const color = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
   const view = one<HTMLImageElement>("[data-theme-view]");
   const show = (theme: string) => {
     root.dataset.theme = theme;
+    for (const link of many<HTMLAnchorElement>("[data-try]")) {
+      const address = new URL(link.href);
+      address.searchParams.set("theme", theme);
+      link.href = address.href;
+    }
     color?.setAttribute("content", getComputedStyle(root).getPropertyValue("--lx-bg").trim());
     void swap(view, VIEWS[`./img/themes/${root.lang}/${theme}.webp`]);
   };
@@ -79,7 +89,10 @@ function couch() {
   const row = one(".tv__row", tv);
   const calm = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
   let current = 0;
+  let ending = 0;
   const choose = (index: number, focus: boolean) => {
+    window.clearTimeout(ending);
+    tv.classList.remove("is-starting");
     current = Math.max(0, Math.min(buttons.length - 1, index));
     const button = buttons[current];
     buttons.forEach((other, i) => {
@@ -94,7 +107,15 @@ function couch() {
     const item = button.parentElement!;
     row.scrollTo({ left: item.offsetLeft - row.clientWidth / 2 + item.clientWidth / 2, behavior: calm() ? "auto" : "smooth" });
   };
+  const launch = one("[data-launch]", tv);
   const start = () => {
+    window.clearTimeout(ending);
+    tv.classList.add("is-starting");
+    launch.textContent = tv.dataset.starting!;
+    ending = window.setTimeout(() => {
+      launch.textContent = tv.dataset.running!;
+      ending = window.setTimeout(() => tv.classList.remove("is-starting"), 1700);
+    }, 1600);
     hint.textContent = tv.dataset.started!.replace("{game}", buttons[current].ariaLabel ?? "");
     act(one("[data-pet]", tv.parentElement!), "is-jump");
   };
@@ -149,16 +170,28 @@ function links() {
   for (const link of many("[data-download]")) {
     link.addEventListener("click", () => setTimeout(() => one("#installer").scrollIntoView(), 600));
   }
-  const share = one<HTMLButtonElement>("[data-share]");
-  if ("share" in navigator && matchMedia("(pointer: coarse)").matches && !/Windows/.test(navigator.userAgent)) {
-    share.hidden = false;
-    share.addEventListener("click", () => void navigator.share({ title: document.title, url: location.href }).catch(() => undefined));
-  }
+  offerShare(one<HTMLButtonElement>("[data-share]"));
 }
 
+function menu() {
+  const box = one<HTMLDetailsElement>("[data-menu]");
+  const close = () => (box.open = false);
+  for (const link of many("a", box)) link.addEventListener("click", close);
+  document.addEventListener("pointerdown", (event) => {
+    if (!box.contains(event.target as Node)) close();
+  });
+  box.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape") return;
+    close();
+    one("summary", box).focus();
+  });
+}
+
+fonts();
 themes();
 gather();
 pets();
 couch();
 shelves();
 links();
+menu();

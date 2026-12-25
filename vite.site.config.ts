@@ -9,7 +9,7 @@ const pages: Plugin = {
     order: "pre",
     async handler(html, { path }) {
       const { module } = await runnerImport<typeof import("./site/render")>("./site/render.tsx", { plugins: [react()] });
-      return module.render(html, path.includes("/en/") ? "en" : "fr", process.env.SITE_URL);
+      return module.render(html, path.includes("/en/") ? "en" : "fr", process.env.SITE_URL, path.includes("/essai/") ? "try" : "home");
     },
   },
 };
@@ -32,6 +32,6 @@ export default defineConfig({
     outDir: "../dist-site",
     emptyOutDir: true,
     assetsInlineLimit: 0,
-    rollupOptions: { input: { fr: "site/index.html", en: "site/en/index.html" } },
+    rollupOptions: { input: { fr: "site/index.html", en: "site/en/index.html", essai: "site/essai/index.html", try: "site/en/essai/index.html" } },
   },
 });

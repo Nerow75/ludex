@@ -2,6 +2,9 @@ import { describe, expect, it } from "vitest";
 import { COUCH, END_SHELF, SHELF } from "./games";
 import { LINKS, NEXT_VERSION, RELEASE } from "./links";
 import { render } from "./render";
+import { ABOUT } from "./essai/appli/about";
+import { achievementsOf, library, NOT_INSTALLED } from "./essai/appli/library";
+import { journalOf, recapOf, retroOf, sessionsOf, statsOf } from "./essai/appli/past";
 import { PIECES, WINDOWS } from "./layout";
 import { head, robots, sitemap } from "./seo";
 import { fill, TEXTS } from "./texts";
@@ -105,8 +108,8 @@ describe("référencement", () => {
 
   it("donne le plan des deux langues aux moteurs de recherche", () => {
     const plan = sitemap("https://exemple.fr");
-    expect(all(plan, /<loc>([^<]+)</g)).toEqual(["https://exemple.fr/", "https://exemple.fr/en/"]);
-    expect(all(plan, /hreflang="([^"]+)"/g)).toEqual(["fr", "en", "x-default", "fr", "en", "x-default"]);
+    expect(all(plan, /<loc>([^<]+)</g)).toEqual(["https://exemple.fr/", "https://exemple.fr/en/", "https://exemple.fr/essai/", "https://exemple.fr/en/essai/"]);
+    expect(all(plan, /hreflang="([^"]+)"/g)).toEqual(Array.from({ length: 4 }, () => ["fr", "en", "x-default"]).flat());
     expect(robots("https://exemple.fr/")).toContain("Sitemap: https://exemple.fr/sitemap.xml");
   });
 });
@@ -140,5 +143,68 @@ describe("bibliothèque d'exemple", () => {
         expect(item[view].x + item[view].width).toBeLessThanOrEqual(100);
       }
     }
+  });
+});
+
+describe.each(LANGS)("page d'essai (%s)", (lang) => {
+  const html = render(SHELL, lang, "https://exemple.fr", "try");
+
+  it("a son titre, sa description et son adresse", () => {
+    expect(TEXTS[lang].demo.title.length).toBeLessThanOrEqual(60);
+    expect(TEXTS[lang].demo.description.length).toBeLessThanOrEqual(160);
+    expect(all(html, /<(h1)[ >]/g)).toHaveLength(1);
+    expect(html).toContain(`rel="canonical" href="https://exemple.fr/${lang === "fr" ? "" : "en/"}essai/"`);
+  });
+
+  it("dit que la bibliothèque est inventée et montre une étape à la fois", () => {
+    expect(html.replace(/&#x27;/g, "'")).toContain(TEXTS[lang].demo.note);
+    const steps = all(html, /data-mission="([^"]+)"/g);
+    expect(steps).toHaveLength(4);
+    expect(all(html, /data-step="([^"]+)"/g)).toEqual(steps);
+  });
+
+  it("s'ouvre depuis la page d'accueil", () => {
+    expect(all(PAGES[lang], /href="(essai\/[^"]*)"/g)).toEqual(["essai/", "essai/", "essai/?couch"]);
+  });
+});
+
+describe.each(LANGS)("bibliothèque de l'essai (%s)", (lang) => {
+  const games = library(lang);
+  const sessions = sessionsOf(games);
+
+  it("a une jaquette et un texte pour chaque jeu, sans doublon", () => {
+    expect(new Set(games.map((game) => game.id)).size).toBe(games.length);
+    for (const game of games) {
+      expect(game.coverUrl).toBeTruthy();
+      if (!game.emulation) expect(game.details?.description).toBe(ABOUT[game.platformId][lang]);
+    }
+    for (const id of NOT_INSTALLED) expect(games.map((game) => game.platformId)).not.toContain(id);
+  });
+
+  it("n'a ni tiret long ni ponctuation détachée dans ses textes", () => {
+    for (const text of Object.values(ABOUT).map((one) => one[lang])) {
+      expect(text).not.toMatch(/[\u2013\u2014]/);
+      if (lang === "fr") expect(text).not.toMatch(/ [?!:;»%]|« /);
+    }
+  });
+
+  it("compte autant de succès débloqués que la fiche en annonce", () => {
+    for (const game of games.filter((one) => one.achievements)) {
+      const list = achievementsOf(game, lang);
+      expect(list).toHaveLength(game.achievements!.total);
+      expect(list.filter((one) => one.unlocked)).toHaveLength(game.achievements!.unlocked);
+    }
+  });
+
+  it("raconte la même année dans les statistiques, le récap et le journal", () => {
+    const known = new Set(games.map((game) => game.id));
+    for (const session of sessions) expect(known).toContain(session.gameId);
+    const year = recapOf(sessions, [], "year", 0);
+    expect(retroOf(sessions, [], [], 0).months.reduce((total, month) => total + month.secs, 0)).toBe(year.totalSecs);
+    expect(year.days.reduce((total, secs) => total + secs, 0)).toBe(year.totalSecs);
+    expect(statsOf(sessions, []).months).toHaveLength(12);
+    const first = journalOf(sessions, games, () => [], null, null);
+    const second = journalOf(sessions, games, () => [], first.next, null);
+    expect(second.days[0].date < first.days[first.days.length - 1].date).toBe(true);
   });
 });

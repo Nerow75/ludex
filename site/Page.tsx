@@ -1,5 +1,5 @@
-import type { CSSProperties } from "react";
-import { DownloadIcon, LudexMark, PlayIcon } from "../src/components/Icons";
+import type { CSSProperties, ReactNode } from "react";
+import { DownloadIcon, ListIcon, LudexMark, PlayIcon, TvIcon } from "../src/components/Icons";
 import { LauncherIcon } from "../src/components/LauncherIcon";
 import { PLATFORM_LABEL, THEME_LABEL } from "../src/lib/api";
 import { LAUNCHERS, THEMES } from "./app";
@@ -34,6 +34,8 @@ export function Page({ lang }: { lang: SiteLang }) {
       {label}
     </a>
   );
+  const attempt = (label: ReactNode, query = "") => <a className="btn is-roomy" href={`essai/${query}`} data-try>{label}</a>;
+  const anchors = [["comment", x.nav.how], ["apercu", x.nav.tour], ["canape", x.nav.couch], ["themes", x.nav.themes], ["questions", x.nav.faq]];
   const pending = NEXT_VERSION && <p className="pending">{say(x.pending)}</p>;
 
   return (
@@ -46,14 +48,17 @@ export function Page({ lang }: { lang: SiteLang }) {
             Ludex
           </a>
           <nav aria-label={x.nav.label}>
-            <a href="#comment">{x.nav.how}</a>
-            <a href="#apercu">{x.nav.tour}</a>
-            <a href="#canape">{x.nav.couch}</a>
-            <a href="#themes">{x.nav.themes}</a>
-            <a href="#questions">{x.nav.faq}</a>
+            {anchors.map(([id, name]) => <a key={id} href={`#${id}`}>{name}</a>)}
           </nav>
           <a className="top__lang" href={lang === "fr" ? "./en/" : "../"} hrefLang={other} lang={other}>{x.otherLang}</a>
           {download(x.downloadShort, "btn btn--main btn--small")}
+          <details className="menu" data-menu>
+            <summary aria-label={x.nav.menu}><ListIcon /></summary>
+            <nav aria-label={x.nav.label}>
+              {anchors.map(([id, name]) => <a key={id} href={`#${id}`}>{name}</a>)}
+              <a href={lang === "fr" ? "./en/" : "../"} hrefLang={other} lang={other}>{x.otherLang}</a>
+            </nav>
+          </details>
         </div>
       </header>
 
@@ -65,7 +70,8 @@ export function Page({ lang }: { lang: SiteLang }) {
               <p className="lead">{x.hero.text}</p>
               <div className="acts">
                 {download(x.download)}
-                <a className="btn" href="#comment">{x.source}</a>
+                {attempt(x.demo.open)}
+                <a className="btn is-narrow" href="#comment">{x.source}</a>
                 <button className="btn" type="button" data-share hidden>{x.sendLink}</button>
               </div>
               <p className="note">{say(x.hero.note)}</p>
@@ -108,11 +114,15 @@ export function Page({ lang }: { lang: SiteLang }) {
             {x.tour.screens.map((screen) => (
               <article key={screen.id} data-screen={screen.id}>
                 <div className="shot">
-                  <img src={`${up}img/app/${lang}/${screen.id}.webp`} alt={screen.alt} width={2400} height={1500} loading="lazy" decoding="async" />
+                  <img src={`${up}img/app/${lang}/${screen.id}.webp`} srcSet={`${up}img/app/${lang}/${screen.id}-petit.webp 1200w, ${up}img/app/${lang}/${screen.id}.webp 2400w`} sizes="(max-width: 620px) 400px, min(1240px, 92vw)" alt={screen.alt} width={2400} height={1500} loading="lazy" decoding="async" />
                 </div>
                 <Items items={screen.items} className="items--three" />
               </article>
             ))}
+          </div>
+          <div className="tour__try is-roomy">
+            <p>{x.demo.tour}</p>
+            {attempt(x.demo.open)}
           </div>
         </section>
 
@@ -134,7 +144,7 @@ export function Page({ lang }: { lang: SiteLang }) {
             <h2>{x.couch.title}</h2>
             <p>{x.couch.text}</p>
           </div>
-          <div className="tv" data-couch data-started={x.couch.started} data-pad={x.couch.pad} style={{ "--box": COUCH[0].color } as CSSProperties}>
+          <div className="tv" data-couch data-started={x.couch.started} data-starting={x.couch.starting} data-running={x.couch.running} data-pad={x.couch.pad} style={{ "--box": COUCH[0].color } as CSSProperties}>
             <div className="tv__cat" aria-hidden="true"><Pet /></div>
             <div className="tv__screen">
               <img className="tv__back" src={`${up}img/heroes/${COUCH[0].id}.webp`} alt="" width={1600} height={517} loading="lazy" decoding="async" />
@@ -152,10 +162,12 @@ export function Page({ lang }: { lang: SiteLang }) {
                   </li>
                 ))}
               </ul>
+              <p className="tv__launch" aria-hidden="true" data-launch />
             </div>
             <div className="tv__stand" aria-hidden="true" />
           </div>
           <p className="wrap couch__hint" role="status" data-hint>{x.couch.hint}</p>
+          <p className="couch__try">{attempt(<><TvIcon />{x.demo.openCouch}</>, "?couch")}</p>
         </section>
 
         <section className="wrap more">
