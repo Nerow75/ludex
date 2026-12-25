@@ -52,6 +52,8 @@ pub struct UserData {
     pub notes: BTreeMap<String, String>,
     #[serde(deserialize_with = "crate::review::read_map", skip_serializing_if = "BTreeMap::is_empty")]
     pub reviews: BTreeMap<String, crate::review::Review>,
+    #[serde(deserialize_with = "crate::resume::read_map", skip_serializing_if = "BTreeMap::is_empty")]
+    pub resume: BTreeMap<String, crate::resume::Notebook>,
     /// Collections de l'utilisateur, dans l'ordre de création.
     pub collections: Vec<Collection>,
     /// Options de lancement par id de jeu, déjà validées (`launch_args.rs`).
@@ -200,6 +202,7 @@ pub struct Settings {
     /// partie). Actif par défaut ; coupé, un simple toast comme avant. Préférence de l'utilisateur :
     /// suit l'export.
     pub launch_screen: bool,
+    pub ask_resume: bool,
     /// Écran de premier lancement déjà vu. `None` : fichier d'avant ce réglage, tranché au
     /// démarrage par `welcome.rs` (un habitué ne le voit pas).
     #[serde(skip_serializing_if = "Option::is_none")]
@@ -344,6 +347,7 @@ impl Default for Settings {
             quick_shortcut: crate::quick::DEFAULT_SHORTCUT.to_string(),
             couch_fullscreen: false,
             launch_screen: true,
+            ask_resume: true,
             welcome_shown: None,
             scan_allowed: None,
             beta_updates: None,
@@ -460,6 +464,7 @@ impl UserData {
             && self.status.is_empty()
             && self.notes.is_empty()
             && self.reviews.is_empty()
+            && self.resume.is_empty()
             && self.collections.is_empty()
             && self.wishlist.is_empty()
             && self.not_for_me.is_empty()
@@ -604,6 +609,14 @@ impl UserData {
         match review {
             Some(r) => drop(self.reviews.insert(id.to_string(), r)),
             None => drop(self.reviews.remove(id)),
+        }
+    }
+
+    pub fn set_resume(&mut self, id: &str, book: crate::resume::Notebook) {
+        if book.is_empty() {
+            self.resume.remove(id);
+        } else {
+            self.resume.insert(id.to_string(), book);
         }
     }
 
@@ -752,6 +765,7 @@ impl UserData {
             || self.status.contains_key(id)
             || self.notes.contains_key(id)
             || self.reviews.contains_key(id)
+            || self.resume.contains_key(id)
             || self.launch_args.contains_key(id)
             || self.screens.contains_key(id)
             || self.achievement_todo.contains_key(id)
@@ -775,6 +789,7 @@ impl UserData {
         game.status = self.status.get(&game.id).copied();
         game.note = self.notes.get(&game.id).cloned();
         game.review = self.reviews.get(&game.id).cloned();
+        game.resume = self.resume.get(&game.id).cloned();
         game.aliases = self.aliases.get(&game.id).cloned().unwrap_or_default();
         let version = self.versions.get(&game.id).cloned().unwrap_or_default();
         game.link = version.link;
@@ -873,6 +888,7 @@ mod tests {
             ("playtime", serde_json::json!({ "steam:1": 60 })),
             ("launchArgs", serde_json::json!({ "steam:1": "-windowed" })),
             ("screens", serde_json::json!({ "steam:1": { "hdr": true } })),
+            ("resume", serde_json::json!({ "steam:1": { "entries": [{ "at": 5, "text": "au pont" }] } })),
             ("achievementTodo", serde_json::json!({ "steam:1": ["ACH_1"] })),
             ("achievementMarks", serde_json::json!({ "steam:1": { "ACH_1": { "doneAt": 5 } } })),
             ("achievementGoals", serde_json::json!({ "steam:1": [goal] })),

@@ -5,7 +5,7 @@ import { closePage, openPage, slideIn } from "../lib/pageMotion";
 import { cardKey } from "../lib/versions";
 import { ChevronLeftIcon, ChevronRightIcon } from "./Icons";
 
-const PARTS = ".strip__head, .strip__stats, .strip__body";
+const PARTS = ".strip__head, .strip__stats, .pickup, .strip__body";
 
 interface Props {
   game: Game;

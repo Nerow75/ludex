@@ -378,6 +378,8 @@ export default {
   },
 
   library: {
+    askResume: "Pick up where you left off",
+    askResumeHelp: "After a session of ten minutes or more, Ludex asks where you stopped. Nothing is shown over the game.",
     title: "Library",
     hidden: "Hidden games",
     hiddenByYou: (n: number) => `${count(n, "game", "games")} hidden by you.`,

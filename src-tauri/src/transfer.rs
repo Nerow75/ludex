@@ -156,7 +156,7 @@ fn summarize(data: &UserData, sessions: &[PastSession], friends: Option<&Saved>)
         favorites: data.favorites.len(),
         hidden: data.hidden.len(),
         statuses: data.status.len(),
-        notes: data.notes.len(),
+        notes: data.notes.len() + data.resume.values().map(|book| book.entries.len()).sum::<usize>(),
         reviews: data.reviews.len(),
         collections: data.collections.len(),
         manual_games: data.manual.len(),
@@ -472,6 +472,12 @@ fn sanitize(mut data: UserData) -> UserData {
         .filter(|(id, _)| valid_id(id))
         .filter_map(|(id, r)| Some((id, r.clean()?)))
         .collect();
+    data.resume = std::mem::take(&mut data.resume)
+        .into_iter()
+        .filter(|(id, _)| valid_id(id))
+        .map(|(id, book)| (id, book.clean()))
+        .filter(|(_, book)| !book.is_empty())
+        .collect();
     data.launch_args = std::mem::take(&mut data.launch_args)
         .into_iter()
         .filter(|(id, _)| valid_id(id))
@@ -639,6 +645,9 @@ pub fn combine(current: &UserData, incoming: UserData, mode: Mode, seed: u64) ->
             fill(&mut out.launch_args, incoming.launch_args);
             fill(&mut out.screens, incoming.screens);
             fill(&mut out.versions, incoming.versions);
+            for (id, book) in incoming.resume {
+                out.resume.entry(id).or_default().merge(book);
+            }
             for (id, list) in incoming.achievement_todo {
                 let mine = out.achievement_todo.entry(id).or_default();
                 mine.extend(list);
@@ -1396,6 +1405,25 @@ mod tests {
         let merged = combine(&here, there.clone(), Mode::Merge, 0);
         assert_eq!((&merged.versions["steam:1"], &merged.versions["epic:a"]), (&separate, &preferred));
         assert_eq!(combine(&here, there.clone(), Mode::Replace, 0).versions, there.versions);
+    }
+
+    #[test]
+    fn the_notebook_follows_the_export() {
+        use crate::resume::{Entry, Notebook};
+        let book = |entries: &[(u64, &str)]| Notebook { entries: entries.iter().map(|&(at, text)| Entry { at, text: text.into() }).collect(), quiet: false };
+        let mut here = UserData::default();
+        here.set_resume("steam:1", book(&[(20, "ici")]));
+        let mut there = UserData::default();
+        there.set_resume("steam:1", book(&[(20, "ailleurs"), (30, "au \n pont")]));
+        there.set_resume("epic:a", book(&[(5, "camp")]));
+        there.set_resume("bad\n", book(&[(5, "camp")]));
+        let there = sanitize(there);
+        assert_eq!(there.resume.len(), 2);
+        let merged = combine(&here, there.clone(), Mode::Merge, 0);
+        assert_eq!(merged.resume["steam:1"], book(&[(30, "au pont"), (20, "ici")]));
+        assert_eq!(merged.resume["epic:a"], book(&[(5, "camp")]));
+        assert_eq!(summarize(&merged, &[], None).notes, 3);
+        assert_eq!(combine(&here, there.clone(), Mode::Replace, 0).resume, there.resume);
     }
 
     #[test]

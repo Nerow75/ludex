@@ -7,6 +7,7 @@ import { downloads, keepTonight, lastAchievement, moodIdeas, pickTonight, pileGa
 import { downloadDetail, progressBar } from "../lib/install";
 import { t } from "../lib/i18n";
 import { recentGames } from "../lib/library";
+import { latestEntry } from "../lib/resume";
 import { retroSeason } from "../lib/retro";
 import type { SectionContext } from "../lib/sections";
 import { Art, Logo } from "./Art";
@@ -14,7 +15,7 @@ import { Cover } from "./Cover";
 import { CoverActions } from "./CoverActions";
 import { FreeTime } from "./FreeTime";
 import { lastSessionText, useLastSession } from "./GameStrip";
-import { ChevronRightIcon, PlayIcon } from "./Icons";
+import { ChevronRightIcon, NoteIcon, PlayIcon } from "./Icons";
 import { ResumeRow } from "./ResumeRow";
 import { RetroView } from "./RetroView";
 import { useFitting } from "./useFitting";
@@ -132,6 +133,7 @@ function TonightBanner({ tonight, live, habits, openGame, play }: { tonight: Ton
     finish ? finishText(finish) : null,
   ].filter(Boolean);
   const install = installBadge(game.installState);
+  const entry = latestEntry(game);
   return (
     <section className="tonight" aria-labelledby="tonight-title" data-game={game.id}>
       <Art game={game} className="tonight__art" />
@@ -142,6 +144,12 @@ function TonightBanner({ tonight, live, habits, openGame, play }: { tonight: Ton
         </p>
         <Logo game={game} className="tonight__logo" />
         {facts.length > 0 && <p className="tonight__facts" title={last.title}>{facts.join(" · ")}</p>}
+        {entry && (
+          <p className="tonight__resume" title={entry.text}>
+            <NoteIcon />
+            <span><span className="sr-only">{t.fiche.resume.title}, </span>{entry.text}</span>
+          </p>
+        )}
         <div className="tonight__acts">
           <button type="button" className="btn-play" data-nav onClick={() => play(game)} aria-label={t.library.playGame(game.title)}><PlayIcon /> {t.library.play}</button>
           <button type="button" className="btn-ghost" data-nav onClick={() => openGame(game)}>{home.details}</button>

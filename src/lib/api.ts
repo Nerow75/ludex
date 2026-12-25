@@ -119,6 +119,7 @@ export interface Game {
   /** Note perso, `null` : aucune. */
   note: string | null;
   review: Review | null;
+  resume?: Notebook;
   /** Durée de vie (HowLongToBeat) ; `null` tant qu'inconnue. */
   hltb: Hltb | null;
   /** Options de lancement choisies par l'utilisateur (validées côté Rust), `null` : aucune. */
@@ -176,6 +177,15 @@ export interface Review {
   updated: number;
 }
 
+export interface ResumeEntry {
+  at: number;
+  text: string;
+}
+export interface Notebook {
+  entries: ResumeEntry[];
+  quiet?: boolean;
+}
+
 /** Collection : nom et ids des jeux, dans l'ordre d'ajout. */
 export interface Collection {
   id: string;
@@ -218,6 +228,7 @@ export interface SessionEvent {
   phase: SessionPhase;
   playtimeMinutes: number | null;
   playtimeSource: PlaytimeSource | null;
+  finishedSecs?: number;
 }
 
 export const PLATFORM_LABEL: Record<Platform, string> = live(() => t.common.platform);
@@ -305,6 +316,9 @@ export const setVersions = (changes: ({ id: string } & VersionPrefs)[]) => invok
 export const setStatus = (id: string, status: Status | null) => invoke<void>("set_status", { id, status });
 /** Renvoie la note enregistrée (nettoyée), `null` : effacée. */
 export const setNote = (id: string, note: string) => invoke<string | null>("set_note", { id, note });
+export const MAX_RESUME = 300;
+export const writeResume = (id: string, at: number | null, text: string) => invoke<Notebook>("write_resume", { id, at, text });
+export const quietResume = (id: string, value: boolean) => invoke<Notebook>("quiet_resume", { id, value });
 export const setReview = (id: string, review: Review | null) => invoke<Review | null>("set_review", { id, review });
 /** Options de lancement d'un jeu, validées et normalisées côté Rust ; renvoie le texte enregistré (`null` : effacées). */
 export const setLaunchArgs = (id: string, text: string) => invoke<string | null>("set_launch_args", { id, text });
@@ -1259,6 +1273,7 @@ export interface SettingsInfo {
   autoSaves: boolean;
   /** Écran de lancement « cinéma » au clic sur Jouer (vrai par défaut). */
   launchScreen: boolean;
+  askResume: boolean;
   disabledSources: Platform[];
   /** Jeux masqués par l'utilisateur (outils masqués d'office non compris). */
   hiddenGames: number;
@@ -1328,6 +1343,7 @@ export const setLaunchAtStartup = (value: boolean) => invoke<SettingsInfo>("set_
 export const setKeepInTray = (value: boolean) => invoke<SettingsInfo>("set_keep_in_tray", { value });
 export const setDiscordPresence = (value: boolean) => invoke<SettingsInfo>("set_discord_presence", { value });
 export const setDiscordHideName = (value: boolean) => invoke<SettingsInfo>("set_discord_hide_name", { value });
+export const setAskResume = (value: boolean) => invoke<SettingsInfo>("set_ask_resume", { value });
 export const setLaunchScreen = (value: boolean) => invoke<SettingsInfo>("set_launch_screen", { value });
 /** Active ou désactive un launcher, puis rescanne : bibliothèque relue. */
 export const setSourceEnabled = (platform: Platform, value: boolean) => invoke<ScanResult>("set_source_enabled", { platform, value });

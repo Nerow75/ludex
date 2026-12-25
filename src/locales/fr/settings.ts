@@ -380,6 +380,8 @@ export default {
   },
 
   library: {
+    askResume: "Carnet de reprise",
+    askResumeHelp: "Après une partie de dix minutes ou plus, Ludex te demande où tu en étais. Rien ne s'affiche par-dessus le jeu.",
     title: "Bibliothèque",
     hidden: "Jeux masqués",
     hiddenByYou: (n: number) => `${count(n, "jeu masqué", "jeux masqués")} par toi.`,

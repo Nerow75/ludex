@@ -52,6 +52,7 @@ mod recap;
 mod relocate;
 mod requirements;
 mod rest;
+mod resume;
 mod review;
 mod retro;
 mod retro_art;
@@ -1296,6 +1297,8 @@ struct SessionEvent {
     phase: Phase,
     playtime_minutes: Option<u64>,
     playtime_source: Option<PlaytimeSource>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    finished_secs: Option<u64>,
 }
 
 const SESSION_EVENT: &str = "game-session";
@@ -1318,7 +1321,8 @@ fn on_session_update<R: Runtime>(app: &tauri::AppHandle<R>, update: session::Upd
     {
         note_outside(app, past);
     }
-    let mut event = SessionEvent { id: update.game_id, phase: update.phase, playtime_minutes: None, playtime_source: None };
+    let finished_secs = update.finished.as_ref().map(|past| past.secs);
+    let mut event = SessionEvent { id: update.game_id, phase: update.phase, playtime_minutes: None, playtime_source: None, finished_secs };
     if update.credit_secs > 0
         && let Some(state) = app.try_state::<AppState>()
         && let Ok(mut data) = lock(&state.data)
@@ -1362,7 +1366,7 @@ fn game_sessions(state: State<'_, AppState>) -> Vec<SessionEvent> {
         .tracker
         .active()
         .into_iter()
-        .map(|(id, phase)| SessionEvent { id, phase, playtime_minutes: None, playtime_source: None })
+        .map(|(id, phase)| SessionEvent { id, phase, playtime_minutes: None, playtime_source: None, finished_secs: None })
         .collect()
 }
 
@@ -3512,6 +3516,8 @@ pub fn run() {
             set_versions,
             set_note,
             set_review,
+            resume::write_resume,
+            resume::quiet_resume,
             set_launch_args,
             screen::game_screen,
             screen::set_game_screen,
@@ -3562,6 +3568,7 @@ pub fn run() {
             settings::set_language,
             settings::set_notification,
             settings::set_launch_screen,
+            settings::set_ask_resume,
             settings::set_quick_shortcut,
             settings::pause_quick_shortcut,
             settings::set_launch_at_startup,

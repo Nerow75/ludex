@@ -51,6 +51,7 @@ import { downloadDetail } from "../lib/install";
 import { live, t } from "../lib/i18n";
 import { FICHE_TAB_KEY } from "../lib/guide";
 import { achievementPercent, remember, remembered } from "../lib/library";
+import { showsResume } from "../lib/resume";
 import { storyProgress } from "../lib/card";
 import { spatialNext, type Direction } from "../lib/spatial";
 import { inCollection } from "../lib/smart";
@@ -75,6 +76,7 @@ import { VersionsPanel, VersionSwitch } from "./VersionsPanel";
 import { useHabits } from "./useHabits";
 import { RequirementsPanel } from "./RequirementsPanel";
 import { PlayerReviews } from "./PlayerReviews";
+import { ResumePanel } from "./ResumePanel";
 import { ReviewPanel } from "./ReviewPanel";
 import { markFocus, restoreFocus } from "./focus";
 
@@ -113,6 +115,8 @@ interface Props {
   /** Note vide : note effacée. */
   onNote: (game: Game, note: string) => void;
   onReview: (game: Game) => void;
+  onResume: (game: Game, at: number | null, text: string) => Promise<boolean>;
+  onQuietResume: (game: Game, value: boolean) => void;
   /** Alias de recherche séparés par des virgules (vide : effacés). Rejette avec le message de Rust. */
   onAliases: (game: Game, text: string) => Promise<void>;
   /** Genres choisis à la place de ceux de Steam (vide : genres d'origine). */
@@ -809,6 +813,8 @@ export function GameStrip({
   onStatus,
   onNote,
   onReview,
+  onResume,
+  onQuietResume,
   onAliases,
   onGenres,
   onLaunchArgs,
@@ -949,6 +955,10 @@ export function GameStrip({
         )}
         <Stat label={t.fiche.stats.size} value={formatSize(game.sizeOnDisk)} />
       </div>
+
+      {showsResume(game) && (
+        <ResumePanel key={`resume-${game.id}`} game={game} playing={playing} shots={shots} onWrite={onResume} onQuiet={onQuietResume} onAchievements={() => choose("achievements")} />
+      )}
 
       <div className="strip__body">
         <div className="strip__main" data-nav-zone="main">

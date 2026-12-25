@@ -19,6 +19,7 @@ import {
   startLaunch,
   type LaunchView,
 } from "../lib/launch";
+import { latestEntry } from "../lib/resume";
 import { Logo } from "./Art";
 import { LauncherIcon } from "./LauncherIcon";
 import { Mascot } from "./Mascot";
@@ -123,6 +124,7 @@ export function LaunchScreen({ game, alreadyPlaying, error, onClosed, closeRef }
     };
   }, [leave]);
 
+  const entry = latestEntry(game);
   const { status, detail } = launchText(view, game, now);
   const backdrop = launchBackdrop(game);
   const showArt = backdrop.url && !artFailed;
@@ -165,6 +167,12 @@ export function LaunchScreen({ game, alreadyPlaying, error, onClosed, closeRef }
           {view.phase !== "error" && <span className="launch__line" aria-hidden />}
           <span className={`launch__detail ${detail ? "is-on" : ""}`}>{detail ?? " "}</span>
         </div>
+        {entry && view.phase !== "error" && (
+          <p className="launch__resume">
+            <span>{t.fiche.resume.title}</span>
+            <b>{entry.text}</b>
+          </p>
+        )}
         {view.phase === "error" && (
           <button ref={closeBtn} type="button" className="launch__close" onClick={(e) => {
             e.stopPropagation();

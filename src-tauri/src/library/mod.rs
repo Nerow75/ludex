@@ -235,6 +235,8 @@ pub struct Game {
     /// Note perso de l'utilisateur, déjà nettoyée.
     pub note: Option<String>,
     pub review: Option<crate::review::Review>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub resume: Option<crate::resume::Notebook>,
     /// Images choisies par l'utilisateur (`covers.rs`) : jaquette, image de fond.
     pub custom_art: Vec<crate::covers::Kind>,
     /// Durée de vie moyenne (HowLongToBeat, `hltb.rs`), `None` tant qu'inconnue.
@@ -424,6 +426,7 @@ impl Game {
             status: None,
             note: None,
             review: None,
+            resume: None,
             custom_genres: false,
             aliases: Vec::new(),
             custom_art: Vec::new(),

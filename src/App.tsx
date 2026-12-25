@@ -59,7 +59,9 @@ import {
   setHidden,
   setInCollection,
   updateSmartCollection,
+  quietResume,
   setNote,
+  writeResume,
   setReview,
   setAliases,
   setGenres,
@@ -80,6 +82,7 @@ import {
   type Review,
   type ScanResult,
   type SessionEvent,
+  type SettingsInfo,
   type Status,
   type UpdateInfo,
   type WelcomeInfo,
@@ -206,6 +209,8 @@ import { noteTextSize, textSize } from "./lib/theme";
 import CouchMode from "./components/CouchMode";
 import { LaunchScreen } from "./components/LaunchScreen";
 import { outsideLaunchScreen } from "./lib/launch";
+import { asksResume } from "./lib/resume";
+import { ResumeAsk } from "./components/ResumeAsk";
 import { WindowControls } from "./components/WindowControls";
 import { rememberSettingsPage } from "./lib/settingsPages";
 import { formatNumber, t, useLang } from "./lib/i18n";
@@ -331,6 +336,9 @@ export default function App() {
   playingRef.current = playing;
   /** Écran de lancement : réglage des Paramètres (vrai par défaut), puis lancement affiché. */
   const launchScreenOn = useRef(true);
+  const askResumeOn = useRef(true);
+  const gamesNow = useRef<readonly Game[]>([]);
+  const [asking, setAsking] = useState<{ id: string; secs: number } | null>(null);
   const [launching, setLaunching] = useState<{ id: string; key: number; alreadyPlaying: boolean; error: string | null } | null>(null);
   const launchingRef = useRef(launching);
   launchingRef.current = launching;
@@ -357,6 +365,7 @@ export default function App() {
   // Les applis masquées (Wallpaper Engine…) restent dans le scan mais n'apparaissent que dans « Masqués ».
   // Bibliothèque factice (mesures avec beaucoup de jeux) seulement dans une build faite pour : `FAKE_GAMES` vaut 0 sinon.
   const games = useMemo(() => (FAKE_GAMES ? withFakeGames(scan?.games ?? [], FAKE_GAMES) : scan?.games ?? []), [scan]);
+  gamesNow.current = games;
   const cards = useMemo(() => groupVersions(games), [games]);
   const cardOf = useMemo(() => {
     const byId = new Map(cards.flatMap((c) => versionsOf(c).map((v) => [v.id, c] as const)));
@@ -706,6 +715,8 @@ export default function App() {
       });
       if (e.playtimeMinutes !== null) patchGame(e.id, { playtimeMinutes: e.playtimeMinutes, playtimeSource: e.playtimeSource });
       // Partie terminée : relit les launchers (temps de Steam, dernière session) sans prévenir.
+      if (e.phase === "running") setAsking((a) => (a?.id === e.id ? null : a));
+      if (askResumeOn.current && asksResume(gamesNow.current.find((g) => g.id === e.id), e)) setAsking({ id: e.id, secs: e.finishedSecs ?? 0 });
       if (e.phase === "ended") {
         window.clearTimeout(rescan);
         rescan = window.setTimeout(() => alive && refresh(), 10_000);
@@ -879,10 +890,14 @@ export default function App() {
 
   // Réglage « Écran de lancement », gardé côté Rust : relu au démarrage et à chaque changement.
   useEffect(() => {
+    const readChoices = (s: SettingsInfo) => {
+      launchScreenOn.current = s.launchScreen;
+      askResumeOn.current = s.askResume;
+    };
     readSettings()
-      .then((s) => (launchScreenOn.current = s.launchScreen))
+      .then(readChoices)
       .catch(() => {}); // sans réponse, l'écran reste actif (défaut)
-    const unlisten = onSettingsChanged((s) => (launchScreenOn.current = s.launchScreen));
+    const unlisten = onSettingsChanged(readChoices);
     return () => void unlisten.then((stop) => stop()).catch(() => {});
   }, []);
 
@@ -1004,6 +1019,28 @@ export default function App() {
       showToast({ title: t.app.toast.noteFailed, detail: String(e), error: true }, 5000);
     }
   }, [patchGame, showToast]);
+
+  const changeResume = useCallback(async (game: Game, at: number | null, text: string): Promise<boolean> => {
+    const before = game.resume?.entries.find((e) => e.at === at);
+    try {
+      patchGame(game.id, { resume: await writeResume(game.id, at, text) });
+      if (text.trim() || !before) showToast({ title: t.app.toast.resumeSaved });
+      else showUndo(t.app.toast.resumeRemoved, () => void changeResume(game, before.at, before.text));
+      return true;
+    } catch (e) {
+      showToast({ title: t.app.toast.resumeFailed, detail: String(e), error: true }, 5000);
+      return false;
+    }
+  }, [patchGame, showToast, showUndo]);
+
+  const quiet = useCallback(async (game: Game, value: boolean) => {
+    try {
+      patchGame(game.id, { resume: await quietResume(game.id, value) });
+      showUndo(value ? t.app.toast.resumeQuiet(game.title) : t.app.toast.resumeAsks(game.title), () => void quiet(game, !value));
+    } catch (e) {
+      showToast({ title: t.app.toast.resumeFailed, detail: String(e), error: true }, 5000);
+    }
+  }, [patchGame, showToast, showUndo]);
 
   // Rejette avec le message de Rust : la fiche l'affiche sous le champ rouvert.
   const changeAliases = useCallback(async (game: Game, text: string) => {
@@ -2022,6 +2059,8 @@ export default function App() {
       onStatus={changeStatus}
       onNote={changeNote}
       onReview={(game) => setReviewId(game.id)}
+      onResume={changeResume}
+      onQuietResume={quiet}
       onAliases={changeAliases}
       onGenres={changeGenres}
       onLaunchArgs={changeLaunchArgs}
@@ -2076,7 +2115,9 @@ export default function App() {
       })
       .catch((e) => showToast({ title: String(e), error: true }, 5000));
   };
-  const tourId = scan && !scan.partial && !scan.waiting && !welcomeInfo && !showNews && !showCouch && !launching && !reporting && !reviewing && !addingGames && !imagesFor && !batch && !editingProfile && !query
+  const uncluttered = !!scan && !scan.waiting && !welcomeInfo && !showNews && !showCouch && !launching && !reporting && !reviewing && !addingGames && !imagesFor && !batch && !editingProfile;
+  const asked = uncluttered && asking ? games.find((g) => g.id === asking.id) : undefined;
+  const tourId = uncluttered && !scan.partial && !asked && !query
     ? dueTour(tour, place.id, covered)
     : null;
   const tabbed = !!scan && !query && !!screen;
@@ -2573,6 +2614,20 @@ export default function App() {
             changeTour((s) => ({ ...s, on: false }));
             showToast({ title: t.welcome.tour.stopped, detail: t.welcome.tour.stoppedDetail }, 5000);
           }}
+        />
+      )}
+
+      {asked && asking && (
+        <ResumeAsk
+          key={asked.id}
+          game={asked}
+          secs={asking.secs}
+          onSave={(text) => void changeResume(asked, null, text).then((saved) => saved && setAsking(null))}
+          onQuiet={() => {
+            setAsking(null);
+            void quiet(asked, true);
+          }}
+          onClose={() => setAsking(null)}
         />
       )}
 

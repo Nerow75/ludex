@@ -3,6 +3,7 @@ import { hasBuilds } from "../lib/addGames";
 import { gameScreenshots, PLATFORM_LABEL, STATUS_LABEL, type Collection, type Game } from "../lib/api";
 import { formatAchievements, formatPlaytime, installBadge } from "../lib/format";
 import { formatNumber, t } from "../lib/i18n";
+import { latestEntry } from "../lib/resume";
 import { listed, versionLabel } from "../lib/versions";
 import { Logo } from "./Art";
 import type { CouchPanelKind } from "./CouchPanels";
@@ -41,6 +42,7 @@ export function CouchFiche({ game, live, collections, onPlay, onFavorite, onOpen
   const a = game.achievements;
   const h = game.hltb;
   const text = t.extras.couch;
+  const entry = latestEntry(game);
   const stats: [string, string, string | null][] = [
     [text.stats.playtime, formatPlaytime(game.playtimeMinutes), game.playtimeSource === "ludex" ? text.stats.tracked : null],
     [text.stats.lastSession, game.lastPlayed ? last.text : text.neverLaunched, null],
@@ -61,6 +63,12 @@ export function CouchFiche({ game, live, collections, onPlay, onFavorite, onOpen
         <span>{PLATFORM_LABEL[game.platform]}{game.details?.developers[0] ? ` · ${game.details.developers[0]}` : ""}</span>
       </p>
       <Logo game={game} className="couch__logo couch__logo--big" />
+      {entry && (
+        <p className="couch__resume">
+          <span>{t.fiche.resume.title}</span>
+          <b>{entry.text}</b>
+        </p>
+      )}
       {game.details?.description && <p className="couch__desc">{game.details.description}</p>}
       <div className="couch__acts">
         <button type="button" className="btn-play" data-couch-btn="play" onClick={() => onPlay(game)}>

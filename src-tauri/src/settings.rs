@@ -47,6 +47,7 @@ pub struct SettingsInfo {
     auto_saves: bool,
     /// Écran de lancement au clic sur Jouer.
     launch_screen: bool,
+    ask_resume: bool,
     disabled_sources: Vec<Platform>,
     /// Jeux masqués par l'utilisateur (les outils masqués d'office n'y sont pas).
     hidden_games: usize,
@@ -102,6 +103,7 @@ fn info<R: Runtime>(app: &AppHandle<R>) -> Result<SettingsInfo, String> {
         saves_dir,
         auto_saves: s.auto_saves,
         launch_screen: s.launch_screen,
+        ask_resume: s.ask_resume,
         disabled_sources: s.disabled_sources.clone(),
         hidden_games: data.hidden.len(),
         version: app.package_info().version.to_string(),
@@ -280,6 +282,12 @@ pub fn set_keep_in_tray(app: AppHandle, value: bool) -> Result<SettingsInfo, Str
 #[tauri::command]
 pub fn set_launch_screen(app: AppHandle, value: bool) -> Result<SettingsInfo, String> {
     update_settings(&app, |s| s.launch_screen = value);
+    publish(&app)
+}
+
+#[tauri::command]
+pub fn set_ask_resume(app: AppHandle, value: bool) -> Result<SettingsInfo, String> {
+    update_settings(&app, |s| s.ask_resume = value);
     publish(&app)
 }
 
@@ -479,6 +487,7 @@ mod tests {
             saves_dir: String::new(),
             auto_saves: true,
             launch_screen: false,
+            ask_resume: true,
             disabled_sources: vec![Platform::Epic],
             hidden_games: 2,
             version: "0.2.0".into(),
@@ -501,7 +510,7 @@ mod tests {
             editions: None,
         };
         let text = serde_json::to_string(&info).unwrap();
-        for part in [r#""theme":"system""#, r#""accent":"pink""#, r#""language":"en""#, r#""languageResolved":"en""#, r#""quickShortcutLabel":"Alt+Espace""#, r#""disabledSources":["epic"]"#, r#""hiddenGames":2"#, r#""betaUpdates":true"#, r#""launchScreen":false"#, r#""news":false"#, r#""notificationsBlocked":true"#, r#""discordPresence":true"#, r#""discordHideName":false"#, r#""discordAvailable":false"#, r#""customThemes":[]"#, r#""customTheme":null"#, r#""couchBackdrop":"breathe""#, r#""couchFullscreen":true"#, r#""textSize":"130""#, r#""motion":"reduced""#] {
+        for part in [r#""theme":"system""#, r#""accent":"pink""#, r#""language":"en""#, r#""languageResolved":"en""#, r#""quickShortcutLabel":"Alt+Espace""#, r#""disabledSources":["epic"]"#, r#""hiddenGames":2"#, r#""betaUpdates":true"#, r#""launchScreen":false"#, r#""askResume":true"#, r#""news":false"#, r#""notificationsBlocked":true"#, r#""discordPresence":true"#, r#""discordHideName":false"#, r#""discordAvailable":false"#, r#""customThemes":[]"#, r#""customTheme":null"#, r#""couchBackdrop":"breathe""#, r#""couchFullscreen":true"#, r#""textSize":"130""#, r#""motion":"reduced""#] {
             assert!(text.contains(part), "{text}");
         }
     }

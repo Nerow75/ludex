@@ -33,6 +33,7 @@ import {
   setKeepInTray,
   setLanguage,
   setLaunchAtStartup,
+  setAskResume,
   setLaunchScreen,
   setMotion,
   setTextSize,
@@ -821,6 +822,7 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, tips, onTips, o
               </span>
               <button type="button" className="btn-ghost set__small" data-nav onClick={() => welcomeAgain().then(onWelcome).catch(fail)}>{tx.library.again}</button>
             </div>
+            <Switch label={tx.library.askResume} detail={tx.library.askResumeHelp} checked={info.askResume} onChange={(v) => toggle({ askResume: v }, () => setAskResume(v))} />
             <Switch label={t.welcome.tour.settings} detail={t.welcome.tour.settingsHelp} checked={tips} onChange={onTips} />
           </section>
 
