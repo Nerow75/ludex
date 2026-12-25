@@ -56,8 +56,8 @@ Ludex brings the games installed on your Windows PC into a single library, whate
 - "For you" home: tonight's game, games to resume, ideas by mood, backlog of games never started.
 - A page for every game: playtime, sessions, Steam and GOG achievements (ticked by hand for other stores), advice for reaching 100%, screenshots, saves, system requirements compared with your PC, news, mods, performance.
 - Your own images on every game (cover, background, logo): file, paste, drag and drop, crop, screenshots, or images suggested by Steam and, with your free key, SteamGridDB.
-- Playtime measured by Ludex for launchers that don't keep it (Epic, Ubisoft, Riot, Xbox…), even for games launched outside Ludex while Ludex is open, history, journal, weekly, monthly and yearly recap, stats.
-- Automatic save backups at the end of a session (locations from the community Ludusavi database, and emulator folders) and restore.
+- Playtime measured by Ludex for launchers that don't keep it (Epic, Ubisoft, Riot, Xbox…), even for games launched outside Ludex while Ludex is open, correctable by hand, history, journal, weekly, monthly and yearly recap, stats.
+- Automatic save backups at the end of a session (locations from the community Ludusavi database, and emulator folders), backups you can name and keep, and restore.
 - Couch mode for the TV, fully usable with a controller, search and filters included.
 - Reviews: a score per category, a short text, and an image to share (story or post), made on your PC.
 - Optional Discord status: the current game, its cover and the elapsed time, off by default.

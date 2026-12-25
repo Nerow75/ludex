@@ -56,8 +56,8 @@ Ludex réunit dans une seule bibliothèque les jeux installés sur ton PC Window
 - Accueil « Pour toi » : jeu du soir, parties à reprendre, idées par ambiance, pile de jeux pas encore lancés.
 - Fiche de chaque jeu : temps de jeu, sessions, succès Steam et GOG (à cocher toi-même pour les autres boutiques), conseils pour le 100 %, captures, sauvegardes, configuration requise comparée à ton PC, actualités, mods, performances.
 - Tes propres images sur chaque jeu (jaquette, fond, logo) : fichier, copier-coller, glisser-déposer, recadrage, captures ou images proposées par Steam et, avec ta clé gratuite, SteamGridDB.
-- Temps de jeu mesuré par Ludex pour les launchers qui n'en gardent pas (Epic, Ubisoft, Riot, Xbox…), même pour un jeu lancé hors de Ludex tant que Ludex est ouvert, historique, journal, récap de la semaine, du mois et de l'année, statistiques.
-- Copie automatique des sauvegardes en fin de partie (emplacements de la base communautaire Ludusavi, et dossiers des émulateurs) et restauration.
+- Temps de jeu mesuré par Ludex pour les launchers qui n'en gardent pas (Epic, Ubisoft, Riot, Xbox…), même pour un jeu lancé hors de Ludex tant que Ludex est ouvert, modifiable à la main, historique, journal, récap de la semaine, du mois et de l'année, statistiques.
+- Copie automatique des sauvegardes en fin de partie (emplacements de la base communautaire Ludusavi, et dossiers des émulateurs), copies à garder avec un nom, et restauration.
 - Mode canapé pour la TV, entièrement à la manette, recherche et filtres compris.
 - Avis par jeu : une note par critère, un texte court, et une image à partager (story ou publication), faite sur ton PC.
 - Statut Discord facultatif : le jeu en cours, sa jaquette et le temps écoulé, désactivé par défaut.
