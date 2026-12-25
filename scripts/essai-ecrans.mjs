@@ -1,11 +1,12 @@
 import { spawn, execFileSync, execSync } from "node:child_process";
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const [exe, sortie] = process.argv.slice(2);
 const PORT = Number(process.env.LUDEX_PORT ?? 9333);
 const PARTIE = Number(process.env.LUDEX_PARTIE ?? 0);
 const STEAM = process.env.LUDEX_STEAM === "1";
+const MANETTE = process.env.LUDEX_MANETTE;
 const OUTIL = process.env.LUDEX_OUTIL;
 const DONNEES = process.env.APPDATA && join(process.env.APPDATA, "com.ludex.app", "user-data.json");
 const NOTE = "Devant la porte du nord, il manque la clé.";
@@ -319,7 +320,7 @@ if (OUTIL) {
     verifier(await jusqua(() => combien(".screen__row select")), "aucun réglage d'écran");
     const listes = await lire(`[...document.querySelectorAll(".screen__row select")].map((s) => [...s.options].map((o) => o.textContent).join(" / ")).join(" ; ")`);
     for (const i of [0, 1, 2]) {
-      await lire(`(() => { const s = document.querySelectorAll(".screen__row select")[${i}]; const o = ${i} === 0 ? s.options[1] : s.options[s.options.length - 1]; if (s.disabled || !o || !o.value) return; s.value = o.value; s.dispatchEvent(new Event("change", { bubbles: true })); })()`);
+      await lire(`(() => { const s = document.querySelectorAll(".screen__row select")[${i}]; const o = ${i} === 2 ? s.options[s.options.length - 1] : s.options[1]; if (s.disabled || !o || !o.value) return; s.value = o.value; s.dispatchEvent(new Event("change", { bubbles: true })); })()`);
       await attendre(700);
     }
     const choisi = await lire(`[...document.querySelectorAll(".screen__row select")].map((s) => s.selectedOptions[0]?.textContent).join(" / ")`);
@@ -338,6 +339,49 @@ if (OUTIL) {
     const bilan = `${listes} | choisi ${choisi} | avant ${avant} | pendant ${pendant} | après ${apres}`;
     verifier(apres === avant, `pas remis comme avant : ${bilan}`);
     return bilan;
+  });
+}
+
+if (MANETTE) {
+  const appuyer = async (...noms) => {
+    for (const nom of noms) {
+      appendFileSync(MANETTE, `${nom}\n`);
+      await attendre(500);
+    }
+  };
+  const choisi = () => lire(`document.activeElement?.closest("[data-game]")?.dataset.game ?? document.querySelector(".is-sel")?.dataset.game ?? document.activeElement?.className ?? null`);
+  await etape("manette", async () => {
+    await bibliotheque();
+    await jusqua(async () => {
+      await appuyer("Down");
+      return lire("[...navigator.getGamepads()].some(Boolean)");
+    });
+    await appuyer("Down", "Right");
+    const noms = await lire(`[...navigator.getGamepads()].filter(Boolean).map((p) => p.id + " " + p.mapping).join(", ")`);
+    verifier(noms, "aucune manette vue par la page");
+    const un = await choisi();
+    await appuyer("Right", "Right");
+    const deux = await choisi();
+    verifier(un !== deux, `la sélection ne bouge pas : ${un}`);
+    await photo("80-manette");
+    await appuyer("X");
+    verifier(await jusqua(() => combien(".sheet .strip__title")), "X n'ouvre pas la fiche");
+    await appuyer("B");
+    verifier(await jusqua(async () => (await combien(".sheet")) === 0), "B ne ferme pas la fiche");
+    const avant = await ecran();
+    await appuyer("RightShoulder");
+    await attendre(800);
+    const apres = await ecran();
+    verifier(avant !== apres, "RB ne change pas de section");
+    await appuyer("Back+Start");
+    verifier(await jusqua(() => combien(".couch")), "Vue + Menu n'ouvre pas le mode canapé");
+    await attendre(1500);
+    await appuyer("Down", "Right", "Right");
+    await photo("81-canape-manette");
+    const jeuCanape = await texte(".couch__info");
+    await appuyer("Back+Start");
+    await attendre(1000);
+    return `${noms} ; ${un} puis ${deux} ; ${avant} puis ${apres} ; canapé : ${jeuCanape?.slice(0, 200)}`;
   });
 }
 

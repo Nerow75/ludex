@@ -175,14 +175,11 @@ jobs:
           name: installeur-essai
           path: installeur
 
-      - name: Carte son simulée
+      - name: Son, manette et écran HDR simulés
         shell: pwsh
-        run: |
-          Start-Service Audiosrv
-          git clone -q https://github.com/LABSN/sound-ci-helpers $env:RUNNER_TEMP\son
-          Set-Location $env:RUNNER_TEMP\son
-          git checkout -q 19599c3a177e6420c061a473b5aa63d1bc73c925
-          & .\windows\setup_sound.ps1
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: ./scripts/essai-materiel.ps1
 
       - name: Fausse bibliothèque Steam
         shell: pwsh
@@ -211,6 +208,7 @@ jobs:
           Copy-Item installeur\*-setup.exe C:\Essai\installeur.exe
           Copy-Item scripts\essai-ecrans.mjs C:\Essai
           Copy-Item (Get-Command node).Source C:\Essai\node.exe
+          Set-Content C:\Essai\ordres.txt ''
           Set-Content C:\Essai\essai.cmd @'
           @echo off
           set USERPROFILE=C:\Users\essai
@@ -220,6 +218,7 @@ jobs:
           set TMP=C:\Users\essai\AppData\Local\Temp
           set LUDEX_STEAM=1
           set LUDEX_OUTIL=C:\Essai\outil.exe
+          set LUDEX_MANETTE=C:\Essai\ordres.txt
           reg add HKCU\Software\Valve\Steam /v SteamPath /d c:/steamessai /f
           reg add HKCU\Software\Classes\steam /ve /d "URL:steam" /f
           reg add HKCU\Software\Classes\steam /v "URL Protocol" /d "" /f
@@ -234,13 +233,15 @@ jobs:
       - name: Parcours
         shell: pwsh
         run: |
+          $dll = Get-ChildItem $env:RUNNER_TEMP\materiel\client\lib -Recurse -Filter *.dll | Select-Object -First 1
+          Start-Process pwsh.exe "-NoProfile -ExecutionPolicy Bypass -File scripts\essai-manette.ps1 -Bibliotheque $($dll.FullName) -Ordres C:\Essai\ordres.txt" -RedirectStandardOutput $env:RUNNER_TEMP\manette.txt -RedirectStandardError $env:RUNNER_TEMP\manette-erreurs.txt
           $compte = Import-Clixml (Join-Path $env:RUNNER_TEMP 'compte.xml')
           $sortie = Join-Path $env:RUNNER_TEMP 'sortie.txt'
           $erreurs = Join-Path $env:RUNNER_TEMP 'erreurs.txt'
           $p = Start-Process C:\Essai\essai.cmd -Credential $compte -LoadUserProfile -WorkingDirectory C:\Essai -RedirectStandardOutput $sortie -RedirectStandardError $erreurs -PassThru
           $null = $p.Handle
           $p.WaitForExit()
-          Get-Content $sortie, $erreurs, C:\Essai\steam.txt -Encoding utf8 -ErrorAction SilentlyContinue
+          Get-Content $sortie, $erreurs, C:\Essai\steam.txt, "$env:RUNNER_TEMP\manette-erreurs.txt" -Encoding utf8 -ErrorAction SilentlyContinue
           exit $p.ExitCode
 
       - name: Journal de Ludex
