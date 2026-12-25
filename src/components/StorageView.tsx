@@ -93,7 +93,7 @@ function DiskRow({ disk, children }: { disk: DiskUsage; children?: ReactNode }) 
         <span className="disk__other" style={{ width: `${share(used - games, disk.total)}%` }} />
       </div>
       <p className="disk__legend">
-        <span className="disk__key disk__key--games">{st.games(formatSize(disk.gamesBytes))}</span>
+        {disk.games > 0 && <span className="disk__key disk__key--games">{st.games(formatSize(disk.gamesBytes))}</span>}
         {disk.platforms.map((p) => (
           <span key={p.platform} title={t.library.gameCount(p.games)}>
             <LauncherIcon platform={p.platform} size={12} />{PLATFORM_LABEL[p.platform]} {formatSize(p.bytes)}
