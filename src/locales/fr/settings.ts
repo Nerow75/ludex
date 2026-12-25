@@ -57,6 +57,8 @@ export default {
       sheet: "Ouvrir ou fermer sa fiche",
       actions: "Ouvrir le menu du jeu",
       favorite: "Ajouter aux favoris ou retirer",
+      pick: "Choisir plusieurs jeux",
+      pickAll: "Choisir tous les jeux affichés",
       search: "Rechercher un jeu",
       section: "Aller à une section de la barre latérale",
       sidebar: "Replier ou ouvrir la barre latérale",

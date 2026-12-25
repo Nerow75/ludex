@@ -78,6 +78,8 @@ import { previewOrigin, summaryText } from "../lib/transfer";
 import { knownLanguageSetting, LANGUAGE_SETTINGS, LANGUAGES, t, translated, type LanguageSetting } from "../lib/i18n";
 
 interface Props {
+  spot: string | null;
+  onSpotted: () => void;
   scan: ScanResult | null;
   onAddGames: () => void;
   /** Bibliothèque relue après l'activation ou la désactivation d'un launcher. */
@@ -99,6 +101,8 @@ interface Props {
   onReport: () => void;
   onToast: (toast: { title: string; detail?: string; error?: boolean }) => void;
 }
+
+const SPOT_MS = 2000;
 
 const SETTINGS_PAGES: readonly { id: SettingsPage; icon: () => ReactNode }[] = [
   { id: "look", icon: PaletteIcon },
@@ -134,6 +138,8 @@ function shortcutRows(): { label: string; keys: string[][] }[] {
     { label: text.sheet, keys: [[key.space]] },
     { label: text.actions, keys: [[key.shift, "F10"]] },
     { label: text.favorite, keys: [["Ctrl", "D"]] },
+    { label: text.pick, keys: [["Ctrl", key.space]] },
+    { label: text.pickAll, keys: [["Ctrl", "A"]] },
     { label: text.search, keys: [["Ctrl", "K"], ["/"]] },
     { label: text.section, keys: [["Ctrl", "1…9"]] },
     { label: text.sidebar, keys: [["Ctrl", "B"]] },
@@ -173,11 +179,24 @@ export function Switch({ label, icon, detail, checked, disabled, onChange }: { l
   );
 }
 
-export function SettingsView({ scan, onScan, onShown, onWelcome, tips, onTips, onWhatsNew, update, onInstallUpdate, onImported, onReport, onAddGames, onToast }: Props) {
+export function SettingsView({ scan, onScan, onShown, onWelcome, tips, onTips, onWhatsNew, update, onInstallUpdate, onImported, onReport, onAddGames, onToast, spot, onSpotted }: Props) {
   const [info, setInfo] = useState<SettingsInfo | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [page, setPage] = useState<SettingsPage>(knownSettingsPage);
   const top = useRef<HTMLElement>(null);
+  const ready = info !== null;
+  useEffect(() => {
+    if (!ready || !spot) return;
+    onSpotted();
+    const names = [...(top.current?.querySelectorAll<HTMLElement>(".set__group:not([hidden]) :is(h3, .set__text > :first-child)") ?? [])];
+    const name = names.find((el) => el.textContent?.trim() === spot);
+    const target = name?.closest<HTMLElement>(".set__row") ?? name;
+    if (!target) return;
+    target.scrollIntoView({ block: target.offsetHeight > window.innerHeight / 2 ? "start" : "center" });
+    target.classList.add("is-spotted");
+    (target.querySelector<HTMLElement>("[data-nav]") ?? target.closest(".set__group")?.querySelector<HTMLElement>("[data-nav]"))?.focus({ preventScroll: true });
+    window.setTimeout(() => target.classList.remove("is-spotted"), SPOT_MS);
+  }, [ready, spot, onSpotted]);
   const choosePage = (next: SettingsPage) => {
     setPage(next);
     rememberSettingsPage(next);

@@ -1,12 +1,14 @@
 import { useEffect, useLayoutEffect, useRef, useState, type FC } from "react";
 import { createPortal } from "react-dom";
 import { placeMenu, placeSubmenu, stepEntry, type MenuAction, type MenuEntry, type Point } from "../lib/contextMenu";
-import { BoardIcon, CheckIcon, ChevronRightIcon, EyeOffIcon, FolderIcon, ImageIcon, InfoIcon, ListIcon, NoteIcon, PencilIcon, PlayIcon, PlusIcon, ShortcutIcon, StackIcon, StarIcon, TagIcon, UndoIcon } from "./Icons";
+import { BoardIcon, CheckCircleIcon, CheckIcon, ChevronRightIcon, EyeOffIcon, FolderIcon, ImageIcon, InfoIcon, ListIcon, NoteIcon, CloseIcon, PencilIcon, PlayIcon, PlusIcon, ShortcutIcon, StackIcon, StarIcon, TagIcon, UndoIcon } from "./Icons";
 
 const ENTRY_ICON: Record<string, FC> = {
   play: PlayIcon,
   versions: ListIcon,
   open: InfoIcon,
+  pick: CheckCircleIcon,
+  clear: CloseIcon,
   favorite: () => <StarIcon />,
   status: BoardIcon,
   review: NoteIcon,

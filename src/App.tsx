@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type SetStateAction } from "react";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type MouseEvent as ReactMouseEvent, type SetStateAction } from "react";
 import {
   availableUpdate,
   addFoundGames,
@@ -56,6 +56,7 @@ import {
   type Profile,
   scanLibrary,
   setFavorite,
+  setGames,
   setHidden,
   setInCollection,
   updateSmartCollection,
@@ -76,6 +77,7 @@ import {
   type ArtKind,
   type ImageBatch as ImageBatchData,
   type Game,
+  type GameEdit,
   type Platform,
   type LibraryUpdate,
   type Mood,
@@ -110,6 +112,7 @@ import {
   libraryGenres,
   libraryMoods,
   libraryTags,
+  tagsBesidesGenres,
   matchesFilter,
   matchesStatus,
   NO_FACETS,
@@ -138,6 +141,7 @@ import { matchesRules, NO_RULES, rulesFromFilters, rulesSummary } from "./lib/sm
 import { completions, findGames, mindOf, refinements, searchIdeas } from "./lib/understand";
 import { LETTERS_MIN } from "./lib/libraryBar";
 import { gameMenu, selectEntries, type MenuAction, type MenuEntry, type Point } from "./lib/contextMenu";
+import { NO_PICKS, pickAll, pickedGames, pickRange, picksFavorite, picksHidden, picksMenu, picksStatus, picksTargets, togglePick, type Picks, type PicksAction } from "./lib/picks";
 import { addToast } from "./lib/addGames";
 import { addPatch, applyPatches, PATCH_WAIT_MS, type Patches } from "./lib/patches";
 import { awaitingGames, libraryToast, nextScan, splitSources, welcomeReady } from "./lib/scan";
@@ -151,6 +155,9 @@ import { Understood } from "./components/Understood";
 import { SmartEditor, type SmartDraft } from "./components/SmartEditor";
 import { LauncherIcon } from "./components/LauncherIcon";
 import { LibraryGrid } from "./components/LibraryGrid";
+import { PickBar } from "./components/PickBar";
+import { PlaceRow } from "./components/PlaceRow";
+import { CollectionDrag } from "./components/CollectionDrag";
 import { showKeyHints, useInputMode } from "./components/useInputMode";
 import { FilterMenu } from "./components/FilterMenu";
 import { FilterRow } from "./components/FilterRow";
@@ -213,6 +220,7 @@ import { asksResume } from "./lib/resume";
 import { ResumeAsk } from "./components/ResumeAsk";
 import { WindowControls } from "./components/WindowControls";
 import { rememberSettingsPage } from "./lib/settingsPages";
+import { allPlaces, findPlaces, type Place } from "./lib/places";
 import { formatNumber, t, useLang } from "./lib/i18n";
 import { genreLabel, ludexVersion } from "./lib/format";
 
@@ -296,6 +304,9 @@ export default function App() {
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [fiche, setFiche] = useState<{ id: string; key: number; settled: boolean; leaving: boolean } | null>(null);
   const ficheCount = useRef(0);
+  const [picks, setPicks] = useState<Picks>(NO_PICKS);
+  const pickAnchor = useRef<string | null>(null);
+  const [namingPicks, setNamingPicks] = useState(false);
   const ficheOrigin = useRef<HTMLElement | null>(null);
   /** Jeu visé par l'index des lettres : jaquette à amener à l'écran, avec le focus. */
   const [reveal, setReveal] = useState<{ id: string; key: number } | null>(null);
@@ -317,6 +328,8 @@ export default function App() {
   const [collections, setCollections] = useState<CollectionsInfo | null>(null);
   /** Collection automatique en cours d'écriture : la grille montre en direct les jeux trouvés. */
   const [draft, setDraft] = useState<SmartDraft | null>(null);
+  const [settingsSpot, setSettingsSpot] = useState<string | null>(null);
+  const spotted = useCallback(() => setSettingsSpot(null), []);
   const [savingDraft, setSavingDraft] = useState(false);
   const [collapsed, setCollapsed] = useState(() => remembered("sidebar", ["open", "collapsed"], "open") === "collapsed");
   /** Journal restreint à un jeu (« Voir son journal » de la fiche). Quitte la restriction en changeant de section. */
@@ -410,6 +423,8 @@ export default function App() {
           loadCollections();
         }}
         onToast={showToast}
+        spot={settingsSpot}
+        onSpotted={spotted}
       />
     ),
   };
@@ -442,6 +457,7 @@ export default function App() {
   useLayoutEffect(() => {
     const from = lastPlace.current;
     lastPlace.current = place.id;
+    if (from !== place.id) setPicks(NO_PICKS);
     if (from !== place.id && scrollRef.current) pageIn(scrollRef.current, pageMove(SECTIONS, from, place.id));
   }, [place.id]);
   const [toolsSlot, setToolsSlot] = useState<HTMLElement | null>(null);
@@ -469,6 +485,8 @@ export default function App() {
     const i = found.findIndex((g) => g.id !== selectedId && hasVersion(g, selectedId));
     return i < 0 ? found : found.map((g, n) => (n === i ? withFace(g, selectedId) : g));
   }, [found, selectedId]);
+  const picked = useMemo(() => (custom || draftSection ? [] : pickedGames(results, picks)), [custom, draftSection, results, picks]);
+  const places = useMemo(() => (query.trim() ? findPlaces(query, allPlaces(sections)) : []), [query, sections]);
   const recent = useMemo(() => recentGames(cards, 4), [cards]);
   const selected =
     results.find((g) => g.id === selectedId) ??
@@ -991,6 +1009,18 @@ export default function App() {
       showToast({ title: t.app.toast.versionsFailed, detail: String(e), error: true }, 5000);
     }
   }, [patchGame, showToast, showUndo]);
+  const writeGroup = useCallback(async <T,>(changes: readonly Change<T>[], patch: (value: T) => Partial<Game>, edit: (value: T) => GameEdit, done: string, undone: string, failed: string) => {
+    if (!changes.length) return;
+    for (const c of changes) patchGame(c.id, patch(c.value));
+    try {
+      await setGames(changes.map((c) => ({ id: c.id, edit: edit(c.value) })));
+      showUndo(done, () => writeGroup(inverse(changes), patch, edit, undone, done, failed));
+    } catch (e) {
+      for (const c of changes) patchGame(c.id, patch(c.before));
+      showToast({ title: failed, detail: String(e), error: true }, 5000);
+    }
+  }, [patchGame, showToast, showUndo]);
+
   const chooseVersion = useCallback((game: Game, id: string) => {
     setSelectedId(id);
     setFiche((f) => f && { ...f, id });
@@ -1085,6 +1115,28 @@ export default function App() {
     const ids = collectionTargets(collection, game, value);
     if (ids.length) await writeCollection(game.title, collection, ids, value);
   }, [writeCollection]);
+
+  const writeGroupCollection = useCallback(async (collection: Collection, ids: readonly string[], value: boolean) => {
+    const text = t.app.picks;
+    if (!ids.length) return;
+    try {
+      setMine(await setGames(ids.map((id) => ({ id, edit: { kind: "collection", collection: collection.id, value } }))));
+      showUndo(value ? text.addedTo(ids.length, collection.name) : text.removedFrom(ids.length, collection.name), () => writeGroupCollection(collection, ids, !value));
+    } catch (e) {
+      showToast({ title: t.app.toast.collectionFailed, detail: String(e), error: true }, 5000);
+    }
+  }, [showToast, showUndo]);
+
+  const nameGroup = useCallback(async (name: string, group: readonly Game[]) => {
+    try {
+      const { id, mine } = await createCollection(name, null);
+      setMine(mine);
+      const created = mine.find((c) => c.id === id);
+      if (created) await writeGroupCollection(created, group.map((g) => g.id), true);
+    } catch (e) {
+      showToast({ title: t.app.toast.collectionNotCreated, detail: String(e), error: true }, 5000);
+    }
+  }, [showToast, writeGroupCollection]);
 
   /** Nouvelle collection : depuis une fiche (le jeu y entre), ou depuis la barre (on l'ouvre). */
   const newCollection = useCallback(async (name: string, game: Game | null) => {
@@ -1338,8 +1390,8 @@ export default function App() {
 
   // Raccourcis globaux. L'état courant passe par une ref pour n'abonner l'écouteur qu'une fois.
   const sectionIds = sections.map((s) => s.id);
-  const live = useRef({ draft, results, selected, custom, fiche: fiche && !fiche.leaving ? ficheGame : null, query, facets, changeFacets, play, toggleFavorite, refresh, openAddGames, sectionId: view.id, sectionIds, goTo, toggleSidebar, cardOf, layout });
-  live.current = { draft, results, selected, custom, fiche: fiche && !fiche.leaving ? ficheGame : null, query, facets, changeFacets, play, toggleFavorite, refresh, openAddGames, sectionId: view.id, sectionIds, goTo, toggleSidebar, cardOf, layout };
+  const live = useRef({ draft, results, selected, custom, fiche: fiche && !fiche.leaving ? ficheGame : null, query, facets, changeFacets, play, toggleFavorite, refresh, openAddGames, sectionId: view.id, sectionIds, goTo, toggleSidebar, cardOf, layout, picked });
+  live.current = { draft, results, selected, custom, fiche: fiche && !fiche.leaving ? ficheGame : null, query, facets, changeFacets, play, toggleFavorite, refresh, openAddGames, sectionId: view.id, sectionIds, goTo, toggleSidebar, cardOf, layout, picked };
 
   // Annonce récente d'un jeu « En cours » (vérifiée une fois par jour côté Rust) : toast, « Voir »
   // ouvre sa fiche sur l'onglet Actualités.
@@ -1428,6 +1480,66 @@ export default function App() {
   const focusFiche = () => document.querySelector<HTMLElement>(".sheet .btn-play")?.focus();
   const clickStep = (delta: number) => document.querySelector<HTMLElement>(`.sheet [data-step="${delta}"]`)?.click();
 
+  const pickOne = useCallback((game: Game) => {
+    pickAnchor.current = game.id;
+    setSelectedId(game.id);
+    setPicks((p) => togglePick(p, game));
+  }, []);
+  const clearPicks = useCallback(() => {
+    setPicks(NO_PICKS);
+    setNamingPicks(false);
+  }, []);
+  const selectCard = useCallback((game: Game, e: ReactMouseEvent) => {
+    const s = live.current;
+    if (e.shiftKey) {
+      const from = s.picked.length ? pickAnchor.current : s.selected?.id ?? null;
+      setSelectedId(game.id);
+      setPicks((p) => pickRange(s.results, p, from, game));
+      pickAnchor.current = game.id;
+    } else if (e.ctrlKey || e.metaKey || s.picked.length) pickOne(game);
+    else openGame(game);
+  }, [openGame, pickOne]);
+  const runPicks = (group: readonly Game[], a: PicksAction) => {
+    const text = t.app.picks;
+    const n = group.length;
+    switch (a.kind) {
+      case "favorite": {
+        const [done, undone] = [text.favoriteAdded(n), text.favoriteRemoved(n)];
+        return void writeGroup(picksFavorite(group, a.value), (favorite) => ({ favorite }), (value) => ({ kind: "favorite", value }), a.value ? done : undone, a.value ? undone : done, t.app.toast.favoriteFailed);
+      }
+      case "status":
+        return void writeGroup(picksStatus(group, a.status), (status) => ({ status }), (value) => ({ kind: "status", value }), a.status ? text.status(n, STATUS_LABEL[a.status]) : text.statusCleared(n), text.statusRestored(n), t.app.toast.statusFailed);
+      case "hide": {
+        const [done, undone] = [text.hidden(n), text.unhidden(n)];
+        return void writeGroup(picksHidden(group, a.value), (hidden) => ({ hidden }), (value) => ({ kind: "hidden", value }), a.value ? done : undone, a.value ? undone : done, t.app.toast.hiddenFailed);
+      }
+      case "collection": {
+        const c = collections?.mine.find((c) => c.id === a.id);
+        return void (c && writeGroupCollection(c, picksTargets(c, group, a.value), a.value));
+      }
+      case "newCollection":
+        return setNamingPicks(true);
+      case "clear":
+        clearPicks();
+        return focusCard(live.current.selected?.id);
+    }
+  };
+
+  const dragGroup = (id: string): readonly Game[] => {
+    if (picked.some((g) => hasVersion(g, id))) return picked;
+    const game = cardOf(id);
+    return game ? [game] : [];
+  };
+  const dropInCollection = (id: string, target: string) => {
+    const collection = collections?.mine.find((c) => c.id === target);
+    const group = dragGroup(id);
+    if (!collection || !group.length) return;
+    const ids = picksTargets(collection, group, true);
+    if (!ids.length) showToast({ title: t.app.picks.already(group.length, collection.name) });
+    else if (group.length > 1) void writeGroupCollection(collection, ids, true);
+    else void writeCollection(group[0].title, collection, ids, true);
+  };
+
   const openMenu = (m: MenuState) => {
     if (!live.current.cardOf(m.gameId)) return;
     menuRef.current = m;
@@ -1479,6 +1591,8 @@ export default function App() {
         return showFiche(game, "link");
       case "open":
         return showFiche(game);
+      case "pick":
+        return pickOne(game);
       case "favorite":
         return void toggleFavorite(game);
       case "status":
@@ -1505,6 +1619,7 @@ export default function App() {
   };
   const imagesGame = imagesFor ? games.find((g) => g.id === imagesFor.id) : undefined;
   const menuGame = menu ? cardOf(menu.gameId) : null;
+  const menuPicks = menuGame && picked.some((g) => g.id === menuGame.id) ? picked : null;
   const menuEntries = useMemo(() => (menuGame ? gameMenu(menuGame, collections?.mine ?? [], !custom) : []), [menuGame, collections, custom]);
 
   // Clic droit : menu maison sur une jaquette, une tuile ou une ligne de l'historique ; ailleurs, le
@@ -1661,6 +1776,7 @@ export default function App() {
   const back = () => {
     const s = live.current;
     if (s.fiche) leaveFiche();
+    else if (s.picked.length) clearPicks();
     else if (s.query) setQuery("");
     else if (s.draft) closeDraft();
     else if (!s.custom && hasFacets(s.facets)) s.changeFacets(NO_FACETS);
@@ -1766,6 +1882,12 @@ export default function App() {
         e.preventDefault();
         target.click();
         if (!target.dataset.group) requestAnimationFrame(focusContent);
+      } else if (ctrl && key.toLowerCase() === "a" && !s.custom && !s.fiche && !s.draft) {
+        e.preventDefault();
+        setPicks((p) => pickAll(s.results, p));
+      } else if (onGame && !s.fiche && ((ctrl && key === " ") || (s.picked.length > 0 && (key === "Enter" || key === " ")))) {
+        e.preventDefault();
+        pickOne(game);
       } else if (onGame && key === "Enter") {
         e.preventDefault();
         s.play(game);
@@ -1800,6 +1922,16 @@ export default function App() {
     searchRef.current?.focus();
   };
 
+  const openPlace = (place: Place) => {
+    searchRef.current?.blur();
+    setQuery("");
+    if (place.settings) {
+      rememberSettingsPage(place.settings);
+      setSettingsSpot(place.label);
+      goTo(SETTINGS_ID);
+    } else goTo(place.id);
+  };
+
   const onSearchKey = (e: React.KeyboardEvent<HTMLInputElement>) => {
     if (ideas && ideaCount && (e.key === "ArrowDown" || e.key === "ArrowUp")) {
       e.preventDefault();
@@ -1813,6 +1945,9 @@ export default function App() {
     } else if (e.key === "Enter" && query.trim() && selected) {
       e.preventDefault();
       play(selected);
+    } else if (e.key === "Enter" && places.length > 0) {
+      e.preventDefault();
+      openPlace(places[0]);
     } else if (e.key === "Escape") {
       e.preventDefault();
       if (query) setQuery("");
@@ -1867,14 +2002,14 @@ export default function App() {
   const count = (f: Filter) => counts.get(f) ?? 0;
   // Choix des listes Tag, Ambiance et Genre : jeux de la section et du filtre par launcher.
   const facetPool = useMemo(() => scoped.filter((g) => matchesFilter(g, activeFilter)), [scoped, activeFilter]);
-  const tagChoices = useMemo(() => libraryTags(facetPool), [facetPool]);
   const genreChoices = useMemo(() => libraryGenres(facetPool), [facetPool]);
+  const tagChoices = useMemo(() => tagsBesidesGenres(libraryTags(facetPool), genreChoices, genreLabel), [facetPool, genreChoices]);
   const moodChoices = useMemo(() => libraryMoods(facetPool).filter((m) => m.count > 0 || m.mood === facets.mood), [facetPool, facets.mood]);
   const ratings = useMemo(() => scoreChoices(facetPool, facets.score), [facetPool, facets.score]);
   // Un filtre par launcher qui a au moins un jeu (un launcher installé mais vide n'encombre pas la barre),
   // parmi ceux que la section propose.
   const filters = FILTERS.filter(
-    (f) => (place.filters?.(f) ?? true) && (f === "all" || f === "favorites" || f === activeFilter || (f === "hidden" ? count(f) > 0 : present.has(f))),
+    (f) => (place.filters?.(f) ?? true) && (f === "all" || f === "favorites" || f === activeFilter || (f === "hidden" ? count(f) > 0 : query.trim() ? count(f) > 0 : present.has(f))),
   );
   const changeFilter = (f: Filter) => {
     setFilter(f);
@@ -1991,6 +2126,7 @@ export default function App() {
           const at = document.activeElement?.closest<HTMLElement>("[data-nav], [data-nav-pad]");
           if (at) activate(at);
         }
+        else if (action === "confirm" && s.selected && s.picked.length) pickOne(s.selected);
         else if (action === "confirm" && s.selected) s.play(s.selected);
         else if (s.selected) openGame(s.selected);
         break;
@@ -2158,7 +2294,7 @@ export default function App() {
 
   return (
     <div
-      className={`app ${collapsed ? "is-side-collapsed" : ""} ${showCouch ? "is-couch" : ""} ${ficheGame ? "has-fiche" : ""}`}
+      className={`app ${collapsed ? "is-side-collapsed" : ""} ${showCouch ? "is-couch" : ""} ${ficheGame ? "has-fiche" : ""} ${picked.length ? "has-picks" : ""}`}
     >
       <Sidebar
         sections={sections}
@@ -2207,7 +2343,7 @@ export default function App() {
             />
             {!query
               ? <><kbd>Ctrl</kbd><kbd>K</kbd></>
-              : scan && <span className="search__go">{selected ? <><kbd>{t.app.key.enter}</kbd> {t.app.hint.launches} <b>{selected.title}</b></> : t.app.hint.noMatch}</span>}
+              : scan && <span className="search__go">{selected ? <><kbd>{t.app.key.enter}</kbd> {t.app.hint.launches} <b>{selected.title}</b></> : places.length ? <><kbd>{t.app.key.enter}</kbd> {t.app.places.opens} <b>{places[0].label}</b></> : t.app.hint.noMatch}</span>}
           </label>
           {ideas && ideaCount > 0 && <SearchIdeas ideas={ideas} active={idea} known={mindOf(cards).taste.known} onActive={setIdea} onGame={openIdea} onPhrase={tryPhrase} />}
         </div>
@@ -2386,6 +2522,7 @@ export default function App() {
             {mineRules && !query && (
               <p className="bar__rules"><span className="sr-only">{t.app.smart.criteria} </span>{rulesSummary(mineRules).join(" · ")}</p>
             )}
+            {!draft && <PlaceRow places={places} onOpen={openPlace} />}
             <Understood
               query={query}
               found={search}
@@ -2460,7 +2597,8 @@ export default function App() {
                 sort={sort}
                 playing={cardPlaying}
                 onSort={changeSort}
-                onSelect={openGame}
+                picks={picked.length ? picks : null}
+                onSelect={selectCard}
                 onPlay={play}
                 onMenu={menuFromButton}
               />
@@ -2472,7 +2610,8 @@ export default function App() {
                 ambient={ambient}
                 meta={meta}
                 playing={cardPlaying}
-                onSelect={openGame}
+                picks={picked.length ? picks : null}
+                onSelect={selectCard}
                 onPlay={play}
                 onFavorite={toggleFavorite}
                 onMenu={menuFromButton}
@@ -2505,7 +2644,7 @@ export default function App() {
       {showPadHints ? (
         <footer className="keys keys--pad" aria-hidden>
           <span><kbd>{t.app.key.dpad}</kbd> {t.app.keys.navigate}</span>
-          <span><kbd className="pad">A</kbd> {choosing || ficheGame || ownPage ? t.app.keys.choose : t.app.keys.play}</span>
+          <span><kbd className="pad">A</kbd> {choosing || ficheGame || ownPage || picked.length ? t.app.keys.choose : t.app.keys.play}</span>
           {!choosing && !ficheGame && !ownPage && <span><kbd className="pad">X</kbd> {t.app.keys.details}</span>}
           {!choosing && !ownPage && <span><kbd className="pad">Y</kbd> {t.app.keys.favorite}</span>}
           <span><kbd>LB</kbd><kbd>RB</kbd> {t.app.keys.section}</span>
@@ -2517,10 +2656,10 @@ export default function App() {
       ) : (
         <footer className="keys" aria-hidden>
           <span><kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd> {t.app.keys.navigate}</span>
-          <span><kbd>{t.app.key.enter}</kbd> {ownPage ? t.app.keys.choose : t.app.keys.play}</span>
+          {(ficheGame || !picked.length) && <span><kbd>{t.app.key.enter}</kbd> {ownPage ? t.app.keys.choose : t.app.keys.play}</span>}
           {ownPage ? null : ficheGame
             ? <span><kbd>Ctrl</kbd><kbd>←</kbd><kbd>→</kbd> {t.app.keys.game}</span>
-            : <span><kbd>{t.app.key.space}</kbd> {t.app.keys.details}</span>}
+            : <span><kbd>{t.app.key.space}</kbd> {picked.length ? t.app.keys.choose : t.app.keys.details}</span>}
           {!ownPage && <span><kbd>Ctrl</kbd><kbd>D</kbd> {t.app.keys.favorite}</span>}
           <span><kbd>{t.app.key.shift}</kbd><kbd>F10</kbd> {t.app.keys.actions}</span>
           <span><kbd>Ctrl</kbd><kbd>1</kbd>…<kbd>{Math.min(9, sections.length)}</kbd> {t.app.keys.section}</span>
@@ -2530,7 +2669,32 @@ export default function App() {
         </footer>
       )}
 
-      {menu && menuGame && (
+      {!custom && !ficheGame && !draft && <CollectionDrag scroll={scrollRef} groupOf={dragGroup} onDrop={dropInCollection} />}
+      {picked.length > 0 && !ficheGame && (
+        <PickBar
+          games={picked}
+          total={results.length}
+          collections={collections?.mine ?? NO_COLLECTIONS}
+          naming={namingPicks}
+          onAction={(a) => runPicks(picked, a)}
+          onAll={() => setPicks((p) => pickAll(results, p))}
+          onName={(name) => nameGroup(name, picked)}
+          onNamed={() => setNamingPicks(false)}
+        />
+      )}
+
+      {menu && menuGame && menuPicks && (
+        <ContextMenu
+          key={`picks-${menu.at.x}-${menu.at.y}`}
+          entries={picksMenu(menuPicks, collections?.mine ?? NO_COLLECTIONS)}
+          at={menu.at}
+          label={t.app.picks.menuLabel(menuPicks.length)}
+          keyboard={menu.keyboard}
+          onAction={(a) => runPicks(menuPicks, a)}
+          onClose={closeMenu}
+        />
+      )}
+      {menu && menuGame && !menuPicks && (
         <ContextMenu
           key={`${menu.gameId}-${menu.at.x}-${menu.at.y}`}
           entries={menuEntries}

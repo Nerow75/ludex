@@ -106,7 +106,7 @@ describe("collectionSections", () => {
   it("collection automatique : les jeux qui remplissent ses critères, à jour avec la bibliothèque", () => {
     const info: CollectionsInfo = { mine: [{ id: "c-1", name: "Finis", games: [], rules: { ...NO_RULES, statuses: ["done"] } }], steam: [] };
     const [auto] = collectionSections(info, jeux);
-    expect([auto.id, auto.group, auto.collection]).toEqual(["col:c-1", MINE_GROUP, { id: "c-1", kind: "mine" }]);
+    expect([auto.id, auto.group, auto.collection]).toEqual(["col:c-1", MINE_GROUP, { id: "c-1", kind: "mine", drop: false }]);
     expect(auto.scope!(a)).toBe(false);
     expect(auto.scope!({ ...a, status: "done" })).toBe(true);
   });
@@ -123,7 +123,7 @@ describe("collectionSections", () => {
       ["col:c-2", "Zen", MINE_GROUP],
       ["col:c-1", "Apéro", MINE_GROUP],
     ]);
-    expect(sections[0].collection).toEqual({ id: "c-2", kind: "mine" });
+    expect(sections[0].collection).toEqual({ id: "c-2", kind: "mine", drop: true });
     expect(sections[0].scope!(a)).toBe(true);
     expect(sections[0].scope!(b)).toBe(false);
     expect(sections[0].filters!("favorites")).toBe(false);

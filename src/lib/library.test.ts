@@ -9,6 +9,7 @@ import {
   libraryGenres,
   libraryMoods,
   libraryTags,
+  tagsBesidesGenres,
   matchesFacets,
   matchesFilter,
   matchesStatus,
@@ -254,6 +255,14 @@ describe("recentGames", () => {
     const jamais = jeu({ title: "J" });
     expect(titres(recentGames([a, b, c, masque, jamais], 2))).toEqual(["B", "C"]);
     expect(titres(recentGames([a, b, c, masque, jamais], 10))).toEqual(["B", "C", "A"]);
+  });
+});
+
+describe("tagsBesidesGenres", () => {
+  it("retire les tags déjà proposés comme genres, dans les deux langues", () => {
+    const tags = ["Action", "Racing", "Coop"].map((name) => ({ name, count: 2 }));
+    const genres = ["Action", "Course automobile"].map((name) => ({ name, count: 1 }));
+    expect(tagsBesidesGenres(tags, genres, (g) => (g === "Course automobile" ? "Racing" : g)).map((x) => x.name)).toEqual(["Coop"]);
   });
 });
 

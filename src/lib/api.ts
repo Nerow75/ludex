@@ -313,6 +313,11 @@ export const MAX_NOTE = 500;
 export const MAX_LAUNCH_ARGS = 256;
 export const MAX_COLLECTION_NAME = 40;
 export const setVersions = (changes: ({ id: string } & VersionPrefs)[]) => invoke<void>("set_versions", { changes });
+export type GameEdit =
+  | { kind: "favorite" | "hidden"; value: boolean }
+  | { kind: "status"; value: Status | null }
+  | { kind: "collection"; collection: string; value: boolean };
+export const setGames = (changes: { id: string; edit: GameEdit }[]) => invoke<Collection[]>("set_games", { changes });
 export const setStatus = (id: string, status: Status | null) => invoke<void>("set_status", { id, status });
 /** Renvoie la note enregistrée (nettoyée), `null` : effacée. */
 export const setNote = (id: string, note: string) => invoke<string | null>("set_note", { id, note });

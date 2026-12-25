@@ -162,6 +162,7 @@ export function Sidebar({ sections, active, onSelect, collapsed, floating, onTog
           type="button"
           className={face ? "side__item side__col" : "side__item"}
           data-section={s.id}
+          data-drop={s.collection?.drop ? s.collection.id : undefined}
           data-tip={s.label}
           data-keys={keys ?? undefined}
           aria-current={current ? "page" : undefined}

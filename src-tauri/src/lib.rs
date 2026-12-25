@@ -23,6 +23,7 @@ mod epic_free;
 mod ggdeals;
 mod discover;
 mod giveaways;
+mod group;
 mod discord;
 mod drives;
 mod epic_online;
@@ -2195,6 +2196,33 @@ fn set_versions(state: State<'_, AppState>, changes: Vec<VersionChange>) -> Resu
     Ok(())
 }
 
+#[tauri::command]
+fn set_games(app: AppHandle, state: State<'_, AppState>, changes: Vec<group::Change>) -> Result<Vec<collections::Collection>, String> {
+    let ids: std::collections::HashSet<&str> = changes.iter().map(|c| c.id.as_str()).collect();
+    let games: Vec<Game> = lock(&state.games)?.iter().filter(|g| ids.contains(g.id.as_str())).cloned().collect();
+    let mut data = lock(&state.data)?;
+    data.change(&state.data_path, |data| group::apply(data, &games, &changes))?;
+    for game in lock(&state.games)?.iter_mut().filter(|g| ids.contains(g.id.as_str())) {
+        data.apply(game);
+    }
+    let mine = data.collections.clone();
+    drop(data);
+    let hidden: Vec<(&str, bool)> = changes
+        .iter()
+        .filter_map(|c| match c.edit {
+            group::Edit::Hidden { value } => Some((c.id.as_str(), value)),
+            _ => None,
+        })
+        .collect();
+    for (id, value) in &hidden {
+        state.tracker.set_hidden(id, *value);
+    }
+    if !hidden.is_empty() {
+        refresh_tray(&app, false);
+    }
+    Ok(mine)
+}
+
 /// Note perso d'un jeu, nettoyée ici ; renvoie la note enregistrée (`None` : effacée).
 #[tauri::command]
 fn set_note(state: State<'_, AppState>, id: String, note: String) -> Result<Option<String>, String> {
@@ -3514,6 +3542,7 @@ pub fn run() {
             saves_overview,
             set_status,
             set_versions,
+            set_games,
             set_note,
             set_review,
             resume::write_resume,

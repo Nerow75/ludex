@@ -11,6 +11,7 @@ export type MenuAction =
   | { kind: "playVersion"; id: string }
   | { kind: "separate"; id: string }
   | { kind: "link" }
+  | { kind: "pick" }
   | { kind: "favorite" }
   | { kind: "status"; status: Status | null }
   | { kind: "review" }
@@ -85,6 +86,7 @@ export function gameMenu(game: Game, collections: readonly Collection[], withKey
     });
   }
   entries.push({ kind: "item", key: "link", label: text.link, action: { kind: "link" } });
+  if (withKeys) entries.splice(entries.findIndex((e) => e.key === "sep-1"), 0, { kind: "item", key: "pick", label: text.pick, action: { kind: "pick" }, ...keys("Ctrl", key.space) });
   if (game.installDir) entries.push({ kind: "item", key: "folder", label: text.openFolder, action: { kind: "folder" } });
   entries.push(
     { kind: "item", key: "shortcut", label: text.shortcut, action: { kind: "shortcut" } },

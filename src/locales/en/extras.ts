@@ -143,6 +143,7 @@ export default {
   menu: {
     play: "Play",
     open: "View details",
+    pick: "Select several games",
     playVersion: "Play version",
     separate: "Separate a version",
     link: "Group with another game…",

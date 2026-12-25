@@ -1,10 +1,11 @@
-import { memo, useRef } from "react";
+import { memo, useRef, type MouseEvent } from "react";
 import { cardKey, platformsLabel, platformsOf } from "../lib/versions";
 import { PLATFORM_LABEL, type Game } from "../lib/api";
 import { formatAchievements, formatDate, formatPlaytime, formatSize, genreLabel, installBadge, relativeTime, releaseYear } from "../lib/format";
 import { t, useLang, type Messages } from "../lib/i18n";
 import { virtualDisabled } from "../lib/fake";
 import { achievementPercent, SORT_LABEL, storyMinutes, type Sort } from "../lib/library";
+import { isPicked, type Picks } from "../lib/picks";
 import { formatScore, scoreOf } from "../lib/review";
 import { VIRTUAL_MIN } from "../lib/virtual";
 import { ambientStyle } from "../lib/color";
@@ -12,7 +13,7 @@ import { rowLabel } from "../lib/a11y";
 import { Cover } from "./Cover";
 import { MenuButton } from "./CoverActions";
 import { LauncherIcon } from "./LauncherIcon";
-import { PlayIcon, StarIcon } from "./Icons";
+import { CheckIcon, PlayIcon, StarIcon } from "./Icons";
 import { useVirtualRows } from "./useVirtualRows";
 
 type Column = keyof Messages["library"]["list"]["columns"];
@@ -42,11 +43,12 @@ const Missing = () => <span className="lrow__none" aria-hidden="true">·</span>;
 interface Props {
   games: Game[];
   selectedId: string | null;
+  picks: Picks | null;
   ambient: string | null;
   sort: Sort;
   playing: ReadonlySet<string>;
   onSort: (sort: Sort) => void;
-  onSelect: (game: Game) => void;
+  onSelect: (game: Game, e: MouseEvent) => void;
   onPlay: (game: Game) => void;
   onMenu: (game: Game, from: HTMLElement) => void;
 }
@@ -59,7 +61,7 @@ const ROW_H = 50;
  * Au-delà de `VIRTUAL_MIN` jeux, seules les lignes proches de l'écran et celle du jeu choisi sont
  * rendues (`useVirtualRows`), les autres remplacées par des cales `.vgap`.
  */
-export function LibraryList({ games, selectedId, ambient, sort, playing, onSort, onSelect, onPlay, onMenu }: Props) {
+export function LibraryList({ games, selectedId, picks, ambient, sort, playing, onSort, onSelect, onPlay, onMenu }: Props) {
   const ref = useRef<HTMLDivElement>(null);
   const index = games.findIndex((g) => g.id === selectedId);
   const segments = useVirtualRows(ref, {
@@ -70,7 +72,7 @@ export function LibraryList({ games, selectedId, ambient, sort, playing, onSort,
     item: ":scope > .lrow",
   });
   const row = (g: Game) => (
-    <ListRow key={cardKey(g)} game={g} selected={g.id === selectedId} ambient={g.id === selectedId ? ambient : null} playing={playing.has(g.id)} onSelect={onSelect} onPlay={onPlay} onMenu={onMenu} />
+    <ListRow key={cardKey(g)} game={g} selected={g.id === selectedId} picked={picks && isPicked(picks, g)} ambient={g.id === selectedId ? ambient : null} playing={playing.has(g.id)} onSelect={onSelect} onPlay={onPlay} onMenu={onMenu} />
   );
   return (
     <div className="lib-list" ref={ref}>
@@ -107,14 +109,15 @@ export function LibraryList({ games, selectedId, ambient, sort, playing, onSort,
 interface RowProps {
   game: Game;
   selected: boolean;
+  picked: boolean | null;
   ambient: string | null;
   playing: boolean;
-  onSelect: (game: Game) => void;
+  onSelect: (game: Game, e: MouseEvent) => void;
   onPlay: (game: Game) => void;
   onMenu: (game: Game, from: HTMLElement) => void;
 }
 
-const ListRow = memo(function ListRow({ game, selected, ambient, playing, onSelect, onPlay, onMenu }: RowProps) {
+const ListRow = memo(function ListRow({ game, selected, picked, ambient, playing, onSelect, onPlay, onMenu }: RowProps) {
   useLang();
   const list = t.library.list;
   const genres = game.details?.genres.map(genreLabel).join(", ");
@@ -125,16 +128,20 @@ const ListRow = memo(function ListRow({ game, selected, ambient, playing, onSele
   const story = storyMinutes(game);
   const score = scoreOf(game);
   return (
-    <div className={`lrow ${selected ? "is-sel" : ""}`} style={ambientStyle(ambient)} data-game={game.id}>
+    <div className={`lrow${selected ? " is-sel" : ""}${picked === null ? "" : picked ? " is-pickable is-picked" : " is-pickable"}`} style={ambientStyle(ambient)} data-game={game.id}>
       <button
         type="button"
         className="lrow__hit"
         data-nav
         aria-label={rowLabel(game, playing)}
-        onClick={() => onSelect(game)}
-        onDoubleClick={() => onPlay(game)}
+        aria-pressed={picked ?? undefined}
+        onClick={(e) => onSelect(game, e)}
+        onDoubleClick={(e) => picked === null && !e.ctrlKey && !e.shiftKey && onPlay(game)}
       >
-        <Cover game={game} className="lrow__cover" />
+        <span className="lrow__art">
+          <Cover game={game} className="lrow__cover" />
+          {picked !== null && <span className="card__pick" aria-hidden="true">{picked && <CheckIcon />}</span>}
+        </span>
         <span className="lc--title lrow__title">
           <span className="lrow__name">{game.title}</span>
           {game.favorite && <span className="lrow__fav"><StarIcon filled /></span>}

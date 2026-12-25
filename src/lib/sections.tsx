@@ -84,7 +84,7 @@ export interface Section {
   /** Titre sous lequel la barre range la section (« Mes collections »…), aucun pour les fixes. */
   group?: string;
   /** Section d'une collection : `mine` se renomme et se supprime, `steam` est en lecture seule. */
-  collection?: { id: string; kind: "mine" | "steam" };
+  collection?: { id: string; kind: "mine" | "steam"; drop?: boolean };
   /** Texte de la grille vide (sans recherche ni filtre). */
   empty?: string;
   withoutGames?: boolean;
@@ -280,7 +280,7 @@ export function collectionSections(info: CollectionsInfo | null, games: Game[]):
       scope: (g) => inCollection(c, g),
       filters: launchersOnly,
       group: MINE_GROUP,
-      collection: { id: c.id, kind: "mine" },
+      collection: { id: c.id, kind: "mine", drop: !c.rules },
       get empty() { return c.rules ? text().smartEmpty : text().mineEmpty; },
     };
   });

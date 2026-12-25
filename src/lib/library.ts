@@ -179,8 +179,13 @@ export function countFilters(games: readonly Game[], facets: Facets = NO_FACETS)
 export const recentGames = (games: Game[], n: number) =>
   firstOf(games.filter((g) => !g.hidden && g.lastPlayed), n, COMPARE.recent);
 
+export interface Tally {
+  name: string;
+  count: number;
+}
+
 /** Nombre de jeux (non masqués) par valeur, du plus fréquent au moins fréquent puis par nom. */
-function tally(games: Game[], values: (g: Game) => readonly string[]): { name: string; count: number }[] {
+function tally(games: Game[], values: (g: Game) => readonly string[]): Tally[] {
   const counts = new Map<string, number>();
   for (const g of games) {
     if (g.hidden) continue;
@@ -198,6 +203,11 @@ export const libraryTags = (games: Game[]) => tally(games, (g) => g.details?.tag
 
 /** Tous les genres de la bibliothèque et leur nombre de jeux. */
 export const libraryGenres = (games: Game[]) => tally(games, (g) => g.details?.genres ?? []);
+
+export function tagsBesidesGenres(tags: readonly Tally[], genres: readonly Tally[], label: (genre: string) => string): Tally[] {
+  const taken = new Set(genres.flatMap((g) => [g.name.toLowerCase(), label(g.name).toLowerCase()]));
+  return tags.filter((x) => !taken.has(x.name.toLowerCase()));
+}
 
 /** Nombre de jeux de chaque ambiance, dans l'ordre fixe des ambiances. */
 export function libraryMoods(games: Game[]): { mood: Mood; count: number }[] {

@@ -1,4 +1,4 @@
-import { memo } from "react";
+import { memo, type MouseEvent } from "react";
 import type { Game } from "../lib/api";
 import { installBadge } from "../lib/format";
 import { achievementPercent } from "../lib/library";
@@ -9,17 +9,18 @@ import { platformsLabel, platformsOf } from "../lib/versions";
 import { Cover } from "./Cover";
 import { CoverActions } from "./CoverActions";
 import { LauncherIcon } from "./LauncherIcon";
-import { StarIcon, TrophyIcon } from "./Icons";
+import { CheckIcon, StarIcon, TrophyIcon } from "./Icons";
 
 interface Props {
   game: Game;
   selected: boolean;
+  picked: boolean | null;
   ambient: string | null;
   /** Information contextuelle sous le titre (dernière session, taille…). */
   meta: string;
   /** Une session suivie par Ludex est en cours : remplace l'information sous le titre. */
   playing: boolean;
-  onSelect: (game: Game) => void;
+  onSelect: (game: Game, e: MouseEvent) => void;
   onPlay: (game: Game) => void;
   /** Étoile au survol : ajoute aux favoris ou en retire. */
   onFavorite: (game: Game) => void;
@@ -27,21 +28,22 @@ interface Props {
   oneLauncher: boolean;
 }
 
-export const GameCard = memo(function GameCard({ game, selected, ambient, meta, playing, onSelect, onPlay, onFavorite, onMenu, oneLauncher }: Props) {
+export const GameCard = memo(function GameCard({ game, selected, picked, ambient, meta, playing, onSelect, onPlay, onFavorite, onMenu, oneLauncher }: Props) {
   useLang();
   const card = t.library.card;
   const badge = installBadge(game.installState);
   const percent = achievementPercent(game);
   const platforms = platformsOf(game);
   return (
-    <div className={`card ${selected ? "is-sel" : ""}`} style={ambientStyle(ambient)} data-game={game.id}>
+    <div className={`card${selected ? " is-sel" : ""}${picked === null ? "" : picked ? " is-pickable is-picked" : " is-pickable"}`} style={ambientStyle(ambient)} data-game={game.id}>
       <div className="card__art">
         <button
           type="button"
           className="card__hit"
           aria-label={cardLabel(game, playing, meta)}
-          onClick={() => onSelect(game)}
-          onDoubleClick={() => onPlay(game)}
+          aria-pressed={picked ?? undefined}
+          onClick={(e) => onSelect(game, e)}
+          onDoubleClick={(e) => picked === null && !e.ctrlKey && !e.shiftKey && onPlay(game)}
         >
           <Cover game={game} progress />
           {(!oneLauncher || platforms.length > 1) && (
@@ -64,10 +66,11 @@ export const GameCard = memo(function GameCard({ game, selected, ambient, meta, 
         >
           <StarIcon filled={game.favorite} badge />
         </button>
+        {picked !== null && <span className="card__pick" aria-hidden="true">{picked && <CheckIcon />}</span>}
         <CoverActions game={game} onPlay={onPlay} onMenu={onMenu} />
       </div>
       {/* Déjà dans le nom de la jaquette : caché aux lecteurs d'écran pour ne pas tout lire deux fois. */}
-      <div className="card__text" aria-hidden="true" onClick={() => onSelect(game)} onDoubleClick={() => onPlay(game)}>
+      <div className="card__text" aria-hidden="true" onClick={(e) => onSelect(game, e)} onDoubleClick={(e) => picked === null && !e.ctrlKey && !e.shiftKey && onPlay(game)}>
         <span className="card__title">{game.title}</span>
         <span className="card__meta">
           {playing ? <span className="live">{t.library.inGame}</span> : badge ? <span className="live is-pending">{badge}</span> : <span className="card__info">{meta}</span>}

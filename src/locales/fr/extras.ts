@@ -150,6 +150,7 @@ export default {
   menu: {
     play: "Jouer",
     open: "Ouvrir la fiche",
+    pick: "Choisir plusieurs jeux",
     playVersion: "Jouer à la version",
     separate: "Séparer une version",
     link: "Regrouper avec un autre jeu…",

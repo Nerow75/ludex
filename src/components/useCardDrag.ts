@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type PointerEvent } from "react";
+import { useEffect, useRef, useState } from "react";
 
 const START = 6;
 const EDGE = 64;
@@ -11,6 +11,14 @@ export interface CardDrag {
   y: number;
 }
 
+interface Grabbed {
+  button: number;
+  pointerType: string;
+  clientX: number;
+  clientY: number;
+  currentTarget: EventTarget | null;
+}
+
 export function useCardDrag(zone: string, onDrop: (id: string, over: string) => void) {
   const [drag, setDrag] = useState<CardDrag | null>(null);
   const drop = useRef(onDrop);
@@ -18,10 +26,10 @@ export function useCardDrag(zone: string, onDrop: (id: string, over: string) => 
   const stop = useRef<(() => void) | null>(null);
   useEffect(() => () => stop.current?.(), []);
 
-  const grab = (id: string) => (e: PointerEvent<HTMLElement>) => {
+  const grab = (id: string) => (e: Grabbed) => {
     if (e.button !== 0 || e.pointerType === "touch") return;
     const from = { x: e.clientX, y: e.clientY };
-    const scroller = e.currentTarget.closest<HTMLElement>(".scroll");
+    const scroller = (e.currentTarget as Element).closest<HTMLElement>(".scroll");
     let at: CardDrag | null = null;
     let frame = 0;
 
@@ -33,7 +41,7 @@ export function useCardDrag(zone: string, onDrop: (id: string, over: string) => 
     const edgeScroll = () => {
       if (at && scroller) {
         const box = scroller.getBoundingClientRect();
-        const by = at.y < box.top + EDGE ? -SCROLL : at.y > box.bottom - EDGE ? SCROLL : 0;
+        const by = at.x < box.left ? 0 : at.y < box.top + EDGE ? -SCROLL : at.y > box.bottom - EDGE ? SCROLL : 0;
         if (by) {
           scroller.scrollBy(0, by);
           follow(at.x, at.y);

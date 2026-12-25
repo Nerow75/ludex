@@ -57,6 +57,8 @@ export default {
       sheet: "Open or close its page",
       actions: "Open the game's menu",
       favorite: "Add to or remove from favorites",
+      pick: "Select several games",
+      pickAll: "Select every game shown",
       search: "Search for a game",
       section: "Go to a sidebar section",
       sidebar: "Collapse or open the sidebar",
