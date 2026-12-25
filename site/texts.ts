@@ -40,17 +40,17 @@ const fr = {
     screens: [
       {
         id: "pour-toi",
-        name: "Pour toi",
-        alt: "Accueil de Ludex : bannière « Ce soir » avec Terraria, parties à reprendre et idées par ambiance",
+        name: "Accueil",
+        alt: "Accueil de Ludex : Terraria proposé pour ce soir, des jeux pour quarante-cinq minutes et les parties à reprendre",
         items: [
           { title: "Une idée pour ce soir", text: "Ludex te propose un jeu d'après ce que tu aimes lancer." },
+          { title: "Tu n'as que 45 minutes ?", text: "Dis combien de temps tu as : il sort les jeux dont une partie tient dedans." },
           { title: "Ta partie en cours", text: "Tes derniers jeux t'attendent, prêts à repartir d'un clic." },
-          { title: "Selon ton humeur", text: "Envie de calme, d'une bonne histoire ou d'une soirée entre amis : choisis l'ambiance, il sort les jeux qui vont avec." },
         ],
       },
       {
         id: "bibliotheque",
-        name: "Tous les jeux",
+        name: "Bibliothèque",
         alt: "Bibliothèque de Ludex en grille : jaquettes, avancement des succès et filtres par launcher",
         items: [
           { title: "Un jeu, une seule carte", text: "Tu l'as sur Steam et sur Epic ? Il n'apparaît qu'une fois, et tu choisis la version à lancer." },
@@ -61,11 +61,21 @@ const fr = {
       {
         id: "fiche",
         name: "Fiche d'un jeu",
-        alt: "Fiche de Hades dans Ludex : temps de jeu, succès, durée de vie, taille et tags",
+        alt: "Page de Hades dans Ludex : temps de jeu, note laissée en quittant, succès et durée de vie",
         items: [
-          { title: "Tes heures de jeu", text: "Comptées même quand le launcher ne le fait pas, tant que Ludex est ouvert." },
-          { title: "Tes succès", text: "Ceux de Steam et de GOG, avec des conseils pour aller jusqu'à 100 %." },
+          { title: "Où tu en étais", text: "Laisse-toi un mot en quittant une partie. Il t'attend quand tu y reviens, même des mois après." },
+          { title: "Tes heures et tes succès", text: "Le temps passé sur chaque jeu, tes succès Steam et GOG, et des conseils pour aller jusqu'à 100 %." },
           { title: "Est-ce qu'il va tourner ?", text: "Ce que le jeu demande, comparé à ce que ton PC a vraiment." },
+        ],
+      },
+      {
+        id: "decouvrir",
+        name: "Découvrir",
+        alt: "Page Découvrir de Ludex : Core Keeper en idée du jour, et d'autres jeux choisis selon les goûts du joueur",
+        items: [
+          { title: "Ton prochain coup de cœur", text: "Des jeux Steam que tu n'as pas encore, choisis d'après ceux que tu aimes. Chaque idée dit pourquoi elle est là." },
+          { title: "Rien sans ton accord", text: "Steam ne voit que des genres de jeux, jamais ta bibliothèque. Et seulement une fois que tu as dit oui." },
+          { title: "Garde-le pour plus tard", text: "Un jeu te tente ? Ajoute-le à tes souhaits : Ludex te prévient quand il passe en promo." },
         ],
       },
       {
@@ -80,7 +90,7 @@ const fr = {
       },
       {
         id: "vitrine",
-        name: "Vitrine",
+        name: "Succès",
         alt: "Vitrine de Ludex : succès les plus rares, jeux presque finis et jeux à 100 %",
         items: [
           { title: "Tes plus belles prises", text: "Les succès que peu de joueurs ont débloqués, mis en avant." },
@@ -155,10 +165,10 @@ const fr = {
     title: "Tes jeux ne regardent que toi",
     text: "Pas de compte obligatoire, pas de publicité, aucune statistique envoyée. Voici ce qui reste sur ton PC, et ce qui en sort.",
     home: "Reste sur ton PC",
-    homeItems: ["La liste de tes jeux et de tes dossiers", "Ton temps de jeu et l'historique de tes parties", "Tes notes, avis, favoris et collections", "Les copies de tes sauvegardes"],
+    homeItems: ["La liste de tes jeux et de tes dossiers", "Ton temps de jeu et l'historique de tes parties", "Tes notes, favoris et collections", "Les copies de tes sauvegardes"],
     away: "Part sur Internet",
     awayItems: [
-      { title: "Steam", text: "reçoit des titres et des numéros de jeux, pour les images, les fiches et les prix." },
+      { title: "Steam", text: "reçoit des titres et des numéros de jeux, pour les images, les fiches et les prix. Des genres aussi, si tu actives Découvrir." },
       { title: "HowLongToBeat", text: "reçoit un titre, pour la durée de vie." },
       { title: "Wikidata et Wikipédia", text: "reçoivent le titre d'un jeu d'émulateur, pour sa description." },
       { title: "GitHub", text: "ne reçoit rien sur toi. Ludex y cherche ses mises à jour." },
@@ -186,7 +196,7 @@ const fr = {
     ],
     started: "Chez toi, {game} démarrerait pour de vrai.",
     done: "Tu sais tout. Chez toi, ce sera avec tes jeux.",
-    note: "Bibliothèque d'exemple : jeux possédés, heures, prix et amis sont inventés. Rien n'est enregistré.",
+    note: "Bibliothèque d'exemple : jeux possédés, heures, prix, amis et avis sont inventés. Rien n'est enregistré.",
     small: { title: "Cet essai a besoin d'un grand écran", text: "Ludex est fait pour un PC. Ouvre cette page sur un ordinateur, ou agrandis la fenêtre." },
   },
   install: {
@@ -260,17 +270,17 @@ const en: SiteTexts = {
     screens: [
       {
         id: "pour-toi",
-        name: "For you",
-        alt: "Ludex home: \"Tonight\" banner with Terraria, games to jump back into and ideas by mood",
+        name: "Home",
+        alt: "Ludex home: Terraria suggested for tonight, games that fit in forty-five minutes and games to jump back into",
         items: [
           { title: "An idea for tonight", text: "Ludex suggests a game based on what you like to play." },
+          { title: "Only got 45 minutes?", text: "Say how much time you have: it brings out the games you can fit in." },
           { title: "Pick up where you left off", text: "Your latest games are waiting, one click away." },
-          { title: "Whatever your mood", text: "Something calm, a good story or an evening with friends: pick the mood, it brings out the games that fit." },
         ],
       },
       {
         id: "bibliotheque",
-        name: "All games",
+        name: "Library",
         alt: "Ludex library in a grid: covers, achievement progress and launcher filters",
         items: [
           { title: "One game, one card", text: "Own it on both Steam and Epic? It shows up once, and you choose which version to start." },
@@ -281,11 +291,21 @@ const en: SiteTexts = {
       {
         id: "fiche",
         name: "Game page",
-        alt: "Hades page in Ludex: playtime, achievements, time to beat, size and tags",
+        alt: "Hades page in Ludex: playtime, the note left when quitting, achievements and time to beat",
         items: [
-          { title: "Your hours played", text: "Counted even when the launcher doesn't, as long as Ludex is open." },
-          { title: "Your achievements", text: "The ones from Steam and GOG, with advice for going all the way to 100%." },
+          { title: "Where you left off", text: "Leave yourself a note when you stop playing. It is there when you come back, even months later." },
+          { title: "Your hours and achievements", text: "Time spent on each game, your Steam and GOG achievements, and advice for going all the way to 100%." },
           { title: "Will it run?", text: "What the game asks for, compared with what your PC really has." },
+        ],
+      },
+      {
+        id: "decouvrir",
+        name: "Discover",
+        alt: "Ludex Discover page: Core Keeper as today's idea, and other games chosen to suit the player's taste",
+        items: [
+          { title: "Your next favorite", text: "Steam games you don't have yet, chosen from the ones you love. Each idea tells you why it is there." },
+          { title: "Nothing without your say", text: "Steam only sees game genres, never your library. And only once you have said yes." },
+          { title: "Keep it for later", text: "Tempted? Add it to your wishlist: Ludex tells you when it goes on sale." },
         ],
       },
       {
@@ -300,7 +320,7 @@ const en: SiteTexts = {
       },
       {
         id: "vitrine",
-        name: "Showcase",
+        name: "Achievements",
         alt: "Ludex showcase: rarest achievements, almost finished games and games at 100%",
         items: [
           { title: "Your finest catches", text: "The achievements few players have unlocked, front and center." },
@@ -375,10 +395,10 @@ const en: SiteTexts = {
     title: "Your games are your business",
     text: "No account required, no ads, no usage statistics sent. Here is what stays on your PC, and what leaves it.",
     home: "Stays on your PC",
-    homeItems: ["The list of your games and folders", "Your playtime and session history", "Your notes, reviews, favorites and collections", "The copies of your saves"],
+    homeItems: ["The list of your games and folders", "Your playtime and session history", "Your notes, favorites and collections", "The copies of your saves"],
     away: "Goes over the Internet",
     awayItems: [
-      { title: "Steam", text: "receives game titles and numbers, for images, game details and prices." },
+      { title: "Steam", text: "receives game titles and numbers, for images, game details and prices. Genres too, if you turn on Discover." },
       { title: "HowLongToBeat", text: "receives a title, for the time to beat." },
       { title: "Wikidata and Wikipedia", text: "receive the title of an emulated game, for its description." },
       { title: "GitHub", text: "receives nothing about you. Ludex looks for its updates there." },
@@ -406,7 +426,7 @@ const en: SiteTexts = {
     ],
     started: "On your PC, {game} would really start.",
     done: "That's all there is to it. On your PC, it will be your games.",
-    note: "Example library: owned games, hours, prices and friends are made up. Nothing is saved.",
+    note: "Example library: owned games, hours, prices, friends and reviews are made up. Nothing is saved.",
     small: { title: "This trial needs a large screen", text: "Ludex is made for a PC. Open this page on a computer, or make the window wider." },
   },
   install: {

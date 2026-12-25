@@ -6,6 +6,7 @@ export const WORDS = {
     disk: "Jeux",
     saves: "D:\\Ludex\\Sauvegardes",
     memory: ["8 Go", "16 Go", "60 Go"],
+    screen: "C'est un essai dans le navigateur : dans Ludex, tu choisis ici l'écran et la sortie audio de ce jeu.",
     refused: "C'est un essai dans le navigateur : cette action marche dans Ludex, sur ton PC.",
   },
   en: {
@@ -15,6 +16,7 @@ export const WORDS = {
     disk: "Games",
     saves: "D:\\Ludex\\Saves",
     memory: ["8 GB", "16 GB", "60 GB"],
+    screen: "This is a trial in the browser: in Ludex, this is where you choose the screen and audio output for this game.",
     refused: "This is a trial in the browser: that action works in Ludex, on your PC.",
   },
 } as const;

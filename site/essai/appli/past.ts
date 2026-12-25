@@ -1,7 +1,8 @@
-import type { Achievement, Game, JournalDay, JournalPage, PastSession, Recap, RecapGame, RecapPeriod, Retro, ShowcaseUnlock, StatsInfo } from "../../../src/lib/api";
-import { DAY, NOW } from "./library";
+import type { Achievement, Game, Habit, JournalDay, JournalPage, PastSession, Recap, RecapGame, RecapPeriod, Retro, ShowcaseUnlock, StatsInfo } from "../../../src/lib/api";
+import { DAY, gameId, NOW } from "./library";
 
 const HOUR = 3600;
+const SHORT = ["1145360", "252950", "504230", "367520", "2357570", "1426210"].map(gameId);
 
 function random(seed: number) {
   let state = seed;
@@ -18,7 +19,7 @@ const midnight = (seconds: number) => new Date(seconds * 1000).setHours(0, 0, 0,
 export function sessionsOf(games: Game[]): PastSession[] {
   const played = games.filter((game) => game.lastPlayed && game.playtimeMinutes);
   const next = random(20260412);
-  const sessions = played.map((game) => ({ gameId: game.id, start: game.lastPlayed!, secs: 5400, launcher: false }));
+  const sessions = played.map((game) => ({ gameId: game.id, start: game.lastPlayed!, secs: SHORT.includes(game.id) ? 2520 : 5400, launcher: false }));
   for (let ago = 1; ago < 365; ago++) {
     const day = midnight(NOW - ago * DAY);
     const weekend = [0, 6].includes(new Date(day * 1000).getDay());
@@ -27,7 +28,8 @@ export function sessionsOf(games: Game[]): PastSession[] {
     const pool = around.length ? around : played.slice(0, 6);
     const evening = 18.5 + next() * 3;
     const secs = Math.round((0.6 + next() * (weekend ? 3 : 1.7)) * HOUR);
-    sessions.push({ gameId: pool[Math.floor(next() * pool.length)].id, start: Math.round(day + (weekend && next() > 0.5 ? 14 : evening) * HOUR), secs, launcher: false });
+    const { id } = pool[Math.floor(next() * pool.length)];
+    sessions.push({ gameId: id, start: Math.round(day + (weekend && next() > 0.5 ? 14 : evening) * HOUR), secs: SHORT.includes(id) ? Math.min(secs, 1500 + (secs % 1300)) : secs, launcher: false });
   }
   return sessions.sort((a, b) => b.start - a.start);
 }
@@ -117,6 +119,20 @@ export function recapOf(sessions: PastSession[], unlocks: ShowcaseUnlock[], peri
     historySessions: sessions.length,
     historySince: sessions[sessions.length - 1]?.start ?? null,
   };
+}
+
+export function habitsOf(sessions: PastSession[]): Record<string, Habit> {
+  const games = new Map<string, PastSession[]>();
+  for (const session of sessions) games.set(session.gameId, [...(games.get(session.gameId) ?? []), session]);
+  return Object.fromEntries([...games].map(([id, mine]) => {
+    const lengths = mine.filter((session) => session.secs >= 300).slice(0, 12).map((session) => session.secs).sort((a, b) => a - b);
+    return [id, {
+      sessions: lengths.length,
+      typicalSecs: lengths[Math.floor(lengths.length / 2)] ?? 0,
+      recentSecs: sum(mine.filter((session) => session.start >= NOW - 28 * DAY).map((session) => session.secs)),
+      firstStart: mine[mine.length - 1].start,
+    }];
+  }));
 }
 
 export function statsOf(sessions: PastSession[], unlocks: ShowcaseUnlock[]): StatsInfo {

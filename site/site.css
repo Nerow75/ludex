@@ -140,6 +140,7 @@ main > * + * { margin-top: var(--site-gap); }
 .tour:has([value="pour-toi"]:checked) [data-screen="pour-toi"],
 .tour:has([value="bibliotheque"]:checked) [data-screen="bibliotheque"],
 .tour:has([value="fiche"]:checked) [data-screen="fiche"],
+.tour:has([value="decouvrir"]:checked) [data-screen="decouvrir"],
 .tour:has([value="statistiques"]:checked) [data-screen="statistiques"],
 .tour:has([value="vitrine"]:checked) [data-screen="vitrine"] { display: block; }
 
@@ -301,7 +302,6 @@ main > * + * { margin-top: var(--site-gap); }
   .end .shelf__row { justify-content: center; overflow: hidden; }
   .items--three { grid-template-columns: minmax(0, 1fr); gap: var(--lx-space-6); }
   .tour .shot img { aspect-ratio: 4 / 5; object-fit: cover; object-position: 24% 0; }
-  .tour [data-screen="fiche"] .shot img { object-position: 46% 0; }
   .gather__stage { height: 116cqw; }
   .gather__home { inset: 0; height: 116cqw; padding: 0 4cqw 102cqw; }
   .gather__window, .gather__piece { --x: var(--t-x); --y: var(--t-y); --width: var(--t-width); --height: var(--t-height); --turn: var(--t-turn); --move-x: var(--t-moveX); --move-y: var(--t-moveY); --scale: var(--t-scale); }

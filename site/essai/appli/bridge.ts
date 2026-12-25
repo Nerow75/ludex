@@ -1,6 +1,8 @@
-import type { Collection, Game, HubPerson, SessionPhase, ShowcaseUnlock, SmartRules, WishHit, WishItem, WishPrice } from "../../../src/lib/api";
+import type { Collection, Game, GameEdit, HubPerson, SessionPhase, ShowcaseUnlock, SmartRules, WishHit, WishItem, WishPrice } from "../../../src/lib/api";
+import { ideasOf } from "./ideas";
 import { achievementsOf, card, DAY, gameId, library, NOT_INSTALLED, NOW, type DemoLang } from "./library";
-import { dayKey, journalOf, recapOf, retroOf, sessionsOf, statsOf } from "./past";
+import { dayKey, habitsOf, journalOf, recapOf, retroOf, sessionsOf, statsOf } from "./past";
+import { reviewsOf } from "./reviews";
 import { WORDS } from "./words";
 
 type Args = Record<string, any>;
@@ -54,6 +56,7 @@ const scan = () => ({
   })),
   partial: false,
   waiting: false,
+  remembered: false,
 });
 
 const settings = {
@@ -61,7 +64,7 @@ const settings = {
   launchAtStartup: false, keepInTray: true, savesDir: words.saves as string, autoSaves: true, launchScreen: true, disabledSources: [] as string[], hiddenGames: 0,
   version: __VERSION__, betaUpdates: false, notifications: { download: true, news: false, lowDisk: true, update: true, savesError: true, sale: true, freeGames: true } as Record<string, boolean>,
   notificationsBlocked: false, discordPresence: false, discordHideName: false, discordAvailable: true, customThemes: [] as { id: string }[], customTheme: null as string | null,
-  couchBackdrop: "still", couchFullscreen: false, textSize: "100", motion: "system", editions: null, watchGiveaways: true, watchPrices: true, showKeyshops: false,
+  couchBackdrop: "still", couchFullscreen: false, textSize: "100", motion: "system", editions: null, watchGiveaways: true, watchPrices: true, showKeyshops: false, discover: false, askResume: true,
 };
 type Settings = typeof settings;
 const change = <K extends keyof Settings>(key: K, value: Settings[K]) => {
@@ -88,6 +91,10 @@ const add = (name: string, ids: string[], rules?: SmartRules) => {
 const price = (initial: number, discount = 0): WishPrice => ({
   currency: "EUR", initial, final: Math.round((initial * (100 - discount)) / 100), discount, ...(discount && { until: NOW + 4 * DAY }),
 });
+const ideas = ideasOf(lang);
+const skipped = new Set<number>();
+const reviews = reviewsOf(lang);
+
 const HITS: WishHit[] = [
   ["753640", 2299, 0], ["264710", 2999, 0], ["814380", 5999, 50], ["1145360", 2450, 0], ["413150", 1399, 0], ["367520", 1479, 50], ["427520", 3200, 0], ["1332010", 2699, 40],
 ].map(([id, initial, discount]) => {
@@ -98,6 +105,7 @@ const HITS: WishHit[] = [
 const wish = (hit: WishHit): WishItem => ({
   appid: hit.appid, title: hit.title, added: NOW - 30 * DAY, addedPrice: price(hit.price!.initial), price: hit.price, offer: "price", lowest: price(hit.price!.initial, 70), checked: NOW - 3600, imageUrl: hit.imageUrl, owned: null, deal: null,
 });
+const FINDS: WishHit[] = [...HITS, ...ideas.map(({ appid, title, imageUrl, price: cost }) => ({ appid, title, imageUrl, owned: null, price: cost, wished: false }))];
 const wishes = { items: [HITS[2], HITS[7], HITS[1]].map(wish), checked: NOW - 3600, watching: true, compared: false };
 
 const profile = { name: "Alex", avatar: "mint", photo: null };
@@ -192,6 +200,27 @@ const ANSWERS: Record<string, Answer> = {
   },
   set_versions: () => null,
   genre_choices: () => [...new Set(games.flatMap((game) => game.details?.genres ?? []))].sort(),
+  set_games: ({ changes }) => {
+    for (const { id, edit } of changes as { id: string; edit: GameEdit }[]) {
+      if (edit.kind === "status") find(id).status = edit.value;
+      else if (edit.kind !== "collection") find(id)[edit.kind] = edit.value;
+      else {
+        const target = collection(edit.collection);
+        target.games = [...target.games.filter((one) => one !== id), ...(edit.value ? [id] : [])];
+      }
+    }
+    return collections.mine;
+  },
+  write_resume: ({ id, at, text }) => {
+    const game = find(id);
+    const now = Math.floor(Date.now() / 1000);
+    const others = (game.resume?.entries ?? []).filter((one) => one.at !== at);
+    game.resume = { ...game.resume, entries: [...others, ...(text.trim() ? [{ at: at ?? now, text: text.trim() }] : [])].sort((a, b) => b.at - a.at) };
+    return game.resume;
+  },
+  quiet_resume: ({ id, value }) => (find(id).resume = { entries: find(id).resume?.entries ?? [], quiet: value }),
+  play_habits: () => habitsOf(sessions),
+  game_screen: () => ({ prefs: {}, refusal: words.screen, hdr: null, rate: 0, rates: [], output: null, outputs: [], changed: false }),
   create_collection: ({ name, game }) => add(name, game ? [game] : []),
   create_smart_collection: ({ name, rules }) => add(name, [], rules),
   update_smart_collection: ({ id, name, rules }) => (Object.assign(collection(id), { name, rules }), collections.mine),
@@ -256,14 +285,21 @@ const ANSWERS: Record<string, Answer> = {
   }),
   move_game_status: () => null,
   wishlist: () => wishes,
-  wishlist_search: ({ text }) => HITS.filter((hit) => hit.title.toLowerCase().includes(text.trim().toLowerCase())).map((hit) => ({ ...hit, wished: wishes.items.some((one) => one.appid === hit.appid) })),
+  wishlist_search: ({ text }) => FINDS.filter((hit) => hit.title.toLowerCase().includes(text.trim().toLowerCase())).map((hit) => ({ ...hit, wished: wishes.items.some((one) => one.appid === hit.appid) })),
   wishlist_add: ({ appid }) => {
-    const hit = HITS.find((one) => one.appid === appid);
+    const hit = FINDS.find((one) => one.appid === appid);
     if (hit && !wishes.items.some((one) => one.appid === appid)) wishes.items.unshift({ ...wish(hit), added: NOW });
     return wishes;
   },
   wishlist_remove: ({ appid }) => ((wishes.items = wishes.items.filter((one) => one.appid !== appid)), wishes),
   wishlist_compare: () => [],
+  discover_plan: ({ likes }) => ({ on: settings.discover, searches: (likes as string[]).slice(0, 5).map((id) => ({ id, tags: find(id).details!.tags.slice(0, 2) })) }),
+  discover: () => ({
+    finds: ideas.filter((idea) => !skipped.has(idea.appid)).map((idea) => ({ ...idea, wished: wishes.items.some((one) => one.appid === idea.appid) })),
+    checked: NOW - 3600, partial: false, skipped: skipped.size,
+  }),
+  discover_skip: ({ appid, value }) => (value ? skipped.add(appid) : skipped.delete(appid), skipped.size),
+  discover_skip_none: () => skipped.clear(),
   epic_free_games: () => ({ items: [], checked: NOW, loading: false, off: false }),
   giveaways: () => ({ items: [], checked: NOW, loading: false, off: false }),
   ggdeals_key: () => ({ saved: false }),
@@ -303,6 +339,11 @@ const ANSWERS: Record<string, Answer> = {
   hub_my_guides: () => [],
   hub_game_guides: () => [],
   hub_find: () => null,
+  hub_game_reviews: ({ id }) => reviews.ofGame(id),
+  hub_friend_reviews: reviews.ofFriends,
+  hub_member_reviews: ({ member }) => reviews.ofMember(people.find((one) => one.id === member)?.name ?? null),
+  hub_my_review: () => null,
+  hub_vote_review: ({ review, useful }) => reviews.vote(review, useful),
   hub_update_profile: ({ profile: next }) => (Object.assign(me, next), hub()),
   hub_friend: ({ id, action }) => {
     people = action === "accept" ? people.map((one) => (one.id === id ? { ...one, relation: "friend" as const } : one)) : people.filter((one) => one.id !== id);
@@ -319,7 +360,8 @@ const ANSWERS: Record<string, Answer> = {
   set_couch_backdrop: ({ backdrop }) => change("couchBackdrop", backdrop),
   window_set_couch_fullscreen: ({ value }) => change("couchFullscreen", value),
   set_notification: ({ kind, value }) => change("notifications", { ...settings.notifications, [kind]: value }),
-  set_store_watch: ({ kind, value }) => change(({ giveaways: "watchGiveaways", prices: "watchPrices", keyshops: "showKeyshops" } as const)[kind as "prices"], value),
+  set_store_watch: ({ kind, value }) => change(({ giveaways: "watchGiveaways", prices: "watchPrices", keyshops: "showKeyshops", discover: "discover" } as const)[kind as "prices"], value),
+  set_ask_resume: ({ value }) => change("askResume", value),
   set_launch_at_startup: ({ value }) => change("launchAtStartup", value),
   set_keep_in_tray: ({ value }) => change("keepInTray", value),
   set_discord_hide_name: ({ value }) => change("discordHideName", value),

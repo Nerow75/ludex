@@ -1,6 +1,7 @@
 import type { Achievement, Game, Mood, Platform, Status } from "../../../src/lib/api";
 import { ABOUT } from "./about";
 import STORE from "./games.json";
+import { tagsOf } from "./ideas";
 
 export type DemoLang = "fr" | "en";
 
@@ -62,6 +63,16 @@ const LENGTH: Record<string, [name: string, main: number, plus: number, full: nu
   620: ["Portal 2", 8.5, 13.5, 21],
 };
 
+const RESUME: Record<string, { ago: number; fr: string; en: string }[]> = {
+  105600: [
+    { ago: 1, fr: "Finir le pont vers l'océan, puis préparer l'arène pour le prochain boss.", en: "Finish the bridge to the ocean, then build the arena for the next boss." },
+    { ago: 4, fr: "Il manque douze lingots pour la nouvelle armure.", en: "Twelve more bars for the new armor." },
+  ],
+  1145360: [{ ago: 2, fr: "Garder les clés pour le miroir, et essayer l'arc.", en: "Save the keys for the mirror, and try the bow." }],
+  292030: [{ ago: 5, fr: "Contrat de la forêt en cours, l'huile est déjà prête.", en: "Halfway through the forest contract, the oil is ready." }],
+  1245620: [{ ago: 13, fr: "Remonter le château par la gauche, il reste une porte fermée.", en: "Take the left side of the castle, one door is still locked." }],
+};
+
 export const NOT_INSTALLED = ["264710", "294100", "582010", "814380"];
 
 const RETRO = [
@@ -111,10 +122,11 @@ function storeGame(entry: (typeof STORE)[number], index: number, lang: DemoLang)
     hltb: length ? { name: length[0], main: length[1] * 60, plus: length[2] * 60, full: length[3] * 60 } : null,
     installState: id === "1086940" ? { kind: "update_required" } : { kind: "ready" },
     note: id === "1145360" ? { fr: "Garder la lance pour la prochaine fuite.", en: "Keep the spear for the next escape." }[lang] : null,
+    ...(RESUME[id] && { resume: { entries: RESUME[id].map((one) => ({ at: NOW - one.ago * DAY, text: one[lang] })) } }),
     review: id === "1332010" ? { scores: { story: 80, gameplay: 70, visuals: 95, sound: 85, atmosphere: 95 }, text: { fr: "J'ai miaulé à chaque coin de rue.", en: "I meowed at every street corner." }[lang], updated: NOW - 40 * DAY } : null,
     details: {
       genres: entry.genres[lang],
-      tags: entry.genres[lang],
+      tags: [...tagsOf(id, lang), ...entry.genres[lang]],
       moods: (Object.keys(MOODS) as Mood[]).filter((mood) => MOODS[mood].includes(id)),
       controller: spread(id, 3) ? "full" : "partial",
       developers: [entry.studio],
