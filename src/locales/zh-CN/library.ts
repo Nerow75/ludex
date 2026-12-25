@@ -24,6 +24,7 @@ export default {
     newSmartCollection: "新建自动合集",
     newCollectionLabel: "新合集名称",
     newCollectionPlaceholder: "合集名称",
+    profile: "个人资料",
     couch: "客厅模式",
     couchHint: "客厅模式，适合电视 (F11)",
     settings: "设置",

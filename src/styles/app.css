@@ -3020,7 +3020,7 @@ button.preview__game:hover { text-decoration: underline; }
 .slider:focus-visible::-webkit-slider-thumb { outline: 2px solid var(--lx-focus); outline-offset: 2px; }
 .rate { display: grid; grid-template-columns: minmax(0, 104px) minmax(0, 1fr) var(--lx-control-l) var(--lx-control-xs); align-items: center; gap: var(--lx-space-3); min-height: var(--lx-control-m); }
 .rate__label { font-size: var(--lx-fs-m); color: var(--lx-text-2); }
-.rate__value { font: var(--lx-fs-m) var(--lx-font-figure); font-variant-numeric: tabular-nums; text-align: right; }
+.rate__value { white-space: nowrap; font: var(--lx-fs-m) var(--lx-font-figure); font-variant-numeric: tabular-nums; text-align: right; }
 .rate__clear { width: var(--lx-control-xs); height: var(--lx-control-xs); border-color: transparent; background: none; }
 .rate__clear:disabled { visibility: hidden; }
 .rate.is-empty .slider::-webkit-slider-thumb { background: var(--lx-text-3); }

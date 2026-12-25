@@ -28,6 +28,7 @@ export default {
     newSmartCollection: "Nowa kolekcja automatyczna",
     newCollectionLabel: "Nazwa nowej kolekcji",
     newCollectionPlaceholder: "Nazwa kolekcji",
+    profile: "Profil",
     couch: "Tryb kanapowy",
     couchHint: "Tryb kanapowy, na telewizor (F11)",
     settings: "Ustawienia",

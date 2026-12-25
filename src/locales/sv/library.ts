@@ -24,6 +24,7 @@ export default {
     newSmartCollection: "Ny automatisk samling",
     newCollectionLabel: "Den nya samlingens namn",
     newCollectionPlaceholder: "Samlingens namn",
+    profile: "Profil",
     couch: "Soffläge",
     couchHint: "Soffläge, för tv:n (F11)",
     settings: "Inställningar",

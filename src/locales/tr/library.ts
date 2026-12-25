@@ -25,6 +25,7 @@ export default {
     newSmartCollection: "Yeni otomatik koleksiyon",
     newCollectionLabel: "Yeni koleksiyonun adı",
     newCollectionPlaceholder: "Koleksiyon adı",
+    profile: "Profil",
     couch: "Koltuk modu",
     couchHint: "Koltuk modu, televizyon için (F11)",
     settings: "Ayarlar",

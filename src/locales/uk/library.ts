@@ -30,6 +30,7 @@ export default {
     newSmartCollection: "Нова автоматична колекція",
     newCollectionLabel: "Назва нової колекції",
     newCollectionPlaceholder: "Назва колекції",
+    profile: "Профіль",
     couch: "Диванний режим",
     couchHint: "Диванний режим, для телевізора (F11)",
     settings: "Параметри",

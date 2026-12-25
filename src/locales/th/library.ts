@@ -25,6 +25,7 @@ export default {
     newSmartCollection: "คอลเลกชันอัตโนมัติใหม่",
     newCollectionLabel: "ชื่อคอลเลกชันใหม่",
     newCollectionPlaceholder: "ชื่อคอลเลกชัน",
+    profile: "โปรไฟล์",
     couch: "โหมดทีวี",
     couchHint: "โหมดทีวี เล่นเต็มจอบนทีวี (F11)",
     settings: "การตั้งค่า",

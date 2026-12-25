@@ -26,6 +26,7 @@ export default {
     newSmartCollection: "Neue dynamische Kollektion",
     newCollectionLabel: "Name der neuen Kollektion",
     newCollectionPlaceholder: "Name der Kollektion",
+    profile: "Profil",
     couch: "Couch-Modus",
     couchHint: "Couch-Modus für den Fernseher (F11)",
     settings: "Einstellungen",

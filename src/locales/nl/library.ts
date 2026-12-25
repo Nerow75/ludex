@@ -25,6 +25,7 @@ export default {
     newSmartCollection: "Nieuwe automatische collectie",
     newCollectionLabel: "Naam van de nieuwe collectie",
     newCollectionPlaceholder: "Naam van de collectie",
+    profile: "Profiel",
     couch: "Tv-modus",
     couchHint: "Tv-modus, voor op de bank (F11)",
     settings: "Instellingen",

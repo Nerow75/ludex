@@ -25,6 +25,7 @@ export default {
     newSmartCollection: "新規自動コレクション",
     newCollectionLabel: "新しいコレクションの名前",
     newCollectionPlaceholder: "コレクション名",
+    profile: "自分",
     couch: "TVモード",
     couchHint: "TVモード: テレビ向けの全画面表示 (F11)",
     settings: "設定",

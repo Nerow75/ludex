@@ -25,6 +25,7 @@ export default {
     newSmartCollection: "新增自動收藏集",
     newCollectionLabel: "新收藏集的名稱",
     newCollectionPlaceholder: "收藏集名稱",
+    profile: "個人檔案",
     couch: "沙發模式",
     couchHint: "沙發模式，適合在電視上使用 (F11)",
     settings: "設定",

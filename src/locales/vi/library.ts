@@ -24,6 +24,7 @@ export default {
     newSmartCollection: "Bộ sưu tập tự động mới",
     newCollectionLabel: "Tên bộ sưu tập mới",
     newCollectionPlaceholder: "Tên bộ sưu tập",
+    profile: "Hồ sơ",
     couch: "Chế độ sofa",
     couchHint: "Chế độ sofa, dành cho TV (F11)",
     settings: "Cài đặt",

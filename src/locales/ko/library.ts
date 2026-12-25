@@ -25,6 +25,7 @@ export default {
     newSmartCollection: "새 자동 모음집",
     newCollectionLabel: "새 모음집 이름",
     newCollectionPlaceholder: "모음집 이름",
+    profile: "프로필",
     couch: "거실 모드",
     couchHint: "TV용 거실 모드(F11)",
     settings: "설정",

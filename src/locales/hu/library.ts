@@ -24,6 +24,7 @@ export default {
     newSmartCollection: "Új automatikus gyűjtemény",
     newCollectionLabel: "Az új gyűjtemény neve",
     newCollectionPlaceholder: "Gyűjtemény neve",
+    profile: "Profil",
     couch: "Kanapémód",
     couchHint: "Kanapémód tévéhez (F11)",
     settings: "Beállítások",

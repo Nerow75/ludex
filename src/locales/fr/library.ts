@@ -27,6 +27,7 @@ export default {
     newSmartCollection: "Nouvelle collection automatique",
     newCollectionLabel: "Nom de la nouvelle collection",
     newCollectionPlaceholder: "Nom de la collection",
+    profile: "Profil",
     couch: "Mode canapé",
     couchHint: "Mode canapé, pour la TV (F11)",
     settings: "Paramètres",

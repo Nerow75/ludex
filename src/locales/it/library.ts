@@ -26,6 +26,7 @@ export default {
     newSmartCollection: "Nuova collezione automatica",
     newCollectionLabel: "Nome della nuova collezione",
     newCollectionPlaceholder: "Nome della collezione",
+    profile: "Profilo",
     couch: "Modalità divano",
     couchHint: "Modalità divano, per la TV (F11)",
     settings: "Impostazioni",

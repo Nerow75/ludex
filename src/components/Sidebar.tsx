@@ -176,7 +176,8 @@ export function Sidebar({ sections, active, onSelect, collapsed, floating, onTog
       </li>
     );
   };
-  const me = profile.name || (hasProfile(profile) ? t.welcome.profile.edit : t.welcome.profile.create);
+  const mine = hasProfile(profile) ? t.welcome.profile.edit : t.welcome.profile.create;
+  const me = profile.name || t.library.sidebar.profile;
   const fixed = sections.filter((s) => !s.group && !s.foot);
   const foot = sections.filter((s) => s.foot);
   const toggleLabel = rail ? side.expand : side.collapse;
@@ -282,7 +283,7 @@ export function Sidebar({ sections, active, onSelect, collapsed, floating, onTog
           );
         })}
         <div className="side__foot">
-          <button type="button" className="side__item side__me" data-group="profile" data-tip={me} aria-label={profile.name ? `${t.welcome.profile.edit}, ${profile.name}` : me} title={rail ? undefined : t.welcome.profile.edit} onClick={() => pick(onProfile)}>
+          <button type="button" className="side__item side__me" data-group="profile" data-tip={profile.name || mine} aria-label={profile.name ? `${mine}, ${profile.name}` : mine} title={rail ? undefined : mine} onClick={() => pick(onProfile)}>
             <Avatar profile={profile} size={28} />
             <span className="side__label">{me}</span>
           </button>

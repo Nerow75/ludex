@@ -27,6 +27,7 @@ export default {
     newSmartCollection: "Nová automatická kolekce",
     newCollectionLabel: "Název nové kolekce",
     newCollectionPlaceholder: "Název kolekce",
+    profile: "Profil",
     couch: "Gaučový režim",
     couchHint: "Gaučový režim pro televizi (F11)",
     settings: "Nastavení",
