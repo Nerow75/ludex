@@ -167,6 +167,11 @@ export interface SmartRules {
   storyMin: number | null;
   storyMax: number | null;
   scoreMin?: number | null;
+  /** Valeurs exclues : une seule suffit à écarter le jeu. */
+  notGenres: string[];
+  notTags: string[];
+  notMoods: Mood[];
+  notStatuses: (Status | "none")[];
 }
 
 export type Criterion = "story" | "gameplay" | "visuals" | "sound" | "atmosphere" | "content";

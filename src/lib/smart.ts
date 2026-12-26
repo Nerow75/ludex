@@ -2,7 +2,7 @@ import { MAX_COLLECTION_NAME, MOOD_LABEL, PLATFORM_LABEL, type Collection, type 
 import { genreLabel } from "./format";
 import { neverPlayed } from "./home";
 import { t } from "./i18n";
-import { matchesStatus, STATUS_FILTER_LABEL, storyMinutes, type Facets, type Filter, type StatusChoice } from "./library";
+import { fits, matchesStatuses, STATUS_FILTER_LABEL, storyMinutes, type Facets, type Filter, type StatusChoice } from "./library";
 import { formatScore, scoreOf } from "./review";
 import { listed, platformsOf } from "./versions";
 
@@ -29,11 +29,17 @@ export const NO_RULES: SmartRules = {
   storyMin: null,
   storyMax: null,
   scoreMin: null,
+  notGenres: [],
+  notTags: [],
+  notMoods: [],
+  notStatuses: [],
 };
 
 /** Au moins un critère utilisé. */
 export const hasRules = (r: SmartRules): boolean =>
-  r.genres.length + r.tags.length + r.moods.length + r.platforms.length + r.statuses.length > 0 || r.played !== null || r.storyMin !== null || r.storyMax !== null || !!r.scoreMin;
+  r.genres.length + r.tags.length + r.moods.length + r.platforms.length + r.statuses.length > 0 ||
+  r.notGenres.length + r.notTags.length + r.notMoods.length + r.notStatuses.length > 0 ||
+  r.played !== null || r.storyMin !== null || r.storyMax !== null || !!r.scoreMin;
 
 function matchesPlayed(game: Game, played: Played, now: number): boolean {
   switch (played) {
@@ -48,17 +54,16 @@ function matchesPlayed(game: Game, played: Played, now: number): boolean {
   }
 }
 
-const oneOf = <T>(wanted: readonly T[], has: readonly T[] | undefined) => !wanted.length || !!has?.some((v) => wanted.includes(v));
-
 /**
  * Un jeu doit remplir chaque critère utilisé ; dans un critère, une seule des valeurs suffit. Une
- * donnée inconnue (pas de fiche, pas de durée) ne remplit pas le critère. Sans critère : aucun jeu.
+ * donnée inconnue (pas de fiche, pas de durée) ne remplit pas le critère. Une seule valeur exclue
+ * écarte le jeu ; une donnée inconnue ne l'écarte pas. Sans critère : aucun jeu.
  */
 export function matchesRules(game: Game, r: SmartRules, now = Math.floor(Date.now() / 1000)): boolean {
   if (!hasRules(r)) return false;
-  if (!oneOf(r.genres, game.details?.genres) || !oneOf(r.tags, game.details?.tags) || !oneOf(r.moods, game.details?.moods)) return false;
-  if (!oneOf(r.platforms, platformsOf(game))) return false;
-  if (r.statuses.length && !r.statuses.some((s) => matchesStatus(game, s))) return false;
+  const sheet = game.details;
+  if (!fits(sheet?.genres, r.genres, r.notGenres) || !fits(sheet?.tags, r.tags, r.notTags) || !fits(sheet?.moods, r.moods, r.notMoods)) return false;
+  if (!fits(platformsOf(game), r.platforms) || !matchesStatuses(game, r.statuses, r.notStatuses)) return false;
   if (r.played && !matchesPlayed(game, r.played, now)) return false;
   if (r.storyMin !== null || r.storyMax !== null) {
     const story = storyMinutes(game);
@@ -92,6 +97,7 @@ export function rulesSummary(r: SmartRules): string[] {
     ...(r.played ? [text.played[r.played]] : []),
     ...any(r.statuses.map((s) => STATUS_FILTER_LABEL[s])),
     ...any(r.platforms.map((p) => PLATFORM_LABEL[p])),
+    ...[...r.notGenres.map(genreLabel), ...r.notMoods.map((m) => MOOD_LABEL[m]), ...r.notTags, ...r.notStatuses.map((s) => STATUS_FILTER_LABEL[s])].map(t.common.understood.not),
   ];
 }
 
@@ -106,15 +112,19 @@ export function suggestedName(r: SmartRules): string {
 }
 
 /** Critères équivalents aux filtres de la bibliothèque (« Favoris » et « Masqués » n'en sont pas). */
-export function rulesFromFilters(filter: Filter, statuses: readonly StatusChoice[], { tags, moods, genres, score }: Facets): SmartRules {
+export function rulesFromFilters(filter: Filter, statuses: readonly StatusChoice[], notStatuses: readonly StatusChoice[], f: Facets): SmartRules {
   return {
     ...NO_RULES,
-    genres: [...genres],
-    tags: [...tags],
-    moods: [...moods],
+    genres: [...f.genres],
+    tags: [...f.tags],
+    moods: [...f.moods],
     platforms: filter === "all" || filter === "favorites" || filter === "hidden" ? [] : [filter],
     statuses: [...statuses],
-    scoreMin: score && score !== "none" ? Number(score) : null,
+    scoreMin: f.score && f.score !== "none" ? Number(f.score) : null,
+    notGenres: [...f.notGenres],
+    notTags: [...f.notTags],
+    notMoods: [...f.notMoods],
+    notStatuses: [...notStatuses],
   };
 }
 

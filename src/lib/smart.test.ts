@@ -75,6 +75,21 @@ describe("inCollection", () => {
   });
 });
 
+describe("critères exclus", () => {
+  it("une exclusion seule fait une collection : tout le reste, jeux sans fiche compris", () => {
+    const r = criteres({ notStatuses: ["done"], notGenres: ["RPG"] });
+    expect(hasRules(r)).toBe(true);
+    expect(matchesRules(jeu(), r)).toBe(true);
+    expect(matchesRules(jeu({ status: "done" }), r)).toBe(false);
+    expect(matchesRules(jeu({ details: fiche({ genres: ["RPG"] }) }), r)).toBe(false);
+  });
+  it("se lisent « Sauf … » dans le résumé et le nom proposé", () => {
+    const r = criteres({ genres: ["Course"], notStatuses: ["done"] });
+    expect(rulesSummary(r)).toEqual(["Course", "Sauf Terminé"]);
+    expect(suggestedName(r)).toBe("Course, sauf Terminé");
+  });
+});
+
 describe("rulesSummary et suggestedName", () => {
   const r = criteres({ genres: ["RPG"], storyMax: 20, played: "never" });
   it("un texte par critère, dans la langue de l'interface", () => {
@@ -109,17 +124,23 @@ describe("note minimale", () => {
 
 describe("rulesFromFilters", () => {
   it("reprend launcher, statut, genre, tag et ambiance", () => {
-    expect(rulesFromFilters("gog", ["todo"], { tags: ["Coop"], moods: ["chill"], genres: ["RPG"], score: "80" })).toEqual(
+    expect(rulesFromFilters("gog", ["todo"], [], { ...NO_FACETS, tags: ["Coop"], moods: ["chill"], genres: ["RPG"], score: "80" })).toEqual(
       criteres({ platforms: ["gog"], statuses: ["todo"], tags: ["Coop"], moods: ["chill"], genres: ["RPG"], scoreMin: 80 }),
     );
-    expect(rulesFromFilters("all", [], { ...NO_FACETS, score: "none" })).toEqual(NO_RULES);
+    expect(rulesFromFilters("all", [], [], { ...NO_FACETS, score: "none" })).toEqual(NO_RULES);
   });
   it("garde tous les choix d'un même critère, et trouve les mêmes jeux que les filtres", () => {
     const facets = { ...NO_FACETS, genres: ["RPG", "Course"] };
-    expect(rulesFromFilters("all", ["todo", "none"], facets)).toEqual(criteres({ statuses: ["todo", "none"], genres: ["RPG", "Course"] }));
+    expect(rulesFromFilters("all", ["todo", "none"], [], facets)).toEqual(criteres({ statuses: ["todo", "none"], genres: ["RPG", "Course"] }));
+  });
+  it("garde les exclusions, statut compris", () => {
+    const facets = { ...NO_FACETS, notGenres: ["RPG"], notTags: ["Horreur"], notMoods: ["friends" as const] };
+    expect(rulesFromFilters("all", [], ["done"], facets)).toEqual(
+      criteres({ notGenres: ["RPG"], notTags: ["Horreur"], notMoods: ["friends"], notStatuses: ["done"] }),
+    );
   });
   it("« Tous », « Favoris » et « Masqués » ne sont pas des critères", () => {
-    for (const f of ["all", "favorites", "hidden"] as const) expect(rulesFromFilters(f, [], NO_FACETS)).toEqual(NO_RULES);
+    for (const f of ["all", "favorites", "hidden"] as const) expect(rulesFromFilters(f, [], [], NO_FACETS)).toEqual(NO_RULES);
   });
 });
 

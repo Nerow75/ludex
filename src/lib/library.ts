@@ -9,14 +9,20 @@ import { onPlatform, versionPlatforms } from "./versions";
 export type Filter = "all" | "favorites" | "hidden" | Platform;
 export type Sort = "recent" | "playtime" | "title" | "size" | "year" | "achievements" | "lifespan" | "rating";
 
-/** Filtres en plus du launcher. Dans un critère, une des valeurs choisies suffit ; liste vide ou `null` : pas de filtre. */
+/**
+ * Filtres en plus du launcher. Dans un critère, une des valeurs choisies suffit ; liste vide ou `null` : pas de filtre.
+ * `not…` : valeurs exclues, une seule suffit à écarter le jeu. Un jeu dont la fiche est inconnue n'est jamais écarté.
+ */
 export interface Facets {
   tags: readonly string[];
   moods: readonly Mood[];
   genres: readonly string[];
   score: ScoreFilter | null;
+  notTags: readonly string[];
+  notMoods: readonly Mood[];
+  notGenres: readonly string[];
 }
-export const NO_FACETS: Facets = { tags: [], moods: [], genres: [], score: null };
+export const NO_FACETS: Facets = { tags: [], moods: [], genres: [], score: null, notTags: [], notMoods: [], notGenres: [] };
 
 /** Libellés des tris, dans la langue actuelle (relus à chaque accès). */
 export const SORT_LABEL: Record<Sort, string> = live(() => t.common.sort);
@@ -124,7 +130,8 @@ export const STATUS_FILTER_LABEL: Record<StatusFilter, string> = live(() => ({ .
 export const matchesStatus = (game: Game, filter: StatusFilter) =>
   filter === "any" || (filter === "none" ? !game.status : game.status === filter);
 
-export const matchesStatuses = (game: Game, wanted: readonly StatusChoice[]) => !wanted.length || wanted.some((s) => matchesStatus(game, s));
+export const matchesStatuses = (game: Game, wanted: readonly StatusChoice[], unwanted: readonly StatusChoice[] = []) =>
+  (!wanted.length || wanted.some((s) => matchesStatus(game, s))) && !unwanted.some((s) => matchesStatus(game, s));
 
 export function matchesFilter(game: Game, filter: Filter): boolean {
   if (filter === "hidden") return game.hidden;
@@ -133,13 +140,18 @@ export function matchesFilter(game: Game, filter: Filter): boolean {
   return filter === "all" || onPlatform(game, filter);
 }
 
-const oneOf = <T>(wanted: readonly T[], has: readonly T[] | undefined) => !wanted.length || !!has?.some((v) => wanted.includes(v));
+/** Une des valeurs voulues, et aucune des valeurs exclues. Liste vide : critère pas utilisé. */
+export const fits = <T>(has: readonly T[] | undefined, wanted: readonly T[], unwanted: readonly T[] = []): boolean =>
+  (!wanted.length || !!has?.some((v) => wanted.includes(v))) && !has?.some((v) => unwanted.includes(v));
 
-export function matchesFacets(game: Game, { tags, moods, genres, score }: Facets): boolean {
-  return oneOf(tags, game.details?.tags) && oneOf(moods, game.details?.moods) && oneOf(genres, game.details?.genres) && (!score || matchesScore(game, score));
+export function matchesFacets(game: Game, f: Facets): boolean {
+  const sheet = game.details;
+  return fits(sheet?.tags, f.tags, f.notTags) && fits(sheet?.moods, f.moods, f.notMoods) && fits(sheet?.genres, f.genres, f.notGenres) && (!f.score || matchesScore(game, f.score));
 }
 
-export const filterCount = (statuses: readonly StatusChoice[], f: Facets) => statuses.length + f.tags.length + f.moods.length + f.genres.length + (f.score ? 1 : 0);
+/** Nombre de filtres actifs ; `statuses` réunit les statuts choisis et exclus. */
+export const filterCount = (statuses: readonly StatusChoice[], f: Facets) =>
+  statuses.length + f.tags.length + f.moods.length + f.genres.length + f.notTags.length + f.notMoods.length + f.notGenres.length + (f.score ? 1 : 0);
 
 export const hasFacets = (f: Facets) => filterCount([], f) > 0;
 
@@ -252,9 +264,9 @@ export function remember(key: string, value: string) {
   }
 }
 
-function rememberedList<T extends string>(key: string, old: string, allowed: readonly T[] | null): T[] {
+function rememberedList<T extends string>(key: string, old: string | null, allowed: readonly T[] | null): T[] {
   const kept = rememberedText(key);
-  let list: unknown = [rememberedText(old)];
+  let list: unknown = old ? [rememberedText(old)] : [];
   if (kept !== null) {
     try {
       list = JSON.parse(kept);
@@ -271,15 +283,23 @@ function rememberedList<T extends string>(key: string, old: string, allowed: rea
  * bibliothèque reste affiché en pastille (aucun jeu) jusqu'à ce qu'on le retire. */
 export function rememberedFacets(): Facets {
   const score = remembered<ScoreFilter | "">("score", SCORE_FILTERS, "");
-  return { tags: rememberedList("tags", "tag", null), moods: rememberedList("moods", "mood", MOODS), genres: rememberedList("genres", "genre", null), score: score || null };
+  return {
+    tags: rememberedList("tags", "tag", null),
+    moods: rememberedList("moods", "mood", MOODS),
+    genres: rememberedList("genres", "genre", null),
+    score: score || null,
+    notTags: rememberedList("notTags", null, null),
+    notMoods: rememberedList("notMoods", null, MOODS),
+    notGenres: rememberedList("notGenres", null, null),
+  };
 }
 
-export function rememberFacets({ tags, moods, genres, score }: Facets) {
-  remember("tags", JSON.stringify(tags));
-  remember("moods", JSON.stringify(moods));
-  remember("genres", JSON.stringify(genres));
+export function rememberFacets({ score, ...lists }: Facets) {
+  for (const [key, list] of Object.entries(lists)) remember(key, JSON.stringify(list));
   remember("score", score ?? "");
 }
 
 export const rememberedStatuses = (): StatusChoice[] => rememberedList("statuses", "status", STATUS_CHOICES);
 export const rememberStatuses = (statuses: readonly StatusChoice[]) => remember("statuses", JSON.stringify(statuses));
+export const rememberedNotStatuses = (): StatusChoice[] => rememberedList("notStatuses", null, STATUS_CHOICES);
+export const rememberNotStatuses = (statuses: readonly StatusChoice[]) => remember("notStatuses", JSON.stringify(statuses));

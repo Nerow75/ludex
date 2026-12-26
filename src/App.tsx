@@ -2654,7 +2654,7 @@ export default function App() {
                 )}
                 {place.id === "all" && !query && facets.score !== "none" && (
                   <li>
-                    <button type="button" className="chip chip--add" onClick={() => editSmart({ id: null, name: "", rules: rulesFromFilters(activeFilter, statuses, facets) })}>
+                    <button type="button" className="chip chip--add" onClick={() => editSmart({ id: null, name: "", rules: rulesFromFilters(activeFilter, statuses, [], facets) })}>
                       <SparkIcon />{t.app.smart.fromFilters}
                     </button>
                   </li>

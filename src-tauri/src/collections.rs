@@ -86,7 +86,8 @@ pub enum Played {
 }
 
 /// Critères d'une collection automatique : un jeu doit remplir chaque critère utilisé, et une
-/// seule des valeurs d'un critère suffit. Vide ou absent : critère pas utilisé.
+/// seule des valeurs d'un critère suffit. Vide ou absent : critère pas utilisé. `not_…` : valeurs
+/// exclues, une seule suffit à écarter le jeu.
 #[derive(Clone, Debug, Default, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(default, rename_all = "camelCase")]
 pub struct SmartRules {
@@ -109,6 +110,14 @@ pub struct SmartRules {
     pub story_max: Option<u32>,
     #[serde(deserialize_with = "known_value", skip_serializing_if = "Option::is_none")]
     pub score_min: Option<u8>,
+    #[serde(deserialize_with = "known_values")]
+    pub not_genres: Vec<String>,
+    #[serde(deserialize_with = "known_values")]
+    pub not_tags: Vec<String>,
+    #[serde(deserialize_with = "known_values")]
+    pub not_moods: Vec<Mood>,
+    #[serde(deserialize_with = "known_values")]
+    pub not_statuses: Vec<StatusRule>,
 }
 
 impl SmartRules {
@@ -130,6 +139,10 @@ impl SmartRules {
             story_min: min,
             story_max: max,
             score_min: self.score_min.filter(|s| (1..=crate::review::MAX_SCORE).contains(s)),
+            not_genres: texts(self.not_genres),
+            not_tags: texts(self.not_tags),
+            not_moods: unique(self.not_moods),
+            not_statuses: unique(self.not_statuses),
         }
     }
 
@@ -318,19 +331,23 @@ mod tests {
     #[test]
     fn rules_are_cleaned() {
         let rules: SmartRules = serde_json::from_str(
-            r#"{"genres":["  RPG ","RPG","\u200b"],"tags":["Monde  ouvert"],"moods":["chill","chill"],"storyMin":30,"storyMax":20}"#,
+            r#"{"genres":["  RPG ","RPG","\u200b"],"tags":["Monde  ouvert"],"moods":["chill","chill"],"storyMin":30,"storyMax":20,"notGenres":[" Course ","Course"],"notStatuses":["done","inconnu","done"]}"#,
         )
         .unwrap();
         let rules = rules.clean();
         assert_eq!(rules.genres, ["RPG"]);
         assert_eq!(rules.tags, ["Monde ouvert"]);
         assert_eq!(rules.moods, [Mood::Chill]);
+        assert_eq!(rules.not_genres, ["Course"]);
+        assert_eq!(rules.not_statuses, [StatusRule::Done]);
         // Bornes données à l'envers : remises dans l'ordre.
         assert_eq!((rules.story_min, rules.story_max), (Some(20), Some(30)));
         assert!(!rules.is_empty());
 
         let out = SmartRules { story_max: Some(0), story_min: Some(MAX_STORY_HOURS + 1), genres: vec![" ".into()], ..Default::default() };
         assert!(out.clean().is_empty());
+        let only_excluded = SmartRules { not_statuses: vec![StatusRule::Done], ..Default::default() };
+        assert!(!only_excluded.clean().is_empty());
         let many = SmartRules { tags: (0..100).map(|i| format!("T{i}")).collect(), ..Default::default() };
         assert_eq!(many.clean().tags.len(), MAX_RULE_VALUES);
     }
