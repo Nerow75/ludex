@@ -144,16 +144,16 @@ const fr = {
       { id: "avis", alt: "Avis sur Stray, avec une note par critère et un texte court" },
     ],
   },
-  more: {
-    title: "Les petits tracas qu'il t'évite",
-    items: [
-      { title: "Perdre une sauvegarde", text: "À la fin de chaque partie, Ludex en garde une copie, quand il sait où le jeu les range." },
-      { title: "Rater un jeu offert", text: "Ceux qu'Epic, Steam, GOG et d'autres boutiques donnent en ce moment sont réunis au même endroit." },
-      { title: "Payer trop cher", text: "Garde de côté les jeux Steam qui te font envie : Ludex te prévient quand l'un d'eux est en promo." },
-      { title: "Manquer de place", text: "Tu vois ce que pèse chaque jeu, et tu peux le déplacer vers un autre disque ou le désinstaller." },
-      { title: "Tout refaire en quittant Playnite", text: "Ton temps de jeu, tes statuts et tes favoris arrivent avec toi." },
-      { title: "Repartir de zéro sur un nouveau PC", text: "Tes favoris, tes notes et tes réglages tiennent dans un fichier à emporter." },
+  watch: {
+    title: "Joue, Ludex garde un œil sur le reste",
+    lead: "Même fenêtre fermée, il reste à côté de l'horloge de Windows et te prévient quand ça compte : une promo, un jeu offert, un disque presque plein.",
+    text: "Il copie aussi tes sauvegardes quand une partie se termine, s'il sait où le jeu les range. Et si tu viens de Playnite ou changes de PC, tes favoris te suivent.",
+    messages: [
+      { title: "Stray en promo : -40 %", text: "16,19 € au lieu de 26,99 €." },
+      { title: "Gratuit sur Epic : Control", text: "À récupérer jusqu'au 17 juin." },
+      { title: "Disque D: presque plein", text: "41 Go libres sur 1 000 Go (4,1 %). La section Stockage montre les jeux à désinstaller." },
     ] as Item[],
+    note: "Exemples de messages. Control a été offert par Epic Games en juin 2021.",
   },
   themes: {
     title: "Fais-en ta bibliothèque",
@@ -374,16 +374,16 @@ const en: SiteTexts = {
       { id: "avis", alt: "Review of Stray, with a score per category and a short text" },
     ],
   },
-  more: {
-    title: "The little hassles it spares you",
-    items: [
-      { title: "Losing a save", text: "At the end of each session, Ludex keeps a copy, when it knows where the game puts them." },
-      { title: "Missing a free game", text: "The ones Epic, Steam, GOG and other stores are giving away right now, all in one place." },
-      { title: "Paying too much", text: "Set aside the Steam games you want: Ludex tells you when one of them goes on sale." },
-      { title: "Running out of space", text: "See how much each game weighs, then move it to another drive or uninstall it." },
-      { title: "Starting over after Playnite", text: "Your playtime, statuses and favorites come with you." },
-      { title: "Starting from scratch on a new PC", text: "Your favorites, notes and settings fit in one file you take along." },
+  watch: {
+    title: "You play, Ludex watches the rest",
+    lead: "Even with its window closed, it stays next to the Windows clock and tells you when it matters: a sale, a free game, a drive almost full.",
+    text: "It also copies your saves when a session ends, if it knows where the game puts them. And if you come from Playnite or change PC, your favorites follow you.",
+    messages: [
+      { title: "Stray on sale: -40%", text: "€16.19 instead of €26.99." },
+      { title: "Free on Epic: Control", text: "Claim it until June 17." },
+      { title: "Drive D: almost full", text: "41 GB free of 1,000 GB (4.1%). The Storage section shows games you could uninstall." },
     ],
+    note: "Sample messages. Epic Games gave Control away in June 2021.",
   },
   themes: {
     title: "Make the library yours",

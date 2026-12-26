@@ -170,9 +170,25 @@ export function Page({ lang }: { lang: SiteLang }) {
           <p className="couch__try">{attempt(<><TvIcon />{x.demo.openCouch}</>, "?couch")}</p>
         </section>
 
-        <section className="wrap more">
-          <h2>{x.more.title}</h2>
-          <Items items={x.more.items} className="items--three" />
+        <section className="wrap watch">
+          <div>
+            <h2>{x.watch.title}</h2>
+            <p className="lead">{x.watch.lead}</p>
+            <p>{x.watch.text}</p>
+          </div>
+          <figure>
+            <div className="watch__cat"><Pet /></div>
+            <ul>
+              {x.watch.messages.map((message) => (
+                <li key={message.title}>
+                  <span className="watch__from"><LudexMark size={18} />Ludex</span>
+                  <strong>{message.title}</strong>
+                  <p>{message.text}</p>
+                </li>
+              ))}
+            </ul>
+            <figcaption>{x.watch.note}</figcaption>
+          </figure>
         </section>
 
         <section className="wrap share">
