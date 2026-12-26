@@ -181,7 +181,6 @@ export default {
     score: "Моя оценка",
     addTag: "Добавить метку",
     useDescribed: (rules: string) => `Взять эти условия: ${rules}`,
-    removeTag: (name: string) => `Убрать метку ${name}`,
     save: "Сохранить",
     create: "Создать коллекцию",
     cancel: "Отмена",

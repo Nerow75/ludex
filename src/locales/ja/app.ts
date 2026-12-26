@@ -179,7 +179,6 @@ export default {
     score: "マイレビュー",
     addTag: "タグを追加",
     useDescribed: (rules: string) => `この条件を使う: ${rules}`,
-    removeTag: (name: string) => `タグ「${name}」を削除`,
     save: "保存",
     create: "コレクションを作成",
     cancel: "キャンセル",

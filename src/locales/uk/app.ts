@@ -182,7 +182,6 @@ export default {
     score: "Мій відгук",
     addTag: "Додати позначку",
     useDescribed: (rules: string) => `Застосувати ці критерії: ${rules}`,
-    removeTag: (name: string) => `Вилучити позначку ${name}`,
     save: "Зберегти",
     create: "Створити колекцію",
     cancel: "Скасувати",

@@ -131,6 +131,16 @@ export function rulesFromFilters(filter: Filter, statuses: readonly StatusChoice
 /** Ajoute une valeur à un critère, ou la retire si elle y est. */
 export const toggled = <T>(list: readonly T[], value: T): T[] => (list.includes(value) ? list.filter((v) => v !== value) : [...list, value]);
 
+/**
+ * Clic sur une valeur d'un critère qui sait garder et exclure : `[gardées, exclues]` après le clic.
+ * Une valeur n'est jamais des deux côtés ; cliquer le nom d'une valeur exclue lève seulement l'exclusion.
+ */
+export function picked<T>(kept: readonly T[], excluded: readonly T[], value: T, on: "keep" | "exclude"): [T[], T[]] {
+  const others = (list: readonly T[]) => list.filter((v) => v !== value);
+  if (on === "exclude") return [others(kept), toggled(excluded, value)];
+  return excluded.includes(value) ? [[...kept], others(excluded)] : [toggled(kept, value), [...excluded]];
+}
+
 /** Durée saisie en heures : entier de 1 à 999, `null` si le champ est vide ou invalide. */
 export function parseHours(text: string): number | null {
   const n = /^\d{1,3}$/.test(text.trim()) ? Number(text) : 0;

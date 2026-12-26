@@ -181,7 +181,6 @@ export default {
     score: "Mi reseña",
     addTag: "Añadir una etiqueta",
     useDescribed: (rules: string) => `Usar estos criterios: ${rules}`,
-    removeTag: (name: string) => `Quitar la etiqueta ${name}`,
     save: "Guardar",
     create: "Crear colección",
     cancel: "Cancelar",

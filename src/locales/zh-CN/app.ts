@@ -179,7 +179,6 @@ export default {
     score: "我的评价",
     addTag: "添加标签",
     useDescribed: (rules: string) => `使用这些条件：${rules}`,
-    removeTag: (name: string) => `移除标签 ${name}`,
     save: "保存",
     create: "创建合集",
     cancel: "取消",

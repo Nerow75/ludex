@@ -179,7 +179,6 @@ export default {
     score: "İncelemem",
     addTag: "Etiket ekle",
     useDescribed: (rules: string) => `Bu ölçütleri kullan: ${rules}`,
-    removeTag: (name: string) => `${name} etiketini kaldır`,
     save: "Kaydet",
     create: "Koleksiyon oluştur",
     cancel: "İptal",

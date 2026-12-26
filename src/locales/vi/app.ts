@@ -179,7 +179,6 @@ export default {
     score: "Đánh giá của tôi",
     addTag: "Thêm nhãn",
     useDescribed: (rules: string) => `Dùng các tiêu chí này: ${rules}`,
-    removeTag: (name: string) => `Bỏ nhãn ${name}`,
     save: "Lưu",
     create: "Tạo bộ sưu tập",
     cancel: "Hủy",

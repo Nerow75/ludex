@@ -3,7 +3,7 @@ import type { SmartRules } from "./api";
 import { MAX_COLLECTION_NAME } from "./api";
 import { setLang } from "./i18n";
 import { NO_FACETS } from "./library";
-import { hasRules, inCollection, matchesRules, NO_RULES, parseHours, rulesFromFilters, rulesSummary, suggestedName, toggled } from "./smart";
+import { hasRules, inCollection, matchesRules, NO_RULES, parseHours, picked, rulesFromFilters, rulesSummary, suggestedName, toggled } from "./smart";
 import { fiche, jeu, JOUR } from "../test/jeu";
 
 const criteres = (r: Partial<SmartRules>): SmartRules => ({ ...NO_RULES, ...r });
@@ -145,6 +145,13 @@ describe("rulesFromFilters", () => {
 });
 
 describe("saisie", () => {
+  it("picked : garder ou exclure, jamais les deux", () => {
+    expect(picked([], [], "a", "exclude")).toEqual([[], ["a"]]);
+    expect(picked([], ["a"], "a", "exclude")).toEqual([[], []]);
+    expect(picked(["a", "b"], [], "a", "exclude")).toEqual([["b"], ["a"]]);
+    expect(picked(["a"], ["b"], "a", "keep")).toEqual([[], ["b"]]);
+    expect(picked(["b"], ["a"], "a", "keep")).toEqual([["b"], []]);
+  });
   it("toggled ajoute puis retire", () => {
     expect(toggled(["a"], "b")).toEqual(["a", "b"]);
     expect(toggled(["a", "b"], "a")).toEqual(["b"]);

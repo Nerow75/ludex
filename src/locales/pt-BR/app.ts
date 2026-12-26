@@ -181,7 +181,6 @@ export default {
     score: "Minha avaliação",
     addTag: "Adicionar marcador",
     useDescribed: (rules: string) => `Usar estes critérios: ${rules}`,
-    removeTag: (name: string) => `Remover o marcador ${name}`,
     save: "Salvar",
     create: "Criar coleção",
     cancel: "Cancelar",

@@ -181,7 +181,6 @@ export default {
     score: "Moje recenze",
     addTag: "Přidat štítek",
     useDescribed: (rules: string) => `Použít tato kritéria: ${rules}`,
-    removeTag: (name: string) => `Odebrat štítek ${name}`,
     save: "Uložit",
     create: "Vytvořit kolekci",
     cancel: "Zrušit",

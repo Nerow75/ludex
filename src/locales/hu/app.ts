@@ -179,7 +179,6 @@ export default {
     score: "Értékelésem",
     addTag: "Címke hozzáadása",
     useDescribed: (rules: string) => `Ezek a feltételek legyenek: ${rules}`,
-    removeTag: (name: string) => `Címke eltávolítása: ${name}`,
     save: "Mentés",
     create: "Gyűjtemény létrehozása",
     cancel: "Mégse",

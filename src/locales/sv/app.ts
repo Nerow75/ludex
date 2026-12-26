@@ -179,7 +179,6 @@ export default {
     score: "Mitt omdöme",
     addTag: "Lägg till en tagg",
     useDescribed: (rules: string) => `Använd de här villkoren: ${rules}`,
-    removeTag: (name: string) => `Ta bort taggen ${name}`,
     save: "Spara",
     create: "Skapa samling",
     cancel: "Avbryt",

@@ -179,7 +179,6 @@ export default {
     score: "我的評價",
     addTag: "新增標籤",
     useDescribed: (rules: string) => `使用這些條件：${rules}`,
-    removeTag: (name: string) => `移除標籤「${name}」`,
     save: "儲存",
     create: "建立收藏集",
     cancel: "取消",

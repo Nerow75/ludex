@@ -182,7 +182,6 @@ export default {
     score: "Moja ocena",
     addTag: "Dodaj tag",
     useDescribed: (rules: string) => `Użyj tych kryteriów: ${rules}`,
-    removeTag: (name: string) => `Usuń tag ${name}`,
     save: "Zapisz",
     create: "Utwórz kolekcję",
     cancel: "Anuluj",

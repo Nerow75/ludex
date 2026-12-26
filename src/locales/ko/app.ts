@@ -179,7 +179,6 @@ export default {
     score: "내 평가",
     addTag: "태그 추가",
     useDescribed: (rules: string) => `이 조건 사용: ${rules}`,
-    removeTag: (name: string) => `${name} 태그 제거`,
     save: "저장",
     create: "모음집 만들기",
     cancel: "취소",

@@ -179,7 +179,6 @@ export default {
     score: "รีวิวของฉัน",
     addTag: "เพิ่มแท็ก",
     useDescribed: (rules: string) => `ใช้เงื่อนไขเหล่านี้: ${rules}`,
-    removeTag: (name: string) => `นำแท็ก ${name} ออก`,
     save: "บันทึก",
     create: "สร้างคอลเลกชัน",
     cancel: "ยกเลิก",

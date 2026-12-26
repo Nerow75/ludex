@@ -181,7 +181,6 @@ export default {
     score: "Mijn review",
     addTag: "Tag toevoegen",
     useDescribed: (rules: string) => `Deze criteria gebruiken: ${rules}`,
-    removeTag: (name: string) => `Tag ${name} verwijderen`,
     save: "Opslaan",
     create: "Collectie maken",
     cancel: "Annuleren",

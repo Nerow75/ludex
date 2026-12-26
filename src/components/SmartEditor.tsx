@@ -2,13 +2,14 @@ import { useEffect, useMemo, useRef, useState, type KeyboardEvent, type ReactNod
 import { MAX_COLLECTION_NAME, MOOD_LABEL, MOODS, PLATFORM_LABEL, PLATFORMS, type Game, type SmartRules } from "../lib/api";
 import { genreLabel } from "../lib/format";
 import { t } from "../lib/i18n";
-import { libraryGenres, libraryTags, STATUS_FILTER_LABEL, STATUS_FILTERS } from "../lib/library";
+import { libraryGenres, libraryTags, STATUS_CHOICES, STATUS_FILTER_LABEL } from "../lib/library";
 import { SCORE_FLOORS, scoreFloorLabel } from "../lib/review";
-import { hasRules, parseHours, PLAYED, rulesSummary, suggestedName, toggled } from "../lib/smart";
+import { hasRules, parseHours, PLAYED, rulesSummary, picked, suggestedName, toggled } from "../lib/smart";
 import { mindOf, rulesOf, understand } from "../lib/understand";
 import { SparkIcon } from "./Icons";
 import { markFocus, restoreFocus } from "./focus";
 import { LauncherIcon } from "./LauncherIcon";
+import { PickChip } from "./PickChip";
 
 /** Collection automatique en cours d'écriture ; `id` nul : pas encore créée. */
 export interface SmartDraft {
@@ -49,6 +50,8 @@ export function SmartEditor({ draft, games, count, saving, onChange, onSave, onC
   const shown = useMemo(() => games.filter((g) => !g.hidden), [games]);
   const genres = useMemo(() => libraryGenres(shown).map((g) => g.name), [shown]);
   const tags = useMemo(() => libraryTags(shown), [shown]);
+  const shownGenres = withChosen(genres, [...rules.genres, ...rules.notGenres]);
+  const usedTags = [...rules.tags, ...rules.notTags];
   const platforms = PLATFORMS.filter((p) => rules.platforms.includes(p) || shown.some((g) => g.platform === p));
 
   const set = (patch: Partial<SmartRules>) => onChange({ ...draft, rules: { ...rules, ...patch } });
@@ -98,6 +101,10 @@ export function SmartEditor({ draft, games, count, saving, onChange, onSave, onC
   const chip = (key: string, label: ReactNode, pressed: boolean, onClick: () => void) => (
     <button key={key} type="button" className="chip" aria-pressed={pressed} onClick={onClick}>{label}</button>
   );
+  function pick<T extends string>(value: T, label: string, kept: readonly T[], excluded: readonly T[], change: (kept: T[], excluded: T[]) => void) {
+    const click = (on: "keep" | "exclude") => () => change(...picked(kept, excluded, value, on));
+    return <PickChip key={value} label={label} kept={kept.includes(value)} excluded={excluded.includes(value)} onKeep={click("keep")} onExclude={click("exclude")} />;
+  }
   const hours = (label: string, value: string, change: (v: string) => void) => (
     <input
       className="inline-input smart__hours"
@@ -137,9 +144,9 @@ export function SmartEditor({ draft, games, count, saving, onChange, onSave, onC
           </div>
         </div>
       )}
-      {(genres.length > 0 || rules.genres.length > 0) &&
-        row(text.genres, withChosen(genres, rules.genres).map((g) => chip(g, genreLabel(g), rules.genres.includes(g), () => set({ genres: toggled(rules.genres, g) }))))}
-      {row(text.moods, MOODS.map((m) => chip(m, MOOD_LABEL[m], rules.moods.includes(m), () => set({ moods: toggled(rules.moods, m) }))))}
+      {shownGenres.length > 0 &&
+        row(text.genres, shownGenres.map((g) => pick(g, genreLabel(g), rules.genres, rules.notGenres, (genres, notGenres) => set({ genres, notGenres }))))}
+      {row(text.moods, MOODS.map((m) => pick(m, MOOD_LABEL[m], rules.moods, rules.notMoods, (moods, notMoods) => set({ moods, notMoods }))))}
       {row(text.played, PLAYED.map((p) => chip(p, t.common.smart.played[p], rules.played === p, () => set({ played: rules.played === p ? null : p }))))}
       {row(
         text.story,
@@ -163,26 +170,21 @@ export function SmartEditor({ draft, games, count, saving, onChange, onSave, onC
       )}
       {row(
         text.statuses,
-        STATUS_FILTERS.map((s) => s !== "any" && chip(s, STATUS_FILTER_LABEL[s], rules.statuses.includes(s), () => set({ statuses: toggled(rules.statuses, s) }))),
+        STATUS_CHOICES.map((s) => pick(s, STATUS_FILTER_LABEL[s], rules.statuses, rules.notStatuses, (statuses, notStatuses) => set({ statuses, notStatuses }))),
       )}
       {platforms.length > 1 &&
         row(
           text.platforms,
           platforms.map((p) => chip(p, <><LauncherIcon platform={p} />{PLATFORM_LABEL[p]}</>, rules.platforms.includes(p), () => set({ platforms: toggled(rules.platforms, p) }))),
         )}
-      {(tags.length > 0 || rules.tags.length > 0) &&
+      {(tags.length > 0 || usedTags.length > 0) &&
         row(
           text.tags,
           <>
-            {rules.tags.map((tag) => (
-              <span key={tag} className="pill">
-                {tag}
-                <button type="button" aria-label={text.removeTag(tag)} title={text.removeTag(tag)} onClick={() => set({ tags: toggled(rules.tags, tag) })}>×</button>
-              </span>
-            ))}
-            <select className="pick smart__tags" aria-label={text.addTag} value="" onChange={(e) => e.target.value && set({ tags: toggled(rules.tags, e.target.value) })}>
+            {usedTags.map((tag) => pick(tag, tag, rules.tags, rules.notTags, (tags, notTags) => set({ tags, notTags })))}
+            <select className="pick smart__tags" aria-label={text.addTag} value="" onChange={(e) => e.target.value && set({ tags: [...rules.tags, e.target.value] })}>
               <option value="">{text.addTag}</option>
-              {tags.filter((c) => !rules.tags.includes(c.name)).map(({ name, count }) => (
+              {tags.filter((c) => !usedTags.includes(c.name)).map(({ name, count }) => (
                 <option key={name} value={name}>{t.app.bar.choice(name, count)}</option>
               ))}
             </select>

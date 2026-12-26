@@ -104,7 +104,6 @@ import { AMBIENT_DELAY_MS, ambientFromImage, knownAmbient, titleColor } from "./
 import { useGamepad, type PadAction } from "./lib/gamepad";
 import { COUCH_KEY, COUCH_VALUES, couchPadAction, type CouchAction } from "./lib/couch";
 import {
-  filterCount,
   hasFacets,
   isAscending,
   COVER_SIZES,
@@ -126,6 +125,8 @@ import {
   countFilters,
   rememberedStatuses,
   rememberStatuses,
+  rememberedNotStatuses,
+  rememberNotStatuses,
   sortLabel,
   sortMeta,
   sortWay,
@@ -325,6 +326,7 @@ export default function App() {
   // Tag Steam, ambiance et genre choisis, en plus du filtre par launcher.
   const [facets, setFacets] = useState<Facets>(rememberedFacets);
   const [statuses, setStatuses] = useState<StatusChoice[]>(rememberedStatuses);
+  const [notStatuses, setNotStatuses] = useState<StatusChoice[]>(rememberedNotStatuses);
   // Barre latérale : section affichée et barre repliée (icônes seules), gardées entre deux lancements.
   // Une section de collection est vérifiée à l'affichage (collection supprimée : première section).
   const [shopQuery, setShopQuery] = useState<string | null>(null);
@@ -472,8 +474,8 @@ export default function App() {
   }, [cards]);
   const faces = useMemo(() => collectionFaces(sections, cards), [sections, cards]);
   const scoped = useMemo(
-    () => (place.scope ? cards.filter(place.scope) : cards).filter((g) => !!draftSection || matchesStatuses(g, statuses)),
-    [cards, place, draftSection, statuses],
+    () => (place.scope ? cards.filter(place.scope) : cards).filter((g) => !!draftSection || matchesStatuses(g, statuses, notStatuses)),
+    [cards, place, draftSection, statuses, notStatuses],
   );
   const activeFilter: Filter = place.filters && !place.filters(filter) ? "all" : filter;
   const search = useMemo(
@@ -1292,6 +1294,7 @@ export default function App() {
       setFilter((f) => (f === "all" || f === "other" ? f : "all"));
       changeFacets(NO_FACETS);
       setStatuses((list) => (list.includes("none") ? list : []));
+      setNotStatuses((list) => (list.includes("none") ? [] : list));
       goTo("all");
       setQuery("");
       if (report.added.length === 1) setFiche({ id: first.id, key: ++ficheCount.current, settled: false, leaving: false });
@@ -2033,6 +2036,24 @@ export default function App() {
   // Annonce pour les lecteurs d'écran (région `aria-live` discrète) : nombre de jeux à chaque
   // recherche, filtre ou section de bibliothèque, fin du premier scan puis nom de la section sur un écran à part.
   // Attendue 500 ms : une recherche tapée n'est lue qu'une fois la frappe posée.
+  const changeStatuses = (list: StatusChoice[], not: StatusChoice[] = notStatuses) => {
+    setStatuses(list);
+    setNotStatuses(not);
+    setFiche(null);
+    rememberStatuses(list);
+    rememberNotStatuses(not);
+  };
+  const except = (label: string, remove: () => void) => ({ text: t.common.understood.not(label), name: label, remove });
+  const exclusions = [
+    ...notStatuses.map((v) => except(STATUS_FILTER_LABEL[v], () => changeStatuses(statuses, toggled(notStatuses, v)))),
+    ...facets.notMoods.map((m) => except(MOOD_LABEL[m], () => changeFacets({ ...facets, notMoods: toggled(facets.notMoods, m) }))),
+    ...facets.notTags.map((tag) => except(tag, () => changeFacets({ ...facets, notTags: toggled(facets.notTags, tag) }))),
+    ...facets.notGenres.map((g) => except(genreLabel(g), () => changeFacets({ ...facets, notGenres: toggled(facets.notGenres, g) }))),
+  ];
+  const clearFilters = () => {
+    changeStatuses([], []);
+    changeFacets(NO_FACETS);
+  };
   const announceText = !scan || emptyLibrary
     ? ""
     : custom
@@ -2048,6 +2069,7 @@ export default function App() {
             facets.genres.length && t.app.announce.genre(anyOf(facets.genres.map(genreLabel))),
             facets.score && t.app.announce.score(scoreFilterLabel(facets.score)),
             statuses.length && t.app.announce.status(anyOf(statuses.map((v) => STATUS_FILTER_LABEL[v]))),
+            ...exclusions.map((x) => x.text),
           ].filter((x): x is string => !!x),
         }) + (query.trim() && selected ? t.app.announce.enterLaunches(selected.title) : "");
   const [announce, setAnnounce] = useState("");
@@ -2076,7 +2098,7 @@ export default function App() {
   const facetPool = useMemo(() => scoped.filter((g) => matchesFilter(g, activeFilter)), [scoped, activeFilter]);
   const genreChoices = useMemo(() => libraryGenres(facetPool), [facetPool]);
   const tagChoices = useMemo(() => tagsBesidesGenres(libraryTags(facetPool), genreChoices, genreLabel), [facetPool, genreChoices]);
-  const moodChoices = useMemo(() => libraryMoods(facetPool).filter((m) => m.count > 0 || facets.moods.includes(m.mood)), [facetPool, facets.moods]);
+  const moodChoices = useMemo(() => libraryMoods(facetPool).filter((m) => m.count > 0 || facets.moods.includes(m.mood) || facets.notMoods.includes(m.mood)), [facetPool, facets.moods, facets.notMoods]);
   const ratings = useMemo(() => scoreChoices(facetPool, facets.score), [facetPool, facets.score]);
   // Un filtre par launcher qui a au moins un jeu (un launcher installé mais vide n'encombre pas la barre),
   // parmi ceux que la section propose.
@@ -2245,17 +2267,13 @@ export default function App() {
   const launched = launchedCard && ficheOf(launchedCard);
   const journalGame = cardOf(journalGameId);
   const sectionContext: SectionContext = { shopQuery, games, cards, partial: !!scan?.partial, remembered: !!scan?.remembered, playing: cardPlaying, openGame, openMenu: menuFromButton, play, showTag, showMood, showGenre, setStatus: changeStatus, journalGame, showWholeJournal: () => setJournalGameId(null), showUndo, notify: (notice) => showToast(notice, notice.error ? 6000 : 3600), openSettings: () => { rememberSettingsPage("accounts"); goTo(SETTINGS_ID); } };
-  const changeStatuses = (list: StatusChoice[]) => {
-    setStatuses(list);
-    setFiche(null);
-    rememberStatuses(list);
-  };
   const activePills = [
     ...statuses.map((v) => ({ text: t.app.pills.status(STATUS_FILTER_LABEL[v]), name: STATUS_FILTER_LABEL[v], remove: () => changeStatuses(toggled(statuses, v)) })),
     ...facets.moods.map((m) => ({ text: t.app.pills.mood(MOOD_LABEL[m]), name: MOOD_LABEL[m], remove: () => changeFacets({ ...facets, moods: toggled(facets.moods, m) }) })),
     ...facets.tags.map((tag) => ({ text: t.app.pills.tag(tag), name: tag, remove: () => changeFacets({ ...facets, tags: toggled(facets.tags, tag) }) })),
     ...facets.genres.map((g) => ({ text: t.app.pills.genre(genreLabel(g)), name: genreLabel(g), remove: () => changeFacets({ ...facets, genres: toggled(facets.genres, g) }) })),
     ...(facets.score ? [{ text: t.app.pills.score(scoreFilterLabel(facets.score)), name: scoreFilterLabel(facets.score), remove: () => changeFacets({ ...facets, score: null }) }] : []),
+    ...exclusions,
   ];
   const mineCollection = view.collection?.kind === "mine" ? collections?.mine.find((c) => c.id === view.collection?.id) : undefined;
 
@@ -2607,6 +2625,7 @@ export default function App() {
                 />
                 <FilterMenu
                   statuses={statuses}
+                  notStatuses={notStatuses}
                   facets={facets}
                   moods={moodChoices}
                   genres={genreChoices}
@@ -2628,9 +2647,9 @@ export default function App() {
               offers={completing.length ? completing : refining}
               completing={completing.length > 0}
               onQuery={tryPhrase}
-              onKeep={place.id === "all" && !draft && activeFilter === "all" && filterCount(statuses, facets) === 0 ? (rules) => editSmart({ id: null, name: "", rules }) : null}
+              onKeep={place.id === "all" && !draft && activeFilter === "all" && activePills.length === 0 ? (rules) => editSmart({ id: null, name: "", rules }) : null}
             />
-            {filterCount(statuses, facets) > 0 && !draft && (
+            {activePills.length > 0 && !draft && (
               <ul className="pills" data-tools aria-label={t.app.pills.label}>
                 {activePills.map((p) => (
                   <li key={p.text} className="pill">
@@ -2643,10 +2662,7 @@ export default function App() {
                     <button
                       type="button"
                       className="chip"
-                      onClick={() => {
-                        changeStatuses([]);
-                        changeFacets(NO_FACETS);
-                      }}
+                      onClick={clearFilters}
                     >
                       {t.app.noResults.clearFacets}
                     </button>
@@ -2654,7 +2670,7 @@ export default function App() {
                 )}
                 {place.id === "all" && !query && facets.score !== "none" && (
                   <li>
-                    <button type="button" className="chip chip--add" onClick={() => editSmart({ id: null, name: "", rules: rulesFromFilters(activeFilter, statuses, [], facets) })}>
+                    <button type="button" className="chip chip--add" onClick={() => editSmart({ id: null, name: "", rules: rulesFromFilters(activeFilter, statuses, notStatuses, facets) })}>
                       <SparkIcon />{t.app.smart.fromFilters}
                     </button>
                   </li>
@@ -2676,6 +2692,7 @@ export default function App() {
                 onShops={() => { goTo("wishlist"); setShopQuery(query.trim()); setQuery(""); }}
                 onClearStatus={() => changeStatuses([])}
                 onClearFacets={() => changeFacets(NO_FACETS)}
+                onClearFilters={exclusions.length ? clearFilters : null}
               />
             )}
             {layout === "list" ? (
@@ -2991,10 +3008,19 @@ interface NoResultsProps {
   onShops: () => void;
   onClearStatus: () => void;
   onClearFacets: () => void;
+  /** Des valeurs sont exclues : tout se retire d'un coup. */
+  onClearFilters: (() => void) | null;
 }
 
-function NoResults({ filter, statuses, section, empty, query, understood, facets, onClear, games, onOwned, onShops, onClearStatus, onClearFacets }: NoResultsProps) {
+function NoResults({ filter, statuses, section, empty, query, understood, facets, onClear, games, onOwned, onShops, onClearStatus, onClearFacets, onClearFilters }: NoResultsProps) {
   const status = anyOf(statuses.map((v) => STATUS_FILTER_LABEL[v]));
+  if (!query && onClearFilters) {
+    return (
+      <EmptyState title={t.app.noResults.filtered} action={<button type="button" className="btn-ghost" onClick={onClearFilters}>{t.app.noResults.clearFacets}</button>}>
+        {filter !== "all" ? t.app.noResults.inFilter(filterLabel(filter)) : ""}
+      </EmptyState>
+    );
+  }
   if (!query && hasFacets(facets)) {
     const what = [
       facets.moods.length && t.app.noResults.moodWhat(anyOf(facets.moods.map((m) => MOOD_LABEL[m]))),

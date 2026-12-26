@@ -180,7 +180,6 @@ export default {
     score: "La mia recensione",
     addTag: "Aggiungi un'etichetta",
     useDescribed: (rules: string) => `Usa questi criteri: ${rules}`,
-    removeTag: (name: string) => `Rimuovi l'etichetta ${name}`,
     save: "Salva",
     create: "Crea collezione",
     cancel: "Annulla",
