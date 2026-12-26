@@ -9,9 +9,11 @@ export default {
   not: "not, no, without, except, except for, excluding",
   notAfter: "excluded",
   or: "or",
-  and: "and, but",
+  and: "and, as well as",
+  but: "but, but not",
+  nor: "nor",
   filler:
-    "game, a, the, an, for, me, i, and, my, some, something, tonight, good, nice, to, play, want, find, search, show, please, in, all, are, is, with, but, can, that, which, released, from, year, between",
+    "game, a, the, an, for, me, i, and, my, some, something, tonight, good, nice, to, play, want, find, search, show, please, in, all, everything, anything, every, are, is, with, but, can, that, which, released, from, year, between",
   max: "under, less than, at most, up to, max, <",
   maxAfter: "or less, max, at most",
   min: "over, more than, at least, minimum, >",

@@ -2,7 +2,9 @@ export default {
   not: "nie, bez, oprócz, poza, z wyjątkiem, z wyłączeniem, prócz, pomijając, żadnych, byle nie",
   notAfter: "odpada, odpadają, wykluczone, wyłączone",
   or: "lub, albo, czy",
-  and: "i, oraz, ale, a",
+  and: "i, oraz",
+  but: "ale, a, lecz",
+  nor: "ani, ani też",
   filler:
     "gra, gry, grę, gier, grze, grać, zagrać, pograć, w, we, na, z, ze, za, o, od, do, dla, po, u, ja, mnie, mi, moje, mój, moja, chcę, chciał*, szukam, szukaj, znajdź, pokaż, daj, coś, które, która, który, którą, to, wszystkie, wszystko, są, jest, dobra, dobre, dobrą, fajna, fajne, fajną, dziś, dzisiaj, wieczór, przejść, przejścia, ukończyć, ukończenia, do przejścia, do ukończenia, trwa, trwają, trwające, trwająca, długość, można, da się, wydane, wydana, wydanych, roku, rok, gatunek, gatunku, typu, proszę, i, ale, oraz, się",
   max: "poniżej, mniej niż, do, maks, maksymalnie, max, najwyżej, co najwyżej, nie więcej niż, krócej niż, nie dłużej niż, krótsze niż, w mniej niż, pod",

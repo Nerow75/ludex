@@ -2,7 +2,9 @@ export default {
   not: "ne, bez, kromě, mimo, vyjma, s výjimkou, až na, žádné, žádná, žádný",
   notAfter: "ne, vynechat, vyloučeno, vyloučeny",
   or: "nebo, či, anebo",
-  and: "a, i, ale",
+  and: "a, i, a také",
+  but: "ale, avšak",
+  nor: "ani, ani ne",
   filler:
     "hra, hry, hru, her, hře, hrát, zahrát, si, v, ve, na, z, ze, za, o, od, do, pro, po, s, se, já, mě, mi, moje, můj, chci, chtěl*, hledám, hledej, najdi, ukaž, dej, něco, které, která, který, kterou, to, všechny, všechno, jsou, je, dobrá, dobré, dobrou, dnes, večer, dohrát, projít, dohratelné, dohratelná, trvá, trvají, trvající, délka, délkou, délky, lze, dá se, vydané, vydaná, vyšlo, vyšla, vyšly, roku, rok, žánr, žánru, typu, prosím, a, ale, i",
   max: "méně než, pod, do, max, maximálně, nejvýše, nanejvýš, ne více než, ne víc než, kratší než, míň než, nejvíc",

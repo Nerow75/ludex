@@ -2,7 +2,9 @@ export default {
   not: "inte, inga, ingen, inget, ej, utan, förutom, utom, undantaget, bortsett från",
   notAfter: "undantaget, undantagna, exkluderat, borträknat",
   or: "eller",
-  and: "och, men, samt",
+  and: "och, samt",
+  but: "men",
+  nor: "eller heller, varken",
   filler:
     "spel, spelet, spelen, ett, en, det, den, de, som, är, var, att, för, med, av, i, på, till, från, om, jag, mig, mitt, min, mina, vill, skulle, söker, sök, hitta, visa, spela, något, någon, några, bra, kul, ikväll, idag, detta, har, tar, varar, lång tid, klara, klara av, går, kan, släppt, släppta, utgivet, år, alla, allt, typ, genre, och, men, under tiden, tack",
   max: "mindre än, under, högst, max, maximalt, upp till, inte mer än, kortare än, som mest, inom",

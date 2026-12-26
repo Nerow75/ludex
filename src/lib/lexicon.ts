@@ -167,7 +167,7 @@ export class WordBook<T> {
 }
 
 const LINKS = [
-  "not", "notAfter", "or", "and", "filler", "max", "maxAfter", "min", "minAfter", "hours", "minutes", "gigabytes", "played", "rated", "points", "year", "before", "after", "decade", "like", "likeAfter", "taste",
+  "not", "notAfter", "or", "and", "but", "nor", "filler", "max", "maxAfter", "min", "minAfter", "hours", "minutes", "gigabytes", "played", "rated", "points", "year", "before", "after", "decade", "like", "likeAfter", "taste",
 ] as const;
 type Link = (typeof LINKS)[number];
 
