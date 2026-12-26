@@ -21,6 +21,14 @@ Dépôt public sous GPL-3.0 : tout ce qui est versionné ici est lisible par tou
 - `npx tauri build --no-bundle` : build de release sans installeur, seule façon de tester la CSP
 - `cd src-tauri && cargo test <nom>_this_pc -- --ignored --nocapture` : relevés réels sur ce PC, un par domaine, liste dans `docs/claude/commandes.md`
 
+### Quoi lancer, et quand
+
+- Texte, style ou doc : rien, ou un coup d'œil au rendu.
+- Front : `npm test` dure quelques secondes, il se lance en entier. `tsc` et `build` une fois en fin de tâche.
+- Rust, pendant le travail : `cargo test <module>`. La suite et clippy une fois avant la fusion.
+- Sans Windows ni Rust (Mac, cloud) : pousser la branche et lire le workflow « Vérification », qui joue tout sous Windows. Fusionner seulement s'il est vert. Dire ce qui n'a pas été vu dans la vraie app.
+- Relevés `*_this_pc` : seulement celui du domaine touché, sur le PC Windows.
+
 Une instance de Ludex déjà ouverte empêche d'en lancer une seconde, `tauri dev` compris : la fermer avant.
 
 ## À ne jamais casser
@@ -51,6 +59,8 @@ Une instance de Ludex déjà ouverte empêche d'en lancer une seconde, `tauri de
 
 ## Conventions
 
+- Écran à créer ou à refaire : skill `design-nrw` s'il est disponible, avec `DESIGN.md`.
+- Zone sensible (commandes Tauri, liens `ludex://`, jetons, déplacement de fichiers, serveur) : relecture de sécurité avant la fusion.
 - Interface et messages d'erreur dans les deux langues : tout nouveau texte va dans les dictionnaires (`src/locales/fr` et `en`) ou passe par `tr!` côté Rust, jamais en dur. Les autres langues ne se touchent pas en passant : texte absent = anglais.
 - Ne jamais utiliser le tiret cadratin dans les textes.
 - Couleurs, tailles, espacements, rayons, ombres et durées : toujours les tokens `--lx-*` de `src/styles/tokens.css` (décrits dans `DESIGN.md`), jamais de valeur en dur.
