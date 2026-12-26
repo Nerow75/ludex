@@ -12,6 +12,7 @@ French and English are written by hand. **Every other language was translated by
    - `settings.ts`: settings, first launch, about
    - `activity.ts`: history, recap, stats
    - `extras.ts`: news, wishlist, screenshots and the rest
+   - `search.ts`: words the search understands, never displayed. Add the words you would type, separated by commas; `*` at the end of a word accepts any ending
 2. Error messages, Windows notifications and the tray menu are in `src-tauri/locales/<language>.json`: the English text on the left, the translation on the right.
 3. Click the pencil on GitHub, change the text, and propose the change. You don't need to install anything.
 

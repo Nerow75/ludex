@@ -1,7 +1,9 @@
 import { MOOD_LABEL, MOODS, PLATFORM_LABEL, STATUS_LABEL, STATUSES, type Game, type Mood, type Platform, type SmartRules, type Status } from "./api";
+import { en } from "../locales/en";
+import { fr } from "../locales/fr";
 import { genreLabel } from "./format";
 import { neverPlayed } from "./home";
-import { t } from "./i18n";
+import { lang, t, type Lang, type Messages } from "./i18n";
 import { achievementPercent, libraryTags, storyMinutes } from "./library";
 import { formatScore, scoreOf } from "./review";
 import { matchesRules, NO_RULES } from "./smart";
@@ -40,76 +42,19 @@ const hasSheet = (g: Game) => g.details !== null;
 const byRules = (rules: Partial<SmartRules>) => (g: Game, now: number) => matchesRules(g, { ...NO_RULES, ...rules }, now);
 const yearOf = (g: Game) => (g.details?.releaseDate ? new Date(g.details.releaseDate * 1000).getUTCFullYear() : null);
 
-const FORMS: Record<PhraseId | "ever" | "brief" | "medium" | "epic" | "unrated", string[]> = {
-  never: ["jamais lance", "jamais joue", "jamais commence", "jamais ouvert", "jamais touche", "jamais essaye", "pas encore lance", "pas encore joue", "pas encore commence", "pas joue", "pas lance", "pas commence", "non joue", "never played", "never launched", "never started", "unplayed", "not played", "not started", "not played yet", "havent played", "havent started"],
-  dormant: ["pas joue depuis longtemps", "pas lance depuis longtemps", "pas touche depuis longtemps", "oublie", "delaisse", "a reprendre", "not played in a while", "not played for a while", "havent played in a while", "forgotten"],
-  recent: ["joue recemment", "recemment joue", "joue ce mois ci", "recently played", "played recently", "played this month"],
-  ever: ["deja joue", "deja lance", "already played", "played before"],
-  done: ["termine", "fini", "finished", "completed", "beaten"],
-  unfinished: ["pas fini", "pas termine", "pas encore fini", "pas encore termine", "jamais fini", "jamais termine", "non termine", "inacheve", "unfinished", "not finished", "not completed", "never finished", "havent finished"],
-  playing: ["en cours", "commence", "in progress", "playing now", "currently playing"],
-  todo: ["a faire", "a jouer", "to do", "to play", "backlog"],
-  dropped: ["abandonne", "laisse tomber", "abandoned", "dropped"],
-  favorite: ["favori", "prefere", "favorite", "favourite", "coup de coeur"],
-  chill: ["chill", "detente", "detendu", "me detendre", "se detendre", "relax", "relaxant", "tranquille", "calme", "reposant", "zen", "cosy", "cozy", "sans stress", "relaxing", "calm", "peaceful"],
-  intense: ["intense", "nerveux", "difficile", "dur", "exigeant", "challenge", "adrenaline", "hard", "difficult", "challenging"],
-  story: ["histoire", "scenario", "narratif", "bonne histoire", "belle histoire", "story", "good story", "great story", "story rich", "narrative", "story driven"],
-  friends: ["entre amis", "avec des amis", "avec mes amis", "avec un ami", "entre potes", "avec des potes", "avec mes potes", "avec un pote", "a plusieurs", "a deux", "a 2", "en couple", "coop", "co op", "cooperatif", "cooperation", "with friends", "with a friend", "together", "cooperative", "party game"],
-  solo: ["solo", "seul", "tout seul", "un joueur", "single player", "singleplayer", "alone", "by myself"],
-  controller: ["manette", "a la manette", "avec une manette", "avec manette", "controller", "gamepad", "with a controller", "with controller"],
-  short: ["court", "rapide", "vite fini", "pas long", "short", "quick", "not long"],
-  brief: ["tres court", "tres rapide", "very short", "really short"],
-  medium: ["pas trop long", "pas tres long", "not too long", "not very long"],
-  long: ["long", "longue", "long game", "lengthy"],
-  epic: ["tres long", "tres longue", "very long", "really long"],
-  rated: ["bien note", "mieux note", "mes meilleurs", "que j ai adore", "que j ai aime", "well rated", "top rated", "best rated", "i loved", "that i loved", "that i liked"],
-  unrated: ["pas note", "sans note", "non note", "not rated", "unrated"],
-  platinum: ["platine", "100 %", "a 100 %", "platinum", "100 % completed"],
-  almost: ["presque platine", "bientot platine", "presque 100 %", "presque a 100 %", "almost platinum", "almost 100 %"],
-  retro: ["retro", "vieux", "vieille", "ancien", "old", "old school", "oldschool", "classics"],
-  fresh: ["nouveau", "nouveaute", "sorti recemment", "recent", "new", "newest", "recently released"],
-  light: ["leger", "petite taille", "lightweight", "small size"],
-};
+type FormId = keyof Messages["search"]["phrase"];
 
-const GENRES: Record<string, string[]> = {
-  Action: ["action"],
-  Aventure: ["aventure", "adventure"],
-  Stratégie: ["strategie", "strategy", "tactique", "tactical", "strategique"],
-  RPG: ["rpg", "jdr", "jeu de role", "role playing", "role playing game"],
-  Simulation: ["simulation", "simulateur", "simu", "simulator", "sim"],
-  Sport: ["sport", "sportif", "football", "foot", "soccer"],
-  Course: ["course", "jeu de course", "racing", "voiture", "car", "race"],
-  Occasionnel: ["occasionnel", "casual"],
-  "Massivement multijoueur": ["massivement multijoueur", "mmo", "mmorpg", "massively multiplayer"],
+const GENRES: Record<keyof Messages["search"]["genre"], string> = {
+  action: "Action",
+  adventure: "Aventure",
+  strategy: "Stratégie",
+  rpg: "RPG",
+  simulation: "Simulation",
+  sport: "Sport",
+  racing: "Course",
+  casual: "Occasionnel",
+  mmo: "Massivement multijoueur",
 };
-
-const CONCEPTS: { forms: string[]; tags: string[] }[] = [
-  { forms: ["fps", "tir", "jeu de tir", "shooter", "first person shooter"], tags: ["fps", "tir", "shooter"] },
-  { forms: ["horreur", "epouvante", "peur", "qui fait peur", "faire peur", "flippant", "effrayant", "horror", "scary", "spooky"], tags: ["horreur", "horror"] },
-  { forms: ["survie", "survival"], tags: ["survie", "survival"] },
-  { forms: ["plateforme", "plateformer", "platformer", "platform"], tags: ["plateforme", "platformer"] },
-  { forms: ["enigme", "puzzle", "casse tete", "reflexion", "puzzle game"], tags: ["enigme", "casse tete", "puzzle"] },
-  { forms: ["monde ouvert", "open world"], tags: ["monde ouvert", "open world"] },
-  { forms: ["roguelike", "roguelite", "rogue like", "rogue lite"], tags: ["roguelike", "roguelite", "rogue like", "rogue lite"] },
-  { forms: ["souls like", "soulslike", "type souls", "de type souls"], tags: ["type souls", "souls like", "soulslike"] },
-  { forms: ["gestion", "tycoon", "management"], tags: ["gestion", "management", "tycoon"] },
-  { forms: ["construction", "city builder", "construire", "building"], tags: ["construction", "city builder", "building", "base building"] },
-  { forms: ["carte", "jeu de cartes", "deckbuilder", "deck builder", "deckbuilding", "card game"], tags: ["carte", "jeu de cartes", "deckbuilding", "card game", "card battler"] },
-  { forms: ["combat", "baston", "jeu de combat", "fighting", "fighting game"], tags: ["combat", "jeu de combat", "fighting"] },
-  { forms: ["infiltration", "furtif", "discretion", "stealth"], tags: ["infiltration", "stealth"] },
-  { forms: ["inde", "independant", "jeu inde", "indie"], tags: ["inde", "independant", "indie"] },
-  { forms: ["multijoueur", "multi", "en ligne", "online", "multiplayer"], tags: ["multijoueur", "multiplayer", "en ligne", "online", "coop en ligne", "online co op"] },
-  { forms: ["pvp", "jcj", "competitif", "competitive"], tags: ["jcj", "pvp", "competitif", "competitive"] },
-  { forms: ["science fiction", "sf", "sci fi", "espace", "space"], tags: ["science fiction", "sci fi", "espace", "space"] },
-  { forms: ["fantasy", "fantastique", "heroic fantasy"], tags: ["fantasy", "fantastique", "heroic fantasy", "dark fantasy"] },
-  { forms: ["anime", "manga"], tags: ["anime"] },
-  { forms: ["vr", "realite virtuelle", "virtual reality"], tags: ["vr", "realite virtuelle"] },
-  { forms: ["zombie"], tags: ["zombie"] },
-  { forms: ["medieval", "moyen age"], tags: ["medieval"] },
-  { forms: ["pixel art", "pixel", "pixelise"], tags: ["pixel", "graphismes pixelises", "pixel graphics"] },
-  { forms: ["bac a sable", "sandbox"], tags: ["bac a sable", "sandbox"] },
-  { forms: ["guerre", "militaire", "war", "military"], tags: ["guerre", "militaire", "war", "military"] },
-];
 
 const LAUNCHERS: Partial<Record<Platform, string[]>> = {
   epic: ["epic", "epic games"],
@@ -120,19 +65,19 @@ const LAUNCHERS: Partial<Record<Platform, string[]>> = {
   amazon: ["amazon", "prime gaming"],
   itch: ["itch"],
   gog: ["gog galaxy"],
-  emulation: ["emulateur", "emule", "emulated", "emulator", "emulation"],
 };
 const UNCLEAR: readonly Platform[] = ["other", "arc", "meta", "legacy", "minecraft"];
 
-export const TASTE_FORMS = [
-  "surprends moi", "surprend moi", "surprise", "conseille moi", "conseil", "conseille", "recommande", "recommande moi", "recommandation", "propose", "propose moi", "suggestion", "quoi jouer", "a quoi jouer", "que jouer", "quoi lancer", "pour moi", "mes gouts", "selon mes gouts", "idee", "surprise me", "recommend", "recommended", "recommendation", "suggest", "suggest me", "what to play", "what should i play", "for me", "my taste", "for my taste", "idea",
-];
-export const LIKE_FORMS = [
-  "comme", "similaire a", "similaire", "semblable a", "dans le style de", "dans le genre de", "du style de", "style", "qui ressemble a", "ressemblant a", "proche de", "like", "similar to", "similar", "same as", "in the style of", "close to",
-];
-
 const elided = /^(?:d|l|j|s|n|m|t|qu)['’](?=.)/;
-export const wordOf = (raw: string): string => raw.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replace(/ı/g, "i").replace(elided, "").replace(/['’`´]/g, "");
+const LETTERS: Record<string, string> = { ı: "i", ł: "l", đ: "d", ß: "ss" };
+export const wordOf = (raw: string): string =>
+  raw
+    .normalize("NFD")
+    .replace(/(?![\u0e00-\u0e7f\u3099\u309a])\p{M}/gu, "")
+    .toLowerCase()
+    .replace(/[ıłđß]/g, (letter) => LETTERS[letter])
+    .replace(elided, "")
+    .replace(/['’`´]/g, "");
 
 export interface Token {
   word: string;
@@ -146,34 +91,116 @@ export function stemOf(word: string): string {
   return singular.length > 4 ? singular.replace(/e$/, "") : singular;
 }
 
-export function tokenize(text: string): Token[] {
-  return [...text.matchAll(/\p{N}+|[\p{L}\p{M}]+(?:['’`´][\p{L}\p{M}]+)*|[<>+%/]/gu)].map((m) => {
-    const word = wordOf(m[0]);
+const UNSPACED = String.raw`(?=\p{L})[\p{scx=Han}\p{scx=Hira}\p{scx=Kana}\p{sc=Hang}\p{sc=Thai}]`;
+const SPACED = String.raw`(?:(?!${UNSPACED})[\p{L}\p{M}])+`;
+const TOKEN = new RegExp(String.raw`\p{N}+|${UNSPACED}\p{M}*|${SPACED}(?:['’\u0060´]${SPACED})*|[<>+%/]`, "gu");
+const WORD = /\p{N}+|[\p{L}\p{M}]+(?:['’`´][\p{L}\p{M}]+)*|[<>+%/]/gu;
+
+const cut = (text: string, by: RegExp): Token[] =>
+  [...text.matchAll(by)].map((m) => {
+    const word = /^\p{N}/u.test(m[0]) ? m[0].normalize("NFKC") : wordOf(m[0]);
     return { word, stem: stemOf(word), from: m.index, to: m.index + m[0].length };
   });
+
+export const tokenize = (text: string): Token[] => cut(text, TOKEN);
+export const wordsIn = (text: string): Token[] => cut(text, WORD);
+
+const keyOf = (tokens: readonly Token[]) => tokens.map((x) => x.stem).join(" ");
+const listOf = (forms: string) => forms.split(",").map((form) => form.trim());
+
+interface Open<T> {
+  words: { word: string; open: boolean }[];
+  value: T;
 }
 
-export const phraseKey = (text: string): string => tokenize(text).map((x) => x.stem).join(" ");
+export class WordBook<T> {
+  readonly exact = new Map<string, T>();
+  readonly values = new Set<T>();
+  private readonly open = new Map<string, Open<T>[]>();
+  private longest = 0;
 
-export interface LikeForms {
-  before: ReadonlySet<string>;
-  after: ReadonlySet<string>;
-}
-
-export function likeForms(): LikeForms {
-  const before = new Set<string>();
-  const after = new Set<string>();
-  for (const text of [t.common.understood.tryLike("0"), t.common.understood.like("0")]) {
-    const [head, tail] = text.split("0").map(phraseKey);
-    if (head) before.add(head);
-    else if (tail) after.add(tail);
+  add(forms: readonly string[], value: T, except?: ReadonlySet<string>): this {
+    for (const form of forms) {
+      const words = form.split(/\s+/).flatMap((piece) => {
+        const tokens = tokenize(piece);
+        return tokens.map(({ word, stem }, i) => (piece.endsWith("*") && i === tokens.length - 1 ? { word, open: true } : { word: stem, open: false }));
+      });
+      if (!words.length) continue;
+      const key = words.map((x) => x.word).join(" ");
+      if (except?.has(key)) continue;
+      this.values.add(value);
+      if (!words.some((x) => x.open)) {
+        if (!this.exact.has(key)) this.exact.set(key, value);
+        this.longest = Math.max(this.longest, words.length);
+        continue;
+      }
+      const first = words[0].word[0];
+      this.open.set(first, [...(this.open.get(first) ?? []), { words, value }]);
+    }
+    return this;
   }
-  return { before, after };
+
+  find(tokens: readonly Token[], at: number): { value: T; size: number } | null {
+    let best: { value: T; size: number } | null = null;
+    let key = "";
+    for (let n = 1; n <= this.longest && at + n <= tokens.length; n++) {
+      key += (n > 1 ? " " : "") + tokens[at + n - 1].stem;
+      const value = this.exact.get(key);
+      if (value !== undefined) best = { value, size: n };
+    }
+    for (const { words, value } of this.open.get(tokens[at]?.word[0] ?? "") ?? []) {
+      if (words.length <= (best?.size ?? 0)) continue;
+      if (words.every((x, i) => (x.open ? tokens[at + i]?.word.startsWith(x.word) : tokens[at + i]?.stem === x.word))) best = { value, size: words.length };
+    }
+    return best;
+  }
+
+  size(tokens: readonly Token[], at: number): number {
+    return this.find(tokens, at)?.size ?? 0;
+  }
+
+  whole(text: string): T | null {
+    const tokens = tokenize(text);
+    const found = this.find(tokens, 0);
+    return found && found.size === tokens.length ? found.value : null;
+  }
 }
 
-export type Lexicon = ReadonlyMap<string, Meaning>;
+const LINKS = [
+  "not", "notAfter", "or", "and", "filler", "max", "maxAfter", "min", "minAfter", "hours", "minutes", "gigabytes", "played", "rated", "points", "year", "before", "after", "decade", "like", "likeAfter", "taste",
+] as const;
+type Link = (typeof LINKS)[number];
 
-function phrases(): Record<PhraseId | "ever" | "brief" | "medium" | "epic" | "unrated", Meaning> {
+export interface Links extends Record<Link, WordBook<true>> {
+  own: ReadonlySet<string>;
+}
+
+const linksByLang = new Map<Lang, Links>();
+
+export function linkWords(): Links {
+  const known = linksByLang.get(lang());
+  if (known) return known;
+  const own = new Set(LINKS.flatMap((link) => listOf(t.search[link]).map((form) => keyOf(tokenize(form)))));
+  const books = Object.fromEntries(
+    LINKS.map((link) => {
+      const book = new WordBook<true>().add(listOf(t.search[link]), true);
+      for (const { search } of [fr, en]) if (search !== t.search) book.add(listOf(search[link]), true, own);
+      return [link, book];
+    }),
+  ) as Record<Link, WordBook<true>>;
+  for (const text of [t.common.understood.tryLike("0"), t.common.understood.like("0")]) {
+    const [head, tail] = text.split("0");
+    if (tokenize(head).length) books.like.add([head], true);
+    else books.likeAfter.add([tail], true);
+  }
+  const links = { ...books, own };
+  linksByLang.set(lang(), links);
+  return links;
+}
+
+export type Lexicon = WordBook<Meaning>;
+
+function phrases(): Record<FormId, Meaning> {
   const played = t.common.smart.played;
   const smart = t.common.smart;
   const text = t.common.understood;
@@ -221,44 +248,49 @@ function phrases(): Record<PhraseId | "ever" | "brief" | "medium" | "epic" | "un
   };
 }
 
-const hasPhrase = (key: string, phrase: string) => ` ${key} `.includes(` ${phrase} `);
-
-export function makeLexicon(games: readonly Game[]): Lexicon {
-  const known = new Map<string, Meaning>();
-  const add = (forms: readonly string[], meaning: Meaning) => {
-    for (const form of forms) {
-      const key = phraseKey(form);
-      if (key && !known.has(key)) known.set(key, meaning);
-    }
+export function makeLexicon(games: readonly Game[], links: Links): Lexicon {
+  const known: Lexicon = new WordBook();
+  const others = [fr, en].filter((dict) => dict.search !== t.search);
+  const later: (() => void)[] = [];
+  const add = (forms: (words: Messages["search"]) => string, meaning: Meaning) => {
+    known.add(listOf(forms(t.search)), meaning);
+    later.push(() => others.forEach(({ search }) => known.add(listOf(forms(search)), meaning, links.own)));
   };
-  const own = phrases();
-  for (const [id, meaning] of Object.entries(own) as [keyof typeof own, Meaning][]) add(FORMS[id], meaning);
-  for (const id of PHRASE_IDS) add([t.common.searchPhrase[id]], own[id]);
-  for (const s of STATUSES) add([STATUS_LABEL[s]], own[s]);
-  for (const m of MOODS) add([MOOD_LABEL[m]], own[m]);
 
-  for (const [genre, forms] of Object.entries(GENRES)) {
+  const own = phrases();
+  for (const [id, meaning] of Object.entries(own) as [FormId, Meaning][]) add((words) => words.phrase[id], meaning);
+  for (const id of PHRASE_IDS) known.add([t.common.searchPhrase[id]], own[id]);
+  for (const s of STATUSES) known.add([STATUS_LABEL[s]], own[s]);
+  for (const m of MOODS) known.add([MOOD_LABEL[m]], own[m]);
+
+  for (const [id, genre] of Object.entries(GENRES) as [keyof typeof GENRES, string][]) {
     const rules = { genres: [genre] };
-    add([...forms, genreLabel(genre)], { id: `genre:${genre}`, kind: "genre", label: genreLabel(genre), rules, test: byRules(rules), known: hasSheet });
+    const meaning: Meaning = { id: `genre:${genre}`, kind: "genre", label: genreLabel(genre), rules, test: byRules(rules), known: hasSheet };
+    add((words) => words.genre[id], meaning);
+    known.add([meaning.label], meaning);
   }
 
   const visible = games.filter((g) => !g.hidden && !g.isTool);
-  const tags = libraryTags(visible).map(({ name }) => ({ name, key: phraseKey(name) }));
+  const tags = libraryTags(visible).map(({ name }) => ({ name, tokens: tokenize(name) }));
   const tagged = (names: string[], label: string): Meaning => {
     const rules = { tags: names };
     return { id: `tag:${label}`, kind: "tag", label, rules, test: byRules(rules), known: hasSheet };
   };
-  for (const { forms, tags: wanted } of CONCEPTS) {
-    const keys = wanted.map(phraseKey);
-    const names = tags.filter((x) => keys.some((k) => hasPhrase(x.key, k))).map((x) => x.name);
-    if (names.length) add(forms, tagged(names, names[0]));
+  for (const id of Object.keys(t.search.theme) as (keyof Messages["search"]["theme"])[]) {
+    const wanted = new WordBook<true>();
+    for (const { search } of [t, fr, en]) wanted.add(listOf(search.theme[id]), true);
+    const names = tags.filter((x) => x.tokens.some((_, at) => wanted.size(x.tokens, at) > 0)).map((x) => x.name);
+    if (names.length) add((words) => words.theme[id], tagged(names, names[0]));
   }
-  for (const { name } of tags) add([name], tagged([name], name));
+  for (const step of later) step();
+  for (const { name } of tags) known.add([name], tagged([name], name));
 
   const launchers = new Set(visible.flatMap((g) => [...versionPlatforms(g)]));
   for (const p of launchers) {
     if (UNCLEAR.includes(p)) continue;
-    add([PLATFORM_LABEL[p], ...(LAUNCHERS[p] ?? [])], { id: `platform:${p}`, kind: "platform", label: PLATFORM_LABEL[p], rules: { platforms: [p] }, test: (g) => onPlatform(g, p) });
+    const meaning: Meaning = { id: `platform:${p}`, kind: "platform", label: PLATFORM_LABEL[p], rules: { platforms: [p] }, test: (g) => onPlatform(g, p) };
+    known.add([PLATFORM_LABEL[p], ...(LAUNCHERS[p] ?? [])], meaning);
+    if (p === "emulation") for (const { search } of [t, fr, en]) known.add(listOf(search.emulator), meaning);
   }
   return known;
 }

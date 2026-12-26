@@ -70,9 +70,12 @@ describe("comprendre une phrase", () => {
     expect(trouve("rpg pas indé")).toEqual(["Pentiment", "The Witcher 3: Wild Hunt"]);
     expect(trouve("sans multijoueur")).not.toContain("Vieux Truc");
     expect(trouve("pas fini")).toEqual(["Hades", "The Witcher 3: Wild Hunt"]);
+    expect(compris("sauf les jeux de course")).toEqual(["Sauf Course"]);
+    expect(compris("multijoueur exclu")).toEqual(["Sauf Multijoueur"]);
   });
   it("« ou » élargit, le reste restreint", () => {
     expect(trouve("course ou simulation")).toEqual(["Forza Horizon 5", "Stardew Valley"]);
+    expect(trouve("une course ou une simulation")).toEqual(["Forza Horizon 5", "Stardew Valley"]);
     expect(trouve("rpg simulation")).toEqual(["Stardew Valley"]);
   });
   it("cherche un studio ou un titre avec un critère", () => {
@@ -139,6 +142,12 @@ describe("aides à la saisie", () => {
     const parts = understand(q, mindOf(jeux))!.parts;
     expect(withoutPart(q, parts[1])).toBe("rpg et jamais lancé");
     expect(withoutPart(q, parts[2])).toBe("rpg court");
+  });
+  it("retire aussi le mot de liaison de la langue affichée", async () => {
+    await loadLang("de");
+    setLang("de");
+    const q = "Rollenspiel und nie gespielt";
+    expect(withoutPart(q, understand(q, mindOf(jeux))!.parts[1])).toBe("Rollenspiel");
   });
   it("sans résultat, dit quel critère retirer", () => {
     const f = findGames(jeux, "all", "recent", "course de moins de 5 h");

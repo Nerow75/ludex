@@ -7,7 +7,8 @@ import extras from "./extras";
 import fiche from "./fiche";
 import library from "./library";
 import review from "./review";
+import search from "./search";
 import settings from "./settings";
 import welcome from "./welcome";
 
-export const en: Messages = { common, library, app, fiche, settings, activity, extras, review, welcome };
+export const en: Messages = { common, library, app, fiche, settings, activity, extras, review, search, welcome };

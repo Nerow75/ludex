@@ -2,18 +2,19 @@ import type { Game, SmartRules } from "./api";
 import { genreLabel } from "./format";
 import { lang, t } from "./i18n";
 import { NO_FACETS, selectGames, storyMinutes, type Facets, type Filter, type Sort } from "./library";
-import { LIKE_FORMS, likeForms, makeLexicon, PHRASE_IDS, phraseKey, TASTE_FORMS, tokenize, type Lexicon, type LikeForms, type Meaning, type PhraseId, type Token } from "./lexicon";
+import { linkWords, makeLexicon, PHRASE_IDS, tokenize, wordsIn, type Lexicon, type Links, type Meaning, type PhraseId, type Token } from "./lexicon";
 import { scoreOf } from "./review";
 import { maxTypos, prefixDistance, prepareQuery, RANK_META, searchRank } from "./search";
 import { NO_RULES } from "./smart";
 import { affinity, closestTo, readTaste, suggestGames, type Suggestion, type Taste } from "./taste";
 
-const LONGEST = 6;
 const FUZZY_FROM = 6;
 const TITLE_SURE = 2;
 const TITLE_CLEAR = 3;
 const MAX_HOURS = 999;
 const WORD_LETTERS = 3;
+const TITLE_TOKENS = 24;
+const FILLERS = 3;
 const FIRST_YEAR = 1970;
 
 export interface Part extends Meaning {
@@ -35,11 +36,14 @@ export interface Mind {
   games: readonly Game[];
   taste: Taste;
   lexicon: Lexicon;
-  like: LikeForms;
+  links: Links;
   now: number;
 }
 
-const makeMind = (games: readonly Game[], now = Math.floor(Date.now() / 1000)): Mind => ({ games, taste: readTaste(games, now), lexicon: makeLexicon(games), like: likeForms(), now });
+function makeMind(games: readonly Game[], now = Math.floor(Date.now() / 1000)): Mind {
+  const links = linkWords();
+  return { games, taste: readTaste(games, now), lexicon: makeLexicon(games, links), links, now };
+}
 
 const minds = new WeakMap<readonly Game[], { mind: Mind; lang: string }>();
 export function mindOf(games: readonly Game[]): Mind {
@@ -50,35 +54,7 @@ export function mindOf(games: readonly Game[]): Mind {
   return mind;
 }
 
-const keysOf = (forms: readonly string[]) => new Set(forms.map(phraseKey));
-const LIKE = keysOf(LIKE_FORMS);
-const TASTE = keysOf(TASTE_FORMS);
-const NOT = keysOf(["pas", "pas de", "pas du", "sans", "sauf", "hors", "non", "not", "no", "without", "except"]);
-const OR = keysOf(["ou", "or"]);
-const MAX_BEFORE = keysOf(["moins de", "max", "maximum", "au plus", "jusqu a", "en moins de", "under", "less than", "at most", "up to", "<"]);
-const MIN_BEFORE = keysOf(["plus de", "au moins", "minimum", "over", "more than", "at least", ">"]);
-const MAX_AFTER = keysOf(["max", "maximum", "au plus", "ou moins", "or less"]);
-const MIN_AFTER = keysOf(["minimum", "au moins", "ou plus", "et plus", "or more", "+"]);
-const PLAYED = keysOf(["joue", "joue a", "played", "played for"]);
-const RATED = keysOf(["note", "notes", "rated", "score"]);
-const BEFORE = keysOf(["avant", "before"]);
-const AFTER = keysOf(["apres", "depuis", "since", "after"]);
-const DECADE = keysOf(["annee", "les annees"]);
-const HOURS = keysOf(["h", "heure", "hour", "hr"]);
-const MINUTES = keysOf(["min", "minute", "mn"]);
-const GIGAS = keysOf(["go", "gb", "giga"]);
-const FILLER = keysOf(
-  "un une des le la les l de du d jeu game a the an for me moi je j ai qui que quoi pour avec et and mon ma mes my some something quelque chose ce cet cette soir tonight plutot vraiment bien bon bonne good nice sympa truc type genre en to jouer play jouable faire envie veux voudrais want i trouve trouver cherche chercher find search show montre donne please stp svp dans in sur on tout tous toute all est sont is are with mais but devant finir fini se finit peux can that which sorti released from annee year between qu m".split(" "),
-);
-
 const isNumber = (x: Token | undefined): x is Token => !!x && /^\p{N}+$/u.test(x.word);
-
-function longest(tokens: readonly Token[], at: number, keys: { has: (key: string) => boolean }): number {
-  for (let n = Math.min(LONGEST, tokens.length - at); n > 0; n--) {
-    if (keys.has(tokens.slice(at, at + n).map((x) => x.stem).join(" "))) return n;
-  }
-  return 0;
-}
 
 interface Read {
   meaning: Meaning;
@@ -111,55 +87,81 @@ function hoursMeaning(kind: "length" | "playtime", minutes: number, bound: "min"
   };
 }
 
-function readAmount(tokens: readonly Token[], start: number): Read | null {
+function pastFiller(tokens: readonly Token[], from: number, links: Links): number {
+  let at = from;
+  for (let i = 0; i < FILLERS && !links.max.size(tokens, at) && !links.min.size(tokens, at); i++) at += links.filler.size(tokens, at);
+  return at;
+}
+
+function readAmount(tokens: readonly Token[], start: number, { links, lexicon }: Mind): Read | null {
   let at = start;
-  const played = longest(tokens, at, PLAYED);
-  at += played;
-  const most = longest(tokens, at, MAX_BEFORE);
-  const least = most ? 0 : longest(tokens, at, MIN_BEFORE);
-  at += most + least;
+  let played = links.played.size(tokens, at);
+  if (played) at = pastFiller(tokens, at + played, links);
+  const most = links.max.size(tokens, at);
+  const least = links.min.size(tokens, at);
+  at += Math.max(most, least);
   const number = tokens[at];
   if (!isNumber(number)) return null;
   const value = Number(number.word);
-  const unit = tokens[at + 1]?.stem ?? "";
-  if (!value || !(HOURS.has(unit) || MINUTES.has(unit) || GIGAS.has(unit))) return null;
-  at += 2;
-  let after = 0;
-  let bound: "min" | "max" = least || (played && !most) ? "min" : "max";
-  if (!most && !least) {
-    const more = longest(tokens, at, MIN_AFTER);
-    after = more || longest(tokens, at, MAX_AFTER);
-    if (more) bound = "min";
+  at++;
+  const hours = links.hours.size(tokens, at);
+  const minutes = links.minutes.size(tokens, at);
+  const gigas = links.gigabytes.size(tokens, at);
+  const unit = Math.max(hours, minutes, gigas);
+  if (!value || !unit) return null;
+  at += unit;
+  let bound: "min" | "max" | null = most || least ? (most >= least ? "max" : "min") : null;
+  if (!bound) {
+    const more = links.minAfter.size(tokens, at);
+    const less = links.maxAfter.size(tokens, at);
+    if (more || less) bound = more >= less ? "min" : "max";
+    at += Math.max(more, less);
   }
-  const size = at + after - start;
-  if (GIGAS.has(unit)) {
+  if (gigas === unit) {
     const bytes = value * 1024 ** 3;
     const text = t.common.understood;
+    const least = bound === "min";
     return {
-      size,
+      size: at - start,
       meaning: {
-        id: `size:${bound}`,
+        id: `size:${least ? "min" : "max"}`,
         kind: "size",
-        label: bound === "max" ? text.sizeMax(value) : text.sizeMin(value),
+        label: least ? text.sizeMin(value) : text.sizeMax(value),
         known: (g) => g.sizeOnDisk !== null,
-        test: (g) => g.sizeOnDisk !== null && (bound === "max" ? g.sizeOnDisk <= bytes : g.sizeOnDisk >= bytes),
+        test: (g) => g.sizeOnDisk !== null && (least ? g.sizeOnDisk >= bytes : g.sizeOnDisk <= bytes),
       },
     };
   }
-  return { size, meaning: hoursMeaning(played ? "playtime" : "length", HOURS.has(unit) ? value * 60 : value, bound) };
+  if (!played) {
+    played = links.played.size(tokens, at);
+    if (lexicon.size(tokens, at) >= played) played = 0;
+    at += played;
+  }
+  return { size: at - start, meaning: hoursMeaning(played ? "playtime" : "length", hours === unit ? value * 60 : value, bound ?? (played ? "min" : "max")) };
 }
 
-function readScore(tokens: readonly Token[], start: number): Read | null {
-  let at = start + longest(tokens, start, RATED);
-  const named = at > start;
-  if (named) at += longest(tokens, at, MIN_BEFORE);
+function readScore(tokens: readonly Token[], start: number, { links }: Mind): Read | null {
+  const rated = links.rated.size(tokens, start);
+  let at = rated ? pastFiller(tokens, start + rated, links) : start;
+  let named = rated > 0;
+  at += links.min.size(tokens, at);
   const number = tokens[at];
   if (!isNumber(number)) return null;
-  const outOf = tokens[at + 1]?.word === "/" && tokens[at + 2]?.word === "10" ? 2 : 0;
   const value = Number(number.word);
-  if ((!named && !outOf) || value < 1 || value > 10) return null;
-  at += 1 + outOf;
-  at += longest(tokens, at, MIN_AFTER);
+  at++;
+  if (tokens[at]?.word === "/" && tokens[at + 1]?.word === "10") {
+    named = true;
+    at += 2;
+  }
+  const points = links.points.size(tokens, at);
+  at += points;
+  at += links.minAfter.size(tokens, at);
+  if (!named && !points) {
+    const after = links.rated.size(tokens, at);
+    if (!after) return null;
+    at += after;
+  }
+  if (value < 1 || value > 10) return null;
   const rules: Partial<SmartRules> = { scoreMin: value * 10 };
   const label = t.common.smart.scoreMin(String(value));
   return { size: at - start, meaning: { id: "score", kind: "score", label, rules, test: (g) => (scoreOf(g) ?? -1) >= value * 10 } };
@@ -172,33 +174,50 @@ function yearsMeaning(from: number, to: number, label: string, weak: boolean): M
   return { id: "years", kind: "age", label, weak, known: (g) => date(g) !== null, test: (g) => date(g) !== null && date(g)! >= start && date(g)! < end };
 }
 
-function readYears(tokens: readonly Token[], start: number, now: number): Read | null {
+function readDecade(tokens: readonly Token[], start: number, { links }: Mind, isYear: (n: number) => boolean): Read | null {
+  const lead = links.decade.size(tokens, start);
+  const at = start + lead;
+  const number = tokens[at];
+  if (!isNumber(number)) return null;
+  const plural = tokens[at + 1]?.word === "s" && tokens[at + 1].from === number.to ? 1 : 0;
+  const trail = plural || links.decade.size(tokens, at + 1);
+  const n = Number(number.word);
+  const first = n < 100 ? (n < 40 ? 2000 : 1900) + n : n;
+  if ((!lead && !trail) || first % 10 || !isYear(first)) return null;
+  return { size: lead + 1 + trail, meaning: yearsMeaning(first, first + 9, t.common.understood.years(first, first + 9), false) };
+}
+
+function readYears(tokens: readonly Token[], start: number, mind: Mind): Read | null {
+  const { links, now } = mind;
   const text = t.common.understood;
   const thisYear = new Date(now * 1000).getUTCFullYear();
   const isYear = (n: number) => n >= FIRST_YEAR && n <= thisYear + 1;
-  const decade = longest(tokens, start, DECADE);
-  const before = decade ? 0 : longest(tokens, start, BEFORE);
-  const after = decade || before ? 0 : longest(tokens, start, AFTER);
-  const at = start + decade + before + after;
+  const decade = readDecade(tokens, start, mind, isYear);
+  if (decade) return decade;
+  let at = start;
+  let before = links.before.size(tokens, at);
+  let after = links.after.size(tokens, at);
+  at += Math.max(before, after);
+  at += links.year.size(tokens, at);
   const number = tokens[at];
-  if (!isNumber(number)) return null;
+  if (!isNumber(number) || !isYear(Number(number.word))) return null;
   const n = Number(number.word);
-  const plural = tokens[at + 1]?.word === "s" && tokens[at + 1].from === number.to;
-  if (decade || plural) {
-    const first = n < 100 ? (n < 40 ? 2000 : 1900) + n : n;
-    if (first % 10 || !isYear(first)) return null;
-    return { size: at + 1 + (plural ? 1 : 0) - start, meaning: yearsMeaning(first, first + 9, text.years(first, first + 9), false) };
+  at++;
+  at += links.year.size(tokens, at);
+  if (!before && !after) {
+    before = links.before.size(tokens, at);
+    after = links.after.size(tokens, at);
+    at += Math.max(before, after);
   }
-  if (!isYear(n)) return null;
-  const size = at + 1 - start;
-  if (before) return { size, meaning: yearsMeaning(FIRST_YEAR, n - 1, text.before(n), false) };
+  const size = at - start;
+  if (before > after) return { size, meaning: yearsMeaning(FIRST_YEAR, n - 1, text.before(n), false) };
   if (after) return { size, meaning: yearsMeaning(n, thisYear + 5, text.since(n), false) };
   return { size, meaning: yearsMeaning(n, n, text.year(n), true) };
 }
 
 function readFuzzy(token: Token, lexicon: Lexicon): Read | null {
   if (token.stem.length < FUZZY_FROM) return null;
-  for (const [key, meaning] of lexicon) {
+  for (const [key, meaning] of lexicon.exact) {
     if (key.includes(" ") || key[0] !== token.stem[0] || key.length < FUZZY_FROM || Math.abs(key.length - token.stem.length) > 1) continue;
     if (prefixDistance(token.stem, key, key.length) <= Math.min(1, maxTypos(token.stem.length))) return { size: 1, meaning: { ...meaning, weak: true } };
   }
@@ -206,19 +225,34 @@ function readFuzzy(token: Token, lexicon: Lexicon): Read | null {
 }
 
 function readMeaning(tokens: readonly Token[], at: number, mind: Mind): Read | null {
-  const special = readAmount(tokens, at) ?? readScore(tokens, at) ?? readYears(tokens, at, mind.now);
-  const size = longest(tokens, at, mind.lexicon);
-  if (special && special.size >= size) return special;
-  if (size) return { size, meaning: mind.lexicon.get(tokens.slice(at, at + size).map((x) => x.stem).join(" "))! };
-  return null;
+  const special = readAmount(tokens, at, mind) ?? readScore(tokens, at, mind) ?? readYears(tokens, at, mind);
+  const known = mind.lexicon.find(tokens, at);
+  if (special && special.size >= (known?.size ?? 0)) return special;
+  return known && { size: known.size, meaning: known.value };
+}
+
+function skipFiller(tokens: readonly Token[], from: number, mind: Mind): number {
+  let at = from;
+  for (let i = 0; i < FILLERS && !readMeaning(tokens, at, mind); i++) at += mind.links.filler.size(tokens, at);
+  return at;
+}
+
+function deniedAfter(tokens: readonly Token[], from: number, mind: Mind): number {
+  let at = from;
+  for (let i = 0; i <= FILLERS; i++) {
+    const not = mind.links.notAfter.size(tokens, at);
+    if (not > mind.lexicon.size(tokens, at)) return at + not - from;
+    if (readMeaning(tokens, at, mind)) return 0;
+    at += mind.links.filler.size(tokens, at);
+  }
+  return 0;
 }
 
 function readLike(query: string, tokens: readonly Token[], at: number, mind: Mind): { game: Game; size: number } | null {
-  const lead = Math.max(longest(tokens, at, LIKE), longest(tokens, at, mind.like.before));
-  if (!lead && !mind.like.after.size) return null;
+  const lead = mind.links.like.size(tokens, at);
   const start = at + lead;
-  for (let n = Math.min(8, tokens.length - start); n > 0; n--) {
-    const trail = lead ? 0 : longest(tokens, start + n, mind.like.after);
+  for (let n = Math.min(TITLE_TOKENS, tokens.length - start); n > 0; n--) {
+    const trail = lead ? 0 : mind.links.likeAfter.size(tokens, start + n);
     if (!lead && !trail) continue;
     const wanted = prepareQuery(query.slice(tokens[start].from, tokens[start + n - 1].to));
     let best: Game | null = null;
@@ -235,10 +269,29 @@ function readLike(query: string, tokens: readonly Token[], at: number, mind: Min
   return null;
 }
 
+interface Rest extends Token {
+  filler: boolean;
+}
+
+function restText(query: string, rest: readonly Rest[]): string {
+  const runs: Rest[][] = [];
+  for (const x of rest) {
+    const run = runs[runs.length - 1];
+    if (run?.[run.length - 1].to === x.from) run.push(x);
+    else runs.push([x]);
+  }
+  return runs
+    .map((run) => run.filter((x) => !x.filler && /[\p{L}\p{N}]/u.test(x.word)))
+    .filter((run) => run.length)
+    .map((run) => query.slice(run[0].from, run[run.length - 1].to))
+    .join(" ");
+}
+
 export function understand(query: string, mind: Mind): Intent | null {
   const tokens = tokenize(query);
   const parts: Part[] = [];
-  const rest: Token[] = [];
+  const rest: Rest[] = [];
+  const { links } = mind;
   let like: Game | null = null;
   let taste = false;
   let group = 0;
@@ -260,8 +313,10 @@ export function understand(query: string, mind: Mind): Intent | null {
       at += near.size;
       continue;
     }
-    const advice = longest(tokens, at, TASTE);
-    const read = readMeaning(tokens, at, mind);
+    const advice = links.taste.size(tokens, at);
+    const filler = links.filler.size(tokens, at);
+    const found = readMeaning(tokens, at, mind);
+    const read = found && filler > found.size ? null : found;
     if (advice && advice >= (read?.size ?? 0)) {
       if (!taste) push({ id: "taste", kind: "taste", label: t.common.understood.taste, test: () => true }, at, at + advice, false);
       taste = true;
@@ -269,38 +324,40 @@ export function understand(query: string, mind: Mind): Intent | null {
       continue;
     }
     if (read) {
-      push(read.meaning, at, at + read.size, false);
-      at += read.size;
+      const denied = deniedAfter(tokens, at + read.size, mind);
+      push(read.meaning, at, at + read.size + denied, denied > 0);
+      at += read.size + denied;
       continue;
     }
-    const not = longest(tokens, at, NOT);
+    const not = links.not.size(tokens, at);
     if (not) {
-      const skip = FILLER.has(tokens[at + not]?.stem ?? "") && !readMeaning(tokens, at + not, mind) ? 1 : 0;
-      const denied = readMeaning(tokens, at + not + skip, mind);
+      const start = skipFiller(tokens, at + not, mind);
+      const denied = readMeaning(tokens, start, mind);
       if (denied) {
-        const size = not + skip + denied.size;
+        const end = start + denied.size;
+        const size = end + deniedAfter(tokens, end, mind) - at;
         push(denied.meaning, at, at + size, true);
         at += size;
         continue;
       }
     }
-    if (OR.has(tokens[at].stem) && parts.length && !rest.length) {
-      joined = at + 1 < tokens.length;
-      at++;
+    const or = links.or.size(tokens, at);
+    if (or && parts.length && rest.every((x) => x.filler)) {
+      joined = at + or < tokens.length;
+      at += or;
       continue;
     }
-    const fuzzy = FILLER.has(tokens[at].stem) ? null : readFuzzy(tokens[at], mind.lexicon);
+    const fuzzy = filler ? null : readFuzzy(tokens[at], mind.lexicon);
     if (fuzzy) {
       push(fuzzy.meaning, at, at + 1, false);
       at++;
       continue;
     }
-    rest.push(tokens[at]);
-    at++;
+    for (const token of tokens.slice(at, at + Math.max(filler, 1))) rest.push({ ...token, filler: filler > 0 });
+    at += Math.max(filler, 1);
   }
   if (!parts.length) return null;
-  const words = rest.filter((x) => !FILLER.has(x.stem) && /[\p{L}\p{N}]/u.test(x.word));
-  const text = words.map((x) => query.slice(x.from, x.to)).join(" ");
+  const text = restText(query, rest);
   if (text && !like && !taste && parts.every((p) => p.weak)) {
     const wanted = prepareQuery(text);
     if (!mind.games.some((g) => searchRank(g, wanted) === RANK_META)) return null;
@@ -383,10 +440,13 @@ function sorted(games: Game[], value: (g: Game) => number): Game[] {
 }
 
 export function withoutPart(query: string, part: Part): string {
-  return `${query.slice(0, part.from)} ${query.slice(part.to)}`
-    .replace(/\s+/g, " ")
-    .trim()
-    .replace(/^(?:et|ou|and|or|mais|but)\s+|\s+(?:et|ou|and|or|mais|but)$/gi, "");
+  const left = `${query.slice(0, part.from)} ${query.slice(part.to)}`.replace(/\s+/g, " ").trim();
+  const tokens = tokenize(left);
+  const { and, or } = linkWords();
+  const joins = (at: number) => Math.max(and.size(tokens, at), or.size(tokens, at));
+  const first = joins(0);
+  const last = tokens.findIndex((_, at) => at >= first && joins(at) === tokens.length - at);
+  return left.slice(tokens[first]?.from ?? 0, last < 0 ? undefined : tokens[last].from).trim();
 }
 
 const SINGLE: readonly (keyof SmartRules)[] = ["played", "storyMin", "storyMax", "scoreMin"];
@@ -424,8 +484,8 @@ export interface Offer {
 
 function offers(mind: Mind): string[] {
   const text = t.common.searchPhrase;
-  const genres = [...mind.lexicon.values()].filter((m) => m.kind === "genre").map((m) => genreLabel(m.rules!.genres![0]));
-  const tags = [...mind.lexicon.values()].filter((m) => m.kind === "tag" || m.kind === "platform").map((m) => m.label);
+  const genres = [...mind.lexicon.values].filter((m) => m.kind === "genre").map((m) => genreLabel(m.rules!.genres![0]));
+  const tags = [...mind.lexicon.values].filter((m) => m.kind === "tag" || m.kind === "platform").map((m) => m.label);
   return [...new Set([...PHRASE_IDS.map((id) => text[id]), ...genres, ...tags])];
 }
 
@@ -433,15 +493,14 @@ const adding = (query: string, phrase: string) => `${query.trim()} ${phrase.char
 const lowered = (phrase: string) => (/^\p{Lu}\p{Ll}/u.test(phrase) ? phrase.charAt(0).toLocaleLowerCase() + phrase.slice(1) : phrase);
 
 export function completions(query: string, games: Game[], limit: number, mind: Mind = mindOf(games)): Offer[] {
-  const last = tokenize(query).slice(-1)[0];
+  const last = wordsIn(query).slice(-1)[0];
   if (!last || last.to !== query.length || last.word.length < 3) return [];
   const before = query.slice(0, last.from).trim();
-  const known = longest([last], 0, mind.lexicon) > 0;
-  if (known) return [];
+  if (mind.lexicon.whole(query.slice(last.from))) return [];
   const found: Offer[] = [];
   for (const phrase of offers(mind)) {
     if (found.length === limit) break;
-    if (!tokenize(phrase).some((x) => x.word.length > last.word.length && x.word.startsWith(last.word))) continue;
+    if (!wordsIn(phrase).some((x) => x.word.length > last.word.length && x.word.startsWith(last.word))) continue;
     const next = before ? adding(before, phrase) : lowered(phrase);
     const count = countOf(next, games, mind);
     if (count > 0) found.push({ text: phrase, query: next, count });
@@ -467,7 +526,7 @@ export function refinements(query: string, found: Found, limit: number, mind: Mi
   for (const id of REFINE) {
     if (list.length === limit) break;
     const phrase = t.common.searchPhrase[id];
-    const meaning = mind.lexicon.get(phraseKey(phrase));
+    const meaning = mind.lexicon.whole(phrase);
     if (!meaning || used.has(meaning.kind)) continue;
     const count = games.filter((g) => meaning.test(g, mind.now)).length;
     if (count === 0 || count > games.length * 0.8) continue;
@@ -485,7 +544,7 @@ export interface Ideas {
 export function searchIdeas(games: Game[], limit: number, mind: Mind = mindOf(games)): Ideas {
   const text = t.common.searchPhrase;
   const loved = mind.taste.loved.find((g) => g.details && closestTo(g, mind.games, mind.taste).size > 0);
-  const genre = [...mind.lexicon.values()]
+  const genre = [...mind.lexicon.values]
     .filter((m) => m.kind === "genre")
     .sort((a, b) => (mind.taste.weights.get(b.id) ?? 0) - (mind.taste.weights.get(a.id) ?? 0))[0];
   const join = (...parts: string[]) => parts.map((p, i) => (i ? lowered(p) : p)).join(", ");
