@@ -2,7 +2,9 @@ export default {
   not: "nem, kivéve, ne legyen, ne, kizárva",
   notAfter: "nélkül, nélküli, kivételével, kizárva, kivéve, helyett, nem kell, ne legyen",
   or: "vagy",
-  and: "és, de, s, meg",
+  and: "és, s, meg, valamint",
+  but: "de, viszont, hanem",
+  nor: "sem, se",
   filler:
     "játék*, játszani, játszható, egy, a, az, ami, amit, amik, amiket, amely, amelyek, ez, ezt, legyen, valami, valamit, nekem, én, szeretnék, akarok, keresek, keress, mutass, mutasd, kérek, jó, ma, este, este is, van, hosszúságú, hossza, idő, alatt végigvihető, végigvihető, teljesíthető, megjelent, megjelenésű, kiadott, évi, év, évben, es, os, as, ek, ok, ak, k, et, ot, t, kat, ben, ban, minden, összes, típusú, műfajú, féle, és, de, is, csak, kérlek",
   max: "legfeljebb, maximum, max, kevesebb mint, rövidebb mint, legföljebb, nem több mint, kisebb mint",

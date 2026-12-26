@@ -1,8 +1,10 @@
 export default {
-  not: "şunlar hariç, hariç olsun, istemiyorum",
+  not: "şunlar hariç, hariç olsun",
   notAfter: "hariç, haricinde, dışında, dışındaki, olmayan, olmasın, değil, istemiyorum, içermeyen, hariç tut",
   or: "veya, ya da, yahut",
-  and: "ve, ama, ile",
+  and: "ve, ile, ayrıca",
+  but: "ama, fakat, ancak",
+  nor: "ne de, ne",
   filler:
     "oyun*, bir, bu, şu, o, ben, bana, benim, istiyorum, isterim, oynamak, oynanacak, göster, bul, ara, arıyorum, için, olan, olanlar, olsun, tüm, bütün, her, hepsi, güzel, iyi, akşam, bugün, süren, sürsün, biten, bitsin, bitirilebilen, bitirilebilir, uzunluğunda, uzunlukta, süreli, çıkan, çıkmış, çıkanlar, yapımı, yılı, tür, türü, türünde, tarz, içinde, da, de, ki, ve, ama, ile, lütfen, ler, lar, leri, ları",
   max: "en fazla, en çok, maksimum, maks, azami, max",

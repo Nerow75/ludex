@@ -2,7 +2,9 @@ export default {
   not: "trừ, ngoại trừ, không, không phải, không có, không phải là, ngoài, loại trừ, loại bỏ, chừa, đừng",
   notAfter: "thì không, bị loại, ngoại lệ",
   or: "hoặc, hay là",
-  and: "và, nhưng",
+  and: "và, cùng, cũng như",
+  but: "nhưng, nhưng mà",
+  nor: "cũng không, và cũng không",
   filler:
     "game, trò, trò chơi, chơi, tôi, mình, em, muốn, cần, tìm, tìm kiếm, cho, hiện, xem, một, các, những, mấy, có, là, mà, thể, có thể, được, bị, thể loại, loại, kiểu, hay, tốt, vui, tối nay, hôm nay, này, đó, của, ra mắt, phát hành, ra, vào, trong, năm, xong, hoàn thành trong, chơi xong, thời lượng, dài khoảng, mất, tất cả, mọi, và, nhưng, nào, thì, với, nhé, giúp",
   max: "dưới, ít hơn, tối đa, không quá, ngắn hơn, nhiều nhất, trong vòng, chưa đến, chưa tới, đến, nhỏ hơn",

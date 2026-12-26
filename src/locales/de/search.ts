@@ -2,7 +2,9 @@ export default {
   not: "nicht, kein, keine, keinen, keiner, ohne, außer, ausgenommen, abgesehen von, bis auf",
   notAfter: "ausgenommen, ausgeschlossen",
   or: "oder",
-  and: "und, aber, sowie",
+  and: "und, sowie, und auch",
+  but: "aber, sondern, dafür",
+  nor: "noch, und auch keine, und keine",
   filler:
     "spiel*, ein, eine, einen, einem, einer, der, die, das, den, dem, des, ich, mir, mich, mein*, will, möchte, zu, zum, zur, für, mit, von, im, in, auf, am, und, aber, alle, alles, etwas, was, welche, zeig, zeige, such*, find*, gut, gute, gutes, guten, heute, abend, ist, sind, war, habe, hat, haben, die ich, dauer*, durchspielbar, schaffbar, erschienen, veröffentlicht, aus, jahr, bitte, noch, nur, mal, art, genre*, länge",
   max: "weniger als, unter, höchstens, maximal, max, bis, bis zu, kürzer als, nicht mehr als, nicht länger als, kleiner als, in unter",

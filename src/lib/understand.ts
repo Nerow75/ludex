@@ -22,6 +22,7 @@ export interface Part extends Meaning {
   to: number;
   not: boolean;
   group: number;
+  glue?: string;
 }
 
 export interface Intent {
@@ -241,7 +242,10 @@ function deniedAfter(tokens: readonly Token[], from: number, mind: Mind): number
   let at = from;
   for (let i = 0; i <= FILLERS; i++) {
     const not = mind.links.notAfter.size(tokens, at);
-    if (not > mind.lexicon.size(tokens, at)) return at + not - from;
+    if (not > mind.lexicon.size(tokens, at)) {
+      const next = mind.links.not.size(tokens, at) === not ? skipFiller(tokens, at + not, mind) : tokens.length;
+      return readMeaning(tokens, next, mind) ? 0 : at + not - from;
+    }
     if (readMeaning(tokens, at, mind)) return 0;
     at += mind.links.filler.size(tokens, at);
   }
@@ -287,16 +291,135 @@ function restText(query: string, rest: readonly Rest[]): string {
     .join(" ");
 }
 
+interface Mark {
+  start: number;
+  end: number;
+  denied: "before" | "after" | "both" | null;
+}
+
+type Joint = "nor" | "and" | "comma" | null;
+
+function jointBetween(query: string, tokens: readonly Token[], from: number, to: number, { links }: Mind): Joint {
+  let joint: Joint = null;
+  let known = true;
+  for (let at = from; at < to; ) {
+    const nor = links.nor.size(tokens, at);
+    const and = Math.max(links.and.size(tokens, at), links.or.size(tokens, at));
+    const but = links.but.size(tokens, at);
+    const size = Math.max(nor, and, but, links.filler.size(tokens, at));
+    if (!size || at + size > to) {
+      joint = null;
+      known = false;
+      at++;
+      continue;
+    }
+    if (nor === size) joint = "nor";
+    else if (and === size) joint ??= "and";
+    else if (but === size) return null;
+    at += size;
+  }
+  if (joint || !known) return joint;
+  return /[,;，、；]/.test(query.slice(tokens[from - 1].to, tokens[to].from)) ? "comma" : null;
+}
+
+const FAMILY: Partial<Record<Part["kind"], string>> = { genre: "what", tag: "what", platform: "what", status: "state", played: "state" };
+const familyOf = (part: Part) => FAMILY[part.kind] ?? part.kind;
+
+/** « sauf les FPS et l'horreur » : l'exclusion vaut pour toute l'énumération, pas pour son premier mot seulement. */
+function spreadDenial(query: string, tokens: readonly Token[], parts: Part[], marks: readonly Mark[], opened: readonly number[], closed: readonly number[], mind: Mind): void {
+  const joints = marks.map((m, i) => (i ? jointBetween(query, tokens, marks[i - 1].end, m.start, mind) : null));
+  let group = Math.max(...parts.map((p) => p.group));
+  const alike = (i: number) => familyOf(parts[i]) === familyOf(parts[i - 1]);
+  const listed = (i: number) => parts[i].kind !== "like" && parts[i].kind !== "taste" && (joints[i] === "nor" || (joints[i] !== null && alike(i)));
+  const deny = (i: number) => {
+    parts[i].not = true;
+    parts[i].label = t.common.understood.not(parts[i].label);
+    parts[i].group = ++group;
+  };
+  const span = (i: number, from: number, to: number) => {
+    parts[i].from = from;
+    parts[i].to = to;
+  };
+  const ownStart = (i: number) => tokens[marks[i].start].from;
+  const ownEnd = (i: number) => tokens[marks[i].end - 1].to;
+  const endsList = (i: number): boolean => {
+    for (let k = i; k < parts.length && listed(k) && !parts[k].not; k++) if (joints[k] !== "comma") return true;
+    return false;
+  };
+
+  const carried = new Set<number>();
+  for (let i = 0; i < parts.length; i++) {
+    const open = opened.find((at) => at <= marks[i].start && (!i || at > marks[i - 1].end - 1));
+    if (open !== undefined && !parts[i].not) {
+      const joint = jointBetween(query, tokens, open, marks[i].start, mind);
+      if (joint === "nor" || (joint === "and" && familyOf(parts[i]) === "what")) {
+        deny(i);
+        carried.add(i);
+      }
+      continue;
+    }
+    if (!i || !parts[i - 1].not || (marks[i - 1].denied !== "before" && !carried.has(i - 1))) continue;
+    if (parts[i].not) {
+      if (marks[i].denied === "after" && listed(i)) parts[i].group = ++group;
+      continue;
+    }
+    if (!endsList(i)) continue;
+    deny(i);
+    carried.add(i);
+    if (!carried.has(i - 1)) span(i - 1, ownStart(i - 1), ownStart(i));
+    span(i, ownEnd(i - 1), ownEnd(i));
+    if (joints[i] !== "comma" && joints[i - 1] === "comma" && carried.has(i - 1)) {
+      span(i, ownEnd(i - 2), ownEnd(i));
+      parts[i].glue = query.slice(ownEnd(i - 1), ownStart(i)) + query.slice(ownStart(i - 1), ownEnd(i - 1));
+    }
+  }
+
+  const back = (last: number, started: boolean) => {
+    for (let k = last; k > 0 && !parts[k - 1].not && listed(k) && joints[k] !== "comma"; k--) {
+      if (k === last && !started) {
+        parts[k].group = ++group;
+        span(k, ownEnd(k - 1), ownEnd(k));
+      }
+      deny(k - 1);
+      span(k - 1, ownStart(k - 1), ownStart(k));
+    }
+  };
+  for (let i = parts.length - 1; i >= 0; i--) {
+    if (marks[i].denied === "after") back(i, false);
+    if (parts[i].not || familyOf(parts[i]) !== "what") continue;
+    if (closed.some((at) => at >= marks[i].end && (i + 1 === parts.length || at < marks[i + 1].start) && beginsList(tokens, marks[i].end, at, mind))) {
+      deny(i);
+      back(i, true);
+    }
+  }
+}
+
+function beginsList(tokens: readonly Token[], from: number, to: number, { links }: Mind): boolean {
+  for (let at = from; at < to; ) {
+    const joint = Math.max(links.nor.size(tokens, at), links.and.size(tokens, at), links.or.size(tokens, at));
+    const filler = links.filler.size(tokens, at);
+    if (joint && joint >= filler) return at + joint < to;
+    if (!filler) return false;
+    at += filler;
+  }
+  return false;
+}
+
 export function understand(query: string, mind: Mind): Intent | null {
   const tokens = tokenize(query);
   const parts: Part[] = [];
+  const marks: Mark[] = [];
+  const opened: number[] = [];
+  const closed: number[] = [];
   const rest: Rest[] = [];
   const { links } = mind;
   let like: Game | null = null;
   let taste = false;
   let group = 0;
   let joined = false;
-  const push = (meaning: Meaning, from: number, to: number, not: boolean) => {
+  const push = (meaning: Meaning, from: number, to: number, denied: Mark["denied"] = null, start = from, end = to) => {
+    const not = denied !== null;
+    marks.push({ start, end, denied });
     if (!joined) group++;
     joined = false;
     parts.push({ ...meaning, label: not ? t.common.understood.not(meaning.label) : meaning.label, from: tokens[from].from, to: tokens[to - 1].to, not, group });
@@ -309,23 +432,23 @@ export function understand(query: string, mind: Mind): Intent | null {
       const source: Game = near.game;
       like = source;
       const close = closestTo(source, mind.games, mind.taste);
-      push({ id: "like", kind: "like", label: t.common.understood.like(source.title), test: (g) => close.has(g.id) }, at, at + near.size, false);
+      push({ id: "like", kind: "like", label: t.common.understood.like(source.title), test: (g) => close.has(g.id) }, at, at + near.size);
       at += near.size;
       continue;
     }
     const advice = links.taste.size(tokens, at);
-    const filler = links.filler.size(tokens, at);
+    const filler = Math.max(...[links.filler, links.and, links.but, links.nor].map((words) => words.size(tokens, at)));
     const found = readMeaning(tokens, at, mind);
     const read = found && filler > found.size ? null : found;
     if (advice && advice >= (read?.size ?? 0)) {
-      if (!taste) push({ id: "taste", kind: "taste", label: t.common.understood.taste, test: () => true }, at, at + advice, false);
+      if (!taste) push({ id: "taste", kind: "taste", label: t.common.understood.taste, test: () => true }, at, at + advice);
       taste = true;
       at += advice;
       continue;
     }
     if (read) {
       const denied = deniedAfter(tokens, at + read.size, mind);
-      push(read.meaning, at, at + read.size + denied, denied > 0);
+      push(read.meaning, at, at + read.size + denied, denied ? "after" : null, at, at + read.size);
       at += read.size + denied;
       continue;
     }
@@ -335,11 +458,12 @@ export function understand(query: string, mind: Mind): Intent | null {
       const denied = readMeaning(tokens, start, mind);
       if (denied) {
         const end = start + denied.size;
-        const size = end + deniedAfter(tokens, end, mind) - at;
-        push(denied.meaning, at, at + size, true);
-        at += size;
+        const after = deniedAfter(tokens, end, mind);
+        push(denied.meaning, at, end + after, after ? "both" : "before", start, end);
+        at = end + after;
         continue;
       }
+      opened.push(at + not);
     }
     const or = links.or.size(tokens, at);
     if (or && parts.length && rest.every((x) => x.filler)) {
@@ -349,14 +473,16 @@ export function understand(query: string, mind: Mind): Intent | null {
     }
     const fuzzy = filler ? null : readFuzzy(tokens[at], mind.lexicon);
     if (fuzzy) {
-      push(fuzzy.meaning, at, at + 1, false);
+      push(fuzzy.meaning, at, at + 1);
       at++;
       continue;
     }
+    if (links.notAfter.size(tokens, at)) closed.push(at);
     for (const token of tokens.slice(at, at + Math.max(filler, 1))) rest.push({ ...token, filler: filler > 0 });
     at += Math.max(filler, 1);
   }
   if (!parts.length) return null;
+  spreadDenial(query, tokens, parts, marks, opened, closed, mind);
   const text = restText(query, rest);
   if (text && !like && !taste && parts.every((p) => p.weak)) {
     const wanted = prepareQuery(text);
@@ -440,10 +566,10 @@ function sorted(games: Game[], value: (g: Game) => number): Game[] {
 }
 
 export function withoutPart(query: string, part: Part): string {
-  const left = `${query.slice(0, part.from)} ${query.slice(part.to)}`.replace(/\s+/g, " ").trim();
+  const left = `${query.slice(0, part.from)}${part.glue ?? ""} ${query.slice(part.to)}`.replace(/\s+/g, " ").trim();
   const tokens = tokenize(left);
-  const { and, or } = linkWords();
-  const joins = (at: number) => Math.max(and.size(tokens, at), or.size(tokens, at));
+  const { and, or, but, nor } = linkWords();
+  const joins = (at: number) => Math.max(...[and, or, but, nor].map((words) => words.size(tokens, at)));
   const first = joins(0);
   const last = tokens.findIndex((_, at) => at >= first && joins(at) === tokens.length - at);
   return left.slice(tokens[first]?.from ?? 0, last < 0 ? undefined : tokens[last].from).trim();

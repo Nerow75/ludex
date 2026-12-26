@@ -2,7 +2,9 @@ export default {
   not: "niet, geen, zonder, behalve, uitgezonderd, op na, buiten",
   notAfter: "uitgezonderd, uitgesloten",
   or: "of",
-  and: "en, maar",
+  and: "en, alsook, evenals",
+  but: "maar",
+  nor: "noch, en ook geen",
   filler:
     "spel, spellen, spelletje, spelletjes, game, games, een, de, het, dat, die, deze, dit, van, voor, met, in, op, te, om, uit, ik, mij, me, mijn, wil, zou, graag, zoek, zoeken, vind, vinden, toon, laat, zien, spelen, iets, wat, welke, goed, goede, leuk, leuke, vanavond, vandaag, is, zijn, heb, heeft, duurt, duren, duur, uitspelen, uit te spelen, uitgebracht, verschenen, jaar, alle, alles, soort, genre, en, maar, nog, kan, aub",
   max: "minder dan, onder, onder de, hooguit, hoogstens, maximaal, max, tot, niet meer dan, korter dan, binnen, kleiner dan, ten hoogste",

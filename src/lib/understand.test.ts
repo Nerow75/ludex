@@ -73,6 +73,23 @@ describe("comprendre une phrase", () => {
     expect(compris("sauf les jeux de course")).toEqual(["Sauf Course"]);
     expect(compris("multijoueur exclu")).toEqual(["Sauf Multijoueur"]);
   });
+  it("une exclusion vaut pour toute l'énumération", () => {
+    expect(compris("sauf la course et la simulation")).toEqual(["Sauf Course", "Sauf Simulation"]);
+    expect(compris("sans course ni simulation")).toEqual(["Sauf Course", "Sauf Simulation"]);
+    expect(compris("sauf course, simulation et aventure")).toEqual(["Sauf Course", "Sauf Simulation", "Sauf Aventure"]);
+    expect(trouve("sauf course ou aventure")).toEqual(["Dead Cells", "Hades", "Stardew Valley", "The Witcher 3: Wild Hunt"]);
+    expect(compris("sauf terminés et jamais lancés")).toEqual(["Sauf Terminé", "Sauf Jamais lancé"]);
+  });
+  it("elle s'arrête à une virgule seule, à « mais » et à un critère d'une autre sorte", () => {
+    expect(compris("sans course, rpg")).toEqual(["Sauf Course", "RPG"]);
+    expect(compris("sans course mais rpg")).toEqual(["Sauf Course", "RPG"]);
+    expect(compris("sans course et court")).toEqual(["Sauf Course", "10 h au plus"]);
+    expect(compris("rpg et sans course")).toEqual(["RPG", "Sauf Course"]);
+  });
+  it("un genre exclu que personne n'a dans sa bibliothèque ne retourne pas la phrase", () => {
+    expect(compris("sauf les fps et la course")).toEqual(["Sauf Course"]);
+    expect(compris("sauf la course et les fps")).toEqual(["Sauf Course"]);
+  });
   it("« ou » élargit, le reste restreint", () => {
     expect(trouve("course ou simulation")).toEqual(["Forza Horizon 5", "Stardew Valley"]);
     expect(trouve("une course ou une simulation")).toEqual(["Forza Horizon 5", "Stardew Valley"]);
@@ -142,6 +159,21 @@ describe("aides à la saisie", () => {
     const parts = understand(q, mindOf(jeux))!.parts;
     expect(withoutPart(q, parts[1])).toBe("rpg et jamais lancé");
     expect(withoutPart(q, parts[2])).toBe("rpg court");
+  });
+  it("retirer un critère d'une énumération exclue garde les autres exclus", () => {
+    const q = "sauf la course, la simulation et l'aventure";
+    const parts = understand(q, mindOf(jeux))!.parts;
+    const apres = parts.map((p) => compris(withoutPart(q, p)));
+    expect(apres).toEqual([["Sauf Simulation", "Sauf Aventure"], ["Sauf Course", "Sauf Aventure"], ["Sauf Course", "Sauf Simulation"]]);
+  });
+  it("de même quand le mot d'exclusion vient après", async () => {
+    await loadLang("ja");
+    setLang("ja");
+    const q = "RPGとレース以外";
+    const parts = understand(q, mindOf(jeux))!.parts;
+    expect(parts.map((p) => p.not)).toEqual([true, true]);
+    expect(parts.map((p) => understand(withoutPart(q, p), mindOf(jeux))!.parts.map((x) => [x.id, x.not]))).toEqual([[["genre:Course", true]], [["genre:RPG", true]]]);
+    expect(understand("レースとFPS以外", mindOf(jeux))!.parts.map((x) => [x.id, x.not])).toEqual([["genre:Course", true]]);
   });
   it("retire aussi le mot de liaison de la langue affichée", async () => {
     await loadLang("de");

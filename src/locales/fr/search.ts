@@ -7,7 +7,9 @@ export default {
   not: "pas, pas de, pas du, sans, sauf, hors, non, excepté, hormis",
   notAfter: "exclu, exclue",
   or: "ou",
-  and: "et, mais",
+  and: "et, ainsi que",
+  but: "mais, mais pas",
+  nor: "ni",
   filler:
     "un, une, des, le, la, les, l, de, du, d, jeu, me, moi, je, j, ai, qui, que, quoi, pour, avec, et, mon, ma, mes, quelque, chose, ce, cet, cette, soir, plutôt, vraiment, bien, bon, bonne, sympa, truc, type, genre, en, jouer, jouable, faire, envie, veux, voudrais, trouve, trouver, cherche, chercher, montre, donne, stp, svp, dans, sur, on, tout, tous, toute, est, sont, mais, devant, finir, fini, se, finit, peux, sorti, année, entre, qu, m",
   max: "moins de, max, maximum, au plus, jusqu'à, en moins de, <",
