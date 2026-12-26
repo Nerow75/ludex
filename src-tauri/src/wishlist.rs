@@ -655,15 +655,20 @@ impl State {
     }
 
     pub fn settle(&self) {
-        let (Ok(mut cache), Ok(mut picks), Ok(mut pending)) = (lock(&self.cache), lock(&self.picks), lock(&self.pending)) else { return };
-        if !cache.settle(country::current()) {
-            return;
+        if let Ok(mut cache) = lock(&self.cache) {
+            if !cache.settle(country::current()) {
+                return;
+            }
+            if let Err(e) = cache.save() {
+                log::warn!("Cache de la liste de souhaits non enregistré : {e}");
+            }
         }
-        picks.hits.clear();
-        picks.offers.clear();
-        pending.clear();
-        if let Err(e) = cache.save() {
-            log::warn!("Cache de la liste de souhaits non enregistré : {e}");
+        if let Ok(mut picks) = lock(&self.picks) {
+            picks.hits.clear();
+            picks.offers.clear();
+        }
+        if let Ok(mut pending) = lock(&self.pending) {
+            pending.clear();
         }
     }
 
@@ -833,7 +838,9 @@ pub fn resolve(app: AppHandle) {
     }
     std::thread::spawn(move || {
         let Some(state) = app.try_state::<AppState>() else { return };
-        while !sweep(&app, &state) {}
+        while !sweep(&app, &state) {
+            std::thread::sleep(BATCH_GAP);
+        }
         state.wishlist.busy.store(false, Ordering::SeqCst);
     });
 }
