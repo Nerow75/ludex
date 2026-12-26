@@ -44,15 +44,17 @@ Toutes les requêtes partent directement de ton PC vers le service, en HTTPS, sa
 
 ### Steam (sans compte)
 
+**Pays des prix** : le pays choisi dans Paramètres > Comptes et Discord, sinon celui de la région de Windows, lu sur ton PC (code de deux lettres, par exemple `FR`). Il accompagne les demandes de prix et de jeux offerts à Steam, Epic Games et GG.deals. Les autres demandes gardent le pays `FR`.
+
 | Hôte et adresse | Quand | Envoyé |
 | --- | --- | --- |
 | `store.steampowered.com/api/storesearch` | Après un scan, pour chaque jeu hors Steam sans jaquette | Titre du jeu, langue, pays `FR` |
 | `store.steampowered.com/api/storesearch` | À l'ouverture de « Pas installés », pour chaque jeu Ubisoft ou Amazon Games possédé dont l'image n'est pas connue (80 au plus à la fois, chaque titre gardé) | Titre du jeu, langue, pays `FR` |
-| `api.steampowered.com/IStoreQueryService/SearchSuggestions` | À l'ouverture de la fenêtre « Images » d'un jeu et à chaque recherche dedans, pour proposer des images (tous les jeux, ceux d'émulateur et ceux ajoutés à la main compris) | Titre du jeu ou texte tapé (100 caractères au plus), langue, pays `FR` |
-| `api.steampowered.com/IStoreQueryService/SearchSuggestions` | Quand tu cherches un jeu dans la liste de souhaits | Le texte tapé (une ligne, 100 caractères au plus), langue, pays `FR` |
+| `api.steampowered.com/IStoreQueryService/SearchSuggestions` | À l'ouverture de la fenêtre « Images » d'un jeu et à chaque recherche dedans, pour proposer des images (tous les jeux, ceux d'émulateur et ceux ajoutés à la main compris) | Titre du jeu ou texte tapé (100 caractères au plus), langue, pays des prix |
+| `api.steampowered.com/IStoreQueryService/SearchSuggestions` | Quand tu cherches un jeu dans la liste de souhaits | Le texte tapé (une ligne, 100 caractères au plus), langue, pays des prix |
 | `store.steampowered.com/api/appdetails` | À l'ouverture de l'onglet Aperçu d'un jeu (configuration requise, gardée 30 jours) | Numéro Steam du jeu (appid), langue |
-| `api.steampowered.com/IStoreBrowseService/GetItems` | Prix de la liste de souhaits : une fois par jour, et peu après la fin d'une promo connue ; jamais si tu coupes « Suivre les prix de mes souhaits » | Numéros Steam des jeux de la liste, langue, pays `FR` |
-| `api.steampowered.com/IStoreQueryService/Query` | Page « Découvrir », seulement après ton accord sur la page ou dans les Paramètres : à son ouverture, une fois par jour au plus, six questions au plus. Coupé, les idées gardées sont effacées de ton PC | Les numéros des genres Steam des jeux que tu aimes (par exemple « Roguelite », affichés avant ton accord), langue, pays `FR`. Jamais tes jeux, ton temps de jeu ni ton compte |
+| `api.steampowered.com/IStoreBrowseService/GetItems` | Prix de la liste de souhaits : une fois par jour, et peu après la fin d'une promo connue ; jamais si tu coupes « Suivre les prix de mes souhaits » | Numéros Steam des jeux de la liste, langue, pays des prix |
+| `api.steampowered.com/IStoreQueryService/Query` | Page « Découvrir », seulement après ton accord sur la page ou dans les Paramètres : à son ouverture, une fois par jour au plus, six questions au plus. Coupé, les idées gardées sont effacées de ton PC | Les numéros des genres Steam des jeux que tu aimes (par exemple « Roguelite », affichés avant ton accord), langue, pays des prix. Jamais tes jeux, ton temps de jeu ni ton compte |
 | `api.steampowered.com/IStoreBrowseService/GetItems` | Après un scan (fiches des jeux, chemins des images), gardé 30 jours ; dans la fenêtre « Images » d'un jeu, pour les jeux trouvés | Numéros Steam des jeux, langue, pays `FR` |
 | `api.steampowered.com/IStoreService/GetTagList` | Tous les 30 jours au plus | Langue |
 | `api.steampowered.com/ISteamNews/GetNewsForApp` | À l'ouverture d'une fiche (si les annonces ont plus de 6 h), et une fois par jour pour les jeux « En cours » | Numéro Steam du jeu |
@@ -70,13 +72,13 @@ Toutes les requêtes partent directement de ton PC vers le service, en HTTPS, sa
 
 | Hôte | Quand | Envoyé |
 | --- | --- | --- |
-| `store-site-backend-static.ak.epicgames.com/freeGamesPromotions` | À l'ouverture de la section « Souhaits », et en fond (toutes les 6 h au plus, peu après le début ou la fin d'une offre) si la notification « Jeux gratuits sur Epic » est activée | Langue de Ludex (`fr` ou `en-US`) et pays `FR` ; rien d'autre |
+| `store-site-backend-static.ak.epicgames.com/freeGamesPromotions` | À l'ouverture de la section « Souhaits », et en fond (toutes les 6 h au plus, peu après le début ou la fin d'une offre) si la notification « Jeux gratuits sur Epic » est activée | Langue de Ludex (`fr` ou `en-US`) et pays des prix ; rien d'autre |
 
 ### Jeux offerts par les autres boutiques (sans compte)
 
 | Hôte | Quand | Envoyé |
 | --- | --- | --- |
-| `api.steampowered.com/IStoreQueryService/Query` | Aux mêmes moments que les jeux gratuits d'Epic (toutes les 6 h au plus) | Rien sur toi : la question « quels jeux payants sont offerts en ce moment », langue, pays `FR` |
+| `api.steampowered.com/IStoreQueryService/Query` | Aux mêmes moments que les jeux gratuits d'Epic (toutes les 6 h au plus) | Rien sur toi : la question « quels jeux payants sont offerts en ce moment », langue, pays des prix |
 | `www.gamerpower.com/api/giveaways` | Aux mêmes moments | Rien : adresse fixe, la même pour tout le monde |
 
 [GamerPower](https://www.gamerpower.com) est un site indépendant qui tient la liste des jeux offerts (GOG, Ubisoft, EA, Battle.net, itch.io, jeux sans DRM). Sa page s'ouvre dans ton navigateur seulement si tu cliques sur « Voir l'offre » ou sur son nom ; il peut y toucher une commission sur ses propres liens, Ludex n'en ajoute aucun et ne touche rien. « Montrer les jeux offerts » (Paramètres, Comptes et Discord) coupe toutes ces lectures, celle d'Epic comprise.
@@ -141,7 +143,7 @@ Seulement si tu colles ta clé GG.deals personnelle dans Paramètres > Comptes e
 
 | Hôte | Quand | Envoyé |
 | --- | --- | --- |
-| `api.gg.deals/v1/prices/by-steam-app-id` | À l'enregistrement de la clé, puis une fois par jour au plus et par jeu suivi ou trouvé par une recherche, tant que le suivi des prix est actif | Ta clé, les numéros Steam de ces jeux, région `fr` |
+| `api.gg.deals/v1/prices/by-steam-app-id` | À l'enregistrement de la clé, puis une fois par jour au plus et par jeu suivi ou trouvé par une recherche, tant que le suivi des prix est actif | Ta clé, les numéros Steam de ces jeux, région du pays des prix (aucune demande si GG.deals ne le couvre pas) |
 
 « Obtenir une clé » ouvre `gg.deals/api` dans ton navigateur ; un clic sur un prix comparé, ou sur « Comparer les prix » (proposé même sans clé), ouvre la page du jeu sur `gg.deals`. Ce site peut toucher une commission sur ses propres liens vers les boutiques ; Ludex n'en ajoute aucun et ne touche rien.
 

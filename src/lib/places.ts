@@ -35,6 +35,7 @@ function settingsPlaces(): Place[] {
     spot("hidden", "library", s.library.hidden),
     spot("discord", "accounts", s.discord.title),
     spot("stores", "accounts", s.stores.title),
+    spot("country", "accounts", s.stores.country),
     spot("accounts", "accounts", s.accounts.title),
     spot("notifications", "notifications", s.notifications.title),
     spot("copies", "data", s.saves.auto),

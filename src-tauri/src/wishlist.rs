@@ -6,7 +6,7 @@
 //! - Ajout : le front envoie un texte de recherche borné, Ludex interroge l'API Web de Steam
 //!   (`IStoreQueryService/SearchSuggestions`, sans clé) et garde les résultats ; le front renvoie ensuite
 //!   un appid choisi parmi eux (jamais un titre ni une adresse).
-//! - Prix : `IStoreBrowseService/GetItems` de la même API, par lots, pays France : prix en centimes,
+//! - Prix : `IStoreBrowseService/GetItems` de la même API, par lots, dans le pays de `country.rs` : prix en centimes,
 //!   remise, fin de la promo, jeu offert à garder (`is_free_to_keep`, prix nul). Sans offre d'achat :
 //!   gratuit ou pas encore en vente ; `success` différent de 1 ou jeu invisible : retiré.
 //! - Cache `wishlist-cache.json` (dossier de données) : dernier prix, plus bas vu, promo déjà
@@ -18,6 +18,7 @@
 //! Images : CDN de Steam, adresse reconstruite depuis l'appid et le nom de fichier vérifié que
 //! donne l'API ; aucune adresse venue du réseau n'est gardée.
 
+use crate::country::{self, Country};
 use crate::library::Game;
 use crate::{AppState, diagnostic, lock};
 use std::sync::Mutex;
@@ -49,7 +50,6 @@ pub const BATCH_GAP: Duration = Duration::from_millis(1500);
 /// Prix relus au plus une fois par jour.
 const SWEEP_EVERY: u64 = 24 * 3600;
 const AFTER_SALE: u64 = 30 * 60;
-const CURRENCY: &str = "EUR";
 const WANTED_TYPES: [u64; 4] = [0, 2, 4, 6];
 /// Jeux retirés gardés en mémoire pour « Annuler ».
 const KEEP_REMOVED: usize = 20;
@@ -103,14 +103,14 @@ impl Price {
         Some(Price { currency: currency.to_string(), initial, now, discount, until: None })
     }
 
-    pub(crate) fn read(item: &serde_json::Value) -> Option<Price> {
+    pub(crate) fn read(item: &serde_json::Value, currency: &str) -> Option<Price> {
         let option = item.get("best_purchase_option")?;
         let cents = |key: &str| {
             let value = option.get(key)?;
             value.as_u64().or_else(|| value.as_str()?.parse().ok())
         };
         let now = cents("final_price_in_cents")?;
-        let price = Price::checked(CURRENCY, cents("original_price_in_cents").unwrap_or(now), now, Some(cents("discount_pct").unwrap_or(0)))?;
+        let price = Price::checked(currency, cents("original_price_in_cents").unwrap_or(now), now, Some(cents("discount_pct").unwrap_or(0)))?;
         let sale_end = option.pointer("/active_discounts/0/discount_end_date").and_then(|d| d.as_u64());
         let until = cents("free_to_keep_ends").or(sale_end).filter(|&d| d > 0 && price.on_sale());
         Some(Price { until, ..price })
@@ -212,8 +212,8 @@ fn unreadable() -> String {
     tr!("Réponse illisible de la boutique Steam.", "Unreadable response from the Steam store.")
 }
 
-fn context() -> serde_json::Value {
-    serde_json::json!({ "language": crate::i18n::steam_language(), "country_code": "FR", "steam_realm": 1 })
+fn context(country: Country) -> serde_json::Value {
+    serde_json::json!({ "language": crate::i18n::steam_language(), "country_code": country.code, "steam_realm": 1 })
 }
 
 fn response(body: &str) -> Result<serde_json::Value, String> {
@@ -233,7 +233,7 @@ fn shown(item: &serde_json::Value) -> bool {
 }
 
 /// Résultats de la recherche : jeux et contenus additionnels, titre nettoyé, prix vérifié.
-pub fn parse_search(body: &str) -> Result<Vec<Hit>, String> {
+pub fn parse_search(body: &str, currency: &str) -> Result<Vec<Hit>, String> {
     let response = response(body)?;
     let mut hits: Vec<Hit> = Vec::new();
     for (appid, item) in items(&response) {
@@ -241,7 +241,7 @@ pub fn parse_search(body: &str) -> Result<Vec<Hit>, String> {
             continue;
         }
         let Some(title) = item.get("name").and_then(|n| n.as_str()).and_then(clean_title) else { continue };
-        hits.push(Hit { appid, title, price: Price::read(item), image: crate::art::asset(item, "header") });
+        hits.push(Hit { appid, title, price: Price::read(item, currency), image: crate::art::asset(item, "header") });
         if hits.len() >= MAX_RESULTS {
             break;
         }
@@ -261,15 +261,16 @@ fn get(request: ureq::Request) -> Result<String, String> {
 
 /// Cherche un titre dans la boutique Steam (aucun compte).
 pub fn search(agent: &ureq::Agent, query: &str) -> Result<Vec<Hit>, String> {
+    let country = country::current();
     let input = serde_json::json!({
         "query_name": "",
         "search_term": query,
         "max_results": MAX_RESULTS * 2,
         "use_spellcheck": true,
-        "context": context(),
+        "context": context(country),
         "data_request": { "include_basic_info": false, "include_assets": true },
     });
-    parse_search(&get(agent.get(SEARCH).query("input_json", &input.to_string()))?)
+    parse_search(&get(agent.get(SEARCH).query("input_json", &input.to_string()))?, country.currency)
 }
 
 // ------------------------------------------------------------------------------------------------
@@ -283,13 +284,13 @@ pub enum Offer {
     Price { price: Price },
     /// Gratuit, ou pas encore en vente (aucun prix).
     NoPrice,
-    /// Retiré de la vente, ou pas vendu en France.
+    /// Retiré de la vente, ou pas vendu dans le pays choisi.
     Unavailable,
 }
 
 /// Réponse de `GetItems` pour un lot : seuls les appids demandés sont gardés. Un appid absent de la
 /// réponse, ou au prix incohérent, n'y est pas (rien de connu).
-pub fn parse_prices(body: &str, asked: &[u32]) -> Result<BTreeMap<u32, Offer>, String> {
+pub fn parse_prices(body: &str, asked: &[u32], currency: &str) -> Result<BTreeMap<u32, Offer>, String> {
     let response = response(body)?;
     let mut out = BTreeMap::new();
     for (appid, item) in items(&response).filter(|(appid, _)| asked.contains(appid)) {
@@ -298,7 +299,7 @@ pub fn parse_prices(body: &str, asked: &[u32]) -> Result<BTreeMap<u32, Offer>, S
         } else if item.get("best_purchase_option").is_none() {
             Offer::NoPrice
         } else {
-            let Some(price) = Price::read(item) else { continue };
+            let Some(price) = Price::read(item, currency) else { continue };
             Offer::Price { price }
         };
         out.insert(appid, offer);
@@ -309,11 +310,11 @@ pub fn parse_prices(body: &str, asked: &[u32]) -> Result<BTreeMap<u32, Offer>, S
 type Priced = (BTreeMap<u32, Offer>, BTreeMap<u32, String>);
 
 /// Prix d'un lot d'appids (`BATCH` au plus).
-pub fn fetch_prices(agent: &ureq::Agent, appids: &[u32]) -> Result<Priced, String> {
+pub fn fetch_prices(agent: &ureq::Agent, appids: &[u32], country: Country) -> Result<Priced, String> {
     let ids: Vec<serde_json::Value> = appids.iter().map(|id| serde_json::json!({ "appid": id })).collect();
-    let input = serde_json::json!({ "ids": ids, "context": context(), "data_request": { "include_basic_info": false, "include_assets": true } });
+    let input = serde_json::json!({ "ids": ids, "context": context(country), "data_request": { "include_basic_info": false, "include_assets": true } });
     let body = get(agent.get(ITEMS).query("input_json", &input.to_string()))?;
-    Ok((parse_prices(&body, appids)?, parse_images(&body, appids)?))
+    Ok((parse_prices(&body, appids, country.currency)?, parse_images(&body, appids)?))
 }
 
 fn parse_images(body: &str, asked: &[u32]) -> Result<BTreeMap<u32, String>, String> {
@@ -355,6 +356,10 @@ pub struct Sale {
 pub struct WishCache {
     #[serde(default)]
     version: u32,
+    #[serde(default = "country::before_choice")]
+    country: String,
+    #[serde(default)]
+    unsettled: bool,
     /// Dernière relecture complète des prix (secondes Unix).
     #[serde(default)]
     last_sweep: u64,
@@ -400,6 +405,21 @@ impl WishCache {
 
     pub fn swept(&mut self, now: u64) {
         self.last_sweep = now;
+        self.unsettled = false;
+    }
+
+    /// Autre pays : les prix connus ne valent plus rien, et la première relecture ne signale aucune promo.
+    fn settle(&mut self, country: Country) -> bool {
+        if self.country == country.code {
+            return false;
+        }
+        self.country = country.code.to_string();
+        self.last_sweep = 0;
+        self.unsettled = !self.items.is_empty();
+        for entry in self.items.values_mut() {
+            *entry = Entry { image: entry.image.take(), ..Entry::default() };
+        }
+        true
     }
 
     pub fn last_sweep(&self) -> Option<u64> {
@@ -607,22 +627,6 @@ impl Picks {
     }
 }
 
-/// « 12,25 € », « 9,99 USD ».
-pub fn money(cents: u32, currency: &str) -> String {
-    let lang = crate::i18n::current();
-    let units = cents / 100;
-    let digits = units.to_string();
-    let mut grouped = String::new();
-    for (i, c) in digits.chars().enumerate() {
-        if i > 0 && (digits.len() - i).is_multiple_of(3) {
-            grouped.push(lang.thousands());
-        }
-        grouped.push(c);
-    }
-    let sign = if currency == "EUR" { "€" } else { currency };
-    format!("{grouped}{}{:02}\u{a0}{sign}", lang.decimal(), cents % 100)
-}
-
 // ------------------------------------------------------------------------------------------------
 // Commandes et relecture de fond
 
@@ -645,7 +649,22 @@ pub struct State {
 
 impl State {
     pub fn load(dir: &Path) -> State {
-        State { cache: Mutex::new(WishCache::load(dir)), ..State::default() }
+        let state = State { cache: Mutex::new(WishCache::load(dir)), ..State::default() };
+        state.settle();
+        state
+    }
+
+    pub fn settle(&self) {
+        let (Ok(mut cache), Ok(mut picks), Ok(mut pending)) = (lock(&self.cache), lock(&self.picks), lock(&self.pending)) else { return };
+        if !cache.settle(country::current()) {
+            return;
+        }
+        picks.hits.clear();
+        picks.offers.clear();
+        pending.clear();
+        if let Err(e) = cache.save() {
+            log::warn!("Cache de la liste de souhaits non enregistré : {e}");
+        }
     }
 
     pub fn offer(&self, offers: Vec<Hit>) -> Result<(), String> {
@@ -814,13 +833,15 @@ pub fn resolve(app: AppHandle) {
     }
     std::thread::spawn(move || {
         let Some(state) = app.try_state::<AppState>() else { return };
-        sweep(&app, &state);
+        while !sweep(&app, &state) {}
         state.wishlist.busy.store(false, Ordering::SeqCst);
     });
 }
 
-fn sweep(app: &AppHandle, state: &AppState) {
-    let Ok(list) = lock(&state.data).map(|d| d.wishlist.clone()) else { return };
+/// Faux si le pays a changé pendant la lecture : tout est à relire.
+fn sweep(app: &AppHandle, state: &AppState) -> bool {
+    let Ok(list) = lock(&state.data).map(|d| d.wishlist.clone()) else { return true };
+    let country = country::current();
     let agent = agent();
     let mut sales: Vec<Sale> = Vec::new();
     let mut complete = true;
@@ -829,15 +850,19 @@ fn sweep(app: &AppHandle, state: &AppState) {
             std::thread::sleep(BATCH_GAP);
         }
         let appids: Vec<u32> = chunk.iter().map(|w| w.appid).collect();
-        match fetch_prices(&agent, &appids) {
+        match fetch_prices(&agent, &appids, country) {
             Ok((offers, images)) => {
                 diagnostic::ok(diagnostic::Service::Wishlist);
-                let Ok(mut cache) = lock(&state.wishlist.cache) else { return };
+                let Ok(mut cache) = lock(&state.wishlist.cache) else { return true };
+                if cache.country != country.code {
+                    return false;
+                }
+                let alert = !cache.unsettled;
                 for (appid, image) in images {
                     cache.picture(appid, Some(image));
                 }
                 for (appid, offer) in offers {
-                    if let Some(price) = cache.record(appid, offer, now(), true)
+                    if let Some(price) = cache.record(appid, offer, now(), alert)
                         && let Some(w) = chunk.iter().find(|w| w.appid == appid)
                     {
                         sales.push(Sale { appid, title: w.title.clone(), price });
@@ -855,6 +880,9 @@ fn sweep(app: &AppHandle, state: &AppState) {
         }
     }
     if let Ok(mut cache) = lock(&state.wishlist.cache) {
+        if cache.country != country.code {
+            return false;
+        }
         if complete {
             cache.swept(now());
             cache.retain(&list);
@@ -865,16 +893,17 @@ fn sweep(app: &AppHandle, state: &AppState) {
     }
     publish(app);
     if sales.is_empty() {
-        return;
+        return true;
     }
     sales.sort_by_key(|a| std::cmp::Reverse(a.price.discount));
     if crate::notify::sale_note(&sales).is_some_and(|note| crate::notify_user(app, note)) {
-        return;
+        return true;
     }
     if let Ok(mut pending) = lock(&state.wishlist.pending) {
         pending.extend(sales);
     }
     flush(app);
+    true
 }
 
 /// Envoie les promos en attente si la fenêtre principale est à l'écran ; sinon elles attendent le
@@ -897,6 +926,7 @@ pub fn flush<R: Runtime>(app: &AppHandle<R>) {
 #[cfg(test)]
 mod tests {
     use super::*;
+    use crate::country::money;
 
     const PRICES: &str = include_str!("wishlist_samples/prix.json");
     const SEARCH_BODY: &str = include_str!("wishlist_samples/recherche.json");
@@ -919,14 +949,14 @@ mod tests {
     #[test]
     fn lit_les_prix_d_un_lot_enregistre() {
         let asked = [1426210, 2215430, 1145360, 730, 999999999, 222621, 42];
-        let offers = parse_prices(PRICES, &asked).unwrap();
+        let offers = parse_prices(PRICES, &asked, "EUR").unwrap();
         assert_eq!(offers[&1426210], Offer::Price { price: until(SOLDES, price("EUR", 3999, 799, 80)) });
         assert_eq!(offers[&2215430], Offer::Price { price: until(SOLDES, price("EUR", 5999, 2999, 50)) });
         assert_eq!(offers[&730], Offer::NoPrice);
         assert_eq!(offers[&999999999], Offer::Unavailable);
         assert_eq!(offers[&222621], Offer::Price { price: until(SOLDES, price("EUR", 699, 0, 100)) }, "offert à garder");
         assert!(!offers.contains_key(&42));
-        assert_eq!(parse_prices(PRICES, &[730]).unwrap().len(), 1);
+        assert_eq!(parse_prices(PRICES, &[730], "EUR").unwrap().len(), 1);
     }
 
     #[test]
@@ -954,12 +984,12 @@ mod tests {
             item(4, r#"{"final_price_in_cents":"beaucoup"}"#),
             item(5, r#"{"final_price_in_cents":"1999"}"#),
         );
-        let offers = parse_prices(&body, &[1, 2, 3, 4, 5]).unwrap();
+        let offers = parse_prices(&body, &[1, 2, 3, 4, 5], "EUR").unwrap();
         assert_eq!(offers.keys().copied().collect::<Vec<_>>(), [5]);
         assert_eq!(offers[&5], Offer::Price { price: price("EUR", 1999, 1999, 0) });
-        assert!(parse_prices("<html>", &[1]).is_err());
-        assert!(parse_prices("[]", &[1]).is_err());
-        assert!(parse_prices(r#"{"response":{}}"#, &[1]).unwrap().is_empty());
+        assert!(parse_prices("<html>", &[1], "EUR").is_err());
+        assert!(parse_prices("[]", &[1], "EUR").is_err());
+        assert!(parse_prices(r#"{"response":{}}"#, &[1], "EUR").unwrap().is_empty());
     }
 
     #[test]
@@ -988,13 +1018,13 @@ mod tests {
 
     #[test]
     fn lit_la_recherche_enregistree() {
-        let hits = parse_search(SEARCH_BODY).unwrap();
+        let hits = parse_search(SEARCH_BODY, "EUR").unwrap();
         assert_eq!(hits[0].appid, 1426210);
         assert_eq!(hits[0].title, "It Takes Two");
         assert_eq!(hits[0].price, Some(until(SOLDES, price("EUR", 3999, 799, 80))));
         assert!(hits.iter().all(|h| !h.title.contains("Bande originale")), "musique écartée");
-        assert!(parse_search(SEARCH_EMPTY).unwrap().is_empty());
-        assert!(parse_search("pas du json").is_err());
+        assert!(parse_search(SEARCH_EMPTY, "EUR").unwrap().is_empty());
+        assert!(parse_search("pas du json", "EUR").is_err());
     }
 
     #[test]
@@ -1007,7 +1037,7 @@ mod tests {
             {"id":8,"success":1,"visible":true,"type":0,"name":"   "},
             {"id":6,"success":1,"visible":false,"type":0,"name":"Invisible"},
             {"id":9,"success":1,"visible":true,"type":0,"name":"Gratuit","is_free":true}]}}"#;
-        let hits = parse_search(body).unwrap();
+        let hits = parse_search(body, "EUR").unwrap();
         assert_eq!(hits.iter().map(|h| h.appid).collect::<Vec<_>>(), [7, 9]);
         assert_eq!(hits[0].title, "Jeu avec espaces");
         assert_eq!(hits[1].price, None);
@@ -1022,8 +1052,33 @@ mod tests {
         assert_eq!(clean_query("   ").unwrap_err(), "Tape le titre d'un jeu à chercher.");
         crate::i18n::with(crate::i18n::Lang::En, || {
             assert_eq!(clean_query("   ").unwrap_err(), "Type the title of a game to search for.");
-            assert_eq!(parse_search("{}").unwrap_err(), "Unreadable response from the Steam store.");
+            assert_eq!(parse_search("{}", "EUR").unwrap_err(), "Unreadable response from the Steam store.");
         });
+    }
+
+    #[test]
+    fn autre_pays_prix_oublies_sans_alerte() {
+        let mut cache: WishCache = serde_json::from_str(r#"{"version":2,"lastSweep":50}"#).unwrap();
+        cache.record(1, Offer::Price { price: price("EUR", 2000, 1000, 50) }, 40, true);
+        cache.picture(1, Some("ab12/header.jpg".into()));
+        assert!(!cache.settle(country::find("FR").unwrap()), "cache d'avant ce réglage : France");
+        assert!(cache.settle(country::find("BR").unwrap()) && cache.unsettled);
+        assert!(cache.sweep_due(SWEEP_EVERY));
+        let v = view(&[wish(1, "Hades", 1)], &cache, &[]);
+        assert_eq!((v.items[0].offer, v.items[0].price.clone(), v.items[0].lowest.clone()), ("unknown", None, None));
+        assert!(v.items[0].image_url.ends_with("/ab12/header.jpg"));
+        cache.swept(70);
+        assert!(!cache.unsettled);
+        let mut empty = WishCache::default();
+        assert!(empty.settle(country::find("BR").unwrap()) && !empty.unsettled);
+    }
+
+    #[test]
+    fn prix_dans_la_monnaie_du_pays() {
+        let sent = context(country::find("JP").unwrap());
+        assert_eq!(sent["country_code"], "JP");
+        let item = serde_json::json!({ "best_purchase_option": { "final_price_in_cents": "86000", "original_price_in_cents": "430000", "discount_pct": 80 } });
+        assert_eq!(Price::read(&item, "JPY"), Some(price("JPY", 430_000, 86_000, 80)));
     }
 
     #[test]
@@ -1091,7 +1146,7 @@ mod tests {
         let mut picks = Picks::default();
         let mut list = Vec::new();
         assert!(picks.add(&mut list, 1426210, 100).is_err());
-        picks.set_hits(parse_search(SEARCH_BODY).unwrap());
+        picks.set_hits(parse_search(SEARCH_BODY, "EUR").unwrap());
         let offer = picks.add(&mut list, 1426210, 100).unwrap();
         assert_eq!(offer, Some(Offer::Price { price: until(SOLDES, price("EUR", 3999, 799, 80)) }));
         assert_eq!(list[0].title, "It Takes Two");
@@ -1131,13 +1186,6 @@ mod tests {
         assert!(hits[0].wished && hits[0].owned.is_none());
     }
 
-    #[test]
-    fn montants_en_francais() {
-        assert_eq!(money(799, "EUR"), "7,99\u{a0}€");
-        assert_eq!(money(123456, "EUR"), "1\u{a0}234,56\u{a0}€");
-        assert_eq!(money(5, "USD"), "0,05\u{a0}USD");
-    }
-
     /// Relevé réel : recherche puis prix de quelques jeux (`--ignored`, réseau).
     #[test]
     #[ignore]
@@ -1172,7 +1220,7 @@ mod tests {
                 std::thread::sleep(BATCH_GAP);
             }
             let t = std::time::Instant::now();
-            let (offers, _) = fetch_prices(&agent, chunk).unwrap();
+            let (offers, _) = fetch_prices(&agent, chunk, country::current()).unwrap();
             println!("Lot de {} appids : {} réponses en {:?}", chunk.len(), offers.len(), t.elapsed());
             for (appid, offer) in offers {
                 let sale = cache.record(appid, offer.clone(), now(), true);

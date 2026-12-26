@@ -466,7 +466,7 @@ export default {
         sent: "장르, 연도, 개발사 목록을 읽기 위한 에뮬레이션 게임의 콘솔(최대 한 달에 한 번).",
       },
       wikipedia: { name: "Wikidata 및 Wikipedia", sent: "설명, 개발사, 연도를 찾기 위한 에뮬레이션 게임의 제목과 콘솔." },
-      epic: { name: "Epic Games Store(무료 게임)", sent: "보내는 정보 없음: 공개된 무료 게임 목록을 프랑스어 또는 영어로, 국가는 프랑스로 읽습니다." },
+      epic: { name: "Epic Games Store(무료 게임)" },
       gridDb: { name: "SteamGridDB(선택 사항, 내 키 사용)", sent: "게임의 ‘이미지’ 창을 열 때 내 키(이 PC에 암호화됨)와 게임 제목 또는 검색한 텍스트." },
       giveaways: { name: "GamerPower(Steam 및 Epic 외 무료 배포 게임)", sent: "보내는 정보 없음: 공개된 무료 배포 게임 목록을 읽습니다." },
       ggDeals: { name: "GG.deals(선택 사항, 내 키 사용)", sent: "내 키(이 PC에 암호화됨)와 찜 목록 게임의 Steam 번호(하루에 한 번), 스토어에서 검색한 게임의 Steam 번호." },

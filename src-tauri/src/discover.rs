@@ -1,3 +1,4 @@
+use crate::country::{self, Country};
 use crate::library::Game;
 use crate::metadata::{Details, Item, MetaCache};
 use crate::wishlist::{self, Hit, Price};
@@ -74,7 +75,7 @@ fn searches(likes: &[String], games: &[Game], meta: &MetaCache) -> Vec<Search> {
     out
 }
 
-fn input(tags: &[u32], language: &str) -> String {
+fn input(tags: &[u32], language: &str, country: Country) -> String {
     let group = |tags: &[u32]| serde_json::json!({ "tagids": tags.iter().map(u32::to_string).collect::<Vec<_>>() });
     let (first, others) = tags.split_at(tags.len().min(1));
     serde_json::json!({
@@ -88,7 +89,7 @@ fn input(tags: &[u32], language: &str) -> String {
                 "tagids_must_match": [group(first), group(others)],
             },
         },
-        "context": { "language": language, "country_code": "FR", "steam_realm": 1 },
+        "context": { "language": language, "country_code": country.code, "steam_realm": 1 },
         "data_request": { "include_basic_info": true, "include_reviews": true, "include_release": true, "include_tag_count": 20, "include_assets": true },
     })
     .to_string()
@@ -98,7 +99,7 @@ fn unreadable() -> String {
     tr!("Réponse illisible de la boutique Steam.", "Unreadable response from the Steam store.")
 }
 
-fn read_find(value: &serde_json::Value) -> Option<Find> {
+fn read_find(value: &serde_json::Value, currency: &str) -> Option<Find> {
     let number = |path: &str| value.pointer(path).and_then(|v| v.as_u64());
     let appid = number("/id").and_then(|id| u32::try_from(id).ok()).filter(|&id| id > 0)?;
     let game = number("/success") == Some(1) && number("/type").unwrap_or(0) == 0 && value.get("visible").and_then(|v| v.as_bool()) == Some(true);
@@ -111,7 +112,7 @@ fn read_find(value: &serde_json::Value) -> Option<Find> {
     if count < MIN_REVIEWS || positive < MIN_POSITIVE {
         return None;
     }
-    let price = Price::read(value);
+    let price = Price::read(value, currency);
     let free = value.get("is_free").and_then(|v| v.as_bool()) == Some(true);
     if price.is_none() && !free {
         return None;
@@ -120,11 +121,11 @@ fn read_find(value: &serde_json::Value) -> Option<Find> {
     Some(Find { appid, title, item: metadata::read_item(value)?, reviews: Reviews { count, positive: positive as u8 }, price, image: art::asset(value, "header"), hero: art::asset(value, "library_hero") })
 }
 
-fn parse(body: &str) -> Result<Vec<Find>, String> {
+fn parse(body: &str, currency: &str) -> Result<Vec<Find>, String> {
     let value: serde_json::Value = serde_json::from_str(body).map_err(|_| unreadable())?;
     let response = value.get("response").filter(|r| r.is_object()).ok_or_else(unreadable)?;
     let mut finds: Vec<Find> = Vec::new();
-    for find in response.get("store_items").and_then(|i| i.as_array()).into_iter().flatten().filter_map(read_find) {
+    for find in response.get("store_items").and_then(|i| i.as_array()).into_iter().flatten().filter_map(|item| read_find(item, currency)) {
         if finds.len() < RESULTS && !finds.iter().any(|f| f.appid == find.appid) {
             finds.push(find);
         }
@@ -132,11 +133,11 @@ fn parse(body: &str) -> Result<Vec<Find>, String> {
     Ok(finds)
 }
 
-fn fetch(agent: &ureq::Agent, tags: &[u32]) -> Result<Vec<Find>, String> {
-    let response = agent.get(QUERY).query("input_json", &input(tags, i18n::steam_language())).call().map_err(|e| e.to_string())?;
+fn fetch(agent: &ureq::Agent, tags: &[u32], country: Country) -> Result<Vec<Find>, String> {
+    let response = agent.get(QUERY).query("input_json", &input(tags, i18n::steam_language(), country)).call().map_err(|e| e.to_string())?;
     let mut body = String::new();
     crate::net::checked(response, &[])?.into_reader().take(MAX_BODY).read_to_string(&mut body).map_err(|e| e.to_string())?;
-    parse(&body)
+    parse(&body, country.currency)
 }
 
 #[derive(Clone, Debug, Default, PartialEq, Serialize, Deserialize)]
@@ -159,6 +160,8 @@ struct Cache {
     version: u32,
     #[serde(default)]
     language: String,
+    #[serde(default = "country::before_choice")]
+    country: String,
     #[serde(default)]
     shelves: Vec<Shelf>,
     #[serde(skip)]
@@ -170,7 +173,7 @@ impl Cache {
         let path = dir.join("discover-cache.json");
         let read: Cache = std::fs::read_to_string(&path).ok().and_then(|t| serde_json::from_str(&t).ok()).unwrap_or_default();
         let shelves = if read.version == CACHE_VERSION { read.shelves } else { Vec::new() };
-        Cache { version: CACHE_VERSION, language: read.language, shelves, path }
+        Cache { version: CACHE_VERSION, language: read.language, country: read.country, shelves, path }
     }
 
     fn save(&self) -> Result<(), String> {
@@ -183,9 +186,10 @@ impl Cache {
         std::fs::rename(&tmp, &self.path).map_err(|e| e.to_string())
     }
 
-    fn speak(&mut self, language: &str) {
-        if self.language != language {
+    fn speak(&mut self, language: &str, country: Country) {
+        if self.language != language || self.country != country.code {
             self.language = language.to_string();
+            self.country = country.code.to_string();
             self.shelves.clear();
         }
     }
@@ -367,9 +371,10 @@ pub async fn discover(app: AppHandle, likes: Vec<String>) -> Result<Discover, St
 
 fn read(state: &AppState, store: &State, plan: &[Search]) -> Result<bool, String> {
     let agent = crate::net::agent(Duration::from_secs(15));
+    let country = country::current();
     let due: Vec<&Search> = {
         let mut cache = lock(&store.cache)?;
-        cache.speak(i18n::steam_language());
+        cache.speak(i18n::steam_language(), country);
         let now = wishlist::now();
         plan.iter().filter(|s| !cache.shelf(&s.tags).is_some_and(|s| s.fresh(now))).collect()
     };
@@ -381,7 +386,7 @@ fn read(state: &AppState, store: &State, plan: &[Search]) -> Result<bool, String
         if !allowed(state)? {
             return Ok(false);
         }
-        match fetch(&agent, &search.tags) {
+        match fetch(&agent, &search.tags, country) {
             Ok(finds) => {
                 diagnostic::ok(diagnostic::Service::Discover);
                 lock(&store.cache)?.store(&search.tags, finds, wishlist::now());
@@ -461,6 +466,10 @@ mod tests {
         view.finds.iter().map(|f| f.appid).collect()
     }
 
+    fn france() -> Country {
+        country::find("FR").unwrap()
+    }
+
     #[test]
     fn cherche_par_les_tags_parlants_des_jeux_aimes() {
         let games = [owned(HADES, "Hades"), owned(HADES_2, "Hades II"), owned(413150, "Stardew Valley"), owned(10, "Trop vague"), Game { hidden: true, ..owned(ISAAC, "Masqué") }];
@@ -476,7 +485,7 @@ mod tests {
 
     #[test]
     fn la_demande_ne_contient_que_des_genres() {
-        let sent = input(&[42804, 3959, 1646], "french");
+        let sent = input(&[42804, 3959, 1646], "french", france());
         let value: serde_json::Value = serde_json::from_str(&sent).unwrap();
         assert_eq!(value.pointer("/query/filters/tagids_must_match").unwrap(), &serde_json::json!([{ "tagids": ["42804"] }, { "tagids": ["3959", "1646"] }]));
         assert_eq!(value.as_object().unwrap().len(), 3);
@@ -485,7 +494,7 @@ mod tests {
 
     #[test]
     fn garde_les_jeux_bien_notes_et_tout_public() {
-        let finds = parse(BODY).unwrap();
+        let finds = parse(BODY, "EUR").unwrap();
         assert_eq!(finds.iter().map(|f| f.appid).collect::<Vec<_>>(), [HADES_2, ISAAC, HADES, TANKS], "mal noté et réservé aux adultes écartés");
         let hades = &finds[0];
         assert_eq!(hades.reviews, Reviews { count: 117614, positive: 95 });
@@ -493,17 +502,17 @@ mod tests {
         assert_eq!(hades.item.developers, ["Supergiant Games"]);
         assert!(finds[3].price.is_none(), "gratuit");
         assert_eq!(hades.image.as_deref(), Some("91ac334a2c137d08968ccc0bc474a02579602100/header.jpg"));
-        assert_eq!(parse(&BODY.replace("/header.jpg", "/../header.jpg")).unwrap()[0].image, None, "chemin douteux écarté");
-        assert!(parse("<html>").is_err());
-        assert!(parse("[]").is_err());
-        assert!(parse(r#"{"response":{}}"#).unwrap().is_empty());
+        assert_eq!(parse(&BODY.replace("/header.jpg", "/../header.jpg"), "EUR").unwrap()[0].image, None, "chemin douteux écarté");
+        assert!(parse("<html>", "EUR").is_err());
+        assert!(parse("[]", "EUR").is_err());
+        assert!(parse(r#"{"response":{}}"#, "EUR").unwrap().is_empty());
     }
 
     #[test]
     fn retire_les_jeux_possedes_et_ecartes() {
         let plan = [Search { game: "steam:1145360".into(), tags: vec![42804, 3959, 1646] }];
         let mut cache = Cache::default();
-        cache.store(&plan[0].tags, parse(BODY).unwrap(), NOW);
+        cache.store(&plan[0].tags, parse(BODY, "EUR").unwrap(), NOW);
         let games = [owned(HADES, "Hades"), Game::new(Platform::Epic, "hades2", "Hades II", Launch::Uri(String::new()))];
         let seen = |games: &[Game], skipped: &[u32]| view(&cache, &plan, &Known { games, wished: &[TANKS], skipped }, &meta(), NOW);
         let all = seen(&games, &[]);
@@ -518,7 +527,7 @@ mod tests {
     fn une_promo_finie_reprend_son_prix() {
         let plan = [Search { game: "a".into(), tags: vec![1, 2] }];
         let mut cache = Cache::default();
-        cache.store(&[1, 2], parse(BODY).unwrap(), NOW);
+        cache.store(&[1, 2], parse(BODY, "EUR").unwrap(), NOW);
         let price = |now| view(&cache, &plan, &Known { games: &[], wished: &[], skipped: &[] }, &meta(), now).finds[0].price.clone().unwrap();
         assert_eq!(price(NOW).now, 1739);
         assert_eq!((price(1_799_085_600).now, price(1_799_085_600).discount), (2899, 0));
@@ -529,8 +538,8 @@ mod tests {
         let dir = std::env::temp_dir().join(format!("ludex-discover-{}", std::process::id()));
         std::fs::create_dir_all(&dir).unwrap();
         let mut cache = Cache::load(&dir);
-        cache.speak("french");
-        cache.store(&[1, 2], parse(BODY).unwrap(), NOW);
+        cache.speak("french", france());
+        cache.store(&[1, 2], parse(BODY, "EUR").unwrap(), NOW);
         cache.store(&[3, 4], Vec::new(), NOW);
         cache.keep(&[Search { game: "a".into(), tags: vec![1, 2] }]);
         cache.save().unwrap();
@@ -538,9 +547,9 @@ mod tests {
         assert_eq!(again.shelves, cache.shelves);
         assert_eq!(again.shelves.len(), 1);
         assert!(again.shelves[0].fresh(NOW + REFRESH_EVERY - 1) && !again.shelves[0].fresh(NOW + REFRESH_EVERY) && !again.shelves[0].fresh(NOW - 1));
-        again.speak("french");
+        again.speak("french", france());
         assert_eq!(again.shelves.len(), 1);
-        again.speak("english");
+        again.speak("english", france());
         assert!(again.shelves.is_empty());
         cache.forget();
         assert!(cache.shelves.is_empty() && !dir.join("discover-cache.json").exists());
@@ -562,7 +571,7 @@ mod tests {
     #[ignore = "interroge la vraie boutique Steam"]
     fn discover_this_pc() {
         let agent = crate::net::agent(Duration::from_secs(15));
-        let finds = fetch(&agent, &[42804, 3959, 1646]).unwrap();
+        let finds = fetch(&agent, &[42804, 3959, 1646], france()).unwrap();
         for f in &finds {
             println!("{} · {} % sur {} avis · {:?}", f.title, f.reviews.positive, f.reviews.count, f.price.as_ref().map(|p| p.now));
         }

@@ -180,7 +180,8 @@ export default {
     skipped: (title: string) => `${title} ne sera plus proposé`,
     openLabel: (text: string) => `${text}. Voir dans Steam`,
     filter: "Filtrer les idées",
-    filters: { all: "Tout", sale: "En promo", cheap: "Moins de 10 €", free: "Gratuits", recent: "Sortis depuis un an" },
+    filters: { all: "Tout", sale: "En promo", free: "Gratuits", recent: "Sortis depuis un an" },
+    under: (price: string) => `Moins de ${price}`,
     more: (n: number) => `Voir ${frNum(n)} jeu${n > 1 ? "x" : ""} de plus`,
     source: "Prix et avis de la boutique Steam.",
     showSkipped: (n: number) => `Remontrer ${n > 1 ? `les ${frNum(n)} jeux écartés` : "le jeu écarté"}`,
@@ -212,7 +213,7 @@ export default {
     // Textes de `src/lib/wishlist.ts`.
     discount: (n: number) => `-${n} %`,
     noPrice: "Gratuit ou pas encore en vente",
-    unavailable: "Pas en vente en France",
+    notSoldHere: "Pas en vente dans ton pays",
     unknownPrice: "Prix pas encore lu",
     hitNoPrice: "Gratuit ou sans prix",
     lowest: (price: string) => `Plus bas vu : ${price}`,

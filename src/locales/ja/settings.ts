@@ -468,7 +468,7 @@ export default {
         sent: "エミュレーターのゲームのゲーム機名（ジャンル、発売年、開発元の一覧を読み込むため、最大で月1回）。",
       },
       wikipedia: { name: "WikidataとWikipedia", sent: "説明、開発元、発売年を調べるための、エミュレーターのゲームのタイトルとゲーム機名。" },
-      epic: { name: "Epic Gamesストア（無料ゲーム）", sent: "送信なし: 無料ゲームの公開リストをフランス語または英語、国はフランスで読み込みます。" },
+      epic: { name: "Epic Gamesストア（無料ゲーム）" },
       gridDb: { name: "SteamGridDB（任意、自分のキーを使用）", sent: "ゲームの「画像」ウィンドウを開いたときのみ: キー（このPCで暗号化）と、ゲームのタイトルまたは検索したテキスト。" },
       giveaways: { name: "GamerPower（SteamとEpic以外の無料配布ゲーム）", sent: "送信なし: 無料配布のゲームの公開リストを読み込みます。" },
       ggDeals: { name: "GG.deals（任意、自分のキーを使用）", sent: "キー（このPCで暗号化）と、ウィッシュリストのゲームのSteam番号（1日1回）、ストアで検索したゲームのSteam番号。" },

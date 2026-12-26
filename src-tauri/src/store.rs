@@ -226,6 +226,8 @@ pub struct Settings {
     /// inconnue : `system`, sans perdre le reste. Préférence de l'utilisateur : suit l'export.
     #[serde(deserialize_with = "or_default")]
     pub language: crate::i18n::Language,
+    #[serde(deserialize_with = "or_default")]
+    pub country: crate::country::Choice,
     /// Launchers dont les jeux sont écartés du scan (écran Paramètres). Valeur inconnue ignorée.
     #[serde(deserialize_with = "known_platforms")]
     pub disabled_sources: Vec<Platform>,
@@ -355,6 +357,7 @@ impl Default for Settings {
             theme: Theme::Dark,
             accent: Accent::Turquoise,
             language: crate::i18n::Language::System,
+            country: crate::country::Choice::System,
             disabled_sources: Vec::new(),
             notifications: crate::notify::Prefs::default(),
             discord_presence: false,
@@ -1263,6 +1266,16 @@ mod tests {
         let off: UserData = serde_json::from_str(r#"{"settings":{"watchGiveaways":false,"watchPrices":"non"}}"#).unwrap();
         assert!(!off.settings.watch_giveaways && off.settings.watch_prices);
         assert!(serde_json::to_string(&off).unwrap().contains(r#""watchGiveaways":false"#));
+    }
+
+    #[test]
+    fn country_survives_odd_values() {
+        let read = |country: &str| serde_json::from_str::<UserData>(&format!(r#"{{"settings":{{"country":{country},"theme":"light"}}}}"#)).unwrap().settings;
+        assert_eq!(serde_json::to_string(&read(r#""BR""#).country).unwrap(), r#""BR""#);
+        for odd in [r#""ZZ""#, "7", "null"] {
+            let settings = read(odd);
+            assert_eq!((settings.country, settings.theme), (crate::country::Choice::System, Theme::Light));
+        }
     }
 
     #[test]

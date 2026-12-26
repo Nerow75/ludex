@@ -466,7 +466,7 @@ export default {
         sent: "Tür, yıl ve stüdyo listesini okumak için emülatör oyununun konsolu (en fazla ayda bir).",
       },
       wikipedia: { name: "Wikidata ve Vikipedi", sent: "Açıklama, stüdyo ve yıl bilgisi için emülatör oyunlarının adları ve konsolları." },
-      epic: { name: "Epic Games Store (ücretsiz oyunlar)", sent: "Hiçbir şey: herkese açık ücretsiz oyun listesini Fransızca veya İngilizce, ülke Fransa olarak okur." },
+      epic: { name: "Epic Games Store (ücretsiz oyunlar)" },
       gridDb: { name: "SteamGridDB (isteğe bağlı, sizin anahtarınızla)", sent: "Bir oyunun “Görseller” penceresini açtığınızda anahtarınız (bu bilgisayarda şifreli) ve oyunun adı veya aranan metin." },
       giveaways: { name: "GamerPower (Steam ve Epic dışında hediye edilen oyunlar)", sent: "Hiçbir şey: hediye edilen oyunların herkese açık listesini okur." },
       ggDeals: { name: "GG.deals (isteğe bağlı, sizin anahtarınızla)", sent: "Anahtarınız (bu bilgisayarda şifreli) ile günde bir kez istek listenizdeki oyunların ve mağazalarda aradığınız oyunların Steam numaraları." },

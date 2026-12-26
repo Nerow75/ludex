@@ -1,6 +1,7 @@
 // Écran Paramètres (Ctrl+, ou bas de la barre latérale). Réglages gardés et appliqués côté Rust
 // (`settings.rs`) : la page n'envoie que des valeurs fermées, des booléens et le texte d'un raccourci.
 import { useCallback, useEffect, useId, useRef, useState, type ReactNode } from "react";
+import { countryName, countryOptions, SYSTEM_COUNTRY } from "../lib/country";
 import { splitSources } from "../lib/scan";
 import { LauncherIcon } from "./LauncherIcon";
 import { AccountsPanel } from "./AccountsPanel";
@@ -26,6 +27,7 @@ import {
   setAccent,
   setBetaUpdates,
   setCouchBackdrop,
+  setCountry,
   COUCH_BACKDROPS,
   setAutoSaves,
   setDiscordHideName,
@@ -765,6 +767,25 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, tips, onTips, o
           <section className="set__group" aria-labelledby="set-stores" hidden={page !== "accounts"}>
             <h3 id="set-stores">{tx.stores.title}</h3>
             <p className="set__note">{tx.stores.note}</p>
+            <div className="set__row set__row--stack">
+              <span className="set__text">
+                <span id="set-country">{tx.stores.country}</span>
+                <small id="set-country-help">{tx.stores.countryHelp}</small>
+              </span>
+              <select
+                className="pick set__pick"
+                aria-labelledby="set-country"
+                aria-describedby="set-country-help"
+                data-nav-pad
+                value={info.country}
+                onChange={(e) => toggle({ country: e.target.value }, () => setCountry(e.target.value))}
+              >
+                <option value={SYSTEM_COUNTRY}>
+                  {info.country === SYSTEM_COUNTRY ? tx.stores.countrySystemNow(countryName(info.countryResolved)) : tx.stores.countrySystem}
+                </option>
+                {page === "accounts" && countryOptions(info.countries).map((c) => <option key={c.code} value={c.code}>{c.name}</option>)}
+              </select>
+            </div>
             <Switch
               label={tx.stores.giveaways}
               detail={tx.stores.giveawaysHelp}
@@ -792,6 +813,7 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, tips, onTips, o
               onChange={(v) => toggle({ discover: v }, () => setStoreWatch("discover", v))}
             />
             {page === "accounts" && info.watchPrices && <div className="set__row"><GgDealsKey /></div>}
+            {info.watchPrices && !info.pricesCompared && <p className="set__note">{tx.stores.notCompared}</p>}
           </section>
 
           {page === "accounts" && <AccountsPanel onToast={(title) => onToast({ title })} />}

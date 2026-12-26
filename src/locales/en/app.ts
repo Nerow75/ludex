@@ -255,6 +255,7 @@ export default {
       hidden: "show again unhide",
       discord: "presence status",
       stores: "sale price free resellers keys",
+      country: "country region currency price euro dollar",
       accounts: "sign in login gog epic steam api key",
       notifications: "alerts",
       copies: "automatic save backup",

@@ -1,5 +1,5 @@
 use crate::library::Game;
-use crate::{diagnostic, epic_free, lock, wishlist};
+use crate::{country, diagnostic, epic_free, lock, wishlist};
 use serde::{Deserialize, Serialize};
 use std::collections::BTreeSet;
 use std::io::Read;
@@ -225,7 +225,7 @@ fn read_body(request: ureq::Request, allowed: &[u16]) -> Result<String, String> 
     Ok(body)
 }
 
-fn fetch_steam(agent: &ureq::Agent, now: u64) -> Result<Vec<Gift>, String> {
+fn fetch_steam(agent: &ureq::Agent, now: u64, country: &str) -> Result<Vec<Gift>, String> {
     let input = serde_json::json!({
         "query_name": "",
         "query": {
@@ -236,7 +236,7 @@ fn fetch_steam(agent: &ureq::Agent, now: u64) -> Result<Vec<Gift>, String> {
                 "price_filters": { "only_free_items": true, "min_discount_percent": 50 },
             },
         },
-        "context": { "language": crate::i18n::steam_language(), "country_code": "FR", "steam_realm": 1 },
+        "context": { "language": crate::i18n::steam_language(), "country_code": country, "steam_realm": 1 },
         "data_request": { "include_basic_info": false },
     });
     parse_steam(&read_body(agent.get(STEAM).query("input_json", &input.to_string()), &[])?, now)
@@ -273,6 +273,8 @@ impl Listing {
 #[serde(rename_all = "camelCase", default)]
 struct Cache {
     version: u32,
+    #[serde(default = "country::before_choice")]
+    country: String,
     steam: Listing,
     gamerpower: Listing,
     seen: BTreeSet<String>,
@@ -306,6 +308,13 @@ impl Cache {
 
     fn all(&self) -> impl Iterator<Item = &Gift> {
         self.steam.gifts.iter().chain(&self.gamerpower.gifts)
+    }
+
+    fn settle(&mut self, country: &str) {
+        if self.country != country {
+            self.country = country.to_string();
+            self.steam = Listing::default();
+        }
     }
 
     fn due(&self, now: u64) -> bool {
@@ -405,7 +414,11 @@ pub fn resolve(app: AppHandle) {
 
 fn refresh(app: &AppHandle) {
     let Some(state) = app.try_state::<State>().filter(|_| epic_free::watched(app)) else { return };
-    if !lock(&state.cache).is_ok_and(|c| c.due(epic_free::now())) || state.busy.swap(true, Ordering::SeqCst) {
+    let due = lock(&state.cache).is_ok_and(|mut c| {
+        c.settle(country::current().code);
+        c.due(epic_free::now())
+    });
+    if !due || state.busy.swap(true, Ordering::SeqCst) {
         return;
     }
     let app = app.clone();
@@ -423,8 +436,8 @@ fn refresh(app: &AppHandle) {
 fn read(state: &State) {
     let agent = crate::net::agent(Duration::from_secs(15));
     let now = epic_free::now();
-    let Ok((steam, gamerpower)) = lock(&state.cache).map(|c| (c.steam.due(now), c.gamerpower.due(now))) else { return };
-    let steam = steam.then(|| fetch_steam(&agent, now));
+    let Ok((steam, gamerpower, country)) = lock(&state.cache).map(|c| (c.steam.due(now), c.gamerpower.due(now), c.country.clone())) else { return };
+    let steam = steam.then(|| fetch_steam(&agent, now, &country));
     let gamerpower = gamerpower.then(|| fetch_gamerpower(&agent, now));
     match steam.iter().chain(&gamerpower).find_map(|r| r.as_ref().err()) {
         Some(e) => {
@@ -434,8 +447,9 @@ fn read(state: &State) {
         None => diagnostic::ok(diagnostic::Service::Giveaways),
     }
     let Ok(mut cache) = lock(&state.cache) else { return };
+    let same = cache.country == country;
     let Cache { steam: steam_list, gamerpower: gamerpower_list, seen, .. } = &mut *cache;
-    if let Some(Ok(gifts)) = steam {
+    if let Some(Ok(gifts)) = steam.filter(|_| same) {
         steam_list.store(gifts, now, seen);
     }
     if let Some(Ok(gifts)) = gamerpower {
@@ -596,6 +610,18 @@ mod tests {
     }
 
     #[test]
+    fn another_country_reads_steam_again_in_silence() {
+        let mut cache: Cache = serde_json::from_str(r#"{"version":1,"steam":{"checked":5,"gifts":[]},"gamerpower":{"checked":7,"gifts":[]}}"#).unwrap();
+        cache.settle("FR");
+        assert_eq!(cache.steam.checked, 5, "cache d'avant ce réglage : France");
+        cache.settle("BR");
+        assert_eq!((cache.steam.checked, cache.gamerpower.checked), (0, 7));
+        let Cache { steam, seen, .. } = &mut cache;
+        steam.store(vec![gift("steam:1", "A", Shop::Steam, None)], NOW, seen);
+        assert!(cache.fresh(NOW, &[]).is_empty(), "la première liste d'un pays n'alerte pas");
+    }
+
+    #[test]
     fn reads_again_after_six_hours_or_an_end() {
         let mut seen = BTreeSet::new();
         let mut list = Listing::default();
@@ -640,7 +666,7 @@ mod tests {
     #[ignore]
     fn giveaways_this_pc() {
         let agent = crate::net::agent(Duration::from_secs(15));
-        for (name, list) in [("Steam", fetch_steam(&agent, epic_free::now())), ("GamerPower", fetch_gamerpower(&agent, epic_free::now()))] {
+        for (name, list) in [("Steam", fetch_steam(&agent, epic_free::now(), "FR")), ("GamerPower", fetch_gamerpower(&agent, epic_free::now()))] {
             match list {
                 Ok(gifts) => {
                     println!("{name} : {} jeux offerts", gifts.len());

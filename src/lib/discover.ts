@@ -3,14 +3,18 @@ import { formatNumber, t } from "./i18n";
 import type { OwnedGame } from "./notInstalled";
 import { affinity, likeness, traitsOf, type Taste } from "./taste";
 import { baseKey } from "./versions";
-import { isFree, onSale, priceView } from "./wishlist";
+import { formatPrice, isFree, onSale, priceView } from "./wishlist";
 
 const DAY = 86_400;
 const MIN_LIKENESS = 0.12;
 const MIN_ROW = 4;
 const MAX_ROW = 20;
 const HERO_POOL = 6;
-const CHEAP_CENTS = 1000;
+/** « Petit prix » par monnaie : le montant rond le plus proche d'un petit prix de la boutique Steam. */
+const CHEAP: Partial<Record<string, number>> = {
+  AED: 40, AUD: 15, BRL: 50, CAD: 15, CHF: 10, CLP: 10_000, CNY: 50, COP: 40_000, CRC: 5_000, EUR: 10, GBP: 10, HKD: 80, IDR: 150_000, ILS: 40, INR: 500, JPY: 1_500, KRW: 15_000,
+  KWD: 3, KZT: 5_000, MXN: 200, MYR: 40, NOK: 100, NZD: 15, PEN: 40, PHP: 500, PLN: 40, QAR: 40, RUB: 500, SAR: 40, SGD: 15, THB: 300, TWD: 300, UAH: 400, USD: 10, UYU: 400, VND: 250_000, ZAR: 200,
+};
 const RECENT_DAYS = 365;
 const SAME_AGAIN = 0.35;
 const SHARED_TAGS = 3;
@@ -114,7 +118,7 @@ export function keeps(filter: DiscoverFilter, find: DiscoverFind, now: number): 
     case "sale":
       return onSale(find.price);
     case "cheap":
-      return find.price !== null && find.price.final > 0 && find.price.final <= CHEAP_CENTS;
+      return find.price !== null && find.price.final > 0 && find.price.final <= (CHEAP[find.price.currency] ?? 0) * 100;
     case "free":
       return find.price === null || isFree(find.price);
     case "recent":
@@ -124,6 +128,13 @@ export function keeps(filter: DiscoverFilter, find: DiscoverFind, now: number): 
 
 export const filtersFor = (picks: readonly Pick[], now: number): { filter: DiscoverFilter; count: number }[] =>
   DISCOVER_FILTERS.map((filter) => ({ filter, count: picks.filter((p) => keeps(filter, p.find, now)).length })).filter((f) => f.filter === "all" || f.count > 0);
+
+export function filterLabel(filter: DiscoverFilter, picks: readonly Pick[]): string {
+  const d = t.library.discover;
+  if (filter !== "cheap") return d.filters[filter];
+  const currency = picks.find((p) => keeps("cheap", p.find, 0))?.find.price?.currency ?? "EUR";
+  return d.under(formatPrice((CHEAP[currency] ?? 0) * 100, currency, true));
+}
 
 export function sharedTags(pick: Pick, taste: Taste): string[] {
   const theirs = pick.because ? new Set(traitsOf(pick.because)) : null;

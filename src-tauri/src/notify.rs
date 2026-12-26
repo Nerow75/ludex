@@ -311,7 +311,7 @@ pub fn saves_error_note(id: &str, title: &str, error: &str) -> Note {
 /// Promos nouvelles de jeux de la liste de souhaits (`wishlist.rs`).
 pub fn sale_note(sales: &[crate::wishlist::Sale]) -> Option<Note> {
     let first = sales.first()?;
-    let money = |cents: u32, s: &crate::wishlist::Sale| price(cents, &s.price.currency);
+    let money = |cents: u32, s: &crate::wishlist::Sale| crate::country::money(cents, &s.price.currency);
     let (key, title, body) = if sales.len() > 1 {
         let list: Vec<String> = sales.iter().take(3).map(|s| tr!("{} -{}\u{a0}%", "{} -{}%", s.title, s.price.discount)).collect();
         let more = match sales.len() {
@@ -392,24 +392,6 @@ pub fn gifts_note(gifts: &[crate::giveaways::Gift]) -> Option<Note> {
         (tr!("Offert sur {} : {}", "Free on {}: {}", first.shop.label(), first.title), body)
     };
     Some(Note { kind: Kind::FreeGames, key: format!("freeGames:{}", ids.join(",")), title, body, target: Target::Offers })
-}
-
-/// Prix lisible : « 7,99 € » en français (`wishlist::money`), « €7.99 » en anglais (autre monnaie :
-/// « 7.99 USD »), milliers séparés par une virgule.
-fn price(cents: u32, currency: &str) -> String {
-    if crate::i18n::current() != crate::i18n::Lang::En {
-        return crate::wishlist::money(cents, currency);
-    }
-    let digits = (cents / 100).to_string();
-    let mut units = String::new();
-    for (i, c) in digits.chars().enumerate() {
-        if i > 0 && (digits.len() - i).is_multiple_of(3) {
-            units.push(',');
-        }
-        units.push(c);
-    }
-    let amount = format!("{units}.{:02}", cents % 100);
-    if currency == "EUR" { format!("€{amount}") } else { format!("{amount} {currency}") }
 }
 
 /// « 1 118 Go » : gigaoctets entiers, milliers séparés par une espace insécable (« 1,118 GB » en
@@ -868,7 +850,6 @@ mod tests {
             let one = sale_note(&[sale(1426210, "It Takes Two", 80)]).unwrap();
             assert_eq!(one.title, "It Takes Two on sale: -80%");
             assert_eq!(one.body, "€7.99 instead of €39.99.");
-            assert_eq!(price(123_456, "USD"), "1,234.56 USD");
             let many = sale_note(&[sale(1, "A", 10), sale(2, "B", 20), sale(3, "C", 30), sale(4, "D", 40), sale(5, "E", 50)]).unwrap();
             assert_eq!(many.title, "5 wishlist games on sale");
             assert_eq!(many.body, "A -10%, B -20%, C -30% and 2 more.");

@@ -34,6 +34,14 @@ describe("formatPrice", () => {
     expect(espaces(formatPrice(123456, "EUR"))).toBe("1 234,56 €");
   });
 
+  it("garde les centimes selon la monnaie", () => {
+    expect(espaces(formatPrice(86000, "JPY"))).toBe("860 JPY");
+    expect(espaces(formatPrice(19900, "BRL"))).toBe("199,00 R$");
+    expect(espaces(formatPrice(79000000, "VND"))).toBe("790 000 ₫");
+    expect(espaces(formatPrice(425, "KWD"))).toBe("4,25 KWD");
+    expect(espaces(formatPrice(1000, "EUR", true))).toBe("10 €");
+  });
+
   it("garde une monnaie inconnue en texte", () => {
     expect(formatPrice(799, "€€€")).toBe("7,99 €€€");
   });
@@ -55,7 +63,7 @@ describe("priceView", () => {
 
   it("explique l'absence de prix", () => {
     expect(priceView(souhait({ offer: "noPrice", price: null })).note).toBe("Gratuit ou pas encore en vente");
-    expect(priceView(souhait({ offer: "unavailable", price: null })).note).toBe("Pas en vente en France");
+    expect(priceView(souhait({ offer: "unavailable", price: null })).note).toBe("Pas en vente dans ton pays");
     expect(priceView(souhait({ offer: "unknown", price: null })).note).toBe("Prix pas encore lu");
   });
 });
@@ -124,6 +132,7 @@ describe("textes des lignes", () => {
     expect(espaces(addedText(souhait()))).toBe("Ajouté il y a 3 jours, à 39,99 €");
     expect(addedText(souhait({ price: prix(3999, 3999, 0) }))).toBe("Ajouté il y a 3 jours");
     expect(addedText(souhait({ addedPrice: null }))).toBe("Ajouté il y a 3 jours");
+    expect(addedText(souhait({ price: prix(19900, 19900, 0, "BRL") })), "autre pays").toBe("Ajouté il y a 3 jours");
   });
 
   it("résumé de la liste", () => {
@@ -140,7 +149,7 @@ describe("textes des lignes", () => {
     expect(espaces(wishLabel(souhait({ owned: "steam:1426210", lowest: prix(3999, 599, 85) })))).toBe(
       "It Takes Two, 7,99 €, -80 %, au lieu de 39,99 €, Plus bas vu : 5,99 €, déjà à toi",
     );
-    expect(wishLabel(souhait({ offer: "unavailable", price: null }))).toBe("It Takes Two, Pas en vente en France");
+    expect(wishLabel(souhait({ offer: "unavailable", price: null }))).toBe("It Takes Two, Pas en vente dans ton pays");
   });
 });
 
@@ -176,7 +185,7 @@ describe("en anglais", () => {
     const v = priceView(souhait());
     expect([v.now, v.discount, v.was]).toEqual(["€7.99", "-80%", "€39.99"]);
     expect(priceView(souhait({ offer: "noPrice", price: null })).note).toBe("Free or not on sale yet");
-    expect(priceView(souhait({ offer: "unavailable", price: null })).note).toBe("Not sold in France");
+    expect(priceView(souhait({ offer: "unavailable", price: null })).note).toBe("Not sold in your country");
     expect(priceView(souhait({ offer: "unknown", price: null })).note).toBe("Price not checked yet");
     expect(hitPrice({ price: prix(3999, 799, 80) })).toBe("€7.99 (-80%)");
     expect(hitPrice({ price: null })).toBe("Free or no price");

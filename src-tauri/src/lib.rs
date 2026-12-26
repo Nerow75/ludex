@@ -13,6 +13,7 @@ mod builds;
 mod collections;
 mod community;
 mod corrections;
+mod country;
 mod covers;
 mod custom_theme;
 mod editions;
@@ -3299,6 +3300,7 @@ pub fn run() {
             editions::load(&dir);
             // Langue choisie (ou celle de Windows) avant tout texte montré.
             i18n::set(i18n::resolve(data.settings.language));
+            country::set(data.settings.country);
             // Cache des images dans le dossier choisi pour les données lourdes, s'il y en a un.
             let cache = relocate::cache_root(&dir, data.settings.data_dir.as_deref());
             // Jeux gratuits d'Epic : état à part (cache, fournée en attente), vérification horaire.
@@ -3565,6 +3567,7 @@ pub fn run() {
             ggdeals::ggdeals_key_page,
             ggdeals::open_ggdeals,
             settings::set_store_watch,
+            settings::set_country,
             showcase,
             storage,
             uninstall_game,

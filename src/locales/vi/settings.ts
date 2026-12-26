@@ -467,7 +467,7 @@ export default {
         sent: "Hệ máy của game giả lập, để đọc danh sách thể loại, năm và studio (nhiều nhất mỗi tháng một lần).",
       },
       wikipedia: { name: "Wikidata và Wikipedia", sent: "Tên và hệ máy của các game giả lập, để lấy mô tả, studio và năm phát hành." },
-      epic: { name: "Epic Games Store (game miễn phí)", sent: "Không gửi gì: đọc danh sách công khai các game miễn phí, bằng tiếng Pháp hoặc tiếng Anh, quốc gia Pháp." },
+      epic: { name: "Epic Games Store (game miễn phí)" },
       gridDb: { name: "SteamGridDB (không bắt buộc, dùng khóa của bạn)", sent: "Khóa của bạn (được mã hóa trên PC này) và tên game hoặc nội dung tìm kiếm, khi bạn mở cửa sổ “Hình ảnh” của một game." },
       giveaways: { name: "GamerPower (game được tặng ngoài Steam và Epic)", sent: "Không gửi gì: đọc danh sách công khai các game được tặng." },
       ggDeals: { name: "GG.deals (không bắt buộc, dùng khóa của bạn)", sent: "Khóa của bạn (được mã hóa trên PC này) và mã số Steam của các game trong danh sách ước, mỗi ngày một lần, cùng các game bạn tìm trên cửa hàng." },

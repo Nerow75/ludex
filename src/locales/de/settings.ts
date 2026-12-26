@@ -468,7 +468,7 @@ export default {
         sent: "Die Konsole eines emulierten Spiels, um die Liste der Genres, Jahre und Studios zu lesen (höchstens einmal im Monat).",
       },
       wikipedia: { name: "Wikidata und Wikipedia", sent: "Titel und Konsolen emulierter Spiele, für Beschreibung, Studio und Jahr." },
-      epic: { name: "Epic Games Store (kostenlose Spiele)", sent: "Nichts: Die öffentliche Liste der kostenlosen Spiele wird gelesen, auf Französisch oder Englisch, Land Frankreich." },
+      epic: { name: "Epic Games Store (kostenlose Spiele)" },
       gridDb: { name: "SteamGridDB (optional, mit deinem Schlüssel)", sent: "Dein Schlüssel (auf diesem PC verschlüsselt) und der Titel des Spiels oder dein Suchtext, wenn du das Fenster „Bilder“ eines Spiels öffnest." },
       giveaways: { name: "GamerPower (Gratisspiele außerhalb von Steam und Epic)", sent: "Nichts: Die öffentliche Liste der Gratisspiele wird gelesen." },
       ggDeals: { name: "GG.deals (optional, mit deinem Schlüssel)", sent: "Dein Schlüssel (auf diesem PC verschlüsselt) und die Steam-Nummern der Spiele auf deiner Wunschliste, einmal täglich, sowie der Spiele, die du in den Stores suchst." },

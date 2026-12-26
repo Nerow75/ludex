@@ -1,4 +1,5 @@
 use crate::gog_online::vault::{self, GgDealsKey};
+use crate::country::{self, Country};
 use crate::{AppState, blocking, diagnostic, lock, wishlist};
 use serde::{Deserialize, Serialize};
 use serde_json::Value;
@@ -14,7 +15,8 @@ use tauri_plugin_opener::OpenerExt;
 const PRICES: &str = "https://api.gg.deals/v1/prices/by-steam-app-id/";
 const SITE: &str = "https://gg.deals/";
 const KEY_PAGE: &str = "https://gg.deals/api/";
-const REGION: &str = "fr";
+const REGIONS: [&str; 18] = ["AU", "BE", "BR", "CA", "CH", "DE", "DK", "ES", "FI", "FR", "GB", "IE", "IT", "NL", "NO", "PL", "SE", "US"];
+const PROBE_REGION: &str = "us";
 const PROBE: u32 = 620;
 const MAX_BODY: u64 = 2 * 1024 * 1024;
 const BATCH: usize = 100;
@@ -86,6 +88,8 @@ struct Entry {
 #[serde(default)]
 struct Cache {
     version: u32,
+    #[serde(default = "country::before_choice")]
+    country: String,
     items: BTreeMap<u32, Entry>,
     #[serde(skip)]
     retry: u64,
@@ -127,6 +131,15 @@ impl Cache {
 }
 
 impl Cache {
+    fn settle(&mut self, country: Country) -> bool {
+        if self.country == country.code {
+            return false;
+        }
+        self.country = country.code.to_string();
+        self.items.clear();
+        true
+    }
+
     fn tidy(&mut self, wished: &[u32], now: u64) {
         self.items.retain(|id, e| wished.contains(id) || now.saturating_sub(e.checked) < REFRESH_EVERY);
     }
@@ -134,6 +147,31 @@ impl Cache {
 
 fn with_cache<T: Default>(change: impl FnOnce(&mut Cache) -> T) -> T {
     CACHE.lock().unwrap_or_else(|e| e.into_inner()).as_mut().map(change).unwrap_or_default()
+}
+
+fn region_of(country: Country) -> Option<String> {
+    if REGIONS.contains(&country.code) {
+        return Some(country.code.to_ascii_lowercase());
+    }
+    let shared = match country.currency {
+        "EUR" => "eu",
+        "GBP" => "gb",
+        "CHF" => "ch",
+        _ => return None,
+    };
+    Some(shared.to_string())
+}
+
+pub fn covers(country: Country) -> bool {
+    region_of(country).is_some()
+}
+
+pub fn settle() {
+    with_cache(|c| {
+        if c.settle(country::current()) {
+            c.save();
+        }
+    });
 }
 
 fn page_ok(url: &str) -> bool {
@@ -169,9 +207,9 @@ fn parse(body: &str, asked: &[u32]) -> Result<BTreeMap<u32, Option<Deal>>, Failu
     Ok(asked.iter().map(|id| (*id, value["data"].get(id.to_string()).and_then(read_deal))).collect())
 }
 
-fn fetch_at(agent: &ureq::Agent, base: &str, key: &GgDealsKey, appids: &[u32]) -> Result<BTreeMap<u32, Option<Deal>>, Failure> {
+fn fetch_at(agent: &ureq::Agent, base: &str, key: &GgDealsKey, appids: &[u32], region: &str) -> Result<BTreeMap<u32, Option<Deal>>, Failure> {
     let ids: Vec<String> = appids.iter().map(u32::to_string).collect();
-    let response = match agent.get(base).query("key", &key.0).query("ids", &ids.join(",")).query("region", REGION).call() {
+    let response = match agent.get(base).query("key", &key.0).query("ids", &ids.join(",")).query("region", region).call() {
         Ok(r) if r.status() == 200 => r,
         Ok(r) => return Err(Failure::Status(r.status())),
         Err(ureq::Error::Status(400 | 401 | 403, _)) => return Err(Failure::Refused),
@@ -184,8 +222,8 @@ fn fetch_at(agent: &ureq::Agent, base: &str, key: &GgDealsKey, appids: &[u32]) -
     parse(&body, appids)
 }
 
-fn fetch(key: &GgDealsKey, appids: &[u32]) -> Result<BTreeMap<u32, Option<Deal>>, Failure> {
-    let result = fetch_at(&crate::net::agent(Duration::from_secs(15)), PRICES, key, appids);
+fn fetch(key: &GgDealsKey, appids: &[u32], region: &str) -> Result<BTreeMap<u32, Option<Deal>>, Failure> {
+    let result = fetch_at(&crate::net::agent(Duration::from_secs(15)), PRICES, key, appids, region);
     match &result {
         Ok(_) => diagnostic::ok(diagnostic::Service::GgDeals),
         Err(e) => diagnostic::failed(diagnostic::Service::GgDeals, e.message()),
@@ -199,6 +237,7 @@ pub fn init(data_dir: &Path) {
         Err(e) => log::warn!("Clé GG.deals non lue : {e}"),
     }
     *CACHE.lock().unwrap_or_else(|e| e.into_inner()) = Some(Cache::load(data_dir));
+    settle();
 }
 
 fn key() -> Option<GgDealsKey> {
@@ -230,9 +269,12 @@ pub fn compare(appids: &[u32]) {
 }
 
 fn keep(key: &GgDealsKey, appids: &[u32]) -> Result<(), Failure> {
-    let deals = fetch(key, appids);
+    let country = country::current();
+    let Some(region) = region_of(country) else { return Ok(()) };
+    let deals = fetch(key, appids, &region);
     let now = wishlist::now();
     with_cache(|c| match &deals {
+        Ok(_) if c.country != country.code => {}
         Ok(deals) => {
             c.items.extend(deals.iter().map(|(id, deal)| (*id, Entry { checked: now, deal: deal.clone() })));
             c.save();
@@ -298,7 +340,7 @@ pub async fn ggdeals_key_save(app: AppHandle, key: String) -> Result<KeyView, St
     crate::collections::check_input(&key)?;
     let key = key_ok(&key).map(GgDealsKey).ok_or_else(|| tr!("Clé invalide : copie-la en entier depuis GG.deals.", "Invalid key: copy all of it from GG.deals."))?;
     blocking(move || {
-        fetch(&key, &[PROBE]).map_err(Failure::message)?;
+        fetch(&key, &[PROBE], &region_of(country::current()).unwrap_or_else(|| PROBE_REGION.to_string())).map_err(Failure::message)?;
         vault::save_ggdeals_key(&vault::path_in(&app.state::<AppState>().data_dir), Some(&key))?;
         *lock(&KEY)? = Some(key);
         with_cache(|c| c.retry = 0);
@@ -399,14 +441,14 @@ mod tests {
     fn asks_with_the_key_and_reads_refusals() {
         let agent = || ureq::AgentBuilder::new().redirects(0).build();
         let (base, asked) = answer(200, BODY);
-        assert_eq!(fetch_at(&agent(), &base, &key(), &[620, 400]).unwrap().len(), 2);
+        assert_eq!(fetch_at(&agent(), &base, &key(), &[620, 400], "fr").unwrap().len(), 2);
         assert!(asked.join().unwrap().starts_with("GET /?key=abcdefghij0123456789&ids=620%2C400&region=fr "));
         for (status, failure) in [(401, Failure::Refused), (400, Failure::Refused), (429, Failure::Limit), (500, Failure::Status(500)), (302, Failure::Status(302))] {
             let (base, _asked) = answer(status, "{}");
-            assert_eq!(fetch_at(&agent(), &base, &key(), &[620]), Err(failure));
+            assert_eq!(fetch_at(&agent(), &base, &key(), &[620], "fr"), Err(failure));
         }
         let gone = TcpListener::bind("127.0.0.1:0").unwrap().local_addr().unwrap();
-        let error = fetch_at(&agent(), &format!("http://{gone}/"), &key(), &[620]).unwrap_err();
+        let error = fetch_at(&agent(), &format!("http://{gone}/"), &key(), &[620], "fr").unwrap_err();
         assert!(!error.message().contains("abcdefghij"), "la clé ne sort jamais dans une erreur");
         assert!(!format!("{:?}", key()).contains("abcdefghij"));
     }
@@ -416,6 +458,22 @@ mod tests {
         for bad in ["https://gg.deals/", "https://gg.deals/../x", "https://gg.deals/game/x?ref=1", "https://gg.deals.evil.example/a", "http://gg.deals/game/x/"] {
             assert!(!page_ok(bad), "{bad}");
         }
+    }
+
+    #[test]
+    fn region_follows_the_country_or_stays_unknown() {
+        let region = |code: &str| region_of(country::find(code).unwrap());
+        for (code, expected) in [("FR", "fr"), ("BR", "br"), ("PT", "eu"), ("LI", "ch"), ("JE", "gb"), ("US", "us")] {
+            assert_eq!(region(code).as_deref(), Some(expected), "{code}");
+        }
+        assert!(region("JP").is_none() && region("AR").is_none(), "pas de prix d'un autre pays");
+    }
+
+    #[test]
+    fn prices_of_another_country_are_dropped() {
+        let mut cache: Cache = serde_json::from_str(r#"{"version":2,"items":{"1":{"checked":5,"deal":null}}}"#).unwrap();
+        assert!(!cache.settle(country::find("FR").unwrap()) && cache.items.len() == 1, "cache d'avant ce réglage");
+        assert!(cache.settle(country::find("DE").unwrap()) && cache.items.is_empty());
     }
 
     #[test]
@@ -445,6 +503,6 @@ mod tests {
             println!("Pas de clé : LUDEX_GGDEALS_KEY absente");
             return;
         };
-        println!("{:?}", fetch(&key, &[620, 1_145_360, 999_999_999]).map_err(Failure::message));
+        println!("{:?}", fetch(&key, &[620, 1_145_360, 999_999_999], "fr").map_err(Failure::message));
     }
 }

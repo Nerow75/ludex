@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it } from "vitest";
 import type { DiscoverFind, WishPrice } from "./api";
-import { filtersFor, findLabel, heroOf, keeps, likesOf, rankFinds, reasonText, reviewsText, rowsOf, sharedTags, withoutOwned } from "./discover";
+import { filterLabel, filtersFor, findLabel, heroOf, keeps, likesOf, rankFinds, reasonText, reviewsText, rowsOf, sharedTags, withoutOwned } from "./discover";
 import { setLang } from "./i18n";
 import type { OwnedGame } from "./notInstalled";
 import { readTaste } from "./taste";
@@ -78,6 +78,13 @@ describe("filtres", () => {
     expect(titres("cheap")).toEqual(["Promo"]);
     expect(titres("free")).toEqual(["Gratuit"]);
     expect(titres("recent")).toEqual(["Récent"]);
+  });
+  it("le petit prix suit la monnaie du pays", () => {
+    const yens = (final: number) => idee("Yens", ["Roguelike"], { price: { ...prix(final), currency: "JPY" } });
+    expect([keeps("cheap", yens(150_000), NOW), keeps("cheap", yens(150_100), NOW)]).toEqual([true, false]);
+    expect(espaces(filterLabel("cheap", rankFinds([promo], taste)))).toBe("Moins de 10 €");
+    expect(espaces(filterLabel("cheap", rankFinds([yens(86_000)], taste)))).toBe("Moins de 1 500 JPY");
+    expect(filterLabel("sale", [])).toBe("En promo");
   });
   it("un filtre sans jeu n'est pas proposé", () => {
     expect(filtersFor(rankFinds([promo], taste), NOW)).toEqual([{ filter: "all", count: 1 }, { filter: "sale", count: 1 }, { filter: "cheap", count: 1 }]);

@@ -1,8 +1,8 @@
 //! Jeux gratuits de la semaine sur l'Epic Games Store, sans aucun compte.
 //!
 //! - Source : point d'entrée public de la boutique, celui que lit la page « Jeux gratuits »
-//!   (`store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=…&country=FR`), langue
-//!   de Ludex, pays France. Réponse : `data.Catalog.searchStore.elements`, une offre par élément,
+//!   (`store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=…&country=…`), langue
+//!   de Ludex, pays de `country.rs`. Réponse : `data.Catalog.searchStore.elements`, une offre par élément,
 //!   avec `promotions.promotionalOffers` (en cours) et `promotions.upcomingPromotionalOffers` (à
 //!   venir), chacune avec `startDate`, `endDate` (RFC 3339) et `discountSetting.discountPercentage`
 //!   = part du prix payée (0 = gratuit, 70 = 30 % de remise).
@@ -26,7 +26,7 @@
 
 use crate::i18n::Lang;
 use crate::library::Game;
-use crate::{diagnostic, lock};
+use crate::{country, diagnostic, lock};
 use serde::{Deserialize, Serialize};
 use std::io::Read;
 use std::path::{Path, PathBuf};
@@ -249,12 +249,12 @@ fn locale() -> &'static str {
 }
 
 /// Lit les offres gratuites de la boutique (aucun compte).
-pub fn fetch(agent: &ureq::Agent, now: u64) -> Result<Vec<Offer>, String> {
+pub fn fetch(agent: &ureq::Agent, now: u64, country: &str) -> Result<Vec<Offer>, String> {
     let response = agent
         .get(ENDPOINT)
         .query("locale", locale())
-        .query("country", "FR")
-        .query("allowCountries", "FR")
+        .query("country", country)
+        .query("allowCountries", country)
         .call()
         .map_err(|e| e.to_string())
         .and_then(|r| crate::net::checked(r, &[]))?;
@@ -277,6 +277,8 @@ pub struct Cache {
     /// Langue de la dernière lecture.
     #[serde(default)]
     locale: String,
+    #[serde(default = "country::before_choice")]
+    country: String,
     #[serde(default)]
     offers: Vec<Offer>,
     /// Dernière fournée signalée (ids des jeux gratuits du moment, triés).
@@ -309,10 +311,10 @@ impl Cache {
         std::fs::rename(&tmp, &self.path).map_err(|e| e.to_string())
     }
 
-    /// Faut-il relire ? Jamais lu, autre langue, plus de 6 h, ou une offre a commencé ou fini
+    /// Faut-il relire ? Jamais lu, autre langue ou pays, plus de 6 h, ou une offre a commencé ou fini
     /// depuis la dernière lecture (30 min plus tôt au moins).
-    pub fn due(&self, now: u64, locale: &str) -> bool {
-        if self.checked == 0 || self.locale != locale {
+    pub fn due(&self, now: u64, locale: &str, country: &str) -> bool {
+        if self.checked == 0 || self.locale != locale || self.country != country {
             return true;
         }
         let age = now.saturating_sub(self.checked);
@@ -320,10 +322,11 @@ impl Cache {
         age >= REFRESH_EVERY || (boundary && age >= AFTER_BOUNDARY)
     }
 
-    fn store(&mut self, offers: Vec<Offer>, now: u64, locale: &str) {
+    fn store(&mut self, offers: Vec<Offer>, now: u64, locale: &str, country: &str) {
         self.offers = offers;
         self.checked = now;
         self.locale = locale.to_string();
+        self.country = country.to_string();
     }
 
     /// Jeux gratuits du moment.
@@ -540,7 +543,7 @@ pub fn resolve(app: AppHandle) {
 /// Relit les offres si c'est dû, dans un fil.
 fn refresh(app: &AppHandle) {
     let Some(state) = app.try_state::<State>().filter(|_| watched(app)) else { return };
-    let due = lock(&state.cache).is_ok_and(|c| c.due(now(), locale()));
+    let due = lock(&state.cache).is_ok_and(|c| c.due(now(), locale(), country::current().code));
     if !due || state.busy.swap(true, Ordering::SeqCst) {
         return;
     }
@@ -558,11 +561,12 @@ fn refresh(app: &AppHandle) {
 
 fn read(state: &State) {
     let locale = locale();
-    match fetch(&agent(), now()) {
+    let country = country::current().code;
+    match fetch(&agent(), now(), country) {
         Ok(offers) => {
             diagnostic::ok(diagnostic::Service::EpicFree);
             if let Ok(mut cache) = lock(&state.cache) {
-                cache.store(offers, now(), locale);
+                cache.store(offers, now(), locale, country);
                 if let Err(e) = cache.save() {
                     log::warn!("Cache des jeux gratuits d'Epic non enregistré : {e}");
                 }
@@ -731,16 +735,17 @@ mod tests {
     #[test]
     fn relecture_quelques_fois_par_jour() {
         let mut cache = Cache::default();
-        assert!(cache.due(NOW, "fr"), "jamais lu");
+        assert!(cache.due(NOW, "fr", "FR"), "jamais lu");
         let mark = offer('a', "Mark of the Deep", at("2026-11-19T16:00:00Z"), at("2026-11-26T16:00:00Z"));
-        cache.store(vec![mark.clone()], NOW, "fr");
-        assert!(!cache.due(NOW + 3600, "fr"));
-        assert!(cache.due(NOW + 3600, "en-US"), "autre langue");
-        assert!(cache.due(NOW + REFRESH_EVERY, "fr"));
+        cache.store(vec![mark.clone()], NOW, "fr", "FR");
+        assert!(!cache.due(NOW + 3600, "fr", "FR"));
+        assert!(cache.due(NOW + 3600, "en-US", "FR"), "autre langue");
+        assert!(cache.due(NOW + 3600, "fr", "BR"), "autre pays");
+        assert!(cache.due(NOW + REFRESH_EVERY, "fr", "FR"));
         // Fin de l'offre : relue 30 min après la lecture au plus tôt.
-        cache.store(vec![mark.clone()], mark.end - 600, "fr");
-        assert!(!cache.due(mark.end + 60, "fr"), "trop tôt après la lecture");
-        assert!(cache.due(mark.end - 600 + AFTER_BOUNDARY, "fr"));
+        cache.store(vec![mark.clone()], mark.end - 600, "fr", "FR");
+        assert!(!cache.due(mark.end + 60, "fr", "FR"), "trop tôt après la lecture");
+        assert!(cache.due(mark.end - 600 + AFTER_BOUNDARY, "fr", "FR"));
     }
 
     #[test]
@@ -748,7 +753,7 @@ mod tests {
         let mut cache = Cache::default();
         let a = offer('a', "Mark of the Deep", NOW - 100, NOW + 100);
         let b = offer('b', "Bread and Fred", NOW + 100, NOW + 900);
-        cache.store(vec![a.clone(), b.clone()], NOW, "fr");
+        cache.store(vec![a.clone(), b.clone()], NOW, "fr", "FR");
         let batch = cache.fresh_batch(NOW, &[]).unwrap();
         assert_eq!(batch, vec![a.clone()]);
         assert!(cache.fresh_batch(NOW + 50, &[]).is_none(), "même fournée");
@@ -758,7 +763,7 @@ mod tests {
         assert!(cache.fresh_batch(NOW + 1000, &[]).is_none());
         // Jeu déjà à soi : fournée notée mais rien à signaler.
         let mut cache = Cache::default();
-        cache.store(vec![a.clone()], NOW, "fr");
+        cache.store(vec![a.clone()], NOW, "fr", "FR");
         let games = [game(Platform::Epic, "Sugar", "Mark of the Deep™")];
         assert!(cache.fresh_batch(NOW, &games).is_none());
         assert!(cache.fresh_batch(NOW, &[]).is_none(), "fournée déjà notée");
@@ -780,6 +785,7 @@ mod tests {
             ],
             NOW,
             "fr",
+            "FR",
         );
         let v = view(&cache, &games, NOW, false);
         let titles: Vec<&str> = v.items.iter().map(|i| i.title.as_str()).collect();
@@ -799,7 +805,7 @@ mod tests {
         bad.slug = "../x".into();
         let mut odd_image = offer('c', "Image", NOW, NOW + 10);
         odd_image.image = Some("https://evil.example/a.png".into());
-        cache.store(vec![good.clone(), bad, odd_image], NOW, "fr");
+        cache.store(vec![good.clone(), bad, odd_image], NOW, "fr", "FR");
         cache.save().unwrap();
         let again = Cache::load(&dir);
         assert_eq!(again.offers.len(), 2);
@@ -841,7 +847,7 @@ mod tests {
     #[ignore]
     fn epic_free_this_pc() {
         let started = std::time::Instant::now();
-        let offers = fetch(&agent(), now()).expect("boutique Epic");
+        let offers = fetch(&agent(), now(), "FR").expect("boutique Epic");
         println!("{} offres en {:?} (launcher Epic : {})", offers.len(), started.elapsed(), launcher_installed());
         for o in &offers {
             let state = if o.current(now()) { "gratuit jusqu'au" } else { "bientôt, jusqu'au" };

@@ -468,7 +468,7 @@ export default {
         sent: "De console van een geëmuleerde game, om de lijst met genres, jaren en studio’s te lezen (hooguit één keer per maand).",
       },
       wikipedia: { name: "Wikidata en Wikipedia", sent: "Titels en consoles van geëmuleerde games, voor hun beschrijving, studio en jaar." },
-      epic: { name: "Epic Games Store (gratis games)", sent: "Niets: leest de openbare lijst met gratis games, in het Frans of Engels, land Frankrijk." },
+      epic: { name: "Epic Games Store (gratis games)" },
       gridDb: { name: "SteamGridDB (optioneel, met je sleutel)", sent: "Je sleutel (versleuteld op deze pc) en de titel van de game of de tekst waarop je zoekt, als je het venster “Afbeeldingen” van een game opent." },
       giveaways: { name: "GamerPower (gratis games buiten Steam en Epic)", sent: "Niets: leest de openbare lijst met weggegeven games." },
       ggDeals: { name: "GG.deals (optioneel, met je sleutel)", sent: "Je sleutel (versleuteld op deze pc) en de Steam-nummers van de games op je verlanglijst, één keer per dag, en van de games die je in de winkels zoekt." },

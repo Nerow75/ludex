@@ -261,6 +261,7 @@ export default {
       hidden: "cachés ré-afficher",
       discord: "présence statut",
       stores: "promo prix gratuits revendeurs clés",
+      country: "pays région monnaie devise prix euro dollar",
       accounts: "connexion gog epic steam clé api",
       notifications: "alertes",
       copies: "sauvegarde automatique",

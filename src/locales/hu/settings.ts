@@ -467,7 +467,7 @@ export default {
         sent: "Az emulált játék konzolja, a műfajok, évek és stúdiók listájának beolvasásához (legfeljebb havonta egyszer).",
       },
       wikipedia: { name: "Wikidata és Wikipédia", sent: "Az emulált játékok címei és konzoljai, a leíráshoz, a stúdióhoz és a megjelenési évhez." },
-      epic: { name: "Epic Games Store (ingyenes játékok)", sent: "Semmi: beolvassa az ingyenes játékok nyilvános listáját, franciául vagy angolul, Franciaország országbeállítással." },
+      epic: { name: "Epic Games Store (ingyenes játékok)" },
       gridDb: { name: "SteamGridDB (nem kötelező, a saját kulcsoddal)", sent: "A kulcsod (ezen a PC-n titkosítva) és a játék címe vagy a keresett szöveg, amikor megnyitod egy játék „Képek” ablakát." },
       giveaways: { name: "GamerPower (ajándékjátékok a Steamen és az Epicen kívül)", sent: "Semmi: beolvassa az ajándékjátékok nyilvános listáját." },
       ggDeals: { name: "GG.deals (nem kötelező, a saját kulcsoddal)", sent: "A kulcsod (ezen a PC-n titkosítva) és a játékok Steam-számai: naponta egyszer a kívánságlistádon lévőké, valamint azoké, amelyekre az áruházakban rákeresel." },

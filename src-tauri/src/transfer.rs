@@ -929,6 +929,7 @@ pub async fn apply_import(app: AppHandle, mode: Mode) -> Result<ImportDone, Stri
         settings::apply_theme(&app, &theme);
         crate::accessibility::apply(&app, &theme);
         settings::apply_language(&app);
+        crate::country::apply(&app);
         settings::refresh_discord(&app);
         settings::publish(&app)?;
         Ok(ImportDone { scan, summary, backup: backup_name })

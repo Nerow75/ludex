@@ -64,7 +64,7 @@ const settings = {
   launchAtStartup: false, keepInTray: true, savesDir: words.saves as string, autoSaves: true, launchScreen: true, disabledSources: [] as string[], hiddenGames: 0,
   version: __VERSION__, betaUpdates: false, notifications: { download: true, news: false, lowDisk: true, update: true, savesError: true, sale: true, freeGames: true } as Record<string, boolean>,
   notificationsBlocked: false, discordPresence: false, discordHideName: false, discordAvailable: true, customThemes: [] as { id: string }[], customTheme: null as string | null,
-  couchBackdrop: "still", couchFullscreen: false, textSize: "100", motion: "system", editions: null, watchGiveaways: true, watchPrices: true, showKeyshops: false, discover: false, askResume: true,
+  couchBackdrop: "still", couchFullscreen: false, textSize: "100", motion: "system", editions: null, watchGiveaways: true, watchPrices: true, showKeyshops: false, discover: false, country: "system", countryResolved: "FR", countries: ["FR"], pricesCompared: true, askResume: true,
 };
 type Settings = typeof settings;
 const change = <K extends keyof Settings>(key: K, value: Settings[K]) => {
@@ -362,6 +362,7 @@ const ANSWERS: Record<string, Answer> = {
   set_notification: ({ kind, value }) => change("notifications", { ...settings.notifications, [kind]: value }),
   set_store_watch: ({ kind, value }) => change(({ giveaways: "watchGiveaways", prices: "watchPrices", keyshops: "showKeyshops", discover: "discover" } as const)[kind as "prices"], value),
   set_ask_resume: ({ value }) => change("askResume", value),
+  set_country: ({ country }) => change("country", country),
   set_launch_at_startup: ({ value }) => change("launchAtStartup", value),
   set_keep_in_tray: ({ value }) => change("keepInTray", value),
   set_discord_hide_name: ({ value }) => change("discordHideName", value),

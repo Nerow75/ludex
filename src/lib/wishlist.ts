@@ -5,19 +5,23 @@ import { freeDay } from "./freeGames";
 import { locale, nf, t } from "./i18n";
 
 const formats = new Map<string, Intl.NumberFormat>();
+/** Monnaies sans centimes dans la boutique Steam (même liste que `WHOLE` de `country.rs`). */
+const WHOLE = new Set(["CLP", "COP", "CRC", "IDR", "INR", "JPY", "KRW", "KZT", "PHP", "RUB", "TWD", "UYU", "VND"]);
 
 /**
  * « 7,99 € » (« €7.99 » en anglais) : montant écrit dans la langue de l'interface, monnaie telle que
  * Rust la donne ; monnaie inconnue de `Intl` : « 7,99 XYZ ».
  */
-export function formatPrice(cents: number, currency: string): string {
-  const key = `${locale()}|${currency}`;
+export function formatPrice(cents: number, currency: string, round = false): string {
+  const digits = cents % 100 === 0 && (round || WHOLE.has(currency)) ? 0 : 2;
+  const key = `${locale()}|${currency}|${digits}`;
+  const options = { minimumFractionDigits: digits, maximumFractionDigits: digits };
   let format = formats.get(key);
   if (!format) {
     try {
-      format = new Intl.NumberFormat(locale(), { style: "currency", currency });
+      format = new Intl.NumberFormat(locale(), { style: "currency", currency, ...options });
     } catch {
-      return `${nf({ minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(cents / 100)} ${currency}`;
+      return `${nf(options).format(cents / 100)} ${currency}`;
     }
     formats.set(key, format);
   }
@@ -84,7 +88,7 @@ export function priceView(item: Pick<WishItem, "price" | "offer">): PriceView {
     };
   }
   const w = t.library.wishlist;
-  const note = item.offer === "noPrice" ? w.noPrice : item.offer === "unavailable" ? w.unavailable : w.unknownPrice;
+  const note = item.offer === "noPrice" ? w.noPrice : item.offer === "unavailable" ? w.notSoldHere : w.unknownPrice;
   return { now: null, discount: null, was: null, note };
 }
 
@@ -101,12 +105,12 @@ export function lowestText(item: Pick<WishItem, "lowest">): string | null {
   return item.lowest ? t.library.wishlist.lowest(formatPrice(item.lowest.final, item.lowest.currency)) : null;
 }
 
-/** « Ajouté il y a 3 jours, à 24,50 € » (prix d'alors s'il diffère d'aujourd'hui). */
+/** « Ajouté il y a 3 jours, à 24,50 € » (prix d'alors s'il diffère d'aujourd'hui, jamais dans la monnaie d'un autre pays). */
 export function addedText(item: Pick<WishItem, "added" | "addedPrice" | "price">): string {
   const w = t.library.wishlist;
   const when = item.added > 0 ? w.addedWhen(relativeTime(item.added)) : w.addedOn;
   const then = item.addedPrice;
-  if (!then || (item.price && item.price.final === then.final && item.price.currency === then.currency)) return when;
+  if (!then || (item.price && (item.price.currency !== then.currency || item.price.final === then.final))) return when;
   return w.addedAt(when, formatPrice(then.final, then.currency));
 }
 

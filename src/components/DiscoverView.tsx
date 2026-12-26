@@ -13,7 +13,7 @@ import {
   type DiscoverPlan,
   type Game,
 } from "../lib/api";
-import { filtersFor, findLabel, heroOf, keeps, likesOf, priceOf, rankFinds, reasonText, reviewsText, rowsOf, sharedTags, withoutOwned, type DiscoverFilter, type Pick } from "../lib/discover";
+import { filterLabel, filtersFor, findLabel, heroOf, keeps, likesOf, priceOf, rankFinds, reasonText, reviewsText, rowsOf, sharedTags, withoutOwned, type DiscoverFilter, type Pick } from "../lib/discover";
 import { freeChecked } from "../lib/freeGames";
 import { formatNumber, t } from "../lib/i18n";
 import { mergeOwned } from "../lib/notInstalled";
@@ -252,7 +252,7 @@ function Ideas({ ctx, games, taste, data, onError, onReload, onStop }: IdeasProp
         <div className="chips discover__filters" role="group" aria-label={d.filter}>
           {filters.map((f) => (
             <button key={f.filter} type="button" className="chip" data-nav aria-pressed={f.filter === active} onClick={() => { setFilter(f.filter); setShown(GRID_STEP); }}>
-              {d.filters[f.filter]}<em>{formatNumber(f.count)}</em>
+              {filterLabel(f.filter, picks)}<em>{formatNumber(f.count)}</em>
             </button>
           ))}
         </div>
@@ -270,7 +270,7 @@ function Ideas({ ctx, games, taste, data, onError, onReload, onStop }: IdeasProp
         ))}
       {active !== "all" && (
         <>
-          <ul className="discover__grid" aria-label={d.filters[active]}>
+          <ul className="discover__grid" aria-label={filterLabel(active, picks)}>
             {kept.slice(0, shown).map((p) => <Card key={p.find.appid} pick={p} taste={taste} acts={acts} why />)}
           </ul>
           {kept.length > shown && <button type="button" className="btn-ghost discover__more" data-nav onClick={() => setShown((n) => n + GRID_STEP)}>{d.more(Math.min(GRID_STEP, kept.length - shown))}</button>}

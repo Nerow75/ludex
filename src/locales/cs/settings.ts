@@ -470,7 +470,7 @@ export default {
         sent: "Konzole emulované hry, kvůli načtení jejího seznamu žánrů, roků a studií (nejvýše jednou měsíčně).",
       },
       wikipedia: { name: "Wikidata a Wikipedie", sent: "Názvy a konzole emulovaných her, kvůli jejich popisu, studiu a roku." },
-      epic: { name: "Epic Games Store (hry zdarma)", sent: "Nic: přečte se veřejný seznam her zdarma, francouzsky nebo anglicky, pro zemi Francie." },
+      epic: { name: "Epic Games Store (hry zdarma)" },
       gridDb: { name: "SteamGridDB (nepovinné, s vaším klíčem)", sent: "Váš klíč (na tomto PC zašifrovaný) a název hry nebo hledaný text, když u hry otevřete okno „Obrázky“." },
       giveaways: { name: "GamerPower (hry zdarma mimo Steam a Epic)", sent: "Nic: přečte se veřejný seznam her zdarma." },
       ggDeals: { name: "GG.deals (nepovinné, s vaším klíčem)", sent: "Váš klíč (na tomto PC zašifrovaný) a čísla her na Steamu: jednou denně her z vašeho seznamu přání a také her, které hledáte v obchodech." },

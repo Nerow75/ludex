@@ -467,7 +467,7 @@ export default {
         sent: "模拟器游戏所属的主机，用于读取其类型、年份和开发商列表（每月最多一次）。",
       },
       wikipedia: { name: "Wikidata 和维基百科", sent: "模拟器游戏的名称和主机，用于获取简介、开发商和年份。" },
-      epic: { name: "Epic Games Store（免费游戏）", sent: "不发送任何内容：读取公开的免费游戏列表，语言为法语或英语，国家为法国。" },
+      epic: { name: "Epic Games Store（免费游戏）" },
       gridDb: { name: "SteamGridDB（可选，需要你的密钥）", sent: "你的密钥（在这台电脑上加密保存），以及游戏名称或搜索的文字，仅在你打开游戏的“图片”窗口时发送。" },
       giveaways: { name: "GamerPower（Steam 和 Epic 以外免费赠送的游戏）", sent: "不发送任何内容：读取公开的免费赠送游戏列表。" },
       ggDeals: { name: "GG.deals（可选，需要你的密钥）", sent: "你的密钥（在这台电脑上加密保存），以及愿望单游戏的 Steam 编号（每天一次）和你在商店中搜索的游戏的 Steam 编号。" },

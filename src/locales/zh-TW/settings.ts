@@ -468,7 +468,7 @@ export default {
         sent: "模擬遊戲的主機，用來讀取其類型、年份與工作室清單（每月最多一次）。",
       },
       wikipedia: { name: "Wikidata 與維基百科", sent: "模擬遊戲的名稱與主機，用來取得簡介、工作室與年份。" },
-      epic: { name: "Epic Games Store（免費遊戲）", sent: "不傳送任何資料：以法文或英文讀取公開的免費遊戲清單，國家為法國。" },
+      epic: { name: "Epic Games Store（免費遊戲）" },
       gridDb: { name: "SteamGridDB（選用，需使用你的金鑰）", sent: "你的金鑰（已在這台電腦上加密），以及遊戲名稱或搜尋的文字，僅在你開啟遊戲的「圖片」視窗時傳送。" },
       giveaways: { name: "GamerPower（Steam 與 Epic 以外免費贈送的遊戲）", sent: "不傳送任何資料：讀取公開的免費贈送遊戲清單。" },
       ggDeals: { name: "GG.deals（選用，需使用你的金鑰）", sent: "你的金鑰（已在這台電腦上加密），以及願望清單中遊戲的 Steam 編號（每天一次），還有你在商店中搜尋的遊戲的 Steam 編號。" },

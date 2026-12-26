@@ -1322,7 +1322,14 @@ export interface SettingsInfo {
   watchPrices: boolean;
   showKeyshops: boolean;
   discover: boolean;
+  /** Pays des prix : `system` (région de Windows) ou un code de `countries`. */
+  country: string;
+  countryResolved: string;
+  countries: string[];
+  /** GG.deals donne des prix pour ce pays. */
+  pricesCompared: boolean;
 }
+export const setCountry = (country: string) => invoke<SettingsInfo>("set_country", { country });
 export type StoreWatch = "giveaways" | "prices" | "keyshops" | "discover";
 export const setStoreWatch = (kind: StoreWatch, value: boolean) => invoke<SettingsInfo>("set_store_watch", { kind, value });
 /** Fond du mode canapé : image fixe (par défaut), dérive lente, particules, dégradé qui respire. */
@@ -1673,7 +1680,7 @@ export interface WishItem {
   addedPrice: WishPrice | null;
   /** Dernier prix connu. */
   price: WishPrice | null;
-  /** `price` : en vente ; `noPrice` : gratuit ou pas encore en vente ; `unavailable` : retiré ou pas vendu en France ; `unknown` : jamais relu. */
+  /** `price` : en vente ; `noPrice` : gratuit ou pas encore en vente ; `unavailable` : retiré ou pas vendu dans le pays choisi ; `unknown` : jamais relu. */
   offer: "price" | "noPrice" | "unavailable" | "unknown";
   /** Plus bas prix vu, seulement s'il est sous le prix actuel. */
   lowest: WishPrice | null;

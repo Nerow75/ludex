@@ -44,15 +44,17 @@ Every request goes straight from your PC to the service, over HTTPS, without coo
 
 ### Steam (no account)
 
+**Country for prices**: the country picked in Settings > Accounts and Discord, otherwise the one of the Windows region, read on your PC (two-letter code, for example `FR`). It goes with the price and giveaway requests to Steam, Epic Games and GG.deals. Other requests keep country `FR`.
+
 | Host and address | When | Sent |
 | --- | --- | --- |
 | `store.steampowered.com/api/storesearch` | After a scan, for each non-Steam game without a cover | Game title, language, country `FR` |
 | `store.steampowered.com/api/storesearch` | When "Not installed" opens, for each owned Ubisoft or Amazon Games title whose image isn't known (80 at most at a time, each title kept) | Game title, language, country `FR` |
-| `api.steampowered.com/IStoreQueryService/SearchSuggestions` | When a game's "Images" window opens and at each search in it, to suggest images (every game, including emulated games and games added by hand) | Game title or the text you typed (100 characters at most), language, country `FR` |
-| `api.steampowered.com/IStoreQueryService/SearchSuggestions` | When you search for a game in the wishlist | The text you typed (one line, 100 characters at most), language, country `FR` |
+| `api.steampowered.com/IStoreQueryService/SearchSuggestions` | When a game's "Images" window opens and at each search in it, to suggest images (every game, including emulated games and games added by hand) | Game title or the text you typed (100 characters at most), language, country for prices |
+| `api.steampowered.com/IStoreQueryService/SearchSuggestions` | When you search for a game in the wishlist | The text you typed (one line, 100 characters at most), language, country for prices |
 | `store.steampowered.com/api/appdetails` | When a game's Overview tab opens (system requirements, kept 30 days) | The game's Steam number (appid), language |
-| `api.steampowered.com/IStoreBrowseService/GetItems` | Wishlist prices: once a day, and shortly after a known sale ends; never if you turn off "Track the prices of my wishlist" | Steam numbers of the wishlist games, language, country `FR` |
-| `api.steampowered.com/IStoreQueryService/Query` | "Discover" page, only after you agree on the page or in Settings: when it opens, once a day at most, six questions at most. When off, the saved ideas are erased from your PC | The numbers of the Steam genres of the games you like (for example "Roguelite", shown before you agree), language, country `FR`. Never your games, your playtime or your account |
+| `api.steampowered.com/IStoreBrowseService/GetItems` | Wishlist prices: once a day, and shortly after a known sale ends; never if you turn off "Track the prices of my wishlist" | Steam numbers of the wishlist games, language, country for prices |
+| `api.steampowered.com/IStoreQueryService/Query` | "Discover" page, only after you agree on the page or in Settings: when it opens, once a day at most, six questions at most. When off, the saved ideas are erased from your PC | The numbers of the Steam genres of the games you like (for example "Roguelite", shown before you agree), language, country for prices. Never your games, your playtime or your account |
 | `api.steampowered.com/IStoreBrowseService/GetItems` | After a scan (game details, image paths), kept 30 days; in a game's "Images" window, for the games found | Steam numbers of the games, language, country `FR` |
 | `api.steampowered.com/IStoreService/GetTagList` | At most every 30 days | Language |
 | `api.steampowered.com/ISteamNews/GetNewsForApp` | When a game page opens (if its news is over 6 h old), and once a day for "Playing" games | The game's Steam number |
@@ -70,13 +72,13 @@ Every request goes straight from your PC to the service, over HTTPS, without coo
 
 | Host | When | Sent |
 | --- | --- | --- |
-| `store-site-backend-static.ak.epicgames.com/freeGamesPromotions` | When the "Wishlist" section opens, and in the background (every 6 h at most, shortly after an offer starts or ends) if the "Free games on Epic" notification is on | Ludex language (`fr` or `en-US`) and country `FR`; nothing else |
+| `store-site-backend-static.ak.epicgames.com/freeGamesPromotions` | When the "Wishlist" section opens, and in the background (every 6 h at most, shortly after an offer starts or ends) if the "Free games on Epic" notification is on | Ludex language (`fr` or `en-US`) and country for prices; nothing else |
 
 ### Games given away by other stores (no account)
 
 | Host | When | Sent |
 | --- | --- | --- |
-| `api.steampowered.com/IStoreQueryService/Query` | At the same moments as Epic free games (every 6 h at most) | Nothing about you: the question "which paid games are given away right now", language, country `FR` |
+| `api.steampowered.com/IStoreQueryService/Query` | At the same moments as Epic free games (every 6 h at most) | Nothing about you: the question "which paid games are given away right now", language, country for prices |
 | `www.gamerpower.com/api/giveaways` | At the same moments | Nothing: a fixed address, the same for everyone |
 
 [GamerPower](https://www.gamerpower.com) is an independent site that keeps the list of games given away (GOG, Ubisoft, EA, Battle.net, itch.io, DRM-free games). Its page opens in your browser only if you click "View offer" or its name; it may earn a commission there on its own links, Ludex adds none and earns nothing. "Show games given away" (Settings, Accounts and Discord) turns off all these reads, Epic's included.
@@ -141,7 +143,7 @@ Only if you paste your personal GG.deals key in Settings > Accounts and Discord 
 
 | Host | When | Sent |
 | --- | --- | --- |
-| `api.gg.deals/v1/prices/by-steam-app-id` | When the key is saved, then at most once a day per game followed or found by a search, as long as price tracking is on | Your key, the Steam numbers of these games, region `fr` |
+| `api.gg.deals/v1/prices/by-steam-app-id` | When the key is saved, then at most once a day per game followed or found by a search, as long as price tracking is on | Your key, the Steam numbers of these games, region of the country for prices (no request if GG.deals doesn't cover it) |
 
 "Get a key" opens `gg.deals/api` in your browser; clicking a compared price, or "Compare prices" (offered even without a key), opens the game's page on `gg.deals`. That site may earn a commission on its own links to the stores; Ludex adds none and earns nothing.
 

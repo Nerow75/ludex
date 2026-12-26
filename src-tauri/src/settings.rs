@@ -6,6 +6,7 @@
 //! Chaque changement, d'ici ou du menu de la zone de notification, est annoncé par l'événement
 //! `settings-changed` : la page ouverte et la fenêtre de recherche rapide (thème) suivent.
 
+use crate::country;
 use crate::i18n::{self, Lang, Language};
 use crate::library::{Platform, ScanResult};
 use crate::store::{Accent, Settings, Theme};
@@ -36,6 +37,10 @@ pub struct SettingsInfo {
     language: Language,
     /// Langue effective (celle de Windows résolue), pour le front.
     language_resolved: Lang,
+    country: country::Choice,
+    country_resolved: &'static str,
+    countries: Vec<&'static str>,
+    prices_compared: bool,
     /// Raccourci au format du plugin (« Alt+Space »), vide si désactivé.
     quick_shortcut: String,
     /// Le même, lisible (« Alt+Espace », « Désactivé »).
@@ -96,6 +101,10 @@ fn info<R: Runtime>(app: &AppHandle<R>) -> Result<SettingsInfo, String> {
         accent: s.accent,
         language: s.language,
         language_resolved: i18n::current(),
+        country: s.country,
+        country_resolved: country::current().code,
+        countries: country::codes(),
+        prices_compared: crate::ggdeals::covers(country::current()),
         quick_shortcut: s.quick_shortcut.clone(),
         quick_shortcut_label: quick::label(&s.quick_shortcut),
         launch_at_startup,
@@ -331,6 +340,13 @@ pub fn set_store_watch(app: AppHandle, kind: StoreWatch, value: bool) -> Result<
     publish(&app)
 }
 
+#[tauri::command]
+pub fn set_country(app: AppHandle, country: country::Choice) -> Result<SettingsInfo, String> {
+    update_settings(&app, |s| s.country = country);
+    country::apply(&app);
+    publish(&app)
+}
+
 /// Statut Discord : réglage enregistré puis repris par le fil `ludex-discord` (activité posée ou
 /// effacée tout de suite si une partie est en cours).
 #[tauri::command]
@@ -480,6 +496,10 @@ mod tests {
             accent: Accent::Pink,
             language: Language::En,
             language_resolved: Lang::En,
+            country: country::Choice::System,
+            country_resolved: "BR",
+            countries: vec!["BR"],
+            prices_compared: true,
             quick_shortcut: "Alt+Space".into(),
             quick_shortcut_label: quick::label("Alt+Space"),
             launch_at_startup: false,
@@ -510,7 +530,7 @@ mod tests {
             editions: None,
         };
         let text = serde_json::to_string(&info).unwrap();
-        for part in [r#""theme":"system""#, r#""accent":"pink""#, r#""language":"en""#, r#""languageResolved":"en""#, r#""quickShortcutLabel":"Alt+Espace""#, r#""disabledSources":["epic"]"#, r#""hiddenGames":2"#, r#""betaUpdates":true"#, r#""launchScreen":false"#, r#""askResume":true"#, r#""news":false"#, r#""notificationsBlocked":true"#, r#""discordPresence":true"#, r#""discordHideName":false"#, r#""discordAvailable":false"#, r#""customThemes":[]"#, r#""customTheme":null"#, r#""couchBackdrop":"breathe""#, r#""couchFullscreen":true"#, r#""textSize":"130""#, r#""motion":"reduced""#] {
+        for part in [r#""theme":"system""#, r#""accent":"pink""#, r#""language":"en""#, r#""languageResolved":"en""#, r#""country":"system""#, r#""countryResolved":"BR""#, r#""pricesCompared":true"#, r#""quickShortcutLabel":"Alt+Espace""#, r#""disabledSources":["epic"]"#, r#""hiddenGames":2"#, r#""betaUpdates":true"#, r#""launchScreen":false"#, r#""askResume":true"#, r#""news":false"#, r#""notificationsBlocked":true"#, r#""discordPresence":true"#, r#""discordHideName":false"#, r#""discordAvailable":false"#, r#""customThemes":[]"#, r#""customTheme":null"#, r#""couchBackdrop":"breathe""#, r#""couchFullscreen":true"#, r#""textSize":"130""#, r#""motion":"reduced""#] {
             assert!(text.contains(part), "{text}");
         }
     }

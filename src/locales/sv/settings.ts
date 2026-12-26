@@ -468,7 +468,7 @@ export default {
         sent: "Konsolen för ett emulerat spel, för att läsa dess lista över genrer, år och studior (högst en gång i månaden).",
       },
       wikipedia: { name: "Wikidata och Wikipedia", sent: "Titlar och konsoler för emulerade spel, för beskrivning, studio och år." },
-      epic: { name: "Epic Games Store (gratisspel)", sent: "Inget: läser den offentliga listan över gratisspel, på franska eller engelska, land Frankrike." },
+      epic: { name: "Epic Games Store (gratisspel)" },
       gridDb: { name: "SteamGridDB (valfritt, med din nyckel)", sent: "Din nyckel (krypterad på den här datorn) och spelets titel eller söktexten, när du öppnar fönstret ”Bilder” för ett spel." },
       giveaways: { name: "GamerPower (spel som ges bort utanför Steam och Epic)", sent: "Inget: läser den offentliga listan över spel som ges bort." },
       ggDeals: { name: "GG.deals (valfritt, med din nyckel)", sent: "Din nyckel (krypterad på den här datorn) och Steam-numren för spelen i din önskelista, en gång om dagen, och för spelen du söker efter i butikerna." },
