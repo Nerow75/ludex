@@ -322,6 +322,10 @@ main > * + * { margin-top: var(--site-gap); }
   .top .btn { padding-inline: var(--lx-space-4); }
   .top .btn svg { display: none; }
 }
+@media (max-width: 335px) {
+  .top .wrap { gap: var(--lx-space-2); }
+  .top .btn { padding-inline: var(--lx-space-3); }
+}
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
