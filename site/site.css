@@ -317,6 +317,11 @@ main > * + * { margin-top: var(--site-gap); }
   .tv__logo { max-width: 62%; }
   .tv__row li { width: 30%; }
 }
+@media (max-width: 400px) {
+  .top .wrap { gap: var(--lx-space-3); }
+  .top .btn { padding-inline: var(--lx-space-4); }
+  .top .btn svg { display: none; }
+}
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
