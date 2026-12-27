@@ -118,6 +118,17 @@ export default {
     lifespan: "Spiellänge",
     rating: "Bestbewertet",
   },
+  sortReversed: { title: "Z → A" },
+  sortWay: {
+    recent: ["Neueste zuerst", "Älteste zuerst"],
+    playtime: ["Meistgespielte zuerst", "Wenigstgespielte zuerst"],
+    title: ["A bis Z", "Z bis A"],
+    size: ["Größte zuerst", "Kleinste zuerst"],
+    year: ["Neueste zuerst", "Älteste zuerst"],
+    achievements: ["Höchster Fortschritt zuerst", "Geringster Fortschritt zuerst"],
+    lifespan: ["Kürzeste zuerst", "Längste zuerst"],
+    rating: ["Beste Wertung zuerst", "Schlechteste Wertung zuerst"],
+  },
   sortMeta: {
     unknownYear: "Jahr unbekannt",
     achievements: (count: string) => `${count} Errungenschaften`,

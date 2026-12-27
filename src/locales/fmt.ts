@@ -21,9 +21,11 @@ export type Forms = Partial<Record<Intl.LDMLPluralRule, string>>;
 
 export function speak(locale: string) {
   const rules = new Intl.PluralRules(locale);
+  const lists = new Intl.ListFormat(locale);
   return {
     num: (n: number, options?: Intl.NumberFormatOptions) => format(locale, n, options),
     pl: (n: number, forms: Forms) => forms[rules.select(n)] ?? forms.other ?? forms.many ?? "",
+    list: (items: string[]) => lists.format(items),
   };
 }
 

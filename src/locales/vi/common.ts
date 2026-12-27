@@ -118,6 +118,17 @@ export default {
     lifespan: "Thời gian phá đảo",
     rating: "Điểm cao nhất",
   },
+  sortReversed: { title: "Z → A" },
+  sortWay: {
+    recent: ["Mới nhất trước", "Cũ nhất trước"],
+    playtime: ["Chơi nhiều nhất trước", "Chơi ít nhất trước"],
+    title: ["Từ A đến Z", "Từ Z đến A"],
+    size: ["Lớn nhất trước", "Nhỏ nhất trước"],
+    year: ["Mới ra mắt trước", "Ra mắt lâu nhất trước"],
+    achievements: ["Tiến độ cao nhất trước", "Tiến độ thấp nhất trước"],
+    lifespan: ["Ngắn nhất trước", "Dài nhất trước"],
+    rating: ["Điểm cao nhất trước", "Điểm thấp nhất trước"],
+  },
   sortMeta: {
     unknownYear: "Không rõ năm",
     achievements: (count: string) => `${count} thành tựu`,

@@ -118,6 +118,17 @@ export default {
     lifespan: "クリア時間",
     rating: "評価の高い順",
   },
+  sortReversed: { title: "タイトルの逆順" },
+  sortWay: {
+    recent: ["新しい順", "古い順"],
+    playtime: ["プレイ時間の長い順", "プレイ時間の短い順"],
+    title: ["昇順", "降順"],
+    size: ["容量の大きい順", "容量の小さい順"],
+    year: ["発売日の新しい順", "発売日の古い順"],
+    achievements: ["達成率の高い順", "達成率の低い順"],
+    lifespan: ["クリア時間の短い順", "クリア時間の長い順"],
+    rating: ["評価の高い順", "評価の低い順"],
+  },
   sortMeta: {
     unknownYear: "発売年不明",
     achievements: (count: string) => `実績 ${count}`,

@@ -118,6 +118,17 @@ export default {
     lifespan: "破關時間",
     rating: "評分最高",
   },
+  sortReversed: { title: "Z → A" },
+  sortWay: {
+    recent: ["最近的優先", "最舊的優先"],
+    playtime: ["玩最久的優先", "玩最少的優先"],
+    title: ["A 到 Z", "Z 到 A"],
+    size: ["最大的優先", "最小的優先"],
+    year: ["最新推出的優先", "最早推出的優先"],
+    achievements: ["進度最高的優先", "進度最低的優先"],
+    lifespan: ["流程最短的優先", "流程最長的優先"],
+    rating: ["評分最高的優先", "評分最低的優先"],
+  },
   sortMeta: {
     unknownYear: "年份不明",
     achievements: (count: string) => `成就 ${count}`,

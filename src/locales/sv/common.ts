@@ -118,6 +118,17 @@ export default {
     lifespan: "Tid att klara",
     rating: "Högst betyg",
   },
+  sortReversed: { title: "Ö → A" },
+  sortWay: {
+    recent: ["Senaste först", "Äldsta först"],
+    playtime: ["Mest spelade först", "Minst spelade först"],
+    title: ["A till Ö", "Ö till A"],
+    size: ["Största först", "Minsta först"],
+    year: ["Nyaste först", "Äldsta först"],
+    achievements: ["Längst komna först", "Minst avklarade först"],
+    lifespan: ["Kortaste först", "Längsta först"],
+    rating: ["Högst betyg först", "Lägst betyg först"],
+  },
   sortMeta: {
     unknownYear: "Okänt år",
     achievements: (count: string) => `${count} prestationer`,
