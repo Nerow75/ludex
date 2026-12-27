@@ -41,9 +41,9 @@ const fr = {
       {
         id: "pour-toi",
         name: "Accueil",
-        alt: "Accueil de Ludex : Terraria proposé pour ce soir, des jeux pour quarante-cinq minutes et les parties à reprendre",
+        alt: "Accueil de Ludex : Elden Ring à platiner avec trois succès à viser, des jeux pour quarante-cinq minutes et les parties à reprendre",
         items: [
-          { title: "Une idée pour ce soir", text: "Ludex te propose un jeu d'après ce que tu aimes lancer." },
+          { title: "Ton platine en cours", text: "Choisis un jeu à finir à 100 %. À chaque partie, Ludex te donne trois succès à viser." },
           { title: "Tu n'as que 45 minutes ?", text: "Dis combien de temps tu as : il sort les jeux dont une partie tient dedans." },
           { title: "Ta partie en cours", text: "Tes derniers jeux t'attendent, prêts à repartir d'un clic." },
         ],
@@ -64,7 +64,7 @@ const fr = {
         alt: "Page de Hades dans Ludex : temps de jeu, note laissée en quittant, succès et durée de vie",
         items: [
           { title: "Où tu en étais", text: "Laisse-toi un mot en quittant une partie. Il t'attend quand tu y reviens, même des mois après." },
-          { title: "Tes heures et tes succès", text: "Le temps passé sur chaque jeu, tes succès Steam et GOG, et des conseils pour aller jusqu'à 100 %." },
+          { title: "Un succès te bloque ?", text: "Sur plusieurs grands jeux, une astuce t'attend sous son nom. Ce qui dévoile l'histoire reste caché tant que tu ne cliques pas." },
           { title: "Est-ce qu'il va tourner ?", text: "Ce que le jeu demande, comparé à ce que ton PC a vraiment." },
         ],
       },
@@ -271,9 +271,9 @@ const en: SiteTexts = {
       {
         id: "pour-toi",
         name: "Home",
-        alt: "Ludex home: Terraria suggested for tonight, games that fit in forty-five minutes and games to jump back into",
+        alt: "Ludex home: Elden Ring to platinum with three achievements to aim for, games that fit in forty-five minutes and games to jump back into",
         items: [
-          { title: "An idea for tonight", text: "Ludex suggests a game based on what you like to play." },
+          { title: "Your platinum in progress", text: "Pick a game to finish at 100%. Each time you play, Ludex gives you three achievements to aim for." },
           { title: "Only got 45 minutes?", text: "Say how much time you have: it brings out the games you can fit in." },
           { title: "Pick up where you left off", text: "Your latest games are waiting, one click away." },
         ],
@@ -294,7 +294,7 @@ const en: SiteTexts = {
         alt: "Hades page in Ludex: playtime, the note left when quitting, achievements and time to beat",
         items: [
           { title: "Where you left off", text: "Leave yourself a note when you stop playing. It is there when you come back, even months later." },
-          { title: "Your hours and achievements", text: "Time spent on each game, your Steam and GOG achievements, and advice for going all the way to 100%." },
+          { title: "Stuck on an achievement?", text: "In several big games, a tip is waiting under its name. Anything that spoils the story stays hidden until you click." },
           { title: "Will it run?", text: "What the game asks for, compared with what your PC really has." },
         ],
       },
