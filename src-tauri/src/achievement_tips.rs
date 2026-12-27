@@ -9,7 +9,14 @@ use std::collections::{BTreeMap, HashSet};
 use tauri::{AppHandle, Manager};
 use tauri_plugin_opener::OpenerExt;
 
-const FILES: &[(u32, &str)] = &[(367_520, include_str!("achievement_tips/367520.json"))];
+const FILES: &[(u32, &str)] = &[
+    (367_520, include_str!("achievement_tips/367520.json")),
+    (413_150, include_str!("achievement_tips/413150.json")),
+    (1_086_940, include_str!("achievement_tips/1086940.json")),
+    (1_091_500, include_str!("achievement_tips/1091500.json")),
+    (1_145_360, include_str!("achievement_tips/1145360.json")),
+    (1_245_620, include_str!("achievement_tips/1245620.json")),
+];
 const MAX_REVEALED: usize = 1000;
 
 #[derive(Deserialize)]

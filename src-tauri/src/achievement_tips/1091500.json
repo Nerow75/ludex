@@ -1,0 +1,86 @@
+{
+  "appid": 1091500,
+  "game": "Cyberpunk 2077",
+  "checked": "2026-12-27",
+  "hidden": {
+    "TheFool": {"fr": "Le Fou", "en": "The Fool"},
+    "TheLovers": {"fr": "Les Amants", "en": "The Lovers"},
+    "TheHermit": {"fr": "L'Ermite", "en": "The Hermit"},
+    "TheWheelOfFortune": {"fr": "La Roue de la Fortune", "en": "The Wheel of Fortune"},
+    "TheHightPriestess": {"fr": "La Papesse", "en": "The High Priestess"},
+    "TheDevil": {"fr": "Le Diable", "en": "The Devil"},
+    "TheStar": {"fr": "L'Étoile", "en": "The Star"},
+    "TheSun": {"fr": "Le Soleil", "en": "The Sun"},
+    "Temperance": {"fr": "Tempérance", "en": "Temperance"},
+    "FollowingTheRiver": {"fr": "Protéger et servir", "en": "To Protect and Serve"},
+    "BornToBeWild": {"fr": "Aux mauvaises décisions !", "en": "To Bad Decisions!"},
+    "UnderPressure": {"fr": "Judy and the City", "en": "Judy vs Night City"},
+    "QueenOfTheHighway": {"fr": "Car j'étais sur la route", "en": "Life of the Road"},
+    "BushidoAndChill": {"fr": "Bushido and Chill", "en": "Bushido and Chill"},
+    "KingOfTheCups": {"fr": "Roi de Coupe", "en": "King of Cups"},
+    "KingOfThePentacles": {"fr": "Roi de Pentacle", "en": "King of Pentacles"},
+    "KingOfTheWands": {"fr": "Roi de Bâton", "en": "King of Wands"},
+    "KingOfTheSwords": {"fr": "Roi d'Épées", "en": "King of Swords"},
+    "TheTower": {"fr": "La Tour", "en": "The Tower"},
+    "Kingmaker": {"fr": "Le roi est mort, vive le roi", "en": "Spin Doctor"},
+    "IHateSpider": {"fr": "Arachnophobie", "en": "Arachnophobia"}
+  },
+  "tips": [
+    {
+      "achievement": "TheDevil",
+      "missable": true,
+      "tip": {"fr": "Un personnage doit être encore en vie à la fin. Le jeu ne te dit pas que tu peux le sauver, et après la mission c'est trop tard.", "en": "One character must still be alive at the end. The game does not tell you that you can save them, and after the mission it is too late."},
+      "spoiler": {"fr": "Dans Search and Destroy, quand le sol s'écroule, ne suis pas le marqueur : remonte à l'étage sauver Takemura. Plus tard, dans Nocturne Op55N1, choisis de faire confiance à Arasaka sur le balcon.", "en": "In Search and Destroy, when the floor collapses, don't follow the marker: go back upstairs and save Takemura. Later, in Nocturne Op55N1, choose to trust Arasaka on the balcony."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/cyberpunk-2077-how-to-save-takemura-in-search-and-destroy"},
+        {"name": "Player Assist", "url": "https://playerassist.com/should-you-save-takemura-in-cyberpunk-2077-answered/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/9144-cyberpunk-2077.html"}
+      ]
+    },
+    {
+      "achievement": "TheStar",
+      "tip": {"fr": "Cette fin s'ouvre si tu as terminé les missions d'un personnage. Garde une sauvegarde avant le dernier grand choix : elle sert aussi pour d'autres fins.", "en": "This ending opens if you have finished one character's missions. Keep a save from before the last big choice: it works for other endings too."},
+      "spoiler": {"fr": "Termine les missions de Panam. Dans Nocturne Op55N1, sur le balcon, choisis de l'appeler. À la fin, reprends ton corps.", "en": "Finish Panam's missions. In Nocturne Op55N1, on the balcony, choose to call her. At the end, go back to your body."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/cyberpunk-2077-all-endings-and-how-to-unlock-them"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/9144-cyberpunk-2077.html"}
+      ]
+    },
+    {
+      "achievement": "TheSun",
+      "tip": {"fr": "Cette fin s'ouvre si tu as terminé les missions d'un personnage. Garde une sauvegarde avant le dernier grand choix : elle sert aussi pour d'autres fins.", "en": "This ending opens if you have finished one character's missions. Keep a save from before the last big choice: it works for other endings too."},
+      "spoiler": {"fr": "Termine les missions de Rogue. Dans Nocturne Op55N1, sur le balcon, laisse Johnny et Rogue mener l'attaque.", "en": "Finish Rogue's missions. In Nocturne Op55N1, on the balcony, let Johnny and Rogue lead the attack."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/cyberpunk-2077-all-endings-and-how-to-unlock-them"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/9144-cyberpunk-2077.html"}
+      ]
+    },
+    {
+      "achievement": "Temperance",
+      "tip": {"fr": "Tout se décide à la toute fin. Garde une sauvegarde avant le dernier grand choix pour voir aussi les autres fins.", "en": "It is all decided at the very end. Keep a save from before the last big choice so you can see the other endings too."},
+      "spoiler": {"fr": "Prends la route de Panam ou celle de Rogue sur le balcon. À la fin, laisse ton corps à Johnny.", "en": "Take Panam's route or Rogue's on the balcony. At the end, leave your body to Johnny."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/cyberpunk-2077-all-endings-and-how-to-unlock-them"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/9144-cyberpunk-2077.html"}
+      ]
+    },
+    {
+      "achievement": "NeverFadeAway",
+      "missable": true,
+      "tip": {"fr": "L'arme de Johnny se gagne dans une mission annexe où tu peux aussi la refuser. Prends-la.", "en": "Johnny's gun comes from a side mission where you can also turn it down. Take it."},
+      "spoiler": {"fr": "Termine Tapeworm pour lancer Chippin' In. À la fin de cette mission, choisis de prendre l'arme.", "en": "Finish Tapeworm to start Chippin' In. At the end of that mission, choose to take the gun."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/cyberpunk-2077-all-ps5-ps4-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Player Assist", "url": "https://playerassist.com/cyberpunk-2077-how-to-get-johnny-silverhand-weapon/"}
+      ]
+    },
+    {
+      "achievement": "TwoHeadsOneBullet",
+      "tip": {"fr": "Cherche deux policiers côte à côte dans la rue : ils bougent peu. Aligne leurs têtes et tire avec un vrai fusil de précision.", "en": "Look for two police officers side by side in the street: they barely move. Line up their heads and shoot with a real sniper rifle."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/cyberpunk-2077-all-ps5-ps4-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Player Assist", "url": "https://playerassist.com/cyberpunk-2077-two-heads-one-bullet-trophy-guide/"}
+      ]
+    }
+  ]
+}

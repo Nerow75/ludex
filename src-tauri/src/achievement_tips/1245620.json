@@ -1,0 +1,226 @@
+{
+  "appid": 1245620,
+  "game": "Elden Ring",
+  "checked": "2026-12-27",
+  "hidden": {
+    "ACH01": {"fr": "Seigneur d'Elden", "en": "Elden Lord"},
+    "ACH02": {"fr": "Âge des étoiles", "en": "Age of the Stars"},
+    "ACH03": {"fr": "Seigneur de la Flamme exaltée", "en": "Lord of Frenzied Flame"},
+    "ACH04": {"fr": "Godrick, le porteur de fragment", "en": "Shardbearer Godrick"},
+    "ACH05": {"fr": "Radahn, le porteur de fragment", "en": "Shardbearer Radahn"},
+    "ACH06": {"fr": "Morgott, le porteur de fragment", "en": "Shardbearer Morgott"},
+    "ACH07": {"fr": "Rykard, le porteur de fragment", "en": "Shardbearer Rykard"},
+    "ACH08": {"fr": "Malenia, la porteuse de fragment", "en": "Shardbearer Malenia"},
+    "ACH09": {"fr": "Mohg, le porteur de fragment", "en": "Shardbearer Mohg"},
+    "ACH10": {"fr": "Maliketh la Lame d'ébène", "en": "Maliketh the Black Blade"},
+    "ACH11": {"fr": "Hoarah Loux le Guerrier", "en": "Hoarah Loux, Warrior"},
+    "ACH12": {"fr": "Placidusax, seigneur draconique", "en": "Dragonlord Placidusax"},
+    "ACH18": {"fr": "Rennala, reine de la pleine lune", "en": "Rennala, Queen of the Full Moon"},
+    "ACH19": {"fr": "Fortissax la Liche draconique", "en": "Lichdragon Fortissax"},
+    "ACH20": {"fr": "Duo sanctechair", "en": "Godskin Duo"},
+    "ACH21": {"fr": "Géant de feu", "en": "Fire Giant"},
+    "ACH22": {"fr": "Soldat draconide de Nokstella", "en": "Dragonkin Soldier of Nokstella"},
+    "ACH23": {"fr": "Esprit ancestral royal", "en": "Regal Ancestor Spirit"},
+    "ACH24": {"fr": "Gargouilles vaillantes", "en": "Valiant Gargoyles"},
+    "ACH25": {"fr": "Margit le Déchu", "en": "Margit, the Fell Omen"},
+    "ACH26": {"fr": "Loup cramoisi de Radagon", "en": "Red Wolf of Radagon"},
+    "ACH27": {"fr": "Noble sanctechair", "en": "Godskin Noble"},
+    "ACH28": {"fr": "Makar le Dragon du magma", "en": "Magma Wyrm Makar"},
+    "ACH29": {"fr": "Godfrey, premier Seigneur d'Elden", "en": "Godfrey, First Elden Lord"},
+    "ACH30": {"fr": "Mohg le Réprouvé", "en": "Mohg, the Omen"},
+    "ACH31": {"fr": "Larme imitatrice", "en": "Mimic Tear"},
+    "ACH32": {"fr": "Loretta, chevaleresse de l'Arbre-Sacré", "en": "Loretta, Knight of the Haligtree"},
+    "ACH33": {"fr": "Astel le Rejeton du vide", "en": "Astel, Naturalborn of the Void"},
+    "ACH34": {"fr": "Chimère léonine", "en": "Leonine Misbegotten"},
+    "ACH35": {"fr": "Loretta, chevaleresse royale", "en": "Royal Knight Loretta"},
+    "ACH36": {"fr": "Elemer du Roncier", "en": "Elemer of the Briar"},
+    "ACH37": {"fr": "Esprit ancestral", "en": "Ancestor Spirit"},
+    "ACH38": {"fr": "Commandant Niall", "en": "Commander Niall"},
+    "ACH39": {"fr": "Bastion de la Table ronde", "en": "Roundtable Hold"},
+    "ACH40": {"fr": "Rune majeure", "en": "Great Rune"},
+    "ACH41": {"fr": "Embraser l'Arbre-Monde", "en": "Erdtree Aflame"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH14",
+      "missable": true,
+      "tip": {"fr": "Il y en a neuf. L'une d'elles se perd quand l'histoire transforme la capitale : prends-la dès que tu peux entrer dans la ville.", "en": "There are nine of them. One is lost when the story changes the capital: grab it as soon as you can enter the city."},
+      "spoiler": {"fr": "C'est l'Éclair de Gransax, à Leyndell, capitale royale. Il est posé sur la lance géante plantée dans la ville, et un ascenseur t'y mène.", "en": "It is the Bolt of Gransax, in Leyndell, Royal Capital. It lies on the giant spear stuck in the city, and a lift takes you there."},
+      "sources": [
+        {"name": "GameCompletion", "url": "https://gamecompletion.net/elden-ring/achievements/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/elden-ring-all-legendary-armament-locations"}
+      ]
+    },
+    {
+      "achievement": "ACH15",
+      "tip": {"fr": "Il y en a six, et aucun ne se perd. L'un d'eux demande d'aller presque au bout d'une longue quête annexe.", "en": "There are six, and none can be lost. One of them needs you to get almost to the end of a long side quest."},
+      "spoiler": {"fr": "C'est la quête de Ranni. Elle ouvre le plateau où ces cendres t'attendent.", "en": "It is Ranni's quest. It opens the plateau where these ashes are waiting."},
+      "sources": [
+        {"name": "GameCompletion", "url": "https://gamecompletion.net/elden-ring/achievements/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/elden-ring-all-legendary-ashen-remains-locations"}
+      ]
+    },
+    {
+      "achievement": "ACH17",
+      "tip": {"fr": "Il y en a huit, et aucun ne se perd. L'un d'eux n'apparaît que tard, quand l'histoire a changé un lieu que tu connais déjà.", "en": "There are eight, and none can be lost. One only appears late, once the story has changed a place you already know."},
+      "spoiler": {"fr": "La Faveur de l'Arbre-Monde +2 se trouve dans la capitale couverte de cendres. Des esprits d'arbre la gardent.", "en": "Erdtree's Favor +2 is in the capital once it is covered in ash. Tree spirits guard it."},
+      "sources": [
+        {"name": "GameCompletion", "url": "https://gamecompletion.net/elden-ring/achievements/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/elden-ring-all-legendary-talismans-locations"}
+      ]
+    },
+    {
+      "achievement": "ACH16",
+      "tip": {"fr": "L'un des sorts demande de suivre la quête d'une magicienne. Quand tu trouves un sort très rare, retourne le lui montrer.", "en": "One of the spells needs you to follow a sorceress's quest. When you find a very rare spell, go back and show it to her."},
+      "spoiler": {"fr": "Reçois le sort d'Azur, montre-le à Sellen, puis sers-toi de l'objet qu'elle te donne pour ouvrir la grotte scellée où t'attend Lusat.", "en": "Get the spell from Azur, show it to Sellen, then use the item she gives you to open the sealed cave where Lusat is waiting."},
+      "sources": [
+        {"name": "GameCompletion", "url": "https://gamecompletion.net/elden-ring/achievements/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/elden-ring-how-to-complete-sorceress-sellens-quest"}
+      ]
+    },
+    {
+      "achievement": "ACH13",
+      "tip": {"fr": "Choisis une seule arme et garde tes pierres pour elle. Les armes spéciales utilisent d'autres pierres que les armes normales, et l'établi du début du jeu ne suffit pas.", "en": "Pick a single weapon and keep your stones for it. Special weapons use different stones from normal ones, and the table from the start of the game is not enough."},
+      "sources": [
+        {"name": "GameCompletion", "url": "https://gamecompletion.net/elden-ring/achievements/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/elden-ring-how-to-upgrade-weapons-and-armour"}
+      ]
+    },
+    {
+      "achievement": "ACH02",
+      "tip": {"fr": "Cette fin vient d'une longue quête annexe. Suis-la jusqu'au bout.", "en": "This ending comes from a long side quest. Follow it to the very end."},
+      "spoiler": {"fr": "C'est la quête de Ranni. Elle se termine sous une cathédrale, où tu lui remets son anneau.", "en": "It is Ranni's quest. It ends below a cathedral, where you give her the ring."},
+      "sources": [
+        {"name": "GameCompletion", "url": "https://gamecompletion.net/elden-ring/achievements/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/elden-ring-how-to-complete-ranni-the-witchs-quest"}
+      ]
+    },
+    {
+      "achievement": "ACH05",
+      "tip": {"fr": "Ce combat n'est pas ouvert tout de suite. Il faut avancer dans l'histoire ou dans une quête annexe.", "en": "This fight is not open right away. You need to move forward in the story or in a side quest."},
+      "spoiler": {"fr": "Atteins le plateau d'Altus ou avance dans la quête de Ranni : un festival commence alors au château de Caelid, et la route vers l'arène s'ouvre.", "en": "Reach the Altus Plateau or move Ranni's quest forward: a festival then starts at the castle in Caelid, and the way to the arena opens."},
+      "sources": [
+        {"name": "GameCompletion", "url": "https://gamecompletion.net/elden-ring/bosses/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/elden-ring-how-to-complete-redmane-castle"}
+      ]
+    },
+    {
+      "achievement": "ACH08",
+      "tip": {"fr": "Deux moitiés d'un objet ouvrent la route. Elles sont loin l'une de l'autre, dans deux régions différentes.", "en": "Two halves of one item open the way. They are far apart, in two different regions."},
+      "spoiler": {"fr": "C'est le Médaillon secret de l'Arbre-Sacré. Une moitié est au village des Albinauriques, dans un grand pot à frapper. L'autre est dans le château au nord des Cimes des Géants, après son boss. Brandis-le ensuite au Grand ascenseur de Rold.", "en": "It is the Haligtree Secret Medallion. One half is in the Village of the Albinaurics, inside a large pot you need to hit. The other is in the castle north of the Mountaintops of the Giants, past its boss. Then hoist it at the Grand Lift of Rold."},
+      "sources": [
+        {"name": "GameCompletion", "url": "https://gamecompletion.net/elden-ring/bosses/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/elden-ring-how-to-reach-miquellas-haligtree-using-the-grand-lift-of-rold"}
+      ]
+    },
+    {
+      "achievement": "ACH32",
+      "tip": {"fr": "Deux moitiés d'un objet ouvrent la route. Elles sont loin l'une de l'autre, dans deux régions différentes.", "en": "Two halves of one item open the way. They are far apart, in two different regions."},
+      "spoiler": {"fr": "C'est le Médaillon secret de l'Arbre-Sacré. Une moitié est au village des Albinauriques, dans un grand pot à frapper. L'autre est dans le château au nord des Cimes des Géants, après son boss. Brandis-le ensuite au Grand ascenseur de Rold.", "en": "It is the Haligtree Secret Medallion. One half is in the Village of the Albinaurics, inside a large pot you need to hit. The other is in the castle north of the Mountaintops of the Giants, past its boss. Then hoist it at the Grand Lift of Rold."},
+      "sources": [
+        {"name": "GameCompletion", "url": "https://gamecompletion.net/elden-ring/bosses/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/elden-ring-how-to-reach-miquellas-haligtree-using-the-grand-lift-of-rold"}
+      ]
+    },
+    {
+      "achievement": "ACH09",
+      "tip": {"fr": "Deux routes mènent à ce combat. L'une passe par une région secrète, l'autre par la quête d'un personnage.", "en": "Two routes lead to this fight. One goes through a secret region, the other through a character's quest."},
+      "spoiler": {"fr": "Prends le portail à l'ouest des Champs de neige consacrés, ou termine la quête de Varré : il te donne un objet qui te téléporte au palais Mohgwyn.", "en": "Take the waygate in the west of the Consecrated Snowfield, or finish Varré's quest: he gives you an item that teleports you to Mohgwyn Palace."},
+      "sources": [
+        {"name": "GameCompletion", "url": "https://gamecompletion.net/elden-ring/bosses/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/elden-ring-how-to-reach-mohgwyn-palace"}
+      ]
+    },
+    {
+      "achievement": "ACH12",
+      "tip": {"fr": "Ce combat est caché. Le chemin part d'un point de grâce de fin de jeu et descend par des rebords.", "en": "This fight is hidden. The way starts from a late-game Site of Grace and goes down along ledges."},
+      "spoiler": {"fr": "À Farum Azula, pars du point de grâce près du grand pont, prends l'ascenseur vers le bas et sors. Saute de rebord en rebord, puis allonge-toi dans le creux vide.", "en": "In Crumbling Farum Azula, start from the Beside the Great Bridge grace, take the lift down and go outside. Drop from ledge to ledge, then lie down in the empty hollow."},
+      "sources": [
+        {"name": "GameCompletion", "url": "https://gamecompletion.net/elden-ring/bosses/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/how-to-beat-dragonlord-placidusax-in-elden-ring/"}
+      ]
+    },
+    {
+      "achievement": "ACH19",
+      "missable": true,
+      "tip": {"fr": "Ce combat se trouve au bout de la quête d'un personnage. Ne le tue pas, même si le jeu t'en laisse l'occasion.", "en": "This fight is at the end of a character's quest. Don't kill them, even if the game gives you the chance."},
+      "spoiler": {"fr": "C'est la quête de Fia. Donne-lui la Marque maudite de mort, trouvée pendant la quête de Ranni. Recharge la zone, touche Fia pendant qu'elle dort et entre dans son rêve.", "en": "It is Fia's quest. Give her the Cursemark of Death, found during Ranni's quest. Reload the area, touch Fia while she sleeps and enter her dream."},
+      "sources": [
+        {"name": "GameCompletion", "url": "https://gamecompletion.net/elden-ring/bosses/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/elden-ring-how-to-complete-fias-quest"}
+      ]
+    },
+    {
+      "achievement": "ACH33",
+      "tip": {"fr": "Une longue quête annexe mène à ce combat, loin sous terre.", "en": "A long side quest leads to this fight, deep underground."},
+      "spoiler": {"fr": "Suis la quête de Ranni jusqu'à un lac souterrain dangereux. Au bout, allonge-toi dans le cercueil près de la cascade.", "en": "Follow Ranni's quest to a dangerous underground lake. At the far end, lie down in the coffin by the waterfall."},
+      "sources": [
+        {"name": "GameCompletion", "url": "https://gamecompletion.net/elden-ring/bosses/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/elden-ring-how-to-complete-ranni-the-witchs-quest"}
+      ]
+    },
+    {
+      "achievement": "ACH23",
+      "tip": {"fr": "Allume tous les feux de la zone, puis cherche une grande dépouille.", "en": "Light every fire in the area, then look for a large set of remains."},
+      "spoiler": {"fr": "À Nokron, allume les six piliers. Touche ensuite la dépouille pour lancer le combat.", "en": "In Nokron, light the six pillars. Then touch the remains to start the fight."},
+      "sources": [
+        {"name": "GameCompletion", "url": "https://gamecompletion.net/elden-ring/bosses/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/beat-regal-ancestor-spirit-elden-ring/"}
+      ]
+    },
+    {
+      "achievement": "ACH31",
+      "tip": {"fr": "Ce combat est sous terre. L'entrée n'existe pas au début du jeu.", "en": "This fight is underground. The entrance does not exist at the start of the game."},
+      "spoiler": {"fr": "Bats Radahn : un cratère s'ouvre alors en Nécrolimbe, au sud des Bois brumeux. Il mène à Nokron.", "en": "Beat Radahn: a crater then opens in Limgrave, south of Mistwood. It leads to Nokron."},
+      "sources": [
+        {"name": "GameCompletion", "url": "https://gamecompletion.net/elden-ring/bosses/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/elden-ring-how-to-complete-nokron-eternal-city-and-find-the-fingerslayer-blade"}
+      ]
+    },
+    {
+      "achievement": "ACH24",
+      "tip": {"fr": "Continue à descendre sous la ville souterraine.", "en": "Keep going down below the underground city."},
+      "spoiler": {"fr": "Le combat est près d'un grand aqueduc, plus bas que Nokron.", "en": "The fight is at the Siofra Aqueduct, further down than Nokron."},
+      "sources": [
+        {"name": "GameCompletion", "url": "https://gamecompletion.net/elden-ring/bosses/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/how-to-beat-valiant-gargoyles-in-elden-ring/"}
+      ]
+    },
+    {
+      "achievement": "ACH28",
+      "tip": {"fr": "Ce combat se trouve au bout d'une longue montée.", "en": "This fight is at the end of a long climb."},
+      "spoiler": {"fr": "Au nord de Liurnia, entre dans le ravin et grimpe jusqu'en haut des ruines.", "en": "In the north of Liurnia, enter the ravine and climb to the top of the ruins."},
+      "sources": [
+        {"name": "GameCompletion", "url": "https://gamecompletion.net/elden-ring/bosses/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/beat-magma-wyrm-makar-elden-ring/"}
+      ]
+    },
+    {
+      "achievement": "ACH34",
+      "tip": {"fr": "Ce combat donne aussi une arme qui compte pour un autre succès.", "en": "This fight also gives a weapon that counts towards another achievement."},
+      "spoiler": {"fr": "Va au château tout au sud de la Péninsule larmoyante. Le boss laisse l'une des neuf armes légendaires.", "en": "Go to the castle at the southern end of the Weeping Peninsula. The boss drops one of the nine legendary armaments."},
+      "sources": [
+        {"name": "GameCompletion", "url": "https://gamecompletion.net/elden-ring/bosses/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/elden-ring-how-to-beat-leonine-misbegotten"}
+      ]
+    },
+    {
+      "achievement": "ACH36",
+      "tip": {"fr": "Ce combat donne aussi une arme qui compte pour un autre succès.", "en": "This fight also gives a weapon that counts towards another achievement."},
+      "spoiler": {"fr": "Va au bout du grand château du plateau d'Altus. Le boss laisse l'une des neuf armes légendaires.", "en": "Go to the end of the Shaded Castle, on the Altus Plateau. The boss drops one of the nine legendary armaments."},
+      "sources": [
+        {"name": "GameCompletion", "url": "https://gamecompletion.net/elden-ring/bosses/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/elden-ring-how-to-beat-elemer-of-the-briar"}
+      ]
+    },
+    {
+      "achievement": "ACH38",
+      "tip": {"fr": "Ne saute pas ce combat : il ouvre aussi la route vers une région secrète.", "en": "Don't skip this fight: it also opens the way to a secret region."},
+      "spoiler": {"fr": "Va au château au nord des Cimes des Géants. Après le combat, monte prendre la moitié gauche du Médaillon secret de l'Arbre-Sacré.", "en": "Go to the castle north of the Mountaintops of the Giants. After the fight, climb up to take the left half of the Haligtree Secret Medallion."},
+      "sources": [
+        {"name": "GameCompletion", "url": "https://gamecompletion.net/elden-ring/bosses/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/elden-ring-how-to-complete-castle-sol"}
+      ]
+    }
+  ]
+}

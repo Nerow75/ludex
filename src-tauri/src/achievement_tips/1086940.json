@@ -1,0 +1,112 @@
+{
+  "appid": 1086940,
+  "game": "Baldur's Gate 3",
+  "checked": "2026-12-27",
+  "hidden": {
+    "BG3_Quest02": {"fr": "De Charybde en Scylla", "en": "The Plot Thickens"},
+    "BG3_Quest03": {"fr": "La cité vous attend", "en": "The City Awaits"},
+    "BG3_Quest04": {"fr": "Tout est bien qui finit bien", "en": "All's Well That Ends Well"},
+    "BG3_Quest05": {"fr": "Le pouvoir absolu corrompt totalement", "en": "Absolute Power Corrupts"},
+    "BG3_Quest06": {"fr": "Héros des Royaumes Oubliés", "en": "Hero of the Forgotten Realms"},
+    "BG3_Quest07": {"fr": "Les péchés du père", "en": "Sins of the Father"},
+    "BG3_Quest08": {"fr": "Cérémorphose", "en": "Ceremorphosis"},
+    "BG3_Quest11": {"fr": "La puissance de l'esprit", "en": "Expand Your Mind"},
+    "BG3_Quest18": {"fr": "Deux mains, sinon rien", "en": "You Have Two Hands for a Reason"},
+    "BG3_Quest19": {"fr": "Concours de grossièretés", "en": "Rude, Crude, and Full of Attitude"},
+    "BG3_Quest20": {"fr": "Forgé dans le sang et le feu", "en": "Forged in Blood and Fire"},
+    "BG3_Quest21": {"fr": "Sous les verrous", "en": "Under Lock and Key"},
+    "BG3_Quest22": {"fr": "Je refuse qu'on l'enferme !", "en": "She Cannot Be Caged!"},
+    "BG3_Quest23": {"fr": "Prise de sang", "en": "Taking Blood"},
+    "BG3_Quest24": {"fr": "On ne laisse personne", "en": "Leave No One Behind"},
+    "BG3_Quest25": {"fr": "Meurtres en série à la Porte de Baldur", "en": "Murder in Baldur's Gate"},
+    "BG3_Quest26": {"fr": "L'amour dans la tête", "en": "Mind Blown"},
+    "BG3_Quest32": {"fr": "Omelette géante", "en": "Pest Control"},
+    "BG3_Quest33": {"fr": "Complètement marteau", "en": "A Grym Fate"},
+    "BG3_Quest36": {"fr": "Aucun repas gratuit", "en": "No Free Lunches"},
+    "BG3_Quest38": {"fr": "Premier sang", "en": "First Blood"},
+    "BG3_Quest39": {"fr": "Interfectorem Draconis", "en": "Interfectorem Draconis"},
+    "BG3_Quest46": {"fr": "Reprisage de la Trame", "en": "Repairing the Weave"},
+    "BG3_Quest47": {"fr": "Le courroux de la reine-liche", "en": "The Lich-Queen's Wrath"},
+    "BG3_Quest48": {"fr": "La fleur de la nuit", "en": "To Bloom in Darkest Night"},
+    "BG3_Quest49": {"fr": "Chaud, le rendez-vous !", "en": "Hot Date"},
+    "BG3_Quest50": {"fr": "Juste pour goûter", "en": "Just a Nibble"},
+    "BG3_Quest51": {"fr": "Écrit en tout petit", "en": "Loophole"},
+    "BG3_Quest52": {"fr": "Pulsions dévorantes", "en": "Embrace Your Urge"}
+  },
+  "tips": [
+    {
+      "achievement": "BG3_Quest31",
+      "missable": true,
+      "tip": {"fr": "Ce combat a lieu pendant le prologue et ne revient pas. Bats-le avant de quitter le vaisseau.", "en": "This fight takes place in the prologue and never comes back. Beat him before you leave the ship."},
+      "spoiler": {"fr": "Un flagelleur mental se bat déjà contre lui. Profites-en pour concentrer toutes tes attaques sur Zhalk.", "en": "A mind flayer is already fighting him. Use that to focus all your attacks on Zhalk."},
+      "sources": [
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Commander_Zhalk"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/8667-baldurs-gate-3.html"}
+      ]
+    },
+    {
+      "achievement": "BG3_Quest35",
+      "tip": {"fr": "Plus tu portes d'or, plus elle est dangereuse. Vide ta bourse avant de lui parler.", "en": "The more gold you carry, the more dangerous she is. Empty your purse before you talk to her."},
+      "spoiler": {"fr": "Élimine d'abord les créatures qui flottent autour d'elle, sans te faire voir : chacune lui donne de la vie en plus.", "en": "Take out the Visages around her first, without being seen: each one gives her extra health."},
+      "sources": [
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Gerringothe_Thorm"},
+        {"name": "Player Assist", "url": "https://playerassist.com/how-to-kill-the-toll-collector-in-baldurs-gate-3/"}
+      ]
+    },
+    {
+      "achievement": "BG3_Quest45",
+      "tip": {"fr": "Fais d'abord venir Gratouille à ton camp.", "en": "Get Scratch to come to your camp first."},
+      "spoiler": {"fr": "Quand tu le trouves, dis-lui de suivre ton odeur jusqu'au camp, puis fais un long repos.", "en": "When you find him, tell him to follow your scent to camp, then take a long rest."},
+      "sources": [
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Scratch"},
+        {"name": "Player Assist", "url": "https://playerassist.com/how-to-get-dog-pet-baldurs-gate-3/"}
+      ]
+    },
+    {
+      "achievement": "BG3_Quest18",
+      "missable": true,
+      "tip": {"fr": "Il faut d'abord réunir deux animaux à ton camp. Quand tu les croises, ne leur fais pas de mal.", "en": "You first need to bring two animals to your camp. When you meet them, don't hurt them."},
+      "spoiler": {"fr": "Invite Gratouille à suivre ton odeur. Épargne l'ourson-hibou dans sa grotte : tu le retrouves ensuite au camp des gobelins, où tu peux l'inviter.", "en": "Invite Scratch to follow your scent. Spare the owlbear cub in its cave: you find it again at the Goblin Camp, where you can invite it."},
+      "sources": [
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Owlbear_Cub"},
+        {"name": "Player Assist", "url": "https://playerassist.com/baldurs-gate-3-owlbear-how-to-get-owlbear/"}
+      ]
+    },
+    {
+      "achievement": "BG3_Quest20",
+      "tip": {"fr": "Il te faut un moule et un minerai rare. Il n'y a que deux morceaux de ce minerai : choisis bien ce que tu fabriques.", "en": "You need a mould and a rare ore. There are only two pieces of that ore, so choose carefully what you craft."},
+      "sources": [
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Adamantine_Forge"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/8667-baldurs-gate-3.html"}
+      ]
+    },
+    {
+      "achievement": "BG3_Quest21",
+      "missable": true,
+      "tip": {"fr": "Libère tout le monde avant d'avancer dans l'histoire. Ceux qui restent sont perdus.", "en": "Free everyone before you move the story forward. Those left behind are lost."},
+      "spoiler": {"fr": "Il y a deux groupes dans la prison : les gnomes, avec Wulbren, et les tieffelins. Fais-les sortir dès que tu les trouves.", "en": "There are two groups in the prison: the gnomes, with Wulbren, and the tieflings. Get them out as soon as you find them."},
+      "sources": [
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Rescue_the_Tieflings"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/baldurs-gate-3-time-sensitive-quests-and-encounters.html"}
+      ]
+    },
+    {
+      "achievement": "BG3_Quest22",
+      "missable": true,
+      "tip": {"fr": "Elle peut mourir en route si tu avances trop dans l'histoire. Les trois sauvetages se font dans la même partie.", "en": "She can die along the way if you move the story too far. All three rescues happen in the same playthrough."},
+      "sources": [
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Sazza"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/baldurs-gate-3-time-sensitive-quests-and-encounters.html"}
+      ]
+    },
+    {
+      "achievement": "BG3_Quest47",
+      "tip": {"fr": "Tes réponses décident s'il devient un allié. Ne le trahis pas.", "en": "Your answers decide whether he becomes an ally. Don't betray him."},
+      "spoiler": {"fr": "Il vient te voir la nuit à ton camp, après ton passage chez les githyankis. Accepte de l'aider.", "en": "He visits your camp at night, after the githyanki crèche. Agree to help him."},
+      "sources": [
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Kith%27rak_Voss"},
+        {"name": "Player Assist", "url": "https://playerassist.com/how-to-get-the-night-visit-quest-from-kithrak-voss-in-baldurs-gate-3/"}
+      ]
+    }
+  ]
+}
