@@ -1,0 +1,96 @@
+{
+  "appid": 1332010,
+  "game": "Stray",
+  "checked": "2026-12-27",
+  "hidden": {
+    "ACH_005": {"fr": "On joue à chat", "en": "Can't Cat-ch Me"},
+    "ACH_006": {"fr": "Chat-loupé", "en": "Sneakitty"},
+    "ACH_008": {"fr": "Scratch", "en": "Scratch"},
+    "ACH_009": {"fr": "Pacifiste", "en": "Pacifist"},
+    "ACH_011": {"fr": "Saut raté", "en": "Missed Jump"},
+    "ACH_012": {"fr": "Pas seul", "en": "Not Alone"},
+    "ACH_013": {"fr": "Tu donnes ta langue au chat?", "en": "Cat Got Your Tongue?"},
+    "ACH_014": {"fr": "Passerelles", "en": "Catwalk"},
+    "ACH_015": {"fr": "Al-Chat-Raz", "en": "Al-Cat-Raz"},
+    "ACH_016": {"fr": "Révélation", "en": "Eye Opener"},
+    "ACH_021": {"fr": "Je me rappelle !", "en": "I Remember!"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_003",
+      "tip": {"fr": "Le chat ne dort qu'à certains endroits. Trouve un coin où il peut se coucher, puis pose la manette une heure : c'est du temps réel.", "en": "The cat only sleeps in certain spots. Find one where it can lie down, then put the controller aside for an hour: it is real time."},
+      "spoiler": {"fr": "Le premier coin est dans le chapitre des Taudis (chapitre 4), à côté du robot musicien Morusque.", "en": "The first spot is in The Slums (chapter 4), next to Morusque, the robot musician."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/stray-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/333098/article/stray-productive-day-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/stray-productive-day-sleep-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACH_004",
+      "tip": {"fr": "Le panier n'en est pas vraiment un. Cherche un ballon posé en haut d'un escalier, puis pousse-le doucement.", "en": "The hoop is not a real one. Look for a ball sitting at the top of some stairs, then push it gently."},
+      "spoiler": {"fr": "Dans les Taudis (chapitre 4), près du Gardien : le ballon doit tomber dans la poubelle en bas des marches. Raté ? Recharge le dernier point de passage.", "en": "In The Slums (chapter 4), near the Guardian: the ball must drop into the bin at the bottom of the stairs. Missed? Reload the checkpoint."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/stray-boom-chat-kalaka-trophy-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/333136/article/stray-boom-chat-kalaka-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/dunk-basketball-stray/"}
+      ]
+    },
+    {
+      "achievement": "ACH_007",
+      "tip": {"fr": "Tu as autant de vies que tu veux : mourir te ramène juste au dernier point de passage. Dès qu'un passage est dangereux, laisse-toi faire neuf fois.", "en": "You have as many lives as you like: dying only sends you back to the checkpoint. As soon as a section is dangerous, let it happen nine times."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/stray-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/332692/article/stray-no-more-lives-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_008",
+      "missable": true,
+      "tip": {"fr": "Prends le disque posé sur l'une des petites tables, porte-le à la platine des DJ, puis gratte-le.", "en": "Take the disc from one of the small tables, bring it to the DJs' deck, then scratch it."},
+      "spoiler": {"fr": "C'est dans la boîte de nuit du Centre-ville, au chapitre 10.", "en": "It is in the Midtown nightclub, in chapter 10."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/stray-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/stray-scratch-trophy-guide"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/scratch-vinyl-trophy-stray/"}
+      ]
+    },
+    {
+      "achievement": "ACH_009",
+      "tip": {"fr": "N'utilise jamais ton arme dans ce chapitre. Cours sans t'arrêter et change souvent de direction pour les éviter.", "en": "Never use your weapon in this chapter. Keep running and change direction often to dodge them."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/stray-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/pacifist-trophy-stray/"}
+      ]
+    },
+    {
+      "achievement": "ACH_018",
+      "missable": true,
+      "tip": {"fr": "C'est dans le quartier où tu rencontres les premiers robots. Un sac en papier traîne par terre, près du musicien : approche et interagis.", "en": "It is in the district where you meet the first robots. A paper bag lies on the ground near the musician: walk up and interact."},
+      "spoiler": {"fr": "Dans les Taudis : depuis le Gardien, descends sur la gauche. Le sac est à côté de Morusque.", "en": "In The Slums: from the Guardian, go down to the left. The bag is next to Morusque."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/stray-curiosity-killed-the-cat-trophy"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/stray-paper-bag-curiosity-trophy/"}
+      ]
+    },
+    {
+      "achievement": "ACH_019",
+      "missable": true,
+      "tip": {"fr": "Pas besoin de connaître les règles : saute simplement sur la table des deux robots qui jouent.", "en": "You don't need to know the rules: just jump onto the table where two robots are playing."},
+      "spoiler": {"fr": "C'est dans la Fourmilière (chapitre 9), peu après l'entrée.", "en": "It is in Antvillage (chapter 9), shortly after the start."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/stray-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/stray-cat-a-strophe-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_023",
+      "tip": {"fr": "Il y en a six. L'un d'eux demande de rapporter toutes les partitions au musicien : fais les deux succès en même temps.", "en": "There are six. One of them asks you to bring every music sheet to the musician: work on both achievements together."},
+      "spoiler": {"fr": "Un autre se gagne dans la Fourmilière, en rapportant trois fleurs de couleur à Malo.", "en": "Another one comes from Antvillage, by bringing three coloured flowers to Malo."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/stray-all-badges-locations"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/emplacement-badges-stray-510086/"}
+      ]
+    }
+  ]
+}
