@@ -112,7 +112,7 @@ export function HuntBanner({ card, live, picking, pickerId, onPick, openGame, pl
 
   return (
     <section className={`tonight hunt ${finished ? "is-finished" : ""}`} aria-labelledby={titleId} data-game={card.id}>
-      <Art game={card} className="tonight__art" />
+      <Art game={card} className="tonight__art" clip />
       <div className="tonight__body">
         {finished && <span className="hunt__cat"><Mascot scene="success" hover="success" /></span>}
         <p className="tonight__eyebrow">
