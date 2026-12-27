@@ -1,4 +1,4 @@
-import { copyFileSync, mkdirSync, writeFileSync } from "node:fs";
+import { copyFileSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 if (!process.env.CI) throw new Error("ce script écrit une fausse bibliothèque Steam : il ne tourne que sur la CI");
@@ -97,7 +97,7 @@ writeFileSync(
     favorites: ["steam:1145360", "steam:413150", "steam:620"],
     status: { "steam:1145360": "playing", "steam:367520": "playing", "steam:504230": "done", "steam:620": "done", "steam:1245620": "todo" },
     collections: [{ id: "c1", name: "Soirée tranquille", games: ["steam:413150", "steam:1055540", "steam:383870", "steam:304430"] }],
-    settings: { welcomeShown: true, scanAllowed: true, whatsNewSeen: "0.5.0", trayHintShown: true, autoSaves: false, language: langue },
+    settings: { welcomeShown: true, scanAllowed: true, whatsNewSeen: JSON.parse(readFileSync("package.json", "utf8")).version, trayHintShown: true, autoSaves: false, language: langue },
   }),
 );
 console.log(`${JEUX.length} jeux Steam et ${parties.length} parties dans ${racine}`);

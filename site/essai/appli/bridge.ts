@@ -61,7 +61,7 @@ const scan = () => ({
 
 const settings = {
   theme, accent: "turquoise", language: lang as string, languageResolved: lang as string, quickShortcut: "Alt+Space", quickShortcutLabel: words.shortcut,
-  launchAtStartup: false, keepInTray: true, savesDir: words.saves as string, autoSaves: true, launchScreen: true, disabledSources: [] as string[], hiddenGames: 0,
+  launchAtStartup: false, keepInTray: true, savesDir: words.saves as string, autoSaves: true, launchScreen: true, videoClips: true, disabledSources: [] as string[], hiddenGames: 0,
   version: __VERSION__, betaUpdates: false, notifications: { download: true, news: false, lowDisk: true, update: true, savesError: true, sale: true, freeGames: true } as Record<string, boolean>,
   notificationsBlocked: false, discordPresence: false, discordHideName: false, discordAvailable: true, customThemes: [] as { id: string }[], customTheme: null as string | null,
   couchBackdrop: "still", couchFullscreen: false, textSize: "100", motion: "system", editions: null, watchGiveaways: true, watchPrices: true, showKeyshops: false, discover: false, country: "system", countryResolved: "FR", countries: ["FR"], pricesCompared: true, askResume: true,
@@ -126,14 +126,15 @@ let people = [
 ];
 const hub = () => ({ available: true, signedIn: true, snapshot: { me, people: { people, blocked: [] }, at: NOW }, problem: null, offline: false });
 
-const saveCopies = new Map<string, { id: string; created: number; reason: string; size: number; files: number }[]>();
+const saveCopies = new Map<string, { id: string; created: number; reason: string; size: number; files: number; kept: boolean; name: string | null }[]>();
 const copiesOf = (id: string) => {
   if (!saveCopies.has(id)) {
     const last = find(id).lastPlayed;
-    saveCopies.set(id, last ? [0, 3, 9].map((ago, i) => ({ id: `${id}-${i}`, created: last + 5400 - ago * DAY, reason: "auto", size: 4_200_000 - i * 210_000, files: 12 - i })) : []);
+    saveCopies.set(id, last ? [0, 3, 9].map((ago, i) => ({ id: `${id}-${i}`, created: last + 5400 - ago * DAY, reason: "auto", size: 4_200_000 - i * 210_000, files: 12 - i, kept: false, name: null })) : []);
   }
   return saveCopies.get(id)!;
 };
+const corrected = (id: string) => ({ history: sessions.filter((one) => one.gameId === id), playtimeMinutes: find(id).playtimeMinutes, playtimeSource: find(id).playtimeSource });
 const playedGames = () => games.filter((game) => game.lastPlayed);
 
 const disks = () => {
@@ -185,6 +186,9 @@ const ANSWERS: Record<string, Answer> = {
   set_hidden: ({ id, value }) => void (find(id).hidden = value),
   show_all_hidden: () => games.filter((game) => game.hidden).map((game) => ((game.hidden = false), game.id)),
   set_status: ({ id, status }) => void (find(id).status = status),
+  set_hunt: ({ id }) => {
+    for (const game of games) game.hunted = game.id === id;
+  },
   set_note: ({ id, note }) => (find(id).note = note.trim() || null),
   set_review: ({ id, review }) => (find(id).review = review && { ...review, updated: Math.floor(Date.now() / 1000) }),
   set_aliases: ({ id, text }) => (find(id).aliases = text.split(/[,\n]/).map((one: string) => one.trim()).filter(Boolean)),
@@ -233,6 +237,17 @@ const ANSWERS: Record<string, Answer> = {
   },
   last_sessions: () => playedGames().map((game) => sessions.find((one) => one.gameId === game.id)),
   install_dates: () => Object.fromEntries(games.map((game, i) => [game.id, NOW - ((i * 9) % 300) * DAY])),
+  edit_session: ({ id, start, secs }) => {
+    const before = sessions.find((one) => one.gameId === id && one.start === start)!;
+    const game = find(id);
+    game.playtimeMinutes = Math.max(0, Math.round((game.playtimeMinutes ?? 0) + ((secs ?? 0) - before.secs) / 60));
+    sessions = sessions.flatMap((one) => (one !== before ? [one] : secs === null ? [] : [{ ...one, secs }]));
+    return corrected(id);
+  },
+  set_playtime: ({ id, minutes }) => {
+    Object.assign(find(id), { playtimeMinutes: minutes, playtimeSource: "ludex" });
+    return corrected(id);
+  },
   game_history: ({ id }) => sessions.filter((one) => one.gameId === id),
   game_performance: () => [],
   recap: ({ period, back }) => recapOf(sessions, unlocks, period, back),
@@ -254,6 +269,8 @@ const ANSWERS: Record<string, Answer> = {
   achievement_guides: () => ({ steam: false, key: false, guides: [], checked: NOW, error: null }),
   achievement_marks: () => ({}),
   achievement_todo: () => [],
+  achievement_tips: () => null,
+  game_clip: () => null,
   game_requirements: ({ id }) => ({
     minimum: [requirement("system", "Windows 10"), requirement("cpu", "Core i5-6600"), requirement("memory", words.memory[0]), requirement("gpu", "GeForce GTX 1060"), requirement("storage", words.memory[2])],
     recommended: [requirement("system", "Windows 11"), requirement("cpu", "Core i7-9700"), requirement("memory", words.memory[1]), requirement("gpu", "GeForce RTX 2070"), requirement("storage", words.memory[2])],
@@ -270,9 +287,17 @@ const ANSWERS: Record<string, Answer> = {
     locations: [{ path: `C:\\Users\\Alex\\Saved Games\\${find(id).title.replace(/[^\w ]/g, "")}`, size: 4_200_000, files: 12 }],
   }),
   backup_saves: ({ id }) => {
-    const copy = { id: `${id}-${Date.now()}`, created: Math.floor(Date.now() / 1000), reason: "manual", size: 4_200_000, files: 12 };
+    const copy = { id: `${id}-${Date.now()}`, created: Math.floor(Date.now() / 1000), reason: "manual", size: 4_200_000, files: 12, kept: false, name: null };
     copiesOf(id).unshift(copy);
     return { copy, unchanged: false };
+  },
+  keep_save_copy: ({ id, backupId, kept, name }) => {
+    Object.assign(copiesOf(id).find((copy) => copy.id === backupId)!, { kept, name: (kept && name.trim()) || null });
+    return copiesOf(id);
+  },
+  delete_save_copy: ({ id, backupId }) => {
+    saveCopies.set(id, copiesOf(id).filter((copy) => copy.id !== backupId));
+    return copiesOf(id);
   },
   restore_saves: () => ({ restored: 12, safety: null }),
   saves_overview: () => ({
@@ -367,6 +392,7 @@ const ANSWERS: Record<string, Answer> = {
   set_keep_in_tray: ({ value }) => change("keepInTray", value),
   set_discord_hide_name: ({ value }) => change("discordHideName", value),
   set_discord_presence: ({ value }) => change("discordPresence", value),
+  set_video_clips: ({ value }) => change("videoClips", value),
   set_launch_screen: ({ value }) => change("launchScreen", value),
   set_beta_updates: ({ value }) => change("betaUpdates", value),
   set_auto_saves: ({ value }) => void change("autoSaves", value),
