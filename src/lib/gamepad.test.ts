@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { padFamily, padName, PadReader, type PadSnapshot } from "./gamepad";
+import { isWheel, padFamily, padName, PadReader, RestGate, type PadAction, type PadSnapshot } from "./gamepad";
 
 /** Relevé : boutons enfoncés (numéros du « standard mapping ») et stick gauche. */
 const releve = (boutons: number[] = [], x = 0, y = 0): PadSnapshot => {
@@ -100,5 +100,98 @@ describe("PadReader", () => {
   });
   it("la croix passe avant le stick", () => {
     expect(new PadReader().update(releve([12], 0.9, 0), 0)).toEqual(["up"]);
+  });
+});
+
+describe("isWheel : volants et pédaliers, jamais lus", () => {
+  it("reconnaît un volant à son nom, à son type XInput ou à son fabricant", () => {
+    for (const id of [
+      "G29 Driving Force Racing Wheel (Vendor: 046d Product: c24f)",
+      "Xbox 360 Controller (XInput STANDARD WHEEL)",
+      "FANATEC Wheel (Vendor: 0eb7 Product: 0020)",
+      "Unknown Gamepad (Vendor: 046d Product: c266)",
+      "Unknown Gamepad (Vendor: 044f Product: b66e)",
+      "Unknown Gamepad (Vendor: 346e Product: 0004)",
+    ])
+      expect(isWheel(id), id).toBe(true);
+  });
+  it("laisse les manettes et les joysticks", () => {
+    for (const id of [
+      "Xbox 360 Controller (XInput STANDARD GAMEPAD)",
+      "Xbox 360 Controller (XInput STANDARD ARCADE_STICK)",
+      "DualSense Wireless Controller (STANDARD GAMEPAD Vendor: 054c Product: 0ce6)",
+      "Pro Controller (STANDARD GAMEPAD Vendor: 057e Product: 2009)",
+      "Logitech Dual Action (STANDARD GAMEPAD Vendor: 046d Product: c216)",
+      "Generic USB Joystick (Vendor: 0079 Product: 0006)",
+      "Unknown Gamepad (Vendor: 044f Product: b320)",
+      "",
+    ])
+      expect(isWheel(id), id).toBe(false);
+  });
+});
+
+describe("RestGate : appareil que le navigateur ne reconnaît pas", () => {
+  /** Joue une suite de relevés (durée en ms, un relevé toutes les 16 ms) et rend les actions. */
+  const appareil = () => {
+    const gate = new RestGate();
+    const pad = new PadReader();
+    let now = 0;
+    return {
+      gate,
+      tenir(s: PadSnapshot, ms: number): PadAction[] {
+        const actions: PadAction[] = [];
+        for (const fin = now + ms; now < fin; now += 16) actions.push(...pad.update(gate.filter(s, now), now));
+        return actions;
+      },
+    };
+  };
+  /** Stick lâché d'une manette sans marque : jamais tout à fait zéro. */
+  const repos = releve([], 0.004, 0.004);
+
+  it("une pédale qui repose à fond ne fait pas défiler, même après un rapport tout à zéro", () => {
+    const volant = appareil();
+    expect(volant.tenir(releve(), 1000)).toEqual([]);
+    expect(volant.tenir(releve([], 0, 1), 10000)).toEqual([]);
+    // Pédale enfoncée puis relâchée : elle ne fait que passer au centre.
+    expect(volant.tenir(releve([], 0, 0.1), 100)).toEqual([]);
+    expect(volant.tenir(releve([], 0, -1), 1000)).toEqual([]);
+    expect(volant.tenir(releve([], 0, 1), 1000)).toEqual([]);
+  });
+  it("un rapport déjà engagé ne valide rien et ne fait pas défiler", () => {
+    const volant = appareil();
+    expect(volant.tenir(releve([0, 8, 13]), 10000)).toEqual([]);
+    expect(volant.tenir(releve(), 100)).toEqual([]);
+    expect(volant.tenir(releve([0]), 100)).toEqual(["confirm"]);
+  });
+  it("une vraie manette sans marque garde ses boutons et son stick", () => {
+    const manette = appareil();
+    expect(manette.tenir(repos, 300)).toEqual([]);
+    expect(manette.tenir(releve([0], 0.004, 0.004), 100)).toEqual(["confirm"]);
+    expect(manette.tenir(releve([], 0, 1), 100)).toEqual(["down"]);
+    expect(manette.tenir(releve([], -1, 0), 100)).toEqual(["left"]);
+    expect(manette.tenir(releve([], 0, 1), 1000).length).toBeGreaterThan(5);
+    expect(manette.tenir(repos, 100)).toEqual([]);
+    expect(manette.tenir(releve([12]), 100)).toEqual(["up"]);
+  });
+  it("direction tenue sans fin : s'arrête, puis repart une fois revenue au repos", () => {
+    for (const [tenu, action] of [
+      [releve([], 0, 1), "down"],
+      [releve([12], 0.004, 0.004), "up"],
+    ] as const) {
+      const manette = appareil();
+      manette.tenir(repos, 300);
+      expect(manette.tenir(tenu, 5200).length).toBeGreaterThan(30);
+      expect(manette.tenir(tenu, 10000)).toEqual([]);
+      manette.tenir(repos, 300);
+      expect(manette.tenir(tenu, 100)).toEqual([action]);
+    }
+  });
+  it("de retour sur Ludex après une partie, tout est à revoir au repos", () => {
+    const volant = appareil();
+    volant.tenir(repos, 300);
+    volant.gate.rearm();
+    expect(volant.tenir(releve([1], 0.8, 0), 1000)).toEqual([]);
+    volant.tenir(repos, 300);
+    expect(volant.tenir(releve([1]), 100)).toEqual(["back"]);
   });
 });
