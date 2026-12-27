@@ -1,6 +1,6 @@
 const REPO = "https://github.com/Nerow75/ludex";
 
-export const RELEASE = { version: "0.6", tag: "0.6.0", megabytes: 8.8 } as const;
+export const RELEASE = { version: "0.6", tag: "0.6.0", megabytes: 9 } as const;
 
 export const NEXT_VERSION: string | null = null;
 
