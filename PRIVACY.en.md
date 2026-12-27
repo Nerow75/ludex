@@ -59,8 +59,8 @@ Every request goes straight from your PC to the service, over HTTPS, without coo
 | `api.steampowered.com/IStoreBrowseService/GetItems` | After a scan (game details, image paths), kept 30 days; in a game's "Images" window, for the games found | Steam numbers of the games, language, country `FR` |
 | `api.steampowered.com/IStoreService/GetTagList` | At most every 30 days | Language |
 | `api.steampowered.com/ISteamNews/GetNewsForApp` | When a game page opens (if its news is over 6 h old), and once a day for "Playing" games | The game's Steam number |
-| `api.steampowered.com/ISteamUserStats/GetGlobalAchievementPercentagesForApp` | Showcase and achievement list, kept 7 days | The game's Steam number |
-| `api.steampowered.com/IPlayerService/GetGameAchievements` | Achievements tab of a game whose store doesn't share your progress, or "Reveal" on a hidden achievement, kept 7 days | The game's Steam number and language |
+| `api.steampowered.com/ISteamUserStats/GetGlobalAchievementPercentagesForApp` | Showcase, achievement list and the game you're working to platinum, shown on Home, kept 7 days | The game's Steam number |
+| `api.steampowered.com/IPlayerService/GetGameAchievements` | Achievements tab of a game whose store doesn't share your progress, Home if it's the game you want to platinum, or "Reveal" on a hidden achievement, kept 7 days | The game's Steam number and language |
 | `api.steampowered.com/ISteamRemoteStorage/GetPublishedFileDetails` | Mods tab of a Steam game, kept 30 days | Numbers of the installed Workshop mods |
 
 ### Microsoft Store (no account)
@@ -100,7 +100,7 @@ Only if you connect these accounts in Settings > Accounts, for the "Not installe
 | `embed.gog.com/user/data/games` | List of your games, read again after 6 h or with "Reload" | GOG's access token |
 | `api.gog.com/products` | Public pages of owned games (kept 30 days), then a game's installer when you click "Install" | GOG game numbers; the access token only to ask for the download link |
 | `*.gog.com` (GOG download servers) | Installer download, after your click on "Install" | Nothing but the address given by GOG |
-| `gameplay.gog.com` | Achievements of installed GOG games: after a scan, once a day at most per game (sooner if you played it since), and when you open the Achievements tab if they're older than 10 min | Account token, your GOG account number, the game's GOG number, language |
+| `gameplay.gog.com` | Achievements of installed GOG games: after a scan, once a day at most per game (sooner if you played it since), and when you open the Achievements tab, or Home for the game you want to platinum, if they're older than 10 min | Account token, your GOG account number, the game's GOG number, language |
 | `images.gog-statics.com`, `images.gog.com` | Game thumbnails and achievement icons | The image address |
 | `www.epicgames.com` | Sign-in (Epic's page, in its own window) | What you type on Epic's page, which Ludex doesn't read |
 | `account-public-service-prod03.ol.epicgames.com` | Token exchange, renewal and revocation (on sign-out) | The sign-in code given by Epic, then the refresh token; public client id of the Epic launcher |
