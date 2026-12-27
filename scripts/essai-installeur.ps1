@@ -49,7 +49,7 @@ function Assert-EspaceEnLigne {
     if (-not $contenu.Contains($adresse)) { throw "L'espace en ligne manque dans cette version : elle effacerait un profil" }
 }
 
-$anciennes = '0.2.0', '0.4.0'
+$anciennes = '0.2.0', '0.4.0', '0.5.0'
 $fichier = Join-Path $donnees 'user-data.json'
 foreach ($ancienne in $anciennes) {
     $dossier = Join-Path $env:RUNNER_TEMP "ludex-$ancienne"
