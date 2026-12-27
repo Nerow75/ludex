@@ -358,15 +358,28 @@ if (STEAM) {
   });
 
   await etape("extrait vidéo derrière un jeu", async () => {
-    await ouvrirFiche("steam:1145360");
     const joue = () => lire(`(() => { const v = document.querySelector(".sheet video.art__clip.is-on"); return v && !v.paused && v.currentTime > 0.3 ? v.videoWidth + " x " + v.videoHeight : null; })()`);
+    const etat = () => lire(`(() => {
+      const v = document.querySelector(".sheet video.art__clip");
+      const video = v && { erreur: v.error?.message ?? v.error?.code, reseau: v.networkState, pret: v.readyState, pause: v.paused, temps: v.currentTime, classe: v.className };
+      return JSON.stringify({ video, animations: document.documentElement.dataset.motion ?? "normales", focus: document.hasFocus(), cachee: document.hidden });
+    })()`);
+    // Windows Server coupe les animations d'origine, et l'extrait avec : les deux cas sont imposés.
+    const animations = (value) => demander("Emulation.setEmulatedMedia", { features: [{ name: "prefers-reduced-motion", value }] });
+    const origine = await lire(`matchMedia("(prefers-reduced-motion: reduce)").matches`);
+    await animations("reduce");
+    await ouvrirFiche("steam:1145360");
+    await attendre(4000);
+    verifier((await combien(".sheet video.art__clip")) === 0, `un extrait malgré les animations réduites : ${await etat()}`);
+    await animations("no-preference");
     const debut = Date.now();
-    verifier(await jusqua(joue, 40000), `rien ne joue : ${JSON.stringify(await appeler("game_clip", { id: "steam:1145360" }))}`);
-    const detail = `${await joue()} après ${Date.now() - debut} ms`;
+    verifier(await jusqua(joue, 40000), `rien ne joue : ${JSON.stringify(await appeler("game_clip", { id: "steam:1145360" }))}, ${await etat()}`);
+    const detail = `${await joue()} après ${Date.now() - debut} ms, animations de ce Windows ${origine ? "réduites" : "normales"}`;
     await photo("49-extrait");
     await appeler("set_video_clips", { value: false });
     verifier(await jusqua(async () => !(await joue()), 5000), "le réglage coupé n'arrête pas l'extrait");
     await appeler("set_video_clips", { value: true });
+    await demander("Emulation.setEmulatedMedia", { features: [] });
     await fermerFiche();
     return detail;
   });
