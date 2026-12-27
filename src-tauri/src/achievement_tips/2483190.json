@@ -1,0 +1,32 @@
+{
+  "appid": 2483190,
+  "game": "Forza Horizon 6",
+  "checked": "2026-12-27",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "ACHIEVEMENT_40",
+      "tip": {"fr": "Une seule saison suffit, pas toute la série. Elle est limitée dans le temps : ne tarde pas.", "en": "One season is enough, not the whole series. It is limited in time: do not wait."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-achievement-list-and-gamerscore-breakdown/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/forza-horizon-6-all-achievements-trophy-guide-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_46",
+      "tip": {"fr": "Un seul petit boulot suffit : garde toujours le même.", "en": "One job is enough: always stick with the same one."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-achievement-list-and-gamerscore-breakdown/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/forza-horizon-6-all-achievements-trophy-guide-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_51",
+      "tip": {"fr": "Il faut suivre une série de la sélection du festival du début à la fin.", "en": "You have to follow a Festival Playlist Series from start to finish."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-achievement-list-and-gamerscore-breakdown/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/forza-horizon-6-all-achievements-trophy-guide-roadmap/"}
+      ]
+    }
+  ]
+}

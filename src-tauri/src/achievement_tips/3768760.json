@@ -1,0 +1,76 @@
+{
+  "appid": 3768760,
+  "game": "007 First Light",
+  "checked": "2026-12-27",
+  "hidden": {
+    "KNT_Achievement_01": {"fr": "Briser la glace", "en": "Icebreaker"},
+    "KNT_Achievement_02": {"fr": "Bons baisers de Malte", "en": "From Malta with love"},
+    "KNT_Achievement_03": {"fr": "Au shaker, pas à la cuillère", "en": "Shaken not stirred"},
+    "KNT_Achievement_04": {"fr": "Une mort attendue", "en": "I expect you to die"},
+    "KNT_Achievement_05": {"fr": "Chute libre", "en": "Skyfall"},
+    "KNT_Achievement_06": {"fr": "Gagner, perdre ou mourir", "en": "Win, lose or die"},
+    "KNT_Achievement_07": {"fr": "Personne n'est immortel", "en": "Nobody lives forever"},
+    "KNT_Achievement_08": {"fr": "L'arme à l'œil", "en": "Trigger Mortis"},
+    "KNT_Achievement_09": {"fr": "Dur à tuer", "en": "A hard man to kill"},
+    "KNT_Achievement_10": {"fr": "On ne vit que deux fois", "en": "You only live twice"},
+    "KNT_Achievement_11": {"fr": "Agent dans la ligne de mire", "en": "Agent under fire"},
+    "KNT_Achievement_12": {"fr": "Rendez-vous au sommet", "en": "All time high"},
+    "KNT_Achievement_13": {"fr": "Pas le temps pour mourir", "en": "No time to die"},
+    "KNT_Achievement_14": {"fr": "Tout ou rien", "en": "Double or die"},
+    "KNT_Achievement_15": {"fr": "Vous connaissez mon nom", "en": "You know my name"},
+    "KNT_Achievement_16": {"fr": "Solo", "en": "Solo"},
+    "KNT_Achievement_17": {"fr": "Inéluctable", "en": "The writing is on the wall"},
+    "KNT_Achievement_18": {"fr": "Pour le roi et la patrie", "en": "For king and country"},
+    "KNT_Achievement_37": {"fr": "Tout un héritage d'espionnage", "en": "A legacy of spycraft"}
+  },
+  "tips": [
+    {
+      "achievement": "KNT_Achievement_23",
+      "tip": {"fr": "Il y en a 92 en tout. Il tombe quand les autres succès de collection sont finis.", "en": "There are 92 in all. It unlocks once the other collection achievements are done."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/007-first-light-platinum-trophy-roadmap-ps5/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/007-first-light-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "KNT_Achievement_24",
+      "tip": {"fr": "Attrape un ennemi près d'un vide sans rambarde, garde la touche enfoncée et tombe avec lui.", "en": "Grab an enemy near a drop with no railing, keep the button held and fall with him."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/007-first-light-platinum-trophy-roadmap-ps5/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/007-first-light-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "KNT_Achievement_25",
+      "tip": {"fr": "Le jeu te l'apprend pendant l'entraînement du chapitre 3.", "en": "The game teaches it during the training in Chapter 3."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/007-first-light-platinum-trophy-roadmap-ps5/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/007-first-light-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "KNT_Achievement_26",
+      "tip": {"fr": "Repère la ligne bleue de l'ennemi au pistolet électrique, puis pousse un autre ennemi dedans.", "en": "Spot the blue line of the enemy with the taser, then push another enemy into it."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/007-first-light-platinum-trophy-roadmap-ps5/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/007-first-light-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "KNT_Achievement_27",
+      "tip": {"fr": "Guette le geste du bras, et tire avant que la grenade parte.", "en": "Watch for the arm swing, and shoot before the grenade leaves his hand."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/007-first-light-platinum-trophy-roadmap-ps5/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/007-first-light-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "KNT_Achievement_28",
+      "tip": {"fr": "Continue à viser les jambes jusqu'à ce qu'il tombe pour de bon.", "en": "Keep aiming at the legs until he goes down for good."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/007-first-light-platinum-trophy-roadmap-ps5/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/007-first-light-trophy-achievement-guide/"}
+      ]
+    }
+  ]
+}

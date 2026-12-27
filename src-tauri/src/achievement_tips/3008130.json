@@ -1,0 +1,49 @@
+{
+  "appid": 3008130,
+  "game": "Dying Light: The Beast",
+  "checked": "2026-12-27",
+  "hidden": {
+    "ACH_1": {"fr": "Enfin libre", "en": "Free at Last"},
+    "ACH_2": {"fr": "Nouveaux copains", "en": "New Friends"},
+    "ACH_3": {"fr": "Gros embargo", "en": "Largo Embargo"},
+    "ACH_4": {"fr": "Pas très obéissant", "en": "Less Obedient"},
+    "ACH_5": {"fr": "Télépathie améliorée", "en": "Enhanced Telepathy"},
+    "ACH_6": {"fr": "Te voilà !", "en": "There You Are!"},
+    "ACH_13": {"fr": "Expérience en liberté", "en": "Experiment on the Loose"},
+    "ACH_17": {"fr": "Kylin McCrane", "en": "Kylin McCrane"},
+    "ACH_18": {"fr": "Superprédateur", "en": "Apex Predator"},
+    "ACH_25": {"fr": "Tu sais ce que c’est qu'un « castor » ?", "en": "Know What 'Castor' Means?"},
+    "ACH_26": {"fr": "On oublie pas de se laver les mains", "en": "And Don't Forget to Wash Your Hands"},
+    "ACH_28": {"fr": "SaCranement haut", "en": "Crane on a Monument"},
+    "ACH_29": {"fr": "Qu’est-ce qu’il s’est passé à l'asile ?", "en": "What Happened at the Asylum"},
+    "ACH_30": {"fr": "Photo de famille", "en": "Family Picture"},
+    "ACH_34": {"fr": "Désormais l’Alpha, c’est moi", "en": "I am The Alpha now"},
+    "ACH_36": {"fr": "Avancer malgré tout", "en": "Pushing Through"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_25",
+      "tip": {"fr": "Il y en a onze.", "en": "There are eleven."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-unlock-every-achievement-in-dying-light-the-beast/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-castor-woods-beavers-locations-for-know-what-castor-means-trophy-dying-light-the-beast/"}
+      ]
+    },
+    {
+      "achievement": "ACH_29",
+      "tip": {"fr": "Il y a six dossiers à trouver, tous dans l'asile.", "en": "There are six files to find, all in the asylum."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-unlock-every-achievement-in-dying-light-the-beast/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-asylum-patient-records-location-dying-light-the-beast/"}
+      ]
+    },
+    {
+      "achievement": "ACH_30",
+      "tip": {"fr": "Il n'y en a que deux.", "en": "There are only two."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-unlock-every-achievement-in-dying-light-the-beast/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-fisher-family-documents-locations-in-dying-light-the-beast/"}
+      ]
+    }
+  ]
+}
