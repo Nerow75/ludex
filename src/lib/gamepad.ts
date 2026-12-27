@@ -35,6 +35,26 @@ export function padFamily(id: string): PadFamily {
 
 export const padName = (key: PadKey, family: PadFamily): string | null => (family === "xbox" ? (key === "view" || key === "menu" ? null : key) : PAD_NAMES[family][key] ?? null);
 
+/** Vendor puis Product, tels que Chromium les écrit dans l'identifiant. */
+const WHEEL_IDS: [vendor: string, products: string][] = [
+  ["0eb7|346e|3416|3670|2433", "[0-9a-f]{4}"], // Fanatec, Moza, Cammus, Simagic, Asetek : aucun ne fait de manette
+  ["046d", "c24f|c26[01267de]|c272|c29[4589abc]|ca0[34]"], // Logitech
+  ["044f", "b605|b65[134a]|b66[9def]|b67f|b696"], // Thrustmaster
+  ["0483", "0522|a355"], // Simagic, VRS
+  ["16d0", "0d5[af]|0d6[01]"], // Simucube
+  ["11ff", "3245|1212|1112|1211|2141"], // PXN
+];
+const WHEEL = new RegExp(
+  ["wheel|volant|driving force|\\bpedals?\\b|shifter|hand ?brake|simucube|fanatec", ...WHEEL_IDS.map(([v, p]) => `vendor: (?:${v}) product: (?:${p})`)].join("|"),
+  "i",
+);
+
+/**
+ * Volant, pédalier, levier de vitesses : jamais lus. Une pédale au repos y vaut un stick tenu à
+ * fond, un rapport engagé un bouton tenu. XInput annonce le sien « XInput STANDARD WHEEL ».
+ */
+export const isWheel = (id: string): boolean => WHEEL.test(id);
+
 let lastPad: PadFamily = "xbox";
 export const lastPadFamily = (): PadFamily => lastPad;
 
@@ -141,10 +161,67 @@ export class PadReader {
   }
 }
 
+/** Sous cette inclinaison, un axe est à son repos au centre, comme un stick lâché. */
+const REST = 0.25;
+/** Temps passé au centre avant qu'un axe compte comme un stick : une pédale ne fait qu'y passer. */
+const REST_FOR = 200;
+/** Direction tenue plus longtemps par un appareil inconnu : sans doute un axe ou un levier laissé là. */
+const STUCK_AFTER = 5000;
+
+/**
+ * Filtre d'un appareil que le navigateur ne reconnaît pas (`mapping` vide) : manette sans marque,
+ * joystick, ou volant absent de `isWheel`. Rien n'y dit à quoi sert un axe ou un bouton, donc
+ * chacun doit d'abord être vu au repos. Un axe qui repose à fond ou un bouton déjà enfoncé n'agit pas.
+ */
+export class RestGate {
+  /** Avant son premier rapport, Chromium donne un appareil tout à zéro : ce n'est pas un repos. */
+  private awake = false;
+  private released = new Set<number>();
+  private centered = new Map<number, number>();
+  private sticks = new Set<number>();
+  private tilted = new Map<string, number>();
+
+  /** Tout est à revoir au repos (Ludex a perdu le focus : on a pu jouer entre-temps). */
+  rearm() {
+    this.released.clear();
+    this.centered.clear();
+    this.sticks.clear();
+    this.tilted.clear();
+  }
+
+  filter(s: PadSnapshot, now: number): PadSnapshot {
+    this.awake ||= s.pressed.some(Boolean) || s.axes.some((v) => v !== 0);
+    if (!this.awake) return { pressed: [], axes: [] };
+    const pressed = s.pressed.map((down, i) => {
+      if (!down) this.released.add(i);
+      else if (DPAD.some(([d]) => d === i) && this.stuck(`b${i}`, this.released.has(i), now)) this.released.delete(i);
+      if (!down) this.tilted.delete(`b${i}`);
+      return down && this.released.has(i);
+    });
+    const axes = s.axes.slice(0, 2).map((v, i) => {
+      if (Math.abs(v) >= REST) this.centered.delete(i);
+      else if (!this.centered.has(i)) this.centered.set(i, now);
+      else if (now - this.centered.get(i)! >= REST_FOR) this.sticks.add(i);
+      if (Math.abs(v) < DEADZONE) this.tilted.delete(`a${i}`);
+      else if (this.stuck(`a${i}`, this.sticks.has(i), now)) this.sticks.delete(i);
+      return this.sticks.has(i) ? v : 0;
+    });
+    return { pressed, axes };
+  }
+
+  /** Vrai quand une direction acceptée est tenue depuis trop longtemps. */
+  private stuck(key: string, accepted: boolean, now: number): boolean {
+    if (!accepted) return false;
+    if (!this.tilted.has(key)) this.tilted.set(key, now);
+    return now - this.tilted.get(key)! >= STUCK_AFTER;
+  }
+}
+
 /**
  * Écoute les manettes branchées et appelle `onAction` à chaque action. Rien n'est lu tant
  * qu'aucune manette n'a été détectée, et rien n'agit quand Ludex n'a pas le focus (un jeu
- * lancé au premier plan ne doit pas piloter la bibliothèque). Renvoie vrai si une manette est branchée.
+ * lancé au premier plan ne doit pas piloter la bibliothèque). Un volant n'est pas une manette
+ * (`isWheel`), un appareil inconnu passe par `RestGate`. Renvoie vrai si une manette est branchée.
  */
 export function useGamepad(onAction: (action: PadAction) => void): boolean {
   const [connected, setConnected] = useState(false);
@@ -153,10 +230,10 @@ export function useGamepad(onAction: (action: PadAction) => void): boolean {
 
   useEffect(() => {
     if (!("getGamepads" in navigator)) return;
-    const readers = new Map<number, PadReader>();
+    const readers = new Map<number, { id: string; reader: PadReader; gate: RestGate | null }>();
     let frame = 0;
 
-    const pads = () => (navigator.getGamepads?.() ?? []).filter((p): p is Gamepad => !!p && p.connected);
+    const pads = () => (navigator.getGamepads?.() ?? []).filter((p): p is Gamepad => !!p && p.connected && !isWheel(p.id));
     const loop = (now: number) => {
       const list = pads();
       if (list.length === 0) {
@@ -167,10 +244,15 @@ export function useGamepad(onAction: (action: PadAction) => void): boolean {
       }
       // Sans le focus, les relevés sont lus mais ignorés : un bouton tenu au retour n'agit pas.
       const active = document.hasFocus() && !document.hidden;
+      // Débranché puis rebranché : comme un appareil neuf.
+      for (const i of readers.keys()) if (!list.some((p) => p.index === i)) readers.delete(i);
       for (const pad of list) {
-        let reader = readers.get(pad.index);
-        if (!reader) readers.set(pad.index, (reader = new PadReader()));
-        const actions = reader.update(snapshot(pad), now);
+        let known = readers.get(pad.index);
+        if (known?.id !== pad.id) readers.set(pad.index, (known = { id: pad.id, reader: new PadReader(), gate: pad.mapping === "standard" ? null : new RestGate() }));
+        const { reader, gate } = known;
+        if (!active) gate?.rearm();
+        const seen = snapshot(pad);
+        const actions = reader.update(gate ? gate.filter(seen, now) : seen, now);
         if (active && actions.length) {
           lastPad = padFamily(pad.id);
           actions.forEach((a) => handler.current(a));
@@ -179,12 +261,13 @@ export function useGamepad(onAction: (action: PadAction) => void): boolean {
       frame = requestAnimationFrame(loop);
     };
     const start = () => {
+      if (!pads().length) return;
       setConnected(true);
       if (!frame) frame = requestAnimationFrame(loop);
     };
 
     window.addEventListener("gamepadconnected", start);
-    if (pads().length) start();
+    start();
     return () => {
       window.removeEventListener("gamepadconnected", start);
       cancelAnimationFrame(frame);
