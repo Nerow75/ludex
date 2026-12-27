@@ -84,7 +84,7 @@ export function HomeView({ games, partial, remembered, playing, openGame, openMe
             }
           }}
           onStop={() => {
-            refocus.current = ".tonight:not(.hunt) button";
+            refocus.current = "[data-nav]";
             setPicking(false);
             setAsking(false);
             remember(HUNT_ASK_KEY, "no");

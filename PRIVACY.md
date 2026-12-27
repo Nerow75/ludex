@@ -59,8 +59,8 @@ Toutes les requêtes partent directement de ton PC vers le service, en HTTPS, sa
 | `api.steampowered.com/IStoreBrowseService/GetItems` | Après un scan (fiches des jeux, chemins des images), gardé 30 jours ; dans la fenêtre « Images » d'un jeu, pour les jeux trouvés | Numéros Steam des jeux, langue, pays `FR` |
 | `api.steampowered.com/IStoreService/GetTagList` | Tous les 30 jours au plus | Langue |
 | `api.steampowered.com/ISteamNews/GetNewsForApp` | À l'ouverture d'une fiche (si les annonces ont plus de 6 h), et une fois par jour pour les jeux « En cours » | Numéro Steam du jeu |
-| `api.steampowered.com/ISteamUserStats/GetGlobalAchievementPercentagesForApp` | Vitrine et liste des succès, gardé 7 jours | Numéro Steam du jeu |
-| `api.steampowered.com/IPlayerService/GetGameAchievements` | Onglet Succès d'un jeu dont la boutique ne donne pas ta progression, ou « Révéler » sur un succès caché, gardé 7 jours | Numéro Steam du jeu et langue |
+| `api.steampowered.com/ISteamUserStats/GetGlobalAchievementPercentagesForApp` | Vitrine, liste des succès et jeu à platiner montré sur l'Accueil, gardé 7 jours | Numéro Steam du jeu |
+| `api.steampowered.com/IPlayerService/GetGameAchievements` | Onglet Succès d'un jeu dont la boutique ne donne pas ta progression, Accueil si c'est le jeu que tu veux platiner, ou « Révéler » sur un succès caché, gardé 7 jours | Numéro Steam du jeu et langue |
 | `api.steampowered.com/ISteamRemoteStorage/GetPublishedFileDetails` | Onglet Mods d'un jeu Steam, gardé 30 jours | Numéros des mods Workshop installés |
 
 ### Microsoft Store (sans compte)
@@ -100,7 +100,7 @@ Seulement si tu connectes ces comptes dans Paramètres > Comptes, pour la sectio
 | `embed.gog.com/user/data/games` | Liste de tes jeux, relue après 6 h ou par « Relire » | Le jeton d'accès de GOG |
 | `api.gog.com/products` | Fiches publiques des jeux possédés (gardées 30 jours), puis l'installeur d'un jeu quand tu cliques sur « Installer » | Numéros GOG des jeux ; le jeton d'accès seulement pour demander le lien de téléchargement |
 | `*.gog.com` (serveurs de téléchargement de GOG) | Téléchargement de l'installeur, après ton clic sur « Installer » | Rien d'autre que l'adresse donnée par GOG |
-| `gameplay.gog.com` | Succès des jeux GOG installés : après un scan, une fois par jour au plus par jeu (plus tôt si tu y as joué depuis), et à l'ouverture de l'onglet Succès s'ils ont plus de 10 min | Jeton du compte, ton numéro de compte GOG, numéro GOG du jeu, langue |
+| `gameplay.gog.com` | Succès des jeux GOG installés : après un scan, une fois par jour au plus par jeu (plus tôt si tu y as joué depuis), et à l'ouverture de l'onglet Succès, ou de l'Accueil pour le jeu que tu veux platiner, s'ils ont plus de 10 min | Jeton du compte, ton numéro de compte GOG, numéro GOG du jeu, langue |
 | `images.gog-statics.com`, `images.gog.com` | Vignettes des jeux et icônes des succès | Adresse de l'image |
 | `www.epicgames.com` | Connexion (page d'Epic, dans sa fenêtre) | Ce que tu saisis sur la page d'Epic, que Ludex ne lit pas |
 | `account-public-service-prod03.ol.epicgames.com` | Échange, renouvellement et fin des jetons (à la déconnexion) | Le code de connexion donné par Epic, puis le jeton de renouvellement ; identifiant public du client du launcher Epic |

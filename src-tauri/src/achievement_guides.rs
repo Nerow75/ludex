@@ -456,8 +456,12 @@ pub async fn open_achievement_help(app: AppHandle, id: String, target: HelpTarge
 
 pub fn prune_todo(todo: &[String], list: &[Achievement]) -> Vec<String> {
     let locked: HashSet<&str> = list.iter().filter(|a| !a.unlocked).map(|a| a.api_name.as_str()).collect();
+    let goal = |name: &str| name.starts_with(crate::achievement_marks::GOAL_PREFIX);
+    // Que des objectifs perso : la liste du jeu n'est pas encore lue, ses succès sont gardés.
+    let unread = list.iter().all(|a| goal(&a.api_name));
     let mut seen = HashSet::new();
-    todo.iter().filter(|a| locked.contains(a.as_str()) && seen.insert(a.as_str())).take(MAX_TODO).cloned().collect()
+    let kept = |a: &str| locked.contains(a) || (unread && !goal(a));
+    todo.iter().filter(|a| kept(a) && seen.insert(a.as_str())).take(MAX_TODO).cloned().collect()
 }
 
 fn save_todo(state: &AppState, game: &Game, todo: Vec<String>) -> Result<Vec<String>, String> {
@@ -726,5 +730,14 @@ mod tests {
         let list = [ach("A", false, false), ach("B", true, false), ach("C", false, true)];
         let todo: Vec<String> = ["A", "B", "A", "X", "C"].iter().map(|s| s.to_string()).collect();
         assert_eq!(prune_todo(&todo, &list), vec!["A".to_string(), "C".to_string()]);
+    }
+
+    #[test]
+    fn a_faire_garde_tant_que_la_liste_du_jeu_n_est_pas_lue() {
+        let todo: Vec<String> = ["ACH_1", "ludex:1", "ludex:2"].iter().map(|s| s.to_string()).collect();
+        let goals = [ach("ludex:1", false, false), ach("ludex:2", true, false)];
+        assert_eq!(prune_todo(&todo, &goals), ["ACH_1", "ludex:1"]);
+        let read = [ach("ACH_1", true, false), ach("ludex:1", false, false)];
+        assert_eq!(prune_todo(&todo, &read), ["ludex:1"]);
     }
 }
