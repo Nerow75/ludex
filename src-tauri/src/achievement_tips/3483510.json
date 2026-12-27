@@ -1,0 +1,90 @@
+{
+  "appid": 3483510,
+  "game": "The Adventures of Elliot: The Millennium Tales",
+  "checked": "2026-12-27",
+  "hidden": {
+    "ACH_ENDING_3": {"fr": "À la fin d'un périple millénaire", "en": "At the Thousand-Year Journey’s End"},
+    "ACH_ENDING_2": {"fr": "La sérénité et la princesse", "en": "The Peace in Which We Walk"},
+    "ACH_ENDING_1": {"fr": "Tant qu'il reste un peu d'espoir", "en": "As Long as Any Hope Remains"},
+    "ACH_EVENT_SCENE_1": {"fr": "Une mystérieuse porte", "en": "The Strange Doorway"},
+    "ACH_EVENT_SCENE_2": {"fr": "Le monde en ruines", "en": "A Devastated World"},
+    "ACH_EVENT_SCENE_3": {"fr": "L'apogée d'une nation", "en": "A Prosperous Nation"},
+    "ACH_EVENT_SCENE_4": {"fr": "Le bouclier renaît", "en": "A Shield Restored"},
+    "ACH_EVENT_SCENE_5": {"fr": "Le village source de sagesse", "en": "Where Wisdom Will Bud"},
+    "ACH_EVENT_SCENE_6": {"fr": "L'héritier de Nomutōta", "en": "Inheritor of Nomutōta"},
+    "ACH_ALL_FAIRY_ABILITIES": {"fr": "Sagesse reçue", "en": "Wisdom Revealed"},
+    "ACH_ALL_FAIRY_ABILITIES_1": {"fr": "La fée la plus talentueuse du monde", "en": "Wisdom Mastered"},
+    "ACH_MAGIC_STONE_CREATED": {"fr": "Premier assemblage", "en": "First Generation"},
+    "ACH_MAX_MAGIC_STONE_RANK": {"fr": "Expert en magilithes", "en": "Professor of Magicite"},
+    "ACH_RARE_5_MAGIC_STONE": {"fr": "À la recherche de la magilithe ultime", "en": "In Search of Ultimate Magicite"},
+    "ACH_ALL_NOTES_COLLECTED": {"fr": "À travers les âges", "en": "History’s Tapestry"},
+    "ACH_ALL_CATS_RESCUED": {"fr": "Seigneur des chats", "en": "Katzenmeister"},
+    "ACH_CAT_ADOPTED": {"fr": "Visite féline", "en": "Kitty Came A-Calling"},
+    "ACH_HERO_TRIAL_CLEARED": {"fr": "Le héros écarlate", "en": "Cardinal Hero"},
+    "ACH_ALL_FAIRY_TRAINING": {"fr": "L'entraînement a porté ses fruits !", "en": "Practice Perfect"},
+    "ACH_FAIRY_KILLS": {"fr": "Une brave petite fée", "en": "Fighting Fairy"},
+    "ACH_SPECIFIC_ENEMY_KILLED_1": {"fr": "Un monstre porte-bonheur", "en": "Monster of Fortune"},
+    "ACH_SPECIFIC_ENEMY_KILLED_2": {"fr": "Un démon destructeur", "en": "Reaper of Ruin"},
+    "ACH_REVIVAL_REQUESTED": {"fr": "Un aventurier déterminé", "en": "Don’t Stop Adventuring"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_ENDING_2",
+      "missable": true,
+      "tip": {"fr": "Les trois fins se suivent dans une même partie. Prends-les dans l'ordre, sans sauter celle-ci.", "en": "The three endings follow each other in one playthrough. Take them in order, and do not skip this one."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-the-adventures-of-elliot-the-millennium-tales-and-how-to-unlock-them/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"}
+      ]
+    },
+    {
+      "achievement": "ACH_ENDING_1",
+      "missable": true,
+      "tip": {"fr": "Les trois fins se suivent dans une même partie. Prends-les dans l'ordre, sans sauter celle-ci.", "en": "The three endings follow each other in one playthrough. Take them in order, and do not skip this one."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-the-adventures-of-elliot-the-millennium-tales-and-how-to-unlock-them/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"}
+      ]
+    },
+    {
+      "achievement": "ACH_HP_MAXED_1",
+      "tip": {"fr": "Il faut quatre éclats de vie pour la première augmentation.", "en": "You need four Shards of Life for the first increase."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-the-adventures-of-elliot-the-millennium-tales-and-how-to-unlock-them/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"}
+      ]
+    },
+    {
+      "achievement": "ACH_HERO_TRIAL_CLEARED",
+      "tip": {"fr": "Garde-le pour la fin du jeu, et viens bien équipé.", "en": "Keep it for the end of the game, and come well equipped."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-the-adventures-of-elliot-the-millennium-tales-and-how-to-unlock-them/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"}
+      ]
+    },
+    {
+      "achievement": "ACH_SPECIFIC_ENEMY_KILLED_1",
+      "tip": {"fr": "Il apparaît au hasard. Une seule victoire suffit : attaque-le dès que tu le croises.", "en": "It shows up at random. One win is enough: attack it as soon as you see it."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-the-adventures-of-elliot-the-millennium-tales-and-how-to-unlock-them/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"}
+      ]
+    },
+    {
+      "achievement": "ACH_SPECIFIC_ENEMY_KILLED_2",
+      "tip": {"fr": "Il apparaît au hasard. Une seule victoire suffit : attaque-le dès que tu le croises.", "en": "It shows up at random. One win is enough: attack it as soon as you see it."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-the-adventures-of-elliot-the-millennium-tales-and-how-to-unlock-them/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"}
+      ]
+    },
+    {
+      "achievement": "ACH_REVIVAL_REQUESTED",
+      "tip": {"fr": "Il suffit d'accepter une seule fois, après une défaite.", "en": "Accepting just once after a defeat is enough."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-the-adventures-of-elliot-the-millennium-tales-and-how-to-unlock-them/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"}
+      ]
+    }
+  ]
+}

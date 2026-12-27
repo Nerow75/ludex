@@ -1,0 +1,233 @@
+{
+  "appid": 2001760,
+  "game": "Beast of Reincarnation",
+  "checked": "2026-12-27",
+  "hidden": {
+    "ACH_MASTER_OF_THE_SWORD": {"fr": "Maîtrise des lames", "en": "Blademaster"},
+    "ACH_PROFUSION_OF_FLOWERS": {"fr": "Fleurs en profusion", "en": "Floral Profusion"},
+    "ACH_LIVE": {"fr": "La vie après la fin", "en": "Life After the End"},
+    "ACH_BEAST_OF_REINCARNATION": {"fr": "La fin de la réincarnation", "en": "The End of Reincarnation"},
+    "ACH_CUT": {"fr": "Passionnée de lames", "en": "Blade Enthusiast"},
+    "ACH_SHOOT": {"fr": "Maîtrise des munitions", "en": "Munitions Master"},
+    "ACH_WISH": {"fr": "Meilleure amie", "en": "Bestie"},
+    "ACH_TOGETHER_FOREVER": {"fr": "Proche compagnon", "en": "Closest Companion"},
+    "ACH_FAMILY_DINING_TABLE": {"fr": "Gourmande", "en": "Gourmand"},
+    "ACH_ALL_INFORMATION_GATHERING": {"fr": "Madame Je-sais-tout", "en": "Know-It-All"},
+    "ACH_THE_ULTIMATE_VESSEL": {"fr": "Le réceptacle ultime", "en": "The Ultimate Vessel"},
+    "ACH_BEST_BUDDY": {"fr": "L'ami parfait", "en": "The Perfect Pal"},
+    "ACH_THE_END_OF_REINCARNATION": {"fr": "Réincarnée", "en": "Reincarnated"},
+    "ACH_THE_TRUTH_IS_HERE": {"fr": "Voici la vérité", "en": "Behold, the Truth"},
+    "ACH_AND_THE_SOUL_REVOLVES": {"fr": "Âme retrouvée", "en": "Soul Returned"},
+    "ACH_A_LARGE_TREE_HAS_SPROUTED": {"fr": "Éveil de l'arbre géant", "en": "Giant Tree Budburst"},
+    "ACH_BIG_TREE_BLOOMING": {"fr": "Arbre géant en fleurs", "en": "Giant Tree in Bloom"},
+    "ACH_LORE_GOLEM": {"fr": "Premier arrivé, premier servi", "en": "Finders, Keepers"},
+    "ACH_KENGO": {"fr": "Duelliste itinérante", "en": "Wandering Duelist"},
+    "ACH_DEGENERATION_OF_IMPURITY": {"fr": "Dégénérescence​", "en": "Degeneration​"},
+    "ACH_SEALER_EMMA": {"fr": "La Scelleuse", "en": "The Sealer"},
+    "ACH_REQUIEM_FOR_EMMA": {"fr": "Repos des disparus", "en": "Repose for the Departed"},
+    "ACH_VERY_DEXTEROUS_FRONT_LEGS": {"fr": "La main à la patte", "en": "Busy Paws"},
+    "ACH_DELICIOUS": {"fr": "L'heure du goûter", "en": "Snack Time"},
+    "ACH_WITH_KAGURA": {"fr": "Se connaître, se reconnaître", "en": "Knowing Me, Knowing You"},
+    "ACH_WITH_KUU": {"fr": "Le meilleur ami de l'Homme", "en": "Man's Best Friend"},
+    "ACH_CRESCENT": {"fr": "Horreur céleste", "en": "Horror in the Sky"},
+    "ACH_RESONANCE": {"fr": "Enchevêtrés", "en": "Entangled"},
+    "ACH_PURIFIER": {"fr": "Flambeau des Purificateurs", "en": "Purifier's Mantle"},
+    "ACH_NUSHI_SHIKA": {"fr": "Le fin de Rangifer", "en": "Rangifer's End"},
+    "ACH_NUSHI_SALAMANDER": {"fr": "La fin de Lacerta", "en": "Lacerta's End"},
+    "ACH_NUSHI_KUMA": {"fr": "La fin d'Ursa", "en": "Ursa's End"},
+    "ACH_NUSHI_CROW": {"fr": "La fin de Corvus", "en": "Corvus's End"},
+    "ACH_NUSHI_WILD_BOAR": {"fr": "La fin d'Erymanth", "en": "Erymanth's End"},
+    "ACH_NUSHI_KU": {"fr": "Koo de grâce", "en": "Koo de Grâce"},
+    "ACH_NUSHI_USHI": {"fr": "La fin de Taurus", "en": "Taurus's End"},
+    "ACH_SHIDOU_AND_NUE": {"fr": "Shidou et Chimère", "en": "Shidou & Nue"},
+    "ACH_KUNAI_AND_KIRIN": {"fr": "Kunai et Kirin", "en": "Kunai & Kirin"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_MASTER_OF_THE_SWORD",
+      "tip": {"fr": "Certaines techniques n'arrivent qu'en Nouvelle partie+. Sauvegarde avant de dépenser tes points : tu pourras recharger et les remettre ailleurs.", "en": "Some techniques only come in New Game+. Save before spending your points: you can reload and put them elsewhere."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/beast-of-reincarnation-how-to-unlock-all-46-trophies-and-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-achievements-in-beast-of-reincarnation/"}
+      ]
+    },
+    {
+      "achievement": "ACH_PROFUSION_OF_FLOWERS",
+      "tip": {"fr": "Certaines techniques n'arrivent qu'en Nouvelle partie+. Sauvegarde avant de dépenser tes points : tu pourras recharger et les remettre ailleurs.", "en": "Some techniques only come in New Game+. Save before spending your points: you can reload and put them elsewhere."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/beast-of-reincarnation-how-to-unlock-all-46-trophies-and-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-achievements-in-beast-of-reincarnation/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CUT",
+      "tip": {"fr": "Il y a 21 lames, et la dernière n'arrive qu'en Nouvelle partie+.", "en": "There are 21 blades, and the last one only comes in New Game+."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/beast-of-reincarnation-how-to-unlock-all-46-trophies-and-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-achievements-in-beast-of-reincarnation/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SHOOT",
+      "tip": {"fr": "Garde-le pour la fin : sauvegarde, vends tout, améliore tout, puis recharge pour récupérer ton argent.", "en": "Keep it for the end: save, sell everything, upgrade everything, then reload to get your money back."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/beast-of-reincarnation-how-to-unlock-all-46-trophies-and-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-achievements-in-beast-of-reincarnation/"}
+      ]
+    },
+    {
+      "achievement": "ACH_WISH",
+      "tip": {"fr": "L'entente monte jusqu'au niveau 10. Discutez à chaque retour à la base, dès le début du jeu.", "en": "Rapport goes up to level 10. Talk every time you are back at base, from the start of the game."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/beast-of-reincarnation-how-to-unlock-all-46-trophies-and-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-achievements-in-beast-of-reincarnation/"}
+      ]
+    },
+    {
+      "achievement": "ACH_TOGETHER_FOREVER",
+      "tip": {"fr": "L'entente monte jusqu'au niveau 10. Discutez à chaque retour à la base, dès le début du jeu.", "en": "Rapport goes up to level 10. Talk every time you are back at base, from the start of the game."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/beast-of-reincarnation-how-to-unlock-all-46-trophies-and-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-achievements-in-beast-of-reincarnation/"}
+      ]
+    },
+    {
+      "achievement": "ACH_THE_ULTIMATE_VESSEL",
+      "tip": {"fr": "Tu seras vers le niveau 60 à 70 après deux parties. Le reste se gagne en battant la même grosse bête, encore et encore.", "en": "You will be around level 60 to 70 after two playthroughs. The rest comes from beating the same big beast, again and again."},
+      "spoiler": {"fr": "Elle est dans le grand cratère, à l'ouest. Repose-toi au campement pour la faire revenir.", "en": "It is in the large crater, to the west. Rest at the campsite to bring it back."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/beast-of-reincarnation-how-to-unlock-all-46-trophies-and-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-achievements-in-beast-of-reincarnation/"}
+      ]
+    },
+    {
+      "achievement": "ACH_BEST_BUDDY",
+      "tip": {"fr": "Tu seras vers le niveau 60 à 70 après deux parties. Le reste se gagne en battant la même grosse bête, encore et encore.", "en": "You will be around level 60 to 70 after two playthroughs. The rest comes from beating the same big beast, again and again."},
+      "spoiler": {"fr": "Elle est dans le grand cratère, à l'ouest. Repose-toi au campement pour la faire revenir.", "en": "It is in the large crater, to the west. Rest at the campsite to bring it back."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/beast-of-reincarnation-how-to-unlock-all-46-trophies-and-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-achievements-in-beast-of-reincarnation/"}
+      ]
+    },
+    {
+      "achievement": "ACH_THE_END_OF_REINCARNATION",
+      "tip": {"fr": "La difficulté y est imposée, proche du mode Normal : si tu as fini en Facile, attends-toi à plus dur.", "en": "Its difficulty is set for you, close to Normal mode: if you finished on Easy, expect it to be harder."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/beast-of-reincarnation-how-to-unlock-all-46-trophies-and-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-achievements-in-beast-of-reincarnation/"}
+      ]
+    },
+    {
+      "achievement": "ACH_THE_TRUTH_IS_HERE",
+      "tip": {"fr": "Il y en a neuf, un dans chacune des neuf premières zones.", "en": "There are nine, one in each of the first nine areas."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/beast-of-reincarnation-how-to-unlock-all-46-trophies-and-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-achievements-in-beast-of-reincarnation/"}
+      ]
+    },
+    {
+      "achievement": "ACH_A_LARGE_TREE_HAS_SPROUTED",
+      "tip": {"fr": "Certaines techniques n'arrivent qu'en Nouvelle partie+. Sauvegarde avant de dépenser tes points : tu pourras recharger et les remettre ailleurs.", "en": "Some techniques only come in New Game+. Save before spending your points: you can reload and put them elsewhere."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/beast-of-reincarnation-how-to-unlock-all-46-trophies-and-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-achievements-in-beast-of-reincarnation/"}
+      ]
+    },
+    {
+      "achievement": "ACH_BIG_TREE_BLOOMING",
+      "tip": {"fr": "Certaines techniques n'arrivent qu'en Nouvelle partie+. Sauvegarde avant de dépenser tes points : tu pourras recharger et les remettre ailleurs.", "en": "Some techniques only come in New Game+. Save before spending your points: you can reload and put them elsewhere."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/beast-of-reincarnation-how-to-unlock-all-46-trophies-and-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-achievements-in-beast-of-reincarnation/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SWORDS_COLLECTOR",
+      "tip": {"fr": "Il y a 21 lames, et la dernière n'arrive qu'en Nouvelle partie+.", "en": "There are 21 blades, and the last one only comes in New Game+."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/beast-of-reincarnation-how-to-unlock-all-46-trophies-and-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-achievements-in-beast-of-reincarnation/"}
+      ]
+    },
+    {
+      "achievement": "ACH_LORE_GOLEM",
+      "tip": {"fr": "Une seule partie n'en contient pas assez : le compte se finit en Nouvelle partie+.", "en": "A single playthrough does not hold enough of them: you finish the count in New Game+."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/beast-of-reincarnation-how-to-unlock-all-46-trophies-and-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-achievements-in-beast-of-reincarnation/"}
+      ]
+    },
+    {
+      "achievement": "ACH_NUSHI_SHIKA",
+      "tip": {"fr": "Vient avec l'histoire. La difficulté ne change rien : joue en Facile si tu veux.", "en": "Comes with the story. Difficulty changes nothing: play on Easy if you like."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/beast-of-reincarnation-how-to-unlock-all-46-trophies-and-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-achievements-in-beast-of-reincarnation/"}
+      ]
+    },
+    {
+      "achievement": "ACH_NUSHI_SALAMANDER",
+      "tip": {"fr": "Vient avec l'histoire. La difficulté ne change rien : joue en Facile si tu veux.", "en": "Comes with the story. Difficulty changes nothing: play on Easy if you like."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/beast-of-reincarnation-how-to-unlock-all-46-trophies-and-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-achievements-in-beast-of-reincarnation/"}
+      ]
+    },
+    {
+      "achievement": "ACH_NUSHI_KUMA",
+      "tip": {"fr": "Vient avec l'histoire. La difficulté ne change rien : joue en Facile si tu veux.", "en": "Comes with the story. Difficulty changes nothing: play on Easy if you like."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/beast-of-reincarnation-how-to-unlock-all-46-trophies-and-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-achievements-in-beast-of-reincarnation/"}
+      ]
+    },
+    {
+      "achievement": "ACH_NUSHI_CROW",
+      "tip": {"fr": "Vient avec l'histoire. La difficulté ne change rien : joue en Facile si tu veux.", "en": "Comes with the story. Difficulty changes nothing: play on Easy if you like."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/beast-of-reincarnation-how-to-unlock-all-46-trophies-and-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-achievements-in-beast-of-reincarnation/"}
+      ]
+    },
+    {
+      "achievement": "ACH_NUSHI_WILD_BOAR",
+      "tip": {"fr": "Vient avec l'histoire. La difficulté ne change rien : joue en Facile si tu veux.", "en": "Comes with the story. Difficulty changes nothing: play on Easy if you like."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/beast-of-reincarnation-how-to-unlock-all-46-trophies-and-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-achievements-in-beast-of-reincarnation/"}
+      ]
+    },
+    {
+      "achievement": "ACH_NUSHI_KU",
+      "tip": {"fr": "Vient avec l'histoire. La difficulté ne change rien : joue en Facile si tu veux.", "en": "Comes with the story. Difficulty changes nothing: play on Easy if you like."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/beast-of-reincarnation-how-to-unlock-all-46-trophies-and-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-achievements-in-beast-of-reincarnation/"}
+      ]
+    },
+    {
+      "achievement": "ACH_NUSHI_USHI",
+      "tip": {"fr": "Vient avec l'histoire. La difficulté ne change rien : joue en Facile si tu veux.", "en": "Comes with the story. Difficulty changes nothing: play on Easy if you like."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/beast-of-reincarnation-how-to-unlock-all-46-trophies-and-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-achievements-in-beast-of-reincarnation/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SHIDOU_AND_NUE",
+      "tip": {"fr": "Vient avec l'histoire. La difficulté ne change rien : joue en Facile si tu veux.", "en": "Comes with the story. Difficulty changes nothing: play on Easy if you like."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/beast-of-reincarnation-how-to-unlock-all-46-trophies-and-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-achievements-in-beast-of-reincarnation/"}
+      ]
+    },
+    {
+      "achievement": "ACH_KUNAI_AND_KIRIN",
+      "tip": {"fr": "Vient avec l'histoire. La difficulté ne change rien : joue en Facile si tu veux.", "en": "Comes with the story. Difficulty changes nothing: play on Easy if you like."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/beast-of-reincarnation-how-to-unlock-all-46-trophies-and-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-achievements-in-beast-of-reincarnation/"}
+      ]
+    }
+  ]
+}

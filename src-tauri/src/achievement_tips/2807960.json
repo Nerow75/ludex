@@ -1,0 +1,94 @@
+{
+  "appid": 2807960,
+  "game": "Battlefield 6",
+  "checked": "2026-12-27",
+  "hidden": {
+    "ACHIEVEMENT16": {"fr": "C'est mon ami et bien plus encore", "en": "End of an Era"},
+    "ACHIEVEMENT17": {"fr": "Reconstitution historique", "en": "Efficiency"},
+    "ACHIEVEMENT18": {"fr": "Ça paye pas de mine", "en": "Deep-Six"},
+    "ACHIEVEMENT19": {"fr": "Système D", "en": "Sidearm Savant"},
+    "ACHIEVEMENT20": {"fr": "Masse critique", "en": "Looks Like A Nail"},
+    "ACHIEVEMENT21": {"fr": "Prise de têtes", "en": "Bullseye Blitz"},
+    "ACHIEVEMENT22": {"fr": "Couper les ponts", "en": "Roadside Assistance"},
+    "ACHIEVEMENT23": {"fr": "Big Sister", "en": "Being Watched"},
+    "ACHIEVEMENT24": {"fr": "Y'a pas d'hélice hélas", "en": "No Reinforcements"},
+    "ACHIEVEMENT42": {"fr": "Puisse le sort vous être favorable", "en": "May the Odds Forever Be in Your Favor"},
+    "ACHIEVEMENT43": {"fr": "La réponse est 42", "en": "Here's Your Birthday Present"},
+    "ACHIEVEMENT44": {"fr": "Trésors de guerre", "en": "Collector"},
+    "ACHIEVEMENT45": {"fr": "316 chandelles", "en": "Stone Cold"},
+    "ACHIEVEMENT46": {"fr": "Ce tombeau ne sera pas votre tombeau", "en": "Rise from Your Grave"},
+    "ACHIEVEMENT47": {"fr": "Duo de choc", "en": "Army of Two"},
+    "ACHIEVEMENT48": {"fr": "Le jeu sans fin", "en": "Never-Ending Game"},
+    "ACHIEVEMENT49": {"fr": "Tout le monde se bat, personne se barre", "en": "Everybody Fights, Nobody Quits"},
+    "ACHIEVEMENT50": {"fr": "Mission acceptée", "en": "Mission Accepted"},
+    "ACHIEVEMENT51": {"fr": "Contreplaquées", "en": "Dog of War"},
+    "ACHIEVEMENT52": {"fr": "Mozambique, ici !", "en": "Mozambique Here!"}
+  },
+  "tips": [
+    {
+      "achievement": "ACHIEVEMENT16",
+      "tip": {"fr": "Première mission. Elle est petite et facile à rater : fouille les pièces avant de partir.", "en": "First mission. It is small and easy to miss: search the rooms before you leave."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/battlefield-6-secret-achievements-every-hidden-task-explained/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-achievements-trophies-complete-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT17",
+      "tip": {"fr": "Deuxième mission. Détruis tous ceux que tu croises en chemin, et recharge un point de contrôle s'il en manque.", "en": "Second mission. Destroy every one you pass on the way, and reload a checkpoint if you are short."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/battlefield-6-secret-achievements-every-hidden-task-explained/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-achievements-trophies-complete-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT19",
+      "tip": {"fr": "Ni grenade, ni arme principale, même ramassée. Seule exception : le lance-roquettes imposé à la fin.", "en": "No grenade and no main weapon, not even one you pick up. The only exception is the rocket launcher forced on you at the end."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/battlefield-6-secret-achievements-every-hidden-task-explained/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-achievements-trophies-complete-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT20",
+      "tip": {"fr": "Attends l'assaut des maisons, où les pièces sont petites. Choisis la difficulté Recrue pour encaisser.", "en": "Wait for the townhouse assault, where the rooms are small. Pick the Recruit difficulty to take more hits."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-achievements-trophies-complete-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/battlefield-6-looks-like-a-nail-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT21",
+      "tip": {"fr": "Un tir au corps remet le compteur à zéro. Prends ton temps et vise des ennemis à découvert.", "en": "A body shot resets the count. Take your time and aim at enemies in the open."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-achievements-trophies-complete-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/battlefield-6-bullseye-blitz-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT22",
+      "tip": {"fr": "Dès le début de la mission. Ne tire pas sur le char, mais sur les piliers : deux obus suffisent.", "en": "Right at the start of the mission. Do not shoot the tank, shoot the pillars: two shells are enough."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-achievements-trophies-complete-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/battlefield-6-roadside-assistance-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT23",
+      "tip": {"fr": "Marque chaque ennemi avant de lâcher tes bombes : un ennemi mort ne se repère plus.", "en": "Tag every enemy before you drop your bombs: a dead enemy can no longer be spotted."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-achievements-trophies-complete-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/battlefield-6-secret-achievements-every-hidden-task-explained/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/battlefield-6-being-watched-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT24",
+      "tip": {"fr": "Il arrive pendant que tu conduis le char. Dès qu'il apparaît, oublie le reste et tire.", "en": "It arrives while you are driving the tank. As soon as it shows up, forget the rest and shoot."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/battlefield-6-secret-achievements-every-hidden-task-explained/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-achievements-trophies-complete-guide/"}
+      ]
+    }
+  ]
+}

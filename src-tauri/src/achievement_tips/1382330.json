@@ -1,0 +1,134 @@
+{
+  "appid": 1382330,
+  "game": "Persona 5 Strikers",
+  "checked": "2026-12-27",
+  "hidden": {
+    "NEW_ACHIEVEMENT_1_1": {"fr": "Cage de la luxure fermée", "en": "Cage of Lust Closed"},
+    "NEW_ACHIEVEMENT_1_2": {"fr": "Cage de la vanité conquise", "en": "Cage of Vanity Conquered"},
+    "NEW_ACHIEVEMENT_1_3": {"fr": "Cage de la gourmandise nettoyée", "en": "Cage of Gluttony Torched"},
+    "NEW_ACHIEVEMENT_1_4": {"fr": "Cage de la désolation condamnée", "en": "Cage of Desolation Condemned"},
+    "NEW_ACHIEVEMENT_1_5": {"fr": "Cage de la colère détruite", "en": "Cage of Wrath Collapsed"},
+    "NEW_ACHIEVEMENT_1_6": {"fr": "Cage de l'arrogance brisée", "en": "Cage of Arrogance Cracked"},
+    "NEW_ACHIEVEMENT_1_7": {"fr": "Amie de l'humanité", "en": "Humanity's Companion"},
+    "NEW_ACHIEVEMENT_1_8": {"fr": "Suivez votre propre voie", "en": "Walk Your Own Path"},
+    "NEW_ACHIEVEMENT_1_10": {"fr": "Aller de l'avant", "en": "Farewell to the Past"},
+    "NEW_ACHIEVEMENT_1_11": {"fr": "Le cœur des hommes", "en": "A Newfound Heart"},
+    "NEW_ACHIEVEMENT_2_14": {"fr": "Aller simple", "en": "No Looking Back"}
+  },
+  "tips": [
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_21",
+      "tip": {"fr": "À garder pour la fin : une requête répétable d'après l'histoire donne beaucoup d'expérience de LIEN.", "en": "Save it for the end: a repeatable request after the story gives a lot of BOND experience."},
+      "spoiler": {"fr": "La requête demande de battre Metatron dans le dernier donjon. Refais-la autant de fois que nécessaire.", "en": "The request asks you to beat Metatron in the final dungeon. Repeat it as many times as you need."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/218679/article/persona-5-strikers-this-is-the-best-way-to-farm-bond-xp-eternal-bonds-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_22",
+      "tip": {"fr": "Une fonction qui arrive tard dans le jeu. Faire monter une Persona de niveau ne compte pas.", "en": "A feature that comes late in the game. Levelling up a Persona does not count."},
+      "spoiler": {"fr": "Elle s'ouvre dans la Velvet Room, à partir du cinquième donjon.", "en": "It opens in the Velvet Room, from the fifth dungeon on."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/218588/article/persona-5-strikers-how-to-get-99-stats-for-your-personas-max-stats-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_26",
+      "tip": {"fr": "N'essaie pas trop tôt : ces combats facultatifs sont prévus pour un haut niveau.", "en": "Do not try too early: these optional fights are meant for a high level."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/persona-5-strikers-dire-shadow-locations/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_27",
+      "tip": {"fr": "Il y en a huit, une par Prison. Cherche d'abord près des points de contrôle.", "en": "There are eight, one per Jail. Look near the checkpoints first."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/persona-5-strikers-dire-shadow-locations/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_28",
+      "tip": {"fr": "Prends ce personnage en main pendant les combats : ses Arts de maître viennent à force de battre des ennemis avec.", "en": "Play as this character in fights: their Master Arts come from beating enemies with them."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/persona-5-strikers-unlock-master-arts/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_29",
+      "tip": {"fr": "Prends ce personnage en main pendant les combats : ses Arts de maître viennent à force de battre des ennemis avec.", "en": "Play as this character in fights: their Master Arts come from beating enemies with them."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/persona-5-strikers-unlock-master-arts/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_30",
+      "tip": {"fr": "Prends ce personnage en main pendant les combats : ses Arts de maître viennent à force de battre des ennemis avec.", "en": "Play as this character in fights: their Master Arts come from beating enemies with them."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/persona-5-strikers-unlock-master-arts/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_31",
+      "tip": {"fr": "Prends ce personnage en main pendant les combats : ses Arts de maître viennent à force de battre des ennemis avec.", "en": "Play as this character in fights: their Master Arts come from beating enemies with them."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/persona-5-strikers-unlock-master-arts/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_0",
+      "tip": {"fr": "Prends ce personnage en main pendant les combats : ses Arts de maître viennent à force de battre des ennemis avec.", "en": "Play as this character in fights: their Master Arts come from beating enemies with them."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/persona-5-strikers-unlock-master-arts/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_1",
+      "tip": {"fr": "Prends ce personnage en main pendant les combats : ses Arts de maître viennent à force de battre des ennemis avec.", "en": "Play as this character in fights: their Master Arts come from beating enemies with them."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/persona-5-strikers-unlock-master-arts/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_2",
+      "tip": {"fr": "Prends ce personnage en main pendant les combats : ses Arts de maître viennent à force de battre des ennemis avec.", "en": "Play as this character in fights: their Master Arts come from beating enemies with them."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/persona-5-strikers-unlock-master-arts/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_3",
+      "tip": {"fr": "Prends ce personnage en main pendant les combats : ses Arts de maître viennent à force de battre des ennemis avec.", "en": "Play as this character in fights: their Master Arts come from beating enemies with them."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/persona-5-strikers-unlock-master-arts/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_4",
+      "tip": {"fr": "Prends ce personnage en main pendant les combats : ses Arts de maître viennent à force de battre des ennemis avec.", "en": "Play as this character in fights: their Master Arts come from beating enemies with them."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/persona-5-strikers-unlock-master-arts/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_5",
+      "tip": {"fr": "Change de personnage régulièrement : chacun ne progresse que si tu le joues.", "en": "Switch characters regularly: each one only progresses when you play them."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/persona-5-strikers-unlock-master-arts/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"}
+      ]
+    }
+  ]
+}

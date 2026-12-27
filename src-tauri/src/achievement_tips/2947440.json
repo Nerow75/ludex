@@ -1,0 +1,77 @@
+{
+  "appid": 2947440,
+  "game": "SILENT HILL f",
+  "checked": "2026-12-27",
+  "hidden": {
+    "0001": {"fr": "En plein brouillard", "en": "Surrounded by Fog"},
+    "0002": {"fr": "Les conseils du renard", "en": "The Fox's Guidance"},
+    "0003": {"fr": "Murmures d'épouvantails", "en": "Scarecrows' Whispers"},
+    "0004": {"fr": "Purifiée", "en": "Cleansed"},
+    "0005": {"fr": "Sur le chemin de l'école...", "en": "On the Way to School..."},
+    "0006": {"fr": "Vestiges du passé", "en": "Shell of the Past"},
+    "0007": {"fr": "La fête d'adieu", "en": "The Farewell Party"},
+    "0008": {"fr": "Une voie dangereuse", "en": "A Dangerous Path"},
+    "0009": {"fr": "Ailes brisées", "en": "Plucked Wings"},
+    "0010": {"fr": "Une séparation en bons termes", "en": "Parting on Good Terms"},
+    "0011": {"fr": "Éclipse solaire et lunaire", "en": "Solar & Lunar Eclipse"},
+    "0012": {"fr": "La voie de la survie", "en": "The Path of Self-Preservation"},
+    "0013": {"fr": "La voie de l'allégresse", "en": "The Path of Exultation"},
+    "0014": {"fr": "Retour de bâton", "en": "Coming Home to Roost"},
+    "0015": {"fr": "Le mariage du renard", "en": "Fox's Wedding"},
+    "0016": {"fr": "Le renard se mouille la queue", "en": "The Fox Wets Its Tail"},
+    "0017": {"fr": "Ebisugaoka dans le silence", "en": "Ebisugaoka in Silence"},
+    "0018": {"fr": "La grande invasion spatiale !", "en": "The Great Space Invasion!"},
+    "0025": {"fr": "Fuite en avant", "en": "Like a Fleeing Hare"},
+    "0026": {"fr": "Intouchable", "en": "Untouchable"},
+    "0027": {"fr": "Spécialiste de l'acupuncture", "en": "Acupuncture Specialist"},
+    "0028": {"fr": "Vous avez du courrier", "en": "A Federal Offense"},
+    "0029": {"fr": "Silence assourdissant", "en": "The Sound of Silence"},
+    "0030": {"fr": "Dehors ! Vous allez nuire à la réputation du magasin !", "en": "Go Away! You'll Ruin the Shop's Reputation!"},
+    "0031": {"fr": "Aucun laissé-pour-compte", "en": "No One Left Behind"},
+    "0032": {"fr": "Évasion agile", "en": "Agile Escape"},
+    "0033": {"fr": "Échos de la jalousie", "en": "Echoes of Jealousy"},
+    "0034": {"fr": "Ô arbre sacré", "en": "O Divine Tree"},
+    "0035": {"fr": "Papa, ferme-la pour une fois !", "en": "Just Shut Up for Once, Dad!"},
+    "0036": {"fr": "Futée comme un renard", "en": "Sly Like the Fox"},
+    "0037": {"fr": "Où allez-vous ?", "en": "Where Are You Going?"},
+    "0038": {"fr": "L'oiseau qui vole le plus haut", "en": "The Bird that Flies Highest"},
+    "0039": {"fr": "Dompteuse de renard", "en": "Fox Tamer"},
+    "0040": {"fr": "Marionnettiste", "en": "Puppetmaster"},
+    "0041": {"fr": "Pourfendeuse des dieux", "en": "God Slayer"},
+    "0042": {"fr": "La drogue c'est pour les nuls", "en": "Winners Don't Do Drugs"},
+    "0043": {"fr": "La lame malfaisante ne rouille jamais", "en": "The Malevolent Blade Never Rusts"},
+    "0044": {"fr": "Bien précieux", "en": "Treasured Belonging"},
+    "0045": {"fr": "Libérez-vous de votre haine", "en": "Be Free of Your Hatred"},
+    "0046": {"fr": "Un cadeau impossible à accepter", "en": "A Gift I Cannot Accept"},
+    "0051": {"fr": "Les secrets d'Inari-sama", "en": "Inari-sama's Secrets"}
+  },
+  "tips": [
+    {
+      "achievement": "0028",
+      "tip": {"fr": "À faire pendant ta deuxième visite d'Ebisugaoka : la clé se trouve loin de la boîte.", "en": "Do it on your second visit to Ebisugaoka: the key is far from the box."},
+      "spoiler": {"fr": "La clé est tout au nord, près d'une tombe et d'un grand portail. La boîte est dans la rue derrière l'épicerie.", "en": "The key is far to the north, by a grave and a large gate. The mailbox is in the street behind the general store."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/silent-hill-f-a-federal-offense"}
+      ]
+    },
+    {
+      "achievement": "0037",
+      "tip": {"fr": "Vers la fin du jeu. Dès que tu le vois, cours vers lui sans t'occuper du reste.", "en": "Near the end of the game. As soon as you see it, run at it and ignore the rest."},
+      "spoiler": {"fr": "Quand il disparaît plus loin, c'est réussi. Bats les ennemis qui arrivent, puis recommence, trois fois en tout.", "en": "When it teleports away, it counts. Beat the enemies that appear, then do it again, three times in all."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-trophee-ou-allez-vous-silent-hill-f-768455/"}
+      ]
+    },
+    {
+      "achievement": "0038",
+      "tip": {"fr": "Garde tes soins pour ce combat, et équipe le miroir de poche béni : il te relève une fois sans compter comme une mort.", "en": "Save your healing items for this fight, and equip the Blessed Hand Mirror: it revives you once without counting as a death."},
+      "spoiler": {"fr": "C'est le dernier boss de la première partie.", "en": "It is the last boss of the first playthrough."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/comment-obtenir-le-trophee-loiseau-qui-vole-le-plus-haut-boss-de-fin-silent-hill-f-768456/"}
+      ]
+    }
+  ]
+}

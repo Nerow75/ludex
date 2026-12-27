@@ -36,6 +36,70 @@
   },
   "tips": [
     {
+      "achievement": "2",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-get-all-trophies-achievements-re9/"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
+      ]
+    },
+    {
+      "achievement": "3",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-get-all-trophies-achievements-re9/"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
+      ]
+    },
+    {
+      "achievement": "4",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-get-all-trophies-achievements-re9/"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
+      ]
+    },
+    {
+      "achievement": "5",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-get-all-trophies-achievements-re9/"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
+      ]
+    },
+    {
+      "achievement": "6",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-get-all-trophies-achievements-re9/"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
+      ]
+    },
+    {
+      "achievement": "7",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-get-all-trophies-achievements-re9/"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
+      ]
+    },
+    {
+      "achievement": "8",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-get-all-trophies-achievements-re9/"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
+      ]
+    },
+    {
+      "achievement": "9",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-get-all-trophies-achievements-re9/"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
+      ]
+    },
+    {
       "achievement": "10",
       "tip": {"fr": "Un choix t'attend juste avant la fin. Relis le texte du succès : il te dit quoi prendre.", "en": "A choice comes right before the end. Read the achievement's text again: it tells you what to pick."},
       "sources": [
@@ -185,6 +249,14 @@
       ]
     },
     {
+      "achievement": "28",
+      "tip": {"fr": "Fais-le avec Leon, sur n'importe quelle arme.", "en": "Do it with Leon, on any weapon."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
+      ]
+    },
+    {
       "achievement": "29",
       "missable": true,
       "tip": {"fr": "Pendant la course à moto, vise-le dès qu'il pointe son lance-roquettes sur toi et tire avant lui.", "en": "During the bike chase, aim at him as soon as he points his rocket launcher at you and fire first."},
@@ -253,11 +325,27 @@
       ]
     },
     {
+      "achievement": "37",
+      "tip": {"fr": "Vient tout seul, vers la fin de ta première partie.", "en": "Comes on its own, near the end of your first playthrough."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
+      ]
+    },
+    {
       "achievement": "38",
       "tip": {"fr": "Dans la partie souterraine envahie par les plantes, fouille chaque recoin et tue tout ce qui t'attaque avant d'avancer. Il y en a huit.", "en": "In the underground section full of plants, search every corner and kill whatever attacks you before moving on. There are eight."},
       "sources": [
         {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
+      ]
+    },
+    {
+      "achievement": "39",
+      "tip": {"fr": "Il y en a cinq.", "en": "There are five."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
       ]
     },
     {
@@ -267,6 +355,14 @@
       "sources": [
         {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
+      ]
+    },
+    {
+      "achievement": "41",
+      "tip": {"fr": "Il y en a 75. Note ceux qui te manquent au fur et à mesure.", "en": "There are 75. Keep track of the ones you miss as you go."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
       ]
     },
     {

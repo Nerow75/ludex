@@ -1,0 +1,97 @@
+{
+  "appid": 4078430,
+  "game": "STAR WARS: Galactic Racer",
+  "checked": "2026-12-27",
+  "hidden": {
+    "Achievement10": {"fr": "Antijeu !", "en": "Impeding!"},
+    "Achievement11": {"fr": "Qualification remarquable", "en": "Qualified!"},
+    "Achievement12": {"fr": "Disqualification discutable", "en": "Disqualified!"},
+    "Achievement14": {"fr": "Shade ! Shade ! Shade !", "en": "Shade! Shade! Shade!"},
+    "Achievement17": {"fr": "Inspiration animale", "en": "Inspired by Animals"},
+    "Achievement27": {"fr": "Ça, c'est de la course de modules !", "en": "Now This is Podracing!"},
+    "Achievement28": {"fr": "Vive le vainqueur, Sebulba", "en": "Hail to the Winner, Sebulba"},
+    "Achievement52": {"fr": "Pilote de légende", "en": "Racer of Legend"}
+  },
+  "tips": [
+    {
+      "achievement": "Achievement01",
+      "tip": {"fr": "Garde-le pour la fin, quand tu connais bien les tracés et chaque type de véhicule.", "en": "Keep it for the end, when you know the tracks and each kind of vehicle well."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/star-wars-galactic-racer-trophy-guide-and-roadmap-to-galactic-champion/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/star-wars-galactic-racer-trophy-guide-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "Achievement06",
+      "tip": {"fr": "Le statoréacteur suffit : trouve la plus longue ligne droite et garde-le allumé.", "en": "The Ramjet is enough: find the longest straight and keep it on."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/star-wars-galactic-racer-trophy-guide-and-roadmap-to-galactic-champion/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/star-wars-galactic-racer-trophy-guide-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "Achievement08",
+      "tip": {"fr": "Fais-le pendant un essai du statoréacteur : il y reste allumé très longtemps.", "en": "Do it in a Ramjet Field Test: it stays on for a very long time there."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/star-wars-galactic-racer-trophy-guide-and-roadmap-to-galactic-champion/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/star-wars-galactic-racer-trophy-guide-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "Achievement10",
+      "tip": {"fr": "Vient avec la campagne : tu ne peux pas passer à côté.", "en": "Comes with the campaign: you cannot miss it."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/star-wars-galactic-racer-trophy-guide-and-roadmap-to-galactic-champion/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/star-wars-galactic-racer-trophy-guide-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "Achievement11",
+      "tip": {"fr": "Vient avec la campagne : tu ne peux pas passer à côté.", "en": "Comes with the campaign: you cannot miss it."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/star-wars-galactic-racer-trophy-guide-and-roadmap-to-galactic-champion/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/star-wars-galactic-racer-trophy-guide-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "Achievement14",
+      "tip": {"fr": "Vient avec la campagne : tu ne peux pas passer à côté.", "en": "Comes with the campaign: you cannot miss it."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/star-wars-galactic-racer-trophy-guide-and-roadmap-to-galactic-champion/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/star-wars-galactic-racer-trophy-guide-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "Achievement23",
+      "tip": {"fr": "Dans les réglages, coupe d'abord l'arrêt automatique du statoréacteur. Garde-le ensuite allumé jusqu'au bout.", "en": "First turn off Auto-Deactivate Ramjet in the settings. Then keep it on until the end."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/star-wars-galactic-racer-trophy-guide-and-roadmap-to-galactic-champion/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/star-wars-galactic-racer-trophy-guide-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "Achievement28",
+      "tip": {"fr": "Il y en a douze.", "en": "There are twelve."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/star-wars-galactic-racer-trophy-guide-and-roadmap-to-galactic-champion/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/star-wars-galactic-racer-trophy-guide-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "Achievement33",
+      "tip": {"fr": "Choisis un circuit avec une longue ligne droite et allume le statoréacteur.", "en": "Pick a track with a long straight and light up the Ramjet."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/star-wars-galactic-racer-trophy-guide-and-roadmap-to-galactic-champion/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/star-wars-galactic-racer-trophy-guide-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "Achievement36",
+      "tip": {"fr": "Il y en a onze à battre, sur plusieurs tournois.", "en": "There are eleven to beat, over several Tours."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/star-wars-galactic-racer-trophy-guide-and-roadmap-to-galactic-champion/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/star-wars-galactic-racer-trophy-guide-roadmap/"}
+      ]
+    }
+  ]
+}

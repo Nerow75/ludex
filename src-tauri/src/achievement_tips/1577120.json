@@ -1,0 +1,101 @@
+{
+  "appid": 1577120,
+  "game": "The Quarry",
+  "checked": "2026-12-27",
+  "hidden": {
+    "FINALGIRL": {"fr": "La dernière survivante", "en": "The Final Girl"},
+    "NICKOFTIME": {"fr": "Je connais le chemin !", "en": "Nick of Time"},
+    "WHITEWOLF": {"fr": "Le loup blanc", "en": "The White Wolf"},
+    "NOBODYSFOOL": {"fr": "Faute avouée", "en": "Nobody's Fool"},
+    "LOVERSQUARREL": {"fr": "Amour vache", "en": "Lovers' Quarrel"},
+    "MUTUALLYASSURED": {"fr": "Équilibre de la terreur", "en": "Mutually Assured"},
+    "JUSTAFLESHWOUND": {"fr": "Juste une égratignure", "en": "Just a Flesh Wound"},
+    "PHLEBOTOMY": {"fr": "Phlébotomie", "en": "Phlebotomy"},
+    "LASTMANSTANDING": {"fr": "Dernier survivant", "en": "Last Man Standing"},
+    "FAMILYMATTERS": {"fr": "Une affaire de famille", "en": "Family Matters"},
+    "BLOODPACT": {"fr": "Pacte de sang", "en": "Blood Pact"},
+    "BIZARREYETBONAFIDE": {"fr": "Enquêtes paranormales", "en": "Bizzare Yet Bonafide"},
+    "HARDPASS": {"fr": "Sans façon", "en": "Hard Pass"}
+  },
+  "tips": [
+    {
+      "achievement": "NICKOFTIME",
+      "tip": {"fr": "Tout se joue à la fin du chapitre 3 : choisis chaque raccourci proposé et ne rate aucune action.", "en": "It is decided at the end of Chapter 3: take every shortcut you are offered and do not miss any prompt."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-quarry-trophy-guide-how-to-get-platinum/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/the-quarry-nick-of-time-trophy-/-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "NOBODYSFOOL",
+      "tip": {"fr": "Il se prépare dès le chapitre 4, et les deux personnages doivent vivre jusqu'au chapitre 10.", "en": "It is set up as early as Chapter 4, and both characters have to live until Chapter 10."},
+      "spoiler": {"fr": "Emma doit être infectée au chapitre 4.", "en": "Emma has to be infected in Chapter 4."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-quarry-trophy-guide-how-to-get-platinum/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/314988/article/the-quarry-how-to-unlock-the-nobodys-fool-achievement/"}
+      ]
+    },
+    {
+      "achievement": "LOVERSQUARREL",
+      "tip": {"fr": "Un seul choix compte, au chapitre 6.", "en": "Only one choice matters, in Chapter 6."},
+      "spoiler": {"fr": "Près de la piscine, quand Abigail peut tirer sur Nick, ne tire pas.", "en": "In the pool house, when Abigail can shoot Nick, do not shoot."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/the-quarry-lovers-quarrel-trophy-/-achievement-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/315024/article/the-quarry-how-to-unlock-the-lovers-quarrel-achievement/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-quarry-trophy-guide-how-to-get-platinum/"}
+      ]
+    },
+    {
+      "achievement": "GOINGSTEADY",
+      "tip": {"fr": "Dans cette partie, Laura et Travis ne doivent jamais s'allier. Garde leur alliance pour une autre partie, elle donne un autre succès.", "en": "In this run, Laura and Travis must never team up. Keep their alliance for another run, it gives a different achievement."},
+      "spoiler": {"fr": "Au chapitre 9, Ryan doit refuser que Laura le morde, puis elle doit abattre Travis.", "en": "In Chapter 9, Ryan has to turn down Laura's offer to bite him, then she has to shoot Travis."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-quarry-trophy-guide-how-to-get-platinum/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/shouldve-gone-to-the-motel-trophy-achievement-guide-max-reunited-with-laura-the-quarry"}
+      ]
+    },
+    {
+      "achievement": "MUTUALLYASSURED",
+      "tip": {"fr": "Un seul choix compte, à la fin du chapitre 9.", "en": "Only one choice matters, at the end of Chapter 9."},
+      "spoiler": {"fr": "Avec Ryan, ne tire pas sur Chris transformé.", "en": "As Ryan, do not shoot Chris in his werewolf form."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-quarry-trophy-guide-how-to-get-platinum/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/the-quarry-mutually-assured-trophy-/-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "JUSTAFLESHWOUND",
+      "tip": {"fr": "Il se prépare au chapitre 1 et se joue au chapitre 5.", "en": "You set it up in Chapter 1 and it plays out in Chapter 5."},
+      "spoiler": {"fr": "Au chapitre 1, entre par effraction dans le chalet. Au chapitre 5, dans la cabane radio, ampute la main de Dylan après sa morsure.", "en": "In Chapter 1, break into the cabin. In Chapter 5, in the radio hut, cut off Dylan's hand after he is bitten."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-quarry-trophy-guide-how-to-get-platinum/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/the-quarry-just-a-flesh-wound-trophy-/-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "BIZARREYETBONAFIDE",
+      "tip": {"fr": "Au chapitre 7, fouille tout le poste de police : il faut trouver le mot de passe d'un ordinateur.", "en": "In Chapter 7, search the whole police station: you need the password of a computer."},
+      "spoiler": {"fr": "Le mot de passe est la date de naissance de Travis. Regarde la carte d'anniversaire et le calendrier à l'étage, puis va à l'ordinateur de son bureau.", "en": "The password is Travis's date of birth. Look at the birthday card and the calendar upstairs, then use the computer in his office."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/315040/article/the-quarry-how-to-unlock-the-bizarre-yet-bonafide-achievement/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/the-quarry-bizzare-yet-bonafide-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "HARDPASS",
+      "tip": {"fr": "Trouve au moins une carte de tarot par chapitre, puis choisis de passer ton chemin à chaque fois qu'on t'en propose la lecture. Un seul oui annule tout.", "en": "Find at least one tarot card per chapter, then choose to move on each time you are offered a reading. A single yes ruins it."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/the-quarry-hard-pass-workaround-available-pre-patch/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-quarry-hard-pass-trophy-achievement/"}
+      ]
+    },
+    {
+      "achievement": "FOREWARNED",
+      "tip": {"fr": "Trouve une carte de tarot, puis accepte qu'Eliza te la lise entre deux chapitres. À faire dans une autre partie que celle où tu refuses tout.", "en": "Find a tarot card, then let Eliza read it for you between chapters. Do it in a different run from the one where you refuse everything."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/324470/article/the-quarry-hard-pass-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-quarry-trophy-guide-how-to-get-platinum/"}
+      ]
+    }
+  ]
+}

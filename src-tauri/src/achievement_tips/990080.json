@@ -1,0 +1,144 @@
+{
+  "appid": 990080,
+  "game": "Hogwarts Legacy",
+  "checked": "2026-12-27",
+  "hidden": {
+    "PFA_1": {"fr": "Une Répartition fracassante", "en": "The Sort Who Makes an Entrance"},
+    "PFA_2": {"fr": "L'étoffe d'un héros", "en": "The Toast of the Town"},
+    "PFA_3": {"fr": "Auror en devenir", "en": "The Auror's Apprentice"},
+    "PFA_4": {"fr": "Un Gryffondor dans le cimetière", "en": "The Gryffindor in the Graveyard"},
+    "PFA_5": {"fr": "Hibou sagace", "en": "The Wise Owl"},
+    "PFA_6": {"fr": "Élève de première classe", "en": "First Class Student"},
+    "PFA_7": {"fr": "Y'a pas de troll !", "en": "Troll with the Punches"},
+    "PFA_8": {"fr": "Gardien de la salle", "en": "That's a Keeper"},
+    "PFA_9": {"fr": "Renaître de ses cendres", "en": "Rising From the Ashes"},
+    "PFA_10": {"fr": "Prendre le Grapcorne par les cornes", "en": "Grappling with a Graphorn"},
+    "PFA_11": {"fr": "Aide-mémoire", "en": "The One Who Mastered Memories"},
+    "PFA_12": {"fr": "Une relique héroïque", "en": "The Hallowed Hero"},
+    "PFA_13": {"fr": "Héroïsme à Poudlard", "en": "The Hero of Hogwarts"},
+    "PFA_14": {"fr": "Droit au but", "en": "The Seeker of Knowledge"},
+    "PFA_15": {"fr": "La gazelle vengeresse", "en": "The Avenging Gazelle"},
+    "PFA_16": {"fr": "La protection des dragons", "en": "The Defender of Dragons"},
+    "PFA_17": {"fr": "L'amie des bêtes", "en": "Beast Friends"},
+    "PFA_18": {"fr": "La lignée Pallow", "en": "A Sallow Grave"},
+    "PFA_19": {"fr": "Un bon coup de balai", "en": "Flight the Good Flight"},
+    "PFA_23": {"fr": "Le charme de l'ancien", "en": "A Keen Sense of Spell"},
+    "PFA_39": {"fr": "Accostage réussi", "en": "Coasting Along"}
+  },
+  "tips": [
+    {
+      "achievement": "PFA_2",
+      "tip": {"fr": "Chaque maison donne un succès différent. Finis ta partie, puis recommence le début avec les trois autres : en passant les scènes, compte deux à trois heures chacune.", "en": "Each house gives a different achievement. Finish your game, then replay the start with the other three: if you skip the scenes, count two to three hours each."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/hogwarts-legacy-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "PFA_3",
+      "tip": {"fr": "Chaque maison donne un succès différent. Finis ta partie, puis recommence le début avec les trois autres : en passant les scènes, compte deux à trois heures chacune.", "en": "Each house gives a different achievement. Finish your game, then replay the start with the other three: if you skip the scenes, count two to three hours each."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/hogwarts-legacy-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "PFA_4",
+      "tip": {"fr": "Chaque maison donne un succès différent. Finis ta partie, puis recommence le début avec les trois autres : en passant les scènes, compte deux à trois heures chacune.", "en": "Each house gives a different achievement. Finish your game, then replay the start with the other three: if you skip the scenes, count two to three hours each."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/hogwarts-legacy-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "PFA_5",
+      "tip": {"fr": "Chaque maison donne un succès différent. Finis ta partie, puis recommence le début avec les trois autres : en passant les scènes, compte deux à trois heures chacune.", "en": "Each house gives a different achievement. Finish your game, then replay the start with the other three: if you skip the scenes, count two to three hours each."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/hogwarts-legacy-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "PFA_20",
+      "tip": {"fr": "Aucune quête annexe ne disparaît : tu peux toutes les finir après l'histoire.", "en": "No side quest disappears: you can finish them all after the story."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/do-side-quests-disappear-hogwarts-legacy/"}
+      ]
+    },
+    {
+      "achievement": "PFA_24",
+      "tip": {"fr": "Il te faut le métier à tisser enchanté de la Salle sur Demande, obtenu dans l'histoire, et des matériaux récoltés sur les créatures.", "en": "You need the Enchanted Loom in the Room of Requirement, which you get in the story, and materials gathered from beasts."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Alucare", "url": "https://www.alucare.fr/en/hogwarts-legacy-how-to-upgrade-gear/"}
+      ]
+    },
+    {
+      "achievement": "PFA_29",
+      "tip": {"fr": "Il te faut le métier à tisser enchanté de la Salle sur Demande, obtenu dans l'histoire, et des matériaux récoltés sur les créatures.", "en": "You need the Enchanted Loom in the Room of Requirement, which you get in the story, and materials gathered from beasts."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Alucare", "url": "https://www.alucare.fr/en/hogwarts-legacy-how-to-upgrade-gear/"}
+      ]
+    },
+    {
+      "achievement": "PFA_30",
+      "tip": {"fr": "Les points de talents arrivent un par niveau après le niveau 5. Le succès tombe donc vers le niveau 10.", "en": "Talent Points come one per level after level 5, so the achievement comes around level 10."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Alucare", "url": "https://www.alucare.fr/en/hogwarts-legacy-how-to-get-talent-points/"}
+      ]
+    },
+    {
+      "achievement": "PFA_31",
+      "tip": {"fr": "Rien à calculer : le dernier point arrive au niveau 40, le maximum. Dépense tout ce que tu as à ce moment-là.", "en": "Nothing to plan: the last point comes at level 40, the maximum. Spend all you have by then."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Alucare", "url": "https://www.alucare.fr/en/hogwarts-legacy-how-to-get-talent-points/"}
+      ]
+    },
+    {
+      "achievement": "PFA_33",
+      "tip": {"fr": "Le sort vient avec le deuxième devoir du professeur de botanique. Une seule vache suffit, dix fois de suite.", "en": "The spell comes from the Herbology professor's second assignment. One cow is enough, ten times in a row."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/hogwarts-legacy-spilled-milk-trophy-/-achievement-guide"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-succes-trophee-creme-renversee-hogwarts-legacy-546528/"}
+      ]
+    },
+    {
+      "achievement": "PFA_35",
+      "tip": {"fr": "Cherche l'icône de papillon sur la carte et suis-les jusqu'au coffre. Une quête annexe de Pré-au-Lard t'y mène aussi.", "en": "Look for the butterfly icon on the map and follow them to the chest. A side quest in Hogsmeade leads you there too."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Alucare", "url": "https://www.alucare.fr/en/hogwarts-legacy-how-to-do-the-quest-follow-the-butterflies/"}
+      ]
+    },
+    {
+      "achievement": "PFA_37",
+      "tip": {"fr": "Il y a 95 épreuves. Garde toujours de la mauve douce sur toi : il en faut pour démarrer chacune.", "en": "There are 95 trials. Always carry mallowsweet: you need some to start each one."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-all-merlin-trials-locations-and-how-to-solve-them"},
+        {"name": "VGKami", "url": "https://vgkami.com/hogwarts-legacy-merlin-trials-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/hogwarts-legacy-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "PFA_41",
+      "tip": {"fr": "Rends-toi invisible avec le sort de Désillusion, passe derrière l'ennemi et lance le sort. Vide des camps entiers comme ça.", "en": "Hide yourself with Disillusionment, get behind the enemy and cast the spell. Clear whole camps this way."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/cast-petrificus-totalus-hogwarts-legacy/"}
+      ]
+    },
+    {
+      "achievement": "PFA_43",
+      "tip": {"fr": "Il y a 34 sortes d'ennemis à toucher. Garde une charge de magie ancienne pour chaque nouvelle créature.", "en": "There are 34 kinds of enemies to hit. Keep a charge of ancient magic for each new creature."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/hogwarts-legacy-trophy-guide/"}
+      ]
+    }
+  ]
+}

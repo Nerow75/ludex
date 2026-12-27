@@ -1,0 +1,360 @@
+{
+  "appid": 292030,
+  "game": "The Witcher 3: Wild Hunt",
+  "checked": "2026-12-27",
+  "hidden": {
+    "LILAC": {"fr": "Lilas et groseilles à maquereau", "en": "Lilac and Gooseberries"},
+    "FRIEND_IN_NEED": {"fr": "Un ami dans le besoin", "en": "A Friend in Need"},
+    "NECROMANCER": {"fr": "Nécromancien", "en": "Necromancer"},
+    "FAMILY_COUNSELOR": {"fr": "Conseiller familial", "en": "Family Counselor"},
+    "SOMETHING_MORE": {"fr": "Quelque chose en plus", "en": "Something More"},
+    "XENONAUT": {"fr": "Voyageur dimensionnel", "en": "Xenonaut"},
+    "THE_KING": {"fr": "Mort d'un roi", "en": "The King is Dead"},
+    "THE_PROFESSIONAL": {"fr": "Professionnel", "en": "Geralt: The Professional"},
+    "MAKER": {"fr": "Faiseur de rois", "en": "Kingmaker"},
+    "ASSASSIN": {"fr": "Régicide", "en": "Assassin of Kings"},
+    "FRIENDS_WITH_BENEFITS": {"fr": "Et plus si affinités…", "en": "Friends With Benefits"},
+    "FULL_CREW": {"fr": "Tous présents !", "en": "Full Crew"},
+    "TRIPLE_THREAT": {"fr": "Triplé gagnant", "en": "Triple Threat"},
+    "WHAT_WAS_THAT": {"fr": "Pas le temps de faire ouf", "en": "What Was That?"},
+    "EP1_1": {"fr": "Il aurait suffi d'un baiser…", "en": "I'm Not Kissing That"},
+    "EP1_2": {"fr": "Que la fête commence !", "en": "Let the Good Times Roll!"},
+    "EP1_3": {"fr": "Fièvre acheteuse", "en": "Shopaholic"},
+    "EP1_4": {"fr": "Maître des cauchemars", "en": "Curator of Nightmares"},
+    "EP1_5": {"fr": "Pacta Sunt Servanda", "en": "Pacta Sunt Servanda"},
+    "EP1_6": {"fr": "Seul contre tous", "en": "When It's Many Against One…"},
+    "EP1_9": {"fr": "Désordre de la Rose-Ardente", "en": "Wild Rose Dethorned"},
+    "EP1_11": {"fr": "Meuh-rtrier", "en": "Moo-rderer"},
+    "EP1_12": {"fr": "Hors-piste", "en": "Rad Steez, Bro!"},
+    "EP2_9": {"fr": "Les raisons de la colère", "en": "The Grapes of Wrath Stomped"},
+    "EP2_12": {"fr": "Hasta la Vista™", "en": "Hasta la Vista™"},
+    "EP2_13": {"fr": "David et Golyat", "en": "David and Golyat"}
+  },
+  "tips": [
+    {
+      "achievement": "LILAC",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "FRIEND_IN_NEED",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "NECROMANCER",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "FAMILY_COUNSELOR",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "SOMETHING_MORE",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "XENONAUT",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "THE_KING",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "PASSED_THE_TRIAL",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "RAN_THE_GAUNTLET",
+      "tip": {"fr": "Commence directement dans la difficulté la plus haute et n'y touche plus : une seule partie donne alors les trois succès de difficulté.", "en": "Start straight on the highest difficulty and leave it alone: a single playthrough then gives all three difficulty achievements."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "WALKED_THE_PATH",
+      "missable": true,
+      "tip": {"fr": "Choisis ce mode dès le début et ne le baisse jamais, même une minute : la partie ne compterait plus. Monte de niveau avec les quêtes secondaires des premières régions.", "en": "Pick this mode from the start and never lower it, not even for a minute: the save would no longer count. Gain levels with side quests in the first regions."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "THE_PROFESSIONAL",
+      "missable": true,
+      "tip": {"fr": "Il y a 26 contrats dans le jeu de base, à prendre sur les panneaux d'affichage. Finis ceux d'une région avant de la quitter.", "en": "There are 26 contracts in the base game, taken from notice boards. Finish a region's contracts before you leave it."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "MAKER",
+      "missable": true,
+      "tip": {"fr": "Aide l'un des prétendants au trône dans ses quêtes, puis va jusqu'au couronnement. À faire avant la grande bataille de l'histoire.", "en": "Help one of the contenders for the throne with their quests, then see it through to the coronation. Do it before the big battle of the story."},
+      "spoiler": {"fr": "Tu as le choix entre Cerys et Hjalmar.", "en": "You can pick Cerys or Hjalmar."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "ASSASSIN",
+      "missable": true,
+      "tip": {"fr": "Une longue suite de quêtes secondaires à Novigrad. Fais-les dès qu'elles apparaissent, sans avancer trop loin dans l'histoire.", "en": "A long chain of side quests in Novigrad. Do them as they show up, without moving too far into the story."},
+      "spoiler": {"fr": "La dernière quête s'appelle « Reason of State » en anglais. Termine toute la suite avant de partir pour l'île des Brumes.", "en": "The last quest is Reason of State. Finish the whole chain before you leave for the Isle of Mists."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "FRIENDS_WITH_BENEFITS",
+      "missable": true,
+      "tip": {"fr": "Fais toutes ses quêtes dès que tu les reçois : elles disparaissent plus tard dans l'histoire. Sauvegarde avant la dernière conversation.", "en": "Do all of her quests as soon as you get them: they vanish later in the story. Save before the last conversation."},
+      "spoiler": {"fr": "Envoie-la à Kaer Morhen, avant de partir pour l'île des Brumes.", "en": "Send her to Kaer Morhen, before you leave for the Isle of Mists."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "FULL_CREW",
+      "missable": true,
+      "tip": {"fr": "Termine les quêtes secondaires de tes amis avant de les appeler à l'aide. Une fois la bataille lancée, il est trop tard.", "en": "Finish your friends' side quests before you call on them for help. Once the battle starts it is too late."},
+      "spoiler": {"fr": "Il te faut Triss, Keira Metz, Zoltan, Vernon Roche (en gardant Ves en vie), Ermion et Hjalmar.", "en": "You need Triss, Keira Metz, Zoltan, Vernon Roche (keep Ves alive), Ermion and Hjalmar."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "ENEMY_OF_MY_ENEMY",
+      "tip": {"fr": "Améliore d'abord le signe d'Axii pour que l'ennemi se batte vraiment à tes côtés, puis laisse-le porter le dernier coup.", "en": "Upgrade the Axii Sign first so the enemy really fights on your side, then let it land the killing blow."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "HUMPTY_DUMPTY",
+      "tip": {"fr": "Attire les ennemis près d'une falaise ou d'un pont, puis lance Aard vers le vide.", "en": "Lure enemies near a cliff or a bridge, then cast Aard towards the drop."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "THE_EVILEST_THING",
+      "tip": {"fr": "Enflamme un ennemi avec Igni pendant que le gaz de la bombe s'étend sur le groupe. Dix explosions au total.", "en": "Set an enemy on fire with Igni while the bomb's gas spreads over the group. Ten explosions in total."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "PEST_CONTROL",
+      "tip": {"fr": "Choisis Skellige : il y a beaucoup moins de nids qu'à Velen et Novigrad.", "en": "Pick Skellige: it has far fewer nests than Velen and Novigrad."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "CARD_COLLECTOR",
+      "missable": true,
+      "tip": {"fr": "Commence dès le début. Dans chaque région, achète les cartes des marchands et joue contre les personnages importants avant de finir leur quête : certaines cartes se perdent.", "en": "Start right away. In every region, buy the merchants' cards and play the important characters before you finish their quests: some cards can be lost."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "GWENT_MASTER",
+      "missable": true,
+      "tip": {"fr": "Quatre parties à gagner à la suite, sans droit à l'erreur. Sauvegarde avant de t'inscrire et viens avec un bon paquet.", "en": "Four matches to win in a row, with no room for error. Save before you sign up and bring a strong deck."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "ARMED_AND_DANGEROUS",
+      "tip": {"fr": "N'importe quelle école compte. Il faut la tenue complète et les deux épées, portées en même temps.", "en": "Any school counts. You need the full outfit and both swords, worn at the same time."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "BRAWL_MASTER",
+      "missable": true,
+      "tip": {"fr": "Chaque région a sa suite de combats. Sauvegarde avant chacun : une défaite n'est pas toujours rattrapable.", "en": "Each region has its own chain of fights. Save before each one: a loss cannot always be undone."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "FAST_AND_FURIOUS",
+      "missable": true,
+      "tip": {"fr": "Il faut toutes les gagner, et au moins une ne se rejoue pas. Sauvegarde avant chaque départ.", "en": "You have to win them all, and at least one cannot be replayed. Save before every start."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "FIRE_IN_THE_HOLE",
+      "tip": {"fr": "Fais-le en même temps que le succès des nids : détruis chacun d'eux à la bombe.", "en": "Do it alongside the nest achievement: blow up each one with a bomb."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "GERALT_AND_FRIENDS",
+      "tip": {"fr": "Une seule manche suffit, pas la partie entière. Monte un paquet rempli de cartes neutres juste pour ça.", "en": "One round is enough, not the whole match. Build a deck full of neutral cards just for this."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "ALL_IN",
+      "tip": {"fr": "Garde tes trois cartes héros pour la même manche, puis gagne la partie.", "en": "Save your three hero cards for the same round, then win the match."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "EP1_1",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "EP1_2",
+      "missable": true,
+      "tip": {"fr": "Prends ton temps : fais chaque jeu et chaque activité avant de parler à la personne qui fait avancer la quête.", "en": "Take your time: try every game and activity before you talk to the person who moves the quest forward."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "EP1_3",
+      "missable": true,
+      "tip": {"fr": "Viens avec beaucoup d'argent et remporte chaque objet mis en vente. Un seul raté et c'est perdu.", "en": "Come with plenty of money and win every item on sale. Miss one and it is lost."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "EP1_4",
+      "missable": true,
+      "tip": {"fr": "Fouille chaque recoin avant d'aller plus loin : un seul souvenir oublié suffit à le rater.", "en": "Search every corner before you move on: a single forgotten memory is enough to miss it."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "EP1_5",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "EP1_6",
+      "missable": true,
+      "tip": {"fr": "Réveille-les tous avant de commencer à frapper, puis reste mobile.", "en": "Wake them all before you start hitting, then keep moving."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "EP2_1",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "EP2_2",
+      "missable": true,
+      "tip": {"fr": "Deux fins opposées donnent deux succès différents. Garde une sauvegarde avant la dernière partie de l'histoire pour voir les deux.", "en": "Two opposite endings give two different achievements. Keep a save before the last part of the story to see both."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "EP2_3",
+      "missable": true,
+      "tip": {"fr": "Deux fins opposées donnent deux succès différents. Garde une sauvegarde avant la dernière partie de l'histoire pour voir les deux.", "en": "Two opposite endings give two different achievements. Keep a save before the last part of the story to see both."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "EP2_10",
+      "tip": {"fr": "Il faut une tenue de grand maître complète, toutes les pièces d'une même école, portée d'un coup.", "en": "You need a complete grandmaster set, every piece from the same school, worn at once."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "EP2_13",
+      "missable": true,
+      "tip": {"fr": "Tout au début de l'extension, dès le premier combat. Aie ton arbalète prête et vise l'œil.", "en": "At the very start of the expansion, in the first fight. Have your crossbow ready and aim for the eye."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    }
+  ]
+}

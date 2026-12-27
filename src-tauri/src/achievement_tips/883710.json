@@ -1,0 +1,338 @@
+{
+  "appid": 883710,
+  "game": "Resident Evil 2",
+  "checked": "2026-12-27",
+  "hidden": {
+    "NEW_ACHIEVEMENT_1_1": {"fr": "Mais que fait la police ?", "en": "Welcome to the City of the Dead"},
+    "NEW_ACHIEVEMENT_1_2": {"fr": "Chemin de la déesse", "en": "Path to the Goddess"},
+    "NEW_ACHIEVEMENT_1_3": {"fr": "Pluie incessante", "en": "Never-Ending Rain"},
+    "NEW_ACHIEVEMENT_1_4": {"fr": "Pirate !", "en": "Hack Complete"},
+    "NEW_ACHIEVEMENT_1_5": {"fr": "Cache-cache", "en": "Hide and Seek"},
+    "NEW_ACHIEVEMENT_1_6": {"fr": "Besoin d'une douche", "en": "A Great Need for a Shower"},
+    "NEW_ACHIEVEMENT_1_9": {"fr": "Parapluie troué", "en": "Broken Umbrella"},
+    "NEW_ACHIEVEMENT_1_24": {"fr": "Qui l'eût grue ?", "en": "Gotcha!"},
+    "NEW_ACHIEVEMENT_1_27": {"fr": "Super espionne", "en": "One Slick Super-spy"},
+    "NEW_ACHIEVEMENT_1_28": {"fr": "Fugueuse", "en": "Young Escapee"},
+    "NEW_ACHIEVEMENT_1_29": {"fr": "À l'aise", "en": "With Time to Spare"},
+    "NEW_ACHIEVEMENT_1_30": {"fr": "En un clin d'œil", "en": "In the Blink of an Eye"},
+    "NEW_ACHIEVEMENT_1_34": {"fr": "Leon \"S.\" Kennedy", "en": "Leon \"S.\" Kennedy"},
+    "NEW_ACHIEVEMENT_1_35": {"fr": "Clairement au-dessus", "en": "Sizzling Scarlet Hero"},
+    "NEW_ACHIEVEMENT_1_41": {"fr": "La Faucheuse", "en": "Grim Reaper"},
+    "NEW_ACHIEVEMENT_1_42": {"fr": "Shérif à faire peur", "en": "Hell of a Sheriff"}
+  },
+  "tips": [
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_1",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_2",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_3",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_4",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_5",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_6",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_7",
+      "tip": {"fr": "Vient en finissant une partie avec ce personnage, en première ou en deuxième campagne.", "en": "Comes when you finish a run with this character, in the first or the second campaign."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_8",
+      "tip": {"fr": "Vient en finissant une partie avec ce personnage, en première ou en deuxième campagne.", "en": "Comes when you finish a run with this character, in the first or the second campaign."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_9",
+      "tip": {"fr": "Finir le jeu une fois ne suffit pas.", "en": "Finishing the game once is not enough."},
+      "spoiler": {"fr": "Après ta première partie, lance la deuxième campagne avec l'autre personnage et va au bout.", "en": "After your first run, start the second campaign with the other character and finish it."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_10",
+      "tip": {"fr": "Combine une herbe verte et une herbe rouge, par exemple, ou pose une amélioration sur ton arme.", "en": "Combine a green herb and a red herb, for example, or fit an upgrade on your weapon."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_11",
+      "tip": {"fr": "Ouvre le coffre à cadran du bureau ouest, au premier niveau du commissariat : il contient une sacoche.", "en": "Open the dial safe in the West Office, on the police station's first floor: it holds a hip pouch."},
+      "spoiler": {"fr": "Code : gauche 9, droite 15, gauche 7.", "en": "Code: left 9, right 15, left 7."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_12",
+      "tip": {"fr": "Ouvre le bureau fermé par deux cadenas à lettres, dans le bureau ouest, puis combine la pièce avec ton arme.", "en": "Open the desk locked with two letter locks in the West Office, then combine the part with your weapon."},
+      "spoiler": {"fr": "Codes : NED à gauche, MRG à droite.", "en": "Codes: NED on the left, MRG on the right."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_13",
+      "tip": {"fr": "Affaiblis d'abord un zombie avec ton arme : seul le coup final au couteau compte. Un Licker pris par-derrière en marchant marche aussi.", "en": "Weaken a zombie with your gun first: you just have to finish it with the knife. A Licker approached from behind at a walk works too."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_14",
+      "tip": {"fr": "Garde un couteau ou une grenade en arme secondaire, laisse un zombie t'attraper et appuie au bon moment.", "en": "Keep a knife or a grenade as a sub-weapon, let a zombie grab you and press at the right time."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_15",
+      "tip": {"fr": "Ramasse les planches du commissariat et pose-les sur une fenêtre ouverte.", "en": "Pick up the wooden boards in the police station and use them on an open window."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_17",
+      "tip": {"fr": "Appuie sur les boutons pour trouver l'ordre : chacun allume un voyant, et l'ordre des voyants donne la solution.", "en": "Press the buttons to find the order: each one lights a lamp, and the order of the lamps gives the solution."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_18",
+      "tip": {"fr": "Ouvre le coffre à cadran du bureau ouest, au premier niveau du commissariat : il contient une sacoche.", "en": "Open the dial safe in the West Office, on the police station's first floor: it holds a hip pouch."},
+      "spoiler": {"fr": "Code : gauche 9, droite 15, gauche 7.", "en": "Code: left 9, right 15, left 7."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_19",
+      "tip": {"fr": "Équipe une grenade en arme secondaire et laisse un zombie t'attraper. Recule ensuite, puis tire sur la grenade.", "en": "Equip a grenade as a sub-weapon and let a zombie grab you. Then step back and shoot the grenade."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_20",
+      "tip": {"fr": "Attends que trois zombies soient groupés, puis lance une grenade à fragmentation.", "en": "Wait until three zombies are close together, then throw a frag grenade."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_21",
+      "tip": {"fr": "Vise un chien quand il te saute dessus : les premiers se croisent en sortant du commissariat.", "en": "Aim at a dog when it jumps at you: the first ones appear as you leave the police station."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_22",
+      "tip": {"fr": "Lance une grenade aveuglante près de lui.", "en": "Throw a flash grenade near it."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_23",
+      "tip": {"fr": "Vise la tête au pistolet : il n'est pas nécessaire de le mettre à terre.", "en": "Aim for the head with your handgun: you do not need to bring him down."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_24",
+      "tip": {"fr": "Ne te presse pas : affaiblis bien le boss avant d'utiliser le décor.", "en": "Do not rush: weaken the boss well before using the scenery."},
+      "spoiler": {"fr": "Fais-le tomber à genoux deux ou trois fois de plus que nécessaire avant de lancer la grue.", "en": "Bring it to its knees two or three times more than needed before using the crane."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_25",
+      "tip": {"fr": "Une pellicule trouvée dans les égouts montre les deux cachettes. Développe-la dans la chambre noire du commissariat.", "en": "A film found in the sewers shows the two hiding places. Develop it in the police station's darkroom."},
+      "spoiler": {"fr": "Les cachettes : le bureau de Wesker, chez les S.T.A.R.S., et un tiroir de la salle de presse.", "en": "The hiding places: Wesker's desk in the S.T.A.R.S. office, and a drawer in the press room."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-2-treasure-hunter-guide-find-hidden-items/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_26",
+      "tip": {"fr": "Il y a six sacoches à trouver dans une partie.", "en": "There are six hip pouches to find in one run."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_27",
+      "missable": true,
+      "tip": {"fr": "Ne combats personne pendant ce passage : contourne les ennemis.", "en": "Do not fight anyone in this section: go around the enemies."},
+      "spoiler": {"fr": "Pas un coup de pistolet, pas une arme secondaire : seulement l'appareil de piratage.", "en": "Not one shot, no sub-weapon: only the hacking device."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_28",
+      "missable": true,
+      "tip": {"fr": "Apprends la suite de gestes, puis recharge et refais-la d'une traite.", "en": "Learn the sequence, then reload and do it again in one go."},
+      "spoiler": {"fr": "Prends la peluche, examine-la pour sortir le bloc, résous l'énigme des blocs, prends les ciseaux et découpe le carton.", "en": "Grab the stuffed doll, inspect it to get the block, solve the block puzzle, take the scissors and cut the cardboard."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-2-young-escapee-guide-get-achievement-trophy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_29",
+      "missable": true,
+      "tip": {"fr": "Garde tes meilleures munitions pour la fin de la partie de Claire.", "en": "Save your best ammo for the end of Claire's run."},
+      "spoiler": {"fr": "Ne tire que sur les yeux du boss, à la mitrailleuse puis au lance-grenades.", "en": "Only shoot the boss's eyes, with the minigun then the grenade launcher."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_30",
+      "missable": true,
+      "tip": {"fr": "Garde tes meilleures munitions pour la fin de la partie de Leon.", "en": "Save your best ammo for the end of Leon's run."},
+      "spoiler": {"fr": "Plus tu lui fais de dégâts, plus vite arrive le lance-roquettes qui finit le combat. Vise le cœur.", "en": "The more damage you deal, the sooner you get the rocket launcher that ends the fight. Aim for the heart."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_31",
+      "tip": {"fr": "Il y en a 58, répartis entre Leon, Claire et les deux campagnes : une seule partie ne suffit pas.", "en": "There are 58, split between Leon, Claire and both campaigns: one run is not enough."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-2-files-guide-obtain-the-lore-explorer-record/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_32",
+      "tip": {"fr": "Il y en a 15, répartis entre les parties de Leon et de Claire.", "en": "There are 15, split between Leon's and Claire's runs."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_34",
+      "tip": {"fr": "Joue la première campagne en Normal : tu as 3 h 30, la limite la plus large.", "en": "Play the first campaign on Standard: you get 3 h 30, the most generous limit."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_35",
+      "tip": {"fr": "Joue la première campagne en Normal : tu as 3 h 30, la limite la plus large.", "en": "Play the first campaign on Standard: you get 3 h 30, the most generous limit."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_38",
+      "tip": {"fr": "Joue en difficulté Assisté : ta santé remonte un peu toute seule.", "en": "Play on Assisted difficulty: your health comes back a little on its own."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_39",
+      "tip": {"fr": "Joue en Assisté et ramasse toutes les sacoches. Ne prends un objet d'énigme qu'au moment de t'en servir.", "en": "Play on Assisted and grab every hip pouch. Only take a puzzle item when you are about to use it."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_40",
+      "tip": {"fr": "Garde-le pour une partie rapide : va droit au but, sans détour pour des objets facultatifs.", "en": "Save it for a fast run: go straight to the goal, with no detour for optional items."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_41",
+      "tip": {"fr": "Un mode bonus, ouvert quand tu finis une deuxième campagne.", "en": "A bonus mode that opens when you finish a second campaign."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"}
+      ]
+    }
+  ]
+}

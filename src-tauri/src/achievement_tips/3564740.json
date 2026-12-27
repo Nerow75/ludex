@@ -1,0 +1,25 @@
+{
+  "appid": 3564740,
+  "game": "Where Winds Meet",
+  "checked": "2026-12-27",
+  "hidden": {
+    "1204016": {"fr": "Goose Slayer", "en": "Goose Slayer"},
+    "1201020": {"fr": "Life Goes to Dogs", "en": "Life Goes to Dogs"},
+    "1205006": {"fr": "The Old Timer Got It", "en": "The Old Timer Got It"},
+    "1401009": {"fr": "Voice of the Valiant", "en": "Voice of the Valiant"},
+    "1406001": {"fr": "A Promise Fulfilled", "en": "A Promise Fulfilled"},
+    "1501001": {"fr": "Cat Fever", "en": "Cat Fever"},
+    "9999001": {"fr": "The Unspeakable Victory", "en": "The Unspeakable Victory"},
+    "801020": {"fr": "King for a Day", "en": "King for a Day"}
+  },
+  "tips": [
+    {
+      "achievement": "1204016",
+      "tip": {"fr": "Trouve l'oie malade et laisse exprès échouer le soin. Pour gagner sans long combat, projette-la dans l'eau avec le Tai Chi.", "en": "Find the sick goose and fail to heal it on purpose. To win without a long fight, throw it into the water with Tai Chi."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/where-winds-meet-goose-slayer-trophy-guide-demon-goose-boss/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-the-goose-slayer-achievement-in-where-winds-meet/"}
+      ]
+    }
+  ]
+}

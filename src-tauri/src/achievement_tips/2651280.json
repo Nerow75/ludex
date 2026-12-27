@@ -1,0 +1,259 @@
+{
+  "appid": 2651280,
+  "game": "Marvel's Spider-Man 2",
+  "checked": "2026-12-27",
+  "hidden": {
+    "DefeatSandman": {"fr": "Vous allez avoir besoin d'aide", "en": "You're Gonna Need Help"},
+    "CompleteAllMysterioChallenges": {"fr": "Derrière les masques", "en": "Behind the Masks"},
+    "FalconChases": {"fr": "Collecte de données", "en": "Data Collector"},
+    "WraithBoss": {"fr": "L'Heure écarlate", "en": "Crimson Hour"},
+    "SymbioteNests": {"fr": "Anti-nuisibles", "en": "Exterminator"},
+    "SandmanCollectibles": {"fr": "Grains de sable", "en": "Grains of Sand"},
+    "VenomModeKills": {"fr": "Laissez-nous tranquilles", "en": "Leave Us Alone"},
+    "DefeatKraven": {"fr": "La Grande Chasse", "en": "The Great Hunt"},
+    "HunterBases": {"fr": "Destruction méthodique", "en": "Seek and Destroy"},
+    "DefeatLizard": {"fr": "Remède", "en": "Medicine"},
+    "SymbiotePowersDuringRageMode": {"fr": "Surcharge", "en": "Surge"},
+    "DefeatLi": {"fr": "Une autre solution", "en": "Another Way"},
+    "VenoMJ": {"fr": "J'en ai ma claque", "en": "I Quit"},
+    "ReverseFluxTargetCount": {"fr": "Force d'attraction", "en": "Overdrive"},
+    "AntiVenomSymbioteKill": {"fr": "Antidote", "en": "Antidote"},
+    "CompleteAct1": {"fr": "Une nouvelle tenue", "en": "A New Suit"}
+  },
+  "tips": [
+    {
+      "achievement": "DefeatSandman",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "GoldenPath",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "CompleteAllMysterioChallenges",
+      "tip": {"fr": "Termine d'abord tous les défis de ce type sur la carte. Le dernier n'apparaît qu'après.", "en": "Finish every challenge of this kind on the map first. The last one only appears after that."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "MaxLevel",
+      "tip": {"fr": "Le niveau maximum est 60. L'histoire seule ne suffit pas : les activités annexes font le reste.", "en": "The maximum level is 60. The story alone is not enough: side activities do the rest."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "FalconChases",
+      "tip": {"fr": "Attrape d'abord toutes les cibles volantes de la carte. La mission finale s'ouvre après la dernière.", "en": "Catch every flying target on the map first. The final mission opens after the last one."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "WraithBoss",
+      "tip": {"fr": "C'est la fin d'une suite de missions facultatives. Fais-les toutes, elles arrivent une par une.", "en": "It is the end of a chain of optional missions. Do them all, they come one at a time."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "SymbioteNests",
+      "tip": {"fr": "Ces nids n'apparaissent qu'à la fin de l'histoire. Ne les cherche pas avant.", "en": "These nests only show up near the end of the story. Do not look for them before."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "VenomModeKills",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "DefeatKraven",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "HunterBases",
+      "tip": {"fr": "Une base n'apparaît sur la carte qu'après avoir vidé tous les postes de chasseurs de son quartier.", "en": "A base only shows on the map once you have cleared every hunter blind of its district."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-all-hunter-bases-locations"}
+      ]
+    },
+    {
+      "achievement": "CompleteAllFNSM",
+      "tip": {"fr": "Il y a six demandes, qui arrivent au fil de l'histoire. Regarde l'application de temps en temps.", "en": "There are six requests, which come in as the story moves on. Check the app now and then."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "DefeatLizard",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "SymbiotePowersDuringRageMode",
+      "tip": {"fr": "Déclenche la surcharge en appuyant sur les deux sticks, puis n'utilise que les compétences, pas les coups simples. Le total se cumule.", "en": "Trigger the surge by pressing both sticks, then use abilities only, not plain hits. The total carries over."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "BlueVenomKills",
+      "tip": {"fr": "C'est la compétence qui doit porter le coup final. Affaiblis l'ennemi d'abord, ou baisse la difficulté pour aller plus vite.", "en": "The ability has to land the final blow. Weaken the enemy first, or lower the difficulty to go faster."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "IronArmKills",
+      "tip": {"fr": "C'est la compétence qui doit porter le coup final. Affaiblis l'ennemi d'abord, ou baisse la difficulté pour aller plus vite.", "en": "The ability has to land the final blow. Weaken the enemy first, or lower the difficulty to go faster."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "DefeatLi",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "AllSuitTech",
+      "tip": {"fr": "Ne mets pas de points de côté exprès : les missions et les objets à trouver donnent assez de pièces pour tout acheter.", "en": "No need to save up: missions and collectibles give enough parts to buy everything."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "BrooklynVisions",
+      "tip": {"fr": "La mission demandée est la dernière d'une suite de quêtes au lycée de Miles. Fais les autres d'abord.", "en": "The mission you need is the last in a chain of quests at Miles' school. Do the others first."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "HarlemArc",
+      "tip": {"fr": "Une courte suite de missions au musée, qui s'ouvre pendant l'histoire principale. Fais-la jusqu'au bout.", "en": "A short chain of missions at the museum, which opens during the main story. See it through."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "VenoMJ",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "EquipSuitVariant",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "WebLineTakedowns",
+      "tip": {"fr": "Avant d'attaquer depuis le filin, vise l'ennemi : le jeu t'indique si un autre peut te voir. N'agis que si la voie est libre.", "en": "Before you strike from the line, aim at the enemy: the game tells you whether it is safe. Only act when it is."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "AirTricksInARow",
+      "tip": {"fr": "Reste en l'air entre deux balancements : seul le sol remet le compteur à zéro. Choisis une longue avenue droite.", "en": "Stay in the air between swings: only the ground resets the count. Pick a long straight avenue."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ReverseFluxTargetCount",
+      "tip": {"fr": "Laisse les ennemis t'entourer avant de lancer la compétence.", "en": "Let the enemies surround you before you use the ability."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "FindMilesAndPhinTrophy",
+      "tip": {"fr": "Il est tout en haut d'un bâtiment du quartier financier. Joue Miles, sinon rien ne se passe.", "en": "It sits at the top of a building in the Financial District. Play as Miles, or nothing happens."},
+      "spoiler": {"fr": "Monte au clocher de l'église et fais le tour du petit balcon.", "en": "Climb the church spire and walk around the small balcony."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-how-to-find-the-science-trophy-miles-and-phin-won-together"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/marvels-spider-man-2-phin-and-miles-science-trophy/"},
+        {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FailAirTrick",
+      "tip": {"fr": "Lance une figure trop bas et garde le bouton enfoncé jusqu'au sol.", "en": "Start a trick too low and hold the button until you hit the ground."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "CollectTechParts",
+      "tip": {"fr": "C'est un total gagné sur toute la partie : tu peux dépenser tes pièces sans crainte.", "en": "It counts everything you earn over the game: you can spend your parts freely."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "AntiVenomSymbioteKill",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "CompleteAct1",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    }
+  ]
+}

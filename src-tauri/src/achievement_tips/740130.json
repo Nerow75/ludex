@@ -1,0 +1,79 @@
+{
+  "appid": 740130,
+  "game": "Tales of Arise",
+  "checked": "2026-12-27",
+  "hidden": {
+    "TROPHY_ID_SCENARIO_01": {"fr": "Émissaire de la libération", "en": "Emissary of Liberation"},
+    "TROPHY_ID_SCENARIO_02": {"fr": "Vainqueur des ténèbres", "en": "Vanquishers of Darkness"},
+    "TROPHY_ID_SCENARIO_03": {"fr": "Frères d'armes", "en": "Comrades in Freedom"},
+    "TROPHY_ID_SCENARIO_04": {"fr": "Vengeresse à la retraite", "en": "Retired Avenger"},
+    "TROPHY_ID_SCENARIO_05": {"fr": "Libérateur de Dahna", "en": "Liberator of Dahna"},
+    "TROPHY_ID_SCENARIO_06": {"fr": "Invasion stoppée", "en": "Invasion Averted"},
+    "TROPHY_ID_SCENARIO_07": {"fr": "La vérité", "en": "The Truth"},
+    "TROPHY_ID_SCENARIO_COMPLETE": {"fr": "Libérateur né", "en": "Destined Liberator"},
+    "TROPHY_ID_SUB_QUEST_ALL": {"fr": "Briseur de glace", "en": "Wall Smasher"},
+    "TROPHY_ID_SUB_QUEST_SIO": {"fr": "Cœurs entrelacés", "en": "Intertwining Hearts"},
+    "TROPHY_ID_SUB_QUEST_NNA": {"fr": "Une mage honnête", "en": "An Honest Mage"},
+    "TROPHY_ID_SUB_QUEST_ZGU": {"fr": "Modèle à suivre", "en": "Role Model"},
+    "TROPHY_ID_SUB_QUEST_MNK": {"fr": "Un rêve modeste", "en": "A Modest Dream"},
+    "TROPHY_ID_SUB_QUEST_YRA": {"fr": "Coma éthylique", "en": "Drink 'til You Drop"},
+    "TROPHY_ID_SUB_QUEST_OWL": {"fr": "Chouette, des hiboux !", "en": "Owl Homecoming"},
+    "TROPHY_ID_DEFEAT_IFRIT": {"fr": "Feu éternel", "en": "Unrelenting Blaze"},
+    "TROPHY_ID_DEFEAT_KERYNEIA": {"fr": "Éclosion nocturne", "en": "Night Blossom"},
+    "TROPHY_ID_DEFEAT_TITAN": {"fr": "Séisme continental", "en": "Quaking Continent"},
+    "TROPHY_ID_DEFEAT_GARUDA": {"fr": "Souffle du cyclone", "en": "Billowing Cyclone"},
+    "TROPHY_ID_DEFEAT_UNDINE": {"fr": "Flots déchaînés", "en": "Raging Current"},
+    "TROPHY_ID_EXTRA_DUNGEON_COMPLETE": {"fr": "Survivant de l'Autremonde", "en": "Otherworldly Survivor"},
+    "TROPHY_ID_BATTLE_RUSH_COMPLETE": {"fr": "Retour vers le passé", "en": "Putting the Past in its Place"},
+    "TROPHY_ID_SPNL_SCENARIO_01": {"fr": "Le premier sceau", "en": "The First Seal"},
+    "TROPHY_ID_SPNL_SCENARIO_02": {"fr": "Résolution", "en": "Resolution"},
+    "TROPHY_ID_SPNL_SCENARIO_03": {"fr": "Liberté tant désirée", "en": "True Freedom"},
+    "TROPHY_ID_SPNL_SCENARIO_04": {"fr": "Le deuxième sceau", "en": "The Second Seal"},
+    "TROPHY_ID_SPNL_SCENARIO_05": {"fr": "Départ", "en": "Departure"},
+    "TROPHY_ID_SPNL_NZM_PICTURE_ALL": {"fr": "Toujours dans son cœur", "en": "Always on Her Mind"},
+    "TROPHY_ID_SPNL_DIVE": {"fr": "Héros des hauteurs", "en": "Hero of the Summit"}
+  },
+  "tips": [
+    {
+      "achievement": "TROPHY_ID_SUB_QUEST_OWL",
+      "missable": true,
+      "tip": {"fr": "Il y en a 38, et un seul se rate définitivement. Fouille chaque lieu avant la fin de son chapitre.", "en": "There are 38, and only one can be lost for good. Search every place before its chapter ends."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11727-tales-of-arise-trophy-list-completion-guide"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/tales-of-arise-all-trophies-how-to-get-platinum/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_ID_COOKING_MANY",
+      "tip": {"fr": "Il existe 38 recettes, tu peux donc en laisser passer quelques-unes. Beaucoup viennent des quêtes annexes et des boutiques.", "en": "There are 38 recipes, so you can let a few go. Many come from side quests and shops."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11727-tales-of-arise-trophy-list-completion-guide"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/tales-of-arise-all-recipe-locations-globetrotting-foodie-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_ID_WEAPON_CREATION_MANY",
+      "tip": {"fr": "Il n'y a que 103 armes à forger, donc presque toutes sont nécessaires. Forge chaque nouvelle arme, même si tu ne t'en sers pas.", "en": "There are only 103 weapons to forge, so you need nearly all of them. Forge every new one, even if you will not use it."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11727-tales-of-arise-trophy-list-completion-guide"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/tales-of-arise-all-trophies-how-to-get-platinum/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_ID_FARM_MANY",
+      "tip": {"fr": "Récolte depuis n'importe quel feu de camp, à chaque passage. Les poulets sont les plus rapides à élever.", "en": "Collect from any campfire every time you pass one. Chickens are the fastest animals to raise."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/257815/article/tales-of-arise-how-to-unlock-the-ranch-farm-materials-veteran-rancher-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11727-tales-of-arise-trophy-list-completion-guide"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_ID_LONGCHAT_MANY",
+      "tip": {"fr": "Le jeu en compte 320, il t'en faut 300. Regarde chaque saynète dès que le bouton apparaît à l'écran.", "en": "The game has 320 and you need 300. Watch every skit as soon as the button shows on screen."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11727-tales-of-arise-trophy-list-completion-guide"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/tales-of-arise-all-trophies-how-to-get-platinum/"}
+      ]
+    }
+  ]
+}

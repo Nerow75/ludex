@@ -1,0 +1,395 @@
+{
+  "appid": 2515020,
+  "game": "Final Fantasy XVI",
+  "checked": "2026-12-27",
+  "hidden": {
+    "1000": {"fr": "Toute une histoire", "en": "The Chronicler"},
+    "1001": {"fr": "Un souvenir d'antan", "en": "Awoken"},
+    "1002": {"fr": "Dans un battement d'ailes", "en": "With Great Power"},
+    "1003": {"fr": "Une vérité ardente", "en": "Acceptance"},
+    "1004": {"fr": "Déterminé", "en": "Lawless"},
+    "1005": {"fr": "Idéaux en héritage", "en": "Legacy"},
+    "1006": {"fr": "Un ciel chargé de souvenirs", "en": "Twilight Rose"},
+    "1007": {"fr": "Un destin funeste", "en": "From Stone to Sand"},
+    "1008": {"fr": "Les deux flammes", "en": "Twin Flames"},
+    "1009": {"fr": "Promesses échangées", "en": "The Promise"},
+    "1010": {"fr": "Le Réceptacle", "en": "A Vessel Complete"},
+    "1011": {"fr": "D'une seule flamme", "en": "Ashes to Ashes"},
+    "1012": {"fr": "Une vie nouvelle", "en": "Falling Star"},
+    "1016": {"fr": "Brave chevalier", "en": "You're Not the Boss of Me"},
+    "1017": {"fr": "Dépasser ses limites", "en": "Made to Be Broken"},
+    "1027": {"fr": "Lumière destructrice", "en": "100 Mfps"},
+    "1028": {"fr": "À la vitesse de la lumière", "en": "Such Dodge, So Mega"},
+    "1029": {"fr": "Souffle glaçant", "en": "Oh, Snap!"},
+    "1030": {"fr": "Briser la glace", "en": "Cold-blooded"},
+    "1031": {"fr": "Ça va trancher", "en": "Every Damn Sinew"},
+    "1032": {"fr": "Défense éblouissante", "en": "Fistful of Steel"},
+    "1033": {"fr": "Maîtrise primordiale", "en": "Yes, Eikon"},
+    "1034": {"fr": "Mythos", "en": "Masterclass"},
+    "1039": {"fr": "Digne de confiance", "en": "And They Opened Up My Mind"},
+    "1040": {"fr": "Pacificateur", "en": "Think, Mark!"},
+    "1041": {"fr": "Exterminateur", "en": "Hunter, Hunted"},
+    "1042": {"fr": "Habile combattant", "en": "Trial Run"},
+    "1043": {"fr": "Collectionneur", "en": "For the Hoard"},
+    "1014": {"fr": "Entrer dans la légende", "en": "Half Past Twilight"},
+    "1036": {"fr": "Relations épistolaires", "en": "The Pen Is Mightier"},
+    "1037": {"fr": "Connaisseur", "en": "The More You Know"},
+    "1046": {"fr": "Au doigt et à l'œil", "en": "A Fine Hound"},
+    "1047": {"fr": "Qui veut voyager loin", "en": "When You Ride Alone"},
+    "1048": {"fr": "L'habitué", "en": "Eureka"},
+    "1049": {"fr": "Fantaisie finale", "en": "Fantasy, Finally"},
+    "2002": {"fr": "Les rémanences du ciel", "en": "Repercussion"},
+    "2000": {"fr": "Passé voilé", "en": "A Crystal Darkly"},
+    "2001": {"fr": "La Dame de Fer", "en": "The Only Way Is Up"},
+    "2003": {"fr": "L'alpha de l'oméga", "en": "OMG"},
+    "2004": {"fr": "Omnisphère", "en": "Bit Fit"},
+    "2005": {"fr": "Lame suprême", "en": "My Reward Is with Me"},
+    "3000": {"fr": "Le Primordial oublié", "en": "The Calm"},
+    "3001": {"fr": "Retour au pays", "en": "Homecoming"},
+    "3002": {"fr": "Réveilleur", "en": "Flow"},
+    "3003": {"fr": "Horloger", "en": "Flood"},
+    "3004": {"fr": "La complainte du ressac", "en": "Explain That"},
+    "3005": {"fr": "On est mieux au sec", "en": "Thou Brakest the Head"},
+    "3006": {"fr": "Marégraphe", "en": "Tideslinger"},
+    "3007": {"fr": "Guerrier diluvien", "en": "Supersoaker"},
+    "3008": {"fr": "Non deus, non dominus", "en": "Deus Ex"},
+    "3009": {"fr": "Le réceptacle ultime", "en": "A Most Worthy Vessel"},
+    "3010": {"fr": "En immersion", "en": "The End Can Wait"},
+    "3011": {"fr": "Apnéiste", "en": "Still Breathing"},
+    "3012": {"fr": "Gnothi seauton", "en": "Occasio Calva"}
+  },
+  "tips": [
+    {
+      "achievement": "1001",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1002",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1003",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1004",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1005",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1006",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1007",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1008",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1009",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1010",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1011",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1012",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1015",
+      "tip": {"fr": "Quand un ennemi tombe à terre, approche-toi et attaque-le avant qu'il se relève : c'est une « Sanction ». Tu l'auras très tôt, sans y penser.", "en": "When an enemy is knocked down, step up and attack before it gets back on its feet: that is a Punish. You will get it early without trying."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1016",
+      "tip": {"fr": "N'importe quel boss compte. Vise un des premiers du jeu : ils sont bien plus faciles à battre sans être touché que ceux de la fin.", "en": "Any boss counts. Aim for one of the first ones: they are far easier to beat untouched than the late ones."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/final-fantasy-16-xvi-trophy-list-ff16/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1017",
+      "tip": {"fr": "Il faut être en Transcendance au moment du coup final. Le compte se cumule d'un combat à l'autre, alors active-la aussi contre des groupes d'ennemis faibles.", "en": "You need to be in Limit Break when they die (that is what semi-primed means). The count carries over between fights, so use it on groups of weak enemies too."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1018",
+      "tip": {"fr": "Rien ne presse : il vient plus tard, avec un meilleur niveau et de plus grosses compétences. Garde-les pour le moment où l'ennemi est déstabilisé.", "en": "No rush: it comes later, with a higher level and stronger abilities. Save those for when the enemy is staggered."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1019",
+      "tip": {"fr": "Rapproche-toi avec l'éclipse, puis enchaîne tout de suite avec un coup d'épée ou un tir de magie. Quinze fois au total.", "en": "Shift towards an enemy, then follow up at once with a sword strike or a magic shot. Fifteen times in total."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1025",
+      "tip": {"fr": "Garde le blocage de Titan et laisse l'ennemi frapper : dix coups arrêtés au total suffisent.", "en": "Hold Titan's block and let the enemy hit you: ten blocked hits in total are enough."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1026",
+      "tip": {"fr": "Bloque d'abord une attaque, puis enchaîne les trois coups de la riposte. C'est le troisième qui doit toucher, deux fois dans le même combat : choisis un ennemi solide.", "en": "Block an attack first, then follow with the three counter punches. The third one has to land, twice in the same fight: pick a sturdy enemy."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1027",
+      "tip": {"fr": "Charge la jauge au moins jusqu'au niveau II avant de tirer. Chaque impact compte et le total se cumule.", "en": "Charge the gauge to at least Lv. 2 before you fire. Every hit counts and the total carries over."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1028",
+      "tip": {"fr": "Lance la charge, puis laisse venir les attaques : trois esquives au dernier moment avant que la jauge soit pleine.", "en": "Start charging, then let the attacks come: three last-second dodges before the gauge is full."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1029",
+      "tip": {"fr": "Sers-toi de cette compétence à la place de l'esquive, juste avant que le coup te touche : bien placée, elle gèle l'ennemi.", "en": "Use this ability instead of a dodge, right before the hit lands: timed well, it freezes the enemy."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1030",
+      "tip": {"fr": "Gèle un petit groupe d'ennemis faibles, puis tue-les avant qu'ils bougent à nouveau.", "en": "Freeze a small group of weak enemies, then finish them before they can move again."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1031",
+      "tip": {"fr": "Remplis la jauge au moins jusqu'au niveau II avant de lâcher le coup. Cinq fois au total.", "en": "Fill the gauge to at least Lv. 2 before you release it. Five times in total."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1032",
+      "tip": {"fr": "Réponds à une attaque au tout dernier moment, puis frappe aussitôt. Trois fois dans le même combat.", "en": "Answer an attack at the very last moment, then strike at once. Three times in the same fight."},
+      "spoiler": {"fr": "Il faut avoir l'épée d'Odin en main : active d'abord sa compétence primordiale.", "en": "You need Odin's blade in hand: activate his Eikonic Feat first."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1033",
+      "tip": {"fr": "Les points se récupèrent sans rien perdre. Reprends-les tous et mets-les sur un seul Primordial : tu les remettras ailleurs juste après.", "en": "Points can be refunded at no cost. Take them all back and put them into a single Eikon: you can move them elsewhere right after."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1034",
+      "tip": {"fr": "Presque impossible en une seule partie. Compte sur la Nouvelle partie +, où tu gardes tes points.", "en": "Barely possible in a single playthrough. Count on New Game +, where you keep your points."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1038",
+      "tip": {"fr": "Les remèdes et la sacoche s'améliorent grâce à certaines quêtes secondaires : fais-les dès qu'elles apparaissent.", "en": "Potions and the satchel are upgraded through certain side quests: do them as they show up."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1039",
+      "tip": {"fr": "Il y en a six, et chacune est la récompense d'une quête secondaire.", "en": "There are six, and each one is the reward for a side quest."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1040",
+      "tip": {"fr": "Prends-les sur le tableau de chasse du Repaire. Dix suffisent, n'importe lesquelles.", "en": "Take them from the Hunt Board in the Hideaway. Any ten will do."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1043",
+      "tip": {"fr": "Seuls comptent les objets affichés au mur dans la chambre de Clive. Beaucoup viennent de quêtes secondaires.", "en": "Only the items shown on the wall in Clive's chambers count. Many of them come from side quests."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1014",
+      "tip": {"fr": "Il faut des matériaux rares, qui viennent de quêtes secondaires et de cibles d'élite. Ne néglige ni les unes ni les autres.", "en": "It takes rare materials that come from side quests and notorious marks. Neglect neither."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1036",
+      "tip": {"fr": "Les lettres se lisent sur la petite table de la chambre de Clive, au Repaire. Passes-y de temps en temps.", "en": "You read the letters at the small table in Clive's chambers, in the Hideaway. Drop by now and then."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1037",
+      "tip": {"fr": "Retourne le voir au Repaire tout au long de l'histoire : son niveau ne monte que si tu lui parles.", "en": "Go back to him in the Hideaway throughout the story: his level only goes up when you check in."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1047",
+      "tip": {"fr": "C'est la récompense d'une quête secondaire marquée d'un signe +. Fais-la dès qu'elle apparaît : tu te déplaceras bien plus vite.", "en": "It is the reward for a side quest marked with a + sign. Do it as soon as it shows up: you will travel much faster."},
+      "spoiler": {"fr": "La quête s'appelle « The White-Winged Wonder » en anglais.", "en": "The quest is The White-Winged Wonder."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/final-fantasy-16-how-to-get-a-chocobo-when-you-ride-alone-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "1048",
+      "tip": {"fr": "La Couronne immergée est le bar du Repaire. Parle à la personne derrière le comptoir et paie à boire : le total se cumule.", "en": "The Tub & Crown is the bar in the Hideaway. Talk to the person behind the counter and buy drinks: the total adds up."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/final-fantasy-16-eureka-trophy-guide"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"}
+      ]
+    },
+    {
+      "achievement": "1049",
+      "tip": {"fr": "Ce mode n'existe qu'en Nouvelle partie +. Il faut donc finir le jeu deux fois.", "en": "This mode only exists in New Game +, so you have to finish the game twice."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/final-fantasy-16-xvi-trophy-list-ff16/"}
+      ]
+    },
+    {
+      "achievement": "2003",
+      "tip": {"fr": "Ce mode n'existe qu'en Nouvelle partie +, après une première fin du jeu.", "en": "This mode only exists in New Game +, after finishing the game once."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"}
+      ]
+    },
+    {
+      "achievement": "2004",
+      "tip": {"fr": "Il y en a six, tous dans la tour de l'extension « Echoes of the Fallen ».", "en": "There are six, all inside the spire of the Echoes of the Fallen expansion."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "2005",
+      "tip": {"fr": "Finis d'abord l'extension : elle te donne tous les matériaux. Va ensuite voir le forgeron du Repaire.", "en": "Finish the expansion first: it hands you every material. Then see the blacksmith in the Hideaway."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "3005",
+      "tip": {"fr": "Ce mode n'existe qu'en Nouvelle partie +, après une première fin du jeu.", "en": "This mode only exists in New Game +, after finishing the game once."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"}
+      ]
+    }
+  ]
+}

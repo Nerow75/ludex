@@ -1,0 +1,77 @@
+{
+  "appid": 1285190,
+  "game": "Borderlands 4",
+  "checked": "2026-12-27",
+  "hidden": {
+    "Achievement_20": {"fr": "Muscu et petits biscuits", "en": "Pale Blueberry Dot"},
+    "Achievement_21": {"fr": "C'est qui, le patron ?", "en": "Who's the Boss?"},
+    "Achievement_22": {"fr": "Traîtrise et snobisme", "en": "Mole Money, Mole Problems"},
+    "Achievement_25": {"fr": "Hélio, c'est mort", "en": "False Idolator"},
+    "Achievement_26": {"fr": "Comme poussé par une main occulte", "en": "As If Moved by an Occult Hand"},
+    "Achievement_27": {"fr": "Longue vie à la reine !", "en": "Long Live the Queen"},
+    "Achievement_28": {"fr": "Hurler à la lune", "en": "Howling on the Moon"},
+    "Achievement_29": {"fr": "Tout se brise", "en": "Everything Breaks"},
+    "Achievement_30": {"fr": "Oui madame !", "en": "Glucose Guardian"},
+    "Achievement_31": {"fr": "Ça cartonne", "en": "Cut That Out"},
+    "Achievement_32": {"fr": "La fin des ventes", "en": "All Things Vend"},
+    "Achievement_33": {"fr": "Faille incompatible", "en": "Rift Incompatible"},
+    "Achievement_34": {"fr": "Supplément guacamole", "en": "Guac is Extra"},
+    "Achievement_35": {"fr": "À ne surtout pas confondre avec de l'éridium", "en": "Ordon't You Glad I Didn't Say Eridium"},
+    "Achievement_36": {"fr": "Poing de la montagne", "en": "Fist of the Mountain"},
+    "Achievement_37": {"fr": "Domaine du démon", "en": "The Demon's Domain"},
+    "Achievement_38": {"fr": "Nettoyage spécial DAHL", "en": "Dahl Cleanup Crew"},
+    "Achievement_39": {"fr": "Travail du bout du monde", "en": "Looking for Work at the Top of the World"},
+    "Achievement_40": {"fr": "À fond dans la faille", "en": "Find Me in the Rift"},
+    "Achievement_41": {"fr": "Au coin du feu", "en": "Hearthwarming"},
+    "Achievement_42": {"fr": "Les boules au vent", "en": "Sugar Wrath"},
+    "Achievement_43": {"fr": "Décoction douteuse", "en": "Legally Unspecified Tincture"},
+    "Achievement_44": {"fr": "Coque gelée", "en": "Hull Frozen Over"},
+    "Achievement_45": {"fr": "Il t'aimait", "en": "He Loved You"},
+    "Achievement_46": {"fr": "Payer pour gagner", "en": "Pay to Win"},
+    "Achievement_47": {"fr": "Psychose de l'IA", "en": "AI Psychosis"},
+    "Achievement_48": {"fr": "Fléau de Zane", "en": "Bane of Zane"},
+    "Achievement_49": {"fr": "Réunion communautaire", "en": "The Full Flock"},
+    "Achievement_50": {"fr": "Détoxés et prêts à dépoter", "en": "Detoxed and Ready to Rock"},
+    "Achievement_51": {"fr": "Meurtris et acquis", "en": "Murdered + Acquired"},
+    "Achievement_52": {"fr": "Vol nocturne", "en": "Thief in the Night"},
+    "Achievement_53": {"fr": "Défaillance", "en": "Came Back Wrong"},
+    "Achievement_54": {"fr": "Hors de portée", "en": "Reach Exceeded"},
+    "Achievement_55": {"fr": "Vacances vacancières", "en": "Vacation From My Vacation"},
+    "Achievement_56": {"fr": "Tourisme obligatoire", "en": "Tourism of Duty"},
+    "Achievement_57": {"fr": "Faille et usure", "en": "Rift and Tear"},
+    "Achievement_58": {"fr": "Satisfaction électrique", "en": "Substation Satisfaction"},
+    "Achievement_59": {"fr": "Pourvu que le Skag survive", "en": "Does The Skag Die?"},
+    "Achievement_60": {"fr": "Donnons-nous la main", "en": "Gimme a Hand(s)"},
+    "Achievement_61": {"fr": "Harmony patiente", "en": "Harmony Awaits"},
+    "Achievement_62": {"fr": "Cœur sauvage", "en": "Wild at Heart"}
+  },
+  "tips": [
+    {
+      "achievement": "Achievement_30",
+      "tip": {"fr": "Va dans son bar et laisse de l'argent dans le bocal.", "en": "Go to her bar and put money in the jar."},
+      "spoiler": {"fr": "Le bar est dans la région de Carcadia.", "en": "The bar is in the Carcadia region."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/where-is-moxxis-bar-in-borderlands-4-glucose-guardian-trophy/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_32",
+      "missable": true,
+      "tip": {"fr": "N'achète rien trop vite à la fin de la quête : un seul achat éteint la machine pour toujours.", "en": "Do not buy anything too soon at the end of the quest: a single purchase shuts the machine down for good."},
+      "spoiler": {"fr": "Vends d'abord trois objets verts, puis achète un objet orange.", "en": "First sell three green items, then buy one orange item."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/borderlands-4-vend-of-the-line-all-things-vend-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_34",
+      "tip": {"fr": "Trouve d'abord les 15 petits burritos cachés dans la ville et tire dessus.", "en": "First find the 15 small burritos hidden in the city and shoot them."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/borderlands-4-dave-the-burrito-how-to-unlock-guac-is-extra/"}
+      ]
+    }
+  ]
+}

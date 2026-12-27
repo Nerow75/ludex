@@ -1,0 +1,114 @@
+{
+  "appid": 2825860,
+  "game": "The Sinking City 2",
+  "checked": "2026-12-27",
+  "hidden": {
+    "FIRST_CHUNK": {"fr": "Bienvenue à Arkham !", "en": "Welcome To Arkham!"},
+    "STR_DUNG": {"fr": "Âmes sœurs", "en": "Soulmates"},
+    "HOSPITAL": {"fr": "À corps perdu", "en": "Bodysnatchers"},
+    "FISH_MARKET": {"fr": "Il est pas frais, mon poisson ?!", "en": "Bigger Fish To Fry"},
+    "END_GAME": {"fr": "Aube intemporelle", "en": "Timeless Dawn"},
+    "SHOTGUN": {"fr": "Négociations carabinées", "en": "Out Of Your Shell"},
+    "SMG": {"fr": "On va devenir potes, toi et moi", "en": "Fast Friends"},
+    "RIFLE": {"fr": "Viser la perfection", "en": "We Aim To Please"},
+    "GRENADE": {"fr": "Un cocktail explosif", "en": "A Blast From The Past"},
+    "KILLHEAVY": {"fr": "Prédateur", "en": "Sterilizer"},
+    "NGP_LORE": {"fr": "Néant sur blanc", "en": "From Oblivion"}
+  },
+  "tips": [
+    {
+      "achievement": "END_GAME",
+      "tip": {"fr": "Vient avec la fin de l'histoire : rien à préparer.", "en": "Comes with the end of the story: nothing to prepare."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/the-sinking-city-2-how-to-get-all-23-achievements-and-trophies/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-sinking-city-2"}
+      ]
+    },
+    {
+      "achievement": "SHOTGUN",
+      "tip": {"fr": "Il est caché derrière un comptoir. Une pièce sûre y mène.", "en": "It is hidden behind a counter. A safe room leads to it."},
+      "spoiler": {"fr": "C'est le bar du saloon.", "en": "It is the bar in the saloon."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/the-sinking-city-2-how-to-get-all-23-achievements-and-trophies/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-sinking-city-2"}
+      ]
+    },
+    {
+      "achievement": "SMG",
+      "tip": {"fr": "Fouille le sous-sol que l'histoire te fait visiter.", "en": "Search the basement the story takes you to."},
+      "spoiler": {"fr": "C'est celui de l'hôtel.", "en": "It is the hotel's."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/the-sinking-city-2-how-to-get-all-23-achievements-and-trophies/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-sinking-city-2"}
+      ]
+    },
+    {
+      "achievement": "KILLHEAVY",
+      "tip": {"fr": "Rien ne t'oblige à les battre : compte-les avant de quitter les lieux.", "en": "Nothing forces you to beat them: count them before you leave the place."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/the-sinking-city-2-how-to-get-all-23-achievements-and-trophies/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-sinking-city-2"}
+      ]
+    },
+    {
+      "achievement": "OI_1",
+      "tip": {"fr": "Tout se passe dans le premier chapitre.", "en": "It all happens in the first chapter."},
+      "spoiler": {"fr": "Le coffre est dans l'appartement 5.", "en": "The safe is in apartment 5."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/the-sinking-city-2-how-to-get-all-23-achievements-and-trophies/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-sinking-city-2"}
+      ]
+    },
+    {
+      "achievement": "OI_2",
+      "tip": {"fr": "Il faut trouver certains objets dans le bâtiment et les remettre à leur place.", "en": "You need to find certain objects in the building and put them back in their place."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/the-sinking-city-2-how-to-get-all-23-achievements-and-trophies/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-sinking-city-2"}
+      ]
+    },
+    {
+      "achievement": "OI_3",
+      "tip": {"fr": "Il faut trois plaques d'imprimerie avant de pouvoir lancer la machine.", "en": "You need three printing plates before you can run the machine."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/the-sinking-city-2-how-to-get-all-23-achievements-and-trophies/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-sinking-city-2"}
+      ]
+    },
+    {
+      "achievement": "OI_4",
+      "tip": {"fr": "C'est encore un coffre à ouvrir.", "en": "It is one more safe to open."},
+      "spoiler": {"fr": "Il est dans la chambre 301 de l'hôtel.", "en": "It is in room 301 of the hotel."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/the-sinking-city-2-how-to-get-all-23-achievements-and-trophies/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-sinking-city-2"}
+      ]
+    },
+    {
+      "achievement": "RADIO_COL",
+      "tip": {"fr": "Il y a dix radios. Fouille chaque zone avant de faire avancer l'histoire.", "en": "There are ten radios. Search each area before moving the story forward."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/the-sinking-city-2-how-to-get-all-23-achievements-and-trophies/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-sinking-city-2-all-10-radio-locations-for-the-mycophile-trophy/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-sinking-city-2"}
+      ]
+    },
+    {
+      "achievement": "NGP_LORE",
+      "tip": {"fr": "Ils n'existent que dans une deuxième partie, en Nouvelle partie+.", "en": "They only exist in a second playthrough, in New Game+."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/the-sinking-city-2-how-to-get-all-23-achievements-and-trophies/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-sinking-city-2"}
+      ]
+    },
+    {
+      "achievement": "ERC_ALL",
+      "tip": {"fr": "Il y a treize caisses, et chacune demande un stylo activateur. Fouille chaque zone avant d'avancer.", "en": "There are thirteen crates, and each one needs an activator pen. Search each area before moving on."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/the-sinking-city-2-how-to-get-all-23-achievements-and-trophies/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-sinking-city-2-all-13-e-r-c-activator-pen-and-crate-locations-behind-every-crate-man-trophy/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-sinking-city-2"}
+      ]
+    }
+  ]
+}

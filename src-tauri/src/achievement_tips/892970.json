@@ -1,0 +1,206 @@
+{
+  "appid": 892970,
+  "game": "Valheim",
+  "checked": "2026-12-27",
+  "hidden": {
+    "Arrived": {"fr": "Me voilà !", "en": "I Have Arrived!"},
+    "FirstDeath": {"fr": "La première, mais pas la dernière", "en": "The First of Many"},
+    "Boss1Eikthyr": {"fr": "Eikthyr", "en": "Eikthyr"},
+    "Boss2Elder": {"fr": "L'Aîné", "en": "The Elder"},
+    "Boss3Bonemass": {"fr": "Masse osseuse", "en": "Bonemass"},
+    "Boss4Moder": {"fr": "Moder", "en": "Moder"},
+    "Boss5Yagluth": {"fr": "Yagluth", "en": "Yagluth"},
+    "Boss6Queen": {"fr": "La reine des fouineurs", "en": "The Seeker Queen"},
+    "Boss7Fader": {"fr": "Fader", "en": "Fader"},
+    "Boss8FrozenKing": {"fr": "Kall Mandefimbul", "en": "Kall Fimbulbringer"},
+    "DeathByObliterator": {"fr": "Oblitération", "en": "Obliterated"},
+    "DeathByTree": {"fr": "Un accident est vite arrivé", "en": "Accidents Happen"},
+    "DeathByTreeAll": {"fr": "Ça ne tient plus de l'accident", "en": "That Can't Be an Accident"},
+    "SailEdge": {"fr": "Les légendes sont vraies", "en": "The Legends Are True"},
+    "GrindTreasure": {"fr": "Chasse au trésor", "en": "The Treasure Hunter"},
+    "GrindLeviathan": {"fr": "Pas le temps de dormir", "en": "No Time For Snoozing"},
+    "BuildDyrnwyn": {"fr": "Destinée", "en": "The Chosen One"}
+  },
+  "tips": [
+    {
+      "achievement": "BuildHigh",
+      "tip": {"fr": "C'est la hauteur du bâtiment lui-même qui compte, pas l'endroit où il est posé.", "en": "What counts is the height of the building itself, not where it stands."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-1-0-achievements-and-how-to-get-all-53-of-them/"}
+      ]
+    },
+    {
+      "achievement": "BuildHighWorld",
+      "tip": {"fr": "C'est l'altitude qui compte : commence sur le sommet d'une montagne plutôt que depuis la plaine.", "en": "Altitude is what counts: start from a mountain top rather than from the plain."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-1-0-achievements-and-how-to-get-all-53-of-them/"}
+      ]
+    },
+    {
+      "achievement": "DeathByAllTypes",
+      "tip": {"fr": "Tiens une liste des morts déjà faites, et finis ce succès avant de tenter les 30 jours de survie.", "en": "Keep a list of the deaths you have done, and finish this one before trying the 30 days of survival."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-1-0-achievements-and-how-to-get-all-53-of-them/"}
+      ]
+    },
+    {
+      "achievement": "Boss1Eikthyr",
+      "tip": {"fr": "Le premier boss, donc le bon pour commencer. Il n'apparaît que si tu déposes la bonne offrande sur son autel.", "en": "The first boss, so a good one to start with. It only appears if you place the right offering on its altar."},
+      "spoiler": {"fr": "Dépose deux trophées de cerf sur l'autel des prairies.", "en": "Place two deer trophies on the altar in the Meadows."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-how-to-get-every-hidden-achievement/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-beat-eikthyr-valheim/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/valheim/how-to-summon-and-beat-eikthyr/"}
+      ]
+    },
+    {
+      "achievement": "Boss3Bonemass",
+      "tip": {"fr": "Emporte de quoi résister au poison et une arme qui écrase, comme une masse en fer.", "en": "Bring something against poison and a blunt weapon, such as an iron mace."},
+      "spoiler": {"fr": "L'autel du marais demande dix os flétris, qu'on trouve dans les cryptes.", "en": "The altar in the Swamp asks for ten Withered Bones, found in the crypts."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/valheim-how-to-beat-bonemass/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/valheim/how-to-summon-and-beat-bonemass/"}
+      ]
+    },
+    {
+      "achievement": "Boss5Yagluth",
+      "tip": {"fr": "Son autel se trouve dans les plaines, et les créatures du coin portent ce qu'il faut offrir.", "en": "Its altar is in the Plains, and the local creatures carry what you need to offer."},
+      "spoiler": {"fr": "Il faut cinq totems de gobelin des plaines.", "en": "It takes five Fuling Totems."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-how-to-get-every-hidden-achievement/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-summon-yagluth-valheim/"}
+      ]
+    },
+    {
+      "achievement": "DeathByTreeAll",
+      "tip": {"fr": "Abats un arbre et reste sous le tronc. Il y a plusieurs espèces, réparties entre les régions : note celles qui sont faites.", "en": "Cut a tree down and stay under the trunk. There are several kinds, spread over the biomes: note the ones you have done."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-how-to-get-every-hidden-achievement/"}
+      ]
+    },
+    {
+      "achievement": "GrindTrees",
+      "tip": {"fr": "Le compteur démarre avec la version 1.0 : ce que tu avais fait avant ne compte pas. Il monte ensuite tout seul, partie après partie.", "en": "The counter starts with version 1.0: what you did before does not count. After that it climbs on its own as you play."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-1-0-achievements-and-how-to-get-all-53-of-them/"}
+      ]
+    },
+    {
+      "achievement": "GrindCook",
+      "tip": {"fr": "Le compteur démarre avec la version 1.0 : ce que tu avais fait avant ne compte pas. Il monte ensuite tout seul, partie après partie.", "en": "The counter starts with version 1.0: what you did before does not count. After that it climbs on its own as you play."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-1-0-achievements-and-how-to-get-all-53-of-them/"}
+      ]
+    },
+    {
+      "achievement": "GrindHarvest",
+      "tip": {"fr": "Le compteur démarre avec la version 1.0 : ce que tu avais fait avant ne compte pas. Il monte ensuite tout seul, partie après partie.", "en": "The counter starts with version 1.0: what you did before does not count. After that it climbs on its own as you play."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-1-0-achievements-and-how-to-get-all-53-of-them/"}
+      ]
+    },
+    {
+      "achievement": "GrindForager",
+      "tip": {"fr": "Le compteur démarre avec la version 1.0 : ce que tu avais fait avant ne compte pas. Il monte ensuite tout seul, partie après partie.", "en": "The counter starts with version 1.0: what you did before does not count. After that it climbs on its own as you play."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-1-0-achievements-and-how-to-get-all-53-of-them/"}
+      ]
+    },
+    {
+      "achievement": "BuildHouse",
+      "tip": {"fr": "Il faut un vrai abri : un sol, des murs et un toit qui te couvrent.", "en": "It has to be a real shelter: a floor, walls and a roof that cover you."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-1-0-achievements-and-how-to-get-all-53-of-them/"}
+      ]
+    },
+    {
+      "achievement": "GrindHoney",
+      "tip": {"fr": "Le compteur démarre avec la version 1.0 : ce que tu avais fait avant ne compte pas. Il monte ensuite tout seul, partie après partie.", "en": "The counter starts with version 1.0: what you did before does not count. After that it climbs on its own as you play."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-1-0-achievements-and-how-to-get-all-53-of-them/"}
+      ]
+    },
+    {
+      "achievement": "GrindEat",
+      "tip": {"fr": "Le compteur démarre avec la version 1.0 : ce que tu avais fait avant ne compte pas. Il monte ensuite tout seul, partie après partie.", "en": "The counter starts with version 1.0: what you did before does not count. After that it climbs on its own as you play."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-1-0-achievements-and-how-to-get-all-53-of-them/"}
+      ]
+    },
+    {
+      "achievement": "GrindDays",
+      "tip": {"fr": "Une seule mort remet tout à zéro. Fais d'abord les succès où il faut mourir, puis vis au calme.", "en": "A single death resets it all. Get the achievements that ask you to die first, then live quietly."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-1-0-achievements-and-how-to-get-all-53-of-them/"}
+      ]
+    },
+    {
+      "achievement": "ExploreNSEW",
+      "tip": {"fr": "Il faut aller jusqu'aux bords du monde, au nord, au sud, à l'est et à l'ouest. Coche chaque bord atteint.", "en": "You have to reach the edges of the world, north, south, east and west. Tick off each edge."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-1-0-achievements-and-how-to-get-all-53-of-them/"}
+      ]
+    },
+    {
+      "achievement": "ExploreNSEWNoMap",
+      "tip": {"fr": "Les mêmes quatre bords du monde, mais sans jamais ouvrir la carte : prépare une partie où elle est désactivée.", "en": "The same four edges of the world, but without ever opening the map: set up a game with the map disabled."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-1-0-achievements-and-how-to-get-all-53-of-them/"}
+      ]
+    },
+    {
+      "achievement": "KingsQueens",
+      "tip": {"fr": "Rien de nouveau à faire : il se débloque quand tu as tous les succès nommés dans le texte.", "en": "Nothing new to do: it unlocks once you have every achievement named in its text."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-1-0-achievements-and-how-to-get-all-53-of-them/"}
+      ]
+    },
+    {
+      "achievement": "ChildOfOdin",
+      "tip": {"fr": "Rien de nouveau à faire : il se débloque quand tu as tous les succès nommés dans le texte.", "en": "Nothing new to do: it unlocks once you have every achievement named in its text."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-1-0-achievements-and-how-to-get-all-53-of-them/"}
+      ]
+    },
+    {
+      "achievement": "GrindBuild",
+      "tip": {"fr": "Chaque pièce posée compte, même dix fois la même.", "en": "Every piece you place counts, even ten times the same one."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-1-0-achievements-and-how-to-get-all-53-of-them/"}
+      ]
+    },
+    {
+      "achievement": "GrindSail",
+      "tip": {"fr": "Tiens toi-même la barre pendant tes longs voyages : la distance compte alors pour les deux succès de navigation.", "en": "Man the helm yourself on long trips: the distance then counts for both sailing achievements."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-1-0-achievements-and-how-to-get-all-53-of-them/"}
+      ]
+    },
+    {
+      "achievement": "GrindSailHelm",
+      "tip": {"fr": "Tiens toi-même la barre pendant tes longs voyages : la distance compte alors pour les deux succès de navigation.", "en": "Man the helm yourself on long trips: the distance then counts for both sailing achievements."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-1-0-achievements-and-how-to-get-all-53-of-them/"}
+      ]
+    }
+  ]
+}

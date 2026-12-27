@@ -1,0 +1,347 @@
+{
+  "appid": 2420110,
+  "game": "Horizon Forbidden West",
+  "checked": "2026-12-27",
+  "hidden": {
+    "Trophy004": {"fr": "Couards atteints", "en": "Reached the Daunt"},
+    "Trophy005": {"fr": "Passage vers l'Ambassade sécurisé", "en": "Secured Passage to the Embassy"},
+    "Trophy006": {"fr": "Ambassade assistée", "en": "Attended the Embassy"},
+    "Trophy007": {"fr": "Base établie", "en": "Established the Base"},
+    "Trophy008": {"fr": "Éther récupéré", "en": "Recovered AETHER"},
+    "Trophy009": {"fr": "Poséidon récupéré", "en": "Recovered POSEIDON"},
+    "Trophy010": {"fr": "Déméter récupérée", "en": "Recovered DEMETER"},
+    "Trophy011": {"fr": "Bêta récupérée", "en": "Recovered Beta"},
+    "Trophy012": {"fr": "Sort de Faro découvert", "en": "Discovered Faro's Fate"},
+    "Trophy013": {"fr": "Sur les ailes des Dix", "en": "Flew on the Wings of the Ten"},
+    "Trophy014": {"fr": "Némésis découvert", "en": "Discovered Nemesis"},
+    "Trophy015": {"fr": "Nouveau commandement du Désert choisi", "en": "Chose a Desert Commander"},
+    "Trophy016": {"fr": "Couards sauvés", "en": "Saved the Daunt"},
+    "Trophy017": {"fr": "Kotallo aidé", "en": "Aided Kotallo"},
+    "Trophy018": {"fr": "Dieux de la terre soignés", "en": "Healed the Land-gods"},
+    "Trophy019": {"fr": "Données d'Alva récupérées", "en": "Recovered Alva's Data"},
+    "Trophy020": {"fr": "Premier Grand-cou piraté", "en": "First Tallneck Overridden"},
+    "Trophy021": {"fr": "Tous les Grands-cous piratés", "en": "All Tallnecks Overridden"},
+    "Trophy022": {"fr": "Premier camp de rebelles terminé", "en": "First Rebel Camp Completed"},
+    "Trophy023": {"fr": "Asera vaincue", "en": "Defeated Asera"},
+    "Trophy024": {"fr": "Premier noyau piraté", "en": "First Core Overridden"},
+    "Trophy025": {"fr": "Tous les noyaux piratés", "en": "All Cores Overridden"},
+    "Trophy026": {"fr": "3 galons gagnés dans une zone de chasse", "en": "Obtained 3 Stripes at a Hunting Ground"},
+    "Trophy027": {"fr": "3 galons gagnés dans toutes les zones de chasse", "en": "Obtained 3 Stripes at All Hunting Grounds"},
+    "Trophy032": {"fr": "Toutes les montures classiques montées", "en": "Rode All Regular Mounts"},
+    "Trophy034": {"fr": "Long vol plané réussi", "en": "Completed a Long Glide"},
+    "Trophy035": {"fr": "2 quêtes avec monture volante réussies", "en": "Completed 2 Flying Mount Quests"},
+    "Trophy036": {"fr": "2 courses éclairs remportées", "en": "Won 2 Gauntlet Runs"},
+    "Trophy037": {"fr": "Premier ensemble de contrats de récupération terminé", "en": "Completed a Set of Salvage Contracts"},
+    "Trophy038": {"fr": "4 avant-postes rebelles terminés", "en": "Completed 4 Rebel Outposts"},
+    "Trophy039": {"fr": "3 ruines de relique terminées", "en": "Completed 3 Relic Ruins"},
+    "Trophy040": {"fr": "Série de défis d'Arène terminée", "en": "Completed Arena Challenge Set"},
+    "Trophy041": {"fr": "Joueurs d'Attakth battus", "en": "Defeated Machine Strike Challengers"},
+    "Trophy049": {"fr": "Implacable vaincue", "en": "Defeated the Enduring"},
+    "Trophy050": {"fr": "Sursaut de bravoure amélioré au niveau maximal", "en": "Fully Upgraded a Valor Surge"},
+    "Trophy055": {"fr": "3 techniques d'armes déverrouillées", "en": "Unlocked 3 Weapon Techniques"},
+    "Trophy057": {"fr": "5 objets à collectionner différents récupérés", "en": "Recovered 5 Different Collectables"},
+    "Trophy058": {"fr": "Fleurs de teinture utilisées", "en": "Used Dye Flowers"},
+    "Trophy062": {"fr": "Vous avez terminé toutes les quêtes", "en": "All Quests Completed"},
+    "Trophy063": {"fr": "Vous avez découvert l'Ascension", "en": "Discovered the Ascension"},
+    "Trophy064": {"fr": "Vous avez confronté Londra", "en": "Confronted Londra"},
+    "Trophy065": {"fr": "Vous avez aidé les Quens", "en": "Aided the Quen"},
+    "Trophy066": {"fr": "Vous avez vaincu Londra et son Horus", "en": "Defeated Londra and His Horus"},
+    "Trophy067": {"fr": "Vous avez appris toutes les nouvelles compétences", "en": "All New Skills Learned"},
+    "Trophy071": {"fr": "Vous avez amélioré votre gantelet de Spectre", "en": "Specter Gauntlet Upgraded"},
+    "Trophy072": {"fr": "Vous avez piraté le noyau du creuset THÊTA", "en": "Cauldron THETA Core Overridden"},
+    "Trophy074": {"fr": "Vous avez terminé le jeu Des chiffres et des dinos", "en": "Completed the Dino Digits Quiz"},
+    "Trophy075": {"fr": "Vous avez récupéré le trésor des ratisseurs", "en": "Recovered the Delvers' Trove"}
+  },
+  "tips": [
+    {
+      "achievement": "Trophy001",
+      "tip": {"fr": "Vient en jouant : l'histoire et un peu d'exploration suffisent.", "en": "Comes as you play: the story and a bit of exploring are enough."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy002",
+      "tip": {"fr": "Vient en jouant : l'histoire et un peu d'exploration suffisent.", "en": "Comes as you play: the story and a bit of exploring are enough."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy004",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy005",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy006",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy007",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy008",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy009",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy010",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy011",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy012",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy013",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy014",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy015",
+      "tip": {"fr": "Une suite de quêtes secondaires. Tu ne peux pas te tromper : le choix final arrive seulement après avoir aidé les deux.", "en": "A chain of side quests. You cannot get it wrong: the final choice only comes after helping both."},
+      "spoiler": {"fr": "La dernière quête de la suite est « La Porte des vaincus ».", "en": "The last quest of the chain is The Gate of the Vanquished."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy016",
+      "tip": {"fr": "Quatre quêtes secondaires de la première région. Fais-les toutes avant de passer à autre chose.", "en": "Four side quests in the first region. Do them all before moving on."},
+      "spoiler": {"fr": "« Les Fouisseurs », « La voie du crépuscule », « Ombre du passé », puis « Ombres de l'ouest ».", "en": "The Bristlebacks, The Twilight Path, Shadow from the Past, then Shadow in the West."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy017",
+      "tip": {"fr": "Une seule quête secondaire, donnée par ce compagnon en cours d'histoire. Retourne lui parler à la base.", "en": "A single side quest, given by this companion partway through the story. Go back and talk to them at the base."},
+      "spoiler": {"fr": "La quête s'appelle « Ce qui fut perdu ».", "en": "The quest is What Was Lost."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy018",
+      "tip": {"fr": "Une seule quête secondaire, donnée par cette compagne en cours d'histoire.", "en": "A single side quest, given by this companion partway through the story."},
+      "spoiler": {"fr": "La quête s'appelle « Le deuxième couplet ».", "en": "The quest is The Second Verse."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy019",
+      "tip": {"fr": "Une seule quête secondaire, donnée par cette compagne en cours d'histoire.", "en": "A single side quest, given by this companion partway through the story."},
+      "spoiler": {"fr": "La quête s'appelle « Héritage interdit ».", "en": "The quest is Forbidden Legacy."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy021",
+      "tip": {"fr": "Il y en a six. Chacun a sa petite énigme pour monter dessus, alors ne tire pas au hasard : observe d'abord les environs.", "en": "There are six. Some take a small puzzle to climb, so look around before you try anything."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy025",
+      "tip": {"fr": "Il y en a quatre à trouver sur la carte. Termine-les tôt : ils t'apprennent aussi à pirater d'autres machines.", "en": "There are four to find on the map. Finish them early: they also teach you to override more machines."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy026",
+      "tip": {"fr": "Le quart de galon suffit, c'est le plus facile des trois temps. Il y a quatre zones de chasse, avec trois épreuves chacune.", "en": "The Quarter Stripe is enough, the easiest of the three times. There are four Hunting Grounds with three trials each."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy027",
+      "tip": {"fr": "Le quart de galon suffit, c'est le plus facile des trois temps. Il y a quatre zones de chasse, avec trois épreuves chacune.", "en": "The Quarter Stripe is enough, the easiest of the three times. There are four Hunting Grounds with three trials each."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy032",
+      "tip": {"fr": "La Coureuse se pirate dès le début. Les deux autres s'apprennent plus tard, reviens-y en avançant.", "en": "You can override a Charger from the start. The other two are learned later, so come back to this as you progress."},
+      "spoiler": {"fr": "Le piratage du Galop-griffe se gagne dans un creuset.", "en": "The Clawstrider override is earned in a Cauldron."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy033",
+      "missable": true,
+      "tip": {"fr": "Scanne chaque nouvelle machine dès que tu la vois, surtout pendant l'histoire. L'une d'elles n'apparaît qu'une fois, tout à la fin : garde une sauvegarde manuelle avant la dernière quête.", "en": "Scan every new machine as soon as you see it, story missions above all. One of them appears only once, at the very end: keep a manual save before the last quest."},
+      "spoiler": {"fr": "Ne rate ni le Spectre, qui apparaît peu, ni le Spectre Prime, dans la dernière quête principale.", "en": "Do not miss the Specter, which shows up rarely, nor the Specter Prime, in the last main quest."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy035",
+      "tip": {"fr": "Il faut d'abord la monture volante, qui vient avec l'histoire. Les quêtes à faire apparaissent ensuite sur la carte.", "en": "You need the flying mount first, which comes with the story. The quests show up on the map after that."},
+      "spoiler": {"fr": "« Premier vol » et « Le chemin du retour » comptent.", "en": "First to Fly and The Way Home both count."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy037",
+      "tip": {"fr": "Le premier ferrailleur se trouve très tôt, juste après ton entrée dans l'Ouest prohibé. Fais tous ses contrats, un seul ferrailleur suffit.", "en": "The first Salvage Contractor shows up very early, right after you enter the Forbidden West. Do all of their contracts: one contractor is enough."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy040",
+      "tip": {"fr": "L'Arène s'ouvre en avançant dans l'histoire. Une seule série suffit : prends la plus facile.", "en": "The Arena opens as the story moves on. A single set is enough: pick the easiest one."},
+      "spoiler": {"fr": "Elle s'ouvre après la quête principale « Le Kulrut ».", "en": "It opens after the main quest The Kulrut."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy041",
+      "tip": {"fr": "Deux joueurs t'attendent déjà dans la première région : pas besoin d'aller plus loin.", "en": "Two players already wait for you in the first region: no need to go any further."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy042",
+      "tip": {"fr": "Il y a neuf classes. Achète chez les marchands celles que tu n'as pas trouvées.", "en": "There are nine classes. Buy the ones you have not found from merchants."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy044",
+      "tip": {"fr": "Ces enchaînements se débloquent dans l'arbre de compétences Guerrier. Prends-en trois, puis place chacun une fois.", "en": "These combos are unlocked in the Warrior skill tree. Take three of them, then land each one once."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy045",
+      "tip": {"fr": "N'importe quelles machines comptent. Cache-toi dans les hautes herbes et vise les petites.", "en": "Any machine counts. Hide in the tall grass and go for the small ones."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy047",
+      "tip": {"fr": "Les grosses armes se détachent des machines quand tu tires dessus, puis se ramassent. Il en faut cinq différentes.", "en": "Heavy weapons come off machines when you shoot them, then you can pick them up. You need five different ones."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy048",
+      "tip": {"fr": "Termine d'abord les creusets : ce sont eux qui t'apprennent à pirater de nouvelles machines.", "en": "Finish the Cauldrons first: they are what teaches you to override new machines."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy049",
+      "tip": {"fr": "Il faut d'abord battre les maîtres des fosses de combat, dans plusieurs villages. Investis dans l'arbre Guerrier.", "en": "You first have to beat the masters of the Melee Pits, in several settlements. Put points into the Warrior tree."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy055",
+      "tip": {"fr": "Les techniques s'apprennent dans les arbres de compétences. Il en faut pour trois types d'armes, donc répartis tes points sur plusieurs arbres.", "en": "Techniques are learned in the skill trees. You need them for three kinds of weapons, so spread your points over several trees."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    }
+  ]
+}
