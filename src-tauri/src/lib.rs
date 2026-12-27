@@ -6,6 +6,7 @@ mod accessibility;
 mod achievement_guides;
 mod achievement_lists;
 mod achievement_marks;
+mod achievement_tips;
 mod art;
 #[cfg(test)]
 mod big_library;
@@ -3632,6 +3633,8 @@ pub fn run() {
             achievement_guides::open_achievement_help,
             achievement_guides::achievement_todo,
             achievement_guides::set_achievement_todo,
+            achievement_tips::achievement_tips,
+            achievement_tips::open_tip_source,
             achievement_marks::achievement_marks,
             achievement_marks::set_achievement_done,
             achievement_marks::set_achievement_note,

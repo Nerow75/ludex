@@ -26,7 +26,7 @@ import {
   type HelpTarget,
 } from "../lib/api";
 import { formatDate, formatPercent } from "../lib/format";
-import { completionHours, GOAL_MAX, GUIDE_MODE_KEY, GUIDE_MODES, isGoal, progressOf, shown, todoCount, type GuideMode } from "../lib/guide";
+import { completionHours, GOAL_MAX, GUIDE_MODE_KEY, GUIDE_MODES, isGoal, progressOf, shown, todoCount, withTips, type GuideMode } from "../lib/guide";
 import { t } from "../lib/i18n";
 import { guidesFor } from "../lib/playerGuides";
 import { remember, remembered } from "../lib/library";
@@ -190,13 +190,13 @@ export function AchievementList({ game, expanded = false, onHunt }: { game: Game
   useEffect(() => {
     if (!expanded) return;
     let alive = true;
-    achievementTips(game.id)
+    achievementTips(game.id, Object.keys(revealed))
       .then((next) => alive && setTips(next))
       .catch(() => undefined);
     return () => {
       alive = false;
     };
-  }, [expanded, game.id]);
+  }, [expanded, game.id, unlocked, revealed]);
 
   useEffect(() => {
     if (!guideMode) return;
@@ -237,6 +237,7 @@ export function AchievementList({ game, expanded = false, onHunt }: { game: Game
         }
       : undefined;
   const addGoal = (name: string) => void addAchievementGoal(game.id, name).then((next) => setLoad({ state: "ready", list: next })).catch(fail);
+  const known = withTips(marks, tips);
   const rows = shown(list, expanded ? mode : "all", todo);
   const p = progressOf(list);
   const counts: Record<GuideMode, number> = { all: p.total, remaining: p.left, plan: p.left, todo: todoCount(list, todo) };
@@ -278,7 +279,7 @@ export function AchievementList({ game, expanded = false, onHunt }: { game: Game
       {origin && <p className="achs__note achs__origin">{origin}</p>}
       {expanded && list.length > 0 && (
         <>
-          {(guideMode || manual || p.left === 0) && <GuideHeader game={game} list={list} marks={marks} />}
+          {(guideMode || manual || p.left === 0) && <GuideHeader game={game} list={list} marks={known} />}
           {onHunt && (p.left > 0 || game.hunted) && (
             <button type="button" className="btn-ghost achs__hunt" data-nav title={text.huntHint} onClick={() => onHunt(game.hunted ? null : game)}>
               <TrophyIcon /> {game.hunted ? text.huntStop : text.hunt}
@@ -316,7 +317,7 @@ export function AchievementList({ game, expanded = false, onHunt }: { game: Game
       {open && rows.length > 0 && mode === "plan" && (
         <div className="achs__plan">
           <p className="achs__note">{text.planNote}</p>
-          {planOf(rows, marks).map((step) => (
+          {planOf(rows, known).map((step) => (
             <section key={step.id} className="achs__step" aria-labelledby={`step-${game.id}-${step.id}`}>
               <h4 id={`step-${game.id}-${step.id}`}>
                 {text.steps[step.id].title} <em>{step.list.length}</em>

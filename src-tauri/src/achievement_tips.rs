@@ -1,0 +1,194 @@
+//! Astuces de succès écrites par Ludex : un fichier par appid Steam, embarqué dans l'app.
+//! La partie qui dévoile le jeu reste à part, et un succès caché ne donne rien avant d'être révélé.
+
+use crate::achievement_guides::{api_name_ok, appid_of};
+use crate::library::Achievement;
+use crate::{blocking, AppState};
+use serde::{Deserialize, Serialize};
+use std::collections::{BTreeMap, HashSet};
+use tauri::{AppHandle, Manager};
+use tauri_plugin_opener::OpenerExt;
+
+const FILES: &[(u32, &str)] = &[(367_520, include_str!("achievement_tips/367520.json"))];
+const MAX_REVEALED: usize = 1000;
+
+#[derive(Deserialize)]
+struct Text {
+    fr: String,
+    en: String,
+}
+
+impl Text {
+    fn read(&self) -> String {
+        if crate::i18n::french() { self.fr.clone() } else { self.en.clone() }
+    }
+}
+
+#[derive(Deserialize)]
+struct Source {
+    name: String,
+    url: String,
+}
+
+#[derive(Deserialize)]
+struct Tip {
+    achievement: String,
+    #[serde(default)]
+    missable: bool,
+    tip: Text,
+    #[serde(default)]
+    spoiler: Option<Text>,
+    sources: Vec<Source>,
+}
+
+#[derive(Deserialize)]
+struct File {
+    checked: String,
+    tips: Vec<Tip>,
+}
+
+#[derive(Clone, Debug, PartialEq, Serialize)]
+pub struct TipView {
+    tip: Option<String>,
+    spoiler: Option<String>,
+    missable: bool,
+    sources: Vec<String>,
+}
+
+#[derive(Clone, Debug, PartialEq, Serialize)]
+pub struct TipsView {
+    checked: String,
+    tips: BTreeMap<String, TipView>,
+}
+
+fn file_of(appid: u32) -> Option<File> {
+    FILES.iter().find(|(id, _)| *id == appid).and_then(|(_, raw)| serde_json::from_str(raw).ok())
+}
+
+/// Un succès caché, ni débloqué ni révélé, dit seulement s'il peut se rater.
+fn view(file: File, list: &[Achievement], revealed: &HashSet<String>) -> TipsView {
+    let tips = file.tips.into_iter().filter_map(|t| {
+        let a = list.iter().find(|a| a.api_name == t.achievement)?;
+        let secret = a.hidden && !a.unlocked && !revealed.contains(&a.api_name);
+        let shown = if secret {
+            t.missable.then_some(TipView { tip: None, spoiler: None, missable: true, sources: Vec::new() })?
+        } else {
+            TipView {
+                tip: Some(t.tip.read()),
+                spoiler: t.spoiler.as_ref().map(Text::read),
+                missable: t.missable,
+                sources: t.sources.into_iter().map(|s| s.name).collect(),
+            }
+        };
+        Some((t.achievement, shown))
+    });
+    TipsView { tips: tips.collect(), checked: file.checked }
+}
+
+#[tauri::command]
+pub async fn achievement_tips(app: AppHandle, id: String, revealed: Vec<String>) -> Result<Option<TipsView>, String> {
+    blocking(move || {
+        let state = app.state::<AppState>();
+        let game = crate::find_game(&state, &id)?;
+        let Some(file) = appid_of(&game).and_then(file_of) else { return Ok(None) };
+        let list = crate::achievement_marks::list_of(&state, &game)?;
+        let revealed = revealed.into_iter().take(MAX_REVEALED).filter(|a| api_name_ok(a)).collect();
+        Ok(Some(view(file, &list, &revealed)))
+    })
+    .await
+}
+
+fn source_url(appid: u32, achievement: &str, source: usize) -> Option<String> {
+    let tip = file_of(appid)?.tips.into_iter().find(|t| t.achievement == achievement)?;
+    tip.sources.into_iter().nth(source).map(|s| s.url)
+}
+
+#[tauri::command]
+pub async fn open_tip_source(app: AppHandle, id: String, achievement: String, source: usize) -> Result<(), String> {
+    blocking(move || {
+        let game = crate::find_game(&app.state::<AppState>(), &id)?;
+        let url = appid_of(&game)
+            .and_then(|appid| source_url(appid, &achievement, source))
+            .ok_or_else(|| tr!("Cette source n'existe pas.", "This source doesn't exist."))?;
+        app.opener().open_url(url, None::<&str>).map_err(|e| tr!("Impossible d'ouvrir le navigateur : {e}", "Couldn't open the browser: {e}"))
+    })
+    .await
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::library::AchievementStore;
+
+    const HOLLOW: u32 = 367_520;
+
+    fn achievement(api: &str, hidden: bool, unlocked: bool) -> Achievement {
+        Achievement {
+            api_name: api.into(),
+            name: String::new(),
+            description: None,
+            icon: None,
+            icon_gray: None,
+            hidden,
+            unlocked,
+            unlocked_at: None,
+            global_percent: None,
+            store: AchievementStore::Steam,
+        }
+    }
+
+    /// Règles d'écriture d'un fichier, pour tous les jeux.
+    #[test]
+    fn fichiers_bien_ecrits() {
+        for (appid, raw) in FILES {
+            let file: File = serde_json::from_str(raw).unwrap_or_else(|e| panic!("{appid} : {e}"));
+            assert_eq!(file.checked.len(), 10, "{appid} : date AAAA-MM-JJ");
+            let mut seen = HashSet::new();
+            for t in &file.tips {
+                let at = format!("{appid} {}", t.achievement);
+                assert!(api_name_ok(&t.achievement) && seen.insert(t.achievement.as_str()), "{at} : en double");
+                for text in [Some(&t.tip), t.spoiler.as_ref()].into_iter().flatten() {
+                    for s in [&text.fr, &text.en] {
+                        assert!(!s.trim().is_empty() && s.chars().count() <= 400 && !s.contains('\u{2014}'), "{at} : {s}");
+                    }
+                }
+                let hosts: HashSet<String> = t
+                    .sources
+                    .iter()
+                    .map(|s| {
+                        let url = url::Url::parse(&s.url).unwrap_or_else(|e| panic!("{at} : {e}"));
+                        assert!(url.scheme() == "https" && !s.name.is_empty(), "{at} : {}", s.url);
+                        url.host_str().unwrap_or_default().to_string()
+                    })
+                    .collect();
+                assert!(hosts.len() >= 2, "{at} : deux sites différents au moins");
+            }
+        }
+    }
+
+    #[test]
+    fn succes_cache_ne_dit_que_ratable() {
+        let list = [achievement("BANISHMENT", true, false), achievement("MR_MUSHROOM", true, false), achievement("NEGLECT", false, false)];
+        let v = view(file_of(HOLLOW).unwrap(), &list, &HashSet::new());
+        assert_eq!(v.tips["BANISHMENT"], TipView { tip: None, spoiler: None, missable: true, sources: Vec::new() });
+        assert!(!v.tips.contains_key("MR_MUSHROOM"), "rien à dire sans dévoiler");
+        assert!(v.tips["NEGLECT"].tip.is_some() && v.tips["NEGLECT"].spoiler.is_some());
+        assert_eq!(v.tips.len(), 2, "seulement les succès de la liste du jeu");
+    }
+
+    #[test]
+    fn succes_revele_ou_debloque_donne_son_astuce() {
+        let list = [achievement("BANISHMENT", true, false), achievement("MR_MUSHROOM", true, true)];
+        let v = view(file_of(HOLLOW).unwrap(), &list, &HashSet::from(["BANISHMENT".to_string()]));
+        assert!(v.tips["BANISHMENT"].tip.is_some());
+        assert!(v.tips["MR_MUSHROOM"].tip.is_some());
+    }
+
+    #[test]
+    fn source_prise_dans_le_fichier() {
+        assert!(source_url(HOLLOW, "NEGLECT", 0).unwrap().starts_with("https://"));
+        assert_eq!(source_url(HOLLOW, "NEGLECT", 99), None);
+        assert_eq!(source_url(HOLLOW, "INCONNU", 0), None);
+        assert_eq!(source_url(1, "NEGLECT", 0), None);
+    }
+}

@@ -619,9 +619,9 @@ export interface AchievementMark {
 }
 export type AchievementMarks = Record<string, AchievementMark>;
 export const achievementMarks = (id: string) => invoke<AchievementMarks>("achievement_marks", { id });
-/** Astuce écrite par Ludex. `spoiler` : la partie qui révèle un lieu, un nom ou une fin, voilée par défaut. */
+/** Astuce écrite par Ludex. `tip` nul : succès caché, on sait seulement qu'il peut se rater. `spoiler` : la partie qui révèle un lieu, un nom ou une fin, voilée par défaut. */
 export interface AchievementTip {
-  tip: string;
+  tip: string | null;
   spoiler: string | null;
   missable: boolean;
   sources: string[];
@@ -630,7 +630,7 @@ export interface AchievementTips {
   checked: string;
   tips: Record<string, AchievementTip>;
 }
-export const achievementTips = (id: string) => invoke<AchievementTips | null>("achievement_tips", { id });
+export const achievementTips = (id: string, revealed: string[]) => invoke<AchievementTips | null>("achievement_tips", { id, revealed });
 export const openTipSource = (id: string, achievement: string, source: number) => invoke<void>("open_tip_source", { id, achievement, source });
 export const setAchievementDone = (id: string, achievement: string, value: boolean) =>
   invoke<AchievementMarks>("set_achievement_done", { id, achievement, value });

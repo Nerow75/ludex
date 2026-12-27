@@ -84,7 +84,7 @@ function Details({ id, a, mark, steamGuides, actions, guides, tip, tipChecked = 
     <div className="ach__more" id={id}>
       {!secret && a.description && <p className="ach__full">{a.description}</p>}
       {level && a.globalPercent !== null && !a.unlocked && <p className="achs__note">{text.levelFrom(text.levels[level], formatPercent(a.globalPercent))}</p>}
-      {tip && !secret && <Tip tip={tip} label={label} checked={tipChecked} onSource={actions.onSource} />}
+      {tip?.tip && !secret && <Tip tip={tip} label={label} checked={tipChecked} onSource={actions.onSource} />}
       {mark?.note && !editing && <p className="ach__note">{mark.note}</p>}
       {editing && (
         <InlineInput
@@ -157,12 +157,12 @@ export function AchievementRow({ a, mark, todo, showTodo, steamGuides, actions, 
       <span className="ach__text">
         <span className="ach__name">{label}</span>
         <span className="ach__desc">{secret ? text.hiddenDesc : isGoal(a) ? text.goal : a.description}</span>
-        {(traits.length > 0 || mark?.note || guideCount > 0 || tip) && (
+        {(traits.length > 0 || mark?.note || guideCount > 0 || (tip?.tip && !secret && !a.unlocked)) && (
           <span className="ach__tags">
             {traits.map((id) => (
               <span key={id} className={`ach__tag ach__tag--${id}`}>{id === "missable" && missable ? text.missable : text.traits[id]}</span>
             ))}
-            {tip && !secret && !a.unlocked && <span className="ach__tag">{text.tip}</span>}
+            {tip?.tip && !secret && !a.unlocked && <span className="ach__tag">{text.tip}</span>}
             {guideCount > 0 && <span className="ach__tag">{t.activity.hub.guides.count(guideCount)}</span>}
             {mark?.note && !open && <span className="ach__tag ach__tag--note">{mark.note}</span>}
           </span>
