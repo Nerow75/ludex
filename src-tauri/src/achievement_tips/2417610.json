@@ -1,0 +1,103 @@
+{
+  "appid": 2417610,
+  "game": "Metal Gear Solid Delta: Snake Eater",
+  "checked": "2026-12-27",
+  "hidden": {
+    "ACHIEVEMENT_2": {"fr": "Regard revolver", "en": "Young Gun"},
+    "ACHIEVEMENT_3": {"fr": "C'était peine perdue", "en": "Pain Relief"},
+    "ACHIEVEMENT_4": {"fr": "Si ça saigne, ça peut mourir", "en": "If It Bleeds, We Can Kill It"},
+    "ACHIEVEMENT_5": {"fr": "The End", "en": "The End"},
+    "ACHIEVEMENT_6": {"fr": "Houston, on n'a plus de problème", "en": "Houston, We HAD a Problem"},
+    "ACHIEVEMENT_7": {"fr": "Fleuve de larmes", "en": "River of Pain"},
+    "ACHIEVEMENT_8": {"fr": "Prise de terre", "en": "Grounded"},
+    "ACHIEVEMENT_9": {"fr": "Retour à l'usine", "en": "Shagadelic"},
+    "ACHIEVEMENT_10": {"fr": "Authentique patriote", "en": "The Patriot"},
+    "ACHIEVEMENT_15": {"fr": "Toujours dans les bons coups", "en": "Ocelot Always Gets His Man"},
+    "ACHIEVEMENT_24": {"fr": "Paradoxe temporel", "en": "Time Paradox"},
+    "ACHIEVEMENT_32": {"fr": "Tu t'endors, tu es mort !", "en": "You Snooze, You Lose"},
+    "ACHIEVEMENT_33": {"fr": "Fin précoce", "en": "The Early End"},
+    "ACHIEVEMENT_38": {"fr": "Esprit, corps et âme", "en": "Wax On, Wax Off"}
+  },
+  "tips": [
+    {
+      "achievement": "ACHIEVEMENT_15",
+      "missable": true,
+      "tip": {"fr": "Ne passe pas les scènes de fin : au bon moment, tu peux regarder autour de toi. Garde une sauvegarde avant le dernier combat.", "en": "Don't skip the closing scenes: at the right moment you can look around. Keep a save before the last fight."},
+      "spoiler": {"fr": "Quand le Président te dit que tu es un vrai patriote, passe en vue à la première personne (R1 ou RB) et tourne la caméra à gauche, vers la fenêtre.", "en": "When the President calls you a true patriot, switch to first-person view (R1 or RB) and turn the camera left, towards the window."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metal-gear-solid-delta-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/ocelot-always-gets-his-man-trophy-achievement-guide-metal-gear-solid-3-delta/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_22",
+      "tip": {"fr": "Il te faut une tenue bien précise, liée à un boss. Une fois portée, allonge-toi dans l'herbe.", "en": "You need one specific uniform, tied to a boss. Once you wear it, lie down in the grass."},
+      "spoiler": {"fr": "C'est la tenue Mousse. Pendant le combat contre le vieux tireur d'élite, approche-le par derrière sans bruit et braque-le plusieurs fois : il la laisse tomber.", "en": "It is the Moss uniform. During the fight with the old sniper, sneak up behind him and aim at him several times: he drops it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metal-gear-solid-delta-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/you-snooze-you-lose-a-good-man-is-hard-to-find-trophy-achievement-guide-metal-gear-solid-delta-snake-eater/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_24",
+      "tip": {"fr": "Le moment arrive tôt dans le jeu, dès la mission d'ouverture. Sauvegarde avant : la partie s'arrête aussitôt.", "en": "The moment comes early, during the opening mission. Save first: the game ends right there."},
+      "spoiler": {"fr": "Juste après la scène où tu trouves Sokolov, Ocelot est au sol, assommé. Dès que tu reprends la main, tire-lui dessus avec une arme mortelle.", "en": "Right after the scene where you find Sokolov, Ocelot lies unconscious. As soon as you regain control, shoot him with a lethal weapon."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-complete-time-paradox-trophy-achievement-in-metal-gear-solid-3-delta/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/546904/article/metal-gear-solid-delta-snake-eater-how-to-create-a-time-paradox/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_27",
+      "tip": {"fr": "Attrape un garde en CQC et interroge-le plusieurs fois. Si rien ne vient, essaie un autre garde de la zone. Quand l'un d'eux te donne la fréquence, appelle-la à la radio.", "en": "Grab a guard with CQC and interrogate him several times. If nothing comes, try another guard in the area. Once one gives you the frequency, call it on the radio."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metal-gear-solid-delta-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/friendly-fire-trophy-achievement-guide-metal-gear-solid-3-delta/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_28",
+      "tip": {"fr": "Ces fréquences changent selon la difficulté : prends une liste qui correspond à la tienne, puis appelle-en une à la radio.", "en": "These frequencies change with the difficulty: use a list that matches yours, then call one on the radio."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metal-gear-solid-delta-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-secret-radio-frequencies-in-mgs-delta-snake-eater/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_32",
+      "missable": true,
+      "tip": {"fr": "Une seule occasion par partie, pendant son combat. Approche-le par derrière à pas lents, puis braque-le.", "en": "One chance per playthrough, during his fight. Walk up slowly behind him, then hold him up."},
+      "spoiler": {"fr": "Une fois qu'il se rend, continue à le viser : il finit par lâcher l'objet. Si tu l'élimines avant son combat, l'occasion est perdue.", "en": "Once he surrenders, keep aiming at him: he ends up dropping the item. If you kill him before his fight, the chance is gone."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metal-gear-solid-delta-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/you-snooze-you-lose-a-good-man-is-hard-to-find-trophy-achievement-guide-metal-gear-solid-delta-snake-eater/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_38",
+      "missable": true,
+      "tip": {"fr": "Il y a deux attaques différentes à contrer, et tout se joue dans ce seul combat. Le ralenti et un bruit de souffle annoncent le moment d'appuyer.", "en": "There are two different attacks to counter, all within this one fight. Slow motion and a whoosh tell you when to press."},
+      "spoiler": {"fr": "La première vient au tout début, quand elle court vers toi. La seconde n'arrive que sous la moitié de sa jauge et demande plus d'un appui.", "en": "The first comes at the very start, when she runs at you. The second only appears below half her gauge and takes more than one press."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metal-gear-solid-delta-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/wax-on-wax-off-trophy-achievement-guide-in-metal-gear-solid-3-delta/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_43",
+      "tip": {"fr": "Les boss comptent aussi : tout doit se faire sans tuer. En Très facile, le pistolet EZ endort tout le monde et rend la partie bien plus simple.", "en": "Bosses count too: everything must be non-lethal. On Very Easy, the EZ Gun knocks everyone out and makes the run far simpler."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metal-gear-solid-delta-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-peace-walker-trophy-by-not-killing-anyone-in-mgs-delta-snake-eater/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_46",
+      "tip": {"fr": "Fais ce titre en dernier. Difficulté Extrême, 5 heures au plus, aucune alerte, aucun mort, aucun Continuer, aucun remède LIFE et aucun objet spécial.", "en": "Leave this title for last. Extreme difficulty, 5 hours at most, no alert, no kill, no continue, no LIFE medicine and no special item."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metal-gear-solid-delta-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/550427/article/metal-gear-solid-delta-snake-eater-how-to-achieve-the-foxhound-rank/"}
+      ]
+    }
+  ]
+}
