@@ -118,6 +118,17 @@ export default {
     lifespan: "Bitirme süresi",
     rating: "En yüksek puanlı",
   },
+  sortReversed: { title: "Z → A" },
+  sortWay: {
+    recent: ["Önce en yeniler", "Önce en eskiler"],
+    playtime: ["Önce en çok oynananlar", "Önce en az oynananlar"],
+    title: ["A'dan Z'ye", "Z'den A'ya"],
+    size: ["Önce en büyükler", "Önce en küçükler"],
+    year: ["Önce en yeniler", "Önce en eskiler"],
+    achievements: ["Önce en çok ilerlenenler", "Önce en az ilerlenenler"],
+    lifespan: ["Önce en kısalar", "Önce en uzunlar"],
+    rating: ["Önce en yüksek puanlılar", "Önce en düşük puanlılar"],
+  },
   sortMeta: {
     unknownYear: "Yılı bilinmiyor",
     achievements: (count: string) => `${count} başarım`,

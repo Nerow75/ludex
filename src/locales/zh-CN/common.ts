@@ -118,6 +118,17 @@ export default {
     lifespan: "通关时长",
     rating: "评分最高",
   },
+  sortReversed: { title: "Z → A" },
+  sortWay: {
+    recent: ["最近的在前", "最早的在前"],
+    playtime: ["玩得最多的在前", "玩得最少的在前"],
+    title: ["A 到 Z", "Z 到 A"],
+    size: ["最大的在前", "最小的在前"],
+    year: ["最新发行的在前", "最早发行的在前"],
+    achievements: ["进度最高的在前", "进度最低的在前"],
+    lifespan: ["流程最短的在前", "流程最长的在前"],
+    rating: ["评分最高的在前", "评分最低的在前"],
+  },
   sortMeta: {
     unknownYear: "年份未知",
     achievements: (count: string) => `成就 ${count}`,

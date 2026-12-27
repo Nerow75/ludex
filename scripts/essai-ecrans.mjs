@@ -83,7 +83,9 @@ const echap = () => touche("Escape", "Escape", 27);
 const ecran = () => lire(`document.querySelector(".tabs [aria-current]")?.dataset.screen ?? document.querySelector(".side [aria-current]")?.dataset.section ?? null`);
 
 let rates = 0;
+const SEULEMENT = process.env.LUDEX_SEULEMENT && new RegExp(process.env.LUDEX_SEULEMENT);
 const etape = async (nom, faire) => {
+  if (SEULEMENT && !SEULEMENT.test(nom)) return;
   const avant = erreurs.length;
   let detail = "";
   let bon = true;
@@ -93,6 +95,7 @@ const etape = async (nom, faire) => {
     bon = false;
     detail = e.message;
     await photo(`rate-${nom.replace(/[^a-z0-9]+/gi, "-")}`).catch(() => {});
+    for (let i = 0; i < 4; i++) await echap().catch(() => {});
   }
   if (!bon) rates++;
   console.log(`${bon ? "ok   " : "ÉCHEC"} ${nom}${detail ? ` : ${detail}` : ""}`);
@@ -103,6 +106,32 @@ const verifier = (vrai, message) => {
 };
 
 for (const domaine of ["Runtime", "Log", "Page"]) await demander(`${domaine}.enable`);
+await demander("Emulation.setFocusEmulationEnabled", { enabled: true });
+
+const appeler = (commande, args = {}) => lire(`window.__TAURI_INTERNALS__.invoke(${JSON.stringify(commande)}, ${JSON.stringify(args)})`);
+const ouvrirFiche = async (id, onglet) => {
+  await bibliotheque();
+  await touche("k", "KeyK", 75, 2);
+  await demander("Input.insertText", { text: (await lire(`window.__TAURI_INTERNALS__.invoke("quick_games").then((l) => l.find((g) => g.id === ${JSON.stringify(id)}).title)`)) });
+  verifier(await jusqua(() => combien(`.card[data-game="${id}"]`)), `${id} introuvable`);
+  await attendre(400);
+  await souris(`.card[data-game="${id}"]`);
+  verifier(await jusqua(() => combien(".sheet .strip__title")), "la fiche ne s'ouvre pas");
+  if (!onglet) return;
+  verifier(await jusqua(() => combien(`.sheet [id$="${onglet}-tab"]`), 60000), `pas d'onglet ${onglet}`);
+  await attendre(900);
+  await souris(`.sheet [id$="${onglet}-tab"]`);
+  await attendre(700);
+};
+const fermerFiche = async () => {
+  await echap();
+  await jusqua(async () => (await combien(".sheet")) === 0);
+  await echap();
+};
+const ecrire = async (rang, valeur) => {
+  await lire(`(() => { const e = document.querySelectorAll(".time-form__input")[${rang}]; e.focus(); e.select(); })()`);
+  await demander("Input.insertText", { text: valeur });
+};
 
 await etape("ouverture", async () => {
   verifier(await jusqua(() => combien(".side [data-section]"), 30000), "pas de barre latérale");
@@ -296,6 +325,121 @@ if (STEAM) {
   });
 }
 
+if (STEAM) {
+  await etape("platine en cours", async () => {
+    await souris(`.side__item[data-section="${entrees[0]}"]`);
+    verifier(await jusqua(() => combien(".hunt-pick .shelf__hit")), "le choix du jeu n'est pas proposé");
+    await attendre(600);
+    await photo("48-platine-choix");
+    const choix = await texte(".hunt-pick");
+    await souris(".hunt-pick .shelf__hit");
+    verifier(await jusqua(() => combien(".hunt .goal")), `aucun succès à viser : ${await texte(".hunt")}`);
+    await attendre(800);
+    await photo("48-platine-en-cours");
+    const bandeau = await texte(".hunt");
+    if (DONNEES && existsSync(DONNEES)) verifier(JSON.parse(readFileSync(DONNEES, "utf8")).hunt, "le jeu choisi n'est pas enregistré");
+    await appeler("set_hunt", { id: null });
+    return `${choix.slice(0, 200)} ; ${bandeau.slice(0, 300)}`;
+  });
+
+  await etape("astuces sous les succès", async () => {
+    await ouvrirFiche("steam:367520", "achievements");
+    verifier(await jusqua(() => combien(".sheet .ach__tip"), 20000), `aucune astuce : ${(await texte(".sheet"))?.slice(0, 300)}`);
+    const avant = await combien(".sheet .ach__tip");
+    verifier((await combien(".sheet .ach__tip--spoiler")) === 0, "un spoiler est lisible d'emblée");
+    await lire(`document.querySelector(".sheet .ach__tip").scrollIntoView({ block: "center" })`);
+    await photo("49-astuces");
+    await lire(`[...document.querySelectorAll(".sheet .ach__veil")].find((e) => e.closest(".ach__text").querySelector(".ach__tip")).click()`);
+    verifier(await jusqua(() => combien(".sheet .ach__tip--spoiler")), "la suite ne se découvre pas");
+    await photo("49-astuces-suite");
+    const lue = await texte(".sheet .ach__tip");
+    await fermerFiche();
+    return `${avant} astuces, la première : ${lue}`;
+  });
+
+  await etape("extrait vidéo derrière un jeu", async () => {
+    const joue = () => lire(`(() => { const v = document.querySelector(".sheet video.art__clip.is-on"); return v && !v.paused && v.currentTime > 0.3 ? v.videoWidth + " x " + v.videoHeight : null; })()`);
+    const etat = () => lire(`(() => {
+      const v = document.querySelector(".sheet video.art__clip");
+      const video = v && { erreur: v.error?.message ?? v.error?.code, reseau: v.networkState, pret: v.readyState, pause: v.paused, temps: v.currentTime, classe: v.className };
+      return JSON.stringify({ video, animations: document.documentElement.dataset.motion ?? "normales", focus: document.hasFocus(), cachee: document.hidden });
+    })()`);
+    // Windows Server coupe les animations d'origine, et l'extrait avec : les deux cas sont imposés.
+    const animations = (value) => demander("Emulation.setEmulatedMedia", { features: [{ name: "prefers-reduced-motion", value }] });
+    const origine = await lire(`matchMedia("(prefers-reduced-motion: reduce)").matches`);
+    await animations("reduce");
+    await ouvrirFiche("steam:1145360");
+    await attendre(4000);
+    verifier((await combien(".sheet video.art__clip")) === 0, `un extrait malgré les animations réduites : ${await etat()}`);
+    await animations("no-preference");
+    const debut = Date.now();
+    verifier(await jusqua(joue, 40000), `rien ne joue : ${JSON.stringify(await appeler("game_clip", { id: "steam:1145360" }))}, ${await etat()}`);
+    const detail = `${await joue()} après ${Date.now() - debut} ms, animations de ce Windows ${origine ? "réduites" : "normales"}`;
+    await photo("49-extrait");
+    await appeler("set_video_clips", { value: false });
+    verifier(await jusqua(async () => !(await joue()), 5000), "le réglage coupé n'arrête pas l'extrait");
+    await appeler("set_video_clips", { value: true });
+    await demander("Emulation.setEmulatedMedia", { features: [] });
+    await fermerFiche();
+    return detail;
+  });
+
+  await etape("copie de sauvegarde gardée, nommée, supprimée", async () => {
+    await ouvrirFiche("steam:367520", "saves");
+    const copier = (n) => jusqua(async () => (await appeler("game_saves", { id: "steam:367520" })).copies.length >= n, 20000);
+    await appeler("backup_saves", { id: "steam:367520" });
+    verifier(await copier(1), "aucune copie");
+    await fermerFiche();
+    await ouvrirFiche("steam:367520", "saves");
+    verifier(await jusqua(() => combien(".saves__tools .chip")), "la copie n'est pas montrée");
+    await souris(".saves__tools .chip");
+    verifier(await jusqua(() => combien(".saves__copy input")), "pas de champ pour le nom");
+    await demander("Input.insertText", { text: "Avant le boss" });
+    await touche("Enter", "Enter", 13);
+    verifier(await jusqua(async () => (await appeler("game_saves", { id: "steam:367520" })).copies[0]?.name === "Avant le boss"), "le nom n'est pas gardé");
+    await photo("49-copie-gardee");
+    const [copie] = (await appeler("game_saves", { id: "steam:367520" })).copies;
+    verifier(!(await appeler("delete_save_copy", { id: "steam:367520", backupId: copie.id })).some((c) => c.id === copie.id), "la copie reste");
+    await fermerFiche();
+    return JSON.stringify(copie);
+  });
+
+  await etape("filtres qui gardent et qui excluent", async () => {
+    await bibliotheque();
+    await souris(".fmenu__open");
+    verifier(await jusqua(() => combien(".fmenu .chip--duo")), "le menu ne s'ouvre pas");
+    const reste = () => texte(".fmenu__foot");
+    const lignes = [await reste()];
+    await souris(".fmenu .chip__not", { rang: 1 });
+    await attendre(500);
+    lignes.push(await reste());
+    await souris(".fmenu .chip__name", { rang: 6 });
+    await attendre(500);
+    lignes.push(await reste());
+    await photo("49-filtres");
+    await echap();
+    verifier(await jusqua(() => combien(".pills .pill")), "pas de rappel des filtres");
+    lignes.push(await texte(".pills"));
+    while (await combien(".pills .pill button")) {
+      await souris(".pills .pill button");
+      await attendre(300);
+    }
+    return lignes.join(" ; ");
+  });
+
+  await etape("prix du pays choisi", async () => {
+    const vu = [];
+    const depart = (await appeler("settings")).countryResolved;
+    for (const pays of ["BR", "JP", "FR"]) {
+      const s = await appeler("set_country", { country: pays });
+      await appeler("wishlist_search", { text: "Hades" }).then((l) => vu.push(`${s.countryResolved} ${l[0].title} ${l[0].price.final} ${l[0].price.currency}`));
+    }
+    await appeler("set_country", { country: "system" });
+    verifier(vu[0].endsWith("BRL") && vu[1].endsWith("JPY") && vu[2].endsWith("EUR"), vu.join(" ; "));
+    return `Windows : ${depart} ; ${vu.join(" ; ")}`;
+  });
+}
+
 if (OUTIL) {
   const outil = (...args) => execFileSync(OUTIL, args, { encoding: "utf8" }).trim();
   await etape("vrais boutons de côté de la souris", async () => {
@@ -406,6 +550,25 @@ if (PARTIE) {
     await photo("62-note");
     if (DONNEES && existsSync(DONNEES)) verifier(readFileSync(DONNEES, "utf8").includes(NOTE), "la note n'est pas enregistrée");
     return await texte(".sheet .strip__stats");
+  });
+
+  await etape("partie corrigée à la main", async () => {
+    await souris('.sheet [id$="sessions-tab"]');
+    verifier(await jusqua(() => combien(".sheet .sessions__fix")), "aucune partie à corriger");
+    const total = () => texte(".sheet .sessions__total strong");
+    const avant = await total();
+    await souris(".sheet .sessions__fix");
+    verifier(await jusqua(() => combien(".time-form__input")), "pas de champ de durée");
+    await ecrire(0, "2");
+    await ecrire(1, "0");
+    await touche("Enter", "Enter", 13);
+    verifier(await jusqua(async () => (await total()) !== avant), "le temps total ne suit pas");
+    await attendre(500);
+    await photo("63-partie-corrigee");
+    const apres = await total();
+    const [partie] = await appeler("game_history", { id: process.env.LUDEX_JEU });
+    verifier(partie.secs === 7200, `durée gardée : ${partie.secs} s`);
+    return `${avant} puis ${apres}`;
   });
 }
 

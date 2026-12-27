@@ -118,6 +118,17 @@ export default {
     lifespan: "클리어 시간",
     rating: "평점 높은순",
   },
+  sortReversed: { title: "가나다 역순" },
+  sortWay: {
+    recent: ["최근 순", "오래된 순"],
+    playtime: ["플레이 시간 긴 순", "플레이 시간 짧은 순"],
+    title: ["가나다순", "가나다 역순"],
+    size: ["용량 큰 순", "용량 작은 순"],
+    year: ["최신 출시 순", "오래된 출시 순"],
+    achievements: ["달성률 높은 순", "달성률 낮은 순"],
+    lifespan: ["짧은 게임 순", "긴 게임 순"],
+    rating: ["평점 높은 순", "평점 낮은 순"],
+  },
   sortMeta: {
     unknownYear: "연도 알 수 없음",
     achievements: (count: string) => `도전 과제 ${count}`,

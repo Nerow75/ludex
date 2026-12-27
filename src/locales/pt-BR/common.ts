@@ -120,6 +120,17 @@ export default {
     lifespan: "Tempo para zerar",
     rating: "Melhores notas",
   },
+  sortReversed: { title: "Z → A" },
+  sortWay: {
+    recent: ["Mais recentes primeiro", "Mais antigos primeiro"],
+    playtime: ["Mais jogados primeiro", "Menos jogados primeiro"],
+    title: ["De A a Z", "De Z a A"],
+    size: ["Maiores primeiro", "Menores primeiro"],
+    year: ["Mais novos primeiro", "Mais antigos primeiro"],
+    achievements: ["Mais avançados primeiro", "Menos avançados primeiro"],
+    lifespan: ["Mais curtos primeiro", "Mais longos primeiro"],
+    rating: ["Mais bem avaliados primeiro", "Menos bem avaliados primeiro"],
+  },
   sortMeta: {
     unknownYear: "Ano desconhecido",
     achievements: (count: string) => `${count} conquistas`,

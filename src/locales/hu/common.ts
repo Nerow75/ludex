@@ -118,6 +118,17 @@ export default {
     lifespan: "Végigjátszási idő",
     rating: "Legjobbra értékelt",
   },
+  sortReversed: { title: "Z → A" },
+  sortWay: {
+    recent: ["Legutóbbiak elöl", "Legrégebbiek elöl"],
+    playtime: ["Legtöbbet játszottak elöl", "Legkevesebbet játszottak elöl"],
+    title: ["A-tól Z-ig", "Z-től A-ig"],
+    size: ["Legnagyobbak elöl", "Legkisebbek elöl"],
+    year: ["Legújabbak elöl", "Legrégebbiek elöl"],
+    achievements: ["Legelőrehaladottabbak elöl", "Legkevésbé teljesítettek elöl"],
+    lifespan: ["Legrövidebbek elöl", "Leghosszabbak elöl"],
+    rating: ["Legjobbra értékeltek elöl", "Legrosszabbra értékeltek elöl"],
+  },
   sortMeta: {
     unknownYear: "Ismeretlen év",
     achievements: (count: string) => `${count} teljesítmény`,

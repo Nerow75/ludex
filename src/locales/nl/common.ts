@@ -118,6 +118,17 @@ export default {
     lifespan: "Uitspeeltijd",
     rating: "Hoogste cijfer",
   },
+  sortReversed: { title: "Z → A" },
+  sortWay: {
+    recent: ["Nieuwste eerst", "Oudste eerst"],
+    playtime: ["Meest gespeeld eerst", "Minst gespeeld eerst"],
+    title: ["A tot Z", "Z tot A"],
+    size: ["Grootste eerst", "Kleinste eerst"],
+    year: ["Nieuwste eerst", "Oudste eerst"],
+    achievements: ["Verst gevorderd eerst", "Minst gevorderd eerst"],
+    lifespan: ["Kortste eerst", "Langste eerst"],
+    rating: ["Best beoordeeld eerst", "Slechtst beoordeeld eerst"],
+  },
   sortMeta: {
     unknownYear: "Jaar onbekend",
     achievements: (count: string) => `${count} prestaties`,

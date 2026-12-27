@@ -120,6 +120,17 @@ export default {
     lifespan: "Délka hry",
     rating: "Nejlépe hodnocené",
   },
+  sortReversed: { title: "Z → A" },
+  sortWay: {
+    recent: ["Od nejnovějších", "Od nejstarších"],
+    playtime: ["Od nejhranějších", "Od nejméně hraných"],
+    title: ["Od A do Z", "Od Z do A"],
+    size: ["Od největších", "Od nejmenších"],
+    year: ["Od nejnovějších", "Od nejstarších"],
+    achievements: ["Od nejvíce splněných", "Od nejméně splněných"],
+    lifespan: ["Od nejkratších", "Od nejdelších"],
+    rating: ["Od nejlépe hodnocených", "Od nejhůře hodnocených"],
+  },
   sortMeta: {
     unknownYear: "Neznámý rok",
     achievements: (count: string) => `Achievementy: ${count}`,

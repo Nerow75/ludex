@@ -121,6 +121,17 @@ export default {
     lifespan: "Czas przejścia",
     rating: "Najwyżej oceniane",
   },
+  sortReversed: { title: "Z → A" },
+  sortWay: {
+    recent: ["Od najnowszych", "Od najdawniejszych"],
+    playtime: ["Od najczęściej granych", "Od najrzadziej granych"],
+    title: ["Od A do Z", "Od Z do A"],
+    size: ["Od największych", "Od najmniejszych"],
+    year: ["Od najnowszych", "Od najstarszych"],
+    achievements: ["Od najbardziej ukończonych", "Od najmniej ukończonych"],
+    lifespan: ["Od najkrótszych", "Od najdłuższych"],
+    rating: ["Od najwyżej ocenianych", "Od najniżej ocenianych"],
+  },
   sortMeta: {
     unknownYear: "Nieznany rok",
     achievements: (count: string) => `Osiągnięcia: ${count}`,
