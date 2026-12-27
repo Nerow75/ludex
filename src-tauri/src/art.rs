@@ -22,7 +22,7 @@ use std::time::{Duration, SystemTime, UNIX_EPOCH};
 const RETRY_AFTER: u64 = 30 * 24 * 3600;
 /// À augmenter quand les règles de correspondance ou le contenu du cache changent : tous les
 /// titres sont alors cherchés de nouveau.
-pub(crate) const MATCHING_VERSION: u32 = 4;
+pub(crate) const MATCHING_VERSION: u32 = 5;
 const SEARCH: &str = "https://store.steampowered.com/api/storesearch/";
 const CDN: &str = "https://cdn.cloudflare.steamstatic.com/steam/apps";
 const ITEMS: &str = "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/";
@@ -31,6 +31,8 @@ const STORE_SUGGEST: &str = "https://displaycatalog.mp.microsoft.com/v7.0/produc
 const STORE_PRODUCTS: &str = "https://displaycatalog.mp.microsoft.com/v7.0/products";
 /// Images du Microsoft Store : `<STORE_IMAGES>/<nom>`, taille demandée par `?w=` (proportions gardées).
 const STORE_IMAGES: &str = "https://store-images.s-microsoft.com/image";
+/// Produits du Microsoft Store dont la fiche est lue pour un même titre.
+const MAX_PRODUCTS: usize = 5;
 
 #[derive(Clone, Debug, Serialize, Deserialize)]
 struct Entry {
@@ -95,6 +97,16 @@ fn digits(s: &str) -> String {
     s.chars().filter(char::is_ascii_digit).collect()
 }
 
+/// Chiffres romains du titre, mot par mot (« Grand Theft Auto IV » → `iv`).
+fn numerals(title: &str) -> Vec<String> {
+    title
+        .to_lowercase()
+        .split(|c: char| !c.is_alphanumeric())
+        .filter(|w| !w.is_empty() && w.chars().all(|c| matches!(c, 'i' | 'v' | 'x')))
+        .map(String::from)
+        .collect()
+}
+
 fn distance(a: &str, b: &str) -> usize {
     let b: Vec<char> = b.chars().collect();
     let mut row: Vec<usize> = (0..=b.len()).collect();
@@ -113,18 +125,22 @@ fn distance(a: &str, b: &str) -> usize {
 /// Le nom trouvé sur Steam est-il bien ce jeu ?
 /// - égalité (aux symboles et à la casse près, mention d'édition retirée) ;
 /// - nom Steam qui finit par le titre (« EA SPORTS™ FIFA 21 » pour « FIFA 21 ») ;
-/// - faute de frappe (2 lettres au plus, titre long) si les nombres sont identiques : « Football
-///   Manager 2022 » ne doit jamais prendre l'image de 2023.
+/// - faute de frappe (2 lettres au plus, titre long) si les nombres sont identiques, chiffres romains
+///   compris : « Football Manager 2022 » ne doit jamais prendre l'image de 2023, ni « Assassin's
+///   Creed II » celle du III.
 pub fn same_game(title: &str, steam_name: &str) -> bool {
     let (t, s) = (compact(title), compact(steam_name));
     let s = without_edition(&s);
     if t.len() < 3 {
         return false;
     }
-    t == s || (t.len() >= 6 && s.ends_with(&t)) || (t.len() >= 10 && digits(&t) == digits(s) && distance(&t, s) <= 2)
+    let same_numbers = || digits(&t) == digits(s) && numerals(title) == numerals(steam_name);
+    t == s || (t.len() >= 6 && s.ends_with(&t)) || (t.len() >= 10 && same_numbers() && distance(&t, s) <= 2)
 }
 
-/// Jeux retirés de la vente sur Steam : la recherche ne les trouve plus, mais le CDN garde leurs images.
+/// Jeux que la recherche de Steam ne rend pas sous leur titre, mais dont le CDN a les images : retirés
+/// de la vente, remplacés par une version refaite, ou vendus sous un autre nom (« Grand Theft Auto IV:
+/// The Complete Edition », « Mass Effect (2007) »).
 const DELISTED: &[(&str, u32)] = &[
     ("EA SPORTS FC 24", 2195250),
     ("EA SPORTS FC 25", 2669320),
@@ -137,6 +153,18 @@ const DELISTED: &[(&str, u32)] = &[
     ("Football Manager 2021", 1263850),
     ("Assassin's Creed Unity", 289650),
     ("Crusader Kings III", 1158310),
+    ("Grand Theft Auto III", 12100),
+    ("Grand Theft Auto: Vice City", 12110),
+    ("Grand Theft Auto: San Andreas", 12120),
+    ("Grand Theft Auto IV", 12210),
+    ("Assassin's Creed II", 33230),
+    ("Battlefield: Bad Company 2", 24960),
+    ("Mass Effect", 17460),
+    ("Mass Effect 2", 24980),
+    ("Saints Row IV", 206420),
+    ("Sonic Generations", 71340),
+    ("Spec Ops: The Line", 50300),
+    ("The Witcher 2", 20920),
 ];
 
 fn delisted(title: &str) -> Option<u32> {
@@ -260,36 +288,45 @@ fn store_image(uri: &str) -> Option<String> {
     ok.then(|| name.to_string())
 }
 
-/// Premier jeu (ni extension ni monnaie) des suggestions dont le nom correspond au titre.
-fn parse_suggest(body: &serde_json::Value, title: &str) -> Option<String> {
-    body["Results"].as_array()?.iter().flat_map(|r| r["Products"].as_array().into_iter().flatten()).find_map(|p| {
-        let id = p["ProductId"].as_str().filter(|id| store_product_id(id))?;
-        (p["Type"] == "Game" && same_store_game(title, p["Title"].as_str()?)).then(|| id.to_string())
-    })
+/// Jeux (ni extension ni monnaie) des suggestions dont le nom correspond au titre, dans l'ordre reçu :
+/// la version Xbox 360 d'un jeu passe souvent avant sa version PC (Peggle).
+fn parse_suggest(body: &serde_json::Value, title: &str) -> Vec<String> {
+    let products = body["Results"].as_array().into_iter().flatten().flat_map(|r| r["Products"].as_array().into_iter().flatten());
+    products
+        .filter(|p| p["Type"] == "Game" && p["Title"].as_str().is_some_and(|name| same_store_game(title, name)))
+        .filter_map(|p| p["ProductId"].as_str().filter(|id| store_product_id(id)).map(String::from))
+        .take(MAX_PRODUCTS)
+        .collect()
 }
 
-/// Affiche (`Poster`, sinon `BrandedKeyArt`, toujours plus haute que large) et image de fond
-/// (`SuperHeroArt`, plus large que haute) d'un produit, s'il correspond toujours au titre.
-fn parse_product(body: &serde_json::Value, product: &str, title: &str) -> Option<StoreArt> {
-    let item = body["Products"].as_array()?.iter().find(|p| p["ProductId"] == product)?;
-    let props = &item["LocalizedProperties"][0];
-    if !same_store_game(title, props["ProductTitle"].as_str()?) {
-        return None;
-    }
-    let images = props["Images"].as_array()?;
-    let find = |purpose: &str, tall: bool| {
-        images.iter().find_map(|i| {
-            let (w, h) = (i["Width"].as_u64()?, i["Height"].as_u64()?);
-            let fits = i["ImagePurpose"] == purpose && w > 0 && h > 0 && (h > w) == tall;
-            if fits { store_image(i["Uri"].as_str()?) } else { None }
-        })
-    };
-    let art = StoreArt {
-        product: product.to_string(),
-        cover: find("Poster", true).or_else(|| find("BrandedKeyArt", true)),
-        hero: find("SuperHeroArt", false),
-    };
-    (art.cover.is_some() || art.hero.is_some()).then_some(art)
+/// Jeu Xbox ou Xbox 360 rejouable sur les consoles récentes, jamais sur PC : ses images sont des
+/// boîtes de console, avec le bandeau « XBOX 360 ».
+fn console_only(product: &serde_json::Value) -> bool {
+    product["Properties"]["PackageFamilyName"].as_str().is_some_and(|name| name.contains("BackwardCompatib"))
+}
+
+/// Affiche (`Poster`, plus haute que large) et image de fond (`SuperHeroArt`, plus large que haute) du
+/// premier de ces produits qui convient. Jamais `BrandedKeyArt` : cette image porte le bandeau de la
+/// console (« XBOX ONE » pour Red Dead Redemption 2).
+fn parse_products(body: &serde_json::Value, products: &[String], title: &str) -> Option<StoreArt> {
+    let items = body["Products"].as_array()?;
+    products.iter().find_map(|product| {
+        let item = items.iter().find(|p| p["ProductId"] == product.as_str())?;
+        let props = &item["LocalizedProperties"][0];
+        if console_only(item) || !same_store_game(title, props["ProductTitle"].as_str()?) {
+            return None;
+        }
+        let images = props["Images"].as_array()?;
+        let find = |purpose: &str, tall: bool| {
+            images.iter().find_map(|i| {
+                let (w, h) = (i["Width"].as_u64()?, i["Height"].as_u64()?);
+                let fits = i["ImagePurpose"] == purpose && w > 0 && h > 0 && (h > w) == tall;
+                if fits { store_image(i["Uri"].as_str()?) } else { None }
+            })
+        };
+        let art = StoreArt { product: product.clone(), cover: find("Poster", true), hero: find("SuperHeroArt", false) };
+        (art.cover.is_some() || art.hero.is_some()).then_some(art)
+    })
 }
 
 fn get_json(request: ureq::Request) -> Result<serde_json::Value, String> {
@@ -310,10 +347,13 @@ fn store_search(agent: &ureq::Agent, title: &str) -> Result<Option<StoreArt>, St
         .query("languages", "fr-fr")
         .query("query", title)
         .query("productFamilyNames", "Games");
-    let Some(product) = parse_suggest(&get_json(suggest)?, title) else { return Ok(None) };
+    let products = parse_suggest(&get_json(suggest)?, title);
+    if products.is_empty() {
+        return Ok(None);
+    }
     std::thread::sleep(Duration::from_millis(200));
-    let details = agent.get(STORE_PRODUCTS).query("bigIds", &product).query("market", "FR").query("languages", "fr-fr");
-    Ok(parse_product(&get_json(details)?, &product, title))
+    let details = agent.get(STORE_PRODUCTS).query("bigIds", &products.join(",")).query("market", "FR").query("languages", "fr-fr");
+    Ok(parse_products(&get_json(details)?, &products, title))
 }
 
 /// Images du Microsoft Store : affiche à 600 px de large (900 de haut pour une 2:3), fond à 1 920.
@@ -512,6 +552,8 @@ mod tests {
         assert!(!same_game("Minecraft", "Minecraft Dungeons"));
         assert!(!same_game("Football Manager 2022", "Football Manager 2023"));
         assert!(!same_game("Crusader King", "Crusader Kings III"));
+        assert!(!same_game("Assassin's Creed II", "Assassin's Creed® III Remastered"));
+        assert!(!same_game("STAR WARS Battlefront", "STAR WARS™ Battlefront™ II"));
         assert!(!same_game("Dofus 3", "DOFUS"));
         assert!(!same_game("GO", "Rocket League GO"));
         assert!(DELISTED.iter().any(|(n, _)| same_game("Aassassins Creed Unity", n)));
@@ -605,16 +647,17 @@ mod tests {
 
     #[test]
     fn reads_store_answers_strictly() {
-        assert_eq!(parse_suggest(&suggest_body(), "Roblox").as_deref(), Some("9PMF91N3LZ3M"));
-        assert_eq!(parse_suggest(&suggest_body(), "Roblox Studio"), None);
-        assert_eq!(parse_suggest(&serde_json::json!({}), "Roblox"), None);
+        let roblox = ["9PMF91N3LZ3M".to_string()];
+        assert_eq!(parse_suggest(&suggest_body(), "Roblox"), roblox);
+        assert!(parse_suggest(&suggest_body(), "Roblox Studio").is_empty());
+        assert!(parse_suggest(&serde_json::json!({}), "Roblox").is_empty());
 
-        let art = parse_product(&product_body(), "9PMF91N3LZ3M", "Roblox").unwrap();
+        let art = parse_products(&product_body(), &roblox, "Roblox").unwrap();
         assert_eq!(art.cover.as_deref(), Some("apps.3683.142949.poster"));
         assert_eq!(art.hero.as_deref(), Some("apps.3683.142949.hero"));
         // Un autre produit ou un autre nom : rien.
-        assert_eq!(parse_product(&product_body(), "9N7TFFRRZCC9", "Roblox"), None);
-        assert_eq!(parse_product(&product_body(), "9PMF91N3LZ3M", "Roblox Studio"), None);
+        assert_eq!(parse_products(&product_body(), &["9N7TFFRRZCC9".into()], "Roblox"), None);
+        assert_eq!(parse_products(&product_body(), &roblox, "Roblox Studio"), None);
 
         assert_eq!(store_image("//store-images.s-microsoft.com/image/apps.1.2-a.b").as_deref(), Some("apps.1.2-a.b"));
         assert_eq!(store_image("https://store-images.s-microsoft.com/image/apps.1").as_deref(), Some("apps.1"));
@@ -627,6 +670,39 @@ mod tests {
             "//store-images.s-microsoft.com.evil.com/image/a",
         ] {
             assert_eq!(store_image(bad), None, "{bad}");
+        }
+    }
+
+    /// Réponses du catalogue enregistrées (raccourcies) le 27 décembre 2026.
+    #[test]
+    fn never_takes_a_console_box() {
+        let product = |id: &str, package: &str, images: &[&str]| {
+            let images: Vec<_> = images
+                .iter()
+                .map(|purpose| serde_json::json!({ "ImagePurpose": purpose, "Width": 720, "Height": 1080, "Uri": format!("//store-images.s-microsoft.com/image/apps.{id}.{purpose}") }))
+                .collect();
+            serde_json::json!({ "ProductId": id, "Properties": { "PackageFamilyName": package }, "LocalizedProperties": [{ "ProductTitle": "Peggle", "Images": images }] })
+        };
+        let xbox360 = product("BSCCQL7DZ9KD", "Xbox360BackwardCompatibil.PrimaryPegglePeggle58410_ksqcvrsvwz2jp", &["Poster", "BrandedKeyArt"]);
+        let pc = product("9MVPD3Z5N4QL", "ElectronicArtsMobile.Rosebud-Peggle_q5ha1ztykcgvj", &["Poster"]);
+        let ids = ["BSCCQL7DZ9KD".to_string(), "9MVPD3Z5N4QL".to_string()];
+
+        let both = serde_json::json!({ "Products": [xbox360.clone(), pc] });
+        assert_eq!(parse_products(&both, &ids, "Peggle").unwrap().cover.as_deref(), Some("apps.9MVPD3Z5N4QL.Poster"));
+        assert_eq!(parse_products(&serde_json::json!({ "Products": [xbox360] }), &ids, "Peggle"), None);
+        // L'image à bandeau ne remplace pas une affiche absente.
+        let branded = product("9MVPD3Z5N4QL", "Studio.Peggle_abc", &["BrandedKeyArt"]);
+        assert_eq!(parse_products(&serde_json::json!({ "Products": [branded] }), &ids, "Peggle"), None);
+    }
+
+    #[test]
+    fn games_steam_sells_under_another_name() {
+        assert_eq!(delisted("Grand Theft Auto IV"), Some(12210));
+        assert_eq!(delisted("Grand Theft Auto III"), Some(12100));
+        assert_eq!(delisted("Grand Theft Auto: San Andreas"), Some(12120));
+        assert_eq!(delisted("Mass Effect™ 2"), Some(24980));
+        for other in ["Grand Theft Auto", "Grand Theft Auto V", "Grand Theft Auto VI", "Mass Effect 3", "Assassin's Creed", "Assassin's Creed III", "Saints Row", "The Witcher 3"] {
+            assert_eq!(delisted(other), None, "{other}");
         }
     }
 
