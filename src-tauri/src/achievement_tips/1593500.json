@@ -1,0 +1,107 @@
+{
+  "appid": 1593500,
+  "game": "God of War",
+  "checked": "2026-12-27",
+  "hidden": {
+    "ACHIEVEMENT_1": {"fr": "L'aventure commence", "en": "The Journey Begins"},
+    "ACHIEVEMENT_2": {"fr": "Nouvelle amie", "en": "A New Friend"},
+    "ACHIEVEMENT_3": {"fr": "Retour au bercail", "en": "Feels Like Home"},
+    "ACHIEVEMENT_4": {"fr": "Tueur de dragon", "en": "Dragon Slayer"},
+    "ACHIEVEMENT_5": {"fr": "Fâcheuses conséquences", "en": "Troubling Consequences"},
+    "ACHIEVEMENT_6": {"fr": "Retrouvailles", "en": "Hello, Old Friend"},
+    "ACHIEVEMENT_7": {"fr": "Promesse tenue", "en": "Promise Fulfilled"},
+    "ACHIEVEMENT_8": {"fr": "Deuxième round", "en": "Round 2"},
+    "ACHIEVEMENT_9": {"fr": "Fantômes du passé", "en": "Past Haunts"},
+    "ACHIEVEMENT_10": {"fr": "L'appel du crépuscule", "en": "Twilight Beckons"},
+    "ACHIEVEMENT_11": {"fr": "Dernière volonté", "en": "Last Wish"},
+    "ACHIEVEMENT_12": {"fr": "Sous la surface", "en": "Beneath the Surface"},
+    "ACHIEVEMENT_13": {"fr": "La mort est passée par là", "en": "Death Happened Here"},
+    "ACHIEVEMENT_28": {"fr": "Pourquoi lutter ?", "en": "Why Fight It?"}
+  },
+  "tips": [
+    {
+      "achievement": "ACHIEVEMENT_12",
+      "tip": {"fr": "Accoste sur chaque île et chaque plage du lac qui porte un nom. Il vient souvent tout seul en cherchant le reste.", "en": "Dock at every named island and beach of the lake. It often comes by itself while you look for the rest."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-how-to-explore-all-the-lake-of-nine-has-to-offer"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/285053/article/god-of-war-2018-100-achievement-trophy-guide-how-to-do-everything/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_14",
+      "tip": {"fr": "Il faut quatre codes pour chaque langue, donc huit en tout. Ils sont dans des coffres cachés.", "en": "Each language takes four ciphers, so eight in all. They are inside hidden chests."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-how-to-learn-the-language-of-muspelheim-and-complete-all-trials-of-muspelheim"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/147737/article/god-of-war-2018-language-cipher-chests-locations-trilingual-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_22",
+      "tip": {"fr": "Il y en a trois. Pour chacun, détruis les trois sanctuaires qui l'entourent. Tu peux encore le faire après la fin.", "en": "There are three. For each one, destroy the three shrines around it. You can still do it after the ending."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-how-to-find-and-free-all-dragons"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/147762/article/god-of-war-2018-how-to-free-all-3-dragons-dangerous-skies-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_23",
+      "tip": {"fr": "Repasse à leur boutique après chaque grande étape de l'histoire : un repère bleu indique une nouvelle demande.", "en": "Go back to their shop after each big story step: a blue marker shows a new request."},
+      "spoiler": {"fr": "La dernière demande de Sindri se fait dans le labyrinthe de Niflheim.", "en": "Sindri's last request takes place in the Niflheim maze."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-how-to-learn-the-language-of-niflheim-and-retrieve-all-treasure-from-the-workshoprs-center-chamber"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/285053/article/god-of-war-2018-100-achievement-trophy-guide-how-to-do-everything/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_27",
+      "tip": {"fr": "L'arme progresse avec l'histoire, sauf le dernier niveau : il demande un objet rare d'un royaume facultatif.", "en": "The weapon grows with the story, except the last level: it needs a rare item from an optional realm."},
+      "spoiler": {"fr": "Ouvre les coffres du centre de l'atelier, à Niflheim, puis échange l'objet chez Brok ou Sindri.", "en": "Open the chests at the centre of the Niflheim workshop, then trade the item with Brok or Sindri."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-how-to-fully-upgrade-the-leviathan-axe"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/285053/article/god-of-war-2018-100-achievement-trophy-guide-how-to-do-everything/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_29",
+      "tip": {"fr": "Bats les Voyageurs, ces grands chevaliers en armure : ils laissent les matériaux des trois pièces à fabriquer.", "en": "Beat Travelers, the big armoured knights: they drop the materials for the three pieces you need to craft."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-how-to-get-the-traveler-armor-set"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/285053/article/god-of-war-2018-100-achievement-trophy-guide-how-to-do-everything/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_30",
+      "tip": {"fr": "Bats les Anciens, ces géants de pierre : ils laissent les matériaux. Trois cœurs suffisent pour les trois pièces.", "en": "Beat Ancients, the stone giants: they drop the materials. Three hearts are enough for the three pieces."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-how-to-get-the-ancient-armor-set"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/285053/article/god-of-war-2018-100-achievement-trophy-guide-how-to-do-everything/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_31",
+      "tip": {"fr": "Parle à chaque esprit que tu croises autour du lac. Certains lieux ne s'ouvrent que quand l'eau baisse : reviens-y.", "en": "Talk to every spirit you meet around the lake. Some places only open once the water drops: come back later."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-how-to-assist-all-wayward-spirits"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/149034/article/god-of-war-2018-how-to-complete-every-favor-unfinished-business-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_34",
+      "tip": {"fr": "Garde ces combats pour la fin : avec une bonne armure, ils deviennent bien plus simples.", "en": "Save these fights for the end: with good armour they get much easier."},
+      "spoiler": {"fr": "Bats la Valkyrie du royaume pour ouvrir le niveau le plus dur. Trois victoires donnent les clés de l'épreuve finale.", "en": "Beat the realm's Valkyrie to open the hardest tier. Three wins give the keys to the final trial."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-how-to-learn-the-language-of-muspelheim-and-complete-all-trials-of-muspelheim"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/285053/article/god-of-war-2018-100-achievement-trophy-guide-how-to-do-everything/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_35",
+      "tip": {"fr": "Ramasse les échos en parcourant le labyrinthe, puis ressors avant que la brume te tue : sinon tu perds tout.", "en": "Collect echoes by running the maze, then get out before the mist kills you: otherwise you lose them all."},
+      "spoiler": {"fr": "Ouvre d'abord les coffres les moins chers et fabrique l'armure du lieu : elle résiste à la brume.", "en": "Open the cheapest chests first and craft the local armour: it resists the mist."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-how-to-learn-the-language-of-niflheim-and-retrieve-all-treasure-from-the-workshoprs-center-chamber"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/147736/article/god-of-war-2018-how-to-fully-upgrade-the-leviathan-axe-level-6-upgrade-guide/"}
+      ]
+    }
+  ]
+}

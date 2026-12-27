@@ -14,8 +14,13 @@ const FILES: &[(u32, &str)] = &[
     (413_150, include_str!("achievement_tips/413150.json")),
     (1_086_940, include_str!("achievement_tips/1086940.json")),
     (1_091_500, include_str!("achievement_tips/1091500.json")),
+    (1_092_790, include_str!("achievement_tips/1092790.json")),
     (1_145_360, include_str!("achievement_tips/1145360.json")),
     (1_245_620, include_str!("achievement_tips/1245620.json")),
+    (1_332_010, include_str!("achievement_tips/1332010.json")),
+    (1_593_500, include_str!("achievement_tips/1593500.json")),
+    (2_322_010, include_str!("achievement_tips/2322010.json")),
+    (3_764_200, include_str!("achievement_tips/3764200.json")),
 ];
 const MAX_REVEALED: usize = 1000;
 
