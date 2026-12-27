@@ -37,6 +37,7 @@ import {
   setLaunchAtStartup,
   setAskResume,
   setLaunchScreen,
+  setVideoClips,
   setMotion,
   setTextSize,
   setNotification,
@@ -582,6 +583,12 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, tips, onTips, o
               detail={tx.look.launchScreenHelp}
               checked={info.launchScreen}
               onChange={(v) => toggle({ launchScreen: v }, () => setLaunchScreen(v))}
+            />
+            <Switch
+              label={tx.look.videoClips}
+              detail={tx.look.videoClipsHelp}
+              checked={info.videoClips}
+              onChange={(v) => toggle({ videoClips: v }, () => setVideoClips(v))}
             />
             <div className="set__row set__row--stack">
               <span className="set__text">

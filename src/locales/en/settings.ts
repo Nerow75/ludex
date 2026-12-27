@@ -33,6 +33,8 @@ export default {
     improveTranslation: "Improve this translation",
     launchScreen: "Launch screen",
     launchScreenHelp: "When you click Play, the game's artwork fills the window until it opens. Any key closes it.",
+    videoClips: "Video clips",
+    videoClipsHelp: "When you stop on a game, a few seconds of silent gameplay from Steam replace its background image. About 2 MB per game, kept on this PC.",
     accentFromTheme: (name: string) => `The "${name}" theme has its own accent.`,
     couchBackdrop: "Couch mode background",
     couchBackdropHelp: "Behind the covers, on the TV. Off when animations are reduced or when Ludex is hidden.",
@@ -479,7 +481,7 @@ export default {
       giveaways: { name: "GamerPower (games given away outside Steam and Epic)", sent: "Nothing: reads the public list of games given away." },
       ggDeals: { name: "GG.deals (optional, with your key)", sent: "Your key (encrypted on this PC) and the Steam numbers of your wishlist games, once a day, and of the games you search for in the stores." },
       hub: { name: "Ludex online space (optional, ludex.a-nerow.fr)", sent: "Without a profile: only the title of a game whose guides or reviews you ask for. With a profile: nickname, the figures you share, friend requests, guides, published reviews and the title of games whose page you open." },
-      images: { name: "Steam, Microsoft Store and Epic images", sent: "The address of each image shown, nothing else." },
+      images: { name: "Steam images and video clips, Microsoft Store and Epic images", sent: "The address of each image or clip shown, nothing else." },
       accounts: {
         name: "GOG and Epic Games accounts, Steam Web API key (optional, off by default)",
         sent: "Only with an account connected or a key saved: the store's tokens or the Steam key (encrypted on this PC), the Steam account ID and game numbers, to list games not installed; GOG account: GOG achievements; Steam key: a game's top rated achievement guides.",

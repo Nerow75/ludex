@@ -667,6 +667,8 @@ export interface Requirements {
   pc: PcSpecs;
 }
 /** Configuration requise d'un jeu (appid Steam), comparée à ce PC ; `null` si rien de connu. */
+/** Adresse de l'extrait vidéo d'un jeu, téléchargé si besoin. `null` : l'image fixe reste. */
+export const gameClip = (id: string) => invoke<string | null>("game_clip", { id });
 export const gameRequirements = (id: string) => invoke<Requirements | null>("game_requirements", { id });
 /** Mod Steam Workshop installé. */
 export interface WorkshopMod {
@@ -1299,6 +1301,8 @@ export interface SettingsInfo {
   autoSaves: boolean;
   /** Écran de lancement « cinéma » au clic sur Jouer (vrai par défaut). */
   launchScreen: boolean;
+  /** Extrait vidéo derrière le jeu sur lequel on s'arrête. */
+  videoClips: boolean;
   askResume: boolean;
   disabledSources: Platform[];
   /** Jeux masqués par l'utilisateur (outils masqués d'office non compris). */
@@ -1376,6 +1380,7 @@ export const setLaunchAtStartup = (value: boolean) => invoke<SettingsInfo>("set_
 export const setKeepInTray = (value: boolean) => invoke<SettingsInfo>("set_keep_in_tray", { value });
 export const setDiscordPresence = (value: boolean) => invoke<SettingsInfo>("set_discord_presence", { value });
 export const setDiscordHideName = (value: boolean) => invoke<SettingsInfo>("set_discord_hide_name", { value });
+export const setVideoClips = (value: boolean) => invoke<SettingsInfo>("set_video_clips", { value });
 export const setAskResume = (value: boolean) => invoke<SettingsInfo>("set_ask_resume", { value });
 export const setLaunchScreen = (value: boolean) => invoke<SettingsInfo>("set_launch_screen", { value });
 /** Active ou désactive un launcher, puis rescanne : bibliothèque relue. */

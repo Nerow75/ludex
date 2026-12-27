@@ -55,6 +55,7 @@ Every request goes straight from your PC to the service, over HTTPS, without coo
 | `store.steampowered.com/api/appdetails` | When a game's Overview tab opens (system requirements, kept 30 days) | The game's Steam number (appid), language |
 | `api.steampowered.com/IStoreBrowseService/GetItems` | Wishlist prices: once a day, and shortly after a known sale ends; never if you turn off "Track the prices of my wishlist" | Steam numbers of the wishlist games, language, country for prices |
 | `api.steampowered.com/IStoreQueryService/Query` | "Discover" page, only after you agree on the page or in Settings: when it opens, once a day at most, six questions at most. When off, the saved ideas are erased from your PC | The numbers of the Steam genres of the games you like (for example "Roguelite", shown before you agree), language, country for prices. Never your games, your playtime or your account |
+| `api.steampowered.com/IStoreBrowseService/GetItems` | When you stop on a game whose video clip isn't on this PC yet; never if you turn off "Video clips" | Steam number of the game, language `english`, country `FR` |
 | `api.steampowered.com/IStoreBrowseService/GetItems` | After a scan (game details, image paths), kept 30 days; in a game's "Images" window, for the games found | Steam numbers of the games, language, country `FR` |
 | `api.steampowered.com/IStoreService/GetTagList` | At most every 30 days | Language |
 | `api.steampowered.com/ISteamNews/GetNewsForApp` | When a game page opens (if its news is over 6 h old), and once a day for "Playing" games | The game's Steam number |
@@ -173,6 +174,7 @@ These addresses are built by Ludex from a Steam number or an image name; Ludex d
 | Host | Content | Sent |
 | --- | --- | --- |
 | `cdn.cloudflare.steamstatic.com`, `shared.akamai.steamstatic.com` | Covers, background art, logos, achievement icons, wishlist images | The image address (with the game's Steam number in it) |
+| `video.akamai.steamstatic.com` | Silent video clip of the game you stop on, downloaded once; never if you turn off "Video clips" | The clip address (with the game's Steam number in it) |
 | `store-images.s-microsoft.com` | Covers and background art found in the Microsoft Store | The image address |
 | `clan.akamai.steamstatic.com`, `clan.fastly.steamstatic.com` | Steam news images | The image address |
 | `images.steamusercontent.com` | Workshop mod thumbnails | The thumbnail address |

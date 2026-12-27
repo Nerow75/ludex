@@ -879,7 +879,7 @@ export function GameStrip({
   return (
     <section className="strip" aria-label={t.fiche.ariaLabel(game.title)}>
       <header className="strip__hero" data-nav-zone="hero">
-        <Art game={game} className="strip__art" />
+        <Art game={game} className="strip__art" clip />
         <div className="strip__head">
           <div className="strip__eyebrow">
             <span className="eyebrow"><LauncherIcon platform={game.platform} />{PLATFORM_LABEL[game.platform]}{game.emulation ? ` · ${game.emulation.systemName}` : ""}{game.isTool ? ` · ${t.fiche.application}` : ""}</span>

@@ -221,6 +221,7 @@ import { digitOf, textStep } from "./lib/shortcuts";
 import { noteTextSize, textSize } from "./lib/theme";
 import CouchMode from "./components/CouchMode";
 import { LaunchScreen } from "./components/LaunchScreen";
+import { clipStage } from "./lib/clips";
 import { outsideLaunchScreen } from "./lib/launch";
 import { asksResume } from "./lib/resume";
 import { ResumeAsk } from "./components/ResumeAsk";
@@ -396,6 +397,7 @@ export default function App() {
     };
   }, [cards]);
   const cardPlaying = useMemo(() => playingCards(cards, playing), [cards, playing]);
+  useEffect(() => clipStage.hold(playing.size > 0), [playing]);
   // Sections fixes, puis une par collection (après : les raccourcis Ctrl+1… des fixes ne bougent pas).
   const sections = useMemo<Section[]>(() => arrangeSections(collectionSections(collections, games)), [collections, games]);
   // Rendu appelé plus bas, une fois l'état (mise à jour, écran d'accueil) déclaré.

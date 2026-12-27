@@ -244,6 +244,7 @@ export default {
       accent: "colors tint",
       language: "translation english french",
       launchScreen: "start game picture",
+      videoClips: "video trailer gameplay animated background",
       couchBackdrop: "tv background",
       textSize: "font zoom bigger readable",
       motion: "animation transitions effects",

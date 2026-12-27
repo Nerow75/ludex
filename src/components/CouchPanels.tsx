@@ -16,6 +16,7 @@ import {
   setCouchFullscreen,
   setCustomTheme,
   setLaunchScreen,
+  setVideoClips,
   setTheme,
   settings,
   STATUS_LABEL,
@@ -170,6 +171,12 @@ export function CouchSettings({ base, onOpen }: { base: PanelBase; onOpen: (kind
           label: look.launchScreen,
           value: onOff(info.launchScreen),
           onPress: () => change({ launchScreen: !info.launchScreen }, () => setLaunchScreen(!info.launchScreen)),
+        },
+        {
+          id: "videoClips",
+          label: look.videoClips,
+          value: onOff(info.videoClips),
+          onPress: () => change({ videoClips: !info.videoClips }, () => setVideoClips(!info.videoClips)),
         },
         {
           id: "autoSaves",

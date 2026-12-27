@@ -22,6 +22,7 @@ function settingsPlaces(): Place[] {
     spot("accent", "look", s.look.accent),
     spot("language", "look", s.look.language),
     spot("launchScreen", "look", s.look.launchScreen),
+    spot("videoClips", "look", s.look.videoClips),
     spot("couchBackdrop", "look", s.look.couchBackdrop),
     spot("textSize", "accessibility", s.accessibility.textSize),
     spot("motion", "accessibility", s.accessibility.motion),

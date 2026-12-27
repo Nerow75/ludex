@@ -1,3 +1,4 @@
+import { useState } from "react";
 import type { Game } from "../lib/api";
 import { relativeTime } from "../lib/format";
 import { t } from "../lib/i18n";
@@ -18,7 +19,10 @@ interface Props {
 
 /** Les derniers jeux joués, en tuiles larges : le premier est mis en avant. */
 export function ResumeRow({ games, playing, onSelect, onPlay, onMenu, nav = false }: Props) {
+  /** Tuile sous la souris, ou qui a le focus : elle seule joue son extrait. */
+  const [over, setOver] = useState<string | null>(null);
   if (games.length === 0) return null;
+  const left = (id: string) => setOver((now) => (now === id ? null : now));
   return (
     <section className="resume" aria-labelledby="resume-title">
       <h2 id="resume-title">{t.common.resume}</h2>
@@ -26,7 +30,15 @@ export function ResumeRow({ games, playing, onSelect, onPlay, onMenu, nav = fals
         {games.map((g, i) => {
           const live = playing.has(g.id);
           return (
-            <div key={g.id} className={`tile ${i === 0 ? "tile--first" : ""}`} data-game={g.id}>
+            <div
+              key={g.id}
+              className={`tile ${i === 0 ? "tile--first" : ""}`}
+              data-game={g.id}
+              onPointerEnter={() => setOver(g.id)}
+              onPointerLeave={() => left(g.id)}
+              onFocus={() => setOver(g.id)}
+              onBlur={() => left(g.id)}
+            >
               <button
                 type="button"
                 className="tile__hit"
@@ -35,7 +47,7 @@ export function ResumeRow({ games, playing, onSelect, onPlay, onMenu, nav = fals
                 onDoubleClick={() => onPlay(g)}
                 aria-label={`${g.title}, ${live ? t.common.a11y.inGame : relativeTime(g.lastPlayed)}`}
               >
-                <Art game={g} />
+                <Art game={g} clip={over === g.id} />
                 <Logo game={g} />
                 <small>{live ? <span className="live">{t.common.inGame}</span> : relativeTime(g.lastPlayed)}</small>
               </button>

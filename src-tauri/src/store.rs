@@ -208,6 +208,8 @@ pub struct Settings {
     /// partie). Actif par défaut ; coupé, un simple toast comme avant. Préférence de l'utilisateur :
     /// suit l'export.
     pub launch_screen: bool,
+    /// Extrait vidéo joué derrière le jeu sur lequel on s'arrête (`clips.rs`). Actif par défaut.
+    pub video_clips: bool,
     pub ask_resume: bool,
     /// Écran de premier lancement déjà vu. `None` : fichier d'avant ce réglage, tranché au
     /// démarrage par `welcome.rs` (un habitué ne le voit pas).
@@ -355,6 +357,7 @@ impl Default for Settings {
             quick_shortcut: crate::quick::DEFAULT_SHORTCUT.to_string(),
             couch_fullscreen: false,
             launch_screen: true,
+            video_clips: true,
             ask_resume: true,
             welcome_shown: None,
             scan_allowed: None,
@@ -1198,7 +1201,7 @@ mod tests {
         let old: UserData = serde_json::from_str(r#"{"favorites":["steam:730"]}"#).unwrap();
         assert_eq!(old.settings, Settings::default());
         let partial: UserData = serde_json::from_str(r#"{"settings":{"launchAtStartup":true}}"#).unwrap();
-        assert!(partial.settings.keep_in_tray && partial.settings.launch_at_startup && partial.settings.launch_screen);
+        assert!(partial.settings.keep_in_tray && partial.settings.launch_at_startup && partial.settings.launch_screen && partial.settings.video_clips);
         assert_eq!(partial.settings.quick_shortcut, "Alt+Space");
         // Raccourci désactivé par l'utilisateur : la chaîne vide est gardée telle quelle.
         let off: UserData = serde_json::from_str(r#"{"settings":{"quickShortcut":""}}"#).unwrap();

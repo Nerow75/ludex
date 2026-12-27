@@ -2,14 +2,23 @@ import { useEffect, useState } from "react";
 import type { Game } from "../lib/api";
 import { knownLogoTone, readLogoTone, titleColor } from "../lib/color";
 import { cleanTitle } from "../lib/format";
+import { GameClip } from "./GameClip";
+
+interface ArtProps {
+  game: Game;
+  className?: string;
+  /** Extrait vidéo par-dessus l'image quand vrai. Absent : jamais d'extrait à cet endroit. */
+  clip?: boolean;
+}
 
 /** Visuel large du jeu (library_hero), sinon dégradé teinté par le titre. */
-export function Art({ game, className = "" }: { game: Game; className?: string }) {
+export function Art({ game, className = "", clip }: ArtProps) {
   const [failed, setFailed] = useState<string | null>(null);
   const show = game.heroUrl && failed !== game.heroUrl;
   return (
     <div className={`art ${className}`} style={{ ["--art-tint" as string]: titleColor(game.title) }} aria-hidden>
       {show && <img key={game.id} src={game.heroUrl!} alt="" draggable={false} onError={() => setFailed(game.heroUrl)} />}
+      {clip !== undefined && !game.isTool && <GameClip key={`clip-${game.id}`} gameId={game.id} active={clip} />}
     </div>
   );
 }

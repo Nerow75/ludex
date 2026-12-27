@@ -33,6 +33,8 @@ export default {
     improveTranslation: "Corriger la traduction",
     launchScreen: "Écran de lancement",
     launchScreenHelp: "Au clic sur Jouer, l'image du jeu occupe la fenêtre jusqu'à son ouverture. N'importe quelle touche le ferme.",
+    videoClips: "Extraits vidéo",
+    videoClipsHelp: "Quand tu t'arrêtes sur un jeu, quelques secondes de jeu sans son, venues de Steam, remplacent son image de fond. Environ 2 Mo par jeu, gardés sur ce PC.",
     accentFromTheme: (name: string) => `Le thème « ${name} » a son propre accent.`,
     couchBackdrop: "Fond du mode canapé",
     couchBackdropHelp: "Derrière les jaquettes, sur la TV. Coupé quand les animations sont réduites ou quand Ludex est caché.",
@@ -481,7 +483,7 @@ export default {
       giveaways: { name: "GamerPower (jeux offerts hors Steam et Epic)", sent: "Rien : lecture de la liste publique des jeux offerts." },
       ggDeals: { name: "GG.deals (facultatif, avec ta clé)", sent: "Ta clé (chiffrée sur ce PC) et les numéros Steam des jeux de ta liste de souhaits, une fois par jour, et des jeux que tu cherches dans les boutiques." },
       hub: { name: "Espace en ligne de Ludex (facultatif, ludex.a-nerow.fr)", sent: "Sans profil : seulement le titre du jeu dont tu demandes les guides ou les avis. Avec un profil : pseudo, chiffres que tu partages, demandes d'amis, guides, avis publiés et titre des jeux dont tu ouvres la fiche." },
-      images: { name: "Images de Steam, du Microsoft Store et d'Epic", sent: "Adresse de chaque image affichée, rien d'autre." },
+      images: { name: "Images et extraits vidéo de Steam, images du Microsoft Store et d'Epic", sent: "Adresse de chaque image ou extrait affiché, rien d'autre." },
       accounts: {
         name: "Comptes GOG et Epic Games, clé Web API Steam (facultatifs, coupés par défaut)",
         sent: "Seulement compte connecté ou clé enregistrée : jetons de la boutique ou clé Steam (chiffrés sur ce PC), identifiant Steam du compte et numéros des jeux, pour lister les jeux pas installés ; compte GOG : succès des jeux GOG ; clé Steam : guides des succès les mieux notés d'un jeu.",
