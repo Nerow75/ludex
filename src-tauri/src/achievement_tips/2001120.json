@@ -1,0 +1,202 @@
+{
+  "appid": 2001120,
+  "game": "Split Fiction",
+  "checked": "2026-12-27",
+  "hidden": {
+    "WhipEars": {"fr": "La meilleure amie de Rose", "en": "Rose's Best Friend"},
+    "FindCakeRoom": {"fr": "Le gâteau n'est pas un mensonge", "en": "The Cake is Not a Lie"},
+    "ShootCardboardBox": {"fr": "Snaaaake !", "en": "Snaaaaaaaaake"}
+  },
+  "tips": [
+    {
+      "achievement": "CompleteGame",
+      "tip": {"fr": "Vient en finissant l'histoire : rien à préparer.", "en": "Comes when you finish the story: nothing to prepare."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-trophies-achievements-split-fiction/"},
+        {"name": "Lawod", "url": "https://www.lawod.com/split-fiction-trophy-guide-roadmap-to-platinum/"}
+      ]
+    },
+    {
+      "achievement": "CompleteSideStories",
+      "tip": {"fr": "Il y en a douze. Onze sont sur ta route, une seule est bien cachée.", "en": "There are twelve. Eleven are on your path, only one is well hidden."},
+      "spoiler": {"fr": "La cachée est dans « Vie citadine » : Zoé doit lancer Mio, enfermée dans une cabine de toilettes, sur la plateforme derrière vous.", "en": "The hidden one is in Big City Life: Zoe must throw Mio, sitting in a portable toilet, onto the platform behind you."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-trophies-achievements-split-fiction/"},
+        {"name": "Lawod", "url": "https://www.lawod.com/split-fiction-trophy-guide-roadmap-to-platinum/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/emplacement-histoires-annexes-soluce-split-fiction-709016/"}
+      ]
+    },
+    {
+      "achievement": "AllCauldronForms",
+      "tip": {"fr": "Une histoire annexe a un chaudron et une recette affichée : prépare chaque potion une fois.", "en": "One side story has a cauldron and a recipe on display: make each potion once."},
+      "spoiler": {"fr": "C'est au Marché lunaire, à la boutique sur la droite de la place.", "en": "It is in the Moon Market, at the shop on the right of the square."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-trophies-achievements-split-fiction/"},
+        {"name": "Lawod", "url": "https://www.lawod.com/split-fiction-trophy-guide-roadmap-to-platinum/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/comment-obtenir-le-trophee-decoctions-split-fiction-709949/"}
+      ]
+    },
+    {
+      "achievement": "PlayerChair",
+      "tip": {"fr": "Dans une histoire annexe, une baguette magique change ta partenaire en objet. Recommence jusqu'à la bonne forme.", "en": "In a side story, a magic wand turns your partner into an object. Repeat until you get the right shape."},
+      "spoiler": {"fr": "Au Marché lunaire, prends la baguette devant la librairie. Quand l'autre devient une chaise, assieds-toi dessus.", "en": "In the Moon Market, take the wand outside the bookstore. When the other player becomes a chair, sit on them."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-trophies-achievements-split-fiction/"},
+        {"name": "Lawod", "url": "https://www.lawod.com/split-fiction-trophy-guide-roadmap-to-platinum/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-une-chaise-a-soi-split-fiction-710487/"}
+      ]
+    },
+    {
+      "achievement": "CaptchaCompleted",
+      "tip": {"fr": "Une épreuve de vitesse sur un téléphone, faite pour rater. Pour les images à trier, appuie tout de suite sur « Ignorer ».", "en": "A speed test on a phone, built to make you fail. For the picture tests, press \"Skip\" right away."},
+      "spoiler": {"fr": "À la fin de la poursuite à moto. Pour les conditions d'utilisation, ouvre le lien et fais défiler toutes les pages, sinon la case reste bloquée. Raccroche si on t'appelle.", "en": "At the end of the bike chase. For the terms and conditions, open the link and go through every page, or the box stays locked. Hang up if someone calls."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-trophies-achievements-split-fiction/"},
+        {"name": "Lawod", "url": "https://www.lawod.com/split-fiction-trophy-guide-roadmap-to-platinum/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-captcha-vous-netes-pas-un-robot-split-fiction-709551/"}
+      ]
+    },
+    {
+      "achievement": "FindAllBenches",
+      "tip": {"fr": "Les bancs se trouvent un peu partout dans l'aventure. Asseyez-vous dessus toutes les deux.", "en": "The benches are spread through the whole adventure. Both of you must sit on them."},
+      "spoiler": {"fr": "Un dans chacun de ces chapitres : Vie citadine, Le temple de glace, Banditisme aérien, Le temple de l'eau, Dépôt de déchets et La mosaïque des souvenirs.", "en": "One in each of these chapters: Big City Life, Halls of Ice, Soaring Desperados, Water Temple, Waste Depot and Mosaic of Memories."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-trophies-achievements-split-fiction/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/emplacement-bancs-split-fiction-709642/"}
+      ]
+    },
+    {
+      "achievement": "ThrowStones",
+      "tip": {"fr": "Trois objets à lancer au loin, sous une certaine forme.", "en": "Three things to throw far away, in a certain form."},
+      "spoiler": {"fr": "Au début du Temple de glace, près du bonhomme de neige : Mio, changée en singe, lance les trois boules de neige.", "en": "At the start of Halls of Ice, near the snowman: Mio, in ape form, throws all three snowballs."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-trophies-achievements-split-fiction/"},
+        {"name": "Lawod", "url": "https://www.lawod.com/split-fiction-trophy-guide-roadmap-to-platinum/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-trophee-coup-de-boule-split-fiction-710505/"}
+      ]
+    },
+    {
+      "achievement": "GameshowNoExplosion",
+      "tip": {"fr": "Si la bombe explose, il faut reprendre toute l'histoire annexe. Lancez-la avant la fin du minuteur et parlez-vous à chaque passe.", "en": "If the bomb goes off, you must restart the whole side story. Throw it before the timer ends and call out every pass."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-trophies-achievements-split-fiction/"},
+        {"name": "Lawod", "url": "https://www.lawod.com/split-fiction-trophy-guide-roadmap-to-platinum/"}
+      ]
+    },
+    {
+      "achievement": "TazerBotKill",
+      "tip": {"fr": "Une machine que tu pilotes a un bout électrique : essaie-le sur ta partenaire.", "en": "A machine you drive has an electric tip: try it on your partner."},
+      "spoiler": {"fr": "Dans « Blocs cellulaires », Mio pilote un robot à longue tige. Touche Zoé avec le bout jusqu'à ce qu'elle tombe.", "en": "In Cell Blocks, Mio drives a robot with a long rod. Touch Zoe with the tip until she goes down."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-trophies-achievements-split-fiction/"},
+        {"name": "Lawod", "url": "https://www.lawod.com/split-fiction-trophy-guide-roadmap-to-platinum/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-trophee-cest-renversant-split-fiction-710512/"}
+      ]
+    },
+    {
+      "achievement": "LockedInCell",
+      "tip": {"fr": "L'une entre, l'autre ferme.", "en": "One goes in, the other closes the door."},
+      "spoiler": {"fr": "Au chapitre « Sécurité maximale », après les lasers : une cage ouverte et une console juste devant.", "en": "In Maximum Security, after the lasers: an open cage with a control panel in front of it."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-trophies-achievements-split-fiction/"},
+        {"name": "Lawod", "url": "https://www.lawod.com/split-fiction-trophy-guide-roadmap-to-platinum/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/comment-obtenir-le-trophee-derriere-les-barreaux-split-fiction-710520/"}
+      ]
+    },
+    {
+      "achievement": "BrickHouse",
+      "tip": {"fr": "Dans l'histoire annexe des cochons, fais le tour de la maison.", "en": "In the pig side story, walk around the house."},
+      "spoiler": {"fr": "Une cible est peinte sur le mur arrière de la maison de briques. Mio fonce dedans avec son pet.", "en": "A target is painted on the back wall of the brick house. Mio flies into it with a fart."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-trophies-achievements-split-fiction/"},
+        {"name": "Lawod", "url": "https://www.lawod.com/split-fiction-trophy-guide-roadmap-to-platinum/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/comment-obtenir-le-trophee-a-bout-de-souffle-split-fiction-709498/"}
+      ]
+    },
+    {
+      "achievement": "KilledByReceptionist",
+      "tip": {"fr": "Un robot très poli finit par perdre patience si tu le frappes assez longtemps.", "en": "A very polite robot ends up losing patience if you hit it long enough."},
+      "spoiler": {"fr": "C'est celui de l'accueil de l'hôtel, dans « Vie citadine », avant l'ascenseur. Laisse-le ensuite te tuer.", "en": "It is the one at the hotel's front desk, in Big City Life, before the elevator. Then let it kill you."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-trophies-achievements-split-fiction/"},
+        {"name": "Lawod", "url": "https://www.lawod.com/split-fiction-trophy-guide-roadmap-to-platinum/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/comment-obtenir-le-trophee-le-soulevement-des-robots-split-fiction-709523/"}
+      ]
+    },
+    {
+      "achievement": "FeedBabyDragon",
+      "tip": {"fr": "Une fois avec ton dragon, cherche les buissons couverts de fruits. Il y en a beaucoup.", "en": "Once you have your dragon, look for bushes covered in fruit. There are many."},
+      "spoiler": {"fr": "Les premiers sont dans « Le temple de l'eau ».", "en": "The first ones are in Water Temple."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-trophies-achievements-split-fiction/"},
+        {"name": "Lawod", "url": "https://www.lawod.com/split-fiction-trophy-guide-roadmap-to-platinum/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/comment-prendre-un-encas-et-obtenir-le-trophee-nourrissez-moi-split-fiction-710529/"}
+      ]
+    },
+    {
+      "achievement": "PunchedOnSwing",
+      "tip": {"fr": "L'une s'assoit, l'autre pousse très fort.", "en": "One sits down, the other pushes very hard."},
+      "spoiler": {"fr": "Dans « Les sous-bois », après le gros rocher : Zoé s'assoit sur la balançoire, Mio la frappe en singe.", "en": "In The Underlands, after the big boulder: Zoe sits on the swing, Mio hits her in ape form."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-trophies-achievements-split-fiction/"},
+        {"name": "Lawod", "url": "https://www.lawod.com/split-fiction-trophy-guide-roadmap-to-platinum/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/comment-obtenir-le-trophee-une-bourrade-amicale-split-fiction-709560/"}
+      ]
+    },
+    {
+      "achievement": "WhipEars",
+      "tip": {"fr": "Un clin d'œil à un autre jeu du studio, à chercher dans une rue.", "en": "A nod to another game by the studio, to look for in a street."},
+      "spoiler": {"fr": "Dans « À fond la techno », l'éléphant au-dessus de l'animalerie : Zoé lui arrache des morceaux avec son fouet.", "en": "In Play Me Techno, the elephant above the pet store: Zoe tears pieces off it with her whip."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-trophies-achievements-split-fiction/"},
+        {"name": "Lawod", "url": "https://www.lawod.com/split-fiction-trophy-guide-roadmap-to-platinum/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/comment-obtenir-le-trophee-la-meilleure-amie-de-rose-split-fiction-709487/"}
+      ]
+    },
+    {
+      "achievement": "SharkDeath",
+      "tip": {"fr": "En bateau, méfie-toi de l'eau qui bouge. Ou plutôt, va dedans.", "en": "On the boat, beware of moving water. Or rather, go into it."},
+      "spoiler": {"fr": "Dans « Installation d'hydratation », amène le bateau sur les bulles : un requin surgit.", "en": "In Hydration Facility, steer the boat over the bubbles: a shark jumps out."},
+      "sources": [
+        {"name": "Lawod", "url": "https://www.lawod.com/split-fiction-trophy-guide-roadmap-to-platinum/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/comment-obtenir-le-trophee-il-nous-faudrait-un-plus-gros-bateau-split-fiction-710541/"}
+      ]
+    },
+    {
+      "achievement": "Antihero",
+      "tip": {"fr": "Un pont de verre n'est pas très solide, surtout avec du monde dessus.", "en": "A glass bridge is not very strong, especially with people on it."},
+      "spoiler": {"fr": "Dans « À fond la techno », après la deuxième série de vitres, lance la boule sur le pont au lieu des vitres.", "en": "In Play Me Techno, after the second set of windows, throw the ball at the bridge instead of the windows."},
+      "sources": [
+        {"name": "Lawod", "url": "https://www.lawod.com/split-fiction-trophy-guide-roadmap-to-platinum/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/comment-obtenir-le-trophee-cest-nous-les-mechantes-split-fiction-709956/"}
+      ]
+    },
+    {
+      "achievement": "FindCakeRoom",
+      "tip": {"fr": "Une salle secrète, dans un passage à portails.", "en": "A secret room, in a section with portals."},
+      "spoiler": {"fr": "Dans « Courir et tirer », au début, sers-toi des portails violets pour prendre de la hauteur et trouver l'entrée.", "en": "In Run and Gun, early on, use the purple portals to get higher and find the way in."},
+      "sources": [
+        {"name": "Lawod", "url": "https://www.lawod.com/split-fiction-trophy-guide-roadmap-to-platinum/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/comment-obtenir-le-trophee-le-gateau-nest-pas-un-mensonge-split-fiction-709936/"}
+      ]
+    },
+    {
+      "achievement": "ShootCardboardBox",
+      "tip": {"fr": "Une bonne cachette, sauf si ta partenaire tire dessus.", "en": "A good hiding place, unless your partner shoots it."},
+      "spoiler": {"fr": "Dans « Cour de prison », Zoé entre dans le carton vide et Mio tire dessus avec le canon.", "en": "In Prison Courtyard, Zoe gets into the empty box and Mio shoots it with the cannon."},
+      "sources": [
+        {"name": "Lawod", "url": "https://www.lawod.com/split-fiction-trophy-guide-roadmap-to-platinum/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/comment-obtenir-le-trophee-snaaaake-split-fiction-709942/"}
+      ]
+    },
+    {
+      "achievement": "BigGas",
+      "tip": {"fr": "Dans l'histoire annexe des cochons, ne laisse pas dormir le plus gros.", "en": "In the pig side story, do not let the biggest one sleep."},
+      "spoiler": {"fr": "Mio se propulse avec son pet dans le ventre du cochon géant, dans la boue.", "en": "Mio launches herself with a fart into the belly of the giant pig lying in the mud."},
+      "sources": [
+        {"name": "Lawod", "url": "https://www.lawod.com/split-fiction-trophy-guide-roadmap-to-platinum/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/comment-obtenir-le-trophee-un-talent-de-cochon-split-fiction-709963/"}
+      ]
+    }
+  ]
+}

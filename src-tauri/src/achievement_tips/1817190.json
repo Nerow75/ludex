@@ -1,0 +1,48 @@
+{
+  "appid": 1817190,
+  "game": "Spider-Man Miles Morales",
+  "checked": "2026-12-27",
+  "hidden": {
+    "undertheirnoses": {"fr": "Juste sous leurs nez", "en": "Under Their Noses"},
+    "undergroundundone": {"fr": "Underground terrassé", "en": "Underground Undone"},
+    "comeattheking": {"fr": "Le boss des boss", "en": "Come at the King"},
+    "launch,swinganddive": {"fr": "Lancement, balancement et plongeon", "en": "Launch, Swing and Dive"},
+    "punchingpixels": {"fr": "Purée de pixels", "en": "Punching Pixels"},
+    "dodginglight": {"fr": "Indétectable", "en": "Dodging Light"},
+    "spidertraining:complete": {"fr": "Spider-entraînement : terminé", "en": "Spider-Training: Complete"},
+    "pete_sfirstvillain": {"fr": "Premier super-vilain de Pete", "en": "Pete's First Villain"},
+    "rhinorodeo": {"fr": "Rodéo sur Rhino", "en": "Rhino Rodeo"},
+    "deepcuts": {"fr": "Entailles profondes", "en": "Deep Cuts"},
+    "hangingbyathread": {"fr": "À un fil", "en": "Hanging by a Thread"},
+    "thecoreoftheproblem": {"fr": "Le noyau du problème", "en": "The Core of the Problem"},
+    "truedeception": {"fr": "Vrai subterfuge", "en": "True Deception"},
+    "theharlemexpress": {"fr": "Le Harlem Express", "en": "The Harlem Express"},
+    "velociskates": {"fr": "Patins à réaction", "en": "Veloci-Skates"},
+    "sharedhistory": {"fr": "Passé partagé", "en": "Shared History"},
+    "explodingbulldozer": {"fr": "Bulldozer atomique", "en": "Exploding Bulldozer"},
+    "familydrama": {"fr": "Tragédie familiale", "en": "Family Drama"},
+    "ultimatesacrifice": {"fr": "Sacrifice ultime", "en": "Ultimate Sacrifice"},
+    "competitivespirit": {"fr": "Esprit de compétition", "en": "Competitive Spirit"},
+    "agiftfrompete": {"fr": "Un cadeau de Pete", "en": "A Gift From Pete"}
+  },
+  "tips": [
+    {
+      "achievement": "bestfriesintown",
+      "tip": {"fr": "Cherche une statue devant un petit restaurant, au milieu du quartier.", "en": "Look for a statue in front of a small restaurant, in the middle of the district."},
+      "spoiler": {"fr": "C'est la statue de Stan Lee, à côté du Mick's Diner, à l'ouest de Central Park.", "en": "It is Stan Lee's statue, next to Mick's Diner, west of Central Park."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/212890/article/spider-man-miles-morales-where-to-find-the-stan-lee-statue-daviss-grave-trophy-locations-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-how-to-pay-respects-to-a-legend-in-upper-west-side"}
+      ]
+    },
+    {
+      "achievement": "nevergiveup",
+      "tip": {"fr": "Va au cimetière de Harlem et cherche une petite plaque fleurie.", "en": "Go to the Harlem cemetery and look for a small plaque with flowers."},
+      "spoiler": {"fr": "Il est au nord-est du quartier.", "en": "It is in the northeast of the district."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-how-to-pay-respects-at-jefferson-davis-grave-in-harlem"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/212890/article/spider-man-miles-morales-where-to-find-the-stan-lee-statue-daviss-grave-trophy-locations-guide/"}
+      ]
+    }
+  ]
+}
