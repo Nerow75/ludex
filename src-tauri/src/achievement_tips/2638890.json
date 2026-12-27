@@ -1,0 +1,81 @@
+{
+  "appid": 2638890,
+  "game": "Onimusha: Way of the Sword",
+  "checked": "2026-12-27",
+  "hidden": {
+    "ACHIEVEMENT_002": {"fr": "Épreuve de force", "en": "Onimusha Showdown"},
+    "ACHIEVEMENT_003": {"fr": "La bouchée de trop", "en": "Get Stuffed"},
+    "ACHIEVEMENT_004": {"fr": "Destins sinueux", "en": "Twisted Fates"},
+    "ACHIEVEMENT_005": {"fr": "Ça va souffler", "en": "Howling Wind"},
+    "ACHIEVEMENT_006": {"fr": "Chef-d'œuvre de Dokyo", "en": "Dokyo's Fixation"},
+    "ACHIEVEMENT_007": {"fr": "Vaincu, mais pas déchu", "en": "Benkei: Out, but Not Down"},
+    "ACHIEVEMENT_008": {"fr": "Coup de foudre", "en": "Crashing Lightning"},
+    "ACHIEVEMENT_009": {"fr": "Éveil complet", "en": "Wide Awake"},
+    "ACHIEVEMENT_010": {"fr": "En pleine tempête", "en": "The Perfect Storm"},
+    "ACHIEVEMENT_011": {"fr": "Quel gâchis", "en": "We Done Here?"},
+    "ACHIEVEMENT_012": {"fr": "La folie à son terme", "en": "End This Madness"},
+    "ACHIEVEMENT_013": {"fr": "Manœuvre calculée", "en": "Baited by Benkei"},
+    "ACHIEVEMENT_014": {"fr": "Le rouge s'efface", "en": "Truly, Thank You"},
+    "ACHIEVEMENT_025": {"fr": "Véritable Onimusha", "en": "True Onimusha"},
+    "ACHIEVEMENT_026": {"fr": "La leçon est retenue", "en": "Second Helping"},
+    "ACHIEVEMENT_027": {"fr": "Au-dessus de tous", "en": "Glutton for Punishment"}
+  },
+  "tips": [
+    {
+      "achievement": "ACHIEVEMENT_021",
+      "tip": {"fr": "N'importe quel marchand compte. Aide celui que tu croises, puis parle-lui.", "en": "Any merchant counts. Help the one you come across, then talk to them."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-trophy-achievements-guide-platinum-roadmap/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/selfish-selflessness-trophy-guide-in-onimusha-way-of-the-sword/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_023",
+      "tip": {"fr": "Il y en a 36, parfois cachés à l'intérieur des maisons. Fouille chaque zone à fond.", "en": "There are 36, sometimes hidden inside houses. Search every area thoroughly."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-trophy-achievements-guide-platinum-roadmap/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/onimusha-way-of-the-sword-all-lion-dog-locations-for-the-love-of-dog-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_025",
+      "tip": {"fr": "Cette difficulté s'ouvre après une première partie terminée : prévois de refaire l'histoire.", "en": "This difficulty opens after you finish the game once: plan to play the story again."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-trophy-achievements-guide-platinum-roadmap/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/onimusha-way-of-the-sword-how-to-unlock-the-glutton-for-punishment-trophy/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_027",
+      "tip": {"fr": "La plus haute difficulté ne s'ouvre qu'une fois le jeu terminé. Garde-le pour la toute fin.", "en": "The highest difficulty only opens once you have finished the game. Keep it for the very end."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-trophy-achievements-guide-platinum-roadmap/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/onimusha-way-of-the-sword-how-to-unlock-the-glutton-for-punishment-trophy/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_032",
+      "tip": {"fr": "Il y en a sept. L'histoire en donne une partie, l'exploration le reste.", "en": "There are seven. The story gives you some, exploring gives you the rest."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-trophy-achievements-guide-platinum-roadmap/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-oni-armament-locations-oni-armoury-trophy-onimusha-way-of-the-sword/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_042",
+      "tip": {"fr": "Affronte un groupe : après un premier Issen réussi, appuie encore sur attaque au bon moment pour toucher le suivant.", "en": "Fight a group: after a first successful Issen, press attack again at the right moment to hit the next enemy."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-trophy-achievements-guide-platinum-roadmap/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/onimusha-way-of-the-sword-flow-state-trophy-guide-chain-issen/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_052",
+      "tip": {"fr": "Attends qu'ils soient trois bien serrés, puis lance le tir chargé de l'oiseau de feu.", "en": "Wait until three of them stand close together, then use the charged shot of the fire bird."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-trophy-achievements-guide-platinum-roadmap/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/onimusha-way-of-the-sword-how-to-unlock-the-genma-griller-trophy/"}
+      ]
+    }
+  ]
+}

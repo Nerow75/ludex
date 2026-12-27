@@ -1,0 +1,127 @@
+{
+  "appid": 1462040,
+  "game": "Final Fantasy VII Remake",
+  "checked": "2026-12-27",
+  "hidden": {
+    "ACH_01": {"fr": "Une entrée en matière explosive", "en": "Onetime Gig"},
+    "ACH_02": {"fr": "Échappée dans les flammes", "en": "Escape Artist"},
+    "ACH_03": {"fr": "Un mercenaire au bidonville", "en": "Mercenary Endeavors"},
+    "ACH_04": {"fr": "Escapade nocturne", "en": "Night on the Town"},
+    "ACH_05": {"fr": "Le plan E", "en": "Plan E"},
+    "ACH_06": {"fr": "Les soleils des bidonvilles", "en": "Lights Out"},
+    "ACH_07": {"fr": "Piégés comme des rats", "en": "Trapped like Sewer Rats"},
+    "ACH_08": {"fr": "Les fleurs des retrouvailles", "en": "Reunited"},
+    "ACH_09": {"fr": "Le quartier de tous les excès", "en": "Never the Bride"},
+    "ACH_10": {"fr": "Errances dans les égouts", "en": "Sewer Survivor"},
+    "ACH_11": {"fr": "D'espiègles fantômes", "en": "Paranormal Investigator"},
+    "ACH_12": {"fr": "L'effondrement d'un monde", "en": "The Collapse"},
+    "ACH_13": {"fr": "Un cauchemar sans fin", "en": "Broken Dreams"},
+    "ACH_14": {"fr": "En quête d'espoir", "en": "Picking Up the Pieces"},
+    "ACH_15": {"fr": "Au cœur du plateau", "en": "The Pizza in the Sky"},
+    "ACH_16": {"fr": "Visite sans rendez-vous", "en": "No Appointment Needed"},
+    "ACH_17": {"fr": "Échapper au chaos", "en": "Emerging from Chaos"},
+    "ACH_18": {"fr": "La croisée des destins", "en": "Destiny's Crossroads"},
+    "ACH_33": {"fr": "Chef-d'œuvre fleuri", "en": "Say It with Flowers"},
+    "ACH_36": {"fr": "Danseur étoile", "en": "Dancing Queen"},
+    "ACH_42": {"fr": "La gratitude d'un ange", "en": "Divine Gratitude"},
+    "ACH_43": {"fr": "Meilleur pote de Johnny", "en": "The Johnny Experience"},
+    "ACH_51": {"fr": "Rencontre du type olfactif", "en": "That's the Smell"},
+    "ACH_52": {"fr": "Arme ultime", "en": "Ultimate Weapon"},
+    "ACH_54": {"fr": "Identifiants en main", "en": "Takes Two IDs to Tango"},
+    "ACH_55": {"fr": "Tirée des griffes des ténèbres", "en": "Out of Darkness's Clutches"},
+    "ACH_57": {"fr": "Chasseuse de tortues", "en": "Turtle-tastic"},
+    "ACH_58": {"fr": "La championne de Fort Condor", "en": "Game, Set, Master"},
+    "ACH_59": {"fr": "La reine de Fort Condor", "en": "Condor Queen"},
+    "ACH_60": {"fr": "Chasseuse de matérias", "en": "Materia Maven"},
+    "ACH_61": {"fr": "Chasseuse d'arme ultime", "en": "Ultimate Weapon 2.0"},
+    "ACH_62": {"fr": "Vainqueur de l'Immaculé", "en": "Corrupter of the Immaculate"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_29",
+      "tip": {"fr": "À la fin du chapitre 3. Il faut tomber pile sur zéro en 7 fléchettes au plus : vise le triple 20.", "en": "Late in chapter 3. You must land exactly on zero in 7 darts or fewer: aim for the triple 20."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9636-final-fantasy-vii-remake-trophy-guide-how-to-earn-the-platinum-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/196332/article/final-fantasy-7-remake-how-to-reach-the-top-of-the-darts-leaderboard-heavenly-dart-player-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_35",
+      "tip": {"fr": "Au chapitre 9, à la salle de sport du Wall Market. Il y a plusieurs niveaux à enchaîner.", "en": "In chapter 9, at the Wall Market gym. There are several levels to clear."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9636-final-fantasy-vii-remake-trophy-guide-how-to-earn-the-platinum-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/196410/article/final-fantasy-7-remake-how-to-beat-the-squat-off-mini-game-sultan-of-squat-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_38",
+      "tip": {"fr": "Au chapitre 9, chacun des trois personnages porte une robe : une partie du chapitre en donne trois.", "en": "In chapter 9, each of the three characters wears one dress: one run of the chapter gives three."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9636-final-fantasy-vii-remake-trophy-guide-how-to-earn-the-platinum-trophy"},
+        {"name": "VGKami", "url": "https://vgkami.com/final-fantasy-vii-remake-dressed-to-the-nines-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_39",
+      "tip": {"fr": "Compte trois parties du chapitre 9, après avoir fini le jeu. Tes choix des chapitres 3 et 8 changent aussi les robes.", "en": "Plan three runs of chapter 9, after finishing the game. Your choices in chapters 3 and 8 change the dresses too."},
+      "spoiler": {"fr": "Tifa : ta réponse au chapitre 3. Aerith : le nombre de quêtes faites au chapitre 8. Cloud : les quêtes faites au chapitre 9.", "en": "Tifa: your answer in chapter 3. Aerith: the number of quests done in chapter 8. Cloud: the quests done in chapter 9."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9636-final-fantasy-vii-remake-trophy-guide-how-to-earn-the-platinum-trophy"},
+        {"name": "VGKami", "url": "https://vgkami.com/final-fantasy-vii-remake-dressed-to-the-nines-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_43",
+      "missable": true,
+      "tip": {"fr": "Plusieurs rencontres facultatives, aux chapitres 9 et 14. Tu peux y revenir par le choix des chapitres.", "en": "Several optional meetings, in chapters 9 and 14. You can go back through chapter select."},
+      "spoiler": {"fr": "Chapitre 9 : suis Johnny jusqu'à l'auberge et réponds oui, puis fais la quête de la fête. Chapitre 14 : fais la quête du portefeuille volé et rends-le-lui.", "en": "Chapter 9: follow Johnny to the inn and say yes, then do the party quest. Chapter 14: do the stolen wallet quest and give it back."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9670-final-fantasy-vii-remake-how-to-get-the-johnny-experience-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/197271/article/final-fantasy-7-remake-where-to-find-all-johnny-encounters-the-johnny-experience-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_44",
+      "tip": {"fr": "Le chapitre 9 cache des quêtes différentes selon tes choix : il faut le refaire pour les avoir toutes.", "en": "Chapter 9 hides different quests depending on your choices: you have to replay it to get them all."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9636-final-fantasy-vii-remake-trophy-guide-how-to-earn-the-platinum-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/197413/article/final-fantasy-7-remake-how-to-unlock-all-3-side-quests-in-chapter-9-best-in-the-business-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_45",
+      "tip": {"fr": "Il y en a 31, numérotés : regarde les numéros qui manquent, puis reviens par le choix des chapitres.", "en": "There are 31, all numbered: check which numbers are missing, then go back through chapter select."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9636-final-fantasy-vii-remake-trophy-guide-how-to-earn-the-platinum-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/196415/article/final-fantasy-7-remake-all-jukebox-music-tracks-locations-disc-jockey-guide/"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/final-fantasy-7-remake-music-discs-guide-disc-jockey/"}
+      ]
+    },
+    {
+      "achievement": "ACH_50",
+      "tip": {"fr": "Il y en a quatre. Équipe la matéria qui apprend les techniques ennemies et laisse l'ennemi te toucher avec l'attaque voulue.", "en": "There are four. Equip the Enemy Skill materia and let the enemy hit you with the attack you want."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9627-final-fantasy-vii-remake-enemy-skills-how-to-learn-every-enemy-skill"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/197197/article/final-fantasy-7-remake-how-to-learn-all-4-enemy-skills-master-of-mimicry-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_51",
+      "tip": {"fr": "Un combat facultatif, tard dans le jeu.", "en": "An optional fight, late in the game."},
+      "spoiler": {"fr": "Il arrive au dernier combat d'un défi à trois du simulateur Shinra, au chapitre 17.", "en": "It comes in the last round of a three-person challenge in the Shinra simulator, in chapter 17."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9636-final-fantasy-vii-remake-trophy-guide-how-to-earn-the-platinum-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/197197/article/final-fantasy-7-remake-how-to-learn-all-4-enemy-skills-master-of-mimicry-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_52",
+      "tip": {"fr": "À garder pour la toute fin : il faut d'abord terminer tous les autres défis de combat.", "en": "Save it for the very end: you must first clear every other battle challenge."},
+      "spoiler": {"fr": "C'est le dernier défi du simulateur Shinra, au chapitre 17. Tu affrontes plusieurs Espers d'affilée avant lui.", "en": "It is the last challenge of the Shinra simulator, in chapter 17. You face several summons in a row before it."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9636-final-fantasy-vii-remake-trophy-guide-how-to-earn-the-platinum-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/197277/article/final-fantasy-7-remake-how-to-beat-the-ultimate-weapon-secret-boss-top-secret-challenge-guide/"}
+      ]
+    }
+  ]
+}

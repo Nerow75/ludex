@@ -1,0 +1,84 @@
+{
+  "appid": 2806050,
+  "game": "Halo: Campaign Evolved",
+  "checked": "2026-12-27",
+  "hidden": {
+    "CAMPAIGN_CHALLENGE_0_56": {"fr": "Critique gastronomique", "en": "Food Critic"}
+  },
+  "tips": [
+    {
+      "achievement": "CAMPAIGN_0_14",
+      "tip": {"fr": "Finir le jeu dans une difficulté plus haute donne aussi celui-ci : inutile de le refaire.", "en": "Finishing the game on a higher difficulty gives you this one too: no need to play it again."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/halo-campaign-evolved-how-to-unlock-all-58-trophies-and-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/halo-campaign-evolved-achievement-trophy-list/"}
+      ]
+    },
+    {
+      "achievement": "CAMPAIGN_0_15",
+      "tip": {"fr": "Finir le jeu dans une difficulté plus haute donne aussi celui-ci : inutile de le refaire.", "en": "Finishing the game on a higher difficulty gives you this one too: no need to play it again."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/halo-campaign-evolved-how-to-unlock-all-58-trophies-and-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/halo-campaign-evolved-achievement-trophy-list/"}
+      ]
+    },
+    {
+      "achievement": "CAMPAIGN_0_16",
+      "tip": {"fr": "Aucun modificateur de difficulté, sinon rien ne se débloque. Finir en Légendaire le donne aussi.", "en": "No difficulty modifier, or nothing unlocks. Finishing on Legendary gives it too."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/halo-campaign-evolved-how-to-unlock-all-58-trophies-and-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/halo-campaign-evolved-achievement-trophy-list/"}
+      ]
+    },
+    {
+      "achievement": "CAMPAIGN_1_17",
+      "tip": {"fr": "Aucun modificateur de difficulté, sinon rien ne se débloque. Il donne aussi les trois autres difficultés.", "en": "No difficulty modifier, or nothing unlocks. It also gives you the three other difficulties."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/halo-campaign-evolved-how-to-unlock-all-58-trophies-and-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/halo-campaign-evolved-achievement-trophy-list/"}
+      ]
+    },
+    {
+      "achievement": "REMIX_0_36",
+      "tip": {"fr": "Ce mode s'ouvre dès que tu as trois crânes.", "en": "This mode opens as soon as you have three Skulls."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/halo-campaign-evolved-how-to-unlock-all-58-trophies-and-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/halo-campaign-evolved-achievement-trophy-list/"}
+      ]
+    },
+    {
+      "achievement": "REMIX_1_38",
+      "tip": {"fr": "Garde-le pour la fin, quand tu connais bien les missions : une seule mort et tout est à refaire.", "en": "Keep it for the end, when you know the missions well: a single death and you start over."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/halo-campaign-evolved-how-to-unlock-all-58-trophies-and-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/halo-campaign-evolved-achievement-trophy-list/"}
+      ]
+    },
+    {
+      "achievement": "SKULL_FUN_2_46",
+      "tip": {"fr": "Joue en Facile et ne touche aucun allié, même avec ton véhicule.", "en": "Play on Easy and do not hit any ally, not even with your vehicle."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/halo-campaign-evolved-how-to-unlock-all-58-trophies-and-achievements/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/halo-campaign-evolved-even-tempered-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "CAMPAIGN_CHALLENGE_2_50",
+      "tip": {"fr": "Joue en Facile : les Marines te tirent dessus sans arrêt et rien ne peut les tuer.", "en": "Play on Easy: the Marines keep shooting at you and nothing can kill them."},
+      "spoiler": {"fr": "Attire-les, ou pousse-les au corps à corps, dans la petite salle des pilotes, sous la passerelle.", "en": "Lure them, or push them with melee hits, into the pilots' small room below the bridge."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/halo-campaign-evolved-this-is-my-ship-now-achievement/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/halo-campaign-evolved-how-to-unlock-all-58-trophies-and-achievements/"}
+      ]
+    },
+    {
+      "achievement": "CAMPAIGN_CHALLENGE_0_56",
+      "tip": {"fr": "C'est dans la dernière mission, pendant la course en véhicule. Il se cache dans un tunnel sur le côté.", "en": "It is in the last mission, during the vehicle run. He hides in a side tunnel."},
+      "spoiler": {"fr": "Vers 750 m de l'arrivée, entre par la porte de côté, puis reste près de lui jusqu'à la fin de sa tirade.", "en": "Around 750 m from the objective, go in through the side door, then stay close until he is done talking."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/halo-campaign-evolved-how-to-unlock-all-58-trophies-and-achievements/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/halo-campaign-evolved-food-critic-achievement-guide/"}
+      ]
+    }
+  ]
+}

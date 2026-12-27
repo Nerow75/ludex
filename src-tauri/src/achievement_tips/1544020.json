@@ -1,0 +1,49 @@
+{
+  "appid": 1544020,
+  "game": "The Callisto Protocol",
+  "checked": "2026-12-27",
+  "hidden": {
+    "FINISH_GAME": {"fr": "Ma place est ici", "en": "I Do Belong Here"},
+    "BUY_ALL_WEAPONS": {"fr": "T'as besoin d'une arme", "en": "You Need a Gun"},
+    "FINISH_GAME_HARD": {"fr": "Le protocole est une question de vie", "en": "The Protocol is About Life"},
+    "FIND_ALL_BIOS": {"fr": "La faucheuse", "en": "Grim Reaper"},
+    "PERFECT_DODGE_GRUNT": {"fr": "Le bien commun", "en": "The Commonality"},
+    "GRP25ENEMIES": {"fr": "Saisie d'opportunités", "en": "Get a Grip"},
+    "KILL_ROBOT": {"fr": "Terminator", "en": "Terminated"},
+    "KILL_2HEAD": {"fr": "Deux têtes valent mieux qu'une", "en": "Two Heads Are Better Than One"},
+    "GRP_MELEE_KILL": {"fr": "À distance de frappe", "en": "In Striking Distance"},
+    "SHARE_PHOTO": {"fr": "Photo d'identité", "en": "Mugshot"},
+    "PERFECTDODGEMULTIPLE": {"fr": "Flotter comme un papillon", "en": "Float Like A Butterfly"},
+    "DISARM_ENEMY": {"fr": "Une égratignure", "en": "Flesh Wound"},
+    "KILLMANYWITHHAZARD": {"fr": "Mastiqué", "en": "Chew 'Em Up"},
+    "KILL_WITH_GRP_HAZARD": {"fr": "Risque professionnel", "en": "Workplace Hazard"},
+    "STORY_COLDOPEN": {"fr": "La Voie extérieure", "en": "The Outer Way"},
+    "STORY_OUTBREAK": {"fr": "Temps désespérés", "en": "Desperate Times"},
+    "STORY_ESCAPE": {"fr": "Né dans un SHU...", "en": "If the SHU Fits..."},
+    "STORY_HABITAT": {"fr": "Sans pagaie", "en": "Without A Paddle"},
+    "STORY_SNOWCAT": {"fr": "Site du crash", "en": "Crash Site"},
+    "STORY_HANGAR": {"fr": "Dans le tuyau, cinq sur cinq", "en": "In the Pipe, Five by Five"},
+    "STORY_TUNNELS": {"fr": "Mise sous tension", "en": "Power Up"},
+    "STORY_MINETOWN": {"fr": "Ce qui repose sous nos pieds", "en": "What Lies Beneath"},
+    "STORY_TOWER": {"fr": "La boucle est bouclée", "en": "Full Circle"}
+  },
+  "tips": [
+    {
+      "achievement": "SHARE_PHOTO",
+      "tip": {"fr": "Ouvre le menu pause, choisis le mode photo et prends une image, n'importe où.", "en": "Open the pause menu, choose photo mode and take a picture, anywhere."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-callisto-protocol-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/use-photo-mode-callisto-protocol/"}
+      ]
+    },
+    {
+      "achievement": "KILL_WITH_GRP_HAZARD",
+      "tip": {"fr": "Le décor peut tuer à ta place. Regarde les murs et les machines.", "en": "The scenery can kill for you. Look at the walls and the machines."},
+      "spoiler": {"fr": "Attrape un ennemi avec le GRP et lance-le sur un mur de pointes ou dans une machine en marche.", "en": "Grab an enemy with the GRP and throw it at a spiked wall or into a running machine."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-callisto-protocol-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/the-callisto-protocol-workplace-hazard-trophy"}
+      ]
+    }
+  ]
+}

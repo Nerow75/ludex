@@ -1,0 +1,123 @@
+{
+  "appid": 1888160,
+  "game": "Armored Core VI: Fires of Rubicon",
+  "checked": "2026-12-27",
+  "hidden": {
+    "ACH01": {"fr": "Le mercenaire parfait", "en": "The Perfect Mercenary"},
+    "ACH02": {"fr": "La tête dans les étoiles", "en": "Stargazer"},
+    "ACH03": {"fr": "Maître de l'Arène", "en": "Master of Arena"},
+    "ACH04": {"fr": "Roi des ressources", "en": "Asset Holder"},
+    "ACH05": {"fr": "Prodige de l'amélioration", "en": "Tuning Expert"},
+    "ACH06": {"fr": "Les Feux de Raven", "en": "The Fires of Raven"},
+    "ACH07": {"fr": "Libérateur de Rubicon", "en": "Liberator of Rubicon"},
+    "ACH08": {"fr": "Alea jacta est", "en": "Alea Iacta Est"},
+    "ACH09": {"fr": "Collectionneur d'armes", "en": "Weapon Collector"},
+    "ACH10": {"fr": "Collectionneur de pièces externes", "en": "External Parts Collector"},
+    "ACH11": {"fr": "Collectionneur de pièces internes", "en": "Internal Parts Collector"},
+    "ACH12": {"fr": "Collectionneur d'extensions", "en": "Expansion Collector"},
+    "ACH13": {"fr": "Collectionneur de journaux de combat", "en": "Combat Log Collector"},
+    "ACH14": {"fr": "Collectionneur de journaux de données", "en": "Data Log Collector"},
+    "ACH15": {"fr": "Essai terminé", "en": "Testing Complete"},
+    "ACH16": {"fr": "Entrée illégale", "en": "Illegal Entry"},
+    "ACH17": {"fr": "Opération Alpiniste", "en": "Operation Wallclimber"},
+    "ACH18": {"fr": "Contact", "en": "Contact"},
+    "ACH19": {"fr": "Traversée de l'océan", "en": "Ocean Crossing"},
+    "ACH20": {"fr": "Une nouvelle menace", "en": "A New Threat"},
+    "ACH21": {"fr": "Ayre et le Corail", "en": "Ayre and the Coral"},
+    "ACH22": {"fr": "En territoire inconnu", "en": "Into Unknown Territory"},
+    "ACH23": {"fr": "Rééducation", "en": "Re-education"},
+    "ACH24": {"fr": "La ville flottante", "en": "The Floating City"},
+    "ACH25": {"fr": "Porté disparu", "en": "MIA"},
+    "ACH26": {"fr": "Entraînement terminé", "en": "Training Complete"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH01",
+      "tip": {"fr": "Les rangs se gagnent en rejouant les missions depuis le menu, après l'histoire. Ne t'en occupe pas la première fois.", "en": "Ranks are earned by replaying missions from the menu, after the story. Do not worry about them the first time."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/armored-core-6-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/armored-core-6-trophies-achievements/"}
+      ]
+    },
+    {
+      "achievement": "ACH02",
+      "tip": {"fr": "Il faut trois parties : certaines missions n'apparaissent qu'en Nouvelle partie + et ++, selon tes choix.", "en": "It takes three playthroughs: some missions only appear in New Game + and ++, depending on your choices."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/armored-core-6-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/armored-core-6-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH03",
+      "tip": {"fr": "De nouveaux adversaires arrivent à chaque Nouvelle partie. Vide toute l'Arène à chaque passage.", "en": "New opponents show up with every New Game run. Clear the whole Arena each time."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/armored-core-6-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/armored-core-6-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH04",
+      "tip": {"fr": "Il se débloque avec les quatre succès de collection de pièces. Rien ne se rate : les missions se rejouent.", "en": "It unlocks with the four part collection achievements. Nothing is missable: missions can be replayed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/armored-core-6-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/armored-core-6-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH05",
+      "tip": {"fr": "Une seule partie ne donne pas assez de puces. Finis toute l'Arène, puis recommence en Nouvelle partie +.", "en": "One playthrough does not give enough chips. Finish the whole Arena, then do it again in New Game +."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/armored-core-6-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/armored-core-6-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH06",
+      "tip": {"fr": "Une fin par partie : il y en a trois, et un choix de mission ferme les autres. Compte trois parties.", "en": "One ending per playthrough: there are three, and a mission choice closes the others. Count on three runs."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/armored-core-6-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/armored-core-6-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH07",
+      "tip": {"fr": "Une fin par partie : il y en a trois, et un choix de mission ferme les autres. Compte trois parties.", "en": "One ending per playthrough: there are three, and a mission choice closes the others. Count on three runs."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/armored-core-6-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/armored-core-6-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH08",
+      "tip": {"fr": "Une fin par partie : il y en a trois, et un choix de mission ferme les autres. Compte trois parties.", "en": "One ending per playthrough: there are three, and a mission choice closes the others. Count on three runs."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/armored-core-6-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/armored-core-6-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH13",
+      "tip": {"fr": "Bats les ennemis marqués d'une petite icône dans ton viseur, puis termine la mission. Rien ne se rate : tu peux la rejouer.", "en": "Beat the enemies marked with a small icon in your reticle, then finish the mission. Nothing is missable: you can replay it."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/armored-core-6-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/armored-core-6-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH14",
+      "tip": {"fr": "Vient en jouant : il n'en faut que dix, et l'histoire en donne presque assez.", "en": "Comes as you play: you only need ten, and the story gives you nearly all of them."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/armored-core-6-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/armored-core-6-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH28",
+      "tip": {"fr": "Gagne des combats d'Arène pour avoir des puces, puis achète une première amélioration au garage.", "en": "Win Arena fights to earn chips, then buy a first upgrade in the garage."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/armored-core-6-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/armored-core-6-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    }
+  ]
+}

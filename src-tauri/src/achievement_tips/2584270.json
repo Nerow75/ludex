@@ -1,0 +1,129 @@
+{
+  "appid": 2584270,
+  "game": "Mortal Shell II",
+  "checked": "2026-12-27",
+  "hidden": {
+    "020": {"fr": "Le phénix des autos de ces bois", "en": "Wheelie Good Time"},
+    "021": {"fr": "De la viande fraîche au menu", "en": "Meat's Back on the Menu, Boys!"},
+    "022": {"fr": "Du plomb dans la tête", "en": "Headcase"},
+    "023": {"fr": "Les ailes de la nuit", "en": "Nightmare Fuel"},
+    "024": {"fr": "Quelque chose dans les profondeurs...", "en": "Something in the deep..."},
+    "025": {"fr": "Loué soit-il !", "en": "Praise him!"},
+    "026": {"fr": "Ça brûûûle", "en": "It burnssssssssss"},
+    "027": {"fr": "Mollo sur la gonflette", "en": "Ultimate Gainz"},
+    "028": {"fr": "À en perdre la tête", "en": "Lost Your Head"},
+    "029": {"fr": "C'est fini, là ?", "en": "It's over now?"},
+    "031": {"fr": "Moniale", "en": "Sester"},
+    "039": {"fr": "Parade proprement parfaite", "en": "Peter's Perfect Parry"},
+    "043": {"fr": "Nourris-moi", "en": "Feed Me"},
+    "045": {"fr": "Non, même comme ça", "en": "No, You Still Can't Win"},
+    "051": {"fr": "Ascension", "en": "Ascension"},
+    "054": {"fr": "Tronche de sac", "en": "Baghead"}
+  },
+  "tips": [
+    {
+      "achievement": "002",
+      "missable": true,
+      "tip": {"fr": "Il se joue au tout début, dans le tutoriel, et ne revient pas dans une nouvelle partie+. Parle à tout le monde avant d'avancer.", "en": "It happens at the very start, in the tutorial, and does not come back in New Game+. Talk to everyone before moving on."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "003",
+      "tip": {"fr": "Vient à la fin du tutoriel : rien à préparer.", "en": "Comes at the end of the tutorial: nothing to prepare."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "039",
+      "tip": {"fr": "Équipe le bon sceau avant le combat. Ratable, mais le boss revient dans une nouvelle partie+, en plus dur.", "en": "Equip the right seal before the fight. You can miss it, but the boss comes back in New Game+, only tougher."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "040",
+      "missable": true,
+      "tip": {"fr": "L'une d'elles est dans un lieu qui se ferme pour toujours dès que tu en sors. Fouille bien avant de partir.", "en": "One of them is in a place that closes for good as soon as you leave. Search it well before going."},
+      "spoiler": {"fr": "C'est le temple de Vatra, au nord.", "en": "It is the Temple of Vatra, in the north."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "041",
+      "tip": {"fr": "Un bug bloque l'un d'eux dans une nouvelle partie+ : monte un lien au maximum dès la première partie.", "en": "A bug blocks one of them in New Game+: max a bond in your first run."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "042",
+      "tip": {"fr": "Le niveau +16 suffit.", "en": "Level +16 is enough."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "043",
+      "tip": {"fr": "Donne-lui ta monnaie, encore et encore, jusqu'à ce qu'il en ait trop.", "en": "Give him your currency, again and again, until he has had too much."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "045",
+      "missable": true,
+      "tip": {"fr": "Dans le tutoriel, une seule fois. Ne perds pas ton enveloppe pendant le combat : il ne revient jamais.", "en": "In the tutorial, only once. Do not lose your Shell during the fight: it never comes back."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "047",
+      "tip": {"fr": "Il faut trois parties : une seule ne donne pas assez de quoi renforcer toutes les enveloppes.", "en": "It takes three runs: a single one does not give enough to bond with every Shell."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "051",
+      "missable": true,
+      "tip": {"fr": "Un objet étrange à trouver, puis quelqu'un de très gros à nourrir.", "en": "A strange item to find, then someone very big to feed."},
+      "spoiler": {"fr": "Prends la chair de Mether dans les cavernes Sanguines et donne-la au poisson géant, à l'est de la balise des Abords de Nochte.", "en": "Take Mether's Flesh from the Sanguine Caverns and give it to the giant fish, east of the Outskirts of Nochte beacon."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "052",
+      "tip": {"fr": "Vient en finissant l'histoire : rien à préparer.", "en": "Comes when you finish the story: nothing to prepare."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "054",
+      "missable": true,
+      "tip": {"fr": "Quelqu'un au visage couvert te propose un marché. Il faut lui donner ce que tu as de moins précieux.", "en": "Someone with a covered face offers you a deal. Give them the least precious thing you have."},
+      "spoiler": {"fr": "Va le voir au bord de la falaise, sans rien ramasser autour, et donne-lui « rien ».", "en": "Meet them at the cliff, without picking up anything around, and give them \"nothing\"."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-trophy-achievement-guide/"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "appid": 1895880,
+  "game": "Ratchet & Clank Rift Apart",
+  "checked": "2026-12-27",
+  "hidden": {
+    "Rift_Apart": {"fr": "Loin des yeux", "en": "Rift Apart"},
+    "Sarg_Seekerpede": {"fr": "Le soulèvement des machines", "en": "Hide 'N Seekerpede"},
+    "Jukebox_Three": {"fr": "DJ Lombax", "en": "Hey Lombax DJ"},
+    "Complete_Blizar": {"fr": "Passion des cristaux", "en": "This Crystal Is My Things"},
+    "Reach_Archives": {"fr": "Au pied, j'ai dit !", "en": "Don't You Walk Away From Me"},
+    "Complete_Cord": {"fr": "Électron libre", "en": "It's Loose!"},
+    "Complete_Mol": {"fr": "Un robot dans tous ses états", "en": "Emotional Support Robot"},
+    "Complete_Ard": {"fr": "Gare aux tentacules", "en": "Rated Aaarrr!"},
+    "Complete_Sarg_Return": {"fr": "Retour à l'envoyeur", "en": "Return to Sender"},
+    "Complete_Sav_Return": {"fr": "Y a comme un os", "en": "No Bones About It"},
+    "Complete_Zord": {"fr": "La grande évasion", "en": "I'm the Warden Now"},
+    "Complete_Fin": {"fr": "Double dose de Nefarious", "en": "2 Fuzz 2 Nefarious"},
+    "First_Pocket": {"fr": "Aventure de poche", "en": "More Than Lint"},
+    "Complete_HAX": {"fr": "Glitch trouve toujours un chemin", "en": "Glitch, Uh, Finds a Way"},
+    "Rivet_TV": {"fr": "Fais comme chez toi", "en": "Lombax and Chill"}
+  },
+  "tips": [
+    {
+      "achievement": "Weapon_to_Level_5",
+      "tip": {"fr": "Une arme progresse quand tu t'en sers : garde la même pendant l'histoire.", "en": "A weapon levels up as you use it: stick with the same one during the story."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Player Assist", "url": "https://playerassist.com/ratchet-and-clank-rift-apart-all-weapons-list/"}
+      ]
+    },
+    {
+      "achievement": "Buy_All_Weapons",
+      "tip": {"fr": "Deux armes ne se vendent que dans la partie suivante, une fois l'histoire finie. Une autre demande les dix robots-espions.", "en": "Two weapons are only sold in the next playthrough, once the story is finished. Another one needs all ten spybots."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/233590/article/ratchet-clank-rift-apart-how-to-unlock-the-ryno-spybot-locations/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/ratchet-and-clank-rift-apart-all-weapons-list/"}
+      ]
+    },
+    {
+      "achievement": "All_Blizon",
+      "tip": {"fr": "Sois attentif pendant la glissade sur les rails de Blizar : c'est là qu'on en rate le plus facilement.", "en": "Pay attention during the grind rail section on Blizar: that is where they are easiest to miss."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/earn-shifty-trophy-ratchet-and-clank-rift-apart/"}
+      ]
+    },
+    {
+      "achievement": "Kills_With_Magshield_Return",
+      "tip": {"fr": "L'arme sert aussi de bouclier : laisse-la absorber les tirs, puis renvoie tout d'un coup.", "en": "The weapon is also a shield: let it soak up the shots, then send everything back at once."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/ratchet-and-clank-rift-apart-all-weapon-unlock/"}
+      ]
+    },
+    {
+      "achievement": "Fossilizer_Headshots",
+      "tip": {"fr": "Vise à la lunette : le temps ralentit, ce qui aide à toucher la tête.", "en": "Aim down the scope: time slows down, which helps you hit the head."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/ratchet-and-clank-rift-apart-all-weapon-unlock/"}
+      ]
+    },
+    {
+      "achievement": "First_CraigBear",
+      "tip": {"fr": "Il y en a un par planète, et ils ne sont pas sur la carte : fouille les étals et les recoins.", "en": "There is one per planet, and they are not on the map: check the stalls and corners."},
+      "spoiler": {"fr": "Le premier est à Nefarious City, sur le comptoir d'une boutique du marché.", "en": "The first one is in Nefarious City, on the counter of a market shop."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/ratchet-clank-rift-apart-craiggerbear-locations/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/ratchet-and-clank-a-rift-apart-all-craiggerbear-locations"}
+      ]
+    },
+    {
+      "achievement": "All_CraigBears",
+      "tip": {"fr": "Il y en a neuf, un par planète. La carte ne les montre pas, mais tu peux revenir les chercher après l'histoire.", "en": "There are nine, one per planet. The map does not show them, but you can come back for them after the story."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/ratchet-clank-rift-apart-craiggerbear-locations/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/ratchet-and-clank-a-rift-apart-all-craiggerbear-locations"}
+      ]
+    },
+    {
+      "achievement": "Acquire_RYNO",
+      "tip": {"fr": "Trouve les dix robots-espions, puis achète-le chez le marchand d'armes.", "en": "Find all ten spybots, then buy it from the weapon vendor."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/all-spybot-location-ratchet-and-clank-rift-apart/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/233590/article/ratchet-clank-rift-apart-how-to-unlock-the-ryno-spybot-locations/"}
+      ]
+    }
+  ]
+}

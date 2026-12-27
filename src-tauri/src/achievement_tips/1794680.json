@@ -1,0 +1,591 @@
+{
+  "appid": 1794680,
+  "game": "Vampire Survivors",
+  "checked": "2026-12-27",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "FindAStoneMask",
+      "tip": {"fr": "Dans la Bibliothèque, marche longtemps vers la droite.", "en": "In the Inlaid Library, walk right for a long time."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-stone-mask-guide/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-secret-unlocks-characters-weapons-arcana-levels/"}
+      ]
+    },
+    {
+      "achievement": "EvolveWhip",
+      "tip": {"fr": "Il te faut l'arme au niveau maximum et le Cœur vide, puis un coffre lâché par un boss après la dixième minute.", "en": "You need the weapon at max level and the Hollow Heart, then a chest dropped by a boss after minute ten."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/tuto-les-succes-steam-vampire-survivors/"},
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-weapon-evolutions-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/vampire-survivors-weapon-evolution/"}
+      ]
+    },
+    {
+      "achievement": "EvolveMagicWand",
+      "tip": {"fr": "Il te faut l'arme au niveau maximum et le Tome vierge, puis un coffre lâché par un boss après la dixième minute.", "en": "You need the weapon at max level and the Empty Tome, then a chest dropped by a boss after minute ten."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/tuto-les-succes-steam-vampire-survivors/"},
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-weapon-evolutions-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/vampire-survivors-weapon-evolution/"}
+      ]
+    },
+    {
+      "achievement": "EvolveKnife",
+      "tip": {"fr": "Il te faut l'arme au niveau maximum et le Brassard, puis un coffre lâché par un boss après la dixième minute.", "en": "You need the weapon at max level and the Bracer, then a chest dropped by a boss after minute ten."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/tuto-les-succes-steam-vampire-survivors/"},
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-weapon-evolutions-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/vampire-survivors-weapon-evolution/"}
+      ]
+    },
+    {
+      "achievement": "EvolveAxe",
+      "tip": {"fr": "Il te faut l'arme au niveau maximum et le Candélabrador, puis un coffre lâché par un boss après la dixième minute.", "en": "You need the weapon at max level and the Candelabrador, then a chest dropped by a boss after minute ten."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/tuto-les-succes-steam-vampire-survivors/"},
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-weapon-evolutions-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/vampire-survivors-weapon-evolution/"}
+      ]
+    },
+    {
+      "achievement": "EvolveCross",
+      "tip": {"fr": "Il te faut l'arme au niveau maximum et le Trèfle, puis un coffre lâché par un boss après la dixième minute.", "en": "You need the weapon at max level and the Clover, then a chest dropped by a boss after minute ten."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/tuto-les-succes-steam-vampire-survivors/"},
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-weapon-evolutions-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/vampire-survivors-weapon-evolution/"}
+      ]
+    },
+    {
+      "achievement": "EvolveKingBible",
+      "tip": {"fr": "Il te faut l'arme au niveau maximum et l'objet Reliure magique, puis un coffre lâché par un boss après la dixième minute.", "en": "You need the weapon at max level and the Spellbinder, then a chest dropped by a boss after minute ten."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/tuto-les-succes-steam-vampire-survivors/"},
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-weapon-evolutions-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/vampire-survivors-weapon-evolution/"}
+      ]
+    },
+    {
+      "achievement": "EvolveFireWand",
+      "tip": {"fr": "Il te faut l'arme au niveau maximum et l'objet Épinards, puis un coffre lâché par un boss après la dixième minute.", "en": "You need the weapon at max level and the Spinach, then a chest dropped by a boss after minute ten."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/tuto-les-succes-steam-vampire-survivors/"},
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-weapon-evolutions-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/vampire-survivors-weapon-evolution/"}
+      ]
+    },
+    {
+      "achievement": "EvolveGarlic",
+      "tip": {"fr": "Il te faut l'arme au niveau maximum et l'objet Pummarola, puis un coffre lâché par un boss après la dixième minute.", "en": "You need the weapon at max level and the Pummarola, then a chest dropped by a boss after minute ten."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/tuto-les-succes-steam-vampire-survivors/"},
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-weapon-evolutions-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/vampire-survivors-weapon-evolution/"}
+      ]
+    },
+    {
+      "achievement": "UniteBirds",
+      "tip": {"fr": "Monte les deux oiseaux au niveau maximum dans la même partie, puis ouvre un coffre de boss. Aucun autre objet n'est nécessaire.", "en": "Bring both birds to max level in the same run, then open a boss chest. No other item is needed."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/tuto-les-succes-steam-vampire-survivors/"},
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-weapon-evolutions-guide/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-weapon-evolution/"}
+      ]
+    },
+    {
+      "achievement": "EvolveSantaWater",
+      "tip": {"fr": "Il te faut l'arme au niveau maximum et l'objet qui élargit la zone de ramassage, puis un coffre lâché par un boss après la dixième minute.", "en": "You need the weapon at max level and the Attractorb, then a chest dropped by a boss after minute ten."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/tuto-les-succes-steam-vampire-survivors/"},
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-weapon-evolutions-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/vampire-survivors-weapon-evolution/"}
+      ]
+    },
+    {
+      "achievement": "EvolveLightning",
+      "tip": {"fr": "Il te faut l'arme au niveau maximum et le Duplicateur, puis un coffre lâché par un boss après la dixième minute.", "en": "You need the weapon at max level and the Duplicator, then a chest dropped by a boss after minute ten."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/tuto-les-succes-steam-vampire-survivors/"},
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-weapon-evolutions-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/vampire-survivors-weapon-evolution/"}
+      ]
+    },
+    {
+      "achievement": "FindMilkyWayMap",
+      "tip": {"fr": "Dans l'Usine laitière, suis la flèche verte depuis le départ.", "en": "In the Dairy Plant, follow the green arrow from the start."},
+      "sources": [
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-secret-unlocks-characters-weapons-arcana-levels/"},
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-how-to-see-the-final-fireworks/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-endless-mode-vampire-survivors/"}
+      ]
+    },
+    {
+      "achievement": "FindCoffinStage3",
+      "tip": {"fr": "Le cercueil est signalé par un point d'interrogation sur la carte. Il est gardé par des ennemis costauds : arrive bien armé.", "en": "The coffin is shown as a question mark on the map. Strong enemies guard it: come well armed."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/open-coffins-vampire-survivors/"},
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-how-to-open-coffins/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291730/article/vampire-survivors-how-to-unlock-poppea-pecorina/"}
+      ]
+    },
+    {
+      "achievement": "EvolveSongOfMana",
+      "tip": {"fr": "Il te faut l'arme au niveau maximum et le Skull O'Maniac, puis un coffre lâché par un boss après la dixième minute.", "en": "You need the weapon at max level and the Skull O'Maniac, then a chest dropped by a boss after minute ten."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-weapon-evolutions-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/vampire-survivors-weapon-evolution/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-weapon-evolution/"}
+      ]
+    },
+    {
+      "achievement": "EvolvePentagram",
+      "tip": {"fr": "Il te faut l'arme au niveau maximum et l'objet Couronne, puis un coffre lâché par un boss après la dixième minute.", "en": "You need the weapon at max level and the Crown, then a chest dropped by a boss after minute ten."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-weapon-evolutions-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/vampire-survivors-weapon-evolution/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-weapon-evolution/"}
+      ]
+    },
+    {
+      "achievement": "FindCoffinStage1",
+      "tip": {"fr": "Le cercueil est signalé par un point d'interrogation sur la carte, une fois la Carte de la Voie lactée trouvée.", "en": "The coffin is shown as a question mark on the map, once you have found the Milky Way Map."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/open-coffins-vampire-survivors/"},
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-how-to-open-coffins/"}
+      ]
+    },
+    {
+      "achievement": "EvolveGuns",
+      "tip": {"fr": "Monte les deux pistolets au niveau maximum et prends l'objet Tiragisú, puis ouvre un coffre de boss.", "en": "Bring both guns to max level and take the Tiragisú, then open a boss chest."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-weapon-evolutions-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/vampire-survivors-weapon-evolution/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-weapon-evolution/"}
+      ]
+    },
+    {
+      "achievement": "EvolveRunetracer",
+      "tip": {"fr": "Il te faut l'arme au niveau maximum et l'objet Armure, puis un coffre lâché par un boss après la dixième minute.", "en": "You need the weapon at max level and the Armor, then a chest dropped by a boss after minute ten."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-weapon-evolutions-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/vampire-survivors-weapon-evolution/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-weapon-evolution/"}
+      ]
+    },
+    {
+      "achievement": "FindSorceressTears",
+      "tip": {"fr": "Elles se trouvent dans la Tour de Gallo.", "en": "They are in Gallo Tower."},
+      "spoiler": {"fr": "Pars vers le sud.", "en": "Head south."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-how-to-see-the-final-fireworks/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-secret-unlocks-characters-weapons-arcana-levels/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-endless-mode-vampire-survivors/"}
+      ]
+    },
+    {
+      "achievement": "FindRandomazzo",
+      "tip": {"fr": "Il est dans la Tour de Gallo, tout au nord : suis la flèche verte.", "en": "It is in Gallo Tower, far to the north: follow the green arrow."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-arcana-card-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-arcana-vampire-survivors/"}
+      ]
+    },
+    {
+      "achievement": "FindCoffinStage2",
+      "tip": {"fr": "Le cercueil est signalé par un point d'interrogation sur la carte, une fois la Carte de la Voie lactée trouvée.", "en": "The coffin is shown as a question mark on the map, once you have found the Milky Way Map."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/open-coffins-vampire-survivors/"},
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-how-to-open-coffins/"}
+      ]
+    },
+    {
+      "achievement": "ReachLV99WithGiovanna",
+      "tip": {"fr": "Prends d'abord le Randomazzo dans la Tour de Gallo : c'est lui qui ouvre les arcanes.", "en": "First take the Randomazzo in Gallo Tower: it is what opens the arcanas."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-arcana-card-guide/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-secret-unlocks-characters-weapons-arcana-levels/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-arcana-vampire-survivors/"}
+      ]
+    },
+    {
+      "achievement": "ReachLV99WithKroci",
+      "tip": {"fr": "Prends d'abord le Randomazzo dans la Tour de Gallo : c'est lui qui ouvre les arcanes.", "en": "First take the Randomazzo in Gallo Tower: it is what opens the arcanas."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-arcana-card-guide/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-secret-unlocks-characters-weapons-arcana-levels/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-arcana-vampire-survivors/"}
+      ]
+    },
+    {
+      "achievement": "FindRandomazzoT06",
+      "tip": {"fr": "Il est dans la Tour de Gallo, tout au nord : suis la flèche verte.", "en": "It is in Gallo Tower, far to the north: follow the green arrow."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-arcana-card-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-arcana-vampire-survivors/"}
+      ]
+    },
+    {
+      "achievement": "ReachLV99WithLama",
+      "tip": {"fr": "Prends d'abord le Randomazzo dans la Tour de Gallo : c'est lui qui ouvre les arcanes.", "en": "First take the Randomazzo in Gallo Tower: it is what opens the arcanas."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-arcana-card-guide/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-secret-unlocks-characters-weapons-arcana-levels/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-arcana-vampire-survivors/"}
+      ]
+    },
+    {
+      "achievement": "ReachLV99WithPoppea",
+      "tip": {"fr": "Prends d'abord le Randomazzo dans la Tour de Gallo : c'est lui qui ouvre les arcanes.", "en": "First take the Randomazzo in Gallo Tower: it is what opens the arcanas."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-arcana-card-guide/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-secret-unlocks-characters-weapons-arcana-levels/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-arcana-vampire-survivors/"}
+      ]
+    },
+    {
+      "achievement": "ReachLV99WithArca",
+      "tip": {"fr": "Prends d'abord le Randomazzo dans la Tour de Gallo : c'est lui qui ouvre les arcanes.", "en": "First take the Randomazzo in Gallo Tower: it is what opens the arcanas."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-arcana-card-guide/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-secret-unlocks-characters-weapons-arcana-levels/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-arcana-vampire-survivors/"}
+      ]
+    },
+    {
+      "achievement": "ReachLV99WithImelda",
+      "tip": {"fr": "Prends d'abord le Randomazzo dans la Tour de Gallo : c'est lui qui ouvre les arcanes.", "en": "First take the Randomazzo in Gallo Tower: it is what opens the arcanas."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-arcana-card-guide/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-secret-unlocks-characters-weapons-arcana-levels/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-arcana-vampire-survivors/"}
+      ]
+    },
+    {
+      "achievement": "ReachLV99WithGennaro",
+      "tip": {"fr": "Prends d'abord le Randomazzo dans la Tour de Gallo : c'est lui qui ouvre les arcanes.", "en": "First take the Randomazzo in Gallo Tower: it is what opens the arcanas."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-arcana-card-guide/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-secret-unlocks-characters-weapons-arcana-levels/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-arcana-vampire-survivors/"}
+      ]
+    },
+    {
+      "achievement": "FindCoffinStage4",
+      "tip": {"fr": "Le cercueil est signalé par un point d'interrogation sur la carte. Bats ses gardiens pour l'ouvrir.", "en": "The coffin is shown as a question mark on the map. Beat its guards to open it."},
+      "spoiler": {"fr": "Tu trouveras un miroir : traverse-le, le cercueil est derrière.", "en": "You will find a mirror: go through it, the coffin is behind."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/open-coffins-vampire-survivors/"},
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-how-to-unlock-shadow-pinion-and-what-it-does/"}
+      ]
+    },
+    {
+      "achievement": "ReachLV99WithConcetta",
+      "tip": {"fr": "Prends d'abord le Randomazzo dans la Tour de Gallo : c'est lui qui ouvre les arcanes.", "en": "First take the Randomazzo in Gallo Tower: it is what opens the arcanas."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-arcana-card-guide/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-secret-unlocks-characters-weapons-arcana-levels/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-arcana-vampire-survivors/"}
+      ]
+    },
+    {
+      "achievement": "EvolveGatti",
+      "tip": {"fr": "Il te faut l'arme au niveau maximum et le Masque de pierre, puis un coffre lâché par un boss après la dixième minute.", "en": "You need the weapon at max level and the Stone Mask, then a chest dropped by a boss after minute ten."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-weapon-evolutions-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/vampire-survivors-weapon-evolution/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-weapon-evolution/"}
+      ]
+    },
+    {
+      "achievement": "EvolveShadow",
+      "tip": {"fr": "Il te faut l'arme au niveau maximum et l'objet Ailes, puis un coffre lâché par un boss après la dixième minute.", "en": "You need the weapon at max level and the Wings, then a chest dropped by a boss after minute ten."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-weapon-evolutions-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/vampire-survivors-weapon-evolution/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-weapon-evolution/"}
+      ]
+    },
+    {
+      "achievement": "Survive31MinutesInLibrary",
+      "tip": {"fr": "Prends d'abord le Randomazzo dans la Tour de Gallo : c'est lui qui ouvre les arcanes.", "en": "First take the Randomazzo in Gallo Tower: it is what opens the arcanas."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-arcana-card-guide/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-secret-unlocks-characters-weapons-arcana-levels/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-arcana-vampire-survivors/"}
+      ]
+    },
+    {
+      "achievement": "BuyGlassMask",
+      "tip": {"fr": "Va au niveau Clair de lune : c'est là qu'il se trouve.", "en": "Go to Moongolow: that is where it is."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-how-to-see-the-final-fireworks/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-endless-mode-vampire-survivors/"}
+      ]
+    },
+    {
+      "achievement": "ReachLV99WithPasqualina",
+      "tip": {"fr": "Prends d'abord le Randomazzo dans la Tour de Gallo : c'est lui qui ouvre les arcanes.", "en": "First take the Randomazzo in Gallo Tower: it is what opens the arcanas."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-arcana-card-guide/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-secret-unlocks-characters-weapons-arcana-levels/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-arcana-vampire-survivors/"}
+      ]
+    },
+    {
+      "achievement": "Survive31MinutesInTower",
+      "tip": {"fr": "Prends d'abord le Randomazzo dans la Tour de Gallo : c'est lui qui ouvre les arcanes.", "en": "First take the Randomazzo in Gallo Tower: it is what opens the arcanas."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-arcana-card-guide/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-secret-unlocks-characters-weapons-arcana-levels/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-arcana-vampire-survivors/"}
+      ]
+    },
+    {
+      "achievement": "FindYellowSign",
+      "tip": {"fr": "Tout part du niveau Clair de lune : survis à ta partie jusqu'à la quinzième minute.", "en": "It all starts in Moongolow: survive your run until minute fifteen."},
+      "spoiler": {"fr": "Tu es alors envoyé dans un niveau secret. N'y combats pas : cours vers l'est pour prendre la relique.", "en": "You are then sent to a secret stage. Do not fight there: run east to grab the relic."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/329942/article/vampire-survivors-how-to-unlock-stage-5-capella-magna-final-level-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/beat-holy-forbidden-vampire-survivors/"},
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-how-to-see-the-final-fireworks/"}
+      ]
+    },
+    {
+      "achievement": "ObtainTheInfiniteCorridor",
+      "tip": {"fr": "C'est l'évolution de l'Aiguille de pendule. L'arme et ses deux objets doivent être au niveau maximum.", "en": "It is the evolution of the Clock Lancet. The weapon and its two items must be at max level."},
+      "spoiler": {"fr": "Les deux objets sont l'anneau d'argent et l'anneau d'or.", "en": "The two items are the Silver Ring and the Gold Ring."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-weapon-evolutions-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/vampire-survivors-weapon-evolution/"}
+      ]
+    },
+    {
+      "achievement": "ObtainTheCrimsonShroud",
+      "tip": {"fr": "C'est l'évolution du Laurier. L'arme et ses deux objets doivent être au niveau maximum.", "en": "It is the evolution of the Laurel. The weapon and its two items must be at max level."},
+      "spoiler": {"fr": "Les deux objets sont Metaglio Left et Metaglio Right.", "en": "The two items are Metaglio Left and Metaglio Right."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-weapon-evolutions-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/vampire-survivors-weapon-evolution/"}
+      ]
+    },
+    {
+      "achievement": "ReachLV99WithAntonio",
+      "tip": {"fr": "Prends d'abord le Randomazzo dans la Tour de Gallo : c'est lui qui ouvre les arcanes.", "en": "First take the Randomazzo in Gallo Tower: it is what opens the arcanas."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-arcana-card-guide/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-secret-unlocks-characters-weapons-arcana-levels/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-arcana-vampire-survivors/"}
+      ]
+    },
+    {
+      "achievement": "Survive31MinutesInForest",
+      "tip": {"fr": "Prends d'abord le Randomazzo dans la Tour de Gallo : c'est lui qui ouvre les arcanes.", "en": "First take the Randomazzo in Gallo Tower: it is what opens the arcanas."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-arcana-card-guide/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-secret-unlocks-characters-weapons-arcana-levels/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-arcana-vampire-survivors/"}
+      ]
+    },
+    {
+      "achievement": "EvolveWind",
+      "tip": {"fr": "Commence par faire évoluer le Fouet en Larme de sang : c'est l'arme évoluée qu'il faut fusionner.", "en": "Start by evolving the Whip into Bloody Tear: you must unite the evolved weapon."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-weapon-evolutions-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/vampire-survivors-weapon-evolution/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-weapon-evolution/"}
+      ]
+    },
+    {
+      "achievement": "ReachLV99WithPorta",
+      "tip": {"fr": "Prends d'abord le Randomazzo dans la Tour de Gallo : c'est lui qui ouvre les arcanes.", "en": "First take the Randomazzo in Gallo Tower: it is what opens the arcanas."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-arcana-card-guide/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-secret-unlocks-characters-weapons-arcana-levels/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-arcana-vampire-survivors/"}
+      ]
+    },
+    {
+      "achievement": "Survive31MinutesInDairyPlant",
+      "tip": {"fr": "Prends d'abord le Randomazzo dans la Tour de Gallo : c'est lui qui ouvre les arcanes.", "en": "First take the Randomazzo in Gallo Tower: it is what opens the arcanas."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-arcana-card-guide/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-secret-unlocks-characters-weapons-arcana-levels/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-arcana-vampire-survivors/"}
+      ]
+    },
+    {
+      "achievement": "FindGrimoire",
+      "tip": {"fr": "Il t'attend dans la Bibliothèque : suis la flèche verte.", "en": "It waits in the Inlaid Library: follow the green arrow."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-how-to-see-the-final-fireworks/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/find-grim-grimoire-vampire-survivors/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-secret-unlocks-characters-weapons-arcana-levels/"}
+      ]
+    },
+    {
+      "achievement": "FindGouda",
+      "tip": {"fr": "Dans l'Usine laitière, suis la flèche verte depuis le départ.", "en": "In the Dairy Plant, follow the green arrow from the start."},
+      "sources": [
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-secret-unlocks-characters-weapons-arcana-levels/"},
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-how-to-see-the-final-fireworks/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-endless-mode-vampire-survivors/"}
+      ]
+    },
+    {
+      "achievement": "FindGGospel",
+      "tip": {"fr": "Il se gagne à la toute fin de la Cappella Magna.", "en": "You earn it at the very end of the Cappella Magna."},
+      "spoiler": {"fr": "Bats le dernier boss du niveau et ramasse ce qu'il laisse.", "en": "Beat the last boss of the stage and pick up what it leaves."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-how-to-see-the-final-fireworks/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-secret-unlocks-characters-weapons-arcana-levels/"}
+      ]
+    },
+    {
+      "achievement": "ReachLV99WithDommario",
+      "tip": {"fr": "Prends d'abord le Randomazzo dans la Tour de Gallo : c'est lui qui ouvre les arcanes.", "en": "First take the Randomazzo in Gallo Tower: it is what opens the arcanas."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-arcana-card-guide/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-secret-unlocks-characters-weapons-arcana-levels/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-arcana-vampire-survivors/"}
+      ]
+    },
+    {
+      "achievement": "ReachLV99WithPugnala",
+      "tip": {"fr": "Prends d'abord le Randomazzo dans la Tour de Gallo : c'est lui qui ouvre les arcanes.", "en": "First take the Randomazzo in Gallo Tower: it is what opens the arcanas."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-arcana-card-guide/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-secret-unlocks-characters-weapons-arcana-levels/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-arcana-vampire-survivors/"}
+      ]
+    },
+    {
+      "achievement": "FindForbiddenScroll",
+      "tip": {"fr": "Il faut battre le gros monstre des Catacombes.", "en": "You must beat the big monster of The Bone Zone."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-how-to-see-the-final-fireworks/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-secret-unlocks-characters-weapons-arcana-levels/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-endless-mode-vampire-survivors/"}
+      ]
+    },
+    {
+      "achievement": "ReachLV99WithChristine",
+      "tip": {"fr": "Prends d'abord le Randomazzo dans la Tour de Gallo : c'est lui qui ouvre les arcanes.", "en": "First take the Randomazzo in Gallo Tower: it is what opens the arcanas."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-arcana-card-guide/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-secret-unlocks-characters-weapons-arcana-levels/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-arcana-vampire-survivors/"}
+      ]
+    },
+    {
+      "achievement": "ReachLV99WithClerici",
+      "tip": {"fr": "Prends d'abord le Randomazzo dans la Tour de Gallo : c'est lui qui ouvre les arcanes.", "en": "First take the Randomazzo in Gallo Tower: it is what opens the arcanas."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-arcana-card-guide/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-secret-unlocks-characters-weapons-arcana-levels/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-arcana-vampire-survivors/"}
+      ]
+    },
+    {
+      "achievement": "ReachLV99WithPoe",
+      "tip": {"fr": "Prends d'abord le Randomazzo dans la Tour de Gallo : c'est lui qui ouvre les arcanes.", "en": "First take the Randomazzo in Gallo Tower: it is what opens the arcanas."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-arcana-card-guide/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-secret-unlocks-characters-weapons-arcana-levels/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-arcana-vampire-survivors/"}
+      ]
+    },
+    {
+      "achievement": "EvolveBracelet",
+      "tip": {"fr": "Aucun objet à trouver : monte simplement chaque version au niveau 6, son maximum.", "en": "No item to find: just bring each version to level 6, its maximum."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-weapon-evolutions-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/vampire-survivors-weapon-evolution/"}
+      ]
+    },
+    {
+      "achievement": "ObtainGraciasMirror",
+      "tip": {"fr": "Ramasse d'abord toutes les reliques normales des niveaux : elles ouvrent un niveau secret.", "en": "First collect every standard relic from the stages: they open a secret stage."},
+      "spoiler": {"fr": "Le miroir s'obtient dans la Machine eudaimoniaque.", "en": "The mirror is found in the Eudaimonia Machine."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-how-to-see-the-final-fireworks/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/inverse-mode-vampire-survivors/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-secret-unlocks-characters-weapons-arcana-levels/"}
+      ]
+    },
+    {
+      "achievement": "ObtainSeventhTrumpet",
+      "tip": {"fr": "Il faut entrer deux fois dans le niveau secret qu'ouvrent les reliques.", "en": "You must enter twice the secret stage opened by the relics."},
+      "spoiler": {"fr": "Retourne à la Machine eudaimoniaque après avoir joué une partie avec le Miroir de Gracia.", "en": "Go back to the Eudaimonia Machine after playing a run with Gracia's Mirror."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-how-to-see-the-final-fireworks/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-secret-unlocks-characters-weapons-arcana-levels/"}
+      ]
+    },
+    {
+      "achievement": "GreatestJubilee",
+      "tip": {"fr": "La toute dernière étape : elle vient après toutes les reliques des niveaux.", "en": "The very last step: it comes after every relic from the stages."},
+      "spoiler": {"fr": "Joue une partie avec chacune des deux reliques de la Machine eudaimoniaque, puis reviens-y une troisième fois et bats le boss.", "en": "Play a run with each of the two relics from the Eudaimonia Machine, then go back a third time and beat the boss."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-how-to-see-the-final-fireworks/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-secret-unlocks-characters-weapons-arcana-levels/"}
+      ]
+    },
+    {
+      "achievement": "MOON03_EvolveSilverWind",
+      "tip": {"fr": "Il te faut l'arme et l'objet Pummarola, tous au niveau maximum, puis un coffre de boss.", "en": "You need the weapon and the Pummarola, all at max level, then a boss chest."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/vampire-survivors-weapon-evolution/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-weapon-evolution/"}
+      ]
+    },
+    {
+      "achievement": "MOON05_EvolveFourSeasons",
+      "tip": {"fr": "Il te faut l'arme et les objets Épinards et Candélabrador, tous au niveau maximum, puis un coffre de boss.", "en": "You need the weapon and the Spinach and the Candelabrador, all at max level, then a boss chest."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/vampire-survivors-weapon-evolution/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-weapon-evolution/"}
+      ]
+    },
+    {
+      "achievement": "MOON07_EvolveSummonNight",
+      "tip": {"fr": "Il te faut l'arme et le Duplicateur, tous au niveau maximum, puis un coffre de boss.", "en": "You need the weapon and the Duplicator, all at max level, then a boss chest."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/vampire-survivors-weapon-evolution/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-weapon-evolution/"}
+      ]
+    },
+    {
+      "achievement": "MOON09_EvolveMirageRobe",
+      "tip": {"fr": "Il te faut l'arme et l'objet qui élargit la zone de ramassage, tous deux au niveau maximum, puis un coffre après la dixième minute.", "en": "You need the weapon and the Attractorb, both at max level, then a chest after minute ten."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/108-bocce-vampire-survivors/"},
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-how-to-unlock-and-evolve-mirage-robe/"}
+      ]
+    },
+    {
+      "achievement": "MOON10_Survive15McCoy",
+      "tip": {"fr": "Il faut d'abord débloquer tous les autres personnages de l'extension, en faisant évoluer leurs armes l'une après l'autre.", "en": "You must first unlock every other character of the expansion by evolving their weapons one after the other."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/108-bocce-vampire-survivors/"},
+        {"name": "VGKami", "url": "https://vgkami.com/vampire-survivors-how-to-unlock-and-evolve-mirage-robe/"}
+      ]
+    },
+    {
+      "achievement": "MOON15_EvolveNightSword",
+      "tip": {"fr": "Il te faut l'arme et le Masque de pierre, tous au niveau maximum, puis un coffre de boss.", "en": "You need the weapon and the Stone Mask, all at max level, then a boss chest."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/vampire-survivors-weapon-evolution/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-weapon-evolution/"}
+      ]
+    },
+    {
+      "achievement": "MOON17_EvolveBubbles",
+      "tip": {"fr": "Il te faut l'arme et l'objet Reliure magique, tous au niveau maximum, puis un coffre de boss.", "en": "You need the weapon and the Spellbinder, all at max level, then a boss chest."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/vampire-survivors-weapon-evolution/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/vampire-survivors-weapon-evolution/"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "appid": 1954200,
+  "game": "Kena: Bridge of Spirits",
+  "checked": "2026-12-27",
+  "hidden": {
+    "ACH_ABILITY_BOW": {"fr": "Chasseur dans la forêt", "en": "Hunter in the Forest"},
+    "ACH_ABILITY_BOMB": {"fr": "Maîtrisez votre pouvoir", "en": "Harness Your Power"},
+    "ACH_ABILITY_DASH": {"fr": "Traversée", "en": "Crossing Over"},
+    "ACH_RELIC_KNIFE": {"fr": "Peur de Taro", "en": "Taro's Fear"},
+    "ACH_RELIC_LANTERN": {"fr": "Regret de Taro", "en": "Taro's Regret"},
+    "ACH_RELIC_FOOD_OFFERING": {"fr": "Amour de Taro", "en": "Taro's Love"},
+    "ACH_RELIC_OX": {"fr": "Amour d’Adira", "en": "Adira's Love"},
+    "ACH_RELIC_HAMMER": {"fr": "Peur d’Adira", "en": "Adira's Fear"},
+    "ACH_RELIC_VILLAGE_HEART": {"fr": "Regret d’Adira", "en": "Adira's Regret"},
+    "ACH_RELIC_VILLAGE_CREST": {"fr": "Amour de Toshi", "en": "Toshi's Love"},
+    "ACH_RELIC_INCENSE": {"fr": "Peur de Toshi", "en": "Toshi's Fear"},
+    "ACH_RELIC_HARPOON": {"fr": "Regret de Toshi", "en": "Toshi's Regret"},
+    "ACH_BOSS_TARO": {"fr": "Guide des esprits", "en": "Spirit Guide"},
+    "ACH_BOSS_WOODSMITH": {"fr": "Un marteau lourd", "en": "A Heavy Hammer"},
+    "ACH_BOSS_TOSHI": {"fr": "Un chef marche tout seul", "en": "A Leader Walks Alone"},
+    "ACH_BOSS_ROT_GOD": {"fr": "Restaurer l’équilibre", "en": "Restore Balance"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_ABILITY_BOW",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/kena-bridge-of-spirits-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ABILITY_BOMB",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/kena-bridge-of-spirits-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ABILITY_DASH",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/kena-bridge-of-spirits-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_HERO_ROT",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/kena-bridge-of-spirits-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_LOCATION_FARM",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/kena-bridge-of-spirits-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_LOCATION_MOUNTAIN",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/kena-bridge-of-spirits-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHALLENGE_MOTH",
+      "tip": {"fr": "Attends que la phalène vole bas, puis lance ta bombe.", "en": "Wait for the moth to fly low, then throw your bomb."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/kena-bridge-of-spirits-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_DIFFICULTY_MASTER",
+      "tip": {"fr": "Il faut deux parties : cette difficulté ne s'ouvre qu'après avoir fini le jeu une première fois, dans le mode de ton choix.", "en": "It takes two playthroughs: this difficulty only opens once you have finished the game, on any other mode."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/kena-bridge-of-spirits-master-spirit-guide-trophy-exploit/"}
+      ]
+    }
+  ]
+}

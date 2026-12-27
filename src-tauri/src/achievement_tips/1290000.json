@@ -1,0 +1,72 @@
+{
+  "appid": 1290000,
+  "game": "PowerWash Simulator",
+  "checked": "2026-12-27",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "TROPHY_8",
+      "tip": {"fr": "Nettoie-les à 100 % avant de toucher au reste : un autre élément terminé en premier et c'est perdu.", "en": "Clean them to 100% before touching anything else: finish another part first and it is lost."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/powerwash-simulator-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/powerwash-simulator-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_11",
+      "tip": {"fr": "Nettoie-les à 100 % avant de toucher au reste : un autre élément terminé en premier et c'est perdu.", "en": "Clean them to 100% before touching anything else: finish another part first and it is lost."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/powerwash-simulator-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/powerwash-simulator-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_12",
+      "tip": {"fr": "Avant d'y toucher, vérifie qu'il ne reste vraiment rien d'autre à nettoyer.", "en": "Before you touch them, make sure there is really nothing else left to clean."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/powerwash-simulator-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/powerwash-simulator-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_15",
+      "tip": {"fr": "Nettoie-les à 100 % avant de toucher au reste : un autre élément terminé en premier et c'est perdu.", "en": "Clean them to 100% before touching anything else: finish another part first and it is lost."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/powerwash-simulator-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/powerwash-simulator-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_19",
+      "tip": {"fr": "Reste sur place et laisse-le tourner devant toi : le travail vient à toi.", "en": "Stand still and let it turn in front of you: the work comes to you."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/powerwash-simulator-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/powerwash-simulator-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_21",
+      "tip": {"fr": "Avant d'y toucher, vérifie qu'il ne reste vraiment rien d'autre à nettoyer.", "en": "Before you touch them, make sure there is really nothing else left to clean."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/powerwash-simulator-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/powerwash-simulator-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_24",
+      "tip": {"fr": "Nettoie-les à 100 % avant de toucher au reste : un autre élément terminé en premier et c'est perdu.", "en": "Clean them to 100% before touching anything else: finish another part first and it is lost."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/powerwash-simulator-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/powerwash-simulator-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_35",
+      "tip": {"fr": "Chaque mission donne jusqu'à 5 étoiles : il en faut 30 finies à 100 %.", "en": "Each job gives up to 5 stars: you need 30 of them done at 100%."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/powerwash-simulator-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/powerwash-simulator-trophy-guide/"}
+      ]
+    }
+  ]
+}

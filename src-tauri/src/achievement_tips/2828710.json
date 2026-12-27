@@ -1,0 +1,123 @@
+{
+  "appid": 2828710,
+  "game": "Valor Mortis",
+  "checked": "2026-12-27",
+  "hidden": {
+    "Vanquisher": {"fr": "Bannière déchirée", "en": "Torn Banner"},
+    "TheSilencerOfIron": {"fr": "Ultima Ratio Regum", "en": "Ultima Ratio Regum"},
+    "NotACatPerson": {"fr": "Réfractaire aux félins", "en": "Not a Cat Person"},
+    "Quixotry": {"fr": "Donquichottisme", "en": "Quixotry"},
+    "MyDyingBride": {"fr": "Les noces funèbres", "en": "My Dying Bride"},
+    "TrueOath": {"fr": "Serment sacré", "en": "True Oath"},
+    "LamentOfTheLimbs": {"fr": "Lamentation du corps muté", "en": "Lament of The Limbs"},
+    "Birdwatcher": {"fr": "Ornithologue", "en": "Birdwatcher"},
+    "NoMercy": {"fr": "Coup de grâce", "en": "Coup de Grâce"},
+    "Behemoth": {"fr": "Béhémoth", "en": "Behemoth"},
+    "SelfSlain": {"fr": "À son image", "en": "In His Own Image"},
+    "DoctorsLittleHelper": {"fr": "Remède amer", "en": "The Bitter Cure"},
+    "BloodAndWine": {"fr": "Du sang et du vin", "en": "Blood and Wine"},
+    "KingOfBees": {"fr": "La main dans le sac", "en": "Hand in the Jar"},
+    "AggressiveReconnaissance": {"fr": "Reconnaissance offensive", "en": "Aggressive Reconnaissance"},
+    "TheBookOfBeasts": {"fr": "Le bestiaire", "en": "The Book of Beasts"}
+  },
+  "tips": [
+    {
+      "achievement": "ArsenalAbsolute",
+      "tip": {"fr": "Vient presque tout seul avec l'histoire : elles servent à avancer.", "en": "Comes almost on its own with the story: you need them to move on."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valor-mortis-how-to-unlock-all-39-achievements-and-trophies/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-all-achievements-trophy-list/"}
+      ]
+    },
+    {
+      "achievement": "GunOfGlory",
+      "tip": {"fr": "Une seule suffit : garde tes matériaux rares pour la même, du début à la fin.", "en": "One is enough: keep your rare materials for the same one, from start to finish."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valor-mortis-how-to-unlock-all-39-achievements-and-trophies/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-all-achievements-trophy-list/"}
+      ]
+    },
+    {
+      "achievement": "FinalForm",
+      "tip": {"fr": "Une seule suffit : garde tes matériaux rares pour la même, du début à la fin.", "en": "One is enough: keep your rare materials for the same one, from start to finish."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valor-mortis-how-to-unlock-all-39-achievements-and-trophies/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-all-achievements-trophy-list/"}
+      ]
+    },
+    {
+      "achievement": "SteelSanctified",
+      "tip": {"fr": "Une seule suffit : garde tes matériaux rares pour la même, du début à la fin.", "en": "One is enough: keep your rare materials for the same one, from start to finish."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valor-mortis-how-to-unlock-all-39-achievements-and-trophies/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-all-achievements-trophy-list/"}
+      ]
+    },
+    {
+      "achievement": "LethalVelocity",
+      "tip": {"fr": "Pars d'un mur ou d'un point de grappin placé au-dessus d'un groupe d'ennemis faibles.", "en": "Start from a wall or a grapple point above a group of weak enemies."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valor-mortis-how-to-unlock-all-39-achievements-and-trophies/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-all-achievements-trophy-list/"}
+      ]
+    },
+    {
+      "achievement": "DanceOfTheDuelist",
+      "tip": {"fr": "Choisis un ennemi lent du début du jeu, n'attaque pas, et contente-toi de parer.", "en": "Pick a slow enemy from early in the game, do not attack, and only parry."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valor-mortis-how-to-unlock-all-39-achievements-and-trophies/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-all-achievements-trophy-list/"}
+      ]
+    },
+    {
+      "achievement": "StatueOfInsanity",
+      "tip": {"fr": "Garde la transmutation de stase sur lui sans lâcher, jusqu'à ce qu'il soit figé.", "en": "Keep the Stasis Transmutation on him without letting go, until he is frozen solid."},
+      "spoiler": {"fr": "C'est le sergent Gaspard Dubois, un gros ennemi avec des canons dans le corps.", "en": "He is Sergeant Gaspard Dubois, a big enemy with cannons in his body."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valor-mortis-how-to-unlock-all-39-achievements-and-trophies/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-all-achievements-trophy-list/"}
+      ]
+    },
+    {
+      "achievement": "AbyssalEviction",
+      "tip": {"fr": "Il faut la transmutation de bouclier. Attire l'ennemi au bord du vide, puis frappe.", "en": "You need the Shield Transmutation. Lure the enemy to the edge of a drop, then strike."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valor-mortis-how-to-unlock-all-39-achievements-and-trophies/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-all-achievements-trophy-list/"}
+      ]
+    },
+    {
+      "achievement": "GodsTrigger",
+      "tip": {"fr": "Vise des ennemis isolés qui ne t'ont pas vu, et prends ton temps.", "en": "Aim at lone enemies who have not seen you, and take your time."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valor-mortis-how-to-unlock-all-39-achievements-and-trophies/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-all-achievements-trophy-list/"}
+      ]
+    },
+    {
+      "achievement": "AbyssAccepted",
+      "tip": {"fr": "Saute dans le vide, c'est tout.", "en": "Walk off into the void, that is all."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valor-mortis-how-to-unlock-all-39-achievements-and-trophies/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-all-achievements-trophy-list/"}
+      ]
+    },
+    {
+      "achievement": "JustInTime",
+      "tip": {"fr": "Vide tes fioles, puis laisse un petit ennemi te blesser tout près d'une lanterne. Surtout, ne te soigne pas.", "en": "Empty your flasks, then let a weak enemy hurt you right next to a Lantern. Above all, do not heal."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valor-mortis-how-to-unlock-all-39-achievements-and-trophies/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-all-achievements-trophy-list/"}
+      ]
+    },
+    {
+      "achievement": "KingOfBees",
+      "tip": {"fr": "Quête secondaire du chapitre 5. Elle commence par un papier à ramasser.", "en": "A side quest in Chapter 5. It starts with a paper to pick up."},
+      "spoiler": {"fr": "Le papier est près du pont.", "en": "The paper is by the bridge."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valor-mortis-how-to-unlock-all-39-achievements-and-trophies/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-all-achievements-trophy-list/"}
+      ]
+    }
+  ]
+}

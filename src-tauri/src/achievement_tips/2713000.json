@@ -1,0 +1,125 @@
+{
+  "appid": 2713000,
+  "game": "Resonance: A Plague Tale Legacy",
+  "checked": "2026-12-27",
+  "hidden": {
+    "ACH_01": {"fr": "Liens de sang", "en": "Blood ties"},
+    "ACH_02": {"fr": "Félons", "en": "Felons"},
+    "ACH_03": {"fr": "Ceux avant nous", "en": "Those before us"},
+    "ACH_04": {"fr": "De l'Enfer il s'éleva", "en": "From hell it rose"},
+    "ACH_05": {"fr": "La Désolation il causa", "en": "Desolation it wrought"},
+    "ACH_06": {"fr": "Ce qui se terre", "en": "What Lies Beneath"},
+    "ACH_07": {"fr": "La Mort il sema", "en": "Death it sowed"},
+    "ACH_08": {"fr": "Résonance", "en": "Resonance"},
+    "ACH_09": {"fr": "Quand vient la nuit", "en": "Night has come"},
+    "ACH_10": {"fr": "Chemins parallèles", "en": "Parallel paths"},
+    "ACH_11": {"fr": "Patera", "en": "Patera"},
+    "ACH_12": {"fr": "L'ultime lueur", "en": "Fading Light"},
+    "ACH_13": {"fr": "À l'unisson", "en": "As One"},
+    "ACH_24": {"fr": "Force excessive", "en": "Excessive force"},
+    "ACH_28": {"fr": "Ils étaient humains", "en": "They were people"},
+    "ACH_31": {"fr": "Réfraction", "en": "Refraction"},
+    "ACH_32": {"fr": "Poisson-appât", "en": "Baitfish"},
+    "ACH_34": {"fr": "In extremis", "en": "Close call"},
+    "ACH_35": {"fr": "Imprévisible", "en": "Unpredictable"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_14",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/resonance-a-plague-tale-legacy-full-trophy-and-achievement-list/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/resonance-a-plague-tale-legacy-all-trophies-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_18",
+      "missable": true,
+      "tip": {"fr": "Le seul succès ratable. Il faut 165 points de compétence dans la même partie : ramasse tout ce qui brille, le choix des chapitres ne les garde pas.", "en": "The only achievement you can miss. You need 165 skill points in one run: pick up everything that glimmers, chapter select does not keep them."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/resonance-a-plague-tale-legacy-full-trophy-and-achievement-list/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/resonance-a-plague-tale-legacy-all-trophies-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_19",
+      "tip": {"fr": "Il y en a cinq. Ils comptent aussi pour les charmes.", "en": "There are five. They also count as charms."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/resonance-a-plague-tale-legacy-full-trophy-and-achievement-list/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/resonance-a-plague-tale-legacy-all-trophies-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_20",
+      "tip": {"fr": "Des ennemis lâchent des couteaux : ramasses-en un et garde-le pour un archer.", "en": "Enemies drop knives: pick one up and keep it for an archer."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/resonance-a-plague-tale-legacy-full-trophy-and-achievement-list/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/resonance-a-plague-tale-legacy-all-trophies-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_21",
+      "tip": {"fr": "Place-toi pour qu'un soldat soit entre vous quand la brute lance ses attaques rouges.", "en": "Stand so that a soldier is between you when the brute starts its red attacks."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/resonance-a-plague-tale-legacy-full-trophy-and-achievement-list/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/resonance-a-plague-tale-legacy-all-trophies-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_24",
+      "tip": {"fr": "Laisse-le t'attraper exprès, puis lance ton attaque concentrée.", "en": "Let it grab you on purpose, then use your Focus Attack."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/resonance-a-plague-tale-legacy-full-trophy-and-achievement-list/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/resonance-a-plague-tale-legacy-all-trophies-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_25",
+      "tip": {"fr": "Dès que tu trouves une lame, équipe-la et tue un ennemi avec.", "en": "As soon as you find a blade, equip it and kill one enemy with it."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/resonance-a-plague-tale-legacy-all-trophies-achievements-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/resonance-a-plague-tale-legacy-full-trophy-and-achievement-list/"}
+      ]
+    },
+    {
+      "achievement": "ACH_26",
+      "tip": {"fr": "Lance les bouteilles que tu trouves au sol, à chaque combat.", "en": "Throw the bottles you find on the ground, in every fight."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/resonance-a-plague-tale-legacy-full-trophy-and-achievement-list/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/resonance-a-plague-tale-legacy-all-trophies-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_27",
+      "tip": {"fr": "Un coup de pied suffit. Combats près du vide dès que tu peux.", "en": "A kick is enough. Fight close to a drop whenever you can."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/resonance-a-plague-tale-legacy-full-trophy-and-achievement-list/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/resonance-a-plague-tale-legacy-all-trophies-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_28",
+      "tip": {"fr": "Il y en a surtout vers la fin. Éclaire tous ceux que tu croises, le compte vient presque tout seul.", "en": "Most of them are near the end. Shine a light on all those you meet and the count comes almost by itself."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/resonance-a-plague-tale-legacy-full-trophy-and-achievement-list/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/resonance-a-plague-tale-legacy-all-trophies-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_33",
+      "tip": {"fr": "Au début du chapitre 3, va dans le mauvais sens et longe la plage.", "en": "At the start of Chapter 3, go the wrong way and follow the beach."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/resonance-a-plague-tale-legacy-full-trophy-and-achievement-list/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/resonance-a-plague-tale-legacy-all-trophies-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_36",
+      "tip": {"fr": "C'est au chapitre 2. Reste jusqu'à la fin du spectacle.", "en": "It is in Chapter 2. Stay until the show is over."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/resonance-a-plague-tale-legacy-full-trophy-and-achievement-list/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/resonance-a-plague-tale-legacy-all-trophies-achievements-guide/"}
+      ]
+    }
+  ]
+}

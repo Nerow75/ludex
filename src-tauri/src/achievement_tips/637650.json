@@ -1,0 +1,275 @@
+{
+  "appid": 637650,
+  "game": "Final Fantasy XV",
+  "checked": "2026-12-27",
+  "hidden": {
+    "ACH_1": {"fr": "Duel dans la capitale", "en": "Insomnia's Waking Nightmare"},
+    "ACH_2": {"fr": "Le départ", "en": "Departure"},
+    "ACH_3": {"fr": "Reprendre la route", "en": "No Turning Back"},
+    "ACH_4": {"fr": "Un vaste monde", "en": "The Open World"},
+    "ACH_5": {"fr": "Une légende ressuscitée", "en": "Living Legend"},
+    "ACH_6": {"fr": "Des nuages noirs à l'horizon", "en": "Dark Clouds"},
+    "ACH_7": {"fr": "Une nouvelle résolution", "en": "A Way Forward"},
+    "ACH_8": {"fr": "Voyage à trois", "en": "Party of Three"},
+    "ACH_9": {"fr": "Mettre les voiles", "en": "Seaworthy"},
+    "ACH_10": {"fr": "La croisée des destins", "en": "Callings"},
+    "ACH_11": {"fr": "L'étoffe des rois", "en": "The Heart of a King"},
+    "ACH_12": {"fr": "Le piège", "en": "In the Dark"},
+    "ACH_13": {"fr": "Un monde sur le déclin", "en": "End of Days"},
+    "ACH_14": {"fr": "L'heure de la revanche", "en": "Redemption"},
+    "ACH_15": {"fr": "Le retour du roi élu", "en": "Homecoming"},
+    "ACH_16": {"fr": "Le roi élu", "en": "Chosen King"},
+    "ACH_19": {"fr": "Pilote de Regalia", "en": "Regalia Pilot"},
+    "ACH_21": {"fr": "Digne héritier", "en": "Faithful Heir"},
+    "ACH_42": {"fr": "Photobombe", "en": "Immortal Photobomb"},
+    "ACH_50": {"fr": "Dompteur de tortue", "en": "Tortoise Toppler"},
+    "ACH_55": {"fr": "Transcendance", "en": "Transcendence"},
+    "ACH_63": {"fr": "Dompteur de vouivre", "en": "The Dragoonslayer"},
+    "ACH_66": {"fr": "Un amour tragique", "en": "Love Turned Tragic"},
+    "ACH_71": {"fr": "Nouveaux frères d'armes", "en": "Royal Retinue Rumble"},
+    "ACH_72": {"fr": "Devoir accompli", "en": "Cleaving a Path"},
+    "ACH_73": {"fr": "Que la lumière soit !", "en": "Let There Be Light"},
+    "ACH_77": {"fr": "Lumière perdue", "en": "A Noble Sacrifice"},
+    "ACH_79": {"fr": "Destin alternatif", "en": "Another Path"},
+    "ACH_80": {"fr": "Leçon d'humilité", "en": "A New Protagonist"},
+    "ACH_81": {"fr": "Jeune capitaine", "en": "Maiden Voyage"},
+    "ACH_82": {"fr": "Le dieu des eaux", "en": "Narwhal Watching"},
+    "ACH_85": {"fr": "Le véritable pouvoir des rois", "en": "The Power Within"},
+    "ACH_86": {"fr": "Triple triomphe", "en": "Tri-Headed Triumph"},
+    "ACH_87": {"fr": "Victoire suprême", "en": "Through the Dimensional Rift"},
+    "ACH_91": {"fr": "Le Sauveur déchu", "en": "Fallen Savior"},
+    "ACH_92": {"fr": "Tout feu, tout flamme", "en": "The Pyreburner's Keeper"},
+    "ACH_93": {"fr": "Le roi des dæmons", "en": "King of the Daemons"},
+    "ACH_94": {"fr": "La fin du cauchemar", "en": "The Nightmare Ends"},
+    "ACH_95": {"fr": "Expert en arts dæmoniques", "en": "Mastering the Darkness"},
+    "ACH_96": {"fr": "Domination totale", "en": "Insomnia Insurgence"},
+    "ACH_97": {"fr": "Le retour du premier roi du Lucis", "en": "Return of the Founder King"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_1",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/83363/article/final-fantasy-15-all-achievements-trophies-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_2",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/83363/article/final-fantasy-15-all-achievements-trophies-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_3",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/83363/article/final-fantasy-15-all-achievements-trophies-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_4",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/83363/article/final-fantasy-15-all-achievements-trophies-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_5",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/83363/article/final-fantasy-15-all-achievements-trophies-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_6",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/83363/article/final-fantasy-15-all-achievements-trophies-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_7",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/83363/article/final-fantasy-15-all-achievements-trophies-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_8",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/83363/article/final-fantasy-15-all-achievements-trophies-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_9",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/83363/article/final-fantasy-15-all-achievements-trophies-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_10",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/83363/article/final-fantasy-15-all-achievements-trophies-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_11",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/83363/article/final-fantasy-15-all-achievements-trophies-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_12",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/83363/article/final-fantasy-15-all-achievements-trophies-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_13",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/83363/article/final-fantasy-15-all-achievements-trophies-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_14",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/83363/article/final-fantasy-15-all-achievements-trophies-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_15",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/83363/article/final-fantasy-15-all-achievements-trophies-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_16",
+      "tip": {"fr": "Ce combat arrive au chapitre 14, tu ne peux pas passer à côté. Pense juste à la difficulté.", "en": "This fight comes in Chapter 14 and you cannot walk past it. Just mind the difficulty."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/83363/article/final-fantasy-15-all-achievements-trophies-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_17",
+      "tip": {"fr": "Vient tout seul, dès les premières heures.", "en": "Comes on its own, in the first hours."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/83363/article/final-fantasy-15-all-achievements-trophies-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_18",
+      "tip": {"fr": "Possible à partir du chapitre 3 : l'éleveur de chocobos te demande d'abord deux quêtes.", "en": "Possible from Chapter 3: the chocobo rancher asks you for two quests first."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/83363/article/final-fantasy-15-all-achievements-trophies-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_19",
+      "tip": {"fr": "C'est pour après l'histoire : inutile de chercher avant d'avoir vu la fin.", "en": "This one is for after the story: no need to look before you have seen the ending."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/83363/article/final-fantasy-15-all-achievements-trophies-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_21",
+      "tip": {"fr": "Une partie arrive avec l'histoire. Les autres sont facultatives et se cherchent dans le monde ouvert.", "en": "Some come with the story. The others are optional and wait in the open world."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/83363/article/final-fantasy-15-all-achievements-trophies-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_26",
+      "tip": {"fr": "Cette aptitude monte en marchant : elle avance toute seule pendant l'aventure.", "en": "This skill grows as you walk: it moves forward on its own during the adventure."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/83363/article/final-fantasy-15-all-achievements-trophies-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_27",
+      "tip": {"fr": "Chaque photo prise compte. Débloque vite la technique qui permet d'en prendre en plein combat.", "en": "Every photo taken counts. Unlock early the technique that takes some in the middle of a fight."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/83363/article/final-fantasy-15-all-achievements-trophies-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_30",
+      "tip": {"fr": "Seule la distance parcourue compte. Marche beaucoup, le reste vient avec le temps.", "en": "Only the distance you cover counts. Walk a lot, the rest comes with time."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/83363/article/final-fantasy-15-all-achievements-trophies-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_31",
+      "tip": {"fr": "Chaque photo prise compte. Débloque vite la technique qui permet d'en prendre en plein combat.", "en": "Every photo taken counts. Unlock early the technique that takes some in the middle of a fight."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/83363/article/final-fantasy-15-all-achievements-trophies-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_33",
+      "tip": {"fr": "Rien à préparer : cela vient en combattant, au fil de l'histoire.", "en": "Nothing to prepare: it comes from fighting, along the story."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/83363/article/final-fantasy-15-all-achievements-trophies-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_41",
+      "tip": {"fr": "Cherche le flipper dans un restaurant. Il y en a un dès le début du jeu.", "en": "Look for the pinball machine in a restaurant. You can find one early in the game."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/83363/article/final-fantasy-15-all-achievements-trophies-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_42",
+      "tip": {"fr": "C'est du hasard, possible à partir du chapitre 5. Prompto prend la photo tout seul.", "en": "It is down to luck, and possible from Chapter 5. Prompto takes the photo on his own."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/83363/article/final-fantasy-15-all-achievements-trophies-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_50",
+      "tip": {"fr": "Garde ce combat pour après l'histoire : c'est l'un des plus durs du jeu.", "en": "Keep this fight for after the story: it is one of the hardest in the game."},
+      "spoiler": {"fr": "La quête vient de la mécanicienne du garage Hammerhead.", "en": "The quest comes from the mechanic at the Hammerhead garage."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/83363/article/final-fantasy-15-all-achievements-trophies-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    }
+  ]
+}

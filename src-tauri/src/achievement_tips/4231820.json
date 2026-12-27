@@ -1,0 +1,143 @@
+{
+  "appid": 4231820,
+  "game": "Castlevania: Belmont's Curse",
+  "checked": "2026-12-27",
+  "hidden": {
+    "1": {"fr": "Bon sang ne saurait mentir", "en": "Blood Tells"},
+    "2": {"fr": "Tout feu tout flamme", "en": "Flammable or inflammable?"},
+    "3": {"fr": "Vipère au poing", "en": "Snakes speared in the ruins"},
+    "4": {"fr": "Le Roi est mort, vive le Roi", "en": "The King is dead, long live the King"},
+    "5": {"fr": "Le Principe de Talos", "en": "Talos Aversion"},
+    "6": {"fr": "Sang pour sang", "en": "Blood for Blood"},
+    "7": {"fr": "Tuer... la mort ?", "en": "Death... killed?"},
+    "8": {"fr": "Tout ce qui brille n'est pas or", "en": "All that glitters is not gold."},
+    "9": {"fr": "Sacré Graal", "en": "I am Arthur, King of the Britons"},
+    "10": {"fr": "Succuber à ses blessures...", "en": "Succubued to her wounds..."},
+    "11": {"fr": "L'ombre d'elle-même", "en": "Shadow Work"},
+    "12": {"fr": "L'héritière d'Hector", "en": "Finish Hector's work"},
+    "13": {"fr": "Die monster! You don't belong in this world!", "en": "Die monster! You don't belong in this world!"},
+    "19": {"fr": "La fin des Belmont", "en": "Belmont's fall"},
+    "20": {"fr": "La traque continue", "en": "The hunt goes on"},
+    "21": {"fr": "La malédiction est levée", "en": "Curse lifted"},
+    "29": {"fr": "Véritable Belmont", "en": "True Belmont"}
+  },
+  "tips": [
+    {
+      "achievement": "2",
+      "tip": {"fr": "Il faut monter tout en haut.", "en": "You have to climb all the way up."},
+      "spoiler": {"fr": "Au sommet de la tour, dans la première région.", "en": "At the top of the tower, in the first region."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/castlevania-belmont-s-curse-achievements-and-trophies-list-all-29/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/castlevania-belmonts-curse"}
+      ]
+    },
+    {
+      "achievement": "3",
+      "tip": {"fr": "Il faut descendre sous terre.", "en": "You have to go underground."},
+      "spoiler": {"fr": "Passe par le cimetière.", "en": "Go through the cemetery."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/castlevania-belmont-s-curse-achievements-and-trophies-list-all-29/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/castlevania-belmonts-curse"}
+      ]
+    },
+    {
+      "achievement": "4",
+      "tip": {"fr": "Ce n'est pas un combat.", "en": "It is not a fight."},
+      "spoiler": {"fr": "Va au palais de justice et sers-toi de la balance.", "en": "Go to the Palace of Justice and use the scales."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/castlevania-belmont-s-curse-achievements-and-trophies-list-all-29/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/castlevania-belmonts-curse"}
+      ]
+    },
+    {
+      "achievement": "9",
+      "tip": {"fr": "Ce combat est facultatif et ne vient pas tout seul : c'est à toi de le déclencher.", "en": "This fight is optional and does not come on its own: you have to trigger it."},
+      "spoiler": {"fr": "À Notre-Dame, reviens devant l'épée plantée avec le bon sort équipé, et essaie de la prendre.", "en": "In Notre-Dame, come back to the sword in the stone with the right spell equipped, and try to take it."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/castlevania-belmont-s-curse-achievements-and-trophies-list-all-29/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/castlevania-belmonts-curse"}
+      ]
+    },
+    {
+      "achievement": "15",
+      "tip": {"fr": "Il y en a 28 : sept familles de quatre armes.", "en": "There are 28: seven families of four weapons."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/castlevania-belmont-s-curse-achievements-and-trophies-list-all-29/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/castlevania-belmonts-curse"}
+      ]
+    },
+    {
+      "achievement": "16",
+      "tip": {"fr": "Il y a sept familles. Dès qu'une arme d'une nouvelle famille passe, prends-la.", "en": "There are seven families. As soon as you see a weapon from a new one, take it."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/castlevania-belmont-s-curse-achievements-and-trophies-list-all-29/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/castlevania-belmonts-curse"}
+      ]
+    },
+    {
+      "achievement": "17",
+      "tip": {"fr": "Vient en avançant dans l'histoire.", "en": "Comes as you move through the story."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/castlevania-belmont-s-curse-achievements-and-trophies-list-all-29/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/castlevania-belmonts-curse"}
+      ]
+    },
+    {
+      "achievement": "18",
+      "tip": {"fr": "Regarde en l'air, vers la toute fin du jeu.", "en": "Look up, near the very end of the game."},
+      "spoiler": {"fr": "La cachette est au plafond de la salle juste avant le dernier boss.", "en": "The hiding place is in the ceiling of the room right before the last boss."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/castlevania-belmont-s-curse-achievements-and-trophies-list-all-29/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/castlevania-belmonts-curse"}
+      ]
+    },
+    {
+      "achievement": "19",
+      "tip": {"fr": "Vient sans doute tout seul la première fois : joue normalement.", "en": "It most likely comes on its own the first time: just play."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/castlevania-belmont-s-curse-achievements-and-trophies-list-all-29/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/castlevania-belmonts-curse"}
+      ]
+    },
+    {
+      "achievement": "24",
+      "tip": {"fr": "Il y a 24 fragments de vie et 24 de mana. Quatre du même type donnent une augmentation.", "en": "There are 24 health fragments and 24 mana ones. Four of the same kind make one upgrade."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/castlevania-belmont-s-curse-achievements-and-trophies-list-all-29/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/castlevania-belmonts-curse"}
+      ]
+    },
+    {
+      "achievement": "25",
+      "tip": {"fr": "Vient tout seul en explorant.", "en": "Comes on its own as you explore."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/castlevania-belmont-s-curse-achievements-and-trophies-list-all-29/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/castlevania-belmonts-curse"}
+      ]
+    },
+    {
+      "achievement": "27",
+      "tip": {"fr": "Il y en a 34. Active chacun dès que tu le vois.", "en": "There are 34. Activate each one as soon as you see it."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/castlevania-belmont-s-curse-achievements-and-trophies-list-all-29/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/castlevania-belmonts-curse"}
+      ]
+    },
+    {
+      "achievement": "28",
+      "tip": {"fr": "Vient tout seul en explorant.", "en": "Comes on its own as you explore."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/castlevania-belmont-s-curse-achievements-and-trophies-list-all-29/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/castlevania-belmonts-curse"}
+      ]
+    },
+    {
+      "achievement": "29",
+      "tip": {"fr": "Garde un fouet en main et utilise les deux sur le même ennemi, jusqu'à ce qu'il tombe.", "en": "Keep a whip in hand and use both on the same enemy until it falls."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/castlevania-belmont-s-curse-achievements-and-trophies-list-all-29/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/castlevania-belmonts-curse"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "appid": 3527290,
+  "game": "PEAK",
+  "checked": "2026-12-27",
+  "hidden": {
+    "RuleZeroBadge": {"fr": "BADGE RÈGLE N°0", "en": "Rule Zero Badge"}
+  },
+  "tips": [
+    {
+      "achievement": "KnotTyingBadge",
+      "tip": {"fr": "Le lance-corde compte aussi, pas seulement les bobines posées à la main.", "en": "The rope launcher counts too, not only the spools you place by hand."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-achievements-in-peak/"}
+      ]
+    },
+    {
+      "achievement": "BeachcomberBadge",
+      "tip": {"fr": "Il faut atteindre le feu de camp en haut de la zone.", "en": "You need to reach the campfire at the top of the area."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-achievements-in-peak/"}
+      ]
+    },
+    {
+      "achievement": "TrailblazerBadge",
+      "tip": {"fr": "Il faut atteindre le feu de camp en haut de la zone.", "en": "You need to reach the campfire at the top of the area."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-achievements-in-peak/"}
+      ]
+    },
+    {
+      "achievement": "AlpinistBadge",
+      "tip": {"fr": "Il faut atteindre le feu de camp en haut de la zone.", "en": "You need to reach the campfire at the top of the area."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-achievements-in-peak/"}
+      ]
+    },
+    {
+      "achievement": "VolcanologyBadge",
+      "tip": {"fr": "Il faut atteindre le feu de camp en haut de la zone.", "en": "You need to reach the campfire at the top of the area."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-achievements-in-peak/"}
+      ]
+    },
+    {
+      "achievement": "ToxicologyBadge",
+      "tip": {"fr": "Le total s'additionne d'une partie à l'autre : inutile de tout faire en une fois.", "en": "The total adds up from one run to the next: no need to do it all at once."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-achievements-in-peak/"}
+      ]
+    },
+    {
+      "achievement": "EsotericaBadge",
+      "tip": {"fr": "Cherche les valises anciennes, ou une statue ancienne : ce sont les deux façons d'en obtenir un.", "en": "Look for ancient luggage, or an ancient statue: these are the two ways to get one."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-achievements-in-peak/"}
+      ]
+    },
+    {
+      "achievement": "BalloonBadge",
+      "tip": {"fr": "Choisis la difficulté la plus douce, elle compte aussi. Prends ton temps.", "en": "Pick the gentlest difficulty, it counts too. Take your time."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-achievements-in-peak/"}
+      ]
+    },
+    {
+      "achievement": "LeaveNoTraceBadge",
+      "tip": {"fr": "Ni corde, ni piton, ni réchaud. Les haricots magiques et les champignons-plateformes sont permis.", "en": "No rope, piton or stove. Magic beans and shelf mushrooms are allowed."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-achievements-in-peak/"}
+      ]
+    },
+    {
+      "achievement": "GourmandBadge",
+      "tip": {"fr": "Un aliment par zone, ou presque. Cuis et mange chacun dès que tu le trouves, l'ordre ne compte pas.", "en": "About one food per area. Cook and eat each one as you find it, the order does not matter."},
+      "spoiler": {"fr": "Noix de coco sur la plage, à casser en la lançant. Baie jaune dans les Alpes. Œuf dans un nid de la Caldera. Le miel est dans les ruches.", "en": "Coconut on the SHORE, throw it to break it. Yellow berry in the ALPINE. Egg in a nest in the CALDERA. Honeycomb is in the beehives."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-the-gourmand-badge-achievement-peak/"}
+      ]
+    },
+    {
+      "achievement": "SurvivalistBadge",
+      "tip": {"fr": "Choisis la difficulté la plus douce, elle compte aussi. Prends ton temps.", "en": "Pick the gentlest difficulty, it counts too. Take your time."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-achievements-in-peak/"}
+      ]
+    },
+    {
+      "achievement": "AnimalSerenadingBadge",
+      "tip": {"fr": "Le clairon est sur le lieu du crash, au départ. Garde-le avec toi.", "en": "The bugle is at the crash site, at the start. Keep it with you."},
+      "spoiler": {"fr": "Les capybaras se baignent dans les Alpes.", "en": "The capybaras bathe in the ALPINE."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-achievements-in-peak/"}
+      ]
+    },
+    {
+      "achievement": "MentorshipBadge",
+      "tip": {"fr": "Prends beaucoup d'avance sur tout ton groupe, puis attends.", "en": "Get far ahead of your whole group, then wait."},
+      "spoiler": {"fr": "Vise 200 m d'écart : le chef scout vient te chercher.", "en": "Aim for a 200 m gap: the Scoutmaster comes for you."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-achievements-in-peak/"}
+      ]
+    },
+    {
+      "achievement": "AscenderBadge",
+      "tip": {"fr": "Le total s'additionne d'une partie à l'autre. Il vient tout seul en jouant.", "en": "The total adds up from one run to the next. It comes by itself as you play."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-achievements-in-peak/"}
+      ]
+    },
+    {
+      "achievement": "BookwormBadge",
+      "tip": {"fr": "Ce sont des parchemins à ouvrir pendant tes ascensions, souvent près d'un feu de camp.", "en": "They are scrolls to open during your climbs, often near a campfire."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-find-scoutmaster-myres-journal-entries-in-peak-bookworm-badge-achievement/"}
+      ]
+    },
+    {
+      "achievement": "NomadBadge",
+      "tip": {"fr": "Il faut atteindre le feu de camp en haut du plateau.", "en": "You need to reach the campfire at the top of the MESA."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-new-badges-in-peak-mesa-update/"}
+      ]
+    },
+    {
+      "achievement": "CoolCucumberBadge",
+      "tip": {"fr": "Passe d'une ombre à l'autre jusqu'au feu de camp du plateau.", "en": "Go from one shady spot to the next until the MESA campfire."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-new-badges-in-peak-mesa-update/"}
+      ]
+    },
+    {
+      "achievement": "NeedlepointBadge",
+      "tip": {"fr": "Il en faut cinq en même temps, puis il faut les retirer.", "en": "You need five at the same time, then you must pull them off."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-new-badges-in-peak-mesa-update/"}
+      ]
+    },
+    {
+      "achievement": "AeronauticsBadge",
+      "tip": {"fr": "Les ballons se trouvent dans les valises. Il en faut six, tous accrochés en même temps.", "en": "Balloons are found in luggage. You need six, all attached at the same time."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-aeronautics-badge-in-peak-achieve-flight/"}
+      ]
+    },
+    {
+      "achievement": "TwentyFourKaratBadge",
+      "tip": {"fr": "L'objet à offrir se trouve sur le plateau. Il faut ensuite le porter très loin.", "en": "The thing to offer is in the MESA. You then have to carry it very far."},
+      "spoiler": {"fr": "Prends l'idole dorée dans la tombe, sous le plateau, et jette-la dans la lave de la Fournaise.", "en": "Take the golden idol from the TOMB under the MESA and throw it into the lava at The Kiln."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-new-badges-in-peak-mesa-update/"}
+      ]
+    },
+    {
+      "achievement": "ResourcefulnessBadge",
+      "tip": {"fr": "Laisse monter ta faim très haut. Tes amis ont l'air appétissants.", "en": "Let your hunger get very high. Your friends look tasty."},
+      "spoiler": {"fr": "Vers 70 % de faim, tu peux manger un ami inconscient.", "en": "At around 70% hunger, you can eat an unconscious friend."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-new-badges-in-peak-mesa-update/"}
+      ]
+    },
+    {
+      "achievement": "MegaentomologyBadge",
+      "tip": {"fr": "Il vit dans un grand trou de sable, avec une valise au milieu comme appât. Laisse-toi mordre, puis remonte.", "en": "It lives in a large sand pit, with luggage in the middle as bait. Let it bite you, then climb out."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-new-badges-in-peak-mesa-update/"}
+      ]
+    },
+    {
+      "achievement": "AstronomyBadge",
+      "tip": {"fr": "Garde les jumelles : c'est avec elles qu'il faut le regarder, une fois sur le plateau.", "en": "Keep the binoculars: use them to look at it, once in the MESA."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-new-badges-in-peak-mesa-update/"}
+      ]
+    },
+    {
+      "achievement": "ForestryBadge",
+      "tip": {"fr": "Le vent souffle fort ici : accroche-toi pendant les rafales, puis grimpe jusqu'au bout de la zone.", "en": "The wind is strong here: hold on during the gusts, then climb to the end of the area."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-earn-all-new-badges-in-peak-the-roots-update/"}
+      ]
+    },
+    {
+      "achievement": "TreadLightlyBadge",
+      "tip": {"fr": "Contourne les nuages de spores. Garde de quoi te soigner pour faire redescendre la jauge.", "en": "Go around the spore clouds. Keep healing items to bring the bar back down."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-earn-all-new-badges-in-peak-the-roots-update/"}
+      ]
+    },
+    {
+      "achievement": "UndeadEncounterBadge",
+      "tip": {"fr": "Le remède pousse au sol, dans la même zone.", "en": "The cure grows on the ground, in the same area."},
+      "spoiler": {"fr": "Mange une racine médicinale ou une mandragore avant que la jauge de spores soit pleine.", "en": "Eat a Medicinal Root or a Mandrake before the spores bar is full."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-earn-all-new-badges-in-peak-the-roots-update/"}
+      ]
+    },
+    {
+      "achievement": "AdvancedMycologyBadge",
+      "tip": {"fr": "Elles poussent toutes dans les Racines, au hasard. Goûte chaque nouvelle couleur que tu croises.", "en": "They all grow in the ROOTS, at random. Taste every new colour you come across."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-earn-all-new-badges-in-peak-the-roots-update/"}
+      ]
+    },
+    {
+      "achievement": "DisasterResponseBadge",
+      "tip": {"fr": "Le grappin se trouve dans les valises. Ouvre-les toutes et garde-le jusqu'au premier accident.", "en": "The Rescue Claw is found in luggage. Open them all and keep it until the first accident."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-earn-all-new-badges-in-peak-the-roots-update/"}
+      ]
+    },
+    {
+      "achievement": "CompetitiveEatingBadge",
+      "tip": {"fr": "Les hot-dogs sont aux feux de camp. En solo, garde-les d'un feu à l'autre jusqu'à en avoir trois.", "en": "Hot dogs are at the campfires. When solo, carry them from one fire to the next until you have three."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-earn-all-new-badges-in-peak-the-roots-update/"}
+      ]
+    },
+    {
+      "achievement": "AppliedEsotericaBadge",
+      "tip": {"fr": "Il faut un livre rare, puis un ami vraiment mort, pas seulement évanoui.", "en": "You need a rare book, then a friend who is really dead, not just passed out."},
+      "spoiler": {"fr": "Le livre des ossements vient d'une valise ancienne ou d'une statue ancienne.", "en": "The Book of Bones comes from ancient luggage or an ancient statue."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-earn-all-new-badges-in-peak-the-roots-update/"}
+      ]
+    },
+    {
+      "achievement": "MycoacrobaticsBadge",
+      "tip": {"fr": "Plus tu tombes de haut sur le champignon, plus tu rebondis. Cherche-en un sous une falaise.", "en": "The higher you fall from onto the mushroom, the higher you bounce. Look for one under a cliff."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-earn-all-new-badges-in-peak-the-roots-update/"}
+      ]
+    },
+    {
+      "achievement": "CryptogastronomyBadge",
+      "tip": {"fr": "Elles poussent au sol, dans les Racines. Elles crient et endorment tout le monde : cuis-la vite.", "en": "They grow on the ground, in the ROOTS. They scream and make everyone drowsy: cook it quickly."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-earn-all-new-badges-in-peak-the-roots-update/"}
+      ]
+    }
+  ]
+}

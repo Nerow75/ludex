@@ -1,0 +1,395 @@
+{
+  "appid": 1903340,
+  "game": "Clair Obscur: Expedition 33",
+  "checked": "2026-12-27",
+  "hidden": {
+    "SPRING_MEADOWS": {"fr": "Vallons fleuris", "en": "Spring Meadows"},
+    "FLYING_WATERS": {"fr": "Océan suspendu", "en": "Flying Waters"},
+    "ANCIENT_SANCTUARY": {"fr": "Sanctuaire ancien", "en": "Ancient Sanctuary"},
+    "GESTRAL_VILLAGE": {"fr": "Village de Gestrals", "en": "Gestral Village"},
+    "ESQUIES_NEST": {"fr": "Nid d'Esquie", "en": "Esquie's Nest"},
+    "STONE_WAVE_CLIFFS": {"fr": "Falaises de Rochevague", "en": "Stone Wave Cliffs"},
+    "FORGOTTEN_BATTLEFIELD": {"fr": "Terres oubliées", "en": "Forgotten Battlefield"},
+    "GRANDIS_STATION": {"fr": "Gare de Monoco", "en": "Monoco's Station"},
+    "OLD_LUMIERE": {"fr": "Vieille Lumière", "en": "Old Lumière"},
+    "FIRST_AXON": {"fr": "Premier Axon", "en": "First Axon"},
+    "SECOND_AXON": {"fr": "Second Axon", "en": "Second Axon"},
+    "MONOLITH": {"fr": "Monolithe", "en": "Monolith"},
+    "PAINTRESS": {"fr": "Peintresse", "en": "Paintress"},
+    "BACK_TO_LUMIERE": {"fr": "Retour à Lumière", "en": "Back to Lumière"},
+    "THE_END": {"fr": "Fin", "en": "The End"},
+    "ESQUIE_UPGRADES": {"fr": "Avion, train et sous-marin", "en": "Plane, Train, and Submarine"},
+    "NEVRON_QUESTS": {"fr": "Aider l'ennemi", "en": "Aiding the Enemy"},
+    "SIMON": {"fr": "Enfin la paix", "en": "Peace At Last"},
+    "GESTRAL_BEACH": {"fr": "Les jeux des Gestrals", "en": "Gestral Games"},
+    "CLEA": {"fr": "Clea", "en": "Clea"},
+    "ENDLESS_TOWER": {"fr": "« Éternelle »", "en": "“Endless”"},
+    "LOST_GESTRALS": {"fr": "Les Gestrals Perdus", "en": "Lost Gestrals"},
+    "SERPENPHARE": {"fr": "À on", "en": "À On"},
+    "SPRONG": {"fr": "Sprong", "en": "Sprong"},
+    "PAINTING_WORKSHOP": {"fr": "Noir et blanc", "en": "Noir et Blanc"},
+    "SCIEL_RELATIONSHIP": {"fr": "Sciel", "en": "Sciel"},
+    "MONOCO_RELATIONSHIP": {"fr": "Monoco", "en": "Monoco"},
+    "MAELLE_RELATIONSHIP": {"fr": "Maelle", "en": "Maelle"},
+    "LUNE_RELATIONSHIP": {"fr": "Lune", "en": "Lune"},
+    "ESQUIE_RELATIONSHIP": {"fr": "Esquie", "en": "Esquie"},
+    "LUNE_STAINS": {"fr": "Rythme parfait", "en": "Perfect Flow"},
+    "MAELLE_STANCES": {"fr": "Synergie", "en": "Synergy"},
+    "SCIEL_FORETELL": {"fr": "Maximisation", "en": "Maximisation"},
+    "VERSO_PERFECTION": {"fr": "Perfection", "en": "Perfection"},
+    "MONOCO_WHEEL": {"fr": "Contrôle de la roue", "en": "Wheel Control"},
+    "PETANK_ALPHA": {"fr": "Carreau parfait", "en": "Carreau Parfait"},
+    "ALL_MONOCO_SKILLS": {"fr": "Collection de pieds", "en": "Feet Collection"},
+    "ALL_CHARACTERS": {"fr": "Expédition 33", "en": "Expedition 33"},
+    "LVL3_GRADIENT_ATTACK": {"fr": "Maîtrise de la chroma", "en": "Chroma Proficiency"},
+    "ESQUIE_UNLOCK": {"fr": "Légende", "en": "Legend"}
+  },
+  "tips": [
+    {
+      "achievement": "LUMIERE",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "SPRING_MEADOWS",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "FLYING_WATERS",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ANCIENT_SANCTUARY",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "GESTRAL_VILLAGE",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ESQUIES_NEST",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "STONE_WAVE_CLIFFS",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "FORGOTTEN_BATTLEFIELD",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "GRANDIS_STATION",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "OLD_LUMIERE",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "FIRST_AXON",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "SECOND_AXON",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "MONOLITH",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "PAINTRESS",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "BACK_TO_LUMIERE",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "THE_END",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "JOURNALS",
+      "tip": {"fr": "L'un d'eux demande une clé, à prendre dès le prologue. Fouille bien la fête avant de partir.", "en": "One of them needs a key, to be picked up as early as the prologue. Search the festival well before you leave."},
+      "spoiler": {"fr": "C'est la vieille clé.", "en": "It is the Old Key."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "NEVRON_QUESTS",
+      "tip": {"fr": "Quand une de ces créatures te parle, finis sa demande avant toute autre chose. Ne l'attaque surtout pas avant : sa quête serait perdue.", "en": "When one of these creatures talks to you, finish its request before anything else. Do not attack it first: the quest would be lost."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/17263-clair-obscur-expedition-33-all-nevron-quests"}
+      ]
+    },
+    {
+      "achievement": "SIMON",
+      "tip": {"fr": "Un des combats les plus durs, à garder pour la toute fin. Reviens avec un très haut niveau et un équipement bien réglé.", "en": "One of the hardest fights, best kept for the very end. Come back at a very high level with a well tuned build."},
+      "spoiler": {"fr": "Il attend au fond des Brouillons de Renoir.", "en": "He waits at the bottom of Renoir's Drafts."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "GESTRAL_BEACH",
+      "tip": {"fr": "Chaque jeu se trouve sur une plage différente de la carte du monde. Fais le tour des côtes.", "en": "Each game sits on a different beach of the world map. Follow the coastline."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "CLEA",
+      "tip": {"fr": "Un combat facultatif de la fin du jeu : il s'ouvre seulement quand tu peux voler au-dessus de la carte.", "en": "An optional late-game fight: it only opens once you can fly over the map."},
+      "spoiler": {"fr": "Cherche le manoir volant, sur la carte du continent.", "en": "Look for the Flying Manor on the Continent map."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/clair-obscur-expedition-33-monolith/"}
+      ]
+    },
+    {
+      "achievement": "ENDLESS_TOWER",
+      "tip": {"fr": "Un défi de fin de jeu, avec les combats les plus durs. Garde-le pour après l'histoire.", "en": "A late-game challenge with the toughest fights. Save it for after the story."},
+      "spoiler": {"fr": "Tu y accèdes en volant avec Esquie.", "en": "You reach it by flying with Esquie."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "SERPENPHARE",
+      "tip": {"fr": "Il vole au-dessus de la mer : reviens quand tu sais voler.", "en": "It flies above the sea: come back once you can fly."},
+      "spoiler": {"fr": "Cherche-le dans le ciel, près du cimetière de bateaux.", "en": "Look for it in the sky, near the Boat Graveyard."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/clair-obscur-expedition-33-monolith/"}
+      ]
+    },
+    {
+      "achievement": "PAINTING_WORKSHOP",
+      "tip": {"fr": "L'atelier a trois entrées, à trois endroits de la carte. Il faut passer par les trois.", "en": "The workshop has three entrances, in three places on the map. You need to go through all of them."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "WEAPON_FIRST_UPGRADE",
+      "tip": {"fr": "Pas possible au tout début : un personnage doit d'abord rejoindre le camp. Parle-lui ensuite pour améliorer ton arme.", "en": "Not possible at the very start: someone has to join your camp first. Then talk to them to upgrade your weapon."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "WEAPON_FULL_UPGRADE",
+      "tip": {"fr": "Le niveau maximum est 33. Le dernier palier demande un catalyseur de chroma parfait, qu'on trouve surtout en fin de jeu : ne disperse pas tes matériaux.", "en": "The maximum level is 33. The last step takes a Perfect Chroma Catalyst, mostly found late in the game: do not spread your materials thin."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "FIRST_LUMINA_POINT",
+      "tip": {"fr": "Possible dès que le personnage qui gère les améliorations a rejoint le camp.", "en": "Possible as soon as the person who handles upgrades has joined your camp."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "LEVEL_33",
+      "tip": {"fr": "Vient tout seul en jouant : il suffit de ne pas éviter les combats.", "en": "Comes on its own as you play: just do not skip fights."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "LEVEL_99",
+      "tip": {"fr": "Il faut enchaîner les combats après l'histoire. Aucun succès ne dépend de la difficulté : baisse-la pour aller plus vite.", "en": "You have to chain fights after the story. No achievement depends on the difficulty: lower it to go faster."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "GUSTAVE_OVERCHARGE",
+      "missable": true,
+      "tip": {"fr": "Attaque, esquive et pare pour charger son bras jusqu'à 10 sur 10. Garde le coup pour le moment où la barre jaune sous la vie de l'ennemi est presque pleine.", "en": "Attack, dodge and parry to charge his arm up to 10 out of 10. Save the hit for when the yellow bar under the enemy's health is almost full."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "MAELLE_STANCES",
+      "tip": {"fr": "Trois étapes : une compétence qui la met en posture de virtuose, une marque posée sur l'ennemi, puis Percée sur cette même cible.", "en": "Three steps: a skill that puts her in Virtuose Stance, a Mark on the enemy, then Percée on that same target."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "SCIEL_FORETELL",
+      "tip": {"fr": "Empile les 20 Présages sur un seul ennemi, sans les consommer. Attends la phase de Crépuscule, puis dépense-les tous d'un coup.", "en": "Stack all 20 Foretell on one enemy without spending them. Wait for Twilight, then consume them all at once."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "PETANK_ALPHA",
+      "tip": {"fr": "Il se trouve dans un coin éloigné de la carte du monde : reviens quand tu sais voler.", "en": "It sits in a remote corner of the world map: come back once you can fly."},
+      "spoiler": {"fr": "Cherche à l'est du continent.", "en": "Search the east of the Continent."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ALL_MONOCO_SKILLS",
+      "tip": {"fr": "Garde-le dans le groupe de combat : il apprend des ennemis que tu bats avec lui. Aucune compétence n'est ratable, tu peux finir à la fin du jeu.", "en": "Keep him in the fighting party: he learns from the enemies you beat with him. No skill is missable, so you can finish this at the end of the game."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ALL_CHARACTERS",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "LVL3_GRADIENT_ATTACK",
+      "tip": {"fr": "Il faut d'abord débloquer une attaque de ce niveau, en montant ta relation avec un personnage. Choisis ensuite un long combat pour remplir la jauge.", "en": "You first need to unlock an attack of that level by raising your relationship with a character. Then pick a long fight to fill the gauge."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/clair-obscur-expedition-33-monolith/"}
+      ]
+    },
+    {
+      "achievement": "PAINT_CAGE",
+      "tip": {"fr": "Trois serrures brillent autour de la sphère. Trouve-les et tire dessus : elle s'ouvre après la troisième.", "en": "Three locks glow around the cage. Find them and shoot them: it opens after the third."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "BREAK",
+      "tip": {"fr": "Remplis la barre jaune sous la vie de l'ennemi, puis lance une compétence capable de briser.", "en": "Fill the yellow bar under the enemy's health, then use a skill that can Break."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "NO_DAMAGE_BOSS",
+      "tip": {"fr": "Choisis un des premiers boss, facile à lire, et pare ou esquive tout. Sauvegarde juste avant pour pouvoir recommencer.", "en": "Pick one of the first bosses, one that is easy to read, and parry or dodge everything. Save right before so you can try again."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "OPTIONAL_CAMP",
+      "tip": {"fr": "Reviens souvent au camp et va voir tes compagnons : ces scènes ne se lancent pas toutes seules.", "en": "Go back to camp often and check on your companions: these scenes do not start on their own."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ESQUIE_UNLOCK",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "LUMIERE_MIME",
+      "missable": true,
+      "tip": {"fr": "Pendant le prologue seulement. Explore la grande place avant d'aller au port.", "en": "During the prologue only. Explore the big square before heading to the harbour."},
+      "spoiler": {"fr": "Il est à droite de la petite scène, dans un coin.", "en": "He is to the right of the small stage, in a corner."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    }
+  ]
+}

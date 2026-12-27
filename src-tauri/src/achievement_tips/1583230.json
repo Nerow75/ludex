@@ -1,0 +1,71 @@
+{
+  "appid": 1583230,
+  "game": "High on Life",
+  "checked": "2026-12-27",
+  "hidden": {
+    "ACH_NOT_KENNY": {"fr": "Traitement de valeur", "en": "Playing Favorites"},
+    "ACH_HUMAN_HAVEN": {"fr": "Appât de suite", "en": "Sequel-Bait"},
+    "ACH_STANS_STUFF": {"fr": "Foutre de Stan porté jusqu'à la fin", "en": "Carried Stan's Load To Completion"},
+    "ACH_COLLECT_ALL_TRADING_CARDS": {"fr": "Cartonné", "en": "Cardbored"},
+    "ACH_DEFEAT_MUX": {"fr": "Mux Ado à propos de l’expédition", "en": "Mux Ado About Shipping"},
+    "ACH_KNIFEY_EXECUTE_BLOAT": {"fr": "On est venus, on a tronçonné et on a vaincu", "en": "We Came, We Chainsaw, We Conquered"},
+    "ACH_TOXXO_BATH": {"fr": "Se baigner avec un extraterrestre géant nu", "en": "Bathe With A Giant Nude Alien"},
+    "ACH_PARASITE_PASSENGER_LOVE": {"fr": "Tomber amoureux d’un parasite", "en": "Fall In Love With A Parasite"},
+    "ACH_PLAY_ALL_CHEEKS_SCENARIOS": {"fr": "Rencontrer Frasier de Frasier", "en": "Meet Frasier from Frasier"},
+    "ACH_FIND_ALL_LANDMARKS": {"fr": "Vue du sel", "en": "See Salt"},
+    "ACH_FIND_ALL_PACKAGES": {"fr": "Voleur de colis", "en": "Porch Pirate"},
+    "ACH_CHARGED_BALL_KILLS": {"fr": "C’est B.A.L.L., les amis", "en": "That's B.A.L.L., Folks"},
+    "ACH_RIDDLE_MASTER": {"fr": "Comme le père Noël", "en": "It's Like The Santa Clause"},
+    "ACH_HARPER_GLOB_SHOT_KILLS": {"fr": "Harper ? Je la connais à peine !", "en": "Harper? I Barely Know Her!"},
+    "ACH_MAKE_A_WISH": {"fr": "Donner tout votre argent", "en": "Give Away All Your Money"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_MOPLET_BOSS",
+      "missable": true,
+      "tip": {"fr": "Finis la prime de Douglas avant celle de Krubis : il te faut Sweezy en main en arrivant aux bureaux.", "en": "Finish Douglas's bounty before Krubis's: you need Sweezy in hand when you reach the offices."},
+      "spoiler": {"fr": "Garde Sweezy équipée devant la réception, puis choisis la réponse où tu te présentes comme le nouveau patron.", "en": "Keep Sweezy equipped at the reception desk, then pick the answer where you say you are the new boss."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/missable-achievements-high-on-life-how-to-get-all/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/high-on-life-gunning-for-your-jobs-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_APPLEBEES_BILL",
+      "missable": true,
+      "tip": {"fr": "Avant de quitter le restaurant, retourne à ta table et prends l'addition. L'histoire n'y passe qu'une fois.", "en": "Before leaving the restaurant, go back to your table and pick up the bill. The story only goes there once."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/missable-achievements-high-on-life-how-to-get-all/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/high-on-life-eatin-good-in-the-neighbourhood-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_NOT_KENNY",
+      "missable": true,
+      "tip": {"fr": "Tout se joue à la fin du dernier combat : change d'arme avant d'interagir.", "en": "It is decided at the end of the last fight: switch weapons before you interact."},
+      "spoiler": {"fr": "Une fois le boss battu, prends en main n'importe quel autre Gatlien que Kenny, puis interagis.", "en": "Once the boss is beaten, hold any Gatlian other than Kenny, then interact."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/missable-achievements-high-on-life-how-to-get-all/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/high-on-life-playing-favorites-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_ALEC_COUNTDOWN",
+      "tip": {"fr": "Regarde la télé de la maison à chaque retour : l'émission ne passe pas toujours. Quand elle tombe, reste jusqu'au bout.", "en": "Check the TV at home each time you come back: the show is not always on. When it is, stay until the end."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/high-on-life-achievements-guide-how-to-100/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/high-on-life-epic-legendary-prize-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_STANS_STUFF",
+      "missable": true,
+      "tip": {"fr": "Un achat à faire en ville avant la dernière mission, puis à garder sur toi jusqu'au bout.", "en": "Something to buy in town before the last mission, then keep on you until the end."},
+      "spoiler": {"fr": "Achète ce que vend Stan à Blim City, et termine le jeu avec dans ton inventaire.", "en": "Buy what Stan sells in Blim City, and finish the game with it in your inventory."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/missable-achievements-high-on-life-how-to-get-all/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/high-on-life-carried-stans-load-to-completion-achievement"}
+      ]
+    }
+  ]
+}

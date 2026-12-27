@@ -1,0 +1,133 @@
+{
+  "appid": 4115450,
+  "game": "Phantom Blade Zero",
+  "checked": "2026-12-27",
+  "hidden": {
+    "ACH_002": {"fr": "Un cœur inébranlable", "en": "An Unwavering Heart"},
+    "ACH_003": {"fr": "Voiler le ciel", "en": "Blotting Out the Sky"},
+    "ACH_004": {"fr": "Nulle part où se tenir", "en": "Nowhere to Stand"},
+    "ACH_005": {"fr": "La fleur du faux salut", "en": "Blossom of False Salvation"},
+    "ACH_006": {"fr": "Piège mortel", "en": "Into the Deadly Trap"},
+    "ACH_007": {"fr": "Un monde vide", "en": "A World Gone Hollow"},
+    "ACH_008": {"fr": "Qui peut juger ?", "en": "Who Can Judge?"},
+    "ACH_009": {"fr": "Où sont passés les vieux amis ?", "en": "Where Have Old Friends Gone?"},
+    "ACH_010": {"fr": "En eaux troubles", "en": "Muddy Waters Run Deep"},
+    "ACH_011": {"fr": "Le sang annonce l'aube", "en": "Blood Heralds the Dawn"},
+    "ACH_012": {"fr": "À travers le givre et la neige", "en": "Through Frost and Snow"},
+    "ACH_013": {"fr": "Avec du cœur et du sang", "en": "With Heart and Blood"},
+    "ACH_014": {"fr": "La rancœur de la hache", "en": "The Axe's Grudge"},
+    "ACH_015": {"fr": "Lame fantôme écarlate", "en": "Scarlet Wraithblade"},
+    "ACH_016": {"fr": "Hunt", "en": "The Hunt"},
+    "ACH_017": {"fr": "Mille verres plus tard", "en": "A Thousand Cups Drained"},
+    "ACH_018": {"fr": "Miroir brisé", "en": "The Shattered Mirror"},
+    "ACH_019": {"fr": "Nous reverrons-nous ?", "en": "Will We Meet Again?"},
+    "ACH_020": {"fr": "L'esprit du lion perdure", "en": "The Lion's Spirit Lives On"},
+    "ACH_021": {"fr": "L’épée contre les Sept Étoiles", "en": "Sword Against the Seven-Stars"},
+    "ACH_022": {"fr": "Carrefour sanglant", "en": "Crossroads of Blood"},
+    "ACH_023": {"fr": "Rien ne se perd", "en": "Nothing Goes to Waste"},
+    "ACH_024": {"fr": "Tout retournera à la poussière", "en": "All Return to Dust"},
+    "ACH_025": {"fr": "Ombre blanche", "en": "The White Shadow"},
+    "ACH_026": {"fr": "Affaire réglée", "en": "Saw It Through"},
+    "ACH_027": {"fr": "Tous les rêves ont une fin", "en": "All Dreams Must End"},
+    "ACH_028": {"fr": "Maître des eaux brumeuses", "en": "Master of the Misty Waters"},
+    "ACH_029": {"fr": "Les quatre libérées", "en": "The Four Freed"},
+    "ACH_030": {"fr": "Les deux maîtres épéistes", "en": "The Two Blade Masters"},
+    "ACH_031": {"fr": "Trois sentinelles en moins", "en": "Three Wardens Fall"},
+    "ACH_062": {"fr": "Renverser la vapeur", "en": "Turning the Tide"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_001",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-achievements/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/phantom-blade-zero-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_032",
+      "missable": true,
+      "tip": {"fr": "Une quête principale longue, à ne pas laisser en plan avant la fin. Elle compte aussi pour la meilleure fin.", "en": "A long main quest: do not leave it unfinished before the end. It also counts towards the best ending."},
+      "spoiler": {"fr": "Il faut battre quatre acolytes et prendre leurs masques. L'un d'eux se trouve au manoir Cramoisi.", "en": "You must beat four acolytes and take their masks. One of them is in Crimson Manor."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-achievements/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/phantom-blade-zero-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_033",
+      "missable": true,
+      "tip": {"fr": "Cinq épreuves, chacune dans un pilier marqué sur la carte. Lis l'indice affiché avant chaque combat.", "en": "Five trials, each inside a pillar marked on the map. Read the hint shown before each fight."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-achievements/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/phantom-blade-zero-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_034",
+      "missable": true,
+      "tip": {"fr": "Ne quitte pas la région avant d'avoir parlé à tout le monde : cette quête peut se rater.", "en": "Do not leave the area before talking to everyone: this quest can be missed."},
+      "spoiler": {"fr": "Au Camp du Mandat, examine le corps de Bi Taotao et finis cette quête avant d'affronter le dernier boss de la zone.", "en": "At the Mandate Encampment, examine Bi Taotao's body and finish this quest before fighting the last boss of the area."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-achievements/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/phantom-blade-zero-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_035",
+      "missable": true,
+      "tip": {"fr": "Après une demande faite au début du village de Lu, reviens voir la même personne à chaque étape.", "en": "After a request made at the start of the Village of Lu, go back to the same person at every step."},
+      "spoiler": {"fr": "Nettoie le tunnel des contrebandiers pour le vieux Gen, trouve sa maison à Pangzhen, puis rapporte-lui le peigne.", "en": "Clear the Smuggler's Tunnel for Old Man Gen, find his house in Pangzhen, then bring him the comb."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-achievements/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/phantom-blade-zero-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_036",
+      "missable": true,
+      "tip": {"fr": "Il t'attend au début du village de Lu. Va ensuite le retrouver chez lui, à Pangzhen.", "en": "He waits at the start of the Village of Lu. Then meet him at his home in Pangzhen."},
+      "spoiler": {"fr": "Nettoie d'abord le tunnel des contrebandiers et préviens-le. Dans son manoir, repose-toi à une cloche, puis reviens lui parler.", "en": "Clear the Smuggler's Tunnel first and tell him. At his manor, rest at any bell, then come back to talk to him."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-achievements/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/phantom-blade-zero-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_037",
+      "missable": true,
+      "tip": {"fr": "Trois pierres à rapporter à la même personne, dans trois régions différentes.", "en": "Three stones to bring to the same person, in three different regions."},
+      "spoiler": {"fr": "La sentinelle de l'Ombre pacifique t'attend dans la vallée, puis à Pangzhen, puis dans la Forêt cramoisie. Donne-lui une pierre à chaque fois.", "en": "The friendly Shadow Warden waits in the valley, then in Pangzhen, then in the Crimson Forest. Give a stone each time."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-achievements/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/phantom-blade-zero-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_038",
+      "missable": true,
+      "tip": {"fr": "Trois quêtes de la même personne, à finir dans la même partie.", "en": "Three quests from the same person, to finish in a single playthrough."},
+      "spoiler": {"fr": "Yu'er demande une fleur gardée par un boss de la vallée, puis trois herbes, puis des soins pour des voleurs blessés.", "en": "Yu'er asks for a flower guarded by a boss in the valley, then three herbs, then care for wounded thieves."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-achievements/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/phantom-blade-zero-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_039",
+      "tip": {"fr": "Cherche ses trésors dans cinq régions, et rapporte-lui la série complète de chacune.", "en": "Look for the treasures in five regions, and bring back the full set from each one."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-achievements/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/phantom-blade-zero-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_046",
+      "tip": {"fr": "Il y en a 66 dans le jeu : prends ceux des coffres, des boss et des quêtes annexes, tu auras de la marge.", "en": "There are 66 in the game: take those from chests, bosses and side quests and you will have plenty."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-achievements/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/phantom-blade-zero-trophy-achievement-guide/"}
+      ]
+    }
+  ]
+}
