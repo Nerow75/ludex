@@ -1,0 +1,108 @@
+{
+  "appid": 1562430,
+  "game": "Dredge",
+  "checked": "2026-12-27",
+  "hidden": {
+    "COMPLETE_CHAPTER_2": {"fr": "Le secret", "en": "The Secret"},
+    "COMPLETE_CHAPTER_3": {"fr": "Le lien", "en": "The Bond"},
+    "COMPLETE_CHAPTER_4": {"fr": "Les maillons", "en": "The Chains"},
+    "COMPLETE_CHAPTER_5": {"fr": "Le moment", "en": "The Moment"},
+    "ENDING": {"fr": "Libération", "en": "Unshackled"},
+    "ENDING_ALT": {"fr": "Page tournée", "en": "Sated"},
+    "ABILITY_FOGHORN": {"fr": "Dans la brume", "en": "From the Fog"},
+    "ABILITY_SPYGLASS": {"fr": "Œil de lynx", "en": "Prey Sighted"},
+    "ABILITY_BAIT": {"fr": "Mixture", "en": "Mixed Results"},
+    "ABILITY_HASTE": {"fr": "Coup de chaud", "en": "Cruel Heat"},
+    "ABILITY_MANIFEST": {"fr": "Raccourci dimensionnel", "en": "Dimensional Bypass"},
+    "ABILITY_BANISH": {"fr": "Punition", "en": "Banisher"},
+    "ABILITY_ATROPHY": {"fr": "Pêche non viable", "en": "Unsustainable Fishing"},
+    "SOLVE_ALL_SHRINES": {"fr": "Séjour à l'autel", "en": "Servant of the Shrines"},
+    "DLC_3_3": {"fr": "Bon appétit bien sûr", "en": "Feeding Time"},
+    "DLC_3_6": {"fr": "Brise-glace", "en": "Icebreaker"},
+    "DLC_3_7": {"fr": "Pas frais, mon poisson ?", "en": "Fresh Fish"},
+    "DLC_3_8": {"fr": "Des noirs abysses", "en": "From The Black Depths"},
+    "DLC_4_4": {"fr": "La plateforme en perdition", "en": "The Iron Ruin"}
+  },
+  "tips": [
+    {
+      "achievement": "ENDING_ALT",
+      "tip": {"fr": "Il existe une autre fin. Parle aux bonnes personnes avant de terminer l'histoire.", "en": "There is another ending. Talk to the right people before finishing the story."},
+      "spoiler": {"fr": "Ne donne pas la dernière relique au Collectionneur. Va voir l'ancien maire à son campement, puis passe au phare.", "en": "Do not give the last relic to the Collector. See the old mayor at his campsite, then the lighthouse keeper."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/dredge-100-full-achievement-guide-and-tips.html"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/all-dredge-achievements/"}
+      ]
+    },
+    {
+      "achievement": "CATCH_ALL_ABERRATIONS",
+      "tip": {"fr": "La capacité Atrophie donne très souvent une abomination : utilise-la sur les zones de pêche qui te manquent.", "en": "The Atrophy ability very often gives an aberration: use it on the fishing spots you still need."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/dredge-100-full-achievement-guide-and-tips.html"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/all-dredge-achievements/"}
+      ]
+    },
+    {
+      "achievement": "ABILITY_FOGHORN",
+      "tip": {"fr": "Sors la nuit et sers-toi d'une capacité de ton bateau, puis écoute.", "en": "Go out at night and use one of your boat's abilities, then listen."},
+      "spoiler": {"fr": "Sonne de la corne de brume en pleine nuit et attends qu'on te réponde.", "en": "Sound the foghorn at night and wait for something to answer."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/dredge-100-full-achievement-guide-and-tips.html"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/all-dredge-achievements/"}
+      ]
+    },
+    {
+      "achievement": "ABILITY_SPYGLASS",
+      "tip": {"fr": "Regarde les zones de pêche dans chaque région : une seule ne suffit pas.", "en": "Look at the fishing spots in every region: one is not enough."},
+      "spoiler": {"fr": "Il te faut les sept types de poissons à la longue-vue. Il suffit de viser la zone de pêche, pas de pêcher.", "en": "You need all seven types of fish through the spyglass. Aiming at the fishing spot is enough, no need to fish."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/dredge-100-full-achievement-guide-and-tips.html"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/all-dredge-achievements/"}
+      ]
+    },
+    {
+      "achievement": "ABILITY_BAIT",
+      "tip": {"fr": "Il peut falloir plusieurs essais : le résultat dépend du hasard.", "en": "It can take several tries: the result is down to luck."},
+      "spoiler": {"fr": "Chaque appât mixte attire une à trois espèces. Recommence jusqu'à en avoir trois au même endroit.", "en": "Each Mixed Bait draws one to three species. Repeat until you get three in the same spot."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/dredge-100-full-achievement-guide-and-tips.html"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/all-dredge-achievements/"}
+      ]
+    },
+    {
+      "achievement": "ABILITY_HASTE",
+      "tip": {"fr": "Active la capacité par petits coups au lieu de la garder enfoncée.", "en": "Use the ability in short bursts instead of holding it."},
+      "spoiler": {"fr": "Coupe la Célérité avant la surchauffe, puis relance-la tout de suite pour rester au-dessus de la moitié.", "en": "Release Haste before it overheats, then start it again right away to stay above half."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/dredge-100-full-achievement-guide-and-tips.html"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/all-dredge-achievements/"}
+      ]
+    },
+    {
+      "achievement": "ABILITY_BANISH",
+      "tip": {"fr": "Un compteur qui monte tout seul si tu te défends au lieu de fuir.", "en": "A counter that fills by itself if you fight back instead of running."},
+      "spoiler": {"fr": "Utilise ta capacité de bannir quand une grosse créature approche, dix fois en tout.", "en": "Use Banish when a large creature approaches, ten times in all."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/dredge-100-full-achievement-guide-and-tips.html"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/all-dredge-achievements/"}
+      ]
+    },
+    {
+      "achievement": "ABILITY_ATROPHY",
+      "tip": {"fr": "Une question de distance : éloigne-toi avant d'agir.", "en": "It is about distance: move away before you act."},
+      "spoiler": {"fr": "Repère une zone de pêche isolée, éloigne-toi en la gardant en vue, puis utilise Atrophie. Si rien ne vient, rapproche-toi un peu et recommence.", "en": "Find an isolated fishing spot, move away while keeping it in sight, then use Atrophy. If nothing happens, get a little closer and try again."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/dredge-100-full-achievement-guide-and-tips.html"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/all-dredge-achievements/"}
+      ]
+    },
+    {
+      "achievement": "SOLVE_ALL_SHRINES",
+      "tip": {"fr": "Cherche les autels de pierre et donne-leur les poissons demandés.", "en": "Look for the stone shrines and give them the fish they ask for."},
+      "spoiler": {"fr": "Regarde notamment en J9, P3, H2 et D13 sur la carte.", "en": "Look in particular at J9, P3, H2 and D13 on the map."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/dredge-100-full-achievement-guide-and-tips.html"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/all-dredge-achievements/"}
+      ]
+    }
+  ]
+}
