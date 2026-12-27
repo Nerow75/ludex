@@ -317,7 +317,6 @@ export default {
     missableHint: "Włącz, jeśli według poradnika to osiągnięcie można przegapić: trafi na początek widoku „Krok po kroku”",
     traits: { missable: "Chyba można przegapić", collect: "Znajdźki", online: "Online", hard: "Wymagana trudność" },
     levels: { easy: "Łatwe", medium: "Średnie", hard: "Trudne", extreme: "Bardzo trudne" },
-    levelFrom: (level: string, percent: string) => `${level}, sądząc po odsetku graczy, którzy je mają (${percent})`,
     goal: "Własny cel",
     goalAdd: "Dodaj cel",
     goalLabel: "Nowy cel",

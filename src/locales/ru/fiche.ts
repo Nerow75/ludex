@@ -317,7 +317,6 @@ export default {
     missableHint: "Включите, если в руководстве сказано, что это достижение можно упустить: оно поднимется в начало вкладки «По шагам»",
     traits: { missable: "Возможно, пропускаемое", collect: "Коллекция", online: "Онлайн", hard: "Нужна особая сложность" },
     levels: { easy: "Лёгкое", medium: "Среднее", hard: "Сложное", extreme: "Очень сложное" },
-    levelFrom: (level: string, percent: string) => `${level}, судя по доле игроков, у которых оно есть: ${percent}`,
     goal: "Личная цель",
     goalAdd: "Добавить цель",
     goalLabel: "Новая цель",

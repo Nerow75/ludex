@@ -315,7 +315,6 @@ export default {
     missableHint: "เปิดไว้หากคู่มือบอกว่ารางวัลนี้พลาดแล้วพลาดเลย รายการจะขึ้นไปอยู่บนสุดของ “ทีละขั้น”",
     traits: { missable: "อาจพลาดได้", collect: "ของสะสม", online: "ออนไลน์", hard: "กำหนดระดับความยาก" },
     levels: { easy: "ง่าย", medium: "ปานกลาง", hard: "ยาก", extreme: "ยากมาก" },
-    levelFrom: (level: string, percent: string) => `${level} ดูจากสัดส่วนผู้เล่นที่ได้รางวัลนี้: ${percent}`,
     goal: "เป้าหมายส่วนตัว",
     goalAdd: "เพิ่มเป้าหมาย",
     goalLabel: "เป้าหมายใหม่",

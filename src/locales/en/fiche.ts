@@ -1,6 +1,6 @@
 // English texts for the « fiche » namespace: same keys as `../fr/fiche.ts` (checked by TypeScript).
 import type fr from "../fr/fiche";
-import { enNum } from "../fmt";
+import { enList, enNum } from "../fmt";
 
 const s = (n: number) => (n === 1 ? "" : "s");
 
@@ -319,7 +319,7 @@ export default {
   achievements: {
     players: (percent: string, store: string) => `${percent} of ${store} players`,
     hidden: "Hidden achievement",
-    hiddenDesc: "Its details will show once unlocked, or with \"Reveal\"",
+    hiddenDesc: "Its name may give part of the game away",
     reveal: "Reveal",
     byHand: "ticked by hand",
     checked: "Ticked by hand",
@@ -332,18 +332,18 @@ export default {
     noteEdit: "Edit the note",
     noteLabel: (name: string) => `Note about "${name}"`,
     notePlaceholder: "What to remember for this achievement",
-    tip: "Tip",
-    tipSpoiler: "The rest gives the game away",
-    tipShow: "Read the rest",
-    tipHide: "Hide",
+    tipShow: "Read the rest, it gives the game away",
+    tipHide: "Cover the rest",
     tipShowLabel: (name: string) => `Read the rest of the tip for "${name}", with spoilers`,
     tipHideLabel: (name: string) => `Hide the rest of the tip for "${name}"`,
     tipChecked: (date: string) => `Written by Ludex, checked on ${date} against`,
+    tipsBy: (sites: string[]) => `Tips written by Ludex, checked against ${enList(sites)}`,
+    tipsNone: "No tips from Ludex for this game yet. \"Guides and videos\" has some from elsewhere",
+    help: "Guides and videos",
     missable: "Missable",
     missableHint: "Turn on if a guide says this achievement can be missed: it moves to the top of \"Step by step\"",
     traits: { missable: "Possibly missable", collect: "Collection", online: "Online", hard: "Required difficulty" },
     levels: { easy: "Easy", medium: "Medium", hard: "Hard", extreme: "Very hard" },
-    levelFrom: (level: string, percent: string) => `${level}, going by the ${percent} of players who have it`,
     goal: "Personal goal",
     goalAdd: "Add a goal",
     goalLabel: "New goal",

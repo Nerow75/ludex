@@ -26,3 +26,7 @@ export function speak(locale: string) {
     pl: (n: number, forms: Forms) => forms[rules.select(n)] ?? forms.other ?? forms.many ?? "",
   };
 }
+
+const join = (items: string[], and: string) => (items.length < 2 ? items.join() : `${items.slice(0, -1).join(", ")} ${and} ${items[items.length - 1]}`);
+export const frList = (items: string[]) => join(items, "et");
+export const enList = (items: string[]) => join(items, "and");

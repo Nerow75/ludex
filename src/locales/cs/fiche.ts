@@ -316,7 +316,6 @@ export default {
     missableHint: "Zapněte, pokud se podle návodu dá tento achievement zmeškat: přesune se na začátek zobrazení „Po krocích“",
     traits: { missable: "Možná zmeškatelný", collect: "Sbírání", online: "Online", hard: "Daná obtížnost" },
     levels: { easy: "Snadný", medium: "Střední", hard: "Těžký", extreme: "Velmi těžký" },
-    levelFrom: (level: string, percent: string) => `${level}, soudě podle toho, že ho má ${percent} hráčů`,
     goal: "Vlastní cíl",
     goalAdd: "Přidat cíl",
     goalLabel: "Nový cíl",

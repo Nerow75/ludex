@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useId, useState, type ReactNode } from "react";
 import { rarityStore } from "../lib/achievements";
 import { hoursLeft, outlookOf, planOf, trophySites } from "../lib/advice";
 import {
@@ -26,7 +26,7 @@ import {
   type HelpTarget,
 } from "../lib/api";
 import { formatDate, formatPercent } from "../lib/format";
-import { completionHours, GOAL_MAX, GUIDE_MODE_KEY, GUIDE_MODES, isGoal, progressOf, shown, todoCount, withTips, type GuideMode } from "../lib/guide";
+import { completionHours, GOAL_MAX, GUIDE_MODE_KEY, GUIDE_MODES, isGoal, progressOf, shown, tipSources, todoCount, withTips, type GuideMode } from "../lib/guide";
 import { t } from "../lib/i18n";
 import { guidesFor } from "../lib/playerGuides";
 import { remember, remembered } from "../lib/library";
@@ -41,7 +41,7 @@ export { AchievementIcon } from "./AchievementRow";
 type Load = { state: "idle" } | { state: "loading" } | { state: "ready"; list: Achievement[] } | { state: "error" };
 type GuidesLoad = { state: "loading" } | { state: "ready"; data: AchievementGuides } | { state: "error"; message: string };
 
-function GuidesPanel({ game, load, onError }: { game: Game; load: GuidesLoad; onError: (message: string) => void }) {
+function GuidesPanel({ id, game, load, onError }: { id: string; game: Game; load: GuidesLoad; onError: (message: string) => void }) {
   const text = t.fiche.achievements;
   const fail = () => onError(text.openError);
   const help = (target: HelpTarget) => openAchievementHelp(game.id, target).catch(fail);
@@ -54,7 +54,7 @@ function GuidesPanel({ game, load, onError }: { game: Game; load: GuidesLoad; on
   else if (data && !data.key && data.guides.length === 0) note = text.guidesNoKey;
   else if (data && data.guides.length === 0) note = text.guidesNone;
   return (
-    <section className="guides" aria-labelledby={`guides-${game.id}`}>
+    <section className="guides" id={id} aria-labelledby={`guides-${game.id}`}>
       <div className="guides__head">
         <h4 id={`guides-${game.id}`}>{text.guidesTitle}</h4>
         <span className="guides__links">
@@ -106,14 +106,16 @@ function GuidesPanel({ game, load, onError }: { game: Game; load: GuidesLoad; on
   );
 }
 
-function GuideHeader({ game, list, marks }: { game: Game; list: Achievement[]; marks: AchievementMarks }) {
+function GuideHeader({ game, list, marks, children }: { game: Game; list: Achievement[]; marks: AchievementMarks; children: ReactNode }) {
   const text = t.fiche.achievements;
   const p = progressOf(list);
   const outlook = outlookOf(list, marks);
   const toGo = hoursLeft(game.hltb, game.playtimeMinutes);
   const total = completionHours(game.hltb);
   const summary = text.progress(p.unlocked, p.total, p.percent);
+  const chance = p.left > 0 && outlook.rarest !== null && text.outlookWhy(formatPercent(outlook.rarest), rarityStore(list[0].store));
   const facts = [
+    outlook.level && text.outlook[outlook.level],
     outlook.missable > 0 && text.missableCount(outlook.missable),
     outlook.online > 0 && text.onlineCount(outlook.online),
     toGo !== null ? text.hoursLeft(toGo) : total !== null && text.fullTime(total),
@@ -121,17 +123,12 @@ function GuideHeader({ game, list, marks }: { game: Game; list: Achievement[]; m
   return (
     <div className="achs__head">
       {p.total > 0 && p.left === 0 && <span className="achs__cat"><Mascot scene="success" hover="success" /></span>}
-      <p className="achs__summary">{summary}</p>
-      <div className="achs__meter" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={p.percent} aria-label={summary}>
-        <span style={{ width: `${p.percent}%` }} />
+      <div className="achs__sum">
+        <h3>{p.left === 0 ? text.done : text.left(p.left)}</h3>
+        <p className="achs__note">{[summary, chance].filter(Boolean).join(" · ")}</p>
+        {p.left > 0 && facts.length > 0 && <p className="achs__note">{facts.join(" · ")}</p>}
       </div>
-      <p className="achs__note">{p.left === 0 ? text.done : text.left(p.left)}</p>
-      {p.left > 0 && outlook.level && outlook.rarest !== null && (
-        <p className="achs__outlook">
-          <strong>{text.outlook[outlook.level]}</strong> · {text.outlookWhy(formatPercent(outlook.rarest), rarityStore(list[0].store))}
-        </p>
-      )}
-      {p.left > 0 && facts.length > 0 && <p className="achs__note">{facts.join(" · ")}</p>}
+      <div className="achs__tools">{children}</div>
     </div>
   );
 }
@@ -145,6 +142,8 @@ export function AchievementList({ game, expanded = false, onHunt }: { game: Game
   const [tips, setTips] = useState<AchievementTips | null>(null);
   const [revealed, setRevealed] = useState<Record<string, Achievement>>({});
   const [adding, setAdding] = useState(false);
+  const [helping, setHelping] = useState(false);
+  const helpId = useId();
   const [guides, setGuides] = useState<GuidesLoad>({ state: "loading" });
   const [notice, setNotice] = useState<string | null>(null);
   const unlocked = game.achievements?.unlocked ?? 0;
@@ -188,7 +187,7 @@ export function AchievementList({ game, expanded = false, onHunt }: { game: Game
   }, [expanded, game.id]);
 
   useEffect(() => {
-    if (!expanded) return;
+    if (!expanded || load.state !== "ready") return;
     let alive = true;
     achievementTips(game.id, Object.keys(revealed))
       .then((next) => alive && setTips(next))
@@ -196,10 +195,10 @@ export function AchievementList({ game, expanded = false, onHunt }: { game: Game
     return () => {
       alive = false;
     };
-  }, [expanded, game.id, unlocked, revealed]);
+  }, [expanded, game.id, load.state, unlocked, revealed]);
 
   useEffect(() => {
-    if (!guideMode) return;
+    if (!guideMode && !helping) return;
     let alive = true;
     achievementGuides(game.id)
       .then((data) => alive && setGuides({ state: "ready", data }))
@@ -207,7 +206,7 @@ export function AchievementList({ game, expanded = false, onHunt }: { game: Game
     return () => {
       alive = false;
     };
-  }, [guideMode, game.id]);
+  }, [guideMode, helping, game.id]);
 
   if (!expanded && total === 0) return null;
   const text = t.fiche.achievements;
@@ -229,7 +228,7 @@ export function AchievementList({ game, expanded = false, onHunt }: { game: Game
           onHelp: (target) => void openAchievementHelp(game.id, target, a.apiName, a.apiName in revealed).catch(() => setNotice(text.openError)),
           onNote: (note) => void setAchievementNote(game.id, a.apiName, note).then(setMarks).catch(fail),
           onMissable: () => void setAchievementMissable(game.id, a.apiName, !marks[a.apiName]?.missable).then(setMarks).catch(fail),
-          onReveal: () => void revealAchievement(game.id, a.apiName).then((full) => setRevealed((r) => ({ ...r, [a.apiName]: full }))).catch(fail),
+          onReveal: () => revealAchievement(game.id, a.apiName).then((full) => setRevealed((r) => ({ ...r, [a.apiName]: full }))).catch(fail),
           onSource: (source) => void openTipSource(game.id, a.apiName, source).catch(() => setNotice(text.openError)),
           onWrite: shared.canWrite ? () => shared.write(a.apiName) : undefined,
           onDone: manual ? () => void setAchievementDone(game.id, a.apiName, !a.unlocked).then(setMarks).catch(fail) : undefined,
@@ -245,7 +244,8 @@ export function AchievementList({ game, expanded = false, onHunt }: { game: Game
   const empty = ready && list.length > 0 && rows.length === 0 ? (mode === "todo" ? text.noTodo : text.done) : null;
   const listed = list.some((a) => !isGoal(a));
   const origin = !expanded || !manual || !ready ? null : !listed ? text.manualNone : game.platform === "steam" ? text.manualSteam : text.manualList(PLATFORM_LABEL[game.platform]);
-  const guidesPanel = load.state !== "loading" && <GuidesPanel game={game} load={guides} onError={setNotice} />;
+  const sources = tipSources(tips);
+  const tipNote = !ready || !listed || p.left === 0 ? null : sources.length > 0 ? text.tipsBy(sources) : text.tipsNone;
   const row = (a: Achievement) => {
     const written = guidesFor(shared.guides, a);
     return (
@@ -279,12 +279,17 @@ export function AchievementList({ game, expanded = false, onHunt }: { game: Game
       {origin && <p className="achs__note achs__origin">{origin}</p>}
       {expanded && list.length > 0 && (
         <>
-          {(guideMode || manual || p.left === 0) && <GuideHeader game={game} list={list} marks={known} />}
-          {onHunt && (p.left > 0 || game.hunted) && (
-            <button type="button" className="btn-ghost achs__hunt" data-nav title={text.huntHint} onClick={() => onHunt(game.hunted ? null : game)}>
-              <TrophyIcon /> {game.hunted ? text.huntStop : text.hunt}
+          <GuideHeader game={game} list={list} marks={known}>
+            <button type="button" className="btn-ghost" data-nav aria-expanded={helping} aria-controls={helping ? helpId : undefined} onClick={() => setHelping((h) => !h)}>
+              {text.help}
             </button>
-          )}
+            {onHunt && (p.left > 0 || game.hunted) && (
+              <button type="button" className="btn-ghost" data-nav title={text.huntHint} onClick={() => onHunt(game.hunted ? null : game)}>
+                <TrophyIcon /> {game.hunted ? text.huntStop : text.hunt}
+              </button>
+            )}
+          </GuideHeader>
+          {helping && <GuidesPanel id={helpId} game={game} load={guides} onError={setNotice} />}
           <div className="seg achs__modes" role="radiogroup" aria-label={text.modeLabel}>
             {GUIDE_MODES.map((m) => (
               <button key={m} type="button" role="radio" aria-checked={mode === m} data-nav onClick={() => choose(m)}>
@@ -305,12 +310,11 @@ export function AchievementList({ game, expanded = false, onHunt }: { game: Game
           )}
         </div>
       )}
-      {guideMode && mode !== "plan" && guidesPanel}
       <PlayerGuides game={game} shared={shared} list={list} />
       {notice && <p className="achs__note achs__note--warn" role="status">{notice}</p>}
       {empty && <p className="achs__note">{empty}</p>}
       {open && rows.length > 0 && mode !== "plan" && (
-        <ol className={`achs__list ${guideMode ? "achs__list--guide" : ""}`} aria-label={text.label(game.title)}>
+        <ol className="achs__list" aria-label={text.label(game.title)}>
           {rows.map(row)}
         </ol>
       )}
@@ -328,7 +332,7 @@ export function AchievementList({ game, expanded = false, onHunt }: { game: Game
           ))}
         </div>
       )}
-      {guideMode && mode === "plan" && guidesPanel}
+      {expanded && rows.length > 0 && tipNote && <p className="achs__note">{tipNote}</p>}
     </div>
   );
 }

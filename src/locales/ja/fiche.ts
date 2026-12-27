@@ -315,7 +315,6 @@ export default {
     missableHint: "取り逃すことがあるとガイドに書かれている実績なら、オンにしてください。「ステップ別」の先頭に移動します",
     traits: { missable: "取り逃しの可能性", collect: "収集", online: "オンライン", hard: "難易度指定" },
     levels: { easy: "簡単", medium: "普通", hard: "難しい", extreme: "とても難しい" },
-    levelFrom: (level: string, percent: string) => `${level}（解除したプレイヤーが${percent}であることから判定）`,
     goal: "マイチャレンジ",
     goalAdd: "チャレンジを追加",
     goalLabel: "新しいチャレンジ",

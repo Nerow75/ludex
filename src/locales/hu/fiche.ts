@@ -315,7 +315,6 @@ export default {
     missableHint: "Kapcsold be, ha egy útmutató szerint ez a teljesítmény végleg elmulasztható: a „Lépésenként” lista elejére kerül",
     traits: { missable: "Talán elmulasztható", collect: "Gyűjtögetés", online: "Online", hard: "Kötött nehézség" },
     levels: { easy: "Könnyű", medium: "Közepes", hard: "Nehéz", extreme: "Nagyon nehéz" },
-    levelFrom: (level: string, percent: string) => `${level}: a játékosok ${percent}-ának van meg`,
     goal: "Saját cél",
     goalAdd: "Cél hozzáadása",
     goalLabel: "Új cél",

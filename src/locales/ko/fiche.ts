@@ -315,7 +315,6 @@ export default {
     missableHint: "가이드에서 놓칠 수 있는 도전 과제라고 하면 켜 두세요. ‘단계별’의 맨 위로 이동합니다",
     traits: { missable: "놓칠 가능성 있음", collect: "수집", online: "온라인", hard: "난이도 조건" },
     levels: { easy: "쉬움", medium: "보통", hard: "어려움", extreme: "매우 어려움" },
-    levelFrom: (level: string, percent: string) => `${level}(달성한 플레이어 비율 ${percent} 기준)`,
     goal: "개인 목표",
     goalAdd: "목표 추가",
     goalLabel: "새 목표",

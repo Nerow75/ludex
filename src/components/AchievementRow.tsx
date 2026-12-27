@@ -1,6 +1,6 @@
-import { useId, useState, type ReactNode } from "react";
+import { useId, useRef, useState, type ReactNode } from "react";
 import { rarityStore } from "../lib/achievements";
-import { difficultyOf, traitsOf } from "../lib/advice";
+import { traitsOf } from "../lib/advice";
 import type { Achievement, AchievementMark, AchievementTip, HelpTarget } from "../lib/api";
 import { formatDate, formatPercent, relativeTime } from "../lib/format";
 import { isGoal, isSecret, NOTE_MAX } from "../lib/guide";
@@ -26,37 +26,28 @@ export interface RowActions {
   onHelp: (target: HelpTarget) => void;
   onNote: (note: string) => void;
   onMissable: () => void;
-  onReveal: () => void;
+  onReveal: () => Promise<void>;
   onDone?: () => void;
   onRemove?: () => void;
   onWrite?: () => void;
   onSource?: (source: number) => void;
 }
 
-/** L'astuce sans spoiler se lit tout de suite ; le reste attend un clic. */
-function Tip({ tip, label, checked, onSource }: { tip: AchievementTip; label: string; checked: string; onSource?: (source: number) => void }) {
+/** L'astuce sans spoiler se lit tout de suite ; le reste est recouvert jusqu'à un clic. */
+function Tip({ tip, label }: { tip: AchievementTip; label: string }) {
   const text = t.fiche.achievements;
   const [shown, setShown] = useState(false);
   return (
-    <div className="ach__tip">
-      <h5>{text.tip}</h5>
-      <p className="ach__full">{tip.tip}</p>
+    <>
+      <p className="ach__tip">{tip.tip}</p>
+      {shown && <p className="ach__tip ach__tip--spoiler">{tip.spoiler}</p>}
       {tip.spoiler && (
-        <button type="button" className="preview__veil" data-nav aria-expanded={shown} aria-label={shown ? text.tipHideLabel(label) : text.tipShowLabel(label)} onClick={() => setShown((s) => !s)}>
-          <span>{text.tipSpoiler}</span>
+        <button type="button" className="ach__veil" data-nav aria-expanded={shown} aria-label={shown ? text.tipHideLabel(label) : text.tipShowLabel(label)} onClick={() => setShown((s) => !s)}>
+          {!shown && <span className="ach__cover" />}
           <b>{shown ? text.tipHide : text.tipShow}</b>
         </button>
       )}
-      {tip.spoiler && shown && <p className="ach__full">{tip.spoiler}</p>}
-      <p className="ach__sources">
-        {text.tipChecked(checked)}
-        {tip.sources.map((name, i) => (
-          <button key={name} type="button" className="ach__source" data-nav onClick={() => onSource?.(i)}>
-            {name}
-          </button>
-        ))}
-      </p>
-    </div>
+    </>
   );
 }
 
@@ -78,13 +69,9 @@ function Details({ id, a, mark, steamGuides, actions, guides, tip, tipChecked = 
   const [editing, setEditing] = useState(false);
   const secret = isSecret(a);
   const label = secret ? text.hidden : a.name;
-  const level = difficultyOf(a.globalPercent);
   const goal = isGoal(a);
   return (
     <div className="ach__more" id={id}>
-      {!secret && a.description && <p className="ach__full">{a.description}</p>}
-      {level && a.globalPercent !== null && !a.unlocked && <p className="achs__note">{text.levelFrom(text.levels[level], formatPercent(a.globalPercent))}</p>}
-      {tip?.tip && !secret && <Tip tip={tip} label={label} checked={tipChecked} onSource={actions.onSource} />}
       {mark?.note && !editing && <p className="ach__note">{mark.note}</p>}
       {editing && (
         <InlineInput
@@ -98,11 +85,6 @@ function Details({ id, a, mark, steamGuides, actions, guides, tip, tipChecked = 
         />
       )}
       <div className="ach__acts">
-        {secret && (
-          <button type="button" className="ach__act" data-nav onClick={actions.onReveal}>
-            {text.reveal}
-          </button>
-        )}
         <button type="button" className="ach__act" data-nav aria-label={text.noteLabel(label)} onClick={() => setEditing(true)}>
           {mark?.note ? text.noteEdit : text.noteAdd}
         </button>
@@ -130,6 +112,16 @@ function Details({ id, a, mark, steamGuides, actions, guides, tip, tipChecked = 
           </button>
         )}
       </div>
+      {tip?.tip && !secret && (
+        <p className="ach__sources">
+          {text.tipChecked(tipChecked)}
+          {tip.sources.map((name, i) => (
+            <button key={name} type="button" className="ach__source" data-nav onClick={() => actions.onSource?.(i)}>
+              {name}
+            </button>
+          ))}
+        </p>
+      )}
       {guides}
     </div>
   );
@@ -138,6 +130,7 @@ function Details({ id, a, mark, steamGuides, actions, guides, tip, tipChecked = 
 export function AchievementRow({ a, mark, todo, showTodo, steamGuides, actions, guideCount = 0, guides, tip, tipChecked }: Props) {
   const id = useId();
   const [open, setOpen] = useState(false);
+  const more = useRef<HTMLButtonElement>(null);
   const text = t.fiche.achievements;
   const secret = isSecret(a);
   const label = secret ? text.hidden : a.name;
@@ -145,6 +138,8 @@ export function AchievementRow({ a, mark, todo, showTodo, steamGuides, actions, 
   const when = a.unlockedAt ?? mark?.doneAt ?? null;
   const missable = mark?.missable === true || tip?.missable === true;
   const traits = a.unlocked || secret || isGoal(a) ? (missable && !a.unlocked ? (["missable"] as const) : []) : traitsOf(a, missable).filter((id) => id !== "missable" || missable || !tip);
+  const risk = traits.find((id) => id === "missable");
+  const tags = traits.filter((id) => id !== "missable");
   const byHand = a.store === "manual";
   return (
     <li className={`ach ${a.unlocked ? "is-unlocked" : ""} ${todo && !a.unlocked ? "is-todo" : ""}`}>
@@ -153,48 +148,54 @@ export function AchievementRow({ a, mark, todo, showTodo, steamGuides, actions, 
           {a.unlocked && <CheckIcon />}
         </button>
       )}
-      <AchievementIcon src={a.unlocked ? a.icon : a.iconGray} />
-      <span className="ach__text">
+      <AchievementIcon src={a.unlocked || showTodo ? (a.icon ?? a.iconGray) : a.iconGray} />
+      <div className="ach__text">
         <span className="ach__name">{label}</span>
         <span className="ach__desc">{secret ? text.hiddenDesc : isGoal(a) ? text.goal : a.description}</span>
-        {(traits.length > 0 || mark?.note || guideCount > 0 || (tip?.tip && !secret && !a.unlocked)) && (
+        {(tags.length > 0 || mark?.note || guideCount > 0) && (
           <span className="ach__tags">
-            {traits.map((id) => (
-              <span key={id} className={`ach__tag ach__tag--${id}`}>{id === "missable" && missable ? text.missable : text.traits[id]}</span>
+            {tags.map((id) => (
+              <span key={id} className="ach__tag">{text.traits[id]}</span>
             ))}
-            {tip?.tip && !secret && !a.unlocked && <span className="ach__tag">{text.tip}</span>}
             {guideCount > 0 && <span className="ach__tag">{t.activity.hub.guides.count(guideCount)}</span>}
             {mark?.note && !open && <span className="ach__tag ach__tag--note">{mark.note}</span>}
           </span>
         )}
-      </span>
+        {tip?.tip && !secret && !a.unlocked && <Tip tip={tip} label={label} />}
+        {secret && actions && (
+          <button type="button" className="ach__veil" data-nav onClick={() => void actions.onReveal().then(() => more.current?.focus())}>
+            <b>{text.reveal}</b>
+          </button>
+        )}
+      </div>
       <span className="ach__side">
         {percent && <span>{percent}</span>}
+        {risk && <span className="ach__risk">{missable ? text.missable : text.traits.missable}</span>}
         {a.unlocked && (
           <span className="ach__when" title={when ? formatDate(when) : undefined}>
             {byHand ? (when ? text.checkedAgo(relativeTime(when)) : text.checked) : when ? text.unlockedAgo(relativeTime(when)) : text.unlocked}
           </span>
         )}
-      </span>
-      {actions && (
-        <span className="ach__acts">
-          {showTodo && !a.unlocked && (
-            <button
-              type="button"
-              className="ach__act ach__act--toggle"
-              data-nav
-              aria-pressed={todo}
-              aria-label={todo ? text.unmarkTodo(label) : text.markTodo(label)}
-              onClick={actions.onTodo}
-            >
-              {text.todo}
+        {actions && (
+          <span className="ach__acts">
+            {showTodo && !a.unlocked && (
+              <button
+                type="button"
+                className="ach__act ach__act--toggle"
+                data-nav
+                aria-pressed={todo}
+                aria-label={todo ? text.unmarkTodo(label) : text.markTodo(label)}
+                onClick={actions.onTodo}
+              >
+                {text.todo}
+              </button>
+            )}
+            <button ref={more} type="button" className="ach__act" data-nav aria-expanded={open} aria-controls={open ? id : undefined} aria-label={text.moreLabel(label)} onClick={() => setOpen((o) => !o)}>
+              {open ? text.less : text.more}
             </button>
-          )}
-          <button type="button" className="ach__act" data-nav aria-expanded={open} aria-controls={open ? id : undefined} aria-label={text.moreLabel(label)} onClick={() => setOpen((o) => !o)}>
-            {open ? text.less : text.more}
-          </button>
-        </span>
-      )}
+          </span>
+        )}
+      </span>
       {open && actions && <Details id={id} a={a} mark={mark} steamGuides={steamGuides} actions={actions} guides={guides} tip={tip} tipChecked={tipChecked} />}
     </li>
   );

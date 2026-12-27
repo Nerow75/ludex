@@ -315,7 +315,6 @@ export default {
     missableHint: "Zet dit aan als je volgens een gids deze prestatie definitief kunt missen: die komt dan bovenaan in “Stap voor stap”",
     traits: { missable: "Mogelijk te missen", collect: "Verzamelen", online: "Online", hard: "Vereiste moeilijkheid" },
     levels: { easy: "Makkelijk", medium: "Gemiddeld", hard: "Moeilijk", extreme: "Heel moeilijk" },
-    levelFrom: (level: string, percent: string) => `${level}, op basis van het aandeel spelers met deze prestatie (${percent})`,
     goal: "Eigen doel",
     goalAdd: "Doel toevoegen",
     goalLabel: "Nieuw doel",

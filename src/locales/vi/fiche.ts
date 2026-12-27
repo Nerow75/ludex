@@ -315,7 +315,6 @@ export default {
     missableHint: "Bật nếu có hướng dẫn nói rằng thành tựu này có thể bị bỏ lỡ: nó sẽ lên đầu mục “Từng bước”",
     traits: { missable: "Có thể bỏ lỡ", collect: "Sưu tầm", online: "Trực tuyến", hard: "Yêu cầu độ khó" },
     levels: { easy: "Dễ", medium: "Vừa", hard: "Khó", extreme: "Rất khó" },
-    levelFrom: (level: string, percent: string) => `${level}, dựa trên ${percent} người chơi đã đạt được`,
     goal: "Mục tiêu cá nhân",
     goalAdd: "Thêm mục tiêu",
     goalLabel: "Mục tiêu mới",

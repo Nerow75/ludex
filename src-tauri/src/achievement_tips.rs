@@ -166,6 +166,26 @@ mod tests {
         }
     }
 
+    /// Le nom d'un succès caché ne sort ni d'une ligne lisible d'emblée, ni de l'astuce d'un succès visible.
+    #[test]
+    fn aucun_nom_de_succes_cache() {
+        #[derive(Deserialize)]
+        struct Hidden {
+            hidden: BTreeMap<String, Text>,
+        }
+        for (appid, raw) in FILES {
+            let hidden = serde_json::from_str::<Hidden>(raw).unwrap_or_else(|e| panic!("{appid} : {e}")).hidden;
+            for t in file_of(*appid).unwrap().tips {
+                let spoiler = t.spoiler.as_ref().filter(|_| !hidden.contains_key(&t.achievement));
+                for text in [Some(&t.tip), spoiler].into_iter().flatten() {
+                    for (api, name) in hidden.iter().filter(|(api, _)| **api != t.achievement) {
+                        assert!(!text.fr.contains(&name.fr) && !text.en.contains(&name.en), "{appid} {} cite {api}", t.achievement);
+                    }
+                }
+            }
+        }
+    }
+
     #[test]
     fn succes_cache_ne_dit_que_ratable() {
         let list = [achievement("BANISHMENT", true, false), achievement("MR_MUSHROOM", true, false), achievement("NEGLECT", false, false)];

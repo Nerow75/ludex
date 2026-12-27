@@ -1,7 +1,7 @@
 // Textes français (langue de référence) de l'espace « fiche » : fiche à onglets d'un jeu et ses
 // panneaux (succès, actualités, mods, performances, configuration, sauvegardes, désinstallation).
 // Voir `src/lib/i18n.ts`.
-import { frNum } from "../fmt";
+import { frList, frNum } from "../fmt";
 
 export default {
   tabs: {
@@ -321,7 +321,7 @@ export default {
   achievements: {
     players: (percent: string, store: string) => `${percent} des joueurs ${store}`,
     hidden: "Succès caché",
-    hiddenDesc: "Ses détails apparaîtront une fois débloqué, ou avec « Révéler »",
+    hiddenDesc: "Son nom peut dévoiler une partie du jeu",
     reveal: "Révéler",
     byHand: "coché à la main",
     checked: "Coché à la main",
@@ -334,18 +334,18 @@ export default {
     noteEdit: "Modifier la note",
     noteLabel: (name: string) => `Note sur « ${name} »`,
     notePlaceholder: "Ce qu'il faut retenir pour ce succès",
-    tip: "Astuce",
-    tipSpoiler: "La suite dévoile le jeu",
-    tipShow: "Lire la suite",
-    tipHide: "Cacher",
+    tipShow: "Lire la suite, elle dévoile le jeu",
+    tipHide: "Recouvrir la suite",
     tipShowLabel: (name: string) => `Lire la suite de l'astuce de « ${name} », avec spoilers`,
     tipHideLabel: (name: string) => `Cacher la suite de l'astuce de « ${name} »`,
     tipChecked: (date: string) => `Écrite par Ludex, vérifiée le ${date} avec`,
+    tipsBy: (sites: string[]) => `Astuces écrites par Ludex, vérifiées avec ${frList(sites)}`,
+    tipsNone: "Pas encore d'astuces de Ludex pour ce jeu. « Guides et vidéos » en propose ailleurs",
+    help: "Guides et vidéos",
     missable: "Ratable",
     missableHint: "À cocher si un guide dit que ce succès peut se rater : il passe en tête de « Par étapes »",
     traits: { missable: "Peut-être ratable", collect: "Collection", online: "En ligne", hard: "Difficulté imposée" },
     levels: { easy: "Facile", medium: "Moyen", hard: "Difficile", extreme: "Très difficile" },
-    levelFrom: (level: string, percent: string) => `${level}, d'après les ${percent} de joueurs qui l'ont`,
     goal: "Objectif perso",
     goalAdd: "Ajouter un objectif",
     goalLabel: "Nouvel objectif",

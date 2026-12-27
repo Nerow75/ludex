@@ -2,6 +2,32 @@
   "appid": 367520,
   "game": "Hollow Knight",
   "checked": "2026-12-27",
+  "hidden": {
+    "DREAM_FK": {"fr": "Force", "en": "Strength"},
+    "HORNET_2": {"fr": "Preuve de volonté", "en": "Proof of Resolve"},
+    "DREAM_BROKEN_VESSEL": {"fr": "Paix", "en": "Peace"},
+    "COLLECTOR": {"fr": "Obsession", "en": "Obsession"},
+    "ZOTE": {"fr": "Rivalité", "en": "Rivalry"},
+    "NAILSMITH_KILL": {"fr": "Pureté", "en": "Purity"},
+    "NAILSMITH_SPARE": {"fr": "Couple heureux", "en": "Happy Couple"},
+    "QUIRREL_EPILOGUE": {"fr": "Témoin", "en": "Witness"},
+    "ENDING_A": {"fr": "Hollow Knight", "en": "The Hollow Knight"},
+    "ENDING_B": {"fr": "Frères et soeurs scellés", "en": "Sealed Siblings"},
+    "ENDING_C": {"fr": "Fin des rêves", "en": "Dream No More"},
+    "VOID": {"fr": "Vide", "en": "Void"},
+    "MR_MUSHROOM": {"fr": "La fin d’une ère", "en": "Passing of the Age"},
+    "DREAM_SOUL_MASTER_DEFEAT": {"fr": "Mortalité", "en": "Mortality"},
+    "WHITE_DEFENDER": {"fr": "Souvenir", "en": "Memory"},
+    "GREY_PRINCE": {"fr": "Sombre Romance", "en": "Dark Romance"},
+    "GRIMM": {"fr": "Performance Grandiose", "en": "Grand Performance"},
+    "NIGHTMARE_GRIMM": {"fr": "Rituel", "en": "Ritual"},
+    "BANISHMENT": {"fr": "Bannissement", "en": "Banishment"},
+    "PANTHEON1": {"fr": "Fraternité", "en": "Brotherhood"},
+    "PANTHEON2": {"fr": "Inspiration", "en": "Inspiration"},
+    "PANTHEON3": {"fr": "Concentration", "en": "Focus"},
+    "PANTHEON4": {"fr": "Âme et Ombre", "en": "Soul & Shade"},
+    "ENDINGD": {"fr": "Accepter le vide", "en": "Embrace the Void"}
+  },
   "tips": [
     {
       "achievement": "NEGLECT",
@@ -11,8 +37,8 @@
         "en": "It all comes down to your first meeting with Zote. This choice closes other achievements on the same save, so keep it for a second run."
       },
       "spoiler": {
-        "fr": "En haut du Vertchemin, une grosse créature volante tient Zote. Laisse-le là et continue ta route. Reviens plus tard, puis frappe son masque. Tu perds Rivalité et Sombre Romance dans cette sauvegarde.",
-        "en": "At the top of Greenpath, a large flying creature is holding Zote. Leave him there and move on. Come back later and hit his mask. You lose Rivalry and Dark Romance on this save."
+        "fr": "En haut du Vertchemin, une grosse créature volante tient Zote. Laisse-le là et continue ta route. Reviens plus tard, puis frappe son masque. Tu perds deux autres succès dans cette sauvegarde.",
+        "en": "At the top of Greenpath, a large flying creature is holding Zote. Leave him there and move on. Come back later and hit his mask. You lose two other achievements on this save."
       },
       "sources": [
         {
@@ -241,8 +267,8 @@
     {
       "achievement": "COMPLETIONGG",
       "tip": {
-        "fr": "Le Journal du Chasseur ne compte pas dans les 112 %, et le dernier panthéon non plus. Ne les fais que pour leurs propres succès. Une fois à 112 %, termine le jeu.",
-        "en": "The Hunter's Journal doesn't count towards 112%, and neither does the last pantheon. Do them only for their own achievements. Once at 112%, finish the game."
+        "fr": "Le Journal du Chasseur ne compte pas dans les 112 % : ne le remplis que pour ses propres succès. Une fois à 112 %, termine le jeu.",
+        "en": "The Hunter's Journal doesn't count towards 112%: only fill it for its own achievements. Once at 112%, finish the game."
       },
       "sources": [
         {
