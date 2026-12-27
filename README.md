@@ -159,7 +159,7 @@ Ludex n'envoie aucune télémétrie et ne crée un profil en ligne que si tu le 
 | `howlongtobeat.com` | Durée de vie | Titres des jeux |
 | `store-site-backend-static.ak.epicgames.com` | Jeux gratuits d'Epic | Langue et pays seulement |
 | [GamerPower](https://www.gamerpower.com) (`www.gamerpower.com`) | Jeux offerts par GOG, Ubisoft, EA, Battle.net, itch.io | Rien (la même liste pour tout le monde) |
-| CDN d'images de Steam, du Microsoft Store et d'Epic | Jaquettes, images, vignettes | Adresse de chaque image |
+| CDN de Steam, du Microsoft Store et d'Epic | Jaquettes, images, vignettes, extraits vidéo de Steam | Adresse de chaque image ou extrait |
 | GOG (`auth.gog.com`, `embed.gog.com`, `api.gog.com`, `gameplay.gog.com`), seulement compte connecté | Jeux GOG pas installés, installeur, succès GOG | Jetons de GOG (chiffrés sur ton PC), numéros GOG des jeux |
 | Epic Games (`*.epicgames.com`), seulement compte connecté | Jeux Epic pas installés | Jetons d'Epic (chiffrés sur ton PC), numéros de catalogue des jeux |
 | API Web de Steam (`api.steampowered.com`), seulement clé enregistrée | Liste complète des jeux Steam possédés, guides des succès de la communauté | Ta clé Web API (chiffrée sur ton PC), identifiant Steam du compte, numéros Steam des jeux |

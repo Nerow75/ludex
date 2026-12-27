@@ -55,6 +55,7 @@ Toutes les requêtes partent directement de ton PC vers le service, en HTTPS, sa
 | `store.steampowered.com/api/appdetails` | À l'ouverture de l'onglet Aperçu d'un jeu (configuration requise, gardée 30 jours) | Numéro Steam du jeu (appid), langue |
 | `api.steampowered.com/IStoreBrowseService/GetItems` | Prix de la liste de souhaits : une fois par jour, et peu après la fin d'une promo connue ; jamais si tu coupes « Suivre les prix de mes souhaits » | Numéros Steam des jeux de la liste, langue, pays des prix |
 | `api.steampowered.com/IStoreQueryService/Query` | Page « Découvrir », seulement après ton accord sur la page ou dans les Paramètres : à son ouverture, une fois par jour au plus, six questions au plus. Coupé, les idées gardées sont effacées de ton PC | Les numéros des genres Steam des jeux que tu aimes (par exemple « Roguelite », affichés avant ton accord), langue, pays des prix. Jamais tes jeux, ton temps de jeu ni ton compte |
+| `api.steampowered.com/IStoreBrowseService/GetItems` | Quand tu t'arrêtes sur un jeu dont l'extrait vidéo n'est pas encore sur ce PC ; jamais si tu coupes « Extraits vidéo » | Numéro Steam du jeu, langue `english`, pays `FR` |
 | `api.steampowered.com/IStoreBrowseService/GetItems` | Après un scan (fiches des jeux, chemins des images), gardé 30 jours ; dans la fenêtre « Images » d'un jeu, pour les jeux trouvés | Numéros Steam des jeux, langue, pays `FR` |
 | `api.steampowered.com/IStoreService/GetTagList` | Tous les 30 jours au plus | Langue |
 | `api.steampowered.com/ISteamNews/GetNewsForApp` | À l'ouverture d'une fiche (si les annonces ont plus de 6 h), et une fois par jour pour les jeux « En cours » | Numéro Steam du jeu |
@@ -173,6 +174,7 @@ Ces adresses sont construites par Ludex à partir d'un numéro Steam ou d'un nom
 | Hôte | Contenu | Envoyé |
 | --- | --- | --- |
 | `cdn.cloudflare.steamstatic.com`, `shared.akamai.steamstatic.com` | Jaquettes, images de fond, logos, icônes des succès, images de la liste de souhaits | Adresse de l'image (numéro Steam du jeu dedans) |
+| `video.akamai.steamstatic.com` | Extrait vidéo sans son du jeu sur lequel tu t'arrêtes, téléchargé une fois ; jamais si tu coupes « Extraits vidéo » | Adresse de l'extrait (numéro Steam du jeu dedans) |
 | `store-images.s-microsoft.com` | Jaquettes et images de fond trouvées dans le Microsoft Store | Adresse de l'image |
 | `clan.akamai.steamstatic.com`, `clan.fastly.steamstatic.com` | Images des actualités Steam | Adresse de l'image |
 | `images.steamusercontent.com` | Vignettes des mods Workshop | Adresse de la vignette |

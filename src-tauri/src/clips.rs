@@ -29,6 +29,8 @@ const MAX_BODY: u64 = 2 * 1024 * 1024;
 const MAX_CLIP: u64 = 8 * 1024 * 1024;
 const MAX_TOTAL: u64 = 400 * 1024 * 1024;
 const RETRY_MISSING: u64 = 7 * 24 * 3600;
+/// Avertissements de Steam des jeux réservés aux adultes : jamais d'extrait, il démarre tout seul.
+const ADULT: [u64; 2] = [3, 4];
 /// Date du dernier passage réécrite sur disque une fois par jour au plus.
 const DAY: u64 = 24 * 3600;
 /// Après un échec réseau, plus aucune demande pendant ce temps (hors ligne, on passe de jeu en jeu).
@@ -104,6 +106,9 @@ fn parse(body: &str, appid: u32) -> Result<Option<String>, String> {
     let json: Value = serde_json::from_str(body).map_err(|e| e.to_string())?;
     let items = json["response"]["store_items"].as_array().ok_or_else(|| tr!("réponse illisible", "unreadable response"))?;
     let Some(item) = items.iter().find(|i| i["appid"].as_u64() == Some(u64::from(appid))) else { return Ok(None) };
+    if item["content_descriptorids"].as_array().into_iter().flatten().filter_map(Value::as_u64).any(|d| ADULT.contains(&d)) {
+        return Ok(None);
+    }
     let highlights = item["trailers"]["highlights"].as_array().map(Vec::as_slice).unwrap_or_default();
     Ok(highlights.iter().find_map(|trailer| {
         let files = trailer["microtrailer"].as_array()?;
@@ -326,6 +331,10 @@ mod tests {
         assert_eq!(parse(r#"{"response":{"store_items":[{"id":480,"success":15,"visible":false}]}}"#, 480), Ok(None));
         assert!(parse(r#"{"response":{}}"#, 10).is_err());
         assert!(parse("<html>", 10).is_err());
+        // Jeu réservé aux adultes ; un simple avertissement de violence ne compte pas.
+        let warned = |ids: &str| HADES.replace(r#""success":1"#, &format!(r#""success":1,"content_descriptorids":{ids}"#));
+        assert_eq!(parse(&warned("[1,3,5]"), 1145360), Ok(None));
+        assert!(parse(&warned("[1,2,5]"), 1145360).unwrap().is_some());
         // Seul le MP4 est utilisable.
         let odd = HADES.replace("1750627549/microtrailer.webm", "../microtrailer.webm");
         assert!(parse(&odd, 1145360).unwrap().unwrap().ends_with("microtrailer.mp4"));

@@ -159,7 +159,7 @@ Ludex sends no telemetry and only creates an online profile if you ask for one. 
 | `howlongtobeat.com` | Time to beat | Game titles |
 | `store-site-backend-static.ak.epicgames.com` | Epic free games | Language and country only |
 | [GamerPower](https://www.gamerpower.com) (`www.gamerpower.com`) | Games given away by GOG, Ubisoft, EA, Battle.net, itch.io | Nothing (the same list for everyone) |
-| Steam, Microsoft Store and Epic image CDNs | Covers, artwork, thumbnails | The address of each image |
+| Steam, Microsoft Store and Epic CDNs | Covers, artwork, thumbnails, Steam video clips | The address of each image or clip |
 | GOG (`auth.gog.com`, `embed.gog.com`, `api.gog.com`, `gameplay.gog.com`), only with the account connected | GOG games not installed, installer, GOG achievements | GOG's tokens (encrypted on your PC), GOG game numbers |
 | Epic Games (`*.epicgames.com`), only with the account connected | Epic games not installed | Epic's tokens (encrypted on your PC), game catalog numbers |
 | Steam Web API (`api.steampowered.com`), only with a key saved | Full list of owned Steam games, community achievement guides | Your Web API key (encrypted on your PC), the account's Steam ID, the games' Steam numbers |
