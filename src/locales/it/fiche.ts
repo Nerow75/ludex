@@ -316,7 +316,6 @@ export default {
     missableHint: "Da attivare se una guida dice che questo achievement si può mancare: passa in cima a «Passo passo»",
     traits: { missable: "Forse mancabile", collect: "Collezione", online: "Online", hard: "Difficoltà imposta" },
     levels: { easy: "Facile", medium: "Medio", hard: "Difficile", extreme: "Molto difficile" },
-    levelFrom: (level: string, percent: string) => `${level}, in base alla quota di giocatori che ce l'hanno (${percent})`,
     goal: "Obiettivo personale",
     goalAdd: "Aggiungi un obiettivo",
     goalLabel: "Nuovo obiettivo",

@@ -315,7 +315,6 @@ export default {
     missableHint: "Bir rehber bu başarımın kaçırılabileceğini söylüyorsa işaretleyin: “Adım adım” listesinin başına geçer",
     traits: { missable: "Belki kaçırılabilir", collect: "Toplanabilirler", online: "Çevrimiçi", hard: "Zorluk şartı" },
     levels: { easy: "Kolay", medium: "Orta", hard: "Zor", extreme: "Çok zor" },
-    levelFrom: (level: string, percent: string) => `${level}, bu başarımı kazanan oyuncuların oranına göre (${percent})`,
     goal: "Kişisel hedef",
     goalAdd: "Hedef ekle",
     goalLabel: "Yeni hedef",

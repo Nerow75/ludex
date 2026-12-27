@@ -317,7 +317,6 @@ export default {
     missableHint: "Schalte das ein, wenn man diese Errungenschaft laut einem Guide verpassen kann: Sie rückt dann bei „Schritt für Schritt“ ganz nach oben",
     traits: { missable: "Evtl. verpassbar", collect: "Sammeln", online: "Online", hard: "Feste Schwierigkeit" },
     levels: { easy: "Leicht", medium: "Mittel", hard: "Schwer", extreme: "Sehr schwer" },
-    levelFrom: (level: string, percent: string) => `${level}, gemessen am Anteil der Spieler, die sie haben (${percent})`,
     goal: "Eigenes Ziel",
     goalAdd: "Ziel hinzufügen",
     goalLabel: "Neues Ziel",

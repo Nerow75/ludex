@@ -317,7 +317,6 @@ export default {
     missableHint: "Ative se um guia disser que dá para perder esta conquista: ela vai para o topo do “Passo a passo”",
     traits: { missable: "Talvez perdível", collect: "Colecionáveis", online: "On-line", hard: "Dificuldade exigida" },
     levels: { easy: "Fácil", medium: "Média", hard: "Difícil", extreme: "Muito difícil" },
-    levelFrom: (level: string, percent: string) => `${level}, com base na porcentagem de jogadores que a têm (${percent})`,
     goal: "Meta pessoal",
     goalAdd: "Adicionar meta",
     goalLabel: "Nova meta",

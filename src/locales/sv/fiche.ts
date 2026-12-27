@@ -315,7 +315,6 @@ export default {
     missableHint: "Slå på om en guide säger att prestationen kan missas: den hamnar överst i ”Steg för steg”",
     traits: { missable: "Risk att missa", collect: "Samlarobjekt", online: "Online", hard: "Bestämd svårighetsgrad" },
     levels: { easy: "Lätt", medium: "Medelsvår", hard: "Svår", extreme: "Mycket svår" },
-    levelFrom: (level: string, percent: string) => `${level}, sett till att ${percent} av spelarna har den`,
     goal: "Eget mål",
     goalAdd: "Lägg till ett mål",
     goalLabel: "Nytt mål",

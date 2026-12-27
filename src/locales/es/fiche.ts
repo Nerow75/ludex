@@ -315,7 +315,6 @@ export default {
     missableHint: "Actívalo si una guía dice que este logro se puede perder: pasará al principio de «Paso a paso»",
     traits: { missable: "Quizá perdible", collect: "Colección", online: "En línea", hard: "Dificultad obligatoria" },
     levels: { easy: "Fácil", medium: "Medio", hard: "Difícil", extreme: "Muy difícil" },
-    levelFrom: (level: string, percent: string) => `${level}, según el porcentaje de jugadores que lo tienen (${percent})`,
     goal: "Objetivo personal",
     goalAdd: "Añadir un objetivo",
     goalLabel: "Nuevo objetivo",

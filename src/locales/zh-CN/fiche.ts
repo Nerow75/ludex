@@ -315,7 +315,6 @@ export default {
     missableHint: "如果指南提到此成就可能错过，请开启：它会移到“分阶段”的最前面",
     traits: { missable: "可能错过", collect: "收集", online: "联机", hard: "指定难度" },
     levels: { easy: "简单", medium: "中等", hard: "困难", extreme: "极难" },
-    levelFrom: (level: string, percent: string) => `${level}，依据：${percent} 的玩家已解锁`,
     goal: "个人目标",
     goalAdd: "添加目标",
     goalLabel: "新目标",

@@ -1,4 +1,4 @@
-import type { Achievement, Hltb } from "./api";
+import type { Achievement, AchievementMarks, AchievementTips, Hltb } from "./api";
 
 export const GUIDE_MODES = ["all", "remaining", "plan", "todo"] as const;
 export type GuideMode = (typeof GUIDE_MODES)[number];
@@ -58,4 +58,20 @@ export const isGoal = (a: Achievement): boolean => a.apiName.startsWith(GOAL_PRE
 
 export function isSecret(a: Achievement): boolean {
   return a.hidden && !a.unlocked && a.name === "";
+}
+
+/** Sites qui ont servi à vérifier les astuces d'un jeu, chacun une fois, le plus utilisé en premier. */
+export function tipSources(tips: AchievementTips | null): string[] {
+  const uses = new Map<string, number>();
+  for (const name of Object.values(tips?.tips ?? {}).flatMap((tip) => tip.sources)) uses.set(name, (uses.get(name) ?? 0) + 1);
+  return [...uses].sort(([a, n], [b, m]) => m - n || a.localeCompare(b)).map(([name]) => name);
+}
+
+/** Marques du joueur, plus les succès ratables connus des astuces de Ludex : ils passent en tête du plan. */
+export function withTips(marks: AchievementMarks, tips: AchievementTips | null): AchievementMarks {
+  const next = { ...marks };
+  for (const [api, tip] of Object.entries(tips?.tips ?? {})) {
+    if (tip.missable) next[api] = { ...next[api], missable: true };
+  }
+  return next;
 }

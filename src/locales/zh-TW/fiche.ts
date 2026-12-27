@@ -315,7 +315,6 @@ export default {
     missableHint: "如果攻略提到這項成就可能會錯過，請開啟此選項：它會移到「逐步攻略」的最前面",
     traits: { missable: "可能會錯過", collect: "收集", online: "線上", hard: "指定難度" },
     levels: { easy: "簡單", medium: "普通", hard: "困難", extreme: "非常困難" },
-    levelFrom: (level: string, percent: string) => `${level}，依據：${percent} 的玩家已解鎖`,
     goal: "個人挑戰",
     goalAdd: "新增挑戰",
     goalLabel: "新挑戰",

@@ -316,7 +316,6 @@ export default {
     missableHint: "Увімкніть, якщо в посібнику сказано, що це досягнення можна пропустити: воно підніметься на початок у «Крок за кроком»",
     traits: { missable: "Ризик пропустити", collect: "Колекціонування", online: "Онлайн", hard: "На певній складності" },
     levels: { easy: "Легке", medium: "Середнє", hard: "Складне", extreme: "Дуже складне" },
-    levelFrom: (level: string, percent: string) => `${level}, судячи з частки гравців, які його мають (${percent})`,
     goal: "Особиста ціль",
     goalAdd: "Додати ціль",
     goalLabel: "Нова ціль",

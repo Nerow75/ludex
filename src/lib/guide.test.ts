@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import type { Achievement } from "./api";
-import { completionHours, isSecret, progressOf, remaining, shown, todoCount } from "./guide";
+import type { Achievement, AchievementTips } from "./api";
+import { completionHours, isSecret, progressOf, remaining, shown, tipSources, todoCount, withTips } from "./guide";
 
 function ach(apiName: string, unlocked: boolean, globalPercent: number | null, hidden = false): Achievement {
   return {
@@ -57,5 +57,27 @@ describe("guide 100 %", () => {
     expect(isSecret(ach("S", false, null, true))).toBe(true);
     expect(isSecret(ach("S", true, null, true))).toBe(false);
     expect(isSecret(ach("S", false, null))).toBe(false);
+  });
+
+  it("ajoute les succès ratables des astuces sans toucher aux marques du joueur", () => {
+    const tips: AchievementTips = {
+      checked: "2026-12-27",
+      tips: {
+        PERDU: { tip: "Attention", spoiler: null, missable: true, sources: ["A", "B"] },
+        CACHE: { tip: null, spoiler: null, missable: true, sources: [] },
+        SIMPLE: { tip: "Facile", spoiler: null, missable: false, sources: ["A", "B"] },
+      },
+    };
+    const marks = { PERDU: { note: "à refaire" } };
+    expect(withTips(marks, tips)).toEqual({ PERDU: { note: "à refaire", missable: true }, CACHE: { missable: true } });
+    expect(marks).toEqual({ PERDU: { note: "à refaire" } });
+    expect(withTips(marks, null)).toEqual(marks);
+  });
+
+  it("cite chaque source d'astuces une fois, la plus utilisée d'abord", () => {
+    const tip = (...sources: string[]) => ({ tip: "Texte", spoiler: null, missable: false, sources });
+    expect(tipSources({ checked: "2026-12-27", tips: { A: tip("Zed", "Alpha"), B: tip("Zed", "Beta") } })).toEqual(["Zed", "Alpha", "Beta"]);
+    expect(tipSources({ checked: "2026-12-27", tips: { CACHE: { ...tip(), tip: null, missable: true } } })).toEqual([]);
+    expect(tipSources(null)).toEqual([]);
   });
 });
