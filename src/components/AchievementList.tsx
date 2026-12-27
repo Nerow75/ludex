@@ -133,7 +133,7 @@ function GuideHeader({ game, list, marks }: { game: Game; list: Achievement[]; m
   );
 }
 
-export function AchievementList({ game, expanded = false }: { game: Game; expanded?: boolean }) {
+export function AchievementList({ game, expanded = false, onHunt }: { game: Game; expanded?: boolean; onHunt?: (game: Game | null) => void }) {
   const [open, setOpen] = useState(expanded);
   const [load, setLoad] = useState<Load>({ state: "idle" });
   const [mode, setMode] = useState<GuideMode>(() => (expanded ? remembered(GUIDE_MODE_KEY, GUIDE_MODES, "all") : "all"));
@@ -261,6 +261,11 @@ export function AchievementList({ game, expanded = false }: { game: Game; expand
       {expanded && list.length > 0 && (
         <>
           {(guideMode || manual || p.left === 0) && <GuideHeader game={game} list={list} marks={marks} />}
+          {onHunt && (p.left > 0 || game.hunted) && (
+            <button type="button" className="btn-ghost achs__hunt" data-nav title={text.huntHint} onClick={() => onHunt(game.hunted ? null : game)}>
+              <TrophyIcon /> {game.hunted ? text.huntStop : text.hunt}
+            </button>
+          )}
           <div className="seg achs__modes" role="radiogroup" aria-label={text.modeLabel}>
             {GUIDE_MODES.map((m) => (
               <button key={m} type="button" role="radio" aria-checked={mode === m} data-nav onClick={() => choose(m)}>

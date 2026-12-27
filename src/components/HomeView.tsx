@@ -4,9 +4,10 @@ import { scrollBehavior } from "../lib/accessibility";
 import { formatDuration, formatPlaytime, installBadge, relativeTime } from "../lib/format";
 import { finishOf, finishText, habitOf, type Habits } from "../lib/freeTime";
 import { downloads, keepTonight, lastAchievement, moodIdeas, pickTonight, pileGames, TONIGHT_WAIT_MS, tonightSettled, type Tonight } from "../lib/home";
+import { HUNT_ASK_KEY, huntedCard, nearGames } from "../lib/hunt";
 import { downloadDetail, progressBar } from "../lib/install";
 import { t } from "../lib/i18n";
-import { recentGames } from "../lib/library";
+import { recentGames, remember, remembered as stored } from "../lib/library";
 import { latestEntry } from "../lib/resume";
 import { retroSeason } from "../lib/retro";
 import type { SectionContext } from "../lib/sections";
@@ -15,6 +16,7 @@ import { Cover } from "./Cover";
 import { CoverActions } from "./CoverActions";
 import { FreeTime } from "./FreeTime";
 import { lastSessionText, useLastSession } from "./GameStrip";
+import { HuntBanner, HuntPicker } from "./Hunt";
 import { ChevronRightIcon, NoteIcon, PlayIcon } from "./Icons";
 import { ResumeRow } from "./ResumeRow";
 import { RetroView } from "./RetroView";
@@ -27,12 +29,19 @@ const PILE_ROW = 12;
 const ITEM_WIDTH = 148;
 const itemsIn = (width: number) => Math.ceil(width / ITEM_WIDTH);
 
-export function HomeView({ games, partial, remembered, playing, openGame, openMenu, play, showMood }: SectionContext) {
+export function HomeView({ games, partial, remembered, playing, openGame, openMenu, play, showMood, hunt, showUndo, notify }: SectionContext) {
   const home = t.library.home;
   const installed = useInstallDates(games);
   const pile = useMemo(() => pileGames(games, installed), [games, installed]);
   const { tonight, settled } = useTonight(games, playing, pile, partial, remembered);
-  const tonightId = tonight?.game.id;
+  const hunted = useMemo(() => huntedCard(games), [games]);
+  const near = useMemo(() => nearGames(games), [games]);
+  const [asking, setAsking] = useState(() => stored(HUNT_ASK_KEY, ["yes", "no"], "yes") === "yes");
+  const [picking, setPicking] = useState(false);
+  const pickerId = useId();
+  const refocus = useRef<string | null>(null);
+  const picker = hunted ? picking : asking && settled && near.length > 0;
+  const tonightId = (hunted ?? tonight?.game)?.id;
   const resume = useMemo(() => recentGames(games, 5).filter((g) => g.id !== tonightId).slice(0, 4), [games, tonightId]);
   const root = useRef<HTMLDivElement>(null);
   const fitting = useFitting(root, itemsIn);
@@ -42,10 +51,47 @@ export function HomeView({ games, partial, remembered, playing, openGame, openMe
   const pending = useMemo(() => downloads(games), [games]);
   const pileShown = pile.filter((g) => g.id !== tonightId).slice(0, Math.max(PILE_ROW, fitting));
 
+  useEffect(() => {
+    const target = refocus.current && root.current?.querySelector<HTMLElement>(refocus.current);
+    if (!target) return;
+    refocus.current = null;
+    target.focus();
+  });
+
   return (
     <div className="home" data-nav-2d ref={root}>
-      {tonight && !settled && <section className="tonight" aria-hidden="true" />}
-      {tonight && settled && <TonightBanner tonight={tonight} habits={habits} live={playing.has(tonight.game.id)} openGame={openGame} play={play} />}
+      {hunted && (
+        <HuntBanner key={hunted.id} card={hunted} live={playing.has(hunted.id)} picking={picking} pickerId={pickerId} onPick={() => setPicking((p) => !p)} openGame={openGame} play={play} showUndo={showUndo} notify={notify} />
+      )}
+      {!hunted && tonight && !settled && <section className="tonight" aria-hidden="true" />}
+      {!hunted && tonight && settled && <TonightBanner tonight={tonight} habits={habits} live={playing.has(tonight.game.id)} openGame={openGame} play={play} />}
+      {picker && (
+        <HuntPicker
+          id={pickerId}
+          near={near}
+          current={hunted}
+          onChoose={(game) => {
+            refocus.current = ".hunt .tonight__acts button";
+            setPicking(false);
+            hunt(game);
+          }}
+          onClose={() => {
+            refocus.current = hunted ? ".hunt [aria-expanded]" : "[data-nav]";
+            setPicking(false);
+            if (!hunted) {
+              setAsking(false);
+              remember(HUNT_ASK_KEY, "no");
+            }
+          }}
+          onStop={() => {
+            refocus.current = ".tonight:not(.hunt) button";
+            setPicking(false);
+            setAsking(false);
+            remember(HUNT_ASK_KEY, "no");
+            hunt(null);
+          }}
+        />
+      )}
       <Facts games={games} playing={playing} openGame={openGame} />
       <FreeTime games={games} playing={playing} openGame={openGame} play={play} habits={habits} />
       <ResumeRow games={resume} playing={playing} onSelect={openGame} onPlay={play} onMenu={openMenu} nav />

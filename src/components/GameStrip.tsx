@@ -114,6 +114,8 @@ interface Props {
   collections: Collection[];
   /** `null` : aucun statut. */
   onStatus: (game: Game, status: Status | null) => void;
+  /** Jeu à platiner, montré sur l'Accueil ; `null` : aucun. */
+  onHunt: (game: Game | null) => void;
   /** Note vide : note effacée. */
   onNote: (game: Game, note: string) => void;
   onPlaytime: (game: Game, result: CorrectedPlaytime) => void;
@@ -787,6 +789,7 @@ export function GameStrip({
   onJournal,
   collections,
   onStatus,
+  onHunt,
   onNote,
   onPlaytime,
   onReview,
@@ -1012,7 +1015,7 @@ export function GameStrip({
                 <RequirementsPanel key={`reqs-${game.id}`} gameId={game.id} />
               </>
             )}
-            {active === "achievements" && <AchievementList key={`achs-${game.id}`} game={game} expanded />}
+            {active === "achievements" && <AchievementList key={`achs-${game.id}`} game={game} expanded onHunt={onHunt} />}
             {active === "shots" && <ShotsTab key={`shots-${game.id}`} game={game} shots={shots} />}
             {active === "saves" && <SavesPanel key={`saves-${game.id}`} gameId={game.id} playing={playing} />}
             {active === "sessions" && (

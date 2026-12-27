@@ -56,6 +56,7 @@ import {
   type Profile,
   scanLibrary,
   setFavorite,
+  setHunt,
   setGames,
   setHidden,
   setInCollection,
@@ -1009,6 +1010,22 @@ export default function App() {
     }
   }, [writeEach, showToast, showUndo]);
   const toggleFavorite = useCallback((game: Game) => writeFavorites(game.title, favoriteChanges(game, !game.favorite)), [writeFavorites]);
+
+  const changeHunt = useCallback(async (next: Game | null) => {
+    const before = gamesNow.current.find((g) => g.hunted) ?? null;
+    if (before?.id === next?.id) return;
+    const show = (game: Game | null) => {
+      for (const g of [before, next]) if (g) patchGame(g.id, { hunted: g.id === game?.id });
+    };
+    show(next);
+    try {
+      await setHunt(next?.id ?? null);
+      showUndo(next ? t.app.toast.huntStarted(next.title) : t.app.toast.huntStopped(before!.title), () => void changeHunt(before));
+    } catch (e) {
+      show(before);
+      showToast({ title: t.app.toast.huntFailed, detail: String(e), error: true }, 5000);
+    }
+  }, [patchGame, showToast, showUndo]);
 
   const writeHidden = useCallback(async (title: string, changes: Change<boolean>[]) => {
     if (!changes.length) return;
@@ -2268,7 +2285,7 @@ export default function App() {
   const launchedCard = launching ? cardOf(launching.id) : null;
   const launched = launchedCard && ficheOf(launchedCard);
   const journalGame = cardOf(journalGameId);
-  const sectionContext: SectionContext = { shopQuery, games, cards, partial: !!scan?.partial, remembered: !!scan?.remembered, playing: cardPlaying, openGame, openMenu: menuFromButton, play, showTag, showMood, showGenre, setStatus: changeStatus, journalGame, showWholeJournal: () => setJournalGameId(null), showUndo, notify: (notice) => showToast(notice, notice.error ? 6000 : 3600), openSettings: () => { rememberSettingsPage("accounts"); goTo(SETTINGS_ID); } };
+  const sectionContext: SectionContext = { shopQuery, games, cards, partial: !!scan?.partial, remembered: !!scan?.remembered, playing: cardPlaying, openGame, openMenu: menuFromButton, play, showTag, showMood, showGenre, setStatus: changeStatus, hunt: changeHunt, journalGame, showWholeJournal: () => setJournalGameId(null), showUndo, notify: (notice) => showToast(notice, notice.error ? 6000 : 3600), openSettings: () => { rememberSettingsPage("accounts"); goTo(SETTINGS_ID); } };
   const activePills = [
     ...statuses.map((v) => ({ text: t.app.pills.status(STATUS_FILTER_LABEL[v]), name: STATUS_FILTER_LABEL[v], remove: () => changeStatuses(toggled(statuses, v)) })),
     ...facets.moods.map((m) => ({ text: t.app.pills.mood(MOOD_LABEL[m]), name: MOOD_LABEL[m], remove: () => changeFacets({ ...facets, moods: toggled(facets.moods, m) }) })),
@@ -2306,6 +2323,7 @@ export default function App() {
       onJournal={openJournal}
       collections={collections?.mine ?? []}
       onStatus={changeStatus}
+      onHunt={changeHunt}
       onNote={changeNote}
       onPlaytime={(game, { playtimeMinutes, playtimeSource }) => patchGame(game.id, { playtimeMinutes, playtimeSource })}
       onReview={(game) => setReviewId(game.id)}

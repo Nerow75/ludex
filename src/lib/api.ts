@@ -134,6 +134,8 @@ export interface Game {
   link: string | null;
   separate: boolean;
   preferred: boolean;
+  /** Jeu que le joueur veut platiner : un seul à la fois. */
+  hunted?: boolean;
   versions?: readonly Game[];
 }
 
@@ -248,6 +250,7 @@ export interface ScanStep {
 export const onScanStep = (handler: (step: ScanStep) => void): Promise<UnlistenFn> => listen<ScanStep>("scan-step", (e) => handler(e.payload));
 /** Renvoie l'heure du lancement (secondes Unix). */
 export const launchGame = (id: string) => invoke<number>("launch_game", { id });
+export const setHunt = (id: string | null) => invoke<void>("set_hunt", { id });
 export const setFavorite = (id: string, value: boolean) => invoke<void>("set_favorite", { id, value });
 export const setHidden = (id: string, value: boolean) => invoke<void>("set_hidden", { id, value });
 export const openInstallDir = (id: string) => invoke<void>("open_install_dir", { id });

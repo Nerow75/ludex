@@ -507,6 +507,7 @@ fn sanitize(mut data: UserData) -> UserData {
         .map(|(id, goals)| (id, crate::achievement_marks::clean_goals(&goals)))
         .filter(|(_, goals)| !goals.is_empty())
         .collect();
+    data.hunt = data.hunt.take().filter(|id| valid_id(id));
     data.versions = std::mem::take(&mut data.versions)
         .into_iter()
         .filter(|(id, _)| valid_id(id))
@@ -661,6 +662,7 @@ pub fn combine(current: &UserData, incoming: UserData, mode: Mode, seed: u64) ->
                 mine.extend(goals);
                 *mine = crate::achievement_marks::clean_goals(mine);
             }
+            out.hunt = out.hunt.or(incoming.hunt);
             for (id, art) in incoming.covers {
                 let mine: &mut CustomArt = out.covers.entry(id).or_default();
                 for kind in Kind::ALL {
@@ -1425,6 +1427,17 @@ mod tests {
         assert_eq!(merged.resume["epic:a"], book(&[(5, "camp")]));
         assert_eq!(summarize(&merged, &[], None).notes, 3);
         assert_eq!(combine(&here, there.clone(), Mode::Replace, 0).resume, there.resume);
+    }
+
+    #[test]
+    fn the_hunted_game_follows_the_export_and_this_pc_wins() {
+        let hunting = |id: &str| UserData { hunt: Some(id.into()), ..UserData::default() };
+        let there = sanitize(hunting("gog:1"));
+        assert_eq!(sanitize(hunting("bad\n")).hunt, None);
+        let merged = |here: &UserData| combine(here, there.clone(), Mode::Merge, 0).hunt;
+        assert_eq!(merged(&hunting("steam:1")).as_deref(), Some("steam:1"));
+        assert_eq!(merged(&UserData::default()).as_deref(), Some("gog:1"));
+        assert_eq!(combine(&hunting("steam:1"), there.clone(), Mode::Replace, 0).hunt, there.hunt);
     }
 
     #[test]

@@ -248,6 +248,9 @@ pub struct Game {
     pub link: Option<String>,
     pub separate: bool,
     pub preferred: bool,
+    /// Jeu que le joueur veut platiner (`UserData::hunt`), un seul à la fois.
+    #[serde(skip_serializing_if = "std::ops::Not::not")]
+    pub hunted: bool,
 }
 
 fn count<S: serde::Serializer>(builds: &[versions::Build], s: S) -> Result<S::Ok, S::Error> {
@@ -436,6 +439,7 @@ impl Game {
             link: None,
             separate: false,
             preferred: false,
+            hunted: false,
         }
     }
 
