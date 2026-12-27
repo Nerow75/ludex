@@ -1,0 +1,73 @@
+{
+  "appid": 1392860,
+  "game": "Little Nightmares III",
+  "checked": "2026-12-27",
+  "hidden": {
+    "0001": {"fr": "Un jeu d'enfant", "en": "Child's Play"},
+    "0002": {"fr": "Sans surveillance", "en": "Unsupervised"},
+    "0003": {"fr": "Le clou du spectacle", "en": "Showstoppers"},
+    "0004": {"fr": "Spirale sans fin", "en": "Spiral Out"},
+    "0005": {"fr": "Moral en berne", "en": "Low-Spirited"},
+    "0006": {"fr": "Bons baisers du Nulle-Part", "en": "From Nowhere, With Love"},
+    "0007": {"fr": "Un lien spécial", "en": "Special Connection"}
+  },
+  "tips": [
+    {
+      "achievement": "0008",
+      "tip": {"fr": "Trouve les cinq poupées du premier chapitre.", "en": "Find the five dolls in the first chapter."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/little-nightmares-3-necropolis-walkthrough-chapter-1-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-necropolis-collectibles-locations-in-little-nightmares-3-dolls-crow/"}
+      ]
+    },
+    {
+      "achievement": "0012",
+      "tip": {"fr": "Trouve toutes les poupées du jeu, chapitre par chapitre.", "en": "Find every doll in the game, chapter by chapter."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/little-nightmares-3-platinum-roadmap-and-trophy-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/little-nightmares-3-all-collectibles-locations-in-the-institute-dolls-ghosts/"}
+      ]
+    },
+    {
+      "achievement": "0017",
+      "tip": {"fr": "Dans le premier chapitre, passe tous les face-à-face avec le bébé géant sans mourir une seule fois.", "en": "In the first chapter, get through every encounter with the giant baby without dying once."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/little-nightmares-3-platinum-roadmap-and-trophy-guide/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/little-nightmares-3-necropolis-walkthrough-chapter-1-guide/"}
+      ]
+    },
+    {
+      "achievement": "0018",
+      "tip": {"fr": "Avec le parapluie, saute de haut et ne l'ouvre qu'au tout dernier moment avant de toucher le sol.", "en": "With the umbrella, jump from a height and only open it at the very last moment before you land."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/little-nightmares-3-platinum-roadmap-and-trophy-guide/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/little-nightmares-3-necropolis-walkthrough-chapter-1-guide/"}
+      ]
+    },
+    {
+      "achievement": "0019",
+      "tip": {"fr": "Dans le premier chapitre, abats onze corbeaux. Il y en a quatorze : tu peux en rater quelques-uns.", "en": "In the first chapter, shoot down eleven crows. There are fourteen, so you can miss a few."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/little-nightmares-3-platinum-roadmap-and-trophy-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-necropolis-collectibles-locations-in-little-nightmares-3-dolls-crow/"}
+      ]
+    },
+    {
+      "achievement": "0021",
+      "tip": {"fr": "Trouve les six Nomes du troisième chapitre.", "en": "Find the six Nomes in the third chapter."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/little-nightmares-3-platinum-roadmap-and-trophy-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/little-nightmares-3-all-collectibles-locations-in-carnevale-dolls-nomes-statues/"}
+      ]
+    },
+    {
+      "achievement": "0022",
+      "tip": {"fr": "Dans le troisième chapitre, cherche un piano et joue quelques notes.", "en": "In the third chapter, look for a piano and play a few notes."},
+      "spoiler": {"fr": "Il est au bout du couloir sombre, dans la pièce de droite.", "en": "It is off the dark corridor, in the room on the right."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/little-nightmares-3-platinum-roadmap-and-trophy-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/little-nightmares-3-all-collectibles-locations-in-carnevale-dolls-nomes-statues/"}
+      ]
+    }
+  ]
+}

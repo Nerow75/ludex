@@ -1,0 +1,136 @@
+{
+  "appid": 3751260,
+  "game": "The Blood of Dawnwalker",
+  "checked": "2026-12-27",
+  "hidden": {
+    "ACH_Selfish": {"fr": "Requin de la finance", "en": "Selfish"},
+    "ACH_A_Dawnwalker_is_Born": {"fr": "Naissance d'un Vespéral", "en": "A Dawnwalker is Born"},
+    "ACH_The_Coward": {"fr": "Le héros qu'ils méritent", "en": "A Hero They Deserve"},
+    "ACH_The_Right_Fist_of_the_Knyaz": {"fr": "Le poing droit du knèze", "en": "The Right Fist of the Knyaz"},
+    "ACH_The_Mad_Khan": {"fr": "Le Khan dément", "en": "The Mad Khan"},
+    "ACH_The_Dark_Mistress": {"fr": "La Dame noire", "en": "The Dark Mistress"},
+    "ACH_Sins_of_the_Past": {"fr": "Péchés du passé", "en": "Sins of the Past"},
+    "ACH_Nightbloom": {"fr": "Qui se ressemble s'assemble", "en": "Misery Loves Company"},
+    "ACH_Always_Hiding": {"fr": "Le libérateur", "en": "The Manumit"},
+    "ACH_The_Turncoat": {"fr": "L'opportuniste", "en": "The Turncoat"},
+    "ACH_The_Omen_Bringer": {"fr": "Le parricide", "en": "The Patricide"},
+    "ACH_The_Knyazmaker": {"fr": "Le faiseur de knèzes", "en": "The Knyazmaker"},
+    "ACH_The_Folk_Hero": {"fr": "Le héros du peuple", "en": "The Folk Hero"},
+    "ACH_In_the_Nick_of_Time": {"fr": "Dans les temps", "en": "In the Nick of Time"},
+    "ACH_Overkill": {"fr": "Prudence est mère de sûreté", "en": "Better Safe than Sorry"},
+    "ACH_Golden": {"fr": "Parure divine", "en": "Gear of the Gods"},
+    "ACH_Primal_Instinct": {"fr": "Soif bestiale", "en": "Feral Hunger"},
+    "ACH_The_Unquenchable_Thirst": {"fr": "La soif inextinguible", "en": "The Unquenchable Thirst"},
+    "ACH_The_Outcast": {"fr": "La paria", "en": "The Outcast"},
+    "ACH_Eternal_Bliss": {"fr": "À jamais ensemble", "en": "Together Forever"},
+    "ACH_Tsarinas_Pet": {"fr": "Humain de compagnie de la tsarine", "en": "The Tsarina's Favourite Human"},
+    "ACH_Where_am_I": {"fr": "Anachorète", "en": "Realmwalker"},
+    "ACH_Antiquarian": {"fr": "Amateur d'antiquités", "en": "Antique Aficionado"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_Easier_than_Ever",
+      "tip": {"fr": "Va jusqu'au dernier combat : les fins où tu abandonnes en route ne comptent pas.", "en": "Go all the way to the last fight: the endings where you give up along the way do not count."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/the-blood-of-dawnwalker-trophy-list-all-47-trophies-and-missables/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/the-blood-of-dawnwalker-all-endings-good-ending-bad-ending-secret-early-endings/"}
+      ]
+    },
+    {
+      "achievement": "ACH_The_Coward",
+      "tip": {"fr": "C'est une fin à part, possible bien avant la fin de l'histoire.", "en": "This is a separate ending, possible long before the end of the story."},
+      "spoiler": {"fr": "De nuit, traverse le pont effondré avec tes pouvoirs de vampire, puis choisis de quitter la vallée pour toujours.", "en": "At night, cross the collapsed bridge with your vampire powers, then choose to leave the valley forever."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/the-blood-of-dawnwalker-all-endings-good-ending-bad-ending-secret-early-endings/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-blood-of-dawnwalker-how-to-get-the-a-hero-they-deserve-secret-ending/"}
+      ]
+    },
+    {
+      "achievement": "ACH_The_Dark_Mistress",
+      "tip": {"fr": "Suis l'histoire et occupe-toi des trois vassaux un par un.", "en": "Follow the story and deal with the three vassals one by one."},
+      "spoiler": {"fr": "Sabote les activités de la cour de Xanthe jusqu'à sa colère maximale. Le lendemain, des gardes t'apportent une lanterne qui ouvre son manoir.", "en": "Sabotage Xanthe's court activities until her anger peaks. The next day, guards bring you a lantern that opens her manor."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/the-cycle-of-love-quest-blood-of-dawnwalker/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/blood-of-dawnwalker-the-cycle-of-love-walkthrough-and-dark-mistress-achievement/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Sins_of_the_Past",
+      "tip": {"fr": "Va au bout de ses quêtes. Aucun des choix de la fin ne te le fait perdre.", "en": "Finish her questline. None of the choices at the end will cost you this one."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/the-blood-of-dawnwalker-all-3-stronger-than-achilles-endings/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/stronger-than-achilles-quest-blood-of-dawnwalker/"}
+      ]
+    },
+    {
+      "achievement": "ACH_The_Turncoat",
+      "tip": {"fr": "Cette fin en exclut d'autres dans la même partie.", "en": "This ending rules out others in the same playthrough."},
+      "spoiler": {"fr": "Accepte le marché de Brencis et livre-lui la cachette de tes alliés. Le choix revient une dernière fois juste avant le combat final.", "en": "Accept Brencis's deal and give him your allies' hideout. The choice comes back one last time right before the final fight."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/the-blood-of-dawnwalker-all-endings-good-ending-bad-ending-secret-early-endings/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-blood-of-dawnwalker-how-to-unlock-the-turncoat-trophy/"}
+      ]
+    },
+    {
+      "achievement": "ACH_The_Omen_Bringer",
+      "tip": {"fr": "Cette fin en exclut d'autres dans la même partie.", "en": "This ending rules out others in the same playthrough."},
+      "spoiler": {"fr": "Va au bout des quêtes de Lacra, puis emmène-la affronter Brencis.", "en": "Finish Lacra's quests, then take her with you to face Brencis."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/the-blood-of-dawnwalker-all-endings-good-ending-bad-ending-secret-early-endings/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-save-lacra-blood-of-dawnwalker/"}
+      ]
+    },
+    {
+      "achievement": "ACH_The_Knyazmaker",
+      "tip": {"fr": "Cette fin en exclut d'autres dans la même partie.", "en": "This ending rules out others in the same playthrough."},
+      "spoiler": {"fr": "Va au bout des quêtes de Râle, puis parle-lui pour lancer l'assaut final. Refuse l'offre de Brencis.", "en": "Finish Crake's quests, then talk to him to start the final assault. Turn down Brencis's offer."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/the-blood-of-dawnwalker-all-endings-good-ending-bad-ending-secret-early-endings/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-blood-of-dawnwalker-how-to-get-the-knyazmaker-ending-with-crake/"}
+      ]
+    },
+    {
+      "achievement": "ACH_In_the_Nick_of_Time",
+      "missable": true,
+      "tip": {"fr": "Tu as 30 jours dans le jeu. Le temps n'avance que quand tu agis : choisis bien ce que tu fais.", "en": "You have 30 in-game days. Time only moves when you act: choose what you do with care."},
+      "spoiler": {"fr": "Bats les trois lieutenants de Brencis, puis accepte son marché avant la fin du délai.", "en": "Beat Brencis's three lieutenants, then accept his deal before time runs out."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/the-blood-of-dawnwalker-how-to-unlock-the-in-the-nick-of-time-trophy/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/the-blood-of-dawnwalker-all-endings-good-ending-bad-ending-secret-early-endings/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Arbiters_Blade",
+      "tip": {"fr": "Il te faut l'épée brisée et trois éclats, chacun lié à un objectif de la même quête. Une forgeronne la répare ensuite.", "en": "You need the broken sword and three shards, each tied to an objective of the same quest. A blacksmith then repairs it."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/forge-it-anew-all-3-sword-shard-locations-in-the-blood-of-dawnwalker/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-3-sword-shard-locations-the-blood-of-dawnwalker/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Capture_the_Flag",
+      "tip": {"fr": "Il y en a cinq, toutes aux portes de la ville de Svartrau. Entre dans le poste de garde au-dessus de chaque porte.", "en": "There are five, all at the gates of Svartrau City. Get inside the gatehouse above each gate."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/the-blood-of-dawnwalker-all-5-brencis-s-flag-locations-in-svartrau-city/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/the-blood-of-dawnwalker-all-brenciss-flag-locations-capture-the-flag-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Tsarinas_Pet",
+      "tip": {"fr": "C'est une petite série de quêtes facultatives, à commencer tôt.", "en": "It is a short series of optional quests, best started early."},
+      "spoiler": {"fr": "Finis d'abord la quête de la petite fille recueillie par les sanzhans, puis les quatre autres.", "en": "First finish the quest about the little girl taken in by the sanzhani, then the four others."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/the-blood-of-dawnwalker-how-to-unlock-the-tsarina-s-favourite-human-trophy/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/letters-to-lunka-quest-blood-of-dawnwalker/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Smuggler",
+      "tip": {"fr": "Les marchands ordinaires n'achètent pas l'argent. Il te faut le marchand spécialisé, qui fait ses affaires en cachette.", "en": "Ordinary merchants will not buy silver. You need the one trader who deals in it, in secret."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/the-blood-of-dawnwalker-how-to-unlock-the-smuggler-trophy/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/blood-of-dawnwalker-silver-selling-guide/"}
+      ]
+    }
+  ]
+}
