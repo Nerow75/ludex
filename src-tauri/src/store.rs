@@ -74,6 +74,8 @@ pub struct UserData {
     pub achievement_marks: BTreeMap<String, crate::achievement_marks::Marks>,
     #[serde(deserialize_with = "crate::achievement_marks::read_goals", skip_serializing_if = "BTreeMap::is_empty")]
     pub achievement_goals: BTreeMap<String, Vec<crate::achievement_marks::Goal>>,
+    #[serde(deserialize_with = "hunted_game", skip_serializing_if = "Option::is_none")]
+    pub hunt: Option<String>,
     #[serde(deserialize_with = "version_prefs", skip_serializing_if = "BTreeMap::is_empty")]
     pub versions: BTreeMap<String, VersionPref>,
 }
@@ -116,6 +118,10 @@ fn version_prefs<'de, D: Deserializer<'de>>(d: D) -> Result<BTreeMap<String, Ver
             (!pref.is_empty()).then_some((id, pref))
         })
         .collect())
+}
+
+fn hunted_game<'de, D: Deserializer<'de>>(d: D) -> Result<Option<String>, D::Error> {
+    Ok(serde_json::Value::deserialize(d)?.as_str().filter(|id| !id.is_empty()).map(str::to_string))
 }
 
 pub fn clean_todo(list: &[String]) -> Vec<String> {
@@ -477,7 +483,8 @@ impl UserData {
             && self.screens.is_empty()
             && self.achievement_todo.is_empty()
             && self.achievement_marks.is_empty()
-            && self.achievement_goals.is_empty())
+            && self.achievement_goals.is_empty()
+            && self.hunt.is_none())
     }
 
     pub fn set_favorite(&mut self, id: &str, value: bool) {
@@ -784,6 +791,7 @@ impl UserData {
             || self.achievement_todo.contains_key(id)
             || self.achievement_marks.contains_key(id)
             || self.achievement_goals.contains_key(id)
+            || self.hunt.as_deref() == Some(id)
             || self.versions.contains_key(id)
             || self.collections.iter().any(|c| c.games.iter().any(|g| g == id))
     }
@@ -803,6 +811,7 @@ impl UserData {
         game.note = self.notes.get(&game.id).cloned();
         game.review = self.reviews.get(&game.id).cloned();
         game.resume = self.resume.get(&game.id).cloned();
+        game.hunted = self.hunt.as_deref() == Some(game.id.as_str());
         game.aliases = self.aliases.get(&game.id).cloned().unwrap_or_default();
         let version = self.versions.get(&game.id).cloned().unwrap_or_default();
         game.link = version.link;
@@ -906,11 +915,32 @@ mod tests {
             ("achievementMarks", serde_json::json!({ "steam:1": { "ACH_1": { "doneAt": 5 } } })),
             ("achievementGoals", serde_json::json!({ "steam:1": [goal] })),
             ("versions", serde_json::json!({ "steam:1": { "separate": true } })),
+            ("hunt", serde_json::json!("steam:1")),
         ] {
             let data: UserData = serde_json::from_value(serde_json::json!({ field: value })).unwrap();
             assert!(data.has_content(), "{field}");
             assert!(data.knows("steam:1"), "{field}");
         }
+    }
+
+    #[test]
+    fn one_hunted_game_at_a_time_and_a_damaged_one_is_ignored() {
+        let mut data = UserData { hunt: Some("steam:1".into()), ..UserData::default() };
+        let (mut first, mut second) = (game("1", false), game("2", false));
+        data.apply(&mut first);
+        assert!(first.hunted);
+        data.hunt = Some("steam:2".into());
+        data.apply(&mut first);
+        data.apply(&mut second);
+        assert_eq!((first.hunted, second.hunted), (false, true));
+
+        let read = |text: &str| serde_json::from_str::<UserData>(text).unwrap();
+        assert_eq!(read(&serde_json::to_string(&data).unwrap()).hunt.as_deref(), Some("steam:2"));
+        for damaged in [r#"{"favorites":["steam:1"],"hunt":12}"#, r#"{"favorites":["steam:1"],"hunt":""}"#, r#"{"favorites":["steam:1"],"hunt":null}"#] {
+            let data = read(damaged);
+            assert_eq!((data.hunt, data.favorites.len()), (None, 1));
+        }
+        assert!(!serde_json::to_string(&UserData::default()).unwrap().contains("hunt"));
     }
 
     #[test]

@@ -610,6 +610,32 @@ kbd {
 .tonight__acts .btn-ghost { height: var(--lx-control-2xl); background: color-mix(in srgb, var(--lx-control-bg) 80%, transparent); }
 .tonight__acts .btn-ghost:hover { background: var(--lx-control-hover); }
 .tonight__acts .live { font-size: var(--lx-fs-xs); }
+.hunt { flex-wrap: wrap; justify-content: space-between; }
+.hunt .tonight__body { flex: 1 1 240px; min-width: 0; }
+.hunt__cat { margin-bottom: var(--lx-space-2); }
+.hunt.is-finished .tonight__eyebrow > span:first-child { font-size: var(--lx-fs-3xl); text-wrap: balance; }
+.hunt__goals {
+  flex: 1 1 380px; min-width: 0; max-width: 470px; align-self: stretch; display: flex; flex-direction: column; min-height: 352px; margin: var(--lx-space-6); padding: var(--lx-space-4) var(--lx-space-3) var(--lx-space-3);
+  border-radius: var(--lx-radius-l); background: color-mix(in srgb, var(--lx-surface) 94%, transparent);
+}
+.hunt__head { display: flex; align-items: center; justify-content: space-between; gap: var(--lx-space-3); padding: 0 var(--lx-space-3) var(--lx-space-1); }
+.hunt__head h3 { font-size: var(--lx-fs-m); font-weight: var(--lx-weight-strong); }
+.hunt__head .fiche__link { flex: none; font-size: var(--lx-fs-s); }
+.hunt__goals ul { flex: 1; display: flex; flex-direction: column; margin: 0; padding: 0; list-style: none; }
+.hunt__goals:has(.hunt__note) { align-self: flex-end; min-height: 0; }
+.hunt__note { padding: var(--lx-space-3); font-size: var(--lx-fs-s); color: var(--lx-text-2); }
+.goal { flex: 1; display: flex; align-items: center; gap: var(--lx-space-4); min-height: 88px; padding: var(--lx-space-2) var(--lx-space-3); }
+.goal + .goal { border-top: 1px solid var(--lx-border); }
+.goal__text { flex: 1; display: flex; flex-direction: column; min-width: 0; font-size: var(--lx-fs-s); color: var(--lx-text-2); }
+.goal__text > b { font-size: var(--lx-fs-m); font-weight: var(--lx-weight-strong); color: var(--lx-text); overflow-wrap: anywhere; }
+.goal__text > span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
+.goal__text > small { font-size: var(--lx-fs-s); color: var(--lx-text-3); }
+.goal.is-done small { color: var(--lx-success); }
+.goal .ach__act { flex: none; height: var(--lx-control-m); font-size: var(--lx-fs-s); }
+.hunt-pick h2 { font-size: var(--lx-fs-xl); }
+.hunt-pick__head { display: flex; flex-wrap: wrap; align-items: center; gap: var(--lx-space-2); margin-bottom: var(--lx-space-3); }
+.hunt-pick__head > div { flex: 1 1 360px; min-width: 0; }
+.hunt-pick__head p { margin-top: var(--lx-space-1); font-size: var(--lx-fs-s); color: var(--lx-text-2); }
 .facts { list-style: none; display: flex; flex-wrap: wrap; gap: var(--lx-space-2) var(--lx-space-6); margin: 0; padding: 0; font-size: var(--lx-fs-s); color: var(--lx-text-3); }
 .tonight + .facts { margin-top: calc(var(--lx-space-4) * -1); }
 .facts li, .facts button { display: inline-flex; align-items: baseline; gap: var(--lx-space-2); min-width: 0; }
@@ -1199,7 +1225,7 @@ button.stat:hover .stat__label svg { opacity: 1; }
 .achs__summary { font: var(--lx-weight-medium) var(--lx-fs-m) var(--lx-font-figure); font-variant-numeric: tabular-nums; }
 .achs__meter { height: 4px; border-radius: var(--lx-radius-xs); background: var(--lx-surface-2); overflow: hidden; }
 .achs__meter span { display: block; height: 100%; border-radius: inherit; background: var(--lx-accent); }
-.achs__modes { align-self: flex-start; }
+.achs__modes, .achs__hunt { align-self: flex-start; }
 .achs__note--warn { color: var(--lx-warning); }
 .guides { display: flex; flex-direction: column; gap: var(--lx-space-2); padding: var(--lx-space-3); border: 1px solid var(--lx-card-border); background: var(--lx-surface); border-radius: var(--lx-radius-l); }
 .guides__head { display: flex; align-items: center; gap: var(--lx-space-3); flex-wrap: wrap; }
@@ -3255,6 +3281,7 @@ button.preview__game:hover { text-decoration: underline; }
     linear-gradient(90deg, var(--lx-bg) 0%, var(--lx-bg) 45%, color-mix(in srgb, var(--lx-bg) 70%, transparent) 70%, transparent 100%),
     linear-gradient(0deg, var(--lx-bg), transparent 70%);
 }
+[data-theme="contrast"] .hunt__goals { background: var(--lx-bg); border: 1px solid var(--lx-border); }
 [data-theme="contrast"] .couch__backdrop::after {
   background:
     linear-gradient(90deg, var(--lx-bg) 0%, var(--lx-bg) 40%, color-mix(in srgb, var(--lx-bg) 70%, transparent) 70%, color-mix(in srgb, var(--lx-bg) 40%, transparent) 100%),

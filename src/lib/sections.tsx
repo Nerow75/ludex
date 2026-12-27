@@ -42,6 +42,8 @@ export interface SectionContext {
   showGenre: (genre: string) => void;
   /** Change le statut de progression (`null` : aucun), avec « Annuler » dans le toast. */
   setStatus: (game: Game, status: Status | null) => void;
+  /** Choisit le jeu à platiner, montré sur l'Accueil (`null` : aucun), avec « Annuler » dans le toast. */
+  hunt: (game: Game | null) => void;
   /** Journal restreint à un jeu (« Voir son journal » de la fiche), `null` : tout le journal. */
   journalGame: Game | null;
   /** Revient au journal complet. */

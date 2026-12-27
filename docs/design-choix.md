@@ -6,3 +6,4 @@
 | 24/12/2026 | Fiche du jeu | 2. Pleine page | Oui | 1. Dans la grille et 3. Panneau à droite, raison non dite | « Fiche d'un jeu, 3 propositions » |
 | 26/12/2026 | Exclure dans les filtres | 2. Le moins : un « − » sur chaque pastille | non demandé | 1. Deux clics et 3. Cacher sans ouvrir, raison non dite | « Exclure des jeux : 3 propositions » |
 | 26/12/2026 | Site, « Les petits tracas » | 3. Le chat veille : le chat posé sur trois messages de Ludex | non demandé | 1. Deux preuves et 2. Dans les questions, raison non dite | https://claude.ai/artifact/RYckySCgq5VNJpWyo6BWWh |
+| 27/12/2026 | Succès et platine | 3. Le platine en cours : un jeu choisi en haut de l'Accueil, trois succès à viser | non demandé | 1. Le prochain et 2. La jaquette se rallume, raison non dite | https://claude.ai/artifact/NWWVBfQJPzfqP4eWvWnTKq |

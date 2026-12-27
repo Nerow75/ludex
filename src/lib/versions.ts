@@ -77,6 +77,7 @@ function makeCard(versions: readonly Game[], main: Game): Game {
     ...main,
     versions,
     favorite: versions.some((v) => v.favorite),
+    hunted: versions.some((v) => v.hunted),
     status: first((g) => g.status),
     review: first((g) => g.review),
     lastPlayed: played || null,

@@ -2300,6 +2300,24 @@ fn set_games(app: AppHandle, state: State<'_, AppState>, changes: Vec<group::Cha
     Ok(mine)
 }
 
+/// Jeu à platiner, un seul à la fois ; `None` : aucun.
+#[tauri::command]
+fn set_hunt(state: State<'_, AppState>, id: Option<String>) -> Result<(), String> {
+    if let Some(id) = &id {
+        find_game(&state, id)?;
+    }
+    let mut data = lock(&state.data)?;
+    let before = data.hunt.clone();
+    data.change(&state.data_path, |data| {
+        data.hunt = id.clone();
+        Ok(())
+    })?;
+    for game in lock(&state.games)?.iter_mut().filter(|g| Some(&g.id) == before.as_ref() || Some(&g.id) == id.as_ref()) {
+        data.apply(game);
+    }
+    Ok(())
+}
+
 /// Note perso d'un jeu, nettoyée ici ; renvoie la note enregistrée (`None` : effacée).
 #[tauri::command]
 fn set_note(state: State<'_, AppState>, id: String, note: String) -> Result<Option<String>, String> {
@@ -3624,6 +3642,7 @@ pub fn run() {
             set_auto_saves,
             saves_overview,
             set_status,
+            set_hunt,
             set_versions,
             set_games,
             set_note,
