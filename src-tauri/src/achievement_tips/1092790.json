@@ -1,0 +1,148 @@
+{
+  "appid": 1092790,
+  "game": "Inscryption",
+  "checked": "2026-12-27",
+  "hidden": {
+    "STORY_PROGRESS_1": {"fr": "Artiste de sang", "en": "Blood Artist"},
+    "STORY_PROGRESS_2": {"fr": "Insecte inoffensif", "en": "Innocuous Insect"},
+    "STORY_PROGRESS_3": {"fr": "Libération de la ménagerie", "en": "Uncage the Menagerie"},
+    "STORY_PROGRESS_4": {"fr": "Vision ancestrale", "en": "Ancestral Vision"},
+    "STORY_PROGRESS_5": {"fr": "Espoir renaissant", "en": "Reborn Hope"},
+    "PART1_LESHY": {"fr": "Victoire tenace", "en": "Enduring Victory"},
+    "STORY_PROGRESS_6": {"fr": "Renouvellement", "en": "Renewal"},
+    "PART2_GRIMORA": {"fr": "Nécromancienne condamnée", "en": "Doomed Necromancer"},
+    "PART2_LESHY": {"fr": "Druide vengeur", "en": "Avenging Druid"},
+    "PART2_P03": {"fr": "Automate accompli", "en": "Accomplished Automaton"},
+    "PART2_MAGNIFICUS": {"fr": "Mentor sorcier", "en": "Wizard Mentor"},
+    "PART1_TRAPPERTRADER": {"fr": "Face à face", "en": "Face to Face"},
+    "STORY_PROGRESS_7": {"fr": "Équilibre du pouvoir", "en": "Balance of Power"},
+    "PART3_ARCHIVIST": {"fr": "Piège aux archives", "en": "Rank and File"},
+    "PART3_PHOTOGRAPHER": {"fr": "Capture d'essence", "en": "Essence Capture"},
+    "PART3_CANVAS": {"fr": "Servant du peintre", "en": "Painter's Servant"},
+    "PART3_TELEGRAPHER": {"fr": "Connexion naturelle", "en": "Natural Connection"},
+    "STORY_PROGRESS_8": {"fr": "Homicide", "en": "Murder"},
+    "STORY_PROGRESS_9": {"fr": "Final dramatique", "en": "Dramatic Finale"},
+    "PART2_SPECIAL1": {"fr": "Effort collectif", "en": "Collective Effort"},
+    "PART2_SPECIAL2": {"fr": "Manœuvre du diable", "en": "Devil's Play"},
+    "PART2_SPECIAL3": {"fr": "Offrande ténébreuse", "en": "Dark Offering"},
+    "PART3_SPECIAL1": {"fr": "Sapience oubliée", "en": "Forgotten Lore"},
+    "PART3_SPECIAL2": {"fr": "Prime de chasse", "en": "Grim Bounty"},
+    "PART3_SPECIAL3": {"fr": "Affres du remords", "en": "Agonizing Remorse"},
+    "KMOD_ALLCHALLENGES": {"fr": "Déluge de crânes", "en": "Skull Storm"},
+    "KMOD_ALLITEMSUNLOCKED": {"fr": "Maître bibeloteur", "en": "Master Trinketeer"},
+    "KMOD_ALLSTARTERSCONQUERED": {"fr": "Début // Fin", "en": "Start // Finish"},
+    "KMOD_SPECIAL1": {"fr": "Erreur de débutant", "en": "Rookie Mistake"},
+    "KMOD_SPECIAL2": {"fr": "Arrachage de dents", "en": "Pulling Teeth"},
+    "KMOD_SPECIAL3": {"fr": "Lune blafarde", "en": "Bad Moon"}
+  },
+  "tips": [
+    {
+      "achievement": "STORY_PROGRESS_3",
+      "tip": {"fr": "Une carte de loup en cage se cache dans le meuble aux casse-têtes. Joue-la en combat, puis laisse-la mourir.", "en": "A caged wolf card is hidden in the puzzle cabinet. Play it in battle, then let it die."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/inscryption-all-achievements/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/inscryption-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "STORY_PROGRESS_4",
+      "tip": {"fr": "Repose la statue du loup sur le socle libre : tu obtiens une lame, à utiliser comme objet pendant un combat.", "en": "Put the wolf statue on the empty pedestal: you get a blade, to be used as an item during a battle."},
+      "spoiler": {"fr": "Il faut avoir perdu au moins une fois pour que le bon œil te soit proposé.", "en": "You must have lost at least once for the right eye to be offered."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/inscryption-all-achievements/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/inscryption-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "STORY_PROGRESS_5",
+      "tip": {"fr": "Avec ton nouvel œil, regarde l'horloge à coucou : des repères te montrent où placer les aiguilles.", "en": "With your new eye, look at the cuckoo clock: marks show you where to set the hands."},
+      "spoiler": {"fr": "Aiguille courte sur 4, moyenne sur 5, longue sur 1.", "en": "Short hand on 4, middle hand on 5, long hand on 1."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/inscryption-all-achievements/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/inscryption-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "PART2_MAGNIFICUS",
+      "tip": {"fr": "Prends le monocle posé sur la table, puis relis les papiers : des signes invisibles apparaissent.", "en": "Pick up the monocle from the table, then read the papers again: hidden signs appear."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/inscryption-all-achievements/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/inscryption-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "PART1_SPECIAL1",
+      "tip": {"fr": "Un écureuil seul ne fait aucun dégât. Donne-lui de la force : pose-le à côté d'un loup alpha, ou trouve la tête de totem écureuil.", "en": "A squirrel alone deals no damage. Give it strength: place it next to an Alpha Wolf, or find the squirrel totem head."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/inscryption-all-achievements/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/inscryption-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/inscryption-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "PART1_SPECIAL2",
+      "tip": {"fr": "Il te faut trois fois la même carte. Fusionne deux exemplaires chez les mycologues, puis reviens fusionner le résultat avec le troisième.", "en": "You need the same card three times. Fuse two copies at the Mycologists, then come back and fuse the result with the third one."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/inscryption-all-achievements/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/inscryption-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/inscryption-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "PART1_SPECIAL3",
+      "tip": {"fr": "Bats-le une première fois : tu commences ensuite chaque partie avec son hameçon. Garde-le jusqu'à lui, laisse-le te prendre une carte, puis reprends-la.", "en": "Beat him once: you then start each run with his hook. Keep it until you reach him, let him take a card, then take it back."},
+      "spoiler": {"fr": "Fais-le pendant la première phase du combat.", "en": "Do it during the first phase of the fight."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/inscryption-all-achievements/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/inscryption-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/inscryption-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "PART2_SPECIAL1",
+      "tip": {"fr": "Achète des paquets et des cartes chez les marchands, et fouille partout : certaines cartes sont cachées dans le décor.", "en": "Buy packs and single cards from the merchants, and search everywhere: some cards are hidden in the scenery."},
+      "spoiler": {"fr": "Le mannequin d'entraînement rapporte de l'argent autant de fois que tu veux.", "en": "The training dummy gives you money as many times as you like."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/inscryption-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/inscryption-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "PART2_SPECIAL3",
+      "tip": {"fr": "Deux moitiés d'une même pièce existent en cartes, en vente chez la marchande. Pose-les côte à côte en combat pour la réunir.", "en": "Two halves of one coin exist as cards, sold by the merchant. Play them side by side in a battle to join them."},
+      "spoiler": {"fr": "Porte ensuite la pièce au tombeau, au sous-sol du temple des morts.", "en": "Then bring the coin to the tomb, in the basement of the temple of the dead."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/inscryption-all-achievements/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/inscryption-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/inscryption-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "PART3_SPECIAL1",
+      "tip": {"fr": "Des passages sans flèche existent sur les bords des salles. Certains mènent à un lapin et à un piège : clique au bon moment pour avoir une peau à échanger.", "en": "Some room edges hide passages with no arrow. A few lead to a rabbit and a trap: click at the right moment to get a pelt to trade."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/inscryption-all-achievements/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/inscryption-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/inscryption-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "PART3_SPECIAL2",
+      "tip": {"fr": "Plus tu as d'argent, plus ta prime monte, et perdre un combat la fait baisser. Garde une carte capable de tuer d'un coup.", "en": "The more money you hold, the higher your bounty, and losing a fight lowers it. Keep a card that can kill in one hit."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/inscryption-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/inscryption-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "PART3_SPECIAL3",
+      "missable": true,
+      "tip": {"fr": "Pendant le combat contre l'archiviste, un de tes vrais fichiers devient une carte : choisis-en un sans valeur, ou copie-le avant.", "en": "During the archivist's fight, one of your real files becomes a card: pick a worthless one, or back it up first."},
+      "spoiler": {"fr": "Laisse la carte mourir, puis supprime toi-même ce fichier de ton PC avant de finir le combat. Le jeu ne l'efface pas à ta place.", "en": "Let the card die, then delete that file from your PC yourself before the fight ends. The game does not erase it for you."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/inscryption-all-achievements/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/inscryption-100-full-achievement-guide.html"}
+      ]
+    }
+  ]
+}

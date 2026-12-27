@@ -1,0 +1,237 @@
+{
+  "appid": 2322010,
+  "game": "God of War Ragnarök",
+  "checked": "2026-12-27",
+  "hidden": {
+    "NEW_ACHIEVEMENT_1_1": {"fr": "Le fleuriste", "en": "The Florist"},
+    "NEW_ACHIEVEMENT_1_9": {"fr": "De mauvais poil", "en": "A Grizzly Encounter"},
+    "NEW_ACHIEVEMENT_1_10": {"fr": "Dette de sang", "en": "Blood Debt"},
+    "NEW_ACHIEVEMENT_1_11": {"fr": "Combat à domicile", "en": "Backyard Brawl"},
+    "NEW_ACHIEVEMENT_1_12": {"fr": "La racine du problème", "en": "Root of the Problem"},
+    "NEW_ACHIEVEMENT_1_13": {"fr": "Le chaudron", "en": "The Cauldron"},
+    "NEW_ACHIEVEMENT_1_14": {"fr": "Chien errant", "en": "Off the Leash"},
+    "NEW_ACHIEVEMENT_1_15": {"fr": "On récolte ce qu'on sème", "en": "Comeuppance"},
+    "NEW_ACHIEVEMENT_1_16": {"fr": "L'union fait la force", "en": "Better Together"},
+    "NEW_ACHIEVEMENT_1_21": {"fr": "Funérailles d'un ami", "en": "Funeral for a Friend"},
+    "NEW_ACHIEVEMENT_1_22": {"fr": "Meneur rebelle", "en": "Rebel Leader"},
+    "NEW_ACHIEVEMENT_1_23": {"fr": "Nouvelles amitiés", "en": "New Friends"},
+    "NEW_ACHIEVEMENT_1_24": {"fr": "Gufa bien", "en": "Full Gufa"},
+    "NEW_ACHIEVEMENT_1_25": {"fr": "Mea culpa", "en": "Making Amends"},
+    "NEW_ACHIEVEMENT_1_26": {"fr": "Une bonne journée", "en": "It Was a Good Day"},
+    "NEW_ACHIEVEMENT_1_27": {"fr": "Espèces invasives", "en": "Invasive Species"},
+    "NEW_ACHIEVEMENT_1_28": {"fr": "Braves bêtes", "en": "Besties"},
+    "NEW_ACHIEVEMENT_1_29": {"fr": "Chaque chose à sa place", "en": "Rightful Place"},
+    "NEW_ACHIEVEMENT_1_30": {"fr": "Cerf-vice rendu", "en": "Pure of Hart"},
+    "NEW_ACHIEVEMENT_1_31": {"fr": "L'épreuve du feu", "en": "Trials by Fire"},
+    "NEW_ACHIEVEMENT_2_1": {"fr": "Ragnarök", "en": "Ragnarök"},
+    "NEW_ACHIEVEMENT_2_2": {"fr": "Grave erreur", "en": "Grave Mistake"},
+    "NEW_ACHIEVEMENT_2_3": {"fr": "La reine légitime", "en": "The True Queen"},
+    "NEW_ACHIEVEMENT_2_4": {"fr": "Dieu de l’espoir", "en": "God of Hope"},
+    "NEW_ACHIEVEMENT_2_6": {"fr": "Odyssée noire", "en": "Dark Odyssey"},
+    "NEW_ACHIEVEMENT_2_7": {"fr": "Du sang, de la sueur et Týr", "en": "Blood, Sweat, and Týr"},
+    "NEW_ACHIEVEMENT_2_8": {"fr": "Gravé dans la roche", "en": "Scry Me a River"},
+    "NEW_ACHIEVEMENT_2_10": {"fr": "Tous les malheurs du monde", "en": "No Kratos, No Scry"},
+    "NEW_ACHIEVEMENT_2_15": {"fr": "Encore toi ?", "en": "You Again?"}
+  },
+  "tips": [
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_1",
+      "tip": {"fr": "Une fleur par royaume, donc neuf en tout. Une seule quête secondaire les suit : garde-la active en explorant.", "en": "One flower per realm, so nine in all. A single side quest tracks them: keep it active while exploring."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-ragnarok-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "VGKami", "url": "https://vgkami.com/god-of-war-ragnarok-platinum-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_2",
+      "tip": {"fr": "Il y en a 14, rangés avec les objets à collectionner. Le Codex du menu te dit combien il t'en manque.", "en": "There are 14, listed with the collectibles. The Codex in the menu tells you how many you still need."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-ragnarok-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "VGKami", "url": "https://vgkami.com/god-of-war-ragnarok-platinum-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_3",
+      "tip": {"fr": "Il y en a 38, en six séries. Le Codex du menu te dit lesquels il te manque.", "en": "There are 38, in six sets. The Codex in the menu tells you which ones you still need."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-ragnarok-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "VGKami", "url": "https://vgkami.com/god-of-war-ragnarok-platinum-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_4",
+      "tip": {"fr": "L'histoire te donne une amulette assez tôt. Ouvre ensuite le menu Armure et place un enchantement dedans.", "en": "The story gives you an amulet fairly early. Then open the Armour menu and slot an enchantment into it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-ragnarok-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "VGKami", "url": "https://vgkami.com/god-of-war-ragnarok-platinum-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_5",
+      "tip": {"fr": "Passe chez l'un des deux nains forgerons et améliore n'importe quelle pièce d'armure, une seule fois.", "en": "Visit either dwarven blacksmith and upgrade any piece of armour, just once."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-ragnarok-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "VGKami", "url": "https://vgkami.com/god-of-war-ragnarok-platinum-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_6",
+      "tip": {"fr": "Tu ne peux pas le rater : l'histoire t'apprend les trois formes de la rage spartiate.", "en": "You can't miss it: the story teaches you all three forms of Spartan Rage."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-ragnarok-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "VGKami", "url": "https://vgkami.com/god-of-war-ragnarok-platinum-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_7",
+      "tip": {"fr": "Ils sont tous dans les coffres des Nornes, ceux qui demandent d'activer des runes. Ouvre chacun de ceux que tu croises.", "en": "They are all inside Nornir Chests, the ones that ask you to trigger runes. Open every one you come across."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-ragnarok-all-idunn-apples-and-horns-of-blood-mead-locations"},
+        {"name": "VGKami", "url": "https://vgkami.com/god-of-war-ragnarok-platinum-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_8",
+      "tip": {"fr": "Dépense tes premiers points d'expérience dans le menu Compétences. N'importe laquelle compte.", "en": "Spend your first experience points in the Skills menu. Any skill counts."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-ragnarok-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "VGKami", "url": "https://vgkami.com/god-of-war-ragnarok-platinum-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_17",
+      "tip": {"fr": "Il n'y en a que cinq, et tu n'as pas besoin de les améliorer ni d'avoir leurs accessoires.", "en": "There are only five, and you don't need to upgrade them or own their attachments."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-ragnarok-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "VGKami", "url": "https://vgkami.com/god-of-war-ragnarok-platinum-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_18",
+      "tip": {"fr": "Reliques et poignées comptent ensemble : 14 en tout. Certaines viennent de l'histoire, d'autres de l'exploration.", "en": "Relics and hilts count together: 14 in all. Some come from the story, others from exploring."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-ragnarok-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "VGKami", "url": "https://vgkami.com/god-of-war-ragnarok-platinum-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/collector-trophy-gow-ragnarok/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_19",
+      "tip": {"fr": "Il te faut trois pièces : torse, bras et taille. Les fabriquer suffit, pas besoin de les améliorer.", "en": "You need three pieces: chest, wrist and waist. Crafting them is enough, no upgrade needed."},
+      "spoiler": {"fr": "Les matériaux viennent des dragons du Cratère, à Vanaheim.", "en": "The materials come from the dragons of The Crater, in Vanaheim."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-ragnarok-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "VGKami", "url": "https://vgkami.com/god-of-war-ragnarok-platinum-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-dragon-scaled-armor-gow-ragnarok/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_20",
+      "tip": {"fr": "Chaque joyau d'Yggdrasil répare un emplacement de l'amulette. L'amulette a neuf emplacements en tout.", "en": "Each Jewel of Yggdrasil repairs one slot of the amulet. The amulet has nine slots in all."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-ragnarok-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "VGKami", "url": "https://vgkami.com/god-of-war-ragnarok-platinum-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_21",
+      "tip": {"fr": "Rien à faire avant la fin de l'histoire. Ensuite, passe à la taverne des nains : une dernière quête y commence.", "en": "Nothing to do before the story ends. After that, stop by the dwarves' tavern: one last quest starts there."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-ragnarok-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "VGKami", "url": "https://vgkami.com/god-of-war-ragnarok-platinum-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/god-of-war-ragnarok-funeral-for-a-friend-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_22",
+      "tip": {"fr": "C'est la récompense d'une quête secondaire donnée par Durlin, à Svartalfheim, quand l'histoire t'y ramène.", "en": "It rewards a side quest given by Durlin, in Svartalfheim, once the story brings you back there."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-ragnarok-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "VGKami", "url": "https://vgkami.com/god-of-war-ragnarok-platinum-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_23",
+      "tip": {"fr": "Parle à Lúnda, au camp de Vanaheim : elle te donne la quête de l'orbe.", "en": "Talk to Lúnda at the Vanaheim camp: she gives you the orb quest."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-ragnarok-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "VGKami", "url": "https://vgkami.com/god-of-war-ragnarok-platinum-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_24",
+      "tip": {"fr": "Il y en a deux, chacune avec sa propre quête, dans les deux déserts d'Alfheim.", "en": "There are two, each with its own quest, in the two deserts of Alfheim."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-ragnarok-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "VGKami", "url": "https://vgkami.com/god-of-war-ragnarok-platinum-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_25",
+      "tip": {"fr": "Accoste sur la grande île vivante de la baie, à Svartalfheim : la quête se lance toute seule.", "en": "Dock at the big living island in the bay, in Svartalfheim: the quest starts by itself."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-ragnarok-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "VGKami", "url": "https://vgkami.com/god-of-war-ragnarok-platinum-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/god-of-war-ragnarok-the-weight-of-chains-side-quest-guide-making-amends-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_26",
+      "tip": {"fr": "C'est une quête secondaire de Vanaheim, à faire avec Freya, en explorant le fleuve.", "en": "It is a side quest in Vanaheim, done with Freya, while exploring the river."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-ragnarok-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "VGKami", "url": "https://vgkami.com/god-of-war-ragnarok-platinum-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_28",
+      "tip": {"fr": "Termine la quête secondaire de Midgard qui les concerne : elles se laissent ensuite caresser.", "en": "Finish the Midgard side quest about them: they will then let you pet them."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-ragnarok-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "VGKami", "url": "https://vgkami.com/god-of-war-ragnarok-platinum-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_29",
+      "tip": {"fr": "Il y en a six. Ratatoskr te donne la quête chez Sindri, au cours de l'histoire.", "en": "There are six. Ratatoskr gives you the quest at Sindri's house, during the story."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-ragnarok-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "VGKami", "url": "https://vgkami.com/god-of-war-ragnarok-platinum-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_30",
+      "tip": {"fr": "Il y en a quatre, un par saison, tous dans la même région. Parle à Ratatoskr pour lancer la quête.", "en": "There are four, one per season, all in the same region. Talk to Ratatoskr to start the quest."},
+      "spoiler": {"fr": "C'est la région du Cratère, à Vanaheim.", "en": "The region is The Crater, in Vanaheim."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-ragnarok-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "VGKami", "url": "https://vgkami.com/god-of-war-ragnarok-platinum-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_31",
+      "tip": {"fr": "Trouve les deux moitiés de la graine pour ouvrir ce royaume. Il y a ensuite 15 combats, les derniers s'ouvrent quand les premiers sont gagnés.", "en": "Find both halves of the seed to open this realm. There are then 15 fights, and the last ones open once you win the first ones."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-ragnarok-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "VGKami", "url": "https://vgkami.com/god-of-war-ragnarok-platinum-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_0",
+      "tip": {"fr": "Choisis une seule armure et garde tes matériaux pour elle. Les trois pièces doivent atteindre le niveau 9.", "en": "Pick a single armour set and save your materials for it. All three pieces must reach level 9."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-ragnarok-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "VGKami", "url": "https://vgkami.com/god-of-war-ragnarok-platinum-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_3",
+      "tip": {"fr": "C'est l'un des combats les plus durs du jeu, à garder pour la fin : elle n'apparaît qu'après l'histoire.", "en": "This is one of the hardest fights in the game, best left for last: she only appears after the story."},
+      "spoiler": {"fr": "Elle est à Muspellheim, au sud de l'arène des épreuves.", "en": "She is in Muspelheim, south of the trials arena."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-ragnarok-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "VGKami", "url": "https://vgkami.com/god-of-war-ragnarok-platinum-trophy-guide/"}
+      ]
+    }
+  ]
+}
