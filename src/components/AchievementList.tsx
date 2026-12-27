@@ -4,11 +4,13 @@ import { hoursLeft, outlookOf, planOf, trophySites } from "../lib/advice";
 import {
   achievementGuides,
   achievementMarks,
+  achievementTips,
   achievementTodo,
   addAchievementGoal,
   gameAchievements,
   openAchievementGuide,
   openAchievementHelp,
+  openTipSource,
   PLATFORM_LABEL,
   removeAchievementGoal,
   revealAchievement,
@@ -19,10 +21,11 @@ import {
   type Achievement,
   type AchievementGuides,
   type AchievementMarks,
+  type AchievementTips,
   type Game,
   type HelpTarget,
 } from "../lib/api";
-import { formatPercent } from "../lib/format";
+import { formatDate, formatPercent } from "../lib/format";
 import { completionHours, GOAL_MAX, GUIDE_MODE_KEY, GUIDE_MODES, isGoal, progressOf, shown, todoCount, type GuideMode } from "../lib/guide";
 import { t } from "../lib/i18n";
 import { guidesFor } from "../lib/playerGuides";
@@ -139,6 +142,7 @@ export function AchievementList({ game, expanded = false, onHunt }: { game: Game
   const [mode, setMode] = useState<GuideMode>(() => (expanded ? remembered(GUIDE_MODE_KEY, GUIDE_MODES, "all") : "all"));
   const [todo, setTodo] = useState<ReadonlySet<string>>(() => new Set());
   const [marks, setMarks] = useState<AchievementMarks>({});
+  const [tips, setTips] = useState<AchievementTips | null>(null);
   const [revealed, setRevealed] = useState<Record<string, Achievement>>({});
   const [adding, setAdding] = useState(false);
   const [guides, setGuides] = useState<GuidesLoad>({ state: "loading" });
@@ -184,6 +188,17 @@ export function AchievementList({ game, expanded = false, onHunt }: { game: Game
   }, [expanded, game.id]);
 
   useEffect(() => {
+    if (!expanded) return;
+    let alive = true;
+    achievementTips(game.id)
+      .then((next) => alive && setTips(next))
+      .catch(() => undefined);
+    return () => {
+      alive = false;
+    };
+  }, [expanded, game.id]);
+
+  useEffect(() => {
     if (!guideMode) return;
     let alive = true;
     achievementGuides(game.id)
@@ -215,6 +230,7 @@ export function AchievementList({ game, expanded = false, onHunt }: { game: Game
           onNote: (note) => void setAchievementNote(game.id, a.apiName, note).then(setMarks).catch(fail),
           onMissable: () => void setAchievementMissable(game.id, a.apiName, !marks[a.apiName]?.missable).then(setMarks).catch(fail),
           onReveal: () => void revealAchievement(game.id, a.apiName).then((full) => setRevealed((r) => ({ ...r, [a.apiName]: full }))).catch(fail),
+          onSource: (source) => void openTipSource(game.id, a.apiName, source).catch(() => setNotice(text.openError)),
           onWrite: shared.canWrite ? () => shared.write(a.apiName) : undefined,
           onDone: manual ? () => void setAchievementDone(game.id, a.apiName, !a.unlocked).then(setMarks).catch(fail) : undefined,
           onRemove: manual && isGoal(a) ? () => void removeAchievementGoal(game.id, a.apiName).then((next) => setLoad({ state: "ready", list: next })).catch(fail) : undefined,
@@ -240,6 +256,8 @@ export function AchievementList({ game, expanded = false, onHunt }: { game: Game
         showTodo={guideMode}
         steamGuides={steamGuides}
         actions={actionsFor(a)}
+        tip={tips?.tips[a.apiName]}
+        tipChecked={tips ? formatDate(Date.parse(tips.checked) / 1000) : undefined}
         guideCount={written.length}
         guides={written.length > 0 && <GuideCards guides={written} shared={shared} list={list} inRow />}
       />

@@ -1,0 +1,389 @@
+{
+  "appid": 367520,
+  "game": "Hollow Knight",
+  "checked": "2026-12-27",
+  "tips": [
+    {
+      "achievement": "NEGLECT",
+      "missable": true,
+      "tip": {
+        "fr": "Tout se joue à ta première rencontre avec Zote. Ce choix ferme d'autres succès dans la même sauvegarde : fais-le dans une deuxième partie.",
+        "en": "It all comes down to your first meeting with Zote. This choice closes other achievements on the same save, so keep it for a second run."
+      },
+      "spoiler": {
+        "fr": "En haut du Vertchemin, une grosse créature volante tient Zote. Ne la tue pas et continue ta route. Reviens plus tard, puis frappe la carapace qu'il a laissée. Tu perds Rivalité et Sombre Romance dans cette sauvegarde.",
+        "en": "At the top of Greenpath, a large flying creature is holding Zote. Don't kill it, just move on. Come back later and hit the shell he left behind. You lose Rivalry and Dark Romance on this save."
+      },
+      "sources": [
+        {
+          "name": "Acheev",
+          "url": "https://acheev.net/game/427379571/s/hollow-knight"
+        },
+        {
+          "name": "Gameplay Tips",
+          "url": "https://gameplay.tips/guides/400-hollow-knight.html"
+        },
+        {
+          "name": "Splaze",
+          "url": "https://splaze.gg/guides/hollow-knight"
+        }
+      ]
+    },
+    {
+      "achievement": "ZOTE",
+      "missable": true,
+      "tip": {
+        "fr": "Ce succès se perd si Zote meurt. Aide-le à chaque fois que tu le croises en danger.",
+        "en": "You lose this one if Zote dies. Help him every time you find him in danger."
+      },
+      "spoiler": {
+        "fr": "Sauve-le dans le Vertchemin, puis encore une fois dans Nid-profond. Il devient ensuite le dernier combat de l'Épreuve des Guerriers.",
+        "en": "Save him in Greenpath, then once more in Deepnest. He then becomes the last fight of the Trial of the Warrior."
+      },
+      "sources": [
+        {
+          "name": "Acheev",
+          "url": "https://acheev.net/game/427379571/s/hollow-knight"
+        },
+        {
+          "name": "Splaze",
+          "url": "https://splaze.gg/guides/hollow-knight"
+        }
+      ]
+    },
+    {
+      "achievement": "NAILSMITH_KILL",
+      "missable": true,
+      "tip": {
+        "fr": "Une seule fin par sauvegarde pour le Fabricant d'Aiguillons : l'autre choix donne un autre succès. Il te faudra deux parties.",
+        "en": "The Nailsmith has one ending per save, and the other choice gives another achievement. You will need two runs."
+      },
+      "spoiler": {
+        "fr": "Améliore ton aiguillon jusqu'au bout. Quand il te demande de le frapper, frappe.",
+        "en": "Upgrade your nail all the way. When he asks you to strike him, do it."
+      },
+      "sources": [
+        {
+          "name": "Acheev",
+          "url": "https://acheev.net/game/427379571/s/hollow-knight"
+        },
+        {
+          "name": "Gameplay Tips",
+          "url": "https://gameplay.tips/guides/400-hollow-knight.html"
+        },
+        {
+          "name": "Splaze",
+          "url": "https://splaze.gg/guides/hollow-knight"
+        }
+      ]
+    },
+    {
+      "achievement": "NAILSMITH_SPARE",
+      "missable": true,
+      "tip": {
+        "fr": "Une seule fin par sauvegarde pour le Fabricant d'Aiguillons : l'autre choix donne un autre succès. Il te faudra deux parties.",
+        "en": "The Nailsmith has one ending per save, and the other choice gives another achievement. You will need two runs."
+      },
+      "spoiler": {
+        "fr": "Améliore ton aiguillon jusqu'au bout. Quand il te demande de le frapper, pars sans le toucher. Va ensuite voir le Maître d'Aiguillons Sheo, à l'ouest du Vertchemin.",
+        "en": "Upgrade your nail all the way. When he asks you to strike him, walk away. Then visit Nailmaster Sheo, in the west of Greenpath."
+      },
+      "sources": [
+        {
+          "name": "Acheev",
+          "url": "https://acheev.net/game/427379571/s/hollow-knight"
+        },
+        {
+          "name": "Gameplay Tips",
+          "url": "https://gameplay.tips/guides/400-hollow-knight.html"
+        },
+        {
+          "name": "Splaze",
+          "url": "https://splaze.gg/guides/hollow-knight"
+        }
+      ]
+    },
+    {
+      "achievement": "NIGHTMARE_GRIMM",
+      "missable": true,
+      "tip": {
+        "fr": "La troupe Grimm a deux fins, une seule par sauvegarde. Pour le 112 %, les deux comptent pareil : prends celle que tu veux d'abord.",
+        "en": "The Grimm Troupe has two endings, one per save. Both count the same towards 112%, so take either one first."
+      },
+      "spoiler": {
+        "fr": "Après le combat contre Grimm, ramasse les dernières flammes, puis affronte sa forme de cauchemar. N'aide pas Brumm.",
+        "en": "After beating Grimm, collect the last flames, then face his nightmare form. Don't help Brumm."
+      },
+      "sources": [
+        {
+          "name": "Acheev",
+          "url": "https://acheev.net/game/427379571/s/hollow-knight"
+        },
+        {
+          "name": "GameCompletion",
+          "url": "https://gamecompletion.net/hollow-knight/"
+        }
+      ]
+    },
+    {
+      "achievement": "BANISHMENT",
+      "missable": true,
+      "tip": {
+        "fr": "La troupe Grimm a deux fins, une seule par sauvegarde. Pour le 112 %, les deux comptent pareil : prends celle que tu veux d'abord.",
+        "en": "The Grimm Troupe has two endings, one per save. Both count the same towards 112%, so take either one first."
+      },
+      "spoiler": {
+        "fr": "Après le combat contre Grimm, rejoins Brumm aux Falaises Hurlantes et détruis la lanterne avec lui, au lieu d'aller jusqu'au dernier combat.",
+        "en": "After beating Grimm, join Brumm in Howling Cliffs and destroy the lantern with him, instead of going on to the last fight."
+      },
+      "sources": [
+        {
+          "name": "Acheev",
+          "url": "https://acheev.net/game/427379571/s/hollow-knight"
+        },
+        {
+          "name": "Splaze",
+          "url": "https://splaze.gg/guides/hollow-knight"
+        }
+      ]
+    },
+    {
+      "achievement": "ENDING_A",
+      "missable": true,
+      "tip": {
+        "fr": "Prends cette fin tôt : un objet de fin de jeu la ferme dans ta sauvegarde.",
+        "en": "Get this ending early: a late-game item closes it on your save."
+      },
+      "spoiler": {
+        "fr": "Bats le Hollow Knight avant d'obtenir le Cœur du vide. Après, il ne te reste que les autres fins.",
+        "en": "Beat the Hollow Knight before you get the Void Heart. After that, only the other endings are left."
+      },
+      "sources": [
+        {
+          "name": "Acheev",
+          "url": "https://acheev.net/game/427379571/s/hollow-knight"
+        },
+        {
+          "name": "Gameplay Tips",
+          "url": "https://gameplay.tips/guides/400-hollow-knight.html"
+        }
+      ]
+    },
+    {
+      "achievement": "HUNTER_1",
+      "tip": {
+        "fr": "Il faut 146 créatures dans le journal. Celles des extensions ne comptent pas. Certaines ne se tuent pas : elles s'inscrivent quand tu les examines.",
+        "en": "You need 146 creatures in the journal. Those from the expansions don't count. Some can't be killed: they are added when you inspect them."
+      },
+      "spoiler": {
+        "fr": "Exemples : examine les lucioles des Archives de l'Érudite et la carcasse géante de Nid-profond. Le Fixeur, très rare, n'est pas demandé.",
+        "en": "Examples: inspect the lumaflies in the Teacher's Archives and the giant carcass in Deepnest. The very rare Menderbug isn't needed."
+      },
+      "sources": [
+        {
+          "name": "Game Checklists",
+          "url": "https://game-checklists.com/hollow-knight/hunters-journal-checklist/"
+        },
+        {
+          "name": "Splaze",
+          "url": "https://splaze.gg/guides/hollow-knight"
+        },
+        {
+          "name": "Gameplay Tips",
+          "url": "https://gameplay.tips/guides/400-hollow-knight.html"
+        }
+      ]
+    },
+    {
+      "achievement": "HUNTER_2",
+      "tip": {
+        "fr": "Une créature vue ne suffit pas : bats-la assez de fois pour débloquer la note complète. Quand tout est plein, retourne voir le Chasseur dans le Vertchemin.",
+        "en": "Seeing a creature isn't enough: beat it enough times to unlock its full note. Once everything is filled, go back to the Hunter in Greenpath."
+      },
+      "sources": [
+        {
+          "name": "Gameplay Tips",
+          "url": "https://gameplay.tips/guides/400-hollow-knight.html"
+        },
+        {
+          "name": "Acheev",
+          "url": "https://acheev.net/game/427379571/s/hollow-knight"
+        },
+        {
+          "name": "Splaze",
+          "url": "https://splaze.gg/guides/hollow-knight"
+        }
+      ]
+    },
+    {
+      "achievement": "MR_MUSHROOM",
+      "tip": {
+        "fr": "Une suite de rencontres, toujours dans le même ordre. Elle s'ouvre tard dans le jeu et demande de porter un charme précis. Le succès tombe après le générique.",
+        "en": "A series of meetings, always in the same order. It opens late in the game and needs one specific charm equipped. The achievement unlocks after the credits."
+      },
+      "spoiler": {
+        "fr": "Détruis les trois Rêveurs, puis équipe le charme Champi-spore à chaque rencontre. L'ordre : Caverne Nocive, Frontières du Royaume, Nid-profond, Falaises Hurlantes, Bassin Ancestral, Brumes-Canyon, Passe du Roi. Termine ensuite le jeu, avec la fin de ton choix.",
+        "en": "Defeat the three Dreamers, then wear Spore Shroom at each meeting. The order: Fungal Wastes, Kingdom's Edge, Deepnest, Howling Cliffs, Ancient Basin, Fog Canyon, King's Pass. Then finish the game with any ending."
+      },
+      "sources": [
+        {
+          "name": "GamePretty",
+          "url": "https://gamepretty.com/hollow-knight-mr-mushroom-locations/"
+        },
+        {
+          "name": "Splaze",
+          "url": "https://splaze.gg/guides/hollow-knight"
+        },
+        {
+          "name": "Player Assist",
+          "url": "https://playerassist.com/hollow-knight-find-mister-mushroom-kings-pass/"
+        }
+      ]
+    },
+    {
+      "achievement": "COMPLETIONGG",
+      "tip": {
+        "fr": "Le Journal du Chasseur ne compte pas dans les 112 %, et le dernier panthéon non plus. Ne les fais que pour leurs propres succès. Une fois à 112 %, termine le jeu.",
+        "en": "The Hunter's Journal doesn't count towards 112%, and neither does the last pantheon. Do them only for their own achievements. Once at 112%, finish the game."
+      },
+      "sources": [
+        {
+          "name": "GameCompletion",
+          "url": "https://gamecompletion.net/hollow-knight/"
+        },
+        {
+          "name": "Game Checklists",
+          "url": "https://game-checklists.com/hollow-knight/112-checklist/"
+        }
+      ]
+    },
+    {
+      "achievement": "SPEEDRUN_1",
+      "tip": {
+        "fr": "Passe directement au Speedrun 2 si tu t'en sens capable : finir en moins de 5 heures donne les deux. N'importe quelle fin compte.",
+        "en": "Go straight for Speedrun 2 if you feel up to it: finishing under 5 hours gives you both. Any ending counts."
+      },
+      "sources": [
+        {
+          "name": "Acheev",
+          "url": "https://acheev.net/game/427379571/s/hollow-knight"
+        },
+        {
+          "name": "Game Checklists",
+          "url": "https://game-checklists.com/hollow-knight/achievements-checklist/"
+        }
+      ]
+    },
+    {
+      "achievement": "SPEEDRUN_2",
+      "tip": {
+        "fr": "N'importe quelle fin compte, donc prends la plus courte. Ce succès donne aussi Speedrun 1.",
+        "en": "Any ending counts, so take the shortest one. This achievement also gives you Speedrun 1."
+      },
+      "sources": [
+        {
+          "name": "Acheev",
+          "url": "https://acheev.net/game/427379571/s/hollow-knight"
+        },
+        {
+          "name": "Game Checklists",
+          "url": "https://game-checklists.com/hollow-knight/achievements-checklist/"
+        }
+      ]
+    },
+    {
+      "achievement": "SPEED_COMPLETION",
+      "tip": {
+        "fr": "Vise 100 %, pas 112 %. Il faut avoir atteint 100 % et fini le jeu avant 20 heures sur cette sauvegarde.",
+        "en": "Aim for 100%, not 112%. You need to reach 100% and finish the game before 20 hours on this save."
+      },
+      "sources": [
+        {
+          "name": "Acheev",
+          "url": "https://acheev.net/game/427379571/s/hollow-knight"
+        },
+        {
+          "name": "Game Checklists",
+          "url": "https://game-checklists.com/hollow-knight/achievements-checklist/"
+        }
+      ]
+    },
+    {
+      "achievement": "STEELSOUL",
+      "tip": {
+        "fr": "Ce mode s'ouvre après avoir fini le jeu une fois. Une mort efface la partie, mais n'importe quelle fin compte. Les charmes fragiles sont un bon choix ici : ils ne peuvent pas casser.",
+        "en": "This mode opens once you have finished the game. One death ends the run, but any ending counts. Fragile charms are a good pick here: they can't break."
+      },
+      "sources": [
+        {
+          "name": "Acheev",
+          "url": "https://acheev.net/game/427379571/s/hollow-knight"
+        },
+        {
+          "name": "Gameplay Tips",
+          "url": "https://gameplay.tips/guides/400-hollow-knight.html"
+        }
+      ]
+    },
+    {
+      "achievement": "STEELSOUL_COMPLETION",
+      "tip": {
+        "fr": "Cette partie donne aussi Âme d'acier. Entraîne-toi d'abord sur une sauvegarde normale : une mort et tout est à refaire.",
+        "en": "This run also gives you Steel Soul. Practise on a normal save first: one death and it all starts over."
+      },
+      "sources": [
+        {
+          "name": "Acheev",
+          "url": "https://acheev.net/game/427379571/s/hollow-knight"
+        },
+        {
+          "name": "Splaze",
+          "url": "https://splaze.gg/guides/hollow-knight"
+        }
+      ]
+    },
+    {
+      "achievement": "ENDINGD",
+      "tip": {
+        "fr": "Garde-le pour la toute fin : c'est une longue suite de combats d'affilée. Il faut avoir terminé les quatre autres panthéons avant.",
+        "en": "Save it for the very end: it's a long run of back-to-back fights. You need to clear the other four pantheons first."
+      },
+      "spoiler": {
+        "fr": "Il demande aussi le Cœur du vide. Le dernier combat est la Radiance Véritable, une version plus dure du vrai boss final.",
+        "en": "It also needs the Void Heart. The last fight is a harder version of the Radiance."
+      },
+      "sources": [
+        {
+          "name": "GameCompletion",
+          "url": "https://gamecompletion.net/hollow-knight/pantheons/"
+        },
+        {
+          "name": "Splaze",
+          "url": "https://splaze.gg/guides/hollow-knight"
+        }
+      ]
+    },
+    {
+      "achievement": "QUIRREL_EPILOGUE",
+      "missable": true,
+      "tip": {
+        "fr": "Un moment calme qui peut se perdre. Quand il se présente, prends ton temps avant de repartir.",
+        "en": "A quiet moment that can be lost. When it comes, take your time before you leave."
+      },
+      "spoiler": {
+        "fr": "Après avoir vaincu Monomon, va au bord du Lac Bleu et assieds-toi à côté de Quirrel. Si tu quittes l'endroit sans le faire, il ne sera plus là.",
+        "en": "After beating Monomon, go to the shore of the Blue Lake and sit next to Quirrel. If you leave without doing it, he won't be there any more."
+      },
+      "sources": [
+        {
+          "name": "Acheev",
+          "url": "https://acheev.net/game/427379571/s/hollow-knight"
+        },
+        {
+          "name": "Splaze",
+          "url": "https://splaze.gg/guides/hollow-knight"
+        }
+      ]
+    }
+  ]
+}

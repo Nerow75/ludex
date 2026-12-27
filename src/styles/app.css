@@ -1209,6 +1209,14 @@ button.stat:hover .stat__label svg { opacity: 1; }
 .ach__more .ach__act:hover { background: var(--lx-control-hover); }
 .ach__full, .ach__note { font-size: var(--lx-fs-s); color: var(--lx-text-2); overflow-wrap: anywhere; }
 .ach__note { padding-left: var(--lx-space-3); border-left: 2px solid var(--lx-accent); }
+.ach__tip { display: flex; flex-direction: column; gap: var(--lx-space-2); max-width: 72ch; }
+.ach__tip h5 { margin: 0; font-size: var(--lx-fs-s); font-weight: var(--lx-weight-medium); }
+.ach__tip .ach__full { color: var(--lx-text); user-select: text; }
+.ach__tip .preview__veil { background: var(--lx-surface); }
+.ach__tip .preview__veil:hover { background: var(--lx-control-hover); }
+.ach__sources { display: flex; flex-wrap: wrap; gap: 0 var(--lx-space-2); font-size: var(--lx-fs-xs); color: var(--lx-text-3); }
+.ach__source { padding: 0; border: 0; background: transparent; color: var(--lx-text-2); font-size: inherit; text-decoration: underline; }
+.ach__source:hover { color: var(--lx-text); }
 .ach__input { width: 100%; max-width: 520px; }
 .achs__outlook { font-size: var(--lx-fs-s); color: var(--lx-text-2); }
 .achs__outlook strong { font-weight: var(--lx-weight-medium); color: var(--lx-text); }
