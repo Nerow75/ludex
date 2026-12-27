@@ -1,0 +1,61 @@
+{
+  "appid": 1088850,
+  "game": "Marvel's Guardians of the Galaxy",
+  "checked": "2026-12-27",
+  "hidden": {
+    "NEW_ACHIEVEMENT_1": {"fr": "Un pari risqué", "en": "A Risky Gamble"},
+    "NEW_ACHIEVEMENT_2": {"fr": "La main dans le sac", "en": "Busted"},
+    "NEW_ACHIEVEMENT_3": {"fr": "Le prix de la liberté", "en": "The Cost of Freedom"},
+    "NEW_ACHIEVEMENT_4": {"fr": "La reine des monstres", "en": "The Monster Queen"},
+    "NEW_ACHIEVEMENT_5": {"fr": "Mis à l'amende", "en": "Due or Die"},
+    "NEW_ACHIEVEMENT_6": {"fr": "Entre le marteau et l'enclume", "en": "Between a Rock and a Hard Place"},
+    "NEW_ACHIEVEMENT_7": {"fr": "Chien fou", "en": "Canine Confusion"},
+    "NEW_ACHIEVEMENT_8": {"fr": "La Matriarche", "en": "The Matriarch"},
+    "NEW_ACHIEVEMENT_9": {"fr": "Temps de crise", "en": "Desperate Times"},
+    "NEW_ACHIEVEMENT_10": {"fr": "Épreuve de foi", "en": "Test of Faith"},
+    "NEW_ACHIEVEMENT_11": {"fr": "La force de l'esprit", "en": "Mind Over Matter"},
+    "NEW_ACHIEVEMENT_12": {"fr": "Nulle part où aller", "en": "Knowhere to Run"},
+    "NEW_ACHIEVEMENT_13": {"fr": "Chance infime", "en": "Against All Odds"},
+    "NEW_ACHIEVEMENT_14": {"fr": "Tête la première", "en": "Into The Fire"},
+    "NEW_ACHIEVEMENT_15": {"fr": "Promesses rompues", "en": "Broken Promises"},
+    "NEW_ACHIEVEMENT_16": {"fr": "Le Magus", "en": "The Magus"},
+    "NEW_ACHIEVEMENT_17": {"fr": "Gardiens de la Galaxie", "en": "Guardians of the Galaxy"},
+    "NEW_ACHIEVEMENT_18": {"fr": "Chasseur de lama", "en": "Llama Wrangler"},
+    "NEW_ACHIEVEMENT_19": {"fr": "Dompteur de pieuvre", "en": "Squid Kicker"},
+    "NEW_ACHIEVEMENT_20": {"fr": "Intervention familiale", "en": "Family Intervention"},
+    "NEW_ACHIEVEMENT_21": {"fr": "Fils à maman", "en": "Mama's Boy"},
+    "NEW_ACHIEVEMENT_22": {"fr": "Tueur de titan", "en": "Titanslayer"},
+    "NEW_ACHIEVEMENT_23": {"fr": "Pourfendeur de dragon", "en": "Foom's Doom"},
+    "NEW_ACHIEVEMENT_24": {"fr": "Sans foi ni loi", "en": "Faithless"},
+    "NEW_ACHIEVEMENT_25": {"fr": "Critique de poésie", "en": "Poetry Critic"}
+  },
+  "tips": [
+    {
+      "achievement": "NEW_ACHIEVEMENT_36",
+      "tip": {"fr": "Affaiblis l'animal jusqu'à voir le bouton au-dessus de sa tête, avec Drax tout près de toi. Le jeu choisit lui-même qui répond : si c'est un autre, recharge le point de passage.", "en": "Weaken the beast until the button shows above its head, with Drax close to you. The game picks who answers: if it is someone else, reload the checkpoint."},
+      "spoiler": {"fr": "Ces animaux vivent dans le chapitre 3.", "en": "These beasts appear in Chapter 3."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/marvels-guardians-of-the-galaxy-all-playstation-trophy-how-to-get-platinum/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_37",
+      "tip": {"fr": "Affaiblis la brute jusqu'à voir le bouton au-dessus de sa tête. Le jeu choisit lui-même qui répond : si ce n'est pas Groot, recharge le point de passage et recommence.", "en": "Weaken the brute until the button shows above its head. The game picks who answers: if it is not Groot, reload the checkpoint and try again."},
+      "spoiler": {"fr": "Tu en croises dans le chapitre 10.", "en": "You meet them in Chapter 10."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/marvels-guardians-of-the-galaxy-all-playstation-trophy-how-to-get-platinum/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_38",
+      "tip": {"fr": "Affaiblis le robot jusqu'à voir le bouton au-dessus de sa tête. Le jeu choisit lui-même qui répond : si ce n'est pas Drax, recharge le point de passage et recommence.", "en": "Weaken the robot until the button shows above its head. The game picks who answers: if it is not Drax, reload the checkpoint and try again."},
+      "spoiler": {"fr": "Tu en croises dans le chapitre 7.", "en": "You meet them in Chapter 7."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/marvels-guardians-of-the-galaxy-all-playstation-trophy-how-to-get-platinum/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    }
+  ]
+}

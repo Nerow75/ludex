@@ -1,0 +1,68 @@
+{
+  "appid": 1182900,
+  "game": "A Plague Tale: Requiem",
+  "checked": "2026-12-27",
+  "hidden": {
+    "ACH_01": {"fr": "Sous un Nouveau Soleil", "en": "Under a New Sun"},
+    "ACH_02": {"fr": "Nouveaux Arrivants", "en": "Newcomers"},
+    "ACH_03": {"fr": "Un Fardeau de Sang", "en": "A Burden of Blood"},
+    "ACH_04": {"fr": "Devoir d'une Protectrice", "en": "Protector's Duty"},
+    "ACH_05": {"fr": "Dans notre Sillage", "en": "In our Wake"},
+    "ACH_06": {"fr": "Tout Laisser Derrière", "en": "Leaving all Behind"},
+    "ACH_07": {"fr": "Criminels", "en": "Felons"},
+    "ACH_08": {"fr": "Une Mer de Promesses", "en": "A Sea of Promises"},
+    "ACH_09": {"fr": "Contes et Révélations", "en": "Tales and Revelations"},
+    "ACH_10": {"fr": "Ligne de Sang", "en": "Bloodline"},
+    "ACH_11": {"fr": "Le Berceau des Siècles", "en": "The Cradle of Centuries"},
+    "ACH_12": {"fr": "La Vie Que Nous Méritons", "en": "The Life We Deserve"},
+    "ACH_13": {"fr": "Plus Rien", "en": "Nothing Left"},
+    "ACH_14": {"fr": "Soigner nos Plaies", "en": "Healing our Wounds"},
+    "ACH_15": {"fr": "Soleil Agonisant", "en": "Dying Sun"},
+    "ACH_16": {"fr": "Roi Hugo", "en": "King Hugo"},
+    "ACH_17": {"fr": "Chevaliers !", "en": "Knights!"},
+    "ACH_27": {"fr": "Veilleur de nuit", "en": "Night guard"},
+    "ACH_28": {"fr": "Alchimiste", "en": "Alchemist"},
+    "ACH_32": {"fr": "Tir parfait", "en": "Perfect shot"},
+    "ACH_33": {"fr": "Lancer parfait", "en": "Perfect throw"},
+    "ACH_34": {"fr": "Ancien protecteur", "en": "Old protector"},
+    "ACH_35": {"fr": "Clémence", "en": "Mercy"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_32",
+      "tip": {"fr": "Au chapitre 1, pendant le jeu au bord de la rivière. Un raté se rattrape en relançant le chapitre.", "en": "In Chapter 1, during the game by the river. If you miss one, replay the chapter."},
+      "spoiler": {"fr": "Hugo lance des pignes dans l'eau : touche-les toutes à la fronde avant la scène suivante.", "en": "Hugo throws pine cones into the water: hit them all with the sling before the next scene."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/a-plague-tale-requiem-perfect-shot-trophy"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/perfect-shot-trophy-plague-tale-requiem/"}
+      ]
+    },
+    {
+      "achievement": "ACH_33",
+      "tip": {"fr": "Au chapitre 8, trouve le stand de lancer de pots près du marché. Il faut réussir quatre lancers.", "en": "In Chapter 8, find the pot throwing stall near the market. You need four good throws."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/a-plague-tale-requiem-perfect-throw-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_34",
+      "tip": {"fr": "Au chapitre 9, examine absolument tout dans les pièces abandonnées, avant de changer de salle.", "en": "In Chapter 9, examine everything in the abandoned rooms before you move on to the next one."},
+      "spoiler": {"fr": "Quatre pièces à la suite : le lit et les jouets, l'armure et les armes, le laboratoire, puis les parchemins à l'étage.", "en": "Four rooms in a row: the bed and toys, the armour and weapons, the laboratory, then the scrolls upstairs."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/a-plague-tale-requiem-old-protector-trophy-guide-all-old-protector-item-locations"}
+      ]
+    },
+    {
+      "achievement": "ACH_35",
+      "tip": {"fr": "Au chapitre 4. On peut passer en l'aveuglant, sans le tuer.", "en": "In Chapter 4. You can get past by blinding him, without killing him."},
+      "spoiler": {"fr": "Touche-le avec de l'ignifer, puis avec du goudron, et cours jusqu'à la porte.", "en": "Hit him with Ignifer, then with tar, and run to the door."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/a-plague-tale-requiem-mercy-trophy-/-achievement-guide"}
+      ]
+    }
+  ]
+}

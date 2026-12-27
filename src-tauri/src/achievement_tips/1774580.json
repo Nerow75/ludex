@@ -1,0 +1,116 @@
+{
+  "appid": 1774580,
+  "game": "STAR WARS Jedi: Survivor",
+  "checked": "2026-12-27",
+  "hidden": {
+    "Achievement_GOSCC_a1": {"fr": "Duel sur le toit", "en": "Rooftop Duel"},
+    "Achievement_GOSCC_a2": {"fr": "Pour Saw Gerrera", "en": "For Saw Gerrera"},
+    "Achievement_GOSCC_a3": {"fr": "Assieds-toi", "en": "Grab Some Seat"},
+    "Achievement_GOSCC_a4": {"fr": "Retour vers le présent", "en": "The Past Made Present"},
+    "Achievement_GOSCC_a5": {"fr": "Pour survivre, il faut s'adapter", "en": "Survivors, We Adapt"},
+    "Achievement_GOSCC_a6": {"fr": "Parmi les Maîtres", "en": "Among the Masters"},
+    "Achievement_GOSCC_a7": {"fr": "Pour le Passage", "en": "For the Path"},
+    "Achievement_GOSCC_a8": {"fr": "Hors du Chaos", "en": "Out of Bedlam"},
+    "Achievement_GOSCC_a9": {"fr": "En route pour Tanalorr", "en": "Tanalorr Bound"},
+    "Achievement_GOSCC_a10": {"fr": "Tragédie", "en": "Tragedy"},
+    "Achievement_GOSCC_a11": {"fr": "Au bord du gouffre", "en": "At the Precipice"},
+    "Achievement_GOSCC_a12": {"fr": "Direction l'Abysse", "en": "Into the Abyss"},
+    "Achievement_GOSCC_a13": {"fr": "Havre de paix", "en": "A Place You Could Call Home"},
+    "Achievement_GOSCC_a31": {"fr": "Un peu de ménage", "en": "Cleaning Up"},
+    "Achievement_GOSCC_a32": {"fr": "Ça va aller !", "en": "They're Probably Fine"},
+    "Achievement_GOSCC_a34": {"fr": "C'est un piège", "en": "It's a Trap"},
+    "Achievement_GOSCC_a35": {"fr": "Capacité maximale", "en": "Max Capacity"},
+    "Achievement_GOSCC_a36": {"fr": "Pouvez-vous caresser le Bogling ?", "en": "Can You Pet the Bogling?"},
+    "Achievement_GOSCC_a37": {"fr": "Dans le ring avec Caij", "en": "Caij Match"},
+    "Achievement_GOSCC_a38": {"fr": "Pas de palet ?", "en": "Who Gives a Puck"},
+    "Achievement_GOSCC_a42": {"fr": "Une présence que je n'ai pas sentie depuis", "en": "A Presence I've Not Felt Since..."},
+    "Achievement_GOSCC_a46": {"fr": "Plongée fructueuse", "en": "Skoova Diving"},
+    "Achievement_GOSCC_a51": {"fr": "Achats compulsifs", "en": "Splurgle"}
+  },
+  "tips": [
+    {
+      "achievement": "Achievement_GOSCC_a19",
+      "tip": {"fr": "Reviens quand tu as la poussée de Force. Attends que le canon tire, puis pousse un ennemi dans le rayon.", "en": "Come back once you have Force Push. Wait for the cannon to fire, then push an enemy into the beam."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/star-wars-jedi-survivor-this-is-canon-trophy"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a20",
+      "tip": {"fr": "Il y en a 13. Attends la fin de l'histoire : certains demandent des pouvoirs que tu n'as pas encore, et les rumeurs t'y mènent.", "en": "There are 13. Wait until the end of the story: some need powers you do not have yet, and rumors lead you to them."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/star-wars-jedi-survivor-all-legendary-adversaries"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a28",
+      "tip": {"fr": "Tout se joue avec les montures : saute depuis leur dos pour atteindre les corniches. Tu peux les appeler de l'autre côté d'un portail.", "en": "It is all about mounts: jump from their back to reach the ledges. You can call them from the other side of a gate."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/star-wars-jedi-survivor-king-of-the-world-trophy"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-succes-trophee-vue-degagee-star-wars-jedi-survivor-560986/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a29",
+      "tip": {"fr": "Tu croises ce vaisseau tôt, mais il faut le pouvoir de lévitation, qui vient avec l'histoire. Reviens ensuite.", "en": "You come across this ship early, but you need the Lift power, which comes with the story. Return after that."},
+      "spoiler": {"fr": "Il est dans la gorge de Koboh, près de ton lieu d'atterrissage forcé.", "en": "It is in the gorge on Koboh, near where you crash landed."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/star-wars-jedi-survivor-there-is-no-try-trophy"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-succes-trophee-il-ny-a-pas-dessai-star-wars-jedi-survivor-561017/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a31",
+      "tip": {"fr": "Un détail à regarder de près dans la cantina de Koboh.", "en": "A detail to look at closely in the cantina on Koboh."},
+      "spoiler": {"fr": "Va aux toilettes du rez-de-chaussée et interagis avec la cuvette.", "en": "Go to the restroom on the ground floor and interact with the toilet."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/star-wars-jedi-survivor-cleaning-up-trophy"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a32",
+      "tip": {"fr": "N'importe quelle monture et n'importe quel précipice font l'affaire.", "en": "Any mount and any cliff will do."},
+      "spoiler": {"fr": "Fonce vers le vide et saute de son dos juste avant le bord.", "en": "Ride straight at the drop and jump off just before the edge."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-succes-trophee-ca-va-aller-star-wars-jedi-survivor-561195/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a34",
+      "tip": {"fr": "Une grotte facultative de Koboh, qui finit par un gros combat. Viens bien amélioré.", "en": "An optional cave on Koboh that ends with a big fight. Come well upgraded."},
+      "spoiler": {"fr": "L'entrée est sous une maison en ruine, près des chutes au pied des montagnes. Va jusqu'au bout et prends l'amélioration de carte.", "en": "The entrance is under a ruined house, by Foothill Falls. Go all the way down and take the map upgrade."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/star-wars-jedi-survivor-its-a-trap-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a36",
+      "tip": {"fr": "Il y en a toujours un près de la cantina de Koboh. Approche doucement et interagis.", "en": "There is always one near the cantina on Koboh. Walk up to it and interact."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/star-wars-jedi-survivor-can-you-pet-thebigling-trophy"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a41",
+      "tip": {"fr": "Le bandeau s'achète chez Doma, pour 7 éclats de priorite. Mets-le, puis frappe le mannequin d'entraînement près du Mantis, sur Jedha.", "en": "Doma sells the headband for 7 Priorite Shards. Wear it, then hit the training dummy next to the Mantis on Jedha."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/star-wars-jedi-survivor-cobra-cal-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a47",
+      "tip": {"fr": "Il faut dix graines d'espèces différentes, à planter sur le toit de la cantina. Les plantes à graines brillent : coupe-les au sabre.", "en": "You need ten seeds of different species, to plant on the cantina roof. Plants with seeds glow: cut them with your lightsaber."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/star-wars-jedi-survivor-growth-spurt-trophy-achievement-seed-locations/"}
+      ]
+    }
+  ]
+}

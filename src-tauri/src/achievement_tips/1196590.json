@@ -1,0 +1,369 @@
+{
+  "appid": 1196590,
+  "game": "Resident Evil Village",
+  "checked": "2026-12-27",
+  "hidden": {
+    "1": {"fr": "Bienvenue en enfer", "en": "Not Lycan This..."},
+    "2": {"fr": "Noblesse oblige", "en": "Four Lords"},
+    "3": {"fr": "La mort de la châtelaine", "en": "That Sucked!"},
+    "4": {"fr": "Jeux dangereux", "en": "Got No Strings"},
+    "5": {"fr": "Comme un poisson sans eau", "en": "Fish Out of Water"},
+    "6": {"fr": "Plus dure sera la chute", "en": "Up Urs!"},
+    "7": {"fr": "Un pont vers l'inconnu", "en": "Temporary Measures"},
+    "8": {"fr": "Fin du spectacle", "en": "Iron Giant Down"},
+    "9": {"fr": "L'origine du problème", "en": "The Root of the Matter"},
+    "20": {"fr": "Et c'est le but !", "en": "Goooaaal!"},
+    "24": {"fr": "Modèle défectueux", "en": "Quit Hanging Around"},
+    "31": {"fr": "C'est qui le chef ?", "en": "Timber"},
+    "42": {"fr": "Ça guérira tout seul", "en": "Don't Trust That Snake Oil"},
+    "45": {"fr": "Maître du haut couteau", "en": "Knives Out"},
+    "53": {"fr": "Je commence à m'y faire", "en": "It's Starting to Grow on Me"}
+  },
+  "tips": [
+    {
+      "achievement": "1",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "2",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "3",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "4",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "5",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "6",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "7",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "8",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "9",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "10",
+      "tip": {"fr": "Finir dans une difficulté plus haute donne aussi les succès des difficultés plus basses.", "en": "Finishing on a higher difficulty also gives the achievements of the lower ones."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "11",
+      "tip": {"fr": "Finir dans une difficulté plus haute donne aussi les succès des difficultés plus basses.", "en": "Finishing on a higher difficulty also gives the achievements of the lower ones."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "12",
+      "tip": {"fr": "Garde-le pour une nouvelle partie, avec tes armes améliorées et les munitions infinies achetées dans les bonus.", "en": "Save it for a later run, with your upgraded weapons and the infinite ammo bought in the bonus shop."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "13",
+      "tip": {"fr": "Garde-le pour une nouvelle partie, avec tes armes améliorées et les munitions infinies achetées dans les bonus.", "en": "Save it for a later run, with your upgraded weapons and the infinite ammo bought in the bonus shop."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "14",
+      "tip": {"fr": "Ouvre le menu de confection et fabrique n'importe quel objet : un seul suffit.", "en": "Open the crafting menu and make any item: one is enough."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "15",
+      "tip": {"fr": "Le Duc revient tout au long de l'histoire. Achète-lui n'importe quoi, même le moins cher.", "en": "The Duke keeps coming back through the story. Buy anything from him, even the cheapest item."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "17",
+      "tip": {"fr": "Un trésor à compléter a une partie manquante. Ne le vends pas avant de l'avoir complété.", "en": "A treasure that can be completed has a missing part. Do not sell it before you have put it together."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "19",
+      "tip": {"fr": "Il y a un labyrinthe dans plusieurs grands lieux. Il faut d'abord trouver sa boule. Le premier est au château, près du Duc.", "en": "There are labyrinths in several of the big areas. You need to find the ball first. The first one is in the castle, near the Duke."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "20",
+      "missable": true,
+      "tip": {"fr": "Tout au début, dans la maison. Un oubli oblige à recommencer une partie, mais ça ne prend que quelques minutes.", "en": "At the very start, in the house. If you miss it you need a new game, but it only takes a few minutes."},
+      "spoiler": {"fr": "En couchant Rose, pousse le ballon jaune avec les pieds jusque dans le bureau d'à côté.", "en": "While you put Rose to bed, kick the yellow ball into the study next door."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "21",
+      "tip": {"fr": "Les corbeaux du village sont souvent posés par groupes. Fais-les s'envoler, puis tire.", "en": "The crows in the village often sit in groups. Scare them into the air, then shoot."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "22",
+      "missable": true,
+      "tip": {"fr": "Tout doit se faire dans la même partie. Regarde ta progression dans le menu des défis.", "en": "It all has to be done in the same playthrough. Check your progress in the challenges menu."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "23",
+      "missable": true,
+      "tip": {"fr": "Il y a 19 fenêtres à briser, toutes dans la même partie. Fais-le avant de quitter le château.", "en": "There are 19 windows to break, all in the same playthrough. Do it before you leave the castle."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "24",
+      "missable": true,
+      "tip": {"fr": "Dans l'usine, sors ton fusil sniper dès que tu vois les tapis roulants en hauteur.", "en": "In the factory, take out your sniper rifle as soon as you see the overhead conveyor."},
+      "spoiler": {"fr": "Vise l'un des corps accrochés à la chaîne et tire jusqu'à ce qu'il tombe.", "en": "Aim at one of the bodies hanging from the line and shoot until it drops."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "25",
+      "tip": {"fr": "Garde ta position pendant l'attaque, puis appuie de nouveau sur le bouton de garde juste après le coup.", "en": "Hold your guard during the attack, then press the guard button again right after the hit."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "26",
+      "tip": {"fr": "À faire avec le fusil F2, dès que tu l'as : trouve une cible éloignée et vise la tête.", "en": "Do it with the F2 Rifle as soon as you get it: find a distant target and aim for the head."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "27",
+      "tip": {"fr": "Regroupe les ennemis dans un passage étroit, puis lance une bombe artisanale.", "en": "Gather the enemies in a narrow spot, then throw a pipe bomb."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "29",
+      "tip": {"fr": "Certains lycans tirent des flèches en feu près de la forteresse. Prends le couteau et frappe juste avant l'impact.", "en": "Some lycans shoot flaming arrows around the stronghold. Take your knife and swing just before it hits."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "31",
+      "tip": {"fr": "Impossible ou presque la première fois. Reviens dans une nouvelle partie, en facile, avec une arme puissante aux munitions infinies.", "en": "Close to impossible the first time. Come back in a new run, on Casual, with a strong weapon and infinite ammo."},
+      "spoiler": {"fr": "Tue assez de lycans et Uriaș finit par arriver. Garde ton arme la plus forte pour lui.", "en": "Kill enough lycans and Uriaș will show up. Save your strongest weapon for him."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "32",
+      "tip": {"fr": "Mets le jeu en pause et choisis le mode Photo. Faisable dès la première minute.", "en": "Pause the game and pick Photo Mode. You can do it in the first minute."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "33",
+      "tip": {"fr": "Finis d'abord le jeu une fois, puis achète le fusil WCX dans les bonus et sa recette de munitions chez le Duc. Chaque balle se vend 7 lei : avec 0 lei en poche, vends-en 111.", "en": "Finish the game once, then get the WCX rifle from the bonus shop and its ammo recipe from the Duke. Each round sells for 7 Lei: with 0 Lei in your pocket, sell 111."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Player Assist", "url": "https://playerassist.com/resident-evil-village-lucky-number-7-trophy-guide-777-lei/"}
+      ]
+    },
+    {
+      "achievement": "34",
+      "missable": true,
+      "tip": {"fr": "Fouille chaque recoin du village et ouvre chaque porte avant la fin de l'histoire. Le succès tombe tard, tout seul.", "en": "Search every corner of the village and open every door before the end of the story. The achievement pops late, on its own."},
+      "spoiler": {"fr": "Il se débloque quand tu prends le contrôle de Chris.", "en": "It unlocks when you take control of Chris."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "35",
+      "tip": {"fr": "La première est bien en vue au centre du village. Un tir suffit.", "en": "The first one is in plain sight in the centre of the village. One shot is enough."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "37",
+      "tip": {"fr": "Trouve une pièce d'arme ou achète-la au Duc, puis fixe-la depuis l'inventaire.", "en": "Find a weapon part or buy one from the Duke, then attach it from the inventory."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "38",
+      "tip": {"fr": "Les pièces viennent des deux côtés : certaines se trouvent en fouillant, d'autres s'achètent au Duc. Passe le voir à chaque rencontre.", "en": "Parts come from two places: some are found by searching, others are sold by the Duke. Check with him every time you meet."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "39",
+      "tip": {"fr": "Il y a 11 recettes. Le Duc en vend la plupart : passe le voir à chaque rencontre.", "en": "There are 11 recipes. The Duke sells most of them: check his stock every time you meet."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "40",
+      "tip": {"fr": "Il y a 11 recettes. Le Duc en vend la plupart : passe le voir à chaque rencontre.", "en": "There are 11 recipes. The Duke sells most of them: check his stock every time you meet."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "41",
+      "tip": {"fr": "Il y a 47 documents. Lis tout ce que tu trouves, pièce par pièce.", "en": "There are 47 files. Read everything you find, room by room."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "42",
+      "tip": {"fr": "Fais les trois en une seule partie : en facile, avec un magnum aux munitions infinies déjà amélioré.", "en": "Do all three in a single run: on Casual, with an upgraded magnum and infinite ammo."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "43",
+      "tip": {"fr": "Fais les trois en une seule partie : en facile, avec un magnum aux munitions infinies déjà amélioré.", "en": "Do all three in a single run: on Casual, with an upgraded magnum and infinite ammo."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "44",
+      "tip": {"fr": "Fais les trois en une seule partie : en facile, avec un magnum aux munitions infinies déjà amélioré.", "en": "Do all three in a single run: on Casual, with an upgraded magnum and infinite ammo."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "45",
+      "tip": {"fr": "Seules les armes de mêlée comptent, et le couteau de Chris en fait partie : prends-le dès que tu peux.", "en": "Only melee weapons count, and Chris' knife is one of them: get it as soon as you can."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "48",
+      "tip": {"fr": "Tout s'achète avec les points gagnés en relevant les défis. Dépense-les dans le menu des bonus.", "en": "Everything is bought with the points you earn from challenges. Spend them in the bonus menu."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "49",
+      "tip": {"fr": "Tout s'achète avec les points gagnés en relevant les défis. Dépense-les dans le menu des bonus.", "en": "Everything is bought with the points you earn from challenges. Spend them in the bonus menu."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"}
+      ]
+    }
+  ]
+}
