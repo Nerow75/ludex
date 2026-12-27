@@ -247,6 +247,7 @@ export default {
       accent: "couleurs teinte",
       language: "traduction français anglais",
       launchScreen: "démarrage jeu image",
+      videoClips: "vidéo extrait bande-annonce trailer fond animé",
       couchBackdrop: "tv télé fond",
       textSize: "police zoom agrandir lisible",
       motion: "mouvement transitions effets",

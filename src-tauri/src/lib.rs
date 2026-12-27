@@ -10,6 +10,7 @@ mod art;
 #[cfg(test)]
 mod big_library;
 mod builds;
+mod clips;
 mod collections;
 mod community;
 mod corrections;
@@ -92,11 +93,11 @@ mod window_controls;
 mod wishlist;
 mod workshop;
 
-use library::{manual, Game, Launch, Platform, PlaytimeSource, ScanResult};
+use library::{art_url, manual, Game, Launch, Platform, PlaytimeSource, ScanResult};
 use serde::{Deserialize, Serialize};
 use session::{Phase, Tracker};
 use std::path::{Path, PathBuf};
-use std::sync::atomic::{AtomicBool, AtomicUsize, Ordering};
+use std::sync::atomic::{AtomicBool, AtomicU64, AtomicUsize, Ordering};
 use std::sync::{Mutex, MutexGuard, OnceLock, TryLockError};
 use std::time::{Duration, Instant};
 use store::UserData;
@@ -133,6 +134,12 @@ struct AppState {
     images: Mutex<images::ImageCache>,
     /// Un téléchargement d'images tourne déjà.
     images_busy: AtomicBool,
+    /// Extraits vidéo des jeux gardés sur disque (`clips.rs`), demandés un par un.
+    clips: Mutex<clips::ClipCache>,
+    /// Tenu pendant le téléchargement d'un extrait : un seul à la fois.
+    clips_lock: Mutex<()>,
+    /// Numéro de la dernière demande d'extrait : celles d'avant, encore en attente, sont abandonnées.
+    clips_asked: AtomicU64,
     /// Images remplacées par une jaquette perso (`covers.rs`), rendues par « Jaquette d'origine ».
     /// Verrouillé après `games` (jamais l'inverse).
     originals: Mutex<covers::Originals>,
@@ -1982,6 +1989,68 @@ async fn game_requirements(app: AppHandle, id: String) -> Result<Option<requirem
     .await
 }
 
+/// Numéro Steam dont l'extrait peut habiller un jeu : jamais un outil, ni un jeu dont l'utilisateur
+/// a choisi lui-même l'image de fond.
+fn clip_appid(game: &Game) -> Option<u32> {
+    game.steam_appid.filter(|_| !game.is_tool && !game.custom_art.contains(&covers::Kind::Hero))
+}
+
+/// Extrait vidéo d'un jeu (`clips.rs`), demandé quand on s'arrête dessus : son adresse `ludex`,
+/// après téléchargement si besoin. `None` : réglage coupé, jeu sans extrait, hors ligne, ou un autre
+/// jeu demandé entre-temps ; l'image fixe reste.
+#[tauri::command]
+async fn game_clip(app: AppHandle, id: String) -> Result<Option<String>, String> {
+    blocking(move || {
+        let state = app.state::<AppState>();
+        let wanted = || Ok::<_, String>(lock(&state.data)?.settings.video_clips);
+        let game = find_game(&state, &id)?;
+        let Some(appid) = clip_appid(&game).filter(|_| wanted().unwrap_or(false)) else { return Ok(None) };
+        let ask = state.clips_asked.fetch_add(1, Ordering::SeqCst) + 1;
+        let url = Some(art_url(&game, "clip"));
+        match lock(&state.clips)?.known(appid) {
+            clips::Known::Ready => return Ok(url),
+            clips::Known::Missing => return Ok(None),
+            clips::Known::Unknown => {}
+        }
+        let _gate = state.clips_lock.lock().unwrap_or_else(|e| e.into_inner());
+        // L'attente a pu être longue : jeu quitté, réglage coupé, extrait arrivé par une autre demande.
+        if state.clips_asked.load(Ordering::SeqCst) != ask || !wanted()? || relocate::unavailable(&state) {
+            return Ok(None);
+        }
+        {
+            let mut clips = lock(&state.clips)?;
+            match clips.known(appid) {
+                clips::Known::Ready => return Ok(url),
+                clips::Known::Unknown if !clips.paused() => {}
+                _ => return Ok(None),
+            }
+        }
+        let answer = clips::fetch(appid);
+        let mut clips = lock(&state.clips)?;
+        let (shown, saved) = match answer {
+            clips::Fetch::Clip(bytes, format) => (url, clips.store(appid, &bytes, format)),
+            clips::Fetch::Missing => (None, clips.note_missing(appid)),
+            clips::Fetch::Failed(e) => {
+                clips.pause();
+                diagnostic::failed(diagnostic::Service::Clips, &e);
+                log::warn!("Extrait vidéo non lu : {e}");
+                return Ok(None);
+            }
+        };
+        diagnostic::ok(diagnostic::Service::Clips);
+        match saved {
+            Ok(()) => Ok(shown),
+            Err(e) => {
+                // Disque plein ou dossier protégé : inutile de retélécharger à chaque jeu.
+                clips.pause();
+                log::warn!("Extrait vidéo non enregistré : {e}");
+                Ok(None)
+            }
+        }
+    })
+    .await
+}
+
 /// Mods Steam Workshop installés d'un jeu Steam (onglet « Mods » de la fiche) : manifeste et
 /// dossiers lus sur le disque, titres et vignettes du cache seulement (aucune requête).
 /// `None` : pas un jeu Steam, ou aucun manifeste Workshop.
@@ -3074,13 +3143,16 @@ fn read_art(file: &std::path::Path, kind: &str) -> Option<(Vec<u8>, &'static str
 /// lue comme un chemin : `/<plateforme>/<id plateforme>/<type>` désigne un jeu de l'état, qui
 /// fournit le fichier. `no-cache` + `ETag` : la WebView revalide (réponse 304 sans lecture du
 /// fichier) et voit tout de suite une image remplacée sous la même URL.
-fn serve_art<R: Runtime>(app: &tauri::AppHandle<R>, uri_path: &str, if_none_match: Option<&str>) -> Response<Vec<u8>> {
+fn serve_art<R: Runtime>(app: &tauri::AppHandle<R>, uri_path: &str, if_none_match: Option<&str>, range: Option<&str>) -> Response<Vec<u8>> {
     let mut parts = uri_path.trim_start_matches('/').splitn(3, '/');
     let (Some(platform), Some(platform_id), Some(kind)) = (parts.next(), parts.next(), parts.next()) else {
         return not_found();
     };
     let id = format!("{platform}:{platform_id}");
     let Some(state) = app.try_state::<AppState>() else { return not_found() };
+    if kind == "clip" {
+        return serve_clip(&state, &id, range);
+    }
     if let Some(kind) = kind.strip_suffix("-source") {
         return game_images::source(&state, &id, kind).map_or_else(not_found, |f| serve_file(&f, if_none_match, |f| read_art(f, kind)));
     }
@@ -3090,6 +3162,13 @@ fn serve_art<R: Runtime>(app: &tauri::AppHandle<R>, uri_path: &str, if_none_matc
     };
     let Some(file) = file else { return not_found() };
     serve_file(&file, if_none_match, |f| read_art(f, kind))
+}
+
+/// Sert l'extrait vidéo d'un jeu de l'état, s'il est dans le cache. Jamais de téléchargement ici.
+fn serve_clip(state: &AppState, id: &str, range: Option<&str>) -> Response<Vec<u8>> {
+    let appid = lock(&state.games).ok().and_then(|games| games.iter().find(|g| g.id == id).and_then(clip_appid));
+    let file = appid.and_then(|appid| lock(&state.clips).ok()?.file(appid));
+    file.map_or_else(not_found, |(file, format)| serve_video(&file, format.mime(), range))
 }
 
 fn serve_edition(id: &str) -> Response<Vec<u8>> {
@@ -3135,7 +3214,7 @@ fn serve_capture<R: Runtime>(app: &tauri::AppHandle<R>, rest: &str, if_none_matc
     let Some(state) = app.try_state::<AppState>() else { return not_found() };
     let Some(file) = lock(&state.shots).ok().and_then(|index| index.file(key, kind == "thumb")) else { return not_found() };
     if file.extension().is_some_and(|e| e.eq_ignore_ascii_case("mp4")) {
-        return serve_video(&file, range);
+        return serve_video(&file, "video/mp4", range);
     }
     serve_file(&file, if_none_match, |f| {
         let bytes = std::fs::read(f).ok()?;
@@ -3146,7 +3225,7 @@ fn serve_capture<R: Runtime>(app: &tauri::AppHandle<R>, rest: &str, if_none_matc
 
 /// Vidéo servie par morceaux (`Range`) : la lecture et le déplacement dans la vidéo ne chargent
 /// jamais le fichier entier en mémoire.
-fn serve_video(file: &Path, range: Option<&str>) -> Response<Vec<u8>> {
+fn serve_video(file: &Path, mime: &str, range: Option<&str>) -> Response<Vec<u8>> {
     let Ok(len) = std::fs::metadata(file).map(|m| m.len()) else { return not_found() };
     let Some((start, end)) = screenshots::byte_range(range, len) else {
         return Response::builder()
@@ -3159,7 +3238,7 @@ fn serve_video(file: &Path, range: Option<&str>) -> Response<Vec<u8>> {
     let partial = range.is_some() || end + 1 < len;
     let mut builder = Response::builder()
         .status(if partial { StatusCode::PARTIAL_CONTENT } else { StatusCode::OK })
-        .header(header::CONTENT_TYPE, "video/mp4")
+        .header(header::CONTENT_TYPE, mime)
         .header(header::ACCEPT_RANGES, "bytes")
         .header(header::CACHE_CONTROL, "no-cache");
     if partial {
@@ -3279,7 +3358,7 @@ pub fn run() {
                 } else if let Some(id) = path.strip_prefix("/edition/") {
                     serve_edition(id)
                 } else {
-                    serve_art(&app, &path, if_none_match.as_deref())
+                    serve_art(&app, &path, if_none_match.as_deref(), range.as_deref())
                 };
                 responder.respond(response)
             });
@@ -3324,6 +3403,9 @@ pub fn run() {
                 meta: Mutex::new(metadata::MetaCache::load(&dir)),
                 hltb: Mutex::new(hltb::HltbCache::load(&dir)),
                 images: Mutex::new(images::ImageCache::load(cache.join("images"))),
+                clips: Mutex::new(clips::ClipCache::load(clips::root(&cache.join("images")))),
+                clips_lock: Mutex::new(()),
+                clips_asked: AtomicU64::new(0),
                 global: Mutex::new(showcase::GlobalCache::load(&dir)),
                 requirements: Mutex::new(requirements::ReqCache::load(&dir)),
                 requirements_lock: Mutex::new(()),
@@ -3540,6 +3622,7 @@ pub fn run() {
             achievement_marks::add_achievement_goal,
             achievement_marks::remove_achievement_goal,
             game_requirements,
+            game_clip,
             game_news,
             open_news,
             game_mods,
@@ -3680,6 +3763,7 @@ pub fn run() {
             settings::set_language,
             settings::set_notification,
             settings::set_launch_screen,
+            settings::set_video_clips,
             settings::set_ask_resume,
             settings::set_quick_shortcut,
             settings::pause_quick_shortcut,

@@ -452,7 +452,7 @@ export default function CouchMode({ games, collections, playing, scanning, actio
       style={ambient ? ({ ["--lx-ambient" as string]: ambient } as React.CSSProperties) : undefined}
     >
       <div className={`couch__backdrop${fx.paused || playing.size > 0 ? " is-paused" : ""}`} data-backdrop={fx.kind} aria-hidden>
-        {backdrop.map(({ game: g, n }) => <Art key={n} game={g} className="couch__art" />)}
+        {backdrop.map(({ game: g, n }) => <Art key={n} game={g} className="couch__art" clip />)}
         <CouchFx kind={fx.kind} />
       </div>
 

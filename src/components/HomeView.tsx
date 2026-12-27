@@ -136,7 +136,7 @@ function TonightBanner({ tonight, live, habits, openGame, play }: { tonight: Ton
   const entry = latestEntry(game);
   return (
     <section className="tonight" aria-labelledby="tonight-title" data-game={game.id}>
-      <Art game={game} className="tonight__art" />
+      <Art game={game} className="tonight__art" clip />
       <div className="tonight__body">
         <p className="tonight__eyebrow">
           <span id="tonight-title">{home.tonight}</span>

@@ -40,10 +40,11 @@ pub enum Service {
     Giveaways,
     GgDeals,
     Discover,
+    Clips,
 }
 
 impl Service {
-    pub const ALL: [Service; 23] = [
+    pub const ALL: [Service; 24] = [
         Service::Images,
         Service::Art,
         Service::Details,
@@ -67,6 +68,7 @@ impl Service {
         Service::Giveaways,
         Service::GgDeals,
         Service::Discover,
+        Service::Clips,
     ];
 
     pub fn label(self) -> &'static str {
@@ -94,6 +96,7 @@ impl Service {
             Service::Giveaways => tr_str!("Jeux offerts", "Games given away"),
             Service::GgDeals => tr_str!("Prix comparés", "Compared prices"),
             Service::Discover => tr_str!("Idées de Découvrir", "Discover ideas"),
+            Service::Clips => tr_str!("Extraits vidéo", "Video clips"),
         }
     }
 
@@ -123,6 +126,7 @@ impl Service {
             Service::Giveaways => tr_str!("API publique de Steam, GamerPower", "Steam public API, GamerPower"),
             Service::GgDeals => tr_str!("GG.deals (clé personnelle)", "GG.deals (personal key)"),
             Service::Discover => tr_str!("API publique de Steam", "Steam public API"),
+            Service::Clips => tr_str!("API publique et CDN de Steam", "Steam public API and CDN"),
         }
     }
 

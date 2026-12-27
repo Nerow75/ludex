@@ -52,6 +52,8 @@ pub struct SettingsInfo {
     auto_saves: bool,
     /// Écran de lancement au clic sur Jouer.
     launch_screen: bool,
+    /// Extrait vidéo derrière le jeu choisi.
+    video_clips: bool,
     ask_resume: bool,
     disabled_sources: Vec<Platform>,
     /// Jeux masqués par l'utilisateur (les outils masqués d'office n'y sont pas).
@@ -112,6 +114,7 @@ fn info<R: Runtime>(app: &AppHandle<R>) -> Result<SettingsInfo, String> {
         saves_dir,
         auto_saves: s.auto_saves,
         launch_screen: s.launch_screen,
+        video_clips: s.video_clips,
         ask_resume: s.ask_resume,
         disabled_sources: s.disabled_sources.clone(),
         hidden_games: data.hidden.len(),
@@ -291,6 +294,28 @@ pub fn set_keep_in_tray(app: AppHandle, value: bool) -> Result<SettingsInfo, Str
 #[tauri::command]
 pub fn set_launch_screen(app: AppHandle, value: bool) -> Result<SettingsInfo, String> {
     update_settings(&app, |s| s.launch_screen = value);
+    publish(&app)
+}
+
+/// Active ou coupe les extraits vidéo. Coupés, ceux déjà gardés sont supprimés : ils ne servent plus.
+#[tauri::command]
+pub async fn set_video_clips(app: AppHandle, value: bool) -> Result<SettingsInfo, String> {
+    update_settings(&app, |s| s.video_clips = value);
+    if !value {
+        let app = app.clone();
+        // Hors du fil de l'interface : un extrait peut être en cours de téléchargement.
+        tauri::async_runtime::spawn_blocking(move || {
+            let state = app.state::<AppState>();
+            let _gate = state.clips_lock.lock().unwrap_or_else(|e| e.into_inner());
+            // Réglage remis entre-temps : les extraits restent.
+            if lock(&state.data).is_ok_and(|d| d.settings.video_clips) || crate::relocate::unavailable(&state) {
+                return;
+            }
+            if let Err(e) = lock(&state.clips).and_then(|mut c| c.clear()) {
+                log::warn!("Extraits vidéo non supprimés : {e}");
+            }
+        });
+    }
     publish(&app)
 }
 
@@ -507,6 +532,7 @@ mod tests {
             saves_dir: String::new(),
             auto_saves: true,
             launch_screen: false,
+            video_clips: true,
             ask_resume: true,
             disabled_sources: vec![Platform::Epic],
             hidden_games: 2,
@@ -530,7 +556,7 @@ mod tests {
             editions: None,
         };
         let text = serde_json::to_string(&info).unwrap();
-        for part in [r#""theme":"system""#, r#""accent":"pink""#, r#""language":"en""#, r#""languageResolved":"en""#, r#""country":"system""#, r#""countryResolved":"BR""#, r#""pricesCompared":true"#, r#""quickShortcutLabel":"Alt+Espace""#, r#""disabledSources":["epic"]"#, r#""hiddenGames":2"#, r#""betaUpdates":true"#, r#""launchScreen":false"#, r#""askResume":true"#, r#""news":false"#, r#""notificationsBlocked":true"#, r#""discordPresence":true"#, r#""discordHideName":false"#, r#""discordAvailable":false"#, r#""customThemes":[]"#, r#""customTheme":null"#, r#""couchBackdrop":"breathe""#, r#""couchFullscreen":true"#, r#""textSize":"130""#, r#""motion":"reduced""#] {
+        for part in [r#""theme":"system""#, r#""accent":"pink""#, r#""language":"en""#, r#""languageResolved":"en""#, r#""country":"system""#, r#""countryResolved":"BR""#, r#""pricesCompared":true"#, r#""quickShortcutLabel":"Alt+Espace""#, r#""disabledSources":["epic"]"#, r#""hiddenGames":2"#, r#""betaUpdates":true"#, r#""launchScreen":false"#, r#""videoClips":true"#, r#""askResume":true"#, r#""news":false"#, r#""notificationsBlocked":true"#, r#""discordPresence":true"#, r#""discordHideName":false"#, r#""discordAvailable":false"#, r#""customThemes":[]"#, r#""customTheme":null"#, r#""couchBackdrop":"breathe""#, r#""couchFullscreen":true"#, r#""textSize":"130""#, r#""motion":"reduced""#] {
             assert!(text.contains(part), "{text}");
         }
     }

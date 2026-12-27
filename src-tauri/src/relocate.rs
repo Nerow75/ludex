@@ -588,6 +588,7 @@ pub async fn move_data(app: AppHandle, target: Target) -> Result<MoveDone, Strin
         // Plus rien n'écrit dans les dossiers concernés pendant la copie.
         let scanning = wait_scan(&state);
         let _copies = lock(&state.saves_lock)?;
+        let _clips = lock(&state.clips_lock)?;
         let images_held = hold(&state.images_busy, tr!("Des images sont en cours de téléchargement", "Images are being downloaded"))?;
         let saves_held = hold(&state.saves_busy, tr!("La base des sauvegardes est en cours de lecture", "The save database is being read"))?;
 
@@ -625,6 +626,7 @@ pub async fn move_data(app: AppHandle, target: Target) -> Result<MoveDone, Strin
             }
         }
         *lock(&state.images)? = crate::images::ImageCache::load(to.cache.join("images"));
+        *lock(&state.clips)? = crate::clips::ClipCache::load(crate::clips::root(&to.cache.join("images")));
         // Bibliothèque relue : les images en cache pointent vers le nouveau dossier.
         let (scan, _) = rescan(&app, &state, scanning)?;
         let warnings = remove_sources(&parts, &prune_list(old_root.as_deref(), &from, &parts));
