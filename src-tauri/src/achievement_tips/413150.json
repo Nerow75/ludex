@@ -1,0 +1,28 @@
+{
+  "appid": 413150,
+  "game": "Stardew Valley",
+  "checked": "2026-12-27",
+  "hidden": {
+    "4": {"fr": "Légende (10M)", "en": "Legend"},
+    "Achievement_FectorsChallenge": {"fr": "Le défi de Fector", "en": "Fector's Challenge"}
+  },
+  "tips": [
+    {
+      "achievement": "Achievement_Stardrop",
+      "tip": {"fr": "L'un d'eux demande une plante d'automne très longue à pousser. Achète sa graine rare à la marchande ambulante avant l'automne.", "en": "One of them needs a fall crop that takes very long to grow. Buy its rare seed from the traveling cart before fall."},
+      "spoiler": {"fr": "Améliore ta hache en acier et coupe le gros tronc à l'ouest de la forêt. Offre ensuite la baie récoltée à la vieille statue cachée derrière.", "en": "Upgrade your axe to steel and cut the large log in the west of the forest. Then give the berry you grew to the old statue hidden behind it."},
+      "sources": [
+        {"name": "Player Assist", "url": "https://playerassist.com/find-every-stardrop-fruit-stardew-valley/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/11428-stardew-valley.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement_KeeperOfTheMysticRings",
+      "tip": {"fr": "Pour aller plus vite, prends les deux métiers de combat qui augmentent tes dégâts : le premier au niveau 5, le second au niveau 10.", "en": "To go faster, take the two combat professions that raise your damage: the first at level 5, the second at level 10."},
+      "sources": [
+        {"name": "Player Assist", "url": "https://playerassist.com/stardew-valley-complete-monster-eradication-goals/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/6333-stardew-valley.html"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "appid": 1145360,
+  "game": "Hades",
+  "checked": "2026-12-27",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "AchBeatCharon",
+      "tip": {"fr": "Regarde bien derrière Charon quand tu entres dans sa boutique. De temps en temps, un détail change.", "en": "Look closely behind Charon when you enter his shop. Now and then, one detail changes."},
+      "spoiler": {"fr": "Un sac de pièces est parfois posé derrière lui. Prends-le : Charon t'attaque. Bats-le pour gagner la carte, qui donne 20 % de réduction.", "en": "A sack of coins sometimes sits behind him. Take it and Charon attacks you. Beat him to earn the card, which gives 20% off."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Player Assist", "url": "https://playerassist.com/hades-defeat-charon/"}
+      ]
+    },
+    {
+      "achievement": "AchFishFromEachBiome",
+      "tip": {"fr": "Achète d'abord la canne à pêche au Contremaître. Ensuite, quand une salle est vidée, tends l'oreille et cherche un point qui brille dans l'eau.", "en": "Buy the fishing rod from the House Contractor first. Then, once a room is cleared, listen and look for a glowing spot in the water."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Player Assist", "url": "https://playerassist.com/hades-fishing-guide/"}
+      ]
+    },
+    {
+      "achievement": "AchFoundKeepsakes",
+      "tip": {"fr": "Offre un premier Nectar à chaque personnage avant d'en donner un deuxième à quelqu'un. C'est presque toujours ce premier cadeau qui donne le Souvenir.", "en": "Give a first Nectar to every character before giving anyone a second one. That first gift is almost always what earns the Keepsake."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Player Assist", "url": "https://playerassist.com/hades-keepsakes-guide/"}
+      ]
+    },
+    {
+      "achievement": "AchLeveledKeepsakes",
+      "tip": {"fr": "Un Souvenir monte de niveau quand tu le portes de salle en salle. Dès qu'il est au maximum, équipe-en un autre.", "en": "A Keepsake levels up as you carry it from room to room. As soon as it is maxed, equip another one."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Player Assist", "url": "https://playerassist.com/hades-keepsakes-guide/"}
+      ]
+    },
+    {
+      "achievement": "AchFoundSummon",
+      "tip": {"fr": "Choisis un seul personnage et offre-lui du Nectar jusqu'à voir un cœur avec une serrure. Rends-lui le service qu'il demande, puis offre-lui de l'Ambroisie.", "en": "Pick one character and give them Nectar until you see a heart with a keyhole. Do the favor they ask for, then give them Ambrosia."},
+      "spoiler": {"fr": "Dusa fait partie de ceux qui en donnent un. Son service : rénover le salon de la Maison.", "en": "Dusa is one of those who give one. Her favor: renovating the House lounge."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Player Assist", "url": "https://playerassist.com/hades-obtain-companion-fidi/"}
+      ]
+    },
+    {
+      "achievement": "AchFoundAllSummons",
+      "tip": {"fr": "C'est la même marche à suivre pour chacun : du Nectar, un service à rendre, puis de l'Ambroisie. Garde ton Ambroisie pour ça.", "en": "It works the same way for each one: Nectar, a favor to do, then Ambrosia. Save your Ambrosia for this."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Player Assist", "url": "https://playerassist.com/hades-unlock-companion-battie/"}
+      ]
+    },
+    {
+      "achievement": "AchClearRun4thAspect",
+      "tip": {"fr": "Chaque arme a un Aspect caché en plus des autres. Quelqu'un que tu croises souvent te met sur la piste.", "en": "Each weapon has a hidden Aspect on top of the others. Someone you meet often puts you on the trail."},
+      "spoiler": {"fr": "Le premier est celui de la lance. Mets du Sang de Titan dans d'autres Aspects, puis parle souvent à Achille : il finit par te donner la phrase qui le débloque.", "en": "The first one is the spear's. Put Titan Blood into other Aspects, then talk to Achilles often: he ends up giving you the phrase that unlocks it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Player Assist", "url": "https://playerassist.com/hades-how-to-unlock-guan-yu-aspect/"}
+      ]
+    },
+    {
+      "achievement": "ActUnlockedAllAspects",
+      "tip": {"fr": "N'oublie pas les Aspects cachés : chaque arme en a un, qui n'est pas montré au départ. Garde ton Sang de Titan pour les débloquer.", "en": "Don't forget the hidden Aspects: each weapon has one that is not shown at first. Save your Titan Blood to unlock them."},
+      "spoiler": {"fr": "Le premier est celui de la lance. Mets du Sang de Titan dans d'autres Aspects, puis parle souvent à Achille : il finit par te donner la phrase qui le débloque.", "en": "The first one is the spear's. Put Titan Blood into other Aspects, then talk to Achilles often: he ends up giving you the phrase that unlocks it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Player Assist", "url": "https://playerassist.com/hades-how-to-unlock-hidden-aspects/"}
+      ]
+    },
+    {
+      "achievement": "AchMaxedAnyAspect",
+      "tip": {"fr": "Mets tout ton Sang de Titan dans un seul Aspect au lieu de le partager. N'importe lequel convient.", "en": "Put all your Titan Blood into a single Aspect instead of spreading it. Any of them will do."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Player Assist", "url": "https://playerassist.com/hades-upgrading-weapon-how-to-upgrade-weapon/"}
+      ]
+    },
+    {
+      "achievement": "AchOrpheusSingsAgain",
+      "tip": {"fr": "Une fois Orphée revenu, offre-lui du Nectar et parle-lui souvent.", "en": "Once Orpheus is back, give him Nectar and talk to him often."},
+      "spoiler": {"fr": "Parle aussi à Eurydice, que tu croises dans l'Asphodèle.", "en": "Also talk to Eurydice, whom you meet in Asphodel."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Player Assist", "url": "https://playerassist.com/hades-play-lyre/"}
+      ]
+    },
+    {
+      "achievement": "AchBuffedButterfly",
+      "tip": {"fr": "Le bonus monte à chaque salle finie sans prendre un seul coup. Équipe ce Souvenir dès le départ et joue prudemment.", "en": "The bonus grows with each room you clear without taking a hit. Equip this Keepsake from the start and play it safe."},
+      "spoiler": {"fr": "Tu obtiens ce Souvenir en offrant un Nectar à Thanatos.", "en": "You get this Keepsake by giving a Nectar to Thanatos."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Player Assist", "url": "https://playerassist.com/hades-keepsakes-guide/"}
+      ]
+    },
+    {
+      "achievement": "AchBuffedPlume",
+      "tip": {"fr": "Le bonus monte à chaque salle finie très vite. Équipe ce Souvenir dès le départ et fonce.", "en": "The bonus grows with each room you clear very quickly. Equip this Keepsake from the start and rush."},
+      "spoiler": {"fr": "Tu obtiens ce Souvenir en offrant un Nectar à Hermès.", "en": "You get this Keepsake by giving a Nectar to Hermes."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Player Assist", "url": "https://playerassist.com/hades-keepsakes-guide/"}
+      ]
+    }
+  ]
+}
