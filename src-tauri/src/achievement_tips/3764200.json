@@ -36,303 +36,340 @@
   },
   "tips": [
     {
-      "achievement": "10",
-      "tip": {"fr": "Un choix t'attend juste avant la fin. Relis le texte du succès : il te dit quoi prendre.", "en": "A choice comes right before the end. Read the achievement's text again: it tells you what to pick."},
+      "achievement": "2",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
       "sources": [
-        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-get-all-trophies-achievements-re9/"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
       ]
     },
     {
-      "achievement": "11",
-      "tip": {"fr": "C'est la difficulté la plus douce : la vie remonte toute seule avec le temps. Finir dans un mode plus dur le donne aussi.", "en": "This is the gentlest difficulty: health slowly comes back by itself. Finishing on a harder one counts too."},
+      "achievement": "3",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
       "sources": [
-        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-get-all-trophies-achievements-re9/"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
+      ]
+    },
+    {
+      "achievement": "4",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-get-all-trophies-achievements-re9/"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
+      ]
+    },
+    {
+      "achievement": "5",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-get-all-trophies-achievements-re9/"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
+      ]
+    },
+    {
+      "achievement": "6",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-get-all-trophies-achievements-re9/"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
+      ]
+    },
+    {
+      "achievement": "7",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-get-all-trophies-achievements-re9/"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
+      ]
+    },
+    {
+      "achievement": "8",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-get-all-trophies-achievements-re9/"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
+      ]
+    },
+    {
+      "achievement": "9",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-get-all-trophies-achievements-re9/"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
+      ]
+    },
+    {
+      "achievement": "10",
+      "tip": {"fr": "Un choix t'attend à la fin. La description de ce succès dit lequel faire.", "en": "A choice awaits you at the end. This achievement's own text tells you which one to make."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-get-all-trophies-achievements-re9/"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
       ]
     },
     {
       "achievement": "12",
-      "tip": {"fr": "Ta vie ne remonte plus toute seule, mais tu peux encore sauvegarder autant que tu veux, sans ruban. Un mode plus dur le donne aussi.", "en": "Your health no longer refills by itself, but you can still save as often as you want, with no ribbon. A harder mode counts too."},
+      "tip": {"fr": "Dans ce mode, tu sauvegardes autant que tu veux, sans ruban encreur.", "en": "In this mode you save as often as you like, with no ink ribbon."},
       "sources": [
-        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
       ]
     },
     {
       "achievement": "13",
-      "tip": {"fr": "Avec Grace, chaque sauvegarde coûte un ruban encreur. Garde-les pour les moments difficiles : si tu meurs, tu repars de ta dernière sauvegarde.", "en": "As Grace, each save costs an ink ribbon. Keep them for the hard parts: if you die, you go back to your last save."},
+      "tip": {"fr": "Avec Grace, chaque sauvegarde demande un ruban encreur. Garde-les pour les moments qui comptent.", "en": "With Grace, every save takes an ink ribbon. Keep them for the moments that matter."},
       "sources": [
-        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
       ]
     },
     {
       "achievement": "14",
-      "tip": {"fr": "Garde ce mode pour la fin. Les défis des parties précédentes donnent des points : achète d'abord les munitions infinies et le lance-roquettes.", "en": "Leave this mode for last. Challenges from earlier runs give points: buy infinite ammo and the rocket launcher first."},
+      "tip": {"fr": "À faire en dernier : achète d'abord les munitions infinies et le lance-roquettes avec tes points de défi.", "en": "Do it last: first buy infinite ammo and the rocket launcher with your Challenge Points."},
       "sources": [
-        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-get-all-trophies-achievements-re9/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
       ]
     },
     {
       "achievement": "15",
-      "tip": {"fr": "Dépose n'importe quoi dans un coffre d'une salle sûre, puis reprends-le aussitôt.", "en": "Drop anything into the box of a safe room, then take it straight back."},
+      "tip": {"fr": "N'importe quel objet suffit. Dépose-le, puis reprends-le.", "en": "Any item will do. Drop it off, then take it back."},
       "sources": [
-        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
       ]
     },
     {
       "achievement": "16",
-      "missable": true,
-      "tip": {"fr": "Les rubans n'existent qu'à partir de la difficulté Standard (classique). Prends ce mode pour l'avoir en passant.", "en": "Ribbons only exist from Standard (Classic) difficulty up. Pick that mode to get it along the way."},
+      "tip": {"fr": "Possible seulement en Standard (classique) ou en Démentiel : les autres modes n'ont pas de ruban.", "en": "Only possible on Standard (Classic) or Insanity: the other modes have no ribbon."},
       "sources": [
-        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-get-all-trophies-achievements-re9/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
       ]
     },
     {
       "achievement": "17",
-      "missable": true,
-      "tip": {"fr": "Des crochets traînent dans le premier grand lieu de Grace. Ouvre un tiroir fermé avant d'en partir : on n'y revient pas.", "en": "Lockpicks are lying around in Grace's first big location. Open a locked drawer before you leave it: you can't come back."},
-      "spoiler": {"fr": "Dans le centre de soins, il y en a un dans le bureau du chercheur, et un tiroir fermé dans l'aile est.", "en": "In the care center, there is one in the Researcher's Office, and a locked drawer in the East Wing."},
+      "tip": {"fr": "Garde le premier crochet trouvé pour un tiroir verrouillé.", "en": "Keep the first lockpick you find for a locked drawer."},
+      "spoiler": {"fr": "Il y en a un dans le bureau du chercheur, au centre de soins.", "en": "There is one in the researcher's office, in the Care Center."},
       "sources": [
-        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"},
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-lockpicks-locked-drawers-care-center-re9-resident-evil-requiem/"}
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-get-all-trophies-achievements-re9/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
       ]
     },
     {
       "achievement": "18",
-      "tip": {"fr": "Approche un zombie par-derrière, sans bruit, puis utilise l'injecteur. Le jeu te montre comment faire quand tu trouves le premier.", "en": "Sneak up on a zombie from behind, then use the injector. The game shows you how when you find the first one."},
+      "tip": {"fr": "Approche-toi dans son dos, sans bruit.", "en": "Sneak up from behind."},
+      "spoiler": {"fr": "La salle d'examen contient un injecteur, et un zombie de dos juste à côté.", "en": "The Examination Room holds an injector, with a zombie facing away close by."},
       "sources": [
-        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-get-all-trophies-achievements-re9/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
       ]
     },
     {
       "achievement": "19",
-      "tip": {"fr": "Récupère l'échantillon, place-le dans la machine d'analyse, puis fais passer tous les points au rouge.", "en": "Pick up the sample, put it in the analysis machine, then turn every node red."},
-      "spoiler": {"fr": "C'est dans le laboratoire de sang du centre de soins. L'échantillon est juste à côté de la machine.", "en": "It is in the Blood Lab of the care center. The sample is right next to the machine."},
+      "tip": {"fr": "La machine et le premier échantillon sont dans la même pièce. Il reste à résoudre le petit puzzle.", "en": "The machine and the first sample are in the same room. All that is left is a small puzzle."},
       "sources": [
-        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
-      ]
-    },
-    {
-      "achievement": "20",
-      "tip": {"fr": "Fais d'abord l'analyse qui donne la recette, puis ramasse du sang sur les ennemis à terre et fabrique l'objet.", "en": "Do the analysis that gives the recipe first, then collect blood from downed enemies and craft the item."},
-      "sources": [
-        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
-      ]
-    },
-    {
-      "achievement": "21",
-      "tip": {"fr": "Ramasse le sang de chaque ennemi à terre et fabrique dès que tu peux. Il tombe tout seul en jouant.", "en": "Collect blood from every downed enemy and craft whenever you can. It comes on its own as you play."},
-      "sources": [
-        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
       ]
     },
     {
       "achievement": "22",
-      "tip": {"fr": "Avec Grace, garde au moins une balle de Requiem : un seul tir sur elle suffit.", "en": "As Grace, keep at least one Requiem bullet: a single shot at her is enough."},
+      "tip": {"fr": "Une seule balle suffit.", "en": "A single bullet is enough."},
       "sources": [
-        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
       ]
     },
     {
       "achievement": "23",
-      "tip": {"fr": "Ce sont de petites figurines : tire dessus. Il y en a 25 dans tout le jeu.", "en": "They are small figurines: shoot them. There are 25 in the whole game."},
+      "tip": {"fr": "Il y en a 25 dans le jeu. Tire dessus pour qu'ils comptent.", "en": "There are 25 in the game. Shoot them to make them count."},
       "sources": [
-        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
       ]
     },
     {
       "achievement": "24",
-      "tip": {"fr": "Avec Leon, bloque juste au moment où le coup va te toucher, pas avant.", "en": "As Leon, guard just as the hit is about to land, not before."},
+      "tip": {"fr": "C'est Leon qui sait parer : appuie juste avant que le coup arrive.", "en": "Leon is the one who can parry: press just before the hit lands."},
       "sources": [
-        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
       ]
     },
     {
       "achievement": "25",
-      "tip": {"fr": "Avec Leon, fais tomber un ennemi armé, par exemple d'une hache. Va sur l'arme au sol : si un autre ennemi est proche, le jeu te propose de la lancer.", "en": "As Leon, take down an enemy carrying a weapon, such as an axe. Walk to the dropped weapon: if another enemy is close, the game offers to throw it."},
+      "tip": {"fr": "Joue Leon. Abats un ennemi armé d'une hache ou d'un tuyau, puis suis la commande affichée quand un autre s'approche.", "en": "Play as Leon. Take down an enemy holding an axe or a pipe, then follow the prompt when another one comes close."},
       "sources": [
-        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
       ]
     },
     {
       "achievement": "26",
-      "tip": {"fr": "Avec Leon, affaiblis un zombie jusqu'à ce que l'action de la hache s'affiche. Fais-le trois fois.", "en": "As Leon, weaken a zombie until the hatchet prompt appears. Do it three times."},
+      "tip": {"fr": "Avec Leon, affaiblis l'ennemi d'abord, puis achève-le quand la commande s'affiche.", "en": "With Leon, weaken the enemy first, then finish it when the prompt shows."},
       "sources": [
-        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
       ]
     },
     {
       "achievement": "27",
-      "tip": {"fr": "Avec Leon, dépense tes crédits à une caisse de ravitaillement. N'importe quel objet compte.", "en": "As Leon, spend your credits at a supply box. Any item counts."},
+      "tip": {"fr": "C'est réservé à Leon, avec les points que rapportent les ennemis tués.", "en": "Only Leon can do it, with the points that killed enemies give."},
       "sources": [
-        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
+      ]
+    },
+    {
+      "achievement": "28",
+      "tip": {"fr": "Fais-le avec Leon, sur n'importe quelle arme.", "en": "Do it with Leon, on any weapon."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
       ]
     },
     {
       "achievement": "29",
-      "missable": true,
-      "tip": {"fr": "Pendant la course à moto, vise-le dès qu'il pointe son lance-roquettes sur toi et tire avant lui.", "en": "During the bike chase, aim at him as soon as he points his rocket launcher at you and fire first."},
+      "tip": {"fr": "Tire-lui dessus pendant qu'il te vise.", "en": "Shoot him while he is aiming at you."},
+      "spoiler": {"fr": "Il arrive après les chiens, un lance-roquettes à l'épaule.", "en": "He shows up after the dogs, with a rocket launcher."},
       "sources": [
-        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
       ]
     },
     {
       "achievement": "30",
-      "tip": {"fr": "Il y a neuf objets : trois mélanges d'herbes, quatre sortes de munitions et deux grenades. Coche-les au fur et à mesure.", "en": "There are nine items: three herb mixes, four kinds of ammo and two grenades. Tick them off as you go."},
-      "spoiler": {"fr": "Fabrique un objet, recharge ta sauvegarde pour récupérer les matériaux, puis passe au suivant : le compteur est gardé.", "en": "Craft one item, reload your save to get the materials back, then do the next: the count is kept."},
+      "tip": {"fr": "Il y en a neuf, des herbes mélangées aux munitions.", "en": "There are nine, from mixed herbs to ammo."},
       "sources": [
-        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
       ]
     },
     {
       "achievement": "31",
-      "tip": {"fr": "Attends que trois zombies soient l'un derrière l'autre, dans un couloir par exemple : la balle les traverse.", "en": "Wait until three zombies are lined up, in a corridor for instance: the bullet goes through them."},
+      "tip": {"fr": "Grace et Leon peuvent le réussir tous les deux : garde une balle pour un groupe bien serré.", "en": "Both Grace and Leon can do it: keep one bullet for a tight group."},
       "sources": [
-        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
       ]
     },
     {
       "achievement": "32",
-      "tip": {"fr": "Avec Leon, pare juste quand elle lance sa langue sur toi. Une créature isolée, c'est plus simple.", "en": "As Leon, parry just as it shoots its tongue at you. It is easier with one that is on its own."},
+      "tip": {"fr": "Avec Leon, pare sa langue juste avant qu'elle te touche.", "en": "With Leon, parry its tongue just before it hits you."},
+      "spoiler": {"fr": "Ces ennemis n'apparaissent que dans la dernière zone du jeu.", "en": "These enemies only appear in the last area of the game."},
       "sources": [
-        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
       ]
     },
     {
-      "achievement": "33",
-      "missable": true,
-      "tip": {"fr": "Il est grand et solide : garde une ou deux balles de Requiem pour lui. Règle ça avant de quitter le centre de soins.", "en": "He is big and tough: keep one or two Requiem bullets for him. Deal with him before you leave the care center."},
+      "achievement": "37",
+      "tip": {"fr": "Vient tout seul, vers la fin de ta première partie.", "en": "Comes on its own, near the end of your first playthrough."},
       "sources": [
-        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
-      ]
-    },
-    {
-      "achievement": "34",
-      "tip": {"fr": "Elles ne sont pas au même endroit : occupe-toi d'elles une par une, de loin ou avec Requiem.", "en": "They are not in the same place: deal with them one at a time, from a distance or with Requiem."},
-      "sources": [
-        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
-      ]
-    },
-    {
-      "achievement": "35",
-      "tip": {"fr": "Il est trop solide pour être tué d'un coup. Trois injecteurs dans le dos en viennent à bout, ou un mélange d'injecteurs et de balles.", "en": "It is too tough to go down in one hit. Three injectors in the back will do it, or a mix of injectors and bullets."},
-      "sources": [
-        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
-        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-battre-chunk-grace-resident-evil-requiem-782698/"}
-      ]
-    },
-    {
-      "achievement": "36",
-      "missable": true,
-      "tip": {"fr": "Lance une bouteille vide pour attirer un zombie agressif vers un autre, puis reste caché.", "en": "Throw an empty bottle to draw an aggressive zombie towards another one, then stay hidden."},
-      "sources": [
-        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
       ]
     },
     {
       "achievement": "38",
-      "tip": {"fr": "Dans la partie souterraine envahie par les plantes, fouille chaque recoin et tue tout ce qui t'attaque avant d'avancer. Il y en a huit.", "en": "In the underground section full of plants, search every corner and kill whatever attacks you before moving on. There are eight."},
+      "tip": {"fr": "Il faut toutes les tuer : fouille bien la zone avant d'avancer.", "en": "You must kill them all: search the area well before moving on."},
       "sources": [
-        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
+      ]
+    },
+    {
+      "achievement": "39",
+      "tip": {"fr": "Il y en a cinq.", "en": "There are five."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
       ]
     },
     {
       "achievement": "40",
-      "missable": true,
-      "tip": {"fr": "Il n'y en a que trois, tous avec Leon, à l'est de Raccoon City.", "en": "There are only three, all as Leon, in the east of Raccoon City."},
+      "tip": {"fr": "Il y en a trois, tous dans la même partie de la ville.", "en": "There are three, all in the same part of the city."},
       "sources": [
-        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
+      ]
+    },
+    {
+      "achievement": "41",
+      "tip": {"fr": "Il y en a 75. Note ceux qui te manquent au fur et à mesure.", "en": "There are 75. Keep track of the ones you miss as you go."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
       ]
     },
     {
       "achievement": "42",
-      "tip": {"fr": "Il y en a 25, répartis dans tout le jeu. Suis une liste dès ta première partie : c'est long à rattraper.", "en": "There are 25, spread over the whole game. Follow a list from your first run: it is long to catch up on."},
+      "tip": {"fr": "Il y en a 25 dans le jeu. Tire dessus pour qu'ils comptent.", "en": "There are 25 in the game. Shoot them to make them count."},
       "sources": [
         {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"},
-        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-mr-racccon-guide-you-little-rascal/"}
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
       ]
     },
     {
       "achievement": "43",
-      "tip": {"fr": "Garde-le pour une deuxième partie : tu connais le chemin, passe les scènes et sers-toi des armes achetées avec tes points de défi.", "en": "Save it for a second run: you know the way, skip the cutscenes and use the weapons bought with your challenge points."},
+      "tip": {"fr": "Joue en Facile, passe les scènes et attends de bien connaître le jeu.", "en": "Play on Casual, skip the cutscenes and wait until you know the game well."},
       "sources": [
-        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-get-all-trophies-achievements-re9/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
       ]
     },
     {
       "achievement": "44",
-      "tip": {"fr": "Le total est gardé d'une partie à l'autre. Il vient presque tout seul si tu fais plusieurs parties.", "en": "The total carries over between runs. It almost comes by itself if you play several times."},
+      "tip": {"fr": "Le total s'ajoute d'une partie à l'autre : il viendra avec les autres succès.", "en": "The total adds up from one playthrough to the next: it will come with the other achievements."},
       "sources": [
-        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
       ]
     },
     {
       "achievement": "45",
-      "tip": {"fr": "Le total est gardé d'une partie à l'autre. Il vient presque tout seul si tu fais plusieurs parties.", "en": "The total carries over between runs. It almost comes by itself if you play several times."},
+      "tip": {"fr": "Le total s'ajoute d'une partie à l'autre : il viendra avec les autres succès.", "en": "The total adds up from one playthrough to the next: it will come with the other achievements."},
       "sources": [
-        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
       ]
     },
     {
       "achievement": "46",
-      "tip": {"fr": "Il y en a 44 à acheter dans le menu des bonus, pour 4 400 points en tout. Ouvre ensuite chacun : l'achat ne suffit pas.", "en": "There are 44 to buy in the bonus menu, for 4,400 points in all. Then open each one: buying is not enough."},
-      "spoiler": {"fr": "Achète d'abord les armes et munitions infinies, elles aident pour les parties suivantes.", "en": "Buy the infinite weapons and ammo first, they help for the next runs."},
+      "tip": {"fr": "Il y en a 44, pour 4 400 points de défi. Achète-les en dernier, puis ouvre-les un par un.", "en": "There are 44, for 4,400 Challenge Points. Buy them last, then open them one by one."},
       "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"},
         {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-get-all-trophies-achievements-re9/"}
       ]
     },
     {
       "achievement": "47",
-      "tip": {"fr": "Il y en a 56 à acheter dans le menu des bonus, pour 5 600 points en tout. Ouvre ensuite chacun : l'achat ne suffit pas.", "en": "There are 56 to buy in the bonus menu, for 5,600 points in all. Then open each one: buying is not enough."},
+      "tip": {"fr": "Il y en a 56, pour 5 600 points de défi. Achète-les en dernier, puis ouvre-les un par un.", "en": "There are 56, for 5,600 Challenge Points. Buy them last, then open them one by one."},
       "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"},
         {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-get-all-trophies-achievements-re9/"}
       ]
     },
     {
       "achievement": "48",
-      "tip": {"fr": "Joue en Facile : la vie remonte un peu toute seule avec le temps. N'utilise ni herbe ni remède, même une seule fois.", "en": "Play on Casual: health slowly comes back on its own. Don't use a single herb or injector."},
+      "tip": {"fr": "Joue en Facile : la santé y remonte un peu toute seule.", "en": "Play on Casual: health slowly comes back on its own."},
       "sources": [
-        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-get-all-trophies-achievements-re9/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"}
       ]
     },
     {
       "achievement": "49",
-      "tip": {"fr": "Le plus simple est de le faire en Facile. Si tu ne ramasses pas le collecteur, tu ne risques pas de l'utiliser.", "en": "Casual is the easiest way. If you never pick up the collector, you can't use it by mistake."},
+      "tip": {"fr": "Joue en Facile. Tu peux le faire dans la même partie que celle sans soins.", "en": "Play on Casual. You can do it in the same playthrough as the one without healing."},
       "sources": [
-        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-get-all-trophies-achievements-re9/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resident-evil-requiem"},
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-get-infected-blood-resident-evil-requiem-re9/"}
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-requiem-roadmap-our-achievement-trophy-and-challenge-guide/"}
       ]
     }
   ]

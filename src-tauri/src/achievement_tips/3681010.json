@@ -1,0 +1,161 @@
+{
+  "appid": 3681010,
+  "game": "Nioh 3",
+  "checked": "2026-12-27",
+  "hidden": {
+    "ACH_004": {"fr": "Voyage dans le temps", "en": "Wanderer in Time"},
+    "ACH_005": {"fr": "Miroir guide", "en": "Guiding Mirror"},
+    "ACH_006": {"fr": "Le départ du tigre", "en": "The Old Tiger Departs"},
+    "ACH_007": {"fr": "Détermination sans faille", "en": "Unbreakable Cause"},
+    "ACH_008": {"fr": "L'éveil de la reine", "en": "The Queen's Eyes Open"},
+    "ACH_009": {"fr": "Un acte nécessaire", "en": "What Must Be Done"},
+    "ACH_010": {"fr": "Illusions détruites", "en": "Delusion Destroyed"},
+    "ACH_011": {"fr": "En tant que Shogun", "en": "As Shogun"},
+    "ACH_032": {"fr": "Curiste habitué", "en": "Spa Lover"},
+    "ACH_041": {"fr": "L'orgueil de Kunimatsu", "en": "Kunimatsu's Pride"},
+    "ACH_042": {"fr": "La convoitise de Kunimatsu", "en": "Kunimatsu's Envy"},
+    "ACH_043": {"fr": "L'obsession de Kunimatsu", "en": "Kunimatsu's Obsession"},
+    "ACH_044": {"fr": "Senji Toyo", "en": "Senji Toyo"},
+    "ACH_045": {"fr": "Raffut au sanctuaire", "en": "Ruckus in the Sanctuary"},
+    "ACH_046": {"fr": "Dieux du ciel", "en": "Pain, Pain, Go Away"},
+    "ACH_047": {"fr": "Souvenirs oubliés", "en": "Distant Memories"},
+    "ACH_048": {"fr": "Tableau fidèle", "en": "Like-Minded Friends"},
+    "ACH_049": {"fr": "L'art du fumier", "en": "Dung Ball Roller"},
+    "ACH_050": {"fr": "Maîtrise absolue", "en": "Nothing Left to Learn"},
+    "ACH_051": {"fr": "Le Maître borgne", "en": "The One-Eyed Master"},
+    "ACH_052": {"fr": "L'art de la trahison", "en": "Devoted to Treason"},
+    "ACH_053": {"fr": "Des regrets persistants", "en": "Regrets Unsettled"},
+    "ACH_054": {"fr": "Virtuose du style Yagyu Shinkage", "en": "Yagyu Shinkage Style Virtuoso"},
+    "ACH_062": {"fr": "Sans sourciller", "en": "Taken in Stride"},
+    "ACH_063": {"fr": "L'illumination de Keian", "en": "Keian's Enlightenment"},
+    "ACH_064": {"fr": "La lueur de l'espoir", "en": "Light of Hope"},
+    "ACH_065": {"fr": "Le samouraï aux yeux bleus", "en": "Blue-Eyed Samurai"},
+    "ACH_066": {"fr": "Désespoir et détermination", "en": "Despair and Determination"},
+    "ACH_067": {"fr": "L'emprise d'un mal ancien", "en": "An Ancient Evil Dwells"},
+    "ACH_068": {"fr": "La fin d'une ambition", "en": "The End of Ambition"},
+    "ACH_074": {"fr": "Le devoir d'une sœur", "en": "A Sister’s Duty"},
+    "ACH_075": {"fr": "Adepte des sources chaudes", "en": "Hot Spring Enthusiast"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_001",
+      "tip": {"fr": "Rien de ratable : tu peux toujours revenir finir plus tard.", "en": "Nothing you can miss: you can always come back and finish later."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-nioh-3-trophy-and-achievement-full-list-with-unlock-conditions/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/nioh-3-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_011",
+      "tip": {"fr": "Vient avec la fin de l'histoire.", "en": "Comes with the end of the story."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-nioh-3-trophy-and-achievement-full-list-with-unlock-conditions/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/nioh-3-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_018",
+      "tip": {"fr": "Rien de ratable : tu peux toujours revenir finir plus tard.", "en": "Nothing you can miss: you can always come back and finish later."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-nioh-3-trophy-and-achievement-full-list-with-unlock-conditions/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/nioh-3-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_019",
+      "tip": {"fr": "Ramasse les objets et fais les quêtes d'une même zone. Au niveau 4, la carte montre tout ce qui y reste.", "en": "Gather items and do the quests of a single area. At level 4, the map shows everything left there."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-nioh-3-trophy-and-achievement-full-list-with-unlock-conditions/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/nioh-3-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_022",
+      "tip": {"fr": "Il faut porter assez de pièces d'un même ensemble pour allumer tous ses bonus. Le nombre change d'un ensemble à l'autre.", "en": "Wear enough pieces of the same set to light up all its bonuses. The number changes from one set to another."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-nioh-3-trophy-and-achievement-full-list-with-unlock-conditions/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/nioh-3-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_023",
+      "tip": {"fr": "Tout se passe chez la forgeronne : essaie forge, association d'âme et remodelage à la suite.", "en": "It all happens at the blacksmith: try forging, Soul Matching and Remodeling one after the other."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-nioh-3-trophy-and-achievement-full-list-with-unlock-conditions/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/nioh-3-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_024",
+      "tip": {"fr": "Tout se passe chez la forgeronne : essaie forge, association d'âme et remodelage à la suite.", "en": "It all happens at the blacksmith: try forging, Soul Matching and Remodeling one after the other."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-nioh-3-trophy-and-achievement-full-list-with-unlock-conditions/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/nioh-3-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_025",
+      "tip": {"fr": "Tout se passe chez la forgeronne : essaie forge, association d'âme et remodelage à la suite.", "en": "It all happens at the blacksmith: try forging, Soul Matching and Remodeling one after the other."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-nioh-3-trophy-and-achievement-full-list-with-unlock-conditions/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/nioh-3-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_029",
+      "tip": {"fr": "Pas besoin de jouer en ligne : les acolytes et les alliés du jeu comptent aussi.", "en": "No need to play online: Acolytes and in-game allies count too."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-nioh-3-trophy-and-achievement-full-list-with-unlock-conditions/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/nioh-3-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_032",
+      "tip": {"fr": "Rien de ratable : tu peux toujours revenir finir plus tard.", "en": "Nothing you can miss: you can always come back and finish later."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-nioh-3-trophy-and-achievement-full-list-with-unlock-conditions/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/nioh-3-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_037",
+      "tip": {"fr": "Rien de ratable : tu peux toujours revenir finir plus tard.", "en": "Nothing you can miss: you can always come back and finish later."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-nioh-3-trophy-and-achievement-full-list-with-unlock-conditions/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/nioh-3-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_045",
+      "tip": {"fr": "Chasse-les tous avant d'affronter le boss. Si tu en oublies un, la mission se rejoue.", "en": "Drive them all out before facing the boss. If you forget one, you can replay the mission."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-nioh-3-trophy-and-achievement-full-list-with-unlock-conditions/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/nioh-3-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_046",
+      "tip": {"fr": "Tu en as laissé passer une ? Recommence la mission, rien n'est perdu.", "en": "You let one through? Replay the mission, nothing is lost."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-nioh-3-trophy-and-achievement-full-list-with-unlock-conditions/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/nioh-3-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_047",
+      "tip": {"fr": "Utilise la source chaude dans chacune des deux missions. Si tu l'oublies, elles se rejouent.", "en": "Use the hot spring in each of the two missions. If you forget, you can replay them."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-nioh-3-trophy-and-achievement-full-list-with-unlock-conditions/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/nioh-3-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_049",
+      "tip": {"fr": "Termine d'abord sa quête, puis apporte-lui 30 boules de fumier en tout.", "en": "Finish his quest first, then bring him 30 Dung Balls in all."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-unlock-the-dung-ball-roller-trophy-in-nioh-3/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/nioh-3-trophy-guide"}
+      ]
+    }
+  ]
+}

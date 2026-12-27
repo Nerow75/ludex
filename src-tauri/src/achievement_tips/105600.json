@@ -1,0 +1,34 @@
+{
+  "appid": 105600,
+  "game": "Terraria",
+  "checked": "2026-12-27",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "PLAY_ON_A_SPECIAL_SEED",
+      "tip": {"fr": "À la création du monde, tape une graine secrète dans la case prévue, par exemple « not the bees ».", "en": "When creating a world, type a secret seed in its box, for example \"not the bees\"."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/terraria-100-new-achievement-guide-1-4-4-labour-of-love.html"},
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-how-to-get-a-rare-realm-achievement/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-get-a-rare-realm-achievement-in-terraria/"}
+      ]
+    },
+    {
+      "achievement": "ALL_TOWN_SLIMES",
+      "tip": {"fr": "Il y en a huit, et chacun a sa propre façon de venir. Prends un analyseur de formes de vie, il aide à les trouver.", "en": "There are eight, and each one has its own way to join you. Carry a Lifeform Analyzer, it helps to find them."},
+      "spoiler": {"fr": "Bats le roi slime pour l'un, pêche pendant une lune de sang pour un autre, lance un casque en cuivre sur un slime pour un troisième. Un autre peut venir pendant une fête, et un autre flotte dans le ciel, accroché à un ballon.", "en": "Beat King Slime for one, fish during a Blood Moon for another, throw a copper helmet at a slime for a third. One may come during a party, and one floats in the sky, tied to a balloon."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/terraria-100-new-achievement-guide-1-4-4-labour-of-love.html"},
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-how-to-get-the-great-slime-mitosis-achievement/"}
+      ]
+    },
+    {
+      "achievement": "PURIFY_ENTIRE_WORLD",
+      "tip": {"fr": "Fais-le dans un monde tout neuf, bien plus vite nettoyé. Le Clentaminator et sa solution verte font le travail, et la Dryade te dit où tu en es.", "en": "Do it in a brand new world, much faster to clean. The Clentaminator with Green Solution does the work, and the Dryad tells you how far you are."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/terraria-100-new-achievement-guide-1-4-4-labour-of-love.html"},
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-how-to-get-the-and-good-riddance-achievement/"}
+      ]
+    }
+  ]
+}

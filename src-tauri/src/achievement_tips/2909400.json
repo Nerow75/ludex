@@ -1,0 +1,155 @@
+{
+  "appid": 2909400,
+  "game": "Final Fantasy VII Rebirth",
+  "checked": "2026-12-27",
+  "hidden": {
+    "ACH_01": {"fr": "Un héros déchu", "en": "Never Meet Your Heroes"},
+    "ACH_02": {"fr": "Le début d'une nouvelle aventure", "en": "Swampy Situation"},
+    "ACH_03": {"fr": "À la poursuite des manteaux noirs", "en": "Make Mine Black"},
+    "ACH_04": {"fr": "Le prix présidentiel", "en": "The President's Commendation"},
+    "ACH_05": {"fr": "Le retour de Jénova", "en": "Cryptic Cameo"},
+    "ACH_06": {"fr": "De courtes vacances", "en": "Fun in the Sun"},
+    "ACH_07": {"fr": "Le lourd tribut de la mako", "en": "The Price of Progress"},
+    "ACH_08": {"fr": "La fuite du paradis doré", "en": "Worth the Weight?"},
+    "ACH_09": {"fr": "Le cri de la planète", "en": "Crying Out"},
+    "ACH_10": {"fr": "La vallée aux étoiles filantes", "en": "Stars Fell from My Eyes"},
+    "ACH_11": {"fr": "Maudite dégénérescence", "en": "You're Not Murasaki"},
+    "ACH_12": {"fr": "Un rendez-vous inoubliable", "en": "Hearts Out, Dukes Up"},
+    "ACH_13": {"fr": "Marionnette du destin", "en": "I'm Here for You"},
+    "ACH_14": {"fr": "Réunion", "en": "Confluence of Worlds"},
+    "ACH_34": {"fr": "Associé de Beck & Associés", "en": "Founder's Bonus"},
+    "ACH_35": {"fr": "Général de Fort Condor", "en": "Fort Condor Commander"},
+    "ACH_36": {"fr": "Dégommeur de pampas", "en": "Cactuar Crusher"},
+    "ACH_37": {"fr": "Membre honoraire des TURKs", "en": "Honorary Turk"},
+    "ACH_38": {"fr": "Maître des gambits", "en": "The Gambit Paid Off"},
+    "ACH_39": {"fr": "Observateur de manteaux noirs", "en": "Professional Handler"},
+    "ACH_40": {"fr": "Bretteur légendaire", "en": "Bladesman of Legend"},
+    "ACH_43": {"fr": "Grand rassembleur de la 7e", "en": "7th, Assemble!"},
+    "ACH_44": {"fr": "Star de la parade", "en": "Stealing the Show"},
+    "ACH_45": {"fr": "Génie du Queen's Blood", "en": "Card Royalty"},
+    "ACH_46": {"fr": "Standing ovation", "en": "Critically Acclaimed"},
+    "ACH_47": {"fr": "Gîte balnéaire 1 étoile", "en": "1-Star Startup"},
+    "ACH_48": {"fr": "Gîte balnéaire 3 étoiles", "en": "3-Star Hotel"},
+    "ACH_49": {"fr": "Gîte balnéaire 5 étoiles", "en": "5-Star Hotel"},
+    "ACH_50": {"fr": "Gîte balnéaire 7 étoiles", "en": "7-Star Hotel"},
+    "ACH_51": {"fr": "Héros polygonal", "en": "Polygonal Prizefighter"},
+    "ACH_53": {"fr": "Champion de l'arène", "en": "Are You Not Entertained?"},
+    "ACH_54": {"fr": "Jockey de légende", "en": "Hall of Famer"},
+    "ACH_55": {"fr": "Mercenaire ultime", "en": "My Job Here Is Done"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_34",
+      "tip": {"fr": "Quatre activités marquées sur la carte de la région y mènent. Il faut les finir toutes les quatre.", "en": "Four activities marked on the region's map lead to it. You have to finish all four."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15646-final-fantasy-vii-rebirth-protorelic-guide-get-all-the-phenomenon-intel-and-earn-the-gilgamesh-summon-materia"}
+      ]
+    },
+    {
+      "achievement": "ACH_35",
+      "tip": {"fr": "Quatre activités marquées sur la carte de la région y mènent. Il faut les finir toutes les quatre.", "en": "Four activities marked on the region's map lead to it. You have to finish all four."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15646-final-fantasy-vii-rebirth-protorelic-guide-get-all-the-phenomenon-intel-and-earn-the-gilgamesh-summon-materia"}
+      ]
+    },
+    {
+      "achievement": "ACH_36",
+      "tip": {"fr": "Quatre activités marquées sur la carte de la région y mènent. Il faut les finir toutes les quatre.", "en": "Four activities marked on the region's map lead to it. You have to finish all four."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15646-final-fantasy-vii-rebirth-protorelic-guide-get-all-the-phenomenon-intel-and-earn-the-gilgamesh-summon-materia"}
+      ]
+    },
+    {
+      "achievement": "ACH_37",
+      "tip": {"fr": "Quatre activités marquées sur la carte de la région y mènent. Il faut les finir toutes les quatre.", "en": "Four activities marked on the region's map lead to it. You have to finish all four."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15646-final-fantasy-vii-rebirth-protorelic-guide-get-all-the-phenomenon-intel-and-earn-the-gilgamesh-summon-materia"}
+      ]
+    },
+    {
+      "achievement": "ACH_38",
+      "tip": {"fr": "Quatre activités marquées sur la carte de la région y mènent. Il faut les finir toutes les quatre.", "en": "Four activities marked on the region's map lead to it. You have to finish all four."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15646-final-fantasy-vii-rebirth-protorelic-guide-get-all-the-phenomenon-intel-and-earn-the-gilgamesh-summon-materia"}
+      ]
+    },
+    {
+      "achievement": "ACH_39",
+      "tip": {"fr": "Quatre activités marquées sur la carte de la région y mènent. Il faut les finir toutes les quatre.", "en": "Four activities marked on the region's map lead to it. You have to finish all four."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15646-final-fantasy-vii-rebirth-protorelic-guide-get-all-the-phenomenon-intel-and-earn-the-gilgamesh-summon-materia"}
+      ]
+    },
+    {
+      "achievement": "ACH_40",
+      "tip": {"fr": "Il faut d'abord les protoreliques des six régions. Une dernière série de quatre épreuves s'ouvre ensuite.", "en": "You first need the protorelics of all six regions. A last set of four trials then opens."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15646-final-fantasy-vii-rebirth-protorelic-guide-get-all-the-phenomenon-intel-and-earn-the-gilgamesh-summon-materia"}
+      ]
+    },
+    {
+      "achievement": "ACH_43",
+      "tip": {"fr": "Il y a dix groupes à trouver. L'histoire te laisse passer avec moins : cherche-les tous avant de lancer la parade.", "en": "There are ten groups to find. The story lets you go on with fewer: look for all of them before you start the parade."},
+      "spoiler": {"fr": "Fouille aussi le bar, les boutiques, les étages de la caserne et le sous-sol de la garnison.", "en": "Search the bar, the shops, the upper floors of the barracks and the garrison basement too."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-how-to-recruit-all-midgar-7th-infantry-units-for-the-junon-parade"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15545-final-fantasy-vii-rebirth-parade-formation-guide-best-formation-to-win-the-junon-award-commendation"}
+      ]
+    },
+    {
+      "achievement": "ACH_44",
+      "tip": {"fr": "Recrute d'abord les dix groupes : cela ouvre les formations les plus difficiles, celles qui rapportent le plus.", "en": "Recruit all ten groups first: that opens the hardest formations, the ones that score the most."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-how-to-win-the-prize-for-outstanding-performance-in-the-junon-parade"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15545-final-fantasy-vii-rebirth-parade-formation-guide-best-formation-to-win-the-junon-award-commendation"}
+      ]
+    },
+    {
+      "achievement": "ACH_47",
+      "tip": {"fr": "Il y a 88 objets en tout. Presque tous récompensent un défi ou un mini-jeu bien réussi.", "en": "There are 88 items in all. Nearly every one rewards a challenge or a mini-game done well."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-all-treasure-trove-requirements-at-johnnys-seaside-inn"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15579-final-fantasy-vii-rebirth-all-treasure-trove-items-at-johnnys-seaside-inn"}
+      ]
+    },
+    {
+      "achievement": "ACH_48",
+      "tip": {"fr": "Il y a 88 objets en tout. Presque tous récompensent un défi ou un mini-jeu bien réussi.", "en": "There are 88 items in all. Nearly every one rewards a challenge or a mini-game done well."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-all-treasure-trove-requirements-at-johnnys-seaside-inn"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15579-final-fantasy-vii-rebirth-all-treasure-trove-items-at-johnnys-seaside-inn"}
+      ]
+    },
+    {
+      "achievement": "ACH_49",
+      "tip": {"fr": "Il y a 88 objets en tout. Presque tous récompensent un défi ou un mini-jeu bien réussi.", "en": "There are 88 items in all. Nearly every one rewards a challenge or a mini-game done well."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-all-treasure-trove-requirements-at-johnnys-seaside-inn"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15579-final-fantasy-vii-rebirth-all-treasure-trove-items-at-johnnys-seaside-inn"}
+      ]
+    },
+    {
+      "achievement": "ACH_50",
+      "tip": {"fr": "Il y a 88 objets en tout. Presque tous récompensent un défi ou un mini-jeu bien réussi.", "en": "There are 88 items in all. Nearly every one rewards a challenge or a mini-game done well."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-all-treasure-trove-requirements-at-johnnys-seaside-inn"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15579-final-fantasy-vii-rebirth-all-treasure-trove-items-at-johnnys-seaside-inn"}
+      ]
+    },
+    {
+      "achievement": "ACH_57",
+      "tip": {"fr": "Prends Tifa, la meilleure pour faire monter ce bonus, contre un ennemi solide du simulateur de Chadley.", "en": "Use Tifa, the best at raising this bonus, against a sturdy enemy in Chadley's simulator."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15546-final-fantasy-vii-rebirth-300-stagger-guide-how-to-unlock-the-staggering-success-trophy"}
+      ]
+    }
+  ]
+}

@@ -10,9 +10,11 @@ use tauri::{AppHandle, Manager};
 use tauri_plugin_opener::OpenerExt;
 
 const FILES: &[(u32, &str)] = &[
+    (105_600, include_str!("achievement_tips/105600.json")),
     (292_030, include_str!("achievement_tips/292030.json")),
     (367_520, include_str!("achievement_tips/367520.json")),
     (413_150, include_str!("achievement_tips/413150.json")),
+    (637_650, include_str!("achievement_tips/637650.json")),
     (740_130, include_str!("achievement_tips/740130.json")),
     (883_710, include_str!("achievement_tips/883710.json")),
     (892_970, include_str!("achievement_tips/892970.json")),
@@ -25,6 +27,7 @@ const FILES: &[(u32, &str)] = &[
     (1_182_900, include_str!("achievement_tips/1182900.json")),
     (1_196_590, include_str!("achievement_tips/1196590.json")),
     (1_245_620, include_str!("achievement_tips/1245620.json")),
+    (1_290_000, include_str!("achievement_tips/1290000.json")),
     (1_332_010, include_str!("achievement_tips/1332010.json")),
     (1_382_330, include_str!("achievement_tips/1382330.json")),
     (1_462_040, include_str!("achievement_tips/1462040.json")),
@@ -42,12 +45,22 @@ const FILES: &[(u32, &str)] = &[
     (1_903_340, include_str!("achievement_tips/1903340.json")),
     (1_954_200, include_str!("achievement_tips/1954200.json")),
     (2_001_120, include_str!("achievement_tips/2001120.json")),
+    (2_001_760, include_str!("achievement_tips/2001760.json")),
     (2_322_010, include_str!("achievement_tips/2322010.json")),
     (2_420_110, include_str!("achievement_tips/2420110.json")),
     (2_515_020, include_str!("achievement_tips/2515020.json")),
+    (2_584_270, include_str!("achievement_tips/2584270.json")),
     (2_651_280, include_str!("achievement_tips/2651280.json")),
+    (2_713_000, include_str!("achievement_tips/2713000.json")),
+    (2_806_050, include_str!("achievement_tips/2806050.json")),
+    (2_807_960, include_str!("achievement_tips/2807960.json")),
+    (2_828_710, include_str!("achievement_tips/2828710.json")),
+    (2_909_400, include_str!("achievement_tips/2909400.json")),
     (2_947_440, include_str!("achievement_tips/2947440.json")),
+    (3_527_290, include_str!("achievement_tips/3527290.json")),
+    (3_681_010, include_str!("achievement_tips/3681010.json")),
     (3_764_200, include_str!("achievement_tips/3764200.json")),
+    (4_115_450, include_str!("achievement_tips/4115450.json")),
 ];
 const MAX_REVEALED: usize = 1000;
 
