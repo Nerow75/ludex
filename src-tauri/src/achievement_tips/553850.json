@@ -1,0 +1,71 @@
+{
+  "appid": 553850,
+  "game": "Helldivers 2",
+  "checked": "2026-12-28",
+  "hidden": {
+    "4": {"fr": "Extractamundo !", "en": "Extractamundo!"},
+    "34": {"fr": "Fini de rôder", "en": "Stalking is illegal"},
+    "35": {"fr": "Mission accomplie !", "en": "Job's done!"}
+  },
+  "tips": [
+    {
+      "achievement": "5",
+      "tip": {"fr": "Faites-le à deux : l'un attire le chargeur, l'autre appelle le ravitaillement tout près de lui.", "en": "Do it with a partner: one baits the Charger while the other calls the resupply right next to it."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/helldivers-2-trophaeen-leitfaden/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/beat-chargers-helldivers-2/"}
+      ]
+    },
+    {
+      "achievement": "6",
+      "tip": {"fr": "Les échantillons rares n'apparaissent qu'à partir de la difficulté 4. Cherche une petite carte, ou active la tour radar : elle marque les endroits à fouiller.", "en": "Rare samples only appear from difficulty 4 up. Look for a small map, or activate the radar tower: it marks the places to search."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-get-samples-in-helldivers-2/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/helldivers-2-guide-how-to-get-samples-and-best-ship-modules"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/farm-samples-helldivers-2/"}
+      ]
+    },
+    {
+      "achievement": "13",
+      "tip": {"fr": "Garde un stratagème qui frappe une large zone, comme une frappe orbitale, pour un groupe d'ennemis bien serré.", "en": "Save a stratagem that hits a wide area, such as an orbital strike, for a tightly packed group of enemies."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/helldivers-2-trophaeen-leitfaden/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/helldivers-2-guide-15-tips-and-tricks-you-need-to-know/amp"}
+      ]
+    },
+    {
+      "achievement": "15",
+      "tip": {"fr": "Les modules se paient en échantillons ramassés en mission. Fouille les lieux à l'écart de l'objectif à chaque sortie.", "en": "Modules are paid for with samples picked up during missions. Search the places away from the objective on every drop."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-get-samples-in-helldivers-2/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/helldivers-2-guide-how-to-get-samples-and-best-ship-modules"}
+      ]
+    },
+    {
+      "achievement": "17",
+      "tip": {"fr": "Son dos et ses pattes sont blindés, pas son ventre : vise le dessous. À plusieurs, une partie de l'équipe s'occupe des petits insectes.", "en": "Its back and legs are armored, its belly is not: aim underneath. In a group, let part of the team handle the small bugs."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/helldivers-2-saeuretitan-besiegen/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/where-to-find-and-defeat-bile-titans-helldivers-2/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/beat-bile-titan-helldivers-2/"}
+      ]
+    },
+    {
+      "achievement": "35",
+      "tip": {"fr": "L'évacuation n'est pas obligatoire : termine l'objectif principal, puis ne monte pas dans la navette.", "en": "Extraction is optional: finish the main objective, then don't board the shuttle."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/helldivers-2-trophaeen-leitfaden/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/helldivers-2-guide-15-tips-and-tricks-you-need-to-know/amp"}
+      ]
+    },
+    {
+      "achievement": "36",
+      "tip": {"fr": "Pas besoin de viser haut : les échantillons communs se trouvent dès les difficultés les plus basses.", "en": "No need to aim high: common samples are found on the lowest difficulties already."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/helldivers-2-trophaeen-leitfaden/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-get-samples-in-helldivers-2/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/helldivers-2-guide-how-to-get-samples-and-best-ship-modules"}
+      ]
+    }
+  ]
+}
