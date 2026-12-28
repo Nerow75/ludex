@@ -1,0 +1,59 @@
+{
+  "appid": 1401590,
+  "game": "Disney Dreamlight Valley",
+  "checked": "2026-12-28",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "STEAM_ACH_MAKE_FRIENDS",
+      "tip": {"fr": "Chaque jour, discute avec tes voisins et offre-leur leurs trois cadeaux préférés du moment. Garde des fleurs en réserve, elles plaisent souvent.", "en": "Every day, chat with your villagers and give them their three favorite gifts of the day. Keep some flowers in stock, they often fit."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/level-up-companions-dreamlight-valley/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/361070/article/disney-dreamlight-valley-how-to-quickly-level-up-friendship-character-leveling-guide/"}
+      ]
+    },
+    {
+      "achievement": "STEAM_ACH_GET_COINS",
+      "tip": {"fr": "Cultive des citrouilles : arrose-les deux fois et récolte-les avec un compagnon jardinier, qui augmente la récolte.", "en": "Grow pumpkins: water them twice and harvest them with a gardening companion, who increases the yield."},
+      "spoiler": {"fr": "Les graines s'achètent au stand de Dingo dans l'un des derniers biomes, Forgotten Lands en anglais.", "en": "Seeds are sold at Goofy's Stall in the Forgotten Lands, one of the last biomes."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/362630/article/disney-dreamlight-valley-how-to-earn-millions-of-star-coins-easily-pumpkin-farming-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/best-way-to-make-money-disney-dreamlight-valley/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/farm-pumpkins-dreamlight-valley/"}
+      ]
+    },
+    {
+      "achievement": "STEAM_ACH_REMOVE_NIGHTTHORN",
+      "tip": {"fr": "De nouvelles épines poussent chaque jour, en petit nombre. Passe les enlever à chaque connexion.", "en": "New thorns grow every day, in small numbers. Clear them each time you log in."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/disney-dreamlight-valley-trophaeen-leitfaden/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/dream-shards-disney-dreamlight-valley/"}
+      ]
+    },
+    {
+      "achievement": "STEAM_ACH_DISCUSSIONS",
+      "tip": {"fr": "Une seule discussion par jour et par personnage : plus ta vallée a d'habitants, plus le compteur avance vite.", "en": "Only one discussion per day per character: the more villagers you have, the faster the counter grows."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/disney-dreamlight-valley-trophaeen-leitfaden/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/level-up-companions-dreamlight-valley/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/disney-dreamlight-valley-how-to-activate-the-best-friend-glow/"}
+      ]
+    },
+    {
+      "achievement": "STEAM_ACH_UNLOCK_AREA",
+      "tip": {"fr": "Les biomes s'ouvrent avec du Dreamlight. Consulte souvent la liste des missions Dreamlight : beaucoup se font en jouant normalement.", "en": "Biomes are opened with Dreamlight. Check the list of Dreamlight Duties often: many get done just by playing."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/disney-dreamlight-valley-trophaeen-leitfaden/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/collect-dreamlight-disney-dreamlight-valley/"}
+      ]
+    },
+    {
+      "achievement": "STEAM_ACH_UNLOCK_STALLS",
+      "tip": {"fr": "Il y a un stand dans presque chaque biome : ouvre d'abord tous les biomes.", "en": "There is a stall in almost every biome: unlock all the biomes first."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/goofy-stall-location-dreamlight-valley/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/362636/article/disney-dreamlight-valley-where-to-buy-all-seed-types-gardening-guide/"}
+      ]
+    }
+  ]
+}
