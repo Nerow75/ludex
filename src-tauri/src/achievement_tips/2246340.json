@@ -19,6 +19,22 @@
   },
   "tips": [
     {
+      "achievement": "MEDAL_017",
+      "tip": {"fr": "Frappe le monstre en l'air, plusieurs fois : saute depuis ton Seikret et attaque avant de retomber.", "en": "Hit the monster while airborne, several times: jump off your Seikret and attack before you land."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/421949.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/531341/article/monster-hunter-wilds-how-to-mount-a-monster/"}
+      ]
+    },
+    {
+      "achievement": "MEDAL_018",
+      "tip": {"fr": "Approche-toi par-derrière sans être repéré, avec la Cape caméléon. Un bouton d'attaque furtive s'affiche quand tu es assez près.", "en": "Come up from behind unseen, wearing the Ghillie Mantle. A sneak attack prompt appears once you are close enough."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/421949.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/532071/article/monster-hunter-wilds-how-to-perform-a-sneak-attack/"}
+      ]
+    },
+    {
       "achievement": "MEDAL_020",
       "tip": {"fr": "La créature est un petit crabe qui se montre au hasard, dans plusieurs régions. S'il n'est pas là, change de région et reviens.", "en": "The creature is a small crab that shows up at random, in several regions. If it is not there, travel to another region and come back."},
       "spoiler": {"fr": "C'est le « Curioshell Crab ». Prends ton filet de capture et vérifie toujours les mêmes endroits, dans les Plaines du Vent comme ailleurs, plutôt que de courir partout.", "en": "It is the Curioshell Crab. Take your Capture Net and keep checking the same spots, in the Windward Plains and elsewhere, rather than running everywhere."},

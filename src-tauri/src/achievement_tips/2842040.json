@@ -1,0 +1,183 @@
+{
+  "appid": 2842040,
+  "game": "Star Wars Outlaws",
+  "checked": "2026-12-28",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "Outlaws_Ach_1",
+      "tip": {"fr": "Arrête de tirer dès le niveau 5 : au niveau 6, plus aucun officier n'accepte. Il t'attend dans une ville, sous l'icône impériale.", "en": "Stop shooting as soon as you hit level 5: at level 6 no officer will help. Find one in a city, under the Imperial icon."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/star-wars-outlaws-trophaeen-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/star-wars-outlaws-achievements-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/506983/article/star-wars-outlaws-how-to-clear-your-wanted-level/"}
+      ]
+    },
+    {
+      "achievement": "Outlaws_Ach_2",
+      "tip": {"fr": "Monte ta recherche au niveau 6, puis va au campement marqué sur la carte. Arrive bien équipé : ces soldats font très mal.", "en": "Raise your Wanted level to 6, then go to the camp marked on the map. Come well equipped: these troopers hit very hard."},
+      "spoiler": {"fr": "Élimine l'officier du campement, prends sa carte et utilise-la sur le terminal.", "en": "Take down the officer in the camp, grab the keycard and use it on the terminal."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/star-wars-outlaws-achievements-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/506983/article/star-wars-outlaws-how-to-clear-your-wanted-level/"}
+      ]
+    },
+    {
+      "achievement": "Outlaws_Ach_5",
+      "tip": {"fr": "Il y en a 15, sur plusieurs planètes. Quand Nix part tout seul, suis-le : il te mène à la cachette.", "en": "There are 15, spread over several planets. When Nix wanders off alone, follow: the hiding place is at the end."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/star-wars-outlaws-trophaeen-guide/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-tresors-de-nix-star-wars-outlaws-676102/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/star-wars-outlaws-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "Outlaws_Ach_6",
+      "tip": {"fr": "Quatre plats en tout, un par grande planète. Cherche les stands de rue dans les villes.", "en": "Four dishes in all, one per main planet. Look for the street stalls in the cities."},
+      "spoiler": {"fr": "Ils sont à Mirogana (Toshara), Kijimi City (Kijimi), Mos Eisley (Tatooine) et Myrra (Akiva).", "en": "They are in Mirogana (Toshara), Kijimi City (Kijimi), Mos Eisley (Tatooine) and Myrra (Akiva)."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417057.html"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/star-wars-outlaws-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "Outlaws_Ach_8",
+      "tip": {"fr": "Chaque expert a sa propre quête, et plusieurs ne s'ouvrent qu'après avoir suivi un renseignement. Lis tes pistes à chaque nouvelle planète.", "en": "Each expert has a quest of their own, and several only open after you follow up some Intel. Check your leads on every new planet."},
+      "spoiler": {"fr": "Il y en a neuf. Le Vétéran, sur Akiva, est le plus discret : il est lié à des transmissions à retrouver.", "en": "There are nine. The Veteran, on Akiva, is the easiest to miss: finding that one depends on transmissions you collect."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/star-wars-outlaws-achievements-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-outlaws-guide-how-to-unlock-all-experts-and-their-abilities"}
+      ]
+    },
+    {
+      "achievement": "Outlaws_Ach_10",
+      "tip": {"fr": "Ce stock s'ouvre avec la réputation : deviens d'abord très apprécié d'un syndicat, puis va voir ses marchands.", "en": "That stock opens with reputation: get on very good terms with a syndicate first, then visit its merchants."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/star-wars-outlaws-trophaeen-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/star-wars-outlaws-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "Outlaws_Ach_12",
+      "tip": {"fr": "Les syndicats sont ta meilleure source de contrats. Fais-en régulièrement : ils servent aussi aux succès de réputation.", "en": "Syndicates are your best source of contracts. Take them regularly: they also count towards the reputation achievements."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/star-wars-outlaws-trophaeen-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/star-wars-outlaws-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "Outlaws_Ach_13",
+      "tip": {"fr": "Enchaîne les contrats de ce syndicat pour faire monter sa réputation, et choisis son camp dans les missions.", "en": "Chain this syndicate's contracts to raise your reputation, and take its side in missions."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/star-wars-outlaws-trophaeen-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/star-wars-outlaws-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "Outlaws_Ach_14",
+      "tip": {"fr": "Enchaîne les contrats de ce syndicat pour faire monter sa réputation, et choisis son camp dans les missions.", "en": "Chain this syndicate's contracts to raise your reputation, and take its side in missions."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/star-wars-outlaws-trophaeen-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/star-wars-outlaws-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "Outlaws_Ach_15",
+      "tip": {"fr": "Enchaîne les contrats de ce syndicat pour faire monter sa réputation, et choisis son camp dans les missions.", "en": "Chain this syndicate's contracts to raise your reputation, and take its side in missions."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/star-wars-outlaws-trophaeen-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/star-wars-outlaws-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "Outlaws_Ach_16",
+      "tip": {"fr": "Enchaîne les contrats de ce syndicat pour faire monter sa réputation, et choisis son camp dans les missions.", "en": "Chain this syndicate's contracts to raise your reputation, and take its side in missions."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/star-wars-outlaws-trophaeen-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/star-wars-outlaws-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "Outlaws_Ach_17",
+      "tip": {"fr": "Choisis un syndicat et mets-toi toujours contre lui : contrats et attaques contre lui font chuter la jauge.", "en": "Pick one syndicate and always go against it: contracts and attacks against it make the bar drop."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/star-wars-outlaws-trophaeen-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/star-wars-outlaws-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "Outlaws_Ach_20",
+      "tip": {"fr": "C'est Nix qui fait le travail : dans une cantina, envoie-le fouiller les poches d'un client.", "en": "Nix does the work: in a cantina, send your companion to pick a customer's pocket."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/star-wars-outlaws-trophaeen-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/star-wars-outlaws-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "Outlaws_Ach_21",
+      "tip": {"fr": "Trouve d'abord un tuyau sur la course, puis mise sur le fathier qu'il désigne.", "en": "Find a tip about the race first, then bet on the fathier it points to."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/star-wars-outlaws-trophaeen-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/star-wars-outlaws-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "Outlaws_Ach_22",
+      "tip": {"fr": "Il faut d'abord suivre toute sa quête. La partie contre lui n'arrive qu'ensuite : garde tes tricheries pour ce moment.", "en": "You must follow his whole quest first. The game against him only comes later: save your cheats for it."},
+      "spoiler": {"fr": "Lando est à Myrra, sur Akiva. C'est l'expert surnommé The High Roller.", "en": "Lando is in Myrra, on Akiva. He is the expert known as The High Roller."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/star-wars-outlaws-achievements-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-outlaws-guide-how-to-unlock-all-experts-and-their-abilities"}
+      ]
+    },
+    {
+      "achievement": "Outlaws_Ach_28",
+      "tip": {"fr": "Débloque d'abord la capacité de baratin. Laisse ensuite un ennemi te repérer, baratine-le, puis tire.", "en": "Unlock the Fast-Talk ability first. Then let an enemy spot you, talk, and shoot."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/star-wars-outlaws-trophaeen-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/star-wars-outlaws-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "Outlaws_Ach_30",
+      "tip": {"fr": "Cette manœuvre s'apprend : il faut trouver l'expert qui l'enseigne, puis débloquer la capacité.", "en": "This move has to be learned: find the expert who teaches it, then unlock the ability."},
+      "spoiler": {"fr": "C'est Rooster Trace (The Mercenary), sur Kijimi.", "en": "It is Rooster Trace (The Mercenary), on Kijimi."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/star-wars-outlaws-achievements-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-outlaws-guide-how-to-unlock-all-experts-and-their-abilities"}
+      ]
+    },
+    {
+      "achievement": "Outlaws_Ach_31",
+      "tip": {"fr": "Tu peux l'abîmer presque entièrement avec tes armes. Seul le dernier coup compte.", "en": "You can wear it down almost completely with your weapons. Only the last hit matters."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/star-wars-outlaws-trophaeen-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/star-wars-outlaws-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "Outlaws_Ach_34",
+      "tip": {"fr": "Accélère et freine en même temps en gardant la direction d'un seul côté : tu tournes en rond sans jamais lâcher.", "en": "Hold accelerate and brake together while steering to one side: you spin in circles without ever letting go."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/star-wars-outlaws-trophaeen-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/star-wars-outlaws-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "Outlaws_Ach_35",
+      "tip": {"fr": "Remplis la jauge d'adrénaline, attire cinq ennemis au même endroit, puis monte sur le speeder et déclenche-la.", "en": "Fill the adrenaline bar, draw five enemies to one spot, then get on the speeder and trigger it."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/star-wars-outlaws-trophaeen-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/star-wars-outlaws-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "Outlaws_Ach_38",
+      "tip": {"fr": "Ne cherche pas la discrétion : laisse l'alarme sonner, puis va l'éteindre au terminal fixé au mur.", "en": "Forget stealth: let the alarm go off, then switch it off at the terminal on the wall."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/star-wars-outlaws-trophaeen-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/star-wars-outlaws-achievements-guide/"}
+      ]
+    }
+  ]
+}

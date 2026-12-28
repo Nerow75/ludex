@@ -1,0 +1,182 @@
+{
+  "appid": 2050650,
+  "game": "Resident Evil 4",
+  "checked": "2026-12-28",
+  "hidden": {
+    "7": {"fr": "Baignade interdite", "en": "Harpoon Hurler"},
+    "8": {"fr": "Méndez-partie", "en": "Grilled Big Cheese"},
+    "9": {"fr": "Un sbire expire", "en": "Wave Goodbye, Right Hand"},
+    "10": {"fr": "Terminus, Salazar !", "en": "No Thanks, Bro!"},
+    "11": {"fr": "L'élève a dépassé le maître", "en": "You Used to Be a Good Guy"},
+    "12": {"fr": "Morir es morir", "en": "You're Small Time!"},
+    "16": {"fr": "Tu parles trop !", "en": "You Talk Too Much!"},
+    "32": {"fr": "Vrai professionnel", "en": "Peerless Agent"},
+    "40": {"fr": "Ada contre Goliath", "en": "Giant Slayer"},
+    "41": {"fr": "Ça devenait pesant", "en": "\"It\" Kept You Busy"},
+    "42": {"fr": "Fini de prêcher", "en": "Had Enough of Preachers"},
+    "45": {"fr": "La mission parfaite", "en": "The Perfect Mission"},
+    "46": {"fr": "Espionne \"S+\"", "en": "Ada the \"S+\"py"}
+  },
+  "tips": [
+    {
+      "achievement": "3",
+      "tip": {"fr": "L'amélioration spéciale se débloque quand toutes les autres améliorations de l'arme sont achetées : concentre ton argent sur une seule arme.", "en": "The exclusive upgrade unlocks once every other upgrade on that weapon is bought: put your money into a single weapon."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/resident-evil-4-remake-trophaeen-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/455207/article/resident-evil-4-remake-a-masterpiece-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "6",
+      "tip": {"fr": "Il y en a un par chapitre. Tends l'oreille : ils font un petit bruit mécanique.", "en": "There is one in every chapter. Listen carefully: they make a faint mechanical noise."},
+      "spoiler": {"fr": "Au chapitre 2, il est dans une petite cabane des bois, sur ta route.", "en": "In chapter 2 it sits in a small hut in the woods, on your way."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/emplacements-chatelains-mecaniques-resident-evil-4-remake-553662/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/454079/article/resident-evil-4-remake-where-to-find-all-clockwork-castellans-collectible-locations-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/resident-evil-4-remake-all-castellan-locations"}
+      ]
+    },
+    {
+      "achievement": "14",
+      "tip": {"fr": "Il est aveugle et réagit au bruit. Avance accroupi, sans rien toucher, et vise le parasite dans son dos.", "en": "It is blind and reacts to noise. Move crouched, touch nothing, and go for the parasite on its back."},
+      "spoiler": {"fr": "Le premier t'attend au chapitre 7, dans les cachots du château. Évite les chaînes qui pendent : elles t'annoncent.", "en": "The first one waits in chapter 7, in the castle dungeon. Avoid the hanging chains: they give you away."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/457199/article/resident-evil-4-remake-never-heard-it-coming-achievement-guide/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/solution-chapitre-7-resident-evil-4-remake-554899/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/resident-evil-4-loesung-kapitel-7/"}
+      ]
+    },
+    {
+      "achievement": "15",
+      "tip": {"fr": "Prends un fusil avec la lunette qui montre les parasites, puis place-toi pour en aligner deux avant de tirer.", "en": "Use a rifle with the scope that shows the parasites, then move until two of them line up before you fire."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/resident-evil-4-remake-two-bugs-one-stone-trophy-guide"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/resident-evil-4-remake-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "16",
+      "tip": {"fr": "Attaque la petite tête cachée dans la gueule jusqu'à le faire tomber. Au lieu du couteau, lance alors ta grenade dedans.", "en": "Attack the small head inside the mouth until he goes down. Instead of using the knife, throw your grenade in."},
+      "spoiler": {"fr": "C'est le boss de la fin du chapitre 12 : garde au moins une grenade.", "en": "He is the boss at the end of chapter 12: keep at least one grenade."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/455209/article/resident-evil-4-remake-you-talk-too-much-achievement-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/resident-evil-4-loesung-kapitel-12/"}
+      ]
+    },
+    {
+      "achievement": "17",
+      "tip": {"fr": "Le jour où l'histoire te donne un canon, sers-t'en aussi sur les ennemis, pas seulement sur la cible demandée.", "en": "When the story hands you a cannon, use it on enemies too, not only on the target you were given."},
+      "spoiler": {"fr": "Au chapitre 7, fais monter le canon devant les portes du château, puis tire sur quelques fanatiques avant de détruire la porte.", "en": "In chapter 7, raise the cannon in front of the castle gate, then fire at a few zealots before blowing the gate open."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/resident-evil-4-loesung-kapitel-7/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/solution-chapitre-7-resident-evil-4-remake-554899/"}
+      ]
+    },
+    {
+      "achievement": "18",
+      "tip": {"fr": "Penche-toi à l'opposé des virages, et tire sur les panneaux jaunes pour changer de voie.", "en": "Lean against the bends, and shoot the yellow signs to switch tracks."},
+      "spoiler": {"fr": "C'est au chapitre 11, en deux trajets.", "en": "It happens in chapter 11, in two rides."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/resident-evil-4-loesung-kapitel-11/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/solution-chapitre-11-resident-evil-4-remake-558956/"}
+      ]
+    },
+    {
+      "achievement": "21",
+      "tip": {"fr": "Certains trésors se sertissent de pierres précieuses. Mélange les couleurs : le bonus multiplie le prix de vente.", "en": "Some treasures can be set with gemstones. Mix the colours: the bonus multiplies the selling price."},
+      "spoiler": {"fr": "Prends la couronne au bout des profondeurs, au chapitre 10 (Elegant Crown). Avec cinq pierres de cinq couleurs, elle vaut exactement 100 000 ptas.", "en": "Take the Elegant Crown at the end of the Depths in chapter 10. With five gems of five colours it is worth exactly 100,000 ptas."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/resident-evil-4-remake-astute-appraiser-trophy-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/455205/article/resident-evil-4-remake-astute-appraiser-achievement-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/resident-evil-4-remake-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "22",
+      "tip": {"fr": "Achète la carte aux trésors de la zone au Marchand dès que tu y arrives : elle te montre où chercher.", "en": "Buy the area's treasure map from the Merchant as soon as you get there: it shows you where to look."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/resident-evil-4-remake-trophaeen-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/resident-evil-4-how-to-earn-s-rank-on-professional-difficulty/"}
+      ]
+    },
+    {
+      "achievement": "23",
+      "tip": {"fr": "Achète la carte aux trésors de la zone au Marchand dès que tu y arrives : elle te montre où chercher.", "en": "Buy the area's treasure map from the Merchant as soon as you get there: it shows you where to look."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/resident-evil-4-remake-trophaeen-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/resident-evil-4-how-to-earn-s-rank-on-professional-difficulty/"}
+      ]
+    },
+    {
+      "achievement": "24",
+      "tip": {"fr": "Achète la carte aux trésors de la zone au Marchand dès que tu y arrives : elle te montre où chercher.", "en": "Buy the area's treasure map from the Merchant as soon as you get there: it shows you where to look."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/resident-evil-4-remake-trophaeen-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/resident-evil-4-how-to-earn-s-rank-on-professional-difficulty/"}
+      ]
+    },
+    {
+      "achievement": "27",
+      "tip": {"fr": "Seize en tout, un par chapitre. Ils font un petit bruit mécanique quand tu approches.", "en": "Sixteen in all, one per chapter. They make a faint mechanical noise as you get close."},
+      "spoiler": {"fr": "La récompense aide pour d'autres succès : le couteau bonus, dont l'amélioration spéciale le rend indestructible.", "en": "The reward helps with other achievements: the bonus knife, whose exclusive upgrade makes it unbreakable."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/emplacements-chatelains-mecaniques-resident-evil-4-remake-553662/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/resident-evil-4-remake-all-castellan-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/updates/id/457433/article/resident-evil-4-remake-how-to-unlock-all-bonus-weapons-cosmetics-unlockables-guide/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/resident-evil-4-remake-minimalist-achievement/"}
+      ]
+    },
+    {
+      "achievement": "29",
+      "tip": {"fr": "Fais-le sur une nouvelle partie : le New Game Plus ne donne pas droit au rang S+.", "en": "Do it on a fresh game: New Game Plus does not qualify for the S+ rank."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/resident-evil-4-remake-trophaeen-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/resident-evil-4-how-to-earn-s-rank-on-professional-difficulty/"}
+      ]
+    },
+    {
+      "achievement": "31",
+      "tip": {"fr": "Fais-le sur une nouvelle partie : le New Game Plus ne donne pas droit au rang S+.", "en": "Do it on a fresh game: New Game Plus does not qualify for the S+ rank."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/resident-evil-4-remake-trophaeen-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/resident-evil-4-how-to-earn-s-rank-on-professional-difficulty/"}
+      ]
+    },
+    {
+      "achievement": "32",
+      "tip": {"fr": "Aucun rang n'est demandé, et le New Game Plus est accepté : garde tes armes améliorées. Attention, il n'y a pas de sauvegarde automatique.", "en": "No rank is required and New Game Plus is allowed: keep your upgraded weapons. Beware, there are no autosaves."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/updates/id/457431/article/resident-evil-4-remake-how-to-earn-s-rank-on-professional-difficulty-tips-tricks/"},
+        {"name": "VGKami", "url": "https://vgkami.com/resident-evil-4-how-to-earn-s-rank-on-professional-difficulty/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/rank-requirements-re4-remake/"}
+      ]
+    },
+    {
+      "achievement": "35",
+      "tip": {"fr": "Tente-le en New Game Plus, avec un couteau que tu peux rendre indestructible.", "en": "Try it in New Game Plus, with a knife you can make unbreakable."},
+      "spoiler": {"fr": "Ce couteau bonus se gagne en détruisant les 16 Châtelains mécaniques. Il faut ensuite payer son amélioration spéciale.", "en": "You earn that bonus knife by destroying all 16 Clockwork Castellans. You then have to buy its exclusive upgrade."},
+      "sources": [
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/resident-evil-4-remake-minimalist-achievement/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/updates/id/457433/article/resident-evil-4-remake-how-to-unlock-all-bonus-weapons-cosmetics-unlockables-guide/"}
+      ]
+    },
+    {
+      "achievement": "37",
+      "tip": {"fr": "Le stand se trouve chez le Marchand, à certains de ses arrêts : passe le voir à chaque étape.", "en": "The range is at the Merchant's place, at some of the stops: drop by every time."},
+      "spoiler": {"fr": "Le premier s'ouvre au chapitre 3.", "en": "The first one opens in chapter 3."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/resident-evil-4-remake-trophaeen-guide/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/emplacements-chatelains-mecaniques-resident-evil-4-remake-553662/"}
+      ]
+    },
+    {
+      "achievement": "39",
+      "tip": {"fr": "Attends un stand de tir avancé et prends l'arme qui transperce les cibles. Ne tire que lorsqu'elles sont alignées.", "en": "Wait for a late shooting range and use the weapon that pierces targets. Fire only when they line up."},
+      "spoiler": {"fr": "Partie 4-C, à partir du chapitre 14, avec le Punisher.", "en": "Game 4-C, from chapter 14, with the Punisher."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/resident-evil-4-remake-trophaeen-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/456443/article/resident-evil-4-remake-trick-shot-achievement-guide/"}
+      ]
+    }
+  ]
+}
