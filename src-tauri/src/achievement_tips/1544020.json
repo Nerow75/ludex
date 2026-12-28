@@ -1,7 +1,7 @@
 {
   "appid": 1544020,
   "game": "The Callisto Protocol",
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "hidden": {
     "FINISH_GAME": {"fr": "Ma place est ici", "en": "I Do Belong Here"},
     "BUY_ALL_WEAPONS": {"fr": "T'as besoin d'une arme", "en": "You Need a Gun"},
@@ -29,11 +29,87 @@
   },
   "tips": [
     {
+      "achievement": "BUY_ALL_WEAPONS",
+      "tip": {"fr": "Mets tous tes crédits dans ta première arme à feu au lieu de les répartir : une seule arme complète suffit.", "en": "Put all your credits into your first gun instead of spreading them out: a single complete weapon is enough."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-callisto-protocol-trophaeen-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-callisto-protocol-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "FIND_ALL_BIOS",
+      "missable": true,
+      "tip": {"fr": "Fouille chaque salle avant d'avancer et garde une sauvegarde manuelle au début de chaque chapitre : un enregistrement oublié en route ne se rattrape pas facilement.", "en": "Search every room before moving on and keep a manual save at the start of each chapter: a log left behind is not easy to get back."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-callisto-protocol-trophaeen-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-callisto-protocol-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "PERFECT_DODGE_GRUNT",
+      "missable": true,
+      "tip": {"fr": "Il faut trouver deux pièces cachées, dans deux chapitres différents. Regarde les conduits d'aération et les murs abîmés.", "en": "You have to find two hidden rooms, in two different chapters. Look at the air vents and the damaged walls."},
+      "spoiler": {"fr": "Les deux pièces sont dans les chapitres 3 et 6, avec un enregistrement à écouter dans chacune : Duncan Cole au chapitre 3, Yannick Sage au chapitre 6.", "en": "The two rooms are in chapters 3 and 6, each with a log to play: Duncan Cole in chapter 3, Yannick Sage in chapter 6."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-callisto-protocol-trophaeen-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/414348/article/the-callisto-protocol-how-to-unlock-the-commonality-achievement/"}
+      ]
+    },
+    {
+      "achievement": "GRP25ENEMIES",
+      "tip": {"fr": "Il tombe tout seul si tu te sers souvent du GRP, que tu obtiens au chapitre 3.", "en": "It comes on its own if you use the GRP often. You get it in chapter 3."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-callisto-protocol-trophaeen-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-callisto-protocol-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "KILL_ROBOT",
+      "tip": {"fr": "Vise l'œil lumineux du robot, c'est son point faible. La première occasion arrive au chapitre 3.", "en": "Aim at the robot's glowing eye, its weak point. The first chance comes in chapter 3."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-callisto-protocol-trophaeen-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-callisto-protocol-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "KILL_2HEAD",
+      "tip": {"fr": "Une seule victoire suffit. Garde tes distances, esquive ses coups et tire jusqu'à ce qu'il mette un genou à terre, puis frappe-le de près.", "en": "One win is enough. Keep your distance, dodge its swings and shoot until it drops to one knee, then hit it up close."},
+      "spoiler": {"fr": "Le premier t'attend à la fin du chapitre 6.", "en": "The first one is waiting at the end of chapter 6."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-callisto-protocol-trophaeen-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/two-headed-brute-callisto-protocol/"}
+      ]
+    },
+    {
+      "achievement": "PRINT_UPGRADE",
+      "tip": {"fr": "N'importe quelle amélioration d'arme compte, à n'importe quelle Reforge.", "en": "Any weapon upgrade counts, at any Reforge."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-callisto-protocol-trophaeen-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-callisto-protocol-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "BACKSTABBLIND",
+      "tip": {"fr": "Les ennemis aveugles arrivent au chapitre 6. Avance accroupi, sans bruit, et frappe-les par derrière.", "en": "Blind enemies show up in chapter 6. Move crouched, without a sound, and strike from behind."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-callisto-protocol-trophaeen-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-callisto-protocol-chapter-6-below-walkthrough/"}
+      ]
+    },
+    {
       "achievement": "SHARE_PHOTO",
       "tip": {"fr": "Ouvre le menu pause, choisis le mode photo et prends une image, n'importe où.", "en": "Open the pause menu, choose photo mode and take a picture, anywhere."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-callisto-protocol-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/use-photo-mode-callisto-protocol/"}
+      ]
+    },
+    {
+      "achievement": "KILLMANYWITHHAZARD",
+      "tip": {"fr": "Attrape les ennemis avec le GRP et projette-les sur les murs à pointes ou dans les ventilateurs.", "en": "Grab enemies with the GRP and throw them onto spiked walls or into fans."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-callisto-protocol-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/the-callisto-protocol-guide-11-tips-and-tricks-to-keep-in-mind"}
       ]
     },
     {
@@ -43,6 +119,14 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-callisto-protocol-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/the-callisto-protocol-workplace-hazard-trophy"}
+      ]
+    },
+    {
+      "achievement": "PRINT_WEAPON",
+      "tip": {"fr": "Tu peux le faire dès la première Reforge, au chapitre 3 : la caisse juste à côté contient de quoi payer.", "en": "You can do it at the first Reforge, in chapter 3: the crate right next to it holds what you need to pay."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-callisto-protocol-trophaeen-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-callisto-protocol-chapter-3-aftermath-walkthrough/"}
       ]
     }
   ]

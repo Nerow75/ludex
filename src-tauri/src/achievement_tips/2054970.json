@@ -1,0 +1,150 @@
+{
+  "appid": 2054970,
+  "game": "Dragon's Dogma 2",
+  "checked": "2026-12-28",
+  "hidden": {
+    "5": {"fr": "Dragon's Dogma 2", "en": "Dragon's Dogma 2"},
+    "7": {"fr": "Moi, Talos", "en": "I, Talos"},
+    "32": {"fr": "Lueur d'espoir", "en": "The Guardian"},
+    "33": {"fr": "Fléau des Fléaux", "en": "The Hero"},
+    "47": {"fr": "Tous à bord du char à bœuf fantôme !", "en": "Are We There Yet?"},
+    "50": {"fr": "Tout le monde s'arrache l'Insurgé", "en": "Plenty Arisen to Go Round"},
+    "54": {"fr": "Entrée clandestine", "en": "I'm In"}
+  },
+  "tips": [
+    {
+      "achievement": "5",
+      "tip": {"fr": "L'histoire ne s'arrête pas forcément là où tu crois : garde l'œil ouvert pendant la dernière quête.", "en": "The story does not have to stop where you think it does: keep your eyes open during the last quest."},
+      "spoiler": {"fr": "Au couronnement, ne t'assieds pas : parle à la silhouette pâle à gauche du trône. De retour sur le dos du dragon, va jusqu'à son cœur et utilise le Fléau Divin sur toi-même.", "en": "At the coronation, do not sit down: talk to the pale figure on the left of the throne. Back on the dragon, climb to its heart and use the Godsbane Blade on yourself."},
+      "sources": [
+        {"name": "GameLeap", "url": "https://www.gameleap.com/articles/dragon-s-dogma-2-all-endings-explained-how-to-get-them-good-bad-true"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/412392.html"}
+      ]
+    },
+    {
+      "achievement": "8",
+      "tip": {"fr": "C'est la vraie fin, au-delà de la fin normale. Reste sur la même partie au lieu d'en commencer une nouvelle.", "en": "This is the true ending, past the normal one. Stay on the same save instead of starting a new run."},
+      "spoiler": {"fr": "Au couronnement, parle à la silhouette pâle à gauche du trône au lieu de t'asseoir, puis va au bout du chapitre qui s'ouvre.", "en": "At the coronation, talk to the pale figure on the left of the throne instead of sitting down, then play the chapter that opens to its end."},
+      "sources": [
+        {"name": "GameLeap", "url": "https://www.gameleap.com/articles/dragon-s-dogma-2-all-endings-explained-how-to-get-them-good-bad-true"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/412392.html"}
+      ]
+    },
+    {
+      "achievement": "10",
+      "tip": {"fr": "Parle à Sigurd. Tu le trouves dans une cabane du village côtier de Harve.", "en": "Talk to Sigurd. You can find him in a hut in the coastal village of Harve."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/493931/article/dragons-dogma-2-how-to-unlock-all-vocations/"},
+        {"name": "VGKami", "url": "https://vgkami.com/dragons-dogma-2-how-to-unlock-all-advanced-vocations/"}
+      ]
+    },
+    {
+      "achievement": "11",
+      "tip": {"fr": "Va voir l'oracle Luz, dans un sanctuaire tout à l'est de la forêt de Battahl. La zone est dangereuse : prends de quoi te soigner.", "en": "Go and see the oracle Luz, in a shrine at the far east of the Battahl forest. The area is dangerous: bring healing items."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/493931/article/dragons-dogma-2-how-to-unlock-all-vocations/"},
+        {"name": "VGKami", "url": "https://vgkami.com/dragons-dogma-2-how-to-unlock-all-advanced-vocations/"}
+      ]
+    },
+    {
+      "achievement": "12",
+      "tip": {"fr": "Sur l'île volcanique, aide un nain à cueillir des plantes, puis accompagne-le jusqu'à la source chaude.", "en": "On the volcanic island, help a dwarf pick some plants, then escort him to the hot spring."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/493931/article/dragons-dogma-2-how-to-unlock-all-vocations/"},
+        {"name": "VGKami", "url": "https://vgkami.com/dragons-dogma-2-how-to-unlock-all-advanced-vocations/"}
+      ]
+    },
+    {
+      "achievement": "13",
+      "tip": {"fr": "Sur l'île volcanique, un ivrogne près de la source chaude veut trois bouteilles d'un alcool rare (« Newt Liqueur » en anglais). Il se fabrique avec une queue de saurien et un vin de fruits.", "en": "On the volcanic island, a drunkard near the hot spring wants three bottles of newt liqueur. It can be crafted with a saurian tail and fruit wine."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/493931/article/dragons-dogma-2-how-to-unlock-all-vocations/"},
+        {"name": "VGKami", "url": "https://vgkami.com/dragons-dogma-2-how-to-unlock-all-advanced-vocations/"}
+      ]
+    },
+    {
+      "achievement": "15",
+      "tip": {"fr": "À Vernworth, une femme te prête sa maison pendant une semaine, puis te propose de l'acheter pour 20 000 pièces d'or.", "en": "In Vernworth, a woman lends you her house for a week, then offers to sell it to you for 20,000 gold."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/dragons-dogma-2-trophaeen-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/493095/article/dragons-dogma-2-21-tips-we-wish-we-knew-earlier-beginners-guide/"}
+      ]
+    },
+    {
+      "achievement": "21",
+      "missable": true,
+      "tip": {"fr": "Dix énigmes, et une seule réponse possible à chacune : une erreur et c'est perdu pour cette partie. Dors à l'auberge avant de répondre, pour pouvoir revenir en arrière.", "en": "Ten riddles, and only one try at each: one mistake and it is lost for this run. Sleep at an inn before you answer, so you can go back."},
+      "spoiler": {"fr": "Le sphinx se trouve au nord-ouest de la carte, puis change d'endroit après cinq énigmes.", "en": "The Sphinx is in the northwest of the map, then moves elsewhere after five riddles."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/dragons-dogma-2-complete-sphinx-guide/"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/412200.html"}
+      ]
+    },
+    {
+      "achievement": "22",
+      "tip": {"fr": "Son repaire est une caverne au sud-ouest de Bakbattahl, annoncée par des statues. Vise toujours la tête.", "en": "Its lair is a cave southwest of Bakbattahl, announced by statues. Always aim for the head."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/412380.html"},
+        {"name": "GameLeap", "url": "https://www.gameleap.com/articles/dragon-s-dogma-2-medusa-head-location-how-to-get-it"}
+      ]
+    },
+    {
+      "achievement": "32",
+      "tip": {"fr": "Il y a une limite de temps : commence par les lieux les plus menacés.", "en": "There is a time limit: start with the places most at risk."},
+      "spoiler": {"fr": "Il faut conduire les habitants de chaque ville au sanctuaire qui était sous la mer.", "en": "You have to bring the people of each town to the Seafloor Shrine."},
+      "sources": [
+        {"name": "GameLeap", "url": "https://www.gameleap.com/articles/dragon-s-dogma-2-all-endings-explained-how-to-get-them-good-bad-true"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15672-dragons-dogma-2-true-ending-how-to-access-unmoored-world"}
+      ]
+    },
+    {
+      "achievement": "34",
+      "tip": {"fr": "La source est au camp de l'île volcanique.", "en": "The spring is at the camp on the volcanic island."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/dragons-dogma-2-trophaeen-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/493931/article/dragons-dogma-2-how-to-unlock-all-vocations/"}
+      ]
+    },
+    {
+      "achievement": "35",
+      "tip": {"fr": "Fais tomber un cyclope au bord d'un pont de pierre brisé : il s'accroche, et tu traverses sur son dos.", "en": "Knock a cyclops over at the edge of a broken stone bridge: it hangs on, and you walk across its back."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/dragons-dogma-2-trophaeen-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/493095/article/dragons-dogma-2-21-tips-we-wish-we-knew-earlier-beginners-guide/"}
+      ]
+    },
+    {
+      "achievement": "36",
+      "tip": {"fr": "Le marchand Montgomery, au village étape, vend un fumigène qui fait venir une harpie. Pose-le, puis saute et attrape-la.", "en": "Buy the Harpysnare Smoke Beacon from Montgomery, in Checkpoint Rest Town. Set it down, then jump and grab the harpy that comes."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/dragons-dogma-2-trophaeen-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/500204/article/10-things-we-had-no-idea-you-could-do-in-dragons-dogma-2/"}
+      ]
+    },
+    {
+      "achievement": "39",
+      "tip": {"fr": "Il faut deux combats. Garde la tête du premier dans un coffre, où elle ne s'abîme pas, et reviens une à deux semaines plus tard dans le jeu.", "en": "It takes two fights. Keep the head from the first one in a chest, where it does not rot, and come back one to two in-game weeks later."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/dragons-dogma-2-trophaeen-guide/"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/412380.html"}
+      ]
+    },
+    {
+      "achievement": "40",
+      "tip": {"fr": "Coupe-lui la tête tôt dans le combat, tant qu'il lui reste plusieurs barres de vie. Plus tard, elle sera flétrie.", "en": "Cut its head off early in the fight, while it still has several health bars. Later on, it will be withered."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/494164/article/dragons-dogma-2-how-to-get-a-preserved-medusa-head/"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/412380.html"}
+      ]
+    },
+    {
+      "achievement": "44",
+      "tip": {"fr": "Il te faut un objet unique, la récompense d'une longue quête.", "en": "You need a unique item, the reward for a long quest."},
+      "spoiler": {"fr": "C'est la Pierre de Réveil éternelle, donnée pour les dix énigmes du sphinx. Utilise-la là où plusieurs habitants sont morts.", "en": "It is the Eternal Wakestone, given for the Sphinx's ten riddles. Use it where several townspeople lie dead."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/dragons-dogma-2-trophaeen-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/dragons-dogma-2-complete-sphinx-guide/"}
+      ]
+    }
+  ]
+}

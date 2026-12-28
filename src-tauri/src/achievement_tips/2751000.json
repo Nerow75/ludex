@@ -1,0 +1,146 @@
+{
+  "appid": 2751000,
+  "game": "Prince of Persia The Lost Crown",
+  "checked": "2026-12-28",
+  "hidden": {
+    "POP_TLC_1": {"fr": "La Mangeuse d'hommes", "en": "The Maneater"},
+    "POP_TLC_2": {"fr": "L'intrus dans la forêt", "en": "The Forest Trespasser"},
+    "POP_TLC_3": {"fr": "Un serpent dans le sable", "en": "Snake in the Sand"},
+    "POP_TLC_4": {"fr": "Poings et flèches", "en": "Fists & Arrows"},
+    "POP_TLC_5": {"fr": "Maître des tempêtes", "en": "The Storm Master"},
+    "POP_TLC_6": {"fr": "Le Lion Blanc", "en": "The White Lion"},
+    "POP_TLC_7": {"fr": "Roi des rois", "en": "King of Kings"},
+    "POP_TLC_8": {"fr": "La fin des temps", "en": "The End of Time"},
+    "POP_TLC_9": {"fr": "La fin d'un guerrier", "en": "A Warrior's End"},
+    "POP_TLC_10": {"fr": "Détention", "en": "Time Served"},
+    "POP_TLC_11": {"fr": "Univers parallèle", "en": "Parallel Universe"},
+    "POP_TLC_17": {"fr": "Le dernier espoir pour Cyra", "en": "Cyra's Last Hope"},
+    "POP_TLC_20": {"fr": "Spectre des mers", "en": "Spectre of the Seas"},
+    "POP_TLC_22": {"fr": "La vraie lune", "en": "The True Moon"},
+    "POP_TLC_31": {"fr": "On ne meurt que deux fois", "en": "The Dead Die Twice"},
+    "POP_TLC_32": {"fr": "En souvenir de moi", "en": "Remember Me"},
+    "POP_TLC_33": {"fr": "En souvenir de toi", "en": "Remember You"},
+    "POP_TLC_34": {"fr": "En souvenir de nous", "en": "Remember Us"},
+    "POP_TLC_35": {"fr": "Masque brisé", "en": "Broken Mask"}
+  },
+  "tips": [
+    {
+      "achievement": "POP_TLC_9",
+      "tip": {"fr": "C'est la fin d'une longue quête annexe, commencée tôt dans le jeu.", "en": "It is the end of a long side quest, started early in the game."},
+      "spoiler": {"fr": "Bats les guerriers perdus, un peu partout sur la carte, pour terminer la quête du soldat mourant de la Basse-Citadelle.", "en": "Beat the lost warriors, spread all over the map, to finish the quest given by the dying soldier in the Lower City."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/prince-of-persia-the-lost-crown-trophaeen/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/prince-of-persia-the-lost-crown-lost-warriors-locations/"}
+      ]
+    },
+    {
+      "achievement": "POP_TLC_12",
+      "tip": {"fr": "Il y en a dix. Change d'Éclats à un arbre wak-wak, lance ceux que tu as équipés, puis recommence avec les suivants.", "en": "There are ten. Swap Surges at a Wak-Wak tree, use the ones you have equipped, then start again with the next ones."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/prince-of-persia-the-lost-crown-trophaeen/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/490256/article/prince-of-persia-the-lost-crown-how-to-quickly-gain-the-athra-surges-trophy/"}
+      ]
+    },
+    {
+      "achievement": "POP_TLC_13",
+      "tip": {"fr": "Il te faut tous les porte-amulettes. La plupart sont dans des coffres, mais La Mage du Refuge en vend un, et la fresque en donne un pour 15 jarres de sable.", "en": "You need every amulet holder. Most are in chests, but the Mage at the Haven sells one, and the fresco gives one for 15 sand jars."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/localisation-porte-amulettes-prince-of-persia-the-lost-crown-612128/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/carry-more-amulets-prince-of-persia-the-lost-crown/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/prince-of-persia-the-lost-crown-spirited-sand-jar-locations/"}
+      ]
+    },
+    {
+      "achievement": "POP_TLC_14",
+      "tip": {"fr": "C'est la forgeronne Kaheva, au Refuge, qui améliore l'épée et l'arc.", "en": "Kaheva the smith, at the Haven, upgrades both the sword and the bow."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/prince-of-persia-the-lost-crown-trophaeen/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/localisation-amulettes-prince-of-persia-the-lost-crown-612649/"}
+      ]
+    },
+    {
+      "achievement": "POP_TLC_15",
+      "tip": {"fr": "Certaines amulettes sont dans des coffres, d'autres s'achètent chez Kaheva ou récompensent une quête annexe : fais les trois.", "en": "Some amulets are in chests, others are sold by Kaheva or given as side quest rewards: do all three."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/localisation-amulettes-prince-of-persia-the-lost-crown-612649/"},
+        {"name": "GameLeap", "url": "https://www.gameleap.com/articles/prince-of-persia-the-lost-crown-all-main-side-quests"}
+      ]
+    },
+    {
+      "achievement": "POP_TLC_16",
+      "tip": {"fr": "Quatre pétales valent une fleur. Ils sont dans des coffres, mais aussi en récompense de quêtes annexes : l'histoire seule n'en donne qu'une partie.", "en": "Four petals make one flower. They are in chests, but also given as side quest rewards: the story alone only gives some of them."},
+      "sources": [
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/prince-of-persia-the-lost-crown-increase-health/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/localisation-petales-fleurs-soma-prince-of-persia-the-lost-crown-612724/"}
+      ]
+    },
+    {
+      "achievement": "POP_TLC_17",
+      "tip": {"fr": "Rien ne presse : attends d'avoir les pouvoirs de déplacement que l'histoire te donne.", "en": "No rush: wait until you have the movement powers the story gives you."},
+      "spoiler": {"fr": "Le campement est de l'autre côté de la vallée, à l'est de la Forêt Hyrcanienne.", "en": "The camp is across the valley, on the east side of the Hyrcanian Forest."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/prince-of-persia-the-lost-crown-trophaeen/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/prince-of-persia-the-lost-crown-cyras-last-hope-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "POP_TLC_18",
+      "tip": {"fr": "La fresque se complète avec 30 jarres de sable sémillant, réparties sur presque toute la carte. Certaines demandent des pouvoirs obtenus plus tard.", "en": "The fresco is completed with 30 sand jars, spread over almost the whole map. Some need powers you only get later."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/prince-of-persia-the-lost-crown-trophy-guide/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/prince-of-persia-the-lost-crown-spirited-sand-jar-locations/"}
+      ]
+    },
+    {
+      "achievement": "POP_TLC_19",
+      "tip": {"fr": "À chaque arbre wak-wak, choisis l'option pour parler avant de repartir. C'est facile à oublier, mais les arbres restent marqués sur la carte.", "en": "At each Wak-Wak tree, pick the option to talk before you leave. It is easy to forget, but the trees stay marked on the map."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/prince-of-persia-the-lost-crown-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/find-wak-wak-trees-prince-of-persia-the-lost-crown/"}
+      ]
+    },
+    {
+      "achievement": "POP_TLC_20",
+      "tip": {"fr": "Reviens tard dans le jeu, avec tes pouvoirs de déplacement.", "en": "Come back late in the game, with your movement powers."},
+      "spoiler": {"fr": "On y accède par le village caché.", "en": "You reach it through the Hidden Village."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/prince-of-persia-the-lost-crown-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/prince-of-persia-the-lost-crown-spectre-of-the-seas-trophy"}
+      ]
+    },
+    {
+      "achievement": "POP_TLC_22",
+      "tip": {"fr": "La quête te fait voyager dans plusieurs régions, et certains endroits demandent des pouvoirs obtenus plus tard.", "en": "The quest takes you through several regions, and some places need powers you only get later."},
+      "spoiler": {"fr": "Le Cueilleur de Lune se trouve d'abord dans les Archives Sacrées.", "en": "The Moon Gatherer is first found in the Sacred Archives."},
+      "sources": [
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/prince-of-persia-the-lost-crown-the-moon-gatherer-quest/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/localisation-amulettes-prince-of-persia-the-lost-crown-612649/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/prince-of-persia-the-lost-crown-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "POP_TLC_23",
+      "tip": {"fr": "Il y en a neuf. Les plus longues traversent toute la carte : commence-les dès que tu les croises.", "en": "There are nine. The longest ones cross the whole map: start them as soon as you come across them."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/prince-of-persia-the-lost-crown-trophaeen/"},
+        {"name": "GameLeap", "url": "https://www.gameleap.com/articles/prince-of-persia-the-lost-crown-all-main-side-quests"}
+      ]
+    },
+    {
+      "achievement": "POP_TLC_24",
+      "tip": {"fr": "La Griffe dimensionnelle s'obtient en suivant l'histoire : inutile de la chercher.", "en": "The Dimensional Claw comes from following the story: no need to look for it."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/prince-of-persia-the-lost-crown-trophaeen/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/prince-of-persia-the-lost-crown-the-moon-gatherer-quest/"}
+      ]
+    },
+    {
+      "achievement": "POP_TLC_27",
+      "tip": {"fr": "C'est la première étape d'une quête annexe : parle au soldat mourant de la Basse-Citadelle, au début du jeu.", "en": "It is the first step of a side quest: talk to the dying soldier in the Lower City, early in the game."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/prince-of-persia-the-lost-crown-trophy-guide/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/prince-of-persia-the-lost-crown-lost-warriors-locations/"}
+      ]
+    }
+  ]
+}

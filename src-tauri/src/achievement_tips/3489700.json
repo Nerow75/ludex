@@ -1,0 +1,152 @@
+{
+  "appid": 3489700,
+  "game": "Stellar Blade",
+  "checked": "2026-12-28",
+  "hidden": {
+    "03_KillCharacter_Opener": {"fr": "Abaddon", "en": "Abaddon"},
+    "04_KillCharacter_GrubShooter": {"fr": "Corrupteur", "en": "Corrupter"},
+    "05_KillCharacter_Gigas_Kill": {"fr": "Giga", "en": "Gigas"},
+    "06_KillCharacter_Brute": {"fr": "Goliath", "en": "Brute"},
+    "07_CompleteLevel_AltesLabor": {"fr": "Plateau Levoire", "en": "Altess Levoire"},
+    "08_KillCharacter_Stalker_Kill": {"fr": "Traqueur", "en": "Stalker"},
+    "09_KillCharacter_Juggernaut_Kill": {"fr": "Fléau", "en": "Juggernaut"},
+    "10_KillCharacter_Tachy_Kill": {"fr": "Tachy", "en": "Tachy"},
+    "11_KillCharacter_Behemoth": {"fr": "Béhémoth", "en": "Behemoth"},
+    "12_CompleteLevel_AbyssLabor": {"fr": "Fosse de Levoire", "en": "Abyss Levoire"},
+    "13_KillCharacter_Belial_A_Kill": {"fr": "Bélial", "en": "Belial"},
+    "14_KillCharacter_Marionette_Kill": {"fr": "Karakuri", "en": "Karakuri"},
+    "15_KillCharacter_Gorgon_Kill": {"fr": "Démogorgon", "en": "Demogorgon"},
+    "16_KillCharacter_Raven_Kill": {"fr": "Raven", "en": "Raven"},
+    "17_Ending_Colony": {"fr": "Retour à la colonie", "en": "Return to the Colony"},
+    "18_Ending_LostMemory": {"fr": "Coût des souvenirs perdus", "en": "Cost of Lost Memories"},
+    "19_Ending_NewMemory": {"fr": "Nouveaux souvenirs", "en": "Making New Memories"},
+    "33_CompleteQuest_Enya": {"fr": "Par-delà le destin", "en": "Beyond Fate"},
+    "34_CompleteQuest_Kaya": {"fr": "L'amour d'une sœur", "en": "Sisterly Love"},
+    "35_CompleteQuest_Digger": {"fr": "Biiip !", "en": "Beep!"},
+    "41_CharKill_TachySkill": {"fr": "Prodige de la vengeance", "en": "Revenging Agent"}
+  },
+  "tips": [
+    {
+      "achievement": "17_Ending_Colony",
+      "tip": {"fr": "La fin dépend d'un choix fait tout à la fin de l'histoire.", "en": "The ending depends on a choice made at the very end of the story."},
+      "spoiler": {"fr": "Refuse la main tendue par Adam.", "en": "Do not take Adam's hand."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/stellar-blade-trophaeen-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/stellar-blade-all-endings-and-how-to-get-them"}
+      ]
+    },
+    {
+      "achievement": "18_Ending_LostMemory",
+      "tip": {"fr": "La fin dépend d'un choix tout à la fin, mais aussi de ce que tu as fait avant.", "en": "The ending depends on a choice at the very end, but also on what you did before."},
+      "spoiler": {"fr": "Prends la main d'Adam sans avoir rempli la jauge de Lily. Pour qu'elle reste basse, laisse de côté les quêtes annexes et les documents.", "en": "Take Adam's hand without having filled Lily's gauge. To keep it low, leave side quests and documents alone."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/stellar-blade-trophaeen-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/stellar-blade-all-endings-and-how-to-get-them"}
+      ]
+    },
+    {
+      "achievement": "19_Ending_NewMemory",
+      "missable": true,
+      "tip": {"fr": "La fin dépend d'un choix tout à la fin, mais aussi de ce que tu as fait avant. Explore à fond avant la dernière mission.", "en": "The ending depends on a choice at the very end, but also on what you did before. Explore thoroughly before the last mission."},
+      "spoiler": {"fr": "Remplis la jauge de Lily à 100 % avec les documents et les quêtes annexes, puis prends la main d'Adam.", "en": "Fill Lily's gauge to 100% with documents and side quests, then take Adam's hand."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/stellar-blade-trophaeen-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/stellar-blade-all-endings-and-how-to-get-them"}
+      ]
+    },
+    {
+      "achievement": "20_Acquire_AllCan",
+      "missable": true,
+      "tip": {"fr": "Il y en a 49. Le distributeur du refuge de Xion montre celles qui te manquent et te donne des récompenses au passage.", "en": "There are 49. The vending machine in the Xion hideout shows which ones you are missing and hands out rewards along the way."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/stellar-blade-alle-dosen-finden/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-can-locations-in-stellar-blade/"}
+      ]
+    },
+    {
+      "achievement": "21_Acquire_AllNanoSuit",
+      "missable": true,
+      "tip": {"fr": "Fouille chaque zone avant de faire avancer l'histoire : certains endroits se ferment ensuite. Ce que tu as trouvé reste en Nouvelle partie +.", "en": "Search each area before moving the story forward: some places close afterwards. What you have found carries over to New Game +."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/stellar-blade-trophaeen-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-stellar-blade-missables-and-point-of-no-return/"}
+      ]
+    },
+    {
+      "achievement": "22_Acquire_AllRecords",
+      "missable": true,
+      "tip": {"fr": "Regarde les corps à l'écart du chemin et utilise souvent le scanner. Fais-le avant la dernière mission.", "en": "Check the bodies off the main path and use the scanner often. Do it before the last mission."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/stellar-blade-trophaeen-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/stellar-blade-what-is-the-point-of-no-return"}
+      ]
+    },
+    {
+      "achievement": "23_Album_AllFish",
+      "tip": {"fr": "La pêche se débloque dans le désert : parle à Clyde, à l'oasis. Il existe 25 poissons, il t'en faut 20.", "en": "Fishing unlocks in the desert: talk to Clyde, at the oasis. There are 25 fish and you need 20."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/stellar-blade-guide-alle-fische-angeln/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/stellar-blade-how-to-fish"}
+      ]
+    },
+    {
+      "achievement": "25_KillCharacter_AllNative",
+      "missable": true,
+      "tip": {"fr": "Il y a 67 fiches. Presque toutes viennent en explorant, mais pas les toutes dernières : elles dépendent de la façon dont tu finis l'histoire.", "en": "There are 67 entries. Almost all come from exploring, but not the very last ones: they depend on how you finish the story."},
+      "spoiler": {"fr": "Remplis la jauge de Lily avant la dernière mission pour ouvrir une zone secrète et ses ennemis.", "en": "Fill Lily's gauge before the last mission to open a secret area and its enemies."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/stellar-blade-trophaeen-guide/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/stellar-blade-naytiba-researcher-trophy/"}
+      ]
+    },
+    {
+      "achievement": "26_Activate_AllCamp",
+      "missable": true,
+      "tip": {"fr": "Fais le tour des zones avant la dernière mission : le jeu te prévient quand tu ne pourras plus voyager.", "en": "Go round every area before the last mission: the game warns you when you will no longer be able to travel."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/stellar-blade-trophaeen-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/stellar-blade-what-is-the-point-of-no-return"}
+      ]
+    },
+    {
+      "achievement": "33_CompleteQuest_Enya",
+      "missable": true,
+      "tip": {"fr": "C'est une suite de quêtes annexes : finis-les avant la dernière mission.", "en": "It is a series of side quests: finish them before the last mission."},
+      "spoiler": {"fr": "Elle commence en parlant à Su, dans le bar de Xion.", "en": "It starts by talking to Su, in the bar in Xion."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/stellar-blade-trophaeen-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-can-locations-in-stellar-blade/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/stellar-blade-what-is-the-point-of-no-return"}
+      ]
+    },
+    {
+      "achievement": "34_CompleteQuest_Kaya",
+      "missable": true,
+      "tip": {"fr": "C'est une suite de quêtes annexes : finis-les avant la dernière mission.", "en": "It is a series of side quests: finish them before the last mission."},
+      "spoiler": {"fr": "Elle commence chez Sisters' Junk, à Xion, où tu rencontres Kaya.", "en": "It starts at Sisters' Junk, in Xion, where you meet Kaya."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/stellar-blade-trophaeen-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/stellar-blade-the-scavengers-story-side-quest-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/stellar-blade-what-is-the-point-of-no-return"}
+      ]
+    },
+    {
+      "achievement": "35_CompleteQuest_Digger",
+      "missable": true,
+      "tip": {"fr": "C'est une suite de quêtes annexes : finis-les avant la dernière mission.", "en": "It is a series of side quests: finish them before the last mission."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/stellar-blade-trophaeen-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/stellar-blade-what-is-the-point-of-no-return"}
+      ]
+    },
+    {
+      "achievement": "41_CharKill_TachySkill",
+      "tip": {"fr": "Le pouvoir nécessaire arrive tout seul avec l'histoire.", "en": "The power you need comes on its own with the story."},
+      "spoiler": {"fr": "Tu l'obtiens dans la zone Matrice 11.", "en": "You get it around the Matrix 11 area."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/stellar-blade-trophaeen-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-skill-points-in-stellar-blade/"}
+      ]
+    }
+  ]
+}
