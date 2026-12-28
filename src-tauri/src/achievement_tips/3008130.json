@@ -1,7 +1,7 @@
 {
   "appid": 3008130,
   "game": "Dying Light: The Beast",
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "hidden": {
     "ACH_1": {"fr": "Enfin libre", "en": "Free at Last"},
     "ACH_2": {"fr": "Nouveaux copains", "en": "New Friends"},
@@ -21,6 +21,47 @@
     "ACH_36": {"fr": "Avancer malgré tout", "en": "Pushing Through"}
   },
   "tips": [
+    {
+      "achievement": "ACH_9",
+      "tip": {"fr": "Joue la nuit et enchaîne les quêtes annexes : l'expérience gagnée est doublée dans le noir.", "en": "Play at night and work through the side quests: the experience you earn is doubled in the dark."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-unlock-every-achievement-in-dying-light-the-beast/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dying-light-the-beast-guide-how-to-farm-xp-and-unlock-all-skills-quickly"}
+      ]
+    },
+    {
+      "achievement": "ACH_10",
+      "tip": {"fr": "Les points de bête ne viennent pas de l'expérience : chaque Chimère vaincue en donne. Les affronter toutes au fil de l'histoire suffit.", "en": "Beast points do not come from experience: each Chimera you defeat gives some. Facing all of them through the story is enough."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-unlock-every-achievement-in-dying-light-the-beast/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/beast-power-full-guide-dying-light-the-beast/"}
+      ]
+    },
+    {
+      "achievement": "ACH_18",
+      "tip": {"fr": "Attire-le près d'une zone sûre : les lampes à UV le brûlent pendant que tu frappes.", "en": "Lure it close to a safe zone: the UV lights burn it while you strike."},
+      "spoiler": {"fr": "Il sort la nuit. Si le combat tourne mal, rentre dans la zone sûre.", "en": "It comes out at night. If the fight goes badly, step back into the safe zone."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-unlock-every-achievement-in-dying-light-the-beast/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dying-light-the-beast-guide-how-to-farm-xp-and-unlock-all-skills-quickly"}
+      ]
+    },
+    {
+      "achievement": "ACH_19",
+      "tip": {"fr": "Répare dès que tu peux au lieu de jeter tes armes, et ramasse les pièces partout où tu passes.", "en": "Repair whenever you can instead of throwing weapons away, and pick up parts everywhere you go."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-unlock-every-achievement-in-dying-light-the-beast/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/dying-light-the-beast-tips-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_21",
+      "tip": {"fr": "Garde le mode Bête pour les hordes. La jauge se remplit quand tu donnes des coups et quand tu en prends.", "en": "Save Beast Mode for hordes. The bar fills when you land hits and when you take them."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-unlock-every-achievement-in-dying-light-the-beast/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/beast-power-full-guide-dying-light-the-beast/"}
+      ]
+    },
     {
       "achievement": "ACH_25",
       "tip": {"fr": "Il y en a onze.", "en": "There are eleven."},

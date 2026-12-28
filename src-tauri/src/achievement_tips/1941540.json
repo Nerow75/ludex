@@ -1,7 +1,7 @@
 {
   "appid": 1941540,
   "game": "Mafia: The Old Country",
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "hidden": {
     "Achievement_2_Id": {"fr": "Invitée d'honneur", "en": "Guest of Honor"},
     "Achievement_3_Id": {"fr": "Forza San Celeste", "en": "Forza San Celeste"},
@@ -31,6 +31,50 @@
     "Achievement_45_Id": {"fr": "Domination des Mystery Fox", "en": "Mystery Fox Domination"}
   },
   "tips": [
+    {
+      "achievement": "Achievement_19_Id",
+      "tip": {"fr": "Les éliminations silencieuses sont permises, tant que personne ne donne l'alerte. Si on te voit, recharge aussitôt la dernière sauvegarde.", "en": "Silent takedowns are allowed, as long as nobody raises the alarm. If you are seen, reload the last save right away."},
+      "spoiler": {"fr": "C'est la villa du chapitre 5, jusqu'au bureau.", "en": "It is the villa in chapter 5, all the way to the study."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/mafia-the-old-country-trophaeen/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/547456/article/mafia-the-old-country-dont-get-caught-at-the-villa-fantasma-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_22_Id",
+      "tip": {"fr": "Avant de rejoindre Luca, suis l'objectif facultatif, le marqueur blanc.", "en": "Before joining Luca, follow the optional objective, the white marker."},
+      "spoiler": {"fr": "C'est au tout début du chapitre 3 : le marqueur mène au jardin.", "en": "It is at the very start of chapter 3: the marker leads to the garden."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/mafia-the-old-country-trophaeen/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/mafia-the-old-country-garden-rendezvous-trophy-achievement-guide-chapter-3"}
+      ]
+    },
+    {
+      "achievement": "Achievement_32_Id",
+      "tip": {"fr": "Cinq fois chaque action, avec chaque type de couteau. Le Scannaturi se lance, le Rasolu achève un ennemi d'un coup pendant un combat.", "en": "Five times each action, with each type of knife. The Scannaturi is thrown, the Rasolu finishes an enemy in one hit during a fight."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/mafia-the-old-country-trophy-guide-how-to-get-platinum/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/mafia-the-old-country-live-by-the-blade-trophy-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_35_Id",
+      "tip": {"fr": "Tout se joue sur un tir, à la fin du chapitre 5 : vise à côté.", "en": "It all comes down to one shot, at the end of chapter 5: aim to the side."},
+      "spoiler": {"fr": "Tire dans le sol au lieu de tuer le prisonnier. La scène qui suit finit mal, c'est normal : le succès tombe quand même.", "en": "Shoot the ground instead of killing the prisoner. The scene that follows ends badly, which is normal: the achievement still unlocks."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/mafia-the-old-country-trophaeen/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/547456/article/mafia-the-old-country-dont-get-caught-at-the-villa-fantasma-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_44_Id",
+      "tip": {"fr": "Tape le bon code sans avoir ramassé la note qui le donne.", "en": "Enter the right code without picking up the note that gives it."},
+      "spoiler": {"fr": "Le plus tôt possible : le coffre de la ferme, au chapitre 3, s'ouvre avec 10-20-30.", "en": "The earliest chance: the safe at the farm, in chapter 3, opens with 10-20-30."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/mafia-the-old-country-trophy-guide-how-to-get-platinum/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-3-pizzu-walkthrough"}
+      ]
+    },
     {
       "achievement": "Achievement_45_Id",
       "tip": {"fr": "Il y en a 50. La plupart se trouvent en balade libre, mais quelques-uns n'existent que pendant certains chapitres.", "en": "There are 50. Most can be found in free roam, but a few only exist during certain chapters."},

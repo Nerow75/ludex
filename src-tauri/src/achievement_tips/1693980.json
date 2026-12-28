@@ -1,0 +1,148 @@
+{
+  "appid": 1693980,
+  "game": "Dead Space",
+  "checked": "2026-12-28",
+  "hidden": {
+    "ach38": {"fr": "Droit vers l’ennemi", "en": "Front Toward Enemy"},
+    "ach39": {"fr": "Virtuose du Ze-Ball", "en": "Z-Baller"},
+    "ach40": {"fr": "Peng, encore et toujours !", "en": "There's Always Peng!"},
+    "ach41": {"fr": "Accès illimité", "en": "Full Clearance"},
+    "ach42": {"fr": "Force brute", "en": "Brute Force"},
+    "ach43": {"fr": "Extermination", "en": "Exterminator"},
+    "ach44": {"fr": "Dégage de là !", "en": "Get Off My Ship!"},
+    "ach45": {"fr": "Proie vaine", "en": "Mindless Prey"},
+    "ach46": {"fr": "Marquage", "en": "Marked"},
+    "ach47": {"fr": "Réunion", "en": "Reunion"}
+  },
+  "tips": [
+    {
+      "achievement": "ach13",
+      "missable": true,
+      "tip": {"fr": "C'est la mission annexe « Premeditated Malpractice » (nom anglais). Finis-la avant la fin de l'épisode 11.", "en": "This is the side mission \"Premeditated Malpractice\". Finish it before the end of chapter 11."},
+      "spoiler": {"fr": "Récupère l'échantillon après avoir gelé le Chasseur et analyse-le à l'infirmerie. Suis ensuite les enregistrements : le pont minier, derrière des caisses à déplacer, puis la passerelle, puis le laboratoire de l'hydroponie.", "en": "Pick up the sample after freezing the Hunter and scan it in Medical. Then follow the recordings: the Mining Deck, behind crates you have to move, then the Bridge, then the Hydroponics lab."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-space-remake-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/dead-space-remake-report-on-the-bridge-location/"}
+      ]
+    },
+    {
+      "achievement": "ach14",
+      "missable": true,
+      "tip": {"fr": "La mission annexe commence dans l'épisode 2, avec le journal posé dans le bureau de Nicole, et se termine au plus tôt dans l'épisode 10.", "en": "The side mission starts in chapter 2, with the log in Nicole's office, and ends in chapter 10 at the earliest."},
+      "spoiler": {"fr": "Aux urgences, dirige le courant vers la douche puis tire la cloison avec la télékinésie. La suite est dans l'épisode 3 (ingénierie), l'épisode 7 (pont minier) et l'épisode 10 (quartiers de l'équipage).", "en": "In the emergency room, send the power to the shower, then pull the wall away with Kinesis. The rest is in chapter 3 (Engineering), chapter 7 (Mining Deck) and chapter 10 (Crew Deck)."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-space-remake-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/433248/article/dead-space-remake-scientific-methods-side-mission-walkthrough-whole-again-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach16",
+      "tip": {"fr": "C'est la même difficulté que le mode Difficile, mais avec une seule sauvegarde, et mourir met fin au défi. Fais d'abord une partie en Difficile et note les passages qui te tuent.", "en": "It is as hard as Hard mode, but with a single save, and dying ends the challenge. Play through on Hard first and note the spots that kill you."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-space-remake-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/440397/article/dead-space-remake-impossible-mode-tips/"}
+      ]
+    },
+    {
+      "achievement": "ach18",
+      "missable": true,
+      "tip": {"fr": "Sept armes à trouver dans le vaisseau. Dès que ton niveau de sécurité monte, retourne ouvrir les pièces verrouillées : plusieurs armes y sont.", "en": "Seven weapons to find aboard the ship. As soon as your security clearance goes up, go back and open the locked rooms: several weapons are inside."},
+      "spoiler": {"fr": "Cutter plasma épisode 1, arme d'assaut épisode 2, découpeur et lance-flammes épisode 3, choc laser épisode 4, trancheur épisode 5, méga-PK épisode 6.", "en": "Plasma Cutter in chapter 1, Pulse Rifle in chapter 2, Ripper and Flamethrower in chapter 3, Contact Beam in chapter 4, Line Gun in chapter 5, Force Gun in chapter 6."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-space-remake-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/433264/article/dead-space-remake-all-weapon-locations-full-arsenal-achievement/"}
+      ]
+    },
+    {
+      "achievement": "ach19",
+      "tip": {"fr": "Trois améliorations par arme, 21 en tout. Plusieurs sont derrière des portes que seul le niveau de sécurité le plus haut ouvre.", "en": "Three upgrades per weapon, 21 in all. Several sit behind doors that only the highest security clearance opens."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/dead-space-remake-trophaeen/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/434538/article/dead-space-remake-all-weapon-upgrades-built-to-order-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach26",
+      "tip": {"fr": "Range toutes les autres armes au stockage : le jeu te donne alors surtout des munitions de cutter plasma.", "en": "Put every other weapon in storage: the game then mostly gives you Plasma Cutter ammo."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-space-remake-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/434815/article/dead-space-remake-how-to-manipulate-item-drops-get-ammo-you-want-earn-more-money-in-game/"}
+      ]
+    },
+    {
+      "achievement": "ach30",
+      "missable": true,
+      "tip": {"fr": "Regarde bien dans chaque pièce, surtout pendant l'épisode 9 : l'endroit ne se revisite pas.", "en": "Look carefully in every room, above all during chapter 9: you cannot come back to that place."},
+      "spoiler": {"fr": "Le plan du grand kit de soins est à l'infirmerie de l'USM Valor.", "en": "The large med pack schematic is in the infirmary of the USM Valor."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/dead-space-schematics-guide-power-to-isaac/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/437215/article/dead-space-remake-front-toward-enemy-trophy-guide-shooting-gallery-location/"}
+      ]
+    },
+    {
+      "achievement": "ach34",
+      "tip": {"fr": "Attrape une barre de métal avec la télékinésie et tire-la sur un ennemi.", "en": "Grab a metal bar with Kinesis and fire it at an enemy."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-space-remake-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/dead-space-remake-trophaeen/"}
+      ]
+    },
+    {
+      "achievement": "ach38",
+      "missable": true,
+      "tip": {"fr": "Cherche-le dans l'épisode 9 et active le panneau de la salle : tu ne pourras pas revenir après.", "en": "Look for it in chapter 9 and use the panel in the room: you cannot come back afterwards."},
+      "spoiler": {"fr": "Il est sur l'USM Valor, au fond de l'armurerie, en face de la porte d'entrée. Au milieu de l'exercice, des nécromorphes entrent : tue-les tous.", "en": "It is aboard the USM Valor, through the armory, across from the way in. Partway through, necromorphs burst in: kill them all."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-space-remake-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/437215/article/dead-space-remake-front-toward-enemy-trophy-guide-shooting-gallery-location/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/dead-space-remake-trophaeen/"}
+      ]
+    },
+    {
+      "achievement": "ach39",
+      "tip": {"fr": "Le terrain est accessible à partir de l'épisode 10. Il faut 220 points au niveau 6.", "en": "The court opens in chapter 10. You need 220 points on level 6."},
+      "spoiler": {"fr": "Place-toi au centre et garde la visée levée pour attraper les balles tout de suite. Vise surtout les trous qui brillent, ils rapportent plus.", "en": "Float in the center and keep aiming so you grab the balls right away. Go for the glowing holes, they pay more."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-space-remake-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/437235/article/dead-space-remake-z-baller-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach40",
+      "tip": {"fr": "Il se trouve vers la fin du jeu, dans un casier caché par des caisses.", "en": "It is near the end of the game, in a locker hidden by crates."},
+      "spoiler": {"fr": "Épisode 11, dans la soute : descends par le petit ascenseur, puis dégage les caisses avec la télékinésie pour ouvrir le casier. Il se revend 30 000 crédits.", "en": "Chapter 11, in the Cargo Bay: take the small elevator down, then clear the crates with Kinesis to open the locker. It sells for 30,000 credits."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-space-remake-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/433262/article/dead-space-remake-peng-treasure-location-theres-always-peng-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach41",
+      "missable": true,
+      "tip": {"fr": "Une mission annexe de l'épisode 4 te fait chercher sept RIG. Finis-la avant la fin de l'épisode 11.", "en": "A side mission from chapter 4 sends you after seven RIGs. Finish it before the end of chapter 11."},
+      "spoiler": {"fr": "Le premier RIG se prend dès l'épisode 3, dans le vide : pars à gauche, à l'opposé de l'ingénierie. Une fois les sept trouvés, retourne au terminal du Captain's Nest.", "en": "The first RIG can be picked up as early as chapter 3, out in the vacuum: go left, away from Engineering. Once you have all seven, return to the terminal in the Captain's Nest."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/433250/article/dead-space-remake-you-are-not-authorized-full-clearance-side-mission-walkthrough-full-clearance-achievement-guide/"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/dead-space-full-clearance-guide-master-override-you-are-not-authorized/"}
+      ]
+    },
+    {
+      "achievement": "ach46",
+      "tip": {"fr": "Impossible pendant une première partie : il faut une nouvelle partie+.", "en": "Not possible on a first run: you need New Game Plus."},
+      "spoiler": {"fr": "Le premier fragment est dès le début, dans la baie de maintenance, près du contrôle du tram. Il y en a douze.", "en": "The first fragment is right at the start, in the maintenance bay near tram control. There are twelve of them."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-space-remake-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/dead-space-marker-fragments-guide-how-to-get-the-alternate-ending/"}
+      ]
+    },
+    {
+      "achievement": "ach47",
+      "tip": {"fr": "Uniquement en nouvelle partie+, et il y a des objets à réunir avant la fin.", "en": "Only in New Game Plus, and there are items to gather before the end."},
+      "spoiler": {"fr": "Trouve les douze fragments, puis place-les dans le bureau du capitaine, dans les quartiers de l'équipage. Termine ensuite la partie.", "en": "Find all twelve fragments, then place them in the captain's office, on the Crew Deck. Then finish the run."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-space-remake-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/dead-space-marker-fragments-guide-how-to-get-the-alternate-ending/"}
+      ]
+    }
+  ]
+}

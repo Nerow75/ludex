@@ -1,0 +1,105 @@
+{
+  "appid": 934700,
+  "game": "Dead Island 2",
+  "checked": "2026-12-28",
+  "hidden": {
+    "ach_welcome_to_hell_a": {"fr": "Bienvenue en enfer", "en": "Welcome To Hell-A"},
+    "ach_hotel_california": {"fr": "Hotel California", "en": "Hotel California"},
+    "ach_star_performance": {"fr": "Assistance à l'assistant", "en": "Personal Assistant Personally Assisted"},
+    "ach_ammo_ran": {"fr": "La Gutte de trop", "en": "Git Gutte!"},
+    "ach_her_name_was_lola": {"fr": "Avec des amis comme ça", "en": "Friends Like These"},
+    "ach_a_day_in_the_beach": {"fr": "Docteur Reed, je présume ?", "en": "Dr. Reed, I Presume?"},
+    "ach_doctor_i_am_butcho": {"fr": "Gros nez rouge", "en": "But Doctor, I Am Butcho"},
+    "ach_fetch_me_a_tisha": {"fr": "La vérité si je meurs", "en": "Can't Handle the Truth"},
+    "ach_get_to_the_chopper": {"fr": "C'est comme le vélo", "en": "Like Riding a Bike"},
+    "ach_metropolitan": {"fr": "Patton de velours", "en": "A Patton Emerges"},
+    "ach_thesacrifice": {"fr": "Vraie nature", "en": "Our True Nature"},
+    "ach_the_vcla": {"fr": "Allez les Lynx !", "en": "Go, Bobcats!"},
+    "ach_ayeaye_captain_vixen": {"fr": "Nouveaux et étranges", "en": "Make it So"},
+    "ach_magnum_opus": {"fr": "Cheval de barbaque", "en": "Gore Horse"},
+    "ach_internet_famous": {"fr": "Star d'Internet", "en": "Internet Famous"},
+    "ach_mind_over_monster": {"fr": "Concentré d'humanité", "en": "Humanity Distilled"},
+    "ach_salvation": {"fr": "Complètement malade", "en": "Down with the Sickness"},
+    "ach_good_eyesight": {"fr": "Vice de forme", "en": "Not Even My Final Form"},
+    "ach_brink_of_success": {"fr": "Rejoins-nous", "en": "One of Us"},
+    "ach_pork_chops": {"fr": "Émincé de porc", "en": "Pork Chopped"},
+    "ach_dark_magic": {"fr": "Tout ce qu'il faudra", "en": "Whatever It Takes"},
+    "ach_gardening_tools": {"fr": "Horde et Jardin", "en": "Lawn and Order"},
+    "ach_that_was_close": {"fr": "Battement battu", "en": "Drop The Beat"},
+    "ach_helping_out": {"fr": "Pas de rappel", "en": "No Encores"},
+    "ach_whoops_did_i_do_that": {"fr": "Trois gouttes de sang", "en": "Three's a Crowd"},
+    "ach_im_doing_my_part": {"fr": "Nettoyage d'après festival", "en": "Festival Clean Up Simulator"},
+    "ach_revenant_slayer": {"fr": "Fallait rester mort", "en": "Shoulda Stayed Dead"}
+  },
+  "tips": [
+    {
+      "achievement": "ach_the_vcla",
+      "tip": {"fr": "C'est une suite de quêtes annexes, dont la fin ne s'ouvre qu'après l'histoire principale.", "en": "It is a chain of side quests, and the last ones only open after the main story."},
+      "spoiler": {"fr": "Suis les quêtes de Hana : la première s'appelle « The Rav-Ages of Caustic-X » en anglais.", "en": "Follow Hana's quests: the first one is The Rav-Ages of Caustic-X."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-island-2-complete-trophy-and-achievement-guide"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/dead-island-2-go-bobcats-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "ach_ayeaye_captain_vixen",
+      "tip": {"fr": "C'est une suite de quêtes annexes, à finir après l'histoire principale.", "en": "It is a chain of side quests, to finish after the main story."},
+      "spoiler": {"fr": "La dernière se passe sur Hollywood Boulevard et s'appelle « Beacon of Hope » en anglais.", "en": "The last one takes place on Hollywood Boulevard and is called Beacon of Hope."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-island-2-complete-trophy-and-achievement-guide"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/dead-island-2-make-it-so-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "ach_magnum_opus",
+      "tip": {"fr": "Sept quêtes à la suite, où l'on te demande des morceaux de zombies. Ramasse tout ce que tu peux en chemin.", "en": "Seven quests in a row that ask you for zombie parts. Pick up everything you can along the way."},
+      "spoiler": {"fr": "C'est la série « Body Art » de Francesca, à Beverly Hills.", "en": "It is Francesca's Body Art series, in Beverly Hills."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-island-2-complete-trophy-and-achievement-guide"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/dead-island-2-gore-horse-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "ach_internet_famous",
+      "tip": {"fr": "Trois quêtes annexes, réparties sur toute la partie. La dernière attend la fin de l'histoire.", "en": "Three side quests, spread over the whole game. The last one waits for the end of the story."},
+      "spoiler": {"fr": "La première est à Bel-Air, dans la villa GOAT Pen, après la quête « Call the Cavalry » (nom anglais).", "en": "The first is in Bel-Air, at the GOAT Pen, after the Call the Cavalry quest."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-island-2-complete-trophy-and-achievement-guide"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/dead-island-2-internet-famous-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "ach_big_name_in_town",
+      "tip": {"fr": "Rien ne se perd : après l'histoire, tu peux revenir faire toutes les quêtes annexes, et de nouvelles apparaissent.", "en": "Nothing is lost: after the story you can come back for every side quest, and new ones appear."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/dead-island-2-trophaeen-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-island-2-complete-trophy-and-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "ach_good_eyesight",
+      "tip": {"fr": "Attends la fin de l'histoire, quand un endroit en regorge. Approche sans te faire voir.", "en": "Wait until the story is over, when one spot is full of them. Get close without being seen."},
+      "spoiler": {"fr": "Vise la tête avec un fusil puissant avant qu'il te repère.", "en": "Aim for the head with a strong rifle before it notices you."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-island-2-complete-trophy-and-achievement-guide"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/dead-island-2-not-even-my-final-form-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "ach_doom_buddies",
+      "tip": {"fr": "Impossible en solo : joue avec d'autres joueurs. N'importe quelle quête compte.", "en": "Not possible solo: play with other people. Any quest counts."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/dead-island-2-trophaeen-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-island-2-complete-trophy-and-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "ach_impressive_aim",
+      "tip": {"fr": "Lance une arme légère, comme un couteau, sur un zombie immobile ou lent.", "en": "Throw a light weapon, such as a knife, at a zombie that stands still or moves slowly."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-island-2-complete-trophy-and-achievement-guide"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/dead-island-2-donk-trophy-guide"}
+      ]
+    }
+  ]
+}
