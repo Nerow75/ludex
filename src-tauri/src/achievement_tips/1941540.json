@@ -1,0 +1,51 @@
+{
+  "appid": 1941540,
+  "game": "Mafia: The Old Country",
+  "checked": "2026-12-27",
+  "hidden": {
+    "Achievement_2_Id": {"fr": "Invitée d'honneur", "en": "Guest of Honor"},
+    "Achievement_3_Id": {"fr": "Forza San Celeste", "en": "Forza San Celeste"},
+    "Achievement_4_Id": {"fr": "Entreprise familiale", "en": "The Family Business"},
+    "Achievement_5_Id": {"fr": "Escapade sur la côte", "en": "A Trip to the Coast"},
+    "Achievement_6_Id": {"fr": "Bienvenue dans la famille", "en": "This Thing of Ours"},
+    "Achievement_7_Id": {"fr": "Lira pour lira", "en": "Lira for Lira"},
+    "Achievement_8_Id": {"fr": "Victoire", "en": "Everything’s Golden"},
+    "Achievement_9_Id": {"fr": "Le rat", "en": "The Rat"},
+    "Achievement_10_Id": {"fr": "Arrêt complet", "en": "Total Shutdown"},
+    "Achievement_11_Id": {"fr": "Fini de courir", "en": "No More Running"},
+    "Achievement_12_Id": {"fr": "Terrain neutre", "en": "Neutral Ground"},
+    "Achievement_13_Id": {"fr": "Le soldat le plus dévoué", "en": "Most Dutiful Soldier"},
+    "Achievement_14_Id": {"fr": "Tout ce que tu mérites", "en": "Everything you Deserve"},
+    "Achievement_15_Id": {"fr": "Une seule issue", "en": "Only One Way Out"},
+    "Achievement_19_Id": {"fr": "Fantasma", "en": "Fantasma"},
+    "Achievement_20_Id": {"fr": "Assassin silencieux", "en": "Silent Hunter"},
+    "Achievement_21_Id": {"fr": "Départ chaotique", "en": "Trail of Destruction"},
+    "Achievement_22_Id": {"fr": "Rendez-vous au jardin", "en": "Garden Rendezvous"},
+    "Achievement_23_Id": {"fr": "Adversaire de taille", "en": "Worthy Opponent"},
+    "Achievement_24_Id": {"fr": "L'homme le plus rapide de Sicile", "en": "Fastest Man in Sicily"},
+    "Achievement_27_Id": {"fr": "Pas si vite", "en": "Not So Fast"},
+    "Achievement_29_Id": {"fr": "Vulpi Misteriusa", "en": "Vulpi Misteriusa"},
+    "Achievement_31_Id": {"fr": "À toute vapeur", "en": "Full Steam Ahead"},
+    "Achievement_35_Id": {"fr": "Homme d'honneur", "en": "Man of Honor"},
+    "Achievement_37_Id": {"fr": "À l'ancienne", "en": "The Old Ways"},
+    "Achievement_45_Id": {"fr": "Domination des Mystery Fox", "en": "Mystery Fox Domination"}
+  },
+  "tips": [
+    {
+      "achievement": "Achievement_45_Id",
+      "tip": {"fr": "Il y en a 50. La plupart se trouvent en balade libre, mais quelques-uns n'existent que pendant certains chapitres.", "en": "There are 50. Most can be found in free roam, but a few only exist during certain chapters."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/mafia-the-old-country-all-mystery-fox-locations"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mafia-the-old-country-all-mystery-fox-locations"}
+      ]
+    },
+    {
+      "achievement": "Achievement_46_Id",
+      "tip": {"fr": "Compte 143 objets en tout. Inutile de tout ramasser en suivant l'histoire : la plupart se reprennent ensuite en balade libre.", "en": "Expect 143 items in all. No need to grab everything during the story: most can be collected later in free roam."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/mafia-the-old-country-guide-a-full-100percent-walkthrough"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mafia-the-old-country-all-collectibles"}
+      ]
+    }
+  ]
+}

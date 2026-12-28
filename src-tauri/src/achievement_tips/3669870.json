@@ -1,0 +1,81 @@
+{
+  "appid": 3669870,
+  "game": "Control Resonant",
+  "checked": "2026-12-27",
+  "hidden": {
+    "NEW_ACHIEVEMENT_1_0": {"fr": "Artiste de rue", "en": "Graffiti Artist"},
+    "NEW_ACHIEVEMENT_1_1": {"fr": "On répète, on réfracte", "en": "Repeating, Refracting"},
+    "NEW_ACHIEVEMENT_1_2": {"fr": "Couper le mal à la racine", "en": "Stop it at the Source"},
+    "NEW_ACHIEVEMENT_1_3": {"fr": "Le premier lien", "en": "The First Link"},
+    "NEW_ACHIEVEMENT_1_4": {"fr": "Retrouvailles", "en": "Sibling Reunion"},
+    "NEW_ACHIEVEMENT_1_5": {"fr": "La catastrophe du DN", "en": "Enemy of My Enemy"},
+    "NEW_ACHIEVEMENT_1_6": {"fr": "Sauvetage", "en": "Rescue Mission"},
+    "NEW_ACHIEVEMENT_1_7": {"fr": "Libération honorable", "en": "Honorable Discharge"},
+    "NEW_ACHIEVEMENT_1_8": {"fr": "Reconfiguration astrale", "en": "Astral Reconfiguration"},
+    "NEW_ACHIEVEMENT_1_9": {"fr": "Croissance maligne", "en": "Insidious Growth"},
+    "NEW_ACHIEVEMENT_1_10": {"fr": "Trépas thermique", "en": "Thermal Termination"},
+    "NEW_ACHIEVEMENT_1_11": {"fr": "Rideau !", "en": "Curtain Fall"},
+    "NEW_ACHIEVEMENT_1_12": {"fr": "Libération artistique", "en": "Artistic Liberation"},
+    "NEW_ACHIEVEMENT_1_18": {"fr": "Préparation", "en": "Combat Readiness"},
+    "NEW_ACHIEVEMENT_1_23": {"fr": "Sois qui tu veux être", "en": "Be What You Want to Be"},
+    "NEW_ACHIEVEMENT_1_36": {"fr": "Fan des profondeurs", "en": "Love to Deep Dive"},
+    "NEW_ACHIEVEMENT_1_43": {"fr": "Protocole d'achèvement", "en": "Finalization Protocol"},
+    "NEW_ACHIEVEMENT_1_47": {"fr": "Para-utilitaire", "en": "Parautilitarian"},
+    "NEW_ACHIEVEMENT_1_48": {"fr": "Acceptation automatique", "en": "Assigned to Accept"}
+  },
+  "tips": [
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_22",
+      "tip": {"fr": "Il faut finir toutes les histoires d'objets altérés, y compris celle des appareils photo qui te surveillent.", "en": "You must finish every Altered Item story, including the one with the cameras watching you."},
+      "spoiler": {"fr": "Il y a 14 appareils photo : approche-les par-derrière.", "en": "There are 14 cameras: approach them from behind."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-freeze-frame-walkthrough-all-14-camera-locations/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-camera-locations-in-control-resonant/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_23",
+      "missable": true,
+      "tip": {"fr": "À chaque fois, choisis le mot qui rime avec la fin de la phrase chantée. Une seule erreur et c'est perdu : reprends alors la sauvegarde.", "en": "Every time, pick the word that rhymes with the end of the sung line. One mistake and it is lost: reload your save then."},
+      "spoiler": {"fr": "En anglais, dans l'ordre : Gasoline, Stress, So fleeting, Too long, Move, Fear, Everything, Higher and higher, Shout.", "en": "In order: Gasoline, Stress, So fleeting, Too long, Move, Fear, Everything, Higher and higher, Shout."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-karaoke-answers-be-what-you-want-to-be-trophy-guide/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-the-party-wont-stop-quest-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_27",
+      "tip": {"fr": "Cherche l'icône de patte blanche sur la carte, une fois dans chaque zone.", "en": "Look for the white paw icon on the map, once in every zone."},
+      "spoiler": {"fr": "C'est une petite chienne qui a perdu sa peluche. Rapporte-la dans son panier dans les sept zones, puis retrouve-la dans l'Intervalle.", "en": "It is a small dog who lost her plush toy. Bring it back to her bed in all seven zones, then meet her in the Gap."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-all-mysterious-dog-locations/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-every-dog-has-her-day-dog-and-toy-locations/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_28",
+      "tip": {"fr": "Il y en a six, cachées dans des commerces ordinaires. Chacune s'ouvre avec une petite énigme.", "en": "There are six, hidden inside ordinary shops. Each one opens with a small puzzle."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-all-secret-hideout-locations/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-hidden-rooms-secret-puzzles-in-control-resonant-backroom-espionage-trophy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_33",
+      "tip": {"fr": "Il te faut le pouvoir de contrôle, que tu n'obtiens que tard dans le jeu.", "en": "You need the Command power, which you only get late in the game."},
+      "spoiler": {"fr": "Il vient du boss de l'Inconnu.", "en": "It comes from the boss of the Unknown."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/psychic-domination-trophy-achievement-guide-control-resonant/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-trophy-guide-all-five-resonants-and-missable-rewards/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_34",
+      "tip": {"fr": "Achète d'abord le talent Dominance, puis exécute les ennemis sonnés les uns après les autres. L'aide « vacillement en un coup » ne bloque pas le succès.", "en": "Buy the Dominance talent first, then execute staggered enemies one after another. The \"One-Hit Falters\" assist does not block the achievement."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-intense-precision-trophy-walkthrough/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-how-to-unlock-the-intense-precision-trophy/"}
+      ]
+    }
+  ]
+}

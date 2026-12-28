@@ -1,0 +1,123 @@
+{
+  "appid": 1449110,
+  "game": "The Outer Worlds 2",
+  "checked": "2026-12-27",
+  "hidden": {
+    "NEW_ACHIEVEMENT_1_11": {"fr": "Capturer l’Archive à la dure", "en": "Capture The Archive The Hard Way"},
+    "NEW_ACHIEVEMENT_1_17": {"fr": "Flâneur des failles", "en": "Rift Drifter"},
+    "NEW_ACHIEVEMENT_1_18": {"fr": "Calibre maximal", "en": "Maximum Gun"},
+    "NEW_ACHIEVEMENT_1_19": {"fr": "OA : objectifs accomplis", "en": "OA: Objectives Accomplished"},
+    "NEW_ACHIEVEMENT_1_20": {"fr": "AC : tout terminé", "en": "AC: All Complete"},
+    "NEW_ACHIEVEMENT_1_21": {"fr": "Coopération corporative", "en": "Corporation Cooperation"},
+    "NEW_ACHIEVEMENT_1_22": {"fr": "Un fantôme dans la faille", "en": "A Stiff In The Rift"},
+    "NEW_ACHIEVEMENT_1_23": {"fr": "Big bang bazar", "en": "Go Out With A Bang"},
+    "NEW_ACHIEVEMENT_1_24": {"fr": "Le vol du papillon, la piqûre de l’abeille", "en": "Float Like A Butterfly, Sting Like A Bee"},
+    "NEW_ACHIEVEMENT_1_25": {"fr": "GARY glaçant guerroyant", "en": "Scary GARY Adversary"},
+    "NEW_ACHIEVEMENT_1_26": {"fr": "Danse danse défiguration", "en": "Dance Dance Disfiguration"},
+    "NEW_ACHIEVEMENT_1_27": {"fr": "Homicide ad hominem", "en": "Ad Hominem Homicide"},
+    "NEW_ACHIEVEMENT_1_28": {"fr": "Arrêtez de vous frapper", "en": "Stop Hitting Yourself"},
+    "NEW_ACHIEVEMENT_3_5": {"fr": "Bourreau des cœurs", "en": "Winning Hearts and Heads"},
+    "NEW_ACHIEVEMENT_3_8": {"fr": "Aventures scientifiques quantifiées", "en": "SA Quarterlies Quantified"},
+    "NEW_ACHIEVEMENT_3_9": {"fr": "Fresques plurielles à Golden Ridge", "en": "Golden Ridge Murals In Plural"},
+    "NEW_ACHIEVEMENT_3_10": {"fr": "Tours de Praetor alimentées", "en": "Praetor Towers Powered"},
+    "NEW_ACHIEVEMENT_3_11": {"fr": "Fête des journaux d’excogitation de Cloister", "en": "Cloister Excogitation Logs CEL-ebration"},
+    "NEW_ACHIEVEMENT_3_12": {"fr": "Tenue correcte exigée", "en": "Well Dressed"},
+    "NEW_ACHIEVEMENT_5_1": {"fr": "Ornithologue", "en": "Birdwatcher"},
+    "NEW_ACHIEVEMENT_5_2": {"fr": "Effets secondaires garantis", "en": "Side Effects Guaranteed"},
+    "NEW_ACHIEVEMENT_5_3": {"fr": "Superprédateur", "en": "Apex Predator"},
+    "NEW_ACHIEVEMENT_5_4": {"fr": "C’est toi le loup", "en": "Tag, You're \"It\""},
+    "NEW_ACHIEVEMENT_5_5": {"fr": "Le Barrage", "en": "The Dam"},
+    "NEW_ACHIEVEMENT_5_6": {"fr": "Mobilisé !", "en": "Mobilized!"},
+    "NEW_ACHIEVEMENT_5_7": {"fr": "La taupe", "en": "The Mole"},
+    "NEW_ACHIEVEMENT_5_8": {"fr": "Maître du jeu", "en": "Gamekeeper"},
+    "NEW_ACHIEVEMENT_5_9": {"fr": "Une fausse impression de sécurité", "en": "A False Sense of Security"},
+    "NEW_ACHIEVEMENT_5_10": {"fr": "Mon Méca à moi", "en": "The Mech is Mine"}
+  },
+  "tips": [
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_17",
+      "tip": {"fr": "Attends d'avoir l'outil qui rend les failles sûres : avant, les toucher te tue. Note celles que tu croises pour y revenir.", "en": "Wait until you have the tool that makes rifts safe: before that, touching one kills you. Note the ones you pass so you can return."},
+      "spoiler": {"fr": "L'outil est le modulateur de faille, obtenu sur Praetor pendant la quête principale.", "en": "The tool is the Rift Modulator, obtained on Praetor during the main quest."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/outer-worlds-2-complete-achievement-trophy-guide-all-48-unlocks/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-outer-worlds-2-rift-anomalies-what-they-are-and-how-to-deal-with-them/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_18",
+      "tip": {"fr": "Cette arme progresse à chaque ennemi tué avec elle. Prends-la dès le début et garde-la en main.", "en": "This weapon grows with every enemy you kill with it. Take it early and keep it in hand."},
+      "spoiler": {"fr": "Elle est à bord de l'Incognito, sous clé. Un interrupteur caché ouvre le casier sans crochetage.", "en": "It is aboard the Incognito, locked up. A hidden power switch opens the locker without lockpicking."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/outer-worlds-2-complete-achievement-trophy-guide-all-48-unlocks/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-legendary-unique-weapons-in-the-outer-worlds-2/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_21",
+      "tip": {"fr": "Reste en bons termes avec les deux camps, ne prends aucune mission qui vise l'un d'eux, et sauvegarde avant chaque négociation.", "en": "Stay on good terms with both sides, take no job that targets either of them, and save before each negotiation."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/outer-worlds-2-how-to-complete-an-equitable-arrangement-quest/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/an-equitable-arrangement-in-the-outer-worlds-2-unlock-the-finale-and-broker-the-alliance/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_22",
+      "tip": {"fr": "Sauvegarde, puis entre dans une faille sans la stabiliser : la mort est immédiate.", "en": "Save, then walk into a rift without stabilising it: death is instant."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/outer-worlds-2-complete-achievement-trophy-guide-all-48-unlocks/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-outer-worlds-2-rift-anomalies-what-they-are-and-how-to-deal-with-them/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_23",
+      "tip": {"fr": "L'arme tire un seul gros projectile : attends que trois ennemis soient serrés ou alignés.", "en": "The weapon fires a single huge projectile: wait until three enemies are packed together or lined up."},
+      "spoiler": {"fr": "L'arme se trouve dans le bâtiment EARL.", "en": "The weapon is inside the EARL building."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/outer-worlds-2-complete-achievement-trophy-guide-all-48-unlocks/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-legendary-unique-weapons-in-the-outer-worlds-2/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_26",
+      "tip": {"fr": "L'arme s'achète chez un marchand.", "en": "The weapon is sold by a vendor."},
+      "spoiler": {"fr": "Cherche-la à la station Free Market.", "en": "Look for it at Free Market Station."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/outer-worlds-2-complete-achievement-trophy-guide-all-48-unlocks/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-legendary-unique-weapons-in-the-outer-worlds-2/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_29",
+      "tip": {"fr": "L'arme demande d'abord le modulateur de faille. Vise des ennemis faibles : les plus solides résistent au rayon.", "en": "The weapon first requires the Rift Modulator. Pick weak enemies: tougher ones resist the ray."},
+      "spoiler": {"fr": "Le rayon rétrécissant est sur Paradise Island, au lieu de ponte des craboïdes (Crabble Spawning Grounds).", "en": "The Shrink Ray is on Paradise Island, at the Crabble Spawning Grounds."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/outer-worlds-2-complete-achievement-trophy-guide-all-48-unlocks/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-legendary-unique-weapons-in-the-outer-worlds-2/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_3",
+      "tip": {"fr": "Garde de quoi payer : la plupart des animaux s'achètent chez des marchands. Paradise Island en propose déjà plusieurs.", "en": "Keep some money aside: most pets are bought from vendors. Paradise Island already offers several."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/outer-worlds-2-complete-achievement-trophy-guide-all-48-unlocks/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-5-pet-locations-for-hatchling-catcher-achievement-trophy-the-outer-worlds-2/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_8",
+      "tip": {"fr": "Il y en a dix. En ramasser un premier lance une quête qui suit ta collection.", "en": "There are ten. Picking up the first one starts a quest that tracks your collection."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/outer-worlds-2-complete-achievement-trophy-guide-all-48-unlocks/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-10-science-adventure-quarterly-comics-in-the-outer-worlds-2/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_9",
+      "tip": {"fr": "Il y en a cinq, dans les stations de Tramicular de la région.", "en": "There are five, inside the Tramicular stations of the region."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/outer-worlds-2-complete-achievement-trophy-guide-all-48-unlocks/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-mural-locations-for-golden-ridge-murals-in-plural-achievement-trophy-guide-the-outer-worlds-2/"}
+      ]
+    }
+  ]
+}

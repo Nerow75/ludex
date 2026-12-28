@@ -1,0 +1,68 @@
+{
+  "appid": 1620730,
+  "game": "Hell is Us",
+  "checked": "2026-12-27",
+  "hidden": {
+    "LoadoutMaxGrade": {"fr": "Armé jusqu'aux dents", "en": "To the Teeth"},
+    "Research_CivilWar_AllItems": {"fr": "Correspondant de guerre", "en": "War Correspondent"},
+    "Research_Hadea_AllItems": {"fr": "Historien", "en": "Historian"},
+    "Research_Conspiracy_AllItems": {"fr": "Conspirationniste", "en": "Conspiracy Theorist"},
+    "Research_OrderOfTheEye_AllItems": {"fr": "Érudit", "en": "Gentleman Scholar"},
+    "Research_LymbicInvasions_AllItem": {"fr": "Démonologue", "en": "Demonologist"},
+    "Research_Vigil_AllItems": {"fr": "Secret bien gardé", "en": "Sworn to Secrecy"},
+    "Research_AllCategories_AllItems": {"fr": "Cultivé", "en": "Well-Read"},
+    "VOFK_Opened_Part02": {"fr": "Pilleur", "en": "Vault Raider"},
+    "Visit_AllMaps": {"fr": "Voyageur", "en": "Well-Travelled"},
+    "Conversation_Part02": {"fr": "Oreille attentive", "en": "Lend an Ear"},
+    "ItemPlacements": {"fr": "Maître des clés", "en": "Keymaster"},
+    "TheCorridor": {"fr": "Parcours (pas si) semé d'embûches", "en": "Long and (not so) Winding Road"},
+    "TheAPC": {"fr": "À moi", "en": "It's Mine Now"},
+    "VacationsAtTheLake": {"fr": "Épilogue", "en": "Ever After"},
+    "BaseballCaps": {"fr": "Victime de la mode", "en": "Passion for Fashion"}
+  },
+  "tips": [
+    {
+      "achievement": "GoodDeeds_Step02",
+      "tip": {"fr": "Il y en a 26. Fais-les dès que tu les croises, au fil de l'histoire, sans les remettre à la fin.", "en": "There are 26. Do them as you come across them during the story instead of leaving them for the end."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hell-is-us-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-good-deed-guides-for-man-of-the-people-trophy-hell-is-us/"}
+      ]
+    },
+    {
+      "achievement": "KillAllEnemies",
+      "tip": {"fr": "Ferme d'abord toutes les boucles : les ennemis de la zone ne reviennent plus. Fais ensuite le tour pour éliminer ceux qui restent.", "en": "Close every loop first: enemies in the area stop coming back. Then sweep the map for the ones left."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hell-is-us-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-missables-and-points-of-no-return-in-hell-is-us/"}
+      ]
+    },
+    {
+      "achievement": "Research_AllCategories_AllItems",
+      "tip": {"fr": "Rapporte régulièrement tout objet de recherche trouvé. La même démarche fait avancer les succès de chaque catégorie.", "en": "Bring back every research item you find, regularly. The same routine advances the achievements of each category."},
+      "spoiler": {"fr": "C'est Tania qui les étudie, à l'APC.", "en": "Tania studies them, at the APC."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hell-is-us-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-vault-locations-and-code-combinations-in-hell-is-us/"}
+      ]
+    },
+    {
+      "achievement": "VOFK_Opened_Part02",
+      "tip": {"fr": "Fais étudier les objets de recherche que tu ramasses : c'est ainsi que tu apprends où sont ces chambres.", "en": "Have the research items you pick up studied: that is how you learn where these vaults are."},
+      "spoiler": {"fr": "Confie-les à Tania, à l'APC.", "en": "Give them to Tania, at the APC."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hell-is-us-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-vault-locations-and-code-combinations-in-hell-is-us/"}
+      ]
+    },
+    {
+      "achievement": "Relics_Part02",
+      "tip": {"fr": "Il y en a 29. Fermer les boucles temporelles en rapporte une partie.", "en": "There are 29. Closing Timeloops gives you some of them."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hell-is-us-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/hell-is-us-relics-all-relic-locations-and-effects/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-missables-and-points-of-no-return-in-hell-is-us/"}
+      ]
+    }
+  ]
+}

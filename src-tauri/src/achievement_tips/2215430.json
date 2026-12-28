@@ -1,0 +1,153 @@
+{
+  "appid": 2215430,
+  "game": "Ghost of Tsushima DIRECTOR'S CUT",
+  "checked": "2026-12-27",
+  "hidden": {
+    "_autoGenTrophy_0001": {"fr": "Tempête imminente", "en": "Gathering Storm"},
+    "_autoGenTrophy_0002": {"fr": "Point de non-retour", "en": "Point of No Return"},
+    "_autoGenTrophy_0003": {"fr": "Au milieu des loups", "en": "Company of Wolves"},
+    "_autoGenTrophy_0004": {"fr": "Raviver la flamme", "en": "Stoking the Flame"},
+    "_autoGenTrophy_0005": {"fr": "Réunion de famille", "en": "Family Reunion"},
+    "_autoGenTrophy_0006": {"fr": "Meneur du peuple", "en": "Leader of the People"},
+    "_autoGenTrophy_0007": {"fr": "Héritage", "en": "Birthright"},
+    "_autoGenTrophy_0008": {"fr": "Dernières braises", "en": "Dying Embers"},
+    "_autoGenTrophy_0009": {"fr": "Le Fantôme", "en": "The Ghost"},
+    "_autoGenTrophy_0010": {"fr": "L'alliance exilée", "en": "The Exiled Alliance"},
+    "_autoGenTrophy_0011": {"fr": "Fin de règne", "en": "Sovereign End"},
+    "_autoGenTrophy_0012": {"fr": "Mono no aware", "en": "Mono No Aware"},
+    "_autoGenTrophy_0013": {"fr": "Le moine guerrier", "en": "The Warrior Monk"},
+    "_autoGenTrophy_0014": {"fr": "La guerrière vengeresse", "en": "The Vengeful Warrior"},
+    "_autoGenTrophy_0015": {"fr": "L'archer inflexible", "en": "The Unbending Archer"},
+    "_autoGenTrophy_0016": {"fr": "La voleuse intrépide", "en": "The Headstrong Thief"},
+    "_autoGenTrophy_0020": {"fr": "Protection de témoin", "en": "Witness Protection"},
+    "_autoGenTrophy_0024": {"fr": "Gare à la chute", "en": "Have a Nice Fall"},
+    "_autoGenTrophy_0034": {"fr": "Repaire de brigands", "en": "Den of Thieves"},
+    "_autoGenTrophy_0036": {"fr": "L'honneur de l'invisible", "en": "Honor the Unseen"},
+    "_autoGenTrophy_0037": {"fr": "Objets trouvés", "en": "Lost and Found"},
+    "_autoGenTrophy_0038": {"fr": "Maîtres du monochrome", "en": "Monochrome Masters"},
+    "_autoGenTrophy_0039": {"fr": "Cosplayer du clan Cooper", "en": "Cooper Clan Cosplayer"},
+    "_autoGenTrophy_0040": {"fr": "Ballade de la forge déchue", "en": "Dirge of the Fallen Forge"},
+    "_autoGenTrophy_0060": {"fr": "Passé révolu", "en": "Out of the Past"},
+    "_autoGenTrophy_0064": {"fr": "Trésors du passé", "en": "Treasures of the Past"},
+    "_autoGenTrophy_0065": {"fr": "Élégie de Kazumasa", "en": "Elegy for Kazumasa"},
+    "_autoGenTrophy_0067": {"fr": "Singeries", "en": "Monkey See"},
+    "_autoGenTrophy_0068": {"fr": "Fierté d'Ishikawa", "en": "Pride of Ishikawa"},
+    "_autoGenTrophy_0069": {"fr": "Mélodie de Chiyoko", "en": "Chiyoko's Song"},
+    "_autoGenTrophy_0072": {"fr": "Du sang sur les mains", "en": "Blood on Your Hands"}
+  },
+  "tips": [
+    {
+      "achievement": "_autoGenTrophy_0001",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/trophies-ghost-of-tsushima/"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0002",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/trophies-ghost-of-tsushima/"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0003",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/trophies-ghost-of-tsushima/"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0004",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/trophies-ghost-of-tsushima/"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0005",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/trophies-ghost-of-tsushima/"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0006",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/trophies-ghost-of-tsushima/"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0007",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/trophies-ghost-of-tsushima/"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0008",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/trophies-ghost-of-tsushima/"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0009",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/trophies-ghost-of-tsushima/"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0010",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/trophies-ghost-of-tsushima/"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0011",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/trophies-ghost-of-tsushima/"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0012",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/trophies-ghost-of-tsushima/"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0039",
+      "tip": {"fr": "Il faut porter quatre objets précis en même temps. Le dernier n'arrive qu'à la fin du jeu.", "en": "You must wear four specific items at the same time. The last one only comes late in the game."},
+      "spoiler": {"fr": "L'armure de Gosaku teinte en bleu (la teinture « gardien de l'océan » d'un marchand), un bandeau posé en haut de la grande pagode du temple Jogaku et le fourreau au tanuki d'un pilier de l'honneur.", "en": "Gosaku's Armor in blue (a merchant's Ocean's Guardian dye), the Crooked Kama Headband on top of the tall pagoda at Jogaku Temple, and the Sly Tanuki sword kit from a Pillar of Honor."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/dress-up-legendary-thief-ghost-of-tsushima/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/204696/article/ghost-of-tsushima-how-to-get-the-sly-cooper-easter-egg-armor-legendary-thief-guide/"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0044",
+      "tip": {"fr": "Les sanctuaires d'Inari sont les plus longs : il y en a 49. Suis chaque renard que tu croises, il t'y mène.", "en": "The Inari Shrines take the longest: there are 49. Follow every fox you see, it leads you there."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/fox-den-ghost-of-tsushima/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-fox-den-and-inari-shrine-locations"}
+      ]
+    }
+  ]
+}
