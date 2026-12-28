@@ -1,0 +1,106 @@
+{
+  "appid": 2246340,
+  "game": "Monster Hunter Wilds",
+  "checked": "2026-12-28",
+  "hidden": {
+    "MEDAL_001": {"fr": "Pérégrination vers l'Est", "en": "Windward Lands"},
+    "MEDAL_002": {"fr": "Une ombre dans la pluie", "en": "Shadow in the Downpour"},
+    "MEDAL_003": {"fr": "Protecteurs de la Forge", "en": "Guardians of the Forge"},
+    "MEDAL_004": {"fr": "Harmonie restaurée", "en": "Bringer of Harmony"},
+    "MEDAL_005": {"fr": "Un monde en mutation", "en": "New Ecosystems"},
+    "MEDAL_006": {"fr": "Un environnement hostile", "en": "A Bitter Environment"},
+    "MEDAL_007": {"fr": "La fin de l'éclipse", "en": "Beyond the Black Wings"},
+    "MEDAL_008": {"fr": "Une place dans ce monde", "en": "One Corner of the World"},
+    "MEDAL_020": {"fr": "Numismate", "en": "A Prize Held High"},
+    "MEDAL_021": {"fr": "Capture stellaire", "en": "I Caught a Shooting Star!"},
+    "MEDAL_032": {"fr": "Technologie retrouvée", "en": "A Legacy Restored"},
+    "MEDAL_036": {"fr": "Chasseur vétéran", "en": "Seasoned Hunter"},
+    "MEDAL_045": {"fr": "Au sommet de la chaîne", "en": "Top of the Food Chain"}
+  },
+  "tips": [
+    {
+      "achievement": "MEDAL_020",
+      "tip": {"fr": "La créature est un petit crabe qui se montre au hasard, dans plusieurs régions. S'il n'est pas là, change de région et reviens.", "en": "The creature is a small crab that shows up at random, in several regions. If it is not there, travel to another region and come back."},
+      "spoiler": {"fr": "C'est le « Curioshell Crab ». Prends ton filet de capture et vérifie toujours les mêmes endroits, dans les Plaines du Vent comme ailleurs, plutôt que de courir partout.", "en": "It is the Curioshell Crab. Take your Capture Net and keep checking the same spots, in the Windward Plains and elsewhere, rather than running everywhere."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/530991/article/monster-hunter-wilds-where-to-find-rare-endemic-monsters/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/monster-hunter-wilds-ancient-wyvern-coin-farm-guide/"}
+      ]
+    },
+    {
+      "achievement": "MEDAL_021",
+      "tip": {"fr": "Elle ne sort que la nuit et son apparition dépend de la chance. Si elle n'est pas là, quitte la région et reviens.", "en": "It only comes out at night and its spawn is down to luck. If it is not there, leave the region and come back."},
+      "spoiler": {"fr": "C'est le « Sandstar », près de l'oasis, en zone 13. Il fuit très vite : approche-toi accroupi ou étourdis-le avant de lancer le filet.", "en": "It is the Sandstar, near the oasis in Area 13. It flees very fast: sneak up on it or stun it before you throw the net."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/530991/article/monster-hunter-wilds-where-to-find-rare-endemic-monsters/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/shooting-star-monster-hunter-wilds/"}
+      ]
+    },
+    {
+      "achievement": "MEDAL_022",
+      "tip": {"fr": "Il faut un appât spécial. Tu l'obtiens en suivant jusqu'au bout les missions secondaires de pêche.", "en": "You need a special bait. You get it by following the fishing side missions to the end."},
+      "spoiler": {"fr": "Kanya, au camp de la Forêt écarlate, te donne le « Tentacle Jig ». Pêche ensuite en zone 17, au grand lac, tout en haut de la carte.", "en": "Kanya, at the Scarlet Forest camp, gives you the Tentacle Jig. Then fish in Area 17, by the great lake at the top of the map."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/giant-squid-monster-hunter-wilds/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-catch-giant-squid-in-mh-wilds-for-monster-squid-hunter-achievement/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/530991/article/monster-hunter-wilds-where-to-find-rare-endemic-monsters/"}
+      ]
+    },
+    {
+      "achievement": "MEDAL_026",
+      "tip": {"fr": "Vise chaque grand monstre avec les jumelles avant de l'attaquer : une couronne s'affiche s'il a une taille hors norme.", "en": "Aim at every large monster with the binoculars before you attack: a crown shows up if its size is out of the ordinary."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16948-monster-hunter-wilds-crown-farming-guide-gold-crown-monsters-tips-silver-miniature-trophy"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/monster-hunter-wilds/achievements"}
+      ]
+    },
+    {
+      "achievement": "MEDAL_032",
+      "tip": {"fr": "Les pièces se gagnent en chassant des monstres alpha, après la fin de l'histoire. C'est long et soumis au hasard : fais-en ton activité de fond.", "en": "The parts come from hunting tempered monsters, after the end of the story. It is slow and down to luck: make it your background activity."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-tier-8-artian-weapon-parts-in-monster-hunter-wilds/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/monster-hunter-wilds/achievements"}
+      ]
+    },
+    {
+      "achievement": "MEDAL_034",
+      "tip": {"fr": "Il existe onze objets de ce type, tu as donc droit à un oubli. Presque tous viennent d'événements passagers : surveille les prévisions de chaque région sur la carte.", "en": "There are eleven items of this kind, so you can miss one. Almost all come from short-lived events: watch the forecast of each region on the map."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16991-monster-hunter-wilds-rarity-6-special-items-list-explorer-of-the-eastlands-trophy-achievement-guide-emergence"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/monster-hunter-wilds/achievements"}
+      ]
+    },
+    {
+      "achievement": "MEDAL_038",
+      "tip": {"fr": "Se reposer dans une tente fait apparaître d'autres monstres, avec d'autres tailles. Repose-toi, sors les jumelles, et ne chasse que ceux qui ont une couronne.", "en": "Resting in a tent brings in other monsters, with other sizes. Rest, take out your binoculars, and only hunt the ones with a crown."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/monster-hunter-wilds/achievements"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-farm-gold-crowns-in-monster-hunter-wilds/"}
+      ]
+    },
+    {
+      "achievement": "MEDAL_039",
+      "tip": {"fr": "Regarde la taille aux jumelles et passe ton chemin s'il n'y a pas de couronne. Quand tu en trouves une, enregistre la chasse comme investigation : elle se rejoue jusqu'à trois fois, aussi avec des amis.", "en": "Check the size with the binoculars and move on if there is no crown. When you find one, save the hunt as an investigation: it can be played up to three times, with friends too."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/monster-hunter-wilds/achievements"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-farm-gold-crowns-in-monster-hunter-wilds/"}
+      ]
+    },
+    {
+      "achievement": "MEDAL_041",
+      "tip": {"fr": "Se reposer dans une tente fait apparaître d'autres monstres, avec d'autres tailles. Repose-toi, sors les jumelles, et ne chasse que ceux qui ont une couronne.", "en": "Resting in a tent brings in other monsters, with other sizes. Rest, take out your binoculars, and only hunt the ones with a crown."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/monster-hunter-wilds/achievements"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-farm-gold-crowns-in-monster-hunter-wilds/"}
+      ]
+    },
+    {
+      "achievement": "MEDAL_042",
+      "tip": {"fr": "Regarde la taille aux jumelles et passe ton chemin s'il n'y a pas de couronne. Quand tu en trouves une, enregistre la chasse comme investigation : elle se rejoue jusqu'à trois fois, aussi avec des amis.", "en": "Check the size with the binoculars and move on if there is no crown. When you find one, save the hunt as an investigation: it can be played up to three times, with friends too."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/monster-hunter-wilds/achievements"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-farm-gold-crowns-in-monster-hunter-wilds/"}
+      ]
+    }
+  ]
+}
