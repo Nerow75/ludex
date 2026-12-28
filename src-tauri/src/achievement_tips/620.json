@@ -1,0 +1,216 @@
+{
+  "appid": 620,
+  "game": "Portal 2",
+  "checked": "2026-12-28",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "ACH.BOX_HOLE_IN_ONE",
+      "tip": {"fr": "Un seul geste suffit : fais tomber le cube à travers un portail au lieu de le porter. Tout se joue sur l'endroit où tu places le second portail.", "en": "One move is enough: let the cube fall through a portal instead of carrying it. It all depends on where you put the second portal."},
+      "spoiler": {"fr": "Salle de test 06 du chapitre 2 : un portail là où le cube tombe du distributeur, l'autre sur le panneau au-dessus du bouton, puis fais tomber un cube.", "en": "Chapter 2, Test Chamber 06: one portal where the cube lands from the dropper, the other on the panel above the button, then release a cube."},
+      "sources": [
+        {"name": "Portal Wiki", "url": "https://theportalwiki.com/wiki/Obtaining_Portal_2_achievements"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/portal-2/achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH.SPEED_RUN_LEVEL",
+      "tip": {"fr": "Le chrono part quand tu entres dans la salle, pas au chargement. Apprends la solution par cœur, puis recommence en mode Défi, où l'on repart vite.", "en": "The timer starts when you enter the chamber, not on loading. Learn the solution by heart, then retry in Challenge Mode, where restarts are quick."},
+      "sources": [
+        {"name": "Portal Wiki", "url": "https://theportalwiki.com/wiki/Obtaining_Portal_2_achievements"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/portal-2/achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH.COMPLIANT",
+      "tip": {"fr": "Au tout début du chapitre 9, on te demande de revenir en arrière. Obéis.", "en": "At the very start of Chapter 9, you are asked to come back. Do as you are told."},
+      "spoiler": {"fr": "Wheatley te demande de sauter dans la fosse : saute. Tu meurs, et le succès tombe.", "en": "Wheatley asks you to jump into the pit: jump. You die, and the achievement unlocks."},
+      "sources": [
+        {"name": "Portal Wiki", "url": "https://theportalwiki.com/wiki/Obtaining_Portal_2_achievements"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/portal-2/achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH.SAVE_CUBE",
+      "tip": {"fr": "Résous la salle normalement, puis cherche comment faire sortir avec toi ce qui devait y rester.", "en": "Solve the chamber as usual, then look for a way to take out with you what was meant to stay."},
+      "spoiler": {"fr": "Place un portail de l'autre côté de la porte de sortie et un autre dans la salle. Reprends le cube de voyage sur le bouton et passe avec lui par le portail.", "en": "Put one portal on the far side of the exit door and another inside the chamber. Take the Companion Cube off the button and carry it through the portal."},
+      "sources": [
+        {"name": "Portal Wiki", "url": "https://theportalwiki.com/wiki/Obtaining_Portal_2_achievements"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/portal-2/achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH.LAUNCH_TURRET",
+      "tip": {"fr": "Il suffit de poser une tourelle sur la plaque. Deux salles s'y prêtent, une au chapitre 2 et une au chapitre 3.", "en": "Just set a turret down on the plate. Two chambers allow it, one in Chapter 2 and one in Chapter 3."},
+      "spoiler": {"fr": "Salle de test 06 du chapitre 2, avec une tourelle tombée parmi les déchets, ou salle de test 15 du chapitre 3.", "en": "Chapter 2, Test Chamber 06, with a turret dropped among the garbage, or Chapter 3, Test Chamber 15."},
+      "sources": [
+        {"name": "Portal Wiki", "url": "https://theportalwiki.com/wiki/Obtaining_Portal_2_achievements"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/portal-2/achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH.CLEAN_UP",
+      "tip": {"fr": "Au chapitre 2, une radio tombe avec les déchets. Ne la laisse pas : c'est elle qu'il faut porter jusqu'au repaire.", "en": "In Chapter 2, a radio falls with the garbage. Do not leave it: that is what you must carry to the den."},
+      "spoiler": {"fr": "Salle de test 06 : sauve la radio, puis place un portail sur la surface où les plaques de foi t'envoient et l'autre sur le mur de gauche, au fond de la salle. Saute sur les plaques, radio en main : tu atterris dans le repaire.", "en": "Test Chamber 06: save the radio, then put one portal on the surface the Faith Plates throw you at and the other on the left wall at the far end. Jump on the plates with the radio in hand: you land in the den."},
+      "sources": [
+        {"name": "Portal Wiki", "url": "https://theportalwiki.com/wiki/Obtaining_Portal_2_achievements"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/portal-2/achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH.REENTER_TEST_CHAMBERS",
+      "tip": {"fr": "Pendant la fuite du chapitre 4, fais ce qu'on te propose, même si ça sent le piège.", "en": "During the Chapter 4 escape, do what you are offered, even if it smells like a trap."},
+      "spoiler": {"fr": "GLaDOS ouvre une dernière salle de test, déjà résolue. Entre dedans : tu meurs, et le succès tombe.", "en": "GLaDOS opens one final test chamber, already solved. Walk in: you die, and the achievement unlocks."},
+      "sources": [
+        {"name": "Portal Wiki", "url": "https://theportalwiki.com/wiki/Obtaining_Portal_2_achievements"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/portal-2/achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH.NOT_THE_DROID",
+      "tip": {"fr": "Au chapitre 5, le détecteur est déjà occupé. Libère la place avant d'y entrer : te tenir dans le rayon ne suffit pas.", "en": "In Chapter 5, the detector is already taken. Free the spot before stepping in: standing in the beam is not enough."},
+      "spoiler": {"fr": "Dans la fabrique de tourelles, retire la tourelle modèle du scanner, puis mets-toi à sa place.", "en": "In the turret factory, lift the template turret out of the scanner, then stand in its place."},
+      "sources": [
+        {"name": "Portal Wiki", "url": "https://theportalwiki.com/wiki/Obtaining_Portal_2_achievements"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/portal-2/achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH.SAVE_REDEMPTION_TURRET",
+      "tip": {"fr": "Au chapitre 5, tu longes deux tapis roulants de tourelles. Une seule est encore presque intacte : la prendre en main suffit.", "en": "In Chapter 5 you walk along two turret conveyors. Only one turret is still nearly intact: picking it up is enough."},
+      "spoiler": {"fr": "Elle est sur le deuxième tapis, reconnaissable à son laser encore allumé.", "en": "It is on the second conveyor, and its laser is still on."},
+      "sources": [
+        {"name": "Portal Wiki", "url": "https://theportalwiki.com/wiki/Obtaining_Portal_2_achievements"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/portal-2/achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH.CATCH_CRAZY_BOX",
+      "tip": {"fr": "Ça se passe au chapitre 6. Sauvegarde avant de verser le gel : si la caisse touche le sol, recharge et recommence.", "en": "This happens in Chapter 6. Save before you pour the gel: if the box touches the ground, reload and try again."},
+      "spoiler": {"fr": "Sphère d'enrichissement 3 : la caisse peinte rebondit dans sa cage de verre jusqu'à la briser. Attrape-la en l'air, ou verse de l'eau dessus pour calmer les rebonds, puis prends-la.", "en": "Enrichment Sphere 3: the painted box bounces inside its glass case until it breaks out. Catch it in the air, or pour water on it to stop the bouncing, then pick it up."},
+      "sources": [
+        {"name": "Portal Wiki", "url": "https://theportalwiki.com/wiki/Obtaining_Portal_2_achievements"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/portal-2/achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH.NO_BOAT",
+      "tip": {"fr": "Au chapitre 6, fouille les pièces du haut au lieu de suivre le chemin prévu. Une porte se cache derrière un meuble.", "en": "In Chapter 6, search the upper rooms instead of following the main path. A door is hidden behind furniture."},
+      "spoiler": {"fr": "Dans la pièce au-dessus de la salle de contrôle, saute sur les meubles du coin pour passer la porte, puis avance jusqu'à la cale sèche vide du Borealis.", "en": "In the room above the control room, jump on the furniture in the corner to get through the door, then walk to the empty drydock of the Borealis."},
+      "sources": [
+        {"name": "Portal Wiki", "url": "https://theportalwiki.com/wiki/Obtaining_Portal_2_achievements"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/portal-2/achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH.A3_DOORS",
+      "tip": {"fr": "Il y a six portes, en deux groupes de trois, toutes au chapitre 6.", "en": "There are six doors, in two groups of three, all in Chapter 6."},
+      "spoiler": {"fr": "Le premier groupe est sur une passerelle face à l'entrée de la première station de pompage, à la sortie de l'ascenseur. Le second est derrière la porte cachée par un meuble, au-dessus de la salle de contrôle.", "en": "The first group is on a catwalk opposite the entrance to the first pump station, as you leave the lift. The second is through the door hidden behind furniture, above the control room."},
+      "sources": [
+        {"name": "Portal Wiki", "url": "https://theportalwiki.com/wiki/Obtaining_Portal_2_achievements"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/portal-2/achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH.PORTRAIT",
+      "tip": {"fr": "Au chapitre 7, une grille fermée n'est pas une fin de chemin : cherche une surface à portail derrière elle.", "en": "In Chapter 7, a locked gate is not a dead end: look for a portal surface behind it."},
+      "spoiler": {"fr": "Juste après la sphère d'enrichissement 4, passe la grille grâce au panneau blanc situé derrière, puis entre dans le bureau : le portrait est là.", "en": "Right after Enrichment Sphere 4, get past the gate using the white panel behind it, then enter the office: the portrait is there."},
+      "sources": [
+        {"name": "Portal Wiki", "url": "https://theportalwiki.com/wiki/Obtaining_Portal_2_achievements"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/portal-2/achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH.DEFIANT",
+      "tip": {"fr": "Entre dans la salle et ne touche à rien. Ça ne marche qu'à ta toute première visite, pas quand on te la fait refaire.", "en": "Enter the chamber and touch nothing. It only works on your very first visit, not when you are made to do it again."},
+      "sources": [
+        {"name": "Portal Wiki", "url": "https://theportalwiki.com/wiki/Obtaining_Portal_2_achievements"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/portal-2/achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH.BREAK_MONITORS",
+      "tip": {"fr": "Les 11 moniteurs sont tous au chapitre 8, répartis sur dix salles. Un douzième, plus loin, ne compte pas.", "en": "All 11 monitors are in Chapter 8, spread over ten chambers. A twelfth one, further on, does not count."},
+      "spoiler": {"fr": "Salles de test 1, 2, 3, 4, 5 (deux moniteurs), 6, 11, 12, 15 et 16. Selon la salle : une caisse lancée depuis le halo d'excursion, une tourelle, le rayon thermodécourageant ou ton propre élan.", "en": "Test Chambers 1, 2, 3, 4, 5 (two monitors), 6, 11, 12, 15 and 16. Depending on the chamber: a box thrown from the Excursion Funnel, a turret, the Thermal Discouragement Beam or your own momentum."},
+      "sources": [
+        {"name": "Portal Wiki", "url": "https://theportalwiki.com/wiki/Obtaining_Portal_2_achievements"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/portal-2/achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH.TAUNTS",
+      "tip": {"fr": "Les gestes s'obtiennent au fil des parcours : tu ne peux pas les avoir tous dès le début. Fais chacun d'eux une fois, au moment où tu le reçois.", "en": "Gestures are unlocked as you go through the courses: you cannot have them all at the start. Use each one once when you get it."},
+      "sources": [
+        {"name": "Portal Wiki", "url": "https://theportalwiki.com/wiki/Obtaining_Portal_2_achievements"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/portal-2/achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH.YOU_MONSTER",
+      "tip": {"fr": "Le troisième parcours est le bon endroit. Mets-toi à l'abri derrière le pont, puis fais le geste de danse.", "en": "The third course is the right place. Take cover behind the bridge, then use the dance gesture."},
+      "sources": [
+        {"name": "Portal Wiki", "url": "https://theportalwiki.com/wiki/Obtaining_Portal_2_achievements"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/portal-2/achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH.PARTY_OF_THREE",
+      "tip": {"fr": "Le cube est tout à la fin du parcours des halos d'excursion. Le prendre te coûte la vie : ne le tente pas pendant une partie sans mort.", "en": "The cube is at the very end of the Excursion Funnels course. Getting it costs you your life: do not try it during a deathless run."},
+      "spoiler": {"fr": "Pendant que le halo te porte, tire un portail sur la surface blanche du mur d'en face pour dévier le halo : des portes s'ouvrent sur le cube, puis tu finis sur un mur de pointes.", "en": "While the funnel carries you, fire a portal at the white surface on the wall opposite to redirect it: doors open on the cube, then you end up on a spike wall."},
+      "sources": [
+        {"name": "Portal Wiki", "url": "https://theportalwiki.com/wiki/Obtaining_Portal_2_achievements"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/portal-2/achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH.WITH_STYLE",
+      "tip": {"fr": "Il te faut une longue chute, le temps de deux gestes. Un grand saut par plaque de foi ou un halo d'excursion font l'affaire.", "en": "You need a long time in the air, enough for two gestures. A big Faith Plate jump or an Excursion Funnel will do."},
+      "sources": [
+        {"name": "Portal Wiki", "url": "https://theportalwiki.com/wiki/Obtaining_Portal_2_achievements"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/portal-2/achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH.LIMITED_PORTALS",
+      "tip": {"fr": "Les portails des deux joueurs comptent ensemble. Décidez de chaque placement avant de tirer le premier.", "en": "Portals from both players are counted together. Agree on every placement before firing the first one."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/portal-2/achievements"},
+        {"name": "Portal Wiki", "url": "https://theportalwiki.com/wiki/Obtaining_Portal_2_achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH.FOUR_PORTALS",
+      "tip": {"fr": "Les portails des deux joueurs servent : enchaîne-les dans une même chute, sans toucher le sol. La première salle du parcours 1 et la salle d'accueil s'y prêtent.", "en": "Both players' portals are used: chain them in one fall without touching the ground. The first chamber of Course 1 and the Hub both work."},
+      "spoiler": {"fr": "Ton partenaire pose ses deux portails côte à côte au sol, sous un plafond à portail. Pose un des tiens à côté, l'autre au plafond, tombe dedans, puis déplace ton portail du plafond pour viser les siens.", "en": "Your partner puts both portals side by side on the floor, under a portal ceiling. Put one of yours next to them, the other on the ceiling, fall in, then move your ceiling portal to aim at theirs."},
+      "sources": [
+        {"name": "Portal Wiki", "url": "https://theportalwiki.com/wiki/Obtaining_Portal_2_achievements"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/portal-2/achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH.SPEED_RUN_COOP",
+      "tip": {"fr": "Les trois salles se font dans l'ordre que tu veux, et pas forcément à la suite. Répartissez-vous les rôles avant de lancer l'essai.", "en": "The three chambers can be done in any order, and not in a row. Agree on who does what before each attempt."},
+      "spoiler": {"fr": "Les salles 1, 2 et 4 sont les plus simples à finir dans le temps.", "en": "Chambers 1, 2 and 4 are the easiest to finish in time."},
+      "sources": [
+        {"name": "Portal Wiki", "url": "https://theportalwiki.com/wiki/Obtaining_Portal_2_achievements"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/portal-2/achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH.STAYING_ALIVE",
+      "tip": {"fr": "Une seule mort, chez toi ou ton partenaire, et tout est à refaire. Finissez d'abord ce parcours une fois pour connaître chaque solution.", "en": "One death, yours or your partner's, and you start over. Finish this course once first, so you know every solution."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/portal-2/achievements"},
+        {"name": "Portal Wiki", "url": "https://theportalwiki.com/wiki/Obtaining_Portal_2_achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH.TAUNT_CAMERA",
+      "tip": {"fr": "N'importe quel geste devant une caméra suffit, une fois par parcours. Tu peux étaler ça sur plusieurs parties.", "en": "Any gesture in front of a camera is enough, once per course. You can spread this over several sessions."},
+      "sources": [
+        {"name": "Portal Wiki", "url": "https://theportalwiki.com/wiki/Obtaining_Portal_2_achievements"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/portal-2/achievements"}
+      ]
+    }
+  ]
+}

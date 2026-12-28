@@ -1,7 +1,7 @@
 {
   "appid": 1817190,
-  "game": "Spider-Man Miles Morales",
-  "checked": "2026-12-27",
+  "game": "Marvel's Spider-Man: Miles Morales",
+  "checked": "2026-12-28",
   "hidden": {
     "undertheirnoses": {"fr": "Juste sous leurs nez", "en": "Under Their Noses"},
     "undergroundundone": {"fr": "Underground terrassé", "en": "Underground Undone"},
@@ -27,6 +27,32 @@
   },
   "tips": [
     {
+      "achievement": "readyforanything",
+      "tip": {"fr": "Une seule partie ne suffit pas : la dernière tenue demande de lancer une Nouvelle partie +.", "en": "One playthrough isn't enough: the last suit asks you to start a New Game+."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/212889/article/spider-man-miles-morales-how-to-unlock-all-costumes-gallery/"}
+      ]
+    },
+    {
+      "achievement": "comeattheking",
+      "tip": {"fr": "Fais les missions secondaires de Harlem : elles arrivent peu à peu au fil de l'histoire.", "en": "Do the Harlem side missions: they show up little by little as the story moves on."},
+      "spoiler": {"fr": "La dernière de la série s'appelle « We've Got a Lead ».", "en": "The last one of the chain is called \"We've Got a Lead\"."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/346932/article/spider-man-miles-morales-how-to-get-the-come-at-the-king-trophy/"}
+      ]
+    },
+    {
+      "achievement": "competitivespirit",
+      "tip": {"fr": "Rien de grave si tu le rates : la mission se rejoue depuis le menu.", "en": "No harm done if you miss it: the mission can be replayed from the menu."},
+      "spoiler": {"fr": "C'est dans « Like Real Scientists », près de la fin. Pendant le souvenir au musée, interagis avec les deux fusées et appuie plus vite que ton amie.", "en": "It is in \"Like Real Scientists\", near the end. During the museum flashback, use the two rockets and press faster than your friend."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/346504/article/spider-man-miles-morales-how-to-get-the-competitive-spirit-trophy/"}
+      ]
+    },
+    {
       "achievement": "bestfriesintown",
       "tip": {"fr": "Cherche une statue devant un petit restaurant, au milieu du quartier.", "en": "Look for a statue in front of a small restaurant, in the middle of the district."},
       "spoiler": {"fr": "C'est la statue de Stan Lee, à côté du Mick's Diner, à l'ouest de Central Park.", "en": "It is Stan Lee's statue, next to Mick's Diner, west of Central Park."},
@@ -42,6 +68,22 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-how-to-pay-respects-at-jefferson-davis-grave-in-harlem"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/212890/article/spider-man-miles-morales-where-to-find-the-stan-lee-statue-daviss-grave-trophy-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "i_monaboat",
+      "tip": {"fr": "Il flotte au large de la pointe sud de Chinatown. Tu ne peux pas nager jusqu'à lui : balance-toi pour l'atteindre. Une capsule temporelle s'y trouve aussi.", "en": "It floats off the southern tip of Chinatown. You can't swim to it: swing there. A Time Capsule is on board too."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/346506/article/spider-man-miles-morales-how-to-get-the-im-on-a-boat-trophy/"}
+      ]
+    },
+    {
+      "achievement": "sociallyacceptable",
+      "tip": {"fr": "Une fois l'histoire finie, ouvre l'onglet du fil social dans le menu et descends jusqu'en bas.", "en": "Once the story is done, open the Social Feed tab in the menu and scroll all the way down."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/346500/article/spider-man-miles-morales-how-to-get-the-socially-acceptable-trophy/"}
       ]
     }
   ]

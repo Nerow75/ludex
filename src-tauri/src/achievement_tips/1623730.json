@@ -1,0 +1,248 @@
+{
+  "appid": 1623730,
+  "game": "Palworld",
+  "checked": "2026-12-28",
+  "hidden": {
+    "Pal_Achievement_1": {"fr": "Souverain des collines", "en": "Hillside Sovereign"},
+    "Pal_Achievement_2": {"fr": "Souverain de la forêt", "en": "Forest Sovereign"},
+    "Pal_Achievement_3": {"fr": "Souverain du désert", "en": "Desert Sovereign"},
+    "Pal_Achievement_4": {"fr": "Souverain du volcan", "en": "Volcano Sovereign"},
+    "Pal_Achievement_5": {"fr": "Souverain de la montagne sacrée", "en": "Astral Sovereign"},
+    "Pal_Achievement_11": {"fr": "Furie nocturne", "en": "Twilight Siren"},
+    "Pal_Achievement_12": {"fr": "Sorcière occulte", "en": "Eclipsed Siren"},
+    "Pal_Achievement_13": {"fr": "Souverain de l'île aux cerisiers", "en": "Blossom Sovereign"},
+    "Pal_Achievement_14": {"fr": "Incarnation de la flamme éternelle", "en": "Incarnation of the Eternal Flame"},
+    "Pal_Achievement_18": {"fr": "Dragon météore légendaire", "en": "Legendary Celestial Dragon"},
+    "Pal_Achievement_19": {"fr": "Chevalier sacré légendaire", "en": "Holy Knight of Legend"},
+    "Pal_Achievement_20": {"fr": "Chevalier noir légendaire", "en": "Dark Knight of Legend"},
+    "Pal_Achievement_21": {"fr": "Pégase de glace légendaire", "en": "Legendary Steed of Ice"},
+    "Pal_Achievement_28": {"fr": "Conquérant de Palpagos", "en": "Champion of the Palpagos Islands"},
+    "Pal_Achievement_32": {"fr": "Souverain du Paradis Déchu", "en": "Feybreak Sovereign"},
+    "Pal_Achievement_33": {"fr": "Envahisseur de l'espace", "en": "Invader from Space"},
+    "Pal_Achievement_43": {"fr": "Chasseur de prédateurs", "en": "Predator Hunter"},
+    "Pal_Achievement_44": {"fr": "As de l'aviation", "en": "No-Fly Zone"},
+    "Pal_Achievement_55": {"fr": "Tueur de Pals novice", "en": "Rookie Pal Slayer"},
+    "Pal_Achievement_56": {"fr": "Tueur de Pals alpha", "en": "Alpha Pal Slayer"},
+    "Pal_Achievement_57": {"fr": "Roi Sauveur", "en": "King of Salvation"},
+    "Pal_Achievement_72": {"fr": "Souverain des Terres Astrales", "en": "Sunreach Sovereign"},
+    "Pal_Achievement_73": {"fr": "Roi des mers légendaire", "en": "Legendary Ocean King"},
+    "Pal_Achievement_75": {"fr": "Sauveur de Palpagos", "en": "Savior of Palpagos"},
+    "Pal_Achievement_76": {"fr": "Respect mérité", "en": "Earning Her Respect"},
+    "Pal_Achievement_77": {"fr": "Hors de la forêt obscure", "en": "Departing the Dark Woods"},
+    "Pal_Achievement_78": {"fr": "Le sommet est encore loin", "en": "The Distant Peak"},
+    "Pal_Achievement_79": {"fr": "La loi du plus fort", "en": "Survival of the Fittest"},
+    "Pal_Achievement_80": {"fr": "Sujet d'étude", "en": "Research Subject"},
+    "Pal_Achievement_81": {"fr": "Le temps reprend son cours", "en": "The Flow of Time"},
+    "Pal_Achievement_82": {"fr": "La voie royale", "en": "A Noble Pursuit"},
+    "Pal_Achievement_83": {"fr": "Le zéphyr annonce l'aube", "en": "Spring Breezes Bring the Dawn"},
+    "Pal_Achievement_84": {"fr": "L'espoir transmis", "en": "A Precious Present"}
+  },
+  "tips": [
+    {
+      "achievement": "Pal_Achievement_11",
+      "tip": {"fr": "Ce boss ne se trouve pas sur la carte : tu l'invoques à ta base. Il te faut une tablette, faite avec quatre fragments du même boss, et dix minutes pour gagner.", "en": "This boss is not on the map: you summon it at your base. You need a slab, made from four fragments of the same boss, and you have ten minutes to win."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-1-0-raid-bosses-how-to-get-every-boss-pal-and-farm-slabs/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/palworld/raid-bosses"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_12",
+      "tip": {"fr": "Ce boss ne se trouve pas sur la carte : tu l'invoques à ta base. Il te faut une tablette, faite avec quatre fragments du même boss, et dix minutes pour gagner.", "en": "This boss is not on the map: you summon it at your base. You need a slab, made from four fragments of the same boss, and you have ten minutes to win."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-1-0-raid-bosses-how-to-get-every-boss-pal-and-farm-slabs/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/palworld/raid-bosses"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_14",
+      "tip": {"fr": "Ce boss ne se trouve pas sur la carte : tu l'invoques à ta base. Il te faut une tablette, faite avec quatre fragments du même boss, et dix minutes pour gagner.", "en": "This boss is not on the map: you summon it at your base. You need a slab, made from four fragments of the same boss, and you have ten minutes to win."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-1-0-raid-bosses-how-to-get-every-boss-pal-and-farm-slabs/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/palworld/raid-bosses"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_18",
+      "tip": {"fr": "Depuis la version 1.0, il ne vit plus au même endroit : ne te fie pas aux anciens guides. Viens avec des Pals de glace et des sphères de haut niveau.", "en": "Since version 1.0 it no longer lives in the same place: do not trust older guides. Bring Ice Pals and high-tier spheres."},
+      "spoiler": {"fr": "Il est sur les îles célestes de Sunreach. On y monte après avoir battu la tour de Feybreak.", "en": "It is on the Sunreach sky islands. You get up there after beating the Feybreak tower."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-1-0-where-to-find-and-catch-all-six-legendary-pals/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/palworld/legendary-pals"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_19",
+      "tip": {"fr": "Paladius et Necromus partagent la même arène : prépare-toi à affronter les deux. Des Pals de type ténèbres contre Paladius, de type dragon contre Necromus.", "en": "Paladius and Necromus share the same arena: be ready to face both. Use Dark Pals against Paladius and Dragon Pals against Necromus."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-1-0-where-to-find-and-catch-all-six-legendary-pals/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/palworld/legendary-pals"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_20",
+      "tip": {"fr": "Paladius et Necromus partagent la même arène : prépare-toi à affronter les deux. Des Pals de type ténèbres contre Paladius, de type dragon contre Necromus.", "en": "Paladius and Necromus share the same arena: be ready to face both. Use Dark Pals against Paladius and Dragon Pals against Necromus."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-1-0-where-to-find-and-catch-all-six-legendary-pals/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/palworld/legendary-pals"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_21",
+      "tip": {"fr": "Il vit dans la région la plus froide de la carte. Viens avec des Pals de feu et des sphères de haut niveau.", "en": "It lives in the coldest region of the map. Bring Fire Pals and high-tier spheres."},
+      "spoiler": {"fr": "Il est vers -355, 509, sur un lac gelé. Équipe une armure contre le froid.", "en": "It is around -355, 509, on a frozen lake. Wear cold-resistant armor."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-1-0-where-to-find-and-catch-all-six-legendary-pals/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/palworld/legendary-pals"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_23",
+      "tip": {"fr": "Garde un Nox dans ton équipe : il te signale les statues proches.", "en": "Keep a Nox in your party: it points out nearby effigies."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-all-pal-effigy-types-effects-and-locations-1-0/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/palworld/pals-and-catching"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_33",
+      "tip": {"fr": "Ce boss ne se trouve pas sur la carte : tu l'invoques à ta base. Il te faut une tablette, faite avec quatre fragments du même boss, et dix minutes pour gagner.", "en": "This boss is not on the map: you summon it at your base. You need a slab, made from four fragments of the same boss, and you have ten minutes to win."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-1-0-raid-bosses-how-to-get-every-boss-pal-and-farm-slabs/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/palworld/raid-bosses"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_34",
+      "tip": {"fr": "Garde un Nox dans ton équipe : il te signale les statues proches.", "en": "Keep a Nox in your party: it points out nearby effigies."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-all-pal-effigy-types-effects-and-locations-1-0/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/palworld/pals-and-catching"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_57",
+      "tip": {"fr": "Ce boss ne se trouve pas sur la carte : tu l'invoques à ta base. Il te faut une tablette, faite avec quatre fragments du même boss, et dix minutes pour gagner.", "en": "This boss is not on the map: you summon it at your base. You need a slab, made from four fragments of the same boss, and you have ten minutes to win."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-1-0-raid-bosses-how-to-get-every-boss-pal-and-farm-slabs/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/palworld/raid-bosses"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_58",
+      "tip": {"fr": "Il y en a une trentaine sur la carte : tu peux en manquer quelques-unes. Garde un Nox dans ton équipe, il te signale les statues proches.", "en": "There are about thirty of them on the map, so you can miss a few. Keep a Nox in your party: it points out nearby effigies."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-all-pal-effigy-types-effects-and-locations-1-0/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/palworld/pals-and-catching"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_59",
+      "tip": {"fr": "Il y en a une trentaine sur la carte : tu peux en manquer quelques-unes. Garde un Nox dans ton équipe, il te signale les statues proches.", "en": "There are about thirty of them on the map, so you can miss a few. Keep a Nox in your party: it points out nearby effigies."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-all-pal-effigy-types-effects-and-locations-1-0/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/palworld/pals-and-catching"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_60",
+      "tip": {"fr": "Il y en a une trentaine sur la carte : tu peux en manquer quelques-unes. Garde un Nox dans ton équipe, il te signale les statues proches.", "en": "There are about thirty of them on the map, so you can miss a few. Keep a Nox in your party: it points out nearby effigies."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-all-pal-effigy-types-effects-and-locations-1-0/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/palworld/pals-and-catching"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_61",
+      "tip": {"fr": "Il y en a une trentaine sur la carte : tu peux en manquer quelques-unes. Garde un Nox dans ton équipe, il te signale les statues proches.", "en": "There are about thirty of them on the map, so you can miss a few. Keep a Nox in your party: it points out nearby effigies."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-all-pal-effigy-types-effects-and-locations-1-0/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/palworld/pals-and-catching"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_62",
+      "tip": {"fr": "Il y en a une trentaine sur la carte : tu peux en manquer quelques-unes. Garde un Nox dans ton équipe, il te signale les statues proches.", "en": "There are about thirty of them on the map, so you can miss a few. Keep a Nox in your party: it points out nearby effigies."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-all-pal-effigy-types-effects-and-locations-1-0/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/palworld/pals-and-catching"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_63",
+      "tip": {"fr": "Il y en a une trentaine sur la carte : tu peux en manquer quelques-unes. Garde un Nox dans ton équipe, il te signale les statues proches.", "en": "There are about thirty of them on the map, so you can miss a few. Keep a Nox in your party: it points out nearby effigies."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-all-pal-effigy-types-effects-and-locations-1-0/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/palworld/pals-and-catching"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_64",
+      "tip": {"fr": "Il y en a une trentaine sur la carte : tu peux en manquer quelques-unes. Garde un Nox dans ton équipe, il te signale les statues proches.", "en": "There are about thirty of them on the map, so you can miss a few. Keep a Nox in your party: it points out nearby effigies."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-all-pal-effigy-types-effects-and-locations-1-0/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/palworld/pals-and-catching"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_65",
+      "tip": {"fr": "Il y en a une trentaine sur la carte : tu peux en manquer quelques-unes. Garde un Nox dans ton équipe, il te signale les statues proches.", "en": "There are about thirty of them on the map, so you can miss a few. Keep a Nox in your party: it points out nearby effigies."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-all-pal-effigy-types-effects-and-locations-1-0/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/palworld/pals-and-catching"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_67",
+      "tip": {"fr": "Il n'y en a que quatre dans tout le jeu, chacune dans une région différente : il te les faut toutes.", "en": "There are only four in the whole game, each in a different region, so you need them all."},
+      "spoiler": {"fr": "Une dans les montagnes enneigées (vers -147, 619), une dans le désert (vers 503, 359), une sur l'île aux cerisiers (vers -634, 232) et une dans la zone du volcan (vers -555, -628).", "en": "One in the snowy mountains (around -147, 619), one in the desert (around 503, 359), one on the cherry blossom island (around -634, 232) and one in the volcano area (around -555, -628)."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-1-0-where-to-find-all-four-relaxaurus-effigies/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-4-relaxaurus-effigy-locations-in-palworld/"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_68",
+      "tip": {"fr": "Il n'y en a que quatre dans tout le jeu : il te les faut toutes. Deux d'entre elles sont dans une région de fin de jeu.", "en": "There are only four in the whole game, so you need them all. Two of them are in a late-game region."},
+      "spoiler": {"fr": "Une sur l'île de Feybreak, une dans un sanctuaire de Sunreach (vers -280, -1460), et deux à l'Arbre-Monde, dont une vers -1911, 1363.", "en": "One on Feybreak Island, one in a shrine on Sunreach (around -280, -1460), and two at the World Tree, one of them around -1911, 1363."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-1-0-all-four-yakumo-effigy-locations-and-how-to-use-them/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-4-yakumo-effigies-in-palworld-1-0-update/"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_69",
+      "tip": {"fr": "La mutation arrive au hasard, sur les œufs de l'élevage. Fais pondre en série, avec le gâteau « Extravagant Vegetable Cake » : il augmente les chances.", "en": "Mutation happens at random, on eggs from breeding. Breed in volume with the Extravagant Vegetable Cake: it raises the odds."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-1-0-how-breeding-mutation-works-and-its-rainbow-passives/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/palworld/breeding-and-passives"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_70",
+      "tip": {"fr": "C'est une étape de fin de jeu : il faut fabriquer un cristal à l'établi antique, puis l'utiliser sur un Pal du même élément.", "en": "This is a late-game step: craft a crystal at the Ancient Workbench, then use it on a Pal of the same element."},
+      "spoiler": {"fr": "Les matériaux viennent de l'Arbre-Monde : « Radiant Gems » et « World Tree Holy Water ».", "en": "The materials come from the World Tree: Radiant Gems and Holy Water."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-how-to-awaken-pals-with-awakening-crystals/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/palworld/endgame-and-farming"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_73",
+      "tip": {"fr": "La capture est garantie une fois ses points de vie à zéro, avec n'importe quelle sphère. Lance-la tout de suite : gagner sans l'attraper oblige à refaire le combat.", "en": "The capture is guaranteed once its health is down, with any sphere. Throw it right away: winning without the catch means fighting it again."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-get-panthalus-in-palworld/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/palworld/legendary-pals"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_74",
+      "tip": {"fr": "Une barrière bloque l'entrée. Il faut d'abord battre tous les boss de tour, puis suivre la quête principale.", "en": "A barrier blocks the way in. You must first beat every tower boss, then follow the main quest."},
+      "spoiler": {"fr": "La quête t'envoie capturer Panthalus : c'est lui qui fait tomber la barrière.", "en": "The quest sends you to capture Panthalus: it is what brings the barrier down."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-get-panthalus-in-palworld/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-how-to-capture-panthalus-and-reach-the-world-tree/"}
+      ]
+    }
+  ]
+}

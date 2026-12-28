@@ -1,0 +1,122 @@
+{
+  "appid": 1030300,
+  "game": "Hollow Knight: Silksong",
+  "checked": "2026-12-28",
+  "hidden": {
+    "BELLWAY_MELODY": {"fr": "Unifié", "en": "Bonded"},
+    "DEFEATED_PHANTOM_1": {"fr": "Fantôme gris", "en": "Grey Ghost"},
+    "DEFEATED_FIRST_SINNER": {"fr": "Hérétique", "en": "Heretic"},
+    "DEFEATED_CORAL_KING": {"fr": "Tyran", "en": "Tyrant"},
+    "DEFEATED_FLOWER_QUEEN": {"fr": "Graine", "en": "Seed"},
+    "DEFEATED_HUNTER_QUEEN": {"fr": "Diva", "en": "Diva"},
+    "DEFEATED_GREEN_PRINCE": {"fr": "Lamenteur", "en": "Lamenter"},
+    "GARMOND_FINAL_QUEST": {"fr": "L’Appel du héros", "en": "Hero's Call"},
+    "PINSTRESS_WISH": {"fr": "Duel mortel", "en": "Fatal Resolve"},
+    "EVA_FINAL_QUEST": {"fr": "Entrelacés", "en": "Entwined"},
+    "WHITE_FLOWER_GAINED": {"fr": "Souvenir", "en": "Remembrance"},
+    "ENDING_A": {"fr": "Reine tisserande", "en": "Weaver Queen"},
+    "ENDING_C": {"fr": "Attrape-âme", "en": "Snared Silk"},
+    "ENDING_D": {"fr": "Enfant tourmenté", "en": "Twisted Child"},
+    "ENDING_E": {"fr": "Sœur des Abysses", "en": "Sister of the Void"},
+    "HERALD_WISH": {"fr": "Passage des âges", "en": "Passing of the Age"},
+    "BAY_DEFEAT_ANGEL": {"fr": "Fille des Profondeurs", "en": "Daughter of the Depths"}
+  },
+  "tips": [
+    {
+      "achievement": "ALL_MASKS",
+      "tip": {"fr": "Il y en a 20, et certains n'arrivent qu'à la toute fin : ne les cherche pas tous dès le début.", "en": "There are 20, and some only come at the very end: don't look for all of them early on."},
+      "spoiler": {"fr": "Plusieurs sont des récompenses de l'acte 3, comme la course contre Sprintmaster Swift dans les Far Fields.", "en": "Several are Act 3 rewards, such as the race against Sprintmaster Swift in the Far Fields."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-20-mask-shards-locations-for-more-health-in-silksong/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/hollow-knight-silksong-all-20-mask-shard-locations/"}
+      ]
+    },
+    {
+      "achievement": "ALL_SILK_SPOOLS",
+      "tip": {"fr": "Il y en a 18.", "en": "There are 18."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-spool-fragment-locations-in-hollow-knight-silksong/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-complete-spool-fragment-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "ALL_SILK_HEARTS",
+      "tip": {"fr": "Il n'y en a que trois, et chacun demande de battre un boss.", "en": "There are only three, and each one asks you to beat a boss."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-3-silk-hearts-regenerate-silk-in-hollow-knight-silksong/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/silk-hearts-in-silksong-how-they-work-and-every-known-location/"}
+      ]
+    },
+    {
+      "achievement": "JOURNAL_HALF",
+      "tip": {"fr": "Il faut 100 créatures dans le journal. Celles que tu as battues avant de le recevoir comptent aussi.", "en": "You need 100 creatures in the journal. Those you beat before getting it count too."},
+      "spoiler": {"fr": "Nuu t'attend tout en haut du Halfway Home, à Greymoor.", "en": "Nuu waits at the very top of the Halfway Home, in Greymoor."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/hollow-knight-silksong-unlock-and-complete-the-hunters-journal/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-hunters-journal-bestiary-guide/"}
+      ]
+    },
+    {
+      "achievement": "FLEAS_HALF",
+      "tip": {"fr": "Il y en a 30 en tout : il t'en faut 15.", "en": "There are 30 in all: you need 15."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/silksong-achievements-and-trophies-what-they-are-whats-missable-and-how-to-plan-your-runs/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-30-lost-flea-locations-and-rewards-hollow-knight-silksong/"}
+      ]
+    },
+    {
+      "achievement": "FLEAS_ALL",
+      "tip": {"fr": "Il y en a 30. Note celles que tu trouves : plusieurs sont loin des chemins principaux.", "en": "There are 30. Note the ones you find: several are far from the main paths."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/silksong-achievements-and-trophies-what-they-are-whats-missable-and-how-to-plan-your-runs/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-30-lost-flea-locations-and-rewards-hollow-knight-silksong/"}
+      ]
+    },
+    {
+      "achievement": "GOURMAND_WISH",
+      "tip": {"fr": "Il faut rassembler cinq plats rares. L'un d'eux s'abîme en route : garde-le pour la fin et prépare ton trajet.", "en": "You must gather five rare dishes. One of them spoils on the way: keep it for last and plan your route."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/silksong-great-taste-pharloom-quest-complete-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-5-rare-delicacies-locations-for-the-great-taste-of-pharmloom-wish-side-quest-hollow-knight-silksong"}
+      ]
+    },
+    {
+      "achievement": "BELLHOME",
+      "tip": {"fr": "Aide la ville de Bellhart en exauçant les souhaits de son panneau, et reviens parler à ses habitants.", "en": "Help the town of Bellhart by granting the wishes on its board, and keep talking to its people."},
+      "spoiler": {"fr": "C'est Pavo qui finit par te donner la clé.", "en": "Pavo is the one who ends up giving you the key."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-bellhome-housing-complete-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/silksong-act-3-how-to-unlock-silk-and-soul-sep-2025/"}
+      ]
+    },
+    {
+      "achievement": "ENDING_C",
+      "tip": {"fr": "Exauce d'abord tous les souhaits des panneaux : une quête spéciale apparaît vers la fin de l'acte 2.", "en": "First grant every wish on the boards: a special quest appears near the end of Act 2."},
+      "spoiler": {"fr": "Il faut aussi ton clochetoit (Bellhome) et avoir fait avancer la caravane des puces. La quête s'appelle « Silk and Soul », chez le gardien de Songclave.", "en": "You also need your Bellhome and to have moved the Flea Caravan along. The quest is called \"Silk and Soul\", from the caretaker in Songclave."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-unlock-act-3-in-hollow-knight-silksong-the-complete-abyss-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/silksong-act-3-how-to-unlock-silk-and-soul-sep-2025/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/553067/article/hollow-knight-silksong-how-to-unlock-act-3-true-ending-guide/"}
+      ]
+    },
+    {
+      "achievement": "ENDING_D",
+      "missable": true,
+      "tip": {"fr": "À faire dans l'acte 2 seulement : une fois l'acte 3 commencé, c'est trop tard.", "en": "Act 2 only: once Act 3 has started, it is too late."},
+      "spoiler": {"fr": "Ramasse le Twisted Bud à Bilewater et porte-le à Greyroot, dans Shellwood. Ne te fais pas soigner, puis bats le boss final.", "en": "Pick up the Twisted Bud in Bilewater and take it to Greyroot, in Shellwood. Don't get cured, then beat the final boss."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/hollow-knight-silksong-how-to-unlock-the-true-ending/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/553383/article/hollow-knight-silksong-twisted-child-secret-ending-guide/"}
+      ]
+    },
+    {
+      "achievement": "HERALD_WISH",
+      "tip": {"fr": "C'est un ajout à la vraie fin : fais cette quête de l'acte 3 avant le dernier combat, ou refais ce combat après.", "en": "It adds to the true ending: do this Act 3 quest before the last fight, or do that fight again afterwards."},
+      "spoiler": {"fr": "Suis Mister Mushroom dans sept lieux, dans l'ordre. Des champignons bleus marquent l'endroit.", "en": "Follow Mister Mushroom through seven places, in order. Blue mushrooms mark the spot."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-passing-of-the-age-quest-complete-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/passing-of-the-age-wish-guide-for-hollow-knight-silksong-act-3/"}
+      ]
+    }
+  ]
+}

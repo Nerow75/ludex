@@ -1,0 +1,221 @@
+{
+  "appid": 3280350,
+  "game": "DEATH STRANDING 2: ON THE BEACH",
+  "checked": "2026-12-28",
+  "hidden": {
+    "trophy_001": {"fr": "Lou ? Est-ce que tu m'entends ? Est-ce que tu me vois ?", "en": "\"Lou? Can you hear me? Can you see me?\""},
+    "trophy_002": {"fr": "Un nouveau voyage commence", "en": "\"Time to Start a New Journey\""},
+    "trophy_003": {"fr": "Aidez-nous à connecter l'Australie au réseau", "en": "\"Help us Bring Australia into the Network\""},
+    "trophy_004": {"fr": "L'espoir que ta pluie apporte.", "en": "\"We'll Show the World the Hope in Your Rain\""},
+    "trophy_005": {"fr": "Il a dit « nirvana » ?", "en": "\"Did He Say Nirvana?\""},
+    "trophy_006": {"fr": "Dans notre petite famille.", "en": "\"To Our Little Family\""},
+    "trophy_007": {"fr": "Sam, le mec... qui ne sait rien.", "en": "\"Sam the Man—In the Dark About Everything\""},
+    "trophy_008": {"fr": "Il s'appelle Neil. Neil Vana.", "en": "\"His Name is Neil. Neil Vana\""},
+    "trophy_009": {"fr": "Je plie, et ne romps pas.", "en": "\"I Don't Break That Easily\""},
+    "trophy_010": {"fr": "Je te jure que tu ne seras jamais seul.", "en": "\"You Will Never, Ever Be Alone\""},
+    "trophy_011": {"fr": "Veille bien sur Lou.", "en": "\"Keep Lou Safe...\""},
+    "trophy_012": {"fr": "T'aider à trouver la force de continuer.", "en": "\"To Help You Find the Strength to Carry On\""},
+    "trophy_013": {"fr": "Abandonner notre chair et notre liberté", "en": "\"To Forsake Our Flesh and Our Freedom\""},
+    "trophy_014": {"fr": "Il faut sauver Tomorrow à tout prix.", "en": "\"We Have to Get Tomorrow Back\""},
+    "trophy_015": {"fr": "Je serai toujours avec toi.", "en": "\"I'll Always Be With You\""},
+    "trophy_016": {"fr": "La mort ne nous séparera pas.", "en": "\"Death Can't Tear Us Apart\""},
+    "trophy_023": {"fr": "Point de départ", "en": "Starting Point"},
+    "trophy_024": {"fr": "Connexions à tout va", "en": "Keep on Connecting"},
+    "trophy_025": {"fr": "Connecter les cœurs et les esprits", "en": "Connecting Hearts and Minds"},
+    "trophy_028": {"fr": "Avalanche de likes", "en": "A Life Well Liked"},
+    "trophy_029": {"fr": "Pic de popularité", "en": "A Porter at Peak Popularity"},
+    "trophy_033": {"fr": "L'ami des animaux", "en": "Creature Comforter"},
+    "trophy_034": {"fr": "Sauveteur d'animaux rares", "en": "Rare Specimen Rescuer"},
+    "trophy_039": {"fr": "Chaud devant", "en": "Spring into Life"},
+    "trophy_041": {"fr": "Les porteurs font tourner le monde", "en": "Porters Make the World Go Round"},
+    "trophy_042": {"fr": "Concert privé !", "en": "A Private Show!"},
+    "trophy_048": {"fr": "La vraie histoire du Chasseur de fantômes", "en": "The Real Story of the Ghost Hunter"},
+    "trophy_049": {"fr": "Le meilleur ami des Échoués", "en": "BT's Best Friend"},
+    "trophy_050": {"fr": "Pourfendeur de créature chirale dorée", "en": "Conqueror of the Golden CC"},
+    "trophy_051": {"fr": "Porteur de haut vol", "en": "A Premier Porter"}
+  },
+  "tips": [
+    {
+      "achievement": "trophy_018",
+      "tip": {"fr": "Utilise la recherche du menu des commandes pour trouver ce qu'il te manque. S'il n'y a plus rien, dors dans une chambre privée : de nouvelles commandes apparaissent.", "en": "Use the search in the orders menu to find what you are missing. If nothing is left, sleep in a private room: new orders show up."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/425382.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/544011/article/death-stranding-2-how-to-stop-the-f8-voidout-secret-boss-guide/"}
+      ]
+    },
+    {
+      "achievement": "trophy_019",
+      "tip": {"fr": "Ces demandes ne sont pas aux terminaux de livraison : elles sont dans leur propre menu, et leurs objectifs s'affichent sur la carte.", "en": "These requests are not at the delivery terminals: they are in their own menu, and their goals show on the map."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/425382.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/death-stranding-2-trophaeen/"}
+      ]
+    },
+    {
+      "achievement": "trophy_020",
+      "tip": {"fr": "Il faut être connecté à Internet. Hors ligne, ce panneau ne peut pas être posé.", "en": "You need to be connected to the Internet. This sign cannot be placed offline."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/425382.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/death-stranding-2-trophaeen/"}
+      ]
+    },
+    {
+      "achievement": "trophy_022",
+      "tip": {"fr": "Les oubliés les plus courants sont les outils (échelle, ancre, poteau indicateur), le bouclier déployable et le piège électrique. Une structure cachée est aussi à débloquer.", "en": "The ones people forget are the tools (ladder, anchor, signpost), the deployable shield and the electric trap. One hidden structure must be unlocked too."},
+      "spoiler": {"fr": "La structure cachée est la foreuse thermique : elle se débloque dans la source d'eau chaude devant la Sororité, en posant un seau sur la tête de Sam.", "en": "The hidden structure is the Hot Spring Digger: unlock it in the hot spring outside the Motherhood, by putting a bucket on Sam's head."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/425382.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/death-stranding-2-trophaeen/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/544185/article/death-stranding-2-how-to-dig-a-hot-spring/"}
+      ]
+    },
+    {
+      "achievement": "trophy_024",
+      "tip": {"fr": "Il y en a 42. Finis l'histoire avant de chercher les dernières : certaines sont cachées et facultatives.", "en": "There are 42. Finish the story before looking for the last ones: some are hidden and optional."},
+      "spoiler": {"fr": "La plus difficile est M. Impossible : il faut trouver ses marchandises perdues et les lui rapporter.", "en": "The hardest is Mr. Impossible: you must find his lost cargo and bring it back."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/425382.html"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-death-stranding-2-facility-locations/"}
+      ]
+    },
+    {
+      "achievement": "trophy_025",
+      "tip": {"fr": "Garde ça pour l'après-histoire. Si une jauge ne monte plus, c'est qu'une commande spéciale de cette personne t'attend.", "en": "Save this for after the story. If a gauge stops rising, a special order from that person is waiting for you."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/425382.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/544010/article/death-stranding-2-how-to-summon-the-lord-of-the-tar-lake/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/543784/article/death-stranding-2-how-to-unlock-secret-pizza-melee-moves/"}
+      ]
+    },
+    {
+      "achievement": "trophy_033",
+      "tip": {"fr": "Il faut d'abord connecter le lieu qui les accueille. Les animaux à ramasser brillent en bleu au scanner, et ceux d'une commande ne comptent pas.", "en": "First connect the place that takes them in. Animals you can pick up glow blue on the scanner, and those from an order do not count."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/425382.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/death-stranding-2-trophaeen/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/544048/article/death-stranding-2-where-to-find-albino-animals/"}
+      ]
+    },
+    {
+      "achievement": "trophy_034",
+      "tip": {"fr": "Un seul suffit, et chacun apparaît toujours au même endroit.", "en": "One is enough, and each always appears in the same place."},
+      "spoiler": {"fr": "Le kangourou est dans le désert, entre le Pionnier et l'Analyste en données. Les demandes d'aide du Pionnier indiquent ces animaux sur la carte.", "en": "The kangaroo is in the desert, between the Pioneer and the Data Scientist. The Pioneer's aid requests mark these animals on the map."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/425382.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/544048/article/death-stranding-2-where-to-find-albino-animals/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/death-stranding-2-trophaeen/"}
+      ]
+    },
+    {
+      "achievement": "trophy_039",
+      "tip": {"fr": "L'outil se débloque par une scène cachée, dans un endroit où Sam se repose dehors.", "en": "The tool unlocks through a hidden scene, in a place where Sam rests outdoors."},
+      "spoiler": {"fr": "Va dans la source chaude devant la Sororité et choisis de mettre le seau sur la tête de Sam. Tu arrives chez Heartman, où la foreuse se débloque. Creuse ensuite au point indiqué, au nord-ouest du laboratoire.", "en": "Go to the hot spring outside the Motherhood and choose to put the bucket on Sam's head. You end up at Heartman's Lab, where the digger unlocks. Then dig at the marked spot, northwest of the lab."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/425382.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/544185/article/death-stranding-2-how-to-dig-a-hot-spring/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/death-stranding-2-trophaeen/"}
+      ]
+    },
+    {
+      "achievement": "trophy_040",
+      "tip": {"fr": "Il faut une source chaude en plein air, la nuit. Regarde vers le haut : si le ciel est couvert, dors et reviens.", "en": "You need an outdoor hot spring, at night. Look up: if the sky is cloudy, sleep and come back."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/425382.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/death-stranding-2-trophaeen/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/544185/article/death-stranding-2-how-to-dig-a-hot-spring/"}
+      ]
+    },
+    {
+      "achievement": "trophy_042",
+      "tip": {"fr": "Tout se passe dans la chambre du DHV Magellan, avec le lecteur de musique. Une seule chanson déclenche la scène.", "en": "It all happens in the DHV Magellan private room, with the music player. Only one song triggers the scene."},
+      "spoiler": {"fr": "Connecte le Musicien (épisode 3), lance « Horizon Dreamer », tourne-toi vers Dollman et parle-lui. Réponds que tu as un moment.", "en": "Connect the Musician (Episode 3), play Horizon Dreamer, turn to Dollman and talk to him. Say that you have a moment."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/425382.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/544274/article/death-stranding-2-how-to-watch-an-insane-dollman-dance-sequence/"}
+      ]
+    },
+    {
+      "achievement": "trophy_043",
+      "tip": {"fr": "Continue ses commandes jusqu'à ce que sa jauge se bloque, puis avance dans l'histoire. Il te manque une cargaison volée.", "en": "Keep doing his orders until his gauge is stuck, then move the story along. A stolen cargo is missing."},
+      "spoiler": {"fr": "Reprends les boîtes à pizza dans un camp de survivalistes armés et rapporte-les. Sa porte s'ouvre alors : des mécha-fantômes t'attendent à l'intérieur, viens armé.", "en": "Take the pizza containers back from an armed survivalist camp and return them. His door then opens: ghost mechs are waiting inside, so come armed."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/425382.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/543784/article/death-stranding-2-how-to-unlock-secret-pizza-melee-moves/"}
+      ]
+    },
+    {
+      "achievement": "trophy_044",
+      "tip": {"fr": "C'est un boss facultatif, au bout des commandes d'un habitant du bord du lac.", "en": "It is an optional boss, at the end of the orders of someone who lives by the lake."},
+      "spoiler": {"fr": "Prends la commande 116 au Centre de distribution Est de F5 pour rencontrer le Pêcheur, puis monte sa jauge jusqu'à la commande 117.", "en": "Take order 116 at the F5 East Distribution Center to meet the Fisherman, then raise his gauge until order 117 appears."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/death-stranding-2-trophaeen/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/544010/article/death-stranding-2-how-to-summon-the-lord-of-the-tar-lake/"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/425382.html"}
+      ]
+    },
+    {
+      "achievement": "trophy_045",
+      "tip": {"fr": "Suis les commandes de la personne qui étudie les fantômes. Viens avec un véhicule et de quoi tirer.", "en": "Follow the orders of the person who studies ghosts. Come with a vehicle and something to shoot with."},
+      "spoiler": {"fr": "Connecte le Chasseur de fantômes, à l'est, puis fais ses commandes secondaires jusqu'à l'enquête sur les motards.", "en": "Connect the Ghost Hunter, in the east, then do his sub orders until the investigation into the riders."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/425382.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/death-stranding-2-trophaeen/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/544011/article/death-stranding-2-how-to-stop-the-f8-voidout-secret-boss-guide/"}
+      ]
+    },
+    {
+      "achievement": "trophy_046",
+      "tip": {"fr": "C'est une mission pour après la fin de l'histoire, donnée par quelqu'un que tu connais déjà.", "en": "This is a mission for after the story, given by someone you already know."},
+      "spoiler": {"fr": "Atteins cinq étoiles avec le Chasseur de fantômes et finis ses autres commandes. Coupe le Q-pidon dans le menu système, sinon il ne te répond pas.", "en": "Reach five stars with the Ghost Hunter and finish his other orders. Turn off the Q-pid in the system menu, or he will not answer."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/544011/article/death-stranding-2-how-to-stop-the-f8-voidout-secret-boss-guide/"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/425382.html"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/death-stranding-2-guide-what-to-do-after-finishing-the-game"}
+      ]
+    },
+    {
+      "achievement": "trophy_047",
+      "tip": {"fr": "Le but est au centre du cratère géant, au nord de la carte. Il est entouré de poix : cherche comment la traverser avant d'y aller.", "en": "The goal is in the middle of the giant crater, in the north of the map. Tar surrounds it: find a way across before you go."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/425382.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/543785/article/death-stranding-2-how-to-fight-the-secret-f3-crater-boss/"}
+      ]
+    },
+    {
+      "achievement": "trophy_048",
+      "tip": {"fr": "À faire après l'histoire. Un réglage du menu système change ce que tu vois chez lui.", "en": "Do it after the story. One setting in the system menu changes what you see at his place."},
+      "spoiler": {"fr": "Laisse le Q-pidon actif, puis essaie de parler au Chasseur de fantômes : il a disparu, c'était un fantôme lui-même.", "en": "Leave the Q-pid on, then try to talk to the Ghost Hunter: he is gone, he was a ghost himself."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/425382.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/544011/article/death-stranding-2-how-to-stop-the-f8-voidout-secret-boss-guide/"}
+      ]
+    },
+    {
+      "achievement": "trophy_049",
+      "tip": {"fr": "Il faut une grenade spéciale, donnée par l'histoire, et une cible déjà bien affaiblie.", "en": "You need a special grenade, given by the story, and a target that is already very weak."},
+      "spoiler": {"fr": "Quand sa vie est au plus bas, lance la grenade EX de capture dans sa bouche.", "en": "When its health is very low, throw the EX Capture Grenade into its mouth."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/425382.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/death-stranding-2-trophaeen/"}
+      ]
+    },
+    {
+      "achievement": "trophy_050",
+      "tip": {"fr": "Une seule balle suffit, mais elle s'enfuit si tu approches. Tire de loin, et sauvegarde avant.", "en": "One shot is enough, but it flees when you get close. Shoot from afar, and save first."},
+      "spoiler": {"fr": "Cherche les groupes de petites créatures noires au sud et au sud-est du Refuge animalier : la dorée est souvent au milieu.", "en": "Look for groups of small black creatures south and southeast of the Animal Shelter: the golden one is often among them."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/544276/article/death-stranding-2-where-to-find-golden-chiral-creatures/"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/425382.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/death-stranding-2-trophaeen/"}
+      ]
+    },
+    {
+      "achievement": "trophy_053",
+      "tip": {"fr": "Le poids s'additionne d'une livraison à l'autre, rien à faire d'un coup. Un pick-up accélère beaucoup les choses.", "en": "The weight adds up from one delivery to the next, no need to do it at once. A pickup truck speeds it up a lot."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/death-stranding-2-trophaeen/"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/425382.html"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "appid": 2622380,
+  "game": "ELDEN RING NIGHTREIGN",
+  "checked": "2026-12-28",
+  "hidden": {
+    "ACH02": {"fr": "Les Seigneurs nocturnes", "en": "The Nightlords"},
+    "ACH03": {"fr": "La Nuit tombe", "en": "Night Begins"},
+    "ACH04": {"fr": "La Duchesse prend part au combat", "en": "The Duchess Joins the Fray"},
+    "ACH05": {"fr": "La Revenante prend part au combat", "en": "The Revenant Joins the Fray"},
+    "ACH06": {"fr": "Aube", "en": "Dawn"},
+    "ACH07": {"fr": "Tricéphale", "en": "Tricephalos"},
+    "ACH08": {"fr": "Gueule béante", "en": "Gaping Jaw"},
+    "ACH09": {"fr": "Phalène éveillée", "en": "Sentient Pest"},
+    "ACH10": {"fr": "Augure", "en": "Augur"},
+    "ACH11": {"fr": "Bête de l'équilibre", "en": "Equilibrious Beast"},
+    "ACH12": {"fr": "Chevalier de l'errance obscure", "en": "Darkdrift Knight"},
+    "ACH13": {"fr": "Fendebrume", "en": "Fissure in the Fog"},
+    "ACH14": {"fr": "Aspect nocturne", "en": "Night Aspect"},
+    "ACH20": {"fr": "Cime", "en": "Mountaintop"},
+    "ACH21": {"fr": "Le Cratère", "en": "The Crater"},
+    "ACH22": {"fr": "Bois putréfiés", "en": "Rotted Woods"},
+    "ACH23": {"fr": "Noklateo, la ville nimbée", "en": "Noklateo, the Shrouded City"},
+    "ACH26": {"fr": "La voie des champions", "en": "A Champion's Path"},
+    "ACH27": {"fr": "Maîtrise", "en": "Mastery"},
+    "ACH28": {"fr": "Fioles sacrées remplies", "en": "Replenished Sacred Flasks"},
+    "ACH29": {"fr": "Pouvoir secret", "en": "Untold Power"},
+    "ACH30": {"fr": "Geôle ancienne", "en": "Old Gaol"},
+    "ACH31": {"fr": "Inflexibilité et détermination", "en": "Set and Steadfast"},
+    "ACH32": {"fr": "Déchu", "en": "Fell Omen"},
+    "ACH33": {"fr": "Nuée de sauterelles", "en": "Plague of Locusts"},
+    "ACH34": {"fr": "Typhon", "en": "Typhoon"},
+    "ACH35": {"fr": "Véritable arbitre", "en": "True Arbiter"},
+    "ACH36": {"fr": "Bourreau du Seigneur nocturne", "en": "Nightlord Slayer"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH01",
+      "tip": {"fr": "Il arrive tout seul à la fin du tutoriel.", "en": "It comes on its own at the end of the tutorial."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/424283.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/elden-ring-nightreign-trophaeen-leitfaden/"}
+      ]
+    },
+    {
+      "achievement": "ACH02",
+      "tip": {"fr": "Rien à chercher : il suit ta première expédition réussie.", "en": "Nothing to look for: it follows your first successful expedition."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/424283.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/elden-ring-nightreign-trophaeen-leitfaden/"}
+      ]
+    },
+    {
+      "achievement": "ACH03",
+      "tip": {"fr": "Il se débloque après plusieurs expéditions gagnées contre des boss différents.", "en": "It unlocks after several expeditions won against different bosses."},
+      "spoiler": {"fr": "Bats quatre Seigneurs nocturnes différents : l'expédition finale apparaît alors.", "en": "Beat four different Nightlords: the final expedition then appears."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/424283.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/elden-ring-nightreign-trophaeen-leitfaden/"}
+      ]
+    },
+    {
+      "achievement": "ACH04",
+      "tip": {"fr": "Termine la première expédition, puis parle aux habitants de la Table ronde avec ce que tu as gagné.", "en": "Finish the first expedition, then talk to the people of the Roundtable with what you earned."},
+      "spoiler": {"fr": "Battre Gladius te donne une vieille montre à gousset. Remets-la à la Prêtresse, à la Table ronde.", "en": "Beating Gladius gives you an Old Pocketwatch. Hand it to the Priestess at the Roundtable."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/424283.html"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-unlock-play-duchess-in-elden-ring-nightreign/"}
+      ]
+    },
+    {
+      "achievement": "ACH05",
+      "tip": {"fr": "Un objet en vente à la Table ronde lance la suite. Il faut d'abord avoir débloqué un autre personnage.", "en": "An item sold at the Roundtable starts it. You need another unlocked character first."},
+      "spoiler": {"fr": "Une fois la Duchesse obtenue, achète le Cadre terni au marchand-jarre. Un fantôme apparaît à la Table ronde : parle-lui et gagne le combat.", "en": "Once you have the Duchess, buy the Besmirched Frame from the jar merchant. A phantom appears at the Roundtable: interact with it and win the fight."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/424283.html"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-unlock-best-character-revenant-class-elden-ring-nightreign/"}
+      ]
+    },
+    {
+      "achievement": "ACH07",
+      "tip": {"fr": "La première expédition a une faiblesse simple : cherche des armes sacrées sur la carte, leur symbole y est affiché.", "en": "The first expedition has a simple weakness: look for holy weapons on the map, their symbol is shown there."},
+      "spoiler": {"fr": "Gladius craint les dégâts sacrés. Quand il se sépare en trois loups, le but est surtout de survivre : la vraie fenêtre d'attaque vient après.", "en": "Gladius is weak to holy damage. When he splits into three wolves, the goal is mostly to survive: the real opening comes after."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/540753/article/elden-ring-nightreign-nightlords-weaknesses-list-difficulty-ranking/"},
+        {"name": "VGKami", "url": "https://vgkami.com/how-to-beat-gladius-beast-of-night-in-elden-ring-nightreign/"}
+      ]
+    },
+    {
+      "achievement": "ACH15",
+      "tip": {"fr": "Avant chaque expédition, regarde la faiblesse du boss : elle décide des armes à chercher sur la carte, dont les symboles donnent le type de dégâts.", "en": "Before each expedition, check the boss weakness: it decides which weapons to look for on the map, where symbols show the damage type."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/540753/article/elden-ring-nightreign-nightlords-weaknesses-list-difficulty-ranking/"},
+        {"name": "VGKami", "url": "https://vgkami.com/how-to-beat-gladius-beast-of-night-in-elden-ring-nightreign/"}
+      ]
+    },
+    {
+      "achievement": "ACH16",
+      "tip": {"fr": "À la Table ronde, ouvre le rite de relique et place une relique dans un emplacement de la même couleur.", "en": "At the Roundtable, open the relic rite and put a relic in a slot of the same colour."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/424283.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/elden-ring-nightreign-trophaeen-leitfaden/"}
+      ]
+    },
+    {
+      "achievement": "ACH17",
+      "tip": {"fr": "La garde-robe n'apparaît qu'après deux Seigneurs nocturnes battus. Garde des Nocturnes, la monnaie du jeu, pour acheter une tenue.", "en": "The dresser only appears after beating two Nightlords. Keep some Murk to buy an outfit."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/424283.html"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-unlock-all-skins-in-elden-ring-nightreign/"}
+      ]
+    },
+    {
+      "achievement": "ACH18",
+      "tip": {"fr": "Après ta première expédition gagnée, le marchand-jarre vend des réceptacles à 1 200. Achètes-en un, puis équipe-le depuis le rite de relique.", "en": "After your first won expedition, the jar merchant sells vessels for 1,200 Murk. Buy one, then equip it from the relic rite."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/424283.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/elden-ring-nightreign-trophaeen-leitfaden/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-equip-chalice-urn-goblet-in-nightreign/"}
+      ]
+    },
+    {
+      "achievement": "ACH19",
+      "tip": {"fr": "C'est surtout une question de chance, mais les zones de Terrain rare améliorent tes chances : certaines permettent de passer une arme au rang légendaire.", "en": "It is mostly luck, but Shifting Earth areas help: some let you raise a weapon to legendary rank."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/424283.html"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/elden-ring-nightreign-shifting-earth-explained/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/540290/article/elden-ring-nightreign-what-are-shifting-earth-events-rewards-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH20",
+      "tip": {"fr": "Vas-y le deuxième jour, avec un groupe déjà bien monté. Le but est tout en haut, pas dans les combats du chemin.", "en": "Go on day two with a well-levelled group. The goal is at the very top, not in the fights along the way."},
+      "spoiler": {"fr": "Grimpe jusqu'au sommet et touche le grand cristal de glace. Le dragon qui traîne sur la route peut être évité.", "en": "Climb to the summit and touch the large ice crystal. The dragon on the way can be avoided."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/424283.html"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/find-the-secret-of-the-mountaintop-nightreign/"}
+      ]
+    },
+    {
+      "achievement": "ACH21",
+      "tip": {"fr": "Garde le deuxième jour entier pour cette zone et descends au plus profond.", "en": "Keep the whole second day for this area and go down as deep as you can."},
+      "spoiler": {"fr": "Tout en bas, bats le Dragon du magma. L'autel qu'il garde fait passer une arme au rang légendaire.", "en": "At the very bottom, beat the Magma Wyrm. The table it guards raises one weapon to legendary rank."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/424283.html"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/elden-ring-nightreign-shifting-earth-explained/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/540290/article/elden-ring-nightreign-what-are-shifting-earth-events-rewards-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH22",
+      "tip": {"fr": "Un bâtiment marqué sur la carte donne la suite du chemin. Commence par lui.", "en": "A building marked on the map gives you the next step. Start there."},
+      "spoiler": {"fr": "Monte à l'étage du fort marqué en rouge : tu y gagnes un second repère. Il mène à un grand arbre, et la fleur à toucher est dans ses branches.", "en": "Go upstairs in the fort marked in red: it adds a second marker. It leads to a large tree, and the flower to touch is in its branches."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/424283.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/elden-ring-nightreign-trophaeen-leitfaden/"}
+      ]
+    },
+    {
+      "achievement": "ACH23",
+      "tip": {"fr": "Le secret est gardé par un boss. Prévois presque toute une journée, la zone est un vrai labyrinthe.", "en": "The secret is guarded by a boss. Plan almost a full day, the area is a real maze."},
+      "spoiler": {"fr": "Bats le boss du grand bâtiment, puis ouvre ce qu'il gardait. Tu y gagnes une résurrection automatique.", "en": "Beat the boss of the large building, then open what it was guarding. It grants an automatic revive."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/424283.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/elden-ring-nightreign-trophaeen-leitfaden/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/540290/article/elden-ring-nightreign-what-are-shifting-earth-events-rewards-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH24",
+      "tip": {"fr": "Ne te repose pas dans le lit de la Table ronde quand une de ces zones est active : cela la fait disparaître. Il y en a quatre à terminer.", "en": "Do not rest in the Roundtable bed while one of these areas is active: it makes it go away. There are four to complete."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/424283.html"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/elden-ring-nightreign-shifting-earth-explained/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/540290/article/elden-ring-nightreign-what-are-shifting-earth-events-rewards-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH25",
+      "tip": {"fr": "Achète d'abord tous les réceptacles du marchand-jarre : garde environ 18 000 Nocturnes pour la série complète.", "en": "Start by buying every vessel from the jar merchant: keep about 18,000 Murk for the full set."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/424283.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/elden-ring-nightreign-trophaeen-leitfaden/"}
+      ]
+    },
+    {
+      "achievement": "ACH26",
+      "tip": {"fr": "N'importe quel Seigneur nocturne compte. Refais donc le plus facile avec chacun des huit personnages, y compris les deux à débloquer.", "en": "Any Nightlord counts. So repeat the easiest one with each of the eight characters, including the two you unlock."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/424283.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/elden-ring-nightreign-trophaeen-leitfaden/"}
+      ]
+    },
+    {
+      "achievement": "ACH27",
+      "tip": {"fr": "Le maximum est le niveau 15. Joue à trois et enchaîne les gros ennemis : en solo, c'est bien plus dur à atteindre.", "en": "The maximum is level 15. Play as a trio and chain the big enemies: it is much harder to reach alone."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/424283.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/elden-ring-nightreign-trophaeen-leitfaden/"}
+      ]
+    },
+    {
+      "achievement": "ACH28",
+      "tip": {"fr": "Vise sept fioles en une seule expédition. Les églises de la carte sont la clé.", "en": "Aim for seven flasks in one expedition. The churches on the map are the key."},
+      "spoiler": {"fr": "Chaque église de Marika ajoute une fiole, et battre le boss de la nuit en ajoute une aussi. Fais trois ou quatre églises.", "en": "Each church of Marika adds one flask, and so does beating a night boss. Visit three or four churches."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/424283.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/elden-ring-nightreign-trophaeen-leitfaden/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-increase-healing-flask-charges-in-elden-ring-nightreign/"}
+      ]
+    },
+    {
+      "achievement": "ACH31",
+      "tip": {"fr": "Remplis tous tes emplacements d'armes avec du violet ou du légendaire pendant la même expédition.", "en": "Fill every weapon slot with purple or legendary gear during the same expedition."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/424283.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/elden-ring-nightreign-trophaeen-leitfaden/"}
+      ]
+    },
+    {
+      "achievement": "ACH33",
+      "tip": {"fr": "Ne fuis pas les insectes : regarde d'où ils viennent et où ils repartent.", "en": "Do not run from the insects: watch where they come from and where they go back to."},
+      "spoiler": {"fr": "Suis l'essaim jusqu'à un papillon presque invisible, qui brille un peu en bleu. Il se défend à peine, et le tuer te rend tes niveaux volés avec un bonus de runes.", "en": "Follow the swarm to an almost invisible moth with a faint blue glow. It barely fights back, and killing it returns your stolen levels plus bonus runes."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/424283.html"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-deal-with-invading-pests-and-recover-lost-levels-in-elden-ring-nightreign/"}
+      ]
+    },
+    {
+      "achievement": "ACH34",
+      "tip": {"fr": "Prends des attaques à distance : la cible flotte et bouge beaucoup.", "en": "Bring ranged attacks: the target floats and moves a lot."},
+      "spoiler": {"fr": "Entre dans la grande sphère d'eau apparue sur la carte. Œil perçant est le plus à l'aise, et la foudre est la faiblesse du boss.", "en": "Enter the large sphere of water that appears on the map. Ironeye has the easiest time, and lightning is the boss's weakness."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/424283.html"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/augur-raid-guide-for-typhoon-trophy-achievement-nightreign/"}
+      ]
+    },
+    {
+      "achievement": "ACH35",
+      "tip": {"fr": "Une malédiction réduit la vie du groupe et un point rouge s'affiche sur la carte. Va le voir avec des runes de côté.", "en": "A curse cuts the group's health and a red mark shows on the map. Go there with some runes saved."},
+      "spoiler": {"fr": "Le Marchand à la balance t'y attend. Lui payer 15 000 runes le premier jour lève la malédiction.", "en": "The Scale-Bearing Merchant waits there. Paying 15,000 runes on day one lifts the curse."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/424283.html"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-complete-the-equilibrious-beast-raid-for-true-arbiter-achievement-in-nightreign/"}
+      ]
+    },
+    {
+      "achievement": "ACH36",
+      "tip": {"fr": "Gagne trois expéditions d'affilée, chaque fois contre un boss différent. Garde les plus faciles pour cette série.", "en": "Win three expeditions in a row, each against a different boss. Keep the easier ones for this streak."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/424283.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/elden-ring-nightreign-trophaeen-leitfaden/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/540753/article/elden-ring-nightreign-nightlords-weaknesses-list-difficulty-ranking/"}
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "appid": 3564740,
   "game": "Where Winds Meet",
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "hidden": {
     "1204016": {"fr": "Goose Slayer", "en": "Goose Slayer"},
     "1201020": {"fr": "Life Goes to Dogs", "en": "Life Goes to Dogs"},
@@ -19,6 +19,40 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/where-winds-meet-goose-slayer-trophy-guide-demon-goose-boss/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-the-goose-slayer-achievement-in-where-winds-meet/"}
+      ]
+    },
+    {
+      "achievement": "1201007",
+      "tip": {"fr": "Finis d'abord la campagne Gleaming Abyss. Le combat se relance ensuite depuis le menu des défis de campagne, autant de fois que tu veux.", "en": "Finish the Gleaming Abyss campaign first. You can then replay the fight from the Campaign Challenge menu as often as you like."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-the-victory-in-the-abyss-achievement-in-where-winds-meet/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/where-winds-meet-void-king-boss-fight-guide/"}
+      ]
+    },
+    {
+      "achievement": "1002039",
+      "tip": {"fr": "Elle n'apparaît que la nuit, au sud-est de Kaifeng. Si l'arène est vide, avance l'heure du jeu après 19 h.", "en": "She only appears at night, in the southeast of Kaifeng. If the arena is empty, move the in-game time past 7 PM."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-the-mighty-wolf-rider-achievement-in-where-winds-meet/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/where-winds-meet-how-to-find-and-defeat-the-wolf-maiden-world-boss/"}
+      ]
+    },
+    {
+      "achievement": "1201020",
+      "tip": {"fr": "Parfois, il faut faire exactement ce qu'un panneau t'interdit.", "en": "Sometimes you have to do exactly what a sign forbids."},
+      "spoiler": {"fr": "Au nord-ouest de Blissful Retreat, trouve le hameau rempli de chiens et bois l'eau marquée « do not drink ».", "en": "Northwest of Blissful Retreat, find the hamlet full of dogs and drink the water marked \"do not drink\"."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-the-life-goes-to-dogs-achievement-in-where-winds-meet/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-where-winds-meet-and-how-to-unlock-them/"}
+      ]
+    },
+    {
+      "achievement": "1205006",
+      "tip": {"fr": "Ici, perdre est la bonne réponse. Ne cherche pas à gagner le premier duel.", "en": "Here, losing is the right answer. Don't try to win the first duel."},
+      "spoiler": {"fr": "Quand Elder Gongsun te propose l'entraînement au début du jeu, laisse-toi battre.", "en": "When Elder Gongsun offers to spar early in the game, let yourself be beaten."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-the-old-timer-got-it-achievement-in-where-winds-meet/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/where-winds-meet-elder-gongsun-duel-explained-why-hes-brutal-and-why-losing-matters/"}
       ]
     }
   ]

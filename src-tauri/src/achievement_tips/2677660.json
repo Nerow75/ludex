@@ -1,0 +1,129 @@
+{
+  "appid": 2677660,
+  "game": "Indiana Jones and the Great Circle",
+  "checked": "2026-12-28",
+  "hidden": {
+    "NEW_ACHIEVEMENT_1_0": {"fr": "L'Idole dorée", "en": "The Golden Idol"},
+    "NEW_ACHIEVEMENT_1_1": {"fr": "Le cambriolage", "en": "The Break-In"},
+    "NEW_ACHIEVEMENT_1_2": {"fr": "Le chat momifié volé", "en": "The Stolen Cat Mummy"},
+    "NEW_ACHIEVEMENT_1_3": {"fr": "L'Idole de Râ", "en": "The Idol of Ra"},
+    "NEW_ACHIEVEMENT_1_4": {"fr": "Ascension compliquée", "en": "A Harsh Climb"},
+    "NEW_ACHIEVEMENT_1_5": {"fr": "Dans le feu de l'action", "en": "Into the Fire"},
+    "NEW_ACHIEVEMENT_1_6": {"fr": "La Perle sacrée", "en": "The Blessed Pearl"},
+    "NEW_ACHIEVEMENT_1_7": {"fr": "Expiations", "en": "Atonements"},
+    "NEW_ACHIEVEMENT_1_14": {"fr": "Voie de Junia", "en": "Path of Junia"},
+    "NEW_ACHIEVEMENT_1_15": {"fr": "Tous les chemins mènent à Rome", "en": "When in Rome"},
+    "NEW_ACHIEVEMENT_1_16": {"fr": "Leur place est au musée !", "en": "It Belongs in a Museum!"},
+    "NEW_ACHIEVEMENT_1_17": {"fr": "Les secrets des sables", "en": "Secrets in the Sand"},
+    "NEW_ACHIEVEMENT_1_18": {"fr": "La tête dans les rouages", "en": "Gear Head"},
+    "NEW_ACHIEVEMENT_1_19": {"fr": "Sous la surface", "en": "Beneath the Surface"},
+    "NEW_ACHIEVEMENT_1_21": {"fr": "Une ombre hors du temps", "en": "Shadows out of Time"},
+    "NEW_ACHIEVEMENT_1_31": {"fr": "Le prêtre fou", "en": "The Mad Priest"},
+    "NEW_ACHIEVEMENT_2_0": {"fr": "Découverte de Savage", "en": "A Savage Discovery"},
+    "NEW_ACHIEVEMENT_2_1": {"fr": "Nonne en difficulté", "en": "A Nun in Trouble"},
+    "NEW_ACHIEVEMENT_2_2": {"fr": "Secret de la Reine mère", "en": "Secret of the Queen Mother"},
+    "NEW_ACHIEVEMENT_2_3": {"fr": "Sanctuaire des gardiens", "en": "Sanctuary of the Guardians"},
+    "NEW_ACHIEVEMENT_2_4": {"fr": "Savage est dans de beaux draps", "en": "Savage Predicament"},
+    "NEW_ACHIEVEMENT_2_5": {"fr": "Le garçon disparu", "en": "The Kid Who Vanished"},
+    "NEW_ACHIEVEMENT_2_6": {"fr": "Exploration terrifiante", "en": "A Study in Fear"},
+    "NEW_ACHIEVEMENT_2_7": {"fr": "Perdu dans le passé", "en": "Lost in the Past"},
+    "NEW_ACHIEVEMENT_2_13": {"fr": "Secrets sous clé", "en": "Locked Doors Hide Secrets"},
+    "NEW_ACHIEVEMENT_2_14": {"fr": "Hors du Vatican", "en": "Out of the Vatican"},
+    "NEW_ACHIEVEMENT_2_15": {"fr": "L'Ordre des Géants", "en": "The Order of Giants"},
+    "NEW_ACHIEVEMENT_2_21": {"fr": "Battre le pavé", "en": "Depths of the City"}
+  },
+  "tips": [
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_8",
+      "tip": {"fr": "Fouille les bureaux et les tentes des camps ennemis : les fréquences sont posées sur des tables ou dans un casier.", "en": "Search the desks and tents of enemy camps: the frequencies lie on tables or inside a locker."},
+      "spoiler": {"fr": "À Gizeh : la station météo, le garage nazi, le site de fouilles de Khéphren et le campement nazi, plus tard dans l'histoire.", "en": "In Gizeh: the Meteorological Station, the Nazi Vehicle Garage, the Khafre Excavation Site, and the Nazi Compound later in the story."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/524393/article/indiana-jones-and-the-great-circle-all-gizeh-radio-frequency-locations/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/emplacement-frequences-radios-gizeh-transmissions-wehrmacht-indiana-jones-et-le-cercle-ancien-692332/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_9",
+      "tip": {"fr": "Certains sont dans des cachettes : méfie-toi d'un tableau à l'envers ou d'un mur qui semble fragile.", "en": "Some are in hiding places: look out for a painting hung upside down or a wall that seems weak."},
+      "spoiler": {"fr": "Au Vatican il y en a cinq. Le premier est dans la chapelle Sixtine, derrière le tableau à remettre à l'endroit.", "en": "There are five in the Vatican. One is in the Sistine Chapel, behind the painting you must turn the right way up."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/521947/article/indiana-jones-and-the-great-circle-all-lost-artifacts-of-europe-locations/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/emplacements-artefacts-europe-perdus-indiana-jones-et-le-cercle-ancien-688720/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_10",
+      "tip": {"fr": "Fais-le tout de suite : dès que tu lui as acheté l'appareil photo, prends-le en photo.", "en": "Do it right away: as soon as you have bought the camera from him, take his picture."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/indiana-jones-und-der-grosse-kreis-trophaeen-leitfaden/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/emplacements-photos-vatican-indiana-jones-et-le-cercle-ancien-688760/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_12",
+      "tip": {"fr": "Trouver un livre ne suffit pas, il faut payer la capacité en points d'aventure. Commence par les livres d'exploration : ils sont gratuits et montrent les objets sur la carte.", "en": "Finding a book is not enough, you must pay for the ability with Adventure Points. Start with Exploration books: they are free and show collectibles on the map."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/420175.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/523142/article/indiana-jones-and-the-great-circle-all-gizeh-adventure-book-locations/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_11",
+      "tip": {"fr": "Prends un livre d'exploration : il s'apprend sans dépenser de points d'aventure.", "en": "Pick an Exploration book: you learn it without spending Adventure Points."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/420175.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/523142/article/indiana-jones-and-the-great-circle-all-gizeh-adventure-book-locations/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_13",
+      "tip": {"fr": "Trouver un livre ne suffit pas, il faut payer la capacité en points d'aventure. Commence par les livres d'exploration : ils sont gratuits et montrent les objets sur la carte.", "en": "Finding a book is not enough, you must pay for the ability with Adventure Points. Start with Exploration books: they are free and show collectibles on the map."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/420175.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/523142/article/indiana-jones-and-the-great-circle-all-gizeh-adventure-book-locations/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_16",
+      "tip": {"fr": "Il y en a dix, toutes à Gizeh. L'histoire n'en demande qu'une partie : continue après.", "en": "There are ten, all in Gizeh. The story only needs some of them: keep going afterwards."},
+      "spoiler": {"fr": "Certaines sont la récompense de quêtes annexes. Il y en a une au fond d'une tombe, au nord de la zone de détente nazie.", "en": "Some are rewards from side quests. One lies at the bottom of a tomb north of the Nazi Recreational Camp."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/523425/article/indiana-jones-and-the-great-circle-all-stele-locations/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/emplacement-steles-gizeh-leur-place-est-dans-un-musee-indiana-jones-et-le-cercle-ancien-692502/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_20",
+      "tip": {"fr": "Chaque grande zone a son ring caché, et on n'y entre qu'avec l'uniforme de l'ennemi qui la contrôle.", "en": "Every large area has a hidden ring, and you only get in wearing the uniform of the enemy in charge."},
+      "spoiler": {"fr": "À Gizeh, il est sous une maison du village : il faut l'uniforme de la Wehrmacht.", "en": "In Gizeh it is under a house in the village: you need the Wehrmacht Disguise."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/523817/article/indiana-jones-and-the-great-circle-how-to-enter-the-gizeh-boxing-ring/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/emplacement-ring-boxe-clandestin-nazis-gizeh-indiana-jones-et-le-cercle-ancien-691638/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_21",
+      "tip": {"fr": "Rien n'est perdu si tu en oublies : tu peux revenir dans une zone à tout moment.", "en": "Nothing is lost if you leave some behind: you can return to an area at any time."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/523134/article/indiana-jones-and-the-great-circle-all-gizeh-ancient-relic-locations/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/indiana-jones-und-der-grosse-kreis-trophaeen-leitfaden/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_28",
+      "tip": {"fr": "Le fouet fait tomber l'arme de sa main. Ramasse-la avant lui et frappe.", "en": "The whip knocks the weapon out of the enemy's hand. Pick it up first and strike."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/indiana-jones-und-der-grosse-kreis-trophaeen-leitfaden/"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/420175.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_12",
+      "tip": {"fr": "Une icône d'appareil photo s'affiche dès qu'un sujet mérite un cliché : guette-la partout.", "en": "A camera icon appears whenever something is worth a picture: watch for it everywhere."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/indiana-jones-und-der-grosse-kreis-trophaeen-leitfaden/"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/420175.html"}
+      ]
+    }
+  ]
+}

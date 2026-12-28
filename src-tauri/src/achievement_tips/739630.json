@@ -1,0 +1,215 @@
+{
+  "appid": 739630,
+  "game": "Phasmophobia",
+  "checked": "2026-12-28",
+  "hidden": {
+    "ACH_WITNESS_POLTERGEIST_ABILITY": {"fr": "They're here", "en": "They're here"},
+    "ACH_COMPLETE_YOUR_FIRST_CONTRACT": {"fr": "Work Experience", "en": "Work Experience"},
+    "ACH_GET_KILLED_BY_A_BANSHEE_IN_MULTIPLAYER": {"fr": "The Bait", "en": "The Bait"},
+    "ACH_DOOM_SLAYED": {"fr": "Doom Slayed", "en": "Doom Slayed"},
+    "ACH_COMPLETE_A_PERFECT_GAME": {"fr": "Flawless Execution", "en": "Flawless Execution"},
+    "ACH_ESCAPE_A_REVENANT": {"fr": "Escape Artist", "en": "Escape Artist"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_REACH_PRESTIGE_THREE",
+      "tip": {"fr": "Il faut atteindre le niveau 100, puis repartir de zéro. Tu perds ton argent et ton matériel : dépense avant de valider.", "en": "You must reach level 100, then start over. You lose your money and equipment, so spend it before you confirm."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/phasmophobia-prestige-and-leveling-explained/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH_IDENTIFY_BANSHEE",
+      "tip": {"fr": "Il vise un seul joueur et ne regarde que sa santé mentale. S'il chasse alors que la moyenne de l'équipe est encore haute, pense à lui. Son cri, au micro parabolique, le trahit aussi.", "en": "It targets one player and only looks at that player's sanity. If it hunts while the team average is still high, think of it. Its scream on the parabolic microphone gives it away too."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/ghost-types-and-behaviors"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/banshee-phasmophobia-ghost-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_IDENTIFY_DEOGEN",
+      "tip": {"fr": "De loin il fonce, tout près il se traîne. Te cacher ne sert à rien : tourne autour d'un meuble en le gardant près de toi.", "en": "It rushes from afar and crawls up close. Hiding is useless: loop around furniture while keeping it near you."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/ghost-types-and-behaviors"},
+        {"name": "AllThings.How", "url": "https://allthings.how/phasmophobia-how-to-identify-a-deogen/"}
+      ]
+    },
+    {
+      "achievement": "ACH_IDENTIFY_GORYO",
+      "tip": {"fr": "Sa silhouette dans le projecteur D.O.T.S. ne se voit qu'à travers une caméra, quand personne n'est dans la pièce. Pose la caméra et regarde depuis le camion.", "en": "Its silhouette in the D.O.T.S. projector only shows through a camera, with nobody in the room. Set up the camera and watch from the truck."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/ghost-types-and-behaviors"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/phasmophobia-ghost-types/"}
+      ]
+    },
+    {
+      "achievement": "ACH_IDENTIFY_HANTU",
+      "tip": {"fr": "Il est rapide dans le froid et lent dans les pièces chaudes. Compteur coupé, tu peux voir son souffle glacé pendant la chasse.", "en": "It is fast in the cold and slow in warm rooms. With the breaker off, you can see its freezing breath during a hunt."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/ghost-types-and-behaviors"},
+        {"name": "AllThings.How", "url": "https://allthings.how/phasmophobia-how-to-identify-a-hantu/"}
+      ]
+    },
+    {
+      "achievement": "ACH_IDENTIFY_JINN",
+      "tip": {"fr": "Il n'est très rapide que si le courant est allumé. Coupe le compteur avant une chasse pour lui échapper.", "en": "It is only very fast while the power is on. Turn the breaker off before a hunt to get away from it."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/ghost-types-and-behaviors"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/phasmophobia-ghost-types/"}
+      ]
+    },
+    {
+      "achievement": "ACH_IDENTIFY_MARE",
+      "tip": {"fr": "L'obscurité le rend plus agressif. Garde les pièces allumées pour gagner du temps.", "en": "Darkness makes it more aggressive. Keep the rooms lit to buy time."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/ghost-types-and-behaviors"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/phasmophobia-ghost-types/"}
+      ]
+    },
+    {
+      "achievement": "ACH_IDENTIFY_MYLING",
+      "tip": {"fr": "Ses pas ne s'entendent que de tout près. Pendant une chasse, si ta lampe clignote avant que tu l'entendes, c'est lui.", "en": "Its footsteps are only heard up close. During a hunt, if your flashlight flickers before you hear it, that is the one."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/ghost-types-and-behaviors"},
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-identify-a-myling-in-phasmophobia-evidence-and-hunt-test/"}
+      ]
+    },
+    {
+      "achievement": "ACH_IDENTIFY_ONI",
+      "tip": {"fr": "Pendant une chasse, il reste visible bien plus longtemps que les autres. Et il n'apparaît jamais sous forme de brume.", "en": "During a hunt it stays visible much longer than the others. And it never appears as a mist."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/ghost-types-and-behaviors"},
+        {"name": "AllThings.How", "url": "https://allthings.how/phasmophobia-how-to-identify-an-oni/"}
+      ]
+    },
+    {
+      "achievement": "ACH_IDENTIFY_ONRYO",
+      "tip": {"fr": "Allume une bougie dans sa pièce : il souffle la flamme bien plus vite que les autres. Une flamme proche l'empêche aussi de chasser, mais ne le laisse pas en souffler trois.", "en": "Light a candle in its room: it blows the flame out much faster than others. A nearby flame also stops it from hunting, but do not let it blow out three."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phasmophobia-how-to-identify-the-onryo/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/ghost-types-and-behaviors"}
+      ]
+    },
+    {
+      "achievement": "ACH_IDENTIFY_PHANTOM",
+      "tip": {"fr": "Prends-le en photo : il disparaît aussitôt.", "en": "Take a photo of it: it vanishes at once."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phasmophobia-how-to-identify-a-phantom/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/ghost-types-and-behaviors"}
+      ]
+    },
+    {
+      "achievement": "ACH_IDENTIFY_POLTERGEIST",
+      "tip": {"fr": "Fais un tas d'objets dans sa pièce : c'est le seul à pouvoir en jeter plusieurs d'un coup.", "en": "Make a pile of items in its room: it is the only one that can throw several at once."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/ghost-types-and-behaviors"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/phasmophobia-ghost-types/"}
+      ]
+    },
+    {
+      "achievement": "ACH_IDENTIFY_RAIJU",
+      "tip": {"fr": "Il accélère près des appareils allumés. Éteins ou lâche ton matériel avant qu'il ne te poursuive.", "en": "It speeds up near active electronics. Turn off or drop your gear before it chases you."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/ghost-types-and-behaviors"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/phasmophobia-ghost-types/"}
+      ]
+    },
+    {
+      "achievement": "ACH_IDENTIFY_REVENANT",
+      "tip": {"fr": "Il se traîne tant qu'il ne t'a pas repéré, puis fonce. Cache-toi avant qu'il te voie, au lieu de courir.", "en": "It crawls until it notices you, then sprints. Hide before it sees you instead of running."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/ghost-types-and-behaviors"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/phasmophobia-ghost-types/"}
+      ]
+    },
+    {
+      "achievement": "ACH_IDENTIFY_SHADE",
+      "tip": {"fr": "Il ne fait presque rien tant que tu es dans sa pièce. Pose ton matériel, sors, et reviens lire les preuves.", "en": "It does almost nothing while you are in its room. Place your gear, leave, then come back to read the evidence."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/ghost-types-and-behaviors"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/identify-shade-clues-phasmophobia/"}
+      ]
+    },
+    {
+      "achievement": "ACH_IDENTIFY_THAYE",
+      "tip": {"fr": "Très agressif au début, il vieillit et se calme avec le temps. Demande son âge à la planche Ouija deux fois : si le nombre monte, c'est lui.", "en": "Very aggressive at first, it ages and calms down over time. Ask the Ouija board its age twice: if the number goes up, that is the one."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phasmophobia-how-to-identify-a-thaye/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/ghost-types-and-behaviors"}
+      ]
+    },
+    {
+      "achievement": "ACH_IDENTIFY_THE_MIMIC",
+      "tip": {"fr": "Il copie le comportement des autres, mais laisse toujours des orbes en plus de ses trois preuves. Quatre preuves : c'est lui.", "en": "It copies how others behave, but always leaves orbs on top of its three pieces of evidence. Four pieces of evidence: that is the one."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/ghost-types-and-behaviors"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/phasmophobia-ghost-types/"}
+      ]
+    },
+    {
+      "achievement": "ACH_IDENTIFY_THE_TWINS",
+      "tip": {"fr": "Guette une activité presque en même temps à deux endroits éloignés.", "en": "Look for activity in two distant places at almost the same time."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/identify-the-twins-phasmophobia/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/ghost-types-and-behaviors"}
+      ]
+    },
+    {
+      "achievement": "ACH_IDENTIFY_WRAITH",
+      "tip": {"fr": "Verse du sel sur son passage. Si le sel est dérangé, ce n'est pas lui : il n'y laisse jamais de traces.", "en": "Pour salt in its path. If the salt is disturbed, it is not this one: it never leaves footprints in it."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/ghost-types-and-behaviors"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/phasmophobia-ghost-types/"}
+      ]
+    },
+    {
+      "achievement": "ACH_IDENTIFY_YOKAI",
+      "tip": {"fr": "Parler près de lui l'attire, alors tais-toi. Pendant une chasse il entend très mal : il ne perçoit que ce qui est tout près.", "en": "Talking near it draws it out, so stay quiet. During a hunt it hears very poorly: it only picks up what is right next to it."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/ghost-types-and-behaviors"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/phasmophobia-ghost-types/"}
+      ]
+    },
+    {
+      "achievement": "ACH_IDENTIFY_YUREI",
+      "tip": {"fr": "Laisse des portes ouvertes autour de sa pièce. S'il en claque une d'un coup et que ta santé mentale chute, c'est lui.", "en": "Leave doors open around its room. If it slams one shut and your sanity drops at once, that is the one."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phasmophobia-how-to-identify-a-yurei-using-doors-and-sanity/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/ghost-types-and-behaviors"}
+      ]
+    },
+    {
+      "achievement": "ACH_REACH_PRESTIGE_ONE",
+      "tip": {"fr": "Il faut atteindre le niveau 100, puis repartir de zéro. Tu perds ton argent et ton matériel : dépense avant de valider.", "en": "You must reach level 100, then start over. You lose your money and equipment, so spend it before you confirm."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/phasmophobia-prestige-and-leveling-explained/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH_REACH_PRESTIGE_TWO",
+      "tip": {"fr": "Il faut atteindre le niveau 100, puis repartir de zéro. Tu perds ton argent et ton matériel : dépense avant de valider.", "en": "You must reach level 100, then start over. You lose your money and equipment, so spend it before you confirm."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/phasmophobia-prestige-and-leveling-explained/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH_WITNESS_POLTERGEIST_ABILITY",
+      "tip": {"fr": "Fais un tas d'objets dans la pièce du fantôme, puis attends : il doit en lancer plusieurs d'un coup.", "en": "Make a pile of items in the ghost's room, then wait: it has to throw several at once."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/achievements"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/phasmophobia-ghost-types/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ESCAPE_A_REVENANT",
+      "tip": {"fr": "Ne cherche pas à le semer en courant. Cache-toi avant qu'il te repère : sans cible, il avance très lentement.", "en": "Do not try to outrun it. Hide before it notices you: without a target, it moves very slowly."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/ghost-types-and-behaviors"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/phasmophobia-ghost-types/"}
+      ]
+    }
+  ]
+}

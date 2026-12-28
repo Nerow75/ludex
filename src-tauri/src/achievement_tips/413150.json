@@ -1,12 +1,104 @@
 {
   "appid": 413150,
   "game": "Stardew Valley",
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "hidden": {
     "4": {"fr": "Légende (10M)", "en": "Legend"},
     "Achievement_FectorsChallenge": {"fr": "Le défi de Fector", "en": "Fector's Challenge"}
   },
   "tips": [
+    {
+      "achievement": "3",
+      "tip": {"fr": "C'est l'argent gagné en tout qui compte, pas celui que tu as sur toi : tu peux dépenser sans crainte.", "en": "What counts is the money earned in total, not what you hold: spend without worry."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/stardew-valley/achievements"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/stardew-valley-how-to-get-all-achievements"}
+      ]
+    },
+    {
+      "achievement": "4",
+      "tip": {"fr": "C'est l'argent gagné en tout qui compte, pas celui que tu as sur toi : tu peux dépenser sans crainte.", "en": "What counts is the money earned in total, not what you hold: spend without worry."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/stardew-valley/achievements"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/stardew-valley-how-to-get-all-achievements"}
+      ]
+    },
+    {
+      "achievement": "9",
+      "tip": {"fr": "Offre des cadeaux à tout le monde chaque fois que tu passes en ville. Garde un coffre plein d'objets que tout le monde aime.", "en": "Hand out gifts to everyone each time you go through town. Keep a chest full of things everybody likes."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/stardew-valley/achievements"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/03/stardew-valley-walkthrough-guide_68.html"}
+      ]
+    },
+    {
+      "achievement": "15",
+      "tip": {"fr": "Il te faut une cuisine, donc un premier agrandissement de la maison. Les recettes viennent de la télévision et des habitants devenus tes amis.", "en": "You need a kitchen, so a first house upgrade. Recipes come from television and from villagers you befriend."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/stardew-valley/achievements"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/03/stardew-valley-walkthrough-guide_68.html"}
+      ]
+    },
+    {
+      "achievement": "17",
+      "tip": {"fr": "Regarde l'émission de cuisine à la télévision et deviens ami avec les habitants : ce sont eux qui t'envoient les recettes manquantes.", "en": "Watch the cooking show on television and befriend the villagers: they send you the missing recipes."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/stardew-valley/achievements"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/03/stardew-valley-walkthrough-guide_68.html"}
+      ]
+    },
+    {
+      "achievement": "19",
+      "tip": {"fr": "Il faut deux agrandissements en tout. Le premier donne déjà un autre succès.", "en": "It takes two upgrades in all. The first one already gives another achievement."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/stardew-valley/achievements"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/03/stardew-valley-walkthrough-guide_68.html"}
+      ]
+    },
+    {
+      "achievement": "34",
+      "tip": {"fr": "Suis ta progression dans l'onglet Collections du menu : il montre ce que tu n'as pas encore vendu par le bac.", "en": "Follow your progress in the Collections tab of the menu: it shows what you haven't shipped yet."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/stardew-valley/achievements"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/stardew-valley-how-to-get-all-achievements"}
+      ]
+    },
+    {
+      "achievement": "Achievement_PrairieKing",
+      "tip": {"fr": "C'est la borne d'arcade du saloon.", "en": "It is the arcade machine in the saloon."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/03/stardew-valley-walkthrough-guide_68.html"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/stardew-valley-how-to-get-all-achievements"}
+      ]
+    },
+    {
+      "achievement": "Achievement_TheBottom",
+      "tip": {"fr": "Il faut atteindre l'étage 120.", "en": "You need to reach floor 120."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/stardew-valley/achievements"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/03/stardew-valley-walkthrough-guide_68.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement_LocalLegend",
+      "missable": true,
+      "tip": {"fr": "N'achète pas la carte de membre Joja : dans une même partie, il faut choisir entre ce succès et celui de Joja.", "en": "Don't buy the Joja membership: in a single save, you must choose between this achievement and the Joja one."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/stardew-valley/achievements"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/03/stardew-valley-walkthrough-guide_68.html"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/stardew-valley-how-to-get-all-achievements"}
+      ]
+    },
+    {
+      "achievement": "Achievement_Joja",
+      "missable": true,
+      "tip": {"fr": "Impossible dans une partie où le centre communautaire est déjà réparé : commence une autre sauvegarde.", "en": "Impossible in a save where the Community Center is already restored: start another one."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/stardew-valley/achievements"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/03/stardew-valley-walkthrough-guide_68.html"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/stardew-valley-how-to-get-all-achievements"}
+      ]
+    },
     {
       "achievement": "Achievement_Stardrop",
       "tip": {"fr": "L'un d'eux demande une plante d'automne très longue à pousser. Achète sa graine rare à la marchande ambulante avant l'automne.", "en": "One of them needs a fall crop that takes very long to grow. Buy its rare seed from the traveling cart before fall."},
@@ -18,10 +110,26 @@
     },
     {
       "achievement": "Achievement_KeeperOfTheMysticRings",
-      "tip": {"fr": "Pour aller plus vite, prends les deux métiers de combat qui augmentent tes dégâts : le premier au niveau 5, le second au niveau 10.", "en": "To go faster, take the two combat professions that raise your damage: the first at level 5, the second at level 10."},
+      "tip": {"fr": "La liste des monstres à battre est affichée à la guilde des aventuriers. Commence tôt : il y en a des centaines.", "en": "The list of monsters to beat is posted at the Adventurer's Guild. Start early: there are hundreds of them."},
       "sources": [
-        {"name": "Player Assist", "url": "https://playerassist.com/stardew-valley-complete-monster-eradication-goals/"},
-        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/6333-stardew-valley.html"}
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/stardew-valley/achievements"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/03/stardew-valley-walkthrough-guide_68.html"}
+      ]
+    },
+    {
+      "achievement": "39",
+      "tip": {"fr": "Les voisins de la forêt sont les ratons laveurs : réponds à toutes leurs demandes.", "en": "The forest neighbors are the raccoons: fulfill all their requests."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/stardew-valley/achievements"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/stardew-valley-how-to-get-all-achievements"}
+      ]
+    },
+    {
+      "achievement": "44",
+      "tip": {"fr": "Avoir 100 % ne suffit pas : il faut ensuite marcher jusqu'au sommet.", "en": "Having 100% isn't enough: you then have to walk up to the summit."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/stardew-valley/achievements"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/stardew-valley-how-to-get-all-achievements"}
       ]
     }
   ]

@@ -1,0 +1,369 @@
+{
+  "appid": 3159330,
+  "game": "Assassin's Creed Shadows",
+  "checked": "2026-12-28",
+  "hidden": {
+    "ACShadows_Ach_1": {"fr": "Prologue", "en": "Prologue"},
+    "ACShadows_Ach_2": {"fr": "L'avènement d'une nouvelle ligue", "en": "A New League Rises"},
+    "ACShadows_Ach_3": {"fr": "Serment honoré", "en": "An Oath Fulfilled"},
+    "ACShadows_Ach_4": {"fr": "La chute du Shinbakufu", "en": "Fall of the Shinbakufu"},
+    "ACShadows_Ach_5": {"fr": "Épilogue", "en": "Epilogue"},
+    "ACShadows_Ach_6": {"fr": "Floraison mortelle", "en": "Death Blossom"},
+    "ACShadows_Ach_7": {"fr": "Le voleur", "en": "The Thief"},
+    "ACShadows_Ach_8": {"fr": "La maîtresse des toxines", "en": "The Toxin Master"},
+    "ACShadows_Ach_9": {"fr": "L'aspirant assassin", "en": "The Eager Assassin"},
+    "ACShadows_Ach_10": {"fr": "Rōnin insolite", "en": "The Ronin"},
+    "ACShadows_Ach_11": {"fr": "La moniale guerrière", "en": "The Warrior Monk"},
+    "ACShadows_Ach_12": {"fr": "La tireuse d'élite", "en": "The Sharpshooter"},
+    "ACShadows_Ach_13": {"fr": "La ligue s'étoffe", "en": "Build Your League"},
+    "ACShadows_Ach_14": {"fr": "Premier de la classe", "en": "Front of the Pack"},
+    "ACShadows_Ach_18": {"fr": "Sapé comme jamais", "en": "Better than a Bucket"},
+    "ACShadows_Ach_19": {"fr": "Aucune limite à mon pouvoir", "en": "Limitless"},
+    "ACShadows_Ach_20": {"fr": "Arsenal de pointe", "en": "In Case of Trouble"},
+    "ACShadows_Ach_21": {"fr": "En-cas de luxe", "en": "Suture Self"},
+    "ACShadows_Ach_27": {"fr": "Sot de la foi", "en": "Leap of Fail"},
+    "ACShadows_Ach_39": {"fr": "Memento mori", "en": "Mortal Reminder"},
+    "ACShadows_Ach_45": {"fr": "Collection complète", "en": "Collector"},
+    "ACShadows_Ach_54": {"fr": "Vous ne pouviez pas vous en empêcher", "en": "Made You Look!"},
+    "ACShadows_Ach_55": {"fr": "Coup critique !", "en": "Critical Hit!"},
+    "ACShadows_Ach_59": {"fr": "Fuite", "en": "Ran"},
+    "ACShadows_Ach_60": {"fr": "Chasseurs chassés", "en": "Hunters Hunted"},
+    "ACShadows_Ach_61": {"fr": "Unité", "en": "Unity"},
+    "ACShadows_Ach_66": {"fr": "Retour de flamme", "en": "Backfire"},
+    "ACShadows_Ach_68": {"fr": "Faire des vagues", "en": "Boat Rocked"}
+  },
+  "tips": [
+    {
+      "achievement": "ACShadows_Ach_5",
+      "tip": {"fr": "Finir l'histoire principale ne suffit pas : termine aussi les objectifs personnels des deux héros.", "en": "Finishing the main story is not enough: also complete both heroes' personal objectives."},
+      "spoiler": {"fr": "Il faut aussi faire les quêtes de Junjiro.", "en": "You also need to do Junjiro's quests."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_8",
+      "tip": {"fr": "Cherche une quête secondaire dans une province du nord, prévue pour un niveau élevé.", "en": "Look for a side quest in a northern province, meant for a high level."},
+      "spoiler": {"fr": "La quête « Sweet Lies » est à Wakasa. Aide-la, puis choisis de lui faire confiance pendant « Sweet Revenge » pour la recruter.", "en": "The quest Sweet Lies is in Wakasa. Help her, then choose to trust her in Sweet Revenge to recruit her."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/assassins-creed-shadows-guide-all-allies-and-how-to-recruit-them"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_9",
+      "tip": {"fr": "Une quête secondaire de Naoe y mène, tard dans le jeu.", "en": "One of Naoe's side quests leads there, late in the game."},
+      "spoiler": {"fr": "Lance « A Blade in the Dark » à Harima, dans la zone du temple à l'ouest, après avoir bien avancé dans la chasse de Naoe.", "en": "Start A Blade in the Dark in Harima, in the temple area to the west, once you are well into Naoe's hunt."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/assassins-creed-shadows-guide-all-allies-and-how-to-recruit-them"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_10",
+      "tip": {"fr": "La quête se joue avec Yasuke, dans la province d'Iga.", "en": "Play the quest as Yasuke, in Iga province."},
+      "spoiler": {"fr": "C'est « Ambush Interrupted », dans le secteur de Hijiyama. Pour recruter Ibuki, prends son parti dans les dialogues de la suite.", "en": "It is Ambush Interrupted, in the Hijiyama area. To recruit Ibuki, side with them in the dialogue that follows."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/assassins-creed-shadows-guide-all-allies-and-how-to-recruit-them"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_13",
+      "tip": {"fr": "Le plus rapide est une alliée rencontrée dans l'histoire principale : il faut faire preuve de clémence dans ses quêtes.", "en": "The quickest is an ally you meet in the main story: show mercy in her quests."},
+      "spoiler": {"fr": "Après « Heads Will Roll », fais la quête « The Stray Dogs » et choisis chaque fois le pardon : Yaya te rejoint.", "en": "After Heads Will Roll, do The Stray Dogs quest and choose forgiveness every time: Yaya joins you."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/assassins-creed-shadows-guide-all-allies-and-how-to-recruit-them"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_14",
+      "tip": {"fr": "Construis le dojo au repaire et monte-le au niveau 3. Il reste ensuite à payer deux fois l'entraînement du même allié.", "en": "Build the Dojo in the Hideout and raise it to level 3. Then pay for the same ally's training twice."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/assassins-creed-shadows-guide-all-allies-and-how-to-recruit-them"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_15",
+      "tip": {"fr": "Il faut le rang de connaissance 6 pour ouvrir toutes les compétences de Naoe. Certaines demandent aussi de finir ses quêtes personnelles.", "en": "You need rank 6 in Knowledge to open all of Naoe's skills. Some also require finishing her personal quests."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_16",
+      "tip": {"fr": "Il faut le rang de connaissance 6 pour ouvrir toutes les compétences de Yasuke. Certaines demandent aussi de finir ses quêtes personnelles.", "en": "You need rank 6 in Knowledge to open all of Yasuke's skills. Some also require finishing his personal quests."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_17",
+      "tip": {"fr": "Construis la forge au repaire et monte-la au niveau 2. Grave ensuite une arme épique ou légendaire.", "en": "Build the Forge in the Hideout and raise it to level 2. Then engrave an epic or legendary weapon."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_18",
+      "tip": {"fr": "Un seul personnage suffit : deux armes, une coiffe, une armure et une babiole, toutes légendaires. Ne vends rien de légendaire.", "en": "One character is enough: two weapons, a headpiece, an armor and a trinket, all legendary. Do not sell anything legendary."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_20",
+      "tip": {"fr": "C'est dans les arbres de compétences : complète Outils avec Naoe, puis Teppo et Arc avec Yasuke. Le rang de connaissance 6 est nécessaire.", "en": "It is in the skill trees: complete Tools with Naoe, then Teppo and Bow with Yasuke. rank 6 in Knowledge is needed."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_21",
+      "tip": {"fr": "Il faut deux bâtiments au repaire, le Zashiki et le Salon de thé, puis goûter les 16 spécialités des vendeurs de nourriture.", "en": "You need two Hideout buildings, the Zashiki and the Tea Room, then taste all 16 specialities from the food vendors."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423168.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_22",
+      "tip": {"fr": "Débloque la roulade d'Iga dans l'arbre Shinobi de Naoe. Saute ensuite de haut et appuie sur B ou Rond juste avant de toucher le sol.", "en": "Unlock the Iga roll in Naoe's Shinobi tree. Then jump from a height and press B or Circle right before you land."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_23",
+      "tip": {"fr": "Débloque la respiration au roseau dans l'arbre Shinobi de Naoe. Lance un combat près d'une mare, allonge-toi dans l'eau et attends la fin des recherches.", "en": "Unlock the breathing reed skill in Naoe's Shinobi tree. Start a fight near a pond, lie down in the water and wait until they stop searching."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_24",
+      "tip": {"fr": "Débloque d'abord les clochettes dans l'arbre Outils de Naoe. Reste caché et vise toujours le même garde isolé.", "en": "First unlock the bells in Naoe's Tools tree. Stay hidden and keep targeting the same lone guard."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_25",
+      "tip": {"fr": "Balance-toi, saute vers le second point, puis relance le grappin en l'air pour t'y accrocher..", "en": "Swing, jump toward the second point, then use the grappling hook again in mid-air."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_26",
+      "tip": {"fr": "Avec Naoe, trouve un point d'accroche au-dessus de l'eau. Balance-toi, puis lâche pour partir en saut de la foi.", "en": "With Naoe, find a hook point above water. Swing, then let go to start a leap of faith."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_27",
+      "tip": {"fr": "N'importe quel point d'observation avec de l'eau ou du foin en bas convient, tant que tu joues Yasuke.", "en": "Any viewpoint with water or hay below works, as long as you play Yasuke."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_29",
+      "tip": {"fr": "Il faut un katana équipé et la compétence liée aux portes de papier, dans l'arbre Assassin de Naoe.", "en": "You need an equipped katana and the paper door skill in Naoe's Assassin tree."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_30",
+      "tip": {"fr": "Prends Naoe et vise les gardes isolés, un par un, à la vision d'aigle. Ne te presse pas : une seule alerte remet le compte à zéro.", "en": "Take Naoe and pick off lone guards one by one with Eagle Vision. Do not rush: a single alert resets the count."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_31",
+      "tip": {"fr": "Laisse l'alarme sonner dans un château : des gardiens arrivent. Cache-toi avec Naoe et frappe quand ils te cherchent, avec une lame bien améliorée.", "en": "Let the alarm ring in a castle: guardians show up. Hide with Naoe and strike while they search, with a well-upgraded blade."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_33",
+      "tip": {"fr": "Avec Yasuke, reste loin d'un archer et pare au dernier moment. La distance te laisse le temps de voir la flèche partir.", "en": "With Yasuke, stay far from an archer and parry at the last moment. The distance gives you time to see the arrow leave."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_34",
+      "tip": {"fr": "Débloque d'abord cette posture dans l'arbre Samouraï de Yasuke. Active-la, puis achève le dernier ennemi du groupe.", "en": "First unlock this stance in Yasuke's Samurai tree. Turn it on, then finish the last enemy of the group."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_35",
+      "tip": {"fr": "Utilise le coup de pied de l'arbre Samouraï de Yasuke contre un ennemi placé dos au vide.", "en": "Use the kick from Yasuke's Samurai tree on an enemy standing with their back to a drop."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_36",
+      "tip": {"fr": "Joue Yasuke avec une arme qui empoisonne et une autre qui hébète. Une arme faible évite de tuer la cible avant que les deux effets soient actifs.", "en": "Play Yasuke with one weapon that poisons and one that dazes. A weak weapon keeps the target alive until both effects are on."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_37",
+      "tip": {"fr": "Isole un ennemi, remplis sa jauge de saignement, puis range l'arme dès qu'il tombe : croix vers la droite maintenue à la manette, R sur PC.", "en": "Isolate one enemy, fill the bleed gauge, then sheathe as soon as they fall: hold right on the D-pad, or R on PC."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/sheathe-weapons-ac-shadows-final-hearing-trophy/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_38",
+      "tip": {"fr": "Seul Yasuke a un arc. Vise un garde qui ne t'a pas encore vu.", "en": "Only Yasuke has a bow. Aim at a guard who has not seen you yet."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_39",
+      "tip": {"fr": "Choisis un petit groupe de cibles et finis toutes ses entrées : la dernière manquante bloque le succès.", "en": "Pick a small group of targets and finish every entry: a single missing one blocks the achievement."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_40",
+      "tip": {"fr": "La quête du tournoi apparaît d'elle-même en avançant dans l'histoire. Parle à Gyoji pour enchaîner les combats.", "en": "The tournament quest appears on its own as the story moves on. Talk to Gyoji to go through the fights."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_41",
+      "tip": {"fr": "Cherche l'icône en trou de serrure sur la carte. Va jusqu'au coffre du fond.", "en": "Look for the keyhole icon on the map. Go all the way to the chest at the end."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_42",
+      "tip": {"fr": "Les katas sont réservés à Yasuke. Il suffit de réussir les touches affichées à l'écran.", "en": "Katas are for Yasuke only. Just hit the buttons shown on screen."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_44",
+      "tip": {"fr": "Il y en a cinq, chacun lié à un lieu, une saison et un moment de la journée. S'il n'apparaît pas, éloigne-toi puis reviens.", "en": "There are five, each tied to a place, a season and a time of day. If one does not show up, move away and come back."},
+      "spoiler": {"fr": "Yamashiro : sanctuaire de Sarumaru, la nuit, toute saison. Omi : tanuki, été, le jour. Wakasa : lac Suigetsu, hiver, le jour. Kii : sanctuaire Inari Kamimisu, automne, la nuit. Yamato : cerf, vers Yoshino.", "en": "Yamashiro: Sarumaru Shrine, at night, any season. Omi: tanuki, summer, daytime. Wakasa: Lake Suigetsu, winter, daytime. Kii: Kamimisu Inari Shrine, autumn, at night. Yamato: deer, near Yoshino."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423126.html"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/where-to-find-legendary-animals-ac-shadows/"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_45",
+      "tip": {"fr": "Les blasons de clan (kamon) sont une des collections qui comptent. Les bols à thé et les peintures aussi.", "en": "Clan crests (kamon) are one of the collections that count. Tea bowls and paintings do too."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_47",
+      "tip": {"fr": "Dessine un animal dans la nature en approchant doucement. Au repaire, personnalise ensuite l'intérieur d'un bâtiment et choisis un mur vide.", "en": "Draw an animal in the wild by approaching slowly. In the Hideout, customise the inside of a building and pick an empty wall."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_49",
+      "tip": {"fr": "Caresse un chien ou un chat dans le monde ouvert, puis place-le au repaire depuis le menu de construction.", "en": "Pet a dog or a cat in the open world, then place it in the Hideout from the build menu."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/add-pets-to-hideout-assassins-creed-shadows/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_50",
+      "tip": {"fr": "C'est un point d'observation au sommet d'une montagne, au sud-est de la province de Yamato.", "en": "It is a viewpoint on top of a mountain, in the southeast of Yamato province."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_51",
+      "tip": {"fr": "Entrer dans chaque province suffit, pas besoin de tout explorer. Il y en a neuf.", "en": "Setting foot in each province is enough, no need to explore it all. There are nine."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_52",
+      "tip": {"fr": "Désactive l'exploration guidée, sinon il ne se débloque pas. Ouvre ensuite la carte et envoie un éclaireur dans la zone de ton objectif.", "en": "Turn off Guided Exploration, or it will not unlock. Then open the map and send a scout to your objective's area."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_53",
+      "tip": {"fr": "Débloque un kakurega dans chaque province : c'est là que tu prends les contrats.", "en": "Unlock a kakurega in each province: that is where you pick up contracts."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACShadows_Ach_54",
+      "tip": {"fr": "Va simplement voir derrière la chute d'eau, on peut passer.", "en": "Just go and look behind the falling water, you can walk through."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423045.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-shadows-trophaeen-guide/"}
+      ]
+    }
+  ]
+}

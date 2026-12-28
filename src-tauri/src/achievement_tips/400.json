@@ -1,0 +1,56 @@
+{
+  "appid": 400,
+  "game": "Portal",
+  "checked": "2026-12-28",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "PORTAL_INFINITEFALL",
+      "tip": {"fr": "Une chute sans fin compte comme une seule chute. Mets un portail au sol, un autre juste au-dessus au plafond, saute et attends environ cinq minutes.", "en": "An endless fall counts as one fall. Put one portal on the floor and one right above it on the ceiling, jump in and wait about five minutes."},
+      "sources": [
+        {"name": "Portal Wiki", "url": "https://theportalwiki.com/wiki/Obtaining_Portal_achievements"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/portal/achievements"}
+      ]
+    },
+    {
+      "achievement": "PORTAL_LONGJUMP",
+      "tip": {"fr": "Pas besoin d'un saut géant : la distance s'additionne tant que tu ne touches pas le sol. Enchaîne les passages dans tes portails, dans une salle longue.", "en": "No need for one giant leap: distance adds up as long as you never touch the ground. Keep passing through your portals in a long room."},
+      "sources": [
+        {"name": "Portal Wiki", "url": "https://theportalwiki.com/wiki/Obtaining_Portal_achievements"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/portal/achievements"}
+      ]
+    },
+    {
+      "achievement": "PORTAL_BEAT_6ADVANCEDMAPS",
+      "tip": {"fr": "Les cartes avancées se lancent depuis le menu principal. Prends-les dans l'ordre : les premières sont les plus abordables.", "en": "Advanced maps are started from the main menu. Take them in order: the first ones are the most approachable."},
+      "sources": [
+        {"name": "Portal Wiki", "url": "https://theportalwiki.com/wiki/Obtaining_Portal_achievements"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/portal/achievements"}
+      ]
+    },
+    {
+      "achievement": "PORTAL_DETACH_ALL_CAMERAS",
+      "tip": {"fr": "Tire un portail sur le mur, derrière la caméra, pour la faire tomber. Fais-les toutes dans la même partie, sans sauter ni rejouer une salle.", "en": "Fire a portal at the wall behind the camera to drop it. Get them all in the same playthrough, without skipping or replaying a chamber."},
+      "sources": [
+        {"name": "Portal Wiki", "url": "https://theportalwiki.com/wiki/Obtaining_Portal_achievements"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/portal/achievements"}
+      ]
+    },
+    {
+      "achievement": "PORTAL_HIT_TURRET_WITH_TURRET",
+      "tip": {"fr": "Pas besoin de lancer quoi que ce soit : prends une tourelle en main et pousse l'autre avec.", "en": "No need to throw anything: pick up a turret and push the other one over with it."},
+      "sources": [
+        {"name": "Portal Wiki", "url": "https://theportalwiki.com/wiki/Obtaining_Portal_achievements"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/portal/achievements"}
+      ]
+    },
+    {
+      "achievement": "PORTAL_TRANSMISSION_RECEIVED",
+      "tip": {"fr": "Une radio se cache dans presque chaque salle. Les trouver ne suffit pas, chacune doit être portée à un endroit précis.", "en": "A radio is hidden in almost every chamber. Finding them is not enough, each one must be carried to a specific spot."},
+      "sources": [
+        {"name": "Portal Wiki", "url": "https://theportalwiki.com/wiki/Obtaining_Portal_achievements"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/portal/achievements"}
+      ]
+    }
+  ]
+}
