@@ -1,9 +1,33 @@
 {
   "appid": 105600,
   "game": "Terraria",
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "hidden": {},
   "tips": [
+    {
+      "achievement": "BEGONE_EVIL",
+      "tip": {"fr": "Le marteau qu'il te faut s'appelle Pwnhammer. Il est donné par le Mur de chair.", "en": "The hammer you need is the Pwnhammer. The Wall of Flesh drops it."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/terraria/hardmode-and-endgame"},
+        {"name": "BisectHosting", "url": "https://www.bisecthosting.com/blog/terraria-achievements-trophies-pc-xbox-playstation-steam"}
+      ]
+    },
+    {
+      "achievement": "EXTRA_SHINY",
+      "tip": {"fr": "Une fois en mode difficile, casse des autels démoniaques ou carmin : c'est ce qui fait apparaître les nouveaux minerais.", "en": "Once in Hardmode, break Demon or Crimson Altars: that is what makes the new ores appear."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/terraria/hardmode-and-endgame"},
+        {"name": "BisectHosting", "url": "https://www.bisecthosting.com/blog/terraria-achievements-trophies-pc-xbox-playstation-steam"}
+      ]
+    },
+    {
+      "achievement": "FOUND_GRAVEYARD",
+      "tip": {"fr": "Place plusieurs pierres tombales au même endroit : c'est ce qui crée le cimetière.", "en": "Place several tombstones in the same spot: that is what creates the graveyard."},
+      "sources": [
+        {"name": "BisectHosting", "url": "https://www.bisecthosting.com/blog/terraria-achievements-trophies-pc-xbox-playstation-steam"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/terraria/getting-started"}
+      ]
+    },
     {
       "achievement": "PLAY_ON_A_SPECIAL_SEED",
       "tip": {"fr": "À la création du monde, tape une graine secrète dans la case prévue, par exemple « not the bees ».", "en": "When creating a world, type a secret seed in its box, for example \"not the bees\"."},

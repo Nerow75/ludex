@@ -1,0 +1,84 @@
+{
+  "appid": 2457220,
+  "game": "Avowed",
+  "checked": "2026-12-28",
+  "hidden": {
+    "NEW_ACHIEVEMENT_1_1": {"fr": "Un plat qui se mange froid", "en": "A Cistern Warning"},
+    "NEW_ACHIEVEMENT_1_2": {"fr": "CQFD", "en": "A Proper Introduction"},
+    "NEW_ACHIEVEMENT_1_3": {"fr": "Dès que le vent soufflera", "en": "You've Got It From Here"},
+    "NEW_ACHIEVEMENT_1_4": {"fr": "La loi du plus Fior", "en": "Fior Extinguisher"},
+    "NEW_ACHIEVEMENT_1_5": {"fr": "Preuve spectrale", "en": "Spectral Evidence"},
+    "NEW_ACHIEVEMENT_1_6": {"fr": "Enfers et contre tout", "en": "It'll Cost Ya"},
+    "NEW_ACHIEVEMENT_1_7": {"fr": "Germinal", "en": "Allochory"},
+    "NEW_ACHIEVEMENT_1_8": {"fr": "Parasitoïde", "en": "Parasitoid"},
+    "NEW_ACHIEVEMENT_1_9": {"fr": "Le feu par le feu", "en": "Two Bears High-Fiving"},
+    "NEW_ACHIEVEMENT_1_10": {"fr": "Transfuge", "en": "Everyone Disliked That"},
+    "NEW_ACHIEVEMENT_1_26": {"fr": "« Tyranny »", "en": "Tyranny"},
+    "NEW_ACHIEVEMENT_2_0": {"fr": "L’annonce de ma mort est grandement exagérée", "en": "Get in the Statue, Envoy"},
+    "NEW_ACHIEVEMENT_2_1": {"fr": "Dans le même bateau", "en": "We're All In This Together"},
+    "NEW_ACHIEVEMENT_2_2": {"fr": "Sur la corde à linge", "en": "Dream Fungi Rotation"},
+    "NEW_ACHIEVEMENT_2_4": {"fr": "Miroir !", "en": "Reverse Card"},
+    "NEW_ACHIEVEMENT_2_5": {"fr": "Plan d’épargne retraite", "en": "Retirement Plan"},
+    "NEW_ACHIEVEMENT_2_6": {"fr": "Œil de lynx", "en": "Hawkeye"},
+    "NEW_ACHIEVEMENT_2_7": {"fr": "Vu et s’en tape", "en": "That Sign Can't Stop Me Because I Can't Read"},
+    "NEW_ACHIEVEMENT_2_17": {"fr": "Trépassé de mode", "en": "Play Dead"}
+  },
+  "tips": [
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_4",
+      "missable": true,
+      "tip": {"fr": "Tout se joue dans une quête secondaire : finis-la avant d'aller trop loin dans l'histoire principale.", "en": "It all depends on a side quest: finish it before going too far in the main story."},
+      "spoiler": {"fr": "La quête s'appelle « Steel Resolve ». Finis-la avant « Ancient Soil ».", "en": "The quest is called \"Steel Resolve\". Finish it before \"Ancient Soil\"."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-avowed-missable-achievements-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/avowed-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_7",
+      "missable": true,
+      "tip": {"fr": "Un choix de fin de partie empêche l'autre. Fais une sauvegarde juste avant pour voir les deux.", "en": "One choice near the end rules out the other. Save right before it to see both."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-avowed-missable-achievements-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/avowed-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_8",
+      "missable": true,
+      "tip": {"fr": "Un choix de fin de partie empêche l'autre. Fais une sauvegarde juste avant pour voir les deux.", "en": "One choice near the end rules out the other. Save right before it to see both."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-avowed-missable-achievements-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/avowed-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_26",
+      "missable": true,
+      "tip": {"fr": "Il faut prendre leur parti à chaque grande décision, du début à la fin.", "en": "You must take their side at every major decision, from start to finish."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-avowed-missable-achievements-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/avowed-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_27",
+      "tip": {"fr": "Finis tout avant la dernière partie de l'histoire : après, tu ne peux plus revenir dans le monde.", "en": "Finish everything before the last part of the story: after it, you can't return to the world."},
+      "spoiler": {"fr": "Le point de non-retour est l'entrée du Jardin, dans « Our Dreams Divide Us Still ».", "en": "The point of no return is the entrance to the Garden, in \"Our Dreams Divide Us Still\"."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-avowed-missable-achievements-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/avowed-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_0",
+      "missable": true,
+      "tip": {"fr": "Tout se passe à la fin de la quête secondaire « Dawntreader ». Sauvegarde avant de rendre la relique.", "en": "It all happens at the end of the side quest \"Dawntreader\". Save before handing over the relic."},
+      "spoiler": {"fr": "Accepte de placer la relique dans la statue, puis accepte qu'on y mette aussi ton âme et reste dans le cercle.", "en": "Agree to put the relic in the statue, then agree to have your soul put in it too and stand in the circle."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-avowed-missable-achievements-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/avowed-get-in-the-statue-envoy-achievement"}
+      ]
+    }
+  ]
+}

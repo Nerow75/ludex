@@ -1,7 +1,7 @@
 {
   "appid": 1285190,
   "game": "Borderlands 4",
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "hidden": {
     "Achievement_20": {"fr": "Muscu et petits biscuits", "en": "Pale Blueberry Dot"},
     "Achievement_21": {"fr": "C'est qui, le patron ?", "en": "Who's the Boss?"},
@@ -47,12 +47,85 @@
   },
   "tips": [
     {
+      "achievement": "Achievement_03",
+      "tip": {"fr": "À garder pour après l'histoire : ces rangs ne s'ouvrent qu'une fois la campagne finie. Chaque rang demande de battre un boss, puis de faire une mission spéciale.", "en": "Keep it for after the story: these ranks only open once the campaign is done. Each rank asks you to beat a boss, then do a special mission."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/borderlands-4-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_06",
+      "tip": {"fr": "Il faut du légendaire partout à la fois, soit neuf emplacements : quatre armes, bouclier, module de classe et le reste. Ne vends pas tes objets orange.", "en": "You need legendaries everywhere at once, nine slots in all: four weapons, shield, class mod and the rest. Don't sell your orange items."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/borderlands-4-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_07",
+      "tip": {"fr": "Une seule catégorie suffit. Choisis dès le début le type d'arme que tu utilises le plus.", "en": "One category is enough. Pick the weapon type you use the most, right from the start."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/borderlands-4-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_08",
+      "tip": {"fr": "Un seul fabricant suffit. Choisis celui de tes armes préférées et garde-le.", "en": "One manufacturer is enough. Pick the one that makes your favorite weapons and stick with it."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/borderlands-4-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_10",
+      "tip": {"fr": "Cet événement apparaît au hasard sur la carte. Regarde-la souvent, et vas-y dès que tu le vois.", "en": "This event shows up at random on the map. Check it often, and go as soon as you see it."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/borderlands-4-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_11",
+      "tip": {"fr": "Cet événement apparaît au hasard sur la carte. Regarde-la souvent, et vas-y dès que tu le vois.", "en": "This event shows up at random on the map. Check it often, and go as soon as you see it."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/borderlands-4-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_12",
+      "tip": {"fr": "Cet événement apparaît au hasard sur la carte. Regarde-la souvent, et vas-y dès que tu le vois.", "en": "This event shows up at random on the map. Check it often, and go as soon as you see it."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/borderlands-4-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_24",
+      "tip": {"fr": "Il y en a 98 dans le jeu de base. Fais-les en montant de niveau : elles aident à atteindre le niveau 50.", "en": "There are 98 in the base game. Do them while leveling up: they help you reach level 50."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/borderlands-4-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "Achievement_30",
       "tip": {"fr": "Va dans son bar et laisse de l'argent dans le bocal.", "en": "Go to her bar and put money in the jar."},
       "spoiler": {"fr": "Le bar est dans la région de Carcadia.", "en": "The bar is in the Carcadia region."},
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
         {"name": "Insider Gaming", "url": "https://insider-gaming.com/where-is-moxxis-bar-in-borderlands-4-glucose-guardian-trophy/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_31",
+      "tip": {"fr": "Cherche une cabane sur la côte, entourée de cinq barils colorés. Il faut tirer dessus dans le bon ordre.", "en": "Look for a hut on the coast, surrounded by five colored barrels. You must shoot them in the right order."},
+      "spoiler": {"fr": "Tire dans cet ordre : vert, bleu clair, rouge, bleu, jaune.", "en": "Shoot in this order: green, light blue, red, blue, yellow."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/borderlands-4-easter-egg-how-to-unlock-cut-that-out/"}
       ]
     },
     {

@@ -1,7 +1,7 @@
 {
   "appid": 2947440,
   "game": "SILENT HILL f",
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "hidden": {
     "0001": {"fr": "En plein brouillard", "en": "Surrounded by Fog"},
     "0002": {"fr": "Les conseils du renard", "en": "The Fox's Guidance"},
@@ -47,12 +47,94 @@
   },
   "tips": [
     {
+      "achievement": "0014",
+      "tip": {"fr": "C'est la fin de la première partie, quoi que tu fasses : rien à préparer.", "en": "This is how a first playthrough ends, whatever you do: nothing to prepare."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-endings-in-silent-hill-f/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/silent-hill-f-endings-how-to-unlock-all-five-ng-requirements/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "0015",
+      "tip": {"fr": "Il faut une deuxième partie. N'utilise aucune gélule rouge du début à la fin.", "en": "You need a second playthrough. Use no Red Capsule from start to finish."},
+      "spoiler": {"fr": "Récupère l'Agura no Hotei-sama. Si tu prends l'épée sacrée, purifie-la : garder l'épée maudite mène à une autre fin.", "en": "Get the Agura no Hotei-sama. If you take the Sacred Sword, purify it: keeping it cursed leads to another ending."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-endings-in-silent-hill-f/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/silent-hill-f-endings-how-to-unlock-all-five-ng-requirements/"}
+      ]
+    },
+    {
+      "achievement": "0016",
+      "tip": {"fr": "Il faut une deuxième partie. N'utilise aucune gélule rouge du début à la fin.", "en": "You need a second playthrough. Use no Red Capsule from start to finish."},
+      "spoiler": {"fr": "Obtiens l'épée sacrée, mais ne la purifie pas.", "en": "Get the Sacred Sword, but don't purify it."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-endings-in-silent-hill-f/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/silent-hill-f-endings-how-to-unlock-all-five-ng-requirements/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "0017",
+      "tip": {"fr": "La fin la plus longue à obtenir : il te faut une troisième partie, sans aucune gélule rouge.", "en": "The longest ending to reach: you need a third playthrough, with no Red Capsule at all."},
+      "spoiler": {"fr": "Obtiens l'épée sacrée et purifie-la, puis offre la broche à l'ancienne statue de Jizo, vers la fin du jeu.", "en": "Get the Sacred Sword and purify it, then offer the Brooch to the Ancient Jizo Statue, near the end of the game."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-endings-in-silent-hill-f/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/554876/article/silent-hill-f-kyubi-tsukumogami-boss-fight-guide/"}
+      ]
+    },
+    {
+      "achievement": "0018",
+      "tip": {"fr": "Il faut trouver plusieurs indices dans le bon ordre, le premier tout au début du jeu.", "en": "You must find several clues in the right order, the first one at the very start of the game."},
+      "spoiler": {"fr": "Écoute la radio cachée près des canaux, examine les trois affiches du film dans l'ordre, puis lis la critique du film.", "en": "Listen to the hidden radio near the canals, examine the three movie posters in order, then read the movie review."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-endings-in-silent-hill-f/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/553955/article/silent-hill-f-how-to-get-the-ufo-ending-easter-egg-guide/"}
+      ]
+    },
+    {
       "achievement": "0028",
       "tip": {"fr": "À faire pendant ta deuxième visite d'Ebisugaoka : la clé se trouve loin de la boîte.", "en": "Do it on your second visit to Ebisugaoka: the key is far from the box."},
       "spoiler": {"fr": "La clé est tout au nord, près d'une tombe et d'un grand portail. La boîte est dans la rue derrière l'épicerie.", "en": "The key is far to the north, by a grave and a large gate. The mailbox is in the street behind the general store."},
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/silent-hill-f-a-federal-offense"}
+      ]
+    },
+    {
+      "achievement": "0030",
+      "tip": {"fr": "Au lieu de fuir comme on te le dit, fais demi-tour et bats le plus grand.", "en": "Instead of running as you are told, turn around and beat the biggest one."},
+      "spoiler": {"fr": "C'est pendant ta troisième visite d'Ebisugaoka, juste après la scène devant l'épicerie.", "en": "It happens on your third visit to Ebisugaoka, right after the scene in front of the general store."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/554008/article/silent-hill-f-go-away-youll-ruin-the-shops-reputation-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "0031",
+      "tip": {"fr": "Bats les ennemis tout près d'une lanterne bleue : ils brillent en bleu quand ils sont assez proches. Il en faut au moins 8.", "en": "Beat enemies right next to a blue lantern: they glow blue when close enough. You need at least 8."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/554146/article/silent-hill-f-no-one-left-behind-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "0034",
+      "tip": {"fr": "Pendant ta quatrième visite, prends le temps de monter l'escalier après la poursuite.", "en": "On your fourth visit, take the time to climb the stairs after the chase."},
+      "spoiler": {"fr": "L'escalier est à côté du hokora. Suis-le jusqu'en haut.", "en": "The stairs are next to the hokora. Follow them to the top."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/554285/article/silent-hill-f-o-divine-tree-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "0036",
+      "tip": {"fr": "Un seul faux pas suffit à le rater : sauvegarde avant d'entrer dans la salle aux nombreuses portes.", "en": "One wrong step is enough to fail: save before entering the room with many doors."},
+      "spoiler": {"fr": "C'est dans la salle au trésor (Treasure Hall). Les statues d'Inari t'indiquent la bonne porte.", "en": "This is in the Treasure Hall. The Inari statues show you the right door."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/554003/article/silent-hill-f-inari-statue-rooms-puzzle-guide-sly-like-the-fox-achievement-guide/"}
       ]
     },
     {
@@ -71,6 +153,105 @@
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
         {"name": "ActuGaming", "url": "https://www.actugaming.net/comment-obtenir-le-trophee-loiseau-qui-vole-le-plus-haut-boss-de-fin-silent-hill-f-768456/"}
+      ]
+    },
+    {
+      "achievement": "0042",
+      "tip": {"fr": "Tu peux ramasser des gélules, mais n'en avale aucune, et ne touche pas à celles du bureau.", "en": "You may pick capsules up, but never take one, and leave those on the desk alone."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-endings-in-silent-hill-f/"}
+      ]
+    },
+    {
+      "achievement": "0043",
+      "tip": {"fr": "Il faut une deuxième partie. À chaque visite de la ville, trouve une statue de Jizo et son offrande.", "en": "You need a second playthrough. On each visit to the town, find a Jizo statue and its offering."},
+      "spoiler": {"fr": "Après les cinq offrandes, l'épée t'attend au pied du cèdre millénaire.", "en": "After the five offerings, the sword waits for you at the Thousand Year Cedar."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/553953/article/silent-hill-f-how-to-get-the-sacred-sword-secret-weapon-guide/"}
+      ]
+    },
+    {
+      "achievement": "0044",
+      "tip": {"fr": "Il faut une deuxième partie : l'objet est derrière une porte marquée d'un sceau, fermée à la première.", "en": "You need a second playthrough: the item is behind a sealed door that stays shut on the first one."},
+      "spoiler": {"fr": "La porte s'ouvre avec la broche, dans le grand hall (Main Hall). Suis le chemin dehors jusqu'au temple : la fiole est à l'intérieur.", "en": "The door opens with the Brooch, in the Main Hall. Follow the path outside to the temple: the jar is inside."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/554873/article/silent-hill-f-how-to-get-the-agura-no-hotei-sama-treasured-belonging-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "0045",
+      "tip": {"fr": "Il faut une deuxième partie et l'épée. Il reste ensuite une énigme à résoudre dans un lieu fermé à la première partie.", "en": "You need a second playthrough and the sword. You then solve a puzzle in a place closed on the first one."},
+      "spoiler": {"fr": "Le lieu s'ouvre depuis le grand hall (Main Hall), par une porte au sceau d'Inari-sama.", "en": "You reach it from the Main Hall, through a door with Inari-sama's seal."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/553954/article/silent-hill-f-how-to-purify-the-sacred-sword/"}
+      ]
+    },
+    {
+      "achievement": "0046",
+      "tip": {"fr": "À ta troisième partie seulement. Il faut quitter le chemin principal pour trouver la statue.", "en": "On your third playthrough only. You must leave the main path to find the statue."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/554325/article/silent-hill-f-how-to-unlock-the-true-ending-ebisugaoka-in-silence-guide/"}
+      ]
+    },
+    {
+      "achievement": "0048",
+      "tip": {"fr": "Il y en a six, et une seule partie ne suffit pas à tous les trouver.", "en": "There are six, and a single playthrough isn't enough to find them all."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/555094/article/silent-hill-f-all-inventory-capacity-upgrade-locations-fervent-collector-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "0050",
+      "tip": {"fr": "Ceux-là se ramassent dans les décors, pas au tirage. Certains n'apparaissent qu'à la deuxième partie.", "en": "These are picked up in the world, not drawn. Some only appear on the second playthrough."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/554680/article/silent-hill-f-all-hidden-omamori-locations-omamori-sage-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "0051",
+      "tip": {"fr": "À faire dès la deuxième partie : la broche sert alors de clé. Il y a 11 sceaux à ouvrir, 4 portes et 7 boîtes.", "en": "Do it from the second playthrough: the Brooch then works as a key. There are 11 seals to open, 4 doors and 7 boxes."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/554681/article/silent-hill-f-all-inari-samas-doors-and-boxes-locations-inari-samas-secrets-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "0053",
+      "tip": {"fr": "Le journal compte 6 pages.", "en": "The diary has 6 pages."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/554788/article/silent-hill-f-fate-of-the-apostate-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "0054",
+      "tip": {"fr": "Le journal compte 8 pages, réparties sur trois parties.", "en": "The diary has 8 pages, spread over three playthroughs."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/554871/article/silent-hill-f-a-miko-possessed-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "0055",
+      "tip": {"fr": "Le journal compte 5 pages, et il faut aller jusqu'à la troisième partie pour les avoir toutes.", "en": "The diary has 5 pages, and you need to reach the third playthrough to get them all."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/554870/article/silent-hill-f-fires-of-jealousy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "0056",
+      "tip": {"fr": "Il y a 3 pages : une par partie, sur trois parties.", "en": "There are 3 pages: one per playthrough, over three playthroughs."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/554872/article/silent-hill-f-good-intentions-achievement-guide/"}
       ]
     }
   ]

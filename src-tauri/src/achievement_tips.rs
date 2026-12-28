@@ -10,6 +10,8 @@ use tauri::{AppHandle, Manager};
 use tauri_plugin_opener::OpenerExt;
 
 const FILES: &[(u32, &str)] = &[
+    (400, include_str!("achievement_tips/400.json")),
+    (620, include_str!("achievement_tips/620.json")),
     (105_600, include_str!("achievement_tips/105600.json")),
     (292_030, include_str!("achievement_tips/292030.json")),
     (367_520, include_str!("achievement_tips/367520.json")),
@@ -19,6 +21,7 @@ const FILES: &[(u32, &str)] = &[
     (883_710, include_str!("achievement_tips/883710.json")),
     (892_970, include_str!("achievement_tips/892970.json")),
     (990_080, include_str!("achievement_tips/990080.json")),
+    (1_030_300, include_str!("achievement_tips/1030300.json")),
     (1_086_940, include_str!("achievement_tips/1086940.json")),
     (1_088_850, include_str!("achievement_tips/1088850.json")),
     (1_091_500, include_str!("achievement_tips/1091500.json")),
@@ -56,6 +59,7 @@ const FILES: &[(u32, &str)] = &[
     (2_322_010, include_str!("achievement_tips/2322010.json")),
     (2_417_610, include_str!("achievement_tips/2417610.json")),
     (2_420_110, include_str!("achievement_tips/2420110.json")),
+    (2_457_220, include_str!("achievement_tips/2457220.json")),
     (2_483_190, include_str!("achievement_tips/2483190.json")),
     (2_515_020, include_str!("achievement_tips/2515020.json")),
     (2_531_310, include_str!("achievement_tips/2531310.json")),
