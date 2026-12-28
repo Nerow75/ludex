@@ -1,0 +1,134 @@
+{
+  "appid": 1771300,
+  "game": "Kingdom Come: Deliverance II",
+  "checked": "2026-12-28",
+  "hidden": {
+    "2": {"fr": "Le silence est d'Or", "en": "Silence is Golden"},
+    "3": {"fr": "Vengeance", "en": "Vengeance"},
+    "4": {"fr": "Nouveaux horizons", "en": "New Horizons"},
+    "5": {"fr": "Règlement de comptes", "en": "High Noon"},
+    "7": {"fr": "Acharnement", "en": "Overkill"},
+    "10": {"fr": "Hic-Hic-Boum", "en": "Hic-Hic-Boom"},
+    "11": {"fr": "Reforgée", "en": "Reforged"},
+    "12": {"fr": "Le meilleur ami de l'homme", "en": "Man's Best Friend"},
+    "13": {"fr": "Le premier flingueur", "en": "Original Gunslinger"},
+    "16": {"fr": "Meurs un autre jour", "en": "Die Another Day"},
+    "18": {"fr": "Un vrai Cardinal", "en": "True Cardinal"},
+    "21": {"fr": "Échapper à la corde", "en": "Slip the Noose"},
+    "22": {"fr": "La fin", "en": "The End"},
+    "23": {"fr": "Je suis venu j'ai vu j'ai vaincu", "en": "Been There Done That"},
+    "24": {"fr": "Le seigneur reprend", "en": "The Lord Taketh Away"},
+    "25": {"fr": "Doigts agiles", "en": "Nimble Fingers"},
+    "26": {"fr": "Mes chaussures !", "en": "My Shoes!"},
+    "27": {"fr": "Le vieux corbeau", "en": "Old Raven"},
+    "28": {"fr": "Carême", "en": "Lent"},
+    "30": {"fr": "Nulle bonne action", "en": "No Good Deed"},
+    "32": {"fr": "Les amis de l'Hydre", "en": "The Hydra's Heads"},
+    "33": {"fr": "Trêve", "en": "Truce"},
+    "34": {"fr": "Maître des Maîtres", "en": "Master of Masters"},
+    "35": {"fr": "Sans protection", "en": "Without Protection"},
+    "36": {"fr": "Henry l'entremetteur", "en": "Henry the Matchmaker"},
+    "37": {"fr": "Nez à nez", "en": "Face to Face"},
+    "38": {"fr": "Sous un drapeau marron", "en": "Under a Brown Flag"},
+    "41": {"fr": "Tout ça finira mal", "en": "This Won't End Well"},
+    "42": {"fr": "Un tiens vaut mieux que deux tu l'auras", "en": "A Bird in the Hand"},
+    "43": {"fr": "Les Sept Salopards", "en": "The Dirty Seven"},
+    "44": {"fr": "Martyre", "en": "Martyr"},
+    "48": {"fr": "Souviens-toi souviens-toi…", "en": "Remember Remember…"},
+    "53": {"fr": "Un os à ronger", "en": "Boneworks"},
+    "56": {"fr": "C'est juste un jeu", "en": "All Fun and Games"},
+    "57": {"fr": "La curiosité est un vilain défaut", "en": "Curiosity Killed the Cat"},
+    "58": {"fr": "Peint", "en": "Painted"},
+    "59": {"fr": "Confesseur", "en": "Confessor"},
+    "60": {"fr": "Tripes du poète", "en": "Poet's Gut"},
+    "61": {"fr": "La vengeance ne résout rien", "en": "Vengeance Solves Nothing"},
+    "62": {"fr": "Chef-d'œuvre", "en": "Masterpiece"},
+    "69": {"fr": "Jamais plus", "en": "Nevermore"},
+    "70": {"fr": "Course à la Sangsue", "en": "Racing the Leech"},
+    "71": {"fr": "Deux frères", "en": "Two Brothers"},
+    "73": {"fr": "Partenaire silencieux", "en": "Silent Partner"},
+    "74": {"fr": "Le son de la cloche", "en": "Voice of the Bell"},
+    "75": {"fr": "Énigme de sorcier", "en": "Warlock’s Riddle"},
+    "77": {"fr": "La sainte relique", "en": "Holy Relic"},
+    "80": {"fr": "Attachement félin", "en": "Feline Affection"},
+    "81": {"fr": "Survivant", "en": "Survivor"},
+    "82": {"fr": "Ne mets pas ça dans ta bouche !", "en": "Stop Licking That!"},
+    "83": {"fr": "Ostraconophobie", "en": "Ostraconophobia"}
+  },
+  "tips": [
+    {
+      "achievement": "1",
+      "tip": {"fr": "Au duel d'entraînement du début, pare au bon moment et contre-attaque aussitôt, plutôt que de frapper le premier.", "en": "In the training duel at the start, block at the right moment and strike back at once instead of attacking first."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/420710.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/kingdom-come-deliverance-2-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "12",
+      "tip": {"fr": "Tu peux sauter toute l'enquête et aller droit à l'endroit où il se trouve. Prépare-toi à un combat contre plusieurs bêtes.", "en": "You can skip the whole investigation and go straight to where he is. Be ready to fight several beasts."},
+      "spoiler": {"fr": "Il est à l'ouest du Camp des nomades, au bout du chemin qui monte dans la forêt puis tourne vers le sud-ouest. Une meute de loups attaque à ton arrivée : garde un obstacle dans le dos ou laisse Cabot les occuper.", "en": "He is west of the Nomads' Camp, at the end of the path that climbs into the forest and turns southwest. A pack of wolves attacks when you arrive: keep an obstacle behind you or let Mutt keep them busy."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/420710.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/527686/article/kingdom-come-deliverance-2-how-to-get-your-dog-mutt-location/"}
+      ]
+    },
+    {
+      "achievement": "17",
+      "missable": true,
+      "tip": {"fr": "Il lui faut un livre qu'on ne peut prendre que pendant une mission principale. Demande-lui de quoi il s'agit avant de partir.", "en": "She needs a book you can only take during one main mission. Ask her about it before you set off."},
+      "spoiler": {"fr": "Le livre est au château de Malechov, dans la chambre à l'étage, pendant la mission où tu viens délivrer Capon. Rapporte-le à Rosa avant le conseil de l'Église et propose-lui ton aide.", "en": "The book is in Maleshov castle, in the upstairs bedroom, during the mission where you come to free Capon. Take it back to Rosa before the church council and offer to help her."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/420710.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/532096/article/kingdom-come-deliverance-2-how-to-find-the-secret-maleshov-passage-save-capon/"}
+      ]
+    },
+    {
+      "achievement": "18",
+      "missable": true,
+      "tip": {"fr": "Avant d'entrer, fais le tour des vendeurs de la rue. À l'intérieur, réponds le moins possible à ceux qui croient te connaître.", "en": "Before going in, check the street vendors. Inside, say as little as you can to anyone who thinks they know you."},
+      "spoiler": {"fr": "Achète la statuette de sainte Barbe et n'en parle qu'à Christian de Pisek. Bois du vin avant de parler latin. À maître Albrich, dis que tu ne te souviens pas, puis tais-toi. Écoute Musa, puis réconcilie les deux camps en offrant la statuette.", "en": "Buy the statuette of St. Barbara and mention it only to Christian of Pisek. Drink wine before speaking Latin. Tell Master Albrich you don't remember, then keep quiet. Hear Musa out, then reconcile both sides by offering the statuette."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/420710.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/532581/article/kingdom-come-deliverance-2-how-to-convince-the-council-italian-job-guide/"}
+      ]
+    },
+    {
+      "achievement": "28",
+      "missable": true,
+      "tip": {"fr": "À décider dès le début : un seul écart suffit à le perdre. Regarde souvent l'onglet Statistiques du personnage, il compte les animaux tués et la viande mangée.", "en": "Decide from the very start: one slip is enough to lose it. Check the character's Statistics tab often, it counts animals killed and meat eaten."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/420710.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/kingdom-come-deliverance-2-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "31",
+      "tip": {"fr": "Il est chez un marchand de chevaux, pas très loin de ton point de départ. Prévois environ 150 groschen, ou des vêtements propres pour le convaincre.", "en": "He is with a horse trader, not far from where you start. Bring about 150 groschen, or clean clothes to win the trader over."},
+      "spoiler": {"fr": "Va à Semine, au sud-ouest de Troskowitz. Appelle le cheval dans l'enclos, puis parle au marchand : paie ou réussis le test de persuasion.", "en": "Go to Semine, southwest of Troskowitz. Call the horse in the paddock, then talk to the trader: pay or pass the persuasion check."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/527356/article/kingdom-come-deliverance-2-how-to-get-your-horse-early-mount-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/kingdom-come-deliverance-2-how-to-get-pebbles-back-for-free/"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/420710.html"}
+      ]
+    },
+    {
+      "achievement": "32",
+      "tip": {"fr": "Une enquête te laisse choisir qui accuser. Le vrai coupable n'est pas forcément la réponse la plus utile.", "en": "An investigation lets you choose whom to accuse. The real culprit is not always the most useful answer."},
+      "spoiler": {"fr": "Pendant « The Lion's Den », fais accuser Grozav : place des preuves dans sa tente avec l'aide de Crow, puis désigne-le au procès. Il réclame alors un combat à mort.", "en": "During The Lion's Den, have Grozav blamed: plant evidence in his tent with Crow's help, then name him at the trial. He then asks for a fight to the death."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/420710.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/532265/article/kingdom-come-deliverance-2-how-to-solve-the-lions-den-murder-mystery/"}
+      ]
+    },
+    {
+      "achievement": "33",
+      "tip": {"fr": "Quand les deux camps veulent régler ça par une bagarre, propose autre chose et cherche une preuve écrite.", "en": "When both sides want to settle it with a brawl, suggest something else and look for written proof."},
+      "spoiler": {"fr": "Demande la chronique au bailli de Troskowitz et fais-la lire par le scribe. Le clou de bornage est planté dans l'arbre du milieu du pré que se disputent Tachov et Zhelejov. Laisse-le en place, puis plaide la paix.", "en": "Ask the bailiff of Troskowitz for the chronicle and have the scribe read it. The border nail is in the middle tree of the pasture Tachov and Zhelejov argue over. Leave it there, then argue for peace."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/420710.html"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/kingdom-come-deliverance-2-border-nail-location/"}
+      ]
+    }
+  ]
+}
