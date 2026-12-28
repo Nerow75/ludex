@@ -1,0 +1,195 @@
+{
+  "appid": 2124490,
+  "game": "SILENT HILL 2",
+  "checked": "2026-12-27",
+  "hidden": {
+    "TryToLeaveObservationDeck": {"fr": "Sans retour", "en": "No Turning Back Now"},
+    "ReachSilentHill": {"fr": "Bon séjour !", "en": "Enjoy Your Stay"},
+    "ReachWoodsideApartments": {"fr": "Grand confort", "en": "Nice and Cozy"},
+    "ShootBalloonsWoodsideApart": {"fr": "La fête est finie", "en": "Let's NOT Party!"},
+    "ReachBlueCreekApartments": {"fr": "Autre monde", "en": "Otherworldly"},
+    "DefeatPyramidHead": {"fr": "Traversée réussie", "en": "Passed"},
+    "MeetMaria": {"fr": "Effet miroir", "en": "Uncanny"},
+    "SH3Reference": {"fr": "Tout semble en ordre", "en": "All Seems in Order"},
+    "PizzaInBowling": {"fr": "Repas froid", "en": "Leftovers"},
+    "ReachBrookhavenHospital": {"fr": "Admission", "en": "Admitted"},
+    "DefeatFleshLip": {"fr": "Cauchemar ambulant", "en": "Nightmare Fuel"},
+    "SurvivePyramidHeadChase": {"fr": "Poursuite infernale", "en": "Alone Again"},
+    "ReachLongStaircaseEnd": {"fr": "Au fond de l'abîme", "en": "Into the Abyss"},
+    "DefeatAbstractDaddy": {"fr": "Impardonnable", "en": "Unforgivable"},
+    "FindPyramindHeadRoom": {"fr": "Sanctuaire", "en": "Inner Sanctum"},
+    "DefeatEddy": {"fr": "Un être humain", "en": "A Human Being"},
+    "LongSwimInTolucaLake": {"fr": "Le fléau du lac de Toluca", "en": "Scourge of Toluca Lake"},
+    "ReachLakeViewHotel": {"fr": "Lueur d'espoir", "en": "Glimmer of Hope"},
+    "ReachRoom312": {"fr": "Un lieu à nous", "en": "Truly Special"},
+    "InteractWithBread": {"fr": "Du pain", "en": "It's Bread"},
+    "DefeatPyramidHeadTwins": {"fr": "Obsolescence", "en": "Obsolete"},
+    "DefeatBossMary": {"fr": "Cette partie de moi", "en": "That Part of Me"},
+    "FindChainsaw": {"fr": "Âme de bûcheron", "en": "Lumberjack"},
+    "EndingLeave": {"fr": "Paix intérieure", "en": "Making Peace"},
+    "EndingMaria": {"fr": "Cercle vicieux", "en": "Vicious Circle"},
+    "EndingInWater": {"fr": "Seule issue", "en": "Only Way Out"},
+    "EndingRebirth": {"fr": "Trompe-la-mort", "en": "Defy Even Death"},
+    "EndingDog": {"fr": "Le meilleur ami de l'homme", "en": "The Goodest Boi"},
+    "EndingUFO": {"fr": "Chapeau d'alu", "en": "Tinfoil Hat"},
+    "UseAllWeapons": {"fr": "Couteau suisse", "en": "James of All Trades"},
+    "FindPhotos": {"fr": "Puzzle", "en": "Pieces Unarranged"},
+    "SeeAllCanonEndings": {"fr": "Comme en 2001", "en": "Party Like It's 2001"},
+    "FindAllPastLocations": {"fr": "Échos", "en": "Echoes"}
+  },
+  "tips": [
+    {
+      "achievement": "TryToLeaveObservationDeck",
+      "missable": true,
+      "tip": {"fr": "À faire dans les toutes premières secondes : une fois en ville, il faut une nouvelle partie pour réessayer.", "en": "Do it in the very first seconds: once in town, you need a new game to try again."},
+      "spoiler": {"fr": "Dès que tu contrôles James, remonte la route à l'opposé de la ville jusqu'à ce qu'il fasse demi-tour tout seul.", "en": "As soon as you control James, walk up the road away from town until he turns back on his own."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/silent-hill-2-trophy-guide-how-to-get-the-platinum"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/511942/article/silent-hill-2-remake-no-turning-back-now-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ShootBalloonsWoodsideApart",
+      "missable": true,
+      "tip": {"fr": "Il te faut le pistolet et 11 balles : une par ballon.", "en": "You need the handgun and 11 bullets: one per balloon."},
+      "spoiler": {"fr": "Les ballons sont au mur de l'appartement 207.", "en": "The balloons are on the wall of apartment 207."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/silent-hill-2-where-to-shoot-all-the-balloons-in-wood-side-apartments"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/512186/article/silent-hill-2-remake-lets-not-party-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SH3Reference",
+      "missable": true,
+      "tip": {"fr": "La chambre ne livre rien à ta première visite. Reviens-y plus tard, quand l'histoire te ramène dans le quartier.", "en": "The room gives nothing on your first visit. Come back later, when the story returns you to the area."},
+      "spoiler": {"fr": "C'est au Jacks Inn. Au second passage, le papier peint est déchiré derrière le lit : touche le symbole.", "en": "It is at Jacks Inn. On the second visit, the wallpaper behind the bed is torn: touch the symbol."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/silent-hill-2-how-to-discover-the-secret-of-room-106"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/513712/article/silent-hill-2-remake-all-seems-in-order-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "PizzaInBowling",
+      "missable": true,
+      "tip": {"fr": "Le bowling n'est pas sur ton chemin : fais le détour quand tu explores l'ouest de South Vale.", "en": "The bowling alley is off the main path: take the detour while exploring the west of South Vale."},
+      "spoiler": {"fr": "Monte Nathan Avenue vers l'ouest après avoir rencontré Maria. La boîte est ouverte, à l'intérieur.", "en": "Head west up Nathan Avenue after meeting Maria. The open box is inside."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/silent-hill-2-trophy-guide-how-to-get-the-platinum"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/512617/article/silent-hill-2-remake-leftovers-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "InteractWithBread",
+      "missable": true,
+      "tip": {"fr": "Cherche-le dans la cuisine, vers la fin du jeu.", "en": "Look for it in the kitchen, late in the game."},
+      "spoiler": {"fr": "Au sous-sol de l'hôtel Lakeview, dans la partie du personnel où tu descends sans armes : le pain est sur une étagère de la cuisine.", "en": "In the basement of the Lakeview Hotel, the staff section you enter without weapons: the bread is on a kitchen shelf."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/silent-hill-2-trophy-guide-how-to-get-the-platinum"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/513925/article/silent-hill-2-remake-its-bread-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FindChainsaw",
+      "tip": {"fr": "Impossible en première partie : l'arme n'existe qu'en Nouvelle partie +, et tu la croises très tôt.", "en": "Impossible on a first playthrough: the weapon only exists in New Game+, and you come across it very early."},
+      "spoiler": {"fr": "Elle est plantée dans du bois au Silent Hill Ranch, juste après le cimetière, à droite du chemin.", "en": "It is stuck in some logs at Silent Hill Ranch, right after the graveyard, on the right side of the path."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/silent-hill-2-how-to-get-the-chainsaw"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/514034/article/silent-hill-2-remake-how-to-get-the-chainsaw/"}
+      ]
+    },
+    {
+      "achievement": "EndingLeave",
+      "tip": {"fr": "Ta façon de jouer décide de la fin : aucun choix ne s'affiche. Soigne-toi souvent.", "en": "How you play decides the ending: no choice appears on screen. Heal often."},
+      "spoiler": {"fr": "À l'énigme des pièces, désigne le Serpent. Ne t'attarde pas auprès de Maria et n'examine pas le couteau d'Angela.", "en": "In the coin puzzle, blame the Snake. Don't linger with Maria and don't examine Angela's knife."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/silent-hill-2-how-to-get-all-endings"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/514032/article/silent-hill-2-remake-how-to-get-the-leave-ending/"}
+      ]
+    },
+    {
+      "achievement": "EndingMaria",
+      "tip": {"fr": "Ta façon de jouer décide de la fin : aucun choix ne s'affiche. Tout dépend de l'attention que tu portes à Maria.", "en": "How you play decides the ending: no choice appears on screen. It depends on the attention you give Maria."},
+      "spoiler": {"fr": "Protège-la, reste près d'elle et écoute ses dialogues. À l'énigme des pièces, désigne la Femme. N'examine ni la photo ni la lettre de Mary.", "en": "Protect her, stay close and listen to her lines. In the coin puzzle, blame the Woman. Never examine Mary's photo or letter."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/silent-hill-2-how-to-get-all-endings"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/514026/article/silent-hill-2-remake-how-to-get-the-maria-ending/"}
+      ]
+    },
+    {
+      "achievement": "EndingInWater",
+      "tip": {"fr": "Ta façon de jouer décide de la fin : aucun choix ne s'affiche. Reste blessé le plus longtemps possible.", "en": "How you play decides the ending: no choice appears on screen. Stay hurt as long as you can."},
+      "spoiler": {"fr": "À l'énigme des pièces, désigne l'Homme.", "en": "In the coin puzzle, blame the Man."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/silent-hill-2-how-to-get-all-endings"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/514025/article/silent-hill-2-remake-how-to-get-the-in-water-ending/"}
+      ]
+    },
+    {
+      "achievement": "EndingRebirth",
+      "tip": {"fr": "Seulement en Nouvelle partie +. Il faut ramasser quatre objets qui n'existent que là, puis finir le jeu.", "en": "New Game+ only. You must pick up four items that only exist there, then finish the game."},
+      "spoiler": {"fr": "Leurs noms anglais, dans l'ordre : Crimson Ceremony, White Chrism, Obsidian Goblet et Lost Memories.", "en": "In order: the Crimson Ceremony book, the White Chrism, the Obsidian Goblet and the Lost Memories book."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/silent-hill-2-how-to-get-all-endings"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/514027/article/silent-hill-2-remake-how-to-get-the-rebirth-ending/"}
+      ]
+    },
+    {
+      "achievement": "EndingDog",
+      "tip": {"fr": "Seulement en Nouvelle partie +. Trouve les deux morceaux d'une clé et assemble-les.", "en": "New Game+ only. Find the two halves of a key and combine them."},
+      "spoiler": {"fr": "À l'hôtel Lakeview, utilise la clé sur la salle d'observation, à côté de la chambre 312.", "en": "At the Lakeview Hotel, use the key on the Observation Room, next to room 312."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/silent-hill-2-how-to-get-all-endings"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/514029/article/silent-hill-2-remake-how-to-get-the-dog-ending/"}
+      ]
+    },
+    {
+      "achievement": "EndingUFO",
+      "tip": {"fr": "Seulement en Nouvelle partie +. Un objet précis doit servir à quatre endroits, dans l'ordre de l'histoire.", "en": "New Game+ only. One specific item must be used in four places, in story order."},
+      "spoiler": {"fr": "C'est la gemme bleue de la bijouterie de South Vale. Sers-t'en sur un toit de South Vale, sur le ponton de Rosewater Park, sur celui de l'hôtel Lakeview, puis dans la chambre 312.", "en": "It is the Blue Gem from the South Vale jeweller. Use it on a South Vale rooftop, on the Rosewater Park pier, on the Lakeview Hotel pier, then in room 312."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/silent-hill-2-how-to-get-all-endings"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/514028/article/silent-hill-2-remake-how-to-get-the-ufo-ending/"}
+      ]
+    },
+    {
+      "achievement": "RadioSilence",
+      "tip": {"fr": "Tu es obligé de ramasser la radio. Ouvre aussitôt l'inventaire et éteins-la, puis n'y touche plus.", "en": "You have to pick the radio up. Open the inventory right away, switch it off, and leave it alone."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/silent-hill-2-trophy-guide-how-to-get-the-platinum"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/511836/article/silent-hill-2-remake-where-to-find-the-radio/"}
+      ]
+    },
+    {
+      "achievement": "FindPhotos",
+      "tip": {"fr": "Elles comptent seulement dans une même partie : repars d'une liste et coche-les au fur et à mesure.", "en": "They only count within one playthrough: work from a list and tick them off as you go."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/silent-hill-2-all-strange-photos-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/514410/article/silent-hill-2-remake-all-strange-photo-locations-pieces-unarranged-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FinishGameNoRangeWeapon",
+      "tip": {"fr": "Garde-le pour la Nouvelle partie + : tu y trouves très tôt une arme de corps à corps bien plus forte.", "en": "Save it for New Game+: you find a far stronger melee weapon there very early."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/silent-hill-2-trophy-guide-how-to-get-the-platinum"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/514034/article/silent-hill-2-remake-how-to-get-the-chainsaw/"}
+      ]
+    },
+    {
+      "achievement": "SeeAllCanonEndings",
+      "tip": {"fr": "Prévois plusieurs parties : trois de ces fins sont possibles dès la première, les deux autres demandent la Nouvelle partie +.", "en": "Plan several runs: three of these endings are possible on the first one, the other two need New Game+."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/silent-hill-2-how-to-get-all-endings"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/512202/article/silent-hill-2-how-to-unlock-every-classic-ending-secrets-guide/"}
+      ]
+    },
+    {
+      "achievement": "FindAllPastLocations",
+      "tip": {"fr": "Il y en a 26, à trouver dans la même partie. Le jeu ne dit pas lesquels il te manque : coche-les au fur et à mesure.", "en": "There are 26, all to be found in the same playthrough. The game doesn't say which ones you still miss: tick them off as you go."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/silent-hill-2-all-glimpses-of-the-past-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/514411/article/silent-hill-2-remake-all-glimpses-of-the-past-locations-echoes-trophy-guide/"}
+      ]
+    }
+  ]
+}
