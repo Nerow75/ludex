@@ -1,7 +1,7 @@
 {
   "appid": 1182900,
   "game": "A Plague Tale: Requiem",
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "hidden": {
     "ACH_01": {"fr": "Sous un Nouveau Soleil", "en": "Under a New Sun"},
     "ACH_02": {"fr": "Nouveaux Arrivants", "en": "Newcomers"},
@@ -28,6 +28,106 @@
     "ACH_35": {"fr": "Clémence", "en": "Mercy"}
   },
   "tips": [
+    {
+      "achievement": "ACH_18",
+      "tip": {"fr": "Il y en a cinq dans tout le jeu, à partir du chapitre 2. Ton codex les garde : s'il en manque une, relance seulement son chapitre.", "en": "There are five in the whole game, starting in Chapter 2. Your codex keeps track: if one is missing, just replay its chapter."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/a-plague-tale-requiem-collectibles-erinnerungen-blumen-federn/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/385120/article/a-plague-tale-requiem-where-to-find-all-the-collectibles-in-chapter-1-2/"}
+      ]
+    },
+    {
+      "achievement": "ACH_19",
+      "tip": {"fr": "Il y en a sept, à partir du chapitre 2. Le codex montre un vide pour celle qui manque, et la sélection des chapitres permet d'y retourner.", "en": "There are seven, starting in Chapter 2. The codex shows a gap for a missing one, and chapter select takes you back."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/a-plague-tale-requiem-collectibles-erinnerungen-blumen-federn/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/385120/article/a-plague-tale-requiem-where-to-find-all-the-collectibles-in-chapter-1-2/"}
+      ]
+    },
+    {
+      "achievement": "ACH_20",
+      "tip": {"fr": "Il y en a dix. Fouille les recoins avant de passer une porte lourde : elle se referme souvent derrière toi.", "en": "There are ten. Search the corners before you go through a heavy door: it often closes behind you."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/a-plague-tale-requiem-collectibles-erinnerungen-blumen-federn/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/385120/article/a-plague-tale-requiem-where-to-find-all-the-collectibles-in-chapter-1-2/"}
+      ]
+    },
+    {
+      "achievement": "ACH_21",
+      "tip": {"fr": "Il y en a 21, et ce ne sont pas toujours des objets : souvent, c'est une conversation ou un petit jeu à lancer. Arrête-toi à chaque interaction.", "en": "There are 21, and they are not always objects: often it is a conversation or a small game to start. Stop at every prompt."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/385120/article/a-plague-tale-requiem-where-to-find-all-the-collectibles-in-chapter-1-2/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/a-plague-tale-requiem-collectibles-erinnerungen-blumen-federn/"}
+      ]
+    },
+    {
+      "achievement": "ACH_22",
+      "tip": {"fr": "Il y a trois améliorations, et la dernière coûte le plus d'outils. Si tu en manques, tout est conservé en nouvelle partie +.", "en": "There are three upgrades, and the last one costs the most tools. If you run short, everything carries over to New Game Plus."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/a-plague-tale-requiem-upgrade-all-equipment-upgrades-and-the-best-choices"}
+      ]
+    },
+    {
+      "achievement": "ACH_23",
+      "tip": {"fr": "Trois améliorations à acheter à l'établi. Commence par le rechargement plus rapide, la moins chère, et finis en nouvelle partie + si besoin.", "en": "Three upgrades to buy at the workbench. Start with the faster reload, the cheapest one, and finish in New Game Plus if needed."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/a-plague-tale-requiem-upgrade-all-equipment-upgrades-and-the-best-choices"}
+      ]
+    },
+    {
+      "achievement": "ACH_24",
+      "tip": {"fr": "Trois améliorations, qui servent toutes à porter plus de choses. Les ressources manquent souvent en une seule partie : la suite se fait en nouvelle partie +.", "en": "Three upgrades, all of them for carrying more. Resources often run short in one playthrough: the rest can be done in New Game Plus."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/a-plague-tale-requiem-upgrade-all-equipment-upgrades-and-the-best-choices"}
+      ]
+    },
+    {
+      "achievement": "ACH_25",
+      "tip": {"fr": "À viser en premier : la dernière de ces trois améliorations supprime le coût en outils de toutes les autres.", "en": "Aim for this one first: the last of its three upgrades removes the tool cost of all the others."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/a-plague-tale-requiem-upgrade-all-equipment-upgrades-and-the-best-choices"}
+      ]
+    },
+    {
+      "achievement": "ACH_26",
+      "tip": {"fr": "Trois améliorations à l'établi. Garde-la pour la fin, ou pour une nouvelle partie + : tes améliorations sont conservées.", "en": "Three upgrades at the workbench. Leave it for last, or for New Game Plus: your upgrades carry over."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/a-plague-tale-requiem-upgrade-all-equipment-upgrades-and-the-best-choices"}
+      ]
+    },
+    {
+      "achievement": "ACH_29",
+      "tip": {"fr": "Ces compétences montent quand tu restes discret. Passe les gardes sans te faire voir, et continue en nouvelle partie + si tu n'as pas tout.", "en": "These skills grow when you stay out of sight. Get past the guards unseen, and carry on in New Game Plus if you do not have them all."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/a-plague-tale-requiem-best-skills/"}
+      ]
+    },
+    {
+      "achievement": "ACH_30",
+      "tip": {"fr": "Ces compétences montent quand tu te bats. Élimine les gardes au lieu de les contourner, et continue en nouvelle partie + si besoin.", "en": "These skills grow when you fight. Take the guards down instead of going around them, and carry on in New Game Plus if needed."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/a-plague-tale-requiem-best-skills/"}
+      ]
+    },
+    {
+      "achievement": "ACH_31",
+      "tip": {"fr": "Ces compétences sont liées à la fabrication et à l'alchimie. Sers-toi souvent de tes mélanges, et continue en nouvelle partie + si besoin.", "en": "These skills are tied to crafting and alchemy. Use your mixtures often, and carry on in New Game Plus if needed."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/a-plague-tale-requiem-best-skills/"}
+      ]
+    },
     {
       "achievement": "ACH_32",
       "tip": {"fr": "Au chapitre 1, pendant le jeu au bord de la rivière. Un raté se rattrape en relançant le chapitre.", "en": "In Chapter 1, during the game by the river. If you miss one, replay the chapter."},

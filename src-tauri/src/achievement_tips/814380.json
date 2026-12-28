@@ -1,0 +1,299 @@
+{
+  "appid": 814380,
+  "game": "Sekiro: Shadows Die Twice",
+  "checked": "2026-12-28",
+  "hidden": {
+    "ACH01": {"fr": "Homme sans pareil", "en": "Man Without Equal"},
+    "ACH04": {"fr": "Érudit de la technique", "en": "Height of Technique"},
+    "ACH09": {"fr": "Rupture avec l'immortalité", "en": "Immortal Severance"},
+    "ACH10": {"fr": "Purification", "en": "Purification"},
+    "ACH11": {"fr": "Le retour du dragon", "en": "Dragon's Homecoming"},
+    "ACH12": {"fr": "Shura", "en": "Shura"},
+    "ACH13": {"fr": "Isshin Ashina le maître épéiste", "en": "Sword Saint, Isshin Ashina"},
+    "ACH14": {"fr": "Maître des arts", "en": "Master of the Arts"},
+    "ACH15": {"fr": "Amélioration de lazulite", "en": "Lazuline Upgrade"},
+    "ACH20": {"fr": "Gyobu Masataka Oniwa", "en": "Gyoubu Masataka Oniwa"},
+    "ACH21": {"fr": "La Dame papillon fantôme", "en": "The Phantom Lady Butterfly"},
+    "ACH22": {"fr": "Genichiro Ashina", "en": "Genichiro Ashina"},
+    "ACH23": {"fr": "Singe gardien", "en": "Guardian Ape"},
+    "ACH24": {"fr": "Immortalité du Singe gardien rompue", "en": "Guardian Ape Immortality Severed"},
+    "ACH25": {"fr": "Singes du tryptique", "en": "Folding Screen Monkeys"},
+    "ACH26": {"fr": "Grand shinobi - La Chouette", "en": "Great Shinobi - Owl"},
+    "ACH27": {"fr": "Mieux que papa", "en": "Father Surpassed"},
+    "ACH28": {"fr": "Religieuse corrompue", "en": "Corrupted Monk"},
+    "ACH29": {"fr": "Don précieux des larmes", "en": "Gracious Gift of Tears"},
+    "ACH30": {"fr": "Isshin Ashina", "en": "Isshin Ashina"},
+    "ACH31": {"fr": "Démon de la haine", "en": "Demon of Hatred"},
+    "ACH32": {"fr": "Grand serpent", "en": "Great Serpent"},
+    "ACH33": {"fr": "Grande carpe colorée", "en": "Great Colored Carp"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH01",
+      "tip": {"fr": "Une seule route ne suffit pas : certains boss n'existent que selon tes choix vers la fin du jeu. Bats aussi ceux qui sont facultatifs.", "en": "One route is not enough: some bosses only exist depending on your choices late in the game. Beat the optional ones too."},
+      "spoiler": {"fr": "Au sommet du château d'Ashina, obéir à la Chouette mène à Emma et au vieil Isshin. Rester fidèle à Kuro mène au Dragon divin et au dernier boss. Il faut aussi la route « Purification », où la Chouette revient au domaine Hirata.", "en": "At the top of Ashina Castle, obeying Owl leads to Emma and old Isshin. Staying loyal to Kuro leads to the Divine Dragon and the last boss. You also need the \"Purification\" route, where Owl returns at the Hirata Estate."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/326433.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/172371/article/sekiro-shadows-die-twice-how-to-fight-every-secret-optional-boss-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH02",
+      "missable": true,
+      "tip": {"fr": "Vers la fin du jeu, un choix peut couper l'histoire court et te priver des dernières zones. Vise une route qui va jusqu'au bout.", "en": "Late in the game, one choice can cut the story short and keep you from the last areas. Take a route that goes all the way."},
+      "spoiler": {"fr": "Au sommet du château d'Ashina, reste fidèle à Kuro. Si tu obéis à ton père, la partie s'arrête avant le Palais de la source.", "en": "At the top of Ashina Castle, stay loyal to Kuro. If you obey your father, the run ends before the Fountainhead Palace."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/326433.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/172371/article/sekiro-shadows-die-twice-how-to-fight-every-secret-optional-boss-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH03",
+      "tip": {"fr": "Prévois une nouvelle partie + : le lapis-lazuli est trop rare pour tout améliorer en une seule fois.", "en": "Plan for New Game Plus: lapis lazuli is too rare to upgrade everything in a single run."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/326433.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/172531/article/sekiro-shadows-die-twice-how-to-fully-upgrade-prosthetics-all-lapis-lazuli-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH04",
+      "tip": {"fr": "Garde-le pour la fin : il faut énormément d'expérience, et les ennemis en donnent bien plus juste avant le dernier boss et en nouvelle partie +.", "en": "Leave it for last: it takes a huge amount of experience, and enemies give far more just before the final boss and in New Game Plus."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/326433.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/172684/article/sekiro-shadows-die-twice-best-endgame-300k-xp-farming-methods-height-of-technique-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH05",
+      "tip": {"fr": "Il y a dix outils. Fouille à fond le domaine Hirata, qui en cache trois, et parle aux marchands : deux outils s'achètent.", "en": "There are ten tools. Search the Hirata Estate thoroughly, it hides three of them, and talk to the merchants: two tools are bought."},
+      "spoiler": {"fr": "Au domaine Hirata : la hache, le tube de flammes et les plumes de corbeau de la brume. À acheter : les Pétards de Robert dans les alentours d'Ashina et la Forteresse de fer près du vieux tombeau. Le dernier tombe d'un boss de la Vallée engloutie.", "en": "At the Hirata Estate: the axe, the flame barrel and the mist raven's feathers. To buy: Robert's Firecrackers in the Ashina Outskirts and the Iron Fortress near the Old Grave. The last one drops from a boss in the Sunken Valley."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/325545.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/172123/article/sekiro-shadows-die-twice-where-to-find-all-shinobi-prosthetics-locations-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/172122/article/sekiro-shadows-die-twice-how-to-defeat-every-boss-tips-tricks/"}
+      ]
+    },
+    {
+      "achievement": "ACH06",
+      "tip": {"fr": "Il y en a trois, et chacune vient d'un boss. Deux se gagnent pendant l'histoire, la troisième demande un détour.", "en": "There are three, and each comes from a boss. Two are earned during the story, the third needs a detour."},
+      "spoiler": {"fr": "La troisième s'obtient dans les Profondeurs d'Ashina : retrouve dans une grotte le singe géant déjà battu, bats-le de nouveau, puis achève son corps avec la Lame de la mort.", "en": "The third is in the Ashina Depths: find the giant ape you already beat in a cave, beat it again, then finish its body with the Mortal Blade."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/328275.html"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2019/03/guide_sekiro_shadows_die_twice_-_how_to_unlock_guardian_ape_immortality_severed_ps4_trophy"}
+      ]
+    },
+    {
+      "achievement": "ACH07",
+      "tip": {"fr": "Il faut les 40 perles de chapelet. La plupart viennent des mini-boss : n'en laisse aucun derrière toi.", "en": "You need all 40 prayer beads. Most come from mini-bosses: leave none behind."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/326433.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/172459/article/sekiro-shadows-die-twice-how-to-find-all-40-prayer-beads-200-health-upgrade-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH08",
+      "tip": {"fr": "Trouve les neuf graines de gourde et donne-les à Emma, au Temple en ruines.", "en": "Find the nine gourd seeds and give them to Emma at the Dilapidated Temple."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/326433.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/172187/article/sekiro-shadows-die-twice-how-to-unlock-more-healing-charges-all-gourd-seeds-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACH09",
+      "tip": {"fr": "Reste fidèle à Kuro quand on te demande de choisir. Après le dernier boss, donne-lui seulement les larmes de dragon.", "en": "Stay loyal to Kuro when you are asked to choose. After the last boss, give him only the dragon's tears."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/327645.html"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2019/03/guide_sekiro_shadows_die_twice_-_how_to_get_all_endings"}
+      ]
+    },
+    {
+      "achievement": "ACH10",
+      "missable": true,
+      "tip": {"fr": "Reste fidèle à Kuro, puis écoute en cachette les conversations du château avant d'aller affronter le Dragon divin.", "en": "Stay loyal to Kuro, then eavesdrop on the conversations in the castle before you face the Divine Dragon."},
+      "spoiler": {"fr": "Écoute Kuro, dis à Emma que tu es de son avis, repose-toi et reparle-lui, puis retrouve-la près du vieux tombeau. Écoute ensuite derrière le Temple en ruines : elle te donne une clochette pour retourner au domaine Hirata et y battre la Chouette. À la fin, donne à Kuro les larmes et la fleur.", "en": "Eavesdrop on Kuro, agree with Emma, rest and talk to her again, then meet her near the Old Grave. Eavesdrop behind the Dilapidated Temple: she gives you a bell to return to the Hirata Estate and beat Owl there. At the end, give Kuro both the tears and the flower."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/327645.html"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2019/03/guide_sekiro_shadows_die_twice_-_how_to_get_all_endings"}
+      ]
+    },
+    {
+      "achievement": "ACH11",
+      "missable": true,
+      "tip": {"fr": "C'est la fin la plus longue à préparer. Reste fidèle à Kuro et termine la quête de l'enfant du Temple Senpo avant le Dragon divin.", "en": "This ending takes the most preparation. Stay loyal to Kuro and finish the quest of the child at Senpou Temple before the Divine Dragon."},
+      "spoiler": {"fr": "Demande du riz à l'enfant jusqu'à ce qu'elle soit malade, donne-lui une plaquemine, puis porte à Kuro le riz qu'elle te confie. Il lui faut ensuite les deux chapitres sacrés et les viscères des deux grands serpents, les frais et les secs. Après le dernier boss, donne à Kuro les larmes gelées.", "en": "Ask the child for rice until she falls ill, give her a persimmon, then bring Kuro the rice she hands you. She then needs both holy chapters and the viscera of both great serpents, fresh and dried. After the last boss, give Kuro the frozen tears."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/327645.html"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2019/03/guide_sekiro_shadows_die_twice_-_how_to_get_all_endings"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/172206/article/sekiro-shadows-die-twice-how-to-get-the-best-worst-secret-endings-all-4-endings-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH12",
+      "tip": {"fr": "Au sommet du château d'Ashina, obéis à ton père. La partie se termine peu après : copie ta sauvegarde avant de lui parler.", "en": "At the top of Ashina Castle, obey your father. The run ends soon after: copy your save before you talk to him."},
+      "spoiler": {"fr": "Deux boss suivent sans détour : Emma, puis Isshin Ashina.", "en": "Two bosses follow right away: Emma, then Isshin Ashina."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/327645.html"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2019/03/guide_sekiro_shadows_die_twice_-_how_to_get_all_endings"}
+      ]
+    },
+    {
+      "achievement": "ACH13",
+      "tip": {"fr": "Garde des soins et des Pétards shinobi : le combat a quatre phases.", "en": "Save your healing and your Shinobi Firecrackers: the fight has four phases."},
+      "spoiler": {"fr": "Tu affrontes d'abord Genichiro. Contre Isshin, réponds aux coups d'estoc par la contre-attaque Mikiri. Dans la dernière phase, saute pour recevoir la foudre et renvoie-la en attaquant avant de retomber.", "en": "You face Genichiro first. Against Isshin, answer thrusts with the Mikiri Counter. In the last phase, jump to catch the lightning and send it back by attacking before you land."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/328167.html"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2019/03/guide_sekiro_shadows_die_twice_-_how_to_kill_sword_saint_isshin_ashina"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/172122/article/sekiro-shadows-die-twice-how-to-defeat-every-boss-tips-tricks/"}
+      ]
+    },
+    {
+      "achievement": "ACH15",
+      "missable": true,
+      "tip": {"fr": "Le lapis-lazuli n'arrive que vers la fin du jeu. Améliore d'abord un outil jusqu'à l'avant-dernière étape.", "en": "Lapis lazuli only shows up near the end of the game. First upgrade one tool up to its second-to-last step."},
+      "spoiler": {"fr": "N'obéis pas à la Chouette avant d'en avoir assez : cette route se termine trop tôt.", "en": "Do not obey Owl before you have enough: that route ends too early."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/326433.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/172531/article/sekiro-shadows-die-twice-how-to-fully-upgrade-prosthetics-all-lapis-lazuli-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH18",
+      "tip": {"fr": "Le premier de ces marchands est facile à manquer : il est en hauteur, sur une falaise des alentours d'Ashina, près de la vieille femme à la clochette.", "en": "The first of these merchants is easy to miss: high up on a cliff in the Ashina Outskirts, near the old woman with the bell."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/328185.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/172053/article/sekiro-shadows-die-twice-how-to-find-roberts-firecracker-shinobi-prosthetic-memorial-mob-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH20",
+      "tip": {"fr": "Achète les Pétards de Robert avant ce combat : ils effraient son cheval. Quand il s'éloigne, reviens sur lui au grappin.", "en": "Buy Robert's Firecrackers before this fight: they scare his horse. When he rides away, close in with the grappling hook."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-gyoubu-oniwa-sekiro-shadows-die-twice-340269/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/172122/article/sekiro-shadows-die-twice-how-to-defeat-every-boss-tips-tricks/"}
+      ]
+    },
+    {
+      "achievement": "ACH21",
+      "tip": {"fr": "Ce boss est facultatif, au bout du domaine Hirata. Prends les shurikens pour la faire tomber quand elle est en l'air.", "en": "This boss is optional, at the end of the Hirata Estate. Bring the shuriken to knock her down when she is in the air."},
+      "spoiler": {"fr": "Dans la seconde phase, elle invoque des illusions : fuis-les, ou fais-les disparaître avec une graine de bouterolle.", "en": "In the second phase she summons illusions: run from them, or clear them with a snap seed."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-dame-papillon-sekiro-shadows-die-twice-340267/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/172122/article/sekiro-shadows-die-twice-how-to-defeat-every-boss-tips-tricks/"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/325545.html"}
+      ]
+    },
+    {
+      "achievement": "ACH22",
+      "tip": {"fr": "Reste collé à lui : de loin, il sort son arc. Garde des soins, car le combat continue après les deux premières barres de vie.", "en": "Stay close to him: from afar he uses his bow. Save some healing, because the fight goes on after the first two health bars."},
+      "spoiler": {"fr": "Dans la dernière phase, saute quand la foudre arrive, puis attaque avant de retomber pour la lui renvoyer.", "en": "In the last phase, jump when the lightning comes, then attack before you land to send it back."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/327489.html"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2019/03/guide_sekiro_shadows_die_twice_-_how_to_kill_genichiro_ashina"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/172122/article/sekiro-shadows-die-twice-how-to-defeat-every-boss-tips-tricks/"}
+      ]
+    },
+    {
+      "achievement": "ACH23",
+      "tip": {"fr": "Les Pétards shinobi l'étourdissent très bien. Le combat a une seconde phase : garde des soins.", "en": "Shinobi Firecrackers stun it very well. The fight has a second phase: save some healing."},
+      "spoiler": {"fr": "Quand il se relève sans tête, son cri remplit ta jauge de terreur : éloigne-toi. La lance devient alors l'outil le plus utile.", "en": "When it gets back up without its head, its scream builds up terror: move away. The spear then becomes the most useful tool."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/327774.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/172122/article/sekiro-shadows-die-twice-how-to-defeat-every-boss-tips-tricks/"}
+      ]
+    },
+    {
+      "achievement": "ACH24",
+      "tip": {"fr": "Le battre une fois ne suffit pas. Va dans les Profondeurs d'Ashina avec la Lame de la mort pour le retrouver.", "en": "Beating it once is not enough. Go to the Ashina Depths with the Mortal Blade to find it again."},
+      "spoiler": {"fr": "Il t'attend dans une grotte, près du Bassin de poison, et un second singe vient l'aider. Quand il tombe, frappe encore son corps avec la Lame de la mort.", "en": "It waits in a cave near the Poison Pool, and a second ape comes to help. Once it falls, strike its body again with the Mortal Blade."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/328449.html"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2019/03/guide_sekiro_shadows_die_twice_-_how_to_unlock_guardian_ape_immortality_severed_ps4_trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/172371/article/sekiro-shadows-die-twice-how-to-fight-every-secret-optional-boss-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH25",
+      "tip": {"fr": "Attrape d'abord celui qui donne l'alerte : les autres fuient dès qu'il te voit. Si tu perds leur trace, la cloche les remet à leur place.", "en": "First catch the one that raises the alarm: the others run as soon as it sees you. If you lose track of them, the bell puts them back in place."},
+      "spoiler": {"fr": "Celui qui voit loin se piège dans la salle sombre du grand bâtiment, au fond. Celui qui entend tout est étourdi par la grosse cloche. L'invisible laisse des traces de pas.", "en": "The one that sees far is trapped in the dark room of the large building at the back. The one that hears everything is stunned by the big bell. The invisible one leaves footprints."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/328281.html"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2019/03/guide_sekiro_shadows_die_twice_-_how_to_kill_the_folding_screen_monkeys"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/172122/article/sekiro-shadows-die-twice-how-to-defeat-every-boss-tips-tricks/"}
+      ]
+    },
+    {
+      "achievement": "ACH26",
+      "missable": true,
+      "tip": {"fr": "Au sommet du château d'Ashina, refuse de lui obéir : sinon, tu ne l'affrontes pas.", "en": "At the top of Ashina Castle, refuse to obey him: otherwise you do not fight him."},
+      "spoiler": {"fr": "Sa fumée t'empêche de te soigner : sors du nuage. Dans la seconde phase, il empoisonne aussi : prends des antidotes.", "en": "His smoke stops you from healing: get out of the cloud. In the second phase he also uses poison: bring antidotes."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/327819.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/172122/article/sekiro-shadows-die-twice-how-to-defeat-every-boss-tips-tricks/"}
+      ]
+    },
+    {
+      "achievement": "ACH27",
+      "missable": true,
+      "tip": {"fr": "Il faut suivre les étapes d'une autre fin secrète, avant le Dragon divin, pour revenir à cet endroit.", "en": "You must follow the steps of another secret ending, before the Divine Dragon, to return to this place."},
+      "spoiler": {"fr": "C'est la route de la fin « Purification ». Il t'attend dans la salle où tu as affronté la Dame papillon, et Emma te donne la clochette qui y mène.", "en": "This is the route of the \"Purification\" ending. He waits in the room where you fought Lady Butterfly, and Emma gives you the bell that leads there."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/328569.html"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2019/03/guide_sekiro_shadows_die_twice_-_how_to_get_all_endings"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/327645.html"}
+      ]
+    },
+    {
+      "achievement": "ACH28",
+      "tip": {"fr": "Au bout du village de Mibu. Prépare des confettis divins, qui augmentent beaucoup tes dégâts, et des graines de bouterolle.", "en": "At the end of Mibu Village. Prepare Divine Confetti, which greatly raises your damage, and snap seeds."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/327630.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/172122/article/sekiro-shadows-die-twice-how-to-defeat-every-boss-tips-tricks/"}
+      ]
+    },
+    {
+      "achievement": "ACH29",
+      "tip": {"fr": "Ne frappe que les dragons blancs, les noirs ne comptent pas. Ensuite, accroche-toi aux branches frappées par la foudre pour la lui renvoyer.", "en": "Only hit the white dragons, the black ones do not count. Then grapple to the branches struck by lightning to send it back."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/327939.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/172122/article/sekiro-shadows-die-twice-how-to-defeat-every-boss-tips-tricks/"}
+      ]
+    },
+    {
+      "achievement": "ACH30",
+      "missable": true,
+      "tip": {"fr": "Cette version de lui n'apparaît que si tu obéis à ton père au sommet du château d'Ashina. Tu dois d'abord battre Emma.", "en": "This version of him only appears if you obey your father at the top of Ashina Castle. You must beat Emma first."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/328812.html"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2019/03/guide_sekiro_shadows_die_twice_-_how_to_get_all_endings"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/172371/article/sekiro-shadows-die-twice-how-to-fight-every-secret-optional-boss-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH31",
+      "missable": true,
+      "tip": {"fr": "Il n'apparaît que vers la fin du jeu, si tu es resté fidèle à Kuro. Bats le Dragon divin, puis retourne vers les alentours d'Ashina en flammes.", "en": "It only appears near the end of the game, if you stayed loyal to Kuro. Beat the Divine Dragon, then go back to the burning Ashina Outskirts."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/327915.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/172371/article/sekiro-shadows-die-twice-how-to-fight-every-secret-optional-boss-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH32",
+      "tip": {"fr": "On ne le bat pas de face : il faut lui tomber dessus. Le cerf-volant du Temple Senpo mène au bon endroit.", "en": "You do not beat it head-on: you have to drop on it. The kite at Senpou Temple leads to the right place."},
+      "spoiler": {"fr": "Bats d'abord les Singes du tryptique pour obtenir le ninjutsu Marionnettiste. Utilise-le sur le ninja près du treuil : il sort le cerf-volant, qui sert de point d'accroche. Au bout du passage, saute sur le serpent pour l'exécuter.", "en": "First beat the Folding Screen Monkeys to get the Puppeteer Ninjutsu. Use it on the ninja by the winch: he sends out the kite, which you can grapple to. At the end of the path, drop on the serpent for the deathblow."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/327645.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/172494/article/sekiro-shadows-die-twice-how-to-defeat-the-great-serpent-great-colored-carp-optional-encounters-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH33",
+      "tip": {"fr": "Ton sabre ne sert à rien ici : il faut la nourrir. Cherche un appât spécial auprès des marchands installés dans une urne.", "en": "Your sword is useless here: you have to feed it. Get a special bait from the merchants who live in a pot."},
+      "spoiler": {"fr": "Celui du domaine Hirata peut te donner l'appât très précieux. Dans le Palais de la source, sonne la cloche de la plateforme d'alimentation et donne-le-lui.", "en": "The one at the Hirata Estate can give you the Truly Precious Bait. In the Fountainhead Palace, ring the bell at the Feeding Grounds and give it to the carp."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/soluce-grande-carpe-sekiro-shadows-die-twice-340279/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/172494/article/sekiro-shadows-die-twice-how-to-defeat-the-great-serpent-great-colored-carp-optional-encounters-guide/"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "appid": 752590,
+  "game": "A Plague Tale: Innocence",
+  "checked": "2026-12-28",
+  "hidden": {
+    "ACH_01": {"fr": "L'héritage des de Rune", "en": "The de Rune Legacy"},
+    "ACH_02": {"fr": "Les étrangers", "en": "The Strangers"},
+    "ACH_03": {"fr": "Châtiment", "en": "Retribution"},
+    "ACH_04": {"fr": "L'apprenti", "en": "The Apprentice"},
+    "ACH_05": {"fr": "Le butin des corbeaux", "en": "The Ravens' Spoils"},
+    "ACH_06": {"fr": "Marchandise endommagée", "en": "Damaged Goods"},
+    "ACH_07": {"fr": "Le chemin qui nous attend", "en": "The Path Before Us"},
+    "ACH_08": {"fr": "Chez nous", "en": "Our Home"},
+    "ACH_09": {"fr": "Dans l'ombre des remparts", "en": "In the Shadow of Ramparts"},
+    "ACH_10": {"fr": "Le chemin des roses", "en": "The Way of Roses"},
+    "ACH_11": {"fr": "En vie", "en": "Alive"},
+    "ACH_12": {"fr": "Tout ce qu'il reste", "en": "All That Remains"},
+    "ACH_13": {"fr": "Pénitence", "en": "Penance"},
+    "ACH_14": {"fr": "Les liens du sang", "en": "Blood Ties"},
+    "ACH_15": {"fr": "Réminiscence", "en": "Remembrance"},
+    "ACH_16": {"fr": "Le sacre", "en": "Coronation"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_18",
+      "tip": {"fr": "Il y en a 13 dans tout le jeu. Fouille les maisons vides et les chemins à l'écart. Un chapitre se relance à tout moment pour celle qui manque.", "en": "There are 13 in the whole game. Search empty houses and side paths. You can replay a chapter at any time for a missing one."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/a-plague-tale-innocence-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/a-plague-tale-innocence-sammelobjekte-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_19",
+      "tip": {"fr": "Il y en a 13 dans tout le jeu. Fouille les maisons vides et les chemins à l'écart. Un chapitre se relance à tout moment pour celle qui manque.", "en": "There are 13 in the whole game. Search empty houses and side paths. You can replay a chapter at any time for a missing one."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/a-plague-tale-innocence-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/a-plague-tale-innocence-sammelobjekte-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_20",
+      "tip": {"fr": "Il y en a 26 dans tout le jeu, souvent dans des maisons ou à l'écart du chemin. Celles que tu rates se récupèrent en relançant le chapitre.", "en": "There are 26 in the whole game, often in houses or off the path. Get the ones you miss by replaying the chapter."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/a-plague-tale-innocence-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/a-plague-tale-innocence-sammelobjekte-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_21",
+      "tip": {"fr": "Il y en a 26 dans tout le jeu, souvent dans des maisons ou à l'écart du chemin. Celles que tu rates se récupèrent en relançant le chapitre.", "en": "There are 26 in the whole game, often in houses or off the path. Get the ones you miss by replaying the chapter."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/a-plague-tale-innocence-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/a-plague-tale-innocence-sammelobjekte-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_22",
+      "tip": {"fr": "Regarde dans les maisons abandonnées et derrière les murs à escalader. S'il en manque un, la sélection des chapitres permet d'y retourner.", "en": "Look in abandoned houses and behind walls you can climb. If one is missing, chapter select takes you back."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/a-plague-tale-innocence-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/a-plague-tale-innocence-sammelobjekte-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_23",
+      "tip": {"fr": "Ramasse toutes les ressources et dépense-les à l'établi pour la fronde avant le reste. Garde les améliorations d'alchimie pour plus tard.", "en": "Pick up every resource and spend it on the sling first at the workbench. Keep the alchemy upgrades for later."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/a-plague-tale-innocence-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-crafting-plague-tale-innocence/"}
+      ]
+    },
+    {
+      "achievement": "ACH_24",
+      "tip": {"fr": "Les poches et le sac de munitions se renforcent à l'établi. Fouille partout : il faut beaucoup de ressources.", "en": "Pockets and ammunition bag are improved at the workbench. Search everywhere: it takes a lot of resources."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/a-plague-tale-innocence-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-crafting-plague-tale-innocence/"}
+      ]
+    },
+    {
+      "achievement": "ACH_26",
+      "tip": {"fr": "Ils sont aux chapitres 7, 9, 10, 12 et 16. Le jeu ne les compte pas : note ceux que tu as faits.", "en": "They are in Chapters 7, 9, 10, 12 and 16. The game does not count them: write down the ones you have done."},
+      "spoiler": {"fr": "Des rats bloquent souvent le passage : garde de quoi fabriquer du Luminosa. Il suffit d'entrer dans le chariot pour qu'il compte.", "en": "Rats often block the way: keep enough to craft Luminosa. Just entering the cart is enough for it to count."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/a-plague-tale-innocence-trophaeen-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/alchemist-carts-plague-tale-innocence/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/a-plague-tale-innocence-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_27",
+      "tip": {"fr": "Au chapitre 1, va derrière les écuries et touche les six cibles à la fronde.", "en": "In Chapter 1, go behind the stables and hit all six targets with the sling."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/a-plague-tale-innocence-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/a-plague-tale-innocence-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_28",
+      "tip": {"fr": "Au chapitre 2, quand Hugo a faim, quitte le chemin principal du village et cherche un pommier.", "en": "In Chapter 2, when Hugo is hungry, leave the main path of the village and look for an apple tree."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/a-plague-tale-innocence-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/a-plague-tale-innocence-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_29",
+      "tip": {"fr": "Au chapitre 4, dans le verger, Hugo lâche ta main et part se cacher. Cherche-le au lieu de continuer.", "en": "In Chapter 4, in the orchard, Hugo lets go of your hand and runs off to hide. Look for him instead of moving on."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/a-plague-tale-innocence-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/a-plague-tale-innocence-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_30",
+      "tip": {"fr": "Au chapitre 5, un soldat appelle à l'aide au milieu des rats. Allume un feu près de lui.", "en": "In Chapter 5, a soldier calls for help among the rats. Light a fire near him."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/a-plague-tale-innocence-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/a-plague-tale-innocence-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_31",
+      "tip": {"fr": "Au chapitre 8, dans le château, descends les escaliers jusqu'en bas, plus loin que le laboratoire de Lucas.", "en": "In Chapter 8, in the castle, take the stairs all the way down, past Lucas's lab."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/a-plague-tale-innocence-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/a-plague-tale-innocence-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_32",
+      "tip": {"fr": "À la fin du chapitre 9, ne prends pas la porte de côté. Éloigne ou élimine les deux gardes de l'entrée de l'université, puis passe par là.", "en": "At the end of Chapter 9, do not use the side door. Lure away or take out the two guards at the university entrance, then go in that way."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/a-plague-tale-innocence-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/a-plague-tale-innocence-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_33",
+      "tip": {"fr": "Au chapitre 12, deux soldats blessés sont sur ton chemin. Attire les rats loin d'eux au lieu de les abandonner, puis passe la grande porte.", "en": "In Chapter 12, two wounded soldiers are on your way. Draw the rats away from them instead of leaving them, then go through the large door."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/a-plague-tale-innocence-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/a-plague-tale-innocence-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_34",
+      "tip": {"fr": "Au chapitre 14, suis le capitaine de près. Dans la cour, passe devant lui et entre le premier dans le bâtiment d'en face.", "en": "In Chapter 14, stay close to the captain. In the courtyard, get ahead of him and enter the building across first."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/a-plague-tale-innocence-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/a-plague-tale-innocence-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_35",
+      "tip": {"fr": "Au chapitre 16, cherche une grille fermée dans une ruelle, près du chariot des prisonniers. Une pierre bien placée la débloque.", "en": "In Chapter 16, look for a locked gate in an alley, near the prisoners' cart. A well-placed stone opens it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/a-plague-tale-innocence-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/a-plague-tale-innocence-trophaeen-guide/"}
+      ]
+    }
+  ]
+}

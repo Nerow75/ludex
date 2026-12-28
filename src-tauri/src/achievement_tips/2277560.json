@@ -32,11 +32,13 @@
   "tips": [
     {
       "achievement": "ACH_GOLDEN_01_F",
+      "missable": true,
       "tip": {"fr": "C'est la fin la plus longue à obtenir : elle demande de suivre plusieurs quêtes de personnages dès le début. Copie ta sauvegarde avant le dernier boss.", "en": "This is the longest ending to get: it needs several character quests followed from the start. Copy your save before the last boss."},
       "spoiler": {"fr": "Suis He Youzai, Fang Yao et le vieil homme en robe blanche jusqu'au bout. Fabrique l'anneau « Ring of Samsara - Rebirth », garde-le sur toi, bats le dernier boss et passe la porte.", "en": "Follow He Youzai, Fang Yao and the White-Robed Elder to the end. Craft the Ring of Samsara - Rebirth, keep it on you, beat the last boss and go through the gate."},
       "sources": [
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/wuchang-dream-sweet-deceit-ending-guide"},
-        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/wuchang-fallen-feathers-all-4-endings/"}
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/wuchang-fallen-feathers-all-4-endings/"},
+        {"name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/wuchang-fallen-feathers/guias-y-trucos/todos-finales-wuchang-fallen-feathers-como-conseguirlos"}
       ]
     },
     {
@@ -49,12 +51,57 @@
       ]
     },
     {
+      "achievement": "ACH_SILVER_02_F",
+      "missable": true,
+      "tip": {"fr": "Cette fin suit le même chemin qu'une autre, à un geste près. Copie ta sauvegarde avant de passer la dernière porte pour voir les deux.", "en": "This ending follows the same path as another one, apart from one action. Copy your save before the last gate to see both."},
+      "spoiler": {"fr": "Fabrique l'anneau « Ring of Samsara - Rebirth » avec les quêtes de He Youzai, de Fang Yao et du vieil homme en robe blanche, puis utilise-le avant de passer la porte.", "en": "Craft the Ring of Samsara - Rebirth through the quests of He Youzai, Fang Yao and the White-Robed Elder, then use it before you go through the gate."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/wuchang-fallen-feathers-all-4-endings/"},
+        {"name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/wuchang-fallen-feathers/guias-y-trucos/todos-finales-wuchang-fallen-feathers-como-conseguirlos"}
+      ]
+    },
+    {
+      "achievement": "ACH_SILVER_03_F",
+      "tip": {"fr": "C'est la fin que l'on obtient en suivant simplement l'histoire. Tu l'auras sans doute en premier.", "en": "This is the ending you get by simply following the story. It will probably be your first one."},
+      "spoiler": {"fr": "Donne le « Jade Feather Chisel » à Xuanyangzi quand tu le croises près du temple de la grotte ardente, bats le dernier boss et passe la porte.", "en": "Give the Jade Feather Chisel to Xuanyangzi when you meet him near the burning cave temple, beat the last boss and go through the gate."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/wuchang-fallen-feathers-all-4-endings/"},
+        {"name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/wuchang-fallen-feathers/guias-y-trucos/todos-finales-wuchang-fallen-feathers-como-conseguirlos"}
+      ]
+    },
+    {
       "achievement": "ACH_SILVER_04_F",
       "tip": {"fr": "Il n'y a que trois portes à énigme, et une seule réponse par porte ouvre le passage. Copie ta sauvegarde avant la dernière.", "en": "There are only three riddle doors, and only one answer opens each of them. Copy your save before the last one."},
       "spoiler": {"fr": "Dans l'ordre : « The winged ascension », « Challenge the threads of fate », « The grand dream fades ».", "en": "In order: \"The winged ascension\", \"Challenge the threads of fate\", \"The grand dream fades\"."},
       "sources": [
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/wuchang-all-riddle-solutions-and-locations"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/wuchang-fallen-feathers-answer-all-riddles-correctly-sage-trophy-achievement/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SILVER_14_F",
+      "tip": {"fr": "Celui que tu croises au tout début du jeu ne compte pas. Perdre contre lui ne te fait donc rien rater.", "en": "The one you meet at the very start of the game does not count. Losing to it makes you miss nothing here."},
+      "spoiler": {"fr": "Le bon combat vient bien plus tard, dans le domaine des Bai.", "en": "The right fight comes much later, in the Bai Estate."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/can-you-beat-bai-kru-tutorial-boss-wuchang-fallen-feathers/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/monstrous-toddler-bai-kru-boss-fight-guide-wuchang-fallen-feathers/"}
+      ]
+    },
+    {
+      "achievement": "ACH_COPPER_01_F",
+      "tip": {"fr": "Chaque charge en plus demande un « Forgotten Remembrance ». Ils sont dans les grands coffres dorés, souvent à l'écart du chemin.", "en": "Each extra charge needs a Forgotten Remembrance. They are in the large golden chests, often off the main path."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-increase-manna-capacity-manna-potency-wuchang-fallen-feathers/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wuchang-fallen-feathers-tips-and-tricks-10-important-things-it-doesnt-tell-you"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/worships-rise-all-manna-vase-upgrade-locations-in-wuchang-fallen-feathers/"}
+      ]
+    },
+    {
+      "achievement": "ACH_COPPER_02_F",
+      "tip": {"fr": "Il te faut des « Lost Remains » : dans les coffres dorés, mais aussi sur des corps en pleine nature. Fouille chaque recoin.", "en": "You need Lost Remains: in golden chests, but also on bodies out in the open. Search every corner."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-increase-manna-capacity-manna-potency-wuchang-fallen-feathers/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/worships-rise-all-manna-vase-upgrade-locations-in-wuchang-fallen-feathers/"}
       ]
     },
     {
