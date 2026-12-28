@@ -10,6 +10,78 @@
   },
   "tips": [
     {
+      "achievement": "gentlemanthief",
+      "tip": {"fr": "Trois coffres : un dans « El Sin Nombre », deux dans « Seul ». Chaque code se lit dans le décor, près du coffre.", "en": "Three safes: one in \"El Sin Nombre\", two in \"Alone\". Each code can be read in the scenery, near the safe."},
+      "spoiler": {"fr": "« El Sin Nombre » : chambre de Diego à l'étage, 02-02-19 (date sous le portrait de Lazar Salgado). « Seul » : bureau du café, porte à forcer, 10-10-80 (calendrier) ; puis bureau du garage de mécanique, 37-60-80.", "en": "\"El Sin Nombre\": Diego's bedroom upstairs, 02-02-19 (date under the portrait of Lazar Salgado). \"Alone\": the coffee shop office, door to pry open, 10-10-80 (calendar); then the office of the mechanic's garage, 37-60-80."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/383262/article/call-of-duty-modern-warfare-2-all-safe-codes-and-locations-gentleman-thief-achievement-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/safe-codes-cod-mw-2/"}
+      ]
+    },
+    {
+      "achievement": "nessy",
+      "tip": {"fr": "Sous l'eau, les gardes ne te voient pas : approche en plongée, élimine-les un par un et n'attaque les bateaux de patrouille que lorsqu'ils sont isolés.", "en": "Guards cannot see you underwater: dive to get close, take them out one by one, and only hit the patrol boats once they are on their own."},
+      "spoiler": {"fr": "Le premier garde, seul sur son ponton, laisse un pistolet silencieux. Il sert pour tous les autres, en visant la tête.", "en": "The first guard, alone on his dock, drops a silenced pistol. Use it for all the others, aiming for the head."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/383256/article/call-of-duty-modern-warfare-2-nessie-achievement-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/nessie-achievement-trophy-cod-mw2/"}
+      ]
+    },
+    {
+      "achievement": "testdrive",
+      "tip": {"fr": "Quatre types se croisent souvent dans le convoi. Le cinquième est un véhicule civil garé au bord de la route : prends-le dès le début, il ne revient pas plus tard.", "en": "Four of the types show up often in the convoy. The fifth is a civilian vehicle parked at the roadside: take it early on, it does not come back later."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/383254/article/call-of-duty-modern-warfare-2-test-drive-achievement-trophy-guide/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/mw2-test-drive-achievement-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/test-drive-achievement-mw2/"}
+      ]
+    },
+    {
+      "achievement": "t10_sp_safehouse_puzzles",
+      "tip": {"fr": "Tout commence à la planque, entre deux missions, et finit par un coffre à l'étage qui donne 1 000 $. Prends la lampe à lumière noire, elle sert à presque chaque énigme.", "en": "It all starts in the safehouse, between two missions, and ends with a safe upstairs that holds $1,000. Grab the blacklight, nearly every puzzle needs it."},
+      "spoiler": {"fr": "Chaudière : eau à 0, carburant au milieu, veilleuse, puis eau au maximum. Piano : cinq touches dans l'ordre des numéros vus à la lumière noire. En bas : clavier (chiffres tachés d'empreintes, code différent à chaque partie), ordinateur, serrure, puis radio qui donne les quatre objets du code.", "en": "Boiler: water to 0, fuel halfway, pilot light, then water to the maximum. Piano: five keys in the order of the numbers seen under the blacklight. Below: keypad (digits with fingerprints, different code each run), computer, lock, then a radio that names the four objects of the code."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/514561/article/black-ops-6-how-to-open-the-safe-safehouse-puzzle-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-get-safe-code-and-complete-every-safehouse-puzzle-in-black-ops-6/"}
+      ]
+    },
+    {
+      "achievement": "t10_zm_culinary_delight",
+      "tip": {"fr": "Repère les éclaboussures dans l'eau et lance un explosif ou un tactique depuis la rive : si tu plonges avant, le poisson s'enfuit.", "en": "Look for splashes in the water and throw an explosive or a tactical from the shore: if you dive in first, the fish swims away."},
+      "spoiler": {"fr": "Au mess, prends l'huile sur l'étagère à côté des fourneaux, puis mets huile et poisson dans la poêle avec un ingrédient : piment du mess, piles de l'ingénierie ou cerveau du laboratoire. Finis la manche et reviens manger.", "en": "In the Mess Hall, take the oil on the shelf next to the stove, then put oil and fish in the pan with one ingredient: chili from the Mess Hall, batteries from Engineering or the brain from the Bio Lab. Finish the round and come back to eat."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/516355/article/black-ops-6-zombies-how-to-cook-a-fish-on-terminus-culinary-delight-trophy-guide/"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/419059.html"}
+      ]
+    },
+    {
+      "achievement": "t10_zm_treasure_hunter",
+      "tip": {"fr": "Il te faut d'abord l'atout de mêlée du laboratoire biologique, puis de quoi mettre le feu : cocktail Molotov ou équivalent.", "en": "You first need the melee perk from the Bio Lab, then something that starts fires: a Molotov or similar."},
+      "spoiler": {"fr": "Avec l'atout, casse le mur près de l'atout de recharge rapide. Trouve la montre du pirate dans l'eau, brûle les trois squelettes (île du temple, épave, Castle Rock), rends les pièces maudites, puis tiens trois manches sur l'île aux crabes : le coffre apparaît.", "en": "With the perk, break the wall next to Speed Cola. Find the pirate's watch in the water, burn the three skeletons (Temple Island, shipwreck, Castle Rock), hand in the cursed coins, then survive three rounds on Crab Island: the chest appears."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/419059.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/516375/article/black-ops-6-zombies-how-to-get-the-cursed-talisman-on-terminus-treasure-hunter-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "sat_zm_dusttodust",
+      "tip": {"fr": "Longue quête : améliore d'abord le camion, il sert jusqu'au bout, et garde de quoi te relever pour le combat final.", "en": "A long quest: upgrade the truck first, you need it to the end, and keep ways to revive yourself for the last fight."},
+      "spoiler": {"fr": "Au départ, frappe la plaque au sol de la salle des serveurs : la tête de T.E.D.D. démarre le camion. Au restaurant de la sortie 115, tue le cuisinier pour la clé du congélateur. À partir de la manche 16, achève l'ours avec le rayon du camion, pas avec tes armes.", "en": "At the start, hit the floor panel in the Server Room: T.E.D.D.'s head starts the truck. At the Exit 115 diner, kill the Cook for the freezer key. From round 16 on, finish the bear with the truck's beam, not your weapons."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/557345/article/black-ops-7-zombies-ashes-of-the-damned-main-quest-easter-egg-guide/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/black-ops-7-ashes-damned-main-easter-egg-complete-guide/"}
+      ]
+    },
+    {
+      "achievement": "sat_wc_loremaster",
+      "tip": {"fr": "Un document par mission, onze en tout, puis d'autres dans la zone ouverte de fin de jeu. Fouille avant d'activer l'objectif : la plupart sont juste à côté du chemin.", "en": "One item per mission, eleven in all, then more in the open endgame zone. Search before you trigger the objective: most are just off the main path."},
+      "spoiler": {"fr": "Les plus cachés : Exposition, dans le puits en haut de la pente ; Infiltration, près du sac mortuaire à droite de Karma ; Distorsion, dos au conteneur de fin, dans la falaise ; Fracture, au fond du camion ouvert ; Rupture, dans un conteneur de la Guilde.", "en": "The best hidden: Exposure, at the well on top of the slope; Inside, by the body bag to the right of Karma; Distortion, behind the final container, in the cliff; Fracture, at the back of the open truck; Breakpoint, in a Guild container."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/545485/article/black-ops-7-campaign-all-intel-locations-loremaster-achievement-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/black-ops-7-all-campaign-intel-collectable-locations/"}
+      ]
+    },
+    {
       "achievement": "rex_sp_noharmdone",
       "tip": {"fr": "Tu peux le faire dans la même partie que la fouille complète de la mission. Interroge les habitants sur ce que tu trouves chez eux, sans jamais les frapper.", "en": "You can do it in the same run as the full search of the mission. Question the residents about what you find in their home, and never hit them."},
       "sources": [
