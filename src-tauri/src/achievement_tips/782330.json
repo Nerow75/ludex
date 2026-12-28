@@ -1,0 +1,103 @@
+{
+  "appid": 782330,
+  "game": "DOOM Eternal",
+  "checked": "2026-12-28",
+  "hidden": {
+    "NEW_ACHIEVEMENT_1_0": {"fr": "Apocalypse", "en": "Doomsday"},
+    "NEW_ACHIEVEMENT_1_1": {"fr": "Qu’est-ce qu’il y connaît, DOOM Hunter ?", "en": "The Hunters Became the Hunted"},
+    "NEW_ACHIEVEMENT_1_2": {"fr": "Fracturation interplanétaire", "en": "Interplanetary Fracking"},
+    "NEW_ACHIEVEMENT_1_3": {"fr": "Tu aimes les films de gladiateurs ?", "en": "Thumbs Down"},
+    "NEW_ACHIEVEMENT_1_4": {"fr": "Comme neuf", "en": "Reforged and Refueled"},
+    "NEW_ACHIEVEMENT_1_5": {"fr": "Valérie DamiDOOM", "en": "Nontraditionalist"},
+    "NEW_ACHIEVEMENT_1_6": {"fr": "Iconoclaste", "en": "Iconoclast"},
+    "NEW_ACHIEVEMENT_1_8": {"fr": "Chasseur de trésor", "en": "Treasure Hunter"},
+    "NEW_ACHIEVEMENT_1_24": {"fr": "Rencontre avec son destructeur", "en": "Meet Your Unmaykr"},
+    "NEW_ACHIEVEMENT_2_1": {"fr": "Souffrance torrentielle", "en": "Torrential Pain"},
+    "NEW_ACHIEVEMENT_2_2": {"fr": "Prendre une sphère de vie ou mourir", "en": "To Take a Life Sphere"},
+    "NEW_ACHIEVEMENT_2_3": {"fr": "Changement de régime", "en": "Regime Change"},
+    "NEW_ACHIEVEMENT_2_8": {"fr": "Spéléologue des cristaux", "en": "Crystal Spelunker"},
+    "NEW_ACHIEVEMENT_2_9": {"fr": "Limite franchie", "en": "Cross the Threshold"},
+    "NEW_ACHIEVEMENT_2_10": {"fr": "Jour du seigneur", "en": "Siege the Day"},
+    "NEW_ACHIEVEMENT_2_12": {"fr": "Repose tes poings fatigués", "en": "Rest Your Weary Fists"}
+  },
+  "tips": [
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_9",
+      "tip": {"fr": "Avec ce code, les démons ne laissent plus ni santé ni armure. Les codes ne s'activent que sur une mission déjà terminée : choisis-en une facile, comme la première.", "en": "With this cheat, demons no longer drop health or armor. Cheats only work on a mission you have already finished: pick an easy one, such as the first."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/361287.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/doom-eternal-cheat-codes/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2020/03/guide_doom_eternal_-_all_cheat_codes"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_12",
+      "tip": {"fr": "Santé, armure et munitions s'améliorent avec les cristaux de sentinelle, cachés dans les missions. Ouvre souvent ta carte : les objets proches y apparaissent.", "en": "Health, armor and ammo are upgraded with Sentinel Crystals hidden in the missions. Open your map often: nearby items show up on it."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/361287.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/194594/article/doom-eternal-11-tips-tricks-to-start-demon-slaying-strong-beginners-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_17",
+      "tip": {"fr": "Prends tôt les améliorations d'exploration de l'armure Praetor : elles affichent les objets cachés sur la carte. Tu peux ensuite rejouer les missions où il t'en manque.", "en": "Get the exploration upgrades of the Praetor Suit early: they show hidden items on the map. You can then replay the missions where you missed some."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/361287.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/194594/article/doom-eternal-11-tips-tricks-to-start-demon-slaying-strong-beginners-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/194985/article/doom-eternal-all-collectibles-locations-m9-taras-nabad/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_18",
+      "tip": {"fr": "Prends tôt les améliorations d'exploration de l'armure Praetor : elles affichent les objets cachés sur la carte. Tu peux ensuite rejouer les missions où il t'en manque.", "en": "Get the exploration upgrades of the Praetor Suit early: they show hidden items on the map. You can then replay the missions where you missed some."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/361287.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/194594/article/doom-eternal-11-tips-tricks-to-start-demon-slaying-strong-beginners-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/194985/article/doom-eternal-all-collectibles-locations-m9-taras-nabad/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_19",
+      "tip": {"fr": "Prends tôt les améliorations d'exploration de l'armure Praetor : elles affichent les objets cachés sur la carte. Tu peux ensuite rejouer les missions où il t'en manque.", "en": "Get the exploration upgrades of the Praetor Suit early: they show hidden items on the map. You can then replay the missions where you missed some."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/361287.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/194594/article/doom-eternal-11-tips-tricks-to-start-demon-slaying-strong-beginners-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/194985/article/doom-eternal-all-collectibles-locations-m9-taras-nabad/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_21",
+      "tip": {"fr": "La première se trouve dans la mission 2 et sa clé est cachée tout près, en hauteur. Pas de code de triche : ils bloquent ces portes.", "en": "The first one is in mission 2, with its key hidden nearby, up high. No cheat codes: they lock these gates."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/361287.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/194526/article/doom-eternal-how-to-unlock-the-unmaykr-secret-doom-64-gun-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/194706/article/doom-eternal-all-secrets-items-collectibles-locations-m2-exultia/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_22",
+      "tip": {"fr": "Il y en a six. Si l'une te résiste, continue l'histoire et reviens par la sélection des missions, mieux équipé. Les codes de triche les bloquent.", "en": "There are six. If one is too hard, carry on with the story and come back through mission select, better equipped. Cheat codes lock them."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/361287.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/194526/article/doom-eternal-how-to-unlock-the-unmaykr-secret-doom-64-gun-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_23",
+      "tip": {"fr": "Achète toutes les améliorations d'un module pour faire apparaître son défi, puis rejoue une mission riche en ennemis du bon type. Garde les jetons de maîtrise pour les défis les plus pénibles.", "en": "Buy every upgrade of a mod to reveal its challenge, then replay a mission with plenty of the right enemy. Save Mastery Tokens for the most tedious challenges."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/194527/article/doom-eternal-how-to-farm-weapon-mastery-challenges-easy-upgrades-guide/"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/361287.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_24",
+      "tip": {"fr": "Termine les six Portes du Slayer : chacune te donne une clé.", "en": "Complete all six Slayer Gates: each one gives you a key."},
+      "spoiler": {"fr": "Les six clés ouvrent la cage de l'arme, dans la Forteresse de la Destruction.", "en": "The six keys open the weapon's case in the Fortress of Doom."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/361287.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/194526/article/doom-eternal-how-to-unlock-the-unmaykr-secret-doom-64-gun-guide/"}
+      ]
+    }
+  ]
+}

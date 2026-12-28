@@ -1,0 +1,119 @@
+{
+  "appid": 2680010,
+  "game": "The First Berserker: Khazan",
+  "checked": "2026-12-28",
+  "hidden": {
+    "Boss_01": {"fr": "Tyran des monts givrés", "en": "Ruler of the Frozen Mountain"},
+    "Boss_02": {"fr": "Spectre combatif de l'Outre-Monde", "en": "Netherworld's Phantom of Combat"},
+    "Boss_03": {"fr": "Général du Dragon Berserk", "en": "Berserk Dragon's General"},
+    "Boss_04": {"fr": "Protecteur corrompu", "en": "Fallen Guardian"},
+    "Boss_05": {"fr": "Origine de la mutation", "en": "Origin of the Mutation"},
+    "Boss_06": {"fr": "Massacreur de la citadelle", "en": "Slayer in the Citadel"},
+    "Boss_07": {"fr": "Dévoré par le chaos", "en": "Consumed by Chaos"},
+    "Boss_08": {"fr": "Point de non-retour", "en": "No Turning Back"},
+    "Boss_09": {"fr": "Bête de Linon", "en": "Linon's Beast"},
+    "Boss_10": {"fr": "Retour de la sorcière", "en": "Return of the Witch"},
+    "Boss_11": {"fr": "L'ermite", "en": "Hermit"},
+    "Boss_12": {"fr": "Démon sanguinaire", "en": "Bloodthirsty Fiend"},
+    "Boss_13": {"fr": "Tragédie de Pell Los", "en": "Tragedy of Pell Los"},
+    "Boss_14": {"fr": "Hismar, le Dragon Berserk", "en": "Hismar the Berserk Dragon"},
+    "Boss_15": {"fr": "Souvenirs ternis", "en": "Faded Memories"},
+    "Sub_01": {"fr": "L'Ordre", "en": "The Order"},
+    "Sub_02": {"fr": "Traces d'un duo", "en": "Traces of Two"},
+    "Sub_03": {"fr": "Laboratoire caché", "en": "The Hidden Laboratory"},
+    "Sub_04": {"fr": "Évasion in extremis", "en": "Desperate Escape"},
+    "Sub_05": {"fr": "Le passé de Reese", "en": "Reese's Past"},
+    "Sub_06": {"fr": "Instrument de l'Outre-Monde", "en": "Tool of the Netherworld"},
+    "Sub_07": {"fr": "L'épreuve de l'épée", "en": "Trial of the Sword"},
+    "Sub_08": {"fr": "Xilence l'humain", "en": "Human Xilence"},
+    "Sub_09": {"fr": "Loyauté inébranlable", "en": "Undying Loyalty"},
+    "Complete_01": {"fr": "Chant de la vengeance", "en": "The Bard's Lamentations"},
+    "Complete_02": {"fr": "Amateur de pots", "en": "Jar Enthusiast"},
+    "Complete_03": {"fr": "Allié de l'Outre-Monde", "en": "Agent of the Netherworld"},
+    "Complete_04": {"fr": "Le passé d'Ozma", "en": "Ozma's Past"},
+    "Ending_03": {"fr": "THE FIRST BERSERKER", "en": "THE FIRST BERSERKER"}
+  },
+  "tips": [
+    {
+      "achievement": "Boss_01",
+      "tip": {"fr": "Apprends à parer juste au bon moment : ses coups vident alors son endurance. Ses prises ne se bloquent pas, il faut les esquiver.", "en": "Learn to guard at the very last moment: that drains its stamina. Its grabs cannot be blocked, you have to dodge them."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/the-first-berserker-khazan-how-to-beat-yetuga/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/the-first-berserker-khazan-guide-15-essential-tips-and-tricks"}
+      ]
+    },
+    {
+      "achievement": "Boss_02",
+      "tip": {"fr": "Pare ses enchaînements au dernier moment pour vider son endurance, et esquive sa prise dès que tu entends son signal.", "en": "Guard its combos at the last moment to drain its stamina, and dodge its grab as soon as you hear the cue."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/the-first-berserker-khazan-how-to-beat-blade-phantom/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/the-first-berserker-khazan-guide-15-essential-tips-and-tricks"}
+      ]
+    },
+    {
+      "achievement": "Boss_05",
+      "tip": {"fr": "Le poison est le vrai danger. Emporte des potions de purification : elles servent plus que celles de résistance.", "en": "Poison is the real danger. Bring cleansing potions: they help more than the resistance ones."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/aratra-boss-fight-guide-first-berserker-khazan/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/the-first-berserker-khazan-guide-15-essential-tips-and-tricks"}
+      ]
+    },
+    {
+      "achievement": "Complete_03",
+      "tip": {"fr": "Chaque âmelite brisée compte tout de suite, même si tu quittes la mission. La carte du monde montre combien il en reste par lieu.", "en": "Each Soulstone you break counts right away, even if you leave the mission. The world map shows how many are left in each place."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-soulstones-locations-the-first-berserker-khazan/"},
+        {"name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/the-first-berserker-khazan/guias-y-trucos/como-conseguir-final-verdadero-the-first-berserker-khazan-que-desafio-que-merece-pena-hacer"}
+      ]
+    },
+    {
+      "achievement": "Complete_04",
+      "missable": true,
+      "tip": {"fr": "Il faut trouver les 15 pages de son journal avant la dernière mission. Choisis un point de repos sur la carte : il indique s'il en manque une.", "en": "You have to find all 15 pages of this diary before the last mission. Pick a rest point on the map: it shows whether one is missing."},
+      "sources": [
+        {"name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/the-first-berserker-khazan/guias-y-trucos/como-conseguir-final-verdadero-the-first-berserker-khazan-que-desafio-que-merece-pena-hacer"},
+        {"name": "Millenium", "url": "https://www.millenium.org/news/423649.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-first-berserker-khazan-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "Sub_10",
+      "missable": true,
+      "tip": {"fr": "Reparle à tout le monde dans ton refuge après chaque mission, c'est là qu'elles apparaissent. Finis-les avant la dernière mission.", "en": "Talk to everyone in your hideout after each mission, that is where they show up. Finish them before the last mission."},
+      "sources": [
+        {"name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/the-first-berserker-khazan/guias-y-trucos/como-conseguir-final-verdadero-the-first-berserker-khazan-que-desafio-que-merece-pena-hacer"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-first-berserker-khazan-trophaeen-guide/"},
+        {"name": "Millenium", "url": "https://www.millenium.org/news/423649.html"}
+      ]
+    },
+    {
+      "achievement": "Ending_01",
+      "missable": true,
+      "tip": {"fr": "Il faut finir le jeu une fois en Facile et une fois en Normal. Commence en Normal : tu peux baisser la difficulté, mais pas la remonter.", "en": "You have to finish the game once on Easy and once on Normal. Start on Normal: you can lower the difficulty, but not raise it again."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-first-berserker-khazan-trophaeen-guide/"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423157.html"}
+      ]
+    },
+    {
+      "achievement": "Ending_02",
+      "missable": true,
+      "tip": {"fr": "Il faut finir le jeu une fois en Facile et une fois en Normal. Commence en Normal : tu peux baisser la difficulté, mais pas la remonter.", "en": "You have to finish the game once on Easy and once on Normal. Start on Normal: you can lower the difficulty, but not raise it again."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-first-berserker-khazan-trophaeen-guide/"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/423157.html"}
+      ]
+    },
+    {
+      "achievement": "Ending_03",
+      "missable": true,
+      "tip": {"fr": "Prépare-la avant la dernière mission : toutes les missions annexes et les 15 pages du journal. Ensuite, un choix de dialogue s'ajoute.", "en": "Prepare it before the last mission: every bonus mission and all 15 diary pages. A new dialogue choice then appears."},
+      "spoiler": {"fr": "Dans le Palais impérial, parle à Daphrona et choisis « Je veux connaître la vérité ». Le dernier boss a alors une phase de plus. Après sa défaite, examine les objets de la maison.", "en": "In the Imperial Palace, talk to Daphrona and choose to know the truth. The last boss then has one more phase. After the win, examine the objects in the house."},
+      "sources": [
+        {"name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/the-first-berserker-khazan/guias-y-trucos/como-conseguir-final-verdadero-the-first-berserker-khazan-que-desafio-que-merece-pena-hacer"},
+        {"name": "Millenium", "url": "https://www.millenium.org/news/423649.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-first-berserker-khazan-trophaeen-guide/"}
+      ]
+    }
+  ]
+}

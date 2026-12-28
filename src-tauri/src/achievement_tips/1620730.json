@@ -1,7 +1,7 @@
 {
   "appid": 1620730,
   "game": "Hell is Us",
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "hidden": {
     "LoadoutMaxGrade": {"fr": "Armé jusqu'aux dents", "en": "To the Teeth"},
     "Research_CivilWar_AllItems": {"fr": "Correspondant de guerre", "en": "War Correspondent"},
@@ -23,10 +23,20 @@
   "tips": [
     {
       "achievement": "GoodDeeds_Step02",
-      "tip": {"fr": "Il y en a 26. Fais-les dès que tu les croises, au fil de l'histoire, sans les remettre à la fin.", "en": "There are 26. Do them as you come across them during the story instead of leaving them for the end."},
+      "missable": true,
+      "tip": {"fr": "Il y en a 26, et certaines échouent si tu avances trop dans l'histoire. Fais-les dès que tu les croises, sans les remettre à la fin.", "en": "There are 26, and some of them fail if you go too far in the story. Do them as soon as you come across them, not at the end."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hell-is-us-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"},
-        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-good-deed-guides-for-man-of-the-people-trophy-hell-is-us/"}
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-good-deed-guides-for-man-of-the-people-trophy-hell-is-us/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/hell-is-us-guide-good-deeds/"}
+      ]
+    },
+    {
+      "achievement": "Mystery_Step02",
+      "tip": {"fr": "Fouille et lis chaque note : c'est souvent elle qui lance un mystère ou en donne la clé. Garde une capture des codes et des indices.", "en": "Search and read every note: it is often what starts a mystery or gives its key. Keep a screenshot of codes and clues."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-mystery-solutions-for-the-super-sleuth-trophy-hell-is-us/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/hell-is-us-10-crucial-tips-you-need-to-know-before-you-start/"}
       ]
     },
     {
@@ -35,6 +45,62 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hell-is-us-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-missables-and-points-of-no-return-in-hell-is-us/"}
+      ]
+    },
+    {
+      "achievement": "WeaponMaxUpgrade_AllWeapons_Once",
+      "tip": {"fr": "Il y a quatre types d'armes. Une arme progresse seulement quand tu t'en sers, puis se renforce chez le forgeron : fais-les tourner.", "en": "There are four weapon types. A weapon only grows when you use it, then gets upgraded at the blacksmith: rotate between them."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hell-is-us-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/hell-is-us-all-weapons-where-to-find-them-and-how-to-upgrade/"}
+      ]
+    },
+    {
+      "achievement": "Research_CivilWar_AllItems",
+      "tip": {"fr": "Fais étudier chaque objet de recherche que tu trouves : les six catégories avancent ensemble. Regarde dans les coffres et autour des boucles temporelles.", "en": "Have every research item you find studied: the six categories move forward together. Look in chests and around the timeloops."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hell-is-us-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-research-item-locations-for-well-read-trophy-hell-is-us/"}
+      ]
+    },
+    {
+      "achievement": "Research_Hadea_AllItems",
+      "tip": {"fr": "Fais étudier chaque objet de recherche que tu trouves : les six catégories avancent ensemble. Regarde dans les coffres et autour des boucles temporelles.", "en": "Have every research item you find studied: the six categories move forward together. Look in chests and around the timeloops."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hell-is-us-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-research-item-locations-for-well-read-trophy-hell-is-us/"}
+      ]
+    },
+    {
+      "achievement": "Research_Conspiracy_AllItems",
+      "tip": {"fr": "Fais étudier chaque objet de recherche que tu trouves : les six catégories avancent ensemble. Regarde dans les coffres et autour des boucles temporelles.", "en": "Have every research item you find studied: the six categories move forward together. Look in chests and around the timeloops."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hell-is-us-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-research-item-locations-for-well-read-trophy-hell-is-us/"}
+      ]
+    },
+    {
+      "achievement": "Research_OrderOfTheEye_AllItems",
+      "tip": {"fr": "Fais étudier chaque objet de recherche que tu trouves : les six catégories avancent ensemble. Regarde dans les coffres et autour des boucles temporelles.", "en": "Have every research item you find studied: the six categories move forward together. Look in chests and around the timeloops."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hell-is-us-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-research-item-locations-for-well-read-trophy-hell-is-us/"}
+      ]
+    },
+    {
+      "achievement": "Research_LymbicInvasions_AllItem",
+      "tip": {"fr": "Fais étudier chaque objet de recherche que tu trouves : les six catégories avancent ensemble. Regarde dans les coffres et autour des boucles temporelles.", "en": "Have every research item you find studied: the six categories move forward together. Look in chests and around the timeloops."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hell-is-us-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-research-item-locations-for-well-read-trophy-hell-is-us/"}
+      ]
+    },
+    {
+      "achievement": "Research_Vigil_AllItems",
+      "tip": {"fr": "Fais étudier chaque objet de recherche que tu trouves : les six catégories avancent ensemble. Regarde dans les coffres et autour des boucles temporelles.", "en": "Have every research item you find studied: the six categories move forward together. Look in chests and around the timeloops."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hell-is-us-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-research-item-locations-for-well-read-trophy-hell-is-us/"}
       ]
     },
     {
@@ -56,12 +122,31 @@
       ]
     },
     {
+      "achievement": "LymbicSkills_All_AllSpheres",
+      "tip": {"fr": "Il y en a 25 différents. Beaucoup sont la récompense d'une boucle temporelle, d'un mystère ou d'une bonne action : finis tout cela d'abord.", "en": "There are 25 different ones. Many are the reward for a timeloop, a mystery or a good deed: finish all of those first."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hell-is-us-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/hell-is-us-guide-all-75-glyph-locations"}
+      ]
+    },
+    {
       "achievement": "Relics_Part02",
       "tip": {"fr": "Il y en a 29. Fermer les boucles temporelles en rapporte une partie.", "en": "There are 29. Closing Timeloops gives you some of them."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hell-is-us-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/hell-is-us-relics-all-relic-locations-and-effects/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-missables-and-points-of-no-return-in-hell-is-us/"}
+      ]
+    },
+    {
+      "achievement": "VacationsAtTheLake",
+      "missable": true,
+      "tip": {"fr": "Tout se joue bien avant la fin : aide les habitants du premier village dès que tu le peux.", "en": "It is all decided long before the end: help the people of the first village as soon as you can."},
+      "spoiler": {"fr": "Deux bonnes actions comptent : sauver Halie Tellah en lui apportant la photo de classe, et libérer le chien Max puis porter son collier au couple âgé. Fais-les avant que l'histoire ne change le village.", "en": "Two good deeds matter: saving Halie Tellah by bringing her the classroom photo, and freeing the dog Max, then taking his collar to the elderly couple. Do both before the story changes the village."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hell-is-us-how-to-ensure-all-possible-npcs-end-up-at-lake-cynon"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/hell-is-us-guide-good-deeds/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-good-deed-guides-for-man-of-the-people-trophy-hell-is-us/"}
       ]
     }
   ]

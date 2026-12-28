@@ -1,7 +1,7 @@
 {
   "appid": 990080,
   "game": "Hogwarts Legacy",
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "hidden": {
     "PFA_1": {"fr": "Une Répartition fracassante", "en": "The Sort Who Makes an Entrance"},
     "PFA_2": {"fr": "L'étoffe d'un héros", "en": "The Toast of the Town"},
@@ -59,6 +59,32 @@
       ]
     },
     {
+      "achievement": "PFA_9",
+      "tip": {"fr": "Continue les quêtes annexes de Deek, dans la Salle sur Demande : c'est la dernière de la série.", "en": "Keep doing Deek's side quests in the Room of Requirement: it is the last one of the series."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/hogwarts-legacy-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
+      "achievement": "PFA_14",
+      "tip": {"fr": "Finis l'histoire, puis monte au niveau 34 : la dernière quête s'ouvre alors.", "en": "Finish the story, then reach level 34: the last quest opens then."},
+      "spoiler": {"fr": "Une cérémonie a lieu dans la Grande Salle, et c'est ta maison qui gagne.", "en": "A ceremony takes place in the Great Hall, and your house wins."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/hogwarts-legacy-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-win-house-cup-hogwarts-legacy/"},
+        {"name": "VGKami", "url": "https://vgkami.com/hogwarts-legacy-where-to-find-every-battle-arena/"}
+      ]
+    },
+    {
+      "achievement": "PFA_19",
+      "tip": {"fr": "Il y a trois courses. Après chacune, achète l'amélioration de balai : elle ouvre la suivante et la rend plus facile.", "en": "There are three races. After each one, buy the broom upgrade: it opens the next one and makes it easier."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/beat-imelda-hogwarts-legacy/"}
+      ]
+    },
+    {
       "achievement": "PFA_20",
       "tip": {"fr": "Aucune quête annexe ne disparaît : tu peux toutes les finir après l'histoire.", "en": "No side quest disappears: you can finish them all after the story."},
       "sources": [
@@ -67,11 +93,37 @@
       ]
     },
     {
+      "achievement": "PFA_21",
+      "tip": {"fr": "Ouvre l'onglet des défis dans le menu et choisis-en un seul à pousser jusqu'au bout. Ceux de combat avancent tout seuls en jouant.", "en": "Open the challenges tab in the menu and pick a single one to push to the end. The combat ones move forward on their own as you play."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/all-challenges-hogwarts-legacy/"}
+      ]
+    },
+    {
       "achievement": "PFA_24",
       "tip": {"fr": "Il te faut le métier à tisser enchanté de la Salle sur Demande, obtenu dans l'histoire, et des matériaux récoltés sur les créatures.", "en": "You need the Enchanted Loom in the Room of Requirement, which you get in the story, and materials gathered from beasts."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
         {"name": "Alucare", "url": "https://www.alucare.fr/en/hogwarts-legacy-how-to-upgrade-gear/"}
+      ]
+    },
+    {
+      "achievement": "PFA_25",
+      "tip": {"fr": "Achète une mandragore à la boutique de plantes de Pré-au-Lard, ou fais-la pousser en dix minutes. Lance-la au milieu d'un groupe pour en étourdir plusieurs.", "en": "Buy a mandrake at the plant shop in Hogsmeade, or grow one in ten minutes. Use it in the middle of a group to stun several at once."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mandrake-locations-hogwarts-legacy/"},
+        {"name": "VGKami", "url": "https://vgkami.com/hogwarts-legacy-where-to-find-mandrakes/"}
+      ]
+    },
+    {
+      "achievement": "PFA_26",
+      "tip": {"fr": "Il faut un mâle et une femelle de chaque race dans le même vivarium, avec un enclos de reproduction. Compte une demi-heure par naissance.", "en": "You need a male and a female of each kind in the same vivarium, with a breeding pen. Allow half an hour per birth."},
+      "spoiler": {"fr": "Le phénix ne se reproduit pas : il ne compte pas ici.", "en": "The phoenix cannot breed: it does not count here."},
+      "sources": [
+        {"name": "Alucare", "url": "https://www.alucare.fr/en/hogwarts-legacy-how-to-breed-animals/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/440485/article/hogwarts-legacy-how-to-catch-all-13-magical-beasts-100-vivarium-collection-guide/"}
       ]
     },
     {
@@ -116,11 +168,37 @@
       ]
     },
     {
+      "achievement": "PFA_36",
+      "tip": {"fr": "Deux arènes suffisent : la troisième, celle des forces du Mal, était un bonus de précommande et ne compte pas.", "en": "Two arenas are enough: the third one, the Dark Arts arena, was a pre-order bonus and does not count."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/hogwarts-legacy-where-to-find-every-battle-arena/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/hogwarts-legacy-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "PFA_37",
       "tip": {"fr": "Il y a 95 épreuves. Garde toujours de la mauve douce sur toi : il en faut pour démarrer chacune.", "en": "There are 95 trials. Always carry mallowsweet: you need some to start each one."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-all-merlin-trials-locations-and-how-to-solve-them"},
         {"name": "VGKami", "url": "https://vgkami.com/hogwarts-legacy-merlin-trials-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/hogwarts-legacy-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "PFA_39",
+      "tip": {"fr": "L'histoire t'y mène, mais tu peux y aller avant. On ne peut pas survoler la montagne : il faut passer par une grotte pleine de gobelins.", "en": "The story takes you there, but you can go earlier. You cannot fly over the mountain: you have to go through a cave full of goblins."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/poidsear-coast-hogwarts-legacy/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/hogwarts-legacy-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
+      "achievement": "PFA_40",
+      "tip": {"fr": "Il y en a 33 et tu ne peux les ramasser que la nuit. Ouvre la carte pour faire passer le temps si tu en trouves une en plein jour.", "en": "There are 33 and you can only pick them up at night. Open the map to pass the time if you find one in broad daylight."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/hogwarts-legacy-all-demiguise-statues/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/hogwarts-legacy-demiguise-statue-locations/"},
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/hogwarts-legacy-trophy-guide/"}
       ]
     },
@@ -133,11 +211,28 @@
       ]
     },
     {
+      "achievement": "PFA_42",
+      "tip": {"fr": "Choisis un combat avec beaucoup d'ennemis, comme une arène, que tu peux recommencer. Enchaîne le sort de base et évite de te faire toucher.", "en": "Pick a fight with a lot of enemies, such as an arena, which you can repeat. Chain the basic cast and avoid getting hit."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/hogwarts-legacy-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
       "achievement": "PFA_43",
       "tip": {"fr": "Il y a 34 sortes d'ennemis à toucher. Garde une charge de magie ancienne pour chaque nouvelle créature.", "en": "There are 34 kinds of enemies to hit. Keep a charge of ancient magic for each new creature."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/hogwarts-legacy-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "PFA_45",
+      "tip": {"fr": "Les arènes de combat sont ta meilleure source d'expérience et se recommencent sans limite. Les quêtes annexes et les pages du guide en donnent aussi.", "en": "Battle arenas are your best source of experience and can be repeated without limit. Side quests and field guide pages give some too."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/level-up-fast-hogwarts-legacy/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/hogwarts-legacy-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "VGKami", "url": "https://vgkami.com/hogwarts-legacy-where-to-find-every-battle-arena/"}
       ]
     }
   ]

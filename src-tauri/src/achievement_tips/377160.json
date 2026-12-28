@@ -1,0 +1,225 @@
+{
+  "appid": 377160,
+  "game": "Fallout 4",
+  "checked": "2026-12-28",
+  "hidden": {
+    "NEW_ACHIEVEMENT_1_0": {"fr": "La guerre ne meurt jamais", "en": "War Never Changes"},
+    "NEW_ACHIEVEMENT_2_0": {"fr": "L'appel de la liberté", "en": "When Freedom Calls"},
+    "NEW_ACHIEVEMENT_3_0": {"fr": "Détective en péril", "en": "Unlikely Valentine"},
+    "NEW_ACHIEVEMENT_4_0": {"fr": "Retrouvailles", "en": "Reunions"},
+    "NEW_ACHIEVEMENT_5_0": {"fr": "Souvenirs, souvenirs", "en": "Dangerous Minds"},
+    "NEW_ACHIEVEMENT_6_0": {"fr": "La proie et le chasseur", "en": "Hunter/Hunted"},
+    "NEW_ACHIEVEMENT_7_0": {"fr": "Au niveau moléculaire", "en": "The Molecular Level"},
+    "NEW_ACHIEVEMENT_8_0": {"fr": "Le choix du nucléaire", "en": "The Nuclear Option"},
+    "NEW_ACHIEVEMENT_9_0": {"fr": "Au cœur de l'Institut", "en": "Institutionalized"},
+    "NEW_ACHIEVEMENT_10_0": {"fr": "L'humanité redéfinie", "en": "Mankind-Redefined"},
+    "NEW_ACHIEVEMENT_11_0": {"fr": "Mise en marche", "en": "Powering Up"},
+    "NEW_ACHIEVEMENT_12_0": {"fr": "Une famille nucléaire", "en": "Nuclear Family"},
+    "NEW_ACHIEVEMENT_13_0": {"fr": "La première étape", "en": "The First Step"},
+    "NEW_ACHIEVEMENT_14_0": {"fr": "La raison du plus fort", "en": "Taking Independence"},
+    "NEW_ACHIEVEMENT_15_0": {"fr": "Les vieux canons", "en": "Old Guns"},
+    "NEW_ACHIEVEMENT_16_0": {"fr": "Semper Invicta", "en": "Semper Invicta"},
+    "NEW_ACHIEVEMENT_17_0": {"fr": "Une trahison aveugle", "en": "Blind Betrayal"},
+    "NEW_ACHIEVEMENT_18_0": {"fr": "Ad Victoriam", "en": "Ad Victoriam"},
+    "NEW_ACHIEVEMENT_19_0": {"fr": "Le train de tes injures...", "en": "Tradecraft"},
+    "NEW_ACHIEVEMENT_20_0": {"fr": "L'espion sous terre", "en": "Underground Undercover"},
+    "NEW_ACHIEVEMENT_21_0": {"fr": "Opération Lumière rouge", "en": "Rockets' Red Glare"},
+    "NEW_ACHIEVEMENT_22_0": {"fr": "Sanctuary", "en": "Sanctuary"},
+    "NEW_ACHIEVEMENT_23_0": {"fr": "Organisateur de communautés", "en": "Community Organizer"},
+    "NEW_ACHIEVEMENT_24_0": {"fr": "Chef bienveillant", "en": "Benevolent Leader"},
+    "NEW_ACHIEVEMENT_25_0": {"fr": "Flingue à louer", "en": "Gun-For-Hire"},
+    "NEW_ACHIEVEMENT_26_0": {"fr": "Mercenaire", "en": "Mercenary"},
+    "NEW_ACHIEVEMENT_27_0": {"fr": "Récupérateur de génie", "en": "Scavver"},
+    "NEW_ACHIEVEMENT_28_0": {"fr": "Ce qui est à toi est à moi", "en": "What's Yours Is Mine"},
+    "NEW_ACHIEVEMENT_29_0": {"fr": "Le pire cauchemar de RobCo", "en": "RobCo's Worst Nightmare"},
+    "NEW_ACHIEVEMENT_30_0": {"fr": "Armé et Dangereux", "en": "Armed and Dangerous"},
+    "NEW_ACHIEVEMENT_31_0": {"fr": "Bricolage en Terres désolées", "en": "Wasteland D.I.Y."},
+    "NEW_ACHIEVEMENT_32_0": {"fr": "Jamais sans les autres", "en": "Never Go It Alone"},
+    "NEW_ACHIEVEMENT_33_0": {"fr": "Adorable", "en": "Lovable"},
+    "NEW_ACHIEVEMENT_34_0": {"fr": "Construire pour mieux réparer", "en": "Fix-Er-Upper"},
+    "NEW_ACHIEVEMENT_35_0": {"fr": "Futur rétro", "en": "Future Retro"},
+    "NEW_ACHIEVEMENT_36_0": {"fr": "David contre Goliath", "en": "…The Harder They Fall"},
+    "NEW_ACHIEVEMENT_37_0": {"fr": "Walker Commonwealth Ranger", "en": "Ranger Corps"},
+    "NEW_ACHIEVEMENT_38_0": {"fr": "Vive la presse papier", "en": "Print's Not Dead"},
+    "NEW_ACHIEVEMENT_39_0": {"fr": "Le retour du farceur", "en": "Prankster's Return"},
+    "NEW_ACHIEVEMENT_40_0": {"fr": "Bourreau de travail", "en": "Masshole"},
+    "NEW_ACHIEVEMENT_41_0": {"fr": "Un chasseur sachant chasser", "en": "Animal Control"},
+    "NEW_ACHIEVEMENT_42_0": {"fr": "Home run !", "en": "Homerun!"},
+    "NEW_ACHIEVEMENT_43_0": {"fr": "Touch-down !", "en": "Touchdown!"},
+    "NEW_ACHIEVEMENT_44_0": {"fr": "Ce ne sont pas des poupées...", "en": "They're Not Dolls…"},
+    "NEW_ACHIEVEMENT_45_0": {"fr": "... Ce sont des figurines !", "en": "…They're Action Figures"},
+    "NEW_ACHIEVEMENT_46_0": {"fr": "Né pour survivre", "en": "Born Survivor"},
+    "NEW_ACHIEVEMENT_47_0": {"fr": "Citoyen du Commonwealth", "en": "Commonwealth Citizen"},
+    "NEW_ACHIEVEMENT_48_0": {"fr": "Vagabond inarrêtable", "en": "Unstoppable Wanderer"},
+    "NEW_ACHIEVEMENT_49_0": {"fr": "Légende des Terres désolées", "en": "Legend Of The Wastes"},
+    "NEW_ACHIEVEMENT_50_0": {"fr": "Préparé pour l'avenir", "en": "Prepared for the Future"},
+    "NEW_ACHIEVEMENT_51_0": {"fr": "Menace mécanique", "en": "Mechanical Menace"},
+    "NEW_ACHIEVEMENT_52_0": {"fr": "Chasseur de tête", "en": "Headhunting"},
+    "NEW_ACHIEVEMENT_53_0": {"fr": "Restaurer l'ordre", "en": "Restoring Order"},
+    "NEW_ACHIEVEMENT_54_0": {"fr": "Chasseur de robot", "en": "Robot Hunter"},
+    "NEW_ACHIEVEMENT_55_0": {"fr": "Roi des jouets", "en": "The Most Toys"},
+    "NEW_ACHIEVEMENT_56_0": {"fr": "Docile", "en": "Docile"},
+    "NEW_ACHIEVEMENT_57_0": {"fr": "Instigateur", "en": "Instigator"},
+    "NEW_ACHIEVEMENT_58_0": {"fr": "Trappeur", "en": "Trapper"},
+    "NEW_ACHIEVEMENT_59_0": {"fr": "Loin de la maison", "en": "Far From Home"},
+    "NEW_ACHIEVEMENT_60_0": {"fr": "À votre place", "en": "Where You Belong"},
+    "NEW_ACHIEVEMENT_61_0": {"fr": "La vie devrait être comme ça", "en": "The Way Life Should Be"},
+    "NEW_ACHIEVEMENT_62_0": {"fr": "Purger la terre", "en": "Cleansing The Land"},
+    "NEW_ACHIEVEMENT_63_0": {"fr": "Près de chez moi", "en": "Close To Home"},
+    "NEW_ACHIEVEMENT_64_0": {"fr": "L'Almanach des insulaires", "en": "The Islander's Almanac"},
+    "NEW_ACHIEVEMENT_65_0": {"fr": "Bonne pêche", "en": "Hooked"},
+    "NEW_ACHIEVEMENT_66_0": {"fr": "Tourisme en Nouvelle-Angleterre", "en": "New England Vacationer"},
+    "NEW_ACHIEVEMENT_67_0": {"fr": "Repousser le brouillard", "en": "Push Back The Fog"},
+    "NEW_ACHIEVEMENT_68_0": {"fr": "Ajoutez une pincée de sel marin", "en": "Just Add Saltwater"},
+    "NEW_ACHIEVEMENT_69_0": {"fr": "Exhibition", "en": "Show Off"},
+    "NEW_ACHIEVEMENT_70_0": {"fr": "Condamnation", "en": "Time Out"},
+    "NEW_ACHIEVEMENT_71_0": {"fr": "Production de masse", "en": "Mass Production"},
+    "NEW_ACHIEVEMENT_72_0": {"fr": "Supervision", "en": "Oversight"},
+    "NEW_ACHIEVEMENT_73_0": {"fr": "Une vie meilleure sous terre", "en": "Better Living Underground"},
+    "NEW_ACHIEVEMENT_74_0": {"fr": "Résident d'abri", "en": "Vault Dweller"},
+    "NEW_ACHIEVEMENT_75_0": {"fr": "Piller par passion", "en": "Raiding for a Living"},
+    "NEW_ACHIEVEMENT_76_0": {"fr": "Meurtriothéquaire", "en": "Diebrarian"},
+    "NEW_ACHIEVEMENT_77_0": {"fr": "Créateur de saveurs", "en": "Beverageer"},
+    "NEW_ACHIEVEMENT_78_0": {"fr": "Prise de contrôle", "en": "Hostile Takeover"},
+    "NEW_ACHIEVEMENT_79_0": {"fr": "Le plein de sucre", "en": "All Sugared Up"},
+    "NEW_ACHIEVEMENT_80_0": {"fr": "Gros lot", "en": "Eyes on the Prize"},
+    "NEW_ACHIEVEMENT_81_0": {"fr": "Un petit tour", "en": "Taken for a Ride"},
+    "NEW_ACHIEVEMENT_82_0": {"fr": "La grande visite", "en": "The Grand Tour"},
+    "NEW_ACHIEVEMENT_83_0": {"fr": "Doux foyer", "en": "Home Sweet Home"},
+    "NEW_ACHIEVEMENT_84_0": {"fr": "Jeux d'influence", "en": "Power Play"}
+  },
+  "tips": [
+    {
+      "achievement": "NEW_ACHIEVEMENT_10_0",
+      "missable": true,
+      "tip": {"fr": "Aider les ennemis de ce groupe te ferme ses quêtes pour de bon. Garde une sauvegarde à part avant chaque grand choix.", "en": "Helping this group's enemies closes its quests for good. Keep a separate save before every big choice."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/413354.html"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/413350.html"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/fallout-4-mega-guide-factions-and-companions"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_11_0",
+      "missable": true,
+      "tip": {"fr": "Aider les ennemis de ce groupe te ferme ses quêtes pour de bon. Garde une sauvegarde à part avant chaque grand choix.", "en": "Helping this group's enemies closes its quests for good. Keep a separate save before every big choice."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/413354.html"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/413350.html"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/fallout-4-mega-guide-factions-and-companions"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_12_0",
+      "missable": true,
+      "tip": {"fr": "Aider les ennemis de ce groupe te ferme ses quêtes pour de bon. Garde une sauvegarde à part avant chaque grand choix.", "en": "Helping this group's enemies closes its quests for good. Keep a separate save before every big choice."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/413354.html"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/413350.html"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/fallout-4-mega-guide-factions-and-companions"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_13_0",
+      "tip": {"fr": "Aide Preston Garvey à Concord, puis suis son groupe jusqu'à ta ville d'origine et reparle-lui.", "en": "Help Preston Garvey in Concord, then follow his group to your home town and talk to him again."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/fallout-4-mega-guide-factions-and-companions"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/413329.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_16_0",
+      "tip": {"fr": "Capte le signal militaire AF95 avec ton Pip-Boy, puis va au poste de police de Cambridge et aide le paladin Danse.", "en": "Pick up the military signal AF95 on your Pip-Boy, then go to the Cambridge police station and help Paladin Danse."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/fallout-4-mega-guide-factions-and-companions"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/413046.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_17_0",
+      "missable": true,
+      "tip": {"fr": "Avancer avec une faction finit par te fermer les quêtes des autres. Garde une sauvegarde à part avant chaque grand choix.", "en": "Moving forward with one faction ends up closing the quests of the others. Keep a separate save before every big choice."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/413354.html"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/fallout-4-mega-guide-factions-and-companions"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_18_0",
+      "missable": true,
+      "tip": {"fr": "Avancer avec une faction finit par te fermer les quêtes des autres. Garde une sauvegarde à part avant chaque grand choix.", "en": "Moving forward with one faction ends up closing the quests of the others. Keep a separate save before every big choice."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/413354.html"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/fallout-4-mega-guide-factions-and-companions"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_19_0",
+      "tip": {"fr": "Commence par la quête « Le Chemin de la Liberté » : ses indices mènent au quartier général caché. La mission qui suit te fait entrer dans le groupe.", "en": "Start with the \"Road to Freedom\" quest: its clues lead to the hidden headquarters. The mission that follows gets you into the group."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/fallout-4-mega-guide-factions-and-companions"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/413325.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_20_0",
+      "missable": true,
+      "tip": {"fr": "Avancer avec une faction finit par te fermer les quêtes des autres. Garde une sauvegarde à part avant chaque grand choix.", "en": "Moving forward with one faction ends up closing the quests of the others. Keep a separate save before every big choice."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/413354.html"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/fallout-4-mega-guide-factions-and-companions"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_21_0",
+      "missable": true,
+      "tip": {"fr": "Avancer avec une faction finit par te fermer les quêtes des autres. Garde une sauvegarde à part avant chaque grand choix.", "en": "Moving forward with one faction ends up closing the quests of the others. Keep a separate save before every big choice."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/413354.html"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/fallout-4-mega-guide-factions-and-companions"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_24_0",
+      "tip": {"fr": "Donne à tous de l'eau, de la nourriture, un lit et une bonne défense, puis des commerces. Reste ensuite sur place : le bonheur monte lentement.", "en": "Give everyone water, food, a bed and a strong defence, then add shops. After that, stay there: happiness climbs slowly."},
+      "spoiler": {"fr": "Avec Vault-Tec Workshop, deux colons suffisent dans l'abri 88 : les machines de la superviseure remplacent les commerces.", "en": "With Vault-Tec Workshop, two settlers are enough in Vault 88: the overseer's machines replace the shops."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/news/fallout-4-benevolent-leader-guide-build-maximum-happiness-in-a-settlement/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/67787/article/fallout-4-vault-tec-get-100-settlement-happiness-the-easy-way/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_32_0",
+      "tip": {"fr": "Plusieurs se trouvent tôt : Codsworth dans ta ville d'origine, Canigou près de la station Red Rocket et le paladin Danse au poste de police de Cambridge.", "en": "Several can be found early: Codsworth in your home town, Dogmeat near the Red Rocket station and Paladin Danse at the Cambridge police station."},
+      "spoiler": {"fr": "Ensuite, cherche Hancock et MacCready à Goodneighbor, et Curie dans l'abri 81.", "en": "Then look for Hancock and MacCready in Goodneighbor, and Curie in Vault 81."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/215107.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/31624/article/fallout-4-guide-how-to-build-companion-relationships/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_33_0",
+      "tip": {"fr": "Voyage avec quelqu'un qui aime ta façon de jouer. Codsworth est un bon choix si tu es généreux : il aime que tu aides les gens.", "en": "Travel with someone who likes the way you play. Codsworth is a good pick if you are generous: he likes it when you help people."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/215107.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/31624/article/fallout-4-guide-how-to-build-companion-relationships/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_44_0",
+      "tip": {"fr": "Il y en a 20 dans tout le jeu, donc aucune en trop. Deux sont sur ton chemin dans l'histoire : au Musée de la Liberté à Concord et à Fort Hagen.", "en": "There are 20 in the whole game, so none to spare. Two are on your way in the story: the Museum of Freedom in Concord and Fort Hagen."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/fallout-4-all-bobbleheads-locations"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/fallout-4-bobblehead-locations-and-associated-perks-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_45_0",
+      "tip": {"fr": "Il y en a 20 dans tout le jeu, donc aucune en trop. Deux sont sur ton chemin dans l'histoire : au Musée de la Liberté à Concord et à Fort Hagen.", "en": "There are 20 in the whole game, so none to spare. Two are on your way in the story: the Museum of Freedom in Concord and Fort Hagen."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/fallout-4-all-bobbleheads-locations"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/fallout-4-bobblehead-locations-and-associated-perks-guide/"}
+      ]
+    }
+  ]
+}

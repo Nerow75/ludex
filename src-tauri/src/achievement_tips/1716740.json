@@ -1,0 +1,82 @@
+{
+  "appid": 1716740,
+  "game": "Starfield",
+  "checked": "2026-12-28",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "11",
+      "tip": {"fr": "À New Atlantis, va au quartier MAST et parle à John Tuala dans le grand bâtiment de l'UC. Aucune faction n'en ferme une autre : tu peux toutes les rejoindre dans la même partie.", "en": "In New Atlantis, go to the MAST District and talk to John Tuala in the large UC building. No faction locks out another: you can join them all in one playthrough."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/473992/article/starfield-how-to-join-all-factions/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/join-uc-vanguard-starfield/"}
+      ]
+    },
+    {
+      "achievement": "17",
+      "tip": {"fr": "Remplis une candidature sur l'une des bornes Ryujin, présentes dans plusieurs grandes villes, ou directement au siège, à Neon.", "en": "Fill in an application at one of the Ryujin kiosks found in several major cities, or directly at the headquarters in Neon."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/473992/article/starfield-how-to-join-all-factions/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/ryujin-industries-faction-starfield/"}
+      ]
+    },
+    {
+      "achievement": "20",
+      "tip": {"fr": "Tout commence par un délit : fais-toi prendre par les autorités de l'UC et ne résiste pas.", "en": "It all starts with a crime: get caught by the UC authorities and don't resist."},
+      "spoiler": {"fr": "Un commandant te propose d'infiltrer les pirates au lieu de payer. Accepte sa mission.", "en": "A commander offers to let you infiltrate the pirates instead of paying. Accept the mission."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/473997/article/starfield-how-to-join-the-crimson-fleet-secret-crime-faction-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/starfield-how-to-smuggle-and-sell-contraband/"}
+      ]
+    },
+    {
+      "achievement": "39",
+      "tip": {"fr": "Garde le même compagnon avec toi, réponds quand il veut te parler et fais sa quête personnelle. Seuls quatre compagnons, liés à l'histoire principale, vont jusqu'à la romance.", "en": "Keep the same companion with you, answer when they want to talk and do their personal quest. Only four companions, tied to the main story, can be romanced."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/474190/article/starfield-how-romance-works-all-romance-options/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/starfield-romance-options-increase-affinity-get-married/"}
+      ]
+    },
+    {
+      "achievement": "41",
+      "tip": {"fr": "Tu n'es pas obligé de les acheter : détruis les moteurs d'un vaisseau ennemi, aborde-le, élimine l'équipage et assieds-toi aux commandes.", "en": "You don't have to buy them: destroy an enemy ship's engines, board it, take out the crew and sit in the pilot's seat."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/473988/article/starfield-how-to-steal-ships-piracy-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-steal-ships-in-starfield/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/steal-ships-starfield/"}
+      ]
+    },
+    {
+      "achievement": "45",
+      "tip": {"fr": "Les villes scannent ton vaisseau à l'arrivée. Installe une soute protégée contre les scans (Shielded Cargo Hold en anglais) ou améliore la compétence qui trompe les scanners.", "en": "Cities scan your ship when you arrive. Install a Shielded Cargo Hold or level up the Deception skill, which fools the scanners."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/starfield-how-to-smuggle-and-sell-contraband/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/sell-contraband-starfield/"}
+      ]
+    },
+    {
+      "achievement": "48",
+      "tip": {"fr": "Entre deux quêtes, atterris sur des planètes riches en faune : explorer et chasser les créatures rapporte beaucoup d'expérience.", "en": "Between quests, land on planets with plenty of fauna: exploring and hunting creatures gives a lot of experience."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/475580/article/starfield-how-to-level-up-faster/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/farm-xp-easy-starfield/"}
+      ]
+    },
+    {
+      "achievement": "49",
+      "tip": {"fr": "Entre deux quêtes, atterris sur des planètes riches en faune : explorer et chasser les créatures rapporte beaucoup d'expérience.", "en": "Between quests, land on planets with plenty of fauna: exploring and hunting creatures gives a lot of experience."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/475580/article/starfield-how-to-level-up-faster/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/farm-xp-easy-starfield/"}
+      ]
+    },
+    {
+      "achievement": "50",
+      "tip": {"fr": "Entre deux quêtes, atterris sur des planètes riches en faune : explorer et chasser les créatures rapporte beaucoup d'expérience.", "en": "Between quests, land on planets with plenty of fauna: exploring and hunting creatures gives a lot of experience."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/475580/article/starfield-how-to-level-up-faster/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/farm-xp-easy-starfield/"}
+      ]
+    }
+  ]
+}

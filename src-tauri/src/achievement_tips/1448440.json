@@ -1,0 +1,164 @@
+{
+  "appid": 1448440,
+  "game": "Wo Long: Fallen Dynasty",
+  "checked": "2026-12-28",
+  "hidden": {
+    "TROPHY_003": {"fr": "Le début du voyage", "en": "Journey's Beginning"},
+    "TROPHY_004": {"fr": "Serment fidèle", "en": "Vow of the Stalwart"},
+    "TROPHY_005": {"fr": "La voie de la loyauté", "en": "Will of the Loyal"},
+    "TROPHY_006": {"fr": "Ambition du tigre", "en": "Ambition of the Tiger"},
+    "TROPHY_007": {"fr": "Gardien de la paix", "en": "Guardian of Peace"},
+    "TROPHY_008": {"fr": "L'éveil du héros sans scrupule", "en": "Awakening of the Unscrupulous Hero"},
+    "TROPHY_009": {"fr": "Le plus puissant des hommes", "en": "Mightiest of Men"},
+    "TROPHY_010": {"fr": "Constellations conseillères", "en": "Guidance of the Constellations"},
+    "TROPHY_011": {"fr": "Succession", "en": "Succession"},
+    "TROPHY_012": {"fr": "Liens familiaux", "en": "Familial Ties"},
+    "TROPHY_013": {"fr": "Duo de choc", "en": "The Steadfast Duo"},
+    "TROPHY_014": {"fr": "Guerrier intrépide", "en": "Fearless Warrior"},
+    "TROPHY_015": {"fr": "Transmission de l'héritage", "en": "Entrusted Legacy"},
+    "TROPHY_016": {"fr": "Aspiration et amitié", "en": "Aspiration and Amity"},
+    "TROPHY_017": {"fr": "Rêves d'unité", "en": "Dreams of Unity"},
+    "TROPHY_018": {"fr": "Annihilation du Mal", "en": "Annihilator of Evil"},
+    "TROPHY_019": {"fr": "Yeux grands ouverts", "en": "Open Eyes"},
+    "TROPHY_021": {"fr": "Chasse au grand cerf", "en": "Hunting the Great Deer"},
+    "TROPHY_038": {"fr": "Trop mignon !", "en": "How Cute!"},
+    "TROPHY_039": {"fr": "Tellement mignons !", "en": "How Precious!"},
+    "TROPHY_046": {"fr": "Étoile montante", "en": "Heroes Will Rise"},
+    "TROPHY_047": {"fr": "Épidémie d'hérésie", "en": "Staunching Heresy"},
+    "TROPHY_048": {"fr": "Justice tenace", "en": "Dogged Justice"},
+    "TROPHY_049": {"fr": "Arc bandé", "en": "Strung Bow"},
+    "TROPHY_050": {"fr": "Ascension", "en": "Ascension"},
+    "TROPHY_DLC_000": {"fr": "Modèle de force brute", "en": "Paragon of Brute Strength"},
+    "TROPHY_DLC_001": {"fr": "L'heure de l'avancement", "en": "The Hour of Advancement"},
+    "TROPHY_DLC_002": {"fr": "Mort d'Elai", "en": "Death of Elai"},
+    "TROPHY_DLC_003": {"fr": "Le Tigre ingénu", "en": "The Guileless Tiger"},
+    "TROPHY_DLC_004": {"fr": "Les illusions du Taoïsme de Taiping", "en": "Illusions of Taiping Taoism"},
+    "TROPHY_DLC_006": {"fr": "Le Héros sans scrupule", "en": "The Unscrupulous Hero"},
+    "TROPHY_DLC_007": {"fr": "Conquête de Zhongyuan", "en": "Dominator of Zhongyuan"},
+    "TROPHY_DLC_009": {"fr": "Autant en emporte le vent", "en": "Chasing the Wind"},
+    "TROPHY_DLC_011": {"fr": "Fan des Shitieshou", "en": "Fan of Shitieshou"},
+    "TROPHY_DLC_012": {"fr": "Alerte au feu !", "en": "Beware of Fire!"},
+    "TROPHY_DLC2_01": {"fr": "Écoutez-moi, moussaillons !", "en": "Avast Ye!"},
+    "TROPHY_DLC2_02": {"fr": "Aiguisez votre épée", "en": "Sharpen Your Sword"},
+    "TROPHY_DLC2_03": {"fr": "L'ambition des courageux", "en": "Ambition of the Brave"},
+    "TROPHY_DLC2_04": {"fr": "Le Tigre rugit", "en": "The Tiger Roars"},
+    "TROPHY_DLC2_05": {"fr": "Yeux bleus et barbe rouge", "en": "Eyes of Blue and Beard of Red"},
+    "TROPHY_DLC2_06": {"fr": "Héritier du sang du Tigre", "en": "Inheritor of the Tiger's Blood"},
+    "TROPHY_DLC2_07": {"fr": "Succès du suzerain", "en": "Overlord's Achievement"},
+    "TROPHY_DLC2_09": {"fr": "Le vol de Kunpeng", "en": "Kunpeng's Flight"},
+    "TROPHY_DLC2_11": {"fr": "Fou de Shitieshou", "en": "Shitieshou Maniac"},
+    "TROPHY_DLC2_12": {"fr": "Attaque de brûlot", "en": "Fireship Attack"},
+    "TROPHY_DLC2_13": {"fr": "Tigre vigilant", "en": "Watchful Tiger"},
+    "TROPHY_DLC3_01": {"fr": "Débordement de vigueur juvénile", "en": "Full of Youthful Vigor"},
+    "TROPHY_DLC3_02": {"fr": "Le morne épéiste", "en": "The Forlorn Swordsman"},
+    "TROPHY_DLC3_03": {"fr": "Os abandonnés dans la crypte", "en": "Rotten Bones in the Crypt"},
+    "TROPHY_DLC3_04": {"fr": "Fille au passé rebelle", "en": "Once an Unruly Girl"},
+    "TROPHY_DLC3_05": {"fr": "Le notable guerrier", "en": "The Preeminent Warrior"},
+    "TROPHY_DLC3_06": {"fr": "Seigneur de la bienveillance", "en": "Lord of Benevolence"},
+    "TROPHY_DLC3_07": {"fr": "Bienfaiteur de la Province de Jing", "en": "Benefactor of Jing Province"},
+    "TROPHY_DLC3_09": {"fr": "Montée météorique", "en": "A Meteoric Rise"},
+    "TROPHY_DLC3_11": {"fr": "Fanatique des Shitieshou", "en": "Maniac of Shitieshou"},
+    "TROPHY_DLC3_12": {"fr": "Prémonition de guerre", "en": "Premonition of War"},
+    "TROPHY_DLC3_13": {"fr": "Les nuages sombres s'éclaircissent", "en": "The Dark Clouds Part"}
+  },
+  "tips": [
+    {
+      "achievement": "TROPHY_021",
+      "tip": {"fr": "Il y a 46 champs de bataille : 16 principaux et 30 secondaires. Vérifie chaque région de la carte après l'histoire.", "en": "There are 46 battlefields: 16 main ones and 30 sub ones. Check every region of the map after the story."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/wo-long-fallen-dynasty-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_023",
+      "tip": {"fr": "La forgeronne améliore ton équipement, en échange d'acier pour une arme et de cuir pour une armure. Mets tout sur une seule pièce.", "en": "The blacksmith upgrades your gear, in exchange for steel for a weapon and leather for armor. Put everything into a single piece."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/upgrade-weapons-wo-long/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_024",
+      "tip": {"fr": "La forgeronne améliore ton équipement, en échange d'acier pour une arme et de cuir pour une armure. Mets tout sur une seule pièce.", "en": "The blacksmith upgrades your gear, in exchange for steel for a weapon and leather for armor. Put everything into a single piece."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/upgrade-weapons-wo-long/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_027",
+      "tip": {"fr": "Tu gagnes des points de sortilège en montant de niveau. Il faut aussi assez de points dans l'élément du sort choisi.", "en": "You earn spell points by leveling up. You also need enough points in the element of the spell you pick."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/wizardry-spell-points-wo-long/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_030",
+      "tip": {"fr": "Refais une mission facile et enchaîne les ennemis sans te faire toucher par leurs coups critiques : le moral monte à chaque victoire et baisse sur ces coups.", "en": "Replay an easy mission and beat enemies in a row without being hit by their critical blows: morale rises with each win and drops on those hits."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/what-morale-fortitude-rank-wo-long/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_035",
+      "tip": {"fr": "Il y en a 31, cachées surtout dans les missions principales.", "en": "There are 31, mostly hidden in the main missions."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/wo-long-all-tablet-locations"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/wo-long-fallen-dynasty-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_037",
+      "tip": {"fr": "Refais les missions où il en manque : les petites comptent aussi, même quand elles n'ont que le drapeau de départ.", "en": "Replay the missions where some are missing: the small ones count too, even when they only have the starting flag."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/wo-long-all-flag-locations"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_038",
+      "tip": {"fr": "Pose n'importe quel objet devant lui et attends : il te rend autre chose en échange. Donne ce dont tu ne te sers pas.", "en": "Drop any item in front of it and wait: it gives you something else in return. Give away what you do not need."},
+      "spoiler": {"fr": "Le premier est dans « The Valley of Crying Wraiths », vers la fin de la mission.", "en": "The first one is in \"The Valley of Crying Wraiths\", near the end of the mission."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/wo-long-all-shitieshou-locations"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_039",
+      "tip": {"fr": "Il y en a 23 à nourrir, dans les missions principales et secondaires. Garde des objets sans valeur pour eux.", "en": "There are 23 to feed, in main and sub missions. Keep some worthless items for them."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/wo-long-all-shitieshou-locations"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/wo-long-fallen-dynasty-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_044",
+      "tip": {"fr": "Cherche les drapeaux violets laissés par d'autres joueurs, ou bats l'ennemi qui vient de te tuer : les deux comptent.", "en": "Look for the purple flags left by other players, or beat the enemy that just killed you: both count."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/exact-vengeance-wo-long/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_045",
+      "tip": {"fr": "Ils servent à appeler des alliés en renfort. Tu en gagnes en finissant des missions, et tu peux refaire les premières pour en ravoir.", "en": "They are used to call allies as reinforcements. You earn some by finishing missions, and you can replay the first ones to get more."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-tiger-seals-wo-long/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_050",
+      "tip": {"fr": "Il y en a 20 à trouver dans les missions. Donne-les tous à la personne qui attend en haut de la tour, dans le village caché.", "en": "There are 20 to find in the missions. Give them all to the person waiting at the top of the tower, in the hidden village."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/wo-long-all-golden-cicada-shell-locations"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    }
+  ]
+}

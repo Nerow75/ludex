@@ -1,7 +1,7 @@
 {
   "appid": 740130,
   "game": "Tales of Arise",
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "hidden": {
     "TROPHY_ID_SCENARIO_01": {"fr": "Émissaire de la libération", "en": "Emissary of Liberation"},
     "TROPHY_ID_SCENARIO_02": {"fr": "Vainqueur des ténèbres", "en": "Vanquishers of Darkness"},
@@ -44,6 +44,22 @@
       ]
     },
     {
+      "achievement": "TROPHY_ID_SUB_QUEST_COMPLETE",
+      "tip": {"fr": "Aucune quête annexe ne disparaît : reviens les faire quand tu veux, même tard dans le jeu. L'icône de lettre sur la carte montre où il en reste.", "en": "No sub-quest ever disappears: come back to them whenever you want, even late in the game. The letter icon on the map shows where some are left."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258200/article/tales-of-arise-10-tips-you-need-to-know-before-playing-beginners-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11707-tales-of-arise-side-quests-guide-how-to-complete-every-quest"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_ID_FISHING_COMPLETE",
+      "tip": {"fr": "Il y a 44 poissons répartis sur 12 coins de pêche. Regarde quels poissons attire chaque leurre avant de lancer ta ligne.", "en": "There are 44 fish spread over 12 fishing spots. Check which fish each lure attracts before you cast your line."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11754-tales-of-arise-fishing-how-to-catch-every-fish-and-earn-every-reward"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/tales-of-arise-guide-all-collectibles-and-their-locations"}
+      ]
+    },
+    {
       "achievement": "TROPHY_ID_COOKING_MANY",
       "tip": {"fr": "Il existe 38 recettes, tu peux donc en laisser passer quelques-unes. Beaucoup viennent des quêtes annexes et des boutiques.", "en": "There are 38 recipes, so you can let a few go. Many come from side quests and shops."},
       "sources": [
@@ -60,11 +76,88 @@
       ]
     },
     {
+      "achievement": "TROPHY_ID_ALIAS_MANY",
+      "tip": {"fr": "Passe le curseur sur les panneaux verrouillés : le jeu te dit comment les ouvrir. Les quêtes annexes et les boss donnent le plus de points.", "en": "Move the cursor over the locked panels: the game tells you how to open them. Sub-quests and bosses give the most points."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258200/article/tales-of-arise-10-tips-you-need-to-know-before-playing-beginners-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/tales-of-arise-guide-how-to-level-up-faster-unlock-artes-and-skills-and-earn-gald-quickly"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_ID_PAID_GALD_MANY",
+      "tip": {"fr": "Ramasse tout ce qui brille en chemin et revends ce qui ne te sert pas : c'est ta meilleure source d'argent.", "en": "Pick up everything you can along the way and sell what you do not need: it is your best source of money."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11727-tales-of-arise-trophy-list-completion-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/tales-of-arise-guide-how-to-level-up-faster-unlock-artes-and-skills-and-earn-gald-quickly"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_ID_ANY_LEVEL_COMPLETE",
+      "tip": {"fr": "Ne te force pas pendant l'histoire : les ennemis plus faibles que toi ne rapportent presque rien. Garde ça pour les zones facultatives de la fin du jeu.", "en": "Do not grind during the story: enemies weaker than you give almost nothing. Keep this for the optional areas at the end of the game."},
+      "spoiler": {"fr": "Une fois l'histoire finie, la suite de quêtes « Spirit Temple », « Another Hillside Anomaly » et « Otherworldly Visitors » ouvre une zone aux ennemis bien plus forts.", "en": "Once the story is over, the quests \"Spirit Temple\", \"Another Hillside Anomaly\" and \"Otherworldly Visitors\" open an area with much stronger enemies."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11727-tales-of-arise-trophy-list-completion-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258550/article/tales-of-arise-how-to-farm-xp-best-xp-farming-locations/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_ID_DEFEAT_GIGANT_MANY",
+      "tip": {"fr": "Il n'y en a que 20, il te les faut donc tous. Beaucoup n'apparaissent que plus tard, quand tu repasses dans une région, et plusieurs sont liés à des quêtes annexes.", "en": "There are only 20, so you need them all. Many only show up later, when you go back to a region, and several are tied to sub-quests."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/tales-of-arise-guide-all-collectibles-and-their-locations"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11727-tales-of-arise-trophy-list-completion-guide"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11707-tales-of-arise-side-quests-guide-how-to-complete-every-quest"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_ID_EXTRA_DUNGEON_COMPLETE",
+      "tip": {"fr": "Cette quête est la dernière d'une série de trois, à finir après l'histoire.", "en": "This quest is the last of a series of three, to finish after the story."},
+      "spoiler": {"fr": "Fais d'abord « Spirit Temple », donnée sur la route de Traslida, puis « Another Hillside Anomaly », donnée à Viscint.", "en": "First do \"Spirit Temple\", given on Traslida Highway, then \"Another Hillside Anomaly\", given in Viscint."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11727-tales-of-arise-trophy-list-completion-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258550/article/tales-of-arise-how-to-farm-xp-best-xp-farming-locations/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11707-tales-of-arise-side-quests-guide-how-to-complete-every-quest"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_ID_ARTIFACT_MANY",
+      "tip": {"fr": "Il en existe à peine plus de 20. Ils viennent des coffres, des quêtes annexes et des hiboux : finis d'abord ces deux séries.", "en": "There are barely more than 20. They come from chests, sub-quests and owls: finish those two sets first."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/tales-of-arise-all-artifact-locations-and-what-they-do"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/tales-of-arise-guide-all-collectibles-and-their-locations"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_ID_FARM_FIRST",
+      "tip": {"fr": "Le ranch s'ouvre avec une petite quête annexe : parle au vieil homme sur la route qui mène à Viscint. Tu peux ensuite tout gérer depuis les marchands des camps.", "en": "The ranch opens with a short sub-quest: talk to the old man on the road to Viscint. You can then run everything from the camp merchants."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/257815/article/tales-of-arise-how-to-unlock-the-ranch-farm-materials-veteran-rancher-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11707-tales-of-arise-side-quests-guide-how-to-complete-every-quest"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11727-tales-of-arise-trophy-list-completion-guide"}
+      ]
+    },
+    {
       "achievement": "TROPHY_ID_FARM_MANY",
       "tip": {"fr": "Récolte depuis n'importe quel feu de camp, à chaque passage. Les poulets sont les plus rapides à élever.", "en": "Collect from any campfire every time you pass one. Chickens are the fastest animals to raise."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/257815/article/tales-of-arise-how-to-unlock-the-ranch-farm-materials-veteran-rancher-guide/"},
         {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11727-tales-of-arise-trophy-list-completion-guide"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_ID_FINDING_OWL_FIRST",
+      "tip": {"fr": "Quand un hibou est dans la zone, celui de Rinwell apparaît pour te prévenir. Il se montre de nouveau quand tu es tout près.", "en": "When an owl is in the area, Rinwell's own owl shows up to warn you. It appears again once you are very close."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/tales-of-arise-all-owl-locations-and-rewards"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/tales-of-arise-guide-all-collectibles-and-their-locations"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_ID_FINDING_OWL_MANY",
+      "tip": {"fr": "Quand un hibou est dans la zone, celui de Rinwell apparaît pour te prévenir. Il se montre de nouveau quand tu es tout près.", "en": "When an owl is in the area, Rinwell's own owl shows up to warn you. It appears again once you are very close."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/tales-of-arise-all-owl-locations-and-rewards"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/tales-of-arise-guide-all-collectibles-and-their-locations"}
       ]
     },
     {
