@@ -38,7 +38,7 @@ fn no_launcher_means_no_game_and_no_error() {
     std::fs::create_dir_all(&profile).unwrap();
     let mut child = Command::new(std::env::current_exe().unwrap());
     child.args(["fresh_pc::no_launcher_means_no_game_and_no_error", "--exact", "--nocapture"]).env(PROFILE, &profile);
-    for name in ["APPDATA", "LOCALAPPDATA", "PROGRAMDATA", "ProgramFiles", "ProgramFiles(x86)", "WINDIR"] {
+    for name in ["USERPROFILE", "APPDATA", "LOCALAPPDATA", "PROGRAMDATA", "ProgramFiles", "ProgramFiles(x86)", "WINDIR"] {
         child.env(name, profile.join(name));
     }
     let out = child.output().unwrap();
