@@ -260,7 +260,7 @@ pub fn image_url(raw: &str) -> Option<String> {
 }
 
 /// Date de déblocage : RFC 3339, ou `+0000` sans deux-points (forme vue chez GOG).
-fn parse_date(raw: &str) -> Option<u64> {
+pub fn parse_date(raw: &str) -> Option<u64> {
     let raw = raw.trim();
     let parsed = chrono::DateTime::parse_from_rfc3339(raw)
         .or_else(|_| chrono::DateTime::parse_from_str(raw, "%Y-%m-%dT%H:%M:%S%z"))

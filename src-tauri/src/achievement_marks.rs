@@ -273,6 +273,7 @@ pub fn revealed(state: &AppState, game: &Game, achievement: &str) -> Result<Achi
     };
     let open = match current.store {
         AchievementStore::Gog => crate::gog_achievements::revealed(game, achievement),
+        AchievementStore::Epic => crate::epic_achievements::revealed(game, achievement),
         AchievementStore::Steam => {
             let local = SteamStats::locate().and_then(|s| s.revealed(&game.platform_id, achievement));
             match local {
