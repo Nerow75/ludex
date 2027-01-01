@@ -1,0 +1,140 @@
+{
+  "appid": 39140,
+  "game": "Final Fantasy VII (2013)",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "GET_99999999_GILS",
+      "tip": {"fr": "Monte au maximum la matéria « All » (nom anglais), puis vends-la : aucune autre méthode ne rapporte autant. Garde la somme, sans rien dépenser.", "en": "Master the All Materia, then sell it: no other method pays as much. Keep the money, and do not spend any."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20383-final-fantasy-vii-walkthrough-100-missable-items-and-materia-all-achievements-enemy-skills-step-by-step-guide"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VII/Achievements-and-Trophies/"}
+      ]
+    },
+    {
+      "achievement": "GET_FOURTH_CLOUD_LAST_LIMIT",
+      "tip": {"fr": "Le manuel s'achète à l'arène de combat du Gold Saucer. Les points tombent à zéro si tu quittes les lieux : gagne-les d'une seule traite.", "en": "You buy the manual at the Gold Saucer's battle arena. Your points drop to zero if you leave: earn them all in one go."},
+      "spoiler": {"fr": "Reviens quand tu as le grand vaisseau volant : le prix descend à 32 000 points.", "en": "Come back once you have the big airship: the price drops to 32,000 points."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20383-final-fantasy-vii-walkthrough-100-missable-items-and-materia-all-achievements-enemy-skills-step-by-step-guide"},
+        {"name": "VGKami", "url": "https://vgkami.com/final-fantasy-vii-how-to-get-every-final-limit-break/"}
+      ]
+    },
+    {
+      "achievement": "GET_FOURTH_BARRET_LAST_LIMIT",
+      "tip": {"fr": "Son manuel vient d'une habitante de la ville natale de Barret, North Corel, après l'épisode du train. Apprends d'abord toutes ses autres limites.", "en": "His manual comes from a woman in Barret's home town, North Corel, after the train chapter. Learn all his other limits first."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20383-final-fantasy-vii-walkthrough-100-missable-items-and-materia-all-achievements-enemy-skills-step-by-step-guide"},
+        {"name": "VGKami", "url": "https://vgkami.com/final-fantasy-vii-how-to-get-every-final-limit-break/"}
+      ]
+    },
+    {
+      "achievement": "GET_FOURTH_TIFA_LAST_LIMIT",
+      "tip": {"fr": "Joue la bonne mélodie sur le piano de Tifa, chez elle à Nibelheim. Elle dépend de ta version du jeu : les guides en source donnent les notes.", "en": "Play the right tune on Tifa's piano, in her house in Nibelheim. It depends on your version of the game: the source guides give the notes."},
+      "spoiler": {"fr": "Le manuel n'apparaît qu'après le retour de Cloud dans l'équipe, une fois l'épisode de Mideel passé.", "en": "The manual only shows up after Cloud comes back to the party, once the Mideel chapter is over."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20383-final-fantasy-vii-walkthrough-100-missable-items-and-materia-all-achievements-enemy-skills-step-by-step-guide"},
+        {"name": "VGKami", "url": "https://vgkami.com/final-fantasy-vii-how-to-get-every-final-limit-break/"}
+      ]
+    },
+    {
+      "achievement": "GET_FOURTH_AERITH_LAST_LIMIT",
+      "missable": true,
+      "tip": {"fr": "Ne remets pas cette limite à plus tard : apprends toutes les siennes dès que tu as le buggy, pendant la première partie du jeu.", "en": "Do not put this limit off: learn all of hers as soon as you have the buggy, during the first part of the game."},
+      "spoiler": {"fr": "Un dormeur, dans une grotte près de Junon, te donne du mythril si tes combats finissent par deux chiffres impairs identiques ou 00. Échange-le dans la maison isolée près du Gold Saucer, et ouvre la petite boîte. Fais tout avant le temple des Anciens.", "en": "A sleeping man, in a cave near Junon, gives you mythril if your battle count ends in two matching odd digits or 00. Trade it at the lone house near the Gold Saucer, and open the small box. Do it all before the Temple of the Ancients."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VII/Achievements-and-Trophies/"},
+        {"name": "VGKami", "url": "https://vgkami.com/final-fantasy-vii-how-to-get-every-final-limit-break/"}
+      ]
+    },
+    {
+      "achievement": "GET_FOURTH_REDXIII_LAST_LIMIT",
+      "tip": {"fr": "Ouvre le coffre-fort du manoir de la Shinra, à Nibelheim : le code est droite 36, gauche 10, droite 59, droite 97, en vingt secondes et sans dépasser un chiffre.", "en": "Open the safe in the Shinra Mansion, in Nibelheim: the code is right 36, left 10, right 59, right 97, within twenty seconds and without going past a number."},
+      "spoiler": {"fr": "Un boss sort du coffre, et c'est lui qui laisse le manuel.", "en": "A boss comes out of the safe, and it drops the manual."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20383-final-fantasy-vii-walkthrough-100-missable-items-and-materia-all-achievements-enemy-skills-step-by-step-guide"},
+        {"name": "VGKami", "url": "https://vgkami.com/final-fantasy-vii-how-to-get-vincent/"}
+      ]
+    },
+    {
+      "achievement": "GET_FOURTH_YUFFIE_LAST_LIMIT",
+      "tip": {"fr": "Va dans sa ville avec elle et monte la pagode. Elle y combat seule cinq adversaires : équipe-la bien avant.", "en": "Go to her town with her and climb the pagoda. She fights five opponents there on her own: gear her up first."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VII/Achievements-and-Trophies/"},
+        {"name": "VGKami", "url": "https://vgkami.com/final-fantasy-vii-how-to-get-every-final-limit-break/"}
+      ]
+    },
+    {
+      "achievement": "GET_FOURTH_VINCENT_LAST_LIMIT",
+      "tip": {"fr": "Emmène-le dans une grotte derrière une cascade, à rejoindre en sous-marin. Fais ensuite une dizaine de combats, puis reviens.", "en": "Take him to a cave behind a waterfall, which you reach by submarine. Then fight about ten battles, and come back."},
+      "spoiler": {"fr": "C'est la grotte de Lucrecia, entre la région du Gold Saucer et celle de Nibelheim.", "en": "It is Lucrecia's Cave, between the Gold Saucer area and the Nibel area."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20383-final-fantasy-vii-walkthrough-100-missable-items-and-materia-all-achievements-enemy-skills-step-by-step-guide"},
+        {"name": "VGKami", "url": "https://vgkami.com/final-fantasy-vii-how-to-get-every-final-limit-break/"}
+      ]
+    },
+    {
+      "achievement": "GET_FOURTH_CID_LAST_LIMIT",
+      "tip": {"fr": "Son manuel est dans un avion coulé au fond de la mer, à rejoindre en sous-marin. Les ennemis y sont parmi les plus durs du jeu.", "en": "His manual is in a plane sunk at the bottom of the sea, which you reach by submarine. The enemies there are among the toughest in the game."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20383-final-fantasy-vii-walkthrough-100-missable-items-and-materia-all-achievements-enemy-skills-step-by-step-guide"},
+        {"name": "VGKami", "url": "https://vgkami.com/final-fantasy-vii-how-to-get-every-final-limit-break/"}
+      ]
+    },
+    {
+      "achievement": "GET_MATERIA_KOTR",
+      "tip": {"fr": "Seul un chocobo d'or atteint la grotte qui la garde. Commence l'élevage tôt, et prévois beaucoup de gils.", "en": "Only a Gold Chocobo can reach the cave that holds it. Start breeding early, and set a lot of gil aside."},
+      "spoiler": {"fr": "Elle est sur une île tout au nord-est, que la carte n'affiche pas.", "en": "It is on an island in the far north-east, which the map does not show."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20383-final-fantasy-vii-walkthrough-100-missable-items-and-materia-all-achievements-enemy-skills-step-by-step-guide"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VII/Achievements-and-Trophies/"}
+      ]
+    },
+    {
+      "achievement": "GET_MATERIA_BAHAMUT_ZERO",
+      "missable": true,
+      "tip": {"fr": "Il faut d'abord les deux autres matérias Bahamut, qui se ratent, et les quatre grandes matérias de l'histoire. Ramasse tout dans chaque donjon avant d'en sortir.", "en": "You first need the two other Bahamut Materia, which can be missed, and the four Huge Materia from the story. Pick up everything in each dungeon before you leave."},
+      "spoiler": {"fr": "La première est au temple des Anciens, la deuxième sur la route du cratère nord. Examine ensuite la grande matéria bleue à l'observatoire de Cosmo Canyon.", "en": "The first is in the Temple of the Ancients, the second on the way to the northern crater. Then examine the blue Huge Materia at the Cosmo Canyon observatory."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20383-final-fantasy-vii-walkthrough-100-missable-items-and-materia-all-achievements-enemy-skills-step-by-step-guide"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VII/Achievements-and-Trophies/"}
+      ]
+    },
+    {
+      "achievement": "BEAT_EMERALD_WEAPON",
+      "tip": {"fr": "Elle rôde sous l'eau, près de Junon. Évite-la jusqu'à la toute fin : c'est l'un des combats les plus durs du jeu.", "en": "It roams underwater, near Junon. Avoid it until the very end: it is one of the hardest fights in the game."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20383-final-fantasy-vii-walkthrough-100-missable-items-and-materia-all-achievements-enemy-skills-step-by-step-guide"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VII/Achievements-and-Trophies/"}
+      ]
+    },
+    {
+      "achievement": "GET_VINCENT_IN_TEAM",
+      "tip": {"fr": "Fouille le manoir de la Shinra, à Nibelheim. Le coffre-fort de l'étage garde la clé d'une pièce du sous-sol, et un boss : viens bien équipé.", "en": "Search the Shinra Mansion, in Nibelheim. The safe upstairs holds the key to a room in the basement, and a boss: come well equipped."},
+      "spoiler": {"fr": "Ouvre son cercueil, parle de Sephiroth, rouvre-le, demande-lui qui il est, puis pars : il te rejoint à la sortie.", "en": "Open his coffin, mention Sephiroth, open it again, ask who he is, then leave: he joins you on the way out."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20383-final-fantasy-vii-walkthrough-100-missable-items-and-materia-all-achievements-enemy-skills-step-by-step-guide"},
+        {"name": "VGKami", "url": "https://vgkami.com/final-fantasy-vii-how-to-get-vincent/"}
+      ]
+    },
+    {
+      "achievement": "GET_YUFFIE_IN_TEAM",
+      "tip": {"fr": "Elle apparaît au hasard dans les combats en forêt, sur la carte du monde, après les mines de mythril. Une fois battue, ne touche pas au point de sauvegarde : elle s'enfuirait.", "en": "She shows up at random in forest battles, on the world map, after the Mythril Mines. Once she is beaten, do not touch the save point: she would run away."},
+      "spoiler": {"fr": "Réponds que ça ne t'intéresse pas, que tu as peur, demande-lui d'attendre, dis oui, puis presse le départ.", "en": "Say you are not interested, that you are petrified, ask her to wait, say that's right, then hurry off."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20383-final-fantasy-vii-walkthrough-100-missable-items-and-materia-all-achievements-enemy-skills-step-by-step-guide"},
+        {"name": "VGKami", "url": "https://vgkami.com/how-to-get-yuffie-in-final-fantasy-vii/"}
+      ]
+    },
+    {
+      "achievement": "GET_GOLD_CHOCOBO",
+      "tip": {"fr": "Deux chemins : un long élevage de chocobos, ou un échange contre un objet que laisse l'un des boss les plus durs du jeu.", "en": "Two ways: a long chocobo breeding chain, or a trade for an item dropped by one of the hardest bosses in the game."},
+      "spoiler": {"fr": "Bats l'Arme de rubis, puis donne la « Desert Rose » (nom anglais) au voyageur de Kalm.", "en": "Beat Ruby Weapon, then give the Desert Rose to the traveller in Kalm."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20383-final-fantasy-vii-walkthrough-100-missable-items-and-materia-all-achievements-enemy-skills-step-by-step-guide"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VII/Side-Quests/Kalm-Traveler.html"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "appid": 1971650,
+  "game": "Octopath Traveler II",
+  "checked": "2027-01-01",
+  "hidden": {
+    "CLEAR_ODO_KEN_COUPLE_STORY": {"fr": "La lueur du cœur", "en": "By the Light of the Heart"},
+    "CLEAR_SIN_TOU_COUPLE_STORY": {"fr": "Le détective et son assistante", "en": "The Detective and His Assistant"},
+    "CLEAR_KUS_KAR_COUPLE_STORY": {"fr": "Une petite forêt paisible", "en": "A Peaceful Little Forest"},
+    "CLEAR_GAK_SHO_COUPLE_STORY": {"fr": "Secrets du ciel nocturne", "en": "Mysteries of the Night Sky"},
+    "CLEAR_LAST_CHAPTER": {"fr": "L'aube", "en": "Dawn Breaks"},
+    "CLEAR_EX_BOSS": {"fr": "Porte vers un autre monde", "en": "Gate to the Netherworld"},
+    "GET_MUSIC_RECORD": {"fr": "Discophile", "en": "Record Collector"},
+    "FOLLOWING_NPC_4_PERSON": {"fr": "Quadripath Traveler", "en": "Octopath Traveler...?"},
+    "STUN_NPC": {"fr": "Évanouissements par centaine", "en": "100 Out Cold"}
+  },
+  "tips": [
+    {
+      "achievement": "CLEAR_LAST_CHAPTER",
+      "tip": {"fr": "Il faut avoir fini les huit histoires principales et les quatre histoires croisées. Un repère apparaît alors sur la carte. Sauvegarde à part avant d'y aller, et équipe les huit personnages.", "en": "You need to have finished the eight main stories and the four crossed stories. A marker then appears on the map. Make a separate save before going there, and equip all eight characters."},
+      "spoiler": {"fr": "Le repère est au sud de Cropdale (nom anglais). Allume les quatre flammes bleues avec le miroir, avec les deux bons personnages à chaque fois. Le combat final utilise les huit, vers le niveau 60 ou plus.", "en": "The marker is on the Southern Cropdale Trail. Light the four blue flames with the mirror, with the right two characters each time. The final fight uses all eight, around level 60 or more."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/octopath-traveler-ii-true-ending-extra-stories-guide.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/452065/article/octopath-traveler-2-how-to-fight-the-true-final-boss-secret-ending-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACQUISITION_ALL_ADVANCED_ABILITY",
+      "tip": {"fr": "L'une des aptitudes de chaque personnage vient d'un autel caché, presque toujours dans sa région de départ. Viens avec ce personnage dans l'équipe, sinon l'autel ne donne rien.", "en": "One of each character's skills comes from a hidden altar, almost always in their starting region. Come with that character in the party, or the altar gives nothing."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/13852-octopath-traveler-ii-ex-skills-unlock-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/449095/article/octopath-traveler-2-where-to-find-all-8-job-altars-ex-skills-guide/"}
+      ]
+    },
+    {
+      "achievement": "GET_ALL_JOB_ITEM",
+      "tip": {"fr": "Huit classes viennent de guildes, souvent cachées dans la région de départ du personnage qui a ce métier. Parle au maître de guilde pour obtenir une licence.", "en": "Eight jobs come from guilds, often hidden in the starting region of the character who has that job. Talk to the guild master to get a licence."},
+      "spoiler": {"fr": "Quatre autres classes sont secrètes : Inventeur et Maître d'armes passent par un personnage clé, les deux dernières par des boss très puissants.", "en": "Four more jobs are secret: Inventor and Armsmaster come from a key character, the last two from very powerful bosses."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/447775/article/octopath-traveler-2-how-to-unlock-all-secondary-jobs-hidden-guild-locations/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/13847-octopath-traveler-ii-secondary-job-unlocks-how-to-get-all-secondary-jobs"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/13866-octopath-traveler-2-secret-jobs-how-to-unlock-all-hidden-job-classes"}
+      ]
+    },
+    {
+      "achievement": "CLEAR_ALL_SUB_STORY",
+      "tip": {"fr": "Finis les récits annexes avant de lancer le tout dernier chapitre : il te bloque l'accès aux récits tant qu'il n'est pas terminé. Garde aussi une sauvegarde d'avant.", "en": "Finish the side stories before starting the very last chapter: it locks you out of them until it is done. Keep a save from before it too."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/octopath-traveler-ii-true-ending-extra-stories-guide.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/452065/article/octopath-traveler-2-how-to-fight-the-true-final-boss-secret-ending-guide/"}
+      ]
+    }
+  ]
+}
