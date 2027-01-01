@@ -1,0 +1,34 @@
+{
+  "appid": 1295510,
+  "game": "DRAGON QUEST XI S",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "ACH_TROPHY_36",
+      "tip": {"fr": "Beaucoup de tenues ne s'achètent pas : il faut trouver la recette, souvent en récompense d'une quête, puis les forger.", "en": "Many outfits cannot be bought: you must find the recipe, often as a quest reward, then forge them."},
+      "spoiler": {"fr": "Certaines recettes et tenues n'existent que dans l'après-jeu : inutile de viser la collection complète avant le générique.", "en": "Some recipes and outfits only exist in the post-game: no point in aiming for the full set before the credits."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/7757-dragon-quest-xi-s-costumes-guide-list-of-all-costumes-for-dedicated-follower-of-fashion-for-switchdefinitive-editions"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/162204/article/dragon-quest-11-how-to-find-every-special-costume-secret-customization-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_TROPHY_41",
+      "tip": {"fr": "Garde cette épée pour l'après-générique : sa recette ne s'obtient qu'à ce moment-là. Mets de côté tout l'orichalque que tu trouves, il en faut plusieurs morceaux.", "en": "Leave this sword for after the credits: its recipe can only be obtained then. Set aside all the orichalcum you find, you need several pieces."},
+      "spoiler": {"fr": "La recette vient des épreuves de l'après-jeu : bats un boss en peu de tours et souhaite une arme puissante. Une autre épée s'achète à Yotto, quelques jours après avoir vendu un orichalque à l'homme devant la boutique.", "en": "The recipe comes from the post-game trials: beat a boss in few turns and wish for a powerful weapon. Another sword is bought in Hotto, a few days after selling an orichalcum to the man outside the shop."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/7729-dragon-quest-xi-s-swordsmith-of-light-guide-how-to-make-one-of-the-best-weapons-in-the-game"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/162318/article/dragon-quest-11-how-to-get-the-best-sword-in-the-game-supreme-sword-of-light-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_TROPHY_50",
+      "tip": {"fr": "Sauvegarde avant d'entrer au casino, et recharge si tu perds trop. Pour gagner sans effort, prends les machines à sous gluant : leur mode métal peut rapporter gros.", "en": "Save before entering the casino, and reload if you lose too much. To win without effort, use the slime slot machines: their metal mode can pay big."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/7753-dragon-quest-xi-s-casino-guide-how-to-get-rich-fast-or-go-broke"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/162135/article/dragon-quest-11-all-the-best-ways-to-earn-gold-easy-cash-farming-guide/"}
+      ]
+    }
+  ]
+}

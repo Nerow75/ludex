@@ -1,0 +1,36 @@
+{
+  "appid": 1702330,
+  "game": "Rune Factory 5",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACHIEVEMENT_015": {"fr": "Une grande famille", "en": "One Big Family"},
+    "ACHIEVEMENT_016": {"fr": "Cinq dragons fermiers", "en": "Five Farm Dragons"},
+    "ACHIEVEMENT_035": {"fr": "Labyrinthe de Rigbarth terminé", "en": "Finished Rigbarth Maze"}
+  },
+  "tips": [
+    {
+      "achievement": "ACHIEVEMENT_002",
+      "tip": {"fr": "L'élu ou l'élue de ton cœur n'accepte qu'à partir du niveau d'amitié 7. Parle-lui chaque jour, offre ce qu'il ou elle aime, et réponds à ses demandes.", "en": "Your sweetheart only accepts from friendship level 7. Talk to them every day, give them what they like, and answer their requests."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12555-rune-factory-5-marriage-candidates-confessing-dating-and-proposing"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/who-can-you-marry-rune-factory-5/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_008",
+      "tip": {"fr": "Il faut le niveau d'amitié 7 pour sortir ensemble, puis trois rendez-vous, et le niveau 10 pour la demande en mariage. Le héros et l'héroïne peuvent épouser n'importe lequel des douze prétendants.", "en": "You need friendship level 7 to start dating, then three dates, and level 10 to propose. Either hero can marry any of the twelve candidates."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12555-rune-factory-5-marriage-candidates-confessing-dating-and-proposing"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/who-can-you-marry-rune-factory-5/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_017",
+      "tip": {"fr": "Capture les monstres recherchés que Livia te propose : chaque prise fait monter ton rang. Affaiblis-les, puis maintiens le sort de sceau jusqu'au bout de sa charge, sans les achever.", "en": "Capture the wanted monsters Livia offers you: each catch raises your rank. Weaken them, then hold the seal spell until it is fully charged, without finishing them off."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12622-rune-factory-5-wanted-monsters-every-location-and-reward"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/rune-factory-5-wanted-monsters/"}
+      ]
+    }
+  ]
+}

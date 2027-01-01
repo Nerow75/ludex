@@ -1,0 +1,67 @@
+{
+  "appid": 680420,
+  "game": "Outriders",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ach_story_1": {"fr": "En plein cauchemar", "en": "Awoken to a Nightmare"},
+    "ach_story_2": {"fr": "Héros providentiel", "en": "In Rode A Hero"},
+    "ach_story_3": {"fr": "Souhaits et longueurs d'ondes", "en": "Wavelengths and Wishes"},
+    "ach_story_4": {"fr": "Aller simple", "en": "One Way Ride"},
+    "ach_story_5": {"fr": "Faute professionnelle", "en": "Malpractice"},
+    "ach_story_6": {"fr": "Briser le sceau", "en": "Breaking the Seal"},
+    "ach_story_7": {"fr": "Pas facile d'être père", "en": "Fatherhood Ain't Easy, Boss"},
+    "ach_story_8": {"fr": "Descente aux enfers", "en": "Descent to Fury"},
+    "ach_story_end": {"fr": "Dernière chance", "en": "One Last Chance"}
+  },
+  "tips": [
+    {
+      "achievement": "ach_challenge_outer",
+      "tip": {"fr": "Les expéditions s'ouvrent une fois l'histoire principale finie. Trois sont disponibles dès le départ, les autres se débloquent en progressant.", "en": "Expeditions open once the main story is finished. Three are available from the start, the others unlock as you progress."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/outriders-guide-how-to-access-expeditions-and-climb-challenge-tiers"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/outriders-unlock-start-play-expeditions/"}
+      ]
+    },
+    {
+      "achievement": "ach_item_scrap",
+      "tip": {"fr": "Démonter un objet débloque son mod pour la fabrication : démonte tout ce qui porte un mod que tu n'as pas encore, et vends seulement le reste.", "en": "Dismantling an item unlocks its mod for crafting: dismantle anything carrying a mod you don't own yet, and only sell the rest."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/outriders-guide-how-to-craft-and-mod-items"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/outriders-mod-weapons-armor/"}
+      ]
+    },
+    {
+      "achievement": "ach_crafting_improve",
+      "tip": {"fr": "Améliorer un objet rare demande du titane : démonte les armes épiques et légendaires dont tu ne te sers plus au lieu de les vendre.", "en": "Improving a rare item takes titanium: dismantle the epic and legendary weapons you no longer use instead of selling them."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/outriders-guide-how-to-craft-and-mod-items"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/outriders-titanium/"}
+      ]
+    },
+    {
+      "achievement": "ach_mod_unlock_milestone",
+      "tip": {"fr": "Démonter un objet débloque son mod pour la fabrication : démonte tout ce qui porte un mod que tu n'as pas encore, et vends seulement le reste.", "en": "Dismantling an item unlocks its mod for crafting: dismantle anything carrying a mod you don't own yet, and only sell the rest."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/outriders-guide-how-to-craft-and-mod-items"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/outriders-mod-weapons-armor/"}
+      ]
+    },
+    {
+      "achievement": "ach_legendary_item",
+      "tip": {"fr": "Si aucun objet légendaire ne tombe, tu peux finir par en acheter un : un vendeur en propose après l'histoire, et son stock change régulièrement.", "en": "If no legendary ever drops, you can end up buying one: a vendor sells them after the story, and the stock changes regularly."},
+      "spoiler": {"fr": "Tiago les vend contre des ressources de capsule. Vends ton butin à Bailey, achète-lui du titane avec la ferraille gagnée, puis échange ce titane auprès de Tiago.", "en": "Tiago sells them for Drop Pod Resources. Sell your loot to Bailey, buy titanium from her with the scrap, then trade that titanium to Tiago."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/outriders-guide-how-to-easily-farm-legendary-and-epic-loot"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/220216/article/outriders-how-to-grind-for-legendary-loot-end-game-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_equipment_milestone",
+      "tip": {"fr": "Les chasses de monstres se répètent : tue la cible, ramasse son butin, puis laisse les autres ennemis te tuer. La chasse repart du début. À un niveau de monde élevé, la cible lâche au moins deux objets épiques.", "en": "Beast hunts can be repeated: kill the target, grab its loot, then let the other enemies kill you. The hunt starts over. At a high world tier, the target drops at least two epic items."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/outriders-guide-how-to-easily-farm-legendary-and-epic-loot"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/220133/article/outriders-how-to-farm-infinite-epic-gear-early/"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "appid": 678960,
+  "game": "CODE VEIN",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "Id04",
+      "tip": {"fr": "Les trois fins dépendent du nombre d'Héritiers sauvés grâce à leurs vestiges : tous, une partie seulement, ou aucun. Il faut donc finir le jeu trois fois, ou garder une sauvegarde à part.", "en": "The three endings depend on how many Successors you save with their vestiges: all of them, only some, or none. So you need to finish the game three times, or keep a separate save."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/183578/article/code-vein-how-to-get-the-true-ending-no-spoilers-dwellers-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/code-vein-guide-how-to-level-up-faster-and-get-the-best-ending"}
+      ]
+    },
+    {
+      "achievement": "Id05",
+      "tip": {"fr": "Les profondeurs s'ouvrent avec des cartes, à montrer à Davis au QG. Certaines traînent dans les zones de l'histoire, d'autres viennent de personnages : reparle aux marchands.", "en": "The depths open with maps, to be shown to Davis at Home Base. Some lie in the story areas, others come from characters: talk to the merchants again."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/code-vein-depths-maps/"},
+        {"name": "NAGuide", "url": "https://www.naguide.com/code-vein-maps-labelled/"}
+      ]
+    },
+    {
+      "achievement": "Id17",
+      "tip": {"fr": "Chaque ami a ses goûts : un reliquat rapporte de 1 à 5 points, et certains sont refusés. Les préférés se devinent souvent au caractère de la personne.", "en": "Each friend has tastes: a valuable is worth 1 to 5 points, and some are refused. The favorites can often be guessed from the person's character."},
+      "spoiler": {"fr": "À 5 points : un alcool pour Yakumo, un livre ou des bandes dessinées pour Louis, un thé ou des herbes pour Mia, un jeu de société ou un jeu rétro pour Murasame.", "en": "Worth 5 points: alcohol for Yakumo, a book or comics for Louis, tea or herbs for Mia, a board game or a retro game for Murasame."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9044-code-vein-valuables-guide-find-out-how-to-maximize-your-trading-points-with-these-items"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/code-vein-valuables-gift-giving-guide/"}
+      ]
+    },
+    {
+      "achievement": "Id42",
+      "missable": true,
+      "tip": {"fr": "Fouille à fond la zone de chaque Héritier avant d'entrer chez son boss, et ramasse tous ses vestiges. Un seul Héritier perdu et cette fin n'est plus possible dans la partie en cours.", "en": "Search each Successor's area thoroughly before entering the boss room, and pick up all their vestiges. Lose a single Successor and this ending is no longer possible in the current run."},
+      "spoiler": {"fr": "Il y en a quatre à sauver : le Torse dans la Cathédrale du Sang sacré, le Souffle sur la Cime des âmes transies, la Griffe dans la Cité de Volefeu, la Gorge sur la Cime de sable. Rends les vestiges à la jeune femme qui ressemble à Io, après chaque combat.", "en": "There are four to save: the Ribcage in the Cathedral of the Sacred Blood, the Breath in the Ridge of Frozen Souls, the Claw in the City of Falling Flame, the Throat in the Crown of Sand. Give the vestiges to the young woman who looks like Io, after each fight."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/183578/article/code-vein-how-to-get-the-true-ending-no-spoilers-dwellers-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/code-vein-guide-how-to-level-up-faster-and-get-the-best-ending"}
+      ]
+    }
+  ]
+}
