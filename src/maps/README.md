@@ -22,6 +22,7 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `2280/` | DOOM + DOOM II | © id Software, Bethesda Softworks | [Ozone31/doom-ap-tracker](https://github.com/Ozone31/doom-ap-tracker), image réduite |
 | `1562430/` | DREDGE | © Black Salt Games, Team17 | [Fedjoyd/DREDGE-pack-poptracker](https://github.com/Fedjoyd/DREDGE-pack-poptracker), image réduite |
 | `1172710.webp` | Dune: Awakening | © Funcom, Legendary | [AdrianDittmann/dune-awakening-map](https://github.com/AdrianDittmann/dune-awakening-map), image réduite |
+| `1245620/` | ELDEN RING | © FromSoftware, Bandai Namco Entertainment | [oayd/err-ar-calculator-map](https://github.com/oayd/err-ar-calculator-map), image réduite |
 | `1369630.webp` | ENDER LILIES: Quietus of the Knights | © Binary Haze Interactive, Adglobe, Live Wire | [ALLIA12/ender-lilies-compass](https://github.com/ALLIA12/ender-lilies-compass), plan dessiné par Ludex d'après la disposition des salles |
 | `1203620.webp` | Enshrouded | © Keen Games GmbH | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps), image réduite |
 | `377160.webp` | Fallout 4 | © Bethesda Softworks | [Madden-debug/Fallout-4-Interactive-POI-Map](https://github.com/Madden-debug/Fallout-4-Interactive-POI-Map), image réduite |
