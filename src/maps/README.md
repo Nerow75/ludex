@@ -22,6 +22,7 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `1342490/` | DAEMON X MACHINA: TITANIC SCION | © Marvelous Inc. | [ryoma-yama/daemonxmachina-titanicscion-interactive-map](https://github.com/ryoma-yama/daemonxmachina-titanicscion-interactive-map), image réduite |
 | `335300/` | Dark Souls II: Scholar of the First Sin | © FromSoftware, BANDAI NAMCO Entertainment | [colevk/dark-souls-map-viewer](https://github.com/colevk/dark-souls-map-viewer), plan dessiné par Ludex d'après les sols du jeu (fichiers de collision, sous licence MIT dans ce dépôt) |
 | `570940/` | Dark Souls: Remastered | © FromSoftware, BANDAI NAMCO Entertainment | [colevk/dark-souls-map-viewer](https://github.com/colevk/dark-souls-map-viewer), plan dessiné par Ludex d'après les sols du jeu (fichiers de collision, sous licence MIT dans ce dépôt) |
+| `894020/` | Death’s Door | © Acid Nerve, Devolver Digital | [Chris-Is-Awesome/DDArchipelagoRandomizer](https://github.com/Chris-Is-Awesome/DDArchipelagoRandomizer), image réduite |
 | `2344520.webp` | Diablo IV | © Blizzard Entertainment | [spyrotsk/diablo4.th.gl](https://github.com/spyrotsk/diablo4.th.gl), image réduite |
 | `2280/` | DOOM + DOOM II | © id Software, Bethesda Softworks | [Ozone31/doom-ap-tracker](https://github.com/Ozone31/doom-ap-tracker), image réduite |
 | `1562430/` | DREDGE | © Black Salt Games, Team17 | [Fedjoyd/DREDGE-pack-poptracker](https://github.com/Fedjoyd/DREDGE-pack-poptracker), image réduite |
@@ -97,10 +98,13 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `1284190.webp` | The Planet Crafter | © Miju Games | [akarnokd/ThePlanetCrafterMods](https://github.com/akarnokd/ThePlanetCrafterMods), image réduite |
 | `1307580/` | TOEM | © Something We Made, popagenda | [culk/toem-poptracker-pack](https://github.com/culk/toem-poptracker-pack), image réduite |
 | `851100.webp` | Touhou Luna Nights | © Team Shanghai Alice, Team Ladybug, Why So Serious? | [Lakifume/Ladybug-Randomizer](https://github.com/Lakifume/Ladybug-Randomizer), plan dessiné par Ludex d'après la disposition des salles |
+| `553420/` | TUNIC | © Andrew Shouldice, Finji ; East Forest et Rooted Ziggurat : FletchIsAFurry | [SapphireSapphic/TunicTracker](https://github.com/SapphireSapphic/TunicTracker), image réduite |
 | `405830/` | Turok 2: Seeds of Evil | © Nightdive Studios, Universal Studios | [chikakoo/Turok-2-Poptracker](https://github.com/chikakoo/Turok-2-Poptracker), image réduite |
 | `2107550/` | Valley Peaks | © Tub Club | [Omeletil/ValleyPeaksInteractiveMap](https://github.com/Omeletil/ValleyPeaksInteractiveMap), image réduite |
 | `1005450.webp` | Vision Soft Reset | © Seafloor Games | [kumquat-ir/vsr-tracker](https://github.com/kumquat-ir/vsr-tracker), image réduite |
+| `785790/` | WHAT THE GOLF? | © Triband | [Joxtacy/what-the-golf-ap](https://github.com/Joxtacy/what-the-golf-ap), image réduite |
 | `458580/` | Windlands 2 | © Psytec Games | [joric/windlands](https://github.com/joric/windlands), image réduite |
+| `1211020/` | Wobbly Life | © RubberBandGames | [Decryptu/wobblylife-decrypted](https://github.com/Decryptu/wobblylife-decrypted), plan dessiné par Ludex d'après le relief du jeu (donné par ce dépôt) |
 | `2404370/` | Yohane the Parhelion: Blaze in the Deepblue | © PROJECT YOHANE, INTI CREATES CO., LTD., HAPPINET | [SeanCass/YohaneTheParhelion-BlazeInTheDeepblue-Poptracker](https://github.com/SeanCass/YohaneTheParhelion-BlazeInTheDeepblue-Poptracker), plans dessinés par les auteurs du paquet, fond assombri |
 | `334940.webp` | Yoku’s Island Express | © Villa Gorilla, Team17 | [marcmagus/yoku-randomizer-tracker](https://github.com/marcmagus/yoku-randomizer-tracker), image réduite |
 | `360830/` | Yooka-Laylee | © Playtonic Games | [RisingPhoenix64/Yooka-Laylee-AP-tracker](https://github.com/RisingPhoenix64/Yooka-Laylee-AP-tracker), image réduite |
