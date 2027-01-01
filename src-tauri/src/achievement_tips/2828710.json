@@ -1,7 +1,7 @@
 {
   "appid": 2828710,
   "game": "Valor Mortis",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "Vanquisher": {"fr": "Bannière déchirée", "en": "Torn Banner"},
     "TheSilencerOfIron": {"fr": "Ultima Ratio Regum", "en": "Ultima Ratio Regum"},
@@ -22,6 +22,33 @@
   },
   "tips": [
     {
+      "achievement": "Vanquisher",
+      "tip": {"fr": "Vise les excroissances rouges qui brillent, et esquive toute attaque annoncée en rouge : elle ne se bloque pas.", "en": "Aim at the glowing red growths, and dodge any attack announced in red: it cannot be blocked."},
+      "spoiler": {"fr": "Lothaire a deux phases : garde quelques balles, car ses points faibles reviennent.", "en": "Lothaire has two phases: save a few bullets, because his weak points come back."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valor-mortis-how-to-beat-general-lothaire-the-eagle-bearer-first-boss/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-beat-general-lothaire-valor-mortis/"}
+      ]
+    },
+    {
+      "achievement": "TheSilencerOfIron",
+      "tip": {"fr": "Ses attaques qui brillent en rouge ne se parent pas : esquive-les, et sers-toi des barils explosifs de l'arène.", "en": "Attacks that glow red cannot be parried: dodge them, and use the explosive barrels of the arena."},
+      "spoiler": {"fr": "Le point faible du Maréchal de Fer est dans son dos.", "en": "The weak spot of The Iron Marshall is on his back."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-how-to-beat-the-iron-marshall/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/the-iron-marshall-boss-fight-guide-valor-mortis/"}
+      ]
+    },
+    {
+      "achievement": "Quixotry",
+      "tip": {"fr": "C'est une énigme plus qu'un duel : prends une arme à feu et la Transmutation de stase.", "en": "This is a puzzle more than a duel: bring a firearm and the Stasis Transmutation."},
+      "spoiler": {"fr": "Tire sur les orbes rouges, puis fige les engrenages avec la stase pour atteindre l'orbe bleu. Le combat finit en haut, contre un œil.", "en": "Shoot the red orbs, then freeze the gears with Stasis to reach the blue orb. The fight ends at the top, against an eye."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-slaughtermill-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/valor-mortis-how-to-beat-the-slaughtermill-and-claim-30-000-catalysts/"}
+      ]
+    },
+    {
       "achievement": "ArsenalAbsolute",
       "tip": {"fr": "Vient presque tout seul avec l'histoire : elles servent à avancer.", "en": "Comes almost on its own with the story: you need them to move on."},
       "sources": [
@@ -30,11 +57,29 @@
       ]
     },
     {
+      "achievement": "WeWearTheSameColors",
+      "tip": {"fr": "Il y en a sept, chacun dans un chapitre différent. Aucun ne se rate : tu peux y revenir après la fin.", "en": "There are seven, each in a different chapter. None can be missed: you can come back after the ending."},
+      "spoiler": {"fr": "Ramasse la pyramide que chacun laisse. Avec les sept, la plaque obtenue ouvre une salle cachée dans la forteresse, et c'est là que la quête se termine.", "en": "Pick up the pyramid each one leaves. With all seven, the slab you get opens a hidden room in the Fortress, where the quest ends."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-the-oathbound-quest-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/valor-mortis-how-to-complete-the-oathbound-side-quest-and-find-all-seven-guards/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/valor-mortis"}
+      ]
+    },
+    {
       "achievement": "GunOfGlory",
       "tip": {"fr": "Une seule suffit : garde tes matériaux rares pour la même, du début à la fin.", "en": "One is enough: keep your rare materials for the same one, from start to finish."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/valor-mortis-how-to-unlock-all-39-achievements-and-trophies/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-all-achievements-trophy-list/"}
+      ]
+    },
+    {
+      "achievement": "Jeweller",
+      "tip": {"fr": "Il y en a 29 différents. Un seul exemplaire de chacun suffit : les doubles ne servent qu'à les améliorer.", "en": "There are 29 different ones. One copy of each is enough: duplicates only upgrade them."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/valor-mortis-all-amber-locations"},
+        {"name": "AllThings.How", "url": "https://allthings.how/valor-mortis-where-to-find-all-29-ambers-and-what-each-one-does/"}
       ]
     },
     {
@@ -54,6 +99,25 @@
       ]
     },
     {
+      "achievement": "AerialAnnihilation",
+      "tip": {"fr": "Prends la compétence de visée aérienne : elle ralentit le temps quand tu vises en l'air.", "en": "Get the Airborne Aiming skill: it slows time when you aim in the air."},
+      "spoiler": {"fr": "La plage des Outskirts s'y prête bien : beaucoup de murs, et des ennemis dont le point faible est la tête.", "en": "The Outskirts beach suits it well: many walls, and enemies whose weak spot is the head."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valor-mortis-how-to-unlock-all-39-achievements-and-trophies/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/valor-mortis"}
+      ]
+    },
+    {
+      "achievement": "ElegyInFiveActs",
+      "tip": {"fr": "Regroupe cinq ennemis, blesse-les d'abord au pistolet, puis tire une fois dans le tas.", "en": "Gather five enemies, wound them with the pistol first, then fire once into the group."},
+      "spoiler": {"fr": "Bon endroit : la Valley of Ashes, près des barils explosifs.", "en": "Good spot: the Valley of Ashes, near the explosive barrels."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valor-mortis-how-to-unlock-all-39-achievements-and-trophies/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/valor-mortis"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-blunderbuss-gun-guide/"}
+      ]
+    },
+    {
       "achievement": "LethalVelocity",
       "tip": {"fr": "Pars d'un mur ou d'un point de grappin placé au-dessus d'un groupe d'ennemis faibles.", "en": "Start from a wall or a grapple point above a group of weak enemies."},
       "sources": [
@@ -62,11 +126,27 @@
       ]
     },
     {
+      "achievement": "Hoodsnatcher",
+      "tip": {"fr": "Regroupe trois ennemis faibles, puis lance l'attaque lourde de la Claymore.", "en": "Gather three weak enemies, then use the Claymore's heavy attack."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valor-mortis-how-to-unlock-all-39-achievements-and-trophies/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/valor-mortis"}
+      ]
+    },
+    {
       "achievement": "DanceOfTheDuelist",
       "tip": {"fr": "Choisis un ennemi lent du début du jeu, n'attaque pas, et contente-toi de parer.", "en": "Pick a slow enemy from early in the game, do not attack, and only parry."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/valor-mortis-how-to-unlock-all-39-achievements-and-trophies/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-all-achievements-trophy-list/"}
+      ]
+    },
+    {
+      "achievement": "FlameFeast",
+      "tip": {"fr": "Attends un groupe serré d'ennemis faibles avant de lancer les flammes.", "en": "Wait for a tight group of weak enemies before you release the flames."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valor-mortis-how-to-unlock-all-39-achievements-and-trophies/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/valor-mortis"}
       ]
     },
     {
@@ -87,11 +167,27 @@
       ]
     },
     {
+      "achievement": "DrumSolo",
+      "tip": {"fr": "Le seau est celui où il garde ses grenades : tire dessus jusqu'à ce qu'il saute.", "en": "The bucket is the one that holds its grenades: shoot it until it breaks off."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valor-mortis-how-to-unlock-all-39-achievements-and-trophies/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/valor-mortis"}
+      ]
+    },
+    {
       "achievement": "GodsTrigger",
       "tip": {"fr": "Vise des ennemis isolés qui ne t'ont pas vu, et prends ton temps.", "en": "Aim at lone enemies who have not seen you, and take your time."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/valor-mortis-how-to-unlock-all-39-achievements-and-trophies/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-all-achievements-trophy-list/"}
+      ]
+    },
+    {
+      "achievement": "FrenziedFlame",
+      "tip": {"fr": "Il te faut la Transmutation de feu. Le feu de joie est dans la forteresse du chapitre 10.", "en": "You need the Fire Transmutation. The bonfire is in the fortress of chapter 10."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-all-achievements-trophy-list/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/valor-mortis"}
       ]
     },
     {
@@ -103,11 +199,53 @@
       ]
     },
     {
+      "achievement": "RookieMistake",
+      "tip": {"fr": "Vide tes fioles, puis appuie encore une fois sur le bouton de soin.", "en": "Empty your flasks, then press the heal button once more."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-all-achievements-trophy-list/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/valor-mortis"}
+      ]
+    },
+    {
       "achievement": "JustInTime",
       "tip": {"fr": "Vide tes fioles, puis laisse un petit ennemi te blesser tout près d'une lanterne. Surtout, ne te soigne pas.", "en": "Empty your flasks, then let a weak enemy hurt you right next to a Lantern. Above all, do not heal."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/valor-mortis-how-to-unlock-all-39-achievements-and-trophies/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-all-achievements-trophy-list/"}
+      ]
+    },
+    {
+      "achievement": "FightFireWithFire",
+      "tip": {"fr": "Laisse un ennemi te mettre le feu, puis réponds avec ta Transmutation de feu avant de t'éteindre.", "en": "Let an enemy set you alight, then answer with your Fire Transmutation before you go out."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valor-mortis-how-to-unlock-all-39-achievements-and-trophies/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-all-achievements-trophy-list/"}
+      ]
+    },
+    {
+      "achievement": "JackKnife",
+      "tip": {"fr": "Attends d'avoir tout débloqué, puis touche un ennemi avec chaque arme tour à tour : pas besoin de tuer.", "en": "Wait until you have everything, then hit an enemy with each weapon in turn: no need to kill."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/valor-mortis"},
+        {"name": "AllThings.How", "url": "https://allthings.how/valor-mortis-how-to-unlock-all-39-achievements-and-trophies/"}
+      ]
+    },
+    {
+      "achievement": "DoctorsLittleHelper",
+      "tip": {"fr": "Quel que soit ton choix, la quête compte. Il est définitif.", "en": "Whatever you choose, the quest counts. The choice is final."},
+      "spoiler": {"fr": "Accepte d'aider les enfants si tu veux qu'ils survivent.", "en": "Agree to help the children if you want them to live."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-laudanum-quest-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/valor-mortis-laudanum-quest-walkthrough-and-the-poison-choice/"}
+      ]
+    },
+    {
+      "achievement": "BloodAndWine",
+      "tip": {"fr": "Tu peux rendre la quête de deux façons, et les deux comptent.", "en": "You can hand in the quest in two ways, and both count."},
+      "spoiler": {"fr": "Seamus se trouve près de la lanterne Silent Cannons. Rapporte-lui le sang d'un porc ou une bouteille de vin.", "en": "Seamus is near the Silent Cannons lantern. Bring him the blood of a pig or a bottle of wine."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-the-curious-case-of-seamus-diggory-quest-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/valor-mortis-the-curious-case-of-seamus-diggory-blood-or-wine-choice/"}
       ]
     },
     {
@@ -117,6 +255,24 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/valor-mortis-how-to-unlock-all-39-achievements-and-trophies/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-all-achievements-trophy-list/"}
+      ]
+    },
+    {
+      "achievement": "AggressiveReconnaissance",
+      "tip": {"fr": "C'est une des premières quêtes du jeu : parle au soldat réfugié dans un chariot au chapitre 2.", "en": "It is one of the first quests of the game: talk to the soldier sheltering in a wagon in chapter 2."},
+      "spoiler": {"fr": "Prends l'ascenseur de la Valley of Ashes et arrête-toi à mi-hauteur : une grotte s'ouvre à côté. Bats l'ennemi, prends la lettre, puis reviens.", "en": "Take the lift of the Valley of Ashes and stop halfway: a cave opens beside it. Beat the enemy, take the letter, then come back."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/valor-mortis"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-an-unheard-farewell-quest-guide/"}
+      ]
+    },
+    {
+      "achievement": "TheBookOfBeasts",
+      "tip": {"fr": "Trouve les 17 dessins : la quête se termine avec le dernier. Aucun ne se rate, même après la fin.", "en": "Find all 17 drawings: the quest ends with the last one. None can be missed, even after the ending."},
+      "spoiler": {"fr": "Ils sont tous dans la City of Orphans.", "en": "They are all in the City of Orphans."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valor-mortis-monster-hunt-walkthrough-and-all-17-drawing-locations/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/valor-mortis-monster-hunt-side-quest"}
       ]
     }
   ]

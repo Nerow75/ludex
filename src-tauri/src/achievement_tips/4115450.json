@@ -1,7 +1,7 @@
 {
   "appid": 4115450,
   "game": "Phantom Blade Zero",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "ACH_002": {"fr": "Un cœur inébranlable", "en": "An Unwavering Heart"},
     "ACH_003": {"fr": "Voiler le ciel", "en": "Blotting Out the Sky"},
@@ -42,6 +42,40 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-achievements/"},
         {"name": "Insider Gaming", "url": "https://insider-gaming.com/phantom-blade-zero-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_015",
+      "tip": {"fr": "Dès que tu vois l'éclair rouge, esquive : c'est une prise, pas un coup à parer. Ne touche pas les fleurs qu'elle fait voler, elles déclenchent une seconde prise.", "en": "As soon as you see the red flash, dodge: it is a grab, not a hit to parry. Keep clear of the flowers sent your way, they lead to a second grab."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-hua-deadly-betrothed-boss-fight/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-beat-hua-deadly-betrothed-in-phantom-blade-zero/"}
+      ]
+    },
+    {
+      "achievement": "ACH_019",
+      "tip": {"fr": "Le combat a plusieurs phases. Sur un éclair rouge, esquive au lieu de parer, puis frappe.", "en": "The fight has several phases. On a red flash, dodge instead of parrying, then strike."},
+      "spoiler": {"fr": "Avant le combat, trouve ses cinq rubans : ils ouvrent une troisième phase, et la récompense change.", "en": "Before the fight, find the five ribbons: they open a third phase, and the reward changes."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-mu-xiaokui-location/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/mu-xiaokui-boss-fight-guide-phantom-blade-zero/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/phantom-blade-zero-fiend-saws-weapon-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_024",
+      "tip": {"fr": "Le combat a deux phases, et un tir énorme peut te tuer d'un coup dans la première. Guette la lueur rouge et esquive au dernier moment.", "en": "The fight has two phases, and one huge shot can kill you outright in the first. Watch for the red glow and dodge at the last moment."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-lei-dang-boss-fight/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-defeat-lei-dang-in-phantom-blade-zero/"}
+      ]
+    },
+    {
+      "achievement": "ACH_026",
+      "tip": {"fr": "Deux phases, sur de la glace. Les coups sont lents : esquive ou pare sans te presser, et garde des soins pour la seconde.", "en": "Two phases, on ice. The attacks are slow: dodge or parry without rushing, and keep some healing for the second."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-crusher-and-the-saw-boss-fight/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-defeat-the-crusher-and-the-saw-boss-in-phantom-blade-zero/"}
       ]
     },
     {
@@ -122,11 +156,187 @@
       ]
     },
     {
+      "achievement": "ACH_040",
+      "tip": {"fr": "Il y a cinq arbres, un par région. Chacun est un combat : des vagues d'ennemis, puis un boss.", "en": "There are five trees, one per region. Each one is a fight: waves of enemies, then a boss."},
+      "spoiler": {"fr": "Crimson Forest, Pangzhen, Mandate Encampment, Meigu Lake et Mountain of Imprisonment.", "en": "Crimson Forest, Pangzhen, Mandate Encampment, Meigu Lake and Mountain of Imprisonment."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-banyan-trees/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/phantom-blade-zero-all-human-faced-banyan-tree-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACH_041",
+      "tip": {"fr": "Chaque arme demande son propre matériau et 5 000 de Remnant Dust. Mets de côté tout matériau trouvé, même pour une arme que tu n'utilises pas.", "en": "Each weapon needs its own material and 5,000 Remnant Dust. Keep every material you find, even for a weapon you don't use."},
+      "spoiler": {"fr": "C'est Myst, dans sa taverne de Pangzhen, qui débloque la forge de l'âme.", "en": "Myst, in the tavern in Pangzhen, unlocks Soul Tempering."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-soul-tempering-materials/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/phantom-blade-zero-all-soul-tempering-materials/"}
+      ]
+    },
+    {
+      "achievement": "ACH_043",
+      "tip": {"fr": "Un ambre entier, c'est quatre éclats. Il en faut donc quarante : ouvre tous les coffres que tu croises.", "en": "One whole amber is four shards. So you need forty of them: open every chest you come across."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-sha-chi-amber-shards/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/phantom-blade-zero-guide-how-to-unlock-abilities-and-respec"}
+      ]
+    },
+    {
+      "achievement": "ACH_045",
+      "tip": {"fr": "Une pierre noire, c'est quatre éclats réunis. Elles servent aussi à débloquer des capacités d'attaque.", "en": "One Blackstone is four shards put together. They also unlock attack abilities."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-blackstone-shards/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/phantom-blade-zero-guide-how-to-unlock-abilities-and-respec"}
+      ]
+    },
+    {
       "achievement": "ACH_046",
       "tip": {"fr": "Il y en a 66 dans le jeu : prends ceux des coffres, des boss et des quêtes annexes, tu auras de la marge.", "en": "There are 66 in the game: take those from chests, bosses and side quests and you will have plenty."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-achievements/"},
         {"name": "Insider Gaming", "url": "https://insider-gaming.com/phantom-blade-zero-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_047",
+      "tip": {"fr": "Même règle que pour les armes : un matériau propre à chaque lame spectrale, et 5 000 de Remnant Dust à chaque fois.", "en": "Same rule as for weapons: one material specific to each Phantom Edge, and 5,000 Remnant Dust every time."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-soul-tempering-materials/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/phantom-blade-zero-all-soul-tempering-materials/"}
+      ]
+    },
+    {
+      "achievement": "ACH_051",
+      "tip": {"fr": "Chaque coup de cette lame remplit une jauge de saignement : continue à frapper la même cible jusqu'à ce qu'elle soit pleine.", "en": "Each hit with this blade fills a bleed gauge: keep hitting the same target until it is full."},
+      "spoiler": {"fr": "L'arme vient d'un boss de l'histoire, Jagged Steel, dans Weeping Creek Valley, au-delà de la Red Thread Barrier.", "en": "The weapon comes from a story boss, Jagged Steel, in Weeping Creek Valley, beyond the Red Thread Barrier."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-jagged-steel/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/phantom-blade-zero-jagged-steel-weapon-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_052",
+      "tip": {"fr": "Garde et attaque lourde ensemble font boire le héros. Une seule fois ne suffit pas : continue à boire pour passer d'éméché à ivre.", "en": "Block and heavy attack together make the hero drink. Once is not enough: keep drinking to go from Tipsy to Drunk."},
+      "spoiler": {"fr": "L'arme tombe sur Hua Qianxiao, un boss de Crimson Forest, près de la cloche Pangzhen Bridge Overlook.", "en": "The weapon drops from Hua Qianxiao, a boss in Crimson Forest, near the Pangzhen Bridge Overlook bell."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-the-fanatics-broken-blade/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/phantom-blade-zero-fanatics-broken-blade-weapon-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_053",
+      "tip": {"fr": "L'arme est à gagner contre un boss facultatif. Ensuite, c'est une parade : garde et attaque lourde juste avant l'impact.", "en": "The weapon is won from an optional boss. After that, it is a parry: block and heavy attack just before the hit lands."},
+      "spoiler": {"fr": "Wu Lengshuang, dans Mandate Encampment.", "en": "Wu Lengshuang, in Mandate Encampment."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-soft-snake-sword/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/phantom-blade-zero-all-weapons-list/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/phantom-blade-zero-best-weapons-and-where-to-find-them"}
+      ]
+    },
+    {
+      "achievement": "ACH_054",
+      "tip": {"fr": "Cette arme ne se trouve pas : c'est ton épée de départ, améliorée par la forge de l'âme. Ne la laisse pas de côté.", "en": "This weapon is not found: it is your starting sword, improved through Soul Tempering. Don't put it aside."},
+      "spoiler": {"fr": "Il faut le Bastion of Mó Mask et 5 000 de Remnant Dust, à porter à Myst, à Pangzhen.", "en": "You need the Bastion of Mó Mask and 5,000 Remnant Dust, to take to Myst in Pangzhen."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-infernal-rouge/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/phantom-blade-zero-guide-9-best-primary-weapons-and-how-to-get-them"}
+      ]
+    },
+    {
+      "achievement": "ACH_055",
+      "tip": {"fr": "C'est l'attaque spéciale (Power Surge) de l'arme. Il faut d'abord battre le boss qui la porte.", "en": "This is the weapon's Power Surge. First you need to beat the boss who carries it."},
+      "spoiler": {"fr": "Jing Ye, the Outlaw, dans Crimson Forest.", "en": "Jing Ye, the Outlaw, in Crimson Forest."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-outlaw-warblade/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/phantom-blade-zero-outlaw-warblade-weapon-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_056",
+      "tip": {"fr": "L'arme vient d'un boss facultatif, au bout d'une quête secondaire.", "en": "The weapon comes from an optional boss, at the end of a side quest."},
+      "spoiler": {"fr": "Blizzard Blademaster, dans Meigu Lake.", "en": "Blizzard Blademaster, in Meigu Lake."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-whiteshadow/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/phantom-blade-zero-all-weapons-list/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/phantom-blade-zero-best-weapons-and-where-to-find-them"}
+      ]
+    },
+    {
+      "achievement": "ACH_057",
+      "tip": {"fr": "L'arme arrive tard : elle est donnée par un boss vers la fin du jeu.", "en": "The weapon comes late: a boss gives it near the end of the game."},
+      "spoiler": {"fr": "Yuding, la marionnette au croissant, dans Mirage Estate.", "en": "Yuding, the Crescent Blade Puppet, in Mirage Estate."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-crescent-blade/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/phantom-blade-zero-all-weapons-list/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/phantom-blade-zero-best-weapons-and-where-to-find-them"}
+      ]
+    },
+    {
+      "achievement": "ACH_058",
+      "missable": true,
+      "tip": {"fr": "Cette arme peut se rater : elle dépend de ce que tu as trouvé avant un combat de boss. Chaque coup remplit ensuite la jauge d'érosion.", "en": "This weapon can be missed: it depends on what you found before a boss fight. After that, each hit fills the erosion gauge."},
+      "spoiler": {"fr": "Dans Village of Lu, trouve les cinq rubans de Mu Xiaokui avant de l'affronter. Ils ouvrent la troisième phase, qui donne les scies.", "en": "In the Village of Lu, find Mu Xiaokui's five ribbons before the fight. They open the third phase, which gives the saws."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-fiend-saws/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/phantom-blade-zero-fiend-saws-weapon-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-mu-xiaokui-location/"}
+      ]
+    },
+    {
+      "achievement": "ACH_059",
+      "tip": {"fr": "L'arme est à gagner contre un boss facultatif. Les anneaux se lancent et suivent la cible : verrouille-la avant.", "en": "The weapon is won from an optional boss. The rings can be thrown and home in on the target: lock on first."},
+      "spoiler": {"fr": "Jade-Face, dans Mountain of Imprisonment.", "en": "Jade-Face, in the Mountain of Imprisonment."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-seamless-death/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/phantom-blade-zero-all-weapons-list/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/phantom-blade-zero-best-weapons-and-where-to-find-them"}
+      ]
+    },
+    {
+      "achievement": "ACH_060",
+      "tip": {"fr": "L'arme est à gagner contre un boss facultatif.", "en": "The weapon is won from an optional boss."},
+      "spoiler": {"fr": "Yubi, sur le terrain d'entraînement de Mandate Encampment.", "en": "Yubi, at the Training Grounds of the Mandate Encampment."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-baishan-stormswords/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/phantom-blade-zero-guide-9-best-primary-weapons-and-how-to-get-them"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/phantom-blade-zero-best-weapons-and-where-to-find-them"}
+      ]
+    },
+    {
+      "achievement": "ACH_061",
+      "tip": {"fr": "Cette lame spectrale est à gagner contre un boss facultatif.", "en": "This Phantom Edge is won from an optional boss."},
+      "spoiler": {"fr": "Wan Jun, the Coppermaul, dans Mandate Encampment.", "en": "Wan Jun, the Coppermaul, in Mandate Encampment."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-bashpole/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/phantom-blade-zero-bashpole-phantom-edge/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/phantom-blade-zero-guide-10-best-phantom-edges-and-how-to-get-them"}
+      ]
+    },
+    {
+      "achievement": "ACH_063",
+      "tip": {"fr": "Cette lame spectrale est donnée par un boss.", "en": "This Phantom Edge is given by a boss."},
+      "spoiler": {"fr": "Stone Hand Iron Fever, dans Crimson Forest, près de la cloche Mirrorwood Entrance.", "en": "Stone Hand Iron Fever, in Crimson Forest, near the Mirrorwood Entrance bell."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-iron-gauntlets/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/iron-gauntlets-in-phantom-blade-zero/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/phantom-blade-zero-guide-10-best-phantom-edges-and-how-to-get-them"}
+      ]
+    },
+    {
+      "achievement": "ACH_064",
+      "tip": {"fr": "Cette lame spectrale est donnée par un boss. Frappe plusieurs fois le même ennemi : la paralysie monte petit à petit.", "en": "This Phantom Edge is given by a boss. Hit the same enemy several times: paralysis builds up bit by bit."},
+      "spoiler": {"fr": "Chang Hong, à Pangzhen, près de la cloche Ancestral Shrine Square.", "en": "Chang Hong, in Pangzhen, near the Ancestral Shrine Square bell."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-thunder-spear/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/phantom-blade-zero-all-phantom-edges-list/"}
+      ]
+    },
+    {
+      "achievement": "ACH_065",
+      "tip": {"fr": "Les lames spectrales ont cinq types. Cherche le mot Summoning sur la carte de l'arme : n'importe laquelle de ce type convient.", "en": "Phantom Edges come in five types. Look for the word Summoning on the weapon card: any one of that type works."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-phantom-edges-by-type/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/phantom-blade-zero-guide-10-best-phantom-edges-and-how-to-get-them"}
       ]
     }
   ]

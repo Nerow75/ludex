@@ -1,7 +1,7 @@
 {
   "appid": 3321460,
   "game": "Crimson Desert",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {},
   "tips": [
     {
@@ -17,6 +17,14 @@
       "tip": {"fr": "Il y en a huit dans le monde.", "en": "There are eight across the world."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/every-crimson-desert-trophy-and-what-you-need-to-unlock-them/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/crimson-desert-trophy-list-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "StarpathNavigator",
+      "tip": {"fr": "Il y a 13 constellations, réparties dans tout le pays. Coche-les sur ta carte au fur et à mesure.", "en": "There are 13 constellations, spread over the whole land. Mark them on your map as you go."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/crimson-desert-constellation-puzzles-how-to-find-and-solve-all-13/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/crimson-desert-trophy-list-all-achievements/"}
       ]
     },
@@ -98,6 +106,14 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/every-crimson-desert-trophy-and-what-you-need-to-unlock-them/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/crimson-desert-trophy-list-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "LightLeader",
+      "tip": {"fr": "Chaque sanctuaire suit le même ordre : tue les gardes, puis répare et relance le générateur. Garde le Kuku Pot avec toi, il sert à porter les pièces.", "en": "Every sanctum follows the same order: kill the guards, then repair and restart the generator. Keep the Kuku Pot with you, it carries the parts."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/crimson-desert-all-sanctum-locations/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-sanctum-challenge-locations-cleanse-restore-crimson-desert/"}
       ]
     },
     {
