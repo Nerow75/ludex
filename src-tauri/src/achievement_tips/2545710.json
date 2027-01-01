@@ -1,0 +1,57 @@
+{
+  "appid": 2545710,
+  "game": "Tony Hawk's Pro Skater 3 + 4",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_04": {"fr": "Y en a encore ?", "en": "There’s More?"},
+    "ACH_05": {"fr": "Place au solo", "en": "The Solo Acts Begin"},
+    "ACH_06": {"fr": "Vol en solo", "en": "Flying Solo"},
+    "ACH_16": {"fr": "Tilt", "en": "Tilt"},
+    "ACH_19": {"fr": "Challenger Skateur", "en": "Skater Challenger"},
+    "ACH_20": {"fr": "Challenger Tricks", "en": "Tricks Challenger"},
+    "ACH_21": {"fr": "Challenger THPS3", "en": "THPS3 Challenger"},
+    "ACH_22": {"fr": "Challenger THPS4", "en": "THPS4 Challenger"},
+    "ACH_23": {"fr": "Challenger Expert", "en": "Expert Challenger"},
+    "ACH_24": {"fr": "Omelette au fromage", "en": "Omelette du Fromage"},
+    "ACH_25": {"fr": "Nos beaux amis à plumes", "en": "Fine Feathered Friends"},
+    "ACH_26": {"fr": "Mode magicien", "en": "Wizard Mode"},
+    "ACH_29": {"fr": "Bille supplémentaire", "en": "Extra Ball"},
+    "ACH_34": {"fr": "Le règne du chaos", "en": "Chaos Reigns"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_04",
+      "tip": {"fr": "Termine d'abord tous les objectifs normaux de chaque niveau, dans les deux jeux. Les objectifs pros arrivent ensuite d'eux-mêmes.", "en": "First complete every regular goal in every level, in both games. Pro goals then appear by themselves."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/tony-hawks-pro-skater-3-plus-4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-pro-goals-guide-for-every-level-tony-hawks-pro-skater-3-4/"}
+      ]
+    },
+    {
+      "achievement": "ACH_06",
+      "tip": {"fr": "Le plus long de la liste : chaque skateur a son propre Tour, à refaire depuis le début. Garde-le pour la fin, d'autres succès de cumul tomberont en route.", "en": "The longest one on the list: every skater has their own Tour, to be played from the start. Keep it for last, other cumulative achievements will come along the way."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/tony-hawks-pro-skater-3-plus-4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-pro-goals-guide-for-every-level-tony-hawks-pro-skater-3-4/"}
+      ]
+    },
+    {
+      "achievement": "ACH_15",
+      "tip": {"fr": "L'abîme se cache dans un niveau de THPS3, derrière une porte qui ne reste pas ouverte longtemps. Lance ton Kickflip dès que tu tombes.", "en": "The Abyss hides in a THPS3 level, behind a door that does not stay open for long. Do your kickflip as soon as you fall."},
+      "spoiler": {"fr": "Dans Suburbia, va à la maison hantée et passe par la porte d'entrée entrouverte. Si elle se referme, éloigne-toi un peu et reviens vite.", "en": "In Suburbia, go to the haunted house and jump through the half-open front door. If it closes, skate away a little and come back fast."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/tony-hawks-pro-skater-3-plus-4-how-to-get-to-the-abyss"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-secret-or-hidden-areas-in-tony-hawk-pro-skater-3-4/"}
+      ]
+    },
+    {
+      "achievement": "ACH_26",
+      "tip": {"fr": "Les cibles ne réagissent pas au début : il faut d'abord les activer ailleurs sur la table.", "en": "The targets do nothing at first: you must activate them elsewhere on the table."},
+      "spoiler": {"fr": "Au départ, va à gauche et entre dans la bouche du grand crâne de faucon. Reviens ensuite vers le milieu de la table et fais un Wallplant sur chaque cible.", "en": "From the start, go left and enter the mouth of the big hawk skull. Then head back to the middle of the table and wallplant each target."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/tony-hawks-pro-skater-3-plus-4-pinball-walkthrough-goals-stat-points-cash-iron-galaxy-logos-hidden-decks-panda-plushies"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/tony-hawks-pro-skater-34-pinball-wallplant-the-multiball-targets/"}
+      ]
+    }
+  ]
+}
