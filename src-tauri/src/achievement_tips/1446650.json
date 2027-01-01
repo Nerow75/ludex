@@ -1,0 +1,26 @@
+{
+  "appid": 1446650,
+  "game": "Bravely Default II",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "ACHIEVEMENT_015",
+      "tip": {"fr": "Commence par « Freelancer » (nom anglais), la toute première classe : la monter au maximum débloque deux capacités qui multiplient les points de classe gagnés après chaque combat.", "en": "Start with Freelancer, the very first job: maxing it out unlocks two abilities that multiply the job points you earn after every fight."},
+      "sources": [
+        {"name": "Player Assist", "url": "https://playerassist.com/bravely-default-2-how-to-farm-jp-early-game/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/218739/article/bravely-default-2-how-to-get-four-growth-eggs-for-double-xp-jp-late-game-farming-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_016",
+      "tip": {"fr": "Deux classes ne viennent pas avec l'histoire : elles se gagnent dans des quêtes annexes. Aucune quête annexe ne se rate, tu peux revenir les faire dans un chapitre suivant.", "en": "Two jobs do not come with the story: you earn them in side quests. No side quest can be missed, so you can come back for them in a later chapter."},
+      "spoiler": {"fr": "« Gambler » (nom anglais) se gagne au chapitre 1, à la salle de jeu de Savalon. « Salve-Maker » (nom anglais) se gagne au chapitre 3, à Enderno.", "en": "Gambler is earned in chapter 1, at the gambling hall in Savalon. Salve-Maker is earned in chapter 3, in Enderno."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10868-bravely-default-ii-side-quests-full-quest-log-rewards"},
+        {"name": "Player Assist", "url": "https://playerassist.com/bravely-default-2-how-to-get-the-gambler-job/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/bravely-default-2-how-to-get-the-salve-maker-job/"}
+      ]
+    }
+  ]
+}

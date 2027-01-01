@@ -1,0 +1,17 @@
+{
+  "appid": 1325200,
+  "game": "Nioh 2 – The Complete Edition",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "TROPHY_USE_GIJINDUKA",
+      "tip": {"fr": "Les tombes bleues appellent un allié contre des coupes Ochoko. À court de coupes, bats les revenants des tombes rouges : ils en donnent. Garde-les pour les missions qui te bloquent.", "en": "The blue graves summon an ally in exchange for Ochoko Cups. If you run out, defeat the revenants from the red graves: they give some. Keep them for the missions that block you."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9549-nioh-2-revenant-guide-how-to-get-glory-and-ochoko-cups"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/nioh-2-revenant-glory-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/194051/article/nioh-2-12-tips-to-help-you-get-started-slaying-yokai-beginners-guide/"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "appid": 1026680,
+  "game": "Final Fantasy VIII Remastered",
+  "checked": "2027-01-01",
+  "hidden": {
+    "NEW_ACHIEVEMENT_1_23": {"fr": "Minotaure annihilé", "en": "Omega Destroyed"}
+  },
+  "tips": [
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_0",
+      "tip": {"fr": "Impossible à rater : Quistis te donne ces deux G-Forces au tout début. Tu peux les avoir plus tôt avec l'écran d'étude de Squall, en classe.", "en": "You cannot miss it: Quistis gives you these two Guardian Forces at the very start. You can get them earlier from Squall's study panel, in the classroom."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8927-final-fantasy-viii-gf-guide-locations-to-get-every-guardian-force-summon-missable-gfs-abilities-and-more"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VIII/Achievements-and-Trophies/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_1",
+      "tip": {"fr": "Impossible à rater : Quistis te donne ces deux G-Forces au tout début. Tu peux les avoir plus tôt avec l'écran d'étude de Squall, en classe.", "en": "You cannot miss it: Quistis gives you these two Guardian Forces at the very start. You can get them earlier from Squall's study panel, in the classroom."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8927-final-fantasy-viii-gf-guide-locations-to-get-every-guardian-force-summon-missable-gfs-abilities-and-more"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VIII/Achievements-and-Trophies/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_3",
+      "tip": {"fr": "Elle se vole à un boss avec la commande qui sert à voler la magie. Si tu l'oublies, une seconde chance existe dans le dernier donjon.", "en": "You draw it from a boss, with the Draw command. If you forget, there is a second chance in the final dungeon."},
+      "spoiler": {"fr": "Vole-la au boss volant en haut de la tour de Dollet, pendant l'examen. Sinon, au boss Tri-Point (nom anglais) du dernier donjon.", "en": "Draw it from the flying boss at the top of the Dollet tower, during the exam. Otherwise, from the Tri-Point boss in the final dungeon."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8927-final-fantasy-viii-gf-guide-locations-to-get-every-guardian-force-summon-missable-gfs-abilities-and-more"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VIII/Achievements-and-Trophies/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_8",
+      "tip": {"fr": "Cette G-Force attend au fond d'un tombeau que l'histoire te fait seulement visiter à l'entrée. Ne fais pas demi-tour trop vite : elle est facile à oublier.", "en": "This Guardian Force waits deep inside a tomb that the story only makes you visit at the entrance. Do not turn back too soon: it is easy to forget."},
+      "spoiler": {"fr": "C'est le tombeau du roi inconnu, accessible dès ta première visite à Deling City.", "en": "It is the Tomb of the Unknown King, open from your first visit to Deling City."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8927-final-fantasy-viii-gf-guide-locations-to-get-every-guardian-force-summon-missable-gfs-abilities-and-more"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VIII/Achievements-and-Trophies/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_13",
+      "tip": {"fr": "Elle se vole à un boss avec la commande qui sert à voler la magie. Si tu l'oublies, une seconde chance existe dans le dernier donjon.", "en": "You draw it from a boss, with the Draw command. If you forget, there is a second chance in the final dungeon."},
+      "spoiler": {"fr": "Vole-la à Edea, au combat de l'université de Galbadia. Sinon, au boss Catoblepas (nom anglais) du dernier donjon.", "en": "Draw it from Edea, in the Galbadia Garden fight. Otherwise, from the Catoblepas boss in the final dungeon."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8927-final-fantasy-viii-gf-guide-locations-to-get-every-guardian-force-summon-missable-gfs-abilities-and-more"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VIII/Achievements-and-Trophies/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_14",
+      "tip": {"fr": "Elle se vole à un boss avec la commande qui sert à voler la magie. Si tu l'oublies, une seconde chance existe dans le dernier donjon.", "en": "You draw it from a boss, with the Draw command. If you forget, there is a second chance in the final dungeon."},
+      "spoiler": {"fr": "Vole-la à NORG, sous l'université de Balamb. Sinon, au boss Trauma (nom anglais) du dernier donjon.", "en": "Draw it from NORG, under Balamb Garden. Otherwise, from the Trauma boss in the final dungeon."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8927-final-fantasy-viii-gf-guide-locations-to-get-every-guardian-force-summon-missable-gfs-abilities-and-more"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VIII/Achievements-and-Trophies/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_15",
+      "tip": {"fr": "Elle se vole à un boss avec la commande qui sert à voler la magie. Si tu l'oublies, une seconde chance existe dans le dernier donjon.", "en": "You draw it from a boss, with the Draw command. If you forget, there is a second chance in the final dungeon."},
+      "spoiler": {"fr": "Vole-la à Fujin, au combat de l'hôtel de Balamb. Sinon, au boss Red Giant (nom anglais) du dernier donjon.", "en": "Draw it from Fujin, in the Balamb hotel fight. Otherwise, from the Red Giant boss in the final dungeon."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8927-final-fantasy-viii-gf-guide-locations-to-get-every-guardian-force-summon-missable-gfs-abilities-and-more"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VIII/Achievements-and-Trophies/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_16",
+      "tip": {"fr": "C'est un boss facultatif : bats-le quand tu le croises, avant d'avancer dans l'histoire. Si tu l'oublies, une seconde chance existe dans le dernier donjon.", "en": "It is an optional boss: beat it when you come across it, before you move the story on. If you forget, there is a second chance in the final dungeon."},
+      "spoiler": {"fr": "Il attend au centre de l'université de Galbadia, pendant la bataille entre les deux universités. Sinon, vole-le au boss Gargantua (nom anglais) du dernier donjon.", "en": "It waits in the middle of Galbadia Garden, during the battle between the two Gardens. Otherwise, draw it from the Gargantua boss in the final dungeon."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8927-final-fantasy-viii-gf-guide-locations-to-get-every-guardian-force-summon-missable-gfs-abilities-and-more"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VIII/Achievements-and-Trophies/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_17",
+      "tip": {"fr": "Elle se vole à un boss avec la commande qui sert à voler la magie. Si tu l'oublies, une seconde chance existe dans le dernier donjon.", "en": "You draw it from a boss, with the Draw command. If you forget, there is a second chance in the final dungeon."},
+      "spoiler": {"fr": "Vole-la aux deux lézards qui attaquent à Deling City, pendant la parade. Sinon, au boss Krysta (nom anglais) du dernier donjon.", "en": "Draw it from the two lizards that attack in Deling City, during the parade. Otherwise, from the Krysta boss in the final dungeon."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8927-final-fantasy-viii-gf-guide-locations-to-get-every-guardian-force-summon-missable-gfs-abilities-and-more"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VIII/Achievements-and-Trophies/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_18",
+      "tip": {"fr": "Elle ne se vole pas et ne se combat pas : il faut réunir des objets rares, puis utiliser l'un d'eux depuis l'inventaire.", "en": "You neither draw it nor fight it: you have to gather rare items, then use one of them from your inventory."},
+      "spoiler": {"fr": "Il faut la Solomon Ring (à Tears' Point), six Malboro Tentacle, six Steel Pipe et six Remedy+ (noms anglais). Utilise ensuite la Solomon Ring.", "en": "You need the Solomon Ring (at Tears' Point), six Malboro Tentacles, six Steel Pipes and six Remedy+. Then use the Solomon Ring."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8927-final-fantasy-viii-gf-guide-locations-to-get-every-guardian-force-summon-missable-gfs-abilities-and-more"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VIII/Side-Quests/Doomtrain-GF.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_19",
+      "tip": {"fr": "Une carte rare est une carte de niveau 8 ou plus. La reine des cartes en demande pour sa quête : perds-en une contre elle, tu pourras la regagner.", "en": "A rare card is a card of level 8 or more. The Queen of Cards needs some for her quest: lose one to her, you can win it back later."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VIII/Achievements-and-Trophies/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8936-final-fantasy-viii-triple-triad-guide-rare-card-locations-queen-of-cards-card-club-quest"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_20",
+      "tip": {"fr": "Gagne d'abord une quinzaine de parties contre d'autres élèves de l'université. Les membres du club acceptent ensuite de jouer, dans un ordre précis.", "en": "First win about fifteen games against other students in the Garden. The club members then agree to play, in a set order."},
+      "spoiler": {"fr": "Pour le dernier, parle de cartes au docteur Kadowaki, puis dors dans ta chambre jusqu'à ce que Quistis vienne te défier.", "en": "For the last one, play cards with Dr. Kadowaki, then sleep in your dorm until Quistis comes to challenge you."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VIII/Achievements-and-Trophies/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8936-final-fantasy-viii-triple-triad-guide-rare-card-locations-queen-of-cards-card-club-quest"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_25",
+      "missable": true,
+      "tip": {"fr": "Ramasse chaque numéro dès que tu entres dans une ville : hôtels et maisons surtout. Certains disparaissent pour de bon, et les villes ferment à la fin du jeu.", "en": "Pick up each issue as soon as you enter a town: mostly hotels and houses. Some are lost for good, and the towns close at the end of the game."},
+      "spoiler": {"fr": "Le plus facile à perdre est sur le navire des SeeD blancs : prends-le avant de quitter le bateau.", "en": "The easiest one to lose is on the White SeeD Ship: take it before you leave the boat."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VIII/Achievements-and-Trophies/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8934-final-fantasy-viii-magazines-magazine-locations-for-combat-king-pet-pals-occult-fan-and-timber-maniacs"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_26",
+      "tip": {"fr": "Il faut le vaisseau volant. Cherche une île déserte où quelque chose de vert apparaît par moments, et touche-le pour lancer le combat.", "en": "You need the airship. Look for a desert island where something green shows up from time to time, and touch it to start the fight."},
+      "spoiler": {"fr": "L'île est à l'est des ruines de Centra.", "en": "The island is east of the Centra Ruins."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8927-final-fantasy-viii-gf-guide-locations-to-get-every-guardian-force-summon-missable-gfs-abilities-and-more"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VIII/Achievements-and-Trophies/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_27",
+      "tip": {"fr": "Bats vingt Tomberrys au même endroit : leur roi apparaît ensuite. Règle d'abord le combat qui impose un chronomètre dans ce lieu, tu seras tranquille.", "en": "Beat twenty Tonberries in the same place: their king then shows up. First win the fight that puts a timer on this place, and you can take your time."},
+      "spoiler": {"fr": "Le lieu est celui des ruines de Centra, et le chronomètre s'arrête une fois Odin battu.", "en": "The place is the Centra Ruins, and the timer goes away once Odin is beaten."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8927-final-fantasy-viii-gf-guide-locations-to-get-every-guardian-force-summon-missable-gfs-abilities-and-more"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VIII/Side-Quests/Tonberry-King-GF.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_28",
+      "tip": {"fr": "Elle se vole à un boss facultatif très dur. Tu peux aussi la voler plus simplement à un boss du dernier donjon.", "en": "You draw it from a very hard optional boss. You can also draw it more easily from a boss in the final dungeon."},
+      "spoiler": {"fr": "Le boss facultatif est tout au fond du centre de recherche sous-marin. L'autre boss est Tiamat, dans le dernier donjon.", "en": "The optional boss is at the very bottom of the deep sea research center. The other boss is Tiamat, in the final dungeon."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8927-final-fantasy-viii-gf-guide-locations-to-get-every-guardian-force-summon-missable-gfs-abilities-and-more"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VIII/Achievements-and-Trophies/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_30",
+      "tip": {"fr": "Parle à Cid avant de partir pour Timber : il te donne une lampe. Utilise-la depuis le menu, sauvegarde faite, car elle lance un combat.", "en": "Talk to Cid before you leave for Timber: he gives you a lamp. Save, then use it from the menu, because it starts a fight."},
+      "spoiler": {"fr": "Rends Nosferatu aveugle : sa plus grosse attaque physique te ratera.", "en": "Blind Diablos: his strongest physical attack will miss."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8927-final-fantasy-viii-gf-guide-locations-to-get-every-guardian-force-summon-missable-gfs-abilities-and-more"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VIII/Achievements-and-Trophies/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_31",
+      "tip": {"fr": "Il t'attend dans un lieu caché en pleine mer, que seul le vaisseau volant permet d'atteindre.", "en": "It waits in a hidden place out at sea, which only the airship can reach."},
+      "spoiler": {"fr": "C'est le centre de recherche dans le coin en bas à gauche de la carte. À sa troisième question, choisis la réponse cachée sous les autres.", "en": "It is the research center in the bottom left corner of the map. At its third question, pick the answer hidden below the others."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8927-final-fantasy-viii-gf-guide-locations-to-get-every-guardian-force-summon-missable-gfs-abilities-and-more"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VIII/Achievements-and-Trophies/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_1",
+      "tip": {"fr": "Passe les tests écrits du menu : chacun réussi te fait gagner un rang. Ton niveau limite le nombre de tests, donc gagne aussi de l'expérience.", "en": "Take the written tests in the menu: each one you pass raises your rank by one. Your level limits how many tests you can take, so gain experience too."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VIII/Achievements-and-Trophies/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8922-final-fantasy-viii-seed-rank-guide-written-test-answers-field-exam-choices-and-grading"}
+      ]
+    }
+  ]
+}

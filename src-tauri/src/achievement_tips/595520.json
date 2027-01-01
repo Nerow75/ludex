@@ -1,0 +1,24 @@
+{
+  "appid": 595520,
+  "game": "Final Fantasy XII The Zodiac Age",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "ACH_MASTER_LICENSE",
+      "tip": {"fr": "Équipe le « Golden Amulet » (nom anglais) : cet accessoire double les points de permis de celui qui le porte. Le mode Épreuves permet aussi d'en gagner vite.", "en": "Equip the Golden Amulet: this accessory doubles the License Points of whoever wears it. Trial Mode is also a quick way to earn some."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5784-final-fantasy-xii-license-board-and-lp-guide-for-the-zodiac-age"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/137887/article/ff12-the-zodiac-age-earn-fast-lp-rare-items-in-trial-mode-early-farming-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_TRIAL_MODE_50",
+      "tip": {"fr": "Tu entres avec l'équipe d'une de tes sauvegardes, et le butin peut revenir dans ta partie. Tous les dix niveaux, tu peux sauvegarder et rapporter tes récompenses.", "en": "You enter with the party from one of your saves, and the loot can come back to your game. Every ten levels, you can save and bring your rewards back."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/137887/article/ff12-the-zodiac-age-earn-fast-lp-rare-items-in-trial-mode-early-farming-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5790-final-fantasy-xii-the-zodiac-age-trophy-guide-and-list"}
+      ]
+    }
+  ]
+}
