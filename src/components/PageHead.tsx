@@ -17,10 +17,9 @@ interface Props {
   active: string;
   counts: Readonly<Record<string, number>>;
   onSelect: (id: string) => void;
-  onSlot: (slot: HTMLElement | null) => void;
 }
 
-export function PageHead({ title, screens, active, counts, onSelect, onSlot }: Props) {
+export function PageHead({ title, screens, active, counts, onSelect }: Props) {
   const tabs = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const row = tabs.current;
@@ -29,8 +28,8 @@ export function PageHead({ title, screens, active, counts, onSelect, onSlot }: P
     row.scrollLeft = Math.min(tab.offsetLeft, Math.max(row.scrollLeft, tab.offsetLeft + tab.offsetWidth - row.clientWidth));
   }, [active]);
   return (
-    <div className="bar page-head" data-nav-2d>
-      <h2>{title}</h2>
+    <div className="page-head" data-nav-2d>
+      <h2 className="sr-only">{title}</h2>
       <div ref={tabs} className="seg tabs" role="group" aria-label={title} data-tools data-glide>
         {screens.map((s) => (
           <button key={s.id} type="button" className="tabs__tab" data-nav data-screen={s.id} aria-current={s.id === active ? "page" : undefined} onClick={() => s.id !== active && onSelect(s.id)}>
@@ -40,7 +39,6 @@ export function PageHead({ title, screens, active, counts, onSelect, onSlot }: P
           </button>
         ))}
       </div>
-      <div className="page-head__tools" ref={onSlot} />
     </div>
   );
 }

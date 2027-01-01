@@ -179,6 +179,9 @@ export const UndoIcon = () => (
   <svg {...base}><path d="M9 14 4.5 9.5 9 5" /><path d="M4.5 9.5h10a5 5 0 0 1 0 10H11" /></svg>
 );
 /** Sauvegardes : une disquette. */
+export const GiftIcon = () => (
+  <svg {...base}><path d="M4.5 11.5h15v8.5h-15zM3.5 7.5h17v4h-17zM12 7.5V20M12 7.5c-1.5-4-6-4-6-1.5 0 1.5 3 1.5 6 1.5zM12 7.5c1.5-4 6-4 6-1.5 0 1.5-3 1.5-6 1.5z" /></svg>
+);
 export const SaveIcon = () => (
   <svg {...base}>
     <path d="M5.5 4.5h10l3 3v11a1 1 0 0 1-1 1h-12a1 1 0 0 1-1-1v-13a1 1 0 0 1 1-1z" />

@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type FocusEvent, type PointerEvent as ReactPointerEvent } from "react";
 import { MAX_COLLECTION_NAME, type Profile } from "../lib/api";
-import { t } from "../lib/i18n";
-import { groupOpen, GROUP_FACES, MINE_GROUP, OPEN_GROUPS_DEFAULT, sideGroups, STEAM_GROUP, type CollectionFace, type Section } from "../lib/sections";
+import { formatNumber, t } from "../lib/i18n";
+import { groupOpen, GROUP_FACES, MINE_GROUP, OPEN_GROUPS_DEFAULT, sideGroups, STEAM_GROUP, type CollectionFace, type Section, type SectionScreen } from "../lib/sections";
 import { Cover } from "./Cover";
 import { Glide } from "./Glide";
 import { ChevronRightIcon, LudexMark, PlusIcon, SidebarIcon, SparkIcon, SlidersIcon, TvIcon } from "./Icons";
@@ -25,6 +25,9 @@ interface Props {
   settingsActive: boolean;
   onSettings: () => void;
   faces: ReadonlyMap<string, CollectionFace>;
+  /** Écran affiché de l'entrée en cours, et nombre de jeux des écrans qui en ont un. */
+  screen: string | null;
+  counts: Readonly<Record<string, number>>;
   onCouch: () => void;
   profile: Profile;
   onProfile: () => void;
@@ -89,7 +92,8 @@ function Faces({ face, icon }: { face: CollectionFace; icon: Section["icon"] }) 
   );
 }
 
-export function Sidebar({ sections, active, onSelect, collapsed, floating, onToggle, onFloatClose, onCreateCollection, onCreateSmart, settingsActive, onSettings, faces, onCouch, profile, onProfile }: Props) {
+export function Sidebar({ sections, active, onSelect, collapsed, floating, onToggle, onFloatClose, onCreateCollection, onCreateSmart, settingsActive, onSettings, faces, screen, counts, onCouch, profile, onProfile }: Props) {
+  const [peek, setPeek] = useState<string | null>(null);
   const [creating, setCreating] = useState(false);
   const [opened, setOpened] = useState(readOpenGroups);
   const [tip, setTip] = useState<Tip | null>(null);
@@ -149,12 +153,15 @@ export function Sidebar({ sections, active, onSelect, collapsed, floating, onTog
   const hint = (label: string, keys: string | null) => (rail ? undefined : keys ? `${label} (${keys})` : label);
 
   const mark = <Glide group="side" className="side__pill" />;
+  const screenName = (x: SectionScreen) => (counts[x.id] === undefined ? x.label : `${x.label} · ${formatNumber(counts[x.id])}`);
   const item = (s: Section) => {
     const i = sections.indexOf(s);
     const keys = i < 9 && !s.foot ? `Ctrl+${i + 1}` : null;
     const face = faces.get(s.id);
     const name = face ? `${s.label}, ${t.library.gameCount(face.count)}` : s.label;
     const current = s.id === active;
+    const screens = current && screen ? s.screens : undefined;
+    const shown = screens?.find((x) => x.id === peek) ?? screens?.find((x) => x.id === screen);
     return (
       <li key={s.id}>
         {current && mark}
@@ -171,8 +178,29 @@ export function Sidebar({ sections, active, onSelect, collapsed, floating, onTog
           onClick={() => pick(() => onSelect(s.id))}
         >
           {face ? <Faces face={face} icon={s.icon} /> : s.icon()}
-          <span className="side__label">{s.label}{face && <small>{t.library.gameCount(face.count)}</small>}</span>
+          <span className="side__label">{s.label}{face ? <small>{t.library.gameCount(face.count)}</small> : shown && !rail && <small>{screenName(shown)}</small>}</span>
         </button>
+        {screens && (
+          <div className="side__screens" role="group" aria-label={s.label} onPointerLeave={() => setPeek(null)} onBlur={() => setPeek(null)}>
+            {screens.map((x) => (
+              <button
+                key={x.id}
+                type="button"
+                className="side__screen"
+                data-screen={x.id}
+                data-tip={screenName(x)}
+                aria-current={x.id === screen ? "page" : undefined}
+                aria-label={screenName(x)}
+                title={hint(screenName(x), null)}
+                onPointerEnter={() => setPeek(x.id)}
+                onFocus={() => setPeek(x.id)}
+                onClick={() => pick(() => onSelect(x.id))}
+              >
+                {x.icon()}
+              </button>
+            ))}
+          </div>
+        )}
       </li>
     );
   };

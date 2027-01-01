@@ -161,6 +161,7 @@ export default {
     sizes: { small: "Petites jaquettes", medium: "Jaquettes moyennes", large: "Grandes jaquettes" },
     more: (n: number) => `+ ${frNum(n)}`,
     moreLabel: "Autres launchers",
+    allLaunchers: "Revenir à tous les launchers",
     letters: "Aller à une lettre",
     letter: (letter: string) => (letter === "#" ? "Chiffres et symboles" : `Lettre ${letter}`),
     list: "Liste",

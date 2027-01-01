@@ -1,23 +1,26 @@
 import { useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import { fittingItems } from "../lib/libraryBar";
 import { t } from "../lib/i18n";
+import { CloseIcon } from "./Icons";
 
 interface Item<T extends string> {
   id: T;
   label: string;
   count: string;
-  icon?: ReactNode;
+  icon: ReactNode;
 }
 
 interface Props<T extends string> {
   label: string;
   items: Item<T>[];
   active: T;
+  /** Valeur « aucun filtre » : jamais dans `items`, reprise en recliquant le logo choisi. */
+  none: T;
   nav?: boolean;
   onPick: (id: T) => void;
 }
 
-export function FilterRow<T extends string>({ label, items, active, nav, onPick }: Props<T>) {
+export function FilterRow<T extends string>({ label, items, active, none, nav, onPick }: Props<T>) {
   const rowRef = useRef<HTMLDivElement>(null);
   const ghostRef = useRef<HTMLDivElement>(null);
   const [shown, setShown] = useState<number[]>(() => items.map((_, i) => i));
@@ -45,7 +48,9 @@ export function FilterRow<T extends string>({ label, items, active, nav, onPick 
 
   const visible = shown.filter((i) => i < items.length);
   const hidden = items.filter((_, i) => !visible.includes(i));
-  const content = (i: Item<T>) => <>{i.icon}{i.label} <em>{i.count}</em></>;
+  const content = (i: Item<T>) => i.id === active
+    ? <>{i.icon}<span className="filter-row__name">{i.label}</span> <em>{i.count}</em><CloseIcon /></>
+    : <>{i.icon}<span className="sr-only">{i.label}, </span><em>{i.count}</em></>;
   return (
     <div className="filter-row" ref={rowRef}>
       <div className="seg filter-row__ghost" ref={ghostRef} aria-hidden="true">
@@ -56,7 +61,7 @@ export function FilterRow<T extends string>({ label, items, active, nav, onPick 
         {visible.map((n) => {
           const i = items[n];
           return (
-            <button key={i.id} type="button" aria-pressed={i.id === active} data-nav={nav || undefined} onClick={() => onPick(i.id)}>
+            <button key={i.id} type="button" aria-pressed={i.id === active} title={i.id === active ? t.app.bar.allLaunchers : i.label} data-nav={nav || undefined} onClick={() => onPick(i.id === active ? none : i.id)}>
               {content(i)}
             </button>
           );
