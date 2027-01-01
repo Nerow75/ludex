@@ -2,9 +2,11 @@
 //! n'enregistre pas ce qu'il y trouve. Le front n'envoie que l'id du jeu et la clé d'une partie
 //! de la liste faite ici.
 
+mod celeste;
 mod elden_ring;
 mod ender_lilies;
 mod far_cry_primal;
+mod gta;
 mod hogwarts;
 mod just_cause;
 mod kraken;
@@ -52,6 +54,9 @@ enum Base {
     Steam,
     /// Dossier d'Ubisoft Connect, où les jeux Ubisoft rangent leurs sauvegardes même lancés par Steam.
     Ubisoft,
+    Documents,
+    /// Dossier où le jeu est installé.
+    Game,
 }
 
 #[derive(Clone, Copy, PartialEq)]
@@ -60,6 +65,8 @@ enum Naming {
     Numbered,
     /// `GameSlot_0.sav` à `GameSlot_9.sav` : le jeu compte à partir de 1.
     GameSlot,
+    /// Ce début, un numéro, cette fin. Le premier numéro est celui de la première partie.
+    Counted(&'static str, &'static str, u32),
     /// `HL-00-12.sav` : personnage, puis emplacement. Seul le plus récent de chaque personnage compte.
     PerCharacter,
     /// Tout fichier de cette extension, le nom du fichier servant de nom. Les réglages du jeu sont écartés.
@@ -221,6 +228,50 @@ const SOURCES: &[Source] = &[
         read: Read::Many(elden_ring::read),
         title: None,
     },
+    Source {
+        map: 504_230,
+        links: include_str!("map_saves/504230.json"),
+        base: Base::Game,
+        folders: &["Saves"],
+        levels: 0,
+        inner: &[""],
+        naming: Naming::Counted("", ".celeste", 0),
+        read: Read::One(celeste::read),
+        title: None,
+    },
+    Source {
+        map: 1_546_970,
+        links: include_str!("map_saves/1546970.json"),
+        base: Base::Documents,
+        folders: &["Rockstar Games", "GTA III Definitive Edition", "Profiles"],
+        levels: 1,
+        inner: &[""],
+        naming: Naming::Counted("GTA3sf", ".sav", 1),
+        read: Read::One(gta::three),
+        title: None,
+    },
+    Source {
+        map: 1_546_990,
+        links: include_str!("map_saves/1546990.json"),
+        base: Base::Documents,
+        folders: &["Rockstar Games", "GTA Vice City Definitive Edition", "Profiles"],
+        levels: 1,
+        inner: &[""],
+        naming: Naming::Counted("GTAVCsf", ".sav", 1),
+        read: Read::One(gta::vice),
+        title: None,
+    },
+    Source {
+        map: 1_547_000,
+        links: include_str!("map_saves/1547000.json"),
+        base: Base::Documents,
+        folders: &["Rockstar Games", "GTA San Andreas Definitive Edition", "Profiles"],
+        levels: 1,
+        inner: &[""],
+        naming: Naming::Counted("GTASAsf", ".sav", 1),
+        read: Read::One(gta::san),
+        title: None,
+    },
 ];
 
 /// Points de la carte, chacun avec ses conditions : une seule vraie suffit.
@@ -249,6 +300,11 @@ fn name_of(naming: Naming, file: &str) -> Option<Name> {
         Naming::GameSlot => {
             let slot: u32 = file.strip_prefix("GameSlot_")?.strip_suffix(".sav")?.parse().ok().filter(|n| *n <= 9)?;
             Some(Name { group: file.into(), number: Some(slot + 1), label: None })
+        }
+        Naming::Counted(start, end, first) => {
+            let digits = file.strip_prefix(start)?.strip_suffix(end)?;
+            let slot: u32 = digits.parse().ok().filter(|n: &u32| (first..=99).contains(n) && n.to_string() == digits)?;
+            Some(Name { group: file.into(), number: Some(slot - first + 1), label: None })
         }
         Naming::PerCharacter => {
             let (who, slot) = file.strip_prefix("HL-")?.strip_suffix(".sav")?.split_once('-')?;
@@ -297,6 +353,8 @@ fn candidates(source: &Source, env: &Env) -> Vec<Candidate> {
         Base::Roaming => &env.app_data,
         Base::Steam => &env.steam_root,
         Base::Ubisoft => &env.ubisoft_root,
+        Base::Documents => &env.documents,
+        Base::Game => &env.game,
     };
     let Some(dir) = base.as_ref().map(|b| source.folders.iter().fold(b.clone(), |dir, part| dir.join(part))) else { return Vec::new() };
     let mut folders = vec![(String::new(), dir)];
@@ -437,7 +495,8 @@ pub async fn map_save(app: AppHandle, id: String, slot: Option<String>) -> Resul
         let map = crate::achievement_lists::source_of(&game).map(crate::game_maps::map_of);
         let Some(source) = SOURCES.iter().find(|s| Some(s.map) == map) else { return Ok(None) };
         let mut cache = CACHE.lock().unwrap_or_else(|e| e.into_inner());
-        Ok(view(source, &Env::system(), cache.get_or_insert_default(), slot.as_deref()))
+        let env = Env { game: game.install_dir.map(PathBuf::from), ..Env::system() };
+        Ok(view(source, &env, cache.get_or_insert_default(), slot.as_deref()))
     })
     .await
 }
@@ -458,7 +517,7 @@ mod tests {
         }
 
         fn env(&self) -> Env {
-            Env { local_low: Some(self.0.clone()), local_app_data: Some(self.0.clone()), steam_root: Some(self.0.clone()), ubisoft_root: Some(self.0.clone()), app_data: Some(self.0.clone()), ..Env::default() }
+            Env { local_low: Some(self.0.clone()), local_app_data: Some(self.0.clone()), steam_root: Some(self.0.clone()), ubisoft_root: Some(self.0.clone()), app_data: Some(self.0.clone()), documents: Some(self.0.clone()), game: Some(self.0.clone()), ..Env::default() }
         }
 
         /// `age` : secondes écoulées depuis l'écriture.
@@ -493,7 +552,7 @@ mod tests {
     }
 
     /// Sortes de points que la sauvegarde ne permet pas de cocher à coup sûr, ou qui reviennent.
-    const BY_HAND: &[(u32, &[&str])] = &[(8_190, &["place", "bridge", "base"]), (1_623_730, &["skilltree"]), (371_660, &["animal", "hunt"]), (1_245_620, &["landmark", "shrine", "dungeon", "cave", "tunnel", "evergaol", "cross"])];
+    const BY_HAND: &[(u32, &[&str])] = &[(8_190, &["place", "bridge", "base"]), (1_546_970, &["jump", "bribe"]), (1_546_990, &["store", "bandit"]), (1_623_730, &["skilltree"]), (371_660, &["animal", "hunt"]), (1_245_620, &["landmark", "shrine", "dungeon", "cave", "tunnel", "evergaol", "cross"])];
 
     #[test]
     fn chaque_lien_vise_un_point_de_la_carte() {
