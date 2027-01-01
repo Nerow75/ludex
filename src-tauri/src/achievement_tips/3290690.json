@@ -1,0 +1,35 @@
+{
+  "appid": 3290690,
+  "game": "Styx: Blades of Greed",
+  "checked": "2027-01-01",
+  "hidden": {
+    "STORY_04": {"fr": "Acte 4", "en": "Act 4"},
+    "STORY_03": {"fr": "Acte 3", "en": "Act 3"},
+    "STORY_02": {"fr": "Acte 2", "en": "Act 2"},
+    "STORY_01": {"fr": "Acte 1", "en": "Act 1"},
+    "STORY_00": {"fr": "Voici mon histoire", "en": "And this is my story"},
+    "LD_SPOIL_BLUEPRINTS": {"fr": "L’artiste à l’oeuvre", "en": "Doodler"},
+    "QUEEN_KILL": {"fr": "Jamais deux sans trois ?", "en": "It’s afraid"},
+    "QUEEN_STUN_TENTACLE": {"fr": "Matador", "en": "Matador"},
+    "LD_VOMIT_AGAIN": {"fr": "Sacrilège !", "en": "Sacrilege"}
+  },
+  "tips": [
+    {
+      "achievement": "ALL_TOKEN",
+      "tip": {"fr": "La carte du jeu ne les montre pas. Trouve d'abord la rune Raven (nom anglais) : avec la vision d'ambre, elle fait voir les emblèmes à travers les murs. Certains demandent des capacités gagnées plus tard.", "en": "The game map does not show them. Find the Raven rune first: with amber vision, it shows emblems through walls. Some need abilities you get later."},
+      "spoiler": {"fr": "Cette rune est dans le marché du Mur, sur la table de la boutique de Harlow, à côté du point de sauvegarde.", "en": "This rune is in the Wall market, on the table of Harlow's shop, next to the checkpoint."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/styx-blades-of-greed-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/styx-blades-of-greed-all-thief-emblem-locations"}
+      ]
+    },
+    {
+      "achievement": "LOOT_ALL_RUNES",
+      "tip": {"fr": "Il y en a 13. Wren t'en donne une première quand tu lui parles, puis des missions d'équipage aident à trouver les autres.", "en": "There are 13. Wren gives you a first one when you talk to her, then crew missions help you find the others."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/styx-blades-of-greed-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/styx-blades-of-greed-all-rune-locations"}
+      ]
+    }
+  ]
+}

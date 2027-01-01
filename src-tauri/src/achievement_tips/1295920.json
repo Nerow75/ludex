@@ -1,0 +1,165 @@
+{
+  "appid": 1295920,
+  "game": "The Mortuary Assistant",
+  "checked": "2027-01-01",
+  "hidden": {
+    "NoWayOut": {"fr": "No Way Out", "en": "No Way Out"},
+    "OurSecretBelow": {"fr": "Our Secret Below", "en": "Our Secret Below"},
+    "Closure": {"fr": "Closure", "en": "Closure"},
+    "JustGiveIn": {"fr": "Just Give In", "en": "Just Give In"},
+    "LetMeIn": {"fr": "Let Me In", "en": "Let Me In"},
+    "ThePhonesDead": {"fr": "The Phone's Dead!", "en": "The Phone's Dead!"},
+    "DjTwoShades": {"fr": "I'm DJ Two-Shades", "en": "I'm DJ Two-Shades"},
+    "NotAfraidOfGhosts": {"fr": "I ain't afraid of no ghost", "en": "I ain't afraid of no ghost"},
+    "TheHouseOfDelver": {"fr": "The House of Delver", "en": "The House of Delver"},
+    "BreakingAndEntering": {"fr": "Breaking and Entering", "en": "Breaking and Entering"},
+    "Unforgiven": {"fr": "The Unforgiven", "en": "The Unforgiven"},
+    "DeadComfort": {"fr": "Do the dead comfort you?", "en": "Do the dead comfort you?"}
+  },
+  "tips": [
+    {
+      "achievement": "MyFirstbody",
+      "tip": {"fr": "N'ignore pas le tutoriel proposé au début : c'est lui qui donne le succès, et il explique tout le reste.", "en": "Do not skip the tutorial offered at the start: it gives the achievement, and it explains everything else."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-mortuary-assistant-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/the-mortuary-assistant-100-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "NoWayOut",
+      "missable": true,
+      "tip": {"fr": "À ta première nuit, dès le premier phénomène étrange, cours dehors et essaie le portail, la voiture et la clôture. Une même partie ne donne pas à la fois ce succès et celui de la personne qui reste travailler.", "en": "On your first night, at the first strange event, run outside and try the gate, the car and the fence. One save cannot give both this and the achievement for staying at work."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-mortuary-assistant-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/the-mortuary-assistant-100-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "FirstEndings",
+      "tip": {"fr": "Il faut le bon corps et le bon nom. Des cendres posées sur le ventre, puis une allumette, font apparaître le signe de la maison du démon.", "en": "You need the right body and the right name. Ashes on the stomach, then a match, reveal the sign of the demon's house."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-mortuary-assistant-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/the-mortuary-assistant-100-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Turbo",
+      "tip": {"fr": "Appuie sur le bouton de l'ordinateur de bureau, à côté de l'écran.", "en": "Press the button on the desktop computer, next to the monitor."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-mortuary-assistant-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/the-mortuary-assistant-100-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "OurSecretBelow",
+      "tip": {"fr": "Il faut d'abord ouvrir la trappe extérieure, puis une clé rangée au même étage que les corps.", "en": "First open the outside hatch, then you need a key kept on the same floor as the bodies."},
+      "spoiler": {"fr": "La grande clé est dans un tiroir de la salle d'embaumement, cachée sous autre chose. Au sous-sol, elle ouvre la porte de droite.", "en": "The large key is in a drawer of the embalming room, hidden under something. In the basement, it opens the door on the right."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-mortuary-assistant-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/the-mortuary-assistant-100-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Basement",
+      "tip": {"fr": "Attends l'événement qui montre le code avant de l'utiliser. La clé est dans une boîte fermée, dans un meuble bas de la salle d'embaumement.", "en": "Wait for the event that shows the code before using it. The key is in a locked box, in a low cabinet of the embalming room."},
+      "spoiler": {"fr": "Le code est toujours 197044.", "en": "The code is always 197044."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-mortuary-assistant-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/the-mortuary-assistant-100-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "KnowYou",
+      "tip": {"fr": "N'embaume qu'un ou deux corps, trouve le bon nom et le bon corps, puis mets celui-ci au four avec sa marque.", "en": "Embalm only one or two bodies, find the right name and the right body, then burn that one with its mark."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-mortuary-assistant-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/the-mortuary-assistant-100-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "TenImmersion",
+      "tip": {"fr": "Tire la chasse d'eau dans les toilettes.", "en": "Flush the toilet in the washroom."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-mortuary-assistant-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/the-mortuary-assistant-100-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Closure",
+      "tip": {"fr": "Avant de partir travailler, fouille le meuble sous la télé de l'appartement et emporte ce que tu y trouves.", "en": "Before leaving for work, search the cabinet under the apartment TV and take what you find."},
+      "spoiler": {"fr": "Selon l'événement qui arrive, remets les pièces dans les mains de Rebecca, ou le collier au cou de son père. Termine ensuite la nuit avec le bon corps et le bon nom.", "en": "Depending on the event you get, place the coins in Rebecca's hands, or the necklace on her father. Then finish the night with the right body and the right name."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-mortuary-assistant-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/the-mortuary-assistant-100-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "LetMeIn",
+      "tip": {"fr": "Il suffit de te tromper de corps ou de nom au moment de brûler.", "en": "Just get the body or the name wrong when you burn it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-mortuary-assistant-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/the-mortuary-assistant-100-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ThePhonesDead",
+      "missable": true,
+      "tip": {"fr": "À ta première nuit, dès que l'appel se termine, clique de nouveau sur l'appareil. Passé ce moment, il faut effacer la partie.", "en": "On your first night, as soon as the call ends, click the device again. After that moment, you have to erase your data."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-mortuary-assistant-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/the-mortuary-assistant-100-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "AllThePieces",
+      "tip": {"fr": "Les événements tombent au hasard : enchaîne les nuits et vise toutes les fins. Il faut souvent une dizaine de parties.", "en": "Events are random: chain the nights and aim for every ending. It often takes around ten runs."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-mortuary-assistant-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/the-mortuary-assistant-all-the-pieces-achievement-checklist.html"}
+      ]
+    },
+    {
+      "achievement": "ThrowVase",
+      "tip": {"fr": "Il est sur une table, dans la pièce de l'entrée. Le tutoriel doit être terminé.", "en": "It is on a table, in the front room. The tutorial must be finished."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-mortuary-assistant-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/the-mortuary-assistant-100-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "DjTwoShades",
+      "tip": {"fr": "Avant de partir travailler, reste près de la radio de l'appartement jusqu'à ce que tout soit passé. Compte un quart d'heure.", "en": "Before leaving for work, stay near the apartment radio until everything has played. Allow about fifteen minutes."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-mortuary-assistant-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/the-mortuary-assistant-100-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "NotAfraidOfGhosts",
+      "missable": true,
+      "tip": {"fr": "À ta première nuit, au premier phénomène étrange, ignore-le et continue le travail en cours sans quitter la pièce. Une même partie ne donne pas à la fois ce succès et celui de la fuite.", "en": "On your first night, at the first strange event, ignore it and carry on with the task without leaving the room. One save cannot give both this and the achievement for running away."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-mortuary-assistant-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/the-mortuary-assistant-100-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "TheHouseOfDelver",
+      "tip": {"fr": "Ouvre d'abord les deux portes du sous-sol.", "en": "Open both basement doors first."},
+      "spoiler": {"fr": "Parle à la femme du cercueil. Mets sa marque, et non celle du démon, sur le corps possédé, puis brûle-le. Redescends ensuite la libérer avec le coupe-boulon.", "en": "Talk to the woman in the coffin. Put her mark, not the demon's, on the possessed body, then burn it. Then go back down and free her with the bolt cutters."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-mortuary-assistant-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/the-mortuary-assistant-the-sixth-ending-guide.html"}
+      ]
+    },
+    {
+      "achievement": "BreakingAndEntering",
+      "tip": {"fr": "Il faut un outil trouvé au sous-sol et une pièce électrique trouvée à l'étage.", "en": "You need a tool found in the basement and an electrical part found upstairs."},
+      "spoiler": {"fr": "Casse le verrou avec le marteau posé sur le bureau du sous-sol. Prends le fusible dans un tiroir du bureau, en haut, et place-le dans le tableau des toilettes.", "en": "Break the lock with the hammer on the basement desk. Take the fuse from a desk drawer upstairs and put it in the washroom panel."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-mortuary-assistant-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/the-mortuary-assistant-the-sixth-ending-guide.html"}
+      ]
+    }
+  ]
+}

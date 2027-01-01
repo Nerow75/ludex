@@ -1,0 +1,72 @@
+{
+  "appid": 1294420,
+  "game": "Rollerdrome",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "UNTOUCHABLE",
+      "tip": {"fr": "Rejoue la première arène : c'est la plus simple. Si tu bloques, l'invincibilité du menu d'assistance n'empêche pas le succès.", "en": "Replay the first arena: it is the easiest. If you are stuck, the invincibility in the assist menu does not block the achievement."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/rollerdrome-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/346188/article/rollerdrome-untouchable-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "COMPLETIONIST",
+      "tip": {"fr": "Chaque défi validé reste acquis, même si tu meurs ensuite. Les aides du menu d'assistance sont permises : elles te coupent seulement des classements en ligne.", "en": "Every completed challenge stays yours, even if you die afterwards. The options of the assist menu are allowed: they only remove you from the online leaderboards."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/rollerdrome-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/347624/article/rollerdrome-how-to-bypass-challenge-requirements/"}
+      ]
+    },
+    {
+      "achievement": "ONEFORTHERECORDBOOKS",
+      "tip": {"fr": "Varie les figures et ramasse les jetons de combo placés dans l'arène pour garder la série. Les éliminations au ralenti parfait rapportent plus.", "en": "Vary your tricks and grab the combo tokens placed in the arena to keep the chain going. Perfect slow motion kills give more."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/rollerdrome-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/348290/article/rollerdrome-6-tips-to-help-you-get-higher-scores/"}
+      ]
+    },
+    {
+      "achievement": "WELCOMETOROLLERDROME",
+      "tip": {"fr": "Ce mode s'ouvre quand tu finis la campagne principale. Il reprend les mêmes arènes avec des ennemis bien plus durs : la première suffit ici.", "en": "This mode opens when you finish the main campaign. It uses the same arenas with much tougher enemies: the first one is enough here."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/rollerdrome-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/347588/article/rollerdrome-out-for-blood-mode-explained-how-to-unlock/"}
+      ]
+    },
+    {
+      "achievement": "NOBIGGIE",
+      "tip": {"fr": "Ce mode s'ouvre après la campagne principale et reprend ses 11 arènes, en plus dur. Les aides du menu d'assistance sont permises.", "en": "This mode opens after the main campaign and uses its 11 arenas, made harder. The options of the assist menu are allowed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/rollerdrome-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/347588/article/rollerdrome-out-for-blood-mode-explained-how-to-unlock/"}
+      ]
+    },
+    {
+      "achievement": "NEVEROUTGUNNED",
+      "tip": {"fr": "C'est le boss de la fin des quarts de finale. Seul le combat compte, pas l'arène d'avant, et tu peux le reprendre à mi-parcours. L'invincibilité du menu d'assistance marche aussi.", "en": "This is the boss at the end of the quarter finals. Only the fight counts, not the arena before it, and you can restart from halfway. The invincibility in the assist menu works too."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/rollerdrome-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/348142/article/rollerdrome-how-to-beat-the-spider-tank-mk-1-boss-guide/"}
+      ]
+    },
+    {
+      "achievement": "EVERYTRICKINTHEBOOK",
+      "tip": {"fr": "Il y en a 13, et la liste est dans le menu pause. Fais-les dans la première arène : bouton de grab seul, avec chaque direction, avec chaque direction deux fois, puis avec deux directions opposées (gauche droite, droite gauche, haut bas, bas haut).", "en": "There are 13, and the list is in the pause menu. Do them in the first arena: grab button alone, with each direction, with each direction twice, then with two opposite directions (left right, right left, up down, down up)."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/rollerdrome-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/347000/article/rollerdrome-how-to-perform-all-grabs-every-trick-in-the-book/"}
+      ]
+    },
+    {
+      "achievement": "STRIKEAPOSE",
+      "tip": {"fr": "Il y en a 13, et la liste est dans le menu pause. Fais-les dans la première arène : bouton de grind seul, avec chaque direction, avec chaque direction deux fois, puis avec deux directions opposées (gauche droite, droite gauche, haut bas, bas haut).", "en": "There are 13, and the list is in the pause menu. Do them in the first arena: grind button alone, with each direction, with each direction twice, then with two opposite directions (left right, right left, up down, down up)."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/rollerdrome-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/347112/article/rollerdrome-how-to-perform-all-grinds-strike-a-pose/"}
+      ]
+    }
+  ]
+}

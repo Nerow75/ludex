@@ -1,0 +1,105 @@
+{
+  "appid": 1898290,
+  "game": "LEGO Bricktales",
+  "checked": "2027-01-01",
+  "hidden": {
+    "VendorItemsBought": {"fr": "Accro du shopping", "en": "Shopaholic"},
+    "LookChanged": {"fr": "Fais-toi plaiz’ !", "en": "Treat yo self!"},
+    "SandboxUsed": {"fr": "Besoin de personne pour m’amuser", "en": "I can make my own fun"},
+    "SimulationFailed": {"fr": "Dans le vide, sans frottement, ça aurait fonctionné !", "en": "It works in a frictionless vacuum"},
+    "DestroyEverything": {"fr": "Désassemblage d’urgence", "en": "Rapid planned disassembly"}
+  },
+  "tips": [
+    {
+      "achievement": "JungleChestsFinished",
+      "tip": {"fr": "Il y en a 13, et certains demandent des capacités gagnées plus tard : reviens après l'histoire.", "en": "There are 13, and some need abilities you get later: come back after the story."},
+      "spoiler": {"fr": "L'un d'eux est donné par le biologiste, en échange des 20 caméléons.", "en": "One of them is given by the biologist, in exchange for the 20 chameleons."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lego-bricktales-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/all-chest-locations-jungle-level-lego-bricktales/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/all-animal-locations-jungle-level-lego-bricktales/"}
+      ]
+    },
+    {
+      "achievement": "DesertChestsFinished",
+      "tip": {"fr": "Il y en a 13, et certains demandent des capacités gagnées plus tard : reviens après l'histoire.", "en": "There are 13, and some need abilities you get later: come back after the story."},
+      "spoiler": {"fr": "L'un d'eux est donné par le jardinier, en échange des 20 coccinelles.", "en": "One of them is given by the gardener, in exchange for the 20 ladybugs."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lego-bricktales-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/all-chest-locations-desert-level-lego-bricktales/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/all-animal-locations-desert-level-lego-bricktales/"}
+      ]
+    },
+    {
+      "achievement": "MedievalChestsFinished",
+      "tip": {"fr": "Il y en a 13. L'un d'eux est la récompense des 20 lapins, à rapporter dans ce monde.", "en": "There are 13. One of them is the reward for the 20 rabbits, to bring back in this world."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lego-bricktales-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/all-animal-locations-medieval-level-lego-bricktales/"}
+      ]
+    },
+    {
+      "achievement": "CityChestsFinished",
+      "tip": {"fr": "Il y en a 13, et certains demandent des capacités gagnées plus tard : reviens après l'histoire.", "en": "There are 13, and some need abilities you get later: come back after the story."},
+      "spoiler": {"fr": "L'un d'eux est donné par l'ornithologue, en échange des 20 oiseaux bleus.", "en": "One of them is given by the ornithologist, in exchange for the 20 blue birds."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lego-bricktales-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/all-chest-locations-city-level-lego-bricktales/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/all-animal-locations-city-level-lego-bricktales/"}
+      ]
+    },
+    {
+      "achievement": "CaribbeanChestsFinished",
+      "tip": {"fr": "Il y en a 13. L'un d'eux est la récompense des 20 bernard-l'ermite, à rapporter dans ce monde.", "en": "There are 13. One of them is the reward for the 20 hermit crabs, to bring back in this world."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lego-bricktales-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/all-animal-locations-caribbean-level-lego-bricktales/"}
+      ]
+    },
+    {
+      "achievement": "ChameleonsFound",
+      "tip": {"fr": "Il y en a 20, soit 4 dans chacun des 5 mondes. Dans les premiers mondes, une partie demande des capacités gagnées plus tard.", "en": "There are 20, which is 4 in each of the 5 worlds. In the early worlds, some need abilities you get later."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lego-bricktales-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/all-animal-locations-jungle-level-lego-bricktales/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/all-animal-locations-desert-level-lego-bricktales/"}
+      ]
+    },
+    {
+      "achievement": "LadybugsFound",
+      "tip": {"fr": "Il y en a 20, soit 4 dans chacun des 5 mondes. Dans les premiers mondes, une partie demande des capacités gagnées plus tard.", "en": "There are 20, which is 4 in each of the 5 worlds. In the early worlds, some need abilities you get later."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lego-bricktales-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/all-animal-locations-jungle-level-lego-bricktales/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/all-animal-locations-desert-level-lego-bricktales/"}
+      ]
+    },
+    {
+      "achievement": "BunniesFound",
+      "tip": {"fr": "Il y en a 20, soit 4 dans chacun des 5 mondes. Dans les premiers mondes, une partie demande des capacités gagnées plus tard.", "en": "There are 20, which is 4 in each of the 5 worlds. In the early worlds, some need abilities you get later."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lego-bricktales-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/all-animal-locations-jungle-level-lego-bricktales/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/all-animal-locations-desert-level-lego-bricktales/"}
+      ]
+    },
+    {
+      "achievement": "BluebirdsFound",
+      "tip": {"fr": "Il y en a 20, soit 4 dans chacun des 5 mondes. Dans les premiers mondes, une partie demande des capacités gagnées plus tard.", "en": "There are 20, which is 4 in each of the 5 worlds. In the early worlds, some need abilities you get later."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lego-bricktales-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/all-animal-locations-jungle-level-lego-bricktales/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/all-animal-locations-desert-level-lego-bricktales/"}
+      ]
+    },
+    {
+      "achievement": "CrabsFound",
+      "tip": {"fr": "Il y en a 20, soit 4 dans chacun des 5 mondes. Dans les premiers mondes, une partie demande des capacités gagnées plus tard.", "en": "There are 20, which is 4 in each of the 5 worlds. In the early worlds, some need abilities you get later."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lego-bricktales-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/all-animal-locations-jungle-level-lego-bricktales/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/all-animal-locations-desert-level-lego-bricktales/"}
+      ]
+    }
+  ]
+}

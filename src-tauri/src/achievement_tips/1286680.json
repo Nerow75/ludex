@@ -1,0 +1,82 @@
+{
+  "appid": 1286680,
+  "game": "Tiny Tina's Wonderlands",
+  "checked": "2027-01-01",
+  "hidden": {
+    "Achievement_5": {"fr": "Chopez la quête !", "en": "Quest Get!"},
+    "Achievement_6": {"fr": "Sabot-Ardent appelle à l'aide", "en": "Brighthoof Calls for Aid"},
+    "Achievement_7": {"fr": "Fin de rêne", "en": "Short Rein"},
+    "Achievement_8": {"fr": "Promenade en forêt", "en": "Friend to the Forest"},
+    "Achievement_9": {"fr": "Bombe voyage !", "en": "Bomb Voyage!"},
+    "Achievement_10": {"fr": "Vulgaires voiles de magie", "en": "Rude Sails of Magic"},
+    "Achievement_11": {"fr": "Dissonance narrative brutale", "en": "Brutal Narrative Dissonance"},
+    "Achievement_12": {"fr": "À corps perdu", "en": "Body Unsnatcher"},
+    "Achievement_13": {"fr": "La première session", "en": "The First Session"},
+    "Achievement_14": {"fr": "On atteint des sommets", "en": "At the Top of All Things"},
+    "Achievement_15": {"fr": "Lutte des classes", "en": "Gob Darn Good Work"},
+    "Achievement_16": {"fr": "Parasites perdus", "en": "Parasites Lost"},
+    "Achievement_17": {"fr": "Vous, écuyer", "en": "You, Esquire"},
+    "Achievement_18": {"fr": "Pauvre type", "en": "So Much for That Guy"},
+    "Achievement_40": {"fr": "Squalos vaincu !", "en": "Chums, Bested!"},
+    "Achievement_41": {"fr": "Grand-maître poissonnier", "en": "Champion of Tall Fish Tales"},
+    "Achievement_42": {"fr": "Fini, les sandwichs héroïques", "en": "No More Hero Sandwiches"},
+    "Achievement_43": {"fr": "Épicurisme épique", "en": "The Epic in Epicure"},
+    "Achievement_44": {"fr": "Crochet du droit", "en": "Off the Hook"},
+    "Achievement_45": {"fr": "Destructeur de chaînes", "en": "Destroyer of Chains"},
+    "Achievement_46": {"fr": "Rien à craindre", "en": "Nothing to Fear"},
+    "Achievement_47": {"fr": "Vengeur des âmes égarées", "en": "Avenger of Lost Souls"}
+  },
+  "tips": [
+    {
+      "achievement": "Achievement_24",
+      "tip": {"fr": "Ne laisse pas d'objets par terre : ramasse, vends aux distributeurs, et fais les quêtes secondaires. Un boss facile à recommencer rapporte aussi beaucoup.", "en": "Do not leave items on the ground: pick them up, sell them at vending machines, and do side quests. A boss that is easy to replay also pays a lot."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tiny-tinas-wonderlands-trophy-guide/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/tiny-tinas-wonderlands/how-to-farm-gold/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/tiny-tinas-wonderlands-how-to-earn-gold-money-fast/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_25",
+      "tip": {"fr": "Ne laisse pas d'objets par terre : ramasse, vends aux distributeurs, et fais les quêtes secondaires. Un boss facile à recommencer rapporte aussi beaucoup.", "en": "Do not leave items on the ground: pick them up, sell them at vending machines, and do side quests. A boss that is easy to replay also pays a lot."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tiny-tinas-wonderlands-trophy-guide/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/tiny-tinas-wonderlands/how-to-farm-gold/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/tiny-tinas-wonderlands-how-to-earn-gold-money-fast/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_26",
+      "tip": {"fr": "Les améliorations s'achètent à la forge de Sabot-Ardent. Mets tout ton or dans une seule sorte, celle qui te sert le plus.", "en": "Upgrades are bought at the forge in Brighthoof. Put all your gold into a single kind, the one you use most."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tiny-tinas-wonderlands-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/tiny-tinas-wonderlands-how-to-earn-gold-money-fast/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_27",
+      "tip": {"fr": "Tout s'achète à la forge de Sabot-Ardent, et il faut énormément d'or. Garde ce succès pour la fin.", "en": "Everything is bought at the forge in Brighthoof, and it takes a huge amount of gold. Keep this one for the end."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tiny-tinas-wonderlands-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/tiny-tinas-wonderlands-how-to-earn-gold-money-fast/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/tiny-tinas-wonderlands/how-to-farm-gold/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_30",
+      "tip": {"fr": "Chaque dé caché dans les zones augmente la baraka de butin pour toujours. Cherche-les en passant : il n'est pas nécessaire de tous les trouver.", "en": "Every die hidden in the areas raises your Loot Luck for good. Look for them along the way: you do not need to find them all."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tiny-tinas-wonderlands-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/tiny-tinas-wonderlands-queens-gate-all-lucky-dice-locations/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_36",
+      "tip": {"fr": "Ce mode s'ouvre après la fin de l'histoire, dans le château de Sabot-Ardent. Un parcours enchaîne quelques combats dans des salles au hasard.", "en": "This mode opens after the end of the story, in the castle of Brighthoof. A run chains a few fights in random rooms."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tiny-tinas-wonderlands-trophy-guide/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/tiny-tinas-wonderlands/chaos-chamber/"}
+      ]
+    }
+  ]
+}

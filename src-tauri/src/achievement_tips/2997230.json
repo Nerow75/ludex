@@ -1,0 +1,155 @@
+{
+  "appid": 2997230,
+  "game": "Planet of Lana II",
+  "checked": "2027-01-01",
+  "hidden": {
+    "secret01": {"fr": "Quête de l'hologramme secret 1/10", "en": "Finding Secret Hologram 1/10"},
+    "secret02": {"fr": "Quête de l'hologramme secret 2/10", "en": "Finding Secret Hologram 2/10"},
+    "secret03": {"fr": "Quête de l'hologramme secret 3/10", "en": "Finding Secret Hologram 3/10"},
+    "secret04": {"fr": "Quête de l'hologramme secret 4/10", "en": "Finding Secret Hologram 4/10"},
+    "secret05": {"fr": "Quête de l'hologramme secret 5/10", "en": "Finding Secret Hologram 5/10"},
+    "secret06": {"fr": "Quête de l'hologramme secret 6/10", "en": "Finding Secret Hologram 6/10"},
+    "secret07": {"fr": "Quête de l'hologramme secret 7/10", "en": "Finding Secret Hologram 7/10"},
+    "secret08": {"fr": "Quête de l'hologramme secret 8/10", "en": "Finding Secret Hologram 8/10"},
+    "secret09": {"fr": "Quête de l'hologramme secret 9/10", "en": "Finding Secret Hologram 9/10"},
+    "secret10": {"fr": "Quête de l'hologramme secret 10/10", "en": "Finding Secret Hologram 10/10"},
+    "allsecrets": {"fr": "La piste secrète", "en": "The Secret Trail"},
+    "captainsquarters": {"fr": "Cabine de la capitaine", "en": "The Captain's Quarters"},
+    "fishybusiness": {"fr": "Un poisson dans l'eau", "en": "Fishy Business"},
+    "keeponrolling": {"fr": "Roulé-boulé", "en": "Keep on rolling"},
+    "findingawaydown": {"fr": "Sous-terrain", "en": "Finding a way down"},
+    "firstingredient": {"fr": "Le premier ingrédient", "en": "The first ingredient"},
+    "secondingredient": {"fr": "Le deuxième ingrédient", "en": "The second ingredient"},
+    "medicineforanua": {"fr": "Remède d'Anua", "en": "Medicine for Anua"},
+    "secretbase": {"fr": "Base secrète", "en": "The secret base"},
+    "utopia": {"fr": "Utopie", "en": "Utopia"},
+    "backtogether": {"fr": "Enfin ensemble !", "en": "Back Together!"},
+    "itpurrs": {"fr": "Ronrons", "en": "It Purrs!"}
+  },
+  "tips": [
+    {
+      "achievement": "secret01",
+      "tip": {"fr": "Au chapitre 1, vers la fin.", "en": "In chapter 1, near the end."},
+      "spoiler": {"fr": "Près des deux presses hydrauliques, continue tout à droite.", "en": "Near the two hydraulic presses, keep going right."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-of-lana-ii-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/planet-of-lana-2-all-secret-locations"}
+      ]
+    },
+    {
+      "achievement": "secret02",
+      "tip": {"fr": "Au tout début du chapitre 3.", "en": "At the very start of chapter 3."},
+      "spoiler": {"fr": "Après la première paroi de glace et avant de grimper la deuxième, va à droite puis descends.", "en": "After the first ice wall and before climbing the second one, go right and then down."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-of-lana-ii-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/planet-of-lana-2-all-secret-locations"}
+      ]
+    },
+    {
+      "achievement": "secret03",
+      "tip": {"fr": "Au chapitre 3, sous la montagne.", "en": "In chapter 3, under the mountain."},
+      "spoiler": {"fr": "En bas du grand ascenseur, prends le passage caché à gauche.", "en": "At the bottom of the large lift, take the hidden passage on the left."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-of-lana-ii-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/planet-of-lana-2-all-secret-locations"}
+      ]
+    },
+    {
+      "achievement": "secret04",
+      "tip": {"fr": "Au chapitre 3, après une longue partie dans l'eau.", "en": "In chapter 3, after a long section in the water."},
+      "spoiler": {"fr": "Après la plongée, quand la zone s'ouvre, remonte sur la terre ferme à gauche.", "en": "After the dive, when the area opens up, climb onto the land on the left."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-of-lana-ii-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/planet-of-lana-2-all-secret-locations"}
+      ]
+    },
+    {
+      "achievement": "secret05",
+      "tip": {"fr": "Au chapitre 3, dans une zone surveillée par des caméras.", "en": "In chapter 3, in an area watched by cameras."},
+      "spoiler": {"fr": "Monte avec la plateforme qui se déplace en diagonale, puis pars à droite en haut.", "en": "Ride up the platform that moves diagonally, then go right at the top."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-of-lana-ii-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/planet-of-lana-2-all-secret-locations"}
+      ]
+    },
+    {
+      "achievement": "secret06",
+      "tip": {"fr": "Au chapitre 5, dans la forêt aux guêpes.", "en": "In chapter 5, in the forest with wasps."},
+      "spoiler": {"fr": "Fais libérer la corde par Mui, puis grimpe dans le creux en haut à gauche.", "en": "Have Mui release the rope, then climb into the gap at the top left."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-of-lana-ii-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/planet-of-lana-2-all-secret-locations"}
+      ]
+    },
+    {
+      "achievement": "secret07",
+      "tip": {"fr": "Au début du chapitre 7.", "en": "At the start of chapter 7."},
+      "spoiler": {"fr": "Repère deux petits robots cassés au sol et passe sous la plateforme à leur droite.", "en": "Find two small broken robots on the ground and go under the platform to their right."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-of-lana-ii-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/planet-of-lana-2-all-secret-locations"}
+      ]
+    },
+    {
+      "achievement": "secret08",
+      "tip": {"fr": "Au chapitre 7, en sortant d'un ascenseur.", "en": "In chapter 7, when leaving a lift."},
+      "spoiler": {"fr": "En haut de l'ascenseur, glisse-toi dans l'ouverture à gauche.", "en": "At the top of the lift, slide into the opening on the left."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-of-lana-ii-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/planet-of-lana-2-all-secret-locations"}
+      ]
+    },
+    {
+      "achievement": "secret09",
+      "tip": {"fr": "Au chapitre 7, dans une salle avec deux grands ventilateurs.", "en": "In chapter 7, in a room with two large fans."},
+      "spoiler": {"fr": "L'entrée est à gauche des ventilateurs.", "en": "The entrance is to the left of the fans."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-of-lana-ii-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/planet-of-lana-2-all-secret-locations"}
+      ]
+    },
+    {
+      "achievement": "secret10",
+      "tip": {"fr": "À la fin du chapitre 7, juste avant de ressortir à l'air libre.", "en": "At the end of chapter 7, just before going back outside."},
+      "spoiler": {"fr": "Au lieu de sortir, saute dans le creux à gauche.", "en": "Instead of going out, jump into the gap on the left."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-of-lana-ii-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/planet-of-lana-2-all-secret-locations"}
+      ]
+    },
+    {
+      "achievement": "allsecrets",
+      "tip": {"fr": "Il y en a 10, cachés dans des coffres que Mui ouvre. Tout se rattrape depuis le menu des chapitres.", "en": "There are 10, hidden in chests that Mui opens. Everything can be caught up from the chapter menu."},
+      "spoiler": {"fr": "Un au chapitre 1, quatre au 3, un au 5 et quatre au 7. Les autres chapitres n'en ont pas.", "en": "One in chapter 1, four in 3, one in 5 and four in 7. The other chapters have none."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-of-lana-ii-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/planet-of-lana-2-all-secret-locations"}
+      ]
+    },
+    {
+      "achievement": "itpurrs",
+      "tip": {"fr": "Approche-toi et fais le geste quand tu veux : il est disponible presque partout.", "en": "Get close and do it whenever you like: it is available almost everywhere."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-of-lana-ii-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/planet-of-lana-2"}
+      ]
+    },
+    {
+      "achievement": "purrfect",
+      "tip": {"fr": "Les chapitres sont découpés en zones : il faut une caresse dans chacune, pas une par chapitre. Si tu en oublies, recharge la zone depuis le menu des chapitres.", "en": "Chapters are split into areas: you need one petting in each of them, not one per chapter. If you forget some, reload the area from the chapter menu."},
+      "spoiler": {"fr": "Il y a 16 zones : une au chapitre 1, deux au 2, quatre au 3, cinq au 5 et quatre au 7.", "en": "There are 16 areas: one in chapter 1, two in 2, four in 3, five in 5 and four in 7."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-of-lana-ii-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/planet-of-lana-2"}
+      ]
+    },
+    {
+      "achievement": "platinum",
+      "tip": {"fr": "Une seule partie suffit, et rien n'est perdu : tout se rattrape depuis le menu des chapitres.", "en": "A single playthrough is enough, and nothing is lost: everything can be caught up from the chapter menu."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-of-lana-ii-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/planet-of-lana-2"}
+      ]
+    }
+  ]
+}
