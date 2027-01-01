@@ -1,7 +1,7 @@
 {
   "appid": 3751950,
   "game": "Assassin's Creed Black Flag Resynced",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "ACObsidian_Ach_1": {"fr": "Dernier à partir", "en": "Last To Leave"},
     "ACObsidian_Ach_24": {"fr": "Tas de plumes miteux", "en": "A Poxy Bird"},
@@ -37,11 +37,53 @@
       ]
     },
     {
+      "achievement": "ACObsidian_Ach_5",
+      "tip": {"fr": "Le village s'ouvre avec l'histoire, à la séquence 4. Paie un bâtiment à chaque passage : tu n'auras rien à rattraper à la fin.", "en": "The village opens with the story, in Sequence 4. Pay for a building on each visit: you will have nothing to catch up on at the end."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/assassins-creed-black-flag-resynced-great-inagua-upgrades-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/assassin-s-creed-black-flag-resynced-all-49-achievements-and-how-to-unlock-them/"},
+        {"name": "The Gaming Guide Archives", "url": "https://gamingguidearchives.com/guide/assassins-creed-black-flag-resynced-trophy-guide-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "ACObsidian_Ach_6",
+      "tip": {"fr": "Chaque carte a ses fragments et sa propre source. La plus simple se complète dans les grottes de contrebandiers.", "en": "Each map has its own pieces and its own source. The simplest one is completed in smugglers' caves."},
+      "spoiler": {"fr": "C'est la Weathered Map : cinq fragments dans les coffres de ces grottes, le sixième chez le Treasure Dealer de Great Inagua.", "en": "It is the Weathered Map: five pieces in the chests of these caves, the sixth from the Treasure Dealer on Great Inagua."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/black-flag-resynced-how-to-complete-every-restored-treasure-map/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-treasure-map-and-buried-treasure-locations-ac-black-flag-resynced/"}
+      ]
+    },
+    {
       "achievement": "ACObsidian_Ach_7",
       "tip": {"fr": "Une victoire par jeu suffit. Si une taverne est fermée, commande un verre et gagne la bagarre pour l'ouvrir.", "en": "One win per game is enough. If a tavern is closed, order a drink and win the brawl to open it."},
       "sources": [
         {"name": "The Gaming Guide Archives", "url": "https://gamingguidearchives.com/guide/assassins-creed-black-flag-resynced-trophy-guide-roadmap/"},
         {"name": "AllThings.How", "url": "https://allthings.how/assassin-s-creed-black-flag-resynced-how-to-win-at-checkers/"}
+      ]
+    },
+    {
+      "achievement": "ACObsidian_Ach_9",
+      "tip": {"fr": "La clé est sur l'un des contrebandiers de la grotte. Bats-les, fouille celui qui la porte, puis ouvre le coffre.", "en": "The key is on one of the smugglers in the cave. Beat them, loot the one who carries it, then open the chest."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/assassin-s-creed-black-flag-resynced-how-to-get-money-fast-reales-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-treasure-map-and-buried-treasure-locations-ac-black-flag-resynced/"}
+      ]
+    },
+    {
+      "achievement": "ACObsidian_Ach_10",
+      "tip": {"fr": "Il y a quatre chasses, et une seule suffit. Elles s'ouvrent après la mission « This Old Cove », à la séquence 4.", "en": "There are four hunts, and one is enough. They open after the mission \"This Old Cove\", in Sequence 4."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/assassins-creed-black-flag-resynced-all-templar-hunts-walkthrough/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/black-flag-resynced-every-templar-key-location-for-damn-fine-gear/"}
+      ]
+    },
+    {
+      "achievement": "ACObsidian_Ach_11",
+      "tip": {"fr": "Il y a sept épaves à explorer. Elles s'ouvrent avec la cloche de plongée, à la mission « Diving for Medicines » de la séquence 6.", "en": "There are seven wrecks to explore. They open with the diving bell, in the Sequence 6 mission \"Diving for Medicines\"."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/assassins-creed-black-flag-resynced-all-underwater-shipwrecks-locations-loot/"},
+        {"name": "The Gaming Guide Archives", "url": "https://gamingguidearchives.com/guide/assassins-creed-black-flag-resynced-trophy-guide-roadmap/"}
       ]
     },
     {
@@ -111,12 +153,30 @@
       ]
     },
     {
+      "achievement": "ACObsidian_Ach_33",
+      "tip": {"fr": "Synchronise un point de vue pour voir les partitions sur la carte. La feuille s'envole à ton approche : cours après sans t'arrêter.", "en": "Synchronize a viewpoint to see the song sheets on the map. The sheet flies off as you get close: chase it without stopping."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/assassins-creed-black-flag-resynced-shanties-how-to-get-change-song/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/assassin-s-creed-black-flag-resynced-all-sea-shanty-locations/"}
+      ]
+    },
+    {
       "achievement": "ACObsidian_Ach_34",
       "tip": {"fr": "Il te faut l'éperonnage rapide, que débloque un des officiers à recruter.", "en": "You need the ram dash, which one of the officers you can recruit unlocks."},
       "spoiler": {"fr": "C'est le Padre, après ses quêtes.", "en": "It is the Padre, through his quests."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/how-to-recruit-every-jackdaw-officer-in-ac-black-flag-resynced/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/assassins-creed-black-flag-resynced-officer-quests-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "ACObsidian_Ach_35",
+      "tip": {"fr": "Coule des navires pour monter ton niveau de recherche : sans lui, aucun chasseur ne vient.", "en": "Sink ships to raise your wanted level: without it, no hunter shows up."},
+      "spoiler": {"fr": "Reconnais le chasseur à ses voiles rouges.", "en": "You can tell a hunter by its red sails."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/assassin-s-creed-black-flag-resynced-all-15-naval-contract-locations/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/assassins-creed-black-flag-resynced-all-naval-contracts-locations-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/black-flag-resynced-how-to-complete-every-restored-treasure-map/"}
       ]
     },
     {
@@ -136,6 +196,22 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/how-to-recruit-every-jackdaw-officer-in-ac-black-flag-resynced/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/assassins-creed-black-flag-resynced-officer-quests-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "ACObsidian_Ach_40",
+      "tip": {"fr": "Vient avec l'histoire : on te fait chasser des ocelots, puis fabriquer un étui avec leurs peaux.", "en": "Comes with the story: it has you hunt ocelots, then craft a holster from their pelts."},
+      "sources": [
+        {"name": "The Gaming Guide Archives", "url": "https://gamingguidearchives.com/guide/assassins-creed-black-flag-resynced-outfits-weapons-crafting-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/ac-black-flag-resynced-how-to-obtain-ocelot-pelt-ocelot-location/"}
+      ]
+    },
+    {
+      "achievement": "ACObsidian_Ach_41",
+      "tip": {"fr": "Ne cherche pas quoi acheter : le village et les améliorations du navire coûtent bien plus que ça.", "en": "No need to look for things to buy: the village and the ship upgrades cost far more than that."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/assassins-creed-black-flag-resynced-great-inagua-upgrades-guide/"},
+        {"name": "The Gaming Guide Archives", "url": "https://gamingguidearchives.com/guide/assassins-creed-black-flag-resynced-ship-this-trophy-guide/"}
       ]
     },
     {
