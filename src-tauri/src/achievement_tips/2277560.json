@@ -1,7 +1,7 @@
 {
   "appid": 2277560,
-  "game": "Wuchang: Fallen Feathers",
-  "checked": "2026-12-28",
+  "game": "WUCHANG: Fallen Feathers",
+  "checked": "2027-01-01",
   "hidden": {
     "ACH_GOLDEN_01_F": {"fr": "Les doux mensonges du rêve", "en": "Dream's Sweet Deceit"},
     "ACH_SILVER_01_F": {"fr": "Héritière des Bo", "en": "Successor of the Bo"},
@@ -79,6 +79,27 @@
       ]
     },
     {
+      "achievement": "ACH_SILVER_05_F",
+      "missable": true,
+      "tip": {"fr": "Il y en a 24, prises au sol, sur des boss ou en récompense de quêtes. La première région se ferme à un moment de l'histoire : ramasse tout avant.", "en": "There are 24, found on the ground, on bosses or as quest rewards. The first region closes at some point in the story: pick up everything before that."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/wuchang-all-weapon-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-weapon-locations-for-legendary-collector-trophy-wuchang-fallen-feathers/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/wuchang-fallen-feathers-story-walkthrough-chapters/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SILVER_06_F",
+      "tip": {"fr": "La première région se ferme à un moment de l'histoire : fouille-la à fond avant d'aller trop loin.", "en": "The first region closes at some point in the story: search it thoroughly before going too far."},
+      "spoiler": {"fr": "Le « Pixiu Pendant », par exemple, est dans un petit coffre en bas d'une colline, près du sanctuaire d'Annalum.", "en": "The Pixiu Pendant, for instance, is in a small chest at the bottom of a hill, near the Annalum shrine."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/wuchang-all-weapon-locations"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/wuchang-fallen-feathers-story-walkthrough-chapters/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/wuchang-all-pendant-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/annalum-100-collectables-wuchang-fallen-feathers/"}
+      ]
+    },
+    {
       "achievement": "ACH_SILVER_14_F",
       "tip": {"fr": "Celui que tu croises au tout début du jeu ne compte pas. Perdre contre lui ne te fait donc rien rater.", "en": "The one you meet at the very start of the game does not count. Losing to it makes you miss nothing here."},
       "spoiler": {"fr": "Le bon combat vient bien plus tard, dans le domaine des Bai.", "en": "The right fight comes much later, in the Bai Estate."},
@@ -105,6 +126,46 @@
       ]
     },
     {
+      "achievement": "ACH_COPPER_15_F",
+      "tip": {"fr": "Ce boss est facultatif : l'histoire ne t'y mène pas, il faut explorer les environs.", "en": "This boss is optional: the story doesn't take you there, you have to explore the surroundings."},
+      "spoiler": {"fr": "Il est dehors, au bout du village proche du Shu Sanctum.", "en": "It is outside, at the far end of the village near Shu Sanctum."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/wuchang-all-tao-wing-shop-expansion-items"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/wuchang-blightweaver-great-centipede-boss-fight/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/wuchang-fallen-feathers-story-walkthrough-chapters/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/shu-sanctum-100-collectables-wuchang-fallen-feathers/"}
+      ]
+    },
+    {
+      "achievement": "ACH_COPPER_22_F",
+      "tip": {"fr": "Tu n'es pas obligé d'y aller seul : une quête suivie depuis le début t'apporte une aide pour ce combat.", "en": "You don't have to go alone: a quest followed from the start brings you help for this fight."},
+      "spoiler": {"fr": "Parle au vieil homme en robe blanche dans chaque région, puis appelle-le avec le « Bone Whistle ».", "en": "Talk to the White-Robed Elder in every region, then call him with the Bone Whistle."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/bo-sorcerer-boss-fight-guide-wuchang-fallen-feathers/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/wuchang-fallen-feathers-story-walkthrough-chapters/"}
+      ]
+    },
+    {
+      "achievement": "ACH_COPPER_24_F",
+      "tip": {"fr": "Ce combat se passe dans la première région, mais seulement quand tu y reviens, tard dans l'histoire.", "en": "This fight takes place in the first region, but only when you come back to it, late in the story."},
+      "spoiler": {"fr": "Pars du sanctuaire « Palace Entrance » : l'arène est un peu plus loin.", "en": "Start from the Palace Entrance shrine: the arena is a little further on."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/wuchang-all-tao-wing-shop-expansion-items"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/wuchang-fallen-feathers-bo-magus-boss-fight-location/"}
+      ]
+    },
+    {
+      "achievement": "ACH_COPPER_25_F",
+      "tip": {"fr": "Il faut un objet rare, donné par un voyageur que tu aides au début du jeu. Il ne marche que dans certains combats de boss.", "en": "You need a rare item, given by a traveler you help early in the game. It only works in certain boss fights."},
+      "spoiler": {"fr": "C'est le « Bone Whistle » de Nian Suichang, croisé au Narrow Stretch. Accepte de l'aider pour son frère.", "en": "It is the Bone Whistle of Nian Suichang, met at the Narrow Stretch. Agree to help him for his brother."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-summon-in-wuchang-fallen-feathers/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/wuchang-bound-by-fate-guide"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/lightzen-temple-100-collectables-wuchang-fallen-feathers/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/wuchang-fallen-feathers-story-walkthrough-chapters/"}
+      ]
+    },
+    {
       "achievement": "ACH_COPPER_26_F",
       "tip": {"fr": "Ils surgissent du sol et s'enfuient dès que tu approches : un seul coup suffit, mais vite. Il y en a tout juste 20, alors n'en laisse pas derrière toi.", "en": "They pop out of the ground and flee as soon as you come close: one hit is enough, but be quick. There are exactly 20, so leave none behind."},
       "sources": [
@@ -119,6 +180,25 @@
       "sources": [
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/wuchang-fallen-feathers-all-inner-demon-locations-quelling-madness-trophy-achievement-guide/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/wuchang-all-inner-demon-locations"}
+      ]
+    },
+    {
+      "achievement": "ACH_COPPER_34_F",
+      "tip": {"fr": "Un marchand agrandit son stock quand tu lui donnes certains objets, lâchés surtout par des boss.", "en": "A merchant expands his stock when you hand him certain items, mostly dropped by bosses."},
+      "spoiler": {"fr": "Donne-les à Tao Qing. Un des objets est sur un ennemi aux yeux rouges, dans la partie droite d'Annalum.", "en": "Give them to Tao Qing. One of the items is on a red-eyed enemy, in the right side of Annalum."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/wuchang-all-tao-wing-shop-expansion-items"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/annalum-100-collectables-wuchang-fallen-feathers/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/bo-sorcerer-boss-fight-guide-wuchang-fallen-feathers/"}
+      ]
+    },
+    {
+      "achievement": "ACH_COPPER_35_F",
+      "tip": {"fr": "Apporte-lui certains objets que tu trouves en explorant : chacun ajoute des articles à sa boutique.", "en": "Bring him certain items you find while exploring: each one adds goods to his shop."},
+      "spoiler": {"fr": "Le premier, le « Golden Bowl », est au Lightzen Temple, juste avant la porte du boss.", "en": "The first one, the Golden Bowl, is at Lightzen Temple, right before the boss gate."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/wuchang-all-wu-gang-shop-expansion"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/lightzen-temple-100-collectables-wuchang-fallen-feathers/"}
       ]
     }
   ]

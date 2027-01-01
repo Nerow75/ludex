@@ -58,6 +58,33 @@
       ]
     },
     {
+      "achievement": "LOP_109",
+      "tip": {"fr": "Il faut du quartz, et de plus en plus à chaque phase. Ouvre tous les coffres et bats les boss : ils en laissent.", "en": "It takes quartz, and more of it with each phase. Open every chest and beat the bosses: they leave some."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lies-of-p-p-organ-upgrades/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/14829-lies-of-p-beginners-tips-and-tricks-things-to-know-to-succeed-in-krat"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lies-of-p-all-quartz-locations"}
+      ]
+    },
+    {
+      "achievement": "LOP_110",
+      "missable": true,
+      "tip": {"fr": "Après le générique, ne lance pas tout de suite la Nouvelle partie + : retourne à l'hôtel et joue du piano. N'importe quelle fin convient.", "en": "After the credits, don't start New Game Plus right away: go back to the hotel and play the piano. Any ending will do."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lies-of-p-pianist-of-krat"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lies-of-p-all-endings-guide/"}
+      ]
+    },
+    {
+      "achievement": "LOP_111",
+      "tip": {"fr": "Chaque bras se fabrique avec un Legion Plug. Il y en a quatre dans une partie, juste assez pour tous.", "en": "Each arm is crafted with a Legion Plug. There are four in one run, just enough for all of them."},
+      "spoiler": {"fr": "Ils sont aux chapitres 4, 6, 7 et 9.", "en": "They are in chapters 4, 6, 7 and 9."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lies-of-p-legion-plug-locations/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lies-of-p-all-legion-plugs"}
+      ]
+    },
+    {
       "achievement": "LOP_112",
       "tip": {"fr": "Garde l'Ergo rare que laissent les boss : il s'échange contre ces armes. Les deux dernières dépendent de ta fin, donc prévois une Nouvelle partie +.", "en": "Keep the rare Ergo that bosses drop: it is traded for these weapons. The last two depend on your ending, so plan for a New Game Plus."},
       "sources": [
@@ -74,12 +101,179 @@
       ]
     },
     {
+      "achievement": "LOP_116",
+      "tip": {"fr": "Apporte chaque réceptacle à l'artisan de l'hôtel pour lire l'indice, puis va toi-même chercher le trésor. Le faire ouvrir ne suffit pas.", "en": "Bring each vessel to the craftsman at the hotel to read the clue, then go and get the treasure yourself. Having it opened is not enough."},
+      "spoiler": {"fr": "L'artisan est Venigni.", "en": "The craftsman is Venigni."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lies-of-p-all-cryptic-vessel-locations-and-solutions/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lies-of-p-crafted-cryptic-vessel-solution-treasure-hunt"}
+      ]
+    },
+    {
+      "achievement": "LOP_117",
+      "tip": {"fr": "Décroche chaque téléphone qui sonne : une bonne réponse à l'énigme mène à une clé. Il y a cinq clés, et la dernière demande d'avoir eu les quatre autres.", "en": "Pick up every ringing phone: a right answer to the riddle leads to a key. There are five keys, and the last one requires the other four."},
+      "spoiler": {"fr": "Dans l'ordre : Humain, Bougie, Œuf, Ergo.", "en": "In order: Human, Candle, Egg, Ergo."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lies-of-p-trinity-key-riddle-answers-and-trinity-sanctum-locations/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lies-of-p-all-trinity-keys-and-doors"}
+      ]
+    },
+    {
+      "achievement": "LOP_121",
+      "tip": {"fr": "Enchaîne les gardes parfaites sur un même ennemi armé, une seule ne suffit pas. Vise les petits boss humains plutôt que les gros.", "en": "Chain perfect guards against the same armed enemy, a single one is not enough. Go for human-sized mini-bosses rather than the big ones."},
+      "sources": [
+        {"name": "Player Assist", "url": "https://playerassist.com/how-to-perfect-guard-in-lies-of-p/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lies-of-p-chapter-8-barren-swamp-walkthrough-guide/"}
+      ]
+    },
+    {
+      "achievement": "LOP_122",
+      "tip": {"fr": "Quand la barre de vie de l'ennemi s'entoure de blanc, place une attaque chargée pour le faire tomber, puis frappe.", "en": "When the enemy's health bar gets a white outline, land a charged attack to knock it down, then strike."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lies-of-p-chapter-1-hotel-krat-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-parry-or-block-in-lies-of-p-perform-perfect-guard/"}
+      ]
+    },
+    {
+      "achievement": "LOP_124",
+      "tip": {"fr": "Le combat a deux phases. Arrive dans la seconde avec des soins en réserve.", "en": "The fight has two phases. Reach the second one with some healing left."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/lies-of-p-bosses-guide-and-how-to-defeat-them"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lies-of-p-how-to-beat-parade-master-boss/"}
+      ]
+    },
+    {
+      "achievement": "LOP_125",
+      "tip": {"fr": "Le combat a deux phases. Arrive dans la seconde avec des soins en réserve.", "en": "The fight has two phases. Reach the second one with some healing left."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/lies-of-p-bosses-guide-and-how-to-defeat-them"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lies-of-p-scrapped-watchman-boss-guide-how-to-beat/"}
+      ]
+    },
+    {
+      "achievement": "LOP_126",
+      "tip": {"fr": "Le combat a deux phases, et c'est un boss de feu : prépare ta résistance au feu.", "en": "The fight has two phases, and it is a fire boss: prepare your fire resistance."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/lies-of-p-bosses-guide-and-how-to-defeat-them"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lies-of-p-chapter-3-venigni-works-guide/"}
+      ]
+    },
+    {
+      "achievement": "LOP_128",
+      "tip": {"fr": "Tu ne restes pas en duel : des renforts arrivent un par un. Ne dépense pas tout au début.", "en": "It doesn't stay a duel: reinforcements come in one at a time. Don't spend everything at the start."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/lies-of-p-bosses-guide-and-how-to-defeat-them"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lies-of-p-chapter-5-malum-district-guide/"}
+      ]
+    },
+    {
+      "achievement": "LOP_129",
+      "tip": {"fr": "Le premier adversaire tombé, un second combat commence tout de suite. Garde tes soins pour celui-là.", "en": "Once the first opponent falls, a second fight starts right away. Save your healing for that one."},
+      "spoiler": {"fr": "Romeo sort de la grande marionnette.", "en": "Romeo comes out of the big puppet."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/lies-of-p-bosses-guide-and-how-to-defeat-them"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lies-of-p-chapter-6-estella-opera-house-guide/"}
+      ]
+    },
+    {
+      "achievement": "LOP_130",
+      "tip": {"fr": "Le combat a deux phases. Arrive dans la seconde avec des soins en réserve.", "en": "The fight has two phases. Reach the second one with some healing left."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/lies-of-p-bosses-guide-and-how-to-defeat-them"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lies-of-p-chapter-7-grand-exhibition-guide/"}
+      ]
+    },
+    {
+      "achievement": "LOP_131",
+      "tip": {"fr": "Quand tu crois avoir gagné, le boss se transforme et change toutes ses attaques. Garde des soins.", "en": "When you think you have won, the boss transforms and all its attacks change. Keep some healing."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/lies-of-p-bosses-guide-and-how-to-defeat-them"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lies-of-p-chapter-8-barren-swamp-walkthrough-guide/"}
+      ]
+    },
+    {
+      "achievement": "LOP_132",
+      "tip": {"fr": "Le boss inflige de la corrosion, qui use ton arme, et fait venir des renforts. Prends de quoi réparer et de quoi te soigner de cet état.", "en": "The boss inflicts decay, which wears down your weapon, and calls in help. Bring something to repair and to cure that status."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/lies-of-p-bosses-guide-and-how-to-defeat-them"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lies-of-p-chapter-9-krat-central-station-guide/"}
+      ]
+    },
+    {
+      "achievement": "LOP_133",
+      "tip": {"fr": "Ils sont plusieurs, et un ancien adversaire revient pour la fin. Élimine-les un à un et garde des soins.", "en": "There are several of them, and a former opponent returns for the end. Take them out one by one and keep some healing."},
+      "spoiler": {"fr": "Trois membres d'abord, puis l'Aîné.", "en": "Three members first, then the Eldest."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/lies-of-p-bosses-guide-and-how-to-defeat-them"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lies-of-p-chapter-10-relic-of-trismegistus-guide/"}
+      ]
+    },
+    {
+      "achievement": "LOP_134",
+      "tip": {"fr": "Le combat a deux phases et l'électricité y est partout : prépare ta résistance.", "en": "The fight has two phases and electricity is everywhere: prepare your resistance."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/lies-of-p-bosses-guide-and-how-to-defeat-them"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lies-of-p-chapter-11-arche-abbey-guide/"}
+      ]
+    },
+    {
+      "achievement": "LOP_135",
+      "tip": {"fr": "Le combat a deux phases. Dans la première, reste tout près : ses grands coups passent au-dessus. Garde tes soins pour la seconde.", "en": "The fight has two phases. In the first one, stay very close: the wide swings miss you. Save your healing for the second."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lies-of-p-chapter-11-arche-abbey-guide/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/how-to-beat-simon-manus-in-lies-of-p/"}
+      ]
+    },
+    {
       "achievement": "LOP_141",
       "missable": true,
       "tip": {"fr": "Après le générique, ne lance pas tout de suite la Nouvelle partie + : retourne à l'hôtel et fouille le bureau.", "en": "After the credits, don't start New Game Plus right away: go back to the hotel and search the study."},
       "sources": [
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lies-of-p-all-endings-guide/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/476134/article/lies-of-p-how-to-unlock-both-endings/"}
+      ]
+    },
+    {
+      "achievement": "LOP_142",
+      "tip": {"fr": "Un personnage croisé au chapitre 10 garde un réceptacle, et il faut l'attaquer pour l'obtenir. Fais-le ouvrir à l'hôtel, puis parle à Eugénie.", "en": "A character met in chapter 10 holds a vessel, and you have to attack them to get it. Have it opened at the hotel, then talk to Eugénie."},
+      "spoiler": {"fr": "C'est Alidoro, près du feu de camp après les Lapins noirs.", "en": "It is Alidoro, by the campfire after the Black Rabbits."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lies-of-p-the-story-of-a-stranger-girl"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lies-of-p-all-cryptic-vessel-locations-and-solutions/"}
+      ]
+    },
+    {
+      "achievement": "LOP_143",
+      "missable": true,
+      "tip": {"fr": "Il faut la vraie fin, celle qui demande le plus d'humanité. Après le générique, ne lance pas la Nouvelle partie + : lis la lettre sur le bureau, à l'hôtel.", "en": "You need the true ending, the one that asks for the most humanity. After the credits, don't start New Game Plus: read the letter on the desk at the hotel."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lies-of-p-all-endings-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lies-of-p-the-story-of-the-blue-butterfly"}
+      ]
+    },
+    {
+      "achievement": "LOP_146",
+      "tip": {"fr": "Certaines armes ne se trouvent pas : il faut échanger l'Ergo rare laissé par les boss de l'extension. Ne le consomme pas.", "en": "Some weapons can't be found: you trade the rare Ergo left by the expansion's bosses for them. Don't use it up."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/lies-of-p-overture-guide-9-best-new-weapons-and-where-to-find-them"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-new-weapons-and-legion-arms-location-in-lies-of-p-overture-dlc/"}
+      ]
+    },
+    {
+      "achievement": "LOP_151",
+      "tip": {"fr": "Tu affrontes deux ennemis à la fois, qui n'ont pas la même faiblesse : l'électricité pour la marionnette, l'acide pour l'autre.", "en": "You face two enemies at once, with different weaknesses: electricity for the puppet, acid for the other."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-beat-markiona-puppeteer-of-death-boss-lies-of-p-overture/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/lies-of-p-overture-guide-how-to-defeat-all-bosses-and-their-weaknesses"}
+      ]
+    },
+    {
+      "achievement": "LOP_153",
+      "tip": {"fr": "Une alliée peut se battre avec toi : ne commence pas sans elle.", "en": "An ally can fight with you: don't start without her."},
+      "spoiler": {"fr": "C'est Lea.", "en": "It is Lea."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/lies-of-p-overture-guide-how-to-defeat-all-bosses-and-their-weaknesses"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-15-new-costume-locations-in-lies-of-p-overture-dlc/"}
       ]
     }
   ]

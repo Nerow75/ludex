@@ -1,7 +1,7 @@
 {
   "appid": 2001760,
   "game": "Beast of Reincarnation",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "ACH_MASTER_OF_THE_SWORD": {"fr": "Maîtrise des lames", "en": "Blademaster"},
     "ACH_PROFUSION_OF_FLOWERS": {"fr": "Fleurs en profusion", "en": "Floral Profusion"},
@@ -92,6 +92,15 @@
       ]
     },
     {
+      "achievement": "ACH_ALL_INFORMATION_GATHERING",
+      "tip": {"fr": "Il y en a 22. Ramasse-les dès ta première partie, zone après zone.", "en": "There are 22. Pick them up on your first run, zone after zone."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-achievements-in-beast-of-reincarnation/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/beast-of-reincarnation-trophy-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/beast-of-reincarnation-all-22-document-locations-for-know-it-all/"}
+      ]
+    },
+    {
       "achievement": "ACH_THE_ULTIMATE_VESSEL",
       "tip": {"fr": "Tu seras vers le niveau 60 à 70 après deux parties. Le reste se gagne en battant la même grosse bête, encore et encore.", "en": "You will be around level 60 to 70 after two playthroughs. The rest comes from beating the same big beast, again and again."},
       "spoiler": {"fr": "Elle est dans le grand cratère, à l'ouest. Repose-toi au campement pour la faire revenir.", "en": "It is in the large crater, to the west. Rest at the campsite to bring it back."},
@@ -126,6 +135,14 @@
       ]
     },
     {
+      "achievement": "ACH_AND_THE_SOUL_REVOLVES",
+      "tip": {"fr": "Koo te signale un sanctuaire dès que tu passes assez près. Fouille les recoins de chaque zone, il fait le reste.", "en": "Koo points out a shrine as soon as you get close enough. Search the corners of each zone, Koo does the rest."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/beast-of-reincarnation-all-40-dragon-vein-shrine-locations/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-shrine-locations-in-beast-of-reincarnation/"}
+      ]
+    },
+    {
       "achievement": "ACH_A_LARGE_TREE_HAS_SPROUTED",
       "tip": {"fr": "Certaines techniques n'arrivent qu'en Nouvelle partie+. Sauvegarde avant de dépenser tes points : tu pourras recharger et les remettre ailleurs.", "en": "Some techniques only come in New Game+. Save before spending your points: you can reload and put them elsewhere."},
       "sources": [
@@ -150,11 +167,69 @@
       ]
     },
     {
+      "achievement": "ACH_FORMULA_COLLECTOR",
+      "tip": {"fr": "Parle aux golems pacifiques : certains te donnent un manuel ou te montrent où il est. Les marchands en vendent aussi.", "en": "Talk to the peaceful golems: some give you a manual or show you where it is. Merchants sell some too."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/beast-of-reincarnation-all-manual-locations-and-what-they-unlock/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-keeper-golem-locations-in-beast-of-reincarnation/"}
+      ]
+    },
+    {
       "achievement": "ACH_LORE_GOLEM",
       "tip": {"fr": "Une seule partie n'en contient pas assez : le compte se finit en Nouvelle partie+.", "en": "A single playthrough does not hold enough of them: you finish the count in New Game+."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/beast-of-reincarnation-how-to-unlock-all-46-trophies-and-achievements/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/all-achievements-in-beast-of-reincarnation/"}
+      ]
+    },
+    {
+      "achievement": "ACH_DEGENERATION_OF_IMPURITY",
+      "tip": {"fr": "Impossible au tout début : l'option vient d'un personnage rencontré dans la deuxième zone. Chaque remise à zéro coûte de l'Ambre.", "en": "Not possible at the very start: the option comes from a character met in the second zone. Each reset costs Amber."},
+      "spoiler": {"fr": "C'est Mikoto, que tu appelles depuis la base.", "en": "It is Mikoto, whom you call from your base."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/beast-of-reincarnation-trophy-guide/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-respec-in-beast-of-reincarnation/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SEALER_EMMA",
+      "tip": {"fr": "Ne fuis pas les combats, et le compte se fait tout seul sur deux parties.", "en": "Don't run from fights, and the count fills by itself over two runs."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-achievements-in-beast-of-reincarnation/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/beast-of-reincarnation-how-to-unlock-all-46-trophies-and-achievements/"}
+      ]
+    },
+    {
+      "achievement": "ACH_REQUIEM_FOR_EMMA",
+      "tip": {"fr": "Ne fuis pas les combats, et le compte se fait tout seul sur deux parties.", "en": "Don't run from fights, and the count fills by itself over two runs."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-achievements-in-beast-of-reincarnation/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/beast-of-reincarnation-how-to-unlock-all-46-trophies-and-achievements/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CRESCENT",
+      "tip": {"fr": "Lève la caméra vers le croissant et ne la bouge plus, même si ça tourne mal. Ça marche à tout moment du jeu.", "en": "Point the camera up at the crescent and don't move it, even if things go wrong. It works at any time in the game."},
+      "spoiler": {"fr": "Regarde-le jusqu'à ce qu'Emma meure.", "en": "Look at it until Emma dies."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-achievements-in-beast-of-reincarnation/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/beast-of-reincarnation-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_RESONANCE",
+      "tip": {"fr": "Vient avec l'histoire, impossible à rater.", "en": "Comes with the story, can't be missed."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-achievements-in-beast-of-reincarnation/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/beast-of-reincarnation-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_PURIFIER",
+      "tip": {"fr": "Vient avec l'histoire, impossible à rater.", "en": "Comes with the story, can't be missed."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-achievements-in-beast-of-reincarnation/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/beast-of-reincarnation-trophy-guide/"}
       ]
     },
     {
