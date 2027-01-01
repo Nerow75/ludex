@@ -507,6 +507,12 @@ fn sanitize(mut data: UserData) -> UserData {
         .map(|(id, goals)| (id, crate::achievement_marks::clean_goals(&goals)))
         .filter(|(_, goals)| !goals.is_empty())
         .collect();
+    data.map_found = std::mem::take(&mut data.map_found)
+        .into_iter()
+        .filter(|(id, _)| valid_id(id))
+        .map(|(id, found)| (id, crate::game_maps::clean_found(found)))
+        .filter(|(_, found)| !found.is_empty())
+        .collect();
     data.hunt = data.hunt.take().filter(|id| valid_id(id));
     data.versions = std::mem::take(&mut data.versions)
         .into_iter()
@@ -661,6 +667,10 @@ pub fn combine(current: &UserData, incoming: UserData, mode: Mode, seed: u64) ->
                 let mine = out.achievement_goals.entry(id).or_default();
                 mine.extend(goals);
                 *mine = crate::achievement_marks::clean_goals(mine);
+            }
+            for (id, found) in incoming.map_found {
+                let mine = out.map_found.entry(id).or_default();
+                *mine = crate::game_maps::clean_found(std::mem::take(mine).into_iter().chain(found));
             }
             out.hunt = out.hunt.or(incoming.hunt);
             for (id, art) in incoming.covers {
@@ -1458,6 +1468,20 @@ mod tests {
         assert_eq!(merged.achievement_marks["epic:a"]["BOSS"], mark(Some(7), Some("ma note")));
         assert_eq!(merged.achievement_goals["epic:a"], vec![goal("Tout finir"), goal("Sans mourir")]);
         assert_eq!(combine(&here, there.clone(), Mode::Replace, 0).achievement_marks, there.achievement_marks);
+    }
+
+    #[test]
+    fn map_ticks_follow_the_export() {
+        let ticks = |ids: &[&str]| ids.iter().map(|i| i.to_string()).collect::<crate::game_maps::Found>();
+        let mut here = UserData::default();
+        here.set_map_found("steam:1", ticks(&["00000001"]));
+        let mut there = UserData::default();
+        there.set_map_found("steam:1", ticks(&["00000002", "pas un point"]));
+        there.set_map_found("bad\n", ticks(&["00000003"]));
+        let there = sanitize(there);
+        assert_eq!(there.map_found.len(), 1);
+        assert_eq!(combine(&here, there.clone(), Mode::Merge, 0).map_found["steam:1"], ticks(&["00000001", "00000002"]));
+        assert_eq!(combine(&here, there.clone(), Mode::Replace, 0).map_found, there.map_found);
     }
 
     #[test]

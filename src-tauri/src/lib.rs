@@ -38,6 +38,7 @@ mod footprint;
 mod fresh_pc;
 mod gog_achievements;
 mod game_images;
+mod game_maps;
 mod game_move;
 mod gog_online;
 mod history;
@@ -3635,6 +3636,8 @@ pub fn run() {
             achievement_guides::set_achievement_todo,
             achievement_tips::achievement_tips,
             achievement_tips::open_tip_source,
+            game_maps::game_map,
+            game_maps::set_map_found,
             achievement_marks::achievement_marks,
             achievement_marks::set_achievement_done,
             achievement_marks::set_achievement_note,
