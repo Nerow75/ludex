@@ -1,0 +1,53 @@
+{
+  "appid": 2183900,
+  "game": "Warhammer 40,000: Space Marine 2",
+  "checked": "2027-01-01",
+  "hidden": {
+    "STORY_INTRO": {"fr": "Les dés sont jetés", "en": "The Die Is Cast"},
+    "STORY_CANNON": {"fr": "Au son du canon", "en": "Unleash the Cannon"},
+    "PVE_ACID_BOMB": {"fr": "Brutal mais efficace", "en": "Crude but Effective"},
+    "STORY_ASSASSINATION": {"fr": "C'est toujours la faute au Chaos", "en": "Chaos All Along"},
+    "STORY_SKYLAB": {"fr": "Cible confirmée", "en": "Target Acquired"},
+    "STORY_RESCUE": {"fr": "Un élément crucial", "en": "Vital Asset"},
+    "PVE_TYRANT": {"fr": "Sic semper tyrannis", "en": "Sic Semper Tyrannis"},
+    "PVE_DAEMONHOST": {"fr": "Une voix dans les ténèbres", "en": "Voice in the Dark"},
+    "STORY_TOWER": {"fr": "L'ennemi se dévoile", "en": "Enemy Revealed"},
+    "PVE_FIRESTORM": {"fr": "Éteindre les flammes", "en": "Douse the Flames"},
+    "PVE_ANCIENT_WEAPON": {"fr": "Résurrection", "en": "Resurrection"},
+    "STORY_ORBITAL_DROP": {"fr": "Mon visage est mon bouclier", "en": "My Face Is My Shield"},
+    "STORY_BLACKSTONE": {"fr": "Au point du jour", "en": "Break of Dawn"},
+    "STORY_LAST_STAND": {"fr": "Dans l'abîme", "en": "Into the Abyss"},
+    "STORY_FINALE": {"fr": "Je vous observerai", "en": "I'll Be Watching You"},
+    "CHAPLAIN_INSTRUCTIONS": {"fr": "C'est toujours les trois même !", "en": "Why Is It Always You Three?"}
+  },
+  "tips": [
+    {
+      "achievement": "DATASLATES",
+      "tip": {"fr": "Il y en a 35. La campagne ne suffit pas : une partie se trouve dans les missions du mode Opérations.", "en": "There are 35. The campaign is not enough: some are in the Operations missions."},
+      "spoiler": {"fr": "23 dans la campagne et 12 en Opérations. Elles brillent en vert, et le prologue n'en a aucune.", "en": "23 in the campaign and 12 in Operations. They glow green, and the prologue has none."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/507900/article/warhammer-40k-space-marine-2-all-campaign-dataslate-collectible-locations/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/507985/article/warhammer-40k-space-marine-2-all-operations-dataslate-collectible-locations/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/warhammer-40000-space-marine-2-all-dataslate-locations/"}
+      ]
+    },
+    {
+      "achievement": "PVE_MAX_MELEE",
+      "tip": {"fr": "Garde la même arme à chaque mission. Passé un seuil, il lui faut des données d'armurerie pour monter encore.", "en": "Keep the same weapon on every mission. Past a point, it needs Armoury Data to level further."},
+      "spoiler": {"fr": "La couleur des données dépend du niveau de menace : vert pour les deux premiers, violet pour le troisième, doré pour Impitoyable. Termine la mission, sinon tu perds tout.", "en": "The data color depends on the threat level: green for the first two, purple for the third, gold for Ruthless. Finish the mission, or you lose it all."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/warhammer-40000-space-marine-2-guide-how-to-level-up-all-weapons"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/space-marine-2-artificer-tier-weapons/"}
+      ]
+    },
+    {
+      "achievement": "PVE_MAX_FIREARM",
+      "tip": {"fr": "Garde la même arme à chaque mission. Passé un seuil, il lui faut des données d'armurerie pour monter encore.", "en": "Keep the same weapon on every mission. Past a point, it needs Armoury Data to level further."},
+      "spoiler": {"fr": "La couleur des données dépend du niveau de menace : vert pour les deux premiers, violet pour le troisième, doré pour Impitoyable. Termine la mission, sinon tu perds tout.", "en": "The data color depends on the threat level: green for the first two, purple for the third, gold for Ruthless. Finish the mission, or you lose it all."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/warhammer-40000-space-marine-2-guide-how-to-level-up-all-weapons"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/space-marine-2-artificer-tier-weapons/"}
+      ]
+    }
+  ]
+}

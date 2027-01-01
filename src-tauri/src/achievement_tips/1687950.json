@@ -1,0 +1,61 @@
+{
+  "appid": 1687950,
+  "game": "Persona 5 Royal",
+  "checked": "2027-01-01",
+  "hidden": {
+    "TrophyTitle_01_fiber_Steam": {"fr": "Ruines du château de la luxure", "en": "Castle of Lust: Seized"},
+    "TrophyTitle_02_fiber_Steam": {"fr": "Fermeture du musée de la vanité", "en": "Museum of Vanity: Repossessed"},
+    "TrophyTitle_03_fiber_Steam": {"fr": "Faillite de la banque de la gourmandise", "en": "Bank of Gluttony: Cleaned Out"},
+    "TrophyTitle_04_fiber_Steam": {"fr": "Chute de la pyramide de la colère", "en": "Pyramid of Wrath: Plundered"},
+    "TrophyTitle_05_fiber_Steam": {"fr": "Destruction du spatioport de l'avarice", "en": "Spaceport of Greed: Obliterated"},
+    "TrophyTitle_06_fiber_Steam": {"fr": "Liquidation du casino de la jalousie", "en": "Casino of Jealousy: Bankrupted"},
+    "TrophyTitle_07_fiber_Steam": {"fr": "Disparition du navire de l'orgueil", "en": "Cruiser of Pride: Capsized"},
+    "TrophyTitle_08_fiber_Steam": {"fr": "Le véritable Trickster", "en": "The Thorough Trickster"},
+    "TrophyTitle_09_fiber_Steam": {"fr": "L'avenir est entre nos mains", "en": "Take Back the Future"},
+    "TrophyTitle_10_fiber_Steam": {"fr": "Choisir sa voie", "en": "The Path Chosen"}
+  },
+  "tips": [
+    {
+      "achievement": "TrophyTitle_14_fiber_Steam",
+      "tip": {"fr": "Réponds juste à chaque question en classe : tu gagnes des connaissances, et les examens reprennent le même genre de questions.", "en": "Answer every classroom question right: you gain knowledge, and the exams use the same kind of questions."},
+      "spoiler": {"fr": "Les réponses de Royal sont différentes de celles du jeu d'origine : prends une liste faite pour Royal.", "en": "The answers in Royal differ from the original game: use a list made for Royal."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/persona-5-royal-exam-answers-all-school-and-test-questions-answered"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/195487/article/persona-5-royal-all-classroom-questions-answers-new-exams-guide/"}
+      ]
+    },
+    {
+      "achievement": "TrophyTitle_15_fiber_Steam",
+      "tip": {"fr": "Ne perds aucune soirée : livres, films, jeux, bains et études font tous monter une stat. Lis la description avant de choisir.", "en": "Do not waste an evening: books, movies, games, baths and studying all raise a stat. Read the description before you choose."},
+      "spoiler": {"fr": "Étudier au restaurant de Shibuya quand il pleut donne plus de connaissances.", "en": "Studying at the Shibuya diner on rainy days gives more knowledge."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/persona-5-guide-maxing-social-stats-farming-money-and-leveling-up-quickly"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/increase-guts-persona-5-royal/"}
+      ]
+    },
+    {
+      "achievement": "TrophyTitle_29_fiber_Steam",
+      "tip": {"fr": "Ramasse les tampons à chaque étage du Mémento, puis demande un changement à Jose.", "en": "Collect the stamps on each floor of Mementos, then ask Jose for a change."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-use-stamps-persona-5-royal/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/persona-5-royal-shows-off-jose-in-new-videos"}
+      ]
+    },
+    {
+      "achievement": "TrophyTitle_30_fiber_Steam",
+      "tip": {"fr": "Ramasse les tampons à chaque étage du Mémento, puis demande un changement à Jose.", "en": "Collect the stamps on each floor of Mementos, then ask Jose for a change."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-use-stamps-persona-5-royal/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/persona-5-royal-shows-off-jose-in-new-videos"}
+      ]
+    },
+    {
+      "achievement": "TrophyTitle_32_fiber_Steam",
+      "tip": {"fr": "Il apparaît si tu restes trop longtemps au même étage du Mémento. Ne l'affronte pas avant d'être bien préparé.", "en": "It appears if you stay too long on the same floor of Mementos. Do not fight it before you are well prepared."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/beat-reaper-persona-5-royal/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/104344/article/persona-5-heres-the-fastest-way-to-farm-xp-lvl-99-guide/"}
+      ]
+    }
+  ]
+}

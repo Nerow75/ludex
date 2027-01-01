@@ -1,0 +1,108 @@
+{
+  "appid": 2221920,
+  "game": "Immortals Fenyx Rising",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "FenyxRising_Ach_16",
+      "tip": {"fr": "Accroupis-toi et avance lentement. Dès qu'un point d'exclamation rouge apparaît, ne bouge plus.", "en": "Crouch and move slowly. As soon as a red exclamation mark appears, stop moving."},
+      "spoiler": {"fr": "Les pégases et les licornes comptent. Le pégase Laurion, par exemple, se promène près des Clashing Rocks.", "en": "Pegasi and unicorns count. The pegasus Laurion, for instance, roams near the Clashing Rocks."},
+      "sources": [
+        {"name": "Player Assist", "url": "https://playerassist.com/immortals-fenyx-rising-all-epic-mount-locations/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/tame-and-change-mounts-immortals-fenyx-rising-guide/"}
+      ]
+    },
+    {
+      "achievement": "FenyxRising_Ach_17",
+      "tip": {"fr": "Place les billes bleues dans les trous de la grille, selon le dessin affiché tout près.", "en": "Put the blue orbs in the holes of the grid, following the picture shown nearby."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/immortals-fenyx-rising-platinum-trophy-guide"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/immortals-fenyx-rising-get-wing-piece-blurry-vision-quest/"}
+      ]
+    },
+    {
+      "achievement": "FenyxRising_Ach_18",
+      "tip": {"fr": "Approche-les accroupi, et arrête-toi si tu es repéré. Il y en a 25 en tout.", "en": "Approach them crouched, and stop if you are noticed. There are 25 in total."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/immortals-fenyx-rising-platinum-trophy-guide"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/tame-and-change-mounts-immortals-fenyx-rising-guide/"}
+      ]
+    },
+    {
+      "achievement": "FenyxRising_Ach_19",
+      "tip": {"fr": "Marque l'ambroisie sur ta carte avec la vision lointaine, depuis un point haut. Le tableau des tâches d'Hermès en donne aussi.", "en": "Mark Ambrosia on your map with Far Sight, from a high point. Hermes's task board gives some too."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/immortals-fenyx-rising-platinum-trophy-guide"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/immortals-fenyx-rising-find-get-ambrosia/"}
+      ]
+    },
+    {
+      "achievement": "FenyxRising_Ach_22",
+      "tip": {"fr": "Pare le projectile juste avant qu'il te touche, avec LB et RB en même temps.", "en": "Parry the projectile just before it hits you, with LB and RB at the same time."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/immortals-fenyx-rising-platinum-trophy-guide"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/parry-enemy-attacks-immortals-fenyx-rising/"}
+      ]
+    },
+    {
+      "achievement": "FenyxRising_Ach_29",
+      "tip": {"fr": "Repère-les depuis les hauteurs avec la vision lointaine : chaque crypte marquée reste sur ta carte.", "en": "Spot them from high places with Far Sight: every vault you mark stays on your map."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/immortals-fenyx-rising-platinum-trophy-guide"},
+        {"name": "Player Assist", "url": "https://playerassist.com/guide-6-top-tips-for-fast-progress-in-immortals-fenyx-rising/"}
+      ]
+    },
+    {
+      "achievement": "FenyxRising_Ach_33",
+      "tip": {"fr": "Le coffre ne s'ouvre que la nuit. Repose-toi pour faire passer le temps, loin des ennemis.", "en": "The chest only opens at night. Rest to pass the time, away from enemies."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/immortals-fenyx-rising-platinum-trophy-guide"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-pass-time-immortals-fenyx-rising/"}
+      ]
+    },
+    {
+      "achievement": "FenyxRising_Ach_42",
+      "tip": {"fr": "Tout se paie en pièces de Charon. Les défis mythiques en donnent beaucoup : fais ceux que tu croises.", "en": "Everything costs Coins of Charon. Myth Challenges give many of them: do the ones you come across."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/immortals-fenyx-rising-charon-coins-guide/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/immortals-fenyx-rising-platinum-trophy-guide"},
+        {"name": "Player Assist", "url": "https://playerassist.com/immortals-fenyx-rising-how-to-upgrade-character/"}
+      ]
+    },
+    {
+      "achievement": "FenyxRising_Ach_43",
+      "tip": {"fr": "Tout se paie en pièces de Charon. Les défis mythiques en donnent beaucoup : fais ceux que tu croises.", "en": "Everything costs Coins of Charon. Myth Challenges give many of them: do the ones you come across."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/immortals-fenyx-rising-charon-coins-guide/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/immortals-fenyx-rising-platinum-trophy-guide"},
+        {"name": "Player Assist", "url": "https://playerassist.com/immortals-fenyx-rising-how-to-upgrade-character/"}
+      ]
+    },
+    {
+      "achievement": "FenyxRising_Ach_46",
+      "tip": {"fr": "Fais les cryptes du Tartare : elles donnent la foudre de Zeus. Dépense-la ensuite à la halle des dieux.", "en": "Do the Vaults of Tartaros: they give Zeus's Lightning. Then spend it at the Hall of the Gods."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/immortals-fenyx-rising-platinum-trophy-guide"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/immortals-fenyx-rising-increase-health-stamina-chunk/"}
+      ]
+    },
+    {
+      "achievement": "FenyxRising_Ach_48",
+      "tip": {"fr": "Quatre anciens héros te poursuivent sous forme de spectres. Bats chacun d'eux dans son repaire.", "en": "Four former heroes hunt you as wraiths. Beat each one in their lair."},
+      "spoiler": {"fr": "Achille, Atalante, Héraclès et Ulysse. Pare les attaques qui brillent en jaune, esquive les rouges.", "en": "Achilles, Atalanta, Herakles and Odysseus. Parry the attacks that glow yellow, dodge the red ones."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/immortals-fenyx-rising-platinum-trophy-guide"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/defeat-corrupted-heroes-immortals-fenyx-rising/"}
+      ]
+    },
+    {
+      "achievement": "FenyxRising_Ach_49",
+      "tip": {"fr": "Va au siège d'Aphrodite, à la halle des dieux, et change un seul détail.", "en": "Go to Aphrodite's chair, in the Hall of the Gods, and change a single detail."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/immortals-fenyx-rising-platinum-trophy-guide"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/immortals-fenyx-rising-customize-character/"}
+      ]
+    }
+  ]
+}

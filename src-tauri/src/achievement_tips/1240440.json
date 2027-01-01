@@ -1,0 +1,79 @@
+{
+  "appid": 1240440,
+  "game": "Halo Infinite",
+  "checked": "2027-01-01",
+  "hidden": {
+    "NEW_ACHIEVEMENT_1_0": {"fr": "Premier contact", "en": "First Contact"},
+    "NEW_ACHIEVEMENT_1_2": {"fr": "Retrouvailles ?", "en": "Together. Again?"},
+    "NEW_ACHIEVEMENT_1_3": {"fr": "Ascension", "en": "Ascension"},
+    "NEW_ACHIEVEMENT_1_4": {"fr": "Zeta", "en": "Zeta"},
+    "NEW_ACHIEVEMENT_1_5": {"fr": "Signal d'alarme", "en": "Fallen"},
+    "NEW_ACHIEVEMENT_1_6": {"fr": "Bien conservé", "en": "Unearthed"},
+    "NEW_ACHIEVEMENT_1_7": {"fr": "Chasse gardée", "en": "Hunter. Killer."},
+    "NEW_ACHIEVEMENT_1_8": {"fr": "De spire en spire", "en": "Pelican Down"},
+    "NEW_ACHIEVEMENT_1_9": {"fr": "Vol au-dessus d'un nid de Parias", "en": "One Down…"},
+    "NEW_ACHIEVEMENT_1_10": {"fr": "Frères de larmes", "en": "Brothers Grim"},
+    "NEW_ACHIEVEMENT_1_11": {"fr": "Séquence culte", "en": "Light the Way"},
+    "NEW_ACHIEVEMENT_1_12": {"fr": "Par tous les moyens", "en": "What Will It Take?"},
+    "NEW_ACHIEVEMENT_1_13": {"fr": "C'est moi qui commande !", "en": "Hear These Words!"},
+    "NEW_ACHIEVEMENT_1_14": {"fr": "Retrouvailles", "en": "Together. Again."},
+    "NEW_ACHIEVEMENT_1_15": {"fr": "Jugement dernier", "en": "Reckoning"},
+    "NEW_ACHIEVEMENT_1_16": {"fr": "Légendes", "en": "Legends"},
+    "NEW_ACHIEVEMENT_1_17": {"fr": "Adieux déchirants", "en": "Too Many Goodbyes"},
+    "NEW_ACHIEVEMENT_4_5": {"fr": "Forme olympique", "en": "Greased Lightning"}
+  },
+  "tips": [
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_23",
+      "tip": {"fr": "Trouve d'abord tous les crânes, puis lance une nouvelle partie. L'un d'eux bloque tes boucliers tant que tu ne frappes pas au corps à corps : garde un Grognard en vie pour les recharger.", "en": "Find every skull first, then start a new game. One of them stops your shields until you land a melee hit: keep a Grunt alive to recharge them."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/282561/article/halo-infinite-how-to-beat-legendary-all-skulls-on-campaign-headmaster-achievement-guide/"},
+        {"name": "Halopedia", "url": "https://www.halopedia.org/HINF:Skulls"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_2",
+      "tip": {"fr": "Ne t'arrête pas aux missions : bases, avant-postes, soldats à secourir, cibles et tours de propagande en donnent tous.", "en": "Look beyond missions: bases, outposts, soldiers to rescue, targets and propaganda towers all give some."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-valor-halo-infinite/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/halo-infinite-guide-tips-and-tricks-that-the-campaign-doesnt-tell-you"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_15",
+      "tip": {"fr": "Mets-y tes premiers modules de Spartan : c'est l'amélioration la plus utile au début.", "en": "Put your first Spartan Cores here: it is the most useful upgrade early on."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/halo-infinite-guide-tips-and-tricks-that-the-campaign-doesnt-tell-you"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/282561/article/halo-infinite-how-to-beat-legendary-all-skulls-on-campaign-headmaster-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_18",
+      "tip": {"fr": "Capture d'abord toutes les bases avancées : chacune révèle une partie de ce qui l'entoure sur la carte.", "en": "Capture every Forward Operating Base first: each one reveals part of what surrounds it on the map."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mjolnir-armor-locker-locations-halo-infinite/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/halo-infinite-guide-tips-and-tricks-that-the-campaign-doesnt-tell-you"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_21",
+      "tip": {"fr": "Le premier se trouve dès la première mission : scanne souvent, son contour ressort.", "en": "The first one is in the very first mission: scan often, its outline stands out."},
+      "spoiler": {"fr": "Dans la grande salle à deux étages avec trois monte-charge à droite, monte sur celui du milieu et saute sur la caisse voisine.", "en": "In the large two-floor hall with three cargo lifts on the right, ride the middle one and hop onto the crate next to it."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/HINF:Skulls"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/281934/article/halo-infinite-how-to-find-all-12-skulls-cheats-locations-guide/"},
+        {"name": "Pure Xbox", "url": "https://www.purexbox.com/guides/halo-infinite-all-skull-locations"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_22",
+      "tip": {"fr": "Il y en a douze, dont cinq cachés dans des missions. Garde ceux du monde ouvert pour la fin : un engin volant y change tout.", "en": "There are twelve, five of them hidden in missions. Keep the open-world ones for last: an aircraft changes everything."},
+      "spoiler": {"fr": "Dans la dernière mission, ne détruis aucune Sentinelle avant d'avoir le crâne, sinon sa porte reste fermée. Un autre t'attend tout en haut de la Tour.", "en": "In the final mission, destroy no Sentinel before you have the skull, or its door stays shut. Another one waits at the very top of the Tower."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/HINF:Skulls"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/281934/article/halo-infinite-how-to-find-all-12-skulls-cheats-locations-guide/"},
+        {"name": "Pure Xbox", "url": "https://www.purexbox.com/guides/halo-infinite-all-skull-locations"}
+      ]
+    }
+  ]
+}

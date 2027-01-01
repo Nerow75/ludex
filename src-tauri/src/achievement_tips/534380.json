@@ -1,0 +1,72 @@
+{
+  "appid": 534380,
+  "game": "Dying Light 2 Stay Human",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_5": {"fr": "Sur la piste de l’ennemi", "en": "On the Trail of the Enemy"},
+    "ACH_7": {"fr": "Hors de chez moi !", "en": "Get Outta My House!"},
+    "ACH_8": {"fr": "Cendres et débris", "en": "Debris and Ashes"},
+    "ACH_9": {"fr": "Ils vont nous entendre !", "en": "We Will Be Heard!"},
+    "ACH_10": {"fr": "Associé connu", "en": "Known Associate"},
+    "ACH_11": {"fr": "Se frotter à la mort", "en": "Brush with Death"},
+    "ACH_12": {"fr": "Ça descend", "en": "Going Down"},
+    "ACH_13": {"fr": "La famille avant tout", "en": "Family First"},
+    "ACH_60": {"fr": "Nuit de la terreur", "en": "Night of Terrors"},
+    "ACH_61": {"fr": "Mon ami, Ciro", "en": "My Friend, Ciro"},
+    "ACH_62": {"fr": "Broyeur de crâne", "en": "Skullcrusher"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_21",
+      "tip": {"fr": "Il y a six bâtiments de quarantaine, à fouiller la nuit : les infectés sont alors dehors. Chacun cache trois ou quatre inhibiteurs.", "en": "There are six quarantine buildings, to search at night: the infected are then outside. Each hides three or four inhibitors."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dying-light-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/dying-light-2/how-to-complete-gre-quarantine-buildings-in-dying-light-2/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dying-light-2-stay-human-guide-all-boss-fights-and-how-to-defeat-them-and-all-collectibles-locations"}
+      ]
+    },
+    {
+      "achievement": "ACH_23",
+      "tip": {"fr": "Cherche les crânes sur la carte et viens la nuit : le combat ne se lance pas de jour. Il y en a douze.", "en": "Look for the skulls on the map and come at night: the fight does not start by day. There are twelve."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dying-light-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/dying-light-2/how-to-defeat-the-revenant-dying-light-2/"}
+      ]
+    },
+    {
+      "achievement": "ACH_24",
+      "tip": {"fr": "Cherche les crânes sur la carte et viens la nuit : le combat ne se lance pas de jour. Il y en a douze.", "en": "Look for the skulls on the map and come at night: the fight does not start by day. There are twelve."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dying-light-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/dying-light-2/how-to-defeat-the-revenant-dying-light-2/"}
+      ]
+    },
+    {
+      "achievement": "ACH_32",
+      "missable": true,
+      "tip": {"fr": "Donne tous les sites à la même faction dès le début. Il n'y en a pas assez pour monter les deux.", "en": "Give every facility to the same faction from the start. There are not enough of them to raise both."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dying-light-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/dying-light-2/how-city-alignment-works-best-upgrades/"}
+      ]
+    },
+    {
+      "achievement": "ACH_48",
+      "tip": {"fr": "À la sortie du jeu, il y avait 126 inhibiteurs, et il en faut 78 par jauge. Remplis-en une d'abord, ne partage pas.", "en": "At release, there were 126 inhibitors, and each gauge needs 78. Fill one first, do not split them."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dying-light-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/dying-light-2/how-to-find-inhibitors-dying-light-2/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/inhibitor-locations-dying-light-2/"}
+      ]
+    },
+    {
+      "achievement": "ACH_49",
+      "tip": {"fr": "À la sortie du jeu, il y avait 126 inhibiteurs, et il en faut 78 par jauge. Remplis-en une d'abord, ne partage pas.", "en": "At release, there were 126 inhibitors, and each gauge needs 78. Fill one first, do not split them."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dying-light-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/dying-light-2/how-to-find-inhibitors-dying-light-2/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/inhibitor-locations-dying-light-2/"}
+      ]
+    }
+  ]
+}
