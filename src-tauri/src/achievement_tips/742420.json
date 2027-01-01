@@ -1,0 +1,81 @@
+{
+  "appid": 742420,
+  "game": "Saints Row",
+  "checked": "2027-01-01",
+  "hidden": {
+    "beat_loyalty_missions": {"fr": "Du bon temps", "en": "Quality Time"},
+    "complet_epilogue_mission": {"fr": "On peut rentrer, ou alors...", "en": "We could go home, or…"},
+    "empire_tier_5": {"fr": "Âge d'or", "en": "A Golden Age"},
+    "get_betrayed": {"fr": "Tu quoque", "en": "Et tu?"},
+    "get_fired": {"fr": "Évaluation pro", "en": "Performance Review"},
+    "name_the_saints": {"fr": "Se faire un nom", "en": "Making a Name"},
+    "bfhj_complete_mission_1_collectible": {"fr": "Crédit de production", "en": "Producer Credit"},
+    "bfhj_complete_mission_2_collectible": {"fr": "Volte-face", "en": "Face Off"},
+    "bfhj_complete_mission_3_collectible": {"fr": "Furieux casse", "en": "Hazardous Heist"},
+    "consuela_finale": {"fr": "Viva La Reina", "en": "Viva La Reina"},
+    "genki_finale": {"fr": "Le plus gros gibier", "en": "Most Dangerous Game"},
+    "groin_shot_genki": {"fr": "Comme à la grande époque", "en": "Just Like Old Times"},
+    "tourist_finale": {"fr": "Un rêve devenu réalité", "en": "Living the Dream"},
+    "vigilante_finale": {"fr": "Jugés coupables", "en": "Guilty as Charged"}
+  },
+  "tips": [
+    {
+      "achievement": "aquire_every_perk",
+      "tip": {"fr": "Chaque atout s'obtient en terminant des défis, pas en payant. L'argent sert seulement à ouvrir les emplacements pour les équiper.", "en": "Every perk comes from completing challenges, not from paying. Money only opens the slots to equip them."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/saints-row-perks-list-2022"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/saints-row-perks-and-upgrades-system/"}
+      ]
+    },
+    {
+      "achievement": "collect_high_amount_hero_props",
+      "tip": {"fr": "Prends chaque objet en photo avec ton téléphone : l'application dédiée arrive après une mission d'aménagement du QG. Il y en a 115, tu n'as donc pas besoin de tous.", "en": "Take a picture of each object with your phone: the dedicated app comes after a mission about decorating the HQ. There are 115, so you do not need them all."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/352926/article/saints-row-2022-all-collectibles-locations-lakeshore-flats-badlands-lake-sebastian/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/saints-row-guide-all-collectibles-tips-and-tricks-for-finding-them"}
+      ]
+    },
+    {
+      "achievement": "collect_low_amount_hero_props",
+      "tip": {"fr": "Prends chaque objet en photo avec ton téléphone : l'application dédiée arrive après une mission d'aménagement du QG. Il y en a 115, tu n'as donc pas besoin de tous.", "en": "Take a picture of each object with your phone: the dedicated app comes after a mission about decorating the HQ. There are 115, so you do not need them all."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/352926/article/saints-row-2022-all-collectibles-locations-lakeshore-flats-badlands-lake-sebastian/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/saints-row-guide-all-collectibles-tips-and-tricks-for-finding-them"}
+      ]
+    },
+    {
+      "achievement": "do_a_barrel_roll",
+      "tip": {"fr": "Commence par les missions du garage de JimRob : elles améliorent la conduite en l'air de tous tes véhicules. Ensuite, prends un grand tremplin.", "en": "Start with the missions of JimRob's Garage: they improve air control for all your vehicles. Then find a big ramp."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/351264/article/saints-row-2022-how-to-complete-all-car-challenges-barrel-roll-flips-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/jimrobs-garage-criminal-venture-missions-saints-row/"}
+      ]
+    },
+    {
+      "achievement": "hit_max_level",
+      "tip": {"fr": "Le maximum est le niveau 20. Entre deux missions, conduis comme un fou et enchaîne les activités parallèles : tout rapporte de l'expérience.", "en": "The cap is level 20. Between missions, drive recklessly and keep doing Side Hustles: it all gives experience."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/saints-row-guide-how-to-earn-xp-and-level-up-quickly"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/saints-row-skills-list-2022-all-unlockable-abilities"}
+      ]
+    },
+    {
+      "achievement": "kill_tank_driver_with_rail",
+      "tip": {"fr": "L'ouverture quantique vient des missions de l'entreprise Eurekabator. Le char, lui, arrive quand la police te cherche au niveau 5.", "en": "The Quantum Aperture comes from the Eurekabator venture missions. The tank shows up when police Notoriety reaches level 5."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/349258/article/saints-row-2022-5-hilarious-weapons-vehicles-gadgets-you-need-to-get-first/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/saints-row-guide-all-skills-how-to-unlock-them-and-the-best-choices"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/352064/article/saints-row-2022-how-to-get-a-tank-most-powerful-vehicle-guide/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/saints-row/vehicles/adversary"}
+      ]
+    },
+    {
+      "achievement": "quadruple_backflip",
+      "tip": {"fr": "Ce pouvoir n'existe que sur certains véhicules et s'ouvre avec des doubles saltos arrière. Le camion-poubelle doré, offert pour quatre bennes dorées fouillées, en fait partie.", "en": "Only some vehicles have this ability, and you unlock it with double back flips. The golden garbage truck, given for searching four golden dumpsters, is one of them."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/saints-row/signature-abilities/super-air-control"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/352100/article/saints-row-2022-how-to-get-the-golden-garbage-truck-all-4-dumpster-diving-locations/"}
+      ]
+    }
+  ]
+}

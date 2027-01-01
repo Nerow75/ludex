@@ -1,0 +1,172 @@
+{
+  "appid": 1649240,
+  "game": "Returnal",
+  "checked": "2027-01-01",
+  "hidden": {
+    "CD_Mastery": {"fr": "Ascension de la montagne", "en": "Ascending the Mountain"},
+    "CI_Mastery": {"fr": "À travers la cité oubliée", "en": "Through the Forgotten City"},
+    "SW_Mastery": {"fr": "Échos du passé", "en": "Echoes of the Past"},
+    "IC_Mastery": {"fr": "Figé dans le temps", "en": "Frozen in Time"},
+    "UR_Mastery": {"fr": "Souvenirs engloutis", "en": "Submerged in Memories"},
+    "FirstBoss": {"fr": "Une ombre dans le brouillard", "en": "A Shadow in the Fog"},
+    "SecondBoss": {"fr": "Ascension", "en": "Ascension"},
+    "ThirdBoss": {"fr": "Épreuve du jugement", "en": "Trial by Judgement"},
+    "FourthBoss": {"fr": "Arrêter la chanson", "en": "Silence the Song"},
+    "FifthBoss": {"fr": "Ténèbres intérieures", "en": "Inner Darkness"},
+    "Act1Complete": {"fr": "Échec de l'évasion", "en": "Failed Escape"},
+    "Act2Complete": {"fr": "Dernier vol", "en": "Last Drive"},
+    "Act3Complete": {"fr": "L'Ombre blanche", "en": "White Shadow"},
+    "FirstResurrect": {"fr": "Deuxième chance", "en": "Second Chance"},
+    "FirstDeath": {"fr": "Éternel retour", "en": "Eternal Return"},
+    "FinishHouse": {"fr": "Bienvenue à la maison", "en": "Welcome Home"},
+    "FinishAllHouses": {"fr": "Les péchés de la Mère", "en": "Sins of the Mother"},
+    "FirstDeathInTower": {"fr": "Ascension éternelle", "en": "Eternal Ascent"},
+    "SinglePhaseBoss": {"fr": "L'observateur", "en": "The Watcher"},
+    "ThreePhaseBoss": {"fr": "Yeux fermés", "en": "Eyes Closed"},
+    "KillWithSuperWeapons": {"fr": "Destructeur", "en": "Destroyer"},
+    "FinishHospital": {"fr": "Cassé, restauré, vide", "en": "Broken, Restored, Empty"},
+    "DLCEnding": {"fr": "Étreinte vide", "en": "Empty Embrace"},
+    "SecretEnding": {"fr": "Trouver la libération", "en": "Find Release"}
+  },
+  "tips": [
+    {
+      "achievement": "AF_Mastery",
+      "tip": {"fr": "Il faut trouver tout ce qui se ramasse dans ce biome. Les salles sont tirées au hasard, donc reviens-y sur plusieurs parties sans te presser.", "en": "You have to find everything collectible in this biome. Rooms are random, so come back over several runs without rushing."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/returnal-how-to-complete-biome-surveys"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/returnal-scout-log-9/"}
+      ]
+    },
+    {
+      "achievement": "CD_Mastery",
+      "tip": {"fr": "Il faut trouver tout ce qui se ramasse dans ce biome. Les salles sont tirées au hasard, donc reviens-y sur plusieurs parties sans te presser.", "en": "You have to find everything collectible in this biome. Rooms are random, so come back over several runs without rushing."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/returnal-how-to-complete-biome-surveys"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/returnal-scout-log-9/"}
+      ]
+    },
+    {
+      "achievement": "CI_Mastery",
+      "tip": {"fr": "Il faut trouver tout ce qui se ramasse dans ce biome. Les salles sont tirées au hasard, donc reviens-y sur plusieurs parties sans te presser.", "en": "You have to find everything collectible in this biome. Rooms are random, so come back over several runs without rushing."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/returnal-how-to-complete-biome-surveys"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/returnal-scout-log-9/"}
+      ]
+    },
+    {
+      "achievement": "SW_Mastery",
+      "tip": {"fr": "Il faut trouver tout ce qui se ramasse dans ce biome. Les salles sont tirées au hasard, donc reviens-y sur plusieurs parties sans te presser.", "en": "You have to find everything collectible in this biome. Rooms are random, so come back over several runs without rushing."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/returnal-how-to-complete-biome-surveys"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/returnal-scout-log-9/"}
+      ]
+    },
+    {
+      "achievement": "IC_Mastery",
+      "tip": {"fr": "Il faut trouver tout ce qui se ramasse dans ce biome. Les salles sont tirées au hasard, donc reviens-y sur plusieurs parties sans te presser.", "en": "You have to find everything collectible in this biome. Rooms are random, so come back over several runs without rushing."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/returnal-how-to-complete-biome-surveys"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/returnal-scout-log-9/"}
+      ]
+    },
+    {
+      "achievement": "UR_Mastery",
+      "tip": {"fr": "Il faut trouver tout ce qui se ramasse dans ce biome. Les salles sont tirées au hasard, donc reviens-y sur plusieurs parties sans te presser.", "en": "You have to find everything collectible in this biome. Rooms are random, so come back over several runs without rushing."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/returnal-how-to-complete-biome-surveys"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/returnal-scout-log-9/"}
+      ]
+    },
+    {
+      "achievement": "Act3Complete",
+      "tip": {"fr": "Le générique n'est pas la fin. Repars dans chaque biome et fouille toutes les salles, même celles sur les côtés.", "en": "The credits are not the end. Go back to every biome and search all the rooms, side rooms included."},
+      "spoiler": {"fr": "Ramasse les six fragments Sunface (un par biome), retourne dans la maison pour obtenir la clé de la voiture, puis bats Ophion une nouvelle fois.", "en": "Collect the six Sunface Fragments (one per biome), return to the house to get the car key, then beat Ophion again."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/returnal-where-to-find-all-sunface-fragments"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/224636/article/returnal-how-to-unlock-the-secret-ending-post-game-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/secret-ending-returnal/"}
+      ]
+    },
+    {
+      "achievement": "FirstResurrect",
+      "tip": {"fr": "Certaines reliques te ramènent à la vie sur place. Achètes-en une dès qu'un fabricateur en propose.", "en": "Some artifacts bring you back to life on the spot. Buy one as soon as a fabricator offers it."},
+      "spoiler": {"fr": "Cherche la figurine d'astronaute (250 Obolites) ou la montre d'enfant (175 Obolites).", "en": "Look for the Astronaut Figurine (250 Obolites) or the Child's Watch (175 Obolites)."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/returnal-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/astronaut-figurine-in-returnal/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/returnal-childs-watch/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/returnal-guide-how-to-manage-adrenaline-get-a-second-life-use-reconstructors-and-fast-travel"}
+      ]
+    },
+    {
+      "achievement": "ReloadCombo",
+      "tip": {"fr": "Appuie de nouveau sur la gâchette quand la barre passe dans la petite zone. Chaque arme a son rythme : entraîne-toi sans ennemi autour.", "en": "Pull the trigger again when the bar crosses the small window. Every weapon has its own rhythm: practice with no enemy around."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/returnal-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/overload-returnal/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/returnal-guide-tips/"}
+      ]
+    },
+    {
+      "achievement": "MaxProficiency",
+      "tip": {"fr": "Vise-le tard dans une longue partie : la maîtrise repart de zéro à chaque mort. Les calibrateurs et les ennemis tués la font monter.", "en": "Aim for it late in a long run: proficiency goes back to zero each time you die. Calibrators and kills raise it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/returnal-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/returnal-weapon-proficiency/"}
+      ]
+    },
+    {
+      "achievement": "CurseActivity",
+      "tip": {"fr": "Prends des objets violets, dits Malignant : ils aident, mais risquent de te donner un malus. C'est ce risque qui compte.", "en": "Take the purple items, called Malignant: they help, but may give you a penalty. That risk is what counts."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/returnal-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/returnal-guide-tips/"}
+      ]
+    },
+    {
+      "achievement": "MaxAdrenaline",
+      "tip": {"fr": "Le niveau maximum est 5, et le moindre coup reçu le ramène à zéro. Avance prudemment, de loin, contre des ennemis faibles.", "en": "The top level is 5, and a single hit resets it to zero. Play it safe, from a distance, against weak enemies."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/returnal-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/returnal-guide-how-to-manage-adrenaline-get-a-second-life-use-reconstructors-and-fast-travel"}
+      ]
+    },
+    {
+      "achievement": "MaxParasites",
+      "tip": {"fr": "Ramasse tous les parasites que tu croises, et n'utilise rien qui les retire avant d'en avoir cinq.", "en": "Pick up every parasite you meet, and use nothing that removes them before you have five."},
+      "spoiler": {"fr": "Les objets Parasite Harvester et Extermination Sphere les détachent, tout comme la grande machine cylindrique des biomes.", "en": "The Parasite Harvester and Extermination Sphere items detach them, and so does the large cylinder machine in the biomes."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/returnal-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/returnal-get-rid-of-parasites/"}
+      ]
+    },
+    {
+      "achievement": "FindLogs",
+      "tip": {"fr": "N'importe quels journaux comptent, dans n'importe quel ordre. Ouvre les salles annexes, ils apparaissent au hasard.", "en": "Any logs count, in any order. Open the side rooms, they appear at random."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/returnal-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/returnal-scout-log-9/"}
+      ]
+    },
+    {
+      "achievement": "FinishHouse",
+      "tip": {"fr": "La maison est fermée au premier passage, c'est normal. Continue à explorer le premier biome au fil de tes parties.", "en": "The house is locked at first, which is normal. Keep exploring the first biome over your runs."},
+      "spoiler": {"fr": "Il te faut la clé de la maison, à trouver dans les Ruines luxuriantes. Elle reste acquise même si tu meurs.", "en": "You need the House Key, found in the Overgrown Ruins. You keep it even if you die."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/returnal-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/223122/article/returnal-how-to-unlock-an-extra-life-house-key-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/returnal-guide-how-to-manage-adrenaline-get-a-second-life-use-reconstructors-and-fast-travel"}
+      ]
+    },
+    {
+      "achievement": "FinishAllHouses",
+      "tip": {"fr": "Chaque fois que tu croises la maison, essaie d'entrer. Quand elle reste fermée, c'est qu'il faut avancer dans l'histoire.", "en": "Every time you come across the house, try to get in. When it stays shut, move on with the story."},
+      "spoiler": {"fr": "Elle apparaît dans les Ruines luxuriantes et les Ruines résonnantes. La dernière visite demande les six fragments Sunface.", "en": "It appears in the Overgrown Ruins and the Echoing Ruins. The last visit needs the six Sunface Fragments."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/returnal-act-3/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/secret-ending-returnal/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/returnal-where-to-find-all-sunface-fragments"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "appid": 1569580,
+  "game": "Blue Prince",
+  "checked": "2027-01-01",
+  "hidden": {
+    "Dare Bird Trophy": {"fr": "Dare Bird Trophy", "en": "Dare Bird Trophy"},
+    "Cursed Trophy": {"fr": "Cursed Trophy", "en": "Cursed Trophy"},
+    "Day One Trophy": {"fr": "Day One Trophy", "en": "Day One Trophy"},
+    "Trophy of Speed": {"fr": "Trophy of Speed", "en": "Trophy of Speed"},
+    "Trophy 8": {"fr": "Trophy 8", "en": "Trophy 8"},
+    "Trophy of Invention": {"fr": "Trophy of Invention", "en": "Trophy of Invention"},
+    "Dirigitrophy": {"fr": "Trophy of Drafting", "en": "Trophy of Drafting"},
+    "Bullseye Trophy": {"fr": "Bullseye Trophy", "en": "Bullseye Trophy"},
+    "A Logical Trophy": {"fr": "A Logical Trophy", "en": "A Logical Trophy"},
+    "Diploma Trophy": {"fr": "Diploma Trophy", "en": "Diploma Trophy"},
+    "Trophy of Sigils": {"fr": "Trophy of Sigils", "en": "Trophy of Sigils"}
+  },
+  "tips": [
+    {
+      "achievement": "Inheritance Trophy",
+      "tip": {"fr": "Vise d'abord l'antichambre, tout en haut du plan. Ce que tu y trouves sert dehors et sous la maison : pense aux raccourcis qui restent ouverts d'un jour à l'autre.", "en": "Aim for the Antechamber first, at the very top of the map. What you find there is used outside and under the house: go for the shortcuts that stay open from day to day."},
+      "spoiler": {"fr": "La clé de la cave est dans l'antichambre. Elle ouvre l'accès au souterrain, où un levier déverrouille la porte nord de l'antichambre : la pièce 46 est derrière.", "en": "The Basement Key is in the Antechamber. It opens the way underground, where a lever unlocks the north door of the Antechamber: Room 46 is behind it."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-open-room-46-in-blue-prince/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/535373/article/blue-prince-how-to-unlock-room-46-underground-lever-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/blue-prince-how-to-open-room-46"}
+      ]
+    },
+    {
+      "achievement": "Trophy of Invention",
+      "tip": {"fr": "Les mêmes objets servent à plusieurs inventions : note les recettes, et dépose une pièce utile au vestiaire pour la retrouver un autre jour.", "en": "The same items go into several contraptions: write down the recipes, and leave a useful part in the coat check to find it another day."},
+      "spoiler": {"fr": "La pelle et le détecteur de métaux reviennent souvent. Exemples : masse, batterie et levier cassé ; loupe et détecteur ; boussole et pelle ; boussole et batterie.", "en": "The shovel and the metal detector come up often. Examples: sledgehammer, battery pack and broken lever; magnifying glass and detector; compass and shovel; compass and battery pack."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-workshop-contraptions-and-recipes-in-blue-prince/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/535506/article/blue-prince-all-workshop-items-contraption-crafting-guide/"}
+      ]
+    },
+    {
+      "achievement": "Bullseye Trophy",
+      "tip": {"fr": "Chaque couleur de la cible est une opération. Calcule toujours du centre vers le bord, sans suivre les priorités habituelles des maths.", "en": "Each colour on the board is an operation. Always work from the centre outwards, ignoring the usual order of operations."},
+      "spoiler": {"fr": "Bleu : ajouter. Jaune : soustraire. Rose : multiplier. Violet : diviser. Un carré au centre : multiplier le résultat par lui-même. Un losange : inverser les chiffres.", "en": "Blue: add. Yellow: subtract. Pink: multiply. Purple: divide. A square in the centre: multiply the result by itself. A diamond: swap the digits."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-solve-the-dartboard-puzzle-in-blue-prince/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/534897/article/blue-prince-how-to-solve-the-billiards-room-puzzle/"}
+      ]
+    }
+  ]
+}

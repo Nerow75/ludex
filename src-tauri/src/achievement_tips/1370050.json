@@ -1,0 +1,74 @@
+{
+  "appid": 1370050,
+  "game": "Trek to Yomi",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_COMPLETE_GAME_LOVE_PATH": {"fr": "Suivre son cœur", "en": "Follow your heart"},
+    "ACH_COMPLETE_GAME_FURY_PATH": {"fr": "Suivre sa lame", "en": "Follow your blade"},
+    "ACH_COMPLETE_GAME_DUTY_PATH": {"fr": "Suivre sa raison", "en": "Follow your mind"},
+    "ACH_BOSS_KILL_CHAPTER_THREE": {"fr": "Fin prématurée", "en": "Early End"},
+    "ACH_KILL_SADATAME_WITHOUT_HIT": {"fr": "Ça t’a calmé, Sadatame...", "en": "I'll put this spear into..."},
+    "ACH_KILL_SHOGUN_WITHOUT_HIT": {"fr": "Tout doux, le shogun", "en": "No, that's not possible..."},
+    "ACH_KILL_AIKO_WITHOUT_HIT": {"fr": "Aiko ça fait mal", "en": "That woman is a demon!"},
+    "ACH_KILL_SANJURO_WITHOUT_HIT": {"fr": "Pardonnez-moi, sensei", "en": "Forgive me, sensei"},
+    "ACH_KILL_HIROKI_WITHOUT_HIT": {"fr": "De l’autre côté du miroir", "en": "Clash in a mirror"},
+    "ACH_KILL_KAGEROU_WITHOUT_HIT": {"fr": "Démon démoli", "en": "Demon's dread"},
+    "ACH_COMPLETE_GAME_WITHOUTDIE_SHRINE": {"fr": "Intouchable", "en": "Untouchable"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_COLLECT_ALL_UPGRADES",
+      "missable": true,
+      "tip": {"fr": "Elles se cachent sur les chemins à côté de la route principale, et tu ne reviens pas en arrière. Prends toujours l'autre chemin avant de suivre l'histoire.", "en": "They hide on paths off the main road, and you cannot go back. Always take the other path before you follow the story."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/trek-to-yomi-all-upgrade-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/301682/article/trek-to-yomi-all-chapter-2-health-and-stamina-upgrades/"}
+      ]
+    },
+    {
+      "achievement": "ACH_FIND_ALL_LORE_COLLECTIBLES",
+      "missable": true,
+      "tip": {"fr": "Il y en a 60 et tu ne peux pas choisir un chapitre : fouille chaque embranchement avant d'avancer. Ce que tu as déjà trouvé reste compté dans une nouvelle partie.", "en": "There are 60 and no chapter select: check every fork before you move on. What you have already found still counts in a new game."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/301591/article/trek-to-yomi-all-artifacts-in-chapter-1-lore-collectibles-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/trek-to-yomi-all-artifact-locations-all-lore-collectible-locations"}
+      ]
+    },
+    {
+      "achievement": "ACH_COMPLETE_GAME_LOVE_PATH",
+      "tip": {"fr": "Ce choix ne se joue qu'une fois, vers la fin. Garde un point de sauvegarde juste avant pour ne pas refaire toute l'histoire.", "en": "This choice only comes up once, near the end. Keep a checkpoint just before it so you do not have to replay the whole story."},
+      "spoiler": {"fr": "À la fin du chapitre 6, choisis l'amour quand on te demande quelle voie suivre.", "en": "At the end of Chapter 6, choose love when asked which path to walk."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/301665/article/trek-to-yomi-how-to-get-all-4-endings-all-endings-explained/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/trek-to-yomi-select-path-endings/"}
+      ]
+    },
+    {
+      "achievement": "ACH_COMPLETE_GAME_FURY_PATH",
+      "tip": {"fr": "Ce choix ne se joue qu'une fois, vers la fin. Garde un point de sauvegarde juste avant pour ne pas refaire toute l'histoire.", "en": "This choice only comes up once, near the end. Keep a checkpoint just before it so you do not have to replay the whole story."},
+      "spoiler": {"fr": "À la fin du chapitre 6, refuse l'amour comme le devoir : c'est la troisième réponse.", "en": "At the end of Chapter 6, turn down both love and duty: it is the third answer."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/301665/article/trek-to-yomi-how-to-get-all-4-endings-all-endings-explained/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/trek-to-yomi-select-path-endings/"}
+      ]
+    },
+    {
+      "achievement": "ACH_COMPLETE_GAME_DUTY_PATH",
+      "tip": {"fr": "Ce choix ne se joue qu'une fois, vers la fin. Garde un point de sauvegarde juste avant pour ne pas refaire toute l'histoire.", "en": "This choice only comes up once, near the end. Keep a checkpoint just before it so you do not have to replay the whole story."},
+      "spoiler": {"fr": "À la fin du chapitre 6, choisis le devoir quand on te demande quelle voie suivre.", "en": "At the end of Chapter 6, choose duty when asked which path to walk."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/301665/article/trek-to-yomi-how-to-get-all-4-endings-all-endings-explained/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/trek-to-yomi-select-path-endings/"}
+      ]
+    },
+    {
+      "achievement": "ACH_BOSS_KILL_CHAPTER_THREE",
+      "tip": {"fr": "Un combat que l'histoire te fait perdre peut en fait être gagné. Sois patient : bloque les enchaînements et garde de l'endurance.", "en": "A fight the story wants you to lose can actually be won. Be patient: block the combos and save your stamina."},
+      "spoiler": {"fr": "C'est le duel contre Kagerou, à la fin du chapitre 3. La victoire termine la partie sur une fin à part, à mi-chemin du jeu.", "en": "It is the duel with Kagerou at the end of Chapter 3. Winning ends the game on a separate ending, halfway through."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/301665/article/trek-to-yomi-how-to-get-all-4-endings-all-endings-explained/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/trek-to-yomi-select-path-endings/"}
+      ]
+    }
+  ]
+}

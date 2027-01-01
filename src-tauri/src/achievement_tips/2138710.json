@@ -1,0 +1,85 @@
+{
+  "appid": 2138710,
+  "game": "Sifu",
+  "checked": "2027-01-01",
+  "hidden": {
+    "Prologue": {"fr": "Le vieux maître", "en": "The Old Grandmaster"},
+    "Vengeance_H1": {"fr": "L’assaut", "en": "The Assault"},
+    "Vengeance_H2": {"fr": "Le combat de la haine", "en": "The Hateful Pole Fighter"},
+    "Vengeance_H3": {"fr": "Du sang noble sur la neige", "en": "A Lady's Blood in the Snow"},
+    "Vengeance_H4": {"fr": "Dame Wing Chun", "en": "Lady Wing Chun"},
+    "Vengeance_H5": {"fr": "Poings furieux", "en": "Furious Fists"},
+    "Wude_H1": {"fr": "Maître du muk yan", "en": "Muk Yan Master"},
+    "Wude_H2": {"fr": "Tigre enflammé", "en": "Tiger on Fire"},
+    "Wude_H3": {"fr": "La source des poignards volants", "en": "Source of Flying Daggers"},
+    "Wude_H4": {"fr": "Argent en acier", "en": "Iron Money"},
+    "Wude_H5": {"fr": "Les talismans légendaires wuxings", "en": "Legendary Talismans of Wuxing"},
+    "Calbot_Trophy": {"fr": "La voie de la provoc", "en": "Path of the Prospect"},
+    "Arena_GoldManhunt": {"fr": "Venin mortel", "en": "Deadly Venom"},
+    "Arena_GoldCapture": {"fr": "Sha po lang", "en": "Secure, Protect, Leave"},
+    "Arena_GoldSurvival": {"fr": "Les meilleurs coups sont ceux qu'on évite", "en": "The best strikes are the ones we avoid"},
+    "Arena_GoldTimePerf": {"fr": "Un zeste de zénitude", "en": "A Touch of Acumen"},
+    "Arena_Car": {"fr": "Niveau Bonus", "en": "Bonus Stage"},
+    "Arena_Music": {"fr": "DJ Batteur", "en": "Beatmaker"}
+  },
+  "tips": [
+    {
+      "achievement": "Wude_H1",
+      "tip": {"fr": "Ce talisman demande de la retenue. Mise sur les parades et les blocages plutôt que sur les gros coups.", "en": "This talisman asks for restraint. Rely on parries and blocks rather than big hits."},
+      "spoiler": {"fr": "Dans la seconde phase du boss, brise sa garde une première fois sans le finir, laisse-le récupérer, puis brise-la encore : le choix de l'épargner apparaît.", "en": "In the boss's second phase, break their structure once without finishing them, let them recover, then break it again: the choice to spare them appears."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/287785/article/sifu-how-to-earn-secret-endings-by-sparing-bosses-mercy-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/sifu-how-to-spare-bosses/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/how-to-get-the-wood-talisman-sifu/"}
+      ]
+    },
+    {
+      "achievement": "Wude_H2",
+      "tip": {"fr": "Ce talisman demande de la retenue. Mise sur les parades et les blocages plutôt que sur les gros coups.", "en": "This talisman asks for restraint. Rely on parries and blocks rather than big hits."},
+      "spoiler": {"fr": "Dans la seconde phase du boss, brise sa garde une première fois sans le finir, laisse-le récupérer, puis brise-la encore : le choix de l'épargner apparaît.", "en": "In the boss's second phase, break their structure once without finishing them, let them recover, then break it again: the choice to spare them appears."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/287785/article/sifu-how-to-earn-secret-endings-by-sparing-bosses-mercy-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/sifu-how-to-spare-bosses/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/how-to-get-the-wood-talisman-sifu/"}
+      ]
+    },
+    {
+      "achievement": "Wude_H3",
+      "tip": {"fr": "Ce talisman demande de la retenue. Mise sur les parades et les blocages plutôt que sur les gros coups.", "en": "This talisman asks for restraint. Rely on parries and blocks rather than big hits."},
+      "spoiler": {"fr": "Dans la seconde phase du boss, brise sa garde une première fois sans le finir, laisse-le récupérer, puis brise-la encore : le choix de l'épargner apparaît.", "en": "In the boss's second phase, break their structure once without finishing them, let them recover, then break it again: the choice to spare them appears."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/287785/article/sifu-how-to-earn-secret-endings-by-sparing-bosses-mercy-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/sifu-how-to-spare-bosses/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/how-to-get-the-wood-talisman-sifu/"}
+      ]
+    },
+    {
+      "achievement": "Wude_H4",
+      "tip": {"fr": "Ce talisman demande de la retenue. Mise sur les parades et les blocages plutôt que sur les gros coups.", "en": "This talisman asks for restraint. Rely on parries and blocks rather than big hits."},
+      "spoiler": {"fr": "Dans la seconde phase du boss, brise sa garde une première fois sans le finir, laisse-le récupérer, puis brise-la encore : le choix de l'épargner apparaît.", "en": "In the boss's second phase, break their structure once without finishing them, let them recover, then break it again: the choice to spare them appears."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/287785/article/sifu-how-to-earn-secret-endings-by-sparing-bosses-mercy-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/sifu-how-to-spare-bosses/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/how-to-get-the-wood-talisman-sifu/"}
+      ]
+    },
+    {
+      "achievement": "Wude_H5",
+      "tip": {"fr": "Il faut d'abord les quatre autres talismans. Chacun reste acquis, même si tu recommences un niveau.", "en": "You need the four other talismans first. Each one stays yours, even if you replay a level."},
+      "spoiler": {"fr": "Au Sanctuaire, fais apparaître les quatre symboles sur les murs avant l'arène, puis épargne aussi Yang, comme les autres.", "en": "In the Sanctuary, make the four symbols appear on the walls before the arena, then spare Yang too, like the others."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/288565/article/sifu-how-to-unlock-the-true-ending-boss-fight-tips-tricks/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/sifu-earth-talisman-legendary-talisman-of-wuxing/"},
+        {"name": "VGKami", "url": "https://vgkami.com/sifu-how-to-spare-bosses/"}
+      ]
+    },
+    {
+      "achievement": "ReachMaxAge",
+      "tip": {"fr": "Ton compteur de morts s'ajoute à ton âge à chaque chute : enchaîne les morts sans chercher à le faire baisser. La dernière apparence est celle de tes 70 ans.", "en": "Your death counter is added to your age every time you fall: keep dying without trying to lower it. The last look is the one of your seventies."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/sifu-guide-how-to-beat-sifu-essential-tips-for-this-brutal-action-game"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/287357/article/sifu-10-tips-to-overcome-the-starting-levels-beginners-guide/"}
+      ]
+    }
+  ]
+}

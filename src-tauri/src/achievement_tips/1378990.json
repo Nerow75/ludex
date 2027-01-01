@@ -1,0 +1,95 @@
+{
+  "appid": 1378990,
+  "game": "Crash Bandicoot 4: It's About Time",
+  "checked": "2027-01-01",
+  "hidden": {
+    "trophy.bizarro_boss_first": {"fr": "Bats les de toutes les façons", "en": "Beat ‘Em Any Which Way"},
+    "trophy.bizarro_level_all": {"fr": "En arrière & en avant", "en": "Backwards & Forwards"},
+    "trophy.bizarro_level_first": {"fr": "Ça me rend vraiment dingo !", "en": "IT’S MESSING WITH MY HEAD, MAN!!!"},
+    "trophy.defeat_cortex_final": {"fr": "Ce qui a été, sera", "en": "What Has Been, Will Be Again"},
+    "trophy.defeat_cortex_first": {"fr": "La quatrième fois", "en": "The Fourth Time"},
+    "trophy.defeat_nbrio": {"fr": "Maître mixologue", "en": "Master Mixologist"},
+    "trophy.defeat_ngin": {"fr": "Battu avec ses propres percussions", "en": "Beaten With His Own Drum"},
+    "trophy.defeat_tropies": {"fr": "Folie jumelle", "en": "Twinsanity"},
+    "trophy.ending_100": {"fr": "Au bout du bout", "en": "Overachiever"},
+    "trophy.ending_200": {"fr": "Au bout du bout du bout", "en": "OVER-Overachiever"},
+    "trophy.gem_blue": {"fr": "Zéphyr saphir", "en": "Sapphire-er Acquirer"},
+    "trophy.gem_clear_all_bizarro": {"fr": "gnilb ud ioR", "en": "gnilB fo gniK"},
+    "trophy.gem_green": {"fr": "Gemmeraude émeraude", "en": "Emerald Gemerald"},
+    "trophy.gem_red": {"fr": "Rubis rougi", "en": "Ruby Red"},
+    "trophy.gem_yellow": {"fr": "Pizzazzz topaze", "en": "Topaz Pizazz"},
+    "trophy.high_jump": {"fr": "Mal d'altitude", "en": "Altitude Sickness"},
+    "trophy.mask_dark_matter": {"fr": "Protagoniste silencieux", "en": "Silent Protagonist"},
+    "trophy.mask_gravity": {"fr": "Hauts & bas", "en": "Ups & Downs"},
+    "trophy.mask_phase_shift": {"fr": "Proportions défiant la réalité", "en": "Reality-Shattering Proportions"},
+    "trophy.mask_time_slow": {"fr": "Je vois à travers le temps", "en": "I Can See Through Time"},
+    "trophy.quisine": {"fr": "Soudain mais inévitable", "en": "Sudden But Inevitable"},
+    "trophy.relic_n_sane_all": {"fr": "Perfectionniste", "en": "Perfectionist"},
+    "trophy.relic_n_sane_first": {"fr": "Soi-disant perfectionniste", "en": "So-Called Perfectionist"},
+    "trophy.triple_spin_first": {"fr": "Ouah !", "en": "Whoa!"},
+    "trophy.triple_spin_win": {"fr": "Frimeur", "en": "Showoff"}
+  },
+  "tips": [
+    {
+      "achievement": "trophy.gem_blue",
+      "tip": {"fr": "Pour une fois, ne casse rien.", "en": "For once, break nothing."},
+      "spoiler": {"fr": "Finis le niveau 4-2 (Draggin' On) sans briser une seule caisse, pas même un point de contrôle. Entre dans le bonus puis ressors : il sert de sauvegarde.", "en": "Finish level 4-2 (Draggin' On) without breaking a single crate, not even a checkpoint. Enter the bonus stage and leave it: it works as a checkpoint."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-all-hidden-and-colored-gems-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/210111/article/crash-bandicoot-4-how-to-get-all-4-colored-gems-blue-yellow-green-red-locations/"}
+      ]
+    },
+    {
+      "achievement": "trophy.gem_green",
+      "tip": {"fr": "Une poubelle bouge toute seule : elle cache quelque chose.", "en": "A trash can shakes by itself: it hides something."},
+      "spoiler": {"fr": "Niveau 2-3 (Hit the Road), à l'abri après la première poursuite. Frappe la poubelle de gauche, puis la télécommande, jusqu'à faire exploser la caisse Nitro.", "en": "Level 2-3 (Hit the Road), in the safe spot after the first chase. Hit the trash can on the left, then the remote control, until the Nitro crate explodes."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-all-hidden-and-colored-gems-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/210111/article/crash-bandicoot-4-how-to-get-all-4-colored-gems-blue-yellow-green-red-locations/"}
+      ]
+    },
+    {
+      "achievement": "trophy.gem_red",
+      "tip": {"fr": "Regarde bien les murs : un dessin te donne la marche à suivre.", "en": "Look at the walls: a drawing tells you what to do."},
+      "spoiler": {"fr": "Niveau 1-2 (N. Sanity Peak), avant la porte de la salle de Lani-Loli. Marche sur les neuf plateformes dans l'ordre des flèches du dessin.", "en": "Level 1-2 (N. Sanity Peak), before the door to Lani-Loli's room. Step on the nine platforms in the order of the arrows on the drawing."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-all-hidden-and-colored-gems-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/210111/article/crash-bandicoot-4-how-to-get-all-4-colored-gems-blue-yellow-green-red-locations/"}
+      ]
+    },
+    {
+      "achievement": "trophy.gem_yellow",
+      "tip": {"fr": "Ne pars pas tout de suite : elle est tout près du départ.", "en": "Do not leave right away: it is very close to the start."},
+      "spoiler": {"fr": "Niveau 5-3 (Run It Bayou), avant de monter sur l'engin. Glisse puis saute vers la droite, prends la plateforme mobile, et saute au-dessus des quatre caisses de gauche.", "en": "Level 5-3 (Run It Bayou), before you get on the ride. Slide jump to the right, take the moving platform, and jump above the four crates on the left."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-all-hidden-and-colored-gems-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/210111/article/crash-bandicoot-4-how-to-get-all-4-colored-gems-blue-yellow-green-red-locations/"}
+      ]
+    },
+    {
+      "achievement": "trophy.triple_spin_first",
+      "tip": {"fr": "Ce coup s'obtient en finissant l'histoire. N'appuie pas trop vite : relance le tourbillon quand le précédent se termine.", "en": "You get this move by finishing the story. Do not press too fast: start the next spin as the previous one ends."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/210112/article/crash-bandicoot-4-how-to-find-the-ridiculous-woah-meme-woah-yeah-easter-egg-guide/"}
+      ]
+    },
+    {
+      "achievement": "trophy.triple_spin_win",
+      "tip": {"fr": "Ce coup s'obtient en finissant l'histoire. N'appuie pas trop vite : relance le tourbillon quand le précédent se termine.", "en": "You get this move by finishing the story. Do not press too fast: start the next spin as the previous one ends."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/210112/article/crash-bandicoot-4-how-to-find-the-ridiculous-woah-meme-woah-yeah-easter-egg-guide/"}
+      ]
+    },
+    {
+      "achievement": "trophy.z_spin_lani_loli",
+      "tip": {"fr": "Ramasse tout ce qui se trouve le long du rail, sans en oublier un seul.", "en": "Collect everything along the rail, without missing a single one."},
+      "spoiler": {"fr": "C'est au début de A Hole in Space : 18 baies Bumpa. Change de dimension, saute et suspends-toi au rail pour toutes les avoir.", "en": "It is at the start of A Hole in Space: 18 bumpa berries. Swap dimensions, jump and hang from the rail to get them all."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/210112/article/crash-bandicoot-4-how-to-find-the-ridiculous-woah-meme-woah-yeah-easter-egg-guide/"}
+      ]
+    }
+  ]
+}
