@@ -77,6 +77,7 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 | `1547000.json` | Grand Theft Auto: San Andreas | © Rockstar Games | [Flentric/SA.MapCollectibles](https://github.com/Flentric/SA.MapCollectibles) | MIT, `Copyright (c) 2026 Flentric` |
 | `1546990.json` | Grand Theft Auto: Vice City | © Rockstar Games | [Kryen112/GTAVC_AP_Poptracker](https://github.com/Kryen112/GTAVC_AP_Poptracker) | MIT, `Copyright (c) 2026 Kryen (Kryen112)` |
 | `2661300.json` | Grounded 2 | © Microsoft, Obsidian Entertainment, Eidos-Montréal | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps) | GPL-3.0, HYPExMon5ter |
+| `1284210.json` | Guild Wars 2 | © ArenaNet, NCSOFT | [https://wiki.guildwars2.com/wiki/API:Main](https://wiki.guildwars2.com/wiki/API:Main) | données de l’API publique d’ArenaNet, sous ses conditions de contenu (pas de licence libre, usage non commercial) |
 | `1231880.json` | Haiku, the Robot | © Mister Morris Games | [wildryce/arcadia-interactive-map](https://github.com/wildryce/arcadia-interactive-map) | MIT, `Copyright (c) 2022 Bryce` |
 | `3286930.json` | Heretic | © Raven Software, id Software | [Forsaken-angel/heretic-ap-tracker](https://github.com/Forsaken-angel/heretic-ap-tracker) | MIT, `Copyright (c) 2023 Forsaken-angel` |
 | `367520.json` | Hollow Knight | © Team Cherry | [master-cheaf117/Hollow-Knight-Poptracker](https://github.com/master-cheaf117/Hollow-Knight-Poptracker) | GPL-3.0, master-cheaf117 (positions : Br00ge/HollowKnight-EmoTracker) |

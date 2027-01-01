@@ -382,6 +382,7 @@ const SAME: Record<string, string> = {
   dig: "buried",
   town: "building",
   waypoint: "travel",
+  mastery: "upgrade",
   whisper: "echo",
   ...Object.fromEntries(["lifmunk", "lamball", "pengullet", "munchill", "rooby", "herbil", "tanzee", "depresso", "cattiva", "lunaris", "relaxaurus", "yakumo"].map((k) => [k, "effigy"])),
 };

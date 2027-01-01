@@ -188,7 +188,7 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 ### Named Rules
 **La règle de la seule lumière.** Dans les thèmes essentiels, la couleur saturée vient des jaquettes et de l'accent, aucun autre aplat coloré. Un thème coloré teinte tout son fond d'une seule teinte, avec un seul accent : jamais une deuxième couleur de décor.
 
-**La règle de l'ambiance réservée.** `--lx-ambient` (couleur du jeu sélectionné) ne sert qu'au contour de sélection.
+**La règle de l'ambiance réservée.** `--lx-ambient` (couleur du jeu sélectionné) ne sert qu'au contour de sélection, montré seulement au clavier, à la manette ou pendant une recherche : à la souris, aucun jeu n'a l'air choisi tant qu'on ne le vise pas.
 
 ## Typography
 

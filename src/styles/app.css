@@ -811,7 +811,9 @@ kbd {
   transition: outline-color var(--lx-dur-2) var(--lx-ease);
 }
 .card:hover .cover { outline-color: var(--lx-border); }
-.card.is-sel .cover { outline-color: color-mix(in srgb, var(--lx-ambient), var(--lx-text) var(--lx-ambient-ink)); }
+/* Le jeu repéré ne se montre qu'au clavier, à la manette ou pendant une recherche (Entrée le lance) :
+   à la souris, un contour sur un jeu que personne n'a choisi n'a pas de sens. */
+:where([data-input="keys"], .is-seeking) .card.is-sel .cover { outline-color: color-mix(in srgb, var(--lx-ambient), var(--lx-text) var(--lx-ambient-ink)); }
 .card.is-sel .card__hit:focus-visible .cover { outline-color: var(--lx-focus); }
 /* Launcher : petit logo en haut à droite. Favori : étoile en haut à gauche, toujours là sur un favori,
    au survol (ou jaquette choisie) sinon ; un clic l'ajoute ou la retire (Annuler dans le toast). */
@@ -824,7 +826,7 @@ kbd {
   display: grid; place-items: center; background: var(--lx-art-badge); color: var(--lx-on-art);
   opacity: 0; visibility: hidden; transition: opacity var(--lx-dur-2) var(--lx-ease), visibility var(--lx-dur-2), background-color var(--lx-dur-2) var(--lx-ease);
 }
-.card:hover .card__star, .card.is-sel .card__star, .card__star.is-on { opacity: 1; visibility: visible; }
+.card:hover .card__star, :where([data-input="keys"], .is-seeking) .card.is-sel .card__star, .card__star.is-on { opacity: 1; visibility: visible; }
 .card__star:hover { background: color-mix(in srgb, var(--lx-art-badge) 70%, var(--lx-on-art)); }
 .card__star:active { transform: scale(.94); }
 /* Logo de launcher à côté d'un texte (filtres, fiche, liste, réglages). */
@@ -910,7 +912,7 @@ kbd {
 }
 .lrow__hit:hover { background: var(--lx-surface); }
 .lrow__hit:focus-visible { outline-color: var(--lx-focus); }
-.lrow.is-sel .lrow__hit { background: var(--lx-surface); outline-color: color-mix(in srgb, var(--lx-ambient), var(--lx-text) var(--lx-ambient-ink)); }
+:where([data-input="keys"], .is-seeking) .lrow.is-sel .lrow__hit { background: var(--lx-surface); outline-color: color-mix(in srgb, var(--lx-ambient), var(--lx-text) var(--lx-ambient-ink)); }
 .lrow.is-sel .lrow__hit:focus-visible { outline-color: var(--lx-focus); }
 .lrow__hit > span { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .lrow__cover { width: 32px; border-radius: var(--lx-radius-xs); font-size: var(--lx-fs-cover); }
@@ -928,7 +930,7 @@ kbd {
 .lrow .card__play { right: var(--lx-space-2); top: 50%; bottom: auto; width: var(--lx-control-m); height: var(--lx-control-m); margin-top: calc(var(--lx-control-m) / -2); box-shadow: none; }
 .lrow .card__menu { right: calc(var(--lx-space-2) + var(--lx-control-m)); top: 50%; margin-top: calc(var(--lx-control-m) / -2); }
 .lrow :is(.card__play, .card__menu) { visibility: hidden; }
-.lrow:is(:hover, .is-sel) :is(.card__play, .card__menu) { opacity: 1; visibility: visible; transform: none; }
+.lrow:hover :is(.card__play, .card__menu), :where([data-input="keys"], .is-seeking) .lrow.is-sel :is(.card__play, .card__menu) { opacity: 1; visibility: visible; transform: none; }
 /* Une requête @container vise les descendants du conteneur : le gabarit réduit va donc sur l'en-tête et les lignes. */
 @container (max-width: 1240px) {
   .lib-list :is(.lhead, .lrow__hit) { --lcols: 32px minmax(200px, 1fr) 112px 72px 96px 136px 88px 80px 80px; }
@@ -3477,7 +3479,7 @@ button.preview__game:hover { text-decoration: underline; }
     outline: 2px solid Highlight; outline-offset: -2px;
   }
   :is(.chip[aria-pressed="true"], .chip.is-kept, .chip.is-excluded) { border-color: Highlight; border-width: 2px; }
-  .card.is-sel .cover, .couch__card.is-focus, .couch__key.is-focus { outline-color: Highlight; }
+  :where([data-input="keys"], .is-seeking) .card.is-sel .cover, .couch__card.is-focus, .couch__key.is-focus { outline-color: Highlight; }
   .launch__line::after { background: Highlight; }
   .switch { border-color: CanvasText; }
   .switch span { background: CanvasText; }
@@ -3534,6 +3536,7 @@ button.preview__game:hover { text-decoration: underline; }
 }
 @media (forced-colors: active) {
   .card:not(.is-sel) .card__hit:not(:focus-visible) .cover, .lrow:not(.is-sel) .lrow__hit:not(:focus-visible), .shelf__hit:not(:focus-visible) .cover { outline-style: none; }
-  .card.is-sel .cover, .lrow.is-sel .lrow__hit { outline-color: Highlight; }
+  :where(:root:not([data-input="keys"]) .app:not(.is-seeking)) :is(.card.is-sel .card__hit:not(:focus-visible) .cover, .lrow.is-sel .lrow__hit:not(:focus-visible)) { outline-style: none; }
+  :where([data-input="keys"], .is-seeking) :is(.card.is-sel .cover, .lrow.is-sel .lrow__hit) { outline-color: Highlight; }
   .slider::-webkit-slider-runnable-track { border: 1px solid CanvasText; }
 }

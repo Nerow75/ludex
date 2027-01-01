@@ -2510,7 +2510,7 @@ export default function App() {
 
   return (
     <div
-      className={`app ${collapsed ? "is-side-collapsed" : ""} ${showCouch ? "is-couch" : ""} ${ficheGame ? "has-fiche" : ""} ${picked.length ? "has-picks" : ""}`}
+      className={`app ${collapsed ? "is-side-collapsed" : ""} ${showCouch ? "is-couch" : ""} ${ficheGame ? "has-fiche" : ""} ${picked.length ? "has-picks" : ""} ${query.trim() ? "is-seeking" : ""}`}
     >
       <Sidebar
         sections={sections}
