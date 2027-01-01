@@ -1,0 +1,48 @@
+{
+  "appid": 1238000,
+  "game": "Mass Effect: Andromeda",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "Achievement_GOSCC_17",
+      "tip": {"fr": "Choisis la réplique marquée d'un cœur à chaque discussion, et fais la mission de loyauté du personnage. Les romances possibles dépendent du genre de ton Ryder.", "en": "Pick the line marked with a heart in every conversation, and do the character's loyalty mission. Which romances are open depends on your Ryder's gender."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/99701/article/mass-effect-andromeda-how-to-sleep-with-everyone-romance-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5415-mass-effect-andromeda-guide-romances-romanceable-characters-and-love-subplots"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_45",
+      "tip": {"fr": "Pas besoin d'une nouvelle partie : à l'infirmerie du Tempest, tu peux reprendre tous tes points de compétence et les répartir autrement.", "en": "No need for a new game: in the Tempest's med bay, you can take back all your skill points and spend them another way."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/99187/article/mass-effect-andromeda-how-to-reset-ryders-skill-points-respec-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5430-mass-effect-andromeda-guide-how-to-respec-your-character-to-reset-skills"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_46",
+      "tip": {"fr": "Pas besoin d'une nouvelle partie : à l'infirmerie du Tempest, tu peux reprendre tous tes points de compétence et les répartir autrement.", "en": "No need for a new game: in the Tempest's med bay, you can take back all your skill points and spend them another way."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/99187/article/mass-effect-andromeda-how-to-reset-ryders-skill-points-respec-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5430-mass-effect-andromeda-guide-how-to-respec-your-character-to-reset-skills"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_51",
+      "tip": {"fr": "Établis les avant-postes et remets en marche les sites reliquats de la planète : c'est ce qui la rend habitable. Si une zone est trop dangereuse, avance dans l'histoire et reviens.", "en": "Set up the outposts and restart the planet's Remnant sites: that is what makes it livable. If an area is too dangerous, move on with the story and come back."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/99320/article/mass-effect-andromeda-beginners-walkthrough-10-starter-tips/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/mass-effect-andromeda-guide-upgrading-nexus-earning-avp-and-unlocking-cryo-pods"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_52",
+      "tip": {"fr": "Établis les avant-postes et remets en marche les sites reliquats de la planète : c'est ce qui la rend habitable. Si une zone est trop dangereuse, avance dans l'histoire et reviens.", "en": "Set up the outposts and restart the planet's Remnant sites: that is what makes it livable. If an area is too dangerous, move on with the story and come back."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/99320/article/mass-effect-andromeda-beginners-walkthrough-10-starter-tips/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/mass-effect-andromeda-guide-upgrading-nexus-earning-avp-and-unlocking-cryo-pods"}
+      ]
+    }
+  ]
+}

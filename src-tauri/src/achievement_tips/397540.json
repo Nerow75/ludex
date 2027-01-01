@@ -1,0 +1,73 @@
+{
+  "appid": 397540,
+  "game": "Borderlands 3",
+  "checked": "2027-01-01",
+  "hidden": {
+    "Achievement_19": {"fr": "Nekro-archéologue", "en": "Exoarchaeolo—You Get The Gist"},
+    "Achievement_31": {"fr": "Bienvenue chez les Pillards écarlates", "en": "Welcome To The Crimson Raiders"},
+    "Achievement_32": {"fr": "Adieu, Pandore !", "en": "So Long, Pandora!"},
+    "Achievement_33": {"fr": "Les affaires sont les affaires", "en": "NOG It Off"},
+    "Achievement_34": {"fr": "Une question de moustache", "en": "I Mustache You A Question"},
+    "Achievement_35": {"fr": "Loin des yeux", "en": "Gone From My Sight"},
+    "Achievement_36": {"fr": "Vague de froid", "en": "That Was Cold"},
+    "Achievement_37": {"fr": "Héritier d'un château vide", "en": "Heir To An Empty Castle"},
+    "Achievement_38": {"fr": "Aux chiottes, les streameurs", "en": "Cross The Streamers"},
+    "Achievement_39": {"fr": "Apocalypso !", "en": "Apocalypso!"},
+    "Achievement_40": {"fr": "Déesse du combat", "en": "I Am A Goddess, A Glorious Female Warrior"},
+    "Achievement_41": {"fr": "À jamais !", "en": "Bye, Felicia!"},
+    "Achievement_42": {"fr": "Darwin Award", "en": "Florida Man"},
+    "Achievement_43": {"fr": "L'or sinon rien", "en": "Stay Golden"},
+    "Achievement_44": {"fr": "Chapeau, l'artiste", "en": "Damn, Gina"},
+    "Achievement_56": {"fr": "Joli coup, mon gros", "en": "Good One, Babe"},
+    "Achievement_61": {"fr": "Construction de l'ouest", "en": "How The West Was Done"},
+    "Achievement_62": {"fr": "Sacré défi", "en": "That's Quite Challenging"},
+    "Achievement_63": {"fr": "Chasseur serviable", "en": "Helpful Hunter"},
+    "Achievement_64": {"fr": "Tueur de sang-froid", "en": "Stone Cold Killer"},
+    "Achievement_65": {"fr": "Lavage intégral", "en": "It's A Wash"},
+    "Achievement_66": {"fr": "Sortie de piste", "en": "Getting Off Track"},
+    "Achievement_67": {"fr": "Ravage à l'horizon", "en": "Ruin On The Horizon"},
+    "Achievement_68": {"fr": "Prime : obtenue", "en": "Bounty: Hunted"},
+    "Achievement_69": {"fr": "Rencontre violente", "en": "Meat and Greet"},
+    "Achievement_70": {"fr": "Explosif & Furieux", "en": "The Blast and the Furious"},
+    "Achievement_71": {"fr": "Cerveau, douleur, entraînement, massacre", "en": "Brain Pain Train Slain"},
+    "Achievement_72": {"fr": "Centre traumatique", "en": "Trauma Center"},
+    "Achievement_73": {"fr": "Courroux rouge et plus encore", "en": "Red Wrath and Beyond"},
+    "Achievement_74": {"fr": "Toi qui entres ici", "en": "Ye Who Enter"},
+    "Achievement_75": {"fr": "Konflit du Kapharnaüm", "en": "Fustercluck Off"}
+  },
+  "tips": [
+    {
+      "achievement": "Achievement_4",
+      "tip": {"fr": "Finis d'abord l'histoire principale, puis bats en boucle les boss qui donnent le plus d'expérience. Un artefact avec un bonus d'expérience aide aussi.", "en": "Finish the main story first, then fight the bosses that give the most experience over and over. An artifact with an experience bonus also helps."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/borderlands-3-guide-how-to-level-up-fast-and-gain-xp-quickly"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/203130/article/borderlands-3-the-fastest-way-to-get-to-lvl-60-max-level-cap-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_7",
+      "tip": {"fr": "Dépose de l'argent dans le bocal à pourboires de son bar, sur le vaisseau. Si tu donnes beaucoup, tu reçois aussi des armes.", "en": "Put money in the tip jar at Moxxi's bar, on the ship. If you give a lot, you also get guns."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/180939/article/borderlands-3-get-secret-guns-from-moxxis-tip-jar-tips-appreciated-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/borderlands-3-tip-moxxi/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_13",
+      "tip": {"fr": "Sa boutique se paie en éridium. L'histoire te donne un outil pour briser les cristaux violets : reviens ensuite les casser dans les zones déjà visitées.", "en": "Earl's shop takes Eridium. The story gives you a tool that breaks the purple crystals: then go back and smash them in areas you have already visited."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/borderlands-3-eridium-farmen/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/181016/article/borderlands-3-how-to-open-eridium-chests-smash-eridium-chunks/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_74",
+      "tip": {"fr": "Il faut l'extension Psycho Krieg. Observe bien les murs des dernières salles : des boutons y sont cachés, et il faut tirer dessus.", "en": "You need the Psycho Krieg DLC. Look closely at the walls in its last rooms: buttons are hidden there, and you have to shoot them."},
+      "spoiler": {"fr": "Tire sur les boutons jaunes cachés dans les salles avant le boss, puis dans son arène après l'avoir battu. Une fois dans la salle au trésor, d'autres boutons ouvrent une seconde pièce secrète.", "en": "Shoot the yellow buttons hidden in the rooms before the boss, then in the boss arena after the fight. Once in the treasure room, more buttons open a second secret room."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/208951/article/borderlands-3-how-to-unlock-the-secret-vaulthalla-treasure-room-ye-who-enter-achievement-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/vaulthalla-secret-room-borderlands-3/"}
+      ]
+    }
+  ]
+}

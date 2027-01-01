@@ -1,0 +1,63 @@
+{
+  "appid": 881020,
+  "game": "Granblue Fantasy: Relink",
+  "checked": "2027-01-01",
+  "hidden": {
+    "0001": {"fr": "Les ailes de la destruction", "en": "Wings of Destruction"},
+    "0002": {"fr": "Ultime de chez ultime", "en": "The Ultimate"},
+    "0003": {"fr": "Id", "en": "Id"},
+    "0004": {"fr": "Cœur céleste", "en": "Skybound Heart"},
+    "0010": {"fr": "Le ciel oublié", "en": "The Forgotten Sky"},
+    "0011": {"fr": "La frontière occidentale", "en": "The Western Frontier"},
+    "0012": {"fr": "Tempête à l'horizon", "en": "Tempest on the Horizon"},
+    "0013": {"fr": "Créations des étoiles", "en": "Creation of the Stars"},
+    "0014": {"fr": "L'azur éternel", "en": "Skies Forever Blue"},
+    "0015": {"fr": "Des ombres dans la neige", "en": "Shadows in the Snowscape"},
+    "0016": {"fr": "En quête d'espoir", "en": "In Search of Hope"},
+    "0017": {"fr": "Signes précurseurs", "en": "Warning Signs"},
+    "0018": {"fr": "Lien renouvelé", "en": "Relink"},
+    "0019": {"fr": "Volontés contraires", "en": "Opposing Wills"},
+    "0024": {"fr": "Haute précision", "en": "Sharpshooter"},
+    "0025": {"fr": "Concassage de canons", "en": "Cannon Crusher"},
+    "0026": {"fr": "Enfant des flammes et des ténèbres", "en": "Child of Darkness and Flames"},
+    "0027": {"fr": "Dragon originel", "en": "Primeval Dragon"},
+    "0054": {"fr": "Endless Ragnarok", "en": "Endless Ragnarok"},
+    "0055": {"fr": "Ailes conquérantes du chaos", "en": "Wings that Subjugated Chaos"},
+    "0056": {"fr": "Aux confins de l’Ultime Vérité", "en": "Broke the Laws of Nature"},
+    "0057": {"fr": "Ailes surpassant l'apocalypse", "en": "Wings Beyond the Grand Finale"},
+    "0058": {"fr": "Anéantisseur de l’immortalité", "en": "Destroyer of the Immortal"},
+    "0059": {"fr": "Libérateur de l'horizon", "en": "Above and Beyond"},
+    "0060": {"fr": "Monde idéal et parfait", "en": "A Perfect World Realized"},
+    "0061": {"fr": "Purgateur des Éternels", "en": "The Eternals Got Nothing On Me"},
+    "0062": {"fr": "Ultime, extrême, absolu", "en": "Extremely Excellent Execution"},
+    "0067": {"fr": "Oooh !!!", "en": "Whoa-Whoa Yeaaah!"},
+    "0072": {"fr": "La vie est un combat de survie", "en": "Life Is Shell"},
+    "0084": {"fr": "La destinée n'attend pas", "en": "Wings of Fate"},
+    "0085": {"fr": "Commencement de la mission", "en": "Mission Is a Go"},
+    "0086": {"fr": "Ennemis d'hier, amis d'aujourd'hui", "en": "Enemies Yesterday, Friends Today"},
+    "0087": {"fr": "Force dévastatrice", "en": "Strong and Beautiful"},
+    "0088": {"fr": "Le « Noir », des Six dragons", "en": "The Black of the Six Dragons"},
+    "0091": {"fr": "Des yeux brillants !", "en": "My Evil Eye Approves!"},
+    "0092": {"fr": "Nouvelles ailes du vent", "en": "Get On My Level, Newcomers"},
+    "0093": {"fr": "Au-delà du crabe", "en": "Where the Wee Pincers Are"},
+    "0094": {"fr": "Quoi ! Un crabe de jais ?", "en": "The Crabs in Black Do Exist!"}
+  },
+  "tips": [
+    {
+      "achievement": "0006",
+      "tip": {"fr": "L'histoire ne donne qu'une partie des cartes de recrutement. Les autres sont des récompenses de quêtes du comptoir : regarde les récompenses de première réussite. La dernière s'échange contre des médailles d'or au Bazar.", "en": "The story only gives some of the recruitment cards. The others are rewards from counter quests: check the first-clear rewards. The last one is traded for gold badges at the Knickknack Shack."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15437-granblue-fantasy-relink-crewmate-card-how-to-recruit-new-characters-to-your-crew"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-granblue-fantasy-relink-crewmate-cards/"}
+      ]
+    },
+    {
+      "achievement": "0069",
+      "tip": {"fr": "L'amélioration suprême compte sept niveaux, et chacun demande des matériaux des quêtes les plus dures. Concentre-toi sur une seule arme, celle du personnage que tu joues le plus.", "en": "Transcendence has seven levels, and each one asks for materials from the hardest quests. Focus on a single weapon, that of the character you play most."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20850-granblue-fantasy-relink-endless-ragnarok-how-does-weapon-transcendence-work-and-all-swappable-traits"},
+        {"name": "AllThings.How", "url": "https://allthings.how/granblue-fantasy-relink-how-to-unlock-and-use-weapon-transcendence-endless-ragnarok/"}
+      ]
+    }
+  ]
+}
