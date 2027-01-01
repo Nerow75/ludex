@@ -15,9 +15,11 @@ const FILES: &[(u32, &str)] = &[
     (234_900, include_str!("game_maps/234900.json")),
     (253_230, include_str!("game_maps/253230.json")),
     (271_590, include_str!("game_maps/271590.json")),
+    (304_240, include_str!("game_maps/304240.json")),
     (305_620, include_str!("game_maps/305620.json")),
     (312_520, include_str!("game_maps/312520.json")),
     (334_940, include_str!("game_maps/334940.json")),
+    (339_340, include_str!("game_maps/339340.json")),
     (367_520, include_str!("game_maps/367520.json")),
     (368_340, include_str!("game_maps/368340.json")),
     (377_160, include_str!("game_maps/377160.json")),
@@ -58,6 +60,9 @@ const FILES: &[(u32, &str)] = &[
     (2_661_300, include_str!("game_maps/2661300.json")),
     (2_763_670, include_str!("game_maps/2763670.json")),
     (3_599_690, include_str!("game_maps/3599690.json")),
+    (4_249_100, include_str!("game_maps/4249100.json")),
+    (4_249_110, include_str!("game_maps/4249110.json")),
+    (4_249_120, include_str!("game_maps/4249120.json")),
 ];
 
 /// Le même jeu vendu sous un autre appid : sa carte est celle du second.

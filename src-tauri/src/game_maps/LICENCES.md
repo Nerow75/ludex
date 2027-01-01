@@ -79,6 +79,11 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 | `400910.json` | Rabi-Ribi | © CreSpirit, GemaYue, Sekai Project | [lurch9229/rabi-ribi-tracker](https://github.com/lurch9229/rabi-ribi-tracker) | MIT, `Copyright (c) 2024 lurch9229` |
 | `312520.json` | Rain World | © Videocult | [antonenkoo/rain-world-map](https://github.com/antonenkoo/rain-world-map) | domaine public (CC0-1.0) |
 | `1174180.json` | Red Dead Redemption 2 | © Rockstar Games | [jeanropke/RDOMap](https://github.com/jeanropke/RDOMap) | domaine public (Unlicense) |
+| `4249100.json` | Resident Evil (1996) | © Capcom | [eggu/resident-evil-annotated-map](https://github.com/eggu/resident-evil-annotated-map) | MIT, `Copyright (c) 2026 Kurt Seong` |
+| `304240.json` | Resident Evil (HD Remaster) | © Capcom | [eggu/resident-evil-hd-annotated-map](https://github.com/eggu/resident-evil-hd-annotated-map) | MIT, `Copyright (c) 2026 Kurt Seong` |
+| `339340.json` | Resident Evil 0 | © Capcom | [eggu/resident-evil-0-annotated-map](https://github.com/eggu/resident-evil-0-annotated-map) | MIT, `Copyright (c) 2026 Kurt Seong` |
+| `4249110.json` | Resident Evil 2 (1998) | © Capcom | [eggu/resident-evil-2-annotated-map](https://github.com/eggu/resident-evil-2-annotated-map) | MIT, `Copyright (c) 2026 Kurt Seong` |
+| `4249120.json` | Resident Evil 3: Nemesis (1999) | © Capcom | [eggu/resident-evil-3-annotated-map](https://github.com/eggu/resident-evil-3-annotated-map) | MIT, `Copyright (c) 2026 Kurt Seong` |
 | `1643320.json` | S.T.A.L.K.E.R. 2: Heart of Chornobyl | © GSC Game World | [joric/stalker](https://github.com/joric/stalker) | domaine public (Unlicense) |
 | `757310.json` | Sable | © Shedworks, Raw Fury | [Thegamefire/SablePoptracker](https://github.com/Thegamefire/SablePoptracker) | MIT, `Copyright (c) 2025 Stripes007` |
 | `526870.json` | Satisfactory | © Coffee Stain Studios | [Albis0/ficsit_planner](https://github.com/Albis0/ficsit_planner) | GPL-3.0, Albis0 |

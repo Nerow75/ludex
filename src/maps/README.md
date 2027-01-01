@@ -38,6 +38,11 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `400910/` | Rabi-Ribi | © CreSpirit, GemaYue, Sekai Project | [lurch9229/rabi-ribi-tracker](https://github.com/lurch9229/rabi-ribi-tracker), image réduite |
 | `312520/` | Rain World | © Videocult | [antonenkoo/rain-world-map](https://github.com/antonenkoo/rain-world-map), image réduite |
 | `1174180.webp` | Red Dead Redemption 2 | © Rockstar Games | [jeanropke/RDOMap](https://github.com/jeanropke/RDOMap), image réduite |
+| `4249100/` | Resident Evil (1996) | © Capcom | [eggu/resident-evil-annotated-map](https://github.com/eggu/resident-evil-annotated-map), plan dessiné par Ludex d'après la disposition des salles |
+| `304240/` | Resident Evil (HD Remaster) | © Capcom | [eggu/resident-evil-hd-annotated-map](https://github.com/eggu/resident-evil-hd-annotated-map), plan dessiné par Ludex d'après la disposition des salles |
+| `339340/` | Resident Evil 0 | © Capcom | [eggu/resident-evil-0-annotated-map](https://github.com/eggu/resident-evil-0-annotated-map), plan dessiné par Ludex d'après la disposition des salles |
+| `4249110/` | Resident Evil 2 (1998) | © Capcom | [eggu/resident-evil-2-annotated-map](https://github.com/eggu/resident-evil-2-annotated-map), plan dessiné par Ludex d'après la disposition des salles |
+| `4249120/` | Resident Evil 3: Nemesis (1999) | © Capcom | [eggu/resident-evil-3-annotated-map](https://github.com/eggu/resident-evil-3-annotated-map), plan dessiné par Ludex d'après la disposition des salles |
 | `1643320.webp` | S.T.A.L.K.E.R. 2: Heart of Chornobyl | © GSC Game World | [joric/stalker](https://github.com/joric/stalker), image réduite |
 | `757310.webp` | Sable | © Shedworks, Raw Fury | [Thegamefire/SablePoptracker](https://github.com/Thegamefire/SablePoptracker), image réduite |
 | `526870.webp` | Satisfactory | © Coffee Stain Studios | [Albis0/ficsit_planner](https://github.com/Albis0/ficsit_planner), image réduite |
