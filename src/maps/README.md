@@ -9,6 +9,7 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `813630.webp` | Supraland | © Supra Games | Tuiles `tiles/sl/base` de [joric/supraland](https://github.com/joric/supraland), assemblées, bords vides coupés |
 | `253230/` | A Hat in Time | © Gears for Breakfast | [Mysteryem/HatInTimeRando-Poptracker](https://github.com/Mysteryem/HatInTimeRando-Poptracker), image réduite |
 | `234900/` | Anodyne | © Analgesic Productions | [palex00/anodyne-ap-tracker](https://github.com/palex00/anodyne-ap-tracker), image réduite |
+| `500810.webp` | Arcanum: Of Steamworks and Magick Obscura | © Troika Games, Activision | [ChristopheMaestro/ArcanumMapExplorer](https://github.com/ChristopheMaestro/ArcanumMapExplorer), image réduite |
 | `2763670/` | Arctic Eggs | © The Water Museum, CRITICAL REFLEX | [Rikiki87/ArcticEggs_Poptracker](https://github.com/Rikiki87/ArcticEggs_Poptracker), image réduite |
 | `1046400.webp` | Astalon: Tears of the Earth | © LABS Works, DANGEN Entertainment | [Ouro-dev/astalon-poptracker](https://github.com/Ouro-dev/astalon-poptracker), image réduite |
 | `1086940/` | Baldur's Gate 3 | © Larian Studios, Wizards of the Coast | [jeditobe1/bg3-ap-tracker](https://github.com/jeditobe1/bg3-ap-tracker), image réduite |
@@ -17,6 +18,7 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `2904040.webp` | Cheap Car Repair | © Little Dog Games, Simplicity Games, PlayWay | [joric/fuszerka](https://github.com/joric/fuszerka), image réduite |
 | `368340/` | CrossCode | © Radical Fish Games, Deck13 | [lurch9229/CrossCode-Poptracker-AP](https://github.com/lurch9229/CrossCode-Poptracker-AP), image réduite |
 | `1342490/` | DAEMON X MACHINA: TITANIC SCION | © Marvelous Inc. | [ryoma-yama/daemonxmachina-titanicscion-interactive-map](https://github.com/ryoma-yama/daemonxmachina-titanicscion-interactive-map), image réduite |
+| `2344520.webp` | Diablo IV | © Blizzard Entertainment | [spyrotsk/diablo4.th.gl](https://github.com/spyrotsk/diablo4.th.gl), image réduite |
 | `2280/` | DOOM + DOOM II | © id Software, Bethesda Softworks | [Ozone31/doom-ap-tracker](https://github.com/Ozone31/doom-ap-tracker), image réduite |
 | `1562430/` | DREDGE | © Black Salt Games, Team17 | [Fedjoyd/DREDGE-pack-poptracker](https://github.com/Fedjoyd/DREDGE-pack-poptracker), image réduite |
 | `1172710.webp` | Dune: Awakening | © Funcom, Legendary | [AdrianDittmann/dune-awakening-map](https://github.com/AdrianDittmann/dune-awakening-map), image réduite |
@@ -47,6 +49,7 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `1798010/` | Mega Man Battle Network 3 (Legacy Collection) | © Capcom | [MisterIbis/MMBN3_AP_Tracker](https://github.com/MisterIbis/MMBN3_AP_Tracker), image réduite |
 | `1798020/` | Mega Man Battle Network 6 (Legacy Collection 2) | © Capcom | [ikolipse/mmbn6-poptracker](https://github.com/ikolipse/mmbn6-poptracker), image réduite |
 | `743890/` | Mega Man X4 (Legacy Collection) | © Capcom | [l337f00l/mega-man-x4-ap-poptracker](https://github.com/l337f00l/mega-man-x4-ap-poptracker), image réduite |
+| `1371980.webp` | No Rest for the Wicked | © Moon Studios | [seroperson/nrftw-interactive-map](https://github.com/seroperson/nrftw-interactive-map), image réduite |
 | `881100.webp` | Noita | © Nolla Games | [acidflow-noita/noitamap](https://github.com/acidflow-noita/noitamap), image réduite |
 | `15710/` | Oddworld: Abe’s Exoddus | © Oddworld Inhabitants | [RetroAtlas/OddworldMap](https://github.com/RetroAtlas/OddworldMap), image réduite |
 | `15700/` | Oddworld: Abe’s Oddysee | © Oddworld Inhabitants | [RetroAtlas/OddworldMap](https://github.com/RetroAtlas/OddworldMap), image réduite |

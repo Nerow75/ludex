@@ -377,6 +377,12 @@ const SAME: Record<string, string> = {
   keyitem: "key",
   tractor: "bike",
   waste: "barrel",
+  cellar: "cave",
+  chestbig: "vault",
+  dig: "buried",
+  town: "building",
+  waypoint: "travel",
+  whisper: "echo",
   ...Object.fromEntries(["lifmunk", "lamball", "pengullet", "munchill", "rooby", "herbil", "tanzee", "depresso", "cattiva", "lunaris", "relaxaurus", "yakumo"].map((k) => [k, "effigy"])),
 };
 
