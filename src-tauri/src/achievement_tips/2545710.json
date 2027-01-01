@@ -20,6 +20,14 @@
   },
   "tips": [
     {
+      "achievement": "ACH_01",
+      "tip": {"fr": "L'objectif COMBO est un objectif pro. Repère la ligne de lettres dans le bon sens, puis refais-la en partant du dernier O, toujours dans un seul combo.", "en": "The COMBO goal is a pro goal. Learn the line of letters the normal way, then do it again starting from the last O, still in a single combo."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/tony-hawks-pro-skater-3-plus-4-airport-walkthrough-goals-stat-points-cash-iron-galaxy-logos-hidden-decks-panda-plushies"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-pro-goals-guide-for-every-level-tony-hawks-pro-skater-3-4/"}
+      ]
+    },
+    {
       "achievement": "ACH_04",
       "tip": {"fr": "Finis d'abord tous les objectifs normaux, dans tous les parks des deux jeux.", "en": "First finish every regular goal, in every park of both games."},
       "sources": [
@@ -33,6 +41,22 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/tony-hawks-pro-skater-3-plus-4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-pro-goals-guide-for-every-level-tony-hawks-pro-skater-3-4/"}
+      ]
+    },
+    {
+      "achievement": "ACH_07",
+      "tip": {"fr": "À Alcatraz, un petit train de touristes roule juste devant le départ. Accroche-toi à l'arrière et corrige l'équilibre par petites touches : il roule assez longtemps.", "en": "In Alcatraz, a small tourist cart drives right in front of the start. Grab the back of it and correct your balance with small touches: it drives long enough."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-pro-goals-guide-for-alcatraz-tony-hawks-pro-skater-34/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/tony-hawks-pro-skater-3-plus-4-alcatraz-walkthrough-goals-stat-points-cash-iron-galaxy-logos-hidden-decks-panda-plushies"}
+      ]
+    },
+    {
+      "achievement": "ACH_12",
+      "tip": {"fr": "Il faut énormément de hauteur : monte la stat Air au maximum et lance-toi depuis une grande rampe. Un autre skateur peut aussi s'équiper de ce trick.", "en": "You need a huge amount of height: max out the Air stat and launch from a big ramp. Another skater can also equip this trick."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/best-stats-to-level-first-in-tony-hawks-pro-skater-34/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/tony-hawks-pro-skater-3-plus-4-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
       ]
     },
     {

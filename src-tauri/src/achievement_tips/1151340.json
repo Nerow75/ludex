@@ -5,6 +5,47 @@
   "hidden": {},
   "tips": [
     {
+      "achievement": "ACHIEVEMENT_26",
+      "tip": {"fr": "Les magazines n'ont pas d'emplacement garanti. Fais le tour des lieux où ils peuvent apparaître, puis change de serveur et recommence le même trajet.", "en": "Magazines have no guaranteed spot. Go around the places where they can appear, then change servers and run the same route again."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/165579/article/fallout-76-how-to-dupe-loot-earn-schwag-easily-un-dilute-aid-items-cheat-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/fallout-76-guide-all-magazines-nuka-cola-quantum-and-keys-locations"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_27",
+      "tip": {"fr": "Pour lancer toi-même une bombe, réunis les morceaux d'un code sur les officiers calcinés et goules, puis entre dans un silo. Le code ne vaut que pour la semaine : ne traîne pas.", "en": "To launch a nuke yourself, gather the pieces of a code from Scorched and feral ghoul officers, then get into a silo. The code only lasts the week: don't wait."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/fallout-76-nuke-codes/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/fallout-76-guide-how-to-launch-a-nuke-and-purify-water"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/165511/article/fallout-76-how-to-launch-nukes-nuclear-silo-launch-codes-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_31",
+      "tip": {"fr": "Démonte toutes les armes que tu ramasses : c'est ainsi que tu apprends à fabriquer leurs modifications. Pose ensuite des modifications bon marché à l'établi.", "en": "Scrap every weapon you pick up: that's how you learn to craft their mods. Then fit cheap mods at the workbench."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/165630/article/fallout-76-how-to-unlock-weapon-mods-gun-customization-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/fallout-76-guide-silo-launch-codes-and-gun-customization"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_39",
+      "tip": {"fr": "Un joueur recherché apparaît en rouge sur la carte de tout le serveur. Ouvre la carte en arrivant sur un serveur et rejoins-le avant les autres.", "en": "A wanted player shows in red on the whole server's map. Open the map when you join a server and get to them before the others do."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/165513/article/fallout-76-how-to-pvp-without-becoming-wanted-bonus-pvp-modes-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/fallout-76-guide-how-to-level-up-faster-earn-money-quickly-and-lose-your-bounty"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_40",
+      "tip": {"fr": "Le combat ne devient équitable que si l'autre joueur riposte. Si tu abats quelqu'un qui ne se défend pas, tu deviens recherché et ta tête est mise à prix.", "en": "The fight only becomes fair if the other player shoots back. If you take down someone who isn't defending, you become wanted with a bounty on you."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/165513/article/fallout-76-how-to-pvp-without-becoming-wanted-bonus-pvp-modes-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/fallout-76-guide-how-to-level-up-faster-earn-money-quickly-and-lose-your-bounty"}
+      ]
+    },
+    {
       "achievement": "ACHIEVEMENT_50",
       "tip": {"fr": "Ce qu'il faut réunir pour la fin change chaque semaine : rassemble tout puis termine dans la même semaine.", "en": "What you need to gather for the end changes every week: collect everything and finish within the same week."},
       "spoiler": {"fr": "Ce sont les morceaux de code d'un silo, pris sur des officiers calcinés (Scorched Officers), et une carte d'accès nucléaire. Une fois le code déchiffré, entre dans le silo bien équipé.", "en": "They are the code pieces of one silo, taken from Scorched Officers, and a nuclear keycard. Once the code is deciphered, enter the silo well equipped."},
@@ -12,6 +53,41 @@
         {"name": "GamingBolt", "url": "https://gamingbolt.com/fallout-76-guide-how-to-launch-a-nuke-and-purify-water"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/165511/article/fallout-76-how-to-launch-nukes-nuclear-silo-launch-codes-guide/"},
         {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8002-fallout-76-nuke-guide-how-to-join-the-enclave-crack-the-code-and-fire-off-a-nuke"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_55",
+      "tip": {"fr": "Sofia se trouve à l'est de la carte : un signal de détresse te mène à elle. Ramène-la dans ton C.A.M.P., puis enchaîne toutes les quêtes qu'elle te confie.", "en": "Sofia is in the east of the map: a distress signal leads you to her. Bring her to your C.A.M.P., then chain all the quests she gives you."},
+      "spoiler": {"fr": "Le signal vient d'un bunker de la région marécageuse. Récupère l'enregistreur de vol à l'ouest du lagon, défends-toi contre les super mutants, puis prends la clé au robot et construis sa console.", "en": "The signal comes from a bunker in The Mire. Recover the flight recorder west of the lagoon, hold off the super mutants, then take the key from the robot and build her console."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-recruit-commander-daguerre-fallout-76/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/fallout-76-wastelanders-guide-how-to-recruit-all-companions-and-find-the-purveyor"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-find-the-purveyor-and-all-companions-fallout-76/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_56",
+      "tip": {"fr": "Passe par le bar Rusty Pick : une quête t'envoie au camp de pillards où Beckett est prisonnier. Libère-le, rapporte ses affaires et construis son bar dans ton C.A.M.P. pour ouvrir ses quêtes.", "en": "Go by the Rusty Pick bar: a quest sends you to the raider camp where Beckett is held prisoner. Free him, bring back his gear and build his bar in your C.A.M.P. to open his quests."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-recruit-beckett-fallout-76/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/fallout-76-wastelanders-guide-how-to-recruit-all-companions-and-find-the-purveyor"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-find-the-purveyor-and-all-companions-fallout-76/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_57",
+      "tip": {"fr": "Fais les quêtes quotidiennes de Fondation : rends gratuitement le matériel rapporté, et donne tes photos à Davenport. Aide aussi les colons que tu croises au combat.", "en": "Do Foundation's daily quests: hand back the equipment for free, and give your photos to Davenport. Also help the Settlers you find fighting out in the world."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/196885/article/fallout-76-wastelanders-how-to-max-faction-rep-earn-the-most-gold-bullion-end-game-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/fallout-76-wastelanders-guide-how-to-farm-reputation-and-gold-bullion-and-spawn-the-wendigo-colossus"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_58",
+      "tip": {"fr": "Fais les quêtes quotidiennes de Rocksy, au Cratère. Au parc aquatique, l'événement avec Bones te permet ensuite de donner de la viande de fangeux contre de la réputation.", "en": "Do Rocksy's daily quests at the Crater. At the water park, the event with Bones then lets you donate mirelurk meat for reputation."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/196885/article/fallout-76-wastelanders-how-to-max-faction-rep-earn-the-most-gold-bullion-end-game-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/fallout-76-wastelanders-guide-how-to-farm-reputation-and-gold-bullion-and-spawn-the-wendigo-colossus"}
       ]
     },
     {

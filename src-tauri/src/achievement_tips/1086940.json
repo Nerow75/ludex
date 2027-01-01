@@ -1,7 +1,7 @@
 {
   "appid": 1086940,
   "game": "Baldur's Gate 3",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "BG3_Quest02": {"fr": "De Charybde en Scylla", "en": "The Plot Thickens"},
     "BG3_Quest03": {"fr": "La cité vous attend", "en": "The City Awaits"},
@@ -35,31 +35,107 @@
   },
   "tips": [
     {
-      "achievement": "BG3_Quest31",
-      "missable": true,
-      "tip": {"fr": "Ce combat a lieu pendant le prologue et ne revient pas. Bats-le avant de quitter le vaisseau.", "en": "This fight takes place in the prologue and never comes back. Beat him before you leave the ship."},
-      "spoiler": {"fr": "Un flagelleur mental se bat déjà contre lui. Profites-en pour concentrer toutes tes attaques sur Zhalk.", "en": "A mind flayer is already fighting him. Use that to focus all your attacks on Zhalk."},
+      "achievement": "BG3_Quest05",
+      "tip": {"fr": "Garde une sauvegarde à part juste avant la fin : le tout dernier choix décide lequel de deux succès tu obtiens.", "en": "Keep a separate save just before the end: the very last choice decides which of two achievements you get."},
+      "spoiler": {"fr": "Une fois le cerveau vaincu, tu peux le contrôler ou le détruire. Fais les deux à partir de la même sauvegarde.", "en": "Once the brain is beaten, you can control it or destroy it. Do both from the same save."},
       "sources": [
-        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Commander_Zhalk"},
-        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/8667-baldurs-gate-3.html"}
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Confront_the_Elder_Brain"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/give-netherstones-to-emperor-bg3/"}
       ]
     },
     {
-      "achievement": "BG3_Quest35",
-      "tip": {"fr": "Plus tu portes d'or, plus elle est dangereuse. Vide ta bourse avant de lui parler.", "en": "The more gold you carry, the more dangerous she is. Empty your purse before you talk to her."},
-      "spoiler": {"fr": "Élimine d'abord les créatures qui flottent autour d'elle, sans te faire voir : chacune lui donne de la vie en plus.", "en": "Take out the Visages around her first, without being seen: each one gives her extra health."},
+      "achievement": "BG3_Quest06",
+      "tip": {"fr": "Garde une sauvegarde à part juste avant la fin : le tout dernier choix décide lequel de deux succès tu obtiens.", "en": "Keep a separate save just before the end: the very last choice decides which of two achievements you get."},
+      "spoiler": {"fr": "Une fois le cerveau vaincu, tu peux le contrôler ou le détruire. Fais les deux à partir de la même sauvegarde.", "en": "Once the brain is beaten, you can control it or destroy it. Do both from the same save."},
       "sources": [
-        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Gerringothe_Thorm"},
-        {"name": "Player Assist", "url": "https://playerassist.com/how-to-kill-the-toll-collector-in-baldurs-gate-3/"}
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Confront_the_Elder_Brain"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/give-netherstones-to-emperor-bg3/"}
       ]
     },
     {
-      "achievement": "BG3_Quest45",
-      "tip": {"fr": "Fais d'abord venir Gratouille à ton camp.", "en": "Get Scratch to come to your camp first."},
-      "spoiler": {"fr": "Quand tu le trouves, dis-lui de suivre ton odeur jusqu'au camp, puis fais un long repos.", "en": "When you find him, tell him to follow your scent to camp, then take a long rest."},
+      "achievement": "BG3_Quest08",
+      "tip": {"fr": "Garde une sauvegarde à part avant l'assaut final : les derniers choix ouvrent plusieurs succès.", "en": "Keep a separate save before the final assault: the last choices open several achievements."},
+      "spoiler": {"fr": "Ne confie pas les pierres à l'empereur : libère le prisonnier, puis accepte de devenir toi-même flagelleur mental.", "en": "Do not hand the stones to the Emperor: free the prisoner, then agree to become a mind flayer yourself."},
       "sources": [
-        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Scratch"},
-        {"name": "Player Assist", "url": "https://playerassist.com/how-to-get-dog-pet-baldurs-gate-3/"}
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Confront_the_Elder_Brain"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/give-netherstones-to-emperor-bg3/"}
+      ]
+    },
+    {
+      "achievement": "BG3_Quest09",
+      "tip": {"fr": "Un objectif, c'est une action qui colle à l'historique du personnage ; il rapporte une inspiration. Tes compagnons ont aussi les leurs : varie ceux que tu emmènes.", "en": "A goal is an action that fits a character's background; it grants an inspiration. Your companions have their own goals too: vary who you take along."},
+      "sources": [
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Inspiration"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/inspiration-points-bg3/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/472466/article/baldurs-gate-3-everything-you-need-to-know-about-inspiration/"}
+      ]
+    },
+    {
+      "achievement": "BG3_Quest10",
+      "tip": {"fr": "Un long repos complet demande 40 provisions, 80 en mode Tacticien. Avec moins, le repos n'est que partiel. Ramasse la nourriture des caisses, des tonneaux et des corps.", "en": "A full long rest takes 40 camp supplies, 80 on Tactician. With fewer, the rest is only partial. Grab the food from crates, barrels and bodies."},
+      "sources": [
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Camp_Supplies"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/cant-long-rest-bg3-fix/"}
+      ]
+    },
+    {
+      "achievement": "BG3_Quest11",
+      "tip": {"fr": "Ramasse les spécimens étranges que laissent certains ennemis, et choisis les réponses spéciales quand elles apparaissent en dialogue.", "en": "Pick up the strange specimens that some enemies leave, and choose the special answers when they show up in dialogue."},
+      "spoiler": {"fr": "Après un rêve, l'arbre des pouvoirs illithids s'ouvre : chaque larve absorbée débloque un pouvoir.", "en": "After a dream, the illithid power tree opens: each tadpole you use unlocks one power."},
+      "sources": [
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Illithid_powers"},
+        {"name": "VGKami", "url": "https://vgkami.com/baldurs-gate-3-complete-illithid-powers-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/consume-tadpoles-bg3/"}
+      ]
+    },
+    {
+      "achievement": "BG3_Quest12",
+      "tip": {"fr": "Garde une pelle dans ton inventaire : sans elle, impossible de creuser les monticules de terre. On en trouve dès le premier acte.", "en": "Keep a shovel in your inventory: without one you cannot dig up the dirt mounds. You can find one as early as the first act."},
+      "sources": [
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Dig"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/find-shovel-bg3/"}
+      ]
+    },
+    {
+      "achievement": "BG3_Quest13",
+      "tip": {"fr": "Lance le sort avant de parler à quelqu'un : avec certains personnages, une réponse spéciale permet alors de lire leurs pensées.", "en": "Cast the spell before you talk to someone: with certain characters, a special answer then lets you read their thoughts."},
+      "sources": [
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Detect_Thoughts"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/baldurs-gate-3/save-tiefling-refugees-bg3/"}
+      ]
+    },
+    {
+      "achievement": "BG3_Quest14",
+      "tip": {"fr": "Laisse-toi arrêter pour un petit vol. Chaque cellule a sa sortie : un mur fragile, une trappe cachée, ou la serrure à crocheter. Tes affaires t'attendent dans un coffre tout près.", "en": "Let yourself be arrested for a small theft. Every cell has its way out: a weak wall, a hidden hatch, or a lock to pick. Your things wait in a chest nearby."},
+      "sources": [
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Crime"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-out-prison-bg3/"}
+      ]
+    },
+    {
+      "achievement": "BG3_Quest15",
+      "tip": {"fr": "Parle au mort-vivant qui s'installe à ton camp au premier acte : il propose des serviteurs pour 100 pièces d'or chacun.", "en": "Talk to the undead who settles in your camp during the first act: he offers hirelings for 100 gold each."},
+      "sources": [
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Hirelings"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/472591/article/baldurs-gate-3-everything-you-need-to-know-about-hirelings/"}
+      ]
+    },
+    {
+      "achievement": "BG3_Quest16",
+      "tip": {"fr": "Il y a douze classes et le niveau maximal est 12 : prends donc un niveau dans chacune. Le mode Explorateur interdit le multiclassage. Un compagnon ou un serviteur peut s'en charger à ta place.", "en": "There are twelve classes and the level cap is 12: take one level in each. Explorer difficulty forbids multiclassing. A companion or a hireling can do it in your place."},
+      "sources": [
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Multiclassing"},
+        {"name": "Player Assist", "url": "https://playerassist.com/when-to-multiclass-in-baldurs-gate-3-answered/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/multiclass-baldurs-gate-3/"},
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Difficulty"}
+      ]
+    },
+    {
+      "achievement": "BG3_Quest17",
+      "tip": {"fr": "Ouvre l'onglet Alchimie et extrais tous tes ingrédients : les recettes se débloquent ainsi. Prépare ensuite trois objets différents, hors combat.", "en": "Open the Alchemy tab and extract all your ingredients: that is how recipes unlock. Then craft three different items, out of combat."},
+      "sources": [
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Alchemy"},
+        {"name": "VGKami", "url": "https://vgkami.com/baldurs-gate-3-complete-alchemy-guide/"}
       ]
     },
     {
@@ -70,6 +146,15 @@
       "sources": [
         {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Owlbear_Cub"},
         {"name": "Player Assist", "url": "https://playerassist.com/baldurs-gate-3-owlbear-how-to-get-owlbear/"}
+      ]
+    },
+    {
+      "achievement": "BG3_Quest19",
+      "tip": {"fr": "Fouille les caves du premier village en ruine : un parchemin y appelle une petite créature au caractère bien trempé.", "en": "Search the cellars of the first ruined village: a scroll there calls a small creature with quite a temper."},
+      "spoiler": {"fr": "Le parchemin est dans la cave de la maison de l'apothicaire. Pour la garder, demande-lui son nom et ne le change pas, ou fais recopier le sort par un magicien.", "en": "The scroll is in the apothecary's cellar, in the Blighted Village. To keep her, ask about her name and do not change it, or have a wizard copy the spell."},
+      "sources": [
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Shovel_(familiar)"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/summon-keep-shovel-quasit-bg3/"}
       ]
     },
     {
@@ -100,12 +185,177 @@
       ]
     },
     {
+      "achievement": "BG3_Quest23",
+      "tip": {"fr": "Une relique célèbre est cachée derrière plusieurs énigmes. Fouille les étages avant de descendre.", "en": "A famous relic is hidden behind several puzzles. Search the upper floors before going down."},
+      "spoiler": {"fr": "En haut, pose les armes cérémonielles sur les autels pour obtenir l'emblème. En bas, chez l'inquisiteur, tourne les deux statues, détruis les sources d'énergie, puis insère l'emblème avant de prendre la masse.", "en": "Upstairs, place the ceremonial weapons on the altars to get the crest. Below, in the inquisitor's rooms, turn the two statues, destroy the energy sources, then insert the crest before you take the mace."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/472950/article/baldurs-gate-3-monastery-puzzle-solution-blood-of-lathander-legendary-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/blood-of-lathander-bg3/"}
+      ]
+    },
+    {
+      "achievement": "BG3_Quest24",
+      "tip": {"fr": "Protège les réfugiés dès leur première rencontre et reprends de leurs nouvelles à chaque acte.", "en": "Protect the refugees from your first meeting and check on them again in each act."},
+      "spoiler": {"fr": "À l'acte 1, élimine les chefs gobelins. À l'acte 2, libère aussi les prisonniers des Tours de Hautelune : il faut donner au gnome Wulbren un outil capable de briser le mur.", "en": "In Act 1, take out the goblin leaders. In Act 2, also free the prisoners of Moonrise Towers: give the gnome Wulbren a tool that can break the wall."},
+      "sources": [
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/baldurs-gate-3/save-tiefling-refugees-bg3/"},
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Rescue_the_Tieflings"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/rescue-tieflings-gnomes-bg3/"}
+      ]
+    },
+    {
+      "achievement": "BG3_Quest26",
+      "tip": {"fr": "Reste ouvert et bienveillant avec celui qui te parle en rêve, à chaque rencontre.", "en": "Stay open and kind with the one who speaks to you in dreams, at every meeting."},
+      "spoiler": {"fr": "La scène arrive à l'acte 3. Traite l'empereur comme une personne, ne moque pas sa nature et ne détruis pas la larve qu'il t'offre ; tu n'es pas obligé de l'utiliser.", "en": "The scene comes in Act 3. Treat the Emperor like a person, do not mock its nature and do not destroy the tadpole it offers; you do not have to use it."},
+      "sources": [
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/The_Emperor"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/romance-guardian-bg3/"}
+      ]
+    },
+    {
+      "achievement": "BG3_Quest31",
+      "missable": true,
+      "tip": {"fr": "Ce combat a lieu pendant le prologue et ne revient pas. Bats-le avant de quitter le vaisseau.", "en": "This fight takes place in the prologue and never comes back. Beat him before you leave the ship."},
+      "spoiler": {"fr": "Un flagelleur mental se bat déjà contre lui. Profites-en pour concentrer toutes tes attaques sur Zhalk.", "en": "A mind flayer is already fighting him. Use that to focus all your attacks on Zhalk."},
+      "sources": [
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Commander_Zhalk"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/8667-baldurs-gate-3.html"}
+      ]
+    },
+    {
+      "achievement": "BG3_Quest32",
+      "tip": {"fr": "Avant le combat, reste caché et regarde bien autour de toi : tout ne doit pas avoir le temps de se réveiller.", "en": "Before the fight, stay hidden and look around carefully: not everything should get the time to wake up."},
+      "spoiler": {"fr": "Détruis les trois groupes d'œufs à distance, avec du feu ou des sorts de zone, avant d'être repéré. Brûler une toile sous la matriarche la blesse aussi en la faisant tomber.", "en": "Destroy the three groups of eggs from afar, with fire or area spells, before you are spotted. Burning a web under the matriarch also hurts her by making her fall."},
+      "sources": [
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Phase_Spider_Matriarch"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/baldurs-gate-3/defeat-phase-spiders-bg3/"}
+      ]
+    },
+    {
+      "achievement": "BG3_Quest33",
+      "tip": {"fr": "Un boss peut être vaincu sans se servir de la machine que le décor te tend.", "en": "One boss can be beaten without using the machine the arena hands you."},
+      "spoiler": {"fr": "Le golem n'est vulnérable que surchauffé : ouvre la vanne et attire-le dans la lave. Il poursuit le dernier qui l'a frappé, alors frappe de loin. Ne touche pas au levier du marteau.", "en": "The golem is only vulnerable while superheated: open the valve and lure it into the lava. It chases whoever hit it last, so strike from range. Do not touch the hammer lever."},
+      "sources": [
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Grym"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/472785/article/baldurs-gate-3-how-to-reach-the-adamantine-forge-defeat-grym/"}
+      ]
+    },
+    {
+      "achievement": "BG3_Quest35",
+      "tip": {"fr": "Plus tu portes d'or, plus elle est dangereuse. Vide ta bourse avant de lui parler.", "en": "The more gold you carry, the more dangerous she is. Empty your purse before you talk to her."},
+      "spoiler": {"fr": "Élimine d'abord les créatures qui flottent autour d'elle, sans te faire voir : chacune lui donne de la vie en plus.", "en": "Take out the Visages around her first, without being seen: each one gives her extra health."},
+      "sources": [
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Gerringothe_Thorm"},
+        {"name": "Player Assist", "url": "https://playerassist.com/how-to-kill-the-toll-collector-in-baldurs-gate-3/"}
+      ]
+    },
+    {
+      "achievement": "BG3_Quest36",
+      "tip": {"fr": "Dans un grand combat en deux temps, élimine d'abord les petits ennemis : ils servent au boss.", "en": "In a big two-stage fight, take out the small enemies first: the boss uses them."},
+      "spoiler": {"fr": "Pendant la première phase, libère l'alliée enfermée au fond de la salle et tue les nécromites. Quand l'apôtre apparaît, concentre tout sur lui et abats ceux qui reviennent.", "en": "During the first phase, free the ally locked at the back of the room and kill the necromites. Once the apostle appears, focus everything on it and kill any that come back."},
+      "sources": [
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Apostle_of_Myrkul"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/473605/article/baldurs-gate-3-how-to-defeat-general-thorm-and-apostle-of-myrkul-boss-guide/"}
+      ]
+    },
+    {
+      "achievement": "BG3_Quest37",
+      "tip": {"fr": "Ne l'attaque pas à la cérémonie : il est entouré de gardes mécaniques. Le combat est bien plus simple plus tard, dans ses appartements.", "en": "Do not attack him at the ceremony: he is surrounded by mechanical guards. The fight is much simpler later, in his private rooms."},
+      "spoiler": {"fr": "Ferme d'abord la fonderie qui fabrique ces gardes : il perd ses meilleurs renforts.", "en": "Shut down the foundry that builds these guards first: he loses his best reinforcements."},
+      "sources": [
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Enver_Gortash/Combat"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/ally-gortash-bg3/"}
+      ]
+    },
+    {
+      "achievement": "BG3_Quest41",
+      "tip": {"fr": "Les boissons comptent comme des provisions. Garde tes bouteilles au lieu de les vendre jusqu'à en avoir pour 40 points, 80 en mode Tacticien, puis ne choisis qu'elles au moment du repos.", "en": "Drinks count as camp supplies. Keep your bottles instead of selling them until you have 40 points' worth, 80 on Tactician, then pick only those when you rest."},
+      "sources": [
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Camp_Supplies"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/cant-long-rest-bg3-fix/"}
+      ]
+    },
+    {
+      "achievement": "BG3_Quest42",
+      "tip": {"fr": "Attire un ennemi affaibli au bord d'une hauteur et pousse-le. Plus la chute est haute, plus elle fait mal. Brûler le pont ou la toile qui le porte marche aussi.", "en": "Lure a weakened enemy to the edge of a high spot and shove it. The higher the fall, the more it hurts. Burning the bridge or web under it works too."},
+      "sources": [
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Falling_damage"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/baldurs-gate-3/defeat-phase-spiders-bg3/"}
+      ]
+    },
+    {
+      "achievement": "BG3_Quest45",
+      "tip": {"fr": "Fais d'abord venir Gratouille à ton camp.", "en": "Get Scratch to come to your camp first."},
+      "spoiler": {"fr": "Quand tu le trouves, dis-lui de suivre ton odeur jusqu'au camp, puis fais un long repos.", "en": "When you find him, tell him to follow your scent to camp, then take a long rest."},
+      "sources": [
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Scratch"},
+        {"name": "Player Assist", "url": "https://playerassist.com/how-to-get-dog-pet-baldurs-gate-3/"}
+      ]
+    },
+    {
+      "achievement": "BG3_Quest46",
+      "tip": {"fr": "Un compagnon finit par avouer un mal étrange. Donne-lui ce qu'il demande, sans attendre.", "en": "One companion ends up confessing a strange ailment. Give him what he asks for, without delay."},
+      "spoiler": {"fr": "Gayle a besoin de trois objets magiques au premier acte : cède les moins utiles. Plus tard, un vieux mage vient lui parler et calme l'orbe.", "en": "Gale needs three magic items in the first act: give up the least useful ones. Later, an old wizard comes to talk to him and calms the orb."},
+      "sources": [
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Gale"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/472259/article/baldurs-gate-3-how-to-cure-gales-magic-item-affliction/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/baldurs-gate-3-gale-companion-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/give-gale-artifacts-bg3/"}
+      ]
+    },
+    {
       "achievement": "BG3_Quest47",
       "tip": {"fr": "Tes réponses décident s'il devient un allié. Ne le trahis pas.", "en": "Your answers decide whether he becomes an ally. Don't betray him."},
       "spoiler": {"fr": "Il vient te voir la nuit à ton camp, après ton passage chez les githyankis. Accepte de l'aider.", "en": "He visits your camp at night, after the githyanki crèche. Agree to help him."},
       "sources": [
         {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Kith%27rak_Voss"},
         {"name": "Player Assist", "url": "https://playerassist.com/how-to-get-the-night-visit-quest-from-kithrak-voss-in-baldurs-gate-3/"}
+      ]
+    },
+    {
+      "achievement": "BG3_Quest48",
+      "tip": {"fr": "Un petit cadeau bien choisi fait plaisir à un membre du groupe. Gagne d'abord sa confiance.", "en": "A small, well-chosen gift pleases one party member. Earn their trust first."},
+      "spoiler": {"fr": "Ces fleurs poussent à l'acte 2 sur le champ de bataille en ruine, par exemple vers X:40 Y:36. À l'acte 3, il y en a dans une grotte cachée du cloître de Shar.", "en": "These flowers grow in Act 2 on the ruined battlefield, for example around X:40 Y:36. In Act 3, there are some in a hidden cave of the cloister of Shar."},
+      "sources": [
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Night_Orchid"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/find-night-orchids-bg3/"}
+      ]
+    },
+    {
+      "achievement": "BG3_Quest49",
+      "tip": {"fr": "Une romance se prépare dès le premier acte : parle souvent à chaque membre du groupe au camp.", "en": "A romance is prepared from the first act on: talk often to every party member at camp."},
+      "spoiler": {"fr": "Fais réparer le moteur de Karlach deux fois par Dammon, avec du fer infernal, et montre-lui ton affection à la fête du camp. L'invitation arrive à l'acte 3, une fois dans la ville basse.", "en": "Have Dammon repair Karlach's engine twice with infernal iron, and show her affection at the camp party. The invitation comes in Act 3, once in the Lower City."},
+      "sources": [
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Karlach/Romance"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/romance-karlach-bg3/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/472598/article/baldurs-gate-3-how-to-romance-karlach/"}
+      ]
+    },
+    {
+      "achievement": "BG3_Quest50",
+      "tip": {"fr": "Dors souvent au camp pendant le premier acte et ne chasse personne du groupe.", "en": "Sleep at camp often during the first act and do not drive anyone away."},
+      "spoiler": {"fr": "Une nuit, Astarion se penche sur toi : accepte, puis demande-lui de s'arrêter. Tu es un peu affaibli jusqu'au prochain long repos.", "en": "One night, Astarion leans over you: accept, then ask him to stop. You are slightly weakened until your next long rest."},
+      "sources": [
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Astarion/Romance"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/baldurs-gate-3/let-astarion-bite-bg3/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/let-astarion-bite-drink-blood-bg3/"}
+      ]
+    },
+    {
+      "achievement": "BG3_Quest51",
+      "tip": {"fr": "Un compagnon est lié par un marché. Garde-le avec toi jusqu'au dernier acte.", "en": "One companion is bound by a deal. Keep him with you until the last act."},
+      "spoiler": {"fr": "À l'acte 3, Mizora demande à Wyll de choisir entre son pacte et la vie de son père : choisis de rompre le pacte. Tu peux encore sauver son père ensuite.", "en": "In Act 3, Mizora asks Wyll to choose between his pact and his father's life: choose to break the pact. You can still save his father afterwards."},
+      "sources": [
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/baldurs-gate-3/mizoras-deal-bg3/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/break-wylls-pact-or-save-his-father-bg3/"}
+      ]
+    },
+    {
+      "achievement": "BG3_Quest54",
+      "tip": {"fr": "Il faut une partie neuve, avec une seule sauvegarde que tu ne peux pas recharger à volonté. Si tout le groupe meurt, la partie ne compte plus. Les boss ont aussi des actions en plus.", "en": "It takes a new game, with a single save that you cannot reload at will. If the whole party dies, the run no longer counts. Bosses also get extra actions."},
+      "sources": [
+        {"name": "bg3.wiki", "url": "https://bg3.wiki/wiki/Difficulty"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/honour-mode-custom-mode-bg3/"}
       ]
     }
   ]

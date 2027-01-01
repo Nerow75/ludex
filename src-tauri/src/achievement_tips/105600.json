@@ -1,9 +1,85 @@
 {
   "appid": 105600,
   "game": "Terraria",
-  "checked": "2026-12-28",
+  "checked": "2027-01-01",
   "hidden": {},
   "tips": [
+    {
+      "achievement": "NO_HOBO",
+      "tip": {"fr": "Une pièce est valable à partir de 60 cases : il faut une entrée, des murs de fond posés par toi, une lumière, une surface plate (table ou établi) et un siège.", "en": "A room is valid from 60 tiles up: it needs an entrance, background walls you placed yourself, a light source, a flat surface (table or work bench) and a seat."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/complete-terraria-npc-guide/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/how-to-prepare-for-hardmode-in-terraria/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/terraria-how-to-assign-npc-rooms-and-move-villagers/"}
+      ]
+    },
+    {
+      "achievement": "HEAVY_METAL",
+      "tip": {"fr": "Fabrique-la sur un établi avec 5 lingots de fer ou de plomb. Autre solution : l'acheter au marchand, qui s'installe chez toi quand tu as plus de 50 pièces d'argent.", "en": "Craft it at a work bench with 5 iron or lead bars. Or buy it from the Merchant, who moves in once you hold more than 50 silver coins."},
+      "sources": [
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/how-to-make-an-anvil-in-terraria/"},
+        {"name": "VGKami", "url": "https://vgkami.com/how-to-make-an-anvil-in-terraria/"},
+        {"name": "VGKami", "url": "https://vgkami.com/complete-terraria-npc-guide/"}
+      ]
+    },
+    {
+      "achievement": "EYE_ON_YOU",
+      "tip": {"fr": "Pas besoin d'attendre qu'il vienne : fabrique un « Suspicious Looking Eye » à un autel démoniaque ou carmin, puis utilise-le la nuit.", "en": "No need to wait for it: craft a Suspicious Looking Eye at a Demon or Crimson Altar, then use it at night."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/eye-of-cthulhu-terraria/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/terraria-crossover-items-only-run-the-twins-and-skeletron-prime-loadout/"}
+      ]
+    },
+    {
+      "achievement": "SMASHING_POPPET",
+      "tip": {"fr": "Les orbes se trouvent dans les gouffres de la zone corrompue. Attention : le troisième que tu brises réveille aussitôt le boss du coin. Prépare-toi avant.", "en": "Orbs sit in the chasms of the corrupted area. Careful: the third one you break wakes the local boss at once, so get ready first."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/how-to-get-shadow-scales-in-terraria/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/how-to-make-worm-food-in-terraria/"}
+      ]
+    },
+    {
+      "achievement": "WORM_FODDER",
+      "tip": {"fr": "Il n'existe que dans un monde avec la Corruption. Pour l'appeler : brise trois orbes, ou fabrique un « Worm Food » (30 poudres viles et 15 morceaux pourris) à un autel, puis utilise-le dans la Corruption.", "en": "It only exists in a Corruption world. To call it, break three orbs, or craft Worm Food (30 Vile Powder and 15 Rotten Chunks) at an altar and use it inside the Corruption."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/how-to-get-shadow-scales-in-terraria/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/how-to-make-worm-food-in-terraria/"},
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-boss-progression-every-boss-in-order/"}
+      ]
+    },
+    {
+      "achievement": "STING_OPERATION",
+      "tip": {"fr": "Cherche une ruche dans la jungle souterraine et détruis la larve qui s'y trouve : le combat démarre aussitôt. Pose d'abord quelques plateformes pour avoir de la place.", "en": "Look for a hive in the underground jungle and destroy the larva inside: the fight starts at once. Place a few platforms first to give yourself room."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-how-to-defeat-the-queen-bee/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/find-defeat-queen-bee-terraria/"}
+      ]
+    },
+    {
+      "achievement": "MINER_FOR_FIRE",
+      "tip": {"fr": "Il faut 20 lingots de pierre infernale. Ce minerai est tout en bas du monde, et seules les pioches « Nightmare » ou « Deathbringer », ou mieux, peuvent l'extraire.", "en": "You need 20 Hellstone Bars. That ore lies at the very bottom of the world, and only a Nightmare or Deathbringer Pickaxe, or better, can mine it."},
+      "sources": [
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/how-to-prepare-for-hardmode-in-terraria/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/pickaxe-tiers-terraria/"},
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-10-best-armor-sets-and-how-to-get-them/"}
+      ]
+    },
+    {
+      "achievement": "STILL_HUNGRY",
+      "tip": {"fr": "Jette la poupée vaudou du guide dans la lave, tout en bas du monde, pendant que le guide est en vie. Construis avant une longue plateforme, car le mur avance sans s'arrêter.", "en": "Throw the Guide Voodoo Doll into lava at the very bottom of the world while the Guide is alive. Build a long platform first, because the wall never stops moving."},
+      "sources": [
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/terraria-wall-of-flesh-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-boss-progression-every-boss-in-order/"}
+      ]
+    },
+    {
+      "achievement": "ITS_HARD",
+      "tip": {"fr": "Le succès vient avec la victoire contre le mur de chair. Ce changement est définitif pour ce monde : finis avant ce que tu veux faire dans l'ancien état.", "en": "It comes with your win over the Wall of Flesh. The change is permanent for that world, so first finish whatever you want to do in its old state."},
+      "sources": [
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/terraria-wall-of-flesh-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-boss-progression-every-boss-in-order/"}
+      ]
+    },
     {
       "achievement": "BEGONE_EVIL",
       "tip": {"fr": "Le marteau qu'il te faut s'appelle Pwnhammer. Il est donné par le Mur de chair.", "en": "The hammer you need is the Pwnhammer. The Wall of Flesh drops it."},
@@ -21,11 +97,207 @@
       ]
     },
     {
+      "achievement": "BUCKETS_OF_BOLTS",
+      "tip": {"fr": "L'ordre des trois est libre, et une même grande arène de plateformes sert pour tous. Lance-les dès la tombée de la nuit : un boss encore debout à l'aube s'en va.", "en": "You can take the three in any order, and one large platform arena works for all. Start at nightfall: a boss still standing at dawn leaves."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-boss-progression-every-boss-in-order/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/terraria-destroyer-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/summon-defeat-destroyer-terraria/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/how-to-prepare-for-hardmode-in-terraria/"}
+      ]
+    },
+    {
+      "achievement": "DRAX_ATTAX",
+      "tip": {"fr": "Il faut des lingots sacrés et une âme de chacun des trois boss mécaniques : bats-les donc tous les trois avant d'aller à l'enclume.", "en": "You need Hallowed Bars and a soul from each of the three mechanical bosses, so beat all three before heading to the anvil."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/pickaxe-tiers-terraria/"},
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-1-4-5-how-to-get-chlorophyte-before-the-mechanical-bosses-and-what-before-any-bosses-means/"}
+      ]
+    },
+    {
+      "achievement": "PHOTOSYNTHESIS",
+      "tip": {"fr": "Ce minerai est dans la jungle souterraine. Il faut une pioche d'une puissance de 200 %, comme celle que l'on fabrique après avoir battu les trois boss mécaniques.", "en": "This ore is in the underground jungle. You need a pickaxe with 200% power, such as the one you craft after beating the three mechanical bosses."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-1-4-5-how-to-get-chlorophyte-before-the-mechanical-bosses-and-what-before-any-bosses-means/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/pickaxe-tiers-terraria/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/terraria-mage-guide/"}
+      ]
+    },
+    {
+      "achievement": "THE_GREAT_SOUTHERN_PLANTKILL",
+      "tip": {"fr": "Elle n'apparaît dans la jungle souterraine qu'une fois les trois boss mécaniques battus.", "en": "She only appears in the underground jungle once the three mechanical bosses are beaten."},
+      "sources": [
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/terraria-plantera-expert-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-boss-progression-every-boss-in-order/"}
+      ]
+    },
+    {
+      "achievement": "TEMPLE_RAIDER",
+      "tip": {"fr": "La porte s'ouvre avec la « Temple Key », que Plantera laisse à sa mort. Inutile de chercher à forcer l'entrée avant.", "en": "The door opens with the Temple Key, which Plantera drops when beaten. No point trying to force your way in before that."},
+      "sources": [
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/how-to-find-the-jungle-temple-in-terraria/"},
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-boss-progression-every-boss-in-order/"}
+      ]
+    },
+    {
+      "achievement": "LIHZAHRDIAN_IDOL",
+      "tip": {"fr": "Il t'attend dans la dernière salle, tout en bas du temple de la jungle. Bats d'abord Plantera pour pouvoir y entrer.", "en": "It waits in the last room at the bottom of the jungle temple. Beat Plantera first to be able to go in."},
+      "sources": [
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/how-to-find-the-jungle-temple-in-terraria/"},
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-boss-progression-every-boss-in-order/"}
+      ]
+    },
+    {
+      "achievement": "OBSESSIVE_DEVOTION",
+      "tip": {"fr": "Il faut avoir battu Golem. Va ensuite devant le donjon : tue les ennemis rassemblés à l'entrée pour le faire venir. Sa mort lance la suite, soigne-toi avant.", "en": "You must have beaten Golem. Then go to the Dungeon entrance and kill the enemies gathered there to bring him out. His death starts what comes next, so heal up first."},
+      "sources": [
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/terraria-moon-lord-strategy/"},
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-boss-progression-every-boss-in-order/"}
+      ]
+    },
+    {
+      "achievement": "STAR_DESTROYER",
+      "tip": {"fr": "Les quatre tours apparaissent quand tu bats le cultiste, devant le donjon. L'ordre est libre, mais la chute de la dernière fait venir le boss final : prépare ton arène avant.", "en": "The four towers appear when you beat the cultist at the Dungeon. Any order works, but the fall of the last one brings the final boss, so prepare your arena first."},
+      "sources": [
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/terraria-moon-lord-strategy/"},
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-boss-progression-every-boss-in-order/"}
+      ]
+    },
+    {
+      "achievement": "CHAMPION_OF_TERRARIA",
+      "tip": {"fr": "La première fois, il ne vient qu'après la chute des quatre tours célestes. Construis et remplis ton arène avant de finir la dernière.", "en": "The first time, he only comes after the four celestial towers fall. Build and stock your arena before you finish the last one."},
+      "sources": [
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/terraria-moon-lord-strategy/"},
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-boss-progression-every-boss-in-order/"}
+      ]
+    },
+    {
+      "achievement": "BLOODBATH",
+      "tip": {"fr": "Il faut plus de 120 points de vie pour qu'elle se lève. Chaque nuit a ensuite environ une chance sur neuf, sauf à la nouvelle lune. Elle dure toute la nuit : tiens jusqu'au matin.", "en": "You need more than 120 health for it to rise. Each night then has about a one in nine chance, except on a new moon. It lasts all night, so hold out until morning."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-how-to-skip-blood-moon/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/how-to-make-it-night/"}
+      ]
+    },
+    {
+      "achievement": "GOBLIN_PUNTER",
+      "tip": {"fr": "N'attends pas le hasard : avec 10 « Tattered Cloth » et du bois, fabrique un « Goblin Battle Standard » sur un métier à tisser. Il appelle l'armée quand tu veux.", "en": "Don't wait for luck: with 10 Tattered Cloth and some wood, craft a Goblin Battle Standard at a loom. It calls the army whenever you want."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/terraria-how-to-get-the-rocket-boots/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/how-to-prepare-for-hardmode-in-terraria/"}
+      ]
+    },
+    {
+      "achievement": "WALK_THE_PLANK",
+      "tip": {"fr": "Cette invasion n'existe qu'en mode difficile, donc après le mur de chair.", "en": "This invasion only exists in Hardmode, so after the Wall of Flesh."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/terraria-how-to-get-the-pirate-npc/"},
+        {"name": "VGKami", "url": "https://vgkami.com/complete-terraria-npc-guide/"}
+      ]
+    },
+    {
+      "achievement": "REAL_ESTATE_AGENT",
+      "tip": {"fr": "Chacun a sa condition. Les plus faciles à oublier : l'homme-champignon veut une maison en surface dans un biome de champignons, et le percepteur s'obtient avec une poudre de purification sur une âme tourmentée, tout en bas du monde.", "en": "Each one has a condition. The easiest to miss: the Truffle wants a house in a surface mushroom biome, and the Tax Collector comes from using Purification Powder on a Tortured Soul at the very bottom of the world."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/complete-terraria-npc-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/989-terraria.html"}
+      ]
+    },
+    {
+      "achievement": "NOT_THE_BEES",
+      "tip": {"fr": "Tout vient du même boss, la reine des abeilles : l'arme tombe environ une fois sur trois, et l'armure se fabrique à l'enclume avec la cire qu'elle laisse. Prévois plusieurs combats.", "en": "It all comes from the same boss, the Queen Bee: the weapon drops about one time in three, and the armor is made at an anvil with the wax she leaves. Expect several fights."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-how-to-defeat-the-queen-bee/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/find-defeat-queen-bee-terraria/"},
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-10-best-armor-sets-and-how-to-get-them/"}
+      ]
+    },
+    {
+      "achievement": "FUNKYTOWN",
+      "tip": {"fr": "Tu peux le créer toi-même : il suffit de 100 cases de champignons ou d'herbe à champignons regroupées en surface.", "en": "You can make it yourself: 100 mushroom or mushroom grass tiles grouped on the surface are enough."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/complete-terraria-npc-guide/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/how-many-blocks-for-a-biome-in-terraria/"}
+      ]
+    },
+    {
+      "achievement": "SWORD_OF_THE_HERO",
+      "tip": {"fr": "Elle demande deux épées améliorées, « True Night's Edge » et « True Excalibur », réunies à une enclume de mythril ou d'orichalque. Garde donc ta « Night's Edge » : elle sert de base.", "en": "It takes two upgraded swords, True Night's Edge and True Excalibur, joined at a Mythril or Orichalcum Anvil. So keep your Night's Edge: it is the starting point."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-10-best-swords-ranked/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/how-to-prepare-for-hardmode-in-terraria/"}
+      ]
+    },
+    {
+      "achievement": "IT_CAN_TALK",
+      "tip": {"fr": "Trois conditions : le mode difficile, un champ de champignons lumineux en surface (au moins 100 cases) et une maison libre construite dedans.", "en": "Three conditions: Hardmode, a glowing mushroom field on the surface (at least 100 tiles) and a free house built inside it."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/complete-terraria-npc-guide/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/how-many-blocks-for-a-biome-in-terraria/"}
+      ]
+    },
+    {
+      "achievement": "SERVANT_IN_TRAINING",
+      "tip": {"fr": "Le pêcheur dort au bord de l'océan, tout au bout de la carte. Réveille-le en lui parlant, et garde une maison libre pour lui.", "en": "The Angler sleeps by the ocean, at the far edge of the map. Talk to him to wake him up, and keep a free house for him."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/complete-terraria-npc-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/npc-guide-terraria/"}
+      ]
+    },
+    {
+      "achievement": "GET_ZENITH",
+      "tip": {"fr": "Ne vends aucune de ces dix épées : Copper Shortsword, Enchanted Sword, Bee Keeper, Starfury, Seedler, The Horseman's Blade, Influx Waver, Star Wrath, Meowmere et Terra Blade.", "en": "Never sell any of these ten swords: Copper Shortsword, Enchanted Sword, Bee Keeper, Starfury, Seedler, The Horseman's Blade, Influx Waver, Star Wrath, Meowmere and Terra Blade."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-10-best-swords-ranked/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/terraria-weapon-guide/"}
+      ]
+    },
+    {
       "achievement": "FOUND_GRAVEYARD",
       "tip": {"fr": "Place plusieurs pierres tombales au même endroit : c'est ce qui crée le cimetière.", "en": "Place several tombstones in the same spot: that is what creates the graveyard."},
       "sources": [
         {"name": "BisectHosting", "url": "https://www.bisecthosting.com/blog/terraria-achievements-trophies-pc-xbox-playstation-steam"},
         {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/terraria/getting-started"}
+      ]
+    },
+    {
+      "achievement": "GO_LAVA_FISHING",
+      "tip": {"fr": "Pas besoin d'une canne rare : attrape les petites bêtes qui vivent tout en bas du monde et sers-t'en comme appât. Elles suffisent pour pêcher dans la lave, même avant le mode difficile.", "en": "No rare rod needed: catch the small critters that live at the very bottom of the world and use them as bait. They are enough to fish in lava, even before Hardmode."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-how-to-fish-in-lava/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/fish-lava-terraria/"}
+      ]
+    },
+    {
+      "achievement": "TALK_TO_NPC_AT_MAX_HAPPINESS",
+      "tip": {"fr": "Installe un habitant dans le biome qu'il préfère, à côté d'un voisin qu'il aime, et garde peu de monde autour : trop de voisins le rendent mécontent.", "en": "House a townsperson in their favorite biome, next to a neighbor they love, and keep few people around: too many neighbors make them unhappy."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/complete-terraria-npc-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/npc-guide-terraria/"}
+      ]
+    },
+    {
+      "achievement": "DIE_TO_DEAD_MANS_CHEST",
+      "tip": {"fr": "Ce coffre ressemble à un coffre doré ordinaire, sous terre, mais il est relié à des fléchettes, des rochers et des explosifs. Ouvre-le sans rien désamorcer.", "en": "This chest looks like an ordinary gold one, underground, but it is wired to darts, boulders and explosives. Open it without disarming anything."},
+      "sources": [
+        {"name": "Player Assist", "url": "https://playerassist.com/terraria-1-4-1-how-to-open-dead-mans-chest/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/how-to-make-a-chest-in-terraria/"}
+      ]
+    },
+    {
+      "achievement": "GET_CELL_PHONE",
+      "tip": {"fr": "Dernière étape : un PDA et un miroir magique (ou de glace) réunis à l'atelier de bricoleur. Le PDA vient lui-même de quatre objets : GPS, Fish Finder, Goblin Tech et R.E.K. 3000.", "en": "Last step: a PDA and a Magic (or Ice) Mirror joined at the Tinkerer's Workshop. The PDA itself comes from four items: GPS, Fish Finder, Goblin Tech and R.E.K. 3000."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/craft-shellphone-terraria/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/terraria-100-new-achievement-guide-1-4-4-labour-of-love.html"}
+      ]
+    },
+    {
+      "achievement": "GET_ANKH_SHIELD",
+      "tip": {"fr": "Garde les petits accessoires qui protègent d'un seul malus, comme le « Megaphone » ou le « Nazar » : ils se combinent deux par deux jusqu'à l'« Ankh Charm », puis au bouclier.", "en": "Keep the small accessories that block a single debuff, such as the Megaphone or the Nazar: they combine in pairs up to the Ankh Charm, then the shield."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/terraria-100-new-achievement-guide-1-4-4-labour-of-love.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-megaphone-terraria/"}
       ]
     },
     {
@@ -47,11 +319,28 @@
       ]
     },
     {
+      "achievement": "TRANSMUTE_ITEM",
+      "tip": {"fr": "Le liquide scintillant forme un bassin souterrain, un seul par monde, près d'un bord de la carte. Jette un objet dedans et attends. Il faut un monde créé depuis la version 1.4.4.", "en": "The shimmering liquid forms one underground pool per world, near one edge of the map. Throw an item in and wait. The world must have been created in version 1.4.4 or later."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-how-to-find-shimmer/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-shimmer-terraria/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/terraria-100-new-achievement-guide-1-4-4-labour-of-love.html"}
+      ]
+    },
+    {
       "achievement": "PURIFY_ENTIRE_WORLD",
       "tip": {"fr": "Fais-le dans un monde tout neuf, bien plus vite nettoyé. Le Clentaminator et sa solution verte font le travail, et la Dryade te dit où tu en es.", "en": "Do it in a brand new world, much faster to clean. The Clentaminator with Green Solution does the work, and the Dryad tells you how far you are."},
       "sources": [
         {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/terraria-100-new-achievement-guide-1-4-4-labour-of-love.html"},
         {"name": "VGKami", "url": "https://vgkami.com/terraria-how-to-get-the-and-good-riddance-achievement/"}
+      ]
+    },
+    {
+      "achievement": "QUEEN_MACHINE",
+      "tip": {"fr": "Ce boss n'existe que dans un monde créé avec la graine spéciale « getfixedboi ».", "en": "This boss only exists in a world created with the special seed \"getfixedboi\"."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/best-terraria-seeds-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/best-terraria-seeds/"}
       ]
     }
   ]
