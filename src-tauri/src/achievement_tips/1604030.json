@@ -1,0 +1,66 @@
+{
+  "appid": 1604030,
+  "game": "V Rising",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "YourNumberOneFan",
+      "tip": {"fr": "Pour avoir un serviteur, construis un cercueil de serviteur, ce qui te donne le pouvoir de dominer les humains. Affaiblis un humain sous 30 % de vie, charme-le et ramène-le au cercueil en le protégeant.", "en": "To get a servant, build a servant coffin, which gives you the power to dominate humans. Bring a human below 30% health, charm them, then lead them to the coffin and protect them on the way."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/charm-human-get-servants-v-rising/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/307886/article/v-rising-how-to-control-humans-servant-coffin/"}
+      ]
+    },
+    {
+      "achievement": "BloodDonor",
+      "tip": {"fr": "Il te faut une cellule de prison. Capture ensuite un humain : fais-le passer sous 30 % de vie, charme-le avec ton pouvoir de domination, puis conduis-le à la cellule.", "en": "You need a prison cell. Then capture a human: bring them below 30% health, charm them with your domination power, and lead them to the cell."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/307886/article/v-rising-how-to-control-humans-servant-coffin/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/prison-cell-v-rising/"}
+      ]
+    },
+    {
+      "achievement": "UponAPaleHorse",
+      "tip": {"fr": "Les chevaux sauvages vivent près des fermes et des camps militaires, dans une région de niveau moyen. Approche-toi et monte dessus : il est à toi.", "en": "Wild horses live near farms and military camps, in a mid-level region. Walk up to one and mount it: it is yours."},
+      "spoiler": {"fr": "Cherche dans les Terres Agricoles de Dunley, surtout autour des fermes et des campements de la milice.", "en": "Look in the Dunley Farmlands, mostly around farms and militia encampments."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-horse-v-rising/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/304836/article/v-rising-how-to-get-and-mount-a-horse/"}
+      ]
+    },
+    {
+      "achievement": "ItsATightSqueeze",
+      "tip": {"fr": "La forme de rat vient d'un boss absent de la carte : tu dois l'invoquer toi-même, depuis une construction de ton château.", "en": "Rat form comes from a boss that is not on the map: you have to summon it yourself, from a structure in your castle."},
+      "spoiler": {"fr": "Construis un nid de vermine (Vermin Nest) avec de la pierre et des os, puis mets-y un cœur intact (Unsullied Heart) et de la poussière tombale (Grave Dust), sans dépasser la quantité : sinon ce sont des rats géants qui sortent.", "en": "Build a Vermin Nest with stone and bones, then put in an Unsullied Heart and Grave Dust, without going over the amount: otherwise giant rats come out."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/find-nibbles-the-putrid-rat-in-v-rising/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/v-rising-nibbles-the-putrid-rat-location/"}
+      ]
+    },
+    {
+      "achievement": "WorkSmartNotHard",
+      "tip": {"fr": "Chaque type d'atelier a son propre sol, qui donne un bonus à ses machines. Ces sols se débloquent par la recherche : pose celui qui correspond à la station, dans une pièce assez grande.", "en": "Each kind of workshop has its own flooring, which gives its machines a bonus. Floors are unlocked through research: lay the one that matches the station, in a large enough room."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/v-rising-castle-rooms-guide.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/forge-floor-room-v-rising/"}
+      ]
+    },
+    {
+      "achievement": "CollectorOfForgottenLoreI",
+      "tip": {"fr": "Au bureau de recherche, 50 papiers donnent une technologie au hasard parmi celles qui te manquent. Garde tout le papier que tu trouves.", "en": "At the research desk, 50 paper gives you a random technology among the ones you lack. Keep all the paper you find."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/310750/article/v-rising-how-to-research-crafting-recipes/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/research-v-rising/"}
+      ]
+    },
+    {
+      "achievement": "AnEyeForQuality",
+      "tip": {"fr": "Un humain se charme sous 30 % de vie, avec le pouvoir obtenu grâce au cercueil de serviteur. Frappe doucement quand tu en croises un à 100 %, et protège-le au retour : les autres ennemis peuvent le tuer.", "en": "A human can be charmed below 30% health, with the power you get from the servant coffin. Hit gently when you meet one at 100%, and protect them on the way back: other enemies can kill them."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/charm-human-get-servants-v-rising/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/307886/article/v-rising-how-to-control-humans-servant-coffin/"}
+      ]
+    }
+  ]
+}

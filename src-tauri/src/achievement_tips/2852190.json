@@ -1,0 +1,58 @@
+{
+  "appid": 2852190,
+  "game": "Monster Hunter Stories 3",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACHIEVEMENT_01": {"fr": "Souvenirs d'Azuria", "en": "Memories of Azuria"},
+    "ACHIEVEMENT_02": {"fr": "Symbole de Bergéval", "en": "Symbol of Sheparden"},
+    "ACHIEVEMENT_03": {"fr": "Rencontre à Galyad", "en": "Encounter at Galyad"},
+    "ACHIEVEMENT_04": {"fr": "La vérité des Terres sacrées", "en": "Truth of the Sacrosanctum"},
+    "ACHIEVEMENT_05": {"fr": "Rêve hérité", "en": "Inherited Dream"},
+    "ACHIEVEMENT_13": {"fr": "Restauration bergévalienne", "en": "Sheparden Restoration"},
+    "ACHIEVEMENT_24": {"fr": "Coupe de la calamité", "en": "Calamity Cup"}
+  },
+  "tips": [
+    {
+      "achievement": "ACHIEVEMENT_13",
+      "tip": {"fr": "Il faut d'abord faire fuir un monstre invasif, puis prendre l'œuf laissé dans son repaire.", "en": "You first have to make an invasive monster flee, then take the egg left in its den."},
+      "spoiler": {"fr": "C'est l'Arzuros invasif de Blessing Hill, au sud de la forêt. Bats les petits Arzuros qu'il appelle : quand il n'a plus de miel, il s'enfuit.", "en": "It is the Invasive Arzuros at Blessing Hill, in the south of the forest. Beat the small Arzuros it calls: once it is out of honey, it flees."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/19899-monster-hunter-stories-3-all-endangered-monster-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-invasive-monsters-locations-in-monster-hunter-stories-3/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_35",
+      "tip": {"fr": "Chaque espèce menacée se cache dans le repaire d'un monstre invasif. Le battre à la force ne suffit pas : chacun a sa propre faiblesse à trouver pour le faire fuir, puis tu prends l'œuf.", "en": "Each endangered species hides in an invasive monster's den. Beating it by force isn't enough: each has its own weakness to find to make it flee, then you take the egg."},
+      "spoiler": {"fr": "Exemples en Azuria : casse les pattes du Yian Garuga, brûle la tête du Plesioth, et réponds au Seregios avec Perfect Crush, au marteau.", "en": "Examples in Azuria: break the Yian Garuga's legs, burn the Plesioth's head, and answer the Seregios with Perfect Crush, using a hammer."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/19899-monster-hunter-stories-3-all-endangered-monster-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-invasive-monsters-locations-in-monster-hunter-stories-3/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_38",
+      "tip": {"fr": "Relâche toujours la même espèce dans le même habitat : chaque monstre libéré fait monter son rang. Les doublons que tu n'utilises pas servent à ça.", "en": "Keep releasing the same species into the same habitat: each monster you free raises its rank. That's what your unused duplicates are for."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/monster-hunter-stories-3-mutation-system-every-monstie-every-requirement/"},
+        {"name": "VGKami", "url": "https://vgkami.com/monster-hunter-stories-3-eggs-monsties-and-what-comes-after/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_40",
+      "tip": {"fr": "Chaque zone a un élément. Relâche des monstres dans une zone pour faire monter son rang, puis ramasse des œufs sur place : plus le rang est haut, plus ils ont de chances de porter cet élément en second.", "en": "Each area has an element. Release monsters in an area to raise its rank, then collect eggs there: the higher the rank, the better the chance they carry that element as a second one."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/monster-hunter-stories-3-how-to-get-dual-element-monsties-through-habitat-restoration/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/monster-hunter-stories-3-lets-you-restore-habitats-and-cultivate-special-mutated-monsters"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_41",
+      "tip": {"fr": "Les mutations viennent des habitats : relâche des monstres pour faire monter leur rang. Certaines demandent aussi un habitat d'un élément précis ou d'autres monstres au même endroit.", "en": "Mutations come from habitats: release monsters to raise their rank. Some also need a habitat of a given element, or other monsters in the same place."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/monster-hunter-stories-3-mutation-system-every-monstie-every-requirement/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/monster-hunter-stories-3-lets-you-restore-habitats-and-cultivate-special-mutated-monsters"}
+      ]
+    }
+  ]
+}

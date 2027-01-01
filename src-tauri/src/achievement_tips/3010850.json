@@ -1,0 +1,63 @@
+{
+  "appid": 3010850,
+  "game": "Gears of War: E-Day",
+  "checked": "2027-01-01",
+  "hidden": {
+    "Kill_Locust_With_Chainsaw": {"fr": "La tronçonneuse fait brrrrr", "en": "Chainsaw Go Brrrrrrrrr"},
+    "Emergence_Begins": {"fr": "L'Émergence commence", "en": "Emergence Begins"},
+    "We_Must_Improvise": {"fr": "On doit improviser", "en": "We Must Improvise"},
+    "Headache": {"fr": "Plus ils sont gros...", "en": "The Bigger They Are…"},
+    "You_Want_What": {"fr": "Tu veux mettre quoi au bout de ton arme ?!", "en": "You Want What On the Front of a Gun?!"},
+    "Scorched_Legion": {"fr": "La Légion ardente", "en": "The Scorched Legion"},
+    "Got_To_The_Choppa": {"fr": "Tous à l'hélico !", "en": "Got to the Choppa"},
+    "Get_Back_Freak": {"fr": "Dégagez, saloperies à huit pattes !", "en": "Get Back You Eight-legged Freak"},
+    "Double_The_Fall": {"fr": "Bien, la chute n'en sera que plus dure", "en": "Twice the Pride, Double the Fall"},
+    "Harder_They_Fall": {"fr": "... Plus ils tombent de haut", "en": "…The Harder They Fall"},
+    "End_Of_The_Line": {"fr": "Terminus", "en": "End of the Line"},
+    "Good_Bug_Dead_Bug": {"fr": "Un bon insecte, c'est un insecte mort", "en": "The Only Good Bug is a Dead Bug"},
+    "For_My_Boys": {"fr": "Pour mes gars", "en": "For My Boys"},
+    "Nothing_Left_But_Fight": {"fr": "Il ne reste que le combat", "en": "Nothing Left but the Fight"},
+    "Explosive_Indigestion": {"fr": "Indigestion explosive", "en": "Explosive Indigestion"},
+    "Two_Grubs": {"fr": "Deux larves, un fracasse-tripes", "en": "Two Grubs, One Gut-Punch"},
+    "Didnt_Hear_No_Bell": {"fr": "J'ai pas entendu de cloche", "en": "I Didn't Hear No Bell"},
+    "Last_Accident": {"fr": "Jours depuis le dernier incident : 0", "en": "Days Since Last Accident: 0"},
+    "Paybacks_A_Pitch": {"fr": "La vengeance, c'est du lourd", "en": "Payback's A Pitch"},
+    "Okay_Boomer": {"fr": "OK, boomer", "en": "Okay, Boomer."},
+    "Hole_Is_A_Goal": {"fr": "En plein dans le ticker", "en": "Right in the Ticker"},
+    "Crepe_du_Raven": {"fr": "Crêpe du Faucon", "en": "Crepe du Raven"}
+  },
+  "tips": [
+    {
+      "achievement": "Im_The_Map",
+      "tip": {"fr": "Aucun étui rigide à chercher dans l'acte 1 : ils commencent à l'acte 2, surtout dans les grands chapitres ouverts. Quand un message en signale un tout près, maintiens LB : le Tac-Com affiche où il est.", "en": "There are no Hard Cases to look for in act 1: they start in act 2, mostly in the large open chapters. When a message says one is close, hold LB: Tac-Com shows where it is."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/gears-of-war-e-day-how-to-use-tac-com-and-the-map-to-find-collectibles/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/gears-of-war-e-day-how-to-unlock-more-weapon-mod-slots/"}
+      ]
+    },
+    {
+      "achievement": "Memories_From_Eday",
+      "tip": {"fr": "L'acte 1 en cache déjà 13, presque tous à côté du chemin principal : regarde les pièces annexes et les bureaux avant d'avancer. Une fois le chapitre fini, il faut le rejouer pour y revenir.", "en": "Act 1 already hides 13, nearly all off the main path: check side rooms and desks before moving on. Once a chapter is over, you have to replay it to go back."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/gears-of-war-e-day-act-1-collectible-locations-all-13/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/gears-of-war-e-day-act-1-collectibles/"}
+      ]
+    },
+    {
+      "achievement": "Side_Piece",
+      "tip": {"fr": "Ils sont tous dans les grands chapitres ouverts, et le chapitre 2 de l'acte 2 en contient plusieurs à lui seul. Termine-les avant de quitter la zone : la sortie du chapitre ne permet plus de revenir.", "en": "They are all in the large open chapters, and act 2 chapter 2 alone holds several. Finish them before leaving the area: once you leave the chapter you can't come back."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/gears-of-war-e-day-secondary-objectives-and-rewards/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/gears-of-war-e-day-all-secondary-objective-locations/"}
+      ]
+    },
+    {
+      "achievement": "Two_Grubs",
+      "tip": {"fr": "L'arme lance une grenade que tu fais exploser toi-même : garde la gâchette enfoncée après le tir, puis relâche quand elle arrive entre deux ennemis proches.", "en": "The weapon fires a grenade you set off yourself: keep the trigger held after the shot, then release when it gets between two enemies standing close."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/gut-puncher-guide-for-gears-of-war-e-day-location-detonation-and-mods/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/gears-of-war-e-day-gut-puncher-weapon-guide/"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "appid": 379430,
+  "game": "Kingdom Come: Deliverance",
+  "checked": "2027-01-01",
+  "hidden": {
+    "Merciful": {"fr": "Misericordiable", "en": "Merciful"},
+    "BlacksmithsSon": {"fr": "Fiz de fabre", "en": "Blacksmith's Son"},
+    "Cavalier": {"fr": "Galois", "en": "Cavalier"},
+    "Awakening": {"fr": "Esveillement", "en": "Awakening"},
+    "Buddy": {"fr": "Acoint", "en": "Buddy"},
+    "Ginger": {"fr": "Rousselet", "en": "Ginger"},
+    "Runt": {"fr": "Le Haingre", "en": "Runt"},
+    "Monk": {"fr": "Ecclesiastre", "en": "Monk"},
+    "Bastard": {"fr": "Fils de porchas", "en": "Bastard"},
+    "Conqueror": {"fr": "Conquesteur", "en": "Conqueror"},
+    "TalmbergPreparation": {"fr": "Talmbergeois", "en": "Talmberger"},
+    "Firestarter": {"fr": "Ardeor", "en": "Firestarter"},
+    "Sinner": {"fr": "Peccator", "en": "Sinner"},
+    "PlagueDoctor": {"fr": "Fisicien", "en": "Plague Doctor"},
+    "McLovin": {"fr": "Garçonier", "en": "McLovin"},
+    "Casanova": {"fr": "Escoupeur", "en": "Casanova"},
+    "Judas": {"fr": "Traïtel", "en": "Judas"},
+    "Freud": {"fr": "Enquereor", "en": "Freud"},
+    "MasterHuntsman": {"fr": "Mestre veneur", "en": "Master Huntsman"},
+    "RobberBaron": {"fr": "Nobile marpaut", "en": "Robber Baron"},
+    "EnoughRope": {"fr": "Rescorreor", "en": "Spoilsport"},
+    "BadTrip": {"fr": "Diablier", "en": "Bad Trip"},
+    "Virgin": {"fr": "Pucelet", "en": "Virgin"},
+    "KingdomDidNotCome": {"fr": "Vous avez connu la délivrance", "en": "Kingdom Did Not Come"},
+    "TrialAndError": {"fr": "Méthode empirique", "en": "Trial-and-Error"},
+    "FriendsWithoutBenefits": {"fr": "Bienfaits de l'amitié", "en": "Friends without Benefits"},
+    "TrueFriend": {"fr": "Ami sincère", "en": "True Friend"},
+    "Wingman": {"fr": "Ailier", "en": "Wingman"},
+    "ICanStop": {"fr": "J'arrête quand je veux", "en": "I Can Quit Anytime"},
+    "GhostOfCapon": {"fr": "Fantôme du seigneur Capon", "en": "Lord Capon's Ghost"},
+    "RevenantOfLedechko": {"fr": "Revenant de Ledetchko", "en": "Ledetchko Revenant"},
+    "ChristianBurial": {"fr": "Sépulture chrétienne", "en": "Christian Burial"},
+    "NotSoChristianBurial": {"fr": "Sépulture pas si chrétienne", "en": "Not-so-Christian Burial"},
+    "Tracker": {"fr": "Pisteur", "en": "Tracker"},
+    "Chivalrous": {"fr": "Âme chevaleresque", "en": "Chivalrous Soul"},
+    "PinkyPromis": {"fr": "Croix de bois croix de fer", "en": "Pinky Promise"},
+    "Torture": {"fr": "Tailleur Ambroise", "en": "Torturer"},
+    "MercenarysHonor": {"fr": "Honneur de mercenaire", "en": "Mercenary's Honour"},
+    "GameIsOver": {"fr": "Fin de partie", "en": "Game Over"},
+    "LostTrinket": {"fr": "Accessoire perdu", "en": "Lost Trinket"},
+    "Saviour": {"fr": "Sauveur", "en": "Saviour"},
+    "DieByTheSplinter": {"fr": "Mort par écharde", "en": "Death by Splinter"},
+    "BadGirl": {"fr": "Fille indigne", "en": "Bad Girl"},
+    "OneJob": {"fr": "Tu n'avais pas quelque chose à faire ?", "en": "You had one job!"},
+    "ASoulSaved": {"fr": "Ange de miséricorde", "en": "Angel of Mercy"},
+    "ClergyBoy": {"fr": "Chouchou de l'inquisition", "en": "Cleric's Pet"}
+  },
+  "tips": [
+    {
+      "achievement": "EdwardKelly",
+      "tip": {"fr": "Respecte l'ordre et les temps de chaque recette : un écart suffit à la rater. L'antidote est simple : 2 chardons bouillis deux tours dans l'eau, 1 ortie un tour de plus, puis 1 charbon de bois à la fin.", "en": "Follow the order and timing of each recipe: one slip ruins it. The antidote is a simple one: 2 thistles boiled for two turns in water, 1 nettle for one more turn, then 1 charcoal at the end."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6820-kingdom-come-deliverance-alchemy-recipes-potion-list-ingredients-what-they-do-and-how-to-brew-them"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/139474/article/kingdom-come-deliverance-all-alchemy-potion-recipes-list-crafting-guide/"}
+      ]
+    },
+    {
+      "achievement": "Thief",
+      "tip": {"fr": "Trouve vite un receleur : les marchands ordinaires se méfient des objets volés. Le premier se débloque par une quête, tôt dans le jeu.", "en": "Find a fence early: ordinary merchants are wary of stolen goods. The first one is unlocked by a quest, early in the game."},
+      "spoiler": {"fr": "Le meunier Peshek, près de Rattay, achète tes vols une fois sa quête « The Good Thief » (nom anglais) finie : rembourse ta dette en volant la bague, pas en argent.", "en": "Miller Peshek, near Rattay, buys your stolen goods once his quest \"The Good Thief\" is done: repay your debt by stealing the ring, not with money."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6787-kingdom-come-deliverance-selling-stolen-goods-how-to-sell-stolen-items-plus-finding-a-spade-for-the-good-thief-quest"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/138675/article/kingdom-come-deliverance-5-tips-to-help-you-get-cash-early-gold-guide/"}
+      ]
+    }
+  ]
+}

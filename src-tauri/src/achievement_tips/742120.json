@@ -1,0 +1,67 @@
+{
+  "appid": 742120,
+  "game": "DRAGON QUEST XI",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_TROPHY_01": {"fr": "Passage à l'âge adulte", "en": "Coming of Age"},
+    "ACH_TROPHY_02": {"fr": "L'aventure vous attend !", "en": "Adventure Awaits!"},
+    "ACH_TROPHY_03": {"fr": "Il était moins une", "en": "A Close Call"},
+    "ACH_TROPHY_04": {"fr": "Le pouvoir de l'Éclairé", "en": "The Power of the Luminary"},
+    "ACH_TROPHY_05": {"fr": "En territoire inconnu", "en": "Terra Incognita"},
+    "ACH_TROPHY_06": {"fr": "L'élu de l'Yggdrasil", "en": "Yggdrasil's Chosen"},
+    "ACH_TROPHY_07": {"fr": "Doublure parfaite", "en": "Out-Stand-In"},
+    "ACH_TROPHY_08": {"fr": "Vers de nouveaux horizons", "en": "New Horizons"},
+    "ACH_TROPHY_09": {"fr": "Champion incontesté d'Elréa", "en": "Undisputed Champion of Erdrea"},
+    "ACH_TROPHY_10": {"fr": "Le grand bleu", "en": "Wild Blue Yonder"},
+    "ACH_TROPHY_11": {"fr": "Fresque funeste", "en": "Dark Art"},
+    "ACH_TROPHY_12": {"fr": "Des larmes dans la mer", "en": "Sea-Crossed Lovers"},
+    "ACH_TROPHY_13": {"fr": "Brise-glace", "en": "Ice-Breaker"},
+    "ACH_TROPHY_14": {"fr": "L'Arbre du Monde", "en": "The World Tree"},
+    "ACH_TROPHY_15": {"fr": "Une étincelle d'espoir", "en": "A Spark Still Shines"},
+    "ACH_TROPHY_16": {"fr": "Soleil du rempart", "en": "Best of the Bastion"},
+    "ACH_TROPHY_17": {"fr": "Un disciple à la hauteur", "en": "A Disciple Worthy of the Name"},
+    "ACH_TROPHY_18": {"fr": "Soldat du sourire", "en": "Soldier of Smile"},
+    "ACH_TROPHY_19": {"fr": "Maître des mers", "en": "Bigger Fish to Fry"},
+    "ACH_TROPHY_20": {"fr": "Chevalier apaisé", "en": "Knight of the Living Dread"},
+    "ACH_TROPHY_21": {"fr": "Sauvetage au casino", "en": "Beating the House"},
+    "ACH_TROPHY_22": {"fr": "Réconciliation fraternelle", "en": "Sibling Revivalry"},
+    "ACH_TROPHY_23": {"fr": "Invocation musicale", "en": "The Loveliest Catch"},
+    "ACH_TROPHY_24": {"fr": "Le héros du sauna", "en": "Hot Spring Hero"},
+    "ACH_TROPHY_25": {"fr": "Prêts pour l'affrontement", "en": "Ready as We'll Ever Be"},
+    "ACH_TROPHY_26": {"fr": "Sauveur d'Elréa", "en": "Saviour of All Erdrea"},
+    "ACH_TROPHY_27": {"fr": "Une décision capitale", "en": "A Momentous Decision"},
+    "ACH_TROPHY_28": {"fr": "L'affrontement final", "en": "The Final Fight"},
+    "ACH_TROPHY_29": {"fr": "Maître des cieux", "en": "Master of the Skies"},
+    "ACH_TROPHY_30": {"fr": "Les Combattants de la destinée", "en": "Echoes of an Elusive Age"},
+    "ACH_TROPHY_57": {"fr": "Jusqu'à ce que la mort nous sépare", "en": "Till Death Do Us Part"},
+    "ACH_TROPHY_58": {"fr": "Grand angoissé", "en": "Worrywart"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_TROPHY_36",
+      "tip": {"fr": "Beaucoup de tenues ne s'achètent pas : il faut trouver la recette, souvent en récompense d'une quête, puis les forger.", "en": "Many outfits cannot be bought: you must find the recipe, often as a quest reward, then forge them."},
+      "spoiler": {"fr": "Certaines recettes et tenues n'existent que dans l'après-jeu : inutile de viser la collection complète avant le générique.", "en": "Some recipes and outfits only exist in the post-game: no point in aiming for the full set before the credits."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/7757-dragon-quest-xi-s-costumes-guide-list-of-all-costumes-for-dedicated-follower-of-fashion-for-switchdefinitive-editions"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/162204/article/dragon-quest-11-how-to-find-every-special-costume-secret-customization-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_TROPHY_41",
+      "tip": {"fr": "Garde cette épée pour l'après-générique : sa recette ne s'obtient qu'à ce moment-là. Mets de côté tout l'orichalque que tu trouves, il en faut plusieurs morceaux.", "en": "Leave this sword for after the credits: its recipe can only be obtained then. Set aside all the orichalcum you find, you need several pieces."},
+      "spoiler": {"fr": "La recette vient des épreuves de l'après-jeu : bats un boss en peu de tours et souhaite une arme puissante. Une autre épée s'achète à Yotto, quelques jours après avoir vendu un orichalque à l'homme devant la boutique.", "en": "The recipe comes from the post-game trials: beat a boss in few turns and wish for a powerful weapon. Another sword is bought in Hotto, a few days after selling an orichalcum to the man outside the shop."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/7729-dragon-quest-xi-s-swordsmith-of-light-guide-how-to-make-one-of-the-best-weapons-in-the-game"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/162318/article/dragon-quest-11-how-to-get-the-best-sword-in-the-game-supreme-sword-of-light-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_TROPHY_53",
+      "tip": {"fr": "Sauvegarde avant d'entrer au casino, et recharge si tu perds trop. Pour gagner sans effort, prends les machines à sous gluant : leur mode métal peut rapporter gros.", "en": "Save before entering the casino, and reload if you lose too much. To win without effort, use the slime slot machines: their metal mode can pay big."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/7753-dragon-quest-xi-s-casino-guide-how-to-get-rich-fast-or-go-broke"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/162135/article/dragon-quest-11-all-the-best-ways-to-earn-gold-easy-cash-farming-guide/"}
+      ]
+    }
+  ]
+}

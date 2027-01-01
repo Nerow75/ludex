@@ -1,0 +1,36 @@
+{
+  "appid": 1151340,
+  "game": "Fallout 76",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "ACHIEVEMENT_50",
+      "tip": {"fr": "Ce qu'il faut réunir pour la fin change chaque semaine : rassemble tout puis termine dans la même semaine.", "en": "What you need to gather for the end changes every week: collect everything and finish within the same week."},
+      "spoiler": {"fr": "Ce sont les morceaux de code d'un silo, pris sur des officiers calcinés (Scorched Officers), et une carte d'accès nucléaire. Une fois le code déchiffré, entre dans le silo bien équipé.", "en": "They are the code pieces of one silo, taken from Scorched Officers, and a nuclear keycard. Once the code is deciphered, enter the silo well equipped."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/fallout-76-guide-how-to-launch-a-nuke-and-purify-water"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/165511/article/fallout-76-how-to-launch-nukes-nuclear-silo-launch-codes-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8002-fallout-76-nuke-guide-how-to-join-the-enclave-crack-the-code-and-fire-off-a-nuke"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_59",
+      "tip": {"fr": "L'or s'obtient après l'histoire de Wastelanders. Les quêtes du jour et les événements publics donnent des bons du Trésor, à échanger dans les distributeurs d'or : passe-y chaque jour, leur réserve est limitée.", "en": "Bullion comes after the Wastelanders story. Daily quests and public events give Treasury Notes, traded at gold vending machines: drop by every day, their stock is limited."},
+      "spoiler": {"fr": "Smiley, à l'étage du Wayward, vend aussi des lingots contre des capsules, avec une limite par semaine.", "en": "Smiley, upstairs at The Wayward, also sells bullion for caps, with a weekly limit."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/fallout-76-wastelanders-guide-how-to-farm-reputation-and-gold-bullion-and-spawn-the-wendigo-colossus"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/196885/article/fallout-76-wastelanders-how-to-max-faction-rep-earn-the-most-gold-bullion-end-game-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_60",
+      "tip": {"fr": "L'or s'obtient après l'histoire de Wastelanders. Les quêtes du jour et les événements publics donnent des bons du Trésor, à échanger dans les distributeurs d'or : passe-y chaque jour, leur réserve est limitée.", "en": "Bullion comes after the Wastelanders story. Daily quests and public events give Treasury Notes, traded at gold vending machines: drop by every day, their stock is limited."},
+      "spoiler": {"fr": "Smiley, à l'étage du Wayward, vend aussi des lingots contre des capsules, avec une limite par semaine.", "en": "Smiley, upstairs at The Wayward, also sells bullion for caps, with a weekly limit."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/fallout-76-wastelanders-guide-how-to-farm-reputation-and-gold-bullion-and-spawn-the-wendigo-colossus"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/196885/article/fallout-76-wastelanders-how-to-max-faction-rep-earn-the-most-gold-bullion-end-game-guide/"}
+      ]
+    }
+  ]
+}

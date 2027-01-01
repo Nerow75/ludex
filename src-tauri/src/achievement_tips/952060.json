@@ -1,0 +1,140 @@
+{
+  "appid": 952060,
+  "game": "Resident Evil 3",
+  "checked": "2027-01-01",
+  "hidden": {
+    "NEW_ACHIEVEMENT_1_1": {"fr": "Réveil difficile", "en": "First Escape"},
+    "NEW_ACHIEVEMENT_1_2": {"fr": "Vas-y, dans le métro", "en": "Somebody to Lean On"},
+    "NEW_ACHIEVEMENT_1_3": {"fr": "Changer d'air", "en": "Escape from the City"},
+    "NEW_ACHIEVEMENT_1_4": {"fr": "Je sais pas ce que j'ai", "en": "I Don't Feel So Good"},
+    "NEW_ACHIEVEMENT_1_5": {"fr": "Tu peux pas test", "en": "Dominator"},
+    "NEW_ACHIEVEMENT_1_9": {"fr": "Laisse béton", "en": "Nemesis Down"},
+    "NEW_ACHIEVEMENT_1_10": {"fr": "Retour de flamme", "en": "Nemesis Down?"},
+    "NEW_ACHIEVEMENT_1_12": {"fr": "Appel d'urgence", "en": "The Carlos Express"},
+    "NEW_ACHIEVEMENT_1_13": {"fr": "Breaking Brad", "en": "An Unfortunate End"},
+    "NEW_ACHIEVEMENT_1_14": {"fr": "Super flic", "en": "Jill Valentine"},
+    "NEW_ACHIEVEMENT_1_15": {"fr": "Urgences saturées", "en": "I Need a Hero"},
+    "NEW_ACHIEVEMENT_1_16": {"fr": "Près du danger", "en": "The Pursuer"},
+    "NEW_ACHIEVEMENT_1_18": {"fr": "Nemesis, le retour", "en": "Nemesis Down!?"},
+    "NEW_ACHIEVEMENT_1_19": {"fr": "Nemesis, le retour de la revanche", "en": "Nemesis Down!!!"},
+    "NEW_ACHIEVEMENT_1_23": {"fr": "Où est Charlie ?", "en": "Goodbye, Charlie!"},
+    "NEW_ACHIEVEMENT_1_28": {"fr": "La fin du cauchemar", "en": "Conqueror"}
+  },
+  "tips": [
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_5",
+      "tip": {"fr": "Garde tes points de boutique pour une arme aux munitions infinies : c'est elle qui fait la différence dans les modes les plus durs.", "en": "Save your shop points for an infinite ammo weapon: it is what makes the difference in the hardest modes."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/195905/article/resident-evil-3-remake-buy-these-items-to-make-nightmare-inferno-runs-easy-shop-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/7284-resident-evil-3.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_7",
+      "tip": {"fr": "La première amélioration facile est dans un coffre du centre-ville, à l'étage de l'immeuble en face de la pharmacie.", "en": "The first easy upgrade is in a downtown safe, upstairs in the building opposite the pharmacy."},
+      "spoiler": {"fr": "C'est un viseur pour le pistolet.", "en": "It is a dot sight for the handgun."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/195717/article/resident-evil-3-remake-all-weapon-upgrade-locations-gun-parts-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-3-all-gun-upgrade-locations"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_8",
+      "tip": {"fr": "La première sacoche est dans la salle de contrôle de la sous-station électrique, sur ton chemin.", "en": "The first hip pouch is in the control room of the power substation, on your way."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/195716/article/resident-evil-3-remake-all-hip-pouch-locations-inventory-expansion-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-3-all-hip-pouch-locations"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_9",
+      "tip": {"fr": "Il ne meurt pas à ce stade, mais il se met à genoux après assez de dégâts et lâche alors une caisse.", "en": "He does not die at this point, but he drops to one knee after enough damage and then leaves a box."},
+      "spoiler": {"fr": "Il en lâche une après le retour du courant dans la sous-station, et une autre après le réglage du trajet du métro.", "en": "He drops one after power is back at the substation, and another after the subway route is set."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/195717/article/resident-evil-3-remake-all-weapon-upgrade-locations-gun-parts-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-3-all-gun-upgrade-locations"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-3-can-you-kill-nemesis"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_11",
+      "tip": {"fr": "Il y a trois gemmes : une rouge, une verte et une bleue. Les placer donne des récompenses utiles, dont une sacoche.", "en": "There are three gems: one red, one green and one blue. Placing them gives useful rewards, including a hip pouch."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/195717/article/resident-evil-3-remake-all-weapon-upgrade-locations-gun-parts-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-3-all-gun-upgrade-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/195716/article/resident-evil-3-remake-all-hip-pouch-locations-inventory-expansion-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-3-all-hip-pouch-locations"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_14",
+      "tip": {"fr": "Garde tes points de boutique pour une arme aux munitions infinies : c'est elle qui fait la différence dans les modes les plus durs.", "en": "Save your shop points for an infinite ammo weapon: it is what makes the difference in the hardest modes."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/195905/article/resident-evil-3-remake-buy-these-items-to-make-nightmare-inferno-runs-easy-shop-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/7284-resident-evil-3.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_20",
+      "tip": {"fr": "La première est dans la station de métro où tu arrives au début de l'aventure : avant de suivre ton guide, fais demi-tour et cherche près des distributeurs.", "en": "The first one is in the subway station you reach early on: before following your guide, turn around and look near the vending machines."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/195821/article/resident-evil-3-remake-all-20-mr-charlie-locations-collectibles-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-3-all-charlie-doll-locations"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_23",
+      "tip": {"fr": "Il y en a 20 dans toute l'aventure.", "en": "There are 20 across the whole adventure."},
+      "spoiler": {"fr": "Neuf jusqu'à la fin du centre-ville, deux au commissariat, deux dans les tunnels et à leur sortie, quatre à l'hôpital, trois dans les souterrains. Facile à rater : juste avant d'entrer au commissariat, pense à regarder dehors.", "en": "Nine up to the end of downtown, two at the police station, two in the tunnels and at their exit, four at the hospital, three underground. Easy to miss: right before entering the police station, look around outside."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/195821/article/resident-evil-3-remake-all-20-mr-charlie-locations-collectibles-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-3-all-charlie-doll-locations"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_25",
+      "tip": {"fr": "Il faut tout ouvrir dans la même partie. Trois coffres et deux casiers demandent un code, le reste s'ouvre avec le crochet.", "en": "You have to open everything in a single run. Three safes and two lockers need a code, the rest opens with the lock pick."},
+      "spoiler": {"fr": "Centre-ville : gauche 9, droite 3, gauche 7. Commissariat, bureau ouest : gauche 9, droite 15, gauche 7. Casiers : CAP dans les douches, DCM au dernier étage. Hôpital, infirmerie : droite 9, gauche 3.", "en": "Downtown: left 9, right 3, left 7. Police station, west office: left 9, right 15, left 7. Lockers: CAP in the showers, DCM on the third floor. Hospital, nurses' station: right 9, left 3."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/195753/article/resident-evil-3-remake-how-to-open-every-optional-lock-safe-code-solutions-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-3-all-safe-codes-and-locker-combinations"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/safe-codes-resident-evil-3-remake/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_27",
+      "tip": {"fr": "Finis d'abord une partie tranquille : elle ouvre la boutique du menu. Ses objets qui montent l'attaque, puis une arme aux munitions infinies, rendent une partie rapide bien plus simple.", "en": "Finish a relaxed run first: it opens the shop in the menu. Its items that raise your attack, then a weapon with infinite ammo, make a fast run much easier."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/195905/article/resident-evil-3-remake-buy-these-items-to-make-nightmare-inferno-runs-easy-shop-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-3-all-shop-unlocks"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/7284-resident-evil-3.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_28",
+      "tip": {"fr": "Garde tes points de boutique pour une arme aux munitions infinies : c'est elle qui fait la différence dans les modes les plus durs.", "en": "Save your shop points for an infinite ammo weapon: it is what makes the difference in the hardest modes."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/195905/article/resident-evil-3-remake-buy-these-items-to-make-nightmare-inferno-runs-easy-shop-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/7284-resident-evil-3.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_29",
+      "tip": {"fr": "Finis d'abord une partie tranquille : elle ouvre la boutique du menu. Ses objets qui montent l'attaque, puis une arme aux munitions infinies, rendent une partie rapide bien plus simple.", "en": "Finish a relaxed run first: it opens the shop in the menu. Its items that raise your attack, then a weapon with infinite ammo, make a fast run much easier."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/195905/article/resident-evil-3-remake-buy-these-items-to-make-nightmare-inferno-runs-easy-shop-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-3-all-shop-unlocks"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/7284-resident-evil-3.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_32",
+      "tip": {"fr": "Finis d'abord une partie tranquille : elle ouvre la boutique du menu. Ses objets qui montent l'attaque, puis une arme aux munitions infinies, rendent une partie rapide bien plus simple.", "en": "Finish a relaxed run first: it opens the shop in the menu. Its items that raise your attack, then a weapon with infinite ammo, make a fast run much easier."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/195905/article/resident-evil-3-remake-buy-these-items-to-make-nightmare-inferno-runs-easy-shop-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-3-all-shop-unlocks"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/7284-resident-evil-3.html"}
+      ]
+    }
+  ]
+}

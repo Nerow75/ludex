@@ -1,0 +1,40 @@
+{
+  "appid": 1777620,
+  "game": "Soul Hackers 2",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "ACHIEVEMENT_13",
+      "tip": {"fr": "Vise deux parties : la Nouvelle partie + ajoute des requêtes qui n'existent pas dans la première.", "en": "Plan for two runs: New Game Plus adds requests that do not exist in the first one."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/13175-soul-hackers-2-new-game-plus-what-carries-over-into-a-second-playthrough"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/soul-hackers-2-guide-new-game-plus/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_33",
+      "tip": {"fr": "Les améliorations de COMP peuvent passer en Nouvelle partie +, tout comme ton argent, si tu les coches dans l'écran de transfert. Tu continues alors là où tu t'étais arrêté.", "en": "COMP upgrades can carry over to New Game Plus, and so can your money, if you tick them on the transfer screen. You then pick up where you stopped."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/13175-soul-hackers-2-new-game-plus-what-carries-over-into-a-second-playthrough"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/soul-hackers-2-guide-new-game-plus/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_41",
+      "tip": {"fr": "Le Compendium et les fusions débloquées peuvent passer en Nouvelle partie +, à condition de les choisir dans l'écran de transfert. Finis-le donc sur deux parties.", "en": "The Compendium and the fusions you unlocked can carry over to New Game Plus, as long as you pick them on the transfer screen. So complete it over two runs."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/13175-soul-hackers-2-new-game-plus-what-carries-over-into-a-second-playthrough"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/soul-hackers-2-guide-new-game-plus/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_45",
+      "tip": {"fr": "Les plats déjà goûtés restent comptés en Nouvelle partie + : pas besoin d'en goûter trente dans la même partie.", "en": "Meals you already tasted still count in New Game Plus: no need to taste thirty in the same run."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/13175-soul-hackers-2-new-game-plus-what-carries-over-into-a-second-playthrough"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/soul-hackers-2-guide-new-game-plus/"}
+      ]
+    }
+  ]
+}

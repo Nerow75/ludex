@@ -1,0 +1,125 @@
+{
+  "appid": 1203620,
+  "game": "Enshrouded",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACHI_b2b2cc0e-bbba-415c-8080-ff0cae4c606b": {"fr": "Une nouvelle étoile polaire", "en": "A new North Star"}
+  },
+  "tips": [
+    {
+      "achievement": "ACHI_3bf8c19a-da15-4e56-9c37-9360c31c2333",
+      "tip": {"fr": "Emporte une hache : une fois le gardien vaincu, il faut encore couper la racine rouge. Avant de descendre, active la balise de retour : elle remet à zéro ton temps dans le brouillard.", "en": "Bring an axe: once the guardian is beaten, you still have to chop the red root. Before going down, use the return beacon: it refills your time in the fog."},
+      "spoiler": {"fr": "La balise est en haut du grand escalier est du puits, et le trou qui mène au gardien est juste derrière.", "en": "The beacon is at the top of the large eastern staircase of the well, and the pit leading to the guardian is right behind it."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/enshrouded-how-to-beat-fell-thunderbrute/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/clear-the-elixir-well-in-enshrouded-full-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "ACHI_3c075214-f87e-48b8-b72a-c7833d57118e",
+      "tip": {"fr": "Cinq pierres suffisent pour le fabriquer.", "en": "Five stones are enough to craft it."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/strengthen-and-upgrade-flame-altar-in-enshrouded/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/enshrouded-how-to-build-and-place-your-first-flame-altar/"}
+      ]
+    },
+    {
+      "achievement": "ACHI_bd29a8fc-25de-4d8a-8522-fe1e94cf38a4",
+      "tip": {"fr": "Fabrique-le à l'établi avec 8 bois du Shroud, 2 fourrures, 2 ficelles et 2 spores. Le bois se coupe sur les arbres morts, dans le brouillard.", "en": "Craft it at the workbench with 8 Shroud Wood, 2 Animal Fur, 2 String and 2 Shroud Spores. The wood comes from dead trees, down in the fog."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/enshrouded-how-to-get-a-glider/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/enshrouded-1-0-how-to-get-the-glider-and-its-upgrades/"}
+      ]
+    },
+    {
+      "achievement": "ACHI_ad0f5f62-d12c-4f22-99bd-6500fc1dea64",
+      "tip": {"fr": "Fabrique-le à l'établi avec 4 morceaux de métal, 7 ficelles et 10 spores. Les spores tombent des ennemis du brouillard.", "en": "Craft it at the workbench with 4 Metal Scraps, 7 String and 10 Shroud Spores. Spores drop from enemies in the fog."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-grappling-hook-enshrouded/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/enshrouded-1-0-how-to-get-the-grappling-hook-and-the-improved-hook/"}
+      ]
+    },
+    {
+      "achievement": "ACHI_b9c50cda-271c-4a4f-a423-c7667452503f",
+      "tip": {"fr": "Le premier ne se fabrique pas : il se trouve dans un coffre. Le charpentier peut en faire d'autres ensuite.", "en": "The first one is not crafted: it is found in a chest. The carpenter can make more afterwards."},
+      "spoiler": {"fr": "Le coffre est au Temple du soleil (Sun Temple), dans les Friches attisées, tout près du sommet.", "en": "The chest is in the Sun Temple, in the Kindlewastes, near the top."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/enshrouded-how-to-get-a-glider/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/enshrouded-how-to-get-the-best-glider-ghost-glider/"}
+      ]
+    },
+    {
+      "achievement": "ACHI_670f5c41-0834-401c-8d3f-ef8f80b9d93d",
+      "tip": {"fr": "Extraire du minerai rapporte aussi de l'expérience, sans grand risque. Avance l'histoire, découvre de nouveaux lieux, puis mine entre deux quêtes.", "en": "Mining ore also gives experience, with little risk. Push the story, discover new places, and mine between quests."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/level-up-fast-in-enshrouded/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/enshrouded-guide-how-to-level-up-fast"}
+      ]
+    },
+    {
+      "achievement": "ACHI_e915dda6-87f6-42c6-8fde-b61b66215fb6",
+      "tip": {"fr": "Extraire du minerai rapporte aussi de l'expérience, sans grand risque. Avance l'histoire, découvre de nouveaux lieux, puis mine entre deux quêtes.", "en": "Mining ore also gives experience, with little risk. Push the story, discover new places, and mine between quests."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/level-up-fast-in-enshrouded/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/enshrouded-guide-how-to-level-up-fast"}
+      ]
+    },
+    {
+      "achievement": "ACHI_36add8fa-6f4b-4fc4-9b32-a442600f75c2",
+      "tip": {"fr": "Extraire du minerai rapporte aussi de l'expérience, sans grand risque. Avance l'histoire, découvre de nouveaux lieux, puis mine entre deux quêtes.", "en": "Mining ore also gives experience, with little risk. Push the story, discover new places, and mine between quests."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/level-up-fast-in-enshrouded/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/enshrouded-guide-how-to-level-up-fast"}
+      ]
+    },
+    {
+      "achievement": "ACHI_f471903a-7c5f-4850-9272-cced5be79cec",
+      "tip": {"fr": "Emporte une hache : une fois le gardien vaincu, il faut encore couper la racine rouge. Avant de descendre, active la balise de retour : elle remet à zéro ton temps dans le brouillard.", "en": "Bring an axe: once the guardian is beaten, you still have to chop the red root. Before going down, use the return beacon: it refills your time in the fog."},
+      "spoiler": {"fr": "La balise est en haut du grand escalier est du puits, et le trou qui mène au gardien est juste derrière.", "en": "The beacon is at the top of the large eastern staircase of the well, and the pit leading to the guardian is right behind it."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/enshrouded-how-to-beat-fell-thunderbrute/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/clear-the-elixir-well-in-enshrouded-full-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "ACHI_301de1cc-2d52-4177-9f41-eaed5cb79976",
+      "tip": {"fr": "Extraire du minerai rapporte aussi de l'expérience, sans grand risque. Avance l'histoire, découvre de nouveaux lieux, puis mine entre deux quêtes.", "en": "Mining ore also gives experience, with little risk. Push the story, discover new places, and mine between quests."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/level-up-fast-in-enshrouded/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/enshrouded-guide-how-to-level-up-fast"}
+      ]
+    },
+    {
+      "achievement": "ACHI_a285ea4b-2cbc-4b72-ade3-510634c7605c",
+      "tip": {"fr": "Extraire du minerai rapporte aussi de l'expérience, sans grand risque. Avance l'histoire, découvre de nouveaux lieux, puis mine entre deux quêtes.", "en": "Mining ore also gives experience, with little risk. Push the story, discover new places, and mine between quests."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/level-up-fast-in-enshrouded/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/enshrouded-guide-how-to-level-up-fast"}
+      ]
+    },
+    {
+      "achievement": "ACHI_9b98e763-dba3-4722-8ed7-3fd42eb95100",
+      "tip": {"fr": "Extraire du minerai rapporte aussi de l'expérience, sans grand risque. Avance l'histoire, découvre de nouveaux lieux, puis mine entre deux quêtes.", "en": "Mining ore also gives experience, with little risk. Push the story, discover new places, and mine between quests."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/level-up-fast-in-enshrouded/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/enshrouded-guide-how-to-level-up-fast"}
+      ]
+    },
+    {
+      "achievement": "ACHI_6e3b6d3c-4372-4a12-a3ea-b354e1ef1ee9",
+      "tip": {"fr": "Extraire du minerai rapporte aussi de l'expérience, sans grand risque. Avance l'histoire, découvre de nouveaux lieux, puis mine entre deux quêtes.", "en": "Mining ore also gives experience, with little risk. Push the story, discover new places, and mine between quests."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/level-up-fast-in-enshrouded/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/enshrouded-guide-how-to-level-up-fast"}
+      ]
+    },
+    {
+      "achievement": "ACHI_acd451ea-579a-442f-8b49-eccfee01d4ec",
+      "tip": {"fr": "Extraire du minerai rapporte aussi de l'expérience, sans grand risque. Avance l'histoire, découvre de nouveaux lieux, puis mine entre deux quêtes.", "en": "Mining ore also gives experience, with little risk. Push the story, discover new places, and mine between quests."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/level-up-fast-in-enshrouded/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/enshrouded-guide-how-to-level-up-fast"}
+      ]
+    }
+  ]
+}

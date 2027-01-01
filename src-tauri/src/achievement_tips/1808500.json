@@ -1,0 +1,58 @@
+{
+  "appid": 1808500,
+  "game": "ARC Raiders",
+  "checked": "2027-01-01",
+  "hidden": {
+    "Misc06": {"fr": "Sans retour", "en": "No Going Back"},
+    "Misc07": {"fr": "Complètement largué", "en": "Just Dropping In"},
+    "Misc09": {"fr": "À plus... ou pas", "en": "See You Never"},
+    "Misc11": {"fr": "Au sommet du monde", "en": "Top of the World"},
+    "PvE04": {"fr": "La mort venue du ciel", "en": "Death From Above"},
+    "PvP02": {"fr": "Naissance d'une vendetta", "en": "A Vendetta Is Born"},
+    "PvP07": {"fr": "L'ennemi de mon ennemi", "en": "Enemy of My Enemy"}
+  },
+  "tips": [
+    {
+      "achievement": "PvE10",
+      "tip": {"fr": "Le Mouchard n'a pas de blindage. Abats-le vite : une fois l'alerte donnée, il appelle des renforts puis s'enfuit dans le ciel. Vise ses propulseurs, il s'écrase quand il en perd plusieurs.", "en": "The Snitch has no armor. Shoot it down fast: once the alarm is raised, it calls reinforcements then escapes into the sky. Aim for its thrusters, it crashes when it loses several."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/arc-raiders-snitch-weak-spots-and-the-fastest-ways-to-kill-it/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/arc-raiders-how-to-get-snitch-scanners-farming-trifecta-quest-guide/"}
+      ]
+    },
+    {
+      "achievement": "Expl05",
+      "tip": {"fr": "Il te faut une clé de trappe Raider. Shani en vend pour 9 000 pièces à partir du niveau 12, et tu peux aussi en fabriquer. Sur la carte, la trappe a le symbole d'extraction, mais sans compte à rebours.", "en": "You need a Raider Hatch Key. Shani sells one for 9,000 coins from level 12, and you can also craft them. On the map, the hatch has the extraction icon but no countdown."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/arc-raiders-hatch-keys-how-to-get-them-and-when-to-use-them/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/arc-raiders-how-to-get-raider-hatch-key-safe-extraction-guide/"}
+      ]
+    },
+    {
+      "achievement": "Misc02",
+      "tip": {"fr": "Une fois à terre, tu peux encore ramper jusque dans l'ascenseur et utiliser sa console. Appelle-le avant le combat et reste tout près : il suffit d'être dedans quand il part.", "en": "Once downed, you can still crawl into the elevator and use its console. Call it before the fight and stay close: you only need to be inside when it leaves."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/arc-raiders-extraction-elevators-hatches-and-timers-explained/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-extract-arc-raiders-normal-raider-hatch-guide/"}
+      ]
+    },
+    {
+      "achievement": "Misc07",
+      "tip": {"fr": "Inutile d'attendre un coup de chance : tu peux provoquer la situation toi-même.", "en": "No need to wait for luck: you can trigger the situation yourself."},
+      "spoiler": {"fr": "Cherche une borne d'appel, un grand mât fin avec une antenne et une lumière. Elle n'apparaît sur la carte que de près. Appelle le largage et reste là où il tombe.", "en": "Look for a call station, a tall thin pole with an antenna and a light. It only shows on the map up close. Call the drop and stand where it lands."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/arc-raiders-supply-drops-how-to-find-call-stations-and-loot-safely/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/arc-raiders-how-to-get-supply-drops-locations-a-better-use-quest-guide/"}
+      ]
+    },
+    {
+      "achievement": "PvP07",
+      "tip": {"fr": "Un objet laissé par un petit ennemi volant permet d'attirer les machines où tu veux.", "en": "An item dropped by a small flying enemy lets you bring the machines wherever you want."},
+      "spoiler": {"fr": "Abats un Mouchard (Snitch) pour récupérer son scanner, puis lance-le aux pieds d'un autre Raider : les renforts ARC arrivent sur lui.", "en": "Shoot down a Snitch to get its scanner, then throw it at another Raider's feet: the ARC reinforcements land on them."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/arc-raiders-snitch-explained-avoid-alarms-and-use-its-scanner/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/arc-raiders-how-to-get-snitch-scanners-farming-trifecta-quest-guide/"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "appid": 1374490,
+  "game": "RuneScape: Dragonwilds",
+  "checked": "2027-01-01",
+  "hidden": {
+    "DefeatVelgar": {"fr": "Tueur de dragons", "en": "Dragon Slayer"},
+    "DefeatImaru": {"fr": "Les Hauts des Morts-vivants", "en": "Withering Heights"},
+    "DefeatBlackKnightTitan": {"fr": "Forteresse des chevaliers noirs", "en": "Black Knight's Fortress"},
+    "DefeatUmbralSandsBoss": {"fr": "Sables ardents", "en": "Scorching Sands"},
+    "Brynmoor_QuestAchievement": {"fr": "Travail saisonnier", "en": "Helping around the farm"},
+    "Ghornfell_QuestAchievement": {"fr": "La lune est levée", "en": "Bark at the moon"},
+    "Fellhollow_QuestAchievement": {"fr": "La faucheuse et moi", "en": "Don't fear the Reaper"},
+    "Dowdun_Reach_QuestAchievement": {"fr": "Adieu, mages, chevaliers, démons...", "en": "Mages & Knights & Demons, oh my!"},
+    "Umbral_Sands_QuestAchievement": {"fr": "Gros bras d'Ichtlarin", "en": "Icthlarins Bigger Helper"},
+    "AttackNovice": {"fr": "Je ne crois pas !", "en": "Not today!"},
+    "MagicNovice": {"fr": "Ça brûle !", "en": "Singed!"},
+    "RangedNovice": {"fr": "Droit au cœur", "en": "Strike True"},
+    "MiningNovice": {"fr": "Bonne pioche", "en": "Swift Pick"},
+    "WoodcuttingNovice": {"fr": "Et que ça bûche", "en": "Chop Chop"},
+    "ArtisanNovice": {"fr": "À la fin de l'envoi, j'écrase !", "en": "Stab, Slash, Crush!"},
+    "ConstructionNovice": {"fr": "À l'abri", "en": "Sheltered"},
+    "CookingNovice": {"fr": "Cuisinier du dimanche", "en": "One Misthalin Star"},
+    "RunecraftingNovice": {"fr": "J'en ai rune !", "en": "Crafting to Your Own Rune"},
+    "FarmingNovice": {"fr": "Hommage à Fred", "en": "Fred would be proud"},
+    "FishingNovice": {"fr": "As de la mouche", "en": "Catch of the day"},
+    "Hidden1Novice": {"fr": "Menu de la criée", "en": "Winner Winner Fish Dinner"},
+    "AttackVeteran": {"fr": "Plus ça brille, plus ça coupe", "en": "Sharp and Shiny"},
+    "MagicVeteran": {"fr": "Ne faites pas attention à moi", "en": "I'll Just Watch"},
+    "RangedVeteran": {"fr": "Chasseur sans égal", "en": "Master Huntsman"},
+    "MiningVeteran": {"fr": "Au nord, c'était l'explosion", "en": "It's all Mine!"},
+    "WoodcuttingVeteran": {"fr": "L'arbre qui hache la forêt", "en": "You Axed For It"},
+    "ArtisanVeteran": {"fr": "Fini de bricoler", "en": "Mend it like..."},
+    "ConstructionVeteran": {"fr": "Compas dans l'œil", "en": "Eye can see my house from here!"},
+    "CookingVeteran": {"fr": "Chef de cuisine", "en": "Two Misthalin Stars"},
+    "RunecraftingVeteran": {"fr": "Une rune, la fortune", "en": "No Runefunds!"},
+    "FarmingVeteran": {"fr": "N'oubliez parcelle-là !", "en": "Gotta Patch 'Em All"},
+    "FishingVeteran": {"fr": "Fou de pêche", "en": "Frenzied"},
+    "Hidden1Veteran": {"fr": "Affûtage", "en": "Honed Edge"},
+    "AttackMastery": {"fr": "Expert du corps à corps", "en": "Melee Master"},
+    "MagicMastery": {"fr": "Disciple de Dionysius", "en": "Dionysius' Disciple"},
+    "RangedMastery": {"fr": "Le frisson de la chasse", "en": "Thrill of the Hunt"},
+    "MiningMastery": {"fr": "Minerai-fa-sol-la-si-do", "en": "Everything Is Oresome"},
+    "WoodcuttingMastery": {"fr": "Fa-si-la couper", "en": "Everything Is Treemendous"},
+    "ArtisanMastery": {"fr": "Quai des orfèvres", "en": "The School of Jewels"},
+    "ConstructionMastery": {"fr": "Entre 4 planches", "en": "Absolute Planker"},
+    "CookingMastery": {"fr": "Chef étoilé", "en": "Three Misthalin Stars"},
+    "RunecraftingMastery": {"fr": "Maître d'autel", "en": "Altar Native"},
+    "FarmingMastery": {"fr": "Le fermier préféré de Mémé", "en": "Granny's Favourite Farmer"},
+    "FishingMastery": {"fr": "Tactique halieutique", "en": "Maximum Effishiency"},
+    "Hidden1Mastery": {"fr": "Que du bonus", "en": "All Buffed Up"},
+    "AgilityNovice": {"fr": "Vainqueur de médaille", "en": "Medal Winner"},
+    "AgilityVeteran": {"fr": "Collectionneur de médaille", "en": "Medal Collector"},
+    "AgilityMastery": {"fr": "Le cirque est en ville", "en": "Amazingly Acrobatic"},
+    "DefeatKuldra": {"fr": "Régicide", "en": "Regicide"},
+    "Hidden2Mastery": {"fr": "Poulet frit au feu de Doric", "en": "Doric's Fire Fried Chicken"}
+  },
+  "tips": [
+    {
+      "achievement": "DefeatVelgar",
+      "tip": {"fr": "Le combat ne démarre pas tout seul : il faut fabriquer un objet pour l'appeler. Emporte de quoi soigner le poison, c'est le vrai danger.", "en": "The fight does not start on its own: you have to craft an item to call it. Bring something to cure poison, it is the real danger."},
+      "spoiler": {"fr": "Fabrique la corne de défi (« Challenge Horn ») et sers-t'en en haut de son arène. Reste vers le centre et va sur un sol propre dès que le poison tombe.", "en": "Craft the Challenge Horn and use it at the top of its arena. Stay near the center and move to clean ground as soon as the poison falls."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-challenge-horn-general-velgar-boss-fight-strategy-in-runescape-dragonwilds/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/runescape-dragonwilds-inside-the-velgar-fight-and-its-dragon-slayer-rewards/"}
+      ]
+    },
+    {
+      "achievement": "MiningVeteran",
+      "tip": {"fr": "Le sort s'apprend au niveau 11 en exploitation minière. Repère un endroit où les dépôts se touchent presque, et garde ton premier coup pour lui.", "en": "The spell unlocks at Mining level 11. Look for a spot where the deposits almost touch, and save your first cast for it."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-runescape-dragonwilds-spells/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/runescape-dragonwilds-all-skills-1-99-leveling-guide/"}
+      ]
+    },
+    {
+      "achievement": "WoodcuttingVeteran",
+      "tip": {"fr": "Le sort s'apprend au niveau 11 en coupe de bois et file tout droit. Aligne-toi sur une rangée d'arbres debout avant de le lancer.", "en": "The spell unlocks at Woodcutting level 11 and flies in a straight line. Line yourself up with a row of standing trees before casting it."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-runescape-dragonwilds-spells/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/runescape-dragonwilds-all-skills-1-99-leveling-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/axtral-projection-in-runescape-dragonwilds-explained/"}
+      ]
+    },
+    {
+      "achievement": "ArtisanVeteran",
+      "tip": {"fr": "Le sort s'apprend en montant la compétence d'artisanat. Garde plusieurs outils abîmés et pose-les au sol les uns à côté des autres avant de le lancer.", "en": "The spell unlocks as you level up Artisan. Keep several damaged tools and drop them on the ground next to each other before casting it."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-runescape-dragonwilds-spells/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-runescape-dragonwilds-skills/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-repair-gear-in-runescape-dragonwilds-benches-and-magical-mending/"}
+      ]
+    },
+    {
+      "achievement": "Hidden1Veteran",
+      "tip": {"fr": "Le premier sort de ce genre s'apprend au niveau 20 en attaque. Prépare 15 runes de feu et 5 runes astrales.", "en": "The first spell of this kind unlocks at Attack level 20. Have 15 fire runes and 5 astral runes ready."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-runescape-dragonwilds-spells/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/how-the-spellbook-menu-and-wheel-work-in-runescape-dragonwilds/"}
+      ]
+    }
+  ]
+}
