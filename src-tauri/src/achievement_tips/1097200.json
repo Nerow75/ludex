@@ -1,0 +1,105 @@
+{
+  "appid": 1097200,
+  "game": "Twelve Minutes",
+  "checked": "2027-01-01",
+  "hidden": {
+    "trophyForgetEverything": {"fr": "Continuer", "en": "Continue"},
+    "trophyBackToReality": {"fr": "Pleine conscience", "en": "Mindfulness"},
+    "trophyBeAlone": {"fr": "Solitude", "en": "Alone"},
+    "trophyLoopEndConfessWife": {"fr": "Avouer", "en": "Confessed"},
+    "trophyLoopEndBetrayWife": {"fr": "Lâche", "en": "Coward"},
+    "trophyLoopEndMakeLove": {"fr": "Routine", "en": "Groundhog"},
+    "trophyPaintingBedroom": {"fr": "Faune", "en": "Faun"},
+    "trophyPaintingLivingRoom": {"fr": "Saisons", "en": "Seasons"},
+    "trophyPaintingKitchen": {"fr": "Ouroboros", "en": "Ouroboros"},
+    "trophyWaterPlant": {"fr": "Fluidité", "en": "Fluidity"},
+    "trophyIdleMoment": {"fr": "Écouter", "en": "Listen"},
+    "trophyGrowAllFlowers": {"fr": "Jardinage", "en": "Gardener"}
+  },
+  "tips": [
+    {
+      "achievement": "trophyForgetEverything",
+      "tip": {"fr": "C'est une des deux vraies fins. Un objet de l'appartement, à écouter plusieurs fois, en est la clé.", "en": "This is one of the two true endings. An object in the flat, to be listened to several times, is the key."},
+      "spoiler": {"fr": "Demande à ta femme de te lire son livre rouge jusqu'à en retenir une phrase. Face au père, choisis le livre sur l'étagère derrière toi.", "en": "Ask your wife to read you her red book until you remember a sentence from it. Facing the father, pick the book on the shelf behind you."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/twelve-minutes-achievement-guide-and-roadmap/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/252965/article/twelve-minutes-how-to-unlock-all-endings-confessed-coward-groundhog-more/"}
+      ]
+    },
+    {
+      "achievement": "trophyBackToReality",
+      "tip": {"fr": "C'est une des deux vraies fins. Tout est une question d'heure exacte.", "en": "This is one of the two true endings. It is all about the exact time."},
+      "spoiler": {"fr": "Face au père, fais durer la discussion, avec le livre rouge si besoin, jusqu'à ce que l'horloge marque midi.", "en": "Facing the father, drag out the conversation, with the red book if needed, until the clock reaches twelve."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/twelve-minutes-achievement-guide-and-roadmap/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/252965/article/twelve-minutes-how-to-unlock-all-endings-confessed-coward-groundhog-more/"}
+      ]
+    },
+    {
+      "achievement": "trophyBeAlone",
+      "tip": {"fr": "Il se joue pendant la dernière grande discussion du jeu. Tu peux ensuite tenter les deux vraies fins.", "en": "It is decided in the last big conversation of the game. You can then try for the two true endings."},
+      "spoiler": {"fr": "Lors du second face-à-face avec le père, accepte de renoncer à elle.", "en": "In the second face-off with the father, agree to give her up."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/twelve-minutes-achievement-guide-and-roadmap/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/252965/article/twelve-minutes-how-to-unlock-all-endings-confessed-coward-groundhog-more/"}
+      ]
+    },
+    {
+      "achievement": "trophyLoopEndConfessWife",
+      "tip": {"fr": "Possible seulement tard, une fois que tu connais toute la vérité.", "en": "Only possible late on, once you know the whole truth."},
+      "spoiler": {"fr": "Appelle Bumblebee pour défendre ta femme, dis à celle-ci que tu es le coupable, prends la montre, puis laisse-la ouvrir au policier. Avoue, donne la montre et sors par la porte d'entrée.", "en": "Call Bumblebee to defend your wife, tell your wife you are the culprit, take the watch, then let her answer the door to the cop. Own up, give him the watch and leave through the front door."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/twelve-minutes-achievement-guide-and-roadmap/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/252965/article/twelve-minutes-how-to-unlock-all-endings-confessed-coward-groundhog-more/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/twelve-minutes-guide-how-to-get-all-endings"}
+      ]
+    },
+    {
+      "achievement": "trophyLoopEndBetrayWife",
+      "tip": {"fr": "Possible assez tôt dans l'histoire. Il demande de laisser quelqu'un arriver à ses fins.", "en": "Possible fairly early in the story. It asks you to let someone get their way."},
+      "spoiler": {"fr": "Endors ta femme avec les somnifères dans un verre d'eau, prépare l'interrupteur de la chambre, prends la montre et cache-toi dans le placard. Attache le policier sans rien lui prendre d'autre, dis que tu coopères et suis ses ordres.", "en": "Put your wife to sleep with the pills in a mug of water, set up the bedroom light switch, take the watch and hide in the closet. Tie up the cop without taking anything else from him, say you will cooperate and follow his orders."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/twelve-minutes-achievement-guide-and-roadmap/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/252965/article/twelve-minutes-how-to-unlock-all-endings-confessed-coward-groundhog-more/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/twelve-minutes-guide-how-to-get-all-endings"}
+      ]
+    },
+    {
+      "achievement": "trophyLoopEndMakeLove",
+      "tip": {"fr": "Il faut d'abord savoir qui appeler pour que personne ne vienne gâcher la soirée.", "en": "You first need to know who to call so that nobody comes to spoil the evening."},
+      "spoiler": {"fr": "Appelle Bumblebee avec le téléphone du placard et dis-lui ce que prépare son père. Accepte ensuite le dessert, le cadeau et la danse, et reste tendre jusqu'au bout.", "en": "Call Bumblebee with the phone from the closet and tell her what her father is planning. Then accept the dessert, the gift and the dance, and stay tender to the end."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/twelve-minutes-achievement-guide-and-roadmap/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/252965/article/twelve-minutes-how-to-unlock-all-endings-confessed-coward-groundhog-more/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/twelve-minutes-guide-how-to-get-all-endings"}
+      ]
+    },
+    {
+      "achievement": "trophyPaintingBedroom",
+      "tip": {"fr": "Un détail de l'appartement change au fil de l'histoire. Il faut l'avoir examiné dans ses trois versions.", "en": "One detail of the flat changes as the story moves on. You need to have examined it in its three versions."},
+      "spoiler": {"fr": "C'est l'affiche de la chambre. Regarde-la au début, puis quand le couple s'éloigne, puis quand l'homme est seul, après le premier face-à-face avec le père.", "en": "It is the poster in the bedroom. Look at it at the start, then when the couple drifts apart, then when the man is alone, after the first face-off with the father."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/twelve-minutes-achievement-guide-and-roadmap/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/252975/article/twelve-minutes-how-to-find-all-painting-collectibles-faun-seasons-ouroboros-guide/"}
+      ]
+    },
+    {
+      "achievement": "trophyPaintingLivingRoom",
+      "tip": {"fr": "Un détail de l'appartement change au fil de l'histoire. Il a quatre versions : examine-le dès ta toute première boucle, puis régulièrement.", "en": "One detail of the flat changes as the story moves on. It has four versions: examine it from your very first loop, then regularly."},
+      "spoiler": {"fr": "C'est le tableau au-dessus du canapé : printemps, été, automne, hiver.", "en": "It is the painting above the sofa: spring, summer, autumn, winter."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/twelve-minutes-achievement-guide-and-roadmap/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/252975/article/twelve-minutes-how-to-find-all-painting-collectibles-faun-seasons-ouroboros-guide/"}
+      ]
+    },
+    {
+      "achievement": "trophyPaintingKitchen",
+      "tip": {"fr": "Un détail de l'appartement change au fil de l'histoire. Il a trois versions, et la dernière n'arrive qu'après un choix précis, tout à la fin.", "en": "One detail of the flat changes as the story moves on. It has three versions, and the last one only comes after a precise choice, right at the end."},
+      "spoiler": {"fr": "C'est l'œuf près de l'évier. Face au père, accepte de renoncer à ta femme : de retour dans l'appartement, l'œuf est devenu un serpent.", "en": "It is the egg near the sink. Facing the father, agree to give up your wife: back in the flat, the egg has become a snake."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/twelve-minutes-achievement-guide-and-roadmap/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/252975/article/twelve-minutes-how-to-find-all-painting-collectibles-faun-seasons-ouroboros-guide/"}
+      ]
+    }
+  ]
+}

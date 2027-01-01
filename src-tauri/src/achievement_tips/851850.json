@@ -1,0 +1,205 @@
+{
+  "appid": 851850,
+  "game": "Dragon Ball Z: Kakarot",
+  "checked": "2027-01-01",
+  "hidden": {
+    "NEW_ACHIEVEMENT_1_1": {"fr": "Adversaire du passé", "en": "Former Foe"},
+    "NEW_ACHIEVEMENT_1_2": {"fr": "Une expérience éreintante", "en": "Worse For Wear"},
+    "NEW_ACHIEVEMENT_1_3": {"fr": "Empereur déchu", "en": "Emperor No More"},
+    "NEW_ACHIEVEMENT_1_4": {"fr": "Nouveau champion de la Terre", "en": "Earth's New Champion"},
+    "NEW_ACHIEVEMENT_1_5": {"fr": "Bye-Bye, Buu", "en": "Bye-Bye, Buu"},
+    "NEW_ACHIEVEMENT_1_8": {"fr": "Un mauvais présage", "en": "A Dark Omen"},
+    "NEW_ACHIEVEMENT_1_9": {"fr": "Le mal est partout", "en": "Evil All Around"},
+    "NEW_ACHIEVEMENT_1_10": {"fr": "Endiguer l'épidémie", "en": "Purging the Plague"},
+    "NEW_ACHIEVEMENT_1_11": {"fr": "À bas le royaume des démons !", "en": "Down with the Demon Realm!"},
+    "NEW_ACHIEVEMENT_1_18": {"fr": "Plutôt coriace", "en": "Tough Enough"},
+    "NEW_ACHIEVEMENT_1_19": {"fr": "Pas besoin d'une pelleteuse", "en": "Excavator"},
+    "NEW_ACHIEVEMENT_1_20": {"fr": "Expert en démolition", "en": "Demolition Artist"},
+    "NEW_ACHIEVEMENT_1_41": {"fr": "Tape-à-l'œil", "en": "Flashy Finish"}
+  },
+  "tips": [
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_0",
+      "tip": {"fr": "Le jeu continue après le générique. Profite de l'histoire, puis termine tranquillement les histoires secondaires, les vœux et l'entraînement.", "en": "The game goes on after the credits. Enjoy the story, then take your time to finish the sub stories, the wishes and the training."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/dragon-ball-z-kakarot-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/190318/article/dragon-ball-z-kakarot-theres-a-secret-alternate-universe-boss-fight-time-machine-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_9",
+      "tip": {"fr": "Ces groupes sont signalés en rouge sur la carte du monde. Tu peux finir le compte après l'histoire, quand tu es plus fort.", "en": "These groups are marked in red on the world map. You can finish the count after the story, once you are stronger."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/356358.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/fight-defeat-mira-in-dragon-ball-z-kakarot/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_10",
+      "tip": {"fr": "Ces groupes sont signalés en rouge sur la carte du monde. Tu peux finir le compte après l'histoire, quand tu es plus fort.", "en": "These groups are marked in red on the world map. You can finish the count after the story, once you are stronger."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/356358.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/fight-defeat-mira-in-dragon-ball-z-kakarot/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_11",
+      "tip": {"fr": "Combat caché d'après l'histoire. Il ne s'ouvre que si tu as battu tous les groupes malfaisants de toutes les zones.", "en": "Hidden fight after the story. It only opens once you have beaten every villainous group in every area."},
+      "spoiler": {"fr": "Mira apparaît alors chez les Kaïo. Vise un niveau élevé : il est niveau 100.", "en": "Mira then appears in the land of the Kais. Aim for a high level: he is level 100."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/190318/article/dragon-ball-z-kakarot-theres-a-secret-alternate-universe-boss-fight-time-machine-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/fight-defeat-mira-in-dragon-ball-z-kakarot/"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/356358.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_14",
+      "tip": {"fr": "Les boules de cristal se cherchent entre deux grands arcs de l'histoire. La carte du monde marque d'une icône orange les zones qui en cachent.", "en": "You hunt the Dragon Balls between two big story arcs. The world map puts an orange icon on the areas that hide some."},
+      "spoiler": {"fr": "La chasse s'ouvre à la fin de la saga Freezer.", "en": "The hunt opens at the end of the Frieza Saga."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/190317/article/dragon-ball-z-kakarot-how-to-summon-shenron-every-wish-listed/"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/356418.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_15",
+      "tip": {"fr": "Après un vœu, les boules de cristal se dispersent et reviennent au bout d'environ 20 minutes. Fais autre chose, puis repars les chercher.", "en": "After a wish, the Dragon Balls scatter and come back after about 20 minutes. Do something else, then go and gather them again."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/190317/article/dragon-ball-z-kakarot-how-to-summon-shenron-every-wish-listed/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dragon-ball-z-kakarot-guide-how-to-earn-zeni-d-medals-and-instant-transformations"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_16",
+      "tip": {"fr": "Après un vœu, les boules de cristal se dispersent et reviennent au bout d'environ 20 minutes. Fais autre chose, puis repars les chercher.", "en": "After a wish, the Dragon Balls scatter and come back after about 20 minutes. Do something else, then go and gather them again."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/190317/article/dragon-ball-z-kakarot-how-to-summon-shenron-every-wish-listed/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dragon-ball-z-kakarot-guide-how-to-earn-zeni-d-medals-and-instant-transformations"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_18",
+      "tip": {"fr": "Garde-le pour après l'histoire : la salle doit être améliorée jusqu'au bout et il faut être autour du niveau 90.", "en": "Keep it for after the story: the room must be fully upgraded and you need to be around level 90."},
+      "spoiler": {"fr": "Une fois l'arc Buu fini, les magasins de matériaux vendent les météorites. L'or raffiné se mine : quitte la zone pour faire revenir les gisements.", "en": "Once the Buu arc is over, material shops sell the meteorites. Refined gold is mined: leave the area to make the deposits come back."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-ameliorer-salle-entrainement-dbz-kakazot-309144/"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/356784.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/190375/article/dragon-ball-z-kakarot-how-to-unlock-instant-infinite-super-saiyan-transformations/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_21",
+      "tip": {"fr": "Il te faut une recette de repas complet, puis les plats qui la composent. Parle aux passants dont la bulle évoque la cuisine.", "en": "You need a full-course recipe, then the dishes that make it up. Talk to passers-by whose speech bubble mentions cooking."},
+      "spoiler": {"fr": "Le cuisinier à l'ouest de la Zone des plaines centrales donne la recette du repas ramen. Chichi prépare le tout.", "en": "The cook in the west of the Central Plains Area gives the ramen course recipe. Chi-Chi cooks it all."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/357099.html"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/emplacement-recettes-dbz-kakarot-guide-302961/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_22",
+      "tip": {"fr": "Il faut cinq repas différents. Une partie des recettes arrive avec l'histoire, les autres viennent de passants et d'histoires secondaires.", "en": "You need five different courses. Some recipes come with the story, the others from passers-by and sub stories."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/dbz-kakarot-full-course-meals/"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/357099.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_23",
+      "tip": {"fr": "Cherche les points brillants au sol en sondant les environs depuis les airs, et termine les histoires secondaires : les deux en donnent.", "en": "Look for glowing spots on the ground by sensing the area from the sky, and finish sub stories: both give some."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9370-dragon-ball-z-kakarot-z-orbs-zeni-and-d-medals-explained-and-how-to-farm-them-fast"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/dragon-ball-z-kakarot-d-medals-farming/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_24",
+      "tip": {"fr": "Ouvre souvent l'Encyclopédie Z dans le menu : chaque article débloqué te rapporte des médailles D, mais il faut y passer pour les prendre.", "en": "Open the Z Encyclopedia in the menu often: each unlocked entry earns you D Medals, but you have to go there to collect them."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/190373/article/dragon-ball-z-kakarot-how-to-get-tons-of-d-medals-easy-training-medals-guide/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-dragon-ball-z-kakarot-8-conseils-299611/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_26",
+      "tip": {"fr": "Dépense tes médailles D dans les lieux d'entraînement de la carte : chaque séance débloque de nouvelles attaques à apprendre.", "en": "Spend your D Medals at the training spots on the map: each session unlocks new attacks to learn."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/190373/article/dragon-ball-z-kakarot-how-to-get-tons-of-d-medals-easy-training-medals-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/dragon-ball-z-kakarot-d-medals-farming/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_27",
+      "tip": {"fr": "Les dernières compétences coûtent des orbes arc-en-ciel. Vole dans les anneaux dorés du ciel : ils changent de place à chaque retour dans la zone.", "en": "The last skills cost rainbow orbs. Fly into the golden rings in the sky: they move each time you come back to the area."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/190228/article/dragon-ball-z-kakarot-how-to-farm-rainbow-z-orbs-unlock-super-moves/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9370-dragon-ball-z-kakarot-z-orbs-zeni-and-d-medals-explained-and-how-to-farm-them-fast"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_28",
+      "tip": {"fr": "En vol, accélère et fonce droit dans un groupe ennemi plus faible que toi : il est battu sans combat. Cela rate si l'ennemi est bien plus fort.", "en": "While flying, boost and ram straight into an enemy group weaker than you: it is beaten without a fight. It fails if the enemy is much stronger."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/victoire-instantanee-guide-dbz-kakarot-299997/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/updates/id/190558/article/dragon-ball-z-kakarot-6-advanced-tips-to-master-your-super-saiyan-style/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_29",
+      "tip": {"fr": "En vol, accélère et fonce droit dans un groupe ennemi plus faible que toi : il est battu sans combat. Cela rate si l'ennemi est bien plus fort.", "en": "While flying, boost and ram straight into an enemy group weaker than you: it is beaten without a fight. It fails if the enemy is much stronger."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/victoire-instantanee-guide-dbz-kakarot-299997/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/updates/id/190558/article/dragon-ball-z-kakarot-6-advanced-tips-to-master-your-super-saiyan-style/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_30",
+      "tip": {"fr": "Ramasse tout le fer que tu croises. S'il en manque, quitte la zone ou recharge ta partie : les gisements reviennent.", "en": "Mine all the iron you come across. If you run short, leave the area or reload your save: the deposits come back."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/356943.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/dragon-ball-z-kakarot-how-find-car/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_31",
+      "tip": {"fr": "La voiture se construit pièce par pièce, dans un atelier de recherche. Les composants rares se trouvent dans les carcasses de voitures.", "en": "The car is built part by part, in a research workshop. Rare components are found in wrecked cars."},
+      "spoiler": {"fr": "L'atelier est chez Capsule Corp, à la Ville Ouest.", "en": "The workshop is at Capsule Corp, in West City."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/356943.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/dragon-ball-z-kakarot-how-find-car/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_34",
+      "tip": {"fr": "Les lieux de mémoire ajoutent des articles d'un coup. Une voyante, présente sur les cartes, en marque un pour 1 000 zénis.", "en": "Memorial spots add entries at once. A fortune teller found on the maps marks one for 1,000 Zeni."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/190373/article/dragon-ball-z-kakarot-how-to-get-tons-of-d-medals-easy-training-medals-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dragon-ball-z-kakarot-guide-how-to-earn-zeni-d-medals-and-instant-transformations"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_35",
+      "tip": {"fr": "Les lieux de mémoire ajoutent des articles d'un coup. Une voyante, présente sur les cartes, en marque un pour 1 000 zénis.", "en": "Memorial spots add entries at once. A fortune teller found on the maps marks one for 1,000 Zeni."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/190373/article/dragon-ball-z-kakarot-how-to-get-tons-of-d-medals-easy-training-medals-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dragon-ball-z-kakarot-guide-how-to-earn-zeni-d-medals-and-instant-transformations"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_37",
+      "tip": {"fr": "La plupart des défis se remplissent tout seuls en jouant. Retourne souvent faire ton rapport : c'est ce qui les valide et ouvre les suivants.", "en": "Most challenges fill up on their own as you play. Go back and report often: that is what validates them and opens the next ones."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9370-dragon-ball-z-kakarot-z-orbs-zeni-and-d-medals-explained-and-how-to-farm-them-fast"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/356775.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_38",
+      "tip": {"fr": "La plupart des défis se remplissent tout seuls en jouant. Retourne souvent faire ton rapport : c'est ce qui les valide et ouvre les suivants.", "en": "Most challenges fill up on their own as you play. Go back and report often: that is what validates them and opens the next ones."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9370-dragon-ball-z-kakarot-z-orbs-zeni-and-d-medals-explained-and-how-to-farm-them-fast"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/356775.html"}
+      ]
+    }
+  ]
+}

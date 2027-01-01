@@ -1,0 +1,136 @@
+{
+  "appid": 803330,
+  "game": "Destroy All Humans!",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "ACH_CHANGE_SKIN",
+      "tip": {"fr": "Dans le vaisseau mère, ouvre les archives, puis le choix des apparences. Il faut d'abord en avoir débloqué une.", "en": "In the mothership, open the archives, then the skin selection. You need to have unlocked one first."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/destroy-all-humans-achievement-guide-and-roadmap/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2020/07/destroy_all_humans_all_trophies_and_how_to_get_the_platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_ABILITY_WITHWEAPON",
+      "tip": {"fr": "Électrocute ou abats une cible pendant que ton autre pouvoir en achève une deuxième.", "en": "Zap or shoot one target while your other power finishes off a second one."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/destroy-all-humans-achievement-guide-and-roadmap/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2020/07/destroy_all_humans_all_trophies_and_how_to_get_the_platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_ABILITY_ABDUCTOBEAMCOLLISION",
+      "tip": {"fr": "Depuis la soucoupe, soulève une voiture, vise un bâtiment, puis relâche.", "en": "From the saucer, lift a car, aim at a building, then let go."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/destroy-all-humans-achievement-guide-and-roadmap/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2020/07/destroy_all_humans_all_trophies_and_how_to_get_the_platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_MENU_FURONIGAMI",
+      "tip": {"fr": "Dans le vaisseau mère, ouvre les archives et entre dans le menu qui porte le nom de ce succès.", "en": "In the mothership, open the archives and enter the menu that bears this achievement's name."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/destroy-all-humans-achievement-guide-and-roadmap/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2020/07/destroy_all_humans_all_trophies_and_how_to_get_the_platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_COMBAT_EVADEBAZOOKA",
+      "tip": {"fr": "Trouve un soldat avec un lance-roquettes et attends son tir. Quand la roquette est proche, accélère sur le côté.", "en": "Find a soldier with a rocket launcher and wait for the shot. When the rocket is close, dash aside."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/destroy-all-humans-achievement-guide-and-roadmap/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2020/07/destroy_all_humans_all_trophies_and_how_to_get_the_platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_ABILITY_DRAINVEHICLE",
+      "tip": {"fr": "Depuis la soucoupe, garde un véhicule dans ton rayon, puis utilise la commande de drainage.", "en": "From the saucer, keep a vehicle in your beam, then use the drain command."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/destroy-all-humans-achievement-guide-and-roadmap/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2020/07/destroy_all_humans_all_trophies_and_how_to_get_the_platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_ENEMY_KILLSWITHEXPLOSIVE",
+      "tip": {"fr": "Soulève un baril explosif et lance-le au milieu d'un groupe.", "en": "Lift an explosive barrel and throw it into the middle of a group."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/destroy-all-humans-achievement-guide-and-roadmap/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2020/07/destroy_all_humans_all_trophies_and_how_to_get_the_platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_JETPACK_INTODONUT",
+      "tip": {"fr": "À Santa Modesta, cherche la boutique avec un donut géant en enseigne, puis traverse le trou avec ton jetpack.", "en": "In Santa Modesta, look for the shop with a giant donut sign, then fly through the hole with your jetpack."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/destroy-all-humans-achievement-guide-and-roadmap/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2020/07/destroy_all_humans_all_trophies_and_how_to_get_the_platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_ABILITY_PKHUMANINTOOCEAN",
+      "tip": {"fr": "À Santa Modesta, va sur la plage, soulève un baigneur et jette-le dans l'océan.", "en": "In Santa Modesta, go to the beach, lift a bather and throw them into the ocean."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/destroy-all-humans-achievement-guide-and-roadmap/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2020/07/destroy_all_humans_all_trophies_and_how_to_get_the_platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_ABILITY_PKTHROWANDCATCHHUMAN",
+      "tip": {"fr": "Soulève un humain, lance-le vers le ciel, puis rattrape-le en vol avec le même pouvoir.", "en": "Lift a human, throw them towards the sky, then catch them in the air with the same power."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/destroy-all-humans-achievement-guide-and-roadmap/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2020/07/destroy_all_humans_all_trophies_and_how_to_get_the_platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHALLENGE_ABDUCTIONTHREESTAR",
+      "tip": {"fr": "Regarde ce que chaque lieu demande : selon le défi, des victimes vivantes ou mortes rapportent plus d'ADN. Reste tout près du rayon.", "en": "Check what each place asks for: depending on the challenge, live or dead victims give more DNA. Stay very close to the beam."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/destroy-all-humans-achievement-guide-and-roadmap/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/destroy-all-humans-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHALLENGE_RACETHREESTAR",
+      "tip": {"fr": "Améliore d'abord ton accélération. Garde-la enfoncée toute la course et suis la sonde au plus près pour ramasser l'ADN.", "en": "Upgrade your dash first. Hold it down for the whole race and follow the probe as closely as possible to pick up the DNA."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/destroy-all-humans-achievement-guide-and-roadmap/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/destroy-all-humans-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHALLENGE_RAMPAGETHREESTAR",
+      "tip": {"fr": "Lis la consigne de bonus au départ : tuer de la façon demandée rapporte bien plus que tout détruire.", "en": "Read the bonus rule at the start: killing in the way it asks gives far more than destroying everything."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/destroy-all-humans-achievement-guide-and-roadmap/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/destroy-all-humans-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHALLENGE_ARMAGEDDONTHREESTAR",
+      "tip": {"fr": "Ne te contente pas de tout raser : draine les véhicules marqués, c'est là que se font les points.", "en": "Do not just flatten everything: drain the marked vehicles, that is where the points are."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/destroy-all-humans-achievement-guide-and-roadmap/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/destroy-all-humans-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHALLENGE_THREESTARSEVERYWHERE",
+      "tip": {"fr": "Garde les 24 défis pour la fin, une fois Crypto et la soucoupe bien améliorés.", "en": "Keep the 24 challenges for the end, once Crypto and the saucer are well upgraded."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/destroy-all-humans-achievement-guide-and-roadmap/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/destroy-all-humans-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_OBJECTIVES_COMPLETEDALLOPTIONAL",
+      "tip": {"fr": "Rien n'est perdu : chaque mission se rejoue depuis les archives du vaisseau mère.", "en": "Nothing is lost: every mission can be replayed from the archives in the mothership."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/destroy-all-humans-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2020/07/destroy_all_humans_all_trophies_and_how_to_get_the_platinum"}
+      ]
+    }
+  ]
+}

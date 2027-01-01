@@ -1,0 +1,95 @@
+{
+  "appid": 1659040,
+  "game": "Hitman World of Assassination",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_15": {"fr": "Bâtiment mal pensé", "en": "Treacherous Architecture"},
+    "ACH_16": {"fr": "Bien ouvrir les yeux", "en": "Keep Your Eyes Peeled"},
+    "ACH_21": {"fr": "En haut, en bas", "en": "Upstairs, Downstairs"},
+    "ACH_22": {"fr": "Conflit familial", "en": "Family Feud"},
+    "ACH_27": {"fr": "Fin de soirée", "en": "Partied Out"},
+    "ACH_28": {"fr": "Ornithologie", "en": "Bird Art"},
+    "ACH_33": {"fr": "Choc futur", "en": "Future Shock"},
+    "ACH_34": {"fr": "Cowboy de la console", "en": "Console Cowboy"},
+    "ACH_39": {"fr": "Récolte fructueuse", "en": "Ripe for the Picking"},
+    "ACH_40": {"fr": "Vin et pots-de-vin", "en": "Evil Wine Club"},
+    "ACH_44": {"fr": "Acharnement", "en": "Bullet Train"},
+    "ACH_45": {"fr": "Compter 47 moutons", "en": "Count Down From 47"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_11",
+      "tip": {"fr": "Repère les portes, échelles et trappes jaunes, et garde un pied-de-biche sur toi. Les missions de Hitman 3 en comptent 17, et un raccourci ouvert le reste.", "en": "Look for yellow doors, ladders and vents, and carry a crowbar. The Hitman 3 missions hold 17 of them, and an open shortcut stays open."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hitman-3-all-shortcuts"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/hitman-3-shortcuts-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_15",
+      "tip": {"fr": "Trois morts à réussir dans la même ville, sur plusieurs parties. La dernière demande de faire sauter les deux cibles en parachute.", "en": "Three kills to pull off in the same city, over several runs. The last one needs both targets to jump with parachutes."},
+      "spoiler": {"fr": "Ouvre les deux coffres des salles de sécurité, prends les cartes d'évacuation et active les deux bornes de l'appartement du haut. Abîme les parachutes, ou tire dessus en plein vol.", "en": "Open the two safes in the security rooms, take the evacuation keycards and use both terminals in the penthouse. Damage the parachutes, or shoot them in mid-air."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/hitman-3-platinum-trophy-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/215852/article/hitman-3-how-to-complete-the-mile-high-drop-challenge-dubai-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-trigger-evacuation-dubai-hitman-3/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-complete-mile-high-drop-dubai-hitman-3/"}
+      ]
+    },
+    {
+      "achievement": "ACH_16",
+      "tip": {"fr": "Il faut d'abord provoquer l'évacuation du bâtiment, puis rendre le bord glissant avant le saut.", "en": "First trigger the building's evacuation, then make the edge slippery before the jump."},
+      "spoiler": {"fr": "L'évacuation demande deux cartes, rangées dans les coffres des salles de sécurité.", "en": "The evacuation needs two keycards, kept in the safes of the security rooms."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/hitman-3-platinum-trophy-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/215852/article/hitman-3-how-to-complete-the-mile-high-drop-challenge-dubai-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_27",
+      "tip": {"fr": "Trois morts différentes dans la même mission : tu peux les faire sur plusieurs parties, une par une.", "en": "Three different kills in the same mission: you can do them over several runs, one at a time."},
+      "spoiler": {"fr": "La grue marche avec un fusible à trouver dehors. Pour les deux agents de la passerelle, court-circuite le panneau des lumières, puis prends la tenue et la place du DJ.", "en": "The crane needs a fuse found outside. For the two agents on the walkway, short-circuit the light panel, then take the DJ's outfit and place."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/hitman-3-platinum-trophy-guide"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/fuse-cell-location-berlin-hitman-3/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-complete-how-the-turntables-challenge-hitman-3/"}
+      ]
+    },
+    {
+      "achievement": "ACH_28",
+      "tip": {"fr": "Il y en a sept à photographier, tous proches les uns des autres, autour de l'entrée du club. Termine ensuite la mission.", "en": "There are seven to photograph, all close to each other, around the club entrance. Then finish the mission."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/hitman-3-platinum-trophy-guide"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-photograph-yellow-birds-berlin-hitman-3/"}
+      ]
+    },
+    {
+      "achievement": "ACH_29",
+      "tip": {"fr": "Attire le patron avec le tourne-disque de son bureau, prends sa tenue et son répertoire, puis appelle pour fixer le rendez-vous et attends assis.", "en": "Lure the owner with the record player in his office, take his outfit and his phonebook, then call to set up the meeting and wait in the chair."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/hitman-3-platinum-trophy-guide"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/there-was-a-fire-fight-berlin-hitman-3-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_34",
+      "tip": {"fr": "Suis l'histoire de mission qui te laisse seul devant l'ordinateur de ta cible. Le reste est une question d'ordre.", "en": "Follow the mission story that leaves you alone at your target's computer. The rest is a matter of order."},
+      "spoiler": {"fr": "Renvoie Alicia Reynolds, puis Jeremy Bolt. Attends que Royce soit dans le cœur et la sécurité coupée, puis renvoie Sharon Reed.", "en": "Fire Alicia Reynolds, then Jeremy Bolt. Wait until Royce is in the core with the safety off, then fire Sharon Reed."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/hitman-3-platinum-trophy-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/215901/article/hitman-3-how-to-complete-the-medium-rare-challenge-chongqing-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-complete-medium-rare-challenge-hitman-3/"}
+      ]
+    },
+    {
+      "achievement": "ACH_45",
+      "tip": {"fr": "Tout se joue dans la dernière scène de la dernière mission. Ne te presse pas : la patience fait apparaître un choix de plus.", "en": "It all happens in the last scene of the last mission. Do not rush: patience brings up an extra choice."},
+      "spoiler": {"fr": "Prends le sérum et garde-le en main sans rien faire. Au bout d'un moment, le jeu te propose de te l'injecter.", "en": "Pick up the serum and hold it without doing anything. After a while, the game offers to inject yourself."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/216271/article/hitman-3-how-to-get-the-secret-ending-a-new-father-challenge-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/hitman-3-how-to-get-secret-ending/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/hitman-3-platinum-trophy-guide"}
+      ]
+    }
+  ]
+}
