@@ -10,6 +10,7 @@ mod gta;
 mod hogwarts;
 mod just_cause;
 mod kraken;
+mod ori;
 mod palworld;
 mod planet_crafter;
 mod unity;
@@ -237,6 +238,17 @@ const SOURCES: &[Source] = &[
         inner: &[""],
         naming: Naming::Counted("", ".celeste", 0),
         read: Read::One(celeste::read),
+        title: None,
+    },
+    Source {
+        map: 1_057_090,
+        links: include_str!("map_saves/1057090.json"),
+        base: Base::Local,
+        folders: &["Ori and the Will of The Wisps"],
+        levels: 0,
+        inner: &[""],
+        naming: Naming::Counted("saveFile", ".uberstate", 0),
+        read: Read::One(ori::read),
         title: None,
     },
     Source {
