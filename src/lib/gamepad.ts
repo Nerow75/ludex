@@ -95,6 +95,10 @@ const DPAD: [number, Direction][] = [
 
 /** Inclinaison du stick à partir de laquelle il compte comme une direction. */
 const DEADZONE = 0.5;
+/** Un stick déjà tenu reste tenu jusqu'ici : sans cet écart, un stick qui tremble autour du seuil donne un pas à chaque passage. */
+const LET_GO = 0.35;
+/** En diagonale, l'autre axe doit dépasser l'axe tenu d'autant pour prendre sa place. */
+const TURN = 1.3;
 /** Direction maintenue : premier pas immédiat, puis répétition après ce délai… */
 const REPEAT_DELAY = 380;
 /** … à ce rythme. */
@@ -110,10 +114,18 @@ export function snapshot(pad: Gamepad): PadSnapshot {
   return { pressed: pad.buttons.map((b) => b.pressed), axes: [...pad.axes] };
 }
 
-/** Direction demandée : la croix d'abord, sinon l'axe dominant du stick gauche. */
-function direction(s: PadSnapshot): Direction | null {
-  for (const [i, dir] of DPAD) if (s.pressed[i]) return dir;
+const crossOf = (s: PadSnapshot): Direction | null => DPAD.find(([i]) => s.pressed[i])?.[1] ?? null;
+
+/** Direction demandée : la croix d'abord, sinon l'axe dominant du stick gauche. `held` = celle que le stick tient déjà. */
+function direction(s: PadSnapshot, held: Direction | null): Direction | null {
+  const cross = crossOf(s);
+  if (cross) return cross;
   const [x = 0, y = 0] = s.axes;
+  if (held) {
+    const along = { up: -y, down: y, left: -x, right: x }[held];
+    const across = Math.abs(held === "up" || held === "down" ? x : y);
+    if (along >= LET_GO && across <= along * TURN) return held;
+  }
   if (Math.max(Math.abs(x), Math.abs(y)) < DEADZONE) return null;
   if (Math.abs(x) > Math.abs(y)) return x < 0 ? "left" : "right";
   return y < 0 ? "up" : "down";
@@ -125,12 +137,35 @@ function direction(s: PadSnapshot): Direction | null {
  */
 export class PadReader {
   private pressed = new Set<number>();
-  private held: { dir: Direction; next: number } | null = null;
+  private held: { dir: Direction; next: number; stick: boolean } | null = null;
+  /** Tenus au retour sur Ludex : sans effet jusqu'à leur relâchement. */
+  private muted = new Set<number>();
+  private mutedStick = false;
 
   /** Vue et Menu enfoncés ensemble depuis le dernier relâchement des deux : leurs actions sont annulées. */
   private chorded = false;
 
-  update(s: PadSnapshot, now: number): PadAction[] {
+  /**
+   * De retour sur Ludex : ce qui est tenu l'a été pour le jeu (le bouton qui vient de le quitter,
+   * souvent A) et n'agit pas.
+   */
+  resume(s: PadSnapshot) {
+    this.pressed.clear();
+    this.held = null;
+    this.chorded = false;
+    this.muted = new Set(s.pressed.flatMap((down, i) => (down ? [i] : [])));
+    this.mutedStick = true;
+  }
+
+  private unmuted(s: PadSnapshot): PadSnapshot {
+    for (const i of this.muted) if (!s.pressed[i]) this.muted.delete(i);
+    if (this.mutedStick && s.axes.slice(0, 2).every((v) => Math.abs(v) < DEADZONE)) this.mutedStick = false;
+    if (!this.muted.size && !this.mutedStick) return s;
+    return { pressed: s.pressed.map((down, i) => down && !this.muted.has(i)), axes: this.mutedStick ? [] : s.axes };
+  }
+
+  update(seen: PadSnapshot, now: number): PadAction[] {
+    const s = this.unmuted(seen);
     const actions: PadAction[] = [];
     for (const [i, action] of BUTTONS) {
       const down = s.pressed[i] === true;
@@ -147,18 +182,52 @@ export class PadReader {
       actions.push("couch");
     }
     if (CHORD.every((i) => !this.pressed.has(i))) this.chorded = false;
-    const dir = direction(s);
+    const dir = direction(s, this.held?.stick ? this.held.dir : null);
+    const stick = !crossOf(s);
     if (!dir) {
       this.held = null;
     } else if (this.held?.dir !== dir) {
-      this.held = { dir, next: now + REPEAT_DELAY };
+      this.held = { dir, next: now + REPEAT_DELAY, stick };
       actions.push(dir);
-    } else if (now >= this.held.next) {
-      this.held.next = now + REPEAT_EVERY;
-      actions.push(dir);
+    } else {
+      this.held.stick = stick;
+      if (now >= this.held.next) {
+        this.held.next = now + REPEAT_EVERY;
+        actions.push(dir);
+      }
     }
     return actions;
   }
+}
+
+/** Deux appareils qui font la même chose à moins de ce délai sont la même manette. */
+const ECHO = 120;
+
+/**
+ * DS4Windows et ses semblables créent une manette Xbox virtuelle à côté de la vraie, et le
+ * navigateur montre les deux : chaque appui compterait double.
+ */
+export class EchoGuard {
+  private last = new Map<PadAction, { pad: number; at: number }>();
+
+  fresh(pad: number, action: PadAction, now: number): boolean {
+    const l = this.last.get(action);
+    if (l && l.pad !== pad && now - l.at < ECHO) return false;
+    this.last.set(action, { pad, at: now });
+    return true;
+  }
+}
+
+/** Axe où Chromium range la croix d'une manette sans marque (« hat switch »), et sa valeur au-delà de 1 quand elle est lâchée. */
+const HAT = 9;
+const HAT_OFF = 1.05;
+
+/** Directions de la croix : -1 en haut, puis un huitième de tour tous les 2/7, dans le sens des aiguilles. */
+function hatDirections(v: number): Direction[] {
+  const step = ((v + 1) * 7) / 2;
+  const i = Math.round(step);
+  if (i < 0 || i > 7 || Math.abs(step - i) > 0.1) return [];
+  return ([["up"], ["up", "right"], ["right"], ["right", "down"], ["down"], ["down", "left"], ["left"], ["left", "up"]] as Direction[][])[i];
 }
 
 /** Sous cette inclinaison, un axe est à son repos au centre, comme un stick lâché. */
@@ -180,6 +249,8 @@ export class RestGate {
   private centered = new Map<number, number>();
   private sticks = new Set<number>();
   private tilted = new Map<string, number>();
+  /** La croix a été vue lâchée : l'axe en est bien une. */
+  private hat = false;
 
   /** Tout est à revoir au repos (Ludex a perdu le focus : on a pu jouer entre-temps). */
   rearm() {
@@ -192,7 +263,7 @@ export class RestGate {
   filter(s: PadSnapshot, now: number): PadSnapshot {
     this.awake ||= s.pressed.some(Boolean) || s.axes.some((v) => v !== 0);
     if (!this.awake) return { pressed: [], axes: [] };
-    const pressed = s.pressed.map((down, i) => {
+    const pressed = this.withHat(s).map((down, i) => {
       if (!down) this.released.add(i);
       else if (DPAD.some(([d]) => d === i) && this.stuck(`b${i}`, this.released.has(i), now)) this.released.delete(i);
       if (!down) this.tilted.delete(`b${i}`);
@@ -209,6 +280,16 @@ export class RestGate {
     return { pressed, axes };
   }
 
+  private withHat(s: PadSnapshot): boolean[] {
+    const v = s.axes[HAT] ?? 0;
+    this.hat ||= v > HAT_OFF;
+    if (!this.hat) return s.pressed;
+    const on = hatDirections(v);
+    const pressed = Array.from({ length: Math.max(s.pressed.length, 16) }, (_, i) => s.pressed[i] ?? false);
+    for (const [i, dir] of DPAD) pressed[i] ||= on.includes(dir);
+    return pressed;
+  }
+
   /** Vrai quand une direction acceptée est tenue depuis trop longtemps. */
   private stuck(key: string, accepted: boolean, now: number): boolean {
     if (!accepted) return false;
@@ -217,11 +298,16 @@ export class RestGate {
   }
 }
 
+/** Rythme de lecture, sans passer par les images de la page : `requestAnimationFrame` la ferait redessiner sans fin. */
+const READ_EVERY = 16;
+/** Sans le focus, on vérifie seulement qu'une manette est toujours là. */
+const IDLE_EVERY = 1000;
+
 /**
  * Écoute les manettes branchées et appelle `onAction` à chaque action. Rien n'est lu tant
- * qu'aucune manette n'a été détectée, et rien n'agit quand Ludex n'a pas le focus (un jeu
- * lancé au premier plan ne doit pas piloter la bibliothèque). Un volant n'est pas une manette
- * (`isWheel`), un appareil inconnu passe par `RestGate`. Renvoie vrai si une manette est branchée.
+ * qu'aucune manette n'a été détectée, ni quand Ludex n'a pas le focus (un jeu lancé au premier
+ * plan ne doit pas piloter la bibliothèque). Un volant n'est pas une manette (`isWheel`), un
+ * appareil inconnu passe par `RestGate`. Renvoie vrai si une manette est branchée.
  */
 export function useGamepad(onAction: (action: PadAction) => void): boolean {
   const [connected, setConnected] = useState(false);
@@ -231,46 +317,71 @@ export function useGamepad(onAction: (action: PadAction) => void): boolean {
   useEffect(() => {
     if (!("getGamepads" in navigator)) return;
     const readers = new Map<number, { id: string; reader: PadReader; gate: RestGate | null }>();
-    let frame = 0;
+    let echo = new EchoGuard();
+    let timer = 0;
+    let away = false;
 
     const pads = () => (navigator.getGamepads?.() ?? []).filter((p): p is Gamepad => !!p && p.connected && !isWheel(p.id));
-    const loop = (now: number) => {
+    const tick = () => {
+      timer = 0;
       const list = pads();
       if (list.length === 0) {
-        frame = 0;
         readers.clear();
         setConnected(false);
         return;
       }
-      // Sans le focus, les relevés sont lus mais ignorés : un bouton tenu au retour n'agit pas.
-      const active = document.hasFocus() && !document.hidden;
+      if (!document.hasFocus() || document.hidden) {
+        away = true;
+        timer = window.setTimeout(tick, IDLE_EVERY);
+        return;
+      }
+      timer = window.setTimeout(tick, READ_EVERY);
+      const now = performance.now();
+      const back = away;
+      away = false;
+      if (back) echo = new EchoGuard();
       // Débranché puis rebranché : comme un appareil neuf.
       for (const i of readers.keys()) if (!list.some((p) => p.index === i)) readers.delete(i);
       for (const pad of list) {
         let known = readers.get(pad.index);
         if (known?.id !== pad.id) readers.set(pad.index, (known = { id: pad.id, reader: new PadReader(), gate: pad.mapping === "standard" ? null : new RestGate() }));
         const { reader, gate } = known;
-        if (!active) gate?.rearm();
         const seen = snapshot(pad);
-        const actions = reader.update(gate ? gate.filter(seen, now) : seen, now);
-        if (active && actions.length) {
+        if (back) {
+          gate?.rearm();
+          reader.resume(seen);
+        }
+        const actions = reader.update(gate ? gate.filter(seen, now) : seen, now).filter((a) => echo.fresh(pad.index, a, now));
+        if (actions.length) {
           lastPad = padFamily(pad.id);
           actions.forEach((a) => handler.current(a));
         }
       }
-      frame = requestAnimationFrame(loop);
     };
     const start = () => {
       if (!pads().length) return;
       setConnected(true);
-      if (!frame) frame = requestAnimationFrame(loop);
+      if (!timer) tick();
+    };
+    // Un jeu en plein écran peut figer la page avant qu'un relevé ait vu le focus partir.
+    const leave = () => {
+      away = true;
+    };
+    const comeBack = () => {
+      if (!timer) return;
+      clearTimeout(timer);
+      tick();
     };
 
     window.addEventListener("gamepadconnected", start);
+    window.addEventListener("blur", leave);
+    window.addEventListener("focus", comeBack);
     start();
     return () => {
       window.removeEventListener("gamepadconnected", start);
-      cancelAnimationFrame(frame);
+      window.removeEventListener("blur", leave);
+      window.removeEventListener("focus", comeBack);
+      clearTimeout(timer);
     };
   }, []);
 
