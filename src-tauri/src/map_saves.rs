@@ -2,7 +2,9 @@
 //! n'enregistre pas ce qu'il y trouve. Le front n'envoie que l'id du jeu et la clé d'une partie
 //! de la liste faite ici.
 
+mod elden_ring;
 mod ender_lilies;
+mod far_cry_primal;
 mod hogwarts;
 mod just_cause;
 mod kraken;
@@ -45,8 +47,11 @@ pub trait Progress {
 enum Base {
     Local,
     LocalLow,
+    Roaming,
     /// `userdata` de Steam : un dossier par compte.
     Steam,
+    /// Dossier d'Ubisoft Connect, où les jeux Ubisoft rangent leurs sauvegardes même lancés par Steam.
+    Ubisoft,
 }
 
 #[derive(Clone, Copy, PartialEq)]
@@ -59,12 +64,23 @@ enum Naming {
     PerCharacter,
     /// Tout fichier de cette extension, le nom du fichier servant de nom. Les réglages du jeu sont écartés.
     Any(&'static str),
-    /// Le fichier du joueur qui a créé le monde : les autres sont ses invités.
-    Host,
+    /// Ce fichier seulement. Dans Palworld, celui du joueur qui a créé le monde : les autres sont ses invités.
+    Only(&'static str),
+    /// Le jeu écrit à tour de rôle dans plusieurs fichiers de cette extension : seul le plus récent compte.
+    Latest(&'static str),
 }
 
 /// Nom de la partie, lu dans un autre fichier que la sauvegarde.
 type Title = fn(&[u8]) -> Option<String>;
+
+/// Chaque personnage d'un fichier, avec le numéro de sa place.
+type Party = Vec<(u32, Box<dyn Progress>)>;
+
+enum Read {
+    One(fn(&[u8]) -> Option<Box<dyn Progress>>),
+    /// Plusieurs personnages dans un même fichier.
+    Many(fn(&[u8]) -> Option<Party>),
+}
 
 struct Source {
     /// Appid de la carte.
@@ -74,10 +90,10 @@ struct Source {
     folders: &'static [&'static str],
     /// Niveaux de dossiers à parcourir avant les sauvegardes : un par compte, puis un par monde.
     levels: u8,
-    /// Dossiers fixes après ces niveaux.
+    /// Dossiers possibles après ces niveaux.
     inner: &'static [&'static str],
     naming: Naming,
-    read: fn(&[u8]) -> Option<Box<dyn Progress>>,
+    read: Read,
     /// Fichier qui donne ce nom, un dossier au-dessus des sauvegardes.
     title: Option<(&'static str, Title)>,
 }
@@ -89,9 +105,9 @@ const SOURCES: &[Source] = &[
         base: Base::LocalLow,
         folders: &["Team Cherry", "Hollow Knight"],
         levels: 0,
-        inner: &[],
+        inner: &[""],
         naming: Naming::Numbered,
-        read: unity::read,
+        read: Read::One(unity::read),
         title: None,
     },
     Source {
@@ -100,9 +116,9 @@ const SOURCES: &[Source] = &[
         base: Base::LocalLow,
         folders: &["Team Cherry", "Hollow Knight Silksong"],
         levels: 1,
-        inner: &[],
+        inner: &[""],
         naming: Naming::Numbered,
-        read: unity::read,
+        read: Read::One(unity::read),
         title: None,
     },
     Source {
@@ -111,9 +127,9 @@ const SOURCES: &[Source] = &[
         base: Base::Local,
         folders: &["Hogwarts Legacy", "Saved", "SaveGames"],
         levels: 1,
-        inner: &[],
+        inner: &[""],
         naming: Naming::PerCharacter,
-        read: hogwarts::read,
+        read: Read::One(hogwarts::read),
         title: None,
     },
     Source {
@@ -122,9 +138,9 @@ const SOURCES: &[Source] = &[
         base: Base::Local,
         folders: &["Supraland", "Saved", "SaveGames"],
         levels: 0,
-        inner: &[],
+        inner: &[""],
         naming: Naming::Any(".sav"),
-        read: unreal::read,
+        read: Read::One(unreal::read),
         title: None,
     },
     Source {
@@ -133,9 +149,9 @@ const SOURCES: &[Source] = &[
         base: Base::Local,
         folders: &["SupralandSIU", "Saved", "SaveGames"],
         levels: 0,
-        inner: &[],
+        inner: &[""],
         naming: Naming::Any(".sav"),
-        read: unreal::read,
+        read: Read::One(unreal::read),
         title: None,
     },
     Source {
@@ -144,9 +160,9 @@ const SOURCES: &[Source] = &[
         base: Base::Local,
         folders: &["EnderLilies", "Saved", "SaveGames"],
         levels: 0,
-        inner: &[],
+        inner: &[""],
         naming: Naming::GameSlot,
-        read: ender_lilies::read,
+        read: Read::One(ender_lilies::read),
         title: None,
     },
     Source {
@@ -155,9 +171,9 @@ const SOURCES: &[Source] = &[
         base: Base::Steam,
         folders: &["userdata"],
         levels: 1,
-        inner: &["8190", "remote"],
+        inner: &["8190/remote"],
         naming: Naming::Any(".sav"),
-        read: just_cause::read,
+        read: Read::One(just_cause::read),
         title: None,
     },
     Source {
@@ -167,8 +183,8 @@ const SOURCES: &[Source] = &[
         folders: &["Pal", "Saved", "SaveGames"],
         levels: 2,
         inner: &["Players"],
-        naming: Naming::Host,
-        read: palworld::read,
+        naming: Naming::Only("00000000000000000000000000000001.sav"),
+        read: Read::One(palworld::read),
         title: Some(("LevelMeta.sav", palworld::world)),
     },
     Source {
@@ -177,9 +193,32 @@ const SOURCES: &[Source] = &[
         base: Base::LocalLow,
         folders: &["MijuGames", "Planet Crafter"],
         levels: 0,
-        inner: &[],
+        inner: &[""],
         naming: Naming::Any(".json"),
-        read: planet_crafter::read,
+        read: Read::One(planet_crafter::read),
+        title: None,
+    },
+    Source {
+        map: 371_660,
+        links: include_str!("map_saves/371660.json"),
+        base: Base::Ubisoft,
+        folders: &["savegames"],
+        levels: 1,
+        // Version Ubisoft Connect, puis version Steam.
+        inner: &["2010", "2029"],
+        naming: Naming::Latest(".save"),
+        read: Read::One(far_cry_primal::read),
+        title: None,
+    },
+    Source {
+        map: 1_245_620,
+        links: include_str!("map_saves/1245620.json"),
+        base: Base::Roaming,
+        folders: &["EldenRing"],
+        levels: 1,
+        inner: &[""],
+        naming: Naming::Only("ER0000.sl2"),
+        read: Read::Many(elden_ring::read),
         title: None,
     },
 ];
@@ -216,7 +255,8 @@ fn name_of(naming: Naming, file: &str) -> Option<Name> {
             let digits = |s: &str| !s.is_empty() && s.len() <= 4 && s.bytes().all(|b| b.is_ascii_digit());
             (digits(who) && digits(slot)).then(|| Name { group: who.into(), number: who.parse().ok().map(|n: u32| n + 1), label: None })
         }
-        Naming::Host => (file == "00000000000000000000000000000001.sav").then(|| Name { group: file.into(), number: Some(1), label: None }),
+        Naming::Only(only) => (file == only).then(|| Name { group: file.into(), number: Some(1), label: None }),
+        Naming::Latest(end) => file.ends_with(end).then(|| Name { group: end.into(), number: Some(1), label: None }),
         Naming::Any(end) => {
             let stem = file.strip_suffix(end).filter(|s| !s.is_empty())?;
             Some(Name { group: file.into(), number: None, label: Some(stem.into()) })
@@ -254,7 +294,9 @@ fn candidates(source: &Source, env: &Env) -> Vec<Candidate> {
     let base = match source.base {
         Base::Local => &env.local_app_data,
         Base::LocalLow => &env.local_low,
+        Base::Roaming => &env.app_data,
         Base::Steam => &env.steam_root,
+        Base::Ubisoft => &env.ubisoft_root,
     };
     let Some(dir) = base.as_ref().map(|b| source.folders.iter().fold(b.clone(), |dir, part| dir.join(part))) else { return Vec::new() };
     let mut folders = vec![(String::new(), dir)];
@@ -263,8 +305,8 @@ fn candidates(source: &Source, env: &Env) -> Vec<Candidate> {
         folders = folders.into_iter().flat_map(below).take(MAX_FOLDERS).collect();
     }
     let mut all: Vec<Candidate> = Vec::new();
+    let folders = folders.iter().flat_map(|(folder, dir)| source.inner.iter().map(move |inner| (folder, if inner.is_empty() { dir.clone() } else { dir.join(inner) })));
     for (folder, dir) in folders {
-        let dir = source.inner.iter().fold(dir, |dir, part| dir.join(part));
         for (file, path) in entries(&dir, false) {
             let Some(name) = name_of(source.naming, &file) else { continue };
             let Ok(meta) = fs::metadata(&path) else { continue };
@@ -272,7 +314,7 @@ fn candidates(source: &Source, env: &Env) -> Vec<Candidate> {
             if meta.len() == 0 || meta.len() > MAX_FILE {
                 continue;
             }
-            all.push(Candidate { key: key_of(&folder, &name.group), path, name, stamp: Stamp { modified, size: meta.len() } });
+            all.push(Candidate { key: key_of(folder, &name.group), path, name, stamp: Stamp { modified, size: meta.len() } });
         }
     }
     all.sort_by(|a, b| (Reverse(a.stamp.modified), &a.path).cmp(&(Reverse(b.stamp.modified), &b.path)));
@@ -282,29 +324,40 @@ fn candidates(source: &Source, env: &Env) -> Vec<Candidate> {
     all
 }
 
+/// Une partie lue. `place` : son numéro dans un fichier qui en garde plusieurs.
 struct Reading {
+    place: Option<u32>,
     details: Details,
     found: Vec<String>,
 }
 
-fn read(source: &Source, path: &Path) -> Option<Reading> {
-    let save = (source.read)(&fs::read(path).ok()?)?;
-    let mut details = save.details();
-    if let Some((file, title)) = source.title {
+fn read(source: &Source, path: &Path) -> Option<Vec<Reading>> {
+    let raw = fs::read(path).ok()?;
+    let saves = match source.read {
+        Read::One(read) => vec![(None, read(&raw)?)],
+        Read::Many(read) => read(&raw)?.into_iter().map(|(place, save)| (Some(place), save)).collect(),
+    };
+    let links = source.links();
+    let title = source.title.and_then(|(file, title)| {
         let beside = path.parent()?.parent()?.join(file);
         let small = fs::metadata(&beside).is_ok_and(|m| m.is_file() && m.len() < MAX_TITLE);
-        details.name = small.then(|| fs::read(&beside).ok()).flatten().and_then(|raw| title(&raw)).or(details.name);
-    }
-    let found = source.links().into_iter().filter(|(_, any)| any.iter().any(|key| save.has(key))).map(|(point, _)| point).collect();
-    Some(Reading { details, found })
+        title(&small.then(|| fs::read(&beside).ok()).flatten()?)
+    });
+    let reading = |(place, save): (Option<u32>, Box<dyn Progress>)| {
+        let mut details = save.details();
+        details.name = title.clone().or(details.name);
+        Reading { place, details, found: links.iter().filter(|(_, any)| any.iter().any(|key| save.has(key))).map(|(point, _)| point.clone()).collect() }
+    };
+    Some(saves.into_iter().map(reading).collect())
 }
 
 /// Dernière lecture de chaque fichier : la carte redemande souvent, le fichier change peu.
-type Cache = HashMap<PathBuf, (Stamp, Option<Arc<Reading>>)>;
+type Readings = Option<Arc<Vec<Reading>>>;
+type Cache = HashMap<PathBuf, (Stamp, Readings)>;
 static CACHE: Mutex<Option<Cache>> = Mutex::new(None);
 
 /// Un fichier pris en pleine écriture par le jeu ne s'ouvre pas : la lecture d'avant reste.
-fn cached(cache: &mut Cache, source: &Source, c: &Candidate) -> Option<Arc<Reading>> {
+fn cached(cache: &mut Cache, source: &Source, c: &Candidate) -> Readings {
     let before = cache.get(&c.path);
     if let Some((_, reading)) = before.filter(|(stamp, _)| *stamp == c.stamp) {
         return reading.clone();
@@ -336,36 +389,44 @@ pub struct SaveView {
 
 /// Une partie demandée qui n'existe plus laisse la place à la plus récente.
 fn view(source: &Source, env: &Env, cache: &mut Cache, wanted: Option<&str>) -> Option<SaveView> {
-    let all: Vec<(Candidate, Option<Arc<Reading>>)> = candidates(source, env)
+    let files: Vec<(Candidate, Readings)> = candidates(source, env)
         .into_iter()
         .map(|c| {
-            let reading = cached(cache, source, &c);
-            (c, reading)
+            let readings = cached(cache, source, &c);
+            (c, readings)
         })
-        .filter(|(c, reading)| reading.is_some() || c.name.label.is_none())
+        .filter(|(c, readings)| readings.is_some() || c.name.label.is_none())
         .collect();
-    let (slot, reading) = all
+    let all: Vec<(SlotView, Option<&Reading>)> = files
         .iter()
-        .find(|(c, _)| Some(c.key.as_str()) == wanted)
+        .flat_map(|(c, readings)| match readings {
+            Some(all) => all.iter().map(Some).collect(),
+            None => vec![None],
+        }
+        .into_iter()
+        .map(move |r| (slot_of(c, r), r)))
+        .collect();
+    let (slot, found) = all
+        .iter()
+        .find(|(s, _)| Some(s.key.as_str()) == wanted)
         .or_else(|| all.iter().find(|(_, r)| r.is_some()))
         .or_else(|| all.first())
-        .map(|(c, r)| (c.key.clone(), r.clone()))?;
-    let slots = all
-        .into_iter()
-        .map(|(c, reading)| {
-            let details = reading.as_ref().map(|r| r.details.clone()).unwrap_or_default();
-            SlotView {
-                key: c.key,
-                number: c.name.number,
-                name: details.name.or(c.name.label),
-                modified: c.stamp.modified.duration_since(UNIX_EPOCH).map_or(0, |d| d.as_millis() as u64),
-                minutes: details.minutes,
-                percent: details.percent,
-                readable: reading.is_some(),
-            }
-        })
-        .collect();
-    Some(SaveView { slots, slot, found: reading.map(|r| r.found.clone()).unwrap_or_default() })
+        .map(|(s, r)| (s.key.clone(), r.map(|r| r.found.clone()).unwrap_or_default()))?;
+    Some(SaveView { slots: all.into_iter().map(|(s, _)| s).collect(), slot, found })
+}
+
+fn slot_of(c: &Candidate, reading: Option<&Reading>) -> SlotView {
+    let details = reading.map(|r| r.details.clone()).unwrap_or_default();
+    let place = reading.and_then(|r| r.place);
+    SlotView {
+        key: place.map_or_else(|| c.key.clone(), |p| key_of(&c.key, &p.to_string())),
+        number: place.map(|p| p + 1).or(c.name.number),
+        name: details.name.or_else(|| c.name.label.clone()),
+        modified: c.stamp.modified.duration_since(UNIX_EPOCH).map_or(0, |d| d.as_millis() as u64),
+        minutes: details.minutes,
+        percent: details.percent,
+        readable: reading.is_some(),
+    }
 }
 
 /// `None` : Ludex ne sait pas lire les sauvegardes de ce jeu, ou il n'y en a pas sur ce PC.
@@ -397,7 +458,7 @@ mod tests {
         }
 
         fn env(&self) -> Env {
-            Env { local_low: Some(self.0.clone()), local_app_data: Some(self.0.clone()), steam_root: Some(self.0.clone()), ..Env::default() }
+            Env { local_low: Some(self.0.clone()), local_app_data: Some(self.0.clone()), steam_root: Some(self.0.clone()), ubisoft_root: Some(self.0.clone()), app_data: Some(self.0.clone()), ..Env::default() }
         }
 
         /// `age` : secondes écoulées depuis l'écriture.
@@ -432,7 +493,7 @@ mod tests {
     }
 
     /// Sortes de points que la sauvegarde ne permet pas de cocher à coup sûr, ou qui reviennent.
-    const BY_HAND: &[(u32, &[&str])] = &[(8_190, &["place", "bridge", "base"]), (1_623_730, &["skilltree"])];
+    const BY_HAND: &[(u32, &[&str])] = &[(8_190, &["place", "bridge", "base"]), (1_623_730, &["skilltree"]), (371_660, &["animal", "hunt"]), (1_245_620, &["landmark", "shrine", "dungeon", "cave", "tunnel", "evergaol", "cross"])];
 
     #[test]
     fn chaque_lien_vise_un_point_de_la_carte() {
@@ -545,6 +606,30 @@ mod tests {
         let seen = view(source(1_623_730), &dir.env(), &mut cache, None).unwrap();
         assert_eq!(seen.slots.iter().filter_map(|s| s.name.as_deref()).collect::<Vec<_>>(), ["Mon île", "Entre amis"]);
         assert!(!seen.found.is_empty(), "les noms des vraies notes sont sur la carte");
+    }
+
+    #[test]
+    fn far_cry_primal_ne_montre_que_sa_derniere_sauvegarde() {
+        let (dir, mut cache) = (Dir::new("primal"), Cache::new());
+        dir.write("savegames/compte/2029/1.save", &far_cry_primal::tests::save(10), 50);
+        dir.write("savegames/compte/2029/2.save", &far_cry_primal::tests::save(2_094_127_311_518_461_332), 5);
+        dir.write("savegames/compte/635/1.save", b"un autre jeu", 1);
+        let seen = view(source(371_660), &dir.env(), &mut cache, None).unwrap();
+        assert_eq!(seen.slots.iter().map(|s| (s.percent, s.readable)).collect::<Vec<_>>(), [(Some(41), true)]);
+        assert_eq!(seen.found.len(), 1, "une main de la vraie carte");
+    }
+
+    #[test]
+    fn chaque_personnage_d_elden_ring_est_une_partie() {
+        let (dir, mut cache) = (Dir::new("elden"), Cache::new());
+        let s = source(1_245_620);
+        let (point, any) = s.links().into_iter().next().unwrap();
+        dir.write("EldenRing/76561190000000000/ER0000.sl2", &elden_ring::tests::save(&[("Ada", 90, &[any[0].parse().unwrap()]), ("Élan", 600, &[])]), 5);
+        let seen = view(s, &dir.env(), &mut cache, None).unwrap();
+        assert_eq!(seen.slots.iter().map(|s| (s.number, s.name.as_deref(), s.minutes)).collect::<Vec<_>>(), [(Some(2), Some("Élan"), Some(600)), (Some(1), Some("Ada"), Some(90))]);
+        assert!(seen.found.is_empty());
+        let ada = view(s, &dir.env(), &mut cache, Some(&seen.slots[1].key)).unwrap();
+        assert_eq!((ada.slot, ada.found), (seen.slots[1].key.clone(), vec![point]));
     }
 
     /// Ce que Ludex lit sur ce PC, sans rien écrire.
