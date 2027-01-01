@@ -14,10 +14,12 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `1086940/` | Baldur's Gate 3 | © Larian Studios, Wizards of the Coast | [jeditobe1/bg3-ap-tracker](https://github.com/jeditobe1/bg3-ap-tracker), image réduite |
 | `1478500.webp` | Big Walk | © House House, Panic | [tyrope/BigWalkPoptracker](https://github.com/tyrope/BigWalkPoptracker), image réduite |
 | `504230/` | Celeste | © Maddy Makes Games Inc., Extremely OK Games, Ltd. | [seto10987/Celeste-AP-Tracker](https://github.com/seto10987/Celeste-AP-Tracker), image réduite |
+| `2904040.webp` | Cheap Car Repair | © Little Dog Games, Simplicity Games, PlayWay | [joric/fuszerka](https://github.com/joric/fuszerka), image réduite |
 | `368340/` | CrossCode | © Radical Fish Games, Deck13 | [lurch9229/CrossCode-Poptracker-AP](https://github.com/lurch9229/CrossCode-Poptracker-AP), image réduite |
 | `1342490/` | DAEMON X MACHINA: TITANIC SCION | © Marvelous Inc. | [ryoma-yama/daemonxmachina-titanicscion-interactive-map](https://github.com/ryoma-yama/daemonxmachina-titanicscion-interactive-map), image réduite |
 | `2280/` | DOOM + DOOM II | © id Software, Bethesda Softworks | [Ozone31/doom-ap-tracker](https://github.com/Ozone31/doom-ap-tracker), image réduite |
 | `1562430/` | DREDGE | © Black Salt Games, Team17 | [Fedjoyd/DREDGE-pack-poptracker](https://github.com/Fedjoyd/DREDGE-pack-poptracker), image réduite |
+| `1172710.webp` | Dune: Awakening | © Funcom, Legendary | [AdrianDittmann/dune-awakening-map](https://github.com/AdrianDittmann/dune-awakening-map), image réduite |
 | `1369630.webp` | ENDER LILIES: Quietus of the Knights | © Binary Haze Interactive, Adglobe, Live Wire | [ALLIA12/ender-lilies-compass](https://github.com/ALLIA12/ender-lilies-compass), plan dessiné par Ludex d'après la disposition des salles |
 | `1203620.webp` | Enshrouded | © Keen Games GmbH | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps), image réduite |
 | `377160.webp` | Fallout 4 | © Bethesda Softworks | [Madden-debug/Fallout-4-Interactive-POI-Map](https://github.com/Madden-debug/Fallout-4-Interactive-POI-Map), image réduite |
@@ -25,6 +27,8 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `39210/` | FINAL FANTASY XIV Online | © SQUARE ENIX | [shonicth/FFXIV-PopTracker](https://github.com/shonicth/FFXIV-PopTracker), image réduite |
 | `3599690/` | Funi Raccoon Game | © Crayon, Kit, The Crayon Eating Company | [Jeffdev-Archipelago-Implementations/FuniRaccoonPopTracker](https://github.com/Jeffdev-Archipelago-Implementations/FuniRaccoonPopTracker), image réduite |
 | `916730/` | Gato Roboto | © doinksoft, Devolver Digital | [Ravenmist-Games/Gato-Roboto-AP-Tracker](https://github.com/Ravenmist-Games/Gato-Roboto-AP-Tracker), image réduite |
+| `39500/` | Gothic 3 | © Piranha Bytes, THQ Nordic | [RumoOr/Gothic-3-Interactive-Map](https://github.com/RumoOr/Gothic-3-Interactive-Map), image réduite |
+| `39510.webp` | Gothic II: Gold Edition | © Piranha Bytes, THQ Nordic | [Alex-Folts/Gothic2.Map](https://github.com/Alex-Folts/Gothic2.Map), image réduite |
 | `1546970.webp` | Grand Theft Auto III | © Rockstar Games | [jeanropke/GTA3Map](https://github.com/jeanropke/GTA3Map), image réduite |
 | `271590.webp` | Grand Theft Auto V | © Rockstar Games | [VIRUXE/gtav-map-tiles](https://github.com/VIRUXE/gtav-map-tiles), image réduite |
 | `1547000.webp` | Grand Theft Auto: San Andreas | © Rockstar Games | [gptrk0/mtasa-map-images](https://github.com/gptrk0/mtasa-map-images), image réduite |
@@ -35,6 +39,7 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `367520.webp` | Hollow Knight | © Team Cherry | [master-cheaf117/Hollow-Knight-Poptracker](https://github.com/master-cheaf117/Hollow-Knight-Poptracker), image réduite |
 | `2420110.webp` | Horizon Forbidden West | © Sony Interactive Entertainment | [ZwillingTsuin/hfw-collectibles-tracker](https://github.com/ZwillingTsuin/hfw-collectibles-tracker), image réduite |
 | `395620/` | Ittle Dew 2+ | © Ludosity | [arborelia/ittledew2-poptracker](https://github.com/arborelia/ittledew2-poptracker), image réduite |
+| `8190.webp` | Just Cause 2 | © Avalanche Studios, Square Enix | [KarboniteKream/JC2MapViewer](https://github.com/KarboniteKream/JC2MapViewer), image réduite |
 | `110800.webp` | L.A. Noire | © Rockstar Games | [YuriaC/l.a.-noire-interactive-map](https://github.com/YuriaC/l.a.-noire-interactive-map), image réduite |
 | `835430/` | La-Mulana 2 | © NIGORO, Playism | [Crownmuri/LaMulana2AP-PopTracker](https://github.com/Crownmuri/LaMulana2AP-PopTracker), image réduite |
 | `1998340/` | Labyrinth of Galleria: The Moon Society | © Nippon Ichi Software, NIS America | [Asterixyz101/labyrinth-of-galleria-poptracker](https://github.com/Asterixyz101/labyrinth-of-galleria-poptracker), image réduite |
@@ -42,10 +47,13 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `1798010/` | Mega Man Battle Network 3 (Legacy Collection) | © Capcom | [MisterIbis/MMBN3_AP_Tracker](https://github.com/MisterIbis/MMBN3_AP_Tracker), image réduite |
 | `1798020/` | Mega Man Battle Network 6 (Legacy Collection 2) | © Capcom | [ikolipse/mmbn6-poptracker](https://github.com/ikolipse/mmbn6-poptracker), image réduite |
 | `743890/` | Mega Man X4 (Legacy Collection) | © Capcom | [l337f00l/mega-man-x4-ap-poptracker](https://github.com/l337f00l/mega-man-x4-ap-poptracker), image réduite |
+| `881100.webp` | Noita | © Nolla Games | [acidflow-noita/noitamap](https://github.com/acidflow-noita/noitamap), image réduite |
 | `15710/` | Oddworld: Abe’s Exoddus | © Oddworld Inhabitants | [RetroAtlas/OddworldMap](https://github.com/RetroAtlas/OddworldMap), image réduite |
 | `15700/` | Oddworld: Abe’s Oddysee | © Oddworld Inhabitants | [RetroAtlas/OddworldMap](https://github.com/RetroAtlas/OddworldMap), image réduite |
 | `1150690/` | OMORI | © OMOCAT, PLAYISM | [lurch9229/Omori-Poptracker-AP](https://github.com/lurch9229/Omori-Poptracker-AP), image réduite |
+| `499170/` | Order of the Sinking Star | © Thekla, Inc. | [joric/ootss](https://github.com/joric/ootss), image réduite |
 | `387290/` | Ori and the Blind Forest: Definitive Edition | © Moon Studios, Xbox Game Studios | [5ully/OriDETracker](https://github.com/5ully/OriDETracker), image réduite |
+| `1057090.webp` | Ori and the Will of the Wisps | © Moon Studios, Xbox Game Studios | [bastixx/OriWotWEmoTracker](https://github.com/bastixx/OriWotWEmoTracker), image réduite |
 | `1623730/` | Palworld | © Pocketpair, Inc. | [dev-null-sec/palpagos-atlas](https://github.com/dev-null-sec/palpagos-atlas), image réduite |
 | `2310/` | Quake | © id Software | [TechnicallyTrent/quake1-multiworld-poptracker](https://github.com/TechnicallyTrent/quake1-multiworld-poptracker), image réduite |
 | `1799840/` | Queen’s Domain | © Freshly Baked Games, Future Friends Games | [culk/queens-domain-poptracker-pack](https://github.com/culk/queens-domain-poptracker-pack), image réduite |
@@ -65,12 +73,14 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `1326470/` | Sons of the Forest | © Endnight Games | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps), image réduite |
 | `446840/` | Splasher | © Splashteam, Playdius | [Ung-W/Splasher-AP-Poptracker](https://github.com/Ung-W/Splasher-AP-Poptracker), image réduite |
 | `969990/` | SpongeBob SquarePants: Battle for Bikini Bottom, Rehydrated | © Viacom International Inc., THQ Nordic | [Cyb3RGER/bfbb_ap_pack](https://github.com/Cyb3RGER/bfbb_ap_pack), image réduite |
+| `264710.webp` | Subnautica | © Unknown Worlds Entertainment | [mojitane/mapnautica](https://github.com/mojitane/mapnautica), image réduite |
 | `1962700.webp` | Subnautica 2 | © Unknown Worlds, KRAFTON | [joric/subnautica](https://github.com/joric/subnautica), image réduite |
 | `2080690.webp` | Sunkenland | © Vector3 Studio | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps), image réduite |
 | `1522870.webp` | Supraland Six Inches Under | © Supra Games | [joric/supraland](https://github.com/joric/supraland), image réduite |
 | `1869290.webp` | Supraworld | © Supra Games | [joric/supraworld](https://github.com/joric/supraworld), image réduite |
 | `2230650/` | TEVI | © CreSpirit, GemaYue, ein Lee, PQube | [Swaga1icous/Tevi_Poptracker](https://github.com/Swaga1icous/Tevi_Poptracker), image réduite |
 | `305620/` | The Long Dark | © Hinterland Studio Inc. | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps), image réduite |
+| `1284190.webp` | The Planet Crafter | © Miju Games | [akarnokd/ThePlanetCrafterMods](https://github.com/akarnokd/ThePlanetCrafterMods), image réduite |
 | `1307580/` | TOEM | © Something We Made, popagenda | [culk/toem-poptracker-pack](https://github.com/culk/toem-poptracker-pack), image réduite |
 | `405830/` | Turok 2: Seeds of Evil | © Nightdive Studios, Universal Studios | [chikakoo/Turok-2-Poptracker](https://github.com/chikakoo/Turok-2-Poptracker), image réduite |
 | `2107550/` | Valley Peaks | © Tub Club | [Omeletil/ValleyPeaksInteractiveMap](https://github.com/Omeletil/ValleyPeaksInteractiveMap), image réduite |
