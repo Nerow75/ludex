@@ -18,11 +18,37 @@
   },
   "tips": [
     {
+      "achievement": "ACMirage_Ach_12",
+      "tip": {"fr": "C'est le tailleur qui améliore les tenues, contre des matériaux. Choisis-en une et garde tout pour elle.", "en": "The tailor upgrades outfits, in exchange for materials. Pick one and save everything for it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/assassins-creed-mirage-all-weapons-and-armour-ranked-and-where-to-find-them"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/change-outfit-costume-in-ac-mirage/"}
+      ]
+    },
+    {
       "achievement": "ACMirage_Ach_15",
       "tip": {"fr": "Il faut un jeton de faveur. Tu en gagnes avec les quêtes et en volant dans les poches des passants.", "en": "You need a favor token. You earn them from quests and by pickpocketing passers-by."},
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/477656/article/assassins-creed-mirage-how-to-earn-infinite-money-tokens/"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_22",
+      "tip": {"fr": "Deux des sept livres sont hors de la ville, dont un très loin au sud-est. Garde des couteaux de lancer : ils ouvrent des fenêtres et font exploser des jarres. Rapporte le tout au savant.", "en": "Two of the seven books are outside the city, one of them very far to the south-east. Keep throwing knives: they open windows and blow up jars. Then bring everything back to the scholar."},
+      "spoiler": {"fr": "Hors de la ville : à l'étage du Tuesday Market, et sous le sol fissuré d'une ruine dans les marais. En ville : deux à Harbiyah, un à Abbasiyah, un à Karkh, et un dans le palais de la Ville ronde.", "en": "Outside the city: upstairs at the Tuesday Market, and under the cracked floor of a ruin in the marshes. In the city: two in Harbiyah, one in Abbasiyah, one in Karkh, and one in the palace of the Round City."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/assassins-creed-mirage-all-lost-books"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/477749/article/assassins-creed-mirage-how-to-find-all-lost-book-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_23",
+      "tip": {"fr": "Une énigme, c'est un parchemin à ramasser. Lis-le dans ton sac : il décrit l'endroit où le trésor est caché.", "en": "An enigma is a scroll you pick up. Read it in your bag: it describes where the treasure is hidden."},
+      "spoiler": {"fr": "Facile à faire : « Delight By The Dome ». Le parchemin est à l'étage de la mosquée, à Abbasiyah, sur un meuble couvert de livres. Le trésor est au bord de l'étang, au nord du Dome of the Ass.", "en": "An easy one: \"Delight By The Dome\". The scroll is upstairs in the mosque, in Abbasiyah, on furniture covered with books. The treasure is beside the pond, north of the Dome of the Ass."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/477750/article/assassins-creed-mirage-how-to-solve-all-enigmas/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/delight-by-dome-enigma-in-ac-mirage/"}
       ]
     },
     {
@@ -32,6 +58,22 @@
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/477657/article/assassins-creed-mirage-how-to-get-components-tool-upgrades-guide/"},
         {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-mirage-tipps-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_27",
+      "tip": {"fr": "Débloque la sarbacane auprès de l'artisan, dans un bureau de Ceux qu'on ne voit pas.", "en": "Unlock the blowdart from the craftsman in a Hidden Ones bureau."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/477657/article/assassins-creed-mirage-how-to-get-components-tool-upgrades-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-blowdart-ac-mirage/"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_31",
+      "tip": {"fr": "Active l'option qui rend le vol à la tire toujours réussi, dans les réglages de jeu. Repère ensuite les bourses qui brillent à la ceinture des passants, dans les quartiers riches et bondés.", "en": "Turn on the option that makes every pickpocket succeed, in the gameplay settings. Then look for the glowing pouches on passers-by, in rich and crowded districts."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/477656/article/assassins-creed-mirage-how-to-earn-infinite-money-tokens/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/farm-money-ac-mirage/"}
       ]
     },
     {
@@ -52,11 +94,59 @@
       ]
     },
     {
+      "achievement": "ACMirage_Ach_35",
+      "tip": {"fr": "Assieds-toi sur n'importe quel banc et choisis d'attendre. Fais-le entre deux séances de vol à la tire : les passants changent à chaque fois.", "en": "Sit on any bench and choose to wait. Do it between two rounds of pickpocketing: the passers-by change each time."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/farm-money-ac-mirage/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/477662/article/assassins-creed-mirage-10-tips-tricks-to-become-a-stealth-master/"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_36",
+      "tip": {"fr": "Ils se paient avec un jeton d'érudit (Scholar). Tu en gagnes avec les contrats et en volant des passants.", "en": "They are paid with a Scholar token. You earn some from contracts and by pickpocketing people."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/477656/article/assassins-creed-mirage-how-to-earn-infinite-money-tokens/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-all-ac-mirage-tokens/"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_37",
+      "tip": {"fr": "Ils se paient avec un jeton de pouvoir (Power). Tu en gagnes avec les contrats et en volant des passants.", "en": "They are paid with a Power token. You earn some from contracts and by pickpocketing people."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/477656/article/assassins-creed-mirage-how-to-earn-infinite-money-tokens/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-all-ac-mirage-tokens/"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_38",
+      "tip": {"fr": "Ils se paient avec un jeton de marchand (Merchant). Tu en gagnes avec les contrats et en volant des passants.", "en": "They are paid with a Merchant token. You earn some from contracts and by pickpocketing people."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/477656/article/assassins-creed-mirage-how-to-earn-infinite-money-tokens/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-all-ac-mirage-tokens/"}
+      ]
+    },
+    {
       "achievement": "ACMirage_Ach_43",
       "tip": {"fr": "Chaque meurtre ou vol vu par les gardes fait monter la notoriété, jusqu'à trois niveaux. Une fois au maximum, ne touche plus aux avis de recherche : ils la font baisser.", "en": "Each kill or theft seen by guards raises your notoriety, up to three levels. Once it is at the maximum, leave the wanted posters alone: they lower it."},
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
         {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-mirage-tipps-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_44",
+      "tip": {"fr": "Ne paie pas de Munadi pendant ce temps, car lui aussi efface la notoriété. Arrache toutes les affiches sur les murs, sans te faire voir des gardes.", "en": "Do not pay a Munadi meanwhile, since he clears notoriety too. Tear down every poster on the walls without letting the guards see you."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/remove-ac-mirage-notoriety/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/478032/article/assassins-creed-mirage-how-to-eavesdrop/"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_45",
+      "tip": {"fr": "Donne-lui un jeton de pouvoir (Power) quand tu es recherché : il fait baisser ta notoriété.", "en": "Give him a Power token while you are wanted: he lowers your notoriety."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/477656/article/assassins-creed-mirage-how-to-earn-infinite-money-tokens/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/remove-ac-mirage-notoriety/"}
       ]
     }
   ]

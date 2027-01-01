@@ -1,15 +1,185 @@
 {
   "appid": 2483190,
   "game": "Forza Horizon 6",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {},
   "tips": [
+    {
+      "achievement": "ACHIEVEMENT_1",
+      "tip": {"fr": "Il vient tout seul au début du jeu, avec les qualifications puis la course d'invitation qui les suit.", "en": "It comes on its own at the start of the game, with the qualifiers and then the invitational race that follows them."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/forza-horizon-6-wristband-progression-system-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-gold-wristband-points-events-and-rewards/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_2",
+      "tip": {"fr": "Ce journal se remplit en explorant, pas avec les courses du festival : mascottes au bord de la route, courses de rue, photos et histoires.", "en": "This journal fills up by exploring, not with festival races: roadside mascots, street races, photos and stories."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/forza-horizon-6-discover-japan-stamps-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-stamps-fastest-way-to-fill-the-collection-journal/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_3",
+      "tip": {"fr": "Il y a exactement cinq affrontements, et aucun n'est sur la carte au départ : l'icône bleue apparaît quand tu passes près du départ. Ta voiture doit rester sous la limite de classe de l'épreuve.", "en": "There are exactly five battles, and none is on the map at first: the blue icon appears when you drive near the start. Your car must stay under the event's class limit."},
+      "spoiler": {"fr": "Ils sont à Nangan (B 600), Takashiro (B 600), Shimanoyama (A 700), Sotoyama (S1 800) et Minamino (S2 900).", "en": "They are in Nangan (B 600), Takashiro (B 600), Shimanoyama (A 700), Sotoyama (S1 800) and Minamino (S2 900)."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/forza-horizon-6-touge-battle-mode-complete-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-touge-battles-all-5-locations-and-class-rules/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_5",
+      "tip": {"fr": "Il faut 2 500 points du festival, puis terminer l'épreuve de bracelet qui apparaît sur la carte. Remplir la barre ne suffit pas.", "en": "You need 2,500 festival points, then you must finish the wristband event that appears on the map. Filling the bar is not enough."},
+      "spoiler": {"fr": "L'épreuve est un contre-la-montre sur les docks de Tokyo, dans une Ford RS200 prêtée.", "en": "The event is a time attack in the Tokyo docks, in a loaned Ford RS200."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/forza-horizon-6-wristband-progression-system-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-gold-wristband-points-events-and-rewards/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_6",
+      "tip": {"fr": "Vise 6 000 points du festival au total. Gagner une course rapporte 350 points, et les coups de pub en ajoutent sur la route entre deux courses.", "en": "Aim for 6,000 festival points in total. Winning a race gives 350 points, and PR Stunts add more on the road between two races."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-gold-wristband-points-events-and-rewards/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-gold-wristband-how-to-unlock-legend-island/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-unlock-gold-wristband-in-forza-horizon-6/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_7",
+      "tip": {"fr": "Ce journal se remplit en explorant, pas avec les courses du festival : mascottes au bord de la route, courses de rue, photos et histoires.", "en": "This journal fills up by exploring, not with festival races: roadside mascots, street races, photos and stories."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/forza-horizon-6-discover-japan-stamps-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-stamps-fastest-way-to-fill-the-collection-journal/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_9",
+      "tip": {"fr": "Elles sont là dès le début, sans rien débloquer, et gratuites. La plus simple est à Tokyo.", "en": "They are there from the start, with nothing to unlock, and free. The easiest one is in Tokyo."},
+      "spoiler": {"fr": "La Nissan Figaro est dans un parking à étages d'où l'on voit tout le pont Rainbow Bridge.", "en": "The Nissan Figaro is in a multi-level car park from which you can see the whole Rainbow Bridge."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/forza-horizon-6-all-treasure-car-locations/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-1991-nissan-figaro-treasure-car-location/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_10",
+      "tip": {"fr": "Cherche les icônes de voiture vertes sur la carte : ce sont des occasions garées au bord de la route, souvent moins chères qu'au salon auto.", "en": "Look for green car icons on the map: these are used cars parked by the road, often cheaper than at the Autoshow."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/forza-horizon-6-all-achievements-trophy-guide-roadmap/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-aftermarket-car-locations-and-how-they-work/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_11",
+      "tip": {"fr": "Prends une voiture de la catégorie Track Toy dès ton premier tour chronométré : ce seul tour donne les deux succès.", "en": "Take a Track Toy class car for your very first timed lap: that single lap gives both achievements."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/forza-horizon-6-all-achievements-trophy-guide-roadmap/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-achievement-list-and-gamerscore-breakdown/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_14",
+      "tip": {"fr": "Ce sont des parcours d'obstacles chronométrés qui servent d'épreuves de bracelet. Il n'y en a que trois, et la campagne te les fait tous passer : bracelets vert, rose et violet.", "en": "These are timed obstacle courses used as wristband events. There are only three, and the campaign takes you through all of them: green, pink and purple wristbands."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-gold-wristband-points-events-and-rewards/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-achievement-list-and-gamerscore-breakdown/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/forza-horizon-6-horizon-rush-events-what-a-rush-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_18",
+      "tip": {"fr": "C'est l'épreuve qui donne le bracelet bleu : elle apparaît sur la carte à 6 000 points du festival.", "en": "This is the event that gives the blue wristband: it appears on the map at 6,000 festival points."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-gold-wristband-points-events-and-rewards/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/forza-horizon-6-all-achievements-trophy-guide-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_22",
+      "tip": {"fr": "Il faut 10 000 points du festival au total, puis l'épreuve de bracelet. Varie les courses : en refaire une déjà gagnée ne rapporte rien de plus.", "en": "You need 10,000 festival points in total, then the wristband event. Vary your races: replaying one you already won gives nothing extra."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/forza-horizon-6-wristband-progression-system-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-gold-wristband-points-events-and-rewards/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-gold-wristband-how-to-unlock-legend-island/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_23",
+      "tip": {"fr": "Il faut 15 000 points du festival au total, puis l'épreuve de bracelet. Le niveau de difficulté ne change pas les points : baisse-le si tu perds des courses.", "en": "You need 15,000 festival points in total, then the wristband event. Difficulty does not change the points: lower it if you are losing races."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-gold-wristband-points-events-and-rewards/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-gold-wristband-how-to-unlock-legend-island/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-unlock-gold-wristband-in-forza-horizon-6/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_29",
+      "tip": {"fr": "Il y a exactement cinq affrontements, et aucun n'est sur la carte au départ : l'icône bleue apparaît quand tu passes près du départ. Ta voiture doit rester sous la limite de classe de l'épreuve.", "en": "There are exactly five battles, and none is on the map at first: the blue icon appears when you drive near the start. Your car must stay under the event's class limit."},
+      "spoiler": {"fr": "Ils sont à Nangan (B 600), Takashiro (B 600), Shimanoyama (A 700), Sotoyama (S1 800) et Minamino (S2 900).", "en": "They are in Nangan (B 600), Takashiro (B 600), Shimanoyama (A 700), Sotoyama (S1 800) and Minamino (S2 900)."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/forza-horizon-6-touge-battle-mode-complete-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-touge-battles-all-5-locations-and-class-rules/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_33",
+      "tip": {"fr": "C'est l'épreuve qui donne le bracelet orange : elle apparaît sur la carte à 15 000 points du festival.", "en": "This is the event that gives the orange wristband: it appears on the map at 15,000 festival points."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-gold-wristband-points-events-and-rewards/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/forza-horizon-6-all-achievements-trophy-guide-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_39",
+      "tip": {"fr": "Prends une voiture de la catégorie Track Toy dès ton premier tour chronométré : ce seul tour donne les deux succès.", "en": "Take a Track Toy class car for your very first timed lap: that single lap gives both achievements."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/forza-horizon-6-all-achievements-trophy-guide-roadmap/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-achievement-list-and-gamerscore-breakdown/"}
+      ]
+    },
     {
       "achievement": "ACHIEVEMENT_40",
       "tip": {"fr": "Une seule saison suffit, pas toute la série. Elle est limitée dans le temps : ne tarde pas.", "en": "One season is enough, not the whole series. It is limited in time: do not wait."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-achievement-list-and-gamerscore-breakdown/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/forza-horizon-6-all-achievements-trophy-guide-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_41",
+      "tip": {"fr": "Passe simplement à côté, à n'importe quelle vitesse. Tokyo en a le plus : un tour de la ville suffit.", "en": "Simply drive past them, at any speed. Tokyo has the most: one tour of the city is enough."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/forza-horizon-6-all-achievements-trophy-guide-roadmap/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-discovery-locations-by-region-full-map/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_42",
+      "tip": {"fr": "Il faut 20 000 points du festival au total, puis l'épreuve de bracelet. Casse les panneaux d'XP que tu croises : chacun ajoute quelques points.", "en": "You need 20,000 festival points in total, then the wristband event. Smash the XP boards you pass: each one adds a few points."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-gold-wristband-points-events-and-rewards/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-gold-wristband-how-to-unlock-legend-island/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/forza-horizon-6-all-200-bonus-boards-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_43",
+      "tip": {"fr": "Il faut 32 500 points du festival au total, puis une dernière course qu'il suffit de terminer, sans la gagner. Alterne courses et coups de pub pour ne pas finir avec seulement des coups de pub à faire.", "en": "You need 32,500 festival points in total, then one last race that you only have to finish, not win. Alternate races and PR Stunts so you are not left with only stunts at the end."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/forza-horizon-6-wristband-progression-system-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-gold-wristband-points-events-and-rewards/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-gold-wristband-how-to-unlock-legend-island/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_45",
+      "tip": {"fr": "Renverse toutes les mascottes régionales, c'est le plus gros apport pour le moins d'effort. Ajoute les courses de rue, les affrontements de tōge, les histoires et les photos. Les courses du festival ne comptent pas.", "en": "Knock over every regional mascot, the biggest gain for the least effort. Add street races, touge battles, stories and photos. Festival races do not count."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/forza-horizon-6-discover-japan-stamps-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-stamps-fastest-way-to-fill-the-collection-journal/"}
       ]
     },
     {
@@ -21,10 +191,63 @@
       ]
     },
     {
+      "achievement": "ACHIEVEMENT_47",
+      "tip": {"fr": "Une par région, neuf en tout, sans ordre imposé. Un indice avec photo arrive quand tu as assez révélé la carte d'une région.", "en": "One per region, nine in all, in any order. A clue with a photo arrives once you have revealed enough of a region's map."},
+      "spoiler": {"fr": "La plus pénible est la Ford GT : tout au sud de la côte est de Nangan, prends le chemin de terre non tracé sur la carte, puis à droite à la fourche. La Porsche 959 est à côté d'une supérette « 365 » à Shimanoyama.", "en": "The most awkward is the Ford GT: at the far south of Nangan's east coast, take the dirt path that is not drawn on the map, then go right at the fork. The Porsche 959 is next to a \"365\" shop in Shimanoyama."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/forza-horizon-6-all-treasure-car-locations/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/ford-gt-2005-treasure-car-location-in-forza-horizon-6/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/forza-horizon-6-ford-gt-treasure-car-location/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/porsche-959-treasure-car-location-in-forza-horizon-6-shimanoyama/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/forza-horizon-6-porsche-959-treasure-car-location/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_48",
+      "tip": {"fr": "Pas besoin de rouler sur chaque route : la brume se lève par zone, et le jeu affiche un pourcentage. Laisse la conduite automatique balayer les coins restés sombres.", "en": "No need to drive every road: the fog lifts area by area, and the game shows a percentage. Let Autodrive sweep the corners that are still dark."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/forza-horizon-6-all-achievements-trophy-guide-roadmap/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-achievement-list-and-gamerscore-breakdown/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_49",
+      "tip": {"fr": "Ce sont des parcours d'obstacles chronométrés qui servent d'épreuves de bracelet. Il n'y en a que trois, et la campagne te les fait tous passer : bracelets vert, rose et violet.", "en": "These are timed obstacle courses used as wristband events. There are only three, and the campaign takes you through all of them: green, pink and purple wristbands."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-gold-wristband-points-events-and-rewards/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-achievement-list-and-gamerscore-breakdown/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/forza-horizon-6-horizon-rush-events-what-a-rush-guide/"}
+      ]
+    },
+    {
       "achievement": "ACHIEVEMENT_51",
       "tip": {"fr": "Il faut suivre une série de la sélection du festival du début à la fin.", "en": "You have to follow a Festival Playlist Series from start to finish."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-achievement-list-and-gamerscore-breakdown/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/forza-horizon-6-all-achievements-trophy-guide-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_52",
+      "tip": {"fr": "Elles sont toutes au bord d'une route, aucune sur un toit. Une mascotte n'apparaît sur la carte que si tu passes près d'elle : roule région par région.", "en": "They all sit beside a road, none on a roof. A mascot only shows on the map once you drive near it: go region by region."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-stamps-fastest-way-to-fill-the-collection-journal/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/forza-horizon-6-all-200-mascots-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_53",
+      "tip": {"fr": "Casse-les en passant, ils ajoutent aussi des points du festival. Les plus gros sont souvent sur un toit : cherche une butte ou une rampe à côté pour sauter dessus.", "en": "Smash them as you pass, they also add festival points. The biggest ones are often on a roof: look for a mound or a ramp nearby to jump from."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/forza-horizon-6-gold-wristband-how-to-unlock-legend-island/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/forza-horizon-6-all-200-bonus-boards-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_54",
+      "tip": {"fr": "La difficulté n'a aucun effet sur ce succès : mets-la au plus bas si tu veux gagner à coup sûr.", "en": "Difficulty has no effect on this achievement: set it to the lowest if you want sure wins."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-unlock-gold-wristband-in-forza-horizon-6/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/forza-horizon-6-all-achievements-trophy-guide-roadmap/"}
       ]
     }

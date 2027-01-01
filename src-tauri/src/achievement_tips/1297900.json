@@ -7,6 +7,24 @@
   },
   "tips": [
     {
+      "achievement": "ACH_Story_03",
+      "tip": {"fr": "Emporte une arme contondante, comme une masse : ce chapitre t'oppose à trois golems, et la pierre craint surtout ça.", "en": "Bring a blunt weapon, such as a mace: this chapter puts you against three golems, and stone fears that most."},
+      "spoiler": {"fr": "Le feu aide contre le golem de glace. Rapporte les trois cœurs au démon qui garde la tour de Xardas.", "en": "Fire helps against the ice golem. Bring the three hearts to the demon guarding the tower of Xardas."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/gothic-1-remake-how-to-beat-all-three-golems-for-xardas-chapter-4/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-golem-locations-in-xardas-quest-gothic-1-remake/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Story_06",
+      "tip": {"fr": "Il faut d'abord être accepté par les orcs, grâce à un objet fabriqué au chapitre 4.", "en": "The orcs must accept you first, thanks to an item made in chapter 4."},
+      "spoiler": {"fr": "C'est l'Ulu-Mulu. Ur-Shak t'en parle, et Tarrok le fabrique avec quatre prises : langue de lézard de feu, corne de grande bête de l'ombre, défenses de troll et dents de requin des marais.", "en": "It is the Ulu-Mulu. Ur-Shak tells you about it, and Tarrok makes it from four trophies: a fire lizard tongue, a great shadowbeast horn, troll tusks and swampshark teeth."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/gothic-1-remake-crafting-the-ulu-mulu-in-the-banner-of-banners/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-craft-ulu-mulu-gothic-1-remake/"}
+      ]
+    },
+    {
       "achievement": "ACH_Story_09",
       "tip": {"fr": "Cinq livres sont cachés dans la vallée. Le dernier ne s'obtient qu'au chapitre 4 : inutile de le chercher avant.", "en": "Five books are hidden in the valley. The last one can only be reached in chapter 4: no need to look for it earlier."},
       "spoiler": {"fr": "1 : sur la table de Jan, dans sa cabane près du lac au sud du nouveau camp. 2 : dans la hutte de Wolf, au nouveau camp. 3 : grotte en territoire orc, à gauche après la porte. 4 : chez Shrat, à l'écart du camp du marais. 5 : en haut de la tour de Xardas.", "en": "1: on Jan's table, in the hut by the lake near the New Camp. 2: in Wolf's hut, in the New Camp. 3: cave in Orc Territory, left after the gate. 4: at Shrat's, away from the Swamp Camp. 5: at the top of Xardas' tower."},
@@ -68,12 +86,37 @@
       ]
     },
     {
+      "achievement": "ACH_Secret_02",
+      "tip": {"fr": "Sa tour se trouve en territoire orc, et l'histoire t'y mène au chapitre 4. Entre bien dans la chambre : la tour seule ne compte pas.", "en": "His tower is in orc territory, and the story takes you there in chapter 4. Walk into the room itself: being in the tower is not enough."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/gothic-1-remake-trophy-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/gothic-1-remake-how-to-beat-all-three-golems-for-xardas-chapter-4/"}
+      ]
+    },
+    {
       "achievement": "ACH_Armor_01",
       "tip": {"fr": "Elle appartient à Gomez et s'obtient tard dans l'histoire.", "en": "It belongs to Gomez and comes late in the story."},
       "spoiler": {"fr": "Elle est dans un coffre de sa chambre, à l'étage du château de l'ancien camp.", "en": "It is in a chest in his bedroom, on the upper floor of the Old Camp castle."},
       "sources": [
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-the-ancient-ore-armour-in-gothic-1-remake/"},
         {"name": "AllThings.How", "url": "https://allthings.how/ancient-ore-armor-in-gothic-1-remake-the-non-lethal-gomez-route/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Thief_01",
+      "tip": {"fr": "Un habitant de l'ancien camp, Fingers, enseigne le vol. Sauvegarde avant d'y mettre tes points : tu pourras revenir en arrière une fois le succès obtenu.", "en": "A man in the Old Camp, Fingers, teaches theft. Save before you spend your points: you can go back once the achievement is yours."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/gothic-1-remake-trophy-guide/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/lockpicking-in-gothic-1-remake/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/gothic-1-remake-tips-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Thief_02",
+      "tip": {"fr": "Les plaques sont liées : repère lesquelles bougent ensemble avant de forcer. Apprends aussi le crochetage auprès de Fingers, dans l'ancien camp : tes outils cassent moins vite.", "en": "The plates are linked: find out which ones move together before you push. Learn lockpicking from Fingers in the Old Camp too: your picks break less quickly."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/lockpicking-in-gothic-1-remake/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/gothic-1-remake-lockpicking-guide/"}
       ]
     },
     {
@@ -93,6 +136,39 @@
       "sources": [
         {"name": "S4G", "url": "https://space4games.com/en/games-en/gothic-1-remake-trophy-guide/"},
         {"name": "AllThings.How", "url": "https://allthings.how/ancient-ore-armor-in-gothic-1-remake-the-non-lethal-gomez-route/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Mage_03",
+      "tip": {"fr": "Pas besoin d'être mage : un parchemin s'utilise sans formation. Prépare de quoi brûler, geler et paralyser la même cible, et choisis-la solide.", "en": "You do not need to be a mage: a scroll works without training. Prepare ways to burn, freeze and paralyse the same target, and pick a sturdy one."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/gothic-1-remake-trophy-guide/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-get-more-scrolls-in-gothic-1-remake/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Fight_02",
+      "tip": {"fr": "Isole un ennemi lent qui frappe au corps à corps. Pare quand son arme part vers toi, pas quand il la lève.", "en": "Isolate a slow melee enemy. Parry when the weapon starts moving towards you, not when it is raised."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/gothic-1-remake-trophy-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-parry-in-gothic-1-remake-and-land-the-riposte/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Challenge_01",
+      "tip": {"fr": "Le lit est le seul moyen de faire passer le temps, et il soigne. Prévois donc beaucoup de nourriture et de potions, et des nuits à attendre.", "en": "A bed is the only way to skip time, and it also heals. So plan for plenty of food and potions, and for nights spent waiting."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-sleep-and-pass-time-in-gothic-1-remake/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/gothic-1-remake-sleeping-and-beds-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Challenge_02",
+      "tip": {"fr": "Ce mode se choisit en créant la partie. Apprends d'abord le jeu dans une partie normale.", "en": "You pick this mode when you create the game. Learn the game in a normal run first."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/gothic-1-remake-difficulty-settings-novice-gothic-and-hard-explained/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/gothic-1-remake-difficulty-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/gothic-1-remake-trophy-guide/"}
       ]
     }
   ]

@@ -73,12 +73,80 @@
       ]
     },
     {
+      "achievement": "ACHI_0247d74e-954f-4144-ba90-dba9c71f5831",
+      "tip": {"fr": "Grimpe jusqu'en haut, puis parle à la flamme. La tour devient un point de voyage rapide et montre les lieux importants autour.", "en": "Climb to the top, then talk to the flame. The tower becomes a fast travel point and shows the important places around it."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/enshrouded-how-to-fast-travel/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/enshrouded-1-0-all-ancient-spire-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACHI_1a86595a-da61-44ad-b447-f0ed9faaf8b0",
+      "tip": {"fr": "Grimpe jusqu'en haut, puis parle à la flamme. La tour devient un point de voyage rapide et montre les lieux importants autour.", "en": "Climb to the top, then talk to the flame. The tower becomes a fast travel point and shows the important places around it."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/enshrouded-how-to-fast-travel/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/enshrouded-1-0-all-ancient-spire-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACHI_416e1b4f-56df-4200-a3c6-9964edcac70a",
+      "tip": {"fr": "Grimpe jusqu'en haut, puis parle à la flamme. La tour devient un point de voyage rapide et montre les lieux importants autour.", "en": "Climb to the top, then talk to the flame. The tower becomes a fast travel point and shows the important places around it."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/enshrouded-how-to-fast-travel/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/enshrouded-1-0-all-ancient-spire-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACHI_f96f5d22-102a-4e13-aea5-0e28bae5c3be",
+      "tip": {"fr": "Grimpe jusqu'en haut, puis parle à la flamme. La tour devient un point de voyage rapide et montre les lieux importants autour.", "en": "Climb to the top, then talk to the flame. The tower becomes a fast travel point and shows the important places around it."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/enshrouded-how-to-fast-travel/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/enshrouded-1-0-all-ancient-spire-locations/"}
+      ]
+    },
+    {
       "achievement": "ACHI_f471903a-7c5f-4850-9272-cced5be79cec",
       "tip": {"fr": "Emporte une hache : une fois le gardien vaincu, il faut encore couper la racine rouge. Avant de descendre, active la balise de retour : elle remet à zéro ton temps dans le brouillard.", "en": "Bring an axe: once the guardian is beaten, you still have to chop the red root. Before going down, use the return beacon: it refills your time in the fog."},
       "spoiler": {"fr": "La balise est en haut du grand escalier est du puits, et le trou qui mène au gardien est juste derrière.", "en": "The beacon is at the top of the large eastern staircase of the well, and the pit leading to the guardian is right behind it."},
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/enshrouded-how-to-beat-fell-thunderbrute/"},
         {"name": "AllThings.How", "url": "https://allthings.how/clear-the-elixir-well-in-enshrouded-full-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "ACHI_32913a06-f9d7-452d-99b3-b8e4f0b84438",
+      "tip": {"fr": "Grimpe d'abord la tour ancienne de la région : elle montre les lieux importants autour. Cherche ensuite au fond des puits d'élixir, et coupe chaque racine à la hache.", "en": "Climb the region's ancient tower first: it shows the important places around it. Then search the bottom of the elixir wells, and cut each root with an axe."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/enshrouded-how-to-fast-travel/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/enshrouded-how-to-beat-fell-thunderbrute/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/enshrouded-1-0-all-shroud-root-and-elixir-well-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACHI_6ba4a3eb-ba71-44ca-aaaa-ad5599696d5f",
+      "tip": {"fr": "Grimpe d'abord la tour ancienne de la région : elle montre les lieux importants autour. Cherche ensuite au fond des puits d'élixir, et coupe chaque racine à la hache.", "en": "Climb the region's ancient tower first: it shows the important places around it. Then search the bottom of the elixir wells, and cut each root with an axe."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/enshrouded-how-to-fast-travel/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/enshrouded-how-to-beat-fell-thunderbrute/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/enshrouded-1-0-all-shroud-root-and-elixir-well-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACHI_d41c5d2d-bb09-4045-ab6e-59e5c2c08ea6",
+      "tip": {"fr": "Grimpe d'abord la tour ancienne de la région : elle montre les lieux importants autour. Cherche ensuite au fond des puits d'élixir, et coupe chaque racine à la hache.", "en": "Climb the region's ancient tower first: it shows the important places around it. Then search the bottom of the elixir wells, and cut each root with an axe."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/enshrouded-how-to-fast-travel/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/enshrouded-how-to-beat-fell-thunderbrute/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/enshrouded-1-0-all-shroud-root-and-elixir-well-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACHI_d4a67af1-9128-43cd-ab4f-4a76dedea063",
+      "tip": {"fr": "Grimpe d'abord la tour ancienne de la région : elle montre les lieux importants autour. Cherche ensuite au fond des puits d'élixir, et coupe chaque racine à la hache.", "en": "Climb the region's ancient tower first: it shows the important places around it. Then search the bottom of the elixir wells, and cut each root with an axe."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/enshrouded-how-to-fast-travel/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/enshrouded-how-to-beat-fell-thunderbrute/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/enshrouded-1-0-all-shroud-root-and-elixir-well-locations/"}
       ]
     },
     {
@@ -95,6 +163,15 @@
       "sources": [
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/level-up-fast-in-enshrouded/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/enshrouded-guide-how-to-level-up-fast"}
+      ]
+    },
+    {
+      "achievement": "ACHI_04eda6eb-77ce-465d-b430-44b9ede3e956",
+      "tip": {"fr": "Grimpe d'abord la tour ancienne de la région : elle montre les lieux importants autour. Cherche ensuite au fond des puits d'élixir, et coupe chaque racine à la hache.", "en": "Climb the region's ancient tower first: it shows the important places around it. Then search the bottom of the elixir wells, and cut each root with an axe."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/enshrouded-how-to-fast-travel/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/enshrouded-how-to-beat-fell-thunderbrute/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/enshrouded-1-0-all-shroud-root-and-elixir-well-locations/"}
       ]
     },
     {

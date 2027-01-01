@@ -1,7 +1,7 @@
 {
   "appid": 1583230,
   "game": "High on Life",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "ACH_NOT_KENNY": {"fr": "Traitement de valeur", "en": "Playing Favorites"},
     "ACH_HUMAN_HAVEN": {"fr": "Appât de suite", "en": "Sequel-Bait"},
@@ -20,6 +20,42 @@
     "ACH_MAKE_A_WISH": {"fr": "Donner tout votre argent", "en": "Give Away All Your Money"}
   },
   "tips": [
+    {
+      "achievement": "ACH_KILL_SLUMSLEY",
+      "missable": true,
+      "tip": {"fr": "Il se tient sur ton chemin lors de ta toute première entrée dans les bas-fonds, juste après les deux portiers. Ton arme refuse de tirer : insiste. Cette rencontre n'arrive qu'une fois.", "en": "He stands in your way the very first time you enter the slums, just after the two gatekeepers. Your gun refuses to fire: keep trying. This meeting only happens once."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/high-on-life-fallout-doesnt-let-you-do-this"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/9-torgs-location-high-on-life/"}
+      ]
+    },
+    {
+      "achievement": "ACH_GET_KNIFEY",
+      "tip": {"fr": "Il s'obtient pendant la première prime, impossible à rater. Il ouvre ensuite les coffres Luglox et s'accroche aux insectes volants pour te hisser plus haut.", "en": "You get him during the first bounty, impossible to miss. After that he opens Luglox chests and latches onto flying bugs to pull you higher."},
+      "spoiler": {"fr": "Il est sur la table de la laverie des bas-fonds. À la porte, toutes les réponses te laissent entrer.", "en": "He is on the table in the laundromat in the slums. At the door, every answer lets you in."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/how-to-get-knifey-in-high-on-life/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-knife-knifey-high-on-life/"}
+      ]
+    },
+    {
+      "achievement": "ACH_KILL_9TORG",
+      "tip": {"fr": "Cache-toi derrière les caisses ou passe entre les tirs, et saute par-dessus le rayon laser. Quand la boue monte, accroche-toi d'un insecte à l'autre avec le couteau jusqu'à ce qu'elle redescende.", "en": "Hide behind the crates or stand between the shots, and jump over the laser beam. When the sludge rises, swing from bug to bug with the knife until it goes back down."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/how-to-beat-9-torg-high-on-life-boss-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/defeat-9-torg-high-on-life/"}
+      ]
+    },
+    {
+      "achievement": "ACH_KNIFE_GENE",
+      "missable": true,
+      "tip": {"fr": "Juste après avoir récupéré le couteau, il réclame ce coup au retour à la maison : accepte tout de suite. Gene s'en remet, l'histoire ne change pas, et l'occasion ne revient pas.", "en": "Right after you get the knife, he asks for this stab once you are back home: accept straight away. Gene shrugs it off, the story does not change, and the chance does not come back."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-knife-knifey-high-on-life/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/high-on-life-achievements-guide-how-to-100/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/high-on-life-stab-gene-or-not/"}
+      ]
+    },
     {
       "achievement": "ACH_MOPLET_BOSS",
       "missable": true,
@@ -40,6 +76,24 @@
       ]
     },
     {
+      "achievement": "ACH_KILL_NIPULON",
+      "tip": {"fr": "Retiens bien sa couleur avant le combat. Dès que des copies de lui apparaissent, vise uniquement le vrai : il garde sa peau orange alors que les autres virent au vert ou au bleu.", "en": "Remember his colour before the fight. As soon as copies of him appear, aim only at the real one: he keeps his orange skin while the others turn green or blue."},
+      "spoiler": {"fr": "Entre deux phases, tu te retrouves dans une hallucination : parle au personnage qui s'y trouve, puis saute dans le trou qui s'ouvre.", "en": "Between phases you land in a hallucination: talk to the character who is there, then jump into the hole that opens."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/how-to-beat-nipulon-boss-guide-high-on-life/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/beat-nipulon-high-on-life/"}
+      ]
+    },
+    {
+      "achievement": "ACH_GET_LEZDUIT",
+      "tip": {"fr": "Cette arme est cassée quand tu la trouves, et il faut finir la prime suivante pour qu'elle soit réparée. Impossible à rater en suivant l'histoire.", "en": "This weapon is broken when you find it, and you must finish the next bounty before it is repaired. Impossible to miss if you follow the story."},
+      "spoiler": {"fr": "Tu la prends dans la base du Dr Giblets. Gene te la rend après la défaite de Nipulon.", "en": "You take it from Dr. Giblets' base. Gene gives it back after Nipulon is defeated."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/all-high-on-life-guns-and-how-to-get-them/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-lezduit-high-on-life/"}
+      ]
+    },
+    {
       "achievement": "ACH_NOT_KENNY",
       "missable": true,
       "tip": {"fr": "Tout se joue à la fin du dernier combat : change d'arme avant d'interagir.", "en": "It is decided at the end of the last fight: switch weapons before you interact."},
@@ -50,11 +104,39 @@
       ]
     },
     {
+      "achievement": "ACH_MOVIE_THEATER",
+      "tip": {"fr": "Achète le disque du cinéma au stand de cuisine de Blim City, pour 3 cristaux de téléportation, puis pose-le sur un cercle bleu. Approche-toi du bâtiment qui apparaît : pas besoin de regarder le film.", "en": "Buy the Movie Theater disc at the food stand in Blim City, for 3 Warp Crystals, then use it on a blue circle. Walk up to the building that appears: no need to watch the film."},
+      "spoiler": {"fr": "Un cercle bleu est en haut de la colline d'Upper Valley, près de l'ancien manoir.", "en": "One blue circle is at the top of the hill in Upper Valley, near the old mansion."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/417114/article/high-on-life-how-to-watch-a-full-movie-theater-location-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/high-on-life-we-paid-the-rights-to-put-a-whole-movie-achievement"}
+      ]
+    },
+    {
       "achievement": "ACH_ALEC_COUNTDOWN",
       "tip": {"fr": "Regarde la télé de la maison à chaque retour : l'émission ne passe pas toujours. Quand elle tombe, reste jusqu'au bout.", "en": "Check the TV at home each time you come back: the show is not always on. When it is, stay until the end."},
       "sources": [
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/high-on-life-achievements-guide-how-to-100/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/high-on-life-epic-legendary-prize-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_HUMAN_HAVEN",
+      "tip": {"fr": "Il te faut une carte d'accès, qui n'apparaît que tard dans l'histoire. Cherche-la avant de partir pour la dernière mission.", "en": "You need a keycard, which only appears late in the story. Look for it before leaving for the final mission."},
+      "spoiler": {"fr": "La carte est sur le bureau de Clugg, à Nova Sanctus. Au Refuge des Humains, lève la tête et monte au jetpack de plateforme en plateforme jusqu'à la porte verrouillée tout en haut, puis suis le chemin.", "en": "The card is on Clugg's desk, in Nova Sanctus. In the Human Haven, look up and jetpack from platform to platform to the locked door at the very top, then follow the path."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/417120/article/high-on-life-how-to-unlock-the-secret-ending-sequel-bait-achievement-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/high-on-life-how-to-get-secret-ending"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/high-on-life-human-haven-keycard-location/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ALL_LUGLOXES",
+      "tip": {"fr": "Attends d'avoir le jetpack et les bottes aimantées avant de ratisser chaque zone. Le couteau ouvre les coffres, et ils apparaissent en bleu quand tu scannes. Compte aussi ceux cachés dans les lieux invoqués par les disques de téléportation.", "en": "Wait until you have the jetpack and the Mag-Boots before combing each area. The knife opens the chests, and they show in blue when you scan. Count the ones hidden in the places summoned by Warp Discs too."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/high-on-life-slums-all-luglox-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/417712/article/high-on-life-how-to-find-all-ludlox-loot-boxes-the-slums-locations-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/high-on-life-achievements-guide-how-to-100/"}
       ]
     },
     {
