@@ -1,0 +1,97 @@
+{
+  "appid": 1496790,
+  "game": "Gotham Knights",
+  "checked": "2027-01-01",
+  "hidden": {
+    "MYSTERY_01": {"fr": "Ultime affaire", "en": "Loose Ends"},
+    "MYSTERY_02": {"fr": "Murmures", "en": "Whispered Words"},
+    "MYSTERY_03": {"fr": "Ténèbres", "en": "Lock and Key"},
+    "MYSTERY_04": {"fr": "La vie de palace", "en": "Bad Apples in Every Orchard"},
+    "MYSTERY_05": {"fr": "Entre les murs de Gotham", "en": "From Inside Gotham's Walls"},
+    "MYSTERY_06": {"fr": "Sans voix", "en": "Voiceless"},
+    "FREEZE_1": {"fr": "Problème de poids", "en": "To the Victor Go the Spoils"},
+    "FREEZE_1_5": {"fr": "Mauvais Quartz d'heure", "en": "Quartzer Life Crisis"},
+    "FREEZE_2": {"fr": "Vague de froid", "en": "Snow Problem"},
+    "FREEZE_3": {"fr": "Retour au frais", "en": "Cooldown"},
+    "HARLEY_1": {"fr": "Derrière les barreaux", "en": "Har, Har, Har, Very Funny"},
+    "HARLEY_3": {"fr": "Coup de théâtre", "en": "Working Hard or Harley Working?"},
+    "HARLEY_4": {"fr": "Consultation privée", "en": "Universal Health Scare"},
+    "CLAYFACE_2": {"fr": "Coupez !", "en": "The Show Mud Go On"},
+    "CLAYFACE_3": {"fr": "Réservoir à idées", "en": "Rock and a Hard Place"},
+    "HARLEY_2": {"fr": "ReQtification", "en": "Get ReQ'd"},
+    "CLAYFACE_1": {"fr": "Colosse aux pieds d'argile", "en": "Something in the Clay"},
+    "ALL_VILLAIN": {"fr": "La fin d'une époque", "en": "End of an Era"},
+    "KNIGHTHOOD_1": {"fr": "Chevalerie", "en": "Knighthood"},
+    "KNIGHTHOOD_2": {"fr": "Digne succession", "en": "A Worthy Successor"},
+    "HERO_PROGRESSION_1": {"fr": "Débuts prometteurs", "en": "First Step Into the Knight"},
+    "DEFEAT_LOS_1": {"fr": "Hors ligue", "en": "Out of Their League"},
+    "DEFEAT_LOS_2": {"fr": "La Man-Bat-famille", "en": "The Man-Bat Family"},
+    "DEFEAT_COO_1": {"fr": "Pas d'ergotage", "en": "Talonted"},
+    "GOTHAM_COO_PAGES": {"fr": "Chouette découverte", "en": "Read Owl About It"},
+    "CRIME_FIGHTER_1": {"fr": "Surveillance rapprochée", "en": "Expert Crime Fighter"},
+    "CRIME_FIGHTER_2": {"fr": "Vigilance extrême", "en": "Not On My Watch"},
+    "MYSTERY_07": {"fr": "Parmi les ombres", "en": "Seeking Asylum"},
+    "MYSTERY_08": {"fr": "Chevalier de Gotham", "en": "Gotham Knight"},
+    "HARLEY_SHOWDOWN_1": {"fr": "Coup de maillet", "en": "A Sophisticated Mallet"},
+    "FREEZE_SHOWDOWN_1": {"fr": "Grosse dégelée", "en": "Icebreaker"},
+    "FREEZE_SHOWDOWN_2": {"fr": "Tonnerre mécanique", "en": "Don't Mecha Big Deal About It"},
+    "CLAYFACE_SHOWDOWN_1": {"fr": "Clap de fin", "en": "That's Showbiz, Clayby"},
+    "TALIA_SHOWDOWN_1": {"fr": "Face à ses démons", "en": "Confronting Your Demon"},
+    "ALL_SHOWDOWN": {"fr": "Fin des hostilités", "en": "Showdown Sovereign"},
+    "ALL_HEROIC_ASSAULT": {"fr": "Dans les profondeurs de Gotham", "en": "Gotham's Greatest Depths"},
+    "AC1_HA_BLACKGATE": {"fr": "Marteau et glaçon", "en": "Hammer and Icicle"},
+    "AC1_HA_RESERVOIR": {"fr": "Il est terrible de gaspiller un crime", "en": "Crime Is a Terrible Thing to Waste"},
+    "AC1_HA_STARLABS": {"fr": "Le froid, la brute et le moche", "en": "The Cold, the Bad and the Ugly"},
+    "AC1_HA_DEFEAT_MOST_WANTED": {"fr": "Quand on cherche, on trouve", "en": "It's Nice to Be Wanted"}
+  },
+  "tips": [
+    {
+      "achievement": "KNIGHTHOOD_1",
+      "tip": {"fr": "Chaque héros a ses propres épreuves. La plus longue demande d'arrêter dix crimes prémédités : garde le même héros.", "en": "Each hero has their own trials. The longest one asks you to stop ten premeditated crimes: stay with the same hero."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/gotham-knights-guide-all-challenges-and-how-to-complete-them"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-premeditated-crime-gotham-knights/"}
+      ]
+    },
+    {
+      "achievement": "KNIGHTHOOD_2",
+      "tip": {"fr": "Chaque héros a ses propres épreuves. La plus longue demande d'arrêter dix crimes prémédités : garde le même héros.", "en": "Each hero has their own trials. The longest one asks you to stop ten premeditated crimes: stay with the same hero."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/gotham-knights-guide-all-challenges-and-how-to-complete-them"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-premeditated-crime-gotham-knights/"}
+      ]
+    },
+    {
+      "achievement": "GOTHAM_MURALS",
+      "tip": {"fr": "Il y en a douze. Maintiens le scanner RA devant la fresque pour la valider.", "en": "There are twelve. Hold the AR scanner on the mural to log it."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/gotham-knights-guide-all-collectibles-and-their-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/384520/article/gotham-knights-how-to-find-all-12-street-art-murals-collectibles-locations/"}
+      ]
+    },
+    {
+      "achievement": "GOTHAM_HISTORICAL_PLATES",
+      "tip": {"fr": "Il y en a quarante. Cherche une petite plaque sur le côté des bâtiments qui ont un nom.", "en": "There are forty. Look for a small plaque on the side of buildings that have a name."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/gotham-knights-guide-all-collectibles-and-their-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/384592/article/gotham-knights-all-landmarks-history-major-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CRIME_FIGHTER_2",
+      "tip": {"fr": "Une nuit avant, bats et interroge des criminels pour récolter des indices, puis rentre au beffroi : les crimes prémédités apparaissent en rouge sur la carte.", "en": "The night before, beat and question criminals to gather clues, then go back to the Belfry: premeditated crimes show up in red on the map."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/385048/article/gotham-knights-how-to-find-premeditated-crimes/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-premeditated-crime-gotham-knights/"}
+      ]
+    },
+    {
+      "achievement": "CRAFTING_LEGENDARY_SET",
+      "tip": {"fr": "Le métal Nth manque toujours. Chasse les criminels les plus recherchés, repérables à leur couronne : ils en donnent le plus.", "en": "Nth Metal is always short. Hunt the Most Wanted criminals, marked with a crown: they give the most."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/388382/article/gotham-knights-how-to-farm-nth-metal-legendary-materials-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-nth-metal-gotham-knights/"}
+      ]
+    }
+  ]
+}

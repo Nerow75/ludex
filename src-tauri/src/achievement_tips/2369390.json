@@ -1,0 +1,61 @@
+{
+  "appid": 2369390,
+  "game": "Far Cry 6",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "FC6_Ach_2",
+      "tip": {"fr": "Fais-le dès le début, avant de trop avancer dans l'histoire. Sauvegarde, regarde la fin, puis recharge.", "en": "Do it right at the start, before you get far in the story. Save, watch the ending, then reload."},
+      "spoiler": {"fr": "Après la mission où tu libères la première île, prends le bateau qu'on te propose, et va tout droit jusqu'à sortir de la carte.", "en": "After the mission that frees the first island, take the boat you are offered, and go straight until you leave the map."},
+      "sources": [
+        {"name": "Player Assist", "url": "https://playerassist.com/get-secret-ending-far-cry-6/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/how-to-get-the-secret-ending-of-far-cry-6/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/far-cry-6-how-to-get-the-secret-ending-hidden-in-plain-sight-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "FC6_Ach_12",
+      "tip": {"fr": "Coupe d'abord l'alarme, puis les soldats. Il y a plus de canons que nécessaire : 16 suffisent.", "en": "Cut the alarm first, then deal with the soldiers. There are more cannons than you need: 16 are enough."},
+      "spoiler": {"fr": "Il y en a 26, dont plusieurs dans des missions de l'histoire.", "en": "There are 26, several of them in story missions."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/far-cry-6-all-anti-aircraft-cannon-locations"},
+        {"name": "Player Assist", "url": "https://playerassist.com/destroy-anti-aircraft-guns-far-cry-6/"}
+      ]
+    },
+    {
+      "achievement": "FC6_Ach_14",
+      "tip": {"fr": "Cherche une grotte de la première île : elle lance la quête, qui demande trois reliques aux quatre coins de Yara.", "en": "Look for a cave on the first island: it starts the quest, which asks for three relics from all over Yara."},
+      "spoiler": {"fr": "C'est la grotte d'Oluwo. Rapporte les reliques à l'autel, puis bats la panthère : elle devient un amigo.", "en": "It is Oluwo Cave. Bring the relics back to the altar, then beat the panther: it becomes an Amigo."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/268225/article/far-cry-6-how-to-unlock-the-black-panther-amigo-shoot-through-walls-triada-relics-guide/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/get-oluso-far-cry-6/"}
+      ]
+    },
+    {
+      "achievement": "FC6_Ach_28",
+      "tip": {"fr": "Il y en a 13, souvent enfermés dans des caisses. Tends l'oreille. Ceux d'Ubisoft Connect ne comptent pas.", "en": "There are 13 of them, often shut in crates. Listen for them. The ones from Ubisoft Connect do not count."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/far-cry-6-all-rooster-locations"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/far-cry-6-rooster-locations/"}
+      ]
+    },
+    {
+      "achievement": "FC6_Ach_29",
+      "tip": {"fr": "Le jeu de base en contient exactement cinq. Cherche les histoires de Yara liées à des animaux.", "en": "The base game has exactly five. Look for the Yaran Stories about animals."},
+      "spoiler": {"fr": "Guapo vient avec l'histoire, Chorizo est à la ferme Montero, Boom Boom dans un conteneur à Feroza, Chicharrón dans une ferme, et Oluso après les reliques de Triada.", "en": "Guapo comes with the story, Chorizo is at Montero Farm, Boom Boom in a container in Feroza, Chicharrón at a farm, and Oluso after the Triada relics."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/268355/article/far-cry-6-how-to-unlock-all-5-amigos-animal-companions-guide/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/unlock-far-cry-6-amigos/"}
+      ]
+    },
+    {
+      "achievement": "FC6_Ach_30",
+      "tip": {"fr": "Tu le rencontres au tout début, avec l'histoire : impossible de le rater.", "en": "You meet him very early, with the story: you cannot miss him."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/guapo-crocodile-amigo-far-cry-6/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/268355/article/far-cry-6-how-to-unlock-all-5-amigos-animal-companions-guide/"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "appid": 920210,
+  "game": "LEGO Star Wars: The Skywalker Saga",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "TRUE_JEDI_ONE_LEVEL",
+      "tip": {"fr": "Refais les niveaux en jeu libre et casse tout. L'aimant à pièces et les multiplicateurs remplissent la jauge bien plus vite.", "en": "Replay the levels in Free Play and smash everything. The stud magnet and the multipliers fill the bar much faster."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lego-star-wars-the-skywalker-saga-how-to-achieve-true-jedi-status/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/296938/article/lego-star-wars-skywalker-saga-what-skills-you-need-to-unlock-first/"}
+      ]
+    },
+    {
+      "achievement": "TRUE_JEDI_ALL_LEVELS",
+      "tip": {"fr": "Refais les niveaux en jeu libre et casse tout. L'aimant à pièces et les multiplicateurs remplissent la jauge bien plus vite.", "en": "Replay the levels in Free Play and smash everything. The stud magnet and the multipliers fill the bar much faster."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lego-star-wars-the-skywalker-saga-how-to-achieve-true-jedi-status/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/296938/article/lego-star-wars-skywalker-saga-what-skills-you-need-to-unlock-first/"}
+      ]
+    },
+    {
+      "achievement": "MINIKITS_ONE_LEVEL",
+      "tip": {"fr": "Achète l'amélioration qui détecte les objets proches, puis refais les niveaux en jeu libre pour avoir toutes les classes sous la main.", "en": "Buy the upgrade that detects nearby collectibles, then replay the levels in Free Play to have every class at hand."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/301289/article/lego-star-wars-skywalker-saga-how-to-find-all-kyber-bricks-collectibles-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/lego-star-wars-the-skywalker-saga-guide-all-core-upgrades-and-class-upgrades"}
+      ]
+    },
+    {
+      "achievement": "MINIKITS_ALL_LEVELS",
+      "tip": {"fr": "Achète l'amélioration qui détecte les objets proches, puis refais les niveaux en jeu libre pour avoir toutes les classes sous la main.", "en": "Buy the upgrade that detects nearby collectibles, then replay the levels in Free Play to have every class at hand."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/301289/article/lego-star-wars-skywalker-saga-how-to-find-all-kyber-bricks-collectibles-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/lego-star-wars-the-skywalker-saga-guide-all-core-upgrades-and-class-upgrades"}
+      ]
+    },
+    {
+      "achievement": "FULLY_UPGRADE_ONE_CHAR_CLASS",
+      "tip": {"fr": "Une amélioration vaut pour tous les personnages de la classe. Garde tes briques Kyber pour une seule classe d'abord.", "en": "An upgrade counts for every character of the class. Keep your Kyber Bricks for a single class first."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lego-star-wars-the-skywalker-saga-earn-unlock-upgrades-fast/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/lego-star-wars-the-skywalker-saga-guide-all-core-upgrades-and-class-upgrades"}
+      ]
+    },
+    {
+      "achievement": "FULLY_UPGRADE_ALL_CHAR_CLASSES",
+      "tip": {"fr": "Une amélioration vaut pour tous les personnages de la classe. Garde tes briques Kyber pour une seule classe d'abord.", "en": "An upgrade counts for every character of the class. Keep your Kyber Bricks for a single class first."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lego-star-wars-the-skywalker-saga-earn-unlock-upgrades-fast/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/lego-star-wars-the-skywalker-saga-guide-all-core-upgrades-and-class-upgrades"}
+      ]
+    },
+    {
+      "achievement": "COLLECT_EVERY_DATACARD",
+      "tip": {"fr": "Il y en a 19, une par lieu. Pars avec un Jedi et un personnage de classe Scavenger (nom anglais), et le détecteur d'objets au niveau 3.", "en": "There are 19, one per place. Take a Scavenger and a Jedi with you, and the Collectible Detector at level 3."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lego-star-wars-the-skywalker-saga-all-datacard-locations/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/lego-star-wars-the-skywalker-saga-guide-all-datacard-locations-and-what-they-unlock"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/301289/article/lego-star-wars-skywalker-saga-how-to-find-all-kyber-bricks-collectibles-guide/"}
+      ]
+    },
+    {
+      "achievement": "COLLECT_ALL_KYBERBRICKS",
+      "tip": {"fr": "Dans l'espace, détruis la comète Kyber de chaque planète : cinq briques d'un coup. Le détecteur d'objets, dans les améliorations, marque les autres sur la carte.", "en": "In space, destroy the Kyber comet of each planet: five bricks at once. The Collectible Detector, among the upgrades, marks the others on the map."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lego-star-wars-the-skywalker-saga-kyber-bricks-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/lego-star-wars-the-skywalker-saga-guide-how-to-quickly-farm-studs"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/301289/article/lego-star-wars-skywalker-saga-how-to-find-all-kyber-bricks-collectibles-guide/"}
+      ]
+    },
+    {
+      "achievement": "JEDI_MIND_TRICKS_CANTINA",
+      "tip": {"fr": "Vise quelqu'un avec un Jedi, maintiens la touche de changement de personnage et choisis « Panic » (panique) : il se bat avec les autres.", "en": "Target someone with a Jedi, hold the character swap button and choose \"Panic\": they fight the others."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/297368/article/lego-star-wars-skywalker-saga-how-to-complete-all-level-challenges-return-of-the-jedi/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/lego-star-wars-the-skywalker-saga-guide-all-core-upgrades-and-class-upgrades"}
+      ]
+    },
+    {
+      "achievement": "EARN_10B_STUDS",
+      "tip": {"fr": "Chaque datacard achète un multiplicateur de pièces, de x2 à x10. Ils se cumulent : prends-les dans l'ordre.", "en": "Each datacard buys a stud multiplier, from x2 to x10. They stack: take them in order."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/298946/article/lego-star-wars-skywalker-saga-how-to-earn-unlimited-studs-fast-stud-farming-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/lego-star-wars-the-skywalker-saga-guide-how-to-quickly-farm-studs"}
+      ]
+    },
+    {
+      "achievement": "COMPLETE_FLIGHT_LEVEL_WITHOUT_DYING",
+      "tip": {"fr": "Choisis un niveau de vol court : le dernier de l'épisode IV se finit en quelques minutes.", "en": "Choose a short flight level: the last one of Episode IV takes a few minutes."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/296931/article/lego-star-wars-skywalker-saga-how-to-unlock-studs-x2-early-easy-stud-farming-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/lego-star-wars-the-skywalker-saga-guide-how-to-quickly-farm-studs"}
+      ]
+    }
+  ]
+}

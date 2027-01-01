@@ -13,7 +13,7 @@ import { t, useLang } from "../lib/i18n";
 import { remember, remembered } from "../lib/library";
 import { latestEntry } from "../lib/resume";
 import { spatialNext } from "../lib/spatial";
-import { readTaste } from "../lib/taste";
+import { tasteOf } from "../lib/taste";
 import { hasVersion, platformsLabel, versionsOf } from "../lib/versions";
 import { Art, Logo } from "./Art";
 import { reveal } from "./couchFocus";
@@ -71,7 +71,7 @@ export default function CouchMode({ games, collections, playing, scanning, actio
   const lang = useLang();
   const plain = useMemo(() => couchRows(games, playing, collections), [games, playing, collections, lang]);
   const habits = useHabits(playing);
-  const taste = useMemo(() => readTaste(games), [games]);
+  const taste = tasteOf(games);
   const [wanted, setWanted] = useState<FreeTime>(() => remembered("freeTime", FREE_TIMES, DEFAULT_FREE_TIME));
   const times = useMemo(() => (habits ? timesWithIdeas(games, habits, playing) : []), [games, habits, playing]);
   const time = nearestTime(times, wanted);

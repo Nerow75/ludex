@@ -2544,7 +2544,10 @@ export default function App() {
               ref={searchRef}
               value={query}
               onChange={(e) => changeQuery(e.target.value)}
-              onFocus={() => setInSearch(true)}
+              onFocus={() => {
+                setInSearch(true);
+                requestIdleCallback(() => mindOf(cards), { timeout: 1000 });
+              }}
               onBlur={() => {
                 setInSearch(false);
                 setIdea(-1);

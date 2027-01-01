@@ -1,0 +1,48 @@
+{
+  "appid": 1850570,
+  "game": "Death Stranding Director's Cut",
+  "checked": "2027-01-01",
+  "hidden": {
+    "001": {"fr": "Profession livreur", "en": "Delivering Is What I Do"},
+    "002": {"fr": "Reconstruire l'Amérique", "en": "Rebuilding America"},
+    "003": {"fr": "On a besoin de toi", "en": "We Need You"},
+    "004": {"fr": "Incassable", "en": "I Won't Break"},
+    "005": {"fr": "BB...", "en": "BB..."},
+    "006": {"fr": "On ne fait plus qu'une", "en": "We're Whole Again"},
+    "007": {"fr": "Les BB : un pont entre ce monde et celui de l'au-delà", "en": "BBs: A Bridge Between This World and the One Beyond"},
+    "008": {"fr": "« BB »", "en": "\"BB\""},
+    "009": {"fr": "Soixante morts et soixante résurrections par jour", "en": "Sixty Deaths and Sixty Births in a Day"},
+    "010": {"fr": "La particule de Dieu", "en": "The Particle of God"},
+    "011": {"fr": "Je suis votre Die-Hardman", "en": "I'm Your Die-Hardman"},
+    "012": {"fr": "Qu'on me rende mon bébé", "en": "Bring Back My Baby"},
+    "013": {"fr": "Elle attend que vous veniez la rejoindre sur la Grève", "en": "She's waiting for you on the Beach."},
+    "014": {"fr": "Merci, Sam", "en": "Thank You, Sam"},
+    "015": {"fr": "Merci pour tout", "en": "Thanks for Everything"},
+    "024": {"fr": "Un nouveau jour pour les UCA", "en": "A New Day for the UCA"},
+    "025": {"fr": "Nous croyons en Sam", "en": "In Sam We Trust"},
+    "027": {"fr": "Connexion illimitée", "en": "Best Beloved"},
+    "028": {"fr": "Aimer et être aimé", "en": "Like and Be Liked"},
+    "029": {"fr": "Le porteur du peuple", "en": "The People's Porter"},
+    "030": {"fr": "Le porteur le plus célèbre du monde", "en": "The World's Most Popular Porter"},
+    "033": {"fr": "Artisan chiral", "en": "Chiral Crafter"},
+    "034": {"fr": "Soif de connaissances", "en": "A Thirst for Knowledge"},
+    "035": {"fr": "Puits de savoir", "en": "Fount of Knowledge"},
+    "036": {"fr": "Une affaire personnelle", "en": "The Custom Kid"},
+    "037": {"fr": "Une baignade bien méritée", "en": "Soak and Sigh"},
+    "044": {"fr": "Super livreur", "en": "Great Deliverer"},
+    "051": {"fr": "La particule de Dieu débusquée", "en": "God Particle Go-Getter"},
+    "053": {"fr": "Tous dans la même tempête", "en": "Any Porter in a Storm"},
+    "058": {"fr": "J'en pouvais plus !", "en": "I Couldn't Hold it In!"},
+    "060": {"fr": "Sons apaisants", "en": "Soothing Sounds"}
+  },
+  "tips": [
+    {
+      "achievement": "059",
+      "tip": {"fr": "Trouve une paveuse automatique et donne-lui cristaux chiraux, métaux et céramiques, en plusieurs fois si besoin. Un seul tronçon suffit.", "en": "Find an auto-paver and give it chiral crystals, metals and ceramics, in several trips if needed. A single section is enough."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/death-stranding-how-to-build-roads"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/186827/article/death-stranding-how-to-farm-for-resources-build-more-roads-easy-materials-guide/"}
+      ]
+    }
+  ]
+}

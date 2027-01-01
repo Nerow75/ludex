@@ -1,0 +1,32 @@
+{
+  "appid": 418370,
+  "game": "Resident Evil 7",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "ACHIEVEMENT_11",
+      "tip": {"fr": "Finis d'abord le jeu en Normal : tu gagnes un pistolet très puissant et un manuel qui renforce ta garde, rangés dans le coffre de la partie suivante.", "en": "Finish the game on Normal first: you earn a very powerful handgun and a manual that improves your guard, kept in the item box of your next run."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/90464/article/resident-evil-7-biohazard-heres-what-you-unlock-for-finishing-re7/"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-7-item-guide-end-game-unlocks/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_35",
+      "tip": {"fr": "Garde-le pour une deuxième partie, avec les récompenses de fin. Il donne une scie circulaire et des lunettes qui montrent les objets, utiles pour la suite.", "en": "Keep it for a second run, with the endgame rewards. It gives a circular saw and glasses that show items, useful for what comes next."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/90464/article/resident-evil-7-biohazard-heres-what-you-unlock-for-finishing-re7/"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-7-item-guide-end-game-unlocks/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_37",
+      "tip": {"fr": "Garde sur toi les deux manuels de défense : l'un vient avec la fin du jeu, l'autre avec toutes les statuettes détruites. Ensemble, ils réduisent encore plus les dégâts quand tu pares.", "en": "Carry both defense manuals: one comes from finishing the game, the other from destroying every statuette. Together they cut damage even more when you block."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/91160/article/resident-evil-7-biohazard-100-achievement-trophy-guide/"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-7-item-guide-end-game-unlocks/"}
+      ]
+    }
+  ]
+}

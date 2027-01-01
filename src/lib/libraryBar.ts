@@ -30,3 +30,7 @@ export function firstByLetter<T extends { title: string }>(games: readonly T[]):
   }
   return found;
 }
+
+export const zeros = (text: string): string => text.replace(/\d/g, "0");
+
+export const widthKey = (count: string, label: string | null): string => `${label === null ? "" : `${label} `}${zeros(count)}`;

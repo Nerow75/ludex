@@ -13,6 +13,8 @@ import { PlayIcon } from "./Icons";
 import { EmptyState } from "./States";
 import { useGrowing } from "./useGrowing";
 
+const CELL = { width: 340, height: 80 };
+
 /**
  * Section « Historique » : les jeux lancés, du plus récent au plus ancien (date du launcher ou de
  * Ludex), avec la durée de la dernière session quand Ludex l'a mesurée et qu'elle est la dernière connue.
@@ -23,7 +25,7 @@ export function HistoryList({ games, playing, openGame, openMenu, play }: Sectio
   // Libellés des périodes (« Aujourd'hui ») relus au changement de langue.
   // eslint-disable-next-line react-hooks/exhaustive-deps
   const groups = useMemo(() => historyGroups(list), [list, language]);
-  const { shown, more } = useGrowing(list.length);
+  const { shown, more } = useGrowing(list.length, undefined, CELL);
   const visible = useMemo(() => firstGames(groups, shown), [groups, shown]);
   const [sessions, setSessions] = useState<ReadonlyMap<string, PastSession>>(() => new Map());
 

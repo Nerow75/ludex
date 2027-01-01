@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { firstByLetter, fittingItems, JUMP_LETTERS, titleLetter } from "./libraryBar";
+import { firstByLetter, fittingItems, JUMP_LETTERS, titleLetter, widthKey } from "./libraryBar";
 
 describe("fittingItems", () => {
   const largeurs = [50, 60, 70, 80];
@@ -48,5 +48,17 @@ describe("firstByLetter", () => {
     const premiers = firstByLetter(jeux);
     expect([...premiers].map(([l, g]) => [l, g.title])).toEqual([["#", "2048"], ["A", "Abzu"], ["E", "Éden"], ["Z", "Zelda"]]);
     expect([...premiers.keys()].every((l) => JUMP_LETTERS.includes(l))).toBe(true);
+  });
+});
+
+describe("widthKey", () => {
+  it("donne la même clé à deux comptes d'autant de chiffres, le nom n'étant écrit que sur le launcher choisi", () => {
+    expect(widthKey("218", null)).toBe(widthKey("190", null));
+    expect(widthKey("218", "Steam")).toBe(widthKey("190", "Steam"));
+  });
+  it("distingue le nombre de chiffres et le launcher choisi", () => {
+    expect(widthKey("18", null)).not.toBe(widthKey("218", null));
+    expect(widthKey("218", "Steam")).not.toBe(widthKey("218", null));
+    expect(widthKey("218", "Epic")).not.toBe(widthKey("218", "Steam"));
   });
 });

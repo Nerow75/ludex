@@ -1,0 +1,41 @@
+{
+  "appid": 1971870,
+  "game": "Mortal Kombat 1",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "EB0D4578",
+      "tip": {"fr": "Chaque personnage a une Fatality connue dès le départ : change de personnage à chaque combat. La deuxième arrive au niveau de maîtrise 14.", "en": "Every character knows one Fatality from the start: switch character each fight. The second one comes at mastery level 14."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/476163/article/mortal-kombat-1-full-fatality-list-how-to-do-all-fatalities-and-how-to-unlock-them/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/mortal-kombat-1-guide-all-characters-and-kameos-fatalities-button-inputs"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mortal-kombat-1-how-to-unlock-fatalities/"}
+      ]
+    },
+    {
+      "achievement": "2E7840DA",
+      "tip": {"fr": "Cinq kaméos de plus se débloquent avec le niveau de ton compte, tous les cinq niveaux jusqu'au 25. Le mode Invasions le fait monter vite.", "en": "Five more Kameos unlock with your account level, every five levels up to 25. Invasions raises it quickly."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/476153/article/mortal-kombat-1-how-to-unlock-kameo-fighters/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/mortal-kombat-1-how-to-unlock-all-characters-and-kameos"}
+      ]
+    },
+    {
+      "achievement": "20745379",
+      "tip": {"fr": "Chaque tirage coûte 1 000 pièces : il en faut dix. Le sanctuaire est dans le menu des extras.", "en": "Each draw costs 1,000 Koins: you need ten. The Shrine is in the extras menu."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/mortal-kombat-1-guide-how-to-earn-koins-and-dragon-krystals"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/476049/article/mortal-kombat-1-how-to-unlock-new-cosmetics/"}
+      ]
+    },
+    {
+      "achievement": "E9EC214C",
+      "tip": {"fr": "Plusieurs charges peuvent servir dans un même combat : prends un talisman qui en a au moins quatre.", "en": "Several charges can be spent in a single fight: equip a talisman that has at least four."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/mortal-kombat-1-guide-all-invasion-klues-and-how-to-solve-them"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/mortal-kombat-1-how-to-solve-every-invasion-klue/"}
+      ]
+    }
+  ]
+}
