@@ -1,0 +1,54 @@
+{
+  "appid": 1846380,
+  "game": "Need for Speed Unbound",
+  "checked": "2027-01-01",
+  "hidden": {
+    "Achievement_GOSCC_3": {"fr": "Nouveau crew", "en": "New Crew"},
+    "Achievement_GOSCC_4": {"fr": "Ah, tu veux jouer à ça ?", "en": "Oh, It's On"},
+    "Achievement_GOSCC_5": {"fr": "Le Lake est à nous", "en": "Lake Better Watch Out"},
+    "Achievement_GOSCC_6": {"fr": "Famille recomposée", "en": "Found Family"},
+    "Achievement_GOSCC_7": {"fr": "Salut Lakeshore !", "en": "Hey Lakeshore"}
+  },
+  "tips": [
+    {
+      "achievement": "Achievement_GOSCC_2",
+      "tip": {"fr": "Le niveau d'alerte du jour se garde pour la nuit, et ne retombe qu'après la nuit. Enchaîne les courses de jour pour arriver à la nuit déjà très recherché.", "en": "The heat you gain during the day carries over to the night, and only resets once the night is over. Race a lot by day to start the night already very wanted."},
+      "sources": [
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/need-for-speed/unbound/earn-money-fast-nfs-unbound/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/need-for-speed-unbound-guide-how-to-quickly-farm-and-earn-more-money"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_15",
+      "tip": {"fr": "L'argent ne compte qu'une fois au garage, et tu perds tout si les flics t'attrapent. Ajoute des paris aux courses, sème la police, puis rentre.", "en": "Money only counts once you reach the garage, and you lose it all if the cops bust you. Add side bets to your races, lose the police, then head back."},
+      "sources": [
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/need-for-speed/unbound/earn-money-fast-nfs-unbound/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/need-for-speed-unbound-guide-how-to-quickly-farm-and-earn-more-money"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_16",
+      "tip": {"fr": "Fais les livraisons, parie contre tes rivaux et termine les petits défis de chaque session. Semer la police avec une grosse alerte rapporte aussi beaucoup plus.", "en": "Do the deliveries, bet against your rivals and finish the small challenges of each session. Losing the police at high heat also pays much more."},
+      "sources": [
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/need-for-speed/unbound/earn-money-fast-nfs-unbound/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/need-for-speed-unbound-guide-how-to-quickly-farm-and-earn-more-money"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_22",
+      "tip": {"fr": "Le niveau d'alerte du jour se garde pour la nuit, et ne retombe qu'après la nuit. Enchaîne les courses de jour pour arriver à la nuit déjà très recherché.", "en": "The heat you gain during the day carries over to the night, and only resets once the night is over. Race a lot by day to start the night already very wanted."},
+      "sources": [
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/need-for-speed/unbound/earn-money-fast-nfs-unbound/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/need-for-speed-unbound-guide-how-to-quickly-farm-and-earn-more-money"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_35",
+      "tip": {"fr": "Les voitures de classe S+ dépassent cette vitesse sans amélioration. La Bugatti Chiron Sport est la plus rapide du jeu.", "en": "Tier S+ cars go over this speed with no upgrade. The Bugatti Chiron Sport is the fastest in the game."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/fastest-car-nfs-unbound/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/need-for-speed-unbound-guide-all-collectible-locations-upgrading-lakeshore-online-garage-and-the-fastest-cars"}
+      ]
+    }
+  ]
+}

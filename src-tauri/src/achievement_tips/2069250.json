@@ -1,0 +1,80 @@
+{
+  "appid": 2069250,
+  "game": "High On Life 2",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_GP_EscapeAlienZoo": {"fr": "Le code, c’est pour les autres", "en": "Broke the Code"},
+    "ACH_GP_KillKregButtons": {"fr": "La guerre des Boutons", "en": "Smash That Kreg Button"},
+    "ACH_GP_KillMuppyDoo": {"fr": "Intervention délicate", "en": "Invasive Procedure"},
+    "ACH_GP_KillBlueWizard": {"fr": "Fin des enregistrements pour Fred Melamed", "en": "Thats A Wrap on Character Actor Fred Melamed"},
+    "ACH_GP_KillGwendolyn": {"fr": "Mon papa d’abord", "en": "Dad's All, Folks"},
+    "ACH_GP_KillBerkel": {"fr": "Salut, et merci encore pour les fantômes", "en": "So Long, and Thanks For All The Ghosts"},
+    "ACH_GP_KillNipulon": {"fr": "Le procès du siècle", "en": "Trial of the Century"},
+    "ACH_GP_FoundEroticWorms": {"fr": "Vous avez séduit les 34 vers lubriques", "en": "Romanced All 34 Erotic Worm Monsters"},
+    "ACH_GP_DrewAWiener": {"fr": "C’était un zizi ?", "en": "Was That A Wiener?"},
+    "ACH_BurnKregsClothes": {"fr": "Le feu au fesses", "en": "Witness the Burning Bush"},
+    "ACH_MurderMysterySolved": {"fr": "Columbo de l’espace", "en": "Columbo in Space"},
+    "ACH_AllGurgulaTransmissions": {"fr": "Le Dr Gurgula reviendra…", "en": "Dr. Gurgula Will Return..."},
+    "ACH_DrinkPoisonVial": {"fr": "Scientifique n° 1", "en": "#1 Scientist"},
+    "ACH_SpareBronkinBucko": {"fr": "Des étoiles plein les yeux", "en": "Starstruck"},
+    "ACH_HalfCourtWin": {"fr": "Kobe !", "en": "Kobe!"},
+    "ACH_KillLizzieEnding": {"fr": "La bonne fin", "en": "The Good Ending"},
+    "ACH_EscapeRoomEnding": {"fr": "Mémoire d’ankh", "en": "Ankhs For The Memories"},
+    "ACH_FlushSomeone": {"fr": "Adieu", "en": "Fare Thee Well"},
+    "ACH_JeppyPlaydate": {"fr": "Du bon temps avec Jeppy", "en": "Nice Day With Jeppy"},
+    "ACH_ReuniteBALLGuys": {"fr": "La B.A.L.L est dans votre camp", "en": "B.A.L.L. In The Family"},
+    "ACH_FrasierCraneMachine": {"fr": "Où est Maris ?", "en": "Where's Maris?"},
+    "ACH_Play8BitNipulon": {"fr": "Guerrier de la 8 bits", "en": "8-Bit Warrior"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_MurderMysterySolved",
+      "missable": true,
+      "tip": {"fr": "Une seule chance par partie. Ramasse tous les indices et parle à chaque suspect avant d'accuser quelqu'un.", "en": "One chance per run. Pick up every clue and talk to every suspect before you accuse anyone."},
+      "spoiler": {"fr": "La coupable est O.B. Oberon. Tes preuves : la mort de son frère, son parfum de rose, et son trophée de tir. Personne d'autre ne pouvait tirer.", "en": "The killer is O.B. Oberon. Your proof: her brother's death, her rosy perfume, and her shooting trophy. Nobody else could have fired."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/high-on-life-2-columbo-in-space-trophy-guide"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-evidence-locations-to-solve-the-murder-mystery-high-on-life-2/"}
+      ]
+    },
+    {
+      "achievement": "ACH_AllGurgulaTransmissions",
+      "missable": true,
+      "tip": {"fr": "Il y en a trois, et certaines sont dans des missions de l'histoire où tu ne reviens pas. Regarde les conduits d'aération.", "en": "There are three, and some are in story missions you cannot go back to. Check the vents."},
+      "spoiler": {"fr": "Pendant le sauvetage de ton père, après le gros mutant, grimpe dans le coin de la salle aux grandes vitres : un conduit mène à la première.", "en": "While you rescue your dad, after the big mutant, climb up the corner of the room with the large windows: a vent leads to the first one."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/high-on-life-2-all-dr-gurgulas-transmission-locations"},
+        {"name": "AllThings.How", "url": "https://allthings.how/high-on-life-2-every-step-of-the-rescue-your-dad-from-the-cult-mission/"}
+      ]
+    },
+    {
+      "achievement": "ACH_EscapeRoomEnding",
+      "missable": true,
+      "tip": {"fr": "Cette fin se prépare avant la dernière mission, avec une activité facultative à finir en entier.", "en": "This ending is set up before the final mission, with a side activity you must finish completely."},
+      "spoiler": {"fr": "Finis les trois pièces de Twilly's No Escape (Pinkline Harbor), puis accepte d'être recontacté. Après le dernier boss, touche l'ankh au sol en quittant le bar.", "en": "Finish the three rooms of Twilly's No Escape (Pinkline Harbor), then agree to be contacted. After the last boss, use the ankh on the floor as you leave the bar."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/high-on-life-2-how-to-get-secret-ending"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/561329/article/high-on-life-2-how-to-unlock-a-secret-escape-room-ending/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ReuniteBALLGuys",
+      "tip": {"fr": "Ils sont trois, à trouver dans l'ordre que tu veux. Chacun se gagne avec un petit jeu.", "en": "There are three of them, in any order you like. Each one is won through a small game."},
+      "spoiler": {"fr": "Danse au Liquid Nights (Pinkline Harbor), courses du taxi à Circuit Arcadia, et pêche du poisson doré au Zoo. Monte ensuite l'arme dans ta base.", "en": "Dance at Liquid Nights (Pinkline Harbor), taxi rides in Circuit Arcadia, and the golden fish at the Zoo. Then put the gun together in your base."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/high-on-life-2-all-ball-guy-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-ball-guy-locations-for-ball-gun-high-on-life-2/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/561201/article/high-on-life-2-how-to-get-the-b-a-l-l-gun-all-ball-guy-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACH_DopeFishTank",
+      "tip": {"fr": "Il te faut chaque poisson unique des huit coins de pêche. Vise ceux qui brillent en doré : tu ne les as pas encore.", "en": "You need every unique fish from the eight fishing spots. Aim for the ones with a golden sparkle: you do not have them yet."},
+      "spoiler": {"fr": "Pour la canne, soulève avec Travis le bateau du pêcheur à Pinkline Harbor. Il y a trois coins là-bas, deux à Circuit Arcadia et trois au Zoo.", "en": "For the rod, use Travis to lift the fisherman's boat in Pinkline Harbor. There are three spots there, two in Circuit Arcadia and three at the Zoo."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/high-on-life-2-tanks-for-the-memories-trophy-guide"},
+        {"name": "AllThings.How", "url": "https://allthings.how/high-on-life-2-every-fishing-spot-and-how-to-fill-the-quarters-aquarium/"}
+      ]
+    }
+  ]
+}

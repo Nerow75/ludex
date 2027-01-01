@@ -1,0 +1,134 @@
+{
+  "appid": 1670870,
+  "game": "MADiSON",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_MADiSON_10": {"fr": "Il est là", "en": "He is here"},
+    "ACH_MADiSON_11": {"fr": "Grand-mère avait raison", "en": "Grandma was right"},
+    "ACH_MADiSON_18": {"fr": "Aveugle", "en": "Blinded"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_MADiSON_03",
+      "tip": {"fr": "Il te faut un outil trouvé en chemin pour déterrer cette cassette, cachée dans une pièce que tu connais déjà. Écoute-la ensuite sur un lecteur de la maison.", "en": "You need a tool found along the way to dig out this tape, hidden in a room you already know. Then play it on a player in the house."},
+      "spoiler": {"fr": "Avec le pied-de-biche, arrache la latte mal fixée du plancher du grenier, près du lit. Passe ensuite la cassette dans le lecteur de la cuisine.", "en": "With the crowbar, pry up the loose floorboard in the attic, near the bed. Then play the tape on the player in the kitchen."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/madison-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/madison-you-shouldnt-have-listened-trophy-/-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_MADiSON_06",
+      "tip": {"fr": "Ces collectibles sont des photos accrochées un peu partout : prends-les toi-même en photo pour les valider. Regarde derrière toi et au-dessus des portes en entrant dans une pièce.", "en": "These collectibles are pictures stuck all over the place: take a photo of them to collect them. Look behind you and above the doors when you enter a room."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/madison-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/madison-all-collectible-locations-all-red-amp-blue-photos"}
+      ]
+    },
+    {
+      "achievement": "ACH_MADiSON_07",
+      "tip": {"fr": "Ces collectibles sont des photos accrochées un peu partout : prends-les toi-même en photo pour les valider. Regarde derrière toi et au-dessus des portes en entrant dans une pièce.", "en": "These collectibles are pictures stuck all over the place: take a photo of them to collect them. Look behind you and above the doors when you enter a room."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/madison-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/madison-all-collectible-locations-all-red-amp-blue-photos"}
+      ]
+    },
+    {
+      "achievement": "ACH_MADiSON_08",
+      "tip": {"fr": "Ces collectibles sont des photos accrochées un peu partout : prends-les toi-même en photo pour les valider. Regarde derrière toi et au-dessus des portes en entrant dans une pièce.", "en": "These collectibles are pictures stuck all over the place: take a photo of them to collect them. Look behind you and above the doors when you enter a room."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/madison-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/madison-all-collectible-locations-all-red-amp-blue-photos"}
+      ]
+    },
+    {
+      "achievement": "ACH_MADiSON_09",
+      "tip": {"fr": "Ces collectibles sont des photos accrochées un peu partout : prends-les toi-même en photo pour les valider. Regarde derrière toi et au-dessus des portes en entrant dans une pièce.", "en": "These collectibles are pictures stuck all over the place: take a photo of them to collect them. Look behind you and above the doors when you enter a room."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/madison-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/madison-all-collectible-locations-all-red-amp-blue-photos"}
+      ]
+    },
+    {
+      "achievement": "ACH_MADiSON_10",
+      "tip": {"fr": "Il suffit de traîner trop longtemps au mauvais endroit : la mort ne te fait pas tout recommencer.", "en": "Just linger too long in the wrong place: dying does not send you back to the start."},
+      "spoiler": {"fr": "Dans l'église, attends pendant la période de 1951 : Hans finit par arriver et par t'attraper.", "en": "In the church, wait around in the 1951 period: Hans eventually shows up and catches you."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/madison-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/madison-100-walkthrough"}
+      ]
+    },
+    {
+      "achievement": "ACH_MADiSON_15",
+      "tip": {"fr": "La page est par terre, juste derrière une porte qui demande deux clés de même forme. Baisse les yeux dès que tu la franchis.", "en": "The page is on the floor, right behind a door that needs two keys of the same shape. Look down as soon as you walk through."},
+      "spoiler": {"fr": "Garde les deux clés triangulaires (l'une vient du placard de la cuisine) et ouvre la porte au bout du tout premier couloir. La page est en bas, à droite.", "en": "Keep both triangular keys (one comes from the kitchen cupboard) and open the door at the end of the very first hallway. The page is down on the right."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/madison-elizabeths-memoirs-trophy-/-achievement-guide"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/madison-100-walkthrough"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/madison-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_MADiSON_16",
+      "tip": {"fr": "Une fois la traque lancée, chaque minute compte. Repère les lieux et utilise tes premières bougies avant de la déclencher.", "en": "Once the hunt starts, every minute counts. Learn the layout and use your first candles before you trigger it."},
+      "spoiler": {"fr": "Hans ne chasse qu'après l'histoire du confessionnal et la feuille glissée sous la porte. En 1951, ne t'attarde pas dans la grande salle. Place chaque bougie sous le tableau qui va avec son labyrinthe de couleur.", "en": "Hans only hunts after the confessional story and the paper slipped under the door. In 1951, do not linger in the main hall. Place each candle under the painting that goes with its coloured maze."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/madison-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/madison-100-walkthrough"}
+      ]
+    },
+    {
+      "achievement": "ACH_MADiSON_19",
+      "tip": {"fr": "C'est faisable tôt dans la partie : cherche le miroir de la salle de bains, dans le couloir des chambres, et retourne-le.", "en": "You can do this early on: look for the mirror in the bathroom, in the bedroom hallway, and turn it around."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/madison-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/madison-100-walkthrough"}
+      ]
+    },
+    {
+      "achievement": "ACH_MADiSON_20",
+      "tip": {"fr": "Garde le marteau sur toi avant d'entrer et avance sans flâner : il y a cinq étages à visiter avec l'ascenseur.", "en": "Keep the hammer on you before going in and move along: there are five floors to visit with the elevator."},
+      "spoiler": {"fr": "Photographie les tombes de Robert Hale au premier étage et de Judith Hale au deuxième. Casse puis photographie celles de Drake Fletcher au troisième et de Lynn Jamie au quatrième. Finis par le miroir du cinquième.", "en": "Photograph Robert Hale's grave on the first floor and Judith Hale's on the second. Break open, then photograph Drake Fletcher's on the third and Lynn Jamie's on the fourth. Finish with the mirror on the fifth."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/madison-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/madison-mausoleum-walkthrough"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/madison-100-walkthrough"}
+      ]
+    },
+    {
+      "achievement": "ACH_MADiSON_21",
+      "tip": {"fr": "Frappe l'ampoule pour changer la pièce, regarde vite les étagères autour de toi, et recommence tant que l'objet n'y est pas.", "en": "Hit the light bulb to change the room, quickly scan the shelves around you, and repeat until the item shows up."},
+      "spoiler": {"fr": "L'objet à trouver est le pied-de-biche. Prends-le, puis frappe encore l'ampoule pour lancer la fin de la scène.", "en": "The item to find is the crowbar. Take it, then hit the bulb once more to start the end of the scene."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/madison-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/madison-100-walkthrough"}
+      ]
+    },
+    {
+      "achievement": "ACH_MADiSON_22",
+      "tip": {"fr": "Les virages se ressemblent et tourner toujours du même côté ne marche pas. Apprends le trajet avant d'entrer, et recharge ta partie si tu te perds.", "en": "The turns all look alike and always turning the same way does not work. Learn the route before you go in, and reload if you get lost."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/madison-how-to-get-through-the-tunnel-section-follow-me-trophy-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/328468/article/madison-how-to-complete-the-labyrinth-as-quickly-as-possible-follow-me-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_MADiSON_23",
+      "tip": {"fr": "Tu la trouves en allant au puits pour la première fois. Sers-t'en sur le puits fermé : elle casse, et c'est le but.", "en": "You find it on your first trip to the well. Use it on the sealed well: it breaks, and that is the point."},
+      "spoiler": {"fr": "La pelle est à droite du chemin, derrière la porte rouge de la cave.", "en": "The shovel is on the right of the path, behind the red door in the basement."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/madison-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/madison-grandpas-tools-trophy-/-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_MADiSON_24",
+      "tip": {"fr": "Quatre objets de l'histoire vont sur quatre statues. Garde-les dans ton coffre au lieu de les chercher à la fin.", "en": "Four story items go on four statues. Keep them in your storage instead of hunting for them at the end."},
+      "spoiler": {"fr": "Il s'agit du crâne, de la boîte du soleil, de la boîte de la lune et de la bague. Les statues t'attendent dans la pièce où tu as trouvé l'appareil photo.", "en": "They are the skull, the sun box, the moon box and the ring. The statues wait in the room where you found the camera."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/madison-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/madison-100-walkthrough"}
+      ]
+    }
+  ]
+}

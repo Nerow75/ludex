@@ -1,0 +1,170 @@
+{
+  "appid": 1252330,
+  "game": "DEATHLOOP",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ach_3": {"fr": "Un jour parfait", "en": "One Perfect Day"},
+    "ach_4": {"fr": "Bienvenue sur Blackreef", "en": "Welcome To Blackreef"},
+    "ach_5": {"fr": "Bébé, tu es un feu d'artifice", "en": "Baby, You're a Firework"},
+    "ach_6": {"fr": "Egoraphobie", "en": "Egoraphobia"},
+    "ach_7": {"fr": "Liaison dangereuse", "en": "Dangerous Liaison"},
+    "ach_8": {"fr": "Une offre qu'elle ne peut pas refuser", "en": "An Offer She Can't Refuse"},
+    "ach_9": {"fr": "Au-delà de l'horizon", "en": "Beyond The Horizon"},
+    "ach_10": {"fr": "Gooooood morning, Blackreef !", "en": "Gooooood Morning, Blackreef!"},
+    "ach_12": {"fr": "Mourir, mourir et mourir encore", "en": "Die, Die, And Die Again"},
+    "ach_16": {"fr": "Hamburger alpha", "en": "Alpha Burger"},
+    "ach_17": {"fr": "Accord de puissance", "en": "Power Chord"},
+    "ach_18": {"fr": "Jour du jugement", "en": "Judgement Day"},
+    "ach_19": {"fr": "Fin de partie", "en": "Game Over"},
+    "ach_20": {"fr": "Solution quantique", "en": "Quantum Solution"},
+    "ach_21": {"fr": "L'homme pas si invisible", "en": "Not-So-Invisible Man"},
+    "ach_22": {"fr": "Pas vu venir", "en": "Didn't See It Coming"},
+    "ach_23": {"fr": "Délices violents", "en": "Violent Delights"},
+    "ach_24": {"fr": "Fantôme au festin", "en": "Ghost At The Feast"},
+    "ach_52": {"fr": "Les vieilles habitudes ont la vie dure", "en": "Old Habits Die Hard"}
+  },
+  "tips": [
+    {
+      "achievement": "ach_7",
+      "tip": {"fr": "Les symboles à relever changent d'une partie à l'autre : note les tiens, une solution lue ailleurs ne marchera pas.", "en": "The symbols to note down change from one game to the next: write down yours, a solution read elsewhere will not work."},
+      "spoiler": {"fr": "Les quatre pictogrammes sont dans la forteresse de Fia. Ils donnent l'ordre des cassettes de la machine de Charlie, à Fristad Rock.", "en": "The four pictograms are in Fia's fortress. They give the tape order for Charlie's machine, in Fristad Rock."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/260235/article/deathloop-how-to-kill-charlie-fia-at-the-same-time-violent-delights-guide/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/deathloop-pictograms-charlie-fia-fortress-afternoon-delight/"}
+      ]
+    },
+    {
+      "achievement": "ach_16",
+      "tip": {"fr": "Il faut l'attraper chez lui, pendant sa fête.", "en": "You have to catch him at home, during his party."},
+      "spoiler": {"fr": "Aleksis est à Updaam, le soir, dans son manoir.", "en": "Aleksis is in Updaam, in the evening, in his mansion."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/259640/article/deathloop-how-to-kill-aleksis-with-the-meat-grinder-signature-assassination-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deathloop-guide-all-slabs-and-their-locations-and-the-best-powers"}
+      ]
+    },
+    {
+      "achievement": "ach_18",
+      "tip": {"fr": "Va le faire tôt dans la journée : Harriet n'est à sa place qu'à un moment précis.", "en": "Do it early in the day: Harriet is only in place at one specific time."},
+      "spoiler": {"fr": "Elle est à Karl's Bay, le matin.", "en": "She is in Karl's Bay, in the morning."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/259660/article/deathloop-how-to-kill-harriet-with-poison-gas-signature-assassination-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deathloop-guide-all-slabs-and-their-locations-and-the-best-powers"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/deathloop-slabs-upgrades-how-to-get/"}
+      ]
+    },
+    {
+      "achievement": "ach_20",
+      "tip": {"fr": "Repère toutes les versions avant de tirer la première balle. Un pouvoir qui relie les ennemis entre eux fait gagner beaucoup de temps.", "en": "Spot every version before firing the first shot. A power that links enemies together saves a lot of time."},
+      "spoiler": {"fr": "Il y en a 15, dans le labo du Complexe, l'après-midi. Nexus, le module de Harriet, relie les cibles entre elles.", "en": "There are 15 of them, in the lab at The Complex, in the afternoon. Nexus, Harriet's Slab, links targets together."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/259700/article/deathloop-how-to-kill-every-wenjie-in-90-seconds-signature-assassination-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/keep-weapons-infuse-deathloop/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deathloop-guide-all-slabs-and-their-locations-and-the-best-powers"}
+      ]
+    },
+    {
+      "achievement": "ach_21",
+      "tip": {"fr": "Tu trouveras un suppresseur tout près de lui, pas besoin d'en apporter un.", "en": "You will find a nullifier close to him, no need to bring one."},
+      "spoiler": {"fr": "Egor est au Complexe, le soir. Son camp contient des suppresseurs à ramasser.", "en": "Egor is at The Complex, in the evening. His camp has nullifiers to pick up."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/259655/article/deathloop-how-to-kill-egor-with-the-nullifier-signature-assassination-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/deathloop-egor-control-panel/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/deathloop-slabs-upgrades-how-to-get/"}
+      ]
+    },
+    {
+      "achievement": "ach_22",
+      "tip": {"fr": "Aucune alerte avant de la tuer. Sinon, elle lance un compte à rebours d'environ une minute.", "en": "No alarm before you kill her. Otherwise she starts a countdown of about a minute."},
+      "spoiler": {"fr": "Fia est à Fristad Rock, à midi, près de son réacteur.", "en": "Fia is in Fristad Rock, at noon, near her reactor."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/259665/article/deathloop-how-to-kill-fia-without-causing-a-meltdown-signature-assassination-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deathloop-guide-how-to-find-all-pictograms-and-spy-hideouts"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/deathloop-slabs-upgrades-how-to-get/"}
+      ]
+    },
+    {
+      "achievement": "ach_23",
+      "tip": {"fr": "Il faut d'abord trouver le moment où ils se voient en secret.", "en": "First find out when they meet in secret."},
+      "spoiler": {"fr": "Suis la piste « Les petits plaisirs » : ils se retrouvent dans un bunker de Fristad Rock, l'après-midi.", "en": "Follow the \"Afternoon Delight\" lead: they meet in a bunker in Fristad Rock, in the afternoon."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/260235/article/deathloop-how-to-kill-charlie-fia-at-the-same-time-violent-delights-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deathloop-guide-how-to-find-all-pictograms-and-spy-hideouts"}
+      ]
+    },
+    {
+      "achievement": "ach_25",
+      "tip": {"fr": "L'infusion n'est pas disponible au début : elle se débloque en suivant l'histoire. Ensuite, elle coûte du résiduum.", "en": "Infusion is not available at first: you unlock it by following the story. After that it costs Residuum."},
+      "spoiler": {"fr": "Elle s'obtient en battant Wenjie dans son labo du Complexe, l'après-midi.", "en": "You get it by beating Wenjie in the lab at The Complex, in the afternoon."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/keep-weapons-infuse-deathloop/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/259700/article/deathloop-how-to-kill-every-wenjie-in-90-seconds-signature-assassination-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_26",
+      "tip": {"fr": "Chaque module a quatre améliorations. Élimine le même Visionnaire boucle après boucle, et infuse chaque amélioration avant la fin de la journée.", "en": "Each Slab has four upgrades. Take down the same Visionary loop after loop, and infuse every upgrade before the day ends."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deathloop-guide-all-slabs-and-their-locations-and-the-best-powers"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/deathloop-slabs-upgrades-how-to-get/"}
+      ]
+    },
+    {
+      "achievement": "ach_27",
+      "tip": {"fr": "Chaos réduit aussi les dégâts reçus : lance-toi dans un groupe serré au lieu de rester à couvert.", "en": "Havoc also cuts the damage you take: charge a tight group instead of staying in cover."},
+      "spoiler": {"fr": "Le module vient de Fia, à Fristad Rock, à midi.", "en": "The Slab comes from Fia, in Fristad Rock, at noon."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deathloop-guide-all-slabs-and-their-locations-and-the-best-powers"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/260885/article/deathloop-which-slab-powers-you-need-to-get-first-walkthrough/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/deathloop-slabs-upgrades-how-to-get/"}
+      ]
+    },
+    {
+      "achievement": "ach_28",
+      "tip": {"fr": "Le module de base ne suffit pas : il te faut l'amélioration qui échange ta place avec celle d'un ennemi.", "en": "The basic Slab is not enough: you need the upgrade that swaps your place with an enemy's."},
+      "spoiler": {"fr": "Module et améliorations viennent de Charlie, à Updaam, à midi.", "en": "The Slab and its upgrades come from Charlie, in Updaam, at noon."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deathloop-guide-all-slabs-and-their-locations-and-the-best-powers"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/260885/article/deathloop-which-slab-powers-you-need-to-get-first-walkthrough/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/deathloop-slabs-upgrades-how-to-get/"}
+      ]
+    },
+    {
+      "achievement": "ach_29",
+      "tip": {"fr": "Relie deux ennemis éloignés l'un de l'autre, puis tire sur un seul : l'autre prend les mêmes dégâts.", "en": "Link two enemies standing far apart, then shoot only one: the other takes the same damage."},
+      "spoiler": {"fr": "Le module vient de Harriet, à Karl's Bay, le matin.", "en": "The Slab comes from Harriet, in Karl's Bay, in the morning."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deathloop-guide-all-slabs-and-their-locations-and-the-best-powers"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/260885/article/deathloop-which-slab-powers-you-need-to-get-first-walkthrough/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/deathloop-slabs-upgrades-how-to-get/"}
+      ]
+    },
+    {
+      "achievement": "ach_30",
+      "tip": {"fr": "Ce module attrape et projette les ennemis : lance-les en l'air, puis vise la tête.", "en": "This Slab grabs and throws enemies: send them into the air, then aim for the head."},
+      "spoiler": {"fr": "Il vient d'Aleksis, à Updaam, le soir.", "en": "It comes from Aleksis, in Updaam, in the evening."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deathloop-guide-all-slabs-and-their-locations-and-the-best-powers"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/260885/article/deathloop-which-slab-powers-you-need-to-get-first-walkthrough/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/deathloop-slabs-upgrades-how-to-get/"}
+      ]
+    },
+    {
+      "achievement": "ach_31",
+      "tip": {"fr": "Reste immobile entre deux attaques si tu as la bonne amélioration : l'invisibilité ne consomme alors plus d'énergie.", "en": "Stand still between two attacks if you have the right upgrade: invisibility then stops using power."},
+      "spoiler": {"fr": "Le module vient d'Egor, au Complexe, le soir.", "en": "The Slab comes from Egor, at The Complex, in the evening."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deathloop-guide-all-slabs-and-their-locations-and-the-best-powers"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/deathloop-slabs-upgrades-how-to-get/"}
+      ]
+    },
+    {
+      "achievement": "ach_53",
+      "tip": {"fr": "Il apparaît 14 fois, et pas au même endroit selon l'heure. Note les lieux et les heures déjà faits.", "en": "He shows up 14 times, in a different spot depending on the time of day. Write down the places and times you have done."},
+      "spoiler": {"fr": "Quatre fois au Complexe et à Updaam (une par moment de la journée), trois fois à Karl's Bay (jamais à midi) et à Fristad Rock (jamais le soir).", "en": "Four times at The Complex and in Updaam (one per time of day), three times in Karl's Bay (never at noon) and Fristad Rock (never in the evening)."},
+      "sources": [
+        {"name": "VidaExtra", "url": "https://www.vidaextra.com/guias-y-trucos/guia-deathloop-como-matar-al-personaje-casi-desnudo-cada-mapa"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/264030/article/deathloop-how-to-find-all-14-mostly-naked-guys-deathday-suit-guide/"}
+      ]
+    }
+  ]
+}

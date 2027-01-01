@@ -1,0 +1,166 @@
+{
+  "appid": 3017860,
+  "game": "DOOM: The Dark Ages",
+  "checked": "2027-01-01",
+  "hidden": {
+    "NEW_ACHIEVEMENT_1_0": {"fr": "Un sombre commencement", "en": "A Dark Beginning"},
+    "NEW_ACHIEVEMENT_1_1": {"fr": "Bagarre à grande échelle", "en": "Supersized Brawl"},
+    "NEW_ACHIEVEMENT_1_2": {"fr": "Destruction massive", "en": "Bringing the House Down"},
+    "NEW_ACHIEVEMENT_1_3": {"fr": "Évasion", "en": "Jailbreak"},
+    "NEW_ACHIEVEMENT_1_4": {"fr": "Trop en colère pour mourir", "en": "Too Angry to Die"},
+    "NEW_ACHIEVEMENT_1_5": {"fr": "Retour d’Argent", "en": "Argent Return"},
+    "NEW_ACHIEVEMENT_1_6": {"fr": "Ils ne craignent qu’une seule chose", "en": "The Only Thing They Fear"},
+    "NEW_ACHIEVEMENT_1_7": {"fr": "Jeu terminé", "en": "Game Complete"},
+    "NEW_ACHIEVEMENT_1_8": {"fr": "Champion Vagary à terre !", "en": "Vagary Down!"},
+    "NEW_ACHIEVEMENT_1_9": {"fr": "Champion Agaddon à terre !", "en": "Agaddon Champion Down!"},
+    "NEW_ACHIEVEMENT_1_10": {"fr": "Champion Komodo à terre !", "en": "Komodo Champion Down!"},
+    "NEW_ACHIEVEMENT_1_14": {"fr": "Donne-moi ça", "en": "Gimme That"},
+    "NEW_ACHIEVEMENT_1_16": {"fr": "Bénédiction ancestrale", "en": "Ancestral Blessing"},
+    "NEW_ACHIEVEMENT_1_17": {"fr": "Gros investissement", "en": "Powerful Investment"}
+  },
+  "tips": [
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_7",
+      "tip": {"fr": "Prends la difficulté qui t'amuse : aucun trophée ne demande un niveau précis.", "en": "Pick the difficulty you enjoy: no trophy asks for a specific one."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/doom-the-dark-ages-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/complete-doom-the-dark-ages-trophy-list-how-to-get-all-achievements-and-trophies/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_10",
+      "tip": {"fr": "Il est sur ta route, tu n'as pas à le chercher.", "en": "It stands on your path, no need to hunt for it."},
+      "spoiler": {"fr": "Il t'attend dès le début du chapitre 14, la Flèche de Nerathul.", "en": "It waits for you right at the start of chapter 14, Spire of Nerathul."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/doom-the-dark-ages-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-secret-areas-toys-in-chapter-14-spire-of-nerathul-doom-the-dark-ages/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_11",
+      "tip": {"fr": "Ramasse l'or dès le début : les améliorations s'achètent dans les sanctuaires placés dans les niveaux, à partir du chapitre 2.", "en": "Pick up gold from the start: upgrades are bought at the shrines placed in the levels, from chapter 2 on."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/doom-the-dark-ages-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/doom-the-dark-ages-how-to-upgrade-equipment/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_12",
+      "tip": {"fr": "Achète d'abord toutes les améliorations d'une même arme : son défi de maîtrise n'apparaît qu'après.", "en": "Buy every upgrade of one weapon first: its mastery challenge only shows up afterwards."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/doom-the-dark-ages-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/doom-the-dark-ages-how-to-upgrade-equipment/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_13",
+      "tip": {"fr": "Chaque arme doit être améliorée à fond avant de montrer son défi. Change souvent d'arme et termine un défi avant de passer au suivant.", "en": "Every weapon must be fully upgraded before it shows its challenge. Switch weapons often and finish one challenge before moving on."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/doom-the-dark-ages-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/doom-the-dark-ages-how-to-upgrade-equipment/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_14",
+      "tip": {"fr": "Impossible à rater : l'histoire te la donne.", "en": "You cannot miss it: the story hands it to you."},
+      "spoiler": {"fr": "Elle arrive au chapitre 14, la Flèche de Nerathul.", "en": "It comes in chapter 14, Spire of Nerathul."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/doom-the-dark-ages-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/539139/article/doom-the-dark-ages-when-youll-get-every-gun/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_16",
+      "tip": {"fr": "Rien à chercher : elle arrive avec l'histoire.", "en": "Nothing to look for: it comes with the story."},
+      "spoiler": {"fr": "Tu la reçois au début du chapitre 9, la Forge ancestrale.", "en": "You get it at the start of chapter 9, Ancestral Forge."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/doom-the-dark-ages-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-unlock-shield-runes-in-doom-the-dark-ages/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_17",
+      "tip": {"fr": "Mets tes rubis et tes pierres spectrales sur une seule rune au lieu de les répartir.", "en": "Put your Rubies and Wraithstones into a single rune instead of spreading them."},
+      "spoiler": {"fr": "Les runes arrivent aux chapitres 9, 11, 12 et 14 : tu peux commencer par la première.", "en": "The runes come in chapters 9, 11, 12 and 14: you can start with the first one."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/doom-the-dark-ages-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-unlock-shield-runes-in-doom-the-dark-ages/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_18",
+      "tip": {"fr": "Garde de l'or, des rubis et des pierres spectrales pour la fin : la dernière arme de corps à corps arrive tard.", "en": "Save some Gold, Rubies and Wraithstones for late in the game: the last melee weapon comes late."},
+      "spoiler": {"fr": "C'est le Dreadmace, au chapitre 15.", "en": "It is the Dreadmace, in chapter 15."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/doom-the-dark-ages-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/539139/article/doom-the-dark-ages-when-youll-get-every-gun/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-secret-areas-toys-in-chapter-15-city-of-ryuul-doom-the-dark-ages/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_20",
+      "tip": {"fr": "Les essences démoniaques sont portées par des démons chefs, plus coriaces que les autres. Achève-en un pour la récupérer.", "en": "Demonic Essences are carried by leader demons, tougher than the rest. Finish one off to collect it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/doom-the-dark-ages-all-demonic-essence-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/538203/article/doom-the-dark-ages-how-to-100-chapter-2/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_21",
+      "tip": {"fr": "Chaque essence démoniaque donne un bonus fixe : santé, armure ou munitions. Ne laisse donc aucun démon chef derrière toi.", "en": "Each Demonic Essence gives a set bonus: health, armor or ammo. So never leave a leader demon behind."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/doom-the-dark-ages-all-demonic-essence-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/538203/article/doom-the-dark-ages-how-to-100-chapter-2/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_22",
+      "tip": {"fr": "Chaque essence démoniaque donne un bonus fixe : santé, armure ou munitions. Ne laisse donc aucun démon chef derrière toi.", "en": "Each Demonic Essence gives a set bonus: health, armor or ammo. So never leave a leader demon behind."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/doom-the-dark-ages-all-demonic-essence-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/538203/article/doom-the-dark-ages-how-to-100-chapter-2/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_23",
+      "tip": {"fr": "Chaque essence démoniaque donne un bonus fixe : santé, armure ou munitions. Ne laisse donc aucun démon chef derrière toi.", "en": "Each Demonic Essence gives a set bonus: health, armor or ammo. So never leave a leader demon behind."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/doom-the-dark-ages-all-demonic-essence-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/538203/article/doom-the-dark-ages-how-to-100-chapter-2/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_24",
+      "tip": {"fr": "Chaque essence démoniaque donne un bonus fixe : santé, armure ou munitions. Ne laisse donc aucun démon chef derrière toi.", "en": "Each Demonic Essence gives a set bonus: health, armor or ammo. So never leave a leader demon behind."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/doom-the-dark-ages-all-demonic-essence-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/538203/article/doom-the-dark-ages-how-to-100-chapter-2/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_26",
+      "tip": {"fr": "Il y a 24 jouets, et presque tous les chapitres en cachent. Un oubli se rattrape : les chapitres se rejouent.", "en": "There are 24 toys, and almost every chapter hides some. A missed one is no problem: chapters can be replayed."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/doom-the-dark-ages-all-toys-locations"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/doom-the-dark-ages-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-secret-areas-toys-in-chapter-11-hellbreaker-doom-the-dark-ages/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_1",
+      "tip": {"fr": "Les morceaux de relique sont à l'écart du chemin principal. Rien n'est perdu si tu en oublies : le choix des chapitres permet d'y retourner.", "en": "Relic pieces sit away from the main path. Nothing is lost if you skip one: chapter select lets you go back."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-collectables-secrets-in-doom-the-dark-ages-revelations-dlc/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/doom-the-dark-ages-revelations-chasm-of-xal-goroth-walkthrough-chapter-4/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_2",
+      "tip": {"fr": "Les morceaux de relique sont à l'écart du chemin principal. Rien n'est perdu si tu en oublies : le choix des chapitres permet d'y retourner.", "en": "Relic pieces sit away from the main path. Nothing is lost if you skip one: chapter select lets you go back."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-collectables-secrets-in-doom-the-dark-ages-revelations-dlc/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/doom-the-dark-ages-revelations-chasm-of-xal-goroth-walkthrough-chapter-4/"}
+      ]
+    }
+  ]
+}

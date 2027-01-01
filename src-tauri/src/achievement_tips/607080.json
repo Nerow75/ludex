@@ -1,0 +1,148 @@
+{
+  "appid": 607080,
+  "game": "Psychonauts 2",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_LOBOTOS_LABYRINTH": {"fr": "Employé de l'année !", "en": "Employee of the Year!"},
+    "ACH_MAILROOM": {"fr": "Premiers pas", "en": "Mentee Fresh"},
+    "ACH_HOLLIS_CLASSROOM": {"fr": "PERSONNE porte des bas avec des sandales", "en": "EVERYBODY Hates Socks with Sandals"},
+    "ACH_LUCKTOPUS": {"fr": "Savoir quand se coucher", "en": "Know When to Fold'em"},
+    "ACH_HOLLIS_HOT_STREAK": {"fr": "Révélations de gros joueur", "en": "High Roller Revelations"},
+    "ACH_COLLECTIVE_UNCONSCIOUS": {"fr": "Éternellement Jung", "en": "Jung at Heart"},
+    "ACH_FORD_FRACTURED": {"fr": "Sain d'esprit ?", "en": "Sane in the Membrane"},
+    "ACH_COMPTONS_COOKOFF": {"fr": "Au fond du gosier", "en": "Ram It Down"},
+    "ACH_PSI_KINGS_SENSORIUM": {"fr": "Un festin pour les sens", "en": "Feast of the Senses"},
+    "ACH_FORDS_FOLLICLES": {"fr": "Au bonheur des photographes", "en": "A Little Off the Top"},
+    "ACH_STRIKE_CITY": {"fr": "Strike !", "en": "Perfect Game"},
+    "ACH_CRULLERS_CORRESPONDENCE": {"fr": "À la lettre", "en": "To the Letter"},
+    "ACH_TOMB_OF_THE_SHARKOPHAGUS": {"fr": "Souvenirs enfouis", "en": "Buried Memories"},
+    "ACH_ASTRALATHE": {"fr": "La salle des reliques", "en": "The Relic Room"},
+    "ACH_CASSIES_COLLECTION": {"fr": "Victoire archétypique", "en": "Archetypal Victory"},
+    "ACH_BOBS_BOTTLES": {"fr": "Bob est ton oncle", "en": "Bob's Your Uncle"},
+    "ACH_LUCRECIAS_LAMENT": {"fr": "Une famille éclatée", "en": "Tattered Family"},
+    "ACH_FATHERLAND_FOLLIES": {"fr": "Ténèbres déluginariennes", "en": "Deluginist Darkness"},
+    "ACH_DELUGE_OF_GRULOVIA": {"fr": "Finir le travail", "en": "Finish What Was Started"},
+    "ACH_BREAK_3_GRISTOL_GRAMMAPHONES": {"fr": "Pitié, mes tympans !", "en": "Make It Stop!"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_QUEEPIE_SIDEQUEST",
+      "tip": {"fr": "Queepie change six fois de cachette. Tends l'oreille : la musique de sa radio te guide. Aucun pouvoir de fin de jeu n'est nécessaire.", "en": "Queepie switches hiding places six times. Listen up: the music from his radio guides you. No late-game power is needed."},
+      "spoiler": {"fr": "Dans l'ordre : près de la roue à eau, au fond de la grotte de Sassclops, en haut d'un arbre près de Rebel Roundabout, près des toilettes publiques, sur le toit du Lumberstack Diner, puis tout en haut, au-dessus de la grotte.", "en": "In order: near the water wheel, at the end of the Sassclops cave, up a tree near Rebel Roundabout, by the public toilets, on the roof of the Lumberstack Diner, then high up above the cave."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/254145/article/psychonauts-2-how-to-complete-search-for-queepie-optional-quest-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/psychonauts-2-queepie-locations/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/psychonauts-2-all-queepie-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_GISU_SIDEQUEST",
+      "tip": {"fr": "Trois appareils à trouver, répartis sur deux zones. Chacun ouvre un combat contre des vagues d'ennemis : garde de quoi te soigner.", "en": "Three devices to find, spread over two areas. Each one starts a fight against waves of enemies: bring healing items."},
+      "spoiler": {"fr": "Un est dans la Quarry, au fond d'une grotte à ouvrir par le feu. Les deux autres sont dans la Questionable Area : en haut des passerelles de la forêt, et dans une grotte bouchée près du camp.", "en": "One is in the Quarry, at the end of a cave you open with fire. The other two are in the Questionable Area: at the top of the forest walkways, and in a blocked cave near the camp."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/255345/article/psychonauts-2-how-to-find-all-psychoseismometers-for-gisu-mission-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/psychonauts-2-all-psychoseismometer-locations-gisu-optional-mission-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_LILI_SIDEQUEST",
+      "tip": {"fr": "Inutile d'insister trop tôt : il te faut un pouvoir gagné plus loin dans l'histoire pour atteindre le champignon.", "en": "No point insisting too early: you need a power earned later in the story to reach the fungus."},
+      "spoiler": {"fr": "Il s'agit de la bulle qui ralentit le temps. Dans la Questionable Area, ralentis la cascade qui coule à l'envers, monte sur les rondins, puis entre dans la grotte en haut.", "en": "It is the bubble that slows time. In the Questionable Area, slow the waterfall that flows upwards, climb on the logs, then enter the cave near the top."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/254540/article/psychonauts-2-how-to-find-the-rare-fungus-lili-optional-mission-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/psychonauts-2-lili-fungus-location/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SCAVENGER_HUNT",
+      "tip": {"fr": "La liste arrive tôt, mais elle ne se termine que très tard : les objets sont dispersés dans toutes les grandes zones. Ramasse-les au fil du jeu.", "en": "You get the list early, but can only finish it very late: the items are spread over all the big areas. Pick them up as you go."},
+      "spoiler": {"fr": "Le dernier se demande à Cassie, une fois son esprit terminé. Il faut aussi la bulle qui ralentit le temps pour celui de la roue à eau, et la projection pour celui du Lumberstack Diner.", "en": "The last one comes from Cassie, once you finish her mind. You also need the time-slowing bubble for the one on the water wheel, and Projection for the one in the Lumberstack Diner."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/254535/article/psychonauts-2-how-to-find-all-scavenger-hunt-locations-optional-mission-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/psychonauts-2-scavenger-hunt-side-quest-guide-all-critical-asset-locations"}
+      ]
+    },
+    {
+      "achievement": "ACH_RANK10",
+      "tip": {"fr": "Neuf cartes de défi PSY et un noyau donnent un rang à l'Otto-Matique. Les quêtes annexes et les autres objets à ramasser comptent aussi.", "en": "Nine PSI Challenge Cards and a core give you one rank at the Otto-Matic. Side quests and the other collectibles count too."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/254975/article/psychonauts-2-how-to-find-all-collectibles-in-the-motherlobe-100-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/how-to-increase-rank-psychonauts-2/"}
+      ]
+    },
+    {
+      "achievement": "ACH_RANK50",
+      "tip": {"fr": "Neuf cartes de défi PSY et un noyau donnent un rang à l'Otto-Matique. Les quêtes annexes et les autres objets à ramasser comptent aussi.", "en": "Nine PSI Challenge Cards and a core give you one rank at the Otto-Matic. Side quests and the other collectibles count too."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/254975/article/psychonauts-2-how-to-find-all-collectibles-in-the-motherlobe-100-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/how-to-increase-rank-psychonauts-2/"}
+      ]
+    },
+    {
+      "achievement": "ACH_RANK100",
+      "tip": {"fr": "Neuf cartes de défi PSY et un noyau donnent un rang à l'Otto-Matique. Les quêtes annexes et les autres objets à ramasser comptent aussi.", "en": "Nine PSI Challenge Cards and a core give you one rank at the Otto-Matic. Side quests and the other collectibles count too."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/254975/article/psychonauts-2-how-to-find-all-collectibles-in-the-motherlobe-100-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/how-to-increase-rank-psychonauts-2/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ALL_VAULTS",
+      "tip": {"fr": "Ils ont la forme d'un cochon et se cachent à l'écart du chemin. Tu peux retourner dans chaque esprit après la fin de l'histoire.", "en": "They are shaped like pigs and hide off the main path. You can return to every mind after the story ends."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/psychonauts-2-guide-how-to-find-all-figments-psi-challenge-cards-half-a-minds-and-more"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/psychonauts-2-new-game-plus-replay/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ALL_FIGMENTS",
+      "tip": {"fr": "Achète le filtre Otto-Spot à l'Otto-Matique : dans l'appareil photo, il fait ressortir ce qu'il te reste à ramasser. Une coche signale les lieux terminés.", "en": "Buy the Otto-Spot filter at the Otto-Matic: in the camera, it makes whatever is left to collect stand out. A check mark shows the finished places."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/281050/article/psychonauts-2-how-to-make-finding-collectibles-way-easier-photo-mode-trick-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/psychonauts-2-quality-of-life-patch/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ALL_BAGGAGE",
+      "tip": {"fr": "Trouve d'abord l'étiquette, puis le bagage de la même forme. Certains demandent un pouvoir gagné plus tard : reviens dans les esprits après l'histoire, rien n'est perdu.", "en": "Find the tag first, then the bag of the same shape. Some need a power earned later: go back into the minds after the story, nothing is lost."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/psychonauts-2-emotional-baggage-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/psychonauts-2-guide-how-to-find-all-figments-psi-challenge-cards-half-a-minds-and-more"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/psychonauts-2-new-game-plus-replay/"}
+      ]
+    },
+    {
+      "achievement": "ACH_FULLY_UPGRADE_PSITANIUM_POCKET",
+      "tip": {"fr": "Achète d'abord le portefeuille à 75 psitanium dès ton arrivée au Motherlobe. Celui-ci en coûte 750 : sans le premier, tu ne pourrais pas les porter.", "en": "First buy the 75 psitanium wallet as soon as you reach the Motherlobe. This one costs 750: without the first, you could not carry that much."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/253630/article/psychonauts-2-how-to-upgrade-your-wallet-earn-more-money/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/psychonauts-2-guide-how-to-increase-max-health-and-psitanium-capacity"}
+      ]
+    },
+    {
+      "achievement": "ACH_FIND_A_STRAY_THOUGHT",
+      "tip": {"fr": "L'appareil qui les capte t'est donné par Otto, dans son atelier. Parle-lui dès que tu explores le Motherlobe et ses environs.", "en": "The device that picks them up is given by Otto, in his workshop. Talk to him as soon as you explore the Motherlobe and its surroundings."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/psychonauts-2-thought-tuner/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/psychonauts-2-tips-tricks-guide-when-playing-the-game/"}
+      ]
+    },
+    {
+      "achievement": "ACH_COMBINE_CORE",
+      "tip": {"fr": "Ramasse neuf cartes de défi PSY dans le monde réel, puis achète un noyau à l'Otto-Matique pour les combiner.", "en": "Pick up nine PSI Challenge Cards in the real world, then buy a core at the Otto-Matic to combine them."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/254975/article/psychonauts-2-how-to-find-all-collectibles-in-the-motherlobe-100-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/how-to-increase-rank-psychonauts-2/"}
+      ]
+    },
+    {
+      "achievement": "ACH_REVISIT_BRAIN",
+      "tip": {"fr": "Inutile d'attendre la fin du jeu : une machine du Motherlobe permet de retourner dans les esprits déjà visités.", "en": "No need to wait for the end of the game: a machine in the Motherlobe lets you go back into minds you have visited."},
+      "spoiler": {"fr": "C'est le Brain Tumbler, dans le laboratoire de Sasha, côté Agents.", "en": "It is the Brain Tumbler, in Sasha's lab, on the Agents side."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/psychonauts-2-replay-levels/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/254545/article/psychonauts-2-how-to-find-all-collectibles-in-fords-fractured-mind-100-guide/"}
+      ]
+    }
+  ]
+}
