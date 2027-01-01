@@ -1,0 +1,40 @@
+{
+  "appid": 368260,
+  "game": "Marvel's Midnight Suns",
+  "checked": "2027-01-01",
+  "hidden": {
+    "CODA_ACHIEVEMENT_001": {"fr": "Le retour de Lilith", "en": "Lilith Returns"},
+    "CODA_ACHIEVEMENT_003": {"fr": "Le cadeau d'Oshtur", "en": "Oshtur's Gift"},
+    "CODA_ACHIEVEMENT_006": {"fr": "Extinction des feux", "en": "A Light Extinguished"},
+    "CODA_ACHIEVEMENT_010": {"fr": "PAS CONTENT", "en": "Big Mad"},
+    "CODA_ACHIEVEMENT_013": {"fr": "La famille, c'est pour la vie", "en": "Family is Forever"}
+  },
+  "tips": [
+    {
+      "achievement": "CODA_ACHIEVEMENT_038",
+      "tip": {"fr": "Quatre bâtons élémentaires sont à rapporter à l'autel, et tu peux les chercher dès le début. L'un d'eux est dans l'Abbaye même.", "en": "Four elemental rods must be brought back to the altar, and you can look for them early on. One of them is inside the Abbey itself."},
+      "spoiler": {"fr": "Feu : dans la chapelle, au fond de l'Abbaye. Eau : sous le pont, près du bassin de la cour d'entraînement. Air : dans le bois en contrebas de l'autel, à gauche. Terre : dans la tombe du Hunter.", "en": "Fire: in the chapel, at the back of the Abbey. Water: under the bridge, by the pool in the training yard. Air: in the wood below the altar, on the left. Earth: in the Hunter's tomb."},
+      "sources": [
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/midnight-suns-elemental-rod-locations/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/424358/article/marvels-midnight-suns-how-to-get-reveal-word-of-power-second-word-guide/"}
+      ]
+    },
+    {
+      "achievement": "CODA_ACHIEVEMENT_039",
+      "tip": {"fr": "Résous d'abord le mystère de l'autel d'Agatha : la récompense ouvre la porte de l'épreuve, à l'est du domaine.", "en": "Solve the mystery of Agatha's Altar first: its reward opens the gate to the trial, in the east of the grounds."},
+      "sources": [
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/midnight-suns-elemental-rod-locations/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/424358/article/marvels-midnight-suns-how-to-get-reveal-word-of-power-second-word-guide/"}
+      ]
+    },
+    {
+      "achievement": "CODA_ACHIEVEMENT_044",
+      "tip": {"fr": "Il te faut d'abord le Mot de pouvoir « Révélation ». Ce mystère s'arrête un moment : continue les missions de l'histoire, il reprendra.", "en": "You first need the \"Reveal\" Word of Power. This mystery pauses for a while: keep doing story missions, it will resume."},
+      "spoiler": {"fr": "Derrière l'église, un sort bloque la grotte : va chercher Doctor Strange. Il ne pourra t'aider qu'après l'échantillon de symbiote. Utilise ensuite « Révélation » sur les papiers du bureau et cherche les trois lieux dessinés.", "en": "Behind the church, a hex blocks the cave: fetch Doctor Strange. He can only help after the symbiote sample. Then use \"Reveal\" on the papers in the study and look for the three places drawn there."},
+      "sources": [
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/midnight-suns-hiram-shaws-church-mystery-moon-seal/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/423796/article/marvels-midnight-suns-how-to-get-purify-word-of-power-third-word-guide/"}
+      ]
+    }
+  ]
+}

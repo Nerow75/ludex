@@ -1,0 +1,32 @@
+{
+  "appid": 2448020,
+  "game": "Yooka-Replaylee",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "ACH_PUZZLING",
+      "tip": {"fr": "Chaque Grand Tome en cache huit. Il en faut quatre du même monde, et certains sortent du sol avec une Claque amicale.", "en": "Each Grand Tome hides eight. You need four from the same world, and some come out of the ground with a Buddy Slam."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/yooka-replaylee-trophy-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/yooka-replaylee-pagie-puzzle-pieces-every-location-and-how-they-work/"}
+      ]
+    },
+    {
+      "achievement": "ACH_OUT_OF_BUSINESS",
+      "tip": {"fr": "Il te faut 120 pagies pour ouvrir la dernière porte. Pas besoin de tout ramasser : il y en a bien plus dans le jeu.", "en": "You need 120 Pagies to open the last door. No need to collect them all: there are many more in the game."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/yooka-replaylee-trophy-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/yooka-replaylee-pagie-puzzle-pieces-every-location-and-how-they-work/"}
+      ]
+    },
+    {
+      "achievement": "ACH_MALICIOUS_MAKEOVER",
+      "tip": {"fr": "Il te faut 120 pagies pour ouvrir la dernière porte. Pas besoin de tout ramasser : il y en a bien plus dans le jeu.", "en": "You need 120 Pagies to open the last door. No need to collect them all: there are many more in the game."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/yooka-replaylee-trophy-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/yooka-replaylee-pagie-puzzle-pieces-every-location-and-how-they-work/"}
+      ]
+    }
+  ]
+}

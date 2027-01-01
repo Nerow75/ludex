@@ -1,0 +1,101 @@
+{
+  "appid": 2527390,
+  "game": "Dead Rising Deluxe Remaster",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "4",
+      "tip": {"fr": "Ne compte pas sur les armes de mêlée seules : en véhicule, tu écrases des groupes entiers. Consacre-lui une partie, sans suivre l'histoire.", "en": "Do not rely on melee weapons alone: in a vehicle you run over whole groups. Give it a run of its own, without following the story."},
+      "spoiler": {"fr": "Le mieux est le sous-sol : les tunnels de maintenance sont pleins de zombies et ont leurs propres véhicules. En surface, le véhicule des évadés sert aussi.", "en": "The best place is underground: the Maintenance Tunnels are full of zombies and have their own vehicles. Above ground, the convicts' vehicle works too."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/509665/article/dead-rising-deluxe-remaster-how-to-unlock-the-maintenance-tunnel/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/kill-zombies-fast-zombie-annihilator-dead-rising-deluxe-remaster/"}
+      ]
+    },
+    {
+      "achievement": "8",
+      "tip": {"fr": "Ils n'arrivent que tout à la fin, une fois les dossiers terminés. Soigne-toi et fais des réserves avant : ils sont bien plus dangereux que les zombies.", "en": "They only arrive at the very end, once the cases are complete. Heal and stock up first: they are far more dangerous than zombies."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dead-rising-1-what-to-do-after-the-facts"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/509548/article/dead-rising-deluxe-remaster-how-to-get-the-true-ending/"}
+      ]
+    },
+    {
+      "achievement": "9",
+      "tip": {"fr": "Il n'apparaît qu'à la toute fin, avec les soldats. Fais des réserves de soins avant : il a des mitrailleuses et des roquettes.", "en": "It only appears at the very end, along with the soldiers. Stock up on healing items first: it has machine guns and rockets."},
+      "spoiler": {"fr": "Il survole Leisure Park, le parc au centre de la carte.", "en": "It flies over Leisure Park, in the middle of the map."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dead-rising-1-what-to-do-after-the-facts"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/510467/article/dead-rising-deluxe-remaster-how-to-unlock-the-special-forces-uniform/"}
+      ]
+    },
+    {
+      "achievement": "13",
+      "tip": {"fr": "Réponds à Otis quand il appelle : il te signale les survivants. Chaque appel a une heure limite, alors regarde les délais avant de partir.", "en": "Answer Otis when he calls: he tells you where survivors are. Each call has a time limit, so check the deadlines before you set off."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dead-rising-1-shadow-of-the-north-plaza-walkthrough"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-rescue-survivors-in-dead-rising-deluxe-remaster/"}
+      ]
+    },
+    {
+      "achievement": "29",
+      "tip": {"fr": "Roule dans la foule là où elle est la plus dense. Ça avance aussi vers les gros succès de zombies éliminés.", "en": "Drive through the crowd where it is thickest. It also counts towards the big zombie kill achievements."},
+      "spoiler": {"fr": "Les tunnels de maintenance, sous le centre commercial, sont l'endroit idéal. Le véhicule des évadés permet aussi d'écraser ceux du parc.", "en": "The Maintenance Tunnels under the mall are the ideal place. The convicts' vehicle also lets you run over the ones in the park."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/509665/article/dead-rising-deluxe-remaster-how-to-unlock-the-maintenance-tunnel/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/kill-zombies-fast-zombie-annihilator-dead-rising-deluxe-remaster/"}
+      ]
+    },
+    {
+      "achievement": "38",
+      "tip": {"fr": "Ils tournent dans le parc, au centre de la carte, à partir du premier soir. Viens avec une bonne lame et de quoi te soigner : leur mitrailleuse fait mal à découvert.", "en": "They drive around the park in the middle of the map from the first evening. Bring a good blade and healing items: their machine gun hurts in the open."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/509551/article/dead-rising-deluxe-remaster-how-to-beat-the-prisoners/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/handle-prisoners-dead-rising-deluxe-remaster/"}
+      ]
+    },
+    {
+      "achievement": "41",
+      "tip": {"fr": "Pas besoin de finir le jeu. Choisis une nouvelle partie au menu principal et accepte de garder le niveau de Frank.", "en": "No need to finish the game. Select a new game from the main menu and agree to keep Frank's level."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dead-rising-1-new-gameplus-how-to-start-and-what-carries-over-in-new-gameplus"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/509662/article/dead-rising-deluxe-remaster-how-to-level-up-fast-pp-farming/"}
+      ]
+    },
+    {
+      "achievement": "42",
+      "tip": {"fr": "Il s'ouvre grâce à un survivant à sauver le premier soir : réponds à l'appel d'Otis vers 21 h et prépare-toi à un combat difficile.", "en": "It opens thanks to a survivor to save on the first evening: answer Otis's call around 9 PM and get ready for a hard fight."},
+      "spoiler": {"fr": "Mission Out of Control, à Wonderland Plaza : bats Adam le clown, puis suis l'employé jusqu'au raccourci vers Paradise Plaza.", "en": "Out of Control scoop, in Wonderland Plaza: beat Adam the Clown, then follow the worker to the shortcut to Paradise Plaza."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dead-rising-1-out-of-control-walkthrough"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/509668/article/dead-rising-deluxe-remaster-how-to-open-the-wonderland-plaza-shortcut/"}
+      ]
+    },
+    {
+      "achievement": "45",
+      "tip": {"fr": "Le niveau se garde d'une partie à l'autre, même après une mauvaise fin. Recommence sans regret : chaque essai te rapproche du niveau 50.", "en": "Your level carries over from one run to the next, even after a bad ending. Restart without regret: each try brings you closer to level 50."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dead-rising-1-new-gameplus-how-to-start-and-what-carries-over-in-new-gameplus"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/509662/article/dead-rising-deluxe-remaster-how-to-level-up-fast-pp-farming/"}
+      ]
+    },
+    {
+      "achievement": "46",
+      "tip": {"fr": "Un seul dossier raté et il faut recharger une sauvegarde : fais toujours passer l'histoire avant les survivants. Le dernier rendez-vous compte aussi, ne te contente pas d'attendre l'hélicoptère.", "en": "Miss a single case and you must load a save: always put the story before survivors. The last meeting counts too, do not just wait for the helicopter."},
+      "spoiler": {"fr": "Une fois tous les dossiers finis, va parler à Isabela dans la cachette de Carlito, puis sois à l'héliport à midi le 22 septembre.", "en": "Once all cases are done, go and talk to Isabela in Carlito's hideout, then be at the heliport at noon on September 22."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dead-rising-1-endings-how-to-get-all-7-endings"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/510489/article/dead-rising-deluxe-remaster-how-to-unlock-all-endings-modes/"}
+      ]
+    },
+    {
+      "achievement": "47",
+      "tip": {"fr": "Il faut la meilleure fin du mode principal, puis terminer le mode Extra qui démarre aussitôt après.", "en": "You need the best ending of the main mode, then you must complete Overtime Mode, which starts right after it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dead-rising-1-endings-how-to-get-all-7-endings"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/510489/article/dead-rising-deluxe-remaster-how-to-unlock-all-endings-modes/"}
+      ]
+    }
+  ]
+}

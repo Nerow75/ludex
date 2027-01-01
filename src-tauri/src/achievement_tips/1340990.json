@@ -1,0 +1,63 @@
+{
+  "appid": 1340990,
+  "game": "Rise of the Ronin",
+  "checked": "2027-01-01",
+  "hidden": {
+    "TROPHY_001": {"fr": "Émancipation", "en": "Flying the Nest"},
+    "TROPHY_002": {"fr": "Tomber de rideau, lever de rideau", "en": "Curtain Falls, Curtain Rises"},
+    "TROPHY_003": {"fr": "L'infiltration de la prison", "en": "Infiltrate the Prison Complex"},
+    "TROPHY_004": {"fr": "Bon souvenir", "en": "A Happy Memory"},
+    "TROPHY_005": {"fr": "Navires noirs, grandes ombres", "en": "Black Ships, Long Shadows"},
+    "TROPHY_006": {"fr": "Rencontre avec Kaishu Katsu", "en": "Meeting Kaishu Katsu"},
+    "TROPHY_007": {"fr": "Un spectacle pour le shogun", "en": "A Show for the Shogun"},
+    "TROPHY_008": {"fr": "Collaboration inattendue", "en": "Strange Bedfellows"},
+    "TROPHY_009": {"fr": "Deux villes dans les ténèbres", "en": "Cities of Darkness"},
+    "TROPHY_010": {"fr": "L'alliance Satsuma-Choshu", "en": "The Satsuma-Choshu Alliance"},
+    "TROPHY_011": {"fr": "La bataille de Toba-Fushimi", "en": "The Battle of Toba-Fushimi"},
+    "TROPHY_012": {"fr": "L'avenir d'une Lame secrète", "en": "A Veiled Edge's Future"},
+    "TROPHY_013": {"fr": "L'aube d'un nouveau Japon", "en": "The Dawn of a New Japan"},
+    "TROPHY_035": {"fr": "Heureuses rencontres", "en": "Fancy Meeting You Here"},
+    "TROPHY_043": {"fr": "Ronin solitaire", "en": "Solitary Ronin"},
+    "TROPHY_044": {"fr": "Miséricorde incarnée", "en": "Life Saver"},
+    "TROPHY_045": {"fr": "Les larmes du Démon bleu", "en": "Tears of a Blue Demon"},
+    "TROPHY_046": {"fr": "Ronde de nuit", "en": "Midnight Crossing"},
+    "TROPHY_047": {"fr": "Promesse de jours meilleurs", "en": "The Greater Opportunity"},
+    "TROPHY_048": {"fr": "Chat noir porte-bonheur", "en": "Farewell, Black Cat"},
+    "TROPHY_049": {"fr": "Fine lame crépusculaire", "en": "Twilight Fencer"},
+    "TROPHY_050": {"fr": "Plongeon de ronin", "en": "Dive of the Ronin"}
+  },
+  "tips": [
+    {
+      "achievement": "TROPHY_024",
+      "tip": {"fr": "Tu débloques ce retour en arrière au chapitre 2, depuis ta maison longue. Rejoue une mission courte du début : le succès tombe tout de suite, et cet outil te servira pour d'autres succès.", "en": "You unlock this way back in time in chapter 2, from your longhouse. Replay a short early mission: the achievement comes right away, and this tool will help with other achievements."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/rise-of-the-ronin-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/rise-of-the-ronin-guide-how-to-unlock-all-allies"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_034",
+      "tip": {"fr": "Il y en a bien plus de 50, répartis sur les trois grandes cartes : bats ceux que tu croises en explorant, sans chercher à tous les avoir. Beaucoup apparaissent pendant les événements d'ordre public.", "en": "There are many more than 50, spread across the three big maps: beat the ones you meet while exploring, no need to find them all. Many show up during Public Order events."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/rise-of-the-ronin-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/rise-of-the-ronin-guide-all-fugitive-locations"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_038",
+      "tip": {"fr": "Elles s'ouvrent avec l'histoire et quand ton lien monte : reviens voir tes alliés après chaque mission principale. Si une branche t'est fermée, change ton choix avec le Testament of the Soul.", "en": "They open up with the story and as your bond grows: go back to your allies after each main mission. If a path is closed to you, change your choice with the Testament of the Soul."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/rise-of-the-ronin-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/rise-of-the-ronin-guide-all-bond-missions-and-how-to-unlock-them"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_039",
+      "tip": {"fr": "Certains alliés dépendent de ton camp et de tes choix. Rien n'est perdu : rejoue les missions concernées avec le Testament of the Soul, choisis autrement, puis emmène l'allié une seule fois.", "en": "Some allies depend on your side and your choices. Nothing is lost: replay the missions with the Testament of the Soul, choose differently, then bring the ally along just once."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/rise-of-the-ronin-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/rise-of-the-ronin-guide-how-to-unlock-all-allies"}
+      ]
+    }
+  ]
+}

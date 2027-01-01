@@ -1,0 +1,61 @@
+{
+  "appid": 2172010,
+  "game": "Until Dawn",
+  "checked": "2027-01-01",
+  "hidden": {
+    "TRP_PSYCHOPATH": {"fr": "Les nerfs à vif", "en": "The Psycho Path"},
+    "TRP_SAW": {"fr": "Massacre à la machette", "en": "Saw That Coming"},
+    "TRP_ASH": {"fr": "Dans les griffes de la nuit", "en": "Nightmare on Ash Street"},
+    "TRP_OTHERS": {"fr": "Final Girl (et Matt)", "en": "Only Others Left Alive"},
+    "TRP_WRONGONE": {"fr": "Panic Room", "en": "You Let The Wrong One In!"},
+    "TRP_FATAL": {"fr": "Destination fatale", "en": "Fatal Destination"},
+    "TRP_SEMATARY": {"fr": "La malédiction", "en": "Patient Sematary"},
+    "TRP_CALLS": {"fr": "La dernière sortie sur la gauche", "en": "When a Psycho Calls"},
+    "TRP_SURVIVOR": {"fr": "Une histoire d'horreur canadienne", "en": "An American Survivor in Canada"},
+    "TRP_DRAG": {"fr": "Délivre-moi du mal", "en": "Drag Me Through Hell"},
+    "TRP_SELFIE": {"fr": "Selfie mortel", "en": "One Hour Selfie"},
+    "TRP_TALKTOEM": {"fr": "La Main", "en": "Talk to eM"},
+    "TRP_HOST": {"fr": "Révélations", "en": "Our Host"},
+    "TRP_JOSH": {"fr": "Le cas Josh", "en": "We Need To Talk About Josh"},
+    "TRP_BREATHE": {"fr": "Emily et Matt fightent le mal", "en": "Just Breathe"},
+    "TRP_CARNIVAL": {"fr": "Un étrange Noël", "en": "Carnival of Solitude"}
+  },
+  "tips": [
+    {
+      "achievement": "TRP_ALLLIVE",
+      "tip": {"fr": "Une action rapide ou un choix raté tôt peut coûter une vie bien plus tard. Ne rien faire est parfois la bonne réponse, et cette édition a ses propres règles pour Josh : évite les guides du jeu de 2015.", "en": "A missed quick time event or choice early on can cost a life much later. Doing nothing is sometimes the right answer, and this edition has its own rules for Josh: avoid guides for the 2015 game."},
+      "spoiler": {"fr": "Mike : prends les raccourcis risqués pour Jessica. Chris : sauve Ashley, puis ne tire sur personne. Matt : reste calme face aux cerfs. Ashley : ignore la voix de Jessica. Dans la mine, Matt et Jessica se cachent ensemble.", "en": "Mike: take the risky shortcuts for Jessica. Chris: save Ashley, then shoot no one. Matt: stay calm with the elk. Ashley: ignore Jessica's voice. In the mine, Matt and Jessica hide together."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/until-dawn-remake-how-to-ensure-everyone-survives"},
+        {"name": "VGKami", "url": "https://vgkami.com/until-dawn-how-to-keep-the-characters-you-want-alive/"}
+      ]
+    },
+    {
+      "achievement": "TRP_WRONGONE",
+      "tip": {"fr": "C'est un mauvais choix, à faire dans une partie où tu ne cherches pas à sauver tout le monde.", "en": "It is a bad choice, to be made in a run where you are not trying to save everyone."},
+      "spoiler": {"fr": "Quand une voix qui ressemble à celle de Jessica appelle, pars vers elle avec Ashley, puis ouvre la trappe.", "en": "When a voice that sounds like Jessica's calls out, go towards it as Ashley, then open the trap door."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/until-dawn-remake-how-to-ensure-everyone-survives"},
+        {"name": "VGKami", "url": "https://vgkami.com/until-dawn-how-to-keep-the-characters-you-want-alive/"}
+      ]
+    },
+    {
+      "achievement": "TRP_DRAG",
+      "tip": {"fr": "C'est la poursuite du chapitre 4 : la vitesse compte, et aucune action rapide ne doit être ratée.", "en": "It is the chase in chapter 4: speed matters, and no quick time event can be missed."},
+      "spoiler": {"fr": "Choisis à chaque fois le chemin risqué : raccourci, saut, glissade.", "en": "Pick the risky path every time: shortcut, jump, slide."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/until-dawn-remake-how-to-ensure-everyone-survives"},
+        {"name": "VGKami", "url": "https://vgkami.com/until-dawn-how-to-keep-the-characters-you-want-alive/"}
+      ]
+    },
+    {
+      "achievement": "TRP_JOSH",
+      "tip": {"fr": "Elle dépend de tes réponses au Dr Hill et d'un dernier objet à lire vers la fin.", "en": "It depends on your answers to Dr. Hill and on one last thing to read near the end."},
+      "spoiler": {"fr": "À la dernière séance, réponds qu'ils t'ont fait du mal, puis que tu es désolé. Au chapitre 10, avec Sam, lis le journal griffonné près de l'eau, à l'écart de Mike.", "en": "In the last session, answer that they hurt you, then that you are sorry. In chapter 10, as Sam, read the Scrawled Journal by the water, away from Mike."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/until-dawn-remake-how-to-ensure-everyone-survives"},
+        {"name": "VGKami", "url": "https://vgkami.com/until-dawn-how-to-keep-the-characters-you-want-alive/"}
+      ]
+    }
+  ]
+}

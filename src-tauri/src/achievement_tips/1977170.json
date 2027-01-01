@@ -1,0 +1,142 @@
+{
+  "appid": 1977170,
+  "game": "Jusant",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_WallRideApex": {"fr": "Mousqueton de l'ange", "en": "Angel's carabiner"},
+    "ACH_HoldFRND_One": {"fr": "Une lueur fragile", "en": "A faint glimmer"},
+    "ACH_ClimbJump_Multi": {"fr": "Acrobate", "en": "Acrobat"},
+    "ACH_StaminaRestore_Multi": {"fr": "Air pur", "en": "Fresh air"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_Letter_Any",
+      "tip": {"fr": "Tu peux l'avoir dès le chapitre 1.", "en": "You can get it as early as chapter 1."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/jusant-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/jusant-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Altar_Any",
+      "tip": {"fr": "Il n'y en a aucun au chapitre 1 : ça commence au chapitre 2.", "en": "There are none in chapter 1: they start in chapter 2."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/jusant-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/jusant-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Shell_Any",
+      "tip": {"fr": "Tu peux l'avoir dès le chapitre 1.", "en": "You can get it as early as chapter 1."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/jusant-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/jusant-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Cairn_Any",
+      "tip": {"fr": "Tu peux l'avoir dès le chapitre 1.", "en": "You can get it as early as chapter 1."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/jusant-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/jusant-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Fresco_Any",
+      "tip": {"fr": "Il n'y en a aucun au chapitre 1 : ça commence au chapitre 2.", "en": "There are none in chapter 1: they start in chapter 2."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/jusant-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/jusant-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_WallRideApex",
+      "tip": {"fr": "Balance-toi en courant contre le mur et pose un piton pile au point le plus haut de ton élan.", "en": "Swing by running along the wall and place a piton right at the highest point of your run."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/jusant-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/jusant-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_FrozenBallast_One",
+      "tip": {"fr": "Ils ressemblent à de gros tas de neige. Approche-toi et utilise l'écho.", "en": "They look like big mounds of snow. Get close and use the echo."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/jusant-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/jusant-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_HoldFRND_One",
+      "tip": {"fr": "Maintiens les deux gâchettes en même temps.", "en": "Hold both triggers at the same time."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/jusant-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/jusant-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Letter_All",
+      "tip": {"fr": "Il y en a 44 : 7 au chapitre 1, 7 au chapitre 2, 13 au chapitre 3, 15 au chapitre 4 et 2 au chapitre 5. Le menu Pause garde la liste de celles que tu as lues.", "en": "There are 44: 7 in chapter 1, 7 in chapter 2, 13 in chapter 3, 15 in chapter 4 and 2 in chapter 5. The Pause menu keeps the list of those you have read."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/jusant-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/jusant-complete-collectible-locations-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/jusant-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Bianca_All",
+      "tip": {"fr": "Il y en a 13 : un aux chapitres 1 et 2, six au chapitre 3, deux au chapitre 4 et trois au chapitre 5.", "en": "There are 13: one each in chapters 1 and 2, six in chapter 3, two in chapter 4 and three in chapter 5."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/jusant-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/jusant-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Shell_All",
+      "tip": {"fr": "Il y en a 12 : un au chapitre 1, deux au chapitre 2, puis trois dans chacun des chapitres 3, 4 et 5.", "en": "There are 12: one in chapter 1, two in chapter 2, then three in each of chapters 3, 4 and 5."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/jusant-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/jusant-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Altar_All",
+      "tip": {"fr": "Il y en a quatre : un par chapitre, du 2 au 5.", "en": "There are four: one per chapter, from 2 to 5."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/jusant-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/jusant-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Fresco_All",
+      "tip": {"fr": "Il y en a 12 : trois par chapitre, du 2 au 5. Fouille les fissures sombres au bout des chemins secondaires, puis utilise l'écho tout près.", "en": "There are 12: three per chapter, from 2 to 5. Search the dark crevices at the end of side paths, then use the echo up close."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/jusant-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/jusant-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Cairn_All",
+      "tip": {"fr": "Il y en a 20 : 2 au chapitre 1, 4 au chapitre 2, 7 au chapitre 3, 5 au chapitre 4 et 2 au chapitre 5.", "en": "There are 20: 2 in chapter 1, 4 in chapter 2, 7 in chapter 3, 5 in chapter 4 and 2 in chapter 5."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/jusant-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/jusant-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ClimbJump_Multi",
+      "tip": {"fr": "Il vient souvent tout seul en grimpant. Sauter sur place ne semble pas compter : franchis de vrais vides.", "en": "It often comes on its own as you climb. Jumping on the spot does not seem to count: clear real gaps."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/jusant-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/jusant-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ChocoAway_Multi",
+      "tip": {"fr": "Ce sont de petits lézards : cours vers eux jusqu'à ce qu'ils rentrent dans leur trou. Il vient souvent tout seul en chemin.", "en": "They are small lizards: run at them until they go back into their hole. It often comes on its own along the way."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/jusant-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/jusant-trophy-guide/"}
+      ]
+    }
+  ]
+}

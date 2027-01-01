@@ -1,0 +1,80 @@
+{
+  "appid": 1551360,
+  "game": "Forza Horizon 5",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "ACHIEVEMENT_15",
+      "tip": {"fr": "Il faut 200 000 points de prouesse et tous les chapitres du festival. Presque tout en rapporte : courses, coups d'éclat, exploration. Retourne ensuite au site principal pour accepter l'invitation.", "en": "You need 200,000 Accolade Points and every festival chapter. Almost everything earns some: races, stunts, exploration. Then go back to the main site to accept the invitation."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-hall-of-fame-forza-horizon-5/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/forza-horizon-5-guide-how-to-enter-the-hall-of-fame-and-unlock-fast-travel"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_22",
+      "tip": {"fr": "Un « j'aime » suffit : donne-le à une création d'un autre joueur, par exemple quand le jeu te demande ton avis après une épreuve.", "en": "A single like is enough: give it to something another player made, for example when the game asks for your opinion after an event."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/fh5-kudos/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/forza-horizon-5-all-53-achievements-and-how-to-unlock-each/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_28",
+      "tip": {"fr": "Il n'apparaît pas en conduite libre : lance l'expédition de Tulum. Fais le tour des ruines et prends la photo avant de finir l'expédition.", "en": "It does not show up in free roam: start the Tulum Expedition. Drive around the ruins and take the photo before you finish the expedition."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/fh5-golden-tlaloc-totem-location-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/forza-horizon-5-all-53-achievements-and-how-to-unlock-each/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_31",
+      "tip": {"fr": "Ce sont sept défis créés par des joueurs, à la suite. Lance-les depuis le menu Pause, onglet créatif. Un défi trop dur se remplace par un autre.", "en": "These are seven challenges made by players, in a row. Start them from the pause menu, Creative Hub. A challenge that is too hard can be swapped for another."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-play-super7-fh5/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/forza-horizon-5-all-53-achievements-and-how-to-unlock-each/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_41",
+      "tip": {"fr": "La plupart se signalent par une rumeur, au fil de l'aventure. Une rumeur ne vient qu'avec une maison : achète La Cabaña.", "en": "Most show up as a rumor as you progress. One rumor only comes with a house: buy La Cabaña."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/forza-horizon-5-barn-finds-all-locations-and-unlock-requirements/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/forza-horizon-5-unlock-14-barn-find-cars/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_42",
+      "tip": {"fr": "Commence par les 50 panneaux de voyage rapide : chacun baisse le prix du voyage de 200 crédits. Une fois tous détruits, il devient gratuit et le reste va plus vite.", "en": "Start with the 50 fast travel boards: each one cuts the travel price by 200 credits. Once all are smashed it becomes free, and the rest goes faster."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/fh5-bonus-boards-map-locations/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/forza-horizon-5-guide-how-to-enter-the-hall-of-fame-and-unlock-fast-travel"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_44",
+      "tip": {"fr": "La première est offerte. Les autres se débloquent en terminant des expéditions, puis s'achètent. Garde la plus chère pour la fin : 5 millions de crédits.", "en": "The first one is free. The others unlock by finishing expeditions, then must be bought. Keep the most expensive for last: 5 million credits."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/forza-horizon-5-player-house-locations/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/forza-horizon-5-all-player-houses-locations-and-costs-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_46",
+      "tip": {"fr": "Elle se débloque au bout des chapitres du site principal du festival. C'est l'une des plus longues courses du jeu : prévois plus de dix minutes d'affilée.", "en": "It unlocks at the end of the main festival site's chapters. It is one of the longest races in the game: set aside more than ten minutes in one go."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-goliath-race-fh5/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/forza-horizon-5-all-53-achievements-and-how-to-unlock-each/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_52",
+      "tip": {"fr": "Garde au moins deux voitures : on ne peut pas donner celle qu'on conduit. Choisis-en une dont tu n'as plus besoin, car elle quitte ton garage pour de bon.", "en": "Keep at least two cars: you cannot give the one you are driving. Pick one you no longer need, because it leaves your garage for good."},
+      "sources": [
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/forza-horizon-5/how-to-gift-cars-in-forza-horizon-5/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/forza-horizon-5-all-53-achievements-and-how-to-unlock-each/"}
+      ]
+    }
+  ]
+}

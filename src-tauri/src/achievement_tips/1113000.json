@@ -1,0 +1,61 @@
+{
+  "appid": 1113000,
+  "game": "Persona 4 Golden",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACHIEVEMENT_001": {"fr": "Un prince apparaît", "en": "A Prince Appears"},
+    "ACHIEVEMENT_002": {"fr": "Un homme, un vrai", "en": "A True Man's Stand"},
+    "ACHIEVEMENT_003": {"fr": "Fin du spectacle", "en": "The Lounge Is Closed"},
+    "ACHIEVEMENT_004": {"fr": "Game Over", "en": "Game Over"},
+    "ACHIEVEMENT_005": {"fr": "Labo hors service", "en": "Boarded-Up Lab"},
+    "ACHIEVEMENT_006": {"fr": "Le retour des anges", "en": "The Return of the Angels"},
+    "ACHIEVEMENT_007": {"fr": "Percer le brouillard", "en": "Breaking Through the Fog"},
+    "ACHIEVEMENT_008": {"fr": "Bon retour parmi nous", "en": "Welcome Back"},
+    "ACHIEVEMENT_009": {"fr": "La vérité entre vos mains", "en": "The Truth In Your Hands"},
+    "ACHIEVEMENT_011": {"fr": "Expert en fusions spéciales", "en": "Special Fusion Expert"},
+    "ACHIEVEMENT_023": {"fr": "Épreuve de force", "en": "One Who Has Proven Their Power"},
+    "ACHIEVEMENT_024": {"fr": "Le chasseur devient la proie", "en": "The Reaper Becomes the Reaped"},
+    "ACHIEVEMENT_035": {"fr": "Le pouvoir de la vérité", "en": "The Power of Truth"},
+    "ACHIEVEMENT_048": {"fr": "Grand frère s'inquiète", "en": "Big Bro is Worried"}
+  },
+  "tips": [
+    {
+      "achievement": "ACHIEVEMENT_008",
+      "missable": true,
+      "tip": {"fr": "Un lien social précis doit être au maximum avant la fin du donjon de décembre. Après, c'est trop tard.", "en": "One social link must be at its maximum before the end of December's dungeon. After that, it is too late."},
+      "spoiler": {"fr": "C'est le sien. Commence-le tôt dans l'année.", "en": "It is hers. Start it early in the year."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/marie-social-link-persona-4-golden-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9824-persona-4-golden-endings-guide-how-to-unlock-the-true-ending-and-secret-dungeon"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_009",
+      "missable": true,
+      "tip": {"fr": "Il se joue après la fin normale, et seulement si tu fais les bons choix. Sauvegarde avant le 3 décembre.", "en": "It is played after the normal ending, and only if you make the right choices. Save before December 3."},
+      "spoiler": {"fr": "En décembre, doute de la première réponse trop simple et désigne le vrai coupable. Le dernier jour, ne rentre pas chez toi : fais tes adieux à tout le monde, puis va à Junes.", "en": "In December, doubt the first easy answer and name the true culprit. On the last day, do not go home: say goodbye to everyone, then go to Junes."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9824-persona-4-golden-endings-guide-how-to-unlock-the-true-ending-and-secret-dungeon"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/201288/article/persona-4-golden-how-to-unlock-the-golden-ending-true-ending-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_039",
+      "tip": {"fr": "Note les bonnes réponses données en classe : plusieurs questions reviennent aux examens. Bien répondre augmente aussi tes connaissances.", "en": "Write down the right answers given in class: several questions come back in the exams. Answering well also raises your knowledge."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/persona-4-golden-exam-answers-all-school-and-test-questions-answered"},
+        {"name": "VGKami", "url": "https://vgkami.com/persona-4-golden-complete-classroom-answers-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_043",
+      "missable": true,
+      "tip": {"fr": "L'un des liens se ferme avant la fin de l'année. Ne garde pas tout pour les derniers mois.", "en": "One of the links closes before the end of the year. Do not leave everything for the last months."},
+      "spoiler": {"fr": "Celui de Marie doit être au maximum avant de finir le donjon de décembre.", "en": "Marie's must be at its maximum before you finish December's dungeon."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/marie-social-link-persona-4-golden-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9824-persona-4-golden-endings-guide-how-to-unlock-the-true-ending-and-secret-dungeon"}
+      ]
+    }
+  ]
+}
