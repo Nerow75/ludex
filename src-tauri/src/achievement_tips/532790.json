@@ -1,0 +1,57 @@
+{
+  "appid": 532790,
+  "game": "Vampire: The Masquerade - Bloodlines 2",
+  "checked": "2027-01-01",
+  "hidden": {
+    "FinishGame1": {"fr": "Une ville en flammes", "en": "A City in Flames"},
+    "FinishGame2": {"fr": "Une ville anarchiste", "en": "A City of Anarchy"},
+    "FinishGame3": {"fr": "Une ville absolument fabuleuse", "en": "A City Most Fabulous"},
+    "FinishGame4": {"fr": "Une ville restaurée", "en": "A City Restored"},
+    "FinishGame5": {"fr": "Une ville libérée", "en": "A City Unchained"},
+    "WelcomeToSeattle": {"fr": "Bienvenue à Seattle", "en": "Welcome to Seattle"},
+    "GiveBenny": {"fr": "La justice de la foule", "en": "The Justice of the Mob"},
+    "ReturnBenny": {"fr": "La justice du Prince", "en": "The Justice of the Prince"},
+    "ConvinceVerona": {"fr": "Une victime consentante", "en": "A Willing Victim"},
+    "WarnVerona": {"fr": "Un avertissement pressant", "en": "A Dire Warning"},
+    "SireAChilde": {"fr": "L'Étreinte", "en": "The Embrace"},
+    "OndasSecret": {"fr": "La Lame miséricordieuse", "en": "The Blade of Mercy"},
+    "FinishGame6": {"fr": "Une ville d'affinités", "en": "A City of Kinship"},
+    "DefeatYsabella": {"fr": "La défaite d'une diva", "en": "A Diva Defeated"},
+    "DefeatWillem": {"fr": "Incendie des livres", "en": "The Burning of the Books"},
+    "DefeatGardener": {"fr": "Gâcher le fruit", "en": "Spoiling the Fruit"},
+    "FindDamsel": {"fr": "Démasquer une anarchiste", "en": "Unmasking an Anarchist"},
+    "PersuadeYsabella": {"fr": "Mérite artistique", "en": "Artistic Merit"},
+    "KillCampbellAndFabien": {"fr": "Qu'est-ce qu'il y a dans la boîte ?", "en": "What's in the Box?"},
+    "KeysToTheCity": {"fr": "Clés de la ville", "en": "Keys to the City"},
+    "LucidDreaming": {"fr": "Rêve lucide", "en": "Lucid Dreaming"},
+    "ChatterBox": {"fr": "Les faire parler", "en": "Keep 'Em Talking"},
+    "BlackHoleSunshine": {"fr": "Éclipse de Soleil", "en": "Black Hole Sunshine"},
+    "ManInTheBox": {"fr": "Badge au vestiaire", "en": "Man in the Box"},
+    "HuntedDown": {"fr": "Traqué", "en": "Hunted Down"},
+    "JustPassingThrough": {"fr": "Just Passing Through", "en": "Just Passing Through"},
+    "Swansong": {"fr": "Swansong", "en": "Swansong"},
+    "TheLoveScene": {"fr": "The Love Scene", "en": "The Love Scene"},
+    "CreativeSolution": {"fr": "Creative Solution", "en": "Creative Solution"},
+    "ManyHands": {"fr": "Many Hands", "en": "Many Hands"},
+    "StolenHearts": {"fr": "Stolen Hearts", "en": "Stolen Hearts"}
+  },
+  "tips": [
+    {
+      "achievement": "CleanTheStreets",
+      "tip": {"fr": "Il y en a 30 : des graffitis lumineux sur les murs, partout dans Seattle. Pense aussi à lever les yeux vers les toits.", "en": "There are 30: glowing graffiti on walls all over Seattle. Remember to look up at the rooftops too."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/vampire-the-masquerade-bloodlines-2-trophy-roadmap/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-30-anarch-tag-locations-bloodlines-2/"}
+      ]
+    },
+    {
+      "achievement": "CollectSword",
+      "tip": {"fr": "Il y en a neuf, toutes plantées dans le décor des grands lieux de l'histoire. Celles que voit Fabien ne comptent pas.", "en": "There are nine, all stuck into the scenery of the main story places. The ones Fabien sees don't count."},
+      "spoiler": {"fr": "Refuge de Phyre (cadeau près du sapin), bar de Katsumi (cible de fléchettes), prêteur sur gages (affiche), café de Mrs. Thorn (livre ouvert), The Dutchman (miroir des toilettes), Makom (tonneau), garage (outils), hôtel de Lou (tableau du balcon), Weaver Tower (canapé du dernier étage).", "en": "Phyre's haven (present by the tree), Katsumi's bar (dartboard), pawn shop (poster), Mrs. Thorn's cafe (open book), The Dutchman (bathroom mirror), Makom (barrel), garage (tools), Lou's hotel (picture on the balcony), Weaver Tower (top floor couch)."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/bloodlines-2-every-cross-of-saint-james-location-in-seattle/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-cross-of-saint-james-locations-vampire-the-masquerade-bloodlines-2/"}
+      ]
+    }
+  ]
+}

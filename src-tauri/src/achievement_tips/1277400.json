@@ -1,0 +1,31 @@
+{
+  "appid": 1277400,
+  "game": "Monster Hunter Stories 2: Wings of Ruin",
+  "checked": "2027-01-01",
+  "hidden": {
+    "MEDAL_ID_STORY_000": {"fr": "Ami de Kayna", "en": "Friend of Kayna"},
+    "MEDAL_ID_STORY_001": {"fr": "Ami d'Alwin", "en": "Friend of Alwin"},
+    "MEDAL_ID_STORY_002": {"fr": "Ami d'Avinia", "en": "Friend of Avinia"},
+    "MEDAL_ID_STORY_003": {"fr": "Ami de Reverto", "en": "Friend of Reverto"},
+    "MEDAL_ID_STORY_004": {"fr": "Ami de Kyle", "en": "Friend of Kyle"},
+    "MEDAL_ID_STORY_005": {"fr": "Ami de Ren", "en": "Friend of Cheval"},
+    "MEDAL_ID_STORY_006": {"fr": "Ami de Ratha", "en": "Friend of Ratha"},
+    "MEDAL_ID_STORY_007": {"fr": "Gemme de l'amitié brillante", "en": "Shining Kinship Stone"},
+    "MEDAL_ID_BATTLE_006": {"fr": "Badge d'anormal", "en": "Deviant Badge"},
+    "MEDAL_ID_BATTLE_007": {"fr": "Maître d'armes", "en": "Battle Gear Royalty"},
+    "MEDAL_ID_BATTLE_008": {"fr": "Maître d'armures", "en": "Battle Armor Royalty"},
+    "MEDAL_ID_BUDDY_001": {"fr": "Gemme de maîtrise", "en": "Mastery Gem"},
+    "MEDAL_ID_COLLECTION_020": {"fr": "Liens d'amitié", "en": "Bonds of Friendship"},
+    "MEDAL_ID_OTHER_004": {"fr": "Rouleau secret des liens", "en": "Secret Scroll of Bonds"}
+  },
+  "tips": [
+    {
+      "achievement": "MEDAL_ID_BUDDY_002",
+      "tip": {"fr": "Achète un billet d'expédition chez Melynx Inc., contre des capsules. Tu en trouves surtout en fouillant les tanières.", "en": "Buy an expedition ticket from Melynx Inc. with bottle caps. You mostly find those by exploring dens."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/242260/article/monster-hunter-stories-2-how-to-unlock-more-expedition-slots-earn-easy-items/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/monster-hunter-stories-2-wings-of-ruin-guide-how-to-get-vital-essence-and-ancient-potions-and-unlock-expeditions"}
+      ]
+    }
+  ]
+}
