@@ -92,7 +92,7 @@ Toutes les requêtes partent directement de ton PC vers le service, en HTTPS, sa
 
 ### Comptes facultatifs : GOG et Epic Games (désactivés par défaut)
 
-Seulement si tu connectes ces comptes dans Paramètres > Comptes, pour la section « Pas installés » (jeux possédés qui ne sont pas sur ce PC). La connexion se fait sur la page de la boutique, dans une fenêtre à part en navigation privée : Ludex ne voit jamais ton identifiant ni ton mot de passe. Il garde seulement les jetons de la boutique, chiffrés pour ton compte Windows (DPAPI) dans `comptes.bin`, jamais montrés à l'interface, dans le journal, le Diagnostic ni l'export. « Se déconnecter » efface les jetons et la liste.
+Seulement si tu connectes ces comptes dans Paramètres > Comptes, pour la section « Pas installés » (jeux possédés qui ne sont pas sur ce PC) et les succès de tes jeux GOG et Epic. La connexion se fait sur la page de la boutique, dans une fenêtre à part en navigation privée : Ludex ne voit jamais ton identifiant ni ton mot de passe. Il garde seulement les jetons de la boutique, chiffrés pour ton compte Windows (DPAPI) dans `comptes.bin`, jamais montrés à l'interface, dans le journal, le Diagnostic ni l'export. « Se déconnecter » efface les jetons et la liste.
 
 | Hôte | Quand | Envoyé |
 | --- | --- | --- |
@@ -106,6 +106,11 @@ Seulement si tu connectes ces comptes dans Paramètres > Comptes, pour la sectio
 | `account-public-service-prod03.ol.epicgames.com` | Échange, renouvellement et fin des jetons (à la déconnexion) | Le code de connexion donné par Epic, puis le jeton de renouvellement ; identifiant public du client du launcher Epic |
 | `library-service.live.use1a.on.epicgames.com` | Liste de tes jeux, relue après 6 h ou par « Relire » | Le jeton d'accès d'Epic |
 | `catalog-public-service-prod06.ol.epicgames.com` | Fiches des jeux possédés (titre, type, plateforme, image), gardées 30 jours | Numéros de catalogue des jeux ; le jeton d'accès d'Epic |
+| `store.epicgames.com/graphql` (liste) | Liste publique des succès des jeux Epic installés, gardée 7 jours : après un scan, à la connexion, et à l'ouverture de l'onglet Succès | Identifiant Epic du jeu et langue, sans jeton ni compte |
+| `store.epicgames.com/graphql` (tes succès) | Seulement pour un jeu qui a des succès chez Epic : une fois par jour au plus par jeu (plus tôt si tu y as joué depuis), et à l'ouverture de l'onglet Succès, ou de l'Accueil pour le jeu que tu veux platiner, s'ils ont plus de 10 min | Jeton d'accès, ton numéro de compte Epic, identifiant Epic du jeu |
+| `shared-static-prod.epicgames.com` | Icônes des succès Epic | Adresse de l'image |
+
+Pour retrouver un succès Epic dans la version Steam du jeu (astuces, carte), Ludex demande aussi la liste publique de Steam, avec le numéro Steam du jeu et la langue seulement. « Se déconnecter » efface les succès lus.
 
 Ludex ne télécharge rien pour Epic : « Installer dans Epic » ouvre le launcher Epic de ton PC sur le jeu.
 

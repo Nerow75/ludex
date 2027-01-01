@@ -14,7 +14,7 @@ Ludex brings the games installed on your Windows PC into a single library, whate
 ## Principles
 
 - **Local reading**: Ludex reads the files and registry entries of the installed launchers, read only. A game is always started by its own launcher (or by its executable when it has none).
-- **No account required**: the library is read without signing in to Steam, Epic, GOG or anything else. Only the "Not installed" section and GOG achievements can use, if you choose, your GOG or Epic Games account (off by default, sign-in on the store's own page: Ludex never sees your password) or your Steam Web API key. The online space (profile, friends, guides, reviews) is optional too.
+- **No account required**: the library is read without signing in to Steam, Epic, GOG or anything else. Only the "Not installed" section and GOG and Epic achievements can use, if you choose, your GOG or Epic Games account (off by default, sign-in on the store's own page: Ludex never sees your password) or your Steam Web API key. The online space (profile, friends, guides, reviews) is optional too.
 - **No telemetry**: no usage statistics, no crash report sent. The few public services contacted (images, game details, time to beat, updates) are listed below, with what is sent to them.
 - **Your data stays with you**: favorites, collections, notes, measured playtime and settings live in `%APPDATA%\com.ludex.app`. Ludex keeps one copy a day (the last 7), and you can export them to an archive to move to another PC. Coming from Playnite? Ludex brings over your playtime, statuses and favorites.
 
@@ -54,7 +54,7 @@ Ludex brings the games installed on your Windows PC into a single library, whate
 - A game found on several launchers or consoles gets a single card: you choose which version to launch, and you can separate or group by hand.
 - Collections, by hand or automatic: pick criteria (genre, time to beat, play history, status, launcher, tag…) and the collection keeps itself up to date, for example "RPGs of 20 h or less, never launched".
 - "For you" home: tonight's game, games to resume, ideas by mood, backlog of games never started.
-- A page for every game: playtime, sessions, Steam and GOG achievements (ticked by hand for other stores), advice for reaching 100%, screenshots, saves, system requirements compared with your PC, news, mods, performance.
+- A page for every game: playtime, sessions, Steam, GOG and Epic achievements (ticked by hand for other stores), advice for reaching 100%, screenshots, saves, system requirements compared with your PC, news, mods, performance.
 - Your own images on every game (cover, background, logo): file, paste, drag and drop, crop, screenshots, or images suggested by Steam and, with your free key, SteamGridDB.
 - Playtime measured by Ludex for launchers that don't keep it (Epic, Ubisoft, Riot, Xbox…), even for games launched outside Ludex while Ludex is open, correctable by hand, history, journal, weekly, monthly and yearly recap, stats.
 - Automatic save backups at the end of a session (locations from the community Ludusavi database, and emulator folders), backups you can name and keep, and restore.
@@ -161,7 +161,7 @@ Ludex sends no telemetry and only creates an online profile if you ask for one. 
 | [GamerPower](https://www.gamerpower.com) (`www.gamerpower.com`) | Games given away by GOG, Ubisoft, EA, Battle.net, itch.io | Nothing (the same list for everyone) |
 | Steam, Microsoft Store and Epic CDNs | Covers, artwork, thumbnails, Steam video clips | The address of each image or clip |
 | GOG (`auth.gog.com`, `embed.gog.com`, `api.gog.com`, `gameplay.gog.com`), only with the account connected | GOG games not installed, installer, GOG achievements | GOG's tokens (encrypted on your PC), GOG game numbers |
-| Epic Games (`*.epicgames.com`), only with the account connected | Epic games not installed | Epic's tokens (encrypted on your PC), game catalog numbers |
+| Epic Games (`*.epicgames.com`), only with the account connected | Epic games not installed, Epic achievements | Epic's tokens (encrypted on your PC), account and game numbers |
 | Steam Web API (`api.steampowered.com`), only with a key saved | Full list of owned Steam games, community achievement guides | Your Web API key (encrypted on your PC), the account's Steam ID, the games' Steam numbers |
 | [SteamGridDB](https://www.steamgriddb.com) (`www.steamgriddb.com`, `cdn2.steamgriddb.com`), only with a key saved | Suggested images for a game | Your key (encrypted on your PC), game title or searched text |
 | [GG.deals](https://gg.deals) (`api.gg.deals`), only with a key saved | Prices of wishlist and searched games, official stores and key resellers | Your key (encrypted on your PC), Steam numbers of these games |

@@ -92,7 +92,7 @@ Every request goes straight from your PC to the service, over HTTPS, without coo
 
 ### Optional accounts: GOG and Epic Games (off by default)
 
-Only if you connect these accounts in Settings > Accounts, for the "Not installed" section (games you own that aren't on this PC). You sign in on the store's own page, in a separate private window: Ludex never sees your login or password. It keeps only the store's tokens, encrypted for your Windows account (DPAPI) in `comptes.bin`, never shown to the interface, the log, the Diagnostic or the export. "Sign out" erases the tokens and the list.
+Only if you connect these accounts in Settings > Accounts, for the "Not installed" section (games you own that aren't on this PC) and the achievements of your GOG and Epic games. You sign in on the store's own page, in a separate private window: Ludex never sees your login or password. It keeps only the store's tokens, encrypted for your Windows account (DPAPI) in `comptes.bin`, never shown to the interface, the log, the Diagnostic or the export. "Sign out" erases the tokens and the list.
 
 | Host | When | Sent |
 | --- | --- | --- |
@@ -106,6 +106,11 @@ Only if you connect these accounts in Settings > Accounts, for the "Not installe
 | `account-public-service-prod03.ol.epicgames.com` | Token exchange, renewal and revocation (on sign-out) | The sign-in code given by Epic, then the refresh token; public client id of the Epic launcher |
 | `library-service.live.use1a.on.epicgames.com` | List of your games, read again after 6 h or with "Reload" | Epic's access token |
 | `catalog-public-service-prod06.ol.epicgames.com` | Owned game details (title, type, platform, image), kept 30 days | Catalog numbers of the games; Epic's access token |
+| `store.epicgames.com/graphql` (list) | Public achievement list of installed Epic games, kept 7 days: after a scan, on sign-in, and when you open the Achievements tab | The game's Epic identifier and the language, no token or account |
+| `store.epicgames.com/graphql` (your achievements) | Only for a game that has achievements on Epic: once a day at most per game (sooner if you played it since), and when you open the Achievements tab, or Home for the game you want to platinum, if they're older than 10 min | Access token, your Epic account number, the game's Epic identifier |
+| `shared-static-prod.epicgames.com` | Epic achievement icons | The image address |
+
+To match an Epic achievement with the game's Steam version (tips, map), Ludex also asks for Steam's public list, with only the game's Steam number and the language. Signing out deletes the achievements read.
 
 Ludex downloads nothing for Epic: "Install in Epic" opens the Epic launcher on your PC on the game.
 

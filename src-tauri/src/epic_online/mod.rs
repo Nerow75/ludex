@@ -241,6 +241,27 @@ impl Epic {
         }
     }
 
+    /// Requête au compte pour un autre module de Ludex (succès Epic, `epic_achievements.rs`) : même
+    /// jeton, rafraîchi au besoin. `None` sans compte connecté. La session ne sort jamais de Rust.
+    pub fn call<T>(&self, app: &AppHandle, call: impl Fn(&ureq::Agent, &Session) -> Result<T, Failure>) -> Option<Result<T, String>> {
+        self.user()?;
+        let agent = api::agent();
+        Some(self.with_token(app, &agent, |session| call(&agent, session)))
+    }
+
+    /// Id du compte connecté ; `None` sans compte, ou s'il est à reconnecter.
+    pub fn user(&self) -> Option<String> {
+        if self.state() != AccountState::Connected {
+            return None;
+        }
+        self.owner()
+    }
+
+    /// Id du compte enregistré, même à reconnecter.
+    pub fn owner(&self) -> Option<String> {
+        lock(&self.session).ok()?.as_ref().map(|s| s.user_id.clone())
+    }
+
     fn refresh(&self, app: &AppHandle, agent: &ureq::Agent, session: &Session) -> Result<Session, String> {
         match api::token(agent, &self.ends, Grant::Refresh(&session.refresh_token), now(), Some(session)) {
             Ok(fresh) => {
@@ -354,6 +375,7 @@ fn received(app: &AppHandle, handoff: Handoff) {
                 epic.expired.store(false, Ordering::SeqCst);
                 epic.set_error(None);
                 log::info!("Compte Epic connecté");
+                crate::epic_achievements::resolve(app.clone());
             }
             Err(e) => {
                 log::warn!("Connexion à Epic impossible : {e}");
@@ -388,6 +410,7 @@ pub fn epic_logout(app: AppHandle) -> Result<AccountView, String> {
     epic.set_error(None);
     *lock(&epic.cache)? = Cache::empty();
     let _ = std::fs::remove_file(&epic.cache_path);
+    crate::epic_achievements::forget(&app);
     if let Some(old) = old {
         let ends = epic.ends.clone();
         std::thread::spawn(move || {
