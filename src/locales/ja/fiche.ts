@@ -394,7 +394,6 @@ export default {
     goalRemoveLabel: (name: string) => `チャレンジ「${name}」を削除`,
     manualList: (launcher: string) => `${launcher}からは実績の情報を取得できません。表示しているのはSteam版の実績です。達成したものにチェックを入れてください`,
     manualSteam: "このPCには、Steamの進行状況がまだありません。達成したものにチェックを入れるか、ゲームを一度起動してください。以降はSteamの記録を使います",
-    manualEpic: "表示しているのはSteam版の実績です。達成したものにチェックを入れてください。Epicアカウントにサインインすると（「設定」の「アカウントとDiscord」）、Epicが情報を提供しているゲームでは自分の実績を読み込みます",
     manualNone: "このゲームの実績リストは見つかっていません。自分でチャレンジを追加して、達成したらチェックを入れましょう",
     outlook: {
       easy: "100%達成は十分狙える",

@@ -395,7 +395,6 @@ export default {
     goalRemoveLabel: (name: string) => `Smazat cíl „${name}“`,
     manualList: (launcher: string) => `${launcher} vaše achievementy Ludexu neposkytuje. Tyto jsou z verze hry na Steamu: zaškrtněte ty, které máte splněné`,
     manualSteam: "Steam na tomto PC zatím nemá váš postup. Zaškrtněte, co máte splněné, nebo hru jednou spusťte: Steam to pak převezme",
-    manualEpic: "Tyto achievementy jsou z verze hry na Steamu: zaškrtněte ty, které máte splněné. S připojeným účtem Epic (Nastavení, Účty a Discord) načte Ludex vaše vlastní, pokud je Epic poskytuje",
     manualNone: "Pro tuto hru není známý žádný seznam achievementů. Přidejte si vlastní cíle a postupně je zaškrtávejte",
     outlook: {
       easy: "100 % na dosah",

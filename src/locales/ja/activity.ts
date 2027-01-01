@@ -179,7 +179,7 @@ export default {
     longest: "最長セッション",
     fromTo: (day: string, from: string, to: string) => `${day} ${from}～${to}`,
     achievements: (year: string) => `${year}年に解除した実績`,
-    achievementsNote: "1年間の合計、Steam、GOG、Epicの記録",
+    achievementsNote: "1年間の合計、SteamとGOGの記録",
     rarest: "最もレア",
     perfect: (n: number) => `${num(n)}本のゲームを100%達成`,
     facts: {
@@ -223,7 +223,7 @@ export default {
     hoursChart: "Ludexが記録した月ごとのプレイ時間",
     hoursEmpty: "Ludexが記録したセッションはまだありません。ランチャーの記録のみがあります。",
     unlocks: "月ごとの実績",
-    unlocksSource: (achievements: string) => `Steam、GOG、Epicに残る解除日に基づく: 過去12か月で${achievements}。`,
+    unlocksSource: (achievements: string) => `SteamとGOGに残る解除日に基づく: 過去12か月で${achievements}。`,
     unlocksChart: "月ごとの解除した実績",
     top: "最もプレイしたゲーム",
     topEmpty: "プレイ時間がわかるゲームはありません。",

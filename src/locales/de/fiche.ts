@@ -396,7 +396,6 @@ export default {
     goalRemoveLabel: (name: string) => `Ziel „${name}“ löschen`,
     manualList: (launcher: string) => `${launcher} teilt deine Errungenschaften nicht mit Ludex. Diese hier stammen aus der Steam-Version des Spiels: Hake ab, was du geschafft hast`,
     manualSteam: "Steam hat deinen Fortschritt auf diesem PC noch nicht. Hake ab, was du geschafft hast, oder starte das Spiel einmal: Dann übernimmt Steam",
-    manualEpic: "Diese Errungenschaften stammen aus der Steam-Version des Spiels: Hake ab, was du geschafft hast. Mit angemeldetem Epic-Konto (Einstellungen, Konten und Discord) liest Ludex deine eigenen, sofern Epic sie bereitstellt",
     manualNone: "Zu diesem Spiel ist keine Liste von Errungenschaften bekannt. Füge eigene Ziele hinzu und hake sie nach und nach ab",
     outlook: {
       easy: "100 % gut machbar",

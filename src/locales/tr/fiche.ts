@@ -394,7 +394,6 @@ export default {
     goalRemoveLabel: (name: string) => `“${name}” hedefini sil`,
     manualList: (launcher: string) => `${launcher}, başarımlarınızı Ludex ile paylaşmıyor. Bunlar oyunun Steam sürümünden: yaptıklarınızı işaretleyin`,
     manualSteam: "Steam'de bu bilgisayara ait ilerlemeniz henüz yok. Yaptıklarınızı işaretleyin veya oyunu bir kez başlatın: gerisini Steam devralır",
-    manualEpic: "Bu başarımlar oyunun Steam sürümünden: yaptıklarınızı işaretleyin. Epic hesabınız bağlıyken (Ayarlar, Hesaplar ve Discord), Epic sağlıyorsa Ludex sizin başarımlarınızı okur",
     manualNone: "Bu oyun için bilinen bir başarım listesi yok. Kendi hedeflerinizi ekleyin ve tamamladıkça işaretleyin",
     outlook: {
       easy: "%100 ulaşılabilir",

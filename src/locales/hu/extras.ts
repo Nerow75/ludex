@@ -209,7 +209,7 @@ export default {
     errorTitle: "A vitrin nem érhető el",
     errorText: "A teljesítményeket nem sikerült beolvasni. Próbáld újra egy újraolvasás (F5) után",
     emptyTitle: "Még nincsenek teljesítmények",
-    emptyText: "Itt jelennek meg a már elindított Steam-játékok teljesítményei, és csatlakoztatott fiókkal a GOG- és Epic-játékokéi is",
+    emptyText: "Itt jelennek meg a már elindított Steam-játékok teljesítményei, és csatlakoztatott GOG-fiókkal a GOG-játékokéi is",
     title: "Vitrin",
     unlocked: "Feloldott teljesítmények",
     progress: "Haladás",

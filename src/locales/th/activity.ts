@@ -180,7 +180,7 @@ export default {
     longest: "เซสชันนานที่สุด",
     fromTo: (day: string, from: string, to: string) => `${day}, ${from} ถึง ${to}`,
     achievements: (year: string) => `รางวัลความสำเร็จที่ปลดล็อกในปี ${year}`,
-    achievementsNote: "ตลอดทั้งปี จาก Steam, GOG และ Epic",
+    achievementsNote: "ตลอดทั้งปี จาก Steam และ GOG",
     rarest: "หายากที่สุด",
     perfect: (n: number) => `เก็บครบ 100% แล้ว ${num(n)} เกม`,
     facts: {
@@ -224,7 +224,7 @@ export default {
     hoursChart: "เวลาเล่นต่อเดือนที่ Ludex จับไว้",
     hoursEmpty: "ยังไม่มีเซสชันที่ Ludex จับเวลาไว้ ทราบเฉพาะเวลาจากลันเชอร์",
     unlocks: "รางวัลความสำเร็จต่อเดือน",
-    unlocksSource: (achievements: string) => `วันที่ปลดล็อกจาก Steam, GOG และ Epic: ${achievements}ใน 12 เดือน`,
+    unlocksSource: (achievements: string) => `วันที่ปลดล็อกจาก Steam และ GOG: ${achievements}ใน 12 เดือน`,
     unlocksChart: "รางวัลความสำเร็จที่ปลดล็อกต่อเดือน",
     top: "เล่นมากที่สุด",
     topEmpty: "ไม่มีเกมที่ทราบเวลาเล่น",
