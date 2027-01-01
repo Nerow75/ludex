@@ -56,6 +56,7 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 | `1086940.json` | Baldur's Gate 3 | © Larian Studios, Wizards of the Coast | [jeditobe1/bg3-ap-tracker](https://github.com/jeditobe1/bg3-ap-tracker) | MIT, `Copyright (c) 2026 BG3 AP community` |
 | `1478500.json` | Big Walk | © House House, Panic | [tyrope/BigWalkPoptracker](https://github.com/tyrope/BigWalkPoptracker) | MIT, `Copyright (c) 2026 Tyrope` |
 | `2358720.json` | Black Myth: Wukong | © Game Science | [jaskang/wukong-minimap](https://github.com/jaskang/wukong-minimap) | Apache-2.0, jaskang, texte dans `LICENCE-APACHE-2.0.txt` ; noms anglais de [ltkien0105/black-myth-wukong-save-editor](https://github.com/ltkien0105/black-myth-wukong-save-editor) (MIT, `Copyright (c) 2026 ltkien0105`) et [GlossMod/GlossTrainer](https://github.com/GlossMod/GlossTrainer) (GPL-3.0) |
+| `692850.json` | Bloodstained: Ritual of the Night | © ArtPlay, 505 Games | [Lakifume/True-Randomization](https://github.com/Lakifume/True-Randomization) | MIT, `Copyright (c) 2025 Lakifume` ; places dans les salles de [louh/bloodstained-map](https://github.com/louh/bloodstained-map) (GPL-3.0) |
 | `504230.json` | Celeste | © Maddy Makes Games Inc., Extremely OK Games, Ltd. | [seto10987/Celeste-AP-Tracker](https://github.com/seto10987/Celeste-AP-Tracker) | MIT, `Copyright (c) 2023 seto10987` |
 | `2904040.json` | Cheap Car Repair | © Little Dog Games, Simplicity Games, PlayWay | [joric/fuszerka](https://github.com/joric/fuszerka) | domaine public (Unlicense) |
 | `368340.json` | CrossCode | © Radical Fish Games, Deck13 | [lurch9229/CrossCode-Poptracker-AP](https://github.com/lurch9229/CrossCode-Poptracker-AP) | MIT, `Copyright (c) 2023 lurch9229` |
@@ -117,6 +118,7 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 | `1643320.json` | S.T.A.L.K.E.R. 2: Heart of Chornobyl | © GSC Game World | [joric/stalker](https://github.com/joric/stalker) | domaine public (Unlicense) |
 | `757310.json` | Sable | © Shedworks, Raw Fury | [Thegamefire/SablePoptracker](https://github.com/Thegamefire/SablePoptracker) | MIT, `Copyright (c) 2025 Stripes007` |
 | `526870.json` | Satisfactory | © Coffee Stain Studios | [Albis0/ficsit_planner](https://github.com/Albis0/ficsit_planner) | GPL-3.0, Albis0 |
+| `814380.json` | Sekiro: Shadows Die Twice | © FromSoftware, Activision | [vonTungsten/Sekiro-Poptracker](https://github.com/vonTungsten/Sekiro-Poptracker) | MIT, `Copyright (c) 2025 Stripes007` |
 | `1657630.json` | Slime Rancher 2 | © Monomi Park | [maidiance/SlimeRancher2Poptracker](https://github.com/maidiance/SlimeRancher2Poptracker) | MIT, `Copyright (c) 2026 maidiance` |
 | `1326470.json` | Sons of the Forest | © Endnight Games | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps) | GPL-3.0, HYPExMon5ter |
 | `446840.json` | Splasher | © Splashteam, Playdius | [Ung-W/Splasher-AP-Poptracker](https://github.com/Ung-W/Splasher-AP-Poptracker) | MIT, `Copyright (c) 2025 Stripes007` |
@@ -127,6 +129,7 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 | `1522870.json` | Supraland Six Inches Under | © Supra Games | [joric/supraland](https://github.com/joric/supraland) | domaine public (Unlicense) |
 | `1869290.json` | Supraworld | © Supra Games | [joric/supraworld](https://github.com/joric/supraworld) | domaine public (Unlicense) |
 | `2230650.json` | TEVI | © CreSpirit, GemaYue, ein Lee, PQube | [Swaga1icous/Tevi_Poptracker](https://github.com/Swaga1icous/Tevi_Poptracker) | MIT, `Copyright (c) 2025 Swaga1icous` |
+| `489830.json` | The Elder Scrolls V: Skyrim | © Bethesda Softworks | [okalinon/skyrim-places-uk](https://github.com/okalinon/skyrim-places-uk) | CC BY-SA 2.5 (donc aussi ce fichier), okalinon ([trakt.live](https://trakt.live/skyrim/)), d’après la carte de [UESP](https://en.uesp.net/), The Unofficial Elder Scrolls Pages ; texte : https://creativecommons.org/licenses/by-sa/2.5/legalcode. Modifié par Ludex : tri, noms français, places ramenées à l’image ; noms français de [alekcey0211/red-house-public](https://github.com/alekcey0211/red-house-public) (GPL-3.0) |
 | `305620.json` | The Long Dark | © Hinterland Studio Inc. | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps) | GPL-3.0, HYPExMon5ter |
 | `1284190.json` | The Planet Crafter | © Miju Games | [fingerskier/PlanetCrafterMap](https://github.com/fingerskier/PlanetCrafterMap) | Apache-2.0, fingerskier, texte dans `LICENCE-APACHE-2.0.txt` |
 | `1307580.json` | TOEM | © Something We Made, popagenda | [culk/toem-poptracker-pack](https://github.com/culk/toem-poptracker-pack) | MIT, `Copyright (c) 2026 culk` |

@@ -15,6 +15,7 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `1086940/` | Baldur's Gate 3 | © Larian Studios, Wizards of the Coast | [jeditobe1/bg3-ap-tracker](https://github.com/jeditobe1/bg3-ap-tracker), image réduite |
 | `1478500.webp` | Big Walk | © House House, Panic | [tyrope/BigWalkPoptracker](https://github.com/tyrope/BigWalkPoptracker), image réduite |
 | `2358720/` | Black Myth: Wukong | © Game Science | [jaskang/wukong-minimap](https://github.com/jaskang/wukong-minimap), image réduite |
+| `692850/` | Bloodstained: Ritual of the Night | © ArtPlay, 505 Games | [Lakifume/True-Randomization](https://github.com/Lakifume/True-Randomization), plan dessiné par Ludex d'après la disposition des salles |
 | `504230/` | Celeste | © Maddy Makes Games Inc., Extremely OK Games, Ltd. | [seto10987/Celeste-AP-Tracker](https://github.com/seto10987/Celeste-AP-Tracker), image réduite |
 | `2904040.webp` | Cheap Car Repair | © Little Dog Games, Simplicity Games, PlayWay | [joric/fuszerka](https://github.com/joric/fuszerka), image réduite |
 | `368340/` | CrossCode | © Radical Fish Games, Deck13 | [lurch9229/CrossCode-Poptracker-AP](https://github.com/lurch9229/CrossCode-Poptracker-AP), image réduite |
@@ -76,6 +77,7 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `1643320.webp` | S.T.A.L.K.E.R. 2: Heart of Chornobyl | © GSC Game World | [joric/stalker](https://github.com/joric/stalker), image réduite |
 | `757310.webp` | Sable | © Shedworks, Raw Fury | [Thegamefire/SablePoptracker](https://github.com/Thegamefire/SablePoptracker), image réduite |
 | `526870.webp` | Satisfactory | © Coffee Stain Studios | [Albis0/ficsit_planner](https://github.com/Albis0/ficsit_planner), image réduite |
+| `814380/` | Sekiro: Shadows Die Twice | © FromSoftware, Activision | [vonTungsten/Sekiro-Poptracker](https://github.com/vonTungsten/Sekiro-Poptracker), plans dessinés par les auteurs du paquet, fond assombri |
 | `1657630/` | Slime Rancher 2 | © Monomi Park | [maidiance/SlimeRancher2Poptracker](https://github.com/maidiance/SlimeRancher2Poptracker), image réduite |
 | `1326470/` | Sons of the Forest | © Endnight Games | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps), image réduite |
 | `446840/` | Splasher | © Splashteam, Playdius | [Ung-W/Splasher-AP-Poptracker](https://github.com/Ung-W/Splasher-AP-Poptracker), image réduite |
@@ -86,6 +88,7 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `1522870.webp` | Supraland Six Inches Under | © Supra Games | [joric/supraland](https://github.com/joric/supraland), image réduite |
 | `1869290.webp` | Supraworld | © Supra Games | [joric/supraworld](https://github.com/joric/supraworld), image réduite |
 | `2230650/` | TEVI | © CreSpirit, GemaYue, ein Lee, PQube | [Swaga1icous/Tevi_Poptracker](https://github.com/Swaga1icous/Tevi_Poptracker), image réduite |
+| `489830.webp` | The Elder Scrolls V: Skyrim | © Bethesda Softworks | [SunflashRune/Skyrim-Special-Edition-Manual-AP-PopTracker-Pack](https://github.com/SunflashRune/Skyrim-Special-Edition-Manual-AP-PopTracker-Pack), image réduite |
 | `305620/` | The Long Dark | © Hinterland Studio Inc. | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps), image réduite |
 | `1284190.webp` | The Planet Crafter | © Miju Games | [akarnokd/ThePlanetCrafterMods](https://github.com/akarnokd/ThePlanetCrafterMods), image réduite |
 | `1307580/` | TOEM | © Something We Made, popagenda | [culk/toem-poptracker-pack](https://github.com/culk/toem-poptracker-pack), image réduite |
