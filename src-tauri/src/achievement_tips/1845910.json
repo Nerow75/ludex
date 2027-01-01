@@ -1,0 +1,108 @@
+{
+  "appid": 1845910,
+  "game": "Dragon Age: The Veilguard",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_01": {"fr": "1re partie : le cas Minrathie", "en": "Part 1: The Minrathous Job"},
+    "ACH_02": {"fr": "2e partie : la Ruine", "en": "Part 2: Ruin's Reach"},
+    "ACH_03": {"fr": "3e partie : l'éveil", "en": "Part 3: Awakening"},
+    "ACH_04": {"fr": "4e partie : les nuits de Tévinter", "en": "Part 4: Tevinter Nights"},
+    "ACH_05": {"fr": "5e partie : l'Anvallenim", "en": "Part 5: Anvallenim"},
+    "ACH_06": {"fr": "6e partie : vieux sang et anciens serments", "en": "Part 6: Old Blood, Older Oaths"},
+    "ACH_07": {"fr": "7e partie : le feu, la plume et l'Immatériel", "en": "Part 7: Fire, Feather, and Fade"},
+    "ACH_08": {"fr": "8e partie : le plus grand des sacrifices", "en": "Part 8: No Sacrifice Greater"},
+    "ACH_09": {"fr": "9e partie : des liens et des ailes noircies", "en": "Part 9: Bonds and Blackened Wings"},
+    "ACH_10": {"fr": "10e partie : le sang d'Arlathann", "en": "Part 10: The Blood of Arlathan"},
+    "ACH_11": {"fr": "11e partie : la nuit tombe", "en": "Part 11: As Shadows Fall"},
+    "ACH_12": {"fr": "12e partie : les meilleures histoires", "en": "Part 12: The Best Tales"},
+    "ACH_13": {"fr": "13e partie : quitte ou double", "en": "Part 13: The Last Gambit"},
+    "ACH_14": {"fr": "14e partie : l'ascension du Loup implacable", "en": "Part 14: The Dread Wolf Rises"},
+    "ACH_15": {"fr": "Debout, malgré tout", "en": "The Ones That Last"},
+    "ACH_16": {"fr": "La tempête apaisée", "en": "The Storm Quelled"},
+    "ACH_17": {"fr": "En paix", "en": "In Peace"},
+    "ACH_18": {"fr": "De soi-disant dieux", "en": "No Real Gods"},
+    "ACH_19": {"fr": "Reflets", "en": "Reflections"},
+    "ACH_20": {"fr": "Un nouvel Appel", "en": "A New Calling"},
+    "ACH_21": {"fr": "Trompe-la-mort", "en": "Death Becomes Him"},
+    "ACH_22": {"fr": "Le chant de la Pierre", "en": "A Song from the Stone"},
+    "ACH_23": {"fr": "Les liens du sang", "en": "Blood Ties"},
+    "ACH_24": {"fr": "Les ombres de la ville", "en": "City of Shadows"},
+    "ACH_25": {"fr": "Petit dragon", "en": "Little Dragon"},
+    "ACH_26": {"fr": "Souvenir de fausses divinités", "en": "A Memory of False Gods"},
+    "ACH_27": {"fr": "Souvenir de notre erreur", "en": "A Memory of Our Mistake"},
+    "ACH_28": {"fr": "Souvenir de cœurs brûlés", "en": "A Memory of Blackened Hearts"},
+    "ACH_29": {"fr": "Souvenir d'une manifestation", "en": "A Memory of Manifestation"},
+    "ACH_30": {"fr": "Souvenir d'apaisement", "en": "A Memory of Tranquility"},
+    "ACH_31": {"fr": "Souvenir d'une vieille amie", "en": "A Memory of an Old Friend"},
+    "ACH_32": {"fr": "Début de collection", "en": "A Rook Likes Shiny Things"},
+    "ACH_33": {"fr": "Collectionnite aiguë", "en": "A Rook Really Likes Shiny Things"},
+    "ACH_35": {"fr": "Les serres de la vengeance", "en": "The Talons of Vengeance"},
+    "ACH_36": {"fr": "La lumière dans les ténèbres", "en": "The Light in the Dark"},
+    "ACH_37": {"fr": "L'âme de la ville", "en": "The Soul of a City"},
+    "ACH_38": {"fr": "Anéantissement à Arlathann", "en": "Annihilation in Arlathan"},
+    "ACH_39": {"fr": "Bourse replète et bonne compagnie", "en": "Call for Coin and Company"},
+    "ACH_40": {"fr": "L'étrange et le surnaturel", "en": "The Supernatural and the Strange"},
+    "ACH_46": {"fr": "À la renverse", "en": "Falling For You"},
+    "ACH_47": {"fr": "Nostalgie", "en": "Nostalgia Trip"},
+    "ACH_48": {"fr": "À cœur ouvert", "en": "Clear Minds and Open Hearts"},
+    "ACH_52": {"fr": "Échappée belle", "en": "The Unbound"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_15",
+      "missable": true,
+      "tip": {"fr": "Tout se joue avant le point de non-retour, que le jeu annonce clairement. Termine les quêtes de tous tes compagnons et amène chaque faction à trois étoiles ; vendre tes objets à ses marchands aide beaucoup.", "en": "Everything is decided before the point of no return, which the game clearly announces. Complete all companion quests and bring every faction to three stars; selling your loot to their merchants helps a lot."},
+      "spoiler": {"fr": "Au choix entre les deux villes, aide Neve et Minrathie : sinon, sa faction ne peut plus atteindre trois étoiles. Un compagnon meurt toujours, cela n'empêche pas le succès.", "en": "When you must choose between the two cities, help Neve and Minrathous: otherwise their faction can no longer reach three stars. One companion always dies, and that does not block the achievement."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/515459/article/dragon-age-the-veilguard-how-to-save-everyone-in-the-final-quest/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dragon-age-the-veilguard-guide-how-to-get-the-best-ending-where-almost-everyone-survives"}
+      ]
+    },
+    {
+      "achievement": "ACH_16",
+      "missable": true,
+      "tip": {"fr": "C'est la scène cachée après le générique. Fouille trois régions avant la dernière mission : rien dans ton journal ne te guidera vers ces objets.", "en": "This is the hidden scene after the credits. Search three regions before the final mission: nothing in your journal will guide you to these items."},
+      "spoiler": {"fr": "Trouve les trois cercles mystérieux : dans la forêt d'Arlathan, dans les Necropolis Halls (quête Pinnacle of Its Kind) et sur Beacon Island, à la Croisée. Plusieurs se cachent derrière de gros combats.", "en": "Find the three Mysterious Circles: in Arlathan Forest, in the Necropolis Halls (Pinnacle of Its Kind quest) and on Beacon Island, in the Crossroads. Several are behind big fights."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/515446/article/dragon-age-the-veilguard-how-to-get-the-secret-post-credits-cutscene/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dragon-age-the-veilguard-how-to-get-secret-post-credits-ending-scene"}
+      ]
+    },
+    {
+      "achievement": "ACH_44",
+      "tip": {"fr": "Fais les quêtes de la région de la faction et vends-lui ce que tu ramasses : chaque vente fait monter sa confiance, puis son marchand.", "en": "Do the quests in the faction's region and sell it what you pick up: each sale raises its trust, then its merchant."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/515459/article/dragon-age-the-veilguard-how-to-save-everyone-in-the-final-quest/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dragon-age-the-veilguard-how-to-fully-upgrade-a-factions-merchant-rank"}
+      ]
+    },
+    {
+      "achievement": "ACH_47",
+      "tip": {"fr": "C'est une énigme secrète de ta base : trois paires de statues à faire pivoter, puis un balcon à atteindre. Elle ne rapporte pas grand-chose d'autre, mais ce succès passe par là.", "en": "It is a secret puzzle in your base: three pairs of statues to rotate, then a balcony to reach. It gives little else, but this achievement goes through it."},
+      "spoiler": {"fr": "Tourne chaque paire pour que les deux statues se fassent face. Il faut ensuite guider une lueur pour ouvrir un portail vers le balcon, et y réparer l'astrolabe.", "en": "Turn each pair so that both statues face each other. Then guide a wisp to open a portal to the balcony, and repair the astrolabe there."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/515448/article/dragon-age-the-veilguard-how-to-solve-the-lighthouse-puzzle/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/dragon-age-the-veilguard-lighthouse-puzzle-solution-for-nostalgia-trip-trophy/"}
+      ]
+    },
+    {
+      "achievement": "ACH_48",
+      "missable": true,
+      "tip": {"fr": "Parle, ne te bats pas. Sauvegarde avant la rencontre : selon tes réponses, elle se termine en combat et le succès t'échappe.", "en": "Talk, do not fight. Save before the meeting: depending on your answers it ends in a fight and you miss the achievement."},
+      "spoiler": {"fr": "C'est la fin de la quête Regrets of the Dread Wolf, à la Croisée. Demande l'aide de Mythal et montre que tu veux arrêter les dieux.", "en": "It is the end of the Regrets of the Dread Wolf quest, in the Crossroads. Ask for Mythal's help and show that you want to stop the gods."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/515446/article/dragon-age-the-veilguard-how-to-get-the-secret-post-credits-cutscene/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dragon-age-the-veilguard-how-to-get-secret-post-credits-ending-scene"}
+      ]
+    },
+    {
+      "achievement": "ACH_52",
+      "tip": {"fr": "Il faut avancer avec un compagnon précis avant que la quête n'apparaisse. C'est l'un des combats les plus durs du jeu, garde-le pour un niveau élevé.", "en": "You must make progress with one specific companion before the quest appears. It is one of the hardest fights in the game, so keep it for a high level."},
+      "spoiler": {"fr": "Termine Restless Spirits avec Emmrich, puis suis Pinnacle of Its Kind, dans les Necropolis Halls. L'ennemi est un dragon de foudre, The Formless One.", "en": "Complete Restless Spirits with Emmrich, then follow Pinnacle of Its Kind, in the Necropolis Halls. The enemy is a lightning dragon, The Formless One."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dragon-age-the-veilguard-how-to-get-secret-post-credits-ending-scene"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dragon-age-the-veilguard-all-story-companion-and-side-quests"}
+      ]
+    }
+  ]
+}

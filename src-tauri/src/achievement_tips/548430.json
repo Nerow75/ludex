@@ -1,0 +1,71 @@
+{
+  "appid": 548430,
+  "game": "Deep Rock Galactic",
+  "checked": "2027-01-01",
+  "hidden": {
+    "BARRELKICKER": {"fr": "Botteur de baril", "en": "Barrel Kicker"},
+    "NOTHOWYOUPLAY": {"fr": "C'est pas comme ça qu'on joue", "en": "That's Not How You Play This Game"},
+    "DARWINAWARD": {"fr": "Darwin Award", "en": "Darwin Award"},
+    "HAPPYFEET": {"fr": "Happy Feet", "en": "Happy Feet"},
+    "BIGSPENDER": {"fr": "Gros dépensier", "en": "Big Spender"},
+    "PARTYTIME": {"fr": "C'est la fête !", "en": "Party Time!"},
+    "DISCJOCKEY": {"fr": "Disc Jockey", "en": "Disc Jockey"},
+    "THEATEAM": {"fr": "L'Agence tous risques", "en": "The A-Team"},
+    "TIMEWELLSPENT": {"fr": "Du temps bien utilisé", "en": "Time Well Spent"},
+    "FOREIGNOBJECT": {"fr": "Objets étrangers dans la baie de lancement", "en": "Foreign Objects In The Launch Bay"},
+    "SELFCONTROL": {"fr": "Contrôle de soi", "en": "Self Control"},
+    "HITWHEREITHURTS": {"fr": "Frappez les là où ça fait mal", "en": "Hit 'em Where It Hurts"},
+    "WHATISTHIS": {"fr": "Quelles sont ces choses ?", "en": "What Are These Things?"},
+    "DESIGNATEDDECOY": {"fr": "Appât désigné", "en": "Designated Decoy"},
+    "WITHOUTAPADDLE": {"fr": "Jusqu'au cou", "en": "Without A Paddle"},
+    "ILIKEITDOWNHERE": {"fr": "Ça me plait bien ici", "en": "I Like It Down Here"},
+    "ITSMYPARTY": {"fr": "C'est mon équipe", "en": "It's My Party"},
+    "LONEWOLF": {"fr": "Loup solitaire", "en": "Lone Wolf"},
+    "BESTBOSCO": {"fr": "Bosco, tu es le meilleur", "en": "Bosco, You're The Best"},
+    "EXPLORINGMYOPTIONS": {"fr": "Explorer mes options", "en": "Exploring My Options"},
+    "STATEOFTHEART": {"fr": "À la pointe", "en": "State Of The Art"},
+    "ADVANCEDROBOTICS": {"fr": "Robotique avancée", "en": "Advanced Robotics"}
+  },
+  "tips": [
+    {
+      "achievement": "OILEDMACHINE",
+      "tip": {"fr": "Il se fait aussi en solo. Le foreur s'y prête bien : il creuse vite et ses armes nettoient les groupes d'ennemis.", "en": "It can also be done solo. The Driller suits it well: he digs fast and his weapons clear groups of enemies."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deep-rock-galactic-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/deep-rock-galactic-newbie-guide-for-playing-solo.html"}
+      ]
+    },
+    {
+      "achievement": "LONEWOLF",
+      "tip": {"fr": "Choisis le mode Solo au lancement : un drone t'accompagne. Laisse-le miner à ta place et occupe-toi des ennemis.", "en": "Pick the Solo mode when you start: a drone comes with you. Let it mine for you and deal with the enemies."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deep-rock-galactic-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/deep-rock-galactic-newbie-guide-for-playing-solo.html"}
+      ]
+    },
+    {
+      "achievement": "BESTBOSCO",
+      "tip": {"fr": "Laisse-le miner et porter les gros objets pendant que tu tires. Il te relève aussi, mais un nombre limité de fois.", "en": "Let him mine and carry heavy objects while you shoot. He also revives you, but only a limited number of times."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/deep-rock-galactic-newbie-guide-for-playing-solo.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deep-rock-galactic-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "MOVINGONUP",
+      "tip": {"fr": "Monte une classe au niveau 25, finis son affectation de promotion, puis va payer la promotion dans la salle du mémorial. La classe repart au niveau 1 mais garde ses armes et ses améliorations.", "en": "Bring a class to level 25, finish its promotion assignment, then pay for the promotion in the memorial hall. The class goes back to level 1 but keeps its weapons and upgrades."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deep-rock-galactic-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/promote-character-class-deep-rock-galactic/"}
+      ]
+    },
+    {
+      "achievement": "FULLTEAMAHEAD",
+      "tip": {"fr": "Chaque classe a sa propre affectation de promotion, débloquée au niveau 25. Garde des crédits et des minerais : chaque promotion se paie.", "en": "Each class has its own promotion assignment, unlocked at level 25. Save credits and minerals: every promotion has a cost."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deep-rock-galactic-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/promote-character-class-deep-rock-galactic/"}
+      ]
+    }
+  ]
+}

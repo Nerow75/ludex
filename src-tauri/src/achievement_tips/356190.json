@@ -1,0 +1,45 @@
+{
+  "appid": 356190,
+  "game": "La Terre du Milieu : L'Ombre de la guerre",
+  "checked": "2027-01-01",
+  "hidden": {
+    "SuladanDefeated": {"fr": "Banni", "en": "Banished"},
+    "HelmHammerhandDefeated": {"fr": "Rentré dans le rang", "en": "Brought to Heel"},
+    "BalrogDefeated": {"fr": "Seigneur de l'Horreur", "en": "Lord of Horror"},
+    "Act1Complete": {"fr": "Ce qu'on avait perdu", "en": "What Once Was Lost"},
+    "Ratbag1Complete": {"fr": "Premiers pas", "en": "First Steps"},
+    "ShadowWarComplete": {"fr": "Mort et en paix", "en": "Peace in Death"},
+    "CarnanComplete": {"fr": "La non-mort triomphe de la non-mort", "en": "Undeath Defeats Undeath"},
+    "RatbagComplete": {"fr": "Grandeur et décadence", "en": "Fall and Rise"},
+    "WitchKingMorgul": {"fr": "Lutter est une victoire en soi", "en": "Stalemate is Victory"},
+    "GondorCompleted": {"fr": "Pour le Gondor !", "en": "For Gondor"},
+    "BladeCompleted": {"fr": "Chassez les ténèbres", "en": "Banish the Darkness"}
+  },
+  "tips": [
+    {
+      "achievement": "TopTierGemForged",
+      "tip": {"fr": "Il y a cinq qualités, et il faut trois gemmes de l'une pour en faire une de la suivante. Concentre-toi sur une seule couleur et ne vends aucune petite gemme.", "en": "There are five qualities, and it takes three gems of one to make one of the next. Focus on a single colour and do not sell any small gem."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/123483/article/middle-earth-shadow-of-war-what-are-gems-game-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/middle-earth-shadow-of-war-guide-legendary-gear-weapons-upgrades-and-gems"}
+      ]
+    },
+    {
+      "achievement": "ShadowWarComplete",
+      "tip": {"fr": "Il faut défendre toutes tes forteresses, vague après vague. Améliore les défenses et fais monter tes orques de niveau entre deux sièges.", "en": "You have to defend all your fortresses, wave after wave. Upgrade the defences and level up your orcs between two sieges."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/123221/article/middle-earth-shadow-of-war-how-to-get-the-true-ending-act-4-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/middle-earth-shadow-of-war-guide-how-to-unlock-the-true-ending"}
+      ]
+    },
+    {
+      "achievement": "GearCollected",
+      "tip": {"fr": "Chaque ensemble porte le nom d'une tribu, et chaque pièce tombe d'un orque légendaire de cette tribu, selon sa classe. Choisis une seule tribu et chasse les classes qui te manquent.", "en": "Each set bears the name of a tribe, and each piece drops from a legendary orc of that tribe, depending on its class. Pick a single tribe and hunt the classes you are missing."},
+      "spoiler": {"fr": "En général : tueur pour l'épée, assassin pour la dague, tireur pour l'arc, tank pour l'armure, maître des bêtes pour la cape, commandant pour l'anneau.", "en": "As a rule: slayer for the sword, assassin for the dagger, marksman for the bow, tank for the armour, beastmaster for the cloak, commander for the ring."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/123461/article/middle-earth-shadow-of-war-how-to-get-every-legendary-set-collectibles-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/middle-earth-shadow-of-war-guide-legendary-gear-weapons-upgrades-and-gems"}
+      ]
+    }
+  ]
+}

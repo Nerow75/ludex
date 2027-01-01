@@ -1,0 +1,68 @@
+{
+  "appid": 1627570,
+  "game": "The Plucky Squire",
+  "checked": "2027-01-01",
+  "hidden": {
+    "WRETCHED_RODENT": {"fr": "MISÉRABLE RONGEUR !!!", "en": "WRETCHED RODENT!!!"},
+    "TRIUMPHANT_SQUIRE": {"fr": "Triomphant Petit Page", "en": "Triumphant Squire"},
+    "HUGE_FROG": {"fr": "Giga-grenouille", "en": "Huge Frog"},
+    "HUGE_BRIDGE": {"fr": "Méga-pont", "en": "Huge Bridge"},
+    "BUST_BUSTER": {"fr": "Briseur de bustes", "en": "Bust Buster"},
+    "CHEESE_MUSHROOMS": {"fr": "Champignons au lait cru", "en": "Cheese Mushrooms"},
+    "CHEESE_PILLAR": {"fr": "Colonne de fromage", "en": "Cheese Pillar"}
+  },
+  "tips": [
+    {
+      "achievement": "SAVIOUR_OF_THE_GLITCHBIRDS",
+      "missable": true,
+      "tip": {"fr": "Il y en a dix : un par chapitre du 1 au 8, et deux au chapitre 9. Prends-les tous dans la même partie, car rejouer un chapitre peut fausser le compteur.", "en": "There are ten: one per chapter from 1 to 8, and two in chapter 9. Get them all in one playthrough, as replaying a chapter can upset the counter."},
+      "spoiler": {"fr": "Le mieux caché est au chapitre 4 : depuis la ville, sors du livre, reviens en arrière jusqu'à la page noire et marche dessus, un portail apparaît. Aux chapitres 6 et 7, il faut d'abord les bombes, puis revenir quelques pages en arrière.", "en": "The best hidden one is in chapter 4: from the town, leave the book, turn back to the black page and walk on it, a portal appears. In chapters 6 and 7, you first need the bombs, then go back a few pages."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-plucky-squire-trophy-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/glitchbirds-locations-plucky-squire/"}
+      ]
+    },
+    {
+      "achievement": "ART_COLLECTOR",
+      "missable": true,
+      "tip": {"fr": "Il y en a 50, tous entre les chapitres 1 et 9. Une partie s'achète : vide la boutique à chaque rencontre, elle ne revient pas quand tu rejoues un chapitre.", "en": "There are 50, all between chapters 1 and 9. Some are sold: empty the shop at every meeting, it does not come back when you replay a chapter."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-plucky-squire-trophy-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/all-art-scroll-locations-in-the-plucky-squire/"}
+      ]
+    },
+    {
+      "achievement": "BUST_BUSTER",
+      "tip": {"fr": "C'est au chapitre 9, et un parchemin d'art t'attend à l'intérieur.", "en": "It is in chapter 9, and an art scroll is waiting inside."},
+      "spoiler": {"fr": "Va chercher le mot « broken » (version anglaise) à gauche, pose-le dans la phrase du buste, puis donne un coup d'épée.", "en": "Fetch the word \"broken\" on the left, put it in the sentence about the bust, then strike with your sword."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-plucky-squire-trophy-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/all-art-scroll-locations-in-the-plucky-squire/"}
+      ]
+    },
+    {
+      "achievement": "THE_JOY_OF_ART",
+      "tip": {"fr": "Il y en a deux dès le chapitre 1 : un à trouver, un à acheter.", "en": "There are two as early as chapter 1: one to find, one to buy."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-plucky-squire-trophy-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/all-art-scroll-locations-in-the-plucky-squire/"}
+      ]
+    },
+    {
+      "achievement": "CUTE_LITTLE_GLITCHBIRD",
+      "tip": {"fr": "Il y en a un dès le chapitre 1.", "en": "There is one as early as chapter 1."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-plucky-squire-trophy-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/glitchbirds-locations-plucky-squire/"}
+      ]
+    },
+    {
+      "achievement": "STAR_WALKER",
+      "tip": {"fr": "C'est au chapitre 6, pendant la sortie hors du livre où tu cherches des pièces. Ce parchemin compte aussi pour la collection complète.", "en": "It is in chapter 6, during the trip outside the book where you look for parts. This scroll also counts towards the full collection."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-plucky-squire-trophy-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/all-art-scroll-locations-in-the-plucky-squire/"}
+      ]
+    }
+  ]
+}

@@ -1354,7 +1354,7 @@ fn on_session_update<R: Runtime>(app: &tauri::AppHandle<R>, update: session::Upd
     screen::on_session(app, &update);
     // Statut Discord : message au fil `ludex-discord`, jamais d'attente ici.
     if let Some(presence) = app.try_state::<discord::Presence>() {
-        presence.session(&update.game_id, update.phase, update.start);
+        presence.session(&update.game_id, update.phase, update.start, update.exe.as_deref());
     }
     // Partie ouverte hors de Ludex : le jeu passe quand même dans les récents.
     if update.outside
@@ -3482,11 +3482,11 @@ pub fn run() {
             // Statut Discord : avant la reprise des sessions, qui peut déjà annoncer une partie.
             let (games, prefs) = (app.handle().clone(), app.handle().clone());
             app.manage(discord::Presence::spawn(
-                move |id| {
+                move |id, exe| {
                     let state = games.try_state::<AppState>()?;
                     let game = find_game(&state, id).ok()?;
                     let source = lock(&state.images).ok().and_then(|images| images.source(&game, "cover").map(str::to_string));
-                    Some(discord::Shown::of(&game, source))
+                    Some(discord::Shown::of(&game, source, exe))
                 },
                 move || {
                     prefs

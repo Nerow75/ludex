@@ -1,0 +1,71 @@
+{
+  "appid": 2075800,
+  "game": "STAR WARS Zero Company",
+  "checked": "2027-01-01",
+  "hidden": {
+    "br.Online.Achievement.InAGalaxyFarFarAway": {"fr": "Dans une galaxie lointaine, très lointaine….", "en": "In a galaxy far, far away...."},
+    "br.Online.Achievement.ScumAndVillainy": {"fr": "Infâmes malandrins", "en": "Scum And Villainy"},
+    "br.Online.Achievement.FathomRevealed": {"fr": "Fathom sort de l'ombre", "en": "Fathom Revealed"},
+    "br.Online.Achievement.OneLessClanker": {"fr": "Un tas de ferraille en moins", "en": "One Less Clanker"},
+    "br.Online.Achievement.SkyHigh": {"fr": "Au sommet", "en": "Sky High"},
+    "br.Online.Achievement.AWayToPassTheTime": {"fr": "Ça fait passer le temps", "en": "A Way to Pass the Time"},
+    "br.Online.Achievement.MordantReclaimed": {"fr": "Libération de Luunata", "en": "Luunata Reclaimed"},
+    "br.Online.Achievement.ANewOrder": {"fr": "Ordre Nouveau", "en": "A New Order"},
+    "br.Online.Achievement.Forceful": {"fr": "Par la Force des choses", "en": "Forceful"},
+    "br.Online.Achievement.JungleWarfare": {"fr": "Guerre dans la jungle", "en": "Jungle Warfare"},
+    "br.Online.Achievement.WithFriendsLikeThese": {"fr": "À ton service", "en": "With Friends Like These"},
+    "br.Online.Achievement.OldFriends": {"fr": "Amitié de longue date", "en": "Old Friends"},
+    "br.Online.Achievement.SharpShooters": {"fr": "Camarades d'armes", "en": "Sharp Shooters"},
+    "br.Online.Achievement.AnEndOfTheInfinite": {"fr": "La fin de l'Infini", "en": "An End of the Infinite"},
+    "br.Online.Achievement.WarHorses": {"fr": "Comme les trois doigts de la main", "en": "Mate and Marrow"},
+    "br.Online.Achievement.ClassAndDistinction": {"fr": "Classe et distinction", "en": "Class and Distinction"},
+    "br.Online.Achievement.WordOfHonor": {"fr": "Parole d'honneur", "en": "Word Of Honor"},
+    "br.Online.Achievement.LostCauses": {"fr": "Causes perdues", "en": "Lost Causes"},
+    "br.Online.Achievement.HeroesOnBothSides": {"fr": "Des héros dans les deux camps", "en": "Heroes on Both Sides"},
+    "br.Online.Achievement.UpstairsDownstairs": {"fr": "Par-delà les titres", "en": "The Baroness and the Boxer"},
+    "br.Online.Achievement.TheTrooper": {"fr": "Le soldat", "en": "The Trooper"},
+    "br.Online.Achievement.TheCommando": {"fr": "L'Umbarien", "en": "The Umbaran"},
+    "br.Online.Achievement.TheFighter": {"fr": "Le boxeur", "en": "The Prizefighter"},
+    "br.Online.Achievement.TheBaroness": {"fr": "La baronne", "en": "The Baroness"},
+    "br.Online.Achievement.TheExile": {"fr": "La Mandalorienne", "en": "The Mandalorian"},
+    "br.Online.Achievement.ThePadawan": {"fr": "La Padawan", "en": "The Padawan"},
+    "br.Online.Achievement.IfYouKnowYouKnow": {"fr": "Les véritables fans savent", "en": "If You Know You Know"},
+    "br.Online.Achievement.SeeYourOwnDemise": {"fr": "Fi des fanatiques", "en": "See Your Own Demise"},
+    "br.Online.Achievement.ThereWillBeNoBargain": {"fr": "Il n'y aura pas de négociation", "en": "There Will Be No Bargain"}
+  },
+  "tips": [
+    {
+      "achievement": "br.Online.Achievement.ANaturalPartOfLife",
+      "tip": {"fr": "Laisse la mort permanente activée (elle l'est par défaut). Un opérateur est perdu pour de bon à sa troisième blessure : envoie au combat une recrue à laquelle tu ne tiens pas, sans la soigner entre les missions.", "en": "Leave permadeath on (it is by default). An operator is lost for good at their third injury: send out a recruit you do not care about, without healing them between missions."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/star-wars-zero-company-how-permadeath-works-and-when-to-disable-it/"},
+        {"name": "VGKami", "url": "https://vgkami.com/star-wars-zero-company-early-game-team-roles-builds-and-battle-tips/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-zero-company-15-exciting-details-you-need-to-know"}
+      ]
+    },
+    {
+      "achievement": "br.Online.Achievement.ThickAsTheives",
+      "tip": {"fr": "Choisis tôt deux recrues et garde-les ensemble : missions tactiques, opérations et appels de renfort font tous monter leur lien.", "en": "Pick two recruits early and keep them together: tactical missions, operations and calls for backup all raise their bond."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/star-wars-zero-company-how-to-increase-bond-levels/"},
+        {"name": "VGKami", "url": "https://vgkami.com/star-wars-zero-company-early-game-team-roles-builds-and-battle-tips/"}
+      ]
+    },
+    {
+      "achievement": "br.Online.Achievement.BeepBooooop",
+      "tip": {"fr": "Le lien monte comme pour les autres : emmène toujours les deux mêmes droïdes dans les missions tactiques et les opérations.", "en": "Their bond grows like any other: always take the same two droids on tactical missions and operations."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/star-wars-zero-company-how-to-increase-bond-levels/"},
+        {"name": "VGKami", "url": "https://vgkami.com/star-wars-zero-company-early-game-team-roles-builds-and-battle-tips/"}
+      ]
+    },
+    {
+      "achievement": "br.Online.Achievement.AngryBeeps",
+      "tip": {"fr": "Les astromécanos sont la seule classe spéciale que tu peux aligner en plusieurs exemplaires : toute l'équipe peut en être. Il faut d'abord débloquer leur atelier dans ta base, puis en réunir quatre.", "en": "Astromechs are the only special class you can field several times: the whole squad can be made of them. First unlock their workshop in your base, then gather four."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-zero-company-15-exciting-details-you-need-to-know"},
+        {"name": "AllThings.How", "url": "https://allthings.how/star-wars-zero-company-how-to-unlock-and-recruit-astromechs/"}
+      ]
+    }
+  ]
+}

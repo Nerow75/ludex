@@ -1,0 +1,105 @@
+{
+  "appid": 2564520,
+  "game": "Lost in Random: The Eternal Die",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "peak-performance",
+      "tip": {"fr": "Il faut beaucoup de poussière de points (Pip Dust). Choisis cette récompense en priorité et finis tes parties : chaque boss battu en rapporte.", "en": "You need a lot of Pip Dust. Pick that reward first and finish your runs: every boss you beat gives some."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-the-eternal-die-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lost-in-random-the-eternal-die-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "peace-out",
+      "tip": {"fr": "Chaque allié a sa propre histoire à terminer. Parle à tout le monde au Sanctuaire entre deux parties et garde l'œil ouvert pour les Dédoux : ce sont eux les plus longs à réunir.", "en": "Each ally has their own story to complete. Talk to everyone in the Sanctuary between runs and keep an eye out for Dicelings: they take the longest to gather."},
+      "spoiler": {"fr": "Chaque quête terminée donne un éclat d'espoir (Shred of Hope). Formageddon en donne un aussi, mais seulement après l'avoir battu plusieurs fois et avoir épuisé ses dialogues.", "en": "Each completed quest gives a Shred of Hope. Formageddon gives one too, but only after you have beaten them several times and heard all of their dialogue."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-the-eternal-die-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lost-in-random-the-eternal-die-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "untouchable",
+      "tip": {"fr": "Active le cadeau d'Aama qui annule le premier coup reçu à chaque combat (Painless Lessons), puis avance sans te presser.", "en": "Turn on Aama's Blessing that ignores the first hit in each encounter (Painless Lessons), then take your time."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-the-eternal-die-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lost-in-random-the-eternal-die-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "weapon-practice",
+      "tip": {"fr": "Il y a quatre armes, donc quatre victoires. Tu peux faire l'une d'elles sans carte pour valider Anticarte en même temps.", "en": "There are four weapons, so four wins. You can do one of them without a card to get Anti Cardist at the same time."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-the-eternal-die-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lost-in-random-the-eternal-die-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "bingo-beast",
+      "tip": {"fr": "Garde la case du milieu pour la fin : pose deux reliques ou perles à chaque bout de la ligne, puis la cinquième au centre.", "en": "Keep the middle slot for last: place two Relics or Pearls at each end of the line, then the fifth one in the centre."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-the-eternal-die-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lost-in-random-the-eternal-die-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "anti-cardist",
+      "tip": {"fr": "Ne ramasse pas la carte proposée au départ, puis ignore toutes celles que tu croises jusqu'au combat.", "en": "Do not pick up the card offered at the start, then ignore every other one you come across until the fight."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-the-eternal-die-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lost-in-random-the-eternal-die-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "deadly-concoction",
+      "tip": {"fr": "Répartis les trois effets entre ton arme, ta carte et tes reliques, puis applique-les au même ennemi. Choisis-en un solide, pour qu'il ne meure pas trop vite.", "en": "Split the three effects between your weapon, your card and your Relics, then apply them to the same enemy. Pick a tough one so it does not die too soon."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-the-eternal-die-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lost-in-random-the-eternal-die-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "on-a-roll",
+      "tip": {"fr": "Vise les petits chiffres : avec de grands lancers, tu traverses le plateau trop vite pour toucher quatre récompenses. C'est surtout de la chance, retente à chaque partie.", "en": "Aim for low numbers: with high rolls you cross the board too fast to hit four rewards. It is mostly luck, so try again every run."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-the-eternal-die-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lost-in-random-the-eternal-die-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Its-a-trap",
+      "tip": {"fr": "Une arme qui repousse fait tout le travail : pousse les ennemis sur les pièges et laisse-les les achever.", "en": "A weapon with knockback does all the work: push enemies into the traps and let the traps finish them off."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-the-eternal-die-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lost-in-random-the-eternal-die-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "roll-in-the-hole",
+      "tip": {"fr": "Lance simplement Fortune dans le vide au bord du décor. Ne t'inquiète pas, elle revient.", "en": "Simply throw Fortune into the abyss at the edge of the level. Do not worry, she comes back."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-the-eternal-die-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lost-in-random-the-eternal-die-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "deal-with-the-devil",
+      "tip": {"fr": "Les reliques corrompues viennent de salles spéciales, et toutes n'en contiennent pas. Entre dans chacune de celles que tu vois et garde la première relique équipée.", "en": "Corrupted Relics come from special rooms, and not all of them hold one. Enter every one you see and keep the first Relic equipped."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-the-eternal-die-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lost-in-random-the-eternal-die-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "fixer-upper",
+      "tip": {"fr": "Prends une relique qui a déjà plusieurs couleurs, puis ajoute celles qui manquent avec des teintures. Chaque couleur alignée compte pour un boost.", "en": "Take a Relic that already has several colours, then add the missing ones with dyes. Each matched colour counts as one boost."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-the-eternal-die-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lost-in-random-the-eternal-die-trophy-guide/"}
+      ]
+    }
+  ]
+}

@@ -39,8 +39,8 @@ export function toggled(keys: ReadonlySet<string>, key: string): Set<string> {
   return next;
 }
 
-export function hasBuilds(game: Pick<Game, "platform" | "launchArgsRefusal">): boolean {
-  return game.platform === "other" && !game.launchArgsRefusal;
+export function hasBuilds(game: Pick<Game, "platform" | "builds" | "launchArgsRefusal">): boolean {
+  return game.platform === "other" && (game.builds > 1 || !game.launchArgsRefusal);
 }
 
 export function buildSummary(game: Pick<Game, "version" | "builds" | "launchLabel">): string {

@@ -1,0 +1,112 @@
+{
+  "appid": 1341820,
+  "game": "As Dusk Falls",
+  "checked": "2027-01-01",
+  "hidden": {
+    "S1E1ACopOut": {"fr": "Dommage collatéral", "en": "Cop Out"},
+    "S1E1AMessageReceived": {"fr": "Message reçu", "en": "Message Received"},
+    "S1E1ATablesTurned": {"fr": "Retournement de situation", "en": "Tables Turned"},
+    "S1E1APointBlank": {"fr": "À bout portant", "en": "Point Blank"},
+    "S1E1BSmoothCriminal": {"fr": "Doigts de fée", "en": "Smooth Criminal"},
+    "S1E1BBungled": {"fr": "Cafouillage", "en": "Bungled"},
+    "S1E2APagingDrWalker": {"fr": "Allô, Dr Walker", "en": "Paging Dr Walker"},
+    "S1E2AWhatsYourEmergency": {"fr": "J'appelle les flics", "en": "What's Your Emergency?"},
+    "S1E2ADodgedABullet": {"fr": "À tire-Dale", "en": "Dodged a Bullet"},
+    "S1E2ALifesaver": {"fr": "Sauveur", "en": "Lifesaver"},
+    "S1E2BKeepingTheFaith": {"fr": "La confiance règne", "en": "Keeping the Faith"},
+    "S1E2BWhatsDoneIsDone": {"fr": "Ce qui est fait est fait", "en": "What's Done is Done"},
+    "S1E2BUnforgiveable": {"fr": "Impardonnable", "en": "Unforgiveable"},
+    "S1E3ABetterTheDevilYouKnow": {"fr": "Le moindre mal", "en": "Better the Devil You Know"},
+    "S1E3ALongArmOfTheLaw": {"fr": "Indic", "en": "Long Arm of the Law"},
+    "S1E3ASecondChance": {"fr": "Deuxième chance", "en": "Second Chance"},
+    "S1E3ATakeMeInstead": {"fr": "Prenez-moi à sa place", "en": "Take Me Instead"},
+    "S1E3AShesComingWithUs": {"fr": "Elle vient avec nous", "en": "She's Coming with Us"},
+    "S1E3BBuriedAlive": {"fr": "Enterré vivant", "en": "Buried Alive"},
+    "S1E3BResurrection": {"fr": "Résurrection", "en": "Resurrection"},
+    "S1E4AInvincible": {"fr": "Invincible", "en": "Invincible"},
+    "S1E4AOnceAHolt": {"fr": "Holt un jour...", "en": "Once a Holt"},
+    "S1E4ABrothersInArms": {"fr": "Dans mes bras, mon frère", "en": "Brothers in Arms"},
+    "S1E4AHandsInTheAir": {"fr": "Les mains en l'air", "en": "Hands in the Air"},
+    "S1E4ANoGoingBack": {"fr": "Point de non-retour", "en": "No Going Back"},
+    "S1E4BTrailOfBreadcrumbs": {"fr": "Suivez les miettes", "en": "Trail of Breadcrumbs"},
+    "S1E4BCabinWhatCabin": {"fr": "Cabane ? Quelle cabane ?", "en": "Cabin? What Cabin?"},
+    "S1E5APleadThe5th": {"fr": "5e amendement", "en": "Plead the 5th"},
+    "S1E5AHeartToHeart": {"fr": "Coeur à coeur", "en": "Heart to Heart"},
+    "S1E5AYoureOnYourOwn": {"fr": "Chacun sa route, chacun son chemin", "en": "You're On Your Own"},
+    "S1E5ABonnieAndClyde": {"fr": "Bonnie et Clyde", "en": "Bonnie and Clyde"},
+    "S1E5BCubaLibre": {"fr": "Cuba Libre", "en": "Cuba Libre"},
+    "S1E5BJailbird": {"fr": "Retour à la cage départ", "en": "Jailbird"},
+    "S1E6ABreakingBread": {"fr": "Le verre de l'amitié", "en": "Breaking Bread"},
+    "S1E6AMostWanted": {"fr": "Avis de recherche", "en": "Most Wanted"},
+    "S1E6AStayOfExecution": {"fr": "Exécution en sursis", "en": "Stay of Execution"},
+    "S1E6AEnoughIsEnough": {"fr": "J'en ai déjà trop vu", "en": "Enough is Enough"},
+    "S1E6AIntoTheWild": {"fr": "L'appel de la forêt", "en": "Into the Wild"},
+    "S1E6BFreeBirds": {"fr": "Liberté chérie", "en": "Free Bird"},
+    "S1E6BAlmostMadeIt": {"fr": "À ça de réussir", "en": "Almost Made It"}
+  },
+  "tips": [
+    {
+      "achievement": "S1E2BWhatsDoneIsDone",
+      "tip": {"fr": "Tout se joue dans le retour en arrière du chapitre 2.", "en": "It all happens in the chapter 2 flashback."},
+      "spoiler": {"fr": "Ne laisse pas tomber le sujet : il faut que Michelle avoue sa liaison. Choisis ensuite de lui pardonner.", "en": "Do not drop the subject: Michelle has to admit the affair. Then choose to forgive her."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/as-dusk-falls-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/as-dusk-falls-all-endings-guide/"}
+      ]
+    },
+    {
+      "achievement": "S1E3ASecondChance",
+      "tip": {"fr": "Une discussion sur le couple arrive au chapitre 3.", "en": "A talk about the marriage comes in chapter 3."},
+      "spoiler": {"fr": "Choisis la réponse qui laisse une chance au mariage.", "en": "Pick the answer that gives the marriage a chance."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/as-dusk-falls-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/as-dusk-falls-all-endings-guide/"}
+      ]
+    },
+    {
+      "achievement": "S1E4ABrothersInArms",
+      "tip": {"fr": "Il dépend d'un choix fait plus tôt dans le chapitre 4.", "en": "It depends on a choice made earlier in chapter 4."},
+      "spoiler": {"fr": "Ash doit d'abord garder la cabane secrète. Plus tard, dans les bois, aide Tyler quand il glisse de la branche.", "en": "Ash first has to keep the cabin a secret. Later, in the woods, help Tyler when he slips from the branch."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/as-dusk-falls-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/as-dusk-falls-all-endings-guide/"}
+      ]
+    },
+    {
+      "achievement": "S1E4BCabinWhatCabin",
+      "tip": {"fr": "Le choix est dans le retour en arrière du chapitre 4.", "en": "The choice is in the chapter 4 flashback."},
+      "spoiler": {"fr": "À l'hôpital, garde la cabane secrète. La suite du chapitre change, et c'est la seule voie vers un autre succès avec Tyler.", "en": "At the hospital, keep the cabin a secret. The rest of the chapter changes, and it is the only way to another achievement with Tyler."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/as-dusk-falls-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/as-dusk-falls-all-endings-guide/"}
+      ]
+    },
+    {
+      "achievement": "S1E5BCubaLibre",
+      "tip": {"fr": "C'est au chapitre 5, du côté de Paul.", "en": "It is in chapter 5, on Paul's side."},
+      "spoiler": {"fr": "Quand Dante et Sharon s'affrontent, prends le parti de Sharon.", "en": "When Dante and Sharon fight, side with Sharon."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/as-dusk-falls-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/as-dusk-falls-all-endings-guide/"}
+      ]
+    },
+    {
+      "achievement": "S1E6ABreakingBread",
+      "tip": {"fr": "Jay doit avoir atteint le Canada, puis recevoir la visite de Zoe.", "en": "Jay must have reached Canada, then get a visit from Zoe."},
+      "spoiler": {"fr": "Pendant la visite, choisis les réponses où Zoe lui pardonne.", "en": "During the visit, pick the answers where Zoe forgives him."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/as-dusk-falls-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/as-dusk-falls-all-endings-guide/"}
+      ]
+    },
+    {
+      "achievement": "S1E6AMostWanted",
+      "tip": {"fr": "Jay doit avoir atteint le Canada, puis recevoir la visite de Zoe.", "en": "Jay must have reached Canada, then get a visit from Zoe."},
+      "spoiler": {"fr": "Pendant la visite, refuse de lui pardonner, puis choisis de le dénoncer.", "en": "During the visit, refuse to forgive him, then choose to turn him in."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/as-dusk-falls-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/as-dusk-falls-all-endings-guide/"}
+      ]
+    }
+  ]
+}

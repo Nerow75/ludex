@@ -1,0 +1,89 @@
+{
+  "appid": 582010,
+  "game": "Monster Hunter: World",
+  "checked": "2027-01-01",
+  "hidden": {
+    "Achievement1": {"fr": "Bienvenue dans le Nouveau Monde !", "en": "Welcome to the New World"},
+    "Achievement2": {"fr": "Rien n'arrête la Commission", "en": "Nothing Stops This Commission"},
+    "Achievement3": {"fr": "Défenseur d'Astera", "en": "Defender of Astera"},
+    "Achievement4": {"fr": "De l'ombre à la lumière", "en": "Into the Deep"},
+    "Achievement5": {"fr": "Mort et vie", "en": "Death Begets Life"},
+    "Achievement6": {"fr": "L'Impératrice des Hautes-Terre", "en": "The Empress of the Highlands"},
+    "Achievement7": {"fr": "Il ne peut en rester qu'un", "en": "One Shall Stand, One Shall Fall"},
+    "Achievement8": {"fr": "L'Étoile de saphir", "en": "The Sapphire Star"},
+    "Achievement19": {"fr": "Fossile vivant", "en": "A Living Fossil"},
+    "Achievement20": {"fr": "Instant câlin", "en": "Snuggles for All"},
+    "Achievement21": {"fr": "Solide comme un roc", "en": "Bristles for All"},
+    "Achievement22": {"fr": "De toutes les couleurs", "en": "Rainbow Bright"},
+    "Achievement31": {"fr": "Monstre Alpha", "en": "Temper Temper"},
+    "Achievement32": {"fr": "Indomptable", "en": "Indomitable"},
+    "Achievement51": {"fr": "Un nouveau départ", "en": "The Beginning of a New Expedition"},
+    "Achievement52": {"fr": "Ça va chauffer !", "en": "Time to Get Serious"},
+    "Achievement53": {"fr": "L'insaisissable dragon ancien", "en": "The Elusive Elder Dragon"},
+    "Achievement54": {"fr": "Esprit indomptable", "en": "Indomitable Spirit"},
+    "Achievement55": {"fr": "La vouivre immortelle", "en": "The Old Everwyrm"},
+    "Achievement56": {"fr": "Une histoire sans fin", "en": "An End and a Beginning"},
+    "Achievement57": {"fr": "La terre des découvertes", "en": "To the Land of Discoveries"},
+    "Achievement58": {"fr": "Écologie en évolution", "en": "Evolving Ecology"},
+    "Achievement59": {"fr": "Croqueuse de diamants", "en": "In Search of Rare Materials"},
+    "Achievement60": {"fr": "Les liaisons dangereuses", "en": "Insatiable Investigator"},
+    "Achievement61": {"fr": "Destin accompli", "en": "Fate's Conclusion"},
+    "Achievement65": {"fr": "Le silence est d'or", "en": "Golden Gleam"},
+    "Achievement66": {"fr": "La flèche bleue", "en": "Friendly Pointer"},
+    "Achievement67": {"fr": "Quand la musique est bonne", "en": "Sweet Melody"},
+    "Achievement68": {"fr": "Le parfum de l'invisible", "en": "Submerged Mystery"},
+    "Achievement69": {"fr": "Juste une illusion", "en": "Celestial Illusion"},
+    "Achievement70": {"fr": "Des petits trous, des petits trous", "en": "Deft Digger"},
+    "Achievement71": {"fr": "Toujours des petits trous !", "en": "Creatures of the Earth"},
+    "Achievement74": {"fr": "Bling-bling", "en": "Personal Treasure"},
+    "Achievement98": {"fr": "Rencontre du troisième type", "en": "Confronting the Unknown"},
+    "Achievement99": {"fr": "On aura tout vu !", "en": "Seen It All"}
+  },
+  "tips": [
+    {
+      "achievement": "Achievement16",
+      "tip": {"fr": "Dès que tu peux explorer la première région, trouve un coin de pêche, choisis la canne dans la barre d'objets et lance. Ne ramène la ligne que quand la manette vibre franchement.", "en": "As soon as you can explore the first region, find a fishing spot, pick the rod in the item bar and cast. Only reel in when the controller rumbles steadily."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/136245/article/monster-hunter-world-how-to-fish-angling-for-a-bite-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/monster-hunter-world-complete-guide-weapon-skills-farming-money-armor-crafting-recipes-monster-weakness-and-more"}
+      ]
+    },
+    {
+      "achievement": "Achievement24",
+      "tip": {"fr": "Regarde les récompenses de tes contrats avant de partir : certains paient très bien et se refont plusieurs fois.", "en": "Check the rewards of your investigations before leaving: some pay very well and can be repeated several times."},
+      "spoiler": {"fr": "Cultive aussi des graines de puissance au centre botanique et vends-les : elles rapportent bien dès le début.", "en": "Also grow Might Seeds at the botanical centre and sell them: they pay well from the start."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/136273/article/monster-hunter-world-best-ways-to-earn-cash-fast-zenny-farming-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/monster-hunter-world-complete-guide-weapon-skills-farming-money-armor-crafting-recipes-monster-weakness-and-more"}
+      ]
+    },
+    {
+      "achievement": "Achievement39",
+      "tip": {"fr": "Affaiblis le monstre jusqu'à ce qu'il boite ou s'enfuie, pose un piège sous lui, puis lance des bombes tranquillisantes tant qu'il est pris. Prévois-en plusieurs : une seule suffit rarement.", "en": "Weaken the monster until it limps or runs away, place a trap under it, then throw Tranq Bombs while it is caught. Bring several: one is rarely enough."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/136627/article/monster-hunter-world-how-to-capture-large-monsters-bonus-items-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6648-monster-hunter-world-capture-guide-how-to-capture-monsters-and-get-pets-and-should-you-capture-or-kill"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/monster-hunter-world-complete-guide-weapon-skills-farming-money-armor-crafting-recipes-monster-weakness-and-more"}
+      ]
+    },
+    {
+      "achievement": "Achievement40",
+      "tip": {"fr": "Affaiblis le monstre jusqu'à ce qu'il boite ou s'enfuie, pose un piège sous lui, puis lance des bombes tranquillisantes tant qu'il est pris. Prévois-en plusieurs : une seule suffit rarement.", "en": "Weaken the monster until it limps or runs away, place a trap under it, then throw Tranq Bombs while it is caught. Bring several: one is rarely enough."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/136627/article/monster-hunter-world-how-to-capture-large-monsters-bonus-items-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6648-monster-hunter-world-capture-guide-how-to-capture-monsters-and-get-pets-and-should-you-capture-or-kill"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/monster-hunter-world-complete-guide-weapon-skills-farming-money-armor-crafting-recipes-monster-weakness-and-more"}
+      ]
+    },
+    {
+      "achievement": "Achievement65",
+      "tip": {"fr": "Elle se montre près de l'eau chaude. Pars sans ton compagnon, qui pourrait la faire fuir, approche en douceur et sors le filet. Si elle n'est pas là, recharge la région et reviens.", "en": "It shows up near hot water. Leave your companion at home, as it could scare it away, sneak up and use the net. If it is not there, reload the region and come back."},
+      "spoiler": {"fr": "C'est un macaque doré. Regarde d'abord la zone 2 du Givre éternel, au milieu de la source chaude.", "en": "It is a golden macaque. Check area 2 of the Hoarfrost Reach first, in the middle of the hot spring."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/180256/article/monster-hunter-iceborne-how-to-find-a-gold-creature-golden-gleam-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/monster-hunter-world-iceborne-guide-how-to-find-a-gold-creature-all-monster-locations-and-how-to-kill-them"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8965-monster-hunter-world-iceborne-rare-endemic-life-capture-where-to-find-rare-endemic-life-for-trophies-and-achievements"}
+      ]
+    }
+  ]
+}
