@@ -220,7 +220,7 @@ fn checked_secs(secs: u64, measured: u64) -> Result<u64, String> {
     }
 }
 
-pub fn edit(sessions: &mut Vec<PastSession>, game_id: &str, start: u64, secs: Option<u64>) -> Result<PastSession, String> {
+pub fn edit(sessions: &mut Vec<PastSession>, game_id: &str, start: u64, secs: Option<u64>, now: u64) -> Result<PastSession, String> {
     let at = sessions
         .iter()
         .position(|s| s.game_id == game_id && s.start == start)
@@ -228,7 +228,11 @@ pub fn edit(sessions: &mut Vec<PastSession>, game_id: &str, start: u64, secs: Op
     match secs {
         Some(secs) => {
             let before = sessions[at].clone();
-            sessions[at].secs = checked_secs(secs, before.secs)?;
+            let secs = checked_secs(secs, before.secs)?;
+            if secs > before.secs && start.saturating_add(secs) > now {
+                return Err(tr!("Durée refusée : la session finirait dans le futur.", "Duration refused: the session would end in the future."));
+            }
+            sessions[at].secs = secs;
             Ok(before)
         }
         None => Ok(sessions.remove(at)),
@@ -311,6 +315,8 @@ pub fn habits(sessions: &[PastSession], now: u64) -> HashMap<String, Habit> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    const NOW: u64 = 1_800_000_000;
 
     fn past(id: &str, start: u64, secs: u64) -> PastSession {
         PastSession { game_id: id.into(), start, secs, launcher: false, merged: false }
@@ -431,12 +437,12 @@ mod tests {
     #[test]
     fn a_session_is_corrected_or_removed_alone() {
         let mut all = vec![past("epic:Sugar", 1000, 40_000), past("epic:Sugar", 90_000, 600), past("riot:val", 1000, 700)];
-        assert_eq!(edit(&mut all, "epic:Sugar", 1000, Some(3600)).unwrap().secs, 40_000);
+        assert_eq!(edit(&mut all, "epic:Sugar", 1000, Some(3600), NOW).unwrap().secs, 40_000);
         assert_eq!(all[0].secs, 3600);
-        assert_eq!(edit(&mut all, "epic:Sugar", 90_000, None).unwrap(), past("epic:Sugar", 90_000, 600));
+        assert_eq!(edit(&mut all, "epic:Sugar", 90_000, None, NOW).unwrap(), past("epic:Sugar", 90_000, 600));
         assert_eq!(all, vec![past("epic:Sugar", 1000, 3600), past("riot:val", 1000, 700)]);
-        assert!(edit(&mut all, "epic:Sugar", 90_000, None).is_err());
-        assert!(edit(&mut all, "steam:730", 1000, Some(600)).is_err());
+        assert!(edit(&mut all, "epic:Sugar", 90_000, None, NOW).is_err());
+        assert!(edit(&mut all, "steam:730", 1000, Some(600), NOW).is_err());
         assert_eq!(all.len(), 2);
     }
 
@@ -444,10 +450,19 @@ mod tests {
     fn impossible_lengths_are_refused() {
         let mut all = vec![past("epic:Sugar", 1000, 600), PastSession { merged: true, ..past("epic:Sugar", 90_000, 2 * DAY) }];
         for secs in [0, 59, DAY + 1, u64::MAX] {
-            assert!(edit(&mut all, "epic:Sugar", 1000, Some(secs)).is_err());
+            assert!(edit(&mut all, "epic:Sugar", 1000, Some(secs), NOW).is_err());
         }
         assert_eq!(all[0].secs, 600);
-        assert!(edit(&mut all, "epic:Sugar", 90_000, Some(2 * DAY)).is_ok());
+        assert!(edit(&mut all, "epic:Sugar", 90_000, Some(2 * DAY), NOW).is_ok());
+    }
+
+    #[test]
+    fn a_correction_never_ends_in_the_future() {
+        let mut all = vec![past("epic:Sugar", NOW - 600, 300), past("epic:Sugar", NOW + DAY, 7200)];
+        assert!(edit(&mut all, "epic:Sugar", NOW - 600, Some(DAY), NOW).is_err());
+        assert_eq!(all[0].secs, 300);
+        assert!(edit(&mut all, "epic:Sugar", NOW - 600, Some(600), NOW).is_ok());
+        assert!(edit(&mut all, "epic:Sugar", NOW + DAY, Some(3600), NOW).is_ok());
     }
 
     #[test]
