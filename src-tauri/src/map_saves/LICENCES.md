@@ -14,11 +14,13 @@ Les noms d'objets, de salles et de lieux appartiennent aux éditeurs des jeux. L
 | `1284190.json` et `planet_crafter.rs` | [fingerskier/PlanetCrafterMap](https://github.com/fingerskier/PlanetCrafterMap) | Apache-2.0, texte dans `../game_maps/LICENCE-APACHE-2.0.txt` |
 | `371660.json` et `far_cry_primal.rs` | [programgames/far-cry-primal-map](https://github.com/programgames/far-cry-primal-map) | MIT |
 | `1245620.json` et `elden_ring.rs` | [agnostos-mods/er-tracker](https://github.com/agnostos-mods/er-tracker), format et places recoupés avec [Corgan/ER-SaveParser](https://github.com/Corgan/ER-SaveParser), numéros de drapeaux de [oayd/err-ar-calculator-map](https://github.com/oayd/err-ar-calculator-map) | GPL-3.0, GPL-3.0, MIT |
+| `312520.json` et `rain_world.rs` | [antonenkoo/rain-world-map](https://github.com/antonenkoo/rain-world-map), format recoupé avec [Vultumast/RainWorldSaveEditor](https://github.com/Vultumast/RainWorldSaveEditor) et [NovemTrine/RwSaveTool](https://github.com/NovemTrine/RwSaveTool) | domaine public (CC0-1.0), MIT, MIT |
 | `504230.json` et `celeste.rs` | [chadbert/CelesteArchipelago](https://github.com/chadbert/CelesteArchipelago), ordre des fraises de [seto10987/Celeste-AP-Tracker](https://github.com/seto10987/Celeste-AP-Tracker), corrigé d'après de vraies parties | MIT |
+| `1057090.json` et `ori.rs` | [ori-community/wotw-seedgen](https://github.com/ori-community/wotw-seedgen) pour les numéros d'états ; format observé sur de vraies parties publiques | MIT (déclarée dans son `Cargo.toml`), Sirius Ashling et Rikhardur Bjarni Einarsson |
 | `1546970.json` | [jeanropke/GTA3Map](https://github.com/jeanropke/GTA3Map) | domaine public (Unlicense) |
 | `1546990.json` | [Kryen112/GTAVC_AP_Poptracker](https://github.com/Kryen112/GTAVC_AP_Poptracker), [Kryen112/GTA-Vice-City-AP](https://github.com/Kryen112/GTA-Vice-City-AP) | MIT |
 | `1547000.json` | [Flentric/SA.MapCollectibles](https://github.com/Flentric/SA.MapCollectibles) | MIT |
-| `gta.rs` | écrit pour Ludex, format observé sur de vraies parties publiques | |
+| `gta.rs` | écrit pour Ludex ; format observé sur de vraies parties publiques et recoupé avec les éditeurs de Haddy18 | sans licence : lus seulement, rien de repris |
 | `kraken.rs` | réécrit depuis [oozextract](https://github.com/lvlvllvlvllvlvl/oozextract) et sa version JavaScript de hogwarts-legacy-save-map | MIT |
 
 Le décodeur d'oozextract est un portage de [ooz](https://github.com/powzix/ooz). Texte de la licence MIT, pour les projets ci-dessus :
@@ -37,6 +39,8 @@ Copyright (c) 2022 Chad Hansen
 Copyright (c) 2023 seto10987
 Copyright (c) 2026 Kryen (Kryen112)
 Copyright (c) 2026 Flentric
+Copyright (c) 2024 Marioalexsan/Vultumast
+Copyright (c) 2026 RwSaveTool contributors
 Copyright (c) oozextract contributors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
