@@ -2,6 +2,7 @@ export const WORDS = {
   fr: {
     shortcut: "Alt+Espace",
     collections: ["Soirée canapé", "À finir cet hiver"],
+    mapped: "Jeux avec une carte",
     bios: ["Un dernier essai et je dors", "Je gère mes usines la nuit", "Surtout des jeux avec des chats"],
     disk: "Jeux",
     saves: "D:\\Ludex\\Sauvegardes",
@@ -12,6 +13,7 @@ export const WORDS = {
   en: {
     shortcut: "Alt+Space",
     collections: ["Couch night", "Finish this winter"],
+    mapped: "Games with a map",
     bios: ["One more try, then bed", "I run my factories at night", "Mostly games with cats"],
     disk: "Games",
     saves: "D:\\Ludex\\Saves",

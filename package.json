@@ -9,6 +9,7 @@
     "build": "tsc && vite build",
     "preview": "vite preview",
     "site": "vite build --config vite.site.config.ts && vite build --config vite.essai.config.ts",
+    "essai": "vite --config vite.essai.config.ts --mode travail",
     "site:preview": "vite preview --config vite.site.config.ts --port 4180",
     "tauri": "tauri",
     "test": "vitest run",
