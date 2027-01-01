@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { nextRange, plan, revealScroll, rowAt, rowEnd, rowsBetween, rowTop, totalHeight, type Rows, type Segment } from "./virtual";
+import { covers, listKey, nextRange, onScreen, plan, revealScroll, rowAt, rowEnd, rowsBetween, rowTop, totalHeight, type Rows, type Segment } from "./virtual";
 
 // Grille : rangées de 250 px séparées de 24 px (pas de 274 px).
 const grille: Rows = { count: 100, size: 250, gap: 24 };
@@ -188,5 +188,34 @@ describe("nextRange", () => {
 
   it("rend moins de rangées quand trop sont affichées", () => {
     expect(nextRange(grille, [0, 99], 0, vue)).toEqual(rowsBetween(grille, -vue, 2 * vue));
+  });
+});
+
+describe("onScreen et covers", () => {
+  const grille: Rows = { count: 100, size: 200, gap: 20 };
+  it("ne garde que les rangées à l'écran", () => {
+    expect(onScreen(grille, 0, 800)).toEqual([0, 3]);
+    expect(onScreen(grille, 2200, 800)).toEqual([10, 13]);
+  });
+  it("part de la première rangée quand la grille commence plus bas que l'écran", () => {
+    expect(onScreen(grille, -300, 800)).toEqual([0, 2]);
+    expect(onScreen(grille, -900, 800)).toEqual([0, 0]);
+  });
+  it("dit si des rangées rendues couvrent celles à l'écran", () => {
+    expect(covers([8, 15], [10, 13])).toBe(true);
+    expect(covers([11, 15], [10, 13])).toBe(false);
+    expect(covers([0, -1], [0, 3])).toBe(false);
+  });
+});
+
+describe("listKey", () => {
+  it("change avec le nombre de jeux, leur ordre ou leurs extrémités", () => {
+    const depart = listKey(["a", "b", "c", "d"]);
+    expect(listKey(["a", "b", "c", "d"])).toBe(depart);
+    expect(listKey(["a", "b", "c"])).not.toBe(depart);
+    expect(listKey(["d", "c", "b", "a"])).not.toBe(depart);
+  });
+  it("accepte une liste vide", () => {
+    expect(listKey([])).toBe(listKey([]));
   });
 });

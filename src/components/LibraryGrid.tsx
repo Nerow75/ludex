@@ -1,10 +1,10 @@
-import { useLayoutEffect, useRef, useState, type MouseEvent, type ReactNode } from "react";
+import { useLayoutEffect, useMemo, useRef, useState, type MouseEvent, type ReactNode } from "react";
 import { cardKey } from "../lib/versions";
 import type { Game } from "../lib/api";
 import { virtualDisabled } from "../lib/fake";
 import type { CoverSize } from "../lib/library";
 import { isPicked, type Picks } from "../lib/picks";
-import { VIRTUAL_MIN } from "../lib/virtual";
+import { listKey, VIRTUAL_MIN } from "../lib/virtual";
 import { GameCard } from "./GameCard";
 import { useVirtualRows } from "./useVirtualRows";
 
@@ -13,16 +13,22 @@ const GAP_X = 16;
 /** Hauteur du titre et de la ligne sous la jaquette (estimation avant la première mesure). */
 const TEXT_H = 46;
 
+let lastWidth = 0;
+
 /** Nombre de colonnes réel de la grille : même calcul que `repeat(auto-fill, minmax(<taille>, 1fr))`. */
 export function useColumns<E extends HTMLElement = HTMLDivElement>(cardMin: number) {
   const ref = useRef<E>(null);
-  const [width, setWidth] = useState(0);
+  const [width, setWidth] = useState(lastWidth);
   useLayoutEffect(() => {
     const el = ref.current;
     if (!el) return;
+    const keep = (width: number) => {
+      lastWidth = width || lastWidth;
+      setWidth(width);
+    };
     // Largeur lue tout de suite : le premier affichage a déjà ses vraies colonnes.
-    setWidth(el.getBoundingClientRect().width);
-    const ro = new ResizeObserver(([entry]) => setWidth(entry.contentRect.width));
+    keep(el.getBoundingClientRect().width);
+    const ro = new ResizeObserver(([entry]) => keep(entry.contentRect.width));
     ro.observe(el);
     return () => ro.disconnect();
   }, []);
@@ -57,12 +63,14 @@ export function LibraryGrid({ games, size, selectedId, picks, ambient, meta, pla
   const selRow = index < 0 ? -1 : Math.floor(index / cols);
   const cardWidth = (width - (cols - 1) * GAP_X) / cols;
 
+  const ids = useMemo(() => games.map((g) => g.id), [games]);
   const segments = useVirtualRows(ref, {
     enabled: games.length >= VIRTUAL_MIN && !virtualDisabled(),
     count: Math.ceil(games.length / cols),
     keep: selRow,
     estimate: Math.max(200, cardWidth * 1.5 + TEXT_H),
     item: ":scope > .card",
+    list: listKey(ids),
   });
 
   const card = (g: Game) => (

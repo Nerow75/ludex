@@ -1,10 +1,10 @@
-import { useImperativeHandle, useState, type ReactNode, type Ref } from "react";
+import { useImperativeHandle, useMemo, useState, type ReactNode, type Ref } from "react";
 import { flushSync } from "react-dom";
 import type { GogProgress } from "../lib/api";
 import { gogPercent, gogShortText, jobActive } from "../lib/gog";
 import { t } from "../lib/i18n";
 import { installLabel, storeName, type OwnedGame, type StoreFilter } from "../lib/notInstalled";
-import { VIRTUAL_MIN } from "../lib/virtual";
+import { listKey, VIRTUAL_MIN } from "../lib/virtual";
 import { DownloadIcon } from "./Icons";
 import { LauncherIcon } from "./LauncherIcon";
 import { useColumns } from "./LibraryGrid";
@@ -39,12 +39,14 @@ export function OwnedGrid({ games, filter, job, label, onInstall, handle }: Prop
   const [current, setCurrent] = useState<string | null>(null);
   const index = games.findIndex((g) => g.key === current);
   const tileWidth = (width - (cols - 1) * GAP_X) / cols;
+  const ids = useMemo(() => games.map((g) => g.key), [games]);
   const segments = useVirtualRows(ref, {
     enabled: games.length >= VIRTUAL_MIN,
     count: Math.ceil(games.length / cols),
     keep: index < 0 ? -1 : Math.floor(index / cols),
     estimate: Math.max(120, (tileWidth * 215) / 460 + TEXT_H),
     item: ":scope > .owned",
+    list: listKey(ids),
   });
 
   useImperativeHandle(handle, () => ({

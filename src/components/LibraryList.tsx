@@ -1,4 +1,4 @@
-import { memo, useRef, type MouseEvent } from "react";
+import { memo, useMemo, useRef, type MouseEvent } from "react";
 import { cardKey, platformsLabel, platformsOf } from "../lib/versions";
 import { PLATFORM_LABEL, type Game } from "../lib/api";
 import { formatAchievements, formatDate, formatPlaytime, formatSize, genreLabel, installBadge, relativeTime, releaseYear } from "../lib/format";
@@ -7,7 +7,7 @@ import { virtualDisabled } from "../lib/fake";
 import { achievementPercent, isAscending, SORT_LABEL, sortWay, storyMinutes, type Sort } from "../lib/library";
 import { isPicked, type Picks } from "../lib/picks";
 import { formatScore, scoreOf } from "../lib/review";
-import { VIRTUAL_MIN } from "../lib/virtual";
+import { listKey, VIRTUAL_MIN } from "../lib/virtual";
 import { ambientStyle } from "../lib/color";
 import { rowLabel } from "../lib/a11y";
 import { Cover } from "./Cover";
@@ -62,12 +62,14 @@ const ROW_H = 50;
 export function LibraryList({ games, selectedId, picks, ambient, sort, reversed, playing, onSort, onSelect, onPlay, onMenu }: Props) {
   const ref = useRef<HTMLDivElement>(null);
   const index = games.findIndex((g) => g.id === selectedId);
+  const ids = useMemo(() => games.map((g) => g.id), [games]);
   const segments = useVirtualRows(ref, {
     enabled: games.length >= VIRTUAL_MIN && !virtualDisabled(),
     count: games.length,
     keep: index,
     estimate: ROW_H,
     item: ":scope > .lrow",
+    list: listKey(ids),
   });
   const row = (g: Game) => (
     <ListRow key={cardKey(g)} game={g} selected={g.id === selectedId} picked={picks && isPicked(picks, g)} ambient={g.id === selectedId ? ambient : null} playing={playing.has(g.id)} onSelect={onSelect} onPlay={onPlay} onMenu={onMenu} />

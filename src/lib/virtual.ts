@@ -43,13 +43,20 @@ export function rowsBetween(rows: Rows, top: number, bottom: number): [number, n
   return [first, Math.max(first, rowAt(rows, bottom))];
 }
 
+export function onScreen(rows: Rows, top: number, view: number): [number, number] {
+  return rowsBetween(rows, Math.max(0, top), Math.max(0, top + view));
+}
+
+export const covers = (range: [number, number], [first, last]: [number, number]): boolean => range[0] <= first && range[1] >= last;
+
 export function nextRange(rows: Rows, current: [number, number], top: number, view: number): [number, number] {
   const wanted = rowsBetween(rows, top - view, top + 2 * view);
   const needed = rowsBetween(rows, top - view / 2, top + 1.5 * view);
-  const covers = current[0] <= needed[0] && current[1] >= needed[1];
   const spare = wanted[1] - wanted[0] - (needed[1] - needed[0]);
-  return covers && current[0] >= wanted[0] - spare && current[1] <= wanted[1] + spare ? current : wanted;
+  return covers(current, needed) && current[0] >= wanted[0] - spare && current[1] <= wanted[1] + spare ? current : wanted;
 }
+
+export const listKey = (ids: readonly string[]): string => [ids.length, ids[0], ids[ids.length >> 1], ids[ids.length - 1]].join(" ");
 
 /** Morceau à rendre : des rangées (bornes comprises) ou une cale de cette hauteur. */
 export type Segment = { kind: "rows"; first: number; last: number } | { kind: "space"; size: number };
