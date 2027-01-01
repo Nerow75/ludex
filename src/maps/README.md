@@ -86,6 +86,7 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `1522870.webp` | Supraland Six Inches Under | © Supra Games | [joric/supraland](https://github.com/joric/supraland), image réduite |
 | `1869290.webp` | Supraworld | © Supra Games | [joric/supraworld](https://github.com/joric/supraworld), image réduite |
 | `2230650/` | TEVI | © CreSpirit, GemaYue, ein Lee, PQube | [Swaga1icous/Tevi_Poptracker](https://github.com/Swaga1icous/Tevi_Poptracker), image réduite |
+| `489830.webp` | The Elder Scrolls V: Skyrim | © Bethesda Softworks | [SunflashRune/Skyrim-Special-Edition-Manual-AP-PopTracker-Pack](https://github.com/SunflashRune/Skyrim-Special-Edition-Manual-AP-PopTracker-Pack), image réduite |
 | `305620/` | The Long Dark | © Hinterland Studio Inc. | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps), image réduite |
 | `1284190.webp` | The Planet Crafter | © Miju Games | [akarnokd/ThePlanetCrafterMods](https://github.com/akarnokd/ThePlanetCrafterMods), image réduite |
 | `1307580/` | TOEM | © Something We Made, popagenda | [culk/toem-poptracker-pack](https://github.com/culk/toem-poptracker-pack), image réduite |

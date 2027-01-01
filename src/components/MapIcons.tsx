@@ -417,6 +417,15 @@ const SAME: Record<string, string> = {
   grace: "flame",
   memorystone: "tablet",
   sacredtear: "fruit",
+  daedric: "spirit",
+  dragon: "beast",
+  dwarven: "gear",
+  giant: "boss",
+  mine: "craftmetal",
+  mound: "grave",
+  ruin: "vault",
+  skillbook: "book",
+  stone: "obelisk",
   ...Object.fromEntries(["lifmunk", "lamball", "pengullet", "munchill", "rooby", "herbil", "tanzee", "depresso", "cattiva", "lunaris", "relaxaurus", "yakumo"].map((k) => [k, "effigy"])),
 };
 

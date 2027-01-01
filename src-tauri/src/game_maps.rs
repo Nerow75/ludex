@@ -38,6 +38,7 @@ const FILES: &[(u32, &str)] = &[
     (405_830, include_str!("game_maps/405830.json")),
     (446_840, include_str!("game_maps/446840.json")),
     (458_580, include_str!("game_maps/458580.json")),
+    (489_830, include_str!("game_maps/489830.json")),
     (499_170, include_str!("game_maps/499170.json")),
     (500_810, include_str!("game_maps/500810.json")),
     (504_230, include_str!("game_maps/504230.json")),
@@ -110,6 +111,8 @@ const SAME: &[(u32, u32)] = &[
     (2_300, 2_280),
     (312_060, 39_210),
     (2_390, 3_286_930),
+    (72_850, 489_830),
+    (611_670, 489_830),
 ];
 
 pub const MAX_FOUND: usize = 5000;
