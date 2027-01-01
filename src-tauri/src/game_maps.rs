@@ -62,6 +62,7 @@ const FILES: &[(u32, &str)] = &[
     (1_174_180, include_str!("game_maps/1174180.json")),
     (1_203_620, include_str!("game_maps/1203620.json")),
     (1_231_880, include_str!("game_maps/1231880.json")),
+    (1_245_620, include_str!("game_maps/1245620.json")),
     (1_284_190, include_str!("game_maps/1284190.json")),
     (1_284_210, include_str!("game_maps/1284210.json")),
     (1_307_580, include_str!("game_maps/1307580.json")),
@@ -136,12 +137,15 @@ struct Category {
 }
 
 /// Autre succès lié à une sorte d'objets, en plus de celui écrit dans `Category`. `zone` absente : partout.
+/// `point` : l'id du seul objet demandé, comme un boss.
 #[derive(Deserialize)]
 struct Link {
     achievement: String,
     category: String,
     #[serde(default)]
     zone: Option<String>,
+    #[serde(default)]
+    point: Option<String>,
 }
 
 /// Une image de carte : un jeu en a une seule, ou une par niveau.
@@ -194,12 +198,13 @@ pub struct CategoryView {
     name: String,
 }
 
-/// `zone` absente : le succès demande tous les objets de la sorte.
+/// `zone` et `point` absents : le succès demande tous les objets de la sorte.
 #[derive(Debug, PartialEq, Serialize)]
 pub struct LinkView {
     achievement: String,
     category: String,
     zone: Option<String>,
+    point: Option<String>,
 }
 
 #[derive(Debug, PartialEq, Serialize)]
@@ -269,8 +274,8 @@ fn view(appid: u32, file: File, found: &Found) -> MapView {
     let links = file
         .categories
         .iter()
-        .filter_map(|c| Some(LinkView { achievement: c.achievement.clone()?, category: c.key.clone(), zone: None }))
-        .chain(file.links.into_iter().map(|l| LinkView { achievement: l.achievement, category: l.category, zone: l.zone }))
+        .filter_map(|c| Some(LinkView { achievement: c.achievement.clone()?, category: c.key.clone(), zone: None, point: None }))
+        .chain(file.links.into_iter().map(|l| LinkView { achievement: l.achievement, category: l.category, zone: l.zone, point: l.point }))
         .collect();
     let map = map_of(appid);
     MapView {
@@ -433,9 +438,9 @@ mod tests {
             }
             let mut links = HashSet::new();
             for l in &file.links {
-                assert!(links.insert((&l.achievement, &l.category, &l.zone)), "{appid} {} : lié deux fois", l.achievement);
+                assert!(links.insert((&l.achievement, &l.category, &l.zone, &l.point)), "{appid} {} : lié deux fois", l.achievement);
                 assert!(crate::achievement_guides::api_name_ok(&l.achievement), "{appid} {}", l.achievement);
-                assert!(file.points.iter().any(|p| p.category == l.category && l.zone.as_ref().is_none_or(|z| p.zone == *z)), "{appid} {} : aucun point", l.achievement);
+                assert!(file.points.iter().any(|p| p.category == l.category && l.zone.as_ref().is_none_or(|z| p.zone == *z) && l.point.as_ref().is_none_or(|id| p.id == *id)), "{appid} {} : aucun point", l.achievement);
             }
             let plans: HashSet<&str> = file.plans.iter().map(|p| p.key.as_str()).collect();
             assert_eq!(plans.len(), file.plans.len(), "{appid} : carte en double");
