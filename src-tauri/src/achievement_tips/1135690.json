@@ -1,0 +1,160 @@
+{
+  "appid": 1135690,
+  "game": "Unpacking",
+  "checked": "2027-01-01",
+  "hidden": {
+    "initial": {"fr": "Créez des souvenirs", "en": "Make some memories"},
+    "sticker_brain": {"fr": "Résoudre une énigme", "en": "Solve a puzzle"},
+    "sticker_music": {"fr": "Le son à fond", "en": "Blast some tunes"},
+    "sticker_star": {"fr": "Débuts", "en": "Beginning"},
+    "sticker_dab": {"fr": "Prendre la pose", "en": "Strike a pose"},
+    "sticker_cookie": {"fr": "Un en-cas occasionnel", "en": "A sometimes food"},
+    "sticker_skeleton": {"fr": "Danger électrique", "en": "Electrical hazard"},
+    "sticker_graduation": {"fr": "Faire son éducation", "en": "Get smart"},
+    "sticker_gaming": {"fr": "Et que ça joue", "en": "Game on"},
+    "sticker_fashion": {"fr": "Casquette sur la tête", "en": "Hat on head"},
+    "sticker_roleplaying": {"fr": "Communauté", "en": "Fellowship"},
+    "sticker_undies": {"fr": "La vraie blancheur", "en": "Tidy whities"},
+    "sticker_coffee": {"fr": "Servir un café", "en": "Brew some coffee"},
+    "sticker_guitar": {"fr": "Trop cool", "en": "Too cool"},
+    "sticker_dog": {"fr": "Redécouvrir son enfance", "en": "Rediscover childhood"},
+    "sticker_returningHome": {"fr": "Cuisine familière", "en": "Home cooking"},
+    "sticker_microwave": {"fr": "12:00", "en": "12:00"},
+    "sticker_lightbulb": {"fr": "Brillamment résolu", "en": "Brilliantly solved"},
+    "sticker_independence": {"fr": "Indépendance", "en": "Independence"},
+    "sticker_plant": {"fr": "Main verte", "en": "Green thumb"},
+    "sticker_love": {"fr": "Amour", "en": "Love"},
+    "sticker_blocks": {"fr": "Blocs pour bébé", "en": "Baby builder"},
+    "sticker_plushToys": {"fr": "Amis en fourrure", "en": "Fuzzy friends"},
+    "sticker_toilet": {"fr": "Il faut tous les faire sortir", "en": "Gotta flush 'em all"},
+    "sticker_house": {"fr": "Qu'on est bien chez soi", "en": "No place like home"}
+  },
+  "tips": [
+    {
+      "achievement": "sticker_brain",
+      "tip": {"fr": "Commence par la toute première chambre, en 1997. L'objet se manipule, comme beaucoup d'autres dans le jeu.", "en": "Start with the very first bedroom, in 1997. The object can be handled, like many others in the game."},
+      "spoiler": {"fr": "Prends le cube de couleurs et appuie plusieurs fois sur le bouton d'interaction.", "en": "Pick up the coloured cube and press the interact button several times."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/unpacking-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/unpacking-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "sticker_music",
+      "tip": {"fr": "Possible dès 1997 : certains appareils s'allument une fois posés.", "en": "Possible as early as 1997: some devices switch on once placed."},
+      "spoiler": {"fr": "Utilise la chaîne stéréo de la chambre.", "en": "Use the stereo in the bedroom."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/unpacking-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/unpacking-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "sticker_dab",
+      "tip": {"fr": "En 2004. La pose change à chaque interaction : continue jusqu'à la bonne.", "en": "In 2004. The pose changes with each interaction: keep going until you get the right one."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/unpacking-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/unpacking-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "sticker_cookie",
+      "tip": {"fr": "En 2004, dans la cuisine. Pense à un enfant qui tendrait le bras.", "en": "In 2004, in the kitchen. Think of a child reaching up."},
+      "spoiler": {"fr": "Pose la boîte tout en haut des placards de la cuisine.", "en": "Put the jar at the very top of the kitchen cupboards."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/unpacking-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/unpacking-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "sticker_skeleton",
+      "tip": {"fr": "Possible à partir de 2004, et rattrapable dans les niveaux suivants. Il faut une salle de bains.", "en": "Possible from 2004 on, and can be made up for in later levels. You need a bathroom."},
+      "spoiler": {"fr": "Pose un appareil électrique, un ordinateur portable par exemple, dans la baignoire ou la douche.", "en": "Put an electrical item, a laptop for example, in the bath or the shower."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/unpacking-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/unpacking-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "sticker_gaming",
+      "tip": {"fr": "À partir de 2007. Une console portable ne compte pas : il faut celle du salon.", "en": "From 2007 on. A handheld does not count: it has to be the one in the living room."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/unpacking-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/unpacking-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "sticker_fashion",
+      "tip": {"fr": "En 2007. La casquette est dans la chambre, la tête est dans une autre pièce.", "en": "In 2007. The cap is in the bedroom, the head is in another room."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/unpacking-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/unpacking-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "sticker_undies",
+      "tip": {"fr": "En 2010, dans la chambre. Ouvre tous les tiroirs avant de ranger les tiens.", "en": "In 2010, in the bedroom. Open every drawer before you put your own things away."},
+      "spoiler": {"fr": "Ses caleçons sont répartis dans plusieurs tiroirs : mets-les tous dans le même.", "en": "His underwear is spread over several drawers: put it all in the same one."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/unpacking-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/unpacking-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "sticker_coffee",
+      "tip": {"fr": "En 2010. Tout ce qui touche au café compte, les tasses à expresso et le paquet aussi.", "en": "In 2010. Everything to do with coffee counts, the espresso cups and the bag too."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/unpacking-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/unpacking-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "sticker_microwave",
+      "tip": {"fr": "En 2013. L'appareil se règle comme un vrai : interagis avec lui.", "en": "In 2013. The appliance can be set like a real one: interact with it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/unpacking-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/unpacking-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "sticker_lightbulb",
+      "tip": {"fr": "En 2013, dans la cuisine. Aligne les aimants sur la même ligne, collés les uns aux autres.", "en": "In 2013, in the kitchen. Line the magnets up in a single row, one next to the other."},
+      "spoiler": {"fr": "Écris 1+2=3 sur le frigo.", "en": "Write 1+2=3 on the fridge."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/unpacking-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/unpacking-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "sticker_plant",
+      "tip": {"fr": "En 2015. Il vient avec l'histoire : place toutes les plantes de ce niveau.", "en": "In 2015. It comes with the story: place every plant of this level."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/unpacking-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/unpacking-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "sticker_blocks",
+      "tip": {"fr": "En 2018, dans la chambre du bébé. Empile les cubes un par un jusqu'au déblocage.", "en": "In 2018, in the baby's room. Stack the blocks one by one until it unlocks."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/unpacking-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/unpacking-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "sticker_plushToys",
+      "tip": {"fr": "En 2015. Les deux peluches doivent se toucher, peu importe le meuble.", "en": "In 2015. The two plush toys must be next to each other, whatever the piece of furniture."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/unpacking-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/unpacking-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "sticker_toilet",
+      "tip": {"fr": "Une interaction par toilettes, à chaque niveau qui en a. Les dernières sont en 2018 : il y en a deux.", "en": "One interaction per toilet, in each level that has one. The last ones are in 2018: there are two."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/unpacking-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/unpacking-100-full-achievement-guide.html"}
+      ]
+    }
+  ]
+}

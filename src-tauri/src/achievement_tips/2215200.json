@@ -1,0 +1,41 @@
+{
+  "appid": 2215200,
+  "game": "LEGO Batman: Legacy of the Dark Knight",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "Achievement_7_Id",
+      "tip": {"fr": "Toutes ne se trouvent pas en mission : une partie s'achète à la boutique de la Batcave. Garde des pièces pour elles. Les missions se rejouent.", "en": "Not all of them are found in missions: some are bought at the Batcave shop. Save studs for them. Missions can be replayed."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/lego-batman-legacy-of-the-dark-knight-achievement-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/lego-batman-legacy-of-the-dark-knight-all-red-bricks-locations"},
+        {"name": "AllThings.How", "url": "https://allthings.how/lego-batman-legacy-of-the-dark-knight-red-bricks-locations/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_40_Id",
+      "tip": {"fr": "Achète d'abord les améliorations du multiplicateur de pièces : sa valeur, sa vitesse et sa durée.", "en": "Buy the stud multiplier upgrades first: its value, its speed and its duration."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/lego-batman-legacy-of-the-dark-knight-achievement-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/lego-batman-4-legacy-of-the-dark-knight-guide-how-to-farm-studs"}
+      ]
+    },
+    {
+      "achievement": "Achievement_42_Id",
+      "tip": {"fr": "Achète d'abord les améliorations du multiplicateur de pièces : sa valeur, sa vitesse et sa durée.", "en": "Buy the stud multiplier upgrades first: its value, its speed and its duration."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/lego-batman-legacy-of-the-dark-knight-achievement-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/lego-batman-4-legacy-of-the-dark-knight-guide-how-to-farm-studs"}
+      ]
+    },
+    {
+      "achievement": "Achievement_43_Id",
+      "tip": {"fr": "Achète d'abord les améliorations du multiplicateur de pièces : sa valeur, sa vitesse et sa durée.", "en": "Buy the stud multiplier upgrades first: its value, its speed and its duration."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/lego-batman-legacy-of-the-dark-knight-achievement-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/lego-batman-4-legacy-of-the-dark-knight-guide-how-to-farm-studs"}
+      ]
+    }
+  ]
+}

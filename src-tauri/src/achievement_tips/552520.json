@@ -1,0 +1,48 @@
+{
+  "appid": 552520,
+  "game": "Far Cry 5",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "FC5_Ach_15",
+      "tip": {"fr": "Ces chasses au trésor sont les cachettes des survivalistes. Parle aux habitants et fouille les maisons au bord des routes, puis va jusqu'au butin : trouver l'entrée ne suffit pas.", "en": "These treasure hunts are the prepper stashes. Talk to the locals and search houses along the roads, then reach the loot: finding the entrance is not enough."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/144752/article/far-cry-5-how-to-unlock-every-achievement-trophy-100-completion-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/far-cry-5-complete-guide-cheats-perk-points-skill-guide-crafting-collectibles-and-more"}
+      ]
+    },
+    {
+      "achievement": "FC5_Ach_20",
+      "tip": {"fr": "Survole chaque région : les constructions rouge vif se voient de loin. Des explosifs ou un lance-roquettes les font tomber, et chaque destruction fait aussi avancer la Résistance.", "en": "Fly over each region: the bright red structures can be seen from far away. Explosives or a rocket launcher bring them down, and each one also raises the Resistance meter."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/144752/article/far-cry-5-how-to-unlock-every-achievement-trophy-100-completion-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/far-cry-5-complete-guide-cheats-perk-points-skill-guide-crafting-collectibles-and-more"}
+      ]
+    },
+    {
+      "achievement": "FC5_Ach_23",
+      "tip": {"fr": "Impossible à manquer : chaque mission, avant-poste ou construction détruite remplit la jauge de la région, et son chef finit par réagir.", "en": "You can't miss it: each mission, outpost or destroyed structure fills the region's meter, and its leader ends up reacting."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/144752/article/far-cry-5-how-to-unlock-every-achievement-trophy-100-completion-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/far-cry-5-complete-guide-cheats-perk-points-skill-guide-crafting-collectibles-and-more"}
+      ]
+    },
+    {
+      "achievement": "FC5_Ach_30",
+      "tip": {"fr": "L'atout Roi pêcheur aide beaucoup : il fatigue les poissons plus vite et donne de nouvelles mouches, utiles pour les grosses prises que demande la dernière canne.", "en": "The Fisher King perk helps a lot: it tires fish out faster and gives new flies, useful for the big catches the last rod asks for."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/144413/article/far-cry-5-how-to-unlock-every-fishing-rod-master-angler-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/far-cry-5-complete-guide-cheats-perk-points-skill-guide-crafting-collectibles-and-more"}
+      ]
+    },
+    {
+      "achievement": "FC5_Ach_50",
+      "tip": {"fr": "Les cachettes des survivalistes sont le plus rapide : chacune contient plusieurs magazines qui donnent des points de talent, et de l'argent. Ouvre-les dès que tu en vois une.", "en": "Prepper stashes are the fastest way: each one holds several magazines that give perk points, and cash. Open them as soon as you see one."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/144752/article/far-cry-5-how-to-unlock-every-achievement-trophy-100-completion-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/far-cry-5-complete-guide-cheats-perk-points-skill-guide-crafting-collectibles-and-more"}
+      ]
+    }
+  ]
+}

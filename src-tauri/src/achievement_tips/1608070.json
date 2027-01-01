@@ -1,0 +1,193 @@
+{
+  "appid": 1608070,
+  "game": "CRISIS CORE -FINAL FANTASY VII- REUNION",
+  "checked": "2027-01-01",
+  "hidden": {
+    "Trophy_Title_01": {"fr": "Tu dois vivre tes rêves", "en": "Embrace Your Dreams"},
+    "Trophy_Title_02": {"fr": "Il ne nous trahirait jamais", "en": "He Wouldn't Betray Us"},
+    "Trophy_Title_03": {"fr": "On n'est pas des monstres", "en": "We're Not Monsters"},
+    "Trophy_Title_04": {"fr": "Les anges ne rêvent que d'une chose", "en": "Angels Dream of One Thing"},
+    "Trophy_Title_05": {"fr": "Où est-ce qu'ils sont passés ?", "en": "Where Did Everyone Go?"},
+    "Trophy_Title_06": {"fr": "Protégez votre honneur en tant que SOLDAT", "en": "Protect Your SOLDIER Honor"},
+    "Trophy_Title_07": {"fr": "Est-il vraiment mort ?", "en": "Did Genesis Really Die?"},
+    "Trophy_Title_08": {"fr": "Il se peut que je quitte la Shinra", "en": "I May Abandon Shinra"},
+    "Trophy_Title_09": {"fr": "OK, alors je viendrai te voir", "en": "I'll Come Visit"},
+    "Trophy_Title_10": {"fr": "On sera tous des héros", "en": "We'll All Be Heroes"},
+    "Trophy_Title_11": {"fr": "C'est grâce à toi, Zack", "en": "Thanks to You, Zack"},
+    "Trophy_Title_25": {"fr": "Héros de la guerre du Wutai ?", "en": "Hero of the Wutai War?"},
+    "Trophy_Title_36": {"fr": "Remplissons Midgar de chariots !", "en": "Midgar Full of Flowers"},
+    "Trophy_Title_48": {"fr": "L'homme parfait pour Aerith", "en": "Good Match For Aerith"},
+    "Trophy_Title_49": {"fr": "Divinité régnante", "en": "Divine Rule Broken"}
+  },
+  "tips": [
+    {
+      "achievement": "Trophy_Title_25",
+      "missable": true,
+      "tip": {"fr": "Chapitre 1. Un compteur en haut à gauche montre tes combats dans le fort : il en faut 16 avant de partir.", "en": "Chapter 1. A counter in the top left shows your fights in the fort: you need 16 before you leave."},
+      "spoiler": {"fr": "Examine chaque mur pivotant et les deux tours : c'est là que se cachent les derniers.", "en": "Inspect every swinging wall and the two towers: that is where the last ones hide."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/417148/article/crisis-core-final-fantasy-vii-reunion-all-missables-from-chapters-1-and-2-trophy-achievement-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/crisis-core-final-fantasy-7-reunion-hero-of-the-wutai-war-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_27",
+      "tip": {"fr": "Parle au scientifique de la salle des matérias : il ouvre six missions. Termine-les, puis retourne le voir.", "en": "Talk to the scientist in the Materia Room: he opens six missions. Finish them, then go back to him."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/417738/article/crisis-core-final-fantasy-vii-reunion-all-missables-from-chapters-3-trophy-achievement-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/crisis-core-final-fantasy-7-reunion-master-mako-stone-miner-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_28",
+      "missable": true,
+      "tip": {"fr": "Chapitre 2. Repère les cinq objets brillants avant d'entrer dans l'usine : trois au village, deux sur la colline. Tu n'as que quelques secondes pour les ramasser en revenant.", "en": "Chapter 2. Spot the five shiny items before you enter the factory: three in the village, two on the hill. You only have seconds to grab them on the way back."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/417148/article/crisis-core-final-fantasy-vii-reunion-all-missables-from-chapters-1-and-2-trophy-achievement-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/crisis-core-final-fantasy-7-reunion-banora-treasures-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_29",
+      "missable": true,
+      "tip": {"fr": "Six personnes à sauver. Descends de l'ascenseur quand on te le propose, puis regarde bien à gauche et à droite une fois dehors.", "en": "Six people to save. Get off the elevator when you are offered to, then look left and right once you are outside."},
+      "spoiler": {"fr": "Quatre dans la tour, dont deux en salle d'entraînement, puis deux sur l'avenue Loveless, une de chaque côté.", "en": "Four in the tower, two of them in the Training Room, then two on Loveless Avenue, one on each side."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/417738/article/crisis-core-final-fantasy-vii-reunion-all-missables-from-chapters-3-trophy-achievement-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/crisis-core-final-fantasy-7-reunion-everyones-hero-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_31",
+      "missable": true,
+      "tip": {"fr": "Fin du chapitre 4, chez Hojo : le compte à rebours finit sans affichage, termine-le dans ta tête.", "en": "End of chapter 4, in Hojo's lab: the countdown goes blank, so finish it in your head."},
+      "spoiler": {"fr": "La console est à gauche de la salle.", "en": "The console is on the left side of the room."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/419338/article/crisis-core-final-fantasy-vii-reunion-all-missables-from-chapter-4-5-trophy-achievement-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/crisis-core-final-fantasy-7-reunion-perfect-restoration-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_32",
+      "missable": true,
+      "tip": {"fr": "Fin du chapitre 4 : entre dans la chambre au centre de la salle et réponds à trois questions.", "en": "End of chapter 4: enter the chamber in the middle of the room and answer three questions."},
+      "spoiler": {"fr": "Première réponse, puis deuxième, puis encore deuxième.", "en": "First answer, then the second, then the second again."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/419338/article/crisis-core-final-fantasy-vii-reunion-all-missables-from-chapter-4-5-trophy-achievement-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/crisis-core-final-fantasy-7-reunion-of-significant-worth-trophy"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_33",
+      "missable": true,
+      "tip": {"fr": "Fin du chapitre 4 : équipe la matéria de vol. Les six ennemis de l'étage ont chacun une clé à voler avant de les battre.", "en": "End of chapter 4: equip the Steal materia. The six enemies on the floor each have a key to steal before you beat them."},
+      "spoiler": {"fr": "Appuie sur la console de droite chez Hojo pour les libérer, puis ouvre les coffres des six cellules.", "en": "Press the console on the right in Hojo's lab to release them, then open the chests in the six cells."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/419338/article/crisis-core-final-fantasy-vii-reunion-all-missables-from-chapter-4-5-trophy-achievement-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/crisis-core-final-fantasy-7-reunion-cell-raider-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_34",
+      "missable": true,
+      "tip": {"fr": "Parle au soldat à l'entrée de l'avenue Loveless pour lancer la chasse. Il y a six espions, et chacun craque après plusieurs questions.", "en": "Talk to the soldier at the start of Loveless Avenue to begin the hunt. There are six spies, and each one cracks after several questions."},
+      "spoiler": {"fr": "Avenue Loveless, marché du secteur 5, entrée de la tour Shinra, fontaine du secteur 8, salle d'exposition, et un enfant au parc.", "en": "Loveless Avenue, Sector 5 market, Shinra Building entrance, Sector 8 fountain, Exhibit Room, and a child at the playground."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/422790/article/crisis-core-final-fantasy-vii-reunion-how-to-find-all-wutai-spies/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/crisis-core-final-fantasy-7-reunion-wutais-nemesis-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_35",
+      "missable": true,
+      "tip": {"fr": "Tout se fait avant la fin du chapitre 7 : ensuite, les clubs ne sont plus accessibles. Commence dès le début du chapitre, à la fontaine du secteur 8.", "en": "It must be done before the end of chapter 7: after that, the clubs are out of reach. Start early in the chapter, at the Sector 8 fountain."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/422778/article/crisis-core-final-fantasy-vii-reunion-all-missables-for-chapters-6-7-trophy-achievement-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/crisis-core-final-fantasy-7-reunion-fan-club-saviour-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_37",
+      "missable": true,
+      "tip": {"fr": "Chapitre 8 : parle au garçon du village dès ton arrivée, et retourne le voir après chaque mystère.", "en": "Chapter 8: talk to the boy in the village as soon as you arrive, and go back to him after each mystery."},
+      "spoiler": {"fr": "Le premier est au château d'eau, le deuxième dans la chambre à l'étage de l'auberge, le troisième sur un chemin du mont Nibel.", "en": "The first is at the water tower, the second in the upstairs room of the inn, the third on a path of Mt. Nibel."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/423344/article/crisis-core-final-fantasy-vii-reunion-how-to-find-the-7-wonders-of-nibelheim-in-chapter-8/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/crisis-core-final-fantasy-7-reunion-all-nibelheim-wonders"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_39",
+      "missable": true,
+      "tip": {"fr": "Chapitre 2. Appuie dès que le viseur bleu apparaît. Les obus sont dix : si tu en rates un, recharge et recommence.", "en": "Chapter 2. Press as soon as the blue reticle shows up. There are ten shells: if you miss one, reload and try again."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/417148/article/crisis-core-final-fantasy-vii-reunion-all-missables-from-chapters-1-and-2-trophy-achievement-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/crisis-core-final-fantasy-7-reunion-slicin-soldier-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_40",
+      "missable": true,
+      "tip": {"fr": "Chapitre 4, au marché. Compte les gouttes selon le bruit affiché : le petit vaut 1, le double 2, le gros 10. Valide pile au bon total.", "en": "Chapter 4, at the market. Count the drops from the sound on screen: Drip is 1, Dripdrip is 2, Splash is 10. Confirm right on the total."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/419260/article/crisis-core-final-fantasy-vii-reunion-chapter-4-how-to-beat-all-3-mini-games-market-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/crisis-core-final-fantasy-7-reunion-master-blender-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_41",
+      "missable": true,
+      "tip": {"fr": "Chapitre 4, au marché. Laisse Aerith donner ses idées, achète celles du garçon, et joue le nombre en commun.", "en": "Chapter 4, at the market. Let Aerith give her guesses, buy the boy's, and play the number they share."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/419260/article/crisis-core-final-fantasy-vii-reunion-chapter-4-how-to-beat-all-3-mini-games-market-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/crisis-core-final-fantasy-7-reunion-bingo-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_42",
+      "missable": true,
+      "tip": {"fr": "Chapitre 4, au marché : ramasse les 20 matérias en moins de 14 secondes. Tu peux réessayer autant que tu veux.", "en": "Chapter 4, at the market: pick up all 20 materia in under 14 seconds. You can retry as often as you like."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/419260/article/crisis-core-final-fantasy-vii-reunion-chapter-4-how-to-beat-all-3-mini-games-market-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/crisis-core-final-fantasy-7-reunion-godlike-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_43",
+      "missable": true,
+      "tip": {"fr": "Chapitre 5, en salle d'entraînement : quatre adversaires à la suite. Tout est dans le rythme des appuis, pas dans la vitesse.", "en": "Chapter 5, in the Training Room: four opponents in a row. It is all about the rhythm of your presses, not speed."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/422876/article/crisis-core-final-fantasy-vii-reunion-all-missables-for-chapter-5-trophy-achievement-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/crisis-core-final-fantasy-7-reunion-shinra-squats-champion-trophy"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_45",
+      "missable": true,
+      "tip": {"fr": "Chapitre 6. Aucun ennemi ne doit passer la porte : va à leur rencontre, avec une matéria de foudre bien montée.", "en": "Chapter 6. No enemy may get through the door: go and meet them, with a strong Thunder materia."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/422778/article/crisis-core-final-fantasy-vii-reunion-all-missables-for-chapters-6-7-trophy-achievement-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/crisis-core-final-fantasy-7-reunion-immovable-object-trophy"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_47",
+      "missable": true,
+      "tip": {"fr": "Chapitre 9. Gagne au moins sept combats dans les collines avant de partir : le jeu des coffres se lance quand tu quittes la zone. Raté ? Refais sept combats.", "en": "Chapter 9. Win at least seven fights in the hills before you leave: the chest game starts as you exit the area. Missed it? Win seven more."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/425126/article/crisis-core-final-fantasy-vii-reunion-how-to-make-treasure-appear-at-the-gongaga-falls/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/crisis-core-final-fantasy-7-reunion-waterfall-chaser-trophy"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_48",
+      "missable": true,
+      "tip": {"fr": "Chapitre 4, avant de quitter le marché : parle aux trois marchands, accepte toutes les petites demandes et réussis les jeux. Sauvegarde avant les parfums, une erreur fait perdre des points.", "en": "Chapter 4, before you leave the market: talk to the three shopkeepers, accept every small request and win the games. Save before the perfumes, a mistake costs points."},
+      "spoiler": {"fr": "Donne 5 potions au garçon, attends 10 fois avec la fille, puis réussis trois parfums de suite.", "en": "Give 5 potions to the boy, wait 10 times with the girl, then get three perfumes right in a row."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/422816/article/crisis-core-final-fantasy-vii-reunion-aeriths-affection-tips-good-match-for-her-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/crisis-core-final-fantasy-7-reunion-good-match-for-aerith-trophy"}
+      ]
+    }
+  ]
+}

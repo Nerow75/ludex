@@ -1,0 +1,91 @@
+{
+  "appid": 1313140,
+  "game": "Cult of the Lamb",
+  "checked": "2027-01-01",
+  "hidden": {
+    "KILL_BOSS_5": {"fr": "Ne pas faire le Mal", "en": "Do No Evil"},
+    "RETURN_BAAL_AYM": {"fr": "L'amour, le vrai", "en": "True Love Found"},
+    "ALL_LEADER_FOLLOWERS": {"fr": "Guide de tous les guides", "en": "Leader of Leaders"},
+    "SOZO_QUEST": {"fr": "Régénération", "en": "Regenerate"},
+    "INDOCTRINATE_MIDAS": {"fr": "Mangeons les riches", "en": "Eat the Rich"},
+    "BEAT_EXECUTIONER": {"fr": "Hachée menu", "en": "Swing of the Axe"},
+    "BEAT_YNGYA": {"fr": "L'existence précède la putrescence", "en": "Rot No More"},
+    "BEAT_YNGYA_NOATTACK": {"fr": "Respect de la matriarche", "en": "Respect Thy Mother"}
+  },
+  "tips": [
+    {
+      "achievement": "KILL_BOSS_1_NODAMAGE",
+      "tip": {"fr": "Pas besoin d'y arriver du premier coup : une fois battu, il se réaffronte autant que tu veux. Brise sa statue dans une salle de sa zone pour rouvrir le combat.", "en": "You don't need to do it the first time: once beaten, you can fight them again as often as you like. Smash their statue in a room of their area to reopen the fight."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/cult-of-the-lamb-100-full-achievement-guide.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/357960/article/cult-of-the-lamb-how-to-re-fight-the-main-bosses/"}
+      ]
+    },
+    {
+      "achievement": "KILL_BOSS_2_NODAMAGE",
+      "tip": {"fr": "Pas besoin d'y arriver du premier coup : une fois battu, il se réaffronte autant que tu veux. Brise sa statue dans une salle de sa zone pour rouvrir le combat.", "en": "You don't need to do it the first time: once beaten, you can fight them again as often as you like. Smash their statue in a room of their area to reopen the fight."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/cult-of-the-lamb-100-full-achievement-guide.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/357960/article/cult-of-the-lamb-how-to-re-fight-the-main-bosses/"}
+      ]
+    },
+    {
+      "achievement": "KILL_BOSS_3_NODAMAGE",
+      "tip": {"fr": "Pas besoin d'y arriver du premier coup : une fois battu, il se réaffronte autant que tu veux. Brise sa statue dans une salle de sa zone pour rouvrir le combat.", "en": "You don't need to do it the first time: once beaten, you can fight them again as often as you like. Smash their statue in a room of their area to reopen the fight."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/cult-of-the-lamb-100-full-achievement-guide.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/357960/article/cult-of-the-lamb-how-to-re-fight-the-main-bosses/"}
+      ]
+    },
+    {
+      "achievement": "KILL_BOSS_4_NODAMAGE",
+      "tip": {"fr": "Pas besoin d'y arriver du premier coup : une fois battu, il se réaffronte autant que tu veux. Brise sa statue dans une salle de sa zone pour rouvrir le combat.", "en": "You don't need to do it the first time: once beaten, you can fight them again as often as you like. Smash their statue in a room of their area to reopen the fight."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/cult-of-the-lamb-100-full-achievement-guide.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/357960/article/cult-of-the-lamb-how-to-re-fight-the-main-bosses/"}
+      ]
+    },
+    {
+      "achievement": "ALL_SKINS_UNLOCKED",
+      "tip": {"fr": "Les sanctuaires des zones hors combat vendent les apparences manquantes. Quelques-unes se cachent ailleurs : fouille les décors.", "en": "The shrines in the non-combat areas sell the skins you are missing. A few are hidden elsewhere: search the scenery."},
+      "spoiler": {"fr": "Le rat est derrière des bûches, chez Ratau. Le crabe court sur un quai : attrape-le. Le poisson vient en pêchant, l'étoile est près de l'or de Midas.", "en": "The rat is behind some logs, at Ratau's place. The crab runs around a dock: catch it. The fish comes from fishing, the star is near Midas's gold."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/cult-of-the-lamb-100-full-achievement-guide.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/361090/article/cult-of-the-lamb-how-to-get-all-follower-skins/"}
+      ]
+    },
+    {
+      "achievement": "ALL_TAROTS_UNLOCKED",
+      "tip": {"fr": "Joue aussi aux Osselets : chaque adversaire battu te donne une carte que tu ne trouveras pas en boutique.", "en": "Play Knucklebones too: each opponent you beat gives you a card no shop sells."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/cult-of-the-lamb-100-full-achievement-guide.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/356366/article/cult-of-the-lamb-how-to-collect-all-the-tarot-cards/"}
+      ]
+    },
+    {
+      "achievement": "FISH_ALL_TYPES",
+      "tip": {"fr": "Donne tes prises au pêcheur au fur et à mesure. Un rituel, au troisième palier des doctrines de nourriture, fait venir les poissons rares.", "en": "Give your catches to the fisherman as you go. A ritual, in the third tier of the Sustenance doctrines, brings the rare fish."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/cult-of-the-lamb-100-full-achievement-guide.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/372220/article/cult-of-the-lamb-how-to-catch-all-fishes-fishing-guide/"}
+      ]
+    },
+    {
+      "achievement": "UNLOCK_ALL_TUNICS",
+      "tip": {"fr": "Chaque pelisse demande un talisman en quatre morceaux. Ils viennent des quêtes des zones hors combat : le pêcheur, l'amateur de champignons, Midas et les autres.", "en": "Each fleece needs a talisman in four pieces. They come from the quests in the non-combat areas: the fisherman, the mushroom lover, Midas and the others."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/cult-of-the-lamb-100-full-achievement-guide.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/359802/article/cult-of-the-lamb-how-to-get-all-holy-talismans-fleeces-guide/"}
+      ]
+    },
+    {
+      "achievement": "WIN_KNUCKLEBONES_ALL",
+      "missable": true,
+      "tip": {"fr": "Bats-les tous avant de finir la dernière quête de talisman : ensuite, il manquera un joueur à la table.", "en": "Beat them all before you finish the last talisman quest: after that, one player will be missing from the table."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/cult-of-the-lamb-100-full-achievement-guide.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/359802/article/cult-of-the-lamb-how-to-get-all-holy-talismans-fleeces-guide/"}
+      ]
+    }
+  ]
+}

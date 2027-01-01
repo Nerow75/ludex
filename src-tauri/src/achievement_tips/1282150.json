@@ -1,0 +1,110 @@
+{
+  "appid": 1282150,
+  "game": "SpongeBob SquarePants: The Cosmic Shake",
+  "checked": "2027-01-01",
+  "hidden": {
+    "DressUp": {"fr": "On se change", "en": "Dress Up"},
+    "Deputy": {"fr": "Adjoint", "en": "Deputy"},
+    "Filmstar": {"fr": "Star de cinéma", "en": "Movie Star"},
+    "SquareOne": {"fr": "Premier matelot", "en": "First Mate"},
+    "ScaredyPants": {"fr": "Bob la frousse", "en": "ScaredyPants"},
+    "UghUgaha": {"fr": "Uga-uga !", "en": "Ugh Ugaha!"},
+    "RoyalGuard": {"fr": "Roi du château", "en": "King of the Castle"},
+    "RideRider": {"fr": "Fan de manèges", "en": "Ride Rider"},
+    "LocalHero": {"fr": "Héros du coin", "en": "Local Hero"},
+    "SpecialWesternBoss": {"fr": "Le Bon, la Brute et le Croustillant", "en": "The Good, the Bad and the Krabby"},
+    "SpecialKarateBoss": {"fr": "Roi du Kah-rah-tay", "en": "Kah-Rah-Tay King"},
+    "SpecialPirateBoss": {"fr": "Laveur de pont", "en": "Deck Scrubber"},
+    "SpecialHalloweenBoss": {"fr": "L'ennemi qu'on ne voyait pas venir", "en": "Pet you didn't see that coming"},
+    "SpecialPrehistoricBoss": {"fr": "Déshydratation", "en": "Dehydrated"},
+    "SpecialMedievalBoss": {"fr": "Chevalier en pyjama rutilant", "en": "Knight in shining PJs"},
+    "SpecialGloveWorldBoss": {"fr": "Zone à fortes éclaboussures", "en": "Splash Zone"},
+    "SpecialBikiniBottomBoss": {"fr": "L'anti-tentacule", "en": "Tentacle Dodger"},
+    "JellyfishHunter": {"fr": "Chasseur de méduses", "en": "Jellyfish Hunter"},
+    "Sponginator": {"fr": "Épongeateur", "en": "Sponginator"},
+    "BubbleMaster": {"fr": "Roi de la bulle", "en": "King of Bubbles"},
+    "BlackBelt": {"fr": "La Voie de l'Éponge", "en": "The Way of the Sponge"},
+    "RedShiny": {"fr": "Gros et rouge", "en": "Red and Shiny"},
+    "BoxingChamp": {"fr": "Champion de boxe", "en": "Boxing Champion"},
+    "SuckInEnemies": {"fr": "Nettoyage de printemps", "en": "Spring Cleaning"},
+    "GlidingMeters": {"fr": "Est-ce un avion ? Ou une pizza ?", "en": "Is it a plane? Is it a pizza?"},
+    "BounceBob": {"fr": "Bob le sauteur", "en": "BounceBob"},
+    "Wanted": {"fr": "Une éponge recherchée", "en": "Wanted Sponge"}
+  },
+  "tips": [
+    {
+      "achievement": "SpecialKarateBoss",
+      "tip": {"fr": "Place-toi devant les barils explosifs et esquive au dernier moment : Sandy fonce dedans et reste sonnée, c'est le moment du coup de pied karaté. Le combat se rejoue.", "en": "Stand in front of the explosive barrels and dodge at the last second: Sandy crashes into them and is stunned, so hit her with a Karate Kick. You can replay the fight."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/spongebob-squarepants-the-cosmic-shake-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/430834/article/spongebob-squarepants-the-cosmic-shake-how-to-beat-every-boss-all-bosses-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/spongebob-squarepants-cosmic-shake-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SpecialHalloweenBoss",
+      "tip": {"fr": "Avance de cachette en cachette et reste dans l'ombre, même celle des escargots qui bougent. Entre deux phases, tu peux courir tant que les projecteurs ne sont pas rallumés.", "en": "Move from one hiding spot to the next and stay in the shadows, including those of the moving snails. Between phases you can run as long as the spotlights are off."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/spongebob-squarepants-the-cosmic-shake-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/430834/article/spongebob-squarepants-the-cosmic-shake-how-to-beat-every-boss-all-bosses-guide/"}
+      ]
+    },
+    {
+      "achievement": "SpecialPrehistoricBoss",
+      "tip": {"fr": "Seules les ondes de choc comptent, pas les coups des petits ennemis : garde les yeux sur elle, et fais un double saut à chaque onde.", "en": "Only the shockwaves count, not hits from small enemies: keep your eyes on her, and double jump over each wave."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/spongebob-squarepants-the-cosmic-shake-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/430834/article/spongebob-squarepants-the-cosmic-shake-how-to-beat-every-boss-all-bosses-guide/"}
+      ]
+    },
+    {
+      "achievement": "SpecialGloveWorldBoss",
+      "tip": {"fr": "Ne combats pas les ennemis toi-même : attire-les sous la gelée que le boss lance, elle les blesse à ta place.", "en": "Don't fight the enemies yourself: lure them under the goo the boss throws, and it hurts them for you."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/spongebob-squarepants-the-cosmic-shake-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/430834/article/spongebob-squarepants-the-cosmic-shake-how-to-beat-every-boss-all-bosses-guide/"}
+      ]
+    },
+    {
+      "achievement": "SpecialBikiniBottomBoss",
+      "tip": {"fr": "Un double saut passe au-dessus des premières ondes de choc. Ensuite, elles deviennent de hautes colonnes : glisse-toi dans les espaces vides entre deux.", "en": "A double jump clears the first shockwaves. Later they turn into tall pillars: slip through the gaps between them."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/spongebob-squarepants-the-cosmic-shake-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/430834/article/spongebob-squarepants-the-cosmic-shake-how-to-beat-every-boss-all-bosses-guide/"}
+      ]
+    },
+    {
+      "achievement": "Resourceful",
+      "tip": {"fr": "Le combat contre le gant géant est un bon endroit : la gelée qu'il lance blesse aussi les ennemis.", "en": "The fight against the giant glove is a good spot: the goo it throws also hurts the enemies."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/spongebob-squarepants-the-cosmic-shake-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/430834/article/spongebob-squarepants-the-cosmic-shake-how-to-beat-every-boss-all-bosses-guide/"}
+      ]
+    },
+    {
+      "achievement": "SpongeLock",
+      "tip": {"fr": "Il y a une spatule dorée cachée par niveau, et certaines demandent un pouvoir appris plus tard : finis l'histoire avant de les chercher toutes.", "en": "There is one golden spatula hidden in each level, and some need an ability you learn later: finish the story before you go after them all."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/spongebob-squarepants-the-cosmic-shake-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/430766/article/spongebob-squarepants-the-cosmic-shake-where-to-find-gold-underwear-spatulas-upgrade-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "FashionHunter",
+      "tip": {"fr": "Ramasse les pièces d'or des niveaux pour ouvrir les rangs de la boutique, puis achète les costumes avec ta gelée. Deux costumes ne s'achètent pas : il faut finir une quête secondaire pour chacun.", "en": "Collect the gold coins in the levels to open the shop's tiers, then buy the costumes with your jelly. Two costumes are not for sale: each one needs a side quest."},
+      "spoiler": {"fr": "Les deux quêtes sont à Halloween Rock Bottom (trois faux Hollandais volants à trouver) et à Jelly Glove World.", "en": "The two quests are in Halloween Rock Bottom (find three fake Flying Dutchmen) and Jelly Glove World."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/spongebob-squarepants-the-cosmic-shake-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/431584/article/spongebob-squarepants-the-cosmic-shake-how-to-unlock-secret-costumes-flying-dutchman-rainbowbob-costume-guide/"}
+      ]
+    },
+    {
+      "achievement": "DoItAgain",
+      "tip": {"fr": "Tu peux retourner dans chaque niveau après l'histoire : ce qui te manque demande souvent un pouvoir appris plus loin.", "en": "You can go back to every level after the story: what you are missing often needs an ability learned later."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/spongebob-squarepants-the-cosmic-shake-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/spongebob-squarepants-cosmic-shake-trophy-guide/"}
+      ]
+    }
+  ]
+}
