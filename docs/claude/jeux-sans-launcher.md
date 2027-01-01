@@ -16,6 +16,14 @@ Lire avant de toucher aux dossiers de jeux choisis, aux versions d'un même jeu 
 - À ne pas confondre avec « Versions d'un même jeu » (`interface.md`), qui réunit dans le front le même jeu venu de plusieurs launchers ou consoles.
 - `session.rs` suit les dossiers de toutes les versions. `game_move.rs` refuse de déplacer un jeu qui a plusieurs versions dans des dossiers différents.
 
+## Builds PC de GTA VI
+
+- **Builds PC de GTA VI** (`src-tauri/src/library/vi_builds.rs`) : les portages non officiels déjà sur le PC (Tequila, Vodka, Vodka Continued, LarpCity, Larp More Better, Darner, Clancy, VIctory) et les launchers qui les gèrent (Americas Launcher, XSEmu) sont réunis sur une seule fiche « Grand Theft Auto VI », id fixe `other:gta-vi`, chacun étant une version de `Game.builds`. Ludex ne télécharge ni build ni fichier du jeu, et ne donne aucun lien : de faux builds piégés circulent.
+- Reconnaissance par noms de fichiers exacts (`RUNNERS`, relevés le 01/01/2027 sur les pages des projets, jamais en ouvrant un build). `sure` : le nom suffit (`tequila-launcher.exe`). `likely` : nom trop courant (`victory.exe`, `darner.exe`), accepté seulement si le contexte parle de GTA VI (dossier nommé ainsi, `game_scarlett_master.exe` à côté, sous-dossier `shader-replace`, dossier connu). Ajouter un build : une ligne dans `RUNNERS`, et `KNOWN_DIRS` s'il a un emplacement fixe.
+- Lieux lus : dossiers « Jeux » et dossiers choisis (deux niveaux), dossiers d'Americas Launcher dans `%LOCALAPPDATA%` (`KNOWN_DIRS`), `<disque>\ViceLauncher\ports\<id>\app`. Ailleurs (Téléchargements), la recherche sur le PC ou le glisser-déposer suit le dossier du build, pour qu'il rejoigne la fiche.
+- LarpCity se lance par `series-s.cmd` ou `series-x.cmd`, pas par `bin\larp.exe` (consigne du projet) : deux versions sur la fiche. Seul fichier lancé qui n'est pas un `.exe`, accepté par `is_script` (nom exact, `bin\larp.exe` à côté) ; il ne reçoit aucune option de lancement.
+- Lancé d'office : un launcher qui gère les builds, sinon le build le plus récent. Un dossier qui n'a que les fichiers du jeu est écarté avec sa raison.
+
 ## Ajouter
 
 - **Fenêtre « Ajouter des jeux »** (`src/components/AddGames.tsx`, textes et bilan dans `src/lib/addGames.ts`) : Ctrl+N, bouton « Ajouter », état vide de la bibliothèque et Paramètres. Fichiers (plusieurs à la fois), dossier à suivre, recherche sur le PC. Clavier partagé avec « Signaler un problème » par `useDialog` (`focus.ts`).
@@ -26,6 +34,7 @@ Lire avant de toucher aux dossiers de jeux choisis, aux versions d'un même jeu 
 
 ## Limites
 
+- Builds de GTA VI : jamais essayés avec un vrai build. Un build lancé par Americas Launcher depuis un dossier choisi à la main n'est suivi que si ce dossier est lu par Ludex.
 - Le sélecteur de Windows peut remplacer un raccourci par sa cible : ses options de lancement sont alors perdues. Elles sont gardées par le glisser-déposer et la recherche.
 - Jeu ajouté à la main : la liste ne montre que les exécutables de son propre dossier.
 - Une archive (`.zip`, `.7z`) n'est pas ouverte : il faut la décompresser.

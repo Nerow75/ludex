@@ -64,8 +64,18 @@ const fr = {
         alt: "Page de Hades dans Ludex : temps de jeu, note laissée en quittant, succès et durée de vie",
         items: [
           { title: "Où tu en étais", text: "Laisse-toi un mot en quittant une partie. Il t'attend quand tu y reviens, même des mois après." },
-          { title: "Un succès te bloque ?", text: "Sur plusieurs grands jeux, une astuce t'attend sous son nom. Ce qui dévoile l'histoire reste caché tant que tu ne cliques pas." },
+          { title: "Un succès te bloque ?", text: "Sur 200 jeux, une astuce t'attend sous son nom. Ce qui dévoile l'histoire reste caché tant que tu ne cliques pas." },
           { title: "Est-ce qu'il va tourner ?", text: "Ce que le jeu demande, comparé à ce que ton PC a vraiment." },
+        ],
+      },
+      {
+        id: "carte",
+        name: "Cartes",
+        alt: "Carte interactive de Hollow Knight dans Ludex : objets déjà trouvés cochés, objets restants et détail d'un lieu",
+        items: [
+          { title: "Il te manque un objet ?", text: "89 jeux ont leur carte, avec ce qu'il reste à trouver. Clic gauche pour voir l'endroit, clic droit pour cocher." },
+          { title: "Elle se coche seule", text: "Pour sept jeux, dont Hollow Knight et Silksong, Ludex lit ta sauvegarde et coche ce que tu as déjà." },
+          { title: "Rien ne t'est dévoilé", text: "La carte reste cachée tant que tu n'as pas choisi de la voir." },
         ],
       },
       {
@@ -294,8 +304,18 @@ const en: SiteTexts = {
         alt: "Hades page in Ludex: playtime, the note left when quitting, achievements and time to beat",
         items: [
           { title: "Where you left off", text: "Leave yourself a note when you stop playing. It is there when you come back, even months later." },
-          { title: "Stuck on an achievement?", text: "In several big games, a tip is waiting under its name. Anything that spoils the story stays hidden until you click." },
+          { title: "Stuck on an achievement?", text: "In 200 games, a tip is waiting under its name. Anything that spoils the story stays hidden until you click." },
           { title: "Will it run?", text: "What the game asks for, compared with what your PC really has." },
+        ],
+      },
+      {
+        id: "carte",
+        name: "Maps",
+        alt: "Interactive Hollow Knight map in Ludex: items already found are ticked, items left to find and the details of a place",
+        items: [
+          { title: "Missing an item?", text: "89 games have a map showing what is left to find. Left-click to see the place, right-click to tick it." },
+          { title: "It ticks itself", text: "For seven games, including Hollow Knight and Silksong, Ludex reads your save and ticks what you already have." },
+          { title: "No spoilers", text: "The map stays hidden until you choose to see it." },
         ],
       },
       {

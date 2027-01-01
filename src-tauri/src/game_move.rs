@@ -150,7 +150,7 @@ pub fn mode(game: &Game, games: &[Game], libraries: &[PathBuf], entries: &[footp
 
 /// Jeux « Autres » trouvés à un emplacement fixe d'un lanceur tiers (`local::known_launchers`).
 fn is_fixed_launcher(game: &Game) -> bool {
-    matches!(game.platform_id.as_str(), "fivem" | "redm" | "ragemp" | "roblox" | "pokeisland") || game.platform_id.starts_with("ankama-")
+    matches!(game.platform_id.as_str(), "fivem" | "redm" | "ragemp" | "roblox" | "pokeisland" | library::vi_builds::ID) || game.platform_id.starts_with("ankama-")
 }
 
 // ------------------------------------------------------------------------------------------------

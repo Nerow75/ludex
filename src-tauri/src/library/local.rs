@@ -626,7 +626,10 @@ pub fn scan() -> Result<Option<Vec<Game>>, String> {
     let online: Vec<(PathBuf, Game)> = online::scan().into_iter().filter(|(dir, _)| !chosen.games.iter().any(|d| online::overlaps(d, dir))).collect();
     let is_online = |dir: &Path| online.iter().any(|(known, _)| online::overlaps(known, dir));
     let mut built = Vec::new();
-    for dir in candidates().iter().filter(|d| kind(d) == Kind::Other && !is_online(d)) {
+    let candidates = candidates();
+    let (vi, vi_dirs) = super::vi_builds::scan(&candidates);
+    games.extend(vi);
+    for dir in candidates.iter().filter(|d| !vi_dirs.contains(d) && kind(d) == Kind::Other && !is_online(d)) {
         // Dossier d'un émulateur (source « Émulation ») : ses jeux sont les ROMs, pas lui.
         if super::emulation::is_emulator_dir(dir) {
             let folder = dir.file_name().map(|n| n.to_string_lossy().into_owned()).unwrap_or_default();

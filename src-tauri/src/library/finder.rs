@@ -1,5 +1,5 @@
 use super::local::{self, LAUNCHER_APPS};
-use super::{emulation, engines, folders, lnk, manual, versions, Game, Launch};
+use super::{emulation, engines, folders, lnk, manual, versions, vi_builds, Game, Launch};
 use serde::Serialize;
 use std::collections::{HashSet, VecDeque};
 use std::path::{Path, PathBuf};
@@ -83,6 +83,10 @@ impl Finds<'_> {
         }
         self.list.push(Suggestion { key, title, folder: dir.display().to_string(), engine, exe, args });
     }
+
+    fn add_vi(&mut self, build: &vi_builds::Found) {
+        self.add(build.start().to_path_buf(), vi_builds::TITLE.to_string(), build.name, String::new());
+    }
 }
 
 fn search_in(shortcuts: &[PathBuf], places: Vec<Place>, games: &[Game]) -> Vec<Suggestion> {
@@ -95,7 +99,9 @@ fn search_in(shortcuts: &[PathBuf], places: Vec<Place>, games: &[Game]) -> Vec<S
                 continue;
             }
             let near = [link.target.parent().map(Path::to_path_buf), Some(manual::game_dir(&link.target))];
-            if let Some(engine) = near.iter().flatten().find_map(|d| engines::detect(d)) {
+            if let Some(build) = near.iter().flatten().find_map(|d| vi_builds::identify(d)) {
+                finds.add_vi(&build);
+            } else if let Some(engine) = near.iter().flatten().find_map(|d| engines::detect(d)) {
                 let title = local::product_name(&link.target).or_else(|| manual::clean_title(file.file_stem()?.to_str()?));
                 let title = title.unwrap_or_else(|| manual::guess_title(&link.target));
                 finds.add(link.target, title, engine, link.args);
@@ -103,6 +109,10 @@ fn search_in(shortcuts: &[PathBuf], places: Vec<Place>, games: &[Game]) -> Vec<S
         }
     }
     for (dir, engine) in engine_folders(places) {
+        if let Some(build) = vi_builds::identify(&dir) {
+            finds.add_vi(&build);
+            continue;
+        }
         if let Some(exe) = local::main_exe(&dir) {
             let title = manual::guess_title(&exe);
             finds.add(exe, title, engine, String::new());
@@ -154,7 +164,13 @@ fn engine_folders(places: Vec<Place>) -> Vec<(PathBuf, &'static str)> {
             continue;
         }
         let Ok(entries) = std::fs::read_dir(&dir) else { continue };
-        for entry in entries.flatten() {
+        let entries: Vec<_> = entries.flatten().collect();
+        let hinted = !is_root && entries.iter().any(|e| vi_builds::is_hint(&e.file_name().to_string_lossy()));
+        if let Some(build) = hinted.then(|| vi_builds::identify(&dir)).flatten() {
+            found.push((dir, build.name));
+            continue;
+        }
+        for entry in entries {
             let name = entry.file_name().to_string_lossy().to_lowercase();
             let is_dir = entry.file_type().is_ok_and(|t| t.is_dir());
             if is_dir && !name.starts_with('.') && !SKIPPED_DIRS.contains(&name.as_str()) && !local::NOT_GAME_DIR.contains(&name.as_str()) {
@@ -208,6 +224,16 @@ mod tests {
         assert!(found[0].folder.ends_with("Mon Jeu") && found[0].exe.ends_with("MonJeu.exe"));
         assert_eq!(found[0].key, versions::exe_key(&found[0].exe));
         assert_eq!(search_in(&[], place(), &[]).len(), 2);
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn finds_the_pc_builds_of_gta_vi() {
+        let root = tree("recherche-vi", &["Bureau/tequila-win64/tequila-launcher.exe", "Bureau/x/Larp/series-s.cmd", "Bureau/x/Larp/bin/larp.exe", "Bureau/y/series-s.cmd"]);
+        let found = search_in(&[], vec![Place { dir: root.join("Bureau"), depth: PERSONAL_DEPTH }], &[]);
+        let mut names: Vec<_> = found.iter().map(|s| (s.title.as_str(), s.engine)).collect();
+        names.sort();
+        assert_eq!(names, [(vi_builds::TITLE, "LarpCity"), (vi_builds::TITLE, "Tequila")]);
         let _ = std::fs::remove_dir_all(&root);
     }
 }
