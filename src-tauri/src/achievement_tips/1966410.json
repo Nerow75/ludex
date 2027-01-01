@@ -1,0 +1,117 @@
+{
+  "appid": 1966410,
+  "game": "Aphelion",
+  "checked": "2027-01-01",
+  "hidden": {
+    "DA_ACH_FIRST_SING": {"fr": "Bonnes Ondes", "en": "The Right Frequency"},
+    "DA_ACH_FIRST_GLYPH": {"fr": "Glaciologue en Herbe", "en": "Novice Glaciologist"},
+    "DA_ACH_FIRST_ECHO": {"fr": "Premier Contact", "en": "First Contact"},
+    "DA_ACH_HIDDEN_ECHO": {"fr": "Écholocalisation", "en": "Echo Seeker"},
+    "DA_ACH_NEM_NOALERT": {"fr": "Pas de Loup", "en": "Whisperstep"},
+    "DA_ACH_PERFECTGRAB": {"fr": "Du Bout des Doigts", "en": "Cliffhanger"},
+    "DA_ACH_BALANCING": {"fr": "Funambule", "en": "High-wire Act"},
+    "DA_ACH_DIGICODEFAIL": {"fr": "Bien Tenté", "en": "Nice Try"},
+    "DA_ACH_DIEFROZEN": {"fr": "Zéro Absolu", "en": "Absolute Zero"},
+    "DA_ACH_DIENEMESIS": {"fr": "Victime de la Némésis", "en": "Killed by the Nemesis"},
+    "DA_ACH_DIEFALL": {"fr": "L'Appel du Vide", "en": "Call of the Void"},
+    "DA_ACH_RIVER": {"fr": "Orphée", "en": "Orpheus"},
+    "DA_ACH_DECOYS": {"fr": "As de la Diversion", "en": "Distraction Master"},
+    "DA_ACH_ARTOOLS": {"fr": "Réalité Augmentée", "en": "Augmented Reality"},
+    "DA_ACH_ALLCORPSES": {"fr": "In Memoriam", "en": "Crew Expendable"}
+  },
+  "tips": [
+    {
+      "achievement": "DA_ACH_ALL_GLYPH",
+      "tip": {"fr": "Il y en a 8, tous à activer avec le scanner. Un chapitre terminé se rejoue depuis le menu.", "en": "There are 8, all activated with the scanner. A finished chapter can be replayed from the menu."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/aphelion-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/aphelion-all-collectible-locations"}
+      ]
+    },
+    {
+      "achievement": "DA_ACH_ALL_MEDIA",
+      "tip": {"fr": "Il y en a 18. Un chapitre terminé se rejoue depuis le menu, et ce que tu y ramasses compte.", "en": "There are 18. A finished chapter can be replayed from the menu, and what you pick up there counts."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/aphelion-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/aphelion-all-collectible-locations"}
+      ]
+    },
+    {
+      "achievement": "DA_ACH_HIDDEN_ECHO",
+      "tip": {"fr": "Écoute-le jusqu'au bout avant de quitter l'endroit, sinon il ne compte pas.", "en": "Listen to it until the end before you leave the place, or it will not count."},
+      "spoiler": {"fr": "Il est dans une grotte. Après l'énigme qui débloque le passage, n'emprunte pas le pont de glace : va à gauche et grimpe tout en haut.", "en": "It is in a cave. After the puzzle that opens the way, do not take the ice bridge: go left and climb to the top."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/aphelion-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/aphelion-all-collectible-locations"}
+      ]
+    },
+    {
+      "achievement": "DA_ACH_NEM_NOALERT",
+      "tip": {"fr": "Vise une arène du début du jeu : les suivantes sont plus compliquées. La créature est aveugle et suit le bruit, alors marche doucement.", "en": "Aim for an early arena: later ones are harder. The creature is blind and follows sound, so move slowly."},
+      "spoiler": {"fr": "La première arène du chapitre 4 convient. Si elle te repère, l'essai est perdu.", "en": "The first arena of chapter 4 works. If it spots you, the attempt is lost."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/aphelion-trophy-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/aphelion-nemesis-escape-guide-sneak-distract-and-survive/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/aphelion-all-collectible-locations"}
+      ]
+    },
+    {
+      "achievement": "DA_ACH_PERFECTGRAB",
+      "tip": {"fr": "Appuie sur le bouton demandé à chaque prise, sans en rater une. Une longue paroi du début suffit, dès le chapitre 2.", "en": "Press the prompted button on every grab, without missing one. A long early wall is enough, from chapter 2 on."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/aphelion-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/aphelion-all-collectible-locations"}
+      ]
+    },
+    {
+      "achievement": "DA_ACH_BALANCING",
+      "tip": {"fr": "Sur les passages étroits, pousse à l'opposé du côté où elle penche, par petites touches, jusqu'au bout du passage.", "en": "On narrow crossings, push opposite to the side she leans to, in small touches, until the very end of the crossing."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/aphelion-trophy-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/aphelion-beginners-tips-surviving-persephone-as-ariane-and-thomas/"}
+      ]
+    },
+    {
+      "achievement": "DA_ACH_DIGICODEFAIL",
+      "tip": {"fr": "Au chapitre 6, avance dans le bâtiment jusqu'à une porte à clavier, puis tape trois fois un code faux.", "en": "In chapter 6, move through the building until a door with a keypad, then type a wrong code three times."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/aphelion-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/aphelion-all-collectible-locations"}
+      ]
+    },
+    {
+      "achievement": "DA_ACH_DIENEMESIS",
+      "tip": {"fr": "Laisse-toi prendre en boucle dans la première arène, en faisant du bruit. C'est plus rapide que d'attendre la fin du jeu.", "en": "Let it catch you again and again in the first arena, by making noise. It is faster than waiting for the end of the game."},
+      "spoiler": {"fr": "La première arène est au début du chapitre 4.", "en": "The first arena is at the start of chapter 4."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/aphelion-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/aphelion-all-collectible-locations"}
+      ]
+    },
+    {
+      "achievement": "DA_ACH_DECOYS",
+      "tip": {"fr": "Chaque anomalie-leurre qui attire la créature compte. Reste près d'une seule et répète, ou utilise-les à chaque fuite.", "en": "Every decoy anomaly that draws the creature counts. Stay near a single one and repeat, or use them in every escape."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/aphelion-trophy-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/aphelion-nemesis-escape-guide-sneak-distract-and-survive/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/aphelion-all-collectible-locations"}
+      ]
+    },
+    {
+      "achievement": "DA_ACH_ALLMARKERS",
+      "tip": {"fr": "Il y en a 27, et le jeu ne dit pas combien tu en as par chapitre : suis une liste dès ta première partie.", "en": "There are 27, and the game does not tell you how many you have per chapter: follow a list from your first playthrough."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/aphelion-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/aphelion-all-collectible-locations"}
+      ]
+    },
+    {
+      "achievement": "DA_ACH_ALLCORPSES",
+      "tip": {"fr": "Il y en a 5 dans tout le jeu. L'un d'eux est sur le chemin de l'histoire.", "en": "There are 5 in the whole game. One of them is on the story path."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/aphelion-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/aphelion-all-collectible-locations"}
+      ]
+    }
+  ]
+}

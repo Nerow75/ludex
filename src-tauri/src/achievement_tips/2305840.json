@@ -1,0 +1,115 @@
+{
+  "appid": 2305840,
+  "game": "Cat Quest III",
+  "checked": "2027-01-01",
+  "hidden": {
+    "10905": {"fr": "C'était toi, mon Étoile polaire", "en": "My North Star was Always You"}
+  },
+  "tips": [
+    {
+      "achievement": "10100",
+      "tip": {"fr": "Combat facultatif : il dépend d'une quête secondaire, et le boss a un niveau élevé. Garde-le pour la fin.", "en": "Optional fight: it comes from a side quest, and the boss is high level. Keep it for the end."},
+      "spoiler": {"fr": "La quête vient de Mama Milka, à l'auberge. Rapporte-lui d'abord son objet perdu, enterré sur la plage au sud de l'île principale.", "en": "The quest comes from Mama Milka, at the inn. First bring back her lost item, buried on the beach south of the main island."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/cat-quest-3-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/cat-quest-3-all-lost-and-found-items"}
+      ]
+    },
+    {
+      "achievement": "10201",
+      "tip": {"fr": "Il y en a 11. Les avis sont affichés à la taverne. Une partie des cibles tombe avec l'histoire, les autres sont facultatives : vérifie le panneau avant de t'arrêter.", "en": "There are 11. The posters hang in the tavern. Some targets fall during the story, the others are optional: check the board before you stop."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/cat-quest-3-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/cat-quest-3-all-bounty-locations"}
+      ]
+    },
+    {
+      "achievement": "10302",
+      "tip": {"fr": "Deux sources faciles à rater : un objet que seule la tour sans fin donne, au hasard, dans ses coffres, et un endroit caché en dehors de la carte.", "en": "Two easy ones to miss: an item only the endless tower gives, at random, in its chests, and a spot hidden outside the map."},
+      "spoiler": {"fr": "Dans la tour, il s'agit d'un champignon. Pour l'endroit caché, va en bateau dans le coin en bas à gauche de la carte : un trou dans la bordure mène, en suivant l'eau plus claire, à un groupe de personnages et à trois équipements.", "en": "In the tower, it is a mushroom. For the hidden spot, sail to the bottom left corner of the map: a gap in the border leads, along the lighter water, to a group of characters and three pieces of equipment."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/cat-quest-3-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/cat-quest-3-armeowry-furshionista-achievement-tips.html"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/cat-quest-3-secret-area-location"}
+      ]
+    },
+    {
+      "achievement": "10501",
+      "tip": {"fr": "Chaque ensemble a sa règle : un ordre à trouver, ou des pierres à toucher très vite l'une après l'autre. Pour celles-là, un sort de feu en touche plusieurs d'un coup.", "en": "Each set has its own rule: an order to find, or stones to hit very quickly one after the other. For those, a fire spell hits several at once."},
+      "spoiler": {"fr": "Trois ensembles se trouvent dans un donjon de l'histoire. Un autre, à l'ouest des îles du nord, se fait depuis le bateau, dans l'ordre I, II, III, IV.", "en": "Three sets are inside a story dungeon. Another one, west of the northern islands, is done from your ship, in the order I, II, III, IV."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/cat-quest-3-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/cat-quest-3-all-blue-stone-puzzle-solutions"}
+      ]
+    },
+    {
+      "achievement": "10601",
+      "tip": {"fr": "Chaque étage demande une clé dorée. La première est dans la tour. Pour les autres, suis les pièces qui s'enfuient sur différentes îles.", "en": "Each floor asks for a golden key. The first one is inside the tower. For the others, chase the runaway coins on different islands."},
+      "spoiler": {"fr": "La tour est au nord de l'île principale. Une clé se trouve juste à côté, à l'ouest, une sur un banc de sable au nord-ouest des îles jumelles, une sur un îlot des îles du nord et une sur l'île du Roi pi-rate.", "en": "The tower is north of the main island. One key is right next to it, to the west, one on a sandbank northwest of the twin islands, one on an islet of the northern islands and one on the Pi-rat King's island."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/cat-quest-3-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/cat-quest-3-the-golden-tower-side-quest"}
+      ]
+    },
+    {
+      "achievement": "10602",
+      "tip": {"fr": "Il faut trois livres, chacun caché dans une grotte différente, puis les rapporter au château des îles de l'amour.", "en": "You need three books, each hidden in a different cave, then bring them back to the castle on the love islands."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/cat-quest-3-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/cat-quest-3-full-world-map.html"}
+      ]
+    },
+    {
+      "achievement": "10800",
+      "tip": {"fr": "Plusieurs sorts ne viennent pas de l'histoire : il faut vider des repaires facultatifs, parler souvent à la magicienne et finir ses quêtes.", "en": "Several spells do not come from the story: clear the optional hideouts, talk to the mage often and finish her quests."},
+      "spoiler": {"fr": "Deux sorts tombent dans les repaires de feu et de glace. Bonney en donne un à la première visite, un contre son objet perdu, un à la fin de sa quête et un après la tour sans fin.", "en": "Two spells drop in the fire and ice hideouts. Bonney gives one on your first visit, one for her lost item, one at the end of her quest and one after the endless tower."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/cat-quest-3-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/cat-quest-3-all-spell-locations"}
+      ]
+    },
+    {
+      "achievement": "10900",
+      "tip": {"fr": "Commence par lui rendre son objet perdu : examine d'abord la pierre qui donne l'indice, puis cherche l'endroit où creuser.", "en": "Start by giving back his lost item: first examine the stone that gives the clue, then look for the spot to dig."},
+      "spoiler": {"fr": "C'est un marteau, enterré juste à gauche d'un point de sauvegarde, sur la même île que la pierre.", "en": "It is a hammer, buried just left of a save point, on the same island as the stone."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/cat-quest-3-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/cat-quest-3-all-lost-and-found-items"}
+      ]
+    },
+    {
+      "achievement": "10901",
+      "tip": {"fr": "Commence par lui rendre son objet perdu : examine d'abord la pierre qui donne l'indice, puis cherche sur l'îlot voisin.", "en": "Start by giving back her lost item: first examine the stone that gives the clue, then search the islet next to it."},
+      "spoiler": {"fr": "C'est une poupée vaudou, sur le petit îlot à l'est des îles du nord.", "en": "It is a voodoo doll, on the small islet east of the northern islands."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/cat-quest-3-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/cat-quest-3-all-lost-and-found-items"}
+      ]
+    },
+    {
+      "achievement": "10902",
+      "tip": {"fr": "Commence par lui rendre son objet perdu : examine d'abord la pierre sur la plage, puis marche vers la droite jusqu'à l'endroit où creuser.", "en": "Start by giving back her lost item: first examine the stone on the beach, then walk to the right until the spot to dig."},
+      "spoiler": {"fr": "C'est une cruche de lait, sur la plage au sud de l'île principale. Mama Milka tient l'auberge.", "en": "It is a jug of milk, on the beach south of the main island. Mama Milka runs the inn."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/cat-quest-3-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/cat-quest-3-all-lost-and-found-items"}
+      ]
+    },
+    {
+      "achievement": "10904",
+      "tip": {"fr": "Approche son lac par le nord et casse la barrière au canon. Elle te donne un objet qui sert à trouver huit tourbillons en mer. Visite-les tous, puis reviens la voir.", "en": "Reach her lake from the north and break the barrier with your cannons. She gives you an item used to find eight whirlpools at sea. Visit them all, then go back to her."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/cat-quest-3-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/cat-quest-3-mermaids-booty-side-quest"}
+      ]
+    },
+    {
+      "achievement": "10903",
+      "tip": {"fr": "Il y a trois objets, un pour chacun des commerçants de la ville. Les rendre lance aussi leurs quêtes, qui donnent chacune un succès.", "en": "There are three items, one for each shopkeeper in town. Giving them back also starts their quests, each with its own achievement."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/cat-quest-3-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/cat-quest-3-all-lost-and-found-items"}
+      ]
+    }
+  ]
+}
