@@ -32,6 +32,7 @@ import { guidesFor } from "../lib/playerGuides";
 import { remember, remembered } from "../lib/library";
 import { AchievementRow, type RowActions, type RowMap } from "./AchievementRow";
 import { AchievementMap, type GameMapState } from "./GameMap";
+import { askedBy } from "../lib/gameMap";
 import { TrophyIcon } from "./Icons";
 import { InlineInput } from "./InlineInput";
 import { Mascot } from "./Mascot";
@@ -139,7 +140,7 @@ interface Props {
   expanded?: boolean;
   onHunt?: (game: Game | null) => void;
   map?: GameMapState | null;
-  onMap?: (category: string) => void;
+  onMap?: (categories: string[]) => void;
 }
 
 export function AchievementList({ game, expanded = false, onHunt, map, onMap }: Props) {
@@ -257,13 +258,13 @@ export function AchievementList({ game, expanded = false, onHunt, map, onMap }: 
   const sources = tipSources(tips);
   const tipNote = !ready || !listed || p.left === 0 ? null : sources.length > 0 ? text.tipsBy(sources) : text.tipsNone;
   const mapOf = (a: Achievement): RowMap | undefined => {
-    const category = map?.map.categories.find((c) => c.achievement === a.apiName)?.key;
-    if (!map || !category) return undefined;
+    const categories = map?.map.links.filter((l) => l.achievement === a.apiName).map((l) => l.category) ?? [];
+    if (!map || categories.length === 0) return undefined;
     return {
-      left: map.map.points.filter((p) => p.category === category && !map.found.has(p.id)).length,
+      left: askedBy(map.map, a.apiName).filter((p) => !map.found.has(p.id)).length,
       open: mapped === a.apiName,
       onToggle: () => setMapped((m) => (m === a.apiName ? null : a.apiName)),
-      panel: <AchievementMap game={game} state={map} category={category} onOpen={() => onMap?.(category)} />,
+      panel: <AchievementMap game={game} state={map} achievement={a.apiName} onOpen={() => onMap?.(categories)} />,
     };
   };
   const row = (a: Achievement) => {

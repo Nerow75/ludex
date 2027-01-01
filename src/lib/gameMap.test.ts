@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { GameMap } from "./api";
-import { bringIn, countCategories, countPlans, crowded, fit, isShown, keepInside, kindOf, placeOf, startCategories, startPlan, withFound, ZOOM_MAX, zoomAt, zoomMin } from "./gameMap";
+import { askedBy, bringIn, countCategories, countPlans, crowded, fit, isShown, keepInside, kindOf, placeOf, startCategories, startPlan, withFound, ZOOM_MAX, zoomAt, zoomMin } from "./gameMap";
 
 const world = { w: 4000, h: 2000 };
 const box = { w: 800, h: 600 };
@@ -15,9 +15,10 @@ const map: GameMap = {
     { key: "low", name: "Sous-sol", width: 100, height: 100 },
   ],
   categories: [
-    { key: "flea", name: "Puces", achievement: "FLEAS" },
-    { key: "relic", name: "Reliques", achievement: null },
+    { key: "flea", name: "Puces" },
+    { key: "relic", name: "Reliques" },
   ],
+  links: [{ achievement: "FLEAS", category: "flea", zone: null }],
   zones: [{ key: "z", plan: "main", name: "Zone", at: null }],
   points: [point("a", "flea", 0.1, 0.1), point("b", "flea", 0.9, 0.9), point("c", "relic", 0.5, 0.5)],
   found: [],
@@ -109,7 +110,7 @@ describe("coches et sortes d'objets", () => {
     expect([...startCategories(map, '["relic","inconnue"]')]).toEqual(["relic"]);
     expect([...startCategories(map, "[]")]).toEqual([]);
     expect([...startCategories(map, "{cassé")]).toEqual(["flea"]);
-    expect([...startCategories({ ...map, categories: map.categories.map((c) => ({ ...c, achievement: null })) }, null)]).toEqual(["flea", "relic"]);
+    expect([...startCategories({ ...map, links: [] }, null)]).toEqual(["flea", "relic"]);
   });
 });
 
@@ -126,5 +127,21 @@ describe("jeux à plusieurs cartes", () => {
     expect(startPlan(plans, "disparue")).toBe("low");
     expect(startPlan(countPlans(map, points, new Set(["a", "b", "c", "d"])))).toBe("main");
     expect(startPlan([])).toBe("");
+  });
+});
+
+describe("objets d'un succès", () => {
+  it("prend toute la sorte, ou celle d'une seule zone", () => {
+    const links = [...map.links, { achievement: "NORTH", category: "flea", zone: "nord" }];
+    const two = { ...map, links, points: [...map.points, { ...point("d", "flea", 0.2, 0.2), zone: "nord" }] };
+    const ids = (achievement: string) => askedBy(two, achievement).map((p) => p.id);
+    expect(ids("FLEAS")).toEqual(["a", "b", "d"]);
+    expect(ids("NORTH")).toEqual(["d"]);
+  });
+
+  it("réunit les sortes d'un même succès, et rien pour un succès sans carte", () => {
+    const all = { ...map, links: [...map.links, { achievement: "FLEAS", category: "relic", zone: null }] };
+    expect(askedBy(all, "FLEAS").map((p) => p.id)).toEqual(["a", "b", "c"]);
+    expect(askedBy(all, "AUTRE")).toEqual([]);
   });
 });

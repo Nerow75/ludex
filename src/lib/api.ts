@@ -640,10 +640,17 @@ export interface GameMap {
   note: string | null;
   /** Une seule image, ou une par niveau. */
   plans: { key: string; name: string; width: number; height: number }[];
-  categories: { key: string; name: string; achievement: string | null }[];
+  categories: { key: string; name: string }[];
+  /** Ce que demande un succès : une sorte d'objets, partout ou dans une seule zone. */
+  links: MapLink[];
   zones: { key: string; plan: string; name: string; at: [number, number] | null }[];
   points: MapPoint[];
   found: string[];
+}
+export interface MapLink {
+  achievement: string;
+  category: string;
+  zone: string | null;
 }
 export interface MapPoint {
   id: string;

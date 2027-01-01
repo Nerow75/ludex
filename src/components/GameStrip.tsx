@@ -831,7 +831,7 @@ export function GameStrip({
   const mods = useMods(game, playing);
   const perf = usePerformance(game.id, playing);
   const map = useGameMap(game.id);
-  const [mapOnly, setMapOnly] = useState<string | null>(null);
+  const [mapOnly, setMapOnly] = useState<string[] | null>(null);
   const tabsRef = useRef<HTMLDivElement>(null);
   const member = collections.filter((c) => inCollection(c, game));
   // Les collections automatiques choisissent leurs jeux : affichées, jamais à cocher.
@@ -874,9 +874,9 @@ export function GameStrip({
   };
   /** La carte prend toute la hauteur : la page descend jusqu'aux onglets pour la montrer entière. */
   const showMap = () => tabsRef.current?.scrollIntoView({ block: "start", behavior: scrollBehavior() });
-  const openMap = (category: string) => {
+  const openMap = (categories: string[]) => {
     choose("map");
-    setMapOnly(category);
+    setMapOnly(categories);
     requestAnimationFrame(() => {
       tabsRef.current?.querySelector<HTMLElement>('[aria-selected="true"]')?.focus({ preventScroll: true });
       showMap();

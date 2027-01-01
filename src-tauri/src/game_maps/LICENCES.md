@@ -44,24 +44,37 @@ SOFTWARE.
 
 ## Autres jeux
 
-Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paquets PopTracker, des suivis de parties écrits par des joueurs, tous sous la licence MIT ci-dessus avec leur mention.
+Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paquets PopTracker, des suivis de parties écrits par des joueurs, et de cartes libres lues dans les fichiers des jeux. Celles sous licence MIT suivent le texte ci-dessus avec leur mention ; celles sous GPL-3.0 suivent la licence de Ludex.
 
-| Fichier | Jeu | Droits sur les noms | Positions | Mention |
+| Fichier | Jeu | Droits sur les noms | Positions | Licence et mention |
 |---|---|---|---|---|
-| `253230.json` | A Hat in Time | © Gears for Breakfast | [Mysteryem/HatInTimeRando-Poptracker](https://github.com/Mysteryem/HatInTimeRando-Poptracker) | `Copyright (c) 2024 Fouton` |
-| `234900.json` | Anodyne | © Analgesic Productions | [palex00/anodyne-ap-tracker](https://github.com/palex00/anodyne-ap-tracker) | `Copyright (c) 2024 palex00` |
-| `1046400.json` | Astalon: Tears of the Earth | © LABS Works, DANGEN Entertainment | [Ouro-dev/astalon-poptracker](https://github.com/Ouro-dev/astalon-poptracker) | `Copyright (c) 2024 Ouro` |
-| `504230.json` | Celeste | © Maddy Makes Games Inc., Extremely OK Games, Ltd. | [seto10987/Celeste-AP-Tracker](https://github.com/seto10987/Celeste-AP-Tracker) | `Copyright (c) 2023 seto10987` |
-| `368340.json` | CrossCode | © Radical Fish Games, Deck13 | [lurch9229/CrossCode-Poptracker-AP](https://github.com/lurch9229/CrossCode-Poptracker-AP) | `Copyright (c) 2023 lurch9229` |
-| `1562430.json` | DREDGE | © Black Salt Games, Team17 | [Fedjoyd/DREDGE-pack-poptracker](https://github.com/Fedjoyd/DREDGE-pack-poptracker) | `Copyright (c) 2025 Stripes007` |
-| `3599690.json` | Funi Raccoon Game | © Crayon, Kit, The Crayon Eating Company | [Jeffdev-Archipelago-Implementations/FuniRaccoonPopTracker](https://github.com/Jeffdev-Archipelago-Implementations/FuniRaccoonPopTracker) | `Copyright (c) 2025 Stripes007, Jeffdev` |
-| `395620.json` | Ittle Dew 2+ | © Ludosity | [arborelia/ittledew2-poptracker](https://github.com/arborelia/ittledew2-poptracker) | `Copyright (c) 2024 arborelia` |
-| `566540.json` | Labyrinth of Refrain: Coven of Dusk | © Nippon Ichi Software, NIS America | [Asterixyz101/labyrinth-of-refrain-poptracker](https://github.com/Asterixyz101/labyrinth-of-refrain-poptracker) | `Copyright (c) 2025 Asterixyz101` |
-| `1799840.json` | Queen’s Domain | © Freshly Baked Games, Future Friends Games | [culk/queens-domain-poptracker-pack](https://github.com/culk/queens-domain-poptracker-pack) | `Copyright (c) 2026 culk` |
-| `400910.json` | Rabi-Ribi | © CreSpirit, GemaYue, Sekai Project | [lurch9229/rabi-ribi-tracker](https://github.com/lurch9229/rabi-ribi-tracker) | `Copyright (c) 2024 lurch9229` |
-| `757310.json` | Sable | © Shedworks, Raw Fury | [Thegamefire/SablePoptracker](https://github.com/Thegamefire/SablePoptracker) | `Copyright (c) 2025 Stripes007` |
-| `446840.json` | Splasher | © Splashteam, Playdius | [Ung-W/Splasher-AP-Poptracker](https://github.com/Ung-W/Splasher-AP-Poptracker) | `Copyright (c) 2025 Stripes007` |
-| `969990.json` | SpongeBob SquarePants: Battle for Bikini Bottom, Rehydrated | © Viacom International Inc., THQ Nordic | [Cyb3RGER/bfbb_ap_pack](https://github.com/Cyb3RGER/bfbb_ap_pack) | `Copyright (c) 2020-2023 Cyb3R` |
-| `2230650.json` | TEVI | © CreSpirit, GemaYue, ein Lee, PQube | [Swaga1icous/Tevi_Poptracker](https://github.com/Swaga1icous/Tevi_Poptracker) | `Copyright (c) 2025 Swaga1icous` |
-| `1307580.json` | TOEM | © Something We Made, popagenda | [culk/toem-poptracker-pack](https://github.com/culk/toem-poptracker-pack) | `Copyright (c) 2026 culk` |
-| `334940.json` | Yoku’s Island Express | © Villa Gorilla, Team17 | [marcmagus/yoku-randomizer-tracker](https://github.com/marcmagus/yoku-randomizer-tracker) | `Copyright (c) 2022 marcmagus` |
+| `253230.json` | A Hat in Time | © Gears for Breakfast | [Mysteryem/HatInTimeRando-Poptracker](https://github.com/Mysteryem/HatInTimeRando-Poptracker) | MIT, `Copyright (c) 2024 Fouton` |
+| `234900.json` | Anodyne | © Analgesic Productions | [palex00/anodyne-ap-tracker](https://github.com/palex00/anodyne-ap-tracker) | MIT, `Copyright (c) 2024 palex00` |
+| `1046400.json` | Astalon: Tears of the Earth | © LABS Works, DANGEN Entertainment | [Ouro-dev/astalon-poptracker](https://github.com/Ouro-dev/astalon-poptracker) | MIT, `Copyright (c) 2024 Ouro` |
+| `504230.json` | Celeste | © Maddy Makes Games Inc., Extremely OK Games, Ltd. | [seto10987/Celeste-AP-Tracker](https://github.com/seto10987/Celeste-AP-Tracker) | MIT, `Copyright (c) 2023 seto10987` |
+| `368340.json` | CrossCode | © Radical Fish Games, Deck13 | [lurch9229/CrossCode-Poptracker-AP](https://github.com/lurch9229/CrossCode-Poptracker-AP) | MIT, `Copyright (c) 2023 lurch9229` |
+| `1562430.json` | DREDGE | © Black Salt Games, Team17 | [Fedjoyd/DREDGE-pack-poptracker](https://github.com/Fedjoyd/DREDGE-pack-poptracker) | MIT, `Copyright (c) 2025 Stripes007` |
+| `1203620.json` | Enshrouded | © Keen Games GmbH | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps) | GPL-3.0, HYPExMon5ter |
+| `22380.json` | Fallout: New Vegas | © Bethesda Softworks, Obsidian Entertainment | [srt4rulez/fallout-new-vegas-interactive-map](https://github.com/srt4rulez/fallout-new-vegas-interactive-map) | MIT, `Copyright (c) 2020 Jake Dennison` |
+| `3599690.json` | Funi Raccoon Game | © Crayon, Kit, The Crayon Eating Company | [Jeffdev-Archipelago-Implementations/FuniRaccoonPopTracker](https://github.com/Jeffdev-Archipelago-Implementations/FuniRaccoonPopTracker) | MIT, `Copyright (c) 2025 Stripes007, Jeffdev` |
+| `2661300.json` | Grounded 2 | © Microsoft, Obsidian Entertainment, Eidos-Montréal | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps) | GPL-3.0, HYPExMon5ter |
+| `1231880.json` | Haiku, the Robot | © Mister Morris Games | [wildryce/arcadia-interactive-map](https://github.com/wildryce/arcadia-interactive-map) | MIT, `Copyright (c) 2022 Bryce` |
+| `395620.json` | Ittle Dew 2+ | © Ludosity | [arborelia/ittledew2-poptracker](https://github.com/arborelia/ittledew2-poptracker) | MIT, `Copyright (c) 2024 arborelia` |
+| `110800.json` | L.A. Noire | © Rockstar Games | [YuriaC/l.a.-noire-interactive-map](https://github.com/YuriaC/l.a.-noire-interactive-map) | MIT, `Copyright (c) 2025 YJ` |
+| `566540.json` | Labyrinth of Refrain: Coven of Dusk | © Nippon Ichi Software, NIS America | [Asterixyz101/labyrinth-of-refrain-poptracker](https://github.com/Asterixyz101/labyrinth-of-refrain-poptracker) | MIT, `Copyright (c) 2025 Asterixyz101` |
+| `1623730.json` | Palworld | © Pocketpair, Inc. | [dev-null-sec/palpagos-atlas](https://github.com/dev-null-sec/palpagos-atlas) | MIT, `Copyright (c) 2026 dev-null-sec (Palpagos Atlas Contributors)` |
+| `1799840.json` | Queen’s Domain | © Freshly Baked Games, Future Friends Games | [culk/queens-domain-poptracker-pack](https://github.com/culk/queens-domain-poptracker-pack) | MIT, `Copyright (c) 2026 culk` |
+| `400910.json` | Rabi-Ribi | © CreSpirit, GemaYue, Sekai Project | [lurch9229/rabi-ribi-tracker](https://github.com/lurch9229/rabi-ribi-tracker) | MIT, `Copyright (c) 2024 lurch9229` |
+| `1643320.json` | S.T.A.L.K.E.R. 2: Heart of Chornobyl | © GSC Game World | [joric/stalker](https://github.com/joric/stalker) | domaine public (Unlicense) |
+| `757310.json` | Sable | © Shedworks, Raw Fury | [Thegamefire/SablePoptracker](https://github.com/Thegamefire/SablePoptracker) | MIT, `Copyright (c) 2025 Stripes007` |
+| `1326470.json` | Sons of the Forest | © Endnight Games | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps) | GPL-3.0, HYPExMon5ter |
+| `446840.json` | Splasher | © Splashteam, Playdius | [Ung-W/Splasher-AP-Poptracker](https://github.com/Ung-W/Splasher-AP-Poptracker) | MIT, `Copyright (c) 2025 Stripes007` |
+| `969990.json` | SpongeBob SquarePants: Battle for Bikini Bottom, Rehydrated | © Viacom International Inc., THQ Nordic | [Cyb3RGER/bfbb_ap_pack](https://github.com/Cyb3RGER/bfbb_ap_pack) | MIT, `Copyright (c) 2020-2023 Cyb3R` |
+| `1962700.json` | Subnautica 2 | © Unknown Worlds, KRAFTON | [joric/subnautica](https://github.com/joric/subnautica) | domaine public (Unlicense) |
+| `2080690.json` | Sunkenland | © Vector3 Studio | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps) | GPL-3.0, HYPExMon5ter |
+| `1522870.json` | Supraland Six Inches Under | © Supra Games | [joric/supraland](https://github.com/joric/supraland) | domaine public (Unlicense) |
+| `2230650.json` | TEVI | © CreSpirit, GemaYue, ein Lee, PQube | [Swaga1icous/Tevi_Poptracker](https://github.com/Swaga1icous/Tevi_Poptracker) | MIT, `Copyright (c) 2025 Swaga1icous` |
+| `305620.json` | The Long Dark | © Hinterland Studio Inc. | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps) | GPL-3.0, HYPExMon5ter |
+| `1307580.json` | TOEM | © Something We Made, popagenda | [culk/toem-poptracker-pack](https://github.com/culk/toem-poptracker-pack) | MIT, `Copyright (c) 2026 culk` |
+| `458580.json` | Windlands 2 | © Psytec Games | [joric/windlands](https://github.com/joric/windlands) | domaine public (Unlicense) |
+| `334940.json` | Yoku’s Island Express | © Villa Gorilla, Team17 | [marcmagus/yoku-randomizer-tracker](https://github.com/marcmagus/yoku-randomizer-tracker) | MIT, `Copyright (c) 2022 marcmagus` |

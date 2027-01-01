@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type PointerEvent, type ReactNode } from "react";
 import { gameMap, setMapFound, type Game, type GameMap as MapData, type MapPoint } from "../lib/api";
-import { bringIn, countCategories, countPlans, crowded, fit, kindOf, isShown, keepInside, placeOf, startCategories, startPlan, withFound, ZOOM_STEP, zoomAt, type PlanCount, type View } from "../lib/gameMap";
+import { askedBy, bringIn, countCategories, countPlans, crowded, fit, kindOf, isShown, keepInside, placeOf, startCategories, startPlan, withFound, ZOOM_STEP, zoomAt, type PlanCount, type View } from "../lib/gameMap";
 import { t } from "../lib/i18n";
 import { remember, rememberedText } from "../lib/library";
 import { mapImage, THIN_LINES } from "../maps";
@@ -334,10 +334,10 @@ const PLAN = (appid: number) => `mapPlan.${appid}`;
 const SHOWN = (appid: number) => `mapShown.${appid}`;
 
 /** Onglet « Carte » : tous les objets du jeu, avec une liste pour choisir lesquels voir. */
-export function MapTab({ game, state, only }: { game: Game; state: GameMapState; only: string | null }) {
+export function MapTab({ game, state, only }: { game: Game; state: GameMapState; only: readonly string[] | null }) {
   const { map, found, error } = state;
   const text = t.fiche.map;
-  const [on, setOn] = useState<ReadonlySet<string>>(() => (only ? new Set([only]) : startCategories(map, rememberedText(SHOWN(map.appid)))));
+  const [on, setOn] = useState<ReadonlySet<string>>(() => (only ? new Set(only) : startCategories(map, rememberedText(SHOWN(map.appid)))));
   const [hideFound, setHideFound] = useState(false);
   const counts = useMemo(() => countCategories(map, found), [map, found]);
   const wanted = useMemo(() => map.points.filter((p) => on.has(p.category)), [map, on]);
@@ -395,11 +395,11 @@ export function MapTab({ game, state, only }: { game: Game; state: GameMapState;
 }
 
 /** La même carte, sous un succès : seulement les objets qu'il demande. */
-export function AchievementMap({ game, state, category, onOpen }: { game: Game; state: GameMapState; category: string; onOpen: () => void }) {
+export function AchievementMap({ game, state, achievement, onOpen }: { game: Game; state: GameMapState; achievement: string; onOpen: () => void }) {
   const { map, found, error, tick } = state;
   const text = t.fiche.map;
   const [undo, setUndo] = useState<string[] | null>(null);
-  const points = useMemo(() => map.points.filter((p) => p.category === category), [map, category]);
+  const points = useMemo(() => askedBy(map, achievement), [map, achievement]);
   const left = points.filter((p) => !found.has(p.id)).map((p) => p.id);
   const plans = useMemo(() => countPlans(map, points, found).filter((p) => p.total > 0), [map, points, found]);
   const [plan, setPlan] = useState(() => startPlan(plans));

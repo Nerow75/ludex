@@ -76,7 +76,6 @@ export function bringIn(view: View, point: Spot, box: Size, map: Size): View {
 export interface CategoryCount {
   key: string;
   name: string;
-  achievement: string | null;
   found: number;
   total: number;
 }
@@ -108,8 +107,14 @@ export function startCategories(map: GameMap, kept: string | null): Set<string> 
   } catch {
     // Choix illisible : celui de départ.
   }
-  const linked = map.categories.filter((c) => c.achievement).map((c) => c.key);
+  const linked = map.links.map((l) => l.category);
   return new Set(linked.length > 0 ? linked : keys);
+}
+
+/** Objets demandés par un succès, qui peut viser plusieurs sortes ou une seule zone. */
+export function askedBy(map: GameMap, achievement: string): MapPoint[] {
+  const links = map.links.filter((l) => l.achievement === achievement);
+  return map.points.filter((p) => links.some((l) => p.category === l.category && (l.zone === null || p.zone === l.zone)));
 }
 
 export function withFound(found: ReadonlySet<string>, points: readonly string[], value: boolean): Set<string> {

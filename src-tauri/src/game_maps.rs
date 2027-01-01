@@ -8,13 +8,17 @@ use std::collections::{BTreeMap, BTreeSet, HashSet};
 use tauri::{AppHandle, Manager};
 
 const FILES: &[(u32, &str)] = &[
+    (22_380, include_str!("game_maps/22380.json")),
+    (110_800, include_str!("game_maps/110800.json")),
     (234_900, include_str!("game_maps/234900.json")),
     (253_230, include_str!("game_maps/253230.json")),
+    (305_620, include_str!("game_maps/305620.json")),
     (334_940, include_str!("game_maps/334940.json")),
     (368_340, include_str!("game_maps/368340.json")),
     (395_620, include_str!("game_maps/395620.json")),
     (400_910, include_str!("game_maps/400910.json")),
     (446_840, include_str!("game_maps/446840.json")),
+    (458_580, include_str!("game_maps/458580.json")),
     (504_230, include_str!("game_maps/504230.json")),
     (566_540, include_str!("game_maps/566540.json")),
     (757_310, include_str!("game_maps/757310.json")),
@@ -23,10 +27,19 @@ const FILES: &[(u32, &str)] = &[
     (990_080, include_str!("game_maps/990080.json")),
     (1_030_300, include_str!("game_maps/1030300.json")),
     (1_046_400, include_str!("game_maps/1046400.json")),
+    (1_203_620, include_str!("game_maps/1203620.json")),
+    (1_231_880, include_str!("game_maps/1231880.json")),
     (1_307_580, include_str!("game_maps/1307580.json")),
+    (1_326_470, include_str!("game_maps/1326470.json")),
+    (1_522_870, include_str!("game_maps/1522870.json")),
     (1_562_430, include_str!("game_maps/1562430.json")),
+    (1_623_730, include_str!("game_maps/1623730.json")),
+    (1_643_320, include_str!("game_maps/1643320.json")),
     (1_799_840, include_str!("game_maps/1799840.json")),
+    (1_962_700, include_str!("game_maps/1962700.json")),
+    (2_080_690, include_str!("game_maps/2080690.json")),
     (2_230_650, include_str!("game_maps/2230650.json")),
+    (2_661_300, include_str!("game_maps/2661300.json")),
     (3_599_690, include_str!("game_maps/3599690.json")),
 ];
 
@@ -53,6 +66,15 @@ struct Category {
     #[serde(default)]
     achievement: Option<String>,
     name: Text,
+}
+
+/// Autre succès lié à une sorte d'objets, en plus de celui écrit dans `Category`. `zone` absente : partout.
+#[derive(Deserialize)]
+struct Link {
+    achievement: String,
+    category: String,
+    #[serde(default)]
+    zone: Option<String>,
 }
 
 /// Une image de carte : un jeu en a une seule, ou une par niveau.
@@ -93,6 +115,8 @@ struct File {
     note: Option<Text>,
     plans: Vec<Plan>,
     categories: Vec<Category>,
+    #[serde(default)]
+    links: Vec<Link>,
     zones: BTreeMap<String, Zone>,
     points: Vec<Point>,
 }
@@ -101,7 +125,14 @@ struct File {
 pub struct CategoryView {
     key: String,
     name: String,
-    achievement: Option<String>,
+}
+
+/// `zone` absente : le succès demande tous les objets de la sorte.
+#[derive(Debug, PartialEq, Serialize)]
+pub struct LinkView {
+    achievement: String,
+    category: String,
+    zone: Option<String>,
 }
 
 #[derive(Debug, PartialEq, Serialize)]
@@ -141,6 +172,7 @@ pub struct MapView {
     note: Option<String>,
     plans: Vec<PlanView>,
     categories: Vec<CategoryView>,
+    links: Vec<LinkView>,
     zones: Vec<ZoneView>,
     points: Vec<PointView>,
     found: Found,
@@ -156,13 +188,20 @@ fn view(appid: u32, file: File, found: &Found) -> MapView {
     let first = file.plans.first().map(|p| p.key.clone()).unwrap_or_default();
     let plans: BTreeMap<String, String> = file.zones.iter().map(|(key, z)| (key.clone(), z.plan.clone().unwrap_or_else(|| first.clone()))).collect();
     let plan_of = |zone: &str| plans.get(zone).cloned().unwrap_or_default();
+    let links = file
+        .categories
+        .iter()
+        .filter_map(|c| Some(LinkView { achievement: c.achievement.clone()?, category: c.key.clone(), zone: None }))
+        .chain(file.links.into_iter().map(|l| LinkView { achievement: l.achievement, category: l.category, zone: l.zone }))
+        .collect();
     MapView {
         appid,
         checked: file.checked,
         credit: file.credit,
         note: file.note.map(Text::read),
         plans: file.plans.into_iter().map(|p| PlanView { key: p.key, name: p.name.read(), width: p.width, height: p.height }).collect(),
-        categories: file.categories.into_iter().map(|c| CategoryView { key: c.key, name: c.name.read(), achievement: c.achievement }).collect(),
+        categories: file.categories.into_iter().map(|c| CategoryView { key: c.key, name: c.name.read() }).collect(),
+        links,
         zones: file.zones.into_iter().map(|(key, z)| ZoneView { plan: plan_of(&key), key, name: z.name.read(), at: z.at }).collect(),
         points: file
             .points
@@ -267,6 +306,12 @@ mod tests {
                 text(&c.name, &c.key);
                 assert!(file.points.iter().any(|p| p.category == c.key), "{appid} {} : catégorie vide", c.key);
                 assert!(c.achievement.as_deref().is_none_or(crate::achievement_guides::api_name_ok), "{appid} {}", c.key);
+            }
+            let mut links = HashSet::new();
+            for l in &file.links {
+                assert!(links.insert((&l.achievement, &l.category, &l.zone)), "{appid} {} : lié deux fois", l.achievement);
+                assert!(crate::achievement_guides::api_name_ok(&l.achievement), "{appid} {}", l.achievement);
+                assert!(file.points.iter().any(|p| p.category == l.category && l.zone.as_ref().is_none_or(|z| p.zone == *z)), "{appid} {} : aucun point", l.achievement);
             }
             let plans: HashSet<&str> = file.plans.iter().map(|p| p.key.as_str()).collect();
             assert_eq!(plans.len(), file.plans.len(), "{appid} : carte en double");
