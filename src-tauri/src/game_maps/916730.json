@@ -1,0 +1,59 @@
+{
+  "checked": "2027-01-01",
+  "credit": "Gato Roboto © doinksoft, Devolver Digital",
+  "source": "https://github.com/Ravenmist-Games/Gato-Roboto-AP-Tracker",
+  "plans": [
+    {"key": "landing-site", "name": {"fr": "Landing Site", "en": "Landing Site"}, "width": 700, "height": 475},
+    {"key": "nexus", "name": {"fr": "Nexus", "en": "Nexus"}, "width": 700, "height": 475},
+    {"key": "aqueducts", "name": {"fr": "Aqueducts", "en": "Aqueducts"}, "width": 1000, "height": 452},
+    {"key": "heater-core", "name": {"fr": "Heater Core", "en": "Heater Core"}, "width": 950, "height": 475},
+    {"key": "ventilation", "name": {"fr": "Ventilation", "en": "Ventilation"}, "width": 700, "height": 600},
+    {"key": "incubator", "name": {"fr": "Incubator", "en": "Incubator"}, "width": 800, "height": 400}
+  ],
+  "categories": [
+    {"key": "healthkit", "achievement": "ACH_100PCT", "name": {"fr": "Kits de soins", "en": "Health Kits"}},
+    {"key": "cartridge", "achievement": "ACH_100PCT", "name": {"fr": "Cartouches", "en": "Cartridges"}},
+    {"key": "module", "name": {"fr": "Modules", "en": "Modules"}}
+  ],
+  "zones": {
+    "landing-site": {"fr": "Landing Site", "en": "Landing Site", "plan": "landing-site"},
+    "nexus": {"fr": "Nexus", "en": "Nexus", "plan": "nexus"},
+    "aqueducts": {"fr": "Aqueducts", "en": "Aqueducts", "plan": "aqueducts"},
+    "heater-core": {"fr": "Heater Core", "en": "Heater Core", "plan": "heater-core"},
+    "ventilation": {"fr": "Ventilation", "en": "Ventilation", "plan": "ventilation"},
+    "incubator": {"fr": "Incubator", "en": "Incubator", "plan": "incubator"}
+  },
+  "points": [
+    {"id": "b2832769", "category": "healthkit", "zone": "landing-site", "x": 0.14, "y": 0.3558, "name": {"fr": "Kit de soins", "en": "Health Kit"}},
+    {"id": "ac9ccebd", "category": "healthkit", "zone": "landing-site", "x": 0.9114, "y": 0.6884, "name": {"fr": "Kit de soins", "en": "Health Kit"}},
+    {"id": "b3601a7b", "category": "healthkit", "zone": "nexus", "x": 0.1486, "y": 0.6884, "name": {"fr": "Kit de soins", "en": "Health Kit"}},
+    {"id": "d3388fb2", "category": "healthkit", "zone": "nexus", "x": 0.91, "y": 0.6884, "name": {"fr": "Kit de soins", "en": "Health Kit"}},
+    {"id": "c0ffe97f", "category": "healthkit", "zone": "aqueducts", "x": 0.205, "y": 0.4403, "name": {"fr": "Kit de soins", "en": "Health Kit"}},
+    {"id": "f959c9ba", "category": "healthkit", "zone": "aqueducts", "x": 0.644, "y": 0.4403, "name": {"fr": "Kit de soins", "en": "Health Kit"}},
+    {"id": "a13d3b2d", "category": "healthkit", "zone": "heater-core", "x": 0.7421, "y": 0.3579, "name": {"fr": "Kit de soins", "en": "Health Kit"}},
+    {"id": "414c2d6c", "category": "healthkit", "zone": "heater-core", "x": 0.2158, "y": 0.6884, "name": {"fr": "Kit de soins", "en": "Health Kit"}},
+    {"id": "09aa8f36", "category": "healthkit", "zone": "ventilation", "x": 0.39, "y": 0.425, "name": {"fr": "Kit de soins", "en": "Health Kit"}},
+    {"id": "2906f117", "category": "healthkit", "zone": "incubator", "x": 0.8538, "y": 0.435, "name": {"fr": "Kit de soins", "en": "Health Kit"}},
+    {"id": "bd178065", "category": "cartridge", "zone": "landing-site", "x": 0.3071, "y": 0.5242, "name": {"fr": "Bark Cartridge", "en": "Bark Cartridge"}},
+    {"id": "f6aa3833", "category": "cartridge", "zone": "landing-site", "x": 0.9114, "y": 0.5242, "name": {"fr": "Nicotine Cartridge", "en": "Nicotine Cartridge"}},
+    {"id": "e02b2257", "category": "cartridge", "zone": "nexus", "x": 0.3814, "y": 0.6084, "name": {"fr": "Urine Cartridge", "en": "Urine Cartridge"}},
+    {"id": "42ba5cac", "category": "cartridge", "zone": "nexus", "x": 0.7929, "y": 0.6084, "name": {"fr": "Swamp Matcha Cartridge", "en": "Swamp Matcha Cartridge"}},
+    {"id": "fe568282", "category": "cartridge", "zone": "nexus", "x": 0.0886, "y": 0.6884, "name": {"fr": "Coffee Stain Cartridge", "en": "Coffee Stain Cartridge"}},
+    {"id": "7cdc5c2b", "category": "cartridge", "zone": "aqueducts", "x": 0.46, "y": 0.4403, "name": {"fr": "Port Cartridge", "en": "Port Cartridge"}},
+    {"id": "17fa8507", "category": "cartridge", "zone": "aqueducts", "x": 0.826, "y": 0.4403, "name": {"fr": "Starboard Cartridge", "en": "Starboard Cartridge"}},
+    {"id": "95d18a60", "category": "cartridge", "zone": "aqueducts", "x": 0.314, "y": 0.5221, "name": {"fr": "Goop Cartridge", "en": "Goop Cartridge"}},
+    {"id": "9612f256", "category": "cartridge", "zone": "heater-core", "x": 0.2158, "y": 0.44, "name": {"fr": "Meowtrix Cartridge", "en": "Meowtrix Cartridge"}},
+    {"id": "910885ec", "category": "cartridge", "zone": "heater-core", "x": 0.8221, "y": 0.6063, "name": {"fr": "Chewed Gum Cartridge", "en": "Chewed Gum Cartridge"}},
+    {"id": "89c2746d", "category": "cartridge", "zone": "heater-core", "x": 0.58, "y": 0.8568, "name": {"fr": "Virtual Cat Cartridge", "en": "Virtual Cat Cartridge"}},
+    {"id": "4d12913a", "category": "cartridge", "zone": "ventilation", "x": 0.8314, "y": 0.2933, "name": {"fr": "Gris Cartridge", "en": "Gris Cartridge"}},
+    {"id": "66dfce63", "category": "cartridge", "zone": "ventilation", "x": 0.2257, "y": 0.5567, "name": {"fr": "Grape Cartridge", "en": "Grape Cartridge"}},
+    {"id": "2f7d1bff", "category": "cartridge", "zone": "incubator", "x": 0.4225, "y": 0.435, "name": {"fr": "Tamagato Cartridge", "en": "Tamagato Cartridge"}},
+    {"id": "a3e59fd7", "category": "module", "zone": "landing-site", "x": 0.3614, "y": 0.2716, "name": {"fr": "Decoder", "en": "Decoder"}},
+    {"id": "e74a538e", "category": "module", "zone": "landing-site", "x": 0.3614, "y": 0.8547, "name": {"fr": "Missile", "en": "Missile"}},
+    {"id": "dfa49df8", "category": "module", "zone": "nexus", "x": 0.5586, "y": 0.8547, "name": {"fr": "Rebba", "en": "Rebba"}},
+    {"id": "63d26171", "category": "module", "zone": "aqueducts", "x": 0.936, "y": 0.7677, "name": {"fr": "Spin Jump", "en": "Spin Jump"}},
+    {"id": "a8ed14ec", "category": "module", "zone": "heater-core", "x": 0.0947, "y": 0.3579, "name": {"fr": "Coolant", "en": "Coolant"}},
+    {"id": "bb541c23", "category": "module", "zone": "heater-core", "x": 0.5, "y": 0.44, "name": {"fr": "Phase", "en": "Phase"}},
+    {"id": "25fa520e", "category": "module", "zone": "ventilation", "x": 0.8871, "y": 0.6233, "name": {"fr": "Bigshot", "en": "Bigshot"}}
+  ]
+}

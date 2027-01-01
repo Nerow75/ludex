@@ -8,6 +8,8 @@ use std::collections::{BTreeMap, BTreeSet, HashSet};
 use tauri::{AppHandle, Manager};
 
 const FILES: &[(u32, &str)] = &[
+    (2_280, include_str!("game_maps/2280.json")),
+    (2_310, include_str!("game_maps/2310.json")),
     (15_700, include_str!("game_maps/15700.json")),
     (15_710, include_str!("game_maps/15710.json")),
     (22_380, include_str!("game_maps/22380.json")),
@@ -23,6 +25,7 @@ const FILES: &[(u32, &str)] = &[
     (367_520, include_str!("game_maps/367520.json")),
     (368_340, include_str!("game_maps/368340.json")),
     (377_160, include_str!("game_maps/377160.json")),
+    (387_290, include_str!("game_maps/387290.json")),
     (395_620, include_str!("game_maps/395620.json")),
     (400_910, include_str!("game_maps/400910.json")),
     (446_840, include_str!("game_maps/446840.json")),
@@ -30,12 +33,17 @@ const FILES: &[(u32, &str)] = &[
     (504_230, include_str!("game_maps/504230.json")),
     (526_870, include_str!("game_maps/526870.json")),
     (566_540, include_str!("game_maps/566540.json")),
+    (743_890, include_str!("game_maps/743890.json")),
     (757_310, include_str!("game_maps/757310.json")),
     (813_630, include_str!("game_maps/813630.json")),
+    (835_430, include_str!("game_maps/835430.json")),
+    (916_730, include_str!("game_maps/916730.json")),
     (969_990, include_str!("game_maps/969990.json")),
     (990_080, include_str!("game_maps/990080.json")),
     (1_030_300, include_str!("game_maps/1030300.json")),
     (1_046_400, include_str!("game_maps/1046400.json")),
+    (1_086_940, include_str!("game_maps/1086940.json")),
+    (1_150_690, include_str!("game_maps/1150690.json")),
     (1_174_180, include_str!("game_maps/1174180.json")),
     (1_203_620, include_str!("game_maps/1203620.json")),
     (1_231_880, include_str!("game_maps/1231880.json")),
@@ -50,15 +58,19 @@ const FILES: &[(u32, &str)] = &[
     (1_562_430, include_str!("game_maps/1562430.json")),
     (1_623_730, include_str!("game_maps/1623730.json")),
     (1_643_320, include_str!("game_maps/1643320.json")),
+    (1_798_010, include_str!("game_maps/1798010.json")),
+    (1_798_020, include_str!("game_maps/1798020.json")),
     (1_799_840, include_str!("game_maps/1799840.json")),
     (1_869_290, include_str!("game_maps/1869290.json")),
     (1_962_700, include_str!("game_maps/1962700.json")),
+    (1_998_340, include_str!("game_maps/1998340.json")),
     (2_080_690, include_str!("game_maps/2080690.json")),
     (2_107_550, include_str!("game_maps/2107550.json")),
     (2_230_650, include_str!("game_maps/2230650.json")),
     (2_420_110, include_str!("game_maps/2420110.json")),
     (2_661_300, include_str!("game_maps/2661300.json")),
     (2_763_670, include_str!("game_maps/2763670.json")),
+    (3_286_930, include_str!("game_maps/3286930.json")),
     (3_599_690, include_str!("game_maps/3599690.json")),
     (4_249_100, include_str!("game_maps/4249100.json")),
     (4_249_110, include_str!("game_maps/4249110.json")),
@@ -66,7 +78,14 @@ const FILES: &[(u32, &str)] = &[
 ];
 
 /// Le même jeu vendu sous un autre appid : sa carte est celle du second.
-const SAME: &[(u32, u32)] = &[(12_100, 1_546_970), (12_110, 1_546_990), (12_120, 1_547_000), (3_240_220, 271_590)];
+const SAME: &[(u32, u32)] = &[
+    (12_100, 1_546_970),
+    (12_110, 1_546_990),
+    (12_120, 1_547_000),
+    (3_240_220, 271_590),
+    (2_300, 2_280),
+    (2_390, 3_286_930),
+];
 
 pub const MAX_FOUND: usize = 5000;
 const ID_LEN: usize = 8;

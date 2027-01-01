@@ -52,29 +52,41 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 | `234900.json` | Anodyne | © Analgesic Productions | [palex00/anodyne-ap-tracker](https://github.com/palex00/anodyne-ap-tracker) | MIT, `Copyright (c) 2024 palex00` |
 | `2763670.json` | Arctic Eggs | © The Water Museum, CRITICAL REFLEX | [Rikiki87/ArcticEggs_Poptracker](https://github.com/Rikiki87/ArcticEggs_Poptracker) | GPL-3.0, Rikiki87 |
 | `1046400.json` | Astalon: Tears of the Earth | © LABS Works, DANGEN Entertainment | [Ouro-dev/astalon-poptracker](https://github.com/Ouro-dev/astalon-poptracker) | MIT, `Copyright (c) 2024 Ouro` |
+| `1086940.json` | Baldur's Gate 3 | © Larian Studios, Wizards of the Coast | [jeditobe1/bg3-ap-tracker](https://github.com/jeditobe1/bg3-ap-tracker) | MIT, `Copyright (c) 2026 BG3 AP community` |
 | `504230.json` | Celeste | © Maddy Makes Games Inc., Extremely OK Games, Ltd. | [seto10987/Celeste-AP-Tracker](https://github.com/seto10987/Celeste-AP-Tracker) | MIT, `Copyright (c) 2023 seto10987` |
 | `368340.json` | CrossCode | © Radical Fish Games, Deck13 | [lurch9229/CrossCode-Poptracker-AP](https://github.com/lurch9229/CrossCode-Poptracker-AP) | MIT, `Copyright (c) 2023 lurch9229` |
 | `1342490.json` | DAEMON X MACHINA: TITANIC SCION | © Marvelous Inc. | [ryoma-yama/daemonxmachina-titanicscion-interactive-map](https://github.com/ryoma-yama/daemonxmachina-titanicscion-interactive-map) | MIT, `Copyright (c) 2025 RyomaY` |
+| `2280.json` | DOOM + DOOM II | © id Software, Bethesda Softworks | [Ozone31/doom-ap-tracker](https://github.com/Ozone31/doom-ap-tracker) | MIT, `Copyright (c) 2024 Owen Douglass` ; DOOM II : [Ozone31/doomii-ap-tracker](https://github.com/Ozone31/doomii-ap-tracker), même mention |
 | `1562430.json` | DREDGE | © Black Salt Games, Team17 | [Fedjoyd/DREDGE-pack-poptracker](https://github.com/Fedjoyd/DREDGE-pack-poptracker) | MIT, `Copyright (c) 2025 Stripes007` |
 | `1369630.json` | ENDER LILIES: Quietus of the Knights | © Binary Haze Interactive, Adglobe, Live Wire | [ALLIA12/ender-lilies-compass](https://github.com/ALLIA12/ender-lilies-compass) | MIT, `Copyright (c) 2026 ALLIA12` |
 | `1203620.json` | Enshrouded | © Keen Games GmbH | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps) | GPL-3.0, HYPExMon5ter |
 | `377160.json` | Fallout 4 | © Bethesda Softworks | [ZippyParakeet097/commonwealth-survey](https://github.com/ZippyParakeet097/commonwealth-survey) | MIT, `Copyright (c) 2026 ZippyParakeet097` ; figurines : [Madden-debug/Fallout-4-Interactive-POI-Map](https://github.com/Madden-debug/Fallout-4-Interactive-POI-Map), `Copyright (c) 2020 Jake Dennison` |
 | `22380.json` | Fallout: New Vegas | © Bethesda Softworks, Obsidian Entertainment | [srt4rulez/fallout-new-vegas-interactive-map](https://github.com/srt4rulez/fallout-new-vegas-interactive-map) | MIT, `Copyright (c) 2020 Jake Dennison` |
 | `3599690.json` | Funi Raccoon Game | © Crayon, Kit, The Crayon Eating Company | [Jeffdev-Archipelago-Implementations/FuniRaccoonPopTracker](https://github.com/Jeffdev-Archipelago-Implementations/FuniRaccoonPopTracker) | MIT, `Copyright (c) 2025 Stripes007, Jeffdev` |
+| `916730.json` | Gato Roboto | © doinksoft, Devolver Digital | [Ravenmist-Games/Gato-Roboto-AP-Tracker](https://github.com/Ravenmist-Games/Gato-Roboto-AP-Tracker) | MIT, `Copyright (c) 2025 Nick Ryan` |
 | `1546970.json` | Grand Theft Auto III | © Rockstar Games | [jeanropke/GTA3Map](https://github.com/jeanropke/GTA3Map) | domaine public (Unlicense) |
 | `271590.json` | Grand Theft Auto V | © Rockstar Games | [rootBrz/collectibles-on-map-gta-5](https://github.com/rootBrz/collectibles-on-map-gta-5) | LGPL-2.1, rootBrz |
 | `1547000.json` | Grand Theft Auto: San Andreas | © Rockstar Games | [Flentric/SA.MapCollectibles](https://github.com/Flentric/SA.MapCollectibles) | MIT, `Copyright (c) 2026 Flentric` |
 | `1546990.json` | Grand Theft Auto: Vice City | © Rockstar Games | [Kryen112/GTAVC_AP_Poptracker](https://github.com/Kryen112/GTAVC_AP_Poptracker) | MIT, `Copyright (c) 2026 Kryen (Kryen112)` |
 | `2661300.json` | Grounded 2 | © Microsoft, Obsidian Entertainment, Eidos-Montréal | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps) | GPL-3.0, HYPExMon5ter |
 | `1231880.json` | Haiku, the Robot | © Mister Morris Games | [wildryce/arcadia-interactive-map](https://github.com/wildryce/arcadia-interactive-map) | MIT, `Copyright (c) 2022 Bryce` |
+| `3286930.json` | Heretic | © Raven Software, id Software | [Forsaken-angel/heretic-ap-tracker](https://github.com/Forsaken-angel/heretic-ap-tracker) | MIT, `Copyright (c) 2023 Forsaken-angel` |
 | `367520.json` | Hollow Knight | © Team Cherry | [master-cheaf117/Hollow-Knight-Poptracker](https://github.com/master-cheaf117/Hollow-Knight-Poptracker) | GPL-3.0, master-cheaf117 (positions : Br00ge/HollowKnight-EmoTracker) |
 | `2420110.json` | Horizon Forbidden West | © Sony Interactive Entertainment | [ZwillingTsuin/hfw-collectibles-tracker](https://github.com/ZwillingTsuin/hfw-collectibles-tracker) | GPL-3.0, ZwillingTsuin |
 | `395620.json` | Ittle Dew 2+ | © Ludosity | [arborelia/ittledew2-poptracker](https://github.com/arborelia/ittledew2-poptracker) | MIT, `Copyright (c) 2024 arborelia` |
 | `110800.json` | L.A. Noire | © Rockstar Games | [YuriaC/l.a.-noire-interactive-map](https://github.com/YuriaC/l.a.-noire-interactive-map) | MIT, `Copyright (c) 2025 YJ` |
+| `835430.json` | La-Mulana 2 | © NIGORO, Playism | [Crownmuri/LaMulana2AP-PopTracker](https://github.com/Crownmuri/LaMulana2AP-PopTracker) | MIT, `Copyright (c) [year] [fullname] (laissé vide par Crownmuri)` |
+| `1998340.json` | Labyrinth of Galleria: The Moon Society | © Nippon Ichi Software, NIS America | [Asterixyz101/labyrinth-of-galleria-poptracker](https://github.com/Asterixyz101/labyrinth-of-galleria-poptracker) | MIT, `Copyright (c) 2025 Asterixyz101` |
 | `566540.json` | Labyrinth of Refrain: Coven of Dusk | © Nippon Ichi Software, NIS America | [Asterixyz101/labyrinth-of-refrain-poptracker](https://github.com/Asterixyz101/labyrinth-of-refrain-poptracker) | MIT, `Copyright (c) 2025 Asterixyz101` |
+| `1798010.json` | Mega Man Battle Network 3 (Legacy Collection) | © Capcom | [MisterIbis/MMBN3_AP_Tracker](https://github.com/MisterIbis/MMBN3_AP_Tracker) | MIT, `Copyright (c) 2022-2023 MisterIbis` |
+| `1798020.json` | Mega Man Battle Network 6 (Legacy Collection 2) | © Capcom | [ikolipse/mmbn6-poptracker](https://github.com/ikolipse/mmbn6-poptracker) | MIT, `Copyright (c) 2025 Stripes007` |
+| `743890.json` | Mega Man X4 (Legacy Collection) | © Capcom | [l337f00l/mega-man-x4-ap-poptracker](https://github.com/l337f00l/mega-man-x4-ap-poptracker) | MIT, `Copyright (c) 2024 StripesOO7 and l337f00l` |
 | `15710.json` | Oddworld: Abe’s Exoddus | © Oddworld Inhabitants | [RetroAtlas/OddworldMap](https://github.com/RetroAtlas/OddworldMap) | GPL-3.0, mariobob |
 | `15700.json` | Oddworld: Abe’s Oddysee | © Oddworld Inhabitants | [RetroAtlas/OddworldMap](https://github.com/RetroAtlas/OddworldMap) | GPL-3.0, mariobob |
+| `1150690.json` | OMORI | © OMOCAT, PLAYISM | [lurch9229/Omori-Poptracker-AP](https://github.com/lurch9229/Omori-Poptracker-AP) | MIT, `Copyright (c) 2024 lurch9229` |
+| `387290.json` | Ori and the Blind Forest: Definitive Edition | © Moon Studios, Xbox Game Studios | [5ully/OriDETracker](https://github.com/5ully/OriDETracker) | MIT, `Copyright (c) 2024 5ully_` |
 | `1623730.json` | Palworld | © Pocketpair, Inc. | [dev-null-sec/palpagos-atlas](https://github.com/dev-null-sec/palpagos-atlas) | MIT, `Copyright (c) 2026 dev-null-sec (Palpagos Atlas Contributors)` |
+| `2310.json` | Quake | © id Software | [TechnicallyTrent/quake1-multiworld-poptracker](https://github.com/TechnicallyTrent/quake1-multiworld-poptracker) | MIT, `Copyright (c) 2026 Trent` |
 | `1799840.json` | Queen’s Domain | © Freshly Baked Games, Future Friends Games | [culk/queens-domain-poptracker-pack](https://github.com/culk/queens-domain-poptracker-pack) | MIT, `Copyright (c) 2026 culk` |
 | `400910.json` | Rabi-Ribi | © CreSpirit, GemaYue, Sekai Project | [lurch9229/rabi-ribi-tracker](https://github.com/lurch9229/rabi-ribi-tracker) | MIT, `Copyright (c) 2024 lurch9229` |
 | `312520.json` | Rain World | © Videocult | [antonenkoo/rain-world-map](https://github.com/antonenkoo/rain-world-map) | domaine public (CC0-1.0) |
