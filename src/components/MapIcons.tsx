@@ -497,6 +497,8 @@ const SAME: Record<string, string> = {
   match: "fireworks",
   squirrel: "beast",
   telephone: "radio",
+  artifact: "relic",
+  perk: "potion",
   ...Object.fromEntries(["lifmunk", "lamball", "pengullet", "munchill", "rooby", "herbil", "tanzee", "depresso", "cattiva", "lunaris", "relaxaurus", "yakumo"].map((k) => [k, "effigy"])),
 };
 
