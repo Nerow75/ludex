@@ -175,8 +175,12 @@ function MapCanvas({ state: { map, found, saved, tick, look }, title, plan, poin
   const text = t.fiche.map;
   const host = useRef<HTMLDivElement>(null);
   const card = useRef<HTMLDivElement>(null);
+  const layer = useRef<HTMLDivElement>(null);
+  const marks = useRef<{ el: HTMLElement; point: MapPoint }[]>([]);
+  const [icons, setIcons] = useState(false);
   const view = useRef<View | null>(null);
   const box = useRef({ w: 0, h: 0 });
+  const drawn = useRef<object | null>(null);
   const moved = useRef(false);
   const drag = useRef<{ x: number; y: number; from: View; on: boolean } | null>(null);
   const pressing = useRef(false);
@@ -192,27 +196,32 @@ function MapCanvas({ state: { map, found, saved, tick, look }, title, plan, poin
   shown.current = { byId, chosen };
   const framed = mini ? points : map.points.filter((p) => p.plan === plan);
 
-  /** Pose la vue dans des variables CSS : déplacer la carte ne redessine rien dans React. */
+  /** Déplacer la carte ne bouge que le calque : ni React ni les points ne sont relus. Un zoom change leurs variables. */
   const apply = (next: View, smooth = false) => {
     const el = host.current;
     if (!el) return;
+    const zoomed = view.current?.s !== next.s || drawn.current !== world;
+    drawn.current = world;
     view.current = next;
     el.classList.toggle("is-smooth", smooth);
     el.classList.toggle("is-far", next.s < 0.3);
-    el.style.setProperty("--mx", `${next.x}px`);
-    el.style.setProperty("--my", `${next.y}px`);
-    el.style.setProperty("--ms", String(next.s));
-    el.style.setProperty("--mw", `${world.w * next.s}px`);
-    el.style.setProperty("--mh", `${world.h * next.s}px`);
+    const sheet = layer.current!;
+    sheet.style.translate = `${next.x}px ${next.y}px`;
+    if (zoomed) {
+      sheet.style.setProperty("--ms", String(next.s));
+      sheet.style.setProperty("--mw", `${world.w * next.s}px`);
+      sheet.style.setProperty("--mh", `${world.h * next.s}px`);
+    }
     // Un point hors de la carte ne doit être atteint ni par les flèches, ni par la manette.
     let inside = 0;
-    for (const pt of el.querySelectorAll<HTMLElement>(".gmap__pt")) {
-      const p = shown.current.byId.get(pt.dataset.point!);
-      const on = p !== undefined && isShown(p, next, box.current, world);
-      pt.toggleAttribute("data-off", !on);
+    for (const mark of marks.current) {
+      const on = isShown(mark.point, next, box.current, world);
+      mark.el.toggleAttribute("data-off", !on);
       if (on) inside += 1;
     }
-    el.classList.toggle("is-crowded", crowded(inside, mini ? 24 : 30, next, box.current, world));
+    const dense = crowded(inside, mini ? 24 : 30, next, box.current, world);
+    el.classList.toggle("is-crowded", dense);
+    if (!dense) setIcons(true);
     const at = shown.current.chosen && placeOf(shown.current.chosen, next, world);
     const c = card.current;
     if (!at || !c || box.current.w < NARROW) return;
@@ -233,6 +242,10 @@ function MapCanvas({ state: { map, found, saved, tick, look }, title, plan, poin
     const center = chosen ? placeOf(chosen, view.current, world) : { x: box.current.w / 2, y: box.current.h / 2 };
     apply(zoomAt(view.current, factor, at ?? center, box.current, world), smooth);
   };
+
+  useLayoutEffect(() => {
+    marks.current = [...layer.current!.querySelectorAll<HTMLElement>(".gmap__pt")].map((el) => ({ el, point: byId.get(el.dataset.point!)! }));
+  }, [byId]);
 
   useLayoutEffect(() => {
     const el = host.current!;
@@ -358,48 +371,50 @@ function MapCanvas({ state: { map, found, saved, tick, look }, title, plan, poin
         close();
       }}
     >
-      <img className="gmap__img" src={mapImage(map.appid, shownPlan.key)} width={world.w} height={world.h} alt="" draggable={false} />
-      {map.zones.map((z) => z.plan === plan && z.at && <span key={z.key} className="gmap__zone" aria-hidden style={{ "--px": z.at[0], "--py": z.at[1] } as CSSProperties}>{z.name}</span>)}
-      {points.map((p) => {
-        const done = found.has(p.id);
-        return (
-          <button
-            key={p.id}
-            type="button"
-            className={`gmap__pt ${done ? "is-found" : ""} ${chosen?.id === p.id ? "is-picked" : ""}`}
-            data-nav
-            data-point={p.id}
-            tabIndex={p.id === first ? 0 : -1}
-            aria-expanded={chosen?.id === p.id}
-            aria-label={text.point(p.name, zones.get(p.zone) ?? "", done)}
-            title={saved.has(p.id) ? `${p.name}\n${text.saved}` : text.hint(p.name, done)}
-            style={{ "--px": p.x, "--py": p.y } as CSSProperties}
-            onFocus={() => {
-              if (pressing.current || !view.current) return;
-              const next = bringIn(view.current, p, box.current, world);
-              if (next === view.current) return;
-              moved.current = true;
-              apply(next, true);
-            }}
-            onContextMenu={(e) => {
-              e.preventDefault();
-              e.stopPropagation();
-              if (Date.now() - keyMarkAt.current < KEY_MENU_ECHO) return;
-              quickMark(p, false);
-            }}
-            onKeyDown={(e) => {
-              if (e.key !== "ContextMenu" && !(e.shiftKey && e.key === "F10")) return;
-              e.preventDefault();
-              e.stopPropagation();
-              keyMarkAt.current = Date.now();
-              if (!e.repeat) quickMark(p, true);
-            }}
-            onClick={(e) => setPicked(chosen?.id === p.id ? null : { id: p.id, keys: e.detail === 0 })}
-          >
-            <MapIcon kind={done ? "found" : p.category} />
-          </button>
-        );
-      })}
+      <div ref={layer} className="gmap__layer">
+        <img className="gmap__img" src={mapImage(map.appid, shownPlan.key)} width={world.w} height={world.h} alt="" draggable={false} />
+        {map.zones.map((z) => z.plan === plan && z.at && <span key={z.key} className="gmap__zone" aria-hidden style={{ "--px": z.at[0], "--py": z.at[1] } as CSSProperties}>{z.name}</span>)}
+        {points.map((p) => {
+          const done = found.has(p.id);
+          return (
+            <button
+              key={p.id}
+              type="button"
+              className={`gmap__pt ${done ? "is-found" : ""} ${chosen?.id === p.id ? "is-picked" : ""}`}
+              data-nav
+              data-point={p.id}
+              tabIndex={p.id === first ? 0 : -1}
+              aria-expanded={chosen?.id === p.id}
+              aria-label={text.point(p.name, zones.get(p.zone) ?? "", done)}
+              title={saved.has(p.id) ? `${p.name}\n${text.saved}` : text.hint(p.name, done)}
+              style={{ "--px": p.x, "--py": p.y } as CSSProperties}
+              onFocus={() => {
+                if (pressing.current || !view.current) return;
+                const next = bringIn(view.current, p, box.current, world);
+                if (next === view.current) return;
+                moved.current = true;
+                apply(next, true);
+              }}
+              onContextMenu={(e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                if (Date.now() - keyMarkAt.current < KEY_MENU_ECHO) return;
+                quickMark(p, false);
+              }}
+              onKeyDown={(e) => {
+                if (e.key !== "ContextMenu" && !(e.shiftKey && e.key === "F10")) return;
+                e.preventDefault();
+                e.stopPropagation();
+                keyMarkAt.current = Date.now();
+                if (!e.repeat) quickMark(p, true);
+              }}
+              onClick={(e) => setPicked(chosen?.id === p.id ? null : { id: p.id, keys: e.detail === 0 })}
+            >
+              {icons && <MapIcon kind={done ? "found" : p.category} />}
+            </button>
+          );
+        })}
+      </div>
       {chosen && (
         <div ref={card} className="gmap__card" role="group" aria-label={chosen.name}>
           {near && (
