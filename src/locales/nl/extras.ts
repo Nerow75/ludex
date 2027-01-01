@@ -217,7 +217,7 @@ export default {
     errorTitle: "Vitrine niet beschikbaar",
     errorText: "De prestaties konden niet worden gelezen. Probeer het opnieuw na een nieuwe scan (F5)",
     emptyTitle: "Nog geen prestaties",
-    emptyText: "Prestaties van Steam-games die je hebt gestart, en van GOG-games als je bent ingelogd op je GOG-account, verschijnen hier",
+    emptyText: "Prestaties van Steam-games die je hebt gestart, en van GOG- of Epic-games als je daar bent ingelogd, verschijnen hier",
     title: "Vitrine",
     unlocked: "Prestaties ontgrendeld",
     progress: "Voortgang",

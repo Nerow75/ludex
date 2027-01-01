@@ -134,6 +134,7 @@ export default {
     notDetected: "bulunamadı",
   },
   bar: {
+    allLaunchers: "Tüm başlatıcılara dön",
     results: "Sonuçlar",
     renameLabel: (name: string) => `“${name}” için yeni ad`,
     steamCollection: "Steam'den okunan koleksiyon, yalnızca Steam'de değiştirilebilir",

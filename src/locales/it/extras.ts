@@ -213,7 +213,7 @@ export default {
     errorTitle: "Vetrina non disponibile",
     errorText: "Impossibile leggere gli achievement. Riprova dopo una nuova scansione (F5)",
     emptyTitle: "Ancora nessun achievement",
-    emptyText: "Gli achievement dei giochi di Steam che hai avviato, e quelli dei giochi di GOG se l'account GOG è collegato, compariranno qui",
+    emptyText: "Gli achievement dei giochi di Steam che hai avviato, e quelli dei giochi di GOG o Epic se il relativo account è collegato, compariranno qui",
     title: "Vetrina",
     unlocked: "Achievement sbloccati",
     progress: "Progressi",

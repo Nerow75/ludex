@@ -181,7 +181,7 @@ export default {
     longest: "Längste Session",
     fromTo: (day: string, from: string, to: string) => `${day}, ${from} bis ${to} Uhr`,
     achievements: (year: string) => `Freigeschaltete Errungenschaften ${year}`,
-    achievementsNote: "Das ganze Jahr über, laut Steam und GOG",
+    achievementsNote: "Das ganze Jahr über, laut Steam, GOG und Epic",
     rarest: "Die seltenste",
     perfect: (n: number) => `${count(n, "Spiel", "Spiele")} zu 100 % abgeschlossen`,
     facts: {
@@ -225,7 +225,7 @@ export default {
     hoursChart: "Von Ludex erfasste Spielzeit pro Monat",
     hoursEmpty: "Ludex hat noch keine Sessions erfasst: Bekannt sind nur die Zeiten der Launcher.",
     unlocks: "Errungenschaften pro Monat",
-    unlocksSource: (achievements: string) => `Von Steam und GOG gespeicherte Freischaltdaten: ${achievements} in 12 Monaten.`,
+    unlocksSource: (achievements: string) => `Von Steam, GOG und Epic gespeicherte Freischaltdaten: ${achievements} in 12 Monaten.`,
     unlocksChart: "Freigeschaltete Errungenschaften pro Monat",
     top: "Meistgespielt",
     topEmpty: "Keine Spiele mit bekannter Spielzeit.",

@@ -209,7 +209,7 @@ export default {
     errorTitle: "展柜不可用",
     errorText: "无法读取成就。请重新扫描 (F5) 后再试",
     emptyTitle: "还没有成就",
-    emptyText: "你启动过的 Steam 游戏的成就，以及登录 GOG 账户后 GOG 游戏的成就，都会显示在这里",
+    emptyText: "你启动过的 Steam 游戏的成就，以及登录对应账户后 GOG 或 Epic 游戏的成就，都会显示在这里",
     title: "展柜",
     unlocked: "已解锁成就",
     progress: "进度",

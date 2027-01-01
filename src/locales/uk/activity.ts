@@ -184,7 +184,7 @@ export default {
     longest: "Найдовша сесія",
     fromTo: (day: string, from: string, to: string) => `${day}, з ${from} до ${to}`,
     achievements: (year: string) => `Здобуті досягнення за ${year} рік`,
-    achievementsNote: "За весь рік, за даними Steam і GOG",
+    achievementsNote: "За весь рік, за даними Steam, GOG та Epic",
     rarest: "Найрідкісніше",
     perfect: (n: number) => `${num(n)} ${pl(n, { one: "гру", few: "гри", many: "ігор", other: "гри" })} пройдено на 100%`,
     facts: {
@@ -228,7 +228,7 @@ export default {
     hoursChart: "Час у грі за місяцями, за даними Ludex",
     hoursEmpty: "Ludex ще не відстежив жодної сесії: відомий лише час із лаунчерів.",
     unlocks: "Досягнення за місяцями",
-    unlocksSource: (achievements: string) => `Дати здобуття зберігають Steam і GOG: ${achievements} за 12 місяців.`,
+    unlocksSource: (achievements: string) => `Дати здобуття зберігають Steam, GOG та Epic: ${achievements} за 12 місяців.`,
     unlocksChart: "Здобуті досягнення за місяцями",
     top: "Найбільше грали",
     topEmpty: "Немає ігор із відомим часом.",

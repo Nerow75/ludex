@@ -134,6 +134,7 @@ export default {
     notDetected: "未偵測到",
   },
   bar: {
+    allLaunchers: "返回所有啟動器",
     results: "結果",
     renameLabel: (name: string) => `「${name}」的新名稱`,
     steamCollection: "這個收藏集是從 Steam 讀取的，只能在 Steam 中變更",

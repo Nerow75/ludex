@@ -212,7 +212,7 @@ export default {
     errorTitle: "Vitrine indisponível",
     errorText: "Não foi possível ler as conquistas. Tente de novo depois de atualizar a biblioteca (F5)",
     emptyTitle: "Nenhuma conquista ainda",
-    emptyText: "As conquistas dos jogos da Steam que você já iniciou, e as dos jogos da GOG com a sua conta GOG conectada, vão aparecer aqui",
+    emptyText: "As conquistas dos jogos da Steam que você já iniciou, e as dos jogos da GOG ou da Epic com a conta conectada, vão aparecer aqui",
     title: "Vitrine",
     unlocked: "Conquistas desbloqueadas",
     progress: "Progresso",

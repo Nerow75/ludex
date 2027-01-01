@@ -134,6 +134,7 @@ export default {
     notDetected: "nem észlelhető",
   },
   bar: {
+    allLaunchers: "Vissza az összes indítóhoz",
     results: "Találatok",
     renameLabel: (name: string) => `A gyűjtemény új neve („${name}”)`,
     steamCollection: "A Steamből beolvasott gyűjtemény, csak a Steamben módosítható",

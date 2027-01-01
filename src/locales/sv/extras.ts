@@ -217,7 +217,7 @@ export default {
     errorTitle: "Troféskåpet är inte tillgängligt",
     errorText: "Prestationerna kunde inte läsas. Försök igen efter en ny genomsökning (F5)",
     emptyTitle: "Inga prestationer än",
-    emptyText: "Prestationer från Steam-spel du har startat, och från GOG-spel när du är inloggad på ditt GOG-konto, visas här",
+    emptyText: "Prestationer från Steam-spel du har startat, och från GOG- eller Epic-spel när du är inloggad där, visas här",
     title: "Troféskåp",
     unlocked: "Upplåsta prestationer",
     progress: "Framsteg",

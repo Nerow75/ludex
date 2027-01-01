@@ -183,7 +183,7 @@ export default {
     longest: "Nejdelší relace",
     fromTo: (day: string, from: string, to: string) => `${day}, od ${from} do ${to}`,
     achievements: (year: string) => `Achievementy odemčené v roce ${year}`,
-    achievementsNote: "Za celý rok, podle Steamu a GOG",
+    achievementsNote: "Za celý rok, podle Steamu, GOG a Epicu",
     rarest: "Nejvzácnější",
     perfect: (n: number) => `${num(n)} ${pl(n, { one: "hra dokončená", few: "hry dokončené", other: "her dokončených" })} na 100 %`,
     facts: {
@@ -227,7 +227,7 @@ export default {
     hoursChart: "Herní doba naměřená Ludexem po měsících",
     hoursEmpty: "Ludex zatím nesledoval žádnou relaci: známé jsou jen časy z launcherů.",
     unlocks: "Achievementy po měsících",
-    unlocksSource: (achievements: string) => `Data odemčení uložená ve Steamu a GOG: ${achievements} za 12 měsíců.`,
+    unlocksSource: (achievements: string) => `Data odemčení uložená ve Steamu, GOG a Epicu: ${achievements} za 12 měsíců.`,
     unlocksChart: "Achievementy odemčené po měsících",
     top: "Nejhranější",
     topEmpty: "Žádné hry se známou herní dobou.",

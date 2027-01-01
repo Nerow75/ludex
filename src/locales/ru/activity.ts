@@ -182,7 +182,7 @@ export default {
     longest: "Самая длинная сессия",
     fromTo: (day: string, from: string, to: string) => `${day}, с ${from} до ${to}`,
     achievements: (year: string) => `Достижения, полученные в ${year} году`,
-    achievementsNote: "За весь год, по данным Steam и GOG",
+    achievementsNote: "За весь год, по данным Steam, GOG и Epic",
     rarest: "Самое редкое",
     perfect: (n: number) => `${count(n, "игра пройдена", "игры пройдены", "игр пройдено")} на 100%`,
     facts: {
@@ -226,7 +226,7 @@ export default {
     hoursChart: "Время в игре по данным Ludex по месяцам",
     hoursEmpty: "Ludex ещё не записал ни одной сессии: известно только время из лаунчеров.",
     unlocks: "Достижения по месяцам",
-    unlocksSource: (achievements: string) => `Даты получения из Steam и GOG: ${achievements} за 12 месяцев.`,
+    unlocksSource: (achievements: string) => `Даты получения из Steam, GOG и Epic: ${achievements} за 12 месяцев.`,
     unlocksChart: "Полученные достижения по месяцам",
     top: "Больше всего играли",
     topEmpty: "Нет игр с известным временем.",

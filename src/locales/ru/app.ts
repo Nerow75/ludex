@@ -136,6 +136,7 @@ export default {
     notDetected: "не найдено",
   },
   bar: {
+    allLaunchers: "Вернуться ко всем лаунчерам",
     results: "Результаты",
     renameLabel: (name: string) => `Новое название для «${name}»`,
     steamCollection: "Коллекция из Steam, изменить её можно только в Steam",
