@@ -49,6 +49,7 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 | Fichier | Jeu | Droits sur les noms | Positions | Licence et mention |
 |---|---|---|---|---|
 | `253230.json` | A Hat in Time | © Gears for Breakfast | [Mysteryem/HatInTimeRando-Poptracker](https://github.com/Mysteryem/HatInTimeRando-Poptracker) | MIT, `Copyright (c) 2024 Fouton` |
+| `813230.json` | ANIMAL WELL | © Shared Memory | [Silverfeelin/AnimalWell-Helper](https://github.com/Silverfeelin/AnimalWell-Helper) | MIT, `Copyright (c) 2024 Silverfeelin` |
 | `234900.json` | Anodyne | © Analgesic Productions | [palex00/anodyne-ap-tracker](https://github.com/palex00/anodyne-ap-tracker) | MIT, `Copyright (c) 2024 palex00` |
 | `500810.json` | Arcanum: Of Steamworks and Magick Obscura | © Troika Games, Activision | [ChristopheMaestro/ArcanumMapExplorer](https://github.com/ChristopheMaestro/ArcanumMapExplorer) | GPL-3.0, ChristopheMaestro |
 | `2763670.json` | Arctic Eggs | © The Water Museum, CRITICAL REFLEX | [Rikiki87/ArcticEggs_Poptracker](https://github.com/Rikiki87/ArcticEggs_Poptracker) | GPL-3.0, Rikiki87 |
@@ -57,6 +58,7 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 | `1478500.json` | Big Walk | © House House, Panic | [tyrope/BigWalkPoptracker](https://github.com/tyrope/BigWalkPoptracker) | MIT, `Copyright (c) 2026 Tyrope` |
 | `2358720.json` | Black Myth: Wukong | © Game Science | [jaskang/wukong-minimap](https://github.com/jaskang/wukong-minimap) | Apache-2.0, jaskang, texte dans `LICENCE-APACHE-2.0.txt` ; noms anglais de [ltkien0105/black-myth-wukong-save-editor](https://github.com/ltkien0105/black-myth-wukong-save-editor) (MIT, `Copyright (c) 2026 ltkien0105`) et [GlossMod/GlossTrainer](https://github.com/GlossMod/GlossTrainer) (GPL-3.0) |
 | `692850.json` | Bloodstained: Ritual of the Night | © ArtPlay, 505 Games | [Lakifume/True-Randomization](https://github.com/Lakifume/True-Randomization) | MIT, `Copyright (c) 2025 Lakifume` ; places dans les salles de [louh/bloodstained-map](https://github.com/louh/bloodstained-map) (GPL-3.0) |
+| `1321440.json` | Cassette Beasts | © Bytten Studio | [sitskin/apCassetteBeasts](https://github.com/sitskin/apCassetteBeasts) | MIT, `Copyright (c) 2024 Sam Itskin` |
 | `504230.json` | Celeste | © Maddy Makes Games Inc., Extremely OK Games, Ltd. | [seto10987/Celeste-AP-Tracker](https://github.com/seto10987/Celeste-AP-Tracker) | MIT, `Copyright (c) 2023 seto10987` |
 | `2904040.json` | Cheap Car Repair | © Little Dog Games, Simplicity Games, PlayWay | [joric/fuszerka](https://github.com/joric/fuszerka) | domaine public (Unlicense) |
 | `368340.json` | CrossCode | © Radical Fish Games, Deck13 | [lurch9229/CrossCode-Poptracker-AP](https://github.com/lurch9229/CrossCode-Poptracker-AP) | MIT, `Copyright (c) 2023 lurch9229` |
@@ -122,6 +124,7 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 | `4249120.json` | Resident Evil 3: Nemesis (1999) | © Capcom | [eggu/resident-evil-3-annotated-map](https://github.com/eggu/resident-evil-3-annotated-map) | MIT, `Copyright (c) 2026 Kurt Seong` |
 | `1643320.json` | S.T.A.L.K.E.R. 2: Heart of Chornobyl | © GSC Game World | [joric/stalker](https://github.com/joric/stalker) | domaine public (Unlicense) |
 | `757310.json` | Sable | © Shedworks, Raw Fury | [Thegamefire/SablePoptracker](https://github.com/Thegamefire/SablePoptracker) | MIT, `Copyright (c) 2025 Stripes007` |
+| `9480.json` | Saints Row 2 | © Deep Silver Volition | [hoXyy/SaintsRow2Archipelago](https://github.com/hoXyy/SaintsRow2Archipelago) | MIT, `Copyright (c) 2026 hoXyy` |
 | `526870.json` | Satisfactory | © Coffee Stain Studios | [Albis0/ficsit_planner](https://github.com/Albis0/ficsit_planner) | GPL-3.0, Albis0 |
 | `814380.json` | Sekiro: Shadows Die Twice | © FromSoftware, Activision | [vonTungsten/Sekiro-Poptracker](https://github.com/vonTungsten/Sekiro-Poptracker) | MIT, `Copyright (c) 2025 Stripes007` |
 | `1657630.json` | Slime Rancher 2 | © Monomi Park | [maidiance/SlimeRancher2Poptracker](https://github.com/maidiance/SlimeRancher2Poptracker) | MIT, `Copyright (c) 2026 maidiance` |
@@ -139,7 +142,7 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 | `1284190.json` | The Planet Crafter | © Miju Games | [fingerskier/PlanetCrafterMap](https://github.com/fingerskier/PlanetCrafterMap) | Apache-2.0, fingerskier, texte dans `LICENCE-APACHE-2.0.txt` |
 | `1307580.json` | TOEM | © Something We Made, popagenda | [culk/toem-poptracker-pack](https://github.com/culk/toem-poptracker-pack) | MIT, `Copyright (c) 2026 culk` |
 | `851100.json` | Touhou Luna Nights | © Team Shanghai Alice, Team Ladybug, Why So Serious? | [Lakifume/Ladybug-Randomizer](https://github.com/Lakifume/Ladybug-Randomizer) | MIT, `Copyright (c) 2023 Lakifume` |
-| `553420.json` | TUNIC | © Andrew Shouldice, Finji ; East Forest et Rooted Ziggurat : FletchIsAFurry | [SapphireSapphic/TunicTracker](https://github.com/SapphireSapphic/TunicTracker) | MIT, `Copyright (c) 2024 SapphireSapphic, Br00ty` |
+| `553420.json` | TUNIC | © Andrew Shouldice, Finji | [SapphireSapphic/TunicTracker](https://github.com/SapphireSapphic/TunicTracker) | MIT, `Copyright (c) 2024 SapphireSapphic, Br00ty` |
 | `405830.json` | Turok 2: Seeds of Evil | © Nightdive Studios, Universal Studios | [chikakoo/Turok-2-Poptracker](https://github.com/chikakoo/Turok-2-Poptracker) | MIT, `Copyright (c) 2026 chikakoo` |
 | `2107550.json` | Valley Peaks | © Tub Club | [Omeletil/ValleyPeaksInteractiveMap](https://github.com/Omeletil/ValleyPeaksInteractiveMap) | GPL-3.0, Omeletil |
 | `1005450.json` | Vision Soft Reset | © Seafloor Games | [kumquat-ir/vsr-tracker](https://github.com/kumquat-ir/vsr-tracker) | MIT, `Copyright (c) 2026 hellfall` |

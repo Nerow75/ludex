@@ -8,6 +8,7 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `990080.webp` | Hogwarts Legacy | © Warner Bros. Entertainment Inc., Avalanche Software | `assets/map_world.webp` de [hogwarts-legacy-atlas](https://github.com/BAEprial/hogwarts-legacy-atlas), repris par [hogwarts-legacy-save-map](https://github.com/QtVersed/hogwarts-legacy-save-map), bords du parchemin coupés |
 | `813630.webp` | Supraland | © Supra Games | Tuiles `tiles/sl/base` de [joric/supraland](https://github.com/joric/supraland), assemblées, bords vides coupés |
 | `253230/` | A Hat in Time | © Gears for Breakfast | [Mysteryem/HatInTimeRando-Poptracker](https://github.com/Mysteryem/HatInTimeRando-Poptracker), image réduite |
+| `813230.webp` | ANIMAL WELL | © Shared Memory | [Silverfeelin/AnimalWell-Helper](https://github.com/Silverfeelin/AnimalWell-Helper), image réduite |
 | `234900/` | Anodyne | © Analgesic Productions | [palex00/anodyne-ap-tracker](https://github.com/palex00/anodyne-ap-tracker), image réduite |
 | `500810.webp` | Arcanum: Of Steamworks and Magick Obscura | © Troika Games, Activision | [ChristopheMaestro/ArcanumMapExplorer](https://github.com/ChristopheMaestro/ArcanumMapExplorer), image réduite |
 | `2763670/` | Arctic Eggs | © The Water Museum, CRITICAL REFLEX | [Rikiki87/ArcticEggs_Poptracker](https://github.com/Rikiki87/ArcticEggs_Poptracker), image réduite |
@@ -16,6 +17,7 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `1478500.webp` | Big Walk | © House House, Panic | [tyrope/BigWalkPoptracker](https://github.com/tyrope/BigWalkPoptracker), image réduite |
 | `2358720/` | Black Myth: Wukong | © Game Science | [jaskang/wukong-minimap](https://github.com/jaskang/wukong-minimap), image réduite |
 | `692850/` | Bloodstained: Ritual of the Night | © ArtPlay, 505 Games | [Lakifume/True-Randomization](https://github.com/Lakifume/True-Randomization), plan dessiné par Ludex d'après la disposition des salles |
+| `1321440.webp` | Cassette Beasts | © Bytten Studio | [sitskin/apCassetteBeasts](https://github.com/sitskin/apCassetteBeasts), image réduite |
 | `504230/` | Celeste | © Maddy Makes Games Inc., Extremely OK Games, Ltd. | [seto10987/Celeste-AP-Tracker](https://github.com/seto10987/Celeste-AP-Tracker), image réduite |
 | `2904040.webp` | Cheap Car Repair | © Little Dog Games, Simplicity Games, PlayWay | [joric/fuszerka](https://github.com/joric/fuszerka), image réduite |
 | `368340/` | CrossCode | © Radical Fish Games, Deck13 | [lurch9229/CrossCode-Poptracker-AP](https://github.com/lurch9229/CrossCode-Poptracker-AP), image réduite |
@@ -81,6 +83,7 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `4249120/` | Resident Evil 3: Nemesis (1999) | © Capcom | [eggu/resident-evil-3-annotated-map](https://github.com/eggu/resident-evil-3-annotated-map), plan dessiné par Ludex d'après la disposition des salles |
 | `1643320.webp` | S.T.A.L.K.E.R. 2: Heart of Chornobyl | © GSC Game World | [joric/stalker](https://github.com/joric/stalker), image réduite |
 | `757310.webp` | Sable | © Shedworks, Raw Fury | [Thegamefire/SablePoptracker](https://github.com/Thegamefire/SablePoptracker), image réduite |
+| `9480.webp` | Saints Row 2 | © Deep Silver Volition | [hoXyy/SaintsRow2Archipelago](https://github.com/hoXyy/SaintsRow2Archipelago), image réduite |
 | `526870.webp` | Satisfactory | © Coffee Stain Studios | [Albis0/ficsit_planner](https://github.com/Albis0/ficsit_planner), image réduite |
 | `814380/` | Sekiro: Shadows Die Twice | © FromSoftware, Activision | [vonTungsten/Sekiro-Poptracker](https://github.com/vonTungsten/Sekiro-Poptracker), plans dessinés par les auteurs du paquet, fond assombri |
 | `1657630/` | Slime Rancher 2 | © Monomi Park | [maidiance/SlimeRancher2Poptracker](https://github.com/maidiance/SlimeRancher2Poptracker), image réduite |
@@ -98,7 +101,7 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `1284190.webp` | The Planet Crafter | © Miju Games | [akarnokd/ThePlanetCrafterMods](https://github.com/akarnokd/ThePlanetCrafterMods), image réduite |
 | `1307580/` | TOEM | © Something We Made, popagenda | [culk/toem-poptracker-pack](https://github.com/culk/toem-poptracker-pack), image réduite |
 | `851100.webp` | Touhou Luna Nights | © Team Shanghai Alice, Team Ladybug, Why So Serious? | [Lakifume/Ladybug-Randomizer](https://github.com/Lakifume/Ladybug-Randomizer), plan dessiné par Ludex d'après la disposition des salles |
-| `553420/` | TUNIC | © Andrew Shouldice, Finji ; East Forest et Rooted Ziggurat : FletchIsAFurry | [SapphireSapphic/TunicTracker](https://github.com/SapphireSapphic/TunicTracker), image réduite |
+| `553420/` | TUNIC | © Andrew Shouldice, Finji | [SapphireSapphic/TunicTracker](https://github.com/SapphireSapphic/TunicTracker), image réduite |
 | `405830/` | Turok 2: Seeds of Evil | © Nightdive Studios, Universal Studios | [chikakoo/Turok-2-Poptracker](https://github.com/chikakoo/Turok-2-Poptracker), image réduite |
 | `2107550/` | Valley Peaks | © Tub Club | [Omeletil/ValleyPeaksInteractiveMap](https://github.com/Omeletil/ValleyPeaksInteractiveMap), image réduite |
 | `1005450.webp` | Vision Soft Reset | © Seafloor Games | [kumquat-ir/vsr-tracker](https://github.com/kumquat-ir/vsr-tracker), image réduite |
