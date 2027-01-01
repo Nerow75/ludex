@@ -490,10 +490,13 @@ function PlanPick({ plans, value, onChange }: { plans: PlanCount[]; value: strin
   );
 }
 
+/** La partie suivie ne s'ouvre pas : rien n'a pu être coché avec elle. */
+const isBroken = (save: MapSave) => save.slots.some((s) => s.key === save.slot && !s.readable);
+
 /** La partie dont la sauvegarde coche la carte. */
 function SavePick({ state: { save, used, choose } }: { state: SaveState }) {
   const text = t.fiche.map;
-  const broken = used && save.slots.some((s) => s.key === save.slot && !s.readable);
+  const broken = used && isBroken(save);
   return (
     <div className="gmap-side__save">
       <select className="pick" data-nav-pad aria-label={text.saveLabel} value={used ? save.slot : NO_SAVE} onChange={(e) => choose(e.target.value)} onKeyDown={(e) => e.stopPropagation()}>
@@ -538,7 +541,7 @@ export function MapTab({ game, state, only }: { game: Game; state: GameMapState;
       <div className="gmap-tab">
         <section className="gmap-side" aria-label={text.filters}>
           <h3>{text.found(found.size, map.points.length)}</h3>
-          <p>{state.save?.used ? text.saveNote : text.foundNote}</p>
+          <p>{state.save?.used && !isBroken(state.save.save) ? text.saveNote : text.foundNote}</p>
           {state.save && <SavePick state={state.save} />}
           <ul>
             {counts.map((c) => (
