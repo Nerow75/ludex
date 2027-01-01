@@ -1,7 +1,7 @@
 {
   "appid": 1091500,
   "game": "Cyberpunk 2077",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "TheFool": {"fr": "Le Fou", "en": "The Fool"},
     "TheLovers": {"fr": "Les Amants", "en": "The Lovers"},
@@ -65,6 +65,59 @@
       ]
     },
     {
+      "achievement": "FollowingTheRiver",
+      "missable": true,
+      "tip": {"fr": "Accepte toutes les demandes de ce personnage : une mission refusée ou ratée coupe la suite.", "en": "Say yes to every request from this character: a mission you refuse or fail ends the line."},
+      "spoiler": {"fr": "Après Life During Wartime : I Fought the Law, The Hunt, puis Following the River. Dans The Hunt, trouve tous les indices du rêve. Si tu dois choisir la ferme, c'est Edgewood.", "en": "After Life During Wartime: I Fought the Law, The Hunt, then Following the River. In The Hunt, find every clue in the dream. If you have to pick the farm, it is Edgewood."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/cyberpunk-2077-trophies-achievements-gamerscore-guide/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/cyberpunk-2077-river-romance-guide-how-to-romance-river-ward-all-dialogue-choices"},
+        {"name": "Player Assist", "url": "https://playerassist.com/cyberpunk-2077-how-to-romance-river-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10563-cyberpunk-2077-21-romance-guide"}
+      ]
+    },
+    {
+      "achievement": "BornToBeWild",
+      "tip": {"fr": "C'est une longue suite de missions annexes, à faire dans l'ordre. Commence-la tôt.", "en": "It is a long line of side missions, done in order. Start it early."},
+      "spoiler": {"fr": "Il faut d'abord finir Chippin' In avec Johnny. La suite : Holdin' On, Second Conflict, A Like Supreme, Rebel! Rebel!, I Don't Wanna Hear It, Off the Leash et Boat Drinks.", "en": "First finish Chippin' In with Johnny. Then: Holdin' On, Second Conflict, A Like Supreme, Rebel! Rebel!, I Don't Wanna Hear It, Off the Leash and Boat Drinks."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/cyberpunk-2077-trophies-achievements-gamerscore-guide/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/cyberpunk-2077-kerry-romance-guide-how-to-romance-kerry-eurodyne-all-dialogue-choices"}
+      ]
+    },
+    {
+      "achievement": "UnderPressure",
+      "missable": true,
+      "tip": {"fr": "Un choix fait vers la fin de ces missions peut fermer la dernière. Reste du côté du personnage jusqu'au bout.", "en": "A choice near the end of these missions can close the last one. Stay on this character's side all the way."},
+      "spoiler": {"fr": "Tout part de la mission Double Life. Dans Pisces, sors ton arme quand on te le propose et refuse l'argent de Maiko, sinon Pyramid Song n'arrive jamais.", "en": "It all starts from the mission Double Life. In Pisces, draw your gun when offered and refuse Maiko's money, or Pyramid Song never comes."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/cyberpunk-2077-trophies-achievements-gamerscore-guide/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/cyberpunk-2077-judy-romance-guide-how-to-romance-judy-alvarez-all-dialogue-choices"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/cyberpunk-2077-judy-romance-guide/"}
+      ]
+    },
+    {
+      "achievement": "QueenOfTheHighway",
+      "tip": {"fr": "Trois grandes missions annexes à faire dans l'ordre. Elles servent aussi pour une des fins du jeu.", "en": "Three big side missions to do in order. They also count for one of the game's endings."},
+      "spoiler": {"fr": "Après Life During Wartime : Riders on the Storm, With a Little Help from My Friends, puis Queen of the Highway.", "en": "After Life During Wartime: Riders on the Storm, With a Little Help from My Friends, then Queen of the Highway."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/cyberpunk-2077-trophies-achievements-gamerscore-guide/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/romance-panam-cyberpunk-2077/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10580-cyberpunk-2077-endings-guide-how-to-unlock-all-endings-20-phantom-liberty"}
+      ]
+    },
+    {
+      "achievement": "BushidoAndChill",
+      "missable": true,
+      "tip": {"fr": "Il faut finir trois missions annexes à la suite, et bien répondre à la fin de la deuxième.", "en": "You need to finish three side missions in a row, and answer well at the end of the second one."},
+      "spoiler": {"fr": "Tapeworm, Chippin' In, puis Blistering Love. Aux champs de pétrole, dis à Johnny qu'il a une dernière chance, et finis par « Oui, j'appellerai Rogue ».", "en": "Tapeworm, Chippin' In, then Blistering Love. At the oil fields, tell Johnny this is his last chance, and end with \"Yeah, I'll call Rogue\"."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/cyberpunk-2077-trophies-achievements-gamerscore-guide/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/cyberpunk-2077-how-to-romance-rogue-and-alt-cunningham-johnny-silverhand-romances-guide"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/cyberpunk-2077-unlock-secret-ending/"}
+      ]
+    },
+    {
       "achievement": "NeverFadeAway",
       "missable": true,
       "tip": {"fr": "L'arme de Johnny se gagne dans une mission annexe où tu peux aussi la refuser. Prends-la.", "en": "Johnny's gun comes from a side mission where you can also turn it down. Take it."},
@@ -75,11 +128,103 @@
       ]
     },
     {
+      "achievement": "IAmMaxTac",
+      "tip": {"fr": "Il y en a 17. Approche-toi de la zone : un appel lance la mission et pose le marqueur. Les tuer ne fait pas échouer la mission.", "en": "There are 17. Get close to the area: a call starts the mission and sets the marker. Killing them does not fail it."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/214190/article/cyberpunk-2077-all-17-cyberpsycho-locations-i-am-the-law-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/cyberpunk-2077-cyberpsychos-guide/"}
+      ]
+    },
+    {
       "achievement": "TwoHeadsOneBullet",
       "tip": {"fr": "Cherche deux policiers côte à côte dans la rue : ils bougent peu. Aligne leurs têtes et tire avec un vrai fusil de précision.", "en": "Look for two police officers side by side in the street: they barely move. Line up their heads and shoot with a real sniper rifle."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/cyberpunk-2077-all-ps5-ps4-trophies-and-how-to-unlock-the-platinum"},
         {"name": "Player Assist", "url": "https://playerassist.com/cyberpunk-2077-two-heads-one-bullet-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ThatIsSoHardForTheKnees",
+      "tip": {"fr": "Équipe un implant Berserk à la place de ton système d'exploitation. Une fois activé, saute de haut sur un groupe d'ennemis faibles avec une arme contondante.", "en": "Equip a Berserk implant as your operating system. Once it is on, jump from above onto a group of weak enemies with a blunt weapon."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10602-cyberpunk-2077-21-cyberware-list-best-cyberware-and-where-to-get-legendary-cyberware-in-phantom-liberty"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/cyberpunk-2077-cyberware-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/cyberpunk-2077-skills-perks-attributes-guide/"}
+      ]
+    },
+    {
+      "achievement": "KingOfTheCups",
+      "tip": {"fr": "Fais une sauvegarde avant Firestarter : les quatre fins de l'extension partent de là.", "en": "Save before Firestarter: the four endings of the expansion branch from there."},
+      "spoiler": {"fr": "Dans Firestarter, aide Reed. À la fin de Somewhat Damaged, accepte de tuer So Mi comme elle le demande.", "en": "In Firestarter, help Reed. At the end of Somewhat Damaged, agree to kill So Mi as she asks."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10580-cyberpunk-2077-endings-guide-how-to-unlock-all-endings-20-phantom-liberty"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/477427/article/cyberpunk-2077-phantom-liberty-how-to-get-all-5-endings/"}
+      ]
+    },
+    {
+      "achievement": "KingOfThePentacles",
+      "tip": {"fr": "Fais une sauvegarde avant Firestarter : les quatre fins de l'extension partent de là.", "en": "Save before Firestarter: the four endings of the expansion branch from there."},
+      "spoiler": {"fr": "Dans Firestarter, aide Reed. À la fin de Somewhat Damaged, laisse So Mi en vie.", "en": "In Firestarter, help Reed. At the end of Somewhat Damaged, spare So Mi."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10580-cyberpunk-2077-endings-guide-how-to-unlock-all-endings-20-phantom-liberty"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/477427/article/cyberpunk-2077-phantom-liberty-how-to-get-all-5-endings/"}
+      ]
+    },
+    {
+      "achievement": "KingOfTheWands",
+      "tip": {"fr": "Fais une sauvegarde avant Firestarter : les quatre fins de l'extension partent de là.", "en": "Save before Firestarter: the four endings of the expansion branch from there."},
+      "spoiler": {"fr": "Dans Firestarter, aide So Mi à s'enfuir. À la fin de The Killing Moon, ne la livre pas à Reed : arrête-le.", "en": "In Firestarter, help So Mi escape. At the end of The Killing Moon, don't hand her over to Reed: stop him."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10580-cyberpunk-2077-endings-guide-how-to-unlock-all-endings-20-phantom-liberty"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/477427/article/cyberpunk-2077-phantom-liberty-how-to-get-all-5-endings/"}
+      ]
+    },
+    {
+      "achievement": "KingOfTheSwords",
+      "tip": {"fr": "Fais une sauvegarde avant Firestarter : les quatre fins de l'extension partent de là.", "en": "Save before Firestarter: the four endings of the expansion branch from there."},
+      "spoiler": {"fr": "Dans Firestarter, aide So Mi à s'enfuir. À la fin de The Killing Moon, laisse Reed l'emmener sans tirer.", "en": "In Firestarter, help So Mi escape. At the end of The Killing Moon, let Reed take her without shooting."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10580-cyberpunk-2077-endings-guide-how-to-unlock-all-endings-20-phantom-liberty"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/477427/article/cyberpunk-2077-phantom-liberty-how-to-get-all-5-endings/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/how-to-get-the-new-ending-in-cyberpunk-2077-phantom-liberty/"}
+      ]
+    },
+    {
+      "achievement": "TheTower",
+      "missable": true,
+      "tip": {"fr": "Cette fin du jeu dépend de ta fin dans l'extension : deux sur quatre la ferment. Garde une sauvegarde avant Firestarter.", "en": "This ending of the game depends on your ending in the expansion: two out of four close it. Keep a save from before Firestarter."},
+      "spoiler": {"fr": "So Mi et Reed doivent être en vie tous les deux. Attends l'appel de Reed, accepte son aide, puis lance Who Wants to Live Forever un jour plus tard.", "en": "So Mi and Reed must both be alive. Wait for Reed's call, accept the help, then start Who Wants to Live Forever a day later."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10580-cyberpunk-2077-endings-guide-how-to-unlock-all-endings-20-phantom-liberty"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/477427/article/cyberpunk-2077-phantom-liberty-how-to-get-all-5-endings/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/how-to-get-the-new-ending-in-cyberpunk-2077-phantom-liberty/"}
+      ]
+    },
+    {
+      "achievement": "Kingmaker",
+      "tip": {"fr": "Cette mission n'arrive pas tout de suite : avance dans l'extension, puis laisse passer quelques jours.", "en": "This mission doesn't come right away: move forward in the expansion, then let a few days go by."},
+      "spoiler": {"fr": "M. Hands t'appelle après Firestarter. Elle sert aussi à débloquer sa dernière récompense, avec les dix contrats de Dogtown.", "en": "Mr. Hands calls you after Firestarter. It also helps unlock the last reward, along with the ten gigs of Dogtown."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/477449/article/cyberpunk-2077-phantom-liberty-how-to-unlock-the-sport-r-7-sterling/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10582-cyberpunk-2077-iconic-weapons-all-unique-iconic-weapon-locations-in-version-21-and-phantom-liberty"}
+      ]
+    },
+    {
+      "achievement": "AllThePresidentsMen",
+      "tip": {"fr": "C'est le tout début de l'extension Phantom Liberty. En nouvelle partie, une option permet d'y aller directement.", "en": "This is the very start of the Phantom Liberty expansion. In a new game, an option takes you straight to it."},
+      "spoiler": {"fr": "Dans une partie en cours, finis Transmission à Pacifica : l'appel arrive ensuite tout seul.", "en": "In an ongoing game, finish Transmission in Pacifica: the call then comes by itself."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/477154/article/cyberpunk-2077-phantom-liberty-how-to-start-the-dlc/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/cyberpunk-2077-how-to-start-phantom-liberty"}
+      ]
+    },
+    {
+      "achievement": "RelicMaster",
+      "tip": {"fr": "Il faut 15 points : six viennent de l'histoire, neuf de terminaux cachés. À pied et de près, une icône grise apparaît sur la carte.", "en": "You need 15 points: six come from the story, nine from hidden terminals. On foot and up close, a grey icon shows on the map."},
+      "spoiler": {"fr": "Les neuf terminaux sont à Dogtown. Le premier est dans la ruelle à côté du point de voyage de Kress Street.", "en": "All nine terminals are in Dogtown. The first is in the alley next to the Kress Street fast travel point."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/477152/article/cyberpunk-2077-phantom-liberty-how-to-get-all-relic-points/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/cyberpunk-2077-phantom-liberty-alle-relic-terminals/"}
       ]
     }
   ]

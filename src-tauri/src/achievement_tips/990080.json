@@ -1,7 +1,7 @@
 {
   "appid": 990080,
   "game": "Hogwarts Legacy",
-  "checked": "2026-12-28",
+  "checked": "2027-01-01",
   "hidden": {
     "PFA_1": {"fr": "Une Répartition fracassante", "en": "The Sort Who Makes an Entrance"},
     "PFA_2": {"fr": "L'étoffe d'un héros", "en": "The Toast of the Town"},
@@ -67,6 +67,15 @@
       ]
     },
     {
+      "achievement": "PFA_10",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "spoiler": {"fr": "C'est pendant la quête principale « San Bakar's Trial ».", "en": "It happens during the main quest \"San Bakar's Trial\"."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/beat-lord-of-shore-hogwarts-legacy/"}
+      ]
+    },
+    {
       "achievement": "PFA_14",
       "tip": {"fr": "Finis l'histoire, puis monte au niveau 34 : la dernière quête s'ouvre alors.", "en": "Finish the story, then reach level 34: the last quest opens then."},
       "spoiler": {"fr": "Une cérémonie a lieu dans la Grande Salle, et c'est ta maison qui gagne.", "en": "A ceremony takes place in the Great Hall, and your house wins."},
@@ -74,6 +83,15 @@
         {"name": "GamingBolt", "url": "https://gamingbolt.com/hogwarts-legacy-guide-how-to-unlock-all-trophies-and-achievements"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-win-house-cup-hogwarts-legacy/"},
         {"name": "VGKami", "url": "https://vgkami.com/hogwarts-legacy-where-to-find-every-battle-arena/"}
+      ]
+    },
+    {
+      "achievement": "PFA_16",
+      "tip": {"fr": "Vient en suivant les quêtes d'une camarade de classe.", "en": "Comes by following a classmate's quests."},
+      "spoiler": {"fr": "C'est à la fin de la quête « Fire and Vice », avec Poppy.", "en": "It happens at the end of the quest \"Fire and Vice\", with Poppy."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/catch-dragons-hogwarts-legacy/"}
       ]
     },
     {
@@ -124,6 +142,14 @@
       "sources": [
         {"name": "Alucare", "url": "https://www.alucare.fr/en/hogwarts-legacy-how-to-breed-animals/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/440485/article/hogwarts-legacy-how-to-catch-all-13-magical-beasts-100-vivarium-collection-guide/"}
+      ]
+    },
+    {
+      "achievement": "PFA_27",
+      "tip": {"fr": "Il y a sept potions. Le cours t'en apprend deux ; achète les autres recettes chez J. Pippin, à Pré-au-Lard.", "en": "There are seven potions. The class teaches you two; buy the other recipes from J. Pippin's in Hogsmeade."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-how-to-brew-every-type-of-potion"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/potions-hogwarts-legacy/"}
       ]
     },
     {
@@ -224,6 +250,14 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/hogwarts-legacy-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "PFA_44",
+      "tip": {"fr": "Il y en a 34. Beaucoup viennent avec l'histoire, le reste avec les devoirs des professeurs. Tu peux finir après la fin du jeu.", "en": "There are 34. Many come with the story, the rest with the professors' assignments. You can finish after the end of the game."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-how-to-learn-all-spells"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/hogwarts-legacy-guide-how-to-unlock-all-trophies-and-achievements"}
       ]
     },
     {

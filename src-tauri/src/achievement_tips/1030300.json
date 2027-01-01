@@ -76,6 +76,14 @@
       ]
     },
     {
+      "achievement": "BELLWAYS_FULL",
+      "tip": {"fr": "Il y en a dix. La première s'ouvre en battant la bête des cloches ; dans chaque nouvelle région, cherche la station avant de repartir.", "en": "There are ten. The first opens by beating the Bell Beast; in each new region, look for the station before you leave."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/silksong-achievements-and-trophies-what-they-are-whats-missable-and-how-to-plan-your-runs/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-fast-travel-bellways-guide/"}
+      ]
+    },
+    {
       "achievement": "JOURNAL_HALF",
       "tip": {"fr": "Il faut 100 créatures dans le journal. Celles que tu as battues avant de le recevoir comptent aussi.", "en": "You need 100 creatures in the journal. Those you beat before getting it count too."},
       "spoiler": {"fr": "Nuu t'attend tout en haut du Halfway Home, à Greymoor.", "en": "Nuu waits at the very top of the Halfway Home, in Greymoor."},
@@ -109,6 +117,16 @@
       ]
     },
     {
+      "achievement": "DEFEATED_LACE_1",
+      "missable": true,
+      "tip": {"fr": "Ne la frappe pas de face quand elle se met en garde : elle contre. Saute et tape d'en haut. Passe par ici avant de trop avancer, sinon ce combat disparaît.", "en": "Don't hit her from the front when she is on guard: she counters. Jump and strike from above. Come here before going too far, or this fight is gone."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/silksong-achievements-and-trophies-what-they-are-whats-missable-and-how-to-plan-your-runs/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/lace-deep-docks-hollow-knight-silksong/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/hollow-knight-silksong-lace-boss-fight-guide/"}
+      ]
+    },
+    {
       "achievement": "DEFEATED_SONG_GOLEM",
       "tip": {"fr": "Seule la tête prend des dégâts. Plus tard dans le combat, l'air chaud des bords te porte jusqu'à un moyen de finir bien plus vite.", "en": "Only the head takes damage. Later in the fight, the warm air on the sides lifts you to a much faster way to finish."},
       "spoiler": {"fr": "Plane dans les courants d'air et casse les deux roches brûlantes, une de chaque côté : le rocher du milieu tombe sur le boss.", "en": "Glide in the air currents and break the two burning rocks, one on each side: the middle rock falls on the boss."},
@@ -134,6 +152,23 @@
       ]
     },
     {
+      "achievement": "DEFEATED_COGWORK_DANCERS",
+      "tip": {"fr": "Une ligne de lumière annonce chaque trajet. Quand les lignes couvrent l'arène, place-toi dans un espace libre et attends ton tour pour frapper.", "en": "A line of light announces each path. When the lines cover the arena, stand in an open gap and wait for your turn to strike."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/cogwork-dancers-hollow-knight-silksong/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-cogwork-dancers-boss-fight-guide/"}
+      ]
+    },
+    {
+      "achievement": "DEFEATED_PHANTOM_1",
+      "tip": {"fr": "Un boss facultatif, au bout d'une zone qu'on traverse en suivant la musique.", "en": "An optional boss, at the end of an area you cross by following the music."},
+      "spoiler": {"fr": "Traverse The Mist en jouant du Needolin pour lire le chemin : tu arrives à l'Exhaust Organ, au-dessus de Bilewater.", "en": "Cross The Mist, playing the Needolin to read the way: you reach the Exhaust Organ, by Bilewater."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/silksong-exhaust-organ-guide-route-flea-secret-and-phantom-boss/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/which-route-to-take-blasted-steps-or-sinners-road-hollow-knight-silksong/"}
+      ]
+    },
+    {
       "achievement": "DEFEATED_FIRST_SINNER",
       "tip": {"fr": "Ce boss est facultatif et facile à rater. Il se cache derrière une porte fermée à clé.", "en": "This boss is optional and easy to miss. It hides behind a locked door."},
       "spoiler": {"fr": "La clé, Key of Apostate, est dans les Putrified Ducts. La porte est dans The Slab.", "en": "The key, Key of Apostate, is in the Putrified Ducts. The door is in The Slab."},
@@ -143,11 +178,57 @@
       ]
     },
     {
+      "achievement": "DEFEATED_CORAL_KING",
+      "tip": {"fr": "Combat de l'acte 3, au bout d'une longue suite de vagues. Garde ta soie et tes outils pour la fin.", "en": "An act 3 fight, at the end of a long string of waves. Save your silk and tools for the end."},
+      "spoiler": {"fr": "La tour, Coral Tower, est dans les Sands of Karak.", "en": "The tower, Coral Tower, is in the Sands of Karak."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/old-hearts-in-silksong-full-act-3-walkthrough/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-coral-tower-heart-of-might-complete-guide/"}
+      ]
+    },
+    {
+      "achievement": "DEFEATED_FLOWER_QUEEN",
+      "tip": {"fr": "Combat de l'acte 3 en deux temps : un gardien t'attend avant le vrai boss. Garde de la soie pour le second.", "en": "An act 3 fight in two parts: a guardian waits before the real boss. Keep some silk for the second."},
+      "spoiler": {"fr": "Le gardien s'appelle Seth. Pars de Grand Gate pour trouver le passage souterrain.", "en": "The guardian is called Seth. Start from Grand Gate to find the underground passage."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/old-hearts-in-silksong-full-act-3-walkthrough/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-heart-of-woods-pollen-heart-guide/"}
+      ]
+    },
+    {
+      "achievement": "DEFEATED_HUNTER_QUEEN",
+      "tip": {"fr": "Combat de l'acte 3, à ouvrir avec les derniers pouvoirs du jeu.", "en": "An act 3 fight, opened with the last powers in the game."},
+      "spoiler": {"fr": "Passe par la statue de Karmelita, dans Hunter's March, avec Silk Soar et l'Elegy of the Deep.", "en": "Go through the Karmelita statue in Hunter's March, with Silk Soar and the Elegy of the Deep."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/old-hearts-in-silksong-full-act-3-walkthrough/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-heart-of-the-wild-hunters-heart-guide/"}
+      ]
+    },
+    {
       "achievement": "GOURMAND_WISH",
       "tip": {"fr": "Il faut rassembler cinq plats rares. L'un d'eux s'abîme en route : garde-le pour la fin et prépare ton trajet.", "en": "You must gather five rare dishes. One of them spoils on the way: keep it for last and plan your route."},
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/silksong-great-taste-pharloom-quest-complete-guide/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-5-rare-delicacies-locations-for-the-great-taste-of-pharmloom-wish-side-quest-hollow-knight-silksong"}
+      ]
+    },
+    {
+      "achievement": "SHAKRA_FINAL_QUEST",
+      "tip": {"fr": "Achète-lui toutes ses cartes : son souhait apparaît ensuite sur un panneau.", "en": "Buy all her maps: her wish then shows up on a board."},
+      "spoiler": {"fr": "Le panneau est à Bellhart. Shakra attend ensuite tout au nord-est de Bilewater ; tu y gagnes l'outil Throwing Ring.", "en": "The board is in Bellhart. Shakra then waits in the far northeast of Bilewater; you earn the Throwing Ring tool there."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-trails-end-quest-shakra-master-complete-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-57-tools-amulets-throwables-bells-etc-in-silksong/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/silksongs-green-prince-and-verdania-unlocking-the-act-3-area/"}
+      ]
+    },
+    {
+      "achievement": "PINSTRESS_WISH",
+      "tip": {"fr": "Un souhait de l'acte 3, affiché sur un panneau de ville. Il se termine en haut d'une montagne.", "en": "An act 3 wish, posted on a town board. It ends at the top of a mountain."},
+      "spoiler": {"fr": "Prends le souhait à Bellhart, lis le mot laissé dans sa maison aux Blasted Steps, puis grimpe tout en haut de Mount Fay.", "en": "Take the wish in Bellhart, read the note left in her house in the Blasted Steps, then climb to the very top of Mount Fay."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/silksong-fatal-resolve-pinstress-location-quest-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-57-tools-amulets-throwables-bells-etc-in-silksong/"}
       ]
     },
     {
@@ -169,6 +250,14 @@
       ]
     },
     {
+      "achievement": "ENDING_A",
+      "tip": {"fr": "C'est la fin normale de l'acte 2. Recharge ta partie après le générique : tu reviens juste avant le combat, et tu peux viser une autre fin.", "en": "This is the normal ending of act 2. Reload after the credits: you are back just before the fight and can aim for another ending."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/hollow-knight-silksong-how-to-unlock-the-true-ending/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/553067/article/hollow-knight-silksong-how-to-unlock-act-3-true-ending-guide/"}
+      ]
+    },
+    {
       "achievement": "ENDING_C",
       "tip": {"fr": "Exauce d'abord tous les souhaits des panneaux : une quête spéciale apparaît vers la fin de l'acte 2.", "en": "First grant every wish on the boards: a special quest appears near the end of Act 2."},
       "spoiler": {"fr": "Il faut aussi ton clochetoit (Bellhome) et avoir fait avancer la caravane des puces. La quête s'appelle « Silk and Soul », chez le gardien de Songclave.", "en": "You also need your Bellhome and to have moved the Flea Caravan along. The quest is called \"Silk and Soul\", from the caretaker in Songclave."},
@@ -186,6 +275,15 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/hollow-knight-silksong-how-to-unlock-the-true-ending/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/553383/article/hollow-knight-silksong-twisted-child-secret-ending-guide/"}
+      ]
+    },
+    {
+      "achievement": "ENDING_E",
+      "tip": {"fr": "C'est la vraie fin, au bout de l'acte 3. Il faut d'abord exaucer les souhaits affichés dans trois villes.", "en": "This is the true ending, at the end of act 3. First grant the wishes posted in three towns."},
+      "spoiler": {"fr": "Les villes : Bone Bottom, Bellhart et Songclave. Mène aussi la caravane des puces jusqu'aux Putrified Ducts.", "en": "The towns: Bone Bottom, Bellhart and Songclave. Also lead the Flea Caravan to the Putrified Ducts."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/hollow-knight-silksong-how-to-unlock-the-true-ending/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/553067/article/hollow-knight-silksong-how-to-unlock-act-3-true-ending-guide/"}
       ]
     },
     {

@@ -1,7 +1,7 @@
 {
   "appid": 4231820,
   "game": "Castlevania: Belmont's Curse",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "1": {"fr": "Bon sang ne saurait mentir", "en": "Blood Tells"},
     "2": {"fr": "Tout feu tout flamme", "en": "Flammable or inflammable?"},
@@ -22,6 +22,15 @@
     "29": {"fr": "Véritable Belmont", "en": "True Belmont"}
   },
   "tips": [
+    {
+      "achievement": "1",
+      "tip": {"fr": "Un indice juste avant la salle donne la clé du combat. Frappe un de ses projectiles au lieu de l'éviter.", "en": "A clue just before the room gives the key to the fight. Hit one of his projectiles instead of dodging it."},
+      "spoiler": {"fr": "Quand il lance sa croix, attends qu'elle arrive à portée et frappe-la avec ton arme : elle se brise.", "en": "When he throws his cross, wait until it is in reach and hit it with your weapon: it breaks."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/castlevania-belmonts-curse-the-fallen-boss-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/castlevania-belmont-s-curse-paris-streets-to-the-fallen-walkthrough-part-1/"}
+      ]
+    },
     {
       "achievement": "2",
       "tip": {"fr": "Il faut monter tout en haut.", "en": "You have to climb all the way up."},
@@ -50,12 +59,92 @@
       ]
     },
     {
+      "achievement": "5",
+      "tip": {"fr": "Suivre le chemin évident ne mène pas à ce boss : il faut trouver un passage caché.", "en": "The obvious path does not lead to this boss: you need to find a hidden passage."},
+      "spoiler": {"fr": "Il est dans la tour de l'Horloge. L'ascenseur secret de l'Architecte te mène près de sa salle.", "en": "He is in the Clock Tower. The Builder's secret elevator takes you close to his room."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/castlevania-belmonts-curse-talos-the-builder-boss-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/castlevania-belmont-s-curse-how-to-beat-talos-in-the-clock-tower/"}
+      ]
+    },
+    {
+      "achievement": "6",
+      "tip": {"fr": "Le sol est le vrai danger : bouge tout le temps, donne un ou deux coups, puis repars.", "en": "The floor is the real danger: keep moving, land a hit or two, then leave."},
+      "spoiler": {"fr": "Carmilla est dans la Bibliothèque. Elle plonge dans le sang et ressort ailleurs avec une attaque. Détruis les crânes qu'elle appelle.", "en": "Carmilla is in the Library. She dives into the blood and comes out elsewhere with an attack. Destroy the skulls she calls."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/castlevania-belmonts-curse-carmilla-boss-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/castlevania-belmont-s-curse-how-to-beat-carmilla/"}
+      ]
+    },
+    {
+      "achievement": "7",
+      "tip": {"fr": "Le premier combat contre lui est perdu d'avance : ne gâche rien. Seul le second compte.", "en": "The first fight against him is lost from the start: don't waste anything. Only the second one counts."},
+      "spoiler": {"fr": "Le vrai combat est à Notre-Dame, après l'énigme des trois partitions de l'orgue. Reste près de lui et recule dès qu'une lueur verte apparaît.", "en": "The real fight is in Notre-Dame, after the organ puzzle with three melody sheets. Stay close to him and back off as soon as a green glow appears."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/castlevania-belmonts-curse-death-boss-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/castlevania-belmont-s-curse-how-to-beat-death-in-the-catacombs-and-transept/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/castlevania-belmonts-curse-trophy-guide-platinum-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "8",
+      "tip": {"fr": "Ce boss attend derrière une porte fermée. Il faut trouver trois reliques et les équiper toutes en même temps.", "en": "This boss waits behind a closed door. You need to find three relics and equip them all at once."},
+      "spoiler": {"fr": "Les trois yeux sont à Paris Streets, aux Catacombs of Paris et au Holy Innocents' Cemetery. La porte, Gate of Flesh, est dans les catacombes.", "en": "The three eyes are in Paris Streets, the Catacombs of Paris and the Holy Innocents' Cemetery. The door, the Gate of Flesh, is in the catacombs."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/castlevania-belmonts-curse"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-miser-arcana-location-in-castlevania-belmont-s-curse/"}
+      ]
+    },
+    {
       "achievement": "9",
       "tip": {"fr": "Ce combat est facultatif et ne vient pas tout seul : c'est à toi de le déclencher.", "en": "This fight is optional and does not come on its own: you have to trigger it."},
       "spoiler": {"fr": "À Notre-Dame, reviens devant l'épée plantée avec le bon sort équipé, et essaie de la prendre.", "en": "In Notre-Dame, come back to the sword in the stone with the right spell equipped, and try to take it."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/castlevania-belmont-s-curse-achievements-and-trophies-list-all-29/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/castlevania-belmonts-curse"}
+      ]
+    },
+    {
+      "achievement": "10",
+      "tip": {"fr": "Un boss facultatif, mais il compte pour la vraie fin. Réussis d'abord quatre petites épreuves cachées dans des miroirs.", "en": "An optional boss, but it counts towards the true ending. First clear four small trials hidden in mirrors."},
+      "spoiler": {"fr": "Accroupis-toi devant chaque miroir pour y entrer. Ensuite, le grand miroir du Main Hall s'ouvre et mène au Hall of Mirrors.", "en": "Crouch in front of each mirror to enter it. Then the big mirror in the Main Hall opens and leads to the Hall of Mirrors."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/castlevania-belmonts-curse"},
+        {"name": "AllThings.How", "url": "https://allthings.how/castlevania-belmont-s-curse-the-temptress-arcana-location-and-succubus-boss/"}
+      ]
+    },
+    {
+      "achievement": "11",
+      "tip": {"fr": "Ce combat ne s'ouvre qu'après quatre épreuves. Chacune demande d'équiper une arcane précise.", "en": "This fight only opens after four trials. Each one asks you to equip a given arcana."},
+      "spoiler": {"fr": "Les quatre épreuves des vertus sont à Notre-Dame. La victoire donne le sort Absolution, obligatoire pour la vraie fin.", "en": "The four virtue trials are in Notre-Dame. Winning gives the Absolution spell, which the true ending needs."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/castlevania-belmonts-curse-trophy-guide-platinum-roadmap/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/castlevania-belmont-s-curse-how-to-get-the-true-ending/"}
+      ]
+    },
+    {
+      "achievement": "12",
+      "tip": {"fr": "Tu le croises deux fois. Le premier combat n'est qu'une illusion et ne compte pas.", "en": "You meet him twice. The first fight is only an illusion and does not count."},
+      "spoiler": {"fr": "Le vrai Isaac est au cœur de l'Horloge, dans la tour. Équipe Soul Harvest, le sort pris à l'Ombre, et sers-toi de l'horloge.", "en": "The real Isaac is in the Heart of the Clock, in the tower. Equip Soul Harvest, the spell taken from the Shadow, and use the clock."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/castlevania-belmonts-curse-trophy-guide-platinum-roadmap/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/castlevania-belmont-s-curse-how-to-beat-isaac-in-both-fights/"}
+      ]
+    },
+    {
+      "achievement": "13",
+      "tip": {"fr": "Il a deux formes, et il faut battre la seconde. La rencontre trop tôt dans l'histoire ne compte pas.", "en": "He has two forms, and you must beat the second. The meeting too early in the story does not count."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/castlevania-belmonts-curse-trophy-guide-platinum-roadmap/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/castlevania-belmont-s-curse-dracula-final-boss-and-every-ending-explained/"}
+      ]
+    },
+    {
+      "achievement": "14",
+      "tip": {"fr": "Chaque arcane a ses propres défis, à faire avec son sort. Regarde-les dès que tu gagnes une carte et avance-les en explorant.", "en": "Each arcana has its own challenges, done with its spell. Check them as soon as you get a card and work on them while exploring."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/castlevania-belmonts-curse-trophy-guide-platinum-roadmap/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/castlevania-belmont-s-curse-dracula-final-boss-and-every-ending-explained/"}
       ]
     },
     {
@@ -100,6 +189,41 @@
       ]
     },
     {
+      "achievement": "20",
+      "tip": {"fr": "Fais cette fin avant la vraie fin : elle est plus simple, et le jeu te laisse continuer ensuite.", "en": "Get this ending before the true one: it is simpler, and the game lets you go on afterwards."},
+      "spoiler": {"fr": "Équipe Soul Harvest devant la grande horloge pour couper le piège, puis bats les deux formes de Dracula sans lancer Absolution.", "en": "Equip Soul Harvest at the big clock to turn off the trap, then beat both of Dracula's forms without casting Absolution."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/castlevania-belmonts-curse-trophy-guide-platinum-roadmap/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/castlevania-belmont-s-curse-dracula-final-boss-and-every-ending-explained/"}
+      ]
+    },
+    {
+      "achievement": "21",
+      "tip": {"fr": "Il faut un sort précis, gagné après quatre épreuves, et l'avoir équipé à la fin du dernier combat.", "en": "You need one given spell, earned after four trials, and you must have it equipped at the end of the last fight."},
+      "spoiler": {"fr": "Réussis les quatre épreuves des vertus à Notre-Dame, bats ton double, puis lance Absolution sur Dracula après sa seconde forme.", "en": "Clear the four virtue trials in Notre-Dame, beat your double, then cast Absolution on Dracula after his second form."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/castlevania-belmonts-curse-trophy-guide-platinum-roadmap/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/castlevania-belmont-s-curse-how-to-get-the-true-ending/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/castlevania-belmont-s-curse-dracula-final-boss-and-every-ending-explained/"}
+      ]
+    },
+    {
+      "achievement": "22",
+      "tip": {"fr": "Le compteur est dans le menu. Il suit toute la partie : zones, objets, améliorations. Le mode personnalisé doit rester coupé.", "en": "The counter is in the menu. It tracks the whole game: areas, items, upgrades. Custom Mode must stay off."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/castlevania-belmonts-curse-trophy-guide-platinum-roadmap/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/castlevania-belmont-s-curse-achievements-and-trophies-list-all-29/"}
+      ]
+    },
+    {
+      "achievement": "23",
+      "tip": {"fr": "Fais-le dans une seconde partie, une fois la route connue, en visant la fin normale. Le mode personnalisé doit rester coupé.", "en": "Do it in a second playthrough, once you know the route, aiming for the normal ending. Custom Mode must stay off."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/castlevania-belmonts-curse-trophy-guide-platinum-roadmap/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/castlevania-belmont-s-curse-achievements-and-trophies-list-all-29/"}
+      ]
+    },
+    {
       "achievement": "24",
       "tip": {"fr": "Il y a 24 fragments de vie et 24 de mana. Quatre du même type donnent une augmentation.", "en": "There are 24 health fragments and 24 mana ones. Four of the same kind make one upgrade."},
       "sources": [
@@ -113,6 +237,14 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/castlevania-belmont-s-curse-achievements-and-trophies-list-all-29/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/castlevania-belmonts-curse"}
+      ]
+    },
+    {
+      "achievement": "26",
+      "tip": {"fr": "Il y en a 40, tous liés aux cartes de tarot.", "en": "There are 40, all linked to the tarot cards."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/castlevania-belmonts-curse-trophy-guide-platinum-roadmap/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/castlevania-belmont-s-curse-all-40-clue-locations-for-the-greatest-detective/"}
       ]
     },
     {

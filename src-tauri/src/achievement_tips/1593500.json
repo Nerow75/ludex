@@ -1,7 +1,7 @@
 {
   "appid": 1593500,
   "game": "God of War",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "ACHIEVEMENT_1": {"fr": "L'aventure commence", "en": "The Journey Begins"},
     "ACHIEVEMENT_2": {"fr": "Nouvelle amie", "en": "A New Friend"},
@@ -28,11 +28,36 @@
       ]
     },
     {
+      "achievement": "ACHIEVEMENT_13",
+      "tip": {"fr": "C'est une zone facultative, à l'est du lac des Neuf. On y entre en acceptant une quête annexe.", "en": "This is an optional area, east of the Lake of Nine. You get in by accepting a side quest."},
+      "spoiler": {"fr": "À Stone Falls, accepte la demande de l'esprit qui veut voir tomber la statue de Thor, puis tourne la roue à côté de lui. Un dragon t'attend aussi dans la zone.", "en": "At Stone Falls, accept the request of the spirit who wants Thor's statue down, then turn the wheel next to him. A dragon is waiting in the area too."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/149066/article/god-of-war-2018-the-complete-father-and-son-platinum-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-how-to-get-to-veithurgard"}
+      ]
+    },
+    {
       "achievement": "ACHIEVEMENT_14",
       "tip": {"fr": "Il faut quatre codes pour chaque langue, donc huit en tout. Ils sont dans des coffres cachés.", "en": "Each language takes four ciphers, so eight in all. They are inside hidden chests."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-how-to-learn-the-language-of-muspelheim-and-complete-all-trials-of-muspelheim"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/147737/article/god-of-war-2018-language-cipher-chests-locations-trilingual-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_17",
+      "tip": {"fr": "Il faut neuf pommes d'Idunn. Elles sont dans les coffres à trois runes : trouve et frappe les trois symboles, ou sonne les trois cloches à temps.", "en": "You need nine Idunn Apples. They are in the chests with three runes: find and hit the three symbols, or ring the three bells in time."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/149066/article/god-of-war-2018-the-complete-father-and-son-platinum-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-all-idunn-apples-locations-for-fully-upgraded-health"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_18",
+      "tip": {"fr": "Il faut neuf cornes d'hydromel de sang. Elles sont dans les mêmes coffres à trois runes que les bonus de santé.", "en": "You need nine Horns of Blood Mead. They are in the same three-rune chests as the health upgrades."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/149066/article/god-of-war-2018-the-complete-father-and-son-platinum-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-all-horns-of-blood-mead-locations-for-maximum-rage"}
       ]
     },
     {
@@ -50,6 +75,22 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-how-to-learn-the-language-of-niflheim-and-retrieve-all-treasure-from-the-workshoprs-center-chamber"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/285053/article/god-of-war-2018-100-achievement-trophy-guide-how-to-do-everything/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_24",
+      "tip": {"fr": "Il y en a 45, répartis en sept séries. Ils sont souvent posés près d'un cadavre. Rien ne se perd : tu peux revenir après la fin.", "en": "There are 45, in seven sets. They often lie next to a corpse. Nothing is lost: you can come back after the ending."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/149066/article/god-of-war-2018-the-complete-father-and-son-platinum-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-all-artefact-locations"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_25",
+      "tip": {"fr": "Il y en a 51. Ils sont verts et brillants, posés en hauteur ou en vol. Lance ta hache un peu devant eux s'ils volent.", "en": "There are 51. They glow green, perched up high or flying. Throw your axe a little ahead of the ones in flight."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-all-odins-ravens-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/147774/article/god-of-war-2018-all-odins-raven-locations-collectibles-guide/"}
       ]
     },
     {
@@ -86,6 +127,22 @@
       ]
     },
     {
+      "achievement": "ACHIEVEMENT_32",
+      "tip": {"fr": "Il y a douze trésors. Chaque carte ne donne qu'un dessin et un indice, sans marqueur : à toi de reconnaître le lieu.", "en": "There are twelve treasures. Each map only gives a drawing and a clue, with no marker: you have to recognise the place."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-all-treasure-map-locations-and-solutions"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/147915/article/god-of-war-2018-all-12-treasure-maps-digging-spots-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_33",
+      "tip": {"fr": "Il y en a onze : de grands panneaux de bois qui s'ouvrent. Attends qu'Atreus ait fini de lire, sinon la fresque ne compte pas.", "en": "There are eleven: large wooden panels that open. Wait for Atreus to finish reading, or it does not count."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/149066/article/god-of-war-2018-the-complete-father-and-son-platinum-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-all-jotnar-shrines-locations"}
+      ]
+    },
+    {
       "achievement": "ACHIEVEMENT_34",
       "tip": {"fr": "Garde ces combats pour la fin : avec une bonne armure, ils deviennent bien plus simples.", "en": "Save these fights for the end: with good armour they get much easier."},
       "spoiler": {"fr": "Bats la Valkyrie du royaume pour ouvrir le niveau le plus dur. Trois victoires donnent les clés de l'épreuve finale.", "en": "Beat the realm's Valkyrie to open the hardest tier. Three wins give the keys to the final trial."},
@@ -101,6 +158,16 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-how-to-learn-the-language-of-niflheim-and-retrieve-all-treasure-from-the-workshoprs-center-chamber"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/147736/article/god-of-war-2018-how-to-fully-upgrade-the-leviathan-axe-level-6-upgrade-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_36",
+      "tip": {"fr": "Garde ces combats pour la fin. Une fois l'histoire finie, la carte montre où elles sont. Baisser la difficulté n'empêche pas le succès.", "en": "Save these fights for the end. Once the story is over, the map shows where they are. Lowering the difficulty does not block the achievement."},
+      "spoiler": {"fr": "Huit sont dans les salles cachées, à Muspelheim et à Niflheim. La neuvième vient au Conseil des Valkyries, avec les huit casques.", "en": "Eight are in hidden chambers, Muspelheim and Niflheim. The ninth comes at the Council of Valkyries, with the eight helmets."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/149066/article/god-of-war-2018-the-complete-father-and-son-platinum-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-where-to-find-all-valkyries-and-how-to-beat-them"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/148289/article/god-of-war-2018-how-to-find-and-beat-all-9-valkyries-optional-boss-guide/"}
       ]
     }
   ]
