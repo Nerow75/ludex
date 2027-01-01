@@ -1,0 +1,104 @@
+{
+  "appid": 589360,
+  "game": "Ni no Kuni™ II: Revenant Kingdom",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACHIEVEMENT_01000": {"fr": "Le plus grand des rois", "en": "One True King"},
+    "ACHIEVEMENT_01001": {"fr": "Exil", "en": "King in Exile"},
+    "ACHIEVEMENT_01002": {"fr": "Un nouveau roi", "en": "King Reborn"},
+    "ACHIEVEMENT_01003": {"fr": "Les débuts du royaume", "en": "Kingdom Creator"},
+    "ACHIEVEMENT_01004": {"fr": "Découvrir le monde", "en": "A Destiny Discovered"},
+    "ACHIEVEMENT_01005": {"fr": "Le cours du temps", "en": "A Matter of Time"},
+    "ACHIEVEMENT_01006": {"fr": "Les rouages du cœur", "en": "The Price of Progress"},
+    "ACHIEVEMENT_01007": {"fr": "Le sceau royal", "en": "The Mark of Kings"},
+    "ACHIEVEMENT_01008": {"fr": "La réconciliation", "en": "Peace Breaks Out"},
+    "ACHIEVEMENT_01009": {"fr": "La paix éternelle", "en": "Onward to Unity"},
+    "ACHIEVEMENT_01010": {"fr": "Prendre le large", "en": "Ocean-Going King"},
+    "ACHIEVEMENT_01011": {"fr": "Prendre son envol", "en": "King of the Skies"},
+    "ACHIEVEMENT_01027": {"fr": "Premier monstre à aura", "en": "Toppler of the Tainted"},
+    "ACHIEVEMENT_01028": {"fr": "Expert en aura", "en": "Scourge of the Tainted"},
+    "ACHIEVEMENT_01048": {"fr": "La porte de l'imaginaire", "en": "Dream a Little Dream"},
+    "ACHIEVEMENT_01049": {"fr": "Danger !", "en": "Bad Dream"},
+    "ACHIEVEMENT_01050": {"fr": "Le bout du labyrinthe", "en": "Dream Big"},
+    "ACHIEVEMENT_01051": {"fr": "Épée des Dieux", "en": "Sword of the Gods"},
+    "ACHIEVEMENT_01052": {"fr": "Fin fond du labyrinthe", "en": "Plumbing the Depths"},
+    "ACHIEVEMENT_01053": {"fr": "Journal de président", "en": "All President & Correct"},
+    "ACHIEVEMENT_01054": {"fr": "Hommage à Almina", "en": "Ding Dong Done"},
+    "ACHIEVEMENT_01055": {"fr": "Expert en gadgets", "en": "Tech It to the Max"},
+    "ACHIEVEMENT_01056": {"fr": "Sortie du Dédale", "en": "How Low Can You Go"},
+    "ACHIEVEMENT_01057": {"fr": "Conquérant du Dédale", "en": "Ruiner of Wraiths"},
+    "ACHIEVEMENT_01058": {"fr": "Aubergiste", "en": "Inn Business"},
+    "ACHIEVEMENT_01059": {"fr": "Magicien mythique", "en": "Magic Master"},
+    "ACHIEVEMENT_01060": {"fr": "Maître des mousses", "en": "Higgledy Hotshot"},
+    "ACHIEVEMENT_01061": {"fr": "La fin du cauchemar", "en": "The Nightmare is Over"},
+    "ACHIEVEMENT_01062": {"fr": "Combattant sans faille", "en": "Solosseum Supremo"}
+  },
+  "tips": [
+    {
+      "achievement": "ACHIEVEMENT_01016",
+      "tip": {"fr": "Chaque statue veut un objet précis, pas n'importe lequel. Si tu ne l'as pas, note l'endroit et reviens plus tard.", "en": "Each stone wants one exact item, not just any gift. If you don't have it, note the place and come back later."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/143989/article/ni-no-kuni-2-all-higgledy-locations-no-stone-unturned-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6964-ni-no-kuni-ii-higgledies-guide-all-higgledy-stone-locations"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_01017",
+      "tip": {"fr": "Il y a 30 statues, et chacune réclame son propre objet. Plusieurs objets se fabriquent ou s'achètent tard : développe ton royaume avant la tournée.", "en": "There are 30 stones, and each asks for its own item. Several items come late, from shops or your kingdom: develop it before doing the rounds."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/143989/article/ni-no-kuni-2-all-higgledy-locations-no-stone-unturned-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6964-ni-no-kuni-ii-higgledies-guide-all-higgledy-stone-locations"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_01033",
+      "tip": {"fr": "Les partitions viennent de trois côtés : les missions, les monstres maléfiques et les coffres. Les missions en donnent beaucoup.", "en": "Songbooks come from three places: side quests, tainted monsters and chests. Side quests give many of them."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ni-no-kuni-2-revenant-kingdom-complete-guide-crafting-skirmish-battles-kingdom-management-recruiting-citizens-and-more"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6992-ni-no-kuni-ii-tainted-monsters-guide-where-to-find-all-60-tainted-monsters"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_01035",
+      "tip": {"fr": "Les habitants arrivent par l'histoire, par les missions et par le contemaître : rends-lui service, puis échange ses jetons contre des recrues.", "en": "Citizens come from the story, from side quests and from the Taskmaster: run errands for him, then trade his tokens for recruits."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ni-no-kuni-2-revenant-kingdom-complete-guide-crafting-skirmish-battles-kingdom-management-recruiting-citizens-and-more"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6971-ni-no-kuni-ii-citizen-location-guide-where-to-find-all-the-citizens"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_01044",
+      "tip": {"fr": "Chaque agrandissement du château demande assez d'influence et beaucoup d'argent du royaume. Vide souvent les coffres du royaume : ils se remplissent pendant que tu joues.", "en": "Each castle upgrade asks for enough influence and a lot of kingdom money. Empty the kingdom's coffers often: they fill up while you play."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ni-no-kuni-2-revenant-kingdom-complete-guide-crafting-skirmish-battles-kingdom-management-recruiting-citizens-and-more"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6960-ni-no-kuni-ii-kingdom-building-management-guide-how-to-create-the-best-kingdom"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_01046",
+      "tip": {"fr": "Chaque type de troupe est fort contre un autre et faible contre un troisième. Fais tourner tes unités autour de toi pour garder le bon face à l'ennemi.", "en": "Each type of unit is strong against one and weak against another. Rotate your units around you to keep the right one facing the enemy."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ni-no-kuni-2-revenant-kingdom-complete-guide-crafting-skirmish-battles-kingdom-management-recruiting-citizens-and-more"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/7010-ni-no-kuni-ii-skirmish-guide-the-basics-and-how-to-easily-level-your-units"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_01048",
+      "tip": {"fr": "Il te faut une clé, donnée par une mission. Une fois que tu l'as, elle sert pour toutes les portes.", "en": "You need a key, given by a side quest. Once you have it, it works on every door."},
+      "spoiler": {"fr": "La mission s'appelle « Top Marks for Trying » en anglais. Elle arrive au chapitre 4.", "en": "The side quest is called \"Top Marks for Trying\". It comes up in Chapter 4."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/143988/article/ni-no-kuni-2-dreamers-doors-locations-guide-how-to-fight-the-secret-super-boss/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6961-ni-no-kuni-ii-dreamers-mazes-guide-how-to-beat-the-dreamers-mazes"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_01050",
+      "tip": {"fr": "Aucune porte ne se rate. Garde la dernière pour bien après la fin de l'histoire : elle est d'un tout autre niveau.", "en": "No door can be missed. Keep the last one for well after the end of the story: it is on another level entirely."},
+      "spoiler": {"fr": "Neuf portes sont dans le monde. La dixième ne s'ouvre qu'après les neuf autres, et son boss est au niveau 95, alors que l'histoire se finit vers le niveau 70.", "en": "Nine doors are out in the world. The tenth only opens after the other nine, and its boss is level 95, while the story ends around level 70."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/143988/article/ni-no-kuni-2-dreamers-doors-locations-guide-how-to-fight-the-secret-super-boss/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6961-ni-no-kuni-ii-dreamers-mazes-guide-how-to-beat-the-dreamers-mazes"}
+      ]
+    }
+  ]
+}

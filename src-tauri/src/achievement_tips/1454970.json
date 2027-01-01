@@ -1,0 +1,74 @@
+{
+  "appid": 1454970,
+  "game": "New Tales from the Borderlands",
+  "checked": "2027-01-01",
+  "hidden": {
+    "GET_MONEY_SINK_OR_SWIM": {"fr": "À vous la fortune !", "en": "You Rich Now!"},
+    "LOOSE_MONEY_FROM_SINK_OR_SWIM": {"fr": "Adieu la fortune !", "en": "You Poor Now!"},
+    "WIN_BATTLE_OLD_SCHOOL": {"fr": "C'était mieux avant", "en": "Those Were the Days..."}
+  },
+  "tips": [
+    {
+      "achievement": "COL_EVR_VAULTLANDER_FIG",
+      "tip": {"fr": "Fouille les lieux avant d'avancer, et soigne les relations entre les trois héros : quatre figurines n'arrivent qu'à la fin du jeu.", "en": "Search each place before moving on, and look after the bonds between the three heroes: four figures only come at the end of the game."},
+      "spoiler": {"fr": "Deux à l'épisode 1 se cherchent : Claptrap près de la poubelle, avant de toucher à la radio, et Amara sous les gravats du restaurant de Fran. À la fin, vise plus de 50 % pour chaque relation et plus de 75 % pour la note de skateboards.", "en": "Two in Episode 1 must be looked for: Claptrap by the trash, before you touch the radio, and Amara under the rubble in Fran's shop. At the end, aim for over 50% in each bond and over 75% in the skateboard rating."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/new-tales-from-the-borderlands-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/new-tales-from-the-borderlands-all-vaultlander-locations"}
+      ]
+    },
+    {
+      "achievement": "FIND_FIRST_VAULTLANDER",
+      "tip": {"fr": "Elle arrive dès l'épisode 1, presque toute seule.", "en": "It comes in Episode 1, almost by itself."},
+      "spoiler": {"fr": "C'est Phuong qui te la donne pendant la fuite du vaisseau.", "en": "Phuong gives it to you during the escape from the ship."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/new-tales-from-the-borderlands-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/new-tales-from-the-borderlands-all-vaultlander-locations"}
+      ]
+    },
+    {
+      "achievement": "WIN_FIRST_VAULTLANDER_BATTLE",
+      "tip": {"fr": "Ce duel fait partie de l'histoire, à l'épisode 2 : tu ne peux pas le rater.", "en": "This battle is part of the story, in Episode 2: you cannot miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/new-tales-from-the-borderlands-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/new-tales-from-the-borderlands-all-vaultlander-battle-locations"}
+      ]
+    },
+    {
+      "achievement": "WIN_EVERY_VAULTLANDER_IN_MAIN",
+      "tip": {"fr": "Il y en a six. Deux viennent avec l'histoire, les quatre autres se cachent dans des objets à ouvrir ou à examiner.", "en": "There are six. Two come with the story, the other four hide in things you open or examine."},
+      "spoiler": {"fr": "Épisode 3 : le frigo chez Fran, puis le casier froid de la morgue. Épisode 4 : le coffre de la voiture chez Fran. Épisode 5 : la figurine posée sur la croix rouge.", "en": "Episode 3: the fridge at Fran's, then the cold locker in the morgue. Episode 4: the car trunk at Fran's. Episode 5: the figure on the red X."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/new-tales-from-the-borderlands-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/new-tales-from-the-borderlands-all-vaultlander-battle-locations"}
+      ]
+    },
+    {
+      "achievement": "WIN_VAULTLANDER_BATTLE_CLAPTRAP",
+      "tip": {"fr": "Ramasse sa figurine à l'épisode 1, puis joue-la dès le premier duel, à l'épisode 2.", "en": "Pick up the figure in Episode 1, then play it in the very first battle, in Episode 2."},
+      "spoiler": {"fr": "Elle est près de la poubelle, à côté du stand de Paco, une fois Juniper sauvée. Prends-la avant de toucher à la radio.", "en": "It is by the trash, near Paco's stand, once Juniper is saved. Take it before you touch the radio."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/new-tales-from-the-borderlands-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/new-tales-from-the-borderlands-murderous-mascot-mayhem-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "WISH_FOR_MORE_TACOS",
+      "tip": {"fr": "Ça se joue dans l'épisode 1, sur une seule réponse, après une fusillade.", "en": "It happens in Episode 1, on a single answer, after a shootout."},
+      "spoiler": {"fr": "Quand le garde te tient en joue, réponds que tu aurais voulu manger plus de tacos.", "en": "When the guard holds you at gunpoint, answer that you wish you ate more tacos."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/new-tales-from-the-borderlands-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/new-tales-from-the-borderlands-mas-por-favor-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "SUMMON_SEXY_INTERNS",
+      "tip": {"fr": "C'est un choix de menu pendant un combat de l'épisode 5, avec Fran.", "en": "It is a menu choice during a fight in Episode 5, with Fran."},
+      "spoiler": {"fr": "Dans le combat au tour par tour contre le robot, choisis l'option d'aide (Assist).", "en": "In the turn-based fight against the robot, pick the Assist option."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/new-tales-from-the-borderlands-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/new-tales-from-the-borderlands-bring-back-the-butt-trophy-guide"}
+      ]
+    }
+  ]
+}

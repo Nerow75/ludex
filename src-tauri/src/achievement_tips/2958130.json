@@ -1,0 +1,66 @@
+{
+  "appid": 2958130,
+  "game": "Jurassic World Evolution 3",
+  "checked": "2027-01-01",
+  "hidden": {
+    "CompletePark2Objectives": {"fr": "Je possède une île…", "en": "I Own an Island…"},
+    "CompletePark3Objectives": {"fr": "Bienvenue à tous", "en": "Welcome One, Welcome All"},
+    "CompletePark4Objectives": {"fr": "Quels sont ses symptômes ?", "en": "What Are Her Symptoms?"},
+    "CompletePark5Objectives": {"fr": "Un cou de sept-huit mètres", "en": "Twenty-Seven Foot Neck"},
+    "CompletePark6Objectives": {"fr": "Un bon séjour en toute sécurité", "en": "Have a Safe and Enjoyable Stay"},
+    "CompletePark7Objectives": {"fr": "Ça fait décor de carte postale", "en": "This Must Feel Exotic"},
+    "CompletePark8Objectives": {"fr": "Encore tant à apprendre", "en": "So Much Still to Learn"},
+    "CompletePark9Objectives": {"fr": "Classé sanctuaire international", "en": "Designated Global Sanctuary"},
+    "CompletePark10Objectives": {"fr": "Un changement cataclysmique généré par l'Homme", "en": "Man-Made Cataclysmic Change"},
+    "UnlockAct2": {"fr": "Une nouvelle ère", "en": "We've Entered a New Era"},
+    "UnlockAct3": {"fr": "Bienvenue à Jurassic World", "en": "Welcome to Jurassic World"},
+    "JurassicDiffKuaii": {"fr": "Décor de rêve", "en": "Picture Perfect"},
+    "JurassicDiffClarkCounty": {"fr": "Commandant du comté de Clark", "en": "Clark County Commander"},
+    "JurassicDiffNusaTenggara": {"fr": "Légende indonésienne", "en": "Indonesian Legend"},
+    "JurassicDiffSichuan": {"fr": "Survivant du Sichuan", "en": "Sichuan Survivor"},
+    "JurassicDiffKatsuyama": {"fr": "Pro de la logistique", "en": "Logistics Master"},
+    "JurassicDiffSanAlbertus": {"fr": "Merveille maltaise", "en": "Maltese Marvel"},
+    "JurassicDiffAzores": {"fr": "Trésor des Açores", "en": "Azorean Excellence"},
+    "JurassicDiffDolomites": {"fr": "Cime des montagnes", "en": "Scaled the Mountain"},
+    "BreedJuvenile": {"fr": "Pas des attractions… Mais des animaux !", "en": "Not Assets... But Animals!"},
+    "Gen5Juvenile": {"fr": "Cinquième génération", "en": "Fifth Iteration"},
+    "DRexReveal": {"fr": "Alerte, défaillance du confinement", "en": "Alert, Containment Failure"},
+    "TRexHandheldFlare": {"fr": "Hé !", "en": "Hey!"},
+    "LegacyDINRescue": {"fr": "Postérité", "en": "Legacy"}
+  },
+  "tips": [
+    {
+      "achievement": "5StarAllParks",
+      "tip": {"fr": "Chaque parc a ses quatre objectifs à lui. Lis-les dans la salle de contrôle, onglet Gestion, avant de construire quoi que ce soit.", "en": "Each park has its own four targets. Read them in the Control Room, Management tab, before you build anything."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/jurassic-world-evolution-3-raise-your-park-rating-the-right-way/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/jurassic-world-evolution-3-guide-how-to-increase-park-rating"}
+      ]
+    },
+    {
+      "achievement": "BreedJuvenile",
+      "tip": {"fr": "Il te faut un mâle, plus rare que les femelles : capture-le près du parc, achète-le au marché ou crée-le à l'écloserie.", "en": "You need a male, rarer than females: catch one near the park, buy one on the marketplace, or make one in the Hatchery."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/jurassic-world-evolution-3-breeding-guide-nests-genes-juveniles/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/complete-breeding-guide-jurassic-world-evolution-3/"}
+      ]
+    },
+    {
+      "achievement": "Gen5Juvenile",
+      "tip": {"fr": "Surveille la fertilité de chaque animal. Si elle est basse, regarde d'abord son confort et sa santé.", "en": "Watch each animal's fertility. If it is low, check its comfort and health first."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/jurassic-world-evolution-3-breeding-guide-nests-genes-juveniles/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/complete-breeding-guide-jurassic-world-evolution-3/"}
+      ]
+    },
+    {
+      "achievement": "HighValuePhotograph",
+      "tip": {"fr": "Photographie depuis un véhicule. Le prix monte avec plusieurs espèces et plusieurs comportements différents dans la même image.", "en": "Take the picture from a vehicle. The price goes up with several species and several different behaviours in one shot."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/jurassic-world-evolution-3-achievements-how-to-unlock-all-33/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/jurassic-world-evolution-3-money-guide-steady-profit-fast-cash/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/jurassic-world-evolution-3-guide-how-to-farm-money"}
+      ]
+    }
+  ]
+}

@@ -21,7 +21,7 @@
   "tips": [
     {
       "achievement": "ACH_04",
-      "tip": {"fr": "Termine d'abord tous les objectifs normaux de chaque niveau, dans les deux jeux. Les objectifs pros arrivent ensuite d'eux-mêmes.", "en": "First complete every regular goal in every level, in both games. Pro goals then appear by themselves."},
+      "tip": {"fr": "Finis d'abord tous les objectifs normaux, dans tous les parks des deux jeux.", "en": "First finish every regular goal, in every park of both games."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/tony-hawks-pro-skater-3-plus-4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-pro-goals-guide-for-every-level-tony-hawks-pro-skater-3-4/"}
@@ -29,7 +29,7 @@
     },
     {
       "achievement": "ACH_06",
-      "tip": {"fr": "Le plus long de la liste : chaque skateur a son propre Tour, à refaire depuis le début. Garde-le pour la fin, d'autres succès de cumul tomberont en route.", "en": "The longest one on the list: every skater has their own Tour, to be played from the start. Keep it for last, other cumulative achievements will come along the way."},
+      "tip": {"fr": "Chaque skateur a son propre Tour en solo, avec sa propre progression : il faut refaire le parcours avec chacun d'eux.", "en": "Each skater has their own Solo Tour with separate progress: you have to play it again with every one of them."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/tony-hawks-pro-skater-3-plus-4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-pro-goals-guide-for-every-level-tony-hawks-pro-skater-3-4/"}
@@ -37,20 +37,36 @@
     },
     {
       "achievement": "ACH_15",
-      "tip": {"fr": "L'abîme se cache dans un niveau de THPS3, derrière une porte qui ne reste pas ouverte longtemps. Lance ton Kickflip dès que tu tombes.", "en": "The Abyss hides in a THPS3 level, behind a door that does not stay open for long. Do your kickflip as soon as you fall."},
-      "spoiler": {"fr": "Dans Suburbia, va à la maison hantée et passe par la porte d'entrée entrouverte. Si elle se referme, éloigne-toi un peu et reviens vite.", "en": "In Suburbia, go to the haunted house and jump through the half-open front door. If it closes, skate away a little and come back fast."},
+      "tip": {"fr": "L'endroit se cache derrière une porte qui s'ouvre et se referme : passe au bon moment. Tu en ressors vite, donc lance ta figure dès que tu y es.", "en": "The place hides behind a door that opens and closes: go through at the right time. You drop back out fast, so do your trick as soon as you are in."},
+      "spoiler": {"fr": "Dans Suburbia, c'est la porte de la maison hantée. Si elle se ferme, éloigne-toi un peu : elle se rouvre.", "en": "In Suburbia, it is the door of the haunted house. If it closes, skate away for a moment: it opens again."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/tony-hawks-pro-skater-3-plus-4-how-to-get-to-the-abyss"},
-        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-secret-or-hidden-areas-in-tony-hawk-pro-skater-3-4/"}
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-pro-goals-guide-for-every-level-tony-hawks-pro-skater-3-4/"}
       ]
     },
     {
       "achievement": "ACH_26",
-      "tip": {"fr": "Les cibles ne réagissent pas au début : il faut d'abord les activer ailleurs sur la table.", "en": "The targets do nothing at first: you must activate them elsewhere on the table."},
-      "spoiler": {"fr": "Au départ, va à gauche et entre dans la bouche du grand crâne de faucon. Reviens ensuite vers le milieu de la table et fais un Wallplant sur chaque cible.", "en": "From the start, go left and enter the mouth of the big hawk skull. Then head back to the middle of the table and wallplant each target."},
+      "tip": {"fr": "Les cibles ne réagissent pas au début : il faut d'abord les activer ailleurs dans le park.", "en": "The targets do nothing at first: you have to activate them elsewhere in the park."},
+      "spoiler": {"fr": "Depuis le départ, va à gauche et entre dans le bec du grand crâne de faucon. Reviens ensuite vers le milieu de la table pour faire tes Wallplants.", "en": "From the start, go left and enter the mouth of the big hawk skull. Then come back to the middle of the table for your wallplants."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/tony-hawks-pro-skater-3-plus-4-pinball-walkthrough-goals-stat-points-cash-iron-galaxy-logos-hidden-decks-panda-plushies"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/tony-hawks-pro-skater-34-pinball-wallplant-the-multiball-targets/"}
+      ]
+    },
+    {
+      "achievement": "ACH_30",
+      "tip": {"fr": "Après une rampe, enchaîne un Revert puis un Manual : le combo continue jusqu'au rail ou à la rampe d'après.", "en": "After a ramp, do a revert straight into a manual: the combo goes on until the next rail or ramp."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/tony-hawks-pro-skater-3-plus-4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-pro-goals-guide-for-every-level-tony-hawks-pro-skater-3-4/"}
+      ]
+    },
+    {
+      "achievement": "ACH_33",
+      "tip": {"fr": "Après une rampe, enchaîne un Revert puis un Manual : le combo continue jusqu'au rail ou à la rampe d'après.", "en": "After a ramp, do a revert straight into a manual: the combo goes on until the next rail or ramp."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/tony-hawks-pro-skater-3-plus-4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-pro-goals-guide-for-every-level-tony-hawks-pro-skater-3-4/"}
       ]
     }
   ]

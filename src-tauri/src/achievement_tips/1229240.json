@@ -1,0 +1,68 @@
+{
+  "appid": 1229240,
+  "game": "Chained Echoes",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "ULTIMATEBOSS",
+      "tip": {"fr": "À garder pour la toute fin : il faut réunir six tablettes, cachées dans les zones les plus difficiles.", "en": "Keep it for the very end: you need six tablets, hidden in the hardest areas."},
+      "spoiler": {"fr": "Commence par deux objets : la clé d'ascenseur, dans le bureau de l'académie de Nhysa, et la clé du manoir, au nord-ouest de Rohlan Fields. Ils ouvrent la tour Raminas et les grottes d'Ograne.", "en": "Start with two items: the Elevator Key, in the office of Nhysa Academy, and the Manor Key, in the northwest of Rohlan Fields. They open Raminas Tower and the Ograne Grottos."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/428158/article/chained-echoes-how-to-fight-the-ultimate-optional-boss-stone-tablets-locations-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/chained-echoes-ultimate-boss-guide.html"}
+      ]
+    },
+    {
+      "achievement": "RECRUITS",
+      "tip": {"fr": "Une des recrues te donne des indices pour trouver les autres : va la chercher en premier.", "en": "One of the recruits gives you hints to find the others: get that one first."},
+      "spoiler": {"fr": "C'est Falora, au sud de Hermit's Isle. Certaines recrues n'arrivent qu'une fois le clan monté en rang.", "en": "It is Falora, in the south of Hermit's Isle. Some recruits only come once the clan has gone up in rank."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/427746/article/chained-echoes-how-to-find-all-recruits-max-clan-rank-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/chained-echoes-hermits-isle-guide.html"}
+      ]
+    },
+    {
+      "achievement": "WEAPONS",
+      "tip": {"fr": "Ne vends pas les armes rouillées : elles ne servent à rien au début, mais ce sont elles qu'on transforme à la fin.", "en": "Do not sell the rusty weapons: they are useless at first, but they are the ones you transform at the end."},
+      "spoiler": {"fr": "Chaque arme rouillée demande une âme de Farnese (Soul of Farnese). Un livre lu à l'académie de Nhysa montre où se trouve la forge.", "en": "Each rusty weapon takes one Soul of Farnese. A book you read at Nhysa Academy shows where the smithy is."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/428172/article/chained-echoes-how-to-unlock-all-12-ultimate-weapons-best-weapons-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/chained-echoes-end-game-tips.html"}
+      ]
+    },
+    {
+      "achievement": "UNIQUEMONSTER",
+      "tip": {"fr": "Beaucoup n'apparaissent qu'après une condition précise, comme une petite énigme. Repasser au même endroit ne suffit pas.", "en": "Many only appear after a precise condition, such as a small puzzle. Walking past the same place again is not enough."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/427408/article/chained-echoes-where-to-find-all-unique-monsters-rare-battles-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/chained-echoes-unique-monsters-guide.html"}
+      ]
+    },
+    {
+      "achievement": "CLASS1",
+      "tip": {"fr": "Rien à chercher : le premier est sur la route de l'histoire.", "en": "Nothing to look for: the first one is on the story path."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/427430/article/chained-echoes-how-to-unlock-all-classes-class-emblem-locations-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/chained-echoes-all-class-emblems-guide-where-to-fing.html"}
+      ]
+    },
+    {
+      "achievement": "CLASS3",
+      "tip": {"fr": "Les statues ne suffisent pas : les trois derniers emblèmes se gagnent dans des temples à énigmes, qui demandent de l'eau sacrée (Sacred Water). Mets-la de côté.", "en": "Statues are not enough: the last three emblems are won in puzzle temples that ask for Sacred Water. Save it."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/427430/article/chained-echoes-how-to-unlock-all-classes-class-emblem-locations-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/chained-echoes-all-class-emblems-guide-where-to-fing.html"}
+      ]
+    },
+    {
+      "achievement": "CRAB",
+      "tip": {"fr": "Une forêt cache un passage entre les arbres.", "en": "A forest hides a path between the trees."},
+      "spoiler": {"fr": "Il est au nord de Rockbottom, sur la gauche. Tu y trouves aussi la statue du bandit.", "en": "It is north of Rockbottom, on the left. The Bandit statue is there too."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/427430/article/chained-echoes-how-to-unlock-all-classes-class-emblem-locations-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/chained-echoes-all-class-emblems-guide-where-to-fing.html"}
+      ]
+    }
+  ]
+}
