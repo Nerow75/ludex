@@ -56,6 +56,7 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 | `368340.json` | CrossCode | © Radical Fish Games, Deck13 | [lurch9229/CrossCode-Poptracker-AP](https://github.com/lurch9229/CrossCode-Poptracker-AP) | MIT, `Copyright (c) 2023 lurch9229` |
 | `1342490.json` | DAEMON X MACHINA: TITANIC SCION | © Marvelous Inc. | [ryoma-yama/daemonxmachina-titanicscion-interactive-map](https://github.com/ryoma-yama/daemonxmachina-titanicscion-interactive-map) | MIT, `Copyright (c) 2025 RyomaY` |
 | `1562430.json` | DREDGE | © Black Salt Games, Team17 | [Fedjoyd/DREDGE-pack-poptracker](https://github.com/Fedjoyd/DREDGE-pack-poptracker) | MIT, `Copyright (c) 2025 Stripes007` |
+| `1369630.json` | ENDER LILIES: Quietus of the Knights | © Binary Haze Interactive, Adglobe, Live Wire | [ALLIA12/ender-lilies-compass](https://github.com/ALLIA12/ender-lilies-compass) | MIT, `Copyright (c) 2026 ALLIA12` |
 | `1203620.json` | Enshrouded | © Keen Games GmbH | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps) | GPL-3.0, HYPExMon5ter |
 | `377160.json` | Fallout 4 | © Bethesda Softworks | [ZippyParakeet097/commonwealth-survey](https://github.com/ZippyParakeet097/commonwealth-survey) | MIT, `Copyright (c) 2026 ZippyParakeet097` ; figurines : [Madden-debug/Fallout-4-Interactive-POI-Map](https://github.com/Madden-debug/Fallout-4-Interactive-POI-Map), `Copyright (c) 2020 Jake Dennison` |
 | `22380.json` | Fallout: New Vegas | © Bethesda Softworks, Obsidian Entertainment | [srt4rulez/fallout-new-vegas-interactive-map](https://github.com/srt4rulez/fallout-new-vegas-interactive-map) | MIT, `Copyright (c) 2020 Jake Dennison` |
@@ -66,6 +67,7 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 | `1546990.json` | Grand Theft Auto: Vice City | © Rockstar Games | [Kryen112/GTAVC_AP_Poptracker](https://github.com/Kryen112/GTAVC_AP_Poptracker) | MIT, `Copyright (c) 2026 Kryen (Kryen112)` |
 | `2661300.json` | Grounded 2 | © Microsoft, Obsidian Entertainment, Eidos-Montréal | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps) | GPL-3.0, HYPExMon5ter |
 | `1231880.json` | Haiku, the Robot | © Mister Morris Games | [wildryce/arcadia-interactive-map](https://github.com/wildryce/arcadia-interactive-map) | MIT, `Copyright (c) 2022 Bryce` |
+| `367520.json` | Hollow Knight | © Team Cherry | [master-cheaf117/Hollow-Knight-Poptracker](https://github.com/master-cheaf117/Hollow-Knight-Poptracker) | GPL-3.0, master-cheaf117 (positions : Br00ge/HollowKnight-EmoTracker) |
 | `2420110.json` | Horizon Forbidden West | © Sony Interactive Entertainment | [ZwillingTsuin/hfw-collectibles-tracker](https://github.com/ZwillingTsuin/hfw-collectibles-tracker) | GPL-3.0, ZwillingTsuin |
 | `395620.json` | Ittle Dew 2+ | © Ludosity | [arborelia/ittledew2-poptracker](https://github.com/arborelia/ittledew2-poptracker) | MIT, `Copyright (c) 2024 arborelia` |
 | `110800.json` | L.A. Noire | © Rockstar Games | [YuriaC/l.a.-noire-interactive-map](https://github.com/YuriaC/l.a.-noire-interactive-map) | MIT, `Copyright (c) 2025 YJ` |
@@ -75,6 +77,7 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 | `1623730.json` | Palworld | © Pocketpair, Inc. | [dev-null-sec/palpagos-atlas](https://github.com/dev-null-sec/palpagos-atlas) | MIT, `Copyright (c) 2026 dev-null-sec (Palpagos Atlas Contributors)` |
 | `1799840.json` | Queen’s Domain | © Freshly Baked Games, Future Friends Games | [culk/queens-domain-poptracker-pack](https://github.com/culk/queens-domain-poptracker-pack) | MIT, `Copyright (c) 2026 culk` |
 | `400910.json` | Rabi-Ribi | © CreSpirit, GemaYue, Sekai Project | [lurch9229/rabi-ribi-tracker](https://github.com/lurch9229/rabi-ribi-tracker) | MIT, `Copyright (c) 2024 lurch9229` |
+| `312520.json` | Rain World | © Videocult | [antonenkoo/rain-world-map](https://github.com/antonenkoo/rain-world-map) | domaine public (CC0-1.0) |
 | `1174180.json` | Red Dead Redemption 2 | © Rockstar Games | [jeanropke/RDOMap](https://github.com/jeanropke/RDOMap) | domaine public (Unlicense) |
 | `1643320.json` | S.T.A.L.K.E.R. 2: Heart of Chornobyl | © GSC Game World | [joric/stalker](https://github.com/joric/stalker) | domaine public (Unlicense) |
 | `757310.json` | Sable | © Shedworks, Raw Fury | [Thegamefire/SablePoptracker](https://github.com/Thegamefire/SablePoptracker) | MIT, `Copyright (c) 2025 Stripes007` |
@@ -85,6 +88,7 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 | `1962700.json` | Subnautica 2 | © Unknown Worlds, KRAFTON | [joric/subnautica](https://github.com/joric/subnautica) | domaine public (Unlicense) |
 | `2080690.json` | Sunkenland | © Vector3 Studio | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps) | GPL-3.0, HYPExMon5ter |
 | `1522870.json` | Supraland Six Inches Under | © Supra Games | [joric/supraland](https://github.com/joric/supraland) | domaine public (Unlicense) |
+| `1869290.json` | Supraworld | © Supra Games | [joric/supraworld](https://github.com/joric/supraworld) | domaine public (Unlicense) |
 | `2230650.json` | TEVI | © CreSpirit, GemaYue, ein Lee, PQube | [Swaga1icous/Tevi_Poptracker](https://github.com/Swaga1icous/Tevi_Poptracker) | MIT, `Copyright (c) 2025 Swaga1icous` |
 | `305620.json` | The Long Dark | © Hinterland Studio Inc. | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps) | GPL-3.0, HYPExMon5ter |
 | `1307580.json` | TOEM | © Something We Made, popagenda | [culk/toem-poptracker-pack](https://github.com/culk/toem-poptracker-pack) | MIT, `Copyright (c) 2026 culk` |
