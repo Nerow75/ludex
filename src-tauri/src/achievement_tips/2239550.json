@@ -1,0 +1,127 @@
+{
+  "appid": 2239550,
+  "game": "Watch Dogs: Legion",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "WDLegion_Ach_13",
+      "tip": {"fr": "S'il n'aime pas DedSec, prends l'amélioration Deep Profiler (nom anglais) pour 25 points : elle montre comment le convaincre, avec une mission de plus.", "en": "If they dislike DedSec, buy the Deep Profiler upgrade for 25 points: it shows how to win them over, with one more mission."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/watch-dogs-legion-achievement-guide-roadmap/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/watch-dogs-legion-deep-profiler/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/watch-dogs-legion-guide-how-to-earn-eto-fast-and-recruit-operatives"}
+      ]
+    },
+    {
+      "achievement": "WDLegion_Ach_15",
+      "tip": {"fr": "Fais les missions marquées en rouge dans un borough. La dernière apparaît ensuite et le fait basculer. Tu gagnes un agent spécial au passage.", "en": "Do the missions marked in red in a borough. The last one then appears and turns it. You also earn a special operative."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/watch-dogs-legion-achievement-guide-roadmap/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/watch-dogs-legion-districts-defiant/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/watch-dogs-legion-guide-how-to-make-boroughs-defiant"}
+      ]
+    },
+    {
+      "achievement": "WDLegion_Ach_16",
+      "tip": {"fr": "Chaque borough libéré offre un agent utile pour d'autres succès : apiculteur, tueur à gages, espion, expert en drones. Commence par eux.", "en": "Each freed borough gives an operative who helps with other achievements: beekeeper, hitman, spy, drone expert. Start with those."},
+      "spoiler": {"fr": "City of London pour l'apiculteur, Nine Elms pour le tueur à gages, City of Westminster pour l'espion, Lambeth pour l'expert en drones.", "en": "City of London for the beekeeper, Nine Elms for the hitman, City of Westminster for the spy, Lambeth for the drone expert."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/watch-dogs-legion-achievement-guide-roadmap/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/211835/article/watch-dogs-legion-the-best-operatives-you-can-grab-right-at-the-start-of-the-game/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/watch-dogs-legion-hitman-location/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/watch-dogs-legion-guide-how-to-earn-eto-fast-and-recruit-operatives"}
+      ]
+    },
+    {
+      "achievement": "WDLegion_Ach_20",
+      "tip": {"fr": "Libère le borough de Nine Elms : un tueur à gages rejoint ton équipe à coup sûr. En croiser un dans la rue dépend de la chance.", "en": "Free the borough of Nine Elms: a hitman is sure to join your team. Meeting one in the street is down to luck."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/watch-dogs-legion-achievement-guide-roadmap/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/watch-dogs-legion-hitman-location/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/how-to-unlock-john-wick-in-watch-dogs-legion/"}
+      ]
+    },
+    {
+      "achievement": "WDLegion_Ach_21",
+      "tip": {"fr": "Il te faut un expert en drones. Tu en gagnes un en libérant le borough de Lambeth.", "en": "You need a drone expert. You earn one by freeing the borough of Lambeth."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/watch-dogs-legion-achievement-guide-roadmap/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/watch-dogs-legion-guide-how-to-earn-eto-fast-and-recruit-operatives"}
+      ]
+    },
+    {
+      "achievement": "WDLegion_Ach_22",
+      "tip": {"fr": "Il te faut un apiculteur, rare dans la rue. Tu en gagnes un en libérant la City of London.", "en": "You need a beekeeper, rare in the street. You earn one by freeing the City of London."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/watch-dogs-legion-achievement-guide-roadmap/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/211835/article/watch-dogs-legion-the-best-operatives-you-can-grab-right-at-the-start-of-the-game/"}
+      ]
+    },
+    {
+      "achievement": "WDLegion_Ach_23",
+      "tip": {"fr": "Le piratage doit sauter d'une personne à l'autre : cherche un groupe serré et pirate l'un d'eux.", "en": "The hack has to jump from one person to the next: look for a tight group and hack one of them."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/watch-dogs-legion-achievement-guide-roadmap/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/watch-dogs-legion-unlock-hack-planet-trophy/"}
+      ]
+    },
+    {
+      "achievement": "WDLegion_Ach_24",
+      "tip": {"fr": "Un espion porte cette montre. Tu en gagnes un en libérant la City of Westminster.", "en": "A spy wears this watch. You earn one by freeing the City of Westminster."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/watch-dogs-legion-achievement-guide-roadmap/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/211835/article/watch-dogs-legion-the-best-operatives-you-can-grab-right-at-the-start-of-the-game/"}
+      ]
+    },
+    {
+      "achievement": "WDLegion_Ach_25",
+      "tip": {"fr": "Recrute un leader de manifestation : c'est lui qui appelle des gens à l'aide. Cherche les rassemblements avec des pancartes.", "en": "Recruit a protest leader: they are the one who calls people for help. Look for gatherings with signs."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/watch-dogs-legion-achievement-guide-roadmap/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/211835/article/watch-dogs-legion-the-best-operatives-you-can-grab-right-at-the-start-of-the-game/"}
+      ]
+    },
+    {
+      "achievement": "WDLegion_Ach_27",
+      "tip": {"fr": "Recrute un policier, puis choisis les menottes dans la roue des armes avant d'approcher ta cible par-derrière. Les passants comptent aussi.", "en": "Recruit a police officer, then pick the handcuffs in the weapon wheel before you approach your target from behind. Passers-by count too."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/watch-dogs-legion-achievement-guide-roadmap/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/watch-dogs-legion-arrest-characters-guide/"}
+      ]
+    },
+    {
+      "achievement": "WDLegion_Ach_28",
+      "tip": {"fr": "Recrute un garde devant le palais, puis entre avec lui. Il faudra d'abord gagner sa confiance avec l'amélioration Deep Profiler (nom anglais).", "en": "Recruit a guard in front of the palace, then walk in with them. You first need to win their trust with the Deep Profiler upgrade."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/watch-dogs-legion-achievement-guide-roadmap/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/211835/article/watch-dogs-legion-the-best-operatives-you-can-grab-right-at-the-start-of-the-game/"}
+      ]
+    },
+    {
+      "achievement": "WDLegion_Ach_29",
+      "tip": {"fr": "Il te faut une statue vivante, un artiste de rue. Fais monter l'alerte avec cet agent, puis prends la pose : on ne te voit plus et la poursuite retombe.", "en": "You need a living statue, a street performer. Raise the alert with this operative, then strike the pose: they no longer see you and the pursuit dies down."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/watch-dogs-legion-achievement-guide-roadmap/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/watch-dogs-legion-unlock-dont-see-me-trophy/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/211835/article/watch-dogs-legion-the-best-operatives-you-can-grab-right-at-the-start-of-the-game/"}
+      ]
+    },
+    {
+      "achievement": "WDLegion_Ach_31",
+      "tip": {"fr": "Il y a 21 lieux, marqués par une fléchette bleue sur la carte.", "en": "There are 21 places, marked with a blue dart on the map."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/watch-dogs-legion-achievement-guide-roadmap/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/all-darts-game-location-watch-dogs-legion/"}
+      ]
+    },
+    {
+      "achievement": "WDLegion_Ach_36",
+      "tip": {"fr": "Choisis un agent qui possède sa propre voiture, comme l'espion, ouvre sa fiche dans le menu de l'équipe, puis change la peinture.", "en": "Pick an operative who owns a car, such as the spy, open their sheet in the team menu, then change the paint."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/watch-dogs-legion-achievement-guide-roadmap/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/watch-dogs-legion-paint-cars/"}
+      ]
+    }
+  ]
+}

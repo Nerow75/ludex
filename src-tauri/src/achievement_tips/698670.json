@@ -1,0 +1,78 @@
+{
+  "appid": 698670,
+  "game": "Scorn",
+  "checked": "2027-01-01",
+  "hidden": {
+    "001": {"fr": "001", "en": "001"},
+    "002": {"fr": "002", "en": "002"},
+    "003": {"fr": "003", "en": "003"},
+    "004": {"fr": "004", "en": "004"},
+    "005": {"fr": "005", "en": "005"},
+    "006": {"fr": "006", "en": "006"},
+    "007": {"fr": "007", "en": "007"},
+    "008": {"fr": "008", "en": "008"},
+    "009": {"fr": "009", "en": "009"},
+    "010": {"fr": "010", "en": "010"},
+    "011": {"fr": "011", "en": "011"},
+    "012": {"fr": "012", "en": "012"}
+  },
+  "tips": [
+    {
+      "achievement": "001",
+      "tip": {"fr": "Tout se joue dans l'acte 1, au choix que tu fais pendant l'énigme des rails. L'autre choix donne un autre succès.", "en": "It is all decided in act 1, by the choice you make during the rail puzzle. The other choice gives another achievement."},
+      "spoiler": {"fr": "Oriente les rails pour emmener la créature du chariot par la porte en haut à droite, où tu peux la libérer, au lieu de la mettre dans la machine.", "en": "Set the rails to take the creature on the cart through the door at the top right, where you can set it free, instead of putting it in the machine."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-all-achievements-scorn/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/scorn-walkthrough"}
+      ]
+    },
+    {
+      "achievement": "002",
+      "tip": {"fr": "Tout se joue dans l'acte 1, au choix que tu fais pendant l'énigme des rails. L'autre choix donne un autre succès.", "en": "It is all decided in act 1, by the choice you make during the rail puzzle. The other choice gives another achievement."},
+      "spoiler": {"fr": "Ramène le chariot dans la salle de l'ascenseur, dépose la créature dans la machine avec la grue, actionne le petit interrupteur, puis ramasse le bras.", "en": "Bring the cart back to the lift room, drop the creature into the machine with the crane, use the small switch, then pick up the arm."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-all-achievements-scorn/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/scorn-walkthrough"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/379726/article/scorn-act-1-walkthrough-all-puzzle-solutions-guide/"}
+      ]
+    },
+    {
+      "achievement": "003",
+      "tip": {"fr": "Il tombe à la toute fin de l'acte 1, une fois la dernière énigme résolue.", "en": "It unlocks at the very end of act 1, once the last puzzle is solved."},
+      "spoiler": {"fr": "Il faut placer trois capsules dans le grand arbre au centre. Prends d'abord ton outil sur la plateforme de la salle centrale : il fait sortir les deux capsules qui manquent, une à chaque bout.", "en": "You need to place three capsules in the large tree in the centre. First take your tool from the platform in the central room: it brings out the two missing capsules, one at each end."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-all-achievements-scorn/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/scorn-walkthrough"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/379726/article/scorn-act-1-walkthrough-all-puzzle-solutions-guide/"}
+      ]
+    },
+    {
+      "achievement": "008",
+      "tip": {"fr": "Il tombe à la fin de l'acte 4, quand tu quittes les lieux.", "en": "It unlocks at the end of act 4, when you leave the place."},
+      "spoiler": {"fr": "Réunis les trois pièces du labyrinthe, résous l'énigme pour faire monter la salle, prends la rampe de gauche et démarre le train.", "en": "Gather the three maze pieces, solve the puzzle to raise the room, take the left ramp and start the train."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-all-achievements-scorn/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/380508/article/scorn-act-4-walkthrough-all-puzzle-solutions-guide/"}
+      ]
+    },
+    {
+      "achievement": "009",
+      "tip": {"fr": "Il tombe pendant l'acte 5, en suivant l'histoire.", "en": "It unlocks during act 5, as you follow the story."},
+      "spoiler": {"fr": "Après la porte de niveau 5, cours jusqu'à l'appareil chirurgical avant que ta main se recouvre, puis vise la tête du parasite avec la pince.", "en": "After the level 5 door, run to the surgical device before your hand gets covered again, then aim the claw at the parasite's head."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-all-achievements-scorn/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/380506/article/scorn-act-5-walkthrough-all-puzzle-solutions-guide/"}
+      ]
+    },
+    {
+      "achievement": "012",
+      "tip": {"fr": "C'est la fin du jeu. La dernière porte se referme trop vite si tu es seul.", "en": "This is the end of the game. The last door closes too fast if you are alone."},
+      "spoiler": {"fr": "Attache-toi à la machine pour contrôler deux corps, ouvre la porte avec l'un, pose l'autre sur la dalle, puis porte ton corps jusqu'à la lumière.", "en": "Attach yourself to the machine to control two bodies, open the door with one, stand on the plate with the other, then carry your body towards the light."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-all-achievements-scorn/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/scorn-walkthrough"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/380506/article/scorn-act-5-walkthrough-all-puzzle-solutions-guide/"}
+      ]
+    }
+  ]
+}
