@@ -54,10 +54,10 @@ fn decrypt(raw: &[u8]) -> Option<Vec<u8>> {
         return None;
     }
     let cipher = Aes256::new(&Array::from(*KEY));
-    for chunk in data.chunks_exact_mut(BLOCK) {
-        let mut block = Array::try_from(&*chunk).ok()?;
+    for chunk in data.as_chunks_mut::<BLOCK>().0 {
+        let mut block = Array::from(*chunk);
         cipher.decrypt_block(&mut block);
-        chunk.copy_from_slice(&block);
+        *chunk = block.into();
     }
     let pad = usize::from(*data.last()?);
     if pad == 0 || pad > BLOCK {
@@ -157,10 +157,10 @@ pub mod tests {
         let pad = BLOCK - data.len() % BLOCK;
         data.extend(std::iter::repeat_n(pad as u8, pad));
         let cipher = Aes256::new(&Array::from(*KEY));
-        for chunk in data.chunks_exact_mut(BLOCK) {
-            let mut block = Array::try_from(&*chunk).unwrap();
+        for chunk in data.as_chunks_mut::<BLOCK>().0 {
+            let mut block = Array::from(*chunk);
             cipher.encrypt_block(&mut block);
-            chunk.copy_from_slice(&block);
+            *chunk = block.into();
         }
         let mut text = Vec::new();
         for c in data.chunks(3) {

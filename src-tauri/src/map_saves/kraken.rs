@@ -191,11 +191,11 @@ fn symbols(b: &mut Bits, n: usize, extra: &[u32]) -> Option<Vec<u8>> {
         sym = gap(b, *first)?;
         rest = tail;
     }
-    for pair in rest.chunks_exact(2) {
-        check(pair[0] < 9)?;
-        let count = b.read(pair[0]) as usize + (1 << pair[0]);
+    for [size, skip] in rest.as_chunks().0 {
+        check(*size < 9)?;
+        let count = b.read(*size) as usize + (1 << size);
         run(&mut out, &mut sym, count)?;
-        sym += gap(b, pair[1])?;
+        sym += gap(b, *skip)?;
     }
     let left = n.checked_sub(out.len())?;
     run(&mut out, &mut sym, left)?;

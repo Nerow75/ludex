@@ -33,7 +33,7 @@ impl<'a> Bytes<'a> {
             return Some(String::from_utf8_lossy(raw.strip_suffix(&[0]).unwrap_or(raw)).into_owned());
         }
         let raw = self.take((len.unsigned_abs() as usize).checked_mul(2)?)?;
-        let units: Vec<u16> = raw.chunks_exact(2).map(|c| u16::from_le_bytes([c[0], c[1]])).take_while(|u| *u != 0).collect();
+        let units: Vec<u16> = raw.as_chunks().0.iter().map(|c| u16::from_le_bytes(*c)).take_while(|u| *u != 0).collect();
         Some(String::from_utf16_lossy(&units))
     }
 }

@@ -382,11 +382,11 @@ mod tests {
         let s = source(1_030_300);
         let newest = view(s, &dir.env(), &mut cache, None).unwrap();
         assert_eq!(newest.slots.iter().map(|s| (s.number, s.minutes, s.readable)).collect::<Vec<_>>(), [(Some(3), None, false), (Some(2), Some(1), true), (Some(1), Some(120), true)]);
-        assert_eq!(newest.found, [second.clone()], "la plus récente qui se lit");
+        assert_eq!(newest.found, std::slice::from_ref(&second), "la plus récente qui se lit");
         let old = newest.slots[2].key.clone();
         assert_eq!(view(s, &dir.env(), &mut cache, Some(&old)).unwrap().found, [first]);
         for unknown in ["..", "../user1.dat", "ffffffffffff"] {
-            assert_eq!(view(s, &dir.env(), &mut cache, Some(unknown)).unwrap().found, [second.clone()], "{unknown}");
+            assert_eq!(view(s, &dir.env(), &mut cache, Some(unknown)).unwrap().found, std::slice::from_ref(&second), "{unknown}");
         }
         assert!(newest.slots.iter().all(|s| !s.key.contains("123")));
     }
@@ -399,7 +399,7 @@ mod tests {
         let raw = silksong(&[(&a.0, &a.1)], 60);
         dir.write(path, &raw, 100);
         let s = source(1_030_300);
-        assert_eq!(view(s, &dir.env(), &mut cache, None).unwrap().found, [point.clone()]);
+        assert_eq!(view(s, &dir.env(), &mut cache, None).unwrap().found, std::slice::from_ref(&point));
         dir.write(path, &raw[..raw.len() / 2], 50);
         assert_eq!(view(s, &dir.env(), &mut cache, None).unwrap().found, [point]);
         dir.write(path, &silksong(&[], 90), 10);
