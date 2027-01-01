@@ -1,0 +1,75 @@
+{
+  "appid": 3357650,
+  "game": "PRAGMATA",
+  "checked": "2027-01-01",
+  "hidden": {
+    "1": {"fr": "Un lieu sûr", "en": "Rendezvous"},
+    "2": {"fr": "Disciple d'Edison", "en": "Power Trip"},
+    "3": {"fr": "Un guide parfait", "en": "The Purr-fect Guide"},
+    "4": {"fr": "Une autre Pragmata", "en": "Another Pragmata"},
+    "5": {"fr": "Mémoire fiable", "en": "Entrusted Memory"},
+    "6": {"fr": "Mission révélée", "en": "Mission Unveiled"},
+    "7": {"fr": "Nouvel éveil", "en": "Awakening"},
+    "8": {"fr": "Entrée en force", "en": "Sentinel Breach"},
+    "9": {"fr": "Notre promesse", "en": "Our Promise"}
+  },
+  "tips": [
+    {
+      "achievement": "11",
+      "tip": {"fr": "Impossible au premier essai : cette difficulté s'ouvre après avoir fini le jeu, et demande une partie toute neuve. Prévois donc deux parties.", "en": "Not possible on the first go: this difficulty opens once you have finished the game, and needs a brand new game. So plan for two runs."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/pragmata-trophy-achievement-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/pragmata-trophy-guide-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "14",
+      "tip": {"fr": "C'est une activité en option au Refuge. Parle à Diana chaque fois que tu y reviens, et accepte quand elle propose de jouer.", "en": "It is an optional activity in the Shelter. Talk to Diana each time you come back, and accept when she offers to play."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/pragmata-trophy-achievement-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/pragmata-trophy-guide-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "16",
+      "tip": {"fr": "Chaque secteur a sa propre série. Termine la fouille d'un seul secteur plutôt que d'en ramasser un peu partout.", "en": "Each sector has its own series. Finish searching one sector rather than picking up a few everywhere."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/pragmata-trophy-achievement-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/pragmata-trophy-guide-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "19",
+      "tip": {"fr": "Les simulations s'ouvrent avec des données d'entraînement cachées dans les secteurs, souvent près d'un robot Cabin cassé. Trouve-les toutes pour avoir la liste complète.", "en": "Simulations open with training data hidden in the sectors, often near a broken Cabin robot. Find them all to get the whole list."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/pragmata-trophy-achievement-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/pragmata-trophy-guide-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "20",
+      "tip": {"fr": "Il faut une clé rouge, et elles sont rares. Garde-les pour une zone que tu peux gagner, et va voir les récompenses de la carte à jetons.", "en": "You need a red key, and they are rare. Keep them for a zone you can win, and check the rewards of the stamp board."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/pragmata-trophy-guide-all-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/pragmata-red-keys-red-zones-all-locations/"}
+      ]
+    },
+    {
+      "achievement": "25",
+      "tip": {"fr": "Le lunum pur se trouve surtout dans les zones rouges et les coffres bien cachés. Le chemin de l'histoire n'en donne presque pas.", "en": "Pure Lunum is mostly found in red zones and well hidden chests. The story path gives almost none."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/pragmata-trophy-achievement-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/pragmata-trophy-guide-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "26",
+      "missable": true,
+      "tip": {"fr": "C'est le succès à surveiller. Passe à l'imprimante avant chaque nouveau secteur et fabrique tout ce qu'elle propose, avant la fin de l'histoire.", "en": "This is the one to watch. Visit the printer before each new sector and make everything it offers, before the end of the story."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/pragmata-trophy-achievement-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/pragmata-trophy-guide-all-achievements/"}
+      ]
+    }
+  ]
+}

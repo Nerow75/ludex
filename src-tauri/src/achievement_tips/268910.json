@@ -1,0 +1,91 @@
+{
+  "appid": 268910,
+  "game": "Cuphead",
+  "checked": "2027-01-01",
+  "hidden": {
+    "CompleteDevil": {"fr": "Swing You Sinner", "en": "Swing You Sinner"},
+    "BadEnding": {"fr": "Selling Out", "en": "Selling Out"},
+    "FoundSecretPassage": {"fr": "Cutting Corners", "en": "Cutting Corners"},
+    "SmallPlaneOnlyWin": {"fr": "Bravo Zulu P-26", "en": "Bravo Zulu P-26"},
+    "NoHitsTakenDicePalace": {"fr": "Rolling Sixes", "en": "Rolling Sixes"},
+    "FoundAllMoney": {"fr": "High Roller", "en": "High Roller"},
+    "PacifistRun": {"fr": "Pacifist", "en": "Pacifist"},
+    "DefeatDevilPhase2": {"fr": "A Horrible Night To Have a Curse", "en": "A Horrible Night To Have a Curse"},
+    "Paladin": {"fr": "Paladin", "en": "Paladin"}
+  },
+  "tips": [
+    {
+      "achievement": "BadEnding",
+      "tip": {"fr": "Devant le dernier boss, accepte son offre. Ta partie n'est pas perdue : recharge-la, puis refuse pour te battre.", "en": "In front of the last boss, accept the offer. Your game is not lost: load it again, then refuse in order to fight."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/1246-cuphead.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-secret-achievements-trophies-cuphead/"}
+      ]
+    },
+    {
+      "achievement": "GoodEnding",
+      "tip": {"fr": "Le mode simple ne suffit pas : il faut battre chaque boss en mode normal pour récupérer son contrat et atteindre la fin.", "en": "Simple mode is not enough: you must beat every boss on regular to get its contract and reach the end."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/1246-cuphead.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/122508/article/cuphead-how-to-unlock-secret-black-and-white-mode-secrets-guide/"}
+      ]
+    },
+    {
+      "achievement": "FoundSecretPassage",
+      "tip": {"fr": "Tu peux le faire dès la première île, sans battre un seul boss : cherche un passage caché par les arbres, au bord de l'eau.", "en": "You can do it on the first isle, without beating a single boss: look for a passage hidden by the trees, near the water."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/1246-cuphead.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/map-shortcuts-cuphead/"}
+      ]
+    },
+    {
+      "achievement": "UnlockedAllSupers",
+      "tip": {"fr": "Il y en a trois, une par île. Chacune se gagne dans un mausolée, où il faut parer les fantômes avant qu'ils touchent l'urne.", "en": "There are three, one per isle. Each is won in a mausoleum, where you must parry the ghosts before they touch the urn."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/1246-cuphead.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-secret-achievements-trophies-cuphead/"}
+      ]
+    },
+    {
+      "achievement": "PacifistRun",
+      "tip": {"fr": "Seuls les niveaux de plateforme comptent, pas les boss. Traverse-les sans rien tuer, et une option d'image en noir et blanc se débloque en plus.", "en": "Only the platforming levels count, not the bosses. Cross them without killing anything, and a black and white picture option unlocks too."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/1246-cuphead.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/122508/article/cuphead-how-to-unlock-secret-black-and-white-mode-secrets-guide/"}
+      ]
+    },
+    {
+      "achievement": "CompleteWorldDLC",
+      "tip": {"fr": "Ne t'arrête pas aux boss visibles sur la carte : un boss caché compte aussi, et il se trouve grâce au cimetière.", "en": "Don't stop at the bosses you can see on the map: a hidden boss counts too, and you find it through the graveyard."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/cuphead-dlc-achievements-and-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/324876/article/cuphead-the-delicious-last-course-how-to-find-the-secret-boss/"}
+      ]
+    },
+    {
+      "achievement": "HP9",
+      "tip": {"fr": "Équipe la breloque qui donne le plus de cœurs, puis tourne en rond sur la carte plusieurs fois : un génie double ta vie. En mode simple ou normal seulement.", "en": "Equip the charm that gives the most hearts, then walk in circles on the map several times: a genie doubles your health. On simple or regular only."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/activate-game-djimmi-cuphead/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/325518/article/cuphead-how-to-give-yourself-double-hp-with-this-secret-developer-cheat-code/"}
+      ]
+    },
+    {
+      "achievement": "DefeatDevilPhase2",
+      "tip": {"fr": "Achète la relique brisée, équipe-la, puis écoute les trois alpinistes du podium. Chacun donne une direction, différente dans chaque partie.", "en": "Buy the broken relic, equip it, then listen to the three climbers on the podium. Each gives a direction, different in every game."},
+      "spoiler": {"fr": "Au cimetière, touche les tombes dans l'ordre : premier, deuxième, troisième. Un portail s'ouvre au centre.", "en": "In the graveyard, touch the gravestones in order: first, second, third. A portal opens in the center."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/324876/article/cuphead-the-delicious-last-course-how-to-find-the-secret-boss/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/graveyard-puzzle-cuphead-dlc/"}
+      ]
+    },
+    {
+      "achievement": "Paladin",
+      "tip": {"fr": "Il faut d'abord battre le boss caché du cimetière, puis gagner contre des boss avec la relique obtenue. Les tout premiers boss du jeu comptent aussi.", "en": "First beat the hidden boss of the graveyard, then win against bosses with the relic you got. The very first bosses of the game count too."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/325516/article/cuphead-delicious-last-course-dlc-how-to-unlock-the-divine-relic-cursed-relic-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/cuphead-dlc-achievements-and-trophy-guide/"}
+      ]
+    }
+  ]
+}

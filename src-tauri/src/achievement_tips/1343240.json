@@ -1,0 +1,126 @@
+{
+  "appid": 1343240,
+  "game": "Thymesia",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_DEFEAT_VARG": {"fr": "Varg", "en": "Varg"},
+    "ACH_DEFEAT_MAGICIAN": {"fr": "Odur", "en": "Odur"},
+    "ACH_DEFEAT_BAT": {"fr": "La Reine pendue", "en": "The Hanged Queen"},
+    "ACH_DEFEAT_CORVUS": {"fr": "Corvus", "en": "Corvus"},
+    "ACH_DEFEAT_URD": {"fr": "Urd", "en": "Urd"},
+    "ACH_DEFEAT_MAGICIAN_LV2": {"fr": "Odur muté", "en": "Mutated Odur"},
+    "ACH_DEFEAT_PUPPET": {"fr": "Dieu des frénétiques", "en": "God of the Fools"},
+    "ACH_DEFEAT_BUG": {"fr": "Son de l'abîme", "en": "Sound of the Abyss"},
+    "ACH_ENDING_001": {"fr": "Pouvoir du chaos", "en": "Chaotic Power"},
+    "ACH_ENDING_002": {"fr": "Pouvoir du vil-sang", "en": "Power of Vile Blood"},
+    "ACH_ENDING_003": {"fr": "Bénédiction du sang-pur", "en": "Blessing of Pure Blood"},
+    "ACH_ENDING_004": {"fr": "Force harmonisée", "en": "Harmonized Force"},
+    "ACH_ENDING_005": {"fr": "Pouvoir de la purification", "en": "Power of Cleansing"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_DEFEAT_URD",
+      "tip": {"fr": "Boss facultatif : il attend dans la mission secondaire de la troisième zone.", "en": "Optional boss: found in the third area's sub-quest."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/348710/article/thymesia-how-to-find-all-boss-cores/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/thymesia-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_DEFEAT_MAGICIAN_LV2",
+      "tip": {"fr": "Boss facultatif : il attend au bout des missions secondaires de la première zone.", "en": "Optional boss: found at the end of the first area's sub-quests."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/348710/article/thymesia-how-to-find-all-boss-cores/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/thymesia-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_DEFEAT_PUPPET",
+      "tip": {"fr": "Boss facultatif : il attend au bout des missions secondaires de la première zone.", "en": "Optional boss: found at the end of the first area's sub-quests."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/348710/article/thymesia-how-to-find-all-boss-cores/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/thymesia-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_DEFEAT_BUG",
+      "tip": {"fr": "Boss facultatif : il attend au bout des missions secondaires de la deuxième zone.", "en": "Optional boss: found at the end of the second area's sub-quests."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/348710/article/thymesia-how-to-find-all-boss-cores/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/thymesia-how-to-get-all-endings"}
+      ]
+    },
+    {
+      "achievement": "ACH_ENDING_001",
+      "tip": {"fr": "Après le dernier combat, choisis deux noyaux qui ne vont pas ensemble.", "en": "After the last fight, choose two cores that do not belong together."},
+      "spoiler": {"fr": "Par exemple celui d'Urd et celui du Son de l'abîme.", "en": "For example Urd's and the Sound of the Abyss's."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/thymesia-how-to-get-all-endings"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/thymesia-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_ENDING_002",
+      "tip": {"fr": "Tout se joue dans les deux noyaux choisis après le dernier combat.", "en": "It all depends on the two cores you choose after the last fight."},
+      "spoiler": {"fr": "Prends deux noyaux parmi ceux d'Odur, du Dieu des frénétiques et du Son de l'abîme.", "en": "Take two of these three cores: Odur, God of the Fools, Sound of the Abyss."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/347336/article/thymesia-how-to-get-all-endings-best-worst-endings-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/thymesia-how-to-get-all-endings"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/thymesia-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_ENDING_003",
+      "tip": {"fr": "Tout se joue dans les deux noyaux choisis après le dernier combat.", "en": "It all depends on the two cores you choose after the last fight."},
+      "spoiler": {"fr": "Urd et Varg.", "en": "Urd and Varg."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/thymesia-how-to-get-all-endings"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/347336/article/thymesia-how-to-get-all-endings-best-worst-endings-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/thymesia-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_ENDING_004",
+      "tip": {"fr": "Tout se joue dans les deux noyaux choisis après le dernier combat. Ensuite, ne touche plus à rien.", "en": "It all depends on the two cores you choose after the last fight. Then keep your hands off the controls."},
+      "spoiler": {"fr": "Odur muté et la Reine pendue.", "en": "Mutated Odur and the Hanged Queen."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/thymesia-how-to-get-all-endings"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/thymesia-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_ENDING_005",
+      "tip": {"fr": "Deux noyaux donnent deux fins différentes : tout dépend de ce que tu fais pendant la scène.", "en": "One pair of cores gives two different endings: it depends on what you do during the scene."},
+      "spoiler": {"fr": "Odur muté et la Reine pendue, puis avance vers l'arbre en gardant la touche appuyée.", "en": "Mutated Odur and the Hanged Queen, then hold forward to walk to the tree."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/thymesia-how-to-get-all-endings"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/thymesia-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_COMPLETE_ALL_LEVELS",
+      "tip": {"fr": "Les missions secondaires comptent. Elles s'ouvrent une fois la mission principale de la zone finie, et cachent quatre boss facultatifs.", "en": "Sub-quests count. They open once the area's main mission is done, and hide four optional bosses."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/thymesia-100-full-achievement-guide.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/348710/article/thymesia-how-to-find-all-boss-cores/"}
+      ]
+    },
+    {
+      "achievement": "ACH_FIRST_FULL_UPGRADE_POTION",
+      "tip": {"fr": "Mets tout dans une seule potion. Les objets d'amélioration tombent d'ennemis costauds et isolés : ne les évite pas.", "en": "Put everything into a single potion. The upgrade items drop from tough, lone enemies: do not skip them."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/thymesia-100-full-achievement-guide.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/348712/article/thymesia-how-to-fully-upgrade-your-potion-alchemy-enhancer-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ALL_ENDING",
+      "tip": {"fr": "Une seule partie suffit. Après chaque fin, le jeu te ramène avant le dernier combat : refais-le avec deux autres noyaux de boss.", "en": "One playthrough is enough. After each ending, the game takes you back before the last fight: do it again with two other boss cores."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/thymesia-how-to-get-all-endings"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/347336/article/thymesia-how-to-get-all-endings-best-worst-endings-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/thymesia-100-full-achievement-guide.html"}
+      ]
+    }
+  ]
+}

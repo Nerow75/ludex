@@ -47,7 +47,6 @@ import { LetterRail } from "./LetterRail";
 import { OwnedGrid, type OwnedGridHandle } from "./OwnedGrid";
 import { EmptyState } from "./States";
 import { useOwnedLibraries } from "./useOwnedLibraries";
-import { PageTools } from "./PageHead";
 
 interface Choice {
   game: OwnedGame;
@@ -195,7 +194,6 @@ export function NotInstalledView(ctx: SectionContext) {
   };
 
   const items = [
-    { id: "all" as StoreFilter, label: n.all, count: String(found.length) },
     ...filterStores(filter, counts).map((s) => ({ id: s as StoreFilter, label: storeName(s), count: String(counts[s]), icon: <LauncherIcon platform={s} size={14} /> })),
   ];
   const entries: MenuEntry<OwnedCopy>[] = (choice?.game.copies ?? []).map((copy) => ({ kind: "item", key: copy.store, label: installChoice(copy.store), action: copy }));
@@ -216,20 +214,15 @@ export function NotInstalledView(ctx: SectionContext) {
 
   return (
     <section className="ni" aria-label={n.title} data-nav-2d ref={root}>
-      <PageTools>
-        {games.length > 0 && (
+      {games.length > 0 && (
+        <div className="filters">
+          <FilterRow label={n.filter} items={items} active={filter} none="all" nav onPick={pick} />
           <label className="search ni__search" role="search">
             <SearchIcon />
             <span className="sr-only">{n.search}</span>
             <input data-nav type="search" value={query} maxLength={100} placeholder={n.search} onChange={(e) => setQuery(e.target.value)} onKeyDown={onSearchKey} />
           </label>
-        )}
-      </PageTools>
-
-      {games.length > 0 && (
-        <div className="filters">
-          <FilterRow label={n.filter} items={items} active={filter} nav onPick={pick} />
-          <span className="ni__fresh" role="status">{reading ? n.loading : checked ? n.fresh(relativeTime(checked)) : ""}</span>
+          <span className="ni__fresh" role="status">{!reading && found.length > 0 && `${t.library.gameCount(found.length)} · `}{reading ? n.loading : checked ? n.fresh(relativeTime(checked)) : ""}</span>
           <button type="button" className="btn-ghost" data-nav aria-disabled={reading} onClick={() => !reading && visible.forEach((s) => void load(s, true))}>{g.refresh}</button>
         </div>
       )}

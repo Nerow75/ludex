@@ -1,0 +1,67 @@
+{
+  "appid": 1475810,
+  "game": "Ghostwire: Tokyo",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_001": {"fr": "Prémices", "en": "Beginnings"},
+    "ACH_002": {"fr": "Troubles", "en": "Trouble"},
+    "ACH_003": {"fr": "Connexion", "en": "Connection"},
+    "ACH_004": {"fr": "Contorsions", "en": "Contortion"},
+    "ACH_005": {"fr": "Séparation", "en": "Severance"},
+    "ACH_006": {"fr": "Liens", "en": "Binding"},
+    "ACH_007": {"fr": "Conclusions", "en": "Conclusions"},
+    "ACH_034": {"fr": "Nos amies les bêtes", "en": "Animal Lover"},
+    "ACH_035": {"fr": "Photographe amateur", "en": "Amateur Photographer"},
+    "ACH_036": {"fr": "Sécurité rapprochée", "en": "You Wouldn't Steal a Spirit"},
+    "ACH_037": {"fr": "Pas de chance", "en": "Don't Worry About It"},
+    "ACH_038": {"fr": "À deux, c'est mieux", "en": "Better Together"},
+    "ACH_047": {"fr": "Tireur d'élite", "en": "Sniper"},
+    "ACH_053": {"fr": "Sur un petit nuage", "en": "Walking on Air"},
+    "ACH_056": {"fr": "Tsukimi solitaire", "en": "Lonely Tsukimi"},
+    "ACH_057": {"fr": "Histoires d'horreur à raconter à l'école", "en": "Scary Stories to Tell at School"},
+    "ACH_058": {"fr": "Photographe des esprits", "en": "Spirit Photographer"},
+    "ACH_066": {"fr": "Bienvenue à Shibuya", "en": "Welcome to Shibuya"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_010",
+      "tip": {"fr": "Améliore tôt la vision spectrale et augmente ton nombre de katashiro : tu repères et tu portes plus d'esprits à chaque tour de quartier. Vise les 100 % avant la dernière mission.", "en": "Upgrade Spectral Vision early and raise your number of katashiro: you spot and carry more spirits on each trip. Aim for 100% before the last mission."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-trophies-and-how-to-get-platinum/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/294109/article/ghostwire-tokyo-how-to-find-all-relics-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_011",
+      "tip": {"fr": "Améliore tôt la vision spectrale et augmente ton nombre de katashiro : tu repères et tu portes plus d'esprits à chaque tour de quartier. Vise les 100 % avant la dernière mission.", "en": "Upgrade Spectral Vision early and raise your number of katashiro: you spot and carry more spirits on each trip. Aim for 100% before the last mission."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-trophies-and-how-to-get-platinum/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/294109/article/ghostwire-tokyo-how-to-find-all-relics-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_017",
+      "tip": {"fr": "Apporte chaque relique aux chats marchands qui la demandent : ils paient, et leurs commandes donnent aussi des tenues et des katashiro.", "en": "Take each relic to the cat merchant that asks for it: they pay, and their requests also give outfits and katashiro."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-trophies-and-how-to-get-platinum/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/294109/article/ghostwire-tokyo-how-to-find-all-relics-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_027",
+      "tip": {"fr": "Il y en a 25, chacun déguisé en objet banal. Cherche l'objet qui a une queue.", "en": "There are 25, each disguised as an ordinary object. Look for the object that has a tail."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-trophies-and-how-to-get-platinum/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/294772/article/ghostwire-tokyo-how-to-find-all-tanuki-locations-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_030",
+      "tip": {"fr": "Beaucoup de tenues viennent des collectionneurs de reliques et des missions secondaires : avance les deux ensemble plutôt que de tout acheter.", "en": "Many outfits come from relic collectors and side missions: work on both together rather than buying everything."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-trophies-and-how-to-get-platinum/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/294109/article/ghostwire-tokyo-how-to-find-all-relics-locations-guide/"}
+      ]
+    }
+  ]
+}

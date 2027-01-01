@@ -1,0 +1,54 @@
+{
+  "appid": 2169200,
+  "game": "Sniper Elite: Resistance",
+  "checked": "2027-01-01",
+  "hidden": {
+    "REWARD_5_INDUSTRIAL_ACTION": {"fr": "Action industrielle", "en": "Industrial Action"},
+    "REWARD_6_BLAST_FROM_THE_PAST": {"fr": "En rouge et ruines", "en": "Blast from the Past"},
+    "REWARD_7_GRAPES_OF_WRATH": {"fr": "Les raisins de la colère", "en": "Grapes of Wrath"},
+    "REWARD_8_WHATEVER_IT_TAKES": {"fr": "Quoi qu'il en coûte", "en": "Whatever it Takes"}
+  },
+  "tips": [
+    {
+      "achievement": "REWARD_11_CREME_DE_LA_CREME",
+      "tip": {"fr": "Fais d'abord la campagne dans une difficulté plus basse : tu apprends les cartes et tu ouvres d'autres points de départ. Ensuite seulement, passe en Authentique.", "en": "Play the campaign on a lower difficulty first: you learn the maps and open other starting points. Only then move to Authentic."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/sniper-elite-resistance-trophy-guide-how-to-get-the-platinum"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/sniper-elite-resistance-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_43_SPREAD_YOUR_WINGS",
+      "tip": {"fr": "Ce sont des aigles de pierre, posés en hauteur sur les bâtiments. Le menu des états de service montre ceux qui manquent, et chaque mission se rejoue.", "en": "They are stone eagles, high up on buildings. The service record menu shows which ones are missing, and every mission can be replayed."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-stone-eagle-locations-sniper-elite-resistance-for-spread-your-wings-trophy/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/sniper-elite-resistance-all-stone-eagles-locations"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/sniper-elite-resistance-trophy-guide-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "REWARD_44_INNOVATOR",
+      "tip": {"fr": "Un seul établi dans la première mission, puis trois dans chacune des suivantes où il y en a. Ils donnent aussi des pièces d'arme : cherche-les tôt.", "en": "Only one workbench in the first mission, then three in each of the next ones that have any. They also give weapon parts: look for them early."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-workbenches-locations-sniper-elite-resistance/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/sniper-elite-resistance-all-workbenches-locations"}
+      ]
+    },
+    {
+      "achievement": "REWARD_53_PROPAGANDIST",
+      "tip": {"fr": "Ces missions sont fermées au départ. Il y en a sept, chacune ouverte par une affiche de propagande cachée dans un niveau de la campagne.", "en": "These missions are locked at first. There are seven, each opened by a propaganda poster hidden in a campaign level."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-propaganda-poster-locations-in-sniper-elite-resistance/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/sniper-elite-resistance-propaganda-posters-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_54_PROPAGANDA_MACHINE",
+      "tip": {"fr": "Ces missions sont fermées au départ. Il y en a sept, chacune ouverte par une affiche de propagande cachée dans un niveau de la campagne.", "en": "These missions are locked at first. There are seven, each opened by a propaganda poster hidden in a campaign level."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-propaganda-poster-locations-in-sniper-elite-resistance/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/sniper-elite-resistance-propaganda-posters-locations-guide/"}
+      ]
+    }
+  ]
+}

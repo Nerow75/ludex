@@ -1,0 +1,69 @@
+{
+  "appid": 2592160,
+  "game": "Dispatch",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_MENTOR_FAIL": {"fr": "« T'avais pas prévu ça ? »", "en": "\"Didn’t see that coming?\""},
+    "ACH_MENTOR_SUCCESS": {"fr": "« Désolé, gamin. »", "en": "\"Sorry, kid.\""},
+    "ACH_CONVOY": {"fr": "« On appuie sur le champignon. »", "en": "\"All gas no brakes baby.\""},
+    "ACH_MERCY": {"fr": "« Cet enfoiré est sacrément stylé. »", "en": "\"I can confirm he’s a bad ass.\""},
+    "ACH_VENGEANCE": {"fr": "« Meeeeuuuurtre ! »", "en": "\"Muuuuurrrdaaaaah!\""},
+    "ACH_STRETCHER": {"fr": "« Ah, du sang ? »", "en": "\"I'm a bleeder.\""},
+    "ACH_CAR": {"fr": "« Un truc de prévu ce soir ? »", "en": "\"Any plans tonight?\""},
+    "ACH_FRIENDS": {"fr": "« Restons amis. »", "en": "\"We can just be friends.\""},
+    "ACH_TRUTH_TOLD": {"fr": "« C'est carrément un vrai super-héros. »", "en": "\"That’s, like, a real superhero.\""},
+    "ACH_TRUTH_HID": {"fr": "« Je suis le gars derrière son écran. »", "en": "\"I’m the guy behind the desk.\""},
+    "ACH_FIRST_SHOT": {"fr": "« L'air est chimique par ici. »", "en": "\"It smells very chemically in here.\""},
+    "ACH_SECOND_CHANCE": {"fr": "« J'aimerais te faire encore l'amour. »", "en": "\"I wish to make love to you again.\""},
+    "ACH_TIE": {"fr": "« Surveille tes arrières, Robert. »", "en": "\"Watch your back, Robert.\""},
+    "ACH_KNIFE": {"fr": "« Mais j'ai félicité Invisimeuf... »", "en": "\"But I cheered for Invisigal...\""},
+    "ACH_DONUT": {"fr": "« Dans ma bouche et dans mon... »", "en": "\"Love ‘em from my mouth to my butt.\""},
+    "ACH_STORE": {"fr": "« Tiens. T'es content ? »", "en": "\"There. You happy now?\""}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_TRUTH_TOLD",
+      "tip": {"fr": "Tout se joue sur une réponse, dans l'épisode 5. Copie ta sauvegarde dans un autre emplacement avant : il te faut les deux versions.", "en": "It all comes down to one answer, in episode 5. Copy your save to another slot first: you need both versions."},
+      "spoiler": {"fr": "« Je suis Robert » cache la vérité, « Je suis Mecha Man » la révèle.", "en": "\"I'm Robert\" hides the truth, \"I'm Mecha Man\" reveals it."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/dispatch-all-trophies-achievements-complete-guide-episodes-1-6/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-choices-outcomes-in-dispatch-episode-5-complete-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_TRUTH_HID",
+      "tip": {"fr": "Tout se joue sur une réponse, dans l'épisode 5. Copie ta sauvegarde dans un autre emplacement avant : il te faut les deux versions.", "en": "It all comes down to one answer, in episode 5. Copy your save to another slot first: you need both versions."},
+      "spoiler": {"fr": "« Je suis Robert » cache la vérité, « Je suis Mecha Man » la révèle.", "en": "\"I'm Robert\" hides the truth, \"I'm Mecha Man\" reveals it."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/dispatch-all-trophies-achievements-complete-guide-episodes-1-6/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-choices-outcomes-in-dispatch-episode-5-complete-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_FIRST_SHOT",
+      "tip": {"fr": "Dans l'épisode 4, tu choisis une recrue, et chaque choix a son succès. Copie ta sauvegarde juste avant.", "en": "In episode 4 you pick a new recruit, and each choice has its own achievement. Copy your save just before."},
+      "spoiler": {"fr": "Waterboy pour la première chance, Phenomaman pour la seconde.", "en": "Waterboy for the first shot, Phenomaman for the second chance."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/dispatch-all-trophies-achievements-complete-guide-episodes-1-6/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-choices-outcomes-in-dispatch-episode-4-complete-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SECOND_CHANCE",
+      "tip": {"fr": "Dans l'épisode 4, tu choisis une recrue, et chaque choix a son succès. Copie ta sauvegarde juste avant.", "en": "In episode 4 you pick a new recruit, and each choice has its own achievement. Copy your save just before."},
+      "spoiler": {"fr": "Waterboy pour la première chance, Phenomaman pour la seconde.", "en": "Waterboy for the first shot, Phenomaman for the second chance."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/dispatch-all-trophies-achievements-complete-guide-episodes-1-6/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-choices-outcomes-in-dispatch-episode-4-complete-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_DONUT",
+      "tip": {"fr": "La réponse dépend de ce que choisissent les autres joueurs. Si rien ne tombe, recharge et essaie un autre donut.", "en": "The answer depends on what other players choose. If nothing unlocks, reload and try another donut."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/dispatch-all-trophies-achievements-complete-guide-episodes-1-6/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-choices-outcomes-in-dispatch-episode-2-complete-guide/"}
+      ]
+    }
+  ]
+}

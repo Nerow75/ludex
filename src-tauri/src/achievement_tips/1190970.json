@@ -1,0 +1,185 @@
+{
+  "appid": 1190970,
+  "game": "House Flipper 2",
+  "checked": "2027-01-01",
+  "hidden": {
+    "MyHomeIsACastle": {"fr": "Ma maison est mon château", "en": "My home is my castle"},
+    "LockedAndSafe": {"fr": "À double tour", "en": "Locked'n'Safe"},
+    "IsMoonMadeOfCheese": {"fr": "La Lune est en fromage ?", "en": "Is the Moon made of cheese?"},
+    "TeaCeremony": {"fr": "Cérémonie du thé", "en": "Tea ceremony"},
+    "ItWarmsNotOnlyMyHeart": {"fr": "Chaud au cœur… mais pas que", "en": "It warms not only my heart"},
+    "WishMeLuck": {"fr": "Gage de chance", "en": "Wish me luck"}
+  },
+  "tips": [
+    {
+      "achievement": "Bullseye",
+      "tip": {"fr": "Impossible à plat : il faut lancer de haut. Pose la poubelle dans le jardin de la petite maison à retaper, sur la côte, et vise depuis un toit ou un balcon.", "en": "You can't do it on flat ground: you need height. Place the bin in the yard of the \"Tiny house to flip\" job, on the coast, and aim from a roof or balcony."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/house-flipper-2-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "FullHouse",
+      "tip": {"fr": "Neuf peluches, dans neuf missions de l'histoire : quatre en banlieue, deux sur la côte, trois en forêt. Une mission finie se rejoue, et tu peux rentrer dès que tu as la peluche.", "en": "Nine figures, in nine story jobs: four in the suburbs, two on the coast, three in the forest. A finished job can be replayed, and you can go home as soon as you have the figure."},
+      "spoiler": {"fr": "Banlieue : chambre, garage, entrée près du canard jaune, carton du salon. Côte : étagère près de la salle de bains, buanderie. Forêt : étagère près du piano, commode de la chambre d'enfant, placard de la cuisine.", "en": "Suburbs: bedroom, garage, entrance near the yellow duck, box in the living room. Coast: shelf near the bathroom, laundry room. Forest: shelf near the piano, dresser in the kid's bedroom, kitchen cabinet."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/house-flipper-2-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ImAnArchitect",
+      "tip": {"fr": "En mode Bac à sable, construis une vraie maison : sol, murs, toit et porte, puis enregistre-la.", "en": "In Sandbox Mode, build a real house: floor, walls, roof and door, then save it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/house-flipper-2-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ThatWasALot",
+      "tip": {"fr": "Il faut 3 000 taches. Nettoie à fond chaque mission et ça viendra vers la fin de l'histoire.", "en": "You need 3,000 stains. Clean every job fully and it will come near the end of the story."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/house-flipper-2-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "MountEverest",
+      "tip": {"fr": "Le plus long du jeu. C'est la distance parcourue par le rouleau qui compte : suis ton compteur, et finis en repassant sur un long mur.", "en": "The longest one in the game. The distance your roller travels is what counts: follow your counter, and finish by going over a long wall again and again."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/house-flipper-2-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "BusinessIsBooming",
+      "tip": {"fr": "Achète une maison, rénove-la et vends-la : la première suffit.", "en": "Buy a house, renovate it and sell it: the first one is enough."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/house-flipper-2-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ChangeOfEnvironment",
+      "tip": {"fr": "Achète une maison, puis déplace ton bureau dedans depuis sa fiche.", "en": "Buy a house, then move your office there from its page."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/house-flipper-2-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "DejaVu",
+      "tip": {"fr": "Relance une mission déjà terminée, depuis le début.", "en": "Start a job you have already finished again, from scratch."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/house-flipper-2-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "CharmingTalker",
+      "tip": {"fr": "Décroche quand un client appelle pendant une mission, et laisse-le parler.", "en": "Pick up when a client calls during a job, and let them talk."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/house-flipper-2-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "FullControl",
+      "tip": {"fr": "Achète 20 petites lampes, relie-les une par une au même interrupteur avec l'outil de câblage, puis allume.", "en": "Buy 20 cheap lamps, connect them one by one to the same switch with the wiring tool, then turn it on."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/house-flipper-2-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ImGrateful",
+      "tip": {"fr": "Il est dans une mission de la forêt de Coralroot, celle où l'on te demande plus de lumière.", "en": "It is in a Coralroot Forest job, the one called \"More light, please\"."},
+      "spoiler": {"fr": "À l'étage, dans la chambre, par terre près du lit.", "en": "Upstairs, in the bedroom, on the floor by the bed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/house-flipper-2-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "DontTryThisAtHome",
+      "tip": {"fr": "Améliore d'abord l'outil de nettoyage : c'est un de ses avantages qui donne le spray. Puis vise une prise, pas un interrupteur.", "en": "Upgrade the cleaning tool first: one of its perks gives you the spray. Then aim at an outlet, not a light switch."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/house-flipper-2-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "TheFastAndTheCleanest",
+      "tip": {"fr": "Refais la toute première mission et rends-la dès la première étoile : pas besoin de tout finir.", "en": "Replay the very first job and hand it in at the first star: no need to finish everything."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/house-flipper-2-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ChangeOfMind",
+      "tip": {"fr": "Change le style d'un meuble avec l'outil de flipper, dans le mode prévu pour ça.", "en": "Change the style of a piece of furniture with the Flipper Tool, in its Change Style mode."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/house-flipper-2-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ItAintThatEasy",
+      "tip": {"fr": "Essaie de vendre un sac poubelle avec l'outil de flipper.", "en": "Try to sell a trash bag with the Flipper Tool."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/house-flipper-2-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "WorkSmartNotHard",
+      "tip": {"fr": "Prends une grande poubelle dehors et rentre-la dans la maison. Si rien ne tombe, jettes-y un sac.", "en": "Take a large bin from outside and bring it into the house. If nothing unlocks, throw a bag in it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/house-flipper-2-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "WithGreatPower",
+      "tip": {"fr": "Le plus lent est le sens du flipper : déclenche-le sans arrêt, même quand il n'y a rien à trouver.", "en": "The slowest one is Flipper Sense: trigger it all the time, even when there is nothing to find."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/house-flipper-2-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "MarathonRunner",
+      "tip": {"fr": "Ça vient presque seul avec l'histoire. S'il te manque des kilomètres, cours autour d'une grande propriété.", "en": "It almost comes by itself with the story. If you are a few kilometres short, run around a large property."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/house-flipper-2-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "HouseHoarder",
+      "tip": {"fr": "Possède trois maisons en même temps : garde-les au lieu de les revendre.", "en": "Own three houses at the same time: keep them instead of selling."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/house-flipper-2-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "TheTablesHaveTurned",
+      "tip": {"fr": "En mode Bac à sable, salis ta propriété : beaucoup de déchets et quelques taches.", "en": "In Sandbox Mode, mess up your property: lots of trash and a few stains."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/house-flipper-2-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Tinkerer",
+      "tip": {"fr": "Il y en a 12 dans l'onglet de montage, débloqués au fil du jeu. Inutile de viser trois étoiles.", "en": "There are 12 in the Assembly tab, unlocked as you play. No need for three stars."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/house-flipper-2-100-full-achievement-guide.html"}
+      ]
+    }
+  ]
+}

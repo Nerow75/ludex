@@ -1,0 +1,101 @@
+{
+  "appid": 1345890,
+  "game": "Deliver Us Mars",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_FINISH_PROLOGUE": {"fr": "Chez soi...", "en": "Home Is..."},
+    "ACH_RYAN_WAIT": {"fr": "Qui attend cinq minutes, sérieusement ?", "en": "Who waits five minutes, seriously?"},
+    "ACH_FINISH_EARTHCAMPUS": {"fr": "Petite Ourse", "en": "Moonbear"},
+    "ACH_CLIMB_FIRST": {"fr": "Prendre le coup de main", "en": "Getting the hang of it"},
+    "ACH_FINISH_ZEPHYR": {"fr": "Tu veux aller dans l'espace ?", "en": "Want to Go to Space?"},
+    "ACH_FINISH_CRASHSITE": {"fr": "Au bord du précipice", "en": "On the Precipice"},
+    "ACH_FINISH_HERSCHEL": {"fr": "Un coin de paradis", "en": "A Nice Place to Live"},
+    "ACH_PRISONROOM": {"fr": "Le gang", "en": "The Gang"},
+    "ACH_FINISH_HABITAS1": {"fr": "C'était un rêve pour eux", "en": "The Dream for These Folks"},
+    "ACH_FINISH_ODUM": {"fr": "Pas les lapins, pas les abeilles", "en": "Not the Rabbits, Not the Bees"},
+    "ACH_AYLA_IN_LOVE": {"fr": "Quand ACE rencontre AYLA", "en": "When ACE met AYLA"},
+    "ACH_FINISH_HABITAS2": {"fr": "Tels des animaux", "en": "Like Animals"},
+    "ACH_MARSWORM": {"fr": "Shai-Hulud ?", "en": "Shai-Hulud?"},
+    "ACH_FINISH_WRECKAGE": {"fr": "Temps difficiles", "en": "Desperate Times"},
+    "ACH_BIRDSPEAKER": {"fr": "Simulacre", "en": "Simulacrum"},
+    "ACH_FINISH_UNISON": {"fr": "Désirs et besoins", "en": "Wants and Needs"},
+    "ACH_FINISH_EPILOGUE": {"fr": "Livrez-nous Mars", "en": "Delivered Us Mars"},
+    "ACH_COLLECT_ROVER": {"fr": "Batteries faibles, tout est devenu noir", "en": "Their batteries were low and it got dark"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_COLLECT_PROFILE_ALL",
+      "tip": {"fr": "Il faut tous les objets à collecter, et les quatre succès de collection tombent en chemin : objets, hologrammes, bandes dessinées et AstroChats. Rien n'est perdu : chaque chapitre se rejoue.", "en": "You need every collectible, and the four collection achievements come along the way: objects, holograms, comics and AstroTalks. Nothing is lost: every chapter can be replayed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deliver-us-mars-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deliver-us-mars-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH_RYAN_WAIT",
+      "tip": {"fr": "Au chapitre 1, quand on te dit de monter dans le camion, ne monte pas. Reste sur place un peu plus de cinq minutes.", "en": "In chapter 1, when you are told to get in the truck, don't. Stay where you are for a little over five minutes."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deliver-us-mars-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deliver-us-mars-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHALLENGE_ZEPHYR",
+      "tip": {"fr": "Chapitre 2. Va droit au propulseur, coupe d'abord l'alimentation, puis les panneaux, puis les attaches. Évite de toucher les cellules d'énergie : elles explosent. Le chrono s'arrête quand le sas est refermé.", "en": "Chapter 2. Go straight to the thruster, cut the power first, then the panels, then the fixings. Don't hit the power cells: they explode. The clock stops once the airlock is closed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deliver-us-mars-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deliver-us-mars-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHALLENGE_HERSCHEL",
+      "tip": {"fr": "Chapitre 4. Le chrono part à la fin de la scène devant la carrière. Saute de corniche en corniche et sprinte jusqu'au bas du monte-charge. Après une mort, relance le chapitre, le temps serait trop court.", "en": "Chapter 4. The clock starts when the scene in front of the quarry ends. Jump from ledge to ledge and sprint to the foot of the elevator. After a death, restart the chapter, as you would run out of time."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deliver-us-mars-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deliver-us-mars-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH_PRISONROOM",
+      "tip": {"fr": "Chapitre 5, dans la zone des cellules. Il faut deux répartiteurs de faisceau pour ouvrir une cellule en plus de ce que demande l'histoire.", "en": "Chapter 5, in the cell area. You need two beam splitters to open one more cell than the story asks for."},
+      "spoiler": {"fr": "Un répartiteur va dans la cellule du bout, l'autre renvoie le rayon depuis le bureau. Dans la cellule ouverte, passe par le trou du fond : une photo t'attend à côté.", "en": "One splitter goes in the cell at the end, the other sends the beam from the office. In the opened cell, go through the hole at the back: a picture waits next door."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deliver-us-mars-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deliver-us-mars-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHALLENGE_ODUM",
+      "tip": {"fr": "Chapitre 6. Dès la fin de la scène sur la crête, descends en sprintant et lâche-toi par petits paliers sur les parois de glace pour aller plus vite.", "en": "Chapter 6. As soon as the scene on the ridge ends, sprint down and drop in small steps along the ice walls to go faster."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deliver-us-mars-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deliver-us-mars-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH_BIRDSPEAKER",
+      "tip": {"fr": "Chapitre 9, pendant la marche à deux. Écarte-toi du chemin vers la droite et approche de ce qui fait le bruit d'oiseaux.", "en": "Chapter 9, during the walk with someone. Step off the path to the right and get close to what makes the bird sounds."},
+      "spoiler": {"fr": "C'est un poteau avec des haut-parleurs. Reste à côté quelques secondes.", "en": "It is a pole with speakers. Stand next to it for a few seconds."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deliver-us-mars-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deliver-us-mars-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHALLENGE_UNISON",
+      "tip": {"fr": "Chapitre 9. Regarde d'abord le rythme des décharges, puis grimpe et saute entre deux. Le chapitre se rejoue si tu prends un coup.", "en": "Chapter 9. Watch the rhythm of the discharges first, then climb and jump between two of them. The chapter can be replayed if you get hit."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deliver-us-mars-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deliver-us-mars-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH_COLLECT_ROVER",
+      "tip": {"fr": "Il y en a cinq, aux chapitres 5, 6, 8 et 9. Fouille les côtés avant de suivre la route : un par chapitre, sauf au chapitre 8, qui en a deux.", "en": "There are five, in chapters 5, 6, 8 and 9. Look to the sides before you follow the road: one per chapter, except chapter 8, which has two."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deliver-us-mars-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deliver-us-mars-guide-all-nasa-rovers-and-their-locations"}
+      ]
+    }
+  ]
+}

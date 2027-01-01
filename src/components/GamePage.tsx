@@ -63,7 +63,7 @@ export function GamePage({ game, from, previous, next, moving, leaving, source, 
       onScroll={(e) => e.currentTarget.toggleAttribute("data-scrolled", e.currentTarget.scrollTop > 8)}
     >
       <div className="sheet__veil" aria-hidden />
-      <nav className="sheet__nav" data-nav-zone="nav" aria-label={text.label}>
+      <nav className="sheet__nav" data-nav-zone="nav" data-tauri-drag-region aria-label={text.label}>
         <button type="button" className="btn-ghost" data-nav title={text.backTitle} onClick={onBack}><ChevronLeftIcon />{from}</button>
         {(previous || next) && (
           <span className="sheet__steps">

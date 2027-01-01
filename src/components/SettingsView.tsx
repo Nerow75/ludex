@@ -68,7 +68,7 @@ import { MOTIONS, TEXT_SIZES } from "../lib/accessibility";
 import { CustomThemes } from "./CustomThemes";
 import { EditionsPanel } from "./EditionsPanel";
 import { ThemeGallery } from "./ThemeGallery";
-import { AccessibilityIcon, BellIcon, CheckIcon, GridIcon, InfoIcon, PaletteIcon, SaveIcon, SlidersIcon, UserIcon } from "./Icons";
+import { AccessibilityIcon, BellIcon, CheckIcon, GridIcon, InfoIcon, PaletteIcon, ReportIcon, SaveIcon, SlidersIcon, UserIcon } from "./Icons";
 import { NOTIFICATION_ROWS } from "../lib/notifications";
 import { discordHelp } from "../lib/discord";
 import { ludexVersion } from "../lib/format";
@@ -490,10 +490,6 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, tips, onTips, o
 
   return (
     <section className="set" aria-label={tx.title} data-nav-2d ref={top}>
-      <div className="bar">
-        <h2>{tx.title}</h2>
-        <button type="button" className="btn-ghost set__small" data-nav onClick={onReport}>{tx.report.title}</button>
-      </div>
       {error && <p className="set__msg is-error" role="alert">{error}</p>}
       {!info ? (
         <p className="set__note">{tx.loading}</p>
@@ -506,6 +502,7 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, tips, onTips, o
                 <span>{tx.pages[id]}</span>
               </button>
             ))}
+            <button type="button" className="set__tab set__report" data-nav onClick={onReport}><ReportIcon /><span>{tx.report.title}</span></button>
           </nav>
           <div className="set__page">
           <section className="set__group" aria-labelledby="set-look" hidden={page !== "look"}>

@@ -11,7 +11,7 @@ import { useColumns } from "./LibraryGrid";
 import { useVirtualRows } from "./useVirtualRows";
 
 const TILE_MIN = 208;
-const GAP_X = 16;
+const GAP_X = 14;
 const TEXT_H = 48;
 
 export interface OwnedGridHandle {

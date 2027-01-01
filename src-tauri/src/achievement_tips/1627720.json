@@ -1,0 +1,86 @@
+{
+  "appid": 1627720,
+  "game": "Lies of P",
+  "checked": "2027-01-01",
+  "hidden": {
+    "LOP_102": {"fr": "Real boy : They all lived happily ever after", "en": "Real boy : They all lived happily ever after"},
+    "LOP_103": {"fr": "Free from the puppet string", "en": "Free from the puppet string"},
+    "LOP_104": {"fr": "Rise of P", "en": "Rise of P"},
+    "LOP_105": {"fr": "La première marionnette", "en": "The First Puppet"},
+    "LOP_118": {"fr": "Premier mensonge", "en": "First Lie"},
+    "LOP_124": {"fr": "Maître du défilé", "en": "Parade Master"},
+    "LOP_125": {"fr": "Veilleur désarticulé", "en": "Scrapped Watchman"},
+    "LOP_126": {"fr": "Flamme du Roi", "en": "King's Flame"},
+    "LOP_127": {"fr": "Archevêque déchu", "en": "Fallen Archbishop"},
+    "LOP_128": {"fr": "Match reporté", "en": "The Delayed Match"},
+    "LOP_129": {"fr": "Roi des marionnettes", "en": "King of Puppets"},
+    "LOP_130": {"fr": "Le champion de l'évolution", "en": "The Champion of Evolution"},
+    "LOP_131": {"fr": "Monstre vert dévoreur de marionnettes", "en": "Puppet-Devouring Green Monster"},
+    "LOP_132": {"fr": "Maître du défilé corrompu", "en": "Corrupted Parade Master"},
+    "LOP_133": {"fr": "Vengeance noire", "en": "Revenge of Black"},
+    "LOP_134": {"fr": "La personne complète", "en": "The Complete One"},
+    "LOP_135": {"fr": "Le dieu éveillé", "en": "The Awakened God"},
+    "LOP_136": {"fr": "Porter un fruit pièce d'or", "en": "Bear Gold Coin Fruit"},
+    "LOP_140": {"fr": "L'histoire de celui qui rêve", "en": "The Story of the One Who Dreamed"},
+    "LOP_144": {"fr": "The Rose's Memory", "en": "The Rose's Memory"},
+    "LOP_145": {"fr": "Volonté tenace", "en": "Enduring Resolve"},
+    "LOP_151": {"fr": "Marionnettiste de la mort", "en": "Puppeteer of Death"},
+    "LOP_152": {"fr": "Gardien tourmenté", "en": "Anguished Guardian"},
+    "LOP_153": {"fr": "Artiste de sang", "en": "The Blood Artist"},
+    "LOP_154": {"fr": "Honneur et vengeance", "en": "Honor and Revenge"}
+  },
+  "tips": [
+    {
+      "achievement": "LOP_102",
+      "tip": {"fr": "Tes mensonges ou ta franchise comptent tout au long du jeu, mais c'est une dernière demande, après le dernier boss, qui décide.", "en": "Your lies or your honesty count all through the game, but one last request, after the last boss, decides."},
+      "spoiler": {"fr": "Quand Geppetto te demande ton cœur, donne-le.", "en": "When Geppetto asks for your heart, give it to him."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lies-of-p-all-endings-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/476134/article/lies-of-p-how-to-unlock-both-endings/"}
+      ]
+    },
+    {
+      "achievement": "LOP_104",
+      "tip": {"fr": "Mens à chaque fois que le jeu te laisse le choix : c'est la fin qui demande le plus d'humanité. La toute dernière demande compte aussi.", "en": "Lie every time the game lets you choose: this ending needs the most humanity. The very last request counts too."},
+      "spoiler": {"fr": "Accorde la paix à Sophia, puis refuse de donner ton cœur à Geppetto : un boss de plus t'attend.", "en": "Give Sophia peace, then refuse to give your heart to Geppetto: one more boss awaits."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lies-of-p-all-endings-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/476134/article/lies-of-p-how-to-unlock-both-endings/"}
+      ]
+    },
+    {
+      "achievement": "LOP_105",
+      "tip": {"fr": "Il y a un combat de plus après ce qui ressemble au dernier boss, selon ta réponse à une demande. Garde des soins.", "en": "There is one more fight after what looks like the last boss, depending on your answer to a request. Keep some healing."},
+      "spoiler": {"fr": "Refuse de donner ton cœur à Geppetto.", "en": "Refuse to give your heart to Geppetto."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lies-of-p-all-endings-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/476134/article/lies-of-p-how-to-unlock-both-endings/"}
+      ]
+    },
+    {
+      "achievement": "LOP_112",
+      "tip": {"fr": "Garde l'Ergo rare que laissent les boss : il s'échange contre ces armes. Les deux dernières dépendent de ta fin, donc prévois une Nouvelle partie +.", "en": "Keep the rare Ergo that bosses drop: it is traded for these weapons. The last two depend on your ending, so plan for a New Game Plus."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lies-of-p-how-to-unlock-the-special-weapon-collector-achievement/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/lies-of-p-all-normal-and-special-weapon-locations"}
+      ]
+    },
+    {
+      "achievement": "LOP_114",
+      "tip": {"fr": "Impossible en une seule partie : plusieurs disques ne se vendent ou ne se donnent qu'en Nouvelle partie +. Commence la collection dès la première pour n'avoir que ceux-là à chercher.", "en": "Not possible in one run: several records are only sold or given in New Game Plus. Start collecting on the first run so that only those are left."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lies-of-p-all-record-locations-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lies-of-p-all-records"}
+      ]
+    },
+    {
+      "achievement": "LOP_141",
+      "missable": true,
+      "tip": {"fr": "Après le générique, ne lance pas tout de suite la Nouvelle partie + : retourne à l'hôtel et fouille le bureau.", "en": "After the credits, don't start New Game Plus right away: go back to the hotel and search the study."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lies-of-p-all-endings-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/476134/article/lies-of-p-how-to-unlock-both-endings/"}
+      ]
+    }
+  ]
+}

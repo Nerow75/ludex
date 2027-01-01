@@ -1,0 +1,105 @@
+{
+  "appid": 2114740,
+  "game": "Blasphemous 2",
+  "checked": "2027-01-01",
+  "hidden": {
+    "AC01": {"fr": "Mille ans plus tard", "en": "A Thousand Years Later"},
+    "AC02": {"fr": "Sang et poussière", "en": "Blood and Dust"},
+    "AC03": {"fr": "Sang et or", "en": "Blood and Gold"},
+    "AC04": {"fr": "Sang et fer", "en": "Blood and Iron"},
+    "AC05": {"fr": "L'outil le plus affûté", "en": "The Sharpest Tool in the Shed"},
+    "AC06": {"fr": "La dernière ascension", "en": "The Last Ascension"},
+    "AC07": {"fr": "La mer meurt sur les côtes", "en": "The Sea dies on the Shore"},
+    "AC08": {"fr": "Forgé dans le feu", "en": "Forged in Fire"},
+    "AC09": {"fr": "Fermosa Fembra", "en": "Fermosa Fembra"},
+    "AC10": {"fr": "L'attente est terminée", "en": "The Wait is Over"},
+    "AC11": {"fr": "Un cœur d'or", "en": "A Heart of Gold"},
+    "AC33": {"fr": "Ultima Ratio", "en": "Ultima Ratio"},
+    "AC41": {"fr": "Bonne année !", "en": "Happy New Year!"},
+    "AC42": {"fr": "Deux anciens mangeant de la soupe", "en": "Two Old Ones Eating Soup"},
+    "AC101": {"fr": "Dernier repos", "en": "In Repose"},
+    "AC102": {"fr": "Prisonnier du Saint Retour", "en": "Prisoner of the Holy Return"},
+    "AC103": {"fr": "À la merci du Miracle funeste", "en": "At the Mercy of the Grievous Miracle"},
+    "AC107": {"fr": "Attention à la tête", "en": "Mind Your Head"},
+    "AC108": {"fr": "Compassion cruelle", "en": "Cruel Compassion"},
+    "AC109": {"fr": "Legs du Sinueux", "en": "Legacy of the Twisted One"},
+    "AC201": {"fr": "Expiation des péchés", "en": "Atonement of Sins"},
+    "AC202": {"fr": "Embrujo des flammes", "en": "Embrujo of the Flames"},
+    "AC203": {"fr": "Chœur des serviteurs", "en": "Chorus of the Servants"},
+    "AC204": {"fr": "Omnis Facies Poenitentiae", "en": "Omnis Facies Poenitentiae"},
+    "AC205": {"fr": "Lien indestructible", "en": "Unbreakable Bond"}
+  },
+  "tips": [
+    {
+      "achievement": "AC18",
+      "tip": {"fr": "Quatre récipients vides à trouver. L'un d'eux est la récompense du troisième défi de combat : avance aussi cette quête-là.", "en": "Four empty receptacles to find. One of them is the reward for the third combat challenge: move that quest forward too."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/blasphemous-2-all-flask-upgrade-locations-uses-potency"},
+        {"name": "VGKami", "url": "https://vgkami.com/blasphemous-2-where-to-find-all-empty-receptacles/"}
+      ]
+    },
+    {
+      "achievement": "AC19",
+      "tip": {"fr": "Quatre nœuds de rosaire à trouver. Une femme les attache pour toi : pense à retourner la voir. Le premier se vend en ville, pour 12 000 larmes.", "en": "Four rosary knots to find. A woman ties them on for you: remember to go back to her. The first one is sold in the city, for 12,000 Tears."},
+      "spoiler": {"fr": "Noms anglais des zones : Sacred Entombments (en haut d'un mur à gauche), Elevated Temples (entre par la droite), et Profundo Lamento, où le cortège de Choir of Thorns t'emmène contre un Forgotten Tribute.", "en": "Sacred Entombments (top of a wall on the left), Elevated Temples (come in from the right), and Profundo Lamento, where the procession in Choir of Thorns takes you for a Forgotten Tribute."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/blasphemous-2-all-abandoned-rosary-knot-locations-soledad-trophy-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/473775/article/blasphemous-ii-where-to-find-all-abandoned-rosary-knots/"}
+      ]
+    },
+    {
+      "achievement": "AC20",
+      "tip": {"fr": "Dix symboles. Ils restent invisibles sans une prière précise, à réciter juste à côté.", "en": "Ten symbols. They stay invisible without one specific prayer, to be used right next to them."},
+      "spoiler": {"fr": "La prière Chime of the Twisted One est dans la salle à droite du téléporteur de Mother of Mothers. Le premier symbole est sur le sarcophage du tout début.", "en": "The Chime of the Twisted One prayer is in the room to the right of the teleporter in Mother of Mothers. The first symbol is on the coffin from the very start."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/blasphemous-2-all-hidden-symbols"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/blasphemous-2-all-hidden-symbol-locations.html"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/blasphemous-ii-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "AC21",
+      "tip": {"fr": "Ils sont 33. Leur récompense sert aussi pour la fin A : ne t'arrête pas avant.", "en": "There are 33 of them. Their reward is also needed for Ending A: do not stop short."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/blasphemous-2-how-to-get-the-secret-ending-how-to-get-ending-a"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/blasphemous-ii-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "AC23",
+      "tip": {"fr": "Neuf sœurs, presque toutes derrière de faux murs. Frappe les parois suspectes.", "en": "Nine sisters, almost all of them behind fake walls. Hit any wall that looks wrong."},
+      "spoiler": {"fr": "Noms anglais des zones : deux dans Sacred Entombments, deux dans Choir of Thorns, une dans Palace of Embroideries, Grilles and Ruin, Mother of Mothers et Repose of the Silent One.", "en": "Two in Sacred Entombments, two in Choir of Thorns, one each in Palace of Embroideries, Grilles and Ruin, Mother of Mothers and Repose of the Silent One."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/blasphemous-2-all-sister-locations-hide-and-seek-trophy-guide"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/blasphemous-ii-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "AC25",
+      "tip": {"fr": "Cinq défis, et chacun s'ouvre en trouvant une des cinq filles d'une mourante. Retourne la voir après chaque trouvaille.", "en": "Five challenges, and each opens when you find one of a dying woman's five daughters. Go back to her after each find."},
+      "spoiler": {"fr": "Noms anglais des zones : Grilles and Ruin, Elevated Temples, Crown of Towers, Sunken Cathedral et Basilica of Absent Faces.", "en": "Grilles and Ruin, Elevated Temples, Crown of Towers, Sunken Cathedral and Basilica of Absent Faces."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/blasphemous-2-all-daughter-locations-house-of-grief-and-hatred-trophy-guide"},
+        {"name": "VGKami", "url": "https://vgkami.com/blasphemous-2-where-to-find-all-daughters/"}
+      ]
+    },
+    {
+      "achievement": "AC34",
+      "tip": {"fr": "Fais-en une partie à part : le chrono tourne dès le début du jeu. Prépare ta route avant de lancer.", "en": "Make it a separate run: the clock starts with the game. Plan your route before you begin."},
+      "spoiler": {"fr": "Le boss est sous Mother of Mothers. Un des guides conseille Veredicto comme première arme.", "en": "The boss is below Mother of Mothers. One of the guides advises Veredicto as your first weapon."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/blasphemous-2-a-sharp-rendezvous-achievement-guide.html"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/blasphemous-ii-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "AC41",
+      "tip": {"fr": "Une seule arme est assez lourde pour la faire sonner.", "en": "Only one weapon is heavy enough to ring it."},
+      "spoiler": {"fr": "C'est Veredicto. Une cloche pratique se trouve tout en haut de la ville, entre les points d'accroche.", "en": "It is Veredicto. A handy bell sits at the very top of the city, up the grapple points."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/blasphemous-2-how-to-ring-bells/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/blasphemous-ii-trophy-guide/"}
+      ]
+    }
+  ]
+}

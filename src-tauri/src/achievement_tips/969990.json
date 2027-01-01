@@ -1,0 +1,93 @@
+{
+  "appid": 969990,
+  "game": "SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_ARE_YOU_READY_NOW": {"fr": "Are you ready now?", "en": "Are you ready now?"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_JELLYFISHING",
+      "tip": {"fr": "Battre le boss du niveau ne suffit pas : ramasse la gelée qu'il laisse, puis retourne voir Carlo pour recevoir la spatule.", "en": "Beating the level's boss is not enough: pick up the jelly it leaves behind, then go back to Squidward for the spatula."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/defeat-king-jellyfish-battle-bikini-bottom-rehydrated/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_DOWN_TOWN",
+      "tip": {"fr": "Il faut trouver les volants éparpillés dans le quartier, puis les rapporter à Mme Puff. Regarde aussi sur les toits et dans le phare.", "en": "Find the steering wheels scattered around the area, then bring them to Mrs. Puff. Check the rooftops and the lighthouse too."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_KELP_FOREST",
+      "tip": {"fr": "Six campeurs sont perdus. Une fois tous trouvés, retourne parler à Mme Puff : c'est là que la spatule tombe.", "en": "Six campers are lost. Once you have found them all, go back to Mrs. Puff: that is when you get the spatula."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_FD_GRAVEYARD",
+      "tip": {"fr": "Le but est de libérer le navire : active les quatre canons du Hollandais volant pour se débarrasser de celui des robots.", "en": "The goal is to free the ship: set off the Flying Dutchman's four cannons to get rid of the robots' ship."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SOCK_OPERA",
+      "tip": {"fr": "Il y en a 80, réparties dans presque tous les niveaux. Rapporte-les à Patrick au passage : il échange 10 chaussettes contre une spatule dorée.", "en": "There are 80, spread over almost every level. Bring them to Patrick along the way: he trades 10 socks for a golden spatula."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHUM_BUCKET_BRAIN",
+      "tip": {"fr": "C'est la deuxième partie du dernier combat : détruis tous les fusibles, et sers-toi de la bulle guidée pour ceux que tu ne peux pas atteindre à pied.", "en": "This is the second part of the last fight: destroy every fuse, and use the Cruise Bubble for the ones you can't reach on foot."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/defeat-robot-spongebob-plankton-spongebob-squarepants-rehydrated/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ROBO_SB_BOSS",
+      "tip": {"fr": "Vise les points verts du robot avec la bulle guidée, quand il s'arrête entre deux attaques.", "en": "Aim at the robot's green spots with the Cruise Bubble, when it pauses between two attacks."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/defeat-robot-spongebob-plankton-spongebob-squarepants-rehydrated/"}
+      ]
+    },
+    {
+      "achievement": "ACH_COMPLETION",
+      "tip": {"fr": "Rien n'est ratable : tu peux revenir dans chaque niveau. Finis l'histoire d'abord, puis nettoie les 100 spatules et les 80 chaussettes.", "en": "Nothing is missable: you can go back to every level. Finish the story first, then clean up the 100 spatulas and the 80 socks."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_STAT_75_SPATULA_SEEKER",
+      "tip": {"fr": "Compte les spatules données par Patrick : une pour 10 chaussettes rapportées, soit huit au total.", "en": "Count the spatulas Patrick gives you: one for every 10 socks you bring him, eight in all."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_STAT_100_SPATULA_SEEKER",
+      "tip": {"fr": "Huit spatules s'achètent à M. Krabs, de plus en plus cher : 108 000 objets brillants en tout. Garde tes économies pour lui.", "en": "Mr. Krabs sells eight spatulas at rising prices: 108,000 shiny objects in all. Save up for him."},
+      "spoiler": {"fr": "Pour en gagner vite, casse les Tikis en série : sur la première piste de ski de Sand Mountain, ou à Goo Lagoon avec la bulle guidée.", "en": "To earn them fast, smash Tikis in a row: on the first ski slope in Sand Mountain, or in Goo Lagoon with the Cruise Bubble."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-fastest-way-to-farm-shiny-objects"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/farm-shiny-objects-fast-battle-bikini-bottom-rehydrated/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"}
+      ]
+    }
+  ]
+}
