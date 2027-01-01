@@ -67,6 +67,7 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 | `1203620.json` | Enshrouded | © Keen Games GmbH | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps) | GPL-3.0, HYPExMon5ter |
 | `377160.json` | Fallout 4 | © Bethesda Softworks | [ZippyParakeet097/commonwealth-survey](https://github.com/ZippyParakeet097/commonwealth-survey) | MIT, `Copyright (c) 2026 ZippyParakeet097` ; figurines : [Madden-debug/Fallout-4-Interactive-POI-Map](https://github.com/Madden-debug/Fallout-4-Interactive-POI-Map), `Copyright (c) 2020 Jake Dennison` |
 | `22380.json` | Fallout: New Vegas | © Bethesda Softworks, Obsidian Entertainment | [srt4rulez/fallout-new-vegas-interactive-map](https://github.com/srt4rulez/fallout-new-vegas-interactive-map) | MIT, `Copyright (c) 2020 Jake Dennison` |
+| `371660.json` | Far Cry Primal | © Ubisoft Entertainment | [programgames/far-cry-primal-map](https://github.com/programgames/far-cry-primal-map) | MIT, `Copyright (c) 2026 programgames` |
 | `39210.json` | FINAL FANTASY XIV Online | © SQUARE ENIX | [shonicth/FFXIV-PopTracker](https://github.com/shonicth/FFXIV-PopTracker) | MIT, `Copyright (c) 2025 Stripes007` |
 | `3599690.json` | Funi Raccoon Game | © Crayon, Kit, The Crayon Eating Company | [Jeffdev-Archipelago-Implementations/FuniRaccoonPopTracker](https://github.com/Jeffdev-Archipelago-Implementations/FuniRaccoonPopTracker) | MIT, `Copyright (c) 2025 Stripes007, Jeffdev` |
 | `916730.json` | Gato Roboto | © doinksoft, Devolver Digital | [Ravenmist-Games/Gato-Roboto-AP-Tracker](https://github.com/Ravenmist-Games/Gato-Roboto-AP-Tracker) | MIT, `Copyright (c) 2025 Nick Ryan` |
@@ -162,3 +163,5 @@ CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
 OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
+
+Noms français repris d'une autre source que celle des positions : Final Fantasy XIV par l'API publique [XIVAPI](https://v2.xivapi.com) (textes © SQUARE ENIX), DOOM et Heretic par `language.csv` de [GZDoom](https://github.com/ZDoom/gzdoom) (GPL-3.0), Quake par les textes français de sa réédition (© id Software).
