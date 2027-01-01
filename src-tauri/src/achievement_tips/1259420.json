@@ -41,6 +41,54 @@
       ]
     },
     {
+      "achievement": "DG1_ACH_19",
+      "tip": {"fr": "Lance un caillou pour séparer ta cible du groupe, puis arrive lentement par-derrière. Une élimination furtive rapporte aussi plus d'expérience que les autres : autant en faire une habitude.", "en": "Throw a rock to draw your target away from the group, then come slowly from behind. A stealth kill also gives more experience than any other: make it a habit."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/days-gone-15-basic-tips-and-tricks-to-keep-in-mind-while-playing"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173416/article/days-gone-11-tips-to-help-you-survive-the-freak-apocalypse-beginners-guide/"}
+      ]
+    },
+    {
+      "achievement": "DG1_ACH_27",
+      "tip": {"fr": "Ce sont les hordes qui en donnent le plus, de loin. Garde-les pour la fin, quand tu es bien armé, et fouille tous les corps après chaque combat.", "en": "Hordes give by far the most. Save them for the end, when you are well armed, and search every body after each fight."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/days-gone-guide-how-to-level-up-quickly-earn-money-faster-and-more"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/farm-freaker-ears-days-gone/"}
+      ]
+    },
+    {
+      "achievement": "DG1_ACH_29",
+      "tip": {"fr": "Commence par les souvenirs des personnages : il y en a 33, dont 7 donnés par l'histoire. La plupart des autres sont posés dans les camps alliés, sur des tables et des étagères.", "en": "Start with the character keepsakes: there are 33, and 7 come from the story. Most of the others sit in friendly camps, on tables and shelves."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173670/article/days-gone-character-collectibles-guide-all-33-locations/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/6483-days-gone.html"}
+      ]
+    },
+    {
+      "achievement": "DG1_ACH_30",
+      "tip": {"fr": "Commence par les souvenirs des personnages : il y en a 33, dont 7 donnés par l'histoire. La plupart des autres sont posés dans les camps alliés, sur des tables et des étagères.", "en": "Start with the character keepsakes: there are 33, and 7 come from the story. Most of the others sit in friendly camps, on tables and shelves."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173670/article/days-gone-character-collectibles-guide-all-33-locations/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/6483-days-gone.html"}
+      ]
+    },
+    {
+      "achievement": "DG1_ACH_32",
+      "tip": {"fr": "Remets le courant dans un checkpoint du NERO : mets de l'essence dans le générateur et rallume-le. Les caisses à l'intérieur contiennent l'injecteur. Coupe d'abord les haut-parleurs, sinon le bruit attire les mutants.", "en": "Restore power at a NERO checkpoint: put fuel in the generator and start it again. The crates inside hold the injector. Disable the loudspeakers first, or the noise draws Freakers."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173434/article/days-gone-all-nero-injector-locations-how-to-fully-upgrade-health-stamina-focus/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/days-gone-15-basic-tips-and-tricks-to-keep-in-mind-while-playing"}
+      ]
+    },
+    {
+      "achievement": "DG1_ACH_33",
+      "tip": {"fr": "Mets tous tes injecteurs dans la même jauge dès le début. Ils se trouvent dans les checkpoints et les sites de recherche du NERO, partout sur la carte.", "en": "Put all your injectors into the same bar from the start. They are found in NERO checkpoints and research sites, all over the map."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173434/article/days-gone-all-nero-injector-locations-how-to-fully-upgrade-health-stamina-focus/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/days-gone-15-basic-tips-and-tricks-to-keep-in-mind-while-playing"}
+      ]
+    },
+    {
       "achievement": "DG1_ACH_34",
       "tip": {"fr": "Vends aux camps la viande, les plantes et les oreilles de mutants : chaque vente fait monter la confiance.", "en": "Sell meat, plants and Freaker ears to the camps: each sale raises trust."},
       "sources": [
@@ -54,6 +102,63 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/173416/article/days-gone-11-tips-to-help-you-survive-the-freak-apocalypse-beginners-guide/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/days-gone-beginners-guide/"}
+      ]
+    },
+    {
+      "achievement": "DG1_ACH_36",
+      "tip": {"fr": "L'argent d'un camp ne se dépense que dans ce camp. Choisis-en un seul et donne-lui tes oreilles, ta viande et ses missions.", "en": "A camp's money can only be spent in that camp. Pick one and give it your ears, your meat and your work on its missions."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/days-gone-guide-how-to-level-up-quickly-earn-money-faster-and-more"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/farm-credits-days-gone-money/"}
+      ]
+    },
+    {
+      "achievement": "DG1_ACH_37",
+      "tip": {"fr": "Brûle les nids au cocktail Molotov, c'est de loin le plus rapide. Dans un checkpoint du NERO, remettre le courant suffit. Nids et checkpoints deviennent aussi des points de voyage rapide.", "en": "Burn the nests with Molotovs, by far the quickest way. At a NERO checkpoint, restoring power is enough. Nests and checkpoints also become fast travel points."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173434/article/days-gone-all-nero-injector-locations-how-to-fully-upgrade-health-stamina-focus/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/days-gone-15-basic-tips-and-tricks-to-keep-in-mind-while-playing"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/locate-destroy-freaker-nest-days-gone/"}
+      ]
+    },
+    {
+      "achievement": "DG1_ACH_38",
+      "tip": {"fr": "Deux compétences de survie doublent ce que tu ramasses : l'une sur les animaux, l'autre sur les plantes. Prends-les tôt, chaque vente monte aussi la confiance du camp.", "en": "Two survival skills double what you gather: one for animals, the other for plants. Take them early, each sale also raises the camp's trust."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/days-gone-15-basic-tips-and-tricks-to-keep-in-mind-while-playing"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173416/article/days-gone-11-tips-to-help-you-survive-the-freak-apocalypse-beginners-guide/"}
+      ]
+    },
+    {
+      "achievement": "DG1_ACH_42",
+      "tip": {"fr": "Les missions de l'histoire rapportent le plus d'expérience, puis celles des camps. Les hordes et les camps ennemis comblent le reste.", "en": "Story missions give the most experience, then camp missions. Hordes and enemy camps make up the rest."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/days-gone-guide-how-to-level-up-quickly-earn-money-faster-and-more"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/level-up-fast-days-gone/"}
+      ]
+    },
+    {
+      "achievement": "DG1_ACH_46",
+      "tip": {"fr": "Attaque en plein jour : la horde dort, serrée dans son repaire. Arrive avec des cocktails Molotov, du napalm, des explosifs et une arme automatique à gros chargeur, et lance tout sur le tas dès le départ.", "en": "Attack in daylight: the horde is asleep, packed inside its den. Bring Molotovs, napalm, explosives and an automatic weapon with a big magazine, and throw everything at the pile right away."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173435/article/days-gone-how-to-unlock-all-horde-locations-successfully-destroy-them-all/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/days-gone-guide-all-horde-locations-and-the-best-ways-to-defeat-them"}
+      ]
+    },
+    {
+      "achievement": "DG1_ACH_63",
+      "tip": {"fr": "Avant la partie, équipe des injecteurs qui vont avec ta façon de jouer. Certains t'aident, d'autres durcissent la partie : lis bien leur effet.", "en": "Before the run, equip injectors that suit the way you play. Some help you, others make the run harder: read their effect carefully."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/all-days-gone-remastered-new-modes-explained-horde-assault-permadeath-speedrun/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/days-gone-remastered-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "DG1_ACH_65",
+      "tip": {"fr": "Tu peux choisir la difficulté la plus basse. Prends aussi l'option par acte : mourir te ramène au début de l'acte, pas au début du jeu.", "en": "You can pick the lowest difficulty. Also take the per act option: dying sends you back to the start of the act, not to the start of the game."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/all-days-gone-remastered-new-modes-explained-horde-assault-permadeath-speedrun/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/days-gone-remastered-trophaeen-guide/"}
       ]
     }
   ]

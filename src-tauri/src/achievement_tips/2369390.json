@@ -33,6 +33,58 @@
       ]
     },
     {
+      "achievement": "FC6_Ach_15",
+      "tip": {"fr": "Ramasse un coq avant de parier : il y en a un dans une caisse en bois, juste à côté de la première arène. Commence par la difficulté la plus basse.", "en": "Pick up a rooster before you bet: there is one in a wooden box right next to the first ring. Start with the lowest difficulty."},
+      "spoiler": {"fr": "L'arène est à la ferme des Montero, entourée de drapeaux colorés. Parle à Ivan Minoso pour lancer le combat.", "en": "The ring is at Montero Farm, with coloured flags around it. Talk to Ivan Minoso to start the fight."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/cockfighting-minigame-far-cry-6/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/far-cry-6-all-rooster-locations"}
+      ]
+    },
+    {
+      "achievement": "FC6_Ach_19",
+      "tip": {"fr": "À chaque étape, tu choisis entre plusieurs façons de faire. Prends celle qui a le plus de chances de réussir avec les compétences de ton chef.", "en": "At each stage you choose between several approaches. Take the one with the best odds of success for your leader's skills."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/fc6-los-bandidos-operations/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/271745/article/far-cry-6-how-to-farm-for-industrial-circuits-rare-materials-guide/"}
+      ]
+    },
+    {
+      "achievement": "FC6_Ach_21",
+      "tip": {"fr": "Deux armes ne sont pas dans un coffre. L'une se gagne en finissant une course Gran Premio, l'autre en montant le pavillon de chasse d'un camp au niveau 3.", "en": "Two weapons are not in a chest. One is earned by finishing a Gran Premio race, the other by raising a camp's Hunting Lodge to level 3."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/far-cry-6-all-unique-weapons-and-where-to-find-them"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/weapons-locations-far-cry-6/"}
+      ]
+    },
+    {
+      "achievement": "FC6_Ach_25",
+      "tip": {"fr": "Cherche près des ordinateurs portables, sur les tables et les établis, dans des bâtiments et des bases. L'une d'elles ne se ramasse pas : c'est la récompense d'une chasse au trésor.", "en": "Look near laptops, on tables and workbenches, in buildings and bases. One of them is not picked up: it is the reward of a treasure hunt."},
+      "spoiler": {"fr": "La chasse au trésor s'appelle « And The Beat Goes On », à Valle de Oro. Une autre clé se cache dans la cabane où commence le jeu, à Esperanza, et une dans un bunker sous une colline d'El Este.", "en": "The treasure hunt is called \"And The Beat Goes On\", in Valle de Oro. Another stick hides in the hut where the game begins, in Esperanza, and one in a bunker under a hill in El Este."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/usb-song-stick-locations-fc6/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/far-cry-6-all-usb-song-locations-thats-my-jam-trophy-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "FC6_Ach_26",
+      "tip": {"fr": "Chaque coffre demande deux cartes, toujours cachées tout près de lui. Regarde sur les toits et dans les tuyaux, et suis les marques peintes autour du coffre.", "en": "Each chest needs two charts, always hidden close to it. Look on roofs and inside pipes, and follow the painted marks around the chest."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/268360/article/far-cry-6-how-to-solve-every-cryptograma-puzzle-treasure-solutions-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/fc6-criptograma-chests-charts-locations/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/far-cry-6-cryptogram-locations-where-to-find-all-chests"}
+      ]
+    },
+    {
+      "achievement": "FC6_Ach_27",
+      "tip": {"fr": "Le premier arrive tout seul avec l'histoire. Les trois autres se gagnent à part : une voiture à sortir d'un bâtiment, une quête secondaire et une course Gran Premio au choix.", "en": "The first one comes on its own with the story. The other three are earned apart: a car to drive out of a building, a side quest, and any one Gran Premio race."},
+      "spoiler": {"fr": "La Tokai Sabuku est dans un dépôt de Catalina Ridge, à El Este : grimpe sur la pelleteuse pour entrer par l'étage. La KAG TG vient de Yami, à Madrugada. La Verrazzano Bravo récompense ta première course gagnée.", "en": "The Tokai Sabuku is in a storage facility at Catalina Ridge, in El Este: climb the digger to get in through the upper floor. The KAG TG comes from Yami, in Madrugada. The Verrazzano Bravo rewards your first race won."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/ride-locations-fc6/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/far-cry-6-how-to-get-all-rides-car-cry-trophy-achievement-guide"}
+      ]
+    },
+    {
       "achievement": "FC6_Ach_28",
       "tip": {"fr": "Il y en a 13, souvent enfermés dans des caisses. Tends l'oreille. Ceux d'Ubisoft Connect ne comptent pas.", "en": "There are 13 of them, often shut in crates. Listen for them. The ones from Ubisoft Connect do not count."},
       "sources": [
@@ -55,6 +107,31 @@
       "sources": [
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/guapo-crocodile-amigo-far-cry-6/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/268355/article/far-cry-6-how-to-unlock-all-5-amigos-animal-companions-guide/"}
+      ]
+    },
+    {
+      "achievement": "FC6_Ach_31",
+      "tip": {"fr": "Recrute d'abord Chicharrón : il faut finir toute la série de quêtes qui commence par « Man's Best Enemy ». La tenue n'a d'intérêt qu'après.", "en": "Recruit Chicharrón first: you need to finish the whole chain of quests that starts with \"Man's Best Enemy\". The outfit only matters after that."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/268355/article/far-cry-6-how-to-unlock-all-5-amigos-animal-companions-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/chicharron-amigo-far-cry-6/"}
+      ]
+    },
+    {
+      "achievement": "FC6_Ach_32",
+      "tip": {"fr": "Recrute d'abord Chorizo : il faut finir ses deux petites quêtes, dont la première demande de la viande de crocodile. Appelle-le ensuite près de soldats qui ne t'ont pas vu.", "en": "Recruit Chorizo first: you need to finish his two short quests, and the first one asks for crocodile meat. Then call him near soldiers who have not seen you."},
+      "spoiler": {"fr": "Il attend à la ferme des Montero. Les crocodiles se chassent à un point de chasse tout proche.", "en": "He waits at Montero Farm. Crocodiles can be hunted at a spot close by."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/268355/article/far-cry-6-how-to-unlock-all-5-amigos-animal-companions-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/far-cry-6-how-to-get-chorizo-amigo-location"}
+      ]
+    },
+    {
+      "achievement": "FC6_Ach_40",
+      "tip": {"fr": "Ils sont cinq, chacun avec son propre repaire. Le jaguar ne sort que la nuit : avance l'heure avant d'y aller.", "en": "There are five of them, each with its own lair. The jaguar only comes out at night, so move the clock forward before you go."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mythical-animal-locations-fc6/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/far-cry-6-all-mythical-animal-locations-ultimate-predator-trophy-achievement-guide"}
       ]
     }
   ]

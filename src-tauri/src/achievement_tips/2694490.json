@@ -5,6 +5,23 @@
   "hidden": {},
   "tips": [
     {
+      "achievement": "FRAct1Complete",
+      "tip": {"fr": "Le dernier boss peut te geler sur place : prépare une protection contre le gel avant d'entrer.", "en": "The last boss can freeze you in place: bring some protection against freeze before you go in."},
+      "spoiler": {"fr": "C'est le comte Geonor, au manoir d'Ogham. Quand il plante son épée au sol, éloigne-toi du cercle de glace : il s'agrandit.", "en": "It is Count Geonor, in Ogham Manor. When he drives his sword into the ground, move away from the icy circle: it grows."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-beat-count-geonor-the-putrid-wolf-boss-in-path-of-exile-2/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/games/path-of-exile-2/boss/count-geonor/"}
+      ]
+    },
+    {
+      "achievement": "FRAct2Complete",
+      "tip": {"fr": "Le dernier boss frappe surtout par la foudre : monte ta résistance à la foudre, et vise le niveau 31 ou 32.", "en": "The last boss mostly hits with lightning: raise your lightning resistance, and aim for level 31 or 32."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-beat-jamanra-the-abomination-in-path-of-exile-2-poe2/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/games/path-of-exile-2/boss/jamanra-the-abomination/"}
+      ]
+    },
+    {
       "achievement": "FRAscend1",
       "tip": {"fr": "La première épreuve s'ouvre dans l'Acte 2. Il te faut d'abord sa clé, que garde une boss cachée dans une zone facultative.", "en": "The first trial opens in Act 2. You first need its key, held by a boss hidden in an optional area."},
       "spoiler": {"fr": "Va dans Traitor's Passage, suis les sceaux sur les murs et bats Balbala : elle laisse tomber la clé (Balbala's Barya). Utilise-la ensuite à l'Épreuve des Sekhemas.", "en": "Go to Traitor's Passage, follow the seals on the walls and beat Balbala: she drops the key (Balbala's Barya). Then use it at the Trial of the Sekhemas."},

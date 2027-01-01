@@ -1,7 +1,7 @@
 {
   "appid": 934700,
   "game": "Dead Island 2",
-  "checked": "2026-12-28",
+  "checked": "2027-01-01",
   "hidden": {
     "ach_welcome_to_hell_a": {"fr": "Bienvenue en enfer", "en": "Welcome To Hell-A"},
     "ach_hotel_california": {"fr": "Hotel California", "en": "Hotel California"},
@@ -32,6 +32,15 @@
     "ach_revenant_slayer": {"fr": "Fallait rester mort", "en": "Shoulda Stayed Dead"}
   },
   "tips": [
+    {
+      "achievement": "ach_doctor_i_am_butcho",
+      "tip": {"fr": "Un boss de l'histoire, impossible à rater. Garde une arme à feu chargée et des objets à lancer pour ce combat.", "en": "A story boss, impossible to miss. Keep a loaded gun and some throwables for this fight."},
+      "spoiler": {"fr": "Blessé, il court manger un cadavre pour se soigner : suis-le et interromps-le d'une balle. Le reste du temps, recule pendant ses coups de lames et frappe quand ils sont finis.", "en": "When hurt, he runs to eat a corpse and heal: follow him and interrupt him with a bullet. The rest of the time, back off during his blade swings and strike when they end."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/464764/article/dead-island-2-how-to-beat-butcho-the-clown-boss-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-island-2-guide-all-boss-fights-and-how-to-defeat-them"}
+      ]
+    },
     {
       "achievement": "ach_the_vcla",
       "tip": {"fr": "C'est une suite de quêtes annexes, dont la fin ne s'ouvre qu'après l'histoire principale.", "en": "It is a chain of side quests, and the last ones only open after the main story."},
@@ -77,12 +86,55 @@
       ]
     },
     {
+      "achievement": "ach_legendary",
+      "tip": {"fr": "Au plus tard, une arme légendaire t'attend à la toute fin de l'histoire. D'autres sont la récompense de quêtes annexes, et la plupart ne s'ouvrent qu'après la fin.", "en": "At the latest, a legendary weapon is waiting at the very end of the story. Others are rewards for side quests, and most of those only open after the ending."},
+      "spoiler": {"fr": "Celle de la fin est Emma's Wrath, un marteau.", "en": "The one at the end is Emma's Wrath, a hammer."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-island-2-complete-trophy-and-achievement-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/464248/article/dead-island-2-how-to-get-all-8-legendary-weapons/"}
+      ]
+    },
+    {
+      "achievement": "ach_secrets_of_la",
+      "tip": {"fr": "Ces quêtes ne viennent pas d'un personnage : elles démarrent quand tu ramasses le bon objet ou que tu tues un zombie qui porte un nom. Plusieurs ne s'ouvrent qu'après l'histoire.", "en": "These quests do not come from a character: they start when you pick up the right item or kill a zombie that has a name. Several only open after the story."},
+      "spoiler": {"fr": "Une des premières : dans la base militaire de Venice Beach, entre dans le baraquement sur la gauche et tue le soldat unique, il laisse un document.", "en": "One of the first: in the military base on Venice Beach, enter the barracks on the left and kill the unique soldier, he drops a document."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-island-2-complete-trophy-and-achievement-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/464253/article/dead-island-2-how-to-begin-every-lost-found-quest-side-quests-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_investigator",
+      "tip": {"fr": "Les avis de recherche se prennent sur Ocean Avenue, un par un : le suivant n'apparaît qu'une fois le précédent résolu. Reviens-y après chaque quête, et après la fin de l'histoire.", "en": "The missing person notices are picked up on Ocean Avenue, one at a time: the next only appears once the previous one is solved. Go back after each quest, and after the story ends."},
+      "spoiler": {"fr": "Le mur de photos est au refuge du centre commercial. Le premier avis est celui de Laura, le dernier demande d'avoir fini l'histoire.", "en": "The wall of photos is at the shopping mall safe house. The first notice is Laura's, and the last needs the story finished."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-island-2-complete-trophy-and-achievement-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/464253/article/dead-island-2-how-to-begin-every-lost-found-quest-side-quests-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_skilled_up",
+      "tip": {"fr": "Les cartes viennent des montées de niveau, des quêtes, des quêtes annexes et de l'exploration. Pas besoin de les chasser : l'histoire et quelques quêtes annexes suffisent.", "en": "Cards come from levelling up, quests, side quests and exploring. No need to hunt them: the story and a few side quests are enough."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-island-2-complete-trophy-and-achievement-guide"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-skill-cards-dead-island-2/"}
+      ]
+    },
+    {
       "achievement": "ach_good_eyesight",
       "tip": {"fr": "Attends la fin de l'histoire, quand un endroit en regorge. Approche sans te faire voir.", "en": "Wait until the story is over, when one spot is full of them. Get close without being seen."},
       "spoiler": {"fr": "Vise la tête avec un fusil puissant avant qu'il te repère.", "en": "Aim for the head with a strong rifle before it notices you."},
       "sources": [
         {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-island-2-complete-trophy-and-achievement-guide"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/dead-island-2-not-even-my-final-form-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "ach_hazardous_materials",
+      "tip": {"fr": "Pose un mod de feu, d'électricité ou d'acide sur ton arme à un établi, et jette de l'eau près d'un câble électrique. Évite le feu sur un pompier et l'acide sur une combinaison de protection : ils y résistent.", "en": "Fit a fire, shock or caustic mod to your weapon at a workbench, and throw water near a live cable. Avoid fire on a firefighter and acid on a hazmat suit: they resist it."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-island-2-complete-trophy-and-achievement-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dead-island-2-tips-and-tricks-how-to-survive-the-zombie-apocalypse"}
       ]
     },
     {
@@ -94,11 +146,29 @@
       ]
     },
     {
+      "achievement": "ach_finisher",
+      "tip": {"fr": "Esquive ou bloque au dernier moment : le zombie est sonné et un bouton s'affiche, appuie dessus. Faire tomber un zombie à coups de pied ouvre aussi un coup de grâce.", "en": "Dodge or block at the last moment: the zombie is stunned and a button appears, press it. Kicking a zombie to the ground also opens a finisher."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-island-2-complete-trophy-and-achievement-guide"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/dodge-block-dead-island-2/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dead-island-2-tips-and-tricks-how-to-survive-the-zombie-apocalypse"}
+      ]
+    },
+    {
       "achievement": "ach_impressive_aim",
       "tip": {"fr": "Lance une arme légère, comme un couteau, sur un zombie immobile ou lent.", "en": "Throw a light weapon, such as a knife, at a zombie that stands still or moves slowly."},
       "sources": [
         {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-island-2-complete-trophy-and-achievement-guide"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/dead-island-2-donk-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "ach_defensive",
+      "tip": {"fr": "Esquive ou bloque juste avant que le coup te touche. Ton personnage commence avec l'un ou l'autre, et l'autre s'obtient par une carte de compétence. Entraîne-toi sur des zombies lents et isolés.", "en": "Dodge or block just before the hit lands. Your character starts with one or the other, and the other comes from a skill card. Practise on slow zombies on their own."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-island-2-complete-trophy-and-achievement-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/464061/article/dead-island-2-how-to-block-combat-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/dodge-block-dead-island-2/"}
       ]
     }
   ]

@@ -9,6 +9,42 @@
   },
   "tips": [
     {
+      "achievement": "REWARD_42_FROM_PARIS_WITH_LOVE",
+      "tip": {"fr": "Les 41 lettres sont dans les missions 1 à 8, aucune dans la 9. Rien ne se rate : tu peux rejouer une mission. Beaucoup sont sur des soldats : regarde-les aux jumelles, elles montrent ceux qui portent quelque chose.", "en": "All 41 letters are in missions 1 to 8, none in mission 9. Nothing can be missed: you can replay a mission. Many are carried by soldiers: look at them through the binoculars, which show who is carrying something."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/sniper-elite-5-all-collectible-locations"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sniper-elite-5-guide-all-collectibles-and-their-locations"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/sniper-elite-5-all-personal-letters-locations"}
+      ]
+    },
+    {
+      "achievement": "REWARD_43_X_FILES",
+      "tip": {"fr": "39 documents dans les missions 1 à 8. Beaucoup sont dans un coffre : prends une charge explosive, il y en a souvent une tout près, ou cherche la clé sur un officier. Le bilan de service montre ce qu'il manque dans chaque mission.", "en": "39 documents in missions 1 to 8. Many are inside a safe: take a satchel charge, there is often one close by, or look for the key on an officer. Your Service Record shows what is missing in each mission."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/sniper-elite-5-all-collectible-locations"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sniper-elite-5-guide-all-collectibles-and-their-locations"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/sniper-elite-5-all-classified-documents-locations"}
+      ]
+    },
+    {
+      "achievement": "REWARD_44_FRIEND_OR_FOE",
+      "tip": {"fr": "Trois objets cachés par mission, de la 1 à la 8 : 24 en tout. La mission 9 n'en a aucun. Ils se ramassent dans les bâtiments, alors vide d'abord la zone de ses gardes pour fouiller tranquillement.", "en": "Three hidden items per mission, from 1 to 8: 24 in all. Mission 9 has none. They are picked up inside buildings, so clear the guards first and search in peace."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/sniper-elite-5-all-collectible-locations"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sniper-elite-5-guide-all-collectibles-and-their-locations"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/sniper-elite-5-all-hidden-items-locations"}
+      ]
+    },
+    {
+      "achievement": "REWARD_45_STONE_CARVING",
+      "tip": {"fr": "Ce sont des aigles de pierre, trois par mission de la 1 à la 8, presque toujours perchés sur un toit. Cherche-les à la lunette depuis un point haut et tire dessus, même s'ils sont hors de la carte.", "en": "They are stone eagles, three per mission from 1 to 8, nearly always perched on a roof. Look for them through your scope from a high spot and shoot them, even when they are out of bounds."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/sniper-elite-5-all-collectible-locations"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sniper-elite-5-guide-all-collectibles-and-their-locations"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/sniper-elite-5-all-stone-eagles-locations"}
+      ]
+    },
+    {
       "achievement": "REWARD_48_WORKBENCH_USER",
       "tip": {"fr": "Trois établis par mission : un pour les fusils, un pour les armes secondaires, un pour les pistolets. Cherche d'abord les planques de la Résistance et leurs drapeaux.", "en": "Three workbenches per mission: one for rifles, one for secondary weapons, one for pistols. Look first for Resistance safehouses and their flags."},
       "sources": [

@@ -1,0 +1,251 @@
+{
+  "appid": 1437400,
+  "game": "Salt and Sacrifice",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "AREA_SWAMP",
+      "tip": {"fr": "Il faut trouver une clé dans le temple de la deuxième région, puis parler à un personnage enfermé derrière une porte.", "en": "Find a key in the temple of the second region, then talk to a character shut behind a door."},
+      "spoiler": {"fr": "La Filthy Key est près d'un trône, en haut à gauche du temple de Bol Gerahn. Redescends ouvrir la porte, puis grimpe au saut mural jusqu'au blessé.", "en": "The Filthy Key is near a throne, at the top left of the temple in Bol Gerahn. Go back down to open the door, then wall jump up to the wounded character."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/salt-and-sacrifice-how-to-access-corvius-mire-unlock-3rd-region"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/302338/article/salt-and-sacrifice-how-to-reach-corvius-mire-third-region-guide/"}
+      ]
+    },
+    {
+      "achievement": "FACTION_CHAOS",
+      "tip": {"fr": "On la rejoint dans la quatrième région, sous l'arène de son boss.", "en": "You join it in the fourth region, below its boss arena."},
+      "spoiler": {"fr": "À Dreadstone Peak, sors de l'arène des deux moines par la droite et descends jusqu'à un trou avec un courant d'air. Laisse-toi tomber : le personnage est en bas.", "en": "In Dreadstone Peak, leave the Two That Remain's arena on the right and go down to a hole with an updraft. Drop in: the character is at the bottom."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/302292/article/salt-and-sacrifice-how-to-join-all-factions/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/salt-and-sacrifice-how-to-join-the-chaos-hunger-faction"}
+      ]
+    },
+    {
+      "achievement": "FACTION_DAWNLIGHT",
+      "tip": {"fr": "C'est la faction la plus proche du début : on la rejoint dans la première région, avec le grappin.", "en": "This is the faction closest to the start: you join it in the first region, with the grappling hook."},
+      "spoiler": {"fr": "Dans l'est d'Ashbourne Village, après Craterstone Mines, prends le passage sous la salle de la première traque. Accroche-toi d'arbre en arbre jusqu'au personnage et accepte.", "en": "In the east of Ashbourne Village, after Craterstone Mines, take the passage below the room of the first hunt. Hook from tree to tree to reach the character, then accept."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/302292/article/salt-and-sacrifice-how-to-join-all-factions/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/salt-and-sacrifice-how-to-join-the-dawnlight-order"}
+      ]
+    },
+    {
+      "achievement": "FACTION_OATH",
+      "tip": {"fr": "On la rejoint dans la troisième région, tout près du départ, mais avec l'outil gardé par son premier boss.", "en": "You join it in the third region, very close to the start, but with the tool guarded by its first boss."},
+      "spoiler": {"fr": "Au marais de Corvius, monte sur les plateformes à gauche du départ. Active le cercle de pierre avec la sélénite, puis suis les points d'accroche.", "en": "In Corvius' Mire, climb the platforms to the left of the start. Activate the stone circle with the Luminstone, then follow the hook points."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/302292/article/salt-and-sacrifice-how-to-join-all-factions/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/salt-and-sacrifice-how-to-join-the-oathbound-watchers"}
+      ]
+    },
+    {
+      "achievement": "FACTION_SHERIFF",
+      "tip": {"fr": "On la rejoint dans la deuxième région, avec l'outil qui active les tyroliennes.", "en": "You join it in the second region, with the tool that powers the ziplines."},
+      "spoiler": {"fr": "À Bol Gerahn, traverse Creeping Caves par la tyrolienne, puis remonte vers la sortie. Saute du pont : le personnage est juste en dessous.", "en": "In Bol Gerahn, cross Creeping Caves on the zipline, then climb to the exit. Drop from the bridge: the character is right below."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/302292/article/salt-and-sacrifice-how-to-join-all-factions/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/salt-and-sacrifice-how-to-join-the-sheriff-inquisitors-faction-sheriff-inquisitors-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "FACTION_SHROUD",
+      "tip": {"fr": "On la rejoint dans la deuxième région, derrière une porte fermée à clé. La clé se trouve dans le même bâtiment.", "en": "You join it in the second region, behind a locked door. The key is in the same building."},
+      "spoiler": {"fr": "La Steel Key est en hauteur dans le temple de Bol Gerahn. Monte encore, passe dehors, puis traverse la salle aux plateformes et aux pièges pour ouvrir la porte.", "en": "The Steel Key is high up in the temple in Bol Gerahn. Keep climbing, go outside, then cross the room with the platforms and traps to open the door."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/302292/article/salt-and-sacrifice-how-to-join-all-factions/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/salt-and-sacrifice-how-to-join-the-shroud-alliance"}
+      ]
+    },
+    {
+      "achievement": "AEROMANCER",
+      "tip": {"fr": "Il se chasse dans la deuxième région. Il te faut d'abord l'outil qui active les tyroliennes.", "en": "You hunt this one in the second region. You first need the tool that powers the ziplines."},
+      "spoiler": {"fr": "À Bol Gerahn, prends la tyrolienne vers le haut, puis une seconde jusqu'à la plateforme du grand arbre.", "en": "In Bol Gerahn, take the zipline up, then a second one to the platform in the big tree."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/salt-and-sacrifice-all-named-mage-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/306880/article/salt-and-sacrifice-where-to-find-all-the-named-mages-in-bol-gerahn/"}
+      ]
+    },
+    {
+      "achievement": "BIBLIOMANCER",
+      "tip": {"fr": "Il se chasse au bout de la dernière région. Le saut mural est indispensable pour finir la montée.", "en": "You hunt this one at the far end of the last region. You need wall jumps to finish the climb."},
+      "spoiler": {"fr": "Au bosquet des Âges, descends et va tout à droite. Prends le courant d'air, puis monte au saut mural : le cadavre est sur le rebord le plus haut.", "en": "In Elder Copse, go down and then all the way right. Ride the updraft, then wall jump: the corpse is on the highest ledge."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/salt-and-sacrifice-all-named-mage-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/309408/article/salt-and-sacrifice-where-to-find-all-the-named-mages-in-elder-copse/"}
+      ]
+    },
+    {
+      "achievement": "CHRONOMANCER",
+      "tip": {"fr": "Il se chasse dans la quatrième région, en haut de la tour qui domine l'arène du boss.", "en": "You hunt this one in the fourth region, at the top of the tower above the boss arena."},
+      "spoiler": {"fr": "À Dreadstone Peak, monte au grappin au-dessus de l'arène des deux moines, puis continue jusqu'en haut de la tour. Sors à gauche : la traque commence là.", "en": "In Dreadstone Peak, grapple up above the Two That Remain's arena, then keep going to the top of the tower. Leave on the left: the hunt starts there."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/salt-and-sacrifice-all-named-mage-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/308068/article/salt-and-sacrifice-where-to-find-all-the-named-mages-in-dreadstone-peak/"}
+      ]
+    },
+    {
+      "achievement": "CORPUMANCER",
+      "tip": {"fr": "Il se chasse dans la troisième région, après son premier boss et grâce à l'outil qu'il garde.", "en": "You hunt this one in the third region, after its first boss and thanks to the tool it guards."},
+      "spoiler": {"fr": "Depuis l'arène de Marega Gredanya, va à droite, utilise la sélénite et passe la porte. Monte en évitant les pièges : le cadavre est au-dessus d'un levier.", "en": "From Marega Gredanya's arena, go right, use the Luminstone and go through the door. Climb while avoiding the traps: the corpse is above a lever."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/salt-and-sacrifice-all-named-mage-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/307508/article/salt-and-sacrifice-where-to-find-all-the-named-mages-in-corvius-mire/"}
+      ]
+    },
+    {
+      "achievement": "CRYOMANCER",
+      "tip": {"fr": "Le début de la traque est tout près du départ de la première région, mais il faut le grappin pour l'atteindre.", "en": "The hunt starts very close to the beginning of the first region, but you need the grappling hook to reach it."},
+      "spoiler": {"fr": "À Ashbourne Village, monte la pente à gauche, puis la suivante. Accroche-toi à l'arbre au bord de la falaise pour passer en face.", "en": "In Ashbourne Village, go up the slope on the left, then the next one. Hook onto the tree at the edge of the cliff to cross."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/salt-and-sacrifice-all-named-mage-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/303115/article/salt-and-sacrifice-how-to-find-the-named-mages-in-ashbourne-village/"}
+      ]
+    },
+    {
+      "achievement": "DIABLOMANCER",
+      "tip": {"fr": "Il se chasse dans la quatrième région, loin sous l'arène de son boss.", "en": "You hunt this one in the fourth region, far below its boss arena."},
+      "spoiler": {"fr": "À Dreadstone Peak, sors de l'arène des deux moines par la droite et descends deux étages. Va à gauche, prends le courant d'air et le grappin pour ressortir, puis continue à gauche.", "en": "In Dreadstone Peak, leave the Two That Remain's arena on the right and go down two levels. Head left, use the updraft and the hook to get outside, then keep going left."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/salt-and-sacrifice-all-named-mage-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/308068/article/salt-and-sacrifice-where-to-find-all-the-named-mages-in-dreadstone-peak/"}
+      ]
+    },
+    {
+      "achievement": "DRACOMANCER",
+      "tip": {"fr": "Il se chasse dans la quatrième région, juste sous l'arène de son boss.", "en": "You hunt this one in the fourth region, just below its boss arena."},
+      "spoiler": {"fr": "À Dreadstone Peak, sors de l'arène des deux moines par la droite, descends, puis va au bout à gauche.", "en": "In Dreadstone Peak, leave the Two That Remain's arena on the right, go down, then head to the end on the left."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/salt-and-sacrifice-all-named-mage-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/308068/article/salt-and-sacrifice-where-to-find-all-the-named-mages-in-dreadstone-peak/"}
+      ]
+    },
+    {
+      "achievement": "ELECTROMANCER",
+      "tip": {"fr": "C'est la dernière traque de la première région : un boss garde le passage.", "en": "This is the last hunt of the first region: a boss guards the way."},
+      "spoiler": {"fr": "Bats le Chasseur vert, tout en haut d'Archridge District. Le cadavre est juste après son arène.", "en": "Beat the Green Huntsman, at the very top of Archridge District. The corpse is just past the arena."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/salt-and-sacrifice-all-named-mage-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/303115/article/salt-and-sacrifice-how-to-find-the-named-mages-in-ashbourne-village/"}
+      ]
+    },
+    {
+      "achievement": "FUNGALMANCER",
+      "tip": {"fr": "C'est la traque la plus proche du départ dans la troisième région.", "en": "This is the hunt closest to the start of the third region."},
+      "spoiler": {"fr": "Au marais de Corvius, va à gauche et entre dans la grotte. Le cadavre est sur une plateforme, au bout à gauche.", "en": "In Corvius' Mire, go left and enter the cave. The corpse is on a platform, at the far left."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/salt-and-sacrifice-all-named-mage-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/307508/article/salt-and-sacrifice-where-to-find-all-the-named-mages-in-corvius-mire/"}
+      ]
+    },
+    {
+      "achievement": "HYDROMANCER",
+      "tip": {"fr": "Il se chasse dans la première région, en hauteur. Prends le grappin avant d'y aller.", "en": "You hunt this one in the first region, high up. Get the grappling hook before you go."},
+      "spoiler": {"fr": "À Ashbourne Village, passe au-dessus de Craterstone Mines et entre dans Archridge District, à droite. Monte, puis sors par la porte de droite : le cadavre est dehors.", "en": "In Ashbourne Village, go above Craterstone Mines and enter Archridge District, on the right. Climb, then leave through the door on the right: the corpse is outside."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/salt-and-sacrifice-all-named-mage-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/303115/article/salt-and-sacrifice-how-to-find-the-named-mages-in-ashbourne-village/"}
+      ]
+    },
+    {
+      "achievement": "KINETOMANCER",
+      "tip": {"fr": "Il se chasse dans la dernière région, sans quitter le chemin de gauche.", "en": "You hunt this one in the last region, by staying on the path to the left."},
+      "spoiler": {"fr": "Au bosquet des Âges, pars à gauche depuis l'entrée et continue jusqu'au cadavre.", "en": "In Elder Copse, go left from the entrance and keep going until you find the corpse."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/salt-and-sacrifice-all-named-mage-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/309408/article/salt-and-sacrifice-where-to-find-all-the-named-mages-in-elder-copse/"}
+      ]
+    },
+    {
+      "achievement": "LUMINIMANCER",
+      "tip": {"fr": "Il se chasse dans la troisième région : il faut monter très haut, puis redescendre de l'autre côté.", "en": "You hunt this one in the third region: climb very high, then go back down on the other side."},
+      "spoiler": {"fr": "Au marais de Corvius, monte en haut de The Great Tree et sors à droite. Traverse le passage suivant, puis descends les plateformes : le cadavre est tout en bas.", "en": "In Corvius' Mire, climb to the top of The Great Tree and leave on the right. Cross the next passage, then go down the platforms: the corpse is at the very bottom."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/salt-and-sacrifice-all-named-mage-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/307508/article/salt-and-sacrifice-where-to-find-all-the-named-mages-in-corvius-mire/"}
+      ]
+    },
+    {
+      "achievement": "MECHANOMANCER",
+      "tip": {"fr": "Il se chasse dans la troisième région, et il faut monter très haut pour l'atteindre.", "en": "You hunt this one in the third region, and you have to climb very high to reach it."},
+      "spoiler": {"fr": "Au marais de Corvius, entre dans The Great Tree par la droite et monte jusqu'en haut. Sors à gauche, traverse le bâtiment, descends et utilise la sélénite pour passer.", "en": "In Corvius' Mire, enter The Great Tree from the right and climb to the top. Leave on the left, cross the building, go down and use the Luminstone to get through."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/salt-and-sacrifice-all-named-mage-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/307508/article/salt-and-sacrifice-where-to-find-all-the-named-mages-in-corvius-mire/"}
+      ]
+    },
+    {
+      "achievement": "NECROMANCER",
+      "tip": {"fr": "Il se chasse dans le temple de la deuxième région, un peu au-dessus de l'arène du boss.", "en": "You hunt this one in the temple of the second region, a little above the boss arena."},
+      "spoiler": {"fr": "Après l'Infatigable exalté, monte les échelles du temple de Bol Gerahn. Le cadavre est dans un recoin en hauteur, avant de sortir du bâtiment.", "en": "After the Tireless Exalted, climb the ladders of the temple in Bol Gerahn. The corpse is in a high corner, before you leave the building."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/salt-and-sacrifice-all-named-mage-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/306880/article/salt-and-sacrifice-where-to-find-all-the-named-mages-in-bol-gerahn/"}
+      ]
+    },
+    {
+      "achievement": "NEUROMANCER",
+      "tip": {"fr": "Il se chasse dans la quatrième région, juste au-dessus de l'arène de son boss.", "en": "You hunt this one in the fourth region, just above its boss arena."},
+      "spoiler": {"fr": "À Dreadstone Peak, accroche-toi aux points à droite de l'arène des deux moines, prends le courant d'air, puis va tout au bout à gauche.", "en": "In Dreadstone Peak, hook onto the points on the right of the Two That Remain's arena, ride the updraft, then go all the way left."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/salt-and-sacrifice-all-named-mage-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/308068/article/salt-and-sacrifice-where-to-find-all-the-named-mages-in-dreadstone-peak/"}
+      ]
+    },
+    {
+      "achievement": "PYROMANCER",
+      "tip": {"fr": "Il se chasse dans la première région, dès que tu as le grappin. Examine le cadavre laissé par le mage pour lancer la traque.", "en": "You hunt this one in the first region, as soon as you have the grappling hook. Examine the corpse the mage left to start the hunt."},
+      "spoiler": {"fr": "Passe par Craterstone Mines et monte tout en haut, puis sors à gauche. De retour à Ashbourne Village, va tout à gauche : le cadavre est dans le bâtiment.", "en": "Go through Craterstone Mines, climb to the very top and leave on the left. Back in Ashbourne Village, go all the way left: the corpse is in the building."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/salt-and-sacrifice-all-named-mage-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/303115/article/salt-and-sacrifice-how-to-find-the-named-mages-in-ashbourne-village/"}
+      ]
+    },
+    {
+      "achievement": "SANGUIMANCER",
+      "tip": {"fr": "Il se chasse dans la deuxième région, mais il te faut un outil qui se trouve dans la troisième. Reviens plus tard.", "en": "You hunt this one in the second region, but you need a tool found in the third. Come back later."},
+      "spoiler": {"fr": "L'outil est la sélénite. Depuis l'arène de l'Infatigable exalté, à Bol Gerahn, elle fait apparaître un point d'accroche au-dessus du vide. Traverse, puis descends jusqu'au bout.", "en": "The tool is the Luminstone. From the Tireless Exalted's arena, in Bol Gerahn, it creates a hook point over the gap. Cross, then go down to the end."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/salt-and-sacrifice-all-named-mage-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/306880/article/salt-and-sacrifice-where-to-find-all-the-named-mages-in-bol-gerahn/"}
+      ]
+    },
+    {
+      "achievement": "TERRAMANCER",
+      "tip": {"fr": "Il se chasse dans la deuxième région, sous terre. Il faut pouvoir activer les tyroliennes.", "en": "You hunt this one in the second region, underground. You need to be able to power the ziplines."},
+      "spoiler": {"fr": "À Bol Gerahn, va à droite dans Creeping Caves et prends la tyrolienne. Descends ensuite vers la gauche, sors, descends encore et rentre dans la grotte : le cadavre est là.", "en": "In Bol Gerahn, go right into Creeping Caves and take the zipline. Then drop down towards the left, go outside, drop again and enter the cave once more: the corpse is there."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/salt-and-sacrifice-all-named-mage-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/306880/article/salt-and-sacrifice-where-to-find-all-the-named-mages-in-bol-gerahn/"}
+      ]
+    },
+    {
+      "achievement": "THAUMAMANCER",
+      "tip": {"fr": "Il se chasse tout en haut du temple de la deuxième région.", "en": "You hunt this one at the very top of the temple in the second region."},
+      "spoiler": {"fr": "Dans le temple de Bol Gerahn, monte sans t'arrêter, en passant dehors puis en rentrant à chaque fois. La traque commence en haut, sur la droite.", "en": "In the temple in Bol Gerahn, keep climbing, going outside and back in each time. The hunt starts at the top, on the right."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/salt-and-sacrifice-all-named-mage-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/306880/article/salt-and-sacrifice-where-to-find-all-the-named-mages-in-bol-gerahn/"}
+      ]
+    },
+    {
+      "achievement": "UMBRAMANCER",
+      "tip": {"fr": "Il se chasse dans la quatrième région, en partant du point de départ et non du boss.", "en": "You hunt this one in the fourth region, from the starting point rather than from the boss."},
+      "spoiler": {"fr": "À Dreadstone Peak, monte par les courants d'air à gauche jusqu'à la porte de droite, où se trouve un obélisque. Grimpe dans la grotte, puis passe à gauche au grappin.", "en": "In Dreadstone Peak, ride the updrafts on the left up to the door on the right, where there is an obelisk. Climb inside the cave, then hook across to the left."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/salt-and-sacrifice-all-named-mage-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/308068/article/salt-and-sacrifice-where-to-find-all-the-named-mages-in-dreadstone-peak/"}
+      ]
+    },
+    {
+      "achievement": "VENOMANCER",
+      "tip": {"fr": "Il se chasse sous la première région, dans une zone qui s'ouvre plus tard que les autres.", "en": "You hunt this one below the first region, in an area that opens later than the others."},
+      "spoiler": {"fr": "Depuis Craterstone Mines, prends la porte de Stonehall Dungeon. Descends par la droite, puis reviens à gauche à mi-hauteur.", "en": "From Craterstone Mines, take the door to Stonehall Dungeon. Go down on the right, then head back left about half way."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/salt-and-sacrifice-all-named-mage-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/303115/article/salt-and-sacrifice-how-to-find-the-named-mages-in-ashbourne-village/"}
+      ]
+    }
+  ]
+}
