@@ -282,6 +282,7 @@ const SAME: Record<string, string> = {
   gold: "token",
   bossspirit: "boss",
   essence: "spirit",
+  message: "scroll",
   finding: "note",
   herrah: "mask",
   notch: "socket",

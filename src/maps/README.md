@@ -47,6 +47,7 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `1798010/` | Mega Man Battle Network 3 (Legacy Collection) | © Capcom | [MisterIbis/MMBN3_AP_Tracker](https://github.com/MisterIbis/MMBN3_AP_Tracker), image réduite |
 | `1798020/` | Mega Man Battle Network 6 (Legacy Collection 2) | © Capcom | [ikolipse/mmbn6-poptracker](https://github.com/ikolipse/mmbn6-poptracker), image réduite |
 | `743890/` | Mega Man X4 (Legacy Collection) | © Capcom | [l337f00l/mega-man-x4-ap-poptracker](https://github.com/l337f00l/mega-man-x4-ap-poptracker), image réduite |
+| `881100.webp` | Noita | © Nolla Games | [acidflow-noita/noitamap](https://github.com/acidflow-noita/noitamap), image réduite |
 | `15710/` | Oddworld: Abe’s Exoddus | © Oddworld Inhabitants | [RetroAtlas/OddworldMap](https://github.com/RetroAtlas/OddworldMap), image réduite |
 | `15700/` | Oddworld: Abe’s Oddysee | © Oddworld Inhabitants | [RetroAtlas/OddworldMap](https://github.com/RetroAtlas/OddworldMap), image réduite |
 | `1150690/` | OMORI | © OMOCAT, PLAYISM | [lurch9229/Omori-Poptracker-AP](https://github.com/lurch9229/Omori-Poptracker-AP), image réduite |

@@ -88,6 +88,7 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 | `1798010.json` | Mega Man Battle Network 3 (Legacy Collection) | © Capcom | [MisterIbis/MMBN3_AP_Tracker](https://github.com/MisterIbis/MMBN3_AP_Tracker) | MIT, `Copyright (c) 2022-2023 MisterIbis` |
 | `1798020.json` | Mega Man Battle Network 6 (Legacy Collection 2) | © Capcom | [ikolipse/mmbn6-poptracker](https://github.com/ikolipse/mmbn6-poptracker) | MIT, `Copyright (c) 2025 Stripes007` |
 | `743890.json` | Mega Man X4 (Legacy Collection) | © Capcom | [l337f00l/mega-man-x4-ap-poptracker](https://github.com/l337f00l/mega-man-x4-ap-poptracker) | MIT, `Copyright (c) 2024 StripesOO7 and l337f00l` |
+| `881100.json` | Noita | © Nolla Games | [acidflow-noita/noitamap](https://github.com/acidflow-noita/noitamap) | GPL-3.0, acidflow-noita |
 | `15710.json` | Oddworld: Abe’s Exoddus | © Oddworld Inhabitants | [RetroAtlas/OddworldMap](https://github.com/RetroAtlas/OddworldMap) | GPL-3.0, mariobob |
 | `15700.json` | Oddworld: Abe’s Oddysee | © Oddworld Inhabitants | [RetroAtlas/OddworldMap](https://github.com/RetroAtlas/OddworldMap) | GPL-3.0, mariobob |
 | `1150690.json` | OMORI | © OMOCAT, PLAYISM | [lurch9229/Omori-Poptracker-AP](https://github.com/lurch9229/Omori-Poptracker-AP) | MIT, `Copyright (c) 2024 lurch9229` |
