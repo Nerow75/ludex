@@ -1,0 +1,35 @@
+{
+  "appid": 2238900,
+  "game": "STAR OCEAN THE SECOND STORY R",
+  "checked": "2027-01-01",
+  "hidden": {
+    "Achievement_03": {"fr": "La pierre maléfique", "en": "The Evil Stone"},
+    "Achievement_04": {"fr": "Libérés, délivrés", "en": "Kidnapped No More"},
+    "Achievement_05": {"fr": "Une expérience formatrice", "en": "A Growing Experience"},
+    "Achievement_06": {"fr": "Qu'importe le résultat...", "en": "Whatever the Outcome..."},
+    "Achievement_07": {"fr": "Le minerai de l'espoir", "en": "The Ore of Hope"},
+    "Achievement_08": {"fr": "Vengeance !", "en": "Revenge!"},
+    "Achievement_09": {"fr": "Un paradis mystique", "en": "An Otherworldly Paradise"},
+    "Achievement_10": {"fr": "Ailes azur fendant le ciel", "en": "Blue Wings Racing through the Sky"},
+    "Achievement_11": {"fr": "Une chaleur d'antan", "en": "The Warmth of Long Ago"},
+    "Achievement_12": {"fr": "Première fissure", "en": "A Crack in the Seams"},
+    "Achievement_13": {"fr": "C'est le combat final !", "en": "The Final Battle Awaits!"},
+    "Achievement_14": {"fr": "Héros de la lumière", "en": "Hero of Light"},
+    "Achievement_15": {"fr": "Espoir de Nede", "en": "Hope of Nede"},
+    "Achievement_16": {"fr": "Ange souterrain", "en": "Angel beneath the Earth"},
+    "Achievement_17": {"fr": "Ange euphorique", "en": "Rapturous Angel"},
+    "Achievement_18": {"fr": "La vérité du destructeur", "en": "The Destroyer's Truth"},
+    "Achievement_50": {"fr": "Les sages n'avaient aucune chance", "en": "The Wise Are No Match for the Grind"}
+  },
+  "tips": [
+    {
+      "achievement": "Achievement_43",
+      "tip": {"fr": "Il y en a un dès le premier village. Chaque lieu unique rapporte aussi de l'expérience et des objets.", "en": "There is one in the very first village. Each unique spot also gives experience and items."},
+      "spoiler": {"fr": "À Arlia, c'est la roue du moulin à eau.", "en": "In Arlia, it is the waterwheel."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/15020-star-ocean-the-second-story-r-unique-spot-locations"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/star-ocean-the-second-story-r-treasure-chest-unique-spot-locations-guide.html"}
+      ]
+    }
+  ]
+}

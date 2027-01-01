@@ -43,6 +43,30 @@
       ]
     },
     {
+      "achievement": "researchLootboy",
+      "tip": {"fr": "Tous ne sont pas sur le chemin de l'histoire : il y en a aussi dans les sites de tests, souvent dans un recoin.", "en": "Not all of them are on the story path: some are inside the testing grounds, often in a corner."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/atomic-heart-all-lootyagins-locations"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/atomic-heart-all-collectible-locations"}
+      ]
+    },
+    {
+      "achievement": "researchFindAllTestSites",
+      "tip": {"fr": "Il y en a huit, et leurs numéros se suivent mal : 1, 2, 6, puis 8 à 12. Ne cherche donc pas les autres.", "en": "There are eight, and their numbers skip: 1, 2, 6, then 8 to 12. So don't look for the others."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/atomic-heart-all-lootyagins-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/443577/article/atomic-heart-how-to-complete-testing-ground-8-puzzle-solutions-guide/"}
+      ]
+    },
+    {
+      "achievement": "researchCompleteAllTestSites",
+      "tip": {"fr": "Il y en a huit, et leurs numéros se suivent mal : 1, 2, 6, puis 8 à 12. Ne cherche donc pas les autres.", "en": "There are eight, and their numbers skip: 1, 2, 6, then 8 to 12. So don't look for the others."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/atomic-heart-all-lootyagins-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/443577/article/atomic-heart-how-to-complete-testing-ground-8-puzzle-solutions-guide/"}
+      ]
+    },
+    {
       "achievement": "battleAssimilationIsIncomplete",
       "missable": true,
       "tip": {"fr": "Dans la partie envahie par les plantes du complexe Vavilov, suis une pousse volante et détruis-la pendant qu'elle s'attaque à un corps, avant la transformation.", "en": "In the plant-infested part of the Vavilov complex, follow a flying sprout and destroy it while it takes over a body, before the change is done."},

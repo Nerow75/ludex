@@ -1,0 +1,83 @@
+{
+  "appid": 719040,
+  "game": "Wasteland 3",
+  "checked": "2027-01-01",
+  "hidden": {
+    "OnYourOwn": {"fr": "En solo", "en": "On Your Own"},
+    "No_Show": {"fr": "Aux abonnés absents", "en": "No-Show"},
+    "The_New_Law": {"fr": "La nouvelle loi", "en": "The New Law"},
+    "Won_One_for_the_Gipper": {"fr": "Lobotomie présidentielle", "en": "Won One for the Gipper"},
+    "Stolen_Valor": {"fr": "Prison valorisée", "en": "Stolen Valor"},
+    "Valors_End": {"fr": "Valorisation fatale", "en": "Valor's End"},
+    "Victory_Over_Victory": {"fr": "La défaite de la victoire", "en": "Victory Over Victory"},
+    "Caged_Psycho": {"fr": "Psychopathe en cage", "en": "Caged Psycho"},
+    "Give_Me_Liberty_Or": {"fr": "Liberté, Égalité, Mortalité !", "en": "Give Me Liberty, Or..."},
+    "Un_Lib_erated": {"fr": "Fausse liberté", "en": "Un-Lib-erated"},
+    "New_Colorado_Order": {"fr": "Nouvel ordre du Colorado", "en": "New Colorado Order"},
+    "Dead_Red": {"fr": "Red is dead", "en": "Dead Red"},
+    "November_Reigns": {"fr": "Un très long mois de novembre...", "en": "November Reigns"},
+    "Fixer_Upper": {"fr": "Rafistolage", "en": "Fixer Upper"},
+    "Morningstar": {"fr": "Fléau", "en": "Morningstar"},
+    "Bunker_Buster": {"fr": "Brise-bunker", "en": "Bunker Buster"},
+    "Hoon_Hero": {"fr": "Sauvetage des Hoon", "en": "Hoon Hero"},
+    "The_Needs_of_the_Many": {"fr": "Les besoins de la multitude...", "en": "The Needs of the Many"},
+    "No_Time_For_Distractions": {"fr": "Pas le temps de se laisser distraire", "en": "No Time For Distractions"},
+    "The_Marshal": {"fr": "Bienvenue, Marshal !", "en": "The Marshal"},
+    "The_Gunslinger": {"fr": "Bienvenue, Pistolero !", "en": "The Gunslinger"},
+    "The_Warlord": {"fr": "Bienvenue, Seigneur de guerre !", "en": "The Warlord"},
+    "The_Psychopath": {"fr": "Bienvenue, Psychopathe !", "en": "The Psychopath"},
+    "The_Scientist": {"fr": "Bienvenue, Scientifique !", "en": "The Scientist"},
+    "The_Hobo": {"fr": "Bienvenue, Clochard !", "en": "The Hobo"},
+    "The_Hard_Head": {"fr": "Bienvenue, Tête dure !", "en": "The Hard-Head"},
+    "Book_Learnin": {"fr": "Le nez dans les bouquins", "en": "Book Learnin'"},
+    "Heads_Up": {"fr": "Attention !", "en": "Heads Up!"},
+    "I_Human": {"fr": "Bienvenue dans la matrice", "en": "I, Human"},
+    "Everyone_Lives": {"fr": "Aucune victime", "en": "Everyone Lives"},
+    "Pre_Apocalyptic_Tourist": {"fr": "Tourisme préapocalypse", "en": "Pre-Apocalyptic Tourist"},
+    "Quid_Agit": {"fr": "Quid Agit ?!", "en": "Quid Agit?!"},
+    "Bawk": {"fr": "Crôôô !", "en": "Bawk!"},
+    "DLC1_SteeltownRising": {"fr": "Réfractaire de Steeltown", "en": "Steeltown Defiant"},
+    "DLC1_MotorCity": {"fr": "PDG", "en": "CEO"},
+    "DLC1_WorkersUnited": {"fr": "Syndicaliste", "en": "Workers United"},
+    "DLC1_BluesBack": {"fr": "Le retour de Blue", "en": "Blue’s Back"},
+    "DLC1_ExpertNutHandler": {"fr": "Pro des boulons", "en": "Expert Nut Handler"},
+    "DLC1_MushroomMurders": {"fr": "Oh, salut les potes", "en": "Oh Hey, Bros"},
+    "DLC1_EndOfTheLine": {"fr": "Honte aux Ryan", "en": "Ryan Shame"},
+    "DLC1_Heady": {"fr": "Cabinet plus si secret", "en": "Heady"},
+    "DLC1_YouHadOneJob": {"fr": "C'était pourtant votre boulot", "en": "You Had One Job"},
+    "DLC1_AllInTheFamily": {"fr": "Affaire de famille", "en": "All in the Family"},
+    "DLC2_Godkiller": {"fr": "Tueur de Dieu", "en": "God Killer"},
+    "DLC2_LightingInABottle": {"fr": "Foudre en flacon", "en": "Lighting In a Bottle"},
+    "DLC2_SuperSecretSabotageSauce": {"fr": "Sauce de sabotage super secrète", "en": "Super Secret Sabotage Sauce"},
+    "DLC2_Candy": {"fr": "Bonbons !", "en": "Candy"},
+    "DLC2_NoBezoarLeftBehind": {"fr": "Bezoar ! Vous avez dit Bezoar ?", "en": "No Bezoar Left Behind"},
+    "DLC2_NecessaryEvil": {"fr": "Mal nécessaire", "en": "Necessary Evil"},
+    "DLC2_Clone2GeneticBoogaloo": {"fr": "Clone 2 : Boogaloo génétique", "en": "Clone 2: Genetic Boogaloo"},
+    "DLC2_Shroomin": {"fr": "Mangez-moi ! Mangez-moi ! Mangez-moi !", "en": "Like, Totally Shroomin' Out, Man"},
+    "DLC2_FlawlessEspionage": {"fr": "Espionnage parfait", "en": "Flawless Espionage"},
+    "DLC2_KEGTapper": {"fr": "G.E.C. ça à faire", "en": "K.E.G. Tapper"},
+    "DLC2_LivingNightLight": {"fr": "Tu brilles dans le noir", "en": "Living Night Light"},
+    "DLC2_Kumbaya": {"fr": "Kumbaya", "en": "Kumbaya"}
+  },
+  "tips": [
+    {
+      "achievement": "Toaster_Expert",
+      "missable": true,
+      "tip": {"fr": "Monte la réparation de grille-pain et garde les cinq pièces dorées que tu en sors : ne les vends surtout pas.", "en": "Level up Toaster Repair and keep the five golden parts you get out of them: never sell them."},
+      "spoiler": {"fr": "Les cinq pièces servent à monter un grille-pain doré, ce qui mène à un lieu caché consacré aux grille-pain.", "en": "The five parts build a golden toaster, which leads to a hidden place devoted to toasters."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/208679/article/wasteland-3-how-to-get-the-best-armor-in-the-game-and-a-gold-toaster-secrets-guide/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/wasteland-3-golden-toaster-guide/"}
+      ]
+    },
+    {
+      "achievement": "My_Pretties",
+      "tip": {"fr": "Il y a 15 poupées à trouver, et chacune donne un petit bonus à toute l'escouade.", "en": "There are 15 dolls to find, and each one gives the whole squad a small bonus."},
+      "spoiler": {"fr": "Les plus pénibles : celle du site du département de l'Énergie demande l'antiradiation maximale sur le Kodiak, et celle du Ranger HQ attend que le musée soit installé.", "en": "The awkward ones: the one at the Department of Energy Site needs maximum radiation resistance on the Kodiak, and the one at Ranger HQ waits until the museum is set up."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/creepy-doll-locations-in-wasteland-3/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/wasteland-3-creepy-doll-locations/"}
+      ]
+    }
+  ]
+}

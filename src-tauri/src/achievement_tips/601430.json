@@ -1,0 +1,98 @@
+{
+  "appid": 601430,
+  "game": "The Evil Within 2",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ach_004": {"fr": "Vous en redemandez... Encore", "en": "You Asked For It... Again"},
+    "ach_005": {"fr": "Bienvenue à Union", "en": "Welcome to Union"},
+    "ach_006": {"fr": "Kidnappée", "en": "Taken"},
+    "ach_007": {"fr": "Cette fois, je ne m'enfuirai pas", "en": "Not Running This Time"},
+    "ach_008": {"fr": "La psychologue de l'équipe", "en": "The Team Psychologist"},
+    "ach_009": {"fr": "Représentation abrégée", "en": "Premature Finale"},
+    "ach_010": {"fr": "Une autre alliée", "en": "Another Ally"},
+    "ach_011": {"fr": "Vers l'autre côté", "en": "Crossing to the Other Side"},
+    "ach_012": {"fr": "Éveil spirituel", "en": "Spiritual Awakening"},
+    "ach_013": {"fr": "Les flammes marchent à mes côtés", "en": "Fire Walk With Me"},
+    "ach_014": {"fr": "Surmonter le passé", "en": "Overcome the Past"},
+    "ach_015": {"fr": "Tout s'écroule", "en": "Everything Comes Crumbling Down"},
+    "ach_016": {"fr": "Conséquence malheureuse", "en": "Unfortunate Consequence"},
+    "ach_051": {"fr": "On se croirait dans un film...", "en": "That Cinematic Feel..."}
+  },
+  "tips": [
+    {
+      "achievement": "ach_028",
+      "missable": true,
+      "tip": {"fr": "Il y en a 24, et les dernières arrivent tard : ne relâche pas ton attention sur la fin.", "en": "There are 24, and the last ones come late: keep looking right to the end."},
+      "spoiler": {"fr": "Les quatre dernières sont au chapitre 16.", "en": "The last four are in chapter 16."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/the-evil-within-2-mega-guide-unlimited-ammo-green-gel-cheat-codes-collectibles-weapon-locations-and-more"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/123972/article/evil-within-2-all-files-slides-memories-locations-chapter-16-collectibles/"}
+      ]
+    },
+    {
+      "achievement": "ach_029",
+      "missable": true,
+      "tip": {"fr": "En fouillant partout, tu peux y être dès le chapitre 5. On ne rejoue pas un chapitre : ce que tu laisses derrière toi est perdu pour la partie.", "en": "If you search everywhere, you can have them by chapter 5. Chapters can't be replayed: what you leave behind is lost for that run."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/the-evil-within-2-mega-guide-unlimited-ammo-green-gel-cheat-codes-collectibles-weapon-locations-and-more"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/123624/article/evil-within-2-all-files-slides-memories-locations-chapter-5-collectibles/"}
+      ]
+    },
+    {
+      "achievement": "ach_030",
+      "missable": true,
+      "tip": {"fr": "Il y en a 40 en tout. Aucun chapitre ne se rejoue seul : finis de fouiller avant de passer à la suite de l'histoire.", "en": "There are 40 in total. No chapter can be replayed on its own: finish searching before you move the story on."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/the-evil-within-2-mega-guide-unlimited-ammo-green-gel-cheat-codes-collectibles-weapon-locations-and-more"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/123450/article/evil-within-2-all-files-slides-memories-locations-chapter-3-collectibles/"}
+      ]
+    },
+    {
+      "achievement": "ach_031",
+      "missable": true,
+      "tip": {"fr": "Il existe 32 clés de casier, il t'en faut donc la moitié. En fouillant bien, la seizième arrive avant la fin du chapitre 7.", "en": "There are 32 locker keys, so you need half of them. If you search well, the sixteenth comes before the end of chapter 7."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/the-evil-within-2-mega-guide-unlimited-ammo-green-gel-cheat-codes-collectibles-weapon-locations-and-more"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/123546/article/evil-within-2-lockers-locker-key-locations-collectibles-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_032",
+      "missable": true,
+      "tip": {"fr": "Il y a 32 clés, une par casier. On ne revient pas dans un chapitre fini : cherche-les au fur et à mesure.", "en": "There are 32 keys, one per locker. You can't go back to a finished chapter: look for them as you go."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/the-evil-within-2-mega-guide-unlimited-ammo-green-gel-cheat-codes-collectibles-weapon-locations-and-more"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/123546/article/evil-within-2-lockers-locker-key-locations-collectibles-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_034",
+      "missable": true,
+      "tip": {"fr": "Il y a 11 diapositives à trouver. Aucun chapitre ne se rejoue seul : ramasse chacune avant de quitter sa zone.", "en": "There are 11 slides to find. No chapter can be replayed on its own: pick each one up before you leave its area."},
+      "spoiler": {"fr": "La onzième et dernière se trouve au chapitre 13.", "en": "The eleventh and last one is in chapter 13."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/the-evil-within-2-mega-guide-unlimited-ammo-green-gel-cheat-codes-collectibles-weapon-locations-and-more"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/123970/article/evil-within-2-all-files-slides-memories-locations-chapter-12-13-collectibles/"}
+      ]
+    },
+    {
+      "achievement": "ach_035",
+      "missable": true,
+      "tip": {"fr": "Plusieurs armes sont facultatives et restent en arrière si tu files droit : explore les zones ouvertes et fais les missions secondaires.", "en": "Several weapons are optional and stay behind if you rush ahead: explore the open areas and do the side missions."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/the-evil-within-2-mega-guide-unlimited-ammo-green-gel-cheat-codes-collectibles-weapon-locations-and-more"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/123458/article/evil-within-2-complete-your-arsenal-with-every-gun-location-weapons-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_036",
+      "missable": true,
+      "tip": {"fr": "Il y en a 8, presque tous des clins d'œil à d'autres jeux de Bethesda. Trois se ramassent déjà au chapitre 3.", "en": "There are 8, nearly all nods to other Bethesda games. Three can already be picked up in chapter 3."},
+      "spoiler": {"fr": "Dans l'ordre : trois au chapitre 3, puis un aux chapitres 6, 7, 12, 13 et 17.", "en": "In order: three in chapter 3, then one each in chapters 6, 7, 12, 13 and 17."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/the-evil-within-2-mega-guide-unlimited-ammo-green-gel-cheat-codes-collectibles-weapon-locations-and-more"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/123564/article/evil-within-2-skyrim-doom-more-easter-eggs-mystery-objects-guide/"}
+      ]
+    }
+  ]
+}
