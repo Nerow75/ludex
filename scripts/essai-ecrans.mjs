@@ -564,6 +564,37 @@ if (MANETTE) {
     await attendre(1000);
     return `${noms} ; ${un} puis ${deux} ; ${avant} puis ${apres} ; canapé : ${jeuCanape?.slice(0, 200)}`;
   });
+
+  await etape("A encore tenu en revenant d'un jeu", async () => {
+    const journal = join(sortie, "..", "steam.txt");
+    const lancements = () => (existsSync(journal) ? readFileSync(journal, "utf8").split("\n").filter((l) => l.includes("steam://")).length : 0);
+    const devant = () => lire("document.hasFocus()");
+    await bibliotheque();
+    await touche("k", "KeyK", 75, 2);
+    await demander("Input.insertText", { text: "Portal 2" });
+    verifier(await jusqua(() => combien('.card[data-game="steam:620"]')), "Portal 2 introuvable");
+    await appuyer("Down", "Down");
+    const avant = lancements();
+    const autre = spawn("notepad.exe", [], { stdio: "ignore" });
+    try {
+      verifier(await jusqua(async () => !(await devant()), 15000), "l'autre fenêtre ne passe pas devant Ludex");
+      await attendre(1500);
+      await appuyer("hold A");
+    } finally {
+      autre.kill();
+    }
+    const revenu = await jusqua(devant, 15000);
+    await attendre(1500);
+    const tenu = lancements();
+    await appuyer("free A");
+    verifier(revenu, "Ludex ne repasse pas devant");
+    verifier(tenu === avant, "A encore tenu relance un jeu");
+    const choix = await choisi();
+    await appuyer("A");
+    verifier(await jusqua(async () => lancements() > tenu, 15000), `A ne lance plus rien après son relâchement, choisi : ${choix}`);
+    await echap();
+    return `rien avec A tenu, puis un lancement avec un nouvel appui (${choix})`;
+  });
 }
 
 if (PARTIE) {
