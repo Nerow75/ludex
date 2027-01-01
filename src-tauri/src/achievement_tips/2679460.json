@@ -1,0 +1,110 @@
+{
+  "appid": 2679460,
+  "game": "Metaphor: ReFantazio",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACHIEVEMENT_2": {"fr": "Intronisation du roi", "en": "Coronation of the King"},
+    "ACHIEVEMENT_3": {"fr": "Retrouvailles d'alliés", "en": "Allies United"},
+    "ACHIEVEMENT_4": {"fr": "À travers les flammes", "en": "Out of the Fire"},
+    "ACHIEVEMENT_5": {"fr": "Calamité conjurée", "en": "Calamity Averted"},
+    "ACHIEVEMENT_6": {"fr": "Sombres vérités", "en": "Dark Truths"},
+    "ACHIEVEMENT_7": {"fr": "Sur le fil du rasoir", "en": "On Knife's Edge"},
+    "ACHIEVEMENT_8": {"fr": "Histoire cachée", "en": "History Untold"},
+    "ACHIEVEMENT_9": {"fr": "Mission accomplie", "en": "Mission Accomplished"},
+    "ACHIEVEMENT_10": {"fr": "Espoir céleste", "en": "Skybound Hope"},
+    "ACHIEVEMENT_11": {"fr": "Dernière page", "en": "Closing the Book"},
+    "ACHIEVEMENT_12": {"fr": "Destructeur d'étoile", "en": "Star Shatterer"},
+    "ACHIEVEMENT_15": {"fr": "Sa Majesté", "en": "His Majesty"},
+    "ACHIEVEMENT_42": {"fr": "Investi d'une mission", "en": "Entrusted"}
+  },
+  "tips": [
+    {
+      "achievement": "ACHIEVEMENT_11",
+      "tip": {"fr": "Il faut une nouvelle partie + : ce combat n'existe pas avant. Garde-le pour la fin de ce deuxième tour, avec une équipe au maximum.", "en": "You need New Game+: this fight does not exist before. Keep it for the end of that second run, with a team at its strongest."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metaphor-refantazio-new-gameplus-how-to-start-and-what-carries-over-in-new-gameplus"},
+        {"name": "GameLeap", "url": "https://www.gameleap.com/articles/metaphor-refantazio-all-trophies-achievements-list"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_14",
+      "tip": {"fr": "Presque chaque archétype se débloque par un allié, et les formes avancées demandent un rang élevé avec lui. Fais donc monter tes liens en même temps que tes archétypes.", "en": "Almost every archetype is unlocked through a follower, and the advanced forms need a high rank with them. So raise your bonds along with your archetypes."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16409-metaphor-refantazio-archetypes-guide-how-to-unlock-all-46-archetype-job-classes-their-skills"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metaphor-refantazio-all-archetypes-and-how-to-unlock-them"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_15",
+      "tip": {"fr": "Rien à chercher : il se débloque tout seul en avançant dans l'histoire, et seul le protagoniste peut le prendre.", "en": "Nothing to look for: it unlocks by itself as the story moves on, and only the protagonist can take it."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16409-metaphor-refantazio-archetypes-guide-how-to-unlock-all-46-archetype-job-classes-their-skills"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metaphor-refantazio-all-archetypes-and-how-to-unlock-them"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_23",
+      "tip": {"fr": "C'est la lignée des marchands qui paie ses attaques en argent au lieu de PM. Elle s'ouvre avec une requête de la capitale, liée à l'alliée Brigitta.", "en": "The merchant lineage pays for its attacks with money instead of MP. It opens with a request in the capital, tied to the follower Brigitta."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16409-metaphor-refantazio-archetypes-guide-how-to-unlock-all-46-archetype-job-classes-their-skills"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metaphor-refantazio-all-archetypes-and-how-to-unlock-them"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_26",
+      "missable": true,
+      "tip": {"fr": "Trois scarabées disparaissent avec le calendrier : deux sont dans des lieux où tu ne reviens pas, le troisième récompense une requête à date limite. Fouille chaque lieu de passage avant d'avancer.", "en": "Three beetles go away as the calendar moves on: two sit in places you never return to, the third rewards a request with a deadline. Search every place you pass through before moving on."},
+      "spoiler": {"fr": "Le premier est la nuit au camp de la forêt, le 5 juin. Le deuxième vient de la requête « Dental Distress » (nom anglais), à finir avant le 9 août. Le dernier est sur la place du sanctuaire, le 24 septembre, au bout du chemin de droite.", "en": "The first is at the forest camp at night, on June 5. The second comes from the request Dental Distress, due by August 9. The last one is on the sanctum's plaza on September 24, at the end of the right-hand path."},
+      "sources": [
+        {"name": "GameLeap", "url": "https://www.gameleap.com/articles/metaphor-refantazio-all-missables"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metaphor-refantazio-all-gold-beetle-locations-and-rewards"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_29",
+      "missable": true,
+      "tip": {"fr": "Consacre ton temps libre aux alliés dès qu'un rang est prêt. Certains rangs exigent une vertu royale assez haute ou une requête terminée, et d'autres ne se débloquent qu'en plein trajet.", "en": "Spend your free time on followers as soon as a rank is ready. Some ranks need a royal virtue high enough or a finished request, and others only unlock while you are traveling."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16304-metaphor-refantazio-100-walkthrough"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metaphor-refantazio-all-followers-abilities-and-how-to-increase-bonds"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_32",
+      "missable": true,
+      "tip": {"fr": "Plusieurs requêtes ont une date limite, dès les premiers jours à la capitale, et certaines en ouvrent d'autres. Prends-les dès qu'elles sortent et finis d'abord celles qui expirent.", "en": "Several requests have a deadline, from your first days in the capital, and some open others. Take them as soon as they appear and finish the expiring ones first."},
+      "sources": [
+        {"name": "GameLeap", "url": "https://www.gameleap.com/articles/metaphor-refantazio-all-missables"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metaphor-refantazio-all-requests-and-how-to-complete-them"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_38",
+      "missable": true,
+      "tip": {"fr": "Chaque aspirant ne débat que pendant ton séjour dans sa ville. Va à l'estrade dès que c'est possible, et sauvegarde avant : une seule réponse gagne.", "en": "Each candidate only debates during your stay in their city. Go to the podium as soon as you can, and save first: only one answer wins."},
+      "spoiler": {"fr": "Trois débats à Martira en juillet, quatre à Port Brilehaven entre fin juillet et mi-août, le dernier à Altabury en septembre. Les bonnes réponses sont dans les guides en lien.", "en": "Three debates in Martira in July, four in Port Brilehaven from late July to mid-August, the last one in Altabury in September. The right answers are in the linked guides."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16447-metaphor-refantazio-debate-answers-and-outcomes"},
+        {"name": "GameLeap", "url": "https://www.gameleap.com/articles/metaphor-refantazio-all-debate-answers"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_39",
+      "tip": {"fr": "Une requête ouvre d'abord les combats classés du Colisée, puis tu montes de catégorie en catégorie. Chaque combat prend une plage de temps libre : étale-les et reviens plus fort.", "en": "A request first opens the coliseum's ranked battles, then you climb from class to class. Each fight uses up a slot of free time: spread them out and come back stronger."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16304-metaphor-refantazio-100-walkthrough"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metaphor-refantazio-all-requests-and-how-to-complete-them"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_44",
+      "missable": true,
+      "tip": {"fr": "Un seul livre se rate : un habitant te le donne, et seulement pendant quelques semaines d'été. Parle à tout le monde à chaque étape du voyage.", "en": "Only one book can be missed: a townsperson gives it to you, and only for a few weeks in summer. Talk to everyone at each stop of the trip."},
+      "spoiler": {"fr": "C'est « The Magical Future » (nom anglais). Julian le donne à Port Brilehaven, sur la place de l'auberge, entre le 23 juillet et le 13 août.", "en": "It is The Magical Future. Julian gives it to you in Port Brilehaven, on the inn's square, between July 23 and August 13."},
+      "sources": [
+        {"name": "GameLeap", "url": "https://www.gameleap.com/articles/metaphor-refantazio-all-missables"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16304-metaphor-refantazio-100-walkthrough"}
+      ]
+    }
+  ]
+}

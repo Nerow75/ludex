@@ -1,0 +1,24 @@
+{
+  "appid": 292120,
+  "game": "Final Fantasy XIII",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "ACV_FIELD_10",
+      "tip": {"fr": "Finis d'abord la toute dernière mission de pierre : sa récompense, la « Gold Watch » (nom anglais), allonge le temps prévu et rend les cinq étoiles bien plus faciles.", "en": "First finish the very last stone mission: its reward, the Gold Watch, extends the target time and makes five stars much easier."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XIII/Achievements-and-Trophies/"},
+        {"name": "VGKami", "url": "https://vgkami.com/final-fantasy-xiii-what-a-5-star-rating-means-in-battle/"}
+      ]
+    },
+    {
+      "achievement": "ACV_BATTLE_11",
+      "tip": {"fr": "Finis d'abord la toute dernière mission de pierre : sa récompense, la « Gold Watch » (nom anglais), allonge le temps prévu et rend les cinq étoiles bien plus faciles.", "en": "First finish the very last stone mission: its reward, the Gold Watch, extends the target time and makes five stars much easier."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XIII/Achievements-and-Trophies/"},
+        {"name": "VGKami", "url": "https://vgkami.com/final-fantasy-xiii-what-a-5-star-rating-means-in-battle/"}
+      ]
+    }
+  ]
+}
