@@ -3,7 +3,7 @@
 // Calculs purs (testés) ; la mesure du DOM est dans `useVirtualRows`.
 
 /** Nombre de jeux à partir duquel la grille et la liste ne rendent que les rangées proches de l'écran. */
-export const VIRTUAL_MIN = 300;
+export const VIRTUAL_MIN = 60;
 
 /** Rangées de la grille (ou lignes de la liste) : toutes de même hauteur `size`, séparées par `gap`. */
 export interface Rows {
