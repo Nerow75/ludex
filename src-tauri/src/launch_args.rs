@@ -200,6 +200,10 @@ pub fn refusal(game: &Game) -> Option<&'static str> {
             "Ce jeu passe par son propre lanceur, qui ne transmet pas d'options.",
             "This game goes through its own launcher, which doesn't pass options on."
         )),
+        (_, Launch::Exec { path, .. }) if crate::library::vi_builds::is_script(path) => Some(tr_str!(
+            "Ce build se lance par un script, qui ne reçoit pas d'options : règle-les dans ses propres fichiers.",
+            "This build starts from a script, which takes no options: set them in its own files."
+        )),
         (_, Launch::Exec { .. }) => None,
         (_, Launch::Uri(_)) => Some(tr_str!(
             "Ce lanceur ne transmet pas d'options de lancement.",

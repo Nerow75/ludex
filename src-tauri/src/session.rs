@@ -103,6 +103,8 @@ pub struct Update {
     pub finished: Option<PastSession>,
     /// Jeu ouvert hors de Ludex.
     pub outside: bool,
+    /// Processus du jeu vu en dernier (chemin normalisé), pour savoir quel build tourne.
+    pub exe: Option<String>,
 }
 
 /// Heure actuelle en secondes Unix.
@@ -187,6 +189,7 @@ pub struct Session {
     perf: Option<Recorder>,
     pid: Option<u32>,
     outside: bool,
+    exe: Option<String>,
     pace: Pace,
 }
 
@@ -218,6 +221,7 @@ impl Session {
             perf: None,
             pid: None,
             outside: false,
+            exe: None,
             pace: Pace::REAL,
         }
     }
@@ -258,6 +262,7 @@ impl Session {
             perf: None,
             pid: open.pid,
             outside: open.outside,
+            exe: None,
             pace: Pace::REAL,
         })
     }
@@ -289,9 +294,13 @@ impl Session {
     /// démarrés après le dernier relevé enregistré : ce n'est plus la même partie.
     pub fn sees(&mut self, procs: &[Proc]) -> bool {
         let before = self.resume_before.take();
-        procs
-            .iter()
-            .any(|p| self.owns_proc(p) && before.is_none_or(|t| p.start == 0 || p.start <= t))
+        let mine: Vec<&Proc> = procs.iter().filter(|p| self.owns_proc(p) && before.is_none_or(|t| p.start == 0 || p.start <= t)).collect();
+        // Le jeu plutôt que son lanceur, quand les deux tournent.
+        let game = mine.iter().find(|p| self.roots.iter().any(|root| p.exe.strip_prefix(root.as_str()).is_some_and(outside::may_be_game)));
+        let exe = game.or(mine.first()).map(|p| p.exe.clone());
+        let seen = exe.is_some();
+        self.exe = exe.or(self.exe.take());
+        seen
     }
 
     /// État à enregistrer pour une reprise. Rien tant que le jeu n'a pas été vu.
@@ -435,7 +444,7 @@ fn resume_open(journal: &Journal, pace: Pace, sessions: &mut Vec<Session>, finis
             None => {
                 let (past, credit_secs) = close_stale(&open, pace.min_session);
                 finished.extend(past.clone());
-                updates.push(Update { game_id: open.game_id, phase: Phase::Ended, credit_secs, start: Some(open.start), finished: past, outside: open.outside });
+                updates.push(Update { game_id: open.game_id, phase: Phase::Ended, credit_secs, start: Some(open.start), finished: past, outside: open.outside, exe: None });
             }
         }
     }
@@ -522,12 +531,15 @@ impl Tracker {
                 let procs = probe.as_mut().map(Probe::processes).unwrap_or_default();
                 follow_outside(&mut sessions, &procs, &watched, &shared, pace);
                 let now = Instant::now();
+                let before: Vec<Option<String>> = sessions.iter().map(|s| s.exe.clone()).collect();
                 let seen: Vec<bool> = sessions.iter_mut().map(|s| s.sees(&procs)).collect();
+                let mut before = before.into_iter();
                 let pc = if seen.contains(&true) { probe.as_mut().and_then(Probe::pc) } else { None };
                 let mut seen = seen.into_iter();
                 let mut measured: Vec<(String, SessionPerf)> = Vec::new();
                 sessions.retain_mut(|s| {
                     let seen = seen.next().unwrap_or(false);
+                    let moved = before.next().is_some_and(|exe| exe.is_some() && exe != s.exe);
                     let tick = s.tick(now, seen);
                     if seen && let Some(pc) = &pc {
                         s.measure(&procs, pc, now);
@@ -539,7 +551,7 @@ impl Tracker {
                         measured.push((s.game_id.clone(), perf));
                     }
                     finished.extend(past.clone());
-                    if tick.credit_secs > 0 || s.reported != Some(tick.phase) {
+                    if tick.credit_secs > 0 || moved || s.reported != Some(tick.phase) {
                         s.reported = Some(tick.phase);
                         if let Ok(mut map) = shared.lock() {
                             if tick.phase == Phase::Ended {
@@ -548,7 +560,7 @@ impl Tracker {
                                 map.insert(s.game_id.clone(), tick.phase);
                             }
                         }
-                        updates.push(Update { game_id: s.game_id.clone(), phase: tick.phase, credit_secs: tick.credit_secs, start: s.first_seen, finished: past, outside: s.outside });
+                        updates.push(Update { game_id: s.game_id.clone(), phase: tick.phase, credit_secs: tick.credit_secs, start: s.first_seen, finished: past, outside: s.outside, exe: s.exe.clone() });
                     }
                     tick.phase != Phase::Ended
                 });
@@ -792,6 +804,20 @@ mod tests {
         assert_eq!(ticks.last().unwrap().phase, Phase::Ended);
         assert!(ticks.iter().all(|t| t.credit_secs == 0));
         assert_eq!(ticks[6].phase, Phase::Detecting);
+    }
+
+    #[test]
+    fn remembers_the_game_process_rather_than_its_launcher() {
+        let proc = |exe: &str, pid: u32| Proc { exe: normalize(exe), start: 0, pid, cpu: 0.0, memory: 0 };
+        let launcher = proc(r"D:\Jeux\tequila\tequila-launcher.exe", 1);
+        let game = proc(r"D:\Jeux\tequila\tequila.exe", 2);
+        let mut s = Session::new("other:gta-vi", vec![r"d:\jeux\tequila\".into()], true, Instant::now());
+        assert!(s.sees(std::slice::from_ref(&launcher)));
+        assert_eq!(s.exe.as_ref(), Some(&launcher.exe));
+        assert!(s.sees(&[launcher, game.clone()]));
+        assert_eq!(s.exe.as_ref(), Some(&game.exe));
+        assert!(!s.sees(&[]));
+        assert_eq!(s.exe, Some(game.exe));
     }
 
     #[test]

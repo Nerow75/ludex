@@ -2,6 +2,7 @@ use crate::game_move::keep_folder_ids;
 use crate::library::finder::{self, Suggestion};
 use crate::library::folders;
 use crate::library::versions::{self, Build};
+use crate::library::vi_builds;
 use crate::library::{self, lnk, manual, Game, Platform, ScanResult};
 use crate::store::UserData;
 use crate::{AppState, LibraryUpdate, MAIN_WINDOW, blocking, check_unused, find_game, launch_args, lock, save_and_rescan, updated, wait_scan};
@@ -61,13 +62,31 @@ fn read_item(path: &Path) -> Result<Item, String> {
         if link.target.is_dir() {
             return read_folder(&link.target);
         }
+        if let Some(folder) = vi_folder(&link.target) {
+            return Ok(folder);
+        }
         let title = path.file_stem().and_then(|s| s.to_str()).and_then(manual::clean_title);
         return Ok(Item::Program { exe: manual::check_exe(&link.target)?, args: link.args, title });
+    }
+    if let Some(folder) = vi_folder(path) {
+        return Ok(folder);
     }
     Ok(Item::Program { exe: manual::check_exe(path)?, args: String::new(), title: None })
 }
 
+/// Build de GTA VI : son dossier est suivi, pour qu'il rejoigne la fiche commune.
+fn vi_folder(exe: &Path) -> Option<Item> {
+    let dir = manual::game_dir(exe);
+    (!folders::is_shared(&dir) && vi_builds::identify(&dir).is_some()).then_some(Item::Folder(dir))
+}
+
 fn read_folder(dir: &Path) -> Result<Item, String> {
+    if vi_builds::has_builds(dir) {
+        return Ok(Item::Folder(dir.to_path_buf()));
+    }
+    if vi_builds::holds_game_files(dir) {
+        return Err(tr!("Ce dossier contient les fichiers de GTA VI : ajoute plutôt celui du build PC.", "This folder holds the GTA VI files: add the PC build's folder instead."));
+    }
     let content = folders::content(dir);
     if content.games.is_empty() && content.files.is_empty() {
         return Err(tr!("Aucun jeu dans ce dossier.", "No game in this folder."));
@@ -272,7 +291,10 @@ fn chosen_finds(found: &[Suggestion], keys: &[String]) -> Vec<(String, Result<It
         .iter()
         .filter(|s| keys.contains(&s.key))
         .take(MAX_ITEMS)
-        .map(|s| (s.title.clone(), manual::check_exe(&s.exe).map(|exe| Item::Program { exe, args: s.args.clone(), title: Some(s.title.clone()) })))
+        .map(|s| {
+            let item = vi_folder(&s.exe).map_or_else(|| manual::check_exe(&s.exe).map(|exe| Item::Program { exe, args: s.args.clone(), title: Some(s.title.clone()) }), Ok);
+            (s.title.clone(), item)
+        })
         .collect()
 }
 
@@ -368,7 +390,7 @@ pub async fn choose_build(app: AppHandle, id: String, key: Option<String>) -> Re
             Some(key) => {
                 let found = options_of(&game).into_iter().find(|(b, _)| b.key() == *key);
                 let (build, _) = found.ok_or_else(|| tr!("Cette version n'est plus sur le disque.", "This version is no longer on the disk."))?;
-                Some(manual::check_exe(&build.exe)?)
+                Some(if vi_builds::is_script(&build.exe) { build.exe } else { manual::check_exe(&build.exe)? })
             }
             None if game.manual => return Err(tr!("Choisis une version.", "Pick a version.")),
             None => None,
@@ -419,6 +441,18 @@ mod tests {
         for bad in ["Vide", "note.txt", "casse.lnk", "absent.exe"] {
             assert!(read_item(&root.join(bad)).is_err(), "{bad}");
         }
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn a_gta_vi_build_is_followed_by_its_folder() {
+        let root = tree("depot-vi", &["Tequila/tequila-launcher.exe", "Larp/series-s.cmd", "Larp/bin/larp.exe", "Jeu/game_scarlett_master.exe"]);
+        let folder = |name: &str| Ok(Item::Folder(root.join(name)));
+        assert_eq!(read_item(&root.join("Tequila")), folder("Tequila"));
+        assert_eq!(read_item(&root.join("Tequila").join("tequila-launcher.exe")), folder("Tequila"));
+        assert_eq!(read_item(&root.join("Larp")), folder("Larp"));
+        assert_eq!(read_item(&root.join("Larp").join("bin").join("larp.exe")), folder("Larp"));
+        assert!(read_item(&root.join("Jeu")).is_err());
         let _ = fs::remove_dir_all(&root);
     }
 
