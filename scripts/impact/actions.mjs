@@ -8,7 +8,7 @@ const milieu = (l) => [...l].sort((a, b) => a - b)[Math.floor(l.length / 2)];
 const clic = (cible, rang = 0) => `document.querySelectorAll(${JSON.stringify(cible)})[${rang}].click()`;
 const section = (id) => clic(`[data-section="${id}"]`);
 const ecran = (id) => clic(`[data-screen="${id}"]`);
-const bouton = (cible, texte) => `[...document.querySelectorAll(${JSON.stringify(cible)})].find((e) => (e.getAttribute("aria-label") ?? e.textContent).startsWith(${JSON.stringify(texte)})).click()`;
+const bouton = (cible, rang) => `[...document.querySelectorAll(${JSON.stringify(cible)})].at(${rang}).click()`;
 const touche = (key) => `(document.activeElement ?? document.body).dispatchEvent(new KeyboardEvent("keydown", { key: "${key}", bubbles: true }))`;
 const saisir = (texte) => `(() => { const el = document.querySelector(".search input"); Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, "value").set.call(el, ${JSON.stringify(texte)}); el.dispatchEvent(new Event("input", { bubbles: true })); })()`;
 
@@ -19,9 +19,9 @@ const ACTIONS = [
   ["Changer le tri", `(() => { const s = document.querySelector(".bar__select"); s.value = s.options[1 + (i % 2)].value; s.dispatchEvent(new Event("change", { bubbles: true })); })()`, ""],
   ["Taper une lettre", saisir("a"), saisir("")],
   ["Vider la recherche", saisir(""), saisir("aventure 1"), saisir("aventure 1")],
-  ["Passer en liste", bouton(".bar__opts button", "Liste"), bouton(".bar__opts button", "Jaquettes moyennes")],
+  ["Passer en liste", bouton(".bar__opts button", -1), bouton(".bar__opts button", -3)],
   ["Ouvrir une fiche", clic(".card__hit", 1), touche("Escape")],
-  ["Ouvrir le mode canapé", bouton(".side__extra", "Mode canapé"), touche("F11")],
+  ["Ouvrir le mode canapé", clic('[data-group="couch"]'), touche("F11")],
 ];
 
 async function page() {

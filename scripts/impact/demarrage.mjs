@@ -11,7 +11,7 @@ const RELEVE = `(() => {
     const r = (window.__releve = { premiers: null, fin: null, nombre: 0 });
     r.minuteur = setInterval(() => {
       const n = document.querySelectorAll("main [data-game]").length;
-      const titre = document.querySelector("#lib-title")?.textContent ?? "";
+      const titre = document.querySelector('[data-screen="all"]')?.getAttribute("aria-label") ?? "";
       const total = Number((titre.match(/(\\d[\\d\\s\\u202f]*)$/)?.[1] ?? "0").replace(/\\D/g, ""));
       const t = performance.timeOrigin + performance.now();
       if (n && !r.premiers) { r.premiers = t; r.nombrePremiers = total; }
