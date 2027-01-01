@@ -458,6 +458,7 @@
   "Too many games at once.": "Jogos demais de uma vez.",
   "Data folder unreachable: {e}": "Pasta de dados inacessível: {e}",
   "Duration refused: between one minute and 24 hours.": "Duração recusada: entre um minuto e 24 horas.",
+  "Duration refused: the session would end in the future.": "Duração recusada: a sessão terminaria no futuro.",
   "This session no longer exists.": "Esta sessão não existe mais.",
   "unreadable response: {e}": "resposta ilegível: {e}",
   "response without “data”": "resposta sem “data”",

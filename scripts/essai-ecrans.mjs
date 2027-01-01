@@ -370,16 +370,23 @@ if (STEAM) {
     const total = await combien(".sheet .gmap__pt");
     await attendre(600);
     await photo("50-carte");
-    await souris(points, { button: "right", rang: 2 });
+    // Des points se recouvrent : viser les deux plus isolés, sinon le clic tombe sur le voisin.
+    const [un, deux] = await lire(`(() => {
+      const l = [...document.querySelectorAll(${JSON.stringify(points)})].map((e, i) => { const r = e.getBoundingClientRect(); return { i, x: r.x, y: r.y }; });
+      const seul = (a) => Math.min(...l.filter((b) => b !== a).map((b) => Math.hypot(a.x - b.x, a.y - b.y)));
+      return l.sort((a, b) => seul(b) - seul(a)).slice(0, 2).map((p) => p.i);
+    })()`);
+    await souris(points, { button: "right", rang: un });
     verifier(await jusqua(async () => (await trouves()) === 1), "le clic droit ne coche pas");
     verifier(await jusqua(() => combien(".sheet .gmap__pt.is-found")), "le point coché ne change pas à l'écran");
     if (DONNEES && existsSync(DONNEES)) verifier(await jusqua(async () => readFileSync(DONNEES, "utf8").includes("mapFound")), "le point coché n'est pas enregistré");
-    await souris(points, { rang: 5 });
+    await souris(points, { rang: deux });
     verifier(await jusqua(() => combien(".sheet .gmap__card")), "le clic gauche n'ouvre pas le détail");
     await attendre(400);
     await photo("50-carte-detail");
     const detail = await texte(".sheet .gmap__card");
     await echap();
+    verifier(await jusqua(async () => (await combien(".sheet .gmap__card")) === 0), "Échap ne ferme pas le détail");
     await souris(".sheet .gmap__pt.is-found", { button: "right" });
     verifier(await jusqua(async () => (await trouves()) === 0), "un second clic droit ne décoche pas");
     await souris('.sheet [id$="achievements-tab"]');

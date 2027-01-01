@@ -422,6 +422,7 @@
   "Too many games at once.": "Túl sok játék egyszerre.",
   "Data folder unreachable: {e}": "Az adatmappa nem elérhető: {e}",
   "Duration refused: between one minute and 24 hours.": "Az időtartam nem fogadható el: egy perc és 24 óra között lehet.",
+  "Duration refused: the session would end in the future.": "Az időtartam nem fogadható el: az alkalom a jövőben érne véget.",
   "This session no longer exists.": "Ez az alkalom már nem létezik.",
   "unreadable response: {e}": "olvashatatlan válasz: {e}",
   "response without “data”": "a válaszból hiányzik a „data”",

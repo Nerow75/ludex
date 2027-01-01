@@ -422,6 +422,7 @@
   "Too many games at once.": "一次选择的游戏过多。",
   "Data folder unreachable: {e}": "无法访问数据文件夹：{e}",
   "Duration refused: between one minute and 24 hours.": "时长无效：必须在 1 分钟到 24 小时之间。",
+  "Duration refused: the session would end in the future.": "时长无效：游玩记录的结束时间会在未来。",
   "This session no longer exists.": "此游玩记录已不存在。",
   "unreadable response: {e}": "无法解析响应：{e}",
   "response without “data”": "响应中没有“data”",

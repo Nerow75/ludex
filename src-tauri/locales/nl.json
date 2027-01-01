@@ -422,6 +422,7 @@
   "Too many games at once.": "Te veel games tegelijk.",
   "Data folder unreachable: {e}": "Gegevensmap niet bereikbaar: {e}",
   "Duration refused: between one minute and 24 hours.": "Duur geweigerd: tussen één minuut en 24 uur.",
+  "Duration refused: the session would end in the future.": "Duur geweigerd: de sessie zou in de toekomst eindigen.",
   "This session no longer exists.": "Deze sessie bestaat niet meer.",
   "unreadable response: {e}": "onleesbaar antwoord: {e}",
   "response without “data”": "antwoord zonder “data”",

@@ -422,6 +422,7 @@
   "Too many games at once.": "För många spel på en gång.",
   "Data folder unreachable: {e}": "Datamappen går inte att nå: {e}",
   "Duration refused: between one minute and 24 hours.": "Längden nekades: mellan en minut och 24 timmar.",
+  "Duration refused: the session would end in the future.": "Längden nekades: spelpasset skulle sluta i framtiden.",
   "This session no longer exists.": "Det här spelpasset finns inte längre.",
   "unreadable response: {e}": "oläsligt svar: {e}",
   "response without “data”": "svar utan ”data”",

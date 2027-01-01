@@ -422,6 +422,7 @@
   "Too many games at once.": "一次選取太多遊戲。",
   "Data folder unreachable: {e}": "無法存取資料的資料夾：{e}",
   "Duration refused: between one minute and 24 hours.": "時間長度無效：必須介於 1 分鐘到 24 小時之間。",
+  "Duration refused: the session would end in the future.": "時間長度無效：遊玩紀錄的結束時間會在未來。",
   "This session no longer exists.": "這筆遊玩紀錄已不存在。",
   "unreadable response: {e}": "無法讀取回應：{e}",
   "response without “data”": "回應中沒有「data」",

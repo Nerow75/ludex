@@ -422,6 +422,7 @@
   "Too many games at once.": "Aynı anda çok fazla oyun.",
   "Data folder unreachable: {e}": "Veri klasörüne ulaşılamıyor: {e}",
   "Duration refused: between one minute and 24 hours.": "Süre reddedildi: bir dakika ile 24 saat arasında olmalı.",
+  "Duration refused: the session would end in the future.": "Süre reddedildi: oturum gelecekte bitmiş olurdu.",
   "This session no longer exists.": "Bu oturum artık yok.",
   "unreadable response: {e}": "yanıt okunamıyor: {e}",
   "response without “data”": "yanıtta “data” yok",

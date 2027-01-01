@@ -422,6 +422,7 @@
   "Too many games at once.": "一度に扱うゲームが多すぎます。",
   "Data folder unreachable: {e}": "データフォルダーにアクセスできません: {e}",
   "Duration refused: between one minute and 24 hours.": "この長さは使用できません。1分から24時間の間で指定してください。",
+  "Duration refused: the session would end in the future.": "この長さは使用できません。セッションの終了が未来の時刻になります。",
   "This session no longer exists.": "このセッションはもう存在しません。",
   "unreadable response: {e}": "応答を読み取れません: {e}",
   "response without “data”": "応答に「data」がありません",

@@ -422,6 +422,7 @@
   "Too many games at once.": "Demasiados juegos a la vez.",
   "Data folder unreachable: {e}": "No se puede acceder a la carpeta de datos: {e}",
   "Duration refused: between one minute and 24 hours.": "Duración rechazada: entre un minuto y 24 horas.",
+  "Duration refused: the session would end in the future.": "Duración rechazada: la sesión terminaría en el futuro.",
   "This session no longer exists.": "Esta sesión ya no existe.",
   "unreadable response: {e}": "respuesta ilegible: {e}",
   "response without “data”": "respuesta sin “data”",

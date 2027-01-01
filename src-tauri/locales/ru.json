@@ -437,6 +437,7 @@
   "Too many games at once.": "Слишком много игр за раз.",
   "Data folder unreachable: {e}": "Папка данных недоступна: {e}",
   "Duration refused: between one minute and 24 hours.": "Длительность не принята: от одной минуты до 24 часов.",
+  "Duration refused: the session would end in the future.": "Длительность не принята: сессия закончилась бы в будущем.",
   "This session no longer exists.": "Этой сессии больше нет.",
   "unreadable response: {e}": "не удалось прочитать ответ: {e}",
   "response without “data”": "ответ без «data»",

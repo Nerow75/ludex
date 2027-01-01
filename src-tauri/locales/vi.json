@@ -422,6 +422,7 @@
   "Too many games at once.": "Quá nhiều game cùng lúc.",
   "Data folder unreachable: {e}": "Không truy cập được thư mục dữ liệu: {e}",
   "Duration refused: between one minute and 24 hours.": "Thời lượng không hợp lệ: phải từ một phút đến 24 giờ.",
+  "Duration refused: the session would end in the future.": "Thời lượng không hợp lệ: phiên chơi sẽ kết thúc trong tương lai.",
   "This session no longer exists.": "Phiên chơi này không còn tồn tại.",
   "unreadable response: {e}": "không đọc được phản hồi: {e}",
   "response without “data”": "phản hồi không có “data”",

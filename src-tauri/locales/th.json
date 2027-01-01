@@ -422,6 +422,7 @@
   "Too many games at once.": "เลือกเกมพร้อมกันมากเกินไป",
   "Data folder unreachable: {e}": "เข้าถึงโฟลเดอร์ข้อมูลไม่ได้: {e}",
   "Duration refused: between one minute and 24 hours.": "ใช้ระยะเวลานี้ไม่ได้: ต้องอยู่ระหว่าง 1 นาทีถึง 24 ชั่วโมง",
+  "Duration refused: the session would end in the future.": "ใช้ระยะเวลานี้ไม่ได้: เซสชันจะสิ้นสุดในอนาคต",
   "This session no longer exists.": "ไม่มีเซสชันนี้แล้ว",
   "unreadable response: {e}": "อ่านคำตอบไม่ได้: {e}",
   "response without “data”": "คำตอบไม่มี “data”",

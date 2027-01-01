@@ -422,6 +422,7 @@
   "Too many games at once.": "한 번에 처리하기에는 게임이 너무 많습니다.",
   "Data folder unreachable: {e}": "데이터 폴더에 접근할 수 없습니다: {e}",
   "Duration refused: between one minute and 24 hours.": "사용할 수 없는 시간입니다. 1분에서 24시간 사이여야 합니다.",
+  "Duration refused: the session would end in the future.": "사용할 수 없는 시간입니다. 세션이 미래에 끝나게 됩니다.",
   "This session no longer exists.": "더 이상 존재하지 않는 세션입니다.",
   "unreadable response: {e}": "읽을 수 없는 응답: {e}",
   "response without “data”": "“data”가 없는 응답",

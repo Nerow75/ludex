@@ -434,6 +434,7 @@
   "Too many games at once.": "Příliš mnoho her najednou.",
   "Data folder unreachable: {e}": "Datová složka není dostupná: {e}",
   "Duration refused: between one minute and 24 hours.": "Délka odmítnuta: od jedné minuty do 24 hodin.",
+  "Duration refused: the session would end in the future.": "Délka odmítnuta: relace by skončila v budoucnosti.",
   "This session no longer exists.": "Tato relace už neexistuje.",
   "unreadable response: {e}": "nečitelná odpověď: {e}",
   "response without “data”": "odpověď bez „data“",
