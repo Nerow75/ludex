@@ -1437,7 +1437,7 @@ button.stat:hover .stat__label svg { opacity: 1; }
 .gmap__zoom .btn-icon { font-size: var(--lx-fs-xl); background: var(--lx-control-bg); }
 .gmap__zoom .btn-icon:hover { background: var(--lx-control-hover); }
 .gmap__plan { position: absolute; top: var(--lx-space-3); left: var(--lx-space-3); z-index: 3; max-width: calc(100% - 2 * var(--lx-space-3)); background: var(--lx-control-bg); cursor: pointer; }
-.gmap.is-waiting :is(.gmap__img, .gmap__pt, .gmap__zone, .gmap__zoom, .gmap__empty) { visibility: hidden; }
+.gmap[data-waiting] :is(.gmap__img, .gmap__pt, .gmap__zone, .gmap__zoom, .gmap__empty) { visibility: hidden; }
 .gmap__wait { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--lx-space-3); padding: var(--lx-space-6); color: var(--lx-on-art); text-align: center; animation: fade-in var(--lx-dur-3) var(--lx-ease) var(--lx-dur-4) backwards; }
 .gmap__empty { position: absolute; inset: 0; display: grid; place-items: center; color: var(--lx-on-art); pointer-events: none; }
 .gmap-side { display: flex; flex-direction: column; min-width: 0; min-height: 0; padding: var(--lx-space-4) var(--lx-space-2) var(--lx-space-2); border-radius: var(--lx-radius-l); background: var(--lx-surface); }

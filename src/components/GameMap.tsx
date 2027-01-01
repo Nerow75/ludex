@@ -362,7 +362,9 @@ function MapCanvas({ state: { map, found, saved, tick, look }, title, plan, poin
   return (
     <div
       ref={host}
-      className={`gmap ${mini ? "gmap--mini" : ""} ${THIN_LINES.has(map.appid) ? "gmap--thin" : ""} ${pictureState === "ready" ? "" : "is-waiting"}`}
+      className={`gmap ${mini ? "gmap--mini" : ""} ${THIN_LINES.has(map.appid) ? "gmap--thin" : ""}`}
+      // Un attribut, pas une classe : `className` qui change effacerait celles que pose `apply`.
+      data-waiting={pictureState === "ready" ? undefined : ""}
       role="group"
       aria-label={text.label(title)}
       tabIndex={-1}
