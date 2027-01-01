@@ -396,7 +396,6 @@ export default {
     goalRemoveLabel: (name: string) => `Delete the goal "${name}"`,
     manualList: (launcher: string) => `${launcher} doesn't share your achievements with Ludex. These come from the game's Steam version: tick the ones you've done`,
     manualSteam: "Steam doesn't have your progress on this PC yet. Tick what you've done, or launch the game once: Steam will take over",
-    manualEpic: "These achievements come from the game's Steam version: tick the ones you've done. With your Epic account signed in (Settings, Accounts and Discord), Ludex reads your own, unless Epic doesn't provide them",
     manualNone: "No known achievement list for this game. Add your own goals and tick them as you go",
     outlook: {
       easy: "100% within reach",

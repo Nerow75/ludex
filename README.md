@@ -14,7 +14,7 @@ Ludex réunit dans une seule bibliothèque les jeux installés sur ton PC Window
 ## Principes
 
 - **Lecture locale** : Ludex lit les fichiers et le registre des launchers installés, en lecture seule. Le jeu est toujours lancé par son launcher d'origine (ou par son exécutable quand il n'en a pas).
-- **Aucun compte obligatoire** : la bibliothèque se lit sans connexion à Steam, Epic, GOG ou autre. Seuls la section « Pas installés » et les succès GOG et Epic peuvent utiliser, si tu le choisis, ton compte GOG ou Epic Games (coupés par défaut, connexion sur la page de la boutique : Ludex ne voit jamais ton mot de passe) ou ta clé Web API Steam. L'espace en ligne (profil, amis, guides, avis) est facultatif lui aussi.
+- **Aucun compte obligatoire** : la bibliothèque se lit sans connexion à Steam, Epic, GOG ou autre. Seuls la section « Pas installés » et les succès GOG peuvent utiliser, si tu le choisis, ton compte GOG ou Epic Games (coupés par défaut, connexion sur la page de la boutique : Ludex ne voit jamais ton mot de passe) ou ta clé Web API Steam. L'espace en ligne (profil, amis, guides, avis) est facultatif lui aussi.
 - **Aucune télémétrie** : ni statistiques d'usage, ni rapport de plantage envoyé. Les quelques services publics contactés (images, fiches, durées de vie, mises à jour) sont listés plus bas, avec ce qui leur est envoyé.
 - **Tes données restent chez toi** : favoris, collections, notes, temps de jeu mesuré et réglages sont dans `%APPDATA%\com.ludex.app`. Ludex en garde une copie par jour (les 7 dernières), et tu peux les exporter dans une archive pour changer de PC. Tu viens de Playnite ? Ludex reprend ton temps de jeu, tes statuts et tes favoris.
 
@@ -54,7 +54,7 @@ Ludex réunit dans une seule bibliothèque les jeux installés sur ton PC Window
 - Un jeu présent sur plusieurs launchers ou consoles n'a qu'une carte : tu choisis la version à lancer, et tu peux séparer ou regrouper à la main.
 - Collections à la main ou automatiques : des critères (genre, durée de vie, parties, statut, launcher, tag…) et la collection reste à jour toute seule, par exemple « RPG de 20 h au plus jamais lancés ».
 - Accueil « Pour toi » : jeu du soir, parties à reprendre, idées par ambiance, pile de jeux pas encore lancés.
-- Fiche de chaque jeu : temps de jeu, sessions, succès Steam, GOG et Epic (à cocher toi-même pour les autres boutiques), conseils pour le 100 %, captures, sauvegardes, configuration requise comparée à ton PC, actualités, mods, performances.
+- Fiche de chaque jeu : temps de jeu, sessions, succès Steam et GOG (à cocher toi-même pour les autres boutiques), conseils pour le 100 %, captures, sauvegardes, configuration requise comparée à ton PC, actualités, mods, performances.
 - Tes propres images sur chaque jeu (jaquette, fond, logo) : fichier, copier-coller, glisser-déposer, recadrage, captures ou images proposées par Steam et, avec ta clé gratuite, SteamGridDB.
 - Temps de jeu mesuré par Ludex pour les launchers qui n'en gardent pas (Epic, Ubisoft, Riot, Xbox…), même pour un jeu lancé hors de Ludex tant que Ludex est ouvert, modifiable à la main, historique, journal, récap de la semaine, du mois et de l'année, statistiques.
 - Copie automatique des sauvegardes en fin de partie (emplacements de la base communautaire Ludusavi, et dossiers des émulateurs), copies à garder avec un nom, et restauration.
@@ -162,7 +162,7 @@ Ludex n'envoie aucune télémétrie et ne crée un profil en ligne que si tu le 
 | [GamerPower](https://www.gamerpower.com) (`www.gamerpower.com`) | Jeux offerts par GOG, Ubisoft, EA, Battle.net, itch.io | Rien (la même liste pour tout le monde) |
 | CDN de Steam, du Microsoft Store et d'Epic | Jaquettes, images, vignettes, extraits vidéo de Steam | Adresse de chaque image ou extrait |
 | GOG (`auth.gog.com`, `embed.gog.com`, `api.gog.com`, `gameplay.gog.com`), seulement compte connecté | Jeux GOG pas installés, installeur, succès GOG | Jetons de GOG (chiffrés sur ton PC), numéros GOG des jeux |
-| Epic Games (`*.epicgames.com`), seulement compte connecté | Jeux Epic pas installés, succès Epic | Jetons d'Epic (chiffrés sur ton PC), numéro de compte et numéros des jeux |
+| Epic Games (`*.epicgames.com`), seulement compte connecté | Jeux Epic pas installés | Jetons d'Epic (chiffrés sur ton PC), numéros de catalogue des jeux |
 | API Web de Steam (`api.steampowered.com`), seulement clé enregistrée | Liste complète des jeux Steam possédés, guides des succès de la communauté | Ta clé Web API (chiffrée sur ton PC), identifiant Steam du compte, numéros Steam des jeux |
 | [SteamGridDB](https://www.steamgriddb.com) (`www.steamgriddb.com`, `cdn2.steamgriddb.com`), seulement clé enregistrée | Images proposées pour un jeu | Ta clé (chiffrée sur ton PC), titre du jeu ou texte cherché |
 | [GG.deals](https://gg.deals) (`api.gg.deals`), seulement clé enregistrée | Prix des souhaits et des jeux cherchés, boutiques officielles et revendeurs de clés | Ta clé (chiffrée sur ton PC), numéros Steam de ces jeux |

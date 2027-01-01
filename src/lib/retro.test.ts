@@ -127,7 +127,7 @@ describe("pages de la rétro", () => {
     for (const kind of ["cover", "game", "top", "genres", "clock", "longest", "summary"] as const) {
       expect(page(pages, kind).note).toBe("Temps compté par Ludex depuis le 18 novembre");
     }
-    expect(page(pages, "achievements")).toMatchObject({ detail: "Sur toute l'année, selon Steam, GOG et Epic", note: null });
+    expect(page(pages, "achievements")).toMatchObject({ detail: "Sur toute l'année, selon Steam et GOG", note: null });
     expect(page(pages, "summary").facts.map((f) => f.label)).not.toContain("Mois record");
     expect(page(pages, "summary").profile).not.toBe("L'explorateur");
   });

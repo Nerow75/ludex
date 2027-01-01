@@ -12,6 +12,9 @@
 //! Clés : un succès reconnu dans la version Steam du jeu prend sa clé (`Item::alias`), pour garder
 //! astuces, carte, notes et « À faire » ; les autres portent le préfixe `epic:`, car certaines clés
 //! d'Epic (« 1 », « 2 ») désigneraient un autre succès chez Steam.
+//!
+//! Coupé (`ENABLED`) : jamais essayé avec un vrai compte, Nerow y a renoncé le 1er janvier 2027.
+//! `init` ne pose alors aucun état, et tout le reste du module ne fait rien.
 
 use crate::achievement_guides::{api_name_ok, appid_of};
 use crate::achievement_lists as lists;
@@ -28,6 +31,10 @@ use std::sync::atomic::{AtomicBool, Ordering};
 use std::sync::{Mutex, OnceLock};
 use std::time::Duration;
 use tauri::{AppHandle, Emitter, Manager};
+
+/// Lecture des succès Epic. `false` : aucune demande, les jeux Epic se cochent à la main. Pour la
+/// rallumer, voir « Succès Epic » dans `docs/claude/succes.md` (textes, confidentialité, CSP).
+pub const ENABLED: bool = false;
 
 const FILE: &str = "achievements-epic.json";
 /// À augmenter quand le contenu du cache change : tout est alors redemandé.
@@ -469,14 +476,21 @@ impl EpicAchievements {
 
 static STATE: OnceLock<EpicAchievements> = OnceLock::new();
 
-/// Charge le cache (dans `setup`, avant le premier scan). `user` : compte connecté.
+/// Charge le cache (dans `setup`, avant le premier scan). `user` : compte connecté. Lecture coupée :
+/// efface ce qu'une version d'essai a pu garder, et ne pose rien.
 pub fn init(data_dir: &Path, user: Option<&str>) {
+    if !ENABLED {
+        for name in [FILE.to_string(), FILE.replace(".json", ".json.tmp")] {
+            let _ = std::fs::remove_file(data_dir.join(name));
+        }
+        return;
+    }
     let mut cache = Cache::load(data_dir);
     cache.claim(user);
     let _ = STATE.set(EpicAchievements { cache: Mutex::new(cache), busy: AtomicBool::new(false), publishing: Mutex::new(()) });
 }
 
-/// État des succès Epic ; `None` avant `init` (tests).
+/// État des succès Epic ; `None` avant `init` (tests) et quand la lecture est coupée.
 pub fn get() -> Option<&'static EpicAchievements> {
     STATE.get()
 }
