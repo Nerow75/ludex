@@ -1,7 +1,7 @@
 {
   "appid": 2050650,
   "game": "Resident Evil 4",
-  "checked": "2026-12-28",
+  "checked": "2027-01-01",
   "hidden": {
     "7": {"fr": "Baignade interdite", "en": "Harpoon Hurler"},
     "8": {"fr": "Méndez-partie", "en": "Grilled Big Cheese"},
@@ -19,11 +19,27 @@
   },
   "tips": [
     {
+      "achievement": "1",
+      "tip": {"fr": "Appuie sur la touche de parade juste avant que l'arme ennemie te touche. Le couteau s'use un peu à chaque fois, et il ne pare pas les prises.", "en": "Press the parry button just before the enemy's weapon hits you. The knife wears a little each time, and it can't parry grabs."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/448775/article/resident-evil-4-remake-how-to-parry/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/resident-evil-4-remake-trophaeen-guide/"}
+      ]
+    },
+    {
       "achievement": "3",
       "tip": {"fr": "L'amélioration spéciale se débloque quand toutes les autres améliorations de l'arme sont achetées : concentre ton argent sur une seule arme.", "en": "The exclusive upgrade unlocks once every other upgrade on that weapon is bought: put your money into a single weapon."},
       "sources": [
         {"name": "S4G", "url": "https://space4games.com/de/games/resident-evil-4-remake-trophaeen-guide/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/455207/article/resident-evil-4-remake-a-masterpiece-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "4",
+      "tip": {"fr": "Ramasse les papiers bleus affichés dans les décors : chacun est une requête. La première facile se trouve dès le village.", "en": "Pick up the blue notes posted around the world: each one is a request. The first easy one is right in the village."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/resident-evil-4-remake-trophaeen-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/452611/article/resident-evil-4-remake-how-to-complete-all-village-requests-merchant-quests-guide/"}
       ]
     },
     {
@@ -34,6 +50,58 @@
         {"name": "ActuGaming", "url": "https://www.actugaming.net/emplacements-chatelains-mecaniques-resident-evil-4-remake-553662/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/454079/article/resident-evil-4-remake-where-to-find-all-clockwork-castellans-collectible-locations-guide/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/resident-evil-4-remake-all-castellan-locations"}
+      ]
+    },
+    {
+      "achievement": "7",
+      "tip": {"fr": "Les harpons sont illimités : lance-les dès que la bête sort de l'eau, et vise sa gueule ouverte quand elle te fonce dessus.", "en": "Harpoons are unlimited: throw them whenever the beast surfaces, and aim for its open mouth when it charges you."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/453771/article/resident-evil-4-remake-del-lago-boss-fight-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-4-remake-chapter-3-walkthrough"}
+      ]
+    },
+    {
+      "achievement": "8",
+      "tip": {"fr": "Étourdis-le, puis plante ton couteau dans l'œil de son dos. Ensuite, sors un fusil précis : il reste loin.", "en": "Stun him, then stab the eye on his back. After that, switch to an accurate rifle: he keeps his distance."},
+      "spoiler": {"fr": "Dans la deuxième phase, tire sur les barils rouges pendant qu'il les tient.", "en": "In the second phase, shoot the red barrels while he is holding them."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/453959/article/resident-evil-4-remake-bitores-mendez-boss-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-4-remake-chapter-6-walkthrough"}
+      ]
+    },
+    {
+      "achievement": "9",
+      "missable": true,
+      "tip": {"fr": "Tu peux juste survivre jusqu'à l'ascenseur, mais alors pas de succès : il faut le tuer. Arrive avec des armes améliorées.", "en": "You can simply survive until the elevator, but then no achievement: you have to kill it. Come with upgraded weapons."},
+      "spoiler": {"fr": "Attire-le sous les douches des couloirs et appuie sur le panneau : gelé, il ralentit quelques secondes.", "en": "Lure it under the showers in the corridors and press the panel: frozen, it slows down for a few seconds."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/454549/article/resident-evil-4-remake-verdugo-boss-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-4-remake-chapter-10-walkthrough"}
+      ]
+    },
+    {
+      "achievement": "10",
+      "tip": {"fr": "Attends que son corps soit à découvert, puis tire avec ton arme la plus forte. Prends de quoi frapper de près comme de loin.", "en": "Wait for his body to be exposed, then shoot with your strongest weapon. Bring something for both close and long range."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/454551/article/resident-evil-4-remake-ramon-salazar-boss-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-4-remake-chapter-12-walkthrough"}
+      ]
+    },
+    {
+      "achievement": "11",
+      "tip": {"fr": "Au début, cours vers la gauche et monte à l'étage : il finit par te rejoindre au corps à corps, où tu peux le parer.", "en": "At the start, run to the left and go upstairs: he ends up joining you in close combat, where you can parry him."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/454553/article/resident-evil-4-remake-jack-krauser-boss-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-4-remake-chapter-14-walkthrough"}
+      ]
+    },
+    {
+      "achievement": "12",
+      "tip": {"fr": "Détruis les yeux de ses pattes un par un : il s'écroule, et tu peux le frapper au couteau. Recommence jusqu'à la fin.", "en": "Destroy the eyes on his legs one by one: he collapses and you can hit him with the knife. Repeat until the end."},
+      "spoiler": {"fr": "Ne perds pas tes balles sur les insectes : garde-les pour les yeux.", "en": "Don't waste your bullets on the insects: keep them for the eyes."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/454547/article/resident-evil-4-remake-osmund-saddler-boss-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-4-remake-chapter-16-walkthrough"}
       ]
     },
     {
@@ -116,6 +184,15 @@
       ]
     },
     {
+      "achievement": "25",
+      "tip": {"fr": "Il y en a 29 en tout. Les couteaux et les grenades comptent aussi.", "en": "There are 29 in all. Knives and grenades count too."},
+      "spoiler": {"fr": "Certaines se ramassent sur place : le Red9 attend sur une barque au milieu du lac, au chapitre 4.", "en": "Some are picked up on site: the Red9 waits on a boat in the middle of the lake, in chapter 4."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-4-remake-all-weapons-locations"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/resident-evil-4-remake-all-weapon-locations"}
+      ]
+    },
+    {
       "achievement": "27",
       "tip": {"fr": "Seize en tout, un par chapitre. Ils font un petit bruit mécanique quand tu approches.", "en": "Sixteen in all, one per chapter. They make a faint mechanical noise as you get close."},
       "spoiler": {"fr": "La récompense aide pour d'autres succès : le couteau bonus, dont l'amélioration spéciale le rend indestructible.", "en": "The reward helps with other achievements: the bonus knife, whose exclusive upgrade makes it unbreakable."},
@@ -149,6 +226,14 @@
         {"name": "Gameranx", "url": "https://gameranx.com/updates/id/457431/article/resident-evil-4-remake-how-to-earn-s-rank-on-professional-difficulty-tips-tricks/"},
         {"name": "VGKami", "url": "https://vgkami.com/resident-evil-4-how-to-earn-s-rank-on-professional-difficulty/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/rank-requirements-re4-remake/"}
+      ]
+    },
+    {
+      "achievement": "33",
+      "tip": {"fr": "Fais-le en New Game+ : tu gardes tes armes et tes améliorations, et l'histoire va bien plus vite.", "en": "Do it in New Game+: you keep your weapons and upgrades, and the story goes much faster."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/resident-evil-4-remake-trophaeen-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-4-remake-all-game-completion-rank-requirements"}
       ]
     },
     {

@@ -1,7 +1,7 @@
 {
   "appid": 3489700,
   "game": "Stellar Blade",
-  "checked": "2026-12-28",
+  "checked": "2027-01-01",
   "hidden": {
     "03_KillCharacter_Opener": {"fr": "Abaddon", "en": "Abaddon"},
     "04_KillCharacter_GrubShooter": {"fr": "Corrupteur", "en": "Corrupter"},
@@ -109,6 +109,22 @@
       ]
     },
     {
+      "achievement": "30_BodyMaxUpgrade",
+      "tip": {"fr": "Cherche les corps en tenue blanche dans les recoins : ils portent des Body Cores. Trois noyaux donnent une amélioration.", "en": "Look for bodies in white outfits in the corners: they carry Body Cores. Three cores give one upgrade."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/stellar-blade-all-body-core-locations"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/increase-max-health-heal-in-stellar-blade/"}
+      ]
+    },
+    {
+      "achievement": "31_BetaMaxUpgrade",
+      "tip": {"fr": "Cherche les corps en tenue blanche dans les recoins : ils portent des Beta Cores. Trois noyaux donnent une amélioration.", "en": "Look for bodies in white outfits in the corners: they carry Beta Cores. Three cores give one upgrade."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/stellar-blade-all-beta-core-locations"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/increase-max-health-heal-in-stellar-blade/"}
+      ]
+    },
+    {
       "achievement": "33_CompleteQuest_Enya",
       "missable": true,
       "tip": {"fr": "C'est une suite de quêtes annexes : finis-les avant la dernière mission.", "en": "It is a series of side quests: finish them before the last mission."},
@@ -146,6 +162,22 @@
       "sources": [
         {"name": "S4G", "url": "https://space4games.com/de/games/stellar-blade-trophaeen-guide/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-skill-points-in-stellar-blade/"}
+      ]
+    },
+    {
+      "achievement": "44_Complete_NewGamePlus",
+      "tip": {"fr": "Tu gardes ton équipement, ton argent et tes compétences : seules l'histoire et les quêtes repartent de zéro.", "en": "You keep your gear, your money and your skills: only the story and the quests start over."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/stellar-blade-does-it-have-new-game-plus"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15786-stellar-blade-endings-and-new-game-plus-guide-how-to-get-every-ending-efficiently"}
+      ]
+    },
+    {
+      "achievement": "45_Acquire_AllSkill_NewGamePlus",
+      "tip": {"fr": "De nouvelles compétences s'ajoutent en Nouvelle partie +. Les points non dépensés te suivent : mets-en de côté avant de recommencer.", "en": "New skills are added in New Game +. Unspent points follow you: save some before starting over."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/stellar-blade-does-it-have-new-game-plus"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15786-stellar-blade-endings-and-new-game-plus-guide-how-to-get-every-ending-efficiently"}
       ]
     }
   ]

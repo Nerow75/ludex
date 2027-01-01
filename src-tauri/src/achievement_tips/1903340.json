@@ -1,7 +1,7 @@
 {
   "appid": 1903340,
   "game": "Clair Obscur: Expedition 33",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "SPRING_MEADOWS": {"fr": "Vallons fleuris", "en": "Spring Meadows"},
     "FLYING_WATERS": {"fr": "Océan suspendu", "en": "Flying Waters"},
@@ -174,6 +174,15 @@
       ]
     },
     {
+      "achievement": "ESQUIE_UPGRADES",
+      "tip": {"fr": "Presque toutes viennent avec l'histoire. La dernière dépend de votre relation : va lui parler au camp.", "en": "Almost all of them come with the story. The last one depends on your relationship: go and talk to him at camp."},
+      "spoiler": {"fr": "Pour plonger, il faut le niveau de relation 6 et battre François, dans l'acte 3.", "en": "To dive, you need relationship level 6 and to beat Francois, in act 3."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-esquie-abilities-swimming-flying-diving-in-expedition-33/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
       "achievement": "JOURNALS",
       "tip": {"fr": "L'un d'eux demande une clé, à prendre dès le prologue. Fouille bien la fête avant de partir.", "en": "One of them needs a key, to be picked up as early as the prologue. Search the festival well before you leave."},
       "spoiler": {"fr": "C'est la vieille clé.", "en": "It is the Old Key."},
@@ -226,6 +235,16 @@
       ]
     },
     {
+      "achievement": "LOST_GESTRALS",
+      "tip": {"fr": "Il y en a neuf, cachés sur la carte du monde. Les derniers demandent des capacités de l'acte 3 : n'insiste pas avant.", "en": "There are nine, hidden on the world map. The last ones need act 3 abilities: don't insist before then."},
+      "spoiler": {"fr": "Le premier est juste devant le Nid d'Esquie. Ensuite, Sastro, au camp, te dit où tu en es.", "en": "The first is right outside Esquie's Nest. After that, Sastro, at camp, tells you how many you have."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-lost-gestral-locations-clair-obscur-expedition-33/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/540466/article/clair-obscur-expedition-33-all-lost-gestral-locations/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-all-lost-gestrals-locations"}
+      ]
+    },
+    {
       "achievement": "SERPENPHARE",
       "tip": {"fr": "Il vole au-dessus de la mer : reviens quand tu sais voler.", "en": "It flies above the sea: come back once you can fly."},
       "spoiler": {"fr": "Cherche-le dans le ciel, près du cimetière de bateaux.", "en": "Look for it in the sky, near the Boat Graveyard."},
@@ -236,11 +255,60 @@
       ]
     },
     {
+      "achievement": "SPRONG",
+      "tip": {"fr": "Un boss facultatif très long à battre. Attends l'acte 3 et une équipe de haut niveau avant de l'affronter.", "en": "An optional boss that takes very long to beat. Wait for act 3 and a high-level team before facing it."},
+      "spoiler": {"fr": "Il flotte en mer, tout près de Blades' Graveyard.", "en": "It floats at sea, right by the Blades' Graveyard."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/539652/article/clair-obscur-expedition-33-sprong-boss-fight-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-beat-sprong-in-clair-obscur-expedition-33/"}
+      ]
+    },
+    {
       "achievement": "PAINTING_WORKSHOP",
       "tip": {"fr": "L'atelier a trois entrées, à trois endroits de la carte. Il faut passer par les trois.", "en": "The workshop has three entrances, in three places on the map. You need to go through all of them."},
       "sources": [
         {"name": "Alucare", "url": "https://www.alucare.fr/clair-obscur-expedition-33-guide-trophees/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "SCIEL_RELATIONSHIP",
+      "tip": {"fr": "Passe au camp après chaque étape de l'histoire et accepte de passer du temps ensemble. Aucune limite de temps : tu peux faire avancer tout le monde à la fois.", "en": "Visit the camp after each story step and agree to spend time together. There is no time limit: you can move everyone forward at once."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/537184/article/clair-obscur-expedition-33-relationship-system-explained/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-how-to-increase-relationship-levels"}
+      ]
+    },
+    {
+      "achievement": "MONOCO_RELATIONSHIP",
+      "tip": {"fr": "Passe au camp après chaque étape de l'histoire et accepte de passer du temps ensemble. Aucune limite de temps : tu peux faire avancer tout le monde à la fois.", "en": "Visit the camp after each story step and agree to spend time together. There is no time limit: you can move everyone forward at once."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/537184/article/clair-obscur-expedition-33-relationship-system-explained/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-how-to-increase-relationship-levels"}
+      ]
+    },
+    {
+      "achievement": "MAELLE_RELATIONSHIP",
+      "tip": {"fr": "Passe au camp après chaque étape de l'histoire et accepte de passer du temps ensemble. Aucune limite de temps : tu peux faire avancer tout le monde à la fois.", "en": "Visit the camp after each story step and agree to spend time together. There is no time limit: you can move everyone forward at once."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/537184/article/clair-obscur-expedition-33-relationship-system-explained/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-how-to-increase-relationship-levels"}
+      ]
+    },
+    {
+      "achievement": "LUNE_RELATIONSHIP",
+      "tip": {"fr": "Passe au camp après chaque étape de l'histoire et accepte de passer du temps ensemble. Aucune limite de temps : tu peux faire avancer tout le monde à la fois.", "en": "Visit the camp after each story step and agree to spend time together. There is no time limit: you can move everyone forward at once."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/537184/article/clair-obscur-expedition-33-relationship-system-explained/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-how-to-increase-relationship-levels"}
+      ]
+    },
+    {
+      "achievement": "ESQUIE_RELATIONSHIP",
+      "tip": {"fr": "Passe au camp après chaque étape de l'histoire et accepte de passer du temps ensemble. Aucune limite de temps : tu peux faire avancer tout le monde à la fois.", "en": "Visit the camp after each story step and agree to spend time together. There is no time limit: you can move everyone forward at once."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/537184/article/clair-obscur-expedition-33-relationship-system-explained/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-how-to-increase-relationship-levels"}
       ]
     },
     {
@@ -339,6 +407,16 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/clair-obscur-expedition-33-monolith/"}
+      ]
+    },
+    {
+      "achievement": "ALL_SONGS",
+      "missable": true,
+      "tip": {"fr": "Il y en a 33 : ramassés, achetés, ou offerts par tes compagnons. Après ton premier Axon, retourne au camp et va voir les autres : un morceau peut s'y rater.", "en": "There are 33: picked up, bought, or given by your companions. After your first Axon, go back to camp and check on the others: one record can be missed there."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-music-records-locations-clair-obscur-expedition-33/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/540284/article/clair-obscur-expedition-33-all-music-record-locations-connoisseur-achievement-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/clair-obscur-expedition-33-all-music-records-locations"}
       ]
     },
     {
