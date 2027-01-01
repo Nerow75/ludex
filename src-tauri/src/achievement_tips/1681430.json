@@ -1,0 +1,50 @@
+{
+  "appid": 1681430,
+  "game": "RoboCop: Rogue City",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "SecretArcadeRoom",
+      "tip": {"fr": "Quelque chose est enfermé derrière une grille au sous-sol, et un fil part vers le bureau du patron. Vas-y pendant la recherche de Soot.", "en": "Something is locked behind a gate in the basement, and a wire runs to the owner's office. Go there during the search for Soot."},
+      "spoiler": {"fr": "Dans le bureau, un bouton est caché sur le côté droit de la table. Scanne-le, appuie, puis entre derrière la grille.", "en": "In the office, a button is hidden on the right side of the desk. Scan it, press it, then go in behind the gate."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/secret-area-arcade-robocop-rogue-city/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/robocop-rogue-city-all-collectibles-guide.html"}
+      ]
+    },
+    {
+      "achievement": "SecretAuto9Board",
+      "tip": {"fr": "Dans la seconde partie de l'aciérie, trouve la locomotive jaune et démarre-la depuis son panneau. Il faut avoir scanné le manuel du train ou avoir monté l'Ingénierie.", "en": "In the second part of the Steel Mill, find the yellow engine and start it from its panel. You need to have scanned the train manual or raised Engineering."},
+      "spoiler": {"fr": "Le train défonce les portes. Suis-le jusqu'au bout, monte à l'échelle à côté de lui, traverse la passerelle et ouvre la caisse OCP dans la petite pièce.", "en": "The train smashes through the gates. Follow it to the end, climb the ladder next to it, cross the walkway and open the OCP crate in the small room."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/how-to-find-steel-mill-secret-robocop-rogue-city/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/480797/article/robocop-rogue-city-how-to-get-the-secret-auto-9-upgrade-good-eyes-murphy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ShootingRangeGold",
+      "tip": {"fr": "Le stand reste ouvert après le tutoriel : reviens avec un Auto-9 amélioré si tu bloques. Vise la tête, le score n'a pas de limite à 250.", "en": "The range stays open after the tutorial: come back with an upgraded Auto-9 if you are stuck. Aim for the head, the score does not stop at 250."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/480796/article/robocop-rogue-city-how-to-score-250-points-supercop-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/robocop-rogue-city-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SaveCat",
+      "tip": {"fr": "C'est pendant la mission où l'hôtel prend feu. Tends l'oreille et ouvre les portes des chambres avant de sortir.", "en": "It is during the mission where the hotel catches fire. Listen closely and open the bedroom doors before you leave."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/save-cat-burning-hotel-robocop-rogue-city/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/robocop-rogue-city-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FinishCSI",
+      "tip": {"fr": "Une première affaire t'attend en ville pendant la recherche de Soot, au début du jeu. Une seule affaire résolue suffit.", "en": "A first case is waiting downtown during the search for Soot, early in the game. Solving one case is enough."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/robocop-rogue-city-trophy-guide/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/complete-guide-robocop-rogue-city-side-missions/"}
+      ]
+    }
+  ]
+}
