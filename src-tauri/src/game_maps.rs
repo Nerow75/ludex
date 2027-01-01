@@ -230,13 +230,18 @@ pub struct MapView {
     found: Found,
 }
 
-fn map_of(appid: u32) -> u32 {
+pub fn map_of(appid: u32) -> u32 {
     SAME.iter().find(|(id, _)| *id == appid).map_or(appid, |(_, map)| *map)
 }
 
 fn file_of(appid: u32) -> Option<File> {
     let map = map_of(appid);
     FILES.iter().find(|(id, _)| *id == map).and_then(|(_, raw)| serde_json::from_str(raw).ok())
+}
+
+#[cfg(test)]
+pub fn point_ids(appid: u32) -> HashSet<String> {
+    file_of(appid).map(|f| f.points.into_iter().map(|p| p.id).collect()).unwrap_or_default()
 }
 
 fn view(appid: u32, file: File, found: &Found) -> MapView {
