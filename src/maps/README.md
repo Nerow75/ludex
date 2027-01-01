@@ -12,6 +12,7 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `2763670/` | Arctic Eggs | © The Water Museum, CRITICAL REFLEX | [Rikiki87/ArcticEggs_Poptracker](https://github.com/Rikiki87/ArcticEggs_Poptracker), image réduite |
 | `1046400.webp` | Astalon: Tears of the Earth | © LABS Works, DANGEN Entertainment | [Ouro-dev/astalon-poptracker](https://github.com/Ouro-dev/astalon-poptracker), image réduite |
 | `1086940/` | Baldur's Gate 3 | © Larian Studios, Wizards of the Coast | [jeditobe1/bg3-ap-tracker](https://github.com/jeditobe1/bg3-ap-tracker), image réduite |
+| `1478500.webp` | Big Walk | © House House, Panic | [tyrope/BigWalkPoptracker](https://github.com/tyrope/BigWalkPoptracker), image réduite |
 | `504230/` | Celeste | © Maddy Makes Games Inc., Extremely OK Games, Ltd. | [seto10987/Celeste-AP-Tracker](https://github.com/seto10987/Celeste-AP-Tracker), image réduite |
 | `368340/` | CrossCode | © Radical Fish Games, Deck13 | [lurch9229/CrossCode-Poptracker-AP](https://github.com/lurch9229/CrossCode-Poptracker-AP), image réduite |
 | `1342490/` | DAEMON X MACHINA: TITANIC SCION | © Marvelous Inc. | [ryoma-yama/daemonxmachina-titanicscion-interactive-map](https://github.com/ryoma-yama/daemonxmachina-titanicscion-interactive-map), image réduite |
@@ -21,6 +22,7 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `1203620.webp` | Enshrouded | © Keen Games GmbH | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps), image réduite |
 | `377160.webp` | Fallout 4 | © Bethesda Softworks | [Madden-debug/Fallout-4-Interactive-POI-Map](https://github.com/Madden-debug/Fallout-4-Interactive-POI-Map), image réduite |
 | `22380.webp` | Fallout: New Vegas | © Bethesda Softworks, Obsidian Entertainment | [srt4rulez/fallout-new-vegas-interactive-map](https://github.com/srt4rulez/fallout-new-vegas-interactive-map), image réduite |
+| `39210/` | FINAL FANTASY XIV Online | © SQUARE ENIX | [shonicth/FFXIV-PopTracker](https://github.com/shonicth/FFXIV-PopTracker), image réduite |
 | `3599690/` | Funi Raccoon Game | © Crayon, Kit, The Crayon Eating Company | [Jeffdev-Archipelago-Implementations/FuniRaccoonPopTracker](https://github.com/Jeffdev-Archipelago-Implementations/FuniRaccoonPopTracker), image réduite |
 | `916730/` | Gato Roboto | © doinksoft, Devolver Digital | [Ravenmist-Games/Gato-Roboto-AP-Tracker](https://github.com/Ravenmist-Games/Gato-Roboto-AP-Tracker), image réduite |
 | `1546970.webp` | Grand Theft Auto III | © Rockstar Games | [jeanropke/GTA3Map](https://github.com/jeanropke/GTA3Map), image réduite |
@@ -54,10 +56,12 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `304240/` | Resident Evil (HD Remaster) | © Capcom | [eggu/resident-evil-hd-annotated-map](https://github.com/eggu/resident-evil-hd-annotated-map), plan dessiné par Ludex d'après la disposition des salles |
 | `339340/` | Resident Evil 0 | © Capcom | [eggu/resident-evil-0-annotated-map](https://github.com/eggu/resident-evil-0-annotated-map), plan dessiné par Ludex d'après la disposition des salles |
 | `4249110/` | Resident Evil 2 (1998) | © Capcom | [eggu/resident-evil-2-annotated-map](https://github.com/eggu/resident-evil-2-annotated-map), plan dessiné par Ludex d'après la disposition des salles |
+| `952060/` | Resident Evil 3 (2020) | © CAPCOM | [TheRealSolidusSnake/RE3R_Poptracker](https://github.com/TheRealSolidusSnake/RE3R_Poptracker), image réduite |
 | `4249120/` | Resident Evil 3: Nemesis (1999) | © Capcom | [eggu/resident-evil-3-annotated-map](https://github.com/eggu/resident-evil-3-annotated-map), plan dessiné par Ludex d'après la disposition des salles |
 | `1643320.webp` | S.T.A.L.K.E.R. 2: Heart of Chornobyl | © GSC Game World | [joric/stalker](https://github.com/joric/stalker), image réduite |
 | `757310.webp` | Sable | © Shedworks, Raw Fury | [Thegamefire/SablePoptracker](https://github.com/Thegamefire/SablePoptracker), image réduite |
 | `526870.webp` | Satisfactory | © Coffee Stain Studios | [Albis0/ficsit_planner](https://github.com/Albis0/ficsit_planner), image réduite |
+| `1657630/` | Slime Rancher 2 | © Monomi Park | [maidiance/SlimeRancher2Poptracker](https://github.com/maidiance/SlimeRancher2Poptracker), image réduite |
 | `1326470/` | Sons of the Forest | © Endnight Games | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps), image réduite |
 | `446840/` | Splasher | © Splashteam, Playdius | [Ung-W/Splasher-AP-Poptracker](https://github.com/Ung-W/Splasher-AP-Poptracker), image réduite |
 | `969990/` | SpongeBob SquarePants: Battle for Bikini Bottom, Rehydrated | © Viacom International Inc., THQ Nordic | [Cyb3RGER/bfbb_ap_pack](https://github.com/Cyb3RGER/bfbb_ap_pack), image réduite |
@@ -68,8 +72,11 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `2230650/` | TEVI | © CreSpirit, GemaYue, ein Lee, PQube | [Swaga1icous/Tevi_Poptracker](https://github.com/Swaga1icous/Tevi_Poptracker), image réduite |
 | `305620/` | The Long Dark | © Hinterland Studio Inc. | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps), image réduite |
 | `1307580/` | TOEM | © Something We Made, popagenda | [culk/toem-poptracker-pack](https://github.com/culk/toem-poptracker-pack), image réduite |
+| `405830/` | Turok 2: Seeds of Evil | © Nightdive Studios, Universal Studios | [chikakoo/Turok-2-Poptracker](https://github.com/chikakoo/Turok-2-Poptracker), image réduite |
 | `2107550/` | Valley Peaks | © Tub Club | [Omeletil/ValleyPeaksInteractiveMap](https://github.com/Omeletil/ValleyPeaksInteractiveMap), image réduite |
+| `1005450.webp` | Vision Soft Reset | © Seafloor Games | [kumquat-ir/vsr-tracker](https://github.com/kumquat-ir/vsr-tracker), image réduite |
 | `458580/` | Windlands 2 | © Psytec Games | [joric/windlands](https://github.com/joric/windlands), image réduite |
 | `334940.webp` | Yoku’s Island Express | © Villa Gorilla, Team17 | [marcmagus/yoku-randomizer-tracker](https://github.com/marcmagus/yoku-randomizer-tracker), image réduite |
+| `360830/` | Yooka-Laylee | © Playtonic Games | [RisingPhoenix64/Yooka-Laylee-AP-tracker](https://github.com/RisingPhoenix64/Yooka-Laylee-AP-tracker), image réduite |
 
 Points, noms et zones : `src-tauri/src/game_maps/`, avec leurs propres mentions.

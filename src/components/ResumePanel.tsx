@@ -49,8 +49,8 @@ export function ResumePanel({ game, playing, shots, onWrite, onQuiet, onAchievem
     restoreFocus(editing?.opener ?? null);
     setEditing(null);
   };
-  const save = (value: string) => {
-    void onWrite(game, editing?.entry?.at ?? null, value).then((saved) => saved && close());
+  const save = async (value: string) => {
+    if (await onWrite(game, editing?.entry?.at ?? null, value)) close();
   };
   return (
     <section className="pickup" data-nav-zone="pickup" aria-labelledby="pickup-title">

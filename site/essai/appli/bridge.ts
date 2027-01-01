@@ -34,10 +34,14 @@ const emit = (event: string, payload: unknown) => {
 };
 const tell = (message: Record<string, unknown>) => parent.postMessage({ from: "ludex", ...message }, location.origin);
 
-const games = library(lang);
+/** Essai local seulement (`npm run essai`) : le site publié ne reçoit ni les cartes ni leurs points. */
+const maps = __LOCAL__ ? await import("./maps") : null;
+const shelf = library(lang);
+const games = [...shelf, ...(maps?.mapGames(shelf) ?? [])];
 const find = (id: string): Game => games.find((game) => game.id === id)!;
 let sessions = sessionsOf(games);
 const lists = new Map(games.map((game) => [game.id, achievementsOf(game, lang)]));
+for (const game of games) lists.get(game.id)!.forEach((one, i) => (one.apiName = maps?.REAL_ACHIEVEMENTS[game.platformId]?.[i] ?? one.apiName));
 
 const unlocks: ShowcaseUnlock[] = games.flatMap((game) =>
   lists.get(game.id)!.filter((one) => one.unlocked).map((one) => ({
@@ -77,6 +81,7 @@ const collections: { mine: Collection[]; steam: Collection[] } = {
   mine: [
     { id: "c1", name: words.collections[0], games: ["1426210", "728880", "268910", "252950"].map(gameId) },
     { id: "c2", name: words.collections[1], games: ["1245620", "1086940", "1091500"].map(gameId) },
+    ...(maps ? [{ id: "maps", name: words.mapped, games: games.filter(maps.hasMap).map((game) => game.id) }] : []),
   ],
   steam: [],
 };
@@ -270,7 +275,9 @@ const ANSWERS: Record<string, Answer> = {
   achievement_marks: () => ({}),
   achievement_todo: () => [],
   achievement_tips: () => null,
-  game_map: () => null,
+  game_map: ({ id }) => maps?.mapOf(find(id), lang) ?? null,
+  set_map_found: ({ id, points, value }) => maps?.tickMap(id, points, value),
+  open_map_help: ({ id, point, target }) => maps?.openMapHelp(find(id), point, target),
   game_clip: () => null,
   game_requirements: ({ id }) => ({
     minimum: [requirement("system", "Windows 10"), requirement("cpu", "Core i5-6600"), requirement("memory", words.memory[0]), requirement("gpu", "GeForce GTX 1060"), requirement("storage", words.memory[2])],

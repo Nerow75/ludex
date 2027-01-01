@@ -3638,6 +3638,7 @@ pub fn run() {
             achievement_tips::open_tip_source,
             game_maps::game_map,
             game_maps::set_map_found,
+            game_maps::open_map_help,
             achievement_marks::achievement_marks,
             achievement_marks::set_achievement_done,
             achievement_marks::set_achievement_note,

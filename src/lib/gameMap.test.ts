@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { GameMap } from "./api";
-import { askedBy, bringIn, countCategories, countPlans, crowded, fit, isShown, keepInside, kindOf, placeOf, startCategories, startPlan, withFound, ZOOM_MAX, zoomAt, zoomMin } from "./gameMap";
+import { askedBy, bringIn, closeUp, countCategories, countPlans, crowded, fit, isShown, keepInside, kindOf, placeOf, startCategories, startPlan, withFound, ZOOM_MAX, zoomAt, zoomMin } from "./gameMap";
 
 const world = { w: 4000, h: 2000 };
 const box = { w: 800, h: 600 };
@@ -143,5 +143,24 @@ describe("objets d'un succès", () => {
     const all = { ...map, links: [...map.links, { achievement: "FLEAS", category: "relic", zone: null }] };
     expect(askedBy(all, "FLEAS").map((p) => p.id)).toEqual(["a", "b", "c"]);
     expect(askedBy(all, "AUTRE")).toEqual([]);
+  });
+});
+
+describe("vue rapprochée d'un point", () => {
+  const near = { w: 240, h: 136 };
+
+  it("met le point au milieu", () => {
+    expect(closeUp({ x: 0.5, y: 0.5 }, near, { w: 1000, h: 800 })).toEqual({ w: 1500, h: 1200, x: -630, y: -532, at: { x: 120, y: 68 } });
+  });
+
+  it("ne laisse pas de vide au bord de la carte", () => {
+    const corner = closeUp({ x: 0, y: 1 }, near, { w: 1000, h: 800 });
+    expect([corner.x, corner.y]).toEqual([0, 136 - 1200]);
+    expect(corner.at).toEqual({ x: 0, y: 136 });
+  });
+
+  it("agrandit une petite carte jusqu'à remplir le cadre", () => {
+    const small = closeUp({ x: 0.5, y: 0.5 }, near, { w: 60, h: 100 });
+    expect([small.w, small.h]).toEqual([240, 400]);
   });
 });

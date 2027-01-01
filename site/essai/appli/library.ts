@@ -86,7 +86,7 @@ const platformOf = (id: string) => (Object.keys(STORES) as Platform[]).find((p) 
 export const gameId = (id: string) => `${platformOf(id)}:${id}`;
 const spread = (id: string, size: number) => (Number(id) * 7919) % size;
 
-const EMPTY = {
+export const EMPTY = {
   iconUrl: null, isTool: false, manual: false, hidden: false, launchLabel: "", customGenres: false, aliases: [], customArt: [], note: null, review: null,
   hltb: null, launchArgs: null, launchArgsRefusal: null, emulation: null, version: null, builds: 0, link: null, separate: false, preferred: false,
   achievements: null, status: null, favorite: false, installState: { kind: "ready" as const },

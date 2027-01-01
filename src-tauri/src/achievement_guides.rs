@@ -20,8 +20,8 @@ const REFRESH_AFTER: u64 = 7 * 24 * 3600;
 const API_BASE: &str = "https://api.steampowered.com";
 const GUIDE_PAGE: &str = "https://steamcommunity.com/sharedfiles/filedetails/";
 const COMMUNITY_APP: &str = "https://steamcommunity.com/app/";
-const VIDEO_SEARCH: &str = "https://www.youtube.com/results";
-const WEB_SEARCH: &str = "https://duckduckgo.com/";
+pub const VIDEO_SEARCH: &str = "https://www.youtube.com/results";
+pub const WEB_SEARCH: &str = "https://duckduckgo.com/";
 const ALL_GUIDES: &str = "10";
 const RANKED_BY_VOTE: &str = "0";
 const ACHIEVEMENTS_TAG: &str = "Achievements";
@@ -353,7 +353,7 @@ pub fn guide_url(guide: u64) -> String {
     format!("{GUIDE_PAGE}?id={guide}")
 }
 
-fn open(app: &AppHandle, url: String) -> Result<(), String> {
+pub fn open(app: &AppHandle, url: String) -> Result<(), String> {
     app.opener().open_url(url, None::<&str>).map_err(|e| tr!("Impossible d'ouvrir le navigateur : {e}", "Couldn't open the browser: {e}"))
 }
 

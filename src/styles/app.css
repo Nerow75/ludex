@@ -1380,6 +1380,12 @@ button.stat:hover .stat__label svg { opacity: 1; }
 .gmap__card p { color: var(--lx-text-3); font-size: var(--lx-fs-m); }
 .gmap__card button { justify-content: center; margin-top: var(--lx-space-3); }
 .gmap__tick { height: var(--lx-control-xl); }
+.gmap__near { position: relative; height: 136px; margin-bottom: var(--lx-space-3); overflow: hidden; border-radius: var(--lx-radius-m); background: var(--lx-art-deep); }
+.gmap__near img { position: absolute; max-width: none; }
+.gmap__near i { position: absolute; width: 20px; height: 20px; border: 3px solid var(--lx-on-art); border-radius: var(--lx-radius-full); box-shadow: 0 0 0 2px var(--lx-art-base); transform: translate(-50%, -50%); }
+.gmap__look { display: grid; grid-template-columns: 1fr 1fr; gap: var(--lx-space-2); }
+.gmap__look button { margin-top: var(--lx-space-2); }
+.gmap.is-narrow .gmap__near { display: none; }
 .gmap.is-narrow .gmap__card { right: var(--lx-space-2); bottom: var(--lx-space-2); left: var(--lx-space-2); width: auto; }
 .gmap__zoom { position: absolute; right: var(--lx-space-3); bottom: var(--lx-space-3); z-index: 3; display: flex; gap: var(--lx-space-1); cursor: default; }
 .gmap__zoom .btn-icon { font-size: var(--lx-fs-xl); background: var(--lx-control-bg); }

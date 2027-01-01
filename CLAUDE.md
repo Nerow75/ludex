@@ -18,6 +18,7 @@ Dépôt public sous GPL-3.0 : tout ce qui est versionné ici est lisible par tou
 - `cd src-tauri && cargo test` : tests Rust
 - `cd src-tauri && cargo clippy --all-targets` : doit rester sans avertissement (la CI échoue au premier)
 - `npm run site` puis `npm run site:preview` : site de présentation, construit dans `dist-site/`
+- `npm run essai` : l'interface du dossier de travail dans un navigateur, jeux d'exemple et vraies cartes, sans Windows ni Rust
 - `npx tauri build --no-bundle` : build de release sans installeur, seule façon de tester la CSP
 - `cd src-tauri && cargo test <nom>_this_pc -- --ignored --nocapture` : relevés réels sur ce PC, un par domaine, liste dans `docs/claude/commandes.md`
 

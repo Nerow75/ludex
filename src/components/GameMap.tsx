@@ -1,17 +1,19 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type PointerEvent, type ReactNode } from "react";
-import { gameMap, setMapFound, type Game, type GameMap as MapData, type MapPoint } from "../lib/api";
-import { askedBy, bringIn, countCategories, countPlans, crowded, fit, kindOf, isShown, keepInside, placeOf, startCategories, startPlan, withFound, ZOOM_STEP, zoomAt, type PlanCount, type View } from "../lib/gameMap";
+import { gameMap, openMapHelp, setMapFound, type Game, type GameMap as MapData, type MapHelp, type MapPoint } from "../lib/api";
+import { askedBy, bringIn, closeUp, countCategories, countPlans, crowded, fit, kindOf, isShown, keepInside, placeOf, startCategories, startPlan, withFound, ZOOM_STEP, zoomAt, type PlanCount, type View } from "../lib/gameMap";
 import { t } from "../lib/i18n";
 import { remember, rememberedText } from "../lib/library";
 import { mapImage, THIN_LINES } from "../maps";
-import { CheckIcon } from "./Icons";
+import { CheckIcon, ExternalIcon } from "./Icons";
 import { MapIcon } from "./MapIcons";
 
 export interface GameMapState {
   map: MapData;
   found: ReadonlySet<string>;
   error: string | null;
-  tick: (points: string[], value: boolean) => Promise<void>;
+  tick: (points: string[], value: boolean) => Promise<boolean>;
+  /** Ouvre dans le navigateur une recherche de photos ou de vidéos de l'endroit. */
+  look: (point: string, target: MapHelp) => void;
 }
 
 /** `undefined` pendant la lecture, `null` pour un jeu sans carte. */
@@ -39,17 +41,27 @@ export function useGameMap(id: string): GameMapState | null | undefined {
     (points: string[], value: boolean) =>
       setMapFound(id, points, value)
         .then(() => {
-          if (live.current !== id) return;
+          if (live.current !== id) return false;
           setError(null);
           setFound((f) => withFound(f, points, value));
+          return true;
         })
-        .catch((e: unknown) => live.current === id && setError(String(e)))
-        .then(() => undefined),
+        .catch((e: unknown) => {
+          if (live.current === id) setError(String(e));
+          return false;
+        }),
+    [id],
+  );
+  const look = useCallback(
+    (point: string, target: MapHelp) =>
+      void openMapHelp(id, point, target)
+        .then(() => live.current === id && setError(null))
+        .catch((e: unknown) => live.current === id && setError(String(e))),
     [id],
   );
   if (load?.id !== id) return undefined;
   const { map } = load;
-  return map?.plans.some((p) => mapImage(map.appid, p.key)) ? { map, found, error, tick } : null;
+  return map?.plans.some((p) => mapImage(map.appid, p.key)) ? { map, found, error, tick, look } : null;
 }
 
 const SEEN = (appid: number) => `mapSeen.${appid}`;
@@ -79,8 +91,11 @@ function Veiled({ appid, className, children }: { appid: number; className: stri
 }
 
 const DRAG_FROM = 5;
+const KEY_MENU_ECHO = 1000;
 const CARD_GAP = 28;
 const ZOOM_BAR = 56;
+/** Vue rapprochée dans la fiche d'un point : sa taille, celle de `.gmap__near`. */
+const NEAR = { w: 240, h: 136 };
 const CARD_EDGE = 8;
 /** Sous cette largeur, la fiche d'un point se pose en bas de la carte. */
 const NARROW = 560;
@@ -96,7 +111,7 @@ interface CanvasProps {
   children?: ReactNode;
 }
 
-function MapCanvas({ state: { map, found, tick }, title, plan, points, mini = false, children }: CanvasProps) {
+function MapCanvas({ state: { map, found, tick, look }, title, plan, points, mini = false, children }: CanvasProps) {
   const text = t.fiche.map;
   const host = useRef<HTMLDivElement>(null);
   const card = useRef<HTMLDivElement>(null);
@@ -106,6 +121,7 @@ function MapCanvas({ state: { map, found, tick }, title, plan, points, mini = fa
   const drag = useRef<{ x: number; y: number; from: View; on: boolean } | null>(null);
   const pressing = useRef(false);
   const refocus = useRef<string | null>(null);
+  const keyMarkAt = useRef(0);
   const [picked, setPicked] = useState<{ id: string; keys: boolean } | null>(null);
   const shownPlan = map.plans.find((p) => p.key === plan) ?? map.plans[0];
   const world = useMemo(() => ({ w: shownPlan.width, h: shownPlan.height }), [shownPlan]);
@@ -214,6 +230,7 @@ function MapCanvas({ state: { map, found, tick }, title, plan, points, mini = fa
     drag.current = { x: e.clientX, y: e.clientY, from: view.current, on: false };
   };
   const onMove = (e: PointerEvent) => {
+    if (pressing.current && e.buttons === 0) return onUp();
     const d = drag.current;
     if (!d) return;
     const [dx, dy] = [e.clientX - d.x, e.clientY - d.y];
@@ -242,10 +259,19 @@ function MapCanvas({ state: { map, found, tick }, title, plan, points, mini = fa
       setPicked(null);
     });
   };
+  /** Clic droit, ou touche Menu : coché sans ouvrir la fiche du point. */
+  const quickMark = (p: MapPoint, keys: boolean) => {
+    if (keys) refocus.current = p.id;
+    void tick([p.id], !found.has(p.id)).then((done) => {
+      if (!done && keys) refocus.current = null;
+      if (picked?.id === p.id) setPicked(null);
+    });
+  };
   const close = () => {
     if (picked?.keys) refocus.current = picked.id;
     setPicked(null);
   };
+  const near = chosen && !mini ? closeUp(chosen, NEAR, world) : null;
   const first = chosen?.id ?? points[0]?.id;
 
   return (
@@ -285,7 +311,7 @@ function MapCanvas({ state: { map, found, tick }, title, plan, points, mini = fa
             tabIndex={p.id === first ? 0 : -1}
             aria-expanded={chosen?.id === p.id}
             aria-label={text.point(p.name, zones.get(p.zone) ?? "", done)}
-            title={p.name}
+            title={text.hint(p.name, done)}
             style={{ "--px": p.x, "--py": p.y } as CSSProperties}
             onFocus={() => {
               if (pressing.current || !view.current) return;
@@ -293,6 +319,19 @@ function MapCanvas({ state: { map, found, tick }, title, plan, points, mini = fa
               if (next === view.current) return;
               moved.current = true;
               apply(next, true);
+            }}
+            onContextMenu={(e) => {
+              e.preventDefault();
+              e.stopPropagation();
+              if (Date.now() - keyMarkAt.current < KEY_MENU_ECHO) return;
+              quickMark(p, false);
+            }}
+            onKeyDown={(e) => {
+              if (e.key !== "ContextMenu" && !(e.shiftKey && e.key === "F10")) return;
+              e.preventDefault();
+              e.stopPropagation();
+              keyMarkAt.current = Date.now();
+              if (!e.repeat) quickMark(p, true);
             }}
             onClick={(e) => setPicked(chosen?.id === p.id ? null : { id: p.id, keys: e.detail === 0 })}
           >
@@ -302,11 +341,25 @@ function MapCanvas({ state: { map, found, tick }, title, plan, points, mini = fa
       })}
       {chosen && (
         <div ref={card} className="gmap__card" role="group" aria-label={chosen.name}>
+          {near && (
+            <div className="gmap__near" aria-hidden>
+              <img src={mapImage(map.appid, shownPlan.key)} alt="" draggable={false} style={{ width: near.w, height: near.h, left: near.x, top: near.y }} />
+              <i style={{ left: near.at.x, top: near.at.y }} />
+            </div>
+          )}
           <strong>{chosen.name}</strong>
           <p>{[kindOf(map, chosen), zones.get(chosen.zone)].filter(Boolean).join(", ")}</p>
           <button type="button" className={found.has(chosen.id) ? "btn-ghost" : "btn-play gmap__tick"} data-nav onClick={() => mark(chosen)}>
             {found.has(chosen.id) ? text.untick : text.tick}
           </button>
+          <div className="gmap__look">
+            {(["photos", "video"] as const).map((target) => (
+              <button key={target} type="button" className="btn-ghost" data-nav title={text.lookNote} onClick={() => look(chosen.id, target)}>
+                {text[target]}
+                <ExternalIcon />
+              </button>
+            ))}
+          </div>
         </div>
       )}
       <div className="gmap__zoom">
