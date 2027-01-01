@@ -396,7 +396,6 @@ export default {
     goalRemoveLabel: (name: string) => `Usuń cel „${name}”`,
     manualList: (launcher: string) => `${launcher} nie udostępnia Ludex Twoich osiągnięć. Te pochodzą z wersji gry na Steam: zaznacz te, które masz już za sobą`,
     manualSteam: "Steam nie ma jeszcze Twoich postępów na tym komputerze. Zaznacz, co masz już za sobą, albo uruchom grę choć raz: resztą zajmie się Steam",
-    manualEpic: "Te osiągnięcia pochodzą z wersji gry na Steam: zaznacz te, które masz już za sobą. Po połączeniu konta Epic (Ustawienia, Konta i Discord) Ludex odczyta Twoje własne, o ile Epic je udostępnia",
     manualNone: "Brak znanej listy osiągnięć dla tej gry. Dodaj własne cele i odhaczaj je po kolei",
     outlook: {
       easy: "100% w zasięgu ręki",

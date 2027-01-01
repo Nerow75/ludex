@@ -394,7 +394,6 @@ export default {
     goalRemoveLabel: (name: string) => `Radera målet ”${name}”`,
     manualList: (launcher: string) => `${launcher} delar inte dina prestationer med Ludex. De här kommer från spelets Steam-version: bocka av dem du har klarat`,
     manualSteam: "Steam har inte dina framsteg på den här datorn än. Bocka av det du har klarat, eller starta spelet en gång: sedan tar Steam över",
-    manualEpic: "De här prestationerna kommer från spelets Steam-version: bocka av dem du har klarat. När du är inloggad på ditt Epic-konto (Inställningar, Konton och Discord) läser Ludex dina egna, om Epic lämnar ut dem",
     manualNone: "Ingen känd prestationslista för det här spelet. Lägg till egna mål och bocka av dem efter hand",
     outlook: {
       easy: "100 % inom räckhåll",

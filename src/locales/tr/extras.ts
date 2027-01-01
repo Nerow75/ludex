@@ -212,7 +212,7 @@ export default {
     errorTitle: "Vitrin kullanılamıyor",
     errorText: "Başarımlar okunamadı. Yeniden taradıktan sonra tekrar deneyin (F5)",
     emptyTitle: "Henüz başarım yok",
-    emptyText: "Başlattığınız Steam oyunlarının ve hesabınız bağlıysa GOG veya Epic oyunlarının başarımları burada görünecek",
+    emptyText: "Başlattığınız Steam oyunlarının ve GOG hesabınız bağlıysa GOG oyunlarının başarımları burada görünecek",
     title: "Vitrin",
     unlocked: "Kazanılan başarımlar",
     progress: "İlerleme",

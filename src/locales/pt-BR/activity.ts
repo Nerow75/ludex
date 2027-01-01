@@ -181,7 +181,7 @@ export default {
     longest: "Sessão mais longa",
     fromTo: (day: string, from: string, to: string) => `${day}, das ${from} às ${to}`,
     achievements: (year: string) => `Conquistas desbloqueadas em ${year}`,
-    achievementsNote: "No ano inteiro, pela Steam, pela GOG e pela Epic",
+    achievementsNote: "No ano inteiro, pela Steam e pela GOG",
     rarest: "A mais rara",
     perfect: (n: number) => (n === 1 ? "1 jogo com 100%" : `${num(n)} jogos com 100%`),
     facts: {
@@ -225,7 +225,7 @@ export default {
     hoursChart: "Tempo de jogo registrado pelo Ludex por mês",
     hoursEmpty: "Nenhuma sessão registrada pelo Ludex ainda: só os tempos dos launchers são conhecidos.",
     unlocks: "Conquistas por mês",
-    unlocksSource: (achievements: string) => `Datas de desbloqueio guardadas pela Steam, pela GOG e pela Epic: ${achievements} em 12 meses.`,
+    unlocksSource: (achievements: string) => `Datas de desbloqueio guardadas pela Steam e pela GOG: ${achievements} em 12 meses.`,
     unlocksChart: "Conquistas desbloqueadas por mês",
     top: "Mais jogados",
     topEmpty: "Nenhum jogo com tempo de jogo conhecido.",

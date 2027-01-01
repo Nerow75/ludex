@@ -180,7 +180,7 @@ export default {
     longest: "單次最長遊玩",
     fromTo: (day: string, from: string, to: string) => `${day}，${from} 至 ${to}`,
     achievements: (year: string) => `${year} 年解鎖的成就`,
-    achievementsNote: "全年累計，資料來自 Steam、GOG 與 Epic",
+    achievementsNote: "全年累計，資料來自 Steam 與 GOG",
     rarest: "最稀有",
     perfect: (n: number) => `${num(n)} 款遊戲達成 100%`,
     facts: {
@@ -224,7 +224,7 @@ export default {
     hoursChart: "Ludex 記錄的每月遊戲時數",
     hoursEmpty: "Ludex 尚未記錄任何遊玩：目前只有啟動器的時數。",
     unlocks: "每月成就",
-    unlocksSource: (achievements: string) => `Steam、GOG 與 Epic 保存的解鎖日期：12 個月內共 ${achievements}。`,
+    unlocksSource: (achievements: string) => `Steam 與 GOG 保存的解鎖日期：12 個月內共 ${achievements}。`,
     unlocksChart: "每月解鎖的成就",
     top: "玩最久的遊戲",
     topEmpty: "沒有遊戲時數已知的遊戲。",

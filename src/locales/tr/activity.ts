@@ -180,7 +180,7 @@ export default {
     longest: "En uzun oturum",
     fromTo: (day: string, from: string, to: string) => `${day}, ${from} - ${to}`,
     achievements: (year: string) => `${year} yılında kazanılan başarımlar`,
-    achievementsNote: "Tüm yıl boyunca, Steam, GOG ve Epic verilerine göre",
+    achievementsNote: "Tüm yıl boyunca, Steam ve GOG verilerine göre",
     rarest: "En nadir",
     perfect: (n: number) => `%100 tamamlanan ${num(n)} oyun`,
     facts: {
@@ -224,7 +224,7 @@ export default {
     hoursChart: "Ludex'in ölçtüğü aylık oynama süresi",
     hoursEmpty: "Ludex henüz bir oturum izlemedi: yalnızca başlatıcı süreleri biliniyor.",
     unlocks: "Aylık başarımlar",
-    unlocksSource: (achievements: string) => `Steam, GOG ve Epic'in tuttuğu kazanılma tarihleri: 12 ayda ${achievements}.`,
+    unlocksSource: (achievements: string) => `Steam ve GOG'un tuttuğu kazanılma tarihleri: 12 ayda ${achievements}.`,
     unlocksChart: "Aylık kazanılan başarımlar",
     top: "En çok oynananlar",
     topEmpty: "Oynama süresi bilinen oyun yok.",

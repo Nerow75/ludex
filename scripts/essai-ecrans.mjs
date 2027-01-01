@@ -544,7 +544,8 @@ if (MANETTE) {
   const choisi = () => lire(`document.activeElement?.closest("[data-game]")?.dataset.game ?? document.querySelector(".is-sel")?.dataset.game ?? document.activeElement?.className ?? null`);
   await etape("manette", async () => {
     await bibliotheque();
-    // Droite et pas bas : le clic précédent laisse la barre latérale choisie, où bas change de section.
+    // Depuis l'entrée, droite entre dans la grille ; depuis un petit logo, elle passerait à l'écran suivant.
+    await souris(`.side__item[data-section="library"]`);
     await jusqua(async () => {
       await appuyer("Right");
       return lire("[...navigator.getGamepads()].some(Boolean)");

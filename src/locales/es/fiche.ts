@@ -394,7 +394,6 @@ export default {
     goalRemoveLabel: (name: string) => `Eliminar el objetivo «${name}»`,
     manualList: (launcher: string) => `${launcher} no comparte tus logros con Ludex. Estos son los de la versión de Steam del juego: marca los que hayas conseguido`,
     manualSteam: "Steam aún no tiene tu progreso en este PC. Marca lo que hayas conseguido o inicia el juego una vez: Steam tomará el relevo",
-    manualEpic: "Estos logros son los de la versión de Steam del juego: marca los que hayas conseguido. Con tu cuenta de Epic conectada (Ajustes, Cuentas y Discord), Ludex lee los tuyos, salvo que Epic no los facilite",
     manualNone: "No se conoce ninguna lista de logros para este juego. Añade tus propios objetivos y márcalos a medida que los cumplas",
     outlook: {
       easy: "100 % asequible",

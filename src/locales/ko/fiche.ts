@@ -394,7 +394,6 @@ export default {
     goalRemoveLabel: (name: string) => `“${name}” 목표 삭제`,
     manualList: (launcher: string) => `${launcher}에서는 도전 과제 정보를 Ludex에 제공하지 않습니다. 아래는 이 게임의 Steam 버전 도전 과제입니다. 달성한 항목을 체크하세요`,
     manualSteam: "이 PC에는 아직 Steam 진행 상황이 없습니다. 달성한 항목을 직접 체크하거나 게임을 한 번 실행하세요. 그다음부터는 Steam 기록을 사용합니다",
-    manualEpic: "이 게임의 Steam 버전 도전 과제입니다. 달성한 항목을 체크하세요. Epic 계정에 로그인하면(설정, 계정 및 Discord) Epic에서 제공하는 경우 Ludex가 내 도전 과제를 읽어 옵니다",
     manualNone: "이 게임의 도전 과제 목록을 찾을 수 없습니다. 나만의 목표를 추가하고 하나씩 체크해 보세요",
     outlook: {
       easy: "100% 달성 난이도: 쉬움",

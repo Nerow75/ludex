@@ -394,7 +394,6 @@ export default {
     goalRemoveLabel: (name: string) => `删除目标“${name}”`,
     manualList: (launcher: string) => `${launcher} 不向 Ludex 提供你的成就。以下成就来自此游戏的 Steam 版本：请勾选你已完成的`,
     manualSteam: "这台电脑上还没有你的 Steam 成就进度。请勾选你已完成的，或启动一次游戏：之后会以 Steam 的数据为准",
-    manualEpic: "以下成就来自此游戏的 Steam 版本：请勾选你已完成的。登录 Epic 账户后（设置，账户与 Discord），只要 Epic 提供数据，Ludex 就会读取你自己的成就",
     manualNone: "没有找到此游戏的成就列表。你可以添加自己的目标，完成一个勾选一个",
     outlook: {
       easy: "100% 不难达成",

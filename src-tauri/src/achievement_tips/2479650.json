@@ -1,0 +1,77 @@
+{
+  "appid": 2479650,
+  "game": "SpongeBob SquarePants: Titans of the Tide",
+  "checked": "2027-01-01",
+  "hidden": {
+    "BestFriendsForever": {"fr": "Meilleurs amis pour la vie", "en": "Best Friends Forever"},
+    "NotAllGoldThatShimmers": {"fr": "Tout ce qui est or ne brille pas", "en": "Not all Gold that glitters"},
+    "ShinyMuscularAndDeadly": {"fr": "Luisant, musclé et mortel", "en": "Shiny, muscular and deadly"},
+    "DefeatHibernationSandy": {"fr": "Survie des idiots", "en": "Survival of the Idiots"},
+    "GetTheGoldenSpatula": {"fr": "« Seul un cuistot digne de... »", "en": "“Only a fry cook who is worthy…”"},
+    "SocksNTails": {"fr": "Écailles et chaussettes", "en": "Socks’n’Tails"},
+    "BummerVacation": {"fr": "Vacances craignos", "en": "Bummer Vacation"},
+    "ExquisiteShenanigans": {"fr": "Fariboles et friponneries", "en": "Exquisite Shenanigans"},
+    "FromDungeonToCrawler": {"fr": "De l'exploration de donjon", "en": "From Dungeon to Crawler"},
+    "HelpSandy": {"fr": "« Mon surnom, c'est le ventre sur pattes ! »", "en": "\"They don't call me Cheeks for nothin'!\""}
+  },
+  "tips": [
+    {
+      "achievement": "ChefsKiss",
+      "tip": {"fr": "Le mini-jeu est dans la cuisine du navire. Le même mini-jeu sert pour une quête secondaire et un costume, avec un score bien plus bas.", "en": "The minigame is in the ship's kitchen. The same minigame is used for a side quest and a costume, with a much lower score."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-costume-in-spongebob-squarepants-titans-of-the-tide-and-how-to-unlock-them/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/spongebob-squarepants-titans-of-the-tide-all-side-quests"}
+      ]
+    },
+    {
+      "achievement": "FirmlyGraspIt",
+      "tip": {"fr": "Après le premier grand niveau, un personnage du navire te les demande aussi pour sa quête. Prends-en dans chaque niveau : ceux déjà terminés se refont.", "en": "After the first large level, a character on the ship also asks you for them in a quest. Catch some in every level: finished ones can be replayed."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-costume-in-spongebob-squarepants-titans-of-the-tide-and-how-to-unlock-them/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/spongebob-squarepants-titans-of-the-tide-all-jellyfish"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/spongebob-squarepants-titans-of-the-tide-all-side-quests"}
+      ]
+    },
+    {
+      "achievement": "MakeMrKrabsRich",
+      "tip": {"fr": "Certains articles n'apparaissent qu'après une quête secondaire ou un coffre. Termine donc les niveaux à fond avant d'attendre que la boutique soit vide.", "en": "Some items only appear after a side quest or a chest. So finish the levels fully before expecting to empty the shop."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-costume-in-spongebob-squarepants-titans-of-the-tide-and-how-to-unlock-them/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/spongebob-squarepants-titans-of-the-tide-all-shop-items"}
+      ]
+    },
+    {
+      "achievement": "DashingFashion",
+      "tip": {"fr": "Beaucoup de costumes s'achètent, mais n'apparaissent en vente qu'après une quête secondaire, une course ou un coffre précis. Garde de l'or.", "en": "Many costumes are bought, but only go on sale after a given side quest, race or chest. Save your gold."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-costume-in-spongebob-squarepants-titans-of-the-tide-and-how-to-unlock-them/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/spongebob-squarepants-titans-of-the-tide-all-shop-items"}
+      ]
+    },
+    {
+      "achievement": "DidAllThoseThings",
+      "tip": {"fr": "Chaque palier de défis demande des morceaux trouvés dans les coffres : plus tu en ouvres, plus tu en débloques.", "en": "Each tier of challenges asks for scraps found in chests: the more you open, the more you unlock."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-costume-in-spongebob-squarepants-titans-of-the-tide-and-how-to-unlock-them/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/spongebob-squarepants-titans-of-the-tide-all-shop-items"}
+      ]
+    },
+    {
+      "achievement": "HelpSandy",
+      "tip": {"fr": "Il y a trois morceaux à retrouver, dans un niveau que tu as déjà terminé.", "en": "There are three pieces to find, in a level you have already finished."},
+      "spoiler": {"fr": "Termine le niveau des champs de méduses, parle à Sandy sur le navire, puis retourne sur la montagne de ce niveau.", "en": "Finish the jellyfish level, talk to Sandy on the ship, then go back to the mountain of that level."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-costume-in-spongebob-squarepants-titans-of-the-tide-and-how-to-unlock-them/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/spongebob-squarepants-titans-of-the-tide-all-side-quests"}
+      ]
+    },
+    {
+      "achievement": "TheWisdom",
+      "tip": {"fr": "Les sagesses viennent de dix télés cachées dans les niveaux. Trouve-les toutes, puis cherche la dernière dans le sanctuaire.", "en": "The wisdoms come from ten TVs hidden in the levels. Find them all, then look for the last one in the shrine."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-costume-in-spongebob-squarepants-titans-of-the-tide-and-how-to-unlock-them/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/spongebob-squarepants-titans-of-the-tide-all-tv-locations"}
+      ]
+    }
+  ]
+}

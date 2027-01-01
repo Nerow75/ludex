@@ -1,0 +1,52 @@
+{
+  "appid": 3115160,
+  "game": "Warhammer 40,000: Boltgun 2",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_TAUNTNURGLING": {"fr": "Misérable créature du chaos", "en": "Chaos Filth"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_COMPLETEGAME_MALUM",
+      "tip": {"fr": "Le héros choisi au départ vaut pour toute la campagne. Garde l'autre pour ta deuxième partie : elle sert aussi à prendre les chemins laissés de côté.", "en": "The hero picked at the start stays for the whole campaign. Keep the other one for your second playthrough: it also lets you take the paths you skipped."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/warhammer-40-000-boltgun-2-all-weapons-for-malum-and-nyra/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/boltgun-2-all-collectibles"}
+      ]
+    },
+    {
+      "achievement": "ACH_COMPLETEGAME_NYRA",
+      "tip": {"fr": "Le héros choisi au départ vaut pour toute la campagne. Garde l'autre pour ta deuxième partie : elle sert aussi à prendre les chemins laissés de côté.", "en": "The hero picked at the start stays for the whole campaign. Keep the other one for your second playthrough: it also lets you take the paths you skipped."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/warhammer-40-000-boltgun-2-all-weapons-for-malum-and-nyra/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/boltgun-2-all-collectibles"}
+      ]
+    },
+    {
+      "achievement": "ACH_ALL_LEVELS",
+      "tip": {"fr": "La campagne se sépare en deux chemins à plusieurs endroits. Une seule partie ne suffit donc pas : à la deuxième, prends les chemins que tu avais laissés.", "en": "The campaign splits into two paths in several places. One playthrough is therefore not enough: on the second one, take the paths you skipped."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/boltgun-2-all-collectibles"},
+        {"name": "AllThings.How", "url": "https://allthings.how/boltgun-2-every-secret-and-purity-seal-on-the-there-is-only-war-path/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ALL_PURITYSEALS",
+      "tip": {"fr": "Il y en a un dans chaque niveau. Rien n'est perdu : chaque niveau terminé se rejoue depuis le menu. Va jusqu'à la sortie après l'avoir pris, sinon il ne compte pas.", "en": "There is one in every level. Nothing is lost: every finished level can be replayed from the menu. Reach the exit after taking it, or it will not count."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/boltgun-2-all-collectibles"},
+        {"name": "AllThings.How", "url": "https://allthings.how/boltgun-2-every-secret-and-purity-seal-on-the-there-is-only-war-path/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/warhammer-40-000-boltgun-2-flash-freeze-all-8-secrets-and-the-purity-seal/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ALL_SECRETS",
+      "tip": {"fr": "Tire sur les murs fissurés et saute sous les plateformes de départ. Un niveau terminé se rejoue depuis le menu, mais il faut aller jusqu'à la sortie pour que les nouveaux secrets comptent.", "en": "Shoot cracked walls and drop under the starting platforms. A finished level can be replayed from the menu, but you must reach the exit for new secrets to count."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/boltgun-2-all-collectibles"},
+        {"name": "AllThings.How", "url": "https://allthings.how/warhammer-40-000-boltgun-2-flash-freeze-all-8-secrets-and-the-purity-seal/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/boltgun-2-every-secret-and-purity-seal-on-the-there-is-only-war-path/"}
+      ]
+    }
+  ]
+}

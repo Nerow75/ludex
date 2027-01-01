@@ -8,10 +8,10 @@ const REMOVED: &str = "ThingsToRemove";
 const ACTIVATED: &str = "ThingsToActivate";
 const OPENED: &str = "ThingsToOpenForever";
 
-struct Bytes<'a>(&'a [u8]);
+pub struct Bytes<'a>(pub &'a [u8]);
 
 impl<'a> Bytes<'a> {
-    fn take(&mut self, n: usize) -> Option<&'a [u8]> {
+    pub fn take(&mut self, n: usize) -> Option<&'a [u8]> {
         let (head, rest) = self.0.split_at_checked(n)?;
         self.0 = rest;
         Some(head)
@@ -21,12 +21,12 @@ impl<'a> Bytes<'a> {
         Some(self.take(1)?[0])
     }
 
-    fn i32(&mut self) -> Option<i32> {
+    pub fn i32(&mut self) -> Option<i32> {
         Some(i32::from_le_bytes(self.take(4)?.try_into().ok()?))
     }
 
     /// Chaîne d'Unreal : longueur avec le zéro final, négative pour de l'UTF-16.
-    fn text(&mut self) -> Option<String> {
+    pub fn text(&mut self) -> Option<String> {
         let len = self.i32()?;
         if len >= 0 {
             let raw = self.take(len as usize)?;
@@ -38,8 +38,8 @@ impl<'a> Bytes<'a> {
     }
 }
 
-/// Après l'en-tête : versions, identifiants de version, nom de la classe.
-fn header<'a>(raw: &'a [u8]) -> Option<Bytes<'a>> {
+/// Nom de la classe, puis ce qui suit l'en-tête (versions, identifiants de version).
+pub fn header<'a>(raw: &'a [u8]) -> Option<(String, Bytes<'a>)> {
     let mut b = Bytes(raw);
     if b.take(4)? != b"GVAS" {
         return None;
@@ -52,12 +52,11 @@ fn header<'a>(raw: &'a [u8]) -> Option<Bytes<'a>> {
     b.take(4)?;
     let versions = usize::try_from(b.i32()?).ok()?;
     b.take(versions.checked_mul(20)?)?;
-    b.text()?;
-    Some(b)
+    Some((b.text()?, b))
 }
 
 /// Propriété suivante : son nom et ses octets. `None` à la fin.
-fn property<'a>(b: &mut Bytes<'a>) -> Option<(String, &'a [u8])> {
+pub fn property<'a>(b: &mut Bytes<'a>) -> Option<(String, &'a [u8])> {
     let name = b.text()?;
     if name == "None" || name.is_empty() {
         return None;
@@ -105,7 +104,7 @@ impl Progress for Unreal {
 }
 
 pub fn read(raw: &[u8]) -> Option<Box<dyn Progress>> {
-    let mut b = header(raw)?;
+    let (_, mut b) = header(raw)?;
     let (mut found, mut known) = (HashSet::new(), false);
     while let Some((name, data)) = property(&mut b) {
         let prefix = match name.as_str() {
@@ -129,7 +128,7 @@ pub fn read(raw: &[u8]) -> Option<Box<dyn Progress>> {
 pub mod tests {
     use super::*;
 
-    fn text(out: &mut Vec<u8>, s: &str) {
+    pub fn text(out: &mut Vec<u8>, s: &str) {
         out.extend((s.len() as i32 + 1).to_le_bytes());
         out.extend(s.as_bytes());
         out.push(0);
@@ -147,7 +146,7 @@ pub mod tests {
         out.extend(data);
     }
 
-    pub fn start() -> Vec<u8> {
+    pub fn start(class: &str) -> Vec<u8> {
         let mut out = b"GVAS".to_vec();
         out.extend(2i32.to_le_bytes());
         out.extend(517i32.to_le_bytes());
@@ -156,15 +155,16 @@ pub mod tests {
         out.extend(3i32.to_le_bytes());
         out.extend(1i32.to_le_bytes());
         out.extend([7; 20]);
-        text(&mut out, "/Game/FirstPersonBP/Blueprints/SaveGame.SaveGame_C");
+        text(&mut out, class);
         out
     }
 
+    pub const CLASS: &str = "/Game/FirstPersonBP/Blueprints/SaveGame.SaveGame_C";
     const AT: &str = "/Game/FirstPersonBP/Maps/Map.Map:PersistentLevel.";
 
     #[test]
     fn les_listes_du_monde_donnent_les_objets_pris() {
-        let mut raw = start();
+        let mut raw = start(CLASS);
         text(&mut raw, "Health");
         text(&mut raw, "BoolProperty");
         raw.extend([0; 8]);
@@ -191,12 +191,12 @@ pub mod tests {
 
     #[test]
     fn une_sauvegarde_abimee_est_refusee() {
-        assert!(read(&start()).is_none());
+        assert!(read(&start(CLASS)).is_none());
         assert!(read(b"GVAS").is_none());
-        let mut raw = start();
+        let mut raw = start(CLASS);
         raw.extend(i32::MAX.to_le_bytes());
         assert!(read(&raw).is_none());
-        let mut raw = start();
+        let mut raw = start(CLASS);
         raw.extend(i32::MIN.to_le_bytes());
         assert!(read(&raw).is_none());
     }
