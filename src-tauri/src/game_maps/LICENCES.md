@@ -108,6 +108,7 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 | `1799840.json` | Queen’s Domain | © Freshly Baked Games, Future Friends Games | [culk/queens-domain-poptracker-pack](https://github.com/culk/queens-domain-poptracker-pack) | MIT, `Copyright (c) 2026 culk` |
 | `400910.json` | Rabi-Ribi | © CreSpirit, GemaYue, Sekai Project | [lurch9229/rabi-ribi-tracker](https://github.com/lurch9229/rabi-ribi-tracker) | MIT, `Copyright (c) 2024 lurch9229` |
 | `312520.json` | Rain World | © Videocult | [antonenkoo/rain-world-map](https://github.com/antonenkoo/rain-world-map) | domaine public (CC0-1.0) |
+| `1203630.json` | Record of Lodoss War: Deedlit in Wonder Labyrinth | © Ryo Mizuno, Group SNE, KADOKAWA, Team Ladybug, WSS playground | [Lakifume/Ladybug-Randomizer](https://github.com/Lakifume/Ladybug-Randomizer) | MIT, `Copyright (c) 2023 Lakifume` |
 | `1174180.json` | Red Dead Redemption 2 | © Rockstar Games | [jeanropke/RDOMap](https://github.com/jeanropke/RDOMap) | domaine public (Unlicense) |
 | `4249100.json` | Resident Evil (1996) | © Capcom | [eggu/resident-evil-annotated-map](https://github.com/eggu/resident-evil-annotated-map) | MIT, `Copyright (c) 2026 Kurt Seong` |
 | `304240.json` | Resident Evil (HD Remaster) | © Capcom | [eggu/resident-evil-hd-annotated-map](https://github.com/eggu/resident-evil-hd-annotated-map) | MIT, `Copyright (c) 2026 Kurt Seong` |
@@ -133,6 +134,7 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 | `305620.json` | The Long Dark | © Hinterland Studio Inc. | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps) | GPL-3.0, HYPExMon5ter |
 | `1284190.json` | The Planet Crafter | © Miju Games | [fingerskier/PlanetCrafterMap](https://github.com/fingerskier/PlanetCrafterMap) | Apache-2.0, fingerskier, texte dans `LICENCE-APACHE-2.0.txt` |
 | `1307580.json` | TOEM | © Something We Made, popagenda | [culk/toem-poptracker-pack](https://github.com/culk/toem-poptracker-pack) | MIT, `Copyright (c) 2026 culk` |
+| `851100.json` | Touhou Luna Nights | © Team Shanghai Alice, Team Ladybug, Why So Serious? | [Lakifume/Ladybug-Randomizer](https://github.com/Lakifume/Ladybug-Randomizer) | MIT, `Copyright (c) 2023 Lakifume` |
 | `405830.json` | Turok 2: Seeds of Evil | © Nightdive Studios, Universal Studios | [chikakoo/Turok-2-Poptracker](https://github.com/chikakoo/Turok-2-Poptracker) | MIT, `Copyright (c) 2026 chikakoo` |
 | `2107550.json` | Valley Peaks | © Tub Club | [Omeletil/ValleyPeaksInteractiveMap](https://github.com/Omeletil/ValleyPeaksInteractiveMap) | GPL-3.0, Omeletil |
 | `1005450.json` | Vision Soft Reset | © Seafloor Games | [kumquat-ir/vsr-tracker](https://github.com/kumquat-ir/vsr-tracker) | MIT, `Copyright (c) 2026 hellfall` |

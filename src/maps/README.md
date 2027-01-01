@@ -67,6 +67,7 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `1799840/` | Queen’s Domain | © Freshly Baked Games, Future Friends Games | [culk/queens-domain-poptracker-pack](https://github.com/culk/queens-domain-poptracker-pack), image réduite |
 | `400910/` | Rabi-Ribi | © CreSpirit, GemaYue, Sekai Project | [lurch9229/rabi-ribi-tracker](https://github.com/lurch9229/rabi-ribi-tracker), image réduite |
 | `312520/` | Rain World | © Videocult | [antonenkoo/rain-world-map](https://github.com/antonenkoo/rain-world-map), image réduite |
+| `1203630.webp` | Record of Lodoss War: Deedlit in Wonder Labyrinth | © Ryo Mizuno, Group SNE, KADOKAWA, Team Ladybug, WSS playground | [Lakifume/Ladybug-Randomizer](https://github.com/Lakifume/Ladybug-Randomizer), plan dessiné par Ludex d'après la disposition des salles |
 | `1174180.webp` | Red Dead Redemption 2 | © Rockstar Games | [jeanropke/RDOMap](https://github.com/jeanropke/RDOMap), image réduite |
 | `4249100/` | Resident Evil (1996) | © Capcom | [eggu/resident-evil-annotated-map](https://github.com/eggu/resident-evil-annotated-map), plan dessiné par Ludex d'après la disposition des salles |
 | `304240/` | Resident Evil (HD Remaster) | © Capcom | [eggu/resident-evil-hd-annotated-map](https://github.com/eggu/resident-evil-hd-annotated-map), plan dessiné par Ludex d'après la disposition des salles |
@@ -92,6 +93,7 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `305620/` | The Long Dark | © Hinterland Studio Inc. | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps), image réduite |
 | `1284190.webp` | The Planet Crafter | © Miju Games | [akarnokd/ThePlanetCrafterMods](https://github.com/akarnokd/ThePlanetCrafterMods), image réduite |
 | `1307580/` | TOEM | © Something We Made, popagenda | [culk/toem-poptracker-pack](https://github.com/culk/toem-poptracker-pack), image réduite |
+| `851100.webp` | Touhou Luna Nights | © Team Shanghai Alice, Team Ladybug, Why So Serious? | [Lakifume/Ladybug-Randomizer](https://github.com/Lakifume/Ladybug-Randomizer), plan dessiné par Ludex d'après la disposition des salles |
 | `405830/` | Turok 2: Seeds of Evil | © Nightdive Studios, Universal Studios | [chikakoo/Turok-2-Poptracker](https://github.com/chikakoo/Turok-2-Poptracker), image réduite |
 | `2107550/` | Valley Peaks | © Tub Club | [Omeletil/ValleyPeaksInteractiveMap](https://github.com/Omeletil/ValleyPeaksInteractiveMap), image réduite |
 | `1005450.webp` | Vision Soft Reset | © Seafloor Games | [kumquat-ir/vsr-tracker](https://github.com/kumquat-ir/vsr-tracker), image réduite |
