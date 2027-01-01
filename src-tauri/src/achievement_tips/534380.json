@@ -1,6 +1,6 @@
 {
   "appid": 534380,
-  "game": "Dying Light 2 Stay Human",
+  "game": "Dying Light 2",
   "checked": "2027-01-01",
   "hidden": {
     "ACH_5": {"fr": "Sur la piste de l’ennemi", "en": "On the Trail of the Enemy"},
@@ -17,12 +17,53 @@
   },
   "tips": [
     {
+      "achievement": "ACH_15",
+      "tip": {"fr": "Certains sites viennent avec l'histoire, les autres sont à trouver sur la carte. Ton choix de faction est définitif.", "en": "Some facilities come with the story, the others are on the map. Your choice of faction is final."},
+      "spoiler": {"fr": "Les Survivants ajoutent de quoi grimper et sauter, les Pacificateurs des pièges.", "en": "Survivors add ways to climb and jump, Peacekeepers add traps."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/assign-factions-dying-light-2/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dying-light-2-should-you-assign-facilities-to-the-survivors-or-the-peacekeepers"}
+      ]
+    },
+    {
+      "achievement": "ACH_16",
+      "tip": {"fr": "Trouve les générateurs de la station et rallume-les tous, puis remets le courant.", "en": "Find the station's generators, turn them all back on, then restore the power."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dying-light-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/fast-travel-dying-light-2/"}
+      ]
+    },
+    {
+      "achievement": "ACH_17",
+      "tip": {"fr": "Quelques stations s'ouvrent avec l'histoire. Les autres demandent de rallumer des générateurs en sous-sol.", "en": "A few stations open with the story. The others need you to turn generators back on in the basement."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/fast-travel-dying-light-2/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dying-light-2-all-metro-station-locations"}
+      ]
+    },
+    {
+      "achievement": "ACH_20",
+      "tip": {"fr": "Il y en a 17. Grimpe en haut de chacun et active la boîte électrique.", "en": "There are 17. Climb to the top of each one and use the fuse box."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dying-light-2-all-windmill-locations"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dying-light-2-stay-human-guide-all-boss-fights-and-how-to-defeat-them-and-all-collectibles-locations"}
+      ]
+    },
+    {
       "achievement": "ACH_21",
       "tip": {"fr": "Il y a six bâtiments de quarantaine, à fouiller la nuit : les infectés sont alors dehors. Chacun cache trois ou quatre inhibiteurs.", "en": "There are six quarantine buildings, to search at night: the infected are then outside. Each hides three or four inhibitors."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dying-light-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
         {"name": "Diamond Lobby", "url": "https://diamondlobby.com/dying-light-2/how-to-complete-gre-quarantine-buildings-in-dying-light-2/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/dying-light-2-stay-human-guide-all-boss-fights-and-how-to-defeat-them-and-all-collectibles-locations"}
+      ]
+    },
+    {
+      "achievement": "ACH_22",
+      "tip": {"fr": "Cherche un parachute accroché en haut des grands immeubles : la caisse est sur le toit.", "en": "Look for a parachute hanging from the top of tall buildings: the crate is on the roof."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dying-light-2-all-airdrop-locations"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/dying-light-2/how-to-find-military-airdrop-thb-17u/"}
       ]
     },
     {
@@ -42,12 +83,85 @@
       ]
     },
     {
+      "achievement": "ACH_29",
+      "tip": {"fr": "Ce sont les marqueurs bleus qui apparaissent au hasard sur la carte. Aide chaque survivant que tu croises.", "en": "These are the blue markers that appear at random on the map. Help every survivor you come across."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dying-light-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/money-dying-light-2/"}
+      ]
+    },
+    {
+      "achievement": "ACH_30",
+      "tip": {"fr": "Joue la nuit : tu y gagnes bien plus d'expérience que le jour.", "en": "Play at night: you earn far more experience than during the day."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dying-light-2-stay-human-guide-how-to-gain-xp-and-unlock-skills-faster"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/dying-light-2/how-to-track-quests-in-dying-light-2/"}
+      ]
+    },
+    {
+      "achievement": "ACH_31",
+      "tip": {"fr": "Joue la nuit : tu y gagnes bien plus d'expérience que le jour.", "en": "Play at night: you earn far more experience than during the day."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dying-light-2-stay-human-guide-how-to-gain-xp-and-unlock-skills-faster"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/dying-light-2/how-to-track-quests-in-dying-light-2/"}
+      ]
+    },
+    {
       "achievement": "ACH_32",
       "missable": true,
       "tip": {"fr": "Donne tous les sites à la même faction dès le début. Il n'y en a pas assez pour monter les deux.", "en": "Give every facility to the same faction from the start. There are not enough of them to raise both."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dying-light-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
         {"name": "Diamond Lobby", "url": "https://diamondlobby.com/dying-light-2/how-city-alignment-works-best-upgrades/"}
+      ]
+    },
+    {
+      "achievement": "ACH_33",
+      "tip": {"fr": "Ramasse tout et vends les objets de valeur aux marchands. Les repaires infestés en sont pleins.", "en": "Pick up everything and sell valuables to merchants. Infested lairs are full of them."},
+      "sources": [
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/dying-light-2/how-to-earn-money-fast-in-dl2/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dying-light-2-stay-human-guide-how-to-quickly-farm-old-world-money"}
+      ]
+    },
+    {
+      "achievement": "ACH_39",
+      "tip": {"fr": "La nuit, laisse monter le niveau de poursuite : ils sortent quand il devient élevé. Reste près d'une lumière UV.", "en": "At night, let your chase level rise: they come out when it gets high. Stay close to a UV light."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dying-light-2-stay-human-guide-how-to-gain-xp-and-unlock-skills-faster"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/288811/article/dying-light-2-how-to-easily-farm-unique-trophies-earn-infinite-cash/"}
+      ]
+    },
+    {
+      "achievement": "ACH_41",
+      "tip": {"fr": "La torche UV vient avec l'histoire. Attends la nuit, puis garde la lumière sur lui.", "en": "The UV flashlight comes with the story. Wait for night, then keep the light on it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dying-light-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/dying-light-2/how-to-get-infected-trophies-in-dying-light-2/"}
+      ]
+    },
+    {
+      "achievement": "ACH_42",
+      "tip": {"fr": "Il te faut un arc ou une arbalète. L'arc vient avec l'histoire, mais des marchands en vendent aussi.", "en": "You need a bow or a crossbow. The bow comes with the story, but merchants sell some too."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dying-light-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-bows-dying-light-2/"}
+      ]
+    },
+    {
+      "achievement": "ACH_43",
+      "tip": {"fr": "Le niveau maximum est 4. Attire les infectés la nuit sans les semer, puis cours vers une lumière UV.", "en": "The maximum level is 4. Draw the infected at night without losing them, then run to a UV light."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dying-light-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dying-light-2-stay-human-guide-how-to-gain-xp-and-unlock-skills-faster"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/dying-light-2/how-to-get-infected-trophies-in-dying-light-2/"}
+      ]
+    },
+    {
+      "achievement": "ACH_44",
+      "tip": {"fr": "Finis d'abord le prologue : la coopération n'est pas ouverte avant. Rejoins ensuite n'importe quelle partie.", "en": "Finish the prologue first: co-op is closed until then. Then join any game."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dying-light-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/dying-light-2-co-op-unlock/"}
       ]
     },
     {
@@ -66,6 +180,22 @@
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dying-light-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
         {"name": "Diamond Lobby", "url": "https://diamondlobby.com/dying-light-2/how-to-find-inhibitors-dying-light-2/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/inhibitor-locations-dying-light-2/"}
+      ]
+    },
+    {
+      "achievement": "ACH_56",
+      "tip": {"fr": "Il y en a 63. Ton instinct de survivant les fait ressortir quand tu es tout près.", "en": "There are 63. Your survivor sense highlights them when you are close."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dying-light-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dying-light-2-stay-human-guide-all-boss-fights-and-how-to-defeat-them-and-all-collectibles-locations"}
+      ]
+    },
+    {
+      "achievement": "ACH_57",
+      "tip": {"fr": "Il y en a 70, peints sur les murs des bâtiments.", "en": "There are 70, painted on the sides of buildings."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dying-light-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dying-light-2-stay-human-guide-all-boss-fights-and-how-to-defeat-them-and-all-collectibles-locations"}
       ]
     }
   ]

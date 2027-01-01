@@ -29,12 +29,68 @@
   },
   "tips": [
     {
+      "achievement": "KASUGA_LEVEL_C",
+      "tip": {"fr": "Refais les donjons : choisis le secteur dont le niveau conseillé est proche du tien.", "en": "Run the dungeons again: pick the sector whose recommended level is close to yours."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/like-a-dragon-infinite-wealth-guide-how-to-max-out-character-and-job-levels"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/like-a-dragon-infinite-wealth-level-up-fast/"}
+      ]
+    },
+    {
+      "achievement": "KASUGA_LEVEL_D",
+      "tip": {"fr": "Refais les donjons : choisis le secteur dont le niveau conseillé est proche du tien.", "en": "Run the dungeons again: pick the sector whose recommended level is close to yours."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/like-a-dragon-infinite-wealth-guide-how-to-max-out-character-and-job-levels"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/like-a-dragon-infinite-wealth-level-up-fast/"}
+      ]
+    },
+    {
+      "achievement": "KASUGA_NINGENRYOKU_MAX",
+      "tip": {"fr": "Passe les examens de l'école d'Ounabara : chacun réussi fait monter ta personnalité d'un coup.", "en": "Take the exams at the Ounabara school: each one you pass raises your personality at once."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15391-like-a-dragon-infinite-wealth-personality-traits-guide-how-to-raise-ichibans-stats-with-various-activities"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/ounabara-school-answers-like-dragon-infinite-wealth/"}
+      ]
+    },
+    {
+      "achievement": "KASUGA_NINGENRYOKU_ALL_MAX",
+      "tip": {"fr": "Passe les examens de l'école d'Ounabara : chacun réussi fait monter ta personnalité d'un coup.", "en": "Take the exams at the Ounabara school: each one you pass raises your personality at once."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15391-like-a-dragon-infinite-wealth-personality-traits-guide-how-to-raise-ichibans-stats-with-various-activities"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/ounabara-school-answers-like-dragon-infinite-wealth/"}
+      ]
+    },
+    {
+      "achievement": "ACTIVITY_CLEAR",
+      "tip": {"fr": "Chaque activité coûte de l'argent et demande un niveau de personnalité. Elles donnent aussi de nouveaux métiers.", "en": "Each activity costs money and needs a personality level. They also give you new jobs."},
+      "sources": [
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/like-a-dragon-infinite-wealth-all-jobs-list-how-to-get-them"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15344-like-a-dragon-infinite-wealth-job-guide-jobs-list-best-job-for-each-character"}
+      ]
+    },
+    {
+      "achievement": "JOB_MASTER_A",
+      "tip": {"fr": "Reste sur un seul métier et fais-le monter dans les donjons : c'est là que les combats rapportent le plus.", "en": "Stick to a single job and raise it in the dungeons: that is where fights pay the most."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/like-a-dragon-infinite-wealth-guide-how-to-max-out-character-and-job-levels"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/like-a-dragon-infinite-wealth-level-up-fast/"}
+      ]
+    },
+    {
       "achievement": "JOB_MASTER_C",
       "tip": {"fr": "Ouvre vite plusieurs métiers : beaucoup s'obtiennent avec une activité d'Alo-Happy, et demandent un niveau de personnalité. D'autres arrivent seuls au chapitre 8. Entraîne-les ensuite dans les donjons.", "en": "Unlock several jobs early: many come from an Alo-Happy activity and require a personality level. Others arrive on their own in chapter 8. Then train them in the dungeons."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/487362/article/like-a-dragon-infinite-wealth-how-to-unlock-sujimancer-more-jobs/"},
         {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/like-a-dragon-infinite-wealth-all-jobs-list-how-to-get-them"},
         {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15396-like-dragon-infinite-wealth-money-farm-tips-best-money-making-methods"}
+      ]
+    },
+    {
+      "achievement": "DELIHELP_A",
+      "tip": {"fr": "Chaque appel coûte de l'argent. Prends l'un des premiers, à 100 $ : il sert aussi bien pour faire monter le compteur.", "en": "Each call costs money. Use one of the first ones, at $100: it raises the count just as well."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/like-a-dragon-infinite-wealth-guide-how-to-unlock-all-poundmates"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15392-like-a-dragon-infinite-wealth-substories-guide-walkthroughs-for-every-substory"}
       ]
     },
     {
@@ -52,6 +108,14 @@
         {"name": "GamingBolt", "url": "https://gamingbolt.com/like-a-dragon-infinite-wealth-guide-how-to-max-out-character-and-job-levels"},
         {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15396-like-dragon-infinite-wealth-money-farm-tips-best-money-making-methods"},
         {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/like-a-dragon-infinite-wealth-level-up-fast/"}
+      ]
+    },
+    {
+      "achievement": "RAID_BATTLE_A",
+      "tip": {"fr": "Les raids s'ouvrent au chapitre 4, avec l'histoire des Sujimon. Ils sont ensuite indiqués sur la carte.", "en": "Raids open in chapter 4, with the Sujimon story. They are then shown on the map."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-rainbow-geodes-like-a-dragon-infinite-wealth/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/487366/article/like-a-dragon-infinite-wealth-5-tips-you-need-to-become-sujimon-champion/"}
       ]
     },
     {
@@ -84,6 +148,22 @@
       "sources": [
         {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15337-like-a-dragon-infinite-wealth-vocational-school-test-answers-all-ounabara-test-exam"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/ounabara-school-answers-like-dragon-infinite-wealth/"}
+      ]
+    },
+    {
+      "achievement": "DELIVERY_CLEAR",
+      "tip": {"fr": "Ce mini-jeu s'ouvre avec une histoire annexe, près de la plage d'Aloha, à Honolulu.", "en": "This minigame opens with a side story, near Aloha Beach in Honolulu."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/like-a-dragon-infinite-wealth-guide-how-to-unlock-all-poundmates"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15392-like-a-dragon-infinite-wealth-substories-guide-walkthroughs-for-every-substory"}
+      ]
+    },
+    {
+      "achievement": "FINAL_HAWAII_FLOOR1_CLEAR",
+      "tip": {"fr": "Ce donjon demande le contenu payant Master Vacation Bundle, inclus dans les éditions Deluxe et Ultimate, et l'histoire terminée.", "en": "This dungeon needs the paid Master Vacation Bundle, included in the Deluxe and Ultimate editions, and a finished story."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15397-like-a-dragon-infinite-wealth-new-game-plus-explained-now-to-unlock-what-carries-over-to-ng"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/like-a-dragon-infinite-wealth-guide-how-to-max-out-character-and-job-levels"}
       ]
     }
   ]

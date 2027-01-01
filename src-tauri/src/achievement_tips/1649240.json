@@ -78,6 +78,55 @@
       ]
     },
     {
+      "achievement": "FirstBoss",
+      "tip": {"fr": "Ne t'arrête jamais. Tes projectiles de loin suffisent, et la ruée traverse ses tirs et ses rayons.", "en": "Never stand still. Shooting from afar is enough, and your dash goes through its shots and beams."},
+      "spoiler": {"fr": "Il lance un anneau au sol puis fonce sur toi : saute et rue en arrière. Une fois battu, tu n'as plus à le refaire.", "en": "It sends a ring along the ground, then charges at you: jump and dash back. Once beaten, you do not have to fight it again."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/returnal-all-bosses-and-how-to-beat-them"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/returnal-how-to-beat-the-first-boss-phrike/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/returnal-guide-how-to-beat-all-bosses"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/returnal-15-tips-and-tricks-to-keep-in-mind"}
+      ]
+    },
+    {
+      "achievement": "SecondBoss",
+      "tip": {"fr": "Il vole et change de place sans arrêt : suis-le des yeux et tire dès qu'il s'immobilise.", "en": "It flies and keeps moving: follow it with your eyes and shoot as soon as it stops."},
+      "spoiler": {"fr": "À chaque changement de phase, il se pose au centre. Saute ses ondes et profites-en pour faire des dégâts.", "en": "At each phase change it lands in the middle. Jump over its waves and use that time to deal damage."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/returnal-all-bosses-and-how-to-beat-them"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/returnal-guide-how-to-beat-all-bosses"}
+      ]
+    },
+    {
+      "achievement": "ThirdBoss",
+      "tip": {"fr": "Ne vise pas la tête : tire sur la partie rouge qui brille, au centre de son corps.", "en": "Do not aim for the head: shoot the glowing red part at the centre of its body."},
+      "spoiler": {"fr": "À la dernière phase, le sol s'effondre : passe de plateforme en plateforme au grappin pour t'en rapprocher.", "en": "In the last phase the floor collapses: grapple from platform to platform to get closer."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/returnal-all-bosses-and-how-to-beat-them"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/returnal-guide-how-to-beat-all-bosses"},
+        {"name": "Player Assist", "url": "https://playerassist.com/returnal-nemesis-boss-how-to-beat/"}
+      ]
+    },
+    {
+      "achievement": "FourthBoss",
+      "tip": {"fr": "Il remplit la salle de projectiles. Ne reste pas collé à lui : vise d'assez loin et bouge en continu.", "en": "It fills the room with projectiles. Do not stick to it: aim from some distance and keep moving."},
+      "spoiler": {"fr": "Des pointes sortent du sol autour de lui. Quand il retourne à son orgue, il te tourne le dos : tire.", "en": "Spikes rise from the ground around it. When it goes back to its organ, it turns its back to you: shoot."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/returnal-all-bosses-and-how-to-beat-them"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/returnal-guide-how-to-beat-all-bosses"}
+      ]
+    },
+    {
+      "achievement": "FifthBoss",
+      "tip": {"fr": "Ses points faibles sont cachés : tire d'abord sur les orbes brillants autour de lui.", "en": "Its weak points are hidden: shoot the glowing orbs around it first."},
+      "spoiler": {"fr": "Les orbes font apparaître des taches rouges à viser. Ses anneaux violets ne se traversent pas : saute par-dessus.", "en": "The orbs reveal red spots to aim at. You cannot dash through its purple rings: jump over them."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/returnal-all-bosses-and-how-to-beat-them"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/returnal-guide-how-to-beat-all-bosses"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/returnal-beat-ophion/"}
+      ]
+    },
+    {
       "achievement": "Act3Complete",
       "tip": {"fr": "Le générique n'est pas la fin. Repars dans chaque biome et fouille toutes les salles, même celles sur les côtés.", "en": "The credits are not the end. Go back to every biome and search all the rooms, side rooms included."},
       "spoiler": {"fr": "Ramasse les six fragments Sunface (un par biome), retourne dans la maison pour obtenir la clé de la voiture, puis bats Ophion une nouvelle fois.", "en": "Collect the six Sunface Fragments (one per biome), return to the house to get the car key, then beat Ophion again."},
@@ -99,6 +148,15 @@
       ]
     },
     {
+      "achievement": "FinishedXenoglyph",
+      "tip": {"fr": "Ramasse chaque symbole rouge qui sert à traduire : ils restent acquis même après ta mort.", "en": "Pick up every red symbol used for translation: you keep them even after you die."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/returnal-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/returnal-guide-all-items-and-equipment-that-carry-over-between-cycles"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/returnal-guide-tips/"}
+      ]
+    },
+    {
       "achievement": "ReloadCombo",
       "tip": {"fr": "Appuie de nouveau sur la gâchette quand la barre passe dans la petite zone. Chaque arme a son rythme : entraîne-toi sans ennemi autour.", "en": "Pull the trigger again when the bar crosses the small window. Every weapon has its own rhythm: practice with no enemy around."},
       "sources": [
@@ -113,6 +171,23 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/returnal-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/returnal-weapon-proficiency/"}
+      ]
+    },
+    {
+      "achievement": "DailyChallenge",
+      "tip": {"fr": "Le mode simulation ne s'ouvre pas tout de suite : finis d'abord le premier biome. Il se lance ensuite depuis ton vaisseau.", "en": "Simulation mode is not open right away: finish the first biome first. You then start it from your ship."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/returnal-how-to-unlock-daily-challenge-mode"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/returnal-guide-how-to-survive-the-overgrown-ruins/"}
+      ]
+    },
+    {
+      "achievement": "MaxHP",
+      "tip": {"fr": "Ramasse toutes les résines : elles agrandissent ta barre de vie. Fais-le en une seule partie, car tu les perds en mourant.", "en": "Pick up every resin: they make your health bar bigger. Do it in a single run, as you lose them when you die."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/returnal-how-to-not-die"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/returnal-how-to-heal/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/returnal-guide-all-items-and-equipment-that-carry-over-between-cycles"}
       ]
     },
     {
@@ -141,6 +216,15 @@
       ]
     },
     {
+      "achievement": "FirstDeath",
+      "tip": {"fr": "Il vient tout seul, à ta première mort. Tu perds tes armes et tes objets, mais l'équipement permanent reste.", "en": "It comes by itself, on your first death. You lose your weapons and items, but permanent equipment stays."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/returnal-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/returnal-guide-all-items-and-equipment-that-carry-over-between-cycles"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/returnal-what-do-you-lose-when-you-die"}
+      ]
+    },
+    {
       "achievement": "FindLogs",
       "tip": {"fr": "N'importe quels journaux comptent, dans n'importe quel ordre. Ouvre les salles annexes, ils apparaissent au hasard.", "en": "Any logs count, in any order. Open the side rooms, they appear at random."},
       "sources": [
@@ -166,6 +250,15 @@
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/returnal-act-3/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/secret-ending-returnal/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/returnal-where-to-find-all-sunface-fragments"}
+      ]
+    },
+    {
+      "achievement": "FinishMural",
+      "tip": {"fr": "Ce sont de grandes salles remplies de particules bleues. Approche chaque nuage pour former une image, et trouve-les toutes dans un même biome.", "en": "These are large rooms full of blue particles. Walk up to each cloud to form an image, and find them all in one biome."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/returnal-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/returnal-guide-tips/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/returnal-how-to-complete-biome-surveys"}
       ]
     }
   ]

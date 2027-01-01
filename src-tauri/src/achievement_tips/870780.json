@@ -29,6 +29,15 @@
   },
   "tips": [
     {
+      "achievement": "HERES_MUD_IN_YOUR_EYE_ACHIEVEMENT",
+      "tip": {"fr": "Tire dans son œil et renvoie-lui ses projectiles avec la capacité Lancer. Attention aux trous que ses bras font dans le sol.", "en": "Shoot its eye and throw its projectiles back with the Launch ability. Watch out for the holes its arms make in the floor."},
+      "spoiler": {"fr": "Le combat vient d'une quête annexe du secteur de Confinement, autour d'un réfrigérateur.", "en": "The fight comes from a side quest in the Containment Sector, about a refrigerator."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/179693/article/control-all-optional-boss-monsters-quest-locations-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/control-fridge-duty-side-mission-walkthrough"}
+      ]
+    },
+    {
       "achievement": "INSULAR_TELEKINESIS_ACHIEVEMENT",
       "tip": {"fr": "L'histoire ne la donne pas : elle vient d'une quête annexe liée à un objet de pouvoir. Fais-la dès qu'elle apparaît.", "en": "The story does not give it: it comes from a side quest tied to an Object of Power. Do it as soon as it shows up."},
       "sources": [
@@ -50,6 +59,63 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/179612/article/control-how-to-get-all-optional-abilities-evade-shield-seize-guide/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/control-guide-15-basic-tips-and-tricks-to-keep-in-mind-while-playing"}
+      ]
+    },
+    {
+      "achievement": "RISING_THOUGHT_ACHIEVEMENT",
+      "tip": {"fr": "Rien à chercher : l'histoire te la donne dans sa seconde moitié.", "en": "Nothing to look for: the story gives it to you in its second half."},
+      "spoiler": {"fr": "Elle vient après le combat contre Salvador, dans la mission 6 : touche l'objet de pouvoir puis termine l'épreuve.", "en": "It comes after the fight against Salvador, in mission 6: touch the Object of Power, then finish the trial."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/control-how-to-get-the-levitate-ability"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/control-guide-how-to-unlock-and-upgrade-abilities-hra-machine-punch-card-puzzle-solution"}
+      ]
+    },
+    {
+      "achievement": "RETRO_GAMER_ACHIEVEMENT",
+      "tip": {"fr": "Il te faut l'extension AWE : la borne se trouve dans la zone des enquêtes en cours.", "en": "You need the AWE expansion: the machine is in the Active Investigations area."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/208042/article/control-awe-dlc-how-to-find-all-7-side-missions-completion-guide/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/control-get-outfits/"}
+      ]
+    },
+    {
+      "achievement": "WERE_GOING_SHOPPING_ACHIEVEMENT",
+      "tip": {"fr": "Ça se fait à un point de contrôle. Un mod au hasard coûte peu et suffit.", "en": "You do it at a Control Point. A random mod is enough."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/control-how-to-upgrade-weapons-and-mods"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/179599/article/control-10-mind-bending-tips-you-need-to-know-beginners-guide/"}
+      ]
+    },
+    {
+      "achievement": "THREEFOLD_ACHIEVEMENT",
+      "tip": {"fr": "Démonte tes mods en double : ils rendent de quoi améliorer tes formes d'arme. Choisis une seule forme et reste dessus.", "en": "Break down your duplicate mods: they give back what you need to upgrade your weapon forms. Pick a single form and stick to it."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/179599/article/control-10-mind-bending-tips-you-need-to-know-beginners-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/control-guide-15-basic-tips-and-tricks-to-keep-in-mind-while-playing"}
+      ]
+    },
+    {
+      "achievement": "EMPOWERED_ACHIEVEMENT",
+      "tip": {"fr": "Les points viennent des missions principales et annexes. Dépense-les à un point de contrôle.", "en": "Points come from main and side missions. Spend them at a Control Point."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/control-guide-how-to-unlock-and-upgrade-abilities-hra-machine-punch-card-puzzle-solution"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/control-how-to-upgrade-abilities"}
+      ]
+    },
+    {
+      "achievement": "UNRIVALED_ACHIEVEMENT",
+      "tip": {"fr": "L'histoire seule ne suffit pas pour aller vite : fais aussi les missions annexes, elles donnent des points de capacité.", "en": "Do not rely on the story alone: do the side missions too, they give ability points."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/control-guide-how-to-unlock-and-upgrade-abilities-hra-machine-punch-card-puzzle-solution"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/control-how-to-upgrade-abilities"}
+      ]
+    },
+    {
+      "achievement": "UNLIMITED_ACHIEVEMENT",
+      "tip": {"fr": "L'histoire seule ne suffit pas pour aller vite : fais aussi les missions annexes, elles donnent des points de capacité.", "en": "Do not rely on the story alone: do the side missions too, they give ability points."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/control-guide-how-to-unlock-and-upgrade-abilities-hra-machine-punch-card-puzzle-solution"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/control-how-to-upgrade-abilities"}
       ]
     },
     {

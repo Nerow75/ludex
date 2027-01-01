@@ -74,6 +74,22 @@
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/281934/article/halo-infinite-how-to-find-all-12-skulls-cheats-locations-guide/"},
         {"name": "Pure Xbox", "url": "https://www.purexbox.com/guides/halo-infinite-all-skull-locations"}
       ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_20",
+      "tip": {"fr": "Un passe de combat n'expire jamais : prends ton temps, même si une nouvelle saison commence.", "en": "A battle pass never expires: take your time, even if a new season starts."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/281254/article/halo-infinite-how-to-unlock-samurai-armor-fracture-tenrai-event-guide/"},
+        {"name": "TheXboxHub", "url": "https://www.thexboxhub.com/the-halo-infinite-multiplayer-beta-is-out-now-go-get-it-chief/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_21",
+      "tip": {"fr": "Un passe de combat n'expire jamais : prends ton temps, même si une nouvelle saison commence.", "en": "A battle pass never expires: take your time, even if a new season starts."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/281254/article/halo-infinite-how-to-unlock-samurai-armor-fracture-tenrai-event-guide/"},
+        {"name": "TheXboxHub", "url": "https://www.thexboxhub.com/the-halo-infinite-multiplayer-beta-is-out-now-go-get-it-chief/"}
+      ]
     }
   ]
 }

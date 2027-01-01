@@ -32,6 +32,14 @@
       ]
     },
     {
+      "achievement": "PVE_RUTHLESS",
+      "tip": {"fr": "Vise le niveau 15 avec ta classe avant d'essayer : c'est le niveau conseillé pour cette difficulté.", "en": "Aim for level 15 with your class before trying: that is the recommended level for this difficulty."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/warhammer-40000-space-marine-2-guide-how-to-level-up-fast"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/space-marine-2-requisition/"}
+      ]
+    },
+    {
       "achievement": "PVE_MAX_MELEE",
       "tip": {"fr": "Garde la même arme à chaque mission. Passé un seuil, il lui faut des données d'armurerie pour monter encore.", "en": "Keep the same weapon on every mission. Past a point, it needs Armoury Data to level further."},
       "spoiler": {"fr": "La couleur des données dépend du niveau de menace : vert pour les deux premiers, violet pour le troisième, doré pour Impitoyable. Termine la mission, sinon tu perds tout.", "en": "The data color depends on the threat level: green for the first two, purple for the third, gold for Ruthless. Finish the mission, or you lose it all."},
@@ -47,6 +55,14 @@
       "sources": [
         {"name": "GamingBolt", "url": "https://gamingbolt.com/warhammer-40000-space-marine-2-guide-how-to-level-up-all-weapons"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/space-marine-2-artificer-tier-weapons/"}
+      ]
+    },
+    {
+      "achievement": "PVE_FULL_ARMOR",
+      "tip": {"fr": "Achète les pièces avec les points de réquisition gagnés en mission, dans le menu de l'armure, partie héraldique.", "en": "Buy the parts with the requisition points earned in missions, in the armour menu, heraldry section."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/space-marine-2-requisition/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-earn-100-accolades-and-150-requisition-points-in-space-marine-2/"}
       ]
     }
   ]
