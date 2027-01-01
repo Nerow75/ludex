@@ -10,6 +10,10 @@ Les noms d'objets, de salles et de lieux appartiennent aux éditeurs des jeux. L
 | `813630.json`, `1522870.json` et `unreal.rs` | [joric/supraland](https://github.com/joric/supraland) | domaine public (Unlicense) |
 | `1369630.json` et `ender_lilies.rs` | [ALLIA12/ender-lilies-compass](https://github.com/ALLIA12/ender-lilies-compass) | MIT |
 | `8190.json` et `just_cause.rs` | [KarboniteKream/JC2MapViewer](https://github.com/KarboniteKream/JC2MapViewer) (DerPlaya78), format recoupé avec [happyc0der/panau-completionist](https://github.com/happyc0der/panau-completionist) | LGPL-2.1, MIT |
+| `1623730.json` et `palworld.rs` | [dev-null-sec/palpagos-atlas](https://github.com/dev-null-sec/palpagos-atlas), format recoupé avec [cheahjs/palworld-save-tools](https://github.com/cheahjs/palworld-save-tools) | MIT |
+| `1284190.json` et `planet_crafter.rs` | [fingerskier/PlanetCrafterMap](https://github.com/fingerskier/PlanetCrafterMap) | Apache-2.0, texte dans `../game_maps/LICENCE-APACHE-2.0.txt` |
+| `371660.json` et `far_cry_primal.rs` | [programgames/far-cry-primal-map](https://github.com/programgames/far-cry-primal-map) | MIT |
+| `1245620.json` et `elden_ring.rs` | [agnostos-mods/er-tracker](https://github.com/agnostos-mods/er-tracker), format et places recoupés avec [Corgan/ER-SaveParser](https://github.com/Corgan/ER-SaveParser), numéros de drapeaux de [oayd/err-ar-calculator-map](https://github.com/oayd/err-ar-calculator-map) | GPL-3.0, GPL-3.0, MIT |
 | `kraken.rs` | réécrit depuis [oozextract](https://github.com/lvlvllvlvllvlvl/oozextract) et sa version JavaScript de hogwarts-legacy-save-map | MIT |
 
 Le décodeur d'oozextract est un portage de [ooz](https://github.com/powzix/ooz). Texte de la licence MIT, pour les projets ci-dessus :
@@ -20,6 +24,10 @@ Copyright (c) 2026 Hogwarts Legacy save map contributors
 Copyright (c) 2023 Malin001 (Legilimens, repris par hogwarts-legacy-save-map)
 Copyright (c) 2026 ALLIA12
 Copyright (c) 2026 happyc0der
+Copyright (c) 2026 dev-null-sec (Palpagos Atlas Contributors)
+Copyright (c) 2024 Jun Siang Cheah
+Copyright (c) 2026 programgames
+Copyright (c) 2026 oayd
 Copyright (c) oozextract contributors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy

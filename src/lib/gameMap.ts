@@ -123,10 +123,10 @@ export function startCategories(map: GameMap, kept: string | null): Set<string> 
   return new Set(linked.length > 0 ? linked : keys);
 }
 
-/** Objets demandés par un succès, qui peut viser plusieurs sortes ou une seule zone. */
+/** Objets demandés par un succès, qui peut viser plusieurs sortes, une seule zone ou un seul objet. */
 export function askedBy(map: GameMap, achievement: string): MapPoint[] {
   const links = map.links.filter((l) => l.achievement === achievement);
-  return map.points.filter((p) => links.some((l) => p.category === l.category && (l.zone === null || p.zone === l.zone)));
+  return map.points.filter((p) => links.some((l) => p.category === l.category && (l.zone === null || p.zone === l.zone) && (!l.point || p.id === l.point)));
 }
 
 export function withFound(found: ReadonlySet<string>, points: readonly string[], value: boolean): Set<string> {

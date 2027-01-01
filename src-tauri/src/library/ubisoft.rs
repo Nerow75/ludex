@@ -3,7 +3,7 @@
 //! Le titre vient de la désinstallation Windows (« Uplay Install <id> »).
 
 use super::{Game, Launch, Platform};
-use std::path::Path;
+use std::path::{Path, PathBuf};
 
 fn build(id: &str, dir: &str, display_name: Option<String>) -> Option<Game> {
     let dir = dir.replace('/', "\\");
@@ -17,6 +17,17 @@ fn build(id: &str, dir: &str, display_name: Option<String>) -> Option<Game> {
     let mut game = Game::new(Platform::Ubisoft, id, &title, Launch::Uri(format!("uplay://launch/{id}/0")));
     game.install_dir = Some(dir.to_string());
     Some(game)
+}
+
+/// Dossier d'installation d'Ubisoft Connect.
+pub fn ubisoft_root() -> Option<PathBuf> {
+    #[cfg(windows)]
+    {
+        let key = super::reg::hklm(r"SOFTWARE\WOW6432Node\Ubisoft\Launcher")?;
+        super::reg::string(&key, "InstallDir").filter(|dir| !dir.trim().is_empty()).map(PathBuf::from).filter(|dir| dir.is_absolute())
+    }
+    #[cfg(not(windows))]
+    None
 }
 
 pub fn scan() -> Result<Option<Vec<Game>>, String> {

@@ -83,6 +83,12 @@ pub fn property<'a>(b: &mut Bytes<'a>) -> Option<(String, &'a [u8])> {
     Some((name, b.take(size)?))
 }
 
+/// Le contenu d'une propriété, cherchée parmi celles d'un même niveau.
+pub fn inside<'a>(data: &'a [u8], wanted: &str) -> Option<&'a [u8]> {
+    let mut b = Bytes(data);
+    std::iter::from_fn(|| property(&mut b)).find(|(name, _)| name == wanted).map(|(_, data)| data)
+}
+
 /// « /Game/…/Map.Map:PersistentLevel.Chest5 » donne « map:chest5 » : le jeu change parfois une majuscule.
 fn actor(path: &str) -> Option<String> {
     let (level, name) = path.rsplit_once("PersistentLevel.")?;
@@ -132,6 +138,27 @@ pub mod tests {
         out.extend((s.len() as i32 + 1).to_le_bytes());
         out.extend(s.as_bytes());
         out.push(0);
+    }
+
+    /// `extra` : ce que la sorte de propriété ajoute après sa taille.
+    pub fn put(out: &mut Vec<u8>, name: &str, kind: &str, extra: &[&str], data: &[u8]) {
+        text(out, name);
+        text(out, kind);
+        out.extend((data.len() as i32).to_le_bytes());
+        out.extend([0; 4]);
+        extra.iter().for_each(|e| text(out, e));
+        if kind == "StructProperty" {
+            out.extend([0; 16]);
+        }
+        out.push(0);
+        out.extend(data);
+    }
+
+    pub fn group(parts: &[(&str, &str, &[&str], Vec<u8>)]) -> Vec<u8> {
+        let mut out = Vec::new();
+        parts.iter().for_each(|(name, kind, extra, data)| put(&mut out, name, kind, extra, data));
+        text(&mut out, "None");
+        out
     }
 
     fn list(out: &mut Vec<u8>, name: &str, kind: &str, paths: &[&str]) {

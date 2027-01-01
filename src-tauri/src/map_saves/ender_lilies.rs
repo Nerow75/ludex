@@ -1,7 +1,7 @@
 //! Sauvegardes d'ENDER LILIES (GVAS, Unreal Engine 4) : pour chaque salle, le jeu garde les objets
 //! ramassés et les ennemis vaincus une fois pour toutes, dans cette partie et dans les précédentes.
 
-use super::unreal::{header, property, Bytes};
+use super::unreal::{header, inside, property, Bytes};
 use super::{Details, Progress};
 use std::collections::HashSet;
 
@@ -26,12 +26,6 @@ impl Progress for EnderLilies {
     fn details(&self) -> Details {
         Details { minutes: self.minutes, ..Details::default() }
     }
-}
-
-/// Le contenu d'une propriété, cherchée parmi celles d'un même niveau.
-fn inside<'a>(data: &'a [u8], wanted: &str) -> Option<&'a [u8]> {
-    let mut b = Bytes(data);
-    std::iter::from_fn(|| property(&mut b)).find(|(name, _)| name == wanted).map(|(_, data)| data)
 }
 
 /// Salle, puis une structure dont les listes donnent les objets.
@@ -72,28 +66,7 @@ pub fn read(raw: &[u8]) -> Option<Box<dyn Progress>> {
 #[cfg(test)]
 pub mod tests {
     use super::*;
-    use crate::map_saves::unreal::tests::{start, text};
-
-    /// `extra` : ce que la sorte de propriété ajoute après sa taille.
-    fn put(out: &mut Vec<u8>, name: &str, kind: &str, extra: &[&str], data: &[u8]) {
-        text(out, name);
-        text(out, kind);
-        out.extend((data.len() as i32).to_le_bytes());
-        out.extend([0; 4]);
-        extra.iter().for_each(|e| text(out, e));
-        if kind == "StructProperty" {
-            out.extend([0; 16]);
-        }
-        out.push(0);
-        out.extend(data);
-    }
-
-    fn group(parts: &[(&str, &str, &[&str], Vec<u8>)]) -> Vec<u8> {
-        let mut out = Vec::new();
-        parts.iter().for_each(|(name, kind, extra, data)| put(&mut out, name, kind, extra, data));
-        text(&mut out, "None");
-        out
-    }
+    use crate::map_saves::unreal::tests::{group, put, start, text};
 
     fn map(rooms: &[(&str, &[&str])]) -> Vec<u8> {
         let mut out = vec![0; 4];

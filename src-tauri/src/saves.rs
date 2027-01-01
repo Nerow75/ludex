@@ -470,6 +470,8 @@ pub struct Env {
     pub user_name: Option<String>,
     /// Dossier de Steam (`<root>` des jeux Steam : `userdata` s'y trouve).
     pub steam_root: Option<PathBuf>,
+    /// Dossier d'Ubisoft Connect, qui contient `savegames`.
+    pub ubisoft_root: Option<PathBuf>,
 }
 
 fn env_path(name: &str) -> Option<PathBuf> {
@@ -490,6 +492,7 @@ impl Env {
             win_dir: env_path("WINDIR"),
             user_name: std::env::var("USERNAME").ok().filter(|u| !u.is_empty()),
             steam_root: crate::library::steam_root(),
+            ubisoft_root: crate::library::ubisoft_root(),
             home,
         }
     }
@@ -1222,6 +1225,7 @@ mod tests {
             win_dir: None,
             user_name: Some("Joueur".into()),
             steam_root: Some(dir.join("Steam")),
+            ubisoft_root: None,
             home: Some(home),
         }
     }

@@ -651,6 +651,8 @@ export interface MapLink {
   achievement: string;
   category: string;
   zone: string | null;
+  /** Le seul objet demandé, comme un boss ; absent : toute la sorte. */
+  point?: string | null;
 }
 export interface MapPoint {
   id: string;

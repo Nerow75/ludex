@@ -139,6 +139,11 @@ describe("objets d'un succès", () => {
     expect(ids("NORTH")).toEqual(["d"]);
   });
 
+  it("ne demande qu'un objet quand le succès en nomme un, comme un boss", () => {
+    const one = { ...map, links: [{ achievement: "BOSS", category: "flea", zone: null, point: "b" }] };
+    expect(askedBy(one, "BOSS").map((p) => p.id)).toEqual(["b"]);
+  });
+
   it("réunit les sortes d'un même succès, et rien pour un succès sans carte", () => {
     const all = { ...map, links: [...map.links, { achievement: "FLEAS", category: "relic", zone: null }] };
     expect(askedBy(all, "FLEAS").map((p) => p.id)).toEqual(["a", "b", "c"]);
