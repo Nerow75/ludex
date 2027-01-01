@@ -1,7 +1,7 @@
 {
   "appid": 1285190,
   "game": "Borderlands 4",
-  "checked": "2026-12-28",
+  "checked": "2027-01-01",
   "hidden": {
     "Achievement_20": {"fr": "Muscu et petits biscuits", "en": "Pale Blueberry Dot"},
     "Achievement_21": {"fr": "C'est qui, le patron ?", "en": "Who's the Boss?"},
@@ -55,6 +55,14 @@
       ]
     },
     {
+      "achievement": "Achievement_05",
+      "tip": {"fr": "Six véhicules viennent avec l'histoire. Les quatre autres s'obtiennent en montant quatre personnages différents au niveau 50.", "en": "Six vehicles come with the story. The other four are earned by taking four different characters to level 50."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/borderlands-4-trophy-guide/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-how-to-get-vehicle-complete-guide/"}
+      ]
+    },
+    {
       "achievement": "Achievement_06",
       "tip": {"fr": "Il faut du légendaire partout à la fois, soit neuf emplacements : quatre armes, bouclier, module de classe et le reste. Ne vends pas tes objets orange.", "en": "You need legendaries everywhere at once, nine slots in all: four weapons, shield, class mod and the rest. Don't sell your orange items."},
       "sources": [
@@ -79,6 +87,14 @@
       ]
     },
     {
+      "achievement": "Achievement_09",
+      "tip": {"fr": "Les mines, les bunkers, les foreuses et les grands robots en marche comptent tous. Coche-les sur la carte en passant.", "en": "Mines, bunkers, drill sites and the big walking robots all count. Clear them off the map as you pass by."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/borderlands-4-trophy-guide/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"}
+      ]
+    },
+    {
       "achievement": "Achievement_10",
       "tip": {"fr": "Cet événement apparaît au hasard sur la carte. Regarde-la souvent, et vas-y dès que tu le vois.", "en": "This event shows up at random on the map. Check it often, and go as soon as you see it."},
       "sources": [
@@ -100,6 +116,31 @@
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
         {"name": "S4G", "url": "https://space4games.com/en/games-en/borderlands-4-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_13",
+      "tip": {"fr": "Prends quelques contrats au tableau à chaque passage dans un refuge. Ils avancent tout seuls pendant que tu explores.", "en": "Grab a few contracts from the board every time you visit a safehouse. They progress on their own while you explore."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/borderlands-4-guide-how-to-farm-xp-and-level-up-fast"}
+      ]
+    },
+    {
+      "achievement": "Achievement_18",
+      "tip": {"fr": "Cherche les grands dômes qui apparaissent au hasard. N'en sors pas et ne meurs pas : le boss disparaîtrait.", "en": "Look for the large domes that appear at random. Do not leave or die: the boss would vanish."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-rift-bosses-work-in-borderlands-4/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/borderlands-4-guide-how-to-farm-xp-and-level-up-fast"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_19",
+      "tip": {"fr": "Chaque Arche demande trois fragments de clé, trouvés dans sa région. Il y a trois Arches, donc neuf fragments.", "en": "Each Vault needs three key fragments, found in its region. There are three Vaults, so nine fragments."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/borderlands-4-vault-key-fragments-where-to-find-them-across-kairos/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-vault-key-fragment-locations-complete-guide/"}
       ]
     },
     {

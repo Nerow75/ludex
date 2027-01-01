@@ -1,7 +1,7 @@
 {
   "appid": 2807960,
   "game": "Battlefield 6",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "ACHIEVEMENT16": {"fr": "C'est mon ami et bien plus encore", "en": "End of an Era"},
     "ACHIEVEMENT17": {"fr": "Reconstitution historique", "en": "Efficiency"},
@@ -26,6 +26,54 @@
   },
   "tips": [
     {
+      "achievement": "ACHIEVEMENT07",
+      "tip": {"fr": "Ce sont des plaques d'identification. Elles brillent un peu : regarde dans les pièces à l'écart du chemin.", "en": "These are dog tags. They glint a little: check the rooms off the main path."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/battlefield-6-campaign-collectibles-every-dog-tag-and-the-dino/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-all-campaign-collectibles-complete-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT08",
+      "tip": {"fr": "Ce sont des plaques d'identification. Elles brillent un peu : regarde dans les pièces à l'écart du chemin.", "en": "These are dog tags. They glint a little: check the rooms off the main path."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/battlefield-6-campaign-collectibles-every-dog-tag-and-the-dino/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-all-campaign-collectibles-complete-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT09",
+      "tip": {"fr": "Ce sont des plaques d'identification. Elles brillent un peu : regarde dans les pièces à l'écart du chemin.", "en": "These are dog tags. They glint a little: check the rooms off the main path."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/battlefield-6-campaign-collectibles-every-dog-tag-and-the-dino/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-all-campaign-collectibles-complete-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT10",
+      "tip": {"fr": "Ce sont des plaques d'identification. Elles brillent un peu : regarde dans les pièces à l'écart du chemin.", "en": "These are dog tags. They glint a little: check the rooms off the main path."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/battlefield-6-campaign-collectibles-every-dog-tag-and-the-dino/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-all-campaign-collectibles-complete-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT11",
+      "tip": {"fr": "Il y a 30 plaques dans neuf missions. Le menu de chaque mission dit ce qu'il te manque, et toutes les missions se rejouent.", "en": "There are 30 dog tags in nine missions. Each mission's menu shows what you are missing, and every mission can be replayed."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/battlefield-6-campaign-collectibles-every-dog-tag-and-the-dino/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-all-campaign-collectibles-complete-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT12",
+      "tip": {"fr": "Une seule mission suffit. Finis la campagne, puis rejoue la toute première, l'une des plus simples.", "en": "One mission is enough. Finish the campaign, then replay the very first one, among the easiest."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/battlefield-6-trophy-guide/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-achievements-trophies-complete-guide/"}
+      ]
+    },
+    {
       "achievement": "ACHIEVEMENT16",
       "tip": {"fr": "Première mission. Elle est petite et facile à rater : fouille les pièces avant de partir.", "en": "First mission. It is small and easy to miss: search the rooms before you leave."},
       "sources": [
@@ -36,6 +84,14 @@
     {
       "achievement": "ACHIEVEMENT17",
       "tip": {"fr": "Deuxième mission. Détruis tous ceux que tu croises en chemin, et recharge un point de contrôle s'il en manque.", "en": "Second mission. Destroy every one you pass on the way, and reload a checkpoint if you are short."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/battlefield-6-secret-achievements-every-hidden-task-explained/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-achievements-trophies-complete-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT18",
+      "tip": {"fr": "Ne rate pas le tout début de la mission : les mines sont sur la route du bateau, et tu es à la mitrailleuse.", "en": "Do not miss the very start of the mission: the mines are in the boat's path, and you are on the mounted gun."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/battlefield-6-secret-achievements-every-hidden-task-explained/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-achievements-trophies-complete-guide/"}
@@ -88,6 +144,54 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/battlefield-6-secret-achievements-every-hidden-task-explained/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-achievements-trophies-complete-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT32",
+      "tip": {"fr": "Cherche un serveur Portal rempli de robots, et vérifie que la progression y est activée avant de jouer.", "en": "Look for a Portal server full of bots, and check that progression is enabled there before you play."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-how-to-complete-repair-vehicles-challenges-fast-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/battlefield-6-bot-lobbies-play-against-ai-with-portal/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT40",
+      "tip": {"fr": "Approche l'ennemi par-derrière et exécute-le au corps à corps : c'est ce qui donne sa plaque.", "en": "Approach the enemy from behind and perform a melee takedown: that is what gives you the dog tag."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-how-to-perform-takedowns-complete-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/battlefield-6-redsec-trophies-every-achievement-and-the-fastest-route/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT43",
+      "tip": {"fr": "Ces demandes se gagnent surtout en terminant des missions pendant la partie. Utilise-les dès que tu en as une.", "en": "You mostly earn these call-ins by completing missions during the match. Use them as soon as you have one."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/battlefield-6-redsec-trophies-every-achievement-and-the-fastest-route/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/battlefield-redsec-guide-dos-and-donts-general-tips"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT44",
+      "tip": {"fr": "Fais des missions : elles peuvent donner une carte de véhicule, qui compte comme objet supérieur.", "en": "Do missions: they can reward a vehicle keycard, which counts as a superior item."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/battlefield-6-redsec-trophies-every-achievement-and-the-fastest-route/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/battlefield-redsec-guide-dos-and-donts-general-tips"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT50",
+      "tip": {"fr": "Accepte une mission dès que tu le peux. En allant vite, tu peux en faire plusieurs par partie.", "en": "Accept a mission as soon as you can. If you are quick, you can do several per match."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/battlefield-6-redsec-trophies-every-achievement-and-the-fastest-route/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/battlefield-redsec-guide-dos-and-donts-general-tips"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT51",
+      "tip": {"fr": "Approche l'ennemi par-derrière et exécute-le au corps à corps : c'est ce qui donne sa plaque.", "en": "Approach the enemy from behind and perform a melee takedown: that is what gives you the dog tag."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-how-to-perform-takedowns-complete-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/battlefield-6-redsec-trophies-every-achievement-and-the-fastest-route/"}
       ]
     }
   ]

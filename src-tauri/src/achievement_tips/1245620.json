@@ -1,7 +1,7 @@
 {
   "appid": 1245620,
   "game": "Elden Ring",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "ACH01": {"fr": "Seigneur d'Elden", "en": "Elden Lord"},
     "ACH02": {"fr": "Âge des étoiles", "en": "Age of the Stars"},
@@ -42,6 +42,15 @@
   },
   "tips": [
     {
+      "achievement": "ACH01",
+      "tip": {"fr": "Plusieurs variantes de cette fin comptent toutes. Tu ne vois qu'une fin par partie.", "en": "Several variants of this ending all count. You only see one ending per playthrough."},
+      "spoiler": {"fr": "Les variantes s'appellent Age of Fracture, Age of the Duskborn, Age of Order et Blessing of Despair. Une seule suffit.", "en": "The variants are Age of Fracture, Age of the Duskborn, Age of Order and Blessing of Despair. One is enough."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/every-elden-ring-achievement-and-how-to-get-them/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12474-elden-ring-endings-guide-how-to-get-every-ending"}
+      ]
+    },
+    {
       "achievement": "ACH02",
       "tip": {"fr": "Cette fin vient d'une longue quête annexe. Suis-la jusqu'au bout.", "en": "This ending comes from a long side quest. Follow it to the very end."},
       "spoiler": {"fr": "C'est la quête de Ranni. Elle se termine sous une cathédrale, où tu lui remets son anneau.", "en": "It is Ranni's quest. It ends below a cathedral, where you give her the ring."},
@@ -60,12 +69,38 @@
       ]
     },
     {
+      "achievement": "ACH04",
+      "tip": {"fr": "Un allié peut t'aider, mais il faut d'abord lui parler. Garde des soins : le combat change à mi-vie.", "en": "An ally can help, but you have to talk to them first. Save some healing: the fight changes at half health."},
+      "spoiler": {"fr": "Nepheli Loux est dans une petite pièce, en contrebas de la porte du boss. Parle-lui pour pouvoir l'invoquer. À mi-vie, le boss se greffe une tête de dragon qui crache du feu.", "en": "Nepheli Loux is in a small room, down the path from the boss door. Talk to her to be able to summon her. At half health, the boss grafts on a dragon head that breathes fire."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/289100/article/elden-ring-how-to-beat-godrick-the-grafted-shardbearer-boss-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/elden-ring-how-to-beat-godrick-the-grafted"}
+      ]
+    },
+    {
       "achievement": "ACH05",
       "tip": {"fr": "Ce combat n'est pas ouvert tout de suite. Il faut avancer dans l'histoire ou dans une quête annexe.", "en": "This fight is not open right away. You need to move forward in the story or in a side quest."},
       "spoiler": {"fr": "Atteins le plateau d'Altus ou avance dans la quête de Ranni : un festival commence alors au château de Caelid, et la route vers l'arène s'ouvre.", "en": "Reach the Altus Plateau or move Ranni's quest forward: a festival then starts at the castle in Caelid, and the way to the arena opens."},
       "sources": [
         {"name": "GameCompletion", "url": "https://gamecompletion.net/elden-ring/bosses/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/elden-ring-how-to-complete-redmane-castle"}
+      ]
+    },
+    {
+      "achievement": "ACH06",
+      "tip": {"fr": "Garde tes cendres d'invocation pour la seconde moitié du combat, bien plus dure.", "en": "Save your Spirit Ashes for the second half of the fight, which is much harder."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/290552/article/elden-ring-how-to-beat-morgott-omen-king-shardbearer-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/elden-ring-how-to-beat-morgott-the-omen-king"}
+      ]
+    },
+    {
+      "achievement": "ACH07",
+      "tip": {"fr": "Avant d'avancer, ramasse l'arme posée à l'entrée de l'arène : elle est faite pour ce combat.", "en": "Before you move forward, pick up the weapon at the arena entrance: it is made for this fight."},
+      "spoiler": {"fr": "C'est la lance Serpent-Hunter. Équipe-la, puis invoque la Larme imitatrice : ton double s'en sert aussi.", "en": "It is the Serpent-Hunter great spear. Equip it, then summon the Mimic Tear: your copy uses it too."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/290438/article/elden-ring-how-to-very-easily-beat-rykard-lord-of-blasphemy-shardbearer-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/elden-ring-how-to-defeat-god-devouring-serpent-rykard-lord-of-blasphemy/"}
       ]
     },
     {
@@ -93,6 +128,15 @@
       "sources": [
         {"name": "VGKami", "url": "https://vgkami.com/every-elden-ring-achievement-and-how-to-get-them/"},
         {"name": "GameCompletion", "url": "https://gamecompletion.net/elden-ring/achievements/"}
+      ]
+    },
+    {
+      "achievement": "ACH11",
+      "tip": {"fr": "C'est un combat en deux temps. Garde des soins pour la seconde moitié, la plus violente.", "en": "This fight has two stages. Save healing for the second half, the most brutal one."},
+      "spoiler": {"fr": "À mi-vie, le boss pose sa hache et se bat à mains nues. Ses prises font très mal : garde beaucoup de vie et de la distance.", "en": "At half health, the boss drops his axe and fights bare-handed. His grabs hurt badly: keep your health high and your distance."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/elden-ring-how-to-beat-hoarah-loux-warrior"},
+        {"name": "VGKami", "url": "https://vgkami.com/elden-ring-how-defeat-godfrey-first-elden-lord/"}
       ]
     },
     {
@@ -169,6 +213,25 @@
       ]
     },
     {
+      "achievement": "ACH20",
+      "tip": {"fr": "Un état rare marche très bien ici : le sommeil.", "en": "A rare status works very well here: sleep."},
+      "spoiler": {"fr": "Lance un Sleep Pot sur l'un des deux. Pendant qu'il dort, tu n'as plus qu'un seul ennemi à gérer.", "en": "Throw a Sleep Pot at one of the two. While it sleeps, you only have one enemy to handle."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/319582/article/elden-ring-how-to-easily-beat-the-godskin-duo-skipping-the-most-annoying-boss/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/beat-godskin-duo-elden-ring/"}
+      ]
+    },
+    {
+      "achievement": "ACH21",
+      "tip": {"fr": "Prends une arme qui fait saigner, et sers-toi de ta monture pour traverser l'arène.", "en": "Bring a weapon that causes bleed, and use your mount to cross the arena."},
+      "spoiler": {"fr": "Dans la première moitié, reste près de lui et frappe une de ses chevilles.", "en": "In the first half, stay close and hit one of his ankles."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291402/article/elden-ring-how-to-beat-fire-giant-legendary-boss-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/how-to-beat-the-fire-giant-in-elden-ring/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/elden-ring-how-to-beat-fire-giant"}
+      ]
+    },
+    {
       "achievement": "ACH22",
       "tip": {"fr": "C'est un boss facultatif, sous terre.", "en": "This is an optional underground boss."},
       "spoiler": {"fr": "À Liurnia, prends l'ascenseur du puits de la rivière Ainsel, puis suis la rivière jusqu'au bout.", "en": "In Liurnia, take the Ainsel River Well lift, then follow the river to the end."},
@@ -196,6 +259,16 @@
       ]
     },
     {
+      "achievement": "ACH25",
+      "tip": {"fr": "Un allié t'attend devant la porte, et un marchand vend un objet qui cloue ce boss au sol.", "en": "An ally waits outside the door, and a merchant sells an item that pins this boss to the ground."},
+      "spoiler": {"fr": "Le signe d'invocation du sorcier Rogier est à côté du brouillard. Patches vend l'objet, Margit's Shackle, pour 5 000 runes.", "en": "Sorcerer Rogier's summon sign is next to the fog door. Patches sells the item, Margit's Shackle, for 5,000 runes."},
+      "sources": [
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/elden-ring/how-to-defeat-margit/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/elden-ring-how-to-beat-margit-the-fell-omen"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/288950/article/elden-ring-how-to-beat-margit-the-fell-omen-make-him-much-easier-with-patches/"}
+      ]
+    },
+    {
       "achievement": "ACH26",
       "tip": {"fr": "Il est dans un des grands donjons de la région des lacs.", "en": "It is inside one of the big dungeons in the lake region."},
       "spoiler": {"fr": "C'est l'académie de Raya Lucaria.", "en": "It is the Academy of Raya Lucaria."},
@@ -220,6 +293,23 @@
       "sources": [
         {"name": "GameCompletion", "url": "https://gamecompletion.net/elden-ring/bosses/"},
         {"name": "Player Assist", "url": "https://playerassist.com/beat-magma-wyrm-makar-elden-ring/"}
+      ]
+    },
+    {
+      "achievement": "ACH29",
+      "tip": {"fr": "Ses coups s'annoncent de loin. Invoque tes cendres, et frappe après ses grands gestes.", "en": "His attacks are easy to see coming. Summon your Spirit Ashes, and strike after his big swings."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/290237/article/elden-ring-how-to-beat-godfrey-first-elden-lord-great-enemy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/elden-ring-how-to-beat-godfrey-first-elden-lord"}
+      ]
+    },
+    {
+      "achievement": "ACH30",
+      "tip": {"fr": "Ce combat est sous terre, sous une grande ville.", "en": "This fight is underground, below a large city."},
+      "spoiler": {"fr": "Descends dans le Subterranean Shunning-Grounds, sous Leyndell, la capitale royale.", "en": "Go down into the Subterranean Shunning-Grounds, below Leyndell, Royal Capital."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-to-mohg-in-elden-ring/"},
+        {"name": "VGKami", "url": "https://vgkami.com/every-elden-ring-achievement-and-how-to-get-them/"}
       ]
     },
     {
@@ -259,6 +349,15 @@
       ]
     },
     {
+      "achievement": "ACH35",
+      "tip": {"fr": "Ce combat est au bout d'un manoir, dans la région des lacs.", "en": "This fight is at the end of a manor, in the lake region."},
+      "spoiler": {"fr": "C'est Caria Manor.", "en": "It is Caria Manor."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/elden-ring-how-to-beat-royal-knight-loretta"},
+        {"name": "VGKami", "url": "https://vgkami.com/every-elden-ring-achievement-and-how-to-get-them/"}
+      ]
+    },
+    {
       "achievement": "ACH36",
       "tip": {"fr": "Ce combat donne aussi une arme qui compte pour un autre succès.", "en": "This fight also gives a weapon that counts towards another achievement."},
       "spoiler": {"fr": "Va au bout du grand château du plateau d'Altus. Le boss laisse l'une des neuf armes légendaires.", "en": "Go to the end of the Shaded Castle, on the Altus Plateau. The boss drops one of the nine legendary armaments."},
@@ -268,12 +367,49 @@
       ]
     },
     {
+      "achievement": "ACH37",
+      "tip": {"fr": "Allume tous les feux de la zone pour ouvrir le combat.", "en": "Light every fire in the area to open the fight."},
+      "spoiler": {"fr": "À la rivière Siofra, allume les huit piliers, puis retourne au vieux temple.", "en": "At Siofra River, light the eight pillars, then go back to the old temple."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/289103/article/elden-ring-how-to-find-siofr-river-fight-the-ancestor-spirit-secrets-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/elden-ring-siofra-river-flame-pillars-locations/"}
+      ]
+    },
+    {
       "achievement": "ACH38",
       "tip": {"fr": "Ne saute pas ce combat : il ouvre aussi la route vers une région secrète.", "en": "Don't skip this fight: it also opens the way to a secret region."},
       "spoiler": {"fr": "Va au château au nord des Cimes des Géants. Après le combat, monte prendre la moitié gauche du Médaillon secret de l'Arbre-Sacré.", "en": "Go to the castle north of the Mountaintops of the Giants. After the fight, climb up to take the left half of the Haligtree Secret Medallion."},
       "sources": [
         {"name": "GameCompletion", "url": "https://gamecompletion.net/elden-ring/bosses/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/elden-ring-how-to-complete-castle-sol"}
+      ]
+    },
+    {
+      "achievement": "ACH39",
+      "tip": {"fr": "On t'y invite tôt dans l'aventure, quand tu te reposes à un point de grâce.", "en": "You are invited there early in the adventure, when you rest at a Site of Grace."},
+      "spoiler": {"fr": "Repose-toi à un point de grâce hors de Nécrolimbe, par exemple juste après Margit : Melina te propose de t'y emmener.", "en": "Rest at a Site of Grace outside Limgrave, for example right after Margit: Melina offers to take you there."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/roundtable-hold-elden-ring/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/elden-ring/get-to-roundtable-hold-elden-ring/"}
+      ]
+    },
+    {
+      "achievement": "ACH40",
+      "tip": {"fr": "Battre le boss ne suffit pas : l'objet qu'il laisse doit être réactivé en haut d'une tour.", "en": "Beating the boss is not enough: the item he drops must be reactivated at the top of a tower."},
+      "spoiler": {"fr": "Après Godrick, pars de son château et traverse le pont vers la tour (Divine Tower of Limgrave). Monte tout en haut.", "en": "After Godrick, leave from his castle and cross the bridge to the Divine Tower of Limgrave. Go all the way to the top."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/elden-ring-how-to-activate-godricks-great-rune/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/elden-ring-how-to-use-great-runes"}
+      ]
+    },
+    {
+      "achievement": "ACH41",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "spoiler": {"fr": "C'est juste après le Géant de feu, un boss obligatoire.", "en": "It comes right after the Fire Giant, a required boss."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/every-elden-ring-achievement-and-how-to-get-them/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291402/article/elden-ring-how-to-beat-fire-giant-legendary-boss-guide/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/how-to-beat-the-fire-giant-in-elden-ring/"}
       ]
     }
   ]

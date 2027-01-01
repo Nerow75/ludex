@@ -1,7 +1,7 @@
 {
   "appid": 292030,
   "game": "The Witcher 3: Wild Hunt",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "LILAC": {"fr": "Lilas et groseilles à maquereau", "en": "Lilac and Gooseberries"},
     "FRIEND_IN_NEED": {"fr": "Un ami dans le besoin", "en": "A Friend in Need"},
@@ -220,6 +220,14 @@
       ]
     },
     {
+      "achievement": "POWER_OVERWHELMING",
+      "tip": {"fr": "Fais-le dans la toute première région, White Orchard : ses cinq sites doivent être activés en moins de 30 minutes, à la suite.", "en": "Do it in the very first region, White Orchard: its five places must be activated within 30 minutes, one after the other."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/power-overwhelming-trophy-guide-the-witcher-3-wild-hunt-remastered/"}
+      ]
+    },
+    {
       "achievement": "BRAWL_MASTER",
       "missable": true,
       "tip": {"fr": "Chaque région a sa suite de combats. Sauvegarde avant chacun : une défaite n'est pas toujours rattrapable.", "en": "Each region has its own chain of fights. Save before each one: a loss cannot always be undone."},
@@ -235,6 +243,14 @@
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
         {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "MUNCHKIN",
+      "tip": {"fr": "Fais les quêtes principales et les contrats quand ils sont à ton niveau. Trop en retard, ils ne rapportent presque plus rien.", "en": "Do main quests and contracts while they match your level. Left too late, they are worth almost nothing."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-how-to-level-up-fast/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-level-up-guide-xp-sources-level-cap/"}
       ]
     },
     {
@@ -259,6 +275,14 @@
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
         {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "ASHES_TO_ASHES",
+      "tip": {"fr": "Le contrat s'appelle « Doors Slamming Shut ». Il est à Novigrad et conseillé au niveau 24.", "en": "The contract is called \"Doors Slamming Shut\". It is in Novigrad and recommended for level 24."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-contract-locations-in-the-witcher-3-wild-hunt/"}
       ]
     },
     {
@@ -314,6 +338,16 @@
       ]
     },
     {
+      "achievement": "EP1_10",
+      "missable": true,
+      "tip": {"fr": "Presque tout s'achète chez le marchand d'Ophir. La selle se gagne en battant ce marchand à la course : sauvegarde avant, perdre te la fait rater.", "en": "Almost everything is sold by the Ofieri merchant. The saddle is won by beating him in a race: save first, because losing makes you miss it."},
+      "spoiler": {"fr": "Il est à Upper Mill. Achète-lui aussi le schéma du sabre : il lance la chasse au trésor qui donne les schémas de l'armure.", "en": "He is at Upper Mill. Also buy the saber diagram from him: it starts the treasure hunt that leads to the armor diagrams."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-all-ofieri-gear-locations/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-all-ofieri-gear-locations/"}
+      ]
+    },
+    {
       "achievement": "EP2_1",
       "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
       "sources": [
@@ -340,10 +374,63 @@
       ]
     },
     {
+      "achievement": "EP2_4",
+      "missable": true,
+      "tip": {"fr": "Garde une sauvegarde avant le tournoi. Chaque épreuve doit être gagnée sans la moindre faute.", "en": "Keep a save from before the tourney. Every event must be won without a single mistake."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "EP2_5",
+      "tip": {"fr": "Il faut montrer cinq vertus : bravoure, honneur, sagesse, générosité et compassion. Chacune se prouve par un choix dans une quête de l'extension.", "en": "You must show five virtues: valor, honor, wisdom, generosity and compassion. Each one is proven by a choice in a quest of the expansion."},
+      "spoiler": {"fr": "La quête « There Can Be Only One » les suit. Des choix faits avant de la prendre peuvent déjà compter.", "en": "The quest \"There Can Be Only One\" tracks them. Choices made before you take it can already count."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/56915/article/witcher-3-blood-and-wine-aerondight-best-swords-guide/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-how-to-get-aerondight-there-can-be-only-one-quest/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-aerondight-the-witcher-3/"}
+      ]
+    },
+    {
+      "achievement": "EP2_6",
+      "tip": {"fr": "Le domaine t'est donné par l'histoire. Parle au majordome pour chaque amélioration, et garde de l'argent : tout compris, c'est cher.", "en": "The estate is given to you by the story. Talk to the majordomo for each upgrade, and save money: in total, it is expensive."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/56345/article/witcher-3-blood-wine-corvo-bianco-vineyard-upgrades-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "EP2_7",
+      "tip": {"fr": "Un forgeron grand maître, dans la grande ville de l'extension, te lance sur les chasses au trésor de chaque école.", "en": "A grandmaster smith, in the expansion's main city, starts you on the treasure hunts for each school."},
+      "spoiler": {"fr": "Il tient boutique à Beauclair. Parle-lui de son métier pour recevoir les quêtes.", "en": "His shop is in Beauclair. Ask about his craft to receive the quests."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/56594/article/witcher-3-blood-wine-grandmaster-smith-location-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/grandmaster-armor-the-witcher-3/"}
+      ]
+    },
+    {
+      "achievement": "EP2_8",
+      "tip": {"fr": "Une quête de gwynt de l'extension marque sur ta carte tous les joueurs qui ont ces cartes.", "en": "A gwent quest in the expansion marks every player who holds these cards on your map."},
+      "spoiler": {"fr": "C'est « Gwent: Never Fear, Skellige's Here ».", "en": "It is \"Gwent: Never Fear, Skellige's Here\"."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/58550/article/witcher-3-blood-wine-best-skellige-gwent-card-locations/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-best-skellige-gwent-deck/"}
+      ]
+    },
+    {
       "achievement": "EP2_10",
       "tip": {"fr": "Il faut une tenue de grand maître complète, toutes les pièces d'une même école, portée d'un coup.", "en": "You need a complete grandmaster set, every piece from the same school, worn at once."},
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "EP2_11",
+      "tip": {"fr": "Une lettre, reçue au début de l'extension, lance la quête qui débloque les mutations.", "en": "A letter, received early in the expansion, starts the quest that unlocks mutations."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/56309/article/witcher-3-blood-wine-dlc-exclusive-mutations/"},
         {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
       ]
     },

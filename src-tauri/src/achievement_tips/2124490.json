@@ -1,7 +1,7 @@
 {
   "appid": 2124490,
   "game": "SILENT HILL 2",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "TryToLeaveObservationDeck": {"fr": "Sans retour", "en": "No Turning Back Now"},
     "ReachSilentHill": {"fr": "Bon séjour !", "en": "Enjoy Your Stay"},
@@ -59,6 +59,15 @@
       ]
     },
     {
+      "achievement": "DefeatPyramidHead",
+      "tip": {"fr": "Un ennemi trop fort te barre la route. Garde tes distances et tiens jusqu'à ce que le combat s'arrête.", "en": "An enemy that is too strong blocks your way. Keep your distance and hold on until the fight ends."},
+      "spoiler": {"fr": "C'est Pyramid Head. Au bout d'un moment, une sirène retentit : il s'en va et la porte s'ouvre.", "en": "It is Pyramid Head. After a while, a siren sounds: he leaves and the door opens."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/512395/article/silent-hill-2-remake-pyramid-head-boss-fight-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/silent-hill-2-blue-creek-apartments-walkthrough-all-collectibles-glimpses-of-the-past-strange-photos"}
+      ]
+    },
+    {
       "achievement": "SH3Reference",
       "missable": true,
       "tip": {"fr": "La chambre ne livre rien à ta première visite. Reviens-y plus tard, quand l'histoire te ramène dans le quartier.", "en": "The room gives nothing on your first visit. Come back later, when the story returns you to the area."},
@@ -79,6 +88,31 @@
       ]
     },
     {
+      "achievement": "DefeatFleshLip",
+      "tip": {"fr": "Attaque ce boss de loin, au pistolet. Il descend du plafond à mi-combat et charge alors vers toi.", "en": "Attack this boss from afar, with the handgun. It comes down from the ceiling midway and then charges at you."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/513003/article/silent-hill-2-remake-flesh-lip-boss-fight-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/silent-hill-2-brookhaven-hospital-walkthrough-all-collectibles-memos-glimpses-of-the-past-strange-photos"}
+      ]
+    },
+    {
+      "achievement": "DefeatAbstractDaddy",
+      "tip": {"fr": "Ce boss te poursuit et cherche à t'attraper. Prends de l'avance, puis retourne-toi pour tirer au fusil.", "en": "This boss chases you and tries to grab you. Get ahead, then turn around and fire your shotgun or rifle."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/513765/article/silent-hill-2-remake-abstract-daddy-boss-fight-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/silent-hill-2-toluca-prison-walkthrough-all-collectibles-memos-glimpses-of-the-past-strange-photos"}
+      ]
+    },
+    {
+      "achievement": "DefeatEddy",
+      "tip": {"fr": "Il tire fort : mets-toi à couvert, et écoute pour savoir d'où il vient.", "en": "He hits hard with his gun: stay in cover, and listen to know where he is."},
+      "spoiler": {"fr": "Les carcasses suspendues te protègent de son revolver.", "en": "The hanging carcasses protect you from his revolver."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/513767/article/silent-hill-2-remake-eddie-boss-fight-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/silent-hill-2-labyrinth-walkthrough-all-collectibles-glimpses-of-the-past-strange-photos"}
+      ]
+    },
+    {
       "achievement": "InteractWithBread",
       "missable": true,
       "tip": {"fr": "Cherche-le dans la cuisine, vers la fin du jeu.", "en": "Look for it in the kitchen, late in the game."},
@@ -86,6 +120,23 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/silent-hill-2-trophy-guide-how-to-get-the-platinum"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/513925/article/silent-hill-2-remake-its-bread-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "DefeatPyramidHeadTwins",
+      "tip": {"fr": "Arrive avec des munitions pour le fusil de chasse et reste loin : c'est un combat à distance.", "en": "Arrive with hunting rifle ammo and stay far away: this is a ranged fight."},
+      "spoiler": {"fr": "Ils sont deux, avec des lances. Ils les jettent parfois : esquive, puis tire.", "en": "There are two of them, with spears. They sometimes throw them: dodge, then shoot."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/514023/article/silent-hill-2-remake-dual-pyramid-heads-boss-fight-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/silent-hill-2-lakeview-hotel-walkthrough-all-collectibles-memos-strange-photos-glimpses-of-the-past"}
+      ]
+    },
+    {
+      "achievement": "DefeatBossMary",
+      "tip": {"fr": "C'est le dernier combat : tu peux y vider toutes tes munitions. Garde tes distances et esquive quand elle approche.", "en": "This is the last fight: you can use up all your ammo. Keep your distance and dodge when she gets close."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/514024/article/silent-hill-2-remake-final-boss-fight-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/silent-hill-2-lakeview-hotel-walkthrough-all-collectibles-memos-strange-photos-glimpses-of-the-past"}
       ]
     },
     {
@@ -152,6 +203,15 @@
       ]
     },
     {
+      "achievement": "CompleteNewGamePlus",
+      "tip": {"fr": "La Nouvelle partie + s'ouvre après ta première fin. Certaines fins n'existent que là : vises-en une en même temps.", "en": "New Game Plus opens after your first ending. Some endings only exist there: aim for one at the same time."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/silent-hill-2-new-gameplus-how-to-start-and-what-carries-over-in-new-gameplus"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/new-game-plus-in-silent-hill-2/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/511742/article/how-long-is-silent-hill-2-remake/"}
+      ]
+    },
+    {
       "achievement": "RadioSilence",
       "tip": {"fr": "Tu es obligé de ramasser la radio. Ouvre aussitôt l'inventaire et éteins-la, puis n'y touche plus.", "en": "You have to pick the radio up. Open the inventory right away, switch it off, and leave it alone."},
       "sources": [
@@ -160,11 +220,29 @@
       ]
     },
     {
+      "achievement": "UseAllWeapons",
+      "missable": true,
+      "tip": {"fr": "La planche et le tuyau viennent avec l'histoire. Les trois armes à feu, non : avance trop et tu ne peux plus revenir les chercher.", "en": "The plank and the pipe come with the story. The three firearms do not: go too far and you cannot return for them."},
+      "spoiler": {"fr": "Pistolet : Wood Side, appartement 217, dans un chariot rouge. Fusil à pompe : vestiaire des femmes, à l'étage de l'hôpital. Fusil de chasse : armurerie de la prison.", "en": "Handgun: Wood Side, apartment 217, in a red cart. Shotgun: women's locker room, on the hospital's upper floor. Hunting rifle: the prison armory."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/silent-hill-2-remake-guide-all-weapon-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/512203/article/silent-hill-2-how-to-get-all-guns-special-weapons/"}
+      ]
+    },
+    {
       "achievement": "FindPhotos",
       "tip": {"fr": "Elles comptent seulement dans une même partie : repars d'une liste et coche-les au fur et à mesure.", "en": "They only count within one playthrough: work from a list and tick them off as you go."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/silent-hill-2-all-strange-photos-locations"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/514410/article/silent-hill-2-remake-all-strange-photo-locations-pieces-unarranged-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FastAsFog",
+      "tip": {"fr": "Une première partie dure plutôt 15 heures. Garde ce succès pour la suivante, quand tu connais la route et les énigmes.", "en": "A first playthrough takes around 15 hours. Save this one for the next, once you know the route and the puzzles."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/511742/article/how-long-is-silent-hill-2-remake/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-long-silent-hill-2-remake/"}
       ]
     },
     {
