@@ -1,0 +1,175 @@
+{
+  "appid": 1551980,
+  "game": "Clive Barker's Hellraiser: Revival",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_WE_HAVE_SUCH_SIGHTS_TO_SHOW": {"fr": "Nous avons de tels sites à vous montrer", "en": "We Have Such Sights to Show You"},
+    "ACH_WHATS_IN_THE_BOX": {"fr": "Qu'y a-t-il dans la boîte !?", "en": "What's in the Box?!"},
+    "ACH_PUZZLE_ME_THIS": {"fr": "Méninges à trois", "en": "Puzzle Me This"},
+    "ACH_NOT_LEAVING_US_SO_SOON": {"fr": "Vous partez déjà ?", "en": "Not Leaving Us so Soon, Are You?"},
+    "ACH_NO_TEARS_PLEASE_ITS_A_WASTE": {"fr": "C'est un gaspillage de bonnes souffrances", "en": "A Waste of Good Suffering"},
+    "ACH_NO_TIME_FOR_ARGUMENT": {"fr": "Pas le temps de discuter", "en": "No Time for Argument"},
+    "ACH_NOT_EVEN_IP": {"fr": "Même pas IP", "en": "Not Even IP"},
+    "ACH_I_BANISH_THEE": {"fr": "Soyez bannis !", "en": "I Banish Thee!"},
+    "ACH_DREAMS_ARE_FLEETING_ONLY": {"fr": "Seuls les cauchemars sont éternels !", "en": "Only Nightmares Last Forever!"},
+    "ACH_WITH_GREAT_POWER": {"fr": "Un grand pouvoir...", "en": "With Great Power"},
+    "ACH_A_QUIET_PLACE": {"fr": "Respecter leur repos", "en": "A Quiet Place"},
+    "ACH_BURN_OH_SUCH_A_LIMITED": {"fr": "Brûler ? Quel manque d'imagination !", "en": "Burn? Oh, Such a Limited Imagination!"},
+    "ACH_RUN_AIDAN_RUN": {"fr": "Cours, Aidan, cours !", "en": "Run, Aidan, Run!"},
+    "ACH_DEMONS_TO_SOME_ANGELS_TO": {"fr": "Des démons pour certains, des anges pour d'autres...", "en": "Demons to Some, Angels to Others..."},
+    "ACH_EXPLORERS_IN_THE_FURTHER": {"fr": "Aux confins de l'expérience", "en": "The Further Regions of Experience"},
+    "ACH_NO_LIFE_IN_THE_VOID_ONLY": {"fr": "Seule la mort existe dans le néant", "en": "No Life in the Void, Only Death"},
+    "ACH_WELCOME_TO_OBLIVION": {"fr": "Bienvenue dans l'oubli", "en": "Welcome to Oblivion"},
+    "ACH_EVERY_DROP_OF_BLOOD": {"fr": "Chaque goutte de sang que vous renversez...", "en": "Every Drop of Blood You Spill..."},
+    "ACH_PUTS_MORE_FLESH_ON_MY_BONES": {"fr": "... met plus de chair sur mes os.", "en": "Puts More Flesh on My Bones"},
+    "ACH_COME_TO_DADDY": {"fr": "Viens voir papa", "en": "Come to Daddy"},
+    "ACH_STICKS_AND_STONES": {"fr": "Bâtons et cailloux", "en": "Sticks and Stones"},
+    "ACH_RED_DEAD_DAMNATION": {"fr": "Red Dead Damnation", "en": "Red Dead Damnation"},
+    "ACH_PYROMANIAC": {"fr": "Pyromane", "en": "Pyromaniac"},
+    "ACH_HEART_ON_FIRE": {"fr": "Passion ardente", "en": "Heart on Fire"},
+    "ACH_I_CAN_DO_THIS_ALL_DAY": {"fr": "Je pourrais faire ça toute la journée", "en": "I Can Do This All Day"},
+    "ACH_SO_MUCH_FOR_THE_CAT_AND": {"fr": "Tant pis pour le jeu du chat et de la souris", "en": "So Much for the Cat and Mouse Shtick"},
+    "ACH_UNLIMITED_POWER": {"fr": "Puissance illimitée !", "en": "Unlimited Power!"},
+    "ACH_IN_THE_LAND_OF_THE_PIG": {"fr": "Au pays des cochons, le boucher est le roi", "en": "In the Land of the Pig, the Butcher is King"},
+    "ACH_NO_MERCY": {"fr": "Sans pitié", "en": "No Mercy"},
+    "ACH_COME_HERE_DAMN_YOU": {"fr": "Viens ici, bon sang, je veux te toucher", "en": "Come Here, Damn You, I Want to Touch You"},
+    "ACH_GO_TO_HELL": {"fr": "Va au diable !", "en": "Go to Hell!"},
+    "ACH_TEAR_YOUR_SOUL_APART": {"fr": "Nous allons déchirer votre âme", "en": "Tear Your Soul Apart"},
+    "ACH_EXPERIENCE_BEYOND_LIMITS": {"fr": "Une expérience au-delà des limites", "en": "Experience Beyond Limits"},
+    "ACH_HUMAN_AFTER_ALL": {"fr": "Humain, après tout", "en": "Human After All"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_WHATRE_YA_BUYIN",
+      "missable": true,
+      "tip": {"fr": "Fais-le dès la toute première boutique : sur PS5 au moins, le compteur peut se bloquer ensuite. Sauvegarde à la main juste avant, vends tout ce que tu portes, puis dépense l'argent. Recharge si le succès ne vient pas.", "en": "Do it at the very first shop: on PS5 at least, the counter can stop working afterwards. Save manually right before, sell everything you carry, then spend the money. Reload if the achievement doesn't unlock."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/hellraiser-revival-how-to-unlock-the-what-re-ya-buyin-trophy-missable/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-collectable-locations-in-clive-barkers-hellraiser-revival/"}
+      ]
+    },
+    {
+      "achievement": "ACH_WHATRE_YA_SELLIN",
+      "missable": true,
+      "tip": {"fr": "Comme pour les achats, vise la toute première boutique, car le suivi peut se bloquer ensuite. Sauvegarde à la main, vends tes objets, rachète-les et revends-les jusqu'à 999 pièces gagnées.", "en": "As with purchases, aim for the very first shop, because tracking can stop working afterwards. Save manually, sell your items, buy them back and sell them again until you have earned 999 coins."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-unlock-every-trophy-and-achievement-in-hellraiser-revival/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-collectable-locations-in-clive-barkers-hellraiser-revival/"}
+      ]
+    },
+    {
+      "achievement": "ACH_A_QUIET_PLACE",
+      "missable": true,
+      "tip": {"fr": "Fais une sauvegarde manuelle au début de ce passage et recharge dès qu'on te repère. Avance accroupi, d'un buisson à l'autre, et ne lance aucun objet.", "en": "Make a manual save at the start of this section and reload as soon as you are spotted. Move crouched, from bush to bush, and don't throw any object."},
+      "spoiler": {"fr": "Il faut aller chercher la clé de la remise puis la pièce du portail, et revenir à la sortie. Au retour, Charlotte patrouille : suis-la de loin et attends qu'elle s'éloigne avant de traverser.", "en": "You have to fetch the shed key, then the gate piece, and come back to the exit. On the way back, Charlotte is patrolling: follow her from afar and wait until she walks away before crossing."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/hellraiser-revival-how-to-unlock-the-a-quiet-place-trophy/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-collectable-locations-in-clive-barkers-hellraiser-revival/"}
+      ]
+    },
+    {
+      "achievement": "ACH_RED_DEAD_DAMNATION",
+      "missable": true,
+      "tip": {"fr": "Il y a neuf bouteilles à toucher : viens avec assez de balles et sauvegarde à la main avant de commencer.", "en": "There are nine bottles to hit: come with enough bullets and save manually before you start."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-unlock-every-trophy-and-achievement-in-hellraiser-revival/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-collectable-locations-in-clive-barkers-hellraiser-revival/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CODEBREAKER",
+      "tip": {"fr": "Cinq serrures suffisent sur la dizaine du jeu. L'indice est toujours dans une pièce voisine, et tu peux taper un code sans avoir trouvé cet indice.", "en": "Five locks are enough out of the ten or so in the game. The clue is always in a nearby room, and you can type a code without having found that clue."},
+      "spoiler": {"fr": "Dans l'ordre de l'histoire : 9901 (ou 0199) pour l'armoire du couloir aux tableaux, 9606 pour le coffre de la maison du cimetière, 1966 à l'étage du manoir, 1952 dans le club, puis 1923 dans les pièces privées.", "en": "In story order: 9901 (or 0199) for the cabinet in the hallway with paintings, 9606 for the safe in the graveyard house, 1966 upstairs in the mansion, 1952 in the club, then 1923 in the private rooms."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/hellraiser-revival-every-keypad-code-and-where-to-find-it/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-collectable-locations-in-clive-barkers-hellraiser-revival/"}
+      ]
+    },
+    {
+      "achievement": "ACH_GUNS_LOTS_OF_GUNS",
+      "missable": true,
+      "tip": {"fr": "Il y en a cinq, et le jeu n'a pas de choix de chapitre : prends chacune quand tu passes à côté. Deux s'achètent à la boutique, garde environ 750 pièces pour elles.", "en": "There are five, and the game has no chapter select: grab each one as you pass it. Two are sold at the shop, so keep about 750 coins for them."},
+      "spoiler": {"fr": "Le pistolet est sur ta route. Le fusil à pompe est sur le corps à côté de toi quand tu tombes au cimetière. La mitraillette est dans un coffre en haut du manoir : bouton gauche une fois, puis bouton du haut quatre fois. Le revolver se vend dans la deuxième boutique, le fusil d'assaut dans la troisième.", "en": "The pistol is on your path. The shotgun is on the body beside you when you fall into the graveyard. The SMG is in a safe at the top of the mansion: left switch once, then top switch four times. The revolver is sold at the second shop, the assault rifle at the third."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/hellraiser-revival-firearm-locations-for-the-guns-lots-of-guns-trophy/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-collectable-locations-in-clive-barkers-hellraiser-revival/"}
+      ]
+    },
+    {
+      "achievement": "ACH_LORD_OF_WAR",
+      "missable": true,
+      "tip": {"fr": "Choisis la mitraillette : une bonne partie de ses améliorations se trouve dans les niveaux, tu dépenses donc moins. Il faut aussi toutes les équiper.", "en": "Choose the SMG: a good part of its upgrades can be found in the levels, so you spend less. You also have to equip them all."},
+      "spoiler": {"fr": "Linear Compensator : armoire à crocheter en bas du puits. Laser Pointer : armoire à code du club (1952). Skeletonized Bolt Carrier : mallette derrière le bar du club. Le reste s'achète à la boutique.", "en": "Linear Compensator: lockpick cabinet at the bottom of the well. Laser Pointer: keypad cabinet in the club (1952). Skeletonized Bolt Carrier: case behind the club bar. The rest is sold at the shop."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/hellraiser-revival-how-to-unlock-the-lord-of-war-trophy-with-the-smg/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-collectable-locations-in-clive-barkers-hellraiser-revival/"}
+      ]
+    },
+    {
+      "achievement": "ACH_LIBRARIAN",
+      "missable": true,
+      "tip": {"fr": "Il y a douze recettes. Deux arrivent toutes seules, les dix autres s'achètent à la boutique pour 1 660 pièces en tout. Le stock change avec l'histoire : repasse à chaque nouvelle boutique.", "en": "There are twelve recipes. Two come on their own, the other ten are sold at the shop for 1,660 coins in total. The stock changes with the story: check every new shop."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/hellraiser-revival-all-12-crafting-recipe-locations-for-the-librarian-trophy/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-collectable-locations-in-clive-barkers-hellraiser-revival/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ARTIFICER",
+      "missable": true,
+      "tip": {"fr": "Il faut les douze recettes, puis fabriquer chaque objet au moins une fois. Fais-le dès qu'une recette arrive et coche ta propre liste : le jeu n'est pas fiable pour dire ce qui est déjà fait.", "en": "You need all twelve recipes, then craft each item at least once. Do it as soon as a recipe comes in and tick your own list: the game is not reliable at showing what is already done."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-unlock-every-trophy-and-achievement-in-hellraiser-revival/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-collectable-locations-in-clive-barkers-hellraiser-revival/"}
+      ]
+    },
+    {
+      "achievement": "ACH_TRICKSHOT",
+      "missable": true,
+      "tip": {"fr": "Le plus simple est le fusil d'assaut avec l'amélioration AP Rounds, vendue 180 pièces : la balle traverse le premier ennemi. Attire un groupe, aligne-les et tire.", "en": "The easiest way is the assault rifle with the AP Rounds upgrade, sold for 180 coins: the bullet goes through the first enemy. Draw a group, line them up and shoot."},
+      "spoiler": {"fr": "Le bon endroit est le bar du club. Après avoir ramassé le cheval de bois et ouvert la porte, plusieurs cultistes peu résistants te foncent dessus.", "en": "The right spot is the club bar. After picking up the Hobby Horse and opening the door, several weak cultists rush at you."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/hellraiser-revival-how-to-unlock-the-trickshot-trophy/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-collectable-locations-in-clive-barkers-hellraiser-revival/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ELECTROSHOCK_THERAPY",
+      "tip": {"fr": "Une flaque électrifiée suffit. Pour ne rien perdre, dépasse-la d'abord, sauvegarde plus loin, puis reviens marcher dedans.", "en": "An electrified puddle is enough. To lose nothing, get past it first, save further on, then come back and walk into it."},
+      "spoiler": {"fr": "La première est dans le couloir inondé pendant la fuite devant Charlotte, quand l'objectif te demande de te mettre à l'abri.", "en": "The first one is in the flooded corridor while you flee from Charlotte, when the objective tells you to get to safety."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/hellraiser-revival-how-to-unlock-the-electro-shock-therapy-trophy/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-collectable-locations-in-clive-barkers-hellraiser-revival/"}
+      ]
+    },
+    {
+      "achievement": "ACH_PORTABLE_GUILLOTINE",
+      "missable": true,
+      "tip": {"fr": "Affaiblis l'ennemi jusqu'à ce qu'il brille en bleu, puis frappe à la tête avec une lame. Les trois têtes doivent tomber avec la même arme, sans qu'elle casse : garde-la pour ces coups-là.", "en": "Weaken the enemy until it glows blue, then strike its head with a blade. All three heads must fall to the same weapon without it breaking: save it for those blows."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/hellraiser-revival-how-to-unlock-the-portable-guillotine-trophy/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-collectable-locations-in-clive-barkers-hellraiser-revival/"}
+      ]
+    },
+    {
+      "achievement": "ACH_THERE_ARE_NO_LIMITS",
+      "missable": true,
+      "tip": {"fr": "Il y en a cinq, répartis sur plusieurs passages dans le Dédale. On ne revient pas en arrière : sauvegarde à la main avant chaque sortie. Chacun augmente aussi ta vie.", "en": "There are five, spread over several visits to the Labyrinth. You can't go back: save manually before each exit. Each one also raises your health."},
+      "spoiler": {"fr": "1 : après le premier piège en losange, à droite par le trou sanglant. 2 : à gauche jusqu'au cul-de-sac, puis demi-tour et à droite. 3 : salle des escaliers mobiles, avec les cubes et le feu. 4 : sur le chemin après la Sœur de Miséricorde. 5 : derrière la porte peinte à reconstituer.", "en": "1: after the first diamond trap, right through the bloody hole. 2: left to the dead end, then turn back and go right. 3: moving staircase room, with the cubes and the fire. 4: on the path after the Sister of Mercy. 5: behind the painted door you have to piece together."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/hellraiser-revival-all-5-pain-pillar-locations-there-are-no-limits-trophy/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-collectable-locations-in-clive-barkers-hellraiser-revival/"}
+      ]
+    },
+    {
+      "achievement": "ACH_PAIN_AND_PLEASURE",
+      "missable": true,
+      "tip": {"fr": "Il y en a cinq, et aucun retour en arrière n'est possible : sauvegarde à la main avant chaque sortie du Dédale. Chacun augmente ta jauge de Souffrance.", "en": "There are five, and there is no going back: save manually before each Labyrinth exit. Each one raises your Suffering gauge."},
+      "spoiler": {"fr": "1 : après le plafond qui descend, à gauche vers la lumière rouge. 2 : fais demi-tour juste avant les arches. 3 : sur le chemin après Charlotte. 4 : tourne les sections octogonales, il est sur la troisième. 5 : salle du rayon, lance la flamme sur le bloc de droite puis déplace-le.", "en": "1: after the lowering ceiling, left towards the red light. 2: turn back right before the arches. 3: on the path after Charlotte. 4: rotate the octagonal sections, it is on the third one. 5: beam room, shoot the flame at the block on the right, then move it."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/clive-barker-s-hellraiser-revival-all-5-suffering-pillar-locations/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-collectable-locations-in-clive-barkers-hellraiser-revival/"}
+      ]
+    }
+  ]
+}

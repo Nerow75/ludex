@@ -1,0 +1,42 @@
+{
+  "appid": 490110,
+  "game": "The Precinct",
+  "checked": "2027-01-01",
+  "hidden": {
+    "AchievementId_CompleteFirstShift": {"fr": "Débuts prometteurs", "en": "Thrown in the Deep End"},
+    "AchievementId_CompleteAugustGang": {"fr": "Nettoyage de rues", "en": "Cleaning the Streets"},
+    "AchievementId_CompleteCrimsonSerpents": {"fr": "Du rififi à Chinatown", "en": "Big Trouble in Chinatown"},
+    "AchievementId_CompleteJawheads": {"fr": "Au trou, les punks", "en": "Unlucky, Punk"},
+    "AchievementId_CompleteKellySavedPlayer": {"fr": "Partenaire fiable", "en": "Partner in Law"},
+    "AchievementId_CompleteMainStory": {"fr": "Les dessous de l'ACPD", "en": "The Secrets of the ACPD"}
+  },
+  "tips": [
+    {
+      "achievement": "AchievementId_OpenFirstStash",
+      "tip": {"fr": "Ils sont enfermés dans des mallettes à code, dans toute la ville et parfois sur les toits. L'indice du code est tout près.", "en": "They are locked in briefcases with a code, all over the city and sometimes on rooftops. The clue to the code is close by."},
+      "spoiler": {"fr": "À Brookhaven, derrière le prêteur sur gages : le code est 1009.", "en": "In Brookhaven, behind the pawn shop: the code is 1009."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/where-to-find-all-artifacts-in-the-precinct/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/the-precinct-all-20-artifact-safebox-and-safe-codes/"}
+      ]
+    },
+    {
+      "achievement": "AchievementId_OpenAllStashes",
+      "tip": {"fr": "Chaque mallette a son propre code, donné par un indice à côté. Pense à monter sur les toits avec les échelles.", "en": "Each briefcase has its own code, given by a clue next to it. Remember to climb onto rooftops with the ladders."},
+      "spoiler": {"fr": "Codes : Brookhaven 1009, Chinatown 1525, Springwood sud 1999, Ramona 1122, Bayside Strip nord 5432 et sud 2300, Serenity Park 1978, Little Italy 2580, Boddicker Yard 1524, Jonasville 2467, Warhurst 9111, Carver Port 2421, Dutch Exchange 1230.", "en": "Codes: Brookhaven 1009, Chinatown 1525, Springwood South 1999, Ramona 1122, Bayside Strip North 5432 and South 2300, Serenity Park 1978, Little Italy 2580, Boddicker Yard 1524, Jonasville 2467, Warhurst 9111, Carver Port 2421, Dutch Exchange 1230."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/where-to-find-all-artifacts-in-the-precinct/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/the-precinct-all-20-artifact-safebox-and-safe-codes/"}
+      ]
+    },
+    {
+      "achievement": "AchievementId_FindAllRareVehicles",
+      "tip": {"fr": "Il y en a dix, toujours garées au même endroit : elles y reviennent chaque jour. Monte dedans et roule un peu pour qu'elles comptent.", "en": "There are ten, always parked in the same spot: they come back there every day. Get in and drive a little for them to count."},
+      "spoiler": {"fr": "Brookhaven, Ramona South, Richbury South, Portalo Hill, South Shore, Little Italy, Shermer Court et Sunnyside en ont une chacun. Regarde sous les toits de tôle et entre les conteneurs.", "en": "Brookhaven, Ramona South, Richbury South, Portalo Hill, South Shore, Little Italy, Shermer Court and Sunnyside have one each. Look under metal sheet roofs and between shipping containers."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/all-rare-vehicles-locations-in-the-precinct/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-10-rare-unique-vehicle-car-locations-the-precinct/"}
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "appid": 3669870,
   "game": "Control Resonant",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "NEW_ACHIEVEMENT_1_0": {"fr": "Artiste de rue", "en": "Graffiti Artist"},
     "NEW_ACHIEVEMENT_1_1": {"fr": "On répète, on réfracte", "en": "Repeating, Refracting"},
@@ -25,6 +25,97 @@
   },
   "tips": [
     {
+      "achievement": "NEW_ACHIEVEMENT_1_0",
+      "tip": {"fr": "Il dépend des grands boss de chaque zone. Aucun ne se rate : ceux que tu as laissés de côté t'attendent encore après la fin.", "en": "It depends on the big boss of each zone. None can be missed: the ones you skipped are still waiting after the ending."},
+      "spoiler": {"fr": "Il faut vaincre tous les Résonants. Le Polyèdre n'en fait pas partie, et la zone d'évacuation n'en a pas.", "en": "You must defeat every Resonant. The Hedron is not one of them, and the Evacuation Zone has none."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-the-hedron-boss-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-trophy-guide-all-five-resonants-and-missable-rewards/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/control-resonant-all-resonant-locations"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_1",
+      "tip": {"fr": "Les aides du mode assistance, même l'immortalité, ne bloquent aucun succès. Sers-t'en si tu cales.", "en": "Assist Mode options, even immortality, don't block any achievement. Use them if you get stuck."},
+      "spoiler": {"fr": "C'est le dernier boss de l'histoire, en trois phases. Après lui, le monde reste ouvert pour finir le reste.", "en": "It is the last boss of the story, in three phases. After it, the world stays open so you can finish the rest."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-all-bosses-where-to-find-them/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-full-trophy-and-achievement-list-all-50/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-final-boss-guide-the-hedron-s-three-phases/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_7",
+      "tip": {"fr": "Il arrive très tard, et la quête de recherche de Pope passe avant.", "en": "This one comes very late, and Pope's research quest comes first."},
+      "spoiler": {"fr": "Plante les relais des ballons de Pope pour activer les puits de gravité, puis rejoins l'île du bureau de terrain. Le boss s'appelle le Co-Directeur.", "en": "Plant the relays from Pope's balloons to turn on the gravity wells, then reach the island with the Field Office. The boss is called the Co-Director."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-all-bosses-where-to-find-them/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/control-resonant-all-resonant-locations/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_8",
+      "tip": {"fr": "Il faut d'abord trouver trois clés pour ouvrir sa porte. Il ne se rate pas.", "en": "You first have to find three keys to open its door. It can't be missed."},
+      "spoiler": {"fr": "Grimpe tout en haut pour passer dans le plan astral : les trois clés y sont, sur les îlots de part et d'autre du long chemin central.", "en": "Climb to the very top to enter the Astral Plane: the three keys are there, on the islands on either side of the long central path."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/control-resonant-all-resonant-locations"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-resonant-boss-location-in-control-resonant-all-rewards/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_9",
+      "tip": {"fr": "Son entrée est fermée au début. Explore toute la zone avant d'y retourner.", "en": "Its entrance is closed at first. Explore the whole zone before going back."},
+      "spoiler": {"fr": "Mange toutes les moisissures réparties dans la zone : la barrière du trou central s'ouvre alors.", "en": "Eat all the mold samples spread around the zone: the barrier in the central hole then opens."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/control-resonant-all-resonant-locations"},
+        {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-trophy-guide-all-five-resonants-and-missable-rewards/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_10",
+      "tip": {"fr": "Dans son repaire, détruis trois excroissances brûlantes pour ouvrir le chemin. Si tu cales, le mode assistance ne bloque pas les succès.", "en": "In its lair, destroy three burning growths to open the way. If you get stuck, Assist Mode does not block achievements."},
+      "spoiler": {"fr": "Il est dans la grande usine. Les trois excroissances sont dans les couloirs, puis l'escalier mène tout en haut.", "en": "It is in the large factory. The three growths are in the corridors, then the stairs lead to the very top."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/control-resonant-all-resonant-locations"},
+        {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-trophy-guide-all-five-resonants-and-missable-rewards/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-full-trophy-and-achievement-list-all-50/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_11",
+      "tip": {"fr": "Inutile d'y aller trop tôt : il te faut d'abord le pouvoir de changer la gravité, que tu gagnes dans la Faille de cette même zone.", "en": "No point going too early: you first need the power to shift gravity, which you get from the Fault in this same zone."},
+      "spoiler": {"fr": "Le boss est dans le théâtre. On l'atteint en passant par les toits et les murs.", "en": "The boss is in the theater. You reach it by going over rooftops and walls."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/control-resonant-all-resonant-locations"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-resonant-boss-location-in-control-resonant-all-rewards/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_12",
+      "tip": {"fr": "Il vient tout seul avec l'histoire, dans les premières heures.", "en": "This one comes on its own with the story, in the first hours."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/control-resonant-all-resonant-locations"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-all-bosses-where-to-find-them/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/control-resonant-all-resonant-locations/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_15",
+      "tip": {"fr": "Un point ne suffit pas : il en faut trois pour une amélioration, donc douze en tout. Le compteur à l'écran te dit où tu en es.", "en": "One point is not enough: it takes three for one upgrade, so twelve in all. The counter on screen tells you where you are."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-every-health-upgrade-chest-location/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-all-bosses-where-to-find-them/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_17",
+      "tip": {"fr": "Il faut trois points par amélioration, donc 12 coffres sur les 21 du jeu. Le centre-ville et Central en ont cinq chacun : commence par là.", "en": "It takes three points per upgrade, so 12 chests out of the 21 in the game. Downtown and Central have five each: start there."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-all-21-power-upgrade-chest-locations/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-all-power-upgrade-chest-locations/"}
+      ]
+    },
+    {
       "achievement": "NEW_ACHIEVEMENT_1_22",
       "tip": {"fr": "Il faut finir toutes les histoires d'objets altérés, y compris celle des appareils photo qui te surveillent.", "en": "You must finish every Altered Item story, including the one with the cameras watching you."},
       "spoiler": {"fr": "Il y a 14 appareils photo : approche-les par-derrière.", "en": "There are 14 cameras: approach them from behind."},
@@ -41,6 +132,15 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-karaoke-answers-be-what-you-want-to-be-trophy-guide/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-the-party-wont-stop-quest-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_25",
+      "tip": {"fr": "Compte huit ballons et 24 relais à planter dans des cercles rouges. Active d'abord la carte de la zone : les ballons y apparaissent.", "en": "Expect eight balloons and 24 relays to plant in red circles. Unlock the zone map first: the balloons show up on it."},
+      "spoiler": {"fr": "Tout se passe dans l'Inconnu, après la quête du premier lien du Polyèdre. Une fois les relais plantés, va au Point 0, au centre, pour finir.", "en": "It all takes place in the Unknown, after the first Hedron link quest. Once the relays are planted, go to Point 0, in the center, to finish."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-popes-research-walkthrough/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-pope-s-research-walkthrough-for-the-budding-analyst-trophy/"}
       ]
     },
     {
@@ -61,6 +161,14 @@
       ]
     },
     {
+      "achievement": "NEW_ACHIEVEMENT_1_31",
+      "tip": {"fr": "Chaque zone a son propre niveau : ce que tu fais dans l'une ne compte pas pour l'autre. Fais d'abord les combats aléatoires, puis les quêtes de la zone.", "en": "Each zone has its own level: what you do in one does not count for another. Do the World Feats first, then the quests in that zone."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-how-to-level-up-fast-through-zone-levels/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-all-shum-iii-arcade-cabinet-locations/"}
+      ]
+    },
+    {
       "achievement": "NEW_ACHIEVEMENT_1_33",
       "tip": {"fr": "Il te faut le pouvoir de contrôle, que tu n'obtiens que tard dans le jeu.", "en": "You need the Command power, which you only get late in the game."},
       "spoiler": {"fr": "Il vient du boss de l'Inconnu.", "en": "It comes from the boss of the Unknown."},
@@ -75,6 +183,31 @@
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-intense-precision-trophy-walkthrough/"},
         {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-how-to-unlock-the-intense-precision-trophy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_37",
+      "tip": {"fr": "Une seule partie suffit, sur n'importe quelle borne. La plus simple à atteindre est à Central, au fond d'une supérette.", "en": "A single game on any cabinet is enough. The easiest one to reach is in Central, at the back of a convenience store."},
+      "spoiler": {"fr": "C'est l'Urban Fresh Mart, au nord-est de Central. La borne lance un parcours d'obstacles chronométré.", "en": "It is the Urban Fresh Mart, in the north-east of Central. The cabinet starts a timed obstacle course."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-all-shum-iii-arcade-cabinet-locations/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-inside-the-shum-iii-parkour-challenge-in-central-part-12/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_41",
+      "tip": {"fr": "Un seul point ramassé ne suffit pas : il en faut trois du même type, santé ou pouvoir, pour obtenir la première amélioration.", "en": "Picking up a single point is not enough: it takes three of the same kind, health or power, to get the first upgrade."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-how-to-unlock-the-core-competency-trophy/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-all-power-upgrade-chest-locations/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_42",
+      "tip": {"fr": "Reste dans une seule zone au lieu de courir partout : combats aléatoires, quêtes et ennemis y font monter son niveau.", "en": "Stay in one zone instead of running everywhere: World Feats, quests and enemies there raise its level."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-how-to-level-up-fast-through-zone-levels/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-all-shum-iii-arcade-cabinet-locations/"}
       ]
     }
   ]

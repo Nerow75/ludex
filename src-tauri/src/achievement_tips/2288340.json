@@ -1,0 +1,67 @@
+{
+  "appid": 2288340,
+  "game": "Ace Combat 8: Wings of Theve",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_CLEAR_MISSION_001": {"fr": "Héritage", "en": "Inherited Dog Tags"},
+    "ACH_CLEAR_MISSION_002": {"fr": "Expulsion", "en": "Expulsion"},
+    "ACH_CLEAR_MISSION_003": {"fr": "Un monde à l'abandon", "en": "World Left Behind"},
+    "ACH_CLEAR_MISSION_004": {"fr": "Naissance d'un as", "en": "Birth of an Ace"},
+    "ACH_CLEAR_MISSION_005": {"fr": "Implacable", "en": "Relentless"},
+    "ACH_CLEAR_MISSION_006": {"fr": "Au bord du précipice", "en": "From the Brink"},
+    "ACH_CLEAR_MISSION_007": {"fr": "Feux d'artifice", "en": "Fireworks"},
+    "ACH_CLEAR_MISSION_008": {"fr": "Rupture logistique", "en": "Cutting Supply Lines"},
+    "ACH_CLEAR_MISSION_009": {"fr": "Reconquête", "en": "Retaking the Capital"},
+    "ACH_CLEAR_MISSION_010": {"fr": "Contrôle du nord", "en": "Securing the North"},
+    "ACH_CLEAR_MISSION_011": {"fr": "Précipitations", "en": "Rainband Breakthrough"},
+    "ACH_CLEAR_MISSION_012": {"fr": "La chute des géants", "en": "Downing Giants"},
+    "ACH_CLEAR_MISSION_013": {"fr": "Suspicion", "en": "Suspicion"},
+    "ACH_CLEAR_MISSION_014": {"fr": "Fraction de seconde", "en": "Split Second"},
+    "ACH_CLEAR_MISSION_015": {"fr": "Évanescence", "en": "Vanishing Act"},
+    "ACH_CLEAR_MISSION_016": {"fr": "Pourfendre le dragon", "en": "Downing a Dragon"},
+    "ACH_CLEAR_MISSION_017": {"fr": "Vigilance", "en": "Watching Eye"},
+    "ACH_CLEAR_MISSION_018": {"fr": "Blindage brisé", "en": "Armor Penetration"},
+    "ACH_CLEAR_MISSION_019": {"fr": "Plongeon soudain", "en": "Sudden Dive"},
+    "ACH_CLEAR_MISSION_020": {"fr": "Lanterne", "en": "Light"},
+    "ACH_CLEAR_MISSION_021": {"fr": "Le messager", "en": "The Courier"},
+    "ACH_CLEAR_MISSION_022": {"fr": "Septième ciel", "en": "On Cloud Nine"},
+    "ACH_CLEAR_MISSION_023": {"fr": "Bonne étoile", "en": "Good News from Space"},
+    "ACH_CLEAR_MISSION_024": {"fr": "La fin à l'est", "en": "The End in the East"},
+    "ACH_CLEAR_MISSION_025_1": {"fr": "Tête de pont", "en": "Securing a Beachhead"},
+    "ACH_CLEAR_MISSION_025_2": {"fr": "Libération d'Usea", "en": "Freeing Usea"},
+    "ACH_CLEAR_MISSION_026": {"fr": "Cauchemar", "en": "Nightmare"},
+    "ACH_CLEAR_MISSION_027": {"fr": "Ralliement", "en": "Troop Rallier"},
+    "ACH_CLEAR_MISSION_028": {"fr": "Ailes contre ailes", "en": "Wings Upon Wings"},
+    "ACH_CLEAR_MISSION_029": {"fr": "Anémone", "en": "The Anemone"},
+    "ACH_CLEAR_MISSION_030": {"fr": "Le véritable Wings", "en": "The Real Wings"},
+    "ACH_CLEAR_MISSION_ALL": {"fr": "La terre promise", "en": "Promised Land"},
+    "ACH_CLEAR_MISSION_ACE_ALL_S": {"fr": "L'as des as", "en": "Ace of Aces"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_ACQUIRE_MRP_1",
+      "tip": {"fr": "Rejouer une mission courte rapporte bien plus vite que refaire toute la campagne. Le début de partie en offre déjà une bonne : la mission 7 donne 60 000 à 70 000 PAM par passage.", "en": "Replaying a short mission pays much faster than redoing the whole campaign. There is already a good one early on: mission 7 gives 60,000 to 70,000 MRP per run."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-farm-mrp-fast-in-ace-combat-8-wings-of-theve/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ace-combat-8-wings-of-theve-guide-how-to-farm-military-result-points-mrp-in-the-campaign"}
+      ]
+    },
+    {
+      "achievement": "ACH_ACQUIRE_MRP_2",
+      "tip": {"fr": "Deux missions à répéter : la 16, finie en quelques minutes, et la 27, plus longue mais bien mieux payée. Inutile de monter la difficulté si cela te ralentit.", "en": "Two missions to repeat: 16, done in a few minutes, and 27, longer but much better paid. No need to raise the difficulty if it slows you down."},
+      "spoiler": {"fr": "Mission 16 : apprends à reconnaître les navires déguisés pour les couler sans hésiter. Mission 27 : cherche d'abord les destructions en chaîne, puis les missiles sol-air, et finis par les avions.", "en": "Mission 16: learn to recognize the disguised ships so you can sink them without hesitating. Mission 27: look for chain destruction first, then the SAMs, and finish with the aircraft."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-farm-mrp-fast-in-ace-combat-8-wings-of-theve/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ace-combat-8-wings-of-theve-guide-how-to-farm-military-result-points-mrp-in-the-campaign"}
+      ]
+    },
+    {
+      "achievement": "ACH_ACQUIRE_AIRPLANE_PARTS_ALL",
+      "tip": {"fr": "C'est le plus long du jeu : chaque avion puissant coûte très cher. Ne garde pas tes PAM, et rejoue les missions déjà finies pour en gagner sans relancer la campagne.", "en": "This is the longest one in the game: each powerful aircraft is very expensive. Don't hoard your MRP, and replay finished missions to earn more without restarting the campaign."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-farm-mrp-fast-in-ace-combat-8-wings-of-theve/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ace-combat-8-wings-of-theve-guide-15-bets-tips-and-tricks"}
+      ]
+    }
+  ]
+}
