@@ -51,6 +51,14 @@ function Tip({ tip, label }: { tip: AchievementTip; label: string }) {
   );
 }
 
+/** Les objets que ce succès demande, sur la carte du jeu. */
+export interface RowMap {
+  left: number;
+  open: boolean;
+  onToggle: () => void;
+  panel: ReactNode;
+}
+
 interface Props {
   a: Achievement;
   mark?: AchievementMark;
@@ -62,6 +70,7 @@ interface Props {
   guides?: ReactNode;
   tip?: AchievementTip;
   tipChecked?: string;
+  map?: RowMap;
 }
 
 function Details({ id, a, mark, steamGuides, actions, guides, tip, tipChecked = "" }: { id: string; a: Achievement; mark?: AchievementMark; steamGuides: boolean; actions: RowActions; guides?: ReactNode; tip?: AchievementTip; tipChecked?: string }) {
@@ -127,8 +136,9 @@ function Details({ id, a, mark, steamGuides, actions, guides, tip, tipChecked = 
   );
 }
 
-export function AchievementRow({ a, mark, todo, showTodo, steamGuides, actions, guideCount = 0, guides, tip, tipChecked }: Props) {
+export function AchievementRow({ a, mark, todo, showTodo, steamGuides, actions, guideCount = 0, guides, tip, tipChecked, map }: Props) {
   const id = useId();
+  const mapId = useId();
   const [open, setOpen] = useState(false);
   const more = useRef<HTMLButtonElement>(null);
   const text = t.fiche.achievements;
@@ -162,6 +172,11 @@ export function AchievementRow({ a, mark, todo, showTodo, steamGuides, actions, 
           </span>
         )}
         {tip?.tip && !secret && !a.unlocked && <Tip tip={tip} label={label} />}
+        {map && !secret && (
+          <button type="button" className="ach__act ach__mapshow" data-nav aria-expanded={map.open} aria-controls={map.open ? mapId : undefined} onClick={map.onToggle}>
+            {map.open ? t.fiche.map.close : map.left > 0 ? t.fiche.map.see(map.left) : t.fiche.map.review}
+          </button>
+        )}
         {secret && actions && (
           <button type="button" className="ach__veil" data-nav onClick={() => void actions.onReveal().then(() => more.current?.focus())}>
             <b>{text.reveal}</b>
@@ -196,6 +211,7 @@ export function AchievementRow({ a, mark, todo, showTodo, steamGuides, actions, 
           </span>
         )}
       </span>
+      {map?.open && !secret && <div className="ach__map" id={mapId}>{map.panel}</div>}
       {open && actions && <Details id={id} a={a} mark={mark} steamGuides={steamGuides} actions={actions} guides={guides} tip={tip} tipChecked={tipChecked} />}
     </li>
   );

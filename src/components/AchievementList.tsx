@@ -30,7 +30,8 @@ import { completionHours, GOAL_MAX, GUIDE_MODE_KEY, GUIDE_MODES, isGoal, progres
 import { t } from "../lib/i18n";
 import { guidesFor } from "../lib/playerGuides";
 import { remember, remembered } from "../lib/library";
-import { AchievementRow, type RowActions } from "./AchievementRow";
+import { AchievementRow, type RowActions, type RowMap } from "./AchievementRow";
+import { AchievementMap, type GameMapState } from "./GameMap";
 import { TrophyIcon } from "./Icons";
 import { InlineInput } from "./InlineInput";
 import { Mascot } from "./Mascot";
@@ -133,7 +134,15 @@ function GuideHeader({ game, list, marks, children }: { game: Game; list: Achiev
   );
 }
 
-export function AchievementList({ game, expanded = false, onHunt }: { game: Game; expanded?: boolean; onHunt?: (game: Game | null) => void }) {
+interface Props {
+  game: Game;
+  expanded?: boolean;
+  onHunt?: (game: Game | null) => void;
+  map?: GameMapState | null;
+  onMap?: (category: string) => void;
+}
+
+export function AchievementList({ game, expanded = false, onHunt, map, onMap }: Props) {
   const [open, setOpen] = useState(expanded);
   const [load, setLoad] = useState<Load>({ state: "idle" });
   const [mode, setMode] = useState<GuideMode>(() => (expanded ? remembered(GUIDE_MODE_KEY, GUIDE_MODES, "all") : "all"));
@@ -144,6 +153,7 @@ export function AchievementList({ game, expanded = false, onHunt }: { game: Game
   const [adding, setAdding] = useState(false);
   const [helping, setHelping] = useState(false);
   const helpId = useId();
+  const [mapped, setMapped] = useState<string | null>(null);
   const [guides, setGuides] = useState<GuidesLoad>({ state: "loading" });
   const [notice, setNotice] = useState<string | null>(null);
   const unlocked = game.achievements?.unlocked ?? 0;
@@ -246,6 +256,16 @@ export function AchievementList({ game, expanded = false, onHunt }: { game: Game
   const origin = !expanded || !manual || !ready ? null : !listed ? text.manualNone : game.platform === "steam" ? text.manualSteam : text.manualList(PLATFORM_LABEL[game.platform]);
   const sources = tipSources(tips);
   const tipNote = !ready || !listed || p.left === 0 ? null : sources.length > 0 ? text.tipsBy(sources) : text.tipsNone;
+  const mapOf = (a: Achievement): RowMap | undefined => {
+    const category = map?.map.categories.find((c) => c.achievement === a.apiName)?.key;
+    if (!map || !category) return undefined;
+    return {
+      left: map.map.points.filter((p) => p.category === category && !map.found.has(p.id)).length,
+      open: mapped === a.apiName,
+      onToggle: () => setMapped((m) => (m === a.apiName ? null : a.apiName)),
+      panel: <AchievementMap game={game} state={map} category={category} onOpen={() => onMap?.(category)} />,
+    };
+  };
   const row = (a: Achievement) => {
     const written = guidesFor(shared.guides, a);
     return (
@@ -259,6 +279,7 @@ export function AchievementList({ game, expanded = false, onHunt }: { game: Game
         actions={actionsFor(a)}
         tip={tips?.tips[a.apiName]}
         tipChecked={tips ? formatDate(Date.parse(tips.checked) / 1000) : undefined}
+        map={mapOf(a)}
         guideCount={written.length}
         guides={written.length > 0 && <GuideCards guides={written} shared={shared} list={list} inRow />}
       />

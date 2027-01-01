@@ -56,6 +56,8 @@ struct Point {
 struct File {
     checked: String,
     credit: String,
+    #[serde(default)]
+    note: Option<Text>,
     width: u32,
     height: u32,
     categories: Vec<Category>,
@@ -94,6 +96,7 @@ pub struct MapView {
     appid: u32,
     checked: String,
     credit: String,
+    note: Option<String>,
     width: u32,
     height: u32,
     categories: Vec<CategoryView>,
@@ -113,6 +116,7 @@ fn view(appid: u32, file: File, found: &Found) -> MapView {
         appid,
         checked: file.checked,
         credit: file.credit,
+        note: file.note.map(Text::read),
         width: file.width,
         height: file.height,
         categories: file.categories.into_iter().map(|c| CategoryView { key: c.key, name: c.name.read(), achievement: c.achievement }).collect(),
@@ -159,23 +163,27 @@ pub async fn game_map(app: AppHandle, id: String) -> Result<Option<MapView>, Str
     .await
 }
 
-fn tick(found: &mut Found, file: &File, point: &str, value: bool) -> Result<(), String> {
-    if !file.points.iter().any(|p| p.id == point) {
+/// Tout ou rien : un seul point inconnu refuse la demande entière.
+fn tick(found: &mut Found, file: &File, points: Vec<String>, value: bool) -> Result<(), String> {
+    let known: HashSet<&str> = file.points.iter().map(|p| p.id.as_str()).collect();
+    if points.iter().any(|p| !known.contains(p.as_str())) {
         return Err(tr!("Ce point n'est pas sur la carte de ce jeu.", "This point isn't on this game's map."));
     }
-    if value { found.insert(point.to_string()) } else { found.remove(point) };
+    for point in points {
+        if value { found.insert(point) } else { found.remove(&point) };
+    }
     Ok(())
 }
 
 #[tauri::command]
-pub async fn set_map_found(app: AppHandle, id: String, point: String, value: bool) -> Result<(), String> {
+pub async fn set_map_found(app: AppHandle, id: String, points: Vec<String>, value: bool) -> Result<(), String> {
     blocking(move || {
         let state = app.state::<AppState>();
         let game = crate::find_game(&state, &id)?;
         let file = source_of(&game).and_then(file_of).ok_or_else(|| tr!("Ludex n'a pas de carte pour ce jeu.", "Ludex has no map for this game."))?;
         lock(&state.data)?.change(&state.data_path, |data| {
             let mut found = data.map_found.get(&game.id).cloned().unwrap_or_default();
-            tick(&mut found, &file, &point, value)?;
+            tick(&mut found, &file, points, value)?;
             data.set_map_found(&game.id, found);
             Ok(())
         })
@@ -195,6 +203,7 @@ mod tests {
         for (appid, raw) in FILES {
             let file: File = serde_json::from_str(raw).unwrap_or_else(|e| panic!("{appid} : {e}"));
             assert!(file.checked.len() == 10 && file.credit.contains('©') && file.width > 0 && file.height > 0, "{appid}");
+            assert!(file.note.as_ref().is_none_or(|n| !n.fr.is_empty() && !n.en.is_empty()), "{appid}");
             let inside = |v: f64| (0.0..=1.0).contains(&v);
             let text = |t: &Text, at: &str| {
                 for s in [&t.fr, &t.en] {
@@ -229,12 +238,14 @@ mod tests {
         let file = file_of(SILKSONG).unwrap();
         let point = file.points[0].id.clone();
         let mut found = Found::new();
-        tick(&mut found, &file, &point, true).unwrap();
-        tick(&mut found, &file, &point, true).unwrap();
+        tick(&mut found, &file, vec![point.clone(), point.clone()], true).unwrap();
         assert_eq!(found, Found::from([point.clone()]));
-        assert!(tick(&mut found, &file, "00000000", true).is_err());
-        assert!(tick(&mut found, &file, "../secret", true).is_err());
-        tick(&mut found, &file, &point, false).unwrap();
+        let other = file.points[1].id.clone();
+        for unknown in ["00000000", "../secret"] {
+            assert!(tick(&mut found, &file, vec![other.clone(), unknown.into()], true).is_err());
+        }
+        assert_eq!(found, Found::from([point.clone()]), "rien de coché quand un point est refusé");
+        tick(&mut found, &file, vec![point], false).unwrap();
         assert!(found.is_empty());
     }
 

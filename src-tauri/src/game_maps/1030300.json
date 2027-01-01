@@ -2,6 +2,7 @@
   "checked": "2027-01-01",
   "credit": "Hollow Knight: Silksong © Team Cherry",
   "source": "https://github.com/mrtinotano/SilksongCompletionMap",
+  "note": {"fr": "Ce qui s'achète ou se gagne dans une quête n'a pas de point sur la carte", "en": "Items sold in shops or given by quests have no point on the map"},
   "width": 4380,
   "height": 2420,
   "categories": [

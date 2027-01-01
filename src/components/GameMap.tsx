@@ -1,0 +1,389 @@
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type PointerEvent, type ReactNode } from "react";
+import { gameMap, setMapFound, type Game, type GameMap as MapData, type MapPoint } from "../lib/api";
+import { bringIn, countCategories, fit, kindOf, isShown, keepInside, placeOf, startCategories, withFound, ZOOM_STEP, zoomAt, type View } from "../lib/gameMap";
+import { t } from "../lib/i18n";
+import { remember, rememberedText } from "../lib/library";
+import { MAP_IMAGES } from "../maps";
+import { CheckIcon } from "./Icons";
+import { MapIcon } from "./MapIcons";
+
+export interface GameMapState {
+  map: MapData;
+  image: string;
+  found: ReadonlySet<string>;
+  error: string | null;
+  tick: (points: string[], value: boolean) => Promise<void>;
+}
+
+/** `undefined` pendant la lecture, `null` pour un jeu sans carte. */
+export function useGameMap(id: string): GameMapState | null | undefined {
+  const [load, setLoad] = useState<{ id: string; map: MapData | null } | null>(null);
+  const [found, setFound] = useState<ReadonlySet<string>>(() => new Set());
+  const [error, setError] = useState<string | null>(null);
+  const live = useRef(id);
+  live.current = id;
+  useEffect(() => {
+    let alive = true;
+    setError(null);
+    gameMap(id)
+      .then((map) => {
+        if (!alive) return;
+        setFound(new Set(map?.found));
+        setLoad({ id, map });
+      })
+      .catch(() => alive && setLoad({ id, map: null }));
+    return () => {
+      alive = false;
+    };
+  }, [id]);
+  const tick = useCallback(
+    (points: string[], value: boolean) =>
+      setMapFound(id, points, value)
+        .then(() => {
+          if (live.current !== id) return;
+          setError(null);
+          setFound((f) => withFound(f, points, value));
+        })
+        .catch((e: unknown) => live.current === id && setError(String(e)))
+        .then(() => undefined),
+    [id],
+  );
+  if (load?.id !== id) return undefined;
+  const image = load.map && MAP_IMAGES[load.map.appid];
+  return load.map && image ? { map: load.map, image, found, error, tick } : null;
+}
+
+const SEEN = (appid: number) => `mapSeen.${appid}`;
+
+/** La carte reste cachée tant que le joueur n'a pas accepté de tout voir ; son choix vaut pour ce jeu. */
+function Veiled({ appid, className, children }: { appid: number; className: string; children: ReactNode }) {
+  const [seen, setSeen] = useState(() => rememberedText(SEEN(appid)) === "1");
+  const text = t.fiche.map;
+  if (seen) return children;
+  return (
+    <div className={`gmap-veil ${className}`}>
+      <h3>{text.veilTitle}</h3>
+      <p>{text.veilText}</p>
+      <button
+        type="button"
+        className="btn-ghost gmap-veil__show"
+        data-nav
+        onClick={() => {
+          remember(SEEN(appid), "1");
+          setSeen(true);
+        }}
+      >
+        {text.veilShow}
+      </button>
+    </div>
+  );
+}
+
+const DRAG_FROM = 5;
+const CARD_GAP = 28;
+const ZOOM_BAR = 56;
+const CARD_EDGE = 8;
+/** Sous cette largeur, la fiche d'un point se pose en bas de la carte. */
+const NARROW = 560;
+
+interface CanvasProps {
+  state: GameMapState;
+  title: string;
+  points: MapPoint[];
+  /** Petite carte dans une liste : la molette continue de faire défiler la page tant qu'on n'a pas cliqué dedans. */
+  mini?: boolean;
+  children?: ReactNode;
+}
+
+function MapCanvas({ state: { map, image, found, tick }, title, points, mini = false, children }: CanvasProps) {
+  const text = t.fiche.map;
+  const host = useRef<HTMLDivElement>(null);
+  const card = useRef<HTMLDivElement>(null);
+  const view = useRef<View | null>(null);
+  const box = useRef({ w: 0, h: 0 });
+  const moved = useRef(false);
+  const drag = useRef<{ x: number; y: number; from: View; on: boolean } | null>(null);
+  const pressing = useRef(false);
+  const refocus = useRef<string | null>(null);
+  const [picked, setPicked] = useState<{ id: string; keys: boolean } | null>(null);
+  const world = useMemo(() => ({ w: map.width, h: map.height }), [map]);
+  const zones = useMemo(() => new Map(map.zones.map((z) => [z.key, z.name])), [map]);
+  const byId = useMemo(() => new Map(points.map((p) => [p.id, p])), [points]);
+  const chosen = picked ? (byId.get(picked.id) ?? null) : null;
+  const shown = useRef({ points, chosen });
+  shown.current = { points, chosen };
+  const framed = mini ? points : map.points;
+
+  /** Pose la vue dans des variables CSS : déplacer la carte ne redessine rien dans React. */
+  const apply = (next: View, smooth = false) => {
+    const el = host.current;
+    if (!el) return;
+    view.current = next;
+    el.classList.toggle("is-smooth", smooth);
+    el.classList.toggle("is-far", next.s < 0.3);
+    el.style.setProperty("--mx", `${next.x}px`);
+    el.style.setProperty("--my", `${next.y}px`);
+    el.style.setProperty("--ms", String(next.s));
+    el.style.setProperty("--mw", `${world.w * next.s}px`);
+    el.style.setProperty("--mh", `${world.h * next.s}px`);
+    // Un point hors de la carte ne doit être atteint ni par les flèches, ni par la manette.
+    for (const pt of el.querySelectorAll<HTMLElement>(".gmap__pt")) {
+      const p = shown.current.points.find((q) => q.id === pt.dataset.point);
+      pt.toggleAttribute("data-off", !p || !isShown(p, next, box.current, world));
+    }
+    const at = shown.current.chosen && placeOf(shown.current.chosen, next, world);
+    const c = card.current;
+    if (!at || !c || box.current.w < NARROW) return;
+    const right = at.x + CARD_GAP + c.offsetWidth + CARD_EDGE <= box.current.w;
+    const left = right ? at.x + CARD_GAP : Math.max(CARD_EDGE, at.x - CARD_GAP - c.offsetWidth);
+    c.style.left = `${Math.min(left, box.current.w - c.offsetWidth - CARD_EDGE)}px`;
+    c.style.top = `${Math.max(CARD_EDGE, Math.min(at.y - CARD_GAP, box.current.h - c.offsetHeight - CARD_EDGE))}px`;
+  };
+
+  const frame = (smooth = false) => {
+    moved.current = false;
+    // Les boutons de zoom ne recouvrent aucun point de la vue de départ.
+    apply(fit({ w: box.current.w, h: Math.max(1, box.current.h - ZOOM_BAR) }, world, framed), smooth);
+  };
+  const zoom = (factor: number, at?: { x: number; y: number }, smooth = false) => {
+    if (!view.current) return;
+    moved.current = true;
+    const center = chosen ? placeOf(chosen, view.current, world) : { x: box.current.w / 2, y: box.current.h / 2 };
+    apply(zoomAt(view.current, factor, at ?? center, box.current, world), smooth);
+  };
+
+  useLayoutEffect(() => {
+    const el = host.current!;
+    const measure = () => {
+      const { clientWidth: w, clientHeight: h } = el;
+      if (w === 0 || h === 0) return;
+      box.current = { w, h };
+      el.classList.toggle("is-narrow", w < NARROW);
+      if (!view.current || !moved.current) frame();
+      else apply(keepInside(view.current, box.current, world));
+    };
+    measure();
+    const seen = new ResizeObserver(measure);
+    seen.observe(el);
+    return () => seen.disconnect();
+  }, [map]);
+
+  // Après chaque rendu : points ajoutés ou retirés par un filtre, fiche ouverte, focus à rendre.
+  useLayoutEffect(() => {
+    if (view.current) apply(view.current);
+    if (refocus.current) {
+      const el = host.current!;
+      const back = el.querySelector<HTMLElement>(`[data-point="${refocus.current}"]`) ?? el.querySelector<HTMLElement>(".gmap__pt:not([data-off])") ?? el.querySelector<HTMLElement>(".gmap__zoom button");
+      refocus.current = null;
+      back?.focus({ preventScroll: true });
+    }
+  }, [points, found, picked]);
+
+  useEffect(() => {
+    if (picked?.keys) card.current?.querySelector("button")?.focus({ preventScroll: true });
+  }, [picked]);
+
+  // React pose la molette en écoute passive : impossible d'y retenir le défilement de la page.
+  const wheel = useRef<(e: WheelEvent) => void>(() => undefined);
+  wheel.current = (e) => {
+    if (mini && !e.ctrlKey && !host.current?.contains(document.activeElement)) return;
+    e.preventDefault();
+    const r = host.current!.getBoundingClientRect();
+    const lines = e.deltaMode === WheelEvent.DOM_DELTA_LINE ? 32 : 1;
+    zoom(Math.exp(-e.deltaY * lines * 0.0016), { x: e.clientX - r.left, y: e.clientY - r.top });
+  };
+  useEffect(() => {
+    const el = host.current!;
+    const on = (e: WheelEvent) => wheel.current(e);
+    el.addEventListener("wheel", on, { passive: false });
+    return () => el.removeEventListener("wheel", on);
+  }, []);
+
+  const onDown = (e: PointerEvent) => {
+    pressing.current = true;
+    if (e.button !== 0 || !view.current || (e.target as Element).closest(".gmap__card, .gmap__zoom")) return;
+    drag.current = { x: e.clientX, y: e.clientY, from: view.current, on: false };
+  };
+  const onMove = (e: PointerEvent) => {
+    const d = drag.current;
+    if (!d) return;
+    const [dx, dy] = [e.clientX - d.x, e.clientY - d.y];
+    if (!d.on) {
+      if (Math.hypot(dx, dy) < DRAG_FROM) return;
+      d.on = true;
+      moved.current = true;
+      host.current!.setPointerCapture(e.pointerId);
+      host.current!.classList.add("is-dragged");
+    }
+    apply(keepInside({ s: d.from.s, x: d.from.x + dx, y: d.from.y + dy }, box.current, world));
+  };
+  const onUp = () => {
+    pressing.current = false;
+    host.current?.classList.remove("is-dragged");
+    // Le clic qui suit un déplacement ne choisit rien : il est encore à venir.
+    const d = drag.current;
+    if (d?.on) setTimeout(() => drag.current === d && (drag.current = null));
+    else drag.current = null;
+  };
+
+  const mark = (p: MapPoint) => {
+    const keys = picked?.keys === true;
+    void tick([p.id], !found.has(p.id)).then(() => {
+      if (keys) refocus.current = p.id;
+      setPicked(null);
+    });
+  };
+  const close = () => {
+    if (picked?.keys) refocus.current = picked.id;
+    setPicked(null);
+  };
+  const first = chosen?.id ?? points[0]?.id;
+
+  return (
+    <div
+      ref={host}
+      className={`gmap ${mini ? "gmap--mini" : ""}`}
+      role="group"
+      aria-label={text.label(title)}
+      tabIndex={-1}
+      onPointerDown={onDown}
+      onPointerMove={onMove}
+      onPointerUp={onUp}
+      onPointerCancel={onUp}
+      onClickCapture={(e) => {
+        if (drag.current?.on) e.stopPropagation();
+      }}
+      onClick={(e) => {
+        if (picked && !(e.target as Element).closest(".gmap__pt, .gmap__card, .gmap__zoom")) setPicked(null);
+      }}
+      onKeyDown={(e) => {
+        if (e.key !== "Escape" || !picked) return;
+        e.stopPropagation();
+        close();
+      }}
+    >
+      <img className="gmap__img" src={image} width={map.width} height={map.height} alt="" draggable={false} />
+      {map.zones.map((z) => z.at && <span key={z.key} className="gmap__zone" aria-hidden style={{ "--px": z.at[0], "--py": z.at[1] } as CSSProperties}>{z.name}</span>)}
+      {points.map((p) => {
+        const done = found.has(p.id);
+        return (
+          <button
+            key={p.id}
+            type="button"
+            className={`gmap__pt ${done ? "is-found" : ""} ${chosen?.id === p.id ? "is-picked" : ""}`}
+            data-nav
+            data-point={p.id}
+            tabIndex={p.id === first ? 0 : -1}
+            aria-expanded={chosen?.id === p.id}
+            aria-label={text.point(p.name, zones.get(p.zone) ?? "", done)}
+            title={p.name}
+            style={{ "--px": p.x, "--py": p.y } as CSSProperties}
+            onFocus={() => {
+              if (pressing.current || !view.current) return;
+              const next = bringIn(view.current, p, box.current, world);
+              if (next === view.current) return;
+              moved.current = true;
+              apply(next, true);
+            }}
+            onClick={(e) => setPicked(chosen?.id === p.id ? null : { id: p.id, keys: e.detail === 0 })}
+          >
+            <MapIcon kind={done ? "found" : p.category} />
+          </button>
+        );
+      })}
+      {chosen && (
+        <div ref={card} className="gmap__card" role="group" aria-label={chosen.name}>
+          <strong>{chosen.name}</strong>
+          <p>{[kindOf(map, chosen), zones.get(chosen.zone)].filter(Boolean).join(", ")}</p>
+          <button type="button" className={found.has(chosen.id) ? "btn-ghost" : "btn-play gmap__tick"} data-nav onClick={() => mark(chosen)}>
+            {found.has(chosen.id) ? text.untick : text.tick}
+          </button>
+        </div>
+      )}
+      <div className="gmap__zoom">
+        <button type="button" className="btn-icon" data-nav aria-label={text.zoomIn} title={text.zoomIn} onClick={() => zoom(ZOOM_STEP, undefined, true)}>+</button>
+        <button type="button" className="btn-icon" data-nav aria-label={text.zoomOut} title={text.zoomOut} onClick={() => zoom(1 / ZOOM_STEP, undefined, true)}>−</button>
+        <button type="button" className="btn-ghost" data-nav onClick={() => frame(true)}>{text.fit}</button>
+      </div>
+      {children}
+    </div>
+  );
+}
+
+const SHOWN = (appid: number) => `mapShown.${appid}`;
+
+/** Onglet « Carte » : tous les objets du jeu, avec une liste pour choisir lesquels voir. */
+export function MapTab({ game, state, only }: { game: Game; state: GameMapState; only: string | null }) {
+  const { map, found, error } = state;
+  const text = t.fiche.map;
+  const [on, setOn] = useState<ReadonlySet<string>>(() => (only ? new Set([only]) : startCategories(map, rememberedText(SHOWN(map.appid)))));
+  const [hideFound, setHideFound] = useState(false);
+  const counts = useMemo(() => countCategories(map, found), [map, found]);
+  const points = useMemo(() => map.points.filter((p) => on.has(p.category) && !(hideFound && found.has(p.id))), [map, on, hideFound, found]);
+  const choose = (next: ReadonlySet<string>) => {
+    setOn(next);
+    remember(SHOWN(map.appid), JSON.stringify([...next]));
+  };
+  const all = on.size === map.categories.length;
+  return (
+    <Veiled appid={map.appid} className="gmap-veil--tab">
+      <div className="gmap-tab">
+        <section className="gmap-side" aria-label={text.filters}>
+          <h3>{text.found(found.size, map.points.length)}</h3>
+          <p>{text.foundNote}</p>
+          <ul>
+            {counts.map((c) => (
+              <li key={c.key}>
+                <button type="button" className="gmap-side__kind" data-nav aria-pressed={on.has(c.key)} onClick={() => choose(withFound(on, [c.key], !on.has(c.key)))}>
+                  <i><MapIcon kind={c.key} /></i>
+                  <span>{c.name}</span>
+                  <small>{c.found}/{c.total}</small>
+                </button>
+              </li>
+            ))}
+          </ul>
+          <div className="gmap-side__foot">
+            <button type="button" className="ach__act" data-nav onClick={() => choose(new Set(all ? [] : map.categories.map((c) => c.key)))}>
+              {all ? text.hideAll : text.showAll}
+            </button>
+            <button type="button" role="checkbox" className="gmap-side__hide" data-nav aria-checked={hideFound} onClick={() => setHideFound((h) => !h)}>
+              <span className="gmap-side__box">{hideFound && <CheckIcon />}</span>
+              {text.hideFound}
+            </button>
+          </div>
+        </section>
+        <MapCanvas state={state} title={game.title} points={points}>
+          {on.size === 0 && <p className="gmap__empty">{text.nothing}</p>}
+        </MapCanvas>
+      </div>
+      {error && <p className="achs__note achs__note--warn" role="status">{error}</p>}
+      <p className="achs__note">{[map.note, text.credit(map.credit)].filter(Boolean).join(". ")}</p>
+    </Veiled>
+  );
+}
+
+/** La même carte, sous un succès : seulement les objets qu'il demande. */
+export function AchievementMap({ game, state, category, onOpen }: { game: Game; state: GameMapState; category: string; onOpen: () => void }) {
+  const { map, found, error, tick } = state;
+  const text = t.fiche.map;
+  const [undo, setUndo] = useState<string[] | null>(null);
+  const points = useMemo(() => map.points.filter((p) => p.category === category), [map, category]);
+  const left = points.filter((p) => !found.has(p.id)).map((p) => p.id);
+  return (
+    <Veiled appid={map.appid} className="gmap-veil--mini">
+      <MapCanvas state={state} title={game.title} points={points} mini />
+      <div className="ach__mapfoot">
+        <p className="achs__note" aria-live="polite">{text.under(points.length - left.length, points.length)}</p>
+        <span className="ach__acts">
+          {left.length > 0 ? (
+            <button type="button" className="ach__act" data-nav onClick={() => void tick(left, true).then(() => setUndo(left))}>{text.tickAll}</button>
+          ) : (
+            undo && <button type="button" className="ach__act" data-nav onClick={() => void tick(undo, false).then(() => setUndo(null))}>{text.undo}</button>
+          )}
+          <button type="button" className="ach__act" data-nav onClick={onOpen}>{text.open}</button>
+        </span>
+      </div>
+      {error && <p className="achs__note achs__note--warn" role="status">{error}</p>}
+    </Veiled>
+  );
+}
