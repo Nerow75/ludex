@@ -1,0 +1,176 @@
+{
+  "appid": 1237320,
+  "game": "Sonic Frontiers",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "CHALLENGE_CLEAR_ISLAND1",
+      "tip": {"fr": "Chaque défi réussi dévoile un bout de la carte. Fais-les en arrivant sur l'île : une fois tous finis, tu peux t'y déplacer d'un point à l'autre sur la carte.", "en": "Each challenge you clear reveals a bit of the map. Do them when you reach the island: once all are done, you can fast travel around it."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/397254/article/sonic-frontiers-beginners-guide-tips-tricks/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-fast-travel-sonic-frontiers/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/how-to-fast-travel-in-sonic-frontiers/"}
+      ]
+    },
+    {
+      "achievement": "CHALLENGE_CLEAR_ISLAND2",
+      "tip": {"fr": "Chaque défi réussi dévoile un bout de la carte. Fais-les en arrivant sur l'île : une fois tous finis, tu peux t'y déplacer d'un point à l'autre sur la carte.", "en": "Each challenge you clear reveals a bit of the map. Do them when you reach the island: once all are done, you can fast travel around it."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/397254/article/sonic-frontiers-beginners-guide-tips-tricks/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-fast-travel-sonic-frontiers/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/how-to-fast-travel-in-sonic-frontiers/"}
+      ]
+    },
+    {
+      "achievement": "CHALLENGE_CLEAR_ISLAND3",
+      "tip": {"fr": "Chaque défi réussi dévoile un bout de la carte. Fais-les en arrivant sur l'île : une fois tous finis, tu peux t'y déplacer d'un point à l'autre sur la carte.", "en": "Each challenge you clear reveals a bit of the map. Do them when you reach the island: once all are done, you can fast travel around it."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/397254/article/sonic-frontiers-beginners-guide-tips-tricks/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-fast-travel-sonic-frontiers/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/how-to-fast-travel-in-sonic-frontiers/"}
+      ]
+    },
+    {
+      "achievement": "CHALLENGE_CLEAR_ISLAND4",
+      "tip": {"fr": "Chaque défi réussi dévoile un bout de la carte. Fais-les en arrivant sur l'île : une fois tous finis, tu peux t'y déplacer d'un point à l'autre sur la carte.", "en": "Each challenge you clear reveals a bit of the map. Do them when you reach the island: once all are done, you can fast travel around it."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/397254/article/sonic-frontiers-beginners-guide-tips-tricks/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-fast-travel-sonic-frontiers/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/how-to-fast-travel-in-sonic-frontiers/"}
+      ]
+    },
+    {
+      "achievement": "SKILL_ALL_OBTAINED",
+      "tip": {"fr": "Il te manque des points ? Va pêcher avec Big : ses jetons s'échangent contre de quoi apprendre des compétences.", "en": "Short of points? Go fishing with Big: his tokens can be traded for what you need to learn skills."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/396560/article/sonic-frontiers-fishing-minigame-guide-tips-tricks/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sonic-frontiers-guide-how-to-earn-treasure-tokens-gold-cards-purple-coins-and-vault-keys"}
+      ]
+    },
+    {
+      "achievement": "KODAMA_REACH_NUM",
+      "tip": {"fr": "Ils traînent par petits groupes un peu partout, souvent en hauteur. Big en échange aussi contre les jetons gagnés à la pêche.", "en": "They hang around in small groups all over, often up high. Big also trades some for the tokens you earn by fishing."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/farm-level-up-stats-sonic-frontiers/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/396560/article/sonic-frontiers-fishing-minigame-guide-tips-tricks/"}
+      ]
+    },
+    {
+      "achievement": "FIRST_KODAMA_ELDER_TALK",
+      "tip": {"fr": "C'est lui qui monte ta vitesse et ta réserve de Rings, en échange des Kocos perdus que tu lui ramènes.", "en": "He is the one who raises your speed and ring capacity, in exchange for the lost Koco you bring back."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/farm-level-up-stats-sonic-frontiers/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/397254/article/sonic-frontiers-beginners-guide-tips-tricks/"}
+      ]
+    },
+    {
+      "achievement": "FIRST_KODAMA_HERMIT_TALK",
+      "tip": {"fr": "C'est lui qui monte ta puissance et ta défense, en échange des graines rouges et bleues que tu ramasses.", "en": "He is the one who raises your power and defense, in exchange for the red and blue seeds you pick up."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/farm-level-up-stats-sonic-frontiers/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/397254/article/sonic-frontiers-beginners-guide-tips-tricks/"}
+      ]
+    },
+    {
+      "achievement": "POWER_LEVEL_REACH_NUM",
+      "tip": {"fr": "Apporte des graines rouges au Koco ermite. Il t'en manque ? Big en échange contre les jetons gagnés à la pêche.", "en": "Bring red seeds to the Hermit Koco. Need more? Big trades them for the tokens you earn by fishing."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/farm-level-up-stats-sonic-frontiers/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/396560/article/sonic-frontiers-fishing-minigame-guide-tips-tricks/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sonic-frontiers-guide-how-to-earn-treasure-tokens-gold-cards-purple-coins-and-vault-keys"}
+      ]
+    },
+    {
+      "achievement": "DEFENCE_LEVEL_REACH_NUM",
+      "tip": {"fr": "Apporte des graines bleues au Koco ermite. Il t'en manque ? Big en échange contre les jetons gagnés à la pêche.", "en": "Bring blue seeds to the Hermit Koco. Need more? Big trades them for the tokens you earn by fishing."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/farm-level-up-stats-sonic-frontiers/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/396560/article/sonic-frontiers-fishing-minigame-guide-tips-tricks/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sonic-frontiers-guide-how-to-earn-treasure-tokens-gold-cards-purple-coins-and-vault-keys"}
+      ]
+    },
+    {
+      "achievement": "RING_LIMIT_REACH_NUM",
+      "tip": {"fr": "Ramène des Kocos perdus au Koco doyen. À chaque palier, tu choisis entre la vitesse et la réserve de Rings.", "en": "Bring lost Koco to the Elder Koco. At each step you choose between speed and ring capacity."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/speed-ring-capacity-sonic-frontiers/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/397254/article/sonic-frontiers-beginners-guide-tips-tricks/"}
+      ]
+    },
+    {
+      "achievement": "SPEED_STATUS_REACH_NUM",
+      "tip": {"fr": "Ramène des Kocos perdus au Koco doyen. À chaque palier, tu choisis entre la vitesse et la réserve de Rings.", "en": "Bring lost Koco to the Elder Koco. At each step you choose between speed and ring capacity."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/speed-ring-capacity-sonic-frontiers/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/397254/article/sonic-frontiers-beginners-guide-tips-tricks/"}
+      ]
+    },
+    {
+      "achievement": "FIRST_METEOR_SHOWER",
+      "tip": {"fr": "Rien à faire de spécial : cela arrive de temps en temps, la nuit. Reste simplement dehors sur une île.", "en": "Nothing special to do: it happens now and then, at night. Just stay outside on an island."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/396974/article/sonic-frontiers-how-to-get-purple-coins/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sonic-frontiers-guide-how-to-earn-treasure-tokens-gold-cards-purple-coins-and-vault-keys"}
+      ]
+    },
+    {
+      "achievement": "PORTAL_REPAIRED_ISLANAD1",
+      "tip": {"fr": "Il faut des engrenages pour rouvrir chaque portail : bats les gardiens de l'île, ce sont eux qui les lâchent. Big peut aussi t'en échanger contre tes prises.", "en": "You need gears to reopen each portal: beat the island's guardians, they drop them. Big can also trade you some for what you catch."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/cyberspace-levels-sonic-frontiers/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/396560/article/sonic-frontiers-fishing-minigame-guide-tips-tricks/"}
+      ]
+    },
+    {
+      "achievement": "PORTAL_REPAIRED_ISLANAD2",
+      "tip": {"fr": "Il faut des engrenages pour rouvrir chaque portail : bats les gardiens de l'île, ce sont eux qui les lâchent. Big peut aussi t'en échanger contre tes prises.", "en": "You need gears to reopen each portal: beat the island's guardians, they drop them. Big can also trade you some for what you catch."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/cyberspace-levels-sonic-frontiers/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/396560/article/sonic-frontiers-fishing-minigame-guide-tips-tricks/"}
+      ]
+    },
+    {
+      "achievement": "PORTAL_REPAIRED_ISLANAD3",
+      "tip": {"fr": "Il faut des engrenages pour rouvrir chaque portail : bats les gardiens de l'île, ce sont eux qui les lâchent. Big peut aussi t'en échanger contre tes prises.", "en": "You need gears to reopen each portal: beat the island's guardians, they drop them. Big can also trade you some for what you catch."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/cyberspace-levels-sonic-frontiers/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/396560/article/sonic-frontiers-fishing-minigame-guide-tips-tricks/"}
+      ]
+    },
+    {
+      "achievement": "PORTAL_REPAIRED_ISLANAD4",
+      "tip": {"fr": "Il faut des engrenages pour rouvrir chaque portail : bats les gardiens de l'île, ce sont eux qui les lâchent. Big peut aussi t'en échanger contre tes prises.", "en": "You need gears to reopen each portal: beat the island's guardians, they drop them. Big can also trade you some for what you catch."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/cyberspace-levels-sonic-frontiers/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/396560/article/sonic-frontiers-fishing-minigame-guide-tips-tricks/"}
+      ]
+    },
+    {
+      "achievement": "FIRST_FISHING_TUTORIAL",
+      "tip": {"fr": "Big t'attend dès la première île. Dévoile d'abord la carte avec les défis, son coin est bien plus facile à trouver.", "en": "Big is waiting on the very first island. Reveal the map with the challenges first, his spot is much easier to find."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/396560/article/sonic-frontiers-fishing-minigame-guide-tips-tricks/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/fishing-spots-sonic-frontiers/"}
+      ]
+    },
+    {
+      "achievement": "FISH_COIN_REACH_NUM",
+      "tip": {"fr": "Le plus rapide : une nuit de pluie de météores. Ramasse les éclats d'étoile, chaque tirage de la machine à sous peut en donner beaucoup.", "en": "The fastest way: a starfall night. Grab the star pieces, each spin of the slot machine can hand out a lot."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/396974/article/sonic-frontiers-how-to-get-purple-coins/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sonic-frontiers-guide-how-to-earn-treasure-tokens-gold-cards-purple-coins-and-vault-keys"}
+      ]
+    },
+    {
+      "achievement": "GET_FISH_ALL",
+      "tip": {"fr": "Choisis un des premiers coins de pêche : le lancer coûte de plus en plus de pièces violettes d'une île à l'autre.", "en": "Pick one of the first fishing spots: a cast costs more and more Purple Coins from one island to the next."},
+      "spoiler": {"fr": "Sur Kronos Island, un lancer coûte une seule pièce.", "en": "On Kronos Island a cast costs a single coin."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/396974/article/sonic-frontiers-how-to-get-purple-coins/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sonic-frontiers-guide-how-to-earn-treasure-tokens-gold-cards-purple-coins-and-vault-keys"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/fishing-spots-sonic-frontiers/"}
+      ]
+    }
+  ]
+}

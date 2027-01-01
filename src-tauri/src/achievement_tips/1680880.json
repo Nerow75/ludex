@@ -43,6 +43,15 @@
       ]
     },
     {
+      "achievement": "SUBQUEST_CINTA",
+      "tip": {"fr": "C'est une quête secondaire de la ville, et elle arrive tard. Repasse y parler aux habitants une fois l'histoire finie.", "en": "It is a side quest in the city, and it comes late. Go back and talk to the people there once the story is over."},
+      "spoiler": {"fr": "Parle à Johedy, dans les beaux quartiers de Cipal, pour lancer « Lost Lullabies ».", "en": "Talk to Johedy, in the nice part of Cipal, to start \"Lost Lullabies\"."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/forspoken-promises-trophy-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/436147/article/forspoken-where-to-find-every-side-quest-detour-locations-guide/"}
+      ]
+    },
+    {
       "achievement": "SUBCON_DANCE",
       "tip": {"fr": "Une seule danse ne suffit pas : il y en a trois, et les deux dernières ne s'ouvrent qu'après la fin de l'histoire.", "en": "One dance is not enough: there are three, and the last two only open after the end of the story."},
       "sources": [
@@ -85,6 +94,15 @@
       ]
     },
     {
+      "achievement": "STAYING_AIR",
+      "tip": {"fr": "Juste après l'avoir appris, le sort ne tient pas assez longtemps. Améliore-le, puis saute d'un endroit très haut.", "en": "Right after you learn it, the spell doesn't last long enough. Upgrade it, then jump from somewhere very high."},
+      "spoiler": {"fr": "La source qui l'apprend est au sud de Visoria intérieure, accessible au chapitre 11.", "en": "The fount that teaches it is in the south of Inner Visoria, reached in chapter 11."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/forspoken-i-can-fly-trophy-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/432098/article/forspoken-how-to-unlock-gliding-spell-location-guide/"}
+      ]
+    },
+    {
       "achievement": "CHALLENGE_ALL",
       "tip": {"fr": "Il y en a 20, dans tout le monde ouvert. Certains sont dans des zones atteintes tard : termine l'histoire avant de faire le tour.", "en": "There are 20, all over the open world. Some are in areas you reach late: finish the story before you go round them."},
       "sources": [
@@ -98,6 +116,14 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/433796/article/forspoken-how-to-find-all-familiars-cat-person-trophy-guide/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/catch-tantas-familiar-cat-forspoken/"}
+      ]
+    },
+    {
+      "achievement": "PHOTOSPOT_ALL",
+      "tip": {"fr": "Tu peux commencer dès le chapitre 4. Une fois une série de photos prise, retourne les montrer aux enfants de Cipal.", "en": "You can start from chapter 4. Once you have taken a few pictures, go back and show them to the children in Cipal."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/forspoken-all-photo-spot-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/436147/article/forspoken-where-to-find-every-side-quest-detour-locations-guide/"}
       ]
     },
     {

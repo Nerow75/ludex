@@ -1,0 +1,42 @@
+{
+  "appid": 619390,
+  "game": "Oddworld: Soulstorm",
+  "checked": "2027-01-01",
+  "hidden": {
+    "CapturedTheTrain": {"fr": "Train capturé", "en": "Captured The Train"},
+    "Scavenger": {"fr": "Pilleur", "en": "Scavenger"},
+    "YoureNotOnFire": {"fr": "Tu n'es (pas) en feu !", "en": "You're (Not) On Fire!"},
+    "SavinThatMoolah": {"fr": "Sauvez ces Moolah", "en": "Savin' That Moolah"},
+    "FriendOfTheMudokonsPart1": {"fr": "Ami des Mudokons, 1e partie", "en": "Friend of the Mudokons, Part 1"},
+    "FriendOfTheMudokonsPart2": {"fr": "Ami des Mudokons, 2e partie", "en": "Friend of the Mudokons, Part 2"},
+    "EscapedTheMines": {"fr": "Fuite des Mines", "en": "Escaped The Sanctum"},
+    "AbeTheHealer": {"fr": "Abe le Guérisseur", "en": "Abe The Healer"}
+  },
+  "tips": [
+    {
+      "achievement": "AsItWasForetold",
+      "tip": {"fr": "Un niveau compte comme bon si tu y sauves au moins 80 % des Mudokons. Il n'est pas nécessaire de réussir tous les niveaux.", "en": "A level counts as good if you save at least 80% of its Mudokons. You don't need to manage it in every level."},
+      "spoiler": {"fr": "Vise 12 bons niveaux sur les 15 premiers : deux niveaux de plus s'ouvrent alors.", "en": "Aim for 12 good levels out of the first 15: two more levels then open."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/oddworld-soulstorm-all-endings-unlock-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/221138/article/oddworld-soulstorm-how-to-get-the-best-ending-good-quarma-guide/"}
+      ]
+    },
+    {
+      "achievement": "Bloodless",
+      "tip": {"fr": "Le Quarma devient positif quand tu sauves au moins 80 % des Mudokons du niveau. Beaucoup sont dans des recoins secrets.", "en": "Quarma turns positive once you save at least 80% of the Mudokons in the level. Many are in secret spots."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/oddworld-soulstorm-all-endings-unlock-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/221138/article/oddworld-soulstorm-how-to-get-the-best-ending-good-quarma-guide/"}
+      ]
+    },
+    {
+      "achievement": "Soulful",
+      "tip": {"fr": "Le Quarma devient positif quand tu sauves au moins 80 % des Mudokons du niveau. Beaucoup sont dans des recoins secrets.", "en": "Quarma turns positive once you save at least 80% of the Mudokons in the level. Many are in secret spots."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/oddworld-soulstorm-all-endings-unlock-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/221138/article/oddworld-soulstorm-how-to-get-the-best-ending-good-quarma-guide/"}
+      ]
+    }
+  ]
+}
