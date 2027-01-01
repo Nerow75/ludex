@@ -1,0 +1,76 @@
+{
+  "appid": 1283400,
+  "game": "Steelrising",
+  "checked": "2027-01-01",
+  "hidden": {
+    "REACHCARRIAGE": {"fr": "En voiture !", "en": "All aboard!"},
+    "DEFEATBISHOP": {"fr": "Le fou de la Cité", "en": "Bishop: Cité"},
+    "DEFEATKNIGHT": {"fr": "Le fou du Louvre", "en": "Bishop: Louvre"},
+    "DEFEATALCHEMIST": {"fr": "La tour du Luxembourg", "en": "Rook: Luxembourg"},
+    "DEFEATTOWER": {"fr": "La tour des Invalides", "en": "Rook: Les Invalides"},
+    "DEFEATCENTAURE": {"fr": "Le cavalier de Montmartre", "en": "Knight: Montmartre"},
+    "DEFEATEXECUTIONER": {"fr": "Le cavalier de la Bastille", "en": "Knight: Bastille"},
+    "DEFEATDAUPHIN": {"fr": "Le Titan fou", "en": "The Mad Titan"},
+    "DEFEATQUEEN": {"fr": "La reine de Versailles", "en": "Queen: Versailles"},
+    "ALLMINIBOSS": {"fr": "Stabilisatrice", "en": "Stabiliser"},
+    "CONSPIRACY": {"fr": "Conspiration", "en": "Conspiracy"},
+    "NECKERSFAMILY": {"fr": "L'amour avant l'argent", "en": "Love before money"},
+    "STATEGICALLIANCE": {"fr": "La lanterne des morts", "en": "Lanterns of the dead"},
+    "POWDERTRACES": {"fr": "Les traces de poudre", "en": "Traces of powder"},
+    "JOURNALISTETHICS": {"fr": "Apprentie journaliste", "en": "Apprentice journalist"},
+    "ROBESPIERRESIDE": {"fr": "Du côté de l'Incorruptible", "en": "Incorruptible"},
+    "LAFAYETTESIDE": {"fr": "Du côté des royalistes", "en": "Royalist"},
+    "ALLSIDEQUESTS": {"fr": "Bouclier du club des Cordeliers", "en": "Shield of the Cordeliers"}
+  },
+  "tips": [
+    {
+      "achievement": "ALLLUDIAANCHORS",
+      "tip": {"fr": "Ses échos suivent toute l'aventure, d'un quartier à l'autre. Fouille aussi après les boss et garde les yeux ouverts jusqu'à la dernière région.", "en": "Her echoes follow the whole adventure, from one district to the next. Search after bosses too, and keep looking up to the last region."},
+      "spoiler": {"fr": "Un écho t'attend après le boss de la Bastille, un autre dans les jardins de Versailles, une fois que tu as parlé à la reine.", "en": "One echo waits after the boss of the Bastille, another in the gardens of Versailles, once you have spoken to the queen."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/358920/article/steelrising-how-to-save-characters-at-the-end-of-each-region-echo-locations-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/steelrising-all-echo-locations"}
+      ]
+    },
+    {
+      "achievement": "ALLTITANSANCHORS",
+      "tip": {"fr": "Chaque personnage a trois échos cachés dans sa région. Il te faut les trois pour pouvoir le sauver à la fin du quartier.", "en": "Each character has three echoes hidden in their region. You need all three to be able to save them at the end of the area."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/358920/article/steelrising-how-to-save-characters-at-the-end-of-each-region-echo-locations-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/steelrising-all-echo-locations"}
+      ]
+    },
+    {
+      "achievement": "FLAMETHROWER",
+      "tip": {"fr": "Les outils d'exploration frappent aussi en combat, chacun avec son élément : feu, foudre ou gel. Ils usent tes munitions élémentaires.", "en": "Exploration tools also hit in combat, each with its own element: fire, lightning or frost. They use up your elemental ammunition."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-debutant-steelrising-517734/"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/394577.html"}
+      ]
+    },
+    {
+      "achievement": "TESLAANCESTOR",
+      "tip": {"fr": "Les outils d'exploration frappent aussi en combat, chacun avec son élément : feu, foudre ou gel. Ils usent tes munitions élémentaires.", "en": "Exploration tools also hit in combat, each with its own element: fire, lightning or frost. They use up your elemental ammunition."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-debutant-steelrising-517734/"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/394577.html"}
+      ]
+    },
+    {
+      "achievement": "ICETERMINATOR",
+      "tip": {"fr": "Les outils d'exploration frappent aussi en combat, chacun avec son élément : feu, foudre ou gel. Ils usent tes munitions élémentaires.", "en": "Exploration tools also hit in combat, each with its own element: fire, lightning or frost. They use up your elemental ammunition."},
+      "sources": [
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-debutant-steelrising-517734/"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/394577.html"}
+      ]
+    },
+    {
+      "achievement": "CATCHTHEMALL",
+      "tip": {"fr": "Les coffres ne suffisent pas : huit tenues s'achètent. Repasse à la boutique au fil de l'histoire, elle en propose de nouvelles.", "en": "Chests are not enough: eight outfits have to be bought. Check the shop again as the story moves on, it offers new ones."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/steelrising-all-outfit-locations-fashion-victim-trophy-guide"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/steelrising-how-to-unlock-all-outfits/"}
+      ]
+    }
+  ]
+}

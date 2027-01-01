@@ -1,0 +1,152 @@
+{
+  "appid": 1643320,
+  "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+  "checked": "2027-01-01",
+  "hidden": {
+    "GoodbyeLesserZone": {"fr": "Bonne chasse, Stalker", "en": "Good hunting, stalker"},
+    "MeetShram": {"fr": "Tu veux un toast ?", "en": "Would you like some toast?"},
+    "MainPrize": {"fr": "L’œil sur la récompense", "en": "Eyes on the prize"},
+    "CrystalLock": {"fr": "Maison de verre", "en": "House of glass"},
+    "KillFaust": {"fr": "Telle est la volonté du Monolithe", "en": "Such is the will of the Monolith"},
+    "OSoznanie": {"fr": "Je vois que tu as beaucoup de questions", "en": "I see you have many questions"},
+    "DoctorMystery": {"fr": "Serment du docteur", "en": "Doctor's oath"},
+    "MeetStrelok": {"fr": "Légende vivante", "en": "Living legend"},
+    "MeetDegtyarev": {"fr": "Le gardien de Prypiat", "en": "The Prypiat guardian"},
+    "EndingKorshunov": {"fr": "Meilleur des mondes", "en": "Brave new world"},
+    "EndingShram": {"fr": "Un jour sans fin", "en": "Today never ends"},
+    "EndingStrelok": {"fr": "Elle ne sera jamais libre", "en": "She will never be free"},
+    "EndingKaymanov": {"fr": "Projet Y", "en": "Project Y"},
+    "SaveChernozem": {"fr": "Les gardiens se planquent", "en": "Wardens drool"},
+    "TheSmartest": {"fr": "Astuces de Stalker", "en": "Stalker's smarts"},
+    "SaveSkadovsk": {"fr": "Le bon vieux temps", "en": "The good ol' days"},
+    "ShootApples": {"fr": "Guillaume Tell", "en": "Apple-shot"},
+    "SaveZalesie": {"fr": "Le baptême du feu", "en": "Baptism by fire"},
+    "Povodok": {"fr": "En laisse", "en": "On a leash"},
+    "VerySpecialWeapon": {"fr": "À toi de jouer !", "en": "Your move!"},
+    "KillStrelok": {"fr": "Les légendes ne meurent jamais", "en": "Legends never die"},
+    "KillKorshunov": {"fr": "Tout est tranquille dans la Zone", "en": "All quiet in the Zone"},
+    "KillShram": {"fr": "Hélas, pauvre Yorick", "en": "Alas poor Yorick"},
+    "AcceptFaustHelp": {"fr": "Un pas de travers", "en": "One awkward step"},
+    "DeclineFaustHelp": {"fr": "Émissaire du Monolithe", "en": "Monolith envoy"},
+    "BetweenTheLines": {"fr": "Entre les lignes", "en": "Between the lines"},
+    "FindAllScanners": {"fr": "Scan terminé", "en": "Scanning complete"},
+    "DLC1_Woods": {"fr": "Zone haute tension", "en": "High voltage"},
+    "DLC1_Agreement": {"fr": "Casus Belli", "en": "Casus Belli"},
+    "DLC1_Science": {"fr": "Le territoire de l’avenir", "en": "The territory of the future"},
+    "DLC1_BubbleLeave": {"fr": "Bon retour", "en": "Welcome back"},
+    "DLC1_OldLegends": {"fr": "Ombres des idoles", "en": "Shadows of the idols"},
+    "DLC1_SideMavka": {"fr": "La Liberté de choix", "en": "Freedom of Choice"},
+    "DLC1_SideZulus": {"fr": "C’est notre Devoir", "en": "This is our Duty"},
+    "DLC1_Brainstorm": {"fr": "L’esprit en jeu", "en": "It's a no-brainer!"},
+    "DLC1_ArenaBoss": {"fr": "La fin de l’âge d’or", "en": "The end of the Golden Era"},
+    "DLC1_RailLeader": {"fr": "Son ultime ordre", "en": "His last order"},
+    "DLC1_HomeSweetHome": {"fr": "Kilomètre Zéro", "en": "Kilometer Zero"},
+    "DLC1_DutyCamp": {"fr": "Au cœur de l’ennemi", "en": "In the heart of the enemy"},
+    "DLC1_FreedomCamp": {"fr": "L’heure de la Liberté", "en": "The times of Freedom"},
+    "DLC1_OneTrueDuty": {"fr": "Battez-vous... et triomphez !", "en": "Battle on – and win your battle!"},
+    "DLC1_TrueFreedomPrice": {"fr": "Contra spem spero", "en": "Contra spem spero"},
+    "DLC1_Assembler": {"fr": "L’attrait de la Torche", "en": "The draw of the Flare"},
+    "DLC1_HeartHunter": {"fr": "Sale besogne", "en": "Get your hands dirty"},
+    "DLC1_WhatsThatNoise": {"fr": "Les voix de la Zone", "en": "Voices of the Zone"}
+  },
+  "tips": [
+    {
+      "achievement": "ArtiHoarder",
+      "tip": {"fr": "Les quatre légendaires n'ont pas de place fixe : chacun sort au hasard dans son type d'anomalie (gravité, feu, acide, électricité).", "en": "The four legendary ones have no fixed place: each appears at random in its own type of anomaly (gravity, fire, acid, electricity)."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/stalker-2-legendary-artifacts-all-locations-and-effects/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/all-legendary-artifacts-in-stalker-2/"}
+      ]
+    },
+    {
+      "achievement": "ArchiHoarder",
+      "tip": {"fr": "Il y en a six, chacun toujours au même endroit, dans une grande anomalie unique. Sauvegarde avant d'approcher : elles tuent vite.", "en": "There are six, each always in the same place, inside one large unique anomaly. Save before you get close: they kill fast."},
+      "spoiler": {"fr": "Bulba à l'est de Zalissya, le champ de pavots, le Tourbillon de feu des tours de refroidissement, la Brume de la forêt brûlée, les Feux errants de Zaton et la Tornade près de Yaniv.", "en": "Bulba east of Zalissya, the Poppy Field, the Fire Whirl at the cooling towers, the Mist in the Burnt Forest, the Wandering Lights in Zaton and the Tornado near Yaniv."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-6-arch-anomaly-artifact-locations-in-stalker-2/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/stalker-2-legendary-artifacts-all-locations-and-effects/"}
+      ]
+    },
+    {
+      "achievement": "EndingKorshunov",
+      "tip": {"fr": "Garde une sauvegarde à part avant chacune des dernières grandes missions : deux choix mènent à cette fin.", "en": "Keep a separate save before each of the last big missions: two choices lead to this ending."},
+      "spoiler": {"fr": "Réponds « Life is for the living » à Scar, puis « I'm not your enemy » à Korshunov dans Dangerous Liaisons (noms anglais).", "en": "Answer \"Life is for the living\" to Scar, then \"I'm not your enemy\" to Korshunov in Dangerous Liaisons."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/521631/article/stalker-2-how-to-unlock-all-endings/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-endings-in-stalker-2-heart-of-chornobyl/"}
+      ]
+    },
+    {
+      "achievement": "EndingShram",
+      "tip": {"fr": "Garde une sauvegarde à part avant chacune des dernières grandes missions : deux choix mènent à cette fin.", "en": "Keep a separate save before each of the last big missions: two choices lead to this ending."},
+      "spoiler": {"fr": "Réponds « Eternal Spring » à Scar dans Subtle Matter, puis échappe-toi face à Korshunov dans Dangerous Liaisons (noms anglais).", "en": "Answer \"Eternal Spring\" to Scar in Subtle Matter, then escape from Korshunov in Dangerous Liaisons."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/521631/article/stalker-2-how-to-unlock-all-endings/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-endings-in-stalker-2-heart-of-chornobyl/"}
+      ]
+    },
+    {
+      "achievement": "EndingStrelok",
+      "tip": {"fr": "Garde une sauvegarde à part avant chacune des dernières grandes missions : trois choix décident de la fin.", "en": "Keep a separate save before each of the last big missions: three choices decide the ending."},
+      "spoiler": {"fr": "Réponds « Life is for the living » à Scar, échappe-toi face à Korshunov, puis tire sur le docteur dans The Last Wish (noms anglais).", "en": "Answer \"Life is for the living\" to Scar, escape from Korshunov, then shoot the doctor in The Last Wish."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/521631/article/stalker-2-how-to-unlock-all-endings/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-endings-in-stalker-2-heart-of-chornobyl/"}
+      ]
+    },
+    {
+      "achievement": "EndingKaymanov",
+      "tip": {"fr": "Garde une sauvegarde à part avant chacune des dernières grandes missions : trois choix décident de la fin.", "en": "Keep a separate save before each of the last big missions: three choices decide the ending."},
+      "spoiler": {"fr": "Réponds « Life is for the living » à Scar, échappe-toi face à Korshunov, puis baisse ton arme devant le docteur dans The Last Wish (noms anglais).", "en": "Answer \"Life is for the living\" to Scar, escape from Korshunov, then lower your gun in front of the doctor in The Last Wish."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/521631/article/stalker-2-how-to-unlock-all-endings/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-endings-in-stalker-2-heart-of-chornobyl/"}
+      ]
+    },
+    {
+      "achievement": "DLC1_SideMavka",
+      "tip": {"fr": "Un seul choix, vers le milieu de l'extension, décide de toute la suite. Garde une sauvegarde à part pour voir l'autre côté.", "en": "A single choice, around the middle of the expansion, decides everything after it. Keep a separate save to see the other side."},
+      "spoiler": {"fr": "Dans le laboratoire X16, quand Mavka et Zulu se disputent, donne raison à Mavka.", "en": "In Laboratory X16, when Mavka and Zulu argue, back Mavka."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/stalker-2-cost-of-hope-the-destructive-power-of-the-mind-walkthrough/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/stalker-2-cost-of-hope-all-main-side-missions/"}
+      ]
+    },
+    {
+      "achievement": "DLC1_SideZulus",
+      "tip": {"fr": "Un seul choix, vers le milieu de l'extension, décide de toute la suite. Garde une sauvegarde à part pour voir l'autre côté.", "en": "A single choice, around the middle of the expansion, decides everything after it. Keep a separate save to see the other side."},
+      "spoiler": {"fr": "Dans le laboratoire X16, quand Mavka et Zulu se disputent, donne raison à Zulu.", "en": "In Laboratory X16, when Mavka and Zulu argue, back Zulu."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/stalker-2-cost-of-hope-the-destructive-power-of-the-mind-walkthrough/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/stalker-2-cost-of-hope-all-main-side-missions/"}
+      ]
+    },
+    {
+      "achievement": "DLC1_OneTrueDuty",
+      "tip": {"fr": "Un seul choix, vers le milieu de l'extension, décide de toute la suite. Garde une sauvegarde à part pour voir l'autre côté.", "en": "A single choice, around the middle of the expansion, decides everything after it. Keep a separate save to see the other side."},
+      "spoiler": {"fr": "Dans le laboratoire X16, quand Mavka et Zulu se disputent, donne raison à Zulu.", "en": "In Laboratory X16, when Mavka and Zulu argue, back Zulu."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/stalker-2-cost-of-hope-the-destructive-power-of-the-mind-walkthrough/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/stalker-2-cost-of-hope-all-main-side-missions/"}
+      ]
+    },
+    {
+      "achievement": "DLC1_TrueFreedomPrice",
+      "tip": {"fr": "Un seul choix, vers le milieu de l'extension, décide de toute la suite. Garde une sauvegarde à part pour voir l'autre côté.", "en": "A single choice, around the middle of the expansion, decides everything after it. Keep a separate save to see the other side."},
+      "spoiler": {"fr": "Dans le laboratoire X16, quand Mavka et Zulu se disputent, donne raison à Mavka.", "en": "In Laboratory X16, when Mavka and Zulu argue, back Mavka."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/stalker-2-cost-of-hope-the-destructive-power-of-the-mind-walkthrough/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/stalker-2-cost-of-hope-all-main-side-missions/"}
+      ]
+    },
+    {
+      "achievement": "DLC1_WhatsThatNoise",
+      "tip": {"fr": "Une des anomalies de la nouvelle région parle à qui s'arrête pour l'écouter.", "en": "One of the anomalies in the new region speaks to those who stop and listen."},
+      "spoiler": {"fr": "L'anomalie Faraday est au sud-est de l'atelier d'essai, dans la Forêt de Fer. Écoute-la : un repère apparaît sur la carte, avec un coffre à ouvrir (code 5043).", "en": "The Faraday Anomaly is south-east of the Testing Workshop, in the Iron Forest. Listen to it: a marker appears on the map, with a safe to open (code 5043)."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/stalker-2-cost-of-hope-codes/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/stalker-2-cost-of-hope-all-iron-forest-safe-codes-locations/"}
+      ]
+    }
+  ]
+}

@@ -58,6 +58,25 @@ fn progress() -> Progress {
     }
 }
 
+/// À retirer le jour où `ENABLED` repasse à `true`.
+#[test]
+fn coupe_rien_n_est_lu_et_l_ancien_cache_part() {
+    let dir = std::env::temp_dir().join(format!("ludex-epic-off-{}", std::process::id()));
+    std::fs::create_dir_all(&dir).unwrap();
+    let mut cache = filled();
+    cache.path = dir.join(FILE);
+    cache.record_player("min", Some(progress()), 2_000);
+    cache.save();
+    assert!(dir.join(FILE).exists());
+    init(&dir, Some(USER));
+    assert!(!dir.join(FILE).exists());
+    assert!(get().is_none());
+    let mut games = [hades()];
+    apply(&mut games);
+    assert!(games[0].achievements.is_none() && details(&games[0]).is_none());
+    std::fs::remove_dir_all(&dir).unwrap();
+}
+
 #[test]
 fn lit_la_vraie_liste_d_epic() {
     let items = parse_list(LIST).unwrap();

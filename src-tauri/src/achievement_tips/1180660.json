@@ -1,0 +1,112 @@
+{
+  "appid": 1180660,
+  "game": "Tell Me Why",
+  "checked": "2027-01-01",
+  "hidden": {
+    "Achievement01": {"fr": "Chapitre 1", "en": "Chapter One"},
+    "Achievement02": {"fr": "Dans le rétroviseur", "en": "Rear View Mirror"},
+    "Achievement03": {"fr": "Retour aux sources", "en": "Homecoming"},
+    "Achievement06": {"fr": "Liés par le mensonge", "en": "Bound To A Lie"},
+    "Achievement08": {"fr": "À cœur ouvert", "en": "Full Confession"},
+    "Achievement11": {"fr": "Gobelins Malins", "en": "Crafty Goblins"},
+    "Achievement23": {"fr": "Tête de mule", "en": "This Is Despicable"},
+    "Achievement24": {"fr": "Chapitre 2", "en": "Chapter Two"},
+    "Achievement25": {"fr": "Repose en paix", "en": "Rest In Peace"},
+    "Achievement43": {"fr": "Affaire non résolue", "en": "Cold Case"},
+    "Achievement44": {"fr": "Arborglyphe", "en": "Arborglyph"},
+    "Achievement28": {"fr": "Quel est le problème ?", "en": "State Your Emergency"},
+    "Achievement29": {"fr": "Remember Strange Vampyr", "en": "Remember Strange Vampyr"},
+    "Achievement33": {"fr": "Un nouveau chapitre", "en": "A New Chapter"},
+    "Achievement34": {"fr": "Fermer avant de partir", "en": "Lock-Up And Go"},
+    "Achievement45": {"fr": "C'est toi mon papa ?", "en": "Are You My Daddy?"},
+    "Achievement35": {"fr": "Le trésor perdu de la princesse", "en": "The Princess' Lost Treasure"},
+    "Achievement37": {"fr": "Chaque chose à sa place", "en": "And Everything In Its Place"}
+  },
+  "tips": [
+    {
+      "achievement": "Achievement08",
+      "tip": {"fr": "Chapitre 1 : avant de lui parler, fouille tout son bureau. Sans les preuves, tu ne pourras pas bien répondre.", "en": "Chapter 1: before you talk to her, search her whole office. Without the evidence you cannot answer well."},
+      "spoiler": {"fr": "Lis le mail sur son ordinateur et le carnet de 2004 dans l'armoire. Réponds octobre 2004, puis qu'elle lui a parlé du camp.", "en": "Read the email on her computer and the 2004 notebook in the cupboard. Answer October 2004, then that she told her about the camp."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/tell-achievement-guide-roadmap/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/208050/article/tell-me-why-episode-1-how-to-solve-all-puzzles-solutions-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement10",
+      "tip": {"fr": "Chapitre 1, à l'accueil. Le mot de passe est un nom propre.", "en": "Chapter 1, at the front desk. The password is a proper name."},
+      "spoiler": {"fr": "Compte D. Wilson, mot de passe Salem.", "en": "Account D. Wilson, password Salem."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/tell-achievement-guide-roadmap/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/208050/article/tell-me-why-episode-1-how-to-solve-all-puzzles-solutions-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement11",
+      "tip": {"fr": "Chapitre 1. Trois animaux à choisir dans le bon ordre.", "en": "Chapter 1. Three animals to pick in the right order."},
+      "spoiler": {"fr": "L'élan, l'ours, puis le pélican.", "en": "Moose, bear, then pelican."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/tell-achievement-guide-roadmap/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/208050/article/tell-me-why-episode-1-how-to-solve-all-puzzles-solutions-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement17",
+      "tip": {"fr": "Chapitre 1, avec Tyler : fouille sous la maison avant d'y entrer. Il y en a treize à trouver dans tout le jeu.", "en": "Chapter 1, as Tyler: search under the house before you go in. There are thirteen to find in the whole game."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/tell-achievement-guide-roadmap/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/209108/article/tell-me-why-episodes-1-2-3-complete-collectibles-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement33",
+      "tip": {"fr": "Le jeu a deux épilogues, et chacun donne son succès. Il faut donc revoir la fin avec d'autres grands choix.", "en": "The game has two epilogues, and each one gives its own achievement. You need to see the ending again with other big choices."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/tell-achievement-guide-roadmap/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/209111/article/tell-me-why-episode-3-how-to-unlock-both-endings-all-puzzle-solutions/"}
+      ]
+    },
+    {
+      "achievement": "Achievement34",
+      "tip": {"fr": "Le jeu a deux épilogues, et chacun donne son succès. Il faut donc revoir la fin avec d'autres grands choix.", "en": "The game has two epilogues, and each one gives its own achievement. You need to see the ending again with other big choices."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/tell-achievement-guide-roadmap/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/209111/article/tell-me-why-episode-3-how-to-unlock-both-endings-all-puzzle-solutions/"}
+      ]
+    },
+    {
+      "achievement": "Achievement46",
+      "tip": {"fr": "À chaque choix, soutiens ton jumeau. Le lien se construit sur les trois chapitres, pas seulement à la fin.", "en": "At every choice, support your twin. The bond is built over the three chapters, not just at the end."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/tell-achievement-guide-roadmap/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/209111/article/tell-me-why-episode-3-how-to-unlock-both-endings-all-puzzle-solutions/"}
+      ]
+    },
+    {
+      "achievement": "Achievement37",
+      "tip": {"fr": "Dernier chapitre, dans la grange. Il faut les treize figurines : chaque scène se rejoue depuis le menu si l'une manque.", "en": "Last chapter, in the barn. You need all thirteen figures: each scene can be replayed from the menu if one is missing."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/tell-achievement-guide-roadmap/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/209108/article/tell-me-why-episodes-1-2-3-complete-collectibles-locations-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/209111/article/tell-me-why-episode-3-how-to-unlock-both-endings-all-puzzle-solutions/"}
+      ]
+    },
+    {
+      "achievement": "Achievement38",
+      "tip": {"fr": "Chapitre 3 : propose ton aide, puis va chercher la bouteille rouge dans le placard de la pièce voisine.", "en": "Chapter 3: offer your help, then fetch the red bottle from the cupboard in the next room."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/tell-achievement-guide-roadmap/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/209111/article/tell-me-why-episode-3-how-to-unlock-both-endings-all-puzzle-solutions/"}
+      ]
+    },
+    {
+      "achievement": "Achievement40",
+      "tip": {"fr": "Chapitre 3, au commissariat : écoute la conversation avant qu'on vienne te parler, puis donne la bonne réponse.", "en": "Chapter 3, at the police station: listen in on the conversation before someone comes to talk to you, then give the right answer."},
+      "spoiler": {"fr": "Réponds que c'est un animal.", "en": "Answer that it is an animal."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/tell-achievement-guide-roadmap/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/209111/article/tell-me-why-episode-3-how-to-unlock-both-endings-all-puzzle-solutions/"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "appid": 2582320,
+  "game": "Mixtape",
+  "checked": "2027-01-01",
+  "hidden": {
+    "LastSong": {"fr": "Dernier morceau", "en": "Last Song"}
+  },
+  "tips": [
+    {
+      "achievement": "Thrashed",
+      "tip": {"fr": "Chapitre 1 : une voiture passe pendant la première descente, saute par-dessus. Raté ? Le choix des chapitres permet de recommencer.", "en": "Chapter 1: a car drives past during the first ride, jump over it. Missed it? Chapter select lets you try again."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/mixtape-achievement-and-trophy-guide-and-roadmap/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mixtape"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mixtape-all-collectibles-and-trophies"}
+      ]
+    },
+    {
+      "achievement": "FrontToBack",
+      "tip": {"fr": "Dans chaque chambre, fais d'abord le tour des objets et reparle à tes deux amis après chaque souvenir : de nouvelles discussions s'ouvrent.", "en": "In each bedroom, check every object first and talk to your two friends again after each memory: new conversations open up."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/mixtape-achievement-and-trophy-guide-and-roadmap/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mixtape-all-collectibles-and-trophies"}
+      ]
+    },
+    {
+      "achievement": "FrenchConnection",
+      "tip": {"fr": "Chapitre 3 : laisse la scène durer une minute entière avant d'arrêter.", "en": "Chapter 3: let the scene last a full minute before you stop."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/mixtape-achievement-and-trophy-guide-and-roadmap/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mixtape"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mixtape-all-collectibles-and-trophies"}
+      ]
+    },
+    {
+      "achievement": "SmoothShopper",
+      "tip": {"fr": "Chapitre 5. Il faut tenir sans choc jusqu'à l'arrivée ; sinon, relance le chapitre.", "en": "Chapter 5. You need to hold on without a bump until you arrive; if not, restart the chapter."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/mixtape-achievement-and-trophy-guide-and-roadmap/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mixtape"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mixtape-all-collectibles-and-trophies"}
+      ]
+    },
+    {
+      "achievement": "GrungeMetalAlchemist",
+      "tip": {"fr": "Chapitre 8. Quatre parfums à mélanger.", "en": "Chapter 8. Four flavours to mix."},
+      "spoiler": {"fr": "Blue Crush, Bubblegum, Lime et Orange (noms anglais).", "en": "Blue Crush, Bubblegum, Lime and Orange."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/mixtape-achievement-and-trophy-guide-and-roadmap/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mixtape"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mixtape-all-collectibles-and-trophies"}
+      ]
+    },
+    {
+      "achievement": "ConeIslandBaby",
+      "tip": {"fr": "Chapitre 11 : vise chaque cône que tu vois, sans attendre la fin du trajet.", "en": "Chapter 11: aim for every cone you see, do not wait for the end of the ride."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/mixtape-achievement-and-trophy-guide-and-roadmap/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mixtape"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mixtape-all-collectibles-and-trophies"}
+      ]
+    },
+    {
+      "achievement": "SkimGordon",
+      "tip": {"fr": "Chapitre 12, pendant les ricochets : la balançoire est au bord, sers-toi d'un de tes lancers pour la viser.", "en": "Chapter 12, while skipping stones: the swing is on the side, use one of your throws to aim at it."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/mixtape-achievement-and-trophy-guide-and-roadmap/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mixtape"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mixtape-all-collectibles-and-trophies"}
+      ]
+    },
+    {
+      "achievement": "InstructionsNotRequired",
+      "tip": {"fr": "Retourne l'appareil, ouvre le capot, mets les deux piles dans le bon sens, puis retourne-le et allume-le. Raté ? Recommence par le choix des chapitres.", "en": "Turn the device over, open the cover, put in the two batteries the right way round, then turn it back and switch it on. Missed it? Try again with chapter select."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/mixtape-achievement-and-trophy-guide-and-roadmap/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mixtape"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mixtape-all-collectibles-and-trophies"}
+      ]
+    },
+    {
+      "achievement": "AndItsOuttaThere",
+      "tip": {"fr": "Chapitre 14. Il faut toutes les balles : au premier raté, recommence.", "en": "Chapter 14. You need every single ball: start again at the first miss."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/mixtape-achievement-and-trophy-guide-and-roadmap/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mixtape"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mixtape-all-collectibles-and-trophies"}
+      ]
+    },
+    {
+      "achievement": "TriplePly",
+      "tip": {"fr": "Chapitre 15. Rien d'autre à faire que lancer sans t'arrêter.", "en": "Chapter 15. Nothing else to do but keep throwing."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/mixtape-achievement-and-trophy-guide-and-roadmap/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mixtape"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mixtape-all-collectibles-and-trophies"}
+      ]
+    },
+    {
+      "achievement": "ItsThePigsDarling",
+      "tip": {"fr": "Chapitre 16, pendant la promenade en l'air : ils passent juste devant toi.", "en": "Chapter 16, during the float in the air: they come right in front of you."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/mixtape-achievement-and-trophy-guide-and-roadmap/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mixtape"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mixtape-all-collectibles-and-trophies"}
+      ]
+    },
+    {
+      "achievement": "DontMove",
+      "tip": {"fr": "Chapitre 18 : mitraille dès que tu as l'appareil photo, le sujet n'a aucune importance.", "en": "Chapter 18: snap away as soon as you have the camera, the subject does not matter."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/mixtape-achievement-and-trophy-guide-and-roadmap/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mixtape"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mixtape-all-collectibles-and-trophies"}
+      ]
+    },
+    {
+      "achievement": "AppetiteForDestruction",
+      "tip": {"fr": "Chapitre 19 : martèle les deux gâchettes pendant toute la descente, tout ce qui est marqué doit sauter.", "en": "Chapter 19: mash both triggers during the whole ride, everything that is marked must blow up."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/mixtape-achievement-and-trophy-guide-and-roadmap/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mixtape-all-collectibles-and-trophies"}
+      ]
+    },
+    {
+      "achievement": "PaintItBlackIfYouWant",
+      "tip": {"fr": "Chapitre 21. Il y a juste assez de temps : avance par longues bandes, sans revenir en arrière.", "en": "Chapter 21. There is just enough time: work in long strips, without going back."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/mixtape-achievement-and-trophy-guide-and-roadmap/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mixtape"}
+      ]
+    },
+    {
+      "achievement": "SofaKingFast",
+      "tip": {"fr": "Chapitre 22 : pars tout de suite vers la droite, sans détour, jusqu'à la zone marquée.", "en": "Chapter 22: head right at once, with no detour, up to the marked area."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/mixtape-achievement-and-trophy-guide-and-roadmap/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mixtape"}
+      ]
+    },
+    {
+      "achievement": "LeavesThatAreGreen",
+      "tip": {"fr": "Chapitre 23 : garde la gâchette enfoncée pour charger le balai et pousser de gros tas hors du cercle.", "en": "Chapter 23: hold the trigger to power up the broom and push big piles out of the circle."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/mixtape-achievement-and-trophy-guide-and-roadmap/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mixtape"}
+      ]
+    },
+    {
+      "achievement": "FromTheHip",
+      "tip": {"fr": "Chapitre 24. Les bouteilles comptent aussi : il faut vider tout ce qui est posé sur la voiture.", "en": "Chapter 24. The bottles count too: you need to clear everything on the car."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/mixtape-achievement-and-trophy-guide-and-roadmap/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mixtape"}
+      ]
+    },
+    {
+      "achievement": "Doppelbanger",
+      "tip": {"fr": "Chapitre 26, avec l'autre succès du vidéoclub. Prends ton temps, rien ne presse.", "en": "Chapter 26, along with the other video store achievement. Take your time, there is no rush."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/mixtape-achievement-and-trophy-guide-and-roadmap/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mixtape"}
+      ]
+    },
+    {
+      "achievement": "TapeheadGraveyard",
+      "tip": {"fr": "Chapitre 26, avec l'autre succès du vidéoclub. Prends ton temps, rien ne presse.", "en": "Chapter 26, along with the other video store achievement. Take your time, there is no rush."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/mixtape-achievement-and-trophy-guide-and-roadmap/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mixtape"}
+      ]
+    },
+    {
+      "achievement": "WellTakeALookAtYou",
+      "tip": {"fr": "Chapitre 27. Il faut un parcours parfait ; en cas d'erreur, relance le chapitre.", "en": "Chapter 27. You need a perfect run; if you slip up, restart the chapter."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/mixtape-achievement-and-trophy-guide-and-roadmap/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mixtape"}
+      ]
+    },
+    {
+      "achievement": "BannedInMassachusetts",
+      "tip": {"fr": "Chapitre 28 : martèle les deux gâchettes sans t'arrêter tant que les fusées partent.", "en": "Chapter 28: mash both triggers without stopping while the fireworks go up."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/mixtape-achievement-and-trophy-guide-and-roadmap/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mixtape"}
+      ]
+    },
+    {
+      "achievement": "FightForYourRight",
+      "tip": {"fr": "Chapitre 29 : accepte tout ce qu'on te tend, puis vide aussi la baignoire et l'assiette, en plusieurs fois.", "en": "Chapter 29: accept everything you are offered, then empty the bathtub and the plate too, in several goes."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/mixtape-achievement-and-trophy-guide-and-roadmap/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mixtape"}
+      ]
+    }
+  ]
+}
