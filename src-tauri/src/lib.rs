@@ -22,6 +22,7 @@ mod editions;
 mod daily_copy;
 mod deeplink;
 mod diagnostic;
+mod epic_achievements;
 mod epic_free;
 mod ggdeals;
 mod discover;
@@ -1683,8 +1684,9 @@ fn store(state: &AppState, result: &mut ScanResult) -> Result<watch::Changes, St
             covers::apply(g, data.covers.get(&g.id), images.root(), &mut originals);
         });
     }
-    // Succès GOG déjà lus par le compte GOG (aucune requête ici).
+    // Succès déjà lus par les comptes GOG et Epic (aucune requête ici).
     gog_achievements::apply(&mut result.games);
+    epic_achievements::apply(&mut result.games);
     achievement_marks::apply(&mut result.games, &*lock(&state.data)?);
     let mut games = lock(&state.games)?;
     let changes = watch::changes(&games, &result.games);
@@ -1716,6 +1718,7 @@ fn after_scan(app: &tauri::AppHandle, state: &AppState) {
     epic_free::resolve(app.clone());
     giveaways::resolve(app.clone());
     gog_achievements::resolve(app.clone());
+    epic_achievements::resolve(app.clone());
     refresh_tray(app, false);
     check_disks(app);
 }
@@ -1925,9 +1928,12 @@ fn refresh_global(state: &AppState, appids: &[u32]) {
 async fn game_achievements(app: AppHandle, id: String) -> Result<Vec<library::Achievement>, String> {
     blocking(move || {
         let state = app.state::<AppState>();
-        // Jeu GOG : liste relue par le compte GOG si elle a plus de 10 minutes (rien sans compte).
-        if gog_achievements::product_of(&find_game(&state, &id)?).is_some() {
+        // Jeu GOG ou Epic : relu par le compte après 10 minutes (rien sans compte).
+        let asked = find_game(&state, &id)?;
+        if gog_achievements::product_of(&asked).is_some() {
             gog_achievements::refresh_game(&app, &id);
+        } else if epic_achievements::namespace_of(&asked).is_some() {
+            epic_achievements::refresh_game(&app, &id);
         }
         let game = find_game(&state, &id)?;
         let store = game.achievements.as_ref().map_or(library::AchievementStore::Manual, |a| a.store);
@@ -2160,7 +2166,7 @@ fn open_wiki_page(app: tauri::AppHandle, state: State<'_, AppState>, id: String)
 async fn showcase(app: AppHandle) -> Result<showcase::Showcase, String> {
     blocking(move || {
         let state = app.state::<AppState>();
-        // Jeux Steam et GOG (succès déjà lus par le compte GOG, aucune requête de plus).
+        // Steam, GOG et Epic (succès déjà lus par leur compte, aucune requête de plus).
         let games: Vec<Game> = lock(&state.games)?.iter().filter(|g| !g.hidden && achievement_marks::in_showcase(g)).cloned().collect();
         let unlocked: Vec<&Game> = games.iter().filter(|g| g.achievements.as_ref().is_some_and(|a| a.unlocked > 0)).collect();
         let appids: Vec<u32> = unlocked
@@ -3493,6 +3499,7 @@ pub fn run() {
             app.manage(epic_online::Epic::new(&app.state::<AppState>().data_dir));
             app.manage(steam_owned::SteamOwned::new(&app.state::<AppState>().data_dir));
             gog_achievements::init(&app.state::<AppState>().data_dir);
+            epic_achievements::init(&app.state::<AppState>().data_dir, app.state::<epic_online::Epic>().owner().as_deref());
             steamgriddb::init(&app.state::<AppState>().data_dir);
             ggdeals::init(&app.state::<AppState>().data_dir);
             achievement_guides::init(&app.state::<AppState>().data_dir);

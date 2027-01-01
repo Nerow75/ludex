@@ -176,7 +176,7 @@ pub fn fetch(appids: &[u32]) -> Vec<(u32, Option<Percents>)> {
 
 /// Liste complète des succès d'un jeu, quelle que soit sa boutique : Steam = cache local du client
 /// (`steam` : `None` si Steam est introuvable) avec les pourcentages mondiaux déjà connus ; GOG =
-/// cache des succès lus par le compte GOG, rareté comprise. Aucune requête ici. `None` : rien.
+/// cache des succès lus par le compte GOG, rareté comprise ; Epic = de même avec le compte Epic. Aucune requête ici. `None` : rien.
 pub fn details_of(game: &Game, steam: Option<&SteamStats>, global: &GlobalCache) -> Option<Vec<Achievement>> {
     match game.achievements.as_ref()?.store {
         AchievementStore::Steam => {
@@ -193,6 +193,7 @@ pub fn details_of(game: &Game, steam: Option<&SteamStats>, global: &GlobalCache)
             let product = crate::gog_achievements::product_of(game)?;
             crate::gog_achievements::get()?.with(|c| c.details(product))?
         }
+        AchievementStore::Epic => crate::epic_achievements::details(game),
         AchievementStore::Manual => game.achievements.as_ref().map(|a| a.manual.clone()),
     }
 }
@@ -222,7 +223,7 @@ pub fn sort_for_display(list: &mut [Achievement]) {
 #[derive(Clone, Debug, Serialize, PartialEq)]
 #[serde(rename_all = "camelCase")]
 pub struct Unlock {
-    /// Boutique du succès (Steam, GOG).
+    /// Boutique du succès (Steam, GOG, Epic).
     pub store: AchievementStore,
     pub game_id: String,
     pub game_title: String,
@@ -327,7 +328,7 @@ pub fn build(games: &[Game], details: &[(&Game, Vec<Achievement>)]) -> Showcase 
     recent.sort_by_key(|u| std::cmp::Reverse(u.unlocked_at));
     recent.truncate(TOP);
 
-    let stores = [AchievementStore::Steam, AchievementStore::Gog, AchievementStore::Manual].into_iter().filter(|s| with().any(|(_, a)| a.store == *s)).collect();
+    let stores = [AchievementStore::Steam, AchievementStore::Gog, AchievementStore::Epic, AchievementStore::Manual].into_iter().filter(|s| with().any(|(_, a)| a.store == *s)).collect();
     Showcase {
         stores,
         unlocked: with().map(|(_, a)| a.unlocked).sum(),

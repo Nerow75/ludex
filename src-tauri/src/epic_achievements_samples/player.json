@@ -1,0 +1,50 @@
+{
+ "data": {
+  "PlayerAchievement": {
+   "playerAchievementGameRecordsBySandbox": {
+    "records": [
+     {
+      "playerAchievements": [
+       {
+        "playerAchievement": {
+         "sandboxId": "min",
+         "epicAccountId": "0123456789abcdef0123456789abcdef",
+         "achievementName": "AchAccessAdminChamber",
+         "unlocked": true,
+         "unlockDate": "2021-06-08T23:47:55.190Z"
+        }
+       },
+       {
+        "playerAchievement": {
+         "sandboxId": "min",
+         "epicAccountId": "0123456789abcdef0123456789abcdef",
+         "achievementName": "AchAresKills",
+         "unlocked": false,
+         "unlockDate": "N/A"
+        }
+       },
+       {
+        "playerAchievement": {
+         "sandboxId": "min",
+         "epicAccountId": "ffffffffffffffffffffffffffffffff",
+         "achievementName": "BornToBeWild",
+         "unlocked": true,
+         "unlockDate": "2021-06-09T00:00:00.000Z"
+        }
+       },
+       {
+        "playerAchievement": {
+         "sandboxId": "autre",
+         "epicAccountId": "0123456789abcdef0123456789abcdef",
+         "achievementName": "BornToBeWild",
+         "unlocked": true,
+         "unlockDate": "2021-06-09T00:00:00.000Z"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

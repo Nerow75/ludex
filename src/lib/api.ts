@@ -52,7 +52,7 @@ export interface Hltb {
 }
 
 /** Boutique d'où viennent les succès d'un jeu (cache local de Steam, ou compte GOG connecté). */
-export type AchievementStore = "steam" | "gog" | "manual";
+export type AchievementStore = "steam" | "gog" | "epic" | "manual";
 /** Succès débloqués sur le total (Steam : cache local ; GOG : compte connecté). */
 export interface Achievements {
   store: AchievementStore;

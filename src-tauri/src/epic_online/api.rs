@@ -123,7 +123,7 @@ impl Failure {
     }
 }
 
-fn failure(e: ureq::Error) -> Failure {
+pub fn failure(e: ureq::Error) -> Failure {
     match e {
         ureq::Error::Status(401, _) => Failure::Unauthorized,
         ureq::Error::Status(code, _) => Failure::Status(code),
@@ -131,7 +131,7 @@ fn failure(e: ureq::Error) -> Failure {
     }
 }
 
-fn body(response: ureq::Response) -> Result<String, Failure> {
+pub fn body(response: ureq::Response) -> Result<String, Failure> {
     if response.status() != 200 {
         return Err(Failure::Status(response.status()));
     }
@@ -335,7 +335,7 @@ pub struct Image {
 
 /// Chemin d'image sûr : segments de lettres, chiffres, `.`, `_`, `-` (sans `..`), 400
 /// caractères au plus.
-fn image_path_ok(path: &str) -> bool {
+pub fn image_path_ok(path: &str) -> bool {
     path.starts_with('/')
         && path.len() <= 400
         && path[1..].split('/').all(|seg| !seg.is_empty() && seg != "." && seg != ".." && seg.bytes().all(|b| b.is_ascii_alphanumeric() || matches!(b, b'.' | b'_' | b'-')))
