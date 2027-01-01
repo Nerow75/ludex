@@ -277,6 +277,7 @@ const ANSWERS: Record<string, Answer> = {
   achievement_tips: () => null,
   game_map: ({ id }) => maps?.mapOf(find(id), lang) ?? null,
   set_map_found: ({ id, points, value }) => maps?.tickMap(id, points, value),
+  open_map_help: ({ id, point, target }) => maps?.openMapHelp(find(id), point, target),
   game_clip: () => null,
   game_requirements: ({ id }) => ({
     minimum: [requirement("system", "Windows 10"), requirement("cpu", "Core i5-6600"), requirement("memory", words.memory[0]), requirement("gpu", "GeForce GTX 1060"), requirement("storage", words.memory[2])],

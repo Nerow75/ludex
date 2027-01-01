@@ -77,3 +77,17 @@ export const mapGames = (known: Game[]): Game[] =>
     }));
 
 export const hasMap = (game: Game) => game.platformId in FILES;
+
+/** Même recherche que `help_url` de `src-tauri/src/game_maps.rs`. */
+export function openMapHelp(game: Game, point: string, target: "photos" | "video") {
+  const file = FILES[game.platformId];
+  const at = file?.points.find((one) => one.id === point);
+  if (!at) return;
+  const words = [game.title];
+  for (const word of [at.name.en, file.categories.find((one) => one.key === at.category)?.name.en, file.zones[at.zone]?.en, "location"]) {
+    if (word && !words.some((one) => one.toLowerCase().includes(word.toLowerCase()))) words.push(word);
+  }
+  const query = words.join(" ");
+  const url = target === "photos" ? `https://duckduckgo.com/?${new URLSearchParams({ q: query, iax: "images", ia: "images" })}` : `https://www.youtube.com/results?${new URLSearchParams({ search_query: query })}`;
+  window.open(url, "_blank", "noopener");
+}
