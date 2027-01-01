@@ -1,7 +1,7 @@
 {
   "appid": 2677660,
   "game": "Indiana Jones and the Great Circle",
-  "checked": "2026-12-28",
+  "checked": "2027-01-01",
   "hidden": {
     "NEW_ACHIEVEMENT_1_0": {"fr": "L'Idole dorée", "en": "The Golden Idol"},
     "NEW_ACHIEVEMENT_1_1": {"fr": "Le cambriolage", "en": "The Break-In"},
@@ -84,12 +84,48 @@
       ]
     },
     {
+      "achievement": "NEW_ACHIEVEMENT_1_15",
+      "tip": {"fr": "Un des mystères n'apparaît qu'à la fin d'une quête annexe : termine-les toutes avant de chercher ce qui manque.", "en": "One of the mysteries only shows up at the end of a side quest: finish them all before hunting for what is missing."},
+      "spoiler": {"fr": "Avec la clé de Giuliana, redescends d'un étage dans la tour Borgia et sors sur le balcon. Le coffre s'ouvre avec 5873.", "en": "With Giuliana's Key, go down one floor in the Borgia Tower and step out on the balcony. The safe opens with 5873."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/521704/article/indiana-jones-and-the-great-circle-how-to-complete-the-father-and-son-mystery/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/father-and-son-puzzle-solution-indiana-jones-and-the-great-circle/"}
+      ]
+    },
+    {
       "achievement": "NEW_ACHIEVEMENT_1_16",
       "tip": {"fr": "Il y en a dix, toutes à Gizeh. L'histoire n'en demande qu'une partie : continue après.", "en": "There are ten, all in Gizeh. The story only needs some of them: keep going afterwards."},
       "spoiler": {"fr": "Certaines sont la récompense de quêtes annexes. Il y en a une au fond d'une tombe, au nord de la zone de détente nazie.", "en": "Some are rewards from side quests. One lies at the bottom of a tomb north of the Nazi Recreational Camp."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/523425/article/indiana-jones-and-the-great-circle-all-stele-locations/"},
         {"name": "ActuGaming", "url": "https://www.actugaming.net/emplacement-steles-gizeh-leur-place-est-dans-un-musee-indiana-jones-et-le-cercle-ancien-692502/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_17",
+      "tip": {"fr": "Les codes sont dans les documents posés tout près : lis tout avant de toucher au cadenas.", "en": "The codes are in the documents lying close by: read everything before you touch the lock."},
+      "spoiler": {"fr": "À la station météo, croise les dates et les nuages : le code est 0609. La récompense montre où sont les flacons de la zone.", "en": "At the weather station, match dates and clouds: the code is 0609. The reward shows where the area's medicine bottles are."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/523815/article/indiana-jones-and-the-great-circle-how-to-complete-the-cloud-atlas-mystery/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/cloud-atlas-puzzle-solution-indiana-jones-and-the-great-circle/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_18",
+      "tip": {"fr": "Après chaque énigme, reprends tous tes rouages : ils servent aux suivantes.", "en": "After each puzzle, take all your cogwheels back: you need them for the next ones."},
+      "spoiler": {"fr": "Il y en a dix. Les trois premiers sont au passage de la pyramide cachée, sur le chemin de l'histoire.", "en": "There are ten. The first three are at the hidden pyramid's gate, on the story path."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/527853/article/indiana-jones-and-the-great-circle-all-khmer-cogwheel-locations-and-puzzle-solutions/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/indiana-jones-and-the-great-circle-khmer-cogwheel-puzzles/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_19",
+      "tip": {"fr": "L'un de ces mystères t'envoie dans trois autres régions : prévois de voyager avant de conclure.", "en": "One of these mysteries sends you to three other regions: plan to travel before you can finish it."},
+      "spoiler": {"fr": "Le coffre du serpent, au camp de Voss, demande une clé trouvée au Vatican, une à Gizeh et une à Shanghai.", "en": "The Serpent's Chest, at Voss' camp, needs a key from the Vatican, one from Gizeh and one from Shanghai."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/527026/article/indiana-jones-and-the-great-circle-how-to-complete-the-serpents-chest-mystery/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/the-serpents-chest-puzzle-solution-indiana-jones-and-the-great-circle/"}
       ]
     },
     {
@@ -118,11 +154,73 @@
       ]
     },
     {
+      "achievement": "NEW_ACHIEVEMENT_2_1",
+      "tip": {"fr": "Une alliée te donne rendez-vous pour lancer cette quête. Elle demande ensuite de traverser un musée surveillé.", "en": "An ally asks you to meet them to start this quest. It then takes you through a guarded museum."},
+      "spoiler": {"fr": "Retrouve Gina à la chapelle Sixtine, puis passe par l'aile du musée jusqu'à la tour Borgia.", "en": "Meet Gina at the Sistine Chapel, then go through the Museum Wing to the Borgia Tower."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/521706/article/indiana-jones-and-the-great-circle-a-nun-in-trouble-fieldwork-walkthrough/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/father-and-son-puzzle-solution-indiana-jones-and-the-great-circle/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_2",
+      "tip": {"fr": "Rétablis d'abord le courant de l'ascenseur, puis cherche trois pièces à poser sur une fresque.", "en": "First restore power to the elevator, then look for three pieces to place on a mural."},
+      "spoiler": {"fr": "Parle à Omar près du site de Khentkaous, à Gizeh. Les trois glyphes sont l'oiseau, le serpent et le poisson.", "en": "Talk to Omar near the Khentkawes site in Gizeh. The three glyphs are the bird, the snake and the fish."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/523153/article/indiana-jones-and-the-great-circle-secrets-of-the-queen-mother-fieldwork-walkthrough/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/secret-of-the-queen-mother-mural-puzzle-solution-indiana-jones-the-great-circle/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_3",
+      "tip": {"fr": "Il te faut un médaillon gardé par l'ennemi, puis deux énigmes de miroirs. Garde une torche contre les scorpions.", "en": "You need a medallion held by the enemy, then two mirror puzzles. Keep a torch against the scorpions."},
+      "spoiler": {"fr": "Parle à Gina dans la tente de Nawal. Le médaillon est sous une tente de la zone de détente nazie.", "en": "Talk to Gina in Nawal's tent. The medallion is under a tent in the Nazi Recreational Area."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/523154/article/indiana-jones-and-the-great-circle-sanctuary-of-the-guardians-fieldwork-walkthrough/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/gold-mask-mirror-puzzle-solution-in-indiana-jones-and-the-great-circle/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_5",
+      "tip": {"fr": "Tout repose sur des tuyaux à replacer : suis l'eau et ramasse chaque morceau de tuyau que tu vois.", "en": "It is all about pipes to put back: follow the water and pick up every pipe segment you see."},
+      "spoiler": {"fr": "La quête démarre près de la cabane de Tongdang. Une trappe de la cabane dans l'arbre t'envoie au temple de Wat Si Sawai.", "en": "The quest starts near Tongdang's Hut. A plank in the tree house floor points you to Wat Si Sawai."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/527015/article/indiana-jones-and-the-great-circle-the-kid-who-vanished-fieldwork-walkthrough/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/khmer-pipeworks-puzzle-solution-indiana-jones-and-the-great-circle/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_9",
+      "tip": {"fr": "Ce pain ne se trouve qu'à Gizeh : mange le premier que tu croises là-bas.", "en": "This bread is only found in Gizeh: eat the first one you come across there."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/indiana-jones-und-der-grosse-kreis-trophaeen-leitfaden/"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/420155.html"}
+      ]
+    },
+    {
       "achievement": "NEW_ACHIEVEMENT_2_12",
       "tip": {"fr": "Une icône d'appareil photo s'affiche dès qu'un sujet mérite un cliché : guette-la partout.", "en": "A camera icon appears whenever something is worth a picture: watch for it everywhere."},
       "sources": [
         {"name": "S4G", "url": "https://space4games.com/de/games/indiana-jones-und-der-grosse-kreis-trophaeen-leitfaden/"},
         {"name": "Millenium", "url": "https://www.millenium.org/guide/420175.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_15",
+      "tip": {"fr": "Cette histoire se joue pendant le jeu principal : elle commence au Vatican, pas dans le menu.", "en": "This story takes place during the main game: it starts in Vatican City, not from the menu."},
+      "spoiler": {"fr": "Cherche le père Ricci et son perroquet, près de la caserne des Chemises noires, et parle-lui en tenue de prêtre.", "en": "Look for Father Ricci and his parrot, near the Blackshirts Barracks, and talk to him dressed as a priest."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/551760/article/indiana-jones-and-the-great-circle-how-to-start-the-order-of-giants-dlc/"},
+        {"name": "TheXboxHub", "url": "https://www.thexboxhub.com/indiana-jones-descends-into-roman-catacombs-in-the-order-of-giants-dlc/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_21",
+      "tip": {"fr": "Certains mystères sont derrière un mur fragile : garde une arme lourde quand tu explores les souterrains.", "en": "Some mysteries are behind a weak wall: keep a heavy weapon with you when you explore underground."},
+      "spoiler": {"fr": "L'énigme du vin est au bout du passage de droite, dans les égouts. Une masse t'attend juste avant le mur.", "en": "The wine puzzle is at the end of the right-hand passage, in the sewers. A hammer waits right before the wall."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/551900/article/indiana-jones-and-the-great-circle-the-order-of-giants-how-to-complete-the-a-tale-of-wine-making-mystery/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/indiana-jones-and-the-order-of-giants-a-tale-of-wine-making-mystery-solution/"}
       ]
     }
   ]

@@ -1,7 +1,7 @@
 {
   "appid": 3008130,
   "game": "Dying Light: The Beast",
-  "checked": "2026-12-28",
+  "checked": "2027-01-01",
   "hidden": {
     "ACH_1": {"fr": "Enfin libre", "en": "Free at Last"},
     "ACH_2": {"fr": "Nouveaux copains", "en": "New Friends"},
@@ -22,6 +22,15 @@
   },
   "tips": [
     {
+      "achievement": "ACH_8",
+      "tip": {"fr": "Il y en a vingt. Plusieurs n'apparaissent qu'après une mission principale : regarde de nouveau la carte à chaque étape de l'histoire.", "en": "There are twenty. Several only appear after a main mission: check the map again at each step of the story."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/dying-light-the-beast-side-quests-count-list-and-unlock-rules/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/dying-light-the-beast-all-quests-and-missions/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/dying-light-beast-cable-guy-quest-power-restoration-guide/"}
+      ]
+    },
+    {
       "achievement": "ACH_9",
       "tip": {"fr": "Joue la nuit et enchaîne les quêtes annexes : l'expérience gagnée est doublée dans le noir.", "en": "Play at night and work through the side quests: the experience you earn is doubled in the dark."},
       "sources": [
@@ -35,6 +44,52 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/how-to-unlock-every-achievement-in-dying-light-the-beast/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/beast-power-full-guide-dying-light-the-beast/"}
+      ]
+    },
+    {
+      "achievement": "ACH_11",
+      "tip": {"fr": "Certaines se méritent : il faut grimper et trouver un chemin avant de remettre le courant.", "en": "Some have to be earned: you must climb and find a way up before restoring power."},
+      "spoiler": {"fr": "La tour de la bibliothèque est la plus retorse : commence par l'échafaudage au pied du bâtiment.", "en": "The Library Tower is a tricky one: start with the scaffolding at the foot of the building."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-climb-the-library-tower-safe-zone-dying-light-the-beast/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/dying-light-beast-library-tower-safe-zone-unlock-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_12",
+      "tip": {"fr": "Une quête annexe t'apprend à rétablir le courant dans une première station. Fais-la dès qu'elle apparaît.", "en": "A side quest teaches you how to restore power in a first station. Do it as soon as it appears."},
+      "spoiler": {"fr": "C'est « The Cable Guy », disponible une fois la centrale électrique remise en marche.", "en": "It is The Cable Guy, available once the power plant is running again."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/dying-light-the-beast-side-quests-count-list-and-unlock-rules/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/dying-light-beast-cable-guy-quest-power-restoration-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_15",
+      "tip": {"fr": "Pas besoin d'acheter un revolver : un modèle légendaire t'attend dans un coffre-fort.", "en": "No need to buy a revolver: a legendary one is waiting for you in a safe."},
+      "spoiler": {"fr": "Le « Sunray » est à Golden Pine, dans la maison isolée voisine de la « Vanity Store ». Prends le fusible à l'intérieur, rallume la cave, code 2-2-19.", "en": "The Sunray is in Golden Pine, in the isolated house next to the Vanity Store. Take the fuse inside, power the cellar, code 2-2-19."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/sunray-legendary-revolver-in-dying-light-the-beast-exact-location-and-safe-code/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/dying-light-beast-all-legendary-weapons-locations-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-safe-codes-combinations-locations-dying-light-the-beast/"}
+      ]
+    },
+    {
+      "achievement": "ACH_16",
+      "tip": {"fr": "Chaque amélioration demande des pages de manuel. Les quêtes annexes et les zones sombres en donnent le plus.", "en": "Every upgrade needs manual pages. Side quests and Dark Zones give the most."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-unlock-every-achievement-in-dying-light-the-beast/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/dying-light-beast-manual-pages-farming-locations-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/where-to-find-expert-manual-pages-in-dying-light-the-beast/"}
+      ]
+    },
+    {
+      "achievement": "ACH_17",
+      "tip": {"fr": "Ces courses n'apparaissent qu'avec deux compétences de conduite. Le bronze suffit pour débloquer la suivante : vise l'or plus tard.", "en": "These races only appear once you have two driving skills. Bronze is enough to unlock the next one: aim for gold later."},
+      "spoiler": {"fr": "Prends « Efficient Driving » et « Collision Expert », puis cherche un camion accidenté dans les Farmlands et ramasse sa radio.", "en": "Get Efficient Driving and Collision Expert, then look for a crashed truck in the Farmlands and pick up its radio."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/dying-light-the-beast-unlock-the-fast-and-fortunate-racing-quest/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/dying-light-beast-racing-minigame-unlock-guide/"}
       ]
     },
     {
@@ -55,11 +110,28 @@
       ]
     },
     {
+      "achievement": "ACH_20",
+      "tip": {"fr": "Cette arme ne se ramasse pas : débloque son plan dans l'arbre Survie, puis fabrique-la. Garde-la pour les groupes serrés.", "en": "You don't find this weapon lying around: unlock its blueprint in the Survival tree, then craft it. Keep it for tight groups."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-unlock-every-achievement-in-dying-light-the-beast/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-legendary-blueprint-locations-in-dying-light-the-beast/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/dying-light-beast-best-skills-first-early-game-guide/"}
+      ]
+    },
+    {
       "achievement": "ACH_21",
       "tip": {"fr": "Garde le mode Bête pour les hordes. La jauge se remplit quand tu donnes des coups et quand tu en prends.", "en": "Save Beast Mode for hordes. The bar fills when you land hits and when you take them."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/how-to-unlock-every-achievement-in-dying-light-the-beast/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/beast-power-full-guide-dying-light-the-beast/"}
+      ]
+    },
+    {
+      "achievement": "ACH_22",
+      "tip": {"fr": "Ce coup est une compétence : tu ne peux pas le faire avant de l'avoir débloqué.", "en": "This move is a skill: you can't do it until you have unlocked it."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-unlock-every-achievement-in-dying-light-the-beast/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/dying-light-beast-best-skills-first-early-game-guide/"}
       ]
     },
     {
@@ -84,6 +156,31 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/how-to-unlock-every-achievement-in-dying-light-the-beast/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-fisher-family-documents-locations-in-dying-light-the-beast/"}
+      ]
+    },
+    {
+      "achievement": "ACH_31",
+      "tip": {"fr": "Tu gardes tes armes, ton équipement et tes compétences. Chaque nouvelle partie de ce genre est plus dure que la précédente.", "en": "You keep your weapons, gear and skills. Each new run of this kind is harder than the one before."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/dying-light-the-beast-new-game-plus-legend-levels/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dying-light-the-beast-update-brings-new-game-legend-levels-and-a-whopping-22-new-weapons"}
+      ]
+    },
+    {
+      "achievement": "ACH_32",
+      "tip": {"fr": "Ces points n'arrivent qu'après le niveau 15 : toute l'expérience gagnée ensuite fait monter les niveaux de légende.", "en": "These points only come after level 15: all experience earned from then on raises your Legend levels."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/dying-light-the-beast-new-game-plus-legend-levels/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dying-light-the-beast-update-brings-new-game-legend-levels-and-a-whopping-22-new-weapons"}
+      ]
+    },
+    {
+      "achievement": "ACH_39",
+      "tip": {"fr": "Pour les convois, tue les infectés en tenue militaire et fouille-les vite : une carte d'accès n'ouvre qu'un camion, et les corps disparaissent.", "en": "For convoys, kill the infected in military gear and loot them quickly: one access card opens a single truck, and bodies vanish."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/dying-light-the-beast-where-to-find-ammo-and-loot-convoys/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-get-convoy-access-cards-in-dying-light-the-beast/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/dying-light-beast-ammo-military-convoy-locations-guide/"}
       ]
     }
   ]

@@ -45,6 +45,16 @@
       ]
     },
     {
+      "achievement": "NEW_ACHIEVEMENT_1_4",
+      "tip": {"fr": "Les Failles se font dans un ordre imposé : chaque pouvoir gagné dans l'une ouvre le chemin de la suivante.", "en": "The Faults come in a fixed order: each power gained in one opens the way to the next."},
+      "spoiler": {"fr": "D'abord la zone d'incursion ouest, puis le métro de la zone d'évacuation, puis l'île des tuyaux orange.", "en": "First the West Incursion Zone, then the subway in the Evacuation Zone, then the island of orange pipes."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-the-underpass-fault-quest-walkthrough/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-trophy-guide-all-five-resonants-and-missable-rewards/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-how-to-get-shift-ability-incursion-fault/"}
+      ]
+    },
+    {
       "achievement": "NEW_ACHIEVEMENT_1_7",
       "tip": {"fr": "Il arrive très tard, et la quête de recherche de Pope passe avant.", "en": "This one comes very late, and Pope's research quest comes first."},
       "spoiler": {"fr": "Plante les relais des ballons de Pope pour activer les puits de gravité, puis rejoins l'île du bureau de terrain. Le boss s'appelle le Co-Directeur.", "en": "Plant the relays from Pope's balloons to turn on the gravity wells, then reach the island with the Field Office. The boss is called the Co-Director."},
@@ -108,11 +118,37 @@
       ]
     },
     {
+      "achievement": "NEW_ACHIEVEMENT_1_16",
+      "tip": {"fr": "Fais monter le niveau de chaque zone : quêtes annexes, défis, caisses et groupes d'ennemis comptent tous pour la zone où tu es.", "en": "Raise the level of every zone: side quests, feats, crates and enemy groups all count for the zone you are in."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-zone-levels-xp-requirements-and-rewards-for-all-seven-zones/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-how-to-respec/"}
+      ]
+    },
+    {
       "achievement": "NEW_ACHIEVEMENT_1_17",
       "tip": {"fr": "Il faut trois points par amélioration, donc 12 coffres sur les 21 du jeu. Le centre-ville et Central en ont cinq chacun : commence par là.", "en": "It takes three points per upgrade, so 12 chests out of the 21 in the game. Downtown and Central have five each: start there."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-all-21-power-upgrade-chest-locations/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-all-power-upgrade-chest-locations/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_19",
+      "tip": {"fr": "Le jeu compte un peu plus de 30 artefacts, il t'en faut donc presque tous. Ramasse chaque modèle, puis fabrique-le dans l'Intervalle.", "en": "The game has a little over 30 artifacts, so you need nearly all of them. Pick up every recipe, then craft it in the Gap."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-all-artifacts-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-all-artifacts-their-effects-and-locations/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_21",
+      "tip": {"fr": "Finis les quêtes annexes : plusieurs donnent un vêtement en récompense.", "en": "Finish the side quests: several give a piece of clothing as a reward."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-all-correct-karaoke-lyrics-for-the-be-what-you-want-to-be-trophy/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-panopticon-service-request-quest/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-maintenance-protocol-quest-walkthrough/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-all-quests-guide-every-main-and-side-mission/"}
       ]
     },
     {
@@ -135,12 +171,29 @@
       ]
     },
     {
+      "achievement": "NEW_ACHIEVEMENT_1_24",
+      "tip": {"fr": "Une quête te fait éteindre six expériences dans des labos abandonnés. Après la sixième, va jusqu'au bout du passage qui s'est ouvert.", "en": "One quest has you shut down six experiments in abandoned labs. After the sixth, go to the end of the passage that opened."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-unsupervised-science-all-experiments/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-all-testing-facility-locations-unsupervised-science/"}
+      ]
+    },
+    {
       "achievement": "NEW_ACHIEVEMENT_1_25",
       "tip": {"fr": "Compte huit ballons et 24 relais à planter dans des cercles rouges. Active d'abord la carte de la zone : les ballons y apparaissent.", "en": "Expect eight balloons and 24 relays to plant in red circles. Unlock the zone map first: the balloons show up on it."},
       "spoiler": {"fr": "Tout se passe dans l'Inconnu, après la quête du premier lien du Polyèdre. Une fois les relais plantés, va au Point 0, au centre, pour finir.", "en": "It all takes place in the Unknown, after the first Hedron link quest. Once the relays are planted, go to Point 0, in the center, to finish."},
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-popes-research-walkthrough/"},
         {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-pope-s-research-walkthrough-for-the-budding-analyst-trophy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_26",
+      "tip": {"fr": "Il y a onze scènes. Remets chaque objet à sa place autour, puis dessine. Certaines demandent des pouvoirs de déplacement gagnés avec l'histoire.", "en": "There are eleven scenes. Put every object back in its place around, then draw. Some need movement powers gained with the story."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-all-11-dylan-s-sketchbook-drawing-locations-and-solutions/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-one-man-band-puzzle-solution/"},
+        {"name": "VGKami", "url": "https://vgkami.com/control-resonant-game-night-secret-warehouse-puzzle-solution-prop-locations-and-setup/"}
       ]
     },
     {
@@ -158,6 +211,17 @@
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-all-secret-hideout-locations/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-hidden-rooms-secret-puzzles-in-control-resonant-backroom-espionage-trophy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_29",
+      "tip": {"fr": "Deux quêtes du parc comptent, et l'une d'elles est en trois parties. Ton choix à la fin ne change pas la récompense.", "en": "Two quests in the park count, and one of them has three parts. Your choice at the end doesn't change the reward."},
+      "spoiler": {"fr": "Ce sont New Growth et Carbon Copy.", "en": "They are New Growth and Carbon Copy."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-trophy-guide-all-five-resonants-and-missable-rewards/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-carbon-copy-quest-walkthrough/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-carbon-copy-complete-questline-walkthrough/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-should-you-turn-in-dr-underhill-new-growth/"}
       ]
     },
     {
@@ -186,12 +250,36 @@
       ]
     },
     {
+      "achievement": "NEW_ACHIEVEMENT_1_35",
+      "tip": {"fr": "Le mode assistance peut élargir le moment où l'esquive est parfaite, et il ne bloque aucun succès.", "en": "Assist Mode can widen the window for a perfect dodge, and it doesn't block any achievement."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-full-trophy-and-achievement-list-all-50/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-assist-mode-settings/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_36",
+      "tip": {"fr": "Entre et sors trois fois de suite, hors combat. On y accède presque partout en maintenant bas sur la croix.", "en": "Go in and out three times in a row, out of combat. You can enter it almost anywhere by holding down on the d-pad."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-how-to-respec/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-how-new-game-plus-works-and-what-carries-over/"}
+      ]
+    },
+    {
       "achievement": "NEW_ACHIEVEMENT_1_37",
       "tip": {"fr": "Une seule partie suffit, sur n'importe quelle borne. La plus simple à atteindre est à Central, au fond d'une supérette.", "en": "A single game on any cabinet is enough. The easiest one to reach is in Central, at the back of a convenience store."},
       "spoiler": {"fr": "C'est l'Urban Fresh Mart, au nord-est de Central. La borne lance un parcours d'obstacles chronométré.", "en": "It is the Urban Fresh Mart, in the north-east of Central. The cabinet starts a timed obstacle course."},
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-all-shum-iii-arcade-cabinet-locations/"},
         {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-inside-the-shum-iii-parkour-challenge-in-central-part-12/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_38",
+      "tip": {"fr": "Un vêtement gagné ne s'enfile pas tout seul : passe par une penderie dans une zone amie.", "en": "Clothing you earn isn't put on by itself: go through a wardrobe in a friendly area."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-all-correct-karaoke-lyrics-for-the-be-what-you-want-to-be-trophy/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-panopticon-service-request-quest/"}
       ]
     },
     {
@@ -208,6 +296,14 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-how-to-level-up-fast-through-zone-levels/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-all-shum-iii-arcade-cabinet-locations/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_44",
+      "tip": {"fr": "Ce que tu ramasses n'est qu'un modèle. Va dans l'Intervalle pour le fabriquer, il ne sert à rien avant.", "en": "What you pick up is only a recipe. Go to the Gap to craft it, it does nothing before that."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/control-resonant-all-artifacts-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/control-resonant-all-artifacts-their-effects-and-locations/"}
       ]
     }
   ]

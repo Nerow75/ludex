@@ -1,7 +1,7 @@
 {
   "appid": 1941540,
   "game": "Mafia: The Old Country",
-  "checked": "2026-12-28",
+  "checked": "2027-01-01",
   "hidden": {
     "Achievement_2_Id": {"fr": "Invitée d'honneur", "en": "Guest of Honor"},
     "Achievement_3_Id": {"fr": "Forza San Celeste", "en": "Forza San Celeste"},
@@ -32,6 +32,14 @@
   },
   "tips": [
     {
+      "achievement": "Achievement_18_Id",
+      "tip": {"fr": "Les ennemis encaissent plus et les passages discrets pardonnent moins. Un chapitre terminé peut se rejouer, donc ne vise pas tout le reste en même temps.", "en": "Enemies take more punishment and stealth sections forgive less. A finished chapter can be replayed, so don't chase everything else at once."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/mafia-the-old-country-trophy-guide-how-to-get-platinum/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/mafia-the-old-country-the-best-tips-and-settings/"}
+      ]
+    },
+    {
       "achievement": "Achievement_19_Id",
       "tip": {"fr": "Les éliminations silencieuses sont permises, tant que personne ne donne l'alerte. Si on te voit, recharge aussitôt la dernière sauvegarde.", "en": "Silent takedowns are allowed, as long as nobody raises the alarm. If you are seen, reload the last save right away."},
       "spoiler": {"fr": "C'est la villa du chapitre 5, jusqu'au bureau.", "en": "It is the villa in chapter 5, all the way to the study."},
@@ -50,11 +58,36 @@
       ]
     },
     {
+      "achievement": "Achievement_29_Id",
+      "tip": {"fr": "Il y en a 50. Certains n'existent que pendant une mission, mais un chapitre terminé peut se rejouer.", "en": "There are 50. Some only exist during a mission, but a finished chapter can be replayed."},
+      "spoiler": {"fr": "Le premier est au chapitre 3, pendant le passage discret de Porto Almaro : au fond à gauche de la zone des caisses.", "en": "The first one is in chapter 3, during the Porto Almaro stealth section: at the back left of the crate area."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/mafia-the-old-country-all-mystery-fox-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-mystery-fox-locations-mafia-the-old-country/"}
+      ]
+    },
+    {
       "achievement": "Achievement_32_Id",
       "tip": {"fr": "Cinq fois chaque action, avec chaque type de couteau. Le Scannaturi se lance, le Rasolu achève un ennemi d'un coup pendant un combat.", "en": "Five times each action, with each type of knife. The Scannaturi is thrown, the Rasolu finishes an enemy in one hit during a fight."},
       "sources": [
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/mafia-the-old-country-trophy-guide-how-to-get-platinum/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/mafia-the-old-country-live-by-the-blade-trophy-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_33_Id",
+      "tip": {"fr": "La première t'attend dès le chapitre 1, dans la chambre d'Enzo, au moment de te préparer pour le repas.", "en": "The first one waits as early as chapter 1, in Enzo's room, when you get ready for the meal."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-1-famiglia-walkthrough"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-collectables-location-in-chapter-1-mafia-the-old-country/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_34_Id",
+      "tip": {"fr": "Il y en a une sur une table au chapitre 3, pendant le passage discret où tu fouilles les caisses.", "en": "There is one on a table in chapter 3, during the stealth section where you search the crates."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-3-pizzu-walkthrough"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-collectibles-location-in-chapter-3-mafia-the-old-country/"}
       ]
     },
     {
@@ -64,6 +97,31 @@
       "sources": [
         {"name": "S4G", "url": "https://space4games.com/de/games/mafia-the-old-country-trophaeen/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/547456/article/mafia-the-old-country-dont-get-caught-at-the-villa-fantasma-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_36_Id",
+      "tip": {"fr": "Le premier est au chapitre 1 : monte l'escalier au-dessus de la chambre d'Enzo et regarde sur la table.", "en": "The first one is in chapter 1: climb the stairs above Enzo's room and look on the table."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-1-famiglia-walkthrough"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-collectables-location-in-chapter-1-mafia-the-old-country/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_37_Id",
+      "tip": {"fr": "Prends le Stiletto, le couteau qui s'use le moins vite, et cache chaque corps avant qu'un garde le trouve.", "en": "Take the Stiletto, the knife that wears out the slowest, and hide every body before a guard finds it."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/mafia-the-old-country-trophy-guide-how-to-get-platinum/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/mafia-the-old-country-the-best-tips-and-settings/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/mafia-the-old-country-guide-10-tips-and-tricks-to-keep-in-mind"}
+      ]
+    },
+    {
+      "achievement": "Achievement_40_Id",
+      "tip": {"fr": "Le Stiletto est le couteau qui tient le plus longtemps. Garde une pierre à aiguiser sur toi pour enchaîner.", "en": "The Stiletto is the knife that lasts longest. Keep a whetstone on you to chain the kills."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/mafia-the-old-country-the-best-tips-and-settings/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/mafia-the-old-country-guide-10-tips-and-tricks-to-keep-in-mind"}
       ]
     },
     {
@@ -89,6 +147,14 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/mafia-the-old-country-guide-a-full-100percent-walkthrough"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mafia-the-old-country-all-collectibles"}
+      ]
+    },
+    {
+      "achievement": "Achievement_49_Id",
+      "tip": {"fr": "Il y en a sept à payer, pour environ 11 000 dinars en tout. Les voitures gratuites ou offertes avec une édition n'y sont pas.", "en": "There are seven to pay for, about 11,000 dinari in total. Free cars and edition bonuses are not part of it."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/mafia-the-old-country-trophy-guide-how-to-get-platinum/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/mafia-the-old-country-guide-the-complete-list-of-cars-and-how-to-buy-them"}
       ]
     }
   ]
