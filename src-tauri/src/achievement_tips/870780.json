@@ -1,0 +1,72 @@
+{
+  "appid": 870780,
+  "game": "Control Ultimate Edition",
+  "checked": "2027-01-01",
+  "hidden": {
+    "FRAMED_ACHIEVEMENT": {"fr": "Des manifestations altérées peuvent se produire", "en": "Altered Manifestations May Occur"},
+    "THE_MOLD_ONE_ACHIEVEMENT": {"fr": "Croissance agressive", "en": "Aggressive Growth"},
+    "SILENCE_IS_GOLDEN_ACHIEVEMENT": {"fr": "Directeur des communications", "en": "Head of Communications"},
+    "TIME_TO_DIE_ACHIEVEMENT": {"fr": "Archétypes vivants", "en": "Living Archetypes"},
+    "HERES_MUD_IN_YOUR_EYE_ACHIEVEMENT": {"fr": "Phénomène astral", "en": "Astral Phenomena"},
+    "ITS_A_SHIFTING_PLACE_ACHIEVEMENT": {"fr": "Bienvenue dans l’Ancienne maison", "en": "Welcome to the Oldest House"},
+    "HOTLINE_RING_ACHIEVEMENT": {"fr": "Appel anonyme", "en": "Unknown Caller"},
+    "LOCK_DOWN_WITH_YOUR_SOCKS_ON_ACHIEVEMENT": {"fr": "Intervention du directeur", "en": "Directorial Override"},
+    "MARSHALL_MARSHALL_MARSHALL_ACHIEVEMENT": {"fr": "Le club des vieux copains", "en": "Old Boys' Club"},
+    "ROCK_OUT_ACHIEVEMENT": {"fr": "Lisière", "en": "Threshold"},
+    "BROTHERS_KEEPER_ACHIEVEMENT": {"fr": "Le gardien de mon frère", "en": "My Brother's Keeper"},
+    "ORDINARY_WORLD_ACHIEVEMENT": {"fr": "Le visage de l’ennemi", "en": "The Face of the Enemy"},
+    "THE_FISHER_KING_ACHIEVEMENT": {"fr": "Tango finnois", "en": "Finnish Tango"},
+    "LARGE_HEDRON_COLLIDER_ACHIEVEMENT": {"fr": "Polaris", "en": "Polaris"},
+    "WAKE_ACHIEVEMENT": {"fr": "Prise de Contrôle", "en": "Take Control"},
+    "FEELING_LUCKY_ACHIEVEMENT": {"fr": "Un des nôtres", "en": "One of Us"},
+    "TICKET_TO_RIDE_ACHIEVEMENT": {"fr": "Une vie de star", "en": "Star Performance"},
+    "PHANTOM_POOP_ACHIEVEMENT": {"fr": "Plomberie astrale", "en": "Astral Plumbing"},
+    "TAKING_THE_HISS_ACHIEVEMENT": {"fr": "Un air familier", "en": "Familiar Methodologies"},
+    "VIVA_PINATA_ACHIEVEMENT": {"fr": "Frénésie consumériste", "en": "Vending Spree"},
+    "HARTFELT_ACHIEVEMENT": {"fr": "La Troisième Chose", "en": "The Third Thing"},
+    "SPECIAL_DELIVERY_ACHIEVEMENT": {"fr": "Réaction en chaîne", "en": "Work Smarter, Not Harder"},
+    "CUSTOM_BUILT_ACHIEVEMENT": {"fr": "Fragmentée, délivrée", "en": "Surge of Power"}
+  },
+  "tips": [
+    {
+      "achievement": "INSULAR_TELEKINESIS_ACHIEVEMENT",
+      "tip": {"fr": "L'histoire ne la donne pas : elle vient d'une quête annexe liée à un objet de pouvoir. Fais-la dès qu'elle apparaît.", "en": "The story does not give it: it comes from a side quest tied to an Object of Power. Do it as soon as it shows up."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/179612/article/control-how-to-get-all-optional-abilities-evade-shield-seize-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/control-guide-15-basic-tips-and-tricks-to-keep-in-mind-while-playing"}
+      ]
+    },
+    {
+      "achievement": "SHIFTING_POSITIONS_ACHIEVEMENT",
+      "tip": {"fr": "L'histoire ne la donne pas : elle vient d'une quête annexe liée à un objet de pouvoir. Fais-la dès qu'elle apparaît.", "en": "The story does not give it: it comes from a side quest tied to an Object of Power. Do it as soon as it shows up."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/179612/article/control-how-to-get-all-optional-abilities-evade-shield-seize-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/control-guide-15-basic-tips-and-tricks-to-keep-in-mind-while-playing"}
+      ]
+    },
+    {
+      "achievement": "PSYCHIC_OCCUPATION_ACHIEVEMENT",
+      "tip": {"fr": "L'histoire ne la donne pas : elle vient d'une quête annexe liée à un objet de pouvoir. Fais-la dès qu'elle apparaît.", "en": "The story does not give it: it comes from a side quest tied to an Object of Power. Do it as soon as it shows up."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/179612/article/control-how-to-get-all-optional-abilities-evade-shield-seize-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/control-guide-15-basic-tips-and-tricks-to-keep-in-mind-while-playing"}
+      ]
+    },
+    {
+      "achievement": "TRIAL_LEWOUS_ACHIEVEMENT",
+      "tip": {"fr": "Prends-en trois à la fois à un point de contrôle, et choisis celles du secteur où tu vas déjà.", "en": "Take three at a time at a Control Point, and choose those of the sector you are already heading to."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/control-guide-15-basic-tips-and-tricks-to-keep-in-mind-while-playing"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/control-tips-and-tricks-for-beginners"}
+      ]
+    },
+    {
+      "achievement": "FIRST_CLASS_DIRECTOR_ACHIEVEMENT",
+      "tip": {"fr": "Prends-en trois à la fois à un point de contrôle, et choisis celles du secteur où tu vas déjà.", "en": "Take three at a time at a Control Point, and choose those of the sector you are already heading to."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/control-guide-15-basic-tips-and-tricks-to-keep-in-mind-while-playing"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/control-tips-and-tricks-for-beginners"}
+      ]
+    }
+  ]
+}

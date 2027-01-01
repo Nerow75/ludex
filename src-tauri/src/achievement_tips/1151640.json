@@ -1,0 +1,132 @@
+{
+  "appid": 1151640,
+  "game": "Horizon Zero Dawn",
+  "checked": "2027-01-01",
+  "hidden": {
+    "NEW_ACHIEVEMENT_3_6": {"fr": "Sept types de machines piratés", "en": "7 types of machine overridden"},
+    "NEW_ACHIEVEMENT_3_10": {"fr": "Toutes les machines d'acquisition tuées", "en": "All Acquisition machines killed"},
+    "NEW_ACHIEVEMENT_3_11": {"fr": "Toutes les machines de reconnaissance tuées", "en": "All Recon machines killed"},
+    "NEW_ACHIEVEMENT_3_12": {"fr": "Toutes les machines de combat tuées", "en": "All Combat machines killed"},
+    "NEW_ACHIEVEMENT_3_13": {"fr": "Toutes les machines de transport tuées", "en": "All Transport machines killed"},
+    "NEW_ACHIEVEMENT_3_19": {"fr": "Premier Grand-cou piraté", "en": "First Tallneck Overridden"},
+    "NEW_ACHIEVEMENT_3_20": {"fr": "Premier camp de bandits sécurisé", "en": "First Bandit Camp cleared"},
+    "NEW_ACHIEVEMENT_3_21": {"fr": "Premier noyau piraté", "en": "First Core Overridden"},
+    "NEW_ACHIEVEMENT_3_22": {"fr": "Tous les Soleils d'une zone de chasse", "en": "All Suns at one Ground"},
+    "NEW_ACHIEVEMENT_3_23": {"fr": "Soleils radieux sur une zone de chasse", "en": "Blazing Suns at one Ground"},
+    "NEW_ACHIEVEMENT_3_24": {"fr": "Première zone corrompue purifiée", "en": "First Corrupted Zone cleared"},
+    "NEW_ACHIEVEMENT_3_25": {"fr": "Tous les Grands-cous piratés", "en": "All Tallnecks Overridden"},
+    "NEW_ACHIEVEMENT_3_26": {"fr": "Tous les camps de bandits sécurisés", "en": "Cleared all the Bandit Camps"},
+    "NEW_ACHIEVEMENT_3_27": {"fr": "Tous les noyaux piratés", "en": "All Cores Overridden"},
+    "NEW_ACHIEVEMENT_3_28": {"fr": "Tous les Soleils de toutes les zones de chasse", "en": "All Suns at all Grounds"},
+    "NEW_ACHIEVEMENT_3_29": {"fr": "Soleils radieux dans toutes les zones de chasse", "en": "Blazing Suns at all Grounds"},
+    "NEW_ACHIEVEMENT_3_30": {"fr": "Toutes les zones corrompues purifiées", "en": "All Corrupted Zones cleared"},
+    "NEW_ACHIEVEMENT_3_31": {"fr": "Toutes les machines cataloguées", "en": "All machines catalogued"},
+    "NEW_ACHIEVEMENT_4_0": {"fr": "Premier projecteur trouvé", "en": "First Vantage found"},
+    "NEW_ACHIEVEMENT_4_1": {"fr": "Première fleur de métal trouvée", "en": "First Metal Flower found"},
+    "NEW_ACHIEVEMENT_4_2": {"fr": "Première statuette banuk trouvée", "en": "First Banuk Figure found"},
+    "NEW_ACHIEVEMENT_4_3": {"fr": "Premier réceptacle antique trouvé", "en": "First Ancient Vessel found"},
+    "NEW_ACHIEVEMENT_4_4": {"fr": "Tous les projecteurs trouvés", "en": "All Vantages found"},
+    "NEW_ACHIEVEMENT_4_5": {"fr": "Toutes les fleurs de métal trouvées", "en": "All Metal Flowers found"},
+    "NEW_ACHIEVEMENT_4_6": {"fr": "Toutes les statuettes banuks trouvées", "en": "All Banuk Figures found"},
+    "NEW_ACHIEVEMENT_4_7": {"fr": "Tous les réceptacles antiques trouvés", "en": "All Ancient Vessels found"},
+    "NEW_ACHIEVEMENT_4_8": {"fr": "Tenue de porteuse de bouclier obtenue", "en": "Got the Shield-Weaver outfit"},
+    "NEW_ACHIEVEMENT_4_9": {"fr": "Leçons de Rost suivies", "en": "Followed Rost's teachings"},
+    "NEW_ACHIEVEMENT_4_10": {"fr": "Dents de scie vaincu", "en": "Defeated the Sawtooth"},
+    "NEW_ACHIEVEMENT_4_11": {"fr": "Vainqueur de l'Éclosion", "en": "Triumphed in the Proving"},
+    "NEW_ACHIEVEMENT_4_12": {"fr": "Corruption combattue", "en": "Fought back the corruption"},
+    "NEW_ACHIEVEMENT_4_13": {"fr": "Passé dévoilé", "en": "Learned of the ancient past"},
+    "NEW_ACHIEVEMENT_4_14": {"fr": "Réseau de l'Éclipse planté", "en": "Crashed the Eclipse network"},
+    "NEW_ACHIEVEMENT_4_15": {"fr": "Vérité découverte", "en": "Discovered the truth"},
+    "NEW_ACHIEVEMENT_4_16": {"fr": "Fin du siège de la Toute-Mère", "en": "Broke the siege of All-Mother"},
+    "NEW_ACHIEVEMENT_4_17": {"fr": "Arme puissante obtenue", "en": "Recovered a powerful weapon"},
+    "NEW_ACHIEVEMENT_4_18": {"fr": "Tous les alliés recrutés", "en": "All allies joined"},
+    "NEW_ACHIEVEMENT_4_19": {"fr": "Menace des machines de guerre éliminée", "en": "Ended the war machine threat"},
+    "NEW_ACHIEVEMENT_4_20": {"fr": "Victorieuse avec la chef de guerre", "en": "Victorious with the War-Chief"},
+    "NEW_ACHIEVEMENT_4_21": {"fr": "Ennemis de Méridian vaincus", "en": "Saved Meridian from its foe"},
+    "NEW_ACHIEVEMENT_4_22": {"fr": "Transfuges aidés", "en": "Aided the defectors"},
+    "NEW_ACHIEVEMENT_4_23": {"fr": "Rougemors chassé avec Talanah", "en": "Hunted Redmaw with Talanah"},
+    "NEW_ACHIEVEMENT_4_26": {"fr": "Voie des chamans empruntée", "en": "Took the Shaman's Path"},
+    "NEW_ACHIEVEMENT_4_27": {"fr": "Défi du werak remporté", "en": "Won the Werak Challenge"},
+    "NEW_ACHIEVEMENT_4_28": {"fr": "Deuxième expédition effectuée", "en": "Completed the Second Expedition"},
+    "NEW_ACHIEVEMENT_4_29": {"fr": "Montagne conquise", "en": "Conquered the Mountain"},
+    "NEW_ACHIEVEMENT_4_30": {"fr": "Inondation réglée", "en": "Drained the Flood"},
+    "NEW_ACHIEVEMENT_4_31": {"fr": "Défi d'Ikrie remporté", "en": "Won Ikrie's Challenge"},
+    "NEW_ACHIEVEMENT_5_0": {"fr": "Armes améliorées au maximum", "en": "Fully Improved Weapons"}
+  },
+  "tips": [
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_6",
+      "tip": {"fr": "Chaque creuset terminé débloque le piratage de nouveaux types de machines.", "en": "Each Cauldron you complete unlocks the override of new types of machine."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94719/article/horizon-zero-dawn-how-to-ride-robots-unlock-permanent-mounts/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-zero-dawn-guide-all-quests-collectibles-and-tips-and-tricks"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_19",
+      "tip": {"fr": "Suis sa ronde depuis un point haut (colline ou ruine) et saute sur son cou quand il passe. Il n'attaque pas.", "en": "Follow its path from a high point (hill or ruin) and jump on its neck as it walks by. It does not attack."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94718/article/horizon-zero-dawn-how-climb-tallnecks-clear-fog-locations-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-zero-dawn-guide-all-quests-collectibles-and-tips-and-tricks"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_25",
+      "tip": {"fr": "Suis sa ronde depuis un point haut (colline ou ruine) et saute sur son cou quand il passe. Il n'attaque pas.", "en": "Follow its path from a high point (hill or ruin) and jump on its neck as it walks by. It does not attack."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94718/article/horizon-zero-dawn-how-climb-tallnecks-clear-fog-locations-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-zero-dawn-guide-all-quests-collectibles-and-tips-and-tricks"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_4_4",
+      "tip": {"fr": "Un marchand vend, dans ses objets spéciaux, une carte qui marque chaque zone à fouiller. Sur place, utilise ton Focus.", "en": "A merchant sells, among the special items, a map that marks each area to search. Once there, use your Focus."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-zero-dawn-guide-all-quests-collectibles-and-tips-and-tricks"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94425/article/horizon-zero-dawn-get-every-collectible-location-with-these-maps/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_4_5",
+      "tip": {"fr": "Un marchand vend, dans ses objets spéciaux, une carte qui marque chaque zone à fouiller. Sur place, utilise ton Focus.", "en": "A merchant sells, among the special items, a map that marks each area to search. Once there, use your Focus."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-zero-dawn-guide-all-quests-collectibles-and-tips-and-tricks"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94425/article/horizon-zero-dawn-get-every-collectible-location-with-these-maps/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_4_6",
+      "tip": {"fr": "Un marchand vend, dans ses objets spéciaux, une carte qui marque chaque zone à fouiller. Sur place, utilise ton Focus.", "en": "A merchant sells, among the special items, a map that marks each area to search. Once there, use your Focus."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-zero-dawn-guide-all-quests-collectibles-and-tips-and-tricks"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94425/article/horizon-zero-dawn-get-every-collectible-location-with-these-maps/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_4_7",
+      "tip": {"fr": "Un marchand vend, dans ses objets spéciaux, une carte qui marque chaque zone à fouiller. Sur place, utilise ton Focus.", "en": "A merchant sells, among the special items, a map that marks each area to search. Once there, use your Focus."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-zero-dawn-guide-all-quests-collectibles-and-tips-and-tricks"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94425/article/horizon-zero-dawn-get-every-collectible-location-with-these-maps/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_4_8",
+      "tip": {"fr": "Il faut réunir cinq cellules d'énergie. La dernière n'est accessible que tard dans l'histoire.", "en": "You need five power cells. The last one can only be reached late in the story."},
+      "spoiler": {"fr": "Une dans les ruines où Aloy trouve son Focus, une dans la montagne de la Toute-Mère, une tout en haut de la tour à la Fin du Créateur, une derrière une porte à cadrans, et la dernière à GAIA Prime.", "en": "One in the ruins where Aloy finds her Focus, one inside All-Mother Mountain, one at the very top of the tower at Maker's End, one behind a door with dials, and the last one at GAIA Prime."},
+      "sources": [
+        {"name": "Player Assist", "url": "https://playerassist.com/horizon-zero-dawn-power-cell-locations/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-find-power-cells-ancient-armor-horizon-zero-dawn/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_4_18",
+      "tip": {"fr": "Finis les quêtes annexes avant de lancer la dernière ligne droite de l'histoire.", "en": "Finish the side quests before you start the last stretch of the story."},
+      "spoiler": {"fr": "Onze quêtes annexes comptent, à finir avant la quête « The Looming Shadow » (nom anglais) : dont toutes celles du pavillon des chasseurs, jusqu'à Redmaw.", "en": "Eleven side quests count, to finish before the quest \"The Looming Shadow\": among them, all those of the Hunters Lodge, up to Redmaw."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-zero-dawn-how-to-get-all-possible-optional-allies-to-join-aloy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94786/article/horizon-zero-dawn-how-to-recruit-all-optional-allies-defense-guide/"}
+      ]
+    }
+  ]
+}

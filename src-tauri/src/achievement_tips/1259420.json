@@ -1,0 +1,60 @@
+{
+  "appid": 1259420,
+  "game": "Days Gone",
+  "checked": "2027-01-01",
+  "hidden": {
+    "DG1_ACH_0": {"fr": "Simple égratignure", "en": "Just a Flesh Wound"},
+    "DG1_ACH_1": {"fr": "Livraison spéciale", "en": "Special Delivery"},
+    "DG1_ACH_2": {"fr": "La fin et les moyens", "en": "The Ends and the Means"},
+    "DG1_ACH_3": {"fr": "Perdu et trouvé", "en": "Lost and Found"},
+    "DG1_ACH_4": {"fr": "Frères d'armes", "en": "Brothers in Arm"},
+    "DG1_ACH_5": {"fr": "Reprends ton nom", "en": "Take Back Your Name"},
+    "DG1_ACH_6": {"fr": "En mode Nomade", "en": "Riding NOMAD"},
+    "DG1_ACH_7": {"fr": "Accroche-toi", "en": "Hold on Tight"},
+    "DG1_ACH_8": {"fr": "Ça se rafraîchit", "en": "It's Getting Cold Outside"},
+    "DG1_ACH_9": {"fr": "Morior Invictus", "en": "Morior Invictus"},
+    "DG1_ACH_10": {"fr": "Depuis le temps que j'attends ça", "en": "I've Been Waiting for This"},
+    "DG1_ACH_18": {"fr": "Ça, c'est un couteau", "en": "This is a Knife"},
+    "DG1_ACH_61": {"fr": "Plus de mutants, plus de problèmes", "en": "More Freakers, More Problems"},
+    "DG1_ACH_62": {"fr": "Au sommet", "en": "I'm On Top of the World"},
+    "DG1_ACH_63": {"fr": "Le cirque des mutants", "en": "Freakshow"},
+    "DG1_ACH_64": {"fr": "Survivant", "en": "Survivor"},
+    "DG1_ACH_65": {"fr": "Les morts ne pilotent pas", "en": "Dead Don’t Ride"},
+    "DG1_ACH_66": {"fr": "Le cadeau de Sarah", "en": "Sarah's Gift"}
+  },
+  "tips": [
+    {
+      "achievement": "DG1_ACH_13",
+      "tip": {"fr": "Brûle chaque nid avec un cocktail Molotov. Garde-en plusieurs : tu en trouves souvent autour de la zone.", "en": "Burn each nest with a Molotov cocktail. Keep several: you often find some around the area."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/locate-destroy-freaker-nest-days-gone/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173416/article/days-gone-11-tips-to-help-you-survive-the-freak-apocalypse-beginners-guide/"}
+      ]
+    },
+    {
+      "achievement": "DG1_ACH_16",
+      "tip": {"fr": "Repère une horde de jour, quand elle dort. Attire-la ensuite dans un passage étroit avec un leurre, puis lance bombes et cocktails Molotov.", "en": "Spot a horde by day, when it sleeps. Then draw it into a narrow passage with a lure, and throw bombs and Molotov cocktails."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/days-gone-guide-all-horde-locations-and-the-best-ways-to-defeat-them"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173435/article/days-gone-how-to-unlock-all-horde-locations-successfully-destroy-them-all/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-best-tips-to-take-down-the-hordes-in-the-playstation-plus-collection-s-most-underrated-game-days-gone"}
+      ]
+    },
+    {
+      "achievement": "DG1_ACH_34",
+      "tip": {"fr": "Vends aux camps la viande, les plantes et les oreilles de mutants : chaque vente fait monter la confiance.", "en": "Sell meat, plants and Freaker ears to the camps: each sale raises trust."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173416/article/days-gone-11-tips-to-help-you-survive-the-freak-apocalypse-beginners-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/days-gone-beginners-guide/"}
+      ]
+    },
+    {
+      "achievement": "DG1_ACH_35",
+      "tip": {"fr": "Vends aux camps la viande, les plantes et les oreilles de mutants : chaque vente fait monter la confiance.", "en": "Sell meat, plants and Freaker ears to the camps: each sale raises trust."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173416/article/days-gone-11-tips-to-help-you-survive-the-freak-apocalypse-beginners-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/days-gone-beginners-guide/"}
+      ]
+    }
+  ]
+}

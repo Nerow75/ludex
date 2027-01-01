@@ -1,0 +1,106 @@
+{
+  "appid": 2161700,
+  "game": "Persona 3 Reload",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_ORPHEUS_GET": {"fr": "Une puissance éveillée", "en": "Awakened Power"},
+    "ACH_SEES_JOIN": {"fr": "CarpSEES diem", "en": "SEES the Day"},
+    "ACH_DEFEAT_PRIESTESS": {"fr": "Remis sur les rails", "en": "Back on Track"},
+    "ACH_DEFEAT_EMP_EMP": {"fr": "Gardienne galvanisée", "en": "Empowered Protector"},
+    "ACH_DEFEAT_HIE_LOV": {"fr": "Le cœur a ses raisons", "en": "Never Toy with Matters of the Heart"},
+    "ACH_DEFEAT_CHA_JUS": {"fr": "Armure désarmée", "en": "Armor Disarmed"},
+    "ACH_DEFEAT_HERMIT": {"fr": "Coupure de courant", "en": "Dodging Lightning"},
+    "ACH_DEFEAT_FOR_STR": {"fr": "Les jeux sont faits", "en": "Twist of Fate"},
+    "ACH_DEFEAT_HANGEDMAN": {"fr": "Un sentiment de dénouement", "en": "A Sense of Finality"},
+    "ACH_DEFEAT_NUXE": {"fr": "Le Grand sceau", "en": "The Great Seal"},
+    "ACH_TRUE_END": {"fr": "De l'ombre à la lumière", "en": "From Shadows into Light"},
+    "ACH_ALL_PERSONA_EVO": {"fr": "Une puissance renouvelée", "en": "A Newfound Strength"},
+    "ACH_PRGS_COCYTUS": {"fr": "Le Vengeur", "en": "The Vengeful One"},
+    "ACH_PRGS_CAINA": {"fr": "Le Résolu", "en": "The Determined One"},
+    "ACH_PRGS_ANTENORA": {"fr": "Le Désenchanté", "en": "The Disillusioned One"},
+    "ACH_PRGS_PTOLOMEA": {"fr": "L'Altruiste", "en": "The Selfless One"},
+    "ACH_PRGS_JUDECCA": {"fr": "L'Inébranlable", "en": "The Steadfast One"},
+    "ACH_PRGS_EMPIREO": {"fr": "La Rêveuse", "en": "The One Who Dreamt"},
+    "ACH_PRGS_ENDING": {"fr": "Ensemble pour l'avenir", "en": "Together, Into Tomorrow"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_INV_ELIZABETH",
+      "tip": {"fr": "Accepte ses demandes au plus tôt et fais-en beaucoup : ses sorties se débloquent selon le nombre de demandes terminées.", "en": "Start on her requests early and do many of them: her outings unlock with the number of requests you finish."},
+      "spoiler": {"fr": "La visite de ta chambre est sa demande 81. Elle arrive à partir du 6 novembre, et il faut la faire avant la fin janvier.", "en": "The visit to your room is her request 81. It opens from November 6, and must be done before the end of January."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15324-persona-3-reload-elizabeth-requests-guide-solutions-rewards-for-every-quest"},
+        {"name": "AllThings.How", "url": "https://allthings.how/persona-3-reload-monad-doors-and-passages-locations-and-rewards/"}
+      ]
+    },
+    {
+      "achievement": "ACH_GET_EXAM_TOP",
+      "tip": {"fr": "Bien répondre ne suffit pas : ton niveau d'Études compte aussi. Étudie avant chaque semaine d'examens.", "en": "Right answers are not enough: your Academics level counts too. Study before every exam week."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/persona-3-reload-exam-answers-all-school-and-test-questions-answered"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/persona-3-reload-classroom-exam-answers/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ALL_COMMU_MAX",
+      "tip": {"fr": "Très serré en une seule partie, car chaque journée compte. Le plus simple est une Nouvelle partie + : tes stats sociales y sont gardées, et tu as plus de temps libre.", "en": "Very tight in a single run, since every day counts. New Game+ is easier: your social stats carry over, and you have more free time."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/persona-3-reload-all-social-links-and-how-to-unlock-them"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/persona-3-reload-new-gameplus-what-carries-over-and-how-to-start-new-gameplus"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15449-persona-3-reload-new-game-plus-what-carries-over-to-ng-how-it-works"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15321-persona-3-reload-100-max-social-link-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_FORB_DOOR_OPEN_10",
+      "tip": {"fr": "Ces portes noires ne s'ouvrent qu'après un moment dans l'histoire. Bats l'ennemi puissant qui garde chacune : la carte de l'étage et du suivant se révèle aussi.", "en": "These black doors only appear some way into the story. Beat the powerful enemy behind each one: the map of this floor and the next is revealed too."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/persona-3-reload-monad-doors-and-passages-locations-and-rewards/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/persona-3-reload-changes-all-differences-compared-to-persona-3"}
+      ]
+    },
+    {
+      "achievement": "ACH_USE_RAREMEDAL_50",
+      "tip": {"fr": "Ne les garde pas : ouvre les coffres verrouillés et soigne-toi aux horloges du Tartare. Elizabeth t'en redonne quand tes liens sociaux progressent.", "en": "Don't hoard them: open the locked chests and heal at the clocks in Tartarus. Elizabeth gives you more when your Social Links grow."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15332-persona-3-reload-twilight-fragments-how-to-farm-twilight-fragments-spend"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/persona-3-reload-changes-all-differences-compared-to-persona-3"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-twilight-fragments-persona-3-reload/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ENC_DEATH",
+      "tip": {"fr": "Pas besoin de le chercher : il arrive si tu traînes trop longtemps à un étage du Tartare. Soigne toute l'équipe avant.", "en": "No need to hunt for it: it shows up if you linger too long on a floor of Tartarus. Heal the whole party first."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/persona-3-reload-monad-doors-and-passages-locations-and-rewards/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15324-persona-3-reload-elizabeth-requests-guide-solutions-rewards-for-every-quest"}
+      ]
+    },
+    {
+      "achievement": "ACH_GET_ARBEIT_50000",
+      "tip": {"fr": "Commence tôt : trois endroits embauchent, un café, une boutique et le cinéma. Ces journées montent aussi tes stats sociales.", "en": "Start early: three places hire, a café, a shop and the movie theater. Those shifts also raise your social stats."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-part-time-job-in-persona-3-reload/"},
+        {"name": "GameLeap", "url": "https://www.gameleap.com/articles/persona-3-reload-social-stats-guide-how-to-increase-charm-courage-and-academics"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15321-persona-3-reload-100-max-social-link-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_H_PARAM_ALL_MAX",
+      "tip": {"fr": "Tes stats sociales sont gardées en Nouvelle partie + : inutile de tout sacrifier pour les finir dès la première.", "en": "Your social stats carry over to New Game+: no need to give up everything else to max them on your first run."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/persona-3-reload-new-gameplus-what-carries-over-and-how-to-start-new-gameplus"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15321-persona-3-reload-100-max-social-link-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_CURE_CAT",
+      "tip": {"fr": "Il faut le nourrir plusieurs fois, sur des jours différents : ne t'y prends pas au dernier moment.", "en": "You must feed it several times, on different days: don't leave it to the last moment."},
+      "spoiler": {"fr": "Le chat est dans les ruelles près de la gare de Port Island. Donne-lui quatre fois la pâtée vendue à la pharmacie Aohige, un jour différent à chaque fois.", "en": "The cat is in the back streets by Port Island Station. Give it the Super Cat Food sold at Aohige Pharmacy four times, on a different day each time."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/feed-the-cat-in-persona-3-reload/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15324-persona-3-reload-elizabeth-requests-guide-solutions-rewards-for-every-quest"}
+      ]
+    }
+  ]
+}

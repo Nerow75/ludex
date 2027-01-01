@@ -1,0 +1,138 @@
+{
+  "appid": 2208920,
+  "game": "Assassin's Creed Valhalla",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACValhalla_Ach_1": {"fr": "La saga débute", "en": "The Saga Begins"},
+    "ACValhalla_Ach_2": {"fr": "Vers l'Angleterre !", "en": "To England!"},
+    "ACValhalla_Ach_3": {"fr": "Choix difficiles", "en": "Hard Choices"},
+    "ACValhalla_Ach_4": {"fr": "L'Ordre est dévoilé", "en": "The Order Is Revealed"},
+    "ACValhalla_Ach_5": {"fr": "Le bon Saxon", "en": "The Good Saxon"},
+    "ACValhalla_Ach_6": {"fr": "Prends ma main", "en": "Take My Hand"},
+    "ACValhalla_Ach_7": {"fr": "Demande de service", "en": "Calling in a Favor"},
+    "ACValhalla_Ach_8": {"fr": "L'ennemi de mon ennemi", "en": "The Enemy of My Enemy"},
+    "ACValhalla_Ach_9": {"fr": "Dans les pas des dieux", "en": "In the Footsteps of the Gods"},
+    "ACValhalla_Ach_10": {"fr": "Ainsi qu'il était prédit", "en": "As It Was Foretold"},
+    "ACValhalla_Ach_11": {"fr": "Angleterre soumise", "en": "England Subdued"},
+    "ACValhalla_Ach_12": {"fr": "Désordre des Anciens", "en": "Disorder of the Ancients"},
+    "ACValhalla_Ach_13": {"fr": "Saccage", "en": "Rampage"},
+    "ACValhalla_Ach_14": {"fr": "Dans ma team", "en": "It's Alive!"},
+    "ACValhalla_Ach_27": {"fr": "La grâce incarnée", "en": "A Picture of Grace"},
+    "ACValhalla_Ach_30": {"fr": "Pionnier", "en": "Pioneer"},
+    "ACValhalla_Ach_43": {"fr": "Caladfwlch", "en": "Caladfwlch"},
+    "ACValhalla_Ach_44": {"fr": "On attend la sortie du patch", "en": "It's Not a Bug, It's a Feature!"},
+    "ACValhalla_Ach_45": {"fr": "Hippocampe", "en": "Seahorse"},
+    "ACValhalla_Ach_46": {"fr": "La vérité est ailleurs", "en": "The Hidden Truth"},
+    "ACValhalla_Ach_49": {"fr": "Récompense divine", "en": "Godly Reward"},
+    "ACValhalla_Ach_50": {"fr": "Je le savais !!!", "en": "Worthy"},
+    "ACValhalla_Ach_52": {"fr": "Délivrance de l'Irlande", "en": "Ireland's Deliverance"},
+    "ACValhalla_Ach_53": {"fr": "Aube des druides", "en": "Dawn of the Druids"},
+    "ACValhalla_Ach_58": {"fr": "Double croissant", "en": "Double Trouble"},
+    "ACValhalla_Ach_59": {"fr": "Parure", "en": "Decked Out"},
+    "ACValhalla_Ach_75": {"fr": "Incarnation de hugr", "en": "Hugr Incarnate"},
+    "ACValhalla_Ach_76": {"fr": "Conteur expert", "en": "Expert Storyteller"},
+    "ACValhalla_Ach_79": {"fr": "Bénédiction de Motsognir", "en": "Motsognir's Blessing"},
+    "ACValhalla_Ach_83": {"fr": "Victoire sacrificielle", "en": "Sacrificial Victory"},
+    "ACValhalla_Ach_86": {"fr": "Traversée du Dokkerland", "en": "Crossing Dókkerland"}
+  },
+  "tips": [
+    {
+      "achievement": "ACValhalla_Ach_12",
+      "tip": {"fr": "Ils sont 45 : 15 zélotes, qui patrouillent sur les routes, et 30 autres membres, à trouver grâce à des indices.", "en": "There are 45 of them: 15 Zealots who roam the roads, and 30 other members you find through clues."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/assassins-creed-valhalla-guide-all-order-of-the-ancients-locations"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/assassins-creed-valhalla-thors-hammer-mjolnir/"}
+      ]
+    },
+    {
+      "achievement": "ACValhalla_Ach_14",
+      "tip": {"fr": "Construis d'abord la caserne dans ta colonie, près de la rivière, puis parle à la personne qui s'en occupe.", "en": "Build the barracks in your settlement first, near the river, then talk to the person in charge."},
+      "sources": [
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/assassins-creed/ac-valhalla/how-to-recruit-jomsvikings/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/assassins-creed-ac-valhalla-jomsvikings/"}
+      ]
+    },
+    {
+      "achievement": "ACValhalla_Ach_19",
+      "tip": {"fr": "Il y en a trois, et elles frappent très fort. Attends d'avoir environ 250 de puissance.", "en": "There are three of them, and they hit very hard. Wait until you have about 250 Power."},
+      "spoiler": {"fr": "Deux sont en Est-Anglie. La troisième, Goneril, est dans le Grantebridgescire.", "en": "Two are in East Anglia. The third, Goneril, is in Grantebridgescire."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/assassins-creed-valhalla-all-armor-sets-and-where-to-find-them"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/assassins-creed-valhalla-guide-how-to-farm-silver-and-recommended-weapons-and-gears-locations"}
+      ]
+    },
+    {
+      "achievement": "ACValhalla_Ach_42",
+      "tip": {"fr": "Choisis la réponse qui rime et qui garde le même thème que la phrase de ton adversaire.", "en": "Pick the answer that rhymes and keeps the same theme as your opponent's line."},
+      "spoiler": {"fr": "Les adversaires sont en ville, avec un masque blanc sur la carte. Chaque victoire augmente aussi ton charisme.", "en": "Opponents are in towns, shown by a white mask on the map. Each win also raises your charisma."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/ac-valhalla-flyting-explained-tips-tricks/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/assassins-creed/ac-valhalla/how-to-increase-charisma/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/assassins-creed-valhalla-guide-tips-tricks-and-help"}
+      ]
+    },
+    {
+      "achievement": "ACValhalla_Ach_46",
+      "tip": {"fr": "Il faut terminer les dix anomalies de l'Animus. Une seule se trouve en Norvège, les neuf autres sont en Angleterre.", "en": "You must finish all ten Animus Anomalies. Only one is in Norway, the other nine are in England."},
+      "spoiler": {"fr": "Celle de Norvège est dans le Hordafylke, une région d'un niveau élevé : garde-la pour la fin.", "en": "The one in Norway is in Hordafylke, a high level region: keep it for last."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/ac-valhalla-secret-ending/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/assassins-creed-valhalla-how-to-get-secret-ending/"}
+      ]
+    },
+    {
+      "achievement": "ACValhalla_Ach_49",
+      "tip": {"fr": "Le coffre est visible tôt, mais il te faut trois clés d'un genre particulier. Chacune est gardée par une ennemie très dure.", "en": "The chest shows up early, but you need three unusual keys. Each one is held by a very tough enemy."},
+      "spoiler": {"fr": "Bats les trois filles de Lerion et garde leurs dagues. Place-les dans la statue sous terre, à l'est de King's Bury, en Est-Anglie.", "en": "Beat the three Daughters of Lerion and keep their daggers. Put them in the underground statue, east of King's Bury in East Anglia."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/assassins-creed-valhalla-all-armor-sets-and-where-to-find-them"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/assassins-creed-valhalla-guide-how-to-farm-silver-and-recommended-weapons-and-gears-locations"},
+        {"name": "Player Assist", "url": "https://playerassist.com/assassins-creed-valhalla-how-to-get-thors-helmet/"}
+      ]
+    },
+    {
+      "achievement": "ACValhalla_Ach_50",
+      "tip": {"fr": "C'est un objectif de fin de partie : termine l'histoire et rassemble d'abord une armure complète.", "en": "This is an endgame goal: finish the story and gather a full armor set first."},
+      "spoiler": {"fr": "Porte les cinq pièces de l'armure de Thor (la cape demande d'éliminer tout l'Ordre), puis monte sur la montagne du Hordafylke, en Norvège.", "en": "Wear all five pieces of Thor's armor (the cape needs the whole Order dead), then climb the mountain in Hordafylke, Norway."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/assassins-creed-valhalla-thors-hammer-mjolnir/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/212284/article/assassins-creed-valhalla-you-can-get-thors-hammer-for-real-legendary-armor-mjolnir-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACValhalla_Ach_53",
+      "tip": {"fr": "Chaque éclat est porté par un membre d'une secte. Les indices de l'un mènent souvent au suivant.", "en": "Each shard is carried by a member of a cult. Clues from one often lead to the next."},
+      "spoiler": {"fr": "Les Enfants de Danu sont dix. Le premier, le Roitelet, apparaît dans une quête de l'histoire.", "en": "There are ten Children of Danu. The first one, the Wren, comes up in a story quest."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/ac-valhalla-children-of-danu-locations/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/assassin-s-creed-valhalla-all-children-of-danu-locations"}
+      ]
+    },
+    {
+      "achievement": "ACValhalla_Ach_58",
+      "tip": {"fr": "Il te faut deux armes différentes de ce type, toutes les deux dans la même région d'Irlande.", "en": "You need two different weapons of this kind, both in the same region of Ireland."},
+      "spoiler": {"fr": "Dans le Connacht : l'une est lâchée par le sanglier noir légendaire, l'autre est dans un coffre de camp.", "en": "In Connacht: one drops from the legendary black boar, the other is in a chest in a camp."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/ac-valhalla-sickle-double-trouble/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/assassins-creed-valhalla-wrath-of-the-druids-all-weapons-and-where-to-find-them"}
+      ]
+    },
+    {
+      "achievement": "ACValhalla_Ach_59",
+      "tip": {"fr": "Fais monter la renommée de Dublin jusqu'au bout : trois des cinq pièces en dépendent.", "en": "Raise Dublin's renown all the way: three of the five pieces depend on it."},
+      "spoiler": {"fr": "Les deux autres sont gardées par des guerriers solitaires : à Downpatrick Head (Connacht) et à la Chaussée des Géants (Ulster).", "en": "The other two are held by lone warriors: at Downpatrick Head (Connacht) and the Giant's Causeway (Ulster)."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/assassins-creed-valhalla-all-armor-sets-and-where-to-find-them"},
+        {"name": "Player Assist", "url": "https://playerassist.com/assassins-creed-valhalla-wrath-of-the-druids-dublin-champion-armor-set-location/"}
+      ]
+    },
+    {
+      "achievement": "ACValhalla_Ach_71",
+      "tip": {"fr": "Parle d'abord aux gens près de la rivière, à Ravensthorpe. Ils te mènent au premier tombeau.", "en": "First talk to the people near the river in Ravensthorpe. They lead you to the first tomb."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/assassins-creed-valhalla-tombs-of-the-fallen-locations-and-rewards"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/tomb-fallen-ac-valhalla/"}
+      ]
+    }
+  ]
+}

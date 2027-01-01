@@ -1,0 +1,103 @@
+{
+  "appid": 812140,
+  "game": "Assassin's Creed Odyssey",
+  "checked": "2027-01-01",
+  "hidden": {
+    "001": {"fr": "Nous sommes des Spartiates !", "en": "This is Sparta!"},
+    "002": {"fr": "Odyssée en herbe", "en": "An Odyssey in the Making"},
+    "003": {"fr": "Erreurs passées", "en": "Past Mistakes"},
+    "004": {"fr": "Mal déterré", "en": "Evil Unearthed"},
+    "005": {"fr": "Les beaux esprits", "en": "The Bright Minds"},
+    "006": {"fr": "Des cendres", "en": "From the Ashes"},
+    "007": {"fr": "La chute de la démocratie", "en": "Democracy Falls"},
+    "008": {"fr": "Légende en formation", "en": "Legend in the Making"},
+    "009": {"fr": "Reprise d'Athènes", "en": "Taking Back Athens"},
+    "010": {"fr": "La fin de l'odyssée", "en": "Odyssey's End"},
+    "019": {"fr": "Héritage rénové", "en": "Legacy Restored"},
+    "021": {"fr": "Le Culte démasqué", "en": "The Cult Unmasked"},
+    "022": {"fr": "Oeil odorant", "en": "Stink Eye"},
+    "024": {"fr": "À l'image de Persée", "en": "In Perseus's Image"},
+    "025": {"fr": "Victoire bien orientée", "en": "A-maze-ing Victory!"},
+    "026": {"fr": "L'oeil sur la récompense", "en": "Eye on the Prize"},
+    "027": {"fr": "Devinettes", "en": "Riddle Me This"},
+    "030": {"fr": "Maître de la chasse", "en": "Master of the Hunt"},
+    "031": {"fr": "Tout le monde y gagne", "en": "Everybody Benefits"},
+    "032": {"fr": "Tout va bien, je suis médecin", "en": "Trust Me, I'm a Doctor"},
+    "033": {"fr": "Ma vie de pirate", "en": "A Pirate's Life for Me"},
+    "034": {"fr": "Aller chercher l'or", "en": "Going For Gold"},
+    "040": {"fr": "Une tête de moins…", "en": "One Head Down…"},
+    "041": {"fr": "Droit de naissance", "en": "Birthright"},
+    "049": {"fr": "Colère des Amazones", "en": "Wrath of the Amazons"},
+    "066": {"fr": "Un début d'héritage", "en": "The Start of a Legacy"},
+    "072": {"fr": "Sang de Léonidas", "en": "Blood of Leonidas"},
+    "075": {"fr": "Débuts aigres-doux", "en": "Bittersweet Beginnings"},
+    "080": {"fr": "Face aux dieux", "en": "In the Face of the Gods"},
+    "088": {"fr": "Authentique dirigeant", "en": "A True Ruler"},
+    "093": {"fr": "1 contre 100", "en": "1 Versus 100"}
+  },
+  "tips": [
+    {
+      "achievement": "013",
+      "tip": {"fr": "Ne tue pas les mercenaires légendaires : affaiblis-les, puis finis par un coup de pied de Sparte. Ils tombent assommés et tu peux les recruter.", "en": "Don't kill legendary mercenaries: weaken them, then finish with a Spartan Kick. They drop knocked out and you can recruit them."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/162694/article/asssassins-creed-odyssey-how-to-recruit-legendary-npcs-find-upgrade-tablets-adrestia-ship-guide/"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/311913.html?page=7"}
+      ]
+    },
+    {
+      "achievement": "025",
+      "tip": {"fr": "Prépare une arme rapide et garde tes distances.", "en": "Bring a fast weapon and keep your distance."},
+      "spoiler": {"fr": "Va à Messara, près des ruines de Knossos, et parle à Ardos. Finis ses quêtes pour ouvrir le labyrinthe, puis suis le fil jusqu'au corps de son père. Le boss est lent : esquive, puis frappe.", "en": "Go to Messara, near the ruins of Knossos, and talk to Ardos. Finish his quests to open the labyrinth, then follow the thread to his father's body. The boss is slow: dodge, then strike."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-find-defeat-minotaur-assassins-creed-odyssey/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/soluce-il-attend-assassins-creed-odyssey-329391/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/soluce-des-minotaures-et-des-hommes-assassins-creed-odyssey-328419/"}
+      ]
+    },
+    {
+      "achievement": "028",
+      "tip": {"fr": "Il te faut des Tablettes anciennes. Achètes-en chez certains forgerons et cherche les autres dans les ruines.", "en": "You need Ancient Tablets. Buy some from certain blacksmiths and look for the others in ruins."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/162694/article/asssassins-creed-odyssey-how-to-recruit-legendary-npcs-find-upgrade-tablets-adrestia-ship-guide/"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/311913.html?page=8"}
+      ]
+    },
+    {
+      "achievement": "029",
+      "tip": {"fr": "Ne tue pas les mercenaires légendaires : affaiblis-les, puis finis par un coup de pied de Sparte. Ils tombent assommés et tu peux les recruter.", "en": "Don't kill legendary mercenaries: weaken them, then finish with a Spartan Kick. They drop knocked out and you can recruit them."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/162694/article/asssassins-creed-odyssey-how-to-recruit-legendary-npcs-find-upgrade-tablets-adrestia-ship-guide/"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/311913.html?page=7"}
+      ]
+    },
+    {
+      "achievement": "033",
+      "tip": {"fr": "Chaque quête te donne plusieurs cartes au trésor : une seule mène à l'objet demandé.", "en": "Each quest hands you several treasure maps: only one leads to the item you need."},
+      "spoiler": {"fr": "Plume : phare au sud de l'île de Salamine. Bracelet : sous l'eau au sanctuaire de Sounion, en Attique. Lyre : temple d'Apollon en Eubée. Flûte : grotte de Pan, en Attique. Coffret : forteresse d'Olouros, en Achaia.", "en": "Feather: lighthouse south of Salamis island. Bracelet: underwater at the Sanctuary of Sounion, in Attika. Lyre: Temple of Apollo in Euboea. Flute: Cave of Pan, in Attika. Coffer: Olouros Fortress, in Achaia."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/162752/article/assassins-creed-odyssey-xenia-treasure-map-locations-quest-guide/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/soluce-plumes-doiseau-assassins-creed-odyssey-328197/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/soluce-voeux-sacres-assassins-creed-odyssey-328201/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/lancer-les-des-assassins-creed-odyssey-329419/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/tresor-inestimable-assassins-creed-odyssey-329420/"}
+      ]
+    },
+    {
+      "achievement": "038",
+      "tip": {"fr": "Il faut porter les cinq pièces du même ensemble. Il y en a douze au choix : vise celui d'Artémis, donné peu à peu par une série de chasses.", "en": "You must wear all five pieces of the same set. There are twelve to choose from: aim for the Artemis one, given bit by bit by a series of hunts."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/162939/article/assassins-creed-odyssey-all-legendary-armor-set-locations-best-gear-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/assassins-creed-odyssey-how-to-get-the-best-armors-engravings-and-weapons"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/soluce-chasse-des-deesses-assassins-creed-odyssey-328172/"}
+      ]
+    },
+    {
+      "achievement": "047",
+      "tip": {"fr": "Commets des crimes devant témoins : la jauge a cinq niveaux, et tuer des gens en public la remplit vite.", "en": "Commit crimes in front of witnesses: the gauge has five levels, and killing people in public fills it fast."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2018/10/guide_assassins_creed_odyssey_mercenaries_-_how_to_beat_them_bounties_tiers_and_rewards"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/311913.html?page=7"}
+      ]
+    }
+  ]
+}

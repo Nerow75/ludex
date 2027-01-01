@@ -1,0 +1,63 @@
+{
+  "appid": 1817070,
+  "game": "Marvel's Spider-Man Remastered",
+  "checked": "2027-01-01",
+  "hidden": {
+    "masterofmasters": {"fr": "Premier de corvée", "en": "Master of Masters"},
+    "innersanctuary": {"fr": "Sanctuaire intérieur", "en": "Inner Sanctuary"},
+    "alltheking_smen": {"fr": "Les Fous du roi", "en": "All the King's Men"},
+    "mercenarytactics": {"fr": "Tactiques mercenaires", "en": "Mercenary Tactics"},
+    "backintheslammer": {"fr": "Retour en taule", "en": "Back in the Slammer"},
+    "schooled": {"fr": "Trop stylé", "en": "Schooled"},
+    "shortfuse": {"fr": "Mèche courte", "en": "Short Fuse"},
+    "fistsoffury": {"fr": "Poing d'acier", "en": "Fists of Fury"},
+    "ninja": {"fr": "Ninja", "en": "Ninja"},
+    "spyhunter": {"fr": "Jeux d'espions", "en": "Spy Hunter"},
+    "challengefinder": {"fr": "Mordu des défis", "en": "Challenge Finder"},
+    "demonsemerge": {"fr": "Émergence des Démons", "en": "Demons Emerge"},
+    "thesixassemble": {"fr": "La clique des six", "en": "The Six Assemble"},
+    "endgame": {"fr": "Phase finale", "en": "End Game"},
+    "knockingdownkingpin": {"fr": "Punition du Kingpin", "en": "Knocking Down Kingpin"},
+    "stayingpositive": {"fr": "Renforcement positif", "en": "Staying Positive"},
+    "grounded": {"fr": "Retour à la terre", "en": "Grounded"},
+    "stingandsmash": {"fr": "Le dard et la corne", "en": "Sting and Smash"},
+    "tombstonetakedown": {"fr": "Tombstone terrassé", "en": "Tombstone Takedown"},
+    "shockandawe": {"fr": "Choc frontal", "en": "Shock and Awe"},
+    "wingit": {"fr": "Toiturophilie", "en": "Wing It"},
+    "pigeonhunter": {"fr": "Chasseur de pigeon", "en": "Pigeon Hunter"},
+    "hugitout": {"fr": "Embrassez-vous", "en": "Hug It Out"},
+    "withgreatpower": {"fr": "De grands pouvoirs...", "en": "With Great Power..."},
+    "snappydresser": {"fr": "Trop bien sapé", "en": "Snappy Dresser"},
+    "abitofafixerupper": {"fr": "Bricoleur du dimanche", "en": "A Bit of a Fixer-Upper"},
+    "thecatcameback": {"fr": "Le retour du chat", "en": "The Cat Came Back"},
+    "herekittykitty": {"fr": "Petit petit", "en": "Here Kitty-Kitty"},
+    "byefelicia": {"fr": "Au revoir Felicia", "en": "Bye Felicia"},
+    "thelongcon": {"fr": "La grande arnaque", "en": "The Long Con"},
+    "pullingthetrigger": {"fr": "Presser la détente", "en": "Pulling the Trigger"},
+    "crossingthethinblueline": {"fr": "Franchir les limites", "en": "Crossing the Thin Blue Line"},
+    "steelskull,glassjaw": {"fr": "Crâne d'acier, menton de verre", "en": "Steel Skull, Glass Jaw"},
+    "prohibition": {"fr": "Prohibition", "en": "Prohibition"},
+    "frenemies": {"fr": "Amis-ennemis", "en": "Frenemies"},
+    "unplugged": {"fr": "Déconnecté", "en": "Unplugged"},
+    "terminated": {"fr": "Fin de partie", "en": "Terminated"},
+    "thewagesofwar": {"fr": "Les affres de la guerre", "en": "The Wages of War"}
+  },
+  "tips": [
+    {
+      "achievement": "asuitforallseasons",
+      "tip": {"fr": "Certaines tenues ne s'achètent pas avec des jetons : elles demandent tous les sacs à dos, toutes les photos secrètes ou 100 % de la ville.", "en": "Some suits are not bought with tokens: they ask for all the backpacks, all the secret photos or 100% of the city."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-remastered-all-suits-and-how-to-unlock-them"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/161413/article/spider-man-ps4-all-costumes-guide-how-to-unlock-every-bonus-suit/"}
+      ]
+    },
+    {
+      "achievement": "spidersensible",
+      "tip": {"fr": "Esquive dès que le signal apparaît autour de la tête de Spider-Man, pas avant. Une esquive au bon moment remplit aussi la concentration.", "en": "Dodge as soon as the sign appears around Spider-Man's head, not before. A well-timed dodge also fills Focus."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-remastered-tips-and-tricks-how-to-be-the-ultimate-spider-man"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/marvels-spider-man-mega-guide-how-to-unlock-all-suits-skills-farming-tokens-upgrade-gadgets-and-more"}
+      ]
+    }
+  ]
+}
