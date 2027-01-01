@@ -37,6 +37,32 @@
   },
   "tips": [
     {
+      "achievement": "NEW_ACHIEVEMENT_1_3",
+      "tip": {"fr": "Impossible à rater : la première recrue rejoint ton équipe pendant la mission principale de la première ville.", "en": "You can't miss it: the first recruit joins your team during the main mission in the first town."},
+      "spoiler": {"fr": "Il s'agit de Parvati : monte voir Reed au bureau de la conserverie d'Edgewater.", "en": "It's Parvati: go see Reed in the office of the Edgewater cannery."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/185573/article/the-outer-worlds-how-to-recruit-every-companion-all-party-members-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9124-the-outer-worlds-companions-how-to-recruit-every-companion-how-they-affect-your-stats-and-what-their-abilities-do"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_20",
+      "tip": {"fr": "Le niveau 30 est le maximum du jeu de base. Fais les quêtes annexes en chemin : l'histoire seule s'arrête avant, mais l'exploration suffit à combler l'écart.", "en": "Level 30 is the base game's cap. Do side quests along the way: the story alone stops short of it, but exploring is enough to close the gap."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9128-the-outer-worlds-level-cap-guide-what-the-highest-level-is-and-how-to-get-around-it"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/208763/article/outer-worlds-peril-on-gorgon-dlc-how-to-start-the-expansion-quest-reach-gorgon/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_22",
+      "tip": {"fr": "Une arme scientifique, le Prismatic Hammer, inflige à elle seule plusieurs types de dégâts. Frappe une cible solide avec, puis complète avec les types manquants.", "en": "One science weapon, the Prismatic Hammer, deals several damage types on its own. Hit a sturdy target with it, then add the missing types."},
+      "spoiler": {"fr": "Il est sur le Groundbreaker : dans le dortoir, grimpe sur les lits jusqu'à l'ouverture dans le mur, bats les hors-la-loi et prends leur clé.", "en": "It's on the Groundbreaker: in the bunk room, climb over the beds to the opening in the wall, beat the outlaws and take their key."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/185621/article/the-outer-worlds-how-to-find-all-5-science-weapons-weapons-from-the-void-locations-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9127-the-outer-worlds-science-weapon-guide-where-to-find-every-science-weapon"}
+      ]
+    },
+    {
       "achievement": "NEW_ACHIEVEMENT_1_25",
       "tip": {"fr": "Le jeu de base cache cinq armes scientifiques. La plus facile t'attend dès que ton vaisseau peut quitter la première planète : retourne voir le labo de Phineas et regarde sur la table.", "en": "The base game hides five science weapons. The easiest is waiting as soon as your ship can leave the first planet: go back to Phineas' lab and look on the table."},
       "spoiler": {"fr": "Les autres : le marteau dans une pièce fermée du Groundbreaker, par un conduit au-dessus des couchettes ; l'arme de mêlée qui ralentit dans une cabane abandonnée de Scylla ; celle qui fait flotter au labo UDL de Monarch, et le contrôle mental dans un labo abandonné de Monarch aussi.", "en": "The others: the hammer in a locked room of the Groundbreaker, through a vent above the bunks; the melee weapon that slows in an abandoned building on Scylla; the one that makes foes float in the UDL lab on Monarch, and mind control in an abandoned lab, also on Monarch."},
@@ -55,12 +81,29 @@
       ]
     },
     {
+      "achievement": "NEW_ACHIEVEMENT_1_29",
+      "tip": {"fr": "Il y a six compagnons, et chacun a sa propre histoire. Recrute-les dès que tu les croises : deux d'entre eux demandent d'abord une petite quête.", "en": "There are six companions, each with their own story. Recruit them as soon as you meet them: two of them ask for a short quest first."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/185573/article/the-outer-worlds-how-to-recruit-every-companion-all-party-members-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9124-the-outer-worlds-companions-how-to-recruit-every-companion-how-they-affect-your-stats-and-what-their-abilities-do"}
+      ]
+    },
+    {
       "achievement": "NEW_ACHIEVEMENT_1_30",
       "tip": {"fr": "Ils sont six. Cinq se rencontrent en parlant aux gens, mais le dernier n'attend personne : fouille ton propre vaisseau, près des cabines, et examine ce qui a l'air en panne.", "en": "There are six of them. Five are met by talking to people, but the last one waits for nobody: search your own ship, near the cabins, and examine what looks broken."},
       "spoiler": {"fr": "Parvati rejoint l'équipe avec l'histoire. Max attend dans l'église d'Edgewater (quête du manuel), Felix au quai du Groundbreaker, Ellie à son centre médical, Nyoka à Stellar Bay, sur Monarch. SAM, le robot, demande une pièce à trouver à Roseway (noms anglais).", "en": "Parvati joins with the story. Max waits in Edgewater's church (manual quest), Felix at the Groundbreaker's dock, Ellie in its medical bay, Nyoka in Stellar Bay on Monarch. SAM, the robot, needs a part found in Roseway."},
       "sources": [
         {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9124-the-outer-worlds-companions-how-to-recruit-every-companion-how-they-affect-your-stats-and-what-their-abilities-do"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/185573/article/the-outer-worlds-how-to-recruit-every-companion-all-party-members-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_2",
+      "tip": {"fr": "Ce succès peut venir bien plus tôt que prévu si tu acceptes de travailler avec des gens peu recommandables.", "en": "This one can come much earlier than expected if you agree to work with unsavoury people."},
+      "spoiler": {"fr": "Au Groundbreaker, dis à Udom Bedford que tu sais où est Phineas, puis récupère son sceau auprès de Gladys : il te donnera la clé de navigation vers Byzance.", "en": "On the Groundbreaker, tell Udom Bedford you know where Phineas is, then get his seal from Gladys: he gives you the NavKey to Byzantium."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-byzantium-outer-worlds/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/185737/article/the-outer-worlds-how-to-join-all-5-primary-factions-branching-story-guide/"}
       ]
     },
     {
@@ -71,6 +114,14 @@
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/208764/article/outer-worlds-peril-on-gorgon-dlc-all-new-science-weapon-locations-p-e-t-special-delivery/"},
         {"name": "Games Atlas", "url": "https://www.gamesatlas.com/the-outer-worlds-weapons/special-delivery"},
         {"name": "Games Atlas", "url": "https://www.gamesatlas.com/the-outer-worlds-weapons/the-p-e-t"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_29",
+      "tip": {"fr": "Il faut l'extension Murder on Eridanos et l'accès à la piste de Stellar Bay. Parle ensuite à l'ordinateur de bord de ton vaisseau et regarde le feuilleton qu'il propose.", "en": "You need the Murder on Eridanos expansion and access to the Stellar Bay landing pad. Then talk to your ship's computer and watch the serial it offers."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/outer-worlds-murder-on-eridanos-dlc-start-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/219187/article/outer-worlds-murder-on-eridanos-dlc-how-to-start-the-expansion-quest/"}
       ]
     },
     {

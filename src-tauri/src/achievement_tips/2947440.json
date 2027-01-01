@@ -1,7 +1,7 @@
 {
   "appid": 2947440,
   "game": "SILENT HILL f",
-  "checked": "2026-12-28",
+  "checked": "2027-01-01",
   "hidden": {
     "0001": {"fr": "En plein brouillard", "en": "Surrounded by Fog"},
     "0002": {"fr": "Les conseils du renard", "en": "The Fox's Guidance"},
@@ -94,12 +94,54 @@
       ]
     },
     {
+      "achievement": "0022",
+      "tip": {"fr": "Un réglage par partie : les trois trophées d'énigmes ne se cumulent pas. Il faut de toute façon trois parties pour voir toutes les fins.", "en": "One setting per playthrough: the three puzzle trophies don't stack. You need three playthroughs anyway to see every ending."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/554405/article/silent-hill-f-how-to-unlock-all-endings/"}
+      ]
+    },
+    {
+      "achievement": "0023",
+      "tip": {"fr": "Un réglage par partie : les trois trophées d'énigmes ne se cumulent pas. Il faut de toute façon trois parties pour voir toutes les fins.", "en": "One setting per playthrough: the three puzzle trophies don't stack. You need three playthroughs anyway to see every ending."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/554405/article/silent-hill-f-how-to-unlock-all-endings/"}
+      ]
+    },
+    {
+      "achievement": "0024",
+      "tip": {"fr": "Un réglage par partie : les trois trophées d'énigmes ne se cumulent pas. Il faut de toute façon trois parties pour voir toutes les fins.", "en": "One setting per playthrough: the three puzzle trophies don't stack. You need three playthroughs anyway to see every ending."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/554405/article/silent-hill-f-how-to-unlock-all-endings/"}
+      ]
+    },
+    {
+      "achievement": "0027",
+      "tip": {"fr": "À chaque étape, lis le message avant de toucher à quoi que ce soit : une erreur réveille un ennemi.", "en": "At each step, read the message before you touch anything: a mistake wakes up an enemy."},
+      "spoiler": {"fr": "En énigme « Histoire », retire l'aiguille de la poupée armée d'une lame, puis de la seule sans arme, au milieu. Les messages et les solutions changent avec la difficulté.", "en": "On the \"Story\" puzzle setting, pull the needle from the doll holding a blade, then from the only one without a weapon, in the middle. Messages and solutions change with the difficulty."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/553808/article/silent-hill-f-scarecrow-field-puzzle-guide/"}
+      ]
+    },
+    {
       "achievement": "0028",
       "tip": {"fr": "À faire pendant ta deuxième visite d'Ebisugaoka : la clé se trouve loin de la boîte.", "en": "Do it on your second visit to Ebisugaoka: the key is far from the box."},
       "spoiler": {"fr": "La clé est tout au nord, près d'une tombe et d'un grand portail. La boîte est dans la rue derrière l'épicerie.", "en": "The key is far to the north, by a grave and a large gate. The mailbox is in the street behind the general store."},
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/silent-hill-f-a-federal-offense"}
+      ]
+    },
+    {
+      "achievement": "0029",
+      "tip": {"fr": "Dès que l'écran s'assombrit, cours vers l'adversaire pour couper son attaque. Touchée ? Recharge ta partie.", "en": "As soon as it gets dark, run to your opponent to cut the attack short. Hit? Reload your save."},
+      "spoiler": {"fr": "Sakuko se téléporte puis prépare sa cloche : repère la lueur qui l'accompagne et frappe avant la fin de la charge. Elle recommence plusieurs fois.", "en": "Sakuko teleports, then charges her bell: look for the glow around her and strike before the charge ends. She does it several times."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/553809/article/silent-hill-f-sakuko-boss-fight-guide/"}
       ]
     },
     {
@@ -120,12 +162,30 @@
       ]
     },
     {
+      "achievement": "0033",
+      "tip": {"fr": "Occupe-toi des petits ennemis dès qu'ils arrivent : ils tombent en un ou deux coups.", "en": "Deal with the small enemies as soon as they appear: they fall in one or two hits."},
+      "spoiler": {"fr": "Les marionnettes de Rinko sont lentes, sauf si son feu les touche : elles te foncent alors dessus. Tiens-toi loin d'elles quand Rinko prépare une attaque de feu.", "en": "Rinko's puppets are slow, unless her fire hits them: then they rush at you. Stay away from them when Rinko prepares a fire attack."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/553998/article/silent-hill-f-rinko-boss-fight-guide/"}
+      ]
+    },
+    {
       "achievement": "0034",
       "tip": {"fr": "Pendant ta quatrième visite, prends le temps de monter l'escalier après la poursuite.", "en": "On your fourth visit, take the time to climb the stairs after the chase."},
       "spoiler": {"fr": "L'escalier est à côté du hokora. Suis-le jusqu'en haut.", "en": "The stairs are next to the hokora. Follow them to the top."},
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/554285/article/silent-hill-f-o-divine-tree-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "0035",
+      "tip": {"fr": "Ne te disperse pas : un seul des deux adversaires compte pour finir le combat.", "en": "Don't spread your attacks: only one of the two opponents matters to end the fight."},
+      "spoiler": {"fr": "Garde tous tes coups pour le père, le géant à la lame. Sa défaite met fin au combat, même si la mère est encore debout.", "en": "Save every hit for the father, the giant with the blade. His defeat ends the fight, even if the mother is still standing."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/554007/article/silent-hill-f-hinakos-parents-boss-fight-guide/"}
       ]
     },
     {
@@ -153,6 +213,15 @@
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
         {"name": "ActuGaming", "url": "https://www.actugaming.net/comment-obtenir-le-trophee-loiseau-qui-vole-le-plus-haut-boss-de-fin-silent-hill-f-768456/"}
+      ]
+    },
+    {
+      "achievement": "0040",
+      "tip": {"fr": "Quand l'adversaire s'éloigne pour tirer, cours vers lui en esquivant : il reprend alors le corps à corps.", "en": "When your opponent moves away to shoot, run towards them while dodging: they then go back to close combat."},
+      "spoiler": {"fr": "Tsukumogami tire de trois façons : une pluie de flèches, une rafale droit sur toi, et trois flèches qui partent l'une après l'autre. Garde une esquive pour chacune.", "en": "Tsukumogami shoots in three ways: a rain of arrows, a volley straight at you, and three arrows that leave one after the other. Keep a dodge for each."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/554787/article/silent-hill-f-tsukumogami-boss-fight-guide/"}
       ]
     },
     {
@@ -199,11 +268,27 @@
       ]
     },
     {
+      "achievement": "0047",
+      "tip": {"fr": "Garde tes plaques Ema pour ces trois jauges. Une seule partie ne suffit pas à tout trouver.", "en": "Keep your Ema plaques for these three gauges. A single playthrough isn't enough to find them all."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/silent-hill-f-guide-15-best-tips-and-tricks"}
+      ]
+    },
+    {
       "achievement": "0048",
       "tip": {"fr": "Il y en a six, et une seule partie ne suffit pas à tous les trouver.", "en": "There are six, and a single playthrough isn't enough to find them all."},
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/555094/article/silent-hill-f-all-inventory-capacity-upgrade-locations-fervent-collector-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "0049",
+      "tip": {"fr": "Il y en a 23 à tirer, pour 20 200 points de foi en tout. Le prix part de 300 et monte de 100 à chaque tirage, jusqu'à 1 000.", "en": "There are 23 to draw, for 20,200 Faith in total. The price starts at 300 and rises by 100 with each draw, up to 1,000."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/silent-hill-f-guide-all-omamori-locations"}
       ]
     },
     {
@@ -220,6 +305,15 @@
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/554681/article/silent-hill-f-all-inari-samas-doors-and-boxes-locations-inari-samas-secrets-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "0052",
+      "tip": {"fr": "Quatorze documents en tout : quatre notes, cinq journaux du médecin et cinq lettres.", "en": "Fourteen documents in all: four notes, five physician's logs and five letters."},
+      "spoiler": {"fr": "Une bonne partie se trouve dans l'autre monde : la bibliothèque des couloirs, le hall principal, puis la salle du trésor.", "en": "A good part is in the Otherworld: the library of the Corridors, the Main Hall, then the Treasure Hall."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/554519/article/silent-hill-f-the-truth-about-the-tsunkei-family-achievement-guide/"}
       ]
     },
     {

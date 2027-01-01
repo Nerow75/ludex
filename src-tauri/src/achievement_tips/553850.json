@@ -1,7 +1,7 @@
 {
   "appid": 553850,
-  "game": "Helldivers 2",
-  "checked": "2026-12-28",
+  "game": "HELLDIVERS 2",
+  "checked": "2027-01-01",
   "hidden": {
     "4": {"fr": "Extractamundo !", "en": "Extractamundo!"},
     "34": {"fr": "Fini de rôder", "en": "Stalking is illegal"},
@@ -26,11 +26,43 @@
       ]
     },
     {
+      "achievement": "7",
+      "tip": {"fr": "L'évacuation ratée n'annule pas la réussite : dès que l'objectif principal est rempli, la mission compte.", "en": "A failed extraction doesn't cancel the success: once the main objective is done, the mission counts."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/helldivers-2-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/helldivers-2-guide-15-tips-and-tricks-you-need-to-know"}
+      ]
+    },
+    {
+      "achievement": "8",
+      "tip": {"fr": "Impossible seul. Répartissez-vous les barrages orbitaux, choisissez une cible ensemble, puis lancez tout au même endroit en même temps.", "en": "Impossible alone. Share the orbital barrages between you, pick a target together, then throw everything at the same spot at the same time."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/helldivers-2-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/helldivers-2-trophaeen-leitfaden/"}
+      ]
+    },
+    {
+      "achievement": "10",
+      "tip": {"fr": "Prends un lance-flammes et des grenades incendiaires, puis cherche les gros groupes d'insectes.", "en": "Take a flamethrower and incendiary grenades, then look for the big groups of bugs."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/helldivers-2-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/helldivers-2-trophaeen-leitfaden/"}
+      ]
+    },
+    {
       "achievement": "13",
       "tip": {"fr": "Garde un stratagème qui frappe une large zone, comme une frappe orbitale, pour un groupe d'ennemis bien serré.", "en": "Save a stratagem that hits a wide area, such as an orbital strike, for a tightly packed group of enemies."},
       "sources": [
         {"name": "S4G", "url": "https://space4games.com/de/games/helldivers-2-trophaeen-leitfaden/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/helldivers-2-guide-15-tips-and-tricks-you-need-to-know/amp"}
+      ]
+    },
+    {
+      "achievement": "14",
+      "tip": {"fr": "Les premiers niveaux demandent des échantillons simples, les derniers des super échantillons, qui n'apparaissent que dans les hautes difficultés. Concentre-toi sur un seul module.", "en": "The first levels need simple samples, the last ones Super Samples, which only appear on high difficulties. Focus on a single module."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/helldivers-2-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/helldivers-2-guide-how-to-get-samples-and-best-ship-modules"}
       ]
     },
     {
@@ -42,12 +74,46 @@
       ]
     },
     {
+      "achievement": "16",
+      "tip": {"fr": "Son point faible est dans son dos. Un coéquipier l'attire de face, un autre vise les sorties d'air brûlantes par derrière.", "en": "Its weak spot is on its back. One teammate draws it from the front, another aims at the hot vents from behind."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/helldivers-2-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/helldivers-2-enemy-weak-spot-guide.html"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/helldivers-2-heavy-machine-gun-weapon-guide/"}
+      ]
+    },
+    {
       "achievement": "17",
       "tip": {"fr": "Son dos et ses pattes sont blindés, pas son ventre : vise le dessous. À plusieurs, une partie de l'équipe s'occupe des petits insectes.", "en": "Its back and legs are armored, its belly is not: aim underneath. In a group, let part of the team handle the small bugs."},
       "sources": [
         {"name": "S4G", "url": "https://space4games.com/de/games/helldivers-2-saeuretitan-besiegen/"},
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/where-to-find-and-defeat-bile-titans-helldivers-2/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/beat-bile-titan-helldivers-2/"}
+      ]
+    },
+    {
+      "achievement": "19",
+      "tip": {"fr": "Ses bras peuvent être détruits à part. Vise-les avec une arme lourde, sans toucher au dos ni à l'œil, puis laisse-le errer et pars.", "en": "Its arms can be destroyed separately. Aim at them with a heavy weapon, avoid the back and the eye, then let it wander and leave."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/helldivers-2-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/helldivers-2-enemy-weak-spot-guide.html"}
+      ]
+    },
+    {
+      "achievement": "24",
+      "tip": {"fr": "Le type de mission est écrit sur la carte avant le départ : cherche une planète à défendre.", "en": "The mission type is written on the map before you leave: look for a planet to defend."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/helldivers-2-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/helldivers-2-trophaeen-leitfaden/"}
+      ]
+    },
+    {
+      "achievement": "34",
+      "tip": {"fr": "Une attaque par surprise te met sur la piste : regarde d'où vient l'ennemi et remonte jusqu'à lui.", "en": "A surprise attack puts you on the trail: see where the enemy comes from and follow it back."},
+      "spoiler": {"fr": "Il s'agit des rôdeurs, chez les terminides. Ils restent près de leur nid : trouve-le et détruis-le.", "en": "These are the Stalkers, on Terminid worlds. They stay close to their nest: find it and destroy it."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/helldivers-2-trophaeen-leitfaden/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-beat-predator-stalkers-in-helldivers-2/"}
       ]
     },
     {

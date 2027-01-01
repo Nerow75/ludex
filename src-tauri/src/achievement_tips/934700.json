@@ -33,6 +33,46 @@
   },
   "tips": [
     {
+      "achievement": "ach_welcome_to_hell_a",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-island-2-complete-trophy-and-achievement-guide"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/dead-island-2-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_hotel_california",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-island-2-complete-trophy-and-achievement-guide"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/dead-island-2-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_star_performance",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-island-2-complete-trophy-and-achievement-guide"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/dead-island-2-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_ammo_ran",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-island-2-complete-trophy-and-achievement-guide"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/dead-island-2-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_her_name_was_lola",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-island-2-complete-trophy-and-achievement-guide"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/dead-island-2-trophaeen-guide/"}
+      ]
+    },
+    {
       "achievement": "ach_doctor_i_am_butcho",
       "tip": {"fr": "Un boss de l'histoire, impossible à rater. Garde une arme à feu chargée et des objets à lancer pour ce combat.", "en": "A story boss, impossible to miss. Keep a loaded gun and some throwables for this fight."},
       "spoiler": {"fr": "Blessé, il court manger un cadavre pour se soigner : suis-le et interromps-le d'une balle. Le reste du temps, recule pendant ses coups de lames et frappe quand ils sont finis.", "en": "When hurt, he runs to eat a corpse and heal: follow him and interrupt him with a bullet. The rest of the time, back off during his blade swings and strike when they end."},

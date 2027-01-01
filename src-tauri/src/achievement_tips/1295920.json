@@ -94,6 +94,14 @@
       ]
     },
     {
+      "achievement": "JustGiveIn",
+      "tip": {"fr": "Ne te presse pas : laisse passer le temps sans rien brûler.", "en": "Don't hurry: let the time run without burning anything."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/the-mortuary-assistant-100-achievement-guide.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-mortuary-assistant-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "LetMeIn",
       "tip": {"fr": "Il suffit de te tromper de corps ou de nom au moment de brûler.", "en": "Just get the body or the name wrong when you burn it."},
       "sources": [
@@ -111,6 +119,14 @@
       ]
     },
     {
+      "achievement": "SpeedRun",
+      "tip": {"fr": "Une seule garde suffit. Brûle un corps dès que tu penses avoir trouvé le bon.", "en": "A single shift is enough. Burn a body as soon as you think you've found the right one."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/the-mortuary-assistant-100-achievement-guide.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-mortuary-assistant-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "AllThePieces",
       "tip": {"fr": "Les événements tombent au hasard : enchaîne les nuits et vise toutes les fins. Il faut souvent une dizaine de parties.", "en": "Events are random: chain the nights and aim for every ending. It often takes around ten runs."},
       "sources": [
@@ -124,6 +140,30 @@
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-mortuary-assistant-trophy-guide/"},
         {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/the-mortuary-assistant-100-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "FlyingSolo",
+      "tip": {"fr": "Suis la liste de ton bloc-notes étape par étape. Le tutoriel ne compte pas.", "en": "Follow the list on your clipboard step by step. The tutorial doesn't count."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/the-mortuary-assistant-100-achievement-guide.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-mortuary-assistant-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "WellPreserved",
+      "tip": {"fr": "Le total se garde d'une partie à l'autre. Ne force pas : joue les fins d'abord, le reste viendra avec le temps.", "en": "The total carries over between games. Don't force it: play the endings first, the rest comes with time."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/the-mortuary-assistant-100-achievement-guide.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-mortuary-assistant-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "LightEmUp",
+      "tip": {"fr": "Le total se garde d'une partie à l'autre. Ne force pas : joue les fins d'abord, le reste viendra avec le temps.", "en": "The total carries over between games. Don't force it: play the endings first, the rest comes with time."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/the-mortuary-assistant-100-achievement-guide.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-mortuary-assistant-trophy-guide/"}
       ]
     },
     {

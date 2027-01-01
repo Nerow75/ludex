@@ -5,6 +5,22 @@
   "hidden": {},
   "tips": [
     {
+      "achievement": "ACH_INVADE_TURNIPSEED",
+      "tip": {"fr": "Automatique : tu y arrives pendant la toute première mission.", "en": "Automatic: you get there during the very first mission."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/destroy-all-humans-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/destroy-all-humans-tips-and-tricks-for-beginners"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHALLENGE_ANY",
+      "tip": {"fr": "Les défis s'ouvrent une fois les missions d'une carte finies. Depuis l'écran des missions, retourne sur cette carte et fais-en un seul.", "en": "Challenges open once a map's missions are done. From the mission screen, go back to that map and do a single one."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/destroy-all-humans-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/destroy-all-humans-tips-and-tricks-for-beginners"}
+      ]
+    },
+    {
       "achievement": "ACH_CHANGE_SKIN",
       "tip": {"fr": "Dans le vaisseau mère, ouvre les archives, puis le choix des apparences. Il faut d'abord en avoir débloqué une.", "en": "In the mothership, open the archives, then the skin selection. You need to have unlocked one first."},
       "sources": [
@@ -13,11 +29,35 @@
       ]
     },
     {
+      "achievement": "ACH_ABILITY_SMASHBUTTON",
+      "tip": {"fr": "Tapote la touche au lieu de la maintenir ou de l'appuyer une seule fois.", "en": "Tap the button repeatedly instead of holding it or pressing it once."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/destroy-all-humans-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/destroy-all-humans-tips-and-tricks-for-beginners"}
+      ]
+    },
+    {
       "achievement": "ACH_ABILITY_WITHWEAPON",
       "tip": {"fr": "Électrocute ou abats une cible pendant que ton autre pouvoir en achève une deuxième.", "en": "Zap or shoot one target while your other power finishes off a second one."},
       "sources": [
         {"name": "Stevivor", "url": "https://stevivor.com/guides/destroy-all-humans-achievement-guide-and-roadmap/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/news/2020/07/destroy_all_humans_all_trophies_and_how_to_get_the_platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_ABILITY_SCANINHOLOBOB",
+      "tip": {"fr": "Prends l'apparence d'un humain à l'abri des regards, puis scanne un passant : lire ses pensées fait durer le déguisement.", "en": "Take a human's appearance while nobody is looking, then scan a passer-by: reading their thoughts makes the disguise last."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/destroy-all-humans-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/destroy-all-humans-tips-and-tricks-for-beginners"}
+      ]
+    },
+    {
+      "achievement": "ACH_COLLECT_PROBE",
+      "tip": {"fr": "Une seule suffit, et chaque carte en cache plusieurs. Elles donnent aussi de l'ADN pour tes améliorations.", "en": "One is enough, and every map hides several. They also give DNA for your upgrades."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/destroy-all-humans-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/destroy-all-humans-tips-and-tricks-for-beginners"}
       ]
     },
     {
@@ -37,6 +77,14 @@
       ]
     },
     {
+      "achievement": "ACH_ABILITY_TRANSMOG",
+      "tip": {"fr": "Vise un petit objet, une caisse ou une poubelle par exemple : il se change en munitions.", "en": "Aim at a small object, such as a crate or a bin: it turns into ammo."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/destroy-all-humans-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/destroy-all-humans-tips-and-tricks-for-beginners"}
+      ]
+    },
+    {
       "achievement": "ACH_COMBAT_EVADEBAZOOKA",
       "tip": {"fr": "Trouve un soldat avec un lance-roquettes et attends son tir. Quand la roquette est proche, accélère sur le côté.", "en": "Find a soldier with a rocket launcher and wait for the shot. When the rocket is close, dash aside."},
       "sources": [
@@ -45,11 +93,35 @@
       ]
     },
     {
+      "achievement": "ACH_COLLECT_BRAINWHILEDAMAGED",
+      "tip": {"fr": "Laisse-toi blesser d'abord. Extrais ensuite un cerveau et ramasse-le pendant que ton bouclier est entamé.", "en": "Let yourself get hurt first. Then extract a brain and pick it up while your shield is damaged."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/destroy-all-humans-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/destroy-all-humans-tips-and-tricks-for-beginners"}
+      ]
+    },
+    {
+      "achievement": "ACH_ABILITY_ECM",
+      "tip": {"fr": "Un repère s'affiche quand un missile arrive sur la soucoupe. Attends qu'il soit tout près pour lancer le répulseur.", "en": "A marker shows up when a missile is heading for your saucer. Wait until it is very close to use the repulsor."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/destroy-all-humans-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/destroy-all-humans-tips-and-tricks-for-beginners"}
+      ]
+    },
+    {
       "achievement": "ACH_ABILITY_DRAINVEHICLE",
       "tip": {"fr": "Depuis la soucoupe, garde un véhicule dans ton rayon, puis utilise la commande de drainage.", "en": "From the saucer, keep a vehicle in your beam, then use the drain command."},
       "sources": [
         {"name": "Stevivor", "url": "https://stevivor.com/guides/destroy-all-humans-achievement-guide-and-roadmap/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/news/2020/07/destroy_all_humans_all_trophies_and_how_to_get_the_platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_ABILITY_PKHUMANINTOHUMAN",
+      "tip": {"fr": "Soulève quelqu'un par psychokinésie, vise une autre personne et relâche.", "en": "Lift someone with psychokinesis, aim at another person and let go."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/destroy-all-humans-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/destroy-all-humans-tips-and-tricks-for-beginners"}
       ]
     },
     {
@@ -74,6 +146,22 @@
       "sources": [
         {"name": "Stevivor", "url": "https://stevivor.com/guides/destroy-all-humans-achievement-guide-and-roadmap/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/news/2020/07/destroy_all_humans_all_trophies_and_how_to_get_the_platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_ABILITY_ABDUCTOBEAMCOW",
+      "tip": {"fr": "Dans la soucoupe, regarde droit en dessous de toi et garde le rayon d'enlèvement sur la vache.", "en": "In the saucer, look straight below you and keep the abduction beam on the cow."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/destroy-all-humans-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/destroy-all-humans-tips-and-tricks-for-beginners"}
+      ]
+    },
+    {
+      "achievement": "ACH_ABILITY_PKBURNINGINTOHUMAN",
+      "tip": {"fr": "Mets le feu à une botte de foin dans une ferme, soulève-la par psychokinésie et lance-la sur quelqu'un.", "en": "Set a hay bale on fire at a farm, lift it with psychokinesis and throw it at someone."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/destroy-all-humans-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/destroy-all-humans-tips-and-tricks-for-beginners"}
       ]
     },
     {
@@ -117,6 +205,14 @@
       ]
     },
     {
+      "achievement": "ACH_UPGRADE_TOPTIER",
+      "tip": {"fr": "Entre deux missions, mets tout ton ADN dans une seule amélioration au lieu de le répartir.", "en": "Between missions, put all your DNA into a single upgrade instead of spreading it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/destroy-all-humans-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/destroy-all-humans-tips-and-tricks-for-beginners"}
+      ]
+    },
+    {
       "achievement": "ACH_CHALLENGE_THREESTARSEVERYWHERE",
       "tip": {"fr": "Garde les 24 défis pour la fin, une fois Crypto et la soucoupe bien améliorés.", "en": "Keep the 24 challenges for the end, once Crypto and the saucer are well upgraded."},
       "sources": [
@@ -130,6 +226,14 @@
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/destroy-all-humans-trophy-guide/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/news/2020/07/destroy_all_humans_all_trophies_and_how_to_get_the_platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_ENEMY_SILHOUETTE",
+      "tip": {"fr": "C'est la fin de l'histoire. Améliore tes armes et tes pouvoirs avant la dernière mission.", "en": "This is the end of the story. Upgrade your weapons and powers before the last mission."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/destroy-all-humans-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/destroy-all-humans-tips-and-tricks-for-beginners"}
       ]
     }
   ]

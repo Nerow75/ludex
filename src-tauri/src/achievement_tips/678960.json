@@ -30,6 +30,62 @@
       ]
     },
     {
+      "achievement": "Id24",
+      "tip": {"fr": "As-tu trouvé tous les vestiges de la zone ? Cherche-les avant ce combat : sans eux, tu perds la meilleure fin pour cette partie.", "en": "Have you found every Vestige in the area? Look for them before this fight: without them, you lose the best ending for this playthrough."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/183578/article/code-vein-how-to-get-the-true-ending-no-spoilers-dwellers-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/code-vein-guide-how-to-level-up-faster-and-get-the-best-ending"}
+      ]
+    },
+    {
+      "achievement": "Id25",
+      "tip": {"fr": "As-tu trouvé tous les vestiges de la zone ? Cherche-les avant ce combat : sans eux, tu perds la meilleure fin pour cette partie.", "en": "Have you found every Vestige in the area? Look for them before this fight: without them, you lose the best ending for this playthrough."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/183578/article/code-vein-how-to-get-the-true-ending-no-spoilers-dwellers-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/code-vein-guide-how-to-level-up-faster-and-get-the-best-ending"}
+      ]
+    },
+    {
+      "achievement": "Id27",
+      "tip": {"fr": "As-tu trouvé tous les vestiges de la zone ? Cherche-les avant ce combat : sans eux, tu perds la meilleure fin pour cette partie.", "en": "Have you found every Vestige in the area? Look for them before this fight: without them, you lose the best ending for this playthrough."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/183578/article/code-vein-how-to-get-the-true-ending-no-spoilers-dwellers-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/code-vein-guide-how-to-level-up-faster-and-get-the-best-ending"}
+      ]
+    },
+    {
+      "achievement": "Id28",
+      "tip": {"fr": "As-tu trouvé tous les vestiges de la zone ? Cherche-les avant ce combat : sans eux, tu perds la meilleure fin pour cette partie.", "en": "Have you found every Vestige in the area? Look for them before this fight: without them, you lose the best ending for this playthrough."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/183578/article/code-vein-how-to-get-the-true-ending-no-spoilers-dwellers-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/code-vein-guide-how-to-level-up-faster-and-get-the-best-ending"}
+      ]
+    },
+    {
+      "achievement": "Id29",
+      "tip": {"fr": "Ils attaquent ensemble, l'un avec le feu, l'autre avec la glace. Renforce tes protections contre les deux, et occupe-toi d'abord de la Portelame.", "en": "They attack together, one with fire, the other with ice. Raise your protection against both, and deal with the Blade Bearer first."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/183655/article/code-vein-how-to-beat-cannoneer-blade-bearer-the-hardest-boss-duo-in-the-game/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/code-vein-guide-how-to-easily-defeat-all-bosses-all-bosses-tips-and-tricks"}
+      ]
+    },
+    {
+      "achievement": "Id40",
+      "tip": {"fr": "Ne sauve aucun Héritier : bats-les sans leur rendre leurs vestiges.", "en": "Save no Successor: beat them without giving back their Vestiges."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/183578/article/code-vein-how-to-get-the-true-ending-no-spoilers-dwellers-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/code-vein-guide-how-to-level-up-faster-and-get-the-best-ending"}
+      ]
+    },
+    {
+      "achievement": "Id41",
+      "tip": {"fr": "Sauve au moins un Héritier grâce à ses vestiges, mais pas tous.", "en": "Save at least one Successor with their Vestiges, but not all of them."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/183578/article/code-vein-how-to-get-the-true-ending-no-spoilers-dwellers-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/code-vein-guide-how-to-level-up-faster-and-get-the-best-ending"}
+      ]
+    },
+    {
       "achievement": "Id42",
       "missable": true,
       "tip": {"fr": "Fouille à fond la zone de chaque Héritier avant d'entrer chez son boss, et ramasse tous ses vestiges. Un seul Héritier perdu et cette fin n'est plus possible dans la partie en cours.", "en": "Search each Successor's area thoroughly before entering the boss room, and pick up all their vestiges. Lose a single Successor and this ending is no longer possible in the current run."},

@@ -34,6 +34,48 @@
       ]
     },
     {
+      "achievement": "TrophyTitle_17_fiber_Steam",
+      "tip": {"fr": "Une dizaine de personnes peuvent sortir avec toi. Passe du temps avec l'une d'elles : la proposition arrive quand votre lien est déjà haut.", "en": "About ten people can date you. Spend time with one of them: the choice comes when your bond is already high."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/persona-5-royal-romance-options-all-girlfriends-and-where-to-find-them"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-get-girlfriend-persona-5-royal/"}
+      ]
+    },
+    {
+      "achievement": "TrophyTitle_18_fiber_Steam",
+      "tip": {"fr": "Avant chaque rendez-vous, prends une Persona de la même arcane que la personne : tes réponses rapportent plus de points.", "en": "Before each meeting, carry a Persona of the same Arcana as the person: your answers earn more points."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/where-to-find-all-confidant-persona-5-royal/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/persona-5-royal-how-to-unlock-and-max-the-kawakami-confidant-temperance/"}
+      ]
+    },
+    {
+      "achievement": "TrophyTitle_25_fiber_Steam",
+      "missable": true,
+      "tip": {"fr": "Chaque Palais cache trois graines. Trouve-les toutes avant d'en finir avec lui : tu ne pourras plus y retourner.", "en": "Each Palace hides three seeds. Find them all before you finish it: you can't go back afterwards."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/persona-5-royal-changes-all-differences-compared-to-persona-5"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/195346/article/persona-5-royal-9-crafty-tips-to-become-an-ultimate-phantom-thief-beginners-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/persona-5-royal-will-seed-locations-where-to-find-all-will-seeds"}
+      ]
+    },
+    {
+      "achievement": "TrophyTitle_27_fiber_Steam",
+      "tip": {"fr": "Ces attaques à deux arrivent une par une avec l'histoire. Ensuite, l'occasion se présente d'elle-même en plein combat : saisis-la.", "en": "These two-person attacks come one by one with the story. After that, the chance shows up by itself in the middle of a fight: take it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/persona-5-royal-changes-all-differences-compared-to-persona-5"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-unlock-showtime-skills-persona-5-royal/"}
+      ]
+    },
+    {
+      "achievement": "TrophyTitle_28_fiber_Steam",
+      "tip": {"fr": "Ramasse les fleurs que tu croises à chaque étage du Mémento, puis parle à Jose, qui tient boutique dans le même lieu.", "en": "Pick up the flowers you come across on each floor of Mementos, then talk to Jose, who runs his shop in the same place."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/195346/article/persona-5-royal-9-crafty-tips-to-become-an-ultimate-phantom-thief-beginners-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/where-to-find-flowers-persona-5-royal/"}
+      ]
+    },
+    {
       "achievement": "TrophyTitle_29_fiber_Steam",
       "tip": {"fr": "Ramasse les tampons à chaque étage du Mémento, puis demande un changement à Jose.", "en": "Collect the stamps on each floor of Mementos, then ask Jose for a change."},
       "sources": [
@@ -55,6 +97,50 @@
       "sources": [
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/beat-reaper-persona-5-royal/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/104344/article/persona-5-heres-the-fastest-way-to-farm-xp-lvl-99-guide/"}
+      ]
+    },
+    {
+      "achievement": "TrophyTitle_46_fiber_Steam",
+      "tip": {"fr": "La cible se trouve au Penguin Sniper, à Kichijoji, un quartier qui s'ouvre au fil de l'histoire.", "en": "The board is at Penguin Sniper in Kichijoji, a district that opens as the story goes on."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/persona-5-royal-complete-mini-game-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-unlock-thieves-den-awards-persona-5-royal/"}
+      ]
+    },
+    {
+      "achievement": "TrophyTitle_47_fiber_Steam",
+      "tip": {"fr": "Va au Penguin Sniper, à Kichijoji, et choisis d'y jouer. Il n'y a pas de vrai mini-jeu à réussir.", "en": "Go to Penguin Sniper in Kichijoji and choose to play. There is no real minigame to win."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/persona-5-royal-complete-mini-game-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-unlock-thieves-den-awards-persona-5-royal/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/persona-5-royal-changes-all-differences-compared-to-persona-5"}
+      ]
+    },
+    {
+      "achievement": "TrophyTitle_48_fiber_Steam",
+      "tip": {"fr": "Ce club s'appelle Jazz Jin. Il n'est pas ouvert dès ton arrivée dans le quartier : avance dans l'histoire et vois tes Confidents.", "en": "This club is called Jazz Jin. It isn't open as soon as you reach the district: move the story on and see your Confidants."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-unlock-thieves-den-awards-persona-5-royal/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/persona-5-royal-changes-all-differences-compared-to-persona-5"},
+        {"name": "VGKami", "url": "https://vgkami.com/persona-5-royal-goro-akechi-complete-confidant-guide/"}
+      ]
+    },
+    {
+      "achievement": "TrophyTitle_50_fiber_Steam",
+      "tip": {"fr": "Tout se passe à la boutique d'armes : il faut d'abord commencer la relation avec son patron, un Confident.", "en": "It all happens at the gun shop: you first have to start the relationship with its owner, a Confidant."},
+      "spoiler": {"fr": "C'est Iwai. La personnalisation s'ouvre dès le premier rang.", "en": "It is Iwai. Customization opens at the very first rank."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/persona-5-royal-munehisa-iwai-complete-confidant-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9383-persona-5-royal-iwai-confidant-guide-hanged-man-choices-unlock-list"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/persona-5-royals-new-gun-customization-and-palace-treasures-get-videos"}
+      ]
+    },
+    {
+      "achievement": "TrophyTitle_51_fiber_Steam",
+      "tip": {"fr": "L'étang est à Ichigaya. Y passer un moment suffit, peu importe ta pêche.", "en": "The pond is in Ichigaya. Spending time there is enough, whatever you catch."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-unlock-thieves-den-awards-persona-5-royal/"},
+        {"name": "VGKami", "url": "https://vgkami.com/persona-5-royal-complete-ryuji-sakamoto-confidant-guide/"}
       ]
     }
   ]
