@@ -1,7 +1,7 @@
 {
   "appid": 2457220,
   "game": "Avowed",
-  "checked": "2026-12-28",
+  "checked": "2027-01-01",
   "hidden": {
     "NEW_ACHIEVEMENT_1_1": {"fr": "Un plat qui se mange froid", "en": "A Cistern Warning"},
     "NEW_ACHIEVEMENT_1_2": {"fr": "CQFD", "en": "A Proper Introduction"},
@@ -53,6 +53,48 @@
       ]
     },
     {
+      "achievement": "NEW_ACHIEVEMENT_1_15",
+      "tip": {"fr": "Il y a un totem par grande région : un socle et six morceaux chacun. Un marchand de la région vend une note avec des indices.", "en": "There is one totem per main region: a base and six pieces each. A merchant in the region sells a note with hints."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16864-avowed-all-totem-fragment-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-totem-of-defiance-pieces-locations-avowed/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_17",
+      "tip": {"fr": "Il y a douze trésors, trois dans chacune des quatre régions.", "en": "There are twelve treasures, three in each of the four regions."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16862-avowed-all-treasure-maps-and-treasure-locations"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/avowed-all-treasure-map-solutions"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_18",
+      "tip": {"fr": "Il y en a cinq. Le dernier se trouve dans la toute dernière zone : ne fonce pas vers la fin.", "en": "There are five. The last one is in the very last area: don't rush to the end."},
+      "spoiler": {"fr": "Le premier est dans une grotte au sud-est de Dawnshore, le dernier dans le Jardin.", "en": "The first is in a cave in the southeast of Dawnshore, the last in the Garden."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-strangled-adra-locations-in-avowed/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/avowed-all-collectible-locations"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_19",
+      "tip": {"fr": "Il y en a cinq. Le dernier se trouve dans la toute dernière zone : ne fonce pas vers la fin.", "en": "There are five. The last one is in the very last area: don't rush to the end."},
+      "spoiler": {"fr": "Dans le Jardin, il est au sud du Broken Aqueduct. À Emerald Stair, monte tout en haut de la tour des rangers.", "en": "In the Garden, it is south of the Broken Aqueduct. In Emerald Stair, climb to the very top of the ranger tower."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-5-ancient-memory-locations-avowed/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/avowed-all-collectible-locations"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_21",
+      "tip": {"fr": "Chaque grande région a un panneau avec cinq primes. Lis tout le panneau en arrivant : les cibles s'affichent sur la carte.", "en": "Each main region has a board with five bounties. Read the whole board when you arrive: the targets show on your map."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-shatterscarp-collectible-locations-in-avowed/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/avowed-all-collectible-locations"}
+      ]
+    },
+    {
       "achievement": "NEW_ACHIEVEMENT_1_26",
       "missable": true,
       "tip": {"fr": "Il faut prendre leur parti à chaque grande décision, du début à la fin.", "en": "You must take their side at every major decision, from start to finish."},
@@ -78,6 +120,23 @@
       "sources": [
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-avowed-missable-achievements-guide/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/avowed-get-in-the-statue-envoy-achievement"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_13",
+      "tip": {"fr": "La parade n'est pas là au départ : débloque d'abord la parade, dans l'arbre de capacités Ranger.", "en": "You can't parry at the start: first unlock the Parry ability, in the Ranger tree."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-unlock-parry-in-avowed/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16881-avowed-build-guide-the-best-combat-backgrounds-abilities-and-builds-for-your-envoy"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_17",
+      "tip": {"fr": "Ce sont deux objets uniques. L'un des deux est le trésor d'une carte au trésor.", "en": "These are two unique items. One of them is the prize of a treasure map."},
+      "spoiler": {"fr": "Les Necropants sont dans un coffre à trois crochets à Shatterscarp : c'est le trésor de la carte Dead Man's Mail.", "en": "The Necropants are in a chest that takes three lockpicks in Shatterscarp: the prize of the Dead Man's Mail map."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-shatterscarp-collectible-locations-in-avowed/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/avowed-all-treasure-map-solutions"}
       ]
     }
   ]

@@ -1,7 +1,7 @@
 {
   "appid": 1030300,
   "game": "Hollow Knight: Silksong",
-  "checked": "2026-12-28",
+  "checked": "2027-01-01",
   "hidden": {
     "BELLWAY_MELODY": {"fr": "Unifié", "en": "Bonded"},
     "DEFEATED_PHANTOM_1": {"fr": "Fantôme gris", "en": "Grey Ghost"},
@@ -22,6 +22,26 @@
     "BAY_DEFEAT_ANGEL": {"fr": "Fille des Profondeurs", "en": "Daughter of the Depths"}
   },
   "tips": [
+    {
+      "achievement": "ALL_SILK_SKILLS",
+      "tip": {"fr": "Il y en a six, et la dernière n'arrive que très tard dans l'histoire.", "en": "There are six, and the last one only comes very late in the story."},
+      "spoiler": {"fr": "La dernière, Pale Nails, t'attend tout en haut de The Cradle.", "en": "The last one, Pale Nails, waits at the very top of The Cradle."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/hollow-knight-silksong-guide-all-6-silk-skills-and-how-to-unlock-them"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-all-ancestral-arts-skills-abilities-guide/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-pale-nails-final-silk-skill-woven-achievement/"}
+      ]
+    },
+    {
+      "achievement": "ALL_CRESTS",
+      "tip": {"fr": "Il y en a sept, en comptant celui que tu portes dès le début.", "en": "There are seven, counting the one you wear from the start."},
+      "spoiler": {"fr": "Pour celui de l'Architecte, achète d'abord l'Architect's Key à l'automate qui vend des outils, le Twelfth Architect.", "en": "For the Architect one, first buy the Architect's Key from the Twelfth Architect, who also sells tools."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/hollow-knight-silksong-all-crest-locations-and-effects/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-crest-locations-in-hollow-knight-silksong/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-architect-key-crest-complete-guide/"}
+      ]
+    },
     {
       "achievement": "ALL_MASKS",
       "tip": {"fr": "Il y en a 20, et certains n'arrivent qu'à la toute fin : ne les cherche pas tous dès le début.", "en": "There are 20, and some only come at the very end: don't look for all of them early on."},
@@ -45,6 +65,14 @@
       "sources": [
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-3-silk-hearts-regenerate-silk-in-hollow-knight-silksong/"},
         {"name": "AllThings.How", "url": "https://allthings.how/silk-hearts-in-silksong-how-they-work-and-every-known-location/"}
+      ]
+    },
+    {
+      "achievement": "ALL_MAPS",
+      "tip": {"fr": "Dans chaque nouvelle région, cherche d'abord la cartographe : on l'entend chanter avant de la voir.", "en": "In each new area, look for the mapmaker first: you hear her sing before you see her."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hollow-knight-silksong-how-to-unlock-maps-and-where-to-find-shakra"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-all-map-locations-complete-guide/"}
       ]
     },
     {
@@ -73,6 +101,48 @@
       ]
     },
     {
+      "achievement": "DEFEATED_BELLBEAST",
+      "tip": {"fr": "Regarde la poussière au sol : elle montre où la bête va sortir. Saute si elle fonce au ras du sol, frappe quand elle retombe.", "en": "Watch the dust on the ground: it shows where the beast will come out. Jump if it charges low, strike when it lands."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/hollow-knight-silksong-bell-beast-guide/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-bell-beast-boss-fight-guide/"}
+      ]
+    },
+    {
+      "achievement": "DEFEATED_SONG_GOLEM",
+      "tip": {"fr": "Seule la tête prend des dégâts. Plus tard dans le combat, l'air chaud des bords te porte jusqu'à un moyen de finir bien plus vite.", "en": "Only the head takes damage. Later in the fight, the warm air on the sides lifts you to a much faster way to finish."},
+      "spoiler": {"fr": "Plane dans les courants d'air et casse les deux roches brûlantes, une de chaque côté : le rocher du milieu tombe sur le boss.", "en": "Glide in the air currents and break the two burning rocks, one on each side: the middle rock falls on the boss."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-beat-fourth-chorus-in-hollow-knight-silksong-far-fields/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-fourth-chorus-boss-guide/"}
+      ]
+    },
+    {
+      "achievement": "DEFEATED_WIDOW",
+      "tip": {"fr": "Les fils de soie annoncent le chemin des cloches. Écarte-toi de la ligne et méfie-toi : chaque cloche rebondit une fois.", "en": "The silk threads show where the bells will go. Step off the line and beware: each bell bounces once."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/hollow-knight-silksong-how-to-beat-the-widow-boss/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-widow-boss-fight-guide/"}
+      ]
+    },
+    {
+      "achievement": "DEFEATED_LAST_JUDGE_1",
+      "tip": {"fr": "Dans la deuxième phase, le feu s'ajoute à ses attaques. Quand son arme touche le sol après un lancer, éloigne-toi : elle explose.", "en": "In the second phase, fire joins the attacks. When the weapon hits the ground after a throw, move away: it explodes."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/hollow-knight-silksong-last-judge/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-last-judge-boss-fight-complete-guide/"}
+      ]
+    },
+    {
+      "achievement": "DEFEATED_FIRST_SINNER",
+      "tip": {"fr": "Ce boss est facultatif et facile à rater. Il se cache derrière une porte fermée à clé.", "en": "This boss is optional and easy to miss. It hides behind a locked door."},
+      "spoiler": {"fr": "La clé, Key of Apostate, est dans les Putrified Ducts. La porte est dans The Slab.", "en": "The key, Key of Apostate, is in the Putrified Ducts. The door is in The Slab."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/552784/article/hollow-knight-silksong-where-to-get-the-key-of-apostate-first-sinner-secret-boss/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-key-of-apostate-location-guide/"}
+      ]
+    },
+    {
       "achievement": "GOURMAND_WISH",
       "tip": {"fr": "Il faut rassembler cinq plats rares. L'un d'eux s'abîme en route : garde-le pour la fin et prépare ton trajet.", "en": "You must gather five rare dishes. One of them spoils on the way: keep it for last and plan your route."},
       "sources": [
@@ -87,6 +157,15 @@
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-bellhome-housing-complete-guide/"},
         {"name": "AllThings.How", "url": "https://allthings.how/silksong-act-3-how-to-unlock-silk-and-soul-sep-2025/"}
+      ]
+    },
+    {
+      "achievement": "CITADEL_SONG",
+      "tip": {"fr": "Il faut trois mélodies, gardées dans trois parties de la citadelle. Le grappin Clawline est indispensable pour l'une d'elles.", "en": "You need three melodies, kept in three parts of the Citadel. The Clawline grapple is a must for one of them."},
+      "spoiler": {"fr": "Dans le Cogwork Core, tourne les cylindres jusqu'à ce que les lignes de musique se suivent sans coupure.", "en": "In the Cogwork Core, turn the cylinders until the music lines run on without a break."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/silksong-cogwork-core-architects-melody-puzzle-and-route-guide/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-threefold-melody-complete-guide/"}
       ]
     },
     {
@@ -116,6 +195,15 @@
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-passing-of-the-age-quest-complete-guide/"},
         {"name": "AllThings.How", "url": "https://allthings.how/passing-of-the-age-wish-guide-for-hollow-knight-silksong-act-3/"}
+      ]
+    },
+    {
+      "achievement": "STEEL_SOUL",
+      "tip": {"fr": "Le mode s'ouvre en finissant le jeu une fois. Un code du menu l'ouvre aussi dès le départ. Une seule mort, et la partie est perdue.", "en": "The mode opens once you finish the game. A menu code also opens it right away. A single death ends the run."},
+      "spoiler": {"fr": "Dans le menu Extras de l'écran titre : haut, bas, haut, bas, gauche, droite, gauche, droite.", "en": "In the Extras menu of the title screen: up, down, up, down, left, right, left, right."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/hollow-knight-silksong-has-a-konami-code-style-cheat-to-unlock-steel-soul-mode-early"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-steel-soul-mode-unlock-guide/"}
       ]
     }
   ]
