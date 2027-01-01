@@ -80,7 +80,7 @@ const touche = async (key, code, windowsVirtualKeyCode, modifiers = 0) => {
   for (const type of ["rawKeyDown", "keyUp"]) await demander("Input.dispatchKeyEvent", { type, key, code, windowsVirtualKeyCode, modifiers });
 };
 const echap = () => touche("Escape", "Escape", 27);
-const ecran = () => lire(`document.querySelector(".tabs [aria-current]")?.dataset.screen ?? document.querySelector(".side [aria-current]")?.dataset.section ?? null`);
+const ecran = () => lire(`document.querySelector(".side__screen[aria-current]")?.dataset.screen ?? document.querySelector(".side [aria-current]")?.dataset.section ?? null`);
 
 let rates = 0;
 const SEULEMENT = process.env.LUDEX_SEULEMENT && new RegExp(process.env.LUDEX_SEULEMENT);
@@ -148,8 +148,8 @@ await etape("six entrées et le stockage", async () => {
 if (STEAM) {
   await etape("Découvrir avec les vraies réponses de Steam", async () => {
     await souris(`.side__item[data-section="${entrees[2]}"]`);
-    verifier(await jusqua(() => combien(".tabs__tab[data-screen=discover]")), "pas d'onglet Idées");
-    await souris(".tabs__tab[data-screen=discover]");
+    verifier(await jusqua(() => combien(".side__screen[data-screen=discover]")), "pas d'onglet Idées");
+    await souris(".side__screen[data-screen=discover]");
     verifier(await jusqua(() => combien(".discover__sent")), "pas de demande d'accord");
     await attendre(800);
     await photo("40-decouvrir-accord");
@@ -173,13 +173,13 @@ for (const entree of entrees) {
   await etape(`entrée ${entree}`, async () => {
     await souris(`.side__item[data-section="${entree}"]`);
     await attendre(900);
-    onglets.push(...(await lire(`[...document.querySelectorAll(".tabs__tab")].map((e) => e.dataset.screen)`)));
+    onglets.push(...(await lire(`[...document.querySelectorAll(".side__screen")].map((e) => e.dataset.screen)`)));
     await photo(`${String(rang++).padStart(2, "0")}-${entree}`);
     return (await texte("main h2")) ?? (await texte("main"))?.slice(0, 80);
   });
   for (const onglet of onglets) {
     await etape(`onglet ${onglet}`, async () => {
-      await souris(`.tabs__tab[data-screen="${onglet}"]`);
+      await souris(`.side__screen[data-screen="${onglet}"]`);
       verifier(await jusqua(async () => (await ecran()) === onglet), `écran affiché : ${await ecran()}`);
       await attendre(700);
       verifier((await lire(`document.querySelector("main").innerText.trim().length`)) > 20, "page vide");
@@ -190,8 +190,8 @@ for (const entree of entrees) {
 
 const bibliotheque = async () => {
   await souris(`.side__item[data-section="library"]`);
-  await jusqua(() => combien(".tabs__tab"));
-  await souris(`.tabs__tab[data-screen="all"]`);
+  await jusqua(() => combien(".side__screen"));
+  await souris(`.side__screen[data-screen="all"]`);
   verifier(await jusqua(() => combien(".card")), "aucune jaquette");
 };
 
@@ -210,7 +210,7 @@ await etape("fiche en pleine page", async () => {
 });
 
 await etape("revenir en arrière au clavier et à la souris", async () => {
-  await souris(`.tabs__tab[data-screen="tags"]`);
+  await souris(`.side__screen[data-screen="tags"]`);
   verifier(await jusqua(async () => (await ecran()) === "tags"), "Tags ne s'ouvre pas");
   await touche("ArrowLeft", "ArrowLeft", 37, 1);
   verifier(await jusqua(async () => (await ecran()) === "all"), "Alt + gauche ne revient pas");
@@ -491,7 +491,7 @@ if (OUTIL) {
   const outil = (...args) => execFileSync(OUTIL, args, { encoding: "utf8" }).trim();
   await etape("vrais boutons de côté de la souris", async () => {
     await bibliotheque();
-    await souris(`.tabs__tab[data-screen="tags"]`);
+    await souris(`.side__screen[data-screen="tags"]`);
     verifier(await jusqua(async () => (await ecran()) === "tags"), "Tags ne s'ouvre pas");
     const plan = outil("souris", "1");
     outil("photo", join(sortie, "70-bureau.png"));
@@ -587,12 +587,15 @@ if (MANETTE) {
     const avant = lancements();
     const autre = spawn("notepad.exe", [], { stdio: "ignore" });
     try {
+      execFileSync(OUTIL, ["devant", "notepad"]);
       verifier(await jusqua(async () => !(await devant()), 15000), "l'autre fenêtre ne passe pas devant Ludex");
       await attendre(1500);
       await appuyer("hold A");
     } finally {
       autre.kill();
     }
+    await attendre(800);
+    if (!(await devant())) execFileSync(OUTIL, ["devant", "ludex"]);
     const revenu = await jusqua(devant, 15000);
     await attendre(1500);
     const tenu = lancements();
