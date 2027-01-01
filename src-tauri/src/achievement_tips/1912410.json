@@ -1,0 +1,100 @@
+{
+  "appid": 1912410,
+  "game": "Minecraft Dungeons II",
+  "checked": "2027-01-01",
+  "hidden": {
+    "COMPLETE_ARRIVE_IN_BRAVE_HAVEN_QUEST": {"fr": "Le foyer est là où se trouve le butin", "en": "Home is Where Your Stuff Is"},
+    "COMPLETE_ENTER_THE_NEW_DIMENSION_QUEST": {"fr": "Braver l'inconnu", "en": "Brave the Unknown"},
+    "COMPLETE_DEFEAT_THE_WANDERING_WITCH_QUEST": {"fr": "Plus rusé que la sorcellerie", "en": "Craftier than Witchcraft"},
+    "COMPLETE_DEFEAT_THE_TWISTED_WARDEN_QUEST": {"fr": "Folie corrompue", "en": "Twisted Madness"},
+    "COMPLETE_DEFEAT_A_COPPER_MONSTROSITY_QUEST": {"fr": "Pourfendeur du monstre de cuivre", "en": "Copper Stopper"},
+    "COMPLETE_DEFEAT_THE_PRIME_ENCHANTER_QUEST": {"fr": "Gloire passée", "en": "Past Their Prime"},
+    "COMPLETE_ACTIVATE_THE_NOTEBLOCK_MACHINE_QUEST": {"fr": "Virtuose du bloc musical", "en": "Note Block Virtuoso"},
+    "COMPLETE_FRIEND_OF_THE_SIFT_QUEST": {"fr": "Ami du Sift", "en": "Friend of the Sift"},
+    "COMPLETE_CARAPACE_EXPLORER_QUEST": {"fr": "Explorateur de carapaces", "en": "Carapace Explorer"},
+    "COMPLETE_DEFEAT_THE_SUPREME_EVOKER_AND_SOUL_CONSTRUCT_QUEST": {"fr": "Crescendo monstrueux", "en": "Monstrous Crescendo"},
+    "COMPLETE_THE_CORE_QUEST": {"fr": "Défenseur des dimensions", "en": "Defender of Dimensions"},
+    "COMPLETE_THE_SOUL_CANDLE_CONSPIRACY_QUEST": {"fr": "Extinction des feux", "en": "Blowout"},
+    "COMPLETE_THE_CLERICS_APPRENTICE_QUEST": {"fr": "Chasseur d'araignées", "en": "Spider Slayer"},
+    "COMPLETE_TRUE_ILLAGER_INTELLIGENCE_QUEST": {"fr": "Déchiffreur de codes", "en": "Code Cracker"},
+    "COMPLETE_RECYCLING_YOUR_MONSTROSITY_QUEST": {"fr": "Gratter les restes", "en": "Scrapping over Scraps"},
+    "COMPLETE_WOBBLE_RUN_QUEST": {"fr": "Observateur de Gelée", "en": "Wobble Watcher"},
+    "COMPLETE_LONESOME_IN_LULLABY_HILLS_QUEST": {"fr": "Chef de chorale", "en": "Choir Conductor"},
+    "COMPLETE_CARAPACE_SIDE_QUEST": {"fr": "Gardien des golems", "en": "Guardian of the Golems"},
+    "DEFEAT_A_MONARCH": {"fr": "Régicide", "en": "Regicide"}
+  },
+  "tips": [
+    {
+      "achievement": "EQUIP_A_UNIQUE_ITEM",
+      "tip": {"fr": "Les objets uniques ont un effet fixe qu'aucun autre objet ne possède. N'attends pas un coup de chance : plusieurs quêtes en donnent un à coup sûr.", "en": "Unique items have a fixed effect that no other item has. Don't wait for luck: several quests give you one for sure."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/minecraft-dungeons-2-platinum-trophy-guide-and-roadmap/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/minecraft-dungeons-2-all-unique-items/"}
+      ]
+    },
+    {
+      "achievement": "UPGRADE_AN_ENCHANTMENT_TO_LEVEL_3",
+      "tip": {"fr": "Il faut d'abord faire monter le marchand d'enchantements lui-même au niveau 3. Ensuite, améliore un seul enchantement jusqu'au bout.", "en": "You first have to raise the Enchantsmith itself to level 3. Then upgrade a single enchantment all the way."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/minecraft-dungeons-2-platinum-trophy-guide-and-roadmap/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/minecraft-dungeons-2-all-enchantments/"}
+      ]
+    },
+    {
+      "achievement": "ENCHANT_EVERY_INVENTORY_SLOT_WITH_LEVEL_3_ENCHANTMENTS",
+      "tip": {"fr": "Garde-le pour la fin : chaque niveau de personnage donne un point d'enchantement, et il en faut assez pour tout ton équipement. Tu les as vers le niveau 85.", "en": "Keep it for the end: each character level gives one enchantment point, and you need enough for all your gear. You have them around level 85."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/minecraft-dungeons-2-platinum-trophy-guide-and-roadmap/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/minecraft-dungeons-2-max-level-cap/"}
+      ]
+    },
+    {
+      "achievement": "COLLECT_ALL_ENCHANTMENT_BOOKS",
+      "tip": {"fr": "Ils viennent surtout des coffres d'obsidienne, après le boss des donjons et des failles. S'il n'y en a plus sur la carte, retourne au menu principal et recharge : de nouveaux apparaissent.", "en": "They mostly come from Obsidian Chests, after the boss of Dungeons and Rifts. If none are left on the map, go back to the main menu and reload: new ones appear."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/minecraft-dungeons-2-platinum-trophy-guide-and-roadmap/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/minecraft-dungeons-2-rifts-guide/"}
+      ]
+    },
+    {
+      "achievement": "UPGRADE_A_TALISMAN_TO_LEVEL_3",
+      "tip": {"fr": "Un talisman ne progresse que s'il est équipé, et il lui faut 92 400 points d'expérience en tout. Choisis-en un tôt et ne l'enlève plus.", "en": "A talisman only progresses while it is equipped, and it needs 92,400 experience points in total. Pick one early and never take it off."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/minecraft-dungeons-2-talisman-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/all-confirmed-talismans-in-minecraft-dungeons-2-24-names-effects-and-locations/"}
+      ]
+    },
+    {
+      "achievement": "PURCHASE_A_SPECIAL_GEAR_PIECE_FROM_THE_VILLAGE_MERCHANT",
+      "tip": {"fr": "Le marchand de la ville ne vend ces pièces qu'une fois amélioré au niveau 3. Son stock change : repasse s'il n'y en a pas.", "en": "The town merchant only sells these pieces once upgraded to level 3. Their stock changes: come back if there are none."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/minecraft-dungeons-2-platinum-trophy-guide-and-roadmap/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/minecraft-dungeons-2-brave-haven-guide/"}
+      ]
+    },
+    {
+      "achievement": "DISCOVER_ALL_MINECART_STATIONS",
+      "tip": {"fr": "Aucune n'est ratable : après l'histoire, tu peux encore te promener partout. Chaque station activée sert aussi au voyage rapide. Il y en avait 27 à la sortie du jeu.", "en": "None can be missed: after the story, you can still roam everywhere. Each activated station is also a fast travel point. There were 27 when the game launched."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/minecraft-dungeons-2-every-minecart-station-location-fast-travel-points/"},
+        {"name": "VGKami", "url": "https://vgkami.com/minecraft-dungeons-ii-trophy-list-and-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "REACH_LEVEL_50",
+      "tip": {"fr": "Rien à préparer : l'histoire et les quêtes secondaires t'amènent entre le niveau 50 et le niveau 60.", "en": "Nothing to prepare: the story and the side quests bring you to somewhere between level 50 and level 60."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/minecraft-dungeons-2-platinum-trophy-guide-and-roadmap/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/minecraft-dungeons-2-max-level-cap/"}
+      ]
+    },
+    {
+      "achievement": "REACH_LEVEL_100",
+      "tip": {"fr": "Une fois l'histoire finie, refais le dernier boss en boucle : c'est la façon la plus rapide de gagner les niveaux qui manquent.", "en": "Once the story is done, repeat the final boss over and over: it is the fastest way to gain the missing levels."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/minecraft-dungeons-2-platinum-trophy-guide-and-roadmap/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/minecraft-dungeons-2-max-level-cap/"}
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "appid": 3768760,
   "game": "007 First Light",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "KNT_Achievement_01": {"fr": "Briser la glace", "en": "Icebreaker"},
     "KNT_Achievement_02": {"fr": "Bons baisers de Malte", "en": "From Malta with love"},
@@ -24,6 +24,40 @@
     "KNT_Achievement_37": {"fr": "Tout un héritage d'espionnage", "en": "A legacy of spycraft"}
   },
   "tips": [
+    {
+      "achievement": "KNT_Achievement_19",
+      "tip": {"fr": "Il y en a dix, et aucune ne se rate : après l'histoire, chaque chapitre se rejoue. La montre les fait ressortir en jaune à partir du chapitre 4.", "en": "There are ten, and none can be missed: after the story, every chapter can be replayed. From Chapter 4, the watch highlights them in yellow."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/007-first-light-platinum-trophy-roadmap-ps5/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/007-first-light-trophy-achievement-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/007-first-light-trophy-roadmap-how-to-unlock-platinum-fast/"}
+      ]
+    },
+    {
+      "achievement": "KNT_Achievement_20",
+      "tip": {"fr": "Il y en a 23 : dossiers, ordinateurs, papiers posés sur un bureau. Fouille surtout les bureaux et les archives. Rien ne se rate, chaque chapitre se rejoue après l'histoire.", "en": "There are 23: folders, laptops, papers left on a desk. Search offices and archives above all. Nothing is missable, every chapter can be replayed after the story."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/007-first-light-trophy-achievement-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/007-first-light-trophy-roadmap-how-to-unlock-platinum-fast/"}
+      ]
+    },
+    {
+      "achievement": "KNT_Achievement_21",
+      "tip": {"fr": "Il y en a 14. Le menu compte par type d'objet, pas par chapitre : note toi-même les chapitres que tu as déjà nettoyés.", "en": "There are 14. The menu counts by type of item, not by chapter: keep your own note of the chapters you have already cleared."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/007-first-light-platinum-trophy-roadmap-ps5/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/007-first-light-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "KNT_Achievement_22",
+      "tip": {"fr": "Il y en a 36, c'est le plus gros lot. Elles ne se ratent pas : termine l'histoire, puis reprends chapitre par chapitre.", "en": "There are 36, the biggest set of all. They can't be missed: finish the story, then go back chapter by chapter."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/007-first-light-platinum-trophy-roadmap-ps5/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/007-first-light-trophy-achievement-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/007-first-light-trophy-roadmap-how-to-unlock-platinum-fast/"}
+      ]
+    },
     {
       "achievement": "KNT_Achievement_23",
       "tip": {"fr": "Il y en a 92 en tout. Il tombe quand les autres succès de collection sont finis.", "en": "There are 92 in all. It unlocks once the other collection achievements are done."},
@@ -70,6 +104,63 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/007-first-light-platinum-trophy-roadmap-ps5/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/007-first-light-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "KNT_Achievement_29",
+      "tip": {"fr": "Cherche un extincteur rouge accroché à un mur, attire un ennemi juste devant, puis bouscule-le dedans au corps à corps.", "en": "Look for a red extinguisher hanging on a wall, draw an enemy right in front of it, then shove him into it in melee."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/007-first-light-trophy-achievement-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/007-first-light-trophy-roadmap-how-to-unlock-platinum-fast/"}
+      ]
+    },
+    {
+      "achievement": "KNT_Achievement_30",
+      "tip": {"fr": "Dès qu'un ennemi lance une grenade, vise-la avec le piratage de ta montre avant qu'elle explose. Il faut réagir tout de suite.", "en": "As soon as an enemy throws a grenade, target it with your watch's hack before it goes off. You have to react at once."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/007-first-light-trophy-achievement-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/007-first-light-trophy-roadmap-how-to-unlock-platinum-fast/"}
+      ]
+    },
+    {
+      "achievement": "KNT_Achievement_31",
+      "tip": {"fr": "Vise l'arme, pas l'homme : pointe le laser de ta montre sur le pistolet d'un ennemi qui te tient en joue.", "en": "Aim at the weapon, not the man: point your watch's laser at the gun of an enemy who has you in his sights."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/007-first-light-trophy-achievement-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/007-first-light-trophy-roadmap-how-to-unlock-platinum-fast/"}
+      ]
+    },
+    {
+      "achievement": "KNT_Achievement_33",
+      "tip": {"fr": "Les opérations ne s'ouvrent qu'une fois l'histoire terminée. N'importe laquelle suffit, et une seule fois.", "en": "Operations only open once the story is finished. Any of them will do, and only once."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/007-first-light-platinum-trophy-roadmap-ps5/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/007-first-light-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "KNT_Achievement_35",
+      "tip": {"fr": "C'est le niveau de TacSim, à part de l'histoire. Il monte avec l'expérience gagnée en finissant des opérations, des escalades et leurs défis.", "en": "This is your TacSim level, separate from the story. It rises with the XP you earn by finishing Operations, Escalations and their challenges."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/007-first-light-how-to-get-intel-clearance-level/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/007-first-light-trophy-roadmap-how-to-unlock-platinum-fast/"}
+      ]
+    },
+    {
+      "achievement": "KNT_Achievement_36",
+      "tip": {"fr": "C'est le plus dur de la liste hors histoire. Choisis l'escalade la plus simple pour toi et apprends bien les deux premiers niveaux : le troisième ne s'ouvre qu'après.", "en": "This is the hardest one outside the story. Pick the Escalation you find easiest and learn the first two tiers well: the third only opens after them."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/007-first-light-trophy-achievement-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/007-first-light-trophy-roadmap-how-to-unlock-platinum-fast/"}
+      ]
+    },
+    {
+      "achievement": "KNT_Achievement_37",
+      "tip": {"fr": "Il y en a neuf, et aucun ne se rate : tu peux reprendre le chapitre voulu après l'histoire.", "en": "There are nine, and none can be missed: you can go back to the chapter you need after the story."},
+      "spoiler": {"fr": "Dans l'ordre des chapitres : une clé en croix, des chaussures à lame, un livre sur les échecs, l'appareil ATAC, une affiche de concert, l'insigne du club Blades, un jeu de tarot, un chapeau trilby et des plans techniques.", "en": "In chapter order: a cruciform key, dagger shoes, a chess biography, the ATAC device, a concert poster, the Blades club badge, a tarot deck, a trilby hat and design specs."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/007-first-light-all-legacy-locations/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/007-first-light-all-legacy-locations"}
       ]
     }
   ]

@@ -1,0 +1,95 @@
+{
+  "appid": 3079210,
+  "game": "Hell Let Loose: Vietnam",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_DestroyedHelicopter": {"fr": "L'arrivée de l'aigle", "en": "Eagle Has Landed"},
+    "ACH_KillHelicopterPilot": {"fr": "La mort par le bas", "en": "Death From Below"},
+    "ACH_KillWhileInBoat": {"fr": "Naufragés", "en": "Shipwrecked"},
+    "ACH_DestroyTunnel": {"fr": "Sous terre", "en": "Caved In"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_DestroyedHelicopter",
+      "tip": {"fr": "Il te faut un lance-roquettes, et un peu de patience : tire quand ta cible est basse et lente.", "en": "You need a rocket launcher, and some patience: fire when your target is low and slow."},
+      "spoiler": {"fr": "Joue l'APV avec le rôle Grenadier et son RPG. Attends l'appareil près de sa zone de largage : il est le plus fragile quand il se pose ou redécolle.", "en": "Play the NVA with the Grenadier role and its RPG. Wait for the aircraft near its drop zone: it is weakest when it lands or takes off."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/hell-let-loose-vietnam-how-to-unlock-all-49-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hell-let-loose-vietnam-destroy-helicopters/"}
+      ]
+    },
+    {
+      "achievement": "ACH_BuildNodesFuel_100",
+      "tip": {"fr": "C'est long : prends l'ingénieur, et construis tes nœuds dès le début de chaque partie, avant d'aller au combat.", "en": "It takes a while: pick the Engineer, and build your nodes right at the start of each match, before going to fight."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/hell-let-loose-vietnam-how-to-unlock-all-49-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hell-let-loose-vietnam-engineer-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_BuildNodesManpower_100",
+      "tip": {"fr": "Même méthode que pour les autres nœuds : l'ingénieur et sa clé, dès le début de chaque partie. Le total se cumule d'une partie à l'autre.", "en": "Same method as for the other nodes: the Engineer and the Wrench, right at the start of each match. The total adds up from match to match."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/hell-let-loose-vietnam-how-to-unlock-all-49-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hell-let-loose-vietnam-engineer-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_BuildNodesMunitions_100",
+      "tip": {"fr": "Ajoute ces nœuds à ta routine d'ingénieur, en début de partie. Ils servent aussi à ton commandant, donc personne ne t'en voudra.", "en": "Add these nodes to your Engineer routine, at the start of the match. They also help your Commander, so nobody will mind."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/hell-let-loose-vietnam-how-to-unlock-all-49-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hell-let-loose-vietnam-engineer-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_BuildTunnel",
+      "tip": {"fr": "Joue l'APV avec un rôle de chef, comme chef d'escouade. Pose le tunnel avec le Field Pad, puis relie-le au réseau sur la carte tactique.", "en": "Play the NVA with a leadership role, such as Squad Leader. Place the tunnel with the Field Pad, then link it to the network on the Tactical Map."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/hell-let-loose-vietnam-how-to-unlock-all-49-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hell-let-loose-vietnam-how-to-use-tunnels-as-nva/"}
+      ]
+    },
+    {
+      "achievement": "ACH_DestroyTunnel",
+      "tip": {"fr": "Joue les États-Unis et tends l'oreille : ce que tu cherches émet des bips réguliers.", "en": "Play the US and listen: what you are looking for gives off regular beeps."},
+      "spoiler": {"fr": "Avance vers les secteurs ennemis, suis les bips jusqu'à l'entrée du tunnel, puis reste à côté et maintiens la touche d'interaction pour le démonter.", "en": "Push towards enemy sectors, follow the beeps to the tunnel entrance, then stand next to it and hold the interact key to dismantle it."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/hell-let-loose-vietnam-how-to-unlock-all-49-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hell-let-loose-vietnam-tunnel-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_UseTunnel",
+      "tip": {"fr": "Seule l'APV peut s'en servir. Regarde sur la carte quels points sont reliés, puis interagis avec une entrée : c'est un voyage rapide, tu n'as pas à ramper.", "en": "Only the NVA can use them. Check on the map which points are linked, then interact with an entrance: it is fast travel, you don't have to crawl."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/hell-let-loose-vietnam-how-to-unlock-all-49-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hell-let-loose-vietnam-how-to-use-tunnels-as-nva/"}
+      ]
+    },
+    {
+      "achievement": "ACH_DestroyVehicleAT",
+      "tip": {"fr": "L'ingénieur peut poser ces mines. Mets-les là où les véhicules passent forcément : une route fréquentée ou un pont.", "en": "The Engineer can place these mines. Put them where vehicles have to pass: a busy road or a bridge."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/hell-let-loose-vietnam-how-to-unlock-all-49-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hell-let-loose-vietnam-engineer-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Drag20M",
+      "tip": {"fr": "Approche-toi d'un allié à terre et utilise la touche d'interaction pour le traîner. Ne le lâche pas avant 20 mètres, et ne le soigne qu'une fois à l'abri.", "en": "Walk up to a downed ally and use the interact key to drag them. Don't let go before 20 meters, and only revive them once in cover."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/hell-let-loose-vietnam-how-to-unlock-all-49-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hell-let-loose-vietnam-drag-wounded/"}
+      ]
+    },
+    {
+      "achievement": "ACH_DropOffTroops_30",
+      "tip": {"fr": "Vise une zone ennemie, marquée en rouge sur la carte, mais à couvert et loin des combats. L'approche est le moment le plus risqué : pose-toi, laisse descendre et repars aussitôt.", "en": "Aim for an enemy zone, marked red on the map, but in cover and away from the fighting. The approach is the riskiest moment: land, let them out and leave at once."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/hell-let-loose-vietnam-how-to-unlock-all-49-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hell-let-loose-vietnam-helicopter-pilot-guide/"}
+      ]
+    }
+  ]
+}
