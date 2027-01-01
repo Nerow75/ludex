@@ -150,7 +150,8 @@ if (STEAM) {
     await souris(`.side__item[data-section="${entrees[2]}"]`);
     verifier(await jusqua(() => combien(".side__screen[data-screen=discover]")), "pas d'onglet Idées");
     await souris(".side__screen[data-screen=discover]");
-    verifier(await jusqua(() => combien(".discover__sent")), "pas de demande d'accord");
+    // Les goûts attendent la fin du premier scan, plus long sur une machine froide.
+    verifier(await jusqua(() => combien(".discover__sent"), 30000), "pas de demande d'accord");
     await attendre(800);
     await photo("40-decouvrir-accord");
     const genres = await texte(".discover__sent");
@@ -543,10 +544,13 @@ if (MANETTE) {
   const choisi = () => lire(`document.activeElement?.closest("[data-game]")?.dataset.game ?? document.querySelector(".is-sel")?.dataset.game ?? document.activeElement?.className ?? null`);
   await etape("manette", async () => {
     await bibliotheque();
+    // Droite et pas bas : le clic précédent laisse la barre latérale choisie, où bas change de section.
     await jusqua(async () => {
-      await appuyer("Down");
+      await appuyer("Right");
       return lire("[...navigator.getGamepads()].some(Boolean)");
     });
+    await appuyer("Right");
+    verifier(await jusqua(() => lire(`!!document.activeElement?.closest("[data-game]")`)), "la croix n'entre pas dans la grille");
     await appuyer("Down", "Right");
     const noms = await lire(`[...navigator.getGamepads()].filter(Boolean).map((p) => p.id + " " + p.mapping).join(", ")`);
     verifier(noms, "aucune manette vue par la page");
@@ -584,6 +588,8 @@ if (MANETTE) {
     await demander("Input.insertText", { text: "Portal 2" });
     verifier(await jusqua(() => combien('.card[data-game="steam:620"]')), "Portal 2 introuvable");
     await appuyer("Down", "Down");
+    // L'émulation du focus, utile au reste de l'essai, ferait croire que Ludex est toujours devant.
+    await demander("Emulation.setFocusEmulationEnabled", { enabled: false });
     const avant = lancements();
     const autre = spawn("notepad.exe", [], { stdio: "ignore" });
     try {
@@ -605,6 +611,7 @@ if (MANETTE) {
     const choix = await choisi();
     await appuyer("A");
     verifier(await jusqua(async () => lancements() > tenu, 15000), `A ne lance plus rien après son relâchement, choisi : ${choix}`);
+    await demander("Emulation.setFocusEmulationEnabled", { enabled: true });
     await echap();
     return `rien avec A tenu, puis un lancement avec un nouvel appui (${choix})`;
   });
