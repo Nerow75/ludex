@@ -1,0 +1,33 @@
+{
+  "appid": 2344520,
+  "game": "Diablo IV",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "e2d44edf-fbff-4a92-ac43-934fe4786f34",
+      "tip": {"fr": "L'occultiste se trouve dans les grandes villes. Un aspect se grave sur un objet rare ou légendaire : utilise des objets que tu comptes jeter.", "en": "The Occultist is found in the main cities. An aspect can be imprinted on a rare or legendary item: use items you were going to throw away."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/467878/article/diablo-4-how-aspects-codex-of-power-works-occultist-explained/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/imprint-aspects-diablo-4/"}
+      ]
+    },
+    {
+      "achievement": "548d1aa9-17a2-4e8d-a310-baa4994d3b7a",
+      "tip": {"fr": "Les monstres de ces zones lâchent les cendres, qui disparaissent à la fin de l'événement : dépense-les dans les coffres avant qu'il se termine.", "en": "Monsters in these zones drop the cinders, which vanish when the event ends: spend them on the chests before it does."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/468984/article/diablo-4-how-to-efficiently-farm-cinders-helltide-grinding-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/helltide-events-diablo-4/"}
+      ]
+    },
+    {
+      "achievement": "c67412a8-efbd-4403-9d5b-0eab66606474",
+      "tip": {"fr": "Les combats entre joueurs n'ont lieu que dans des zones marquées en rouge sur la carte. Tu peux t'y rendre sans avoir fini la campagne.", "en": "Fights between players only happen in areas marked in red on the map. You can go there without finishing the campaign."},
+      "spoiler": {"fr": "L'une d'elles se trouve au sud-ouest de la région « Dry Steppes » (nom anglais).", "en": "One of them is in the south-west of the Dry Steppes."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/468136/article/diablo-4-how-to-unlock-pvp-fields-of-hatred-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/fields-hatred-pvp-zones-diablo-4/"}
+      ]
+    }
+  ]
+}

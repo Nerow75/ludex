@@ -1,0 +1,108 @@
+{
+  "appid": 597820,
+  "game": "BIOMUTANT",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "ACH_WUNGFU_MASTER",
+      "tip": {"fr": "Enchaîne trois attaques spéciales différentes dans le même combat pour entrer dans cet état, qui ne dure pas longtemps. Affaiblis d'abord le groupe, puis déclenche-le pour finir tout le monde.", "en": "Chain three different special attacks in the same fight to enter this state, which does not last long. Weaken the group first, then trigger it to finish everyone."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/biomutant-reach-super-wung-fu-state/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SPECIALIZED",
+      "tip": {"fr": "Pas besoin de tourner en rond : les quêtes annexes et les ennemis en chemin t'y amènent avant la fin du jeu.", "en": "No need to grind: side quests and the enemies on your way get you there before the end of the game."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/biomutant-level-up/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ELECTRIFIED",
+      "tip": {"fr": "Ce pouvoir s'achète avec des points Psi. Ils viennent des sanctuaires de la carte et de tes choix dans les dialogues, alors touche chaque sanctuaire que tu croises.", "en": "This power is bought with Psi points. They come from the shrines on the map and from your dialogue choices, so touch every shrine you come across."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/biomutant-psi-points/"}
+      ]
+    },
+    {
+      "achievement": "ACH_TOYTINKERER",
+      "tip": {"fr": "Cherche dans la nature un très grand personnage qui ressemble à un ours et porte une lanterne. Chaque rencontre offre une amélioration au choix : il faut le croiser quatre fois.", "en": "Look in the wild for a very large character who looks like a bear and carries a lantern. Each encounter grants one upgrade of your choice: you need to meet him four times."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/biomutant-automaton/"}
+      ]
+    },
+    {
+      "achievement": "ACH_IN_THE_GREEN",
+      "tip": {"fr": "Vends aux marchands les armes et les pièces dont tu ne te sers pas, et garde ton argent le temps d'atteindre la somme : il faut l'avoir sur toi d'un coup.", "en": "Sell the weapons and parts you do not use to vendors, and keep your money until you reach the amount: you need to hold it all at once."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/biomutant-green-money-farming/"}
+      ]
+    },
+    {
+      "achievement": "ACH_QUACK",
+      "tip": {"fr": "Un même endroit en abrite plusieurs, et ils reviennent après un moment : il suffit d'y repasser.", "en": "A single place shelters several of them, and they come back after a while: just visit it again."},
+      "spoiler": {"fr": "C'est le Gumquack Hollow, dans l'archipel. Une quête de Goop t'y emmène.", "en": "It is Gumquack Hollow, in the archipelago. A quest from Goop takes you there."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/230210/article/biomutant-how-to-farm-guppos-gumquacks-pippis-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_FLAP_FLAP",
+      "tip": {"fr": "La volée s'enfuit toujours à ton approche. Il existe pourtant un endroit, chez un personnage, où ces oiseaux reviennent à chaque passage.", "en": "The flock always flees when you come close. There is a place, though, at a character's home, where these birds come back on each visit."},
+      "spoiler": {"fr": "Va voir Lobo, à la station des dirigeables, tout au sud de la carte.", "en": "Go to Lobo, at the blimp station, in the far south of the map."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/230210/article/biomutant-how-to-farm-guppos-gumquacks-pippis-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ANGLER",
+      "tip": {"fr": "Une grotte en est remplie, et ils reviennent : vide-la, va voir ailleurs, puis repasse un peu plus tard.", "en": "One cave is full of them, and they come back: empty it, go elsewhere, then return a little later."},
+      "spoiler": {"fr": "C'est la Guppo Grotto, à l'est de la carte, près de la Pichu Fortress. Elle s'ouvre pendant une quête.", "en": "It is the Guppo Grotto, in the east of the map, near Pichu Fortress. It opens during a quest."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/230210/article/biomutant-how-to-farm-guppos-gumquacks-pippis-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_THATS_MINE",
+      "missable": true,
+      "tip": {"fr": "Ce combat ne se joue qu'une fois : sauvegarde à la main juste avant. Traîne ou pose les bombes tout près du monstre, puis fais-les exploser à distance, trois fois.", "en": "This fight is only played once: save manually right before it. Tow or place the bombs close to the monster, then detonate them from a distance, three times."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/biomutant-beat-porky-puff/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SHOWOFF",
+      "tip": {"fr": "Après deux tribus battues, on te propose d'arrêter la guerre : refuse et continue. Chaque tribu conquise donne son arme, et il t'en faut trois.", "en": "After two defeated tribes, you are offered to end the war: refuse and carry on. Each conquered tribe gives you its weapon, and you need three."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/229730/article/biomutant-everything-you-need-to-know-about-tribal-conflict-tribe-war-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_RIDING_THE_WAVE",
+      "tip": {"fr": "Il y a neuf caisses de pièces sur la carte et cinq suffisent. Une fois trouvées, il reste à les monter toi-même sur l'engin.", "en": "There are nine boxes of parts on the map and five are enough. Once found, you still have to fit them on the vehicle yourself."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/biomutant-googlide-wrekbox-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SOCIAL",
+      "tip": {"fr": "Le jeu en cache plus de vingt, donc pas besoin de tous les trouver. Avance normalement, puis cherche les manquants en fin de partie.", "en": "The game hides more than twenty, so you do not need them all. Play normally, then look for the missing ones at the end."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/229870/article/biomutant-where-to-find-every-side-character-side-quest-locations-guide/"}
+      ]
+    }
+  ]
+}

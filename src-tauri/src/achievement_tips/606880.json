@@ -1,0 +1,92 @@
+{
+  "appid": 606880,
+  "game": "GreedFall",
+  "checked": "2027-01-01",
+  "hidden": {
+    "FinishPrologue": {"fr": "Toute voile dehors !", "en": "All sails set!"},
+    "FinishMQ05": {"fr": "Les secrets du prince", "en": "The Prince's secrets"},
+    "FinishMQ11A": {"fr": "Coup manqué", "en": "Missed coup"},
+    "FinishMQ11B": {"fr": "Trahison dans le sang", "en": "Betrayal in blood"},
+    "FinishMQ12A": {"fr": "Au nom du Lumineux", "en": "In the name of the Enlightened"},
+    "FinishMQ12B": {"fr": "Une Alliance préservée", "en": "A preserved Alliance"},
+    "FinishMQ14": {"fr": "A l'épreuve de l'eau", "en": "Waterproof"},
+    "FinishMQ19": {"fr": "Hors de la prison de pierre", "en": "Outside the stone prison"},
+    "FinishMQ21": {"fr": "Jeu d'influences", "en": "Influence game"},
+    "FinishMQ22": {"fr": "En on míl frichtimen", "en": "En on míl frichtimen"},
+    "FinishMQ25": {"fr": "Il y a quelque chose de pourri", "en": "Something is rotten"},
+    "FullAllianceMQ27": {"fr": "Un pour tous, tous pour un !", "en": "All for one, one for all!"},
+    "EndingPositive": {"fr": "Un monde meilleur", "en": "A better world"},
+    "EndingNegativeOldLand": {"fr": "Retour aux racines", "en": "Back to the roots"},
+    "EndingNeutral": {"fr": "Un grand pas vers la paix", "en": "A big step towards peace"},
+    "EndingNegative": {"fr": "Île à vendre", "en": "Island for sale"},
+    "EndingChaos": {"fr": "Nouveaux dieux", "en": "New gods"},
+    "KillGuardian1": {"fr": "Le maître des bois", "en": "Master of the woods"},
+    "KillGuardian2": {"fr": "Le roi des cîmes", "en": "King of the peaks"},
+    "KillGuardian3": {"fr": "La créature des marais", "en": "Swamp creature"},
+    "KillGuardian4": {"fr": "Le naufrageur", "en": "The wrecker"},
+    "KillGuardian5": {"fr": "La légende des plaines", "en": "The legend of the plains"},
+    "SQCM01EE": {"fr": "Une dangereuse fiancée", "en": "A Dangerous Fiancée"},
+    "SQCMFinishEE": {"fr": "Noces annulées", "en": "Cancelled Wedding"},
+    "SQCMAllFilesEE": {"fr": "Archives secrètes des de Vespe", "en": "De Vespe Secret Archives"}
+  },
+  "tips": [
+    {
+      "achievement": "FinishMQ11A",
+      "missable": true,
+      "tip": {"fr": "Ne fonce pas dans l'histoire principale : occupe-toi d'abord des quêtes de tes compagnons, surtout du premier que tu as rencontré.", "en": "Do not rush the main story: take care of your companions' quests first, especially those of the first one you met."},
+      "spoiler": {"fr": "Termine les deux premières quêtes de Kurt avant de faire ton rapport à l'amirale des Nautes, à la fin de « Les secrets du prince ». Il se bat alors à tes côtés.", "en": "Finish Kurt's first two quests before reporting to the Naut Admiral, at the end of \"The Prince's Secret\". He then fights on your side."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9000-greedfall-how-to-get-the-best-result-in-treason-and-survive-the-coup"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FinishMQ11B",
+      "missable": true,
+      "tip": {"fr": "Ce succès et « avoir tout fait à temps » s'excluent : il faut deux parties, ou une sauvegarde à part au bon moment de l'histoire.", "en": "This achievement and \"having done everything in time\" exclude each other: you need two runs, or a separate save at the right point of the story."},
+      "spoiler": {"fr": "Garde une sauvegarde avant de parler à l'amirale des Nautes, sans avoir fini les deux premières quêtes de Kurt. Il mène alors le coup d'État, et tu peux l'exécuter après le combat.", "en": "Keep a save before talking to the Naut Admiral, without having finished Kurt's first two quests. He then leads the coup, and you can execute him after the fight."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9000-greedfall-how-to-get-the-best-result-in-treason-and-survive-the-coup"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "RomanceKurt",
+      "missable": true,
+      "tip": {"fr": "Seule une héroïne peut vivre cette histoire : choisis-la dès la création du personnage. Fais les trois quêtes de Kurt dès qu'elles sont disponibles, et parle-lui après chacune.", "en": "Only a female hero can live this story: choose her at character creation. Do Kurt's three quests as soon as they are available, and talk to him after each one."},
+      "spoiler": {"fr": "Ses deux premières quêtes doivent être finies avant de faire ton rapport à l'amirale des Nautes, sinon tu le perds. Après la première, dis-lui que c'était pour mieux le comprendre ; après la troisième, que tu espères en faire partie.", "en": "His first two quests must be done before you report to the Naut Admiral, or you lose him. After the first one, tell him it was so you could understand him better; after the third, that you hope you will be a part of it."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8981-greedfall-romance-guide-every-romanceable-companion-including-aphra"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9000-greedfall-how-to-get-the-best-result-in-treason-and-survive-the-coup"}
+      ]
+    },
+    {
+      "achievement": "RomanceSiora",
+      "tip": {"fr": "Ouvert à un héros comme à une héroïne. Fais les trois quêtes de Siora, et parle-lui après chacune : ta réponse compte à chaque fois.", "en": "Open to a male or a female hero. Do Siora's three quests, and talk to her after each one: your answer counts every time."},
+      "spoiler": {"fr": "Après la deuxième quête, dis-lui que cela te semble logique, vu leur culture.", "en": "After the second quest, tell her it seems logical, given their culture."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8981-greedfall-romance-guide-every-romanceable-companion-including-aphra"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "RomanceAphra",
+      "tip": {"fr": "Seul un héros masculin peut vivre cette histoire : choisis-le dès la création du personnage. Fais les trois quêtes d'Aphra, et parle-lui après chacune.", "en": "Only a male hero can live this story: choose him at character creation. Do Aphra's three quests, and talk to her after each one."},
+      "spoiler": {"fr": "Dis-lui que tu as l'impression d'avoir beaucoup appris, puis, après la dernière quête, que tu espères en faire partie.", "en": "Tell her you feel as if you have learned a lot, then, after the last quest, that you hope you will be a part of it."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8981-greedfall-romance-guide-every-romanceable-companion-including-aphra"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "RomanceVasco",
+      "tip": {"fr": "Ouvert à un héros comme à une héroïne. Fais les trois quêtes de Vasco, et parle-lui après chacune : ta réponse compte à chaque fois.", "en": "Open to a male or a female hero. Do Vasco's three quests, and talk to him after each one: your answer counts every time."},
+      "spoiler": {"fr": "Après la deuxième quête, dis-lui que cette rencontre lui a permis de s'affirmer. Après la troisième, que tu aimerais naviguer avec lui.", "en": "After the second quest, tell him that this encounter allowed him to assert himself. After the third, that you wish you could sail with him again."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8981-greedfall-romance-guide-every-romanceable-companion-including-aphra"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "appid": 526870,
+  "game": "Satisfactory",
+  "checked": "2027-01-01",
+  "hidden": {
+    "DRINK_COFFEE": {"fr": "C'est bien du café ?", "en": "Are you sure that's coffee?"},
+    "ENTERED_CYBERWAGON": {"fr": "Ni repris, ni échangé", "en": "No refunds"},
+    "PETTED_MANTA": {"fr": "On peut la caresser ?!", "en": "Wait, you can pet it?"},
+    "SURVIVED_FALL_1HP": {"fr": "Il s'en est fallu d'un cheveu", "en": "That was a close one"}
+  },
+  "tips": [
+    {
+      "achievement": "GATHERED_HARDDRIVES",
+      "tip": {"fr": "Beaucoup de capsules demandent quelque chose pour s'ouvrir : du courant ou des pièces. Pars avec de quoi tirer une ligne électrique, et note celles qui réclament des pièces que tu ne fabriques pas encore.", "en": "Many pods need something to open: power or parts. Set out with what you need to run a power line, and note the ones asking for parts you can't make yet."},
+      "sources": [
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/satisfactory/how-to-unlock-all-alternative-recipes-in-satisfactory/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/satisfactory-alternative-recipes/"}
+      ]
+    },
+    {
+      "achievement": "UNLOCK_FIRST_ALT_RECIPE",
+      "tip": {"fr": "Il faut un disque dur, trouvé sur un site de crash. Sa recherche dure environ dix minutes, puis tu choisis une recette parmi celles proposées.", "en": "You need a hard drive, found at a crash site. Researching it takes about ten minutes, then you pick one of the recipes offered."},
+      "sources": [
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/satisfactory/how-to-unlock-all-alternative-recipes-in-satisfactory/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/satisfactory-alternative-recipes/"}
+      ]
+    }
+  ]
+}

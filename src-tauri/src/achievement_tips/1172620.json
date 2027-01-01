@@ -1,0 +1,34 @@
+{
+  "appid": 1172620,
+  "game": "Sea of Thieves",
+  "checked": "2027-01-01",
+  "hidden": {
+    "167": {"fr": "La légende de Glitterbeard", "en": "The Legend of Glitterbeard"}
+  },
+  "tips": [
+    {
+      "achievement": "29",
+      "tip": {"fr": "Il faut atteindre le niveau 50 auprès de trois compagnies de commerce. C'est très long : commence tôt et fais monter les trois.", "en": "You need level 50 with three trading companies. It takes very long: start early and raise all three."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/144960/article/sea-of-thieves-heres-what-you-get-for-becoming-a-pirate-legend-legendary-faction-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/pirate-legend-sea-of-thieves/"}
+      ]
+    },
+    {
+      "achievement": "31",
+      "tip": {"fr": "Il surgit sans prévenir en pleine mer : l'eau devient noire autour du navire. Tire au canon sur les tentacules, et sors ton sabre contre ceux qui s'accrochent ou t'attrapent.", "en": "It appears without warning on the open sea: the water turns black around your ship. Fire the cannons at the tentacles, and draw your sword on those that grab the ship or you."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/143697/article/sea-of-thieves-how-to-kill-the-kraken-giant-monster-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/find-kill-kraken-sea-of-thieves/"}
+      ]
+    },
+    {
+      "achievement": "107",
+      "tip": {"fr": "Chaque flamme s'obtient en mourant d'une façon précise : relève ta lanterne avant de revenir à la vie. Il faut aussi trouver un crâne rituel à sacrifier.", "en": "Each flame comes from dying in a specific way: light your lantern before coming back to life. You also need to find a Ritual Skull to sacrifice."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/199899/article/sea-of-thieves-how-to-activate-the-fort-of-the-damned-event-best-loot-rep-gold-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/ritual-skull-sea-of-thieves/"}
+      ]
+    }
+  ]
+}
