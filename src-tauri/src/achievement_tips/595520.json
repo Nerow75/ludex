@@ -13,6 +13,56 @@
       ]
     },
     {
+      "achievement": "ACH_COMPLETE_MONSTER",
+      "tip": {"fr": "Chaque espèce demande plusieurs victoires, rares et boss facultatifs compris. Les monstres vaincus en mode Épreuves comptent aussi : pratique pour finir les entrées qui manquent.", "en": "Each species needs several wins, rare ones and optional bosses included. Monsters beaten in Trial Mode count too: handy to finish missing entries."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5790-final-fantasy-xii-the-zodiac-age-trophy-guide-and-list"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XII/Achievements-and-Trophies/"}
+      ]
+    },
+    {
+      "achievement": "ACH_COMPLETE_MAP",
+      "tip": {"fr": "Il suffit d'entrer une fois dans chaque zone : pas besoin d'éclairer toute la carte. Pense aux étages facultatifs et aux quartiers fermés au début.", "en": "You only need to enter each zone once: no need to light up the whole map. Think of the optional floors and the districts closed at first."},
+      "spoiler": {"fr": "Les oublis les plus courants : la galerie marchande de la capitale impériale, qui s'ouvre avec une petite quête sur place, et les sous-sols du Pharos.", "en": "The ones most often forgotten: the arcade in the imperial capital, opened by a small quest there, and the basement floors of the Pharos."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XII/Achievements-and-Trophies/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5791-final-fantasy-xii-the-zodiac-age-missable-items-and-trophies"}
+      ]
+    },
+    {
+      "achievement": "ACH_COMPLETE_YUGOU",
+      "tip": {"fr": "Il y en a huit, chacune liée à un nombre d'Impulsions de chaque niveau. Débloque les trois Impulsions de tes personnages avant de commencer : la plus dure en demande quatre de chaque niveau.", "en": "There are eight, each tied to a number of Quickenings of each level. Unlock all three Quickenings on your characters before starting: the hardest one takes four of each level."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5790-final-fantasy-xii-the-zodiac-age-trophy-guide-and-list"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XII/Quickenings/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SPECIAL_MONSTER09",
+      "tip": {"fr": "Cet éon est facultatif. Il attend tout au bout du Grand Cristal, un labyrinthe sans vraie carte : suis le plan d'un guide pour ne pas te perdre.", "en": "This Esper is optional. It waits at the very end of the Great Crystal, a maze with no real map: follow a guide's map so you don't get lost."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5783-final-fantasy-xii-the-zodiac-age-espers-guide-where-to-find-them-and-which-job-license-board-to-use-them-on"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XII/Espers/Ultima.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_SPECIAL_MONSTER10",
+      "tip": {"fr": "Obtiens d'abord au moins dix autres éons : sans eux, on ne te laisse pas passer. C'est le plus dur de tous, garde-le pour la fin.", "en": "First obtain at least ten other Espers: without them, you are not let through. This is the hardest of all, keep it for last."},
+      "spoiler": {"fr": "Une fois les dix obtenus, parle au géomancien Yugelu à Jahara : il t'ouvre le fond des mines de Henne.", "en": "Once you have ten, talk to Geomancer Yugelu in Jahara: he opens the depths of the Henne Mines for you."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5783-final-fantasy-xii-the-zodiac-age-espers-guide-where-to-find-them-and-which-job-license-board-to-use-them-on"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XII/Espers/Zodiark.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_MASTER_SUMMON",
+      "tip": {"fr": "Il y en a treize. Une partie vient avec l'histoire, les autres sont facultatifs et bien plus durs : reviens les chercher quand ton équipe est prête.", "en": "There are thirteen. Some come with the story, the others are optional and much harder: go back for them when your party is ready."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5783-final-fantasy-xii-the-zodiac-age-espers-guide-where-to-find-them-and-which-job-license-board-to-use-them-on"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XII/Espers/"}
+      ]
+    },
+    {
       "achievement": "ACH_TRIAL_MODE_50",
       "tip": {"fr": "Tu entres avec l'équipe d'une de tes sauvegardes, et le butin peut revenir dans ta partie. Tous les dix niveaux, tu peux sauvegarder et rapporter tes récompenses.", "en": "You enter with the party from one of your saves, and the loot can come back to your game. Every ten levels, you can save and bring your rewards back."},
       "sources": [
