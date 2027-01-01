@@ -1,0 +1,51 @@
+{
+  "appid": 2840770,
+  "game": "Avatar: Frontiers of Pandora",
+  "checked": "2027-01-01",
+  "hidden": {
+    "AFOP_Ach_7": {"fr": "Première offensive", "en": "First Strike"},
+    "AFOP_Ach_8": {"fr": "Alliance Aranahe", "en": "Aranahe Alliance"},
+    "AFOP_Ach_9": {"fr": "Plus forts ensemble", "en": "Stronger Together"},
+    "AFOP_Ach_10": {"fr": "Chasser le brouillard", "en": "Clearing the Mist"},
+    "AFOP_Ach_11": {"fr": "Guerrier de l'écologie", "en": "Eco Warrior"},
+    "AFOP_Ach_29": {"fr": "Union avec les clans", "en": "One with the Clans"},
+    "AFOP_Ach_32": {"fr": "Chanson de fin", "en": "End Song"},
+    "AFOP_Ach_35": {"fr": "Pluie de flammes", "en": "Rain of Fire"},
+    "AFOP_Ach_36": {"fr": "Migration", "en": "Migration"},
+    "AFOP_Ach_37": {"fr": "Voie semée d'embûches", "en": "No Easy Path"},
+    "AFOP_Ach_38": {"fr": "Réunion", "en": "Reconnection"},
+    "AFOP_Ach_39": {"fr": "Un nouvel avenir", "en": "A New Future"},
+    "AFOP_Ach_48": {"fr": "Expérience extracorporelle", "en": "Out-of-Body Experience"},
+    "AFOP_Ach_49": {"fr": "Comme au bon vieux temps", "en": "Just Like You Remember It"},
+    "AFOP_Ach_50": {"fr": "Couru d'avance", "en": "You Never Stood A Chance"},
+    "AFOP_Ach_51": {"fr": "Alliés inattendus", "en": "Unexpected Friends"},
+    "AFOP_Ach_52": {"fr": "Retour auprès d'Eywa", "en": "Return to Eywa"}
+  },
+  "tips": [
+    {
+      "achievement": "AFOP_Ach_45",
+      "tip": {"fr": "Il y en a huit dans l'extension From the Ashes. Chacun augmente aussi ta vie maximale : cherche-les tôt, ils t'aident pour la suite.", "en": "There are eight in the From the Ashes expansion. Each one also raises your maximum health: look for them early, they help with the rest."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/avatar-frontiers-of-pandora-from-the-ashes-dlc-achievements-and-how-to-earn-them/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-8-zeykoma-fruits-locations-eywas-blessing-trophy-avatar-from-the-ashes/"}
+      ]
+    },
+    {
+      "achievement": "AFOP_Ach_46",
+      "tip": {"fr": "Les pièces sont dans des caches à l'écart du chemin. Ouvre toutes celles que tu croises dans l'extension, même si tu as déjà mieux.", "en": "The pieces are in stashes away from the main path. Open every one you come across in the expansion, even if you already have better gear."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/avatar-frontiers-of-pandora-from-the-ashes-dlc-achievements-and-how-to-earn-them/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-soleks-gear-stashes-locations-battle-of-ayram-alusing-armour-avatar-from-the-ashes/"}
+      ]
+    },
+    {
+      "achievement": "AFOP_Ach_50",
+      "tip": {"fr": "Le réflexe est de vouloir gagner : ici, il faut rester derrière jusqu'à l'arrivée.", "en": "Your instinct is to win: here, you must stay behind until the finish."},
+      "spoiler": {"fr": "C'est la course en ikran jusqu'à l'Arbre-Maison, pendant la quête Welcome Home. N'utilise pas l'accélération.", "en": "It is the ikran race to Hometree, during the Welcome Home quest. Do not use the speed burst."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/avatar-frontiers-of-pandora-from-the-ashes-dlc-achievements-and-how-to-earn-them/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/welcome-home-quest-guide-avatar-from-the-ashes/"}
+      ]
+    }
+  ]
+}

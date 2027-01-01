@@ -1,0 +1,41 @@
+{
+  "appid": 2395210,
+  "game": "Tony Hawk's Pro Skater 1 + 2",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_UNLOCK_ROSWELL": {"fr": "Chacun son espace", "en": "The Truth is Out There"},
+    "ACH_COLLIDE_BULL": {"fr": "… Choppe des cornes !", "en": "… Get the horns"},
+    "ACH_COLLIDE_CARS": {"fr": "BIP BIP", "en": "BEEP BEEP"},
+    "ACH_UNLOCK_OFFICER": {"fr": "Officier Dick est dans la place", "en": "Donut Mess with a Cop"},
+    "ACH_BAIL_100000": {"fr": "Essaye encore…", "en": "Ouch!"},
+    "ACH_GLASS": {"fr": "Brisé", "en": "Shattered"},
+    "ACH_999_JUDGE": {"fr": "Hors catégorie", "en": "Can't Judge Me"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_FIND_PLUSHIE",
+      "tip": {"fr": "Il y en a une par niveau, bien cachée. Les trouver toutes débloque aussi un skateur secret.", "en": "There is one per level, well hidden. Finding them all also unlocks a secret skater."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/208538/article/tony-hawks-pro-skater-1-2-how-to-unlock-the-alien-officer-dick-jack-black-secret-characters-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/tony-hawks-pro-skater-1-and-2-guide-how-to-unlock-officer-dick-and-the-alien"}
+      ]
+    },
+    {
+      "achievement": "ACH_STAT_POINTS",
+      "tip": {"fr": "Les points sont des objets à ramasser dans chaque niveau, et chaque skateur a les siens. Choisis un seul skateur pro et garde-le pour tous les niveaux.", "en": "The points are items to pick up in every level, and each skater has their own. Choose one pro skater and keep them for every level."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/tony-hawks-pro-skater-1-plus-2-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/enhance-skater-stats-tony-hawks-pro-skater-1-2/"}
+      ]
+    },
+    {
+      "achievement": "ACH_UNLOCK_OFFICER",
+      "tip": {"fr": "Il faut un skateur que tu as créé toi-même : termine tous les défis réservés aux skateurs créés. Suis leur avancée dans le menu des défis.", "en": "You need a skater you created yourself: complete all the challenges meant for created skaters. Follow their progress in the challenges menu."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/tony-hawks-pro-skater-1-plus-2-bonus-skaters-stats-and-how-to-unlock-them"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/tony-hawks-pro-skater-1-and-2-guide-how-to-unlock-officer-dick-and-the-alien"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/208538/article/tony-hawks-pro-skater-1-2-how-to-unlock-the-alien-officer-dick-jack-black-secret-characters-guide/"}
+      ]
+    }
+  ]
+}

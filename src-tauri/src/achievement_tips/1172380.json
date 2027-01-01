@@ -1,0 +1,75 @@
+{
+  "appid": 1172380,
+  "game": "STAR WARS Jedi: Fallen Order",
+  "checked": "2027-01-01",
+  "hidden": {
+    "Achievement_GOSCC_6": {"fr": "N'accorde ta confiance qu'à la Force", "en": "Trust Only In The Force"},
+    "Achievement_GOSCC_7": {"fr": "Le Mantis", "en": "The Mantis"},
+    "Achievement_GOSCC_8": {"fr": "Il y a bien longtemps", "en": "A Long Time Ago"},
+    "Achievement_GOSCC_9": {"fr": "L'obstacle est la voie", "en": "The Obstacle is the Way"},
+    "Achievement_GOSCC_10": {"fr": "Tout est lié", "en": "Everything is Connected"},
+    "Achievement_GOSCC_11": {"fr": "L'holocron vous attend", "en": "The Holocron Awaits"},
+    "Achievement_GOSCC_12": {"fr": "Ben, Wookiee sont ?", "en": "Happy Go Wookiee"},
+    "Achievement_GOSCC_13": {"fr": "Son nom était Masana Tide", "en": "Her Name Was Masana Tide"},
+    "Achievement_GOSCC_14": {"fr": "Au mauvais Endor, au mauvais moment", "en": "Visiting Alderaan Places"},
+    "Achievement_GOSCC_15": {"fr": "La chute de Gorgara", "en": "Gorgara Falls"},
+    "Achievement_GOSCC_16": {"fr": "Une époque civilisée", "en": "For A More Civilized Age"},
+    "Achievement_GOSCC_17": {"fr": "C'était voué à l'échec", "en": "I Knew He Was No Good"},
+    "Achievement_GOSCC_29": {"fr": "Maître laser", "en": "Blade Master"},
+    "Achievement_GOSCC_38": {"fr": "Infâmes malandrins", "en": "Scum and Villainy"}
+  },
+  "tips": [
+    {
+      "achievement": "Achievement_GOSCC_3",
+      "tip": {"fr": "Ce sont des versions plus fortes de créatures que tu connais déjà. Il y en a quatre, chacune sur une planète différente.", "en": "They are stronger versions of creatures you already know. There are four, each on a different planet."},
+      "spoiler": {"fr": "Un oggdo sur Bogano, un jotaz sur Zeffo, un wyyyschokk sur Kashyyyk et un nydak sur Dathomir.", "en": "An oggdo on Bogano, a jotaz on Zeffo, a wyyyschokk on Kashyyyk and a nydak on Dathomir."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/187566/article/star-wars-jedi-fallen-order-how-to-find-all-mysterious-creature-minibosses-legendary-beasts-guide/"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/star-wars-jedi-fallen-order-all-scannable-enemies/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_14",
+      "tip": {"fr": "Ouvre la carte de la planète où tu as vu un grand vaisseau écrasé.", "en": "Open the map of the planet where you saw a large crashed ship."},
+      "spoiler": {"fr": "Cherche l'épave sur Zeffo, dans la zone où un vaisseau s'est écrasé.", "en": "Look for the wreck on Zeffo, in the area where a ship crashed."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/187807/article/star-wars-jedi-fallen-order-dont-miss-these-two-secret-areas-visiting-alderaan-places-guide/"},
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/star-wars-jedi-fallen-order-all-of-bd-1s-stim-canisters/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_31",
+      "tip": {"fr": "Il y en a huit, chacune dans une caisse spéciale. Une seule planète en cache la moitié.", "en": "There are eight, each in a special crate. A single planet hides half of them."},
+      "spoiler": {"fr": "Deux sur Bogano, quatre sur Zeffo, une sur Kashyyyk et une sur Dathomir.", "en": "Two on Bogano, four on Zeffo, one on Kashyyyk and one on Dathomir."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/star-wars-jedi-fallen-order-all-of-bd-1s-stim-canisters/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/187365/article/star-wars-jedi-fallen-order-all-health-stim-upgrade-locations-more-stims-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_33",
+      "tip": {"fr": "Tous ne parlent pas : une petite créature compte aussi. Elle n'arrive pas par l'histoire, il faut aller la chercher.", "en": "Not all of them talk: a small creature counts too. It does not come with the story, you have to go and get it."},
+      "spoiler": {"fr": "Retourne sur Bogano et prends le chemin à droite du Mantis, puis descends. Un bogling se cache derrière une porte abîmée : casse-la et parle-lui.", "en": "Go back to Bogano and take the path to the right of the Mantis, then go down. A bogling hides behind a damaged door: break it and interact with it."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-fallen-order-guide-how-to-get-scomp-link-and-bogling-companion"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-get-bogling-companion/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_34",
+      "tip": {"fr": "Il y en a 19 : 7 viennent avec l'histoire, les 12 autres sont à chercher. La banque de données, rubrique du voyage de Cordova, montre ceux que tu as déjà.", "en": "There are 19: 7 come with the story, the other 12 must be found. The databank, under Cordova's Journey, shows the ones you already have."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/star-wars-jedi-fallen-order-all-of-bd-1s-encrypted-logs/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-fallen-order-guide-find-the-double-bladed-lightsaber-early-encrypted-logs-and-force-echoes-locations"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_37",
+      "tip": {"fr": "Après chaque combat, regarde si BD-1 propose de scanner l'ennemi vaincu. Fais-le dès le premier de chaque type.", "en": "After each fight, check whether BD-1 offers to scan the defeated enemy. Do it with the first of each type."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/star-wars-jedi-fallen-order-all-scannable-enemies/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-fallen-order-11-tips-and-tricks-to-keep-in-mind-before-playing"}
+      ]
+    }
+  ]
+}
