@@ -300,13 +300,13 @@ export default {
     diagConnected: "Angemeldet",
     diagOff: "Nicht angemeldet",
     epicName: "Epic Games",
-    epicShort: "Optional. Zeigt deine nicht installierten Epic-Spiele.",
-    epicHelp: "Du meldest dich direkt auf der Seite von Epic an: Ludex sieht dein Passwort nie. Es speichert nur die Tokens von Epic, verschlüsselt für dein Windows-Konto, und zeigt sie weder in der Diagnose noch im Export. Die Spiele deines Kontos erscheinen unter „Nicht installiert“; „Installieren“ öffnet den Epic-Launcher, der sie selbst herunterlädt.",
+    epicShort: "Optional. Zeigt deine nicht installierten Epic-Spiele und deine Epic-Errungenschaften.",
+    epicHelp: "Du meldest dich direkt auf der Seite von Epic an: Ludex sieht dein Passwort nie. Es speichert nur die Tokens von Epic, verschlüsselt für dein Windows-Konto, und zeigt sie weder in der Diagnose noch im Export. Die Spiele deines Kontos erscheinen unter „Nicht installiert“; „Installieren“ öffnet den Epic-Launcher, der sie selbst herunterlädt. Errungenschaften deiner installierten Spiele werden von selbst abgehakt. Epic bietet Ludex diesen Zugriff nicht offiziell an und kann ihn sperren: Dann hakst du sie von Hand ab.",
     epicConnect: "Bei Epic Games anmelden",
     epicShowWindow: "Epic-Fenster anzeigen",
     epicLoginOpen: "Anmeldung läuft im Epic-Fenster…",
     epicExpired: "Erneut anmelden: Epic hat die gespeicherte Anmeldung abgelehnt",
-    epicDisconnectHint: "Löscht die Tokens und die Spieleliste. Bereits installierte Spiele bleiben.",
+    epicDisconnectHint: "Löscht die Tokens, die Spieleliste und die gelesenen Errungenschaften. Bereits installierte Spiele bleiben.",
     epicSignedIn: "Bei Epic Games angemeldet",
     epicSignedOut: "Von Epic Games abgemeldet",
     epicDiagName: "Epic-Games-Konto",
@@ -466,6 +466,7 @@ export default {
       store: { name: "Katalog des Microsoft Store", sent: "Titel von Spielen, die es nicht auf Steam gibt, um ein Cover zu finden." },
       hltb: { name: "HowLongToBeat", sent: "Spieltitel, für die Spiellänge." },
       saves: { name: "Spielstand-Datenbank Ludusavi (GitHub)", sent: "Nichts: Die Liste der Speicherorte wird heruntergeladen, höchstens einmal pro Woche." },
+      maps: { name: "Bilder der interaktiven Karten (GitHub)", sent: "Steam-Nummer des Spiels und Name des Levels, wenn eine Karte zum ersten Mal geöffnet wird. Nie, was du abgehakt hast." },
       retro: {
         name: "Cover von libretro-thumbnails (GitHub)",
         sent: "Die Konsole eines emulierten Spiels, um die Liste ihrer Cover zu lesen (höchstens einmal im Monat), dann der Name des passenden Covers.",
@@ -483,7 +484,7 @@ export default {
       images: { name: "Bilder und Videoclips von Steam, Bilder von Microsoft Store und Epic", sent: "Die Adresse jedes angezeigten Bildes oder Clips, sonst nichts." },
       accounts: {
         name: "Konten bei GOG und Epic Games, Steam-Web-API-Schlüssel (optional, standardmäßig aus)",
-        sent: "Nur mit angemeldetem Konto oder gespeichertem Schlüssel: die Tokens des Stores oder der Steam-Schlüssel (auf diesem PC verschlüsselt), die ID des Steam-Kontos und Spielnummern, um nicht installierte Spiele aufzulisten; GOG-Konto: Errungenschaften von GOG; Steam-Schlüssel: die am besten bewerteten Guides zu Errungenschaften eines Spiels.",
+        sent: "Nur mit angemeldetem Konto oder gespeichertem Schlüssel: die Tokens des Stores oder der Steam-Schlüssel (auf diesem PC verschlüsselt), die ID des Steam-Kontos und Spielnummern, um nicht installierte Spiele aufzulisten; GOG- und Epic-Konto: Kontonummer, für die Errungenschaften installierter Spiele; Steam-Schlüssel: die am besten bewerteten Guides zu Errungenschaften eines Spiels.",
       },
     },
     servicesNote:

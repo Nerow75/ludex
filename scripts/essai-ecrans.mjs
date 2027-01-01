@@ -1,5 +1,5 @@
 import { spawn, execFileSync, execSync } from "node:child_process";
-import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { appendFileSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const [exe, sortie] = process.argv.slice(2);
@@ -80,7 +80,7 @@ const touche = async (key, code, windowsVirtualKeyCode, modifiers = 0) => {
   for (const type of ["rawKeyDown", "keyUp"]) await demander("Input.dispatchKeyEvent", { type, key, code, windowsVirtualKeyCode, modifiers });
 };
 const echap = () => touche("Escape", "Escape", 27);
-const ecran = () => lire(`document.querySelector(".tabs [aria-current]")?.dataset.screen ?? document.querySelector(".side [aria-current]")?.dataset.section ?? null`);
+const ecran = () => lire(`document.querySelector(".side__screen[aria-current]")?.dataset.screen ?? document.querySelector(".side [aria-current]")?.dataset.section ?? null`);
 
 let rates = 0;
 const SEULEMENT = process.env.LUDEX_SEULEMENT && new RegExp(process.env.LUDEX_SEULEMENT);
@@ -148,9 +148,10 @@ await etape("six entrées et le stockage", async () => {
 if (STEAM) {
   await etape("Découvrir avec les vraies réponses de Steam", async () => {
     await souris(`.side__item[data-section="${entrees[2]}"]`);
-    verifier(await jusqua(() => combien(".tabs__tab[data-screen=discover]")), "pas d'onglet Idées");
-    await souris(".tabs__tab[data-screen=discover]");
-    verifier(await jusqua(() => combien(".discover__sent")), "pas de demande d'accord");
+    verifier(await jusqua(() => combien(".side__screen[data-screen=discover]")), "pas d'onglet Idées");
+    await souris(".side__screen[data-screen=discover]");
+    // Les goûts attendent la fin du premier scan, plus long sur une machine froide.
+    verifier(await jusqua(() => combien(".discover__sent"), 30000), "pas de demande d'accord");
     await attendre(800);
     await photo("40-decouvrir-accord");
     const genres = await texte(".discover__sent");
@@ -173,13 +174,13 @@ for (const entree of entrees) {
   await etape(`entrée ${entree}`, async () => {
     await souris(`.side__item[data-section="${entree}"]`);
     await attendre(900);
-    onglets.push(...(await lire(`[...document.querySelectorAll(".tabs__tab")].map((e) => e.dataset.screen)`)));
+    onglets.push(...(await lire(`[...document.querySelectorAll(".side__screen")].map((e) => e.dataset.screen)`)));
     await photo(`${String(rang++).padStart(2, "0")}-${entree}`);
     return (await texte("main h2")) ?? (await texte("main"))?.slice(0, 80);
   });
   for (const onglet of onglets) {
     await etape(`onglet ${onglet}`, async () => {
-      await souris(`.tabs__tab[data-screen="${onglet}"]`);
+      await souris(`.side__screen[data-screen="${onglet}"]`);
       verifier(await jusqua(async () => (await ecran()) === onglet), `écran affiché : ${await ecran()}`);
       await attendre(700);
       verifier((await lire(`document.querySelector("main").innerText.trim().length`)) > 20, "page vide");
@@ -190,8 +191,8 @@ for (const entree of entrees) {
 
 const bibliotheque = async () => {
   await souris(`.side__item[data-section="library"]`);
-  await jusqua(() => combien(".tabs__tab"));
-  await souris(`.tabs__tab[data-screen="all"]`);
+  await jusqua(() => combien(".side__screen"));
+  await souris(`.side__screen[data-screen="all"]`);
   verifier(await jusqua(() => combien(".card")), "aucune jaquette");
 };
 
@@ -210,7 +211,7 @@ await etape("fiche en pleine page", async () => {
 });
 
 await etape("revenir en arrière au clavier et à la souris", async () => {
-  await souris(`.tabs__tab[data-screen="tags"]`);
+  await souris(`.side__screen[data-screen="tags"]`);
   verifier(await jusqua(async () => (await ecran()) === "tags"), "Tags ne s'ouvre pas");
   await touche("ArrowLeft", "ArrowLeft", 37, 1);
   verifier(await jusqua(async () => (await ecran()) === "all"), "Alt + gauche ne revient pas");
@@ -357,6 +358,53 @@ if (STEAM) {
     return `${avant} astuces, la première : ${lue}`;
   });
 
+  await etape("carte interactive", async () => {
+    const ID = "steam:367520";
+    const trouves = async () => (await appeler("game_map", { id: ID })).found.length;
+    const points = ".sheet .gmap__pt:not([data-off])";
+    await ouvrirFiche(ID, "map");
+    verifier(await jusqua(() => combien(".sheet .gmap-veil")), "la carte se montre sans demander");
+    await photo("50-carte-voile");
+    await souris(".sheet .gmap-veil__show");
+    verifier(await jusqua(() => lire(`(document.querySelector(".sheet .gmap__img")?.naturalWidth ?? 0) > 0`), 20000), "l'image de la carte ne s'affiche pas");
+    verifier(await jusqua(async () => (await combien(".sheet .gmap.is-waiting")) === 0), "la carte reste en attente");
+    const gardees = DONNEES && join(DONNEES, "..", "images", "maps");
+    if (gardees) verifier(existsSync(gardees) && readdirSync(gardees).some((f) => f.startsWith("367520-")), "la carte téléchargée n'est pas gardée sur le disque");
+    verifier(await jusqua(() => combien(points)), "aucun point sur la carte");
+    const total = await combien(".sheet .gmap__pt");
+    await attendre(600);
+    await photo("50-carte");
+    // Des points se recouvrent : viser les deux plus isolés, sinon le clic tombe sur le voisin.
+    const [un, deux] = await lire(`(() => {
+      const l = [...document.querySelectorAll(${JSON.stringify(points)})].map((e, i) => { const r = e.getBoundingClientRect(); return { i, x: r.x, y: r.y }; });
+      const seul = (a) => Math.min(...l.filter((b) => b !== a).map((b) => Math.hypot(a.x - b.x, a.y - b.y)));
+      return l.sort((a, b) => seul(b) - seul(a)).slice(0, 2).map((p) => p.i);
+    })()`);
+    await souris(points, { button: "right", rang: un });
+    verifier(await jusqua(async () => (await trouves()) === 1), "le clic droit ne coche pas");
+    verifier(await jusqua(() => combien(".sheet .gmap__pt.is-found")), "le point coché ne change pas à l'écran");
+    if (DONNEES && existsSync(DONNEES)) verifier(await jusqua(async () => readFileSync(DONNEES, "utf8").includes("mapFound")), "le point coché n'est pas enregistré");
+    await souris(points, { rang: deux });
+    verifier(await jusqua(() => combien(".sheet .gmap__card")), "le clic gauche n'ouvre pas le détail");
+    await attendre(400);
+    await photo("50-carte-detail");
+    const detail = await texte(".sheet .gmap__card");
+    await echap();
+    verifier(await jusqua(async () => (await combien(".sheet .gmap__card")) === 0), "Échap ne ferme pas le détail");
+    await souris(".sheet .gmap__pt.is-found", { button: "right" });
+    verifier(await jusqua(async () => (await trouves()) === 0), "un second clic droit ne décoche pas");
+    await souris('.sheet [id$="achievements-tab"]');
+    verifier(await jusqua(() => combien(".sheet .ach__mapshow")), "aucun succès ne propose sa carte");
+    await souris(".sheet .ach__mapshow");
+    verifier(await jusqua(() => combien(".sheet .gmap--mini .gmap__pt")), "la petite carte ne s'ouvre pas sous le succès");
+    await lire(`document.querySelector(".sheet .gmap--mini").scrollIntoView({ block: "center" })`);
+    await attendre(600);
+    await photo("50-carte-sous-succes");
+    const sous = await combien(".sheet .gmap--mini .gmap__pt");
+    await fermerFiche();
+    return `${total} points, détail : ${detail} ; ${sous} points sous le succès`;
+  });
+
   await etape("extrait vidéo derrière un jeu", async () => {
     const joue = () => lire(`(() => { const v = document.querySelector(".sheet video.art__clip.is-on"); return v && !v.paused && v.currentTime > 0.3 ? v.videoWidth + " x " + v.videoHeight : null; })()`);
     const etat = () => lire(`(() => {
@@ -444,7 +492,7 @@ if (OUTIL) {
   const outil = (...args) => execFileSync(OUTIL, args, { encoding: "utf8" }).trim();
   await etape("vrais boutons de côté de la souris", async () => {
     await bibliotheque();
-    await souris(`.tabs__tab[data-screen="tags"]`);
+    await souris(`.side__screen[data-screen="tags"]`);
     verifier(await jusqua(async () => (await ecran()) === "tags"), "Tags ne s'ouvre pas");
     const plan = outil("souris", "1");
     outil("photo", join(sortie, "70-bureau.png"));
@@ -496,10 +544,13 @@ if (MANETTE) {
   const choisi = () => lire(`document.activeElement?.closest("[data-game]")?.dataset.game ?? document.querySelector(".is-sel")?.dataset.game ?? document.activeElement?.className ?? null`);
   await etape("manette", async () => {
     await bibliotheque();
+    // Droite et pas bas : le clic précédent laisse la barre latérale choisie, où bas change de section.
     await jusqua(async () => {
-      await appuyer("Down");
+      await appuyer("Right");
       return lire("[...navigator.getGamepads()].some(Boolean)");
     });
+    await appuyer("Right");
+    verifier(await jusqua(() => lire(`!!document.activeElement?.closest("[data-game]")`)), "la croix n'entre pas dans la grille");
     await appuyer("Down", "Right");
     const noms = await lire(`[...navigator.getGamepads()].filter(Boolean).map((p) => p.id + " " + p.mapping).join(", ")`);
     verifier(noms, "aucune manette vue par la page");
@@ -526,6 +577,43 @@ if (MANETTE) {
     await appuyer("Back+Start");
     await attendre(1000);
     return `${noms} ; ${un} puis ${deux} ; ${avant} puis ${apres} ; canapé : ${jeuCanape?.slice(0, 200)}`;
+  });
+
+  await etape("A encore tenu en revenant d'un jeu", async () => {
+    const journal = join(sortie, "..", "steam.txt");
+    const lancements = () => (existsSync(journal) ? readFileSync(journal, "utf8").split("\n").filter((l) => l.includes("steam://")).length : 0);
+    const devant = () => lire("document.hasFocus()");
+    await bibliotheque();
+    await touche("k", "KeyK", 75, 2);
+    await demander("Input.insertText", { text: "Portal 2" });
+    verifier(await jusqua(() => combien('.card[data-game="steam:620"]')), "Portal 2 introuvable");
+    await appuyer("Down", "Down");
+    // L'émulation du focus, utile au reste de l'essai, ferait croire que Ludex est toujours devant.
+    await demander("Emulation.setFocusEmulationEnabled", { enabled: false });
+    const avant = lancements();
+    const autre = spawn("notepad.exe", [], { stdio: "ignore" });
+    try {
+      execFileSync(OUTIL, ["devant", "notepad"]);
+      verifier(await jusqua(async () => !(await devant()), 15000), "l'autre fenêtre ne passe pas devant Ludex");
+      await attendre(1500);
+      await appuyer("hold A");
+    } finally {
+      autre.kill();
+    }
+    await attendre(800);
+    if (!(await devant())) execFileSync(OUTIL, ["devant", "ludex"]);
+    const revenu = await jusqua(devant, 15000);
+    await attendre(1500);
+    const tenu = lancements();
+    await appuyer("free A");
+    verifier(revenu, "Ludex ne repasse pas devant");
+    verifier(tenu === avant, "A encore tenu relance un jeu");
+    const choix = await choisi();
+    await appuyer("A");
+    verifier(await jusqua(async () => lancements() > tenu, 15000), `A ne lance plus rien après son relâchement, choisi : ${choix}`);
+    await demander("Emulation.setFocusEmulationEnabled", { enabled: true });
+    await echap();
+    return `rien avec A tenu, puis un lancement avec un nouvel appui (${choix})`;
   });
 }
 
@@ -559,15 +647,16 @@ if (PARTIE) {
     const avant = await total();
     await souris(".sheet .sessions__fix");
     verifier(await jusqua(() => combien(".time-form__input")), "pas de champ de durée");
-    await ecrire(0, "2");
-    await ecrire(1, "0");
+    // Plus court que la partie jouée : une fin dans le futur serait refusée.
+    await ecrire(0, "0");
+    await ecrire(1, "5");
     await touche("Enter", "Enter", 13);
     verifier(await jusqua(async () => (await total()) !== avant), "le temps total ne suit pas");
     await attendre(500);
     await photo("63-partie-corrigee");
     const apres = await total();
     const [partie] = await appeler("game_history", { id: process.env.LUDEX_JEU });
-    verifier(partie.secs === 7200, `durée gardée : ${partie.secs} s`);
+    verifier(partie.secs === 300, `durée gardée : ${partie.secs} s`);
     return `${avant} puis ${apres}`;
   });
 }

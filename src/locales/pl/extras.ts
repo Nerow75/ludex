@@ -216,7 +216,7 @@ export default {
     errorTitle: "Gablota jest niedostępna",
     errorText: "Nie udało się odczytać osiągnięć. Spróbuj ponownie po skanowaniu (F5)",
     emptyTitle: "Nie ma jeszcze osiągnięć",
-    emptyText: "Pojawią się tu osiągnięcia z uruchamianych przez Ciebie gier Steam oraz z gier GOG, jeśli połączysz konto GOG",
+    emptyText: "Pojawią się tu osiągnięcia z uruchamianych przez Ciebie gier Steam oraz z gier GOG i Epic, jeśli połączysz ich konta",
     title: "Gablota",
     unlocked: "Odblokowane osiągnięcia",
     progress: "Postęp",

@@ -107,6 +107,7 @@
   "Epic Games account": "Účet Epic Games",
   "Owned Steam games": "Vlastněné hry na Steamu",
   "GOG achievements": "Achievementy GOG",
+  "Epic achievements": "Achievementy Epic",
   "Steam achievement guides": "Návody na achievementy na Steamu",
   "Achievement lists": "Seznamy achievementů",
   "Emulated game covers": "Obaly emulovaných her",
@@ -381,6 +382,7 @@
   "unreadable account": "nečitelný účet",
   "unreadable achievement list": "nečitelný seznam achievementů",
   "GOG refused access to achievements ({}).": "GOG odmítl přístup k achievementům ({}).",
+  "Epic refused access to achievements.": "Epic odmítl přístup k achievementům.",
   "GOG refused the session: reconnect your account.": "GOG odmítl přihlášení: připojte svůj účet znovu.",
   "Response {} from GOG.": "Odpověď GOG: {}.",
   "GOG isn't responding ({}).": "GOG neodpovídá ({}).",
@@ -434,6 +436,7 @@
   "Too many games at once.": "Příliš mnoho her najednou.",
   "Data folder unreachable: {e}": "Datová složka není dostupná: {e}",
   "Duration refused: between one minute and 24 hours.": "Délka odmítnuta: od jedné minuty do 24 hodin.",
+  "Duration refused: the session would end in the future.": "Délka odmítnuta: relace by skončila v budoucnosti.",
   "This session no longer exists.": "Tato relace už neexistuje.",
   "unreadable response: {e}": "nečitelná odpověď: {e}",
   "response without “data”": "odpověď bez „data“",
@@ -951,5 +954,7 @@
   "Game not found: search again.": "Hra nenalezena: vyhledejte ji znovu.",
   "Can't open Steam: {e}": "Steam nelze otevřít: {e}",
   "response without publishedfiledetails": "odpověď bez publishedfiledetails",
-  "response {}": "odpověď {}"
+  "response {}": "odpověď {}",
+  "This point isn't on this game's map.": "Tento bod není na mapě této hry.",
+  "Ludex has no map for this game.": "Ludex pro tuto hru nemá mapu."
 }

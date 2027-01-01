@@ -1390,14 +1390,14 @@ button.stat:hover .stat__label svg { opacity: 1; }
 }
 .gmap--mini { height: 352px; touch-action: pan-y; }
 .gmap.is-dragged { cursor: grabbing; }
-.gmap__img { position: absolute; top: 0; left: 0; max-width: none; transform-origin: 0 0; transform: translate(var(--mx), var(--my)) scale(var(--ms)); pointer-events: none; }
+.gmap__layer { position: absolute; top: 0; left: 0; z-index: 1; transform-origin: 0 0; }
+.gmap.is-dragged .gmap__layer { will-change: translate; }
+.gmap__img { position: absolute; top: 0; left: 0; max-width: none; transform-origin: 0 0; transform: scale(var(--ms)); pointer-events: none; }
 .gmap--thin.is-far .gmap__img { filter: brightness(1.7); }
 .gmap__zone, .gmap__pt {
   position: absolute; top: 0; left: 0;
-  transform: translate(calc(var(--mx) + var(--px) * var(--mw)), calc(var(--my) + var(--py) * var(--mh))) translate(-50%, -50%);
+  transform: translate(calc(var(--px) * var(--mw)), calc(var(--py) * var(--mh))) translate(-50%, -50%);
 }
-.gmap.is-smooth :is(.gmap__img, .gmap__zone, .gmap__pt) { transition: transform var(--lx-dur-4) var(--lx-ease); }
-[data-motion="reduced"] .gmap.is-smooth :is(.gmap__img, .gmap__zone, .gmap__pt) { transition: none; }
 .gmap__zone { color: var(--lx-on-art); font-size: var(--lx-fs-xs); white-space: nowrap; text-shadow: 0 0 4px var(--lx-shadow), 0 0 4px var(--lx-shadow), 0 0 8px var(--lx-shadow); pointer-events: none; }
 .gmap.is-far .gmap__zone { display: none; }
 .gmap__pt {
@@ -1437,6 +1437,8 @@ button.stat:hover .stat__label svg { opacity: 1; }
 .gmap__zoom .btn-icon { font-size: var(--lx-fs-xl); background: var(--lx-control-bg); }
 .gmap__zoom .btn-icon:hover { background: var(--lx-control-hover); }
 .gmap__plan { position: absolute; top: var(--lx-space-3); left: var(--lx-space-3); z-index: 3; max-width: calc(100% - 2 * var(--lx-space-3)); background: var(--lx-control-bg); cursor: pointer; }
+.gmap.is-waiting :is(.gmap__img, .gmap__pt, .gmap__zone, .gmap__zoom, .gmap__empty) { visibility: hidden; }
+.gmap__wait { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--lx-space-3); padding: var(--lx-space-6); color: var(--lx-on-art); text-align: center; animation: fade-in var(--lx-dur-3) var(--lx-ease) var(--lx-dur-4) backwards; }
 .gmap__empty { position: absolute; inset: 0; display: grid; place-items: center; color: var(--lx-on-art); pointer-events: none; }
 .gmap-side { display: flex; flex-direction: column; min-width: 0; min-height: 0; padding: var(--lx-space-4) var(--lx-space-2) var(--lx-space-2); border-radius: var(--lx-radius-l); background: var(--lx-surface); }
 .gmap-side h3 { margin: 0; padding: 0 var(--lx-space-3); font-size: var(--lx-fs-xl); font-weight: var(--lx-weight-medium); line-height: 1.2; font-variant-numeric: tabular-nums; }

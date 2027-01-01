@@ -300,13 +300,13 @@ export default {
     diagConnected: "Ingelogd",
     diagOff: "Niet ingelogd",
     epicName: "Epic Games",
-    epicShort: "Optioneel. Toont je Epic-games die niet geïnstalleerd zijn.",
-    epicHelp: "Je logt in op de pagina van Epic zelf: Ludex ziet je wachtwoord nooit. Het bewaart alleen de tokens van Epic, versleuteld voor je Windows-account, en toont die nooit in de diagnose of de export. De games van je account verschijnen onder “Niet geïnstalleerd”; “Installeren” opent de Epic-launcher, die ze zelf downloadt.",
+    epicShort: "Optioneel. Toont je Epic-games die niet geïnstalleerd zijn en je Epic-prestaties.",
+    epicHelp: "Je logt in op de pagina van Epic zelf: Ludex ziet je wachtwoord nooit. Het bewaart alleen de tokens van Epic, versleuteld voor je Windows-account, en toont die nooit in de diagnose of de export. De games van je account verschijnen onder “Niet geïnstalleerd”; “Installeren” opent de Epic-launcher, die ze zelf downloadt. Prestaties van je geïnstalleerde games worden vanzelf afgevinkt. Epic biedt deze toegang niet officieel aan Ludex aan en kan die afsluiten: dan vink je ze zelf af.",
     epicConnect: "Inloggen bij Epic Games",
     epicShowWindow: "Epic-venster tonen",
     epicLoginOpen: "Bezig met inloggen, in het Epic-venster…",
     epicExpired: "Log opnieuw in: Epic heeft de bewaarde aanmelding geweigerd",
-    epicDisconnectHint: "Verwijdert de tokens en de lijst met games. Al geïnstalleerde games blijven staan.",
+    epicDisconnectHint: "Verwijdert de tokens, de lijst met games en de gelezen prestaties. Al geïnstalleerde games blijven staan.",
     epicSignedIn: "Ingelogd op je Epic Games-account",
     epicSignedOut: "Uitgelogd van je Epic Games-account",
     epicDiagName: "Epic Games-account",
@@ -466,6 +466,7 @@ export default {
       store: { name: "Catalogus van de Microsoft Store", sent: "Titels van games die niet op Steam staan, om een cover te vinden." },
       hltb: { name: "HowLongToBeat", sent: "Titels van games, voor de uitspeeltijd." },
       saves: { name: "Ludusavi-database met savegames (GitHub)", sent: "Niets: downloadt de lijst met locaties van savegames, hooguit één keer per week." },
+      maps: { name: "Afbeeldingen van de interactieve kaarten (GitHub)", sent: "Het Steam-nummer van de game en de naam van het level, als je een kaart voor het eerst opent. Nooit wat je hebt afgevinkt." },
       retro: {
         name: "Covers van libretro-thumbnails (GitHub)",
         sent: "De console van een geëmuleerde game, om de lijst met covers te lezen (hooguit één keer per maand), daarna de naam van de bijbehorende cover.",
@@ -483,7 +484,7 @@ export default {
       images: { name: "Afbeeldingen en videoclips van Steam, afbeeldingen van Microsoft Store en Epic", sent: "Het adres van elke getoonde afbeelding of clip, verder niets." },
       accounts: {
         name: "GOG- en Epic Games-accounts, Steam Web API-sleutel (optioneel, standaard uit)",
-        sent: "Alleen als je bent ingelogd of een sleutel hebt opgeslagen: de tokens van de winkel of de Steam-sleutel (versleuteld op deze pc), de Steam-account-ID en gamenummers, om niet-geïnstalleerde games te tonen; GOG-account: GOG-prestaties; Steam-sleutel: de best beoordeelde prestatiegidsen van een game.",
+        sent: "Alleen als je bent ingelogd of een sleutel hebt opgeslagen: de tokens van de winkel of de Steam-sleutel (versleuteld op deze pc), de Steam-account-ID en gamenummers, om niet-geïnstalleerde games te tonen; GOG- en Epic-account: accountnummer, voor de prestaties van geïnstalleerde games; Steam-sleutel: de best beoordeelde prestatiegidsen van een game.",
       },
     },
     servicesNote:

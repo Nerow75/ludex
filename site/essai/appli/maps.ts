@@ -17,6 +17,8 @@ interface MapFile {
 const FILES = Object.fromEntries(
   Object.entries(import.meta.glob<MapFile>("../../../src-tauri/src/game_maps/*.json", { eager: true, import: "default" })).map(([path, file]) => [path.replace(/^.*\/|\.json$/g, ""), file]),
 );
+const IMAGES = import.meta.glob<string>(["../../../src/maps/*.webp", "../../../src/maps/*/*.webp"], { eager: true, query: "?url&no-inline", import: "default" });
+const imageOf = (appid: string, plan: string) => IMAGES[`../../../src/maps/${appid}/${plan}.webp`] ?? IMAGES[`../../../src/maps/${appid}.webp`];
 /** Titres lus dans le tableau des droits : `| `367520.webp` | Hollow Knight | …`. */
 const TITLES = Object.fromEntries([...README.matchAll(/^\| `(\d+)(?:\.webp|\/)` \| ([^|]+) \|/gm)].map(([, id, title]) => [id, title]));
 
@@ -37,7 +39,7 @@ export function mapOf(game: Game, lang: DemoLang): GameMap | null {
     checked: file.checked,
     credit: file.credit,
     note: file.note?.[lang] ?? null,
-    plans: file.plans.map((plan) => ({ ...plan, name: plan.name[lang] })),
+    plans: file.plans.map((plan) => ({ ...plan, name: plan.name[lang], image: imageOf(game.platformId, plan.key) })),
     categories: file.categories.map(({ key, name }) => ({ key, name: name[lang] })),
     links: [
       ...file.categories.flatMap(({ achievement, key }) => (achievement ? [{ achievement, category: key, zone: null }] : [])),

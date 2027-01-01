@@ -209,7 +209,7 @@ export default {
     errorTitle: "無法使用展示櫃",
     errorText: "無法讀取成就。請重新掃描 (F5) 後再試一次",
     emptyTitle: "還沒有成就",
-    emptyText: "你啟動過的 Steam 遊戲成就，以及連結 GOG 帳戶後的 GOG 遊戲成就，都會顯示在這裡",
+    emptyText: "你啟動過的 Steam 遊戲成就，以及連結對應帳戶後的 GOG 或 Epic 遊戲成就，都會顯示在這裡",
     title: "展示櫃",
     unlocked: "已解鎖成就",
     progress: "進度",

@@ -107,6 +107,7 @@
   "Epic Games account": "Аккаунт Epic Games",
   "Owned Steam games": "Ваши игры Steam",
   "GOG achievements": "Достижения GOG",
+  "Epic achievements": "Достижения Epic",
   "Steam achievement guides": "Руководства по достижениям Steam",
   "Achievement lists": "Списки достижений",
   "Emulated game covers": "Обложки эмулируемых игр",
@@ -384,6 +385,7 @@
   "unreadable account": "не удалось прочитать аккаунт",
   "unreadable achievement list": "не удалось прочитать список достижений",
   "GOG refused access to achievements ({}).": "GOG отказал в доступе к достижениям ({}).",
+  "Epic refused access to achievements.": "Epic отказал в доступе к достижениям.",
   "GOG refused the session: reconnect your account.": "GOG отклонил вход: войдите в аккаунт снова.",
   "Response {} from GOG.": "GOG вернул ответ {}.",
   "GOG isn't responding ({}).": "GOG не отвечает ({}).",
@@ -437,6 +439,7 @@
   "Too many games at once.": "Слишком много игр за раз.",
   "Data folder unreachable: {e}": "Папка данных недоступна: {e}",
   "Duration refused: between one minute and 24 hours.": "Длительность не принята: от одной минуты до 24 часов.",
+  "Duration refused: the session would end in the future.": "Длительность не принята: сессия закончилась бы в будущем.",
   "This session no longer exists.": "Этой сессии больше нет.",
   "unreadable response: {e}": "не удалось прочитать ответ: {e}",
   "response without “data”": "ответ без «data»",
@@ -956,5 +959,7 @@
   "Game not found: search again.": "Игра не найдена: повторите поиск.",
   "Can't open Steam: {e}": "Не удалось открыть Steam: {e}",
   "response without publishedfiledetails": "ответ без publishedfiledetails",
-  "response {}": "ответ {}"
+  "response {}": "ответ {}",
+  "This point isn't on this game's map.": "Этой точки нет на карте этой игры.",
+  "Ludex has no map for this game.": "У Ludex нет карты для этой игры."
 }

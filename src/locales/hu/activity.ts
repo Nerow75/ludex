@@ -183,7 +183,7 @@ export default {
     longest: "Leghosszabb alkalom",
     fromTo: (day: string, from: string, to: string) => `${day}, ${from}–${to}`,
     achievements: (year: string) => `${yearIn(year)} feloldott teljesítmények`,
-    achievementsNote: "Az egész évben, a Steam és a GOG adatai szerint",
+    achievementsNote: "Az egész évben, a Steam, a GOG és az Epic adatai szerint",
     rarest: "A legritkább",
     perfect: (n: number) => `${num(n)} játék 100%-ra teljesítve`,
     facts: {
@@ -227,7 +227,7 @@ export default {
     hoursChart: "A Ludex által mért játékidő havonta",
     hoursEmpty: "A Ludex még nem mért egyetlen alkalmat sem: csak az indítók ideje ismert.",
     unlocks: "Teljesítmények havonta",
-    unlocksSource: (achievements: string) => `A Steam és a GOG által tárolt feloldási dátumok: ${achievements} 12 hónap alatt.`,
+    unlocksSource: (achievements: string) => `A Steam, a GOG és az Epic által tárolt feloldási dátumok: ${achievements} 12 hónap alatt.`,
     unlocksChart: "Feloldott teljesítmények havonta",
     top: "Legtöbbet játszott",
     topEmpty: "Nincs ismert játékidejű játék.",

@@ -27,6 +27,12 @@ Every request goes straight from your PC to the service, over HTTPS, without coo
 | --- | --- | --- |
 | `raw.githubusercontent.com` | At most once a week, after a scan | Nothing: downloads the [Ludusavi](https://github.com/mtkennerly/ludusavi-manifest) manifest; an unchanged manifest isn't downloaded again (`If-None-Match` with the tag GitHub gave) |
 
+### Interactive maps
+
+| Host | When | Sent |
+| --- | --- | --- |
+| `raw.githubusercontent.com` | When each map is first opened, then never again for that image (no redirects) | The address of the image in Ludex's repository: the game's Steam number and the level name. Neither the points nor what you ticked |
+
 ### Emulated game covers
 
 | Host | When | Sent |

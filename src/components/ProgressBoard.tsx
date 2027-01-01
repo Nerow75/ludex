@@ -38,6 +38,8 @@ function neighbour(status: Status, delta: number): Status | null {
   return next ?? null;
 }
 
+const CELL = { width: Infinity, height: 44 };
+
 /**
  * Section « Progression » : les jeux suivis, rangés en quatre colonnes par statut. Clavier :
  * Maj+← et Maj+→ passent le jeu au statut voisin, Suppr lui retire son statut. Manette : LT/RT.
@@ -51,7 +53,7 @@ export function ProgressBoard({ games, playing, openGame, play, setStatus }: Sec
   }, [games]);
   const total = [...columns.values()].reduce((n, list) => n + list.length, 0);
   const habits = useHabits(playing);
-  const { shown, more, showAtLeast } = useGrowing(Math.max(...[...columns.values()].map((list) => list.length)), 60);
+  const { shown, more, showAtLeast } = useGrowing(Math.max(...[...columns.values()].map((list) => list.length)), 60, CELL);
 
   // Le focus suit le jeu dans sa nouvelle colonne (l'ancien bouton disparaît au changement).
   const follow = useRef<string | null>(null);

@@ -302,13 +302,13 @@ export default {
     diagConnected: "Přihlášeno",
     diagOff: "Nepřihlášeno",
     epicName: "Epic Games",
-    epicShort: "Nepovinné. Ukáže vaše nenainstalované hry z Epicu.",
-    epicHelp: "Přihlašujete se přímo na stránce Epicu: Ludex vaše heslo nikdy nevidí. Uchovává jen tokeny Epicu, zašifrované pro váš účet Windows, a nikdy je neukazuje v Diagnostice ani v exportu. Hry z vašeho účtu se objeví v sekci „Nenainstalované“; „Nainstalovat“ otevře launcher Epic, který je sám stáhne.",
+    epicShort: "Nepovinné. Ukáže vaše nenainstalované hry z Epicu a vaše achievementy z Epicu.",
+    epicHelp: "Přihlašujete se přímo na stránce Epicu: Ludex vaše heslo nikdy nevidí. Uchovává jen tokeny Epicu, zašifrované pro váš účet Windows, a nikdy je neukazuje v Diagnostice ani v exportu. Hry z vašeho účtu se objeví v sekci „Nenainstalované“; „Nainstalovat“ otevře launcher Epic, který je sám stáhne. Achievementy nainstalovaných her se zaškrtávají samy. Epic tento přístup Ludexu oficiálně nenabízí a může ho zrušit: pak byste je zaškrtávali ručně.",
     epicConnect: "Přihlásit se k Epic Games",
     epicShowWindow: "Zobrazit okno Epicu",
     epicLoginOpen: "Probíhá přihlašování v okně Epicu…",
     epicExpired: "Přihlaste se znovu: Epic odmítl uložené přihlášení",
-    epicDisconnectHint: "Smaže tokeny a seznam her. Už nainstalované hry zůstanou.",
+    epicDisconnectHint: "Smaže tokeny, seznam her i načtené achievementy. Už nainstalované hry zůstanou.",
     epicSignedIn: "Účet Epic Games přihlášen",
     epicSignedOut: "Účet Epic Games odhlášen",
     epicDiagName: "Účet Epic Games",
@@ -468,6 +468,7 @@ export default {
       store: { name: "Katalog Microsoft Store", sent: "Názvy her, které nejsou na Steamu, kvůli nalezení obalu." },
       hltb: { name: "HowLongToBeat", sent: "Názvy her, kvůli délce hry." },
       saves: { name: "Databáze uložených pozic Ludusavi (GitHub)", sent: "Nic: stáhne se seznam umístění uložených pozic, nejvýše jednou týdně." },
+      maps: { name: "Obrázky interaktivních map (GitHub)", sent: "Číslo hry ve Steamu a název úrovně při prvním otevření mapy. Nikdy to, co jste odškrtli." },
       retro: {
         name: "Obaly libretro-thumbnails (GitHub)",
         sent: "Konzole emulované hry, kvůli načtení jejího seznamu obalů (nejvýše jednou měsíčně), a pak název odpovídajícího obalu.",
@@ -485,7 +486,7 @@ export default {
       images: { name: "Obrázky a videoklipy ze Steamu, obrázky z Microsoft Storu a Epicu", sent: "Adresa každého zobrazeného obrázku nebo klipu, nic víc." },
       accounts: {
         name: "Účty GOG a Epic Games, klíč Steam Web API (nepovinné, ve výchozím stavu vypnuté)",
-        sent: "Jen s připojeným účtem nebo uloženým klíčem: tokeny obchodu nebo klíč Steamu (na tomto PC zašifrované), ID účtu Steam a čísla her, kvůli výpisu nenainstalovaných her; účet GOG: achievementy z GOG; klíč Steamu: nejlépe hodnocené návody na achievementy dané hry.",
+        sent: "Jen s připojeným účtem nebo uloženým klíčem: tokeny obchodu nebo klíč Steamu (na tomto PC zašifrované), ID účtu Steam a čísla her, kvůli výpisu nenainstalovaných her; účty GOG a Epic: číslo účtu, kvůli achievementům nainstalovaných her; klíč Steamu: nejlépe hodnocené návody na achievementy dané hry.",
       },
     },
     servicesNote:

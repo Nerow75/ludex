@@ -52,6 +52,7 @@ mod launch_args;
 mod library;
 mod local_owned;
 mod logfile;
+mod map_images;
 mod map_saves;
 mod metadata;
 mod net;
@@ -3198,6 +3199,13 @@ fn serve_clip(state: &AppState, id: &str, range: Option<&str>) -> Response<Vec<u
     file.map_or_else(not_found, |(file, format)| serve_video(&file, format.mime(), range))
 }
 
+/// Sert l'image d'une carte interactive, téléchargée à sa première ouverture.
+fn serve_map<R: Runtime>(app: &tauri::AppHandle<R>, rest: &str, if_none_match: Option<&str>) -> Response<Vec<u8>> {
+    let Some(state) = app.try_state::<AppState>().filter(|s| !relocate::unavailable(s)) else { return not_found() };
+    let Some(root) = lock(&state.images).ok().map(|images| images.root().to_path_buf()) else { return not_found() };
+    map_images::file(&root, rest).map_or_else(not_found, |f| serve_file(&f, if_none_match, |f| read_art(f, "map")))
+}
+
 fn serve_edition(id: &str) -> Response<Vec<u8>> {
     let Some((bytes, mime)) = editions::image(id) else { return not_found() };
     Response::builder()
@@ -3382,6 +3390,8 @@ pub fn run() {
                 } else if let Some(which) = path.strip_prefix("/profile/") {
                     let file = app.try_state::<AppState>().and_then(|s| profile::file(&s.data_dir, which));
                     file.map_or_else(not_found, |f| serve_file(&f, if_none_match.as_deref(), |f| read_art(f, "cover")))
+                } else if let Some(rest) = path.strip_prefix("/map/") {
+                    serve_map(&app, rest, if_none_match.as_deref())
                 } else if let Some(id) = path.strip_prefix("/edition/") {
                     serve_edition(id)
                 } else {

@@ -181,7 +181,7 @@ export default {
     longest: "Längsta spelpass",
     fromTo: (day: string, from: string, to: string) => `${day}, kl. ${from} till ${to}`,
     achievements: (year: string) => `Upplåsta prestationer ${year}`,
-    achievementsNote: "Under hela året, från Steam och GOG",
+    achievementsNote: "Under hela året, från Steam, GOG och Epic",
     rarest: "Mest sällsynt",
     perfect: (n: number) => `${num(n)} spel ${pl(n, { one: "klarat", other: "klarade" })} till 100 %`,
     facts: {
@@ -225,7 +225,7 @@ export default {
     hoursChart: "Speltid registrerad av Ludex per månad",
     hoursEmpty: "Inga spelpass registrerade av Ludex än: bara tiderna från launchers är kända.",
     unlocks: "Prestationer per månad",
-    unlocksSource: (achievements: string) => `Upplåsningsdatum sparade av Steam och GOG: ${achievements} på 12 månader.`,
+    unlocksSource: (achievements: string) => `Upplåsningsdatum sparade av Steam, GOG och Epic: ${achievements} på 12 månader.`,
     unlocksChart: "Upplåsta prestationer per månad",
     top: "Mest spelade",
     topEmpty: "Inga spel med känd speltid.",

@@ -134,6 +134,7 @@ export default {
     notDetected: "未検出",
   },
   bar: {
+    allLaunchers: "すべてのランチャーに戻る",
     results: "検索結果",
     renameLabel: (name: string) => `「${name}」の新しい名前`,
     steamCollection: "Steamから読み込んだコレクション（変更はSteamでのみ可能）",

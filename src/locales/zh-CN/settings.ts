@@ -299,13 +299,13 @@ export default {
     diagConnected: "已登录",
     diagOff: "未登录",
     epicName: "Epic Games",
-    epicShort: "可选。显示尚未安装的 Epic 游戏。",
-    epicHelp: "登录在 Epic 自己的页面上进行：Ludex 绝不会看到你的密码。它只保存 Epic 的令牌（使用你的 Windows 账户加密），并且绝不会在诊断或导出中显示它们。你账户中的游戏会显示在“未安装”中；点击“安装”会打开 Epic 启动器，由它自行下载。",
+    epicShort: "可选。显示尚未安装的 Epic 游戏和你的 Epic 成就。",
+    epicHelp: "登录在 Epic 自己的页面上进行：Ludex 绝不会看到你的密码。它只保存 Epic 的令牌（使用你的 Windows 账户加密），并且绝不会在诊断或导出中显示它们。你账户中的游戏会显示在“未安装”中；点击“安装”会打开 Epic 启动器，由它自行下载。已安装游戏的成就会自动勾选。Epic 并未正式向 Ludex 提供此访问权限，随时可能关闭：届时你需要手动勾选。",
     epicConnect: "登录 Epic Games",
     epicShowWindow: "显示 Epic 窗口",
     epicLoginOpen: "正在 Epic 窗口中登录…",
     epicExpired: "请重新登录：Epic 拒绝了已保存的登录信息",
-    epicDisconnectHint: "删除令牌和游戏列表。已安装的游戏会保留。",
+    epicDisconnectHint: "删除令牌、游戏列表和已读取的成就。已安装的游戏会保留。",
     epicSignedIn: "已登录 Epic Games 账户",
     epicSignedOut: "已退出 Epic Games 账户",
     epicDiagName: "Epic Games 账户",
@@ -465,6 +465,7 @@ export default {
       store: { name: "Microsoft Store 目录", sent: "不在 Steam 上的游戏的名称，用于查找封面。" },
       hltb: { name: "HowLongToBeat", sent: "游戏名称，用于获取通关时长。" },
       saves: { name: "Ludusavi 存档数据库 (GitHub)", sent: "不发送任何内容：下载存档位置列表，每周最多一次。" },
+      maps: { name: "互动地图图片 (GitHub)", sent: "首次打开地图时发送游戏的 Steam 编号和关卡名称。绝不发送你勾选的内容。" },
       retro: {
         name: "libretro-thumbnails 封面 (GitHub)",
         sent: "模拟器游戏所属的主机，用于读取其封面列表（每月最多一次），然后是匹配封面的名称。",
@@ -482,7 +483,7 @@ export default {
       images: { name: "Steam 图片和视频片段、Microsoft Store 和 Epic 图片", sent: "所显示的每张图片或每个片段的地址，仅此而已。" },
       accounts: {
         name: "GOG 和 Epic Games 账户、Steam Web API 密钥（可选，默认关闭）",
-        sent: "仅在登录账户或保存密钥后：商店的令牌或 Steam 密钥（在这台电脑上加密保存）、Steam 账户 ID 和游戏编号，用于列出未安装的游戏；GOG 账户：GOG 成就；Steam 密钥：游戏评分最高的成就指南。",
+        sent: "仅在登录账户或保存密钥后：商店的令牌或 Steam 密钥（在这台电脑上加密保存）、Steam 账户 ID 和游戏编号，用于列出未安装的游戏；GOG 和 Epic 账户：账户编号，用于获取已安装游戏的成就；Steam 密钥：游戏评分最高的成就指南。",
       },
     },
     servicesNote:

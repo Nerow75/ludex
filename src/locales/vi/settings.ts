@@ -299,13 +299,13 @@ export default {
     diagConnected: "Đã đăng nhập",
     diagOff: "Chưa đăng nhập",
     epicName: "Epic Games",
-    epicShort: "Không bắt buộc. Hiện những game Epic bạn chưa cài.",
-    epicHelp: "Bạn đăng nhập ngay trên trang của Epic: Ludex không bao giờ thấy mật khẩu của bạn. Ludex chỉ giữ token của Epic, đã mã hóa cho tài khoản Windows của bạn, và không bao giờ hiện token trong phần Chẩn đoán hay tệp xuất. Các game trong tài khoản xuất hiện ở “Chưa cài”; nút “Cài game” mở launcher Epic để launcher tự tải xuống.",
+    epicShort: "Không bắt buộc. Hiện những game Epic bạn chưa cài và thành tựu Epic của bạn.",
+    epicHelp: "Bạn đăng nhập ngay trên trang của Epic: Ludex không bao giờ thấy mật khẩu của bạn. Ludex chỉ giữ token của Epic, đã mã hóa cho tài khoản Windows của bạn, và không bao giờ hiện token trong phần Chẩn đoán hay tệp xuất. Các game trong tài khoản xuất hiện ở “Chưa cài”; nút “Cài game” mở launcher Epic để launcher tự tải xuống. Thành tựu của các game đã cài sẽ tự được đánh dấu. Epic không chính thức cung cấp quyền xem này cho Ludex và có thể chặn: khi đó bạn sẽ tự đánh dấu.",
     epicConnect: "Đăng nhập Epic Games",
     epicShowWindow: "Hiện cửa sổ Epic",
     epicLoginOpen: "Đang đăng nhập trong cửa sổ Epic…",
     epicExpired: "Hãy đăng nhập lại: Epic đã từ chối phiên đăng nhập đã lưu",
-    epicDisconnectHint: "Xóa token và danh sách game. Game đã cài vẫn còn nguyên.",
+    epicDisconnectHint: "Xóa token, danh sách game và các thành tựu đã đọc. Game đã cài vẫn còn nguyên.",
     epicSignedIn: "Đã đăng nhập tài khoản Epic Games",
     epicSignedOut: "Đã đăng xuất tài khoản Epic Games",
     epicDiagName: "Tài khoản Epic Games",
@@ -465,6 +465,7 @@ export default {
       store: { name: "Danh mục Microsoft Store", sent: "Tên những game không có trên Steam, để tìm ảnh bìa." },
       hltb: { name: "HowLongToBeat", sent: "Tên game, để lấy thời gian phá đảo." },
       saves: { name: "Cơ sở dữ liệu bản lưu Ludusavi (GitHub)", sent: "Không gửi gì: tải danh sách vị trí bản lưu, nhiều nhất mỗi tuần một lần." },
+      maps: { name: "Hình ảnh bản đồ tương tác (GitHub)", sent: "Số Steam của trò chơi và tên màn chơi, khi mở bản đồ lần đầu. Không bao giờ gửi những gì bạn đã đánh dấu." },
       retro: {
         name: "Ảnh bìa libretro-thumbnails (GitHub)",
         sent: "Hệ máy của game giả lập, để đọc danh sách ảnh bìa (nhiều nhất mỗi tháng một lần), sau đó là tên ảnh bìa phù hợp.",
@@ -482,7 +483,7 @@ export default {
       images: { name: "Hình ảnh và đoạn video của Steam, hình ảnh của Microsoft Store và Epic", sent: "Địa chỉ của từng hình ảnh hoặc đoạn video hiển thị, ngoài ra không có gì khác." },
       accounts: {
         name: "Tài khoản GOG và Epic Games, khóa Steam Web API (không bắt buộc, mặc định tắt)",
-        sent: "Chỉ khi đã đăng nhập tài khoản hoặc đã lưu khóa: token của cửa hàng hoặc khóa Steam (được mã hóa trên PC này), ID tài khoản Steam và mã số game, để liệt kê game chưa cài; tài khoản GOG: thành tựu GOG; khóa Steam: các hướng dẫn thành tựu được đánh giá cao nhất của game.",
+        sent: "Chỉ khi đã đăng nhập tài khoản hoặc đã lưu khóa: token của cửa hàng hoặc khóa Steam (được mã hóa trên PC này), ID tài khoản Steam và mã số game, để liệt kê game chưa cài; tài khoản GOG và Epic: số tài khoản, để lấy thành tựu của game đã cài; khóa Steam: các hướng dẫn thành tựu được đánh giá cao nhất của game.",
       },
     },
     servicesNote:

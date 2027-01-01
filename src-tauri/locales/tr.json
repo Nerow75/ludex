@@ -107,6 +107,7 @@
   "Epic Games account": "Epic Games hesabı",
   "Owned Steam games": "Sahip olunan Steam oyunları",
   "GOG achievements": "GOG başarımları",
+  "Epic achievements": "Epic başarımları",
   "Steam achievement guides": "Steam başarım rehberleri",
   "Achievement lists": "Başarım listeleri",
   "Emulated game covers": "Emülatör oyunlarının kapakları",
@@ -369,6 +370,7 @@
   "unreadable account": "hesap okunamıyor",
   "unreadable achievement list": "başarım listesi okunamıyor",
   "GOG refused access to achievements ({}).": "GOG başarımlara erişimi reddetti ({}).",
+  "Epic refused access to achievements.": "Epic başarımlara erişimi reddetti.",
   "GOG refused the session: reconnect your account.": "GOG oturumu reddetti: hesabınızda yeniden oturum açın.",
   "Response {} from GOG.": "GOG yanıtı: {}.",
   "GOG isn't responding ({}).": "GOG yanıt vermiyor ({}).",
@@ -422,6 +424,7 @@
   "Too many games at once.": "Aynı anda çok fazla oyun.",
   "Data folder unreachable: {e}": "Veri klasörüne ulaşılamıyor: {e}",
   "Duration refused: between one minute and 24 hours.": "Süre reddedildi: bir dakika ile 24 saat arasında olmalı.",
+  "Duration refused: the session would end in the future.": "Süre reddedildi: oturum gelecekte bitmiş olurdu.",
   "This session no longer exists.": "Bu oturum artık yok.",
   "unreadable response: {e}": "yanıt okunamıyor: {e}",
   "response without “data”": "yanıtta “data” yok",
@@ -911,5 +914,7 @@
   "Game not found: search again.": "Oyun bulunamadı: yeniden arayın.",
   "Can't open Steam: {e}": "Steam açılamıyor: {e}",
   "response without publishedfiledetails": "yanıtta publishedfiledetails yok",
-  "response {}": "yanıt {}"
+  "response {}": "yanıt {}",
+  "This point isn't on this game's map.": "Bu nokta bu oyunun haritasında yok.",
+  "Ludex has no map for this game.": "Ludex'te bu oyun için harita yok."
 }

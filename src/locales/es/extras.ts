@@ -213,7 +213,7 @@ export default {
     errorTitle: "Vitrina no disponible",
     errorText: "No se pudieron leer los logros. Inténtalo de nuevo después de volver a escanear (F5)",
     emptyTitle: "Aún no hay logros",
-    emptyText: "Los logros de los juegos de Steam que hayas iniciado, y los de los juegos de GOG con tu cuenta de GOG conectada, aparecerán aquí",
+    emptyText: "Los logros de los juegos de Steam que hayas iniciado, y los de los juegos de GOG o Epic con su cuenta conectada, aparecerán aquí",
     title: "Vitrina",
     unlocked: "Logros desbloqueados",
     progress: "Progreso",

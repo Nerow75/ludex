@@ -181,7 +181,7 @@ export default {
     longest: "Langste sessie",
     fromTo: (day: string, from: string, to: string) => `${day}, van ${from} tot ${to}`,
     achievements: (year: string) => `Prestaties ontgrendeld in ${year}`,
-    achievementsNote: "Het hele jaar door, volgens Steam en GOG",
+    achievementsNote: "Het hele jaar door, volgens Steam, GOG en Epic",
     rarest: "Zeldzaamste",
     perfect: (n: number) => `${count(n, "game", "games")} op 100% voltooid`,
     facts: {
@@ -225,7 +225,7 @@ export default {
     hoursChart: "Speeltijd per maand, bijgehouden door Ludex",
     hoursEmpty: "Nog geen sessies bijgehouden door Ludex: alleen de tijden van de launchers zijn bekend.",
     unlocks: "Prestaties per maand",
-    unlocksSource: (achievements: string) => `Datums van ontgrendeling volgens Steam en GOG: ${achievements} in 12 maanden.`,
+    unlocksSource: (achievements: string) => `Datums van ontgrendeling volgens Steam, GOG en Epic: ${achievements} in 12 maanden.`,
     unlocksChart: "Ontgrendelde prestaties per maand",
     top: "Meest gespeeld",
     topEmpty: "Geen games met bekende speeltijd.",

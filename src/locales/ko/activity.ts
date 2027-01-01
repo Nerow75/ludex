@@ -180,7 +180,7 @@ export default {
     longest: "가장 긴 세션",
     fromTo: (day: string, from: string, to: string) => `${day}, ${from} ~ ${to}`,
     achievements: (year: string) => `${year}년에 달성한 도전 과제`,
-    achievementsNote: "한 해 전체, Steam 및 GOG 기준",
+    achievementsNote: "한 해 전체, Steam, GOG 및 Epic 기준",
     rarest: "가장 희귀한 도전 과제",
     perfect: (n: number) => `100% 달성 게임 ${num(n)}개`,
     facts: {
@@ -224,7 +224,7 @@ export default {
     hoursChart: "Ludex가 기록한 월별 플레이 시간",
     hoursEmpty: "아직 Ludex가 기록한 세션이 없어 런처의 플레이 시간만 알 수 있습니다.",
     unlocks: "월별 도전 과제",
-    unlocksSource: (achievements: string) => `Steam과 GOG에 저장된 달성 날짜 기준: 12개월간 ${achievements}.`,
+    unlocksSource: (achievements: string) => `Steam, GOG, Epic에 저장된 달성 날짜 기준: 12개월간 ${achievements}.`,
     unlocksChart: "월별 달성한 도전 과제",
     top: "가장 많이 플레이한 게임",
     topEmpty: "플레이 시간이 확인된 게임이 없습니다.",

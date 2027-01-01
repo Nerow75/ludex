@@ -300,13 +300,13 @@ export default {
     diagConnected: "Accesso effettuato",
     diagOff: "Accesso non effettuato",
     epicName: "Epic Games",
-    epicShort: "Facoltativo. Mostra i tuoi giochi di Epic non installati.",
-    epicHelp: "L'accesso avviene sulla pagina di Epic: Ludex non vede mai la tua password. Conserva solo i token di Epic, criptati per il tuo account Windows, e non li mostra mai nella Diagnostica né nell'esportazione. I giochi del tuo account compaiono in «Non installati»; «Installa» apre il launcher di Epic, che li scarica da solo.",
+    epicShort: "Facoltativo. Mostra i tuoi giochi di Epic non installati e i tuoi achievement di Epic.",
+    epicHelp: "L'accesso avviene sulla pagina di Epic: Ludex non vede mai la tua password. Conserva solo i token di Epic, criptati per il tuo account Windows, e non li mostra mai nella Diagnostica né nell'esportazione. I giochi del tuo account compaiono in «Non installati»; «Installa» apre il launcher di Epic, che li scarica da solo. Gli achievement dei giochi installati si spuntano da soli. Epic non offre ufficialmente questo accesso a Ludex e può interromperlo: in quel caso li spunteresti a mano.",
     epicConnect: "Accedi a Epic Games",
     epicShowWindow: "Mostra la finestra di Epic",
     epicLoginOpen: "Accesso in corso, nella finestra di Epic…",
     epicExpired: "Accedi di nuovo: Epic ha rifiutato l'accesso salvato",
-    epicDisconnectHint: "Elimina i token e l'elenco dei giochi. I giochi già installati restano.",
+    epicDisconnectHint: "Elimina i token, l'elenco dei giochi e gli achievement letti. I giochi già installati restano.",
     epicSignedIn: "Accesso all'account Epic Games effettuato",
     epicSignedOut: "Disconnesso dall'account Epic Games",
     epicDiagName: "Account Epic Games",
@@ -466,6 +466,7 @@ export default {
       store: { name: "Catalogo del Microsoft Store", sent: "Titoli dei giochi che non sono su Steam, per trovare una copertina." },
       hltb: { name: "HowLongToBeat", sent: "Titoli dei giochi, per la durata." },
       saves: { name: "Database dei salvataggi Ludusavi (GitHub)", sent: "Niente: scarica l'elenco delle posizioni dei salvataggi, al massimo una volta a settimana." },
+      maps: { name: "Immagini delle mappe interattive (GitHub)", sent: "Numero Steam del gioco e nome del livello, alla prima apertura di una mappa. Mai quello che hai spuntato." },
       retro: {
         name: "Copertine di libretro-thumbnails (GitHub)",
         sent: "La console di un gioco emulato, per leggere il suo elenco di copertine (al massimo una volta al mese), poi il nome della copertina corrispondente.",
@@ -483,7 +484,7 @@ export default {
       images: { name: "Immagini e clip video di Steam, immagini di Microsoft Store ed Epic", sent: "L'indirizzo di ogni immagine o clip mostrata, nient'altro." },
       accounts: {
         name: "Account GOG ed Epic Games, chiave API Web di Steam (facoltativi, disattivati in partenza)",
-        sent: "Solo con un account collegato o una chiave salvata: i token del negozio o la chiave di Steam (criptati su questo PC), l'ID dell'account di Steam e i numeri dei giochi, per elencare i giochi non installati; account GOG: achievement di GOG; chiave di Steam: le guide agli achievement più votate di un gioco.",
+        sent: "Solo con un account collegato o una chiave salvata: i token del negozio o la chiave di Steam (criptati su questo PC), l'ID dell'account di Steam e i numeri dei giochi, per elencare i giochi non installati; account GOG ed Epic: numero dell'account, per gli achievement dei giochi installati; chiave di Steam: le guide agli achievement più votate di un gioco.",
       },
     },
     servicesNote:

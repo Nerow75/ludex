@@ -17,6 +17,8 @@ crate-type = ["staticlib", "cdylib", "rlib"]
 
 [build-dependencies]
 tauri-build = { version = "2", features = [] }
+# Empreinte des images de cartes : déjà dans l'arbre par `ureq`.
+ring = "0.17"
 
 [dependencies]
 ludex-tr = { path = "tr-macro" }

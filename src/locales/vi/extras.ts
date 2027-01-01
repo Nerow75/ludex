@@ -212,7 +212,7 @@ export default {
     errorTitle: "Không xem được tủ trưng bày",
     errorText: "Không đọc được thành tựu. Hãy thử lại sau khi quét lại (F5)",
     emptyTitle: "Chưa có thành tựu nào",
-    emptyText: "Thành tựu của những game Steam bạn đã mở, và của game GOG khi đã đăng nhập tài khoản GOG, sẽ hiện ở đây",
+    emptyText: "Thành tựu của những game Steam bạn đã mở, và của game GOG hoặc Epic khi đã đăng nhập tài khoản tương ứng, sẽ hiện ở đây",
     title: "Tủ trưng bày",
     unlocked: "Thành tựu đã mở khóa",
     progress: "Tiến độ",

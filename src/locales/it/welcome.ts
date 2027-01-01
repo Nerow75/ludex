@@ -74,7 +74,7 @@ export default {
     points: {
       home: { title: "La tua home", body: "Ludex ti propone un gioco per stasera, quelli da riprendere e quelli che aspettano ancora." },
       search: { title: "Basta scrivere", body: "Scrivi il nome di un gioco da qualsiasi punto, poi premi Invio per giocare." },
-      menu: { title: "È tutto a sinistra", body: "Ogni voce ha le sue schede in cima alla pagina. Le tue collezioni sono subito sotto." },
+      menu: { title: "È tutto a sinistra", body: "La voce aperta mostra le sue schermate come piccole icone. Le tue collezioni sono subito sotto." },
       grid: { title: "Un clic apre la scheda", body: "Passa su una copertina per giocare subito, clic destro per tutte le azioni." },
       filters: { title: "Ordina a modo tuo", body: "Per launcher a sinistra, per genere, atmosfera o voto con «Filtri»." },
       add: { title: "Manca un gioco?", body: "Il pulsante Aggiungi accetta una cartella, un eseguibile o un collegamento." },

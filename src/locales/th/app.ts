@@ -134,6 +134,7 @@ export default {
     notDetected: "ไม่พบ",
   },
   bar: {
+    allLaunchers: "กลับไปที่ลันเชอร์ทั้งหมด",
     results: "ผลการค้นหา",
     renameLabel: (name: string) => `ชื่อใหม่ของ “${name}”`,
     steamCollection: "คอลเลกชันที่อ่านจาก Steam แก้ไขได้ใน Steam เท่านั้น",

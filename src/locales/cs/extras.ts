@@ -217,7 +217,7 @@ export default {
     errorTitle: "Vitrína není k dispozici",
     errorText: "Achievementy se nepodařilo načíst. Zkuste to po novém prohledání (F5)",
     emptyTitle: "Zatím žádné achievementy",
-    emptyText: "Tady se objeví achievementy z her, které jste spustili na Steamu, a po připojení účtu GOG i z her GOG",
+    emptyText: "Tady se objeví achievementy z her, které jste spustili na Steamu, a po připojení účtu GOG nebo Epic i z jejich her",
     title: "Vitrína",
     unlocked: "Odemčené achievementy",
     progress: "Postup",

@@ -134,6 +134,7 @@ export default {
     notDetected: "감지되지 않음",
   },
   bar: {
+    allLaunchers: "모든 런처로 돌아가기",
     results: "검색 결과",
     renameLabel: (name: string) => `“${name}”의 새 이름`,
     steamCollection: "Steam에서 읽어 온 모음집으로, Steam에서만 수정할 수 있습니다",

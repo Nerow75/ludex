@@ -32,10 +32,18 @@ type Described = Pick<Game, "details">;
 
 const wanted = (g: Game) => !g.hidden && !g.isTool;
 
-export function traitsOf(game: Described): string[] {
+const NO_TRAITS: readonly string[] = [];
+const traits = new WeakMap<object, readonly string[]>();
+
+export function traitsOf(game: Described): readonly string[] {
   const d = game.details;
-  if (!d) return [];
-  return [...new Set([...d.genres.map((g) => `genre:${g}`), ...d.tags.slice(0, TAG_LIMIT).map((x) => `tag:${x}`), ...d.moods.map((m) => `mood:${m}`), ...d.developers.map((x) => `studio:${x}`)])];
+  if (!d) return NO_TRAITS;
+  let known = traits.get(d);
+  if (!known) {
+    known = [...new Set([...d.genres.map((g) => `genre:${g}`), ...d.tags.slice(0, TAG_LIMIT).map((x) => `tag:${x}`), ...d.moods.map((m) => `mood:${m}`), ...d.developers.map((x) => `studio:${x}`)])];
+    traits.set(d, known);
+  }
+  return known;
 }
 
 export function likingOf(game: Game, now: number): number {
@@ -78,20 +86,40 @@ export function readTaste(games: readonly Game[], now = Math.floor(Date.now() / 
   return { weights, rarity, loved, known: loved.some((g) => g.details !== null) };
 }
 
+const tastes = new WeakMap<readonly Game[], Taste>();
+
+export function tasteOf(games: readonly Game[]): Taste {
+  let known = tastes.get(games);
+  if (!known) tastes.set(games, (known = readTaste(games)));
+  return known;
+}
+
 export function affinity(game: Described, taste: Taste): number {
   const traits = traitsOf(game);
   if (!traits.length) return 0;
   return traits.reduce((sum, x) => sum + (taste.weights.get(x) ?? 0), 0) / Math.sqrt(traits.length);
 }
 
+const lengths = new WeakMap<ReadonlyMap<string, number>, WeakMap<readonly string[], number>>();
+
+function lengthOf(all: readonly string[], rarity: ReadonlyMap<string, number>): number {
+  let known = lengths.get(rarity);
+  if (!known) lengths.set(rarity, (known = new WeakMap()));
+  let length = known.get(all);
+  if (length === undefined) {
+    length = Math.sqrt(all.reduce((sum, x) => sum + (rarity.get(x) ?? 1) ** 2, 0));
+    known.set(all, length);
+  }
+  return length;
+}
+
 export function likeness(a: Described, b: Described, rarity: ReadonlyMap<string, number>): number {
   const mine = traitsOf(a);
-  const theirs = new Set(traitsOf(b));
-  if (!mine.length || !theirs.size) return 0;
-  const square = (x: string) => (rarity.get(x) ?? 1) ** 2;
-  const total = (all: Iterable<string>) => Math.sqrt([...all].reduce((sum, x) => sum + square(x), 0));
-  const shared = mine.filter((x) => theirs.has(x)).reduce((sum, x) => sum + square(x), 0);
-  return shared / (total(mine) * total(theirs));
+  const theirs = traitsOf(b);
+  if (!mine.length || !theirs.length) return 0;
+  let shared = 0;
+  for (const x of mine) if (theirs.includes(x)) shared += (rarity.get(x) ?? 1) ** 2;
+  return shared && shared / (lengthOf(mine, rarity) * lengthOf(theirs, rarity));
 }
 
 export function reasonFor(game: Game, taste: Taste): SuggestionReason {

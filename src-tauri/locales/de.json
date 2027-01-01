@@ -107,6 +107,7 @@
   "Epic Games account": "Epic-Games-Konto",
   "Owned Steam games": "Steam-Spiele im Besitz",
   "GOG achievements": "GOG-Errungenschaften",
+  "Epic achievements": "Epic-Errungenschaften",
   "Steam achievement guides": "Steam-Guides zu Errungenschaften",
   "Achievement lists": "Listen von Errungenschaften",
   "Emulated game covers": "Cover emulierter Spiele",
@@ -369,6 +370,7 @@
   "unreadable account": "Konto nicht lesbar",
   "unreadable achievement list": "Liste der Errungenschaften nicht lesbar",
   "GOG refused access to achievements ({}).": "GOG hat den Zugriff auf Errungenschaften abgelehnt ({}).",
+  "Epic refused access to achievements.": "Epic hat den Zugriff auf Errungenschaften abgelehnt.",
   "GOG refused the session: reconnect your account.": "GOG hat die Sitzung abgelehnt: Melde dich erneut an.",
   "Response {} from GOG.": "Antwort {} von GOG.",
   "GOG isn't responding ({}).": "GOG antwortet nicht ({}).",
@@ -422,6 +424,7 @@
   "Too many games at once.": "Zu viele Spiele auf einmal.",
   "Data folder unreachable: {e}": "Datenordner nicht erreichbar: {e}",
   "Duration refused: between one minute and 24 hours.": "Dauer abgelehnt: zwischen einer Minute und 24 Stunden.",
+  "Duration refused: the session would end in the future.": "Dauer abgelehnt: Die Session würde in der Zukunft enden.",
   "This session no longer exists.": "Diese Session gibt es nicht mehr.",
   "unreadable response: {e}": "Antwort nicht lesbar: {e}",
   "response without “data”": "Antwort ohne „data“",
@@ -911,5 +914,7 @@
   "Game not found: search again.": "Spiel nicht gefunden: Such noch einmal.",
   "Can't open Steam: {e}": "Steam konnte nicht geöffnet werden: {e}",
   "response without publishedfiledetails": "Antwort ohne publishedfiledetails",
-  "response {}": "Antwort {}"
+  "response {}": "Antwort {}",
+  "This point isn't on this game's map.": "Dieser Punkt ist nicht auf der Karte dieses Spiels.",
+  "Ludex has no map for this game.": "Ludex hat keine Karte für dieses Spiel."
 }

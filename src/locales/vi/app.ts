@@ -134,6 +134,7 @@ export default {
     notDetected: "không phát hiện",
   },
   bar: {
+    allLaunchers: "Quay lại tất cả launcher",
     results: "Kết quả",
     renameLabel: (name: string) => `Tên mới cho “${name}”`,
     steamCollection: "Bộ sưu tập đọc từ Steam, chỉ sửa được trong Steam",

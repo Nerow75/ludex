@@ -45,6 +45,7 @@ static class Outil
     [DllImport("user32.dll")] static extern bool GetWindowRect(IntPtr fenetre, out Cadre cadre);
     [DllImport("user32.dll")] static extern bool SetCursorPos(int x, int y);
     [DllImport("user32.dll")] static extern void mouse_event(int action, int x, int y, int donnee, IntPtr extra);
+    [DllImport("user32.dll")] static extern void keybd_event(byte touche, byte code, int action, IntPtr extra);
     [DllImport("user32.dll")] static extern bool SetProcessDPIAware();
 
     static string Etat()
@@ -76,6 +77,25 @@ static class Outil
                 image.Save(args[1], ImageFormat.Png);
             }
             return 0;
+        }
+        if (args[0] == "devant")
+        {
+            for (int i = 0; i < 50; i++)
+            {
+                foreach (var p in Process.GetProcessesByName(args[1]))
+                {
+                    if (p.MainWindowHandle == IntPtr.Zero) continue;
+                    // Windows refuse de passer une fenêtre devant à qui n'a pas reçu la dernière touche : Alt lève ce refus.
+                    keybd_event(0x12, 0, 0, IntPtr.Zero);
+                    SetForegroundWindow(p.MainWindowHandle);
+                    keybd_event(0x12, 0, 2, IntPtr.Zero);
+                    Thread.Sleep(200);
+                    if (GetForegroundWindow() == p.MainWindowHandle) { Console.WriteLine("devant"); return 0; }
+                }
+                Thread.Sleep(200);
+            }
+            Console.WriteLine("pas devant");
+            return 1;
         }
         IntPtr fenetre = IntPtr.Zero;
         foreach (var p in Process.GetProcessesByName("ludex")) if (p.MainWindowHandle != IntPtr.Zero) fenetre = p.MainWindowHandle;

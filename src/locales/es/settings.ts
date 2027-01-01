@@ -301,13 +301,13 @@ export default {
     diagConnected: "Sesión iniciada",
     diagOff: "Sesión no iniciada",
     epicName: "Epic Games",
-    epicShort: "Opcional. Muestra tus juegos de Epic sin instalar.",
-    epicHelp: "La sesión se inicia en la propia página de Epic: Ludex nunca ve tu contraseña. Solo guarda los tokens de Epic, cifrados para tu cuenta de Windows, y nunca los muestra en el Diagnóstico ni en la exportación. Los juegos de tu cuenta aparecen en «Sin instalar»; «Instalar» abre el launcher de Epic, que los descarga por su cuenta.",
+    epicShort: "Opcional. Muestra tus juegos de Epic sin instalar y tus logros de Epic.",
+    epicHelp: "La sesión se inicia en la propia página de Epic: Ludex nunca ve tu contraseña. Solo guarda los tokens de Epic, cifrados para tu cuenta de Windows, y nunca los muestra en el Diagnóstico ni en la exportación. Los juegos de tu cuenta aparecen en «Sin instalar»; «Instalar» abre el launcher de Epic, que los descarga por su cuenta. Los logros de tus juegos instalados se marcan solos. Epic no ofrece oficialmente este acceso a Ludex y puede cortarlo: entonces los marcarías a mano.",
     epicConnect: "Iniciar sesión en Epic Games",
     epicShowWindow: "Mostrar la ventana de Epic",
     epicLoginOpen: "Iniciando sesión en la ventana de Epic…",
     epicExpired: "Vuelve a iniciar sesión: Epic rechazó la sesión guardada",
-    epicDisconnectHint: "Borra los tokens y la lista de juegos. Los juegos ya instalados se quedan.",
+    epicDisconnectHint: "Borra los tokens, la lista de juegos y los logros leídos. Los juegos ya instalados se quedan.",
     epicSignedIn: "Sesión iniciada en Epic Games",
     epicSignedOut: "Sesión cerrada en Epic Games",
     epicDiagName: "Cuenta de Epic Games",
@@ -467,6 +467,7 @@ export default {
       store: { name: "Catálogo de Microsoft Store", sent: "Títulos de los juegos que no están en Steam, para encontrar una carátula." },
       hltb: { name: "HowLongToBeat", sent: "Títulos de los juegos, para saber su duración." },
       saves: { name: "Base de datos de partidas guardadas de Ludusavi (GitHub)", sent: "Nada: descarga la lista de ubicaciones de las partidas, como mucho una vez a la semana." },
+      maps: { name: "Imágenes de los mapas interactivos (GitHub)", sent: "Número de Steam del juego y nombre del nivel, al abrir un mapa por primera vez. Nunca lo que has marcado." },
       retro: {
         name: "Carátulas de libretro-thumbnails (GitHub)",
         sent: "La consola de un juego emulado, para leer su lista de carátulas (como mucho una vez al mes), y luego el nombre de la carátula correspondiente.",
@@ -484,7 +485,7 @@ export default {
       images: { name: "Imágenes y clips de vídeo de Steam, imágenes de Microsoft Store y Epic", sent: "La dirección de cada imagen o clip mostrado, nada más." },
       accounts: {
         name: "Cuentas de GOG y Epic Games, clave de Steam Web API (opcionales, desactivadas de forma predeterminada)",
-        sent: "Solo con una cuenta conectada o una clave guardada: los tokens de la tienda o la clave de Steam (cifrados en este PC), el ID de la cuenta de Steam y los números de los juegos, para mostrar los juegos sin instalar; cuenta de GOG: logros de GOG; clave de Steam: guías de logros mejor valoradas de un juego.",
+        sent: "Solo con una cuenta conectada o una clave guardada: los tokens de la tienda o la clave de Steam (cifrados en este PC), el ID de la cuenta de Steam y los números de los juegos, para mostrar los juegos sin instalar; cuentas de GOG y Epic: número de cuenta, para los logros de los juegos instalados; clave de Steam: guías de logros mejor valoradas de un juego.",
       },
     },
     servicesNote:

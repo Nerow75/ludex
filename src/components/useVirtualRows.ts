@@ -1,6 +1,6 @@
 import { startTransition, useCallback, useEffect, useLayoutEffect, useRef, useState, type RefObject } from "react";
 import { flushSync } from "react-dom";
-import { nextRange, plan, rowsBetween, rowTop, type Rows, type Segment } from "../lib/virtual";
+import { covers, mostlyNew, nextRange, onScreen, plan, rowTop, type Rows, type Segment } from "../lib/virtual";
 
 interface Options {
   /** Virtualisation active (au-delà de `VIRTUAL_MIN` jeux) ; sinon `null` : tout est rendu. */
@@ -13,7 +13,23 @@ interface Options {
   estimate: number;
   /** Sélecteur d'une rangée rendue, enfant direct du conteneur (`:scope > .card`). */
   item: string;
+  /** Éléments de la liste, dans l'ordre, et combien par rangée. */
+  ids: readonly string[];
+  perRow: number;
 }
+
+interface Layout {
+  size: number;
+  gap: number;
+  origin: number;
+  view: number;
+}
+
+/** Écart de hauteur à partir duquel c'est une autre taille de jaquette, pas la fenêtre qu'on étire. */
+const RESIZED = 0.15;
+
+/** Dernières mesures par sorte de rangée : une page rouverte tombe juste dès son premier rendu. */
+const layouts = new Map<string, Layout>();
 
 /** Ancêtre qui défile (`.scroll` de l'app), sinon la page. */
 function scrollParent(el: HTMLElement): HTMLElement {
@@ -33,24 +49,44 @@ const near = (a: number, b: number) => Math.abs(a - b) < 0.5;
  * l'affichage de l'image suivante pour ne jamais montrer de vide.
  */
 export function useVirtualRows(ref: RefObject<HTMLElement | null>, o: Options): Segment[] | null {
-  const [range, setRange] = useState<[number, number]>([0, 0]);
+  const kind = `${o.item} ${Math.round(o.estimate)}`;
+  const known = layouts.get(kind);
+  const [size, setSize] = useState(known?.size ?? 0);
+  const [gap, setGap] = useState(known?.gap ?? 0);
+  const [range, setRange] = useState<[number, number]>(() => (known ? onScreen({ count: o.count, size: known.size, gap: known.gap }, -known.origin, known.view) : [0, 0]));
+  const [last, setLast] = useState({ ids: o.ids, estimate: o.estimate, perRow: o.perRow });
   const shown = useRef(range);
-  const [size, setSize] = useState(0);
-  const [gap, setGap] = useState(0);
   /** Haut de la rangée 0 dans le contenu de l'ancêtre qui défile. */
-  const origin = useRef(0);
+  const origin = useRef(known?.origin ?? 0);
   const scroller = useRef<HTMLElement | null>(null);
+  const later = useRef(0);
 
   const rows: Rows = {
     count: o.count,
     size: size || o.estimate,
     gap,
   };
+  if (last.ids !== o.ids || last.estimate !== o.estimate || last.perRow !== o.perRow) {
+    setLast({ ids: o.ids, estimate: o.estimate, perRow: o.perRow });
+    const resized = Math.abs(o.estimate / last.estimate - 1) > RESIZED;
+    const part = (ids: readonly string[], perRow: number) => ids.slice(range[0] * perRow, (range[1] + 1) * perRow);
+    const el = scroller.current;
+    if (el && o.enabled && (resized || mostlyNew(part(last.ids, last.perRow), part(o.ids, o.perRow)))) {
+      if (resized) {
+        rows.size = known?.size ?? o.estimate;
+        setSize(rows.size);
+      }
+      setRange(onScreen(rows, el.scrollTop - origin.current, el.clientHeight));
+    }
+  }
   const segments = o.enabled ? plan(rows, range, o.keep >= 0 ? [o.keep] : []) : null;
-  const live = useRef({ rows, segments, o });
-  live.current = { rows, segments, o };
+  const live = useRef({ rows, segments, range, kind, o });
+  live.current = { rows, segments, range, kind, o };
 
-  /** Rangées proches de l'écran ; `sync` : rendu immédiat (défilement), avant que l'image soit peinte. */
+  /**
+   * Rangées à rendre. Celles à l'écran le sont tout de suite (`sync` : pendant un défilement, avant que
+   * l'image soit peinte), la marge autour juste après l'image suivante, sans bloquer.
+   */
   const update = useCallback((sync: boolean) => {
     const el = scroller.current;
     const { rows, o } = live.current;
@@ -59,19 +95,32 @@ export function useVirtualRows(ref: RefObject<HTMLElement | null>, o: Options): 
     const view = el.clientHeight;
     const next = nextRange(rows, shown.current, top, view);
     if (next[0] === shown.current[0] && next[1] === shown.current[1]) return;
-    const before = shown.current;
-    shown.current = next;
-    if (!sync) return setRange(next);
-    const [first, last] = rowsBetween(rows, top, top + view);
-    if (before[0] <= first && before[1] >= last) startTransition(() => setRange(next));
-    else flushSync(() => setRange(next));
+    const seen = onScreen(rows, top, view);
+    const ready = covers(shown.current, seen);
+    if (sync && ready) {
+      shown.current = next;
+      startTransition(() => setRange(next));
+      return;
+    }
+    if (!ready) {
+      shown.current = seen;
+      if (sync) flushSync(() => setRange(seen));
+      else setRange(seen);
+    }
+    later.current ||= requestAnimationFrame(() => {
+      later.current = window.setTimeout(() => {
+        later.current = 0;
+        update(true);
+      });
+    });
   }, []);
 
   /** Relit les hauteurs et la position de la rangée 0, puis les rangées à rendre. */
   const measure = useCallback(() => {
     const box = ref.current;
-    const { rows, segments, o } = live.current;
+    const { rows, segments, range, kind, o } = live.current;
     if (!box || !o.enabled) return;
+    if (!later.current) shown.current = range;
     const el = (scroller.current ??= scrollParent(box));
     const first = box.querySelector<HTMLElement>(o.item);
     // Hauteurs fractionnaires (largeur de colonne × 1,5) : `offsetHeight` arrondi dériverait sur des centaines de rangées.
@@ -83,6 +132,7 @@ export function useVirtualRows(ref: RefObject<HTMLElement | null>, o: Options): 
     if (first && firstRow?.kind === "rows") {
       const y = first.getBoundingClientRect().top - el.getBoundingClientRect().top + el.scrollTop;
       origin.current = y - rowTop({ ...rows, size: h || rows.size, gap: g }, firstRow.first);
+      layouts.set(kind, { size: h || rows.size, gap: g, origin: origin.current, view: el.clientHeight });
     }
     update(false);
   }, [ref, update]);
@@ -113,6 +163,9 @@ export function useVirtualRows(ref: RefObject<HTMLElement | null>, o: Options): 
       el.removeEventListener("scroll", onScroll);
       ro.disconnect();
       cancelAnimationFrame(frame);
+      cancelAnimationFrame(later.current);
+      clearTimeout(later.current);
+      later.current = 0;
     };
   }, [o.enabled, ref, update, measure]);
 

@@ -134,6 +134,7 @@ export default {
     notDetected: "hittades inte",
   },
   bar: {
+    allLaunchers: "Tillbaka till alla launchers",
     results: "Resultat",
     renameLabel: (name: string) => `Nytt namn för ”${name}”`,
     steamCollection: "Samlingen läses från Steam och kan bara ändras i Steam",

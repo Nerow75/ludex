@@ -107,6 +107,7 @@
   "Epic Games account": "บัญชี Epic Games",
   "Owned Steam games": "เกม Steam ที่เป็นเจ้าของ",
   "GOG achievements": "รางวัลความสำเร็จบน GOG",
+  "Epic achievements": "รางวัลความสำเร็จบน Epic",
   "Steam achievement guides": "คู่มือรางวัลความสำเร็จบน Steam",
   "Achievement lists": "รายการรางวัลความสำเร็จ",
   "Emulated game covers": "ภาพปกของเกมอีมูเลเตอร์",
@@ -369,6 +370,7 @@
   "unreadable account": "อ่านบัญชีไม่ได้",
   "unreadable achievement list": "อ่านรายการรางวัลความสำเร็จไม่ได้",
   "GOG refused access to achievements ({}).": "GOG ปฏิเสธการเข้าถึงรางวัลความสำเร็จ ({})",
+  "Epic refused access to achievements.": "Epic ปฏิเสธการเข้าถึงรางวัลความสำเร็จ",
   "GOG refused the session: reconnect your account.": "GOG ปฏิเสธเซสชัน: เชื่อมต่อบัญชีของคุณใหม่",
   "Response {} from GOG.": "คำตอบ {} จาก GOG",
   "GOG isn't responding ({}).": "GOG ไม่ตอบสนอง ({})",
@@ -422,6 +424,7 @@
   "Too many games at once.": "เลือกเกมพร้อมกันมากเกินไป",
   "Data folder unreachable: {e}": "เข้าถึงโฟลเดอร์ข้อมูลไม่ได้: {e}",
   "Duration refused: between one minute and 24 hours.": "ใช้ระยะเวลานี้ไม่ได้: ต้องอยู่ระหว่าง 1 นาทีถึง 24 ชั่วโมง",
+  "Duration refused: the session would end in the future.": "ใช้ระยะเวลานี้ไม่ได้: เซสชันจะสิ้นสุดในอนาคต",
   "This session no longer exists.": "ไม่มีเซสชันนี้แล้ว",
   "unreadable response: {e}": "อ่านคำตอบไม่ได้: {e}",
   "response without “data”": "คำตอบไม่มี “data”",
@@ -911,5 +914,7 @@
   "Game not found: search again.": "ไม่พบเกม: ค้นหาอีกครั้ง",
   "Can't open Steam: {e}": "เปิด Steam ไม่ได้: {e}",
   "response without publishedfiledetails": "คำตอบไม่มี publishedfiledetails",
-  "response {}": "คำตอบ {}"
+  "response {}": "คำตอบ {}",
+  "This point isn't on this game's map.": "จุดนี้ไม่อยู่บนแผนที่ของเกมนี้",
+  "Ludex has no map for this game.": "Ludex ไม่มีแผนที่สำหรับเกมนี้"
 }

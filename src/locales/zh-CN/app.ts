@@ -134,6 +134,7 @@ export default {
     notDetected: "未检测到",
   },
   bar: {
+    allLaunchers: "返回全部启动器",
     results: "搜索结果",
     renameLabel: (name: string) => `“${name}”的新名称`,
     steamCollection: "此合集读取自 Steam，只能在 Steam 中更改",

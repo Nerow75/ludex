@@ -19,7 +19,9 @@ while ($true) {
     if (Test-Path $Ordres) {
         $lignes = @(Get-Content $Ordres)
         while ($lus -lt $lignes.Count) {
-            $noms = $lignes[$lus++].Trim() -split '\+' | Where-Object { $_ }
+            $ligne = $lignes[$lus++].Trim()
+            if ($ligne -match '^(hold|free) (\w+)$') { Set-Touche $Matches[2] ($Matches[1] -eq 'hold'); continue }
+            $noms = $ligne -split '\+' | Where-Object { $_ }
             foreach ($nom in $noms) { Set-Touche $nom $true }
             Start-Sleep -Milliseconds 120
             foreach ($nom in $noms) { Set-Touche $nom $false }

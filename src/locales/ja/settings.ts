@@ -300,13 +300,13 @@ export default {
     diagConnected: "サインイン済み",
     diagOff: "サインインしていません",
     epicName: "Epic Games",
-    epicShort: "任意。未インストールのEpicのゲームを表示します。",
-    epicHelp: "サインインはEpicのページで行うため、Ludexがパスワードを知ることはありません。EpicのトークンのみをWindowsアカウント用に暗号化して保存し、診断やエクスポートに含めることはありません。アカウントのゲームは「未インストール」に表示されます。「インストール」を押すとEpicのランチャーが開き、ダウンロードはランチャーが行います。",
+    epicShort: "任意。未インストールのEpicのゲームと、Epicの実績を表示します。",
+    epicHelp: "サインインはEpicのページで行うため、Ludexがパスワードを知ることはありません。EpicのトークンのみをWindowsアカウント用に暗号化して保存し、診断やエクスポートに含めることはありません。アカウントのゲームは「未インストール」に表示されます。「インストール」を押すとEpicのランチャーが開き、ダウンロードはランチャーが行います。インストール済みのゲームの実績には自動でチェックが入ります。このアクセスはEpicがLudexに公式に提供しているものではなく、使えなくなる可能性があります。その場合は手動でチェックしてください。",
     epicConnect: "Epic Gamesにサインイン",
     epicShowWindow: "Epicのウィンドウを表示",
     epicLoginOpen: "Epicのウィンドウでサインイン中…",
     epicExpired: "もう一度サインインしてください: 保存されたサインイン情報がEpicに拒否されました",
-    epicDisconnectHint: "トークンとゲームの一覧を削除します。インストール済みのゲームは残ります。",
+    epicDisconnectHint: "トークン、ゲームの一覧、読み込んだ実績を削除します。インストール済みのゲームは残ります。",
     epicSignedIn: "Epic Gamesアカウントにサインインしました",
     epicSignedOut: "Epic Gamesアカウントからサインアウトしました",
     epicDiagName: "Epic Gamesアカウント",
@@ -466,6 +466,7 @@ export default {
       store: { name: "Microsoft Storeのカタログ", sent: "カバー画像を探すための、Steamにないゲームのタイトル。" },
       hltb: { name: "HowLongToBeat", sent: "クリア時間を調べるためのゲームのタイトル。" },
       saves: { name: "Ludusaviのセーブデータベース（GitHub）", sent: "送信なし: セーブデータの保存場所の一覧を、最大で週1回ダウンロードします。" },
+      maps: { name: "インタラクティブマップの画像（GitHub）", sent: "マップを初めて開くときに、ゲームのSteam番号とレベル名を送信します。チェックした内容は送信しません。" },
       retro: {
         name: "libretro-thumbnailsのカバー画像（GitHub）",
         sent: "エミュレーターのゲームのゲーム機名（カバー画像の一覧を読み込むため、最大で月1回）、その後、一致したカバー画像の名前。",
@@ -483,7 +484,7 @@ export default {
       images: { name: "Steamの画像と動画クリップ、Microsoft StoreとEpicの画像", sent: "表示する各画像またはクリップのアドレスのみ。" },
       accounts: {
         name: "GOGとEpic Gamesのアカウント、Steam Web APIキー（任意、初期設定はオフ）",
-        sent: "アカウントにサインインしているか、キーを保存している場合のみ: 未インストールのゲームを一覧表示するための、ストアのトークンまたはSteamのキー（このPCで暗号化）、SteamアカウントID、ゲームの番号。GOGアカウント: GOGの実績。Steamのキー: ゲームの評価の高い実績ガイド。",
+        sent: "アカウントにサインインしているか、キーを保存している場合のみ: 未インストールのゲームを一覧表示するための、ストアのトークンまたはSteamのキー（このPCで暗号化）、SteamアカウントID、ゲームの番号。GOGとEpicのアカウント: インストール済みのゲームの実績を取得するためのアカウント番号。Steamのキー: ゲームの評価の高い実績ガイド。",
       },
     },
     servicesNote:

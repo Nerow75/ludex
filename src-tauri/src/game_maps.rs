@@ -1,5 +1,5 @@
 //! Cartes interactives pour le 100 % : un fichier par appid Steam, embarqué dans l'app.
-//! L'image de la carte reste côté front ; ici, les points à trouver et ceux déjà cochés.
+//! Ici, les points à trouver et ceux déjà cochés ; l'image vient de `map_images`.
 
 use crate::achievement_lists::source_of;
 use crate::{blocking, lock, AppState};
@@ -207,6 +207,7 @@ pub struct PlanView {
     name: String,
     width: u32,
     height: u32,
+    image: String,
 }
 
 /// `at` : où écrire le nom sur la carte ; absent quand la place n'est pas sûre.
@@ -270,12 +271,13 @@ fn view(appid: u32, file: File, found: &Found) -> MapView {
         .filter_map(|c| Some(LinkView { achievement: c.achievement.clone()?, category: c.key.clone(), zone: None }))
         .chain(file.links.into_iter().map(|l| LinkView { achievement: l.achievement, category: l.category, zone: l.zone }))
         .collect();
+    let map = map_of(appid);
     MapView {
-        appid: map_of(appid),
+        appid: map,
         checked: file.checked,
         credit: file.credit,
         note: file.note.map(Text::read),
-        plans: file.plans.into_iter().map(|p| PlanView { key: p.key, name: p.name.read(), width: p.width, height: p.height }).collect(),
+        plans: file.plans.into_iter().map(|p| PlanView { image: crate::map_images::url(map, &p.key).unwrap_or_default(), key: p.key, name: p.name.read(), width: p.width, height: p.height }).collect(),
         categories: file.categories.into_iter().map(|c| CategoryView { key: c.key, name: c.name.read() }).collect(),
         links,
         zones: file.zones.into_iter().map(|(key, z)| ZoneView { plan: plan_of(&key), key, name: z.name.read(), at: z.at }).collect(),
@@ -436,11 +438,10 @@ mod tests {
             }
             let plans: HashSet<&str> = file.plans.iter().map(|p| p.key.as_str()).collect();
             assert_eq!(plans.len(), file.plans.len(), "{appid} : carte en double");
-            let image = |path: String| std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("../src/maps").join(path).is_file();
             for p in &file.plans {
                 text(&p.name, &p.key);
                 assert!(p.width > 0 && p.height > 0, "{appid} {}", p.key);
-                assert!(image(format!("{appid}/{}.webp", p.key)) || image(format!("{appid}.webp")), "{appid} {} : image absente", p.key);
+                assert!(crate::map_images::url(*appid, &p.key).is_some(), "{appid} {} : image absente", p.key);
             }
             for (key, z) in &file.zones {
                 text(&z.name, key);

@@ -74,7 +74,7 @@ export default {
     points: {
       home: { title: "Ana sayfanız", body: "Ludex bu akşam için bir oyun, kaldığınız yerden devam edecekleriniz ve hâlâ bekleyenleri önerir." },
       search: { title: "Yazmanız yeterli", body: "Nerede olursanız olun bir oyunun adını yazın, sonra oynamak için Enter'a basın." },
-      menu: { title: "Her şey solda", body: "Her bölümün sekmeleri sayfanın üstündedir. Koleksiyonlarınız hemen altta." },
+      menu: { title: "Her şey solda", body: "Açık bölüm, ekranlarını küçük simgeler olarak gösterir. Koleksiyonlarınız hemen altta." },
       grid: { title: "Tek tıklama ayrıntıları açar", body: "Hemen oynamak için kapağın üzerine gelin, tüm eylemler için sağ tıklayın." },
       filters: { title: "Dilediğiniz gibi süzün", body: "Solda başlatıcıya göre, “Filtreler” ile türe, ruh hâline veya puana göre." },
       add: { title: "Eksik oyun mu var?", body: "Ekle düğmesi klasör, çalıştırılabilir dosya veya kısayol kabul eder." },

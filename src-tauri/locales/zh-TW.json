@@ -107,6 +107,7 @@
   "Epic Games account": "Epic Games 帳戶",
   "Owned Steam games": "擁有的 Steam 遊戲",
   "GOG achievements": "GOG 成就",
+  "Epic achievements": "Epic 成就",
   "Steam achievement guides": "Steam 成就指南",
   "Achievement lists": "成就清單",
   "Emulated game covers": "模擬遊戲封面",
@@ -369,6 +370,7 @@
   "unreadable account": "無法讀取帳戶",
   "unreadable achievement list": "無法讀取成就清單",
   "GOG refused access to achievements ({}).": "GOG 拒絕存取成就 ({})。",
+  "Epic refused access to achievements.": "Epic 拒絕存取成就。",
   "GOG refused the session: reconnect your account.": "GOG 拒絕了工作階段：請重新連結你的帳戶。",
   "Response {} from GOG.": "GOG 回應 {}。",
   "GOG isn't responding ({}).": "GOG 沒有回應 ({})。",
@@ -422,6 +424,7 @@
   "Too many games at once.": "一次選取太多遊戲。",
   "Data folder unreachable: {e}": "無法存取資料的資料夾：{e}",
   "Duration refused: between one minute and 24 hours.": "時間長度無效：必須介於 1 分鐘到 24 小時之間。",
+  "Duration refused: the session would end in the future.": "時間長度無效：遊玩紀錄的結束時間會在未來。",
   "This session no longer exists.": "這筆遊玩紀錄已不存在。",
   "unreadable response: {e}": "無法讀取回應：{e}",
   "response without “data”": "回應中沒有「data」",
@@ -911,5 +914,7 @@
   "Game not found: search again.": "找不到遊戲：請重新搜尋。",
   "Can't open Steam: {e}": "無法開啟 Steam：{e}",
   "response without publishedfiledetails": "回應中沒有 publishedfiledetails",
-  "response {}": "回應 {}"
+  "response {}": "回應 {}",
+  "This point isn't on this game's map.": "這個標記點不在這款遊戲的地圖上。",
+  "Ludex has no map for this game.": "Ludex 沒有這款遊戲的地圖。"
 }

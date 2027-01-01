@@ -151,6 +151,7 @@ Ludex sends no telemetry and only creates an online profile if you ask for one. 
 | `github.com`, `api.github.com` (beta versions only) | Ludex updates | Nothing (reads the latest version, then downloads the installer) |
 | `raw.githubusercontent.com` | Ludusavi save database | Nothing (downloads the list, once a week at most) |
 | `api.github.com`, `raw.githubusercontent.com` | Emulated game covers ([libretro-thumbnails](https://github.com/libretro-thumbnails)) | Console name, then the address of the matching cover |
+| `raw.githubusercontent.com` | Images of the interactive maps, when a map is first opened | The game's Steam number and the level name, in the image address |
 | `raw.githubusercontent.com` | Genre, year and studio of emulated games ([libretro-database](https://github.com/libretro/libretro-database)) | Console name |
 | `www.wikidata.org`, `fr.wikipedia.org`, `en.wikipedia.org` | Description of emulated games | Titles and consoles of those games |
 | `store.steampowered.com` | Covers, system requirements | Titles of games that need artwork, Steam numbers (appids) |

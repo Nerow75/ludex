@@ -300,13 +300,13 @@ export default {
     diagConnected: "Conectada",
     diagOff: "Não conectada",
     epicName: "Epic Games",
-    epicShort: "Opcional. Mostra seus jogos da Epic não instalados.",
-    epicHelp: "Você entra na página da própria Epic: o Ludex nunca vê sua senha. Ele só guarda os tokens da Epic, criptografados para a sua conta do Windows, e nunca os mostra no Diagnóstico nem na exportação. Os jogos da sua conta aparecem em “Não instalados”; “Instalar” abre o launcher da Epic, que faz o download.",
+    epicShort: "Opcional. Mostra seus jogos da Epic não instalados e suas conquistas da Epic.",
+    epicHelp: "Você entra na página da própria Epic: o Ludex nunca vê sua senha. Ele só guarda os tokens da Epic, criptografados para a sua conta do Windows, e nunca os mostra no Diagnóstico nem na exportação. Os jogos da sua conta aparecem em “Não instalados”; “Instalar” abre o launcher da Epic, que faz o download. As conquistas dos jogos instalados são marcadas sozinhas. A Epic não oferece oficialmente esse acesso ao Ludex e pode cortá-lo: nesse caso, você as marcaria à mão.",
     epicConnect: "Entrar na Epic Games",
     epicShowWindow: "Mostrar a janela da Epic",
     epicLoginOpen: "Entrando, na janela da Epic…",
     epicExpired: "Entre de novo: a Epic recusou o acesso salvo",
-    epicDisconnectHint: "Apaga os tokens e a lista de jogos. Os jogos já instalados ficam.",
+    epicDisconnectHint: "Apaga os tokens, a lista de jogos e as conquistas lidas. Os jogos já instalados ficam.",
     epicSignedIn: "Conta Epic Games conectada",
     epicSignedOut: "Conta Epic Games desconectada",
     epicDiagName: "Conta Epic Games",
@@ -466,6 +466,7 @@ export default {
       store: { name: "Catálogo da Microsoft Store", sent: "Títulos dos jogos que não estão na Steam, para encontrar uma capa." },
       hltb: { name: "HowLongToBeat", sent: "Títulos dos jogos, para o tempo para zerar." },
       saves: { name: "Banco de dados de saves Ludusavi (GitHub)", sent: "Nada: baixa a lista dos locais de saves, no máximo uma vez por semana." },
+      maps: { name: "Imagens dos mapas interativos (GitHub)", sent: "Número do jogo na Steam e nome da fase, ao abrir um mapa pela primeira vez. Nunca o que você marcou." },
       retro: {
         name: "Capas do libretro-thumbnails (GitHub)",
         sent: "O console de um jogo emulado, para ler a lista de capas dele (no máximo uma vez por mês), e depois o nome da capa correspondente.",
@@ -483,7 +484,7 @@ export default {
       images: { name: "Imagens e clipes de vídeo da Steam, imagens da Microsoft Store e da Epic", sent: "O endereço de cada imagem ou clipe exibido, nada mais." },
       accounts: {
         name: "Contas GOG e Epic Games, chave da API Web da Steam (opcionais, desativadas por padrão)",
-        sent: "Só com uma conta conectada ou uma chave salva: os tokens da loja ou a chave da Steam (criptografados neste PC), o ID da conta Steam e os números dos jogos, para listar os jogos não instalados; conta GOG: conquistas da GOG; chave da Steam: os guias de conquistas mais bem avaliados de um jogo.",
+        sent: "Só com uma conta conectada ou uma chave salva: os tokens da loja ou a chave da Steam (criptografados neste PC), o ID da conta Steam e os números dos jogos, para listar os jogos não instalados; contas GOG e Epic: número da conta, para as conquistas dos jogos instalados; chave da Steam: os guias de conquistas mais bem avaliados de um jogo.",
       },
     },
     servicesNote:

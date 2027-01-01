@@ -3,7 +3,7 @@
 // Calculs purs (testés) ; la mesure du DOM est dans `useVirtualRows`.
 
 /** Nombre de jeux à partir duquel la grille et la liste ne rendent que les rangées proches de l'écran. */
-export const VIRTUAL_MIN = 300;
+export const VIRTUAL_MIN = 60;
 
 /** Rangées de la grille (ou lignes de la liste) : toutes de même hauteur `size`, séparées par `gap`. */
 export interface Rows {
@@ -43,13 +43,33 @@ export function rowsBetween(rows: Rows, top: number, bottom: number): [number, n
   return [first, Math.max(first, rowAt(rows, bottom))];
 }
 
+export function onScreen(rows: Rows, top: number, view: number): [number, number] {
+  return rowsBetween(rows, Math.max(0, top), Math.max(0, top + view));
+}
+
+export const covers = (range: [number, number], [first, last]: [number, number]): boolean => range[0] <= first && range[1] >= last;
+
 export function nextRange(rows: Rows, current: [number, number], top: number, view: number): [number, number] {
   const wanted = rowsBetween(rows, top - view, top + 2 * view);
   const needed = rowsBetween(rows, top - view / 2, top + 1.5 * view);
-  const covers = current[0] <= needed[0] && current[1] >= needed[1];
   const spare = wanted[1] - wanted[0] - (needed[1] - needed[0]);
-  return covers && current[0] >= wanted[0] - spare && current[1] <= wanted[1] + spare ? current : wanted;
+  return covers(current, needed) && current[0] >= wanted[0] - spare && current[1] <= wanted[1] + spare ? current : wanted;
 }
+
+/** Vrai quand la plupart des éléments à montrer ne l'étaient pas déjà : autant ne créer d'abord que ceux à l'écran. */
+export function mostlyNew(before: readonly string[], now: readonly string[]): boolean {
+  const known = new Set(before);
+  return now.filter((id) => !known.has(id)).length > now.length / 2;
+}
+
+export interface Cell {
+  width: number;
+  height: number;
+}
+
+/** Éléments à rendre à l'ouverture d'une longue page : ceux qui remplissent la fenêtre, la suite vient après. */
+export const firstPage = (width: number, height: number, cell: Cell, most: number): number =>
+  Math.min(most, Math.max(1, Math.floor(width / cell.width)) * (Math.ceil(height / cell.height) + 1));
 
 /** Morceau à rendre : des rangées (bornes comprises) ou une cale de cette hauteur. */
 export type Segment = { kind: "rows"; first: number; last: number } | { kind: "space"; size: number };

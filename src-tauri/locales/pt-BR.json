@@ -107,6 +107,7 @@
   "Epic Games account": "Conta Epic Games",
   "Owned Steam games": "Jogos da Steam que você tem",
   "GOG achievements": "Conquistas da GOG",
+  "Epic achievements": "Conquistas da Epic",
   "Steam achievement guides": "Guias de conquistas da Steam",
   "Achievement lists": "Listas de conquistas",
   "Emulated game covers": "Capas dos jogos emulados",
@@ -405,6 +406,7 @@
   "unreadable account": "conta ilegível",
   "unreadable achievement list": "lista de conquistas ilegível",
   "GOG refused access to achievements ({}).": "A GOG recusou o acesso às conquistas ({}).",
+  "Epic refused access to achievements.": "A Epic recusou o acesso às conquistas.",
   "GOG refused the session: reconnect your account.": "A GOG recusou a sessão: conecte sua conta de novo.",
   "Response {} from GOG.": "Resposta {} da GOG.",
   "GOG isn't responding ({}).": "A GOG não está respondendo ({}).",
@@ -458,6 +460,7 @@
   "Too many games at once.": "Jogos demais de uma vez.",
   "Data folder unreachable: {e}": "Pasta de dados inacessível: {e}",
   "Duration refused: between one minute and 24 hours.": "Duração recusada: entre um minuto e 24 horas.",
+  "Duration refused: the session would end in the future.": "Duração recusada: a sessão terminaria no futuro.",
   "This session no longer exists.": "Esta sessão não existe mais.",
   "unreadable response: {e}": "resposta ilegível: {e}",
   "response without “data”": "resposta sem “data”",
@@ -947,5 +950,7 @@
   "Game not found: search again.": "Jogo não encontrado: busque de novo.",
   "Can't open Steam: {e}": "Não foi possível abrir a Steam: {e}",
   "response without publishedfiledetails": "resposta sem publishedfiledetails",
-  "response {}": "resposta {}"
+  "response {}": "resposta {}",
+  "This point isn't on this game's map.": "Este ponto não está no mapa deste jogo.",
+  "Ludex has no map for this game.": "O Ludex não tem mapa para este jogo."
 }

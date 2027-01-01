@@ -107,6 +107,7 @@
   "Epic Games account": "Epic Games-fiók",
   "Owned Steam games": "Birtokolt Steam-játékok",
   "GOG achievements": "GOG-teljesítmények",
+  "Epic achievements": "Epic-teljesítmények",
   "Steam achievement guides": "Steam teljesítmény-útmutatók",
   "Achievement lists": "Teljesítménylisták",
   "Emulated game covers": "Emulált játékok borítói",
@@ -369,6 +370,7 @@
   "unreadable account": "olvashatatlan fiók",
   "unreadable achievement list": "olvashatatlan teljesítménylista",
   "GOG refused access to achievements ({}).": "A GOG megtagadta a hozzáférést a teljesítményekhez ({}).",
+  "Epic refused access to achievements.": "Az Epic megtagadta a hozzáférést a teljesítményekhez.",
   "GOG refused the session: reconnect your account.": "A GOG elutasította a munkamenetet: jelentkezz be újra a fiókodba.",
   "Response {} from GOG.": "A GOG válasza: {}.",
   "GOG isn't responding ({}).": "A GOG nem válaszol ({}).",
@@ -422,6 +424,7 @@
   "Too many games at once.": "Túl sok játék egyszerre.",
   "Data folder unreachable: {e}": "Az adatmappa nem elérhető: {e}",
   "Duration refused: between one minute and 24 hours.": "Az időtartam nem fogadható el: egy perc és 24 óra között lehet.",
+  "Duration refused: the session would end in the future.": "Az időtartam nem fogadható el: az alkalom a jövőben érne véget.",
   "This session no longer exists.": "Ez az alkalom már nem létezik.",
   "unreadable response: {e}": "olvashatatlan válasz: {e}",
   "response without “data”": "a válaszból hiányzik a „data”",
@@ -911,5 +914,7 @@
   "Game not found: search again.": "A játék nem található: keress újra.",
   "Can't open Steam: {e}": "A Steamet nem sikerült megnyitni: {e}",
   "response without publishedfiledetails": "a válaszból hiányzik a publishedfiledetails",
-  "response {}": "válasz: {}"
+  "response {}": "válasz: {}",
+  "This point isn't on this game's map.": "Ez a pont nincs rajta a játék térképén.",
+  "Ludex has no map for this game.": "A Ludexnek nincs térképe ehhez a játékhoz."
 }

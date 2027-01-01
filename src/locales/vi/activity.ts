@@ -179,7 +179,7 @@ export default {
     longest: "Phiên chơi dài nhất",
     fromTo: (day: string, from: string, to: string) => `${day}, từ ${from} đến ${to}`,
     achievements: (year: string) => `Thành tựu mở khóa năm ${year}`,
-    achievementsNote: "Tính cả năm, theo Steam và GOG",
+    achievementsNote: "Tính cả năm, theo Steam, GOG và Epic",
     rarest: "Hiếm nhất",
     perfect: (n: number) => `${num(n)} game đạt 100%`,
     facts: {
@@ -223,7 +223,7 @@ export default {
     hoursChart: "Thời gian chơi mỗi tháng do Ludex theo dõi",
     hoursEmpty: "Ludex chưa theo dõi phiên chơi nào: hiện chỉ biết thời gian từ launcher.",
     unlocks: "Thành tựu mỗi tháng",
-    unlocksSource: (achievements: string) => `Ngày mở khóa do Steam và GOG lưu: ${achievements} trong 12 tháng.`,
+    unlocksSource: (achievements: string) => `Ngày mở khóa do Steam, GOG và Epic lưu: ${achievements} trong 12 tháng.`,
     unlocksChart: "Thành tựu mở khóa mỗi tháng",
     top: "Chơi nhiều nhất",
     topEmpty: "Chưa có game nào biết thời gian chơi.",

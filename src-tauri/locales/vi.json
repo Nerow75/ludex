@@ -107,6 +107,7 @@
   "Epic Games account": "Tài khoản Epic Games",
   "Owned Steam games": "Game Steam sở hữu",
   "GOG achievements": "Thành tựu GOG",
+  "Epic achievements": "Thành tựu Epic",
   "Steam achievement guides": "Hướng dẫn thành tựu Steam",
   "Achievement lists": "Danh sách thành tựu",
   "Emulated game covers": "Ảnh bìa game giả lập",
@@ -369,6 +370,7 @@
   "unreadable account": "không đọc được tài khoản",
   "unreadable achievement list": "không đọc được danh sách thành tựu",
   "GOG refused access to achievements ({}).": "GOG từ chối quyền xem thành tựu ({}).",
+  "Epic refused access to achievements.": "Epic từ chối quyền xem thành tựu.",
   "GOG refused the session: reconnect your account.": "GOG đã từ chối phiên đăng nhập: hãy đăng nhập lại tài khoản.",
   "Response {} from GOG.": "Phản hồi {} từ GOG.",
   "GOG isn't responding ({}).": "GOG không phản hồi ({}).",
@@ -422,6 +424,7 @@
   "Too many games at once.": "Quá nhiều game cùng lúc.",
   "Data folder unreachable: {e}": "Không truy cập được thư mục dữ liệu: {e}",
   "Duration refused: between one minute and 24 hours.": "Thời lượng không hợp lệ: phải từ một phút đến 24 giờ.",
+  "Duration refused: the session would end in the future.": "Thời lượng không hợp lệ: phiên chơi sẽ kết thúc trong tương lai.",
   "This session no longer exists.": "Phiên chơi này không còn tồn tại.",
   "unreadable response: {e}": "không đọc được phản hồi: {e}",
   "response without “data”": "phản hồi không có “data”",
@@ -911,5 +914,7 @@
   "Game not found: search again.": "Không tìm thấy game: hãy tìm lại.",
   "Can't open Steam: {e}": "Không mở được Steam: {e}",
   "response without publishedfiledetails": "phản hồi không có publishedfiledetails",
-  "response {}": "phản hồi {}"
+  "response {}": "phản hồi {}",
+  "This point isn't on this game's map.": "Điểm này không có trên bản đồ của game này.",
+  "Ludex has no map for this game.": "Ludex không có bản đồ cho game này."
 }

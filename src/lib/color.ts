@@ -49,7 +49,7 @@ function readImage<T>(url: string, read: (img: HTMLImageElement) => T | null): P
   return new Promise((resolve) => {
     const img = new Image();
     img.crossOrigin = "anonymous";
-    img.onload = () => resolve(read(img));
+    img.onload = () => void img.decode().catch(() => {}).then(() => resolve(read(img)));
     img.onerror = () => resolve(null);
     img.src = url;
   });

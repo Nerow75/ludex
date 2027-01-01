@@ -298,13 +298,13 @@ export default {
     diagConnected: "Oturum açık",
     diagOff: "Oturum açılmadı",
     epicName: "Epic Games",
-    epicShort: "İsteğe bağlı. Yüklü olmayan Epic oyunlarınızı gösterir.",
-    epicHelp: "Oturumu Epic'in kendi sayfasında açarsınız: Ludex parolanızı asla görmez. Yalnızca Epic belirteçlerini Windows hesabınıza özel olarak şifreli saklar ve bunları Tanılama'da veya dışa aktarımda asla göstermez. Hesabınızdaki oyunlar “Yüklü olmayanlar” bölümünde görünür; “Yükle”, Epic başlatıcısını açar ve oyunları o indirir.",
+    epicShort: "İsteğe bağlı. Yüklü olmayan Epic oyunlarınızı ve Epic başarımlarınızı gösterir.",
+    epicHelp: "Oturumu Epic'in kendi sayfasında açarsınız: Ludex parolanızı asla görmez. Yalnızca Epic belirteçlerini Windows hesabınıza özel olarak şifreli saklar ve bunları Tanılama'da veya dışa aktarımda asla göstermez. Hesabınızdaki oyunlar “Yüklü olmayanlar” bölümünde görünür; “Yükle”, Epic başlatıcısını açar ve oyunları o indirir. Yüklü oyunlarınızın başarımları kendiliğinden işaretlenir. Epic bu erişimi Ludex'e resmî olarak sunmuyor ve kesebilir: o durumda başarımları elle işaretlersiniz.",
     epicConnect: "Epic Games'te oturum aç",
     epicShowWindow: "Epic penceresini göster",
     epicLoginOpen: "Epic penceresinde oturum açılıyor…",
     epicExpired: "Yeniden oturum açın: Epic kayıtlı oturumu reddetti",
-    epicDisconnectHint: "Belirteçleri ve oyun listesini siler. Yüklü oyunlar kalır.",
+    epicDisconnectHint: "Belirteçleri, oyun listesini ve okunan başarımları siler. Yüklü oyunlar kalır.",
     epicSignedIn: "Epic Games hesabında oturum açıldı",
     epicSignedOut: "Epic Games hesabında oturum kapatıldı",
     epicDiagName: "Epic Games hesabı",
@@ -464,6 +464,7 @@ export default {
       store: { name: "Microsoft Store kataloğu", sent: "Kapak bulmak için Steam'de olmayan oyunların adları." },
       hltb: { name: "HowLongToBeat", sent: "Bitirme süresi için oyun adları." },
       saves: { name: "Ludusavi kayıt veritabanı (GitHub)", sent: "Hiçbir şey: kayıt konumları listesini en fazla haftada bir indirir." },
+      maps: { name: "Etkileşimli harita görselleri (GitHub)", sent: "Bir harita ilk kez açıldığında oyunun Steam numarası ve bölümün adı. İşaretledikleriniz asla gönderilmez." },
       retro: {
         name: "libretro-thumbnails kapakları (GitHub)",
         sent: "Kapak listesini okumak için emülatör oyununun konsolu (en fazla ayda bir), sonra eşleşen kapağın adı.",
@@ -481,7 +482,7 @@ export default {
       images: { name: "Steam görselleri ve video klipleri, Microsoft Store ve Epic görselleri", sent: "Gösterilen her görselin veya klibin adresi, başka hiçbir şey." },
       accounts: {
         name: "GOG ve Epic Games hesapları, Steam Web API anahtarı (isteğe bağlı, varsayılan olarak kapalı)",
-        sent: "Yalnızca bağlı bir hesap veya kayıtlı bir anahtar varsa: yüklü olmayan oyunları listelemek için mağazanın belirteçleri veya Steam anahtarı (bu bilgisayarda şifreli), Steam hesap kimliği ve oyun numaraları; GOG hesabı: GOG başarımları; Steam anahtarı: bir oyunun en beğenilen başarım rehberleri.",
+        sent: "Yalnızca bağlı bir hesap veya kayıtlı bir anahtar varsa: yüklü olmayan oyunları listelemek için mağazanın belirteçleri veya Steam anahtarı (bu bilgisayarda şifreli), Steam hesap kimliği ve oyun numaraları; GOG ve Epic hesapları: yüklü oyunların başarımları için hesap numarası; Steam anahtarı: bir oyunun en beğenilen başarım rehberleri.",
       },
     },
     servicesNote:

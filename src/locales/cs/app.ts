@@ -136,6 +136,7 @@ export default {
     notDetected: "nenalezeno",
   },
   bar: {
+    allLaunchers: "Zpět na všechny launchery",
     results: "Výsledky",
     renameLabel: (name: string) => `Nový název pro „${name}“`,
     steamCollection: "Kolekce načtená ze Steamu, změnit ji lze jen ve Steamu",
