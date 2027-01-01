@@ -1,0 +1,113 @@
+{
+  "appid": 1680880,
+  "game": "Forspoken",
+  "checked": "2027-01-01",
+  "hidden": {
+    "CHAPTER_01_CLEAR": {"fr": "Liens", "en": "Attachments"},
+    "CHAPTER_02_CLEAR": {"fr": "Coincée", "en": "Stuck"},
+    "CHAPTER_03_CLEAR": {"fr": "L'étrangère", "en": "The Interloper"},
+    "CHAPTER_04_CLEAR": {"fr": "Impératifs", "en": "What Must Be Done"},
+    "CHAPTER_05_CLEAR": {"fr": "Force brute", "en": "Might and Main"},
+    "CHAPTER_06_CLEAR": {"fr": "Un choix difficile", "en": "Damned If You Do..."},
+    "CHAPTER_07_CLEAR": {"fr": "La couleur bleue", "en": "The Hue of Blue"},
+    "CHAPTER_08_CLEAR": {"fr": "La vérité éclatera", "en": "The Truth Will Out"},
+    "CHAPTER_09_CLEAR": {"fr": "Point de rupture", "en": "Breaking Point"},
+    "CHAPTER_10_CLEAR": {"fr": "Incompréhensions", "en": "None the Wiser"},
+    "CHAPTER_11_CLEAR": {"fr": "Envoûtement", "en": "Forspoken"},
+    "CHAPTER_12_CLEAR": {"fr": "L'éveil", "en": "Awakening"},
+    "SUBQUEST_CIPAL": {"fr": "Renaissance", "en": "Rebirth"},
+    "SUBQUEST_CINTA": {"fr": "Promesses", "en": "Promises"},
+    "MONUMENT_TWENTY": {"fr": "Reconnaissance : approfondissement", "en": "Pilgrimage: Novice"},
+    "MONUMENT_ALL": {"fr": "Reconnaissance : maîtrise", "en": "Pilgrimage: Adept"},
+    "LOCATION_FIFTY": {"fr": "Exploration : progression", "en": "Explorer: Pathfinder"},
+    "LOCATION_HUNDRED": {"fr": "Exploration : traçage", "en": "Explorer: Trailblazer"},
+    "SKILLTREE_ALL": {"fr": "Progression complète", "en": "Realized Potential"},
+    "SPRING_ALL": {"fr": "L'appel de la source : béatification", "en": "Call of the Fount: Beatified"},
+    "MAGIC_ALL": {"fr": "Parangon", "en": "Paragon"},
+    "CRAFT_ALL": {"fr": "Artisanat", "en": "Craftsperson"},
+    "EQUIPMENT_ALL": {"fr": "Panoplie complète", "en": "Kit and Caboodle"},
+    "MAGIC_TANTA": {"fr": "Assortiment", "en": "From Every Angle"},
+    "CHALLENGE_TEN": {"fr": "Autre perspective : divination", "en": "Through the Eyes of Another: Seer"},
+    "CHALLENGE_ALL": {"fr": "Autre perspective : vision", "en": "Through the Eyes of Another: Visionary"},
+    "ABOMINATIONS": {"fr": "Purge", "en": "Abominizer"},
+    "ARCHIVE": {"fr": "Archiviste", "en": "Archivist"},
+    "STEALTH": {"fr": "Invisible", "en": "Barely There"}
+  },
+  "tips": [
+    {
+      "achievement": "SUBQUEST_CIPAL",
+      "tip": {"fr": "La quête qu'il faut ne s'ouvre qu'une fois l'histoire terminée. Reviens alors en ville et scanne pour trouver ce que les habitants demandent.", "en": "The quest you need only opens once the story is over. Go back to the city then, and scan to find what people ask for."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/436147/article/forspoken-where-to-find-every-side-quest-detour-locations-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/forspoken-all-side-quest-locations-all-detour-locations"}
+      ]
+    },
+    {
+      "achievement": "SUBCON_DANCE",
+      "tip": {"fr": "Une seule danse ne suffit pas : il y en a trois, et les deux dernières ne s'ouvrent qu'après la fin de l'histoire.", "en": "One dance is not enough: there are three, and the last two only open after the end of the story."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/436147/article/forspoken-where-to-find-every-side-quest-detour-locations-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/forspoken-all-side-quest-locations-all-detour-locations"}
+      ]
+    },
+    {
+      "achievement": "SUBCON_TRADE",
+      "tip": {"fr": "Neuf figurines, toujours données par les chats que tu suis dans Cipal. Les deux dernières n'arrivent qu'à la toute fin du jeu : garde ce succès pour après l'histoire.", "en": "Nine poppets, always from the cats you follow in Cipal. The last two only show up at the very end of the game: keep this one for after the story."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/434690/article/forspoken-how-to-find-all-poppets-a-roaring-trade-trophy-guide/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/forspoken/find-all-poppets-forspoken/"}
+      ]
+    },
+    {
+      "achievement": "SPRING_ALL",
+      "tip": {"fr": "Il y a 12 sources. Chacune donne un sort, souvent de déplacement : prends-les dès que tu passes à côté.", "en": "There are 12 founts. Each one gives a spell, often for movement: grab them as soon as you pass by."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/forspoken-trophaeen-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/forspoken-all-spell-location"}
+      ]
+    },
+    {
+      "achievement": "CRAFT_ALL",
+      "tip": {"fr": "Deux pièces ne se trouvent pas, elles se fabriquent. Garde 64 vieilles pièces pour l'achat qui le permet.", "en": "Two pieces cannot be found, only crafted. Keep 64 Old Coins for the purchase that allows it."},
+      "spoiler": {"fr": "Le marchand est au sud-ouest de Visoria, accessible tard dans l'histoire. Achète-lui le nécessaire de couture, puis fabrique Home Sweet Hell et Unbroken.", "en": "The merchant is in the south-west of Visoria, which opens late in the story. Buy the Sewing Kit there, then craft Home Sweet Hell and Unbroken."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/432120/article/forspoken-how-to-unlock-the-best-necklace-cloak-secret-equipment-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-secret-necklace-cloak-forspoken/"}
+      ]
+    },
+    {
+      "achievement": "FAIRYSTEP",
+      "tip": {"fr": "Il te faut d'abord le sort de la source du Mûrier, dans la Citadelle de Praenost. Puis, sur un terrain plat, rappuie sur le saut juste au moment où tu touches le sol.", "en": "You first need the spell from the Mulberry Fount, in Praenost's Citadel. Then, on flat ground, press jump again right as you land."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/forspoken-trophaeen-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/forspoken-hop-skip-jump-trophy-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/updates/id/386988/article/forspoken-dives-deep-into-magical-parkour-systems/"}
+      ]
+    },
+    {
+      "achievement": "CHALLENGE_ALL",
+      "tip": {"fr": "Il y en a 20, dans tout le monde ouvert. Certains sont dans des zones atteintes tard : termine l'histoire avant de faire le tour.", "en": "There are 20, all over the open world. Some are in areas you reach late: finish the story before you go round them."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/updates/id/435259/article/forspoken-how-to-find-all-flashbacks-through-the-eyes-of-others-visionary-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/forspoken-all-flashback-locations"}
+      ]
+    },
+    {
+      "achievement": "TANTACAT_ALL",
+      "tip": {"fr": "Il y en a 20. Approche accroupi, arrête-toi dès qu'un point d'exclamation apparaît, puis repars quand il disparaît.", "en": "There are 20. Walk up crouched, stop as soon as an exclamation mark appears, then go on when it is gone."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/433796/article/forspoken-how-to-find-all-familiars-cat-person-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/catch-tantas-familiar-cat-forspoken/"}
+      ]
+    },
+    {
+      "achievement": "ABOMINATIONS",
+      "tip": {"fr": "Il y en a une par région. Attends d'avoir bien avancé l'histoire ; si une te bloque, tu peux baisser la difficulté.", "en": "There is one in each region. Wait until you are far into the story; if one blocks you, you can lower the difficulty."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/forspoken-trophaeen-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/437431/article/forspoken-how-to-fight-all-secret-bosses-abominations-locations-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/forspoken-all-abomination-locations-abominizer-trophy-guide"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "appid": 1501750,
+  "game": "Lords of the Fallen",
+  "checked": "2027-01-01",
+  "hidden": {
+    "TLOTF_ACHIEVEMENT_028": {"fr": "Grandeur et décadence", "en": "Rise and Fall"},
+    "TLOTF_ACHIEVEMENT_029": {"fr": "Ensemble dans la mort", "en": "Together in Death"},
+    "TLOTF_ACHIEVEMENT_030": {"fr": "Passé enterré", "en": "Burying the Past"},
+    "TLOTF_ACHIEVEMENT_031": {"fr": "Indésiré", "en": "Unwanted"},
+    "TLOTF_ACHIEVEMENT_032": {"fr": "Tenue jusqu'à la fin", "en": "Unbroken to the End"},
+    "TLOTF_ACHIEVEMENT_033": {"fr": "Ailes du deuil", "en": "Wings of Grief"},
+    "TLOTF_ACHIEVEMENT_034": {"fr": "Péché aux deux visages", "en": "Twin Faces of Sin"},
+    "TLOTF_ACHIEVEMENT_035": {"fr": "Jugement", "en": "Judgement"},
+    "TLOTF_ACHIEVEMENT_036": {"fr": "La fin de la traque", "en": "Hunt's End"},
+    "TLOTF_ACHIEVEMENT_037": {"fr": "Le roi est mort", "en": "The King is Dead"},
+    "TLOTF_ACHIEVEMENT_038": {"fr": "Faim assouvie", "en": "A Hunger Sated"},
+    "TLOTF_ACHIEVEMENT_039": {"fr": "Déchéance", "en": "Fallen"},
+    "TLOTF_ACHIEVEMENT_040": {"fr": "Pas de quartier", "en": "None Shall be Spared"},
+    "TLOTF_ACHIEVEMENT_041": {"fr": "Le prix du savoir", "en": "The Price of Knowledge"},
+    "TLOTF_ACHIEVEMENT_042": {"fr": "Élément du divin", "en": "Part of the Divine"},
+    "TLOTF_ACHIEVEMENT_043": {"fr": "Retour sur la route", "en": "Travels Resumed"},
+    "TLOTF_ACHIEVEMENT_044": {"fr": "Tourner la page", "en": "Moving On"},
+    "TLOTF_ACHIEVEMENT_045": {"fr": "Culte des héros", "en": "Hero Worship"},
+    "TLOTF_ACHIEVEMENT_046": {"fr": "L'héritage d'Antanas", "en": "Antanas' Legacy"},
+    "TLOTF_ACHIEVEMENT_047": {"fr": "Fidèle", "en": "Faithful"},
+    "TLOTF_ACHIEVEMENT_048": {"fr": "Sans but", "en": "Without Purpose"},
+    "TLOTF_ACHIEVEMENT_049": {"fr": "Le repos d'une reine", "en": "A Queen's Rest"},
+    "TLOTF_ACHIEVEMENT_050": {"fr": "La dernière étape", "en": "The Last Step"},
+    "TLOTF_ACHIEVEMENT_051": {"fr": "Reflet vengeur", "en": "Vengeful Reflection"},
+    "TLOTF_ACHIEVEMENT_052": {"fr": "Seigneur des ressuscités", "en": "Lord of the Risen"},
+    "TLOTF_ACHIEVEMENT_053": {"fr": "La lumière est notre guide", "en": "In Light we Walk"},
+    "TLOTF_ACHIEVEMENT_054": {"fr": "Retour au néant", "en": "Back to the Void"},
+    "TLOTF_ACHIEVEMENT_055": {"fr": "Ombre dissipée", "en": "A Shadow Dispelled"},
+    "TLOTF_ACHIEVEMENT_063": {"fr": "Une trace de venin", "en": "A Trace of Venom"},
+    "TLOTF_ACHIEVEMENT_083": {"fr": "Le Ver se réveille", "en": "The Worm Stirs"},
+    "TLOTF_ACHIEVEMENT_084": {"fr": "Promesse tenue", "en": "Promise Kept"},
+    "TLOTF_ACHIEVEMENT_085": {"fr": "Mis à genoux", "en": "Brought Low"},
+    "TLOTF_ACHIEVEMENT_086": {"fr": "L'Élu d'Adyr", "en": "Adyr's Chosen"},
+    "TLOTF_ACHIEVEMENT_087": {"fr": "Conquérant des Épreuves", "en": "Conqueror of Hardships"}
+  },
+  "tips": [
+    {
+      "achievement": "TLOTF_ACHIEVEMENT_014",
+      "tip": {"fr": "Les objets d'amélioration sont surtout dans l'Umbral : change de monde dès qu'un corps brille dans un mur, et vide-le avec la lampe.", "en": "The upgrade items are mostly in Umbral: switch worlds when a body glows in a wall, and drain it with the lamp."},
+      "spoiler": {"fr": "Il te faut des Saintly Quintessence. Donne-les à Pieta, au Pont du Repos astral. Les derniers niveaux en demandent plusieurs.", "en": "You need Saintly Quintessence. Give them to Pieta at Skyrest Bridge. The last levels ask for several."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/upgrade-sanguinarix-lords-of-the-fallen/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/480740/article/lords-of-the-fallen-how-to-fully-upgrade-healing-saintly-quintessence-locations/"}
+      ]
+    },
+    {
+      "achievement": "TLOTF_ACHIEVEMENT_016",
+      "tip": {"fr": "Les runes se débloquent chez le forgeron, une fois que tu lui as apporté une tablette. Il faut aussi une arme améliorée.", "en": "Runes unlock at the blacksmith, once you bring over a tablet. You also need an upgraded weapon."},
+      "spoiler": {"fr": "La première tablette est dans la grotte de Drustan, juste après un pont de l'Umbral, sur le chemin de Fitzroy's Gorge.", "en": "The first tablet is in Drustan's cave, right after an Umbral bridge, on the way through Fitzroy's Gorge."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/479437/article/lords-of-the-fallen-how-to-unlock-runes-sockets-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lords-of-the-fallen-2023-how-to-get-weapon-runes"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/480586/article/lords-of-the-fallen-how-to-find-all-rune-tablets/"}
+      ]
+    },
+    {
+      "achievement": "TLOTF_ACHIEVEMENT_017",
+      "tip": {"fr": "Il faut trois tablettes pour ouvrir les trois emplacements d'une arme.", "en": "You need three tablets to open all three slots on a weapon."},
+      "spoiler": {"fr": "Elles sont à Fitzroy's Gorge, dans une maison d'Upper Calrath (devant la cheminée) et dans un coffre au pied de la Tower of Penance.", "en": "They are in Fitzroy's Gorge, in a house in Upper Calrath (by the fireplace) and in a chest at ground level in the Tower of Penance."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lords-of-the-fallen-2023-all-3-tablet-locations-gerlinde-sparky-side-quest-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/480586/article/lords-of-the-fallen-how-to-find-all-rune-tablets/"}
+      ]
+    },
+    {
+      "achievement": "TLOTF_ACHIEVEMENT_018",
+      "tip": {"fr": "Il existe seulement trois ciseaux antédiluviens, tous cachés dans l'Umbral.", "en": "There are only three Antediluvian Chisels, all hidden in Umbral."},
+      "spoiler": {"fr": "Sur la place ronde de Lower Calrath, dans l'arène de Folard (Fief of the Chill Curse) et dans une salle du Leprosarium. Donne-les à Molhu.", "en": "In the round square of Lower Calrath, in Folard's arena (Fief of the Chill Curse) and in a room of the Leprosarium. Give them to Molhu."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/480666/article/lords-of-the-fallen-where-to-find-all-antideluvian-chisels/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lords-of-the-fallen-2023-all-antediluvian-chisel-locations-carving-out-victory-trophy"}
+      ]
+    },
+    {
+      "achievement": "TLOTF_ACHIEVEMENT_022",
+      "tip": {"fr": "Joue connecté et cherche les lanternes rouges au sol : chacune mène à l'ennemi qui a tué un autre joueur.", "en": "Play online and look for red lanterns on the ground: each one leads to the enemy that killed another player."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-plucked-eyeballs-in-lords-of-the-fallen/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/how-to-use-eyes-of-vengeance-in-lords-of-the-fallen/"}
+      ]
+    },
+    {
+      "achievement": "TLOTF_ACHIEVEMENT_026",
+      "tip": {"fr": "Joue connecté et cherche les lanternes rouges au sol : chacune mène à l'ennemi qui a tué un autre joueur.", "en": "Play online and look for red lanterns on the ground: each one leads to the enemy that killed another player."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-plucked-eyeballs-in-lords-of-the-fallen/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/how-to-use-eyes-of-vengeance-in-lords-of-the-fallen/"}
+      ]
+    },
+    {
+      "achievement": "TLOTF_ACHIEVEMENT_032",
+      "tip": {"fr": "Ce boss est dans une zone facultative : l'histoire ne t'y mène pas.", "en": "This boss is in an optional area: the story does not take you there."},
+      "spoiler": {"fr": "Bats le Skinstealer dans la Cistern, sers-toi de sa clé pour vider l'eau, puis descends par les cages jusqu'à Revelation Depths.", "en": "Beat the Skinstealer in the Cistern, use the key it drops to drain the water, then go down the cages to Revelation Depths."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lords-of-the-fallen-2023-how-to-get-to-revelation-depths"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/483554/article/lords-of-the-fallen-10-weapons-that-are-perfect-for-ng/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lords-of-the-fallen-2023-how-to-get-all-endings"}
+      ]
+    },
+    {
+      "achievement": "TLOTF_ACHIEVEMENT_038",
+      "missable": true,
+      "tip": {"fr": "Ce boss n'apparaît que sur le chemin d'une fin précise, la plus longue à préparer.", "en": "This boss only appears on the way to one specific ending, the longest one to set up."},
+      "spoiler": {"fr": "C'est celui de la fin de l'Umbral : ne purifie aucune balise.", "en": "It belongs to the Umbral ending: do not cleanse any beacon."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/480427/article/lords-of-the-fallen-how-to-unlock-the-umbral-ending-secret-guide/"},
+        {"name": "GameLeap", "url": "https://www.gameleap.com/articles/lords-of-the-fallen-2023-how-to-unlock-the-umbral-ending"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/480741/article/lords-of-the-fallen-how-to-unlock-all-endings/"}
+      ]
+    },
+    {
+      "achievement": "TLOTF_ACHIEVEMENT_039",
+      "missable": true,
+      "tip": {"fr": "Ce combat n'existe que dans une des trois fins. Garde cette fin pour une de tes parties.", "en": "This fight only exists in one of the three endings. Keep that ending for one of your runs."},
+      "spoiler": {"fr": "C'est la fin de Radiance : purifie les cinq balises, bats le Monarque morcelé, puis touche l'effigie d'Adyr.", "en": "It is the Radiant ending: cleanse all five beacons, beat the Sundered Monarch, then touch the Effigy of Adyr."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/480741/article/lords-of-the-fallen-how-to-unlock-all-endings/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-all-endings-lords-of-the-fallen/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lords-of-the-fallen-2023-how-to-get-all-endings"}
+      ]
+    },
+    {
+      "achievement": "TLOTF_ACHIEVEMENT_041",
+      "tip": {"fr": "Parle-lui jusqu'au bout à chaque visite : il réclame huit objets, l'un après l'autre, sans dire où ils sont.", "en": "Talk to them until the end on every visit: they want eight items, one after the other, without saying where they are."},
+      "spoiler": {"fr": "Dunmire se tient au Pont du Repos astral. Le tome de l'Umbral, par exemple, se trouve à Upper Calrath, après la Progéniture répudiée.", "en": "Dunmire stays at Skyrest Bridge. The Umbral Tome, for instance, is in Upper Calrath, after the Spurned Progeny."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/483554/article/lords-of-the-fallen-10-weapons-that-are-perfect-for-ng/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/where-to-find-the-umbral-tome-in-lords-of-the-fallen/"}
+      ]
+    },
+    {
+      "achievement": "TLOTF_ACHIEVEMENT_043",
+      "missable": true,
+      "tip": {"fr": "Attention au troisième objet de cette quête : tu ne peux le donner qu'à une seule personne par partie.", "en": "Mind the third item of this quest: you can give it to only one person per run."},
+      "spoiler": {"fr": "Donne la dernière tablette à Flammesh, pas à Gerlinde. La forgeronne doublera ses prix, mais tu pourras gérer les runes à tous les vestiges.", "en": "Give the last tablet to Sparky, not to Gerlinde. The blacksmith will double her prices, but you can handle runes at every Vestige."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lords-of-the-fallen-2023-all-3-tablet-locations-gerlinde-sparky-side-quest-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/480586/article/lords-of-the-fallen-how-to-find-all-rune-tablets/"}
+      ]
+    },
+    {
+      "achievement": "TLOTF_ACHIEVEMENT_046",
+      "tip": {"fr": "Retourne parler à Andreas au Pont du Repos astral après chaque gros boss, et rapporte-lui le livre qu'il réclame.", "en": "Go back to Andreas at Skyrest Bridge after each big boss, and bring back the book he asks for."},
+      "spoiler": {"fr": "Le livre sort d'un stigmate d'Upper Calrath, dans une pièce près du raccourci qui ramène au Pont du Repos astral.", "en": "The book comes from a stigma in Upper Calrath, in a room near the shortcut back to Skyrest Bridge."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lords-of-the-fallen-2023-andreas-of-ebb-side-quest-guide-antanas-legacy"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/find-andreas-of-ebbs-book-lords-of-the-fallen/"}
+      ]
+    },
+    {
+      "achievement": "TLOTF_ACHIEVEMENT_052",
+      "missable": true,
+      "tip": {"fr": "Ta façon de traiter les balises décide de la fin. Une seule balise purifiée trop tôt et celle-ci est perdue pour la partie.", "en": "How you treat the beacons decides the ending. Cleanse a single one too early and this ending is lost for the run."},
+      "spoiler": {"fr": "Ne purifie rien, garde la rune d'Adyr, bats le Monarque morcelé et montre la rune à l'effigie. Reviens ensuite l'utiliser sur les cinq balises, puis parle à Iselle à l'Empyrée.", "en": "Cleanse nothing, keep the Rune of Adyr, beat the Sundered Monarch and use the rune at the effigy. Then go back and use it on all five beacons, and talk to Iselle at the Empyrean."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/480741/article/lords-of-the-fallen-how-to-unlock-all-endings/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-all-endings-lords-of-the-fallen/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lords-of-the-fallen-2023-how-to-get-all-endings"}
+      ]
+    },
+    {
+      "achievement": "TLOTF_ACHIEVEMENT_053",
+      "missable": true,
+      "tip": {"fr": "C'est la fin la plus simple : suis l'objectif principal et purifie chaque balise.", "en": "This is the simplest ending: follow the main objective and cleanse every beacon."},
+      "spoiler": {"fr": "Il y en a cinq. Entre ensuite au château de Bramis, bats le Monarque morcelé, puis Adyr.", "en": "There are five. Then enter Bramis Castle, beat the Sundered Monarch, then Adyr."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/480741/article/lords-of-the-fallen-how-to-unlock-all-endings/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-all-endings-lords-of-the-fallen/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lords-of-the-fallen-2023-how-to-get-all-endings"}
+      ]
+    },
+    {
+      "achievement": "TLOTF_ACHIEVEMENT_054",
+      "missable": true,
+      "tip": {"fr": "Garde cette fin pour une partie suivante : elle sacrifie plusieurs personnages utiles, et aucune balise ne doit être purifiée.", "en": "Keep this ending for a later run: it sacrifices several useful characters, and no beacon may be cleansed."},
+      "spoiler": {"fr": "Achète le Scouring Clump à Molhu, utilise-le au fond de Revelation Depths, puis suis les demandes du reste humain. Fais tout avant d'entrer au château de Bramis.", "en": "Buy the Scouring Clump from Molhu, use it at the bottom of Revelation Depths, then follow what the remnant asks. Get ready before you enter Bramis Castle."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/480427/article/lords-of-the-fallen-how-to-unlock-the-umbral-ending-secret-guide/"},
+        {"name": "GameLeap", "url": "https://www.gameleap.com/articles/lords-of-the-fallen-2023-how-to-unlock-the-umbral-ending"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lords-of-the-fallen-2023-how-to-get-all-endings"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-all-endings-lords-of-the-fallen/"}
+      ]
+    },
+    {
+      "achievement": "TLOTF_ACHIEVEMENT_055",
+      "tip": {"fr": "Cet ennemi vient à toi si tu restes trop longtemps dans l'Umbral. Il frappe très fort : reviens quand tu as un bon niveau.", "en": "This enemy comes to you if you stay in Umbral for too long. It hits very hard: come back at a good level."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/can-you-kill-grim-reaper-lords-of-the-fallen/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/478275/article/lords-of-the-fallen-how-to-get-vestige-seedlings/"}
+      ]
+    },
+    {
+      "achievement": "TLOTF_ACHIEVEMENT_056",
+      "tip": {"fr": "Vide d'abord la posture de l'ennemi, puis brise-la avec une attaque lourde chargée, un coup de pied ou une parade. Frappe aussitôt.", "en": "Empty the enemy's posture first, then break it with a charged heavy attack, a kick or a parry. Strike right away."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/478296/article/lords-of-the-fallen-how-to-perform-critical-attacks/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/grievous-strike-lords-of-the-fallen/"}
+      ]
+    },
+    {
+      "achievement": "TLOTF_ACHIEVEMENT_057",
+      "tip": {"fr": "Cherche un parterre de fleurs de l'Umbral et vise-le avec la lampe. Molhu vend ces graines, et les ennemis de l'Umbral en lâchent.", "en": "Look for an Umbral flowerbed and aim the lamp at it. Molhu sells these seeds, and Umbral enemies drop them."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/478275/article/lords-of-the-fallen-how-to-get-vestige-seedlings/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/find-vestige-seeds-lords-of-the-fallen/"}
+      ]
+    },
+    {
+      "achievement": "TLOTF_ACHIEVEMENT_060",
+      "tip": {"fr": "Le bol se récupère tôt, dans un grand ventre suspendu de l'Umbral. Molhu n'est visible que dans l'Umbral, lui aussi.", "en": "The bowl can be found early, in an Umbral pod. Molhu is only visible in Umbral too."},
+      "spoiler": {"fr": "Pars du vestige de Blind Agatha, à Pilgrim's Perch, suis le chemin jusqu'à l'échelle en cul-de-sac, et passe dans l'Umbral.", "en": "Start at the Vestige of Blind Agatha, in Pilgrim's Perch, follow the path to the dead-end ladder, and switch to Umbral."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/bowl-of-revelations-lords-of-the-fallen/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lords-of-the-fallen-2023-how-to-get-boss-weapons"}
+      ]
+    },
+    {
+      "achievement": "TLOTF_ACHIEVEMENT_063",
+      "missable": true,
+      "tip": {"fr": "Ne frappe jamais la statue qui fredonne : la briser met fin à la quête.", "en": "Never hit the humming statue: breaking it ends the quest."},
+      "spoiler": {"fr": "Kukajin est pétrifiée dans une grotte de la Forsaken Fen. Un sort comme Sanctify la libère. Retrouve-la ensuite au Pont du Repos astral et appelle-la contre des boss.", "en": "Kukajin is petrified in a cave of the Forsaken Fen. A spell like Sanctify frees her. Then meet her at Skyrest Bridge and summon her against bosses."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/help-kukajin-lords-of-the-fallen/"},
+        {"name": "GameLeap", "url": "https://www.gameleap.com/articles/lords-of-the-fallen-2023-guide-helping-kukajins-statue"}
+      ]
+    }
+  ]
+}

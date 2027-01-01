@@ -1,0 +1,176 @@
+{
+  "appid": 2255370,
+  "game": "Directive 8020",
+  "checked": "2027-01-01",
+  "hidden": {
+    "HUMANITARIAN": {"fr": "Humanitaire", "en": "Humanitarian"},
+    "THUMBONTHELASTPAGE": {"fr": "Seconde chance", "en": "Thumb on the Last Page"},
+    "ODEATH": {"fr": "Ô Mort", "en": "O Death"},
+    "DEARMUM": {"fr": "Chère maman...", "en": "Dear Mum..."},
+    "NOSTONELEFTUNTURNED": {"fr": "Dans chaque recoin", "en": "No Stone Left Unturned"},
+    "PERSONALITYMANIFEST": {"fr": "Personnalité dévoilée", "en": "Personality Manifest"},
+    "ALLPOSSIBLEFUTURES": {"fr": "Tous les futurs possibles", "en": "All Possible Futures"},
+    "SOCIALBUTTERFLY": {"fr": "Pipelette", "en": "Social Butterfly"},
+    "NOTTODAYBOSS": {"fr": "Pas aujourd'hui, chef", "en": "Not Today, Boss"},
+    "ALWAYSWEARASEATBELT": {"fr": "Bouclons-la", "en": "Always Wear a Seatbelt"},
+    "LOSTANDFOUND": {"fr": "Objet trouvé", "en": "Lost and Found"},
+    "RIGHTTOBEARARMS": {"fr": "Permis de port d'arme", "en": "Right to Bear Arms"},
+    "ORGANICWASTEDISPOSAL": {"fr": "Traitement des déchets", "en": "Organic Waste Disposal"},
+    "ISTHISDECAF": {"fr": "C'est du déca ?", "en": "Is This Decaf?"},
+    "SUSPECTACQUITTED": {"fr": "Suspect acquitté", "en": "Suspect Acquitted"},
+    "NDABREAKER": {"fr": "Rupture de confidentialité", "en": "NDA Breaker"}
+  },
+  "tips": [
+    {
+      "achievement": "PAINTTHEWALLS",
+      "tip": {"fr": "Garde-le pour la fin : termine d'abord une partie où tout le monde vit, puis reviens en arrière avec les embranchements et rate tes QTE exprès.", "en": "Keep it for last: first finish a run where everyone lives, then rewind with the Turning Points and fail your QTEs on purpose."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/directive-8020-trophy-guide-the-fastest-path-to-platinum/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/directive-8020-trophy-guide-best-ending-and-cleanup-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "HUMANITARIAN",
+      "tip": {"fr": "Vise-le dès la première partie : réussis tous les QTE et ne te fais jamais attraper. Si quelqu'un meurt, un embranchement te ramène au bon moment.", "en": "Aim for it on your first run: pass every QTE and never get caught. If someone dies, a Turning Point takes you back to the right moment."},
+      "spoiler": {"fr": "Épisode 2 : coupe l'ordinateur d'atterrissage. Épisode 3 : Stafford reste assis. Épisode 5 : endors Williams et sauve Anders. Épisode 6 : ne tire pas sur Williams. Épisode 7 : prends à droite. Épisode 8 : aide Stafford, puis ouvre à Mitchell.", "en": "Episode 2: shut down the landing computer. Episode 3: Stafford stays seated. Episode 5: sedate Williams and save Anders. Episode 6: do not shoot Williams. Episode 7: go right. Episode 8: help Stafford, then let Mitchell in."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/directive-8020-trophy-guide-best-ending-and-cleanup-roadmap/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/directive-8020-everyone-lives"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/directive-8020-survival-guide-how-to-save-the-crew/"}
+      ]
+    },
+    {
+      "achievement": "ODEATH",
+      "tip": {"fr": "Inutile de les chercher trop tôt : un premier objet, très tard dans le jeu, fait apparaître les autres. Reviens ensuite en arrière avec les embranchements.", "en": "No use looking for them too early: a first item, very late in the game, makes the others appear. Then go back with the Turning Points."},
+      "spoiler": {"fr": "Le premier est dans l'épisode 8, au passage « The Way Back » : mets une batterie dans la bouche d'aération éteinte et entre. Les quatre autres sont dans les épisodes 1, 3 et 5.", "en": "The first one is in Episode 8, in \\\"The Way Back\\\": put a battery in the powered-down vent and crawl in. The other four are in Episodes 1, 3 and 5."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/is-the-curator-in-directive-8020-how-to-unlock-him/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/directive-8020-all-curator-secrets/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/directive-8020-trophy-guide-the-fastest-path-to-platinum/"}
+      ]
+    },
+    {
+      "achievement": "DEARMUM",
+      "tip": {"fr": "Les dix enregistrements sont sur des écrans au mur, souvent à l'écart de l'objectif. Aucun n'est perdu pour de bon : tu peux rejouer le passage.", "en": "The ten recordings are on wall screens, often away from the objective. None is lost for good: you can replay the section."},
+      "spoiler": {"fr": "Il y en a deux dans chacun des épisodes 1, 2 et 3, un dans le 5, un dans le 6 et deux dans le 8.", "en": "There are two in each of Episodes 1, 2 and 3, one in Episode 5, one in Episode 6 and two in Episode 8."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/directive-8020-all-simms-recordings/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/directive-8020-guide-all-10-simms-recording-locations"}
+      ]
+    },
+    {
+      "achievement": "NOSTONELEFTUNTURNED",
+      "tip": {"fr": "Un secret ramassé reste acquis. Après l'histoire, reviens avec les embranchements aux seuls passages où il t'en manque un.", "en": "A secret stays collected once you pick it up. After the story, use the Turning Points to go back only to the sections where you missed one."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/directive-8020-all-secrets-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/directive-8020-all-collectables-locations/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/directive-8020-trophy-guide-best-ending-and-cleanup-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "ALLPOSSIBLEFUTURES",
+      "tip": {"fr": "Tes réponses font pencher chaque personnage vers un trait. Reste sur la même ligne toute une partie, messagerie comprise, puis rejoue avec l'attitude inverse.", "en": "Your answers push each character towards a trait. Stick to one line for a whole run, messages included, then replay with the opposite attitude."},
+      "spoiler": {"fr": "Pour la partie où tout le monde vit : Cooper plaisante, Young est loyale, Eisele compatit, Stafford soutient les autres et Cernan philosophe.", "en": "For the run where everyone lives: Cooper jokes, Young is loyal, Eisele is compassionate, Stafford is supportive and Cernan is philosophical."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/directive-8020-trophy-guide-the-fastest-path-to-platinum/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/directive-8020-trophy-guide-best-ending-and-cleanup-roadmap/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/directive-8020-survival-guide-how-to-save-the-crew/"}
+      ]
+    },
+    {
+      "achievement": "NOTTODAYBOSS",
+      "tip": {"fr": "Ça se joue au début de l'épisode 3. Observe ses rondes avant de bouger, et n'avance que quand il a le dos tourné.", "en": "It happens at the start of Episode 3. Watch his patrol before you move, and only go when his back is turned."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/directive-8020-escape-williams-as-cernan-and-unlock-not-today-boss/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/directive-8020-trophy-guide-best-ending-and-cleanup-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "ALWAYSWEARASEATBELT",
+      "tip": {"fr": "Le titre dit tout : dans l'épisode 3, ne quitte pas ton siège, même si une autre action est proposée.", "en": "The name says it all: in Episode 3, do not leave your seat, even if another action is offered."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/directive-8020-trophy-guide-the-fastest-path-to-platinum/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/directive-8020-trophy-guide-best-ending-and-cleanup-roadmap/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/directive-8020-everyone-lives"}
+      ]
+    },
+    {
+      "achievement": "LOSTANDFOUND",
+      "tip": {"fr": "Il est dans l'épisode 3, quand tu joues Cooper. Fouille le réfectoire avant de suivre l'objectif.", "en": "It is in Episode 3, while you play as Cooper. Search the mess hall before following the objective."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/directive-8020-trophy-guide-the-fastest-path-to-platinum/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/directive-8020-trophy-guide-best-ending-and-cleanup-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "RIGHTTOBEARARMS",
+      "tip": {"fr": "Le choix arrive dans l'épisode 4, avec Eisele. Pour sauver tout le monde, mieux vaut refuser : prends celui-ci en revenant à l'embranchement.", "en": "The choice comes in Episode 4, with Eisele. To save everyone it is safer to refuse: get this one by going back to the Turning Point."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/directive-8020-trophy-guide-the-fastest-path-to-platinum/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/directive-8020-trophy-guide-best-ending-and-cleanup-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "ORGANICWASTEDISPOSAL",
+      "tip": {"fr": "C'est dans l'épisode 5, avec Eisele : active les trois interrupteurs sans te faire attraper.", "en": "This is in Episode 5, with Eisele: activate all three switches without getting caught."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/directive-8020-trophy-guide-the-fastest-path-to-platinum/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/directive-8020-trophy-guide-best-ending-and-cleanup-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "ISTHISDECAF",
+      "tip": {"fr": "Tout dépend de Cooper, et ça commence tôt : choisis les réponses drôles dès que tu peux, même dans la messagerie.", "en": "It all depends on Cooper, and it starts early: pick the joking answers whenever you can, even in messages."},
+      "spoiler": {"fr": "Dans l'épisode 5, une Cooper assez joueuse accepte d'aider Anders à endormir Williams. Trop sérieuse, elle refuse.", "en": "In Episode 5, a playful enough Cooper agrees to help Anders sedate Williams. If she is too serious, she refuses."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/directive-8020-trophy-guide-the-fastest-path-to-platinum/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/directive-8020-survival-guide-how-to-save-the-crew/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/directive-8020-everyone-lives"}
+      ]
+    },
+    {
+      "achievement": "THISSTEAKSRAW",
+      "tip": {"fr": "Ça se prépare trois épisodes à l'avance, au moment de choisir quel système couper.", "en": "You set this up three episodes ahead, when you choose which system to shut down."},
+      "spoiler": {"fr": "Dans l'épisode 2, coupe l'ordinateur d'atterrissage et garde l'extinction d'incendie active. Dans l'épisode 5, sauve Anders : le système s'occupe de Mitchell.", "en": "In Episode 2, shut down the landing computer and keep fire control running. In Episode 5, save Anders: the system takes care of Mitchell."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/directive-8020-trophy-guide-the-fastest-path-to-platinum/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/directive-8020-trophy-guide-best-ending-and-cleanup-roadmap/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/directive-8020-everyone-lives"}
+      ]
+    },
+    {
+      "achievement": "SUSPECTACQUITTED",
+      "tip": {"fr": "Dans l'épisode 6, garde ton sang-froid : baisse ton arme et laisse le scanner faire son travail.", "en": "In Episode 6, keep your cool: lower your weapon and let the scanner do its job."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/directive-8020-trophy-guide-the-fastest-path-to-platinum/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/directive-8020-survival-guide-how-to-save-the-crew/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/directive-8020-everyone-lives"}
+      ]
+    },
+    {
+      "achievement": "HUMANAFTERALL",
+      "tip": {"fr": "Il faut que tout le monde soit vivant dans l'épisode 6. Ne tire sur personne avant d'avoir vu le résultat du scanner.", "en": "Everyone must be alive in Episode 6. Do not shoot anyone before you see the scanner result."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/directive-8020-trophy-guide-the-fastest-path-to-platinum/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/directive-8020-survival-guide-how-to-save-the-crew/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/directive-8020-everyone-lives"}
+      ]
+    },
+    {
+      "achievement": "THISISNOTAPLACEOFHONOR",
+      "tip": {"fr": "Ce sont les deux réponses d'un même choix, dans l'épisode 6. Prends l'une, puis reviens à l'embranchement pour l'autre.", "en": "These are two answers to the same choice, in Episode 6. Take one, then go back to the Turning Point for the other."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/directive-8020-trophy-guide-the-fastest-path-to-platinum/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/directive-8020-trophy-guide-best-ending-and-cleanup-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "MESSAGEINABOTTLE",
+      "tip": {"fr": "Ce sont les deux réponses d'un même choix, dans l'épisode 6. Prends l'une, puis reviens à l'embranchement pour l'autre.", "en": "These are two answers to the same choice, in Episode 6. Take one, then go back to the Turning Point for the other."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/directive-8020-trophy-guide-the-fastest-path-to-platinum/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/directive-8020-trophy-guide-best-ending-and-cleanup-roadmap/"}
+      ]
+    }
+  ]
+}

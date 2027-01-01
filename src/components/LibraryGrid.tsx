@@ -9,7 +9,7 @@ import { GameCard } from "./GameCard";
 import { useVirtualRows } from "./useVirtualRows";
 
 const CARD_MIN: Record<CoverSize, number> = { small: 104, medium: 138, large: 196 };
-const GAP_X = 14;
+const GAP_X = 16;
 /** Hauteur du titre et de la ligne sous la jaquette (estimation avant la première mesure). */
 const TEXT_H = 46;
 

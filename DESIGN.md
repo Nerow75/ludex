@@ -208,9 +208,11 @@ Une palette de rangement, pas de décor : quatre gris, trois textes, un accent, 
 ## Layout
 
 - Grille de 4 px : `--lx-space-half` (2) puis `--lx-space-1` (4) à `--lx-space-18` (72), indice = multiple de 4. Les écarts entre icône et texte sont de 8 px.
-- Fenêtre : barre latérale à gauche (212 px ouverte, 92 px repliée), rangée du haut de 36 px (recherche à gauche, 200 à 460 px, toujours au même endroit ; titre d'une collection ou des résultats ; Ajouter et Actualiser à droite), section dessous avec 24 px de marge latérale (`--page-x`). 20 px entre la barre des launchers et les jaquettes, pour que le contour au survol ne touche rien. Barre des raccourcis de 40 px par-dessus le bas du contenu, seulement pendant la navigation au clavier ou à la manette.
+- **Trois écarts, chacun le double du précédent** (demande de Nerow, 1er janvier 2027) : `--lx-gap-in` 8 px entre deux boutons d'une même rangée, `--lx-gap` 16 px entre deux blocs (bord de la fenêtre, recherche, barre, jaquettes, cartes, titre et son contenu) et `--lx-gap-section` 32 px entre deux sections. Un écart de mise en page prend l'un des trois, jamais 10, 12, 14, 20 ou 24. Les `--lx-space-*` restent pour l'intérieur d'un composant.
+- **Une seule ligne en haut** : chat, recherche, Ajouter, Actualiser et boutons de la fenêtre ont le même centre (34 px) et la même case de 36 px, à 8 px l'une de l'autre. Dans la barre latérale, tout commence à 16 px du bord.
+- Fenêtre : barre latérale à gauche (212 px ouverte, 92 px repliée), rangée du haut de 36 px (recherche à gauche, 200 à 460 px, toujours au même endroit ; titre d'une collection ou des résultats ; Ajouter et Actualiser à droite), section dessous, 16 px de marge latérale (`--page-x`). Le contour au survol dépasse de 4 px : il ne touche rien. Barre des raccourcis de 40 px par-dessus le bas du contenu, seulement pendant la navigation au clavier ou à la manette.
 - Sous 900 px de large, la barre latérale passe en rail ; Ctrl+B l'ouvre alors par-dessus le contenu.
-- Grille des jaquettes : `repeat(auto-fill, minmax(<taille>, 1fr))`, 104, 144 ou 196 px au choix, gouttière de 16 px.
+- Grille des jaquettes : `repeat(auto-fill, minmax(<taille>, 1fr))`, 104, 138 ou 196 px au choix, 16 px entre deux jaquettes.
 - Hauteurs de contrôle : `--lx-control-xs` 24 (puce, interrupteur), `s` 28 (bouton de liste), `m` 32 (bouton compact, filtre, champ sur place), `l` 36 (outils, réglages), `xl` 40 (bouton, barre latérale, onglet, sélecteur), `2xl` 44 (Jouer, bouton icône principal).
 - Les dimensions de mise en page (colonnes, largeurs maximales, tailles de jaquette) restent écrites dans la règle qui les porte : ce ne sont pas des échelles.
 

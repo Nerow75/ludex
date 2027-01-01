@@ -1,0 +1,177 @@
+{
+  "appid": 1282100,
+  "game": "Remnant II",
+  "checked": "2027-01-01",
+  "hidden": {
+    "Meet_Nimue": {"fr": "Déesse bleue", "en": "Blue Goddess"},
+    "Meet_Flautist": {"fr": "Un air familier", "en": "Familiar Face"},
+    "Meet_Meidra": {"fr": "Demi-mesure", "en": "Equal Measures"},
+    "Meet_Custodian": {"fr": "Sans colorant", "en": "Not a Janitor"},
+    "Meet_Mudtooth": {"fr": "Bon public", "en": "Tall Tales"},
+    "Defeat_Corrupted_Ravager": {"fr": "Chaotique", "en": "Chaos"},
+    "Defeat_Nightweaver": {"fr": "Le grand sommeil", "en": "Dark Designs"},
+    "Defeat_Final_Boss": {"fr": "L'éternité, c'est long... surtout vers la fin", "en": "Forever is a Long Time Coming"},
+    "Defeat_Abberations_A": {"fr": "Vue de l'esprit", "en": "Am I Seeing This?"},
+    "Defeat_Abberations_B": {"fr": "Fantômes mécaniques", "en": "Ghost in the Machine"},
+    "Defeat_Cube": {"fr": "Par ici la sortie", "en": "Gleaming the Cube"},
+    "Defeat_Tal_Ratha": {"fr": "Au paradis des fous", "en": "Madman's Paradise"},
+    "Defeat_Guardian": {"fr": "Surpuissance", "en": "Power Surge"},
+    "Defeat_Many_Faces": {"fr": "Caprice d'un dieu", "en": "The God Gambit"},
+    "Defeat_Mantis": {"fr": "Dernière prière", "en": "The Killing Jar"},
+    "Defeat_Faelin_Faerin": {"fr": "Traître", "en": "Traitor"},
+    "Discover_Blood_Moon_Room": {"fr": "Chambre rouge", "en": "Red Room"},
+    "Discover_Letos_Lab": {"fr": "L'agenda", "en": "The Agenda"},
+    "Obtain_Archetype_Secret": {"fr": "Chut... c'est un secret", "en": "Shhh...It's a Secret"},
+    "Obtain_Nightweaver_Item": {"fr": "Sur la toile", "en": "The Web"},
+    "Obtain_Blood_Moon_Item": {"fr": "Une lune rouge se lève", "en": "Bad Moon Rising"},
+    "Obtain_Water_Harp_Item": {"fr": "Carnage en do mineur", "en": "Carnage in C-Minor"},
+    "Upgrade_Traits_B": {"fr": "Traits au point", "en": "Maxed Out!"},
+    "Upgrade_Weapon_Mutator": {"fr": "Transmutation", "en": "Transmutate"},
+    "DLC1_Defeat_OneTrueKing": {"fr": "Régicide", "en": "Regicide"},
+    "DLC1_Obtain_Scribe_Reward": {"fr": "Un infâme festin", "en": "A Foul Feast"},
+    "DLC1_Discover_True_Ending": {"fr": "Succession", "en": "Succession"},
+    "DLC1_Obtain_Archetype": {"fr": "Maître des arts occultes", "en": "Master of the Dark Arts"},
+    "DLC1_Obtain_Warden_Reward": {"fr": "Vous pouvez passer", "en": "You Shall Pass"},
+    "DLC2_Complete": {"fr": "Requiem du royaume oublié", "en": "Requiem of the Forgotten Kingdom"},
+    "DLC2_Meet_Walt": {"fr": "Le pouvoir de l'amitié", "en": "Thank You For Being a Friend"},
+    "DLC2_Upgrade_Item": {"fr": "Le fardeau le plus lourd à porter", "en": "The Burden Hardest to Bear"},
+    "DLC2_Obtain_Archetype": {"fr": "Maîtrise des éléments", "en": "Master of Elements"},
+    "DLC2_Obtain_Crossbow": {"fr": "Brelan de carreaux", "en": "Triple Takeover"},
+    "DLC3_Obtain_Redeemer": {"fr": "Maître d'œuvre", "en": "The Master Builder"},
+    "DLC3_Obtain_SpiritAlternator": {"fr": "B.O.T.", "en": "B.O.T."},
+    "DLC3_Obtain_Archetype": {"fr": "Maîtrise de la technologie", "en": "Master of Technology"},
+    "DLC3_Obtain_Bastion": {"fr": "Sans sucres ajoutés", "en": "Still Not a Janitor"}
+  },
+  "tips": [
+    {
+      "achievement": "Meet_Meidra",
+      "tip": {"fr": "Aucune réponse n'est mauvaise : elles décident seulement du trait que tu reçois.", "en": "No answer is wrong: they only decide which trait you receive."},
+      "spoiler": {"fr": "Les réponses douces donnent le trait Barkskin, les réponses dures le trait Bloodstream.", "en": "Kind answers give the Barkskin trait, harsh ones give Bloodstream."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/meidra-question-answers-remnant-2/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/remnant-2-yaesha-questions-meidra-answers-and-rewards-guide/"}
+      ]
+    },
+    {
+      "achievement": "Meet_Mudtooth",
+      "tip": {"fr": "Il ne raconte pas tout d'un coup. Reviens lui parler quand l'histoire a avancé, jusqu'à ce qu'il te donne un objet.", "en": "He does not tell everything at once. Come back once the story has moved on, until he gives you an item."},
+      "spoiler": {"fr": "Ses dernières histoires viennent après deux mondes terminés. L'objet qu'il donne sert à fabriquer l'archétype du tireur chez Wallace.", "en": "His last stories come after two finished worlds. The item he gives is used to craft the Gunslinger archetype at Wallace."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/how-to-unlock-gunslinger-in-remnant-2/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-gunslinger-archetype-remnant-2/"}
+      ]
+    },
+    {
+      "achievement": "Defeat_Nightweaver",
+      "tip": {"fr": "Vise le point lumineux de sa poitrine. Dans la seconde partie du combat, reste loin des murs.", "en": "Aim at the glowing spot on the chest. In the second part of the fight, stay away from the walls."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/beat-nightweaver-remnant-2/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/remnant-2-losomn-guide/"}
+      ]
+    },
+    {
+      "achievement": "Defeat_Boss_No_Damage",
+      "tip": {"fr": "Un choix dans l'histoire d'un des mondes compte comme un combat gagné sans prendre un coup. Si tu tombes dessus en solo, c'est la voie la plus simple.", "en": "One story choice in one of the worlds counts as a boss fight won without a scratch. If you meet it in solo, that is the easiest way."},
+      "spoiler": {"fr": "À Yaesha, le Ravageur te demande d'achever une biche blessée. Accepte : elle ne se défend pas et le combat compte.", "en": "In Yaesha, the Ravager asks you to finish off a wounded doe. Accept: it does not fight back and the fight counts."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/kill-save-doe-remnant-2/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lifeless-heart-remnant-2-how-to-get/"}
+      ]
+    },
+    {
+      "achievement": "Discover_Blood_Moon_Room",
+      "tip": {"fr": "Quand la lune devient rouge, tire sur les petites lueurs qui volent : elles donnent la monnaie demandée. Ne quitte pas la zone par voyage rapide, l'événement s'arrêterait.", "en": "When the moon turns red, shoot the small wisps flying around: they drop the currency you need. Do not fast travel out, or the event ends."},
+      "spoiler": {"fr": "Cela se passe à Yaesha. L'autel se voit sur la carte, dans une zone de forêt. S'il n'y est pas, relance ce monde en mode aventure.", "en": "This happens in Yaesha. The altar shows on the map, in a forest area. If it is not there, reroll that world in Adventure Mode."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/remnant-2-how-to-unlock-summoner-archetype/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-blood-moon-essence-remnant-2/"}
+      ]
+    },
+    {
+      "achievement": "Discover_Letos_Lab",
+      "tip": {"fr": "Il faut avoir terminé un premier monde. Le passage se cache derrière un portail que tu croises tôt : regarde en bas avant d'entrer.", "en": "You need to have finished a first world. The way in hides behind a portal you meet early on: look down before you walk in."},
+      "spoiler": {"fr": "Dans le Labyrinthe, laisse-toi tomber derrière le portail, suis les pierres et utilise la clé de portail sur la porte fermée. Tu arrives dans une zone cachée du Bloc 13.", "en": "In the Labyrinth, drop down behind the portal, follow the ledges and use the Biome Portal Key on the locked portal. You land in a hidden area of Ward 13."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/472096/article/remnant-2-how-to-get-the-best-armor-in-the-game-leto-mark-2-location-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/remnant-2-tommy-gun-how-to-get-chicago-typewriter/"}
+      ]
+    },
+    {
+      "achievement": "Obtain_Archetype_Dual",
+      "tip": {"fr": "Les vendeurs du camp ont chacun un objet à 1 500 pièces. Apporte-le à Wallace avec 1 000 pièces et 10 cristaux de luménite, puis équipe le résultat.", "en": "The camp vendors each sell an item for 1,500 scrap. Take it to Wallace with 1,000 scrap and 10 Lumenite Crystals, then equip the result."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/change-archetype-use-multiclass-remnant-2/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/how-to-get-second-archetype-in-remnant-2/"}
+      ]
+    },
+    {
+      "achievement": "Obtain_Archetype_Secret",
+      "tip": {"fr": "Il faut un objet spécial à porter à Wallace. Le plus accessible s'achète avec une monnaie qui ne tombe que pendant un événement au ciel rouge.", "en": "You need a special item to bring to Wallace. The easiest one is bought with a currency that only drops during an event with a red sky."},
+      "spoiler": {"fr": "C'est le grimoire de l'invocateur, vendu à l'autel de la lune de sang de Yaesha contre 15 essences de lune de sang.", "en": "It is the Faded Grimoire of the Summoner, sold at Yaesha's Blood Moon Altar for 15 Blood Moon Essence."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/471585/article/remnant-2-how-to-unlock-all-secret-archetypes/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/remnant-2-how-to-unlock-summoner-archetype/"}
+      ]
+    },
+    {
+      "achievement": "Obtain_Scrap_A",
+      "tip": {"fr": "Rejoue un monde terminé en mode aventure : les ennemis y laissent bien plus, et les accessoires en double se changent en pièces. Abats aussi les ennemis d'élite du Labyrinthe en boucle.", "en": "Replay a finished world in Adventure Mode: enemies drop far more there, and duplicate accessories turn into scrap. You can also farm the Labyrinth's elite enemies."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/471575/article/remnant-2-how-to-earn-more-scrap-money-farming-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/remnant-2-guide-best-farming-locations-for-scrap-lumenite-crystals-and-more"}
+      ]
+    },
+    {
+      "achievement": "Obtain_Scrap_B",
+      "tip": {"fr": "Rejoue un monde terminé en mode aventure : les ennemis y laissent bien plus, et les accessoires en double se changent en pièces. Abats aussi les ennemis d'élite du Labyrinthe en boucle.", "en": "Replay a finished world in Adventure Mode: enemies drop far more there, and duplicate accessories turn into scrap. You can also farm the Labyrinth's elite enemies."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/471575/article/remnant-2-how-to-earn-more-scrap-money-farming-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/remnant-2-guide-best-farming-locations-for-scrap-lumenite-crystals-and-more"}
+      ]
+    },
+    {
+      "achievement": "Obtain_Nightweaver_Item",
+      "tip": {"fr": "Il faut offrir un objet à la toile, et tu le perds. Parle à la personne enfermée au sous-sol avant d'aller plus loin : sa quête donne le bon objet.", "en": "You must offer an item to the web, and you lose it. Talk to the person locked in the basement before you go further: that quest gives the right item."},
+      "spoiler": {"fr": "Trouve les trois poupées de pierre de l'asile, rends-les, puis offre la poupée de la Tisse-Nuit à la toile, dans une cellule de l'asile tourmenté.", "en": "Find the three Stone-Carved Dolls of the asylum, hand them over, then offer the Nightweaver Stone Doll to the web in a cell of the Tormented Asylum."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/471924/article/remnant-2-how-to-unlock-the-dreamcatcher-double-barrel-losomn-secrets-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/remnant-2-how-to-unlock-invader-archetype/"}
+      ]
+    },
+    {
+      "achievement": "Obtain_Boss_Alt_Reward",
+      "tip": {"fr": "Plusieurs boss de monde donnent autre chose selon la façon dont le combat se termine, ou selon ta réponse juste avant.", "en": "Several world bosses give something else depending on how the fight ends, or on what you answer just before it."},
+      "spoiler": {"fr": "À Yaesha, achève la biche au lieu d'affronter le Ravageur. À Losomn, détruis le cœur de la Tisse-Nuit pendant la première partie du combat.", "en": "In Yaesha, finish off the doe instead of fighting the Ravager. In Losomn, destroy the Nightweaver's heart during the first part of the fight."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/kill-save-doe-remnant-2/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/remnant-2-losomn-guide/"}
+      ]
+    },
+    {
+      "achievement": "Obtain_Blood_Moon_Item",
+      "tip": {"fr": "Quand la lune devient rouge, tire sur les petites lueurs qui volent : elles donnent la monnaie demandée. Ne quitte pas la zone par voyage rapide, l'événement s'arrêterait.", "en": "When the moon turns red, shoot the small wisps flying around: they drop the currency you need. Do not fast travel out, or the event ends."},
+      "spoiler": {"fr": "Cela se passe à Yaesha. L'autel se voit sur la carte, dans une zone de forêt. S'il n'y est pas, relance ce monde en mode aventure.", "en": "This happens in Yaesha. The altar shows on the map, in a forest area. If it is not there, reroll that world in Adventure Mode."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/remnant-2-how-to-unlock-summoner-archetype/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-blood-moon-essence-remnant-2/"}
+      ]
+    },
+    {
+      "achievement": "Obtain_Water_Harp_Item",
+      "tip": {"fr": "L'air à jouer n'est écrit nulle part dans le jeu. Il faut d'abord avoir ouvert le passage normal avec cette harpe.", "en": "The tune to play is not written anywhere in the game. You first need to have opened the normal way with this harp."},
+      "spoiler": {"fr": "De haut en bas, une ligne après l'autre : 1, 4, rien, 2, 5, rien, 3, rien. Une arme apparaît devant la harpe.", "en": "From top to bottom, one row after the other: 1, 4, skip, 2, 5, skip, 3, skip. A weapon appears in front of the harp."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/remnant-2-water-harp-puzzle-secret-song-carnage-in-c-minor-trophy/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-bolt-driver-gun-remnant-2/"}
+      ]
+    },
+    {
+      "achievement": "Upgrade_Relic",
+      "tip": {"fr": "Wallace s'en charge contre un simulacre, 10 cristaux de luménite et 1 000 pièces. Cass vend le simulacre 1 500 pièces si tu n'en trouves pas.", "en": "Wallace does it for one Simulacrum, 10 Lumenite Crystals and 1,000 scrap. Cass sells the Simulacrum for 1,500 scrap if you cannot find one."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/more-dragon-heart-charges-remnant-2/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/how-to-farm-simulacrum-in-remnant-2/"}
+      ]
+    }
+  ]
+}

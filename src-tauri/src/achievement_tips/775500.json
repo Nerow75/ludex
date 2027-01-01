@@ -1,0 +1,72 @@
+{
+  "appid": 775500,
+  "game": "Scarlet Nexus",
+  "checked": "2027-01-01",
+  "hidden": {
+    "Trophy_Title_00": {"fr": "Trame de Fils rouges", "en": "Woven Red Threads"},
+    "Trophy_Title_01": {"fr": "Gardien écarlate", "en": "Scarlet Guardian"},
+    "Trophy_Title_02": {"fr": "Conclusion historique", "en": "Conclusion of Millenia"},
+    "Trophy_Title_03": {"fr": "Vers un avenir inconnu", "en": "To the Unknown Future"},
+    "Trophy_Title_04": {"fr": "Recueil de fragments d'histoire", "en": "Collecting Fragments of History"},
+    "Trophy_Title_05": {"fr": "Des Fils rouges pour deux", "en": "Red Strings for Two"},
+    "Trophy_Title_26": {"fr": "Égarement", "en": "One Lost in Madness"},
+    "Trophy_Title_32": {"fr": "Protection !", "en": "Protect!"},
+    "Trophy_Title_33": {"fr": "Archiviste", "en": "Knowledge of the Past"},
+    "Trophy_Title_40": {"fr": "Bakis", "en": "Baki-s"},
+    "Trophy_Title_42": {"fr": "Roue libre", "en": "Wheels Gone Wild"},
+    "Trophy_Title_49": {"fr": "L'incident de Suoh", "en": "Suoh Incident"},
+    "Trophy_Title_50": {"fr": "Objectif commun", "en": "One Will"}
+  },
+  "tips": [
+    {
+      "achievement": "Trophy_Title_16",
+      "tip": {"fr": "Les cadeaux et les épisodes de relation font monter l'affinité, et les cadeaux se trouvent surtout à l'échange en boutique. Change souvent d'équipe pour que tout le monde progresse.", "en": "Gifts and Bond Episodes raise the bond, and gifts mostly come from the shop's exchange. Rotate your party often so that everyone progresses."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/raise-bond-level-scarlet-nexus/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-importance-of-the-bond-system-in-scarlet-nexus/"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_17",
+      "tip": {"fr": "Les cadeaux et les épisodes de relation font monter l'affinité, et les cadeaux se trouvent surtout à l'échange en boutique. Change souvent d'équipe pour que tout le monde progresse.", "en": "Gifts and Bond Episodes raise the bond, and gifts mostly come from the shop's exchange. Rotate your party often so that everyone progresses."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/raise-bond-level-scarlet-nexus/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-importance-of-the-bond-system-in-scarlet-nexus/"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_23",
+      "tip": {"fr": "Vide d'abord la jauge sous la vie de l'ennemi, puis appuie sur la commande affichée : L2 sur PlayStation, LT sur Xbox.", "en": "First empty the crush bar of the enemy, then press the button shown: L2 on PlayStation, LT on Xbox."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/scarlet-nexus-brain-crush/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/scarlet-nexus-help-help-with-a-report-side-quest-guide-how-to-do-brain-crush"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_30",
+      "tip": {"fr": "Les points viennent des montées de niveau. Termine les quêtes annexes et repasse dans les anciens lieux pour battre des ennemis faciles qui rapportent beaucoup d'EXP.", "en": "Points come from levelling up. Finish side quests and go back to earlier areas to beat easy enemies that give plenty of EXP."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/scarlet-nexus-brain-points/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/scarlet-nexus-guide-how-to-farm-exp-and-best-skills-for-yuito-and-kasane"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_31",
+      "tip": {"fr": "Les points viennent des montées de niveau. Termine les quêtes annexes et repasse dans les anciens lieux pour battre des ennemis faciles qui rapportent beaucoup d'EXP.", "en": "Points come from levelling up. Finish side quests and go back to earlier areas to beat easy enemies that give plenty of EXP."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/scarlet-nexus-brain-points/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/scarlet-nexus-guide-how-to-farm-exp-and-best-skills-for-yuito-and-kasane"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_41",
+      "tip": {"fr": "Une vision de combo s'ouvre quand l'affinité avec cet allié atteint le niveau 3. Offre des cadeaux et fais ses épisodes de relation.", "en": "A Combo Vision unlocks when your bond with that ally reaches level 3. Give gifts and play their Bond Episodes."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/scarlet-nexus-link-expert/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/scarlet-nexus-combo-vision/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/scarlet-nexus-fire-with-fire-side-quest-guide-how-to-do-combo-vision/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/scarlet-nexus-busy-bee-side-quest-guide-combo-vision-with-kagero"}
+      ]
+    }
+  ]
+}
