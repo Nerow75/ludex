@@ -1,7 +1,7 @@
 {
   "appid": 3751260,
   "game": "The Blood of Dawnwalker",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "ACH_Selfish": {"fr": "Requin de la finance", "en": "Selfish"},
     "ACH_A_Dawnwalker_is_Born": {"fr": "Naissance d'un Vespéral", "en": "A Dawnwalker is Born"},
@@ -29,6 +29,14 @@
   },
   "tips": [
     {
+      "achievement": "ACH_Infamous",
+      "tip": {"fr": "Elle monte avec les activités de la cour et chaque vassal vaincu. Il y a neuf niveaux, et chacun durcit le monde.", "en": "It rises with Court Activities and each vassal you defeat. There are nine levels, and each one makes the world harsher."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/the-blood-of-dawnwalker-every-infamy-edict-and-what-it-does-2/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-infamy-edicts-blood-of-dawnwalker/"}
+      ]
+    },
+    {
       "achievement": "ACH_Easier_than_Ever",
       "tip": {"fr": "Va jusqu'au dernier combat : les fins où tu abandonnes en route ne comptent pas.", "en": "Go all the way to the last fight: the endings where you give up along the way do not count."},
       "sources": [
@@ -46,6 +54,25 @@
       ]
     },
     {
+      "achievement": "ACH_The_Right_Fist_of_the_Knyaz",
+      "tip": {"fr": "Fais les activités de sa cour jusqu'à le mettre en colère : le duel s'ouvre vers les trois quarts.", "en": "Do the activities of his court until he gets angry: the duel opens at about three quarters."},
+      "spoiler": {"fr": "La quête facultative The Bittersweet Toast permet d'empoisonner Ambrus avant le duel, ce qui l'affaiblit.", "en": "The optional quest The Bittersweet Toast lets you poison Ambrus before the duel, which weakens him."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/the-gilded-gauntlet-quest-choices-outcomes-blood-of-dawnwalker/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-blood-of-dawnwalker-how-to-defeat-ambrus-the-gilded-gauntlet/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/blood-of-dawnwalker-how-to-defeat-bakir-and-unlock-the-mad-khan/"}
+      ]
+    },
+    {
+      "achievement": "ACH_The_Mad_Khan",
+      "tip": {"fr": "Fais les activités de sa cour : elles font monter sa colère, que tu suis dans l'onglet de la cour.", "en": "Do the activities of his court: they raise his anger, which you can follow in the Court tab."},
+      "spoiler": {"fr": "La quête s'appelle The Lunar Game. Refuse de jouer le jeu de Bakir pour déclencher le combat.", "en": "The quest is called The Lunar Game. Refuse to play Bakir's game to start the fight."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/blood-of-dawnwalker-how-to-defeat-bakir-and-unlock-the-mad-khan/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-12-bakir-court-activities-the-blood-of-dawnwalker/"}
+      ]
+    },
+    {
       "achievement": "ACH_The_Dark_Mistress",
       "tip": {"fr": "Suis l'histoire et occupe-toi des trois vassaux un par un.", "en": "Follow the story and deal with the three vassals one by one."},
       "spoiler": {"fr": "Sabote les activités de la cour de Xanthe jusqu'à sa colère maximale. Le lendemain, des gardes t'apportent une lanterne qui ouvre son manoir.", "en": "Sabotage Xanthe's court activities until her anger peaks. The next day, guards bring you a lantern that opens her manor."},
@@ -60,6 +87,16 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/the-blood-of-dawnwalker-all-3-stronger-than-achilles-endings/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/stronger-than-achilles-quest-blood-of-dawnwalker/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Nightbloom",
+      "missable": true,
+      "tip": {"fr": "Cette quête se ferme si tu lances la dernière étape du même personnage : fais-la avant, et de nuit.", "en": "This quest closes if you start the same character's last step: do it before, and at night."},
+      "spoiler": {"fr": "Finis Night of Horrors avant Midnight Reckoning.", "en": "Finish Night of Horrors before Midnight Reckoning."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/night-of-horrors-mandrake-ward-perk-blood-of-dawnwalker/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-blood-of-dawnwalker-how-to-save-lacra-mandrake-ward/"}
       ]
     },
     {
@@ -90,6 +127,15 @@
       ]
     },
     {
+      "achievement": "ACH_The_Folk_Hero",
+      "tip": {"fr": "Une fin parmi d'autres qui s'excluent : garde une sauvegarde à part avant la dernière quête.", "en": "One of several endings that exclude each other: keep a separate save before the last quest."},
+      "spoiler": {"fr": "Bats les trois vassaux, refuse l'offre de Brencis et affronte-le sans aucun allié.", "en": "Beat the three vassals, refuse Brencis's offer and face him without any ally."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/the-blood-of-dawnwalker-all-endings-good-ending-bad-ending-secret-early-endings/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-blood-of-dawnwalker-trophy-list-all-47-trophies-and-missables/"}
+      ]
+    },
+    {
       "achievement": "ACH_In_the_Nick_of_Time",
       "missable": true,
       "tip": {"fr": "Tu as 30 jours dans le jeu. Le temps n'avance que quand tu agis : choisis bien ce que tu fais.", "en": "You have 30 in-game days. Time only moves when you act: choose what you do with care."},
@@ -97,6 +143,14 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/the-blood-of-dawnwalker-how-to-unlock-the-in-the-nick-of-time-trophy/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/the-blood-of-dawnwalker-all-endings-good-ending-bad-ending-secret-early-endings/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Delivery_Delay",
+      "tip": {"fr": "Il y en a dix, donc deux de trop. Ils font partie des activités de la cour : tue toute l'escorte pour qu'un convoi compte.", "en": "There are ten, so two to spare. They are part of the Court Activities: kill the whole escort for a convoy to count."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/delivery-delay-trophy-guide-all-vrakhiri-transports-in-the-blood-of-dawnwalker/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-quest-list-blood-of-dawnwalker/"}
       ]
     },
     {
@@ -108,11 +162,55 @@
       ]
     },
     {
+      "achievement": "ACH_Arbiters_Regalia",
+      "tip": {"fr": "Monte ton Infamie au niveau 4 pour recevoir la quête, puis réunis les quatre matériaux demandés.", "en": "Raise your Infamy to level 4 to get the quest, then gather the four materials it asks for."},
+      "spoiler": {"fr": "La quête s'appelle A Bulwark Against Darkness. Il faut une relique de saint, une mue de grand lézard, des fils de soie et du vif-argent, puis battre un ours à la forge.", "en": "The quest is called A Bulwark Against Darkness. You need a saint's relic, a large lizard's moult, silk threads and quicksilver, then beat a bear at the forge."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/a-bulwark-against-darkness-quest-blood-of-dawnwalker/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/blood-of-dawnwalker-how-to-get-the-arbiter-armor-and-its-materials/"}
+      ]
+    },
+    {
       "achievement": "ACH_Capture_the_Flag",
       "tip": {"fr": "Il y en a cinq, toutes aux portes de la ville de Svartrau. Entre dans le poste de garde au-dessus de chaque porte.", "en": "There are five, all at the gates of Svartrau City. Get inside the gatehouse above each gate."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/the-blood-of-dawnwalker-all-5-brencis-s-flag-locations-in-svartrau-city/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/the-blood-of-dawnwalker-all-brenciss-flag-locations-capture-the-flag-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Stunning_Views",
+      "tip": {"fr": "Il y en a onze. Une fois en haut, observe chaque point indiqué au loin, sinon la tour ne compte pas.", "en": "There are eleven. Once at the top, look at every point shown in the distance, or the tower does not count."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/the-blood-of-dawnwalker-all-11-scouting-tower-locations/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-merchant-locations-blood-of-dawnwalker/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Primal_Instinct",
+      "tip": {"fr": "Laisse ta réserve de sang presque vide pendant la nuit, puis parle à quelqu'un. Sauvegarde avant.", "en": "Let your blood run almost empty at night, then talk to someone. Save first."},
+      "spoiler": {"fr": "Le personnage meurt pour de bon : choisis un passant sans quête.", "en": "The character dies for good: choose a passer-by without a quest."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/feral-hunger-trophy-guide-how-to-lose-control-in-the-blood-of-dawnwalker/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/the-blood-of-dawnwalker-guide-blood-hunger-and-how-to-control-it"}
+      ]
+    },
+    {
+      "achievement": "ACH_The_Unquenchable_Thirst",
+      "tip": {"fr": "Une quête qui semble finie cache une suite : fouille bien le dernier lieu avant de partir.", "en": "A quest that looks finished hides a sequel: search the last place well before you leave."},
+      "spoiler": {"fr": "Dans A Study in Crimson, prends la clé sur Simeon et ouvre le coffre caché de son entrepôt. La piste mène à une ferme hors de la ville, puis à Vicho.", "en": "In A Study in Crimson, take the key from Simeon and open the hidden chest in his warehouse. The trail leads to a farm outside the city, then to Vicho."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/the-blood-of-dawnwalker-vicho-quest-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-blood-of-dawnwalker-how-to-unlock-the-unquenchable-thirst-achievement/"}
+      ]
+    },
+    {
+      "achievement": "ACH_The_Outcast",
+      "tip": {"fr": "C'est une quête facultative, qui commence dans une taverne de la grande ville par une bagarre à gagner.", "en": "This is an optional quest that starts in a tavern of the big city with a fistfight to win."},
+      "spoiler": {"fr": "Chez Andrei, prends la bague et donne-la à Ocha. Tes réponses au bord de la rivière choisissent sa fin.", "en": "At Andrei's place, take the ring and give it to Ocha. Your answers by the river choose her ending."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/the-heart-wants-what-it-wants-quest-blood-of-dawnwalker/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-blood-of-dawnwalker-the-heart-wants-what-it-wants-ocha-quest-walkthrough/"}
       ]
     },
     {
@@ -122,6 +220,15 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/the-blood-of-dawnwalker-how-to-unlock-the-tsarina-s-favourite-human-trophy/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/letters-to-lunka-quest-blood-of-dawnwalker/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Valley_Trotter",
+      "tip": {"fr": "Il y en a huit. Un seul demande une quête avant d'ouvrir sa route.", "en": "There are eight. Only one asks for a quest before its road opens."},
+      "spoiler": {"fr": "Fais A Friend Like This, puis Song of the Mountain, pour entrer dans le village des uriashi.", "en": "Do A Friend Like This, then Song of the Mountain, to enter the uriashi village."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/the-blood-of-dawnwalker-all-8-village-locations/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-merchant-locations-blood-of-dawnwalker/"}
       ]
     },
     {

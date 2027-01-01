@@ -1,7 +1,7 @@
 {
   "appid": 1449110,
   "game": "The Outer Worlds 2",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "NEW_ACHIEVEMENT_1_11": {"fr": "Capturer l’Archive à la dure", "en": "Capture The Archive The Hard Way"},
     "NEW_ACHIEVEMENT_1_17": {"fr": "Flâneur des failles", "en": "Rift Drifter"},
@@ -34,6 +34,25 @@
     "NEW_ACHIEVEMENT_5_10": {"fr": "Mon Méca à moi", "en": "The Mech is Mine"}
   },
   "tips": [
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_9",
+      "missable": true,
+      "tip": {"fr": "Le jeu propose un défaut quand tu répètes une habitude : recharger trop tôt, rester accroupi, abuser des gadgets. Il reste pour toute la partie.", "en": "The game offers a flaw when you repeat a habit: reloading too early, staying crouched, overusing gadgets. It stays for the whole game."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/outer-worlds-2-complete-achievement-trophy-guide-all-48-unlocks/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/the-outer-worlds-2-all-flaws-and-how-to-unlock-them/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_14",
+      "missable": true,
+      "tip": {"fr": "Il y en a six. L'un d'eux peut être perdu pour de bon pendant la grande quête de la première île : recrute-le avant.", "en": "There are six. One can be lost for good during the big quest of the first island: recruit that one before it."},
+      "spoiler": {"fr": "C'est Inez, à Fairfield. Fais-la monter à bord avant de finir The Saboteur of Paradise.", "en": "It is Inez, in Fairfield. Get her on board before you finish The Saboteur of Paradise."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/the-outer-worlds-2-find-every-companion-tips-tricks-for-the-perfect-party/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-recruit-all-6-companions-in-the-outer-worlds-2-2/"}
+      ]
+    },
     {
       "achievement": "NEW_ACHIEVEMENT_1_17",
       "tip": {"fr": "Attends d'avoir l'outil qui rend les failles sûres : avant, les toucher te tue. Note celles que tu croises pour y revenir.", "en": "Wait until you have the tool that makes rifts safe: before that, touching one kills you. Note the ones you pass so you can return."},
@@ -96,11 +115,38 @@
       ]
     },
     {
+      "achievement": "NEW_ACHIEVEMENT_1_31",
+      "tip": {"fr": "La descente arrive quand la toxicité passe sa limite : enchaîne les bouffées. Monter la compétence médicale repousse cette limite, donc attends un peu.", "en": "A crash comes when toxicity goes over its limit: chain the puffs. Raising the Medical skill pushes that limit up, so hold off on it."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/outer-worlds-2-complete-achievement-trophy-guide-all-48-unlocks/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-outer-worlds-2-skills-what-each-one-does-and-how-to-pick/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/outer-worlds-2-all-backgrounds-traits-skills-guide/"}
+      ]
+    },
+    {
       "achievement": "NEW_ACHIEVEMENT_3_3",
       "tip": {"fr": "Garde de quoi payer : la plupart des animaux s'achètent chez des marchands. Paradise Island en propose déjà plusieurs.", "en": "Keep some money aside: most pets are bought from vendors. Paradise Island already offers several."},
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/outer-worlds-2-complete-achievement-trophy-guide-all-48-unlocks/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-5-pet-locations-for-hatchling-catcher-achievement-trophy-the-outer-worlds-2/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_6",
+      "tip": {"fr": "Le gadget s'obtient tôt, à bord de ton vaisseau, dans un coffret haute sécurité.", "en": "You get the gadget early, aboard your ship, from a high-security lockbox."},
+      "spoiler": {"fr": "La quête A Healthy Improvement te donne la première clé, et c'est ce coffret qu'elle ouvre.", "en": "The quest A Healthy Improvement gives you the first key, and this is the lockbox it opens."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/outer-worlds-2-complete-achievement-trophy-guide-all-48-unlocks/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/a-healthy-improvement-quest-guide-the-outer-worlds-2/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_7",
+      "missable": true,
+      "tip": {"fr": "Garde-le pour une autre partie que celle où tu fais tout. Un seul octo dépensé et c'est perdu.", "en": "Keep it for a different run from the one where you do everything. Spend a single bit and it is lost."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/outer-worlds-2-complete-achievement-trophy-guide-all-48-unlocks/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/the-outer-worlds-2-trophy-guide/"}
       ]
     },
     {
@@ -117,6 +163,33 @@
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/outer-worlds-2-complete-achievement-trophy-guide-all-48-unlocks/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-mural-locations-for-golden-ridge-murals-in-plural-achievement-trophy-guide-the-outer-worlds-2/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_10",
+      "tip": {"fr": "Il y en a cinq. Une quête les suit pour toi.", "en": "There are five. A quest keeps track of them for you."},
+      "spoiler": {"fr": "Pour lancer la quête, parle à Exemplar Simon, à la station juste au sud de l'aire d'atterrissage.", "en": "To start the quest, talk to Exemplar Simon, at the station just south of the landing pad."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-grounding-station-towers-location-the-outer-worlds-2/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/outer-worlds-2-praetor-lightning-towers-grounding-stations-locations-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-outer-worlds-2-achievements-and-trophies-xbox-ps5-explained/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_11",
+      "tip": {"fr": "Il y en a quatre, chacun à l'intérieur d'un bâtiment, aux quatre coins de la carte.", "en": "There are four, each inside a building, spread across the map."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-excogitation-audio-logs-locations-in-the-outer-worlds-2/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/outer-worlds-2-cloister-excogitation-logs-sojourners-chapel-locations-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-outer-worlds-2-achievements-and-trophies-xbox-ps5-explained/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_13",
+      "tip": {"fr": "Garde une sauvegarde à part : ce succès empêche ceux qui demandent d'aider les deux camps.", "en": "Keep a separate save: this one blocks the achievements that ask you to help both sides."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/outer-worlds-2-complete-achievement-trophy-guide-all-48-unlocks/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/the-outer-worlds-2-trophy-guide/"}
       ]
     }
   ]

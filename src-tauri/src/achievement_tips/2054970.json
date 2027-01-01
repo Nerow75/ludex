@@ -1,7 +1,7 @@
 {
   "appid": 2054970,
   "game": "Dragon's Dogma 2",
-  "checked": "2026-12-28",
+  "checked": "2027-01-01",
   "hidden": {
     "5": {"fr": "Dragon's Dogma 2", "en": "Dragon's Dogma 2"},
     "7": {"fr": "Moi, Talos", "en": "I, Talos"},
@@ -71,6 +71,14 @@
       ]
     },
     {
+      "achievement": "16",
+      "tip": {"fr": "Cherche la cloche près de la porte d'une ville, attends le char, puis paie le conducteur avant de t'asseoir.", "en": "Look for the bell near a town gate, wait for the cart, then pay the driver before you sit down."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/how-oxcarts-work-in-dragon-s-dogma-2-fares-and-stopover-points/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/493078/article/dragons-dogma-2-how-to-fast-travel-oxcarts-portcrystals-ferrystones/"}
+      ]
+    },
+    {
       "achievement": "21",
       "missable": true,
       "tip": {"fr": "Dix énigmes, et une seule réponse possible à chacune : une erreur et c'est perdu pour cette partie. Dors à l'auberge avant de répondre, pour pouvoir revenir en arrière.", "en": "Ten riddles, and only one try at each: one mistake and it is lost for this run. Sleep at an inn before you answer, so you can go back."},
@@ -86,6 +94,24 @@
       "sources": [
         {"name": "Millenium", "url": "https://www.millenium.org/guide/412380.html"},
         {"name": "GameLeap", "url": "https://www.gameleap.com/articles/dragon-s-dogma-2-medusa-head-location-how-to-get-it"}
+      ]
+    },
+    {
+      "achievement": "23",
+      "tip": {"fr": "Il y a douze savoirs : deux pour le voleur, deux pour le sorcier, un pour chaque autre classe.", "en": "There are twelve teachings: two for the thief, two for the sorcerer, one for every other vocation."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/all-maisters-teachings-locations-in-dragons-dogma-2/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15680-dragons-dogma-2-maister-skill-locations-where-to-find-all-12-secret-skills"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dragons-dogma-2-guide-all-vocation-maisters-and-how-to-find-them"}
+      ]
+    },
+    {
+      "achievement": "25",
+      "tip": {"fr": "Une spécialisation s'apprend avec un livre. Des habitants te le donnent quand ils t'apprécient : offre-leur des cadeaux.", "en": "A specialization is learned from a book. Some people give you one when they like you: offer them gifts."},
+      "spoiler": {"fr": "Le plus simple : offre des bouquets à Kough, dans le village elfe de Sacred Arbor.", "en": "The easy one: give bunches of flowers to Kough, in the elf village of Sacred Arbor."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/change-pawn-specialization-dragons-dogma-2/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/dragons-dogma-2-woodland-wordsmith-specialization/"}
       ]
     },
     {

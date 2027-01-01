@@ -1,7 +1,7 @@
 {
   "appid": 2638890,
   "game": "Onimusha: Way of the Sword",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "ACHIEVEMENT_002": {"fr": "Épreuve de force", "en": "Onimusha Showdown"},
     "ACHIEVEMENT_003": {"fr": "La bouchée de trop", "en": "Get Stuffed"},
@@ -22,6 +22,107 @@
   },
   "tips": [
     {
+      "achievement": "ACHIEVEMENT_002",
+      "tip": {"fr": "Pare ses enchaînements pour vider son endurance. Vers la moitié de sa vie, il ajoute une saisie : esquive-la.", "en": "Parry the combos to drain the stamina bar. Around half health a grab is added: dodge it."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-how-to-beat-sasaki-ganryu/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/onimusha-way-of-the-sword-how-to-beat-sasaki-ganryu-demo/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_003",
+      "tip": {"fr": "Aspire les âmes dès qu'elles tombent : sinon ton adversaire les avale et devient plus fort.", "en": "Absorb the souls as soon as they drop: otherwise your opponent swallows them and gets stronger."},
+      "spoiler": {"fr": "Au début de chaque phase, tire à l'arc sur la tête, les bras et les jambes de Daidara pour briser son armure.", "en": "At the start of each phase, shoot Daidara's head, arms and legs with the bow to break the armor."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-how-to-beat-daidara/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/onimusha-way-of-the-sword-how-to-beat-daidara-both-phases/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/onimusha-way-of-the-sword-how-to-beat-daidara-boss-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_004",
+      "tip": {"fr": "Garde tes soins pour la seconde moitié : le combat se durcit vers 60 % de sa vie.", "en": "Save your healing for the second half: the fight gets harder around 60% health."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-how-to-beat-rasho-gan/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-beat-rasho-gan-in-onimusha-way-of-the-sword-normal/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_005",
+      "tip": {"fr": "Dévie les coups d'arme et esquive les attaques de vent, qui ne se bloquent pas bien.", "en": "Deflect the weapon swings and dodge the wind attacks, which are hard to block."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-beat-ifuu-in-onimusha-way-of-the-sword/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-beat-ifuu-in-onimusha-way-of-the-sword-windswept-kennin-ji/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_006",
+      "tip": {"fr": "Quand la bête se cache derrière sa queue, tes coups ricochent : sers-toi d'une attaque qui brise la garde.", "en": "When the beast hides behind its tail, your hits bounce off: use an attack that breaks the guard."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-beat-the-greater-nue-in-onimusha-way-of-the-sword/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-beat-the-greater-nue-boss-fight-in-onimusha-way-of-the-sword-normal/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_007",
+      "tip": {"fr": "Son armure passe avant sa vie : vide son endurance, puis choisis les points qui arrachent une pièce d'armure.", "en": "The armor comes before the health bar: drain the stamina, then pick the points that tear a piece of armor off."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-beat-benkei-in-onimusha-way-of-the-sword/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-beat-benkei-in-onimusha-way-of-the-sword-action-difficulty/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_009",
+      "tip": {"fr": "Reste agressif : si tu recules trop, ton adversaire en profite pour se soigner.", "en": "Stay aggressive: if you back off too much, your opponent takes the time to heal."},
+      "spoiler": {"fr": "Dans la seconde phase, tire à l'arc sur la tête volante de Shuten Doji.", "en": "In the second phase, shoot Shuten Doji's flying head with the bow."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-how-to-beat-shuten-doji-mount-oe-boss-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-beat-shuten-doji-in-onimusha-way-of-the-sword-normal-difficulty/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_012",
+      "tip": {"fr": "Ton adversaire garde ses distances : dès qu'il s'élève dans les airs, tire à l'arc pour le faire tomber.", "en": "Your opponent keeps away: as soon as it rises into the air, shoot it down with the bow."},
+      "spoiler": {"fr": "Les têtes volantes de Dokyo explosent : attire-les vers elle.", "en": "Dokyo's flying heads explode: lure them toward her."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-beat-dokyo-in-onimusha-way-of-the-sword/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-beat-the-dokyo-boss-fight-in-onimusha-way-of-the-sword/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_014",
+      "tip": {"fr": "N'use pas ton éveil Oni trop tôt : la dernière phase ne se gagne qu'avec lui.", "en": "Do not use your Oni Awakening too early: the last phase can only be won with it."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-beat-minamoto-no-yoshitsune-in-onimusha-way-of-the-sword/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/onimusha-way-of-the-sword-final-boss-beating-minamoto-no-yoshitsune/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_016",
+      "tip": {"fr": "Il y en a huit, marqués d'un papillon sur la carte. Finis-les avant la mission finale : ils ne passent pas dans la nouvelle partie+.", "en": "There are eight, marked with a butterfly on the map. Finish them before the final mission: they do not carry over to New Game+."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-all-mysteries-of-kyoto/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/kyoto-walkthrough-in-onimusha-way-of-the-sword-all-collectibles/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/onimusha-way-of-the-sword-all-15-charm-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_018",
+      "tip": {"fr": "Il y en a 18, marquées d'un carnet sur la carte. Elles arrivent par vagues avec l'histoire : finis-les avant la mission finale.", "en": "There are 18, marked with a notebook on the map. They come in waves with the story: finish them before the final mission."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-all-chance-encounters-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/onimusha-way-of-the-sword-every-chance-encounter-location/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_019",
+      "tip": {"fr": "Dévie chaque coup de hache et ne traîne pas : plus le combat dure, plus ton adversaire devient fort.", "en": "Deflect every axe swing and be quick: the longer the fight, the stronger your opponent gets."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-how-to-beat-byakue/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/onimusha-way-of-the-sword-how-to-beat-byakue/"}
+      ]
+    },
+    {
       "achievement": "ACHIEVEMENT_021",
       "tip": {"fr": "N'importe quel marchand compte. Aide celui que tu croises, puis parle-lui.", "en": "Any merchant counts. Help the one you come across, then talk to them."},
       "sources": [
@@ -30,11 +131,29 @@
       ]
     },
     {
+      "achievement": "ACHIEVEMENT_022",
+      "tip": {"fr": "Ils n'apparaissent pas au début : avance dans l'histoire, puis cherche les empreintes de patte sur la carte.", "en": "They do not appear at first: move on with the story, then look for the paw prints on the map."},
+      "spoiler": {"fr": "Ils arrivent après la mission « What Lurks in the Shadows ».", "en": "They come after the mission \"What Lurks in the Shadows\"."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-all-lion-dog-locations/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/onimusha-way-of-the-sword-all-lion-dog-locations-36-total/"}
+      ]
+    },
+    {
       "achievement": "ACHIEVEMENT_023",
       "tip": {"fr": "Il y en a 36, parfois cachés à l'intérieur des maisons. Fouille chaque zone à fond.", "en": "There are 36, sometimes hidden inside houses. Search every area thoroughly."},
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-trophy-achievements-guide-platinum-roadmap/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/onimusha-way-of-the-sword-all-lion-dog-locations-for-the-love-of-dog-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_024",
+      "tip": {"fr": "Il y en a 23, dans des coffres invisibles que la carte n'indique pas. La dernière ne se prend qu'après le boss final.", "en": "There are 23, in invisible chests that the map does not show. The last one can only be taken after the final boss."},
+      "spoiler": {"fr": "Fouille les arènes de boss et les endroits où tu as croisé chaque type d'ennemi pour la première fois.", "en": "Search the boss arenas and the places where you first met each type of enemy."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-all-genma-notes-locations/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-blood-of-dawnwalker-how-to-save-lacra-mandrake-ward/"}
       ]
     },
     {
@@ -54,6 +173,22 @@
       ]
     },
     {
+      "achievement": "ACHIEVEMENT_029",
+      "tip": {"fr": "Prévois une nouvelle partie+ : une seule partie ne donne pas assez de matériaux pour tout acheter.", "en": "Plan a New Game+: one playthrough does not give enough materials to buy everything."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-all-basic-special-skills-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/onimusha-way-of-the-sword-best-skills-guide-where-to-spend-points/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_031",
+      "tip": {"fr": "Il faut 25 Tamahagane, et il n'y en a que 25 : ouvre chaque coffre avant la mission finale.", "en": "You need 25 Tamahagane, and there are only 25: open every chest before the final mission."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-complete-collectibles-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/all-25-tamahagane-locations-in-onimusha-way-of-the-sword/"}
+      ]
+    },
+    {
       "achievement": "ACHIEVEMENT_032",
       "tip": {"fr": "Il y en a sept. L'histoire en donne une partie, l'exploration le reste.", "en": "There are seven. The story gives you some, exploring gives you the rest."},
       "sources": [
@@ -62,11 +197,52 @@
       ]
     },
     {
+      "achievement": "ACHIEVEMENT_034",
+      "tip": {"fr": "Il faut neuf objets en tout pour les débloquer et les monter au maximum. Ils se trouvent à Kyoto.", "en": "You need nine items in all to unlock them and bring them to the maximum. They are in Kyoto."},
+      "spoiler": {"fr": "Quatre étoffes Oni et cinq hozuki squelettes. Ramasse tout avant la mission finale.", "en": "Four Oni Cloths and five Skeleton Hozuki. Take everything before the final mission."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-all-hozuki-pouches/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/onimusha-way-of-the-sword-all-hozuki-pouch-upgrades-and-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_036",
+      "tip": {"fr": "Il y en a 15 : une vient de l'histoire, les 14 autres des Mystères de Kyoto et des Rencontres fortuites.", "en": "There are 15: one comes from the story, the other 14 from the Mysteries of Kyoto and the Chance Encounters."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-all-charms-locations/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/onimusha-way-of-the-sword-all-15-charm-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_038",
+      "tip": {"fr": "Esquive au dernier moment : chaque esquive réussie remplit une jauge, et la jauge pleine lance le combo.", "en": "Dodge at the last moment: each clean dodge fills a gauge, and a full gauge lets you unleash the combo."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-mastering-combat-issen-parry-deflect/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-dodge-and-reflex-dodge-in-onimusha-way-of-the-sword/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_041",
+      "tip": {"fr": "Frappe juste avant que le coup ennemi te touche.", "en": "Strike just before the enemy's hit lands."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-mastering-combat-issen-parry-deflect/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/onimusha-way-of-the-sword-combat-mastering-issen-parry-and-deflect/"}
+      ]
+    },
+    {
       "achievement": "ACHIEVEMENT_042",
       "tip": {"fr": "Affronte un groupe : après un premier Issen réussi, appuie encore sur attaque au bon moment pour toucher le suivant.", "en": "Fight a group: after a first successful Issen, press attack again at the right moment to hit the next enemy."},
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-trophy-achievements-guide-platinum-roadmap/"},
         {"name": "AllThings.How", "url": "https://allthings.how/onimusha-way-of-the-sword-flow-state-trophy-guide-chain-issen/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_044",
+      "tip": {"fr": "Achète d'abord la compétence de déviation : tant que tu ne l'as pas, rien ne compte.", "en": "Buy the deflect skill first: until you have it, nothing counts."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/onimusha-way-of-the-sword-how-to-unlock-the-pinch-hitter-trophy/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-mastering-combat-issen-parry-deflect/"}
       ]
     },
     {
