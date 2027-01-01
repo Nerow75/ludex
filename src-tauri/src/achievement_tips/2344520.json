@@ -28,6 +28,22 @@
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/468136/article/diablo-4-how-to-unlock-pvp-fields-of-hatred-guide/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/fields-hatred-pvp-zones-diablo-4/"}
       ]
+    },
+    {
+      "achievement": "ac61df55-387f-41eb-bb16-cb0e00aceb74",
+      "tip": {"fr": "Rejoins l'arène quand la carte annonce son arrivée : les autres joueurs présents se battent avec toi, même sans groupe.", "en": "Go to the arena when the map announces its arrival: the other players there fight with you, even without a party."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/468135/article/diablo-4-how-to-beat-ashava-world-boss-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/beat-ashava-diablo-4/"}
+      ]
+    },
+    {
+      "achievement": "3d31aca5-0040-40fe-99ef-667e526de44b",
+      "tip": {"fr": "Ils montent en combattant à tes côtés. Mets-en un deuxième en renfort : lui aussi progresse, moitié moins vite.", "en": "They level up by fighting at your side. Set a second one as reinforcement: it gains experience too, at half the speed."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/512452/article/diablo-4-vessel-of-hatred-how-to-unlock-mercenaries/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/diablo-4-vessel-of-hatred-guide-how-to-recruit-all-mercenaries"}
+      ]
     }
   ]
 }

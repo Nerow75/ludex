@@ -52,6 +52,30 @@
       ]
     },
     {
+      "achievement": "ACH_MAKE_LOVERS",
+      "tip": {"fr": "Fais monter le lien social d'une fille : arrivé assez haut, un dialogue te laisse choisir entre amitié et amour.", "en": "Raise a girl's social link: once it is high enough, a dialogue lets you choose between friendship and romance."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/persona-3-reload-romance-options-all-girlfriends-and-how-to-unlock-them"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15438-persona-3-reload-all-romance-options-how-to-start-them"}
+      ]
+    },
+    {
+      "achievement": "ACH_SHIFT",
+      "tip": {"fr": "Touche la faiblesse d'un ennemi ou place un coup critique : tu peux alors passer ton tour à un allié.", "en": "Hit an enemy's weakness or land a critical hit: you can then pass your turn to an ally."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/shift-persona-3-reload/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/persona-3-reload-changes-all-differences-compared-to-persona-3"}
+      ]
+    },
+    {
+      "achievement": "ACH_ALL_THEURGIA_USE",
+      "tip": {"fr": "Chacun remplit sa jauge à sa façon : en soignant, en faisant des critiques ou en touchant les faiblesses.", "en": "Each one fills their gauge in their own way: healing, landing critical hits or hitting weaknesses."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15334-persona-3-reload-theurgy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/persona-3-reload-changes-all-differences-compared-to-persona-3"}
+      ]
+    },
+    {
       "achievement": "ACH_FORB_DOOR_OPEN_10",
       "tip": {"fr": "Ces portes noires ne s'ouvrent qu'après un moment dans l'histoire. Bats l'ennemi puissant qui garde chacune : la carte de l'étage et du suivant se révèle aussi.", "en": "These black doors only appear some way into the story. Beat the powerful enemy behind each one: the map of this floor and the next is revealed too."},
       "sources": [
@@ -86,11 +110,27 @@
       ]
     },
     {
+      "achievement": "ACH_H_PARAM_ONE_MAX",
+      "tip": {"fr": "Le maximum est le rang 6. Choisis une seule stat et fais chaque jour l'activité qui la monte.", "en": "The maximum is rank 6. Pick a single stat and do the activity that raises it every day."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15441-persona-3-reload-social-stats-guide-how-to-increase-courage-charm-and-academics-fast"},
+        {"name": "GameLeap", "url": "https://www.gameleap.com/articles/persona-3-reload-social-stats-guide-how-to-increase-charm-courage-and-academics"}
+      ]
+    },
+    {
       "achievement": "ACH_H_PARAM_ALL_MAX",
       "tip": {"fr": "Tes stats sociales sont gardées en Nouvelle partie + : inutile de tout sacrifier pour les finir dès la première.", "en": "Your social stats carry over to New Game+: no need to give up everything else to max them on your first run."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/persona-3-reload-new-gameplus-what-carries-over-and-how-to-start-new-gameplus"},
         {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15321-persona-3-reload-100-max-social-link-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_PAST_NIGHT_TIME",
+      "tip": {"fr": "Le soir, va voir au dortoir : jardin, cuisine, lecture ou DVD. Ces soirées montent aussi tes stats sociales.", "en": "In the evening, check the dorm: gardening, cooking, reading or DVDs. These evenings also raise your social stats."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/persona-3-reload-changes-all-differences-compared-to-persona-3"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/dorm-hangout-activities-rewards-persona-3-reload/"}
       ]
     },
     {
@@ -100,6 +140,22 @@
       "sources": [
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/feed-the-cat-in-persona-3-reload/"},
         {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15324-persona-3-reload-elizabeth-requests-guide-solutions-rewards-for-every-quest"}
+      ]
+    },
+    {
+      "achievement": "ACH_PROPERTY_GET_ONE",
+      "tip": {"fr": "Ces bonus viennent des soirées passées au dortoir avec tes coéquipiers : dis oui dès que l'un d'eux en propose une.", "en": "These perks come from evenings spent in the dorm with your teammates: say yes whenever one of them offers."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/persona-3-reload-changes-all-differences-compared-to-persona-3"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/dorm-hangout-activities-rewards-persona-3-reload/"}
+      ]
+    },
+    {
+      "achievement": "ACH_GET_RAREMEDAL_ALL",
+      "tip": {"fr": "Cherche les lueurs bleues au sol quand tu te promènes en ville, et repasse souvent dans chaque quartier.", "en": "Look for blue glows on the ground when you walk around town, and check every area often."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-twilight-fragments-persona-3-reload/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15332-persona-3-reload-how-to-farm-twilight-fragments-locations"}
       ]
     }
   ]

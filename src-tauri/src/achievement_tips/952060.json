@@ -67,6 +67,15 @@
       ]
     },
     {
+      "achievement": "NEW_ACHIEVEMENT_1_13",
+      "tip": {"fr": "Ne le laisse pas derrière toi : tu dois l'abattre toi-même quand tu le croises avec l'autre personnage.", "en": "Do not leave him behind: you have to take him down yourself when you meet him with the other character."},
+      "spoiler": {"fr": "Il t'attend devant l'entrée du commissariat, et il porte une carte d'identité utile pour la suite.", "en": "He waits at the entrance of the police station, and he carries an ID card you need later."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-3-find-dr-bard-break-the-shower-room-wall-exit-the-subway-tunnel"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/7284-resident-evil-3.html"}
+      ]
+    },
+    {
       "achievement": "NEW_ACHIEVEMENT_1_14",
       "tip": {"fr": "Garde tes points de boutique pour une arme aux munitions infinies : c'est elle qui fait la différence dans les modes les plus durs.", "en": "Save your shop points for an infinite ammo weapon: it is what makes the difference in the hardest modes."},
       "sources": [
@@ -125,6 +134,14 @@
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/195905/article/resident-evil-3-remake-buy-these-items-to-make-nightmare-inferno-runs-easy-shop-guide/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-3-all-shop-unlocks"},
         {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/7284-resident-evil-3.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_31",
+      "tip": {"fr": "Garde-le pour une partie suivante : avec les points gagnés, la boutique du jeu vend une arme aux munitions infinies.", "en": "Keep it for a later run: with the points you earn, the in-game shop sells a weapon with infinite ammo."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-3-all-shop-unlocks"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/195905/article/resident-evil-3-remake-buy-these-items-to-make-nightmare-inferno-runs-easy-shop-guide/"}
       ]
     },
     {

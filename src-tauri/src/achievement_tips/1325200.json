@@ -1,9 +1,41 @@
 {
   "appid": 1325200,
-  "game": "Nioh 2 – The Complete Edition",
+  "game": "Nioh 2",
   "checked": "2027-01-01",
   "hidden": {},
   "tips": [
+    {
+      "achievement": "TROPHY_MISSION_02",
+      "tip": {"fr": "Quand il appelle la foudre, pars sur le côté dès le début de l'attaque. C'est plus sûr que de le contrer.", "en": "When he calls down lightning, move to the side as soon as the attack starts. It is safer than countering."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/nioh-2-boss-guide-how-to-beat-imagawa-yoshimoto-and-kamaitachi"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/194208/article/nioh-2-how-to-beat-every-boss-ch-2-imagawa-yoshimoto-kamaitachi-saito-yoshitatsu/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_MISSION_05",
+      "tip": {"fr": "Vise à peu près le niveau 100. Prends une arme longue, comme la lance, et esquive dès que ses épées brillent.", "en": "Aim for around level 100. Bring a long weapon, like the spear, and dodge as soon as his swords glow."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/nioh-2-boss-guide-how-to-beat-tokichiro-and-katsuie-shibata"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-defeat-tokichiro-and-katsuie-shibata-nioh-2/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_SPIRIT_ACTION_ATTACK",
+      "tip": {"fr": "Ton esprit gardien décide de ta forme : équipe-en un de chaque type. Contre dès que l'ennemi brille en rouge.", "en": "Your guardian spirit decides your form: equip one of each type. Counter as soon as the enemy glows red."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9545-nioh-2-combat-tips-burst-counter-yokai-shift-and-more-strategies-to-beat-any-boss"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-use-yokai-abilities-in-nioh-2-ps4/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_APPRAISAL_TEASET",
+      "tip": {"fr": "Les ennemis ne lâchent ces objets qu'après l'ouverture de la maison de thé, à la fin de la première mission de la troisième région.", "en": "Enemies only drop these items once the teahouse is open, after the first mission of the third region."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/nioh-2-revenant-glory-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9550-nioh-2-hidden-teahouse-guide-clan-battles-trading-tea-utensils-and-more"}
+      ]
+    },
     {
       "achievement": "TROPHY_USE_GIJINDUKA",
       "tip": {"fr": "Les tombes bleues appellent un allié contre des coupes Ochoko. À court de coupes, bats les revenants des tombes rouges : ils en donnent. Garde-les pour les missions qui te bloquent.", "en": "The blue graves summon an ally in exchange for Ochoko Cups. If you run out, defeat the revenants from the red graves: they give some. Keep them for the missions that block you."},
@@ -11,6 +43,22 @@
         {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9549-nioh-2-revenant-guide-how-to-get-glory-and-ochoko-cups"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/nioh-2-revenant-glory-guide/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/194051/article/nioh-2-12-tips-to-help-you-get-started-slaying-yokai-beginners-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_FIRST_GET_TAMASHIRO",
+      "tip": {"fr": "Bats des yokai : ils en lâchent au hasard. Ramène-le à un autel pour pouvoir t'en servir.", "en": "Beat yokai: they drop one at random. Bring it back to a shrine to be able to use it."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9545-nioh-2-combat-tips-burst-counter-yokai-shift-and-more-strategies-to-beat-any-boss"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/nioh-2-guide-15-tips-and-tricks-for-beginners-you-need-to-know"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_COMPLETE_TOKOYAMI",
+      "tip": {"fr": "Dans chaque zone sombre, bats le grand ennemi qui la crée. Elle reste dissipée, même si tu retournes à un autel.", "en": "In each dark area, beat the big enemy that creates it. It stays cleared, even if you go back to a shrine."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/194051/article/nioh-2-12-tips-to-help-you-get-started-slaying-yokai-beginners-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-kodama-locations-in-nioh-2/"}
       ]
     }
   ]

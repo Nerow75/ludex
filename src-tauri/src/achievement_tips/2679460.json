@@ -27,6 +27,14 @@
       ]
     },
     {
+      "achievement": "ACHIEVEMENT_13",
+      "tip": {"fr": "Un archétype est maîtrisé au rang 20. Garde l'un des premiers : il demande peu de magla et ouvre ensuite des formes avancées.", "en": "An archetype is mastered at rank 20. Keep one of the first ones: it costs little magla and then opens advanced forms."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metaphor-refantazio-all-archetypes-and-how-to-unlock-them"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16409-metaphor-refantazio-archetypes-guide-how-to-unlock-all-46-archetype-job-classes-their-skills"}
+      ]
+    },
+    {
       "achievement": "ACHIEVEMENT_14",
       "tip": {"fr": "Presque chaque archétype se débloque par un allié, et les formes avancées demandent un rang élevé avec lui. Fais donc monter tes liens en même temps que tes archétypes.", "en": "Almost every archetype is unlocked through a follower, and the advanced forms need a high rank with them. So raise your bonds along with your archetypes."},
       "sources": [
@@ -61,12 +69,28 @@
       ]
     },
     {
+      "achievement": "ACHIEVEMENT_28",
+      "tip": {"fr": "Rien à chercher : tes premiers alliés arrivent tout seuls en suivant l'histoire.", "en": "Nothing to look for: your first followers come on their own as you follow the story."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metaphor-refantazio-all-followers-abilities-and-how-to-increase-bonds"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16304-metaphor-refantazio-100-walkthrough"}
+      ]
+    },
+    {
       "achievement": "ACHIEVEMENT_29",
       "missable": true,
       "tip": {"fr": "Consacre ton temps libre aux alliés dès qu'un rang est prêt. Certains rangs exigent une vertu royale assez haute ou une requête terminée, et d'autres ne se débloquent qu'en plein trajet.", "en": "Spend your free time on followers as soon as a rank is ready. Some ranks need a royal virtue high enough or a finished request, and others only unlock while you are traveling."},
       "sources": [
         {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16304-metaphor-refantazio-100-walkthrough"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metaphor-refantazio-all-followers-abilities-and-how-to-increase-bonds"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_30",
+      "tip": {"fr": "De nouveaux plats s'ajoutent au fil de l'histoire. Repasse souvent en cuisine et fais chaque plat nouveau dès que tu le peux.", "en": "New dishes are added as the story goes on. Come back to the kitchen often and make each new dish as soon as you can."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metaphor-refantazio-all-requests-and-how-to-complete-them"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16414-metaphor-refantazio-ingredient-list-and-cooking-guide"}
       ]
     },
     {
