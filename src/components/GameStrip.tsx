@@ -1,4 +1,4 @@
-import { useEffect, useState, type MouseEvent as ReactMouseEvent, type ReactNode } from "react";
+import { useEffect, useRef, useState, type MouseEvent as ReactMouseEvent, type ReactNode } from "react";
 import { LauncherIcon } from "./LauncherIcon";
 import {
   gameHistory,
@@ -57,7 +57,9 @@ import { storyProgress } from "../lib/card";
 import { spatialNext, type Direction } from "../lib/spatial";
 import { inCollection } from "../lib/smart";
 import { listed } from "../lib/versions";
+import { scrollBehavior } from "../lib/accessibility";
 import { AchievementList } from "./AchievementList";
+import { MapTab, useGameMap } from "./GameMap";
 import { Art, Logo } from "./Art";
 import { gameSummary } from "./JournalView";
 import { ScreenshotViewer, ShotTile } from "./ScreenshotViewer";
@@ -141,7 +143,7 @@ interface Props {
 export type FicheEdit = "rename" | "collection" | "link";
 
 /** Onglets de la fiche, dans l'ordre de la barre. */
-const TABS = ["overview", "achievements", "shots", "saves", "sessions", "performance", "journal", "news", "mods"] as const;
+const TABS = ["overview", "achievements", "map", "shots", "saves", "sessions", "performance", "journal", "news", "mods"] as const;
 type Tab = (typeof TABS)[number];
 const TAB_LABEL: Record<Tab, string> = live(() => t.fiche.tabs);
 const TAB_KEY = FICHE_TAB_KEY;
@@ -828,6 +830,9 @@ export function GameStrip({
   const news = useNews(game.id);
   const mods = useMods(game, playing);
   const perf = usePerformance(game.id, playing);
+  const map = useGameMap(game.id);
+  const [mapOnly, setMapOnly] = useState<string[] | null>(null);
+  const tabsRef = useRef<HTMLDivElement>(null);
   const member = collections.filter((c) => inCollection(c, game));
   // Les collections automatiques choisissent leurs jeux : affichées, jamais à cocher.
   const manual = collections.filter((c) => !c.rules);
@@ -850,6 +855,7 @@ export function GameStrip({
   const has: Record<Tab, boolean | null> = {
     overview: true,
     achievements: achievements !== null || !game.isTool,
+    map: map === undefined ? null : map !== null,
     shots: shots && shots.length > 0,
     saves: hasSaves,
     sessions: history && (history.length > 0 || ludexCounts(game)),
@@ -862,11 +868,23 @@ export function GameStrip({
   const active: Tab = tabs.includes(chosen) ? chosen : "overview";
   const choose = (t: Tab) => {
     if (t === chosen) return;
+    setMapOnly(null);
     setChosen(t);
     remember(TAB_KEY, t);
   };
+  /** La carte prend toute la hauteur : la page descend jusqu'aux onglets pour la montrer entière. */
+  const showMap = () => tabsRef.current?.scrollIntoView({ block: "start", behavior: scrollBehavior() });
+  const openMap = (categories: string[]) => {
+    choose("map");
+    setMapOnly(categories);
+    requestAnimationFrame(() => {
+      tabsRef.current?.querySelector<HTMLElement>('[aria-selected="true"]')?.focus({ preventScroll: true });
+      showMap();
+    });
+  };
   const count: Partial<Record<Tab, string>> = {
     achievements: achievements ? `${achievements.unlocked}/${achievements.total}` : undefined,
+    map: map ? `${map.found.size}/${map.map.points.length}` : undefined,
     shots: shots?.length ? String(shots.length) : undefined,
     sessions: history?.length ? String(history.length) : undefined,
     performance: perf?.length ? String(perf.length) : undefined,
@@ -941,9 +959,9 @@ export function GameStrip({
         <ResumePanel key={`resume-${game.id}`} game={game} playing={playing} shots={shots} onWrite={onResume} onQuiet={onQuietResume} onAchievements={() => choose("achievements")} />
       )}
 
-      <div className="strip__body">
+      <div className={`strip__body ${active === "map" ? "is-map" : ""}`}>
         <div className="strip__main" data-nav-zone="main">
-          <div className="fiche__tabs" role="tablist" aria-label={t.fiche.tabsLabel}>
+          <div ref={tabsRef} className="fiche__tabs" role="tablist" aria-label={t.fiche.tabsLabel}>
             {tabs.map((t) => (
               <button
                 key={t}
@@ -957,7 +975,10 @@ export function GameStrip({
                 className="fiche__tab"
                 // Le focus suffit (flèches, croix de la manette) : l'onglet s'affiche dès qu'il est atteint.
                 onFocus={() => choose(t)}
-                onClick={() => choose(t)}
+                onClick={() => {
+                  choose(t);
+                  if (t === "map") requestAnimationFrame(showMap);
+                }}
               >
                 {TAB_LABEL[t]}
                 {count[t] && <em>{count[t]}</em>}
@@ -1015,7 +1036,8 @@ export function GameStrip({
                 <RequirementsPanel key={`reqs-${game.id}`} gameId={game.id} />
               </>
             )}
-            {active === "achievements" && <AchievementList key={`achs-${game.id}`} game={game} expanded onHunt={onHunt} />}
+            {active === "achievements" && <AchievementList key={`achs-${game.id}`} game={game} expanded onHunt={onHunt} map={map} onMap={openMap} />}
+            {active === "map" && map && <MapTab key={`map-${game.id}-${mapOnly}`} game={game} state={map} only={mapOnly} />}
             {active === "shots" && <ShotsTab key={`shots-${game.id}`} game={game} shots={shots} />}
             {active === "saves" && <SavesPanel key={`saves-${game.id}`} gameId={game.id} playing={playing} />}
             {active === "sessions" && (

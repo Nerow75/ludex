@@ -270,6 +270,7 @@ const ANSWERS: Record<string, Answer> = {
   achievement_marks: () => ({}),
   achievement_todo: () => [],
   achievement_tips: () => null,
+  game_map: () => null,
   game_clip: () => null,
   game_requirements: ({ id }) => ({
     minimum: [requirement("system", "Windows 10"), requirement("cpu", "Core i5-6600"), requirement("memory", words.memory[0]), requirement("gpu", "GeForce GTX 1060"), requirement("storage", words.memory[2])],

@@ -632,6 +632,37 @@ export interface AchievementTips {
 }
 export const achievementTips = (id: string, revealed: string[]) => invoke<AchievementTips | null>("achievement_tips", { id, revealed });
 export const openTipSource = (id: string, achievement: string, source: number) => invoke<void>("open_tip_source", { id, achievement, source });
+/** `at` d'une zone : où écrire son nom. `x` et `y` vont de 0 à 1, depuis le coin en haut à gauche de l'image. */
+export interface GameMap {
+  appid: number;
+  checked: string;
+  credit: string;
+  note: string | null;
+  /** Une seule image, ou une par niveau. */
+  plans: { key: string; name: string; width: number; height: number }[];
+  categories: { key: string; name: string }[];
+  /** Ce que demande un succès : une sorte d'objets, partout ou dans une seule zone. */
+  links: MapLink[];
+  zones: { key: string; plan: string; name: string; at: [number, number] | null }[];
+  points: MapPoint[];
+  found: string[];
+}
+export interface MapLink {
+  achievement: string;
+  category: string;
+  zone: string | null;
+}
+export interface MapPoint {
+  id: string;
+  category: string;
+  zone: string;
+  plan: string;
+  x: number;
+  y: number;
+  name: string;
+}
+export const gameMap = (id: string) => invoke<GameMap | null>("game_map", { id });
+export const setMapFound = (id: string, points: string[], value: boolean) => invoke<void>("set_map_found", { id, points, value });
 export const setAchievementDone = (id: string, achievement: string, value: boolean) =>
   invoke<AchievementMarks>("set_achievement_done", { id, achievement, value });
 export const setAchievementNote = (id: string, achievement: string, note: string) =>

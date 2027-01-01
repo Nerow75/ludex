@@ -74,6 +74,9 @@ pub struct UserData {
     pub achievement_marks: BTreeMap<String, crate::achievement_marks::Marks>,
     #[serde(deserialize_with = "crate::achievement_marks::read_goals", skip_serializing_if = "BTreeMap::is_empty")]
     pub achievement_goals: BTreeMap<String, Vec<crate::achievement_marks::Goal>>,
+    /// Points cochés sur la carte d'un jeu (`game_maps.rs`), par id de jeu.
+    #[serde(deserialize_with = "crate::game_maps::read_found", skip_serializing_if = "BTreeMap::is_empty")]
+    pub map_found: BTreeMap<String, crate::game_maps::Found>,
     #[serde(deserialize_with = "hunted_game", skip_serializing_if = "Option::is_none")]
     pub hunt: Option<String>,
     #[serde(deserialize_with = "version_prefs", skip_serializing_if = "BTreeMap::is_empty")]
@@ -487,6 +490,7 @@ impl UserData {
             && self.achievement_todo.is_empty()
             && self.achievement_marks.is_empty()
             && self.achievement_goals.is_empty()
+            && self.map_found.is_empty()
             && self.hunt.is_none())
     }
 
@@ -667,6 +671,14 @@ impl UserData {
         }
     }
 
+    pub fn set_map_found(&mut self, id: &str, found: crate::game_maps::Found) {
+        if found.is_empty() {
+            self.map_found.remove(id);
+        } else {
+            self.map_found.insert(id.to_string(), found);
+        }
+    }
+
     pub fn set_version(&mut self, id: &str, pref: VersionPref) {
         if pref.is_empty() {
             self.versions.remove(id);
@@ -794,6 +806,7 @@ impl UserData {
             || self.achievement_todo.contains_key(id)
             || self.achievement_marks.contains_key(id)
             || self.achievement_goals.contains_key(id)
+            || self.map_found.contains_key(id)
             || self.hunt.as_deref() == Some(id)
             || self.versions.contains_key(id)
             || self.collections.iter().any(|c| c.games.iter().any(|g| g == id))
@@ -917,6 +930,7 @@ mod tests {
             ("achievementTodo", serde_json::json!({ "steam:1": ["ACH_1"] })),
             ("achievementMarks", serde_json::json!({ "steam:1": { "ACH_1": { "doneAt": 5 } } })),
             ("achievementGoals", serde_json::json!({ "steam:1": [goal] })),
+            ("mapFound", serde_json::json!({ "steam:1": ["0a1b2c3d"] })),
             ("versions", serde_json::json!({ "steam:1": { "separate": true } })),
             ("hunt", serde_json::json!("steam:1")),
         ] {
