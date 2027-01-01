@@ -1,0 +1,216 @@
+{
+  "appid": 3259780,
+  "game": "Final Fantasy Resonance",
+  "checked": "2027-01-01",
+  "hidden": {
+    "0001": {"fr": "Une nouvelle aventure", "en": "A Journey Begins"},
+    "0002": {"fr": "Pour l'union des cieux", "en": "Those Who Unite the Skies"},
+    "0003": {"fr": "Mélancolie d'Olderion", "en": "Olderion Blues"},
+    "0004": {"fr": "Révolution !", "en": "Viva la Revolución"},
+    "0005": {"fr": "En quête de vérité", "en": "In Search of the Truth"},
+    "0006": {"fr": "Le grand gagnant est...", "en": "And the Winner Is..."},
+    "0007": {"fr": "Gloire d'antan", "en": "Past Glory"},
+    "0008": {"fr": "La fin du voyage", "en": "Aspiration’s End"},
+    "0012": {"fr": "L'Entreprise", "en": "Airship Enterprise"},
+    "0023": {"fr": "Mine d'or", "en": "Struck Gold"},
+    "0024": {"fr": "Arme sur mesure", "en": "The Weapon that Suits the User"},
+    "0025": {"fr": "La forgeronne", "en": "The Weaponsmith"},
+    "0026": {"fr": "Artefact ancien", "en": "Ancient Artifact"},
+    "0027": {"fr": "Armes légendaires", "en": "Legendary Arms"},
+    "0028": {"fr": "Expérience inestimable", "en": "Priceless Experience"},
+    "0038": {"fr": "Fan de Mécabo", "en": "Mechabo Mania"},
+    "0039": {"fr": "Je m'appelle Ultima...", "en": "My Name Is Ultima..."}
+  },
+  "tips": [
+    {
+      "achievement": "0010",
+      "tip": {"fr": "Recruter un personnage ne suffit pas : chacun a aussi sa quête annexe personnelle, et il y en a huit. Elles apparaissent à partir du chapitre 4.", "en": "Recruiting a character isn't enough: each one also has a personal side quest, eight in all. They appear from chapter 4 on."},
+      "spoiler": {"fr": "Noms anglais des quêtes : A New Leaf, The Twin Titleholders, Shimmering Reflections, Beyond the Blue, Nichol's Duty, Token Legacy, Mysidia, Ever Blooming et Last Respite.", "en": "The quests are A New Leaf, The Twin Titleholders, Shimmering Reflections, Beyond the Blue, Nichol's Duty, Token Legacy, Mysidia, Ever Blooming and Last Respite."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/ff-resonance-trophies-and-achievements-the-complete-40-goal-roadmap/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/21556-final-fantasy-resonance-all-sub-quest-locations-and-rewards"}
+      ]
+    },
+    {
+      "achievement": "0011",
+      "tip": {"fr": "Rien à chercher : une monture gratuite t'est donnée au chapitre 1, pendant l'histoire.", "en": "Nothing to look for: you are given a free mount in chapter 1, during the story."},
+      "spoiler": {"fr": "Elle t'attend au village de Kol, chez le gardien de chocobos.", "en": "It is waiting in the Village of Kol, with the chocobo stablehand."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/final-fantasy-resonance-achievements-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/ff-resonance-trophies-and-achievements-the-complete-40-goal-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "0015",
+      "tip": {"fr": "C'est la troisième ligue. Le Colisée en a une quatrième, plus dure, mais aucun succès ne la demande.", "en": "This is the third league. The Colosseum has a fourth, harder one, but no achievement asks for it."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/ff-resonance-trophies-and-achievements-the-complete-40-goal-roadmap/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/21486-final-fantasy-resonance-walkthrough-100-items-all-achievements-tablet-shards-step-by-step-guide"}
+      ]
+    },
+    {
+      "achievement": "0016",
+      "tip": {"fr": "Apporte à la princesse les fragments de tablette que tu ramasses en ville et dans les donjons. Trois suffisent pour ouvrir le premier coffre.", "en": "Bring the princess the Tablet Shards you pick up in towns and dungeons. Three are enough to open the first chest."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/ff-resonance-trophies-and-achievements-the-complete-40-goal-roadmap/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/final-fantasy-resonance-all-99-tablet-shard-locations/"}
+      ]
+    },
+    {
+      "achievement": "0017",
+      "tip": {"fr": "Il faut lui donner 60 fragments de tablette. Le jeu en cache 99, tu n'as donc pas besoin de tous les trouver pour ce succès.", "en": "You have to give her 60 Tablet Shards. The game hides 99, so you don't need to find them all for this one."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/ff-resonance-trophies-and-achievements-the-complete-40-goal-roadmap/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/final-fantasy-resonance-all-99-tablet-shard-locations/"}
+      ]
+    },
+    {
+      "achievement": "0018",
+      "tip": {"fr": "C'est un total sur toute la partie : tes achats normaux le font monter, inutile d'économiser pour tout dépenser d'un coup.", "en": "It's a running total for the whole game: your normal shopping raises it, no need to save up and spend it all at once."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/final-fantasy-resonance-achievements-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/ff-resonance-trophies-and-achievements-the-complete-40-goal-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "0019",
+      "tip": {"fr": "C'est un total gagné sur toute la partie : pas besoin d'avoir la somme en poche, tu peux dépenser au fur et à mesure.", "en": "It's a total earned over the whole game: you don't need to hold the amount at once, you can spend as you go."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/final-fantasy-resonance-achievements-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/ff-resonance-trophies-and-achievements-the-complete-40-goal-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "0020",
+      "tip": {"fr": "Ces ennemis attendent seuls dans une petite grotte sur la carte du monde. Le premier est battable dès le chapitre 1, vers le niveau 15.", "en": "These enemies wait alone in a small cave on the world map. The first can be beaten in chapter 1, around level 15."},
+      "spoiler": {"fr": "Le Maraudeur (Marauder) est dans la grotte à son nom, juste à l'est de la tour de Siren. Il craint le vent.", "en": "The Marauder is in Marauder Cave, just east of Siren's Tower. It is weak to Wind."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/all-cave-masters-final-fantasy-resonance/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/21486-final-fantasy-resonance-walkthrough-100-items-all-achievements-tablet-shards-step-by-step-guide"}
+      ]
+    },
+    {
+      "achievement": "0022",
+      "tip": {"fr": "Il y en a quinze. Le niveau conseillé monte jusqu'à 60 : si l'un d'eux te bat, laisse sa grotte pour plus tard. Vise leur faiblesse, les altérations d'état marchent mal.", "en": "There are fifteen. The recommended level goes up to 60: if one beats you, leave its cave for later. Aim for their weakness, status effects work poorly."},
+      "spoiler": {"fr": "Les deux derniers (Titanoraidos et Malboro Menace) sont sur le continent de Pharm, au chapitre 7. Le premier craint la glace, le second le feu.", "en": "The last two (Titanoraidos and Malboro Menace) are on the Pharm continent, in chapter 7. The first is weak to Ice, the second to Fire."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/all-cave-masters-final-fantasy-resonance/"},
+        {"name": "VGKami", "url": "https://vgkami.com/ff-resonance-trophies-and-achievements-the-complete-40-goal-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "0023",
+      "tip": {"fr": "Un ennemi rare à croiser au hasard tard dans l'histoire. Il s'enfuit si le combat dure trop.", "en": "A rare enemy met at random late in the story. It runs away if the fight lasts too long."},
+      "spoiler": {"fr": "Il apparaît sur le continent de Pharm, et surtout sur la petite île au bout du donjon Dragon's Maw. N'utilise que la glace, et aucune attaque physique : il contre à chaque fois.", "en": "It appears on the Pharm continent, and above all on the small island past the Dragon's Maw dungeon. Only use Ice, and no physical attacks: it counters every time."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/final-fantasy-resonance-how-to-beat-king-gil-snapper/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/21486-final-fantasy-resonance-walkthrough-100-items-all-achievements-tablet-shards-step-by-step-guide"}
+      ]
+    },
+    {
+      "achievement": "0024",
+      "tip": {"fr": "Termine d'abord une quête annexe du chapitre 5, puis apporte un métal rare à la forgeronne.", "en": "First finish a side quest from chapter 5, then bring a rare metal to the smith."},
+      "spoiler": {"fr": "La quête s'appelle Forger of Wills et commence à Dilmagia. Aileen demande ensuite un Adamantite par arme, sur le pont de l'aéronef.", "en": "The quest is called Forger of Wills and starts in Dilmagia. Aileen then asks for one Adamantite per weapon, on the airship deck."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/21486-final-fantasy-resonance-walkthrough-100-items-all-achievements-tablet-shards-step-by-step-guide"},
+        {"name": "VGKami", "url": "https://vgkami.com/ff-resonance-trophies-and-achievements-the-complete-40-goal-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "0025",
+      "tip": {"fr": "Une arme par personnage, et un métal rare par arme : ne t'en sers pour rien d'autre.", "en": "One weapon per character, and one rare metal per weapon: don't use it for anything else."},
+      "spoiler": {"fr": "Il faut huit Adamantites. Deux viennent des coffres du Palais de l'Oubli, à 80 et 89 fragments de tablette, et d'autres des récompenses du Colisée.", "en": "You need eight Adamantite. Two come from the Oblivion Palace chests, at 80 and 89 Tablet Shards, and others from Colosseum rewards."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/ff-resonance-trophies-and-achievements-the-complete-40-goal-roadmap/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/final-fantasy-resonance-all-99-tablet-shard-locations/"}
+      ]
+    },
+    {
+      "achievement": "0026",
+      "tip": {"fr": "Cherche un objet qui semble sans valeur, puis va le restaurer en gagnant un combat.", "en": "Look for an item that seems worthless, then restore it by winning a fight."},
+      "spoiler": {"fr": "Les objets nommés « Ancient » se restaurent à la Chamber of Arms, au nord-ouest de Dirnado, contre un gardien de niveau 50. L'arc t'est donné sur place par Chloe.", "en": "Items named \"Ancient\" are restored in the Chamber of Arms, north-west of Dirnado, against a level 50 guardian. Chloe gives you the bow right there."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/21486-final-fantasy-resonance-walkthrough-100-items-all-achievements-tablet-shards-step-by-step-guide"},
+        {"name": "VGKami", "url": "https://vgkami.com/final-fantasy-resonance-find-all-12-arms-and-solve-their-trials/"}
+      ]
+    },
+    {
+      "achievement": "0027",
+      "tip": {"fr": "Il y en a douze, à trouver un peu partout puis à restaurer. Les versions améliorées, marquées d'un +, ne sont pas demandées.", "en": "There are twelve, to find all over then restore. The upgraded versions, marked with a +, are not required."},
+      "spoiler": {"fr": "Coffres : Crystal Tower, Abandoned Cabin, Quarry Cave. Palais de l'Oubli : 76 et 84 fragments. Colisée : combat 3 de la ligue Novice, combat 5 de la ligue Combattant. Radar de Mysidia : deux. Navire marchand : deux, 40 000 et 45 000 gils. Chloe : l'arc.", "en": "Chests: Crystal Tower, Abandoned Cabin, Quarry Cave. Oblivion Palace: 76 and 84 shards. Colosseum: Fledgling battle 3, Brawler battle 5. Mysidia Radar: two. Merchant ship: two, 40,000 and 45,000 gil. Chloe: the bow."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/final-fantasy-resonance-ancient-equipment-locations/"},
+        {"name": "VGKami", "url": "https://vgkami.com/final-fantasy-resonance-find-all-12-arms-and-solve-their-trials/"}
+      ]
+    },
+    {
+      "achievement": "0028",
+      "tip": {"fr": "Un ennemi rare, très solide, qui esquive beaucoup. Plusieurs petites attaques valent mieux qu'un seul gros coup.", "en": "A rare, very sturdy enemy that dodges a lot. Several small attacks work better than one big hit."},
+      "spoiler": {"fr": "Cherche-le sur la petite île au bout du donjon Dragon's Maw, en combats aléatoires. C'est aussi le meilleur endroit pour monter de niveau.", "en": "Look for it on the small island past the Dragon's Maw dungeon, in random fights. It's also the best place to level up."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/ff-resonance-trophies-and-achievements-the-complete-40-goal-roadmap/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/21486-final-fantasy-resonance-walkthrough-100-items-all-achievements-tablet-shards-step-by-step-guide"}
+      ]
+    },
+    {
+      "achievement": "0030",
+      "tip": {"fr": "Une vision s'éveille trois fois. Garde tes magilithes pour une seule : il en faut une de chaque taille, et elles sont limitées. Ce service s'ouvre à la fin du chapitre 1.", "en": "A vision awakens three times. Save your Magicite for just one: it takes one of each size, and they are limited. This service opens at the end of chapter 1."},
+      "spoiler": {"fr": "Parle deux fois au Mog de Grandport, après la tour de Siren.", "en": "Talk twice to the Moogle in Grandport, after Siren's Tower."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/final-fantasy-resonance-how-to-raise-awakening-level-magicite-guide/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/magicite-shards-final-fantasy-resonance-awaken-visions-guide/"}
+      ]
+    },
+    {
+      "achievement": "0032",
+      "tip": {"fr": "Il y en a 26. L'histoire ne les donne pas toutes : plusieurs sont la récompense d'une quête annexe, et une autre se gagne en combat.", "en": "There are 26. The story doesn't give them all: several are side quest rewards, and another is won in a fight."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/ff-resonance-trophies-and-achievements-the-complete-40-goal-roadmap/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/21495-final-fantasy-resonance-how-to-get-all-visions-skills-and-mastery-bonuses"}
+      ]
+    },
+    {
+      "achievement": "0033",
+      "tip": {"fr": "Le rang maximum est 9. Dès qu'une vision l'atteint, équipe-en une autre, sinon tes combats ne font plus rien avancer.", "en": "The maximum rank is 9. As soon as a vision reaches it, equip another one, or your fights stop counting."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/final-fantasy-resonance-achievements-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/ff-resonance-trophies-and-achievements-the-complete-40-goal-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "0035",
+      "tip": {"fr": "Il y en a neuf, et une seule vient de l'histoire. Explore la carte du monde, fais les quêtes annexes, et garde la dernière pour la fin : elle attend que tu aies les autres.", "en": "There are nine, and only one comes from the story. Explore the world map, do the side quests, and leave the last for the end: it waits until you have the others."},
+      "spoiler": {"fr": "Siren vient de l'histoire. Ramuh, Carbuncle, Titan, Ifrit et Shiva ont leur lieu caché. Leviathan et Odin passent par une quête ou une épreuve. Bahamut vient en dernier.", "en": "Siren comes from the story. Ramuh, Carbuncle, Titan, Ifrit and Shiva have a hidden place. Leviathan and Odin come from a quest or a trial. Bahamut comes last."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/final-fantasy-resonance-all-esper-locations/"},
+        {"name": "VGKami", "url": "https://vgkami.com/ff-resonance-trophies-and-achievements-the-complete-40-goal-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "0037",
+      "tip": {"fr": "Une résonance se déclenche quand tu infliges un choc à tous les ennemis dans le même tour. Attaque donc les faiblesses de chacun, et cherche les combats avec peu d'ennemis.", "en": "A Resonance becomes available when you stagger every enemy in the same turn. So hit each one's weakness, and look for fights with few enemies."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/final-fantasy-resonance-tips-and-tricks-beginners-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/ff-resonance-trophies-and-achievements-the-complete-40-goal-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "0038",
+      "tip": {"fr": "Une série de trois quêtes annexes. Les deux premières sont au chapitre 2, la dernière seulement au chapitre 5.", "en": "A chain of three side quests. The first two are in chapter 2, the last only in chapter 5."},
+      "spoiler": {"fr": "Parle à Verun, à la forge des nains (Dwarven Forge). Il te fait battre quelques monstres, puis tu reviens le voir.", "en": "Talk to Verun, at the Dwarven Forge. He has you beat a few monsters, then you go back to him."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/final-fantasy-resonance-achievements-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/21556-final-fantasy-resonance-all-sub-quest-locations-and-rewards"}
+      ]
+    },
+    {
+      "achievement": "0039",
+      "tip": {"fr": "Ce combat n'existe qu'après la fin : recharge ta sauvegarde terminée.", "en": "This fight only exists after the ending: reload your cleared save."},
+      "spoiler": {"fr": "Une scène se lance, puis va sur l'île au sud-est de la carte. L'ennemi craint l'eau et le vent, et il est au niveau 70.", "en": "A scene plays, then go to the island in the south-east of the map. The enemy is weak to Water and Wind, and it is level 70."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/21486-final-fantasy-resonance-walkthrough-100-items-all-achievements-tablet-shards-step-by-step-guide"},
+        {"name": "VGKami", "url": "https://vgkami.com/ff-resonance-trophies-and-achievements-the-complete-40-goal-roadmap/"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "appid": 860510,
+  "game": "Little Nightmares II",
+  "checked": "2027-01-01",
+  "hidden": {
+    "CompleteWilderness": {"fr": "Sauvage", "en": "Foraged"},
+    "CompleteSchool": {"fr": "Scolarisation", "en": "Schooled"},
+    "CompleteHospital": {"fr": "Hospitalisation", "en": "Hospitalised"},
+    "CompletePaleCity": {"fr": "Pâleur extrême", "en": "Paled"},
+    "CompleteTransmission": {"fr": "Interruption du signal", "en": "Signal interruption"},
+    "ThinmanHat": {"fr": "J'ai l'air de quoi ?", "en": "How Do I Look?"},
+    "HandOverkill": {"fr": "... Et ne te relève pas !", "en": "...And Stay Dead!"},
+    "SpareDoc": {"fr": "D'abord, ne pas nuire", "en": "First do no harm"},
+    "KidsHospital": {"fr": "Enfants malades", "en": "Sick Kids"},
+    "Governess": {"fr": "Manque de finesse", "en": "Unladylike"},
+    "KidsPaleCity": {"fr": "Enfants pâles", "en": "Pale Kids"},
+    "SixRaincoat": {"fr": "Une touche colorée", "en": "True Colours"},
+    "KidsSchool": {"fr": "Enfants scolarisés", "en": "School Kids"},
+    "HunterHunted": {"fr": "Justice rendue", "en": "Fair Prey"},
+    "KidsWilderness": {"fr": "Enfants sauvages", "en": "Wild Kids"},
+    "CallSix": {"fr": "Vingt-Six", "en": "Twenty-Six"},
+    "Fridge": {"fr": "Y a quoi là-dedans ?", "en": "What's in the box?!"}
+  },
+  "tips": [
+    {
+      "achievement": "FindAllPhantomKids",
+      "tip": {"fr": "Il y en a 18 : 4 dans le premier chapitre, 6 dans le deuxième, 4 dans le troisième et 4 dans le quatrième, aucun dans le dernier. Rien n'est perdu : les chapitres se rejouent une fois l'histoire finie.", "en": "There are 18: 4 in the first chapter, 6 in the second, 4 in the third and 4 in the fourth, none in the last. Nothing is lost: chapters can be replayed once the story is over."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217048/article/little-nightmares-2-how-to-unlock-the-secret-ending-all-18-glitched-remains-locations/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/little-nightmares-2-all-glitching-remains-locations"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/little-nightmares-2-guide-how-to-find-all-glitching-remains-and-hats"}
+      ]
+    },
+    {
+      "achievement": "FindAllHats",
+      "tip": {"fr": "Trois chapeaux se cachent au premier chapitre, puis deux dans chacun des trois suivants. Le dernier s'obtient en finissant le jeu.", "en": "Three hats are hidden in the first chapter, then two in each of the next three. The last one comes from finishing the game."},
+      "spoiler": {"fr": "1 : tapis du couloir de la maison, grenier (suis le nome), cage suspendue après le chasseur. 2 : benne près de la porte de l'école, haut des étagères de la bibliothèque. 3 : salle de jeux près de la radio, tiroir de la morgue. 4 : conduit de la salle du courrier, étagère du magasin au chariot.", "en": "1: rug in the house hallway, attic (follow the nome), hanging cage after the hunter. 2: dumpster by the school door, top of the library shelves. 3: playroom by the X-ray, drawer in the morgue. 4: passage in the mail room, shelf of the shop with the cart."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217049/article/little-nightmares-2-all-12-hats-locations-collectibles-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/little-nightmares-2-hat-locations/"}
+      ]
+    },
+    {
+      "achievement": "HalfHatsCollected",
+      "tip": {"fr": "Trois chapeaux se cachent au premier chapitre, puis deux dans chacun des trois suivants. Le dernier s'obtient en finissant le jeu.", "en": "Three hats are hidden in the first chapter, then two in each of the next three. The last one comes from finishing the game."},
+      "spoiler": {"fr": "1 : tapis du couloir de la maison, grenier (suis le nome), cage suspendue après le chasseur. 2 : benne près de la porte de l'école, haut des étagères de la bibliothèque. 3 : salle de jeux près de la radio, tiroir de la morgue. 4 : conduit de la salle du courrier, étagère du magasin au chariot.", "en": "1: rug in the house hallway, attic (follow the nome), hanging cage after the hunter. 2: dumpster by the school door, top of the library shelves. 3: playroom by the X-ray, drawer in the morgue. 4: passage in the mail room, shelf of the shop with the cart."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217049/article/little-nightmares-2-all-12-hats-locations-collectibles-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/little-nightmares-2-hat-locations/"}
+      ]
+    },
+    {
+      "achievement": "KidsHospital",
+      "tip": {"fr": "Il y en a quatre à trouver. Fouille le fond des grandes pièces, et regarde derrière toi avant de courir.", "en": "There are four to find. Search the back of large rooms, and look behind you before you run."},
+      "spoiler": {"fr": "Le fond de la salle des lits, près d'un jouet à roulettes. L'impasse au fond d'un couloir. Le trou dans les barreaux, au début du couloir aux bras. Le conduit derrière la caisse, en haut à gauche des douches.", "en": "The back of the room with the beds, near a toy on wheels. The dead end of a hallway. The hole in the bars, at the start of the hallway of arms. The vent behind the crate, top left of the showers."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217048/article/little-nightmares-2-how-to-unlock-the-secret-ending-all-18-glitched-remains-locations/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/little-nightmares-2-all-glitching-remains-locations"}
+      ]
+    },
+    {
+      "achievement": "KidsPaleCity",
+      "tip": {"fr": "Il y en a quatre à trouver, tous à l'écart du chemin : regarde en bas, derrière et sur les côtés.", "en": "There are four to find, all off the main path: look down, behind and to the sides."},
+      "spoiler": {"fr": "La bouche d'égout de la ruelle. Le conduit caché par une caisse, au-dessus de l'ascenseur. La fenêtre derrière les caisses, sur les toits, avant de grimper. La deuxième fenêtre de la façade, dos au chemin.", "en": "The manhole in the alley. The vent hidden by a crate, above the elevator. The window behind the crates on the rooftops, before climbing. The second window of the façade, away from the path."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217048/article/little-nightmares-2-how-to-unlock-the-secret-ending-all-18-glitched-remains-locations/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/little-nightmares-2-all-glitching-remains-locations"}
+      ]
+    },
+    {
+      "achievement": "KidsSchool",
+      "tip": {"fr": "Il y en a six à trouver. Le premier est avant le bâtiment principal, le dernier après en être sorti.", "en": "There are six to find. The first is before the main building, the last after you leave it."},
+      "spoiler": {"fr": "Le palier après les télés suspendues, la benne de la cour, un casier du couloir, le balcon de gauche avec deux bouteilles, la pièce à côté de la cantine, puis la ruelle au bateau en papier.", "en": "The ledge after the hanging TVs, the dumpster in the yard, a locker in the hallway, the left balcony with two bottles, the room next to the lunch room, then the alley with the paper boat."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217048/article/little-nightmares-2-how-to-unlock-the-secret-ending-all-18-glitched-remains-locations/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/little-nightmares-2-all-glitching-remains-locations"}
+      ]
+    },
+    {
+      "achievement": "KidsWilderness",
+      "tip": {"fr": "Il y en a quatre à trouver, dont un tout à la fin du chapitre.", "en": "There are four to find, one of them at the very end of the chapter."},
+      "spoiler": {"fr": "Un tunnel au fond du ravin, à droite du pont cassé. Un trou caché juste après le tronc creux. Les toilettes dehors, en sortant de la maison. Le coin gauche de la plage, à l'arrivée.", "en": "A tunnel at the bottom of the ravine, right of the broken bridge. A hidden hole just after the hollow log. The outhouse, when leaving the house. The left corner of the beach, on arrival."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217048/article/little-nightmares-2-how-to-unlock-the-secret-ending-all-18-glitched-remains-locations/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/little-nightmares-2-all-glitching-remains-locations"}
+      ]
+    }
+  ]
+}

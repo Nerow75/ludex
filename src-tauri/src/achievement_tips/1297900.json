@@ -1,0 +1,99 @@
+{
+  "appid": 1297900,
+  "game": "Gothic 1 Remake",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_AllPlus": {"fr": "Jusqu’au bout de Gothic 1 Remake", "en": "Gothic 1 Remake Completionist"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_Story_09",
+      "tip": {"fr": "Cinq livres sont cachés dans la vallée. Le dernier ne s'obtient qu'au chapitre 4 : inutile de le chercher avant.", "en": "Five books are hidden in the valley. The last one can only be reached in chapter 4: no need to look for it earlier."},
+      "spoiler": {"fr": "1 : sur la table de Jan, dans sa cabane près du lac au sud du nouveau camp. 2 : dans la hutte de Wolf, au nouveau camp. 3 : grotte en territoire orc, à gauche après la porte. 4 : chez Shrat, à l'écart du camp du marais. 5 : en haut de la tour de Xardas.", "en": "1: on Jan's table, in the hut by the lake near the New Camp. 2: in Wolf's hut, in the New Camp. 3: cave in Orc Territory, left after the gate. 4: at Shrat's, away from the Swamp Camp. 5: at the top of Xardas' tower."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/gothic-1-remake-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/gothic-1-remake-bestiary-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-5-bestiary-of-khorinis-locations-gothic-1-remake/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/gothic-1-remake-completing-the-final-beasts-of-khorinis-hunt-volume-5/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Story_10",
+      "tip": {"fr": "Personne ne te donne cette quête : elle démarre quand tu lis le premier livre. Il y en a six, chacun finit par une énigme qui mène au suivant, et il faut suivre l'ordre.", "en": "Nobody gives you this quest: it starts when you read the first book. There are six, each ends with a riddle that leads to the next, and you must follow the order."},
+      "spoiler": {"fr": "1 : sur un mage squelette, sous la « Fog Tower ». 2 : dans la cabane de pêcheur de l'autre côté du lac. 3 : bibliothèque de la « Mountain Fortress ». 4 : salle de torture de l'ancien camp. 5 : « Old Citadel ». 6 : retour dans la salle du mage squelette.", "en": "1: on a skeleton mage under the Fog Tower. 2: in the fisherman's hut across the lake. 3: Mountain Fortress library. 4: torture room in the Old Camp. 5: Old Citadel. 6: back in the skeleton mage's room."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/the-stranger-quest-guide-in-gothic-1-remake/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-complete-the-stranger-in-gothic-1-remake-all-chromanin-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Camp_01",
+      "tip": {"fr": "Le choix du camp est définitif. Garde une sauvegarde à part juste avant de t'engager : tu pourras y revenir pour voir les autres camps sans tout refaire.", "en": "Choosing a camp is permanent. Keep a separate save right before you commit: you can come back to it for the other camps without replaying everything."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/gothic-1-remake-trophy-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/gothic-1-remake-factions-choosing-between-old-new-and-swamp-camp/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Camp_02",
+      "tip": {"fr": "Le choix du camp est définitif. Garde une sauvegarde à part juste avant de t'engager : tu pourras y revenir pour voir les autres camps sans tout refaire.", "en": "Choosing a camp is permanent. Keep a separate save right before you commit: you can come back to it for the other camps without replaying everything."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/gothic-1-remake-trophy-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/gothic-1-remake-factions-choosing-between-old-new-and-swamp-camp/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Camp_03",
+      "tip": {"fr": "Le choix du camp est définitif. Garde une sauvegarde à part juste avant de t'engager : tu pourras y revenir pour voir les autres camps sans tout refaire.", "en": "Choosing a camp is permanent. Keep a separate save right before you commit: you can come back to it for the other camps without replaying everything."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/gothic-1-remake-trophy-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/gothic-1-remake-factions-choosing-between-old-new-and-swamp-camp/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Maps_01",
+      "tip": {"fr": "Commence par Graham, à l'ancien camp : il vend la carte de la colonie et celle du camp.", "en": "Start with Graham in the Old Camp: he sells the map of the colony and the map of the camp."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/gothic-1-remake-trophy-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-a-map-of-the-colony-in-gothic-1-remake/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-get-a-map-in-gothic-1-remake-old-camp/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Mage_01",
+      "tip": {"fr": "Le camp que tu rejoins décide de l'accès à la magie : ils ne mènent pas tous au même cercle. Choisis le tien en pensant à ce succès.", "en": "The camp you join decides your access to magic: they do not all lead to the same circle. Pick yours with this achievement in mind."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/gothic-1-remake-trophy-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/gothic-1-remake-factions-choosing-between-old-new-and-swamp-camp/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Armor_01",
+      "tip": {"fr": "Elle appartient à Gomez et s'obtient tard dans l'histoire.", "en": "It belongs to Gomez and comes late in the story."},
+      "spoiler": {"fr": "Elle est dans un coffre de sa chambre, à l'étage du château de l'ancien camp.", "en": "It is in a chest in his bedroom, on the upper floor of the Old Camp castle."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-the-ancient-ore-armour-in-gothic-1-remake/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/ancient-ore-armor-in-gothic-1-remake-the-non-lethal-gomez-route/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Funny_01",
+      "tip": {"fr": "Il a 24 répliques. Garde-le avec toi dans l'ancien camp et parle à tout le monde : certaines ne sortent qu'avec des personnes précises. Ne le fais pas tuer avant la fin.", "en": "He has 24 lines. Keep him with you in the Old Camp and talk to everyone: some only come up with specific people. Do not get him killed before the end."},
+      "spoiler": {"fr": "Pour la dernière réplique, emmène-le hors du camp et mets-le à terre à mains nues, sans le tuer.", "en": "For the last line, take him out of the camp and knock him down with your bare hands, without killing him."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/gothic-1-remake-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/gothic-1-remake-mud-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-rid-of-mud-in-gothic-1-remake/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Story_11",
+      "tip": {"fr": "Tu peux aller au bout sans le tuer : garde-le en vie quand le choix se présente, et fais une sauvegarde avant.", "en": "You can reach the end without killing him: keep him alive when the choice comes up, and save beforehand."},
+      "spoiler": {"fr": "Il accepte même de te céder son armure : apporte-lui la rune de téléportation vers la « Sunken Tower ».", "en": "He will even let you have his armor: bring him the teleport rune to the Sunken Tower."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/gothic-1-remake-trophy-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/ancient-ore-armor-in-gothic-1-remake-the-non-lethal-gomez-route/"}
+      ]
+    }
+  ]
+}

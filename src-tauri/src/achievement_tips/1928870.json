@@ -1,0 +1,66 @@
+{
+  "appid": 1928870,
+  "game": "Minecraft Legends",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "6",
+      "tip": {"fr": "Tu démarres avec le cheval. Les trois autres dépendent du paysage : scarabée dans la jungle, tigre dans la savane, grand bec dans les pics. Cherche les points d'interrogation sur la carte.", "en": "You start with the horse. The other three depend on the biome: beetle in the jungle, tiger in the dry savanna, big beak in the jagged peaks. Look for question marks on the map."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/464152/article/minecraft-legends-how-to-find-flying-faster-mounts-all-mount-locations/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-all-mounts-minecraft-legends/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/minecraft-legends-guide-how-to-unlock-all-currently-available-mounts"}
+      ]
+    },
+    {
+      "achievement": "12",
+      "tip": {"fr": "Le scarabée grimpe aux parois : monte au plus haut avec lui, saute dans le vide et garde la touche de saut enfoncée. Tu le trouves dans la jungle.", "en": "The beetle climbs walls: go as high as you can with it, jump off and hold the jump button. You find it in the jungle."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/464152/article/minecraft-legends-how-to-find-flying-faster-mounts-all-mount-locations/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/minecraft-legends-guide-how-to-unlock-all-currently-available-mounts"}
+      ]
+    },
+    {
+      "achievement": "20",
+      "tip": {"fr": "Leur foyer apparaît sur la carte après plusieurs bases détruites. Il est assiégé : bats les piglins sur place, puis détruis le portail juste à côté.", "en": "Their homestead shows up on the map after you destroy several bases. It is under siege: beat the piglins there, then destroy the portal next to it."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/463431/article/minecraft-legends-how-to-unlock-zombies-skeletons-creepers-powerful-units-guide/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/minecraft-legends/how-to-unlock-creepers-ml/"}
+      ]
+    },
+    {
+      "achievement": "21",
+      "tip": {"fr": "Leur foyer apparaît sur la carte après plusieurs bases détruites. Il est assiégé : bats les piglins sur place, puis détruis le portail juste à côté.", "en": "Their homestead shows up on the map after you destroy several bases. It is under siege: beat the piglins there, then destroy the portal next to it."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/463431/article/minecraft-legends-how-to-unlock-zombies-skeletons-creepers-powerful-units-guide/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/minecraft-legends/how-to-unlock-skeletons-ml/"}
+      ]
+    },
+    {
+      "achievement": "22",
+      "tip": {"fr": "Leur foyer apparaît sur la carte après plusieurs bases détruites, souvent côté jungle. Il est assiégé : bats les piglins sur place, puis détruis le portail juste à côté.", "en": "Their homestead shows up on the map after you destroy several bases, often near the jungle. It is under siege: beat the piglins there, then destroy the portal next to it."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/463431/article/minecraft-legends-how-to-unlock-zombies-skeletons-creepers-powerful-units-guide/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/minecraft-legends/how-to-unlock-zombies-ml/"}
+      ]
+    },
+    {
+      "achievement": "25",
+      "tip": {"fr": "Il y en a quatre, un par paysage, marqués d'un point d'interrogation quand tu approches. Construis d'abord l'amélioration qui les réveille au puits du destin (100 pierres et 100 prismarines), et garde ton or : chacun en demande.", "en": "There are four, one per biome, shown by a question mark as you get close. First build the improvement that wakes them at the Well of Fate (100 stone and 100 prismarine), and save your gold: each one asks for some."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/462977/article/minecraft-legends-how-to-unlock-first-golem-super-units-oak-stone-diorite-golem-locations-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/wake-firsts-minecraft-legends/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/minecraft-legends-guide-how-to-wake-all-first-of"}
+      ]
+    },
+    {
+      "achievement": "27",
+      "tip": {"fr": "Il ne se mine pas : ce sont les piglins qui le laissent tomber en mourant, même ceux qui se promènent hors de leurs camps. Ramasse-le vite en passant dessus.", "en": "It cannot be mined: piglins drop it when they die, even those roaming outside their camps. Walk over it quickly to pick it up."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-lapis-minecraft-legends/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/minecraft-legends/how-to-get-lapis-ml/"}
+      ]
+    }
+  ]
+}
