@@ -111,6 +111,9 @@ describe("coches et sortes d'objets", () => {
     expect([...startCategories(map, "[]")]).toEqual([]);
     expect([...startCategories(map, "{cassé")]).toEqual(["flea"]);
     expect([...startCategories({ ...map, links: [] }, null)]).toEqual(["flea", "relic"]);
+    const chosen = map.categories.map((c) => ({ ...c, start: c.key === "relic" }));
+    expect([...startCategories({ ...map, links: [], categories: chosen }, null)]).toEqual(["relic"]);
+    expect([...startCategories({ ...map, categories: chosen }, null)]).toEqual(["flea"]);
   });
 });
 

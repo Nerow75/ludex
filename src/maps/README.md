@@ -37,6 +37,7 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `39510.webp` | Gothic II: Gold Edition | © Piranha Bytes, THQ Nordic | [Alex-Folts/Gothic2.Map](https://github.com/Alex-Folts/Gothic2.Map), image réduite |
 | `1546970.webp` | Grand Theft Auto III | © Rockstar Games | [jeanropke/GTA3Map](https://github.com/jeanropke/GTA3Map), image réduite |
 | `271590.webp` | Grand Theft Auto V | © Rockstar Games | [VIRUXE/gtav-map-tiles](https://github.com/VIRUXE/gtav-map-tiles), image réduite |
+| `6.webp` | Grand Theft Auto VI | © Rockstar Games. Open GTA 6 Map, CC BY 4.0 | [fbritoferreira/gta6](https://github.com/fbritoferreira/gta6), image réduite |
 | `1547000.webp` | Grand Theft Auto: San Andreas | © Rockstar Games | [gptrk0/mtasa-map-images](https://github.com/gptrk0/mtasa-map-images), image réduite |
 | `1546990.webp` | Grand Theft Auto: Vice City | © Rockstar Games | [denizariyan/GTA-Vice-City-Interactive-Map](https://github.com/denizariyan/GTA-Vice-City-Interactive-Map), image réduite |
 | `2661300/` | Grounded 2 | © Microsoft, Obsidian Entertainment, Eidos-Montréal | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps), image réduite |

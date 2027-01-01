@@ -640,7 +640,8 @@ export interface GameMap {
   note: string | null;
   /** Une seule image, ou une par niveau. */
   plans: { key: string; name: string; width: number; height: number; image: string }[];
-  categories: { key: string; name: string }[];
+  /** `start` : montrée à l'ouverture quand aucun succès n'est lié. */
+  categories: { key: string; name: string; start?: boolean }[];
   /** Ce que demande un succès : une sorte d'objets, partout ou dans une seule zone. */
   links: MapLink[];
   zones: { key: string; plan: string; name: string; at: [number, number] | null }[];
