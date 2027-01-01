@@ -287,13 +287,15 @@ pub enum InstallState {
 }
 
 /// Boutique d'où viennent les succès d'un jeu (fiche, vitrine, journal : chaque succès dit sa
-/// boutique). Steam : cache local du client ; GOG : compte GOG connecté (`gog_achievements.rs`).
+/// boutique). Steam : cache local du client ; GOG et Epic : compte connecté (`gog_achievements.rs`,
+/// `epic_achievements.rs`).
 #[derive(Clone, Copy, Debug, Default, Serialize, Deserialize, PartialEq, Eq)]
 #[serde(rename_all = "lowercase")]
 pub enum AchievementStore {
     #[default]
     Steam,
     Gog,
+    Epic,
     Manual,
 }
 

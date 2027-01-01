@@ -31,6 +31,7 @@ pub enum Service {
     Epic,
     Steam,
     GogAchievements,
+    EpicAchievements,
     SteamGuides,
     AchievementLists,
     RetroArt,
@@ -44,7 +45,7 @@ pub enum Service {
 }
 
 impl Service {
-    pub const ALL: [Service; 24] = [
+    pub const ALL: [Service; 25] = [
         Service::Images,
         Service::Art,
         Service::Details,
@@ -59,6 +60,7 @@ impl Service {
         Service::Epic,
         Service::Steam,
         Service::GogAchievements,
+        Service::EpicAchievements,
         Service::SteamGuides,
         Service::AchievementLists,
         Service::RetroArt,
@@ -87,6 +89,7 @@ impl Service {
             Service::Epic => tr_str!("Compte Epic Games", "Epic Games account"),
             Service::Steam => tr_str!("Jeux Steam possédés", "Owned Steam games"),
             Service::GogAchievements => tr_str!("Succès GOG", "GOG achievements"),
+            Service::EpicAchievements => tr_str!("Succès Epic", "Epic achievements"),
             Service::SteamGuides => tr_str!("Guides des succès Steam", "Steam achievement guides"),
             Service::AchievementLists => tr_str!("Listes de succès", "Achievement lists"),
             Service::RetroArt => tr_str!("Jaquettes des jeux d'émulateur", "Emulated game covers"),
@@ -117,6 +120,7 @@ impl Service {
             Service::Epic => tr_str!("API d'Epic Games", "Epic Games API"),
             Service::Steam => tr_str!("API Web de Steam (clé personnelle)", "Steam Web API (personal key)"),
             Service::GogAchievements => tr_str!("API gameplay de GOG", "GOG gameplay API"),
+            Service::EpicAchievements => tr_str!("API d'Epic Games", "Epic Games API"),
             Service::SteamGuides => tr_str!("API Web de Steam (clé personnelle)", "Steam Web API (personal key)"),
             Service::AchievementLists => tr_str!("API publique de Steam", "Steam public API"),
             Service::RetroArt => tr_str!("libretro-thumbnails sur GitHub", "libretro-thumbnails on GitHub"),
@@ -600,6 +604,7 @@ pub fn collect(app: &tauri::AppHandle) -> Result<(Diagnostic, Vec<String>), Stri
     .filter(|(_, flag)| flag.load(Ordering::SeqCst))
     .map(|(s, _)| s)
     .chain(crate::gog_achievements::get().filter(|g| g.busy()).map(|_| Service::GogAchievements))
+    .chain(crate::epic_achievements::get().filter(|e| e.busy()).map(|_| Service::EpicAchievements))
     .chain(crate::achievement_guides::get().filter(|g| g.busy()).map(|_| Service::SteamGuides))
     .chain(crate::achievement_lists::get().filter(|l| l.busy()).map(|_| Service::AchievementLists))
     .collect();

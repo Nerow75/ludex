@@ -159,6 +159,7 @@ export function AchievementList({ game, expanded = false, onHunt, map, onMap }: 
   const [notice, setNotice] = useState<string | null>(null);
   const unlocked = game.achievements?.unlocked ?? 0;
   const total = game.achievements?.total ?? 0;
+  const store = game.achievements?.store;
   const manual = !game.achievements || game.achievements.store === "manual";
   const guideMode = expanded && mode !== "all";
   const shared = usePlayerGuides(game, expanded);
@@ -173,7 +174,7 @@ export function AchievementList({ game, expanded = false, onHunt, map, onMap }: 
     return () => {
       alive = false;
     };
-  }, [open, game.id, unlocked]);
+  }, [open, game.id, unlocked, store]);
 
   useEffect(() => {
     if (!expanded) return;
@@ -254,7 +255,7 @@ export function AchievementList({ game, expanded = false, onHunt, map, onMap }: 
   const ready = load.state === "ready";
   const empty = ready && list.length > 0 && rows.length === 0 ? (mode === "todo" ? text.noTodo : text.done) : null;
   const listed = list.some((a) => !isGoal(a));
-  const origin = !expanded || !manual || !ready ? null : !listed ? text.manualNone : game.platform === "steam" ? text.manualSteam : text.manualList(PLATFORM_LABEL[game.platform]);
+  const origin = !expanded || !manual || !ready ? null : !listed ? text.manualNone : game.platform === "steam" ? text.manualSteam : game.platform === "epic" ? text.manualEpic : text.manualList(PLATFORM_LABEL[game.platform]);
   const sources = tipSources(tips);
   const tipNote = !ready || !listed || p.left === 0 ? null : sources.length > 0 ? text.tipsBy(sources) : text.tipsNone;
   const mapOf = (a: Achievement): RowMap | undefined => {

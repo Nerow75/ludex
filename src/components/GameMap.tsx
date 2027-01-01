@@ -16,7 +16,7 @@ export interface GameMapState {
   saved: ReadonlySet<string>;
   save: SaveState | null;
   error: string | null;
-  tick: (points: string[], value: boolean) => Promise<void>;
+  tick: (points: string[], value: boolean) => Promise<boolean>;
   /** Ouvre dans le navigateur une recherche de photos ou de vidéos de l'endroit. */
   look: (point: string, target: MapHelp) => void;
 }
@@ -96,12 +96,15 @@ export function useGameMap(id: string): GameMapState | null | undefined {
     (points: string[], value: boolean) =>
       setMapFound(id, points, value)
         .then(() => {
-          if (live.current !== id) return;
+          if (live.current !== id) return false;
           setError(null);
           setTicked((f) => withFound(f, points, value));
+          return true;
         })
-        .catch((e: unknown) => live.current === id && setError(String(e)))
-        .then(() => undefined),
+        .catch((e: unknown) => {
+          if (live.current === id) setError(String(e));
+          return false;
+        }),
     [id],
   );
   const look = useCallback(
@@ -148,6 +151,7 @@ function Veiled({ appid, className, children }: { appid: number; className: stri
 }
 
 const DRAG_FROM = 5;
+const KEY_MENU_ECHO = 1000;
 const CARD_GAP = 28;
 const ZOOM_BAR = 56;
 /** Vue rapprochée dans la fiche d'un point : sa taille, celle de `.gmap__near`. */
@@ -177,6 +181,7 @@ function MapCanvas({ state: { map, found, saved, tick, look }, title, plan, poin
   const drag = useRef<{ x: number; y: number; from: View; on: boolean } | null>(null);
   const pressing = useRef(false);
   const refocus = useRef<string | null>(null);
+  const keyMarkAt = useRef(0);
   const [picked, setPicked] = useState<{ id: string; keys: boolean } | null>(null);
   const shownPlan = map.plans.find((p) => p.key === plan) ?? map.plans[0];
   const world = useMemo(() => ({ w: shownPlan.width, h: shownPlan.height }), [shownPlan]);
@@ -285,6 +290,7 @@ function MapCanvas({ state: { map, found, saved, tick, look }, title, plan, poin
     drag.current = { x: e.clientX, y: e.clientY, from: view.current, on: false };
   };
   const onMove = (e: PointerEvent) => {
+    if (pressing.current && e.buttons === 0) return onUp();
     const d = drag.current;
     if (!d) return;
     const [dx, dy] = [e.clientX - d.x, e.clientY - d.y];
@@ -316,8 +322,9 @@ function MapCanvas({ state: { map, found, saved, tick, look }, title, plan, poin
   /** Clic droit, ou touche Menu : coché sans ouvrir la fiche du point. */
   const quickMark = (p: MapPoint, keys: boolean) => {
     if (saved.has(p.id)) return setPicked({ id: p.id, keys });
-    void tick([p.id], !found.has(p.id)).then(() => {
-      if (keys) refocus.current = p.id;
+    if (keys) refocus.current = p.id;
+    void tick([p.id], !found.has(p.id)).then((done) => {
+      if (!done && keys) refocus.current = null;
       if (picked?.id === p.id) setPicked(null);
     });
   };
@@ -377,13 +384,15 @@ function MapCanvas({ state: { map, found, saved, tick, look }, title, plan, poin
             onContextMenu={(e) => {
               e.preventDefault();
               e.stopPropagation();
+              if (Date.now() - keyMarkAt.current < KEY_MENU_ECHO) return;
               quickMark(p, false);
             }}
             onKeyDown={(e) => {
               if (e.key !== "ContextMenu" && !(e.shiftKey && e.key === "F10")) return;
               e.preventDefault();
               e.stopPropagation();
-              quickMark(p, true);
+              keyMarkAt.current = Date.now();
+              if (!e.repeat) quickMark(p, true);
             }}
             onClick={(e) => setPicked(chosen?.id === p.id ? null : { id: p.id, keys: e.detail === 0 })}
           >

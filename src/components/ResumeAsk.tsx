@@ -7,7 +7,7 @@ import { ResumeField } from "./ResumeField";
 interface Props {
   game: Game;
   secs: number;
-  onSave: (text: string) => void;
+  onSave: (text: string) => Promise<void>;
   onQuiet: () => void;
   onClose: () => void;
 }
