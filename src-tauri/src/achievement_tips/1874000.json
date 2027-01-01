@@ -1,0 +1,144 @@
+{
+  "appid": 1874000,
+  "game": "Life is Strange: Double Exposure",
+  "checked": "2027-01-01",
+  "hidden": {
+    "1": {"fr": "Fracture", "en": "Split Decision"},
+    "3": {"fr": "La preuve par balle", "en": "Bullet, Proof"},
+    "5": {"fr": "Face à façade", "en": "Face to Façade"},
+    "7": {"fr": "Fondu au blanc", "en": "Fade to White"},
+    "9": {"fr": "Tempestas Fugit", "en": "Tempest Fugit"},
+    "12": {"fr": "Commencement", "en": "Commencement"},
+    "13": {"fr": "Bay ou Bae", "en": "Bay or Bae"},
+    "14": {"fr": "Restauration d'œuvres d'art", "en": "Art Restoration"},
+    "15": {"fr": "C'était moins une", "en": "Loyal Flush"},
+    "16": {"fr": "Doux foyer", "en": "Home Sweet Home"},
+    "17": {"fr": "Un fameux paquet", "en": "The Mail Gaze"},
+    "19": {"fr": "Une gentille barmaid", "en": "A Nice Girl Who Runs a Bar"},
+    "20": {"fr": "J'aime les mauvais garçons", "en": "Only Eyes for the Bad Boy"},
+    "21": {"fr": "Cœur libre", "en": "Romantically Disentangled"},
+    "22": {"fr": "C'est compliqué", "en": "It's Complicated"},
+    "23": {"fr": "Le crime paie !", "en": "Be Great, Do Crime!"},
+    "25": {"fr": "Fait soif", "en": "Thirst Trip"},
+    "26": {"fr": "Lecture assidue", "en": "Page Turner"},
+    "27": {"fr": "Tempérament artistique", "en": "Patronizing (The Good Kind)"},
+    "28": {"fr": "Foire aux indices", "en": "Clue Me In"},
+    "29": {"fr": "Pensée originale", "en": "Thinking Outside the Box"},
+    "30": {"fr": "Service rendu", "en": "Favor Saver"},
+    "31": {"fr": "Capsule capable", "en": "Putting the \"Cap\" in \"Caper\""},
+    "34": {"fr": "Adieux félins", "en": "Nothing Lasts Fur-Ever"},
+    "35": {"fr": "Caresses, tendresse", "en": "Heavy Petting"}
+  },
+  "tips": [
+    {
+      "achievement": "2",
+      "tip": {"fr": "Trois polaroids. Ceux que Max prend elle-même avec son appareil ne comptent pas. Un oubli se rattrape en relançant le chapitre.", "en": "Three Polaroids. The ones Max takes with her own camera do not count. If you miss one, replay the chapter."},
+      "spoiler": {"fr": "Dans le bar, à gauche près de la porte fermée ; dehors, là où le chemin se sépare ; chez Max, à côté du télescope.", "en": "In the bar, on the left by the closed door; outside, where the path splits; at Max's place, next to the telescope."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/life-is-strange-double-exposure-polaroidfotos-in-kapitel-1/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-double-exposure-chapter-1-collectibles-all-polaroid-locations"}
+      ]
+    },
+    {
+      "achievement": "4",
+      "tip": {"fr": "Cinq polaroids. Un oubli se rattrape en relançant le chapitre.", "en": "Five Polaroids. If you miss one, replay the chapter."},
+      "spoiler": {"fr": "Ligne morte : devant la fresque de la tortue, puis près de l'imprimante 3D de Moses. Ensuite : sous l'abri du campus, sur un banc en montant au belvédère, et sur la chaîne stéréo de Max.", "en": "Dead timeline: by the turtle mural, then near Moses' 3D printer. Then: under the campus shelter, on a bench on the way up to the overlook, and on Max's stereo."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/life-is-strange-double-exposure-100-achievement-walkthrough.html"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-double-exposure-chapter-2-collectibles-all-polaroid-locations"}
+      ]
+    },
+    {
+      "achievement": "6",
+      "tip": {"fr": "Cinq polaroids, dont trois dans la première partie, sur le campus. Ne quitte pas le bar sans avoir fait le tour de la cheminée.", "en": "Five Polaroids, three of them in the first part, on campus. Do not leave the bar without checking around the fireplace."},
+      "spoiler": {"fr": "Ligne morte : table du fond au café, table basse de Vinh, bureau de Lucas. Puis un tonneau près de la cheminée du bar, et la petite table à côté du fauteuil chez Max.", "en": "Dead timeline: back table at the café, Vinh's coffee table, Lucas' office. Then a barrel near the bar's fireplace, and the small table by the armchair at Max's place."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/life-is-strange-double-exposure-polaroidfotos-kapitel-3/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-double-exposure-chapter-3-collectibles-all-polaroid-locations"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/life-is-strange-double-exposure-100-achievement-walkthrough.html"}
+      ]
+    },
+    {
+      "achievement": "8",
+      "tip": {"fr": "Quatre polaroids, pas cinq. Le premier est à prendre tout de suite, avant de sortir de chez Max.", "en": "Four Polaroids, not five. The first is there right away, before you leave Max's place."},
+      "spoiler": {"fr": "Ligne morte : une table du salon de Max, puis la table à côté de la scène du bar. Ligne vivante : la chaise verte de la terrasse, puis la table de gauche sous l'abri du campus.", "en": "Dead timeline: a table in Max's living room, then the table beside the bar's stage. Living timeline: the green chair on the patio, then the left table under the campus shelter."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/life-is-strange-double-exposure-polaroidfotos-kapitel-4/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-double-exposure-chapter-4-collectibles-all-polaroid-locations"}
+      ]
+    },
+    {
+      "achievement": "10",
+      "tip": {"fr": "Trois polaroids seulement. Fouille autour de toi dès que tu reprends le contrôle de Max.", "en": "Only three Polaroids. Look around as soon as you regain control of Max."},
+      "spoiler": {"fr": "Au bord du belvédère, à droite de Moses ; sur le mur des toilettes, derrière toi ; puis dans le bar vide, sur la table devant la scène.", "en": "At the edge of the overlook, to the right of Moses; on the bathroom wall, behind you; then in the empty bar, on the table in front of the stage."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/life-is-strange-double-exposure-100-achievement-walkthrough.html"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-double-exposure-chapter-5-collectibles-all-polaroid-locations"}
+      ]
+    },
+    {
+      "achievement": "11",
+      "tip": {"fr": "Vingt polaroids : 3, 5, 5, 4 et 3 selon les chapitres. Chaque chapitre se relance depuis le menu, rien n'est perdu.", "en": "Twenty Polaroids: 3, 5, 5, 4 and 3 by chapter. Each chapter can be replayed from the menu, nothing is lost."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/life-is-strange-double-exposure-100-achievement-walkthrough.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/life-is-strange-double-exposure-trophaeen-leitfaden/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-double-exposure-chapter-1-collectibles-all-polaroid-locations"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-double-exposure-chapter-2-collectibles-all-polaroid-locations"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-double-exposure-chapter-3-collectibles-all-polaroid-locations"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-double-exposure-chapter-4-collectibles-all-polaroid-locations"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-double-exposure-chapter-5-collectibles-all-polaroid-locations"}
+      ]
+    },
+    {
+      "achievement": "17",
+      "tip": {"fr": "Chapitre 1. Accepte d'aller chercher son colis quand il te le demande, c'est facultatif.", "en": "Chapter 1. Agree to fetch his package when he asks, it is optional."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/life-is-strange-double-exposure-100-achievement-walkthrough.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/life-is-strange-double-exposure-trophaeen-leitfaden/"}
+      ]
+    },
+    {
+      "achievement": "19",
+      "tip": {"fr": "Tout se joue au bar, au chapitre 3. Relance seulement cette scène pour les quatre succès de romance.", "en": "It all happens at the bar, in chapter 3. Replay just that scene for the four romance achievements."},
+      "spoiler": {"fr": "Repousse Vinh et embrasse Amanda sur le canapé.", "en": "Turn Vinh down and kiss Amanda on the sofa."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/life-is-strange-double-exposure-100-achievement-walkthrough.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/life-is-strange-double-exposure-so-werdet-ihr-mit-vinh-und-amanda-romantisch/"}
+      ]
+    },
+    {
+      "achievement": "20",
+      "tip": {"fr": "Tout se joue au bar, au chapitre 3.", "en": "It all happens at the bar, in chapter 3."},
+      "spoiler": {"fr": "Repousse Amanda et embrasse Vinh au comptoir.", "en": "Turn Amanda down and kiss Vinh at the counter."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/life-is-strange-double-exposure-100-achievement-walkthrough.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/life-is-strange-double-exposure-so-werdet-ihr-mit-vinh-und-amanda-romantisch/"}
+      ]
+    },
+    {
+      "achievement": "21",
+      "tip": {"fr": "Tout se joue au bar, au chapitre 3 : refuse les deux avances.", "en": "It all happens at the bar, in chapter 3: decline both advances."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/life-is-strange-double-exposure-100-achievement-walkthrough.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/life-is-strange-double-exposure-so-werdet-ihr-mit-vinh-und-amanda-romantisch/"}
+      ]
+    },
+    {
+      "achievement": "30",
+      "tip": {"fr": "Chaque fois qu'un choix te propose de réclamer ton dû, prends l'autre réponse.", "en": "Whenever a choice offers to call in what you are owed, pick the other answer."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/life-is-strange-double-exposure-100-achievement-walkthrough.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/life-is-strange-double-exposure-trophaeen-leitfaden/"}
+      ]
+    },
+    {
+      "achievement": "31",
+      "tip": {"fr": "Une seule des quatre cachettes marche. Examine-les toutes avant de choisir : Max donne son avis.", "en": "Only one of the four hiding places works. Look at them all before choosing: Max says what she thinks."},
+      "spoiler": {"fr": "Mets-la dans les bonbons, puis offre-lui-en.", "en": "Put it in the candy, then offer her some."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/life-is-strange-double-exposure-100-achievement-walkthrough.html"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/life-is-strange-double-exposure-kronkorken-verstecken/"}
+      ]
+    }
+  ]
+}

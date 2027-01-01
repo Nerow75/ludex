@@ -1,0 +1,171 @@
+{
+  "appid": 271590,
+  "game": "Grand Theft Auto V",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH00": {"fr": "Bienvenue à Los Santos", "en": "Welcome to Los Santos"},
+    "ACH01": {"fr": "Amitié ressuscitée", "en": "A Friendship Resurrected"},
+    "ACH02": {"fr": "Salaire honnête", "en": "A Fair Day's Pay"},
+    "ACH03": {"fr": "Moment de vérité", "en": "The Moment of Truth"},
+    "ACH04": {"fr": "Vivre ou mourir à Los Santos", "en": "To Live or Die in Los Santos"},
+    "ACH05": {"fr": "Dur comme le diamant", "en": "Diamond Hard"},
+    "ACH06": {"fr": "Subversion", "en": "Subversive"},
+    "ACH42": {"fr": "Rentre-dedans", "en": "Blitzed"},
+    "ACH07": {"fr": "Trouble-fête", "en": "Small Town, Big Job"},
+    "ACH08": {"fr": "Larbins du gouvernement", "en": "The Government Gimps"},
+    "ACH09": {"fr": "Le coup du siècle", "en": "The Big One!"},
+    "ACHH1": {"fr": "Préparateur", "en": "Be Prepared"},
+    "ACHH2": {"fr": "Pour la science", "en": "In the Name of Science"},
+    "ACHH3": {"fr": "Retrait en liquide", "en": "Dead Presidents"},
+    "ACHH4": {"fr": "Liberté inconditionnelle", "en": "Parole Day"},
+    "ACHR10": {"fr": "Cryptozoologue", "en": "Cryptozoologist"},
+    "ACHGO2": {"fr": "Fuites de données", "en": "The Data Breaches"},
+    "ACHGO3": {"fr": "Nom de code : Bogdan", "en": "The Bogdan Problem"},
+    "ACHGO4": {"fr": "Un scénario de fin du monde", "en": "The Doomsday Scenario"},
+    "ACHGO5": {"fr": "Un monde qui mérite d'être sauvé", "en": "A World Worth Saving"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH10",
+      "tip": {"fr": "Chaque mission se rejoue autant de fois que tu veux : inutile de viser l'or dès le premier passage. Finis l'histoire, puis reviens chercher les objectifs manquants.", "en": "You can replay every mission as often as you like, so don't chase gold on the first try. Finish the story, then come back for the objectives you missed."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/11/guide_grand_theft_auto_v_ps4_trophy_guide_and_road_map"},
+        {"name": "Player Assist", "url": "https://playerassist.com/gta-5-rampage-rednecks-mission-guide-gold-medal/"}
+      ]
+    },
+    {
+      "achievement": "ACH11",
+      "tip": {"fr": "Tu n'as pas à tout faire : la moitié des cascades (25) et des ponts (25), 8 vols sur la tranche, 14 événements aléatoires et 5 propriétés suffisent. En revanche, il faut toutes les pièces de vaisseau et tous les morceaux de lettre.", "en": "You don't have to do everything: half the stunt jumps (25) and bridges (25), 8 knife flights, 14 random events and 5 properties are enough. You do need every spaceship part and every letter scrap."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/11/guide_grand_theft_auto_v_ps4_trophy_guide_and_road_map"},
+        {"name": "Player Assist", "url": "https://playerassist.com/gta-5-how-to-get-100-completion/"}
+      ]
+    },
+    {
+      "achievement": "ACH12",
+      "tip": {"fr": "Seul Franklin peut acheter cette compagnie, pour 200 000 $.", "en": "Only Franklin can buy this company, for $200,000."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/11/guide_grand_theft_auto_v_ps4_trophy_guide_and_road_map"},
+        {"name": "Player Assist", "url": "https://playerassist.com/gta-5-purchasable-properties-list/"}
+      ]
+    },
+    {
+      "achievement": "ACH13",
+      "tip": {"fr": "Seul Trevor peut acheter ce hangar, pour 150 000 $. Les livraisons se font ensuite dans les airs et au sol : fais les deux séries.", "en": "Only Trevor can buy this hangar, for $150,000. The deliveries then happen in the air and on the ground: do both sets."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/11/guide_grand_theft_auto_v_ps4_trophy_guide_and_road_map"},
+        {"name": "Player Assist", "url": "https://playerassist.com/gta-5-purchasable-properties-list/"}
+      ]
+    },
+    {
+      "achievement": "ACH15",
+      "tip": {"fr": "Il y a 50 pièces, et elles n'apparaissent pas tout de suite : il faut d'abord une rencontre secondaire, qui s'ouvre en cours d'histoire.", "en": "There are 50 parts, and they don't show up right away: you first need a side encounter that opens partway through the story."},
+      "spoiler": {"fr": "Termine la mission « Fame or Shame », puis parle à Omega (mission « Far Out »). Une fois les 50 pièces trouvées, retourne le voir.", "en": "Finish the mission \"Fame or Shame\", then talk to Omega (mission \"Far Out\"). Once you have all 50 parts, go back to him."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/11/guide_grand_theft_auto_v_ps4_trophy_guide_and_road_map"},
+        {"name": "Gameranx", "url": "https://gameranx.com/updates/id/17533/article/grand-theft-auto-5-secrets-collectibles-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH16",
+      "tip": {"fr": "Le mystère se résout en ramassant les 50 morceaux de lettre cachés sur la carte. Ensuite, une mission s'ouvre pour Franklin.", "en": "You solve the mystery by picking up the 50 letter scraps hidden on the map. A mission then opens for Franklin."},
+      "spoiler": {"fr": "La lettre est l'aveu du réalisateur Peter Dreyfuss : Franklin va le voir chez lui, à Vinewood.", "en": "The letter is a confession by the director Peter Dreyfuss: Franklin visits him at his home in Vinewood."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/11/guide_grand_theft_auto_v_ps4_trophy_guide_and_road_map"},
+        {"name": "Player Assist", "url": "https://playerassist.com/gta-5-starlet-vinewood-mission-guide-gold-medal/"}
+      ]
+    },
+    {
+      "achievement": "ACH17",
+      "tip": {"fr": "Le quai coûte 250 000 $ et fournit le sous-marin pour aller chercher les 30 déchets au fond de l'eau.", "en": "The dock costs $250,000 and comes with the submarine you need to fetch the 30 pieces of waste underwater."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/11/guide_grand_theft_auto_v_ps4_trophy_guide_and_road_map"},
+        {"name": "Player Assist", "url": "https://playerassist.com/gta-5-purchasable-properties-list/"}
+      ]
+    },
+    {
+      "achievement": "ACH18",
+      "tip": {"fr": "Les carnages sont réservés à Trevor : il y en a cinq, et chacun demande un certain nombre de victimes en temps limité.", "en": "Rampages are for Trevor only: there are five, and each one asks for a set number of kills within a time limit."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/11/guide_grand_theft_auto_v_ps4_trophy_guide_and_road_map"},
+        {"name": "Player Assist", "url": "https://playerassist.com/gta-5-rampage-rednecks-mission-guide-gold-medal/"}
+      ]
+    },
+    {
+      "achievement": "ACH19",
+      "tip": {"fr": "Il y a 50 cascades. Fais-les avec Franklin : son pouvoir ralentit le temps au volant, ce qui aide à viser la zone d'arrivée.", "en": "There are 50 stunt jumps. Do them as Franklin: his ability slows time while driving, which helps you hit the landing area."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/11/guide_grand_theft_auto_v_ps4_trophy_guide_and_road_map"},
+        {"name": "Gameranx", "url": "https://gameranx.com/updates/id/17533/article/grand-theft-auto-5-secrets-collectibles-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH20",
+      "tip": {"fr": "Tout se joue avec Michael, et le programme demande de grosses sommes : garde au moins 100 000 $ de côté.", "en": "It is all done as Michael, and the program asks for large sums: keep at least $100,000 aside."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/11/guide_grand_theft_auto_v_ps4_trophy_guide_and_road_map"},
+        {"name": "Player Assist", "url": "https://playerassist.com/gta-5-unknowing-the-truth-mission-guide-gold-medal/"}
+      ]
+    },
+    {
+      "achievement": "ACH21",
+      "tip": {"fr": "Réunis les trois personnages dans une voiture solide, puis entre sur les pistes de l'aéroport international : tu as aussitôt 3 étoiles, et beaucoup de place pour rouler.", "en": "Get all three characters in a sturdy car, then drive onto the runways of the international airport: you get 3 stars at once, and plenty of room to drive."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/11/guide_grand_theft_auto_v_ps4_trophy_guide_and_road_map"},
+        {"name": "Player Assist", "url": "https://playerassist.com/gta-5-wanted-levels-explained/"}
+      ]
+    },
+    {
+      "achievement": "ACH23",
+      "missable": true,
+      "tip": {"fr": "Avec Trevor, prends en stop une personne qui demande à être conduite quelque part, et emmène-la au camp de la secte plutôt qu'à sa destination. Les occasions sont limitées : saisis la première.", "en": "As Trevor, pick up someone who asks for a ride, and take them to the cult's camp instead of their destination. Chances are limited, so take the first one."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/11/guide_grand_theft_auto_v_ps4_trophy_guide_and_road_map"},
+        {"name": "Player Assist", "url": "https://playerassist.com/gta-5-altruist-cult-shootout-random-event-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH24",
+      "tip": {"fr": "La bourse est le plus court chemin : fais la première mission d'assassinat de Lester, puis garde les quatre autres pour après l'histoire, quand tes personnages ont de quoi investir.", "en": "The stock market is the shortest way: do Lester's first assassination mission, then keep the other four for after the story, when your characters have money to invest."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/gta-5-money-how-to-master-the-stock-market-and-buy-everything-in-the-game"},
+        {"name": "Player Assist", "url": "https://playerassist.com/gta-v-assassination-stock/"}
+      ]
+    },
+    {
+      "achievement": "ACH25",
+      "tip": {"fr": "Investis juste avant une mission d'assassinat de Lester : l'entreprise qu'il te conseille grimpe une fois la cible éliminée. Vends quelques heures de jeu plus tard.", "en": "Invest right before one of Lester's assassination missions: the company he points to rises once the target is gone. Sell a few in-game hours later."},
+      "spoiler": {"fr": "Pour la première mission : Betta Pharmaceuticals, sur le site BAWSAQ.", "en": "For the first mission: Betta Pharmaceuticals, on the BAWSAQ website."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/gta-5-money-how-to-master-the-stock-market-and-buy-everything-in-the-game"},
+        {"name": "Player Assist", "url": "https://playerassist.com/gta-v-assassination-stock/"}
+      ]
+    },
+    {
+      "achievement": "ACH27",
+      "missable": true,
+      "tip": {"fr": "Ces contrats sont pour Trevor et arrivent par courriel. Utilise le pistolet paralysant : la cible se rend sans mourir. Sauvegarde avant.", "en": "These contracts are for Trevor and come by email. Use the stun gun: the target gives up without dying. Save first."},
+      "spoiler": {"fr": "La première cible, Ralph Ostrowski, est la plus simple : il se cache à la carrière de Davis Quartz.", "en": "The first target, Ralph Ostrowski, is the easiest: he is hiding at the Davis Quartz quarry."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/11/guide_grand_theft_auto_v_ps4_trophy_guide_and_road_map"},
+        {"name": "Player Assist", "url": "https://playerassist.com/gta-5-bail-bonds-mission-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH28",
+      "tip": {"fr": "Avec Franklin, achète le garage Los Santos Customs à vendre (349 000 $) : toutes les modifications deviennent gratuites pour lui.", "en": "As Franklin, buy the Los Santos Customs garage that is for sale ($349,000): every upgrade then becomes free for him."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/11/guide_grand_theft_auto_v_ps4_trophy_guide_and_road_map"},
+        {"name": "Player Assist", "url": "https://playerassist.com/gta-5-purchasable-properties-list/"}
+      ]
+    },
+    {
+      "achievement": "ACH29",
+      "tip": {"fr": "Il y a 50 ponts et 15 vols sur la tranche. Attends le message à l'écran avant de passer au suivant, sinon le passage ne compte pas.", "en": "There are 50 bridges and 15 knife flights. Wait for the on-screen message before you move on, otherwise the pass does not count."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/11/guide_grand_theft_auto_v_ps4_trophy_guide_and_road_map"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/grand-theft-auto-5-mega-guide-cheat-codes-special-abilities-map-locations-and-more"}
+      ]
+    }
+  ]
+}

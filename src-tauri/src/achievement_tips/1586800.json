@@ -1,0 +1,170 @@
+{
+  "appid": 1586800,
+  "game": "Lil Gator Game",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_STORY": {"fr": "Leçon retenue", "en": "Lesson Learned"},
+    "ACH_JUNK": {"fr": "Changement de boss", "en": "Under New Management"},
+    "ACH_ITEM_SPACE": {"fr": "Vers l'infini et au-delà", "en": "Lizard In Space"},
+    "ACH_ITEM_ARTIST": {"fr": "Van Ghator", "en": "Gatorangelo"},
+    "ACH_ITEM_NINJA": {"fr": "Camouflage dans la Brume", "en": "Hidden Scale Clan"},
+    "ACH_MONKEY_1": {"fr": "Révélation !", "en": "Name Reveal!"},
+    "ACH_MONKEY_2": {"fr": "VRAIE révélation !", "en": "ACTUAL Name Reveal!"},
+    "ACH_MONKEY_3": {"fr": "VOICI mon vrai nom", "en": "THIS Is The Real Name"},
+    "ACH_MONKEY_4": {"fr": "VOICI MON VRAI NOM, PROMIS", "en": "BELIEVE ME, THIS IS THE REAL NAME"},
+    "ACH_MONKEY_5": {"fr": "MYSTÈRE ABSOLU", "en": "EMBRACE THE UNKNOWN"},
+    "ACH_HIGH": {"fr": "Ascension", "en": "Ascend"},
+    "ACH_STICKYCOMBO": {"fr": "Alligator-araignée", "en": "Spider-Gator"},
+    "ACH_ITD_INTRO": {"fr": "Dans les ténèbres", "en": "Into The Dark"},
+    "ACH_ITD_AMBERLY": {"fr": "Bagarre à la coulée stalagmitique", "en": "Fracas at the Flowstone"},
+    "ACH_ITD_RUTH": {"fr": "Dodo de la reine funeste", "en": "Let The Lich Sleep"},
+    "ACH_ITD_EMILIO": {"fr": "Duperie du destin", "en": "Destiny Beguiled"},
+    "ACH_ITD_STORY": {"fr": "On abandonne personne", "en": "Nobody Left Behind"},
+    "ACH_ITD_RUTH_MINIGAME": {"fr": "Opération discrétion", "en": "A Sneaking Mission"},
+    "ACH_ITD_AMBERLY_MINIGAME": {"fr": "Ça compte pas pour du beurre", "en": "This Totally Counts"},
+    "ACH_ITD_EMILIO_MINIGAME": {"fr": "Univers cinématographique de Lil Gator", "en": "Lil Gator Cinematic Universe"},
+    "ACH_ITD_OBJECTS": {"fr": "L'autre « autre côté »", "en": "To The Other-Other Side"},
+    "ACH_ITD_FRIENDS": {"fr": "La fin des sbires", "en": "No More Minions"},
+    "ACH_ITD_ITEMS": {"fr": "Artisanat des profondeurs", "en": "Dressing While Down"},
+    "ACH_ITD_CHARM": {"fr": "C'est charmant", "en": "Charming"},
+    "ACH_ITD_CHARMWEAPON": {"fr": "Aux armes", "en": "Armed And Disarming"},
+    "ACH_ITD_ALLCHARMS": {"fr": "Le charme absolu", "en": "Je Ne Sais Quarming"},
+    "ACH_ITD_CRYPTIDS": {"fr": "Les cryptides existent", "en": "Cryptids Are Real"},
+    "ACH_ITD_ROCKS": {"fr": "Nettoyage de chantier", "en": "Pardon Our Gravel"},
+    "ACH_ITD_WATERFALL": {"fr": "Un classique", "en": "Classic"},
+    "ACH_ITD_WEBSHIELD": {"fr": "Le meilleur bouclier du jeu", "en": "The Best Shield In The Game"},
+    "ACH_ITD_SURFACEFRIENDS": {"fr": "Amitié", "en": "Friends Of Friends"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_OBJECTS",
+      "tip": {"fr": "Casse ce que tu croises sans t'acharner. Les courses chronométrées comptent aussi, et ce qui flotte sous un ballon se tire à distance.", "en": "Break what you come across without obsessing. The timed races count too, and anything hanging from a balloon can be shot from afar."},
+      "spoiler": {"fr": "Une fois l'histoire finie, Jill t'aide à repérer ce qu'il reste.", "en": "Once the story is over, Jill helps you spot what is left."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lil-gator-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lil-gator-game-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_FRIENDS",
+      "tip": {"fr": "Il y en a 56. Garde les derniers pour après l'histoire : un objet t'aidera à les trouver.", "en": "There are 56 of them. Keep the last ones for after the story: an item will help you find them."},
+      "spoiler": {"fr": "C'est le mégaphone, donné par Avery.", "en": "It is the megaphone, given by Avery."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lil-gator-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lil-gator-game-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_BRACELETS",
+      "tip": {"fr": "Le vendeur change de place à chaque achat. Cherche en hauteur, et garde de quoi payer.", "en": "The seller moves after each purchase. Look up high, and keep enough to pay."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lil-gator-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lil-gator-game-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_JUNK",
+      "tip": {"fr": "Patience : la place se libère quand son propriétaire s'en va.", "en": "Be patient: the seat frees up when its owner leaves."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lil-gator-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lil-gator-game-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_ITEM_SPACE",
+      "tip": {"fr": "Plusieurs objets à porter en même temps : tête, arme et objet spécial, au moins.", "en": "Several items to wear at the same time: head, weapon and special item, at least."},
+      "spoiler": {"fr": "Le casque spatial, le sabre laser et le pistolet de l'espace. Un des deux guides ajoute le couvercle de poubelle en bouclier.", "en": "Space Dome, Laser Sword and Space Blaster. One of the two guides adds the Trash Can Lid as a shield."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lil-gator-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lil-gator-game-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_ITEM_ARTIST",
+      "tip": {"fr": "Quatre objets à porter en même temps : tête, épée, bouclier et objet spécial.", "en": "Four items to wear at the same time: head, sword, shield and special item."},
+      "spoiler": {"fr": "Le béret, le pinceau, la palette et le lanceur de peinture.", "en": "Artsy Beret, Paintbrush, Art Palette and Paint Blaster."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lil-gator-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lil-gator-game-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_MONKEY_1",
+      "tip": {"fr": "Parle-lui, puis reparle-lui. Cinq fois en tout, et les cinq succès sont à toi.", "en": "Talk to them, then talk to them again. Five times in all, and the five achievements are yours."},
+      "spoiler": {"fr": "Après les bracelets, le singe est en hauteur, dans la construction de l'aire de jeux.", "en": "After the bracelets, the monkey is up high, in the building at the playground."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lil-gator-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lil-gator-game-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_MONKEY_2",
+      "tip": {"fr": "Parle-lui, puis reparle-lui. Cinq fois en tout, et les cinq succès sont à toi.", "en": "Talk to them, then talk to them again. Five times in all, and the five achievements are yours."},
+      "spoiler": {"fr": "Après les bracelets, le singe est en hauteur, dans la construction de l'aire de jeux.", "en": "After the bracelets, the monkey is up high, in the building at the playground."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lil-gator-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lil-gator-game-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_MONKEY_3",
+      "tip": {"fr": "Parle-lui, puis reparle-lui. Cinq fois en tout, et les cinq succès sont à toi.", "en": "Talk to them, then talk to them again. Five times in all, and the five achievements are yours."},
+      "spoiler": {"fr": "Après les bracelets, le singe est en hauteur, dans la construction de l'aire de jeux.", "en": "After the bracelets, the monkey is up high, in the building at the playground."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lil-gator-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lil-gator-game-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_MONKEY_4",
+      "tip": {"fr": "Parle-lui, puis reparle-lui. Cinq fois en tout, et les cinq succès sont à toi.", "en": "Talk to them, then talk to them again. Five times in all, and the five achievements are yours."},
+      "spoiler": {"fr": "Après les bracelets, le singe est en hauteur, dans la construction de l'aire de jeux.", "en": "After the bracelets, the monkey is up high, in the building at the playground."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lil-gator-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lil-gator-game-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_MONKEY_5",
+      "tip": {"fr": "Parle-lui, puis reparle-lui. Cinq fois en tout, et les cinq succès sont à toi.", "en": "Talk to them, then talk to them again. Five times in all, and the five achievements are yours."},
+      "spoiler": {"fr": "Après les bracelets, le singe est en hauteur, dans la construction de l'aire de jeux.", "en": "After the bracelets, the monkey is up high, in the building at the playground."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lil-gator-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lil-gator-game-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_ANTENNA",
+      "tip": {"fr": "Attends d'avoir tous les bracelets : tu grimperas sans te soucier de l'endurance.", "en": "Wait until you have all the bracelets: you will climb without worrying about stamina."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lil-gator-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lil-gator-game-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_HIGH",
+      "tip": {"fr": "Un objet qui fait flotter, un sommet et un peu de patience.", "en": "An item that makes you float, a summit and a little patience."},
+      "spoiler": {"fr": "Équipe le chewing-gum, monte au point le plus haut et reste en l'air une trentaine de secondes. Enchaîne avec la chute pour l'autre succès.", "en": "Equip the bubble gum, go to the highest point and stay in the air for about thirty seconds. Follow with the fall for the other achievement."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lil-gator-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lil-gator-game-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_RAGDOLLSLAM",
+      "tip": {"fr": "Il faut le pouvoir du nourson. Monte le plus haut possible, saute, puis laisse-toi tomber tout mou.", "en": "You need the ragdoll ability. Climb as high as you can, jump, then go limp and fall."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lil-gator-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lil-gator-game-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_STICKYCOMBO",
+      "tip": {"fr": "Fais-le contre une grande paroi : lance-le encore et encore pendant que tu retombes.", "en": "Do it against a tall cliff: throw it again and again while you fall."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lil-gator-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lil-gator-game-100-full-achievement-guide.html"}
+      ]
+    }
+  ]
+}

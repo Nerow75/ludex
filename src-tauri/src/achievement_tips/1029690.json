@@ -1,0 +1,20 @@
+{
+  "appid": 1029690,
+  "game": "Sniper Elite 5",
+  "checked": "2027-01-01",
+  "hidden": {
+    "REWARD_5_BUNKER_BUSTER": {"fr": "Changer de chaîne", "en": "Change the Channel"},
+    "REWARD_7_TARGET_AMERICA": {"fr": "Opération Amerika", "en": "Target America"},
+    "REWARD_8_THE_KRAKEN_SLEEPS": {"fr": "Le sommeil du Kraken", "en": "The Kraken Sleeps"}
+  },
+  "tips": [
+    {
+      "achievement": "REWARD_48_WORKBENCH_USER",
+      "tip": {"fr": "Trois établis par mission : un pour les fusils, un pour les armes secondaires, un pour les pistolets. Cherche d'abord les planques de la Résistance et leurs drapeaux.", "en": "Three workbenches per mission: one for rifles, one for secondary weapons, one for pistols. Look first for Resistance safehouses and their flags."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/sniper-elite-5-all-workbenches-locations"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/workbench-locations-sniper-elite-5/"}
+      ]
+    }
+  ]
+}

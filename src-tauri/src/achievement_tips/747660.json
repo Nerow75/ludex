@@ -1,0 +1,128 @@
+{
+  "appid": 747660,
+  "game": "Five Nights at Freddy's: Security Breach",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_TROPHY": {"fr": "TOUT UN TAS DE TROPHÉES", "en": "TROPHY TIME"},
+    "ACH_SHATTERED": {"fr": "RÊVES BRISÉS", "en": "SHATTERED DREAMS"},
+    "ACH_PAR": {"fr": "SOUS LE PAR", "en": "UNDER PAR"},
+    "ACH_VIP": {"fr": "VERY IMPORTANT PERSON", "en": "VERY IMPORTANT PERSON"},
+    "ACH_SURPRISE": {"fr": "SURPRISE", "en": "SURPRISE"},
+    "ACH_SUPERSTAR": {"fr": "GRAINE DE STAR", "en": "SUPERSTAR"},
+    "ACH_SECURITY": {"fr": "SÉCURITÉ COMPROMISE", "en": "SECURITY BREACHED"},
+    "ACH_PARTY": {"fr": "BILLET DOUX", "en": "PARTY TIME"},
+    "ACH_DODGE": {"fr": "RAPIDE COMME L’ÉCLAIR", "en": "DODGE AND WEAVE"},
+    "ACH_UP": {"fr": "TOUJOURS PLUS HAUT", "en": "UP UP AND AWAY"},
+    "ACH_DESSERT": {"fr": "PLUS DE PLACE POUR LE DESSERT", "en": "NO ROOM FOR DESSERT"},
+    "ACH_SWORD": {"fr": "UNE ÉPÉE À DOUBLE TRANCHANT", "en": "A DOUBLE EDGED SWORD"},
+    "ACH_CHEESE": {"fr": "OUISTITI", "en": "SAY CHEESE"},
+    "ACH_SUGAR": {"fr": "TROP DE SUCRE", "en": "SUGAR HIGH"},
+    "ACH_HECKLER": {"fr": "CHUT, ASSIS", "en": "HECKLER"},
+    "ACH_FUN": {"fr": "ALORS, ON S’AMUSE ?", "en": "ARE YOU HAVING FUN YET?"},
+    "ACH_OPA": {"fr": "OUPS !", "en": "OPA!"},
+    "ACH_HAZARD": {"fr": "PRIME DE RISQUE", "en": "HAZARD PAY"},
+    "ACH_SPEAK": {"fr": "J’AI VAINCU", "en": "SPEAK NO EVIL"},
+    "ACH_SEE": {"fr": "J’AI VU", "en": "SEE NO EVIL"},
+    "ACH_CLAW": {"fr": "JE SUIS VENU", "en": "CLAW NO EVIL"},
+    "ACH_ME": {"fr": "JE NE SUIS PAS MOI-MÊME", "en": "I AM NOT ME"},
+    "ACH_ALARM": {"fr": "FAUSSE ALERTE", "en": "FALSE ALARM"},
+    "ACH_WUB": {"fr": "WUB WUB WUB", "en": "WUB WUB WUB"},
+    "ACH_SLEEPOVER": {"fr": "SOIRÉE PYJAMA", "en": "SLEEPOVER"},
+    "ACH_PIZZA": {"fr": "PAS TA PIZZA", "en": "PIZZA PARTY"},
+    "ACH_LAZER": {"fr": "AS DU LASER TAG", "en": "LAZER ACE"},
+    "ACH_FOUND": {"fr": "OBJETS TROUVÉS", "en": "LOST AND FOUND"},
+    "ACH_HIDE": {"fr": "MAÎTRISE DU CACHE-CACHE", "en": "HIDE AND SEEK MASTER"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_SHATTERED",
+      "tip": {"fr": "Deux seulement avant 6 h du matin. Pour le troisième, choisis de rester au lieu de sortir.", "en": "Only two before 6 AM. For the third, choose to stay instead of leaving."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/five-nights-at-freddys-security-breach-100-full-achievement-guide.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/284017/article/five-nights-at-freddys-security-breach-all-security-pass-locations-level-8-door-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_UP",
+      "tip": {"fr": "Une borne cachée derrière une affiche, qui demande l'appareil photo.", "en": "A cabinet hidden behind a poster, which needs the camera."},
+      "spoiler": {"fr": "Photographie au flash les quatre silhouettes en carton (Chica, Freddy, Foxy, Bonnie), puis reviens à l'affiche des pirates au théâtre de la garderie.", "en": "Flash the four cardboard cutouts (Chica, Freddy, Foxy, Bonnie), then return to the pirate poster in the Daycare Theater."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/283893/article/five-nights-at-freddys-security-breach-how-to-unlock-the-secret-daycare-room-up-up-and-away-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/five-nights-at-freddys-security-breach-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_SWORD",
+      "tip": {"fr": "Il faut avoir battu la première borne du même jeu pour que la deuxième compte.", "en": "You need to have beaten the first cabinet of the same game for the second to count."},
+      "spoiler": {"fr": "La première est au salon de beauté près du Roxy Raceway, la deuxième dans l'arcade de DJ Music Man.", "en": "The first is in the beauty salon near Roxy Raceway, the second in DJ Music Man's arcade."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/five-nights-at-freddys-security-breach-100-full-achievement-guide.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/282838/article/five-nights-at-freddys-security-breach-how-to-get-all-three-endings-secret-ending-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SUGAR",
+      "tip": {"fr": "Quatre boissons à trouver dans des cadeaux. Chacune te fait aussi courir plus longtemps : prends-les tôt.", "en": "Four drinks to find in presents. Each also lets you sprint longer: get them early."},
+      "spoiler": {"fr": "Porte de niveau 2 à droite après les portiques du hall ; cuisine d'El Chip au 3e étage ; petite salle du quai de chargement ; escalier de la zone en travaux du Roxy Raceway.", "en": "Level 2 door on the right past the lobby gates; El Chip kitchen on the 3rd floor; small room in the Loading Dock; stairs in the Roxy Raceway construction area."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/283190/article/five-nights-at-freddys-security-breach-how-to-find-all-fizzy-faz-stamina-upgrades-sugar-high-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/five-nights-at-freddys-security-breach-all-collectibles-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_FUN",
+      "tip": {"fr": "Trois bornes d'arcade du même jeu, à finir dans l'ordre. La troisième n'existe que dans une autre fin.", "en": "Three arcade cabinets of the same game, to be beaten in order. The third only exists in another ending."},
+      "spoiler": {"fr": "Princess Quest : au salon de beauté près du Roxy Raceway, puis dans l'arcade de DJ Music Man, puis pendant la fin avec Vanny.", "en": "Princess Quest: in the beauty salon near Roxy Raceway, then in DJ Music Man's arcade, then during the Vanny ending."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/five-nights-at-freddys-security-breach-100-full-achievement-guide.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/282838/article/five-nights-at-freddys-security-breach-how-to-get-all-three-endings-secret-ending-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/fnaf-security-breach-all-endings/"}
+      ]
+    },
+    {
+      "achievement": "ACH_HAZARD",
+      "tip": {"fr": "Ça se passe sous la piste, et il faut avoir battu trois adversaires avant d'y descendre.", "en": "It happens below the track, and you need to have beaten three opponents before going down."},
+      "spoiler": {"fr": "Il faut les pièces de Chica, Roxy et Monty pour atteindre l'ascenseur du Roxy Raceway. Il ne sert qu'une fois : sauvegarde avant.", "en": "You need the parts from Chica, Roxy and Monty to reach the Roxy Raceway elevator. It only works once: save first."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/five-nights-at-freddys-security-breach-100-full-achievement-guide.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/282899/article/five-nights-at-freddys-security-breach-how-to-find-the-original-freddy-fazbears-pizza-place-true-ending-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ME",
+      "tip": {"fr": "C'est une fin à préparer plus tôt dans la nuit. Garde une sauvegarde avant les portes de sortie.", "en": "This is an ending you set up earlier in the night. Keep a save from before the exit doors."},
+      "spoiler": {"fr": "Gagne le Fazerblaster au Fazer Blast, puis suis le conduit à gauche de la table jusqu'à ce que Gregory parle de Vanny. À 6 h, choisis Vanny aux portes.", "en": "Win the Fazerblaster at Fazer Blast, then follow the vent left of the table until Gregory talks about Vanny. At 6 AM, pick Vanny at the doors."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/five-nights-at-freddys-security-breach-100-full-achievement-guide.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/282838/article/five-nights-at-freddys-security-breach-how-to-get-all-three-endings-secret-ending-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/fnaf-security-breach-all-endings/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ALARM",
+      "tip": {"fr": "Le jeu te fait choisir entre deux chemins. L'autre reste accessible un peu plus tard dans la nuit.", "en": "The game makes you pick between two paths. The other one stays open a little later in the night."},
+      "spoiler": {"fr": "Choisis le comptoir des prix (Prize Counter).", "en": "Choose the Prize Counter."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/five-nights-at-freddys-security-breach-100-full-achievement-guide.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/284017/article/five-nights-at-freddys-security-breach-all-security-pass-locations-level-8-door-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_PIZZA",
+      "tip": {"fr": "Le jeu te fait choisir entre deux chemins. Un seul mène à la pizza, mais tu pourras revenir faire l'autre plus tard.", "en": "The game makes you pick between two paths. Only one leads to the pizza, but you can come back for the other later."},
+      "spoiler": {"fr": "Choisis le quai de chargement (Loading Dock).", "en": "Choose the Loading Dock."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/five-nights-at-freddys-security-breach-100-full-achievement-guide.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/284017/article/five-nights-at-freddys-security-breach-all-security-pass-locations-level-8-door-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_LAZER",
+      "tip": {"fr": "Quand le jeu te propose golf ou laser, prends le laser : l'arme gagnée sert aussi pour deux fins.", "en": "When the game offers golf or laser tag, take laser tag: the weapon you win is also needed for two endings."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/five-nights-at-freddys-security-breach-100-full-achievement-guide.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/282838/article/five-nights-at-freddys-security-breach-how-to-get-all-three-endings-secret-ending-guide/"}
+      ]
+    }
+  ]
+}
