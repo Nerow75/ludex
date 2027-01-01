@@ -1,0 +1,90 @@
+{
+  "appid": 2072450,
+  "game": "Like a Dragon: Infinite Wealth",
+  "checked": "2027-01-01",
+  "hidden": {
+    "MAIN_STORY_1": {"fr": "De retour en action", "en": "Back in Action"},
+    "MAIN_STORY_2": {"fr": "Poisson hors de l'eau", "en": "Fish Out of Water"},
+    "MAIN_STORY_3": {"fr": "Le temps passe", "en": "Time Marches On"},
+    "MAIN_STORY_4": {"fr": "Fauché de fauché", "en": "Down and Out"},
+    "MAIN_STORY_5": {"fr": "Appréhensions", "en": "Misgivings"},
+    "MAIN_STORY_6": {"fr": "Caché à la vue de tous", "en": "Hiding in Plain Sight"},
+    "MAIN_STORY_7": {"fr": "Chemins séparés", "en": "Separate Ways"},
+    "MAIN_STORY_8": {"fr": "Mensonges en cascade", "en": "Layered Lies"},
+    "MAIN_STORY_9": {"fr": "Trouvé et perdu", "en": "Found and Lost"},
+    "MAIN_STORY_10": {"fr": "En voie de disparition", "en": "Dying Breed"},
+    "MAIN_STORY_11": {"fr": "Retrouvailles", "en": "Reunion"},
+    "MAIN_STORY_12": {"fr": "Tenir le cap", "en": "Holding the Line"},
+    "MAIN_STORY_13": {"fr": "Renverser la vapeur", "en": "Turning the Tides"},
+    "MAIN_STORY_CLEAR": {"fr": "L'homme qui a regagné son nom", "en": "The Man Who Regained His Name"},
+    "KIZUNA_ADACHI": {"fr": "Sans regret", "en": "No Regrets"},
+    "KIZUNA_SAEKO": {"fr": "Mots manquants", "en": "Missing Words"},
+    "KIZUNA_HAN": {"fr": "S'affranchir des contraintes", "en": "Breaking Free"},
+    "KIZUNA_CHOU": {"fr": "Un nouveau départ", "en": "Starting Fresh"},
+    "KIZUNA_CHITOSE": {"fr": "Tout ira bien", "en": "Rest Assured"},
+    "KIZUNA_TOMIZAWA": {"fr": "Lâcher prise", "en": "Letting Go"},
+    "KIZUNA_SONHI": {"fr": "Inspirer le respect", "en": "Commanding Respect"},
+    "TOILET": {"fr": "Pas un déchet absolu", "en": "Not a Total Waste"},
+    "RAINBOW": {"fr": "Au-delà de l'arc-en-ciel", "en": "Somewhere Over the Rainbow"}
+  },
+  "tips": [
+    {
+      "achievement": "JOB_MASTER_C",
+      "tip": {"fr": "Ouvre vite plusieurs métiers : beaucoup s'obtiennent avec une activité d'Alo-Happy, et demandent un niveau de personnalité. D'autres arrivent seuls au chapitre 8. Entraîne-les ensuite dans les donjons.", "en": "Unlock several jobs early: many come from an Alo-Happy activity and require a personality level. Others arrive on their own in chapter 8. Then train them in the dungeons."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/487362/article/like-a-dragon-infinite-wealth-how-to-unlock-sujimancer-more-jobs/"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/like-a-dragon-infinite-wealth-all-jobs-list-how-to-get-them"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15396-like-dragon-infinite-wealth-money-farm-tips-best-money-making-methods"}
+      ]
+    },
+    {
+      "achievement": "DUNGEON_YOKOHAMA_CLEAR",
+      "tip": {"fr": "Ce donjon ouvre au chapitre 10. Comme à Hawaï, tu peux reprendre au cinquième étage de chaque secteur : profites-en pour y monter aussi tes métiers.", "en": "This dungeon opens in chapter 10. As in Hawaii, you can resume from the fifth floor of each sector: use it to level up your jobs as well."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/like-a-dragon-infinite-wealth-guide-how-to-max-out-character-and-job-levels"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15396-like-dragon-infinite-wealth-money-farm-tips-best-money-making-methods"}
+      ]
+    },
+    {
+      "achievement": "DUNGEON_HAWAII_CLEAR",
+      "tip": {"fr": "Il y a plusieurs secteurs de dix étages, chacun avec un niveau d'équipe conseillé. Tu peux sortir et reprendre au cinquième étage : pars te soigner au lieu de forcer.", "en": "There are several sectors of ten floors, each with a recommended party level. You can leave and resume from the fifth floor: go and heal instead of pushing on."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/like-a-dragon-infinite-wealth-guide-how-to-max-out-character-and-job-levels"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15396-like-dragon-infinite-wealth-money-farm-tips-best-money-making-methods"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/like-a-dragon-infinite-wealth-level-up-fast/"}
+      ]
+    },
+    {
+      "achievement": "SUJIMON_STORY_CLEAR",
+      "tip": {"fr": "Bats les dresseurs croisés en ville pour monter de rang : c'est ce qui débloque le défi suivant. Avant chaque grand combat, mets ton équipe au niveau maximum autorisé.", "en": "Beat the trainers you meet in town to raise your rank: that is what unlocks the next challenge. Before each big fight, bring your team to the highest level allowed."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/487366/article/like-a-dragon-infinite-wealth-5-tips-you-need-to-become-sujimon-champion/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15392-like-a-dragon-infinite-wealth-substories-guide-how-to-start-complete-all-substories"}
+      ]
+    },
+    {
+      "achievement": "RESORT_GUEST",
+      "tip": {"fr": "Invite ceux dont tu remplis déjà presque toutes les demandes. Ils restent trois jours : salue-les et offre-leur un souvenir pour finir de les convaincre.", "en": "Invite those whose requests you already almost meet. They stay three days: greet them and give them a souvenir to win them over."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/487007/article/like-a-dragon-infinite-wealth-dondoko-island-guide-5-star-resort-step-by-step/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15399-like-a-dragon-infinite-wealth-dondoko-island-guide"}
+      ]
+    },
+    {
+      "achievement": "RESORT_RANK",
+      "tip": {"fr": "Nettoie les zones, puis pose les constructions qui donnent le plus de satisfaction près des logements. Achète tôt les dépôts de déchets et les ateliers de la boutique : ils fournissent des matériaux chaque jour.", "en": "Clear the areas, then place the builds that give the most satisfaction near the lodgings. Buy the shop's waste dumps and work areas early: they supply materials every day."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/487007/article/like-a-dragon-infinite-wealth-dondoko-island-guide-5-star-resort-step-by-step/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15399-like-a-dragon-infinite-wealth-dondoko-island-guide"}
+      ]
+    },
+    {
+      "achievement": "QUALIFICATION",
+      "tip": {"fr": "Chaque examen tire cinq questions au hasard, avec 30 secondes pour répondre. Le premier, sur Hawaï, est gratuit, les autres coûtent quelques centaines de dollars. Les deux guides en source donnent toutes les réponses.", "en": "Each exam draws five random questions, with 30 seconds to answer. The first one, about Hawaii, is free, the others cost a few hundred dollars. Both source guides list every answer."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15337-like-a-dragon-infinite-wealth-vocational-school-test-answers-all-ounabara-test-exam"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/ounabara-school-answers-like-dragon-infinite-wealth/"}
+      ]
+    }
+  ]
+}
