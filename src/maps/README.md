@@ -14,6 +14,7 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `1046400.webp` | Astalon: Tears of the Earth | © LABS Works, DANGEN Entertainment | [Ouro-dev/astalon-poptracker](https://github.com/Ouro-dev/astalon-poptracker), image réduite |
 | `1086940/` | Baldur's Gate 3 | © Larian Studios, Wizards of the Coast | [jeditobe1/bg3-ap-tracker](https://github.com/jeditobe1/bg3-ap-tracker), image réduite |
 | `1478500.webp` | Big Walk | © House House, Panic | [tyrope/BigWalkPoptracker](https://github.com/tyrope/BigWalkPoptracker), image réduite |
+| `2358720/` | Black Myth: Wukong | © Game Science | [jaskang/wukong-minimap](https://github.com/jaskang/wukong-minimap), image réduite |
 | `504230/` | Celeste | © Maddy Makes Games Inc., Extremely OK Games, Ltd. | [seto10987/Celeste-AP-Tracker](https://github.com/seto10987/Celeste-AP-Tracker), image réduite |
 | `2904040.webp` | Cheap Car Repair | © Little Dog Games, Simplicity Games, PlayWay | [joric/fuszerka](https://github.com/joric/fuszerka), image réduite |
 | `368340/` | CrossCode | © Radical Fish Games, Deck13 | [lurch9229/CrossCode-Poptracker-AP](https://github.com/lurch9229/CrossCode-Poptracker-AP), image réduite |
