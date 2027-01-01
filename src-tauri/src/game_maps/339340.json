@@ -29,7 +29,7 @@
     {"key": "file", "achievement": "ACHIEVEMENT_Fileophile", "name": {"fr": "Fichiers", "en": "Files"}},
     {"key": "weapon", "achievement": "ACHIEVEMENT_With", "name": {"fr": "Armes", "en": "Weapons"}},
     {"key": "keyitem", "achievement": "ACHIEVEMENT_Apprentice", "name": {"fr": "Clés et objets", "en": "Keys and Items"}},
-    {"key": "leechcharm", "achievement": "ACHIEVEMENT_Baggage", "name": {"fr": "Leech Charms (Leech Hunter)", "en": "Leech Charms (Leech Hunter)"}},
+    {"key": "leechcharm", "achievement": "ACHIEVEMENT_Baggage", "name": {"fr": "Amulettes sangsues (Leech Hunter)", "en": "Leech Charms (Leech Hunter)"}},
     {"key": "map", "achievement": "ACHIEVEMENT_Fileophile", "name": {"fr": "Plans", "en": "Maps"}}
   ],
   "zones": {
