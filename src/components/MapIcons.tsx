@@ -485,6 +485,18 @@ const SAME: Record<string, string> = {
   pot: "bottle",
   servant: "upgrade",
   spacepresent: "present",
+  activity: "rampage",
+  captain: "badge",
+  disc: "disk",
+  fight: "target",
+  mission: "objective",
+  office: "building",
+  partner: "hero",
+  bunny: "beast",
+  candle: "flame",
+  match: "fireworks",
+  squirrel: "beast",
+  telephone: "radio",
   ...Object.fromEntries(["lifmunk", "lamball", "pengullet", "munchill", "rooby", "herbil", "tanzee", "depresso", "cattiva", "lunaris", "relaxaurus", "yakumo"].map((k) => [k, "effigy"])),
 };
 
