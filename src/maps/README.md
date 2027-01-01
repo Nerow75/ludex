@@ -20,6 +20,8 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `2904040.webp` | Cheap Car Repair | © Little Dog Games, Simplicity Games, PlayWay | [joric/fuszerka](https://github.com/joric/fuszerka), image réduite |
 | `368340/` | CrossCode | © Radical Fish Games, Deck13 | [lurch9229/CrossCode-Poptracker-AP](https://github.com/lurch9229/CrossCode-Poptracker-AP), image réduite |
 | `1342490/` | DAEMON X MACHINA: TITANIC SCION | © Marvelous Inc. | [ryoma-yama/daemonxmachina-titanicscion-interactive-map](https://github.com/ryoma-yama/daemonxmachina-titanicscion-interactive-map), image réduite |
+| `335300/` | Dark Souls II: Scholar of the First Sin | © FromSoftware, BANDAI NAMCO Entertainment | [colevk/dark-souls-map-viewer](https://github.com/colevk/dark-souls-map-viewer), plan dessiné par Ludex d'après les sols du jeu (fichiers de collision, sous licence MIT dans ce dépôt) |
+| `570940/` | Dark Souls: Remastered | © FromSoftware, BANDAI NAMCO Entertainment | [colevk/dark-souls-map-viewer](https://github.com/colevk/dark-souls-map-viewer), plan dessiné par Ludex d'après les sols du jeu (fichiers de collision, sous licence MIT dans ce dépôt) |
 | `2344520.webp` | Diablo IV | © Blizzard Entertainment | [spyrotsk/diablo4.th.gl](https://github.com/spyrotsk/diablo4.th.gl), image réduite |
 | `2280/` | DOOM + DOOM II | © id Software, Bethesda Softworks | [Ozone31/doom-ap-tracker](https://github.com/Ozone31/doom-ap-tracker), image réduite |
 | `1562430/` | DREDGE | © Black Salt Games, Team17 | [Fedjoyd/DREDGE-pack-poptracker](https://github.com/Fedjoyd/DREDGE-pack-poptracker), image réduite |
@@ -99,6 +101,7 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `2107550/` | Valley Peaks | © Tub Club | [Omeletil/ValleyPeaksInteractiveMap](https://github.com/Omeletil/ValleyPeaksInteractiveMap), image réduite |
 | `1005450.webp` | Vision Soft Reset | © Seafloor Games | [kumquat-ir/vsr-tracker](https://github.com/kumquat-ir/vsr-tracker), image réduite |
 | `458580/` | Windlands 2 | © Psytec Games | [joric/windlands](https://github.com/joric/windlands), image réduite |
+| `2404370/` | Yohane the Parhelion: Blaze in the Deepblue | © PROJECT YOHANE, INTI CREATES CO., LTD., HAPPINET | [SeanCass/YohaneTheParhelion-BlazeInTheDeepblue-Poptracker](https://github.com/SeanCass/YohaneTheParhelion-BlazeInTheDeepblue-Poptracker), plans dessinés par les auteurs du paquet, fond assombri |
 | `334940.webp` | Yoku’s Island Express | © Villa Gorilla, Team17 | [marcmagus/yoku-randomizer-tracker](https://github.com/marcmagus/yoku-randomizer-tracker), image réduite |
 | `360830/` | Yooka-Laylee | © Playtonic Games | [RisingPhoenix64/Yooka-Laylee-AP-tracker](https://github.com/RisingPhoenix64/Yooka-Laylee-AP-tracker), image réduite |
 

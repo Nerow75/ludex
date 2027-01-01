@@ -85,6 +85,7 @@ const SHAPES: Record<string, ReactNode> = {
   blueprint: <path d="M2.500 3.500h11v9h-11v-9ZM5 10V6h3.500v4H5ZM10.500 6h.5M10.500 8h.5M10.500 10h.5" />,
   note: <path d="M4 2.500h5.500L12 5v8.500H4v-11ZM6 7h4M6 9.500h4" />,
   weapon: <path d="M2.500 5.500h11V8H8.500L7.500 10H6l-.8 3H3l1-5H2.500V5.500Z" />,
+  sword: <path d="M13.500 2.500 6 10M13.500 2.500l-.5 2.500L6.800 11.200M13.500 2.500 11 3 4.800 9.200M3.800 8.200l4 4M5 11l-2.500 2.500" />,
   upgrade: <path d="M8 2.500 12.500 7M8 2.500 3.500 7M8 7.500l4.500 4.500M8 7.500 3.500 12" />,
   bunker: <path d="M3 13.500V8.500c0-3 2-5 5-5s5 2 5 5v5H3ZM6.500 13.500V10h3v3.500" />,
   cave: <path d="M2 13.500 4.500 6 8 2.500 11.500 6l2.500 7.500H2ZM6 13.500c0-3 .8-4.500 2-4.500s2 1.500 2 4.500" />,
@@ -464,6 +465,15 @@ const SAME: Record<string, string> = {
   scoop: "crate",
   garage: "car",
   bookswap: "book",
+  ally: "hero",
+  estus: "bottle",
+  hex: "skull",
+  miracle: "wish",
+  primal: "flame",
+  pyromancy: "flame",
+  refight: "target",
+  sorcery: "magic",
+  soul: "spirit",
   ...Object.fromEntries(["lifmunk", "lamball", "pengullet", "munchill", "rooby", "herbil", "tanzee", "depresso", "cattiva", "lunaris", "relaxaurus", "yakumo"].map((k) => [k, "effigy"])),
 };
 

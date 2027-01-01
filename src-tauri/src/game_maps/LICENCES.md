@@ -61,6 +61,8 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 | `2904040.json` | Cheap Car Repair | © Little Dog Games, Simplicity Games, PlayWay | [joric/fuszerka](https://github.com/joric/fuszerka) | domaine public (Unlicense) |
 | `368340.json` | CrossCode | © Radical Fish Games, Deck13 | [lurch9229/CrossCode-Poptracker-AP](https://github.com/lurch9229/CrossCode-Poptracker-AP) | MIT, `Copyright (c) 2023 lurch9229` |
 | `1342490.json` | DAEMON X MACHINA: TITANIC SCION | © Marvelous Inc. | [ryoma-yama/daemonxmachina-titanicscion-interactive-map](https://github.com/ryoma-yama/daemonxmachina-titanicscion-interactive-map) | MIT, `Copyright (c) 2025 RyomaY` |
+| `335300.json` | Dark Souls II: Scholar of the First Sin | © FromSoftware, BANDAI NAMCO Entertainment | [Iranb/ds2-3d-map-overlay](https://github.com/Iranb/ds2-3d-map-overlay) | MIT, `Copyright (c) 2026 Iranb and contributors ; (c) 2014-2016 Cole van Krieken` ; boss, clés et améliorations de la fiole, et recoupement des places : [o-teago/ds2-radar-3d](https://github.com/o-teago/ds2-radar-3d) (MIT, `Copyright (c) 2026 DS2 Radar 3D contributors`) |
+| `570940.json` | Dark Souls: Remastered | © FromSoftware, BANDAI NAMCO Entertainment | [Iranb/DSR-3D-Map-Overlay](https://github.com/Iranb/DSR-3D-Map-Overlay) | MIT, `Copyright (c) 2026 Iranb and contributors ; (c) 2014-2016 Cole van Krieken` ; noms anglais tirés des numéros d’objets par [Paramdex](https://github.com/soulsmods/Paramdex) |
 | `2344520.json` | Diablo IV | © Blizzard Entertainment | [blizzhackers/d4data](https://github.com/blizzhackers/d4data) | MIT, `Copyright (c) 2023 blizzhackers` |
 | `2280.json` | DOOM + DOOM II | © id Software, Bethesda Softworks | [Ozone31/doom-ap-tracker](https://github.com/Ozone31/doom-ap-tracker) | MIT, `Copyright (c) 2024 Owen Douglass` ; DOOM II : [Ozone31/doomii-ap-tracker](https://github.com/Ozone31/doomii-ap-tracker), même mention |
 | `1562430.json` | DREDGE | © Black Salt Games, Team17 | [Fedjoyd/DREDGE-pack-poptracker](https://github.com/Fedjoyd/DREDGE-pack-poptracker) | MIT, `Copyright (c) 2025 Stripes007` |
@@ -140,6 +142,7 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 | `2107550.json` | Valley Peaks | © Tub Club | [Omeletil/ValleyPeaksInteractiveMap](https://github.com/Omeletil/ValleyPeaksInteractiveMap) | GPL-3.0, Omeletil |
 | `1005450.json` | Vision Soft Reset | © Seafloor Games | [kumquat-ir/vsr-tracker](https://github.com/kumquat-ir/vsr-tracker) | MIT, `Copyright (c) 2026 hellfall` |
 | `458580.json` | Windlands 2 | © Psytec Games | [joric/windlands](https://github.com/joric/windlands) | domaine public (Unlicense) |
+| `2404370.json` | Yohane the Parhelion: Blaze in the Deepblue | © PROJECT YOHANE, INTI CREATES CO., LTD., HAPPINET | [SeanCass/YohaneTheParhelion-BlazeInTheDeepblue-Poptracker](https://github.com/SeanCass/YohaneTheParhelion-BlazeInTheDeepblue-Poptracker) | MIT, `Copyright (c) 2026 SeanCass` |
 | `334940.json` | Yoku’s Island Express | © Villa Gorilla, Team17 | [marcmagus/yoku-randomizer-tracker](https://github.com/marcmagus/yoku-randomizer-tracker) | MIT, `Copyright (c) 2022 marcmagus` |
 | `360830.json` | Yooka-Laylee | © Playtonic Games | [RisingPhoenix64/Yooka-Laylee-AP-tracker](https://github.com/RisingPhoenix64/Yooka-Laylee-AP-tracker) | MIT, `Copyright (c) 2024 RisingPhoenix64` |
 
