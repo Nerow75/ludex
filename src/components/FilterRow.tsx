@@ -1,6 +1,6 @@
 import { useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import { flushSync } from "react-dom";
-import { fittingItems, widthKey } from "../lib/libraryBar";
+import { fittingItems, widthKey, zeros } from "../lib/libraryBar";
 import { t } from "../lib/i18n";
 import { CloseIcon } from "./Icons";
 
@@ -81,14 +81,14 @@ export function FilterRow<T extends string>({ label, items, active, none, nav, o
     ? items.map((_, i) => i)
     : fittingItems(keys.slice(0, -1).map((k) => widths.get(k)!), frame!.gap, room - frame!.edges, widths.get(keys[items.length])!, items.findIndex((i) => i.id === active));
   const hidden = items.filter((_, i) => !visible.includes(i));
-  const content = (i: Item<T>) => i.id === active
-    ? <>{i.icon}<span className="filter-row__name">{i.label}</span> <em>{i.count}</em><CloseIcon /></>
-    : <>{i.icon}<span className="sr-only">{i.label}, </span><em>{i.count}</em></>;
+  const content = (i: Item<T>, count = i.count) => i.id === active
+    ? <>{i.icon}<span className="filter-row__name">{i.label}</span> <em>{count}</em><CloseIcon /></>
+    : <>{i.icon}<span className="sr-only">{i.label}, </span><em>{count}</em></>;
   return (
     <div className="filter-row" ref={rowRef}>
       <div className="seg filter-row__ghost" ref={ghostRef} aria-hidden="true">
-        {items.map((i) => <button key={i.id} type="button" tabIndex={-1}>{content(i)}</button>)}
-        <button type="button" tabIndex={-1} className="filter-row__more">{moreText}</button>
+        {items.map((i) => <button key={i.id} type="button" tabIndex={-1}>{content(i, zeros(i.count))}</button>)}
+        <button type="button" tabIndex={-1} className="filter-row__more">{zeros(moreText)}</button>
       </div>
       <div className="seg" role="group" aria-label={label}>
         {visible.map((n) => {

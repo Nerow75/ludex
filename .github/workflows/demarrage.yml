@@ -40,7 +40,7 @@ jobs:
   mesure:
     needs: build
     runs-on: windows-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -52,7 +52,7 @@ jobs:
       - name: Bibliothèque d'essai
         shell: pwsh
         run: |
-          ./scripts/impact/preparer-ci.ps1 -FauxJeu $env:SystemRoot\System32\where.exe -Version 0.4.0
+          ./scripts/impact/preparer-ci.ps1 -FauxJeu $env:SystemRoot\System32\where.exe -Version 0.6.0
           $csc = "$env:SystemRoot\Microsoft.NET\Framework64\v4.0.30319\csc.exe"
           $source = Join-Path $env:RUNNER_TEMP 'jeu.cs'
           foreach ($i in 1..120) {
@@ -72,7 +72,7 @@ jobs:
           $compte | Export-Clixml (Join-Path $env:RUNNER_TEMP 'compte.xml')
           New-Item -ItemType Directory -Force C:\Essai, C:\Users\essai\AppData\Local\Temp | Out-Null
           Copy-Item (Join-Path $env:APPDATA 'com.ludex.app') C:\Users\essai\AppData\Roaming -Recurse
-          Copy-Item essai\*, scripts\impact\demarrage.mjs C:\Essai -Recurse
+          Copy-Item essai\*, scripts\impact\demarrage.mjs, scripts\impact\actions.mjs C:\Essai -Recurse
           Copy-Item (Get-Command node).Source C:\Essai\node.exe
           Set-Content C:\Essai\mesure.cmd @'
           @echo off
@@ -82,6 +82,7 @@ jobs:
           set TEMP=C:\Users\essai\AppData\Local\Temp
           set TMP=C:\Users\essai\AppData\Local\Temp
           C:\Essai\node.exe C:\Essai\demarrage.mjs 7 avant=C:\Essai\ludex-avant\ludex.exe apres=C:\Essai\ludex-apres\ludex.exe
+          C:\Essai\node.exe C:\Essai\actions.mjs 9 avant=C:\Essai\ludex-avant\ludex.exe apres=C:\Essai\ludex-apres\ludex.exe
           '@
           icacls C:\Users\essai\AppData /grant 'essai:(OI)(CI)F' /T /Q | Out-Null
           icacls C:\Essai /grant 'essai:(OI)(CI)RX' /T /Q | Out-Null
