@@ -1,0 +1,87 @@
+{
+  "appid": 578650,
+  "game": "The Outer Worlds",
+  "checked": "2027-01-01",
+  "hidden": {
+    "NEW_ACHIEVEMENT_1_31": {"fr": "Bienvenue à Halcyon !", "en": "Welcome to Halcyon!"},
+    "NEW_ACHIEVEMENT_2_0": {"fr": "Voyage, voyage", "en": "Ticket to Anywhere"},
+    "NEW_ACHIEVEMENT_2_1": {"fr": "Pêche en eaux troubles", "en": "Something's Fishy"},
+    "NEW_ACHIEVEMENT_2_2": {"fr": "Vous avez dit Byzance ?", "en": "Paradise Found"},
+    "NEW_ACHIEVEMENT_2_3": {"fr": "Ça part en steak", "en": "Hard Time"},
+    "NEW_ACHIEVEMENT_2_4": {"fr": "Vers l'infini et au-delà", "en": "Lost and Found"},
+    "NEW_ACHIEVEMENT_2_5": {"fr": "Radio pirate", "en": "Pirate Radio"},
+    "NEW_ACHIEVEMENT_2_6": {"fr": "Coup de théâtre", "en": "The Audience Gasps"},
+    "NEW_ACHIEVEMENT_2_7": {"fr": "Sous les SubLight des tropiques", "en": "SubLight to the End"},
+    "NEW_ACHIEVEMENT_2_8": {"fr": "Faites l'amour, pas la guerre", "en": "Peace in Our Time"},
+    "NEW_ACHIEVEMENT_2_9": {"fr": "Guerre et Bay", "en": "Monarch Abides"},
+    "NEW_ACHIEVEMENT_2_10": {"fr": "Dans les dents !", "en": "Dentastic"},
+    "NEW_ACHIEVEMENT_2_11": {"fr": "Mesure de salut public", "en": "Mightier than the Sword"},
+    "NEW_ACHIEVEMENT_2_12": {"fr": "Ludwig avait raison.", "en": "Ludwig was Right"},
+    "NEW_ACHIEVEMENT_2_13": {"fr": "Une étoile est née", "en": "A Star is Born"},
+    "NEW_ACHIEVEMENT_2_14": {"fr": "Cartographie", "en": "The Cartographer"},
+    "NEW_ACHIEVEMENT_2_15": {"fr": "Irruption solaire", "en": "Sunburn"},
+    "NEW_ACHIEVEMENT_2_17": {"fr": "Protocole Feu vert", "en": "Greenlight Protocol"},
+    "NEW_ACHIEVEMENT_2_18": {"fr": "Protocole AC", "en": "NDA Protocol"},
+    "NEW_ACHIEVEMENT_2_19": {"fr": "Danger imminent", "en": "Peril at Hand"},
+    "NEW_ACHIEVEMENT_2_20": {"fr": "Synthèse", "en": "Synthesize This"},
+    "NEW_ACHIEVEMENT_2_21": {"fr": "Pas de Chance", "en": "Lucky Stiff"},
+    "NEW_ACHIEVEMENT_2_22": {"fr": "Le courrier", "en": "The Postman"},
+    "NEW_ACHIEVEMENT_2_24": {"fr": "Réunion de famille", "en": "Family Reunion"},
+    "NEW_ACHIEVEMENT_2_27": {"fr": "Régicide", "en": "You Have Selected Regicide!"},
+    "NEW_ACHIEVEMENT_2_28": {"fr": "La peste ou le choléra", "en": "The Rock Or The Hard Place"},
+    "NEW_ACHIEVEMENT_2_30": {"fr": "Anormalement vôtre", "en": "No Longer Clueless"},
+    "NEW_ACHIEVEMENT_2_31": {"fr": "Excès de zèle", "en": "Interrogo Totus"},
+    "NEW_ACHIEVEMENT_3_0": {"fr": "Coup de théâtre (ou d'éthervision)", "en": "Alive And Kicking (And Shooting Too!)"},
+    "NEW_ACHIEVEMENT_3_2": {"fr": "Le bonheur, ça me dégoûte", "en": "Put Out of Their Happiness"},
+    "NEW_ACHIEVEMENT_3_3": {"fr": "Bon flic, mauvais flic", "en": "Mutt And Jeff"}
+  },
+  "tips": [
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_25",
+      "tip": {"fr": "Le jeu de base cache cinq armes scientifiques. La plus facile t'attend dès que ton vaisseau peut quitter la première planète : retourne voir le labo de Phineas et regarde sur la table.", "en": "The base game hides five science weapons. The easiest is waiting as soon as your ship can leave the first planet: go back to Phineas' lab and look on the table."},
+      "spoiler": {"fr": "Les autres : le marteau dans une pièce fermée du Groundbreaker, par un conduit au-dessus des couchettes ; l'arme de mêlée qui ralentit dans une cabane abandonnée de Scylla ; celle qui fait flotter au labo UDL de Monarch, et le contrôle mental dans un labo abandonné de Monarch aussi.", "en": "The others: the hammer in a locked room of the Groundbreaker, through a vent above the bunks; the melee weapon that slows in an abandoned building on Scylla; the one that makes foes float in the UDL lab on Monarch, and mind control in an abandoned lab, also on Monarch."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9127-the-outer-worlds-science-weapon-guide-where-to-find-every-science-weapon"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/185621/article/the-outer-worlds-how-to-find-all-5-science-weapons-weapons-from-the-void-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_27",
+      "tip": {"fr": "Le jeu de base cache cinq armes scientifiques. La plus facile t'attend dès que ton vaisseau peut quitter la première planète : retourne voir le labo de Phineas et regarde sur la table.", "en": "The base game hides five science weapons. The easiest is waiting as soon as your ship can leave the first planet: go back to Phineas' lab and look on the table."},
+      "spoiler": {"fr": "Les autres : le marteau dans une pièce fermée du Groundbreaker, par un conduit au-dessus des couchettes ; l'arme de mêlée qui ralentit dans une cabane abandonnée de Scylla ; celle qui fait flotter au labo UDL de Monarch, et le contrôle mental dans un labo abandonné de Monarch aussi.", "en": "The others: the hammer in a locked room of the Groundbreaker, through a vent above the bunks; the melee weapon that slows in an abandoned building on Scylla; the one that makes foes float in the UDL lab on Monarch, and mind control in an abandoned lab, also on Monarch."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9127-the-outer-worlds-science-weapon-guide-where-to-find-every-science-weapon"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/185621/article/the-outer-worlds-how-to-find-all-5-science-weapons-weapons-from-the-void-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_30",
+      "tip": {"fr": "Ils sont six. Cinq se rencontrent en parlant aux gens, mais le dernier n'attend personne : fouille ton propre vaisseau, près des cabines, et examine ce qui a l'air en panne.", "en": "There are six of them. Five are met by talking to people, but the last one waits for nobody: search your own ship, near the cabins, and examine what looks broken."},
+      "spoiler": {"fr": "Parvati rejoint l'équipe avec l'histoire. Max attend dans l'église d'Edgewater (quête du manuel), Felix au quai du Groundbreaker, Ellie à son centre médical, Nyoka à Stellar Bay, sur Monarch. SAM, le robot, demande une pièce à trouver à Roseway (noms anglais).", "en": "Parvati joins with the story. Max waits in Edgewater's church (manual quest), Felix at the Groundbreaker's dock, Ellie in its medical bay, Nyoka in Stellar Bay on Monarch. SAM, the robot, needs a part found in Roseway."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9124-the-outer-worlds-companions-how-to-recruit-every-companion-how-they-affect-your-stats-and-what-their-abilities-do"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/185573/article/the-outer-worlds-how-to-recruit-every-companion-all-party-members-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_25",
+      "tip": {"fr": "Ces trois armes sont dans l'extension Péril sur Gorgone. La Livraison spéciale se prend sur un ennemi unique, et le B.E.N. se gagne dans une cachette fermée par un questionnaire.", "en": "These three weapons are in the Peril on Gorgon expansion. Special Delivery is taken from a unique enemy, and the P.E.T. is won in a hideout locked by a quiz."},
+      "spoiler": {"fr": "Livraison spéciale : Charles de la compta, « Charles From Accounting » en anglais, dans le repaire des maraudeurs. B.E.N. : la cachette de Gorgone, après la quête des bandes dessinées.", "en": "Special Delivery: Charles From Accounting, in the marauder stronghold. P.E.T.: the Secret Hideout on Gorgon, at the end of the comic book quest."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/208764/article/outer-worlds-peril-on-gorgon-dlc-all-new-science-weapon-locations-p-e-t-special-delivery/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/the-outer-worlds-weapons/special-delivery"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/the-outer-worlds-weapons/the-p-e-t"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_1",
+      "tip": {"fr": "Ces trois armes sont dans l'extension Meurtre sur Éridan. L'Attrayeuse récompense une quête annexe, et la Gatling Spectre demande de réunir huit bouteilles de parfums différents.", "en": "These three weapons are in the Murder on Eridanos expansion. The Udder Buddy rewards a side quest, and the Spectrum Gatling asks for eight bottles of different flavors."},
+      "spoiler": {"fr": "Attrayeuse : ramène le robot de traite perdu de Mildred Lennox, à la boutique de chasse. Gatling Spectre : porte les huit vodkas Spectrum jusqu'à l'ordinateur du labo RR&DD, dans les vergers.", "en": "Udder Buddy: bring back the lost milking robot for Mildred Lennox, at the hunting shop. Spectrum Gatling: carry the eight Spectrum vodkas to the computer in the RR&DD lab, in the orchards."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/219245/article/outer-worlds-murder-on-eridanos-dlc-all-science-weapon-locations/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/outer-worlds-murder-on-eridanos-spectrum-gatling-gun/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/the-outer-worlds-weapons/udder-buddy"}
+      ]
+    }
+  ]
+}
