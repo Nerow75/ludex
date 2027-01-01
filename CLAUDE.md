@@ -68,6 +68,17 @@ Une instance de Ludex déjà ouverte empêche d'en lancer une seconde, `tauri de
 - Une nouvelle fonction pure de `src/lib/` arrive avec ses tests Vitest (noms des tests en français), pas de script Node jetable. Pas de test des composants React.
 - Appels `invoke` et types regroupés dans `src/lib/api.ts`.
 
+## Suivi des tâches (Hub NRW)
+
+Les tâches de ce projet sont dans le Hub NRW, commun au Mac, au PC fixe et au cloud. Le plugin `taches-nrw` donne au début de la session les tâches ouvertes et les commandes.
+
+- Vrai travail (code, maquette, réglage) : prendre la tâche qui correspond, sinon la créer. Pas pour une simple question.
+- Avant de finir : écrire la suite dans la tâche et pousser son code. Ce qui reste sur une seule machine ne se reprend pas ailleurs.
+- Tâche marquée « NE PAS REPRENDRE ICI » : prévenir NRW, ne pas forcer.
+- Après la mise en production d'une version : lancer `version <nom>`, qui y range les tâches finies.
+- Le hub lit les signalements dans les issues GitHub : garder la ligne `Ludex <version>` écrite par « Signaler un problème ».
+- Pas de liste au début de la session : le plugin ou le hub manque. Continuer sans, et le dire à la fin.
+
 ## Où lire le détail
 
 Chaque fichier garde les règles et les choix de son domaine. Un renvoi « voir « X » » désigne une rubrique en gras : `grep -rn "\*\*X" docs/claude`.
