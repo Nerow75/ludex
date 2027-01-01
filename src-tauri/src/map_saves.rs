@@ -6,6 +6,8 @@ mod ender_lilies;
 mod hogwarts;
 mod just_cause;
 mod kraken;
+mod palworld;
+mod planet_crafter;
 mod unity;
 mod unreal;
 
@@ -21,6 +23,7 @@ use std::time::{SystemTime, UNIX_EPOCH};
 use tauri::{AppHandle, Manager};
 
 const MAX_FILE: u64 = 64 << 20;
+const MAX_TITLE: u64 = 1 << 20;
 const MAX_FOLDERS: usize = 50;
 const MAX_SLOTS: usize = 30;
 
@@ -54,9 +57,14 @@ enum Naming {
     GameSlot,
     /// `HL-00-12.sav` : personnage, puis emplacement. Seul le plus récent de chaque personnage compte.
     PerCharacter,
-    /// Tout fichier `.sav`, le nom du fichier servant de nom. Les autres réglages du jeu sont écartés.
-    Any,
+    /// Tout fichier de cette extension, le nom du fichier servant de nom. Les réglages du jeu sont écartés.
+    Any(&'static str),
+    /// Le fichier du joueur qui a créé le monde : les autres sont ses invités.
+    Host,
 }
+
+/// Nom de la partie, lu dans un autre fichier que la sauvegarde.
+type Title = fn(&[u8]) -> Option<String>;
 
 struct Source {
     /// Appid de la carte.
@@ -64,12 +72,14 @@ struct Source {
     links: &'static str,
     base: Base,
     folders: &'static [&'static str],
-    /// Un dossier par compte entre le dossier du jeu et ses sauvegardes.
-    accounts: bool,
-    /// Dossiers entre celui du compte et les sauvegardes.
+    /// Niveaux de dossiers à parcourir avant les sauvegardes : un par compte, puis un par monde.
+    levels: u8,
+    /// Dossiers fixes après ces niveaux.
     inner: &'static [&'static str],
     naming: Naming,
     read: fn(&[u8]) -> Option<Box<dyn Progress>>,
+    /// Fichier qui donne ce nom, un dossier au-dessus des sauvegardes.
+    title: Option<(&'static str, Title)>,
 }
 
 const SOURCES: &[Source] = &[
@@ -78,70 +88,99 @@ const SOURCES: &[Source] = &[
         links: include_str!("map_saves/367520.json"),
         base: Base::LocalLow,
         folders: &["Team Cherry", "Hollow Knight"],
-        accounts: false,
+        levels: 0,
         inner: &[],
         naming: Naming::Numbered,
         read: unity::read,
+        title: None,
     },
     Source {
         map: 1_030_300,
         links: include_str!("map_saves/1030300.json"),
         base: Base::LocalLow,
         folders: &["Team Cherry", "Hollow Knight Silksong"],
-        accounts: true,
+        levels: 1,
         inner: &[],
         naming: Naming::Numbered,
         read: unity::read,
+        title: None,
     },
     Source {
         map: 990_080,
         links: include_str!("map_saves/990080.json"),
         base: Base::Local,
         folders: &["Hogwarts Legacy", "Saved", "SaveGames"],
-        accounts: true,
+        levels: 1,
         inner: &[],
         naming: Naming::PerCharacter,
         read: hogwarts::read,
+        title: None,
     },
     Source {
         map: 813_630,
         links: include_str!("map_saves/813630.json"),
         base: Base::Local,
         folders: &["Supraland", "Saved", "SaveGames"],
-        accounts: false,
+        levels: 0,
         inner: &[],
-        naming: Naming::Any,
+        naming: Naming::Any(".sav"),
         read: unreal::read,
+        title: None,
     },
     Source {
         map: 1_522_870,
         links: include_str!("map_saves/1522870.json"),
         base: Base::Local,
         folders: &["SupralandSIU", "Saved", "SaveGames"],
-        accounts: false,
+        levels: 0,
         inner: &[],
-        naming: Naming::Any,
+        naming: Naming::Any(".sav"),
         read: unreal::read,
+        title: None,
     },
     Source {
         map: 1_369_630,
         links: include_str!("map_saves/1369630.json"),
         base: Base::Local,
         folders: &["EnderLilies", "Saved", "SaveGames"],
-        accounts: false,
+        levels: 0,
         inner: &[],
         naming: Naming::GameSlot,
         read: ender_lilies::read,
+        title: None,
     },
     Source {
         map: 8_190,
         links: include_str!("map_saves/8190.json"),
         base: Base::Steam,
         folders: &["userdata"],
-        accounts: true,
+        levels: 1,
         inner: &["8190", "remote"],
-        naming: Naming::Any,
+        naming: Naming::Any(".sav"),
         read: just_cause::read,
+        title: None,
+    },
+    Source {
+        map: 1_623_730,
+        links: include_str!("map_saves/1623730.json"),
+        base: Base::Local,
+        folders: &["Pal", "Saved", "SaveGames"],
+        levels: 2,
+        inner: &["Players"],
+        naming: Naming::Host,
+        read: palworld::read,
+        title: Some(("LevelMeta.sav", palworld::world)),
+    },
+    Source {
+        map: 1_284_190,
+        links: include_str!("map_saves/1284190.json"),
+        base: Base::LocalLow,
+        folders: &["MijuGames", "Planet Crafter"],
+        levels: 0,
+        inner: &[],
+        naming: Naming::Any(".json"),
+        read: planet_crafter::read,
+        title: None,
     },
 ];
 
@@ -177,8 +216,9 @@ fn name_of(naming: Naming, file: &str) -> Option<Name> {
             let digits = |s: &str| !s.is_empty() && s.len() <= 4 && s.bytes().all(|b| b.is_ascii_digit());
             (digits(who) && digits(slot)).then(|| Name { group: who.into(), number: who.parse().ok().map(|n: u32| n + 1), label: None })
         }
-        Naming::Any => {
-            let stem = file.strip_suffix(".sav").filter(|s| !s.is_empty())?;
+        Naming::Host => (file == "00000000000000000000000000000001.sav").then(|| Name { group: file.into(), number: Some(1), label: None }),
+        Naming::Any(end) => {
+            let stem = file.strip_suffix(end).filter(|s| !s.is_empty())?;
             Some(Name { group: file.into(), number: None, label: Some(stem.into()) })
         }
     }
@@ -217,7 +257,11 @@ fn candidates(source: &Source, env: &Env) -> Vec<Candidate> {
         Base::Steam => &env.steam_root,
     };
     let Some(dir) = base.as_ref().map(|b| source.folders.iter().fold(b.clone(), |dir, part| dir.join(part))) else { return Vec::new() };
-    let folders = if source.accounts { entries(&dir, true).into_iter().take(MAX_FOLDERS).collect() } else { vec![(String::new(), dir)] };
+    let mut folders = vec![(String::new(), dir)];
+    for _ in 0..source.levels {
+        let below = |(name, dir): (String, PathBuf)| entries(&dir, true).into_iter().map(move |(f, path)| (if name.is_empty() { f } else { format!("{name}/{f}") }, path));
+        folders = folders.into_iter().flat_map(below).take(MAX_FOLDERS).collect();
+    }
     let mut all: Vec<Candidate> = Vec::new();
     for (folder, dir) in folders {
         let dir = source.inner.iter().fold(dir, |dir, part| dir.join(part));
@@ -245,8 +289,14 @@ struct Reading {
 
 fn read(source: &Source, path: &Path) -> Option<Reading> {
     let save = (source.read)(&fs::read(path).ok()?)?;
+    let mut details = save.details();
+    if let Some((file, title)) = source.title {
+        let beside = path.parent()?.parent()?.join(file);
+        let small = fs::metadata(&beside).is_ok_and(|m| m.is_file() && m.len() < MAX_TITLE);
+        details.name = small.then(|| fs::read(&beside).ok()).flatten().and_then(|raw| title(&raw)).or(details.name);
+    }
     let found = source.links().into_iter().filter(|(_, any)| any.iter().any(|key| save.has(key))).map(|(point, _)| point).collect();
-    Some(Reading { details: save.details(), found })
+    Some(Reading { details, found })
 }
 
 /// Dernière lecture de chaque fichier : la carte redemande souvent, le fichier change peu.
@@ -381,13 +431,13 @@ mod tests {
         (point, (scene.into(), id.into()))
     }
 
-    /// Just Cause 2 : la sauvegarde ne permet pas de cocher ces sortes de points à coup sûr.
-    const BY_HAND: &[&str] = &["place", "bridge", "base"];
+    /// Sortes de points que la sauvegarde ne permet pas de cocher à coup sûr, ou qui reviennent.
+    const BY_HAND: &[(u32, &[&str])] = &[(8_190, &["place", "bridge", "base"]), (1_623_730, &["skilltree"])];
 
     #[test]
     fn chaque_lien_vise_un_point_de_la_carte() {
         for s in SOURCES {
-            let points = crate::game_maps::point_ids(s.map, if s.map == 8_190 { BY_HAND } else { &[] });
+            let points = crate::game_maps::point_ids(s.map, BY_HAND.iter().find(|(map, _)| *map == s.map).map_or(&[], |(_, kinds)| kinds));
             let links: Links = serde_json::from_str(s.links).unwrap();
             assert!(links.len() * 10 >= points.len() * 9, "{} : {} liens pour {} points", s.map, links.len(), points.len());
             for (point, any) in links {
@@ -412,8 +462,8 @@ mod tests {
         for no in ["HL-01.sav", "HL-a-1.sav", "HL--1.sav", "SavedUserOptions.sav", "HL-00-00.sav.bak"] {
             assert_eq!(name_of(Naming::PerCharacter, no), None, "{no}");
         }
-        assert_eq!(name_of(Naming::Any, "Partie.sav").and_then(|n| n.label).as_deref(), Some("Partie"));
-        assert_eq!(name_of(Naming::Any, ".sav"), None);
+        assert_eq!(name_of(Naming::Any(".sav"), "Partie.sav").and_then(|n| n.label).as_deref(), Some("Partie"));
+        assert_eq!(name_of(Naming::Any(".sav"), ".sav"), None);
     }
 
     #[test]
@@ -481,6 +531,20 @@ mod tests {
         assert_eq!(seen.slots.iter().map(|s| (s.name.as_deref(), s.percent)).collect::<Vec<_>>(), [(Some("JustCause2Save00"), Some(42))]);
         assert_eq!(seen.found.len(), 1, "une seule pièce de cette fausse partie est sur la carte");
         assert!(!seen.slots[0].key.contains("42"));
+    }
+
+    #[test]
+    fn chaque_monde_de_palworld_porte_son_nom() {
+        let (dir, mut cache) = (Dir::new("palworld"), Cache::new());
+        let host = "Players/00000000000000000000000000000001.sav";
+        for (world, name, age) in [("7/AAA", "Mon île", 10), ("7/BBB", "Entre amis", 20)] {
+            dir.write(&format!("Pal/Saved/SaveGames/{world}/{host}"), &palworld::tests::player(), age);
+            dir.write(&format!("Pal/Saved/SaveGames/{world}/Players/11110000000000000000000000000000.sav"), &palworld::tests::player(), 1);
+            dir.write(&format!("Pal/Saved/SaveGames/{world}/LevelMeta.sav"), &palworld::tests::level_meta(name), 1);
+        }
+        let seen = view(source(1_623_730), &dir.env(), &mut cache, None).unwrap();
+        assert_eq!(seen.slots.iter().filter_map(|s| s.name.as_deref()).collect::<Vec<_>>(), ["Mon île", "Entre amis"]);
+        assert!(!seen.found.is_empty(), "les noms des vraies notes sont sur la carte");
     }
 
     /// Ce que Ludex lit sur ce PC, sans rien écrire.
