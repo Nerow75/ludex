@@ -325,6 +325,7 @@ pub fn build(input: Inputs, locations: impl Fn(Platform) -> Vec<Location>, when:
     let tracks = SERVICES.lock().map(|t| t.clone()).unwrap_or_default();
     let services = Service::ALL
         .iter()
+        .filter(|&&s| s != Service::EpicAchievements || crate::epic_achievements::ENABLED)
         .map(|&s| {
             let t = &tracks[s.index()];
             ServiceDiag {

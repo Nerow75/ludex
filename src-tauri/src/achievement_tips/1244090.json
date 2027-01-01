@@ -1,0 +1,73 @@
+{
+  "appid": 1244090,
+  "game": "Sea of Stars",
+  "checked": "2027-01-01",
+  "hidden": {
+    "SOS_ACHIEVEMENT_1": {"fr": "Gastéro-boss", "en": "Boss Slugged"},
+    "SOS_ACHIEVEMENT_2": {"fr": "Non, attends !", "en": "No, wait!"},
+    "SOS_ACHIEVEMENT_3": {"fr": "Élasti-quête", "en": "Stretch Quest"},
+    "SOS_ACHIEVEMENT_4": {"fr": "Allez, donne-moi ça !", "en": "Now give me that!"},
+    "SOS_ACHIEVEMENT_5": {"fr": "Hôte du malheur", "en": "Dweller of Woe"},
+    "SOS_ACHIEVEMENT_6": {"fr": "Qui l'eût cru", "en": "Who would have thought?"},
+    "SOS_ACHIEVEMENT_7": {"fr": "Yo, ho !", "en": "Yo, Ho!"},
+    "SOS_ACHIEVEMENT_8": {"fr": "Home sweet home", "en": "Home sweet home"},
+    "SOS_ACHIEVEMENT_9": {"fr": "Pouvoir du Solstice", "en": "Solstice Power"},
+    "SOS_ACHIEVEMENT_10": {"fr": "Hôte du tourment", "en": "Dweller of Torment"},
+    "SOS_ACHIEVEMENT_11": {"fr": "Chute de détritus", "en": "Detritus Fallen"},
+    "SOS_ACHIEVEMENT_12": {"fr": "Et reste à terre !", "en": "And stay down, too!"},
+    "SOS_ACHIEVEMENT_13": {"fr": "Hôte du conflit", "en": "Dweller of Strife"},
+    "SOS_ACHIEVEMENT_14": {"fr": "Combattre le feu par la lune", "en": "Fight fire with lunar"},
+    "SOS_ACHIEVEMENT_15": {"fr": "Le Cuisinier guerrier", "en": "The Warrior Cook"},
+    "SOS_ACHIEVEMENT_16": {"fr": "Qui l'eût cru 2, le retour", "en": "Who would have thought? Part 2"},
+    "SOS_ACHIEVEMENT_17": {"fr": "Gueule d'ange", "en": "Chin up!"},
+    "SOS_ACHIEVEMENT_18": {"fr": "Poids-plume", "en": "Featherweight"},
+    "SOS_ACHIEVEMENT_19": {"fr": "Voilà l'Artificier", "en": "Enter the Artificer"},
+    "SOS_ACHIEVEMENT_20": {"fr": "Hôte de l'effroi", "en": "Dweller of Dread"},
+    "SOS_ACHIEVEMENT_21": {"fr": "Second couteau", "en": "Lieupedant"},
+    "SOS_ACHIEVEMENT_22": {"fr": "Champion mécanique", "en": "Clockwork Champion"},
+    "SOS_ACHIEVEMENT_23": {"fr": "Manger bio", "en": "Wholesome Food"},
+    "SOS_ACHIEVEMENT_24": {"fr": "Plutôt mourir", "en": "Better off dead"},
+    "SOS_ACHIEVEMENT_25": {"fr": "Un air de famille", "en": "Hey, that's a reskin!"},
+    "SOS_ACHIEVEMENT_26": {"fr": "Ancêtre ridiculisé", "en": "Elder Dissed"},
+    "SOS_ACHIEVEMENT_27": {"fr": "Un petit verre", "en": "Glassdiator"},
+    "SOS_ACHIEVEMENT_28": {"fr": "Libéré, délivré", "en": "Free from serviduke"},
+    "SOS_ACHIEVEMENT_29": {"fr": "Si bien chez soi", "en": "Home Neat Home"},
+    "SOS_ACHIEVEMENT_32": {"fr": "Encyclopédie sur pattes", "en": "Living Encyclopedia"},
+    "SOS_ACHIEVEMENT_33": {"fr": "Nouveau Garl +", "en": "New Garl +"},
+    "SOS_ACHIEVEMENT_34": {"fr": "Ni dieu ni maître", "en": "No God of mine"},
+    "SOS_ACHIEVEMENT_37": {"fr": "Quel talent !", "en": "What a technique!"},
+    "SOS_ACHIEVEMENT_42": {"fr": "Journée détente", "en": "Me day"},
+    "SOS_ACHIEVEMENT_48": {"fr": "Je marche !", "en": "I'm walking here!"},
+    "SOS_ACHIEVEMENT_53": {"fr": "Hors service", "en": "Clockworkn't"},
+    "SOS_ACHIEVEMENT_54": {"fr": "Qu'est-ce que ça peut bien vouloir dire ?", "en": "What doth it meanst?"}
+  },
+  "tips": [
+    {
+      "achievement": "SOS_ACHIEVEMENT_24",
+      "tip": {"fr": "Boss facultatif de la fin du jeu. Il faut trouver le bon chemin dans un désert où chaque direction compte.", "en": "Optional boss near the end of the game. You have to find the right path in a desert where each direction matters."},
+      "spoiler": {"fr": "Dans le désert (nom anglais : Cerulean Expanse), va au nord-est, au sud-est, au nord-est, puis à l'est.", "en": "In the Cerulean Expanse, go northeast, southeast, northeast, then east."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/sea-of-stars-gun-goddess-secret-boss-location-better-off-dead-trophy-guide"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/sea-of-stars-how-to-defeat-gun-goddess/"}
+      ]
+    },
+    {
+      "achievement": "SOS_ACHIEVEMENT_31",
+      "tip": {"fr": "Chaque espèce ne vit que dans certains lacs. Fais le tour de tous les lieux de pêche de la carte, et reviens plus tard si un poisson te résiste.", "en": "Each species only lives in certain lakes. Visit every fishing spot on the map, and come back later if a fish is too tough."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/fish-sea-of-stars/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/sea-of-stars-fishing-spots-where-to-find-each-fish/"}
+      ]
+    },
+    {
+      "achievement": "SOS_ACHIEVEMENT_32",
+      "tip": {"fr": "Il y a onze paquets de questions, chacun à réussir en mode expert : dix bonnes réponses d'affilée.", "en": "There are eleven question packs, each to be cleared on Expert: ten right answers in a row."},
+      "spoiler": {"fr": "Le onzième paquet s'obtient pendant la vraie fin du jeu.", "en": "The eleventh pack comes during the game's true ending."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/sea-of-stars-all-quiz-answers"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/sea-of-stars-question-packs-answers-and-locations/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/sea-of-stars-all-question-pack-locations-answer/"}
+      ]
+    }
+  ]
+}

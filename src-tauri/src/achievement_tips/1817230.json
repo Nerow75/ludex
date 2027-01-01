@@ -1,0 +1,71 @@
+{
+  "appid": 1817230,
+  "game": "Hi-Fi Rush",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_001": {"fr": "Sur les chapeaux de roue !", "en": "Start with a bang!"},
+    "ACH_002": {"fr": "La crème de la crème", "en": "Cream of the Crop"},
+    "ACH_003": {"fr": "Ça va te coûter très cher", "en": "This will cost you big time"},
+    "ACH_004": {"fr": "Le roi de la négoce", "en": "The Negotiator"},
+    "ACH_005": {"fr": "Tête d'affiche", "en": "Headliner"},
+    "ACH_006": {"fr": "C'est l'heure de passer à la caisse !", "en": "Time to pay up!"},
+    "ACH_007": {"fr": "C'est qui le patron, maintenant ?", "en": "Who's the boss now?"},
+    "ACH_013": {"fr": "Problème résolu... ou pas ?", "en": "Problem solved... wait, what?"},
+    "ACH_014": {"fr": "Cette fois, normalement, c'est la bonne", "en": "I can't see this ever being a problem again"},
+    "ACH_029": {"fr": "Pin-pon, pin-pon !", "en": "Out in a puff of smoke"},
+    "ACH_030": {"fr": "Le vent de la victoire", "en": "This is a breeze!"},
+    "ACH_060": {"fr": "Matez-moi ça !", "en": "Check out my moves!"},
+    "ACH_062": {"fr": "MAINTENANT, c'est une vraie planque !", "en": "NOW we got a kickass hideout!"},
+    "ACH_063": {"fr": "On m'appelle TURBO Chai !", "en": "Call me Turbo Chai"},
+    "ACH_064": {"fr": "La tour dont vous êtes le héros", "en": "Choose your own adventure"},
+    "ACH_065": {"fr": "Ça ira, CNMN...", "en": "It'll do, CNMN"},
+    "ACH_066": {"fr": "Un poil gênant, quand même", "en": "Please don't make this awkward"},
+    "ACH_067": {"fr": "C'était CHAUD PATATE", "en": "That was just EVIL"},
+    "ACH_068": {"fr": "Des nouveaux méchants ? Tranquiiille !", "en": "New bad guys? No problem!"},
+    "ACH_069": {"fr": "Tout ça... pour ça", "en": "It was all for this"},
+    "ACH_070": {"fr": "Voix intérieures", "en": "Voices from within"},
+    "ACH_071": {"fr": "Il était temps que ça s'arrête", "en": "Low budget finish"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_018",
+      "tip": {"fr": "Fouille les hauteurs dès le premier niveau : des morceaux de jauge de vie y sont posés en retrait, sur des rebords et derrière des portes de côté.", "en": "Search the high spots from the very first track: life gauge pieces sit out of the way, on ledges and behind side doors."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/435571/article/hi-fi-rush-how-to-find-all-collectible-upgrades-vlogs-challenge-rooms-more-track-1-a-fresh-start/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/hi-fi-rush-guide-all-life-gauge-pieces-collectibles-and-their-locations"}
+      ]
+    },
+    {
+      "achievement": "ACH_020",
+      "tip": {"fr": "Certains morceaux sont derrière des murs que seul un allié peut casser. Finis l'histoire, puis rejoue les niveaux.", "en": "Some pieces are behind walls only an ally can break. Finish the story, then replay the tracks."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/441551/article/hi-fi-rush-how-to-find-all-collectible-upgrades-vlogs-challenge-rooms-more-track-7-the-climb/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/hi-fi-rush-guide-all-electric-reverb-core-piece-collectibles-and-their-locations"}
+      ]
+    },
+    {
+      "achievement": "ACH_021",
+      "tip": {"fr": "Le niveau 8 en contient une vingtaine à lui seul. Lis chaque écran de son musée avant de continuer.", "en": "Track 8 alone holds about twenty. Read every screen in its museum before moving on."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/441553/article/hi-fi-rush-how-to-find-all-collectible-upgrades-vlogs-challenge-rooms-more-track-8-a-history-lesson/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/hi-fi-rush-guide-all-vlog-collectibles-and-their-locations"}
+      ]
+    },
+    {
+      "achievement": "ACH_022",
+      "tip": {"fr": "Impossible en une seule partie : des passages s'ouvrent avec les alliés obtenus plus tard. Finis l'histoire, puis rejoue chaque niveau.", "en": "Not possible in a single run: some paths open with allies you get later. Finish the story, then replay each track."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/435571/article/hi-fi-rush-how-to-find-all-collectible-upgrades-vlogs-challenge-rooms-more-track-1-a-fresh-start/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/hi-fi-rush-guide-all-vlog-collectibles-and-their-locations"}
+      ]
+    },
+    {
+      "achievement": "ACH_047",
+      "tip": {"fr": "La première t'attend dans le niveau 2, près de la sortie d'un conduit d'aération. Frappe-la pour gagner des engrenages.", "en": "The first one waits in Track 2, near the end of an air vent. Hit it to earn gears."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/436229/article/hi-fi-rush-how-to-find-all-collectible-upgrades-vlogs-challenge-rooms-more-track-2-power-up/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/hi-fi-rush-guide-all-golden-kale-statue-locations"}
+      ]
+    }
+  ]
+}

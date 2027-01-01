@@ -1,0 +1,91 @@
+{
+  "appid": 2627260,
+  "game": "Ninja Gaiden 4",
+  "checked": "2027-01-01",
+  "hidden": {
+    "6": {"fr": "Équipement de Corbeau : Câble trichoptère", "en": "Raven Gear: Caddis Wire"},
+    "7": {"fr": "Équipement de Corbeau : Planeur libellule", "en": "Raven Gear: Dragonfly Glider"},
+    "8": {"fr": "Équipement de Corbeau : Araignée d'eau", "en": "Raven Gear: Pond Strider"},
+    "9": {"fr": "Oh, Foxy Lady", "en": "Oh, Foxy Lady"},
+    "10": {"fr": "C'est un chien ! C'est un avion ! C'est...", "en": "It's a Dog! It's a Plane! It's..."},
+    "11": {"fr": "Fais-moi risette, saloperie !", "en": "Smile, You Son of a..."},
+    "12": {"fr": "Prêtresse du Dragon noir", "en": "Priestess of the Dark Dragon"},
+    "13": {"fr": "Retour du super ninja", "en": "Return of the Super Ninja"},
+    "14": {"fr": "Le souhait de la prêtresse", "en": "The Priestess's Wish"},
+    "15": {"fr": "Destin ensanglanté", "en": "Bloodsoaked Fate"},
+    "16": {"fr": "Un nouveau maître ninja", "en": "A New Master Ninja"},
+    "21": {"fr": "Force d'âme ninja", "en": "Ninja Fortitude"},
+    "26": {"fr": "Manieur des ténèbres", "en": "Wielder of Darkness"},
+    "27": {"fr": "Dévoré par la corruption", "en": "Consumed by Corruption"},
+    "41": {"fr": "Maître de l'épée du Dragon noir", "en": "Master of the Dark Dragon Blade"},
+    "49": {"fr": "Expert des défis", "en": "Challenger of Challenges"},
+    "50": {"fr": "La poursuite du devoir", "en": "The Pursuit of Duty"},
+    "51": {"fr": "Le devoir d'une vie", "en": "A Life Dedicated to Duty"},
+    "52": {"fr": "Les deux maîtres", "en": "The Two Masters"},
+    "53": {"fr": "Voie du nouveau maître ninja", "en": "Way of the New Master Ninja"},
+    "54": {"fr": "La méprisante Mère des damnés", "en": "Scornful Mother of the Damned"},
+    "55": {"fr": "Plus machine que démon", "en": "More Machine than Fiend"},
+    "56": {"fr": "Défi ultime", "en": "Ultimate Challenge"},
+    "57": {"fr": "Conquérant de l'abysse", "en": "Conqueror of the Abyss"}
+  },
+  "tips": [
+    {
+      "achievement": "21",
+      "tip": {"fr": "Fouille les coffres et fais les missions secondaires : deux objets rares y sont cachés, et les réunir augmente ta vie pour toujours.", "en": "Search the chests and do the side missions: two rare items are hidden there, and bringing them together raises your health for good."},
+      "spoiler": {"fr": "Ce sont l'écaille noire et l'herbe fantasmatique (noms anglais : Black Scale et Phantasmal Herb). Une de chaque suffit, la fusion est automatique.", "en": "They are the Black Scale and the Phantasmal Herb. One of each is enough, and they merge on their own."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/ninja-gaiden-4-max-health-black-scales-herbs-and-dragon-lords-grace/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ninja-gaiden-4-guide-how-to-get-all-health-upgrades-for-yakumo"}
+      ]
+    },
+    {
+      "achievement": "26",
+      "tip": {"fr": "À faire après l'histoire, dans le mode des épreuves de boss. La difficulté est libre, la plus simple compte aussi.", "en": "Do it after the story, in the boss Trials. Any difficulty works, the easiest one included."},
+      "spoiler": {"fr": "Termine toutes les épreuves de boss pour garder l'épée pour de bon.", "en": "Finish every boss Trial to keep the blade for good."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/dark-dragon-blade-in-ninja-gaiden-4-unlock-method-and-lore/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-unlock-all-the-weapons-of-ninja-gaiden-4/"}
+      ]
+    },
+    {
+      "achievement": "28",
+      "tip": {"fr": "Prends les missions aux terminaux, puis retourne à l'un d'eux pour les valider : les finir sur le terrain ne suffit pas.", "en": "Pick up missions at the terminals, then go back to one to hand them in: finishing them in the field is not enough."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/ninja-gaiden-4-max-health-black-scales-herbs-and-dragon-lords-grace/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/ninja-gaiden-4-chapter-1-bloodsoaked-tokyo-walkthrough-guide/"}
+      ]
+    },
+    {
+      "achievement": "42",
+      "tip": {"fr": "La liste du maître d'armes s'allonge avec l'histoire, surtout à partir du chapitre 4. Repasse le voir à chaque chapitre, avec des NinjaCoin de côté.", "en": "The trainer's list grows with the story, mostly from Chapter 4. Visit him in every chapter with some NinjaCoin saved."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/ninja-gaiden-4-accessory-slots-unlock-more-in-chapter-4/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ninja-gaiden-4-guide-how-to-increase-accessory-slots"}
+      ]
+    },
+    {
+      "achievement": "45",
+      "tip": {"fr": "Prends les missions aux terminaux, puis retourne à l'un d'eux pour les valider : les finir sur le terrain ne suffit pas.", "en": "Pick up missions at the terminals, then go back to one to hand them in: finishing them in the field is not enough."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/ninja-gaiden-4-max-health-black-scales-herbs-and-dragon-lords-grace/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/ninja-gaiden-4-chapter-1-bloodsoaked-tokyo-walkthrough-guide/"}
+      ]
+    },
+    {
+      "achievement": "46",
+      "tip": {"fr": "Rien n'est perdu si tu sautes une épreuve : tu peux y revenir plus tard, et elles restent ouvertes après l'histoire.", "en": "Nothing is lost if you skip a trial: you can come back to it later, and they stay open after the story."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/ninja-gaiden-4-chapter-2-haunted-district-walkthrough-collectibles-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-play-as-ryu-hayabusa-in-ninja-gaiden-4-story-and-post-game/"}
+      ]
+    },
+    {
+      "achievement": "48",
+      "tip": {"fr": "Après l'histoire, le choix des chapitres te laisse rejouer celui que tu veux. Prends le plus court que tu connais bien.", "en": "After the story, Chapter Select lets you replay any chapter. Pick the shortest one you know well."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-play-as-ryu-hayabusa-in-ninja-gaiden-4-story-and-post-game/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ninja-gaiden-4-guide-how-to-play-as-ryu-hayabusa-in-all-chapters"}
+      ]
+    }
+  ]
+}

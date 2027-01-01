@@ -1,0 +1,43 @@
+{
+  "appid": 2215260,
+  "game": "Scott Pilgrim vs. The World: The Game - Complete Edition",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "ScottPilgrim_Ach_4",
+      "tip": {"fr": "Termine le monde 3, relance le niveau juste avant le dernier, puis sors aussitôt vers la carte et entre dans le dernier niveau du monde. Le chemin jusqu'au boss devient très court.", "en": "Finish World 3, restart the level just before the last one, then leave at once to the map and enter the last level of the world. The way to the boss becomes very short."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/scott-pilgrim-vs-the-world-achievement-guide-and-roadmap/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/scott-pilgrim-vs-world-invulnerable-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ScottPilgrim_Ach_7",
+      "tip": {"fr": "Il y en a dans une dizaine de boutiques, d'un bout à l'autre du jeu. La plus chère est cachée.", "en": "There is food in about ten shops, from one end of the game to the other. The most expensive one is hidden."},
+      "spoiler": {"fr": "Dans le quartier commerçant du niveau 1, après le passage du bus, place-toi sous l'étoile dessinée sur le mur et appuie vers le haut.", "en": "In the Shopping District of level 1, after the bus drives by, stand under the star drawn on the wall and press up."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/scott-pilgrim-vs-the-world-achievement-guide-and-roadmap/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/shop-guide-scott-pilgrim-vs-the-world-the-game-complete-edition/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/wallace-mystery-shop-scott-pilgrim-vs-world-game/"}
+      ]
+    },
+    {
+      "achievement": "ScottPilgrim_Ach_9",
+      "tip": {"fr": "Monte d'abord au niveau maximum. Une fois la dette du vidéoclub payée (504,25 $), ses cassettes augmentent tes statistiques et ton expérience à bas prix.", "en": "Reach the maximum level first. Once the video store debt is paid ($504.25), its tapes raise your stats and your experience for very little."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/scott-pilgrim-vs-the-world-achievement-guide-and-roadmap/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/shop-guide-scott-pilgrim-vs-the-world-the-game-complete-edition/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/scott-pilgrim-vs-the-world-the-game-maximize-character-guide/"}
+      ]
+    },
+    {
+      "achievement": "ScottPilgrim_Ach_10",
+      "tip": {"fr": "Choisis un petit café plutôt qu'un vidéoclub : au Delicious Cup, tout le menu coûte moins de 11 $. Consomme sur place.", "en": "Pick a small café rather than a video store: at the Delicious Cup, the whole menu costs less than $11. Eat in."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/scott-pilgrim-vs-the-world-achievement-guide-and-roadmap/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/shop-guide-scott-pilgrim-vs-the-world-the-game-complete-edition/"}
+      ]
+    }
+  ]
+}
