@@ -118,6 +118,7 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 | `1643320.json` | S.T.A.L.K.E.R. 2: Heart of Chornobyl | © GSC Game World | [joric/stalker](https://github.com/joric/stalker) | domaine public (Unlicense) |
 | `757310.json` | Sable | © Shedworks, Raw Fury | [Thegamefire/SablePoptracker](https://github.com/Thegamefire/SablePoptracker) | MIT, `Copyright (c) 2025 Stripes007` |
 | `526870.json` | Satisfactory | © Coffee Stain Studios | [Albis0/ficsit_planner](https://github.com/Albis0/ficsit_planner) | GPL-3.0, Albis0 |
+| `814380.json` | Sekiro: Shadows Die Twice | © FromSoftware, Activision | [vonTungsten/Sekiro-Poptracker](https://github.com/vonTungsten/Sekiro-Poptracker) | MIT, `Copyright (c) 2025 Stripes007` |
 | `1657630.json` | Slime Rancher 2 | © Monomi Park | [maidiance/SlimeRancher2Poptracker](https://github.com/maidiance/SlimeRancher2Poptracker) | MIT, `Copyright (c) 2026 maidiance` |
 | `1326470.json` | Sons of the Forest | © Endnight Games | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps) | GPL-3.0, HYPExMon5ter |
 | `446840.json` | Splasher | © Splashteam, Playdius | [Ung-W/Splasher-AP-Poptracker](https://github.com/Ung-W/Splasher-AP-Poptracker) | MIT, `Copyright (c) 2025 Stripes007` |

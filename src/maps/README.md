@@ -77,6 +77,7 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `1643320.webp` | S.T.A.L.K.E.R. 2: Heart of Chornobyl | © GSC Game World | [joric/stalker](https://github.com/joric/stalker), image réduite |
 | `757310.webp` | Sable | © Shedworks, Raw Fury | [Thegamefire/SablePoptracker](https://github.com/Thegamefire/SablePoptracker), image réduite |
 | `526870.webp` | Satisfactory | © Coffee Stain Studios | [Albis0/ficsit_planner](https://github.com/Albis0/ficsit_planner), image réduite |
+| `814380/` | Sekiro: Shadows Die Twice | © FromSoftware, Activision | [vonTungsten/Sekiro-Poptracker](https://github.com/vonTungsten/Sekiro-Poptracker), plans dessinés par les auteurs du paquet, fond assombri |
 | `1657630/` | Slime Rancher 2 | © Monomi Park | [maidiance/SlimeRancher2Poptracker](https://github.com/maidiance/SlimeRancher2Poptracker), image réduite |
 | `1326470/` | Sons of the Forest | © Endnight Games | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps), image réduite |
 | `446840/` | Splasher | © Splashteam, Playdius | [Ung-W/Splasher-AP-Poptracker](https://github.com/Ung-W/Splasher-AP-Poptracker), image réduite |

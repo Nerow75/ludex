@@ -431,6 +431,11 @@ const SAME: Record<string, string> = {
   hpup: "health",
   mpup: "magic",
   wall: "barrier",
+  bead: "pearl",
+  consumable: "potion",
+  lapis: "crystal",
+  ninjutsu: "magic",
+  scale: "fish",
   ...Object.fromEntries(["lifmunk", "lamball", "pengullet", "munchill", "rooby", "herbil", "tanzee", "depresso", "cattiva", "lunaris", "relaxaurus", "yakumo"].map((k) => [k, "effigy"])),
 };
 
