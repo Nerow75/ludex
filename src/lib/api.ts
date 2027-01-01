@@ -663,6 +663,9 @@ export interface MapPoint {
 }
 export const gameMap = (id: string) => invoke<GameMap | null>("game_map", { id });
 export const setMapFound = (id: string, points: string[], value: boolean) => invoke<void>("set_map_found", { id, points, value });
+export type MapHelp = "photos" | "video";
+/** Recherche construite par Rust d'après le point : aucune adresse ne part d'ici. */
+export const openMapHelp = (id: string, point: string, target: MapHelp) => invoke<void>("open_map_help", { id, point, target });
 export const setAchievementDone = (id: string, achievement: string, value: boolean) =>
   invoke<AchievementMarks>("set_achievement_done", { id, achievement, value });
 export const setAchievementNote = (id: string, achievement: string, note: string) =>

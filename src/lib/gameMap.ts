@@ -73,6 +73,18 @@ export function bringIn(view: View, point: Spot, box: Size, map: Size): View {
   return near ? keepInside({ s: view.s, x: view.x + box.w / 2 - at.x, y: view.y + box.h / 2 - at.y }, box, map) : view;
 }
 
+/** Taille de la carte dans la vue rapprochée d'un point, en pixels d'écran par pixel d'image. */
+const NEAR_SCALE = 1.5;
+
+/** Morceau de carte autour d'un point : taille et place de l'image dans le cadre, et place du point. */
+export function closeUp(point: Spot, box: Size, map: Size): Size & { x: number; y: number; at: { x: number; y: number } } {
+  const s = Math.max(NEAR_SCALE, box.w / map.w, box.h / map.h);
+  const [w, h] = [map.w * s, map.h * s];
+  const x = between(box.w / 2 - point.x * w, box.w - w, 0);
+  const y = between(box.h / 2 - point.y * h, box.h - h, 0);
+  return { w, h, x, y, at: { x: x + point.x * w, y: y + point.y * h } };
+}
+
 export interface CategoryCount {
   key: string;
   name: string;

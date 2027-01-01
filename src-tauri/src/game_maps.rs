@@ -338,6 +338,51 @@ pub async fn set_map_found(app: AppHandle, id: String, points: Vec<String>, valu
     .await
 }
 
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub enum MapHelp {
+    Photos,
+    Video,
+}
+
+/// Recherche dans le navigateur, avec les noms anglais : ce sont eux qui donnent le plus de résultats.
+fn help_url(target: MapHelp, title: &str, file: &File, point: &str) -> Option<String> {
+    let p = file.points.iter().find(|p| p.id == point)?;
+    let kind = file.categories.iter().find(|c| c.key == p.category).map(|c| c.name.en.as_str());
+    let zone = file.zones.get(&p.zone).map(|z| z.name.en.as_str());
+    let mut words = vec![title];
+    for word in [Some(p.name.en.as_str()), kind, zone, Some("location")].into_iter().flatten() {
+        if !words.iter().any(|w| w.to_lowercase().contains(&word.to_lowercase())) {
+            words.push(word);
+        }
+    }
+    let query = words.join(" ");
+    let (base, key) = match target {
+        MapHelp::Photos => (crate::achievement_guides::WEB_SEARCH, "q"),
+        MapHelp::Video => (crate::achievement_guides::VIDEO_SEARCH, "search_query"),
+    };
+    let mut url = url::Url::parse(base).ok()?;
+    url.query_pairs_mut().append_pair(key, &query);
+    if target == MapHelp::Photos {
+        url.query_pairs_mut().append_pair("iax", "images").append_pair("ia", "images");
+    }
+    Some(url.into())
+}
+
+/// Le front n'envoie que l'id du jeu et celui du point : l'adresse se construit ici.
+#[tauri::command]
+pub async fn open_map_help(app: AppHandle, id: String, point: String, target: MapHelp) -> Result<(), String> {
+    blocking(move || {
+        let game = crate::find_game(&app.state::<AppState>(), &id)?;
+        let url = source_of(&game)
+            .and_then(file_of)
+            .and_then(|file| help_url(target, &game.title, &file, &point))
+            .ok_or_else(|| tr!("Ce point n'est pas sur la carte de ce jeu.", "This point isn't on this game's map."))?;
+        crate::achievement_guides::open(&app, url)
+    })
+    .await
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -418,6 +463,21 @@ mod tests {
         assert_eq!(found, Found::from([point.clone()]), "rien de coché quand un point est refusé");
         tick(&mut found, &file, vec![point], false).unwrap();
         assert!(found.is_empty());
+    }
+
+    #[test]
+    fn la_recherche_ne_vise_que_duckduckgo_et_youtube() {
+        let mut file = file_of(SILKSONG).unwrap();
+        let id = file.points[0].id.clone();
+        file.points[0].name.en = "Chest & key?q=#1".into();
+        let photos = help_url(MapHelp::Photos, "Jeu &ia=web", &file, &id).unwrap();
+        assert!(photos.starts_with("https://duckduckgo.com/?q=Jeu+%26ia%3Dweb+Chest+%26+key%3Fq%3D%231+"), "{photos}");
+        assert!(photos.ends_with("+location&iax=images&ia=images"), "{photos}");
+        let video = help_url(MapHelp::Video, "Silksong", &file, &id).unwrap();
+        assert!(video.starts_with("https://www.youtube.com/results?search_query=Silksong+Chest"), "{video}");
+        for unknown in ["00000000", "https://example.com", ""] {
+            assert_eq!(help_url(MapHelp::Photos, "Silksong", &file, unknown), None);
+        }
     }
 
     #[test]
