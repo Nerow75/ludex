@@ -52,6 +52,7 @@ mod launch_args;
 mod library;
 mod local_owned;
 mod logfile;
+mod map_saves;
 mod metadata;
 mod net;
 mod recap;
@@ -3646,6 +3647,7 @@ pub fn run() {
             game_maps::game_map,
             game_maps::set_map_found,
             game_maps::open_map_help,
+            map_saves::map_save,
             achievement_marks::achievement_marks,
             achievement_marks::set_achievement_done,
             achievement_marks::set_achievement_note,

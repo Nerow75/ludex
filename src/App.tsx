@@ -198,7 +198,7 @@ import {
 import { FAKE_GAMES, withFakeGames } from "./lib/fake";
 import { revealScroll } from "./lib/virtual";
 import { InlineInput } from "./components/InlineInput";
-import { DownloadIcon, GridIcon, GridLargeIcon, GridSmallIcon, ListIcon, PencilIcon, PlusIcon, RefreshIcon, SearchIcon, SlidersIcon, SortWayIcon, SparkIcon, TrashIcon } from "./components/Icons";
+import { DownloadIcon, EyeOffIcon, GridIcon, GridLargeIcon, GridSmallIcon, ListIcon, PencilIcon, PlusIcon, RefreshIcon, SearchIcon, SlidersIcon, SortWayIcon, SparkIcon, StarIcon, TrashIcon } from "./components/Icons";
 import { PageHead, PageTools, PageToolsSlot } from "./components/PageHead";
 import { AddGames } from "./components/AddGames";
 import { ReportDialog } from "./components/ReportDialog";
@@ -374,6 +374,7 @@ export default function App() {
   const toastLive = useRef<{ toast: Toast | null; ms: number }>({ toast: null, ms: 0 });
   const searchRef = useRef<HTMLInputElement>(null);
   const scrollRef = useRef<HTMLElement>(null);
+  const placeRef = useRef<HTMLDivElement>(null);
   /** Mode canapé (plein écran, pour la TV), retenu : Ludex se rouvre ainsi s'il a été quitté ainsi. */
   const [couch, setCouch] = useState(() => remembered(COUCH_KEY, COUCH_VALUES, "off") === "on");
   const couchOpen = useRef(false);
@@ -1708,11 +1709,13 @@ export default function App() {
   // droite. Gauche depuis la première colonne (ou depuis une section à elle) entre dans la barre ;
   // dans la barre, haut et bas changent de section, droite ou Entrée (A) reviennent au contenu.
   const sideItems = () => [...document.querySelectorAll<HTMLElement>(".side__item")];
+  const screenItems = () => [...document.querySelectorAll<HTMLElement>(".side__screen")];
   const inSidebar = () => !!document.activeElement?.closest(".side");
   const focusSidebar = () => sideItems().find((b) => b.getAttribute("aria-current") === "page")?.focus();
-  const navItems = (pad = false) => [...(scrollRef.current?.querySelectorAll<HTMLElement>(pad ? "[data-nav], [data-nav-pad]" : "[data-nav]") ?? [])].filter((el) => el.offsetParent !== null && !el.matches(":disabled"));
+  const inPage = (selector: string) => [placeRef.current, scrollRef.current].flatMap((zone) => [...(zone?.querySelectorAll<HTMLElement>(selector) ?? [])]);
+  const navItems = (pad = false) => inPage(pad ? "[data-nav], [data-nav-pad]" : "[data-nav]").filter((el) => el.offsetParent !== null && !el.matches(":disabled"));
   const toolItems = (pad: boolean) =>
-    [...(scrollRef.current?.querySelectorAll<HTMLElement>(`[data-tools] button${pad ? ", [data-tools] select" : ""}`) ?? [])].filter(
+    inPage(`[data-tools] button${pad ? ", [data-tools] select" : ""}`).filter(
       (el) => el.offsetParent !== null && el.tabIndex >= 0 && !el.matches(":disabled") && !el.closest(".fmenu__panel"),
     );
   const inTools = () => !!document.activeElement?.closest("[data-tools]");
@@ -1727,7 +1730,7 @@ export default function App() {
     if (s.fiche) return focusFiche();
     if (s.custom) {
       const items = navItems();
-      (items.find((el) => !el.closest(".page-head")) ?? items[0])?.focus();
+      (items.find((el) => !el.closest(".page-head, .page-tools")) ?? items[0])?.focus();
     }
     else if (s.selected) focusCard(s.selected.id);
     else (document.activeElement as HTMLElement | null)?.blur(); // grille vide : la barre rend la main
@@ -1751,10 +1754,24 @@ export default function App() {
   const stepSidebar = (delta: number) => {
     const items = sideItems();
     if (!items.length) return;
-    const i = items.indexOf(document.activeElement as HTMLElement);
+    const at = document.activeElement?.closest("li")?.querySelector<HTMLElement>(".side__item") ?? (document.activeElement as HTMLElement);
+    const i = items.indexOf(at);
     const next = items[(i < 0 ? 0 : i + delta + items.length) % items.length];
     next.focus();
     if (next.dataset.section) live.current.goTo(next.dataset.section);
+  };
+
+  const stepScreens = (dir: Direction) => {
+    const screens = screenItems();
+    const at = document.activeElement as HTMLElement;
+    const inside = screens.includes(at);
+    if (!inside && (dir !== "down" || at.getAttribute("aria-current") !== "page" || !at.closest("li")?.contains(screens[0] ?? null))) return false;
+    const next = inside ? spatialNext(screens, at, dir) : screens.find((b) => b.hasAttribute("aria-current")) ?? screens[0];
+    if (next) {
+      next.focus();
+      live.current.goTo(next.dataset.screen!);
+    } else if (dir === "up") focusSidebar();
+    return !!next || dir === "up";
   };
 
   const scrollOn = (page: HTMLElement, dir: Direction) => {
@@ -1792,14 +1809,17 @@ export default function App() {
       return;
     }
     if (inSidebar()) {
+      if (stepScreens(dir)) return;
       if (dir === "right") focusContent();
       else if (dir !== "left") stepSidebar(dir === "down" ? 1 : -1);
     } else if (live.current.custom) {
-      const items = navItems(pad);
       const current = document.activeElement as HTMLElement;
       const page = scrollRef.current!;
+      const within = page.contains(current);
+      // Page descendue : la flèche du haut remonte la page avant d'aller aux onglets, toujours à l'écran.
+      const items = navItems(pad).filter((el) => dir !== "up" || !within || page.scrollTop <= 1 || page.contains(el));
       const i = items.indexOf(current);
-      if (i >= 0 && scrollBack(page, current, dir)) return;
+      if (within && scrollBack(page, current, dir)) return;
       // Écran en rangées (« Pour toi ») : l'élément voisin à l'écran ; à gauche du premier, la barre.
       if (i >= 0 && current.closest("[data-nav-2d]")) {
         const next = shownTab(spatialNext(items, current, dir), current, dir);
@@ -1901,7 +1921,7 @@ export default function App() {
       // Une section à elle (Historique…) n'a pas de jeu sélectionné visible : Entrée, Espace et Ctrl+D n'y agissent pas.
       const game = s.fiche ?? (s.custom ? null : s.selected);
       const onGame = !!game && (target === document.body || target.matches(".card__hit, .tile__hit, .lrow__hit"));
-      const onNav = target === document.body || target.matches(".card__hit, .tile__hit, .lrow__hit, .side__item, [data-nav], [data-tools] button");
+      const onNav = target === document.body || target.matches(".card__hit, .tile__hit, .lrow__hit, .side__item, .side__screen, [data-nav], [data-tools] button");
       const ctrl = e.ctrlKey || e.metaKey;
       const key = e.key;
       // Liste déroulante (tag, ambiance, genre, tri) : ses touches lui reviennent, sauf les raccourcis avec Ctrl et F5.
@@ -1971,7 +1991,7 @@ export default function App() {
       } else if (key.length === 1 && key !== " " && !ctrl && !e.altKey) {
         // Taper n'importe où commence une recherche : le caractère arrive dans le champ.
         searchRef.current?.focus();
-      } else if (key === "Enter" && target.matches(".side__item")) {
+      } else if (key === "Enter" && target.matches(".side__item, .side__screen")) {
         // Entrée dans la barre : ouvre la section et passe à son contenu ; sur une catégorie, l'ouvre ou la ferme.
         e.preventDefault();
         target.click();
@@ -2418,6 +2438,65 @@ export default function App() {
       </div>
     </div>
   );
+  const libraryHead = !!scan && !emptyLibrary && !custom && !tabbed;
+  const head = tabbed && screen && view.screens && view.foot
+    ? <PageHead title={view.label} screens={view.screens} active={screen.id} counts={tabCounts} onSelect={goTo} />
+    : libraryHead ? (
+      <>
+        {renamingCollection && mineCollection && !query ? (
+          <InlineInput
+            className="bar__rename"
+            initial={mineCollection.name}
+            maxLength={MAX_COLLECTION_NAME}
+            label={t.app.bar.renameLabel(mineCollection.name)}
+            onSubmit={(name) => renameCol(mineCollection.id, name)}
+            onDone={() => setRenamingCollection(false)}
+          />
+        ) : (
+          <h2 className="top__title" id="lib-title" title={view.collection?.kind === "steam" ? t.app.bar.steamCollection : undefined}>
+            {query ? t.app.bar.results : place.label}<span><span className="sr-only">, </span>{formatNumber(results.length)}</span>
+          </h2>
+        )}
+        {mineCollection && !query && (
+          confirmDelete ? (
+            <span className="bar__confirm" role="group" aria-label={t.app.bar.confirmDeleteLabel}>
+              {t.app.bar.confirmDelete(mineCollection.name)}
+              <button type="button" className="btn-ghost btn-ghost--danger" onClick={() => deleteCol(mineCollection.id, mineCollection.name)}>{t.app.bar.delete}</button>
+              <button type="button" className="btn-ghost" onClick={() => setConfirmDelete(false)}>{t.app.bar.keep}</button>
+            </span>
+          ) : (
+            <span className="bar__tools">
+              {mineRules ? (
+                <button
+                  type="button"
+                  className="btn-icon btn-icon--small"
+                  aria-label={t.app.smart.edit}
+                  title={t.app.smart.edit}
+                  onClick={() => editSmart({ id: mineCollection.id, name: mineCollection.name, rules: mineRules })}
+                >
+                  <PencilIcon />
+                </button>
+              ) : (
+                <button
+                  type="button"
+                  className="btn-icon btn-icon--small"
+                  aria-label={t.app.bar.renameCollection}
+                  title={t.app.bar.renameCollection}
+                  onMouseDown={(e) => renamingCollection && e.preventDefault()}
+                  onClick={() => setRenamingCollection((r) => !r)}
+                >
+                  <PencilIcon />
+                </button>
+              )}
+              <button type="button" className="btn-icon btn-icon--small" aria-label={t.app.bar.deleteCollection} title={t.app.bar.deleteCollection} onClick={() => setConfirmDelete(true)}>
+                <TrashIcon />
+              </button>
+            </span>
+          )
+        )}
+        {query && <span className="search__go">{selected ? <><kbd>{t.app.key.enter}</kbd> {t.app.hint.launches} <b>{selected.title}</b></> : places.length ? <><kbd>{t.app.key.enter}</kbd> {t.app.places.opens} <b>{places[0].label}</b></> : t.app.hint.noMatch}</span>}
+      </>
+    ) : <h2 className="sr-only">{tabbed && screen ? screen.label : view.label}</h2>;
   /** Écran de premier lancement fermé : il ne reviendra plus, puis `then` (section à ouvrir). */
   const closeWelcome = (then: () => void) => {
     setWelcomeInfo(null);
@@ -2446,6 +2525,8 @@ export default function App() {
         settingsActive={view.id === SETTINGS_ID}
         onSettings={() => goTo(SETTINGS_ID)}
         faces={faces}
+        screen={scan && screen ? screen.id : null}
+        counts={tabCounts}
         profile={profile}
         onProfile={() => setEditingProfile(true)}
         onCouch={() => setCouchMode(true)}
@@ -2478,12 +2559,11 @@ export default function App() {
               spellCheck={false}
               autoComplete="off"
             />
-            {!query
-              ? <><kbd>Ctrl</kbd><kbd>K</kbd></>
-              : scan && <span className="search__go">{selected ? <><kbd>{t.app.key.enter}</kbd> {t.app.hint.launches} <b>{selected.title}</b></> : places.length ? <><kbd>{t.app.key.enter}</kbd> {t.app.places.opens} <b>{places[0].label}</b></> : t.app.hint.noMatch}</span>}
+            {!query && <><kbd>Ctrl</kbd><kbd>K</kbd></>}
           </label>
           {ideas && ideaCount > 0 && <SearchIdeas ideas={ideas} active={idea} known={mindOf(cards).taste.known} onActive={setIdea} onGame={openIdea} onPhrase={tryPhrase} />}
         </div>
+        <div className="top__place" ref={placeRef} inert={covered} data-tauri-drag-region>{head}</div>
         <div className="top__tools">
           {update && (
             <button
@@ -2513,7 +2593,7 @@ export default function App() {
         </div>
       </header>
       <p className="sr-only" aria-live="polite" aria-atomic="true">{announce}</p>
-      <main className={`scroll ${covered ? "is-covered" : ""}`} ref={scrollRef} inert={covered}>
+      <main className={`scroll ${custom ? "is-screen" : ""} ${covered ? "is-covered" : ""}`} ref={scrollRef} inert={covered}>
         {scanError && <p className="notice notice--error" role="alert">{t.app.scanFailed(scanError)}</p>}
         {errors.map((s) => (
           <p key={s.platform} className="notice notice--error" role="alert">{t.app.sourceError(PLATFORM_LABEL[s.platform], s.error ?? "")}</p>
@@ -2557,7 +2637,7 @@ export default function App() {
         )}
 
         <PageToolsSlot value={toolsSlot}>
-        {tabbed && screen && view.screens && <PageHead title={view.label} screens={view.screens} active={screen.id} counts={tabCounts} onSelect={goTo} onSlot={setToolsSlot} />}
+        <div className="page-tools" ref={setToolsSlot} data-nav-2d />
         {custom && (showsWithoutGames || (scan && !emptyLibrary)) && render?.(sectionContext)}
 
         {scan && !emptyLibrary && !custom && (
@@ -2574,75 +2654,22 @@ export default function App() {
                 onCancel={closeDraft}
               />
             )}
-            {tabbed ? <PageTools>{options}</PageTools> : (
-            <div className="bar">
-              {renamingCollection && mineCollection && !query ? (
-                <InlineInput
-                  className="bar__rename"
-                  initial={mineCollection.name}
-                  maxLength={MAX_COLLECTION_NAME}
-                  label={t.app.bar.renameLabel(mineCollection.name)}
-                  onSubmit={(name) => renameCol(mineCollection.id, name)}
-                  onDone={() => setRenamingCollection(false)}
-                />
-              ) : (
-                <h2 id="lib-title" title={view.collection?.kind === "steam" ? t.app.bar.steamCollection : undefined}>
-                  {query ? t.app.bar.results : place.label}<span><span className="sr-only">, </span>{formatNumber(results.length)}</span>
-                </h2>
-              )}
-              {mineCollection && !query && (
-                confirmDelete ? (
-                  <span className="bar__confirm" role="group" aria-label={t.app.bar.confirmDeleteLabel}>
-                    {t.app.bar.confirmDelete(mineCollection.name)}
-                    <button type="button" className="btn-ghost btn-ghost--danger" onClick={() => deleteCol(mineCollection.id, mineCollection.name)}>{t.app.bar.delete}</button>
-                    <button type="button" className="btn-ghost" onClick={() => setConfirmDelete(false)}>{t.app.bar.keep}</button>
-                  </span>
-                ) : (
-                  <span className="bar__tools">
-                    {mineRules ? (
-                      <button
-                        type="button"
-                        className="btn-icon btn-icon--small"
-                        aria-label={t.app.smart.edit}
-                        title={t.app.smart.edit}
-                        onClick={() => editSmart({ id: mineCollection.id, name: mineCollection.name, rules: mineRules })}
-                      >
-                        <PencilIcon />
-                      </button>
-                    ) : (
-                      <button
-                        type="button"
-                        className="btn-icon btn-icon--small"
-                        aria-label={t.app.bar.renameCollection}
-                        title={t.app.bar.renameCollection}
-                        onMouseDown={(e) => renamingCollection && e.preventDefault()}
-                        onClick={() => setRenamingCollection((r) => !r)}
-                      >
-                        <PencilIcon />
-                      </button>
-                    )}
-                    <button type="button" className="btn-icon btn-icon--small" aria-label={t.app.bar.deleteCollection} title={t.app.bar.deleteCollection} onClick={() => setConfirmDelete(true)}>
-                      <TrashIcon />
-                    </button>
-                  </span>
-                )
-              )}
-              {options}
-            </div>
-            )}
+            {draft && !query && <PageTools>{options}</PageTools>}
             {!draft && (
               <div className="filters" data-tools>
                 <FilterRow
+                  none="all"
                   label={t.app.bar.filters}
                   active={activeFilter}
                   onPick={changeFilter}
-                  items={filters.map((f) => ({
+                  items={filters.filter((f) => f !== "all").map((f) => ({
                     id: f,
                     label: filterLabel(f),
                     count: formatNumber(count(f)),
-                    icon: f in PLATFORM_LABEL ? <LauncherIcon platform={f as Platform} /> : undefined,
+                    icon: f in PLATFORM_LABEL ? <LauncherIcon platform={f as Platform} /> : f === "favorites" ? <StarIcon /> : <EyeOffIcon />,
                   }))}
                 />
+                {options}
                 <FilterMenu
                   statuses={statuses}
                   notStatuses={notStatuses}

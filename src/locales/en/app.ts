@@ -158,6 +158,7 @@ export default {
     sizes: { small: "Small covers", medium: "Medium covers", large: "Large covers" },
     more: (n: number) => `+ ${enNum(n)}`,
     moreLabel: "Other launchers",
+    allLaunchers: "Back to all launchers",
     letters: "Jump to a letter",
     letter: (letter: string) => (letter === "#" ? "Numbers and symbols" : `Letter ${letter}`),
     list: "List",

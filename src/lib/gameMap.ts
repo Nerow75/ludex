@@ -1,4 +1,4 @@
-import type { GameMap, MapPoint } from "./api";
+import type { GameMap, MapPoint, MapSave } from "./api";
 
 export interface Size {
   w: number;
@@ -134,6 +134,15 @@ export function withFound(found: ReadonlySet<string>, points: readonly string[],
   for (const p of points) value ? next.add(p) : next.delete(p);
   return next;
 }
+
+/** Choix gardé pour ne pas utiliser la sauvegarde. */
+export const NO_SAVE = "off";
+
+/** Ce qu'on retient d'une partie choisie : rien pour la plus récente, la carte suivra alors la prochaine commencée. */
+export const keptSlot = (save: MapSave, slot: string) => (slot === save.slots.find((s) => s.readable)?.key ? "" : slot);
+
+/** Lecture identique à la précédente : on garde l'ancienne, pour ne rien redessiner. */
+export const freshSave = (before: MapSave | null, now: MapSave | null) => (JSON.stringify(before) === JSON.stringify(now) ? before : now);
 
 export interface PlanCount {
   key: string;

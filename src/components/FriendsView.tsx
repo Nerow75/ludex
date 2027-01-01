@@ -91,24 +91,13 @@ export function FriendsView({ games, openGame, showUndo }: SectionContext) {
 
   return (
     <section className="friends" aria-label={tx.title}>
-      <div className="bar">
-        <h2>
-          {tx.title}
-          {friends.length > 0 && !online && (
-            <span>
-              <span className="sr-only">, </span>
-              {friends.length}
-            </span>
-          )}
-        </h2>
-        {friends.length > 0 && !online && <div className="friends__acts">{actions}</div>}
-      </div>
-      {hub?.available && (
+      {(hub?.available || (friends.length > 0 && !online)) && (
         <div className="friends__bar">
-          <div className="seg" role="group" aria-label={t.activity.hub.tabs.label}>
+          {hub?.available && <div className="seg" role="group" aria-label={t.activity.hub.tabs.label}>
             <button type="button" data-nav aria-pressed={online} onClick={() => setTab("online")}>{t.activity.hub.tabs.online}</button>
             <button type="button" data-nav aria-pressed={!online} onClick={() => setTab("cards")}>{t.activity.hub.tabs.cards}</button>
-          </div>
+          </div>}
+          {friends.length > 0 && !online && <div className="friends__acts">{actions}</div>}
         </div>
       )}
       {online && <HubView hub={hub} onHub={setHub} games={games} openGame={openGame} />}

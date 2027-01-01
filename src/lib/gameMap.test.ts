@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import type { GameMap } from "./api";
-import { askedBy, bringIn, closeUp, countCategories, countPlans, crowded, fit, isShown, keepInside, kindOf, placeOf, startCategories, startPlan, withFound, ZOOM_MAX, zoomAt, zoomMin } from "./gameMap";
+import type { GameMap, MapSave } from "./api";
+import { askedBy, bringIn, closeUp, countCategories, countPlans, crowded, fit, freshSave, isShown, keepInside, keptSlot, kindOf, placeOf, startCategories, startPlan, withFound, ZOOM_MAX, zoomAt, zoomMin } from "./gameMap";
 
 const world = { w: 4000, h: 2000 };
 const box = { w: 800, h: 600 };
@@ -162,5 +162,23 @@ describe("vue rapprochée d'un point", () => {
   it("agrandit une petite carte jusqu'à remplir le cadre", () => {
     const small = closeUp({ x: 0.5, y: 0.5 }, near, { w: 60, h: 100 });
     expect([small.w, small.h]).toEqual([240, 400]);
+  });
+});
+
+describe("carte cochée par la sauvegarde", () => {
+  const slot = (key: string, readable = true) => ({ key, number: 1, name: null, modified: 1, minutes: null, percent: null, readable });
+  const save: MapSave = { slots: [slot("abimee", false), slot("neuve"), slot("vieille")], slot: "neuve", found: ["a"] };
+
+  it("choisir la partie la plus récente, c'est suivre aussi la prochaine", () => {
+    expect(keptSlot(save, "neuve")).toBe("");
+    expect(keptSlot(save, "vieille")).toBe("vieille");
+    expect(keptSlot(save, "abimee")).toBe("abimee");
+  });
+
+  it("garde l'ancienne lecture quand rien n'a changé", () => {
+    expect(freshSave(save, structuredClone(save))).toBe(save);
+    const now = { ...save, found: ["a", "b"] };
+    expect(freshSave(save, now)).toBe(now);
+    expect(freshSave(save, null)).toBeNull();
   });
 });

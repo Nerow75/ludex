@@ -663,6 +663,24 @@ export interface MapPoint {
 }
 export const gameMap = (id: string) => invoke<GameMap | null>("game_map", { id });
 export const setMapFound = (id: string, points: string[], value: boolean) => invoke<void>("set_map_found", { id, points, value });
+/** Une partie du jeu trouvée sur ce PC. `modified` en millisecondes ; `readable` faux : Ludex n'a pas su l'ouvrir. */
+export interface MapSlot {
+  key: string;
+  number: number | null;
+  name: string | null;
+  modified: number;
+  minutes: number | null;
+  percent: number | null;
+  readable: boolean;
+}
+/** `found` : les points déjà ramassés dans la partie `slot`. */
+export interface MapSave {
+  slots: MapSlot[];
+  slot: string;
+  found: string[];
+}
+/** `null` : sauvegarde absente, ou d'un jeu que Ludex ne sait pas lire. Sans `slot`, la partie la plus récente. */
+export const mapSave = (id: string, slot: string | null) => invoke<MapSave | null>("map_save", { id, slot });
 export type MapHelp = "photos" | "video";
 /** Recherche construite par Rust d'après le point : aucune adresse ne part d'ici. */
 export const openMapHelp = (id: string, point: string, target: MapHelp) => invoke<void>("open_map_help", { id, point, target });
