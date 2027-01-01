@@ -2,6 +2,7 @@ import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, typ
 import { gameMap, mapSave, openMapHelp, setMapFound, type Game, type GameMap as MapData, type MapHelp, type MapPoint, type MapSave } from "../lib/api";
 import { formatPlaytime, relativeTime } from "../lib/format";
 import { askedBy, bringIn, closeUp, countCategories, countPlans, crowded, fit, freshSave, kindOf, isShown, keepInside, keptSlot, NO_SAVE, placeOf, startCategories, startPlan, withFound, ZOOM_STEP, zoomAt, type PlanCount, type View } from "../lib/gameMap";
+import { reducedMotion } from "../lib/accessibility";
 import { t } from "../lib/i18n";
 import { remember, rememberedText } from "../lib/library";
 import { mapImage, THIN_LINES } from "../maps";
@@ -181,6 +182,7 @@ function MapCanvas({ state: { map, found, saved, tick, look }, title, plan, poin
   const view = useRef<View | null>(null);
   const box = useRef({ w: 0, h: 0 });
   const drawn = useRef<object | null>(null);
+  const glide = useRef<Animation | null>(null);
   const moved = useRef(false);
   const drag = useRef<{ x: number; y: number; from: View; on: boolean } | null>(null);
   const pressing = useRef(false);
@@ -200,18 +202,22 @@ function MapCanvas({ state: { map, found, saved, tick, look }, title, plan, poin
   const apply = (next: View, smooth = false) => {
     const el = host.current;
     if (!el) return;
-    const zoomed = view.current?.s !== next.s || drawn.current !== world;
+    const sheet = layer.current!;
+    const before = view.current;
+    const from = smooth && before && !reducedMotion() ? getComputedStyle(sheet) : null;
+    const start = from && { translate: from.translate, scale: String((parseFloat(from.scale) || 1) * (before!.s / next.s)) };
+    const zoomed = before?.s !== next.s || drawn.current !== world;
     drawn.current = world;
     view.current = next;
-    el.classList.toggle("is-smooth", smooth);
     el.classList.toggle("is-far", next.s < 0.3);
-    const sheet = layer.current!;
     sheet.style.translate = `${next.x}px ${next.y}px`;
     if (zoomed) {
       sheet.style.setProperty("--ms", String(next.s));
       sheet.style.setProperty("--mw", `${world.w * next.s}px`);
       sheet.style.setProperty("--mh", `${world.h * next.s}px`);
     }
+    glide.current?.cancel();
+    glide.current = start && sheet.animate([start, { translate: sheet.style.translate, scale: "1" }], { duration: parseFloat(from!.getPropertyValue("--lx-dur-4")), easing: from!.getPropertyValue("--lx-ease").trim() });
     // Un point hors de la carte ne doit être atteint ni par les flèches, ni par la manette.
     let inside = 0;
     for (const mark of marks.current) {
