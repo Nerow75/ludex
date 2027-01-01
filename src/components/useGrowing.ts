@@ -12,7 +12,7 @@ export function useGrowing(total: number, step = STEP, cell?: Cell): { shown: nu
   useEffect(() => {
     const el = more.current;
     if (!el || !left) return;
-    const observer = new IntersectionObserver((entries) => entries.some((e) => e.isIntersecting) && startTransition(() => setLimit((n) => n + step)), {
+    const observer = new IntersectionObserver((entries) => entries.some((e) => e.isIntersecting) && startTransition(() => setLimit((n) => (n < step ? step : n + step))), {
       root: el.closest(".scroll"),
       rootMargin: AHEAD,
     });

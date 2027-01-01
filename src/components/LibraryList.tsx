@@ -7,7 +7,7 @@ import { virtualDisabled } from "../lib/fake";
 import { achievementPercent, isAscending, SORT_LABEL, sortWay, storyMinutes, type Sort } from "../lib/library";
 import { isPicked, type Picks } from "../lib/picks";
 import { formatScore, scoreOf } from "../lib/review";
-import { listKey, VIRTUAL_MIN } from "../lib/virtual";
+import { VIRTUAL_MIN } from "../lib/virtual";
 import { ambientStyle } from "../lib/color";
 import { rowLabel } from "../lib/a11y";
 import { Cover } from "./Cover";
@@ -69,7 +69,8 @@ export function LibraryList({ games, selectedId, picks, ambient, sort, reversed,
     keep: index,
     estimate: ROW_H,
     item: ":scope > .lrow",
-    list: listKey(ids),
+    ids,
+    perRow: 1,
   });
   const row = (g: Game) => (
     <ListRow key={cardKey(g)} game={g} selected={g.id === selectedId} picked={picks && isPicked(picks, g)} ambient={g.id === selectedId ? ambient : null} playing={playing.has(g.id)} onSelect={onSelect} onPlay={onPlay} onMenu={onMenu} />

@@ -1,6 +1,6 @@
 import { startTransition, useCallback, useEffect, useLayoutEffect, useRef, useState, type RefObject } from "react";
 import { flushSync } from "react-dom";
-import { covers, nextRange, onScreen, plan, rowTop, type Rows, type Segment } from "../lib/virtual";
+import { covers, mostlyNew, nextRange, onScreen, plan, rowTop, type Rows, type Segment } from "../lib/virtual";
 
 interface Options {
   /** Virtualisation active (au-delà de `VIRTUAL_MIN` jeux) ; sinon `null` : tout est rendu. */
@@ -13,8 +13,9 @@ interface Options {
   estimate: number;
   /** Sélecteur d'une rangée rendue, enfant direct du conteneur (`:scope > .card`). */
   item: string;
-  /** Change quand la liste montrée change : seules les rangées à l'écran sont alors rendues tout de suite. */
-  list: string;
+  /** Éléments de la liste, dans l'ordre, et combien par rangée. */
+  ids: readonly string[];
+  perRow: number;
 }
 
 interface Layout {
@@ -23,6 +24,9 @@ interface Layout {
   origin: number;
   view: number;
 }
+
+/** Écart de hauteur à partir duquel c'est une autre taille de jaquette, pas la fenêtre qu'on étire. */
+const RESIZED = 0.15;
 
 /** Dernières mesures par sorte de rangée : une page rouverte tombe juste dès son premier rendu. */
 const layouts = new Map<string, Layout>();
@@ -50,7 +54,7 @@ export function useVirtualRows(ref: RefObject<HTMLElement | null>, o: Options): 
   const [size, setSize] = useState(known?.size ?? 0);
   const [gap, setGap] = useState(known?.gap ?? 0);
   const [range, setRange] = useState<[number, number]>(() => (known ? onScreen({ count: o.count, size: known.size, gap: known.gap }, -known.origin, known.view) : [0, 0]));
-  const [list, setList] = useState(o.list);
+  const [last, setLast] = useState({ ids: o.ids, estimate: o.estimate, perRow: o.perRow });
   const shown = useRef(range);
   /** Haut de la rangée 0 dans le contenu de l'ancêtre qui défile. */
   const origin = useRef(known?.origin ?? 0);
@@ -62,10 +66,18 @@ export function useVirtualRows(ref: RefObject<HTMLElement | null>, o: Options): 
     size: size || o.estimate,
     gap,
   };
-  if (list !== o.list) {
-    setList(o.list);
+  if (last.ids !== o.ids || last.estimate !== o.estimate || last.perRow !== o.perRow) {
+    setLast({ ids: o.ids, estimate: o.estimate, perRow: o.perRow });
+    const resized = Math.abs(o.estimate / last.estimate - 1) > RESIZED;
+    const part = (ids: readonly string[], perRow: number) => ids.slice(range[0] * perRow, (range[1] + 1) * perRow);
     const el = scroller.current;
-    if (el && o.enabled) setRange(onScreen(rows, el.scrollTop - origin.current, el.clientHeight));
+    if (el && o.enabled && (resized || mostlyNew(part(last.ids, last.perRow), part(o.ids, o.perRow)))) {
+      if (resized) {
+        rows.size = known?.size ?? o.estimate;
+        setSize(rows.size);
+      }
+      setRange(onScreen(rows, el.scrollTop - origin.current, el.clientHeight));
+    }
   }
   const segments = o.enabled ? plan(rows, range, o.keep >= 0 ? [o.keep] : []) : null;
   const live = useRef({ rows, segments, range, kind, o });

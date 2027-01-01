@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { covers, firstPage, listKey, nextRange, onScreen, plan, revealScroll, rowAt, rowEnd, rowsBetween, rowTop, totalHeight, type Rows, type Segment } from "./virtual";
+import { covers, firstPage, mostlyNew, nextRange, onScreen, plan, revealScroll, rowAt, rowEnd, rowsBetween, rowTop, totalHeight, type Rows, type Segment } from "./virtual";
 
 // Grille : rangées de 250 px séparées de 24 px (pas de 274 px).
 const grille: Rows = { count: 100, size: 250, gap: 24 };
@@ -208,15 +208,13 @@ describe("onScreen et covers", () => {
   });
 });
 
-describe("listKey", () => {
-  it("change avec le nombre de jeux, leur ordre ou leurs extrémités", () => {
-    const depart = listKey(["a", "b", "c", "d"]);
-    expect(listKey(["a", "b", "c", "d"])).toBe(depart);
-    expect(listKey(["a", "b", "c"])).not.toBe(depart);
-    expect(listKey(["d", "c", "b", "a"])).not.toBe(depart);
+describe("mostlyNew", () => {
+  it("distingue une autre liste de la même à peine filtrée", () => {
+    expect(mostlyNew(["a", "b", "c", "d"], ["x", "y", "z", "a"])).toBe(true);
+    expect(mostlyNew(["a", "b", "c", "d"], ["a", "c", "d", "e"])).toBe(false);
   });
-  it("accepte une liste vide", () => {
-    expect(listKey([])).toBe(listKey([]));
+  it("ne voit rien de nouveau dans une liste vide", () => {
+    expect(mostlyNew(["a"], [])).toBe(false);
   });
 });
 

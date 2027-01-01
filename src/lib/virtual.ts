@@ -56,7 +56,11 @@ export function nextRange(rows: Rows, current: [number, number], top: number, vi
   return covers(current, needed) && current[0] >= wanted[0] - spare && current[1] <= wanted[1] + spare ? current : wanted;
 }
 
-export const listKey = (ids: readonly string[]): string => [ids.length, ids[0], ids[ids.length >> 1], ids[ids.length - 1]].join(" ");
+/** Vrai quand la plupart des éléments à montrer ne l'étaient pas déjà : autant ne créer d'abord que ceux à l'écran. */
+export function mostlyNew(before: readonly string[], now: readonly string[]): boolean {
+  const known = new Set(before);
+  return now.filter((id) => !known.has(id)).length > now.length / 2;
+}
 
 export interface Cell {
   width: number;

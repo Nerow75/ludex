@@ -4,7 +4,7 @@ import type { GogProgress } from "../lib/api";
 import { gogPercent, gogShortText, jobActive } from "../lib/gog";
 import { t } from "../lib/i18n";
 import { installLabel, storeName, type OwnedGame, type StoreFilter } from "../lib/notInstalled";
-import { listKey, VIRTUAL_MIN } from "../lib/virtual";
+import { VIRTUAL_MIN } from "../lib/virtual";
 import { DownloadIcon } from "./Icons";
 import { LauncherIcon } from "./LauncherIcon";
 import { useColumns } from "./LibraryGrid";
@@ -46,7 +46,8 @@ export function OwnedGrid({ games, filter, job, label, onInstall, handle }: Prop
     keep: index < 0 ? -1 : Math.floor(index / cols),
     estimate: Math.max(120, (tileWidth * 215) / 460 + TEXT_H),
     item: ":scope > .owned",
-    list: listKey(ids),
+    ids,
+    perRow: cols,
   });
 
   useImperativeHandle(handle, () => ({

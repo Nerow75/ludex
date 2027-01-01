@@ -4,7 +4,7 @@ import type { Game } from "../lib/api";
 import { virtualDisabled } from "../lib/fake";
 import type { CoverSize } from "../lib/library";
 import { isPicked, type Picks } from "../lib/picks";
-import { listKey, VIRTUAL_MIN } from "../lib/virtual";
+import { VIRTUAL_MIN } from "../lib/virtual";
 import { GameCard } from "./GameCard";
 import { useVirtualRows } from "./useVirtualRows";
 
@@ -70,7 +70,8 @@ export function LibraryGrid({ games, size, selectedId, picks, ambient, meta, pla
     keep: selRow,
     estimate: Math.max(200, cardWidth * 1.5 + TEXT_H),
     item: ":scope > .card",
-    list: listKey(ids),
+    ids,
+    perRow: cols,
   });
 
   const card = (g: Game) => (
