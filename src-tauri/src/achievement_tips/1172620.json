@@ -7,6 +7,38 @@
   },
   "tips": [
     {
+      "achievement": "8",
+      "tip": {"fr": "Les voyages se choisissent sur la table de ton navire. Laisse un équipier poser le sien, puis vote pour lui : le voyage démarre quand l'équipage est d'accord.", "en": "Voyages are picked at the table on your ship. Let a crewmate put theirs down, then vote for it: the voyage starts once the crew agrees."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sea-of-thieves-complete-guide-character-customization-voyages-trading-companies-animal-locations-and-more"}
+      ]
+    },
+    {
+      "achievement": "15",
+      "tip": {"fr": "Prends un voyage chez une compagnie, rapporte-lui le butin demandé et vends-le à son représentant. Le butin se vole tant qu'il n'est pas vendu : rentre vite au port.", "en": "Take a voyage from a company, bring back the loot it wants and sell it to its representative. Loot can be stolen until it's sold: head back to port quickly."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/143698/article/sea-of-thieves-how-to-level-up-company-reputation-promotions-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sea-of-thieves-complete-guide-character-customization-voyages-trading-companies-animal-locations-and-more"}
+      ]
+    },
+    {
+      "achievement": "16",
+      "tip": {"fr": "Les promotions ne sont pas automatiques : il faut les acheter au représentant de la compagnie quand ta réputation est assez haute. Ton niveau se lit dans le menu, à la page de la réputation.", "en": "Promotions aren't automatic: you buy them from the company's representative once your reputation is high enough. Your level shows in the menu, on the reputation page."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/pirate-legend-sea-of-thieves/"}
+      ]
+    },
+    {
+      "achievement": "22",
+      "tip": {"fr": "La charpentière se trouve près du quai des avant-postes. N'importe quel achat purement décoratif convient, pas besoin de viser une belle voile.", "en": "The Shipwright is near the dock on outposts. Any purely cosmetic purchase works, no need to aim for a fancy sail."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sea-of-thieves-complete-guide-character-customization-voyages-trading-companies-animal-locations-and-more"}
+      ]
+    },
+    {
       "achievement": "29",
       "tip": {"fr": "Il faut atteindre le niveau 50 auprès de trois compagnies de commerce. C'est très long : commence tôt et fais monter les trois.", "en": "You need level 50 with three trading companies. It takes very long: start early and raise all three."},
       "sources": [
@@ -23,11 +55,139 @@
       ]
     },
     {
+      "achievement": "38",
+      "tip": {"fr": "Repère sur la grande table de carte l'île dessinée sur ta carte au trésor, creuse à la croix, puis rapporte le coffre au Collectionneur d'or d'un avant-poste.", "en": "Use the large map table to find the island drawn on your treasure map, dig at the cross, then take the chest back to the Gold Hoarder on an outpost."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sea-of-thieves-complete-guide-character-customization-voyages-trading-companies-animal-locations-and-more"}
+      ]
+    },
+    {
+      "achievement": "39",
+      "tip": {"fr": "C'est un long travail : il faut enchaîner les voyages de cette compagnie jusqu'au niveau 50 et acheter chaque promotion en chemin. Le même effort dans trois compagnies ouvre aussi le titre de Pirate légendaire.", "en": "This is long work: chain that company's voyages up to level 50 and buy every promotion along the way. The same effort in three companies also opens the Pirate Legend title."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/pirate-legend-sea-of-thieves/"}
+      ]
+    },
+    {
+      "achievement": "40",
+      "tip": {"fr": "Choisis une prime simple : tu vas sur l'île indiquée, tu abats le capitaine squelette et tu rapportes son crâne à l'Ordre.", "en": "Pick a simple bounty: go to the island shown, take down the skeleton captain and bring its skull back to the Order."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/143618/article/sea-of-thieves-11-facts-you-should-know-before-setting-sail-beginners-guide/"}
+      ]
+    },
+    {
+      "achievement": "41",
+      "tip": {"fr": "C'est un long travail : il faut enchaîner les voyages de cette compagnie jusqu'au niveau 50 et acheter chaque promotion en chemin. Le même effort dans trois compagnies ouvre aussi le titre de Pirate légendaire.", "en": "This is long work: chain that company's voyages up to level 50 and buy every promotion along the way. The same effort in three companies also opens the Pirate Legend title."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/pirate-legend-sea-of-thieves/"}
+      ]
+    },
+    {
+      "achievement": "42",
+      "tip": {"fr": "Le voyage de la cargaison perdue convient bien : il ne demande pas de combat. Suis les oiseaux qui tournent au-dessus de l'eau, ils signalent les indices puis l'épave.", "en": "The lost shipment voyage is a good pick: it needs no fighting. Follow the birds circling above the water, they mark the clues and then the wreck."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/sea-of-thieves/merchant-alliance/lost-shipment-voyage-merchant-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-find-captains-key-sea-of-thieves/"}
+      ]
+    },
+    {
+      "achievement": "43",
+      "tip": {"fr": "C'est un long travail : il faut enchaîner les voyages de cette compagnie jusqu'au niveau 50 et acheter chaque promotion en chemin. Le même effort dans trois compagnies ouvre aussi le titre de Pirate légendaire.", "en": "This is long work: chain that company's voyages up to level 50 and buy every promotion along the way. The same effort in three companies also opens the Pirate Legend title."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/pirate-legend-sea-of-thieves/"}
+      ]
+    },
+    {
       "achievement": "107",
       "tip": {"fr": "Chaque flamme s'obtient en mourant d'une façon précise : relève ta lanterne avant de revenir à la vie. Il faut aussi trouver un crâne rituel à sacrifier.", "en": "Each flame comes from dying in a specific way: light your lantern before coming back to life. You also need to find a Ritual Skull to sacrifice."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/199899/article/sea-of-thieves-how-to-activate-the-fort-of-the-damned-event-best-loot-rep-gold-guide/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/ritual-skull-sea-of-thieves/"}
+      ]
+    },
+    {
+      "achievement": "108",
+      "tip": {"fr": "Pour ouvrir la forteresse, il faut six flammes de couleur et un crâne rituel. Chaque flamme se gagne en mourant d'une façon précise, puis en rallumant ta lanterne à bord du navire des morts.", "en": "To open the fort you need six coloured flames and a ritual skull. Each flame is earned by dying in a given way, then relighting your lantern aboard the ferry of the dead."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/199899/article/sea-of-thieves-how-to-activate-the-fort-of-the-damned-event-best-loot-rep-gold-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/ritual-skull-sea-of-thieves/"}
+      ]
+    },
+    {
+      "achievement": "109",
+      "tip": {"fr": "Le plus long est de réunir à chaque fois un crâne rituel : les navires squelettes peuvent en laisser. Viens en équipe et garde les six flammes prêtes avant d'y aller.", "en": "The slow part is finding a ritual skull each time: skeleton ships can drop them. Come as a crew and have the six flames ready before you go."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/199899/article/sea-of-thieves-how-to-activate-the-fort-of-the-damned-event-best-loot-rep-gold-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/ritual-skull-sea-of-thieves/"}
+      ]
+    },
+    {
+      "achievement": "165",
+      "tip": {"fr": "Trace la route entre l'île de départ et celle d'arrivée, puis suis-la en guettant les oiseaux : ils tournent au-dessus des débris qui cachent les indices. Change de route à chaque nouveau voyage.", "en": "Plot the route between the starting island and the destination, then follow it while watching for birds: they circle above the debris that holds the clues. Take a different route on each new voyage."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/sea-of-thieves/merchant-alliance/lost-shipment-voyage-merchant-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-find-captains-key-sea-of-thieves/"}
+      ]
+    },
+    {
+      "achievement": "205",
+      "tip": {"fr": "Il faut être à bord d'un navire acheté par un joueur, pas d'un navire ordinaire. Rejoins un ami qui a le sien : tu n'as pas besoin d'en posséder un.", "en": "You must be aboard a ship bought by a player, not a regular one. Join a friend who owns theirs: you don't need to own one."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/sea-of-thieves-how-to-buy-ships-prices-list/"}
+      ]
+    },
+    {
+      "achievement": "207",
+      "tip": {"fr": "Le journal est posé sur la table des voyages de chaque navire acheté par un joueur. Monte à bord d'un tel navire d'un autre équipage et ouvre-le.", "en": "The logbook sits on the voyage table of every ship bought by a player. Board such a ship from another crew and open it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/captains-logbook-sea-of-thieves-guide/"}
+      ]
+    },
+    {
+      "achievement": "208",
+      "tip": {"fr": "Les accessoires s'achètent chez la charpentière des avant-postes, et les hauts faits en débloquent de nouveaux. Pose-les ensuite le long des murs et des étagères de ton navire.", "en": "Trinkets are bought from the Shipwright on outposts, and commendations unlock new ones. Then place them along the walls and shelves of your ship."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/customize-ship-sea-of-thieves/"}
+      ]
+    },
+    {
+      "achievement": "209",
+      "tip": {"fr": "Achète les éléments chez la charpentière, équipe-les depuis son coffre, puis enregistre l'ensemble. Il faut être capitaine du navire.", "en": "Buy the parts from the Shipwright, equip them from her chest, then save the whole set. You must be the ship's captain."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/customize-ship-sea-of-thieves/"}
+      ]
+    },
+    {
+      "achievement": "210",
+      "tip": {"fr": "Le compteur est dans le journal du capitaine, sur la table des voyages : il affiche les jours passés en mer. Il monte à chaque jour du jeu, pas à chaque jour réel.", "en": "The counter is in the captain's logbook, on the voyage table: it shows the days spent at sea. It goes up with each in-game day, not each real one."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/captains-logbook-sea-of-thieves-guide/"}
+      ]
+    },
+    {
+      "achievement": "213",
+      "tip": {"fr": "Le navire s'achète depuis le menu principal, dans la partie « Mes navires », pas en jeu. Le moins cher est le sloop, autour de 250 000 pièces d'or.", "en": "The ship is bought from the main menu, in the “My Ships” section, not in game. The cheapest is the Sloop, around 250,000 gold."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/sea-of-thieves-how-to-buy-ships-prices-list/"}
+      ]
+    },
+    {
+      "achievement": "305",
+      "tip": {"fr": "Ce coffre pleure et remplit ta cale d'eau. Garde un équipier au seau pendant tout le trajet, et évite de faire cette traversée seul.", "en": "This chest cries and floods your hull. Keep a crewmate on the bucket for the whole trip, and avoid making this crossing alone."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sea-of-thieves-complete-guide-character-customization-voyages-trading-companies-animal-locations-and-more"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/sea-of-thieves-chest-of-sorrow/"}
       ]
     }
   ]

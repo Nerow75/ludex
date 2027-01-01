@@ -37,6 +37,14 @@
   },
   "tips": [
     {
+      "achievement": "Achievement_3",
+      "tip": {"fr": "Avance d'abord dans l'histoire, c'est elle qui rapporte le plus. Évite de tourner contre des ennemis bien plus faibles que toi : ils ne donnent presque plus d'expérience.", "en": "Push through the story first, it gives the most. Avoid grinding enemies far below your level: they give almost no experience."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/tips-to-level-up-fast-in-borderlands-3-how-to-reach-50/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/borderlands-3-guide-how-to-level-up-fast-and-gain-xp-quickly"}
+      ]
+    },
+    {
       "achievement": "Achievement_4",
       "tip": {"fr": "Finis d'abord l'histoire principale, puis bats en boucle les boss qui donnent le plus d'expérience. Un artefact avec un bonus d'expérience aide aussi.", "en": "Finish the main story first, then fight the bosses that give the most experience over and over. An artifact with an experience bonus also helps."},
       "sources": [
@@ -58,6 +66,14 @@
       "sources": [
         {"name": "S4G", "url": "https://space4games.com/de/games/borderlands-3-eridium-farmen/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/181016/article/borderlands-3-how-to-open-eridium-chests-smash-eridium-chunks/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_15",
+      "tip": {"fr": "Ce sont des arènes où tu affrontes des vagues d'ennemis. Viens avec une équipe solide : la recherche de joueurs permet d'y aller à quatre.", "en": "These are arenas where you fight waves of enemies. Bring a strong build: matchmaking lets you go in with four players."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/tips-to-level-up-fast-in-borderlands-3-how-to-reach-50/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/borderlands-3-guide-how-to-level-up-fast-and-gain-xp-quickly"}
       ]
     },
     {

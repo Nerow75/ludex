@@ -15,11 +15,60 @@
   },
   "tips": [
     {
+      "achievement": "ach_monster_hunter",
+      "tip": {"fr": "Ces chasses envoient contre une grosse bête. Fais-les dès qu'elles s'ouvrent : elles laissent souvent du matériel épique, utile pour la suite.", "en": "These hunts send you against a large beast. Do them as soon as they open: they often drop Epic gear, useful for what follows."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/220133/article/outriders-how-to-farm-infinite-epic-gear-early/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/outriders-guide-how-to-earn-scrap-and-level-up-quickly"}
+      ]
+    },
+    {
       "achievement": "ach_challenge_outer",
       "tip": {"fr": "Les expéditions s'ouvrent une fois l'histoire principale finie. Trois sont disponibles dès le départ, les autres se débloquent en progressant.", "en": "Expeditions open once the main story is finished. Three are available from the start, the others unlock as you progress."},
       "sources": [
         {"name": "GamingBolt", "url": "https://gamingbolt.com/outriders-guide-how-to-access-expeditions-and-climb-challenge-tiers"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/outriders-unlock-start-play-expeditions/"}
+      ]
+    },
+    {
+      "achievement": "ach_character_level_1",
+      "tip": {"fr": "Prends toutes les quêtes annexes que tu croises : elles rapportent beaucoup d'expérience. Si un combat te bloque, rejoue un passage déjà terminé depuis le menu de la partie pour gagner des niveaux.", "en": "Pick up every side quest you come across: they give a lot of experience. If a fight blocks you, replay a story point you already cleared from the lobby to gain levels."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-level-up-fast-outriders/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/outriders-guide-how-to-earn-scrap-and-level-up-quickly"}
+      ]
+    },
+    {
+      "achievement": "ach_character_level_2",
+      "tip": {"fr": "Le niveau 30 est le maximum. Enchaîne quêtes annexes, chasses et expéditions, et rejoue les passages d'histoire que tu termines vite. Un niveau de monde élevé rapporte plus, mais baisse-le si tu meurs sans cesse.", "en": "Level 30 is the cap. Chain side quests, hunts and expeditions, and replay the story points you clear fast. A high World Tier gives more, but lower it if you keep dying."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-level-up-fast-outriders/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/outriders-guide-how-to-earn-scrap-and-level-up-quickly"}
+      ]
+    },
+    {
+      "achievement": "ach_class_tree_any",
+      "tip": {"fr": "Les points de classe s'obtiennent en montant de niveau. Dépense le premier sans crainte : tu peux tout réinitialiser à tout moment.", "en": "Class points come from levelling up. Spend the first one without worrying: you can reset everything at any time."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/outriders-how-many-class-points/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/outriders-guide-12-tips-and-tricks-to-keep-in-mind"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/outriders-guide-how-to-earn-scrap-and-level-up-quickly"}
+      ]
+    },
+    {
+      "achievement": "ach_class_tree_branch",
+      "tip": {"fr": "Tu n'as pas assez de points pour remplir les trois branches : mets-les tous dans une seule. Si tu les as dispersés, réinitialise l'arbre et recommence, c'est possible à tout moment.", "en": "You don't get enough points to fill all three branches: put them all into one. If you spread them out, reset the tree and start over, which you can do at any time."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/outriders-how-many-class-points/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/outriders-guide-12-tips-and-tricks-to-keep-in-mind"}
+      ]
+    },
+    {
+      "achievement": "ach_item_trade",
+      "tip": {"fr": "Vends le butin commun au lieu de le démonter : un marchand t'en donne bien plus de ferraille. Garde le démontage pour les objets dont tu veux la modification.", "en": "Sell common loot instead of dismantling it: a vendor gives you far more scrap for it. Keep dismantling for the items whose mod you want."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/outriders-dismantle-or-sell/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/220030/article/outriders-10-details-you-need-to-know-beginners-guide/"}
       ]
     },
     {
@@ -36,6 +85,14 @@
       "sources": [
         {"name": "GamingBolt", "url": "https://gamingbolt.com/outriders-guide-how-to-craft-and-mod-items"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/outriders-titanium/"}
+      ]
+    },
+    {
+      "achievement": "ach_crafting_exchange",
+      "tip": {"fr": "Le remplacement se fait à l'atelier du camp. Démonte d'abord des objets variés : chaque modification récupérée reste disponible et peut servir sur n'importe quel équipement compatible.", "en": "Mods are swapped at the camp's crafting menu. Dismantle varied items first: each mod you recover stays available for your other gear."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/outriders-mod-weapons-armor/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/outriders-guide-how-to-craft-and-mod-items"}
       ]
     },
     {
@@ -61,6 +118,14 @@
       "sources": [
         {"name": "GamingBolt", "url": "https://gamingbolt.com/outriders-guide-how-to-easily-farm-legendary-and-epic-loot"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/220133/article/outriders-how-to-farm-infinite-epic-gear-early/"}
+      ]
+    },
+    {
+      "achievement": "ach_harvest_locations",
+      "tip": {"fr": "Regarde les parois et les rochers des zones que tu traverses : les filons de fer y sont fréquents, ceux de titane bien plus rares. Mine-les tous en passant.", "en": "Check the walls and rocks of the areas you cross: iron veins are common there, titanium ones much rarer. Mine them all as you go."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/outriders-iron-get-use/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/outriders-guide-how-to-craft-and-mod-items"}
       ]
     }
   ]

@@ -5,12 +5,48 @@
   "hidden": {},
   "tips": [
     {
+      "achievement": "6054139B",
+      "tip": {"fr": "L'histoire a 15 chapitres et la difficulté ne compte pas : baisse-la si un combat bloque. La finir débloque aussi un combattant.", "en": "The story has 15 chapters and the difficulty does not matter: lower it if a fight blocks you. Finishing it also unlocks a fighter."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/476114/article/mortal-kombat-1-how-to-unlock-havik/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/mortal-kombat-1-how-to-unlock-all-characters-and-kameos"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/mortal-kombat-1-guide-how-to-earn-koins-and-dragon-krystals"}
+      ]
+    },
+    {
+      "achievement": "5BE04C6D",
+      "tip": {"fr": "C'est le dernier chapitre de l'histoire de base. Baisse la difficulté pour le refaire plus vite.", "en": "This is the last chapter of the base story. Lower the difficulty to replay it faster."},
+      "spoiler": {"fr": "Tu peux y choisir n'importe quel combattant : prends ton meilleur.", "en": "You can pick any fighter for it: take your best one."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/mortal-kombat-1-how-many-chapters-are-there"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/mortal-kombat-1-guide-how-to-earn-koins-and-dragon-krystals"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/476114/article/mortal-kombat-1-how-to-unlock-havik/"}
+      ]
+    },
+    {
       "achievement": "EB0D4578",
       "tip": {"fr": "Chaque personnage a une Fatality connue dès le départ : change de personnage à chaque combat. La deuxième arrive au niveau de maîtrise 14.", "en": "Every character knows one Fatality from the start: switch character each fight. The second one comes at mastery level 14."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/476163/article/mortal-kombat-1-full-fatality-list-how-to-do-all-fatalities-and-how-to-unlock-them/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/mortal-kombat-1-guide-all-characters-and-kameos-fatalities-button-inputs"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/mortal-kombat-1-how-to-unlock-fatalities/"}
+      ]
+    },
+    {
+      "achievement": "1A4D8C3E",
+      "tip": {"fr": "Une Brutalité, c'est le bon coup au moment de gagner la dernière manche, avant le message « Finish Him ». La condition exacte se lit en pause : liste des coups, onglet des finish, vue avancée.", "en": "A Brutality is the right move landing the win in the last round, before the \"Finish Him\" prompt. The exact condition is in the pause menu: Move List, Finishers tab, Advanced View."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-perform-mk1-brutalities/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/perform-brutality-mortal-kombat-1/"}
+      ]
+    },
+    {
+      "achievement": "EDC10C55",
+      "tip": {"fr": "Change de Kameo à chaque combat. Cinq d'entre eux se débloquent avec le niveau de ton compte : aux niveaux 5, 10, 15, 20 et 25. Le mode Invasions fait vite monter ce niveau.", "en": "Change Kameo every fight. Five of them unlock with your account level: at levels 5, 10, 15, 20 and 25. Invasions raises that level quickly."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/476153/article/mortal-kombat-1-how-to-unlock-kameo-fighters/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/mortal-kombat-1-how-to-unlock-all-characters-and-kameos"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/mortal-kombat-1-guide-10-tips-and-tricks-to-keep-in-mind"}
       ]
     },
     {
@@ -30,11 +66,53 @@
       ]
     },
     {
+      "achievement": "AD3C819A",
+      "tip": {"fr": "Ces épreuves sont aussi des cases de la carte du mode Invasions. Martèle les boutons pour remplir la jauge jusqu'au repère, puis frappe au bon moment.", "en": "These trials are also tiles on the Invasions map. Mash the buttons to fill the bar up to the mark, then strike at the right moment."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/476159/article/mortal-kombat-1-invasion-mode-explained/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/test-your-might-mk1/"}
+      ]
+    },
+    {
+      "achievement": "92963123",
+      "tip": {"fr": "Les talismans se trouvent dans le mode Invasions. Équipe-en un avant le combat : il donne un coup spécial, avec un nombre de charges limité.", "en": "Talismans are found in Invasions. Equip one before the fight: it gives a special attack, with a limited number of charges."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/476159/article/mortal-kombat-1-invasion-mode-explained/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/mortal-kombat-1-guide-all-invasion-klues-and-how-to-solve-them"}
+      ]
+    },
+    {
       "achievement": "E9EC214C",
       "tip": {"fr": "Plusieurs charges peuvent servir dans un même combat : prends un talisman qui en a au moins quatre.", "en": "Several charges can be spent in a single fight: equip a talisman that has at least four."},
       "sources": [
         {"name": "GamingBolt", "url": "https://gamingbolt.com/mortal-kombat-1-guide-all-invasion-klues-and-how-to-solve-them"},
         {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/mortal-kombat-1-how-to-solve-every-invasion-klue/"}
+      ]
+    },
+    {
+      "achievement": "B1DD915B",
+      "tip": {"fr": "Il attend au bout de la dernière carte de la saison. Il faut d'abord finir toutes les cartes précédentes.", "en": "They wait at the end of the season's last map. You must finish every earlier map first."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/476878/article/mortal-kombat-1-how-to-get-a-nether-stone/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/how-to-get-nether-stones-in-mortal-kombat-1-invasion-mode/"}
+      ]
+    },
+    {
+      "achievement": "CED753D4",
+      "tip": {"fr": "Les clés se gagnent dans le mode Invasions. Elles ouvrent les coffres et les portes verrouillées de la carte.", "en": "Keys are earned in Invasions. They open the locked chests and gates of the map."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/476159/article/mortal-kombat-1-invasion-mode-explained/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/where-to-find-the-festival-key-in-mortal-kombat-1s-invasion-mode/"}
+      ]
+    },
+    {
+      "achievement": "F9F3E277",
+      "tip": {"fr": "Certains obstacles tombent quand tu résous l'énigme du combat voisin. Son texte est souvent une anagramme. Les énigmes changent avec les saisons.", "en": "Some obstructions fall when you solve the klue of the nearby fight. Its text is often an anagram. Klues change with the seasons."},
+      "spoiler": {"fr": "Exemple de la première saison : « Quackx10 » demande de se baisser dix fois pendant le combat.", "en": "Example from the first season: \"Quackx10\" asks you to duck ten times during the match."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/mortal-kombat-1-guide-all-invasion-klues-and-how-to-solve-them"},
+        {"name": "Player Assist", "url": "https://playerassist.com/all-mortal-kombat-1-season-1-invasion-mode-klues-rewards/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/where-to-find-the-festival-key-in-mortal-kombat-1s-invasion-mode/"}
       ]
     }
   ]

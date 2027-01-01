@@ -11,11 +11,49 @@
   },
   "tips": [
     {
+      "achievement": "Achievement_GOSCC_1",
+      "tip": {"fr": "Il y en a 100 dans toute la ville. Ramasse-les au début d'une journée : l'alerte est retombée à zéro, la police te laisse tranquille.", "en": "There are 100 across the city. Collect them at the start of a day: the heat is back to zero and the police leave you alone."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/need-for-speed-unbound-guide-all-collectible-locations-upgrading-lakeshore-online-garage-and-the-fastest-cars"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/need-for-speed-unbound-all-collectible-locations"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/need-for-speed-unbound-guide-how-to-quickly-farm-and-earn-more-money"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/need-for-speed/unbound/earn-money-fast-nfs-unbound/"}
+      ]
+    },
+    {
       "achievement": "Achievement_GOSCC_2",
       "tip": {"fr": "Le niveau d'alerte du jour se garde pour la nuit, et ne retombe qu'après la nuit. Enchaîne les courses de jour pour arriver à la nuit déjà très recherché.", "en": "The heat you gain during the day carries over to the night, and only resets once the night is over. Race a lot by day to start the night already very wanted."},
       "sources": [
         {"name": "Diamond Lobby", "url": "https://diamondlobby.com/need-for-speed/unbound/earn-money-fast-nfs-unbound/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/need-for-speed-unbound-guide-how-to-quickly-farm-and-earn-more-money"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_8",
+      "tip": {"fr": "Il y en a 80 dans toute la ville. Profite du début d'une journée, quand l'alerte est à zéro, pour les chercher sans police.", "en": "There are 80 across the city. Use the start of a day, when the heat is at zero, to look for them without the police."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/need-for-speed-unbound-guide-all-collectible-locations-upgrading-lakeshore-online-garage-and-the-fastest-cars"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/need-for-speed-unbound-all-collectible-locations"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/need-for-speed-unbound-guide-how-to-quickly-farm-and-earn-more-money"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/need-for-speed/unbound/earn-money-fast-nfs-unbound/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_9",
+      "tip": {"fr": "Il y en a 80 dans toute la ville. Comme pour les autres objets, le début d'une journée est le bon moment : l'alerte est à zéro.", "en": "There are 80 across the city. As with the other collectibles, the start of a day is the right time: the heat is at zero."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/need-for-speed-unbound-guide-all-collectible-locations-upgrading-lakeshore-online-garage-and-the-fastest-cars"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/need-for-speed-unbound-all-collectible-locations"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/need-for-speed-unbound-guide-how-to-quickly-farm-and-earn-more-money"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/need-for-speed/unbound/earn-money-fast-nfs-unbound/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_14",
+      "tip": {"fr": "Côté objets, il y en a 260 : 100 ours, 80 panneaux et 80 œuvres de rue. Finis un quartier entier avant de passer au suivant.", "en": "On the collectible side there are 260: 100 bears, 80 billboards and 80 pieces of street art. Finish one whole district before moving to the next."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/need-for-speed-unbound-guide-all-collectible-locations-upgrading-lakeshore-online-garage-and-the-fastest-cars"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/need-for-speed-unbound-all-collectible-locations"}
       ]
     },
     {
@@ -35,11 +73,27 @@
       ]
     },
     {
+      "achievement": "Achievement_GOSCC_19",
+      "tip": {"fr": "Quand tu rentres au garage, les courses de la session disparaissent. Fais donc toutes celles que tu peux avant de rentrer, de jour comme de nuit.", "en": "When you go back to the garage, the session's races disappear. So do as many as you can before going home, by day and by night."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/need-for-speed-unbound-guide-how-to-quickly-farm-and-earn-more-money"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/need-for-speed/unbound/earn-money-fast-nfs-unbound/"}
+      ]
+    },
+    {
       "achievement": "Achievement_GOSCC_22",
       "tip": {"fr": "Le niveau d'alerte du jour se garde pour la nuit, et ne retombe qu'après la nuit. Enchaîne les courses de jour pour arriver à la nuit déjà très recherché.", "en": "The heat you gain during the day carries over to the night, and only resets once the night is over. Race a lot by day to start the night already very wanted."},
       "sources": [
         {"name": "Diamond Lobby", "url": "https://diamondlobby.com/need-for-speed/unbound/earn-money-fast-nfs-unbound/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/need-for-speed-unbound-guide-how-to-quickly-farm-and-earn-more-money"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_24",
+      "tip": {"fr": "Passe par une station-service pendant la poursuite : elle répare la voiture en roulant. Plus l'alerte est haute, plus la fuite rapporte, mais plus elle est risquée.", "en": "Drive through a gas station during the chase: it repairs the car on the move. The higher the heat, the more an escape pays, but the riskier it gets."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/need-for-speed-unbound-guide-how-to-quickly-farm-and-earn-more-money"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/need-for-speed/unbound/earn-money-fast-nfs-unbound/"}
       ]
     },
     {

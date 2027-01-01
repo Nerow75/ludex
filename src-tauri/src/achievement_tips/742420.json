@@ -44,11 +44,43 @@
       ]
     },
     {
+      "achievement": "complete_challenge_packs",
+      "tip": {"fr": "Les défis se lisent dans l'appli Atouts du téléphone : chacun débloque un atout. Choisis ceux qui vont avec les armes que tu utilises déjà.", "en": "Challenges are listed in the phone's Perks app: each one unlocks a perk. Pick those that fit the weapons you already use."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/saints-row-perks-list-2022"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/saints-row-perks-and-upgrades-system/"}
+      ]
+    },
+    {
+      "achievement": "complete_first_side_hustle",
+      "tip": {"fr": "Le plus simple : laisse une mauvaise note à un commerce dans l'appli @tcha, puis bats les ennemis qui arrivent. Une étoile, c'est le plus dur, mais aussi le mieux payé.", "en": "The simplest one: leave a shop a bad rating in the @tcha app, then beat the enemies who show up. One star is the hardest, but also pays the most."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/saints-row-guide-how-to-earn-tons-of-cash-and-unlock-fast-travel"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/349244/article/saints-row-2022-how-to-make-lots-of-money-fast-best-ways-to-earn-cash/"}
+      ]
+    },
+    {
+      "achievement": "customize_a_weapon",
+      "tip": {"fr": "Va dans une boutique Friendly Fire, parle au vendeur d'armes et ouvre la personnalisation.", "en": "Go to a Friendly Fire shop, talk to the arms dealer and open the customization menu."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/customize-weapons-saints-row/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/saints-row-guide-how-to-get-all-of-the-best-weapons"}
+      ]
+    },
+    {
       "achievement": "do_a_barrel_roll",
       "tip": {"fr": "Commence par les missions du garage de JimRob : elles améliorent la conduite en l'air de tous tes véhicules. Ensuite, prends un grand tremplin.", "en": "Start with the missions of JimRob's Garage: they improve air control for all your vehicles. Then find a big ramp."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/351264/article/saints-row-2022-how-to-complete-all-car-challenges-barrel-roll-flips-guide/"},
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/jimrobs-garage-criminal-venture-missions-saints-row/"}
+      ]
+    },
+    {
+      "achievement": "first_building_placed",
+      "tip": {"fr": "Avance dans l'histoire jusqu'à fonder ton gang : la table de l'empire s'ouvre alors dans ton QG. Choisis une entreprise et un terrain libre.", "en": "Play the story until you found your gang: the Empire Table then opens in your headquarters. Pick a venture and a free plot."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/saints-row-guide-how-to-earn-tons-of-cash-and-unlock-fast-travel"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/all-criminal-ventures-saints-row/"}
       ]
     },
     {
@@ -75,6 +107,14 @@
       "sources": [
         {"name": "Games Atlas", "url": "https://www.gamesatlas.com/saints-row/signature-abilities/super-air-control"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/352100/article/saints-row-2022-how-to-get-the-golden-garbage-truck-all-4-dumpster-diving-locations/"}
+      ]
+    },
+    {
+      "achievement": "unlock_all_vehicle_specials",
+      "tip": {"fr": "Chaque capacité se gagne en faisant un petit défi au volant du bon véhicule. Pour ceux qui demandent des figures en l'air, termine d'abord les missions du garage de JimRob.", "en": "Each ability is earned by doing a small challenge at the wheel of the right vehicle. For those that ask for tricks in the air, finish JimRob's garage missions first."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/351264/article/saints-row-2022-how-to-complete-all-car-challenges-barrel-roll-flips-guide/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/saints-row/signature-abilities/infinite-boost"}
       ]
     }
   ]
