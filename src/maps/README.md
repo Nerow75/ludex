@@ -17,6 +17,7 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `1478500.webp` | Big Walk | © House House, Panic | [tyrope/BigWalkPoptracker](https://github.com/tyrope/BigWalkPoptracker), image réduite |
 | `2358720/` | Black Myth: Wukong | © Game Science | [jaskang/wukong-minimap](https://github.com/jaskang/wukong-minimap), image réduite |
 | `692850/` | Bloodstained: Ritual of the Night | © ArtPlay, 505 Games | [Lakifume/True-Randomization](https://github.com/Lakifume/True-Randomization), plan dessiné par Ludex d'après la disposition des salles |
+| `1985810/` | Call of Duty: Black Ops Cold War | © Activision ; plans redessinés par DECLASSIFIED (MIT) | [Miss-placed/DECLASSIFIED](https://github.com/Miss-placed/DECLASSIFIED), image réduite |
 | `1321440.webp` | Cassette Beasts | © Bytten Studio | [sitskin/apCassetteBeasts](https://github.com/sitskin/apCassetteBeasts), image réduite |
 | `504230/` | Celeste | © Maddy Makes Games Inc., Extremely OK Games, Ltd. | [seto10987/Celeste-AP-Tracker](https://github.com/seto10987/Celeste-AP-Tracker), image réduite |
 | `2904040.webp` | Cheap Car Repair | © Little Dog Games, Simplicity Games, PlayWay | [joric/fuszerka](https://github.com/joric/fuszerka), image réduite |
