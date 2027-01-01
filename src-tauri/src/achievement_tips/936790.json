@@ -1,0 +1,377 @@
+{
+  "appid": 936790,
+  "game": "Life is Strange: True Colors",
+  "checked": "2027-01-01",
+  "hidden": {
+    "CH1_S3B_C_CRACK": {"fr": "Fissure", "en": "Crack"},
+    "CH1_S3B_C_LETTER": {"fr": "Une lettre à Riley", "en": "A Letter To Riley"},
+    "CH1_S3C_C_BC": {"fr": "Shérif adjoint Brochet", "en": "Officer Fish"},
+    "CH1_S5A_C_HELMET": {"fr": "Présent !", "en": "Head Count"},
+    "CH1_S5A_C_PHONE": {"fr": "Téléphone", "en": "Phone"},
+    "CH1_COMPLETE": {"fr": "Je croyais que je pouvais chasser le monstre", "en": "I Thought I Could Hunt The Monster"},
+    "CH1_COLLECT": {"fr": "Amateur d'émotions", "en": "Emotional Enthusiast"},
+    "CH2_S2C_C_RENT": {"fr": "Pas de charité par ici", "en": "No Handouts"},
+    "CH2_S2C_C_UMBRELLA": {"fr": "Parapluie", "en": "Umbrella"},
+    "CH2_S2D_C_TSHIRT": {"fr": "Allez les robots !", "en": "Team Chomp-Bot"},
+    "CH2_S2E_C_GUMMY": {"fr": "Conseil de pro", "en": "Pro Tip"},
+    "CH2_S2G_C_BUTTON": {"fr": "Il faut passer à autre chose", "en": "Time For Something New"},
+    "CH2_S2F_F_SAD": {"fr": "Chienne retrouvée !", "en": "Found Dog!"},
+    "CH2_S2A_F_BIRD": {"fr": "Ornithologie", "en": "Bird Spotting"},
+    "CH2_COMPLETE": {"fr": "Un foyer, ça se construit", "en": "Something You Build"},
+    "CH2_COLLECT": {"fr": "Archéologue en herbe", "en": "Amateur Archaeophile"},
+    "CH3_S1A_F_STUDY": {"fr": "Une chanson dans la tête", "en": "Earworm Squasher"},
+    "CH3_S1A_C_DIVERS": {"fr": "Les Mineurs maudits", "en": "Hell Divers"},
+    "CH3_S2A_C_DOLLAR": {"fr": "Le dollar d'Ethan", "en": "Ethan's Dollar"},
+    "CH3_S2A_C_THERAPY": {"fr": "Qu'est-ce que ça te fait ?", "en": "And How Does That Make You Feel?"},
+    "CH3_S2B_C_PAPER": {"fr": "Debout et six pieds sur terre", "en": "Upright and Above Ground"},
+    "CH3_S2C_C_VDISH": {"fr": "Gamelle de Valkyrie", "en": "Valkyrie's Dish"},
+    "CH3_COMPLETE": {"fr": "Ils voulaient enterrer quelque chose", "en": "Burying Something"},
+    "CH3_COLLECT": {"fr": "Collectionneur de souvenirs", "en": "Memory Collector"},
+    "CH4_S1A_F_JELLY": {"fr": "731 pile", "en": "Exactly 731"},
+    "CH4_S1A_C_DRUMKIT": {"fr": "1, 2... 1, 2, 3, 4 !", "en": "Count Me In"},
+    "CH4_S1A_C_STICKER": {"fr": "La fierté d'une grand-mère", "en": "Proud Parent"},
+    "CH4_S1A_C_MIC": {"fr": "Devant Dieu et vous tous", "en": "In Front of God and Everybody"},
+    "CH4_S1B_C_ROSE": {"fr": "Rose séchée", "en": "Pressed Rose"},
+    "CH4_S1C_C_PHOTO": {"fr": "C'est ton anniversaire", "en": "Birthday Boy"},
+    "CH4_COMPLETE": {"fr": "Quelque chose qu'on ne peut pas défaire", "en": "The Kind of Thing You Can't Undo"},
+    "CH4_COLLECT": {"fr": "Archéologue des émotions", "en": "Emotional Archeologist"},
+    "CH5_S2B_C_KEYS": {"fr": "Mauvaises nouvelles", "en": "Scary News"},
+    "CH5_S2C_C_BC": {"fr": "Une dispute", "en": "Some Kind of Fight"},
+    "CH5_S2D_C_GUITAR": {"fr": "Cordes de guitare", "en": "Guitar Strings"},
+    "CH5_S3A_C_LOCKET": {"fr": "On voit les Enfers", "en": "Where The Devil Sleeps"},
+    "CH5_S5A_C_DIVER": {"fr": "Vous voilà Mineur maudit", "en": "You're a Helldiver Now"},
+    "CH5_COMPLETE": {"fr": "L'aventure pour seule promesse", "en": "The Only Promise is The Adventure"},
+    "CH5_COLLECT": {"fr": "Excavation d'émotions", "en": "Emotional Unearthing"},
+    "COLLECT_ALL": {"fr": "Historien de Haven", "en": "Haven Historian"}
+  },
+  "tips": [
+    {
+      "achievement": "CH1_S3B_C_CRACK",
+      "tip": {"fr": "Fouille bien l'appartement quand on te laisse défaire ton sac.", "en": "Search the apartment well when you are left to unpack your bag."},
+      "spoiler": {"fr": "Dans le couloir, au bas du mur, sous l'affiche Stalker et à côté du petit meuble.", "en": "In the hallway, at the bottom of the wall, under the Stalker poster and next to the small piece of furniture."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-true-colors-chapter-1-all-memory-collectibles-locations"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/where-are-all-the-collectibles-in-life-is-strange-true-colors"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258015/article/life-is-strange-true-colors-all-25-collectibles-locations-memories-guide/"}
+      ]
+    },
+    {
+      "achievement": "CH1_S3B_C_LETTER",
+      "tip": {"fr": "Elle est dans l'appartement, dès ta première visite libre.", "en": "It is in the apartment, on your first free visit."},
+      "spoiler": {"fr": "Sur le bureau.", "en": "On the desk."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-true-colors-chapter-1-all-memory-collectibles-locations"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/where-are-all-the-collectibles-in-life-is-strange-true-colors"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258015/article/life-is-strange-true-colors-all-25-collectibles-locations-memories-guide/"}
+      ]
+    },
+    {
+      "achievement": "CH1_S3C_C_BC",
+      "tip": {"fr": "Au bar, regarde aussi du côté réservé au personnel.", "en": "At the bar, look on the staff side too."},
+      "spoiler": {"fr": "Derrière le comptoir, à droite de l'écran d'ordinateur.", "en": "Behind the counter, to the right of the computer screen."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-true-colors-chapter-1-all-memory-collectibles-locations"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/where-are-all-the-collectibles-in-life-is-strange-true-colors"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258015/article/life-is-strange-true-colors-all-25-collectibles-locations-memories-guide/"}
+      ]
+    },
+    {
+      "achievement": "CH1_S5A_C_HELMET",
+      "tip": {"fr": "Pas la peine de le chercher de jour : il n'apparaît que pendant la sortie de nuit, à la fin du chapitre.", "en": "No need to look for it by day: it only shows up during the night trip at the end of the chapter."},
+      "spoiler": {"fr": "Dehors, à la mine, par terre à gauche de l'entrée.", "en": "Outside the mine, on the ground to the left of the entrance."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-true-colors-chapter-1-all-memory-collectibles-locations"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/where-are-all-the-collectibles-in-life-is-strange-true-colors"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258015/article/life-is-strange-true-colors-all-25-collectibles-locations-memories-guide/"}
+      ]
+    },
+    {
+      "achievement": "CH1_S5A_C_PHONE",
+      "tip": {"fr": "Pendant la sortie de nuit, retourne-toi dès que tu entres dans un bâtiment.", "en": "During the night trip, turn around as soon as you enter a building."},
+      "spoiler": {"fr": "Dans le premier bâtiment de la mine : il est au mur, juste derrière toi en entrant.", "en": "In the first building at the mine: it is on the wall, right behind you as you enter."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-true-colors-chapter-1-all-memory-collectibles-locations"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/where-are-all-the-collectibles-in-life-is-strange-true-colors"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258015/article/life-is-strange-true-colors-all-25-collectibles-locations-memories-guide/"}
+      ]
+    },
+    {
+      "achievement": "CH1_COLLECT",
+      "tip": {"fr": "Cinq souvenirs par chapitre, 25 en tout. Si tu en rates un, rejoue le chapitre depuis la sélection des chapitres.", "en": "Five memories per chapter, 25 in all. If you miss one, replay the chapter from chapter select."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-true-colors-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258015/article/life-is-strange-true-colors-all-25-collectibles-locations-memories-guide/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/where-are-all-the-collectibles-in-life-is-strange-true-colors"}
+      ]
+    },
+    {
+      "achievement": "CH2_S2C_C_RENT",
+      "tip": {"fr": "Quand tu redescends et que le bar est vide, passe derrière le comptoir.", "en": "When you go back down and the bar is empty, go behind the counter."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-true-colors-chapter-2-all-memory-collectibles-locations"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/where-are-all-the-collectibles-in-life-is-strange-true-colors"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258015/article/life-is-strange-true-colors-all-25-collectibles-locations-memories-guide/"}
+      ]
+    },
+    {
+      "achievement": "CH2_S2C_C_UMBRELLA",
+      "tip": {"fr": "Il est au fond du bar, pas dehors.", "en": "It is at the back of the bar, not outside."},
+      "spoiler": {"fr": "Sur le portemanteau, près des toilettes et de la porte de sortie.", "en": "On the coat rack, near the restrooms and the exit door."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-true-colors-chapter-2-all-memory-collectibles-locations"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/where-are-all-the-collectibles-in-life-is-strange-true-colors"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258015/article/life-is-strange-true-colors-all-25-collectibles-locations-memories-guide/"}
+      ]
+    },
+    {
+      "achievement": "CH2_S2D_C_TSHIRT",
+      "tip": {"fr": "Il est rangé dans un meuble, dans une boutique de la rue principale.", "en": "It is stored in a cupboard, in a shop on the main street."},
+      "spoiler": {"fr": "Chez la fleuriste, à gauche, tout en bas du meuble ouvert.", "en": "In the flower shop, on the left, at the very bottom of the open cupboard."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-true-colors-chapter-2-all-memory-collectibles-locations"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/where-are-all-the-collectibles-in-life-is-strange-true-colors"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258015/article/life-is-strange-true-colors-all-25-collectibles-locations-memories-guide/"}
+      ]
+    },
+    {
+      "achievement": "CH2_S2E_C_GUMMY",
+      "tip": {"fr": "Visite les boutiques de la rue, arrière-salles comprises.", "en": "Visit the shops on the street, back rooms included."},
+      "spoiler": {"fr": "Dans l'arrière-salle du dispensaire, à droite en entrant.", "en": "In the back room of the dispensary, on the right as you enter."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-true-colors-chapter-2-all-memory-collectibles-locations"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/where-are-all-the-collectibles-in-life-is-strange-true-colors"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258015/article/life-is-strange-true-colors-all-25-collectibles-locations-memories-guide/"}
+      ]
+    },
+    {
+      "achievement": "CH2_S2G_C_BUTTON",
+      "tip": {"fr": "C'est le premier du chapitre, avant même de descendre au bar.", "en": "It is the first one of the chapter, before you even go down to the bar."},
+      "spoiler": {"fr": "Sur le toit, dans un bac à plantes.", "en": "On the roof, in a planter."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-true-colors-chapter-2-all-memory-collectibles-locations"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/where-are-all-the-collectibles-in-life-is-strange-true-colors"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258015/article/life-is-strange-true-colors-all-25-collectibles-locations-memories-guide/"}
+      ]
+    },
+    {
+      "achievement": "CH2_S2F_F_SAD",
+      "tip": {"fr": "Il est chez le disquaire. Lis ses émotions, puis cherche un indice dans la même boutique.", "en": "He is in the record store. Read his emotions, then look for a clue in the same shop."},
+      "spoiler": {"fr": "Lis l'annonce sur le tableau d'affichage en face, puis retourne lui parler.", "en": "Read the notice on the bulletin board opposite, then go back and talk to him."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-true-colors-how-to-help-the-hoodie-guy-find-his-dog"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258020/article/life-is-strange-true-colors-how-to-unlock-every-missable-achievement-trophy/"}
+      ]
+    },
+    {
+      "achievement": "CH2_S2A_F_BIRD",
+      "tip": {"fr": "Elle est dans le parc, en face du bar, avec des jumelles. Lis ses émotions avant de chercher.", "en": "She is in the park across from the bar, with binoculars. Read her emotions before you search."},
+      "spoiler": {"fr": "Va vers la rivière au fond du parc, puis à gauche, derrière une maison : l'oiseau est dans l'arbre. Examine-le et retourne la voir.", "en": "Go to the river at the back of the park, then left, behind a building: the bird is in the tree. Inspect it and go back to her."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-true-colors-how-to-help-the-birdwatcher-find-her-bird"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258020/article/life-is-strange-true-colors-how-to-unlock-every-missable-achievement-trophy/"}
+      ]
+    },
+    {
+      "achievement": "CH2_COLLECT",
+      "tip": {"fr": "Cinq souvenirs par chapitre, 25 en tout. Si tu en rates un, rejoue le chapitre depuis la sélection des chapitres.", "en": "Five memories per chapter, 25 in all. If you miss one, replay the chapter from chapter select."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-true-colors-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258015/article/life-is-strange-true-colors-all-25-collectibles-locations-memories-guide/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/where-are-all-the-collectibles-in-life-is-strange-true-colors"}
+      ]
+    },
+    {
+      "achievement": "CH3_S1A_F_STUDY",
+      "tip": {"fr": "Elle est assise au bar. Lis ses émotions, puis demande autour de toi.", "en": "She is sitting in the bar. Read her emotions, then ask around."},
+      "spoiler": {"fr": "Parle à Steph et Ryan, puis à Jed. Le disque est derrière le comptoir, près de l'ordinateur : mets-le dans le juke-box et choisis Alabaster Daydreams.", "en": "Talk to Steph and Ryan, then to Jed. The disc is behind the counter, near the computer: put it in the jukebox and pick Alabaster Daydreams."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-true-colors-how-to-find-and-play-the-students-lost-song"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258020/article/life-is-strange-true-colors-how-to-unlock-every-missable-achievement-trophy/"}
+      ]
+    },
+    {
+      "achievement": "CH3_S1A_C_DIVERS",
+      "tip": {"fr": "Il est au bar, dès le début du chapitre.", "en": "It is at the bar, right at the start of the chapter."},
+      "spoiler": {"fr": "Sur le portemanteau, près des toilettes.", "en": "On the coat rack, near the restrooms."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-true-colors-chapter-3-all-memory-collectibles-locations"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/where-are-all-the-collectibles-in-life-is-strange-true-colors"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258015/article/life-is-strange-true-colors-all-25-collectibles-locations-memories-guide/"}
+      ]
+    },
+    {
+      "achievement": "CH3_S2A_C_DOLLAR",
+      "tip": {"fr": "Il ne se ramasse qu'après toutes les quêtes du jeu de rôle. Prends-le avant d'avancer vers la suite : quelques pas de trop lancent la scène.", "en": "You can only pick it up after all the role-playing quests. Take it before moving on: a few steps too far start the next scene."},
+      "spoiler": {"fr": "Par terre dans le parc, sur le chemin qui mène au roi.", "en": "On the ground in the park, on the path to the king."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/where-are-all-the-collectibles-in-life-is-strange-true-colors"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258015/article/life-is-strange-true-colors-all-25-collectibles-locations-memories-guide/"}
+      ]
+    },
+    {
+      "achievement": "CH3_S2A_C_THERAPY",
+      "tip": {"fr": "Pendant le jeu de rôle, regarde par terre devant le bar.", "en": "During the role-playing game, look at the ground in front of the bar."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-true-colors-chapter-3-all-memory-collectibles-locations"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/where-are-all-the-collectibles-in-life-is-strange-true-colors"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258015/article/life-is-strange-true-colors-all-25-collectibles-locations-memories-guide/"}
+      ]
+    },
+    {
+      "achievement": "CH3_S2B_C_PAPER",
+      "tip": {"fr": "Retourne au bar pendant le jeu de rôle : il n'apparaît qu'à ce moment-là.", "en": "Go back to the bar during the role-playing game: it only appears then."},
+      "spoiler": {"fr": "Sur une table haute de la salle de billard, à gauche en entrant.", "en": "On a high table in the pool room, on the left as you enter."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-true-colors-chapter-3-all-memory-collectibles-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258015/article/life-is-strange-true-colors-all-25-collectibles-locations-memories-guide/"}
+      ]
+    },
+    {
+      "achievement": "CH3_S2C_C_VDISH",
+      "tip": {"fr": "Une certaine Valkyrie vit dans une boutique : passes-y pendant le jeu de rôle.", "en": "A certain Valkyrie lives in a shop: stop by during the role-playing game."},
+      "spoiler": {"fr": "Chez le disquaire, près du comptoir, au ras du sol, à gauche de la guitare éclairée.", "en": "In the record store, near the counter, close to the floor, to the left of the lit-up guitar."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-true-colors-chapter-3-all-memory-collectibles-locations"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/where-are-all-the-collectibles-in-life-is-strange-true-colors"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258015/article/life-is-strange-true-colors-all-25-collectibles-locations-memories-guide/"}
+      ]
+    },
+    {
+      "achievement": "CH3_COLLECT",
+      "tip": {"fr": "Cinq souvenirs par chapitre, 25 en tout. Si tu en rates un, rejoue le chapitre depuis la sélection des chapitres.", "en": "Five memories per chapter, 25 in all. If you miss one, replay the chapter from chapter select."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-true-colors-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258015/article/life-is-strange-true-colors-all-25-collectibles-locations-memories-guide/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/where-are-all-the-collectibles-in-life-is-strange-true-colors"}
+      ]
+    },
+    {
+      "achievement": "CH4_S1A_F_JELLY",
+      "tip": {"fr": "Il est à un stand de la fête. Lis ses émotions et celles de la dame du concours, avant et après chaque réponse proposée.", "en": "He is at a festival stall. Read his emotions and those of the contest lady, before and after each answer you suggest."},
+      "spoiler": {"fr": "Propose 700, relis les émotions de la dame, puis donne la bonne réponse : 731.", "en": "Suggest 700, read the lady's emotions again, then give the right answer: 731."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-true-colors-how-to-help-the-jelly-bean-counter-win-the-contest"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258020/article/life-is-strange-true-colors-how-to-unlock-every-missable-achievement-trophy/"}
+      ]
+    },
+    {
+      "achievement": "CH4_S1A_C_DRUMKIT",
+      "tip": {"fr": "Pendant la fête, monte sur la scène du concert.", "en": "During the festival, get up on the concert stage."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-true-colors-chapter-4-all-memory-collectibles-locations"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/where-are-all-the-collectibles-in-life-is-strange-true-colors"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258015/article/life-is-strange-true-colors-all-25-collectibles-locations-memories-guide/"}
+      ]
+    },
+    {
+      "achievement": "CH4_S1A_C_STICKER",
+      "tip": {"fr": "Il est loin de la fête, au bout de la rue principale. Vas-y avant de finir le chapitre.", "en": "It is far from the festival, at the end of the main street. Go there before you end the chapter."},
+      "spoiler": {"fr": "Chez la fleuriste, à l'extérieur, du côté du pont : collé sur une vitre, au milieu des plantes.", "en": "At the flower shop, outside, on the bridge side: stuck on a window among the plants."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-true-colors-chapter-4-all-memory-collectibles-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258015/article/life-is-strange-true-colors-all-25-collectibles-locations-memories-guide/"}
+      ]
+    },
+    {
+      "achievement": "CH4_S1A_C_MIC",
+      "tip": {"fr": "Pendant la fête, fais le tour de la scène.", "en": "During the festival, walk around the stage."},
+      "spoiler": {"fr": "Par terre, derrière la scène.", "en": "On the floor, behind the stage."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-true-colors-chapter-4-all-memory-collectibles-locations"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/where-are-all-the-collectibles-in-life-is-strange-true-colors"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258015/article/life-is-strange-true-colors-all-25-collectibles-locations-memories-guide/"}
+      ]
+    },
+    {
+      "achievement": "CH4_S1B_C_ROSE",
+      "tip": {"fr": "C'est le premier du chapitre : regarde les murs de ton appartement avant de sortir.", "en": "It is the first one of the chapter: look at the walls of your apartment before you leave."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-true-colors-chapter-4-all-memory-collectibles-locations"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/where-are-all-the-collectibles-in-life-is-strange-true-colors"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258015/article/life-is-strange-true-colors-all-25-collectibles-locations-memories-guide/"}
+      ]
+    },
+    {
+      "achievement": "CH4_S1C_C_PHOTO",
+      "tip": {"fr": "Pendant la fête au parc, le reste de la ville reste ouvert. Retourne au bar avant de finir le chapitre.", "en": "During the festival in the park, the rest of the town stays open. Go back to the bar before you end the chapter."},
+      "spoiler": {"fr": "Au mur, à côté des toilettes des femmes.", "en": "On the wall, next to the women's restroom."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-true-colors-chapter-4-all-memory-collectibles-locations"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/where-are-all-the-collectibles-in-life-is-strange-true-colors"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258015/article/life-is-strange-true-colors-all-25-collectibles-locations-memories-guide/"}
+      ]
+    },
+    {
+      "achievement": "CH4_COLLECT",
+      "tip": {"fr": "Cinq souvenirs par chapitre, 25 en tout. Si tu en rates un, rejoue le chapitre depuis la sélection des chapitres.", "en": "Five memories per chapter, 25 in all. If you miss one, replay the chapter from chapter select."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-true-colors-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258015/article/life-is-strange-true-colors-all-25-collectibles-locations-memories-guide/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/where-are-all-the-collectibles-in-life-is-strange-true-colors"}
+      ]
+    },
+    {
+      "achievement": "CH5_S2B_C_KEYS",
+      "tip": {"fr": "Il est dans la toute première pièce où tu peux marcher.", "en": "It is in the very first room where you can walk."},
+      "spoiler": {"fr": "Sur le plan de travail de la chambre d'hôpital.", "en": "On the counter of the hospital room."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-true-colors-chapter-5-all-memory-collectibles-locations"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/where-are-all-the-collectibles-in-life-is-strange-true-colors"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258015/article/life-is-strange-true-colors-all-25-collectibles-locations-memories-guide/"}
+      ]
+    },
+    {
+      "achievement": "CH5_S2C_C_BC",
+      "tip": {"fr": "Pendant la dispute, va dans la cuisine.", "en": "During the argument, go to the kitchen."},
+      "spoiler": {"fr": "En face du frigo.", "en": "Opposite the fridge."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-true-colors-chapter-5-all-memory-collectibles-locations"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/where-are-all-the-collectibles-in-life-is-strange-true-colors"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258015/article/life-is-strange-true-colors-all-25-collectibles-locations-memories-guide/"}
+      ]
+    },
+    {
+      "achievement": "CH5_S2D_C_GUITAR",
+      "tip": {"fr": "Fouille les lits dans la scène d'enfance.", "en": "Search the beds in the childhood scene."},
+      "spoiler": {"fr": "Sur un des lits de l'orphelinat.", "en": "On one of the beds at the orphanage."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-true-colors-chapter-5-all-memory-collectibles-locations"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/where-are-all-the-collectibles-in-life-is-strange-true-colors"}
+      ]
+    },
+    {
+      "achievement": "CH5_S3A_C_LOCKET",
+      "tip": {"fr": "Impossible à rater : il fait partie de l'histoire.", "en": "You can't miss it: it is part of the story."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-true-colors-chapter-5-all-memory-collectibles-locations"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/where-are-all-the-collectibles-in-life-is-strange-true-colors"}
+      ]
+    },
+    {
+      "achievement": "CH5_S5A_C_DIVER",
+      "tip": {"fr": "C'est le dernier du jeu : regarde les chaises quand tu reviens dans ton appartement.", "en": "It is the last one of the game: look at the chairs when you are back in your apartment."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-true-colors-chapter-5-all-memory-collectibles-locations"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/where-are-all-the-collectibles-in-life-is-strange-true-colors"}
+      ]
+    },
+    {
+      "achievement": "CH5_COLLECT",
+      "tip": {"fr": "Cinq souvenirs par chapitre, 25 en tout. Si tu en rates un, rejoue le chapitre depuis la sélection des chapitres.", "en": "Five memories per chapter, 25 in all. If you miss one, replay the chapter from chapter select."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-true-colors-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258015/article/life-is-strange-true-colors-all-25-collectibles-locations-memories-guide/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/where-are-all-the-collectibles-in-life-is-strange-true-colors"}
+      ]
+    },
+    {
+      "achievement": "COLLECT_ALL",
+      "tip": {"fr": "Cinq souvenirs par chapitre, 25 en tout. Si tu en rates un, rejoue le chapitre depuis la sélection des chapitres.", "en": "Five memories per chapter, 25 in all. If you miss one, replay the chapter from chapter select."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/life-is-strange-true-colors-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258015/article/life-is-strange-true-colors-all-25-collectibles-locations-memories-guide/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/where-are-all-the-collectibles-in-life-is-strange-true-colors"}
+      ]
+    }
+  ]
+}

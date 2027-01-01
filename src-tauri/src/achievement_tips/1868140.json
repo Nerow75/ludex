@@ -1,0 +1,55 @@
+{
+  "appid": 1868140,
+  "game": "DAVE THE DIVER",
+  "checked": "2027-01-01",
+  "hidden": {
+    "Achievement_14130029": {"fr": "Dévoreur de Rations", "en": "Ration Eater"},
+    "Achievement_14130037": {"fr": "Tueur de Développeurs", "en": "Dev Killer"},
+    "Achievement_14130038": {"fr": "Chasseur de Créatures", "en": "Creature Hunter"},
+    "Achievement_14130041": {"fr": "Dieu de la Foudre", "en": "God of Lightning"}
+  },
+  "tips": [
+    {
+      "achievement": "Achievement_14130025",
+      "tip": {"fr": "Il faut trois exemplaires d'un même schéma pour débloquer une arme. Ils sortent au hasard des caisses : ouvre-les toutes.", "en": "You need three copies of the same blueprint to unlock a weapon. They come at random from crates: open them all."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/dave-the-diver-100-achievement-guide.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/upgrade-weapons-dave-the-diver/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_14130041",
+      "tip": {"fr": "L'arme est prise dans un bloc de glace, à un endroit qui change à chaque plongée. Un seul poisson suffit ensuite.", "en": "The weapon is stuck in a block of ice, in a spot that changes with each dive. After that, a single fish is enough."},
+      "spoiler": {"fr": "Cherche dans la zone glaciaire, puis casse le bloc avec n'importe quelle arme.", "en": "Look in the glacial area, then break the block with any weapon."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/dave-the-diver-100-achievement-guide.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mjolnir-location-dave-the-diver/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_14130042",
+      "tip": {"fr": "Le meilleur goût se mesure sur un seul plat. Trie le menu par goût et améliore toujours le même.", "en": "Best taste is measured on a single dish. Sort the menu by taste and always enhance the same one."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/dave-the-diver-100-achievement-guide.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-best-taste-dave-the-diver/"},
+        {"name": "VGKami", "url": "https://vgkami.com/dave-the-diver-best-taste-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_14130044",
+      "tip": {"fr": "Le meilleur goût se mesure sur un seul plat. Pour ce rang, mise sur un poisson de la zone glaciaire.", "en": "Best taste is measured on a single dish. For this rank, bet on a fish from the glacial area."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/dave-the-diver-100-achievement-guide.html"},
+        {"name": "VGKami", "url": "https://vgkami.com/dave-the-diver-best-taste-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_14130046",
+      "tip": {"fr": "Ça vient tard. Suis les missions des clients VIP, puis les duels de cuisine, jusqu'au bout.", "en": "It comes late. Follow the VIP customer missions, then the cooking duels, to the end."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/dave-the-diver-100-achievement-guide.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/branch-guide-dave-the-diver/"}
+      ]
+    }
+  ]
+}

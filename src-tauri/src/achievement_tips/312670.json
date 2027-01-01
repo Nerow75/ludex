@@ -1,0 +1,33 @@
+{
+  "appid": 312670,
+  "game": "Strange Brigade",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACHIEVEMENT_LEVEL_HARBINS": {"fr": "Pures merveilles", "en": "Wonderful Things"},
+    "ACHIEVEMENT_LEVEL_POND_PATHS": {"fr": "Prends ça, brute !", "en": "Bully For You!"},
+    "ACHIEVEMENT_LEVEL_TUNNELS": {"fr": "La paille de ton œil", "en": "The Mote out of thine eye"},
+    "ACHIEVEMENT_LEVEL_STONE_CHURCH": {"fr": "Dégage de là !", "en": "Get down, Shep!"},
+    "ACHIEVEMENT_LEVEL_SACRED_CAVE": {"fr": "Immense danger", "en": "Dangers Untold"},
+    "ACHIEVEMENT_LEVEL_VILLAGE": {"fr": "Marteau des dieux", "en": "Hammer of the Gods"},
+    "ACHIEVEMENT_LEVEL_STORM_TOWN": {"fr": "Une porte secrète vers un autre monde ?", "en": "A secret door to another world?"},
+    "ACHIEVEMENT_LEVEL_GREAT_PYRAMID": {"fr": "Œil pour œil !", "en": "Eye say!"}
+  },
+  "tips": [
+    {
+      "achievement": "ACHIEVEMENT_ALL_RELICS",
+      "tip": {"fr": "Il y a 6 reliques par niveau, sauf le dernier. Ton journal montre en jeu celles qui te manquent : ouvre-le avant de quitter un niveau.", "en": "There are 6 relics per level, except the last one. Your journal shows in game which ones you lack: open it before you leave a level."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/strange-brigade-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/strange-brigade-guide-how-to-get-skill-points-puzzles-guide-achievements-and-more"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_ALL_AMULETS_GEMS",
+      "tip": {"fr": "Une série de 4 reliques donne un point, et un point débloque une amulette : commence par les reliques. Pour les joyaux, joue en mode Horde.", "en": "A set of 4 relics gives one point, and one point unlocks an amulet: start with the relics. For gems, play Horde mode."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/strange-brigade-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/strange-brigade-guide-how-to-get-skill-points-puzzles-guide-achievements-and-more"}
+      ]
+    }
+  ]
+}

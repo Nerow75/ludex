@@ -1,0 +1,95 @@
+{
+  "appid": 2060130,
+  "game": "Return to Monkey Island",
+  "checked": "2027-01-01",
+  "hidden": {
+    "AlmostHadAHeartAttack": {"fr": "Vol de serpillère", "en": "Mop Heist"},
+    "MopHeadCollector": {"fr": "Tête de serpillère", "en": "Mop Top"},
+    "HotHeaded": {"fr": "Impétueux", "en": "Hot Headed"},
+    "DeadDeadDead": {"fr": "Triple mort", "en": "Dead Dead Dead"},
+    "ReliefPitcher": {"fr": "Lanceur de relève", "en": "Relief Pitcher"},
+    "AhoyThere": {"fr": "Ohé, du bateau !", "en": "Ahoy There"},
+    "Lumpsucker": {"fr": "En cavale", "en": "On The Lam"},
+    "DeepSeaDiver": {"fr": "Plongeur en eau profonde", "en": "Deep Sea Diver"},
+    "DontBelieve": {"fr": "Je refuse de croire", "en": "I Don’t Believe"},
+    "FindCoggIsland": {"fr": "L'île de Cogg", "en": "Cogg Island"}
+  },
+  "tips": [
+    {
+      "achievement": "DentalSamaritan",
+      "tip": {"fr": "Quatrième partie. Passe par l'ancien chantier naval avant de quitter Mêlée, puis garde ce que tu y trouves pour son propriétaire.", "en": "Part Four. Go by the old shipyard before leaving Mêlée Island, then keep what you find there for its owner."},
+      "spoiler": {"fr": "Stan est en prison à Brrr Muda.", "en": "Stan is in prison on Brrr Muda."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/368200/article/return-to-monkey-island-part-4-hard-mode-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "TrophyFisher",
+      "tip": {"fr": "Quatrième partie, à la poissonnerie : fais-toi admettre au club, puis montre le leurre aux membres, un par un.", "en": "Part Four, at the fish shop: get yourself into the club, then show the lure to the members, one by one."},
+      "spoiler": {"fr": "Ils sont cinq : un pirate près du Scumm Bar, un garde à Brrr Muda, Bob sur le bateau de LeChuck, Elaine, et la serrurière de Mêlée.", "en": "There are five: a pirate near the Scumm Bar, a guard on Brrr Muda, Apple Bob on LeChuck's ship, Elaine, and Locke Smith on Mêlée."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/368200/article/return-to-monkey-island-part-4-hard-mode-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "DontBelieve",
+      "tip": {"fr": "Une des fins du jeu. Garde une sauvegarde avant la dernière énigme.", "en": "One of the game's endings. Keep a save from before the last puzzle."},
+      "spoiler": {"fr": "Une fois dans la ruelle, ne rejoins pas Elaine : repasse par la porte d'où tu viens et remonte.", "en": "Once in the alley, do not join Elaine: go back through the door you came from and climb back up."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/372058/article/return-to-monkey-island-how-to-get-all-endings/"}
+      ]
+    },
+    {
+      "achievement": "CardCollector",
+      "tip": {"fr": "Ramasse d'abord le livre du quiz : sans lui, aucune carte n'apparaît. Il est sur une table du Scumm Bar.", "en": "Pick up the trivia book first: without it, no cards appear. It is on a table in the Scumm Bar."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/return-to-monkey-island-trivia-cards/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/365310/article/return-to-monkey-island-chapter-1-hard-mode-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "Trivia10",
+      "tip": {"fr": "Les cartes sont petites et bien cachées : affiche les objets interactifs à chaque écran. Repasse aussi dans les lieux déjà vus.", "en": "The cards are small and well hidden: highlight the interactive objects on every screen. Revisit places you have already seen, too."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/return-to-monkey-island-trivia-cards/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Trivia25",
+      "tip": {"fr": "Les cartes sont petites et bien cachées : affiche les objets interactifs à chaque écran. Repasse aussi dans les lieux déjà vus.", "en": "The cards are small and well hidden: highlight the interactive objects on every screen. Revisit places you have already seen, too."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/return-to-monkey-island-trivia-cards/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Trivia50",
+      "tip": {"fr": "Les cartes sont petites et bien cachées : affiche les objets interactifs à chaque écran. Repasse aussi dans les lieux déjà vus.", "en": "The cards are small and well hidden: highlight the interactive objects on every screen. Revisit places you have already seen, too."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/return-to-monkey-island-trivia-cards/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Trivia75",
+      "tip": {"fr": "Les cartes sont petites et bien cachées : affiche les objets interactifs à chaque écran. Repasse aussi dans les lieux déjà vus.", "en": "The cards are small and well hidden: highlight the interactive objects on every screen. Revisit places you have already seen, too."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/return-to-monkey-island-trivia-cards/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Trivia100",
+      "tip": {"fr": "Les cartes sont petites et bien cachées : affiche les objets interactifs à chaque écran. Repasse aussi dans les lieux déjà vus.", "en": "The cards are small and well hidden: highlight the interactive objects on every screen. Revisit places you have already seen, too."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/return-to-monkey-island-trivia-cards/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"}
+      ]
+    }
+  ]
+}

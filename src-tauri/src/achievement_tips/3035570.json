@@ -1,0 +1,63 @@
+{
+  "appid": 3035570,
+  "game": "Assassin's Creed Mirage",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACMirage_Ach_1": {"fr": "Le roi des voleurs d'Anbar", "en": "The Master Thief of Anbar"},
+    "ACMirage_Ach_2": {"fr": "La shay'a waqi'un mutlaq", "en": "La shay'a waqi'un mutlaq"},
+    "ACMirage_Ach_3": {"fr": "Le sang d'une goule", "en": "The Blood of a Ghoul"},
+    "ACMirage_Ach_4": {"fr": "Le sang d'un démon", "en": "The Blood of a Demon"},
+    "ACMirage_Ach_5": {"fr": "Le sang d'une enchanteresse", "en": "The Blood of an Enchantress"},
+    "ACMirage_Ach_6": {"fr": "Le sang d'un maître espion", "en": "The Blood of a Spymaster"},
+    "ACMirage_Ach_7": {"fr": "La tête du serpent", "en": "The Head of the Snake"},
+    "ACMirage_Ach_8": {"fr": "Bal kullun mumkin", "en": "Bal kullun mumkin"},
+    "ACMirage_Ach_33": {"fr": "Collectionneur d'objets", "en": "Curio Collector"},
+    "ACMirage_Ach_41": {"fr": "L'ombre et la flamme", "en": "The Shadow and the Flame"},
+    "ACMirage_Ach_42": {"fr": "Silence !", "en": "Silencer"},
+    "ACMirage_Ach_46": {"fr": "Irrésistible", "en": "Unstoppable"}
+  },
+  "tips": [
+    {
+      "achievement": "ACMirage_Ach_15",
+      "tip": {"fr": "Il faut un jeton de faveur. Tu en gagnes avec les quêtes et en volant dans les poches des passants.", "en": "You need a favor token. You earn them from quests and by pickpocketing passers-by."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/477656/article/assassins-creed-mirage-how-to-earn-infinite-money-tokens/"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_24",
+      "tip": {"fr": "Ce sont les composants qui manquent le plus : ouvre les coffres, fais les contrats, et paie le reste chez les marchands. Un jeton de marchand fait baisser le prix.", "en": "Components are what you will lack most: open chests, do contracts, and buy the rest from merchants. A merchant token lowers the price."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/477657/article/assassins-creed-mirage-how-to-get-components-tool-upgrades-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-mirage-tipps-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_33",
+      "tip": {"fr": "Les 18 objets sont portés par des passants, pas cachés dans des coffres. La carte montre la zone : une fois sur place, scanne la foule pour repérer la bonne personne.", "en": "The 18 items are carried by passers-by, not hidden in chests. The map shows the area: once there, scan the crowd to spot the right person."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/478057/article/assassins-creed-mirage-how-to-find-all-artifacts-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_34",
+      "tip": {"fr": "Il faut avoir cette somme sur toi d'un coup, pas au total. Fais-le avant les gros achats. Le vol à la tire est le moyen le plus rapide de gagner de l'argent.", "en": "You need to hold that amount at once, not in total. Do it before any big purchase. Pickpocketing is the fastest way to earn money."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-mirage-tipps-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/477656/article/assassins-creed-mirage-how-to-earn-infinite-money-tokens/"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_43",
+      "tip": {"fr": "Chaque meurtre ou vol vu par les gardes fait monter la notoriété, jusqu'à trois niveaux. Une fois au maximum, ne touche plus aux avis de recherche : ils la font baisser.", "en": "Each kill or theft seen by guards raises your notoriety, up to three levels. Once it is at the maximum, leave the wanted posters alone: they lower it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-mirage-tipps-guide/"}
+      ]
+    }
+  ]
+}

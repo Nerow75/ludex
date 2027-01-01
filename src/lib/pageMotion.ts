@@ -27,7 +27,7 @@ export function slideIn(parts: Iterable<Element>, move: PageMove) {
 }
 
 export function pageIn(page: Element, move: PageMove) {
-  slideIn([...page.children].filter((part) => !part.matches(".page-head")), move);
+  slideIn([...page.children].filter((part) => !part.matches(".page-tools")), move);
 }
 
 export interface Box {

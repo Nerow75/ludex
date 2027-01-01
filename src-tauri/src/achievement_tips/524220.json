@@ -1,0 +1,147 @@
+{
+  "appid": 524220,
+  "game": "NieR:Automata",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_VISITED_BUNKER": {"fr": "Corps ressuscité", "en": "Resuscitated Body"},
+    "ACH_VISITED_RUINS_CITY": {"fr": "Vestiges prospères", "en": "Vestiges of Prosperity"},
+    "ACH_CLEAR_DESERT_AREA": {"fr": "C'est un garçon !", "en": "It's a Healthy Baby Boy!"},
+    "ACH_CLEAR_AMUSEMENT_PARK": {"fr": "Au plaisir de vous revoir", "en": "We Await Your Next Visit"},
+    "ACH_CLEAR_ALIEN_SHIP": {"fr": "Création et insurrection", "en": "Creation and Insurrection"},
+    "ACH_CLEAR_CASTLE_FOREST": {"fr": "Royaume mécanique", "en": "The Mechanical Kingdom"},
+    "ACH_CLEAR_SUBMERGE_CITY": {"fr": "Seigneur des profondeurs", "en": "Ruler of the Deep"},
+    "ACH_CLEAR_COPY_CITY": {"fr": "Humanophiles", "en": "Those Who Love Humans"},
+    "ACH_CLEAR_ROBOT_MT": {"fr": "Âme de fer", "en": "Iron Soul"},
+    "ACH_CLEAR_A": {"fr": "Fin d'une bataille", "en": "One Battle Ends"},
+    "ACH_CLEAR_B": {"fr": "Début d'une autre bataille", "en": "A New Battle Begins"},
+    "ACH_SEE_2B_DIE": {"fr": "Dernier vœu", "en": "Final Wish"},
+    "ACH_PLAY_A2_FIRST_TIME": {"fr": "Lame perfide", "en": "Treacherous Blade"},
+    "ACH_LAST_REQUEST_PASCAL": {"fr": "Adieu, Pascal", "en": "Farewell, Pascal"},
+    "ACH_KILL_ROBOT_BROTHER": {"fr": "Au nom de la justice", "en": "Justice"},
+    "ACH_DEVOLA_NOVEL_END": {"fr": "Crime et châtiment", "en": "Crime and Punishment"},
+    "ACH_CLEAR_9S": {"fr": "Vers le nouveau monde", "en": "Leaving for the New World"},
+    "ACH_CLEAR_A2": {"fr": "La beauté du monde", "en": "Beautiful World"},
+    "ACH_TRUE_END": {"fr": "Les esprits émergents", "en": "The Minds That Emerged"},
+    "ACH_CLEAR_HACKING_9S": {"fr": "Combattre n'est pas vraiment mon truc...", "en": "Fighting's Not My Thing"},
+    "ACH_HACKING_KILL": {"fr": "Puissance du détecteur", "en": "A Scanner's Power"},
+    "ACH_REMOTO_KILL": {"fr": "Machines contre machines", "en": "Machines vs. Machines"},
+    "ACH_BERSERKER_KILL": {"fr": "La puissance de la haine", "en": "The Power of Hate"},
+    "ACH_NPC_KILL": {"fr": "Pitié, me tuez pas !", "en": "Wait! Don't Kill Me!"},
+    "ACH_SKIRT_ESCAPE": {"fr": "Qu'est-ce que vous faites ?", "en": "What Are You Doing?"},
+    "ACH_PANTS": {"fr": "Ça ne me dérange pas...", "en": "Not That I Mind..."},
+    "ACH_EMILE_SHOP": {"fr": "Venez voir !", "en": "Come Take a Look!"},
+    "ACH_KILL_EM1010": {"fr": "Vilains garnements", "en": "Naughty Children"},
+    "ACH_BAD_END": {"fr": "Être transcendantal", "en": "Transcendent Being"},
+    "ACH_CALL_AT_KAINES_ROOM": {"fr": "Larme lunaire", "en": "Lunar Tear"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_CLEAR_B",
+      "tip": {"fr": "Recharge la sauvegarde de ta première fin : l'histoire recommence, mais vue par un autre personnage. Ce n'est pas une simple relecture, continue.", "en": "Load the save from your first ending: the story starts again, but seen by another character. It is not a simple replay, so keep going."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94171/article/nier-automata-there-are-lots-of-endings-heres-how-to-unlock-them/"},
+        {"name": "VGKami", "url": "https://vgkami.com/how-to-unlock-all-endings-in-nier-automata/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CLEAR_9S",
+      "tip": {"fr": "Ces deux fins se jouent au même endroit : au dernier combat du troisième parcours, le jeu te demande quel personnage tu veux être. Fais l'un, puis recharge et fais l'autre.", "en": "These two endings happen in the same place: in the last fight of the third run, the game asks which character you want to be. Do one, then reload and do the other."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94171/article/nier-automata-there-are-lots-of-endings-heres-how-to-unlock-them/"},
+        {"name": "VGKami", "url": "https://vgkami.com/how-to-unlock-all-endings-in-nier-automata/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CLEAR_A2",
+      "tip": {"fr": "Ces deux fins se jouent au même endroit : au dernier combat du troisième parcours, le jeu te demande quel personnage tu veux être. Fais l'un, puis recharge et fais l'autre.", "en": "These two endings happen in the same place: in the last fight of the third run, the game asks which character you want to be. Do one, then reload and do the other."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94171/article/nier-automata-there-are-lots-of-endings-heres-how-to-unlock-them/"},
+        {"name": "VGKami", "url": "https://vgkami.com/how-to-unlock-all-endings-in-nier-automata/"}
+      ]
+    },
+    {
+      "achievement": "ACH_TRUE_END",
+      "tip": {"fr": "Il faut avoir vu les deux fins du dernier combat. Pendant le générique, accepte ce que le pod te demande, puis tiens bon : reste connecté à internet, une aide finit par t'être proposée.", "en": "You must have seen both endings of the last fight. During the credits, say yes to what the pod asks, then hold on: stay online, as help is offered after a while."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94171/article/nier-automata-there-are-lots-of-endings-heres-how-to-unlock-them/"},
+        {"name": "VGKami", "url": "https://vgkami.com/how-to-unlock-all-endings-in-nier-automata/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CLEAR_MANY_QUEST",
+      "tip": {"fr": "Dernier recours : après trois parcours complets, un personnage du camp de la Résistance vend les succès contre de l'argent du jeu, entre 50 000 et 200 000 G pièce.", "en": "Last resort: after three full runs, a character in the Resistance Camp sells achievements for in-game money, from 50,000 to 200,000 G each."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/how-to-buy-achievements-in-nier-automata/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94435/article/nier-automata-you-can-buy-unlock-trophies-at-this-secret-shop/"}
+      ]
+    },
+    {
+      "achievement": "ACH_COLLECT_CHIP",
+      "tip": {"fr": "Dernier recours : après trois parcours complets, un personnage du camp de la Résistance vend les succès contre de l'argent du jeu, entre 50 000 et 200 000 G pièce.", "en": "Last resort: after three full runs, a character in the Resistance Camp sells achievements for in-game money, from 50,000 to 200,000 G each."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/how-to-buy-achievements-in-nier-automata/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94435/article/nier-automata-you-can-buy-unlock-trophies-at-this-secret-shop/"}
+      ]
+    },
+    {
+      "achievement": "ACH_WEAPON_LV_MAX",
+      "tip": {"fr": "Les forgerons habituels s'arrêtent au niveau 3. Pour le niveau 4, il faut trouver un forgeron caché.", "en": "The usual blacksmiths stop at level 3. For level 4, you need to find a hidden blacksmith."},
+      "spoiler": {"fr": "Il est dans la forêt, près du château : sous le pont cassé, une partie du mur se déplace.", "en": "He is in the forest, near the castle: below the broken bridge, part of the wall can be moved."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94744/article/nier-automata-how-fully-upgrade-weapons-secret-lvl-4-blacksmith/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/nier-automata-guide-where-to-find-all-the-weapons-upgrading-them-to-level-4-and-noctis-engine-blade-locatiob"}
+      ]
+    },
+    {
+      "achievement": "ACH_WEAPON_LV_MAX_ALL",
+      "tip": {"fr": "Il y a 40 armes, et chacune doit atteindre le niveau 4. Une arme oubliée n'est pas perdue : un choix de chapitre s'ouvre plus tard dans le jeu.", "en": "There are 40 weapons, and each must reach level 4. A weapon you missed is not lost: a chapter select opens later in the game."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94744/article/nier-automata-how-fully-upgrade-weapons-secret-lvl-4-blacksmith/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/406-nier-automata.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_GET_ALL_POD",
+      "tip": {"fr": "Il y en a deux à trouver en plus du tien, et rien n'est perdu : tu peux y retourner quand tu veux. L'un est à moitié enfoui, l'autre se pêche.", "en": "There are two to find besides your own, and nothing is lost: you can go back whenever you like. One is half buried, the other is fished up."},
+      "spoiler": {"fr": "Le premier est dans le sable, au bord du centre du désert, vers le camp. Le second se pêche au hasard sur la côte de la cité submergée.", "en": "The first is in the sand, on the edge of the desert's center, toward the camp. The second is a random catch on the coast of the flooded city."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/95981/article/nier-automata-unlock-more-weapon-slots-pod-locations-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/406-nier-automata.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_FISHING",
+      "tip": {"fr": "Dernier recours : après trois parcours complets, un personnage du camp de la Résistance vend les succès contre de l'argent du jeu, entre 50 000 et 200 000 G pièce.", "en": "Last resort: after three full runs, a character in the Resistance Camp sells achievements for in-game money, from 50,000 to 200,000 G each."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/how-to-buy-achievements-in-nier-automata/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94435/article/nier-automata-you-can-buy-unlock-trophies-at-this-secret-shop/"}
+      ]
+    },
+    {
+      "achievement": "ACH_KILL_EM1010",
+      "tip": {"fr": "Il faut d'abord finir sa quête des fleurs, puis visiter sa maison lors du deuxième parcours. Il est au niveau 99 : monte nettement en niveau avant.", "en": "First finish his flower quest, then visit his house on the second run. He is level 99: gain plenty of levels first."},
+      "spoiler": {"fr": "Un gros tuyau du cratère de la cité en ruines mène chez lui. Prends un masque, parle-lui, puis reviens ouvrir le coffre : le combat démarre en sortant.", "en": "A large pipe in the crater of the city ruins leads to his home. Take a mask, talk to him, then come back to open the chest: the fight starts as you leave."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94477/article/nier-automata-how-to-fight-lvl-99-emil-secret-boss-battle-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/how-to-unlock-the-secret-boss-fight-in-nier-automata/"}
+      ]
+    },
+    {
+      "achievement": "ACH_BAD_END",
+      "tip": {"fr": "Il y a 26 fins, une par lettre de l'alphabet. Seules A à E demandent de finir l'histoire ; les autres sont des fins courtes, à déclencher en chemin. Sauvegarde avant chacune : tu reviens au menu.", "en": "There are 26 endings, one per letter of the alphabet. Only A to E need you to finish the story; the others are short endings you trigger along the way. Save before each one: you go back to the title screen."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94171/article/nier-automata-there-are-lots-of-endings-heres-how-to-unlock-them/"},
+        {"name": "VGKami", "url": "https://vgkami.com/how-to-unlock-all-endings-in-nier-automata/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CALL_AT_KAINES_ROOM",
+      "tip": {"fr": "Après l'histoire de la forêt, parle au marchand ambulant près de l'entrée du désert, puis examine une fleur blanche : une quête commence.", "en": "After the forest story, talk to the travelling merchant near the desert entrance, then look at a white flower: a quest starts."},
+      "spoiler": {"fr": "La quête s'appelle « Emil's Memories » en anglais. La fleur la plus simple à trouver est au centre commercial.", "en": "The quest is called \"Emil's Memories\". The easiest flower to find is in the shopping mall."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94352/article/nier-automata-original-nier-easter-egg-lunar-tear-trophy-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/how-to-unlock-the-secret-boss-fight-in-nier-automata/"}
+      ]
+    }
+  ]
+}

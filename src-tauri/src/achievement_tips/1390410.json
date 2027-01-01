@@ -1,0 +1,27 @@
+{
+  "appid": 1390410,
+  "game": "Midnight Fight Express",
+  "checked": "2027-01-01",
+  "hidden": {
+    "WATCH_THE_SUNRISE": {"fr": "Jusqu'au lever du soleil", "en": "Watch The Sunrise"},
+    "NOISECREAM_IS_SAD": {"fr": "Comment pouvez-vous faire ça à Noisescream ?", "en": "How Could You Do That To Noisecream"}
+  },
+  "tips": [
+    {
+      "achievement": "TOOTH_FAIRY",
+      "tip": {"fr": "Chaque niveau en donne un nombre limité : dix. Rejoue-en plusieurs, ce que tu as déjà ramassé reste acquis.", "en": "Each level only gives a limited number: ten. Replay several of them, what you already picked up is kept."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/midnight-fight-express-100-full-achievement-guide.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/350934/article/midnight-fight-express-how-to-get-gold-teeth-challenge-guide/"}
+      ]
+    },
+    {
+      "achievement": "KISS_THE_WALL",
+      "tip": {"fr": "Achète la compétence des coups fatals avec le décor, puis accule l'ennemi et enchaîne les coups légers.", "en": "Buy the environmental finisher skill, then corner the enemy and keep landing light attacks."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/midnight-fight-express-100-full-achievement-guide.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/350132/article/midnight-fight-express-how-to-throw-enemies-over-a-railing/"}
+      ]
+    }
+  ]
+}

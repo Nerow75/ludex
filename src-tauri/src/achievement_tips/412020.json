@@ -1,0 +1,97 @@
+{
+  "appid": 412020,
+  "game": "Metro Exodus",
+  "checked": "2027-01-01",
+  "hidden": {
+    "coachman": {"fr": "Garde-frein", "en": "Brakeman"},
+    "d1": {"fr": "Duke", "en": "Duke"},
+    "righteous_vengeance": {"fr": "Vengeance légitime", "en": "Righteous vengeance"},
+    "carmaheddon": {"fr": "Vanmageddon", "en": "Carmaheddon"},
+    "d2": {"fr": "Damir", "en": "Damir"},
+    "a3": {"fr": "Aliosha", "en": "Alyosha"},
+    "full_band": {"fr": "Force maximale", "en": "Full Strength"},
+    "all_bad": {"fr": "Voyage éternel", "en": "Eternal Voyage"},
+    "all_good": {"fr": "Votre destination", "en": "Your Destination"},
+    "dlc_01_dodge_master": {"fr": "Pro de l'esquive", "en": "Dodge master"}
+  },
+  "tips": [
+    {
+      "achievement": "crew_friend",
+      "tip": {"fr": "La guitare est en haut d'une tour tenue par des bandits. La peluche est tout au sud de la carte, dans le nid d'un démon : tu peux l'attraper et fuir sans te battre.", "en": "The guitar is at the top of a tower held by bandits. The teddy bear is in the far south of the map, in a demon's nest: you can grab it and run without a fight."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/170540/article/metro-exodus-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/metro-exodus-guide-how-to-get-the-good-ending-guitar-teddy-bear-and-guils-family-photo"}
+      ]
+    },
+    {
+      "achievement": "d1",
+      "missable": true,
+      "tip": {"fr": "Tout se joue sur le pont, à la fin du niveau de la Volga. Traverse-le sans donner l'alerte, et sauvegarde avant.", "en": "It all depends on the bridge, at the end of the Volga level. Cross it without raising the alarm, and save before it."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/170653/article/metro-exodus-how-to-save-all-your-team-members-full-strength-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/metro-exodus-guide-how-to-save-duke-have-damir-stay-back-in-caspian-and-prevent-alyosha-from-getting-hurt"}
+      ]
+    },
+    {
+      "achievement": "d2",
+      "missable": true,
+      "tip": {"fr": "Dans le niveau Caspienne, rends service à la personne qui te guide, libère les esclaves, et reste discret pendant la dernière mission.", "en": "In the Caspian level, help the person who guides you, free the slaves, and stay hidden during the last mission."},
+      "spoiler": {"fr": "Guil veut une photo de famille, rangée dans le bunker sous le phare. Les esclaves sont à la casse et dans l'épave du navire.", "en": "Guil wants a family photo, kept in the bunker under the lighthouse. The slaves are at the scrap heap and in the beached ship."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/170653/article/metro-exodus-how-to-save-all-your-team-members-full-strength-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/metro-exodus-guide-how-to-save-duke-have-damir-stay-back-in-caspian-and-prevent-alyosha-from-getting-hurt"}
+      ]
+    },
+    {
+      "achievement": "a3",
+      "missable": true,
+      "tip": {"fr": "Dans la taïga, n'attaque aucun habitant de la forêt, même sans le tuer. Passe à côté d'eux sans être vu.", "en": "In the taiga, don't attack anyone who lives in the forest, not even to knock them out. Get past them unseen."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/170653/article/metro-exodus-how-to-save-all-your-team-members-full-strength-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/metro-exodus-guide-how-to-save-duke-have-damir-stay-back-in-caspian-and-prevent-alyosha-from-getting-hurt"}
+      ]
+    },
+    {
+      "achievement": "full_band",
+      "missable": true,
+      "tip": {"fr": "Trois équipiers à protéger, un par grand niveau ouvert : Volga, Caspienne et taïga. La discrétion décide presque tout, alors garde une sauvegarde avant chaque dernière mission.", "en": "Three crew members to protect, one in each big open level: Volga, Caspian and taiga. Stealth decides almost everything, so keep a save before each last mission."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/170653/article/metro-exodus-how-to-save-all-your-team-members-full-strength-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/metro-exodus-guide-how-to-save-duke-have-damir-stay-back-in-caspian-and-prevent-alyosha-from-getting-hurt"}
+      ]
+    },
+    {
+      "achievement": "all_good",
+      "missable": true,
+      "tip": {"fr": "Ne tue jamais un ennemi qui se rend, libère les prisonniers et aide l'équipage. Ces choix comptent dès la Volga.", "en": "Never kill an enemy who surrenders, free the prisoners and help the crew. These choices count from the Volga level on."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/170653/article/metro-exodus-how-to-save-all-your-team-members-full-strength-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/metro-exodus-guide-how-to-get-the-good-ending-guitar-teddy-bear-and-guils-family-photo"}
+      ]
+    },
+    {
+      "achievement": "full_armor_set",
+      "tip": {"fr": "Presque toutes sont dans les deux grandes zones ouvertes, la Volga et la Caspienne. Fouille-les avant de prendre le train : plusieurs sont hors du chemin de l'histoire.", "en": "Almost all of them are in the two big open areas, Volga and Caspian. Search them before you take the train: several are off the story path."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/170420/article/metro-exodus-where-to-find-all-suit-upgrades-locations-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/metro-exodus-guide-where-to-find-all-suit-upgrades"}
+      ]
+    },
+    {
+      "achievement": "kaleidoscope",
+      "tip": {"fr": "Les lunettes de vision nocturne sont dans le niveau de la Volga. Libère les prisonniers d'un camp de bandits : on te donne la clé de la porte qui les garde.", "en": "The night vision goggles are in the Volga level. Free the prisoners of a bandit camp: you get the key to the door that guards them."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/metro-exodus-guide-where-to-find-all-suit-upgrades"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3856-metro-exodus.html"}
+      ]
+    },
+    {
+      "achievement": "dlc_02_trapper",
+      "tip": {"fr": "Prépare cinq cocktails Molotov à l'établi avant de commencer. Les pièges sont dans les pièces proches des portes rouges.", "en": "Make five Molotov cocktails at the crafting bench before you start. The traps are in rooms close to the red doors."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/all-captains-trap-location-metro-exodus-sams-story-dlc/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/192400/article/metro-exodus-sams-story-dlc-how-to-get-the-best-ending-a-man-of-principle-guide/"}
+      ]
+    }
+  ]
+}

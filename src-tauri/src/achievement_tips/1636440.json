@@ -1,0 +1,137 @@
+{
+  "appid": 1636440,
+  "game": "SILENT HILL: Townfall",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_1": {"fr": "Bienvenue à St. Amelia", "en": "Welcome To St. Amelia"},
+    "ACH_2": {"fr": "Démission", "en": "Resignation"},
+    "ACH_3": {"fr": "Nuit blanche", "en": "A Long Night Ahead"},
+    "ACH_4": {"fr": "Le patient", "en": "The Patient"},
+    "ACH_5": {"fr": "Tous pour un", "en": "Many Into One"},
+    "ACH_6": {"fr": "Les clés du château", "en": "Key To The Castle"},
+    "ACH_7": {"fr": "En quête de soi", "en": "Find Yourself"},
+    "ACH_8": {"fr": "Inéluctable", "en": "Can't Change Things"},
+    "ACH_9": {"fr": "L'effaceur", "en": "Eraser"},
+    "ACH_11": {"fr": "Pour St. Amelia", "en": "For St. Amelia"},
+    "ACH_12": {"fr": "Pour toujours", "en": "Here To Stay"},
+    "ACH_13": {"fr": "De pire en pire", "en": "Just Making Things Worse"},
+    "ACH_14": {"fr": "Instinct animal", "en": "Let's Talk This Out"},
+    "ACH_15": {"fr": "Quatrième dimension", "en": "Sci-fi-lent Hill"},
+    "ACH_20": {"fr": "Souvenirs flous", "en": "Blur Your Eyes"},
+    "ACH_22": {"fr": "Arme futuriste", "en": "Future Hardware"},
+    "ACH_23": {"fr": "Hachement bien", "en": "Here's Simon!"},
+    "ACH_25": {"fr": "Violence créative", "en": "Creative Process"},
+    "ACH_26": {"fr": "Brique-à-brac", "en": "Long-Range Masonry"},
+    "ACH_27": {"fr": "Imprécision mortelle", "en": "Pinpoint Inaccuracy"},
+    "ACH_28": {"fr": "Deuil éternel", "en": "Missing The Point Entirely"},
+    "ACH_29": {"fr": "Pull !", "en": "Pull!"},
+    "ACH_30": {"fr": "Cache-cache", "en": "Isolating Experience"},
+    "ACH_31": {"fr": "Ondes captivantes", "en": "Static Distractions"},
+    "ACH_32": {"fr": "Mise en bouteille", "en": "Lured Off Track"},
+    "ACH_33": {"fr": "Alarme utile", "en": "Alarmingly Effective"},
+    "ACH_34": {"fr": "Appel rejeté", "en": "Reject The Help"},
+    "ACH_36": {"fr": "Soins réservés", "en": "Save It For The Patients"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_10",
+      "tip": {"fr": "La difficulté ne compte pas : choisis la plus facile. Profites-en pour viser l'une des deux fins réservées à la Nouvelle partie +.", "en": "Difficulty does not matter: pick the easiest one. Use the run to aim for one of the two endings reserved for New Game Plus."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/silent-hill-townfall-how-to-unlock-every-trophy-and-achievement/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/silent-hill-townfall-difficulty-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/silent-hill-townfall-guide-how-to-get-all-five-endings"}
+      ]
+    },
+    {
+      "achievement": "ACH_11",
+      "tip": {"fr": "Aucun choix précis ne décide de la fin : c'est ta façon de jouer. Avec Simon, évite de tuer, et ramasse le plus possible d'indices et de documents.", "en": "No single choice decides the ending: your play style does. As Simon, avoid kills and pick up as many clues and documents as you can."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/silent-hill-townfall-how-to-unlock-every-trophy-and-achievement/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/silent-hill-townfall-guide-how-to-get-all-five-endings"}
+      ]
+    },
+    {
+      "achievement": "ACH_12",
+      "tip": {"fr": "Il faut un équilibre entre les découvertes et les ennemis tués. Garde une sauvegarde manuelle vers la fin, et tue plus ou moins d'ennemis depuis là.", "en": "You need a balance between discoveries and kills. Keep a manual save near the end, and kill more or fewer enemies from there."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/silent-hill-townfall-how-to-unlock-every-trophy-and-achievement/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/silent-hill-townfall-guide-how-to-get-all-five-endings"}
+      ]
+    },
+    {
+      "achievement": "ACH_13",
+      "tip": {"fr": "Tue tout ce que tu croises et laisse de côté les documents. C'est la fin la plus facile à obtenir.", "en": "Kill everything you meet and leave the documents alone. It is the easiest ending to get."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/silent-hill-townfall-how-to-unlock-every-trophy-and-achievement/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/silent-hill-townfall-guide-how-to-get-all-five-endings"}
+      ]
+    },
+    {
+      "achievement": "ACH_14",
+      "tip": {"fr": "Seulement en Nouvelle partie +. Il faut trouver trois pièces et les glisser dans trois tirelires en forme de chien, puis battre le boss final comme d'habitude.", "en": "New Game Plus only. Find three coins and drop them in three dog-shaped collection banks, then beat the final boss as usual."},
+      "spoiler": {"fr": "Pièce de bronze : arrière-boutique du Video Star (partie 1). Pièce d'argent : remise d'une cour à Clara Woods (partie 4). Pièce d'or : salle 793, à déverrouiller en même temps que la porte de l'histoire (partie 6).", "en": "Bronze coin: back room of the Video Star (part 1). Silver coin: a yard shed in Clara Woods (part 4). Gold coin: Room 793, to unlock at the same time as the story door (part 6)."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/silent-hill-townfall-how-to-unlock-every-trophy-and-achievement/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/silent-hill-townfall-guide-how-to-get-all-five-endings"}
+      ]
+    },
+    {
+      "achievement": "ACH_15",
+      "tip": {"fr": "Seulement en Nouvelle partie +. Il faut interagir avec trois livres étranges et récupérer une carte d'accès cachée derrière une porte à symboles.", "en": "New Game Plus only. You need three strange books and an access card hidden behind a door with symbols."},
+      "spoiler": {"fr": "Livres : maison de Zoe (partie 1), une boutique de Clara Woods (partie 4), salle 621 (partie 6). La carte est à l'étage de l'hôtel, en partie 2. Passe-la dans le lecteur près de la dernière porte : le boss final est alors évité.", "en": "Books: Zoe's house (part 1), a shop in Clara Woods (part 4), Room 621 (part 6). The card is upstairs in the hotel, in part 2. Use it on the reader near the last door: the final boss is then skipped."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/silent-hill-townfall-how-to-unlock-every-trophy-and-achievement/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/silent-hill-townfall-guide-how-to-get-all-five-endings"}
+      ]
+    },
+    {
+      "achievement": "ACH_19",
+      "tip": {"fr": "Le jeu n'a pas de choix de chapitre et tu ne peux pas revenir en arrière : fouille chaque partie, remises et arrière-cours comprises, avant de la quitter.", "en": "The game has no chapter select and you can't go back: search each part, sheds and backyards included, before you leave it."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/silent-hill-townfall-how-to-unlock-every-trophy-and-achievement/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-collectibles-in-silent-hill-townfall/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/silent-hill-townfall-tips-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_20",
+      "tip": {"fr": "Ne les ramasse pas que pour le succès : leurs dessins donnent le code d'une porte, utile pour une autre fin.", "en": "Don't collect them for the achievement alone: their pictures give the code of a door you need for another ending."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/silent-hill-townfall-how-to-unlock-every-trophy-and-achievement/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/silent-hill-townfall-guide-how-to-get-all-five-endings"}
+      ]
+    },
+    {
+      "achievement": "ACH_21",
+      "tip": {"fr": "Le CRTV ne se trouve que dans les parties jouées avec Simon. Allume-le dans chaque nouveau lieu, et après chaque changement de décor.", "en": "You only have the CRTV in the parts played as Simon. Turn it on in every new place, and after each change of scenery."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/silent-hill-townfall-how-to-unlock-every-trophy-and-achievement/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/silent-hill-townfall-tips-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_24",
+      "tip": {"fr": "Combine dès que tu peux : remplir une poche de perfusion vide compte déjà comme un objet créé.", "en": "Combine items whenever you can: filling an empty IV bag already counts as a created item."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/silent-hill-townfall-how-to-unlock-every-trophy-and-achievement/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/silent-hill-townfall-tips-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_34",
+      "tip": {"fr": "Les sauvegardes automatiques sont permises, pas celles du téléphone. Combine ce défi avec la fin la plus facile, où mourir n'a pas d'importance.", "en": "Autosaves are allowed, phone saves are not. Pair this challenge with the easiest ending, where dying does not matter."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/silent-hill-townfall-how-to-unlock-every-trophy-and-achievement/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/silent-hill-townfall-guide-how-to-get-all-five-endings"}
+      ]
+    },
+    {
+      "achievement": "ACH_35",
+      "tip": {"fr": "Repère les coffrets bleus fermés à clé : la clé se trouve toujours dans les environs, souvent dans un tiroir ou un placard.", "en": "Look for the locked blue boxes: the key is always nearby, often in a drawer or a cabinet."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/silent-hill-townfall-how-to-unlock-every-trophy-and-achievement/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-collectibles-in-silent-hill-townfall/"}
+      ]
+    }
+  ]
+}

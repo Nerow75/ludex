@@ -9,7 +9,7 @@ import { FriendsView } from "../components/FriendsView";
 import { HistoryList } from "../components/HistoryList";
 import { HomeView } from "../components/HomeView";
 import { ProgressBoard } from "../components/ProgressBoard";
-import { ChartIcon, CompassIcon, FriendsIcon, GridIcon, HomeIcon, SparkIcon, StackIcon, StorageIcon, TagIcon, TrophyIcon } from "../components/Icons";
+import { BoardIcon, ChartIcon, ClockIcon, CompassIcon, DownloadIcon, DriveIcon, FriendsIcon, GiftIcon, GridIcon, GridSmallIcon, HeartIcon, HomeIcon, ImageIcon, JournalIcon, SaveIcon, SparkIcon, StackIcon, StarIcon, StorageIcon, TagIcon, TrophyIcon } from "../components/Icons";
 import { JournalView } from "../components/JournalView";
 import { OffersView } from "../components/OffersView";
 import { SavesPage } from "../components/SavesPage";
@@ -59,6 +59,7 @@ export interface SectionContext {
 export interface SectionScreen {
   id: string;
   label: string;
+  icon: () => ReactNode;
   render?: (ctx: SectionContext) => ReactNode;
   scope?: (game: Game) => boolean;
   filters?: (filter: Filter) => boolean;
@@ -90,7 +91,7 @@ export interface Section {
   /** Texte de la grille vide (sans recherche ni filtre). */
   empty?: string;
   withoutGames?: boolean;
-  /** Écrans réunis sous l'entrée, en onglets en haut de la page. L'écran affiché décide alors seul
+  /** Écrans réunis sous l'entrée, en logos dans la barre latérale (en onglets en haut de la page pour le pied). L'écran affiché décide alors seul
       de `render`, `scope`, `filters`, `empty` et `withoutGames`. */
   screens?: readonly SectionScreen[];
   /** Entrée du pied de la barre, en icône. */
@@ -149,16 +150,17 @@ export const SECTIONS: readonly Section[] = [
     get label() { return text().library; },
     icon: GridIcon,
     screens: [
-      { id: "all", get label() { return text().all; }, filters: (f) => f !== "favorites" },
+      { id: "all", icon: GridSmallIcon, get label() { return text().all; }, filters: (f) => f !== "favorites" },
       {
         id: "favorites",
+        icon: () => <StarIcon />,
         get label() { return text().favorites; },
         scope: (g) => g.favorite,
         filters: launchersOnly,
         get empty() { return text().favoritesEmpty; },
       },
-      { id: "tags", get label() { return text().tags; }, render: (ctx) => <TagsView {...ctx} games={ctx.cards} /> },
-      { id: "gog", get label() { return text().gog; }, withoutGames: true, render: (ctx) => <NotInstalledView {...ctx} /> },
+      { id: "tags", icon: TagIcon, get label() { return text().tags; }, render: (ctx) => <TagsView {...ctx} games={ctx.cards} /> },
+      { id: "gog", icon: DownloadIcon, get label() { return text().gog; }, withoutGames: true, render: (ctx) => <NotInstalledView {...ctx} /> },
     ],
   },
   {
@@ -166,9 +168,9 @@ export const SECTIONS: readonly Section[] = [
     get label() { return text().finds; },
     icon: CompassIcon,
     screens: [
-      { id: "discover", get label() { return text().discover; }, render: (ctx) => <DiscoverView {...ctx} /> },
-      { id: "wishlist", get label() { return text().wishlist; }, withoutGames: true, render: (ctx) => <WishlistView {...ctx} /> },
-      { id: "offers", get label() { return text().offers; }, withoutGames: true, render: (ctx) => <OffersView {...ctx} /> },
+      { id: "discover", icon: SparkIcon, get label() { return text().discover; }, render: (ctx) => <DiscoverView {...ctx} /> },
+      { id: "wishlist", icon: HeartIcon, get label() { return text().wishlist; }, withoutGames: true, render: (ctx) => <WishlistView {...ctx} /> },
+      { id: "offers", icon: GiftIcon, get label() { return text().offers; }, withoutGames: true, render: (ctx) => <OffersView {...ctx} /> },
     ],
   },
   {
@@ -176,11 +178,11 @@ export const SECTIONS: readonly Section[] = [
     get label() { return text().activity; },
     icon: ChartIcon,
     screens: [
-      { id: "progress", get label() { return text().progress; }, render: (ctx) => <ProgressBoard {...ctx} games={ctx.cards} /> },
-      { id: "history", get label() { return text().history; }, render: (ctx) => <HistoryList {...ctx} games={ctx.cards} /> },
-      { id: "journal", get label() { return text().journal; }, render: (ctx) => <JournalView {...ctx} /> },
-      { id: "stats", get label() { return text().stats; }, render: (ctx) => <StatsView {...ctx} /> },
-      { id: "recap", get label() { return text().recap; }, render: (ctx) => <RecapView {...ctx} /> },
+      { id: "progress", icon: BoardIcon, get label() { return text().progress; }, render: (ctx) => <ProgressBoard {...ctx} games={ctx.cards} /> },
+      { id: "history", icon: ClockIcon, get label() { return text().history; }, render: (ctx) => <HistoryList {...ctx} games={ctx.cards} /> },
+      { id: "journal", icon: JournalIcon, get label() { return text().journal; }, render: (ctx) => <JournalView {...ctx} /> },
+      { id: "stats", icon: ChartIcon, get label() { return text().stats; }, render: (ctx) => <StatsView {...ctx} /> },
+      { id: "recap", icon: SparkIcon, get label() { return text().recap; }, render: (ctx) => <RecapView {...ctx} /> },
     ],
   },
   {
@@ -189,10 +191,11 @@ export const SECTIONS: readonly Section[] = [
     icon: TrophyIcon,
     screens: [
       // Succès Steam : total, jeux à 100 %, les plus rares, derniers déblocages.
-      { id: "showcase", get label() { return text().showcase; }, render: (ctx) => <ShowcaseView {...ctx} /> },
+      { id: "showcase", icon: TrophyIcon, get label() { return text().showcase; }, render: (ctx) => <ShowcaseView {...ctx} /> },
       // Captures Steam et Xbox Game Bar, jeu par jeu.
       {
         id: "screenshots",
+        icon: ImageIcon,
         get label() { return text().screenshots; },
         render: (ctx) => (
           <ScreenshotsPage
@@ -217,9 +220,9 @@ export const SECTIONS: readonly Section[] = [
     icon: StorageIcon,
     foot: true,
     screens: [
-      { id: "storage", get label() { return text().storage; }, render: (ctx) => <StorageView {...ctx} /> },
+      { id: "storage", icon: DriveIcon, get label() { return text().storage; }, render: (ctx) => <StorageView {...ctx} /> },
       // Copies de sécurité des sauvegardes (base Ludusavi).
-      { id: "saves", get label() { return text().saves; }, render: (ctx) => <SavesPage games={ctx.games} /> },
+      { id: "saves", icon: SaveIcon, get label() { return text().saves; }, render: (ctx) => <SavesPage games={ctx.games} /> },
     ],
   },
 ];

@@ -1,0 +1,67 @@
+{
+  "appid": 2384580,
+  "game": "DYNASTY WARRIORS: ORIGINS",
+  "checked": "2027-01-01",
+  "hidden": {
+    "eTROPHY_CLEAR_1ST_BATTLE": {"fr": "La première bataille", "en": "The First Battle"},
+    "eTROPHY_CLEAR_1ST_CHAPTER": {"fr": "La répression des Turbans jaunes", "en": "Suppressing the Yellow Turbans"},
+    "eTROPHY_CLEAR_2ND_CHAPTER": {"fr": "Victoire contre Dong Zhuo", "en": "Bringing Down Dong Zhuo"},
+    "eTROPHY_CLEAR_3RD_CHAPTER": {"fr": "Lutte de pouvoir", "en": "The Struggle for Supremacy"},
+    "eTROPHY_CLEAR_4TH_CHAPTER": {"fr": "Chacun sa voie", "en": "To Each Their Own Path"},
+    "eTROPHY_CLEAR_5TH_SOUSOU": {"fr": "La voie du pouvoir", "en": "The Path to Power"},
+    "eTROPHY_CLEAR_5TH_SOUSOU_TRUE": {"fr": "La véritable voie du pouvoir", "en": "The True Path to Power"},
+    "eTROPHY_CLEAR_5TH_SONGO": {"fr": "L'avenir du Wu", "en": "The Future of Wu"},
+    "eTROPHY_CLEAR_5TH_SONGO_TRUE": {"fr": "Le véritable avenir du Wu", "en": "The True Future of Wu"},
+    "eTROPHY_CLEAR_5TH_RYUBI": {"fr": "Un monde juste", "en": "A Just World"},
+    "eTROPHY_CLEAR_5TH_RYUBI_TRUE": {"fr": "Un monde véritablement juste", "en": "A Truly Just World"},
+    "eTROPHY_RESCUE_GENERAL_FROM_DEATH": {"fr": "À l'encontre du destin", "en": "Defying Fate"},
+    "eTROPHY_DEFEAT_RYOFU_IN_KOROUKAN": {"fr": "Le plus fort", "en": "The Strongest"},
+    "eTROPHY_CLEAR_DIFFICULTY_VERY_HARD": {"fr": "Le guerrier ultime", "en": "The Ultimate Warrior"}
+  },
+  "tips": [
+    {
+      "achievement": "eTROPHY_CLEAR_5TH_SOUSOU_TRUE",
+      "tip": {"fr": "Finis d'abord cette histoire, puis rejoue certaines batailles et change leur issue. Le menu des histoires donne un indice pour chacune.", "en": "Finish this story first, then replay some battles and change how they end. The story menu gives a hint for each one."},
+      "spoiler": {"fr": "Commence par la fuite du château de Wan : bats vite tous les officiers ennemis pour sauver Dian Wei avant la retraite.", "en": "Start with the escape from Wan Castle: quickly beat every enemy officer to save Dian Wei before the retreat."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dynasty-warriors-origins-how-to-unlock-all-true-endings"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/525114/article/dynasty-warriors-origins-how-to-get-the-wei-true-ending/"}
+      ]
+    },
+    {
+      "achievement": "eTROPHY_CLEAR_5TH_SONGO_TRUE",
+      "tip": {"fr": "Finis d'abord cette histoire, puis rejoue certaines batailles et change leur issue. Le menu des histoires donne un indice pour chacune.", "en": "Finish this story first, then replay some battles and change how they end. The story menu gives a hint for each one."},
+      "spoiler": {"fr": "Commence par Xiangyang, au chapitre 3 : il faut y sauver Sun Jian.", "en": "Start with Xiangyang, in chapter 3: you must save Sun Jian there."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dynasty-warriors-origins-how-to-unlock-all-true-endings"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/525116/article/dynasty-warriors-origins-how-to-get-wu-shu-true-endings/"}
+      ]
+    },
+    {
+      "achievement": "eTROPHY_CLEAR_5TH_RYUBI_TRUE",
+      "tip": {"fr": "Une seule bataille change tout. Monte en niveau, puis rejoue-la : l'ordre qu'on te donne n'est pas le seul choix.", "en": "A single battle changes everything. Level up, then replay it: the order you are given is not the only choice."},
+      "spoiler": {"fr": "À Changban, au chapitre 5, ne fuis pas : retourne-toi et bats l'armée de Cao Cao.", "en": "At Changban, in chapter 5, don't flee: turn around and beat Cao Cao's army."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dynasty-warriors-origins-how-to-unlock-all-true-endings"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/525116/article/dynasty-warriors-origins-how-to-get-wu-shu-true-endings/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-unlock-all-hypothetical-routes-dynasty-warriors-origins/"}
+      ]
+    },
+    {
+      "achievement": "eTROPHY_GET_ALL_HORSES",
+      "tip": {"fr": "La moitié vient de la paix : fais monter le niveau de paix de chaque province avec les requêtes et les escarmouches. Les autres demandent des défis précis en bataille.", "en": "Half of them come from peace: raise the peace level of each province with requests and skirmishes. The others need specific challenges in battle."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-horses-in-dynasty-warriors-origins/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/525889/article/dynasty-warriors-origins-how-to-unlock-all-horses/"}
+      ]
+    },
+    {
+      "achievement": "eTROPHY_RESCUE_GENERAL_FROM_DEATH",
+      "tip": {"fr": "Dans certaines batailles, un objectif caché change l'histoire. Va plus vite que prévu, ou fais le contraire de l'ordre reçu.", "en": "In some battles, a hidden goal changes the story. Be faster than planned, or do the opposite of your orders."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/dynasty-warriors-origins-how-to-unlock-all-true-endings"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-unlock-all-hypothetical-routes-dynasty-warriors-origins/"}
+      ]
+    }
+  ]
+}

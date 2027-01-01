@@ -1,0 +1,55 @@
+{
+  "appid": 668580,
+  "game": "Atomic Heart",
+  "checked": "2027-01-01",
+  "hidden": {
+    "overKill": {"fr": "Mission accomplie", "en": "Overkill"}
+  },
+  "tips": [
+    {
+      "achievement": "researchHelloPhone",
+      "missable": true,
+      "tip": {"fr": "C'est tout au début, pendant la fête : fouille la place avant de suivre l'objectif, car tu ne reviens pas ici ensuite.", "en": "It is at the very start, during the celebration: look around the square before you follow the objective, because you don't come back here."},
+      "spoiler": {"fr": "La cabine blanche est près de la fontaine et du marchand de glaces.", "en": "The white booth is near the fountain and the ice cream cart."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/atomic-heart-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/450075/article/atomic-heart-where-to-find-the-phone-booth-in-chelomey-how-can-i-help-you-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "researchAnimalDialogue",
+      "tip": {"fr": "Il y en a trois, tous dans le monde ouvert : attends d'être sorti des premiers laboratoires pour les chercher.", "en": "There are three, all in the open world: wait until you are out of the first labs before you look for them."},
+      "spoiler": {"fr": "Une vache au sud-ouest du terrain d'essai 6, un cochon à l'est du terrain 10, et une poule au sud du terrain 11.", "en": "A cow southwest of Testing Ground 6, a pig east of Testing Ground 10, and a chicken south of Testing Ground 11."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/449925/article/atomic-heart-where-to-find-the-talking-dead-animals-beast-friend-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/atomic-heart-all-talking-animal-locations-beast-friend-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "researchCorpseDialogue",
+      "tip": {"fr": "Il y en a 46, et certains lieux ne se revisitent pas. Scanne chaque pièce avant d'en sortir.", "en": "There are 46, and some places can't be visited again. Scan each room before you leave it."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/atomic-heart-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/atomic-heart-all-collectible-locations"}
+      ]
+    },
+    {
+      "achievement": "researchCollectAllAudioDiary",
+      "missable": true,
+      "tip": {"fr": "Il y en a 81. Ceux du premier laboratoire ne sont plus accessibles ensuite : scanne chaque salle dès le début du jeu.", "en": "There are 81. The ones in the first lab can't be reached later: scan every room from the start of the game."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/atomic-heart-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/atomic-heart-all-collectible-locations"}
+      ]
+    },
+    {
+      "achievement": "battleAssimilationIsIncomplete",
+      "missable": true,
+      "tip": {"fr": "Dans la partie envahie par les plantes du complexe Vavilov, suis une pousse volante et détruis-la pendant qu'elle s'attaque à un corps, avant la transformation.", "en": "In the plant-infested part of the Vavilov complex, follow a flying sprout and destroy it while it takes over a body, before the change is done."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/atomic-heart-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/450879/article/atomic-heart-how-to-stop-a-sprout-from-turning-into-a-mutant-assimilation-procedure-interrupted-guide/"}
+      ]
+    }
+  ]
+}

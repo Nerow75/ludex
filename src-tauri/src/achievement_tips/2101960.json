@@ -1,0 +1,73 @@
+{
+  "appid": 2101960,
+  "game": "Cronos: The New Dawn",
+  "checked": "2027-01-01",
+  "hidden": {
+    "AFlickerOfHope": {"fr": "Une lueur d'espoir", "en": "A Flicker Of Hope"},
+    "DownWithTheSickness": {"fr": "Face au fléau", "en": "Down With The Sickness"},
+    "EssenceAquired": {"fr": "Essence acquise", "en": "Essence Aquired"},
+    "FixingThings": {"fr": "Rectifier le tir", "en": "Fixing Things"},
+    "ForGoodAndForIll": {"fr": "Pour le meilleur et pour le pire", "en": "For Good And For Ill"},
+    "FreeFromAllTheScars": {"fr": "Refermer les blessures", "en": "Free From All The Scars"},
+    "HitLikeATrain": {"fr": "Cheffe de gare", "en": "Hit Like A Train"},
+    "IAmFree": {"fr": "Je suis libre", "en": "I Am Free"},
+    "MyBrothersKeeper": {"fr": "Touche pas à mon frère", "en": "My Brother's Keeper"},
+    "PublicTransport": {"fr": "Transport en commun", "en": "Public Transport"},
+    "PunksNotDead": {"fr": "Punk's Not Dead", "en": "Punks Not Dead!"},
+    "SuchIsOurCalling": {"fr": "Telle est notre vocation", "en": "Such Is Our Calling"},
+    "SuppressedRecomposition": {"fr": "Restructuration réprimée", "en": "Suppressed Recomposition"},
+    "TemporalDestinationReached": {"fr": "Destination temporelle atteinte", "en": "Temporal Destination Reached"},
+    "TheAscendance": {"fr": "L'ascendance", "en": "The Ascendance"},
+    "TheBiggerTheyAre": {"fr": "Plus ils sont gros...", "en": "The Bigger They Are"},
+    "TheOrthodox": {"fr": "Orthodoxe", "en": "The Orthodox"},
+    "ThePathfinder": {"fr": "L'éclaireur", "en": "The Pathfinder"},
+    "TheSacrificeOfTheFlesh": {"fr": "Le sacrifice de la chair", "en": "The Sacrifice Of The Flesh"},
+    "Togetherness": {"fr": "Unité", "en": "Togetherness"},
+    "WelcomeToTheVocation": {"fr": "Bienvenue dans votre mission", "en": "Welcome To The Vocation"},
+    "ANewPath": {"fr": "Une nouvelle voie.", "en": "A New Path"},
+    "OneMansTrash": {"fr": "Les déchets des uns…", "en": "One Man's Trash"},
+    "EyesOfTheVocation": {"fr": "Les yeux de la vocation", "en": "Eyes Of The Vocation"},
+    "Repurposed": {"fr": "Rien ne se perd, tout se transforme", "en": "Repurposed"},
+    "ShakenConviction": {"fr": "Conviction ébranlée.", "en": "Shaken Conviction"},
+    "SecondWind": {"fr": "Second souffle", "en": "Second Wind"},
+    "AgainstTheTide": {"fr": "À contre courant", "en": "Against The Tide"},
+    "AnEndToFear": {"fr": "Et la peur n'est plus", "en": "An End To Fear"},
+    "LazarusProtocol": {"fr": "Protocole Lazare", "en": "Lazarus Protocol"},
+    "UnlikelyAlliance": {"fr": "Alliance improbable", "en": "Unlikely Alliance"},
+    "AdvancedManeuvers": {"fr": "Manœuvres avancées", "en": "Advanced Maneuvers"}
+  },
+  "tips": [
+    {
+      "achievement": "AFlickerOfHope",
+      "tip": {"fr": "Garde une sauvegarde juste avant le dernier boss : un choix vient après le combat, et chaque réponse donne un succès. Recharge pour avoir l'autre.", "en": "Keep a save just before the last boss: a choice comes after the fight, and each answer gives an achievement. Reload to get the other."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/cronos-the-new-dawn-guide-how-to-unlock-all-three-endings"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/cronos-the-new-dawn-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FreeFromAllTheScars",
+      "tip": {"fr": "Impossible dès la première partie : il faut finir le jeu une fois, puis le refaire en Nouvelle partie +. Un choix de plus apparaît alors à la fin.", "en": "Not possible on the first run: finish the game once, then play it again in New Game Plus. One more choice then appears at the end."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/cronos-the-new-dawn-guide-how-to-unlock-all-three-endings"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/cronos-the-new-dawn-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "IAmFree",
+      "tip": {"fr": "Garde une sauvegarde juste avant le dernier boss : un choix vient après le combat, et chaque réponse donne un succès. Recharge pour avoir l'autre.", "en": "Keep a save just before the last boss: a choice comes after the fight, and each answer gives an achievement. Reload to get the other."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/cronos-the-new-dawn-guide-how-to-unlock-all-three-endings"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/cronos-the-new-dawn-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "YouNeverGiveUp",
+      "tip": {"fr": "Impossible dès la première partie : il faut finir le jeu une fois, puis le refaire en Nouvelle partie +. Un choix de plus apparaît alors à la fin.", "en": "Not possible on the first run: finish the game once, then play it again in New Game Plus. One more choice then appears at the end."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/cronos-the-new-dawn-guide-how-to-unlock-all-three-endings"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/cronos-the-new-dawn-trophy-guide/"}
+      ]
+    }
+  ]
+}
