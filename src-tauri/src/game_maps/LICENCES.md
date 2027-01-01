@@ -162,3 +162,5 @@ CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
 OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
+
+Noms français repris d'une autre source que celle des positions : Final Fantasy XIV par l'API publique [XIVAPI](https://v2.xivapi.com) (textes © SQUARE ENIX), DOOM et Heretic par `language.csv` de [GZDoom](https://github.com/ZDoom/gzdoom) (GPL-3.0), Quake par les textes français de sa réédition (© id Software).
