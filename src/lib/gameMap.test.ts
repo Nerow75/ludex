@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { GameMap } from "./api";
-import { bringIn, countCategories, fit, isShown, keepInside, kindOf, placeOf, startCategories, withFound, ZOOM_MAX, zoomAt, zoomMin } from "./gameMap";
+import { bringIn, countCategories, crowded, fit, isShown, keepInside, kindOf, placeOf, startCategories, withFound, ZOOM_MAX, zoomAt, zoomMin } from "./gameMap";
 
 const world = { w: 4000, h: 2000 };
 const box = { w: 800, h: 600 };
@@ -38,6 +38,18 @@ describe("cadrage de la carte", () => {
     const v = fit(box, world, [map.points[2]]);
     expect(v.s).toBeLessThanOrEqual(1.1);
     expect(placeOf(map.points[2], v, world)).toEqual({ x: 400, y: 300 });
+  });
+});
+
+describe("points trop nombreux", () => {
+  it("les réduit quand ils cacheraient la carte, pas quand la place suffit", () => {
+    const far = { x: 0, y: 100, s: 0.2 };
+    expect(crowded(200, 30, far, box, world)).toBe(true);
+    expect(crowded(40, 30, far, box, world)).toBe(false);
+  });
+
+  it("ne compte que la partie visible de la carte", () => {
+    expect(crowded(20, 30, { x: 700, y: 0, s: 0.2 }, box, world)).toBe(true);
   });
 });
 

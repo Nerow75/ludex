@@ -30,3 +30,14 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
+
+## `990080.json`, Hogwarts Legacy
+
+- Noms d'objets et de zones : © Warner Bros. Entertainment Inc., Avalanche Software.
+- Positions, tirées de la sauvegarde et des fichiers du jeu par [Legilimens](https://github.com/Malin001/Legilimens) et reprises dans [hogwarts-legacy-save-map](https://github.com/QtVersed/hogwarts-legacy-save-map). Les deux sont sous la licence MIT ci-dessus, avec ces mentions : `Copyright (c) 2023 Malin001` et `Copyright (c) 2026 Hogwarts Legacy save map contributors`.
+- Ce dépôt marque des positions comme approximatives, car elles viennent de cartes de fans, MapGenie compris : aucune n'est reprise ici.
+
+## `813630.json`, Supraland
+
+- Noms d'objets : © Supra Games.
+- Positions, lues dans les fichiers du jeu par [joric/supraland](https://github.com/joric/supraland), versées dans le domaine public (Unlicense).

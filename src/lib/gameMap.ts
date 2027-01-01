@@ -56,6 +56,15 @@ export function isShown(point: Spot, view: View, box: Size, map: Size): boolean 
   return at.x >= 0 && at.x <= box.w && at.y >= 0 && at.y <= box.h;
 }
 
+/** Part de la carte visible recouverte par ses points à partir de laquelle ils deviennent de petites pastilles. */
+const CROWD = 0.3;
+
+/** Trop de points pour la place visible : vus de loin, ils cacheraient la carte. */
+export function crowded(shown: number, disc: number, view: View, box: Size, map: Size): boolean {
+  const seen = (from: number, size: number, limit: number) => Math.max(1, Math.min(limit, from + size) - Math.max(0, from));
+  return shown * disc * disc > CROWD * seen(view.x, map.w * view.s, box.w) * seen(view.y, map.h * view.s, box.h);
+}
+
 /** Ramène un point trop près du bord, pour que les flèches puissent continuer au-delà. */
 export function bringIn(view: View, point: Spot, box: Size, map: Size): View {
   const at = placeOf(point, view, map);

@@ -1,9 +1,9 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type PointerEvent, type ReactNode } from "react";
 import { gameMap, setMapFound, type Game, type GameMap as MapData, type MapPoint } from "../lib/api";
-import { bringIn, countCategories, fit, kindOf, isShown, keepInside, placeOf, startCategories, withFound, ZOOM_STEP, zoomAt, type View } from "../lib/gameMap";
+import { bringIn, countCategories, crowded, fit, kindOf, isShown, keepInside, placeOf, startCategories, withFound, ZOOM_STEP, zoomAt, type View } from "../lib/gameMap";
 import { t } from "../lib/i18n";
 import { remember, rememberedText } from "../lib/library";
-import { MAP_IMAGES } from "../maps";
+import { MAP_IMAGES, THIN_LINES } from "../maps";
 import { CheckIcon } from "./Icons";
 import { MapIcon } from "./MapIcons";
 
@@ -110,8 +110,8 @@ function MapCanvas({ state: { map, image, found, tick }, title, points, mini = f
   const zones = useMemo(() => new Map(map.zones.map((z) => [z.key, z.name])), [map]);
   const byId = useMemo(() => new Map(points.map((p) => [p.id, p])), [points]);
   const chosen = picked ? (byId.get(picked.id) ?? null) : null;
-  const shown = useRef({ points, chosen });
-  shown.current = { points, chosen };
+  const shown = useRef({ byId, chosen });
+  shown.current = { byId, chosen };
   const framed = mini ? points : map.points;
 
   /** Pose la vue dans des variables CSS : déplacer la carte ne redessine rien dans React. */
@@ -127,10 +127,14 @@ function MapCanvas({ state: { map, image, found, tick }, title, points, mini = f
     el.style.setProperty("--mw", `${world.w * next.s}px`);
     el.style.setProperty("--mh", `${world.h * next.s}px`);
     // Un point hors de la carte ne doit être atteint ni par les flèches, ni par la manette.
+    let inside = 0;
     for (const pt of el.querySelectorAll<HTMLElement>(".gmap__pt")) {
-      const p = shown.current.points.find((q) => q.id === pt.dataset.point);
-      pt.toggleAttribute("data-off", !p || !isShown(p, next, box.current, world));
+      const p = shown.current.byId.get(pt.dataset.point!);
+      const on = p !== undefined && isShown(p, next, box.current, world);
+      pt.toggleAttribute("data-off", !on);
+      if (on) inside += 1;
     }
+    el.classList.toggle("is-crowded", crowded(inside, mini ? 24 : 30, next, box.current, world));
     const at = shown.current.chosen && placeOf(shown.current.chosen, next, world);
     const c = card.current;
     if (!at || !c || box.current.w < NARROW) return;
@@ -242,7 +246,7 @@ function MapCanvas({ state: { map, image, found, tick }, title, points, mini = f
   return (
     <div
       ref={host}
-      className={`gmap ${mini ? "gmap--mini" : ""}`}
+      className={`gmap ${mini ? "gmap--mini" : ""} ${THIN_LINES.has(map.appid) ? "gmap--thin" : ""}`}
       role="group"
       aria-label={text.label(title)}
       tabIndex={-1}

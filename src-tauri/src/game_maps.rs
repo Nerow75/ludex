@@ -7,7 +7,11 @@ use serde::{Deserialize, Deserializer, Serialize};
 use std::collections::{BTreeMap, BTreeSet, HashSet};
 use tauri::{AppHandle, Manager};
 
-const FILES: &[(u32, &str)] = &[(1_030_300, include_str!("game_maps/1030300.json"))];
+const FILES: &[(u32, &str)] = &[
+    (813_630, include_str!("game_maps/813630.json")),
+    (990_080, include_str!("game_maps/990080.json")),
+    (1_030_300, include_str!("game_maps/1030300.json")),
+];
 
 pub const MAX_FOUND: usize = 5000;
 const ID_LEN: usize = 8;
