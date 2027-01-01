@@ -472,6 +472,8 @@ pub struct Env {
     pub steam_root: Option<PathBuf>,
     /// Dossier d'Ubisoft Connect, qui contient `savegames`.
     pub ubisoft_root: Option<PathBuf>,
+    /// Dossier d'un jeu précis, pour ceux qui y rangent leurs sauvegardes.
+    pub game: Option<PathBuf>,
 }
 
 fn env_path(name: &str) -> Option<PathBuf> {
@@ -493,6 +495,7 @@ impl Env {
             user_name: std::env::var("USERNAME").ok().filter(|u| !u.is_empty()),
             steam_root: crate::library::steam_root(),
             ubisoft_root: crate::library::ubisoft_root(),
+            game: None,
             home,
         }
     }
@@ -1226,6 +1229,7 @@ mod tests {
             user_name: Some("Joueur".into()),
             steam_root: Some(dir.join("Steam")),
             ubisoft_root: None,
+            game: None,
             home: Some(home),
         }
     }

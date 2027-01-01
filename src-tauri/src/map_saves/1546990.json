@@ -1,0 +1,611 @@
+{
+ "003aef9b": [
+  "gone:-236.9,-588.1"
+ ],
+ "0061cff2": [
+  "gone:-560.1,703.6"
+ ],
+ "01c8fd21": [
+  "on:RAMPAGE_18_FLAG"
+ ],
+ "05347a10": [
+  "gone:-856.3,228.5"
+ ],
+ "06b73786": [
+  "gone:-234.7,-1082.6"
+ ],
+ "06e8fde3": [
+  "on:FLAG_USJ10_PASSED"
+ ],
+ "071d1ff0": [
+  "gone:-1726.5,-419.2"
+ ],
+ "0b0aad58": [
+  "on:RAMPAGE_17_FLAG"
+ ],
+ "0bc1ff53": [
+  "on:FLAG_USJ35_PASSED"
+ ],
+ "0bee167c": [
+  "on:FLAG_4X4_MISSION1_PASSED"
+ ],
+ "0c6d7a81": [
+  "on:FLAG_USJ18_PASSED"
+ ],
+ "0e12ebf8": [
+  "gone:-1093.7,-600.1"
+ ],
+ "1089396a": [
+  "on:FLAG_USJ4_PASSED"
+ ],
+ "1123eae3": [
+  "gone:-1349.1,-1090.4"
+ ],
+ "11a43958": [
+  "on:RAMPAGE_11_FLAG"
+ ],
+ "1216dd5c": [
+  "on:FLAG_USJ8_PASSED"
+ ],
+ "135f7fe5": [
+  "on:RAMPAGE_27_FLAG"
+ ],
+ "19a45819": [
+  "gone:-994.0,-250.3"
+ ],
+ "1cc121ba": [
+  "gone:-46.6,257.7"
+ ],
+ "1da2a395": [
+  "gone:70.1,-479.6"
+ ],
+ "2195b800": [
+  "on:FLAG_USJ36_PASSED"
+ ],
+ "237893d3": [
+  "on:DONE_HELI4_PROGRESS"
+ ],
+ "251f5e36": [
+  "gone:519.9,-135.4"
+ ],
+ "2536a5b0": [
+  "gone:-1369.3,-1255.7"
+ ],
+ "258ce4a9": [
+  "gone:-1829.1,-887.6"
+ ],
+ "26d39afe": [
+  "on:RAMPAGE_33_FLAG"
+ ],
+ "26eddae3": [
+  "gone:-1523.5,-819.1"
+ ],
+ "27137f95": [
+  "gone:472.8,116.0"
+ ],
+ "2bc51219": [
+  "on:RAMPAGE_22_FLAG"
+ ],
+ "2c6606fa": [
+  "on:FLAG_USJ19_PASSED"
+ ],
+ "2e148ab3": [
+  "on:FLAG_USJ31_PASSED"
+ ],
+ "2e81e54b": [
+  "on:DONE_HELI2_PROGRESS"
+ ],
+ "30ab1bbb": [
+  "gone:-1090.2,-1199.2"
+ ],
+ "324d7e9b": [
+  "on:FLAG_ASSIN_MISSION4_PASSED"
+ ],
+ "342aa776": [
+  "gone:-1161.6,431.1"
+ ],
+ "34aed7e1": [
+  "on:RAMPAGE_13_FLAG"
+ ],
+ "34b7aad8": [
+  "gone:-172.4,-1341.3"
+ ],
+ "3536c6fa": [
+  "gone:531.4,1273.7"
+ ],
+ "3619b3aa": [
+  "gone:352.5,282.2"
+ ],
+ "36dcb75d": [
+  "gone:-368.4,-1733.2"
+ ],
+ "38287c9f": [
+  "on:RAMPAGE_20_FLAG"
+ ],
+ "38a1f8d4": [
+  "on:FLAG_USJ26_PASSED"
+ ],
+ "3a8a1c04": [
+  "gone:413.9,1217.4"
+ ],
+ "3c11ed23": [
+  "gone:107.5,-551.9"
+ ],
+ "3f299f52": [
+  "on:FLAG_USJ21_PASSED"
+ ],
+ "3f9a45cf": [
+  "on:RAMPAGE_06_FLAG"
+ ],
+ "3fb2b517": [
+  "on:RAMPAGE_01_FLAG"
+ ],
+ "40999851": [
+  "gone:233.9,-132.2"
+ ],
+ "41fbd1a7": [
+  "gone:-1567.3,-1055.5"
+ ],
+ "42b24b35": [
+  "gone:491.8,-45.3"
+ ],
+ "430833c3": [
+  "gone:-451.5,1119.7"
+ ],
+ "43e5fcfc": [
+  "gone:271.3,932.9"
+ ],
+ "44174044": [
+  "on:RAMPAGE_29_FLAG"
+ ],
+ "44a033f6": [
+  "gone:-1366.4,-928.0"
+ ],
+ "4523437b": [
+  "gone:70.5,599.3"
+ ],
+ "45a0cb99": [
+  "gone:82.7,1113.8"
+ ],
+ "462e26eb": [
+  "on:FLAG_USJ17_PASSED"
+ ],
+ "46689c1f": [
+  "on:RAMPAGE_31_FLAG"
+ ],
+ "47cbd4d5": [
+  "on:RAMPAGE_35_FLAG"
+ ],
+ "48d686a8": [
+  "gone:-1550.1,1403.1"
+ ],
+ "4b57e637": [
+  "gone:424.5,89.3"
+ ],
+ "4ba37faf": [
+  "on:RAMPAGE_32_FLAG"
+ ],
+ "4eb3d36d": [
+  "on:RAMPAGE_05_FLAG"
+ ],
+ "4ecd5d36": [
+  "on:FLAG_USJ20_PASSED"
+ ],
+ "54f5b774": [
+  "on:RAMPAGE_04_FLAG"
+ ],
+ "552328ba": [
+  "gone:-1195.2,-317.7"
+ ],
+ "577d5da5": [
+  "on:FLAG_ASSIN_MISSION5_PASSED"
+ ],
+ "58215aef": [
+  "gone:-1059.6,-274.5"
+ ],
+ "5821ec4e": [
+  "gone:-802.9,-1184.6"
+ ],
+ "5b80192d": [
+  "gone:-1072.5,351.7"
+ ],
+ "5d22fd31": [
+  "on:FLAG_COMPLETE_RCHELI_ONCE"
+ ],
+ "60cb751d": [
+  "gone:-1477.3,-881.0"
+ ],
+ "60cebc78": [
+  "gone:-864.3,-576.6"
+ ],
+ "614cc1f2": [
+  "gone:193.9,678.8"
+ ],
+ "65e96ab5": [
+  "gone:183.1,-652.9"
+ ],
+ "66a55238": [
+  "gone:-1024.6,-1494.6"
+ ],
+ "679748b5": [
+  "on:FLAG_BMX_2_PASSED"
+ ],
+ "67a733d2": [
+  "on:RAMPAGE_14_FLAG"
+ ],
+ "68419117": [
+  "gone:304.5,376.3"
+ ],
+ "68a16a52": [
+  "gone:162.4,246.4"
+ ],
+ "6b647e1c": [
+  "on:FLAG_USJ32_PASSED"
+ ],
+ "6c62587f": [
+  "on:RAMPAGE_28_FLAG"
+ ],
+ "6cc676f3": [
+  "gone:-855.3,-631.8"
+ ],
+ "6de02b13": [
+  "on:FLAG_USJ6_PASSED"
+ ],
+ "700ab7ca": [
+  "gone:88.0,-991.7"
+ ],
+ "70a7319f": [
+  "on:FLAG_USJ29_PASSED"
+ ],
+ "718d0c17": [
+  "gone:370.9,-469.5"
+ ],
+ "71a8de78": [
+  "gone:69.7,-796.6"
+ ],
+ "736ff56e": [
+  "gone:-979.2,266.7"
+ ],
+ "75813a8a": [
+  "on:RAMPAGE_10_FLAG"
+ ],
+ "75ba7d92": [
+  "on:FLAG_USJ2_PASSED"
+ ],
+ "75fde22d": [
+  "gone:-975.1,191.9"
+ ],
+ "764ef754": [
+  "gone:-1011.7,203.9"
+ ],
+ "76748028": [
+  "on:DONE_HELI1_PROGRESS"
+ ],
+ "773fa06b": [
+  "gone:-834.8,1306.9"
+ ],
+ "77d91b91": [
+  "on:FLAG_USJ15_PASSED"
+ ],
+ "78042e4a": [
+  "gone:428.4,605.9"
+ ],
+ "7ad2b3a5": [
+  "gone:353.7,-564.3"
+ ],
+ "7b4e5bc6": [
+  "gone:-1160.6,-1333.8"
+ ],
+ "7c8d9518": [
+  "gone:298.8,-278.5"
+ ],
+ "7e9d4df9": [
+  "gone:266.3,-249.9"
+ ],
+ "80c6f8b7": [
+  "gone:-1007.3,-869.9"
+ ],
+ "812d625d": [
+  "on:FLAG_USJ12_PASSED"
+ ],
+ "829c9ee5": [
+  "on:FLAG_USJ14_PASSED"
+ ],
+ "85ab9ecc": [
+  "gone:-1104.9,-120.9"
+ ],
+ "86b54543": [
+  "gone:88.5,-804.7"
+ ],
+ "86dc272f": [
+  "on:DONE_HELI3_PROGRESS"
+ ],
+ "87a7906b": [
+  "gone:-451.0,1286.6"
+ ],
+ "8865ed03": [
+  "gone:708.4,-498.2"
+ ],
+ "8899d35c": [
+  "on:RAMPAGE_34_FLAG"
+ ],
+ "8b6c47ff": [
+  "gone:-1187.3,-1041.4"
+ ],
+ "8c626977": [
+  "gone:-1179.9,-576.3"
+ ],
+ "8e167786": [
+  "gone:-567.4,776.1"
+ ],
+ "8fc56beb": [
+  "on:FLAG_ASSIN_MISSION2_PASSED"
+ ],
+ "90382b30": [
+  "on:RAMPAGE_30_FLAG"
+ ],
+ "914cf630": [
+  "gone:-519.0,-599.3"
+ ],
+ "92e75c05": [
+  "on:MM_MISSION_PASSED_ONCE"
+ ],
+ "93ca6fcc": [
+  "gone:-764.3,1266.0"
+ ],
+ "95026df7": [
+  "on:RAMPAGE_02_FLAG"
+ ],
+ "9794ce1e": [
+  "on:RAMPAGE_19_FLAG"
+ ],
+ "97ba6939": [
+  "gone:-685.8,-1495.6"
+ ],
+ "99069454": [
+  "gone:15.2,962.6"
+ ],
+ "9a8a2f0c": [
+  "on:FLAG_USJ27_PASSED"
+ ],
+ "9ca28523": [
+  "gone:-620.8,-1342.4"
+ ],
+ "9cbad307": [
+  "on:FLAG_USJ13_PASSED"
+ ],
+ "a1543d15": [
+  "on:RAMPAGE_26_FLAG"
+ ],
+ "a1ccec24": [
+  "gone:60.7,916.5"
+ ],
+ "a2e09fdb": [
+  "gone:479.6,-1718.5"
+ ],
+ "a420a15e": [
+  "on:FLAG_USJ9_PASSED"
+ ],
+ "a45a1825": [
+  "on:FLAG_USJ11_PASSED"
+ ],
+ "a45eb938": [
+  "gone:14.0,-1500.7"
+ ],
+ "a51c0508": [
+  "gone:205.4,-888.9"
+ ],
+ "a52897dc": [
+  "gone:473.3,16.4"
+ ],
+ "a55dcf4f": [
+  "on:FLAG_USJ22_PASSED"
+ ],
+ "a658cff0": [
+  "gone:-1773.8,-1053.2"
+ ],
+ "a8a65571": [
+  "on:FLAG_USJ34_PASSED"
+ ],
+ "a8e7f8b6": [
+  "on:DONE_OVALRING_PROGRESS"
+ ],
+ "abf5b5de": [
+  "gone:379.6,212.9"
+ ],
+ "ad1d2f58": [
+  "gone:321.8,-774.3"
+ ],
+ "ae194e5d": [
+  "on:RAMPAGE_15_FLAG"
+ ],
+ "af84860e": [
+  "gone:-1280.9,-1146.5"
+ ],
+ "afe4b4e1": [
+  "gone:290.1,295.4"
+ ],
+ "b1880be6": [
+  "gone:-68.9,1124.0"
+ ],
+ "b1abb5a7": [
+  "gone:53.6,-446.5"
+ ],
+ "b3392303": [
+  "on:FLAG_USJ7_PASSED"
+ ],
+ "b4bc30f2": [
+  "gone:-213.0,-1647.1"
+ ],
+ "b8bf1831": [
+  "on:RAMPAGE_21_FLAG"
+ ],
+ "ba6acb5c": [
+  "on:RAMPAGE_25_FLAG"
+ ],
+ "bc70dc4f": [
+  "on:FLAG_USJ3_PASSED"
+ ],
+ "bea1cfd7": [
+  "gone:891.8,873.8"
+ ],
+ "befc0311": [
+  "gone:306.9,1177.5"
+ ],
+ "bf8c72a9": [
+  "on:FLAG_USJ1_PASSED"
+ ],
+ "bff17ee4": [
+  "on:FLAG_USJ25_PASSED"
+ ],
+ "c0cac5a0": [
+  "on:RAMPAGE_16_FLAG"
+ ],
+ "c126eeba": [
+  "gone:-898.7,430.4"
+ ],
+ "c1996da7": [
+  "gone:589.4,36.0"
+ ],
+ "c1c877db": [
+  "gone:-1265.8,-1346.9"
+ ],
+ "c1e8fc6e": [
+  "gone:-1737.2,-299.2"
+ ],
+ "c2181821": [
+  "gone:-16.1,991.7"
+ ],
+ "c5f7e703": [
+  "gone:470.9,1123.6"
+ ],
+ "cc69fc08": [
+  "on:FLAG_USJ28_PASSED"
+ ],
+ "cdde5b2d": [
+  "on:FLAG_BMX_1_PASSED"
+ ],
+ "cfa504d7": [
+  "gone:99.5,-1468.5"
+ ],
+ "cfb1531e": [
+  "gone:-1328.0,-537.1"
+ ],
+ "d008b7e2": [
+  "gone:401.6,431.1"
+ ],
+ "d07f1efa": [
+  "on:RAMPAGE_23_FLAG"
+ ],
+ "d09b367d": [
+  "on:FLAG_KICKSTART_PASSED_1STIME"
+ ],
+ "d20fce75": [
+  "gone:-41.8,922.4"
+ ],
+ "d3927bd6": [
+  "on:FLAG_USJ23_PASSED"
+ ],
+ "d3c64138": [
+  "gone:407.6,1018.2"
+ ],
+ "d79551e4": [
+  "gone:487.2,-81.5"
+ ],
+ "d8234cdf": [
+  "on:FLAG_USJ33_PASSED"
+ ],
+ "da391260": [
+  "on:RAMPAGE_24_FLAG"
+ ],
+ "dca6323a": [
+  "on:FLAG_ASSIN_MISSION1_PASSED"
+ ],
+ "dd7a3f84": [
+  "gone:-104.3,-1600.3"
+ ],
+ "de2a1b23": [
+  "gone:-580.5,-422.6"
+ ],
+ "de737552": [
+  "gone:-1179.2,-718.8"
+ ],
+ "df376cfa": [
+  "gone:-246.9,1219.5"
+ ],
+ "e03a5efa": [
+  "on:FLAG_ASSIN_MISSION3_PASSED"
+ ],
+ "e2b4e91f": [
+  "on:FLAG_USJ30_PASSED"
+ ],
+ "e3728712": [
+  "gone:-310.4,-415.5"
+ ],
+ "e4a5d5d2": [
+  "gone:-1033.4,44.0"
+ ],
+ "e5bd51ff": [
+  "on:RAMPAGE_08_FLAG"
+ ],
+ "eac9fc9a": [
+  "on:FLAG_USJ24_PASSED"
+ ],
+ "eb7cec6b": [
+  "gone:328.7,717.2"
+ ],
+ "ed0f6964": [
+  "on:FLAG_USJ5_PASSED"
+ ],
+ "ee3323ac": [
+  "on:FLAG_USJ16_PASSED"
+ ],
+ "ee7d1c13": [
+  "on:RAMPAGE_03_FLAG"
+ ],
+ "f028482c": [
+  "on:RAMPAGE_07_FLAG"
+ ],
+ "f2e1d39c": [
+  "gone:-1063.5,-965.5"
+ ],
+ "f35f60b1": [
+  "gone:-790.8,1119.4"
+ ],
+ "f5fadd46": [
+  "on:RAMPAGE_09_FLAG"
+ ],
+ "f71ac21b": [
+  "gone:43.4,-15.0"
+ ],
+ "f74e6080": [
+  "gone:-1018.2,-874.1"
+ ],
+ "f78a786a": [
+  "on:RAMPAGE_12_FLAG"
+ ],
+ "f96854d9": [
+  "gone:-829.2,-1461.0"
+ ],
+ "f96b2d85": [
+  "gone:561.6,1157.1"
+ ],
+ "fa6a98f0": [
+  "on:FLAG_CARPARK1_PASSED"
+ ],
+ "fd4276de": [
+  "gone:-233.1,-931.2"
+ ],
+ "fd8d9a0a": [
+  "gone:43.1,-150.9"
+ ],
+ "ff172561": [
+  "gone:-1561.8,-1059.5"
+ ],
+ "ff310aa3": [
+  "gone:-245.4,-323.8"
+ ],
+ "ff6cd931": [
+  "gone:-1131.6,-355.4"
+ ]
+}
