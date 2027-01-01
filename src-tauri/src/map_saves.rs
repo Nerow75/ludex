@@ -13,6 +13,7 @@ mod kraken;
 mod ori;
 mod palworld;
 mod planet_crafter;
+mod rain_world;
 mod unity;
 mod unreal;
 
@@ -68,6 +69,8 @@ enum Naming {
     GameSlot,
     /// Ce début, un numéro, cette fin. Le premier numéro est celui de la première partie.
     Counted(&'static str, &'static str, u32),
+    /// `sav`, puis `sav2` et `sav3` : le premier n'a pas de numéro.
+    Bare(&'static str),
     /// `HL-00-12.sav` : personnage, puis emplacement. Seul le plus récent de chaque personnage compte.
     PerCharacter,
     /// Tout fichier de cette extension, le nom du fichier servant de nom. Les réglages du jeu sont écartés.
@@ -230,6 +233,17 @@ const SOURCES: &[Source] = &[
         title: None,
     },
     Source {
+        map: 312_520,
+        links: include_str!("map_saves/312520.json"),
+        base: Base::LocalLow,
+        folders: &["Videocult", "Rain World"],
+        levels: 0,
+        inner: &[""],
+        naming: Naming::Bare("sav"),
+        read: Read::One(rain_world::read),
+        title: None,
+    },
+    Source {
         map: 504_230,
         links: include_str!("map_saves/504230.json"),
         base: Base::Game,
@@ -317,6 +331,13 @@ fn name_of(naming: Naming, file: &str) -> Option<Name> {
             let digits = file.strip_prefix(start)?.strip_suffix(end)?;
             let slot: u32 = digits.parse().ok().filter(|n: &u32| (first..=99).contains(n) && n.to_string() == digits)?;
             Some(Name { group: file.into(), number: Some(slot - first + 1), label: None })
+        }
+        Naming::Bare(start) => {
+            let number = match file.strip_prefix(start)? {
+                "" => 1,
+                digits => digits.parse().ok().filter(|n: &u32| (2..=9).contains(n) && n.to_string() == digits)?,
+            };
+            Some(Name { group: file.into(), number: Some(number), label: None })
         }
         Naming::PerCharacter => {
             let (who, slot) = file.strip_prefix("HL-")?.strip_suffix(".sav")?.split_once('-')?;
@@ -589,6 +610,10 @@ mod tests {
         assert_eq!(number(Naming::GameSlot, "GameSlot_0.sav"), Some(1));
         for no in ["GameSlot_10.sav", "GameSlot_.sav", "GameSlot_0.sav.bak", "Config.sav"] {
             assert_eq!(name_of(Naming::GameSlot, no), None, "{no}");
+        }
+        assert_eq!((number(Naming::Bare("sav"), "sav"), number(Naming::Bare("sav"), "sav3")), (Some(1), Some(3)));
+        for no in ["sav1", "sav02", "sav.bak", "save", "online_sav", "exp1"] {
+            assert_eq!(name_of(Naming::Bare("sav"), no), None, "{no}");
         }
         assert_eq!(number(Naming::PerCharacter, "HL-01-12.sav"), Some(2));
         for no in ["HL-01.sav", "HL-a-1.sav", "HL--1.sav", "SavedUserOptions.sav", "HL-00-00.sav.bak"] {
