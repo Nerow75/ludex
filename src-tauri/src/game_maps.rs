@@ -136,12 +136,16 @@ fn point_ok(id: &str) -> bool {
 
 /// Une coche dont le point a quitté la carte reste enregistrée : il peut revenir avec une autre version.
 pub fn clean_found(found: impl IntoIterator<Item = String>) -> Found {
-    found.into_iter().filter(|f| point_ok(f)).take(MAX_FOUND).collect()
+    let mut seen = HashSet::new();
+    found.into_iter().filter(|f| point_ok(f) && seen.insert(f.clone())).take(MAX_FOUND).collect()
 }
 
 pub fn read_found<'de, D: Deserializer<'de>>(d: D) -> Result<BTreeMap<String, Found>, D::Error> {
-    let raw = BTreeMap::<String, serde_json::Value>::deserialize(d)?;
+    let raw = serde_json::Value::deserialize(d)?;
     Ok(raw
+        .as_object()
+        .cloned()
+        .unwrap_or_default()
         .into_iter()
         .filter_map(|(id, v)| {
             let list = v.as_array()?.iter().filter_map(|f| f.as_str().map(str::to_string));
@@ -171,6 +175,10 @@ fn tick(found: &mut Found, file: &File, points: Vec<String>, value: bool) -> Res
     }
     for point in points {
         if value { found.insert(point) } else { found.remove(&point) };
+    }
+    // Liste pleine : les points inconnus partent, sinon la relecture couperait dans les vrais.
+    if found.len() > MAX_FOUND {
+        found.retain(|f| known.contains(f.as_str()));
     }
     Ok(())
 }
@@ -250,6 +258,18 @@ mod tests {
     }
 
     #[test]
+    fn des_points_inconnus_ne_chassent_jamais_un_vrai() {
+        let file = file_of(SILKSONG).unwrap();
+        let point = file.points[0].id.clone();
+        let mut found = clean_found((0..=MAX_FOUND).map(|n| format!("{n:08x}")));
+        assert_eq!(found.len(), MAX_FOUND);
+        tick(&mut found, &file, vec![point.clone()], true).unwrap();
+        assert_eq!(clean_found(found), Found::from([point]));
+        let twice = (0..MAX_FOUND).flat_map(|n| [format!("{n:08x}"), format!("{n:08x}")]);
+        assert_eq!(clean_found(twice).len(), MAX_FOUND, "un doublon ne compte pas");
+    }
+
+    #[test]
     fn la_vue_ne_compte_que_les_points_de_la_carte() {
         let file = file_of(SILKSONG).unwrap();
         let (point, total) = (file.points[0].id.clone(), file.points.len());
@@ -267,6 +287,9 @@ mod tests {
             found: BTreeMap<String, Found>,
         }
         let raw = r#"{"found":{"steam:1":["0a1b2c3d",4,"ABC","0a1b2c3d"],"steam:2":"non","steam:3":["x"]}}"#;
+        for broken in [r#"{"found":[]}"#, r#"{"found":null}"#, r#"{"found":"x"}"#] {
+            assert!(serde_json::from_str::<Data>(broken).unwrap().found.is_empty(), "{broken}");
+        }
         let data: Data = serde_json::from_str(raw).unwrap();
         assert_eq!(data.found, BTreeMap::from([("steam:1".to_string(), Found::from(["0a1b2c3d".to_string()]))]));
     }
