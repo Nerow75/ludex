@@ -1,0 +1,134 @@
+{
+  "appid": 1113560,
+  "game": "NieR Replicant ver.1.22474487139...",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACHIEVEMENT_0010": {"fr": "Livre de légende", "en": "The Book of Legend"},
+    "ACHIEVEMENT_0020": {"fr": "Une camarade féroce", "en": "The Wild Companion"},
+    "ACHIEVEMENT_0030": {"fr": "Un doux compagnon", "en": "The Mellow Companion"},
+    "ACHIEVEMENT_0040": {"fr": "Libération", "en": "Release"},
+    "ACHIEVEMENT_0050": {"fr": "Gratitude", "en": "Gratitude"},
+    "ACHIEVEMENT_0060": {"fr": "Gardien des clés", "en": "Key Collector"},
+    "ACHIEVEMENT_0070": {"fr": "Un monde changeant", "en": "A World in Flux"},
+    "ACHIEVEMENT_0160": {"fr": "Cher journal", "en": "Dear Diary"},
+    "ACHIEVEMENT_0190": {"fr": "Rappelle-la", "en": "Call Her Back"},
+    "ACHIEVEMENT_0200": {"fr": "Souvenirs tenaces", "en": "Lingering Memories"},
+    "ACHIEVEMENT_0210": {"fr": "Merci", "en": "Thank You"},
+    "ACHIEVEMENT_0220": {"fr": "Quelque chose d'unique", "en": "Something Very Special"},
+    "ACHIEVEMENT_0230": {"fr": "e8 a8 98 e6 86 b6 e3 82 b5 e3 83 bc e3 83 90 e3 83 bc", "en": "e8 a8 98 e6 86 b6 e3 82 b5 e3 83 bc e3 83 90 e3 83 bc"},
+    "ACHIEVEMENT_0240": {"fr": "Jardinier de renom", "en": "Legendary Gardener"},
+    "ACHIEVEMENT_0250": {"fr": "Poisson de légende", "en": "Fish of Legend"},
+    "ACHIEVEMENT_0260": {"fr": "Seigneur de l'étang", "en": "A Round by the Pond"},
+    "ACHIEVEMENT_0270": {"fr": "Chasseur de matériaux", "en": "Material Hunter"},
+    "ACHIEVEMENT_0280": {"fr": "Novice en amélioration", "en": "Upgrade Apprentice"},
+    "ACHIEVEMENT_0290": {"fr": "Spécialiste de la refonte", "en": "Reform Specialist"},
+    "ACHIEVEMENT_0300": {"fr": "Maître de la forge", "en": "Forging Master"},
+    "ACHIEVEMENT_0310": {"fr": "À dada sur mon goret", "en": "All Aboared!"},
+    "ACHIEVEMENT_0320": {"fr": "Le Silence des moutons", "en": "The Sheep Whisperer"},
+    "ACHIEVEMENT_0330": {"fr": "Combattant véloce", "en": "Lightspeed Fighter"},
+    "ACHIEVEMENT_0390": {"fr": "La Petite Sirène", "en": "The Little Mermaid"},
+    "ACHIEVEMENT_0460": {"fr": "Casse-cou", "en": "Daredevil"}
+  },
+  "tips": [
+    {
+      "achievement": "ACHIEVEMENT_0120",
+      "tip": {"fr": "Achète toutes les armes vendues dès que tu peux, ouvre chaque coffre et fais les quêtes annexes. La première moitié du jeu ne se rejoue pas avec la même sauvegarde.", "en": "Buy every weapon sold as soon as you can, open every chest and do the side quests. The first half of the game cannot be replayed on the same save."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11028-nier-replicant-weapons-guide-how-to-unlock-every-weapon-and-which-are-the-best"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/221332/article/nier-replicant-2021-how-to-get-every-weapon/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11027-nier-replicant-endings-guide-how-to-get-every-ending-spoiler-free"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/221331/article/nier-replicant-2021-how-to-unlock-every-ending/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_0150",
+      "tip": {"fr": "Fais le plus de quêtes possible dans la première moitié du jeu : quand tu recharges une partie terminée, tu reprends directement à la seconde moitié.", "en": "Do as many quests as you can in the first half of the game: when you reload a finished save, you start again straight from the second half."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11027-nier-replicant-endings-guide-how-to-get-every-ending-spoiler-free"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/221331/article/nier-replicant-2021-how-to-unlock-every-ending/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_0200",
+      "tip": {"fr": "Recharge ta sauvegarde de partie terminée au lieu d'en commencer une nouvelle, puis termine le jeu une deuxième fois.", "en": "Reload your cleared save instead of starting a new one, then finish the game a second time."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11027-nier-replicant-endings-guide-how-to-get-every-ending-spoiler-free"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/221331/article/nier-replicant-2021-how-to-unlock-every-ending/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_0210",
+      "tip": {"fr": "Il te faut toutes les armes avant d'arriver au dernier boss, avec une sauvegarde qui a déjà deux fins. Garde une sauvegarde juste avant.", "en": "You need every weapon before reaching the last boss, on a save that already has two endings. Keep a save just before it."},
+      "spoiler": {"fr": "Un boss de plus apparaît, puis un choix. Le choix du haut, tuer le personnage, donne cette fin.", "en": "One more boss appears, then a choice. The top option, killing the character, gives this ending."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11027-nier-replicant-endings-guide-how-to-get-every-ending-spoiler-free"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/221331/article/nier-replicant-2021-how-to-unlock-every-ending/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_0220",
+      "missable": true,
+      "tip": {"fr": "Ne valide pas le tout dernier choix sans avoir fini ce qui te manque. Ses conséquences sont définitives pour ta partie.", "en": "Do not confirm the very last choice before finishing what you are missing. Its consequences are permanent for your save."},
+      "spoiler": {"fr": "C'est la même route que la fin précédente, mais avec l'autre choix : sauver le personnage. Le jeu efface alors tes sauvegardes, et ton nom de héros ne pourra plus servir. Garde une copie hors du jeu si tu veux revenir.", "en": "It is the same route as the previous ending, but with the other choice: saving the character. The game then deletes your saves, and your hero's name can never be used again. Keep a copy outside the game if you want to come back."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11027-nier-replicant-endings-guide-how-to-get-every-ending-spoiler-free"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/nier-replicant-endings-guide-ver-1-22474487139-a-b-c-d-and-e"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/221331/article/nier-replicant-2021-how-to-unlock-every-ending/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_0230",
+      "tip": {"fr": "Après avoir tout vu, l'histoire n'est pas finie : commence une nouvelle partie et joue les premières heures.", "en": "After seeing everything, the story is not over: start a new game and play the first few hours."},
+      "spoiler": {"fr": "Il faut avoir vu la fin qui efface tes sauvegardes. Recrée une partie sous un autre nom et joue jusqu'au grand boss de l'Aire : la suite change.", "en": "You must have seen the ending that deletes your saves. Start again under another name and play until the big boss at The Aerie: what follows is new."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11027-nier-replicant-endings-guide-how-to-get-every-ending-spoiler-free"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/221331/article/nier-replicant-2021-how-to-unlock-every-ending/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_0240",
+      "tip": {"fr": "Débloque tout le jardin, puis plante deux couleurs en alternance sur la même rangée. Laisse faner les fleurs avant de récolter : c'est ce qui donne les graines croisées. Compte plusieurs jours réels.", "en": "Unlock the whole garden, then plant two colours in alternating order on the same row. Let the flowers wilt before harvesting: that is what gives the crossed seeds. Expect several real days."},
+      "spoiler": {"fr": "Fleurs de lune : rouge + or donne pêche, bleu + or donne indigo, indigo + rouge donne rose, rose + pêche donne la blanche. Le dernier croisement est très rare.", "en": "Moonflowers: red + gold gives peach, blue + gold gives indigo, indigo + red gives pink, pink + peach gives the white one. The last cross is very rare."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11033-nier-replicant-gardening-guide-how-to-cultivate-flowers-and-the-lunar-tear-for-the-legendary-gardener-"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/222419/article/nier-replicant-2021-how-to-grow-lunar-tears-legendary-gardener-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-get-lunar-tears-in-nier-replicant/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_0250",
+      "tip": {"fr": "Cette prise demande un appât précis. Garde des sardines dans ton sac.", "en": "This catch needs a specific bait. Keep sardines in your bag."},
+      "spoiler": {"fr": "Pêche dans le désert, à côté du bateau de voyage rapide, avec une sardine.", "en": "Fish in the desert, next to the fast travel boat, with a sardine."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11029-nier-replicant-fishing-controls-tips-fish-locations-bait-list"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/nier-replicant-fishing-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_0260",
+      "tip": {"fr": "Chaque prise a son lieu et son appât : si rien ne mord, change l'un des deux. Les deux guides en source donnent le tableau complet.", "en": "Each catch has its own place and bait: if nothing bites, change one of them. Both source guides give the full table."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11029-nier-replicant-fishing-controls-tips-fish-locations-bait-list"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/nier-replicant-fishing-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_0300",
+      "tip": {"fr": "Un matériau très rare te bloquera en fin de course. Mets-le de côté dès que tu en trouves, et ne le vends jamais.", "en": "One very rare material will hold you back at the end. Set it aside whenever you find some, and never sell it."},
+      "spoiler": {"fr": "C'est le Memory Alloy (nom anglais), lâché par les gros robots du Junk Heap, le donjon des robots. Sors et reviens pour les faire réapparaître.", "en": "It is the Memory Alloy, dropped by the large robots of the Junk Heap. Leave and come back to make them respawn."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11032-nier-replicant-upgrade-materials-where-to-get-all-items-for-weapon-upgrades"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/nier-replicant-memory-alloy/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_0310",
+      "tip": {"fr": "Il faut d'abord rendre service à un habitant de ton village, tôt dans l'histoire.", "en": "You first need to help someone in your village, early in the story."},
+      "spoiler": {"fr": "La quête « Boar Hunt! » (nom anglais) te fait chasser un sanglier dans les plaines du Nord. Sa défense rend ensuite les autres dociles : approche-toi et monte dessus.", "en": "The quest \"Boar Hunt!\" has you hunt a boar in the Northern Plains. Its tusk then makes the others tame: walk up to one and ride it."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/221523/article/nier-replicant-2021-how-to-ride-wild-boars-mounts-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/nier-replicant-ride-boar/"}
+      ]
+    }
+  ]
+}

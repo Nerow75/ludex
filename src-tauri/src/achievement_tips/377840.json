@@ -1,0 +1,95 @@
+{
+  "appid": 377840,
+  "game": "Final Fantasy IX",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "CgkIgrPmjcATEAIQFw",
+      "tip": {"fr": "Finis d'abord la chasse aux trésors du chocobo. Ensuite, le refuge des chocobos te lance sur les plages : arrête-toi sur chacune et appuie sur le bouton d'action.", "en": "First finish the chocobo treasure hunt. Then the chocobo haven sends you to the beaches: stop on each one and press the action button."},
+      "spoiler": {"fr": "Le refuge est sur une île tout au nord-ouest, que la petite carte n'affiche pas. Il faut le chocobo doré.", "en": "The haven is on an island in the far north-west, which the mini-map does not show. You need the gold chocobo."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Chocobo-Beaches.html"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10877-final-fantasy-ix-chocobo-guide-hot-cold-abilities-colors-and-how-to-reach-lagoon-air-garden-paradise"}
+      ]
+    },
+    {
+      "achievement": "CgkIgrPmjcATEAIQGA",
+      "tip": {"fr": "Creuse avec ton chocobo dans ses forêts pour trouver les cartes au trésor, puis va déterrer chaque trésor. Certains donnent à ton chocobo un nouveau pouvoir, indispensable pour les suivants.", "en": "Dig with your chocobo in its forests to find the treasure maps, then go and dig up each treasure. Some give your chocobo a new power, needed for the next ones."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10871-final-fantasy-ix-chocographs-chocograph-pieces-map-locations-treasures"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Chocographs.html"}
+      ]
+    },
+    {
+      "achievement": "CgkIgrPmjcATEAIQGQ",
+      "tip": {"fr": "Il faut une fissure dans une montagne, à ouvrir avec ton chocobo et un « Dead Pepper » (nom anglais), un objet qu'on déterre avec lui.", "en": "You need a crack in a mountain, opened with your chocobo and a Dead Pepper, an item you dig up with it."},
+      "spoiler": {"fr": "La fissure est sur une île au nord du continent extérieur.", "en": "The crack is on an island north of the Outer Continent."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10878-final-fantasy-ix-mountain-cracks-dive-spots-healing-beaches-locations-treasures"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Mognet-Central.html"}
+      ]
+    },
+    {
+      "achievement": "CgkIgrPmjcATEAIQHw",
+      "tip": {"fr": "Il apparaît au hasard dans les forêts de la carte du monde, et pose seize questions en tout. Aucune ne se rate : reviens quand tu veux, réponses en main.", "en": "It shows up at random in the forests of the world map, and asks sixteen questions in all. None can be missed: come back any time, answers at hand."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10870-final-fantasy-ix-ragtime-mouse-quiz-answers-rewards-for-all-quiz-events"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Ragtime-Mouse.html"}
+      ]
+    },
+    {
+      "achievement": "CgkIgrPmjcATEAIQIQ",
+      "tip": {"fr": "Ce boss est plus dur que le dernier du jeu. Il attend dans le jardin volant des chocobos, et la quête des gentils monstres rend le combat bien plus facile.", "en": "This boss is harder than the last one in the game. It waits in the chocobos' flying garden, and the friendly monsters quest makes the fight much easier."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10877-final-fantasy-ix-chocobo-guide-hot-cold-abilities-colors-and-how-to-reach-lagoon-air-garden-paradise"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Ozma.html"}
+      ]
+    },
+    {
+      "achievement": "CgkIgrPmjcATEAIQVA",
+      "missable": true,
+      "tip": {"fr": "Atteins la fin du dernier donjon en moins de douze heures de jeu. Le mieux est une partie à part, sans quêtes annexes et en passant les scènes.", "en": "Reach the end of the final dungeon in under twelve hours of play. A separate run works best, with no side quests and with scenes skipped."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/final-fantasy-ix-glitch-excalibur-ii/"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Excalibur-II.html"}
+      ]
+    },
+    {
+      "achievement": "CgkIgrPmjcATEAIQVQ",
+      "tip": {"fr": "C'est le trésor d'une carte du chocobo, sous la mer. Il faut le chocobo bleu foncé, celui qui nage.", "en": "It is the treasure of one of the chocobo maps, out at sea. You need the dark blue chocobo, the one that swims."},
+      "spoiler": {"fr": "C'est la carte numéro 18, à l'ouest du continent oublié.", "en": "It is map number 18, west of the Forgotten Continent."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10871-final-fantasy-ix-chocographs-chocograph-pieces-map-locations-treasures"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Ultimate-Weapons.html"}
+      ]
+    },
+    {
+      "achievement": "CgkIgrPmjcATEAIQVg",
+      "tip": {"fr": "Elle est au fond de la mer : il faut le chocobo bleu foncé, celui qui nage, et un « Dead Pepper » (nom anglais).", "en": "It lies at the bottom of the sea: you need the dark blue chocobo, the one that swims, and a Dead Pepper."},
+      "spoiler": {"fr": "Plonge dans les bulles sous la maison de Quan. Le plus sûr est de sauter depuis le rebord de la maison.", "en": "Dive into the bubbles below Quan's Dwelling. The safest way is to jump from the ledge of the dwelling."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10878-final-fantasy-ix-mountain-cracks-dive-spots-healing-beaches-locations-treasures"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Chocobo-Dive-Spots.html"}
+      ]
+    },
+    {
+      "achievement": "CgkIgrPmjcATEAIQVw",
+      "tip": {"fr": "Elle est au fond de la mer, et seulement à la fin du jeu. Aucune bulle ne montre l'endroit : prévois plusieurs « Dead Pepper » (nom anglais).", "en": "It lies at the bottom of the sea, and only at the end of the game. No bubbles mark the spot: bring several Dead Peppers."},
+      "spoiler": {"fr": "Plonge là où se trouvait l'île scintillante, une fois qu'elle a disparu de la carte.", "en": "Dive where the Shimmering Island used to be, once it is gone from the map."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10878-final-fantasy-ix-mountain-cracks-dive-spots-healing-beaches-locations-treasures"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Chocobo-Dive-Spots.html"}
+      ]
+    },
+    {
+      "achievement": "CgkIgrPmjcATEAIQWA",
+      "tip": {"fr": "Les pièces sont dispersées entre les trésors du chocobo : un en mer, un dans une fissure de montagne, un avec une carte. Fais cette chasse jusqu'au bout.", "en": "The pieces are spread among the chocobo treasures: one at sea, one in a mountain crack, one from a map. See that hunt through to the end."},
+      "spoiler": {"fr": "Les gants sont dans la mer au sud du continent oublié, le casque dans la fissure de ce même continent, l'armure est la carte numéro 21.", "en": "The gloves are in the sea south of the Forgotten Continent, the helmet in the crack on that same continent, and the armor is map number 21."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10878-final-fantasy-ix-mountain-cracks-dive-spots-healing-beaches-locations-treasures"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-IX/Achievements-and-Trophies/"}
+      ]
+    }
+  ]
+}

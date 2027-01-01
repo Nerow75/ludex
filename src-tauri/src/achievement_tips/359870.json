@@ -1,0 +1,78 @@
+{
+  "appid": 359870,
+  "game": "Final Fantasy X/X-2 HD Remaster",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "ACH_STRIKER",
+      "tip": {"fr": "Il s'apprend sur le bateau qui va de Kilika à Luca, en touchant le ballon posé sur le pont. Raté ? Refais la traversée plus tard, une fois le vaisseau volant obtenu.", "en": "You learn it on the boat from Kilika to Luca, by touching the ball on the deck. Missed it? Take the trip again later, once you have the airship."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-X/Achievements-and-Trophies/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8456-final-fantasy-x-jecht-shot-how-to-get-this-vital-blitzball-move-even-if-you-miss-it-the-first-time"}
+      ]
+    },
+    {
+      "achievement": "ACH_FEEL_THE_PAIN",
+      "tip": {"fr": "Dans chaque temple, trouve le trésor caché de la Salle de l'Épreuve avec la sphère de destruction. Fais-le dès ta première visite : revenir plus tard coûte de gros combats.", "en": "In every temple, find the hidden treasure of the Cloister of Trials with the Destruction Sphere. Do it on your first visit: coming back later means very hard fights."},
+      "spoiler": {"fr": "Il faut les six trésors. Avec le vaisseau volant, entre ensuite les coordonnées X 11, Y 57 pour rejoindre le temple de Baaj.", "en": "You need all six treasures. With the airship, then enter the coordinates X 11, Y 57 to reach Baaj Temple."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/final-fantasy-x-how-to-get-anima/"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-X/Side-Quests/Baaj-Temple.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_IT_ALL_ABOUT_THE_MONEY",
+      "tip": {"fr": "Il faut le payer cher : viens avec beaucoup de gils. Tu peux le chercher dès les grandes plaines d'après Macalania, ou revenir à la fin du jeu.", "en": "He has to be paid, and he is expensive: bring a lot of gil. You can look for him as soon as you reach the Calm Lands, or come back at the end of the game."},
+      "spoiler": {"fr": "Sors des plaines par le nord, puis descends sous le pont au lieu de le traverser : la grotte est au fond de la vallée.", "en": "Leave the plains by the north, then go down under the bridge instead of crossing it: the cave is at the end of the valley."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-X/Achievements-and-Trophies/"},
+        {"name": "VGKami", "url": "https://vgkami.com/final-fantasy-x-how-to-get-yojimbo/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHOCOBO_RIDER",
+      "tip": {"fr": "Chaque ballon touché enlève du temps, chaque oiseau en ajoute. Évite d'abord les oiseaux : c'est ce qui fait gagner, même si l'adversaire prend les premiers ballons.", "en": "Each balloon takes time off, each bird adds some. Dodge the birds first: that is what wins the race, even if your rival takes the first balloons."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/complete-final-fantasy-x-celestial-weapons-guide/"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-X/Side-Quests/Chocobo-Training.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_MESSENGER_FROM_THE_PAST",
+      "tip": {"fr": "Les sphères apparaissent après le combat contre Spherimorph (nom anglais), dans les bois de Macalania. Reviens tout de suite dans les lieux déjà visités, certains seront gardés plus tard.", "en": "The spheres appear after the Spherimorph fight, in Macalania Woods. Go back to the places you visited right away, as some will be guarded later."},
+      "spoiler": {"fr": "Celle de Besaid est la plus gênante : plus tard, une version sombre de Valefor bloque l'entrée du village.", "en": "The one in Besaid is the worst: later on, Dark Valefor blocks the entrance to the village."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/final-fantasy-x-all-jecht-sphere-locations/"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-X/Side-Quests/Jecht-Spheres.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_WEAPON_MASTER",
+      "tip": {"fr": "Commence par le miroir céleste : sans lui, aucune de ces armes ne se débloque. Chacune demande ensuite deux objets cachés ailleurs pour donner toute sa force.", "en": "Start with the Celestial Mirror: without it, none of these weapons can be unlocked. Each one then needs two items hidden elsewhere to reach full power."},
+      "spoiler": {"fr": "Le miroir s'obtient en gagnant la course de chocobos du temple de Remiem, puis en aidant une famille dans les bois de Macalania.", "en": "You get the mirror by winning the chocobo race at Remiem Temple, then by helping a family in Macalania Woods."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/complete-final-fantasy-x-celestial-weapons-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8458-final-fantasy-x-celestial-weapons-unlock-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_MASTER_LINGUIST",
+      "missable": true,
+      "tip": {"fr": "Fouille chaque lieu avant de le quitter : quelques manuels disparaissent pour de bon. Garde une sauvegarde à part avant chaque gros tournant de l'histoire.", "en": "Search every place before you leave it: a few primers are lost for good. Keep a separate save before each big turn in the story."},
+      "spoiler": {"fr": "Les quatre à ne pas rater sont les numéros 19, 20 et 21, au refuge des Al Bhed, puis le 22, juste après la scène du mariage à Bevelle.", "en": "The four you must not miss are numbers 19, 20 and 21, at the Al Bhed Home, then number 22, right after the wedding scene in Bevelle."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8457-al-bhed-primer-locations-guide-for-final-fantasy-x-x-2"},
+        {"name": "VGKami", "url": "https://vgkami.com/final-fantasy-x-all-al-bhed-primer-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACH_PERSEVERANCE",
+      "tip": {"fr": "Garde ce combat pour la toute fin : c'est le boss facultatif le plus dur. Les armes des sept astres sont presque obligatoires, car elles ignorent la défense.", "en": "Keep this fight for the very end: it is the hardest optional boss. The Celestial Weapons are almost required, as they ignore defense."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-X/Achievements-and-Trophies/"},
+        {"name": "VGKami", "url": "https://vgkami.com/final-fantasy-x-superbosses-guide/"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "appid": 1235140,
+  "game": "Yakuza: Like a Dragon",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "YAZAWA_KIZUNA_ERI",
+      "tip": {"fr": "Eri ne rejoint pas l'équipe toute seule : il faut faire progresser la société de Kasuga dans le mini-jeu de gestion.", "en": "Eri does not join the party on her own: you have to move Kasuga's company up in the management minigame."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10471-yakuza-like-a-dragon-how-to-unlock-eri-the-optional-party-member"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/how-to-prepare-for-the-true-final-millennium-tower-in-yakuza-like-a-dragon-how-to-guide"}
+      ]
+    },
+    {
+      "achievement": "YAZAWA_KASUGA_LEVEL_D",
+      "tip": {"fr": "Dans les souterrains, guette un ennemi rare, l'« Invested Vagabond » (nom anglais) : il a très peu de vie mais une grosse défense, et il donne énormément d'expérience.", "en": "In the underground dungeons, watch for a rare enemy, the Invested Vagabond: it has very little health but high defence, and gives a huge amount of experience."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/how-to-prepare-for-the-true-final-millennium-tower-in-yakuza-like-a-dragon-how-to-guide"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10492-yakuza-like-a-dragon-xp-grinding-tips-how-to-grind-experience-as-fast-as-possible"}
+      ]
+    },
+    {
+      "achievement": "YAZAWA_KASUGA_NINGENRYOKU_ALL_MAX",
+      "tip": {"fr": "Passe d'abord tous les examens de l'école, puis complète avec les choix de dialogue, les mini-jeux et les honk-honk. La carte indique quelle statistique chaque mini-jeu augmente.", "en": "Take all the school exams first, then top up with dialogue choices, minigames and honk-honks. The map shows which stat each minigame raises."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10465-yakuza-like-a-dragon-personality-stats-how-to-raise-passion-confidence-charisma-kindness-intellect-style"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/how-to-max-out-personality-stats-in-yakuza-like-a-dragon-how-to-guide"}
+      ]
+    },
+    {
+      "achievement": "YAZAWA_MANAGEMENT_STORY_ALL_CLEAR",
+      "tip": {"fr": "Tous les quatre tours, tu affrontes les actionnaires : ces réunions comptent plus que les ventes. Viens avec tes meilleurs employés et sers-toi de leurs points forts pour répondre à chaque argument.", "en": "Every four rounds, you face the shareholders: these meetings matter more than sales. Bring your best employees and use their strengths to answer each argument."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10471-yakuza-like-a-dragon-how-to-unlock-eri-the-optional-party-member"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/helpful-tips-for-the-yakuza-like-a-dragon-business-management-mini-game"}
+      ]
+    },
+    {
+      "achievement": "YAZAWA_QUALIFICATION_A",
+      "tip": {"fr": "Chaque examen pose cinq questions, et trois bonnes réponses suffisent en général. Les réponses sont listées dans les guides en source : commence par les matières que tu connais.", "en": "Each exam asks five questions, and three right answers are usually enough. The answers are listed in the source guides: start with the subjects you know."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10463-yakuza-like-a-dragon-test-answers-all-exam-solutions-for-ounabara-vocational-school"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/yakuza-like-a-dragon-exam-guides-sports-answers"}
+      ]
+    }
+  ]
+}
