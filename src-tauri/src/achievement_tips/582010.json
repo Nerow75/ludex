@@ -58,6 +58,24 @@
       ]
     },
     {
+      "achievement": "Achievement31",
+      "tip": {"fr": "Cela t'attend après l'histoire, dans les enquêtes les plus difficiles.", "en": "This waits for you after the story, in the hardest investigations."},
+      "spoiler": {"fr": "Il s'agit des monstres alpha. À part quelques exceptions, on ne les trouve que dans ces enquêtes.", "en": "These are tempered monsters. With a few exceptions, they only appear in these investigations."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/138002/article/monster-hunter-world-how-to-reach-hunter-rank-100-end-game-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6775-monster-hunter-world-tempered-monsters-augmentation-decoration-farming-and-the-endgame-explained"}
+      ]
+    },
+    {
+      "achievement": "Achievement32",
+      "tip": {"fr": "Cela t'attend après l'histoire, dans les enquêtes les plus difficiles.", "en": "This waits for you after the story, in the hardest investigations."},
+      "spoiler": {"fr": "Il s'agit des monstres alpha. À part quelques exceptions, on ne les trouve que dans ces enquêtes.", "en": "These are tempered monsters. With a few exceptions, they only appear in these investigations."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/138002/article/monster-hunter-world-how-to-reach-hunter-rank-100-end-game-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6775-monster-hunter-world-tempered-monsters-augmentation-decoration-farming-and-the-endgame-explained"}
+      ]
+    },
+    {
       "achievement": "Achievement39",
       "tip": {"fr": "Affaiblis le monstre jusqu'à ce qu'il boite ou s'enfuie, pose un piège sous lui, puis lance des bombes tranquillisantes tant qu'il est pris. Prévois-en plusieurs : une seule suffit rarement.", "en": "Weaken the monster until it limps or runs away, place a trap under it, then throw Tranq Bombs while it is caught. Bring several: one is rarely enough."},
       "sources": [

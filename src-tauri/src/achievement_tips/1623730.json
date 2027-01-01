@@ -1,7 +1,7 @@
 {
   "appid": 1623730,
   "game": "Palworld",
-  "checked": "2026-12-28",
+  "checked": "2027-01-01",
   "hidden": {
     "Pal_Achievement_1": {"fr": "Souverain des collines", "en": "Hillside Sovereign"},
     "Pal_Achievement_2": {"fr": "Souverain de la forêt", "en": "Forest Sovereign"},
@@ -39,6 +39,51 @@
   },
   "tips": [
     {
+      "achievement": "Pal_Achievement_1",
+      "tip": {"fr": "Viens vers le niveau 10, avec des Pals de type Terre.", "en": "Come at around level 10, with Ground Pals."},
+      "spoiler": {"fr": "La tour est dans la région de départ, vers 112, -431. C'est la première à faire.", "en": "The tower is in the starting region, around 112, -431. It's the first one to do."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/all-palworld-tower-bosses-in-order-locations-levels-and-weaknesses/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-palworld-1-0-boss-towers-raids-and-alpha-pals/"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_2",
+      "tip": {"fr": "Viens vers le niveau 20, avec des Pals de type Feu.", "en": "Come at around level 20, with Fire Pals."},
+      "spoiler": {"fr": "La tour se trouve vers 36, -311.", "en": "The tower is around 36, -311."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/all-palworld-tower-bosses-in-order-locations-levels-and-weaknesses/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-palworld-1-0-boss-towers-raids-and-alpha-pals/"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_3",
+      "tip": {"fr": "Viens vers le niveau 40, avec des Pals de type Eau.", "en": "Come at around level 40, with Water Pals."},
+      "spoiler": {"fr": "La tour est dans les dunes au nord-est, vers 558, 336.", "en": "The tower is in the dunes to the northeast, around 558, 336."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/all-palworld-tower-bosses-in-order-locations-levels-and-weaknesses/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-palworld-1-0-boss-towers-raids-and-alpha-pals/"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_4",
+      "tip": {"fr": "Viens vers le niveau 30, avec des Pals de type Glace ou Terre.", "en": "Come at around level 30, with Ice or Ground Pals."},
+      "spoiler": {"fr": "La tour est dans la zone du volcan, vers -588, -517.", "en": "The tower is on Mount Obsidian, around -588, -517."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/all-palworld-tower-bosses-in-order-locations-levels-and-weaknesses/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-palworld-1-0-boss-towers-raids-and-alpha-pals/"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_5",
+      "tip": {"fr": "Viens vers le niveau 50, avec des Pals de type Dragon.", "en": "Come at around level 50, with Dragon Pals."},
+      "spoiler": {"fr": "La tour est dans la montagne sacrée, vers -145, 445.", "en": "The tower is in the Astral Mountains, around -145, 445."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/all-palworld-tower-bosses-in-order-locations-levels-and-weaknesses/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-palworld-1-0-boss-towers-raids-and-alpha-pals/"}
+      ]
+    },
+    {
       "achievement": "Pal_Achievement_11",
       "tip": {"fr": "Ce boss ne se trouve pas sur la carte : tu l'invoques à ta base. Il te faut une tablette, faite avec quatre fragments du même boss, et dix minutes pour gagner.", "en": "This boss is not on the map: you summon it at your base. You need a slab, made from four fragments of the same boss, and you have ten minutes to win."},
       "sources": [
@@ -55,11 +100,29 @@
       ]
     },
     {
+      "achievement": "Pal_Achievement_13",
+      "tip": {"fr": "Viens vers le niveau 55, avec des Pals de type Dragon ou Ténèbres.", "en": "Come at around level 55, with Dragon or Dark Pals."},
+      "spoiler": {"fr": "La tour est sur l'île aux cerisiers, vers -597, 205.", "en": "The tower is on Sakurajima Island, around -597, 205."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/all-palworld-tower-bosses-in-order-locations-levels-and-weaknesses/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-palworld-1-0-boss-towers-raids-and-alpha-pals/"}
+      ]
+    },
+    {
       "achievement": "Pal_Achievement_14",
       "tip": {"fr": "Ce boss ne se trouve pas sur la carte : tu l'invoques à ta base. Il te faut une tablette, faite avec quatre fragments du même boss, et dix minutes pour gagner.", "en": "This boss is not on the map: you summon it at your base. You need a slab, made from four fragments of the same boss, and you have ten minutes to win."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/palworld-1-0-raid-bosses-how-to-get-every-boss-pal-and-farm-slabs/"},
         {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/palworld/raid-bosses"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_17",
+      "tip": {"fr": "Une sphère de Pals marche aussi sur les humains. Vise un ennemi affaibli plutôt qu'un habitant.", "en": "A Pal Sphere works on humans too. Aim at a weakened enemy rather than a villager."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-how-to-catch-humans-and-avoid-a-wanted-status/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/488149/article/palworld-how-to-sell-humans-make-easy-money/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/catch-and-sell-humans-in-palworld/"}
       ]
     },
     {
@@ -105,6 +168,39 @@
       ]
     },
     {
+      "achievement": "Pal_Achievement_24",
+      "tip": {"fr": "Depuis la version 1.0, il faut 48 Pals de la même espèce en plus du premier, et non plus 116.", "en": "Since version 1.0, you need 48 more Pals of the same species on top of the first one, no longer 116."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-1-0-how-many-pals-you-need-to-max-condense/"},
+        {"name": "VGKami", "url": "https://vgkami.com/palworld-4-star-condensation-ripe-starfruit-requirements-and-the-global-palbox-glitch/"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_25",
+      "tip": {"fr": "Depuis la version 1.0, il faut 48 Pals de la même espèce en plus du premier, et non plus 116.", "en": "Since version 1.0, you need 48 more Pals of the same species on top of the first one, no longer 116."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-1-0-how-many-pals-you-need-to-max-condense/"},
+        {"name": "VGKami", "url": "https://vgkami.com/palworld-4-star-condensation-ripe-starfruit-requirements-and-the-global-palbox-glitch/"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_28",
+      "tip": {"fr": "C'est un défi de fin de partie : les adversaires dépassent le niveau 70. Change de Pals à chaque fois pour viser le bon point faible.", "en": "This is an endgame challenge: opponents are above level 70. Change Pals each time to hit the right weakness."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/palworld-hard-tower-boss-build-1-0-loadout-accessories-and-counters/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-best-hard-mode-tower-boss-combat-builds/"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_32",
+      "tip": {"fr": "Viens vers le niveau 60, avec des Pals de type Feu.", "en": "Come at around level 60, with Fire Pals."},
+      "spoiler": {"fr": "La tour est au Paradis Déchu, vers -1294, -1669.", "en": "The tower is on Feybreak, around -1294, -1669."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/all-palworld-tower-bosses-in-order-locations-levels-and-weaknesses/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-palworld-1-0-boss-towers-raids-and-alpha-pals/"}
+      ]
+    },
+    {
       "achievement": "Pal_Achievement_33",
       "tip": {"fr": "Ce boss ne se trouve pas sur la carte : tu l'invoques à ta base. Il te faut une tablette, faite avec quatre fragments du même boss, et dix minutes pour gagner.", "en": "This boss is not on the map: you summon it at your base. You need a slab, made from four fragments of the same boss, and you have ten minutes to win."},
       "sources": [
@@ -118,6 +214,30 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/palworld-all-pal-effigy-types-effects-and-locations-1-0/"},
         {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/palworld/pals-and-catching"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_48",
+      "tip": {"fr": "Cherche une ombre dans l'eau avec un grand halo violet, et sors ta meilleure canne.", "en": "Look for a shadow in the water with a large purple glow, and use your best rod."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-1-0-fishing-guide-rods-bait-and-the-hands-off-auto-fishing-party/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/palworld-complete-fishing-guide-in-tides-of-terraria/"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_49",
+      "tip": {"fr": "Dépense sans compter : objets et munitions te sont rendus après chaque combat. Seul ton Pal principal apporte sa compétence de partenaire, choisis-le bien.", "en": "Hold nothing back: items and ammo are given back after each fight. Only your main Pal brings its partner skill, so pick it well."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-join-arena-fights-in-palworld/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-1-0-orserk-carry-team-for-legend-rank-arena/"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_50",
+      "tip": {"fr": "Dépense sans compter : objets et munitions te sont rendus après chaque combat. Seul ton Pal principal apporte sa compétence de partenaire, choisis-le bien.", "en": "Hold nothing back: items and ammo are given back after each fight. Only your main Pal brings its partner skill, so pick it well."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-join-arena-fights-in-palworld/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-1-0-orserk-carry-team-for-legend-rank-arena/"}
       ]
     },
     {
@@ -228,6 +348,23 @@
       ]
     },
     {
+      "achievement": "Pal_Achievement_71",
+      "tip": {"fr": "Dépense sans compter : objets et munitions te sont rendus après chaque combat. Seul ton Pal principal apporte sa compétence de partenaire, choisis-le bien.", "en": "Hold nothing back: items and ammo are given back after each fight. Only your main Pal brings its partner skill, so pick it well."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-join-arena-fights-in-palworld/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-1-0-orserk-carry-team-for-legend-rank-arena/"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_72",
+      "tip": {"fr": "Viens vers le niveau 68, avec des Pals de type Électrique ou Glace.", "en": "Come at around level 68, with Electric or Ice Pals."},
+      "spoiler": {"fr": "La tour se trouve vers -419, -1431.", "en": "The tower is around -419, -1431."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/all-palworld-tower-bosses-in-order-locations-levels-and-weaknesses/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-palworld-1-0-boss-towers-raids-and-alpha-pals/"}
+      ]
+    },
+    {
       "achievement": "Pal_Achievement_73",
       "tip": {"fr": "La capture est garantie une fois ses points de vie à zéro, avec n'importe quelle sphère. Lance-la tout de suite : gagner sans l'attraper oblige à refaire le combat.", "en": "The capture is guaranteed once its health is down, with any sphere. Throw it right away: winning without the catch means fighting it again."},
       "sources": [
@@ -242,6 +379,80 @@
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-get-panthalus-in-palworld/"},
         {"name": "AllThings.How", "url": "https://allthings.how/palworld-how-to-capture-panthalus-and-reach-the-world-tree/"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_75",
+      "tip": {"fr": "Viens vers le niveau 80. Aucun type n'a l'avantage ici : prends ce qui frappe le plus fort.", "en": "Come at around level 80. No type has the advantage here: bring whatever hits hardest."},
+      "spoiler": {"fr": "C'est le combat final, dans la tour à l'ouest de l'Arbre-Monde.", "en": "This is the final fight, in the tower to the west of the World Tree."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/all-palworld-tower-bosses-in-order-locations-levels-and-weaknesses/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-palworld-1-0-boss-towers-raids-and-alpha-pals/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-1-0-ending-and-the-zenara-astralym-final-boss-explained/"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_76",
+      "tip": {"fr": "Termine d'abord le combat de tour, puis suis la quête qui s'ouvre ensuite.", "en": "Finish the tower fight first, then follow the quest that opens afterwards."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/palworld-tides-of-terraria-zoe-location-and-how-to-recruit/"},
+        {"name": "VGKami", "url": "https://vgkami.com/all-palworld-tower-bosses-in-order-locations-levels-and-weaknesses/"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_77",
+      "tip": {"fr": "La victoire dans la tour ne suffit pas : elle ouvre une suite de missions secondaires, à finir jusqu'au bout.", "en": "Winning in the tower isn't enough: it opens a chain of side missions you have to finish."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/palworld-update-1-1-recruit-tower-bosses/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/palworlds-side-by-side-update-is-live-adds-new-side-missions-boss-outfits-and-more"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_78",
+      "tip": {"fr": "La victoire dans la tour ne suffit pas : elle ouvre une suite de missions secondaires, à finir jusqu'au bout.", "en": "Winning in the tower isn't enough: it opens a chain of side missions you have to finish."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/palworld-update-1-1-recruit-tower-bosses/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/palworlds-side-by-side-update-is-live-adds-new-side-missions-boss-outfits-and-more"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_79",
+      "tip": {"fr": "La victoire dans la tour ne suffit pas : elle ouvre une suite de missions secondaires, à finir jusqu'au bout.", "en": "Winning in the tower isn't enough: it opens a chain of side missions you have to finish."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/palworld-update-1-1-recruit-tower-bosses/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/palworlds-side-by-side-update-is-live-adds-new-side-missions-boss-outfits-and-more"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_80",
+      "tip": {"fr": "La victoire dans la tour ne suffit pas : elle ouvre une suite de missions secondaires, à finir jusqu'au bout.", "en": "Winning in the tower isn't enough: it opens a chain of side missions you have to finish."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/palworld-update-1-1-recruit-tower-bosses/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/palworlds-side-by-side-update-is-live-adds-new-side-missions-boss-outfits-and-more"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_81",
+      "tip": {"fr": "La victoire dans la tour ne suffit pas : elle ouvre une suite de missions secondaires, à finir jusqu'au bout.", "en": "Winning in the tower isn't enough: it opens a chain of side missions you have to finish."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/palworld-update-1-1-recruit-tower-bosses/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/palworlds-side-by-side-update-is-live-adds-new-side-missions-boss-outfits-and-more"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_82",
+      "tip": {"fr": "La victoire dans la tour ne suffit pas : elle ouvre une suite de missions secondaires, à finir jusqu'au bout.", "en": "Winning in the tower isn't enough: it opens a chain of side missions you have to finish."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/palworld-update-1-1-recruit-tower-bosses/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/palworlds-side-by-side-update-is-live-adds-new-side-missions-boss-outfits-and-more"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_83",
+      "tip": {"fr": "La victoire dans la tour ne suffit pas : elle ouvre une suite de missions secondaires, à finir jusqu'au bout.", "en": "Winning in the tower isn't enough: it opens a chain of side missions you have to finish."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/palworld-update-1-1-recruit-tower-bosses/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/palworlds-side-by-side-update-is-live-adds-new-side-missions-boss-outfits-and-more"}
       ]
     }
   ]

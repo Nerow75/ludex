@@ -1,7 +1,7 @@
 {
   "appid": 2246340,
   "game": "Monster Hunter Wilds",
-  "checked": "2026-12-28",
+  "checked": "2027-01-01",
   "hidden": {
     "MEDAL_001": {"fr": "Pérégrination vers l'Est", "en": "Windward Lands"},
     "MEDAL_002": {"fr": "Une ombre dans la pluie", "en": "Shadow in the Downpour"},
@@ -18,6 +18,14 @@
     "MEDAL_045": {"fr": "Au sommet de la chaîne", "en": "Top of the Food Chain"}
   },
   "tips": [
+    {
+      "achievement": "MEDAL_015",
+      "tip": {"fr": "Pose le barbecue portable avec de la viande crue dans la sacoche, puis appuie dès que la viande change de couleur.", "en": "Set up the portable grill with raw meat in your pouch, then press as soon as the meat changes color."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/531626/article/monster-hunter-wilds-how-to-cook-well-done-steak/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-cook-meals-and-grill-meat-in-monster-hunter-wilds/"}
+      ]
+    },
     {
       "achievement": "MEDAL_017",
       "tip": {"fr": "Frappe le monstre en l'air, plusieurs fois : saute depuis ton Seikret et attaque avant de retomber.", "en": "Hit the monster while airborne, several times: jump off your Seikret and attack before you land."},
@@ -63,11 +71,27 @@
       ]
     },
     {
+      "achievement": "MEDAL_023",
+      "tip": {"fr": "Va à la zone 17 de la Forêt écarlate, au bord du grand lac. Quand le poisson se débat, suis son mouvement, puis mouline une fois qu'il se calme.", "en": "Go to area 17 of the Scarlet Forest, on the shore of the great lake. When the fish fights, follow its movement, then reel in once it calms down."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16989-monster-hunter-wilds-fishing-guide-how-to-catch-rare-fish-which-is-the-best-place-to-fish-bait-and-more"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-catch-whoppers-in-monster-hunter-wilds/"}
+      ]
+    },
+    {
       "achievement": "MEDAL_026",
       "tip": {"fr": "Vise chaque grand monstre avec les jumelles avant de l'attaquer : une couronne s'affiche s'il a une taille hors norme.", "en": "Aim at every large monster with the binoculars before you attack: a crown shows up if its size is out of the ordinary."},
       "sources": [
         {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16948-monster-hunter-wilds-crown-farming-guide-gold-crown-monsters-tips-silver-miniature-trophy"},
         {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/monster-hunter-wilds/achievements"}
+      ]
+    },
+    {
+      "achievement": "MEDAL_028",
+      "tip": {"fr": "Le rang suit l'histoire, puis les points mis de côté tombent d'un coup à la fin. Ensuite, chaque quête et chaque grand monstre en rapporte : choisis les plus forts.", "en": "Your rank follows the story, then the points you banked all land at the end. After that, every quest and large monster gives some: pick the strongest."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/monster-hunter-wilds-guide-how-to-increase-hunter-rank"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-reach-hr-100-fast-in-mh-wilds/"}
       ]
     },
     {
@@ -79,11 +103,27 @@
       ]
     },
     {
+      "achievement": "MEDAL_033",
+      "tip": {"fr": "Vends les matériaux dont tu n'as pas besoin et fais les quêtes d'événement : leurs récompenses se revendent aussi.", "en": "Sell the materials you don't need and do the event quests: their rewards sell too."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/531023/article/monster-hunter-wilds-how-to-earn-more-zenny-guild-points/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/monster-hunter-wilds-guide-how-to-farm-zenny"}
+      ]
+    },
+    {
       "achievement": "MEDAL_034",
       "tip": {"fr": "Il existe onze objets de ce type, tu as donc droit à un oubli. Presque tous viennent d'événements passagers : surveille les prévisions de chaque région sur la carte.", "en": "There are eleven items of this kind, so you can miss one. Almost all come from short-lived events: watch the forecast of each region on the map."},
       "sources": [
         {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16991-monster-hunter-wilds-rarity-6-special-items-list-explorer-of-the-eastlands-trophy-achievement-guide-emergence"},
         {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/monster-hunter-wilds/achievements"}
+      ]
+    },
+    {
+      "achievement": "MEDAL_037",
+      "tip": {"fr": "Regarde les grands monstres aux jumelles avant de les chasser : une icône signale une couronne.", "en": "Look at large monsters through the binoculars before you hunt them: an icon shows a crown."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16948-monster-hunter-wilds-crown-farming-guide-gold-crown-silver-crown-and-miniature-crown-monsters"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-farm-gold-crowns-in-monster-hunter-wilds/"}
       ]
     },
     {
@@ -103,6 +143,14 @@
       ]
     },
     {
+      "achievement": "MEDAL_040",
+      "tip": {"fr": "Regarde les grands monstres aux jumelles avant de les chasser : une icône signale une couronne.", "en": "Look at large monsters through the binoculars before you hunt them: an icon shows a crown."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16948-monster-hunter-wilds-crown-farming-guide-gold-crown-silver-crown-and-miniature-crown-monsters"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-farm-gold-crowns-in-monster-hunter-wilds/"}
+      ]
+    },
+    {
       "achievement": "MEDAL_041",
       "tip": {"fr": "Se reposer dans une tente fait apparaître d'autres monstres, avec d'autres tailles. Repose-toi, sors les jumelles, et ne chasse que ceux qui ont une couronne.", "en": "Resting in a tent brings in other monsters, with other sizes. Rest, take out your binoculars, and only hunt the ones with a crown."},
       "sources": [
@@ -116,6 +164,14 @@
       "sources": [
         {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/monster-hunter-wilds/achievements"},
         {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-farm-gold-crowns-in-monster-hunter-wilds/"}
+      ]
+    },
+    {
+      "achievement": "MEDAL_043",
+      "tip": {"fr": "Affaiblis le monstre jusqu'à voir un crâne sur la carte, attire-le sur un piège, puis lance des bombes tranquillisantes. C'est aussi plus rapide que de le tuer.", "en": "Weaken the monster until a skull shows on the map, lure it into a trap, then throw Tranq Bombs. It's also faster than killing it."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/530790/article/monster-hunter-wilds-how-to-capture-monsters/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-capture-monsters-in-monster-hunter-wilds/"}
       ]
     }
   ]

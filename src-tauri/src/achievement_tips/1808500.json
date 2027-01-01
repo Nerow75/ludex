@@ -30,11 +30,35 @@
       ]
     },
     {
+      "achievement": "Expl03",
+      "tip": {"fr": "Les trappes des Raiders sont la sortie la plus sûre : elles s'ouvrent sans alarme ni attente. Chaque clé ne sert qu'une fois.", "en": "Raider Hatches are the safest way out: they open with no alarm and no wait. Each key works only once."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/arc-raiders-extraction-elevators-hatches-and-timers-explained/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-extract-arc-raiders-normal-raider-hatch-guide/"}
+      ]
+    },
+    {
+      "achievement": "Expl04",
+      "tip": {"fr": "Une des premières missions, sur la réparation d'une trappe, offre une clé de trappe : garde-la pour une sortie discrète.", "en": "One of the first quests, about repairing a hatch, gives you a hatch key: keep it for a quiet exit."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/arc-raiders-hatch-repairs-how-to-fix-the-hatch-and-find-the-husk/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/arc-raiders-hatch-repairs-quest-raider-hatch-locations-free-key-guide/"}
+      ]
+    },
+    {
       "achievement": "Expl05",
       "tip": {"fr": "Il te faut une clé de trappe Raider. Shani en vend pour 9 000 pièces à partir du niveau 12, et tu peux aussi en fabriquer. Sur la carte, la trappe a le symbole d'extraction, mais sans compte à rebours.", "en": "You need a Raider Hatch Key. Shani sells one for 9,000 coins from level 12, and you can also craft them. On the map, the hatch has the extraction icon but no countdown."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/arc-raiders-hatch-keys-how-to-get-them-and-when-to-use-them/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/arc-raiders-how-to-get-raider-hatch-key-safe-extraction-guide/"}
+      ]
+    },
+    {
+      "achievement": "Meta03",
+      "tip": {"fr": "Choisis une arme commune, grise : ses améliorations coûtent bien moins cher. Le niveau IV est le maximum.", "en": "Pick a common, gray weapon: its upgrades cost far less. Tier IV is the maximum."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-upgrade-weapons-arc-raiders-gunsmith-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/arc-raiders-crafting-guide-build-your-workshop-upgrade-weapons-and-farm-materials/"}
       ]
     },
     {
@@ -54,6 +78,31 @@
       ]
     },
     {
+      "achievement": "Meta08",
+      "tip": {"fr": "Commence par l'établi de l'armurier : 20 pièces de métal et 30 pièces de caoutchouc suffisent.", "en": "Start with the Gunsmith: 20 metal parts and 30 rubber parts are enough."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-workshop-upgrade-item-location-in-arc-raiders/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/arc-raiders-how-to-upgrade-workshop-stations-and-what-they-unlock/"}
+      ]
+    },
+    {
+      "achievement": "Meta09",
+      "tip": {"fr": "Les missions donnent de l'expérience. Pendant une sortie, fouille tout ce que tu croises et reste en surface tant que c'est sûr.", "en": "Quests give experience. On a run, search everything you come across and stay topside as long as it's safe."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/arc-raiders-hatch-repairs-how-to-fix-the-hatch-and-find-the-husk/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/arc-raiders-max-level-xp-farming-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/arc-raiders-skill-points-how-leveling-expeditions-and-respecs-actually-work/"}
+      ]
+    },
+    {
+      "achievement": "Meta10",
+      "tip": {"fr": "Pour l'armurier, il faut 3 outils rouillés, 5 composants mécaniques et 8 moteurs de Wasp. Garde-les au lieu de les vendre.", "en": "For the Gunsmith, you need 3 Rusted Tools, 5 Mechanical Components and 8 Wasp Drivers. Keep them instead of selling them."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-workshop-upgrade-item-location-in-arc-raiders/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/arc-raiders-how-to-upgrade-workshop-stations-and-what-they-unlock/"}
+      ]
+    },
+    {
       "achievement": "Misc02",
       "tip": {"fr": "Une fois à terre, tu peux encore ramper jusque dans l'ascenseur et utiliser sa console. Appelle-le avant le combat et reste tout près : il suffit d'être dedans quand il part.", "en": "Once downed, you can still crawl into the elevator and use its console. Call it before the fight and stay close: you only need to be inside when it leaves."},
       "sources": [
@@ -68,6 +117,14 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/arc-raiders-supply-drops-how-to-find-call-stations-and-loot-safely/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/arc-raiders-how-to-get-supply-drops-locations-a-better-use-quest-guide/"}
+      ]
+    },
+    {
+      "achievement": "Misc10",
+      "tip": {"fr": "Le défibrillateur se fabrique au laboratoire médical de ton atelier. Garde-le sur toi jusqu'à croiser un Raider à terre.", "en": "You craft the Defibrillator at the Medical Lab in your Workshop. Keep it on you until you find a downed Raider."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/arc-raiders-crafting-guide-build-your-workshop-upgrade-weapons-and-farm-materials/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-upgrade-workbench-arc-raiders-workshop-guide/"}
       ]
     },
     {
@@ -93,6 +150,14 @@
         {"name": "AllThings.How", "url": "https://allthings.how/sentinel-locations-arc-raiders-where-to-farm-firing-cores-on-every-map/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/arc-raiders-sentinel-firing-core-how-to-get/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/arc-raiders-how-to-get-sentinel-firing-core-location-farming-guide/"}
+      ]
+    },
+    {
+      "achievement": "PvE12",
+      "tip": {"fr": "La grenade se fabrique au poste d'outillage de ton atelier, une fois monté au niveau 2.", "en": "You craft the grenade at your Workshop's Utility Station, once it reaches level 2."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-workshop-upgrade-item-location-in-arc-raiders/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/arc-raiders-how-to-upgrade-workshop-stations-and-what-they-unlock/"}
       ]
     },
     {

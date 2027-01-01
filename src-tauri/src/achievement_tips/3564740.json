@@ -1,7 +1,7 @@
 {
   "appid": 3564740,
   "game": "Where Winds Meet",
-  "checked": "2026-12-28",
+  "checked": "2027-01-01",
   "hidden": {
     "1204016": {"fr": "Goose Slayer", "en": "Goose Slayer"},
     "1201020": {"fr": "Life Goes to Dogs", "en": "Life Goes to Dogs"},
@@ -38,6 +38,69 @@
       ]
     },
     {
+      "achievement": "1406003",
+      "tip": {"fr": "Zheng E est le boss de l'Ever-Normal Granary, à Kaifeng. Rien ne presse : reviens plus tard, mieux équipé, et attaque sans relâche.", "en": "Zheng E is the boss of the Ever-Normal Granary, in Kaifeng. There is no rush: come back later with better gear, and keep attacking."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/where-winds-meet-all-trophies-achievements-complete-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-where-winds-meet-and-how-to-unlock-them/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/where-winds-meet-trophy-guide-how-to-unlock-every-achievement/"}
+      ]
+    },
+    {
+      "achievement": "1403007",
+      "tip": {"fr": "Les curiosités ne sont pas sur la grande carte. Avance à pied et surveille la petite : une icône noire apparaît quand tu es tout près. Wind Sense fait ensuite briller l'objet.", "en": "Oddities are not on the main map. Move on foot and watch the minimap: a black icon appears when you are very close. Wind Sense then makes the item glow."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/oddities-in-where-winds-meet-how-they-work-and-how-to-collect-them/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/where-winds-meet-all-trophies-achievements-complete-guide/"}
+      ]
+    },
+    {
+      "achievement": "1203005",
+      "tip": {"fr": "Ces défis sont les curiosités (Oddities) de Qinghe. Il en faut 150, alors ramasse-les dès le début, au fil de tes trajets.", "en": "These challenges are the Qinghe Oddities. You need 150, so collect them from the start, along the way."},
+      "spoiler": {"fr": "Casse les tas de pierres et les caisses suspects, poursuis les insectes qui s'enfuient, et disperse les papillons violets avant d'approcher un lotus. Qi Sheng échange tes trouvailles contre des bonus permanents.", "en": "Smash suspicious rock piles and crates, chase the insects that run away, and clear the purple butterflies before you go near a lotus. Qi Sheng trades your finds for permanent bonuses."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/where-winds-meet-melodies-of-peace-oddities-harmony-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/oddities-in-where-winds-meet-how-they-work-and-how-to-collect-them/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/where-winds-meet-all-trophies-achievements-complete-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-where-winds-meet-and-how-to-unlock-them/"}
+      ]
+    },
+    {
+      "achievement": "1203003",
+      "tip": {"fr": "Qinghe cache plus de 500 coffres : tu en auras 40 en chemin si tu fouilles un peu à chaque étape de l'histoire.", "en": "Qinghe hides more than 500 chests: you will reach 40 along the way if you look around at each story step."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/where-winds-meet-all-trophies-achievements-complete-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-where-winds-meet-and-how-to-unlock-them/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/where-winds-meet-trophy-guide-how-to-unlock-every-achievement/"}
+      ]
+    },
+    {
+      "achievement": "1403003",
+      "tip": {"fr": "Inutile de tout fouiller : Kaifeng a plus de 600 coffres, et 40 suffisent. Tu les auras en suivant l'histoire et en explorant un peu.", "en": "No need to search everything: Kaifeng has more than 600 chests, and 40 are enough. You will get them by following the story and exploring a little."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/where-winds-meet-all-trophies-achievements-complete-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-where-winds-meet-and-how-to-unlock-them/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/where-winds-meet-trophy-guide-how-to-unlock-every-achievement/"}
+      ]
+    },
+    {
+      "achievement": "1204001",
+      "tip": {"fr": "Ouvre la carte et coche Meow Meow dans la légende pour voir chaque épreuve. Sur place, c'est l'épée rouge plantée à côté du chat qui la lance, pas le chat.", "en": "Open the map and tick Meow Meow in the key to see every challenge. Once there, the red sword planted next to the cat starts it, not the cat itself."},
+      "spoiler": {"fr": "Dix suffisent, alors choisis les plus simples : récolter des feux follets ou couper des bambous avant la fin du temps. Les poursuites de chat demandent de bonnes techniques de déplacement, garde-les pour plus tard.", "en": "Ten are enough, so pick the easy ones: collecting wisps or cutting bamboo before time runs out. Cat chases need good movement skills, so leave them for later."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/where-winds-meet-qinghe-meow-meow-puzzle-locations-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/where-winds-meet-all-meow-meow-locations-and-rewards/"}
+      ]
+    },
+    {
+      "achievement": "1404001",
+      "tip": {"fr": "Cinq suffisent sur toute la région. Le filtre Meow Meow dans la légende de la carte te montre où aller.", "en": "Five are enough in the whole region. The Meow Meow filter in the map key shows you where to go."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/where-winds-meet-all-meow-meow-locations-in-qinghe-and-kaifeng/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/where-winds-meet-all-trophies-achievements-complete-guide/"}
+      ]
+    },
+    {
       "achievement": "1201020",
       "tip": {"fr": "Parfois, il faut faire exactement ce qu'un panneau t'interdit.", "en": "Sometimes you have to do exactly what a sign forbids."},
       "spoiler": {"fr": "Au nord-ouest de Blissful Retreat, trouve le hameau rempli de chiens et bois l'eau marquée « do not drink ».", "en": "Northwest of Blissful Retreat, find the hamlet full of dogs and drink the water marked \"do not drink\"."},
@@ -53,6 +116,59 @@
       "sources": [
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-the-old-timer-got-it-achievement-in-where-winds-meet/"},
         {"name": "AllThings.How", "url": "https://allthings.how/where-winds-meet-elder-gongsun-duel-explained-why-hes-brutal-and-why-losing-matters/"}
+      ]
+    },
+    {
+      "achievement": "301009",
+      "tip": {"fr": "C'est une moyenne sur tout ton équipement : monte les emplacements les plus faibles au lieu de pousser une seule pièce.", "en": "It is an average over all your gear: raise the weakest slots instead of pushing a single piece."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/where-winds-meet-all-trophies-achievements-complete-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-where-winds-meet-and-how-to-unlock-them/"}
+      ]
+    },
+    {
+      "achievement": "301011",
+      "tip": {"fr": "Les arts internes arrivent au fil de l'histoire et de l'exploration. Dès que tu en as quatre, équipe-les tous en même temps.", "en": "Internal Arts come from the story and exploration. As soon as you have four, equip them all at the same time."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/where-winds-meet-all-trophies-achievements-complete-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-where-winds-meet-and-how-to-unlock-them/"}
+      ]
+    },
+    {
+      "achievement": "301010",
+      "tip": {"fr": "Epic veut dire équipement violet. Choisis une pièce que tu portes souvent et règle-la jusqu'au bout.", "en": "Epic means purple gear. Pick a piece you wear often and tune it all the way."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/where-winds-meet-all-trophies-achievements-complete-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-where-winds-meet-and-how-to-unlock-them/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/where-winds-meet-trophy-guide-how-to-unlock-every-achievement/"}
+      ]
+    },
+    {
+      "achievement": "301001",
+      "tip": {"fr": "Concentre tes ressources sur un seul style au lieu de les répartir sur plusieurs.", "en": "Put your resources into a single style instead of spreading them over several."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/where-winds-meet-all-trophies-achievements-complete-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/where-winds-meet-trophy-guide-how-to-unlock-every-achievement/"}
+      ]
+    },
+    {
+      "achievement": "401001",
+      "tip": {"fr": "Le plus simple : le choisir comme récompense quand tu confies tes premières curiosités (Oddities) à Qi Sheng. Sinon, il faut aller observer un maître en cachette.", "en": "The easiest way: pick it as a reward when you hand your first Oddities to Qi Sheng. Otherwise, you have to watch a master in secret."},
+      "spoiler": {"fr": "Si tu as pris autre chose : va au Silver Needle Sanctum, à Qinghe, avec une Dragon Key. Passe entre les gardes, puis réussis le vol de technique devant le maître. Une Dragon Key se gagne dans l'histoire ou en nettoyant un avant-poste pour la première fois.", "en": "If you picked something else: go to the Silver Needle Sanctum in Qinghe with a Dragon Key. Slip past the guards, then pass the Skill Theft in front of the master. You get a Dragon Key from the story or by clearing an outpost for the first time."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-unlock-the-panacea-fan-in-where-winds-meet/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/where-winds-meet-how-to-get-panacea-fan-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-unlock-panacea-fan-in-where-winds-meet/"}
+      ]
+    },
+    {
+      "achievement": "401004",
+      "tip": {"fr": "Cette technique se vole à un maître, dans un sanctuaire du sud de Qinghe. Il te faut une Dragon Key pour ouvrir la porte.", "en": "This style is stolen from a master, in a sanctum in the south of Qinghe. You need a Dragon Key to open the door."},
+      "spoiler": {"fr": "Le sanctuaire est près de la borne Back Mountain. Il est petit, avec quelques gardes : la technique Touch of Death les élimine sans bruit. Plus de Dragon Key ? Nettoie un avant-poste de Qinghe que tu n'as jamais fait.", "en": "The sanctum is near the Back Mountain Boundary Stone. It is small, with a few guards: the Touch of Death art takes them out silently. No Dragon Key left? Clear a Qinghe outpost you have never done."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-the-strategic-sword-in-where-winds-meet/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/where-winds-meet-how-to-get-strategic-sword-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/where-winds-meet-strategic-sword-inner-track-slash-bleed-combos-and-unlock-route/"}
       ]
     }
   ]

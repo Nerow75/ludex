@@ -27,6 +27,14 @@
   },
   "tips": [
     {
+      "achievement": "PFA_1",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/hogwarts-legacy-trophaeen-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
       "achievement": "PFA_2",
       "tip": {"fr": "Chaque maison donne un succès différent. Finis ta partie, puis recommence le début avec les trois autres : en passant les scènes, compte deux à trois heures chacune.", "en": "Each house gives a different achievement. Finish your game, then replay the start with the other three: if you skip the scenes, count two to three hours each."},
       "sources": [
@@ -59,6 +67,31 @@
       ]
     },
     {
+      "achievement": "PFA_6",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/hogwarts-legacy-trophaeen-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "PFA_7",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/hogwarts-legacy-trophaeen-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "PFA_8",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/hogwarts-legacy-trophaeen-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/hogwarts-legacy-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
       "achievement": "PFA_9",
       "tip": {"fr": "Continue les quêtes annexes de Deek, dans la Salle sur Demande : c'est la dernière de la série.", "en": "Keep doing Deek's side quests in the Room of Requirement: it is the last one of the series."},
       "sources": [
@@ -73,6 +106,31 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/beat-lord-of-shore-hogwarts-legacy/"}
+      ]
+    },
+    {
+      "achievement": "PFA_11",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/hogwarts-legacy-trophaeen-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "PFA_12",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/hogwarts-legacy-trophaeen-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "PFA_13",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/hogwarts-legacy-trophaeen-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/hogwarts-legacy-guide-how-to-unlock-all-trophies-and-achievements"}
       ]
     },
     {
@@ -116,6 +174,14 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/all-challenges-hogwarts-legacy/"}
+      ]
+    },
+    {
+      "achievement": "PFA_23",
+      "tip": {"fr": "L'histoire te l'apprend. Lance-la dès que tu le peux, en plein combat.", "en": "The story teaches it to you. Use it as soon as you can, in a fight."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/hogwarts-legacy-trophaeen-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
       ]
     },
     {
@@ -183,6 +249,14 @@
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/hogwarts-legacy-spilled-milk-trophy-/-achievement-guide"},
         {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-succes-trophee-creme-renversee-hogwarts-legacy-546528/"}
+      ]
+    },
+    {
+      "achievement": "PFA_34",
+      "tip": {"fr": "Ouvre la carte : les flammes pas encore activées y sont en gris. Passe simplement à côté de chacune.", "en": "Open the map: the flames you haven't activated yet are shown in gray. Just go to each one."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/hogwarts-legacy-trophaeen-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hogwarts-legacy-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
       ]
     },
     {

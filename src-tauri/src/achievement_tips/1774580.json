@@ -1,6 +1,6 @@
 {
   "appid": 1774580,
-  "game": "STAR WARS Jedi: Survivor™",
+  "game": "STAR WARS Jedi: Survivor",
   "checked": "2027-01-01",
   "hidden": {
     "Achievement_GOSCC_a1": {"fr": "Duel sur le toit", "en": "Rooftop Duel"},
@@ -28,6 +28,38 @@
     "Achievement_GOSCC_a51": {"fr": "Achats compulsifs", "en": "Splurgle"}
   },
   "tips": [
+    {
+      "achievement": "Achievement_GOSCC_a3",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-survivor-complete-trophy-and-achievement-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a9",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-survivor-complete-trophy-and-achievement-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a10",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-survivor-complete-trophy-and-achievement-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a11",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-survivor-complete-trophy-and-achievement-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
     {
       "achievement": "Achievement_GOSCC_a14",
       "tip": {"fr": "Un ennemi touché reprend sa vitesse : vise les plus faibles, ou améliore ce pouvoir.", "en": "An enemy returns to normal speed once hit: aim for the weakest ones, or upgrade this power."},
