@@ -1,6 +1,6 @@
 {
   "appid": 1151640,
-  "game": "Horizon Zero Dawn",
+  "game": "Horizon Zero Dawn Complete Edition",
   "checked": "2027-01-01",
   "hidden": {
     "NEW_ACHIEVEMENT_3_6": {"fr": "Sept types de machines piratés", "en": "7 types of machine overridden"},
@@ -55,11 +55,115 @@
   },
   "tips": [
     {
+      "achievement": "NEW_ACHIEVEMENT_3_1",
+      "tip": {"fr": "Cache-toi dans les hautes herbes et attire les machines une par une avec la compétence de leurre. L'attaque silencieuse suffit sur les plus petites.", "en": "Hide in tall grass and draw machines in one by one with Lure Call. A Silent Strike is enough for the smaller ones."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5348-horizon-zero-dawn-guide-how-to-get-every-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94732/article/horizon-zero-dawn-best-ways-to-kill-every-enemy-bestiary-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_3",
+      "tip": {"fr": "Ton focus montre les pièces qui se détachent. Vise toujours la même jusqu'à ce qu'elle tombe.", "en": "Your Focus shows the parts that come off. Keep aiming at the same one until it drops."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5348-horizon-zero-dawn-guide-how-to-get-every-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94732/article/horizon-zero-dawn-best-ways-to-kill-every-enemy-bestiary-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_4",
+      "tip": {"fr": "Scanne la machine avec ton focus pour lire sa faiblesse, puis achève-la pendant que l'effet dure.", "en": "Scan the machine with your Focus to read its weakness, then finish it while the effect lasts."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5348-horizon-zero-dawn-guide-how-to-get-every-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94732/article/horizon-zero-dawn-best-ways-to-kill-every-enemy-bestiary-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_5",
+      "tip": {"fr": "Seules les plus grosses machines en portent. Une arme arrachée se ramasse et se retourne contre elles.", "en": "Only the biggest machines carry them. Once torn off, a weapon can be picked up and used against them."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5348-horizon-zero-dawn-guide-how-to-get-every-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94732/article/horizon-zero-dawn-best-ways-to-kill-every-enemy-bestiary-guide/"}
+      ]
+    },
+    {
       "achievement": "NEW_ACHIEVEMENT_3_6",
       "tip": {"fr": "Chaque creuset terminé débloque le piratage de nouveaux types de machines.", "en": "Each Cauldron you complete unlocks the override of new types of machine."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/94719/article/horizon-zero-dawn-how-to-ride-robots-unlock-permanent-mounts/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-zero-dawn-guide-all-quests-collectibles-and-tips-and-tricks"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_10",
+      "tip": {"fr": "Scanne chaque machine nouvelle avec ton focus : ton carnet en garde la liste et t'aide à voir ce qui manque.", "en": "Scan every new machine with your Focus: your notebook keeps the list and helps you see what is missing."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5348-horizon-zero-dawn-guide-how-to-get-every-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94732/article/horizon-zero-dawn-best-ways-to-kill-every-enemy-bestiary-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_11",
+      "tip": {"fr": "Scanne chaque machine nouvelle avec ton focus : ton carnet en garde la liste et t'aide à voir ce qui manque.", "en": "Scan every new machine with your Focus: your notebook keeps the list and helps you see what is missing."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5348-horizon-zero-dawn-guide-how-to-get-every-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94732/article/horizon-zero-dawn-best-ways-to-kill-every-enemy-bestiary-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_12",
+      "tip": {"fr": "Scanne chaque machine nouvelle avec ton focus : ton carnet en garde la liste et t'aide à voir ce qui manque.", "en": "Scan every new machine with your Focus: your notebook keeps the list and helps you see what is missing."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5348-horizon-zero-dawn-guide-how-to-get-every-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94732/article/horizon-zero-dawn-best-ways-to-kill-every-enemy-bestiary-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_13",
+      "tip": {"fr": "Scanne chaque machine nouvelle avec ton focus : ton carnet en garde la liste et t'aide à voir ce qui manque.", "en": "Scan every new machine with your Focus: your notebook keeps the list and helps you see what is missing."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5348-horizon-zero-dawn-guide-how-to-get-every-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94732/article/horizon-zero-dawn-best-ways-to-kill-every-enemy-bestiary-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_14",
+      "tip": {"fr": "Enchaîne les quêtes, principales et annexes : c'est ce qui rapporte le plus d'expérience.", "en": "Keep doing quests, main and side: they give the most experience."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-zero-dawn-how-to-level-up-fast"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5342-horizon-zero-dawn-guide-how-to-level-up-quickly"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_15",
+      "tip": {"fr": "Les quêtes rapportent le plus. N'évite pas les combats entre deux : ils comptent aussi, et l'écart se creuse vite.", "en": "Quests give the most. Do not skip the fights in between: they count too, and the gap grows quickly."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-zero-dawn-how-to-level-up-fast"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5342-horizon-zero-dawn-guide-how-to-level-up-quickly"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_16",
+      "tip": {"fr": "Les quêtes rapportent le plus. N'évite pas les combats entre deux : ils comptent aussi, et l'écart se creuse vite.", "en": "Quests give the most. Do not skip the fights in between: they count too, and the gap grows quickly."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-zero-dawn-how-to-level-up-fast"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5342-horizon-zero-dawn-guide-how-to-level-up-quickly"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_17",
+      "tip": {"fr": "Les quêtes rapportent le plus. N'évite pas les combats entre deux : ils comptent aussi, et l'écart se creuse vite.", "en": "Quests give the most. Do not skip the fights in between: they count too, and the gap grows quickly."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-zero-dawn-how-to-level-up-fast"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5342-horizon-zero-dawn-guide-how-to-level-up-quickly"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_18",
+      "tip": {"fr": "Chaque niveau donne un point de compétence : ce succès avance tout seul avec les quêtes et les combats.", "en": "Each level gives a skill point: this achievement moves along with quests and fights."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-zero-dawn-how-to-level-up-fast"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5342-horizon-zero-dawn-guide-how-to-level-up-quickly"}
       ]
     },
     {
@@ -71,11 +175,83 @@
       ]
     },
     {
+      "achievement": "NEW_ACHIEVEMENT_3_21",
+      "tip": {"fr": "Un creuset est un donjon aux ennemis coriaces, avec des énigmes : fais le plein de soins et de munitions avant d'entrer.", "en": "A Cauldron is a dungeon with tough enemies and puzzles: stock up on healing and ammo before going in."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5348-horizon-zero-dawn-guide-how-to-get-every-trophy"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-zero-dawn-guide-all-quests-collectibles-and-tips-and-tricks"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_24",
+      "tip": {"fr": "Ces machines sont plus coriaces que les normales. Prépare des pièges et un bon arc avant d'approcher.", "en": "These machines are tougher than the normal ones. Prepare traps and a good bow before getting close."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5348-horizon-zero-dawn-guide-how-to-get-every-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94732/article/horizon-zero-dawn-best-ways-to-kill-every-enemy-bestiary-guide/"}
+      ]
+    },
+    {
       "achievement": "NEW_ACHIEVEMENT_3_25",
       "tip": {"fr": "Suis sa ronde depuis un point haut (colline ou ruine) et saute sur son cou quand il passe. Il n'attaque pas.", "en": "Follow its path from a high point (hill or ruin) and jump on its neck as it walks by. It does not attack."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/94718/article/horizon-zero-dawn-how-climb-tallnecks-clear-fog-locations-guide/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-zero-dawn-guide-all-quests-collectibles-and-tips-and-tricks"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_27",
+      "tip": {"fr": "Un creuset est un donjon aux ennemis coriaces, avec des énigmes : fais le plein de soins et de munitions avant d'entrer.", "en": "A Cauldron is a dungeon with tough enemies and puzzles: stock up on healing and ammo before going in."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5348-horizon-zero-dawn-guide-how-to-get-every-trophy"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-zero-dawn-guide-all-quests-collectibles-and-tips-and-tricks"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_30",
+      "tip": {"fr": "Ces machines sont plus coriaces que les normales. Prépare des pièges et un bon arc avant d'approcher.", "en": "These machines are tougher than the normal ones. Prepare traps and a good bow before getting close."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5348-horizon-zero-dawn-guide-how-to-get-every-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94732/article/horizon-zero-dawn-best-ways-to-kill-every-enemy-bestiary-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_31",
+      "tip": {"fr": "Il y en a vingt-six. Scanne dès la première rencontre : ton carnet tient le compte.", "en": "There are twenty-six. Scan at the first encounter: your notebook keeps count."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5348-horizon-zero-dawn-guide-how-to-get-every-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94732/article/horizon-zero-dawn-best-ways-to-kill-every-enemy-bestiary-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_4_0",
+      "tip": {"fr": "Un marchand vend une carte qui marque ces points : c'est le moyen le plus rapide.", "en": "A merchant sells a map that marks these spots: it is the fastest way."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-zero-dawn-all-vantage-datapoints-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94425/article/horizon-zero-dawn-get-every-collectible-location-with-these-maps/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_4_1",
+      "tip": {"fr": "Un marchand vend une carte qui marque ces fleurs : c'est le moyen le plus rapide.", "en": "A merchant sells a map that marks these flowers: it is the fastest way."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-zero-dawn-all-metal-flowers-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94425/article/horizon-zero-dawn-get-every-collectible-location-with-these-maps/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_4_2",
+      "tip": {"fr": "Un marchand vend une carte qui marque ces figurines : c'est le moyen le plus rapide.", "en": "A merchant sells a map that marks these figures: it is the fastest way."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-zero-dawn-all-banuk-figures-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94425/article/horizon-zero-dawn-get-every-collectible-location-with-these-maps/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_4_3",
+      "tip": {"fr": "Un marchand vend une carte qui marque ces objets : c'est le moyen le plus rapide.", "en": "A merchant sells a map that marks these items: it is the fastest way."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-zero-dawn-all-ancient-vessels-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/94425/article/horizon-zero-dawn-get-every-collectible-location-with-these-maps/"}
       ]
     },
     {
@@ -126,6 +302,48 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-zero-dawn-how-to-get-all-possible-optional-allies-to-join-aloy"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/94786/article/horizon-zero-dawn-how-to-recruit-all-optional-allies-defense-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_4_26",
+      "tip": {"fr": "Des portes à énigme barrent le chemin : tourne les nœuds un par un pour amener le courant jusqu'à la serrure.", "en": "Puzzle doors block the way: turn the nodes one by one to bring power to the lock."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6301-horizon-zero-dawn-the-frozen-wilds-lock-puzzles-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/horizon-zero-dawn-the-frozen-wilds-mega-guide-all-weapons-bluegleam-farming-pigments-locations-and-more"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_5_1",
+      "tip": {"fr": "Cette région s'ouvre après la quête « A Seeker at the Gates ». Attends le niveau 30 au moins.", "en": "This region opens after the quest A Seeker at the Gates. Wait for level 30 at least."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6304-horizon-zero-dawn-the-frozen-wilds-faq-trophies-quests-and-the-new-machines"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-zero-dawn-how-to-play-the-frozen-wilds-dlc"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/horizon-zero-dawn-the-frozen-wilds-mega-guide-all-weapons-bluegleam-farming-pigments-locations-and-more"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_5_2",
+      "tip": {"fr": "Cette région s'ouvre après la quête « A Seeker at the Gates ». Attends le niveau 30 au moins.", "en": "This region opens after the quest A Seeker at the Gates. Wait for level 30 at least."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6304-horizon-zero-dawn-the-frozen-wilds-faq-trophies-quests-and-the-new-machines"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-zero-dawn-how-to-play-the-frozen-wilds-dlc"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/horizon-zero-dawn-the-frozen-wilds-mega-guide-all-weapons-bluegleam-farming-pigments-locations-and-more"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_5_4",
+      "tip": {"fr": "La compétence fait partie de celles de l'extension : achète-la, puis saute de ta monture sur l'ennemi.", "en": "The skill is one of those added by the expansion: buy it, then leap from your mount onto the enemy."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/horizon-zero-dawn-the-frozen-wilds-mega-guide-all-weapons-bluegleam-farming-pigments-locations-and-more"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6304-horizon-zero-dawn-the-frozen-wilds-faq-trophies-quests-and-the-new-machines"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_5_5",
+      "tip": {"fr": "La compétence fait partie de celles de l'extension. Pirate des machines variées et répare-les quand elles sont abîmées.", "en": "The skill is one of those added by the expansion. Override different machines and repair them once they are damaged."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/horizon-zero-dawn-the-frozen-wilds-mega-guide-all-weapons-bluegleam-farming-pigments-locations-and-more"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6304-horizon-zero-dawn-the-frozen-wilds-faq-trophies-quests-and-the-new-machines"}
       ]
     }
   ]

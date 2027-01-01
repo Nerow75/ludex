@@ -1,15 +1,48 @@
 {
   "appid": 1716740,
   "game": "Starfield",
-  "checked": "2026-12-28",
+  "checked": "2027-01-01",
   "hidden": {},
   "tips": [
+    {
+      "achievement": "2",
+      "tip": {"fr": "Vient avec l'histoire principale, dès le début : rien à préparer.", "en": "Comes with the main story, right at the start: nothing to prepare."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/starfield-main-quest-list-all-main-missions/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/510938/article/how-to-start-the-starfield-shattered-space-dlc/"}
+      ]
+    },
+    {
+      "achievement": "6",
+      "tip": {"fr": "Sauvegarde avant cette mission : un choix important t'attend, et tu ne pourras pas tout protéger.", "en": "Save before this mission: an important choice awaits, and you cannot protect everything."},
+      "spoiler": {"fr": "L'histoire te fait choisir entre la Loge et l'Œil. Un compagnon du lieu abandonné meurt : va là où se trouve ton préféré.", "en": "The story makes you choose between the Lodge and the Eye. A companion at the place you leave dies: go where your favourite is."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/high-price-to-pay-choice-starfield/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/14790-starfield-high-price-to-pay-choice-defend-the-lodge-or-the-eye-and-can-you-save-everyone"}
+      ]
+    },
     {
       "achievement": "11",
       "tip": {"fr": "À New Atlantis, va au quartier MAST et parle à John Tuala dans le grand bâtiment de l'UC. Aucune faction n'en ferme une autre : tu peux toutes les rejoindre dans la même partie.", "en": "In New Atlantis, go to the MAST District and talk to John Tuala in the large UC building. No faction locks out another: you can join them all in one playthrough."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/473992/article/starfield-how-to-join-all-factions/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/join-uc-vanguard-starfield/"}
+      ]
+    },
+    {
+      "achievement": "14",
+      "tip": {"fr": "Aucune faction n'en ferme une autre : rejoins-les toutes dans la même partie.", "en": "No faction locks out another: join them all in the same run."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/473992/article/starfield-how-to-join-all-factions/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/join-freestar-collective-starfield/"}
+      ]
+    },
+    {
+      "achievement": "16",
+      "tip": {"fr": "C'est la fin des missions des Freestar Rangers. Un très bon vaisseau gratuit t'attend en récompense.", "en": "It is the end of the Freestar Rangers missions. A very good free ship awaits as a reward."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-free-ships-starfield/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/474626/article/starfield-how-to-earn-3-free-spaceships/"}
       ]
     },
     {
@@ -21,12 +54,62 @@
       ]
     },
     {
+      "achievement": "18",
+      "tip": {"fr": "Mission de Ryujin Industries. Postule à une borne rouge dans une grande ville, puis enchaîne les missions de l'entreprise.", "en": "A Ryujin Industries mission. Apply at a red kiosk in a major city, then keep doing the company's missions."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/starfield-ryujin-industries-questline-all-missions-rewards/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/ryujin-industries-faction-starfield/"}
+      ]
+    },
+    {
+      "achievement": "19",
+      "tip": {"fr": "C'est la dernière mission de Ryujin Industries. Une dizaine d'autres la précèdent, surtout en discrétion.", "en": "This is the last Ryujin Industries mission. About ten others come before it, mostly stealthy."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/starfield-ryujin-industries-questline-all-missions-rewards/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/ryujin-industries-faction-starfield/"}
+      ]
+    },
+    {
       "achievement": "20",
       "tip": {"fr": "Tout commence par un délit : fais-toi prendre par les autorités de l'UC et ne résiste pas.", "en": "It all starts with a crime: get caught by the UC authorities and don't resist."},
       "spoiler": {"fr": "Un commandant te propose d'infiltrer les pirates au lieu de payer. Accepte sa mission.", "en": "A commander offers to let you infiltrate the pirates instead of paying. Accept the mission."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/473997/article/starfield-how-to-join-the-crimson-fleet-secret-crime-faction-guide/"},
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/starfield-how-to-smuggle-and-sell-contraband/"}
+      ]
+    },
+    {
+      "achievement": "23",
+      "tip": {"fr": "Ouvre le scanner sur une planète riche en ressources, puis pose la balise d'avant-poste sur un terrain plat.", "en": "Open the scanner on a planet rich in resources, then place the outpost beacon on flat ground."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/starfield-how-to-build-outposts-best-locations/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/475237/article/starfield-how-to-build-your-first-mining-outpost/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/build-outposts-starfield/"}
+      ]
+    },
+    {
+      "achievement": "25",
+      "tip": {"fr": "Pose des extracteurs sur un gisement de ton avant-poste : ils produisent sans toi.", "en": "Place extractors on a deposit at your outpost: they produce without you."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/starfield-how-to-build-outposts-best-locations/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/475237/article/starfield-how-to-build-your-first-mining-outpost/"}
+      ]
+    },
+    {
+      "achievement": "34",
+      "tip": {"fr": "Ramasse ou achète des Digipicks dès que tu en vois. La compétence Sécurité ouvre les serrures plus difficiles.", "en": "Pick up or buy Digipicks whenever you see them. The Security skill opens the harder locks."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/474200/article/starfield-how-to-lockpick-doors-safe-digipick-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/find-digipicks-pick-locks-starfield/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-advanced-locks-starfield/"}
+      ]
+    },
+    {
+      "achievement": "38",
+      "tip": {"fr": "Une vingtaine de personnages peuvent te rejoindre. Les membres d'équipage engagés en ville comptent parmi eux.", "en": "About twenty characters can join you. Crew members hired in cities are among them."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/473991/article/starfield-how-to-find-all-companions/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-many-companions-are-in-starfield/"}
       ]
     },
     {
@@ -55,6 +138,22 @@
       ]
     },
     {
+      "achievement": "46",
+      "tip": {"fr": "Explore les planètes du début et chasse leurs créatures : l'expérience monte vite, même sans mission.", "en": "Explore the early planets and hunt their creatures: experience adds up quickly, even without missions."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/475580/article/starfield-how-to-level-up-faster/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/farm-xp-easy-starfield/"}
+      ]
+    },
+    {
+      "achievement": "47",
+      "tip": {"fr": "Explore les planètes du début et chasse leurs créatures : l'expérience monte vite, même sans mission.", "en": "Explore the early planets and hunt their creatures: experience adds up quickly, even without missions."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/475580/article/starfield-how-to-level-up-faster/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/farm-xp-easy-starfield/"}
+      ]
+    },
+    {
       "achievement": "48",
       "tip": {"fr": "Entre deux quêtes, atterris sur des planètes riches en faune : explorer et chasser les créatures rapporte beaucoup d'expérience.", "en": "Between quests, land on planets with plenty of fauna: exploring and hunting creatures gives a lot of experience."},
       "sources": [
@@ -76,6 +175,62 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/475580/article/starfield-how-to-level-up-faster/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/farm-xp-easy-starfield/"}
+      ]
+    },
+    {
+      "achievement": "51",
+      "tip": {"fr": "Cette extension s'ouvre juste après la première mission du jeu. Attends quand même le niveau 35 environ.", "en": "This expansion opens right after the first mission of the game. Still, wait for about level 35."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/510938/article/how-to-start-the-starfield-shattered-space-dlc/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-start-shattered-space-starfield/"}
+      ]
+    },
+    {
+      "achievement": "52",
+      "tip": {"fr": "Mission de l'extension Shattered Space, prévue pour le niveau 35 environ.", "en": "Mission of the Shattered Space expansion, meant for about level 35."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/510938/article/how-to-start-the-starfield-shattered-space-dlc/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-start-shattered-space-starfield/"}
+      ]
+    },
+    {
+      "achievement": "53",
+      "tip": {"fr": "Mission de l'extension Shattered Space, prévue pour le niveau 35 environ.", "en": "Mission of the Shattered Space expansion, meant for about level 35."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/510938/article/how-to-start-the-starfield-shattered-space-dlc/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-start-shattered-space-starfield/"}
+      ]
+    },
+    {
+      "achievement": "54",
+      "tip": {"fr": "Mission de l'extension Shattered Space, prévue pour le niveau 35 environ.", "en": "Mission of the Shattered Space expansion, meant for about level 35."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/510938/article/how-to-start-the-starfield-shattered-space-dlc/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-start-shattered-space-starfield/"}
+      ]
+    },
+    {
+      "achievement": "55",
+      "tip": {"fr": "Mission de l'extension Shattered Space, prévue pour le niveau 35 environ.", "en": "Mission of the Shattered Space expansion, meant for about level 35."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/510938/article/how-to-start-the-starfield-shattered-space-dlc/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-start-shattered-space-starfield/"}
+      ]
+    },
+    {
+      "achievement": "56",
+      "tip": {"fr": "Mission de l'extension Shattered Space, prévue pour le niveau 35 environ.", "en": "Mission of the Shattered Space expansion, meant for about level 35."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/510938/article/how-to-start-the-starfield-shattered-space-dlc/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-start-shattered-space-starfield/"}
+      ]
+    },
+    {
+      "achievement": "57",
+      "tip": {"fr": "Mission de l'extension Shattered Space, prévue pour le niveau 35 environ.", "en": "Mission of the Shattered Space expansion, meant for about level 35."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/510938/article/how-to-start-the-starfield-shattered-space-dlc/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-start-shattered-space-starfield/"}
       ]
     }
   ]

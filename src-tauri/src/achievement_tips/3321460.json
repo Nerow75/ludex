@@ -13,6 +13,14 @@
       ]
     },
     {
+      "achievement": "MasterCamper",
+      "tip": {"fr": "Ce camp s'ouvre assez tôt dans l'histoire : rien à préparer.", "en": "This camp opens fairly early in the story: nothing to prepare."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-crimson-desert-trophy-and-what-you-need-to-unlock-them/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/crimson-desert-trophy-list-all-achievements/"}
+      ]
+    },
+    {
       "achievement": "TowerBreaker",
       "tip": {"fr": "Il y en a huit dans le monde.", "en": "There are eight across the world."},
       "sources": [
@@ -93,6 +101,54 @@
       ]
     },
     {
+      "achievement": "UnbreakableFighter",
+      "tip": {"fr": "Rien ne compte avant d'avoir ramassé l'artefact scellé de l'épreuve. Une icône violette le signale sur la mini-carte.", "en": "Nothing counts until you have picked up the challenge's Sealed Abyss Artifact. A purple icon marks it on the minimap."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-crimson-desert-trophy-and-what-you-need-to-unlock-them/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/crimson-desert-trophy-list-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "BattlefieldWarlord",
+      "tip": {"fr": "Ramasse les artefacts scellés dès que tu en vois : tes combats d'avant ne comptent pas.", "en": "Pick up Sealed Abyss Artifacts as soon as you see them: your earlier fights do not count."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-crimson-desert-trophy-and-what-you-need-to-unlock-them/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/crimson-desert-trophy-list-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "BrilliantTactician",
+      "tip": {"fr": "Chaque épreuve démarre avec son artefact scellé. Cherche les icônes violettes au bord des routes.", "en": "Each challenge starts with its Sealed Abyss Artifact. Look for purple icons along the roads."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-crimson-desert-trophy-and-what-you-need-to-unlock-them/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/crimson-desert-trophy-list-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "GoldenMerchant",
+      "tip": {"fr": "Trouve d'abord les artefacts scellés de ces épreuves : le commerce fait avant ne compte pas.", "en": "Find the Sealed Abyss Artifacts for these challenges first: trading done before does not count."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-crimson-desert-trophy-and-what-you-need-to-unlock-them/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/crimson-desert-trophy-list-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "ShadowRuler",
+      "tip": {"fr": "Trouve d'abord les artefacts scellés de ces épreuves : les méfaits commis avant ne comptent pas.", "en": "Find the Sealed Abyss Artifacts for these challenges first: crimes committed before do not count."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-crimson-desert-trophy-and-what-you-need-to-unlock-them/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/crimson-desert-trophy-list-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "ConfidentReturnee",
+      "tip": {"fr": "Vient tard, bien après ton premier camp : l'histoire doit d'abord avancer.", "en": "Comes late, well after your first camp: the story has to move forward first."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-crimson-desert-trophy-and-what-you-need-to-unlock-them/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/crimson-desert-trophy-list-all-achievements/"}
+      ]
+    },
+    {
       "achievement": "SceneryPilgrim",
       "tip": {"fr": "Il y en a 60, le plus long à finir : grottes, passages cachés et pièces secrètes.", "en": "There are 60, the longest to finish: caves, hidden passages and secret rooms."},
       "sources": [
@@ -117,6 +173,14 @@
       ]
     },
     {
+      "achievement": "UltimateWeaponCollector",
+      "tip": {"fr": "Il y en a dix. Chaque épreuve ne démarre qu'avec son artefact scellé, en violet sur la mini-carte.", "en": "There are ten. Each challenge only starts with its Sealed Abyss Artifact, purple on the minimap."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-crimson-desert-trophy-and-what-you-need-to-unlock-them/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/crimson-desert-trophy-list-all-achievements/"}
+      ]
+    },
+    {
       "achievement": "LegendaryTrainer",
       "tip": {"fr": "Il y en a dix. Ramasse chaque artefact scellé que tu croises : ce sont eux qui lancent les épreuves.", "en": "There are ten. Pick up every Sealed Artifact you come across: they are what starts the challenges."},
       "sources": [
@@ -133,8 +197,48 @@
       ]
     },
     {
+      "achievement": "UltimateHunter",
+      "tip": {"fr": "Trouve d'abord les artefacts scellés de ces épreuves : le gibier abattu avant ne compte pas.", "en": "Find the Sealed Abyss Artifacts for these challenges first: game hunted before does not count."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-crimson-desert-trophy-and-what-you-need-to-unlock-them/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/crimson-desert-trophy-list-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "NaturalGatherer",
+      "tip": {"fr": "Trouve vite les artefacts scellés de ces épreuves : ce que tu récoltes avant ne compte pas.", "en": "Find the Sealed Abyss Artifacts for these challenges early: what you gather before does not count."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-crimson-desert-trophy-and-what-you-need-to-unlock-them/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/crimson-desert-trophy-list-all-achievements/"}
+      ]
+    },
+    {
       "achievement": "ExpertStoryteller",
       "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-crimson-desert-trophy-and-what-you-need-to-unlock-them/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/crimson-desert-trophy-list-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "ConqueroroftheAbysses",
+      "tip": {"fr": "Il y en a quarante. Termine-les au fil du voyage plutôt que tous à la fin.", "en": "There are forty. Do them along the way rather than all at the end."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-crimson-desert-trophy-and-what-you-need-to-unlock-them/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/crimson-desert-trophy-list-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "ExpertExplorer",
+      "tip": {"fr": "L'un des plus longs du jeu. Fouille chaque région à fond dès ton premier passage.", "en": "One of the longest in the game. Explore each region thoroughly on your first visit."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/crimson-desert-platinum-trophy-guide/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/crimson-desert-trophy-list-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "TheUltimateWarrior",
+      "tip": {"fr": "Il réunit les épreuves de toutes les armes, plus celles de l'équipement spécial et des chevaux. Change souvent d'arme.", "en": "It gathers the challenges of every weapon, plus special equipment and horses. Switch weapons often."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/every-crimson-desert-trophy-and-what-you-need-to-unlock-them/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/crimson-desert-trophy-list-all-achievements/"}
