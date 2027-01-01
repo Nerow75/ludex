@@ -911,5 +911,7 @@
   "Game not found: search again.": "A játék nem található: keress újra.",
   "Can't open Steam: {e}": "A Steamet nem sikerült megnyitni: {e}",
   "response without publishedfiledetails": "a válaszból hiányzik a publishedfiledetails",
-  "response {}": "válasz: {}"
+  "response {}": "válasz: {}",
+  "This point isn't on this game's map.": "Ez a pont nincs rajta a játék térképén.",
+  "Ludex has no map for this game.": "A Ludexnek nincs térképe ehhez a játékhoz."
 }

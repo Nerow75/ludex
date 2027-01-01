@@ -911,5 +911,7 @@
   "Game not found: search again.": "ไม่พบเกม: ค้นหาอีกครั้ง",
   "Can't open Steam: {e}": "เปิด Steam ไม่ได้: {e}",
   "response without publishedfiledetails": "คำตอบไม่มี publishedfiledetails",
-  "response {}": "คำตอบ {}"
+  "response {}": "คำตอบ {}",
+  "This point isn't on this game's map.": "จุดนี้ไม่อยู่บนแผนที่ของเกมนี้",
+  "Ludex has no map for this game.": "Ludex ไม่มีแผนที่สำหรับเกมนี้"
 }

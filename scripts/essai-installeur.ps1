@@ -49,7 +49,7 @@ function Assert-EspaceEnLigne {
     if (-not $contenu.Contains($adresse)) { throw "L'espace en ligne manque dans cette version : elle effacerait un profil" }
 }
 
-$anciennes = '0.2.0', '0.4.0', '0.5.0'
+$anciennes = '0.2.0', '0.4.0', '0.5.0', '0.6.0'
 $fichier = Join-Path $donnees 'user-data.json'
 foreach ($ancienne in $anciennes) {
     $dossier = Join-Path $env:RUNNER_TEMP "ludex-$ancienne"
@@ -72,4 +72,5 @@ foreach ($ancienne in $anciennes) {
 
 Install $nouveau
 Open-Ludex 'premier-lancement' 40
-"Ludex $attendue : mise à jour depuis $($anciennes -join ' et '), désinstallation et premier lancement réussis." | Tee-Object $env:GITHUB_STEP_SUMMARY -Append
+$poids = [Math]::Round((Get-Item $nouveau).Length / 1MB, 1)
+"Ludex $attendue ($poids Mo) : mise à jour depuis $($anciennes -join ' et '), désinstallation et premier lancement réussis." | Tee-Object $env:GITHUB_STEP_SUMMARY -Append

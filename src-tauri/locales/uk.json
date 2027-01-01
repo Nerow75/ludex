@@ -1011,5 +1011,7 @@
   "Game not found: search again.": "Гру не знайдено: повторіть пошук.",
   "Can't open Steam: {e}": "Не вдалося відкрити Steam: {e}",
   "response without publishedfiledetails": "відповідь без publishedfiledetails",
-  "response {}": "відповідь {}"
+  "response {}": "відповідь {}",
+  "This point isn't on this game's map.": "Цієї точки немає на карті цієї гри.",
+  "Ludex has no map for this game.": "Ludex не має карти для цієї гри."
 }

@@ -357,6 +357,43 @@ if (STEAM) {
     return `${avant} astuces, la première : ${lue}`;
   });
 
+  await etape("carte interactive", async () => {
+    const ID = "steam:367520";
+    const trouves = async () => (await appeler("game_map", { id: ID })).found.length;
+    const points = ".sheet .gmap__pt:not([data-off])";
+    await ouvrirFiche(ID, "map");
+    verifier(await jusqua(() => combien(".sheet .gmap-veil")), "la carte se montre sans demander");
+    await photo("50-carte-voile");
+    await souris(".sheet .gmap-veil__show");
+    verifier(await jusqua(() => lire(`(document.querySelector(".sheet .gmap__img")?.naturalWidth ?? 0) > 0`), 20000), "l'image de la carte ne s'affiche pas");
+    verifier(await jusqua(() => combien(points)), "aucun point sur la carte");
+    const total = await combien(".sheet .gmap__pt");
+    await attendre(600);
+    await photo("50-carte");
+    await souris(points, { button: "right", rang: 2 });
+    verifier(await jusqua(async () => (await trouves()) === 1), "le clic droit ne coche pas");
+    verifier(await jusqua(() => combien(".sheet .gmap__pt.is-found")), "le point coché ne change pas à l'écran");
+    if (DONNEES && existsSync(DONNEES)) verifier(await jusqua(async () => readFileSync(DONNEES, "utf8").includes("mapFound")), "le point coché n'est pas enregistré");
+    await souris(points, { rang: 5 });
+    verifier(await jusqua(() => combien(".sheet .gmap__card")), "le clic gauche n'ouvre pas le détail");
+    await attendre(400);
+    await photo("50-carte-detail");
+    const detail = await texte(".sheet .gmap__card");
+    await echap();
+    await souris(".sheet .gmap__pt.is-found", { button: "right" });
+    verifier(await jusqua(async () => (await trouves()) === 0), "un second clic droit ne décoche pas");
+    await souris('.sheet [id$="achievements-tab"]');
+    verifier(await jusqua(() => combien(".sheet .ach__mapshow")), "aucun succès ne propose sa carte");
+    await souris(".sheet .ach__mapshow");
+    verifier(await jusqua(() => combien(".sheet .gmap--mini .gmap__pt")), "la petite carte ne s'ouvre pas sous le succès");
+    await lire(`document.querySelector(".sheet .gmap--mini").scrollIntoView({ block: "center" })`);
+    await attendre(600);
+    await photo("50-carte-sous-succes");
+    const sous = await combien(".sheet .gmap--mini .gmap__pt");
+    await fermerFiche();
+    return `${total} points, détail : ${detail} ; ${sous} points sous le succès`;
+  });
+
   await etape("extrait vidéo derrière un jeu", async () => {
     const joue = () => lire(`(() => { const v = document.querySelector(".sheet video.art__clip.is-on"); return v && !v.paused && v.currentTime > 0.3 ? v.videoWidth + " x " + v.videoHeight : null; })()`);
     const etat = () => lire(`(() => {

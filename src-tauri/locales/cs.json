@@ -951,5 +951,7 @@
   "Game not found: search again.": "Hra nenalezena: vyhledejte ji znovu.",
   "Can't open Steam: {e}": "Steam nelze otevřít: {e}",
   "response without publishedfiledetails": "odpověď bez publishedfiledetails",
-  "response {}": "odpověď {}"
+  "response {}": "odpověď {}",
+  "This point isn't on this game's map.": "Tento bod není na mapě této hry.",
+  "Ludex has no map for this game.": "Ludex pro tuto hru nemá mapu."
 }

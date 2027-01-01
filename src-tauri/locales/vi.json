@@ -911,5 +911,7 @@
   "Game not found: search again.": "Không tìm thấy game: hãy tìm lại.",
   "Can't open Steam: {e}": "Không mở được Steam: {e}",
   "response without publishedfiledetails": "phản hồi không có publishedfiledetails",
-  "response {}": "phản hồi {}"
+  "response {}": "phản hồi {}",
+  "This point isn't on this game's map.": "Điểm này không có trên bản đồ của game này.",
+  "Ludex has no map for this game.": "Ludex không có bản đồ cho game này."
 }

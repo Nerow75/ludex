@@ -911,5 +911,7 @@
   "Game not found: search again.": "Spelet hittades inte: sök igen.",
   "Can't open Steam: {e}": "Det gick inte att öppna Steam: {e}",
   "response without publishedfiledetails": "svar utan publishedfiledetails",
-  "response {}": "svar {}"
+  "response {}": "svar {}",
+  "This point isn't on this game's map.": "Den här punkten finns inte på spelets karta.",
+  "Ludex has no map for this game.": "Ludex har ingen karta för det här spelet."
 }

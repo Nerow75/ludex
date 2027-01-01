@@ -956,5 +956,7 @@
   "Game not found: search again.": "Игра не найдена: повторите поиск.",
   "Can't open Steam: {e}": "Не удалось открыть Steam: {e}",
   "response without publishedfiledetails": "ответ без publishedfiledetails",
-  "response {}": "ответ {}"
+  "response {}": "ответ {}",
+  "This point isn't on this game's map.": "Этой точки нет на карте этой игры.",
+  "Ludex has no map for this game.": "У Ludex нет карты для этой игры."
 }

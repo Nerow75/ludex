@@ -947,5 +947,7 @@
   "Game not found: search again.": "Jogo não encontrado: busque de novo.",
   "Can't open Steam: {e}": "Não foi possível abrir a Steam: {e}",
   "response without publishedfiledetails": "resposta sem publishedfiledetails",
-  "response {}": "resposta {}"
+  "response {}": "resposta {}",
+  "This point isn't on this game's map.": "Este ponto não está no mapa deste jogo.",
+  "Ludex has no map for this game.": "O Ludex não tem mapa para este jogo."
 }

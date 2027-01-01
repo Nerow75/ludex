@@ -911,5 +911,7 @@
   "Game not found: search again.": "Oyun bulunamadı: yeniden arayın.",
   "Can't open Steam: {e}": "Steam açılamıyor: {e}",
   "response without publishedfiledetails": "yanıtta publishedfiledetails yok",
-  "response {}": "yanıt {}"
+  "response {}": "yanıt {}",
+  "This point isn't on this game's map.": "Bu nokta bu oyunun haritasında yok.",
+  "Ludex has no map for this game.": "Ludex'te bu oyun için harita yok."
 }

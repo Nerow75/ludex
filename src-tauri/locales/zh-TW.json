@@ -911,5 +911,7 @@
   "Game not found: search again.": "找不到遊戲：請重新搜尋。",
   "Can't open Steam: {e}": "無法開啟 Steam：{e}",
   "response without publishedfiledetails": "回應中沒有 publishedfiledetails",
-  "response {}": "回應 {}"
+  "response {}": "回應 {}",
+  "This point isn't on this game's map.": "這個標記點不在這款遊戲的地圖上。",
+  "Ludex has no map for this game.": "Ludex 沒有這款遊戲的地圖。"
 }
