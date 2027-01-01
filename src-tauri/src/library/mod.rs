@@ -47,6 +47,7 @@ mod stove;
 mod ubisoft;
 pub(crate) mod vdf;
 pub mod versions;
+pub mod vi_builds;
 mod viveport;
 mod wargaming;
 mod wegame;

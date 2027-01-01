@@ -1,0 +1,89 @@
+{
+  "appid": 1326470,
+  "game": "Sons Of The Forest",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_THIS_CANT_BE_HEALTHY": {"fr": "THIS CAN’T BE HEALTHY", "en": "THIS CAN’T BE HEALTHY"},
+    "ACH_WEAR_TECH_ARMOR": {"fr": "DYNAMO", "en": "DYNAMO"},
+    "ACH_COLLECT_WATCHES": {"fr": "COLLECTOR", "en": "COLLECTOR"},
+    "ACH_COLLECT_MONEY": {"fr": "1%", "en": "1%"},
+    "ACH_EAT_ALL_EDIBLES": {"fr": "FOODIE", "en": "FOODIE"},
+    "ACH_SURVIVE_DAY_1": {"fr": "SURVIVOR", "en": "SURVIVOR"},
+    "ACH_SURVIVE_DAY_10": {"fr": "WHAT COULD GO WRONG", "en": "WHAT COULD GO WRONG"},
+    "ACH_SURVIVE_DAY_25": {"fr": "THIS PLACE ISN’T SO BAD", "en": "THIS PLACE ISN’T SO BAD"},
+    "ACH_SURVIVE_DAY_50": {"fr": "NEVER GOING HOME", "en": "NEVER GOING HOME"},
+    "ACH_TRUSTED": {"fr": "TRUSTED", "en": "TRUSTED"},
+    "ACH_OWN_ALL_CLOTHING": {"fr": "FASHIONISTA", "en": "FASHIONISTA"},
+    "ACH_STRUCTURE_50_LOGS": {"fr": "TRADESMAN", "en": "TRADESMAN"},
+    "ACH_STRUCTURE_100_LOGS": {"fr": "CONTRACTOR", "en": "CONTRACTOR"},
+    "ACH_STRUCTURE_500_LOGS": {"fr": "ARCHITECT", "en": "ARCHITECT"},
+    "ACH_STRUCTURE_1000_LOGS": {"fr": "CITY PLANNER", "en": "CITY PLANNER"},
+    "ACH_KILL_SLUGGIE": {"fr": "PINATA", "en": "PINATA"},
+    "ACH_KICKED_BY_HEAVY": {"fr": "SUCKER FOR PUNISHMENT", "en": "SUCKER FOR PUNISHMENT"},
+    "ACH_VIRGINIA_GPS": {"fr": "EVERY MOVE YOU MAKE", "en": "EVERY MOVE YOU MAKE"},
+    "ACH_CRAFT_ALL_WEAPONS": {"fr": "MC CRAFTY", "en": "MC CRAFTY"},
+    "ACH_EAT_RAW_FISH": {"fr": "I DREAM OF SUSHI", "en": "I DREAM OF SUSHI"},
+    "ACH_DIG_HOLES_100": {"fr": "BADGER", "en": "BADGER"},
+    "ACH_DIG_HOLES_1000": {"fr": "I LIKE BLISTERS", "en": "I LIKE BLISTERS"},
+    "ACH_KILLED_BY_SHARK": {"fr": "NEED A BIGGER BOAT", "en": "NEED A BIGGER BOAT"},
+    "ACH_PRINT_ALL_ITEMS": {"fr": "MAKER", "en": "MAKER"},
+    "ACH_VIRGINIA_MAX_SENTIMENT": {"fr": "CHIVALRY IS NOT DEAD", "en": "CHIVALRY IS NOT DEAD"},
+    "ACH_LEAVE_THE_ISLAND": {"fr": "FOUGHT DEMONS", "en": "FOUGHT DEMONS"},
+    "ACH_STAY_BEHIND": {"fr": "FIGHT DEMONS", "en": "FIGHT DEMONS"},
+    "ACH_FINISH_STORY_WITH_ALL_NPCS": {"fr": "KEEP YOUR FRIENDS CLOSE", "en": "KEEP YOUR FRIENDS CLOSE"},
+    "ACH_PLATED_WEAPONS": {"fr": "OOOH SHINY", "en": "OOOH SHINY"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_WEAR_TECH_ARMOR",
+      "tip": {"fr": "Chaque pièce demande une maille à imprimer en 3D, du fil, un circuit imprimé, des piles et du ruban adhésif. Garde ta résine d'imprimante pour ça.", "en": "Each piece needs a 3D printed mesh, wire, a circuit board, batteries and duct tape. Save your printer resin for it."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sons-of-the-forest-guide-all-armor-locations-and-where-to-find-them"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-tech-armor-sons-of-the-forest/"}
+      ]
+    },
+    {
+      "achievement": "ACH_VIRGINIA_GPS",
+      "tip": {"fr": "Il faut d'abord qu'elle te laisse approcher. Ouvre ensuite son inventaire et donne-lui un localisateur en trop : tu la verras sur ta carte.", "en": "She must let you come close first. Then open her inventory and give her a spare locator: you will see her on your map."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/444983/article/sons-of-the-forest-whats-up-with-the-mysterious-woman/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/virginia-disappeared-sons-of-the-forest/"}
+      ]
+    },
+    {
+      "achievement": "ACH_VIRGINIA_MAX_SENTIMENT",
+      "tip": {"fr": "Range tes armes dès que tu la vois, et ne cours pas vers elle. Reste calme à côté, à chaque rencontre : sa confiance monte peu à peu.", "en": "Put your weapons away as soon as you see her, and do not run at her. Stay calm nearby each time you meet: her trust grows bit by bit."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/444983/article/sons-of-the-forest-whats-up-with-the-mysterious-woman/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/3-legged-woman-virginia-sons-of-the-forest/"}
+      ]
+    },
+    {
+      "achievement": "ACH_LEAVE_THE_ISLAND",
+      "tip": {"fr": "Tout se joue sur un dernier choix, une fois l'histoire finie. L'autre réponse donne un autre succès.", "en": "It all comes down to one last choice, once the story is done. The other answer gives another achievement."},
+      "spoiler": {"fr": "Monte dans l'hélicoptère à la toute fin.", "en": "Board the helicopter at the very end."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/444497/article/sons-of-the-forest-how-to-leave-or-stay-on-the-island-quick-ending-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sons-of-the-forest-full-walkthrough"}
+      ]
+    },
+    {
+      "achievement": "ACH_STAY_BEHIND",
+      "tip": {"fr": "Tout se joue sur un dernier choix, une fois l'histoire finie. L'autre réponse donne un autre succès.", "en": "It all comes down to one last choice, once the story is done. The other answer gives another achievement."},
+      "spoiler": {"fr": "À la toute fin, ne monte pas dans l'hélicoptère et reviens vers l'île.", "en": "At the very end, do not board the helicopter and go back to the island."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/444497/article/sons-of-the-forest-how-to-leave-or-stay-on-the-island-quick-ending-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sons-of-the-forest-full-walkthrough"}
+      ]
+    },
+    {
+      "achievement": "ACH_FINISH_STORY_WITH_ALL_NPCS",
+      "missable": true,
+      "tip": {"fr": "Un compagnon mort ne revient jamais. Relève-le tout de suite quand il tombe, et recharge ta sauvegarde si tu en perds un.", "en": "A dead companion never comes back. Help them up at once when they fall, and reload your save if you lose one."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/heal-virginia-sons-of-the-forest/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/sons-of-the-forest-how-to-kelvin.html"}
+      ]
+    }
+  ]
+}

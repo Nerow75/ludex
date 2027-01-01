@@ -1,0 +1,54 @@
+{
+  "appid": 1446780,
+  "game": "MONSTER HUNTER RISE",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "GC_Award_N_22",
+      "tip": {"fr": "Trouver un camp ne suffit pas : un marchand te confie ensuite une petite requête, et le camp ne s'ouvre qu'une fois la requête rendue. Cherche-les en hauteur ou derrière des passages étroits, avec tes Filoptères.", "en": "Finding a camp is not enough: a merchant then gives you a small request, and the camp only opens once you hand it in. Look high up or behind narrow gaps, using your Wirebugs."},
+      "spoiler": {"fr": "Temple oublié : près de la zone 10. Archipel de glace : zones 6 et 8. Plaines de sable : entre les zones 2 et 7, puis près de la 8. Forêt inondée : près de la zone 11. Kagero donne les requêtes : quelques petits monstres à tuer ou des matériaux à livrer.", "en": "Shrine Ruins: near area 10. Frost Islands: areas 6 and 8. Sandy Plains: between areas 2 and 7, then near area 8. Flooded Forest: near area 11. Kagero gives the requests: a few small monsters to slay or materials to deliver."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/219783/article/monster-hunter-rise-how-to-find-all-sub-camps-locations-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mh-rise-all-sub-camps-locations-unlock-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10925-monster-hunter-rise-sunbreak-sub-camps-where-to-find-and-how-to-unlock-all-subcamps"}
+      ]
+    },
+    {
+      "achievement": "GC_Award_N_32",
+      "tip": {"fr": "Le minerai est le revenu le plus sûr. Mets une armure qui donne Géologie au niveau 3, pars en expédition de haut rang, mine tout sur un trajet fixe, vends et recommence.", "en": "Ore is the safest income. Wear armour that gives Geology level 3, go on a high rank expedition, mine everything along a fixed route, sell and repeat."},
+      "spoiler": {"fr": "La tenue de cuir de haut rang donne Géologie 3. Le trajet le plus cité est la Forêt inondée, quand les gisements y sont en abondance. Les Cavernes de lave marchent aussi.", "en": "The high rank leather set gives Geology 3. The most quoted route is the Flooded Forest, when its mining outcrops are in an upsurge. The Lava Caverns work too."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/284641/article/monster-hunter-rise-how-to-farm-zenny-ridiculously-fast/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/monster-hunter-rise-money-farm-zenny/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/how-to-get-400000-zenny-in-monster-hunter-rise-fast-mhrise-money-guide"}
+      ]
+    },
+    {
+      "achievement": "GC_Award_N_41",
+      "tip": {"fr": "Chaque type d'arme a les siens. Les uns viennent avec l'avancée des quêtes, d'autres en fabriquant plusieurs armes différentes du même type, les derniers par des quêtes spéciales. Reviens voir le maître du village dès qu'une bulle apparaît.", "en": "Every weapon type has its own. Some come with quest progress, others by crafting several different weapons of the same type, the last ones through special quests. Go back to the village master whenever a bubble appears."},
+      "spoiler": {"fr": "C'est Maître Utsushi, au lieu de rassemblement. Ses quêtes spéciales commencent avec les quêtes 4★ et arrivent par groupes d'armes : épée et bouclier, corne de chasse, morpho-hache et fusarbalète légère d'abord.", "en": "It is Master Utsushi, in the Gathering Hub. His special quests start with the 4-star quests and come in groups of weapons: sword and shield, hunting horn, switch axe and light bowgun first."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/219818/article/monster-hunter-rise-how-to-unlock-all-switch-skills/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/unlock-use-switch-skills-monster-hunter-rise/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-switch-skills-monster-hunter-rise/"}
+      ]
+    },
+    {
+      "achievement": "GC_Award_N_48",
+      "tip": {"fr": "Ce sont les attaques de Filoptère qui rendent un monstre chevauchable. Enchaînes-en quelques-unes, même sur un monstre qui n'est pas ta cible.", "en": "Wirebug attacks are what make a monster rideable. Chain a few of them, even on a monster that is not your target."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/219805/article/monster-hunter-rise-how-to-make-wyvern-riding-easier/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/monster-hunter-rise-15-features-you-need-to-know"}
+      ]
+    },
+    {
+      "achievement": "GC_Award_N_MR_20",
+      "tip": {"fr": "Même règle que dans les premières régions : repère le camp, puis rends la requête du marchand pour l'ouvrir. Une expédition libre est le moyen le plus tranquille de les chercher.", "en": "Same rule as in the first regions: spot the camp, then hand in the merchant's request to open it. A free expedition is the calmest way to look for them."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10925-monster-hunter-rise-sunbreak-sub-camps-where-to-find-and-how-to-unlock-all-subcamps"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/219783/article/monster-hunter-rise-how-to-find-all-sub-camps-locations-guide/"}
+      ]
+    }
+  ]
+}

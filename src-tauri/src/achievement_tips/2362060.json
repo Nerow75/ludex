@@ -1,0 +1,122 @@
+{
+  "appid": 2362060,
+  "game": "CODE VEIN II",
+  "checked": "2027-01-01",
+  "hidden": {
+    "Id03": {"fr": "Luna Fraterna", "en": "Luna Fraterna"},
+    "Id04": {"fr": "Liens miraculeux", "en": "Miraculous Bonds"},
+    "Id05": {"fr": "Un pont vers l'avenir", "en": "A Bridge to the Future"},
+    "Id06": {"fr": "Un lieu chargé de souvenirs", "en": "A Place of Memories"},
+    "Id07": {"fr": "Un vœu éternel", "en": "An Undying Vow"},
+    "Id08": {"fr": "Éclosion vitale", "en": "Life in Full Bloom"},
+    "Id09": {"fr": "Le vœu d'un ami", "en": "A Friend's Wish"},
+    "Id10": {"fr": "Ténèbres totales", "en": "Total Darkness"},
+    "Id11": {"fr": "Vide à l'intérieur", "en": "Hollow Inside"},
+    "Id12": {"fr": "Gardienne", "en": "Guardian"},
+    "Id13": {"fr": "Un voyage comme nul autre", "en": "A Journey Beyond Measure"},
+    "Id14": {"fr": "Pénitence", "en": "Penitence"},
+    "Id15": {"fr": "Père de famille", "en": "Family Man"},
+    "Id16": {"fr": "Rayons chaleureux", "en": "Warm Rays"},
+    "Id17": {"fr": "Messie", "en": "Messiah"},
+    "Id18": {"fr": "Fidèle à elle-même", "en": "True to Oneself"},
+    "Id19": {"fr": "Devoir rempli", "en": "Duty Fulfilled"},
+    "ID02": {"fr": "La fin d'une légende", "en": "A Hero's End"}
+  },
+  "tips": [
+    {
+      "achievement": "Id03",
+      "tip": {"fr": "Ce n'est pas la première fin. Termine le jeu une fois, puis regarde bien le menu principal.", "en": "It is not the first ending. Finish the game once, then take a good look at the main menu."},
+      "spoiler": {"fr": "Choisis Continuer au menu principal : l'aventure reprend dans une autre époque. Bats le boss au sommet de la tour (Sealing Spire).", "en": "Select Continue on the main menu: the adventure goes on in another era. Defeat the boss at the top of the Sealing Spire."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/code-vein-2-trophies-explained-what-unlocks-each-achievement/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-endings-in-code-vein-2/"}
+      ]
+    },
+    {
+      "achievement": "Id04",
+      "tip": {"fr": "C'est la dernière des trois fins. Elle demande d'avoir déjà vu la deuxième et de changer le passé partout où c'est possible.", "en": "It is the last of the three endings. You must already have seen the second one and changed the past everywhere you can."},
+      "spoiler": {"fr": "Change l'histoire des quatre régions (un succès chacune). L'option pour sauver Lou apparaît alors au menu principal : termine cette partie.", "en": "Change history in all four regions (one achievement each). A Rescue Lou option then appears on the main menu: complete that section."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/code-vein-2-trophies-explained-what-unlocks-each-achievement/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-endings-in-code-vein-2/"}
+      ]
+    },
+    {
+      "achievement": "Id20",
+      "tip": {"fr": "Il y a six sources chaudes. Chacune donne aussi des recettes d'objets : visite-les dès que tu passes à côté.", "en": "There are six hot springs. Each one also gives item recipes: visit them as soon as you pass by."},
+      "spoiler": {"fr": "Une dans l'institut de MagMell, une le long de la côte ouest, une après les ruines de la falaise (Cliffside Ruins), une vers le camp militaire du plateau ouest, une au fond d'une grotte et une dans le sanatorium.", "en": "One in the MagMell institute, one along the west coast, one past the Cliffside Ruins, one near the Western Plateau military camp, one at the bottom of a cave and one in the Sanatorium."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/code-vein-2-all-hot-spring-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-hot-spring-locations-code-vein-2/"}
+      ]
+    },
+    {
+      "achievement": "Id26",
+      "tip": {"fr": "Quand un code sanguin est maîtrisé, reparle au partenaire qui te l'a donné : il t'en remet une meilleure version. Recommence jusqu'à la dernière.", "en": "Once a blood code is mastered, talk again to the partner who gave it to you: they hand you a better version. Repeat until the last one."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/code-vein-2-trophies-explained-what-unlocks-each-achievement/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/code-vein-2-guide-the-best-tips-and-tricks-you-need-to-know"}
+      ]
+    },
+    {
+      "achievement": "Id27",
+      "tip": {"fr": "Il faut deux sortes d'objets, et tous : le nectar doré ajoute des charges de soin, les perles de sang dorées rendent chaque soin plus fort.", "en": "You need two kinds of items, and all of them: Golden Nectar adds healing charges, Golden Blood Beads make each heal stronger."},
+      "spoiler": {"fr": "Les perles sont dans des tours de régénération, visibles de loin. Il y en a douze, et la moto aide à planer jusqu'à certaines.", "en": "The beads are in Towers of Regeneration, visible from afar. There are twelve, and the motorcycle helps you glide to some of them."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/code-vein-2-trophies-explained-what-unlocks-each-achievement/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/code-vein-2-all-golden-nectar-locations"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/code-vein-2-all-golden-blood-bead-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-golden-blood-beads-locations-in-code-vein-2/"}
+      ]
+    },
+    {
+      "achievement": "Id28",
+      "tip": {"fr": "Les cadeaux seuls ne suffisent pas. Garde le même partenaire avec toi, offre-lui des objets et termine aussi ses quêtes.", "en": "Gifts alone are not enough. Keep the same partner with you, give them items and complete their quests too."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/code-vein-2-trophies-explained-what-unlocks-each-achievement/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/code-vein-2-guide-the-best-tips-and-tricks-you-need-to-know"}
+      ]
+    },
+    {
+      "achievement": "Id30",
+      "tip": {"fr": "Équipe du matériel trop lourd pour tes caractéristiques : dès que la charge dépasse ta limite, c'est bon. Ton esquive devient moins bonne, retire-le ensuite.", "en": "Equip gear that is too heavy for your stats: as soon as the burden goes over your limit, it is done. Your dodge gets worse, so take it off afterwards."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/code-vein-2-trophies-explained-what-unlocks-each-achievement/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/code-vein-2-guide-the-best-tips-and-tricks-you-need-to-know"}
+      ]
+    },
+    {
+      "achievement": "Id34",
+      "tip": {"fr": "Garde le même code sanguin équipé et bats des ennemis jusqu'à remplir sa barre de maîtrise.", "en": "Keep the same blood code equipped and defeat enemies until its proficiency bar is full."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/code-vein-2-trophies-explained-what-unlocks-each-achievement/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/code-vein-2-guide-the-best-tips-and-tricks-you-need-to-know"}
+      ]
+    },
+    {
+      "achievement": "Id35",
+      "tip": {"fr": "On plane avec la moto : prends de l'élan vers un endroit en hauteur, saute dans le vide et reste en l'air.", "en": "You glide with the motorcycle: ride towards a high spot, jump off the edge and stay in the air."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/code-vein-2-trophies-explained-what-unlocks-each-achievement/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/code-vein-2-all-golden-blood-bead-locations"}
+      ]
+    },
+    {
+      "achievement": "Id36",
+      "tip": {"fr": "Chaque zone sombre de la carte est cachée par un arbre tordu qui brille (Map Jammer). Détruis-le et la zone s'affiche. Un cercle rouge sur la carte t'indique où chercher.", "en": "Each dark area of the map is hidden by a twisted glowing tree (Map Jammer). Destroy it and the area appears. A red circle on the map shows you where to look."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/code-vein-2-trophies-explained-what-unlocks-each-achievement/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/code-vein-2-all-map-jammer-locations"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/code-vein-2-guide-the-best-tips-and-tricks-you-need-to-know"}
+      ]
+    },
+    {
+      "achievement": "ID02",
+      "tip": {"fr": "C'est la fin par défaut, et toujours la première que l'on voit : finis l'histoire, tu ne peux pas la rater.", "en": "It is the default ending, and always the first one you see: finish the story, you cannot miss it."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/code-vein-2-trophies-explained-what-unlocks-each-achievement/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-endings-in-code-vein-2/"}
+      ]
+    }
+  ]
+}

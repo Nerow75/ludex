@@ -6,7 +6,7 @@
 //! l'exécutable a disparu (disque débranché, jeu supprimé) est écarté du scan mais reste enregistré :
 //! il revient avec son id, donc son temps de jeu, quand le fichier réapparaît.
 
-use super::{art_url, dir_key, folders, is_inside, local, Game, Launch, Platform};
+use super::{art_url, dir_key, folders, is_inside, local, vi_builds, Game, Launch, Platform};
 use serde::{Deserialize, Serialize};
 use std::collections::BTreeMap;
 use std::fs::File;
@@ -136,7 +136,7 @@ pub fn clean_text(raw: &str, max: usize) -> Option<String> {
 fn set_exe(game: &mut Game, exe: &Path, args: Vec<String>) {
     game.launch = Launch::Exec { path: exe.to_path_buf(), args };
     game.launch_label = game.launch.label();
-    if game.local_art.icon.is_some() {
+    if game.local_art.icon.is_some() && !vi_builds::is_script(exe) {
         game.local_art.icon = Some(exe.to_path_buf());
     }
 }

@@ -1,0 +1,40 @@
+{
+  "appid": 1281590,
+  "game": "The Dark Pictures Anthology: House of Ashes",
+  "checked": "2027-01-01",
+  "hidden": {
+    "DOUBLETAP": {"fr": "Coup double", "en": "Double Tap"},
+    "LETMEHAVEAGO": {"fr": "Laisse-moi essayer !", "en": "Let Me Have a Go!"},
+    "SOYOUREMYTECHNICIAN": {"fr": "Vous êtes mon technicien ?", "en": "So You're My Technician"},
+    "FULLCLEARANCE": {"fr": "Liquidation totale", "en": "Full Clearance"},
+    "UNTILDEATHDOUSPART": {"fr": "Jusqu'à ce que la mort nous sépare", "en": "Until Death Do Us Part"},
+    "THESWORDANDTHESHIELD": {"fr": "L'épée et le bouclier", "en": "The Sword and the Shield"},
+    "AINTGOTTIMETOBLEED": {"fr": "Pas le temps pour une blessure", "en": "Ain't Got Time to Bleed"},
+    "CHEKOVSGUN": {"fr": "Le fusil de Tchekhov", "en": "Chekhov's Gun"},
+    "HEARTTOHEART": {"fr": "À cœur ouvert", "en": "Heart to Heart"},
+    "CLIMBINGOUTOFHELL": {"fr": "Sortie de l'enfer", "en": "Climbing out of Hell"},
+    "SEMPERFI": {"fr": "Semper Fi", "en": "Semper Fi"},
+    "LOSTINTIME": {"fr": "Hors du temps", "en": "Lost in Time"},
+    "THEARK": {"fr": "Visions du passé", "en": "Vision of the Past"}
+  },
+  "tips": [
+    {
+      "achievement": "THEGOLDENPATH",
+      "tip": {"fr": "Ce sont surtout tes choix qui comptent. Rater une ou deux actions rapides pardonne souvent, mais vise le sans-faute dans les dernières scènes.", "en": "Your choices matter most. Missing one or two quick time events is often forgiven, but aim for a clean run in the last scenes."},
+      "spoiler": {"fr": "Au début : ne tire pas sur le berger, coupe la corde de Rachel dans le temple, puis réussis la fuite de Salim face au monstre pour qu'il découvre l'effet du soleil.", "en": "Early on: do not shoot the shepherd, cut Rachel's rope in the temple, then succeed in Salim's escape from the monster so that he learns what sunlight does."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/276460/article/dark-pictures-house-of-ashes-how-to-save-everyone-get-the-best-ending-golden-path-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/house-of-ashes-how-to-save-everyone-best-ending-golden-path-trophy-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "CHEKOVSGUN",
+      "tip": {"fr": "Une attaque te laisse choisir entre battre en retraite et tirer.", "en": "One attack lets you choose between retreating and firing."},
+      "spoiler": {"fr": "Avec Rachel, choisis de tirer, et touche le plus de créatures possible.", "en": "With Rachel, choose to fire, and hit as many creatures as you can."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/house-of-ashes-checkhovs-gun-trophy-achievement-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/276460/article/dark-pictures-house-of-ashes-how-to-save-everyone-get-the-best-ending-golden-path-guide/"}
+      ]
+    }
+  ]
+}

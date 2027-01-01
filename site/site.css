@@ -140,6 +140,7 @@ main > * + * { margin-top: var(--site-gap); }
 .tour:has([value="pour-toi"]:checked) [data-screen="pour-toi"],
 .tour:has([value="bibliotheque"]:checked) [data-screen="bibliotheque"],
 .tour:has([value="fiche"]:checked) [data-screen="fiche"],
+.tour:has([value="carte"]:checked) [data-screen="carte"],
 .tour:has([value="decouvrir"]:checked) [data-screen="decouvrir"],
 .tour:has([value="statistiques"]:checked) [data-screen="statistiques"],
 .tour:has([value="vitrine"]:checked) [data-screen="vitrine"] { display: block; }

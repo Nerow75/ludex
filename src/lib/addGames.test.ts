@@ -47,6 +47,7 @@ describe("versions d'un jeu", () => {
   it("ne concerne que les jeux sans launcher", () => {
     expect(hasBuilds(jeu({ platform: "other" }))).toBe(true);
     expect(hasBuilds(jeu({ platform: "other", launchArgsRefusal: "Lanceur tiers" }))).toBe(false);
+    expect(hasBuilds(jeu({ platform: "other", builds: 2, launchArgsRefusal: "Script" }))).toBe(true);
     expect(hasBuilds(jeu({ platform: "steam" }))).toBe(false);
   });
 

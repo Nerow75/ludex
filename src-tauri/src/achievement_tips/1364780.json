@@ -1,0 +1,19 @@
+{
+  "appid": 1364780,
+  "game": "Street Fighter 6",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACHIEVEMENT_34": {"fr": "À la fin du voyage", "en": "At Journey's End"},
+    "ACHIEVEMENT_35": {"fr": "Petit scarabée deviendra grand", "en": "Leaving the Nest"}
+  },
+  "tips": [
+    {
+      "achievement": "ACHIEVEMENT_33",
+      "tip": {"fr": "Offre des cadeaux plutôt que de tout miser sur les combats. Chaque maître a ses préférés, qui rapportent bien plus : garde ton argent pour un seul maître.", "en": "Give gifts rather than rely on fights alone. Each master has favorites that are worth much more: keep your money for a single master."},
+      "sources": [
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/street-fighter-6/best-gifts-sf6/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/street-fighter-6-best-gifts-to-increase-bond-levels-with-all-world-tour-masters"}
+      ]
+    }
+  ]
+}
