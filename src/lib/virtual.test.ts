@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { covers, listKey, nextRange, onScreen, plan, revealScroll, rowAt, rowEnd, rowsBetween, rowTop, totalHeight, type Rows, type Segment } from "./virtual";
+import { covers, firstPage, listKey, nextRange, onScreen, plan, revealScroll, rowAt, rowEnd, rowsBetween, rowTop, totalHeight, type Rows, type Segment } from "./virtual";
 
 // Grille : rangées de 250 px séparées de 24 px (pas de 274 px).
 const grille: Rows = { count: 100, size: 250, gap: 24 };
@@ -217,5 +217,15 @@ describe("listKey", () => {
   });
   it("accepte une liste vide", () => {
     expect(listKey([])).toBe(listKey([]));
+  });
+});
+
+describe("firstPage", () => {
+  it("remplit la fenêtre, sans dépasser une page entière", () => {
+    expect(firstPage(1320, 840, { width: 340, height: 80 }, 120)).toBe(36);
+    expect(firstPage(3840, 2160, { width: 340, height: 80 }, 120)).toBe(120);
+  });
+  it("compte une seule colonne quand la largeur ne joue pas", () => {
+    expect(firstPage(1320, 840, { width: Infinity, height: 44 }, 60)).toBe(21);
   });
 });

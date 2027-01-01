@@ -58,6 +58,15 @@ export function nextRange(rows: Rows, current: [number, number], top: number, vi
 
 export const listKey = (ids: readonly string[]): string => [ids.length, ids[0], ids[ids.length >> 1], ids[ids.length - 1]].join(" ");
 
+export interface Cell {
+  width: number;
+  height: number;
+}
+
+/** Éléments à rendre à l'ouverture d'une longue page : ceux qui remplissent la fenêtre, la suite vient après. */
+export const firstPage = (width: number, height: number, cell: Cell, most: number): number =>
+  Math.min(most, Math.max(1, Math.floor(width / cell.width)) * (Math.ceil(height / cell.height) + 1));
+
 /** Morceau à rendre : des rangées (bornes comprises) ou une cale de cette hauteur. */
 export type Segment = { kind: "rows"; first: number; last: number } | { kind: "space"; size: number };
 

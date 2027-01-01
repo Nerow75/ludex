@@ -17,13 +17,16 @@ import { useGrowing } from "./useGrowing";
  * Section « Historique » : les jeux lancés, du plus récent au plus ancien (date du launcher ou de
  * Ludex), avec la durée de la dernière session quand Ludex l'a mesurée et qu'elle est la dernière connue.
  */
+/** Plus petite taille d'une ligne de l'historique. */
+const CELL = { width: 340, height: 80 };
+
 export function HistoryList({ games, playing, openGame, openMenu, play }: SectionContext) {
   const list = useMemo(() => recentGames(games, games.length), [games]);
   const language = useLang();
   // Libellés des périodes (« Aujourd'hui ») relus au changement de langue.
   // eslint-disable-next-line react-hooks/exhaustive-deps
   const groups = useMemo(() => historyGroups(list), [list, language]);
-  const { shown, more } = useGrowing(list.length);
+  const { shown, more } = useGrowing(list.length, undefined, CELL);
   const visible = useMemo(() => firstGames(groups, shown), [groups, shown]);
   const [sessions, setSessions] = useState<ReadonlyMap<string, PastSession>>(() => new Map());
 
