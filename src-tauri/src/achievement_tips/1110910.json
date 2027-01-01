@@ -1,0 +1,76 @@
+{
+  "appid": 1110910,
+  "game": "Mortal Shell",
+  "checked": "2027-01-01",
+  "hidden": {
+    "LifeIsSuffering": {"fr": "Life is Suffering", "en": "Life is Suffering"},
+    "BringTheGlandsBacktoMe": {"fr": "Bring the Glands Back to Me", "en": "Bring the Glands Back to Me"},
+    "TheGoodTimesareKillingMe": {"fr": "The Good Time are Killing Me", "en": "The Good Time are Killing Me"},
+    "DifferentKindsOfGrisha": {"fr": "Different Kinds of Grisha", "en": "Different Kinds of Grisha"},
+    "CrossedTheThreshold": {"fr": "Crossed the Threshold", "en": "Crossed the Threshold"},
+    "FadedTheFire": {"fr": "Faded the Fire", "en": "Faded the Fire"},
+    "MatryrdTheMartyr": {"fr": "Martyr'd the Matyr", "en": "Martyr'd the Matyr"},
+    "TragicLoss": {"fr": "Tragic Loss", "en": "Tragic Loss"},
+    "FelledTheGlandfather": {"fr": "Felled the Glandfather", "en": "Felled the Glandfather"},
+    "NailedIt": {"fr": "Nailed It", "en": "Nailed It"},
+    "ItsAMe": {"fr": "It's a me", "en": "It's a me"},
+    "TheNihilist": {"fr": "The Nihilist", "en": "The Nihilist"},
+    "Purrfect": {"fr": "Purrfect", "en": "Purrfect"},
+    "Seedbearer": {"fr": "Seedbearer", "en": "Seedbearer"},
+    "TrueNektar": {"fr": "True Nektar", "en": "True Nektar"}
+  },
+  "tips": [
+    {
+      "achievement": "FleshAndInstinct",
+      "tip": {"fr": "Juste après le tutoriel, au premier embranchement de la forêt, prends à gauche : la première enveloppe est sur ce chemin.", "en": "Right after the tutorial, at the first fork in the forest, go left: the first shell is on that path."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/207309/article/mortal-shell-how-to-find-all-4-mortal-shells-early-class-locations-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mortal-shell-all-shell-locations/"}
+      ]
+    },
+    {
+      "achievement": "Untarnished",
+      "tip": {"fr": "La parade n'existe pas au début : il faut d'abord obtenir le sceau terni (Tarnished Seal) dans la tour, auprès du prisonnier. Appuie juste avant que le coup arrive. Avec de la détermination (Resolve), la contre-attaque te rend aussi de la vie.", "en": "You can't parry at first: get the Tarnished Seal in the tower, from the prisoner. Press just before the hit lands. With Resolve, the counter-attack also gives you health back."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/207307/article/mortal-shell-10-tips-tricks-to-help-you-survive-beginners-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/parry-mortal-shell/"}
+      ]
+    },
+    {
+      "achievement": "YouSeemDifferent",
+      "tip": {"fr": "Les quatre enveloppes se trouvent dans la première zone ouverte après le tutoriel, et aucune ne demande d'avoir fini un temple. Regarde bien les trous bouchés par des branches : on peut les casser et ramper de l'autre côté.", "en": "All four shells are in the first open area after the tutorial, and none needs a finished temple. Look for holes blocked by branches: you can break them and crawl through."},
+      "spoiler": {"fr": "Harros : chemin de gauche au début. Solomon : sous l'arène de Grisha, en face de la porte de la tour de Fallgrim. Tiel : derrière un trou bouché par du bois, dans la gorge après un camp. Eredrim : au pied des marches de l'Eternal Narthex.", "en": "Harros: left path at the start. Solomon: below Grisha's arena, opposite the Fallgrim Tower door. Tiel: behind a hole blocked by wood, in the canyon past a camp. Eredrim: at the foot of the Eternal Narthex stairs."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/207309/article/mortal-shell-how-to-find-all-4-mortal-shells-early-class-locations-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mortal-shell-all-shell-locations/"}
+      ]
+    },
+    {
+      "achievement": "TragicLoss",
+      "tip": {"fr": "Le combat commence avant le premier coup : durcis-toi en tombant, juste avant de toucher le sol.", "en": "The fight starts before the first blow: harden while falling, just before you hit the ground."},
+      "spoiler": {"fr": "Première phase : reste près de lui, sinon son double te tire dessus. Durcis-toi pendant son attaque, puis frappe. Deuxième phase : il est seul, plus rapide et plus violent, mais ne tire plus.", "en": "First phase: stay close, or his twin shoots at you. Harden during his attack, then strike. Second phase: he is alone, faster and more violent, but no longer shoots."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/207625/article/mortal-shell-how-to-beat-crucix-the-twiceborn-eternal-narthex-walkthrough/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mortal-shell-beat-crucix-the-twiceborn/"}
+      ]
+    },
+    {
+      "achievement": "NailedIt",
+      "tip": {"fr": "L'arme nécessaire s'obtient en achetant d'abord un objet chez un marchand, puis en la réparant.", "en": "The weapon you need comes from buying an item from a merchant first, then repairing it."},
+      "spoiler": {"fr": "Achète les outils (Tools) à Vlas, en haut de la tour de Fallgrim, pour 8 000 Tar, puis répare la Ballistazooka à l'établi de la tour. Attends ensuite que deux ennemis faibles soient alignés.", "en": "Buy the Tools from Vlas, up in Fallgrim Tower, for 8,000 Tar, then repair the Ballistazooka at the tower's workbench. Then wait for two weak enemies to line up."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/207525/article/mortal-shell-how-to-get-all-5-weapons-hadern-boss-tips/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-get-ballistazooka-mortal-shell/"}
+      ]
+    },
+    {
+      "achievement": "TheAnswer",
+      "tip": {"fr": "L'arbre demande beaucoup de Glimpses, et on peut les accumuler vite dès qu'un des trois grands boss est battu.", "en": "The tree needs a lot of Glimpses, and you can farm them quickly once one of the three main bosses is beaten."},
+      "spoiler": {"fr": "Paie Thestus, dans la tour de Fallgrim, pour faire venir la brume : deux Grisha apparaissent toujours aux mêmes endroits et donnent 12 Glimpses à elles deux. Enlève puis remets la brume pour recommencer.", "en": "Pay Thestus, in Fallgrim Tower, to bring the mist: two Grisha always appear in the same places and give 12 Glimpses between them. Remove the mist and bring it back to start again."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/207742/article/mortal-shell-how-to-farm-glimpses-rare-currency-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mortal-shell-farm-glimpse-quickly/"}
+      ]
+    }
+  ]
+}

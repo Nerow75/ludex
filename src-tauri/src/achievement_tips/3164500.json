@@ -1,0 +1,86 @@
+{
+  "appid": 3164500,
+  "game": "Schedule I",
+  "checked": "2027-01-01",
+  "hidden": {
+    "FINISHING_THE_JOB": {"fr": "Finir le boulot", "en": "Finishing the Job"}
+  },
+  "tips": [
+    {
+      "achievement": "DEALER_RECRUITED",
+      "tip": {"fr": "Le premier disponible s'appelle Benji. Fais grimper ton rang : l'histoire t'envoie vers lui le moment venu, garde de l'argent de côté.", "en": "The first one available is called Benji. Raise your rank: the story points you to him when the time comes, keep some money aside."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-schedule-1-achievements-and-how-to-unlock/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/534387/article/schedule-1-how-to-get-dealers/"}
+      ]
+    },
+    {
+      "achievement": "BUSINESSMAN",
+      "tip": {"fr": "Les dépôts en liquide ont une limite par semaine. Achète un commerce légal dès que tu peux, le plus petit coûte 4 000 $ : il permet de passer outre, et les suivants ont un plafond plus haut.", "en": "Cash deposits have a weekly limit. Buy a legal business as soon as you can, the smallest costs $4,000: it lets you go past it, and the next ones have a higher cap."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/533995/article/schedule-1-how-to-launder-money/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-launder-money-in-schedule-1-game/"}
+      ]
+    },
+    {
+      "achievement": "BIGWIG",
+      "tip": {"fr": "Les dépôts en liquide ont une limite par semaine. Achète un commerce légal dès que tu peux, le plus petit coûte 4 000 $ : il permet de passer outre, et les suivants ont un plafond plus haut.", "en": "Cash deposits have a weekly limit. Buy a legal business as soon as you can, the smallest costs $4,000: it lets you go past it, and the next ones have a higher cap."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/533995/article/schedule-1-how-to-launder-money/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-launder-money-in-schedule-1-game/"}
+      ]
+    },
+    {
+      "achievement": "MAGNATE",
+      "tip": {"fr": "Les dépôts en liquide ont une limite par semaine. Achète un commerce légal dès que tu peux, le plus petit coûte 4 000 $ : il permet de passer outre, et les suivants ont un plafond plus haut.", "en": "Cash deposits have a weekly limit. Buy a legal business as soon as you can, the smallest costs $4,000: it lets you go past it, and the next ones have a higher cap."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/533995/article/schedule-1-how-to-launder-money/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-launder-money-in-schedule-1-game/"}
+      ]
+    },
+    {
+      "achievement": "UPSTANDING_CITIZEN",
+      "tip": {"fr": "Achète vite la pince à déchets à la quincaillerie, pour 20 $ : elle en porte plusieurs à la fois, et tu la vides d'un coup dans une machine verte. Il y en a une devant le motel.", "en": "Buy the Trash Grabber early at the hardware store, for $20: it carries several pieces at once and you empty it straight into a green machine. There is one outside the motel."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/534039/article/schedule-1-how-to-collect-and-sell-trash/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-sell-trash-in-schedule-1/"}
+      ]
+    },
+    {
+      "achievement": "ROLLING_IN_STYLE",
+      "tip": {"fr": "Il coûte 1 500 $ au magasin de skate, presque en face de la quincaillerie. Saute les modèles moins chers si tu vises celui-là.", "en": "It costs $1,500 at the skate shop, almost opposite the hardware store. Skip the cheaper models if this is the one you want."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-schedule-1-achievements-and-how-to-unlock/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/535092/article/schedule-1-how-to-get-the-golden-skateboard/"}
+      ]
+    },
+    {
+      "achievement": "INDIAN_DEALER",
+      "tip": {"fr": "Choisis un article de peu de valeur. Une fois la vente finie, accroupis-toi juste derrière le client et réussis le mini-jeu. Éloigne-toi d'abord de la police : si tu rates, l'alerte peut être donnée.", "en": "Pick a cheap item. Once the sale is done, crouch right behind the customer and win the mini-game. Get away from the police first: if you fail, they may be called."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/534006/article/schedule-1-how-to-pickpocket/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/schedule-1-how-to-complete-indian-dealer-achievement/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-pickpocket-in-schedule-1/"}
+      ]
+    },
+    {
+      "achievement": "URBAN_ARTIST",
+      "tip": {"fr": "Une bombe de peinture coûte 10 $ à la station-service. Avec elle en main, les murs autorisés se repèrent à leur carré blanc. Tout doit être fait dans la même sauvegarde.", "en": "A spray can costs $10 at the gas station. With it in hand, the walls you can use show a white square. Everything has to be done in the same save."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/550482/article/schedule-1-how-to-use-spray-paint-to-draw-graffiti/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-graffiti-drawing-locations-in-schedule-1/"}
+      ]
+    },
+    {
+      "achievement": "FINISHING_THE_JOB",
+      "tip": {"fr": "Il faut d'abord débloquer le quartier de Westville, puis attendre un message.", "en": "You first need to unlock the Westville area, then wait for a message."},
+      "spoiler": {"fr": "Au rendez-vous du parking, refuse de travailler pour eux. Fais ensuite baisser leur influence, par exemple en couvrant les murs de graffitis, jusqu'à la dernière mission.", "en": "At the meeting in the parking lot, refuse to work for them. Then lower their influence, for example by covering walls with graffiti, until the last mission."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-complete-the-schedule-1-cartel-storyline/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/550349/article/schedule-1-how-to-unlock-the-cartel/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/550482/article/schedule-1-how-to-use-spray-paint-to-draw-graffiti/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-graffiti-drawing-locations-in-schedule-1/"}
+      ]
+    }
+  ]
+}

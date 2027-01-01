@@ -1,0 +1,26 @@
+{
+  "appid": 2623190,
+  "game": "The Elder Scrolls IV: Oblivion Remastered",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "Brother_Murderer",
+      "tip": {"fr": "Tu ne la trouves pas, c'est elle qui vient à toi. Il faut tuer un innocent en frappant le premier : se défendre ne compte pas. Un message confirme que c'est bon.", "en": "You do not find them, they come to you. You have to kill an innocent person by striking first: self-defense does not count. A message confirms it."},
+      "spoiler": {"fr": "Dors ensuite dans un endroit sûr, comme une auberge : quelqu'un viendra te parler.", "en": "Then sleep somewhere safe, such as an inn: someone will come to talk to you."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/536182/article/oblivion-remastered-how-to-join-the-dark-brotherhood/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/oblivion-remastered-dark-brotherhood-questline-guide/"}
+      ]
+    },
+    {
+      "achievement": "Thief_Pickpocket",
+      "tip": {"fr": "Pas besoin d'aller en prison. Lis un avis de recherche du voleur masqué dans la cité impériale, puis interroge les mendiants du quartier du port.", "en": "No need to go to jail. Read a wanted poster of the masked thief in the Imperial City, then question the beggars of the Waterfront."},
+      "spoiler": {"fr": "Le rendez-vous est à minuit, au jardin de Dareloth, dans ce même quartier.", "en": "The meeting is at midnight, in the Garden of Dareloth, in that same district."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/536183/article/oblivion-remastered-how-to-join-the-thieves-guild/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-join-the-thieves-guild-without-being-jailed-in-oblivion-remastered-elder-scrolls-4/"}
+      ]
+    }
+  ]
+}

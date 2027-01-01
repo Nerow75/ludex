@@ -1,0 +1,56 @@
+{
+  "appid": 1030840,
+  "game": "Mafia: Definitive Edition",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACHIEVEMENT_41": {"fr": "Vulgaire", "en": "Not Classy"}
+  },
+  "tips": [
+    {
+      "achievement": "ACHIEVEMENT_21",
+      "tip": {"fr": "Freine bien avant les virages serrés : la voiture tient mal la route, et la sortie de piste coûte plus que la prudence. Si tu traînes encore à l'arrière au deuxième tour, recommence.", "en": "Brake well before the sharp turns: the car handles badly, and leaving the track costs more than being careful. If you are still at the back on the second lap, restart."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/209896/article/mafia-definitive-edition-how-to-beat-the-big-race-on-classic-supercharged-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mafia-definitive-edition-how-to-win-race/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_28",
+      "tip": {"fr": "En balade libre, une note au bar de Salieri t'envoie vers une cabine téléphonique : la mission donne une voiture unique, à livrer sans une égratignure.", "en": "In Free Ride, a note in Salieri's bar sends you to a phone booth: the mission gives a unique car, to deliver without a scratch."},
+      "spoiler": {"fr": "La première cabine est tout à l'ouest de Little Italy, et la voiture est la Crazy Horse.", "en": "The first booth is at the far west of Little Italy, and the car is the Crazy Horse."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/209771/article/mafia-definitive-edition-how-to-unlock-secret-super-cars-all-free-ride-activities-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/mafia-definitive-edition-guide-how-to-find-all-super-cars-and-the-crazy-horse"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/secret-cars-mafia-definitive-edition/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_29",
+      "tip": {"fr": "En balade libre, une note au bar de Salieri t'envoie vers une cabine téléphonique : la mission donne une voiture unique, à livrer sans une égratignure.", "en": "In Free Ride, a note in Salieri's bar sends you to a phone booth: the mission gives a unique car, to deliver without a scratch."},
+      "spoiler": {"fr": "La première cabine est tout à l'ouest de Little Italy, et la voiture est la Crazy Horse.", "en": "The first booth is at the far west of Little Italy, and the car is the Crazy Horse."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/209771/article/mafia-definitive-edition-how-to-unlock-secret-super-cars-all-free-ride-activities-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/mafia-definitive-edition-guide-how-to-find-all-super-cars-and-the-crazy-horse"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/secret-cars-mafia-definitive-edition/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_36",
+      "tip": {"fr": "En balade libre, prends d'abord les cartes postales au mur du garage de Bertone : sans elles, les voitures n'apparaissent pas. Chaque carte montre où chercher.", "en": "In Free Ride, first take the postcards from the wall of Bertone's autoshop: without them, the cars do not appear. Each card shows where to look."},
+      "spoiler": {"fr": "À l'est du barrage Flyer, dans la campagne. Au manoir central de Beech Hill. Sur un chantier au sud-est de Central Island. Au bord de l'eau dans Downtown. Près de la gare centrale de Works Quarter.", "en": "East of Flyer Dam, in the countryside. At the central mansion of Beech Hill. On a construction site in the south-east of Central Island. On the Downtown waterfront. By the central rail station of Works Quarter."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/209771/article/mafia-definitive-edition-how-to-unlock-secret-super-cars-all-free-ride-activities-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/mafia-definitive-edition-guide-how-to-find-all-super-cars-and-the-crazy-horse"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_37",
+      "tip": {"fr": "En balade libre, prends d'abord les cartes postales au mur du garage de Bertone : sans elles, les voitures n'apparaissent pas. Chaque carte montre où chercher.", "en": "In Free Ride, first take the postcards from the wall of Bertone's autoshop: without them, the cars do not appear. Each card shows where to look."},
+      "spoiler": {"fr": "À l'est du barrage Flyer, dans la campagne. Au manoir central de Beech Hill. Sur un chantier au sud-est de Central Island. Au bord de l'eau dans Downtown. Près de la gare centrale de Works Quarter.", "en": "East of Flyer Dam, in the countryside. At the central mansion of Beech Hill. On a construction site in the south-east of Central Island. On the Downtown waterfront. By the central rail station of Works Quarter."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/209771/article/mafia-definitive-edition-how-to-unlock-secret-super-cars-all-free-ride-activities-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/mafia-definitive-edition-guide-how-to-find-all-super-cars-and-the-crazy-horse"}
+      ]
+    }
+  ]
+}

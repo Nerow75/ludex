@@ -1,0 +1,192 @@
+{
+  "appid": 976310,
+  "game": "Mortal Kombat 11",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "trophy-ID009",
+      "tip": {"fr": "Quand le jeu demande d'achever l'adversaire, maintiens L2 (LT sur Xbox) et appuie plusieurs fois sur bas. L'adversaire reprend un peu de vie et le combat continue : à refaire dix fois, contre l'ordinateur ça compte aussi.", "en": "When the game asks you to finish your opponent, hold L2 (LT on Xbox) and press Down several times. They get a little health back and the fight goes on: do it ten times, fights against the computer count too."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173360/article/mortal-kombat-11-how-to-perform-mercy-finishers-double-hearts-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mk11-show-mercy-move-unlock/"}
+      ]
+    },
+    {
+      "achievement": "trophy-ID010",
+      "tip": {"fr": "Inutile de trouver 200 coffres différents : ceux qui s'ouvrent avec des pièces peuvent être remis en place contre un paiement, au mécanisme de Kronika dans la cour de la Krypte, puis rouverts.", "en": "No need to find 200 different chests: the ones opened with koins can be reset for a fee at Kronika's Time Vault in the Krypt courtyard, then opened again."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173569/article/mortal-kombat-11-how-to-unlock-every-achievement-trophy-100-completion-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mk11-krypt-chest-locations/"}
+      ]
+    },
+    {
+      "achievement": "trophy-ID022",
+      "tip": {"fr": "La première Fatality est dans la liste des coups. La seconde marche tout de suite, même si elle n'y est pas encore débloquée : arrière, avant, arrière, puis croix (A sur Xbox).", "en": "The first Fatality is in the move list. The second one works right away, even if it isn't unlocked there yet: Back, Forward, Back, then Cross (A on Xbox)."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173184/article/mortal-kombat-11-how-to-input-all-secondary-fatalities-hidden-fatality-list/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mortal-kombat-11-fatalities-controls/"}
+      ]
+    },
+    {
+      "achievement": "trophy-ID023",
+      "tip": {"fr": "La première Fatality est dans la liste des coups. La seconde marche tout de suite, même si elle n'y est pas encore débloquée : arrière, bas, bas, arrière, puis triangle (Y sur Xbox).", "en": "The first Fatality is in the move list. The second one works right away, even if it isn't unlocked there yet: Back, Down, Down, Back, then Triangle (Y on Xbox)."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173184/article/mortal-kombat-11-how-to-input-all-secondary-fatalities-hidden-fatality-list/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mortal-kombat-11-fatalities-controls/"}
+      ]
+    },
+    {
+      "achievement": "trophy-ID024",
+      "tip": {"fr": "La première Fatality est dans la liste des coups. La seconde marche tout de suite, même si elle n'y est pas encore débloquée : arrière, bas, arrière, puis croix (A sur Xbox).", "en": "The first Fatality is in the move list. The second one works right away, even if it isn't unlocked there yet: Back, Down, Back, then Cross (A on Xbox)."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173184/article/mortal-kombat-11-how-to-input-all-secondary-fatalities-hidden-fatality-list/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mortal-kombat-11-fatalities-controls/"}
+      ]
+    },
+    {
+      "achievement": "trophy-ID025",
+      "tip": {"fr": "La première Fatality est dans la liste des coups. La seconde marche tout de suite, même si elle n'y est pas encore débloquée : arrière, avant, bas, avant, puis rond (B sur Xbox).", "en": "The first Fatality is in the move list. The second one works right away, even if it isn't unlocked there yet: Back, Forward, Down, Forward, then Circle (B on Xbox)."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173184/article/mortal-kombat-11-how-to-input-all-secondary-fatalities-hidden-fatality-list/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mortal-kombat-11-fatalities-controls/"}
+      ]
+    },
+    {
+      "achievement": "trophy-ID026",
+      "tip": {"fr": "La première Fatality est dans la liste des coups. La seconde marche tout de suite, même si elle n'y est pas encore débloquée : arrière, bas, bas, puis rond (B sur Xbox).", "en": "The first Fatality is in the move list. The second one works right away, even if it isn't unlocked there yet: Back, Down, Down, then Circle (B on Xbox)."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173184/article/mortal-kombat-11-how-to-input-all-secondary-fatalities-hidden-fatality-list/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mortal-kombat-11-fatalities-controls/"}
+      ]
+    },
+    {
+      "achievement": "trophy-ID027",
+      "tip": {"fr": "La première Fatality est dans la liste des coups. La seconde marche tout de suite, même si elle n'y est pas encore débloquée : bas, avant, bas, puis triangle (Y sur Xbox).", "en": "The first Fatality is in the move list. The second one works right away, even if it isn't unlocked there yet: Down, Forward, Down, then Triangle (Y on Xbox)."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173184/article/mortal-kombat-11-how-to-input-all-secondary-fatalities-hidden-fatality-list/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mortal-kombat-11-fatalities-controls/"}
+      ]
+    },
+    {
+      "achievement": "trophy-ID028",
+      "tip": {"fr": "La première Fatality est dans la liste des coups. La seconde marche tout de suite, même si elle n'y est pas encore débloquée : arrière, avant, arrière, puis rond (B sur Xbox).", "en": "The first Fatality is in the move list. The second one works right away, even if it isn't unlocked there yet: Back, Forward, Back, then Circle (B on Xbox)."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173184/article/mortal-kombat-11-how-to-input-all-secondary-fatalities-hidden-fatality-list/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mortal-kombat-11-fatalities-controls/"}
+      ]
+    },
+    {
+      "achievement": "trophy-ID029",
+      "tip": {"fr": "La première Fatality est dans la liste des coups. La seconde marche tout de suite, même si elle n'y est pas encore débloquée : arrière, avant, bas, avant, puis carré (X sur Xbox).", "en": "The first Fatality is in the move list. The second one works right away, even if it isn't unlocked there yet: Back, Forward, Down, Forward, then Square (X on Xbox)."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173184/article/mortal-kombat-11-how-to-input-all-secondary-fatalities-hidden-fatality-list/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mortal-kombat-11-fatalities-controls/"}
+      ]
+    },
+    {
+      "achievement": "trophy-ID030",
+      "tip": {"fr": "La première Fatality est dans la liste des coups. La seconde marche tout de suite, même si elle n'y est pas encore débloquée : arrière, avant, arrière, bas, puis carré (X sur Xbox).", "en": "The first Fatality is in the move list. The second one works right away, even if it isn't unlocked there yet: Back, Forward, Back, Down, then Square (X on Xbox)."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173184/article/mortal-kombat-11-how-to-input-all-secondary-fatalities-hidden-fatality-list/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mortal-kombat-11-fatalities-controls/"}
+      ]
+    },
+    {
+      "achievement": "trophy-ID031",
+      "tip": {"fr": "La première Fatality est dans la liste des coups. La seconde marche tout de suite, même si elle n'y est pas encore débloquée : avant, bas, avant, puis carré (X sur Xbox).", "en": "The first Fatality is in the move list. The second one works right away, even if it isn't unlocked there yet: Forward, Down, Forward, then Square (X on Xbox)."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173184/article/mortal-kombat-11-how-to-input-all-secondary-fatalities-hidden-fatality-list/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mortal-kombat-11-fatalities-controls/"}
+      ]
+    },
+    {
+      "achievement": "trophy-ID032",
+      "tip": {"fr": "La première Fatality est dans la liste des coups. La seconde marche tout de suite, même si elle n'y est pas encore débloquée : bas, bas, bas, puis rond (B sur Xbox).", "en": "The first Fatality is in the move list. The second one works right away, even if it isn't unlocked there yet: Down, Down, Down, then Circle (B on Xbox)."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173184/article/mortal-kombat-11-how-to-input-all-secondary-fatalities-hidden-fatality-list/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mortal-kombat-11-fatalities-controls/"}
+      ]
+    },
+    {
+      "achievement": "trophy-ID033",
+      "tip": {"fr": "La première Fatality est dans la liste des coups. La seconde marche tout de suite, même si elle n'y est pas encore débloquée : arrière, bas, avant, puis triangle (Y sur Xbox).", "en": "The first Fatality is in the move list. The second one works right away, even if it isn't unlocked there yet: Back, Down, Forward, then Triangle (Y on Xbox)."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173184/article/mortal-kombat-11-how-to-input-all-secondary-fatalities-hidden-fatality-list/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mortal-kombat-11-fatalities-controls/"}
+      ]
+    },
+    {
+      "achievement": "trophy-ID034",
+      "tip": {"fr": "La première Fatality est dans la liste des coups. La seconde marche tout de suite, même si elle n'y est pas encore débloquée : bas, arrière, avant, puis carré (X sur Xbox).", "en": "The first Fatality is in the move list. The second one works right away, even if it isn't unlocked there yet: Down, Back, Forward, then Square (X on Xbox)."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173184/article/mortal-kombat-11-how-to-input-all-secondary-fatalities-hidden-fatality-list/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mortal-kombat-11-fatalities-controls/"}
+      ]
+    },
+    {
+      "achievement": "trophy-ID035",
+      "tip": {"fr": "La première Fatality est dans la liste des coups. La seconde marche tout de suite, même si elle n'y est pas encore débloquée : bas, avant, arrière, puis carré (X sur Xbox).", "en": "The first Fatality is in the move list. The second one works right away, even if it isn't unlocked there yet: Down, Forward, Back, then Square (X on Xbox)."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173184/article/mortal-kombat-11-how-to-input-all-secondary-fatalities-hidden-fatality-list/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mortal-kombat-11-fatalities-controls/"}
+      ]
+    },
+    {
+      "achievement": "trophy-ID037",
+      "tip": {"fr": "La première Fatality est dans la liste des coups. La seconde marche tout de suite, même si elle n'y est pas encore débloquée : bas, avant, bas, puis croix (A sur Xbox).", "en": "The first Fatality is in the move list. The second one works right away, even if it isn't unlocked there yet: Down, Forward, Down, then Cross (A on Xbox)."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173184/article/mortal-kombat-11-how-to-input-all-secondary-fatalities-hidden-fatality-list/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mortal-kombat-11-fatalities-controls/"}
+      ]
+    },
+    {
+      "achievement": "trophy-ID038",
+      "tip": {"fr": "La première Fatality est dans la liste des coups. La seconde marche tout de suite, même si elle n'y est pas encore débloquée : arrière, bas, arrière, avant, puis triangle (Y sur Xbox).", "en": "The first Fatality is in the move list. The second one works right away, even if it isn't unlocked there yet: Back, Down, Back, Forward, then Triangle (Y on Xbox)."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173184/article/mortal-kombat-11-how-to-input-all-secondary-fatalities-hidden-fatality-list/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mortal-kombat-11-fatalities-controls/"}
+      ]
+    },
+    {
+      "achievement": "trophy-ID039",
+      "tip": {"fr": "La première Fatality est dans la liste des coups. La seconde marche tout de suite, même si elle n'y est pas encore débloquée : bas, bas, bas, puis carré (X sur Xbox).", "en": "The first Fatality is in the move list. The second one works right away, even if it isn't unlocked there yet: Down, Down, Down, then Square (X on Xbox)."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173184/article/mortal-kombat-11-how-to-input-all-secondary-fatalities-hidden-fatality-list/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mortal-kombat-11-fatalities-controls/"}
+      ]
+    },
+    {
+      "achievement": "trophy-ID040",
+      "tip": {"fr": "La première Fatality est dans la liste des coups. La seconde marche tout de suite, même si elle n'y est pas encore débloquée : bas, avant, arrière, puis croix (A sur Xbox).", "en": "The first Fatality is in the move list. The second one works right away, even if it isn't unlocked there yet: Down, Forward, Back, then Cross (A on Xbox)."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173184/article/mortal-kombat-11-how-to-input-all-secondary-fatalities-hidden-fatality-list/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mortal-kombat-11-fatalities-controls/"}
+      ]
+    },
+    {
+      "achievement": "trophy-ID041",
+      "tip": {"fr": "La première Fatality est dans la liste des coups. La seconde marche tout de suite, même si elle n'y est pas encore débloquée : bas, avant, arrière, puis triangle (Y sur Xbox).", "en": "The first Fatality is in the move list. The second one works right away, even if it isn't unlocked there yet: Down, Forward, Back, then Triangle (Y on Xbox)."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173184/article/mortal-kombat-11-how-to-input-all-secondary-fatalities-hidden-fatality-list/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mortal-kombat-11-fatalities-controls/"}
+      ]
+    },
+    {
+      "achievement": "trophy-ID043",
+      "tip": {"fr": "La première Fatality est dans la liste des coups. La seconde marche tout de suite, même si elle n'y est pas encore débloquée : arrière, avant, bas, puis croix (A sur Xbox).", "en": "The first Fatality is in the move list. The second one works right away, even if it isn't unlocked there yet: Back, Forward, Down, then Cross (A on Xbox)."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173184/article/mortal-kombat-11-how-to-input-all-secondary-fatalities-hidden-fatality-list/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mortal-kombat-11-fatalities-controls/"}
+      ]
+    },
+    {
+      "achievement": "trophy-ID045",
+      "tip": {"fr": "La première Fatality est dans la liste des coups. La seconde marche tout de suite, même si elle n'y est pas encore débloquée : bas, avant, arrière, puis carré (X sur Xbox).", "en": "The first Fatality is in the move list. The second one works right away, even if it isn't unlocked there yet: Down, Forward, Back, then Square (X on Xbox)."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173184/article/mortal-kombat-11-how-to-input-all-secondary-fatalities-hidden-fatality-list/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mortal-kombat-11-fatalities-controls/"}
+      ]
+    }
+  ]
+}
