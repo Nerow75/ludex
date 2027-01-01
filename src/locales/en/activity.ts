@@ -182,7 +182,7 @@ export default {
     longest: "Longest session",
     fromTo: (day: string, from: string, to: string) => `${day}, ${from} to ${to}`,
     achievements: (year: string) => `Achievements unlocked in ${year}`,
-    achievementsNote: "All year long, from Steam, GOG and Epic",
+    achievementsNote: "All year long, from Steam and GOG",
     rarest: "Rarest",
     perfect: (n: number) => (n === 1 ? "1 game completed 100%" : `${enNum(n)} games completed 100%`),
     facts: {
@@ -226,7 +226,7 @@ export default {
     hoursChart: "Playtime tracked by Ludex per month",
     hoursEmpty: "No sessions tracked by Ludex yet: only launcher times are known.",
     unlocks: "Achievements per month",
-    unlocksSource: (achievements: string) => `Unlock dates kept by Steam, GOG and Epic: ${achievements} over 12 months.`,
+    unlocksSource: (achievements: string) => `Unlock dates kept by Steam and GOG: ${achievements} over 12 months.`,
     unlocksChart: "Achievements unlocked per month",
     top: "Most played",
     topEmpty: "No games with known playtime.",
