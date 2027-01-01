@@ -27,13 +27,15 @@ tauri-plugin-opener = "2"
 tauri-plugin-dialog = "2"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
-rusqlite = { version = "0.43.0", features = ["bundled"] }
+rusqlite = { version = "0.43.0", features = ["bundled", "serialize"] }
 sysinfo = { version = "0.40.3", default-features = false, features = ["system", "disk"] }
 ureq = "2"
 # Adresses du compte GOG (`gog_online`) : déjà dans l'arbre par Tauri.
 url = "2"
 # Cache chiffré d'Ubisoft Connect (`local_owned/vdat.rs`) : déjà dans l'arbre par `ureq`.
 ring = "0.17"
+# Sauvegardes de Hollow Knight et de Silksong (`map_saves/unity.rs`) : AES-ECB, que `ring` n'ouvre pas.
+aes = "0.9"
 notify = "8.2.2"
 # Journal d'erreurs sur disque (`logfile.rs`) : macros `log::error!`… et logger maison. Déjà dans
 # l'arbre des dépendances par Tauri.

@@ -38,6 +38,7 @@ const FILES: &[(u32, &str)] = &[
     (446_840, include_str!("game_maps/446840.json")),
     (458_580, include_str!("game_maps/458580.json")),
     (499_170, include_str!("game_maps/499170.json")),
+    (500_810, include_str!("game_maps/500810.json")),
     (504_230, include_str!("game_maps/504230.json")),
     (526_870, include_str!("game_maps/526870.json")),
     (566_540, include_str!("game_maps/566540.json")),
@@ -65,6 +66,7 @@ const FILES: &[(u32, &str)] = &[
     (1_326_470, include_str!("game_maps/1326470.json")),
     (1_342_490, include_str!("game_maps/1342490.json")),
     (1_369_630, include_str!("game_maps/1369630.json")),
+    (1_371_980, include_str!("game_maps/1371980.json")),
     (1_478_500, include_str!("game_maps/1478500.json")),
     (1_522_870, include_str!("game_maps/1522870.json")),
     (1_546_970, include_str!("game_maps/1546970.json")),
@@ -83,6 +85,7 @@ const FILES: &[(u32, &str)] = &[
     (2_080_690, include_str!("game_maps/2080690.json")),
     (2_107_550, include_str!("game_maps/2107550.json")),
     (2_230_650, include_str!("game_maps/2230650.json")),
+    (2_344_520, include_str!("game_maps/2344520.json")),
     (2_420_110, include_str!("game_maps/2420110.json")),
     (2_661_300, include_str!("game_maps/2661300.json")),
     (2_763_670, include_str!("game_maps/2763670.json")),
@@ -241,13 +244,18 @@ pub struct MapView {
     found: Found,
 }
 
-fn map_of(appid: u32) -> u32 {
+pub fn map_of(appid: u32) -> u32 {
     SAME.iter().find(|(id, _)| *id == appid).map_or(appid, |(_, map)| *map)
 }
 
 fn file_of(appid: u32) -> Option<File> {
     let map = map_of(appid);
     FILES.iter().find(|(id, _)| *id == map).and_then(|(_, raw)| serde_json::from_str(raw).ok())
+}
+
+#[cfg(test)]
+pub fn point_ids(appid: u32) -> HashSet<String> {
+    file_of(appid).map(|f| f.points.into_iter().map(|p| p.id).collect()).unwrap_or_default()
 }
 
 fn view(appid: u32, file: File, found: &Found) -> MapView {

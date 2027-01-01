@@ -50,6 +50,7 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 |---|---|---|---|---|
 | `253230.json` | A Hat in Time | © Gears for Breakfast | [Mysteryem/HatInTimeRando-Poptracker](https://github.com/Mysteryem/HatInTimeRando-Poptracker) | MIT, `Copyright (c) 2024 Fouton` |
 | `234900.json` | Anodyne | © Analgesic Productions | [palex00/anodyne-ap-tracker](https://github.com/palex00/anodyne-ap-tracker) | MIT, `Copyright (c) 2024 palex00` |
+| `500810.json` | Arcanum: Of Steamworks and Magick Obscura | © Troika Games, Activision | [ChristopheMaestro/ArcanumMapExplorer](https://github.com/ChristopheMaestro/ArcanumMapExplorer) | GPL-3.0, ChristopheMaestro |
 | `2763670.json` | Arctic Eggs | © The Water Museum, CRITICAL REFLEX | [Rikiki87/ArcticEggs_Poptracker](https://github.com/Rikiki87/ArcticEggs_Poptracker) | GPL-3.0, Rikiki87 |
 | `1046400.json` | Astalon: Tears of the Earth | © LABS Works, DANGEN Entertainment | [Ouro-dev/astalon-poptracker](https://github.com/Ouro-dev/astalon-poptracker) | MIT, `Copyright (c) 2024 Ouro` |
 | `1086940.json` | Baldur's Gate 3 | © Larian Studios, Wizards of the Coast | [jeditobe1/bg3-ap-tracker](https://github.com/jeditobe1/bg3-ap-tracker) | MIT, `Copyright (c) 2026 BG3 AP community` |
@@ -58,6 +59,7 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 | `2904040.json` | Cheap Car Repair | © Little Dog Games, Simplicity Games, PlayWay | [joric/fuszerka](https://github.com/joric/fuszerka) | domaine public (Unlicense) |
 | `368340.json` | CrossCode | © Radical Fish Games, Deck13 | [lurch9229/CrossCode-Poptracker-AP](https://github.com/lurch9229/CrossCode-Poptracker-AP) | MIT, `Copyright (c) 2023 lurch9229` |
 | `1342490.json` | DAEMON X MACHINA: TITANIC SCION | © Marvelous Inc. | [ryoma-yama/daemonxmachina-titanicscion-interactive-map](https://github.com/ryoma-yama/daemonxmachina-titanicscion-interactive-map) | MIT, `Copyright (c) 2025 RyomaY` |
+| `2344520.json` | Diablo IV | © Blizzard Entertainment | [blizzhackers/d4data](https://github.com/blizzhackers/d4data) | MIT, `Copyright (c) 2023 blizzhackers` |
 | `2280.json` | DOOM + DOOM II | © id Software, Bethesda Softworks | [Ozone31/doom-ap-tracker](https://github.com/Ozone31/doom-ap-tracker) | MIT, `Copyright (c) 2024 Owen Douglass` ; DOOM II : [Ozone31/doomii-ap-tracker](https://github.com/Ozone31/doomii-ap-tracker), même mention |
 | `1562430.json` | DREDGE | © Black Salt Games, Team17 | [Fedjoyd/DREDGE-pack-poptracker](https://github.com/Fedjoyd/DREDGE-pack-poptracker) | MIT, `Copyright (c) 2025 Stripes007` |
 | `1172710.json` | Dune: Awakening | © Funcom, Legendary | [AdrianDittmann/dune-awakening-map](https://github.com/AdrianDittmann/dune-awakening-map) | MIT, `Copyright (c) 2026 Adrian Dittmann` |
@@ -88,6 +90,7 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 | `1798010.json` | Mega Man Battle Network 3 (Legacy Collection) | © Capcom | [MisterIbis/MMBN3_AP_Tracker](https://github.com/MisterIbis/MMBN3_AP_Tracker) | MIT, `Copyright (c) 2022-2023 MisterIbis` |
 | `1798020.json` | Mega Man Battle Network 6 (Legacy Collection 2) | © Capcom | [ikolipse/mmbn6-poptracker](https://github.com/ikolipse/mmbn6-poptracker) | MIT, `Copyright (c) 2025 Stripes007` |
 | `743890.json` | Mega Man X4 (Legacy Collection) | © Capcom | [l337f00l/mega-man-x4-ap-poptracker](https://github.com/l337f00l/mega-man-x4-ap-poptracker) | MIT, `Copyright (c) 2024 StripesOO7 and l337f00l` |
+| `1371980.json` | No Rest for the Wicked | © Moon Studios | [seroperson/nrftw-interactive-map](https://github.com/seroperson/nrftw-interactive-map) | GPL-3.0, seroperson (GPL sans numéro de version) |
 | `881100.json` | Noita | © Nolla Games | [acidflow-noita/noitamap](https://github.com/acidflow-noita/noitamap) | GPL-3.0, acidflow-noita |
 | `15710.json` | Oddworld: Abe’s Exoddus | © Oddworld Inhabitants | [RetroAtlas/OddworldMap](https://github.com/RetroAtlas/OddworldMap) | GPL-3.0, mariobob |
 | `15700.json` | Oddworld: Abe’s Oddysee | © Oddworld Inhabitants | [RetroAtlas/OddworldMap](https://github.com/RetroAtlas/OddworldMap) | GPL-3.0, mariobob |

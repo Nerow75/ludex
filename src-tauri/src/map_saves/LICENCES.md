@@ -1,0 +1,38 @@
+# D'où viennent les liens entre la carte et la sauvegarde
+
+Les noms d'objets, de salles et de lieux appartiennent aux éditeurs des jeux. Les projets ci-dessous ont été lus comme du texte : aucun de leurs programmes n'est dans Ludex.
+
+| Fichier | Source | Licence |
+|---|---|---|
+| `1030300.json` | [mrtinotano/SilksongCompletionMap](https://github.com/mrtinotano/SilksongCompletionMap) | MIT |
+| `367520.json` | [master-cheaf117/Hollow-Knight-Poptracker](https://github.com/master-cheaf117/Hollow-Knight-Poptracker), [ReznorMichael/hollow-knight-completion-check](https://github.com/ReznorMichael/hollow-knight-completion-check), [homothetyhk/HollowKnight.ItemChanger](https://github.com/homothetyhk/HollowKnight.ItemChanger) | GPL-3.0, GPL-3.0, LGPL-2.1 |
+| `990080.json` et `hogwarts.rs` | [QtVersed/hogwarts-legacy-save-map](https://github.com/QtVersed/hogwarts-legacy-save-map) | MIT |
+| `813630.json`, `1522870.json` et `unreal.rs` | [joric/supraland](https://github.com/joric/supraland) | domaine public (Unlicense) |
+| `kraken.rs` | réécrit depuis [oozextract](https://github.com/lvlvllvlvllvlvl/oozextract) et sa version JavaScript de hogwarts-legacy-save-map | MIT |
+
+Le décodeur d'oozextract est un portage de [ooz](https://github.com/powzix/ooz). Texte de la licence MIT, pour les projets ci-dessus :
+
+```
+Copyright (c) 2026 mrtinotano
+Copyright (c) 2026 Hogwarts Legacy save map contributors
+Copyright (c) 2023 Malin001 (Legilimens, repris par hogwarts-legacy-save-map)
+Copyright (c) oozextract contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```

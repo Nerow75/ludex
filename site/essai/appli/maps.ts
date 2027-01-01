@@ -1,4 +1,4 @@
-import type { Game, GameMap } from "../../../src/lib/api";
+import type { Game, GameMap, MapSave } from "../../../src/lib/api";
 import README from "../../../src/maps/README.md?raw";
 import { EMPTY, gameId, type DemoLang } from "./library";
 
@@ -92,4 +92,20 @@ export function openMapHelp(game: Game, point: string, target: "photos" | "video
   const query = words.join(" ");
   const url = target === "photos" ? `https://duckduckgo.com/?${new URLSearchParams({ q: query, iax: "images", ia: "images" })}` : `https://www.youtube.com/results?${new URLSearchParams({ search_query: query })}`;
   window.open(url, "_blank", "noopener");
+}
+
+const READ = Object.keys(import.meta.glob("../../../src-tauri/src/map_saves/*.json")).map((path) => path.replace(/^.*\/|\.json$/g, ""));
+/** Part des points ramassés dans chaque partie inventée, de la plus récente à la plus ancienne. */
+const SLOTS = [0.35, 0.8];
+
+/** Sauvegardes inventées, pour les jeux dont Ludex sait lire les vraies. */
+export function saveOf(game: Game, slot: string | null): MapSave | null {
+  const file = READ.includes(game.platformId) ? FILES[game.platformId] : undefined;
+  if (!file) return null;
+  const at = Math.max(0, SLOTS.findIndex((_, i) => String(i) === slot));
+  return {
+    slots: SLOTS.map((part, i) => ({ key: String(i), number: i + 1, name: null, modified: Date.now() - (i * 9 + 1) * 3_600_000, minutes: Math.round(part * 2400), percent: Math.round(part * 100), readable: true })),
+    slot: String(at),
+    found: file.points.filter((_, i) => (i * 37) % 100 < SLOTS[at] * 100).map((p) => p.id),
+  };
 }

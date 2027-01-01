@@ -640,15 +640,16 @@ if (PARTIE) {
     const avant = await total();
     await souris(".sheet .sessions__fix");
     verifier(await jusqua(() => combien(".time-form__input")), "pas de champ de durée");
-    await ecrire(0, "2");
-    await ecrire(1, "0");
+    // Plus court que la partie jouée : une fin dans le futur serait refusée.
+    await ecrire(0, "0");
+    await ecrire(1, "5");
     await touche("Enter", "Enter", 13);
     verifier(await jusqua(async () => (await total()) !== avant), "le temps total ne suit pas");
     await attendre(500);
     await photo("63-partie-corrigee");
     const apres = await total();
     const [partie] = await appeler("game_history", { id: process.env.LUDEX_JEU });
-    verifier(partie.secs === 7200, `durée gardée : ${partie.secs} s`);
+    verifier(partie.secs === 300, `durée gardée : ${partie.secs} s`);
     return `${avant} puis ${apres}`;
   });
 }
