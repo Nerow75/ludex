@@ -1,0 +1,39 @@
+{
+  "appid": 1097840,
+  "game": "Gears 5",
+  "checked": "2027-01-01",
+  "hidden": {
+    "DLC_Campaign_1": {"fr": "Nom de code : Scorpio", "en": "Designation: Scorpio"},
+    "DLC_Campaign_2": {"fr": "Un havre de guerre", "en": "Out of the Frying Pan"},
+    "DLC_Campaign_3": {"fr": "Nouvelle île, nouvelle mission", "en": "New Island, New Mission"},
+    "DLC_Campaign_4": {"fr": "Une bouffée d'air frais", "en": "A Breath of Fresh Air"},
+    "DLC_Campaign_5": {"fr": "Un peu de spiritualité", "en": "The Spirit Walk"},
+    "DLC_Campaign_6": {"fr": "Wakaatu ou rien", "en": "Face the Creature"}
+  },
+  "tips": [
+    {
+      "achievement": "JackbotAllUbers",
+      "tip": {"fr": "La plupart se gagnent dans les objectifs secondaires des actes 2 et 3. Fais-les tous avant de continuer l'histoire : à un moment, l'acte 2 se referme derrière toi.", "en": "Most come from the side objectives of acts 2 and 3. Do them all before you carry on with the story: at some point, act 2 closes behind you."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/180390/article/gears-5-all-jack-ultimate-upgrades-locations-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/gears-5-guide-all-ultimate-upgrade-locations-for-jack-relic-weapons-and-collectibles"}
+      ]
+    },
+    {
+      "achievement": "Relic1",
+      "tip": {"fr": "Tu portes trois armes en tout : il faut donc remplacer les trois. Cherche-les dans les zones ouvertes des actes 2 et 3.", "en": "You carry three weapons in all: you must replace all three. Look for them in the open areas of acts 2 and 3."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/gears-5-guide-all-ultimate-upgrade-locations-for-jack-relic-weapons-and-collectibles"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/180385/article/gears-5-where-to-find-all-17-relic-weapons-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "Relic2",
+      "tip": {"fr": "Il y en a 17, cachées surtout dans les grandes zones ouvertes des actes 2 et 3. Un seul ennemi tué avec chacune suffit : fais-le dès que tu la ramasses.", "en": "There are 17, mostly hidden in the large open areas of acts 2 and 3. One kill with each is enough: get it as soon as you pick the weapon up."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/180385/article/gears-5-where-to-find-all-17-relic-weapons-locations-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/gears-5-guide-all-ultimate-upgrade-locations-for-jack-relic-weapons-and-collectibles"}
+      ]
+    }
+  ]
+}

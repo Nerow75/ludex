@@ -1,6 +1,6 @@
 use super::local::{self, Kind};
 use super::versions::{self, Build, Rank};
-use super::{dir_key, engines, is_inside, Game, Launch, Platform};
+use super::{dir_key, engines, is_inside, vi_builds, Game, Launch, Platform};
 use std::cmp::Reverse;
 use std::collections::HashSet;
 use std::path::{Component, Path, PathBuf};
@@ -93,7 +93,7 @@ fn game_subdirs(dir: &Path) -> Vec<PathBuf> {
 }
 
 fn is_game(root: &Path) -> bool {
-    if engines::detect(root).is_some() || local::kind(root) != Kind::Other {
+    if engines::detect(root).is_some() || local::kind(root) != Kind::Other || vi_builds::identify(root).is_some() || vi_builds::holds_game_files(root) {
         return true;
     }
     let exes = local::loose_exes(root);

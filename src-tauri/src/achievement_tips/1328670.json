@@ -1,0 +1,72 @@
+{
+  "appid": 1328670,
+  "game": "Mass Effect Édition Légendaire",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "Achievement_GOSCC_42",
+      "missable": true,
+      "tip": {"fr": "Tout se joue avant le départ : gagne la loyauté de toute l'équipe et achète les trois grosses améliorations du vaisseau. Sur place, ne confie un rôle qu'à quelqu'un de loyal et fait pour ça.", "en": "It is all decided before leaving: earn the loyalty of the whole team and buy the three big ship upgrades. Once there, only give a role to someone loyal and suited to it."},
+      "spoiler": {"fr": "Améliorations : Jacob, Garrus et Tali. Conduits : Tali, Legion ou Kasumi. Seconde équipe : Garrus, Jacob ou Miranda, les deux fois. Bouclier biotique : Samara ou Jack. Escorte de l'équipage : Mordin. Laisse Grunt, Zaeed et Garrus tenir la ligne.", "en": "Upgrades: Jacob, Garrus and Tali. Vents: Tali, Legion or Kasumi. Second team: Garrus, Jacob or Miranda, both times. Biotic shield: Samara or Jack. Crew escort: Mordin. Leave Grunt, Zaeed and Garrus to hold the line."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/227090/article/mass-effect-2-how-to-save-everyone-suicide-mission-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mass-effect-legendary-edition-save-everyone-suicide-missionn/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/mass-effect-legendary-edition-guide-how-to-get-the-best-overall-ending-and-unlock-all-endings"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_51",
+      "missable": true,
+      "tip": {"fr": "Une machine désactivée rejoint ton vaisseau vers la fin de l'histoire. Active-la au lieu de la vendre, puis fais la mission de loyauté qu'elle propose.", "en": "A deactivated machine comes aboard your ship near the end of the story. Activate it instead of selling it, then do the loyalty mission it offers."},
+      "spoiler": {"fr": "C'est Legion, trouvé à la fin de la mission de l'IFF moissonneur. Cerberus en offre 50 000 crédits : accepter te prive de Legion et de sa mission.", "en": "It is Legion, found at the end of the Reaper IFF mission. Cerberus offers 50,000 credits: accepting costs you Legion and his mission."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-legion-in-mass-effect-2/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/mass-effect-legendary-edition-guide-all-decisions-and-choices-in-mass-effect-2"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_53",
+      "tip": {"fr": "Cette mission de loyauté peut se rater pour de bon : c'est une filature, alors ne perds jamais ta cible de vue.", "en": "This loyalty mission can be failed for good: it is a tailing job, so never lose sight of your target."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/mass-effect-legendary-edition-guide-all-decisions-and-choices-in-mass-effect-2"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/227090/article/mass-effect-2-how-to-save-everyone-suicide-mission-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_55",
+      "tip": {"fr": "Cette mission de loyauté peut se rater : tu sers d'appât. Attire l'attention de la cible et garde son intérêt jusqu'au bout.", "en": "This loyalty mission can be failed: you act as bait. Draw the target's attention and keep it interested to the end."},
+      "spoiler": {"fr": "La cible est Morinth. Si elle s'échappe, Samara ne devient pas loyale.", "en": "The target is Morinth. If she escapes, Samara does not become loyal."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/227090/article/mass-effect-2-how-to-save-everyone-suicide-mission-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/mass-effect-legendary-edition-guide-all-decisions-and-choices-in-mass-effect-2"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_60",
+      "tip": {"fr": "Cette loyauté peut t'échapper même si la mission se termine bien. Ne livre pas la preuve que tu découvres : défends-la par le charme ou l'intimidation.", "en": "This loyalty can slip away even if the mission ends well. Do not hand over the evidence you find: defend her with charm or intimidation."},
+      "spoiler": {"fr": "La preuve accuse Rael, le père de Tali. Si tu la montres au procès, Tali est innocentée mais n'est plus loyale.", "en": "The evidence accuses Rael, Tali's father. If you show it at the trial, Tali is cleared but no longer loyal."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/227090/article/mass-effect-2-how-to-save-everyone-suicide-mission-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/mass-effect-legendary-edition-guide-all-decisions-and-choices-in-mass-effect-2"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_75",
+      "tip": {"fr": "Le choix au milieu de la mission compte. Sauver les otages oblige ensuite à le convaincre, avec assez de points de conciliation. Poursuivre sa cible donne la loyauté sans discussion.", "en": "The choice midway through the mission matters. Saving the hostages means convincing him afterwards, with enough Paragon points. Chasing his target gives the loyalty without any talk."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mass-effect-legendary-edition-zaeed-loyalty/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/227090/article/mass-effect-2-how-to-save-everyone-suicide-mission-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_98",
+      "missable": true,
+      "tip": {"fr": "Fais toutes les missions secondaires et les trois extensions avant l'assaut final : les ressources de guerre ne bougent plus une fois la dernière mission lancée.", "en": "Do all the side missions and the three expansions before the final assault: war assets no longer change once the last mission has started."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/227085/article/mass-effect-3-how-to-get-the-best-ending-war-assets-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/mass-effect-legendary-edition-guide-how-to-get-the-best-overall-ending-and-unlock-all-endings"}
+      ]
+    }
+  ]
+}

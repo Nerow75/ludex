@@ -1,0 +1,204 @@
+{
+  "appid": 1462570,
+  "game": "Lost in Random",
+  "checked": "2027-01-01",
+  "hidden": {
+    "Achievement_GOSCC_25": {"fr": "Le revers de la médaille", "en": "Two Sides of the Same Coin"},
+    "Achievement_GOSCC_26": {"fr": "Chut, les adultes parlent !", "en": "Grown-ups Do the Talking"},
+    "Achievement_GOSCC_28": {"fr": "Coup de dé", "en": "A Dicey Situation"},
+    "Achievement_GOSCC_30": {"fr": "Remise en forme", "en": "Back on Track"},
+    "Achievement_GOSCC_32": {"fr": "L'art de la rime", "en": "Served"},
+    "Achievement_GOSCC_34": {"fr": "Conte macabre", "en": "A Grim Fairy Tale"},
+    "Achievement_GOSCC_35": {"fr": "Ding-dong", "en": "Ding Dong"},
+    "Achievement_GOSCC_36": {"fr": "Pour le meilleur et pour le pire", "en": "Through Thick and Thin"}
+  },
+  "tips": [
+    {
+      "achievement": "Achievement_GOSCC_3",
+      "tip": {"fr": "Cette partie fait avancer l'histoire, tu ne peux pas la rater.", "en": "This game moves the story forward, you cannot miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lost-in-random-100-walkthrough-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_4",
+      "tip": {"fr": "Le tout premier combat, pendant l'introduction, s'y prête très bien : cours sans attaquer et laisse filer les 5 minutes.", "en": "The very first fight, during the introduction, is perfect for it: run around without attacking and let the 5 minutes go by."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lost-in-random-100-walkthrough-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_5",
+      "tip": {"fr": "Vise-le tôt, contre de petits ennemis : le lance-pierre et la bombe suffisent, et la bombe n'est pas une carte Arme.", "en": "Go for it early, against small enemies: the slingshot and the bomb are enough, and the bomb is not a weapon card."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lost-in-random-100-walkthrough-guide.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_6",
+      "tip": {"fr": "Casser des pots paie tout : ils reviennent quand tu quittes et recharges la partie. Finis avant le dernier combat, la dernière boutique est juste devant.", "en": "Breaking pots pays for everything: they come back when you quit and reload. Finish before the final fight, the last shop is right before it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lost-in-random-100-walkthrough-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_7",
+      "tip": {"fr": "Affaiblis d'abord les ennemis sans les achever. Joue la carte, envoie ton dé au loin et garde les ennemis entre vous deux.", "en": "Weaken the enemies first without finishing them. Play the card, send your dice far away and keep the enemies between the two of you."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lost-in-random-100-walkthrough-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_9",
+      "tip": {"fr": "Ça vient en cherchant des pièces. Les pots reviennent quand tu recharges la partie.", "en": "It comes while you look for coins. The pots come back when you reload the game."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lost-in-random-100-walkthrough-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_11",
+      "tip": {"fr": "La première est à gauche, tout de suite en entrant dans Doubleville.", "en": "The first one is on the left, right as you enter Two-Town."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lost-in-random-100-walkthrough-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_12",
+      "tip": {"fr": "Au début, après avoir rencontré un groupe d'enfants, prends le tunnel qui ramène à la maison. Interagis avec la porte jusqu'à ce que le succès tombe.", "en": "Early on, after meeting a group of children, take the tunnel that leads back home. Interact with the door until the achievement pops."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lost-in-random-100-walkthrough-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_13",
+      "tip": {"fr": "Juste après ta première partie de plateau, lance ton dé plusieurs fois de suite au milieu de la grande place.", "en": "Right after your first board game, roll your dice several times in a row in the middle of the main square."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lost-in-random-100-walkthrough-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_14",
+      "tip": {"fr": "Mets trois cartes « Game Master » dans ton paquet : chacune fait piocher. Épingle-les jusqu'à avoir les trois, puis joue tout avec un bon lancer.", "en": "Put three \"Game Master\" cards in your deck: each one lets you draw. Pin them until you have all three, then play everything on a good roll."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lost-in-random-100-walkthrough-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_15",
+      "tip": {"fr": "Dès que tu gagnes la carte Bombe, le combat suivant envoie de petits ennemis en groupe. Pose la bombe, attire-les autour, puis tire dessus.", "en": "As soon as you get the Bomb card, the next fight sends small enemies in groups. Drop the bomb, lure them around it, then shoot it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lost-in-random-100-walkthrough-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_16",
+      "tip": {"fr": "Il y a dix pages : deux à Unibourg, deux à Doubleville, une au Troyaume, à Quartebourg et à Quintopolis, trois en Sixtopie. Les énigmes en donnent plusieurs.", "en": "There are ten pages: two in Onecroft, two in Two-Town, one each in Threedom, Fourburg and Fivetropolis, three in Sixtopia. Puzzles give several of them."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lost-in-random-100-walkthrough-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_17",
+      "tip": {"fr": "Parle-lui dès que tu la croises : elle te demande de retrouver ses deux sœurs. Le dernier passage ne s'ouvre qu'un peu plus tard.", "en": "Talk to her as soon as you meet her: she asks you to find her two sisters. The last path only opens a bit later."},
+      "spoiler": {"fr": "L'une est dans la grotte près de la tête géante. L'autre est dans une zone d'abord fermée. Retourne ensuite voir la fillette au pont des épées.", "en": "One is in the cave near the giant head. The other is in an area that is closed at first. Then go back to the girl at the sword bridge."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lost-in-random-100-walkthrough-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_18",
+      "tip": {"fr": "À Quartebourg, parle aux deux joueurs autour d'une table, après ta visite chez le liseur de tapis. Accepte de jouer et va au bout de la discussion.", "en": "In Fourburg, talk to the two players around a table, after your visit to the rug reader. Agree to play and see the conversation through."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lost-in-random-100-walkthrough-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_19",
+      "tip": {"fr": "Il y a trois talkies-walkies à Quintopolis. Seul le premier a de bonnes et de mauvaises réponses, et tu peux réessayer.", "en": "There are three walkie-talkies in Fivetropolis. Only the first one has right and wrong answers, and you can try again."},
+      "spoiler": {"fr": "Pour le premier : à droite vers le soleil, tout droit vers les bruits de métal, puis saboter les robots.", "en": "For the first one: right, to sunshine, forward to the clanking, then sabotage the robots."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lost-in-random-100-walkthrough-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_20",
+      "tip": {"fr": "Il est dans une cellule de la dernière région, avant d'aller voir le Narrateur. C'est une discussion : lis bien avant de valider.", "en": "He is in a cell in the last region, before you go to the Narrator. It is a conversation: read carefully before you confirm."},
+      "spoiler": {"fr": "Réponds que tu as pitié de lui, puis choisis la réponse « Pitiful » (version anglaise).", "en": "Answer that you pity him, then pick \"Pitiful\"."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lost-in-random-100-walkthrough-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_37",
+      "tip": {"fr": "Au port, une échelle se cache derrière des caisses. Grimpe, puis tire sur l'interrupteur pour déplacer la grue et atteindre une page du livre.", "en": "At the harbour, a ladder is hidden behind some crates. Climb it, then shoot the switch to move the crane and reach a storybook page."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lost-in-random-100-walkthrough-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_38",
+      "tip": {"fr": "Quand tu as la clé, ne redescends pas tout de suite : monte par le chemin de droite. Place-toi sur une dalle, ton dé sur l'autre, tire sur l'interrupteur, puis échangez vos places.", "en": "Once you have the key, do not go back down right away: climb the path on the right. Stand on one pad, your dice on the other, shoot the switch, then swap places."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lost-in-random-100-walkthrough-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_39",
+      "tip": {"fr": "C'est pendant la recherche des affiches. L'une d'elles cache un interrupteur : tire dessus pour faire descendre une page du livre.", "en": "It is during the search for the posters. One of them hides a switch: shoot it to bring down a storybook page."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lost-in-random-100-walkthrough-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_40",
+      "tip": {"fr": "C'est dans un petit village sur le chemin du domaine de la Baronne : monte, place-toi sur la dalle et touche toutes les cibles avant la fin du temps.", "en": "It is in a small village on the way to the Baroness's domain: climb up, stand on the pad and hit every target before time runs out."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lost-in-random-100-walkthrough-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_41",
+      "tip": {"fr": "Repère d'abord les quatre cibles autour de la place où se trouve la boutique de cartes, puis tire dans l'ordre. Le temps est assez large.", "en": "First spot the four targets around the card shop square, then shoot them in order. The timer is fairly generous."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lost-in-random-100-walkthrough-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_42",
+      "tip": {"fr": "Place-toi du côté de l'interrupteur isolé, envoie ton dé à l'opposé, puis rappelle-le et cours pour que toutes les dalles soient touchées ensemble.", "en": "Stand on the side with the lone switch, send your dice to the far side, then call it back and run so that all the pads are pressed together."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lost-in-random-100-walkthrough-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_43",
+      "tip": {"fr": "Il y en a une par région, d'Unibourg à Quintopolis. La dernière région n'en a pas.", "en": "There is one per region, from Onecroft to Fivetropolis. The last region has none."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/lost-in-random-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/lost-in-random-100-walkthrough-guide.html"}
+      ]
+    }
+  ]
+}

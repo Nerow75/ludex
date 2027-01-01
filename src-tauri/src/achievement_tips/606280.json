@@ -1,0 +1,69 @@
+{
+  "appid": 606280,
+  "game": "Darksiders III",
+  "checked": "2027-01-01",
+  "hidden": {
+    "Kill_Sin_Envy": {"fr": "Vert d’Envie", "en": "Green with Envy"},
+    "Kill_Sin_Sloth": {"fr": "Apathie souveraine", "en": "Throne Potato"},
+    "Kill_Sin_Avarice": {"fr": "Tout ce qui brille", "en": "All That Glitters"},
+    "Kill_Sin_Lust": {"fr": "La folie des grandeurs", "en": "Delusions of Grandeur"},
+    "Kill_Sin_Gluttony": {"fr": "Les yeux plus gros que le ventre", "en": "Eat Your Heart Out"},
+    "Kill_Sin_Wrath": {"fr": "Le voile rouge", "en": "Seeing Red"},
+    "Kill_Sin_Pride": {"fr": "Égomaniaque", "en": "Egomaniac"},
+    "Kill_Sin_BigBad": {"fr": "Soif de pouvoir", "en": "Everybody Wants to Rule the World"},
+    "Collect_Hollow_Flame": {"fr": "Allumer le feu", "en": "Fight Fire with Fire"},
+    "Collect_Hollow_Force": {"fr": "C’est un roc ! C’est un pic !", "en": "I Wanna Rock"},
+    "Collect_Hollow_Stasis": {"fr": "La reine des glaces", "en": "Freeze Frame"},
+    "Collect_Hollow_Storm": {"fr": "En pleine tempête", "en": "Perfect Storm"},
+    "Craft_Enhancement_First": {"fr": "Optimisation !", "en": "Enhance!"},
+    "Craft_Enhancement_Balanced_1": {"fr": "Peux-tu rétablir l’Équilibre ?", "en": "Can you restore the Balance?"},
+    "Craft_Enhancement_Balanced_5": {"fr": "L’Équilibre en toute chose", "en": "Balance in all things"},
+    "Save_Humans_1": {"fr": "Une main tendue", "en": "Helping Hand"},
+    "Save_Humans_5": {"fr": "Cinq au paradis", "en": "Five's a Crowd"},
+    "Save_Humans_10": {"fr": "Conseil en recrutement", "en": "Crowd Source"},
+    "Save_Humans_15": {"fr": "Rayonnement communautaire", "en": "Community Outreach"},
+    "Save_Humans_20": {"fr": "Aide humanitaire", "en": "Humanitarian"},
+    "Kill_Enemies_666": {"fr": "Le Diable est dans les détails", "en": "Devil's in the Details"},
+    "Collect_PickUp_500": {"fr": "Équipe de nettoyage", "en": "Cleanup Crew"},
+    "Kill_Enemies_HavocForm_666": {"fr": "En furie", "en": "Beast Mode"},
+    "Collect_Artifact_EpicShard": {"fr": "Parmi les Élus", "en": "One Of the Chosen"},
+    "Spend_AttributePoint_25": {"fr": "25 pour l’éternité", "en": "25 to Life"},
+    "Spend_AttributePoint_50": {"fr": "Grande flambeuse", "en": "Big Spender"},
+    "Collect_HealthStone_CapacityUpgrade_1": {"fr": "Capacité accrue", "en": "Increased Capacity"},
+    "Collect_HealthStone_CapacityUpgrade_4": {"fr": "Capacité maximale", "en": "Maximum Capacity"},
+    "Collect_HealthStone_HealUpgrade_1": {"fr": "Vigueur accrue", "en": "Increased Vigor"},
+    "Collect_HealthStone_HealUpgrade_4": {"fr": "Vigueur maximale", "en": "Maximum Vigor"},
+    "Kill_Demon_Abraxis": {"fr": "Fauteur de troubles démoniaque", "en": "Demon Meddler"},
+    "Collect_AdamantineSmall_30": {"fr": "Fortitude inébranlable", "en": "Unshakable Fortitude"},
+    "Collect_AdamantineMedium_30": {"fr": "Force inflexible", "en": "Unyielding Strength"},
+    "Collect_AdamantineLarge_30": {"fr": "Volonté de fer", "en": "Unbreakable Will"},
+    "Collect_AdamantinePure_3": {"fr": "Puissance pure", "en": "Purity of Power"},
+    "Collect_Weapon_Crossblade": {"fr": "Salut", "en": "Salvation"},
+    "Collect_Lurchers_100000": {"fr": "Moissonneuse d’âmes", "en": "Soul Harvester"},
+    "Collect_Lurchers_1000000": {"fr": "Faucheuse d’âmes", "en": "Soul Reaper"},
+    "Save_Usiel_No_Kill": {"fr": "Pour qui sonne le glas", "en": "For Whom the Bell Tolls"},
+    "Kill_Demon_Kraken": {"fr": "Amour vache", "en": "Love Tap"},
+    "Collect_Soulmulet": {"fr": "Cadeau d’adieu", "en": "A Parting Gift"},
+    "Unlocked_49_Achievements": {"fr": "C’est à vous perforer le fondement !", "en": "BFA"},
+    "Crucible_Kill_WickedK": {"fr": "Chic type", "en": "Quite Proper"},
+    "Upgrade_Armor_First": {"fr": "Une armure d’une autre trempe", "en": "Made of Sterner Stuff"}
+  },
+  "tips": [
+    {
+      "achievement": "Upgrade_Weapon_Max",
+      "tip": {"fr": "Le dernier palier, le niveau 10, demande un bloc d'Adamantine. Comme ce matériau est très rare, choisis bien l'arme avant de le dépenser.", "en": "The last step, level 10, needs a Chunk of Adamantine. This material is very rare, so choose the weapon carefully before you spend it."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/166089/article/darksiders-3-all-chunks-of-adamantine-locations-fully-upgraded-weapons-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/darksiders-3-guide-where-to-find-chunks-of-adamantine-and-luminous-visage"}
+      ]
+    },
+    {
+      "achievement": "Collect_AdamantinePure_3",
+      "tip": {"fr": "Il n'y en a que trois dans tout le jeu, tous bien cachés. Il suffit de les ramasser : tu peux ensuite les dépenser.", "en": "There are only three in the whole game, all well hidden. Picking them up is enough: you can spend them afterwards."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/166089/article/darksiders-3-all-chunks-of-adamantine-locations-fully-upgraded-weapons-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/darksiders-3-guide-where-to-find-chunks-of-adamantine-and-luminous-visage"}
+      ]
+    }
+  ]
+}

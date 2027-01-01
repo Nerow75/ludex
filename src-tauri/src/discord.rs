@@ -15,7 +15,7 @@
 //! message. Discord fermé ou absent : nouvel essai au plus toutes les 30 s, et seulement pendant
 //! une partie ; la connexion est fermée dès qu'il n'y a plus rien à montrer.
 
-use crate::library::{Game, Platform};
+use crate::library::{Game, Platform, vi_builds};
 use crate::session::Phase;
 use serde::Serialize;
 use serde_json::{Value, json};
@@ -245,23 +245,30 @@ pub struct Shown {
     pub title: String,
     pub platform: Platform,
     pub console: Option<&'static str>,
+    /// Build PC non officiel qui fait tourner le jeu (GTA VI : « Tequila »).
+    pub build: Option<&'static str>,
     pub cover: Option<String>,
     pub hidden: bool,
 }
 
 impl Shown {
     /// `source` : adresse publique d'où vient la jaquette en cache (`ImageCache::source`).
-    pub fn of(game: &Game, source: Option<String>) -> Self {
+    /// `exe` : processus du jeu vu par le suivi des sessions.
+    pub fn of(game: &Game, source: Option<String>, exe: Option<&str>) -> Self {
         Shown {
             title: game.title.clone(),
             platform: game.platform,
             console: game.emulation.as_ref().map(|e| e.system_name),
+            build: vi_builds::running_name(game, exe),
             cover: source.or_else(|| game.steam_appid.filter(|&a| a > 0).map(cover_url)).filter(|u| u.len() <= MAX_URL),
             hidden: game.hidden,
         }
     }
 
     fn line(&self) -> String {
+        if let Some(build) = self.build {
+            return tr!("Sur PC, avec {build}", "On PC, with {build}");
+        }
         match self.console {
             Some("Arcade") => tr!("Jeu d'arcade", "Arcade game"),
             Some(console) => tr!("Sur {console}", "On {console}"),
@@ -411,6 +418,7 @@ pub struct Prefs {
 struct Playing {
     id: String,
     start: u64,
+    exe: Option<String>,
     shown: Option<Shown>,
 }
 
@@ -450,14 +458,15 @@ impl Core {
 
     /// Un jeu tourne : ajouté en dernier s'il est nouveau (il devient celui qu'on montre), sinon
     /// sa place est gardée et ses informations relues.
-    pub fn running(&mut self, id: &str, start: u64, shown: Option<Shown>) {
+    pub fn running(&mut self, id: &str, start: u64, exe: Option<String>, shown: Option<Shown>) {
         match self.playing.iter_mut().find(|p| p.id == id) {
             Some(p) => {
+                p.exe = exe.or(p.exe.take());
                 if shown.is_some() {
                     p.shown = shown;
                 }
             }
-            None => self.playing.push(Playing { id: id.to_string(), start, shown }),
+            None => self.playing.push(Playing { id: id.to_string(), start, exe, shown }),
         }
     }
 
@@ -466,9 +475,9 @@ impl Core {
     }
 
     /// Relit les informations des jeux en cours (titre renommé, jeu trouvé au scan après une reprise).
-    pub fn reresolve(&mut self, resolve: &dyn Fn(&str) -> Option<Shown>) {
+    pub fn reresolve(&mut self, resolve: &dyn Fn(&str, Option<&str>) -> Option<Shown>) {
         for p in &mut self.playing {
-            if let Some(shown) = resolve(&p.id) {
+            if let Some(shown) = resolve(&p.id, p.exe.as_deref()) {
                 p.shown = Some(shown);
             }
         }
@@ -581,7 +590,7 @@ impl Core {
 // --- Fil ------------------------------------------------------------------------------------
 
 enum Msg {
-    Running { id: String, start: u64 },
+    Running { id: String, start: u64, exe: Option<String> },
     Ended(String),
     /// Réglages changés, ou bibliothèque relue (titres).
     Refresh,
@@ -597,7 +606,7 @@ pub struct Presence {
 
 impl Presence {
     /// `resolve` retrouve un jeu de la bibliothèque, `prefs` lit les réglages.
-    pub fn spawn(resolve: impl Fn(&str) -> Option<Shown> + Send + 'static, prefs: impl Fn() -> Prefs + Send + 'static) -> Self {
+    pub fn spawn(resolve: impl Fn(&str, Option<&str>) -> Option<Shown> + Send + 'static, prefs: impl Fn() -> Prefs + Send + 'static) -> Self {
         let (tx, rx) = mpsc::channel::<Msg>();
         let status = Arc::new(Mutex::new(Status::default()));
         let shared = status.clone();
@@ -626,9 +635,9 @@ impl Presence {
                 };
                 let mut done = None;
                 match msg {
-                    Some(Msg::Running { id, start }) => {
-                        let shown = resolve(&id);
-                        core.running(&id, start, shown);
+                    Some(Msg::Running { id, start, exe }) => {
+                        let shown = resolve(&id, exe.as_deref());
+                        core.running(&id, start, exe, shown);
                     }
                     Some(Msg::Ended(id)) => core.ended(&id),
                     Some(Msg::Refresh) => {
@@ -657,9 +666,9 @@ impl Presence {
 
     /// Suite d'une session (`session.rs`) : `running` pose l'activité, `ended` l'efface ;
     /// `detecting` ne change rien (jeu brièvement invisible, lanceur intermédiaire).
-    pub fn session(&self, id: &str, phase: Phase, start: Option<u64>) {
+    pub fn session(&self, id: &str, phase: Phase, start: Option<u64>, exe: Option<&str>) {
         let msg = match phase {
-            Phase::Running => Msg::Running { id: id.to_string(), start: start.unwrap_or_else(unix_now) },
+            Phase::Running => Msg::Running { id: id.to_string(), start: start.unwrap_or_else(unix_now), exe: exe.map(str::to_string) },
             Phase::Ended => Msg::Ended(id.to_string()),
             Phase::Detecting => return,
         };
@@ -767,7 +776,7 @@ mod tests {
     }
 
     fn plain(title: &str, platform: Platform) -> Shown {
-        Shown { title: title.into(), platform, console: None, cover: None, hidden: false }
+        Shown { title: title.into(), platform, console: None, build: None, cover: None, hidden: false }
     }
 
     fn on() -> Prefs {
@@ -808,17 +817,17 @@ mod tests {
     #[test]
     fn shown_takes_the_public_cover_then_the_steam_header() {
         let mut g = Game::new(Platform::Epic, "1", "Hades", crate::library::Launch::Uri(String::new()));
-        assert_eq!(Shown::of(&g, None).cover, None);
+        assert_eq!(Shown::of(&g, None, None).cover, None);
         g.steam_appid = Some(0);
-        assert_eq!(Shown::of(&g, None).cover, None);
+        assert_eq!(Shown::of(&g, None, None).cover, None);
         g.steam_appid = Some(1_145_360);
-        assert_eq!(Shown::of(&g, None).cover, Some(cover_url(1_145_360)));
+        assert_eq!(Shown::of(&g, None, None).cover, Some(cover_url(1_145_360)));
         let public = "https://store-images.s-microsoft.com/image/apps.1?w=600".to_string();
-        assert_eq!(Shown::of(&g, Some(public.clone())).cover, Some(public));
-        assert_eq!(Shown::of(&g, Some(format!("https://exemple.fr/{}", "a".repeat(300)))).cover, None);
-        assert!(!Shown::of(&g, None).hidden);
+        assert_eq!(Shown::of(&g, Some(public.clone()), None).cover, Some(public));
+        assert_eq!(Shown::of(&g, Some(format!("https://exemple.fr/{}", "a".repeat(300))), None).cover, None);
+        assert!(!Shown::of(&g, None, None).hidden);
         g.hidden = true;
-        assert!(Shown::of(&g, None).hidden);
+        assert!(Shown::of(&g, None, None).hidden);
     }
 
     #[test]
@@ -833,15 +842,24 @@ mod tests {
     }
 
     #[test]
+    fn gta_vi_shows_the_build_that_runs_it() {
+        let shown = Shown { build: Some("Tequila"), ..plain("Grand Theft Auto VI", Platform::Other) };
+        let value = activity(Some(&shown), 10, false, true);
+        assert_eq!((&value["details"], &value["state"]), (&json!("Grand Theft Auto VI"), &json!("Sur PC, avec Tequila")));
+        assert_eq!(crate::i18n::with(crate::i18n::Lang::En, || shown.line()), "On PC, with Tequila");
+        assert!(!activity(Some(&shown), 10, true, true).to_string().contains("Tequila"));
+    }
+
+    #[test]
     fn hidden_game_is_never_shown() {
         let mut core = Core::new("123", 1);
         core.set_prefs(on());
-        core.running("a", 100, Some(hades()));
-        core.running("b", 200, Some(Shown { hidden: true, ..plain("Secret", Platform::Other) }));
+        core.running("a", 100, None, Some(hades()));
+        core.running("b", 200, None, Some(Shown { hidden: true, ..plain("Secret", Platform::Other) }));
         assert_eq!(core.wanted().unwrap()["details"], "Hades");
         core.ended("a");
         assert_eq!(core.wanted(), None);
-        core.reresolve(&|_| Some(plain("Secret", Platform::Other)));
+        core.reresolve(&|_, _| Some(plain("Secret", Platform::Other)));
         assert_eq!(core.wanted().unwrap()["details"], "Secret");
     }
 
@@ -873,7 +891,7 @@ mod tests {
         let log = Rc::new(RefCell::new(Log::default()));
         let mut core = Core::new("123", 42);
         core.set_prefs(on());
-        core.running("steam:1145360", 1_700_000_000, Some(hades()));
+        core.running("steam:1145360", 1_700_000_000, None, Some(hades()));
         let l = log.clone();
         let mut connect = move || Ok(fake(&l, discord(false)));
         assert_eq!(core.sync(Instant::now(), &mut connect), None);
@@ -906,12 +924,12 @@ mod tests {
         core.set_prefs(on());
         let l = log.clone();
         let mut connect = move || Ok(fake(&l, discord(false)));
-        core.running("a", 100, Some(plain("Premier", Platform::Epic)));
-        core.running("b", 200, Some(plain("Second", Platform::Xbox)));
+        core.running("a", 100, None, Some(plain("Premier", Platform::Epic)));
+        core.running("b", 200, None, Some(plain("Second", Platform::Xbox)));
         core.sync(Instant::now(), &mut connect);
         assert_eq!(core.sent.as_ref().unwrap()["details"], "Second");
         // Le premier qui redevient « running » (temps ajouté) ne passe pas devant.
-        core.running("a", 100, None);
+        core.running("a", 100, None, None);
         core.sync(Instant::now(), &mut connect);
         assert_eq!(core.sent.as_ref().unwrap()["details"], "Second");
         core.ended("b");
@@ -924,7 +942,7 @@ mod tests {
     fn absent_discord_is_retried_at_most_every_30_seconds() {
         let mut core = Core::new("123", 1);
         core.set_prefs(on());
-        core.running("a", 1, Some(hades()));
+        core.running("a", 1, None, Some(hades()));
         let attempts = Rc::new(RefCell::new(0));
         let a = attempts.clone();
         let mut connect = move || -> io::Result<Box<dyn Pipe>> {
@@ -950,7 +968,7 @@ mod tests {
         let log = Rc::new(RefCell::new(Log::default()));
         let mut core = Core::new("123", 1);
         core.set_prefs(on());
-        core.running("a", 1, Some(hades()));
+        core.running("a", 1, None, Some(hades()));
         let l = log.clone();
         let opened = Rc::new(RefCell::new(0));
         let o = opened.clone();
@@ -964,7 +982,7 @@ mod tests {
         if let Some(client) = core.client.as_mut() {
             client.pipe = Box::new(Fake { inbox: VecDeque::new(), log: log.clone(), script: discord(false), broken: true });
         }
-        core.running("b", 2, Some(plain("Autre", Platform::Gog)));
+        core.running("b", 2, None, Some(plain("Autre", Platform::Gog)));
         assert_eq!(core.sync(t0 + RETRY * 2, &mut connect), None);
         assert_eq!(*opened.borrow(), 2);
         assert_eq!(core.sent.as_ref().unwrap()["details"], "Autre");
@@ -975,7 +993,7 @@ mod tests {
         let log = Rc::new(RefCell::new(Log::default()));
         let mut core = Core::new("123", 1);
         core.set_prefs(on());
-        core.running("a", 1, Some(hades()));
+        core.running("a", 1, None, Some(hades()));
         let l = log.clone();
         let mut connect = move || Ok(fake(&l, discord(true)));
         assert_eq!(core.sync(Instant::now(), &mut connect), None);
@@ -990,7 +1008,7 @@ mod tests {
         let log = Rc::new(RefCell::new(Log::default()));
         let mut core = Core::new("999", 1);
         core.set_prefs(on());
-        core.running("a", 1, Some(hades()));
+        core.running("a", 1, None, Some(hades()));
         let l = log.clone();
         let script: Script = Box::new(|_, _| vec![(OP_CLOSE, json!({ "code": 4000, "message": "Invalid Client ID" }))]);
         let mut script = Some(script);
@@ -1020,12 +1038,12 @@ mod tests {
         let mut connect = || -> io::Result<Box<dyn Pipe>> { panic!("aucune connexion attendue") };
         let mut core = Core::new("", 1);
         core.set_prefs(on());
-        core.running("a", 1, Some(hades()));
+        core.running("a", 1, None, Some(hades()));
         assert_eq!(core.sync(Instant::now(), &mut connect), None);
         assert_eq!(core.status().state, State::Unconfigured);
 
         let mut core = Core::new("123", 1);
-        core.running("a", 1, Some(hades()));
+        core.running("a", 1, None, Some(hades()));
         assert_eq!(core.sync(Instant::now(), &mut connect), None);
         assert_eq!(core.status().state, State::Off);
     }
@@ -1035,7 +1053,7 @@ mod tests {
         let log = Rc::new(RefCell::new(Log::default()));
         let mut core = Core::new("123", 1);
         core.set_prefs(on());
-        core.running("a", 1, Some(hades()));
+        core.running("a", 1, None, Some(hades()));
         let l = log.clone();
         let mut connect = move || Ok(fake(&l, discord(false)));
         core.sync(Instant::now(), &mut connect);

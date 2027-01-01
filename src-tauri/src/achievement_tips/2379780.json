@@ -1,0 +1,85 @@
+{
+  "appid": 2379780,
+  "game": "Balatro",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "BAL_10",
+      "tip": {"fr": "Une carte Libre compte pour les quatre couleurs. La carte de Tarot The Lovers en crée une à chaque usage : il t'en faut cinq dans la même main.", "en": "A Wild Card counts as all four suits. The Lovers Tarot card makes one with each use: you need five of them in the same hand."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/balatro-all-tarot-cards-explained-list/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/495200/article/balatro-every-tarot-card-explained/"}
+      ]
+    },
+    {
+      "achievement": "BAL_12",
+      "tip": {"fr": "La boutique n'en propose d'ordinaire qu'un par mise initiale, renouvelé après le boss. Achète-les tous et passe une petite ou grande blinde si elle offre l'insigne de bon d'achat : il t'en faut un de plus.", "en": "The shop usually offers only one per Ante, renewed after the boss. Buy them all, and skip a small or big blind when it gives the Voucher Tag: you need one extra."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/balatro-all-vouchers-and-what-they-do/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/496557/article/balatro-how-to-unlock-every-voucher/"},
+        {"name": "VGKami", "url": "https://vgkami.com/balatro-all-tags-list-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/495210/article/balatro-every-tag-explained/"}
+      ]
+    },
+    {
+      "achievement": "BAL_13",
+      "tip": {"fr": "Chaque carte de verre a une chance sur quatre de casser quand elle marque. Crées-en avec la carte de Tarot Justice et joue-en le plus possible dans une seule main.", "en": "Each Glass Card has a one in four chance to break when it scores. Make some with the Justice Tarot card and play as many as you can in a single hand."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/balatro-all-tarot-cards-explained-list/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/495237/article/balatro-complete-card-modifier-guide/"}
+      ]
+    },
+    {
+      "achievement": "BAL_15",
+      "tip": {"fr": "Chaque carte Planète monte sa main d'un niveau. Choisis une seule main dès le début et prends sa planète à chaque fois, en boutique ou dans les paquets de planètes.", "en": "Each Planet card raises its hand by one level. Pick a single hand early and take its planet every time, in the shop or in planet packs."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/balatro-how-to-unlock-secret-planet-cards-tips-list/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/495187/article/balatro-every-planet-card-explained/"}
+      ]
+    },
+    {
+      "achievement": "BAL_19",
+      "tip": {"fr": "La carte de Tarot The Hanged Man détruit jusqu'à deux cartes à chaque usage. Enlève d'abord les petites valeurs qui ne servent pas à ta main principale.", "en": "The Hanged Man Tarot card destroys up to two cards with each use. Remove the low ranks your main hand does not need first."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/balatro-all-tarot-cards-explained-list/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/495200/article/balatro-every-tarot-card-explained/"}
+      ]
+    },
+    {
+      "achievement": "BAL_24",
+      "tip": {"fr": "Il ne se vend pas en boutique : il faut la carte Spectrale The Soul, rare, dans les paquets de Tarot ou de cartes Spectrales. Garde une place de Joker libre avant de l'utiliser.", "en": "The shop does not sell one: you need The Soul, a rare Spectral card, from Arcana or Spectral packs. Keep a free Joker slot before you use it."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/balatro-get-legendary-jokers-tips-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/495239/article/balatro-how-to-unlock-every-legendary-joker/"}
+      ]
+    },
+    {
+      "achievement": "BAL_25",
+      "tip": {"fr": "Trois planètes restent cachées tant que tu n'as pas joué, dans la partie en cours, la main secrète qui va avec. Ces mains demandent des cartes en double dans ton jeu.", "en": "Three planets stay hidden until you play the secret hand that goes with them in the current run. Those hands need duplicate cards in your deck."},
+      "spoiler": {"fr": "Planet X : cinq cartes de même valeur. Ceres : un full dans une seule couleur. Eris : cinq cartes de même valeur et de même couleur.", "en": "Planet X: five cards of the same rank. Ceres: a full house in a single suit. Eris: five cards of the same rank and suit."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/balatro-how-to-unlock-secret-planet-cards-tips-list/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/495187/article/balatro-every-planet-card-explained/"}
+      ]
+    },
+    {
+      "achievement": "BAL_27",
+      "tip": {"fr": "Deux cartes très rares manquent souvent, car elles ne sortent pas comme les autres. Ouvre aussi les paquets de planètes et de Tarot, pas seulement les Spectraux.", "en": "Two very rare cards often go missing, because they do not appear like the others. Open planet and Tarot packs too, not only Spectral ones."},
+      "spoiler": {"fr": "Black Hole se trouve dans les paquets de planètes, The Soul dans ceux de Tarot.", "en": "Black Hole is found in planet packs, The Soul in Tarot ones."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/balatro-all-spectral-cards-explained-list/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/495208/article/balatro-every-spectral-card-explained/"}
+      ]
+    },
+    {
+      "achievement": "BAL_28",
+      "tip": {"fr": "Il y en a 32 : 16 sont là dès le départ, les 16 autres sont leurs versions améliorées. Chacune demande une condition précise.", "en": "There are 32: 16 are there from the start, the other 16 are their upgraded versions. Each needs a specific condition."},
+      "spoiler": {"fr": "Le plus long vient du bon Blank : il ne fait rien, mais l'acheter dix fois, toutes parties confondues, débloque Antimatter.", "en": "The longest one comes from the Blank voucher: it does nothing, but buying it ten times across all runs unlocks Antimatter."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/balatro-all-vouchers-and-what-they-do/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/496557/article/balatro-how-to-unlock-every-voucher/"}
+      ]
+    }
+  ]
+}

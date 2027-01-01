@@ -1,0 +1,39 @@
+{
+  "appid": 2552450,
+  "game": "KINGDOM HEARTS III + Re Mind (DLC)",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_11": {"fr": "Les cœurs liés au sien", "en": "The Hearts Joined to His"},
+    "ACH_12": {"fr": "Quoi qu'il advienne", "en": "No Matter What"},
+    "ACH_13": {"fr": "Le combat ultime", "en": "The Battle to End All"},
+    "ACH_26": {"fr": "Flangorneur", "en": "Flanmeister"},
+    "ACH_29": {"fr": "Thermosphère", "en": "Thermosphere"},
+    "ACH_51": {"fr": "Au-delà du rideau", "en": "Beyond the Curtain"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_15",
+      "tip": {"fr": "Il y en a 90 à photographier. Ne cherche pas seulement le dessin : certains sont formés par des objets du décor, vus sous le bon angle.", "en": "There are 90 to photograph. Do not only look for the drawing: some are made of objects in the scenery, seen from the right angle."},
+      "sources": [
+        {"name": "Kingdom Hearts Wiki", "url": "https://www.khwiki.com/Lucky_Emblem"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/kingdom-hearts-3-guide-how-to-unlock-secret-ending-all-constellations-and-hidden-mickey-locations"}
+      ]
+    },
+    {
+      "achievement": "ACH_26",
+      "tip": {"fr": "Il y en a sept, une par monde, chacune avec son propre mini-jeu. Repasse dans les mondes déjà finis pour les trouver.", "en": "There are seven, one per world, each with its own mini-game. Go back through the worlds you have finished to find them."},
+      "sources": [
+        {"name": "Kingdom Hearts Wiki", "url": "https://www.khwiki.com/Flantastic_Seven"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169442/article/kingdom-hearts-3-where-to-find-all-7-pudding-princesses-mini-games-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_44",
+      "tip": {"fr": "Récupère les 58 sortes de matériaux de synthèse pour débloquer sa recette. Elle demande ensuite sept Orichalcum+, qui sont rares : n'en dépense aucun avant.", "en": "Collect all 58 kinds of synthesis materials to unlock its recipe. It then needs seven Orichalcum+, which are rare: do not spend any before that."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/kingdom-hearts-3-all-keyblades-guide-how-to-make-ultima-weapon-orichalum-and-more"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/168992/article/kingdom-hearts-3-how-to-unlock-all-keyblades-collectibles-guide/"}
+      ]
+    }
+  ]
+}
