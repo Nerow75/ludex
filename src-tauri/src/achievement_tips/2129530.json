@@ -1,0 +1,151 @@
+{
+  "appid": 2129530,
+  "game": "REANIMAL",
+  "checked": "2027-01-01",
+  "hidden": {
+    "CompletePelicanQuest": {"fr": "Le goudron et les plumes", "en": "Tarred and Feathered"},
+    "ReachSandCity": {"fr": "C’est un piège !", "en": "It's a Trap!"},
+    "CompleteOrphanage": {"fr": "Jours heureux", "en": "Happy Days"},
+    "PlayPiano": {"fr": "Berceuse", "en": "Lullabye"},
+    "ComfortPig": {"fr": "Le réconfort des créatures", "en": "Creature Comforts"},
+    "ReachVillage": {"fr": "Comme à la maison", "en": "Home From Home"},
+    "CompleteForest": {"fr": "Sauvez nos peaux", "en": "Save Our Skins"},
+    "ReachWar": {"fr": "Dans l’abîme", "en": "Into the Abyss"},
+    "CompleteWar": {"fr": "Tout est bien...", "en": "All is Well"},
+    "PushChair": {"fr": "Tourisme obscur", "en": "Dark Tourism"},
+    "KillTheKing": {"fr": "Longue vie au roi", "en": "Long Live The King"},
+    "ShootPlayer": {"fr": "Ce genre d’amis", "en": "Friends Like These"},
+    "FailToSave": {"fr": "Instinct de survie", "en": "Survival Instinct"},
+    "CodeMachine": {"fr": "Bunker secret", "en": "Secret Bunker"},
+    "CannonTarget": {"fr": "Non canonique", "en": "Non-Cannonical"},
+    "MineSweep": {"fr": "Embrasement naval", "en": "Naval Blazing"},
+    "DestructionDerby": {"fr": "Destruction Derby", "en": "Destruction Derby"},
+    "KickSniper": {"fr": "Juste pour être sûr", "en": "Just Making Sure"},
+    "DLC1MercyKill": {"fr": "Entre dans l’obscurité", "en": "Into the Dark"},
+    "DLC1TakePicture": {"fr": "Un sourire pour la photo", "en": "Smile for the Camera"},
+    "DLC1CraterView": {"fr": "Les vestiges du jour", "en": "Remains of the Day"},
+    "DLC1Shame": {"fr": "La définition de la folie", "en": "Definition of Insanity"},
+    "DLC1Suitcases": {"fr": "Le limier", "en": "The Blood Hound"},
+    "DLC1Shadows": {"fr": "Portrait fatal", "en": "Frame Fatale"},
+    "DLC2SecretCode": {"fr": "L’énigme de la Prisonnière", "en": "The Prisoner Enigma"},
+    "DLC2SneakyMimics": {"fr": "Seigneur des simulacres", "en": "Master of Mimics"},
+    "DLC2FleshyGrowths": {"fr": "Tu meurs, tumeur", "en": "Death to Personal Growth"},
+    "DLC2SneakyMaze": {"fr": "Parcours sans faute", "en": "Spotless Record"},
+    "DLC2SecurityFight": {"fr": "Commande manuelle", "en": "Manual Override"},
+    "DLC2PlungerKill": {"fr": "Grand débouchage", "en": "Déja Poo"},
+    "DLC2ToiletSit": {"fr": "Trône de l’angoisse", "en": "Performance Anxiety"}
+  },
+  "tips": [
+    {
+      "achievement": "AllCritters",
+      "tip": {"fr": "Il y en a cinq, et elles se cachent dans des objets ordinaires. Frappe ce qui bouge tout seul. Chacune laisse un masque.", "en": "There are five, and they hide in ordinary objects. Hit whatever moves on its own. Each one drops a mask."},
+      "spoiler": {"fr": "Un cône de chantier au chapitre 2, un épouvantail au chapitre 3, la tour de l'horloge au chapitre 4, une caisse à faire tomber près du générateur au chapitre 6, puis un four au chapitre 8.", "en": "A traffic cone in chapter 2, a scarecrow in chapter 3, the clock tower in chapter 4, a crate to push off near the generator in chapter 6, then an oven in chapter 8."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-critters-locations-reanimal/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-mask-locations-reanimal/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/reanimal-all-collectible-locations"}
+      ]
+    },
+    {
+      "achievement": "SitDown",
+      "tip": {"fr": "Assieds-toi dès que le jeu le propose : chaises, canapés, bancs, et même toilettes. Il y en a dix, du début à la fin.", "en": "Sit down whenever the game offers it: chairs, sofas, benches, and even toilets. There are ten, from start to end."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-10-rest-your-legs-locations-reanimal/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/reanimal-all-collectible-locations"}
+      ]
+    },
+    {
+      "achievement": "AllAltars",
+      "tip": {"fr": "Il y en a cinq, presque toujours derrière une fissure dans un mur. Trouve-les tous dans la même partie : le dernier donne alors aussi un masque.", "en": "There are five, almost always behind a crack in a wall. Find them all in the same playthrough: the last one then also gives a mask."},
+      "spoiler": {"fr": "Chapitre 1 au bout des rails, chapitre 3 dans la ferme aux cochons, chapitre 4 dans le couloir après les premiers enfants, chapitre 6 dans une grotte, chapitre 7 dans les tranchées.", "en": "Chapter 1 at the end of the tracks, chapter 3 in the pig farm, chapter 4 in the hallway after the first children, chapter 6 in a cave, chapter 7 in the trenches."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-hidden-statue-locations-reanimal/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/reanimal-all-collectible-locations"}
+      ]
+    },
+    {
+      "achievement": "AllPosters",
+      "tip": {"fr": "Il y en a vingt. Regarde les murs des petites pièces à l'écart, les poteaux et l'arrière des portes.", "en": "There are twenty. Check the walls of small side rooms, the poles and the back of doors."},
+      "spoiler": {"fr": "L'une d'elles ne sort que d'une machine, au chapitre 6, avec un deuxième code.", "en": "One of them only comes out of a machine, in chapter 6, with a second code."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-poster-locations-reanimal/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/reanimal-all-collectible-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/561203/article/reanimal-how-to-solve-bunker-signal-puzzle/"}
+      ]
+    },
+    {
+      "achievement": "AllMasks",
+      "tip": {"fr": "Il y en a dix-huit. L'un d'eux n'apparaît que si tu as trouvé toutes les statues cachées dans la même partie.", "en": "There are eighteen. One of them only appears if you found every hidden statue in the same playthrough."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-mask-locations-reanimal/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/reanimal-all-collectible-locations"}
+      ]
+    },
+    {
+      "achievement": "SecretsChapter1",
+      "tip": {"fr": "Les affiches, les masques, les créatures, les statues et les cercueils comptent tous comme des secrets.", "en": "Posters, masks, critters, statues and coffins all count as secrets."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/reanimal-all-collectible-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-poster-locations-reanimal/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-mask-locations-reanimal/"}
+      ]
+    },
+    {
+      "achievement": "SecretsChapter2",
+      "tip": {"fr": "Les affiches, les masques, les créatures, les statues et les cercueils comptent tous comme des secrets.", "en": "Posters, masks, critters, statues and coffins all count as secrets."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/reanimal-all-collectible-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-poster-locations-reanimal/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-mask-locations-reanimal/"}
+      ]
+    },
+    {
+      "achievement": "SecretsChapter3",
+      "tip": {"fr": "Les affiches, les masques, les créatures, les statues et les cercueils comptent tous comme des secrets.", "en": "Posters, masks, critters, statues and coffins all count as secrets."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/reanimal-all-collectible-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-poster-locations-reanimal/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-mask-locations-reanimal/"}
+      ]
+    },
+    {
+      "achievement": "SecretEnding",
+      "missable": true,
+      "tip": {"fr": "Il y a cinq cercueils, à ouvrir tous dans la même partie. Revenir en chercher un par le menu des chapitres ne compte pas pour la fin.", "en": "There are five coffins, all to be opened in the same playthrough. Going back for one through the chapter menu does not count for the ending."},
+      "spoiler": {"fr": "Chapitre 1 : dans un train abandonné, près des rails. Chapitre 3 : au bout de la rue fermée par des mines, puis dans une grotte au bord de la grande étendue d'eau. Chapitre 4 : par la porte de gauche, dans la salle où ton amie est suspendue. Chapitre 7 : derrière le mur éventré de l'hôpital, sous une trappe.", "en": "Chapter 1: in an abandoned train, near the tracks. Chapter 3: at the end of the street blocked by mines, then in a cave along the large stretch of water. Chapter 4: through the left door, in the room where your friend is hanging. Chapter 7: behind the broken wall of the hospital, under a hatch."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-coffin-locations-secret-ending-reanimal/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/561205/article/reanimal-how-to-get-the-secret-ending/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/reanimal-all-collectible-locations"}
+      ]
+    },
+    {
+      "achievement": "KillTheKing",
+      "tip": {"fr": "Ne le laisse pas filer : occupe-toi de lui dès qu'il descend de son trône.", "en": "Do not let him slip away: deal with him as soon as he leaves his throne."},
+      "spoiler": {"fr": "Il essaie de s'enfuir derrière le trône. Place-toi là et frappe-le au pied-de-biche.", "en": "He tries to escape behind the throne. Stand there and hit him with the crowbar."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-mask-locations-reanimal/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/reanimal-all-collectible-locations"}
+      ]
+    },
+    {
+      "achievement": "CodeMachine",
+      "tip": {"fr": "Le code se trouve bien avant la machine, dessiné avec des points sur un carton du premier chapitre. Il ne change jamais.", "en": "The code is found long before the machine, drawn with dots on a box in the first chapter. It never changes."},
+      "spoiler": {"fr": "Au chapitre 6, remets le courant, puis entre : milieu, bas, bas, milieu.", "en": "In chapter 6, restore the power, then enter: middle, bottom, bottom, middle."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-find-and-input-the-code-for-secret-bunker-reanimal/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-poster-locations-reanimal/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/561203/article/reanimal-how-to-solve-bunker-signal-puzzle/"}
+      ]
+    },
+    {
+      "achievement": "DLC1AllPosters",
+      "tip": {"fr": "Il y en a six. Cherche les emplacements marqués d'un lapin blanc. Si tu en oublies, reviens par le menu : ta progression est gardée.", "en": "There are six. Look for the spots marked with a white rabbit. If you forget some, go back through the menu: your progress is kept."},
+      "spoiler": {"fr": "Un dans la rue du début, un à gauche de l'entrée du centre commercial, un caché derrière les vêtements de la boutique, un après le soldat au lance-flammes, et deux dans la station de métro.", "en": "One in the opening street, one left of the mall entrance, one hidden behind the clothes in the shop, one after the flamethrower soldier, and two in the subway station."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/reanimal-the-prisoner-walkthrough-all-six-poster-locations/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/reanimal-the-prisoner-dlc-all-collectibles"}
+      ]
+    }
+  ]
+}
