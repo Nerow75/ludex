@@ -1,13 +1,15 @@
 //! Cartes interactives pour le 100 % : un fichier par appid Steam, embarqué dans l'app.
 //! Ici, les points à trouver et ceux déjà cochés ; l'image vient de `map_images`.
 
-use crate::achievement_lists::source_of;
+use crate::achievement_lists;
+use crate::library::{Game, Platform, vi_builds};
 use crate::{blocking, lock, AppState};
 use serde::{Deserialize, Deserializer, Serialize};
 use std::collections::{BTreeMap, BTreeSet, HashSet};
 use tauri::{AppHandle, Manager};
 
 const FILES: &[(u32, &str)] = &[
+    (6, include_str!("game_maps/6.json")),
     (2_280, include_str!("game_maps/2280.json")),
     (2_310, include_str!("game_maps/2310.json")),
     (8_190, include_str!("game_maps/8190.json")),
@@ -50,6 +52,7 @@ const FILES: &[(u32, &str)] = &[
     (813_630, include_str!("game_maps/813630.json")),
     (814_380, include_str!("game_maps/814380.json")),
     (835_430, include_str!("game_maps/835430.json")),
+    (851_100, include_str!("game_maps/851100.json")),
     (881_100, include_str!("game_maps/881100.json")),
     (916_730, include_str!("game_maps/916730.json")),
     (952_060, include_str!("game_maps/952060.json")),
@@ -64,6 +67,7 @@ const FILES: &[(u32, &str)] = &[
     (1_172_710, include_str!("game_maps/1172710.json")),
     (1_174_180, include_str!("game_maps/1174180.json")),
     (1_203_620, include_str!("game_maps/1203620.json")),
+    (1_203_630, include_str!("game_maps/1203630.json")),
     (1_231_880, include_str!("game_maps/1231880.json")),
     (1_245_620, include_str!("game_maps/1245620.json")),
     (1_284_190, include_str!("game_maps/1284190.json")),
@@ -104,6 +108,9 @@ const FILES: &[(u32, &str)] = &[
     (4_249_120, include_str!("game_maps/4249120.json")),
 ];
 
+/// GTA VI n'est pas sur Steam : numéro réservé, qu'aucun jeu de Steam ne porte.
+const GTA_VI: u32 = 6;
+
 /// Le même jeu vendu sous un autre appid : sa carte est celle du second.
 const SAME: &[(u32, u32)] = &[
     (12_100, 1_546_970),
@@ -139,6 +146,9 @@ struct Category {
     key: String,
     #[serde(default)]
     achievement: Option<String>,
+    /// Montrée à l'ouverture, sur une carte sans succès lié.
+    #[serde(default)]
+    start: bool,
     name: Text,
 }
 
@@ -202,6 +212,7 @@ struct File {
 pub struct CategoryView {
     key: String,
     name: String,
+    start: bool,
 }
 
 /// `zone` et `point` absents : le succès demande tous les objets de la sorte.
@@ -257,6 +268,14 @@ pub struct MapView {
     found: Found,
 }
 
+/// Numéro de la carte d'un jeu : l'appid de sa liste de succès, sauf pour GTA VI.
+pub fn source_of(game: &Game) -> Option<u32> {
+    if game.platform == Platform::Other && (game.platform_id == vi_builds::ID || game.title == vi_builds::TITLE) {
+        return Some(GTA_VI);
+    }
+    achievement_lists::source_of(game)
+}
+
 pub fn map_of(appid: u32) -> u32 {
     SAME.iter().find(|(id, _)| *id == appid).map_or(appid, |(_, map)| *map)
 }
@@ -291,7 +310,7 @@ fn view(appid: u32, file: File, found: &Found) -> MapView {
         credit: file.credit,
         note: file.note.map(Text::read),
         plans: file.plans.into_iter().map(|p| PlanView { image: crate::map_images::url(map, &p.key).unwrap_or_default(), key: p.key, name: p.name.read(), width: p.width, height: p.height }).collect(),
-        categories: file.categories.into_iter().map(|c| CategoryView { key: c.key, name: c.name.read() }).collect(),
+        categories: file.categories.into_iter().map(|c| CategoryView { key: c.key, name: c.name.read(), start: c.start }).collect(),
         links,
         zones: file.zones.into_iter().map(|(key, z)| ZoneView { plan: plan_of(&key), key, name: z.name.read(), at: z.at }).collect(),
         points: file
@@ -480,6 +499,16 @@ mod tests {
             let file = file_of(*other).unwrap_or_else(|| panic!("{other}"));
             assert_eq!(view(*other, file, &Found::new()).appid, *map, "l'image est celle du jeu d'origine");
         }
+    }
+
+    #[test]
+    fn gta_vi_a_sa_carte_sans_appid_steam() {
+        let game = |platform, id: &str, title: &str| Game::new(platform, id, title, crate::library::Launch::Exec { path: "jeu.exe".into(), args: Vec::new() });
+        assert_eq!(source_of(&game(Platform::Other, vi_builds::ID, "Autre nom")), Some(GTA_VI));
+        assert_eq!(source_of(&game(Platform::Other, "abc", vi_builds::TITLE)), Some(GTA_VI), "ajouté à la main");
+        assert_ne!(source_of(&game(Platform::Other, "abc", "Un autre jeu")), Some(GTA_VI));
+        let v = view(GTA_VI, file_of(GTA_VI).unwrap(), &Found::new());
+        assert!(v.links.is_empty() && v.categories.iter().any(|c| c.start) && v.categories.iter().any(|c| !c.start));
     }
 
     #[test]

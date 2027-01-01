@@ -78,6 +78,7 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 | `39510.json` | Gothic II: Gold Edition | © Piranha Bytes, THQ Nordic | [Alex-Folts/Gothic2.Map](https://github.com/Alex-Folts/Gothic2.Map) | GPL-3.0, Alex-Folts |
 | `1546970.json` | Grand Theft Auto III | © Rockstar Games | [jeanropke/GTA3Map](https://github.com/jeanropke/GTA3Map) | domaine public (Unlicense) |
 | `271590.json` | Grand Theft Auto V | © Rockstar Games | [rootBrz/collectibles-on-map-gta-5](https://github.com/rootBrz/collectibles-on-map-gta-5) | LGPL-2.1, rootBrz |
+| `6.json` | Grand Theft Auto VI | © Rockstar Games. Open GTA 6 Map, CC BY 4.0 | [bigFloofster/CompletionistVI](https://github.com/bigFloofster/CompletionistVI) | MIT, `Copyright (c) 2026 bigFloofster` ; quelques places de [GTAVIMap](https://jeanropke.github.io/GTAVIMap/) (jeanropke, réutilisation permise) et de [Map Blips](https://github.com/C1yHAX/map-blibs) (MIT, `Copyright (c) 2026 C1yHAX`), reprises par ce projet ; fond de carte d’[Open GTA 6 Map](https://github.com/fbritoferreira/gta6), fbritoferreira, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), recadré et réduit par Ludex |
 | `1547000.json` | Grand Theft Auto: San Andreas | © Rockstar Games | [Flentric/SA.MapCollectibles](https://github.com/Flentric/SA.MapCollectibles) | MIT, `Copyright (c) 2026 Flentric` |
 | `1546990.json` | Grand Theft Auto: Vice City | © Rockstar Games | [Kryen112/GTAVC_AP_Poptracker](https://github.com/Kryen112/GTAVC_AP_Poptracker) | MIT, `Copyright (c) 2026 Kryen (Kryen112)` |
 | `2661300.json` | Grounded 2 | © Microsoft, Obsidian Entertainment, Eidos-Montréal | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps) | GPL-3.0, HYPExMon5ter |
@@ -108,6 +109,7 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 | `1799840.json` | Queen’s Domain | © Freshly Baked Games, Future Friends Games | [culk/queens-domain-poptracker-pack](https://github.com/culk/queens-domain-poptracker-pack) | MIT, `Copyright (c) 2026 culk` |
 | `400910.json` | Rabi-Ribi | © CreSpirit, GemaYue, Sekai Project | [lurch9229/rabi-ribi-tracker](https://github.com/lurch9229/rabi-ribi-tracker) | MIT, `Copyright (c) 2024 lurch9229` |
 | `312520.json` | Rain World | © Videocult | [antonenkoo/rain-world-map](https://github.com/antonenkoo/rain-world-map) | domaine public (CC0-1.0) |
+| `1203630.json` | Record of Lodoss War: Deedlit in Wonder Labyrinth | © Ryo Mizuno, Group SNE, KADOKAWA, Team Ladybug, WSS playground | [Lakifume/Ladybug-Randomizer](https://github.com/Lakifume/Ladybug-Randomizer) | MIT, `Copyright (c) 2023 Lakifume` |
 | `1174180.json` | Red Dead Redemption 2 | © Rockstar Games | [jeanropke/RDOMap](https://github.com/jeanropke/RDOMap) | domaine public (Unlicense) |
 | `4249100.json` | Resident Evil (1996) | © Capcom | [eggu/resident-evil-annotated-map](https://github.com/eggu/resident-evil-annotated-map) | MIT, `Copyright (c) 2026 Kurt Seong` |
 | `304240.json` | Resident Evil (HD Remaster) | © Capcom | [eggu/resident-evil-hd-annotated-map](https://github.com/eggu/resident-evil-hd-annotated-map) | MIT, `Copyright (c) 2026 Kurt Seong` |
@@ -133,6 +135,7 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 | `305620.json` | The Long Dark | © Hinterland Studio Inc. | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps) | GPL-3.0, HYPExMon5ter |
 | `1284190.json` | The Planet Crafter | © Miju Games | [fingerskier/PlanetCrafterMap](https://github.com/fingerskier/PlanetCrafterMap) | Apache-2.0, fingerskier, texte dans `LICENCE-APACHE-2.0.txt` |
 | `1307580.json` | TOEM | © Something We Made, popagenda | [culk/toem-poptracker-pack](https://github.com/culk/toem-poptracker-pack) | MIT, `Copyright (c) 2026 culk` |
+| `851100.json` | Touhou Luna Nights | © Team Shanghai Alice, Team Ladybug, Why So Serious? | [Lakifume/Ladybug-Randomizer](https://github.com/Lakifume/Ladybug-Randomizer) | MIT, `Copyright (c) 2023 Lakifume` |
 | `405830.json` | Turok 2: Seeds of Evil | © Nightdive Studios, Universal Studios | [chikakoo/Turok-2-Poptracker](https://github.com/chikakoo/Turok-2-Poptracker) | MIT, `Copyright (c) 2026 chikakoo` |
 | `2107550.json` | Valley Peaks | © Tub Club | [Omeletil/ValleyPeaksInteractiveMap](https://github.com/Omeletil/ValleyPeaksInteractiveMap) | GPL-3.0, Omeletil |
 | `1005450.json` | Vision Soft Reset | © Seafloor Games | [kumquat-ir/vsr-tracker](https://github.com/kumquat-ir/vsr-tracker) | MIT, `Copyright (c) 2026 hellfall` |

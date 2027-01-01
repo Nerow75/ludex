@@ -110,7 +110,7 @@ export function kindOf(map: GameMap, point: MapPoint): string | null {
   return map.categories.find((c) => c.key === point.category)?.name ?? null;
 }
 
-/** Sortes d'objets montrées à l'ouverture : celles d'un succès, sinon toutes ; un choix gardé l'emporte. */
+/** Sortes d'objets montrées à l'ouverture : celles d'un succès, sinon celles que la carte met en avant, sinon toutes ; un choix gardé l'emporte. */
 export function startCategories(map: GameMap, kept: string | null): Set<string> {
   const keys = map.categories.map((c) => c.key);
   try {
@@ -120,7 +120,9 @@ export function startCategories(map: GameMap, kept: string | null): Set<string> 
     // Choix illisible : celui de départ.
   }
   const linked = map.links.map((l) => l.category);
-  return new Set(linked.length > 0 ? linked : keys);
+  if (linked.length > 0) return new Set(linked);
+  const first = map.categories.filter((c) => c.start).map((c) => c.key);
+  return new Set(first.length > 0 ? first : keys);
 }
 
 /** Objets demandés par un succès, qui peut viser plusieurs sortes, une seule zone ou un seul objet. */
