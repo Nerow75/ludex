@@ -1,7 +1,7 @@
 {
   "appid": 2417610,
-  "game": "Metal Gear Solid Delta: Snake Eater",
-  "checked": "2026-12-27",
+  "game": "METAL GEAR SOLID Δ: SNAKE EATER",
+  "checked": "2027-01-01",
   "hidden": {
     "ACHIEVEMENT_2": {"fr": "Regard revolver", "en": "Young Gun"},
     "ACHIEVEMENT_3": {"fr": "C'était peine perdue", "en": "Pain Relief"},
@@ -20,6 +20,91 @@
   },
   "tips": [
     {
+      "achievement": "ACHIEVEMENT_3",
+      "tip": {"fr": "Plonge dès qu'il attaque : sous l'eau, il te perd de vue. Ressors hors de son regard et tire.", "en": "Dive as soon as he attacks: underwater, he loses track of you. Surface out of his sight and shoot."},
+      "spoiler": {"fr": "Ses frelons lui font une armure : un coup de fusil à pompe les disperse.", "en": "His hornets form armor around him: a shotgun blast scatters them."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metal-gear-solid-delta-how-to-beat-the-pain"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/metal-gear-solid-delta-snake-eater-guide-quickest-ways-to-defeat-all-bosses"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/546907/article/metal-gear-solid-delta-snake-eater-the-pain-boss-fight-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_4",
+      "tip": {"fr": "Soigne d'abord la blessure reçue dans la scène. Les lunettes thermiques aident beaucoup à le suivre.", "en": "First treat the wound you take in the cutscene. Thermal goggles help a lot to track him."},
+      "spoiler": {"fr": "Pose par terre de la nourriture pourrie ou empoisonnée : il descend la manger et tombe malade.", "en": "Drop rotten or poisoned food on the ground: he comes down to eat it and gets sick."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metal-gear-solid-delta-how-to-beat-the-fear"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/546908/article/metal-gear-solid-delta-snake-eater-the-fear-boss-fight-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/metal-gear-solid-delta-snake-eater-guide-quickest-ways-to-defeat-all-bosses"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_5",
+      "tip": {"fr": "C'est un duel à distance. Guette le reflet de sa lunette, et ouvre la carte : des cercles y montrent ses cachettes possibles.", "en": "It is a long-range duel. Watch for the glint of his scope, and open the map: circles show where he may hide."},
+      "spoiler": {"fr": "Quand il s'enfuit, les lunettes thermiques révèlent ses traces de pas.", "en": "When he runs away, thermal goggles reveal his footprints."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metal-gear-solid-delta-how-to-beat-the-end"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/546910/article/metal-gear-solid-delta-snake-eater-the-end-boss-fight-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_6",
+      "tip": {"fr": "Reste loin de lui et tire au fusil de précision. Quand il fonce, pars dans un autre couloir.", "en": "Stay far from him and use a sniper rifle. When he charges, move to another corridor."},
+      "spoiler": {"fr": "Des tuyaux d'eau courent en haut des murs : tire dessus pour éteindre les flammes.", "en": "Water pipes run along the top of the walls: shoot them to put out the flames."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metal-gear-solid-delta-how-to-beat-the-fury"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/546912/article/metal-gear-solid-delta-snake-eater-the-fury-boss-fight-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/metal-gear-solid-delta-snake-eater-guide-quickest-ways-to-defeat-all-bosses"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_7",
+      "tip": {"fr": "Moins tu as tué de monde avant, plus ce passage est court.", "en": "The fewer people you killed before, the shorter this part is."},
+      "spoiler": {"fr": "Il n'y a rien à abattre : remonte la rivière. À l'arrivée, Snake meurt ; choisis alors la pilule qui le ramène à la vie.", "en": "There is nothing to shoot: walk up the river. When you arrive, Snake dies; then pick the Revival Pill."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metal-gear-solid-delta-how-to-beat-the-sorrow"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/546911/article/metal-gear-solid-delta-snake-eater-the-sorrow-boss-fight-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-beat-the-sorrow-in-metal-gear-solid-delta/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_8",
+      "tip": {"fr": "Tu n'as que cinq minutes. Range ton arme et combats au corps à corps.", "en": "You only have five minutes. Put your gun away and fight hand to hand."},
+      "spoiler": {"fr": "Son champ électrique renvoie les balles. Projette-le au sol quand il te charge, puis tire tant qu'il est à terre.", "en": "His electric field deflects bullets. Slam him when he charges, then shoot while he is down."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metal-gear-solid-delta-how-to-beat-volgin"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/546913/article/metal-gear-solid-delta-snake-eater-volgin-boss-fight-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_9",
+      "tip": {"fr": "Vise les chenilles au lance-roquettes : l'engin s'arrête, et tu peux toucher son point faible à l'arrière.", "en": "Hit the treads with the rocket launcher: the machine stops, and you can strike its weak point at the back."},
+      "spoiler": {"fr": "Dans la seconde partie, le pilote sort sur le toit : c'est lui qu'il faut viser.", "en": "In the second part, the pilot climbs onto the roof: he is the one to aim at."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/546914/article/metal-gear-solid-delta-snake-eater-shagohod-boss-fight-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/metal-gear-solid-delta-snake-eater-guide-quickest-ways-to-defeat-all-bosses"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_10",
+      "tip": {"fr": "Mets ton meilleur camouflage, rampe, et tire seulement quand tu n'es pas repéré.", "en": "Wear your best camouflage, crawl, and shoot only while unseen."},
+      "spoiler": {"fr": "Quand elle te charge, range ton arme : sinon elle te la prend et la démonte.", "en": "When she charges you, put your weapon away: otherwise she takes it from you and strips it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metal-gear-solid-delta-how-to-beat-the-boss"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/metal-gear-solid-delta-snake-eater-guide-quickest-ways-to-defeat-all-bosses"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/546918/article/metal-gear-solid-delta-snake-eater-the-final-boss-fight-guide-how-to-beat-the-boss/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_13",
+      "tip": {"fr": "Arrive dans son dos sans bruit, puis pointe ton arme sur lui de tout près.", "en": "Come up behind them quietly, then point your gun at them from very close."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metal-gear-solid-delta-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/you-snooze-you-lose-a-good-man-is-hard-to-find-trophy-achievement-guide-metal-gear-solid-delta-snake-eater/"}
+      ]
+    },
+    {
       "achievement": "ACHIEVEMENT_15",
       "missable": true,
       "tip": {"fr": "Ne passe pas les scènes de fin : au bon moment, tu peux regarder autour de toi. Garde une sauvegarde avant le dernier combat.", "en": "Don't skip the closing scenes: at the right moment you can look around. Keep a save before the last fight."},
@@ -27,6 +112,31 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metal-gear-solid-delta-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/ocelot-always-gets-his-man-trophy-achievement-guide-metal-gear-solid-3-delta/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_16",
+      "tip": {"fr": "Il y en a un dans la toute première zone du jeu.", "en": "There is one in the very first area of the game."},
+      "spoiler": {"fr": "À Dremuchij South, près de l'endroit où tu récupères ton sac.", "en": "In Dremuchij South, near where you get your backpack back."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metal-gear-solid-delta-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-64-kerotan-frog-locations-in-metal-gear-solid-delta/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_17",
+      "tip": {"fr": "Il y en a un dans la toute première zone du jeu. Il est mieux caché qu'un Kerotan.", "en": "There is one in the very first area of the game. It is better hidden than a Kerotan."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metal-gear-solid-delta-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-64-kerotan-frog-locations-in-metal-gear-solid-delta/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_18",
+      "tip": {"fr": "Ouvre le menu des soins, fais tourner Snake sur lui-même 20 à 30 secondes, puis reviens au jeu.", "en": "Open the Cure menu, spin Snake around for 20 to 30 seconds, then go back to the game."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metal-gear-solid-delta-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/escaping-the-prison-in-metal-gear-solid-delta-snake-eater/"}
       ]
     },
     {
@@ -39,12 +149,29 @@
       ]
     },
     {
+      "achievement": "ACHIEVEMENT_23",
+      "tip": {"fr": "Porte une tenue assortie au terrain, puis allonge-toi dans l'herbe.", "en": "Wear a uniform that matches the ground, then lie down in the grass."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metal-gear-solid-delta-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/you-snooze-you-lose-a-good-man-is-hard-to-find-trophy-achievement-guide-metal-gear-solid-delta-snake-eater/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/metal-gear-solid-delta-snake-eater-guide-15-useful-tips-and-tricks"}
+      ]
+    },
+    {
       "achievement": "ACHIEVEMENT_24",
       "tip": {"fr": "Le moment arrive tôt dans le jeu, dès la mission d'ouverture. Sauvegarde avant : la partie s'arrête aussitôt.", "en": "The moment comes early, during the opening mission. Save first: the game ends right there."},
       "spoiler": {"fr": "Juste après la scène où tu trouves Sokolov, Ocelot est au sol, assommé. Dès que tu reprends la main, tire-lui dessus avec une arme mortelle.", "en": "Right after the scene where you find Sokolov, Ocelot lies unconscious. As soon as you regain control, shoot him with a lethal weapon."},
       "sources": [
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-complete-time-paradox-trophy-achievement-in-metal-gear-solid-3-delta/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/546904/article/metal-gear-solid-delta-snake-eater-how-to-create-a-time-paradox/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_25",
+      "tip": {"fr": "Endors un serpent venimeux, ramasse-le, puis équipe-le comme une arme et lance-le sur un garde.", "en": "Tranquilize a venomous snake, pick it up, then equip it like a weapon and throw it at a guard."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metal-gear-solid-delta-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/metal-gear-solid-delta-snake-eater-guide-15-useful-tips-and-tricks"}
       ]
     },
     {
@@ -64,6 +191,34 @@
       ]
     },
     {
+      "achievement": "ACHIEVEMENT_29",
+      "tip": {"fr": "Cherche une ruche accrochée à un arbre, attends qu'un ennemi soit tout près, puis tire dessus.", "en": "Look for a beehive hanging from a tree, wait until an enemy is close to it, then shoot it."},
+      "spoiler": {"fr": "Le duel de tir au-dessus du ravin s'y prête aussi : des ruches pendent près de ton adversaire.", "en": "The gunfight across the ravine works too: hives hang near your opponent."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metal-gear-solid-delta-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/546915/article/metal-gear-solid-delta-snake-eater-revolver-ocelot-boss-fight-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/metal-gear-solid-delta-snake-eater-guide-quickest-ways-to-defeat-all-bosses"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_30",
+      "tip": {"fr": "Tu trouves les deux au même endroit, pendant la mission principale : l'explosif et la réserve à faire sauter.", "en": "You find both in the same place during the main mission: the explosive and the storehouse to blow up."},
+      "spoiler": {"fr": "À Bolshaya Past Base : le TNT est dans le bâtiment nord-est, la réserve de nourriture au nord du bâtiment central.", "en": "In Bolshaya Past Base: the TNT is in the northeast building, the food store is north of the central building."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metal-gear-solid-delta-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-weapon-gear-locations-in-metal-gear-solid-delta-snake-eater/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/metal-gear-solid-delta-snake-eater-guide-how-to-find-all-items-and-their-locations"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_31",
+      "tip": {"fr": "Tu as cette pilule dès le départ. Prends ensuite l'autre, celle qui réanime, sinon la partie s'arrête là.", "en": "You carry this pill from the start. Then take the other one, the Revival Pill, or your game stops there."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metal-gear-solid-delta-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/metal-gear-solid-delta-snake-eater-guide-how-to-find-all-items-and-their-locations"}
+      ]
+    },
+    {
       "achievement": "ACHIEVEMENT_32",
       "missable": true,
       "tip": {"fr": "Une seule occasion par partie, pendant son combat. Approche-le par derrière à pas lents, puis braque-le.", "en": "One chance per playthrough, during his fight. Walk up slowly behind him, then hold him up."},
@@ -71,6 +226,26 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metal-gear-solid-delta-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/you-snooze-you-lose-a-good-man-is-hard-to-find-trophy-achievement-guide-metal-gear-solid-delta-snake-eater/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_33",
+      "missable": true,
+      "tip": {"fr": "Tu n'auras que quelques secondes. Trouve d'abord un fusil de précision et fais une sauvegarde juste avant.", "en": "You will only have a few seconds. Find a sniper rifle first and save just before."},
+      "spoiler": {"fr": "Prends le fusil SVD dans la réserve de Ponizovje West. Puis, devant l'entrepôt de Ponizovje, tire dès que la scène du fauteuil roulant se termine.", "en": "Take the SVD rifle from the storeroom in Ponizovje West. Then, outside the Ponizovje Warehouse, shoot as soon as the wheelchair scene stops."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/546909/article/metal-gear-solid-delta-snake-eater-how-to-skip-the-end-boss-fight/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-kill-the-end-early-sniper-location-in-metal-gear-solid-delta-snake-eater/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/metal-gear-solid-delta-snake-eater-guide-quickest-ways-to-defeat-all-bosses"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_34",
+      "tip": {"fr": "On te donne cette tenue pendant l'histoire. Mets-la, puis roule-toi dans la boue.", "en": "You are given this uniform during the story. Put it on, then roll in the mud."},
+      "spoiler": {"fr": "C'est EVA qui te la remet, à Rassvet.", "en": "EVA hands it to you, in Rassvet."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metal-gear-solid-delta-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/546916/article/metal-gear-solid-delta-snake-eater-all-camo-and-face-paint-locations/"}
       ]
     },
     {
@@ -84,11 +259,54 @@
       ]
     },
     {
+      "achievement": "ACHIEVEMENT_39",
+      "tip": {"fr": "Ni les lunettes thermiques ni le détecteur ne le montrent. Pose plusieurs pièges à souris, quitte la zone, puis reviens voir.", "en": "Neither the thermal goggles nor the detector show it. Set several mousetraps, leave the area, then come back to check."},
+      "spoiler": {"fr": "Essaie à Graniny Gorki South, du côté de l'entrepôt de Ponizovje. Rien dans les pièges ? Recharge ta sauvegarde.", "en": "Try Graniny Gorki South, on the Ponizovje Warehouse side. Nothing in the traps? Reload your save."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/549842/article/metal-gear-solid-delta-snake-eater-how-to-capture-the-tsuchinoko/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/tsuchinoko-location-and-how-to-catch-in-metal-gear-solid-delta-snake-eater/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_40",
+      "tip": {"fr": "Chaque zone en cache au moins un. Un coup de couteau ou une balle suffit.", "en": "Every area hides at least one. One knife hit or one bullet is enough."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metal-gear-solid-delta-all-kerotans-locations"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/metal-gear-solid-delta-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_41",
+      "tip": {"fr": "Chaque zone en cache au moins un, souvent mieux caché qu'un Kerotan. Un coup de couteau ou une balle suffit.", "en": "Every area hides at least one, often better hidden than a Kerotan. One knife hit or one bullet is enough."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metal-gear-solid-delta-all-ga-kos-locations"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/metal-gear-solid-delta-trophy-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-64-kerotan-frog-locations-in-metal-gear-solid-delta/"}
+      ]
+    },
+    {
       "achievement": "ACHIEVEMENT_43",
       "tip": {"fr": "Les boss comptent aussi : tout doit se faire sans tuer. En Très facile, le pistolet EZ endort tout le monde et rend la partie bien plus simple.", "en": "Bosses count too: everything must be non-lethal. On Very Easy, the EZ Gun knocks everyone out and makes the run far simpler."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metal-gear-solid-delta-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-peace-walker-trophy-by-not-killing-anyone-in-mgs-delta-snake-eater/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_44",
+      "tip": {"fr": "Ramasser ne suffit pas : il faut manger chaque aliment. Ce qui manque peut se compléter dans une autre partie.", "en": "Picking it up is not enough: you must eat every item. You can complete the rest in another playthrough."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metal-gear-solid-delta-all-food-collection-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/550348/article/metal-gear-solid-delta-snake-eater-how-to-find-all-plants-and-animals-gastronome-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_45",
+      "tip": {"fr": "Plusieurs tenues récompensent un boss battu sans le tuer : vide sa barre d'endurance, pas sa vie. Finir le jeu en débloque d'autres.", "en": "Several uniforms reward a boss beaten without killing: drain the stamina bar, not the health bar. Finishing the game unlocks more."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metal-gear-solid-delta-all-uniforms-and-how-to-get-them"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/546916/article/metal-gear-solid-delta-snake-eater-all-camo-and-face-paint-locations/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/metal-gear-solid-delta-snake-eater-guide-how-to-unlock-all-camos"}
       ]
     },
     {

@@ -34,6 +34,34 @@
   },
   "tips": [
     {
+      "achievement": "ACH_4",
+      "tip": {"fr": "Les bonnes valeurs sont les mêmes à chaque partie. Ne réponds pas au hasard : une erreur te coûte de la santé.", "en": "The right values are the same in every run. Do not guess: a mistake costs you health."},
+      "spoiler": {"fr": "Tension 70/40, pouls 162, oxygène 80 %. Porte des radios 7103. Crâne : 3, 7, 1. Poitrine : 7, 3, 1,2. Salle des archives 2605. Perfusions : Dextracylate 15, Tensobromide 8, Hydroxalene 7. Puis appelle le 5353 pour ouvrir la réserve du sous-sol.", "en": "Blood pressure 70/40, pulse 162, oxygen 80%. X-ray door 7103. Skull: 3, 7, 1. Chest: 7, 3, 1.2. Records room 2605. Pumps: Dextracylate 15, Tensobromide 8, Hydroxalene 7. Then call 5353 to open the basement storage."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/silent-hill-townfall-the-patient-puzzle-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/silent-hill-townfall-surgery-puzzle-solution-the-patient/"}
+      ]
+    },
+    {
+      "achievement": "ACH_5",
+      "tip": {"fr": "Prends la carte des lieux dès le départ : il y a beaucoup de pièces à relier entre elles.", "en": "Take the map of the area right at the start: there are many rooms to link together."},
+      "spoiler": {"fr": "Cinq poches de sang : Alan Duncan et Lesley Greer ouvrent les deux portes, les trois autres vont au mur. Sur le cadran final, relie H.M., T.F. et S.W. au centre. Le grand monstre est invincible : évite-le.", "en": "Five blood bags: Alan Duncan and Lesley Greer open the two doors, the other three go on the wall. On the final dial, connect H.M., T.F. and S.W. to the centre. The large monster cannot be killed: avoid it."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/silent-hill-townfall-ordell-transfusion-door-puzzle/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/silent-hill-townfall-blood-transfusion-puzzle/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/silent-hill-townfall-blood-door-puzzle-solution-transfusion-door/"}
+      ]
+    },
+    {
+      "achievement": "ACH_6",
+      "tip": {"fr": "Tout se joue dans des casiers à code. Les codes ne changent pas d'une partie à l'autre.", "en": "It all comes down to lockers with codes. The codes are the same in every run."},
+      "spoiler": {"fr": "Trois pièces mécaniques, dans les casiers CEG : 17 (code 575), 94 (code 490) et 204 (code 971). Assemble-les dans l'inventaire, puis ouvre la grille d'Atlas Way.", "en": "Three mechanical parts, in the CEG lockers: 17 (code 575), 94 (code 490) and 204 (code 971). Combine them in your inventory, then open the Atlas Way gate."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/silent-hill-townfall-ceg-security-room-code/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/silent-hill-townfall-all-ceg-employee-locker-codes/"}
+      ]
+    },
+    {
       "achievement": "ACH_10",
       "tip": {"fr": "La difficulté ne compte pas : choisis la plus facile. Profites-en pour viser l'une des deux fins réservées à la Nouvelle partie +.", "en": "Difficulty does not matter: pick the easiest one. Use the run to aim for one of the two endings reserved for New Game Plus."},
       "sources": [
@@ -110,11 +138,47 @@
       ]
     },
     {
+      "achievement": "ACH_22",
+      "tip": {"fr": "Impossible dans une première partie.", "en": "Not possible in a first run."},
+      "spoiler": {"fr": "Obtiens d'abord la fin aux trois livres étranges, puis lance une Nouvelle partie +. Ses munitions sont infinies.", "en": "First get the ending with the three strange books, then start a New Game Plus. It has unlimited ammo."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/silent-hill-townfall-flare-gun-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-get-the-pistol-3000-in-silent-hill-townfall/"}
+      ]
+    },
+    {
+      "achievement": "ACH_23",
+      "tip": {"fr": "Impossible dans une première partie.", "en": "Not possible in a first run."},
+      "spoiler": {"fr": "Elle n'existe qu'en Nouvelle partie +, et se trouve dès le début.", "en": "It only exists in New Game Plus, and can be found early on."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/silent-hill-townfall-flare-gun-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/silent-hill-townfall-how-to-get-the-axe-in-new-game-plus/"}
+      ]
+    },
+    {
       "achievement": "ACH_24",
       "tip": {"fr": "Combine dès que tu peux : remplir une poche de perfusion vide compte déjà comme un objet créé.", "en": "Combine items whenever you can: filling an empty IV bag already counts as a created item."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/silent-hill-townfall-how-to-unlock-every-trophy-and-achievement/"},
         {"name": "S4G", "url": "https://space4games.com/en/games-en/silent-hill-townfall-tips-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_25",
+      "tip": {"fr": "Fais une liste et coche au fur et à mesure : tout doit tenir dans une seule partie.", "en": "Keep a list and tick it off as you go: it all has to happen in one run."},
+      "spoiler": {"fr": "L'arme la plus facile à oublier est le pistolet de détresse, à Clara Woods : casier CEG 75, code 184. Ses munitions sont rares.", "en": "The easiest weapon to miss is the flare gun, in Clara Woods: CEG locker 75, code 184. Its ammo is scarce."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/silent-hill-townfall-flare-gun-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/flare-gun-location-in-silent-hill-townfall-locker-75-code/"}
+      ]
+    },
+    {
+      "achievement": "ACH_27",
+      "tip": {"fr": "L'arme à utiliser n'est pas sur le chemin obligatoire : fouille bien.", "en": "The weapon you need is not on the mandatory path, so search well."},
+      "spoiler": {"fr": "Le pistolet de détresse est à Clara Woods, dans le casier CEG 75, code 184. Ses munitions sont rares.", "en": "The flare gun is in Clara Woods, in CEG locker 75, code 184. Its ammo is scarce."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/silent-hill-townfall-flare-gun-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/flare-gun-location-in-silent-hill-townfall-locker-75-code/"}
       ]
     },
     {

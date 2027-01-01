@@ -1,7 +1,7 @@
 {
   "appid": 3681010,
   "game": "Nioh 3",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "ACH_004": {"fr": "Voyage dans le temps", "en": "Wanderer in Time"},
     "ACH_005": {"fr": "Miroir guide", "en": "Guiding Mirror"},
@@ -54,6 +54,14 @@
       ]
     },
     {
+      "achievement": "ACH_015",
+      "tip": {"fr": "Attends qu'un ennemi brille en rouge : c'est l'attaque que cette parade annule. Déclenche-la dès que la lueur apparaît.", "en": "Wait for an enemy to glow red: that is the attack this counter cancels. Trigger it as soon as the glow appears."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/nioh-3-deflect-burst-break-and-ninja-parry-skills-explained/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/nioh-3-boss-guide-yamagata-masakage/"}
+      ]
+    },
+    {
       "achievement": "ACH_018",
       "tip": {"fr": "Rien de ratable : tu peux toujours revenir finir plus tard.", "en": "Nothing you can miss: you can always come back and finish later."},
       "sources": [
@@ -67,6 +75,25 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/every-nioh-3-trophy-and-achievement-full-list-with-unlock-conditions/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/nioh-3-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_020",
+      "tip": {"fr": "Les maîtres sont des adversaires humains, affrontés en duel, dispersés sur les grandes cartes. Aucun n'est ratable.", "en": "Masters are human opponents fought in duels, scattered across the big maps. None can be missed."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/nioh-3-all-master-locations"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/nioh-3-all-masters-locations"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-nioh-3-trophy-and-achievement-full-list-with-unlock-conditions/"}
+      ]
+    },
+    {
+      "achievement": "ACH_021",
+      "tip": {"fr": "Il y en a 13, et aucun n'est ratable.", "en": "There are 13, and none can be missed."},
+      "spoiler": {"fr": "Quatre sur la première grande carte, quatre à l'époque Heian et cinq au Bakumatsu.", "en": "Four on the first big map, four in the Heian era and five in Bakumatsu."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/nioh-3-all-master-locations"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/nioh-3-all-masters-locations"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-nioh-3-trophy-and-achievement-full-list-with-unlock-conditions/"}
       ]
     },
     {
@@ -102,11 +129,38 @@
       ]
     },
     {
+      "achievement": "ACH_026",
+      "tip": {"fr": "Regarde en l'air : il flotte dans le ciel. Fais-le tomber avec une arme à distance, puis caresse-le.", "en": "Look up: it floats in the sky. Bring it down with a ranged weapon, then pet it."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/nioh-3-all-chijiko-locations"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/nioh-3-all-chijiko-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-chijiko-locations-nioh-3/"}
+      ]
+    },
+    {
+      "achievement": "ACH_027",
+      "tip": {"fr": "Ils flottent en hauteur, garde toujours des munitions pour les faire tomber. Aucun n'est ratable.", "en": "They float high up, so always keep ammo to bring them down. None can be missed."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/nioh-3-all-chijiko-locations"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/nioh-3-all-chijiko-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-chijiko-locations-nioh-3/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-nioh-3-trophy-and-achievement-full-list-with-unlock-conditions/"}
+      ]
+    },
+    {
       "achievement": "ACH_029",
       "tip": {"fr": "Pas besoin de jouer en ligne : les acolytes et les alliés du jeu comptent aussi.", "en": "No need to play online: Acolytes and in-game allies count too."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/every-nioh-3-trophy-and-achievement-full-list-with-unlock-conditions/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/nioh-3-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_030",
+      "tip": {"fr": "Caresse un Sunekosuri, suis-le jusqu'à ce qu'il s'arrête et caresse-le encore : il te laisse un pompon. Porte-le ensuite au grand Sunekosuri de la Faille éternelle.", "en": "Pet a Scampuss, follow it until it stops and pet it again: it leaves you a furball. Then take it to the large Scampuss in the Eternal Rift."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/nioh-3-all-scampuss-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-scampuss-locations-nioh-3/"}
       ]
     },
     {
@@ -118,11 +172,65 @@
       ]
     },
     {
+      "achievement": "ACH_033",
+      "tip": {"fr": "Il y en a 92. Cherche sur les toits, dans les puits et au fond des camps ennemis. Aucun n'est ratable.", "en": "There are 92. Look on rooftops, in wells and deep inside enemy camps. None can be missed."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/nioh-3-all-kodama-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-kodama-locations-in-nioh-3/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-nioh-3-trophy-and-achievement-full-list-with-unlock-conditions/"}
+      ]
+    },
+    {
+      "achievement": "ACH_034",
+      "tip": {"fr": "Il y a 20 autels en tout. Si une statue n'a plus sa tête, elle est à retrouver dans les environs. Aucun n'est ratable.", "en": "There are 20 shrines in total. If a statue has lost its head, find it nearby. None can be missed."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/nioh-3-all-six-jizo-locations"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/nioh-3-all-six-jizo-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-jizo-statue-locations-nioh-3/"}
+      ]
+    },
+    {
+      "achievement": "ACH_035",
+      "tip": {"fr": "Il y en a 16. Une caresse le fait fuir : suis-le jusqu'au bout de sa course, puis caresse-le de nouveau pour qu'il compte.", "en": "There are 16. Petting one makes it run: follow it to the end of its path, then pet it again so it counts."},
+      "spoiler": {"fr": "Huit sur la première grande carte, trois à l'époque Heian et cinq au Bakumatsu.", "en": "Eight on the first big map, three in the Heian era and five in Bakumatsu."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/nioh-3-all-scampuss-locations"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/nioh-3-all-scampusses-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-scampuss-locations-nioh-3/"}
+      ]
+    },
+    {
       "achievement": "ACH_037",
       "tip": {"fr": "Rien de ratable : tu peux toujours revenir finir plus tard.", "en": "Nothing you can miss: you can always come back and finish later."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/every-nioh-3-trophy-and-achievement-full-list-with-unlock-conditions/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/nioh-3-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_038",
+      "tip": {"fr": "Une base n'est prise que lorsque tous les ennemis à l'intérieur sont vaincus : fouille aussi les bâtiments.", "en": "A base is only captured once every enemy inside is beaten, so search the buildings too."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/nioh-3-all-enemy-base-locations"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/nioh-3-all-enemy-bases-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-enemy-base-locations-nioh-3/"}
+      ]
+    },
+    {
+      "achievement": "ACH_039",
+      "tip": {"fr": "Bats tous les ennemis de la petite arène, puis détruis le cristal rouge. Arrive avec tes soins au complet.", "en": "Beat every enemy in the small arena, then destroy the red crystal. Come with your healing full."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/nioh-3-all-lesser-crucible-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-lesser-crucible-locations-nioh-3/"}
+      ]
+    },
+    {
+      "achievement": "ACH_040",
+      "tip": {"fr": "Il y en a 23, et aucun n'est ratable. Après chaque combat, n'oublie pas de détruire le cristal rouge.", "en": "There are 23, and none can be missed. After each fight, remember to destroy the red crystal."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/nioh-3-all-lesser-crucible-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-lesser-crucible-locations-nioh-3/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-nioh-3-trophy-and-achievement-full-list-with-unlock-conditions/"}
       ]
     },
     {

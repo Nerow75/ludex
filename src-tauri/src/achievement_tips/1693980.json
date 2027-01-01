@@ -1,7 +1,7 @@
 {
   "appid": 1693980,
   "game": "Dead Space",
-  "checked": "2026-12-28",
+  "checked": "2027-01-01",
   "hidden": {
     "ach38": {"fr": "Droit vers l’ennemi", "en": "Front Toward Enemy"},
     "ach39": {"fr": "Virtuose du Ze-Ball", "en": "Z-Baller"},
@@ -62,11 +62,82 @@
       ]
     },
     {
+      "achievement": "ach20",
+      "tip": {"fr": "C'est l'une des premières armes du jeu, tu auras tout le temps de finir.", "en": "It is one of the first weapons in the game, so you have plenty of time."},
+      "spoiler": {"fr": "Elle est au début de l'épisode 2, à la station de tram du secteur médical.", "en": "It is early in Chapter 2, at the medical tram station."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/433264/article/dead-space-remake-all-weapon-locations-full-arsenal-achievement/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-space-remake-guide-all-weapon-locations-guide"}
+      ]
+    },
+    {
+      "achievement": "ach21",
+      "tip": {"fr": "Tu trouves cette arme assez tôt, sur le chemin de l'histoire.", "en": "You find this weapon fairly early, on the story path."},
+      "spoiler": {"fr": "Épisode 3, dans le couloir qui mène à la réserve de carburant : un corps collé au mur la tient encore.", "en": "Chapter 3, in the hallway leading to Fuel Storage: a body stuck to the wall still holds it."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/433264/article/dead-space-remake-all-weapon-locations-full-arsenal-achievement/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-space-remake-guide-all-weapon-locations-guide"}
+      ]
+    },
+    {
+      "achievement": "ach22",
+      "tip": {"fr": "Tu trouves cette arme assez tôt dans l'aventure.", "en": "You find this weapon fairly early in the story."},
+      "spoiler": {"fr": "Épisode 3, à l'ingénierie : elle est par terre dans l'atelier des machines, à côté d'un corps.", "en": "Chapter 3, in Engineering: it lies on the floor of the Machine Shop, next to a body."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/433264/article/dead-space-remake-all-weapon-locations-full-arsenal-achievement/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-space-remake-guide-all-weapon-locations-guide"}
+      ]
+    },
+    {
+      "achievement": "ach23",
+      "tip": {"fr": "Cette arme est derrière une porte verrouillée à côté du chemin : il faut le niveau de sécurité 2.", "en": "This weapon is behind a locked door off the main path: you need security clearance level 2."},
+      "spoiler": {"fr": "Épisode 6, à l'hydroponie : elle est dans la pièce West Seedling Room A.", "en": "Chapter 6, in Hydroponics: it is in West Seedling Room A."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/433264/article/dead-space-remake-all-weapon-locations-full-arsenal-achievement/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-space-remake-guide-all-weapon-locations-guide"}
+      ]
+    },
+    {
+      "achievement": "ach24",
+      "tip": {"fr": "Facile à rater : cette arme est derrière une porte qui demande le niveau de sécurité 2.", "en": "Easy to miss: this weapon is behind a door that needs security clearance level 2."},
+      "spoiler": {"fr": "Épisode 5, de retour au secteur médical : elle est par terre dans la réserve Emergency Equipment Storage, près des urgences.", "en": "Chapter 5, back in Medical: it is on the floor of Emergency Equipment Storage, near the ER."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/433264/article/dead-space-remake-all-weapon-locations-full-arsenal-achievement/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-space-remake-guide-all-weapon-locations-guide"}
+      ]
+    },
+    {
+      "achievement": "ach25",
+      "tip": {"fr": "Facile à rater : cette arme est derrière une porte qui demande le niveau de sécurité 2.", "en": "Easy to miss: this weapon is behind a door that needs security clearance level 2."},
+      "spoiler": {"fr": "Épisode 4, en allant vers l'administration minière : ouvre la porte du Records Office, l'arme est par terre.", "en": "Chapter 4, on the way to Mining Administration: open the Records Office door, the weapon is on the floor."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/433264/article/dead-space-remake-all-weapon-locations-full-arsenal-achievement/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-space-remake-guide-all-weapon-locations-guide"}
+      ]
+    },
+    {
       "achievement": "ach26",
       "tip": {"fr": "Range toutes les autres armes au stockage : le jeu te donne alors surtout des munitions de cutter plasma.", "en": "Put every other weapon in storage: the game then mostly gives you Plasma Cutter ammo."},
       "sources": [
         {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-space-remake-guide-how-to-unlock-all-trophies-and-achievements"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/434815/article/dead-space-remake-how-to-manipulate-item-drops-get-ammo-you-want-earn-more-money-in-game/"}
+      ]
+    },
+    {
+      "achievement": "ach28",
+      "tip": {"fr": "Beaucoup se lancent tout seuls pendant l'histoire. D'autres ne se déclenchent que si tu prends ton temps : attends qu'on t'appelle avant de résoudre un problème.", "en": "Many play on their own during the story. Others only trigger if you take your time: wait to be called before solving a problem."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/433276/article/dead-space-remake-all-chapter-1-new-arrivals-log-locations/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-space-remake-guide-all-logs-locations-guide"}
+      ]
+    },
+    {
+      "achievement": "ach29",
+      "tip": {"fr": "Ramasse ceux qui traînent dans chaque pièce. Presque tous se rattrapent, mais quelques appels disparaissent si tu agis trop vite.", "en": "Pick up those lying in every room. Nearly all can be collected later, but a few calls are lost if you act too fast."},
+      "spoiler": {"fr": "Exemple dans l'épisode 1 : avec la stase en main, attends devant la porte déréglée que Daniels t'appelle avant de l'utiliser.", "en": "Example in Chapter 1: once you have Stasis, wait by the broken door for Daniels to call before you use it."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/433276/article/dead-space-remake-all-chapter-1-new-arrivals-log-locations/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-space-remake-guide-all-logs-locations-guide"}
       ]
     },
     {
@@ -80,11 +151,29 @@
       ]
     },
     {
+      "achievement": "ach33",
+      "tip": {"fr": "Abîme un membre sans le couper, puis tire dessus avec la télékinésie. Si tu frappes trop fort, il se détache et ne compte pas.", "en": "Damage a limb without cutting it off, then pull it with Kinesis. Hit too hard and it comes off without counting."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-space-remake-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/434829/article/dead-space-remake-how-to-unlock-the-wishbone-achievement-trophy/"}
+      ]
+    },
+    {
       "achievement": "ach34",
       "tip": {"fr": "Attrape une barre de métal avec la télékinésie et tire-la sur un ennemi.", "en": "Grab a metal bar with Kinesis and fire it at an enemy."},
       "sources": [
         {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-space-remake-guide-how-to-unlock-all-trophies-and-achievements"},
         {"name": "S4G", "url": "https://space4games.com/de/games/dead-space-remake-trophaeen/"}
+      ]
+    },
+    {
+      "achievement": "ach37",
+      "tip": {"fr": "Il faut aussi les 21 améliorations à installer sur les armes. Les composants à dépenser sont dans de petites boîtes accrochées aux murs : lève les yeux.", "en": "You also need the 21 upgrades to install on your weapons. The nodes you spend are in small boxes hanging on walls, so look up."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-space-remake-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/434212/article/dead-space-remake-power-nodes-explained-upgrade-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/434538/article/dead-space-remake-all-weapon-upgrades-built-to-order-achievement-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-space-remake-guide-all-nodes-locations-guide"}
       ]
     },
     {
@@ -124,6 +213,15 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/433250/article/dead-space-remake-you-are-not-authorized-full-clearance-side-mission-walkthrough-full-clearance-achievement-guide/"},
         {"name": "Stevivor", "url": "https://stevivor.com/guides/dead-space-full-clearance-guide-master-override-you-are-not-authorized/"}
+      ]
+    },
+    {
+      "achievement": "ach43",
+      "tip": {"fr": "Impossible à rater. Avant de commencer, ramasse tout ce qui flotte dans la salle et garde de quoi te soigner.", "en": "Cannot be missed. Before you start, grab everything floating in the room and keep some healing."},
+      "spoiler": {"fr": "Épisode 6. Esquive chaque tentacule sur le côté, puis tire sur sa partie jaune. Ensuite vise la gueule et renvoie ses projectiles avec la télékinésie. À la fin, l'air baisse vite : ne t'occupe que de la gueule.", "en": "Chapter 6. Strafe away from each tentacle, then shoot its yellow part. Next aim at the mouth and throw its projectiles back with Kinesis. At the end, air drops fast: focus on the mouth only."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/435899/article/dead-space-remake-how-to-beat-the-leviathan-boss-fight/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-beat-leviathan-dead-space-remake/"}
       ]
     },
     {

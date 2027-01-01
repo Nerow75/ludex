@@ -72,12 +72,39 @@
       ]
     },
     {
+      "achievement": "ACHIEVEMENT_008",
+      "tip": {"fr": "L'adversaire est rapide : ne frappe pas à l'aveugle, dévie ses coups pour vider son endurance.", "en": "This opponent is fast: do not swing blindly, deflect the hits to drain stamina."},
+      "spoiler": {"fr": "Garde l'arc Oni sous la main en seconde phase : une flèche au bon moment interrompt ses attaques. Ramasse vite les âmes qu'il laisse tomber.", "en": "Keep the Oni Bow ready in the second phase: a well-timed arrow interrupts his attacks. Quickly pick up the souls he drops."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-beat-burai-in-onimusha-way-of-the-sword/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-beat-burai-in-onimusha-way-of-the-sword-lightning-keeper-boss-guide/"}
+      ]
+    },
+    {
       "achievement": "ACHIEVEMENT_009",
       "tip": {"fr": "Reste agressif : si tu recules trop, ton adversaire en profite pour se soigner.", "en": "Stay aggressive: if you back off too much, your opponent takes the time to heal."},
       "spoiler": {"fr": "Dans la seconde phase, tire à l'arc sur la tête volante de Shuten Doji.", "en": "In the second phase, shoot Shuten Doji's flying head with the bow."},
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-how-to-beat-shuten-doji-mount-oe-boss-guide/"},
         {"name": "AllThings.How", "url": "https://allthings.how/how-to-beat-shuten-doji-in-onimusha-way-of-the-sword-normal-difficulty/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_010",
+      "tip": {"fr": "Le combat le plus chargé de l'histoire : arrive avec tes soins au complet.", "en": "The busiest fight in the story: come with your healing full."},
+      "spoiler": {"fr": "Ils sont deux en même temps : garde tes gestes courts et dévie tout ce qui arrive. Sors l'arc Oni dès que l'un d'eux s'élève.", "en": "There are two at once: keep your moves short and deflect whatever comes. Draw the Oni Bow as soon as one of them rises."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-all-bosses/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-beat-ifuu-and-burai-in-onimusha-way-of-the-sword-storm-chaser/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_011",
+      "tip": {"fr": "Reste en garde et laisse venir : chaque parade vide son endurance, et c'est là qu'il faut frapper.", "en": "Stay on guard and let him come: every parry drains his stamina, and that is when to strike."},
+      "spoiler": {"fr": "Quand son bras s'illumine, il va te saisir : esquive. Chaque fois qu'il vacille, place un Issen critique.", "en": "When his arm glows, he is about to grab you: dodge. Each time he staggers, land a Break Issen."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-how-to-beat-sasaki-ganryu/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/onimusha-way-of-the-sword-how-to-beat-sasaki-ganryu-in-arashiyama/"}
       ]
     },
     {
@@ -120,6 +147,15 @@
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-how-to-beat-byakue/"},
         {"name": "AllThings.How", "url": "https://allthings.how/onimusha-way-of-the-sword-how-to-beat-byakue/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_020",
+      "tip": {"fr": "Battre les Genma ne suffit pas : parle ensuite à la personne sauvée, sinon elle ne compte pas. N'attends pas trop, elle peut mourir.", "en": "Beating the Genma is not enough: then talk to the person you saved, or it will not count. Do not wait too long, they can die."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-how-to-rescue-townspeople-citizen-savior/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/onimusha-way-of-the-sword-all-charms-guide-and-upgrade-costs/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-trophy-achievements-guide-platinum-roadmap/"}
       ]
     },
     {
@@ -173,6 +209,14 @@
       ]
     },
     {
+      "achievement": "ACHIEVEMENT_028",
+      "tip": {"fr": "Un seul des deux arbres suffit. Les talents de combat se paient surtout en pierres de pouvoir : il y en a 54 à trouver.", "en": "Only one of the two trees is needed. Combat skills are mostly paid for with Power Stones: there are 54 to find."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-trophy-achievements-guide-platinum-roadmap/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/onimusha-way-of-the-sword-all-54-power-stone-locations/"}
+      ]
+    },
+    {
       "achievement": "ACHIEVEMENT_029",
       "tip": {"fr": "Prévois une nouvelle partie+ : une seule partie ne donne pas assez de matériaux pour tout acheter.", "en": "Plan a New Game+: one playthrough does not give enough materials to buy everything."},
       "sources": [
@@ -214,11 +258,38 @@
       ]
     },
     {
+      "achievement": "ACHIEVEMENT_037",
+      "tip": {"fr": "Enchaîne les parades : chacune remplit la jauge en bas de l'écran. Une fois pleine, tu frappes plus fort, profites-en aussitôt.", "en": "Chain parries: each one fills the gauge at the bottom of the screen. Once full, you hit harder, so make use of it at once."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-mastering-combat-issen-parry-deflect/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-beat-every-onimusha-way-of-the-sword-boss-on-carnage-difficulty/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-trophy-achievements-guide-platinum-roadmap/"}
+      ]
+    },
+    {
       "achievement": "ACHIEVEMENT_038",
       "tip": {"fr": "Esquive au dernier moment : chaque esquive réussie remplit une jauge, et la jauge pleine lance le combo.", "en": "Dodge at the last moment: each clean dodge fills a gauge, and a full gauge lets you unleash the combo."},
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-mastering-combat-issen-parry-deflect/"},
         {"name": "AllThings.How", "url": "https://allthings.how/how-to-dodge-and-reflex-dodge-in-onimusha-way-of-the-sword/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_039",
+      "tip": {"fr": "Ces armes se chargent avec les âmes bleues. Garde-les pour les groupes, et enchaîne les parades pour que les ennemis en lâchent davantage.", "en": "These weapons charge with blue souls. Save them for groups, and chain parries so enemies drop more."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/oni-armaments-and-oni-power-abilities-in-onimusha-way-of-the-sword/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-mastering-combat-issen-parry-deflect/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-oni-armaments-and-oni-power-abilities/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_040",
+      "tip": {"fr": "Il faut remplir la jauge avec les âmes violettes, que tu fais surtout tomber avec les armes Oni. Déclenche-la face à un groupe d'ennemis faibles.", "en": "Fill the gauge with purple souls, which you mostly get by using Oni Armaments. Trigger it against a group of weak enemies."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-trophy-achievements-guide-platinum-roadmap/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-tips-and-tricks-for-beginners/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-beat-every-onimusha-way-of-the-sword-boss-on-carnage-difficulty/"}
       ]
     },
     {
@@ -238,11 +309,45 @@
       ]
     },
     {
+      "achievement": "ACHIEVEMENT_043",
+      "tip": {"fr": "Approche accroupi et par derrière : courir alerte tout le monde. Un talent, à débloquer plus tard, permet d'assassiner sans ralentir.", "en": "Approach crouched from behind: running alerts everyone. A skill you unlock later lets you assassinate without slowing down."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-trophy-achievements-guide-platinum-roadmap/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-unlock-tier-4-and-5-skill-upgrades-in-onimusha-way-of-the-sword/"}
+      ]
+    },
+    {
       "achievement": "ACHIEVEMENT_044",
       "tip": {"fr": "Achète d'abord la compétence de déviation : tant que tu ne l'as pas, rien ne compte.", "en": "Buy the deflect skill first: until you have it, nothing counts."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/onimusha-way-of-the-sword-how-to-unlock-the-pinch-hitter-trophy/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-mastering-combat-issen-parry-deflect/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_047",
+      "tip": {"fr": "Une lueur bleue annonce la saisie. N'esquive pas trop tôt : appuie juste avant que l'ennemi te touche.", "en": "A blue glow warns you of the grab. Do not dodge too early: press just before the enemy touches you."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-tips-and-tricks-for-beginners/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/byakue-boss-guide-for-onimusha-way-of-the-sword-hundred-defilements/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_048",
+      "tip": {"fr": "Ça vient tout seul : vide l'endurance de l'ennemi. Dévier ses coups est ce qui la fait baisser le plus vite.", "en": "It comes naturally: drain the enemy's stamina. Deflecting hits is what lowers it fastest."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-trophy-achievements-guide-platinum-roadmap/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-beat-every-onimusha-way-of-the-sword-boss-on-carnage-difficulty/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_049",
+      "tip": {"fr": "Cherche les ennemis à bouclier et en armure lourde.", "en": "Look for enemies with shields and heavy armour."},
+      "spoiler": {"fr": "Un pouvoir Oni, la Force, est fait pour ça : il traverse les boucliers.", "en": "One Oni power, Strength, is made for this: it smashes through shields."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-trophy-achievements-guide-platinum-roadmap/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/onimusha-way-of-the-sword-oni-armaments-and-oni-power-abilities/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/onimusha-way-of-the-sword-guide-15-best-tips-and-tricks-you-may-not-know"}
       ]
     },
     {

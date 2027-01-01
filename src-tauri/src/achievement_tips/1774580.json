@@ -1,7 +1,7 @@
 {
   "appid": 1774580,
-  "game": "STAR WARS Jedi: Survivor",
-  "checked": "2026-12-27",
+  "game": "STAR WARS Jedi: Survivor™",
+  "checked": "2027-01-01",
   "hidden": {
     "Achievement_GOSCC_a1": {"fr": "Duel sur le toit", "en": "Rooftop Duel"},
     "Achievement_GOSCC_a2": {"fr": "Pour Saw Gerrera", "en": "For Saw Gerrera"},
@@ -29,6 +29,48 @@
   },
   "tips": [
     {
+      "achievement": "Achievement_GOSCC_a14",
+      "tip": {"fr": "Un ennemi touché reprend sa vitesse : vise les plus faibles, ou améliore ce pouvoir.", "en": "An enemy returns to normal speed once hit: aim for the weakest ones, or upgrade this power."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-survivor-complete-trophy-and-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a15",
+      "tip": {"fr": "Prends la position Blaster et tire juste avant qu'un coup de mêlée te touche, comme pour une parade.", "en": "Use the Blaster stance and fire just before a melee hit lands, as you would parry."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-survivor-complete-trophy-and-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a16",
+      "missable": true,
+      "tip": {"fr": "Fais appel à eux dans chaque combat dès qu'ils t'accompagnent. Ils ne seront pas toujours là.", "en": "Call on them in every fight as soon as they travel with you. They will not always be around."},
+      "spoiler": {"fr": "L'un des deux ne revient plus après l'histoire : c'est Bode qu'il faut faire agir en premier.", "en": "One of the two never comes back after the story: make Bode act first."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-survivor-complete-trophy-and-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a17",
+      "tip": {"fr": "Laisse la mine te suivre, attire-la avec la Force, puis renvoie-la dans un groupe serré.", "en": "Let the mine follow you, pull it with the Force, then throw it back into a tight group."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-survivor-complete-trophy-and-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a18",
+      "tip": {"fr": "Approche sans te faire voir et frappe dès que le grand bouton d'attaque s'affiche sur l'ennemi.", "en": "Approach unseen and strike as soon as the large attack button shows on the enemy."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-survivor-complete-trophy-and-achievement-guide"}
+      ]
+    },
+    {
       "achievement": "Achievement_GOSCC_a19",
       "tip": {"fr": "Reviens quand tu as la poussée de Force. Attends que le canon tire, puis pousse un ennemi dans le rayon.", "en": "Come back once you have Force Push. Wait for the cannon to fire, then push an enemy into the beam."},
       "sources": [
@@ -42,6 +84,62 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/star-wars-jedi-survivor-all-legendary-adversaries"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a21",
+      "tip": {"fr": "Soulève un groupe d'ennemis faibles, puis frappe-les pendant qu'ils flottent.", "en": "Lift a group of weak enemies, then hit them while they float."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-survivor-complete-trophy-and-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a22",
+      "tip": {"fr": "Cette compétence est dans l'arbre de survie. Ta jauge de Force doit être remplie, et c'est plus simple contre des ennemis au corps à corps.", "en": "This skill is in the Survival tree. You need Force in your gauge, and it is easier against melee enemies."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-survivor-complete-trophy-and-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a23",
+      "tip": {"fr": "Tu peux l'avoir dès que tu reçois ce pouvoir, au début du jeu : sers-t'en, puis laisse-les se battre.", "en": "You can get it as soon as you receive this power, early in the game: use it, then let them fight."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-survivor-complete-trophy-and-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a24",
+      "tip": {"fr": "La compétence est dans l'arbre à deux sabres. Relâche juste avant que le coup ennemi arrive ; les ennemis de mêlée sont les plus simples.", "en": "The skill is in the Dual Wield tree. Release just before the enemy hit lands; melee enemies are the easiest."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-survivor-complete-trophy-and-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a25",
+      "tip": {"fr": "Il faut d'abord la version de groupe de ce pouvoir, dans l'arbre de télékinésie. Ensuite, trouve un groupe serré.", "en": "You first need the group version of this power, in the Telekinesis tree. Then find a tight group."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-survivor-complete-trophy-and-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a26",
+      "tip": {"fr": "Attire un ennemi qui résiste : il en profite pour te sauter dessus. Pare ce coup-là.", "en": "Pull an enemy that resists: it uses the pull to leap at you. Parry that hit."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-survivor-complete-trophy-and-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a27",
+      "tip": {"fr": "Il y en a sept. Les finir toutes débloque aussi un relevé des essences sur ta carte.", "en": "There are seven. Finishing them all also lets you mark the essences on your map."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-survivor-complete-trophy-and-achievement-guide"}
       ]
     },
     {
@@ -59,6 +157,14 @@
       "sources": [
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/star-wars-jedi-survivor-there-is-no-try-trophy"},
         {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-succes-trophee-il-ny-a-pas-dessai-star-wars-jedi-survivor-561017/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a30",
+      "tip": {"fr": "Fais tes trajets sur une monture dès que tu en as une : le compte monte tout seul.", "en": "Travel on a mount as soon as you have one: the count grows on its own."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-survivor-complete-trophy-and-achievement-guide"}
       ]
     },
     {
@@ -80,12 +186,28 @@
       ]
     },
     {
+      "achievement": "Achievement_GOSCC_a33",
+      "tip": {"fr": "Pas besoin de bouger : reste suspendu par les mains à un tuyau ou à une corniche pendant une minute.", "en": "No need to move: hang by your hands from a pipe or a ledge for one minute."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-survivor-complete-trophy-and-achievement-guide"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/star-wars-jedi-survivor-skywalker-trophy"}
+      ]
+    },
+    {
       "achievement": "Achievement_GOSCC_a34",
       "tip": {"fr": "Une grotte facultative de Koboh, qui finit par un gros combat. Viens bien amélioré.", "en": "An optional cave on Koboh that ends with a big fight. Come well upgraded."},
       "spoiler": {"fr": "L'entrée est sous une maison en ruine, près des chutes au pied des montagnes. Va jusqu'au bout et prends l'amélioration de carte.", "en": "The entrance is under a ruined house, by Foothill Falls. Go all the way down and take the map upgrade."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/star-wars-jedi-survivor-its-a-trap-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a35",
+      "tip": {"fr": "Il y a 11 personnes à recruter. Certaines viennent avec l'histoire, d'autres se trouvent en explorant.", "en": "There are 11 people to recruit. Some come with the story, others are found by exploring."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-survivor-complete-trophy-and-achievement-guide"}
       ]
     },
     {
@@ -97,6 +219,39 @@
       ]
     },
     {
+      "achievement": "Achievement_GOSCC_a37",
+      "tip": {"fr": "Il faut finir les 17 primes.", "en": "You must complete all 17 bounties."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-survivor-complete-trophy-and-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a38",
+      "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-survivor-complete-trophy-and-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a39",
+      "tip": {"fr": "Il y a dix emplacements, et tu en as trois au départ. Finis toutes les salles Jedi : la carte peut alors montrer les autres.", "en": "There are ten slots, and you start with three. Finish all the Jedi Chambers: the map can then show the rest."},
+      "spoiler": {"fr": "Zee en vend un à la cantina, contre 10 disques de données.", "en": "Zee sells one in the cantina, for 10 datadiscs."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-survivor-complete-trophy-and-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a40",
+      "tip": {"fr": "Dépense ce que tu ramasses chez les marchands : 25 objets en tout, tous vendeurs confondus.", "en": "Spend what you pick up with the vendors: 25 items in total, across all shops."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-survivor-complete-trophy-and-achievement-guide"}
+      ]
+    },
+    {
       "achievement": "Achievement_GOSCC_a41",
       "tip": {"fr": "Le bandeau s'achète chez Doma, pour 7 éclats de priorite. Mets-le, puis frappe le mannequin d'entraînement près du Mantis, sur Jedha.", "en": "Doma sells the headband for 7 Priorite Shards. Wear it, then hit the training dummy next to the Mantis on Jedha."},
       "sources": [
@@ -105,11 +260,97 @@
       ]
     },
     {
+      "achievement": "Achievement_GOSCC_a42",
+      "tip": {"fr": "Elle t'attend dans un coffre gardé par un boss facultatif.", "en": "It waits in a chest guarded by an optional boss."},
+      "spoiler": {"fr": "C'est le poncho. Bats le rejeton d'Oggdo au fort Kah'Lin, sur Koboh, ouvre le coffre et équipe-le.", "en": "It is the poncho. Beat the Spawn of Oggdo in Fort Kah'Lin, on Koboh, open the chest and equip it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-survivor-complete-trophy-and-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a43",
+      "tip": {"fr": "Ouvre les coffres que tu croises : ils donnent des tenues et des coiffures. Change ensuite chaque ligne dans le menu de personnalisation.", "en": "Open the chests you come across: they hold outfits and hairstyles. Then change every line in the customization menu."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-survivor-complete-trophy-and-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a44",
+      "tip": {"fr": "Avec le sabre à garde croisée, sprinte vers un ennemi et maintiens le bouton d'attaque.", "en": "With the Crossguard stance, sprint at an enemy and hold the attack button."},
+      "spoiler": {"fr": "La coupe mulet est dans un coffre du Derelict Dam, sur Koboh.", "en": "The mullet is in a chest at the Derelict Dam, on Koboh."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-survivor-complete-trophy-and-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a45",
+      "tip": {"fr": "Un établi suffit pour les trois. Le blaster arrive plus tard dans l'histoire : reviens à ce moment-là.", "en": "One workbench does all three. The blaster comes later in the story: come back then."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-survivor-complete-trophy-and-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a46",
+      "tip": {"fr": "Il y a 12 poissons, chacun dans un lieu différent.", "en": "There are 12 fish, each in a different place."},
+      "spoiler": {"fr": "Recrute d'abord Skoova, puis retrouve-le à chacun de ses coins de pêche : c'est lui qui attrape le poisson.", "en": "Recruit Skoova first, then find him at each of his fishing spots: he is the one who catches the fish."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-survivor-complete-trophy-and-achievement-guide"}
+      ]
+    },
+    {
       "achievement": "Achievement_GOSCC_a47",
       "tip": {"fr": "Il faut dix graines d'espèces différentes, à planter sur le toit de la cantina. Les plantes à graines brillent : coupe-les au sabre.", "en": "You need ten seeds of different species, to plant on the cantina roof. Plants with seeds glow: cut them with your lightsaber."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
         {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/star-wars-jedi-survivor-growth-spurt-trophy-achievement-seed-locations/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a48",
+      "tip": {"fr": "Scanne tous les ennemis que tu croises : chacun devient une pièce à jouer. Recrute aussi du monde pour la cantina, ce sont tes adversaires.", "en": "Scan every enemy you meet: each becomes a unit to play. Recruit people for the cantina too, they are your opponents."},
+      "spoiler": {"fr": "Un Droideka à l'arrière et des unités de mêlée devant gagnent beaucoup de manches.", "en": "A Droideka at the back with melee units in front wins many rounds."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-survivor-complete-trophy-and-achievement-guide"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/beat-skoova-holotactics-jedi-survivor/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a49",
+      "tip": {"fr": "Après chaque combat, attends le signal de BD-1 et scanne le corps. Plusieurs boss et personnages s'ajoutent tout seuls.", "en": "After each fight, wait for BD-1's signal and scan the body. Several bosses and characters are added on their own."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-all-enemy-scan-locations-for-the-tactical-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-survivor-guide-all-enemy-scans"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a51",
+      "tip": {"fr": "Il faut 100 éclats de priorite. Les trésors peuvent s'afficher sur ta carte : ça change tout.", "en": "You need 100 Priorite Shards. Treasures can be shown on your map: it makes all the difference."},
+      "spoiler": {"fr": "Sur Jedha, trois parcours d'énigmes ouvrent une tombe. Le terminal à l'intérieur marque tous les trésors.", "en": "On Jedha, three puzzle paths open a tomb. The terminal inside marks every treasure."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-survivor-complete-trophy-and-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a52",
+      "tip": {"fr": "Impossible à rater : l'expérience se gagne à l'infini. Bats un bon groupe d'ennemis, repose-toi au point de méditation pour les faire revenir, et recommence.", "en": "You cannot miss it: experience is endless. Beat a good group of enemies, rest at the meditation point to bring them back, and repeat."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-survivor-best-locations-to-farm-xp-and-skill-points"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_a53",
+      "tip": {"fr": "Il y en a 15, entre combats et parcours. Elles restent disponibles après l'histoire.", "en": "There are 15, a mix of fights and obstacle courses. They remain available after the story."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/star-wars-jedi-survivor-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-survivor-complete-trophy-and-achievement-guide"}
       ]
     }
   ]

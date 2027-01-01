@@ -1,7 +1,7 @@
 {
   "appid": 1620730,
   "game": "Hell is Us",
-  "checked": "2026-12-28",
+  "checked": "2027-01-01",
   "hidden": {
     "LoadoutMaxGrade": {"fr": "Armé jusqu'aux dents", "en": "To the Teeth"},
     "Research_CivilWar_AllItems": {"fr": "Correspondant de guerre", "en": "War Correspondent"},
@@ -147,6 +147,15 @@
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hell-is-us-how-to-ensure-all-possible-npcs-end-up-at-lake-cynon"},
         {"name": "S4G", "url": "https://space4games.com/en/games-en/hell-is-us-guide-good-deeds/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-good-deed-guides-for-man-of-the-people-trophy-hell-is-us/"}
+      ]
+    },
+    {
+      "achievement": "BaseballCaps",
+      "tip": {"fr": "Il y en a neuf à trouver, en plus de celle que tu portes au départ. Porte chacune au moins une fois.", "en": "There are nine to find, on top of the one you wear at the start. Wear each of them at least once."},
+      "spoiler": {"fr": "Deux sont à Lethe : sous l'escalier de l'entrée du ministère, et dans le coffre de la voiture bleue garée devant la bibliothèque.", "en": "Two are in Lethe: under the stairs by the ministry entrance, and in the trunk of the blue car parked outside the library."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-cap-locations-for-the-passion-for-fashion-trophy-in-hell-is-us/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/hell-is-us-guide-all-10-baseball-cap-locations"}
       ]
     }
   ]

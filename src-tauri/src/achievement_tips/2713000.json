@@ -1,7 +1,7 @@
 {
   "appid": 2713000,
   "game": "Resonance: A Plague Tale Legacy",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "ACH_01": {"fr": "Liens de sang", "en": "Blood ties"},
     "ACH_02": {"fr": "Félons", "en": "Felons"},
@@ -30,6 +30,33 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/resonance-a-plague-tale-legacy-full-trophy-and-achievement-list/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/resonance-a-plague-tale-legacy-all-trophies-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_15",
+      "tip": {"fr": "Il y en a 37 : 14 du présent et 23 du passé. Tu peux rattraper celles qui manquent avec le choix des chapitres.", "en": "There are 37: 14 from the present and 23 from the past. Chapter select lets you pick up any you missed."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resonance-a-plague-tale-legacy"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/resonance-a-plague-tale-legacy-all-trophies-achievements-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/resonance-a-plague-tale-legacy-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_16",
+      "tip": {"fr": "Il y en a huit, celle du début comprise. La plupart dorment dans des tombeaux fermés par une énigme de lumière. Rien n'est perdu : le choix des chapitres permet d'y revenir.", "en": "There are eight, including the one you start with. Most rest in tombs sealed by a light puzzle. Nothing is lost: chapter select takes you back."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resonance-a-plague-tale-legacy"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/resonance-a-plague-tale-legacy-trophy-guide/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-blade-locations-resonance-a-plague-tale-legacy-plunderer-trophy/"}
+      ]
+    },
+    {
+      "achievement": "ACH_17",
+      "tip": {"fr": "Il y en a 30, souvent dans de petits coffres à l'écart du chemin. Ceux qui manquent se rattrapent avec le choix des chapitres.", "en": "There are 30, often in small chests off the main path. Chapter select lets you get the ones you missed."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resonance-a-plague-tale-legacy"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/resonance-a-plague-tale-legacy-all-trophies-achievements-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/resonance-a-plague-tale-legacy-trophy-guide/"}
       ]
     },
     {
@@ -62,6 +89,24 @@
       "tip": {"fr": "Place-toi pour qu'un soldat soit entre vous quand la brute lance ses attaques rouges.", "en": "Stand so that a soldier is between you when the brute starts its red attacks."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/resonance-a-plague-tale-legacy-full-trophy-and-achievement-list/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/resonance-a-plague-tale-legacy-all-trophies-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_22",
+      "tip": {"fr": "Affaiblis le groupe sans tuer personne, laisse-le se resserrer, puis lance l'attaque quand la jauge est pleine.", "en": "Weaken the group without killing anyone, let it close in, then attack once the gauge is full."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resonance-a-plague-tale-legacy"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/resonance-a-plague-tale-legacy-all-trophies-achievements-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/resonance-a-plague-tale-legacy-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_23",
+      "tip": {"fr": "En difficulté Narration, il risque de ne pas se débloquer. Passe en Cauchemar et laisse plusieurs ennemis t'entourer : les coups arrivent plus vite.", "en": "It may not unlock on Narrative. Switch to Nightmare and let several enemies surround you: hits come faster."},
+      "spoiler": {"fr": "Le grand combat sur le pont, au début du chapitre 10, s'y prête très bien.", "en": "The big fight on the bridge, early in Chapter 10, suits it very well."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resonance-a-plague-tale-legacy"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/resonance-a-plague-tale-legacy-all-trophies-achievements-guide/"}
       ]
     },
@@ -106,10 +151,65 @@
       ]
     },
     {
+      "achievement": "ACH_29",
+      "tip": {"fr": "Affaiblis l'ennemi, puis maintiens le bouton d'attaque pour le finir. Le compte monte tout seul pendant l'histoire.", "en": "Weaken the enemy, then hold the attack button to finish it. The count grows on its own during the story."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resonance-a-plague-tale-legacy"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/resonance-a-plague-tale-legacy-all-trophies-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_30",
+      "tip": {"fr": "Il faut d'abord apprendre cette compétence. Dans un groupe serré, esquive au dernier moment : ton agresseur est projeté sur les autres.", "en": "Learn that skill first. In a tight group, dodge at the last moment: your attacker is thrown into the others."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resonance-a-plague-tale-legacy"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/resonance-a-plague-tale-legacy-all-trophies-achievements-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/resonance-a-plague-tale-legacy-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_31",
+      "tip": {"fr": "Attends près d'une source de lumière, là où tu ne risques rien, et vise dès que la créature s'approche.", "en": "Wait by a light source, where you are safe, and aim as soon as the creature comes close."},
+      "spoiler": {"fr": "Tu reçois ce pouvoir à la fin du chapitre 10. Les chapitres 11 à 13 offrent plusieurs endroits où recommencer.", "en": "You get this power at the end of Chapter 10. Chapters 11 to 13 offer several places to repeat it."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resonance-a-plague-tale-legacy"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/resonance-a-plague-tale-legacy-all-trophies-achievements-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/resonance-a-plague-tale-legacy-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_32",
+      "tip": {"fr": "Cours en boucle dans une salle qui en est pleine pour les réveiller, sans jamais t'arrêter.", "en": "Run in loops through a room full of them to wake them up, and never stop."},
+      "spoiler": {"fr": "Au chapitre 13, le début du passage 3 en contient largement assez.", "en": "In Chapter 13, the start of section 3 holds more than enough."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/resonance-a-plague-tale-legacy-all-trophies-achievements-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/resonance-a-plague-tale-legacy-trophy-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/baitfish-trophy-guide-in-resonance-a-plague-tale-legacy/"}
+      ]
+    },
+    {
       "achievement": "ACH_33",
       "tip": {"fr": "Au début du chapitre 3, va dans le mauvais sens et longe la plage.", "en": "At the start of Chapter 3, go the wrong way and follow the beach."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/resonance-a-plague-tale-legacy-full-trophy-and-achievement-list/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/resonance-a-plague-tale-legacy-all-trophies-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_34",
+      "tip": {"fr": "Attends qu'elle soit presque sur toi avant de rejoindre la lumière, puis relance le passage et recommence.", "en": "Wait until it is almost on you before reaching the light, then restart the section and repeat."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resonance-a-plague-tale-legacy"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/resonance-a-plague-tale-legacy-all-trophies-achievements-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/resonance-a-plague-tale-legacy-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_35",
+      "tip": {"fr": "Repère un endroit avec plusieurs trous et saute de l'un à l'autre tant qu'elle te suit. Le compte avance sur toute l'histoire.", "en": "Find a spot with several gaps and jump back and forth while it follows you. The count builds over the whole story."},
+      "spoiler": {"fr": "Dans l'arène du chapitre 7, au passage 4, les trous sont tout proches.", "en": "In the Chapter 7 arena, in section 4, the gaps are close together."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/resonance-a-plague-tale-legacy"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/resonance-a-plague-tale-legacy-all-trophies-achievements-guide/"}
       ]
     },
