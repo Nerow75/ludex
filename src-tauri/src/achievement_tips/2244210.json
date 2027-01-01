@@ -1,0 +1,86 @@
+{
+  "appid": 2244210,
+  "game": "Echoes of Aincrad",
+  "checked": "2027-01-01",
+  "hidden": {
+    "Trophy_010001": {"fr": "Bienvenue à Sword Art Online", "en": "Welcome to Sword Art Online"},
+    "Trophy_010002": {"fr": "Au-delà des plaines", "en": "Beyond the Plains"},
+    "Trophy_010003": {"fr": "Ville au bord du lac", "en": "Town on the Lake"},
+    "Trophy_010004": {"fr": "Cité du deuxième étage", "en": "City of the 2nd"},
+    "Trophy_010005": {"fr": "Chasse aux infos", "en": "Info Hunt"},
+    "Trophy_010006": {"fr": "À la recherche d'un sanctuaire", "en": "Seeking Sanctuary"},
+    "Trophy_010007": {"fr": "L'Ordre de la Fleur de Cerisier", "en": "The Order of the Cherry Blossom"},
+    "Trophy_020002": {"fr": "L'Épéiste noir", "en": "The Black Swordsman"},
+    "Trophy_020003": {"fr": "En compagnie de la foudre", "en": "Together with Lightning"},
+    "Trophy_020004": {"fr": "Partenaire d'affaires", "en": "Partner in Business"},
+    "Trophy_020005": {"fr": "Jamais Seul", "en": "Never Alone"},
+    "Trophy_020006": {"fr": "Enchanté de vous assommer !", "en": "Mace to Meet You!"},
+    "Trophy_020007": {"fr": "Toujours Fiable", "en": "Ever Dependable"},
+    "Trophy_060003": {"fr": "Au-delà de la mort", "en": "Those Who Transcend Death"}
+  },
+  "tips": [
+    {
+      "achievement": "Trophy_020002",
+      "tip": {"fr": "L'histoire seule ne suffit pas : il faut finir une série de trois quêtes secondaires. Cherche les marqueurs violets dans les villes.", "en": "The story alone is not enough: you have to finish a line of three side quests. Look for purple markers in towns."},
+      "spoiler": {"fr": "Va à Urbus après les deux quêtes principales Black Swordsman. La première, Heartbeat, se passe dans un donjon facultatif : il faut avoir trouvé son terminal caché pendant Cliffside Marvel. Ensuite viennent Responsibility et Trust.", "en": "Go to Urbus after the two Black Swordsman main quests. The first one, Heartbeat, takes place in an optional dungeon: you must have found its hidden terminal during Cliffside Marvel. Then come Responsibility and Trust."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20988-echoes-of-aincrad-partner-guide-full-list-of-partner-weapons-and-how-to-unlock-the-secret-ones"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/echoes-of-aincrad-key-sidequest-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Trophy_020003",
+      "tip": {"fr": "Il faut finir trois quêtes secondaires à la suite, signalées par un marqueur violet. Elles se passent en plein air, sans donjon à trouver avant.", "en": "You have to finish three side quests in a row, shown by a purple marker. They take place outdoors, with no dungeon to find first."},
+      "spoiler": {"fr": "Elle attend à Urbus, au deuxième étage. Ses quêtes s'appellent Keepsake, Friendship et Renown.", "en": "She waits in Urbus, on the 2nd Floor. Her quests are called Keepsake, Friendship and Renown."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20988-echoes-of-aincrad-partner-guide-full-list-of-partner-weapons-and-how-to-unlock-the-secret-ones"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/echoes-of-aincrad-key-sidequest-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Trophy_020004",
+      "tip": {"fr": "Trois quêtes secondaires à la suite, au marqueur violet. Pense à explorer les donjons facultatifs avant : la dernière se passe dans l'un d'eux.", "en": "Three side quests in a row, with a purple marker. Remember to explore optional dungeons first: the last one takes place in one of them."},
+      "spoiler": {"fr": "Parle-lui à Urbus après la deuxième quête principale Black Swordsman. Ses quêtes s'appellent Fabled Foods, Worries et Years Together.", "en": "Talk to him in Urbus after the second Black Swordsman main quest. His quests are called Fabled Foods, Worries and Years Together."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20988-echoes-of-aincrad-partner-guide-full-list-of-partner-weapons-and-how-to-unlock-the-secret-ones"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/echoes-of-aincrad-key-sidequest-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Trophy_020005",
+      "tip": {"fr": "C'est le dernier partenaire que l'histoire te permet de recruter. Il reste trois quêtes secondaires à faire, toutes en plein air.", "en": "This is the last partner the story lets you recruit. There are three side quests left to do, all outdoors."},
+      "spoiler": {"fr": "Finis la quête principale Violet Footsteps, puis retourne à Horunka, au premier étage. Ses quêtes s'appellent Annihilation, Monster Mystery et A Monstrous Secret.", "en": "Finish the main quest Violet Footsteps, then return to Horunka, on the 1st Floor. Her quests are called Annihilation, Monster Mystery and A Monstrous Secret."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20988-echoes-of-aincrad-partner-guide-full-list-of-partner-weapons-and-how-to-unlock-the-secret-ones"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/echoes-of-aincrad-key-sidequest-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Trophy_020006",
+      "tip": {"fr": "Après votre première rencontre dans l'histoire, il te reste trois quêtes secondaires à finir. Aucun donjon n'est à trouver avant.", "en": "After you first meet in the story, you have three side quests left to finish. There is no dungeon to find first."},
+      "spoiler": {"fr": "Finis la quête principale Seeking Hope, puis parle-lui à Marome, près du vendeur d'objets. Ses quêtes s'appellent Helping With Trade, Hannah's Request et A Merchant's Plea.", "en": "Finish the main quest Seeking Hope, then talk to her in Marome, near the Item Seller. Her quests are called Helping With Trade, Hannah's Request and A Merchant's Plea."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20988-echoes-of-aincrad-partner-guide-full-list-of-partner-weapons-and-how-to-unlock-the-secret-ones"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/echoes-of-aincrad-key-sidequest-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Trophy_020007",
+      "tip": {"fr": "Retourne voir les anciennes villes : cette série de trois quêtes secondaires ne commence pas au dernier étage atteint. Deux d'entre elles demandent un donjon facultatif.", "en": "Go back to earlier towns: this line of three side quests does not start on the last floor you reached. Two of them need an optional dungeon."},
+      "spoiler": {"fr": "Il est à Tolbana, au premier étage, près du vendeur d'objets. Ses quêtes commencent par Bride-to-Be puis Suspicion.", "en": "He is in Tolbana, on the 1st Floor, near the Item Seller. His quests start with Bride-to-Be, then Suspicion."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20988-echoes-of-aincrad-partner-guide-full-list-of-partner-weapons-and-how-to-unlock-the-secret-ones"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/echoes-of-aincrad-key-sidequest-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Trophy_050001",
+      "tip": {"fr": "Cette option n'est pas ouverte au départ : une quête secondaire au marqueur violet la débloque, dès les premières heures, dans la première ville.", "en": "This option is not open at first: a side quest with a purple marker unlocks it, in the first hours, in the first town."},
+      "spoiler": {"fr": "Après la quête principale Secret Medicine of the Forest, cherche la quête Opportunity dans la Ville du Départ, près du vendeur d'objets.", "en": "After the main quest Secret Medicine of the Forest, look for the Opportunity quest in the Town of Beginnings, near the Item Seller."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20977-echoes-of-aincrad-costume-guide-how-to-enable-fixed-costume-and-color-customization"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/echoes-of-aincrad-key-sidequest-guide.html"}
+      ]
+    }
+  ]
+}

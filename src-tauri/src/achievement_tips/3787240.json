@@ -1,0 +1,22 @@
+{
+  "appid": 3787240,
+  "game": "MARVEL Tōkon: Fighting Souls",
+  "checked": "2027-01-01",
+  "hidden": {
+    "trophy_0001": {"fr": "Le gardien", "en": "The Watcher"},
+    "trophy_0003": {"fr": "Deadpool sauve l'univers Tōkon", "en": "Deadpool Saves the Tōkon Universe"},
+    "trophy_0012": {"fr": "Que le spectacle commence !", "en": "It's Showtime"},
+    "trophy_0041": {"fr": "Timing parfait !", "en": "Perfect Timing!"}
+  },
+  "tips": [
+    {
+      "achievement": "trophy_0003",
+      "tip": {"fr": "Tout se fait au calme en mode Entraînement, sans vrai combat. Chaque commande réussie s'ajoute à la liste : il en faut six.", "en": "You can do it all in peace in Training mode, with no real fight. Each command you land is added to the list: you need six."},
+      "spoiler": {"fr": "Manette PS5, tourné vers la droite. 1 : bas x5. 2 : bas x5 puis rond + R1. 3 : quart de cercle avant, triangle + rond. 4 : quart de cercle avant, rond + carré. 5 : carré, carré, avant, triangle + rond. 6 : bas, bas-arrière, arrière, bas-arrière, avant, triangle + rond.", "en": "PS5 controller, facing right. 1: down x5. 2: down x5, then circle + R1. 3: quarter circle forward, triangle + circle. 4: quarter circle forward, circle + square. 5: square, square, forward, triangle + circle. 6: down, down-back, back, down-back, forward, triangle + circle."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/marvel-tokon-fighting-souls-how-to-unlock-all-of-deadpool-s-secret-commands/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/how-to-do-all-deadpools-secret-commands-in-marvel-tokon-fighting-souls"}
+      ]
+    }
+  ]
+}

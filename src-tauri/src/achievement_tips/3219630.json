@@ -1,0 +1,45 @@
+{
+  "appid": 3219630,
+  "game": "Halloween: The Game",
+  "checked": "2027-01-01",
+  "hidden": {
+    "Pumpkin_Smasher": {"fr": "Casseur de citrouilles", "en": "Pumpkin Smasher"},
+    "Off_Balance": {"fr": "Déséquilibré", "en": "Off Balance"},
+    "Risky_Escape": {"fr": "Évasion risquée", "en": "Risky Escape"}
+  },
+  "tips": [
+    {
+      "achievement": "Collector",
+      "tip": {"fr": "Il y en a 14, dans tous les chapitres, prologue compris. Ils sont posés sur des meubles, souvent dans des maisons où l'objectif ne t'envoie pas.", "en": "There are 14, in every chapter, prologue included. They sit on furniture, often in houses the objective never sends you to."},
+      "spoiler": {"fr": "Le premier est tout au début du prologue : au lieu d'avancer, fais demi-tour et fouille le coin opposé de la cour.", "en": "The first one is right at the start of the prologue: instead of moving on, turn around and search the far corner of the yard."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/halloween-the-game-every-story-mode-collectible-location-14-total/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/halloween-the-game-all-collectibles-locations/"}
+      ]
+    },
+    {
+      "achievement": "Heroic",
+      "tip": {"fr": "Le fourgon de police est une bonne sortie de groupe : plus il y a d'appels réussis, plus il vient vite. Demande aussi aux habitants de téléphoner.", "en": "The police wagon is a good way out for a group: the more successful calls, the sooner it comes. Ask residents to phone too."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-civilian-escape-route-in-halloween-the-game/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-ways-to-escape-as-a-civilian-in-halloween-the-game/"}
+      ]
+    },
+    {
+      "achievement": "Unchained",
+      "tip": {"fr": "Les coupe-boulons servent sur les abris anti-tempête et sur les portails en bordure de carte. Fouille les tiroirs et les placards des maisons pour en trouver.", "en": "Bolt cutters work on storm cellars and on the gates at the edge of the map. Search drawers and cabinets in houses to find some."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-civilian-escape-method-in-halloween-the-game-explained/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-ways-to-escape-as-a-civilian-in-halloween-the-game/"}
+      ]
+    },
+    {
+      "achievement": "Found_Car",
+      "tip": {"fr": "Il faut trois choses pour la faire rouler : de l'essence, un kit de réparation et les clés de la berline. Regroupe les habitants avant de partir.", "en": "You need three things to get it running: gas, a repair kit and the sedan keys. Gather the residents before you leave."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/every-civilian-escape-route-in-halloween-the-game/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-ways-to-escape-as-a-civilian-in-halloween-the-game/"}
+      ]
+    }
+  ]
+}

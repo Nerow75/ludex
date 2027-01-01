@@ -5,12 +5,63 @@
   "hidden": {},
   "tips": [
     {
+      "achievement": "Achievement_4_Id",
+      "tip": {"fr": "Les missions en donnent une bonne partie, mais pas tout : il faut aussi retrouver les animaux du zoo, suivre les avis de recherche, résoudre les énigmes de Gotham et acheter les autres à la boutique.", "en": "Missions give a good part of them, but not all: you also need to find the zoo animals, follow the wanted posters, solve Gotham's puzzles and buy the rest at the shop."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-suits-lego-batman-legacy-of-the-dark-knight/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/lego-batman-legacy-of-the-dark-knight-all-suits-and-how-to-get-them"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/lego-batman-4-legacy-of-the-dark-knight-guide-how-to-unlock-all-112-suits-and-costumes"}
+      ]
+    },
+    {
+      "achievement": "Achievement_5_Id",
+      "tip": {"fr": "Garde des pièces pour la fin : la plus chère coûte 150 000. Plusieurs ne se vendent qu'après assez de caches WayneTech ouvertes, jusqu'à 190 pour la dernière.", "en": "Save studs for the end: the most expensive one costs 150,000. Several only go on sale once you have opened enough WayneTech Caches, up to 190 for the last one."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-vehicles-lego-batman-legacy-of-the-dark-knight/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/lego-batman-4-legacy-of-the-dark-knight-guide-how-to-unlock-all-33-vehicles"}
+      ]
+    },
+    {
       "achievement": "Achievement_7_Id",
       "tip": {"fr": "Toutes ne se trouvent pas en mission : une partie s'achète à la boutique de la Batcave. Garde des pièces pour elles. Les missions se rejouent.", "en": "Not all of them are found in missions: some are bought at the Batcave shop. Save studs for them. Missions can be replayed."},
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/lego-batman-legacy-of-the-dark-knight-achievement-trophy-guide/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/lego-batman-legacy-of-the-dark-knight-all-red-bricks-locations"},
         {"name": "AllThings.How", "url": "https://allthings.how/lego-batman-legacy-of-the-dark-knight-red-bricks-locations/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_17_Id",
+      "tip": {"fr": "Choisis un seul personnage et mets-lui toutes tes puces WayneTech à l'établi. Elles se trouvent dans les caches WayneTech, en mission et dans toute la ville.", "en": "Pick a single character and spend all your WayneTech Chips on them at the workbench. The chips come from WayneTech Caches, in missions and all over the city."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/lego-batman-legacy-of-the-dark-knight-batcave-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/lego-batman-4-legacy-of-the-dark-knight-guide-best-weapon-upgrades"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-waynetech-cache-in-lego-batman-legacy-of-the-dark-knight/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_30_Id",
+      "tip": {"fr": "Les améliorations se paient à l'établi avec des puces WayneTech. Ouvre les caches que tu croises en mission, trois achats viennent vite.", "en": "Upgrades are bought at the workbench with WayneTech Chips. Open the caches you come across in missions and three purchases come quickly."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/lego-batman-legacy-of-the-dark-knight-batcave-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/lego-batman-4-legacy-of-the-dark-knight-guide-best-weapon-upgrades"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-waynetech-cache-in-lego-batman-legacy-of-the-dark-knight/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_33_Id",
+      "tip": {"fr": "Commence par la Batmobile '89 : elle ne coûte que 1 000 pièces au garage de la Batcave. Les suivantes coûtent 25 000 pièces ou plus.", "en": "Start with the '89 Batmobile: it only costs 1,000 studs at the Batcave garage. The next ones cost 25,000 studs or more."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-vehicles-lego-batman-legacy-of-the-dark-knight/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/lego-batman-4-legacy-of-the-dark-knight-guide-how-to-unlock-all-33-vehicles"}
+      ]
+    },
+    {
+      "achievement": "Achievement_34_Id",
+      "tip": {"fr": "Passe à la boutique de la Batcave. Son étalage change au hasard : si tout est trop cher, reviens plus tard.", "en": "Visit the Batcave shop. Its stock changes at random: if everything is too expensive, come back later."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-suits-lego-batman-legacy-of-the-dark-knight/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/lego-batman-4-legacy-of-the-dark-knight-guide-how-to-get-all-23-red-power-bricks"}
       ]
     },
     {

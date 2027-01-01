@@ -1,0 +1,51 @@
+{
+  "appid": 2694490,
+  "game": "Path of Exile 2",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "FRAscend1",
+      "tip": {"fr": "La première épreuve s'ouvre dans l'Acte 2. Il te faut d'abord sa clé, que garde une boss cachée dans une zone facultative.", "en": "The first trial opens in Act 2. You first need its key, held by a boss hidden in an optional area."},
+      "spoiler": {"fr": "Va dans Traitor's Passage, suis les sceaux sur les murs et bats Balbala : elle laisse tomber la clé (Balbala's Barya). Utilise-la ensuite à l'Épreuve des Sekhemas.", "en": "Go to Traitor's Passage, follow the seals on the walls and beat Balbala: she drops the key (Balbala's Barya). Then use it at the Trial of the Sekhemas."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/path-of-exile-2-trial-of-the-sekhemas/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/where-to-find-trial-of-ascendancy-key-in-poe2/"}
+      ]
+    },
+    {
+      "achievement": "FRAscend2",
+      "tip": {"fr": "Le plus tôt possible est l'Acte 3, où une deuxième épreuve s'ouvre. Elle est facultative : ne passe pas à côté.", "en": "The earliest chance is Act 3, where a second trial opens. It is optional, so don't walk past it."},
+      "spoiler": {"fr": "Dans les Chimeral Wetlands, bats la Chimère pour obtenir l'Inscribed Ultimatum, puis dépose-le dans le Temple of Chaos, au bord de la même zone.", "en": "In the Chimeral Wetlands, beat the Chimera to get the Inscribed Ultimatum, then place it in the Temple of Chaos, at the edge of the same area."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/path-of-exile-2-trial-of-chaos/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/where-to-find-inscribed-ultimatum-in-path-of-exile-2-temple-of-chaos/"}
+      ]
+    },
+    {
+      "achievement": "FRGemSkull1",
+      "tip": {"fr": "Ne saute pas ce boss de l'Acte 1 : le crâne qu'il laisse te donne aussi 30 d'Esprit pour toujours. Le ramasser ne suffit pas, utilise-le depuis ton inventaire.", "en": "Don't skip this Act 1 boss: the skull it drops also gives you 30 Spirit for good. Picking it up is not enough, use it from your inventory."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/path-of-exile-2-achievements-trophy-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/path-of-exile-2-king-in-the-mists-boss-fight-strategy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FRGemSkull2",
+      "tip": {"fr": "Ce boss se trouve dans l'Acte 3, et son crâne te donne aussi 30 d'Esprit. Pense à l'utiliser depuis ton inventaire après l'avoir ramassé.", "en": "This boss is in Act 3, and its skull also gives you 30 Spirit. Remember to use it from your inventory after picking it up."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/path-of-exile-2-achievements-trophy-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/poe2-act-3-bosses-locations-and-rewards/"}
+      ]
+    },
+    {
+      "achievement": "FRAbyssHubEntered",
+      "tip": {"fr": "C'est une zone facultative de l'Acte 2. Elle a un point de passage : active-le, tu y reviendras pour améliorer ton équipement.", "en": "It is an optional Act 2 area. It has a waypoint: activate it, you will come back to improve your gear."},
+      "spoiler": {"fr": "Dans les Mastodon Badlands, cherche vers les bords l'entrée de la grotte Lightless Passage, puis traverse ses tunnels jusqu'au bout.", "en": "In the Mastodon Badlands, look near the edges for the entrance to the Lightless Passage cave, then go through its tunnels to the end."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/path-of-exile-2-well-of-souls/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/where-to-find-the-well-of-souls-path-of-exile-2/"}
+      ]
+    }
+  ]
+}
