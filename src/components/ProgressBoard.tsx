@@ -38,13 +38,12 @@ function neighbour(status: Status, delta: number): Status | null {
   return next ?? null;
 }
 
+const CELL = { width: Infinity, height: 44 };
+
 /**
  * Section « Progression » : les jeux suivis, rangés en quatre colonnes par statut. Clavier :
  * Maj+← et Maj+→ passent le jeu au statut voisin, Suppr lui retire son statut. Manette : LT/RT.
  */
-/** Une carte par rangée dans chaque colonne, à sa plus petite hauteur. */
-const CELL = { width: Infinity, height: 44 };
-
 export function ProgressBoard({ games, playing, openGame, play, setStatus }: SectionContext) {
   const columns = useMemo(() => {
     const by = new Map<Status, Game[]>(STATUSES.map((s) => [s, []]));

@@ -13,13 +13,12 @@ import { PlayIcon } from "./Icons";
 import { EmptyState } from "./States";
 import { useGrowing } from "./useGrowing";
 
+const CELL = { width: 340, height: 80 };
+
 /**
  * Section « Historique » : les jeux lancés, du plus récent au plus ancien (date du launcher ou de
  * Ludex), avec la durée de la dernière session quand Ludex l'a mesurée et qu'elle est la dernière connue.
  */
-/** Plus petite taille d'une ligne de l'historique. */
-const CELL = { width: 340, height: 80 };
-
 export function HistoryList({ games, playing, openGame, openMenu, play }: SectionContext) {
   const list = useMemo(() => recentGames(games, games.length), [games]);
   const language = useLang();
