@@ -14,9 +14,11 @@ const FILES: &[(u32, &str)] = &[
     (110_800, include_str!("game_maps/110800.json")),
     (234_900, include_str!("game_maps/234900.json")),
     (253_230, include_str!("game_maps/253230.json")),
+    (271_590, include_str!("game_maps/271590.json")),
     (305_620, include_str!("game_maps/305620.json")),
     (334_940, include_str!("game_maps/334940.json")),
     (368_340, include_str!("game_maps/368340.json")),
+    (377_160, include_str!("game_maps/377160.json")),
     (395_620, include_str!("game_maps/395620.json")),
     (400_910, include_str!("game_maps/400910.json")),
     (446_840, include_str!("game_maps/446840.json")),
@@ -30,23 +32,32 @@ const FILES: &[(u32, &str)] = &[
     (990_080, include_str!("game_maps/990080.json")),
     (1_030_300, include_str!("game_maps/1030300.json")),
     (1_046_400, include_str!("game_maps/1046400.json")),
+    (1_174_180, include_str!("game_maps/1174180.json")),
     (1_203_620, include_str!("game_maps/1203620.json")),
     (1_231_880, include_str!("game_maps/1231880.json")),
     (1_307_580, include_str!("game_maps/1307580.json")),
     (1_326_470, include_str!("game_maps/1326470.json")),
     (1_342_490, include_str!("game_maps/1342490.json")),
     (1_522_870, include_str!("game_maps/1522870.json")),
+    (1_546_970, include_str!("game_maps/1546970.json")),
+    (1_546_990, include_str!("game_maps/1546990.json")),
+    (1_547_000, include_str!("game_maps/1547000.json")),
     (1_562_430, include_str!("game_maps/1562430.json")),
     (1_623_730, include_str!("game_maps/1623730.json")),
     (1_643_320, include_str!("game_maps/1643320.json")),
     (1_799_840, include_str!("game_maps/1799840.json")),
     (1_962_700, include_str!("game_maps/1962700.json")),
     (2_080_690, include_str!("game_maps/2080690.json")),
+    (2_107_550, include_str!("game_maps/2107550.json")),
     (2_230_650, include_str!("game_maps/2230650.json")),
     (2_420_110, include_str!("game_maps/2420110.json")),
     (2_661_300, include_str!("game_maps/2661300.json")),
+    (2_763_670, include_str!("game_maps/2763670.json")),
     (3_599_690, include_str!("game_maps/3599690.json")),
 ];
+
+/// Le même jeu vendu sous un autre appid : sa carte est celle du second.
+const SAME: &[(u32, u32)] = &[(12_100, 1_546_970), (12_110, 1_546_990), (12_120, 1_547_000), (3_240_220, 271_590)];
 
 pub const MAX_FOUND: usize = 5000;
 const ID_LEN: usize = 8;
@@ -183,8 +194,13 @@ pub struct MapView {
     found: Found,
 }
 
+fn map_of(appid: u32) -> u32 {
+    SAME.iter().find(|(id, _)| *id == appid).map_or(appid, |(_, map)| *map)
+}
+
 fn file_of(appid: u32) -> Option<File> {
-    FILES.iter().find(|(id, _)| *id == appid).and_then(|(_, raw)| serde_json::from_str(raw).ok())
+    let map = map_of(appid);
+    FILES.iter().find(|(id, _)| *id == map).and_then(|(_, raw)| serde_json::from_str(raw).ok())
 }
 
 fn view(appid: u32, file: File, found: &Found) -> MapView {
@@ -200,7 +216,7 @@ fn view(appid: u32, file: File, found: &Found) -> MapView {
         .chain(file.links.into_iter().map(|l| LinkView { achievement: l.achievement, category: l.category, zone: l.zone }))
         .collect();
     MapView {
-        appid,
+        appid: map_of(appid),
         checked: file.checked,
         credit: file.credit,
         note: file.note.map(Text::read),
@@ -340,6 +356,15 @@ mod tests {
                 assert!(inside(p.x) && inside(p.y), "{appid} {} : hors de la carte", p.id);
             }
             assert!(seen.len() <= MAX_FOUND, "{appid}");
+        }
+    }
+
+    #[test]
+    fn une_reedition_montre_la_carte_du_meme_jeu() {
+        for (other, map) in SAME {
+            assert!(!FILES.iter().any(|(id, _)| id == other), "{other}");
+            let file = file_of(*other).unwrap_or_else(|| panic!("{other}"));
+            assert_eq!(view(*other, file, &Found::new()).appid, *map, "l'image est celle du jeu d'origine");
         }
     }
 

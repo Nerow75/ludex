@@ -50,14 +50,20 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 |---|---|---|---|---|
 | `253230.json` | A Hat in Time | © Gears for Breakfast | [Mysteryem/HatInTimeRando-Poptracker](https://github.com/Mysteryem/HatInTimeRando-Poptracker) | MIT, `Copyright (c) 2024 Fouton` |
 | `234900.json` | Anodyne | © Analgesic Productions | [palex00/anodyne-ap-tracker](https://github.com/palex00/anodyne-ap-tracker) | MIT, `Copyright (c) 2024 palex00` |
+| `2763670.json` | Arctic Eggs | © The Water Museum, CRITICAL REFLEX | [Rikiki87/ArcticEggs_Poptracker](https://github.com/Rikiki87/ArcticEggs_Poptracker) | GPL-3.0, Rikiki87 |
 | `1046400.json` | Astalon: Tears of the Earth | © LABS Works, DANGEN Entertainment | [Ouro-dev/astalon-poptracker](https://github.com/Ouro-dev/astalon-poptracker) | MIT, `Copyright (c) 2024 Ouro` |
 | `504230.json` | Celeste | © Maddy Makes Games Inc., Extremely OK Games, Ltd. | [seto10987/Celeste-AP-Tracker](https://github.com/seto10987/Celeste-AP-Tracker) | MIT, `Copyright (c) 2023 seto10987` |
 | `368340.json` | CrossCode | © Radical Fish Games, Deck13 | [lurch9229/CrossCode-Poptracker-AP](https://github.com/lurch9229/CrossCode-Poptracker-AP) | MIT, `Copyright (c) 2023 lurch9229` |
 | `1342490.json` | DAEMON X MACHINA: TITANIC SCION | © Marvelous Inc. | [ryoma-yama/daemonxmachina-titanicscion-interactive-map](https://github.com/ryoma-yama/daemonxmachina-titanicscion-interactive-map) | MIT, `Copyright (c) 2025 RyomaY` |
 | `1562430.json` | DREDGE | © Black Salt Games, Team17 | [Fedjoyd/DREDGE-pack-poptracker](https://github.com/Fedjoyd/DREDGE-pack-poptracker) | MIT, `Copyright (c) 2025 Stripes007` |
 | `1203620.json` | Enshrouded | © Keen Games GmbH | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps) | GPL-3.0, HYPExMon5ter |
+| `377160.json` | Fallout 4 | © Bethesda Softworks | [ZippyParakeet097/commonwealth-survey](https://github.com/ZippyParakeet097/commonwealth-survey) | MIT, `Copyright (c) 2026 ZippyParakeet097` ; figurines : [Madden-debug/Fallout-4-Interactive-POI-Map](https://github.com/Madden-debug/Fallout-4-Interactive-POI-Map), `Copyright (c) 2020 Jake Dennison` |
 | `22380.json` | Fallout: New Vegas | © Bethesda Softworks, Obsidian Entertainment | [srt4rulez/fallout-new-vegas-interactive-map](https://github.com/srt4rulez/fallout-new-vegas-interactive-map) | MIT, `Copyright (c) 2020 Jake Dennison` |
 | `3599690.json` | Funi Raccoon Game | © Crayon, Kit, The Crayon Eating Company | [Jeffdev-Archipelago-Implementations/FuniRaccoonPopTracker](https://github.com/Jeffdev-Archipelago-Implementations/FuniRaccoonPopTracker) | MIT, `Copyright (c) 2025 Stripes007, Jeffdev` |
+| `1546970.json` | Grand Theft Auto III | © Rockstar Games | [jeanropke/GTA3Map](https://github.com/jeanropke/GTA3Map) | domaine public (Unlicense) |
+| `271590.json` | Grand Theft Auto V | © Rockstar Games | [rootBrz/collectibles-on-map-gta-5](https://github.com/rootBrz/collectibles-on-map-gta-5) | LGPL-2.1, rootBrz |
+| `1547000.json` | Grand Theft Auto: San Andreas | © Rockstar Games | [Flentric/SA.MapCollectibles](https://github.com/Flentric/SA.MapCollectibles) | MIT, `Copyright (c) 2026 Flentric` |
+| `1546990.json` | Grand Theft Auto: Vice City | © Rockstar Games | [Kryen112/GTAVC_AP_Poptracker](https://github.com/Kryen112/GTAVC_AP_Poptracker) | MIT, `Copyright (c) 2026 Kryen (Kryen112)` |
 | `2661300.json` | Grounded 2 | © Microsoft, Obsidian Entertainment, Eidos-Montréal | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps) | GPL-3.0, HYPExMon5ter |
 | `1231880.json` | Haiku, the Robot | © Mister Morris Games | [wildryce/arcadia-interactive-map](https://github.com/wildryce/arcadia-interactive-map) | MIT, `Copyright (c) 2022 Bryce` |
 | `2420110.json` | Horizon Forbidden West | © Sony Interactive Entertainment | [ZwillingTsuin/hfw-collectibles-tracker](https://github.com/ZwillingTsuin/hfw-collectibles-tracker) | GPL-3.0, ZwillingTsuin |
@@ -69,6 +75,7 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 | `1623730.json` | Palworld | © Pocketpair, Inc. | [dev-null-sec/palpagos-atlas](https://github.com/dev-null-sec/palpagos-atlas) | MIT, `Copyright (c) 2026 dev-null-sec (Palpagos Atlas Contributors)` |
 | `1799840.json` | Queen’s Domain | © Freshly Baked Games, Future Friends Games | [culk/queens-domain-poptracker-pack](https://github.com/culk/queens-domain-poptracker-pack) | MIT, `Copyright (c) 2026 culk` |
 | `400910.json` | Rabi-Ribi | © CreSpirit, GemaYue, Sekai Project | [lurch9229/rabi-ribi-tracker](https://github.com/lurch9229/rabi-ribi-tracker) | MIT, `Copyright (c) 2024 lurch9229` |
+| `1174180.json` | Red Dead Redemption 2 | © Rockstar Games | [jeanropke/RDOMap](https://github.com/jeanropke/RDOMap) | domaine public (Unlicense) |
 | `1643320.json` | S.T.A.L.K.E.R. 2: Heart of Chornobyl | © GSC Game World | [joric/stalker](https://github.com/joric/stalker) | domaine public (Unlicense) |
 | `757310.json` | Sable | © Shedworks, Raw Fury | [Thegamefire/SablePoptracker](https://github.com/Thegamefire/SablePoptracker) | MIT, `Copyright (c) 2025 Stripes007` |
 | `526870.json` | Satisfactory | © Coffee Stain Studios | [Albis0/ficsit_planner](https://github.com/Albis0/ficsit_planner) | GPL-3.0, Albis0 |
@@ -81,5 +88,6 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 | `2230650.json` | TEVI | © CreSpirit, GemaYue, ein Lee, PQube | [Swaga1icous/Tevi_Poptracker](https://github.com/Swaga1icous/Tevi_Poptracker) | MIT, `Copyright (c) 2025 Swaga1icous` |
 | `305620.json` | The Long Dark | © Hinterland Studio Inc. | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps) | GPL-3.0, HYPExMon5ter |
 | `1307580.json` | TOEM | © Something We Made, popagenda | [culk/toem-poptracker-pack](https://github.com/culk/toem-poptracker-pack) | MIT, `Copyright (c) 2026 culk` |
+| `2107550.json` | Valley Peaks | © Tub Club | [Omeletil/ValleyPeaksInteractiveMap](https://github.com/Omeletil/ValleyPeaksInteractiveMap) | GPL-3.0, Omeletil |
 | `458580.json` | Windlands 2 | © Psytec Games | [joric/windlands](https://github.com/joric/windlands) | domaine public (Unlicense) |
 | `334940.json` | Yoku’s Island Express | © Villa Gorilla, Team17 | [marcmagus/yoku-randomizer-tracker](https://github.com/marcmagus/yoku-randomizer-tracker) | MIT, `Copyright (c) 2022 marcmagus` |
