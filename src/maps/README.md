@@ -36,6 +36,7 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `1547000.webp` | Grand Theft Auto: San Andreas | © Rockstar Games | [gptrk0/mtasa-map-images](https://github.com/gptrk0/mtasa-map-images), image réduite |
 | `1546990.webp` | Grand Theft Auto: Vice City | © Rockstar Games | [denizariyan/GTA-Vice-City-Interactive-Map](https://github.com/denizariyan/GTA-Vice-City-Interactive-Map), image réduite |
 | `2661300/` | Grounded 2 | © Microsoft, Obsidian Entertainment, Eidos-Montréal | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps), image réduite |
+| `1284210/` | Guild Wars 2 | © ArenaNet, NCSOFT | [tuiles de l’API publique](https://wiki.guildwars2.com/wiki/API:Tile_service), image réduite |
 | `1231880.webp` | Haiku, the Robot | © Mister Morris Games | [wildryce/arcadia-interactive-map](https://github.com/wildryce/arcadia-interactive-map), image réduite |
 | `3286930/` | Heretic | © Raven Software, id Software | [Forsaken-angel/heretic-ap-tracker](https://github.com/Forsaken-angel/heretic-ap-tracker), image réduite |
 | `367520.webp` | Hollow Knight | © Team Cherry | [master-cheaf117/Hollow-Knight-Poptracker](https://github.com/master-cheaf117/Hollow-Knight-Poptracker), image réduite |

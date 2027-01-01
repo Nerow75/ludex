@@ -100,6 +100,11 @@
   --lx-space-16: 64px;
   --lx-space-18: 72px;
 
+  /* Trois écarts pour toute la mise en page, chacun le double du précédent. */
+  --lx-gap-in: var(--lx-space-2);
+  --lx-gap: var(--lx-space-4);
+  --lx-gap-section: var(--lx-space-8);
+
   --lx-control-xs: 24px;
   --lx-control-s: 28px;
   --lx-control-m: 32px;
