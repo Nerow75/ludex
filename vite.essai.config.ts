@@ -24,15 +24,18 @@ function released(tag: string): string {
   return resolve(folder, "src");
 }
 
-export default defineConfig(async () => {
+/** `--mode travail` (`npm run essai`) : le code du dossier de travail, avec les cartes, sur un serveur de développement. */
+export default defineConfig(async ({ mode }) => {
+  const local = mode === "travail";
   const { module } = await runnerImport<typeof import("./site/links")>("./site/links.ts");
   const { tag } = module.RELEASE;
   return {
     root: "site/essai/appli",
     base: "./",
     plugins: [react()],
-    define: { __VERSION__: JSON.stringify(tag) },
-    resolve: { alias: { ludex: released(`v${tag}`) } },
+    define: { __VERSION__: JSON.stringify(local ? "local" : tag), __LOCAL__: JSON.stringify(local) },
+    resolve: { alias: { ludex: local ? resolve("src") : released(`v${tag}`) } },
+    server: { host: "127.0.0.1", port: 4190, strictPort: true, fs: { allow: [resolve(".")] } },
     build: { outDir: "../../../dist-site/essai/appli", emptyOutDir: true, assetsInlineLimit: 0, chunkSizeWarningLimit: 1500 },
   };
 });
