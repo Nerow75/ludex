@@ -53,6 +53,7 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 | `2763670.json` | Arctic Eggs | © The Water Museum, CRITICAL REFLEX | [Rikiki87/ArcticEggs_Poptracker](https://github.com/Rikiki87/ArcticEggs_Poptracker) | GPL-3.0, Rikiki87 |
 | `1046400.json` | Astalon: Tears of the Earth | © LABS Works, DANGEN Entertainment | [Ouro-dev/astalon-poptracker](https://github.com/Ouro-dev/astalon-poptracker) | MIT, `Copyright (c) 2024 Ouro` |
 | `1086940.json` | Baldur's Gate 3 | © Larian Studios, Wizards of the Coast | [jeditobe1/bg3-ap-tracker](https://github.com/jeditobe1/bg3-ap-tracker) | MIT, `Copyright (c) 2026 BG3 AP community` |
+| `1478500.json` | Big Walk | © House House, Panic | [tyrope/BigWalkPoptracker](https://github.com/tyrope/BigWalkPoptracker) | MIT, `Copyright (c) 2026 Tyrope` |
 | `504230.json` | Celeste | © Maddy Makes Games Inc., Extremely OK Games, Ltd. | [seto10987/Celeste-AP-Tracker](https://github.com/seto10987/Celeste-AP-Tracker) | MIT, `Copyright (c) 2023 seto10987` |
 | `368340.json` | CrossCode | © Radical Fish Games, Deck13 | [lurch9229/CrossCode-Poptracker-AP](https://github.com/lurch9229/CrossCode-Poptracker-AP) | MIT, `Copyright (c) 2023 lurch9229` |
 | `1342490.json` | DAEMON X MACHINA: TITANIC SCION | © Marvelous Inc. | [ryoma-yama/daemonxmachina-titanicscion-interactive-map](https://github.com/ryoma-yama/daemonxmachina-titanicscion-interactive-map) | MIT, `Copyright (c) 2025 RyomaY` |
@@ -62,6 +63,7 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 | `1203620.json` | Enshrouded | © Keen Games GmbH | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps) | GPL-3.0, HYPExMon5ter |
 | `377160.json` | Fallout 4 | © Bethesda Softworks | [ZippyParakeet097/commonwealth-survey](https://github.com/ZippyParakeet097/commonwealth-survey) | MIT, `Copyright (c) 2026 ZippyParakeet097` ; figurines : [Madden-debug/Fallout-4-Interactive-POI-Map](https://github.com/Madden-debug/Fallout-4-Interactive-POI-Map), `Copyright (c) 2020 Jake Dennison` |
 | `22380.json` | Fallout: New Vegas | © Bethesda Softworks, Obsidian Entertainment | [srt4rulez/fallout-new-vegas-interactive-map](https://github.com/srt4rulez/fallout-new-vegas-interactive-map) | MIT, `Copyright (c) 2020 Jake Dennison` |
+| `39210.json` | FINAL FANTASY XIV Online | © SQUARE ENIX | [shonicth/FFXIV-PopTracker](https://github.com/shonicth/FFXIV-PopTracker) | MIT, `Copyright (c) 2025 Stripes007` |
 | `3599690.json` | Funi Raccoon Game | © Crayon, Kit, The Crayon Eating Company | [Jeffdev-Archipelago-Implementations/FuniRaccoonPopTracker](https://github.com/Jeffdev-Archipelago-Implementations/FuniRaccoonPopTracker) | MIT, `Copyright (c) 2025 Stripes007, Jeffdev` |
 | `916730.json` | Gato Roboto | © doinksoft, Devolver Digital | [Ravenmist-Games/Gato-Roboto-AP-Tracker](https://github.com/Ravenmist-Games/Gato-Roboto-AP-Tracker) | MIT, `Copyright (c) 2025 Nick Ryan` |
 | `1546970.json` | Grand Theft Auto III | © Rockstar Games | [jeanropke/GTA3Map](https://github.com/jeanropke/GTA3Map) | domaine public (Unlicense) |
@@ -95,10 +97,12 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 | `304240.json` | Resident Evil (HD Remaster) | © Capcom | [eggu/resident-evil-hd-annotated-map](https://github.com/eggu/resident-evil-hd-annotated-map) | MIT, `Copyright (c) 2026 Kurt Seong` |
 | `339340.json` | Resident Evil 0 | © Capcom | [eggu/resident-evil-0-annotated-map](https://github.com/eggu/resident-evil-0-annotated-map) | MIT, `Copyright (c) 2026 Kurt Seong` |
 | `4249110.json` | Resident Evil 2 (1998) | © Capcom | [eggu/resident-evil-2-annotated-map](https://github.com/eggu/resident-evil-2-annotated-map) | MIT, `Copyright (c) 2026 Kurt Seong` |
+| `952060.json` | Resident Evil 3 (2020) | © CAPCOM | [TheRealSolidusSnake/RE3R_Poptracker](https://github.com/TheRealSolidusSnake/RE3R_Poptracker) | MIT, `Copyright (c) 2025 Solidus Snake` |
 | `4249120.json` | Resident Evil 3: Nemesis (1999) | © Capcom | [eggu/resident-evil-3-annotated-map](https://github.com/eggu/resident-evil-3-annotated-map) | MIT, `Copyright (c) 2026 Kurt Seong` |
 | `1643320.json` | S.T.A.L.K.E.R. 2: Heart of Chornobyl | © GSC Game World | [joric/stalker](https://github.com/joric/stalker) | domaine public (Unlicense) |
 | `757310.json` | Sable | © Shedworks, Raw Fury | [Thegamefire/SablePoptracker](https://github.com/Thegamefire/SablePoptracker) | MIT, `Copyright (c) 2025 Stripes007` |
 | `526870.json` | Satisfactory | © Coffee Stain Studios | [Albis0/ficsit_planner](https://github.com/Albis0/ficsit_planner) | GPL-3.0, Albis0 |
+| `1657630.json` | Slime Rancher 2 | © Monomi Park | [maidiance/SlimeRancher2Poptracker](https://github.com/maidiance/SlimeRancher2Poptracker) | MIT, `Copyright (c) 2026 maidiance` |
 | `1326470.json` | Sons of the Forest | © Endnight Games | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps) | GPL-3.0, HYPExMon5ter |
 | `446840.json` | Splasher | © Splashteam, Playdius | [Ung-W/Splasher-AP-Poptracker](https://github.com/Ung-W/Splasher-AP-Poptracker) | MIT, `Copyright (c) 2025 Stripes007` |
 | `969990.json` | SpongeBob SquarePants: Battle for Bikini Bottom, Rehydrated | © Viacom International Inc., THQ Nordic | [Cyb3RGER/bfbb_ap_pack](https://github.com/Cyb3RGER/bfbb_ap_pack) | MIT, `Copyright (c) 2020-2023 Cyb3R` |
@@ -109,6 +113,9 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 | `2230650.json` | TEVI | © CreSpirit, GemaYue, ein Lee, PQube | [Swaga1icous/Tevi_Poptracker](https://github.com/Swaga1icous/Tevi_Poptracker) | MIT, `Copyright (c) 2025 Swaga1icous` |
 | `305620.json` | The Long Dark | © Hinterland Studio Inc. | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps) | GPL-3.0, HYPExMon5ter |
 | `1307580.json` | TOEM | © Something We Made, popagenda | [culk/toem-poptracker-pack](https://github.com/culk/toem-poptracker-pack) | MIT, `Copyright (c) 2026 culk` |
+| `405830.json` | Turok 2: Seeds of Evil | © Nightdive Studios, Universal Studios | [chikakoo/Turok-2-Poptracker](https://github.com/chikakoo/Turok-2-Poptracker) | MIT, `Copyright (c) 2026 chikakoo` |
 | `2107550.json` | Valley Peaks | © Tub Club | [Omeletil/ValleyPeaksInteractiveMap](https://github.com/Omeletil/ValleyPeaksInteractiveMap) | GPL-3.0, Omeletil |
+| `1005450.json` | Vision Soft Reset | © Seafloor Games | [kumquat-ir/vsr-tracker](https://github.com/kumquat-ir/vsr-tracker) | MIT, `Copyright (c) 2026 hellfall` |
 | `458580.json` | Windlands 2 | © Psytec Games | [joric/windlands](https://github.com/joric/windlands) | domaine public (Unlicense) |
 | `334940.json` | Yoku’s Island Express | © Villa Gorilla, Team17 | [marcmagus/yoku-randomizer-tracker](https://github.com/marcmagus/yoku-randomizer-tracker) | MIT, `Copyright (c) 2022 marcmagus` |
+| `360830.json` | Yooka-Laylee | © Playtonic Games | [RisingPhoenix64/Yooka-Laylee-AP-tracker](https://github.com/RisingPhoenix64/Yooka-Laylee-AP-tracker) | MIT, `Copyright (c) 2024 RisingPhoenix64` |
