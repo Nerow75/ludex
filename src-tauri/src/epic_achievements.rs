@@ -242,13 +242,23 @@ impl Cache {
         cache
     }
 
+    /// Oublie tout. Fichier impossible à supprimer : réécrit vide.
+    fn erase(&mut self) {
+        self.claim(None);
+        self.games.clear();
+        if std::fs::remove_file(&self.path).is_err() && self.path.exists() {
+            self.save();
+        }
+    }
+
     fn save(&self) {
+        let tmp = self.path.with_extension("json.tmp");
         let write = || -> Result<(), String> {
-            let tmp = self.path.with_extension("json.tmp");
             std::fs::write(&tmp, serde_json::to_vec(self).map_err(|e| e.to_string())?).map_err(|e| e.to_string())?;
             std::fs::rename(&tmp, &self.path).map_err(|e| e.to_string())
         };
         if let Err(e) = write() {
+            let _ = std::fs::remove_file(&tmp);
             log::warn!("Succès Epic non enregistrés : {e}");
         }
     }
@@ -510,6 +520,9 @@ fn stopped(e: &str) -> bool {
 fn fetch_one(app: &AppHandle, todo: &Todo) -> bool {
     let (Some(epic), Some(ours)) = (app.try_state::<Epic>(), get()) else { return false };
     let lang = language();
+    if epic.user().is_none() {
+        return false;
+    }
     if todo.list {
         let items = match request_list(&api::agent(), ENDPOINT, &todo.namespace, lang) {
             Ok(items) => items,
@@ -517,6 +530,9 @@ fn fetch_one(app: &AppHandle, todo: &Todo) -> bool {
         };
         let steam = todo.appid.filter(|_| !items.is_empty()).map_or(Some(Vec::new()), |a| lists::read(a).ok());
         let Ok(mut cache) = lock(&ours.cache) else { return false };
+        if epic.user().is_none() {
+            return false;
+        }
         cache.record_list(todo, items, steam.as_deref(), now(), lang);
         cache.save();
     }
@@ -585,11 +601,13 @@ fn publish(app: &AppHandle, pick: impl Fn(&Game) -> bool) {
 /// sans tenir de verrou pendant les requêtes. Rien sans compte Epic connecté.
 pub fn resolve(app: AppHandle) {
     let Some(ours) = get() else { return };
-    let Some(user) = app.try_state::<Epic>().and_then(|e| e.user()) else { return };
-    if lock(&ours.cache).is_ok_and(|mut c| c.claim(Some(&user))) {
-        publish(&app, |_| true);
+    let user = app.try_state::<Epic>().and_then(|e| e.user());
+    if let Some(user) = &user {
+        let _ = lock(&ours.cache).map(|mut c| c.claim(Some(user)));
     }
-    if to_fetch(&app, None).is_empty() || ours.busy.swap(true, Ordering::SeqCst) {
+    // Une déconnexion a pu tomber pendant le scan : l'état des jeux est toujours remis d'accord.
+    publish(&app, |_| true);
+    if user.is_none() || to_fetch(&app, None).is_empty() || ours.busy.swap(true, Ordering::SeqCst) {
         return;
     }
     std::thread::spawn(move || {
@@ -609,9 +627,7 @@ pub fn resolve(app: AppHandle) {
 pub fn forget(app: &AppHandle) {
     let Some(ours) = get() else { return };
     if let Ok(mut cache) = lock(&ours.cache) {
-        cache.claim(None);
-        cache.games.clear();
-        let _ = std::fs::remove_file(&cache.path);
+        cache.erase();
     }
     publish(app, |_| true);
 }

@@ -166,6 +166,10 @@ fn now() -> u64 {
     std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).map_or(0, |d| d.as_secs())
 }
 
+fn signed_out() -> String {
+    tr!("Aucun compte Epic connecté.", "No Epic account signed in.")
+}
+
 impl Epic {
     pub fn new(data_dir: &Path) -> Epic {
         let vault_path = vault::path_in(data_dir);
@@ -214,9 +218,27 @@ impl Epic {
     }
 
     fn store(&self, session: Option<Session>) -> Result<(), String> {
+        let mut current = lock(&self.session)?;
         vault::save_slot(&self.vault_path, Slot::Epic, session.as_ref())?;
-        *lock(&self.session)? = session;
+        *current = session;
         Ok(())
+    }
+
+    /// Cette session est-elle encore celle du compte ? Non après une déconnexion ou un autre compte.
+    fn holds(&self, session: &Session) -> bool {
+        lock(&self.session).is_ok_and(|s| s.as_ref().is_some_and(|s| s.refresh_token == session.refresh_token))
+    }
+
+    /// Remplace une session par sa version renouvelée, seulement si elle est encore en place :
+    /// une déconnexion faite pendant la requête n'est jamais annulée. `false` : rien n'a changé.
+    fn renew(&self, old: &Session, fresh: &Session) -> Result<bool, String> {
+        let mut current = lock(&self.session)?;
+        if current.as_ref().is_none_or(|s| s.refresh_token != old.refresh_token) {
+            return Ok(false);
+        }
+        vault::save_slot(&self.vault_path, Slot::Epic, Some(fresh))?;
+        *current = Some(fresh.clone());
+        Ok(true)
     }
 
     /// Requête au compte avec un jeton valide : rafraîchi s'il expire, puis une seconde fois si
@@ -226,7 +248,7 @@ impl Epic {
         if self.expired.load(Ordering::SeqCst) {
             return Err(Failure::Unauthorized.message());
         }
-        let mut session = lock(&self.session)?.clone().ok_or_else(|| tr!("Aucun compte Epic connecté.", "No Epic account signed in."))?;
+        let mut session = lock(&self.session)?.clone().ok_or_else(signed_out)?;
         let mut refreshed = false;
         if api::needs_refresh(&session, now()) {
             session = self.refresh(app, agent, &session)?;
@@ -265,10 +287,14 @@ impl Epic {
     fn refresh(&self, app: &AppHandle, agent: &ureq::Agent, session: &Session) -> Result<Session, String> {
         match api::token(agent, &self.ends, Grant::Refresh(&session.refresh_token), now(), Some(session)) {
             Ok(fresh) => {
-                self.store(Some(fresh.clone()))?;
+                if !self.renew(session, &fresh)? {
+                    let _ = api::kill_session(agent, &self.ends, &fresh);
+                    return Err(signed_out());
+                }
                 crate::diagnostic::ok(crate::diagnostic::Service::Epic);
                 Ok(fresh)
             }
+            Err(_) if !self.holds(session) => Err(signed_out()),
             Err(e) => Err(self.failed(app, e)),
         }
     }
@@ -667,6 +693,27 @@ mod tests {
         assert!(seen[1].contains("Authorization: bearer eg1~faux-jeton-d-acces"));
         assert!(seen[2].starts_with("GET /library/api/public/items?includeMetadata=true&cursor=curseur-page-2 HTTP"));
         assert!(seen[3].starts_with("GET /catalog/api/shared/namespace/9773aa1aa54f4f7b80e44bef04986cea/bulk/items?id=530145df28a24424923f5828cc9031a1&"));
+    }
+
+    /// Le coffre est chiffré par Windows.
+    #[cfg(windows)]
+    #[test]
+    fn a_renewed_token_never_undoes_a_sign_out() {
+        let dir = std::env::temp_dir().join(format!("ludex-epic-renew-{}", std::process::id()));
+        std::fs::create_dir_all(&dir).unwrap();
+        let session = |user: &str, token: &str| Session { access_token: "a".into(), refresh_token: token.into(), expires_at: 1, user_id: user.repeat(32), username: None };
+        let epic = Epic::new(&dir);
+        let saved = || vault::load_slot(&vault::path_in(&dir), Slot::Epic).unwrap().map(|s| s.refresh_token);
+        epic.store(Some(session("a", "A1"))).unwrap();
+        assert!(epic.renew(&session("a", "A1"), &session("a", "A2")).unwrap());
+        assert_eq!(saved().as_deref(), Some("A2"));
+        epic.store(None).unwrap();
+        assert!(!epic.renew(&session("a", "A2"), &session("a", "A3")).unwrap());
+        assert!(saved().is_none() && epic.owner().is_none());
+        epic.store(Some(session("b", "B1"))).unwrap();
+        assert!(!epic.renew(&session("a", "A2"), &session("a", "A3")).unwrap());
+        assert_eq!(saved().as_deref(), Some("B1"));
+        let _ = std::fs::remove_dir_all(dir);
     }
 
     #[test]

@@ -180,6 +180,9 @@ fn relit_son_fichier_avec_les_memes_filtres() {
     let again = Cache::load(&dir);
     assert_eq!(again.summary("min"), cache.summary("min"));
     assert_eq!(again.games["min"].items[0].icon, None);
+    let mut gone = again;
+    gone.erase();
+    assert!(!dir.join(FILE).exists() && gone.games.is_empty() && gone.user.is_none());
     std::fs::write(dir.join(FILE), r#"{"version":0,"games":{"min":{}}}"#).unwrap();
     assert!(Cache::load(&dir).games.is_empty());
     let _ = std::fs::remove_dir_all(dir);

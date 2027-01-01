@@ -60,7 +60,7 @@ Every request goes straight from your PC to the service, over HTTPS, without coo
 | `api.steampowered.com/IStoreService/GetTagList` | At most every 30 days | Language |
 | `api.steampowered.com/ISteamNews/GetNewsForApp` | When a game page opens (if its news is over 6 h old), and once a day for "Playing" games | The game's Steam number |
 | `api.steampowered.com/ISteamUserStats/GetGlobalAchievementPercentagesForApp` | Showcase, achievement list and the game you're working to platinum, shown on Home, kept 7 days | The game's Steam number |
-| `api.steampowered.com/IPlayerService/GetGameAchievements` | Achievements tab of a game whose store doesn't share your progress, Home if it's the game you want to platinum, or "Reveal" on a hidden achievement, kept 7 days | The game's Steam number and language |
+| `api.steampowered.com/IPlayerService/GetGameAchievements` | Achievements tab of a game whose store doesn't share your progress, Home if it's the game you want to platinum, or "Reveal" on a hidden achievement, kept 7 days; with the Epic account signed in: also after a scan, for your installed Epic games | The game's Steam number and language |
 | `api.steampowered.com/ISteamRemoteStorage/GetPublishedFileDetails` | Mods tab of a Steam game, kept 30 days | Numbers of the installed Workshop mods |
 
 ### Microsoft Store (no account)
@@ -92,7 +92,7 @@ Every request goes straight from your PC to the service, over HTTPS, without coo
 
 ### Optional accounts: GOG and Epic Games (off by default)
 
-Only if you connect these accounts in Settings > Accounts, for the "Not installed" section (games you own that aren't on this PC) and the achievements of your GOG and Epic games. You sign in on the store's own page, in a separate private window: Ludex never sees your login or password. It keeps only the store's tokens, encrypted for your Windows account (DPAPI) in `comptes.bin`, never shown to the interface, the log, the Diagnostic or the export. "Sign out" erases the tokens and the list.
+Only if you connect these accounts in Settings > Accounts, for the "Not installed" section (games you own that aren't on this PC) and the achievements of your GOG and Epic games. You sign in on the store's own page, in a separate private window: Ludex never sees your login or password. From your sign-in, it keeps only the store's tokens, encrypted for your Windows account (DPAPI) in `comptes.bin`, never shown to the interface, the log, the Diagnostic or the export. "Sign out" erases the tokens and the list.
 
 | Host | When | Sent |
 | --- | --- | --- |
@@ -106,11 +106,11 @@ Only if you connect these accounts in Settings > Accounts, for the "Not installe
 | `account-public-service-prod03.ol.epicgames.com` | Token exchange, renewal and revocation (on sign-out) | The sign-in code given by Epic, then the refresh token; public client id of the Epic launcher |
 | `library-service.live.use1a.on.epicgames.com` | List of your games, read again after 6 h or with "Reload" | Epic's access token |
 | `catalog-public-service-prod06.ol.epicgames.com` | Owned game details (title, type, platform, image), kept 30 days | Catalog numbers of the games; Epic's access token |
-| `store.epicgames.com/graphql` (list) | Public achievement list of installed Epic games, kept 7 days: after a scan, on sign-in, and when you open the Achievements tab | The game's Epic identifier and the language, no token or account |
+| `store.epicgames.com/graphql` (list) | Public achievement list of installed Epic games, kept 7 days (less if Steam didn't answer, see below): after a scan, on sign-in, and when you open the Achievements tab | The game's Epic identifier and the language, no token or account |
 | `store.epicgames.com/graphql` (your achievements) | Only for a game that has achievements on Epic: once a day at most per game (sooner if you played it since), and when you open the Achievements tab, or Home for the game you want to platinum, if they're older than 10 min | Access token, your Epic account number, the game's Epic identifier |
 | `shared-static-prod.epicgames.com` | Epic achievement icons | The image address |
 
-To match an Epic achievement with the game's Steam version (tips, map), Ludex also asks for Steam's public list, with only the game's Steam number and the language. Signing out deletes the achievements read.
+To match an Epic achievement with the game's Steam version (tips, map), Ludex also asks for Steam's public list, with only the game's Steam number and the language. Your Epic account number and the achievements read are kept on your PC, in Ludex's data folder, unencrypted; signing out deletes them.
 
 Ludex downloads nothing for Epic: "Install in Epic" opens the Epic launcher on your PC on the game.
 
