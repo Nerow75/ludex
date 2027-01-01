@@ -1,7 +1,7 @@
 {
   "appid": 2215430,
   "game": "Ghost of Tsushima DIRECTOR'S CUT",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "_autoGenTrophy_0001": {"fr": "Tempête imminente", "en": "Gathering Storm"},
     "_autoGenTrophy_0002": {"fr": "Point de non-retour", "en": "Point of No Return"},
@@ -133,6 +133,122 @@
       ]
     },
     {
+      "achievement": "_autoGenTrophy_0019",
+      "tip": {"fr": "La parade parfaite est une technique à acheter avec un point de technique : sans elle, le succès n'avance pas.", "en": "Perfect Parry is a technique you buy with a technique point: without it, the achievement does not move."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ghost-of-tsushima-guide-all-stances-and-techniques"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0021",
+      "tip": {"fr": "Il faut cinq victimes d'affilée, et les améliorations de la confrontation n'en permettent que trois. L'armure du clan Sakai, améliorée au maximum, ajoute les deux autres.", "en": "You need five kills in a row, and the Standoff upgrades only allow three. The fully upgraded Sakai Clan Armor adds the other two."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/armor-ghost-of-tsushima-2/"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0022",
+      "tip": {"fr": "Les attaques lourdes brisent la garde. Prends la posture qui répond à l'arme de l'ennemi, il sera ébranlé bien plus vite.", "en": "Heavy attacks break guards. Use the stance that answers the enemy's weapon and they will stagger much faster."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ghost-of-tsushima-guide-all-stances-and-techniques"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0023",
+      "tip": {"fr": "Aucun duel ne se perd : certains font partie de l'histoire, d'autres de récits que tu peux finir après.", "en": "No duel can be lost for good: some are part of the story, others belong to tales you can finish afterwards."},
+      "spoiler": {"fr": "Le récit mythique « The Six Blades of Kojiro » en contient six à lui seul.", "en": "The Six Blades of Kojiro mythic tale holds six of them on its own."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ghost-of-tsushima-guide-how-to-beat-all-bosses-and-duels"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0024",
+      "tip": {"fr": "Attire un ennemi au bord d'une falaise, puis pousse-le avec la charge d'épaule ou le coup de pied de la posture du vent.", "en": "Lure an enemy to a cliff edge, then push them with the shoulder charge or the Wind stance kick."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ghost-of-tsushima-guide-all-stances-and-techniques"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0025",
+      "tip": {"fr": "Cette posture arrive avec l'histoire. Elle se charge en tuant plusieurs ennemis sans être touché.", "en": "This stance comes with the story. It charges as you kill several enemies without being hit."},
+      "spoiler": {"fr": "L'armure du Fantôme réduit le nombre de victimes nécessaires pour la déclencher.", "en": "Your Ghost Armor lowers the number of kills needed to trigger it."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ghost-of-tsushima-guide-all-stances-and-techniques"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/ghost-armor-ghost-of-tsushima/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0026",
+      "tip": {"fr": "L'histoire seule ne suffit pas. Les récits et les camps mongols libérés font monter la légende le plus vite.", "en": "The story alone is not enough. Tales and liberated Mongol camps raise your legend the fastest."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ghost-of-tsushima-guide-how-to-raise-legend-level-and-earn-flowers-fast"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0027",
+      "tip": {"fr": "Observe les chefs mongols sans te faire repérer, ou tue-les : chacun te rapproche de la posture suivante.", "en": "Observe Mongol leaders unseen, or kill them: each one brings you closer to the next stance."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-observe-leaders-in-ghost-of-tsushima/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/stances-ghost-of-tsushima/"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0028",
+      "tip": {"fr": "L'histoire et la montée de ta légende débloquent ces armes. Garde ensuite quelques points de technique pour toutes les acheter.", "en": "The story and your growing legend unlock these weapons. Then keep some technique points to buy them all."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ghost-of-tsushima-guide-all-ghost-weapons-and-how-to-unlock-them"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0029",
+      "tip": {"fr": "Il te faudra du fer, de l'acier, puis de l'or pour les derniers niveaux. Garde ton or pour le sabre.", "en": "You will need iron, steel, then gold for the last levels. Save your gold for the sword."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ghost-of-tsushima-guide-how-to-farm-iron-steel-and-gold-and-upgrade-the-katana"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0030",
+      "tip": {"fr": "Les emplacements s'ouvrent en honorant les sanctuaires Inari : suis les renards que tu croises.", "en": "Slots open by honouring Inari shrines: follow the foxes you come across."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ghost-of-tsushima-guide-all-collectibles-and-their-locations"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0035",
+      "tip": {"fr": "Il y en a seize, souvent au bout d'un parcours d'escalade. Chacun donne un charme.", "en": "There are sixteen, often at the end of a climbing route. Each one gives a charm."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ghost-of-tsushima-guide-all-collectibles-and-their-locations"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0036",
+      "tip": {"fr": "La carte ne les montre pas. Quand le jeu te propose de t'incliner devant un petit autel, fais-le : il y en a dix en tout.", "en": "The map does not show them. When the game prompts you to bow at a small altar, do it: there are ten in all."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ghost-of-tsushima-guide-all-collectibles-and-their-locations"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0038",
+      "tip": {"fr": "Les deux marchands n'ont aucune piste dans le jeu. Il faut acheter chez chacun des deux.", "en": "The game gives no lead to either merchant. You need to buy from both of them."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/ghost-of-tsushima-all-dye-merchant-locations/"}
+      ]
+    },
+    {
       "achievement": "_autoGenTrophy_0039",
       "tip": {"fr": "Il faut porter quatre objets précis en même temps. Le dernier n'arrive qu'à la fin du jeu.", "en": "You must wear four specific items at the same time. The last one only comes late in the game."},
       "spoiler": {"fr": "L'armure de Gosaku teinte en bleu (la teinture « gardien de l'océan » d'un marchand), un bandeau posé en haut de la grande pagode du temple Jogaku et le fourreau au tanuki d'un pilier de l'honneur.", "en": "Gosaku's Armor in blue (a merchant's Ocean's Guardian dye), the Crooked Kama Headband on top of the tall pagoda at Jogaku Temple, and the Sly Tanuki sword kit from a Pillar of Honor."},
@@ -142,11 +258,113 @@
       ]
     },
     {
+      "achievement": "_autoGenTrophy_0042",
+      "tip": {"fr": "Porte la tenue du voyageur et règle le vent sur les témoignages : il t'y mène tout droit.", "en": "Wear the Traveler's Attire and set the Guiding Wind to records: it leads you straight to them."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ghost-of-tsushima-guide-all-collectibles-and-their-locations"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0043",
+      "tip": {"fr": "Porte la tenue du voyageur et règle le vent sur les artefacts : il t'y mène tout droit.", "en": "Wear the Traveler's Attire and set the Guiding Wind to artifacts: it leads you straight to them."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ghost-of-tsushima-guide-all-collectibles-and-their-locations"}
+      ]
+    },
+    {
       "achievement": "_autoGenTrophy_0044",
       "tip": {"fr": "Les sanctuaires d'Inari sont les plus longs : il y en a 49. Suis chaque renard que tu croises, il t'y mène.", "en": "The Inari Shrines take the longest: there are 49. Follow every fox you see, it leads you there."},
       "sources": [
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/fox-den-ghost-of-tsushima/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-fox-den-and-inari-shrine-locations"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0053",
+      "tip": {"fr": "Les quatre classes sont le samouraï, le chasseur, le ronin et l'assassin. Une seule est ouverte au début, les autres se débloquent en montant de rang.", "en": "The four classes are samurai, hunter, ronin and assassin. Only one is open at first, the others unlock as you rank up."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/ghost-of-tsushima-legends-change-class/"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0057",
+      "tip": {"fr": "Reste sur une seule classe : tu n'en as de toute façon qu'une au départ, et les autres s'ouvrent en montant de rang.", "en": "Stick to one class: you only have one at the start anyway, and the others open as you rank up."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/ghost-of-tsushima-legends-change-class/"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0059",
+      "tip": {"fr": "Tu gardes tes techniques, ton équipement et tes cosmétiques de la première partie : le début va bien plus vite.", "en": "You keep your techniques, gear and cosmetics from the first run: the start goes much faster."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/ghost-of-tsushima-new-game-plus/"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0064",
+      "tip": {"fr": "Il n'y en a que deux sur l'île. Écoute les habitants que tu croises : ce sont eux qui lancent ces récits.", "en": "There are only two on the island. Listen to the people you meet: they are the ones who start these tales."},
+      "spoiler": {"fr": "L'un parle de Black Hand Riku, l'autre de l'armure du cheval de ton clan.", "en": "One is about Black Hand Riku, the other about your clan's horse armor."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-mythic-tales-and-rewards"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ghost-of-tsushima-iki-island-guide-how-to-defeat-all-bosses-and-duels"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/252430/article/ghost-of-tsushima-iki-island-how-to-unlock-horse-customization-dyes-vendor-location-guide/"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0065",
+      "tip": {"fr": "Il y en a cinq sur Iki.", "en": "There are five on Iki."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-iki-island-memories-of-your-father-locations"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ghost-of-tsushima-iki-island-guide-all-collectibles-and-their-locations"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0068",
+      "tip": {"fr": "Il y en a huit, tous sur Iki. Le bronze suffit partout, inutile de viser mieux.", "en": "There are eight, all on Iki. Bronze is enough everywhere, no need to aim higher."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-iki-island-archery-challenge-locations"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ghost-of-tsushima-iki-island-guide-all-collectibles-and-their-locations"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0069",
+      "tip": {"fr": "Il y en a neuf sur Iki.", "en": "There are nine on Iki."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-iki-island-animal-sanctuary-locations"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ghost-of-tsushima-iki-island-guide-all-collectibles-and-their-locations"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0070",
+      "tip": {"fr": "Le tournoi s'ouvre en avançant dans l'histoire d'Iki. Quatre adversaires t'attendent, chacun avec ses propres attaques à apprendre.", "en": "The tournament opens as you progress through the Iki story. Four opponents await, each with their own attacks to learn."},
+      "spoiler": {"fr": "Le premier à toucher cinq fois gagne. Le quatrième n'apparaît qu'après les trois autres.", "en": "First to land five hits wins. The fourth only appears after the other three."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ghost-of-tsushima-iki-island-guide-how-to-defeat-all-bosses-and-duels"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/252430/article/ghost-of-tsushima-iki-island-how-to-unlock-horse-customization-dyes-vendor-location-guide/"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0071",
+      "tip": {"fr": "Le compte sur Iki : trois haïkus, deux onsens, un sanctuaire shinto et quatre bambous.", "en": "The count on Iki: three haiku, two hot springs, one Shinto shrine and four bamboo strikes."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ghost-of-tsushima-iki-island-guide-all-collectibles-and-their-locations"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-haiku-locations"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-bamboo-strike-locations"}
+      ]
+    },
+    {
+      "achievement": "_autoGenTrophy_0072",
+      "tip": {"fr": "Deux choses à débloquer avant d'acheter : le marchand lui-même, puis l'armure du cheval, qui vient d'une autre quête.", "en": "Two things to unlock before you buy: the merchant himself, then the horse armor, which comes from a different quest."},
+      "spoiler": {"fr": "Gagne les quatre duels du tournoi de la crique secrète pour faire apparaître le marchand. L'armure vient d'un récit mythique d'Iki.", "en": "Win the four duels of the Hidden Cove tournament to reveal the merchant. The armor comes from a mythic tale on Iki."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ghost-of-tsushima-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/252430/article/ghost-of-tsushima-iki-island-how-to-unlock-horse-customization-dyes-vendor-location-guide/"}
       ]
     }
   ]
