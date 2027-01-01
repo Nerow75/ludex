@@ -638,10 +638,10 @@ export interface GameMap {
   checked: string;
   credit: string;
   note: string | null;
-  width: number;
-  height: number;
+  /** Une seule image, ou une par niveau. */
+  plans: { key: string; name: string; width: number; height: number }[];
   categories: { key: string; name: string; achievement: string | null }[];
-  zones: { key: string; name: string; at: [number, number] | null }[];
+  zones: { key: string; plan: string; name: string; at: [number, number] | null }[];
   points: MapPoint[];
   found: string[];
 }
@@ -649,6 +649,7 @@ export interface MapPoint {
   id: string;
   category: string;
   zone: string;
+  plan: string;
   x: number;
   y: number;
   name: string;

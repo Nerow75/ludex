@@ -3,8 +3,9 @@
   "credit": "Hogwarts Legacy © Warner Bros. Entertainment Inc., Avalanche Software",
   "source": "https://github.com/QtVersed/hogwarts-legacy-save-map",
   "note": {"fr": "Pas encore sur la carte : le château, les pages Revelio et les donjons", "en": "Not on the map yet: the castle, Revelio pages and dungeons"},
-  "width": 2280,
-  "height": 3740,
+  "plans": [
+    {"key": "main", "name": {"fr": "Carte", "en": "Map"}, "width": 2280, "height": 3740}
+  ],
   "categories": [
     {"key": "merlin", "achievement": "PFA_37", "name": {"fr": "Épreuves de Merlin", "en": "Merlin Trials"}},
     {"key": "demiguise", "achievement": "PFA_40", "name": {"fr": "Statues de Demiguises hors du château", "en": "Demiguise Statues outside the castle"}},

@@ -1384,6 +1384,7 @@ button.stat:hover .stat__label svg { opacity: 1; }
 .gmap__zoom { position: absolute; right: var(--lx-space-3); bottom: var(--lx-space-3); z-index: 3; display: flex; gap: var(--lx-space-1); cursor: default; }
 .gmap__zoom .btn-icon { font-size: var(--lx-fs-xl); background: var(--lx-control-bg); }
 .gmap__zoom .btn-icon:hover { background: var(--lx-control-hover); }
+.gmap__plan { position: absolute; top: var(--lx-space-3); left: var(--lx-space-3); z-index: 3; max-width: calc(100% - 2 * var(--lx-space-3)); background: var(--lx-control-bg); cursor: pointer; }
 .gmap__empty { position: absolute; inset: 0; display: grid; place-items: center; color: var(--lx-on-art); pointer-events: none; }
 .gmap-side { display: flex; flex-direction: column; min-width: 0; min-height: 0; padding: var(--lx-space-4) var(--lx-space-2) var(--lx-space-2); border-radius: var(--lx-radius-l); background: var(--lx-surface); }
 .gmap-side h3 { margin: 0; padding: 0 var(--lx-space-3); font-size: var(--lx-fs-xl); font-weight: var(--lx-weight-medium); line-height: 1.2; font-variant-numeric: tabular-nums; }

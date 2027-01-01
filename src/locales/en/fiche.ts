@@ -332,6 +332,8 @@ export default {
     zoomIn: "Zoom in",
     zoomOut: "Zoom out",
     fit: "See everything",
+    plan: "Map to show",
+    planLeft: (name: string, left: number) => (left > 0 ? `${name}, ${enNum(left)} left` : `${name}, all found`),
     veilTitle: "This map gives the whole game away",
     veilText: "It also shows areas you haven't reached yet",
     veilShow: "Show the map",

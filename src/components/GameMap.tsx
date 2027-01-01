@@ -1,15 +1,14 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type PointerEvent, type ReactNode } from "react";
 import { gameMap, setMapFound, type Game, type GameMap as MapData, type MapPoint } from "../lib/api";
-import { bringIn, countCategories, crowded, fit, kindOf, isShown, keepInside, placeOf, startCategories, withFound, ZOOM_STEP, zoomAt, type View } from "../lib/gameMap";
+import { bringIn, countCategories, countPlans, crowded, fit, kindOf, isShown, keepInside, placeOf, startCategories, startPlan, withFound, ZOOM_STEP, zoomAt, type PlanCount, type View } from "../lib/gameMap";
 import { t } from "../lib/i18n";
 import { remember, rememberedText } from "../lib/library";
-import { MAP_IMAGES, THIN_LINES } from "../maps";
+import { mapImage, THIN_LINES } from "../maps";
 import { CheckIcon } from "./Icons";
 import { MapIcon } from "./MapIcons";
 
 export interface GameMapState {
   map: MapData;
-  image: string;
   found: ReadonlySet<string>;
   error: string | null;
   tick: (points: string[], value: boolean) => Promise<void>;
@@ -49,8 +48,8 @@ export function useGameMap(id: string): GameMapState | null | undefined {
     [id],
   );
   if (load?.id !== id) return undefined;
-  const image = load.map && MAP_IMAGES[load.map.appid];
-  return load.map && image ? { map: load.map, image, found, error, tick } : null;
+  const { map } = load;
+  return map?.plans.some((p) => mapImage(map.appid, p.key)) ? { map, found, error, tick } : null;
 }
 
 const SEEN = (appid: number) => `mapSeen.${appid}`;
@@ -89,13 +88,15 @@ const NARROW = 560;
 interface CanvasProps {
   state: GameMapState;
   title: string;
+  /** Carte montrée, parmi celles du jeu ; `points` ne contient que les siens. */
+  plan: string;
   points: MapPoint[];
   /** Petite carte dans une liste : la molette continue de faire défiler la page tant qu'on n'a pas cliqué dedans. */
   mini?: boolean;
   children?: ReactNode;
 }
 
-function MapCanvas({ state: { map, image, found, tick }, title, points, mini = false, children }: CanvasProps) {
+function MapCanvas({ state: { map, found, tick }, title, plan, points, mini = false, children }: CanvasProps) {
   const text = t.fiche.map;
   const host = useRef<HTMLDivElement>(null);
   const card = useRef<HTMLDivElement>(null);
@@ -106,13 +107,14 @@ function MapCanvas({ state: { map, image, found, tick }, title, points, mini = f
   const pressing = useRef(false);
   const refocus = useRef<string | null>(null);
   const [picked, setPicked] = useState<{ id: string; keys: boolean } | null>(null);
-  const world = useMemo(() => ({ w: map.width, h: map.height }), [map]);
+  const shownPlan = map.plans.find((p) => p.key === plan) ?? map.plans[0];
+  const world = useMemo(() => ({ w: shownPlan.width, h: shownPlan.height }), [shownPlan]);
   const zones = useMemo(() => new Map(map.zones.map((z) => [z.key, z.name])), [map]);
   const byId = useMemo(() => new Map(points.map((p) => [p.id, p])), [points]);
   const chosen = picked ? (byId.get(picked.id) ?? null) : null;
   const shown = useRef({ byId, chosen });
   shown.current = { byId, chosen };
-  const framed = mini ? points : map.points;
+  const framed = mini ? points : map.points.filter((p) => p.plan === plan);
 
   /** Pose la vue dans des variables CSS : déplacer la carte ne redessine rien dans React. */
   const apply = (next: View, smooth = false) => {
@@ -166,11 +168,14 @@ function MapCanvas({ state: { map, image, found, tick }, title, points, mini = f
       if (!view.current || !moved.current) frame();
       else apply(keepInside(view.current, box.current, world));
     };
+    // Autre carte du jeu : cadrée de nouveau, sans garder la fiche ouverte sur la précédente.
+    moved.current = false;
+    setPicked(null);
     measure();
     const seen = new ResizeObserver(measure);
     seen.observe(el);
     return () => seen.disconnect();
-  }, [map]);
+  }, [shownPlan]);
 
   // Après chaque rendu : points ajoutés ou retirés par un filtre, fiche ouverte, focus à rendre.
   useLayoutEffect(() => {
@@ -205,7 +210,7 @@ function MapCanvas({ state: { map, image, found, tick }, title, points, mini = f
 
   const onDown = (e: PointerEvent) => {
     pressing.current = true;
-    if (e.button !== 0 || !view.current || (e.target as Element).closest(".gmap__card, .gmap__zoom")) return;
+    if (e.button !== 0 || !view.current || (e.target as Element).closest(".gmap__card, .gmap__zoom, .gmap__plan")) return;
     drag.current = { x: e.clientX, y: e.clientY, from: view.current, on: false };
   };
   const onMove = (e: PointerEvent) => {
@@ -258,7 +263,7 @@ function MapCanvas({ state: { map, image, found, tick }, title, points, mini = f
         if (drag.current?.on) e.stopPropagation();
       }}
       onClick={(e) => {
-        if (picked && !(e.target as Element).closest(".gmap__pt, .gmap__card, .gmap__zoom")) setPicked(null);
+        if (picked && !(e.target as Element).closest(".gmap__pt, .gmap__card, .gmap__zoom, .gmap__plan")) setPicked(null);
       }}
       onKeyDown={(e) => {
         if (e.key !== "Escape" || !picked) return;
@@ -266,8 +271,8 @@ function MapCanvas({ state: { map, image, found, tick }, title, points, mini = f
         close();
       }}
     >
-      <img className="gmap__img" src={image} width={map.width} height={map.height} alt="" draggable={false} />
-      {map.zones.map((z) => z.at && <span key={z.key} className="gmap__zone" aria-hidden style={{ "--px": z.at[0], "--py": z.at[1] } as CSSProperties}>{z.name}</span>)}
+      <img className="gmap__img" src={mapImage(map.appid, shownPlan.key)} width={world.w} height={world.h} alt="" draggable={false} />
+      {map.zones.map((z) => z.plan === plan && z.at && <span key={z.key} className="gmap__zone" aria-hidden style={{ "--px": z.at[0], "--py": z.at[1] } as CSSProperties}>{z.name}</span>)}
       {points.map((p) => {
         const done = found.has(p.id);
         return (
@@ -314,6 +319,18 @@ function MapCanvas({ state: { map, image, found, tick }, title, points, mini = f
   );
 }
 
+/** Choix de la carte d'un jeu qui en a plusieurs, avec ce qu'il y reste à trouver. */
+function PlanPick({ plans, value, onChange }: { plans: PlanCount[]; value: string; onChange: (plan: string) => void }) {
+  const text = t.fiche.map;
+  if (plans.length < 2) return null;
+  return (
+    <select className="pick gmap__plan" data-nav-pad aria-label={text.plan} value={value} onChange={(e) => onChange(e.target.value)} onKeyDown={(e) => e.stopPropagation()}>
+      {plans.map((p) => <option key={p.key} value={p.key}>{p.total > 0 ? text.planLeft(p.name, p.left) : p.name}</option>)}
+    </select>
+  );
+}
+
+const PLAN = (appid: number) => `mapPlan.${appid}`;
 const SHOWN = (appid: number) => `mapShown.${appid}`;
 
 /** Onglet « Carte » : tous les objets du jeu, avec une liste pour choisir lesquels voir. */
@@ -323,7 +340,10 @@ export function MapTab({ game, state, only }: { game: Game; state: GameMapState;
   const [on, setOn] = useState<ReadonlySet<string>>(() => (only ? new Set([only]) : startCategories(map, rememberedText(SHOWN(map.appid)))));
   const [hideFound, setHideFound] = useState(false);
   const counts = useMemo(() => countCategories(map, found), [map, found]);
-  const points = useMemo(() => map.points.filter((p) => on.has(p.category) && !(hideFound && found.has(p.id))), [map, on, hideFound, found]);
+  const wanted = useMemo(() => map.points.filter((p) => on.has(p.category)), [map, on]);
+  const plans = useMemo(() => countPlans(map, wanted, found), [map, wanted, found]);
+  const [plan, setPlan] = useState(() => startPlan(plans, only ? null : rememberedText(PLAN(map.appid))));
+  const points = useMemo(() => wanted.filter((p) => p.plan === plan && !(hideFound && found.has(p.id))), [wanted, plan, hideFound, found]);
   const choose = (next: ReadonlySet<string>) => {
     setOn(next);
     remember(SHOWN(map.appid), JSON.stringify([...next]));
@@ -356,7 +376,15 @@ export function MapTab({ game, state, only }: { game: Game; state: GameMapState;
             </button>
           </div>
         </section>
-        <MapCanvas state={state} title={game.title} points={points}>
+        <MapCanvas state={state} title={game.title} plan={plan} points={points}>
+          <PlanPick
+            plans={plans}
+            value={plan}
+            onChange={(next) => {
+              setPlan(next);
+              remember(PLAN(map.appid), next);
+            }}
+          />
           {on.size === 0 && <p className="gmap__empty">{text.nothing}</p>}
         </MapCanvas>
       </div>
@@ -373,9 +401,14 @@ export function AchievementMap({ game, state, category, onOpen }: { game: Game; 
   const [undo, setUndo] = useState<string[] | null>(null);
   const points = useMemo(() => map.points.filter((p) => p.category === category), [map, category]);
   const left = points.filter((p) => !found.has(p.id)).map((p) => p.id);
+  const plans = useMemo(() => countPlans(map, points, found).filter((p) => p.total > 0), [map, points, found]);
+  const [plan, setPlan] = useState(() => startPlan(plans));
+  const here = useMemo(() => points.filter((p) => p.plan === plan), [points, plan]);
   return (
     <Veiled appid={map.appid} className="gmap-veil--mini">
-      <MapCanvas state={state} title={game.title} points={points} mini />
+      <MapCanvas state={state} title={game.title} plan={plan} points={here} mini>
+        <PlanPick plans={plans} value={plan} onChange={setPlan} />
+      </MapCanvas>
       <div className="ach__mapfoot">
         <p className="achs__note" aria-live="polite">{text.under(points.length - left.length, points.length)}</p>
         <span className="ach__acts">

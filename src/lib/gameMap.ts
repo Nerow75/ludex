@@ -117,3 +117,28 @@ export function withFound(found: ReadonlySet<string>, points: readonly string[],
   for (const p of points) value ? next.add(p) : next.delete(p);
   return next;
 }
+
+export interface PlanCount {
+  key: string;
+  name: string;
+  left: number;
+  total: number;
+}
+
+/** Ce qu'il reste à trouver sur chaque carte du jeu, parmi les points donnés. */
+export function countPlans(map: GameMap, points: readonly MapPoint[], found: ReadonlySet<string>): PlanCount[] {
+  const counts = new Map(map.plans.map((p) => [p.key, { key: p.key, name: p.name, left: 0, total: 0 }]));
+  for (const p of points) {
+    const c = counts.get(p.plan);
+    if (!c) continue;
+    c.total++;
+    if (!found.has(p.id)) c.left++;
+  }
+  return [...counts.values()];
+}
+
+/** Carte montrée à l'ouverture : la dernière choisie, sinon la première où il reste quelque chose, sinon la première qui a un point. */
+export function startPlan(plans: readonly PlanCount[], kept: string | null = null): string {
+  const pick = plans.find((p) => p.key === kept) ?? plans.find((p) => p.left > 0) ?? plans.find((p) => p.total > 0) ?? plans[0];
+  return pick?.key ?? "";
+}

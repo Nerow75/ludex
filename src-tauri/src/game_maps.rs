@@ -8,9 +8,26 @@ use std::collections::{BTreeMap, BTreeSet, HashSet};
 use tauri::{AppHandle, Manager};
 
 const FILES: &[(u32, &str)] = &[
+    (234_900, include_str!("game_maps/234900.json")),
+    (253_230, include_str!("game_maps/253230.json")),
+    (334_940, include_str!("game_maps/334940.json")),
+    (368_340, include_str!("game_maps/368340.json")),
+    (395_620, include_str!("game_maps/395620.json")),
+    (400_910, include_str!("game_maps/400910.json")),
+    (446_840, include_str!("game_maps/446840.json")),
+    (504_230, include_str!("game_maps/504230.json")),
+    (566_540, include_str!("game_maps/566540.json")),
+    (757_310, include_str!("game_maps/757310.json")),
     (813_630, include_str!("game_maps/813630.json")),
+    (969_990, include_str!("game_maps/969990.json")),
     (990_080, include_str!("game_maps/990080.json")),
     (1_030_300, include_str!("game_maps/1030300.json")),
+    (1_046_400, include_str!("game_maps/1046400.json")),
+    (1_307_580, include_str!("game_maps/1307580.json")),
+    (1_562_430, include_str!("game_maps/1562430.json")),
+    (1_799_840, include_str!("game_maps/1799840.json")),
+    (2_230_650, include_str!("game_maps/2230650.json")),
+    (3_599_690, include_str!("game_maps/3599690.json")),
 ];
 
 pub const MAX_FOUND: usize = 5000;
@@ -38,10 +55,22 @@ struct Category {
     name: Text,
 }
 
+/// Une image de carte : un jeu en a une seule, ou une par niveau.
+#[derive(Deserialize)]
+struct Plan {
+    key: String,
+    name: Text,
+    width: u32,
+    height: u32,
+}
+
+/// `plan` : la carte où se trouve la zone ; absent, c'est la première.
 #[derive(Deserialize)]
 struct Zone {
     #[serde(flatten)]
     name: Text,
+    #[serde(default)]
+    plan: Option<String>,
     #[serde(default)]
     at: Option<[f64; 2]>,
 }
@@ -62,8 +91,7 @@ struct File {
     credit: String,
     #[serde(default)]
     note: Option<Text>,
-    width: u32,
-    height: u32,
+    plans: Vec<Plan>,
     categories: Vec<Category>,
     zones: BTreeMap<String, Zone>,
     points: Vec<Point>,
@@ -76,10 +104,19 @@ pub struct CategoryView {
     achievement: Option<String>,
 }
 
+#[derive(Debug, PartialEq, Serialize)]
+pub struct PlanView {
+    key: String,
+    name: String,
+    width: u32,
+    height: u32,
+}
+
 /// `at` : où écrire le nom sur la carte ; absent quand la place n'est pas sûre.
 #[derive(Debug, PartialEq, Serialize)]
 pub struct ZoneView {
     key: String,
+    plan: String,
     name: String,
     at: Option<[f64; 2]>,
 }
@@ -90,6 +127,7 @@ pub struct PointView {
     id: String,
     category: String,
     zone: String,
+    plan: String,
     x: f64,
     y: f64,
     name: String,
@@ -101,8 +139,7 @@ pub struct MapView {
     checked: String,
     credit: String,
     note: Option<String>,
-    width: u32,
-    height: u32,
+    plans: Vec<PlanView>,
     categories: Vec<CategoryView>,
     zones: Vec<ZoneView>,
     points: Vec<PointView>,
@@ -116,19 +153,21 @@ fn file_of(appid: u32) -> Option<File> {
 fn view(appid: u32, file: File, found: &Found) -> MapView {
     let known: HashSet<&str> = file.points.iter().map(|p| p.id.as_str()).collect();
     let found = found.iter().filter(|f| known.contains(f.as_str())).cloned().collect();
+    let first = file.plans.first().map(|p| p.key.clone()).unwrap_or_default();
+    let plans: BTreeMap<String, String> = file.zones.iter().map(|(key, z)| (key.clone(), z.plan.clone().unwrap_or_else(|| first.clone()))).collect();
+    let plan_of = |zone: &str| plans.get(zone).cloned().unwrap_or_default();
     MapView {
         appid,
         checked: file.checked,
         credit: file.credit,
         note: file.note.map(Text::read),
-        width: file.width,
-        height: file.height,
+        plans: file.plans.into_iter().map(|p| PlanView { key: p.key, name: p.name.read(), width: p.width, height: p.height }).collect(),
         categories: file.categories.into_iter().map(|c| CategoryView { key: c.key, name: c.name.read(), achievement: c.achievement }).collect(),
-        zones: file.zones.into_iter().map(|(key, z)| ZoneView { key, name: z.name.read(), at: z.at }).collect(),
+        zones: file.zones.into_iter().map(|(key, z)| ZoneView { plan: plan_of(&key), key, name: z.name.read(), at: z.at }).collect(),
         points: file
             .points
             .into_iter()
-            .map(|p| PointView { id: p.id, category: p.category, zone: p.zone, x: p.x, y: p.y, name: p.name.read() })
+            .map(|p| PointView { id: p.id, category: p.category, plan: plan_of(&p.zone), zone: p.zone, x: p.x, y: p.y, name: p.name.read() })
             .collect(),
         found,
     }
@@ -214,7 +253,7 @@ mod tests {
     fn cartes_bien_ecrites() {
         for (appid, raw) in FILES {
             let file: File = serde_json::from_str(raw).unwrap_or_else(|e| panic!("{appid} : {e}"));
-            assert!(file.checked.len() == 10 && file.credit.contains('©') && file.width > 0 && file.height > 0, "{appid}");
+            assert!(file.checked.len() == 10 && file.credit.contains('©') && !file.plans.is_empty(), "{appid}");
             assert!(file.note.as_ref().is_none_or(|n| !n.fr.is_empty() && !n.en.is_empty()), "{appid}");
             let inside = |v: f64| (0.0..=1.0).contains(&v);
             let text = |t: &Text, at: &str| {
@@ -229,8 +268,17 @@ mod tests {
                 assert!(file.points.iter().any(|p| p.category == c.key), "{appid} {} : catégorie vide", c.key);
                 assert!(c.achievement.as_deref().is_none_or(crate::achievement_guides::api_name_ok), "{appid} {}", c.key);
             }
+            let plans: HashSet<&str> = file.plans.iter().map(|p| p.key.as_str()).collect();
+            assert_eq!(plans.len(), file.plans.len(), "{appid} : carte en double");
+            let image = |path: String| std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("../src/maps").join(path).is_file();
+            for p in &file.plans {
+                text(&p.name, &p.key);
+                assert!(p.width > 0 && p.height > 0, "{appid} {}", p.key);
+                assert!(image(format!("{appid}/{}.webp", p.key)) || image(format!("{appid}.webp")), "{appid} {} : image absente", p.key);
+            }
             for (key, z) in &file.zones {
                 text(&z.name, key);
+                assert!(z.plan.as_deref().is_none_or(|p| plans.contains(p)), "{appid} {key} : carte inconnue");
                 assert!(z.at.is_none_or(|[x, y]| inside(x) && inside(y)), "{appid} {key} : hors de la carte");
                 assert!(file.points.iter().any(|p| p.zone == *key), "{appid} {key} : zone vide");
             }

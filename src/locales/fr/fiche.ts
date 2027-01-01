@@ -334,6 +334,8 @@ export default {
     zoomIn: "Agrandir",
     zoomOut: "Réduire",
     fit: "Tout voir",
+    plan: "Carte à afficher",
+    planLeft: (name: string, left: number) => (left > 0 ? `${name}, encore ${frNum(left)}` : `${name}, tout trouvé`),
     veilTitle: "Cette carte dévoile tout le jeu",
     veilText: "On y voit aussi les zones où tu n'es pas encore allé",
     veilShow: "Afficher la carte",

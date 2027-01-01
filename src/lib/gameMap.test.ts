@@ -1,22 +1,24 @@
 import { describe, expect, it } from "vitest";
 import type { GameMap } from "./api";
-import { bringIn, countCategories, crowded, fit, isShown, keepInside, kindOf, placeOf, startCategories, withFound, ZOOM_MAX, zoomAt, zoomMin } from "./gameMap";
+import { bringIn, countCategories, countPlans, crowded, fit, isShown, keepInside, kindOf, placeOf, startCategories, startPlan, withFound, ZOOM_MAX, zoomAt, zoomMin } from "./gameMap";
 
 const world = { w: 4000, h: 2000 };
 const box = { w: 800, h: 600 };
-const point = (id: string, category: string, x: number, y: number) => ({ id, category, zone: "z", x, y, name: id });
+const point = (id: string, category: string, x: number, y: number) => ({ id, category, zone: "z", plan: "main", x, y, name: id });
 const map: GameMap = {
   appid: 1,
   checked: "2027-01-01",
   credit: "© Studio",
   note: null,
-  width: world.w,
-  height: world.h,
+  plans: [
+    { key: "main", name: "Surface", width: world.w, height: world.h },
+    { key: "low", name: "Sous-sol", width: 100, height: 100 },
+  ],
   categories: [
     { key: "flea", name: "Puces", achievement: "FLEAS" },
     { key: "relic", name: "Reliques", achievement: null },
   ],
-  zones: [{ key: "z", name: "Zone", at: null }],
+  zones: [{ key: "z", plan: "main", name: "Zone", at: null }],
   points: [point("a", "flea", 0.1, 0.1), point("b", "flea", 0.9, 0.9), point("c", "relic", 0.5, 0.5)],
   found: [],
 };
@@ -108,5 +110,21 @@ describe("coches et sortes d'objets", () => {
     expect([...startCategories(map, "[]")]).toEqual([]);
     expect([...startCategories(map, "{cassé")]).toEqual(["flea"]);
     expect([...startCategories({ ...map, categories: map.categories.map((c) => ({ ...c, achievement: null })) }, null)]).toEqual(["flea", "relic"]);
+  });
+});
+
+describe("jeux à plusieurs cartes", () => {
+  const points = [...map.points, { ...point("d", "flea", 0.2, 0.2), plan: "low" }];
+
+  it("compte ce qu'il reste sur chaque carte", () => {
+    expect(countPlans(map, points, new Set(["a"])).map((p) => [p.key, p.left, p.total])).toEqual([["main", 2, 3], ["low", 1, 1]]);
+  });
+
+  it("s'ouvre sur la dernière carte choisie, sinon là où il reste quelque chose", () => {
+    const plans = countPlans(map, points, new Set(["a", "b", "c"]));
+    expect(startPlan(plans, "main")).toBe("main");
+    expect(startPlan(plans, "disparue")).toBe("low");
+    expect(startPlan(countPlans(map, points, new Set(["a", "b", "c", "d"])))).toBe("main");
+    expect(startPlan([])).toBe("");
   });
 });

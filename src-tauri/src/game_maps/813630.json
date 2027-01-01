@@ -3,8 +3,9 @@
   "credit": "Supraland © Supra Games",
   "source": "https://github.com/joric/supraland",
   "note": {"fr": "Le contenu additionnel Crash n’est pas sur la carte", "en": "The Crash DLC is not on the map"},
-  "width": 3990,
-  "height": 3570,
+  "plans": [
+    {"key": "main", "name": {"fr": "Carte", "en": "Map"}, "width": 3990, "height": 3570}
+  ],
   "categories": [
     {"key": "chest", "achievement": "AllChests", "name": {"fr": "Coffres", "en": "Chests"}},
     {"key": "grave", "achievement": "AllGraves", "name": {"fr": "Tombes", "en": "Graves"}},
