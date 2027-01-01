@@ -1,0 +1,51 @@
+{
+  "appid": 1805480,
+  "game": "Like a Dragon: Ishin!",
+  "checked": "2027-01-01",
+  "hidden": {
+    "FIRST_TOSA": {"fr": "À la maison", "en": "Home, Sweet Home"},
+    "CLEAR_CHAPTER2": {"fr": "Perte d'un frère", "en": "Losing a Brother"},
+    "CLEAR_CHAPTER4": {"fr": "Une enquête brouillonne", "en": "A Messy Investigation"},
+    "CLEAR_CHAPTER6": {"fr": "C'était moins une !", "en": "That Was Close!"},
+    "CLEAR_CHAPTER8": {"fr": "Au fond du gouffre", "en": "The Bottom Drops Out"},
+    "CLEAR_CHAPTER10": {"fr": "Secrets révélés", "en": "Secrets Revealed"},
+    "CLEAR_CHAPTER12": {"fr": "Trahison", "en": "Cold Betrayal"},
+    "CLEAR_CHAPTER_ALL": {"fr": "Héros d'une nation", "en": "Hero of a Nation"},
+    "CLEAR_EX_HARD": {"fr": "Légende d'une ère", "en": "Legend of an Era"},
+    "WIN_ZETUGI_100": {"fr": "Frimeur", "en": "Showoff"}
+  },
+  "tips": [
+    {
+      "achievement": "ENTER_DUNGEON_3",
+      "tip": {"fr": "Avance dans l'histoire : ces donjons ne s'ouvrent qu'au chapitre 5.", "en": "Move the story forward: these dungeons only open in Chapter 5."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/443689/article/like-a-dragon-ishin-battle-dungeons-explained/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/like-a-dragon-ishin-guide-how-to-farm-xp-and-unlock-skills-faster"}
+      ]
+    },
+    {
+      "achievement": "GLOW_VEGETABLE_5",
+      "tip": {"fr": "Dépense ta Vertu dans les sanctuaires pour améliorer le jardin.", "en": "Spend your Virtue at the shrines to upgrade the garden."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/442437/article/like-a-dragon-ishin-how-to-earn-virtue/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/like-a-dragon-ishin-guide-how-to-farm-money"}
+      ]
+    },
+    {
+      "achievement": "FISHING_10",
+      "tip": {"fr": "Sers-toi d'appâts : tu prends plus de poissons, et de meilleurs. Le marchand d'appâts est à Rakunai.", "en": "Use bait: you catch more fish, and better ones. The bait seller is in Rakunai."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/442425/article/like-a-dragon-ishin-how-to-fish-a-well-rounded-cast-achievement-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/like-a-dragon-ishin-guide-how-to-farm-money"}
+      ]
+    },
+    {
+      "achievement": "PAY_BACK_ALL",
+      "tip": {"fr": "Tout passe par ta maison secondaire : cultive, cuisine, puis vends ou livre tes plats et tes légumes.", "en": "It all goes through your second home: grow, cook, then sell or deliver your dishes and vegetables."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/442437/article/like-a-dragon-ishin-how-to-earn-virtue/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/like-a-dragon-ishin-guide-how-to-farm-money"}
+      ]
+    }
+  ]
+}

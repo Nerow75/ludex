@@ -1,0 +1,81 @@
+{
+  "appid": 1556790,
+  "game": "Isonzo",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "ISONZO_ACH_THE_ENLIGHTMENT",
+      "tip": {"fr": "Joue officier : le pistolet lance-fusées fait partie de son équipement. Le tir direct tue, même s'il sert d'abord à marquer une zone.", "en": "Play the Officer: the flare gun is part of the kit. A direct hit kills, even though it is meant for marking an area."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/isonzo-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/isonzo-officer-guide.html"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/isonzo-ultimate-mountaineer-class-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ISONZO_ACH_12TH_BOTTLE_OF_THE_ISONZO",
+      "tip": {"fr": "Joue la classe Assaut, qui a la gourde dès le début. Le montagnard (Mountaineer) ne la gagne qu'au niveau 5.", "en": "Play the Assault class, which has the canteen from the start. The Mountaineer only earns it at level 5."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/isonzo-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/isonzo-ultimate-mountaineer-class-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ISONZO_ACH_THUS_WITH_A_KISS",
+      "tip": {"fr": "Joue officier : appelle le gaz sur un groupe d'ennemis, puis entre dans ton propre nuage.", "en": "Play the Officer: call in gas on a group of enemies, then step into your own cloud."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/isonzo-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/isonzo-basic-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ISONZO_ACH_THE_DEVILS_PAINTBRUSH",
+      "tip": {"fr": "Joue ingénieur : c'est lui qui construit les mitrailleuses lourdes, à des endroits prévus sur la carte.", "en": "Play the Engineer: that class builds the heavy machine guns, at set places on the map."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/isonzo-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/isonzo-basic-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ISONZO_ACH_COMPAGNIA_DELLA_MORTE",
+      "tip": {"fr": "Joue ingénieur : c'est la classe la plus efficace contre les barbelés.", "en": "Play the Engineer: it is the best class against barbed wire."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/isonzo-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/isonzo-basic-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ISONZO_ACH_GENERALISIMO",
+      "tip": {"fr": "Chaque appui de l'officier a son propre temps de recharge, par branche : artillerie, gaz, aviation. Alterne les trois au lieu d'attendre le même.", "en": "Each Officer call-in has its own cooldown, by branch: artillery, gas, aviation. Switch between the three instead of waiting for the same one."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/isonzo-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/isonzo-basic-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ISONZO_ACH_LUIGI_CADORNA",
+      "tip": {"fr": "Joue officier et donne un ordre juste à côté d'un objectif disputé : ton équipe y court, et les pertes s'accumulent.", "en": "Play the Officer and place an order right next to a contested objective: your team rushes there, and losses pile up."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/isonzo-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/isonzo-officer-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ISONZO_ACH_DIRTY_DOZEN",
+      "tip": {"fr": "Une offensive n'est pas une partie : c'est une suite de cartes. Reste jusqu'à la dernière pour qu'elle compte.", "en": "An offensive is not one match: it is a series of maps. Stay until the last one for it to count."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/isonzo-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/isonzo-basic-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ISONZO_ACH_THE_SHOW_MUST_GO_ON",
+      "tip": {"fr": "Pas besoin d'attendre l'ennemi : l'officier peut appeler lui-même le gaz, puis marcher dedans et siffler.", "en": "No need to wait for the enemy: the Officer can call in the gas, then walk into it and blow the whistle."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/isonzo-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/isonzo-basic-guide.html"}
+      ]
+    }
+  ]
+}

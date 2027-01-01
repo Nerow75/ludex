@@ -1,0 +1,62 @@
+{
+  "appid": 612880,
+  "game": "Wolfenstein II: The New Colossus",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ach_2": {"fr": "Porter le flambeau", "en": "Carrying the Torch"},
+    "ach_3": {"fr": "L'ennemi caché", "en": "Enemy Within"},
+    "ach_4": {"fr": "Amazing Grace", "en": "Amazing Grace"},
+    "ach_5": {"fr": "Des p*tains d'aliens de l'espace !", "en": "It's Fricking Space Aliens!"},
+    "ach_6": {"fr": "R.I.P.", "en": "R.I.P."},
+    "ach_7": {"fr": "Tout à fond !", "en": "All the Gains!"},
+    "ach_8": {"fr": "Sermons et alcool de contrebande", "en": "Sermons and Moonshine"},
+    "ach_9": {"fr": "Vénus", "en": "Venus"},
+    "ach_10": {"fr": "L'Ausmerzer", "en": "The Ausmerzer"},
+    "ach_32": {"fr": "Kung-Führer", "en": "Kick It"},
+    "ach_35": {"fr": "Gentil chien-chien", "en": "I'm Machine Enough"},
+    "ach_47": {"fr": "Retour à l'envoyeur", "en": "Taste of Your own Medicine"},
+    "ach_49": {"fr": "Respect et robustesse", "en": "Keep Playing"}
+  },
+  "tips": [
+    {
+      "achievement": "ach_14",
+      "tip": {"fr": "Aucun trésor ne se rate : les zones se revisitent depuis la carte (War Map). Garde la chasse pour la fin.", "en": "No gold can be missed: areas can be revisited from the War Map. Keep the hunt for the end."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/125484/article/wolfenstein-2-the-new-colossus-all-gold-locations-collectibles-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wolfenstein-2-the-new-colossus-guide-cheat-codes-collectible-locations-farming-perks-weapon-upgrade-locations"}
+      ]
+    },
+    {
+      "achievement": "ach_16",
+      "tip": {"fr": "Aucune carte ne se rate : tu peux retourner dans les zones depuis la carte (War Map). C'est plus tranquille une fois l'histoire finie.", "en": "No starcard can be missed: you can go back to areas from the War Map. It is calmer once the story is over."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/125493/article/wolfenstein-2-the-new-colossus-all-starcard-locations-collectibles-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wolfenstein-2-the-new-colossus-guide-cheat-codes-collectible-locations-farming-perks-weapon-upgrade-locations"}
+      ]
+    },
+    {
+      "achievement": "ach_27",
+      "tip": {"fr": "Les atouts montent avec la façon de tuer. Rejoue une petite mission de Manhattan en boucle : tu tues comme il faut, tu quittes, tu recommences. La difficulté la plus basse suffit.", "en": "Perks level up with the way you kill. Repeat a small Manhattan mission in a loop: get the right kills, leave, start again. The lowest difficulty is enough."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/125387/article/wolfenstein-2-the-new-colossus-how-to-farm-enigma-codes-max-perks/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wolfenstein-2-the-new-colossus-guide-cheat-codes-collectible-locations-farming-perks-weapon-upgrade-locations"}
+      ]
+    },
+    {
+      "achievement": "ach_28",
+      "tip": {"fr": "Les atouts montent avec la façon de tuer. Rejoue une petite mission de Manhattan en boucle : tu tues comme il faut, tu quittes, tu recommences. La difficulté la plus basse suffit.", "en": "Perks level up with the way you kill. Repeat a small Manhattan mission in a loop: get the right kills, leave, start again. The lowest difficulty is enough."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/125387/article/wolfenstein-2-the-new-colossus-how-to-farm-enigma-codes-max-perks/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wolfenstein-2-the-new-colossus-guide-cheat-codes-collectible-locations-farming-perks-weapon-upgrade-locations"}
+      ]
+    },
+    {
+      "achievement": "ach_45",
+      "tip": {"fr": "Les codes Enigma se prennent sur les commandants morts. S'il t'en manque, refais une mission de Manhattan qui en a deux tout près l'un de l'autre.", "en": "Enigma codes come from dead commanders. If you run short, replay a Manhattan mission that has two of them close together."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/125387/article/wolfenstein-2-the-new-colossus-how-to-farm-enigma-codes-max-perks/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wolfenstein-2-the-new-colossus-guide-cheat-codes-collectible-locations-farming-perks-weapon-upgrade-locations"}
+      ]
+    }
+  ]
+}
