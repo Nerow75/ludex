@@ -8,6 +8,8 @@ Les noms d'objets, de salles et de lieux appartiennent aux éditeurs des jeux. L
 | `367520.json` | [master-cheaf117/Hollow-Knight-Poptracker](https://github.com/master-cheaf117/Hollow-Knight-Poptracker), [ReznorMichael/hollow-knight-completion-check](https://github.com/ReznorMichael/hollow-knight-completion-check), [homothetyhk/HollowKnight.ItemChanger](https://github.com/homothetyhk/HollowKnight.ItemChanger) | GPL-3.0, GPL-3.0, LGPL-2.1 |
 | `990080.json` et `hogwarts.rs` | [QtVersed/hogwarts-legacy-save-map](https://github.com/QtVersed/hogwarts-legacy-save-map) | MIT |
 | `813630.json`, `1522870.json` et `unreal.rs` | [joric/supraland](https://github.com/joric/supraland) | domaine public (Unlicense) |
+| `1369630.json` et `ender_lilies.rs` | [ALLIA12/ender-lilies-compass](https://github.com/ALLIA12/ender-lilies-compass) | MIT |
+| `8190.json` et `just_cause.rs` | [KarboniteKream/JC2MapViewer](https://github.com/KarboniteKream/JC2MapViewer) (DerPlaya78), format recoupé avec [happyc0der/panau-completionist](https://github.com/happyc0der/panau-completionist) | LGPL-2.1, MIT |
 | `kraken.rs` | réécrit depuis [oozextract](https://github.com/lvlvllvlvllvlvl/oozextract) et sa version JavaScript de hogwarts-legacy-save-map | MIT |
 
 Le décodeur d'oozextract est un portage de [ooz](https://github.com/powzix/ooz). Texte de la licence MIT, pour les projets ci-dessus :
@@ -16,6 +18,8 @@ Le décodeur d'oozextract est un portage de [ooz](https://github.com/powzix/ooz)
 Copyright (c) 2026 mrtinotano
 Copyright (c) 2026 Hogwarts Legacy save map contributors
 Copyright (c) 2023 Malin001 (Legilimens, repris par hogwarts-legacy-save-map)
+Copyright (c) 2026 ALLIA12
+Copyright (c) 2026 happyc0der
 Copyright (c) oozextract contributors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
