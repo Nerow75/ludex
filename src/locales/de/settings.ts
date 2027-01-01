@@ -466,6 +466,7 @@ export default {
       store: { name: "Katalog des Microsoft Store", sent: "Titel von Spielen, die es nicht auf Steam gibt, um ein Cover zu finden." },
       hltb: { name: "HowLongToBeat", sent: "Spieltitel, für die Spiellänge." },
       saves: { name: "Spielstand-Datenbank Ludusavi (GitHub)", sent: "Nichts: Die Liste der Speicherorte wird heruntergeladen, höchstens einmal pro Woche." },
+      maps: { name: "Bilder der interaktiven Karten (GitHub)", sent: "Steam-Nummer des Spiels und Name des Levels, wenn eine Karte zum ersten Mal geöffnet wird. Nie, was du abgehakt hast." },
       retro: {
         name: "Cover von libretro-thumbnails (GitHub)",
         sent: "Die Konsole eines emulierten Spiels, um die Liste ihrer Cover zu lesen (höchstens einmal im Monat), dann der Name des passenden Covers.",

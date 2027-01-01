@@ -469,6 +469,7 @@ export default {
       store: { name: "Katalog Microsoft Store", sent: "Tytuły gier, których nie ma na Steam, żeby znaleźć okładkę." },
       hltb: { name: "HowLongToBeat", sent: "Tytuły gier, dla czasu przejścia." },
       saves: { name: "Baza zapisów Ludusavi (GitHub)", sent: "Nic: pobiera listę lokalizacji zapisów, najwyżej raz w tygodniu." },
+      maps: { name: "Obrazy map interaktywnych (GitHub)", sent: "Numer gry na Steamie i nazwa poziomu przy pierwszym otwarciu mapy. Nigdy to, co odhaczysz." },
       retro: {
         name: "Okładki libretro-thumbnails (GitHub)",
         sent: "Konsola emulowanej gry, żeby odczytać listę okładek (najwyżej raz w miesiącu), a potem nazwa pasującej okładki.",

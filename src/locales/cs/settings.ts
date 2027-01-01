@@ -468,6 +468,7 @@ export default {
       store: { name: "Katalog Microsoft Store", sent: "Názvy her, které nejsou na Steamu, kvůli nalezení obalu." },
       hltb: { name: "HowLongToBeat", sent: "Názvy her, kvůli délce hry." },
       saves: { name: "Databáze uložených pozic Ludusavi (GitHub)", sent: "Nic: stáhne se seznam umístění uložených pozic, nejvýše jednou týdně." },
+      maps: { name: "Obrázky interaktivních map (GitHub)", sent: "Číslo hry ve Steamu a název úrovně při prvním otevření mapy. Nikdy to, co jste odškrtli." },
       retro: {
         name: "Obaly libretro-thumbnails (GitHub)",
         sent: "Konzole emulované hry, kvůli načtení jejího seznamu obalů (nejvýše jednou měsíčně), a pak název odpovídajícího obalu.",

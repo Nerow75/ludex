@@ -3,7 +3,7 @@ import { gameMap, openMapHelp, setMapFound, type Game, type GameMap as MapData, 
 import { askedBy, bringIn, closeUp, countCategories, countPlans, crowded, fit, kindOf, isShown, keepInside, placeOf, startCategories, startPlan, withFound, ZOOM_STEP, zoomAt, type PlanCount, type View } from "../lib/gameMap";
 import { t } from "../lib/i18n";
 import { remember, rememberedText } from "../lib/library";
-import { mapImage, THIN_LINES } from "../maps";
+import { THIN_LINES } from "../maps";
 import { CheckIcon, ExternalIcon } from "./Icons";
 import { MapIcon } from "./MapIcons";
 
@@ -61,7 +61,7 @@ export function useGameMap(id: string): GameMapState | null | undefined {
   );
   if (load?.id !== id) return undefined;
   const { map } = load;
-  return map?.plans.some((p) => mapImage(map.appid, p.key)) ? { map, found, error, tick, look } : null;
+  return map ? { map, found, error, tick, look } : null;
 }
 
 const SEEN = (appid: number) => `mapSeen.${appid}`;
@@ -123,7 +123,12 @@ function MapCanvas({ state: { map, found, tick, look }, title, plan, points, min
   const refocus = useRef<string | null>(null);
   const keyMarkAt = useRef(0);
   const [picked, setPicked] = useState<{ id: string; keys: boolean } | null>(null);
+  const [picture, setPicture] = useState<{ of: string; state: "ready" | "failed" } | null>(null);
+  const [tries, setTries] = useState(0);
   const shownPlan = map.plans.find((p) => p.key === plan) ?? map.plans[0];
+  /** Téléchargée par Ludex à la première ouverture : en attente tant qu'elle n'a pas répondu. */
+  const image = tries ? `${shownPlan.image}&try=${tries}` : shownPlan.image;
+  const pictureState = picture?.of === image ? picture.state : null;
   const world = useMemo(() => ({ w: shownPlan.width, h: shownPlan.height }), [shownPlan]);
   const zones = useMemo(() => new Map(map.zones.map((z) => [z.key, z.name])), [map]);
   const byId = useMemo(() => new Map(points.map((p) => [p.id, p])), [points]);
@@ -277,7 +282,7 @@ function MapCanvas({ state: { map, found, tick, look }, title, plan, points, min
   return (
     <div
       ref={host}
-      className={`gmap ${mini ? "gmap--mini" : ""} ${THIN_LINES.has(map.appid) ? "gmap--thin" : ""}`}
+      className={`gmap ${mini ? "gmap--mini" : ""} ${THIN_LINES.has(map.appid) ? "gmap--thin" : ""} ${pictureState === "ready" ? "" : "is-waiting"}`}
       role="group"
       aria-label={text.label(title)}
       tabIndex={-1}
@@ -297,7 +302,23 @@ function MapCanvas({ state: { map, found, tick, look }, title, plan, points, min
         close();
       }}
     >
-      <img className="gmap__img" src={mapImage(map.appid, shownPlan.key)} width={world.w} height={world.h} alt="" draggable={false} />
+      <img
+        className="gmap__img"
+        key={image}
+        src={image}
+        width={world.w}
+        height={world.h}
+        alt=""
+        draggable={false}
+        onLoad={() => setPicture({ of: image, state: "ready" })}
+        onError={() => setPicture({ of: image, state: "failed" })}
+      />
+      {pictureState !== "ready" && (
+        <div className="gmap__wait" role="status">
+          <p>{pictureState ? text.failed : text.loading}</p>
+          {pictureState && <button type="button" className="btn-ghost" data-nav onClick={() => setTries((n) => n + 1)}>{text.retry}</button>}
+        </div>
+      )}
       {map.zones.map((z) => z.plan === plan && z.at && <span key={z.key} className="gmap__zone" aria-hidden style={{ "--px": z.at[0], "--py": z.at[1] } as CSSProperties}>{z.name}</span>)}
       {points.map((p) => {
         const done = found.has(p.id);
@@ -343,7 +364,7 @@ function MapCanvas({ state: { map, found, tick, look }, title, plan, points, min
         <div ref={card} className="gmap__card" role="group" aria-label={chosen.name}>
           {near && (
             <div className="gmap__near" aria-hidden>
-              <img src={mapImage(map.appid, shownPlan.key)} alt="" draggable={false} style={{ width: near.w, height: near.h, left: near.x, top: near.y }} />
+              <img src={image} alt="" draggable={false} style={{ width: near.w, height: near.h, left: near.x, top: near.y }} />
               <i style={{ left: near.at.x, top: near.at.y }} />
             </div>
           )}

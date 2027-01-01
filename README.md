@@ -151,6 +151,7 @@ Ludex n'envoie aucune télémétrie et ne crée un profil en ligne que si tu le 
 | `github.com`, `api.github.com` (versions bêta seulement) | Mises à jour de Ludex | Rien (lecture de la dernière version, puis téléchargement de l'installeur) |
 | `raw.githubusercontent.com` | Base des sauvegardes Ludusavi | Rien (téléchargement de la liste, une fois par semaine au plus) |
 | `api.github.com`, `raw.githubusercontent.com` | Jaquettes des jeux d'émulateur ([libretro-thumbnails](https://github.com/libretro-thumbnails)) | Nom de la console, puis adresse de la jaquette retenue |
+| `raw.githubusercontent.com` | Images des cartes interactives, à la première ouverture d'une carte | Numéro Steam du jeu et nom du niveau, dans l'adresse de l'image |
 | `raw.githubusercontent.com` | Genre, année et studio des jeux d'émulateur ([libretro-database](https://github.com/libretro/libretro-database)) | Nom de la console |
 | `www.wikidata.org`, `fr.wikipedia.org`, `en.wikipedia.org` | Description des jeux d'émulateur | Titres et consoles de ces jeux |
 | `store.steampowered.com` | Jaquettes, configuration requise | Titres des jeux à habiller, numéros Steam (appids) |

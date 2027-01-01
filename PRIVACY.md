@@ -27,6 +27,12 @@ Toutes les requêtes partent directement de ton PC vers le service, en HTTPS, sa
 | --- | --- | --- |
 | `raw.githubusercontent.com` | Au plus une fois par semaine, après un scan | Rien : téléchargement du manifeste de [Ludusavi](https://github.com/mtkennerly/ludusavi-manifest) ; un manifeste inchangé n'est pas retéléchargé (`If-None-Match` avec l'étiquette donnée par GitHub) |
 
+### Cartes interactives
+
+| Hôte | Quand | Envoyé |
+| --- | --- | --- |
+| `raw.githubusercontent.com` | À la première ouverture de chaque carte, puis plus jamais pour cette image (sans redirection) | Adresse de l'image dans le dépôt de Ludex : numéro Steam du jeu et nom du niveau. Ni les points, ni ce que tu as coché |
+
 ### Jaquettes des jeux d'émulateur
 
 | Hôte | Quand | Envoyé |

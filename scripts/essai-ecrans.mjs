@@ -1,5 +1,5 @@
 import { spawn, execFileSync, execSync } from "node:child_process";
-import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { appendFileSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const [exe, sortie] = process.argv.slice(2);
@@ -366,6 +366,9 @@ if (STEAM) {
     await photo("50-carte-voile");
     await souris(".sheet .gmap-veil__show");
     verifier(await jusqua(() => lire(`(document.querySelector(".sheet .gmap__img")?.naturalWidth ?? 0) > 0`), 20000), "l'image de la carte ne s'affiche pas");
+    verifier(await jusqua(async () => (await combien(".sheet .gmap.is-waiting")) === 0), "la carte reste en attente");
+    const gardees = DONNEES && join(DONNEES, "..", "images", "maps");
+    if (gardees) verifier(existsSync(gardees) && readdirSync(gardees).some((f) => f.startsWith("367520-")), "la carte téléchargée n'est pas gardée sur le disque");
     verifier(await jusqua(() => combien(points)), "aucun point sur la carte");
     const total = await combien(".sheet .gmap__pt");
     await attendre(600);

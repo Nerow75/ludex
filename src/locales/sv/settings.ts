@@ -466,6 +466,7 @@ export default {
       store: { name: "Microsoft Store-katalogen", sent: "Titlar på spel som inte finns på Steam, för att hitta ett omslag." },
       hltb: { name: "HowLongToBeat", sent: "Speltitlar, för tiden det tar att klara dem." },
       saves: { name: "Sparfilsdatabasen Ludusavi (GitHub)", sent: "Inget: laddar ner listan över platser för sparfiler, högst en gång i veckan." },
+      maps: { name: "Bilder till interaktiva kartor (GitHub)", sent: "Spelets Steam-nummer och banans namn, när en karta öppnas första gången. Aldrig vad du har bockat av." },
       retro: {
         name: "Omslag från libretro-thumbnails (GitHub)",
         sent: "Konsolen för ett emulerat spel, för att läsa dess lista över omslag (högst en gång i månaden), och sedan namnet på det omslag som matchar.",

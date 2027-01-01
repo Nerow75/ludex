@@ -466,6 +466,7 @@ export default {
       store: { name: "Catálogo da Microsoft Store", sent: "Títulos dos jogos que não estão na Steam, para encontrar uma capa." },
       hltb: { name: "HowLongToBeat", sent: "Títulos dos jogos, para o tempo para zerar." },
       saves: { name: "Banco de dados de saves Ludusavi (GitHub)", sent: "Nada: baixa a lista dos locais de saves, no máximo uma vez por semana." },
+      maps: { name: "Imagens dos mapas interativos (GitHub)", sent: "Número do jogo na Steam e nome da fase, ao abrir um mapa pela primeira vez. Nunca o que você marcou." },
       retro: {
         name: "Capas do libretro-thumbnails (GitHub)",
         sent: "O console de um jogo emulado, para ler a lista de capas dele (no máximo uma vez por mês), e depois o nome da capa correspondente.",

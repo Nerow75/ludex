@@ -465,6 +465,7 @@ export default {
       store: { name: "Danh mục Microsoft Store", sent: "Tên những game không có trên Steam, để tìm ảnh bìa." },
       hltb: { name: "HowLongToBeat", sent: "Tên game, để lấy thời gian phá đảo." },
       saves: { name: "Cơ sở dữ liệu bản lưu Ludusavi (GitHub)", sent: "Không gửi gì: tải danh sách vị trí bản lưu, nhiều nhất mỗi tuần một lần." },
+      maps: { name: "Hình ảnh bản đồ tương tác (GitHub)", sent: "Số Steam của trò chơi và tên màn chơi, khi mở bản đồ lần đầu. Không bao giờ gửi những gì bạn đã đánh dấu." },
       retro: {
         name: "Ảnh bìa libretro-thumbnails (GitHub)",
         sent: "Hệ máy của game giả lập, để đọc danh sách ảnh bìa (nhiều nhất mỗi tháng một lần), sau đó là tên ảnh bìa phù hợp.",

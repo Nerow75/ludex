@@ -464,6 +464,7 @@ export default {
       store: { name: "Microsoft Store kataloğu", sent: "Kapak bulmak için Steam'de olmayan oyunların adları." },
       hltb: { name: "HowLongToBeat", sent: "Bitirme süresi için oyun adları." },
       saves: { name: "Ludusavi kayıt veritabanı (GitHub)", sent: "Hiçbir şey: kayıt konumları listesini en fazla haftada bir indirir." },
+      maps: { name: "Etkileşimli harita görselleri (GitHub)", sent: "Bir harita ilk kez açıldığında oyunun Steam numarası ve bölümün adı. İşaretledikleriniz asla gönderilmez." },
       retro: {
         name: "libretro-thumbnails kapakları (GitHub)",
         sent: "Kapak listesini okumak için emülatör oyununun konsolu (en fazla ayda bir), sonra eşleşen kapağın adı.",

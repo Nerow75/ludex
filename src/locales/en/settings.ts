@@ -467,6 +467,7 @@ export default {
       store: { name: "Microsoft Store catalog", sent: "Titles of games that aren't on Steam, to find a cover." },
       hltb: { name: "HowLongToBeat", sent: "Game titles, for the time to beat." },
       saves: { name: "Ludusavi save database (GitHub)", sent: "Nothing: downloads the list of save locations, once a week at most." },
+      maps: { name: "Interactive map images (GitHub)", sent: "The game's Steam number and the level name, when a map is first opened. Never what you ticked." },
       retro: {
         name: "libretro-thumbnails covers (GitHub)",
         sent: "The console of an emulated game, to read its list of covers (once a month at most), then the name of the matching cover.",

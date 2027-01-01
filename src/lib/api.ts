@@ -639,7 +639,7 @@ export interface GameMap {
   credit: string;
   note: string | null;
   /** Une seule image, ou une par niveau. */
-  plans: { key: string; name: string; width: number; height: number }[];
+  plans: { key: string; name: string; width: number; height: number; image: string }[];
   categories: { key: string; name: string }[];
   /** Ce que demande un succès : une sorte d'objets, partout ou dans une seule zone. */
   links: MapLink[];

@@ -465,6 +465,7 @@ export default {
       store: { name: "A Microsoft Store katalógusa", sent: "A Steamen nem szereplő játékok címei, borító kereséséhez." },
       hltb: { name: "HowLongToBeat", sent: "A játékok címei, a végigjátszási időhöz." },
       saves: { name: "Ludusavi játékállás-adatbázis (GitHub)", sent: "Semmi: letölti a játékállások helyeinek listáját, legfeljebb hetente egyszer." },
+      maps: { name: "Interaktív térképek képei (GitHub)", sent: "A játék Steam-száma és a pálya neve, amikor először nyitsz meg egy térképet. Azt soha, hogy mit pipáltál ki." },
       retro: {
         name: "libretro-thumbnails borítók (GitHub)",
         sent: "Az emulált játék konzolja, a borítólista beolvasásához (legfeljebb havonta egyszer), majd a megfelelő borító neve.",

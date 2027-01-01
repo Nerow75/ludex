@@ -466,6 +466,7 @@ export default {
       store: { name: "Microsoft Storeのカタログ", sent: "カバー画像を探すための、Steamにないゲームのタイトル。" },
       hltb: { name: "HowLongToBeat", sent: "クリア時間を調べるためのゲームのタイトル。" },
       saves: { name: "Ludusaviのセーブデータベース（GitHub）", sent: "送信なし: セーブデータの保存場所の一覧を、最大で週1回ダウンロードします。" },
+      maps: { name: "インタラクティブマップの画像（GitHub）", sent: "マップを初めて開くときに、ゲームのSteam番号とレベル名を送信します。チェックした内容は送信しません。" },
       retro: {
         name: "libretro-thumbnailsのカバー画像（GitHub）",
         sent: "エミュレーターのゲームのゲーム機名（カバー画像の一覧を読み込むため、最大で月1回）、その後、一致したカバー画像の名前。",

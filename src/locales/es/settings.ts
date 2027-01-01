@@ -467,6 +467,7 @@ export default {
       store: { name: "Catálogo de Microsoft Store", sent: "Títulos de los juegos que no están en Steam, para encontrar una carátula." },
       hltb: { name: "HowLongToBeat", sent: "Títulos de los juegos, para saber su duración." },
       saves: { name: "Base de datos de partidas guardadas de Ludusavi (GitHub)", sent: "Nada: descarga la lista de ubicaciones de las partidas, como mucho una vez a la semana." },
+      maps: { name: "Imágenes de los mapas interactivos (GitHub)", sent: "Número de Steam del juego y nombre del nivel, al abrir un mapa por primera vez. Nunca lo que has marcado." },
       retro: {
         name: "Carátulas de libretro-thumbnails (GitHub)",
         sent: "La consola de un juego emulado, para leer su lista de carátulas (como mucho una vez al mes), y luego el nombre de la carátula correspondiente.",

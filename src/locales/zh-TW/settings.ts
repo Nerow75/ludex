@@ -466,6 +466,7 @@ export default {
       store: { name: "Microsoft Store 目錄", sent: "不在 Steam 上的遊戲名稱，用來尋找封面。" },
       hltb: { name: "HowLongToBeat", sent: "遊戲名稱，用來查詢破關時間。" },
       saves: { name: "Ludusavi 存檔資料庫 (GitHub)", sent: "不傳送任何資料：下載存檔位置清單，每週最多一次。" },
+      maps: { name: "互動地圖圖片 (GitHub)", sent: "首次開啟地圖時傳送遊戲的 Steam 編號和關卡名稱。絕不傳送你勾選的內容。" },
       retro: {
         name: "libretro-thumbnails 封面 (GitHub)",
         sent: "模擬遊戲的主機，用來讀取其封面清單（每月最多一次），接著是相符封面的名稱。",

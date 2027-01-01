@@ -11,8 +11,8 @@ const map: GameMap = {
   credit: "© Studio",
   note: null,
   plans: [
-    { key: "main", name: "Surface", width: world.w, height: world.h },
-    { key: "low", name: "Sous-sol", width: 100, height: 100 },
+    { key: "main", name: "Surface", width: world.w, height: world.h, image: "" },
+    { key: "low", name: "Sous-sol", width: 100, height: 100, image: "" },
   ],
   categories: [
     { key: "flea", name: "Puces" },

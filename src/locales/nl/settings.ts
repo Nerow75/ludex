@@ -466,6 +466,7 @@ export default {
       store: { name: "Catalogus van de Microsoft Store", sent: "Titels van games die niet op Steam staan, om een cover te vinden." },
       hltb: { name: "HowLongToBeat", sent: "Titels van games, voor de uitspeeltijd." },
       saves: { name: "Ludusavi-database met savegames (GitHub)", sent: "Niets: downloadt de lijst met locaties van savegames, hooguit één keer per week." },
+      maps: { name: "Afbeeldingen van de interactieve kaarten (GitHub)", sent: "Het Steam-nummer van de game en de naam van het level, als je een kaart voor het eerst opent. Nooit wat je hebt afgevinkt." },
       retro: {
         name: "Covers van libretro-thumbnails (GitHub)",
         sent: "De console van een geëmuleerde game, om de lijst met covers te lezen (hooguit één keer per maand), daarna de naam van de bijbehorende cover.",

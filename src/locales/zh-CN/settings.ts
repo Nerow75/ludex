@@ -465,6 +465,7 @@ export default {
       store: { name: "Microsoft Store 目录", sent: "不在 Steam 上的游戏的名称，用于查找封面。" },
       hltb: { name: "HowLongToBeat", sent: "游戏名称，用于获取通关时长。" },
       saves: { name: "Ludusavi 存档数据库 (GitHub)", sent: "不发送任何内容：下载存档位置列表，每周最多一次。" },
+      maps: { name: "互动地图图片 (GitHub)", sent: "首次打开地图时发送游戏的 Steam 编号和关卡名称。绝不发送你勾选的内容。" },
       retro: {
         name: "libretro-thumbnails 封面 (GitHub)",
         sent: "模拟器游戏所属的主机，用于读取其封面列表（每月最多一次），然后是匹配封面的名称。",

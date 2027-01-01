@@ -469,6 +469,7 @@ export default {
       store: { name: "Catalogue du Microsoft Store", sent: "Titres des jeux absents de Steam, pour trouver une jaquette." },
       hltb: { name: "HowLongToBeat", sent: "Titres des jeux, pour la durée de vie." },
       saves: { name: "Base des sauvegardes Ludusavi (GitHub)", sent: "Rien : téléchargement de la liste des emplacements, une fois par semaine au plus." },
+      maps: { name: "Images des cartes interactives (GitHub)", sent: "Numéro Steam du jeu et nom du niveau, à la première ouverture d'une carte. Jamais ce que tu as coché." },
       retro: {
         name: "Jaquettes libretro-thumbnails (GitHub)",
         sent: "Nom de la console d'un jeu d'émulateur pour lire la liste des jaquettes (une fois par mois au plus), puis le nom de la jaquette retenue.",

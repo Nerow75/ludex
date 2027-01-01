@@ -466,6 +466,7 @@ export default {
       store: { name: "Catalogo del Microsoft Store", sent: "Titoli dei giochi che non sono su Steam, per trovare una copertina." },
       hltb: { name: "HowLongToBeat", sent: "Titoli dei giochi, per la durata." },
       saves: { name: "Database dei salvataggi Ludusavi (GitHub)", sent: "Niente: scarica l'elenco delle posizioni dei salvataggi, al massimo una volta a settimana." },
+      maps: { name: "Immagini delle mappe interattive (GitHub)", sent: "Numero Steam del gioco e nome del livello, alla prima apertura di una mappa. Mai quello che hai spuntato." },
       retro: {
         name: "Copertine di libretro-thumbnails (GitHub)",
         sent: "La console di un gioco emulato, per leggere il suo elenco di copertine (al massimo una volta al mese), poi il nome della copertina corrispondente.",

@@ -464,6 +464,7 @@ export default {
       store: { name: "Microsoft Store 카탈로그", sent: "커버를 찾기 위한, Steam에 없는 게임의 제목." },
       hltb: { name: "HowLongToBeat", sent: "클리어 시간을 찾기 위한 게임 제목." },
       saves: { name: "Ludusavi 세이브 데이터베이스(GitHub)", sent: "보내는 정보 없음: 세이브 위치 목록을 최대 일주일에 한 번 다운로드합니다." },
+      maps: { name: "인터랙티브 지도 이미지(GitHub)", sent: "지도를 처음 열 때 게임의 Steam 번호와 레벨 이름을 보냅니다. 체크한 내용은 보내지 않습니다." },
       retro: {
         name: "libretro-thumbnails 커버(GitHub)",
         sent: "커버 목록을 읽기 위한 에뮬레이션 게임의 콘솔(최대 한 달에 한 번), 그리고 일치하는 커버의 이름.",
