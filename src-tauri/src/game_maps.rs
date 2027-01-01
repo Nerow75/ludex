@@ -8,6 +8,8 @@ use std::collections::{BTreeMap, BTreeSet, HashSet};
 use tauri::{AppHandle, Manager};
 
 const FILES: &[(u32, &str)] = &[
+    (15_700, include_str!("game_maps/15700.json")),
+    (15_710, include_str!("game_maps/15710.json")),
     (22_380, include_str!("game_maps/22380.json")),
     (110_800, include_str!("game_maps/110800.json")),
     (234_900, include_str!("game_maps/234900.json")),
@@ -20,6 +22,7 @@ const FILES: &[(u32, &str)] = &[
     (446_840, include_str!("game_maps/446840.json")),
     (458_580, include_str!("game_maps/458580.json")),
     (504_230, include_str!("game_maps/504230.json")),
+    (526_870, include_str!("game_maps/526870.json")),
     (566_540, include_str!("game_maps/566540.json")),
     (757_310, include_str!("game_maps/757310.json")),
     (813_630, include_str!("game_maps/813630.json")),
@@ -31,6 +34,7 @@ const FILES: &[(u32, &str)] = &[
     (1_231_880, include_str!("game_maps/1231880.json")),
     (1_307_580, include_str!("game_maps/1307580.json")),
     (1_326_470, include_str!("game_maps/1326470.json")),
+    (1_342_490, include_str!("game_maps/1342490.json")),
     (1_522_870, include_str!("game_maps/1522870.json")),
     (1_562_430, include_str!("game_maps/1562430.json")),
     (1_623_730, include_str!("game_maps/1623730.json")),
@@ -39,6 +43,7 @@ const FILES: &[(u32, &str)] = &[
     (1_962_700, include_str!("game_maps/1962700.json")),
     (2_080_690, include_str!("game_maps/2080690.json")),
     (2_230_650, include_str!("game_maps/2230650.json")),
+    (2_420_110, include_str!("game_maps/2420110.json")),
     (2_661_300, include_str!("game_maps/2661300.json")),
     (3_599_690, include_str!("game_maps/3599690.json")),
 ];
