@@ -209,7 +209,7 @@ export default {
     errorTitle: "ショーケースを利用できません",
     errorText: "実績を読み込めませんでした。再スキャン（F5）してからもう一度お試しください",
     emptyTitle: "まだ実績がありません",
-    emptyText: "起動したことのあるSteamゲームの実績と、アカウントにサインインしている場合はGOGやEpicのゲームの実績がここに表示されます",
+    emptyText: "起動したことのあるSteamゲームの実績と、GOGアカウントにサインインしている場合はGOGゲームの実績がここに表示されます",
     title: "ショーケース",
     unlocked: "解除した実績",
     progress: "進行状況",

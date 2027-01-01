@@ -384,6 +384,18 @@ const SAME: Record<string, string> = {
   waypoint: "travel",
   mastery: "upgrade",
   whisper: "echo",
+  animal: "beast",
+  bonfire: "flame",
+  bracelet: "ring",
+  campfire: "camp",
+  clash: "attack",
+  fort: "spire",
+  hand: "trinket",
+  hunt: "boss",
+  painting: "mural",
+  rescue: "captive",
+  totem: "spirit",
+  village: "building",
   ...Object.fromEntries(["lifmunk", "lamball", "pengullet", "munchill", "rooby", "herbil", "tanzee", "depresso", "cattiva", "lunaris", "relaxaurus", "yakumo"].map((k) => [k, "effigy"])),
 };
 

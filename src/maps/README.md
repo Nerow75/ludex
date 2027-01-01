@@ -26,6 +26,7 @@ Ces images ne sont **pas** sous la licence GPL de Ludex. Elles viennent des jeux
 | `1203620.webp` | Enshrouded | © Keen Games GmbH | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps), image réduite |
 | `377160.webp` | Fallout 4 | © Bethesda Softworks | [Madden-debug/Fallout-4-Interactive-POI-Map](https://github.com/Madden-debug/Fallout-4-Interactive-POI-Map), image réduite |
 | `22380.webp` | Fallout: New Vegas | © Bethesda Softworks, Obsidian Entertainment | [srt4rulez/fallout-new-vegas-interactive-map](https://github.com/srt4rulez/fallout-new-vegas-interactive-map), image réduite |
+| `371660.webp` | Far Cry Primal | © Ubisoft Entertainment | [programgames/far-cry-primal-map](https://github.com/programgames/far-cry-primal-map), image réduite |
 | `39210/` | FINAL FANTASY XIV Online | © SQUARE ENIX | [shonicth/FFXIV-PopTracker](https://github.com/shonicth/FFXIV-PopTracker), image réduite |
 | `3599690/` | Funi Raccoon Game | © Crayon, Kit, The Crayon Eating Company | [Jeffdev-Archipelago-Implementations/FuniRaccoonPopTracker](https://github.com/Jeffdev-Archipelago-Implementations/FuniRaccoonPopTracker), image réduite |
 | `916730/` | Gato Roboto | © doinksoft, Devolver Digital | [Ravenmist-Games/Gato-Roboto-AP-Tracker](https://github.com/Ravenmist-Games/Gato-Roboto-AP-Tracker), image réduite |

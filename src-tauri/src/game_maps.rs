@@ -30,6 +30,7 @@ const FILES: &[(u32, &str)] = &[
     (360_830, include_str!("game_maps/360830.json")),
     (367_520, include_str!("game_maps/367520.json")),
     (368_340, include_str!("game_maps/368340.json")),
+    (371_660, include_str!("game_maps/371660.json")),
     (377_160, include_str!("game_maps/377160.json")),
     (387_290, include_str!("game_maps/387290.json")),
     (395_620, include_str!("game_maps/395620.json")),
@@ -254,9 +255,10 @@ fn file_of(appid: u32) -> Option<File> {
     FILES.iter().find(|(id, _)| *id == map).and_then(|(_, raw)| serde_json::from_str(raw).ok())
 }
 
+/// `without` : sortes de points laissées de côté.
 #[cfg(test)]
-pub fn point_ids(appid: u32) -> HashSet<String> {
-    file_of(appid).map(|f| f.points.into_iter().map(|p| p.id).collect()).unwrap_or_default()
+pub fn point_ids(appid: u32, without: &[&str]) -> HashSet<String> {
+    file_of(appid).map(|f| f.points.into_iter().filter(|p| !without.contains(&p.category.as_str())).map(|p| p.id).collect()).unwrap_or_default()
 }
 
 fn view(appid: u32, file: File, found: &Found) -> MapView {

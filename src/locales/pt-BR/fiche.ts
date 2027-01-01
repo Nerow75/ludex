@@ -396,7 +396,6 @@ export default {
     goalRemoveLabel: (name: string) => `Excluir a meta “${name}”`,
     manualList: (launcher: string) => `${launcher} não informa suas conquistas ao Ludex. Estas são as da versão Steam do jogo: marque as que você já fez`,
     manualSteam: "A Steam ainda não tem o seu progresso neste PC. Marque o que você já fez ou inicie o jogo uma vez: a Steam assume a partir daí",
-    manualEpic: "Estas conquistas são as da versão Steam do jogo: marque as que você já fez. Com a sua conta Epic conectada (Configurações, Contas e Discord), o Ludex lê as suas, a menos que a Epic não as forneça",
     manualNone: "Nenhuma lista de conquistas conhecida para este jogo. Adicione suas próprias metas e marque-as conforme avança",
     outlook: {
       easy: "100% ao seu alcance",

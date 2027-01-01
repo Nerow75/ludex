@@ -215,7 +215,7 @@ export default {
     errorTitle: "Vitrine nicht verfügbar",
     errorText: "Die Errungenschaften konnten nicht gelesen werden. Versuch es nach einem neuen Scan noch einmal (F5)",
     emptyTitle: "Noch keine Errungenschaften",
-    emptyText: "Hier erscheinen Errungenschaften aus Steam-Spielen, die du schon gestartet hast, und aus GOG- oder Epic-Spielen, wenn du dort angemeldet bist",
+    emptyText: "Hier erscheinen Errungenschaften aus Steam-Spielen, die du schon gestartet hast, und aus GOG-Spielen, wenn du bei GOG angemeldet bist",
     title: "Vitrine",
     unlocked: "Freigeschaltete Errungenschaften",
     progress: "Fortschritt",
