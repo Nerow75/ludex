@@ -94,6 +94,7 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 | `1150690.json` | OMORI | © OMOCAT, PLAYISM | [lurch9229/Omori-Poptracker-AP](https://github.com/lurch9229/Omori-Poptracker-AP) | MIT, `Copyright (c) 2024 lurch9229` |
 | `499170.json` | Order of the Sinking Star | © Thekla, Inc. | [joric/ootss](https://github.com/joric/ootss) | domaine public (Unlicense) |
 | `387290.json` | Ori and the Blind Forest: Definitive Edition | © Moon Studios, Xbox Game Studios | [5ully/OriDETracker](https://github.com/5ully/OriDETracker) | MIT, `Copyright (c) 2024 5ully_` |
+| `1057090.json` | Ori and the Will of the Wisps | © Moon Studios, Xbox Game Studios | [ori-community/wotw-seedgen](https://github.com/ori-community/wotw-seedgen) | MIT (déclarée dans son `Cargo.toml`), Sirius Ashling et Rikhardur Bjarni Einarsson |
 | `1623730.json` | Palworld | © Pocketpair, Inc. | [dev-null-sec/palpagos-atlas](https://github.com/dev-null-sec/palpagos-atlas) | MIT, `Copyright (c) 2026 dev-null-sec (Palpagos Atlas Contributors)` |
 | `2310.json` | Quake | © id Software | [TechnicallyTrent/quake1-multiworld-poptracker](https://github.com/TechnicallyTrent/quake1-multiworld-poptracker) | MIT, `Copyright (c) 2026 Trent` |
 | `1799840.json` | Queen’s Domain | © Freshly Baked Games, Future Friends Games | [culk/queens-domain-poptracker-pack](https://github.com/culk/queens-domain-poptracker-pack) | MIT, `Copyright (c) 2026 culk` |
@@ -113,12 +114,14 @@ Noms d'objets et de zones : aux éditeurs ci-dessous. Positions reprises de paqu
 | `1326470.json` | Sons of the Forest | © Endnight Games | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps) | GPL-3.0, HYPExMon5ter |
 | `446840.json` | Splasher | © Splashteam, Playdius | [Ung-W/Splasher-AP-Poptracker](https://github.com/Ung-W/Splasher-AP-Poptracker) | MIT, `Copyright (c) 2025 Stripes007` |
 | `969990.json` | SpongeBob SquarePants: Battle for Bikini Bottom, Rehydrated | © Viacom International Inc., THQ Nordic | [Cyb3RGER/bfbb_ap_pack](https://github.com/Cyb3RGER/bfbb_ap_pack) | MIT, `Copyright (c) 2020-2023 Cyb3R` |
+| `264710.json` | Subnautica | © Unknown Worlds Entertainment | [ArchipelagoMW/Archipelago](https://github.com/ArchipelagoMW/Archipelago) | MIT, `Copyright (c) 2017 LLCoolDave, 2025 Berserker66, 2022 CaitSith2, 2021 LegendaryLinux` |
 | `1962700.json` | Subnautica 2 | © Unknown Worlds, KRAFTON | [joric/subnautica](https://github.com/joric/subnautica) | domaine public (Unlicense) |
 | `2080690.json` | Sunkenland | © Vector3 Studio | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps) | GPL-3.0, HYPExMon5ter |
 | `1522870.json` | Supraland Six Inches Under | © Supra Games | [joric/supraland](https://github.com/joric/supraland) | domaine public (Unlicense) |
 | `1869290.json` | Supraworld | © Supra Games | [joric/supraworld](https://github.com/joric/supraworld) | domaine public (Unlicense) |
 | `2230650.json` | TEVI | © CreSpirit, GemaYue, ein Lee, PQube | [Swaga1icous/Tevi_Poptracker](https://github.com/Swaga1icous/Tevi_Poptracker) | MIT, `Copyright (c) 2025 Swaga1icous` |
 | `305620.json` | The Long Dark | © Hinterland Studio Inc. | [HYPExMon5ter/game-maps](https://github.com/HYPExMon5ter/game-maps) | GPL-3.0, HYPExMon5ter |
+| `1284190.json` | The Planet Crafter | © Miju Games | [fingerskier/PlanetCrafterMap](https://github.com/fingerskier/PlanetCrafterMap) | Apache-2.0, fingerskier, texte dans `LICENCE-APACHE-2.0.txt` |
 | `1307580.json` | TOEM | © Something We Made, popagenda | [culk/toem-poptracker-pack](https://github.com/culk/toem-poptracker-pack) | MIT, `Copyright (c) 2026 culk` |
 | `405830.json` | Turok 2: Seeds of Evil | © Nightdive Studios, Universal Studios | [chikakoo/Turok-2-Poptracker](https://github.com/chikakoo/Turok-2-Poptracker) | MIT, `Copyright (c) 2026 chikakoo` |
 | `2107550.json` | Valley Peaks | © Tub Club | [Omeletil/ValleyPeaksInteractiveMap](https://github.com/Omeletil/ValleyPeaksInteractiveMap) | GPL-3.0, Omeletil |
