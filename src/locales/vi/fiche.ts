@@ -394,7 +394,6 @@ export default {
     goalRemoveLabel: (name: string) => `Xóa mục tiêu “${name}”`,
     manualList: (launcher: string) => `${launcher} không chia sẻ thành tựu của bạn với Ludex. Đây là thành tựu từ bản Steam của game: hãy đánh dấu những gì bạn đã đạt được`,
     manualSteam: "Steam chưa có tiến độ của bạn trên PC này. Hãy đánh dấu những gì bạn đã đạt được, hoặc mở game một lần: Steam sẽ lo phần còn lại",
-    manualEpic: "Đây là thành tựu từ bản Steam của game: hãy đánh dấu những gì bạn đã đạt được. Khi bạn đăng nhập tài khoản Epic (Cài đặt, Tài khoản và Discord), Ludex sẽ đọc thành tựu của chính bạn, nếu Epic cung cấp",
     manualNone: "Chưa có danh sách thành tựu nào cho game này. Hãy thêm mục tiêu của riêng bạn và đánh dấu dần khi hoàn thành",
     outlook: {
       easy: "100% trong tầm tay",

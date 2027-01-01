@@ -394,7 +394,6 @@ export default {
     goalRemoveLabel: (name: string) => `刪除挑戰「${name}」`,
     manualList: (launcher: string) => `${launcher} 不會將你的成就提供給 Ludex。以下成就來自這款遊戲的 Steam 版本：請勾選你已達成的項目`,
     manualSteam: "這台電腦上的 Steam 還沒有你的進度。請勾選你已達成的項目，或啟動一次遊戲：之後就會由 Steam 接手",
-    manualEpic: "以下成就來自這款遊戲的 Steam 版本：請勾選你已達成的項目。登入 Epic 帳戶後（設定，帳戶與 Discord），只要 Epic 有提供，Ludex 就會讀取你自己的成就",
     manualNone: "找不到這款遊戲的成就清單。你可以新增自己的挑戰，並在達成時勾選",
     outlook: {
       easy: "100% 不難達成",

@@ -212,7 +212,7 @@ export default {
     errorTitle: "진열장을 표시할 수 없습니다",
     errorText: "도전 과제를 읽지 못했습니다. 다시 스캔(F5)한 뒤 시도하세요",
     emptyTitle: "아직 도전 과제가 없습니다",
-    emptyText: "실행한 적 있는 Steam 게임과, 계정을 연결한 경우 GOG나 Epic 게임의 도전 과제가 여기에 표시됩니다",
+    emptyText: "실행한 적 있는 Steam 게임과, 계정을 연결한 경우 GOG 게임의 도전 과제가 여기에 표시됩니다",
     title: "진열장",
     unlocked: "달성한 도전 과제",
     progress: "달성률",

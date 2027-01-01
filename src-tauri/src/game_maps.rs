@@ -30,6 +30,7 @@ const FILES: &[(u32, &str)] = &[
     (360_830, include_str!("game_maps/360830.json")),
     (367_520, include_str!("game_maps/367520.json")),
     (368_340, include_str!("game_maps/368340.json")),
+    (371_660, include_str!("game_maps/371660.json")),
     (377_160, include_str!("game_maps/377160.json")),
     (387_290, include_str!("game_maps/387290.json")),
     (395_620, include_str!("game_maps/395620.json")),

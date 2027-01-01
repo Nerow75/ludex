@@ -1,0 +1,195 @@
+{
+  "appid": 2473480,
+  "game": "Tails of Iron 2: Whiskers of Winter",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "Defeat25Centis",
+      "tip": {"fr": "Ce sont les mille-pattes de la Forêt dorée. Ils sortent le jour : quitte la zone puis reviens pour les faire réapparaître.", "en": "They are the centipedes of the Golden Forest. They come out during the day: leave the area and come back to make them respawn."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-2-whiskers-of-winter-trophy-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/tails-of-iron-2-trophy-and-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "Defeat25Spiders",
+      "tip": {"fr": "Ce sont les araignées de la Faille. Les petites comptent aussi.", "en": "They are the spiders of the Rift. The small ones count too."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-2-whiskers-of-winter-trophy-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/tails-of-iron-2-trophy-and-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "Defeat25Porcupines",
+      "tip": {"fr": "Ce sont les porcs-épics des Abords. Ils ne sortent que le jour.", "en": "They are the porcupines of the Outskirts. They only come out during the day."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-2-whiskers-of-winter-trophy-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/tails-of-iron-2-trophy-and-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "Defeat25Mudworms",
+      "tip": {"fr": "Cherche-les dans les Abords. Les petits comptent.", "en": "Look for them in the Outskirts. The small ones count."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-2-whiskers-of-winter-trophy-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/tails-of-iron-2-trophy-and-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "Defeat25OwlCultists",
+      "tip": {"fr": "Cherche-les dans la Forêt dorée. Plusieurs quêtes secondaires t'y envoient, inutile de les chasser exprès trop tôt.", "en": "Look for them in the Golden Forest. Several side quests send you there, no need to hunt them on purpose too early."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-2-whiskers-of-winter-trophy-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/tails-of-iron-2-trophy-and-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "Defeat25Frogs",
+      "tip": {"fr": "Il vient tout seul : ce sont les ennemis les plus courants du jeu.", "en": "It comes on its own: they are the most common enemies in the game."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-2-whiskers-of-winter-trophy-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/tails-of-iron-2-trophy-and-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "Defeat25Birds",
+      "tip": {"fr": "Ils ne sortent que la nuit, dans les Abords. Si tu n'en vois pas, change l'heure avant de chercher ailleurs.", "en": "They only come out at night, in the Outskirts. If you see none, wait for night before looking elsewhere."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-2-whiskers-of-winter-trophy-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/tails-of-iron-2-trophy-and-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "FindTheMagpiesGlasses",
+      "tip": {"fr": "Elles sont tout près d'elle, une zone plus à droite.", "en": "They are very close to her, one area to the right."},
+      "spoiler": {"fr": "Creuse sous le pont cassé, là où le sol brille.", "en": "Dig under the broken bridge, where the ground glows."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-2-whiskers-of-winter-trophy-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/tails-of-iron-2-trophy-and-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "FindTheHeronsRod",
+      "tip": {"fr": "Quelqu'un s'en sert déjà dans la même région, et veut autre chose en échange.", "en": "Someone is already using it in the same region, and wants something else in return."},
+      "spoiler": {"fr": "C'est une taupe. Achète un pot de miel au marchand de la Forêt dorée et donne-le-lui.", "en": "It is a mole. Buy a honey jar from the merchant in the Golden Forest and give it to them."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-2-whiskers-of-winter-trophy-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/tails-of-iron-2-trophy-and-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "DeliverTheMoledonalds",
+      "tip": {"fr": "Le repas et ceux qui l'attendent sont tous les deux dans les Abords.", "en": "The meal and those waiting for it are both in the Outskirts."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-2-whiskers-of-winter-trophy-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/tails-of-iron-2-trophy-and-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "CompleteAllOutskirtsHunts",
+      "tip": {"fr": "La dernière chasse n'apparaît qu'après la fin du jeu. Reviens voir le panneau à ce moment-là.", "en": "The last hunt only appears after you finish the game. Come back to the board then."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-2-whiskers-of-winter-trophy-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/tails-of-iron-2-trophy-and-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "CompleteAllRedForestHunts",
+      "tip": {"fr": "Il y en a sept en tout. La dernière n'apparaît qu'après la fin du jeu.", "en": "There are seven in all. The last one only appears after you finish the game."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-2-whiskers-of-winter-trophy-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/tails-of-iron-2-trophy-and-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "CompleteAllRiftHunts",
+      "tip": {"fr": "La dernière chasse n'apparaît qu'après la fin du jeu. Reviens voir le panneau à ce moment-là.", "en": "The last hunt only appears after you finish the game. Come back to the board then."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-2-whiskers-of-winter-trophy-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/tails-of-iron-2-trophy-and-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "CompleteAllWhiteWhiskerHunts",
+      "tip": {"fr": "Il n'y en a que deux, et ce sont des boss.", "en": "There are only two, and they are bosses."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-2-whiskers-of-winter-trophy-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/tails-of-iron-2-trophy-and-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "CollectAllTarotCards",
+      "tip": {"fr": "Il y en a 8. Sept s'achètent à des marchands et à des personnages, et certains ne vendent qu'une fois leur objet perdu rapporté.", "en": "There are 8. Seven are bought from merchants and characters, and some only sell once you have returned their lost item."},
+      "spoiler": {"fr": "Forêt dorée : une chez le blaireau, une chez Ernest après sa canne à pêche. Faille : deux chez Maggi après ses lunettes, une chez Merlin, une à ramasser sur place. Donjon pourpre : deux chez le marchand.", "en": "Golden Forest: one from the badger, one from Ernest after his fishing pole. Rift: two from Maggi after her glasses, one from Merlin, one to pick up there. Crimson Keep: two from the merchant."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-2-whiskers-of-winter-trophy-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/tails-of-iron-2-trophy-and-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "CraftALevel3Weapon",
+      "tip": {"fr": "Améliore d'abord la forge au maximum : le troisième niveau n'apparaît qu'ensuite. Une seule pièce suffit.", "en": "Upgrade the smithy to the maximum first: the third level only appears after that. A single piece is enough."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-2-whiskers-of-winter-trophy-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/tails-of-iron-2-trophy-and-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "CraftALevel3Armour",
+      "tip": {"fr": "Améliore d'abord la forge au maximum : le troisième niveau n'apparaît qu'ensuite. Une seule pièce suffit.", "en": "Upgrade the smithy to the maximum first: the third level only appears after that. A single piece is enough."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-2-whiskers-of-winter-trophy-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/tails-of-iron-2-trophy-and-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "CookA3CourseMeal",
+      "tip": {"fr": "Il y a trois repas. Le premier vient avec l'histoire. Pour les deux autres, améliore la cuisine et achète six ingrédients au marchand installé à côté.", "en": "There are three meals. The first comes with the story. For the two others, upgrade the kitchen and buy six ingredients from the merchant next to it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-2-whiskers-of-winter-trophy-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/tails-of-iron-2-trophy-and-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "BuildLevel3Builder",
+      "tip": {"fr": "Garde de l'argile, de la pierre et des os : la dernière amélioration demande 5 planches, 10 pierres, 10 argiles et 5 gros os.", "en": "Save clay, stone and bones: the last upgrade asks for 5 planks, 10 stone, 10 clay and 5 large bones."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-2-whiskers-of-winter-trophy-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/tails-of-iron-2-trophy-and-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "BuildLevel3Smith",
+      "tip": {"fr": "Améliore d'abord le chantier. La forge demande peu de matériaux, mais des outils que l'histoire te donne : avance-la si tu es bloqué.", "en": "Upgrade the builder first. The smithy needs few materials, but also tools the story gives you: move it forward if you are stuck."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-2-whiskers-of-winter-trophy-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/tails-of-iron-2-trophy-and-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "BuildLevel3Chef",
+      "tip": {"fr": "Les morceaux de queue demandés viennent des chasses de la Forêt dorée. Il faut aussi avoir secouru le fermier.", "en": "The tail pieces it asks for come from hunts in the Golden Forest. You also need to have rescued the farmer."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-2-whiskers-of-winter-trophy-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/tails-of-iron-2-trophy-and-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "BuildLevel3Shop",
+      "tip": {"fr": "Mets de côté deux piquants de fourbepic et une queue de wyrm de boue empoisonné, en plus des planches et des os.", "en": "Put aside two BackStabber quills and one poison Mudwyrm tail, on top of planks and bones."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-2-whiskers-of-winter-trophy-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/tails-of-iron-2-trophy-and-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "DefeatHaratBlueFang",
+      "tip": {"fr": "Le tombeau demande quatre pierres runiques. Construis ta boutique et termine la quête des cartes de tarot pour en avoir deux.", "en": "The tomb asks for four runestones. Build your shop and finish the tarot card quest to get two of them."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-2-whiskers-of-winter-trophy-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/tails-of-iron-2-trophy-and-achievement-guide/"}
+      ]
+    }
+  ]
+}

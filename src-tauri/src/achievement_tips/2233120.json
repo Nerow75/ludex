@@ -1,0 +1,78 @@
+{
+  "appid": 2233120,
+  "game": "A Quiet Place: The Road Ahead",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_COMPLETE_LEVEL_ONE": {"fr": "Prologue", "en": "Prologue"},
+    "ACH_COMPLETE_LEVEL_TWO": {"fr": "Le ranch", "en": "The Ranch"},
+    "ACH_COMPLETE_LEVEL_THREE": {"fr": "L'hôpital", "en": "The Hospital"},
+    "ACH_COMPLETE_LEVEL_FOUR": {"fr": "La forêt", "en": "The Forest"},
+    "ACH_COMPLETE_LEVEL_FIVE": {"fr": "La maison du lac", "en": "The Lake House"},
+    "ACH_COMPLETE_LEVEL_SIX": {"fr": "Le camp", "en": "The Campsite"},
+    "ACH_COMPLETE_LEVEL_SEVEN": {"fr": "L'épave de train", "en": "The Trainwreck"},
+    "ACH_COMPLETE_LEVEL_EIGHT": {"fr": "La poursuite", "en": "The Chase"},
+    "ACH_COMPLETE_LEVEL_NINE": {"fr": "La station de pompage", "en": "The Pump Station"},
+    "ACH_COMPLETE_LEVEL_TEN": {"fr": "Le port", "en": "The Harbor"},
+    "ACH_COMPLETE_LEVEL_ELEVEN": {"fr": "La caserne de pompiers", "en": "The Fire Station"},
+    "ACH_CHALLENGE_LEVEL_TWO": {"fr": "Projection", "en": "Projecting"},
+    "ACH_CHALLENGE_LEVEL_THREE": {"fr": "Lumière", "en": "Lighting"},
+    "ACH_CHALLENGE_LEVEL_FIVE": {"fr": "Combinaison", "en": "Resolving"},
+    "ACH_CHALLENGE_LEVEL_EIGHT": {"fr": "Assurance", "en": "Hitting"},
+    "ACH_CHALLENGE_LEVEL_NINE": {"fr": "Concentration", "en": "Attention"},
+    "ACH_CHALLENGE_LEVEL_TEN": {"fr": "Changement", "en": "Changing"},
+    "ACH_CHALLENGE_LEVEL_ELEVEN": {"fr": "Y voir clair", "en": "Seeing"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_READ_ALL_DOCUMENTS",
+      "tip": {"fr": "Il y en a 159. Les niveaux vont tout droit : prends chaque détour, et regarde aussi dans les mallettes à code. Un chapitre terminé se rejoue depuis le menu.", "en": "There are 159. Levels run in a straight line: take every detour, and check the locked briefcases too. A finished chapter can be replayed from the menu."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/a-quiet-place-the-road-ahead-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/a-quiet-place-the-road-ahead-all-collectibles"}
+      ]
+    },
+    {
+      "achievement": "ACH_COLLECT_ALL_SHUTTLE_TOYS",
+      "tip": {"fr": "Ce sont 35 petites navettes spatiales. Un chapitre terminé se rejoue depuis le menu.", "en": "They are 35 little space shuttles. A finished chapter can be replayed from the menu."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/a-quiet-place-the-road-ahead-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/a-quiet-place-the-road-ahead-all-collectibles"}
+      ]
+    },
+    {
+      "achievement": "ACH_FIND_ALL_MIX_TAPES",
+      "tip": {"fr": "Il y en a 19, souvent dans une pièce à l'écart du chemin. Un chapitre terminé se rejoue depuis le menu.", "en": "There are 19, often in a room off the main path. A finished chapter can be replayed from the menu."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/a-quiet-place-the-road-ahead-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/a-quiet-place-the-road-ahead-all-collectibles"}
+      ]
+    },
+    {
+      "achievement": "ACH_OPEN_BRIEFCASE_FIRST_TIME",
+      "tip": {"fr": "La première est dans une petite cabane, au chapitre du lac. Le code a trois chiffres.", "en": "The first one is in a small shed, in the lake chapter. The code has three digits."},
+      "spoiler": {"fr": "Le code est 481.", "en": "The code is 481."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/a-quiet-place-the-road-ahead-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/a-quiet-place-the-road-ahead-all-briefcase-codes"}
+      ]
+    },
+    {
+      "achievement": "ACH_OPEN_ALL_BRIEFCASES",
+      "tip": {"fr": "Il y en a quatre, avec un code à trois chiffres chacune.", "en": "There are four, each with a three-digit code."},
+      "spoiler": {"fr": "Dans l'ordre : 481 (petite cabane près du barbecue, à la maison du lac), 369 (cabane dans le chapitre de l'épave de train), 629 (sur un banc, au début du chapitre du port) et 347 (sur les toits, plus loin dans le même chapitre).", "en": "In order: 481 (small shed near the barbecue, in the lake chapter), 369 (shed in the wrecked train chapter), 629 (on a bench, early in the docks chapter) and 347 (on the rooftops, later in the same chapter)."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/a-quiet-place-the-road-ahead-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/a-quiet-place-the-road-ahead-all-briefcase-codes"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHALLENGE_LEVEL_FIVE",
+      "tip": {"fr": "Cherche une petite cabane dans le jardin.", "en": "Look for a small shed in the garden."},
+      "spoiler": {"fr": "Le code est 481.", "en": "The code is 481."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/a-quiet-place-the-road-ahead-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/a-quiet-place-the-road-ahead-all-briefcase-codes"}
+      ]
+    }
+  ]
+}
