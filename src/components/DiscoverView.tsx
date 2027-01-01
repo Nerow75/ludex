@@ -18,7 +18,7 @@ import { freeChecked } from "../lib/freeGames";
 import { formatNumber, t } from "../lib/i18n";
 import { mergeOwned } from "../lib/notInstalled";
 import type { SectionContext } from "../lib/sections";
-import { readTaste, type Taste } from "../lib/taste";
+import { tasteOf, type Taste } from "../lib/taste";
 import { endText } from "../lib/wishlist";
 import { Cover } from "./Cover";
 import { Shelf } from "./HomeView";
@@ -39,7 +39,7 @@ interface Acts {
 export function DiscoverView(ctx: SectionContext) {
   const { games, cards } = ctx;
   const d = t.library.discover;
-  const taste = useMemo(() => readTaste(cards), [cards]);
+  const taste = tasteOf(cards);
   const likes = likesOf(taste).join("\n");
   const [plan, setPlan] = useState<DiscoverPlan | null>(null);
   const [data, setData] = useState<Discover | null>(null);

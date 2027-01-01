@@ -4,7 +4,7 @@ import { DEFAULT_FREE_TIME, FREE_TIMES, fitText, pageOf, timedIdeas, timeLabel, 
 import { t } from "../lib/i18n";
 import { remember, remembered } from "../lib/library";
 import type { SectionContext } from "../lib/sections";
-import { readTaste } from "../lib/taste";
+import { tasteOf } from "../lib/taste";
 import { Cover } from "./Cover";
 import { PlayIcon, RefreshIcon } from "./Icons";
 import { useFitting } from "./useFitting";
@@ -25,7 +25,7 @@ export function FreeTime({ games, playing, openGame, play, habits }: Props) {
   const root = useRef<HTMLElement>(null);
   const columns = useFitting(root, columnsIn);
   const size = ideasFor(Math.max(1, columns));
-  const taste = useMemo(() => readTaste(games), [games]);
+  const taste = tasteOf(games);
   const all = useMemo(() => (habits ? timedIdeas(games, habits, taste, Number(minutes), playing) : null), [games, habits, taste, minutes, playing]);
   const shown = all ? pageOf(all, page, size) : [];
 

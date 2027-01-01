@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { Review } from "./api";
-import { affinity, likeness, likingOf, readTaste, suggestGames } from "./taste";
+import { affinity, likeness, likingOf, readTaste, suggestGames, tasteOf } from "./taste";
 import { fiche, jeu, JOUR } from "../test/jeu";
 
 const NOW = 1_798_000_000;
@@ -58,5 +58,18 @@ describe("conseils", () => {
     expect(likeness(aime, proche, rarity)).toBeCloseTo(1);
     expect(likeness(aime, loin, rarity)).toBe(0);
     expect(likeness(aime, jeu(), rarity)).toBe(0);
+  });
+});
+
+describe("goûts gardés", () => {
+  it("rend les mêmes goûts pour la même liste, et les relit pour une nouvelle", () => {
+    const jeux = [rogue("Hades", { favorite: true }), ferme("Stardew Valley")];
+    expect(tasteOf(jeux)).toBe(tasteOf(jeux));
+    expect(tasteOf([...jeux])).not.toBe(tasteOf(jeux));
+  });
+  it("donne une ressemblance de 1 à deux jeux aux mêmes traits, de 0 sans trait commun", () => {
+    const { rarity } = readTaste([rogue("Hades"), ferme("Stardew Valley")], NOW);
+    expect(likeness(rogue("Hades"), rogue("Dead Cells"), rarity)).toBeCloseTo(1);
+    expect(likeness(rogue("Hades"), ferme("Stardew Valley"), rarity)).toBe(0);
   });
 });
