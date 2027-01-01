@@ -254,9 +254,10 @@ fn file_of(appid: u32) -> Option<File> {
     FILES.iter().find(|(id, _)| *id == map).and_then(|(_, raw)| serde_json::from_str(raw).ok())
 }
 
+/// `without` : sortes de points laissées de côté.
 #[cfg(test)]
-pub fn point_ids(appid: u32) -> HashSet<String> {
-    file_of(appid).map(|f| f.points.into_iter().map(|p| p.id).collect()).unwrap_or_default()
+pub fn point_ids(appid: u32, without: &[&str]) -> HashSet<String> {
+    file_of(appid).map(|f| f.points.into_iter().filter(|p| !without.contains(&p.category.as_str())).map(|p| p.id).collect()).unwrap_or_default()
 }
 
 fn view(appid: u32, file: File, found: &Found) -> MapView {

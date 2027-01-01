@@ -2,7 +2,9 @@
 //! n'enregistre pas ce qu'il y trouve. Le front n'envoie que l'id du jeu et la clé d'une partie
 //! de la liste faite ici.
 
+mod ender_lilies;
 mod hogwarts;
+mod just_cause;
 mod kraken;
 mod unity;
 mod unreal;
@@ -40,12 +42,16 @@ pub trait Progress {
 enum Base {
     Local,
     LocalLow,
+    /// `userdata` de Steam : un dossier par compte.
+    Steam,
 }
 
 #[derive(Clone, Copy, PartialEq)]
 enum Naming {
     /// `user1.dat` à `user4.dat`.
     Numbered,
+    /// `GameSlot_0.sav` à `GameSlot_9.sav` : le jeu compte à partir de 1.
+    GameSlot,
     /// `HL-00-12.sav` : personnage, puis emplacement. Seul le plus récent de chaque personnage compte.
     PerCharacter,
     /// Tout fichier `.sav`, le nom du fichier servant de nom. Les autres réglages du jeu sont écartés.
@@ -60,6 +66,8 @@ struct Source {
     folders: &'static [&'static str],
     /// Un dossier par compte entre le dossier du jeu et ses sauvegardes.
     accounts: bool,
+    /// Dossiers entre celui du compte et les sauvegardes.
+    inner: &'static [&'static str],
     naming: Naming,
     read: fn(&[u8]) -> Option<Box<dyn Progress>>,
 }
@@ -71,6 +79,7 @@ const SOURCES: &[Source] = &[
         base: Base::LocalLow,
         folders: &["Team Cherry", "Hollow Knight"],
         accounts: false,
+        inner: &[],
         naming: Naming::Numbered,
         read: unity::read,
     },
@@ -80,6 +89,7 @@ const SOURCES: &[Source] = &[
         base: Base::LocalLow,
         folders: &["Team Cherry", "Hollow Knight Silksong"],
         accounts: true,
+        inner: &[],
         naming: Naming::Numbered,
         read: unity::read,
     },
@@ -89,6 +99,7 @@ const SOURCES: &[Source] = &[
         base: Base::Local,
         folders: &["Hogwarts Legacy", "Saved", "SaveGames"],
         accounts: true,
+        inner: &[],
         naming: Naming::PerCharacter,
         read: hogwarts::read,
     },
@@ -98,6 +109,7 @@ const SOURCES: &[Source] = &[
         base: Base::Local,
         folders: &["Supraland", "Saved", "SaveGames"],
         accounts: false,
+        inner: &[],
         naming: Naming::Any,
         read: unreal::read,
     },
@@ -107,8 +119,29 @@ const SOURCES: &[Source] = &[
         base: Base::Local,
         folders: &["SupralandSIU", "Saved", "SaveGames"],
         accounts: false,
+        inner: &[],
         naming: Naming::Any,
         read: unreal::read,
+    },
+    Source {
+        map: 1_369_630,
+        links: include_str!("map_saves/1369630.json"),
+        base: Base::Local,
+        folders: &["EnderLilies", "Saved", "SaveGames"],
+        accounts: false,
+        inner: &[],
+        naming: Naming::GameSlot,
+        read: ender_lilies::read,
+    },
+    Source {
+        map: 8_190,
+        links: include_str!("map_saves/8190.json"),
+        base: Base::Steam,
+        folders: &["userdata"],
+        accounts: true,
+        inner: &["8190", "remote"],
+        naming: Naming::Any,
+        read: just_cause::read,
     },
 ];
 
@@ -134,6 +167,10 @@ fn name_of(naming: Naming, file: &str) -> Option<Name> {
         Naming::Numbered => {
             let number = file.strip_prefix("user")?.strip_suffix(".dat")?.parse().ok().filter(|n| (1..=4).contains(n))?;
             Some(Name { group: file.into(), number: Some(number), label: None })
+        }
+        Naming::GameSlot => {
+            let slot: u32 = file.strip_prefix("GameSlot_")?.strip_suffix(".sav")?.parse().ok().filter(|n| *n <= 9)?;
+            Some(Name { group: file.into(), number: Some(slot + 1), label: None })
         }
         Naming::PerCharacter => {
             let (who, slot) = file.strip_prefix("HL-")?.strip_suffix(".sav")?.split_once('-')?;
@@ -177,11 +214,13 @@ fn candidates(source: &Source, env: &Env) -> Vec<Candidate> {
     let base = match source.base {
         Base::Local => &env.local_app_data,
         Base::LocalLow => &env.local_low,
+        Base::Steam => &env.steam_root,
     };
     let Some(dir) = base.as_ref().map(|b| source.folders.iter().fold(b.clone(), |dir, part| dir.join(part))) else { return Vec::new() };
     let folders = if source.accounts { entries(&dir, true).into_iter().take(MAX_FOLDERS).collect() } else { vec![(String::new(), dir)] };
     let mut all: Vec<Candidate> = Vec::new();
     for (folder, dir) in folders {
+        let dir = source.inner.iter().fold(dir, |dir, part| dir.join(part));
         for (file, path) in entries(&dir, false) {
             let Some(name) = name_of(source.naming, &file) else { continue };
             let Ok(meta) = fs::metadata(&path) else { continue };
@@ -308,7 +347,7 @@ mod tests {
         }
 
         fn env(&self) -> Env {
-            Env { local_low: Some(self.0.clone()), local_app_data: Some(self.0.clone()), ..Env::default() }
+            Env { local_low: Some(self.0.clone()), local_app_data: Some(self.0.clone()), steam_root: Some(self.0.clone()), ..Env::default() }
         }
 
         /// `age` : secondes écoulées depuis l'écriture.
@@ -342,10 +381,13 @@ mod tests {
         (point, (scene.into(), id.into()))
     }
 
+    /// Just Cause 2 : la sauvegarde ne permet pas de cocher ces sortes de points à coup sûr.
+    const BY_HAND: &[&str] = &["place", "bridge", "base"];
+
     #[test]
     fn chaque_lien_vise_un_point_de_la_carte() {
         for s in SOURCES {
-            let points = crate::game_maps::point_ids(s.map);
+            let points = crate::game_maps::point_ids(s.map, if s.map == 8_190 { BY_HAND } else { &[] });
             let links: Links = serde_json::from_str(s.links).unwrap();
             assert!(links.len() * 10 >= points.len() * 9, "{} : {} liens pour {} points", s.map, links.len(), points.len());
             for (point, any) in links {
@@ -361,6 +403,10 @@ mod tests {
         assert_eq!(number(Naming::Numbered, "user2.dat"), Some(2));
         for no in ["user0.dat", "user5.dat", "user1_1.5.78.dat", "user1.dat.bak1", "shared.dat", "userx.dat"] {
             assert_eq!(name_of(Naming::Numbered, no), None, "{no}");
+        }
+        assert_eq!(number(Naming::GameSlot, "GameSlot_0.sav"), Some(1));
+        for no in ["GameSlot_10.sav", "GameSlot_.sav", "GameSlot_0.sav.bak", "Config.sav"] {
+            assert_eq!(name_of(Naming::GameSlot, no), None, "{no}");
         }
         assert_eq!(number(Naming::PerCharacter, "HL-01-12.sav"), Some(2));
         for no in ["HL-01.sav", "HL-a-1.sav", "HL--1.sav", "SavedUserOptions.sav", "HL-00-00.sav.bak"] {
@@ -420,9 +466,21 @@ mod tests {
     #[test]
     fn les_reglages_de_supraland_ne_sont_pas_une_partie() {
         let (dir, mut cache) = (Dir::new("supraland"), Cache::new());
-        dir.write("Supraland/Saved/SaveGames/Settings.sav", &unreal::tests::start(), 1);
+        dir.write("Supraland/Saved/SaveGames/Settings.sav", &unreal::tests::start(unreal::tests::CLASS), 1);
         assert_eq!(view(source(813_630), &dir.env(), &mut cache, None), None);
         assert_eq!(view(source(367_520), &dir.env(), &mut cache, None), None, "aucune sauvegarde");
+    }
+
+    #[test]
+    fn just_cause_2_se_lit_dans_le_dossier_du_compte_steam() {
+        let (dir, mut cache) = (Dir::new("just-cause"), Cache::new());
+        dir.write("userdata/42/8190/remote/JustCause2Save00.sav", &just_cause::tests::save(), 5);
+        dir.write("userdata/42/8190/remote/JustCause2Save01.sav", b"0", 1);
+        dir.write("userdata/42/620/remote/autre.sav", &just_cause::tests::save(), 1);
+        let seen = view(source(8_190), &dir.env(), &mut cache, None).unwrap();
+        assert_eq!(seen.slots.iter().map(|s| (s.name.as_deref(), s.percent)).collect::<Vec<_>>(), [(Some("JustCause2Save00"), Some(42))]);
+        assert_eq!(seen.found.len(), 1, "une seule pièce de cette fausse partie est sur la carte");
+        assert!(!seen.slots[0].key.contains("42"));
     }
 
     /// Ce que Ludex lit sur ce PC, sans rien écrire.
@@ -430,7 +488,7 @@ mod tests {
     #[ignore = "relevé réel"]
     fn map_saves_this_pc() {
         for s in SOURCES {
-            let total = crate::game_maps::point_ids(s.map).len();
+            let total = crate::game_maps::point_ids(s.map, &[]).len();
             match view(s, &Env::system(), &mut Cache::new(), None) {
                 Some(v) => println!("{} : {}/{total} points, parties {:?}", s.map, v.found.len(), v.slots),
                 None => println!("{} : aucune sauvegarde", s.map),
