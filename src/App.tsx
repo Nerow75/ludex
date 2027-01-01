@@ -2913,7 +2913,7 @@ export default function App() {
           key={asked.id}
           game={asked}
           secs={asking.secs}
-          onSave={(text) => void changeResume(asked, null, text).then((saved) => saved && setAsking(null))}
+          onSave={(text) => changeResume(asked, null, text).then((saved) => void (saved && setAsking(null)))}
           onQuiet={() => {
             setAsking(null);
             void quiet(asked, true);
