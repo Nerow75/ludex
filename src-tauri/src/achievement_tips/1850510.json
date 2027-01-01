@@ -1,0 +1,395 @@
+{
+  "appid": 1850510,
+  "game": "Triangle Strategy",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACHIEVEMENT_018": {"fr": "Grand final", "en": "Grand Finale"}
+  },
+  "tips": [
+    {
+      "achievement": "ACHIEVEMENT_002",
+      "tip": {"fr": "Impossible en une seule partie : des personnages dépendent de votes opposés, aux chapitres III, XI et XV. Les autres arrivent quand tes convictions sont assez hautes.", "en": "Impossible in a single run: some characters depend on opposite votes, in chapters 3, 11 and 15. The others arrive when your convictions are high enough."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_010",
+      "tip": {"fr": "Si tu choisis de défendre Roland, gagne la bataille sans allumer un seul piège de feu. Le chapitre XVII en tiendra compte, lui aussi.", "en": "If you choose to defend Roland, win the battle without setting off a single fire trap. Chapter 17 will also take it into account."},
+      "spoiler": {"fr": "C'est une des conditions de la meilleure fin. Livrer Roland n'empêche pas cette fin non plus.", "en": "It is one of the conditions of the best ending. Handing Roland over does not rule that ending out either."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-get-the-golden-ending/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291893/article/triangle-strategy-how-to-unlock-the-true-ending-path-best-choices-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_011",
+      "tip": {"fr": "Ce choix arrive au chapitre X, et seulement si tu as voté pour aider Sorsley à transporter son sel au chapitre IX.", "en": "This choice comes in chapter 10, and only if you voted to help Sorsley move his salt in chapter 9."},
+      "spoiler": {"fr": "Dire la vérité à Svarog est aussi une étape du chemin vers la meilleure fin.", "en": "Telling Svarog the truth is also a step on the path to the best ending."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-get-the-golden-ending/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291893/article/triangle-strategy-how-to-unlock-the-true-ending-path-best-choices-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_018",
+      "tip": {"fr": "Elle se prépare dès le chapitre VII : plusieurs votes et un combat comptent, et un seul écart ferme la route. Parle à tout le monde avant chaque vote pour pouvoir convaincre.", "en": "It is prepared from chapter 7 on: several votes and one fight count, and a single slip closes the road. Talk to everyone before each vote so you can persuade them."},
+      "spoiler": {"fr": "Ch. VII : si tu défends Roland, aucun piège de feu. Ch. IX : aide Sorsley. Ch. X : révèle l'identité de Roland à Svarog. Ch. XI : défends les Roselliens. Ch. XV : retourne voir Simon à Wolffort. La quatrième voie apparaît au ch. XVII.", "en": "Ch. 7: if you defend Roland, no fire traps. Ch. 9: help Sorsley. Ch. 10: reveal Roland's identity to Svarog. Ch. 11: defend the Roselle. Ch. 15: go back to Symon in Wolffort. The fourth path appears in ch. 17."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-get-the-golden-ending/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291893/article/triangle-strategy-how-to-unlock-the-true-ending-path-best-choices-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_041",
+      "tip": {"fr": "Les simulations de combat rapportent de l'argent et des matériaux à chaque victoire. C'est le moyen le plus simple d'en accumuler entre deux chapitres.", "en": "Mental mock battles pay coin and materials with each win. It is the simplest way to pile them up between two chapters."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-upgrade-stats/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/292117/article/triangle-strategy-how-to-easily-farm-gold-upgrade-materials/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_058",
+      "tip": {"fr": "Pour recruter Rudolph, vote pour le voyage en Aesfrost au chapitre III.", "en": "To recruit Rudolph, vote for the trip to Aesfrost in chapter 3."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_059",
+      "tip": {"fr": "Pour recruter Corentin, vote pour le voyage à Hyzante au chapitre III.", "en": "To recruit Corentin, vote for the trip to Hyzante in chapter 3."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_060",
+      "tip": {"fr": "Julio ne rejoint l'armée que si tes convictions atteignent 275 points d'Éthique et 110 points de Pragmatisme.", "en": "Julio only joins the army once your convictions reach 275 Morality and 110 Utility."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_061",
+      "tip": {"fr": "Pour recruter Milo, vote pour le retour à Wolffort, auprès de Simon, au chapitre XV.", "en": "To recruit Milo, vote to return to Wolffort, to Symon, in chapter 15."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_062",
+      "tip": {"fr": "Pour recruter Cordélia, choisis de suivre Roland au chapitre XV.", "en": "To recruit Cordelia, choose to go with Roland in chapter 15."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_063",
+      "tip": {"fr": "Travis demande deux choix : un au chapitre XI, un autre au chapitre XV. Il se recrute dans une autre partie que Trish.", "en": "Travis asks for two choices: one in chapter 11, another in chapter 15. He is recruited in a different run from Trish."},
+      "spoiler": {"fr": "N'aide pas les Roselliens au chapitre XI, puis choisis quand même d'aller les voir au chapitre XV, avec Frédérica.", "en": "Do not help the Roselle in chapter 11, then still choose to check on them in chapter 15, with Frederica."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_064",
+      "tip": {"fr": "Trish demande deux choix : un au chapitre XI, un autre au chapitre XV. Elle se recrute dans une autre partie que Travis.", "en": "Trish asks for two choices: one in chapter 11, another in chapter 15. She is recruited in a different run from Travis."},
+      "spoiler": {"fr": "Défends les Roselliens au chapitre XI, puis choisis d'aller les voir au chapitre XV, avec Frédérica.", "en": "Defend the Roselle in chapter 11, then choose to check on them in chapter 15, with Frederica."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_065",
+      "tip": {"fr": "Ce personnage ne rejoint l'armée que tout à la fin, sur un seul des chemins du jeu.", "en": "This character only joins the army near the very end, on just one of the game's paths."},
+      "spoiler": {"fr": "Il faut suivre la route de la meilleure fin : Avlora te rejoint une fois la quatrième voie ouverte, au chapitre XVII.", "en": "You must follow the route to the best ending: Avlora joins once the fourth path opens in chapter 17."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_067",
+      "tip": {"fr": "Narve ne rejoint l'armée que si tes convictions atteignent 275 points de Liberté et 110 points d'Éthique.", "en": "Narve only joins the army once your convictions reach 275 Liberty and 110 Morality."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_068",
+      "tip": {"fr": "Médina ne rejoint l'armée que si tes convictions atteignent 500 points d'Éthique et 400 points de Liberté.", "en": "Medina only joins the army once your convictions reach 500 Morality and 400 Liberty."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_069",
+      "tip": {"fr": "Jens ne rejoint l'armée que si tes convictions atteignent 450 points d'Éthique.", "en": "Jens only joins the army once your convictions reach 450 Morality."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_070",
+      "tip": {"fr": "Maxwell ne rejoint l'armée que si tes convictions atteignent 1050 points de Liberté et 750 points d'Éthique.", "en": "Maxwell only joins the army once your convictions reach 1050 Liberty and 750 Morality."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_071",
+      "tip": {"fr": "Archibald ne rejoint l'armée que si tes convictions atteignent 500 points de Pragmatisme et 400 points d'Éthique.", "en": "Archibald only joins the army once your convictions reach 500 Utility and 400 Morality."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_072",
+      "tip": {"fr": "Flanagan ne rejoint l'armée que si tes convictions atteignent 1050 points d'Éthique et 750 points de Pragmatisme.", "en": "Flanagan only joins the army once your convictions reach 1050 Morality and 750 Utility."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_073",
+      "tip": {"fr": "Ezana ne rejoint l'armée que si tes convictions atteignent 500 points de Liberté et 400 points de Pragmatisme.", "en": "Ezana only joins the army once your convictions reach 500 Liberty and 400 Utility."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_074",
+      "tip": {"fr": "Lionel ne rejoint l'armée que si tes convictions atteignent 400 points de Pragmatisme.", "en": "Lionel only joins the army once your convictions reach 400 Utility."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_075",
+      "tip": {"fr": "Groma ne rejoint l'armée que si tes convictions atteignent 1050 points de Pragmatisme et 750 points de Liberté.", "en": "Groma only joins the army once your convictions reach 1050 Utility and 750 Liberty."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_076",
+      "tip": {"fr": "Picoletta ne rejoint l'armée que si tes convictions atteignent 450 points de Liberté.", "en": "Piccoletta only joins the army once your convictions reach 450 Liberty."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_077",
+      "tip": {"fr": "Décimal ne rejoint l'armée que si tes convictions atteignent 1600 points d'Éthique. C'est le seuil le plus élevé du jeu : tiens-toi à la même conviction toute la partie.", "en": "Decimal only joins the army once your convictions reach 1600 Morality. It is the highest threshold in the game: stick to the same conviction for the whole run."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_078",
+      "tip": {"fr": "Qohaug ne rejoint l'armée que si tes convictions atteignent 1600 points de Pragmatisme. C'est le seuil le plus élevé du jeu : tiens-toi à la même conviction toute la partie.", "en": "Quahaug only joins the army once your convictions reach 1600 Utility. It is the highest threshold in the game: stick to the same conviction for the whole run."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_079",
+      "tip": {"fr": "Giovanna ne rejoint l'armée que si tes convictions atteignent 1600 points de Liberté. C'est le seuil le plus élevé du jeu : tiens-toi à la même conviction toute la partie.", "en": "Giovanna only joins the army once your convictions reach 1600 Liberty. It is the highest threshold in the game: stick to the same conviction for the whole run."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_087",
+      "tip": {"fr": "Pour recruter Rudolph, vote pour le voyage en Aesfrost au chapitre III.", "en": "To recruit Rudolph, vote for the trip to Aesfrost in chapter 3."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_088",
+      "tip": {"fr": "Pour recruter Corentin, vote pour le voyage à Hyzante au chapitre III.", "en": "To recruit Corentin, vote for the trip to Hyzante in chapter 3."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_089",
+      "tip": {"fr": "Julio ne rejoint l'armée que si tes convictions atteignent 275 points d'Éthique et 110 points de Pragmatisme.", "en": "Julio only joins the army once your convictions reach 275 Morality and 110 Utility."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_090",
+      "tip": {"fr": "Pour recruter Milo, vote pour le retour à Wolffort, auprès de Simon, au chapitre XV.", "en": "To recruit Milo, vote to return to Wolffort, to Symon, in chapter 15."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_091",
+      "tip": {"fr": "Pour recruter Cordélia, choisis de suivre Roland au chapitre XV.", "en": "To recruit Cordelia, choose to go with Roland in chapter 15."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_092",
+      "tip": {"fr": "Travis demande deux choix : un au chapitre XI, un autre au chapitre XV. Il se recrute dans une autre partie que Trish.", "en": "Travis asks for two choices: one in chapter 11, another in chapter 15. He is recruited in a different run from Trish."},
+      "spoiler": {"fr": "N'aide pas les Roselliens au chapitre XI, puis choisis quand même d'aller les voir au chapitre XV, avec Frédérica.", "en": "Do not help the Roselle in chapter 11, then still choose to check on them in chapter 15, with Frederica."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_093",
+      "tip": {"fr": "Trish demande deux choix : un au chapitre XI, un autre au chapitre XV. Elle se recrute dans une autre partie que Travis.", "en": "Trish asks for two choices: one in chapter 11, another in chapter 15. She is recruited in a different run from Travis."},
+      "spoiler": {"fr": "Défends les Roselliens au chapitre XI, puis choisis d'aller les voir au chapitre XV, avec Frédérica.", "en": "Defend the Roselle in chapter 11, then choose to check on them in chapter 15, with Frederica."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_094",
+      "tip": {"fr": "Ce personnage ne rejoint l'armée que tout à la fin, sur un seul des chemins du jeu.", "en": "This character only joins the army near the very end, on just one of the game's paths."},
+      "spoiler": {"fr": "Il faut suivre la route de la meilleure fin : Avlora te rejoint une fois la quatrième voie ouverte, au chapitre XVII.", "en": "You must follow the route to the best ending: Avlora joins once the fourth path opens in chapter 17."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_096",
+      "tip": {"fr": "Narve ne rejoint l'armée que si tes convictions atteignent 275 points de Liberté et 110 points d'Éthique.", "en": "Narve only joins the army once your convictions reach 275 Liberty and 110 Morality."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_097",
+      "tip": {"fr": "Médina ne rejoint l'armée que si tes convictions atteignent 500 points d'Éthique et 400 points de Liberté.", "en": "Medina only joins the army once your convictions reach 500 Morality and 400 Liberty."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_098",
+      "tip": {"fr": "Jens ne rejoint l'armée que si tes convictions atteignent 450 points d'Éthique.", "en": "Jens only joins the army once your convictions reach 450 Morality."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_099",
+      "tip": {"fr": "Maxwell ne rejoint l'armée que si tes convictions atteignent 1050 points de Liberté et 750 points d'Éthique.", "en": "Maxwell only joins the army once your convictions reach 1050 Liberty and 750 Morality."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_100",
+      "tip": {"fr": "Archibald ne rejoint l'armée que si tes convictions atteignent 500 points de Pragmatisme et 400 points d'Éthique.", "en": "Archibald only joins the army once your convictions reach 500 Utility and 400 Morality."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_101",
+      "tip": {"fr": "Flanagan ne rejoint l'armée que si tes convictions atteignent 1050 points d'Éthique et 750 points de Pragmatisme.", "en": "Flanagan only joins the army once your convictions reach 1050 Morality and 750 Utility."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_102",
+      "tip": {"fr": "Ezana ne rejoint l'armée que si tes convictions atteignent 500 points de Liberté et 400 points de Pragmatisme.", "en": "Ezana only joins the army once your convictions reach 500 Liberty and 400 Utility."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_103",
+      "tip": {"fr": "Lionel ne rejoint l'armée que si tes convictions atteignent 400 points de Pragmatisme.", "en": "Lionel only joins the army once your convictions reach 400 Utility."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_104",
+      "tip": {"fr": "Groma ne rejoint l'armée que si tes convictions atteignent 1050 points de Pragmatisme et 750 points de Liberté.", "en": "Groma only joins the army once your convictions reach 1050 Utility and 750 Liberty."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_105",
+      "tip": {"fr": "Picoletta ne rejoint l'armée que si tes convictions atteignent 450 points de Liberté.", "en": "Piccoletta only joins the army once your convictions reach 450 Liberty."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_106",
+      "tip": {"fr": "Décimal ne rejoint l'armée que si tes convictions atteignent 1600 points d'Éthique. C'est le seuil le plus élevé du jeu : tiens-toi à la même conviction toute la partie.", "en": "Decimal only joins the army once your convictions reach 1600 Morality. It is the highest threshold in the game: stick to the same conviction for the whole run."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_107",
+      "tip": {"fr": "Qohaug ne rejoint l'armée que si tes convictions atteignent 1600 points de Pragmatisme. C'est le seuil le plus élevé du jeu : tiens-toi à la même conviction toute la partie.", "en": "Quahaug only joins the army once your convictions reach 1600 Utility. It is the highest threshold in the game: stick to the same conviction for the whole run."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_108",
+      "tip": {"fr": "Giovanna ne rejoint l'armée que si tes convictions atteignent 1600 points de Liberté. C'est le seuil le plus élevé du jeu : tiens-toi à la même conviction toute la partie.", "en": "Giovanna only joins the army once your convictions reach 1600 Liberty. It is the highest threshold in the game: stick to the same conviction for the whole run."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/triangle-strategy-how-to-recruit-every-character/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291896/article/triangle-strategy-how-to-unlock-all-the-bonus-characters-conviction-guide/"}
+      ]
+    }
+  ]
+}

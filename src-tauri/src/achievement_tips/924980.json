@@ -1,0 +1,88 @@
+{
+  "appid": 924980,
+  "game": "Trials of Mana",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH01_G_STORY": {"fr": "Héros de Mana", "en": "Heroes of Mana"},
+    "ACH02_S_STORY": {"fr": "Récipiendaire de l'Épée", "en": "Mana Sword's Chosen"},
+    "ACH09_B_STORY": {"fr": "Évènements dramatiques", "en": "Fateful Stirrings"},
+    "ACH10_B_STORY": {"fr": "Périple dangereux", "en": "Adventurous Exploration"},
+    "ACH11_B_STORY": {"fr": "Intrépidité élémentaire", "en": "Elemental Wrangler"},
+    "ACH12_B_STORY": {"fr": "Desseins maléfiques", "en": "Wicked Schemes"},
+    "ACH13_B_STORY": {"fr": "Retour des bénévodons", "en": "Benevodons' Return"},
+    "ACH14_S_STORY": {"fr": "Fin de l'aventure", "en": "Adventure's End"},
+    "ACH15_B_STORY": {"fr": "Dépense inconsidérée", "en": "Throw Money at It"},
+    "ACH16_B_STORY": {"fr": "Invention audacieuse", "en": "Inventive Invention"},
+    "ACH17_B_STORY": {"fr": "Seigneur des mers", "en": "Ruler of the Seas"},
+    "ACH18_B_STORY": {"fr": "Protecteur ailé", "en": "Winged Defender"},
+    "ACH23_B_ABILITY": {"fr": "Puissance montante", "en": "Power Awakened"},
+    "ACH24_B_ABILITY": {"fr": "Pleine puissance", "en": "Robust Power"},
+    "ACH25_S_ABILITY": {"fr": "Puissance sans rivale", "en": "Extreme Power"},
+    "ACH26_B_ABILITY": {"fr": "Jeux de puissance", "en": "Power of Bonds"},
+    "ACH27_B_ABILITY": {"fr": "Alliance renforcée", "en": "Bonds of Allies"},
+    "ACH28_G_ETC": {"fr": "Victoire absolue", "en": "Chosen One"},
+    "ACH32_B_ETC": {"fr": "Braconnage", "en": "Rabite Trapper"},
+    "ACH33_B_CLASS": {"fr": "Épéiste hors pair", "en": "Ultimate Swordsman"},
+    "ACH34_B_CLASS": {"fr": "Magicienne hors pair", "en": "Ultimate Magician"},
+    "ACH35_B_CLASS": {"fr": "Guerrier hors pair", "en": "Ultimate Fighter"},
+    "ACH36_B_CLASS": {"fr": "Ecclésiaste hors pair", "en": "Ultimate Cleric"},
+    "ACH37_B_CLASS": {"fr": "Voleur hors pair", "en": "Ultimate Thief"},
+    "ACH38_B_CLASS": {"fr": "Garde hors pair", "en": "Ultimate Guard"},
+    "ACH39_B_CLASS": {"fr": "Soif de pouvoir", "en": "Power Hungry"},
+    "ACH40_B_CACTUS": {"fr": "Première rencontre", "en": "Cactus Colleague"},
+    "ACH41_B_CACTUS": {"fr": "Où est P'tit Cactus ?", "en": "Cactus Companion"},
+    "ACH42_B_SEED": {"fr": "Jardinage", "en": "Gardener"},
+    "ACH43_B_SEED": {"fr": "Horticulture", "en": "Horticulturist"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH02_S_STORY",
+      "tip": {"fr": "Une partie ne montre que trois héros. Recommence en nouvelle partie + avec les trois autres : tu gardes ton argent, tes objets et ton équipement, et le deuxième tour va bien plus vite.", "en": "One run only shows three heroes. Start again in New Game Plus with the other three: you keep your money, items and gear, and the second run goes much faster."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9710-trials-of-mana-post-game-black-rabite-location-anise-rewards-and-new-game-plus-explained"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/trials-of-mana-remake-post-game-new-game-plus/"}
+      ]
+    },
+    {
+      "achievement": "ACH28_G_ETC",
+      "tip": {"fr": "Ce combat vient après la fin de l'histoire, au bout d'un dernier donjon. Passe d'abord toute l'équipe à la quatrième classe, puis mets la difficulté sur difficile.", "en": "This fight comes after the end of the story, at the bottom of one last dungeon. Get the whole team to the fourth class first, then set the difficulty to hard."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9710-trials-of-mana-post-game-black-rabite-location-anise-rewards-and-new-game-plus-explained"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-defeat-anise-boss-trials-of-mana-remake/"}
+      ]
+    },
+    {
+      "achievement": "ACH32_B_ETC",
+      "tip": {"fr": "C'est l'ennemi le plus fort du jeu. Finis d'abord l'histoire et passe toute l'équipe à la quatrième classe avant de le chercher.", "en": "This is the strongest enemy in the game. Finish the story first and get the whole team to the fourth class before looking for it."},
+      "spoiler": {"fr": "Une statue apparaît à l'entrée du dernier donjon de ton héros principal : elle te mène au combat. L'endroit change donc selon le duo Duran et Angela, Hawkeye et Riesz, ou Kevin et Charlotte.", "en": "A statue appears at the start of your main hero's final dungeon: it takes you to the fight. So the place changes depending on the pair: Duran and Angela, Hawkeye and Riesz, or Kevin and Charlotte."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9710-trials-of-mana-post-game-black-rabite-location-anise-rewards-and-new-game-plus-explained"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/trials-of-mana-remake-black-rabite-boss-fight-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH39_B_CLASS",
+      "tip": {"fr": "Il suffit d'arriver au niveau 18, ce qui vient en jouant. Aucun objet n'est demandé pour ce premier changement.", "en": "You only need to reach level 18, which comes naturally as you play. No item is needed for this first change."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-change-classes-in-trials-of-mana-remake/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9694-trials-of-mana-class-guide-best-classes-class-4-and-how-to-change-and-reset-your-class"}
+      ]
+    },
+    {
+      "achievement": "ACH41_B_CACTUS",
+      "tip": {"fr": "Il se cache dans cinquante endroits, et aucun ne se rate : tu peux toujours revenir. Fouille les recoins de chaque ville et de chaque donjon.", "en": "It hides in fifty places, and none can be missed: you can always come back. Check the corners of every town and dungeon."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9697-trials-of-mana-lil-cactus-locations-guide-where-to-find-all-50-cactus-places"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/trials-of-mana-remake-ability-unlock-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH43_B_SEED",
+      "tip": {"fr": "Plante tes graines dans les auberges dès que tu en as, sans les garder : chaque graine fait monter le pot, et un meilleur pot en fait tomber davantage.", "en": "Plant your seeds at the inns as soon as you have some, without saving them: each one levels up the pot, and a better pot makes more of them drop."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-farm-item-seeds-in-trials-of-mana-remake/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/trials-of-mana-tips-tricks/"}
+      ]
+    }
+  ]
+}

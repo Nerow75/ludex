@@ -1,0 +1,183 @@
+{
+  "appid": 2014380,
+  "game": "Live A Live",
+  "checked": "2027-01-01",
+  "hidden": {
+    "id.achievement.ach001": {"fr": "Croyez en moi", "en": "Believe in Me"},
+    "id.achievement.ach002": {"fr": "Du passé, faisons table rase", "en": "A Clean Slate"},
+    "id.achievement.ach003": {"fr": "Que celui qui n'a jamais péché", "en": "Let They Without Sin"},
+    "id.achievement.ach004": {"fr": "Un destin inachevé", "en": "An Incomplete Destiny"},
+    "id.achievement.ach005": {"fr": "Unis face à la haine", "en": "United in Defiance of Hate"},
+    "id.achievement.ach006": {"fr": "La pêche au gros", "en": "Fisher of Ornery Fish"},
+    "id.achievement.ach007": {"fr": "À la recherche des savoirs oubliés", "en": "Seeker of Forgotten Wisdom"},
+    "id.achievement.ach008": {"fr": "Au cœur des ombres", "en": "Denizen of the Dark"},
+    "id.achievement.ach009": {"fr": "Au mépris de la mort", "en": "Arbiter of Destined Death"},
+    "id.achievement.ach010": {"fr": "L'appel du vide", "en": "Temptation of the Void"},
+    "id.achievement.ach011": {"fr": "Leurs véritables desseins", "en": "The True Design"},
+    "id.achievement.ach012": {"fr": "Triomphe et tragédie", "en": "Triumph and Tragedy"},
+    "id.achievement.ach025": {"fr": "La récompense de l'instinct", "en": "Instinct's Prize"},
+    "id.achievement.ach026": {"fr": "Le don de la sagesse", "en": "Wisdom's Gift"},
+    "id.achievement.ach027": {"fr": "Le témoignage de l'habileté", "en": "Skill's Proof"},
+    "id.achievement.ach028": {"fr": "La preuve du temps", "en": "Time's Testament"},
+    "id.achievement.ach029": {"fr": "Le triomphe de la force", "en": "Power's Glory"},
+    "id.achievement.ach030": {"fr": "Le monopole du cœur", "en": "Heart's Potential"},
+    "id.achievement.ach031": {"fr": "La faveur des clés", "en": "Keys' Reward"},
+    "id.achievement.ach039": {"fr": "Le sacre de la haine", "en": "Hatred's Coronation"},
+    "id.achievement.ach047": {"fr": "Le serment du héros", "en": "The Hero's Vow"}
+  },
+  "tips": [
+    {
+      "achievement": "id.achievement.ach001",
+      "tip": {"fr": "Tout se décide au tout début du dernier chapitre, quand le jeu te demande quel héros tu veux suivre.", "en": "Everything is decided at the very start of the last chapter, when the game asks which hero you want to follow."},
+      "spoiler": {"fr": "Choisis Oersted, le héros du Moyen Âge, et gagne tous ses combats : tu y joues les boss des autres chapitres.", "en": "Pick Oersted, the Middle Ages hero, and win all his fights: you play as the bosses of the other chapters."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/13051-live-a-live-endings-guide-how-to-get-every-ending"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/334054/article/live-a-live-2022-how-to-get-every-ending-best-worst-endings-guide/"}
+      ]
+    },
+    {
+      "achievement": "id.achievement.ach002",
+      "tip": {"fr": "Ce n'est pas une attaque à apprendre : elle dépend du héros choisi au début du dernier chapitre, et de la tournure d'un combat.", "en": "It is not an attack you learn: it depends on the hero chosen at the start of the last chapter, and on how a fight is going."},
+      "spoiler": {"fr": "Choisis Oersted, puis laisse le boss que tu joues perdre presque toute sa vie : l'option de fuite devient Armageddon. Cela met fin à l'histoire, alors sauvegarde avant.", "en": "Pick Oersted, then let the boss you play lose almost all its health: the flee option becomes Armageddon. It ends the story, so save first."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/13051-live-a-live-endings-guide-how-to-get-every-ending"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/334054/article/live-a-live-2022-how-to-get-every-ending-best-worst-endings-guide/"}
+      ]
+    },
+    {
+      "achievement": "id.achievement.ach003",
+      "tip": {"fr": "Après le dernier combat du dernier chapitre, le jeu te laisse un choix. Chaque réponse mène à une fin différente, et il en faut une de chaque.", "en": "After the last fight of the last chapter, the game leaves you a choice. Each answer leads to a different ending, and you need one of each."},
+      "spoiler": {"fr": "Avec n'importe quel héros sauf Oersted, bats le boss final, puis choisis de l'achever au lieu de l'épargner.", "en": "With any hero except Oersted, beat the final boss, then choose to finish him off instead of sparing him."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/13051-live-a-live-endings-guide-how-to-get-every-ending"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/334054/article/live-a-live-2022-how-to-get-every-ending-best-worst-endings-guide/"}
+      ]
+    },
+    {
+      "achievement": "id.achievement.ach004",
+      "tip": {"fr": "Pour celui-ci, ne cherche pas à tout faire : va au bout du dernier chapitre en laissant volontairement quelqu'un de côté.", "en": "For this one, do not try to do everything: reach the end of the last chapter while leaving someone behind on purpose."},
+      "spoiler": {"fr": "Choisis un héros autre qu'Oersted, ne recrute pas les sept, puis épargne le boss final.", "en": "Choose a hero other than Oersted, do not recruit all seven, then spare the final boss."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/13051-live-a-live-endings-guide-how-to-get-every-ending"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/334054/article/live-a-live-2022-how-to-get-every-ending-best-worst-endings-guide/"}
+      ]
+    },
+    {
+      "achievement": "id.achievement.ach005",
+      "tip": {"fr": "C'est la fin la plus complète. Avant le dernier combat, fais le tour de la carte du dernier chapitre : personne ne doit manquer.", "en": "It is the most complete ending. Before the last fight, go around the whole map of the last chapter: nobody must be missing."},
+      "spoiler": {"fr": "Choisis un héros autre qu'Oersted, recrute les six autres, bats le boss final et épargne-le. L'équipe est limitée à quatre, mais ceux que tu laisses en chemin comptent quand même. Le plus long à convaincre est le Sundown Kid, à suivre d'un endroit à l'autre.", "en": "Choose a hero other than Oersted, recruit the six others, beat the final boss and spare him. The party is limited to four, but those you leave behind still count. The Sundown Kid takes the longest: follow him from place to place."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/13051-live-a-live-endings-guide-how-to-get-every-ending"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/337866/article/live-a-live-how-to-unlock-the-true-ending/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/13062-live-a-live-character-recruitment-guide-for-the-final-chapter"}
+      ]
+    },
+    {
+      "achievement": "id.achievement.ach008",
+      "tip": {"fr": "Dans l'une des épreuves du dernier chapitre, aller vite n'est pas une bonne idée : prends ton temps exprès.", "en": "In one of the trials of the last chapter, going fast is not a good idea: take your time on purpose."},
+      "spoiler": {"fr": "C'est dans l'épreuve du Sundown Kid, le labyrinthe qui s'assombrit. Traîne jusqu'au bout du temps prévu : le boss vient à toi.", "en": "It is in the Sundown Kid's trial, the maze that grows darker. Linger until the time runs out: the boss comes to you."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/13049-live-a-live-final-chapter-walkthrough-character-boss-strategies-for-the-dominion-of-hate"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/337864/article/live-a-live-how-to-earn-every-ultimate-weapon-all-trial-locations/"}
+      ]
+    },
+    {
+      "achievement": "id.achievement.ach012",
+      "tip": {"fr": "Ne reste pas collé au boss et n'aligne pas ton équipe : son coup de tonnerre frappe ceux qui l'entourent. Attaque de loin ou sur le côté, et disperse tes personnages.", "en": "Do not stay glued to the boss and do not line your party up: its thunderclap hits those around it. Attack from afar or from the side, and spread your characters out."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/13039-middle-ages-walkthrough-and-boss-strategies-live-a-live-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/336316/article/live-a-live-how-to-beat-the-lord-of-darkness-streibough-boss-medieval-chapter-guide/"}
+      ]
+    },
+    {
+      "achievement": "id.achievement.ach019",
+      "tip": {"fr": "Le temps est compté avant l'attaque : fouille d'abord tous les bâtiments, puis confie les objets aux habitants. Certains se combinent, et chaque habitant ne travaille pas à la même vitesse.", "en": "Time is limited before the attack: search every building first, then hand the items to the townsfolk. Some items combine, and not everyone works at the same speed."},
+      "spoiler": {"fr": "Les bouteilles et l'huile, réunies, donnent des bouteilles enflammées. Une cloche sonne à chaque minute : sur les huit, garde la moitié pour la pose des pièges.", "en": "Bottles and oil together make flame bottles. A bell rings every minute: out of eight, keep half for setting the traps."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/13018-wild-west-walkthrough-trap-placement-puzzle-solution-boss-strategy-live-a-live-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/334828/article/live-a-live-how-to-beat-o-dio-wild-west-chapter/"}
+      ]
+    },
+    {
+      "achievement": "id.achievement.ach023",
+      "tip": {"fr": "Garde tes pièces koban au lieu de les donner : le mécanisme en demande plusieurs. Il se trouve dans les étages du château.", "en": "Keep your koban coins instead of giving them away: the mechanism asks for several. It is in the upper floors of the castle."},
+      "spoiler": {"fr": "Après le miniboss de la salle de thé, glisse trois koban dans la petite fente : une pièce apparaît au sud. Donne le ressort (Mainspring en anglais) à la poupée, puis bats-la.", "en": "After the tea room miniboss, slip three koban into the small slot: a room appears to the south. Give the Mainspring to the doll, then beat it."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/13029-twilight-of-edo-japan-walkthrough-for-both-pacifist-and-100-kill-runs-live-a-live-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/334830/article/live-a-live-how-to-unlock-secret-mimic-party-member-edo-period-chapter-guide/"}
+      ]
+    },
+    {
+      "achievement": "id.achievement.ach025",
+      "tip": {"fr": "Cette épreuve du dernier chapitre a une entrée cachée, et un seul héros sait l'ouvrir. Il doit être dans ton équipe.", "en": "This trial of the last chapter has a hidden entrance, and only one hero can open it. They must be in your party."},
+      "spoiler": {"fr": "Prends Pogo avec toi. L'entrée est en haut à droite de la première zone de la montagne.", "en": "Bring Pogo. The entrance is at the top right of the first area of the mountain."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/13049-live-a-live-final-chapter-walkthrough-character-boss-strategies-for-the-dominion-of-hate"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/337864/article/live-a-live-how-to-earn-every-ultimate-weapon-all-trial-locations/"}
+      ]
+    },
+    {
+      "achievement": "id.achievement.ach026",
+      "tip": {"fr": "Cette épreuve du dernier chapitre est faite d'énigmes, et un seul héros peut y entrer. Il doit être dans ton équipe.", "en": "This trial of the last chapter is made of puzzles, and only one hero can enter it. They must be in your party."},
+      "spoiler": {"fr": "Prends Cube avec toi et entre dans une des maisons du village abandonné : les deux portes mènent au même endroit.", "en": "Bring Cube and enter one of the houses of the abandoned village: both doors lead to the same place."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/13049-live-a-live-final-chapter-walkthrough-character-boss-strategies-for-the-dominion-of-hate"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/337864/article/live-a-live-how-to-earn-every-ultimate-weapon-all-trial-locations/"}
+      ]
+    },
+    {
+      "achievement": "id.achievement.ach027",
+      "tip": {"fr": "L'entrée de cette épreuve du dernier chapitre est bouchée, et un seul héros sait la dégager. Il doit être dans ton équipe.", "en": "The entrance to this trial of the last chapter is blocked, and only one hero can clear it. They must be in your party."},
+      "spoiler": {"fr": "Prends l'héritier du Shifu avec toi et examine le rocher, à gauche dans la première zone de la montagne : il le brise.", "en": "Bring the Shifu's heir and examine the boulder, on the left of the first area of the mountain: they smash it."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/13049-live-a-live-final-chapter-walkthrough-character-boss-strategies-for-the-dominion-of-hate"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/337864/article/live-a-live-how-to-earn-every-ultimate-weapon-all-trial-locations/"}
+      ]
+    },
+    {
+      "achievement": "id.achievement.ach028",
+      "tip": {"fr": "Cette épreuve du dernier chapitre ne se trouve pas seul : avec le bon héros dans l'équipe, quelqu'un vient te montrer le chemin.", "en": "You do not find this trial of the last chapter alone: with the right hero in your party, someone comes to show you the way."},
+      "spoiler": {"fr": "Prends le Sundown Kid avec toi et traverse la forêt : son cheval apparaît entre les arbres. Suis-le.", "en": "Bring the Sundown Kid and cross the forest: his horse appears among the trees. Follow it."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/13049-live-a-live-final-chapter-walkthrough-character-boss-strategies-for-the-dominion-of-hate"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/337864/article/live-a-live-how-to-earn-every-ultimate-weapon-all-trial-locations/"}
+      ]
+    },
+    {
+      "achievement": "id.achievement.ach029",
+      "tip": {"fr": "L'entrée de cette épreuve du dernier chapitre est cachée tout près d'un panneau, et gardée par un adversaire costaud. Soigne-toi avant.", "en": "The entrance to this trial of the last chapter is hidden close to a sign, and guarded by a tough opponent. Heal first."},
+      "spoiler": {"fr": "Depuis le panneau au pied de la montagne, pars vers l'est, dans un passage caché. L'arme est celle de Masaru.", "en": "From the sign at the foot of the mountain, head east into a hidden passage. The weapon is Masaru's."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/13049-live-a-live-final-chapter-walkthrough-character-boss-strategies-for-the-dominion-of-hate"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/337864/article/live-a-live-how-to-earn-every-ultimate-weapon-all-trial-locations/"}
+      ]
+    },
+    {
+      "achievement": "id.achievement.ach030",
+      "tip": {"fr": "Cette épreuve du dernier chapitre n'a pas d'entrée sur la carte : on y arrive par chance, grâce au pouvoir d'un des héros.", "en": "This trial of the last chapter has no entrance on the map: you get there by luck, thanks to one hero's power."},
+      "spoiler": {"fr": "Prends Akira avec toi et utilise sa téléportation, encore et encore, jusqu'à tomber dedans.", "en": "Bring Akira and use his teleport, again and again, until you land there."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/13049-live-a-live-final-chapter-walkthrough-character-boss-strategies-for-the-dominion-of-hate"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/337864/article/live-a-live-how-to-earn-every-ultimate-weapon-all-trial-locations/"}
+      ]
+    },
+    {
+      "achievement": "id.achievement.ach031",
+      "tip": {"fr": "Cette épreuve du dernier chapitre a plusieurs entrées. Il faut y réunir plusieurs clés avant d'ouvrir la dernière partie.", "en": "This trial of the last chapter has several entrances. You need to gather several keys before opening the final part."},
+      "spoiler": {"fr": "Passe par les portes des maisons, dans la ville du château. L'arme au bout est celle d'Oboromaru.", "en": "Go through the doors of the houses in the castle town. The weapon at the end is Oboromaru's."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/13049-live-a-live-final-chapter-walkthrough-character-boss-strategies-for-the-dominion-of-hate"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/337864/article/live-a-live-how-to-earn-every-ultimate-weapon-all-trial-locations/"}
+      ]
+    },
+    {
+      "achievement": "id.achievement.ach043",
+      "tip": {"fr": "Le temps est compté avant l'attaque : fouille d'abord tous les bâtiments, puis confie les objets aux habitants. Certains se combinent, et chaque habitant ne travaille pas à la même vitesse.", "en": "Time is limited before the attack: search every building first, then hand the items to the townsfolk. Some items combine, and not everyone works at the same speed."},
+      "spoiler": {"fr": "Les bouteilles et l'huile, réunies, donnent des bouteilles enflammées. Une cloche sonne à chaque minute : sur les huit, garde la moitié pour la pose des pièges.", "en": "Bottles and oil together make flame bottles. A bell rings every minute: out of eight, keep half for setting the traps."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/13018-wild-west-walkthrough-trap-placement-puzzle-solution-boss-strategy-live-a-live-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/334828/article/live-a-live-how-to-beat-o-dio-wild-west-chapter/"}
+      ]
+    }
+  ]
+}

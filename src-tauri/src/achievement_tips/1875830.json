@@ -1,0 +1,82 @@
+{
+  "appid": 1875830,
+  "game": "Shin Megami Tensei V: Vengeance",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_FLAG_002": {"fr": "Défenseur éternel de la loi", "en": "Defender of Law, Ever and Always"},
+    "ACH_FLAG_003": {"fr": "Le monde des dieux pluriels", "en": "The World of the Myriad Gods"},
+    "ACH_FLAG_004": {"fr": "L'homme est un roseau pensant", "en": "Man Is a Thinking Reed"},
+    "ACH_FLAG_005": {"fr": "Adieu, compagnons", "en": "Farewell, My Friend"},
+    "ACH_FLAG_006": {"fr": "Genèse par l'apocalypse", "en": "Genesis from Apocalypse"},
+    "ACH_FLAG_007": {"fr": "Chaos primordial", "en": "Primordial Chaos"},
+    "ACH_FLAG_008": {"fr": "La volonté du Divin-né", "en": "The Will of the Godborn"},
+    "ACH_FLAG_009": {"fr": "Creusez deux tombes", "en": "Dig Two Graves"},
+    "ACH_FLAG_010": {"fr": "Orgueil fatal aux sept agonies", "en": "Mortal Hubris in Seven Agonies"},
+    "ACH_FLAG_011": {"fr": "L'étoffe d'un roi", "en": "The Makings of a King"},
+    "ACH_FLAG_012": {"fr": "L'aube reviendra", "en": "The Sun Will Rise Again"},
+    "ACH_FLAG_013": {"fr": "La dissolution qui suit la recréation", "en": "The Pralaya That Follows Re-Creation"},
+    "ACH_FLAG_014": {"fr": "La chute du Mi-démon", "en": "Demi-fiend Overcome"},
+    "ACH_FLAG_015": {"fr": "Nous protégerons notre Tokyo", "en": "We Shall Protect Our Tokyo"},
+    "ACH_FLAG_016": {"fr": "Destin du Divin-né", "en": "Right of the Godborn"},
+    "ACH_FLAG_047": {"fr": "Le goût du carnage", "en": "He Who Revels in Carnage"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_FLAG_002",
+      "tip": {"fr": "Sur la route d'origine du jeu, tout se décide à un seul choix, juste avant le dernier donjon. Fais une sauvegarde à part à ce moment-là : les trois fins classiques y restent ouvertes, quels que soient tes choix passés.", "en": "On the game's original route, everything comes down to a single choice, right before the final dungeon. Make a separate save at that point: the three standard endings stay open there, whatever you chose before."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11918-shin-megami-tensei-v-vengeance-endings-how-to-get-the-best-ending-and-all-others"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/281064/article/shin-megami-tensei-v-how-to-get-all-endings-law-chaos-neutral-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_FLAG_003",
+      "tip": {"fr": "Sur la route d'origine du jeu, tout se décide à un seul choix, juste avant le dernier donjon. Fais une sauvegarde à part à ce moment-là : les trois fins classiques y restent ouvertes, quels que soient tes choix passés.", "en": "On the game's original route, everything comes down to a single choice, right before the final dungeon. Make a separate save at that point: the three standard endings stay open there, whatever you chose before."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11918-shin-megami-tensei-v-vengeance-endings-how-to-get-the-best-ending-and-all-others"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/281064/article/shin-megami-tensei-v-how-to-get-all-endings-law-chaos-neutral-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_FLAG_004",
+      "tip": {"fr": "Sur la route d'origine du jeu, tout se décide à un seul choix, juste avant le dernier donjon. Fais une sauvegarde à part à ce moment-là : les trois fins classiques y restent ouvertes, quels que soient tes choix passés.", "en": "On the game's original route, everything comes down to a single choice, right before the final dungeon. Make a separate save at that point: the three standard endings stay open there, whatever you chose before."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11918-shin-megami-tensei-v-vengeance-endings-how-to-get-the-best-ending-and-all-others"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/281064/article/shin-megami-tensei-v-how-to-get-all-endings-law-chaos-neutral-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_FLAG_005",
+      "tip": {"fr": "C'est la fin cachée. Termine le plus de quêtes secondaires possible avant le grand choix, surtout les longues séries : sans elles, elle n'apparaît pas.", "en": "This is the hidden ending. Finish as many side quests as you can before the big choice, above all the long chains: without them, it does not show up."},
+      "spoiler": {"fr": "La série des dieux égyptiens est indispensable. Choisis ensuite de détruire le Trône : si tout est fait, un dernier choix s'ajoute.", "en": "The Egyptian gods' chain is required. Then choose to destroy the throne: if everything is done, one more choice appears."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11918-shin-megami-tensei-v-vengeance-endings-how-to-get-the-best-ending-and-all-others"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/281064/article/shin-megami-tensei-v-how-to-get-all-endings-law-chaos-neutral-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_FLAG_027",
+      "tip": {"fr": "Il fuit vite, et sa faiblesse change à chaque fois. Achète plusieurs lunettes « Spyglass » (nom anglais) : elles montrent la faiblesse, puis frappe aussitôt.", "en": "It runs away fast, and its weakness changes every time. Buy several Spyglasses: they show the weakness, then strike right away."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11936-shin-megami-tensei-v-mitama-locations-weaknesses-where-to-find-them-to-earn-grimoires-gospels-glory-and-more"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/281082/article/shin-megami-tensei-v-how-to-grind-xp-asap-with-mitama-early-leveling-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_FLAG_034",
+      "tip": {"fr": "Il y en a 200 en tout. Retourne voir Gustave dès que tu en as trouvé cinq de plus : ses cadeaux comprennent des talismans.", "en": "There are 200 in all. Go back to Gustave each time you have found five more: his gifts include talismans."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11919-shin-megami-tensei-v-vengeance-miman-locations-where-to-find-all-200"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/shin-megami-tensei-v-all-cadavers-hollow-shop-items-miman-rewards-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_FLAG_035",
+      "tip": {"fr": "Il y en a 200 en tout. Retourne voir Gustave dès que tu en as trouvé cinq de plus : ses cadeaux comprennent des talismans.", "en": "There are 200 in all. Go back to Gustave each time you have found five more: his gifts include talismans."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11919-shin-megami-tensei-v-vengeance-miman-locations-where-to-find-all-200"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/shin-megami-tensei-v-all-cadavers-hollow-shop-items-miman-rewards-guide/"}
+      ]
+    }
+  ]
+}

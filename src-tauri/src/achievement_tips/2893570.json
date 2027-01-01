@@ -1,0 +1,66 @@
+{
+  "appid": 2893570,
+  "game": "Dragon Quest I & II HD-2D Remake",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACHIEVEMENT_25": {"fr": "Bienvenue chez vous", "en": "Welcome Home, Muffin"},
+    "ACHIEVEMENT_26": {"fr": "Fais un vœu", "en": "Make a Wish"},
+    "ACHIEVEMENT_38": {"fr": "L'héritage d'Elric", "en": "Erdrick's Legacy"},
+    "ACHIEVEMENT_39": {"fr": "Une nuit inoubliable", "en": "A Night to Remember"},
+    "ACHIEVEMENT_40": {"fr": "Le petit alchimiste", "en": "Master Crafter"},
+    "ACHIEVEMENT_41": {"fr": "Le pacte du diable", "en": "Dealing with the Devil"},
+    "ACHIEVEMENT_43": {"fr": "La nouvelle chanson d'Elric", "en": "A New Song of Erdrick"},
+    "ACHIEVEMENT_44": {"fr": "Le test ultime", "en": "The Ultimate Test"},
+    "ACHIEVEMENT_47": {"fr": "Chasseur de trésors", "en": "Treasure-Hunter"}
+  },
+  "tips": [
+    {
+      "achievement": "ACHIEVEMENT_12",
+      "tip": {"fr": "Il faut d'abord le bateau. Va ensuite à Beran, et monte avant ton équipe de quelques niveaux : l'endroit est plus dur que tout ce que tu as vu jusque-là.", "en": "You need the ship first. Then go to Beran, and level up your party a little before: the place is harder than anything you have seen so far."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-recruit-the-princess-of-cannock-matilda-dragon-quest-2-hd-2d-remake/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/dragon-quest-2-hd-2d-recruit-matilda-princess-cannock-fourth-party-member-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_31",
+      "tip": {"fr": "Une partie vient en montant de niveau, le dernier au niveau 40. Le reste est dans des parchemins cachés partout : utilise-les dès que tu en trouves.", "en": "Some come from leveling up, the last one at level 40. The rest are in scrolls hidden all over the world: use them as soon as you find them."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/18769-dragon-quest-i-hd-2d-remake-all-scroll-locations"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/dragon-quest-1-hd-2d-special-scrolls-skills-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_34",
+      "tip": {"fr": "Les échanges commencent une fois que tu as le bateau : cherche l'île du collectionneur, près de la côte ouest du continent central. Il faut 80 médailles pour le dernier lot.", "en": "Trading starts once you have the ship: look for the collector's island, off the western coast of the central continent. You need 80 medals for the last prize."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/18802-dragon-quest-ii-hd-2d-remake-all-mini-medals-locations"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/dragon-quest-2-hd-2d-mini-medals-tombola-tickets-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_38",
+      "tip": {"fr": "Il faut porter toutes les pièces en même temps. L'une vient de la longue quête d'un barde, et la dernière attend dans l'ultime donjon.", "en": "You have to wear every piece at the same time. One comes from a bard's long quest, and the last one waits in the final dungeon."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/erdricks-legacy-trophy-guide-dragon-quest-1-hd-2d-remake/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/18688-dragon-quest-i-hd-2d-remake-walkthrough-where-to-go-all-mini-medals-secret-spots-step-by-step-guide"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_43",
+      "tip": {"fr": "Ce barde voyage d'un lieu à l'autre et t'attend à chaque étape de l'histoire. Parle-lui dès que tu le croises : rien ne se rate, et tu peux tout faire à la fin.", "en": "This bard travels from place to place and waits for you at each stage of the story. Talk to him whenever you run into him: nothing can be missed, and it can all be done at the end."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/18773-dragon-quest-i-hd-2d-remake-how-to-inspire-zalen-and-find-erdricks-helm"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/dragon-quest-1-hd-2d-zalen-quest-walkthrough-erdrick-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_45",
+      "tip": {"fr": "Les billets ne sont pas limités : continue à en gagner au fil de la partie et garde les grosses séries pour le stand dont le gros lot te plaît.", "en": "Tickets are not limited: keep earning them as you play and save your big stacks for the stall whose top prize you want."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/dragon-quest-2-hd-2d-mini-medals-tombola-tickets-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/18784-dragon-quest-ii-hd-2d-remake-walkthrough-where-to-go-all-mini-medals-secret-spots-step-by-step-guide"}
+      ]
+    }
+  ]
+}
