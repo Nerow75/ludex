@@ -5,12 +5,68 @@
   "hidden": {},
   "tips": [
     {
+      "achievement": "WDLegion_Ach_1",
+      "tip": {"fr": "Automatique à la fin du prologue, impossible à rater.", "en": "Automatic at the end of the prologue, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/watch-dogs-legion-the-ultimate-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/watch-dogs-legion-mission-list/"}
+      ]
+    },
+    {
+      "achievement": "WDLegion_Ach_2",
+      "tip": {"fr": "Automatique quand cette partie de l'histoire se termine, impossible à rater.", "en": "Automatic when this part of the story ends, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/watch-dogs-legion-the-ultimate-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/watch-dogs-legion-mission-list/"}
+      ]
+    },
+    {
+      "achievement": "WDLegion_Ach_3",
+      "tip": {"fr": "Automatique quand cette partie de l'histoire se termine, impossible à rater.", "en": "Automatic when this part of the story ends, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/watch-dogs-legion-the-ultimate-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/watch-dogs-legion-mission-list/"}
+      ]
+    },
+    {
+      "achievement": "WDLegion_Ach_4",
+      "tip": {"fr": "Automatique quand cette partie de l'histoire se termine, impossible à rater.", "en": "Automatic when this part of the story ends, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/watch-dogs-legion-the-ultimate-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/watch-dogs-legion-mission-list/"}
+      ]
+    },
+    {
+      "achievement": "WDLegion_Ach_5",
+      "tip": {"fr": "Automatique quand cette partie de l'histoire se termine, impossible à rater.", "en": "Automatic when this part of the story ends, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/watch-dogs-legion-the-ultimate-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/watch-dogs-legion-mission-list/"}
+      ]
+    },
+    {
+      "achievement": "WDLegion_Ach_6",
+      "tip": {"fr": "Automatique quand cette partie de l'histoire se termine, impossible à rater.", "en": "Automatic when this part of the story ends, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/watch-dogs-legion-the-ultimate-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/watch-dogs-legion-mission-list/"}
+      ]
+    },
+    {
       "achievement": "WDLegion_Ach_7",
       "tip": {"fr": "Il faut retrouver neuf endroits de Londres à partir d'images brouillées, puis les prendre en photo.", "en": "You have to find nine places in London from scrambled pictures, then photograph them."},
       "spoiler": {"fr": "Trois pour commencer : la National Gallery à Trafalgar Square, la grande roue à Lambeth et World of Tomorrow à Islington & Hackney.", "en": "Three to start with: the National Gallery at Trafalgar Square, the big wheel in Lambeth and World of Tomorrow in Islington & Hackney."},
       "sources": [
         {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/watch-dogs-legion-all-9-bagley-photograph-locations-the-one-that-got-away-trophy-achievement-guide/"},
         {"name": "Player Assist", "url": "https://playerassist.com/watch-dogs-legion-finding-bagley-all-memory-fragment-photograph-locations/"}
+      ]
+    },
+    {
+      "achievement": "WDLegion_Ach_12",
+      "tip": {"fr": "Cette mission apparaît quand un de tes agents se fait enlever, au hasard, pendant que tu en joues un autre. Va le libérer.", "en": "This mission shows up when one of your operatives gets kidnapped, at random, while you play another one. Go and free them."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/watch-dogs-legion-the-ultimate-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/211844/article/watch-dogs-legion-how-to-recruit-hostile-operatives-retire-resolve-kidnappings/"}
       ]
     },
     {
@@ -40,6 +96,15 @@
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/211835/article/watch-dogs-legion-the-best-operatives-you-can-grab-right-at-the-start-of-the-game/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/watch-dogs-legion-hitman-location/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/watch-dogs-legion-guide-how-to-earn-eto-fast-and-recruit-operatives"}
+      ]
+    },
+    {
+      "achievement": "WDLegion_Ach_18",
+      "tip": {"fr": "Regarde le métier de chaque passant avant de recruter. Avec l'amélioration Deep Profiler (nom anglais), même ceux qui détestent DedSec deviennent recrutables.", "en": "Check the job of each passer-by before recruiting. With the Deep Profiler upgrade, even those who hate DedSec can be recruited."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/watch-dogs-legion-guide-how-to-earn-eto-fast-and-recruit-operatives"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/211844/article/watch-dogs-legion-how-to-recruit-hostile-operatives-retire-resolve-kidnappings/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/watch-dogs-legion-deep-profiler/"}
       ]
     },
     {
@@ -138,6 +203,41 @@
       "sources": [
         {"name": "Stevivor", "url": "https://stevivor.com/guides/watch-dogs-legion-achievement-guide-roadmap/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/watch-dogs-legion-paint-cars/"}
+      ]
+    },
+    {
+      "achievement": "WDLegion_Ach_37",
+      "tip": {"fr": "Pirate les distributeurs (environ 100 ETO) et surtout les coffres des zones interdites (environ 1 000 ETO chacun).", "en": "Hack the cash machines (about 100 ETO) and above all the safes in restricted areas (about 1,000 ETO each)."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/watch-dogs-legion-guide-how-to-earn-eto-fast-and-recruit-operatives"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-get-eto-watch-dogs-legion/"}
+      ]
+    },
+    {
+      "achievement": "WDLegion_Ach_38",
+      "tip": {"fr": "Il faut beaucoup de points techno : chaque point ramassé dans la ville en vaut 10, et les missions principales en donnent aussi. Libère un borough : ceux qui restent s'affichent sur la carte.", "en": "You need many Tech Points: each pick-up in the city is worth 10, and main missions give some too. Free a borough: the ones left show on the map."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/watch-dogs-legion-guide-how-to-find-all-collectibles-and-dedsec-weapon-upgrades"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/watch-dogs-legion-upgrade-weapons/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/watch-dogs-legion-the-ultimate-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/watch-dogs-legion-find-kill-vips/"}
+      ]
+    },
+    {
+      "achievement": "WDLegion_Ach_39",
+      "tip": {"fr": "Seules les armes DedSec s'améliorent : il y en a quatre, à débloquer puis à améliorer avec des points techno.", "en": "Only the DedSec weapons can be upgraded: there are four, to unlock and then upgrade with Tech Points."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/watch-dogs-legion-the-ultimate-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/watch-dogs-legion-guide-how-to-find-all-collectibles-and-dedsec-weapon-upgrades"}
+      ]
+    },
+    {
+      "achievement": "WDLegion_Ach_41",
+      "tip": {"fr": "Certaines sont sur des toits ou derrière des grilles : prends un ouvrier du bâtiment, son drone cargo te porte en hauteur, et garde un robot-araignée.", "en": "Some are on roofs or behind vents: play a construction worker, whose cargo drone lifts you, and keep a Spiderbot."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/watch-dogs-legion-the-ultimate-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/watch-dogs-legion-guide-how-to-find-all-collectibles-and-dedsec-weapon-upgrades"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/watch-dogs-legion-all-15-relic-locations-magpie-trophy-achievement-guide/"}
       ]
     }
   ]

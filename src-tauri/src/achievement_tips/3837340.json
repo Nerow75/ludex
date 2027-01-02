@@ -1,7 +1,7 @@
 {
   "appid": 3837340,
-  "game": "Final Fantasy VII",
-  "checked": "2027-01-01",
+  "game": "FINAL FANTASY VII",
+  "checked": "2027-01-02",
   "hidden": {},
   "tips": [
     {
@@ -22,6 +22,16 @@
       "sources": [
         {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20383-final-fantasy-vii-walkthrough-100-missable-items-and-materia-all-achievements-enemy-skills-step-by-step-guide"},
         {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VII/Achievements-and-Trophies/"}
+      ]
+    },
+    {
+      "achievement": "A07_Chocochampion",
+      "tip": {"fr": "Une course de l'histoire suffit, et tu peux la recommencer autant de fois qu'il faut. Surveille l'endurance de l'oiseau.", "en": "One race in the story is enough, and you can retry it as often as needed. Watch your bird's stamina."},
+      "spoiler": {"fr": "Elle sert à sortir de la prison de Corel, au pied du Gold Saucer.", "en": "It is how you leave Corel Prison, below the Gold Saucer."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VII/Achievements-and-Trophies/"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VII/Walkthrough/Disc-1/15-Corel-Prison.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/08/final-fantasy-vii-walkthrough-part_20.html"}
       ]
     },
     {
@@ -48,6 +58,16 @@
       "sources": [
         {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20383-final-fantasy-vii-walkthrough-100-missable-items-and-materia-all-achievements-enemy-skills-step-by-step-guide"},
         {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VII/Achievements-and-Trophies/"}
+      ]
+    },
+    {
+      "achievement": "A12_Bahamut",
+      "missable": true,
+      "tip": {"fr": "Cette matéria rouge est posée par terre dans un lieu que tu ne visites qu'une fois. Ramasse-la avant d'avancer.", "en": "This red Materia lies on the floor in a place you only visit once. Pick it up before moving on."},
+      "spoiler": {"fr": "Elle est au temple des Anciens, juste après le dragon rouge.", "en": "It is in the Temple of the Ancients, right after the red dragon."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VII/Achievements-and-Trophies/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/08/final-fantasy-vii-walkthrough-part_46.html"}
       ]
     },
     {
@@ -154,6 +174,23 @@
       "sources": [
         {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20383-final-fantasy-vii-walkthrough-100-missable-items-and-materia-all-achievements-enemy-skills-step-by-step-guide"},
         {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VII/Achievements-and-Trophies/"}
+      ]
+    },
+    {
+      "achievement": "A29_DiamondWeapon",
+      "tip": {"fr": "Elle appartient à l'histoire. Les coups physiques ne lui font rien au départ : attaque avec la magie, la foudre surtout.", "en": "It is part of the story. Physical hits do nothing at first: attack with magic, lightning above all."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VII/Walkthrough/Disc-2/37-Forgotten-City.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/09/final-fantasy-vii-walkthrough-part.html"}
+      ]
+    },
+    {
+      "achievement": "A30_RubyWeapon",
+      "tip": {"fr": "Ce boss facultatif attend dans le désert autour du Gold Saucer. C'est peut-être le combat le plus dur du jeu : garde-le pour la toute fin.", "en": "This optional boss waits in the desert around the Gold Saucer. It may be the hardest fight in the game: save it for the very end."},
+      "spoiler": {"fr": "Il n'apparaît qu'une fois battu le boss volant que tu poursuis sur la carte (en anglais : Ultimate Weapon).", "en": "It only appears once Ultimate Weapon is defeated."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VII/Side-Quests/Ruby-Weapon.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/09/final-fantasy-vii-walkthrough-part_80.html"}
       ]
     },
     {

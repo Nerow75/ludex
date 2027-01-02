@@ -1,7 +1,7 @@
 {
   "appid": 595520,
-  "game": "Final Fantasy XII The Zodiac Age",
-  "checked": "2027-01-01",
+  "game": "FINAL FANTASY XII THE ZODIAC AGE",
+  "checked": "2027-01-02",
   "hidden": {},
   "tips": [
     {
@@ -18,6 +18,14 @@
       "sources": [
         {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5790-final-fantasy-xii-the-zodiac-age-trophy-guide-and-list"},
         {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XII/Achievements-and-Trophies/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SPECIAL_HORIDASHI",
+      "tip": {"fr": "Elle s'achète au bazar, mais seulement après avoir vendu les bons butins. N'importe quelle boutique convient pour vendre.", "en": "You buy it at the bazaar, but only after selling the right loot. Any shop will do to sell it."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XII/Achievements-and-Trophies/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5789-final-fantasy-xii-the-zodiac-age-bazaar-guide-and-loot-not-to-sell"}
       ]
     },
     {
@@ -60,6 +68,62 @@
       "sources": [
         {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5783-final-fantasy-xii-the-zodiac-age-espers-guide-where-to-find-them-and-which-job-license-board-to-use-them-on"},
         {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XII/Espers/"}
+      ]
+    },
+    {
+      "achievement": "ACH_EVENT_FINISH_REX",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XII/Achievements-and-Trophies/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5790-final-fantasy-xii-the-zodiac-age-trophy-guide-and-list"}
+      ]
+    },
+    {
+      "achievement": "ACH_EVENT_RETURN_RABANASTRE",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XII/Achievements-and-Trophies/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5790-final-fantasy-xii-the-zodiac-age-trophy-guide-and-list"}
+      ]
+    },
+    {
+      "achievement": "ACH_EVENT_SAVE_ASHE",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XII/Achievements-and-Trophies/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5790-final-fantasy-xii-the-zodiac-age-trophy-guide-and-list"}
+      ]
+    },
+    {
+      "achievement": "ACH_EVENT_DEFEAT_VOSSLER",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XII/Achievements-and-Trophies/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5790-final-fantasy-xii-the-zodiac-age-trophy-guide-and-list"}
+      ]
+    },
+    {
+      "achievement": "ACH_EVENT_DEFEAT_JUDGE_BERGAN",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XII/Achievements-and-Trophies/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5790-final-fantasy-xii-the-zodiac-age-trophy-guide-and-list"}
+      ]
+    },
+    {
+      "achievement": "ACH_EVENT_DEFEAT_CID",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XII/Achievements-and-Trophies/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5790-final-fantasy-xii-the-zodiac-age-trophy-guide-and-list"}
+      ]
+    },
+    {
+      "achievement": "ACH_EVENT_DEFEAT_VAYNE",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XII/Achievements-and-Trophies/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5790-final-fantasy-xii-the-zodiac-age-trophy-guide-and-list"}
       ]
     },
     {

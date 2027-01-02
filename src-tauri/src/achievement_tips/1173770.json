@@ -1,0 +1,141 @@
+{
+  "appid": 1173770,
+  "game": "FINAL FANTASY",
+  "checked": "2027-01-02",
+  "hidden": {
+    "scenario_1": {"fr": "Départ des Guerriers de la Lumière", "en": "A Hero's Journey"},
+    "scenario_2": {"fr": "Terre bienfaisante", "en": "Earth's Blessing"},
+    "scenario_3": {"fr": "Feu rutilant", "en": "Rekindled Flame"},
+    "scenario_4": {"fr": "Eau apaisante", "en": "Revitalizing Waters"},
+    "scenario_5": {"fr": "Vent soupirant", "en": "Wind's Caress"},
+    "scenario_6": {"fr": "Symbole d'un courage extraordinaire", "en": "Token of Courage"},
+    "scenario_7": {"fr": "Histoire fantastique", "en": "Prophecy Foretold"}
+  },
+  "tips": [
+    {
+      "achievement": "scenario_1",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11508-final-fantasy-1-walkthrough-where-to-go-dungeon-maps-ff1-step-by-step-guide"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/final-fantasy-walkthrough"}
+      ]
+    },
+    {
+      "achievement": "scenario_2",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11508-final-fantasy-1-walkthrough-where-to-go-dungeon-maps-ff1-step-by-step-guide"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/final-fantasy-walkthrough"}
+      ]
+    },
+    {
+      "achievement": "scenario_3",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11508-final-fantasy-1-walkthrough-where-to-go-dungeon-maps-ff1-step-by-step-guide"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/final-fantasy-walkthrough"}
+      ]
+    },
+    {
+      "achievement": "scenario_4",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11508-final-fantasy-1-walkthrough-where-to-go-dungeon-maps-ff1-step-by-step-guide"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/final-fantasy-walkthrough"}
+      ]
+    },
+    {
+      "achievement": "scenario_5",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11508-final-fantasy-1-walkthrough-where-to-go-dungeon-maps-ff1-step-by-step-guide"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/final-fantasy-walkthrough"}
+      ]
+    },
+    {
+      "achievement": "scenario_6",
+      "tip": {"fr": "Ce détour n'est pas obligatoire, mais il fait évoluer toute ton équipe. Il faut l'aéronef et un objet trouvé dans un petit donjon.", "en": "This detour is optional, but it upgrades your whole party. You need the airship and an item found in a small dungeon."},
+      "spoiler": {"fr": "Prends la queue de rat au fond de la citadelle des épreuves (en anglais : Citadel of Trials), puis apporte-la à Bahamut, dans les grottes des dragons.", "en": "Take the rat's tail at the end of the Citadel of Trials, then bring it to Bahamut in the Dragon Caves."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11510-final-fantasy-1-job-upgrade-how-to-change-class-to-knight-master-ninja-and-wizard"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/final-fantasy-walkthrough"}
+      ]
+    },
+    {
+      "achievement": "scenario_7",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11508-final-fantasy-1-walkthrough-where-to-go-dungeon-maps-ff1-step-by-step-guide"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/final-fantasy-walkthrough"}
+      ]
+    },
+    {
+      "achievement": "scenario_8",
+      "tip": {"fr": "Ramasse un métal rare dans un donjon de la fin du jeu, puis apporte-le au forgeron nain. Le succès tombe même si personne ne peut manier l'épée.", "en": "Pick up a rare metal in a late dungeon, then take it to the dwarven smith. The achievement unlocks even if nobody can wield the sword."},
+      "spoiler": {"fr": "L'adamantite est dans la forteresse volante (en anglais : Flying Fortress), et le forgeron au mont Duergar.", "en": "The adamantite is in the Flying Fortress, and the smith is at Mount Duergar."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11508-final-fantasy-1-walkthrough-where-to-go-dungeon-maps-ff1-step-by-step-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/464131/article/final-fantasy-pixel-remaster-how-to-get-the-excalibur-and-masamune-best-weapons-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/final-fantasy-walkthrough"}
+      ]
+    },
+    {
+      "achievement": "pazzle_play",
+      "tip": {"fr": "Monte sur ton bateau, pas sur l'aéronef. Sans avancer, garde la touche de validation enfoncée et appuie une vingtaine de fois ou plus sur celle d'annulation. Inutile de finir le jeu.", "en": "Board your ship, not the airship. Without moving, hold the confirm button and press the cancel button twenty times or more. You do not have to finish the puzzle."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/464097/article/final-fantasy-pixel-remaster-how-to-unlock-the-secret-15-mini-game/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/final-fantasy-walkthrough"}
+      ]
+    },
+    {
+      "achievement": "level_all_50",
+      "tip": {"fr": "Dans le menu de configuration, l'option des bonus multiplie l'expérience jusqu'à quatre fois. Règle-la au maximum avant de faire monter l'équipe.", "en": "In the config menu, the boost option multiplies experience up to four times. Set it to the maximum before levelling the party."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2023/04/final-fantasy-pixel-remasters-new-exp-money-boosts-dont-disable-trophies"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/final-fantasy-pixel-remaster-on-pc-finally-gets-assistance-features-classic-font"}
+      ]
+    },
+    {
+      "achievement": "picture_book_128",
+      "tip": {"fr": "Rien ne se perd, mais un ennemi se fait désirer : il apparaît au hasard, très rarement, et il est plus fort que les boss.", "en": "Nothing is lost for good, but one enemy is hard to meet: it appears at random, very rarely, and hits harder than the bosses."},
+      "spoiler": {"fr": "C'est Warmech, au dernier étage de la forteresse volante. Fais des allers-retours sur le pont, juste avant le cristal.", "en": "It is Warmech, on the top floor of the Flying Fortress. Walk back and forth on the bridge just before the crystal."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/464117/article/final-fantasy-pixel-remaster-how-to-find-the-secret-boss-warmech-super-boss-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/final-fantasy-walkthrough"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11508-final-fantasy-1-walkthrough-where-to-go-dungeon-maps-ff1-step-by-step-guide"}
+      ]
+    },
+    {
+      "achievement": "total_gil_10000",
+      "tip": {"fr": "Dans le menu de configuration, l'option des bonus multiplie les gils gagnés jusqu'à quatre fois.", "en": "In the config menu, the boost option multiplies the gil you earn up to four times."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2023/04/final-fantasy-pixel-remasters-new-exp-money-boosts-dont-disable-trophies"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/final-fantasy-pixel-remaster-on-pc-finally-gets-assistance-features-classic-font"}
+      ]
+    },
+    {
+      "achievement": "total_gil_50000",
+      "tip": {"fr": "Dans le menu de configuration, l'option des bonus multiplie les gils gagnés jusqu'à quatre fois.", "en": "In the config menu, the boost option multiplies the gil you earn up to four times."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2023/04/final-fantasy-pixel-remasters-new-exp-money-boosts-dont-disable-trophies"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/final-fantasy-pixel-remaster-on-pc-finally-gets-assistance-features-classic-font"}
+      ]
+    },
+    {
+      "achievement": "total_gil_100000",
+      "tip": {"fr": "Dans le menu de configuration, l'option des bonus multiplie les gils gagnés jusqu'à quatre fois.", "en": "In the config menu, the boost option multiplies the gil you earn up to four times."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2023/04/final-fantasy-pixel-remasters-new-exp-money-boosts-dont-disable-trophies"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/final-fantasy-pixel-remaster-on-pc-finally-gets-assistance-features-classic-font"}
+      ]
+    },
+    {
+      "achievement": "treasure_box_249",
+      "tip": {"fr": "Rien ne se perd dans cet épisode : tu peux revenir ouvrir les coffres oubliés plus tard.", "en": "Nothing is lost for good in this game: you can come back later for the chests you forgot."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11551-final-fantasy-ii-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/final-fantasy-walkthrough"}
+      ]
+    }
+  ]
+}

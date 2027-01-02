@@ -1,0 +1,57 @@
+{
+  "appid": 3717330,
+  "game": "Yakuza Kiwami",
+  "checked": "2027-01-02",
+  "hidden": {
+    "25_When_You_Dont_Pay_Your_Debts": {"fr": "Toujours rembourser ses dettes...", "en": "When You Don't Pay Your Debts..."},
+    "26_Things_Will_Never_Be_The_same": {"fr": "Rien ne sera plus jamais pareil", "en": "Things Will Never Be the Same"},
+    "27_Turmoil_In_The_Tojo_Clan": {"fr": "Troubles au clan Tojo", "en": "Turmoil In the Tojo Clan"},
+    "28_Funeral_For_The_Old_Ways": {"fr": "Vieilles traditions enterrées", "en": "Funeral For the Old Ways"},
+    "29_Mother_And_Child": {"fr": "Une mère et son enfant", "en": "Mother and Child"},
+    "30_The_Price_Of_Life": {"fr": "Le coût d'une vie", "en": "The Price of Life"},
+    "31_Sins_Of_The_Father": {"fr": "Les péchés du père", "en": "Sins of the Father"},
+    "32_The_Dragon_And_The_Koi": {"fr": "Le dragon et la carpe koï", "en": "The Dragon and the Koi"},
+    "33_Puppet_Masters": {"fr": "Marionnettistes", "en": "Puppet Masters"},
+    "34_A_Mans_Conviction": {"fr": "Les convictions d'un homme", "en": "A Man's Conviction"},
+    "35_The_Dragon_Roars": {"fr": "Le rugissement du dragon", "en": "The Dragon Roars"},
+    "36_Ashes_To_Ashes": {"fr": "Tu retourneras à la poussière", "en": "Ashes to Ashes"},
+    "37_Legends_Never_Die": {"fr": "Les légendes ne meurent jamais", "en": "Legends Never Die"},
+    "38_Thank_You": {"fr": "Merci !", "en": "Thank You!"},
+    "39_Dragon_Of_Legend": {"fr": "Dragon de légende", "en": "Dragon of Legend"},
+    "39_Majima_From_Above": {"fr": "Majima d'en haut", "en": "Majima From Above"},
+    "40_Majima_From_Below": {"fr": "Majima d'en bas", "en": "Majima From Below"},
+    "41_Goromi_The_Hostess": {"fr": "Goromi l'hôtesse", "en": "Goromi the Hostess"},
+    "42_Majima_On_The_Beat": {"fr": "Majima en patrouille", "en": "Majima On the Beat"},
+    "43_Majima_Of_The_End": {"fr": "Majima de la fin", "en": "Majima of the End"},
+    "44_Youll_Only_Get_Burned": {"fr": "À s'en brûler les ailes", "en": "You'll Only Get Burned"},
+    "45_Thats_A_Man": {"fr": "Un vrai bonhomme !", "en": "That's a Man!"},
+    "46_Sonic_Right_Hook": {"fr": "Crochet du droit supersonique", "en": "Sonic Right Hook"},
+    "47_An_Answer_Owed": {"fr": "Une réponse méritée", "en": "An Answer Owed"},
+    "48_Kidney_Stones": {"fr": "Calculs rénaux", "en": "Kidney Stones"},
+    "49_A_Bad_Business": {"fr": "Une sale affaire", "en": "A Bad Business"},
+    "50_Shes_Worth_It": {"fr": "En vaut-elle la peine ?", "en": "She's Worth It?"},
+    "51_Amon_Defeated": {"fr": "Adieu Amon", "en": "Amon Defeated"},
+    "52_Death_By_Climax": {"fr": "Mort au sommet", "en": "Death By Climax"},
+    "53_Mister_Master": {"fr": "Monsieur le maître", "en": "Mister Master"}
+  },
+  "tips": [
+    {
+      "achievement": "21_The_Dragon_Of_Pocket_Circuit_Reborn",
+      "tip": {"fr": "Achète de nouvelles pièces et change-les selon le circuit : la voiture de départ ne suffit pas. Le magasin de la piste en propose davantage après quelques courses.", "en": "Buy new parts and swap them for each track: the starting car is not enough. The track's shop offers more of them after a few races."},
+      "spoiler": {"fr": "Le prêteur sur gages Ebisu vend aussi des pièces.", "en": "The Ebisu Pawn Shop sells parts too."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6013-yakuza-kiwami-pocket-circuit-guide-racing-circuits-and-strategy"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/yk-yakuza-kiwami-won-all-pocket-circuit-races-the-dragon-of-pocket-circuit-reborn-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "41_Goromi_The_Hostess",
+      "tip": {"fr": "Affronte souvent ton rival en ville pour remplir sa jauge. Une fois pleine, surveille ton téléphone.", "en": "Fight your rival often around town to fill his gauge. Once it is full, watch your phone."},
+      "spoiler": {"fr": "Un message t'invite à rejoindre une hôtesse dans un club : entre.", "en": "A text message invites you to meet a hostess at a club: go in."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6005-yakuza-kiwami-majima-everywhere-guide-majima-locations-throughout-the-game-detailed"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/yk-yakuza-kiwami-hostess-goromi-majima-full-max-heart-meter-goromi-the-hostess-trophy-achievement-guide/"}
+      ]
+    }
+  ]
+}

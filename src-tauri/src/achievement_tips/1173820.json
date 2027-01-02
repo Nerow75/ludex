@@ -1,0 +1,221 @@
+{
+  "appid": 1173820,
+  "game": "FINAL FANTASY VI",
+  "checked": "2027-01-02",
+  "hidden": {
+    "scenario_1": {"fr": "Jeune fille douée de magie", "en": "Mystifying Woman"},
+    "scenario_2": {"fr": "Dernier espoir", "en": "Prevailing Hope"},
+    "scenario_3": {"fr": "À la défense de la chimère", "en": "Defend the Esper"},
+    "scenario_4": {"fr": "Pouvoirs confiés", "en": "Imparted Power"},
+    "scenario_5": {"fr": "Au-delà du ciel", "en": "Taking Off"},
+    "scenario_6": {"fr": "Initiative de paix", "en": "Steps Toward Peace"},
+    "scenario_7": {"fr": "Destruction du monde", "en": "End of the World"},
+    "scenario_8": {"fr": "À la recherche de ses amis I", "en": "Looking for Friends- Part 1"},
+    "scenario_9": {"fr": "À la recherche de ses amis II", "en": "Looking for Friends- Part 2"},
+    "scenario_10": {"fr": "À la recherche de ses amis III", "en": "Looking for Friends- Part 3"},
+    "scenario_11": {"fr": "Équilibre retrouvé", "en": "Breath of New Life"}
+  },
+  "tips": [
+    {
+      "achievement": "scenario_1",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12480-final-fantasy-vi-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/08/final-fantasy-vi-walkthrough-part-one.html"}
+      ]
+    },
+    {
+      "achievement": "scenario_2",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12480-final-fantasy-vi-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/08/final-fantasy-vi-walkthrough-part-five.html"}
+      ]
+    },
+    {
+      "achievement": "scenario_3",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12480-final-fantasy-vi-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/08/final-fantasy-vi-walkthrough-part-nine.html"}
+      ]
+    },
+    {
+      "achievement": "scenario_4",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12480-final-fantasy-vi-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/08/final-fantasy-vi-part-eleven-zozo.html"}
+      ]
+    },
+    {
+      "achievement": "scenario_5",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12480-final-fantasy-vi-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/08/final-fantasy-vi-walkthrough-part.html"}
+      ]
+    },
+    {
+      "achievement": "scenario_6",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12480-final-fantasy-vi-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/08/final-fantasy-vi-walkthrough-part_26.html"}
+      ]
+    },
+    {
+      "achievement": "scenario_7",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12480-final-fantasy-vi-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/08/final-fantasy-vi-walkthrough-part_88.html"}
+      ]
+    },
+    {
+      "achievement": "scenario_8",
+      "tip": {"fr": "Une alliée ou un allié t'attend tout près, sur le premier continent que tu explores : visite sa ville du nord.", "en": "An ally is waiting close by, on the first continent you explore: visit its northern town."},
+      "spoiler": {"fr": "C'est Sabin, à Tzen, dans la maison qui s'écroule. Tu as six minutes pour en sortir avec l'enfant.", "en": "It is Sabin, in Tzen, in the collapsing house. You have six minutes to get out with the child."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12480-final-fantasy-vi-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/08/final-fantasy-vi-walkthrough-part_97.html"}
+      ]
+    },
+    {
+      "achievement": "scenario_10",
+      "tip": {"fr": "Ne file pas vers la dernière tour : récupère d'abord tes compagnons aux quatre coins du monde, avec le nouveau vaisseau.", "en": "Do not rush to the last tower: first gather your friends around the world with the new airship."},
+      "spoiler": {"fr": "Mog puis Umaro sont à Narshe, Gogo dans le ventre du Zone Eater (en anglais), au nord-est, et Shadow se regagne au colisée. Il faut l'avoir attendu avant de quitter le continent flottant.", "en": "Mog, then Umaro are in Narshe, Gogo is in the belly of the Zone Eater, in the north-east, and Shadow is won back at the coliseum. You must have waited for him before leaving the Floating Continent."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12480-final-fantasy-vi-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/updates/id/290300/article/final-fantasy-6-pixel-remaster-how-to-get-the-secret-characters-shadow-mog-gogo-umaro/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/08/final-fantasy-vi-walkthrough-part_2.html"}
+      ]
+    },
+    {
+      "achievement": "scenario_11",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12480-final-fantasy-vi-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/08/final-fantasy-vi-walkthrough-part_5.html"}
+      ]
+    },
+    {
+      "achievement": "magicite_collect_25",
+      "tip": {"fr": "Beaucoup sont facultatives : certaines s'achètent, d'autres récompensent un boss. Si on te propose une épée ou une magilithe, prends la magilithe.", "en": "Many are optional: some are bought, others reward a boss. If you are offered a sword or a magicite, take the magicite."},
+      "spoiler": {"fr": "Achats : la maison de ventes de Jidoor et le voleur caché à Tzen. Le choix avec l'épée se fait chez l'armurier de Narshe. Une autre récompense tes victoires sur les huit dragons, et une vient de Deathgaze, qui vole dans le ciel du second monde.", "en": "To buy: the auction house in Jidoor and the thief hidden in Tzen. The choice with the sword is at the Narshe weapon shop. Another rewards you for beating the eight dragons, and one comes from Deathgaze, which flies in the skies of the second world."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/14083-final-fantasy-vi-espers-guide-esper-locations-skills-unlocks"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12480-final-fantasy-vi-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/462931/article/final-fantasy-vi-pixel-remaster-where-to-find-every-magicite/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/08/final-fantasy-vi-walkthrough-magicite.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2024/02/final-fantasy-vi-walkthrough-jidoor.html"}
+      ]
+    },
+    {
+      "achievement": "machinery_master",
+      "tip": {"fr": "Presque tout s'achète au même endroit : repasses-y après chaque grande étape. Deux outils seulement se trouvent ailleurs.", "en": "Nearly everything is sold in the same place: go back after each big step. Only two tools are found elsewhere."},
+      "spoiler": {"fr": "La boutique est au château de Figaro. La tronçonneuse est à l'auberge de Zozo : règle l'horloge sur 6:10:50. L'ancre aérienne (en anglais : Air Anchor) est dans une salle secrète de la tour des fanatiques, dans le second monde.", "en": "The shop is in Figaro Castle. The Chainsaw is in the Zozo inn: set the clock to 6:10:50. The Air Anchor is in a secret room of the Cultists' Tower, in the second world."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12480-final-fantasy-vi-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/08/final-fantasy-vi-walkthrough-characters.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2024/02/final-fantasy-vi-walkthrough-edgars.html"}
+      ]
+    },
+    {
+      "achievement": "monk_master",
+      "tip": {"fr": "Les techniques viennent avec les niveaux, la dernière au niveau 70. Dans la seconde moitié du jeu, son maître peut la lui apprendre bien plus tôt.", "en": "The techniques come with levels, the last one at level 70. In the second half of the game, his master can teach it to him much earlier."},
+      "spoiler": {"fr": "Duncan vit dans une cabane au nord-est de Narshe, entre des arbres en forme de croix. Viens avec Sabin.", "en": "Duncan lives in a cabin north-east of Narshe, among trees shaped like a cross. Bring Sabin."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12480-final-fantasy-vi-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/08/final-fantasy-vi-walkthrough-characters.html"}
+      ]
+    },
+    {
+      "achievement": "blue_magic_master_20",
+      "tip": {"fr": "Garde le mage bleu dans l'équipe : il doit être présent quand l'ennemi lance la technique, et debout à la fin du combat.", "en": "Keep the blue mage in the party: he must be there when the enemy uses the technique, and standing when the fight ends."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12480-final-fantasy-vi-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2024/02/final-fantasy-vi-walkthrough-stragos.html"}
+      ]
+    },
+    {
+      "achievement": "wild_master_50",
+      "tip": {"fr": "Rencontre beaucoup d'ennemis différents dans l'histoire, puis va dans la plaine sauvage de l'est : tous y reviennent. Saute, puis combats jusqu'au retour de ton ami.", "en": "Meet many different enemies in the story, then go to the wild plain in the east: they all come back there. Leap, then keep fighting until your friend returns."},
+      "spoiler": {"fr": "C'est le Veldt. Gau apprend les ennemis du combat où il saute et ceux du combat où il revient. Ne le frappe pas à son retour.", "en": "This is the Veldt. Gau learns the enemies of the fight he leaps into and of the one he returns from. Do not hit him when he comes back."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12480-final-fantasy-vi-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2024/02/final-fantasy-vi-walkthrough-gaus-rage.html"}
+      ]
+    },
+    {
+      "achievement": "auction_battle",
+      "tip": {"fr": "La maison de ventes n'ouvre pas tout de suite : repasses-y avant la fin de la première moitié du jeu, avec au moins 10 000 gils, et renchéris deux fois.", "en": "The auction house does not open at once: go back before the end of the first half of the game, with at least 10,000 gil, and bid twice."},
+      "spoiler": {"fr": "Elle est à l'est de Jidoor.", "en": "It is on the east side of Jidoor."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12480-final-fantasy-vi-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2024/02/final-fantasy-vi-walkthrough-jidoor.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/462931/article/final-fantasy-vi-pixel-remaster-where-to-find-every-magicite/"}
+      ]
+    },
+    {
+      "achievement": "coliseum_champion",
+      "tip": {"fr": "Le colisée n'ouvre que dans la seconde moitié du jeu, au nord-ouest. Ton personnage s'y bat sans tes ordres : envoie le plus solide et sauvegarde avant de miser.", "en": "The coliseum opens only in the second half of the game, in the north-west. Your character fights there without your orders: send the strongest and save before betting."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/14082-final-fantasy-vi-coliseum-guide-bets-item-rewards-for-the-colosseum"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12480-final-fantasy-vi-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/08/final-fantasy-vi-walkthrough-part_2.html"}
+      ]
+    },
+    {
+      "achievement": "level_all_50",
+      "tip": {"fr": "Dans le menu de configuration, l'option des bonus multiplie l'expérience jusqu'à quatre fois. Règle-la au maximum avant de faire monter l'équipe.", "en": "In the config menu, the boost option multiplies experience up to four times. Set it to the maximum before levelling the party."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2023/04/final-fantasy-pixel-remasters-new-exp-money-boosts-dont-disable-trophies"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/final-fantasy-pixel-remaster-on-pc-finally-gets-assistance-features-classic-font"}
+      ]
+    },
+    {
+      "achievement": "picture_book_346",
+      "missable": true,
+      "tip": {"fr": "Certains lieux ne se revisitent pas, et leurs ennemis disparaissent avec eux. Avant d'en sortir, vérifie que chacun est dans le bestiaire.", "en": "Some places cannot be visited again, and their enemies vanish with them. Before leaving, check that each one is in the bestiary."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12480-final-fantasy-vi-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/08/final-fantasy-vi-walkthrough-part-seven.html"}
+      ]
+    },
+    {
+      "achievement": "total_gil_10000",
+      "tip": {"fr": "Dans le menu de configuration, l'option des bonus multiplie les gils gagnés jusqu'à quatre fois.", "en": "In the config menu, the boost option multiplies the gil you earn up to four times."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2023/04/final-fantasy-pixel-remasters-new-exp-money-boosts-dont-disable-trophies"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/final-fantasy-pixel-remaster-on-pc-finally-gets-assistance-features-classic-font"}
+      ]
+    },
+    {
+      "achievement": "total_gil_100000",
+      "tip": {"fr": "Dans le menu de configuration, l'option des bonus multiplie les gils gagnés jusqu'à quatre fois.", "en": "In the config menu, the boost option multiplies the gil you earn up to four times."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2023/04/final-fantasy-pixel-remasters-new-exp-money-boosts-dont-disable-trophies"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/final-fantasy-pixel-remaster-on-pc-finally-gets-assistance-features-classic-font"}
+      ]
+    },
+    {
+      "achievement": "total_gil_500000",
+      "tip": {"fr": "Dans le menu de configuration, l'option des bonus multiplie les gils gagnés jusqu'à quatre fois.", "en": "In the config menu, the boost option multiplies the gil you earn up to four times."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2023/04/final-fantasy-pixel-remasters-new-exp-money-boosts-dont-disable-trophies"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/final-fantasy-pixel-remaster-on-pc-finally-gets-assistance-features-classic-font"}
+      ]
+    },
+    {
+      "achievement": "treasure_box_214",
+      "missable": true,
+      "tip": {"fr": "Un bâtiment qui s'écroule emporte les coffres que tu n'as pas ouverts. Prends tout avant de sortir.", "en": "A collapsing building takes with it the chests you have not opened. Take everything before you leave."},
+      "spoiler": {"fr": "C'est à Tzen, quand tu retrouves Sabin : il y a huit coffres et six minutes.", "en": "It is in Tzen, when you find Sabin: eight chests and six minutes."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12480-final-fantasy-vi-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/08/final-fantasy-vi-walkthrough-part_97.html"}
+      ]
+    }
+  ]
+}

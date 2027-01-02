@@ -1,0 +1,70 @@
+{
+  "appid": 1173790,
+  "game": "FINAL FANTASY III",
+  "checked": "2027-01-02",
+  "hidden": {
+    "scenario_1": {"fr": "Espoir du vent", "en": "Hope of the Wind"},
+    "scenario_2": {"fr": "Destruction du rocher", "en": "Crushing Force"},
+    "scenario_3": {"fr": "Mission du gardien", "en": "A Watchman's Duty"},
+    "scenario_4": {"fr": "Espoir du feu", "en": "Hope of Fire"},
+    "scenario_5": {"fr": "Espoir de l'eau", "en": "Hope of Water"},
+    "scenario_6": {"fr": "Paix à Saronia", "en": "A Peaceful Saronia"},
+    "scenario_7": {"fr": "Sortie du monde des rêves", "en": "Waking from Dreamland"},
+    "scenario_8": {"fr": "Espoir de la terre", "en": "Hope of the Earth"},
+    "scenario_9": {"fr": "Vers le monde des ténèbres", "en": "Enter the Darkness"},
+    "scenario_10": {"fr": "Traînée lumineuse d'espoir", "en": "A Vision of Hope"}
+  },
+  "tips": [
+    {
+      "achievement": "level_all_50",
+      "tip": {"fr": "Dans le menu de configuration, l'option des bonus multiplie l'expérience jusqu'à quatre fois. Règle-la au maximum avant de faire monter l'équipe.", "en": "In the config menu, the boost option multiplies experience up to four times. Set it to the maximum before levelling the party."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2023/04/final-fantasy-pixel-remasters-new-exp-money-boosts-dont-disable-trophies"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/final-fantasy-pixel-remaster-on-pc-finally-gets-assistance-features-classic-font"}
+      ]
+    },
+    {
+      "achievement": "total_gil_10000",
+      "tip": {"fr": "Dans le menu de configuration, l'option des bonus multiplie les gils gagnés jusqu'à quatre fois.", "en": "In the config menu, the boost option multiplies the gil you earn up to four times."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2023/04/final-fantasy-pixel-remasters-new-exp-money-boosts-dont-disable-trophies"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/final-fantasy-pixel-remaster-on-pc-finally-gets-assistance-features-classic-font"}
+      ]
+    },
+    {
+      "achievement": "total_gil_100000",
+      "tip": {"fr": "Dans le menu de configuration, l'option des bonus multiplie les gils gagnés jusqu'à quatre fois.", "en": "In the config menu, the boost option multiplies the gil you earn up to four times."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2023/04/final-fantasy-pixel-remasters-new-exp-money-boosts-dont-disable-trophies"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/final-fantasy-pixel-remaster-on-pc-finally-gets-assistance-features-classic-font"}
+      ]
+    },
+    {
+      "achievement": "total_gil_500000",
+      "tip": {"fr": "Dans le menu de configuration, l'option des bonus multiplie les gils gagnés jusqu'à quatre fois.", "en": "In the config menu, the boost option multiplies the gil you earn up to four times."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2023/04/final-fantasy-pixel-remasters-new-exp-money-boosts-dont-disable-trophies"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/final-fantasy-pixel-remaster-on-pc-finally-gets-assistance-features-classic-font"}
+      ]
+    },
+    {
+      "achievement": "treasure_box_367",
+      "missable": true,
+      "tip": {"fr": "Certains donjons ne se visitent qu'une fois. Regarde la liste des objets sur la carte avant d'en sortir.", "en": "Some dungeons can only be visited once. Check the item list on the map before you leave."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11553-final-fantasy-iii-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/464701/article/final-fantasy-iii-pixel-remaster-how-to-complete-the-map-all-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "area_visit",
+      "missable": true,
+      "tip": {"fr": "Un bois du début disparaît de la carte plus tard : entre dedans dès que tu le croises. Pense aussi à toutes les forêts de chocobos.", "en": "One early forest leaves the map later: step inside as soon as you reach it. Remember every chocobo forest too."},
+      "spoiler": {"fr": "C'est le bois vivant (en anglais : Living Woods), de l'autre côté du désert. Visite-le avant le donjon en forme d'arbre qui se trouve dans ce désert.", "en": "It is the Living Woods, across the desert. Visit it before the tree-shaped dungeon found in that desert."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11553-final-fantasy-iii-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/464701/article/final-fantasy-iii-pixel-remaster-how-to-complete-the-map-all-locations-guide/"}
+      ]
+    }
+  ]
+}

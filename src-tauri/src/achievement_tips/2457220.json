@@ -1,7 +1,7 @@
 {
   "appid": 2457220,
   "game": "Avowed",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "NEW_ACHIEVEMENT_1_1": {"fr": "Un plat qui se mange froid", "en": "A Cistern Warning"},
     "NEW_ACHIEVEMENT_1_2": {"fr": "CQFD", "en": "A Proper Introduction"},
@@ -110,6 +110,15 @@
       "sources": [
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-avowed-missable-achievements-guide/"},
         {"name": "S4G", "url": "https://space4games.com/en/games-en/avowed-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_31",
+      "missable": true,
+      "tip": {"fr": "Choisis cette difficulté dès le début de la partie et garde-la jusqu'à la fin. C'est le niveau le plus haut.", "en": "Pick this difficulty at the start of the game and keep it to the end. It is the highest one."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/avowed-trophy-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-avowed-missable-achievements-guide/"}
       ]
     },
     {

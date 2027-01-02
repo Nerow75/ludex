@@ -1,15 +1,82 @@
 {
   "appid": 359870,
-  "game": "Final Fantasy X/X-2 HD Remaster",
-  "checked": "2027-01-01",
+  "game": "FINAL FANTASY X/X-2 HD Remaster",
+  "checked": "2027-01-02",
   "hidden": {},
   "tips": [
+    {
+      "achievement": "ACH_SPEAKING_IN_TONGUES",
+      "tip": {"fr": "N'importe lequel des 26 suffit. Le premier t'attend dès le tout début, sur le pont du bateau des Al Bheds.", "en": "Any of the 26 will do. The first one is waiting at the very start, on the deck of the Al Bhed ship."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8457-al-bhed-primer-locations-guide-for-final-fantasy-x-x-2"},
+        {"name": "VGKami", "url": "https://vgkami.com/final-fantasy-x-all-al-bhed-primer-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACH_TEAMWORK_OF_FFX",
+      "tip": {"fr": "Le premier match, à Luca, est difficile : ton équipe est plus faible que l'adversaire. Si tu le perds, tu pourras en gagner un autre plus tard.", "en": "The first match, in Luca, is hard: your team is weaker than the opponent. If you lose it, you can win another one later."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-X/Achievements-and-Trophies/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2015/09/final-fantasy-x-walkthrough-part-five.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_THE_RIGHT_TING",
+      "tip": {"fr": "Touche le glyphe au fond de la salle, puis celui qui apparaît à droite. Prends ensuite la sphère à mi-escalier : elle ouvre la porte du bas.", "en": "Touch the glyph at the back of the room, then the one that appears to the right. Next take the sphere halfway down the stairs: it opens the door below."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-X/Cloisters/Besaid-Cloister-of-Trials.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2015/09/final-fantasy-x-walkthrough-part-two.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_ALL_TOGETHER",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "spoiler": {"fr": "La dernière personne à rejoindre l'équipe arrive juste après la traversée du grand fleuve (en anglais : Moonflow).", "en": "The last member joins right after you cross the Moonflow."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-X/Walkthrough/14-Moonflow.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2015/09/final-fantasy-x-walkthrough-part-nine.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_SHOW_OFF",
+      "tip": {"fr": "Avant ton premier tournoi, apprends le tir de Jecht sur le bateau qui mène à Luca. L'équipe de départ est faible : tu pourras retenter plus tard.", "en": "Before your first tournament, learn the Jecht Shot on the boat to Luca. The starting team is weak: you can try again later."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8456-final-fantasy-x-jecht-shot-how-to-get-this-vital-blitzball-move-even-if-you-miss-it-the-first-time"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2015/09/final-fantasy-x-walkthrough-part-four.html"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-X/Achievements-and-Trophies/"}
+      ]
+    },
     {
       "achievement": "ACH_STRIKER",
       "tip": {"fr": "Il s'apprend sur le bateau qui va de Kilika à Luca, en touchant le ballon posé sur le pont. Raté ? Refais la traversée plus tard, une fois le vaisseau volant obtenu.", "en": "You learn it on the boat from Kilika to Luca, by touching the ball on the deck. Missed it? Take the trip again later, once you have the airship."},
       "sources": [
         {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-X/Achievements-and-Trophies/"},
         {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8456-final-fantasy-x-jecht-shot-how-to-get-this-vital-blitzball-move-even-if-you-miss-it-the-first-time"}
+      ]
+    },
+    {
+      "achievement": "ACH_OVERCOMING_THE_PAST",
+      "tip": {"fr": "Elle appartient à l'histoire. Le combat a trois phases, chacune avec ses propres attaques : arrive en pleine forme.", "en": "She is part of the story. The fight has three phases, each with its own attacks: come fully healed."},
+      "spoiler": {"fr": "Dans la deuxième phase, elle change l'équipe en zombies, puis lance des sorts de soin pour la blesser.", "en": "In the second phase she turns the party into zombies, then casts healing spells to hurt them."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-X/Walkthrough/28-Zanarkand-Ruins.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2015/09/final-fantasy-x-walkthrough-part_44.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_THE_DESTINATION_OF_HATRED",
+      "tip": {"fr": "Il appartient à l'histoire. Regarde les quatre disques derrière lui : leur couleur annonce l'élément de ses sorts.", "en": "He is part of the story. Watch the four discs behind him: their colour tells you the element of his spells."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-X/Walkthrough/31-Sin.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2015/09/final-fantasy-x-walkthrough-part-twenty_24.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_LIGHTNING_DANCER",
+      "tip": {"fr": "Il en faut 200 d'affilée, sans te faire toucher : compte-les, avec un peu de marge. La récompense est dans un coffre devant l'agence de Rin.", "en": "You need 200 in a row, without getting hit: count them, with a margin. The reward is in a chest outside Rin's agency."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-X/Side-Quests/Lightning-Dodger.html"},
+        {"name": "VGKami", "url": "https://vgkami.com/complete-final-fantasy-x-celestial-weapons-guide/"}
       ]
     },
     {
@@ -31,6 +98,23 @@
       ]
     },
     {
+      "achievement": "ACH_DELTA_ATTACK",
+      "tip": {"fr": "Tout se passe dans un temple caché près de la plaine où l'on dresse les chocobos. Une porte scellée s'y trouve : ce qui l'ouvre se gagne en combat.", "en": "It all happens in a hidden temple near the plain where chocobos are trained. There is a sealed door there: what opens it is won in battle."},
+      "spoiler": {"fr": "Au temple de Remiem, bats les chimères de Belgemine : son Bahamut te donne l'un des objets nécessaires.", "en": "At Remiem Temple, beat Belgemine's aeons: her Bahamut gives you one of the items you need."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-X/Side-Quests/Remiem-Temple.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2015/09/final-fantasy-x-walkthrough-part_48.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_THEATER_ENTHUSIAST",
+      "tip": {"fr": "Les sphères coûtent cher : garde cet achat pour la fin, quand tu as des gils en trop.", "en": "The spheres are expensive: leave this purchase for the end, when you have gil to spare."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-X/Achievements-and-Trophies/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2015/09/final-fantasy-x-walkthrough-part-five.html"}
+      ]
+    },
+    {
       "achievement": "ACH_CHOCOBO_RIDER",
       "tip": {"fr": "Chaque ballon touché enlève du temps, chaque oiseau en ajoute. Évite d'abord les oiseaux : c'est ce qui fait gagner, même si l'adversaire prend les premiers ballons.", "en": "Each balloon takes time off, each bird adds some. Dodge the birds first: that is what wins the race, even if your rival takes the first balloons."},
       "sources": [
@@ -45,6 +129,25 @@
       "sources": [
         {"name": "VGKami", "url": "https://vgkami.com/final-fantasy-x-all-jecht-sphere-locations/"},
         {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-X/Side-Quests/Jecht-Spheres.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_LEARNING",
+      "tip": {"fr": "Kimahri les apprend avec sa commande Lancet, sur les monstres qui connaissent ces attaques.", "en": "Kimahri learns them with his Lancet command, on fiends that know those attacks."},
+      "spoiler": {"fr": "Les deux Ronsos affrontés au mont Gagazet en connaissent beaucoup : ne les bats pas avant de tout avoir pris.", "en": "The two Ronso you fight on Mt. Gagazet know many of them: do not beat them before you have taken everything."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-X/Walkthrough/26-Mt-Gagazet.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2015/09/final-fantasy-x-walkthrough-part_23.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_SUMMON_MASTER",
+      "tip": {"fr": "Celles de l'histoire viennent toutes seules. Il en reste trois facultatives, plus faciles à chercher en fin de partie.", "en": "The story ones come on their own. Three optional ones remain, easier to get near the end of the game."},
+      "spoiler": {"fr": "Les trois : Anima, Yojimbo et les sœurs Magus.", "en": "The three: Anima, Yojimbo and the Magus Sisters."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-X/Achievements-and-Trophies/"},
+        {"name": "VGKami", "url": "https://vgkami.com/complete-final-fantasy-x-celestial-weapons-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/final-fantasy-x-how-to-get-yojimbo/"}
       ]
     },
     {
@@ -72,6 +175,14 @@
       "sources": [
         {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-X/Achievements-and-Trophies/"},
         {"name": "VGKami", "url": "https://vgkami.com/final-fantasy-x-superbosses-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_THE_ETERNAL_CALM",
+      "tip": {"fr": "C'est la fin du jeu, et ce dernier combat ne peut pas être perdu.", "en": "This is the end of the game, and this last fight cannot be lost."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-X/Walkthrough/32-Inside-Sin.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2015/09/final-fantasy-x-walkthrough-part-twenty_24.html"}
       ]
     }
   ]

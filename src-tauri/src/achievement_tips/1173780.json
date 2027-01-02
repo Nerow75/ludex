@@ -1,0 +1,183 @@
+{
+  "appid": 1173780,
+  "game": "FINAL FANTASY II",
+  "checked": "2027-01-02",
+  "hidden": {
+    "scenario_1": {"fr": "Mot de passe : « Orchidée »", "en": "Password: Wild Rose"},
+    "scenario_2": {"fr": "Assaut de l'empire", "en": "Empire's Blitz"},
+    "scenario_3": {"fr": "Début de la contre-attaque", "en": "Counterattack"},
+    "scenario_4": {"fr": "Alliance avec les pirates", "en": "A Pirate's Mate"},
+    "scenario_5": {"fr": "Victoire de l'armée rebelle", "en": "Rebel Victory"},
+    "scenario_6": {"fr": "Dernier Dragonnier", "en": "Last Dragoon"},
+    "scenario_7": {"fr": "Naissance du Draken", "en": "Birth of a Wyvern"},
+    "scenario_8": {"fr": "Réorganisation de l'empire", "en": "New Palamecia"},
+    "scenario_9": {"fr": "Retrouvailles", "en": "Allied Offensive"},
+    "scenario_10": {"fr": "Fin du long combat", "en": "War's End"}
+  },
+  "tips": [
+    {
+      "achievement": "scenario_1",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11551-final-fantasy-ii-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/final-fantasy-2-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "scenario_2",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11551-final-fantasy-ii-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/final-fantasy-2-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "scenario_3",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11551-final-fantasy-ii-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/final-fantasy-2-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "scenario_4",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11551-final-fantasy-ii-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/final-fantasy-2-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "scenario_5",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11551-final-fantasy-ii-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/final-fantasy-2-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "scenario_6",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11551-final-fantasy-ii-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/final-fantasy-2-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "scenario_7",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11551-final-fantasy-ii-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/final-fantasy-2-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "scenario_8",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11551-final-fantasy-ii-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/final-fantasy-2-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "scenario_9",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11551-final-fantasy-ii-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/final-fantasy-2-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "scenario_10",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11551-final-fantasy-ii-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/final-fantasy-2-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "scenario_11",
+      "missable": true,
+      "tip": {"fr": "Vers la fin du jeu, retourne voir une veuve et utilise avec elle un mot clé appris bien plus tôt. Sans ce mot, l'épée t'échappe.", "en": "Near the end of the game, go back to see a widow and use a password learned much earlier. Without that word, you lose the sword."},
+      "spoiler": {"fr": "Après le château de Palmécia, va au château de Deist (en anglais : Castle Deist) et interroge la femme avec le mot « Dragoons » en anglais. Il s'apprend à Altair, auprès de Gordon.", "en": "After Castle Palamecia, go to Castle Deist and ask the woman about \"Dragoons\". You learn that word in Altair, from Gordon."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11551-final-fantasy-ii-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/final-fantasy-2-trophy-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/464306/article/final-fantasy-ii-pixel-remaster-how-to-get-the-excalibur-and-masamune-swords/"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/final-fantasy-2-missable-content"}
+      ]
+    },
+    {
+      "achievement": "word_master",
+      "missable": true,
+      "tip": {"fr": "Apprends chaque mot clé dès qu'un personnage te le propose : certains ne reviennent pas. Reparle à tes alliés au château après chaque grand donjon.", "en": "Learn every keyword as soon as a character offers it: some do not come back. Talk to your allies at the castle again after each big dungeon."},
+      "spoiler": {"fr": "En fin de partie, parle à Hilda avant de repartir : c'est elle qui t'apprend « Cyclone » puis « Palamecia » (noms anglais).", "en": "Late in the game, speak to Hilda before leaving again: she teaches you \"Cyclone\", then \"Palamecia\"."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11551-final-fantasy-ii-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/final-fantasy-2-missable-content"}
+      ]
+    },
+    {
+      "achievement": "equip_skill_master",
+      "tip": {"fr": "Va dans une zone aux ennemis forts et garde toujours la même arme : plus ils sont d'un rang élevé, plus elle progresse vite.", "en": "Go to an area with strong enemies and always use the same weapon: the higher their rank, the faster it grows."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11516-final-fantasy-ii-how-to-level-up-and-an-explanation-on-the-leveling-system"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/final-fantasy-2-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "picture_book_128",
+      "missable": true,
+      "tip": {"fr": "Les ennemis de la carte du monde changent en cours de partie. Combats en mer et dans le désert bien avant la fin.", "en": "The enemies on the world map change during the game. Fight at sea and in the desert well before the end."},
+      "spoiler": {"fr": "Le changement arrive après la tour de Mysidia (en anglais : Mysidian Tower). Avant : Phorusracos, Killer Fish, Sea Snake, Buccaneer, Helldiver, Antlion et Land Ray. Puis, au château de Palmécia : Skull, Eyemoeba, Black Knight, Stone Golem et General (noms anglais).", "en": "The change comes after the Mysidian Tower. Before it: Phorusracos, Killer Fish, Sea Snake, Buccaneer, Helldiver, Antlion and Land Ray. Then, in Castle Palamecia: Skull, Eyemoeba, Black Knight, Stone Golem and General."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11551-final-fantasy-ii-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/final-fantasy-2-missable-content"}
+      ]
+    },
+    {
+      "achievement": "total_gil_10000",
+      "tip": {"fr": "Dans le menu de configuration, l'option des bonus multiplie les gils gagnés jusqu'à quatre fois.", "en": "In the config menu, the boost option multiplies the gil you earn up to four times."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2023/04/final-fantasy-pixel-remasters-new-exp-money-boosts-dont-disable-trophies"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/final-fantasy-pixel-remaster-on-pc-finally-gets-assistance-features-classic-font"}
+      ]
+    },
+    {
+      "achievement": "total_gil_50000",
+      "tip": {"fr": "Dans le menu de configuration, l'option des bonus multiplie les gils gagnés jusqu'à quatre fois.", "en": "In the config menu, the boost option multiplies the gil you earn up to four times."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2023/04/final-fantasy-pixel-remasters-new-exp-money-boosts-dont-disable-trophies"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/final-fantasy-pixel-remaster-on-pc-finally-gets-assistance-features-classic-font"}
+      ]
+    },
+    {
+      "achievement": "total_gil_100000",
+      "tip": {"fr": "Dans le menu de configuration, l'option des bonus multiplie les gils gagnés jusqu'à quatre fois.", "en": "In the config menu, the boost option multiplies the gil you earn up to four times."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2023/04/final-fantasy-pixel-remasters-new-exp-money-boosts-dont-disable-trophies"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/final-fantasy-pixel-remaster-on-pc-finally-gets-assistance-features-classic-font"}
+      ]
+    },
+    {
+      "achievement": "treasure_box_234",
+      "missable": true,
+      "tip": {"fr": "Quatre donjons ferment pour toujours quand tu en sors. Vérifie sur la carte que tous leurs coffres sont ouverts avant d'en partir.", "en": "Four dungeons close for good once you leave. Check on the map that all their chests are open before you leave."},
+      "spoiler": {"fr": "Ce sont le Cuirassé, le Léviathan, le cyclone et le château de Palmécia. Pense aussi aux 8 coffres de la maison de Paul, à Fynn : interroge Paul sur le cyclone avant d'y entrer.", "en": "They are the Dreadnought, the Leviathan, the Cyclone and Castle Palamecia. Also get the 8 chests in Paul's house in Fynn: ask Paul about the Cyclone before going in."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11551-final-fantasy-ii-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/final-fantasy-2-missable-content"}
+      ]
+    },
+    {
+      "achievement": "area_visit",
+      "missable": true,
+      "tip": {"fr": "Presque tous les lieux sont sur ta route, mais un campement n'existe que peu de temps.", "en": "Almost every location is on your way, but one camp only exists for a short while."},
+      "spoiler": {"fr": "C'est le camp des rebelles (en anglais : Rebel Camp), au nord-ouest d'Altair. Passe-y après le Colisée, avant de reprendre Castel Fynn.", "en": "It is the Rebel Camp, north-west of Altair. Stop by after the Coliseum, before you retake Castle Fynn."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11551-final-fantasy-ii-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/final-fantasy-2-missable-content"}
+      ]
+    }
+  ]
+}

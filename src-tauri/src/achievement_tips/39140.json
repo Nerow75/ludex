@@ -1,7 +1,7 @@
 {
   "appid": 39140,
-  "game": "Final Fantasy VII (2013)",
-  "checked": "2027-01-01",
+  "game": "FINAL FANTASY VII",
+  "checked": "2027-01-02",
   "hidden": {},
   "tips": [
     {
@@ -99,6 +99,32 @@
       "sources": [
         {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20383-final-fantasy-vii-walkthrough-100-missable-items-and-materia-all-achievements-enemy-skills-step-by-step-guide"},
         {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VII/Achievements-and-Trophies/"}
+      ]
+    },
+    {
+      "achievement": "BEAT_ULTIMATE_WEAPON",
+      "tip": {"fr": "Elle fuit après quelques tours : il faut la retrouver et la combattre plusieurs fois. Équipe de quoi frapper de loin.", "en": "It flees after a few turns: you have to find it again and fight it several times. Bring ways to hit from afar."},
+      "spoiler": {"fr": "Elle apparaît d'abord au-dessus du cratère proche de Junon. Poursuis-la en vaisseau volant.", "en": "It first appears above the crater near Junon. Chase it with the airship."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VII/Side-Quests/Ultimate-Weapon-Battle.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/09/final-fantasy-vii-walkthrough-part_70.html"}
+      ]
+    },
+    {
+      "achievement": "BEAT_DIAMOND_WEAPON",
+      "tip": {"fr": "Elle appartient à l'histoire. Les coups physiques ne lui font rien au départ : attaque avec la magie, la foudre surtout.", "en": "It is part of the story. Physical hits do nothing at first: attack with magic, lightning above all."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VII/Walkthrough/Disc-2/37-Forgotten-City.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/09/final-fantasy-vii-walkthrough-part.html"}
+      ]
+    },
+    {
+      "achievement": "BEAT_RUBY_WEAPON",
+      "tip": {"fr": "Ce boss facultatif attend dans le désert autour du Gold Saucer. C'est peut-être le combat le plus dur du jeu : garde-le pour la toute fin.", "en": "This optional boss waits in the desert around the Gold Saucer. It may be the hardest fight in the game: save it for the very end."},
+      "spoiler": {"fr": "Il n'apparaît qu'une fois la Dernière arme éliminée.", "en": "It only appears once Ultimate Weapon is defeated."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VII/Side-Quests/Ruby-Weapon.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/09/final-fantasy-vii-walkthrough-part_80.html"}
       ]
     },
     {
