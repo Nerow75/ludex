@@ -709,6 +709,7 @@ if (STEAM) {
     const { list } = await appeler("game_builds", { id: GTA_VI });
     await appeler("choose_build", { id: GTA_VI, key: list.find((b) => b.label.includes("Series S")).key });
     await ouvrirFiche(GTA_VI);
+    await attendre(900);
     await souris(".sheet .btn-play");
     verifier(await jusqua(() => combien(".sheet .live"), 60000), "la partie n'est pas vue");
     const tourne = () => execSync('tasklist /FI "IMAGENAME eq larp.exe" /NH', { encoding: "utf8" }).includes("larp.exe");
