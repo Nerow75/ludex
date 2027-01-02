@@ -1,12 +1,36 @@
 {
   "appid": 413150,
   "game": "Stardew Valley",
-  "checked": "2026-12-28",
+  "checked": "2027-01-02",
   "hidden": {
     "4": {"fr": "Légende (10M)", "en": "Legend"},
     "Achievement_FectorsChallenge": {"fr": "Le défi de Fector", "en": "Fector's Challenge"}
   },
   "tips": [
+    {
+      "achievement": "a0",
+      "tip": {"fr": "C'est l'argent gagné en tout qui compte, pas celui que tu as sur toi : tu peux dépenser sans crainte.", "en": "What counts is the money earned overall, not what you are carrying: spend without worry."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/stardew-valley/achievements"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/stardew-valley-how-to-get-all-achievements"}
+      ]
+    },
+    {
+      "achievement": "1",
+      "tip": {"fr": "C'est l'argent gagné en tout qui compte, pas celui que tu as sur toi : tu peux dépenser sans crainte.", "en": "What counts is the money earned overall, not what you are carrying: spend without worry."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/stardew-valley/achievements"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/stardew-valley-how-to-get-all-achievements"}
+      ]
+    },
+    {
+      "achievement": "2",
+      "tip": {"fr": "C'est l'argent gagné en tout qui compte, pas celui que tu as sur toi : tu peux dépenser sans crainte.", "en": "What counts is the money earned overall, not what you are carrying: spend without worry."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/stardew-valley/achievements"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/stardew-valley-how-to-get-all-achievements"}
+      ]
+    },
     {
       "achievement": "3",
       "tip": {"fr": "C'est l'argent gagné en tout qui compte, pas celui que tu as sur toi : tu peux dépenser sans crainte.", "en": "What counts is the money earned in total, not what you hold: spend without worry."},
@@ -24,10 +48,58 @@
       ]
     },
     {
+      "achievement": "5",
+      "tip": {"fr": "Il faut 95 objets, entre artefacts et minéraux. Creuse les vers qui dépassent du sol, fais ouvrir les géodes et pêche les trésors.", "en": "You need 95 items, artifacts and minerals together. Dig up the worms poking out of the ground, have geodes opened and fish for treasure."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/stardew-valley/achievements"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/03/stardew-valley-walkthrough-guide_68.html"}
+      ]
+    },
+    {
+      "achievement": "6",
+      "tip": {"fr": "Parle aux habitants chaque jour et offre-leur des cadeaux qu'ils aiment. Les cadeaux comptent bien plus le jour de leur anniversaire.", "en": "Talk to people every day and give them gifts they like. Gifts count far more on their birthday."},
+      "sources": [
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/stardew-valley-friendship-point-system"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/03/stardew-valley-walkthrough-guide_68.html"}
+      ]
+    },
+    {
+      "achievement": "7",
+      "tip": {"fr": "Choisis une seule personne et apprends ses goûts : un cadeau adoré fait grimper l'amitié bien plus vite qu'un cadeau neutre.", "en": "Pick a single person and learn their tastes: a loved gift raises friendship much faster than a neutral one."},
+      "sources": [
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/stardew-valley-friendship-point-system"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/03/stardew-valley-walkthrough-guide_68.html"}
+      ]
+    },
+    {
       "achievement": "9",
       "tip": {"fr": "Offre des cadeaux à tout le monde chaque fois que tu passes en ville. Garde un coffre plein d'objets que tout le monde aime.", "en": "Hand out gifts to everyone each time you go through town. Keep a chest full of things everybody likes."},
       "sources": [
         {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/stardew-valley/achievements"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/03/stardew-valley-walkthrough-guide_68.html"}
+      ]
+    },
+    {
+      "achievement": "11",
+      "tip": {"fr": "Parle aux habitants chaque jour et offre-leur des cadeaux qu'ils aiment. Les cadeaux comptent bien plus le jour de leur anniversaire.", "en": "Talk to people every day and give them gifts they like. Gifts count far more on their birthday."},
+      "sources": [
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/stardew-valley-friendship-point-system"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/03/stardew-valley-walkthrough-guide_68.html"}
+      ]
+    },
+    {
+      "achievement": "12",
+      "tip": {"fr": "Parle aux habitants chaque jour et offre-leur des cadeaux qu'ils aiment. Les cadeaux comptent bien plus le jour de leur anniversaire.", "en": "Talk to people every day and give them gifts they like. Gifts count far more on their birthday."},
+      "sources": [
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/stardew-valley-friendship-point-system"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/03/stardew-valley-walkthrough-guide_68.html"}
+      ]
+    },
+    {
+      "achievement": "13",
+      "tip": {"fr": "Parle aux habitants chaque jour et offre-leur des cadeaux qu'ils aiment. Les cadeaux comptent bien plus le jour de leur anniversaire.", "en": "Talk to people every day and give them gifts they like. Gifts count far more on their birthday."},
+      "sources": [
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/stardew-valley-friendship-point-system"},
         {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/03/stardew-valley-walkthrough-guide_68.html"}
       ]
     },
@@ -40,6 +112,15 @@
       ]
     },
     {
+      "achievement": "16",
+      "tip": {"fr": "Les recettes viennent de la télévision, des habitants devenus tes amis et du saloon, qui en vend. Il te faut une cuisine.", "en": "Recipes come from the television, from villagers you befriend and from the saloon, which sells some. You need a kitchen."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/03/stardew-valley-walkthrough-guide_68.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/03/stardew-valley-walkthrough-guide-cooking.html"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/stardew-valley-how-to-get-all-achievements"}
+      ]
+    },
+    {
       "achievement": "17",
       "tip": {"fr": "Regarde l'émission de cuisine à la télévision et deviens ami avec les habitants : ce sont eux qui t'envoient les recettes manquantes.", "en": "Watch the cooking show on television and befriend the villagers: they send you the missing recipes."},
       "sources": [
@@ -48,10 +129,114 @@
       ]
     },
     {
+      "achievement": "18",
+      "tip": {"fr": "Demande l'agrandissement à la charpentière. Le premier coûte 10 000 pièces et 450 bois, et ajoute une cuisine.", "en": "Ask the carpenter for the upgrade. The first one costs 10,000 gold and 450 wood, and adds a kitchen."},
+      "sources": [
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/how-to-upgrade-your-farmhouse-in-stardew-valley"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/03/stardew-valley-walkthrough-guide-cooking.html"}
+      ]
+    },
+    {
       "achievement": "19",
       "tip": {"fr": "Il faut deux agrandissements en tout. Le premier donne déjà un autre succès.", "en": "It takes two upgrades in all. The first one already gives another achievement."},
       "sources": [
         {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/stardew-valley/achievements"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/03/stardew-valley-walkthrough-guide_68.html"}
+      ]
+    },
+    {
+      "achievement": "20",
+      "tip": {"fr": "Ce sont des objets différents qui comptent, pas la quantité. Les plans viennent surtout de tes compétences qui montent et des boutiques.", "en": "Different items count, not the quantity. Recipes mostly come from levelling your skills and from shops."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/03/stardew-valley-walkthrough-guide_68.html"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/stardew-valley-how-to-get-all-achievements"}
+      ]
+    },
+    {
+      "achievement": "21",
+      "tip": {"fr": "Ce sont des objets différents qui comptent, pas la quantité. Les plans viennent surtout de tes compétences qui montent et des boutiques.", "en": "Different items count, not the quantity. Recipes mostly come from levelling your skills and from shops."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/03/stardew-valley-walkthrough-guide_68.html"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/stardew-valley-how-to-get-all-achievements"}
+      ]
+    },
+    {
+      "achievement": "22",
+      "tip": {"fr": "Il faut aussi les plans vendus en boutique et pendant les fêtes, et ceux que tes amis t'envoient. Le menu montre ce qui n'a pas encore été fabriqué.", "en": "You also need the recipes sold in shops and at festivals, and those your friends send. The menu shows what you have not crafted yet."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/stardew-valley/achievements"},
+        {"name": "BisectHosting", "url": "https://www.bisecthosting.com/blog/stardew-valley-1-6-perfection-guide-100-completion-items-fish-recipes"}
+      ]
+    },
+    {
+      "achievement": "24",
+      "tip": {"fr": "Il faut des espèces différentes. Elles changent selon la saison : pêche un peu toute l'année.", "en": "They must be different species. They change with the seasons: fish a little all year round."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/03/stardew-valley-walkthrough-guide_68.html"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/stardew-valley-how-to-get-all-achievements"}
+      ]
+    },
+    {
+      "achievement": "25",
+      "tip": {"fr": "Il faut des espèces différentes. Elles changent selon la saison : pêche un peu toute l'année.", "en": "They must be different species. They change with the seasons: fish a little all year round."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/03/stardew-valley-walkthrough-guide_68.html"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/stardew-valley-how-to-get-all-achievements"}
+      ]
+    },
+    {
+      "achievement": "26",
+      "tip": {"fr": "L'onglet Collections montre les espèces qui te manquent. Compte au moins une année entière : certaines ne viennent qu'à une seule saison.", "en": "The Collections tab shows the species you are missing. Plan for at least a full year: some only come in one season."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/stardew-valley/achievements"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/03/stardew-valley-walkthrough-guide_68.html"}
+      ]
+    },
+    {
+      "achievement": "27",
+      "tip": {"fr": "C'est le total qui compte : le même poisson cent fois suffit.", "en": "The total is what counts: the same fish a hundred times is enough."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/03/stardew-valley-walkthrough-guide_68.html"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/stardew-valley-how-to-get-all-achievements"}
+      ]
+    },
+    {
+      "achievement": "28",
+      "tip": {"fr": "Artefacts et minéraux comptent tous les deux : apporte au musée tout ce que tu trouves pour la première fois.", "en": "Artifacts and minerals both count: bring the museum everything you find for the first time."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/03/stardew-valley-walkthrough-guide_68.html"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/stardew-valley/achievements"}
+      ]
+    },
+    {
+      "achievement": "29",
+      "tip": {"fr": "Les demandes sont affichées sur le tableau devant le magasin de Pierre. Passe le voir chaque matin.", "en": "Requests are posted on the board outside Pierre's store. Check it every morning."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/03/stardew-valley-walkthrough-guide_68.html"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/stardew-valley-friendship-point-system"}
+      ]
+    },
+    {
+      "achievement": "30",
+      "tip": {"fr": "Les demandes sont affichées sur le tableau devant le magasin de Pierre. Passe le voir chaque matin.", "en": "Requests are posted on the board outside Pierre's store. Check it every morning."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/03/stardew-valley-walkthrough-guide_68.html"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/stardew-valley-friendship-point-system"}
+      ]
+    },
+    {
+      "achievement": "31",
+      "tip": {"fr": "Expédie quinze exemplaires de chaque culture, saison après saison. Note ce qu'il te manque avant que la saison se termine.", "en": "Ship fifteen of each crop, season after season. Write down what is missing before the season ends."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/stardew-valley/achievements"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/stardew-valley-trophy-polyculture"}
+      ]
+    },
+    {
+      "achievement": "32",
+      "tip": {"fr": "Choisis une seule culture et continue : il en faut 300 au total, pas d'un coup.", "en": "Pick a single crop and stick to it: you need 300 in total, not all at once."},
+      "sources": [
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/stardew-valley-trophy-polyculture"},
         {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/03/stardew-valley-walkthrough-guide_68.html"}
       ]
     },
@@ -109,11 +294,53 @@
       ]
     },
     {
+      "achievement": "Achievement_FullHouse",
+      "tip": {"fr": "Il faut une maison agrandie deux fois, sept jours de mariage et dix cœurs avec la personne que tu as épousée. Garde le berceau jusqu'au deuxième enfant.", "en": "You need a house upgraded twice, seven days of marriage and ten hearts with your spouse. Keep the crib until the second child."},
+      "sources": [
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/stardew-valley-how-to-have-children"},
+        {"name": "VGKami", "url": "https://vgkami.com/how-to-have-kids-in-stardew-valley-guide/"}
+      ]
+    },
+    {
       "achievement": "Achievement_KeeperOfTheMysticRings",
       "tip": {"fr": "La liste des monstres à battre est affichée à la guilde des aventuriers. Commence tôt : il y en a des centaines.", "en": "The list of monsters to beat is posted at the Adventurer's Guild. Start early: there are hundreds of them."},
       "sources": [
         {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/stardew-valley/achievements"},
         {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/03/stardew-valley-walkthrough-guide_68.html"}
+      ]
+    },
+    {
+      "achievement": "35",
+      "tip": {"fr": "Seuls les 19 livres de pouvoir comptent. La plupart s'achètent au libraire de passage : le calendrier devant chez Pierre montre ses jours de visite.", "en": "Only the 19 books of power count. Most are bought from the travelling bookseller: the calendar outside Pierre's shows when he visits."},
+      "sources": [
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/stardew-valley-trophy-wellread"},
+        {"name": "BisectHosting", "url": "https://www.bisecthosting.com/blog/stardew-valley-bookseller-locations-dates-books-prices"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/stardew-valley/achievements"}
+      ]
+    },
+    {
+      "achievement": "36",
+      "tip": {"fr": "Un seul film suffit, même sans personne avec toi. Le cinéma n'ouvre qu'une fois le centre communautaire réparé, ou le parcours Joja terminé.", "en": "A single film is enough, even on your own. The cinema only opens once the community centre is restored, or the Joja route is finished."},
+      "sources": [
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/stardew-valley-trophy-two-thumbs-up"},
+        {"name": "VGKami", "url": "https://vgkami.com/stardew-valley-how-to-get-the-two-thumbs-up-achievement/"}
+      ]
+    },
+    {
+      "achievement": "37",
+      "tip": {"fr": "La foire a lieu le 16 de l'automne. Expose neuf objets de la meilleure qualité possible et de catégories variées : neuf poissons ne suffiront pas.", "en": "The fair is on the 16th of fall. Display nine items of the best quality you can, from varied categories: nine fish will not be enough."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/03/stardew-valley-walkthrough-guide-events.html"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/stardew-valley-fair-grange-display-how-to-win/"}
+      ]
+    },
+    {
+      "achievement": "38",
+      "tip": {"fr": "C'est la fête du 11 de l'été, sur la plage. Garde pour ce jour un produit de qualité or ou un bon vin à verser dans la marmite.", "en": "It is the festival on the 11th of summer, on the beach. Save a gold-quality product or a good wine for that day to add to the pot."},
+      "sources": [
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/stardew-valley-trophy-unforgettable-soup"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/03/stardew-valley-walkthrough-guide_5.html"},
+        {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/stardew-valley-luau-shop-potluck-best-outcomes/"}
       ]
     },
     {
@@ -125,11 +352,38 @@
       ]
     },
     {
+      "achievement": "41",
+      "tip": {"fr": "Accepte la commande spéciale de M. Qi qui rend les mines dangereuses. Tu as sept jours : des escaliers fabriqués d'avance te font sauter des étages.", "en": "Take Mr. Qi's special order that makes the mines dangerous. You have seven days: staircases crafted beforehand let you skip floors."},
+      "sources": [
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/stardew-valley-trophy-danger-in-the-deep"},
+        {"name": "BisectHosting", "url": "https://www.bisecthosting.com/blog/stardew-valley-mr-qi-special-orders-guide-missions-challenges"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/stardew-valley/achievements"}
+      ]
+    },
+    {
+      "achievement": "42",
+      "tip": {"fr": "Une arme de la galaxie (en anglais : Galaxy) ne suffit pas : il faut la renforcer trois fois à la forge du volcan. L'épée, la dague et le marteau comptent.", "en": "A Galaxy weapon is not enough: you must strengthen it three times at the volcano forge. Sword, dagger and hammer all count."},
+      "spoiler": {"fr": "Chaque passage demande une « Galaxy Soul » et 20 « Cinder Shards » (noms anglais). M. Qi vend la première contre 40 gemmes de Qi.", "en": "Each step takes one Galaxy Soul and 20 Cinder Shards. Mr. Qi sells the souls for 40 Qi Gems."},
+      "sources": [
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/stardew-valley-trophy-infinite-power"},
+        {"name": "BisectHosting", "url": "https://www.bisecthosting.com/blog/stardew-valley-infinity-blade-guide-location-crafting-recipe"}
+      ]
+    },
+    {
       "achievement": "44",
       "tip": {"fr": "Avoir 100 % ne suffit pas : il faut ensuite marcher jusqu'au sommet.", "en": "Having 100% isn't enough: you then have to walk up to the summit."},
       "sources": [
         {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/stardew-valley/achievements"},
         {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/stardew-valley-how-to-get-all-achievements"}
+      ]
+    },
+    {
+      "achievement": "40",
+      "tip": {"fr": "Termine le centre communautaire, ou le parcours Joja. Une lettre t'invite alors à réparer le vieux bateau de Willy.", "en": "Finish the community centre, or the Joja route. A letter then invites you to repair Willy's old boat."},
+      "spoiler": {"fr": "Il faut 200 bois durs, 5 lingots d'iridium et 5 batteries. Le billet coûte ensuite 1 000 pièces.", "en": "You need 200 hardwood, 5 iridium bars and 5 battery packs. The ticket then costs 1,000 gold."},
+      "sources": [
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/stardew-valley/stardew-valley-trophy-a-distant-shore"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-ginger-island-stardew-valley/"}
       ]
     }
   ]

@@ -1,9 +1,34 @@
 {
   "appid": 2623190,
   "game": "The Elder Scrolls IV: Oblivion Remastered",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {},
   "tips": [
+    {
+      "achievement": "Main_ClosedAnOblivionGate",
+      "tip": {"fr": "Le premier portail de l'histoire est devant Kvatch. Monte en haut de la plus grande tour et prends la pierre qui s'y trouve.", "en": "The first gate in the story is in front of Kvatch. Climb to the top of the tallest tower and take the stone you find there."},
+      "sources": [
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/oblivion-remastered/how-to-close-oblivion-gates-in-oblivion-remastered"},
+        {"name": "Critical Hits", "url": "https://criticalhits.com.br/dicas/oblivion-remastered-encontre-o-herdeiro/"}
+      ]
+    },
+    {
+      "achievement": "Main_LocatedTheShrineOfDragon",
+      "tip": {"fr": "Quand une tombe doit te montrer le chemin, regarde-la à midi pile.", "en": "When a grave has to show you the way, look at it at noon sharp."},
+      "spoiler": {"fr": "C'est la tombe du prince Camarril, à l'ouest du palais impérial, sur Green Emperor Way (nom anglais). Touche les symboles quand ils brillent.", "en": "It is the tomb of Prince Camarril, west of the Imperial Palace, on Green Emperor Way. Touch the symbols when they glow."},
+      "sources": [
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/oblivion-remastered/how-to-complete-the-path-of-dawn-in-oblivion-remastered"},
+        {"name": "Critical Hits", "url": "https://criticalhits.com.br/dicas/oblivion-remastered-o-caminho-do-alvorescer/"}
+      ]
+    },
+    {
+      "achievement": "Main_DeliveredDaedricArtifact",
+      "tip": {"fr": "L'artefact que tu donnes est perdu : choisis-en un dont tu te passes. Celui d'Azura s'obtient dès le niveau 2, avec de la poudre luisante (en anglais : Glow Dust).", "en": "The artifact you hand over is gone, so pick one you can spare. Azura's is available from level 2, with Glow Dust."},
+      "sources": [
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/oblivion-remastered/how-to-get-azuras-star-in-oblivion-remastered"},
+        {"name": "Critical Hits", "url": "https://criticalhits.com.br/dicas/oblivion-remastered-detonado-sangue-dos-daedra/"}
+      ]
+    },
     {
       "achievement": "Brother_Murderer",
       "tip": {"fr": "Tu ne la trouves pas, c'est elle qui vient à toi. Il faut tuer un innocent en frappant le premier : se défendre ne compte pas. Un message confirme que c'est bon.", "en": "You do not find them, they come to you. You have to kill an innocent person by striking first: self-defense does not count. A message confirms it."},
@@ -14,12 +39,212 @@
       ]
     },
     {
+      "achievement": "Brother_Slayer",
+      "tip": {"fr": "Pour la prime, fais passer la mort pour un accident.", "en": "For the bonus, make the death look like an accident."},
+      "spoiler": {"fr": "À Bruma, entre chez Baelin et attends le soir dans le vide sous le toit, puis desserre les fixations du trophée accroché au mur.", "en": "In Bruma, enter Baelin's home and wait for the evening in the crawlspace, then loosen the fastenings of the mounted head."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/17026-oblivion-dark-brotherhood-questline-walkthrough"},
+        {"name": "ORCZ", "url": "https://orcz.com/oblivion-remastered-dark-brotherhood-accidents-happen-guide/"}
+      ]
+    },
+    {
+      "achievement": "Brother_Eliminator",
+      "tip": {"fr": "Dans ce contrat, personne ne doit vraiment mourir.", "en": "In this contract, nobody should actually die."},
+      "spoiler": {"fr": "C'est « The Assassinated Man » (nom anglais). Après la mise en scène à Chorrol, ramène François Motierre vivant à l'auberge.", "en": "This is \"The Assassinated Man\". After the staged death in Chorrol, take François Motierre to the inn alive."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/17026-oblivion-dark-brotherhood-questline-walkthrough"},
+        {"name": "ORCZ", "url": "https://orcz.com/oblivion-remastered-dark-brotherhood-the-assassinated-man-guide/"}
+      ]
+    },
+    {
+      "achievement": "Brother_Silencer",
+      "tip": {"fr": "Le rang vient après « The Purification » (nom anglais).", "en": "The rank comes after \"The Purification\"."},
+      "spoiler": {"fr": "Lucien Lachance te demande d'éliminer tout le sanctuaire de Cheydinhal. Tu y gagnes aussi un cheval, Shadowmere.", "en": "Lucien Lachance asks you to kill the whole Cheydinhal Sanctuary. You also earn a horse, Shadowmere."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/17026-oblivion-dark-brotherhood-questline-walkthrough"},
+        {"name": "ORCZ", "url": "https://orcz.com/oblivion-remastered-dark-brotherhood-purification/"}
+      ]
+    },
+    {
+      "achievement": "Brother_Listener",
+      "tip": {"fr": "Pour lancer la dernière étape, présente-toi au rendez-vous entre minuit et 3 h du matin.", "en": "To start the last step, show up at the meeting between midnight and 3 AM."},
+      "spoiler": {"fr": "Le rendez-vous est à Applewatch (nom anglais), avec Arquen. Elle t'emmène dans une crypte, sous une statue de Bravil.", "en": "The meeting is at Applewatch, with Arquen. She takes you to a crypt under a statue in Bravil."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/17026-oblivion-dark-brotherhood-questline-walkthrough"},
+        {"name": "ORCZ", "url": "https://orcz.com/oblivion-remastered-dark-brotherhood-honor-thy-mother/"}
+      ]
+    },
+    {
+      "achievement": "Arena_PitDog",
+      "tip": {"fr": "Parle à Owyn dans les sous-sols de l'arène (en anglais : Bloodworks). Les combats ont lieu entre 9 h et 21 h.", "en": "Talk to Owyn in the Bloodworks, under the Arena. Fights run from 9 AM to 9 PM."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-unlock-arena-oblivion-remastered/"},
+        {"name": "Critical Hits", "url": "https://criticalhits.com.br/dicas/oblivion-remastered-como-participar-da-arena/"}
+      ]
+    },
+    {
       "achievement": "Thief_Pickpocket",
       "tip": {"fr": "Pas besoin d'aller en prison. Lis un avis de recherche du voleur masqué dans la cité impériale, puis interroge les mendiants du quartier du port.", "en": "No need to go to jail. Read a wanted poster of the masked thief in the Imperial City, then question the beggars of the Waterfront."},
       "spoiler": {"fr": "Le rendez-vous est à minuit, au jardin de Dareloth, dans ce même quartier.", "en": "The meeting is at midnight, in the Garden of Dareloth, in that same district."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/536183/article/oblivion-remastered-how-to-join-the-thieves-guild/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-join-the-thieves-guild-without-being-jailed-in-oblivion-remastered-elder-scrolls-4/"}
+      ]
+    },
+    {
+      "achievement": "Thief_Footpad",
+      "tip": {"fr": "Revends d'abord pour 50 pièces d'or d'objets volés à un receleur, sinon la mission ne s'ouvre pas.", "en": "First sell 50 gold worth of stolen goods to a fence, or the job will not open."},
+      "spoiler": {"fr": "Le rang vient avec « Untaxing the Poor » (nom anglais). Les registres sont en haut de la tour de garde sud du quartier du Temple.", "en": "The rank comes with \"Untaxing the Poor\". The records are at the top of the South Watchtower in the Temple District."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16992-oblivion-thieves-guild-questline-walkthrough"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/oblivion-remastered/independent-thievery-guide-in-oblivion-remastered"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/oblivion-remastered/untaxing-the-poor-walkthrough-in-oblivion-remastered"}
+      ]
+    },
+    {
+      "achievement": "Thief_Bandit",
+      "tip": {"fr": "Il faut 100 pièces d'or d'objets volés revendus en tout.", "en": "You need 100 gold of stolen goods sold in total."},
+      "spoiler": {"fr": "Le rang vient à la fin de « The Elven Maiden » (nom anglais), le vol d'un buste à Cheydinhal.", "en": "The rank comes at the end of \"The Elven Maiden\", the theft of a bust in Cheydinhal."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16992-oblivion-thieves-guild-questline-walkthrough"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/oblivion-remastered/independent-thievery-guide-in-oblivion-remastered"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/oblivion-remastered/where-to-find-a-fence-in-oblivion-remastered"}
+      ]
+    },
+    {
+      "achievement": "Thief_Prowler",
+      "tip": {"fr": "Il faut 200 pièces d'or d'objets volés revendus en tout.", "en": "You need 200 gold of stolen goods sold in total."},
+      "spoiler": {"fr": "Le rang vient à la fin de « Ahdarji's Heirloom » (nom anglais) : rends l'anneau, puis va voir S'krivva à Bravil.", "en": "The rank comes at the end of \"Ahdarji's Heirloom\": return the ring, then see S'krivva in Bravil."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16992-oblivion-thieves-guild-questline-walkthrough"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/oblivion-remastered/independent-thievery-guide-in-oblivion-remastered"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/oblivion-remastered/ahdarjis-heirloom-walkthrough-in-oblivion-remastered"}
+      ]
+    },
+    {
+      "achievement": "Thief_CatBurglar",
+      "tip": {"fr": "Il faut 300 pièces d'or d'objets volés revendus en tout.", "en": "You need 300 gold of stolen goods sold in total."},
+      "spoiler": {"fr": "Le rang vient à la fin de « Misdirection » (nom anglais).", "en": "The rank comes at the end of \"Misdirection\"."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16992-oblivion-thieves-guild-questline-walkthrough"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/oblivion-remastered/independent-thievery-guide-in-oblivion-remastered"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/oblivion-remastered/where-to-find-a-fence-in-oblivion-remastered"}
+      ]
+    },
+    {
+      "achievement": "Thief_Shadowfoot",
+      "tip": {"fr": "Deux missions avant ce rang : la première demande 400 pièces d'or d'objets revendus, la seconde 500.", "en": "Two jobs before this rank: the first asks for 400 gold of goods sold, the second for 500."},
+      "spoiler": {"fr": "Le rang vient à la fin de « Taking Care of Lex » (nom anglais).", "en": "The rank comes at the end of \"Taking Care of Lex\"."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16992-oblivion-thieves-guild-questline-walkthrough"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/oblivion-remastered/independent-thievery-guide-in-oblivion-remastered"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/oblivion-remastered/where-to-find-a-fence-in-oblivion-remastered"}
+      ]
+    },
+    {
+      "achievement": "Thief_MasterThief",
+      "tip": {"fr": "Deux missions avant ce rang : la première demande 600 pièces d'or d'objets revendus, la seconde 700.", "en": "Two jobs before this rank: the first asks for 600 gold of goods sold, the second for 700."},
+      "spoiler": {"fr": "Le rang vient à la fin de « Arrow of Extrication » (nom anglais), un vol chez le mage de Bravil.", "en": "The rank comes at the end of \"Arrow of Extrication\", a theft from the Bravil court wizard."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16992-oblivion-thieves-guild-questline-walkthrough"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/oblivion-remastered/independent-thievery-guide-in-oblivion-remastered"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/oblivion-remastered/where-to-find-a-fence-in-oblivion-remastered"}
+      ]
+    },
+    {
+      "achievement": "Thief_Guildmaster",
+      "tip": {"fr": "La dernière mission demande 1 000 pièces d'or d'objets volés revendus en tout.", "en": "The last job asks for 1,000 gold of stolen goods sold in total."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16992-oblivion-thieves-guild-questline-walkthrough"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/oblivion-remastered/independent-thievery-guide-in-oblivion-remastered"}
+      ]
+    },
+    {
+      "achievement": "Mage_Associate",
+      "tip": {"fr": "Demande à la personne qui dirige une des guildes de ville. Aucune épreuve à passer.", "en": "Ask the head of any town's guild hall. There is no test."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/17096-oblivion-mages-guild-questline-walkthrough"},
+        {"name": "Critical Hits", "url": "https://criticalhits.com.br/dicas/oblivion-remastered-como-entrar-na-guilda-dos-magos/"}
+      ]
+    },
+    {
+      "achievement": "Mage_Apprentice",
+      "tip": {"fr": "Il te faut sept recommandations : Anvil, Bravil, Bruma, Cheydinhal, Chorrol, Leyawiin et Skingrad.", "en": "You need seven recommendations: Anvil, Bravil, Bruma, Cheydinhal, Chorrol, Leyawiin and Skingrad."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/17096-oblivion-mages-guild-questline-walkthrough"},
+        {"name": "Critical Hits", "url": "https://criticalhits.com.br/dicas/oblivion-remastered-como-entrar-na-guilda-dos-magos/"}
+      ]
+    },
+    {
+      "achievement": "Mage_Journeyman",
+      "tip": {"fr": "Première mission après ton arrivée à l'université : rapporter un bâton.", "en": "First job once you reach the university: bring back a staff."},
+      "spoiler": {"fr": "Prends la clé sur le corps de Zahrasha dans la grotte, puis le bâton inachevé. Donne-le à Delmar, attends 24 heures et retourne voir Raminus.", "en": "Take the key from Zahrasha's body in the cave, then the unfinished staff. Give it to Delmar, wait 24 hours and go back to Raminus."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/17096-oblivion-mages-guild-questline-walkthrough"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/oblivion-remastered/complete-mages-guild-walkthrough-in-oblivion-remastered"}
+      ]
+    },
+    {
+      "achievement": "Mage_Evoker",
+      "tip": {"fr": "Deuxième mission de l'université. Prépare des potions, un rendez-vous va mal tourner.", "en": "Second job at the university. Pack potions, a meeting will go wrong."},
+      "spoiler": {"fr": "À Skingrad, parle à Mercator Hosidus, puis reviens le voir 24 heures plus tard. Lors du rendez-vous de nuit, n'attaque pas le comte.", "en": "In Skingrad, talk to Mercator Hosidus, then again 24 hours later. At the night meeting, do not attack the count."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/17096-oblivion-mages-guild-questline-walkthrough"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/oblivion-remastered/complete-mages-guild-walkthrough-in-oblivion-remastered"}
+      ]
+    },
+    {
+      "achievement": "Mage_Conjurer",
+      "tip": {"fr": "Troisième mission de l'université. Il te faudra un sort de froid.", "en": "Third job at the university. You will need a frost spell."},
+      "spoiler": {"fr": "Sur le pilier de Vahtacen, lance dans l'ordre : feu, froid, dégâts de magie, puis fortification de magie.", "en": "On the Vahtacen pillar, cast in this order: fire, frost, damage magicka, then fortify magicka."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/17096-oblivion-mages-guild-questline-walkthrough"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/oblivion-remastered/how-to-solve-vahtacens-secret-pillar-puzzle-in-oblivion-remastered"}
+      ]
+    },
+    {
+      "achievement": "Mage_Magician",
+      "tip": {"fr": "Quatrième mission de l'université. Le livre demandé est à lire, pas seulement à ramasser.", "en": "Fourth job at the university. Read the book you are sent for, do not just pick it up."},
+      "spoiler": {"fr": "Lis « Necromancer's Moon » (nom anglais), puis rends-toi à la Dark Fissure (nom anglais) et fais ton rapport.", "en": "Read \"Necromancer's Moon\", then go to the Dark Fissure and report back."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/17096-oblivion-mages-guild-questline-walkthrough"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/oblivion-remastered/complete-mages-guild-walkthrough-in-oblivion-remastered"}
+      ]
+    },
+    {
+      "achievement": "Mage_Warlock",
+      "tip": {"fr": "Les missions viennent maintenant de l'archimage, plus de Raminus.", "en": "Jobs now come from the Arch-Mage, no longer from Raminus."},
+      "spoiler": {"fr": "Dans Nenyond Twyll, l'informateur est déjà perdu. Va jusqu'au bout, puis reviens faire ton rapport.", "en": "In Nenyond Twyll the informant is already lost. Go all the way, then come back and report."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/17096-oblivion-mages-guild-questline-walkthrough"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/oblivion-remastered/complete-mages-guild-walkthrough-in-oblivion-remastered"}
+      ]
+    },
+    {
+      "achievement": "Mage_Wizard",
+      "tip": {"fr": "Deux missions de suite. Entre les deux, il faut laisser passer quelques jours : dors ou fais autre chose.", "en": "Two jobs in a row. A few days must go by between them, so sleep or do something else."},
+      "spoiler": {"fr": "La seconde se passe à la guilde de Bruma, attaquée. Parle à J'skar avant de repartir.", "en": "The second one is at the Bruma guild, under attack. Talk to J'skar before leaving."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/17096-oblivion-mages-guild-questline-walkthrough"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/oblivion-remastered/complete-mages-guild-walkthrough-in-oblivion-remastered"}
+      ]
+    },
+    {
+      "achievement": "Mage_MasterWizard",
+      "tip": {"fr": "Deux objets à rapporter, dans l'ordre que tu veux. Le rang vient quand tu as rendu les deux.", "en": "Two items to bring back, in any order. The rank comes once you have returned both."},
+      "spoiler": {"fr": "L'amulette est à Fort Ontus, sur Caranya. Le heaume est à Fort Teleman, sur le corps d'Irlav Jarol.", "en": "The amulet is in Fort Ontus, on Caranya. The helm is in Fort Teleman, on Irlav Jarol's body."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/17096-oblivion-mages-guild-questline-walkthrough"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/oblivion-remastered/complete-mages-guild-walkthrough-in-oblivion-remastered"}
+      ]
+    },
+    {
+      "achievement": "Mage_ArchMage",
+      "tip": {"fr": "Deux missions avant la fin. L'invisibilité aide beaucoup pour la première.", "en": "Two jobs before the end. Invisibility helps a lot with the first one."},
+      "spoiler": {"fr": "À Silorn, tu peux voler la gemme à Falcar sans le combattre. La dernière cible, Mannimarco, t'attend dans Echo Cave (nom anglais).", "en": "In Silorn you can pickpocket the gem from Falcar without a fight. The last target, Mannimarco, waits in Echo Cave."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/17096-oblivion-mages-guild-questline-walkthrough"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/oblivion-remastered/complete-mages-guild-walkthrough-in-oblivion-remastered"}
       ]
     }
   ]

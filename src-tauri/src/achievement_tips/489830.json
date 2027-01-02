@@ -1,0 +1,310 @@
+{
+  "appid": 489830,
+  "game": "The Elder Scrolls V: Skyrim Special Edition",
+  "checked": "2027-01-02",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_0",
+      "tip": {"fr": "Automatique pendant l'histoire principale.", "en": "Automatic during the main story."},
+      "sources": [
+        {"name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/the-elder-scrolls-v-skyrim/guias-y-trucos/todos-logros-logros-trofeos-the-elder-scrolls-v-skyrim"},
+        {"name": "NTGame", "url": "https://ntgame.com/en/skyrim/achievements/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_0",
+      "tip": {"fr": "Automatique pendant l'histoire principale.", "en": "Automatic during the main story."},
+      "sources": [
+        {"name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/the-elder-scrolls-v-skyrim/guias-y-trucos/todos-logros-logros-trofeos-the-elder-scrolls-v-skyrim"},
+        {"name": "NTGame", "url": "https://ntgame.com/en/skyrim/achievements/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_0",
+      "tip": {"fr": "Automatique pendant l'histoire principale.", "en": "Automatic during the main story."},
+      "sources": [
+        {"name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/the-elder-scrolls-v-skyrim/guias-y-trucos/todos-logros-logros-trofeos-the-elder-scrolls-v-skyrim"},
+        {"name": "NTGame", "url": "https://ntgame.com/en/skyrim/achievements/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_4_0",
+      "tip": {"fr": "Automatique pendant l'histoire principale.", "en": "Automatic during the main story."},
+      "sources": [
+        {"name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/the-elder-scrolls-v-skyrim/guias-y-trucos/todos-logros-logros-trofeos-the-elder-scrolls-v-skyrim"},
+        {"name": "NTGame", "url": "https://ntgame.com/en/skyrim/achievements/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_5_0",
+      "tip": {"fr": "Automatique pendant l'histoire principale.", "en": "Automatic during the main story."},
+      "sources": [
+        {"name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/the-elder-scrolls-v-skyrim/guias-y-trucos/todos-logros-logros-trofeos-the-elder-scrolls-v-skyrim"},
+        {"name": "NTGame", "url": "https://ntgame.com/en/skyrim/achievements/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_6_0",
+      "tip": {"fr": "Automatique pendant l'histoire principale.", "en": "Automatic during the main story."},
+      "sources": [
+        {"name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/the-elder-scrolls-v-skyrim/guias-y-trucos/todos-logros-logros-trofeos-the-elder-scrolls-v-skyrim"},
+        {"name": "NTGame", "url": "https://ntgame.com/en/skyrim/achievements/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_7_0",
+      "tip": {"fr": "Automatique pendant l'histoire principale.", "en": "Automatic during the main story."},
+      "sources": [
+        {"name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/the-elder-scrolls-v-skyrim/guias-y-trucos/todos-logros-logros-trofeos-the-elder-scrolls-v-skyrim"},
+        {"name": "NTGame", "url": "https://ntgame.com/en/skyrim/achievements/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_8_0",
+      "tip": {"fr": "Automatique pendant l'histoire principale.", "en": "Automatic during the main story."},
+      "sources": [
+        {"name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/the-elder-scrolls-v-skyrim/guias-y-trucos/todos-logros-logros-trofeos-the-elder-scrolls-v-skyrim"},
+        {"name": "NTGame", "url": "https://ntgame.com/en/skyrim/achievements/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_9_0",
+      "tip": {"fr": "Va à Jorrvaskr, à Blancherive, et demande à rejoindre la compagnie. L'épreuve se passe à l'arme, sans magie ni arme enchantée.", "en": "Go to Jorrvaskr in Whiterun and ask to join. The trial is fought with weapons, no magic and no enchanted weapon."},
+      "sources": [
+        {"name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/the-elder-scrolls-v-skyrim/guias-y-trucos/como-unirse-a-companeros-the-elder-scrolls-skyrim"},
+        {"name": "VGKami", "url": "https://vgkami.com/skyrim-how-to-become-a-werewolf/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_10_0",
+      "tip": {"fr": "Continue les quêtes des Compagnons jusqu'à « The Silver Hand » (nom anglais). C'est aussi le départ du succès « Lycanthropie maîtrisée ».", "en": "Keep going with the Companions quests up to \"The Silver Hand\". It is also the start of the \"Werewolf Mastered\" achievement."},
+      "spoiler": {"fr": "Skjor t'attend dans la Underforge (nom anglais). Bois le sang d'Aela : tu deviens loup-garou.", "en": "Skjor waits for you in the Underforge. Drink Aela's blood and you become a werewolf."},
+      "sources": [
+        {"name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/the-elder-scrolls-v-skyrim-legendary-edition/guias-y-trucos/como-ser-hombre-lobo-skyrim-que-beneficios-desventajas-tiene"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/skyrim/how-to-become-a-werewolf-in-skyrim"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_12_0",
+      "tip": {"fr": "À l'entrée de l'Académie, on te fait passer une épreuve : lance le sort demandé. Un tout petit niveau de magie suffit.", "en": "At the College entrance you are given a test: cast the spell you are asked for. Almost no magic skill is needed."},
+      "sources": [
+        {"name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/the-elder-scrolls-v-skyrim/guias-y-trucos/como-unirse-al-colegio-hibernalia-gremio-magos-the-elder-scrolls-skyrim"},
+        {"name": "NTGame", "url": "https://ntgame.com/en/skyrim/factions/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_15_0",
+      "tip": {"fr": "Cherche Brynjolf à Faillaise, au marché la journée. Même si tu rates son épreuve, tu peux continuer.", "en": "Look for Brynjolf in Riften, at the market during the day. You can carry on even if you fail his test."},
+      "spoiler": {"fr": "Il te fait voler un anneau, puis le glisser dans la poche d'un marchand, Brand-Shei.", "en": "He has you steal a ring, then slip it into the pocket of a merchant, Brand-Shei."},
+      "sources": [
+        {"name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/the-elder-scrolls-v-skyrim/guias-y-trucos/como-unirse-al-gremio-ladrones-the-elder-scrolls-skyrim"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/skyrim/where-to-sell-stolen-goods-in-skyrim"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_18_0",
+      "missable": true,
+      "tip": {"fr": "Demande les rumeurs à un aubergiste et suis celle d'Aventus Aretino, à Vendeaume. Ensuite, dors dans un lit quand un courrier t'a remis un mot.", "en": "Ask an innkeeper for rumours and follow the one about Aventus Aretino, in Windhelm. Then sleep in a bed once a courier has handed you a note."},
+      "spoiler": {"fr": "Élimine Grelod à l'orphelinat de Faillaise et attends un jour. Après l'enlèvement, tue au moins un des trois captifs. Si tu attaques Astrid, les trois succès de la Confrérie sont perdus.", "en": "Kill Grelod at the Riften orphanage and wait a day. After the kidnapping, kill at least one of the three captives. If you attack Astrid, the three Brotherhood achievements are lost."},
+      "sources": [
+        {"name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/the-elder-scrolls-v-skyrim/guias-y-trucos/como-unirse-a-hermandad-oscura-the-elder-scrolls-skyrim"},
+        {"name": "VGKami", "url": "https://vgkami.com/how-to-join-the-dark-brotherhood-skyrim/"},
+        {"name": "NTGame", "url": "https://ntgame.com/en/skyrim/achievements/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_29_0",
+      "tip": {"fr": "Trois pierres se trouvent près de Riverwood (nom anglais), dès le début du jeu. Celle du Guerrier, du Mage ou du Voleur fait monter ses compétences 20 % plus vite.", "en": "Three stones stand near Riverwood, right at the start. The Warrior, Mage or Thief stone raises its skills 20% faster."},
+      "sources": [
+        {"name": "Skyrim Map", "url": "https://skyrimmap.com/collectibles/standing-stones"},
+        {"name": "VGKami", "url": "https://vgkami.com/skyrim-12-ways-to-level-up-quickly/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_30_0",
+      "tip": {"fr": "Il n'y en a que 13 dans tout le jeu : il te les faut toutes.", "en": "There are only 13 in the whole game, so you need them all."},
+      "sources": [
+        {"name": "Skyrim Map", "url": "https://skyrimmap.com/collectibles/standing-stones"},
+        {"name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/the-elder-scrolls-v-skyrim/guias-y-trucos/todos-logros-logros-trofeos-the-elder-scrolls-v-skyrim"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_31_0",
+      "tip": {"fr": "La moins chère est à Blancherive : 5 000 pièces d'or.", "en": "The cheapest one is in Whiterun, for 5,000 gold."},
+      "sources": [
+        {"name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/the-elder-scrolls-v-skyrim/guias-y-trucos/como-comprar-casa-skyrim-mejores-casas-precios"},
+        {"name": "NTGame", "url": "https://ntgame.com/en/skyrim/player-homes/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_33_0",
+      "tip": {"fr": "Achète l'amulette de Mara 200 pièces d'or à Maramal, à Faillaise, et porte-la. La plupart des personnes à épouser demandent d'abord un service.", "en": "Buy the Amulet of Mara for 200 gold from Maramal in Riften and wear it. Most people you can marry want a favour first."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-get-married-skyrim/"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/skyrim/how-to-get-married-in-skyrim-a-comprehensive-guide"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_38_0",
+      "tip": {"fr": "Active la pierre dressée qui correspond à ta compétence (+20 %) et paie des maîtres : cinq leçons au plus par niveau de ton personnage.", "en": "Use the standing stone that matches your skill (+20%) and pay trainers: five lessons at most per character level."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/skyrim-12-ways-to-level-up-quickly/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/289-the-elder-scrolls-5-skyrim.html"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/skyrim/how-to-level-up-fast-in-skyrim"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_41_0",
+      "tip": {"fr": "À Markarth, la quête de la maison abandonnée ne demande aucun niveau : tu peux la faire très tôt.", "en": "In Markarth, the abandoned house quest has no level requirement, so you can do it very early."},
+      "spoiler": {"fr": "Parle à Tyranus devant la maison. La récompense est la masse de Molag Bal.", "en": "Talk to Tyranus outside the house. The reward is the Mace of Molag Bal."},
+      "sources": [
+        {"name": "Skyrim Map", "url": "https://skyrimmap.com/skyrim-daedric-quests"},
+        {"name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/the-elder-scrolls-v-skyrim/guias-y-trucos/como-conseguir-todos-artefactos-daedricos-the-elder-scrolls-skyrim"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_42_0",
+      "missable": true,
+      "tip": {"fr": "Plusieurs quêtes peuvent finir sans artefact utile : sauvegarde avant chaque choix. Deux quêtes demandent le niveau 20, et une autre encore plus.", "en": "Several quests can end without a useful artifact, so save before every choice. Two quests need level 20 and another one needs even more."},
+      "spoiler": {"fr": "Tue Silus, rends la hache à Clavicus Vile et élimine Erandur. La quête d'Hircine peut donner ses deux objets : l'anneau et la peau.", "en": "Kill Silus, give the axe back to Clavicus Vile and kill Erandur. Hircine's quest can give both of its rewards, the ring and the hide."},
+      "sources": [
+        {"name": "Skyrim Map", "url": "https://skyrimmap.com/skyrim-daedric-quests"},
+        {"name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/the-elder-scrolls-v-skyrim/guias-y-trucos/como-conseguir-todos-artefactos-daedricos-the-elder-scrolls-skyrim"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_50_0",
+      "tip": {"fr": "Une compétence à 100 peut devenir légendaire : elle retombe à 15, rend ses points d'atout et peut de nouveau te faire monter de niveau.", "en": "A skill at 100 can be made legendary: it drops to 15, gives its perk points back and can level you up again."},
+      "sources": [
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/skyrim/what-does-making-a-skill-legendary-do-in-skyrim"},
+        {"name": "Gameranx", "url": "https://gameranx.com/updates/id/13217/article/skyrim-legendary-skills-explained/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_52_0",
+      "tip": {"fr": "Histoire principale de Dawnguard. Tu l'obtiens quel que soit le camp que tu choisis.", "en": "Main story of Dawnguard. You get it whichever side you choose."},
+      "sources": [
+        {"name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/the-elder-scrolls-v-skyrim/guias-y-trucos/todos-logros-logros-trofeos-the-elder-scrolls-v-skyrim"},
+        {"name": "NTGame", "url": "https://ntgame.com/en/skyrim/achievements/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_53_0",
+      "tip": {"fr": "Histoire principale de Dawnguard. Tu l'obtiens quel que soit le camp que tu choisis.", "en": "Main story of Dawnguard. You get it whichever side you choose."},
+      "sources": [
+        {"name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/the-elder-scrolls-v-skyrim/guias-y-trucos/todos-logros-logros-trofeos-the-elder-scrolls-v-skyrim"},
+        {"name": "NTGame", "url": "https://ntgame.com/en/skyrim/achievements/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_57_0",
+      "tip": {"fr": "C'est la suite de quêtes des Compagnons, à Blancherive, qui fait de toi un loup-garou. Une fois transformé, dévore des cadavres humains.", "en": "The Companions questline in Whiterun is what makes you a werewolf. Once transformed, feed on human corpses."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/skyrim-how-to-become-a-werewolf/"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/skyrim/how-to-become-a-werewolf-in-skyrim"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_58_0",
+      "tip": {"fr": "Il faut la forme de seigneur vampire, qui arrive avec Dawnguard. Ses atouts se gagnent en buvant le sang de tes ennemis.", "en": "You need the Vampire Lord form, which comes with Dawnguard. Its perks are earned by feeding on your enemies."},
+      "spoiler": {"fr": "Ramène Serana chez elle, au Castle Volkihar (nom anglais) : son père te propose cette forme.", "en": "Take Serana home to Castle Volkihar: her father offers you that form."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/skyrim-how-to-become-a-vampire/"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/skyrim/how-to-become-a-vampire-lord-in-skyrim"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_61_0",
+      "tip": {"fr": "Il te faut une maison avec de la place pour un enfant : une chambre d'enfant, ou un lit et un coffre si tu l'as construite.", "en": "You need a home with room for a child: a child's bedroom, or a bed and a chest if you built it."},
+      "sources": [
+        {"name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/the-elder-scrolls-v-skyrim/guias-y-trucos/como-adoptar-nino-the-elder-scrolls-skyrim"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/skyrim/how-many-kids-can-you-adopt-in-skyrim"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_62_0",
+      "tip": {"fr": "Trois terrains existent, à 5 000 pièces d'or chacun. Rends d'abord service au jarl du coin.", "en": "There are three plots, 5,000 gold each. Help the local jarl first."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/skyrim-how-to-buy-a-house/"},
+        {"name": "NTGame", "url": "https://ntgame.com/en/skyrim/player-homes/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_64_0",
+      "tip": {"fr": "Prévois 15 000 pièces d'or : il n'y a que trois terrains, à 5 000 chacun, et il te les faut tous.", "en": "Set aside 15,000 gold: there are only three plots, 5,000 each, and you need them all."},
+      "sources": [
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/skyrim/how-to-build-a-house-in-skyrim-a-complete-guide"},
+        {"name": "NTGame", "url": "https://ntgame.com/en/skyrim/player-homes/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_65_0",
+      "tip": {"fr": "Choisis le plan sur la table à dessin, puis bâtis à l'établi de charpentier. L'argile et la pierre se minent à côté du terrain.", "en": "Pick the plan at the drafting table, then build at the carpenter's workbench. Clay and stone are mined right next to the plot."},
+      "sources": [
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/skyrim/how-to-build-a-house-in-skyrim-a-complete-guide"},
+        {"name": "VGKami", "url": "https://vgkami.com/skyrim-how-to-buy-a-house/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_67_0",
+      "tip": {"fr": "Histoire principale de Dragonborn.", "en": "Main story of Dragonborn."},
+      "sources": [
+        {"name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/the-elder-scrolls-v-skyrim/guias-y-trucos/todos-logros-logros-trofeos-the-elder-scrolls-v-skyrim"},
+        {"name": "NTGame", "url": "https://ntgame.com/en/skyrim/achievements/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_68_0",
+      "tip": {"fr": "Histoire principale de Dragonborn.", "en": "Main story of Dragonborn."},
+      "sources": [
+        {"name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/the-elder-scrolls-v-skyrim/guias-y-trucos/todos-logros-logros-trofeos-the-elder-scrolls-v-skyrim"},
+        {"name": "NTGame", "url": "https://ntgame.com/en/skyrim/achievements/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_69_0",
+      "tip": {"fr": "Histoire principale de Dragonborn.", "en": "Main story of Dragonborn."},
+      "sources": [
+        {"name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/the-elder-scrolls-v-skyrim/guias-y-trucos/todos-logros-logros-trofeos-the-elder-scrolls-v-skyrim"},
+        {"name": "NTGame", "url": "https://ntgame.com/en/skyrim/achievements/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_70_0",
+      "tip": {"fr": "Un des trois mots se trouve à Corberoc.", "en": "One of the three words is in Raven Rock."},
+      "spoiler": {"fr": "Il est dans la mine : suis la quête « The Final Descent » (nom anglais).", "en": "It is in the mine: follow \"The Final Descent\"."},
+      "sources": [
+        {"name": "Skyrim Map", "url": "https://skyrimmap.com/collectibles/word-walls"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/skyrim/where-is-raven-rock-skyrim"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_71_0",
+      "tip": {"fr": "Il y a sept Livres noirs à Solstheim, et cinq suffisent.", "en": "There are seven Black Books on Solstheim and five are enough."},
+      "spoiler": {"fr": "Tu en trouves à Tel Mithryn, au temple de Miraak, à White Ridge Barrow et à Kolbjorn Barrow (noms anglais).", "en": "You can find some in Tel Mithryn, the Temple of Miraak, White Ridge Barrow and Kolbjorn Barrow."},
+      "sources": [
+        {"name": "Skyrim Map", "url": "https://skyrimmap.com/collectibles/black-books"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/skyrim/how-many-black-books-are-there-in-skyrim"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_72_0",
+      "tip": {"fr": "Aide le forgeron de Corberoc à retrouver sa pioche : c'est elle qui permet d'extraire le stalhrim. Pour le forger, prends l'atout qui ouvre l'ébonite.", "en": "Help the Raven Rock blacksmith recover his pickaxe: it is what mines stalhrim. To forge it, take the perk that unlocks ebony."},
+      "sources": [
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/skyrim/where-is-raven-rock-skyrim"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/289-the-elder-scrolls-5-skyrim.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_74_0",
+      "tip": {"fr": "Cette maison ne s'achète pas : elle est offerte à la fin d'une suite de quêtes, à Corberoc.", "en": "This house cannot be bought: it is given at the end of a chain of quests in Raven Rock."},
+      "spoiler": {"fr": "Aide le capitaine Veleth, puis Adril Arano, jusqu'à la fin de « Served Cold » (nom anglais). Tu reçois le manoir Severin.", "en": "Help Captain Veleth, then Adril Arano, until the end of \"Served Cold\". You receive Severin Manor."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-house-in-raven-rock-skyrim/"},
+        {"name": "VGKami", "url": "https://vgkami.com/skyrim-how-to-buy-a-house/"},
+        {"name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/the-elder-scrolls-v-skyrim/guias-y-trucos/como-comprar-casa-skyrim-mejores-casas-precios"}
+      ]
+    }
+  ]
+}

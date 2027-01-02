@@ -1,0 +1,267 @@
+{
+  "appid": 632360,
+  "game": "Risk of Rain 2",
+  "checked": "2027-01-02",
+  "hidden": {
+    "DefeatFalseSon": {"fr": "King of the Hill", "en": "King of the Hill"},
+    "UnlockFalseSon": {"fr": "Purified Freedom", "en": "Purified Freedom"},
+    "ActivateChef": {"fr": "Order Up!", "en": "Order Up!"},
+    "EngiPurge": {"fr": "Engineer: Purge", "en": "Engineer: Purge"},
+    "Bandit2Decompile": {"fr": "Bandit: Accept and Decompile", "en": "Bandit: Accept and Decompile"},
+    "CaptainDecompile": {"fr": "Captain: Accept and Decompile", "en": "Captain: Accept and Decompile"},
+    "LoaderDecompile": {"fr": "Loader: Accept and Decompile", "en": "Loader: Accept and Decompile"},
+    "MageDecompile": {"fr": "Artificer: Accept and Decompile", "en": "Artificer: Accept and Decompile"},
+    "TreebotDecompile": {"fr": "REX: Accept and Decompile", "en": "REX: Accept and Decompile"},
+    "CommandoPurge": {"fr": "Commando: Purge", "en": "Commando: Purge"},
+    "CrocoPurge": {"fr": "Acrid: Purge", "en": "Acrid: Purge"},
+    "HuntressPurge": {"fr": "Huntress: Purge", "en": "Huntress: Purge"},
+    "MercPurge": {"fr": "Mercenary: Purge", "en": "Mercenary: Purge"},
+    "ToolbotPurge": {"fr": "MUL-T: Purge", "en": "MUL-T: Purge"},
+    "DrifterClearGameMonsoon": {"fr": "Drifter: Mastery", "en": "Drifter: Mastery"},
+    "DroneTechClearGameMonsoon": {"fr": "Operator: Mastery", "en": "Operator: Mastery"},
+    "FreeDrifter": {"fr": "Lost in Transit", "en": "Lost in Transit"},
+    "ChampRushRitualCompleted": {"fr": "A Broken Ritual", "en": "A Broken Ritual"}
+  },
+  "tips": [
+    {
+      "achievement": "BeatArena",
+      "tip": {"fr": "Neuf cellules à charger, l'une après l'autre. Reste dans la zone de la cellule : en dehors, tu perds de la santé en continu. Débloque Acrid.", "en": "Nine cells to charge, one after another. Stay inside the cell's zone: outside it, you lose health constantly. Unlocks Acrid."},
+      "spoiler": {"fr": "Ouvre le Bazaar Between Time avec un autel du triton (Newt Altar) (une pièce lunaire). Là-bas, saute sous le point d'arrivée : une grotte cache le portail vers les Void Fields.", "en": "Open the Bazaar Between Time with a Newt Altar (one Lunar Coin). Once there, drop down below the arrival point: a cave hides the portal to the Void Fields."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/risk-of-rain-2-guide-how-to-unlock-all-survivors-and-best-items"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/risk-of-rain-2/how-to-unlock-acrid-risk-of-rain-2"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/risk-of-rain-2/how-to-unlock-characters-in-risk-of-rain-2"}
+      ]
+    },
+    {
+      "achievement": "Complete30StagesCareer",
+      "tip": {"fr": "Le total se cumule sur toutes tes parties. En difficulté Drizzle, ça vient plus vite. Débloque Engineer.", "en": "The total adds up across all your runs. Drizzle difficulty gets you there faster. Unlocks Engineer."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/risk-of-rain-2-guide-how-to-unlock-all-survivors-and-best-items"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/risk-of-rain-2/how-to-unlock-characters-in-risk-of-rain-2"}
+      ]
+    },
+    {
+      "achievement": "CompleteThreeStages",
+      "tip": {"fr": "Tout se joue dans une seule partie : mourir avant la fin du troisième téléporteur oblige à recommencer. Aucune difficulté n'est imposée, tu peux rester en Drizzle.", "en": "It all happens in a single run: dying before the end of the third teleporter means starting over. No difficulty is required, so you can stay on Drizzle."},
+      "sources": [
+        {"name": "Player Assist", "url": "https://playerassist.com/risk-rain-2-unlock-characters/"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/risk-of-rain-2/how-to-unlock-characters-in-risk-of-rain-2"}
+      ]
+    },
+    {
+      "achievement": "CompleteUnknownEnding",
+      "tip": {"fr": "Prévois une longue partie : il faut boucler une fois, c'est-à-dire repartir à la première étape au lieu d'aller vers le boss final. Débloque Mercenary.", "en": "Plan a long run: you have to loop once, which means going back to the first stage instead of heading to the final boss. Unlocks Mercenary."},
+      "spoiler": {"fr": "Après la boucle, termine le téléporteur de la troisième étape : un portail céleste s'ouvre. Il mène à A Moment, Fractured, où l'obélisque attend tout au bout.", "en": "After looping, finish the teleporter on the third stage: a Celestial Portal opens. It leads to A Moment, Fractured, where the Obelisk waits at the far end."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/risk-of-rain-2-guide-how-to-unlock-all-survivors-and-best-items"},
+        {"name": "Player Assist", "url": "https://playerassist.com/risk-rain-2-unlock-characters/"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/risk-of-rain-2/what-is-the-celestial-portal-risk-of-rain-2"}
+      ]
+    },
+    {
+      "achievement": "DefeatSuperRoboBallBoss",
+      "tip": {"fr": "Ce gardien n'apparaît pas tout seul : il faut d'abord casser quelque chose sur la carte. Débloque Loader.", "en": "This guardian does not show up on its own: you have to break something on the map first. Unlocks Loader."},
+      "spoiler": {"fr": "Détruis les nids d'œufs dispersés dans Siren's Call. Au cinquième, l'Alloy Worship Unit arrive.", "en": "Destroy the egg nests scattered around Siren's Call. At the fifth one, the Alloy Worship Unit arrives."},
+      "sources": [
+        {"name": "Player Assist", "url": "https://playerassist.com/risk-rain-2-unlock-characters/"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/risk-of-rain-2/how-to-unlock-loader-in-risk-of-rain-2"}
+      ]
+    },
+    {
+      "achievement": "FreeMage",
+      "tip": {"fr": "Mets de côté onze pièces lunaires : dix pour la libérer, une pour ouvrir le passage. Les ennemis en lâchent rarement. Débloque Artificer.", "en": "Save up eleven Lunar Coins: ten to free the survivor, one to open the way. Enemies rarely drop them. Unlocks Artificer."},
+      "spoiler": {"fr": "Donne une pièce à un autel du triton (Newt Altar), termine le téléporteur et prends le portail bleu. Le bloc de glace est à côté du marchand, dans le Bazaar Between Time.", "en": "Give one coin to a Newt Altar, finish the teleporter and take the blue portal. The block of ice is next to the merchant, in the Bazaar Between Time."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/risk-of-rain-2-guide-how-to-unlock-all-survivors-and-best-items"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/risk-of-rain-2/how-to-unlock-characters-in-risk-of-rain-2"}
+      ]
+    },
+    {
+      "achievement": "ObtainArtifactBomb",
+      "tip": {"fr": "Il faut entrer un code de neuf symboles, puis gagner l'épreuve. L'effet de l'artefact y est déjà actif : les ennemis lâchent des bombes en mourant : éloigne-toi des corps.", "en": "Enter a code of nine symbols, then win the trial. The artifact's effect is already active there: enemies drop bombs when they die, so step away from the bodies."},
+      "spoiler": {"fr": "Le code s'entre au générateur tout en bas de Sky Meadow, la cinquième étape. Ligne par ligne : triangle, cercle, triangle / cercle, cercle, cercle / triangle, cercle, triangle.", "en": "The code goes into the generator at the bottom of Sky Meadow, the fifth stage. Line by line: triangle, circle, triangle / circle, circle, circle / triangle, circle, triangle."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/risk-of-rain-2-guide-how-to-unlock-alternate-skills-and-all-artifact-codes"},
+        {"name": "BisectHosting", "url": "https://www.bisecthosting.com/blog/risk-of-rain-2-artifact-codes-effects-location-terminal-teleporter"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/risk-of-rain-2/how-to-get-artifacts-in-risk-of-rain-2"}
+      ]
+    },
+    {
+      "achievement": "ObtainArtifactCommand",
+      "tip": {"fr": "Il faut entrer un code de neuf symboles, puis gagner l'épreuve. L'effet de l'artefact y est déjà actif : tu choisis chaque objet que tu ramasses.", "en": "Enter a code of nine symbols, then win the trial. The artifact's effect is already active there: you choose every item you pick up."},
+      "spoiler": {"fr": "Le code s'entre au générateur tout en bas de Sky Meadow, la cinquième étape. Ligne par ligne : carré, carré, carré / carré, carré, carré / triangle, triangle, triangle.", "en": "The code goes into the generator at the bottom of Sky Meadow, the fifth stage. Line by line: square, square, square / square, square, square / triangle, triangle, triangle."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/risk-of-rain-2-guide-how-to-unlock-alternate-skills-and-all-artifact-codes"},
+        {"name": "BisectHosting", "url": "https://www.bisecthosting.com/blog/risk-of-rain-2-artifact-codes-effects-location-terminal-teleporter"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/risk-of-rain-2/how-to-get-artifacts-in-risk-of-rain-2"}
+      ]
+    },
+    {
+      "achievement": "ObtainArtifactEliteOnly",
+      "tip": {"fr": "Il faut entrer un code de neuf symboles, puis gagner l'épreuve. L'effet de l'artefact y est déjà actif : tous les ennemis sont des élites.", "en": "Enter a code of nine symbols, then win the trial. The artifact's effect is already active there: every enemy is an elite."},
+      "spoiler": {"fr": "Le code s'entre au générateur tout en bas de Sky Meadow, la cinquième étape. Ligne par ligne : carré, carré, carré / carré, triangle, carré / carré, carré, carré.", "en": "The code goes into the generator at the bottom of Sky Meadow, the fifth stage. Line by line: square, square, square / square, triangle, square / square, square, square."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/risk-of-rain-2-guide-how-to-unlock-alternate-skills-and-all-artifact-codes"},
+        {"name": "BisectHosting", "url": "https://www.bisecthosting.com/blog/risk-of-rain-2-artifact-codes-effects-location-terminal-teleporter"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/risk-of-rain-2/how-to-get-artifacts-in-risk-of-rain-2"}
+      ]
+    },
+    {
+      "achievement": "ObtainArtifactEnigma",
+      "tip": {"fr": "Il faut entrer un code de neuf symboles, puis gagner l'épreuve. L'effet de l'artefact y est déjà actif : ton équipement est tiré au hasard.", "en": "Enter a code of nine symbols, then win the trial. The artifact's effect is already active there: your equipment is random."},
+      "spoiler": {"fr": "Le code s'entre au générateur tout en bas de Sky Meadow, la cinquième étape. Ligne par ligne : losange, carré, carré / triangle, carré, triangle / cercle, losange, losange.", "en": "The code goes into the generator at the bottom of Sky Meadow, the fifth stage. Line by line: diamond, square, square / triangle, square, triangle / circle, diamond, diamond."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/risk-of-rain-2-guide-how-to-unlock-alternate-skills-and-all-artifact-codes"},
+        {"name": "BisectHosting", "url": "https://www.bisecthosting.com/blog/risk-of-rain-2-artifact-codes-effects-location-terminal-teleporter"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/risk-of-rain-2/how-to-get-artifacts-in-risk-of-rain-2"}
+      ]
+    },
+    {
+      "achievement": "ObtainArtifactFriendlyFire",
+      "tip": {"fr": "Il faut entrer un code de neuf symboles, puis gagner l'épreuve. L'effet de l'artefact y est déjà actif : les tirs alliés blessent, toi comme les monstres.", "en": "Enter a code of nine symbols, then win the trial. The artifact's effect is already active there: friendly fire is on, for you and for monsters."},
+      "spoiler": {"fr": "Le code s'entre au générateur tout en bas de Sky Meadow, la cinquième étape. Ligne par ligne : cercle, triangle, cercle / cercle, triangle, cercle / cercle, triangle, cercle.", "en": "The code goes into the generator at the bottom of Sky Meadow, the fifth stage. Line by line: circle, triangle, circle / circle, triangle, circle / circle, triangle, circle."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/risk-of-rain-2-guide-how-to-unlock-alternate-skills-and-all-artifact-codes"},
+        {"name": "BisectHosting", "url": "https://www.bisecthosting.com/blog/risk-of-rain-2-artifact-codes-effects-location-terminal-teleporter"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/risk-of-rain-2/how-to-get-artifacts-in-risk-of-rain-2"}
+      ]
+    },
+    {
+      "achievement": "ObtainArtifactGlass",
+      "tip": {"fr": "Il faut entrer un code de neuf symboles, puis gagner l'épreuve. L'effet de l'artefact y est déjà actif : 500 % de dégâts, mais 10 % de santé : évite chaque coup.", "en": "Enter a code of nine symbols, then win the trial. The artifact's effect is already active there: 500% damage but 10% health, so dodge everything."},
+      "spoiler": {"fr": "Le code s'entre au générateur tout en bas de Sky Meadow, la cinquième étape. Ligne par ligne : losange, losange, losange / losange, losange, losange / losange, losange, losange.", "en": "The code goes into the generator at the bottom of Sky Meadow, the fifth stage. Line by line: diamond, diamond, diamond / diamond, diamond, diamond / diamond, diamond, diamond."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/risk-of-rain-2-guide-how-to-unlock-alternate-skills-and-all-artifact-codes"},
+        {"name": "BisectHosting", "url": "https://www.bisecthosting.com/blog/risk-of-rain-2-artifact-codes-effects-location-terminal-teleporter"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/risk-of-rain-2/how-to-get-artifacts-in-risk-of-rain-2"}
+      ]
+    },
+    {
+      "achievement": "ObtainArtifactMixEnemy",
+      "tip": {"fr": "Il faut entrer un code de neuf symboles, puis gagner l'épreuve. L'effet de l'artefact y est déjà actif : les monstres ne sont plus limités à leur environnement habituel.", "en": "Enter a code of nine symbols, then win the trial. The artifact's effect is already active there: monsters are no longer tied to their usual environment."},
+      "spoiler": {"fr": "Le code s'entre au générateur tout en bas de Sky Meadow, la cinquième étape. Ligne par ligne : cercle, carré, carré / carré, carré, carré / carré, carré, cercle.", "en": "The code goes into the generator at the bottom of Sky Meadow, the fifth stage. Line by line: circle, square, square / square, square, square / square, square, circle."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/risk-of-rain-2-guide-how-to-unlock-alternate-skills-and-all-artifact-codes"},
+        {"name": "BisectHosting", "url": "https://www.bisecthosting.com/blog/risk-of-rain-2-artifact-codes-effects-location-terminal-teleporter"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/risk-of-rain-2/how-to-get-artifacts-in-risk-of-rain-2"}
+      ]
+    },
+    {
+      "achievement": "ObtainArtifactMonsterTeamGainsItems",
+      "tip": {"fr": "Il faut entrer un code de neuf symboles, puis gagner l'épreuve. L'effet de l'artefact y est déjà actif : les monstres gagnent des objets au fil des étapes.", "en": "Enter a code of nine symbols, then win the trial. The artifact's effect is already active there: monsters gain items from stage to stage."},
+      "spoiler": {"fr": "Le code s'entre au générateur tout en bas de Sky Meadow, la cinquième étape. Ligne par ligne : losange, losange, losange / carré, carré, carré / cercle, cercle, cercle.", "en": "The code goes into the generator at the bottom of Sky Meadow, the fifth stage. Line by line: diamond, diamond, diamond / square, square, square / circle, circle, circle."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/risk-of-rain-2-guide-how-to-unlock-alternate-skills-and-all-artifact-codes"},
+        {"name": "BisectHosting", "url": "https://www.bisecthosting.com/blog/risk-of-rain-2-artifact-codes-effects-location-terminal-teleporter"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/risk-of-rain-2/how-to-get-artifacts-in-risk-of-rain-2"}
+      ]
+    },
+    {
+      "achievement": "ObtainArtifactRandomSurvivorOnRespawn",
+      "tip": {"fr": "Il faut entrer un code de neuf symboles, puis gagner l'épreuve. L'effet de l'artefact y est déjà actif : ton survivant est tiré au hasard.", "en": "Enter a code of nine symbols, then win the trial. The artifact's effect is already active there: your survivor is random."},
+      "spoiler": {"fr": "Le code s'entre au générateur tout en bas de Sky Meadow, la cinquième étape. Ligne par ligne : losange, carré, cercle / losange, carré, cercle / losange, carré, cercle.", "en": "The code goes into the generator at the bottom of Sky Meadow, the fifth stage. Line by line: diamond, square, circle / diamond, square, circle / diamond, square, circle."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/risk-of-rain-2-guide-how-to-unlock-alternate-skills-and-all-artifact-codes"},
+        {"name": "BisectHosting", "url": "https://www.bisecthosting.com/blog/risk-of-rain-2-artifact-codes-effects-location-terminal-teleporter"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/risk-of-rain-2/how-to-get-artifacts-in-risk-of-rain-2"}
+      ]
+    },
+    {
+      "achievement": "ObtainArtifactSacrifice",
+      "tip": {"fr": "Il faut entrer un code de neuf symboles, puis gagner l'épreuve. L'effet de l'artefact y est déjà actif : plus de coffres : les objets tombent des monstres.", "en": "Enter a code of nine symbols, then win the trial. The artifact's effect is already active there: no more chests: items drop from monsters."},
+      "spoiler": {"fr": "Le code s'entre au générateur tout en bas de Sky Meadow, la cinquième étape. Ligne par ligne : triangle, triangle, triangle / triangle, triangle, triangle / triangle, losange, triangle.", "en": "The code goes into the generator at the bottom of Sky Meadow, the fifth stage. Line by line: triangle, triangle, triangle / triangle, triangle, triangle / triangle, diamond, triangle."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/risk-of-rain-2-guide-how-to-unlock-alternate-skills-and-all-artifact-codes"},
+        {"name": "BisectHosting", "url": "https://www.bisecthosting.com/blog/risk-of-rain-2-artifact-codes-effects-location-terminal-teleporter"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/risk-of-rain-2/how-to-get-artifacts-in-risk-of-rain-2"}
+      ]
+    },
+    {
+      "achievement": "ObtainArtifactShadowClone",
+      "tip": {"fr": "Il faut entrer un code de neuf symboles, puis gagner l'épreuve. L'effet de l'artefact y est déjà actif : ton double vient te combattre toutes les dix minutes, avec tes objets.", "en": "Enter a code of nine symbols, then win the trial. The artifact's effect is already active there: your double comes to fight you every ten minutes, with your items."},
+      "spoiler": {"fr": "Le code s'entre au générateur tout en bas de Sky Meadow, la cinquième étape. Ligne par ligne : losange, carré, carré / losange, cercle, carré / losange, carré, carré.", "en": "The code goes into the generator at the bottom of Sky Meadow, the fifth stage. Line by line: diamond, square, square / diamond, circle, square / diamond, square, square."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/risk-of-rain-2-guide-how-to-unlock-alternate-skills-and-all-artifact-codes"},
+        {"name": "BisectHosting", "url": "https://www.bisecthosting.com/blog/risk-of-rain-2-artifact-codes-effects-location-terminal-teleporter"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/risk-of-rain-2/how-to-get-artifacts-in-risk-of-rain-2"}
+      ]
+    },
+    {
+      "achievement": "ObtainArtifactSingleMonsterType",
+      "tip": {"fr": "Il faut entrer un code de neuf symboles, puis gagner l'épreuve. L'effet de l'artefact y est déjà actif : une seule espèce de monstre par étape.", "en": "Enter a code of nine symbols, then win the trial. The artifact's effect is already active there: a single kind of monster per stage."},
+      "spoiler": {"fr": "Le code s'entre au générateur tout en bas de Sky Meadow, la cinquième étape. Ligne par ligne : cercle, triangle, triangle / losange, cercle, triangle / losange, losange, cercle.", "en": "The code goes into the generator at the bottom of Sky Meadow, the fifth stage. Line by line: circle, triangle, triangle / diamond, circle, triangle / diamond, diamond, circle."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/risk-of-rain-2-guide-how-to-unlock-alternate-skills-and-all-artifact-codes"},
+        {"name": "BisectHosting", "url": "https://www.bisecthosting.com/blog/risk-of-rain-2-artifact-codes-effects-location-terminal-teleporter"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/risk-of-rain-2/how-to-get-artifacts-in-risk-of-rain-2"}
+      ]
+    },
+    {
+      "achievement": "ObtainArtifactSwarms",
+      "tip": {"fr": "Il faut entrer un code de neuf symboles, puis gagner l'épreuve. L'effet de l'artefact y est déjà actif : les monstres sont deux fois plus nombreux, avec deux fois moins de santé.", "en": "Enter a code of nine symbols, then win the trial. The artifact's effect is already active there: twice as many monsters, each with half the health."},
+      "spoiler": {"fr": "Le code s'entre au générateur tout en bas de Sky Meadow, la cinquième étape. Ligne par ligne : cercle, cercle, triangle / triangle, losange, triangle / triangle, cercle, cercle.", "en": "The code goes into the generator at the bottom of Sky Meadow, the fifth stage. Line by line: circle, circle, triangle / triangle, diamond, triangle / triangle, circle, circle."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/risk-of-rain-2-guide-how-to-unlock-alternate-skills-and-all-artifact-codes"},
+        {"name": "BisectHosting", "url": "https://www.bisecthosting.com/blog/risk-of-rain-2-artifact-codes-effects-location-terminal-teleporter"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/risk-of-rain-2/how-to-get-artifacts-in-risk-of-rain-2"}
+      ]
+    },
+    {
+      "achievement": "ObtainArtifactTeamDeath",
+      "tip": {"fr": "Il faut entrer un code de neuf symboles, puis gagner l'épreuve. L'effet de l'artefact y est déjà actif : si une seule personne meurt, toute l'équipe meurt ; en solo, ça ne change rien.", "en": "Enter a code of nine symbols, then win the trial. The artifact's effect is already active there: if one player dies, the whole team dies; alone, it changes nothing."},
+      "spoiler": {"fr": "Le code s'entre au générateur tout en bas de Sky Meadow, la cinquième étape. Ligne par ligne : cercle, cercle, cercle / carré, triangle, carré / cercle, triangle, cercle.", "en": "The code goes into the generator at the bottom of Sky Meadow, the fifth stage. Line by line: circle, circle, circle / square, triangle, square / circle, triangle, circle."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/risk-of-rain-2-guide-how-to-unlock-alternate-skills-and-all-artifact-codes"},
+        {"name": "BisectHosting", "url": "https://www.bisecthosting.com/blog/risk-of-rain-2-artifact-codes-effects-location-terminal-teleporter"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/risk-of-rain-2/how-to-get-artifacts-in-risk-of-rain-2"}
+      ]
+    },
+    {
+      "achievement": "ObtainArtifactWeakAssKnees",
+      "tip": {"fr": "Il faut entrer un code de neuf symboles, puis gagner l'épreuve. L'effet de l'artefact y est déjà actif : les chutes font deux fois plus mal et peuvent tuer.", "en": "Enter a code of nine symbols, then win the trial. The artifact's effect is already active there: falls hurt twice as much and can kill."},
+      "spoiler": {"fr": "Le code s'entre au générateur tout en bas de Sky Meadow, la cinquième étape. Ligne par ligne : cercle, cercle, cercle / triangle, cercle, triangle / triangle, triangle, triangle.", "en": "The code goes into the generator at the bottom of Sky Meadow, the fifth stage. Line by line: circle, circle, circle / triangle, circle, triangle / triangle, triangle, triangle."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/risk-of-rain-2-guide-how-to-unlock-alternate-skills-and-all-artifact-codes"},
+        {"name": "BisectHosting", "url": "https://www.bisecthosting.com/blog/risk-of-rain-2-artifact-codes-effects-location-terminal-teleporter"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/risk-of-rain-2/how-to-get-artifacts-in-risk-of-rain-2"}
+      ]
+    },
+    {
+      "achievement": "ObtainArtifactWispOnDeath",
+      "tip": {"fr": "Il faut entrer un code de neuf symboles, puis gagner l'épreuve. L'effet de l'artefact y est déjà actif : un feu follet sort de chaque monstre vaincu.", "en": "Enter a code of nine symbols, then win the trial. The artifact's effect is already active there: a wisp comes out of every slain monster."},
+      "spoiler": {"fr": "Le code s'entre au générateur tout en bas de Sky Meadow, la cinquième étape. Ligne par ligne : cercle, carré, cercle / cercle, losange, cercle / carré, losange, carré.", "en": "The code goes into the generator at the bottom of Sky Meadow, the fifth stage. Line by line: circle, square, circle / circle, diamond, circle / square, diamond, square."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/risk-of-rain-2-guide-how-to-unlock-alternate-skills-and-all-artifact-codes"},
+        {"name": "BisectHosting", "url": "https://www.bisecthosting.com/blog/risk-of-rain-2-artifact-codes-effects-location-terminal-teleporter"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/risk-of-rain-2/how-to-get-artifacts-in-risk-of-rain-2"}
+      ]
+    },
+    {
+      "achievement": "RepeatFirstTeleporter",
+      "tip": {"fr": "Pas besoin d'aller loin : seul le premier téléporteur compte, cinq fois au total sur toutes tes parties. Débloque MUL-T.", "en": "No need to go far: only the first teleporter counts, five times in total across all your runs. Unlocks MUL-T."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/risk-of-rain-2-guide-how-to-unlock-all-survivors-and-best-items"},
+        {"name": "Player Assist", "url": "https://playerassist.com/risk-rain-2-unlock-characters/"}
+      ]
+    },
+    {
+      "achievement": "RescueTreebot",
+      "tip": {"fr": "Prends la pile à l'arrière de ta capsule dès la première étape. Si ta santé passe sous 50 %, elle explose et te tue : joue prudemment jusqu'au robot. Débloque REX.", "en": "Take the Fuel Array from the back of your pod on the very first stage. If your health drops below 50%, it explodes and kills you, so play safe until you reach the robot. Unlocks REX."},
+      "spoiler": {"fr": "Le robot est dans Abyssal Depths, une des quatrièmes étapes possibles.", "en": "The robot is in Abyssal Depths, one of the possible fourth stages."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/risk-of-rain-2-guide-how-to-unlock-all-survivors-and-best-items"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/risk-of-rain-2/how-to-unlock-rex-in-risk-of-rain-2"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/risk-of-rain-2/how-to-unlock-characters-in-risk-of-rain-2"}
+      ]
+    },
+    {
+      "achievement": "CompleteVoidEnding",
+      "tip": {"fr": "Le plus simple est souvent le mode Simulacrum, dans les modes alternatifs : 50 vagues à tenir. Il faut l'extension Survivors of the Void.", "en": "The Simulacrum mode, in the alternate game modes, is often the easier route: 50 waves to survive. You need the Survivors of the Void expansion."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/291300/article/risk-of-rain-2-survivors-of-the-void-dlc-how-to-unlock-the-void-fiend-survivor/"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/risk-of-rain-2/how-to-get-the-void-fiend-in-risk-of-rain-2"}
+      ]
+    }
+  ]
+}

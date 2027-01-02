@@ -1,0 +1,147 @@
+{
+  "appid": 1621690,
+  "game": "Core Keeper",
+  "checked": "2027-01-02",
+  "hidden": {
+    "DefeatGlurch": {"fr": "Une rencontre vaseuse", "en": "A Slimey Encounter"},
+    "DefeatGhorm": {"fr": "Adieu, parasites", "en": "Bugging Out"},
+    "DefeatHivemother": {"fr": "Regarde où tu mets les pieds", "en": "Watch Your Step"},
+    "DefeatAzeos": {"fr": "Venu du ciel !", "en": "From the Skies!"},
+    "DefeatMalugaz": {"fr": "Tu es un sorcier", "en": "You're a Wizard"},
+    "DefeatIvy": {"fr": "Personnalité toxique", "en": "Toxic Personality"},
+    "DefeatOmoroth": {"fr": "Venu des profondeurs !", "en": "From the Depths!"},
+    "DefeatMorpha": {"fr": "L'eau, ça glisse", "en": "Slippery When Wet"},
+    "DefeatRaAkar": {"fr": "Le désert à perte de vue", "en": "Just Deserts"},
+    "DefeatIgneous": {"fr": "Chauffé à blanc", "en": "Burning Through"},
+    "DefeatKingSlime": {"fr": "Shinobi insaisissable", "en": "Slippery Shinobi"},
+    "ObtainTheOracleDeck": {"fr": "Le cœur des cartes", "en": "The Heart of the Cards"},
+    "ObtainRuneSong": {"fr": "Le chant runique", "en": "The Rune Song"},
+    "ObtainPhantomSpark": {"fr": "L'étincelle de fantôme", "en": "The Phantom Spark"},
+    "ObtainSoulSeeker": {"fr": "Le chercheur d'âmes", "en": "The Soul Seeker"},
+    "CatchStarlightNautilus": {"fr": "Fossile légendaire", "en": "Legendary Fossil"},
+    "GainOver200MovementSpeed": {"fr": "À toute allure", "en": "In a Rush"},
+    "SitOnCavelingToiletWithACrown": {"fr": "Un trône digne d'un roi", "en": "A Throne Fit for a King"},
+    "KeyArtCharacter": {"fr": "Syndrome de l'imposteur", "en": "Impersonator Syndrome"},
+    "DefeatAtlanteanWorm": {"fr": "Thalassophobie", "en": "Thalassophobia"},
+    "DefeatDruidra": {"fr": "Chant des forêts", "en": "Song of the Woods"},
+    "DefeatCrydra": {"fr": "Hurlement de la mer", "en": "Howl of the Sea"},
+    "DefeatPyrdra": {"fr": "Rugissement des flammes", "en": "Roar of the Flames"},
+    "DefeatCoreCommander": {"fr": "Visiteur d’un monde moribond", "en": "Visitor From A Dying World"},
+    "DefeatUrschleim": {"fr": "Béhémoth cambrien", "en": "Cambrian Behemoth"},
+    "ObtainStormbringer": {"fr": "Jongleur des légendes", "en": "Wielder of Legends"},
+    "DefeatNimruza": {"fr": "Symphonie réduite au silence", "en": "Silence the Symphony"},
+    "DefeatOblidra": {"fr": "Appel du néant", "en": "Whisper of the Void"},
+    "DefeatSahabar": {"fr": "Prophétie calculée", "en": "Calculated Prophecy"},
+    "ObtainCredenceOfRuin": {"fr": "La croyance de la ruine", "en": "The Credence of Ruin"},
+    "ObtainTitanBreath": {"fr": "Le souffle du titan", "en": "The Titan Breath"},
+    "ObtainLegendaryScepter": {"fr": "Le Cœur voilé", "en": "The Veil Crux"}
+  },
+  "tips": [
+    {
+      "achievement": "DefeatGlurch",
+      "tip": {"fr": "Un plat qui augmente la vitesse aide beaucoup : prépares-en plusieurs avant le combat.", "en": "A dish that raises your speed helps a lot: cook several before the fight."},
+      "spoiler": {"fr": "Creuse depuis le Noyau dans une direction, puis une autre, jusqu'à entendre des coups sourds : ils mènent à Glurch. Agrandis sa salle avant d'attaquer.", "en": "Dig out from the Core in one direction, then another, until you hear thumping: it leads to Glurch. Widen its room before you attack."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/core-keeper-advanced-tips-faq-and-progression-guide.html"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/core-keeper/core-keeper-glurch-boss-fight-guide"}
+      ]
+    },
+    {
+      "achievement": "DefeatGhorm",
+      "tip": {"fr": "Un plat de vitesse est presque obligatoire : garde l'effet actif pendant tout le combat.", "en": "A speed dish is close to mandatory: keep the effect active for the whole fight."},
+      "spoiler": {"fr": "Ghorm tourne en rond autour du biome de départ, dans un grand tunnel de bave. Attends son passage, puis tire sans le lâcher : blessé, il s'arrête et te charge.", "en": "Ghorm circles the starting biome in a large slimy tunnel. Wait for it to come by, then keep shooting: once hurt, it stops and charges you."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/core-keeper-advanced-tips-faq-and-progression-guide.html"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/core-keeper/core-keeper-ghorm-boss-fight-guide"}
+      ]
+    },
+    {
+      "achievement": "DefeatHivemother",
+      "tip": {"fr": "Ce combat ne commence que quand tu frappes : prends le temps de préparer le terrain.", "en": "This fight only starts when you hit first, so take the time to prepare the ground."},
+      "spoiler": {"fr": "La Reine de la ruche ne bouge pas, mais appelle des larves. Avec une pioche en fer et les anneaux de minage, mine des murs de ruche et bouche leurs points d'apparition.", "en": "The Hive Mother does not move, but it calls larvae. With an iron pickaxe and the mining rings, mine hive walls and block the spots where they appear."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/core-keeper-advanced-tips-faq-and-progression-guide.html"},
+        {"name": "BisectHosting", "url": "https://www.bisecthosting.com/blog/core-keeper-bosses-list-locations-ghorm-raakar-slime-morpha"}
+      ]
+    },
+    {
+      "achievement": "DefeatAzeos",
+      "tip": {"fr": "Il faut avoir battu les trois premiers grands boss, puis ouvrir le grand mur.", "en": "You need to have beaten the first three main bosses, then opened the great wall."},
+      "spoiler": {"fr": "Fabrique la capsule à hologramme à la statue de la Reine de la ruche. L'hologramme te fait un détecteur et l'objet d'invocation. Pendant le combat, casse vite les cristaux bleus.", "en": "Craft the hologram pod at the Hive Mother statue. The hologram makes you a scanner and the summoning item. During the fight, break the blue crystals quickly."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/core-keeper-advanced-tips-faq-and-progression-guide.html"},
+        {"name": "BisectHosting", "url": "https://www.bisecthosting.com/blog/core-keeper-bosses-list-locations-ghorm-raakar-slime-morpha"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/core-keeper/core-keeper-azeos-boss-fight-guide"}
+      ]
+    },
+    {
+      "achievement": "DefeatMalugaz",
+      "tip": {"fr": "Boss facultatif, à invoquer toi-même avec un objet.", "en": "An optional boss you summon yourself with an item."},
+      "spoiler": {"fr": "Trouve la salle du trône dans les Forgotten Ruins, une région de pierre, et pose au centre un crâne de chaman corrompu. Le combat a deux phases : il revient une fois sa barre de vie vidée.", "en": "Find the Throne Room in the Forgotten Ruins, a stone region, and place a Skull of the Corrupted Shaman in the middle. The fight has two phases: it comes back once its health bar is empty."},
+      "sources": [
+        {"name": "BisectHosting", "url": "https://www.bisecthosting.com/blog/core-keeper-bosses-list-locations-ghorm-raakar-slime-morpha"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/core-keeper/how-to-find-the-throne-room-core-keeper"}
+      ]
+    },
+    {
+      "achievement": "DefeatIvy",
+      "tip": {"fr": "Ce boss est facultatif et aucun détecteur ne l'indique : il se trouve à l'oreille.", "en": "This boss is optional and no scanner shows it: you find it by ear."},
+      "spoiler": {"fr": "Ivy vit dans la même région qu'Azeos, derrière le grand mur. Suis les coups sourds de ses bonds, comme pour Glurch.", "en": "Ivy lives in the same region as Azeos, beyond the great wall. Follow the thumping of its jumps, as with Glurch."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/core-keeper-advanced-tips-faq-and-progression-guide.html"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/core-keeper/core-keeper-ivy-boss-fight-guide"}
+      ]
+    },
+    {
+      "achievement": "DefeatOmoroth",
+      "tip": {"fr": "Boss à invoquer avec un objet particulier. Prépare aussi un bateau rapide.", "en": "A boss you summon with a special item. Bring a fast boat too."},
+      "spoiler": {"fr": "Dans la Sunken Sea, utilise l'Expert Lure dans un des grands tourbillons de son repaire. Élimine ses tentacules pour mieux circuler et garde tes distances.", "en": "In the Sunken Sea, use the Expert Lure in one of the large whirlpools in its lair. Kill its tentacles to move more freely and keep your distance."},
+      "sources": [
+        {"name": "BisectHosting", "url": "https://www.bisecthosting.com/blog/core-keeper-bosses-list-locations-ghorm-raakar-slime-morpha"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/core-keeper/core-keeper-omoroth-boss-fight-guide"}
+      ]
+    },
+    {
+      "achievement": "DefeatMorpha",
+      "tip": {"fr": "Boss facultatif, du même genre que les autres grandes masses gluantes : il bondit sur toi.", "en": "An optional boss, much like the other giant slimes: it jumps at you."},
+      "spoiler": {"fr": "Morpha vit dans la Sunken Sea, la même région qu'Omoroth. Combats à distance et ne reste jamais au même endroit.", "en": "Morpha lives in the Sunken Sea, the same region as Omoroth. Fight from range and never stay in one spot."},
+      "sources": [
+        {"name": "BisectHosting", "url": "https://www.bisecthosting.com/blog/core-keeper-bosses-list-locations-ghorm-raakar-slime-morpha"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/core-keeper/core-keeper-morpha-boss-fight-guide"}
+      ]
+    },
+    {
+      "achievement": "DefeatIgneous",
+      "tip": {"fr": "Boss facultatif. Quand l'écran tremble, tu es près de lui.", "en": "An optional boss. When the screen shakes, you are close to it."},
+      "spoiler": {"fr": "Cherche Igneous dans la Molten Quarry et laisse les secousses te guider. Il bondit partout : ne t'arrête pas et reste à distance.", "en": "Look for Igneous in the Molten Quarry and let the tremors guide you. It jumps around, so keep moving and stay at range."},
+      "sources": [
+        {"name": "BisectHosting", "url": "https://www.bisecthosting.com/blog/core-keeper-bosses-list-locations-ghorm-raakar-slime-morpha"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/core-keeper/core-keeper-igneous-boss-fight-guide"}
+      ]
+    },
+    {
+      "achievement": "MaxedOutVitality",
+      "tip": {"fr": "Cette habileté monte quand tu élimines des ennemis, pas quand tu prends des coups.", "en": "This skill goes up when you kill enemies, not when you take damage."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/core-keeper-advanced-tips-faq-and-progression-guide.html"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/core-keeper/core-keeper-skills-guide"}
+      ]
+    },
+    {
+      "achievement": "EquipRingOfRockAndStone",
+      "tip": {"fr": "Deux anneaux à trouver, un par région : l'anneau de pierre dans le biome de départ, l'anneau de roche dans les ruines de pierre. Portés ensemble, ils augmentent beaucoup les dégâts de minage.", "en": "Two rings to find, one per region: the Ring of Stone in the starting biome, the Ring of Rock in the stone ruins. Worn together, they greatly raise mining damage."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/core-keeper-advanced-tips-faq-and-progression-guide.html"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/core-keeper/core-keeper-dirt-biome-guide"}
+      ]
+    },
+    {
+      "achievement": "FirstPet",
+      "tip": {"fr": "Pose l'œuf dans un incubateur, fabriqué à l'établi en cuivre avec 8 lingots de cuivre et 8 morceaux de verre. Il lui faut du courant et 30 minutes réelles.", "en": "Put the egg in an incubator, crafted at the copper workbench with 8 copper bars and 8 glass pieces. It needs power and 30 real-time minutes."},
+      "sources": [
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/core-keeper/core-keeper-how-to-hatch-eggs"},
+        {"name": "BisectHosting", "url": "https://www.bisecthosting.com/blog/core-keeper-pet-tier-list-stats-talents-how-to-get"}
+      ]
+    }
+  ]
+}
