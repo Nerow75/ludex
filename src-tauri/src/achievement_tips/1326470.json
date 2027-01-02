@@ -1,7 +1,7 @@
 {
   "appid": 1326470,
   "game": "Sons Of The Forest",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "ACH_THIS_CANT_BE_HEALTHY": {"fr": "THIS CAN’T BE HEALTHY", "en": "THIS CAN’T BE HEALTHY"},
     "ACH_WEAR_TECH_ARMOR": {"fr": "DYNAMO", "en": "DYNAMO"},
@@ -43,11 +43,102 @@
       ]
     },
     {
+      "achievement": "ACH_OWN_ALL_CLOTHING",
+      "tip": {"fr": "Les tenues se trouvent en explorant l'île, dans les bunkers comme sur les plages.", "en": "Outfits are found by exploring the island, in bunkers as well as on beaches."},
+      "spoiler": {"fr": "Le smoking est dans le bunker où se trouve la carte de maintenance. La tenue de camouflage est sur une plage tout au nord, près d'un canoë ou d'un kayak échoué.", "en": "The tuxedo is in the bunker that holds the maintenance keycard. The camouflage suit is on a beach in the far north, near a stranded canoe or kayak."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-sons-of-the-forest-item-locations/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sons-of-the-forest-guide-where-to-find-3d-printers"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/444983/article/sons-of-the-forest-whats-up-with-the-mysterious-woman/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/camouflage-suit-sons-of-the-forest/"}
+      ]
+    },
+    {
+      "achievement": "ACH_STRUCTURE_50_LOGS",
+      "tip": {"fr": "Confie les rondins à Kelvin : il coupe et rassemble le bois pendant que tu construis.", "en": "Leave the logs to Kelvin: he cuts and gathers the wood while you build."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/447363/article/sons-of-the-forest-how-to-use-kelvin-effectively-best-commands-for-infinite-food-logs-more/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/build-walls-sons-of-the-forest/"}
+      ]
+    },
+    {
+      "achievement": "ACH_STRUCTURE_100_LOGS",
+      "tip": {"fr": "Confie les rondins à Kelvin : il coupe et rassemble le bois pendant que tu construis.", "en": "Leave the logs to Kelvin: he cuts and gathers the wood while you build."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/447363/article/sons-of-the-forest-how-to-use-kelvin-effectively-best-commands-for-infinite-food-logs-more/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/build-walls-sons-of-the-forest/"}
+      ]
+    },
+    {
+      "achievement": "ACH_STRUCTURE_500_LOGS",
+      "tip": {"fr": "Confie les rondins à Kelvin : il coupe et rassemble le bois pendant que tu construis.", "en": "Leave the logs to Kelvin: he cuts and gathers the wood while you build."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/447363/article/sons-of-the-forest-how-to-use-kelvin-effectively-best-commands-for-infinite-food-logs-more/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/build-walls-sons-of-the-forest/"}
+      ]
+    },
+    {
+      "achievement": "ACH_STRUCTURE_1000_LOGS",
+      "tip": {"fr": "Confie les rondins à Kelvin : il coupe et rassemble le bois pendant que tu construis.", "en": "Leave the logs to Kelvin: he cuts and gathers the wood while you build."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/447363/article/sons-of-the-forest-how-to-use-kelvin-effectively-best-commands-for-infinite-food-logs-more/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/build-walls-sons-of-the-forest/"}
+      ]
+    },
+    {
+      "achievement": "ACH_KILL_SLUGGIE",
+      "tip": {"fr": "Les coups ne lui font rien : il faut une bombe à retardement. Il bouche souvent un passage dans les grottes.", "en": "Hitting it does nothing: you need a time bomb. It often blocks a passage in the caves."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/kill-sluggy-sons-of-the-forest/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sons-of-the-forest-full-walkthrough"}
+      ]
+    },
+    {
       "achievement": "ACH_VIRGINIA_GPS",
       "tip": {"fr": "Il faut d'abord qu'elle te laisse approcher. Ouvre ensuite son inventaire et donne-lui un localisateur en trop : tu la verras sur ta carte.", "en": "She must let you come close first. Then open her inventory and give her a spare locator: you will see her on your map."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/444983/article/sons-of-the-forest-whats-up-with-the-mysterious-woman/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/virginia-disappeared-sons-of-the-forest/"}
+      ]
+    },
+    {
+      "achievement": "ACH_EAT_RAW_FISH",
+      "tip": {"fr": "Demande à Kelvin de pêcher pour toi, puis mange le poisson sans le cuire.", "en": "Ask Kelvin to catch fish for you, then eat it without cooking it."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/447345/article/sons-of-the-forest-18-things-i-wish-id-known-before-i-started/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/catch-fish-sons-of-the-forest/"}
+      ]
+    },
+    {
+      "achievement": "ACH_DIG_HOLES_100",
+      "tip": {"fr": "Il te faut la pelle. Pour l'atteindre, trouve d'abord le pistolet à corde et le recycleur d'air (en anglais : Rope Gun et Rebreather).", "en": "You need the shovel. To reach it, first find the Rope Gun and the Rebreather."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/444335/article/sons-of-the-forest-how-to-get-the-shovel-rebreather-rope-gun-locations-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sons-of-the-forest-guide-how-to-get-a-shovel"}
+      ]
+    },
+    {
+      "achievement": "ACH_DIG_HOLES_1000",
+      "tip": {"fr": "Il te faut la pelle. Pour l'atteindre, trouve d'abord le pistolet à corde et le recycleur d'air (en anglais : Rope Gun et Rebreather).", "en": "You need the shovel. To reach it, first find the Rope Gun and the Rebreather."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/444335/article/sons-of-the-forest-how-to-get-the-shovel-rebreather-rope-gun-locations-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sons-of-the-forest-guide-how-to-get-a-shovel"}
+      ]
+    },
+    {
+      "achievement": "ACH_KILLED_BY_SHARK",
+      "tip": {"fr": "Sauvegarde, puis nage vers le canot qui flotte au large. Un requin tourne autour.", "en": "Save, then swim out to the raft floating offshore. A shark circles around it."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/444289/article/sons-of-the-forest-how-to-get-a-gun-9mm-pistol-location-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-sons-of-the-forest-item-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACH_PRINT_ALL_ITEMS",
+      "tip": {"fr": "Garde de la résine pour le traîneau : il en demande 1 000 ml, contre 50 à 250 ml pour une flasque, un masque, un grappin, des flèches ou une maille.", "en": "Save resin for the sled: it takes 1,000 ml, against 50 to 250 ml for a flask, a mask, a grappling hook, arrows or a mesh."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/444293/article/sons-of-the-forest-how-to-find-the-3d-printer-unique-crafting-station-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sons-of-the-forest-guide-where-to-find-3d-printers"}
       ]
     },
     {

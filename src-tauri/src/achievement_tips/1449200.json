@@ -50,6 +50,110 @@
   },
   "tips": [
     {
+      "achievement": "001",
+      "tip": {"fr": "Ce Somnium cache cinq yeux. Cherche-les pendant que tu y es : ils comptent pour un autre succès.", "en": "This Somnium hides five eyeballs. Look for them while you are there: they count towards another achievement."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/ai-the-somnium-files-nirvana-initiative-all-eyeball-locations-cornea-collector"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/ai-the-somnium-files-nirvana-initiative-all-eyeballs-locations-ryukis-somnium/"}
+      ]
+    },
+    {
+      "achievement": "002",
+      "tip": {"fr": "Ce Somnium cache cinq yeux. Cherche-les pendant que tu y es : ils comptent pour un autre succès.", "en": "This Somnium hides five eyeballs. Look for them while you are there: they count towards another achievement."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/ai-the-somnium-files-nirvana-initiative-all-eyeball-locations-cornea-collector"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/ai-the-somnium-files-nirvana-initiative-all-eyeballs-locations-chikaras-somnium/"}
+      ]
+    },
+    {
+      "achievement": "003",
+      "tip": {"fr": "Ce Somnium cache cinq yeux. Cherche-les pendant que tu y es : ils comptent pour un autre succès.", "en": "This Somnium hides five eyeballs. Look for them while you are there: they count towards another achievement."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/ai-the-somnium-files-nirvana-initiative-all-eyeball-locations-cornea-collector"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/ai-the-somnium-files-nirvana-initiative-all-eyeballs-locations-tokikos-somnium/"}
+      ]
+    },
+    {
+      "achievement": "004",
+      "tip": {"fr": "Ce Somnium cache cinq yeux. Cherche-les pendant que tu y es : ils comptent pour un autre succès.", "en": "This Somnium hides five eyeballs. Look for them while you are there: they count towards another achievement."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/ai-the-somnium-files-nirvana-initiative-all-eyeball-locations-cornea-collector"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/ai-the-somnium-files-nirvana-initiative-all-eyeballs-locations-komejis-somnium/"}
+      ]
+    },
+    {
+      "achievement": "005",
+      "tip": {"fr": "Ce Somnium cache cinq yeux. Cherche-les pendant que tu y es : ils comptent pour un autre succès.", "en": "This Somnium hides five eyeballs. Look for them while you are there: they count towards another achievement."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/ai-the-somnium-files-nirvana-initiative-all-eyeball-locations-cornea-collector"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/ai-the-somnium-files-nirvana-initiative-all-eyeballs-locations-amames-somnium/"}
+      ]
+    },
+    {
+      "achievement": "006",
+      "tip": {"fr": "Ce Somnium cache cinq yeux. Cherche-les pendant que tu y es : ils comptent pour un autre succès.", "en": "This Somnium hides five eyeballs. Look for them while you are there: they count towards another achievement."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/ai-the-somnium-files-nirvana-initiative-all-eyeball-locations-cornea-collector"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/ai-the-somnium-files-nirvana-initiative-all-eyeballs-locations-shomas-somnium/"}
+      ]
+    },
+    {
+      "achievement": "007",
+      "tip": {"fr": "Ce Somnium cache cinq yeux. Cherche-les pendant que tu y es : ils comptent pour un autre succès.", "en": "This Somnium hides five eyeballs. Look for them while you are there: they count towards another achievement."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/ai-the-somnium-files-nirvana-initiative-all-eyeball-locations-cornea-collector"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/ai-the-somnium-files-nirvana-initiative-all-eyeballs-locations-iriss-somnium/"}
+      ]
+    },
+    {
+      "achievement": "008",
+      "tip": {"fr": "Ce Somnium cache cinq yeux. Cherche-les pendant que tu y es : ils comptent pour un autre succès.", "en": "This Somnium hides five eyeballs. Look for them while you are there: they count towards another achievement."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/ai-the-somnium-files-nirvana-initiative-all-eyeball-locations-cornea-collector"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/ai-the-somnium-files-nirvana-initiative-all-eyeballs-locations-kizunas-somnium/"}
+      ]
+    },
+    {
+      "achievement": "009",
+      "tip": {"fr": "Ce Somnium cache cinq yeux. Cherche-les pendant que tu y es : ils comptent pour un autre succès.", "en": "This Somnium hides five eyeballs. Look for them while you are there: they count towards another achievement."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/ai-the-somnium-files-nirvana-initiative-all-eyeball-locations-cornea-collector"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/ai-the-somnium-files-nirvana-initiative-all-eyeballs-locations-gens-somnium/"}
+      ]
+    },
+    {
+      "achievement": "010",
+      "tip": {"fr": "Ce Somnium cache cinq yeux. Cherche-les pendant que tu y es : ils comptent pour un autre succès.", "en": "This Somnium hides five eyeballs. Look for them while you are there: they count towards another achievement."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/ai-the-somnium-files-nirvana-initiative-all-eyeball-locations-cornea-collector"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/ai-the-somnium-files-nirvana-initiative-all-eyeballs-locations-masked-womans-somnium/"}
+      ]
+    },
+    {
+      "achievement": "011",
+      "tip": {"fr": "Ce Somnium cache cinq yeux. Cherche-les pendant que tu y es : ils comptent pour un autre succès.", "en": "This Somnium hides five eyeballs. Look for them while you are there: they count towards another achievement."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/ai-the-somnium-files-nirvana-initiative-all-eyeball-locations-cornea-collector"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/ai-the-somnium-files-nirvana-initiative-all-eyeballs-locations-tearers-somnium/"}
+      ]
+    },
+    {
+      "achievement": "012",
+      "tip": {"fr": "Ce Somnium cache cinq yeux. Cherche-les pendant que tu y es : ils comptent pour un autre succès.", "en": "This Somnium hides five eyeballs. Look for them while you are there: they count towards another achievement."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/ai-the-somnium-files-nirvana-initiative-all-eyeball-locations-cornea-collector"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/ai-the-somnium-files-nirvana-initiative-all-eyeballs-locations-liens-somnium/"}
+      ]
+    },
+    {
+      "achievement": "013",
+      "tip": {"fr": "Ce Somnium cache cinq yeux. Cherche-les pendant que tu y es : ils comptent pour un autre succès.", "en": "This Somnium hides five eyeballs. Look for them while you are there: they count towards another achievement."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/ai-the-somnium-files-nirvana-initiative-all-eyeball-locations-cornea-collector"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/ai-the-somnium-files-nirvana-initiative-all-eyeballs-locations-amames-somnium-2/"}
+      ]
+    },
+    {
       "achievement": "019",
       "tip": {"fr": "À faire après avoir fini l'histoire. Note bien le nombre que l'épilogue te donne : il change d'un joueur à l'autre.", "en": "Do it after finishing the story. Write down the number the epilogue gives you: it differs from player to player."},
       "spoiler": {"fr": "Dans l'épilogue, va au bureau du président de Naix Japan et note le nombre. Retourne au chapitre 1 de Ryuki, au même bureau, réponds deux fois oui, entre le nombre, traverse le mur au grand symbole, parle à Tokiko et choisis de partager.", "en": "In the epilogue, go to the Naix Japan president's office and write down the number. Go back to Ryuki's chapter 1, same office, answer yes twice, enter the number, walk through the wall with the big symbol, talk to Tokiko and choose to share."},
@@ -147,12 +251,47 @@
       ]
     },
     {
+      "achievement": "036",
+      "tip": {"fr": "Tout se joue dans un seul Somnium, en trois manches. Les dernières questions acceptent n'importe quelle réponse.", "en": "It all happens in a single Somnium, over three rounds. The last questions accept any answer."},
+      "spoiler": {"fr": "Première manche : 9, puis 5, puis G. Deuxième manche : FREEMASONS, CHUPACABRA, SUBLIMINAL. Ensuite, repère les différences avec les miroirs.", "en": "First round: 9, then 5, then G. Second round: FREEMASONS, CHUPACABRA, SUBLIMINAL. Then spot the differences using the mirrors."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/ai-the-somnium-files-nirvana-initiative-trophy-king-trophy-guide-amames-quiz-solution"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/ai-the-somnium-files-nirvana-initiative-quiz-king-clear-all-quizzes-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "037",
+      "tip": {"fr": "Il y a deux œufs à trouver. Après chacun, marche un moment jusqu'à ce qu'il éclose.", "en": "There are two eggs to find. After each one, walk around for a while until it hatches."},
+      "spoiler": {"fr": "Le premier est dans un buisson près du mur extérieur, le second dans un buisson à droite du grand écran.", "en": "The first is in a bush by the outer wall, the second in a bush to the right of the big screen."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/ai-the-somnium-files-nirvana-initiative-kusemon-master-trophy-guide"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/ai-the-somnium-files-nirvana-initiative-kusemon-master-hatch-bear-trophy-achievement-guide/"}
+      ]
+    },
+    {
       "achievement": "038",
       "tip": {"fr": "Tout se passe autour du réfrigérateur, dans le Somnium de Shoma.", "en": "It all happens around the refrigerator, in Shoma's Somnium."},
       "spoiler": {"fr": "Examine le réfrigérateur et choisis de le soulever. Va ensuite à la marmite juste à côté et fais-la chauffer.", "en": "Examine the refrigerator and choose to lift it. Then go to the pot right next to it and heat it up."},
       "sources": [
         {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/ai-the-somnium-files-nirvana-initiative-a-do-roo-ster-cursed-by-adorooster-trophy-achievement-guide/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/ai-the-somnium-files-nirvana-initiative-adorooster-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "043",
+      "tip": {"fr": "Lis le magazine déchiré, puis appuie tout de suite sur les directions affichées dans le dialogue. Ne passe surtout pas ce dialogue.", "en": "Read the torn magazine, then press the directions shown in the dialogue right away. Do not skip that dialogue."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/ai-the-somnium-files-nirvana-initiative-hanakos-nightmare-bad-end-trophy-guide"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/ai-the-somnium-files-nirvana-initiative-hanakos-nightmare-bad-end-dark-dreams-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "048",
+      "tip": {"fr": "Cette cabine se trouve dans le menu Bonus, une fois la fin secrète vue.", "en": "This cabin is in the Bonus menu, once you have seen the secret ending."},
+      "spoiler": {"fr": "Prends la clé dans la marmite et celle du miroir. Mallette rouge : 7485. Mallette bleue : 0263. Porte 5 : 761.", "en": "Take the key in the pot and the one at the mirror. Red briefcase: 7485. Blue briefcase: 0263. Door 5: 761."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/ai-the-somnium-files-nirvana-initiative-you-found-it-trophy-guide-3rd-class-cabin-walkthrough"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/ai-the-somnium-files-nirvana-initiative-you-found-it-clear-the-3rd-class-cabin-trophy-achievement-guide/"}
       ]
     }
   ]

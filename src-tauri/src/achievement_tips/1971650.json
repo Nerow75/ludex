@@ -15,6 +15,30 @@
   },
   "tips": [
     {
+      "achievement": "FIRST_FULL_BOOST_ATTACK",
+      "tip": {"fr": "Une action peut recevoir jusqu'à trois points à la fois. Laisse-les s'accumuler, puis dépense-les tous d'un coup.", "en": "An action can take up to three points at once. Let them build up, then spend them all in one go."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/02/octopath-traveler-ii-walkthrough_53.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/451179/article/octopath-traveler-2-4-incredibly-powerful-traveler-synergies-you-need-to-know-tips-tricks/"}
+      ]
+    },
+    {
+      "achievement": "FIRST_LINER_SHIP",
+      "tip": {"fr": "Le ferry se prend dans un port. Celui de New Delsta mène à deux autres ports.", "en": "You board the ferry at a port. The one at New Delsta leads to two other ports."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/octopath-traveler-2-how-to-cross-the-sea/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/02/octopath-traveler-ii-walkthrough_9.html"}
+      ]
+    },
+    {
+      "achievement": "JOINED_PLAYER_CHARACTER",
+      "tip": {"fr": "Ils ne sont pas tous sur la même terre : il faut prendre le ferry pour aller chercher les autres.", "en": "They are not all on the same land: you have to take the ferry to fetch the others."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/octopath-traveler-2-how-to-cross-the-sea/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/02/octopath-traveler-ii-walkthrough_9.html"}
+      ]
+    },
+    {
       "achievement": "CLEAR_ODO_KEN_COUPLE_STORY",
       "tip": {"fr": "Une histoire facultative, en deux parties.", "en": "An optional story, in two parts."},
       "spoiler": {"fr": "La première s'ouvre quand Agnéa et Hikari ont tous deux fini leur chapitre 2. La seconde demande d'avoir terminé leurs deux histoires.", "en": "The first opens once Agnea and Hikari have both finished their Chapter 2. The second requires both of their stories to be complete."},
@@ -109,6 +133,35 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/450449/article/octopath-traveler-2-how-to-get-all-battle-tested-gear-ultimate-weapons-shield-locations-guide/"},
         {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/03/octopath-traveler-ii-walkthrough-area_22.html"}
+      ]
+    },
+    {
+      "achievement": "INFORMATION_FIELD_COMMAND_SUCCESS_100",
+      "tip": {"fr": "Quatre personnages savent le faire : Castti et Osvald le jour, Hikari et Temenos la nuit.", "en": "Four characters can do it: Castti and Osvald by day, Hikari and Temenos by night."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/octopath-traveler-vs-octopath-traveler-2-what-are-the-differences/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/451649/article/octopath-traveller-2-how-to-fight-the-secret-super-boss-unlocking-island-guide/"}
+      ]
+    },
+    {
+      "achievement": "FOLLOWING_NPC_4_PERSON",
+      "tip": {"fr": "Chacun de tes personnages n'emmène qu'une personne à la fois : compose ton équipe pour cela.", "en": "Each of your characters can only bring one person along: build your party for it."},
+      "spoiler": {"fr": "Il te faut Agnéa et Temenos, qui recrutent le jour, puis Partitio et Ochette, qui recrutent la nuit.", "en": "You need Agnea and Temenos, who recruit by day, then Partitio and Ochette, who recruit by night."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/octopath-traveler-vs-octopath-traveler-2-what-are-the-differences/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/03/octopath-traveler-ii-walkthrough_33.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/451629/article/octopath-traveller-2-how-to-hire-alrond-best-npc-summon-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/02/octopath-traveler-ii-walkthrough_21.html"}
+      ]
+    },
+    {
+      "achievement": "STUN_NPC",
+      "tip": {"fr": "La nuit s'y prête bien : deux personnages ont alors l'action qu'il faut.", "en": "Night is a good time for it: two characters then have the right action."},
+      "spoiler": {"fr": "Throné assomme les gens la nuit, Castti les endort avec le bon remède.", "en": "Throné knocks people out at night, Castti puts them to sleep with the right medicine."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/octopath-traveler-vs-octopath-traveler-2-what-are-the-differences/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/02/octopath-traveler-ii-walkthrough_27.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/02/octopath-traveler-ii-walkthrough.html"}
       ]
     }
   ]

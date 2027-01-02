@@ -46,6 +46,30 @@
       ]
     },
     {
+      "achievement": "ACH_006",
+      "tip": {"fr": "Boss de l'histoire, dans la première grande région.", "en": "Story boss, in the first big region."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/nioh-3-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/nioh-3-guide-all-81-bosses-and-how-to-beat-them"}
+      ]
+    },
+    {
+      "achievement": "ACH_007",
+      "tip": {"fr": "Boss de l'histoire, dans la deuxième grande région.", "en": "Story boss, in the second big region."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/nioh-3-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/nioh-3-guide-all-81-bosses-and-how-to-beat-them"}
+      ]
+    },
+    {
+      "achievement": "ACH_010",
+      "tip": {"fr": "Le dernier boss de l'histoire.", "en": "The last boss of the story."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/nioh-3-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/nioh-3-guide-all-81-bosses-and-how-to-beat-them"}
+      ]
+    },
+    {
       "achievement": "ACH_011",
       "tip": {"fr": "Vient avec la fin de l'histoire.", "en": "Comes with the end of the story."},
       "sources": [
@@ -164,6 +188,14 @@
       ]
     },
     {
+      "achievement": "ACH_031",
+      "tip": {"fr": "Ce sont de petits bassins cachés. En sortir te donne un léger soin pendant un moment.", "en": "These are small hidden pools. Getting out gives you a light healing effect for a while."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/nioh-3-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/nioh-3-all-hot-springs-locations"}
+      ]
+    },
+    {
       "achievement": "ACH_032",
       "tip": {"fr": "Rien de ratable : tu peux toujours revenir finir plus tard.", "en": "Nothing you can miss: you can always come back and finish later."},
       "sources": [
@@ -231,6 +263,33 @@
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/nioh-3-all-lesser-crucible-locations"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-lesser-crucible-locations-nioh-3/"},
         {"name": "AllThings.How", "url": "https://allthings.how/every-nioh-3-trophy-and-achievement-full-list-with-unlock-conditions/"}
+      ]
+    },
+    {
+      "achievement": "ACH_041",
+      "tip": {"fr": "Ce boss se trouve dans la région de 1572.", "en": "This boss is in the 1572 region."},
+      "spoiler": {"fr": "Il t'attend à Iinoya.", "en": "It is waiting at Iinoya."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/nioh-3-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/nioh-3-guide-all-81-bosses-and-how-to-beat-them"}
+      ]
+    },
+    {
+      "achievement": "ACH_042",
+      "tip": {"fr": "Ce boss se trouve dans la région de 1190.", "en": "This boss is in the 1190 region."},
+      "spoiler": {"fr": "Il t'attend à Hachijo.", "en": "It is waiting at Hachijo."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/nioh-3-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/nioh-3-guide-all-81-bosses-and-how-to-beat-them"}
+      ]
+    },
+    {
+      "achievement": "ACH_043",
+      "tip": {"fr": "Ce boss se trouve dans la région de 1864.", "en": "This boss is in the 1864 region."},
+      "spoiler": {"fr": "Il t'attend au château de Nijo.", "en": "It is waiting at Nijo Castle."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/nioh-3-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/nioh-3-guide-all-81-bosses-and-how-to-beat-them"}
       ]
     },
     {
