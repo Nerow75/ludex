@@ -1,0 +1,80 @@
+{
+  "appid": 2194660,
+  "game": "Criminal Expert",
+  "checked": "2027-01-02",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_2",
+      "tip": {"fr": "Trois fouilles à réussir. Chaque appartement demande trois preuves qui vont ensemble, la ferme les demande toutes.", "en": "Three searches to get right. Each apartment needs three pieces of evidence that go together, the farm needs all of them."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/criminal-expert-100-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/criminalexpert.aspx"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_3",
+      "tip": {"fr": "Puzzle à glissières : la case vide est en haut à gauche une fois l'image finie. Il faut finir en moins de 10 minutes pour Egghead, 5 pour Mastermind.", "en": "Sliding puzzle: the empty square is at the top left in the finished picture. Finish in under 10 minutes for Egghead, 5 for Mastermind."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/criminal-expert-100-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/criminalexpert.aspx"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_4",
+      "tip": {"fr": "Le plus rapide : pendant l'interrogatoire de Justyna, choisis encore et encore la réponse qui le reporte au lendemain, jusqu'à la fin du temps.", "en": "The fastest way: during Justyna's interrogation, keep picking the answer that puts it off until the next day, until time runs out."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/criminal-expert-100-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/criminalexpert.aspx"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_5",
+      "tip": {"fr": "Dès le début, cherche la plaque DL 91781 dans la base de données des véhicules, sur l'ordinateur.", "en": "Right at the start, look up the plate DL 91781 in the vehicle database on the computer."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/criminal-expert-100-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/criminalexpert.aspx"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_6",
+      "tip": {"fr": "Pendant son interrogatoire, réponds que tu n'achèteras pas son logiciel : il est reporté au lendemain. Recommence. Chaque report coûte beaucoup de temps d'enquête.", "en": "During her interrogation, answer that you won't buy her software: it is put off until the next day. Do it again. Each delay costs a lot of investigation time."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/criminal-expert-100-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/criminalexpert.aspx"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_8",
+      "tip": {"fr": "Joue au solitaire sur l'ordinateur juste après la scène d'ouverture.", "en": "Play the solitaire on the computer right after the opening scene."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/criminal-expert-100-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/criminalexpert.aspx"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_9",
+      "tip": {"fr": "Puzzle à glissières : la case vide est en haut à gauche une fois l'image finie. Il faut finir en moins de 10 minutes pour Egghead, 5 pour Mastermind.", "en": "Sliding puzzle: the empty square is at the top left in the finished picture. Finish in under 10 minutes for Egghead, 5 for Mastermind."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/criminal-expert-100-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/criminalexpert.aspx"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_10",
+      "tip": {"fr": "Femme, 36-39 ans, cheveux bruns, 160-165 cm, Legnica, disparue depuis 26 à 29 ans.", "en": "Female, 36-39, brown hair, 160-165 cm, Legnica, missing for 26 to 29 years."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/criminal-expert-100-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/criminalexpert.aspx"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_11",
+      "tip": {"fr": "Trois paires sûres : les cheveux de poupée avec l'ADN de Marianna Osiecka, le couteau avec celui de Romuald et le sang avec celui de Justyna.", "en": "Three safe pairs: the doll hair with Marianna Osiecka's DNA, the knife with Romuald's and the blood with Justyna's."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/criminal-expert-100-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/criminalexpert.aspx"}
+      ]
+    }
+  ]
+}

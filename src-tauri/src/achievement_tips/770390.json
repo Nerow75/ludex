@@ -1,0 +1,128 @@
+{
+  "appid": 770390,
+  "game": "Draugen",
+  "checked": "2027-01-02",
+  "hidden": {
+    "Artist": {"fr": "Artiste", "en": "The Artist"},
+    "Conversationalist": {"fr": "Beau parleur", "en": "The Conversationalist"},
+    "Co-dependent": {"fr": "Co-dépendance", "en": "Co-dependent"},
+    "PianoMan": {"fr": "Pianiste", "en": "Piano man"},
+    "ToRuthFromEdward": {"fr": "Pour Ruth, de la part d'Edward", "en": "To Ruth, from Edward"},
+    "LifeIsButADream": {"fr": "La vie n'est qu'un rêve", "en": "Life is but a dream"}
+  },
+  "tips": [
+    {
+      "achievement": "KnockKnock",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/draugen-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/draugen.aspx"}
+      ]
+    },
+    {
+      "achievement": "BlueSkies",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/draugen-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/draugen.aspx"}
+      ]
+    },
+    {
+      "achievement": "HomeAlone",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/draugen-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/draugen.aspx"}
+      ]
+    },
+    {
+      "achievement": "EverythingChanges",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/draugen-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/draugen.aspx"}
+      ]
+    },
+    {
+      "achievement": "NotAlone",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/draugen-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/draugen.aspx"}
+      ]
+    },
+    {
+      "achievement": "Awakening",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/draugen-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/draugen.aspx"}
+      ]
+    },
+    {
+      "achievement": "Goodbye",
+      "tip": {"fr": "Automatique à la fin de l'histoire. Laisse ensuite le jeu ouvert après le générique : il reste un succès caché à gagner.", "en": "Automatic at the end of the story. Then leave the game open after the credits: there is a hidden achievement left to earn."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/draugen-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/draugen.aspx"}
+      ]
+    },
+    {
+      "achievement": "Artist",
+      "missable": true,
+      "tip": {"fr": "Assieds-toi partout où le jeu te le propose, du jour 2 au départ.", "en": "Sit down wherever the game lets you, from day 2 until you leave."},
+      "spoiler": {"fr": "Neuf endroits : le puits de la ferme, trois rochers sur les chemins, un banc, la caisse du quai, le muret au-dessus du village, celui du cimetière et la chaise de la pièce au piano.", "en": "Nine spots: the farmhouse well, three rocks along the paths, a bench, the crate on the dock, the low wall above the village, the one at the cemetery and the chair in the piano room."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/draugen-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/draugen.aspx"}
+      ]
+    },
+    {
+      "achievement": "Conversationalist",
+      "missable": true,
+      "tip": {"fr": "Prends ton temps toute la partie : examine chaque objet et laisse finir chaque phrase avant de bouger.", "en": "Take your time through the whole game: look at every item and let every line finish before you move."},
+      "spoiler": {"fr": "Appelle Lissie très souvent, et reparle-lui après chaque lettre, photo ou tableau. Le succès tombe le dernier jour, à la ferme.", "en": "Call Lissie very often, and talk to her again after every letter, photo or painting. It unlocks on the last day, at the farmhouse."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/draugen-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/draugen.aspx"}
+      ]
+    },
+    {
+      "achievement": "Co-dependent",
+      "tip": {"fr": "Insiste sur la touche de dialogue quand tu te retrouves sans personne autour.", "en": "Keep pressing the talk button when there is nobody around you."},
+      "spoiler": {"fr": "Le jour 2, au réveil, appelle Lissie en boucle alors qu'elle n'est pas là.", "en": "On day 2, when you wake up, call Lissie over and over while she isn't there."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/draugen-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/draugen.aspx"}
+      ]
+    },
+    {
+      "achievement": "PianoMan",
+      "tip": {"fr": "Un objet de l'étage de la ferme attend qu'on s'en serve.", "en": "Something upstairs in the farmhouse is waiting to be used."},
+      "spoiler": {"fr": "Dès que l'étage s'ouvre, entre dans la grande pièce et joue du piano.", "en": "As soon as you can go upstairs, enter the large room and play the piano."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/draugen-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/draugen.aspx"}
+      ]
+    },
+    {
+      "achievement": "ToRuthFromEdward",
+      "tip": {"fr": "Le dernier jour, retourne voir les chambres avant de partir.", "en": "On the last day, go back to the bedrooms before you leave."},
+      "spoiler": {"fr": "Avec la poupée complète, monte dans la chambre de Ruth et pose-la sur le lit.", "en": "With the doll complete, go up to Ruth's room and put it on the bed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/draugen-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/draugen.aspx"}
+      ]
+    },
+    {
+      "achievement": "LifeIsButADream",
+      "missable": true,
+      "tip": {"fr": "Ne quitte pas le jeu après le générique.", "en": "Don't quit the game after the credits."},
+      "spoiler": {"fr": "Laisse tourner pendant que tu entends les rames : compte une bonne demi-heure, 35 minutes environ. Empêche ta manette de s'éteindre.", "en": "Let it run while you hear the oars: it takes a good half hour, about 35 minutes. Keep your controller from switching off."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/draugen-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/draugen.aspx"}
+      ]
+    }
+  ]
+}

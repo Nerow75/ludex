@@ -1,0 +1,120 @@
+{
+  "appid": 1081510,
+  "game": "She Sees Red - Interactive Movie",
+  "checked": "2027-01-02",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "Achieve_1",
+      "tip": {"fr": "Une des quatre fins. Passe par la cuisine (« faire le tour »), puis au bureau choisis d'attaquer.", "en": "One of the four endings. Go through the kitchen (\"go around\"), then in the office choose to attack."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/she-sees-red-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/sheseesred.aspx"}
+      ]
+    },
+    {
+      "achievement": "Achieve_2",
+      "tip": {"fr": "Une des quatre fins. Suis le plan après le couloir, puis suis encore le plan à la toute dernière décision.", "en": "One of the four endings. Follow the plan after the corridor, then follow the plan again at the very last decision."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/she-sees-red-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/sheseesred.aspx"}
+      ]
+    },
+    {
+      "achievement": "Achieve_3",
+      "tip": {"fr": "Une des quatre fins. Suis le plan après le couloir, puis improvise à la toute dernière décision.", "en": "One of the four endings. Follow the plan after the corridor, then improvise at the very last decision."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/she-sees-red-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/sheseesred.aspx"}
+      ]
+    },
+    {
+      "achievement": "Achieve_4",
+      "tip": {"fr": "Une des quatre fins. Passe par la cuisine (« faire le tour »), puis au bureau choisis de regarder les documents.", "en": "One of the four endings. Go through the kitchen (\"go around\"), then in the office choose to look through the documents."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/she-sees-red-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/sheseesred.aspx"}
+      ]
+    },
+    {
+      "achievement": "FullPack",
+      "tip": {"fr": "Il y a quatre fins : deux en passant par la cuisine, deux en suivant le plan. Quatre parties suffisent.", "en": "There are four endings: two through the kitchen, two by following the plan. Four playthroughs are enough."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/she-sees-red-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/sheseesred.aspx"}
+      ]
+    },
+    {
+      "achievement": "Achieve_7",
+      "tip": {"fr": "À la deuxième décision, choisis de fouiller la pièce.", "en": "At the second decision, choose to look around the room."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/she-sees-red-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/sheseesred.aspx"}
+      ]
+    },
+    {
+      "achievement": "Achieve_8",
+      "tip": {"fr": "Dans le couloir, choisis de te cacher au lieu de faire diversion.", "en": "In the corridor, choose to hide instead of trying to distract."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/she-sees-red-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/sheseesred.aspx"}
+      ]
+    },
+    {
+      "achievement": "Achieve_9",
+      "tip": {"fr": "Dans le couloir, choisis de faire diversion au lieu de te cacher.", "en": "In the corridor, choose to try to distract instead of hiding."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/she-sees-red-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/sheseesred.aspx"}
+      ]
+    },
+    {
+      "achievement": "Achieve_10",
+      "tip": {"fr": "Dans l'ordre : fouiller la pièce, faire le tour, puis tenter de s'échapper de la cuisine. L'objet trouvé dans la pièce évite le combat.", "en": "In order: look around the room, go around, then try to escape from the kitchen. What you find in the room avoids the fight."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/she-sees-red-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/sheseesred.aspx"}
+      ]
+    },
+    {
+      "achievement": "Achieve_11",
+      "tip": {"fr": "Dans l'ordre : partir sans prendre de risque, faire le tour, puis tenter de s'échapper de la cuisine.", "en": "In order: leave without taking a risk, go around, then try to escape from the kitchen."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/she-sees-red-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/sheseesred.aspx"}
+      ]
+    },
+    {
+      "achievement": "Achieve_12",
+      "tip": {"fr": "Après le couloir, suis le plan. Une fois l'informateur passé, débarrasse-toi de la cocaïne au lieu de la prendre.", "en": "After the corridor, follow the plan. Once you are done with the informant, get rid of the cocaine instead of taking it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/she-sees-red-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/sheseesred.aspx"}
+      ]
+    },
+    {
+      "achievement": "Achieve_13",
+      "tip": {"fr": "Après le couloir, suis le plan, puis choisis d'épargner l'informateur.", "en": "After the corridor, follow the plan, then choose to spare the informant."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/she-sees-red-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/sheseesred.aspx"}
+      ]
+    },
+    {
+      "achievement": "WhatsTheDifference",
+      "tip": {"fr": "Laisse filer le temps à la première décision (s'occuper du corps ou le laisser) sans rien choisir.", "en": "Let the timer run out on the first decision (take care of the body or leave it) without picking anything."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/she-sees-red-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/sheseesred.aspx"}
+      ]
+    },
+    {
+      "achievement": "NoIntroGoTitles",
+      "tip": {"fr": "Réponds « Non » à la toute première question, avant le début du film.", "en": "Answer \"No\" to the very first question, before the film starts."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/she-sees-red-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/sheseesred.aspx"}
+      ]
+    }
+  ]
+}

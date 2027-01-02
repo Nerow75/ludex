@@ -1,7 +1,7 @@
 {
   "appid": 2060130,
   "game": "Return to Monkey Island",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "AlmostHadAHeartAttack": {"fr": "Vol de serpillère", "en": "Mop Heist"},
     "MopHeadCollector": {"fr": "Tête de serpillère", "en": "Mop Top"},
@@ -31,6 +31,14 @@
       "sources": [
         {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
         {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/return-to-monkey-island-lucky-duck-shared-your-luck-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "Part1",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/returntomonkeyisland.aspx"}
       ]
     },
     {
@@ -68,11 +76,128 @@
       ]
     },
     {
+      "achievement": "Bragging",
+      "tip": {"fr": "Dans la première partie, parle du Secret à chaque personne croisée sur l'île, sans oublier la taverne, la prison et le musée.", "en": "In part one, mention the Secret to everyone you meet on the island, and don't forget the bar, the jail and the museum."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/returntomonkeyisland.aspx"}
+      ]
+    },
+    {
+      "achievement": "MopHeadCollector",
+      "tip": {"fr": "Fin de la première partie : sauvegarde juste avant de te faire embaucher.", "en": "End of part one: save right before you get hired."},
+      "spoiler": {"fr": "Recharge pour montrer chaque version du balai : corde, éponge, peluche et tête réduite.", "en": "Reload to show each version of the mop: rope, sponge, stuffed animal and shrunken head."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/returntomonkeyisland.aspx"}
+      ]
+    },
+    {
+      "achievement": "Part2",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/returntomonkeyisland.aspx"}
+      ]
+    },
+    {
       "achievement": "SuperSwabbie",
       "tip": {"fr": "Dans la cale du navire, nettoie la tache de graisse. On la resalit chaque fois : continue vingt fois de suite.", "en": "In the ship's hold, clean the grease stain. It gets dirty again every time: keep going, twenty times."},
       "sources": [
         {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
         {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/return-to-monkey-island-super-swabbie-swabbed-the-hold-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "ExtraNeat",
+      "tip": {"fr": "Il y a huit saletés mais le rapport n'en prend que cinq : sauvegarde, remplis-le, recharge et note les autres. Regarde la cuisine, la cale, le pont, les abords de la cabine et le gouvernail sous l'eau.", "en": "There are eight messes but the report only takes five: save, fill it in, reload and list the others. Check the galley, the hold, the deck, the area near the cabin and the rudder underwater."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/returntomonkeyisland.aspx"}
+      ]
+    },
+    {
+      "achievement": "HotHeaded",
+      "tip": {"fr": "Deuxième partie, à bord : goûte ce qui sort de la cuisine.", "en": "Part two, aboard the ship: taste what comes out of the galley."},
+      "spoiler": {"fr": "Une fois le dessert flambé préparé, essaie de le manger plusieurs fois de suite.", "en": "Once the flaming dessert is ready, try to eat it several times in a row."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/returntomonkeyisland.aspx"}
+      ]
+    },
+    {
+      "achievement": "Part3",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/returntomonkeyisland.aspx"}
+      ]
+    },
+    {
+      "achievement": "NotBitter",
+      "tip": {"fr": "Troisième partie, sur la plage : examine l'arbre gravé d'un cœur jusqu'au bout, puis donne-lui des coups de pied plusieurs fois.", "en": "Part three, on the beach: look at the tree carved with a heart until there is nothing left to say, then kick it several times."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/returntomonkeyisland.aspx"}
+      ]
+    },
+    {
+      "achievement": "DeadDeadDead",
+      "tip": {"fr": "Deuxième partie : sauvegarde avant d'aller sous l'eau et prends tout ton temps.", "en": "Part two: save before you go underwater and take all the time in the world."},
+      "spoiler": {"fr": "Reste sous l'eau jusqu'à te noyer, trois fois.", "en": "Stay underwater until you drown, three times."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/returntomonkeyisland.aspx"}
+      ]
+    },
+    {
+      "achievement": "TightShip",
+      "tip": {"fr": "Troisième partie : avant de réparer l'épave avec Elaine, retourne chercher les autres crânes de la tête de singe géante.", "en": "Part three: before you repair the wreck with Elaine, go back and collect the other skulls from the giant monkey head."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/returntomonkeyisland.aspx"}
+      ]
+    },
+    {
+      "achievement": "Part4",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/returntomonkeyisland.aspx"}
+      ]
+    },
+    {
+      "achievement": "QueuebrushThreepwood",
+      "tip": {"fr": "Quatrième partie, devant le manoir du gouverneur : mets-toi dans la file et ne touche à rien pendant environ trois minutes.", "en": "Part four, outside the governor's mansion: get in line and touch nothing for about three minutes."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/returntomonkeyisland.aspx"}
+      ]
+    },
+    {
+      "achievement": "ReliefPitcher",
+      "tip": {"fr": "Quatrième partie, au manoir du gouverneur : parle du tremblement de terre.", "en": "Part four, in the governor's mansion: talk about the earthquake."},
+      "spoiler": {"fr": "Demande à Carla comment aider, puis propose-lui ta bourse de pièces.", "en": "Ask Carla how to help, then offer her your coin purse."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/returntomonkeyisland.aspx"}
+      ]
+    },
+    {
+      "achievement": "AhoyThere",
+      "tip": {"fr": "Quatrième partie, avec un équipage en quarantaine : une salutation ne suffit pas.", "en": "Part four, with a crew in quarantine: one greeting isn't enough."},
+      "spoiler": {"fr": "Choisis « Ohé ! » encore et encore, plus de vingt fois, avant de demander à monter à bord.", "en": "Pick \"Ahoy!\" again and again, more than twenty times, before you ask to come aboard."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/returntomonkeyisland.aspx"}
+      ]
+    },
+    {
+      "achievement": "KeptMyPromise",
+      "tip": {"fr": "Quatrième partie : apporte le recueil de poèmes de Gullet au conservateur du musée.", "en": "Part four: take Gullet's poetry book to the museum curator."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/returntomonkeyisland.aspx"}
       ]
     },
     {
@@ -85,12 +210,63 @@
       ]
     },
     {
+      "achievement": "Lumpsucker",
+      "tip": {"fr": "Première partie, à la poissonnerie : observe ce qui bouge par terre.", "en": "Part one, in the fish shop: watch what is moving on the floor."},
+      "spoiler": {"fr": "Sors et rentre plusieurs fois : le lompe avance un peu vers la porte à chaque passage.", "en": "Leave and come back several times: the lumpsucker gets a little closer to the door each time."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/returntomonkeyisland.aspx"}
+      ]
+    },
+    {
+      "achievement": "FlagFacsimile",
+      "tip": {"fr": "Vole la réplique du drapeau au musée, puis échange-la avec le drapeau du navire en quarantaine.", "en": "Steal the replica flag from the museum, then swap it with the flag on the quarantined ship."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/returntomonkeyisland.aspx"}
+      ]
+    },
+    {
       "achievement": "TrophyFisher",
       "tip": {"fr": "Quatrième partie, à la poissonnerie : fais-toi admettre au club, puis montre le leurre aux membres, un par un.", "en": "Part Four, at the fish shop: get yourself into the club, then show the lure to the members, one by one."},
       "spoiler": {"fr": "Ils sont cinq : un pirate près du Scumm Bar, un garde à Brrr Muda, Bob sur le bateau de LeChuck, Elaine, et la serrurière de Mêlée.", "en": "There are five: a pirate near the Scumm Bar, a guard on Brrr Muda, Apple Bob on LeChuck's ship, Elaine, and Locke Smith on Mêlée."},
       "sources": [
         {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/368200/article/return-to-monkey-island-part-4-hard-mode-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "DeepSeaDiver",
+      "tip": {"fr": "Quatrième partie, avec ton navire : il y a plusieurs décors sous la mer.", "en": "Part four, with your ship: there are several sceneries under the sea."},
+      "spoiler": {"fr": "Jette l'ancre à différents endroits de la carte, gonfle le poisson et descends, jusqu'à avoir vu chaque fond marin.", "en": "Drop the anchor at different places on the map, inflate the fish and go down, until you have seen every sea floor."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/returntomonkeyisland.aspx"}
+      ]
+    },
+    {
+      "achievement": "Bookworm",
+      "tip": {"fr": "Cinq livres : manoir du gouverneur, serrurerie, poissonnerie, salle du trône de Brrr Muda et, sur l'île de la Terreur, près de Herman.", "en": "Five books: the governor's mansion, the locksmith's, the fish shop, the throne room of Brrr Muda and, on Terror Island, near Herman."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/returntomonkeyisland.aspx"}
+      ]
+    },
+    {
+      "achievement": "Part5",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/returntomonkeyisland.aspx"}
+      ]
+    },
+    {
+      "achievement": "FreeWally",
+      "missable": true,
+      "tip": {"fr": "Il te faut la clé de ses chaînes : lis leur numéro de série à bord du navire de LeChuck avec le monocle, pendant la deuxième partie, puis fais-la fabriquer chez le serrurier.", "en": "You need the key to his shackles: read their serial number aboard LeChuck's ship with the monocle, during part two, then have it made at the locksmith's."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/returntomonkeyisland.aspx"}
       ]
     },
     {
@@ -149,6 +325,23 @@
       "sources": [
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/return-to-monkey-island-trivia-cards/"},
         {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "FindCoggIsland",
+      "tip": {"fr": "Il demande d'avoir fini le jeu une fois.", "en": "It requires finishing the game once."},
+      "spoiler": {"fr": "Dans la partie suivante, une carte-question de la page 9 du livre donne sa position, différente pour chacun. Va à cet endroit avec ton navire.", "en": "In your next game, a trivia card on page 9 of the book gives its position, different for everyone. Sail there."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/returntomonkeyisland.aspx"}
+      ]
+    },
+    {
+      "achievement": "SpeedRunner",
+      "tip": {"fr": "Garde-le pour une deuxième partie : passe les dialogues et ne fais que l'histoire.", "en": "Keep it for a second playthrough: skip the dialogue and do nothing but the story."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/returntomonkeyisland.aspx"}
       ]
     }
   ]

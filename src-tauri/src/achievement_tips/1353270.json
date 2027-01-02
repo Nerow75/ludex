@@ -1,0 +1,155 @@
+{
+  "appid": 1353270,
+  "game": "Five Dates",
+  "checked": "2027-01-02",
+  "hidden": {
+    "we_go_again": {"fr": "C'est reparti", "en": "We Go Again"},
+    "light_sleepers": {"fr": "Sommeil léger", "en": "Light Sleepers"},
+    "in_contempt_of_duvet": {"fr": "Outrage à la couette", "en": "In Contempt of Duvet"},
+    "nueva_beginnings": {"fr": "Nuevo départ", "en": "Nueva Beginnings"},
+    "only_thyme_will_tell": {"fr": "Seul le thym nous le dira", "en": "Only Thyme Will Tell"},
+    "crash_and_burn": {"fr": "Droit dans le mur", "en": "Crash and Burn"},
+    "booty_call": {"fr": "Plan cul", "en": "Booty Call"},
+    "smooth_criminal": {"fr": "Smooth criminal", "en": "Smooth Criminal"},
+    "sore_loser": {"fr": "Mauvaise perdante", "en": "Sore Loser"},
+    "interrogation": {"fr": "Interrogatoire", "en": "Interrogation"},
+    "planting_the_seed": {"fr": "Une graine tombe", "en": "Planting the Seed"},
+    "not_alone": {"fr": "Accompagnée", "en": "Not Alone"},
+    "hold_my_beer": {"fr": "Hold my beer", "en": "Hold my Beer"}
+  },
+  "tips": [
+    {
+      "achievement": "we_go_again",
+      "tip": {"fr": "Paige, trois rendez-vous réussis dans la même partie.", "en": "Paige, three good dates in the same game."},
+      "spoiler": {"fr": "Troisième rendez-vous, en anglais : Healthy, Ask about her, No, None ou Few, Agree, What's her name?, What's she like?, Accept, I'd like to keep seeing you.", "en": "Third date: Healthy, Ask about her, No, None or Few, Agree, What's her name?, What's she like?, Accept, I'd like to keep seeing you."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/five-dates-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/fivedates.aspx"}
+      ]
+    },
+    {
+      "achievement": "light_sleepers",
+      "tip": {"fr": "Shaina, trois rendez-vous réussis dans la même partie.", "en": "Shaina, three good dates in the same game."},
+      "spoiler": {"fr": "Troisième rendez-vous, en anglais : Draw off, Intelligence, Principles, une qualité au choix, Yes, Yes.", "en": "Third date: Draw off, Intelligence, Principles, any quality, Yes, Yes."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/five-dates-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/fivedates.aspx"}
+      ]
+    },
+    {
+      "achievement": "in_contempt_of_duvet",
+      "tip": {"fr": "Grace, trois rendez-vous réussis dans la même partie.", "en": "Grace, three good dates in the same game."},
+      "spoiler": {"fr": "Au troisième rendez-vous, termine par Secure puis Yes.", "en": "On the third date, finish with Secure, then Yes."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/five-dates-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/fivedates.aspx"}
+      ]
+    },
+    {
+      "achievement": "nueva_beginnings",
+      "tip": {"fr": "Maya, trois rendez-vous réussis dans la même partie.", "en": "Maya, three good dates in the same game."},
+      "spoiler": {"fr": "Troisième rendez-vous, en anglais : Is everything alright?, Move on, et à la fin Confidence puis I'd like to keep seeing you.", "en": "Third date: Is everything alright?, Move on, and at the end Confidence, then I'd like to keep seeing you."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/five-dates-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/fivedates.aspx"}
+      ]
+    },
+    {
+      "achievement": "only_thyme_will_tell",
+      "tip": {"fr": "Saffron, trois rendez-vous réussis dans la même partie.", "en": "Saffron, three good dates in the same game."},
+      "spoiler": {"fr": "Derniers choix, en anglais : How long have you had them?, puis Come with you! et I'd like to keep seeing you.", "en": "Last choices: How long have you had them?, then Come with you! and I'd like to keep seeing you."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/five-dates-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/fivedates.aspx"}
+      ]
+    },
+    {
+      "achievement": "crash_and_burn",
+      "tip": {"fr": "Une partie entière à sacrifier : aucune de tes rencontres ne doit bien se passer.", "en": "One whole game to sacrifice: none of your dates should go well."},
+      "spoiler": {"fr": "Choix qui gâchent tout, en anglais. Paige : Influencing isn't a job, Persist. Maya : Hate it, Introvert, Who's Tom. Grace : I don't share food, It's gross, Chill out.", "en": "Choices that ruin it. Paige: Influencing isn't a job, Persist. Maya: Hate it, Introvert, Who's Tom. Grace: I don't share food, It's gross, Chill out."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/five-dates-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/fivedates.aspx"}
+      ]
+    },
+    {
+      "achievement": "booty_call",
+      "tip": {"fr": "Au deuxième rendez-vous avec Maya, accepte ses défis.", "en": "On the second date with Maya, take on her dares."},
+      "spoiler": {"fr": "Choix, en anglais : Dare si on te le demande, puis Accept.", "en": "Choices: Dare if you are asked, then Accept."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/five-dates-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/fivedates.aspx"}
+      ]
+    },
+    {
+      "achievement": "smooth_criminal",
+      "tip": {"fr": "Au deuxième rendez-vous avec Maya, va jusqu'au bout du jeu.", "en": "On the second date with Maya, play the game to the end."},
+      "spoiler": {"fr": "Accepte un autre tour (Another round), choisis Truth, puis Rob a bank.", "en": "Accept Another round, pick Truth, then Rob a bank."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/five-dates-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/fivedates.aspx"}
+      ]
+    },
+    {
+      "achievement": "sore_loser",
+      "tip": {"fr": "Au deuxième rendez-vous avec Shaina, le petit jeu se gagne avec les bonnes réponses.", "en": "On the second date with Shaina, you win the little game with the right answers."},
+      "spoiler": {"fr": "Choix, en anglais : Let's do it, Halloween, Moderate, Spiders, puis Cowgirl.", "en": "Choices: Let's do it, Halloween, Moderate, Spiders, then Cowgirl."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/five-dates-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/fivedates.aspx"}
+      ]
+    },
+    {
+      "achievement": "interrogation",
+      "tip": {"fr": "Grace, troisième rendez-vous : montre-toi un peu trop curieux.", "en": "Grace, third date: be a bit too curious."},
+      "spoiler": {"fr": "Choix, en anglais : With who?, Are you talking to other guys?, You matched my friend.", "en": "Choices: With who?, Are you talking to other guys?, You matched my friend."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/five-dates-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/fivedates.aspx"}
+      ]
+    },
+    {
+      "achievement": "planting_the_seed",
+      "tip": {"fr": "Au premier rendez-vous avec Saffron, parle de ce qu'elle aime.", "en": "On the first date with Saffron, talk about what she likes."},
+      "spoiler": {"fr": "Choix, en anglais : Yoga, Vegan, Books, puis Poem.", "en": "Choices: Yoga, Vegan, Books, then Poem."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/five-dates-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/fivedates.aspx"}
+      ]
+    },
+    {
+      "achievement": "all_set_up",
+      "tip": {"fr": "Lance une partie et remplis le profil : n'importe quels choix conviennent.", "en": "Start a game and fill in the profile: any choices will do."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/five-dates-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/fivedates.aspx"}
+      ]
+    },
+    {
+      "achievement": "digital_casanova",
+      "tip": {"fr": "Tombe au début, quand tu choisis les personnes à rencontrer.", "en": "Unlocks early on, when you pick the people you want to meet."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/five-dates-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/fivedates.aspx"}
+      ]
+    },
+    {
+      "achievement": "not_alone",
+      "tip": {"fr": "Au deuxième rendez-vous avec Saffron, attends la toute dernière décision.", "en": "On the second date with Saffron, wait for the very last decision."},
+      "spoiler": {"fr": "Tire les cartes avec elle (Upright, Engage à chaque fois), puis choisis « Stay ».", "en": "Draw the cards with her (Upright, Engage each time), then choose \"Stay\"."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/five-dates-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/fivedates.aspx"}
+      ]
+    },
+    {
+      "achievement": "hold_my_beer",
+      "tip": {"fr": "Dès le début d'une partie, pense à te servir à boire.", "en": "Right at the start of a game, think about getting a drink."},
+      "spoiler": {"fr": "Choisis de prendre une bière quand on te le propose, avant ou pendant un appel vidéo.", "en": "Choose to grab a beer when you are offered one, before or during a video call."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/five-dates-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/fivedates.aspx"}
+      ]
+    }
+  ]
+}

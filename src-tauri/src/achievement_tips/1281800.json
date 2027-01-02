@@ -1,0 +1,72 @@
+{
+  "appid": 1281800,
+  "game": "Samsara Room",
+  "checked": "2027-01-02",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "achievement_1",
+      "tip": {"fr": "Automatique pendant l'histoire : quatre coquillages (miroir, bouteille, bocal, mallette) dans les coins de la fenêtre, puis le cœur caché dans l'horloge au centre.", "en": "Automatic during the story: four shells (mirror, bottle, pickle, briefcase) in the corners of the window, then the heart hidden in the clock in the middle."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/samsara-room-walkthrough-achievement-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/samsararoom.aspx"}
+      ]
+    },
+    {
+      "achievement": "achievement_2",
+      "tip": {"fr": "Automatique pendant l'histoire : trois bougies allumées dans les coins de la fenêtre, le poisson des tiroirs au centre.", "en": "Automatic during the story: three lit candles in the corners of the window, the fish from the drawers in the middle."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/samsara-room-walkthrough-achievement-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/samsararoom.aspx"}
+      ]
+    },
+    {
+      "achievement": "achievement_3",
+      "tip": {"fr": "Automatique pendant l'histoire : attrape le gecko avec le bocal, puis mets-le à la place du cœur à la fenêtre.", "en": "Automatic during the story: catch the gecko with the jar, then put it in the window in place of the heart."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/samsara-room-walkthrough-achievement-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/samsararoom.aspx"}
+      ]
+    },
+    {
+      "achievement": "achievement_4",
+      "tip": {"fr": "Automatique pendant l'histoire : fais pousser la fleur, arrache ses pétales dans la pièce du gecko et pose le ver à la fenêtre.", "en": "Automatic during the story: grow the flower, pull off its petals in the gecko's room and put the worm in the window."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/samsara-room-walkthrough-achievement-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/samsararoom.aspx"}
+      ]
+    },
+    {
+      "achievement": "achievement_5",
+      "tip": {"fr": "Juste après « Continuer » : pose l'œuf au centre de la fenêtre et avance.", "en": "Right after \"Continue\": put the egg in the middle of the window and go forward."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/samsara-room-walkthrough-achievement-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/samsararoom.aspx"}
+      ]
+    },
+    {
+      "achievement": "achievement_6",
+      "tip": {"fr": "Automatique pendant l'histoire : quatre pétales dans les coins de la fenêtre (sol, horloge, livre, téléphone), la crevette au centre.", "en": "Automatic during the story: four petals in the corners of the window (floor, clock, book, telephone), the shrimp in the middle."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/samsara-room-walkthrough-achievement-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/samsararoom.aspx"}
+      ]
+    },
+    {
+      "achievement": "achievement_11",
+      "tip": {"fr": "Après « Continuer », nourris l'oiseau avec ce que tu portais, puis pose le bébé au centre de la fenêtre et quatre plumes dans les coins.", "en": "After \"Continue\", feed the bird with what you were carrying, then put the baby in the middle of the window and four feathers in the corners."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/samsara-room-walkthrough-achievement-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/samsararoom.aspx"}
+      ]
+    },
+    {
+      "achievement": "achievement_12",
+      "tip": {"fr": "Automatique pendant l'histoire : terre, feu, eau et air dans les coins de la fenêtre, l'élixir au centre.", "en": "Automatic during the story: earth, fire, water and air in the corners of the window, the elixir in the middle."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/samsara-room-walkthrough-achievement-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/samsararoom.aspx"}
+      ]
+    }
+  ]
+}

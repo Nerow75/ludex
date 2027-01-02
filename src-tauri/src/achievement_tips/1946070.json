@@ -1,0 +1,191 @@
+{
+  "appid": 1946070,
+  "game": "Ten Dates",
+  "checked": "2027-01-02",
+  "hidden": {
+    "misha_date2_all": {"fr": "Tâter le terrain", "en": "Playing the field"},
+    "ryan_date2_all": {"fr": "Davantage qu'un vague intérêt", "en": "More than browsing"},
+    "fail_misha": {"fr": "Difficile !", "en": "Picky!"},
+    "fail_ryan": {"fr": "Exigeant !", "en": "Picky, Picky!"},
+    "vinny_number": {"fr": "Misha la Menace", "en": "Muggy Misha"},
+    "misha_date3_all": {"fr": "Entretenir la flamme", "en": "Keep the spark alive"},
+    "ryan_date3_all": {"fr": "Courage mon grand", "en": "Go well, lad"},
+    "success_jake": {"fr": "Le mec gentil", "en": "The nice guy"},
+    "success_ty": {"fr": "Le bad boy", "en": "The bad boy"},
+    "success_bash": {"fr": "Le bon gars", "en": "The lad"},
+    "success_lucas": {"fr": "Le geek", "en": "The techie"},
+    "success_hazel": {"fr": "L'individualiste", "en": "The individualist"},
+    "success_kathleen": {"fr": "L'intellectuelle", "en": "The intellectual"},
+    "success_azalea": {"fr": "L'activiste", "en": "The activist"},
+    "success_toni": {"fr": "L'athlète", "en": "The athlete"},
+    "success_brandy": {"fr": "La patronne", "en": "The boss"},
+    "success_derek": {"fr": "Le débonnaire", "en": "The debonair"}
+  },
+  "tips": [
+    {
+      "achievement": "profile_misha",
+      "tip": {"fr": "Lance une partie avec Misha et va au bout de la création de son profil.", "en": "Start a game as Misha and finish setting up the profile."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/ten-dates-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/tendates.aspx"}
+      ]
+    },
+    {
+      "achievement": "profile_ryan",
+      "tip": {"fr": "Lance une partie avec Ryan et va au bout de la création de son profil.", "en": "Start a game as Ryan and finish setting up the profile."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/ten-dates-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/tendates.aspx"}
+      ]
+    },
+    {
+      "achievement": "misha_date2_all",
+      "tip": {"fr": "Ça se cumule d'une partie à l'autre. Ne choisis qu'une personne par partie et va au bout des trois rendez-vous : c'est le plus rapide.", "en": "It adds up from one game to the next. Pick only one person per game and go through all three dates: it is the quickest way."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/ten-dates-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/tendates.aspx"}
+      ]
+    },
+    {
+      "achievement": "ryan_date2_all",
+      "tip": {"fr": "Ça se cumule d'une partie à l'autre. Ne choisis qu'une personne par partie et va au bout des trois rendez-vous : c'est le plus rapide.", "en": "It adds up from one game to the next. Pick only one person per game and go through all three dates: it is the quickest way."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/ten-dates-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/tendates.aspx"}
+      ]
+    },
+    {
+      "achievement": "fail_misha",
+      "tip": {"fr": "Il se joue pendant les rencontres éclair, dans ta première partie avec ce personnage.", "en": "It is decided during the speed dates, in your first game with this character."},
+      "spoiler": {"fr": "Réponds froidement à tout le monde. Les choix, en anglais. Jake : Yes et Crime. Ty : Ask, Not cool. Bash : No nickname, Too harsh. Lucas : Alone, Introvert. Hazel : I'd never, Disagree.", "en": "Answer everyone coldly. Jake: Yes and Crime. Ty: Ask, Not cool. Bash: No nickname, Too harsh. Lucas: Alone, Introvert. Hazel: I'd never, Disagree."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/ten-dates-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/tendates.aspx"}
+      ]
+    },
+    {
+      "achievement": "fail_ryan",
+      "tip": {"fr": "Il se joue pendant les rencontres éclair, dans ta première partie avec ce personnage.", "en": "It is decided during the speed dates, in your first game with this character."},
+      "spoiler": {"fr": "Réponds froidement à tout le monde. Les choix, en anglais. Azalea : Looks gross, Nothing. Kathleen : Work, Retaliate. Toni : Neither, Rematch. Brandy : Sarcastic, Awful. Derek : Women, Brandy.", "en": "Answer everyone coldly. Azalea: Looks gross, Nothing. Kathleen: Work, Retaliate. Toni: Neither, Rematch. Brandy: Sarcastic, Awful. Derek: Women, Brandy."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/ten-dates-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/tendates.aspx"}
+      ]
+    },
+    {
+      "achievement": "vinny_number",
+      "tip": {"fr": "Il dépend de la façon dont se passent les premières rencontres de Misha.", "en": "It depends on how Misha's first dates go."},
+      "spoiler": {"fr": "Rate-les toutes : Vinny se présente. Réponds « No », puis « Accept » pour avoir son numéro.", "en": "Fail them all: Vinny shows up. Answer \"No\", then \"Accept\" to get his number."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/ten-dates-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/tendates.aspx"}
+      ]
+    },
+    {
+      "achievement": "misha_date3_all",
+      "tip": {"fr": "Ça se cumule d'une partie à l'autre. Ne choisis qu'une personne par partie et va au bout des trois rendez-vous : c'est le plus rapide.", "en": "It adds up from one game to the next. Pick only one person per game and go through all three dates: it is the quickest way."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/ten-dates-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/tendates.aspx"}
+      ]
+    },
+    {
+      "achievement": "ryan_date3_all",
+      "tip": {"fr": "Ça se cumule d'une partie à l'autre. Ne choisis qu'une personne par partie et va au bout des trois rendez-vous : c'est le plus rapide.", "en": "It adds up from one game to the next. Pick only one person per game and go through all three dates: it is the quickest way."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/ten-dates-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/tendates.aspx"}
+      ]
+    },
+    {
+      "achievement": "success_jake",
+      "tip": {"fr": "Joue Misha et ne choisis que cette personne au départ, pour enchaîner ses trois rendez-vous. Les scènes déjà vues se passent.", "en": "Play as Misha and pick only this person at the start, to go through all three dates in a row. Scenes you have already seen can be skipped."},
+      "spoiler": {"fr": "Choix, en anglais. 1 : Yes, No, Brains, Yes, True, False, False, Erotic. 2 : Relax, Cuddles, Bravery, Conversation, Not so saucy, Agree, Pay. 3 : Yes, Quit work, Discuss, Sing, Second, Serious, Kiss.", "en": "Choices. 1: Yes, No, Brains, Yes, True, False, False, Erotic. 2: Relax, Cuddles, Bravery, Conversation, Not so saucy, Agree, Pay. 3: Yes, Quit work, Discuss, Sing, Second, Serious, Kiss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/ten-dates-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/tendates.aspx"}
+      ]
+    },
+    {
+      "achievement": "success_ty",
+      "tip": {"fr": "Joue Misha et ne choisis que cette personne au départ, pour enchaîner ses trois rendez-vous. Les scènes déjà vues se passent.", "en": "Play as Misha and pick only this person at the start, to go through all three dates in a row. Scenes you have already seen can be skipped."},
+      "spoiler": {"fr": "Choix, en anglais. 1 : Leave it, Leave it, Open-minded, Keep listening, Tell. 2 : Just sit, Start, Dare, Party trick, Truth, Yes, Answer, Moves, Don't comment, Reach for bill. 3 : Trust, 100+, Never worn check, Spiders, Don't ask about commitment, Yes, Kiss.", "en": "Choices. 1: Leave it, Leave it, Open-minded, Keep listening, Tell. 2: Just sit, Start, Dare, Party trick, Truth, Yes, Answer, Moves, Don't comment, Reach for bill. 3: Trust, 100+, Never worn check, Spiders, Don't ask about commitment, Yes, Kiss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/ten-dates-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/tendates.aspx"}
+      ]
+    },
+    {
+      "achievement": "success_bash",
+      "tip": {"fr": "Joue Misha et ne choisis que cette personne au départ, pour enchaîner ses trois rendez-vous. Les scènes déjà vues se passent.", "en": "Play as Misha and pick only this person at the start, to go through all three dates in a row. Scenes you have already seen can be skipped."},
+      "spoiler": {"fr": "Choix, en anglais. 1 : Move on, Nickname, Yes, Keep listening, Yes. 2 : Legit, Fart bubbles, Birth cats, Catch them cheating, Bogey sneeze, Big family, Face tat, Average, Ask, Console. 3 : After 6 months, Jeremiah, Sense of humour, Opposites attract, Togetherness, Life outside of love, Let's do this again.", "en": "Choices. 1: Move on, Nickname, Yes, Keep listening, Yes. 2: Legit, Fart bubbles, Birth cats, Catch them cheating, Bogey sneeze, Big family, Face tat, Average, Ask, Console. 3: After 6 months, Jeremiah, Sense of humour, Opposites attract, Togetherness, Life outside of love, Let's do this again."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/ten-dates-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/tendates.aspx"}
+      ]
+    },
+    {
+      "achievement": "success_lucas",
+      "tip": {"fr": "Joue Misha et ne choisis que cette personne au départ, pour enchaîner ses trois rendez-vous. Les scènes déjà vues se passent.", "en": "Play as Misha and pick only this person at the start, to go through all three dates in a row. Scenes you have already seen can be skipped."},
+      "spoiler": {"fr": "Choix, en anglais. 1 : Share, Tech addict, Listen, Extrovert. 2 : Yes, drink, Made the first move, Be patient, Don't drink, Stolen, No, don't drink, Pay. 3 : Call it, Computer match, Yes, Burger and fries, Physical goodbye, Accept.", "en": "Choices. 1: Share, Tech addict, Listen, Extrovert. 2: Yes, drink, Made the first move, Be patient, Don't drink, Stolen, No, don't drink, Pay. 3: Call it, Computer match, Yes, Burger and fries, Physical goodbye, Accept."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/ten-dates-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/tendates.aspx"}
+      ]
+    },
+    {
+      "achievement": "success_hazel",
+      "tip": {"fr": "Joue Misha et ne choisis que cette personne au départ, pour enchaîner ses trois rendez-vous. Les scènes déjà vues se passent.", "en": "Play as Misha and pick only this person at the start, to go through all three dates in a row. Scenes you have already seen can be skipped."},
+      "spoiler": {"fr": "Choix, en anglais. 1 : Me too, Comedy, No, Yes, Agree, Yes. 2 : On time, Compliment outfit, For, Tattoos, Peace, Exercise, Evening, Never been in love, Yes. 3 : Stay, Agree, Sweet, Story about hobby, Truth, No problem, Fix, I like you.", "en": "Choices. 1: Me too, Comedy, No, Yes, Agree, Yes. 2: On time, Compliment outfit, For, Tattoos, Peace, Exercise, Evening, Never been in love, Yes. 3: Stay, Agree, Sweet, Story about hobby, Truth, No problem, Fix, I like you."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/ten-dates-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/tendates.aspx"}
+      ]
+    },
+    {
+      "achievement": "success_kathleen",
+      "tip": {"fr": "Joue Ryan et ne choisis que cette personne au départ, pour enchaîner ses trois rendez-vous. Les scènes déjà vues se passent.", "en": "Play as Ryan and pick only this person at the start, to go through all three dates in a row. Scenes you have already seen can be skipped."},
+      "spoiler": {"fr": "Choix, en anglais. 1 : Show curiosity, Life, Family man, Don't believe in gender, Engage, Allow. 2 : Tell me more, Well, Lone wolf, Yes, Leave it, Planner, Passive, No. 3 : Dual income, Move on, No, Romantic, Give, Relationship.", "en": "Choices. 1: Show curiosity, Life, Family man, Don't believe in gender, Engage, Allow. 2: Tell me more, Well, Lone wolf, Yes, Leave it, Planner, Passive, No. 3: Dual income, Move on, No, Romantic, Give, Relationship."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/ten-dates-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/tendates.aspx"}
+      ]
+    },
+    {
+      "achievement": "success_azalea",
+      "tip": {"fr": "Joue Ryan et ne choisis que cette personne au départ, pour enchaîner ses trois rendez-vous. Les scènes déjà vues se passent.", "en": "Play as Ryan and pick only this person at the start, to go through all three dates in a row. Scenes you have already seen can be skipped."},
+      "spoiler": {"fr": "Choix, en anglais. 1 : Looks good, Learn more about job, Engage, Tattoos, Pentagram. 2 : Mercury, Chuckles, Incorrect, Incorrect, Parents, Correct, Piercings, True passion, Back down, Split. 3 : No attraction, Tastes great, Environment, Agree, Pineapple sorbet, Me too.", "en": "Choices. 1: Looks good, Learn more about job, Engage, Tattoos, Pentagram. 2: Mercury, Chuckles, Incorrect, Incorrect, Parents, Correct, Piercings, True passion, Back down, Split. 3: No attraction, Tastes great, Environment, Agree, Pineapple sorbet, Me too."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/ten-dates-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/tendates.aspx"}
+      ]
+    },
+    {
+      "achievement": "success_toni",
+      "tip": {"fr": "Joue Ryan et ne choisis que cette personne au départ, pour enchaîner ses trois rendez-vous. Les scènes déjà vues se passent.", "en": "Play as Ryan and pick only this person at the start, to go through all three dates in a row. Scenes you have already seen can be skipped."},
+      "spoiler": {"fr": "Choix, en anglais. 1 : Defender, puis Both et The man. 2 : Your fault, Dare, Secret talent, Dare, Food combo, Truth, Accept, Learn more. 3 : Jock, Remain, Accept, This card, Accept, Accept, I like you.", "en": "Choices. 1: Defender, then Both and The man. 2: Your fault, Dare, Secret talent, Dare, Food combo, Truth, Accept, Learn more. 3: Jock, Remain, Accept, This card, Accept, Accept, I like you."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/ten-dates-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/tendates.aspx"}
+      ]
+    },
+    {
+      "achievement": "success_brandy",
+      "tip": {"fr": "Joue Ryan et ne choisis que cette personne au départ, pour enchaîner ses trois rendez-vous. Les scènes déjà vues se passent.", "en": "Play as Ryan and pick only this person at the start, to go through all three dates in a row. Scenes you have already seen can be skipped."},
+      "spoiler": {"fr": "Choix, en anglais. 1 : Relationship, Challenge, Own, Abroad, Keep listening, No, Fun. 2 : Accept, Higher, Higher, Yes, Lower, Higher, Let it slide. 3 : Sports car, Penthouse, Someone beautiful, Work life, Yes.", "en": "Choices. 1: Relationship, Challenge, Own, Abroad, Keep listening, No, Fun. 2: Accept, Higher, Higher, Yes, Lower, Higher, Let it slide. 3: Sports car, Penthouse, Someone beautiful, Work life, Yes."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/ten-dates-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/tendates.aspx"}
+      ]
+    },
+    {
+      "achievement": "success_derek",
+      "tip": {"fr": "Joue Ryan et ne choisis que cette personne au départ, pour enchaîner ses trois rendez-vous. Les scènes déjà vues se passent.", "en": "Play as Ryan and pick only this person at the start, to go through all three dates in a row. Scenes you have already seen can be skipped."},
+      "spoiler": {"fr": "Choix, en anglais. 1 : Not yet, Men, Lively, Learn more, I'd love to. 2 : Move on, All of them, Christmas, Love it, Time zone, Maths, Love, Single, Offer to pay. 3 : Reggaeton, Holiday hook-up, Yes, Dubstep, Youth, Doesn't matter, Older, Long term, Kiss.", "en": "Choices. 1: Not yet, Men, Lively, Learn more, I'd love to. 2: Move on, All of them, Christmas, Love it, Time zone, Maths, Love, Single, Offer to pay. 3: Reggaeton, Holiday hook-up, Yes, Dubstep, Youth, Doesn't matter, Older, Long term, Kiss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/ten-dates-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/tendates.aspx"}
+      ]
+    }
+  ]
+}

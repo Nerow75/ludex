@@ -1,7 +1,7 @@
 {
   "appid": 1097200,
   "game": "Twelve Minutes",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "trophyForgetEverything": {"fr": "Continuer", "en": "Continue"},
     "trophyBackToReality": {"fr": "Pleine conscience", "en": "Mindfulness"},
@@ -99,6 +99,34 @@
       "sources": [
         {"name": "Stevivor", "url": "https://stevivor.com/guides/twelve-minutes-achievement-guide-and-roadmap/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/252975/article/twelve-minutes-how-to-find-all-painting-collectibles-faun-seasons-ouroboros-guide/"}
+      ]
+    },
+    {
+      "achievement": "trophyWaterPlant",
+      "tip": {"fr": "Une seule fois suffit, dès la première boucle.", "en": "Once is enough, from the very first loop."},
+      "spoiler": {"fr": "Prends une tasse dans la cuisine, remplis-la à l'évier et verse-la sur la plante de la chambre.", "en": "Take a mug from the kitchen, fill it at the sink and pour it on the bedroom plant."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/twelve-minutes-achievement-guide-and-roadmap/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/twelveminutes.aspx"}
+      ]
+    },
+    {
+      "achievement": "trophyIdleMoment",
+      "missable": true,
+      "tip": {"fr": "Il se joue dans la toute première boucle.", "en": "It is played in the very first loop."},
+      "spoiler": {"fr": "Entre dans l'appartement pour la première fois, puis ne touche plus à rien jusqu'à la fin de la boucle.", "en": "Enter the apartment for the first time, then touch nothing until the loop ends."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/twelve-minutes-achievement-guide-and-roadmap/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/twelveminutes.aspx"}
+      ]
+    },
+    {
+      "achievement": "trophyGrowAllFlowers",
+      "tip": {"fr": "Long : il se construit sur toute l'histoire, avec le même geste à refaire à chaque boucle.", "en": "A long one: it builds up over the whole story, with the same gesture to repeat in every loop."},
+      "spoiler": {"fr": "Arrose la plante de la chambre à chaque boucle. Elle doit fleurir dans chacune des trois phases, celles où les tableaux changent.", "en": "Water the bedroom plant in every loop. It has to bloom in each of the three phases, the ones where the paintings change."},
+      "sources": [
+        {"name": "Stevivor", "url": "https://stevivor.com/guides/twelve-minutes-achievement-guide-and-roadmap/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/twelveminutes.aspx"}
       ]
     }
   ]
