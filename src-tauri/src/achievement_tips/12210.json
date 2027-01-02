@@ -1,0 +1,416 @@
+{
+  "appid": 12210,
+  "game": "Grand Theft Auto IV: The Complete Edition",
+  "checked": "2027-01-02",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "THETOUR",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, and you cannot miss it."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/achievements/"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-4/missions"}
+      ]
+    },
+    {
+      "achievement": "KEYMISSION1",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, and you cannot miss it."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/achievements/"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-4/missions"}
+      ]
+    },
+    {
+      "achievement": "KEYMISSION2",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, and you cannot miss it."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/achievements/"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-4/missions"}
+      ]
+    },
+    {
+      "achievement": "OPENEDALDERNEY",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater. N'essaie pas de passer les ponts fermés avant : tu prends six étoiles.", "en": "Automatic during the story, and you cannot miss it. Do not try to cross the closed bridges before that: you get six stars."},
+      "spoiler": {"fr": "La dernière île s'ouvre après la mission « Three Leaf Clover ».", "en": "The last island opens after the mission \"Three Leaf Clover\"."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/achievements/"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/walkthrough/"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-4/missions"}
+      ]
+    },
+    {
+      "achievement": "STORYDONE",
+      "tip": {"fr": "Automatique à la fin de l'histoire, impossible à rater. Les deux fins possibles le donnent.", "en": "Automatic at the end of the story, and you cannot miss it. Either of the two endings gives it."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/achievements/"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-4/missions"}
+      ]
+    },
+    {
+      "achievement": "GAMECOMPLETION100",
+      "tip": {"fr": "L'histoire compte pour 60 %. Le reste vient des petits boulots, des 200 pigeons, des 50 cascades et des sorties avec Little Jacob, Brucie et Packie. Les petites amies et les épisodes ajoutés ne comptent pas.", "en": "The story is worth 60%. The rest comes from side jobs, the 200 pigeons, the 50 stunt jumps and outings with Little Jacob, Brucie and Packie. Girlfriends do not count."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/100-percent-checklist/"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-4/100-percent"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/girlfriends/"}
+      ]
+    },
+    {
+      "achievement": "DATING",
+      "tip": {"fr": "Michelle est la plus simple, car tu la rencontres dans l'histoire. Attends plusieurs bons rendez-vous avant de demander à entrer : trop tôt, elle refuse. Kate ne t'invitera jamais.", "en": "Michelle is the easiest, because you meet her in the story. Wait for a few good dates before you ask to come in: too soon and she refuses. Kate never invites you."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/girlfriends/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Warm_Coffee"}
+      ]
+    },
+    {
+      "achievement": "TURKEY",
+      "tip": {"fr": "Les deux pistes Memory Lanes conviennent. Les trois strikes doivent se suivre : surveille ta série, dans n'importe quelle partie.", "en": "Both Memory Lanes alleys work. The three strikes must be in a row: keep an eye on your streak, in any game."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/pool-darts-bowling/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Gobble_Gobble"}
+      ]
+    },
+    {
+      "achievement": "SCOREDARTGAME",
+      "tip": {"fr": "Mets les trois fléchettes dans la fine bande du triple 20, pendant le même tour. Stabilise le curseur avant chaque lancer. Tu peux t'entraîner sans ami, au Steinway Beer Garden ou au Lucky Winkles.", "en": "Put all three darts in the thin triple 20 strip, in the same turn. Steady the cursor before each throw. You can practise alone, at Steinway Beer Garden or Lucky Winkles."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/pool-darts-bowling/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/One_Hundred_and_Eighty"}
+      ]
+    },
+    {
+      "achievement": "QUBBEAT",
+      "tip": {"fr": "Le score à battre est 10 950. Une borne se trouve au Homebrew Café, à Broker, dès le début du jeu. Il n'y a rien à rater : recommence autant que tu veux.", "en": "The score to beat is 10,950. There is a cabinet at the Homebrew Café in Broker, from the start of the game. Nothing can be missed: try again as often as you like."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/qub3d/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/King_of_QUB3D"}
+      ]
+    },
+    {
+      "achievement": "TAXIPASSANGER",
+      "tip": {"fr": "Arrête un taxi, monte à l'arrière et choisis un lieu sur une autre île. Laisse ensuite rouler jusqu'au bout sans passer le trajet.", "en": "Hail a taxi, get in the back and pick a place on another island. Then let it drive all the way without skipping the trip."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/achievements/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/It'll_Cost_You"}
+      ]
+    },
+    {
+      "achievement": "IMPORTDONE",
+      "tip": {"fr": "Les commandes arrivent par e-mail après la mission « Logging On ». Lis-les dans un cybercafé et réponds oui pour voir le véhicule sur la carte. Roule doucement : les dégâts baissent la prime.", "en": "Orders come by email after the mission \"Logging On\". Read them in an internet cafe and answer yes to see the vehicle on the map. Drive gently: damage lowers the pay."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-4/side-activities"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/exotic-exports/"}
+      ]
+    },
+    {
+      "achievement": "DRUGDONE",
+      "tip": {"fr": "Appelle Little Jacob et demande du travail, après la mission « Shadow ». Prends ta propre voiture si elle est plus rapide : c'est permis, et certaines livraisons sont chronométrées.", "en": "Call Little Jacob and ask for work, after the mission \"Shadow\". Use your own car if it is faster: it is allowed, and some deliveries are timed."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/drug-deliveries/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Drug_Delivery"}
+      ]
+    },
+    {
+      "achievement": "WANTEDDONE",
+      "tip": {"fr": "Arrête une voiture de police, ouvre l'ordinateur et choisis les plus recherchés. Il y a 30 cibles : 10 à Algonquin, 10 à Alderney et 10 dans les autres quartiers. L'ordre est libre.", "en": "Stop a police car, open the computer and pick the most wanted list. There are 30 targets: 10 in Algonquin, 10 in Alderney and 10 in the other boroughs. Any order works."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-4/side-activities"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/most-wanted/"}
+      ]
+    },
+    {
+      "achievement": "ASSASSIN",
+      "tip": {"fr": "Les neuf contrats se prennent à une cabine téléphonique d'Alderney, au bord de Port Tudor, après la mission « Truck Hustle ». Ils arrivent dans un ordre au hasard.", "en": "You take the nine contracts at a payphone in Alderney, on the edge of Port Tudor, after the mission \"Truck Hustle\". They come in random order."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-4/side-activities"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/assassinations/"}
+      ]
+    },
+    {
+      "achievement": "STREETRACE",
+      "tip": {"fr": "Appelle Brucie et choisis la course, après la mission « No. 1 ». Il n'y a que neuf circuits : tu devras donc en gagner plusieurs deux fois ou plus.", "en": "Call Brucie and pick the race, after the mission \"No. 1\". There are only nine tracks, so you will have to win several of them twice or more."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/achievements/"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-4/side-activities"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/brucies-races/"}
+      ]
+    },
+    {
+      "achievement": "UNDERALLBRIDGES",
+      "tip": {"fr": "Il y a 14 ponts. Le total déjà fait s'affiche dans les statistiques du joueur, au menu pause.", "en": "There are 14 bridges. Your current total is shown in the player statistics, in the pause menu."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/achievements/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Under_the_Radar"}
+      ]
+    },
+    {
+      "achievement": "FRIENDSLIKEYOU",
+      "tip": {"fr": "Accepte leurs appels entre deux missions et emmène chacun au bowling, aux fléchettes, au billard ou boire un verre, jusqu'à dépasser 90 %. Le menu des statistiques montre le niveau de chaque ami.", "en": "Take their calls between missions and bring each one bowling, to darts, to pool or for a drink, until you pass 90%. The statistics menu shows each friend's level."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/friends/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Liberty_City_(5)"}
+      ]
+    },
+    {
+      "achievement": "STREETLIGHTSDOWN",
+      "missable": true,
+      "tip": {"fr": "Le compteur est celui de la partie : fais l'histoire d'abord, le reste après. Passe les scènes et prends le taxi pour les longs trajets. Le temps en pause ne compte pas.", "en": "The timer is the one of your save: do the story first and the rest later. Skip the scenes and take taxis for long trips. Paused time does not count."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/achievements/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Liberty_City_Minute_(GTA_IV_Achievement)"}
+      ]
+    },
+    {
+      "achievement": "ALLHELITOURTAKEN",
+      "tip": {"fr": "Les vols partent du quai au sud-est d'Algonquin et coûtent 150 $. Il y a cinq circuits, mais seulement deux ou trois hélicoptères à la fois : reviens plus tard pour ceux qui manquent.", "en": "The flights leave from the pier in south-east Algonquin and cost $150. There are five routes but only two or three helicopters at a time: come back later for the missing ones."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/optional-activities/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Higgins_Helitours"}
+      ]
+    },
+    {
+      "achievement": "POOLWIN",
+      "tip": {"fr": "Invite un ami qui joue au billard : Roman, Little Jacob ou Packie. Une table se trouve au Homebrew Café, à Broker. Gagner contre un inconnu ne compte pas.", "en": "Invite a friend who plays pool: Roman, Little Jacob or Packie. There is a table at the Homebrew Café in Broker. Winning against a stranger does not count."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/pool-darts-bowling/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Pool_Shark"}
+      ]
+    },
+    {
+      "achievement": "KEYMISSION3",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, and you cannot miss it."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/achievements/"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-4/missions"}
+      ]
+    },
+    {
+      "achievement": "KEYMISSION4",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, and you cannot miss it."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/achievements/"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-4/missions"}
+      ]
+    },
+    {
+      "achievement": "VIGILDONE",
+      "tip": {"fr": "Arrête une voiture de police, ouvre l'ordinateur et choisis les crimes en cours. Les 20 n'ont pas besoin de se suivre. Ce n'est pas la même liste que celle des plus recherchés.", "en": "Stop a police car, open the computer and pick the current crimes. The 20 do not have to be in a row. This is not the same list as the most wanted one."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-4/side-activities"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/vigilante/"}
+      ]
+    },
+    {
+      "achievement": "SMSTHEFTDONE",
+      "tip": {"fr": "Les commandes commencent après la planque d'Alderney et les missions « Smackdown » et « No. 1 ». Chaque message montre une photo de l'endroit : cherche les mêmes bâtiments.", "en": "Orders start after the Alderney safehouse and the missions \"Smackdown\" and \"No. 1\". Each message shows a picture of the spot: look for the same buildings."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-4/side-activities"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/stevies-car-thefts/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/You_Got_The_Message"}
+      ]
+    },
+    {
+      "achievement": "METRANDOM",
+      "missable": true,
+      "tip": {"fr": "Parle à chaque silhouette bleue sur le radar dès que tu la vois. Certaines rencontres se perdent avec l'histoire : garde plusieurs sauvegardes.", "en": "Talk to every blue figure on the radar as soon as you see it. Some meetings are lost as the story goes on: keep several saves."},
+      "spoiler": {"fr": "Trois personnages n'apparaissent que si tu les as épargnés plus tôt : Ivan, Cherise et Clarence.", "en": "Three characters only appear if you spared them earlier: Ivan, Cherise and Clarence."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/achievements/"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-4/side-activities"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-4/choices"}
+      ]
+    },
+    {
+      "achievement": "KEYMISSION0",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, and you cannot miss it."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/achievements/"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-4/missions"}
+      ]
+    },
+    {
+      "achievement": "SABOMBCAR",
+      "tip": {"fr": "Sors avec Packie jusqu'à 75 % d'amitié : bar, fléchettes, billard ou bowling. Il est libre de 16 h à 6 h du matin.", "en": "Go out with Packie until 75% friendship: drinks, darts, pool or bowling. He is free from 4 pm to 6 am."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-4/100-percent"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/friends/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Dial_B_For_Bomb"}
+      ]
+    },
+    {
+      "achievement": "SATAXI",
+      "missable": true,
+      "tip": {"fr": "Sors avec Roman jusqu'à 60 % d'amitié, par exemple au bowling. Fais-le tôt : plus tard dans l'histoire, ce n'est pas toujours possible.", "en": "Go out with Roman until 60% friendship, for example bowling. Do it early: later in the story it is not always possible."},
+      "spoiler": {"fr": "L'une des deux fins de l'histoire fait mourir Roman.", "en": "One of the two endings of the story kills Roman."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/achievements/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Driving_Mr._Bellic"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-4/choices"}
+      ]
+    },
+    {
+      "achievement": "SAHELI",
+      "tip": {"fr": "Sors avec Brucie jusqu'à 75 % d'amitié : bar, bowling ou spectacle. Il est libre de 7 h à 1 h du matin.", "en": "Go out with Brucie until 75% friendship: drinks, bowling or a show. He is free from 7 am to 1 am."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-4/100-percent"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/friends/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/That's_How_We_Roll!"}
+      ]
+    },
+    {
+      "achievement": "SAGUNCAR",
+      "tip": {"fr": "Sors avec Little Jacob jusqu'à 75 % d'amitié : repas, billard ou fléchettes. Il est libre de 13 h à 4 h du matin.", "en": "Go out with Little Jacob until 75% friendship: meals, pool or darts. He is free from 1 pm to 4 am."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-4/100-percent"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/friends/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Retail_Therapy_(GTA_IV)"}
+      ]
+    },
+    {
+      "achievement": "HALFMILLION",
+      "tip": {"fr": "L'histoire seule rapporte assez : une mission au milieu et la dernière donnent chacune 250 000 $. Évite de trop acheter d'armes avant. Il faut avoir la somme sur toi, en une fois.", "en": "The story alone pays enough: one mission in the middle and the last one give $250,000 each. Avoid buying too many weapons before. You must hold the money all at once."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/achievements/"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/money/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Half_Million"}
+      ]
+    },
+    {
+      "achievement": "USJDONE",
+      "tip": {"fr": "Il y en a 50. Une moto convient pour la plupart. Un message confirme chaque réussite et dit combien il en reste : refaire un saut déjà fait ne compte pas.", "en": "There are 50. A motorbike works for most of them. A message confirms each success and tells how many are left: repeating a jump does not count."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/stunt-jumps/"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-4/pigeons"}
+      ]
+    },
+    {
+      "achievement": "HIDDENPACKAGES",
+      "tip": {"fr": "Les paquets cachés sont 200 pigeons à tuer. Écoute leur roucoulement et cherche leur lueur rouge, plus visible la nuit.", "en": "The hidden packages are 200 pigeons to kill. Listen for their cooing and look for their red glow, easier to see at night."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-4/100-percent-walkthrough/flying-rats/"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-4/pigeons"}
+      ]
+    },
+    {
+      "achievement": "E1INTRO",
+      "tip": {"fr": "Automatique pendant l'histoire de l'épisode, impossible à rater. C'est sa première mission.", "en": "Automatic during the episode's story, and you cannot miss it. It is its first mission."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-4/the-lost-and-damned"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/One_Percenter"}
+      ]
+    },
+    {
+      "achievement": "E1BECOMELEADER",
+      "tip": {"fr": "Automatique pendant l'histoire de l'épisode, impossible à rater. Il arrive au milieu de l'histoire.", "en": "Automatic during the episode's story, and you cannot miss it. It comes halfway through the story."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-4/the-lost-and-damned"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/The_Lost_Boy"}
+      ]
+    },
+    {
+      "achievement": "E1FINISHSTORY",
+      "tip": {"fr": "Automatique à la fin de l'histoire de l'épisode, impossible à rater. Elle compte 22 missions.", "en": "Automatic at the end of the episode's story, and you cannot miss it. It has 22 missions."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-4/the-lost-and-damned"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Easy_Rider"}
+      ]
+    },
+    {
+      "achievement": "E1KNOCKOFF",
+      "tip": {"fr": "Rien ne t'oblige à le faire en une course : le total s'additionne. Enchaîne les courses de motos et frappe à la batte chaque pilote qui passe à ta portée.", "en": "You do not need to do it in one race: the total adds up. Keep playing the bike races and swing the bat at every rider within reach."},
+      "sources": [
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Get_Good_Wood"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/tlad/100-percent-walkthrough/achievements/"}
+      ]
+    },
+    {
+      "achievement": "E1BUDDYSTAT",
+      "tip": {"fr": "Appelle Terry et Clay à chaque guerre de gangs, encore et encore. C'est ce qui fait monter leur résistance le plus vite.", "en": "Call Terry and Clay for every gang war, again and again. That is the fastest way to raise their toughness."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/tlad/100-percent-walkthrough/achievements/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Full_Chat"}
+      ]
+    },
+    {
+      "achievement": "E2BASEJUMP",
+      "tip": {"fr": "Il y en a 15, marqués par une icône de parachute sur la carte. Ils s'ouvrent après la mission « High Dive ».", "en": "There are 15, marked with a parachute icon on the map. They open after the mission High Dive."},
+      "sources": [
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Base_Jumps_in_TBOGT"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/tbogt/100-percent-walkthrough/base-jumps/"}
+      ]
+    },
+    {
+      "achievement": "E2TRINITY",
+      "tip": {"fr": "Automatique pendant l'histoire de l'épisode, impossible à rater. Il tombe avec la mission « Not So Fast ».", "en": "Automatic during the episode's story, and you cannot miss it. It comes with the mission \"Not So Fast\"."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-4/the-ballad-of-gay-tony"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Diamonds_Forever"}
+      ]
+    },
+    {
+      "achievement": "E2STORY",
+      "tip": {"fr": "Automatique à la fin de l'histoire de l'épisode, impossible à rater. Elle compte 26 missions.", "en": "Automatic at the end of the episode's story, and you cannot miss it. It has 26 missions."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-4/the-ballad-of-gay-tony"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Maestro"}
+      ]
+    },
+    {
+      "achievement": "E2DRUGS",
+      "tip": {"fr": "Suis les icônes de pilule sur la carte, après la mission « Corner Kids ». Elles reviennent sans fin et sont de plus en plus dures : vise la tête, un seul tir suffit.", "en": "Follow the pill icons on the map, after the mission Corner Kids. They never run out and get harder each time: aim for the head, one shot is enough."},
+      "sources": [
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Drug_Wars"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/tbogt/100-percent-walkthrough/drug-wars/"}
+      ]
+    },
+    {
+      "achievement": "E2FIGHTC",
+      "tip": {"fr": "L'entrée est dans une ruelle de North Holland, après la mission « Momma's Boy ». Il faut gagner six manches de trois adversaires. À partir de la troisième, ils ont des battes et des couteaux : désarme-les.", "en": "The way in is an alley in North Holland, after the mission Momma's Boy. You must win six rounds of three opponents each. From the third one on, they carry bats and knives: disarm them."},
+      "sources": [
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/L.C._Cage_Fighters"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/tbogt/100-percent-walkthrough/cage-fighting/"}
+      ]
+    },
+    {
+      "achievement": "E2GOLF",
+      "tip": {"fr": "Les quatre balles n'ont pas à se suivre. Une fois la visée et la force trouvées, garde les mêmes et recommence.", "en": "The four balls do not have to be in a row. Once you have found the aim and the power, keep them and repeat."},
+      "sources": [
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Four_Play"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/tbogt/100-percent-walkthrough/achievements/"}
+      ]
+    },
+    {
+      "achievement": "E2FAIRFLAIR",
+      "tip": {"fr": "Finis d'abord l'histoire : tu peux ensuite rejouer chaque mission depuis le téléphone pour améliorer ta note.", "en": "Finish the story first: you can then replay every mission from the phone to improve your score."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/tbogt/100-percent-walkthrough/achievements/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Departure_Time"}
+      ]
+    },
+    {
+      "achievement": "E2FREEFALL",
+      "tip": {"fr": "Monte en hélicoptère jusqu'à l'altitude maximale, saute, et n'ouvre le parachute qu'au tout dernier moment.", "en": "Take a helicopter up to its maximum height, jump, and only open the parachute at the very last moment."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/tbogt/100-percent-walkthrough/achievements/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Adrenaline_Junkie"}
+      ]
+    },
+    {
+      "achievement": "E2DANCE",
+      "tip": {"fr": "Les deux clubs sont Maisonette 9 et Hercules. Va sur la piste, lance la danse et réussis chaque touche en rythme, une fois dans chacun.", "en": "The two clubs are Maisonette 9 and Hercules. Go to the dance floor, start the dance and hit every prompt on the beat, once in each."},
+      "sources": [
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Catch_the_Bus"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/tbogt/100-percent-walkthrough/nightclub-activities/"}
+      ]
+    },
+    {
+      "achievement": "E2ALLFLAIR",
+      "tip": {"fr": "Finis d'abord l'histoire : tu peux ensuite rejouer chaque mission depuis le téléphone et viser ses objectifs un par un.", "en": "Finish the story first: you can then replay every mission from the phone and go for its goals one by one."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/tbogt/100-percent-walkthrough/achievements/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Departure_Time"}
+      ]
+    }
+  ]
+}

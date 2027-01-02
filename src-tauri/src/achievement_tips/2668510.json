@@ -1,0 +1,413 @@
+{
+  "appid": 2668510,
+  "game": "Red Dead Redemption",
+  "checked": "2027-01-02",
+  "hidden": {
+    "ACH01": {"fr": "À la solde du gouvernement", "en": "That Government Boy"},
+    "ACH02": {"fr": "Le pays des opportunités", "en": "Land of Opportunity"},
+    "ACH03": {"fr": "Fils du Mexique", "en": "Sons of Mexico"},
+    "ACH04": {"fr": "Trêve de bavardages", "en": "No More Fancy Words"},
+    "ACH05": {"fr": "À l'état sauvage", "en": "A Savage Soul"},
+    "ACH06": {"fr": "Les bienfaits de la civilisation", "en": "The Benefits of Civilization"},
+    "ACH07": {"fr": "Vers le soleil couchant", "en": "Into the Sunset"},
+    "ACH08": {"fr": "L'inné contre l'acquis", "en": "Nurture or Nature?"},
+    "ACH20": {"fr": "Et j’entends siffler le train...", "en": "Dastardly"},
+    "ACH29": {"fr": "Oups !", "en": "Manifest Destiny"},
+    "ACH33": {"fr": "Toi et moi contre le vent", "en": "Spurred to Victory"},
+    "ACH34": {"fr": "Fidèle canasson", "en": "Heading South on a White Bronco"},
+    "ACH42": {"fr": "Le cercle infernal", "en": "The Downward Spiral"},
+    "ACH43": {"fr": "Qui se ressemble s'assemble", "en": "Judge A Man By The..."},
+    "ACH44": {"fr": "L'amère supérieure", "en": "The Superior Dance"},
+    "ACH45": {"fr": "En paix avec le monde", "en": "All's Right With the World"},
+    "ACH46": {"fr": "All your town are belong to us", "en": "Spinning Plates"},
+    "ACH49": {"fr": "Fan Service", "en": "Fan Service"},
+    "ACH50": {"fr": "Chupa-oups !", "en": "Chupathingy"},
+    "ACH51": {"fr": "Plus la peine de chercher, CJ", "en": "Six Years In The Making"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH01",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater. C'est la toute première mission.", "en": "Automatic during the story, and you cannot miss it. It is the very first mission."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/06/29/red-dead-redemption-trophy-guide/"},
+        {"name": "iRedDead", "url": "https://www.ireddead.com/rdr/guides/exodus-in-america"}
+      ]
+    },
+    {
+      "achievement": "ACH02",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, and you cannot miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/06/29/red-dead-redemption-trophy-guide/"},
+        {"name": "iRedDead", "url": "https://www.ireddead.com/rdr/guides/the-assault-on-fort-mercer"}
+      ]
+    },
+    {
+      "achievement": "ACH03",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, and you cannot miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/06/29/red-dead-redemption-trophy-guide/"},
+        {"name": "iRedDead", "url": "https://www.ireddead.com/rdr/guides/the-gates-of-el-presidio"}
+      ]
+    },
+    {
+      "achievement": "ACH04",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, and you cannot miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/06/29/red-dead-redemption-trophy-guide/"},
+        {"name": "iRedDead", "url": "https://www.ireddead.com/rdr/guides/an-appointed-time"}
+      ]
+    },
+    {
+      "achievement": "ACH05",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, and you cannot miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/06/29/red-dead-redemption-trophy-guide/"},
+        {"name": "iRedDead", "url": "https://www.ireddead.com/rdr/guides/at-home-with-dutch"}
+      ]
+    },
+    {
+      "achievement": "ACH06",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, and you cannot miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/06/29/red-dead-redemption-trophy-guide/"},
+        {"name": "iRedDead", "url": "https://www.ireddead.com/rdr/guides/and-the-truth-will-set-you-free"}
+      ]
+    },
+    {
+      "achievement": "ACH07",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, and you cannot miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/06/29/red-dead-redemption-trophy-guide/"},
+        {"name": "iRedDead", "url": "https://www.ireddead.com/rdr/guides/the-last-enemy-that-shall-be-destroyed"}
+      ]
+    },
+    {
+      "achievement": "ACH08",
+      "tip": {"fr": "Ne t'arrête pas à la dernière mission de l'histoire : il reste une mission d'étranger, qui n'apparaît qu'après. Elle ne peut pas être ratée.", "en": "Do not stop at the last story mission: one Stranger mission is left, and it only shows up afterwards. It cannot be missed."},
+      "spoiler": {"fr": "Elle commence à Blackwater, près de la gare. Suis ensuite les étapes affichées, jusqu'au duel final.", "en": "It starts in Blackwater, near the train station. Then follow the steps shown on screen, up to the final duel."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/06/29/red-dead-redemption-trophy-guide/"},
+        {"name": "iRedDead", "url": "https://www.ireddead.com/rdr/guides/remember-my-family"}
+      ]
+    },
+    {
+      "achievement": "ACH09",
+      "tip": {"fr": "Une mission de l'histoire au Mexique te fait jouer au poker : « Lucky in Love » (nom anglais). Mise gros à chaque tour et ne te couche pas.", "en": "One story mission in Mexico has you play poker: Lucky in Love. Bet big on every round and do not fold."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/06/29/red-dead-redemption-trophy-guide/2"},
+        {"name": "iRedDead", "url": "https://www.ireddead.com/rdr/guides/lucky-in-love"}
+      ]
+    },
+    {
+      "achievement": "ACH10",
+      "tip": {"fr": "Ouvre avec une annonce basse sur des dés que tu as vraiment. Quand un adversaire annonce bien plus de dés que possible, accuse-le de bluffer.", "en": "Open with a low bid on dice you really hold. When an opponent bids far more dice than is likely, call the bluff."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/06/29/red-dead-redemption-trophy-guide/2"},
+        {"name": "iRedDead", "url": "https://www.ireddead.com/rdr/guides/activities-and-minigames"}
+      ]
+    },
+    {
+      "achievement": "ACH11",
+      "tip": {"fr": "Vise à la main à chaque lancer, avec le piquet bien au centre du fer. Tire le bras en arrière, pousse vers l'avant, et lâche quand la jauge arrive au milieu.", "en": "Aim by hand for every throw, with the stake right in the centre of the shoe. Pull back, push forward, and let go when the bar reaches the middle."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/06/29/red-dead-redemption-trophy-guide/2"},
+        {"name": "iRedDead", "url": "https://www.ireddead.com/rdr/guides/activities-and-minigames"}
+      ]
+    },
+    {
+      "achievement": "ACH12",
+      "tip": {"fr": "Chaque repaire s'ouvre en avançant dans l'histoire. Twin Rocks est le premier, peu après le début. Les deux autres arrivent avant le départ pour le Mexique.", "en": "Each hideout opens as the story moves on. Twin Rocks is the first, soon after the start. The other two come before you leave for Mexico."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/06/29/red-dead-redemption-trophy-guide/2"},
+        {"name": "iRedDead", "url": "https://www.ireddead.com/rdr/guides/gang-hideouts-single-player"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/red-dead-redemption/100-percent"}
+      ]
+    },
+    {
+      "achievement": "ACH13",
+      "tip": {"fr": "Tesoro Azul est au Mexique et ne s'ouvre qu'après la mission « The Demon Drink » (nom anglais). Tumbleweed se trouve à New Austin.", "en": "Tesoro Azul is in Mexico and only opens after the mission The Demon Drink. Tumbleweed is in New Austin."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/06/29/red-dead-redemption-trophy-guide/2"},
+        {"name": "iRedDead", "url": "https://www.ireddead.com/rdr/guides/gang-hideouts-single-player"}
+      ]
+    },
+    {
+      "achievement": "ACH14",
+      "tip": {"fr": "Les deux s'ouvrent en même temps : dès que l'histoire t'amène au Mexique.", "en": "Both open at the same time: as soon as the story brings you to Mexico."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/06/29/red-dead-redemption-trophy-guide/2"},
+        {"name": "iRedDead", "url": "https://www.ireddead.com/rdr/guides/gang-hideouts-single-player"}
+      ]
+    },
+    {
+      "achievement": "ACH15",
+      "tip": {"fr": "Choisis les poings dans la roue des armes avant d'entrer. Sans ça, ton personnage se contente de pousser les gens.", "en": "Pick your fists in the weapon wheel before you walk in. Otherwise your character only pushes people."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/06/29/red-dead-redemption-trophy-guide/2"},
+        {"name": "iRedDead", "url": "https://www.ireddead.com/rdr/guides/weapons"}
+      ]
+    },
+    {
+      "achievement": "ACH16",
+      "tip": {"fr": "Les étrangers sont marqués d'un point d'interrogation sur la carte. Les premiers apparaissent après la mission « Nouveaux amis, vieux ennuis ».", "en": "Strangers are marked with a question mark on the map. The first ones appear after the mission New Friends, Old Problems."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/06/29/red-dead-redemption-trophy-guide/2"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/406112.html"}
+      ]
+    },
+    {
+      "achievement": "ACH17",
+      "tip": {"fr": "Il y en a 19, donc tu peux en laisser quatre. Plusieurs se font en plusieurs fois, et certaines attendent une mission de l'histoire : finis-les après celle-ci.", "en": "There are 19, so you can leave four. Some come in several parts, and some wait for a story mission: finish them after the story."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/06/29/red-dead-redemption-trophy-guide/2"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/406112.html"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/red-dead-redemption/100-percent"}
+      ]
+    },
+    {
+      "achievement": "ACH18",
+      "tip": {"fr": "Il te faut le lasso. Le cheval du Kentucky (robe claire) vit à New Austin, le demi-sang hongrois (blanc, tête foncée) au Mexique, le trotteur américain (tout noir) à West Elizabeth. Un cheval déjà dressé est en vente dans les magasins : regarde là pour savoir lequel manque.", "en": "You need the lasso. The Kentucky Saddler (light coat) lives in New Austin, the Hungarian Half-bred (white, dark face) in Mexico, the American Standardbred (all black) in West Elizabeth. A breed you have broken is sold in general stores: look there to see which one is missing."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/06/29/red-dead-redemption-trophy-guide/2"},
+        {"name": "iRedDead", "url": "https://www.ireddead.com/rdr/wildlife-and-other-creatures"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/406070.html"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/red-dead-redemption/73202-guide-to-horses"}
+      ]
+    },
+    {
+      "achievement": "ACH19",
+      "tip": {"fr": "Tue les complices, jamais la cible. Attrape-la au lasso, ligote-la, pose-la sur ton cheval et ramène-la à la prison.", "en": "Kill the gang members, never the target. Lasso the target, hogtie them, put them on your horse and bring them back to the jail."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/06/29/red-dead-redemption-trophy-guide/2"},
+        {"name": "iRedDead", "url": "https://www.ireddead.com/rdr/guides/bounty-hunting"}
+      ]
+    },
+    {
+      "achievement": "ACH21",
+      "tip": {"fr": "Une seule suffit. Le revolver LeMat et le fusil à pompe semi-automatique sont vendus à Escalera. Le pistolet Mauser, la carabine Evans et le fusil Carcano à Blackwater. Un honneur élevé fait baisser les prix de moitié.", "en": "One is enough. The LeMat Revolver and the Semi-auto Shotgun are sold in Escalera. The Mauser Pistol, Evans Repeater and Carcano Rifle in Blackwater. High honor halves the prices."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/06/29/red-dead-redemption-trophy-guide/3"},
+        {"name": "iRedDead", "url": "https://www.ireddead.com/rdr/guides/weapons"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/red-dead-redemption/weapons"}
+      ]
+    },
+    {
+      "achievement": "ACH22",
+      "tip": {"fr": "Ils vivent à Tall Trees, dans West Elizabeth, une région qui s'ouvre après le Mexique. N'oublie pas de dépecer chaque ours, sinon il ne compte pas.", "en": "They live in Tall Trees, in West Elizabeth, a region that opens after Mexico. Do not forget to skin each bear, or it does not count."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/06/29/red-dead-redemption-trophy-guide/3"},
+        {"name": "iRedDead", "url": "https://www.ireddead.com/rdr/wildlife-and-other-creatures"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/red-dead-redemption/hunting"}
+      ]
+    },
+    {
+      "achievement": "ACH23",
+      "tip": {"fr": "Il s'achète chez le tailleur de Thieves' Landing. Il permet aussi de tricher au poker.", "en": "You buy it from the tailor in Thieves' Landing. It also lets you cheat at poker."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/06/29/red-dead-redemption-trophy-guide/3"},
+        {"name": "iRedDead", "url": "https://www.ireddead.com/rdr/guides/outfits"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/406074.html"}
+      ]
+    },
+    {
+      "achievement": "ACH24",
+      "tip": {"fr": "N'utilise aucun code de triche pour aller plus vite : tant qu'un code est actif, aucun succès ne tombe.", "en": "Do not use a cheat code to speed it up: while a code is active, no achievement unlocks."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/405954.html"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/red-dead-redemption/100-percent"}
+      ]
+    },
+    {
+      "achievement": "ACH25",
+      "tip": {"fr": "Un seul des quatre défis suffit, mené jusqu'au niveau 10. Ils se suivent dans le journal : tireur d'élite, survie, chasse et chasse au trésor.", "en": "One of the four challenges is enough, taken to rank 10. Follow them in the journal: Sharpshooter, Survivalist, Master Hunter and Treasure Hunter."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/06/29/red-dead-redemption-trophy-guide/3"},
+        {"name": "iRedDead", "url": "https://www.ireddead.com/rdr/guides/ambient-challenges"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/red-dead-redemption/100-percent"}
+      ]
+    },
+    {
+      "achievement": "ACH27",
+      "tip": {"fr": "Choisis un camp et tiens-t'y. Pour monter vite l'honneur et la réputation : mets le costume élégant, fais-toi prendre à tricher au poker, puis désarme ton adversaire pendant le duel au lieu de le tuer. Recommence autant que tu veux.", "en": "Pick a side and stick to it. To raise both honor and fame quickly: wear the Elegant Suit, get caught cheating at poker, then disarm your opponent in the duel instead of killing them. Repeat as often as you like."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/06/29/red-dead-redemption-trophy-guide/3"},
+        {"name": "iRedDead", "url": "https://www.ireddead.com/rdr/guides/honor-rankings"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/red-dead-redemption/109127-honour-fame-and-drunk-guides/"}
+      ]
+    },
+    {
+      "achievement": "ACH28",
+      "tip": {"fr": "Refais une mission finie depuis le menu des statistiques. La médaille dépend du temps, de la précision et des tirs en pleine tête. « Landon Ricketts Rides Again » (nom anglais), au Mexique, s'y prête bien.", "en": "Replay a finished mission from the stats menu. The medal depends on time, accuracy and headshots. Landon Ricketts Rides Again, in Mexico, suits it well."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/06/29/red-dead-redemption-trophy-guide/3"},
+        {"name": "iRedDead", "url": "https://www.ireddead.com/rdr/guides/landon-ricketts-rides-again"}
+      ]
+    },
+    {
+      "achievement": "ACH29",
+      "tip": {"fr": "Rien à voir avec l'histoire : c'est une chasse, à mener jusqu'au bout.", "en": "Nothing to do with the story: it is a hunt, to be seen through to the end."},
+      "spoiler": {"fr": "Les bisons sont près de Blackwater. Suis le troupeau quand il se disperse et abats-les jusqu'au dernier.", "en": "The buffalo are near Blackwater. Follow the herd when it scatters and kill them down to the last one."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/06/29/red-dead-redemption-trophy-guide/3"},
+        {"name": "iRedDead", "url": "https://www.ireddead.com/rdr/wildlife-and-other-creatures"}
+      ]
+    },
+    {
+      "achievement": "ACH30",
+      "tip": {"fr": "Achète les cartes de région dans les magasins et utilise-les : chacune révèle tous les lieux de sa zone. Il y en a 94 en tout, et le compteur est dans les statistiques.", "en": "Buy the region maps in general stores and use them: each one reveals every place in its area. There are 94 in total, and the counter is in the stats menu."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/06/29/red-dead-redemption-trophy-guide/3"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/red-dead-redemption/100-percent"}
+      ]
+    },
+    {
+      "achievement": "ACH31",
+      "tip": {"fr": "Garde une lettre de grâce sur toi : on en trouve parfois sur les morts. Fais monter ta prime, cache-toi le temps que la recherche se calme, puis donne la lettre au guichet d'une gare.", "en": "Keep a pardon letter on you: dead bodies sometimes carry one. Raise your bounty, hide until the search calms down, then hand in the letter at a train station."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/06/29/red-dead-redemption-trophy-guide/3"},
+        {"name": "iRedDead", "url": "https://www.ireddead.com/rdr/guides/kit-items"}
+      ]
+    },
+    {
+      "achievement": "ACH32",
+      "tip": {"fr": "Le détail se suit dans les statistiques : histoire, étrangers, défis, lieux, tenues, repaires, primes, petits boulots, jeux, armes rares et planques. L'étranger « I Know You » (nom anglais) n'est pas demandé.", "en": "Follow the details in the stats menu: story, strangers, challenges, places, outfits, hideouts, bounties, jobs, minigames, rare weapons and safehouses. The stranger I Know You is not required."},
+      "spoiler": {"fr": "La tenue de marshal s'obtient après la fin de l'histoire : vide les cinq repaires de New Austin en moins de 24 heures de jeu, sans voyage rapide.", "en": "The US Marshal uniform comes after the end of the story: clear the five New Austin hideouts in under 24 in-game hours, without fast travel."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/06/29/red-dead-redemption-trophy-guide/3"},
+        {"name": "iRedDead", "url": "https://www.ireddead.com/rdr/guides/100-percent-completion-breakdown"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/red-dead-redemption/100-percent"},
+        {"name": "iRedDead", "url": "https://www.ireddead.com/rdr/guides/outfits"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/406074.html"}
+      ]
+    },
+    {
+      "achievement": "ACH33",
+      "missable": true,
+      "tip": {"fr": "À préparer dès les premières missions : on le manque facilement sans s'en rendre compte.", "en": "Prepare for it from the first missions: it is easy to miss without noticing."},
+      "spoiler": {"fr": "Garde le même cheval en vie pendant 20 missions, et n'en attache pas un autre à une barre d'attelage.", "en": "Keep the same horse alive for 20 missions, and do not hitch another one at a hitching post."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/06/29/red-dead-redemption-trophy-guide/4"},
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/405954.html"}
+      ]
+    },
+    {
+      "achievement": "ACH34",
+      "tip": {"fr": "Il te faut d'abord un cheval précis, que tu ne trouves pas au début de l'histoire.", "en": "You first need one exact horse, which you cannot find early in the story."},
+      "spoiler": {"fr": "Le demi-sang hongrois est blanc avec la tête foncée. Dresse-le au Mexique avant de provoquer les marshals.", "en": "The Hungarian Half-bred is white with a dark face. Break one in Mexico before you provoke the marshals."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/06/29/red-dead-redemption-trophy-guide/2"},
+        {"name": "iRedDead", "url": "https://www.ireddead.com/rdr/wildlife-and-other-creatures"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/red-dead-redemption/73202-guide-to-horses"}
+      ]
+    },
+    {
+      "achievement": "ACH39",
+      "tip": {"fr": "Une fois à West Elizabeth, va à Tall Trees : ours, castors, mouflons et élans y vivent. Les mouettes sont à Blackwater, et les hiboux ne sortent que la nuit. Le compteur est dans les statistiques, rubrique Divers.", "en": "Once in West Elizabeth, go to Tall Trees: bears, beavers, bighorns and elk live there. Seagulls are in Blackwater, and owls only come out at night. The counter is in the stats menu, under Misc."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/06/29/red-dead-redemption-trophy-guide/4"},
+        {"name": "iRedDead", "url": "https://www.ireddead.com/rdr/wildlife-and-other-creatures"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/red-dead-redemption/hunting"}
+      ]
+    },
+    {
+      "achievement": "ACH40",
+      "tip": {"fr": "Le tomahawk s'achète au magasin de Manzanita Post. Pour l'oiseau, approche-toi d'un oiseau posé et lance quand il s'envole. Pour le repaire à vider au tomahawk, Pike's Basin est le plus simple : les ennemis bougent peu.", "en": "You buy the tomahawk at the Manzanita Post store. For the bird, get close to one on the ground and throw as it takes off. For the hideout done with tomahawks only, Pike's Basin is the easiest: enemies there barely move."},
+      "sources": [
+        {"name": "iRedDead", "url": "https://www.ireddead.com/rdr/news/rdr-gaming-tips-tomahawk-ambient-challenges"},
+        {"name": "Aurora Angalecia", "url": "https://aurora-angalecia.blogspot.com/2023/08/red-dead-redemption-complete-tomahawk.html"}
+      ]
+    },
+    {
+      "achievement": "ACH41",
+      "tip": {"fr": "Le fusil explosif se vend à Blackwater, et c'est l'arme la plus chère : 10 000 $, ou 5 000 $ avec un honneur élevé. Mets l'argent de côté avant.", "en": "The Explosive Rifle is sold in Blackwater, and it is the most expensive weapon: $10,000, or $5,000 with high honor. Save up first."},
+      "sources": [
+        {"name": "iRedDead", "url": "https://www.ireddead.com/rdr/guides/ambient-challenges"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/red-dead-redemption/weapons"}
+      ]
+    },
+    {
+      "achievement": "ACH42",
+      "tip": {"fr": "Automatique pendant l'histoire d'Undead Nightmare, impossible à rater.", "en": "Automatic during the Undead Nightmare story, and you cannot miss it."},
+      "sources": [
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/red-dead-redemption/94263-undead-nightmare-achievement-trophy-guide"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/red-dead-redemption/undead-nightmare"}
+      ]
+    },
+    {
+      "achievement": "ACH43",
+      "tip": {"fr": "Automatique pendant l'histoire d'Undead Nightmare, impossible à rater. Il faut les deux missions.", "en": "Automatic during the Undead Nightmare story, and you cannot miss it. It takes both missions."},
+      "sources": [
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/red-dead-redemption/94263-undead-nightmare-achievement-trophy-guide"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/red-dead-redemption/undead-nightmare"}
+      ]
+    },
+    {
+      "achievement": "ACH44",
+      "tip": {"fr": "Automatique pendant l'histoire d'Undead Nightmare, impossible à rater.", "en": "Automatic during the Undead Nightmare story, and you cannot miss it."},
+      "sources": [
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/red-dead-redemption/94263-undead-nightmare-achievement-trophy-guide"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/red-dead-redemption/undead-nightmare"}
+      ]
+    },
+    {
+      "achievement": "ACH45",
+      "tip": {"fr": "Automatique à la fin de l'histoire d'Undead Nightmare, impossible à rater.", "en": "Automatic at the end of the Undead Nightmare story, and you cannot miss it."},
+      "sources": [
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/red-dead-redemption/94263-undead-nightmare-achievement-trophy-guide"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/red-dead-redemption/undead-nightmare"}
+      ]
+    },
+    {
+      "achievement": "ACH46",
+      "tip": {"fr": "Garde-le pour un moment où tu peux tout enchaîner : rien ne reste acquis longtemps.", "en": "Keep it for a time when you can do everything in one go: nothing stays won for long."},
+      "spoiler": {"fr": "Il y a 20 villes à libérer. Fort Mercer, El Presidio et Casa Madrugada sont toujours sûres. Une ville sauvée finit par être attaquée de nouveau : surveille la carte et retourne la défendre avant qu'elle ne tombe.", "en": "There are 20 towns to free. Fort Mercer, El Presidio and Casa Madrugada are always safe. A saved town ends up under attack again: watch the map and go back to defend it before it falls."},
+      "sources": [
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/red-dead-redemption/94263-undead-nightmare-achievement-trophy-guide"},
+        {"name": "iRedDead", "url": "https://www.ireddead.com/undeadnightmare/guides/towns-saved"}
+      ]
+    },
+    {
+      "achievement": "ACH47",
+      "tip": {"fr": "Il faut l'histoire, les six missions de survivants, toutes les villes, les quatre défis, les cinq cimetières, les personnes disparues et la tenue de chasseur de morts-vivants.", "en": "You need the story, the six survivor missions, every town, the four challenges, the five graveyards, the missing persons and the Undead Hunter outfit."},
+      "sources": [
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/red-dead-redemption/94263-undead-nightmare-achievement-trophy-guide"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/red-dead-redemption/undead-nightmare"}
+      ]
+    },
+    {
+      "achievement": "ACH48",
+      "tip": {"fr": "Quatre défis, cinq niveaux chacun. Pour les cinq ennemis en feu, mets du phosphore sur tes balles. Devant El Presidio, les quatre sortes de morts-vivants sont réunies. Fusil de précision en main, les exécutions au contact comptent aussi.", "en": "Four challenges, five ranks each. For the five flaming enemies, put phosphorus on your bullets. All four kinds of undead gather outside El Presidio. With a sniper rifle in hand, close-range executions count too."},
+      "sources": [
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/red-dead-redemption/94263-undead-nightmare-achievement-trophy-guide"},
+        {"name": "iRedDead", "url": "https://www.ireddead.com/undeadnightmare/guides/undead-challenges"}
+      ]
+    },
+    {
+      "achievement": "ACH49",
+      "tip": {"fr": "Il n'est pas possible de l'avoir tôt : deux des défis du journal doivent être finis avant.", "en": "You cannot get it early: two of the journal challenges must be finished first."},
+      "spoiler": {"fr": "La licorne apparaît quand tu as dompté les quatre chevaux de l'Apocalypse et tué le chupacabra. Cherche près de Torquemada, là où trois chevaux sont dessinés sur la carte.", "en": "The unicorn appears once you have broken the Four Horses of the Apocalypse and killed the chupacabra. Look near Torquemada, where three horses are drawn on the map."},
+      "sources": [
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/red-dead-redemption/94263-undead-nightmare-achievement-trophy-guide"},
+        {"name": "iRedDead", "url": "https://www.ireddead.com/undeadnightmare/guides/undead-challenges"}
+      ]
+    },
+    {
+      "achievement": "ACH50",
+      "tip": {"fr": "Il fait partie d'un des défis du journal : avance dans celui de la chasse.", "en": "It is part of one of the journal challenges: move on with the hunting one."},
+      "spoiler": {"fr": "Il n'apparaît qu'au cinquième et dernier niveau de ce défi, au hasard, au Mexique. Un message et une zone sur la carte t'indiquent qu'il est proche.", "en": "It only appears at the fifth and last rank of that challenge, at random, in Mexico. A message and an area on the map tell you it is close."},
+      "sources": [
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/red-dead-redemption/94263-undead-nightmare-achievement-trophy-guide"},
+        {"name": "iRedDead", "url": "https://www.ireddead.com/undeadnightmare/guides/undead-challenges"}
+      ]
+    },
+    {
+      "achievement": "ACH51",
+      "tip": {"fr": "Une mission de survivant t'y mène tout droit.", "en": "One survivor mission leads you straight to it."},
+      "spoiler": {"fr": "Parle au chasseur à Tanner's Reach, dans Tall Trees. Les zones à fouiller s'affichent ensuite sur la carte. Un seul suffit, et il s'enfuit sans se battre.", "en": "Talk to the hunter at Tanner's Reach, in Tall Trees. The areas to search then show on the map. One is enough, and it runs away without a fight."},
+      "sources": [
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/red-dead-redemption/94263-undead-nightmare-achievement-trophy-guide"},
+        {"name": "iRedDead", "url": "https://www.ireddead.com/undeadnightmare/guides/birth-of-the-conservation-movement"}
+      ]
+    }
+  ]
+}
