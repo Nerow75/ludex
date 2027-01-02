@@ -16,6 +16,69 @@
   },
   "tips": [
     {
+      "achievement": "TrophyTitle_01_fiber_Steam",
+      "tip": {"fr": "Une étape de l'histoire avec une date limite : si tu la dépasses, la partie est perdue. Termine avec quelques jours d'avance.", "en": "A story step with a deadline: miss it and the game is over. Finish with a few days to spare."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/persona-5-guide-tips-and-tricks-persona-negotiations-tv-quiz-classroom-and-exam-answers"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/195346/article/persona-5-royal-9-crafty-tips-to-become-an-ultimate-phantom-thief-beginners-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-royal/"}
+      ]
+    },
+    {
+      "achievement": "TrophyTitle_02_fiber_Steam",
+      "tip": {"fr": "Une étape de l'histoire avec une date limite : si tu la dépasses, la partie est perdue. Termine avec quelques jours d'avance.", "en": "A story step with a deadline: miss it and the game is over. Finish with a few days to spare."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/persona-5-guide-tips-and-tricks-persona-negotiations-tv-quiz-classroom-and-exam-answers"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/195346/article/persona-5-royal-9-crafty-tips-to-become-an-ultimate-phantom-thief-beginners-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-royal/"}
+      ]
+    },
+    {
+      "achievement": "TrophyTitle_03_fiber_Steam",
+      "tip": {"fr": "Une étape de l'histoire avec une date limite : si tu la dépasses, la partie est perdue. Termine avec quelques jours d'avance.", "en": "A story step with a deadline: miss it and the game is over. Finish with a few days to spare."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/persona-5-guide-tips-and-tricks-persona-negotiations-tv-quiz-classroom-and-exam-answers"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/195346/article/persona-5-royal-9-crafty-tips-to-become-an-ultimate-phantom-thief-beginners-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-royal/"}
+      ]
+    },
+    {
+      "achievement": "TrophyTitle_04_fiber_Steam",
+      "tip": {"fr": "Une étape de l'histoire avec une date limite : si tu la dépasses, la partie est perdue. Termine avec quelques jours d'avance.", "en": "A story step with a deadline: miss it and the game is over. Finish with a few days to spare."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/persona-5-guide-tips-and-tricks-persona-negotiations-tv-quiz-classroom-and-exam-answers"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/195346/article/persona-5-royal-9-crafty-tips-to-become-an-ultimate-phantom-thief-beginners-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-royal/"}
+      ]
+    },
+    {
+      "achievement": "TrophyTitle_05_fiber_Steam",
+      "tip": {"fr": "Une étape de l'histoire avec une date limite : si tu la dépasses, la partie est perdue. Termine avec quelques jours d'avance.", "en": "A story step with a deadline: miss it and the game is over. Finish with a few days to spare."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/persona-5-guide-tips-and-tricks-persona-negotiations-tv-quiz-classroom-and-exam-answers"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/195346/article/persona-5-royal-9-crafty-tips-to-become-an-ultimate-phantom-thief-beginners-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-royal/"}
+      ]
+    },
+    {
+      "achievement": "TrophyTitle_06_fiber_Steam",
+      "tip": {"fr": "Une étape de l'histoire avec une date limite : si tu la dépasses, la partie est perdue. Termine avec quelques jours d'avance.", "en": "A story step with a deadline: miss it and the game is over. Finish with a few days to spare."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/persona-5-guide-tips-and-tricks-persona-negotiations-tv-quiz-classroom-and-exam-answers"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/195346/article/persona-5-royal-9-crafty-tips-to-become-an-ultimate-phantom-thief-beginners-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-royal/"}
+      ]
+    },
+    {
+      "achievement": "TrophyTitle_07_fiber_Steam",
+      "tip": {"fr": "Une étape de l'histoire avec une date limite : si tu la dépasses, la partie est perdue. Termine avec quelques jours d'avance.", "en": "A story step with a deadline: miss it and the game is over. Finish with a few days to spare."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/persona-5-guide-tips-and-tricks-persona-negotiations-tv-quiz-classroom-and-exam-answers"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/195346/article/persona-5-royal-9-crafty-tips-to-become-an-ultimate-phantom-thief-beginners-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-royal/"}
+      ]
+    },
+    {
       "achievement": "TrophyTitle_09_fiber_Steam",
       "missable": true,
       "tip": {"fr": "Une partie de l'histoire reste fermée si tu négliges certains Confidents. Garde une sauvegarde à part, début novembre.", "en": "Part of the story stays closed if you neglect some Confidants. Keep a separate save in early November."},
@@ -132,6 +195,14 @@
       "sources": [
         {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-royal/"},
         {"name": "VGKami", "url": "https://vgkami.com/persona-5-royal-complete-mini-game-guide/"}
+      ]
+    },
+    {
+      "achievement": "TrophyTitle_44_fiber_Steam",
+      "tip": {"fr": "Joue aux machines à pince de la salle d'arcade d'Akihabara. Une partie coûte peu et la chance compte beaucoup : rejoue jusqu'à gagner un lot.", "en": "Play the crane games at the Akihabara arcade. A go is cheap and luck matters a lot: keep playing until you win a prize."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/persona-5-royal-how-to-get-all-room-decorations/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-royal/"}
       ]
     },
     {

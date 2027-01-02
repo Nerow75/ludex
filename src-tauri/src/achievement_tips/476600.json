@@ -56,6 +56,14 @@
       ]
     },
     {
+      "achievement": "LEVEL_6A",
+      "tip": {"fr": "C'est la sixième mission, aux commandes d'un char. Élimine les ennemis sans foncer et surveille ta barre de blindage.", "en": "This is the sixth mission, at the controls of a tank. Take out enemies without rushing in and watch your armour bar."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/126700/article/call-of-duty-ww2-how-to-unlock-gasoline-cowboy-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/call-of-duty-wwii/"}
+      ]
+    },
+    {
       "achievement": "LEVEL_7A",
       "tip": {"fr": "Reste accroupi et élimine en silence les ennemis sur ton chemin, au corps à corps. Attention aux chiens.", "en": "Stay low and take out the enemies in your way silently, up close. Watch out for dogs."},
       "sources": [
@@ -69,6 +77,14 @@
       "sources": [
         {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/call-of-duty-wwii/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/126713/article/call-of-duty-ww2-how-to-unlock-suppressive-fire-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "LEVEL_10A",
+      "tip": {"fr": "Si un garde te repère, recharge le point de contrôle placé avant le passage discret et recommence, autant de fois qu'il faut.", "en": "If a guard spots you, reload the checkpoint just before the stealth section and try again, as often as needed."},
+      "sources": [
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/call-of-duty-wwii-all-stealth-achievements"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/call-of-duty-wwii/"}
       ]
     }
   ]

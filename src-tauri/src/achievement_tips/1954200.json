@@ -54,6 +54,22 @@
       ]
     },
     {
+      "achievement": "ACH_LOCATION_VILLAGE",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/kena-bridge-of-spirits/"}
+      ]
+    },
+    {
+      "achievement": "ACH_LOCATION_FOREST",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/kena-bridge-of-spirits/"}
+      ]
+    },
+    {
       "achievement": "ACH_LOCATION_FARM",
       "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
       "sources": [
@@ -136,6 +152,38 @@
     {
       "achievement": "ACH_RELIC_HARPOON",
       "tip": {"fr": "Automatique pendant l'histoire : rien à chercher.", "en": "Automatic during the story: nothing to look for."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/kena-bridge-of-spirits/"}
+      ]
+    },
+    {
+      "achievement": "ACH_BOSS_TARO",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/kena-bridge-of-spirits/"}
+      ]
+    },
+    {
+      "achievement": "ACH_BOSS_WOODSMITH",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/kena-bridge-of-spirits/"}
+      ]
+    },
+    {
+      "achievement": "ACH_BOSS_TOSHI",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/kena-bridge-of-spirits/"}
+      ]
+    },
+    {
+      "achievement": "ACH_BOSS_ROT_GOD",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
         {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/kena-bridge-of-spirits/"}

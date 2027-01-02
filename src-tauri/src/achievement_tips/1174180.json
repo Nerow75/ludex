@@ -18,6 +18,92 @@
   },
   "tips": [
     {
+      "achievement": "Achievement1",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/red-dead-redemption-2-how-many-chapters-are-there"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/rdr2-missions-list/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"}
+      ]
+    },
+    {
+      "achievement": "Achievement2",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/rdr2-missions-list/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"}
+      ]
+    },
+    {
+      "achievement": "Achievement3",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/red-dead-redemption-2-how-many-chapters-are-there"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/rdr2-missions-list/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"}
+      ]
+    },
+    {
+      "achievement": "Achievement4",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/red-dead-redemption-2-how-many-chapters-are-there"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/rdr2-missions-list/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"}
+      ]
+    },
+    {
+      "achievement": "Achievement5",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/red-dead-redemption-2-how-many-chapters-are-there"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/rdr2-missions-list/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"}
+      ]
+    },
+    {
+      "achievement": "Achievement6",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/red-dead-redemption-2-how-many-chapters-are-there"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/rdr2-missions-list/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"}
+      ]
+    },
+    {
+      "achievement": "Achievement7",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/rdr2-missions-list/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"}
+      ]
+    },
+    {
+      "achievement": "Achievement8",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/rdr2-missions-list/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"}
+      ]
+    },
+    {
+      "achievement": "Achievement9",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/rdr2-missions-list/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"}
+      ]
+    },
+    {
+      "achievement": "Achievement10",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/red-dead-redemption-2-how-many-chapters-are-there"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/rdr2-missions-list/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"}
+      ]
+    },
+    {
       "achievement": "Achievement12",
       "tip": {"fr": "Tout n'est pas demandé : pour certaines catégories, une petite partie suffit. Suis la liste « Progression totale » du menu plutôt que de tout ramasser.", "en": "Not everything is required: for some categories a small part is enough. Follow the \"Total Completion\" list in the menu rather than picking up everything."},
       "sources": [
