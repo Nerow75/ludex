@@ -1,0 +1,287 @@
+{
+  "appid": 2174380,
+  "game": "Call of the Elder Gods",
+  "checked": "2027-01-02",
+  "hidden": {
+    "ACH_L01_SECRET_OBJECT": {"fr": "L'affreux vieillard", "en": "The Terrible Old Man"},
+    "ACH_L02_SECRET_OBJECT": {"fr": "La réunion de Peaslee", "en": "Peaslee’s Parliament"},
+    "ACH_L03_SECRET_OBJECT": {"fr": "L'homme derrière le rideau", "en": "The Man Behind the Curtain"},
+    "ACH_L04_SECRET_OBJECT": {"fr": "Cultes indicibles", "en": "Unspeakable Cults"},
+    "ACH_L05_SECRET_OBJECT": {"fr": "Le questeur romain", "en": "The Roman Quaestor"},
+    "ACH_L06_SECRET_OBJECT": {"fr": "Sa place est dans un musée (pnakotique) !", "en": "It Belongs in a (Pnakotic) Museum!"},
+    "ACH_L00_PLAY_COTS": {"fr": "Vous avez encore regardé dans un guide...", "en": "You Looked That Up in a Guide... Again!"},
+    "ACH_L01_FLOWERS": {"fr": "C'est le bouquet", "en": "Bouquet"},
+    "ACH_L02_BACKWARDS": {"fr": "Ça se mange froid", "en": "Best Served Cold"},
+    "ACH_L03_SARCASTIC": {"fr": "Sale gosse !", "en": "You Damn Brat!"},
+    "ACH_L04_DIED": {"fr": "Je peux tenir dix minutes sans respirer !", "en": "I can hold my breath for ten minutes!"},
+    "ACH_L04_VIGILANTE": {"fr": "Cette ville a peur de moi", "en": "This City is Afraid of Me"},
+    "ACH_L05_ARCADIA": {"fr": "Laissez-le tranquille, bon sang !", "en": "Leave Him the F*ck Alone!"},
+    "ACH_L06_RYAN": {"fr": "Mauvais jeu... ou peut-être pas", "en": "Wrong Game... or Maybe Not"},
+    "ACH_L06_DEAR_OLD_PAL": {"fr": "Têtue jusqu'au bout", "en": "Hard-Headed to the Very End"},
+    "ACH_L06_DR_WEST": {"fr": "Toujours faire confiance au docteur", "en": "Always Trust the Doctor"},
+    "ACH_L06_OOTB": {"fr": "Méta-référence", "en": "Meta-Reference"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_L00_INTRO_END",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/call-of-the-elder-gods"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/call-of-the-elder-gods-trophy-guides"}
+      ]
+    },
+    {
+      "achievement": "ACH_L01_HARRYHOUSE_END",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/call-of-the-elder-gods"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/call-of-the-elder-gods-trophy-guides"}
+      ]
+    },
+    {
+      "achievement": "ACH_L02_CAVE_END",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/call-of-the-elder-gods"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/call-of-the-elder-gods-trophy-guides"}
+      ]
+    },
+    {
+      "achievement": "ACH_L03_CULT_END",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/call-of-the-elder-gods"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/call-of-the-elder-gods-trophy-guides"}
+      ]
+    },
+    {
+      "achievement": "ACH_L04_SNOW_END",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/call-of-the-elder-gods"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/call-of-the-elder-gods-trophy-guides"}
+      ]
+    },
+    {
+      "achievement": "ACH_L05_SHIP_END",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/call-of-the-elder-gods"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/call-of-the-elder-gods-trophy-guides"}
+      ]
+    },
+    {
+      "achievement": "ACH_L06_PNAKOTUS_END",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/call-of-the-elder-gods"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/call-of-the-elder-gods-trophy-guides"}
+      ]
+    },
+    {
+      "achievement": "ACH_L03_DREAM_END",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/call-of-the-elder-gods"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/call-of-the-elder-gods-trophy-guides"}
+      ]
+    },
+    {
+      "achievement": "ACH_L04_FLASHBACK_END",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/call-of-the-elder-gods"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/call-of-the-elder-gods-trophy-guides"}
+      ]
+    },
+    {
+      "achievement": "ACH_L05_PNAKOTUS_END",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/call-of-the-elder-gods"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/call-of-the-elder-gods-trophy-guides"}
+      ]
+    },
+    {
+      "achievement": "ACH_L05_FUTURE_END",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/call-of-the-elder-gods"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/call-of-the-elder-gods-trophy-guides"}
+      ]
+    },
+    {
+      "achievement": "ACH_L06_OPEN_DOOR",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/call-of-the-elder-gods"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/call-of-the-elder-gods-trophy-guides"}
+      ]
+    },
+    {
+      "achievement": "ACH_JOURNAL50",
+      "tip": {"fr": "Chaque indice trouvé remplit le journal. S'il t'en manque à la fin, rejoue le chapitre concerné depuis le menu.", "en": "Every clue you find fills the journal. If some are missing at the end, replay that chapter from the menu."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/call-of-the-elder-gods"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/call-of-the-elder-gods-walkthrough-prologue"}
+      ]
+    },
+    {
+      "achievement": "ACH_JOURNAL100",
+      "tip": {"fr": "Chaque indice trouvé remplit le journal. S'il t'en manque à la fin, rejoue le chapitre concerné depuis le menu.", "en": "Every clue you find fills the journal. If some are missing at the end, replay that chapter from the menu."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/call-of-the-elder-gods"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/call-of-the-elder-gods-walkthrough-prologue"}
+      ]
+    },
+    {
+      "achievement": "ACH_L01_SECRET_OBJECT",
+      "tip": {"fr": "Il y a trois objets secrets dans le chapitre 1 : deux à l'étage du manoir, un dans le jardin.", "en": "Chapter 1 has three secret objects: two upstairs in the manor, one in the garden."},
+      "spoiler": {"fr": "Le permis est sur un banc de la pièce sombre à l'étage. Le mot est derrière un fauteuil, sur le balcon intérieur à gauche de l'escalier. Le couteau est sur des sacs, à droite en sortant au jardin.", "en": "The licence is on a bench in the dark room upstairs. The note is behind an armchair, on the indoor balcony left of the stairs. The knife is on some sacks, to the right as you step into the garden."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/call-of-the-elder-gods"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/call-of-the-elder-gods-trophy-guides"}
+      ]
+    },
+    {
+      "achievement": "ACH_L02_SECRET_OBJECT",
+      "tip": {"fr": "Chapitre 2, dans la première grande zone ouverte : suis le bord gauche jusqu'à l'eau.", "en": "Chapter 2, in the first large open area: follow the left edge down to the water."},
+      "spoiler": {"fr": "C'est un vieux magnétophone, posé dans l'ombre.", "en": "It is an old tape recorder, lying in the dark."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/call-of-the-elder-gods"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/call-of-the-elder-gods-trophy-guides"}
+      ]
+    },
+    {
+      "achievement": "ACH_L03_SECRET_OBJECT",
+      "tip": {"fr": "Chapitre 3, tout à la fin : dans le bureau où mène l'ascenseur, regarde de près les piliers.", "en": "Chapter 3, near the very end: in the office the lift takes you to, look closely at the pillars."},
+      "spoiler": {"fr": "Deux boutons sont cachés sur le côté des piliers, près de la porte. Appuie sur les deux pour ouvrir la pièce secrète.", "en": "Two buttons are hidden on the sides of the pillars, near the door. Press both to open the secret room."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/call-of-the-elder-gods"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/call-of-the-elder-gods-trophy-guides"}
+      ]
+    },
+    {
+      "achievement": "ACH_L04_SECRET_OBJECT",
+      "tip": {"fr": "Chapitre 4 : après le premier bâtiment, entre dans celui de gauche et regarde sous les lits.", "en": "Chapter 4: after the first building, enter the one on the left and look under the beds."},
+      "spoiler": {"fr": "C'est un livre.", "en": "It is a book."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/call-of-the-elder-gods"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/call-of-the-elder-gods-trophy-guides"}
+      ]
+    },
+    {
+      "achievement": "ACH_L05_SECRET_OBJECT",
+      "tip": {"fr": "Chapitre 5, dans la grande bibliothèque du passé : juste avant de monter par le rayon de lumière, cherche une petite rampe à gauche.", "en": "Chapter 5, in the great library of the past: just before the beam of light lifts you, look for a small ramp on the left."},
+      "spoiler": {"fr": "Elle mène à une petite épée romaine, posée au sol.", "en": "It leads to a small Roman sword, lying on the floor."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/call-of-the-elder-gods"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/call-of-the-elder-gods-trophy-guides"}
+      ]
+    },
+    {
+      "achievement": "ACH_L06_SECRET_OBJECT",
+      "tip": {"fr": "Chapitre 6 : passe la grande porte, descends la rampe et cherche des traces de pas au sol.", "en": "Chapter 6: go through the great door, down the ramp, and look for footprints on the ground."},
+      "spoiler": {"fr": "Le livre est caché juste en face des traces, derrière le gros bloc de pierre.", "en": "The book is hidden right in front of the footprints, behind the big block of stone."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/call-of-the-elder-gods"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/call-of-the-elder-gods-trophy-guides"}
+      ]
+    },
+    {
+      "achievement": "ACH_L00_PLAY_COTS",
+      "tip": {"fr": "Dans le prologue, un air précis se joue sur le piano. L'ordre des touches est dans les guides en lien.", "en": "In the prologue, a particular tune can be played on the piano. The order of the keys is in the linked guides."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/call-of-the-elder-gods"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/call-of-the-elder-gods-walkthrough-prologue"}
+      ]
+    },
+    {
+      "achievement": "ACH_L01_FLOWERS",
+      "tip": {"fr": "Chapitre 1 : prends les fleurs blanches en bas à droite des étagères de la serre, et offre-les.", "en": "Chapter 1: take the flowers from the bottom right shelf of the greenhouse, and give them to someone."},
+      "spoiler": {"fr": "Pose-les sur le banc devant la statue de Norah, dans le jardin.", "en": "Place them on the bench in front of Norah's statue, in the garden."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/call-of-the-elder-gods"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/call-of-the-elder-gods-trophy-guides"}
+      ]
+    },
+    {
+      "achievement": "ACH_L02_BACKWARDS",
+      "tip": {"fr": "Chapitre 2, énigme des touches musicales : une fois la statuette à sa place, joue la dernière suite à l'envers.", "en": "Chapter 2, musical keys puzzle: once the statuette is in place, play the last sequence backwards."},
+      "spoiler": {"fr": "Joue 3, 5, 2, 4. La statuette gèle au lieu de brûler : va ensuite la reprendre.", "en": "Play 3, 5, 2, 4. The statuette freezes instead of burning: then go and pick it up."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/call-of-the-elder-gods"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/call-of-the-elder-gods-trophy-guides"}
+      ]
+    },
+    {
+      "achievement": "ACH_L03_SARCASTIC",
+      "tip": {"fr": "Au début du chapitre 3, choisis toujours la réponse sarcastique. Attention, la dernière à choisir n'est pas signalée comme telle.", "en": "At the start of chapter 3, always pick the sarcastic answer. Careful, the last one to pick is not marked as such."},
+      "spoiler": {"fr": "Termine par « Yes, he might help you with your medical condition » (texte anglais).", "en": "End with \"Yes, he might help you with your medical condition\"."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/call-of-the-elder-gods"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/call-of-the-elder-gods-trophy-guides"}
+      ]
+    },
+    {
+      "achievement": "ACH_L04_DIED",
+      "tip": {"fr": "Chapitre 4, sous l'eau : avance jusqu'à ce qu'il soit question des dix minutes d'air, puis ne bouge plus pendant quelques minutes.", "en": "Chapter 4, underwater: move on until the ten minutes of air are mentioned, then stay still for a few minutes."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/call-of-the-elder-gods"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/call-of-the-elder-gods-trophy-guides"}
+      ]
+    },
+    {
+      "achievement": "ACH_L04_VIGILANTE",
+      "tip": {"fr": "Chapitre 4, dans la partie qui se passe autrefois : fouille la corbeille derrière le bureau de la première pièce.", "en": "Chapter 4, in the part set in the past: search the bin behind the desk in the first room."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/call-of-the-elder-gods"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/call-of-the-elder-gods-trophy-guides"}
+      ]
+    },
+    {
+      "achievement": "ACH_L05_ARCADIA",
+      "tip": {"fr": "Vers la fin du chapitre 5, au réveil dans le laboratoire : sors, va à gauche, entre dans le premier bureau et allume l'écran.", "en": "Near the end of chapter 5, after waking up in the lab: leave the room, go left, enter the first office and turn on the monitor."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/call-of-the-elder-gods"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/call-of-the-elder-gods-trophy-guides"}
+      ]
+    },
+    {
+      "achievement": "ACH_L06_RYAN",
+      "tip": {"fr": "Chapitre 6 : passe la grande porte, mais ne descends pas la rampe. Cherche un cube tout au fond.", "en": "Chapter 6: go through the great door, but do not go down the ramp. Look for a cube at the far back."},
+      "spoiler": {"fr": "Appuie sur les faces du cube dans l'ordre du nombre de contours autour du bouton : d'abord zéro, puis un, puis deux, et ainsi de suite.", "en": "Press the sides of the cube in order of the number of outlines around the button: none first, then one, then two, and so on."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/call-of-the-elder-gods"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/call-of-the-elder-gods-trophy-guides"}
+      ]
+    },
+    {
+      "achievement": "ACH_L06_DEAR_OLD_PAL",
+      "tip": {"fr": "Tout se joue sur le tout dernier choix du jeu. Pour l'autre fin, rejoue le chapitre 6.", "en": "It all depends on the very last choice of the game. For the other ending, replay chapter 6."},
+      "spoiler": {"fr": "Arrêter Evangeline et prendre sa place donne l'un, la laisser se sacrifier donne l'autre.", "en": "Stopping Evangeline and taking her place gives one, letting her sacrifice herself gives the other."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/call-of-the-elder-gods"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/call-of-the-elder-gods-trophy-guides"}
+      ]
+    },
+    {
+      "achievement": "ACH_L06_DR_WEST",
+      "tip": {"fr": "Tout se joue sur le tout dernier choix du jeu. Pour l'autre fin, rejoue le chapitre 6.", "en": "It all depends on the very last choice of the game. For the other ending, replay chapter 6."},
+      "spoiler": {"fr": "Arrêter Evangeline et prendre sa place donne l'un, la laisser se sacrifier donne l'autre.", "en": "Stopping Evangeline and taking her place gives one, letting her sacrifice herself gives the other."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/call-of-the-elder-gods"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/call-of-the-elder-gods-trophy-guides"}
+      ]
+    },
+    {
+      "achievement": "ACH_L06_OOTB",
+      "tip": {"fr": "Cette clé est au début du chapitre 3, pas au 6 : dans la partie qui ressemble à un rêve, retourne-toi dès que tu vois un garage.", "en": "This key is early in chapter 3, not 6: in the dream-like part, turn around as soon as you see a garage."},
+      "spoiler": {"fr": "Le garage est celui du père d'Evangeline, sur ta gauche.", "en": "The garage belongs to Evangeline's father, on your left."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/call-of-the-elder-gods"},
+        {"name": "Gamer Guru", "url": "https://www.gamerguruguides.com/guides/call-of-the-elder-gods-trophy-guides"}
+      ]
+    }
+  ]
+}

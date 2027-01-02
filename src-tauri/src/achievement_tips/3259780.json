@@ -1,7 +1,7 @@
 {
   "appid": 3259780,
   "game": "Final Fantasy Resonance",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "0001": {"fr": "Une nouvelle aventure", "en": "A Journey Begins"},
     "0002": {"fr": "Pour l'union des cieux", "en": "Those Who Unite the Skies"},
@@ -23,6 +23,86 @@
   },
   "tips": [
     {
+      "achievement": "0001",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/final-fantasy-resonance-achievements-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/ff-resonance-trophies-and-achievements-the-complete-40-goal-roadmap/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/21486-final-fantasy-resonance-walkthrough-100-items-all-achievements-tablet-shards-step-by-step-guide"}
+      ]
+    },
+    {
+      "achievement": "0002",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/final-fantasy-resonance-achievements-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/ff-resonance-trophies-and-achievements-the-complete-40-goal-roadmap/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/21486-final-fantasy-resonance-walkthrough-100-items-all-achievements-tablet-shards-step-by-step-guide"}
+      ]
+    },
+    {
+      "achievement": "0003",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/final-fantasy-resonance-achievements-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/ff-resonance-trophies-and-achievements-the-complete-40-goal-roadmap/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/21486-final-fantasy-resonance-walkthrough-100-items-all-achievements-tablet-shards-step-by-step-guide"}
+      ]
+    },
+    {
+      "achievement": "0004",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/final-fantasy-resonance-achievements-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/ff-resonance-trophies-and-achievements-the-complete-40-goal-roadmap/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/21486-final-fantasy-resonance-walkthrough-100-items-all-achievements-tablet-shards-step-by-step-guide"}
+      ]
+    },
+    {
+      "achievement": "0005",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/final-fantasy-resonance-achievements-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/ff-resonance-trophies-and-achievements-the-complete-40-goal-roadmap/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/21486-final-fantasy-resonance-walkthrough-100-items-all-achievements-tablet-shards-step-by-step-guide"}
+      ]
+    },
+    {
+      "achievement": "0006",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/final-fantasy-resonance-achievements-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/ff-resonance-trophies-and-achievements-the-complete-40-goal-roadmap/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/21486-final-fantasy-resonance-walkthrough-100-items-all-achievements-tablet-shards-step-by-step-guide"}
+      ]
+    },
+    {
+      "achievement": "0007",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/final-fantasy-resonance-achievements-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/ff-resonance-trophies-and-achievements-the-complete-40-goal-roadmap/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/21486-final-fantasy-resonance-walkthrough-100-items-all-achievements-tablet-shards-step-by-step-guide"}
+      ]
+    },
+    {
+      "achievement": "0008",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/final-fantasy-resonance-achievements-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/ff-resonance-trophies-and-achievements-the-complete-40-goal-roadmap/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/21486-final-fantasy-resonance-walkthrough-100-items-all-achievements-tablet-shards-step-by-step-guide"}
+      ]
+    },
+    {
+      "achievement": "0009",
+      "tip": {"fr": "Tout le monde rejoint l'équipe avec l'histoire, au plus tard au chapitre 5. Rien à chercher, personne à rater.", "en": "Everyone joins the party with the story, by chapter 5 at the latest. Nothing to look for, nobody to miss."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/final-fantasy-resonance-all-party-members/"},
+        {"name": "VGKami", "url": "https://vgkami.com/ff-resonance-trophies-and-achievements-the-complete-40-goal-roadmap/"}
+      ]
+    },
+    {
       "achievement": "0010",
       "tip": {"fr": "Recruter un personnage ne suffit pas : chacun a aussi sa quête annexe personnelle, et il y en a huit. Elles apparaissent à partir du chapitre 4.", "en": "Recruiting a character isn't enough: each one also has a personal side quest, eight in all. They appear from chapter 4 on."},
       "spoiler": {"fr": "Noms anglais des quêtes : A New Leaf, The Twin Titleholders, Shimmering Reflections, Beyond the Blue, Nichol's Duty, Token Legacy, Mysidia, Ever Blooming et Last Respite.", "en": "The quests are A New Leaf, The Twin Titleholders, Shimmering Reflections, Beyond the Blue, Nichol's Duty, Token Legacy, Mysidia, Ever Blooming and Last Respite."},
@@ -38,6 +118,31 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/final-fantasy-resonance-achievements-guide/"},
         {"name": "VGKami", "url": "https://vgkami.com/ff-resonance-trophies-and-achievements-the-complete-40-goal-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "0012",
+      "tip": {"fr": "Automatique avec l'histoire, tout au début du chapitre 5.", "en": "Automatic with the story, right at the start of chapter 5."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/final-fantasy-resonance-achievements-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/ff-resonance-trophies-and-achievements-the-complete-40-goal-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "0013",
+      "tip": {"fr": "Le Colisée ouvre au chapitre 4, à Grandshelt. Cette ligue peut se faire tout de suite : elle compte cinq combats.", "en": "The Colosseum opens in chapter 4, in Grandshelt. This league can be done right away: it has five fights."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/ff-resonance-trophies-and-achievements-the-complete-40-goal-roadmap/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/21486-final-fantasy-resonance-walkthrough-100-items-all-achievements-tablet-shards-step-by-step-guide"},
+        {"name": "AllThings.How", "url": "https://allthings.how/final-fantasy-resonance-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "0014",
+      "tip": {"fr": "C'est la deuxième ligue du Colisée. Rien ne presse : reviens avec l'équipe au complet et de meilleures armes.", "en": "This is the Colosseum's second league. There is no rush: come back with the full party and better weapons."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/ff-resonance-trophies-and-achievements-the-complete-40-goal-roadmap/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/21486-final-fantasy-resonance-walkthrough-100-items-all-achievements-tablet-shards-step-by-step-guide"}
       ]
     },
     {
@@ -87,6 +192,14 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/all-cave-masters-final-fantasy-resonance/"},
         {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/21486-final-fantasy-resonance-walkthrough-100-items-all-achievements-tablet-shards-step-by-step-guide"}
+      ]
+    },
+    {
+      "achievement": "0021",
+      "tip": {"fr": "Chaque grotte affiche un niveau conseillé : va de la plus faible à la plus forte. Un ennemi battu compte pour de bon.", "en": "Each cave shows a recommended level: go from the weakest to the strongest. A beaten enemy counts for good."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/all-cave-masters-final-fantasy-resonance/"},
+        {"name": "VGKami", "url": "https://vgkami.com/ff-resonance-trophies-and-achievements-the-complete-40-goal-roadmap/"}
       ]
     },
     {
@@ -153,12 +266,29 @@
       ]
     },
     {
+      "achievement": "0029",
+      "tip": {"fr": "Le rang maximal est 9. Garde la même vision sur le même personnage jusqu'à l'atteindre : le rang se compte pour chaque duo.", "en": "The maximum rank is 9. Keep the same vision on the same character until you reach it: the rank is counted for each pair."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/final-fantasy-resonance-achievements-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/ff-resonance-trophies-and-achievements-the-complete-40-goal-roadmap/"}
+      ]
+    },
+    {
       "achievement": "0030",
       "tip": {"fr": "Une vision s'éveille trois fois. Garde tes magilithes pour une seule : il en faut une de chaque taille, et elles sont limitées. Ce service s'ouvre à la fin du chapitre 1.", "en": "A vision awakens three times. Save your Magicite for just one: it takes one of each size, and they are limited. This service opens at the end of chapter 1."},
       "spoiler": {"fr": "Parle deux fois au Mog de Grandport, après la tour de Siren.", "en": "Talk twice to the Moogle in Grandport, after Siren's Tower."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/final-fantasy-resonance-how-to-raise-awakening-level-magicite-guide/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/magicite-shards-final-fantasy-resonance-awaken-visions-guide/"}
+      ]
+    },
+    {
+      "achievement": "0031",
+      "tip": {"fr": "Il y en a 26, aucune ne se rate. Visite les sanctuaires de la carte du monde dès qu'une région s'ouvre.", "en": "There are 26, none can be missed. Visit the sanctums on the world map as soon as a region opens."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/final-fantasy-resonance-all-visions-list/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/final-fantasy-resonance-achievements-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/21486-final-fantasy-resonance-walkthrough-100-items-all-achievements-tablet-shards-step-by-step-guide"}
       ]
     },
     {
@@ -178,11 +308,27 @@
       ]
     },
     {
+      "achievement": "0034",
+      "tip": {"fr": "Une seule vient avec l'histoire. Pour les deux autres, explore la carte du monde : la plupart se gagnent en combat.", "en": "Only one comes with the story. For the other two, explore the world map: most are won in battle."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/final-fantasy-resonance-all-esper-locations/"},
+        {"name": "VGKami", "url": "https://vgkami.com/ff-resonance-trophies-and-achievements-the-complete-40-goal-roadmap/"}
+      ]
+    },
+    {
       "achievement": "0035",
       "tip": {"fr": "Il y en a neuf, et une seule vient de l'histoire. Explore la carte du monde, fais les quêtes annexes, et garde la dernière pour la fin : elle attend que tu aies les autres.", "en": "There are nine, and only one comes from the story. Explore the world map, do the side quests, and leave the last for the end: it waits until you have the others."},
       "spoiler": {"fr": "Siren vient de l'histoire. Ramuh, Carbuncle, Titan, Ifrit et Shiva ont leur lieu caché. Leviathan et Odin passent par une quête ou une épreuve. Bahamut vient en dernier.", "en": "Siren comes from the story. Ramuh, Carbuncle, Titan, Ifrit and Shiva have a hidden place. Leviathan and Odin come from a quest or a trial. Bahamut comes last."},
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/final-fantasy-resonance-all-esper-locations/"},
+        {"name": "VGKami", "url": "https://vgkami.com/ff-resonance-trophies-and-achievements-the-complete-40-goal-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "0036",
+      "tip": {"fr": "C'est un total sur toute la partie. Vise la faiblesse des ennemis à chaque combat et il monte tout seul.", "en": "It is a running total for the whole game. Aim for the enemies' weakness in every fight and it grows by itself."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/final-fantasy-resonance-achievements-guide/"},
         {"name": "VGKami", "url": "https://vgkami.com/ff-resonance-trophies-and-achievements-the-complete-40-goal-roadmap/"}
       ]
     },

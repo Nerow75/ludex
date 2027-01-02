@@ -1,7 +1,7 @@
 {
   "appid": 292030,
   "game": "The Witcher 3: Wild Hunt",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "LILAC": {"fr": "Lilas et groseilles à maquereau", "en": "Lilac and Gooseberries"},
     "FRIEND_IN_NEED": {"fr": "Un ami dans le besoin", "en": "A Friend in Need"},
@@ -162,6 +162,14 @@
       ]
     },
     {
+      "achievement": "DENDROLOGIST",
+      "tip": {"fr": "L'arbre général suffit, avec une dizaine de points. Sauvegarde, bois une potion qui rend tes points, remplis l'arbre, puis recharge ta partie.", "en": "The General tree is enough, with about ten points. Save, drink a potion that refunds your points, fill the tree, then reload your game."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/6203-the-witcher-3-wild-hunt.html"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
       "achievement": "ENEMY_OF_MY_ENEMY",
       "tip": {"fr": "Améliore d'abord le signe d'Axii pour que l'ennemi se batte vraiment à tes côtés, puis laisse-le porter le dernier coup.", "en": "Upgrade the Axii Sign first so the enemy really fights on your side, then let it land the killing blow."},
       "sources": [
@@ -178,11 +186,60 @@
       ]
     },
     {
+      "achievement": "ENVIRONMENTALLY_UNFRIENDLY",
+      "tip": {"fr": "Le gaz des marais et les barils explosent quand tu les enflammes avec Igni. Attire les ennemis à côté avant.", "en": "Swamp gas and barrels explode when you set them alight with Igni. Lure enemies next to them first."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/6203-the-witcher-3-wild-hunt.html"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
       "achievement": "THE_EVILEST_THING",
       "tip": {"fr": "Enflamme un ennemi avec Igni pendant que le gaz de la bombe s'étend sur le groupe. Dix explosions au total.", "en": "Set an enemy on fire with Igni while the bomb's gas spreads over the group. Ten explosions in total."},
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
         {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "MUTANT",
+      "tip": {"fr": "Le quatrième et dernier emplacement s'ouvre au niveau 28. N'importe quels mutagènes conviennent.", "en": "The fourth and last slot opens at level 28. Any mutagens will do."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/6203-the-witcher-3-wild-hunt.html"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "BUTCHER_OF_BLAVIKEN",
+      "tip": {"fr": "Cherche un groupe d'ennemis faibles et serrés, comme une meute de loups de bas niveau, et brûle-les tous avec Igni.", "en": "Look for a tight group of weak enemies, such as a pack of low-level wolves, and burn them all with Igni."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/6203-the-witcher-3-wild-hunt.html"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "BRAWLER",
+      "tip": {"fr": "Olaf ne t'affronte qu'à la fin : bats d'abord tous les autres bagarreurs de Skellige.", "en": "Olaf only fights you at the end: beat all the other Skellige brawlers first."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/6203-the-witcher-3-wild-hunt.html"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "EVEN_ODDS",
+      "missable": true,
+      "tip": {"fr": "Vérifie tes lames avant le combat : une huile oubliée, même épuisée, suffit à tout annuler. N'utilise aucun signe une fois le contrat accepté.", "en": "Check your blades before the fight: a forgotten oil, even used up, is enough to spoil it. Use no Sign once the contract is accepted."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/6203-the-witcher-3-wild-hunt.html"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "GLOBETROTTER",
+      "tip": {"fr": "Reste sur les routes quand tu voyages : les panneaux y sont presque tous, et le total monte sans y penser.", "en": "Stay on the roads when you travel: nearly all the signposts are there, and the count grows on its own."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/6203-the-witcher-3-wild-hunt.html"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"}
       ]
     },
     {
@@ -209,6 +266,30 @@
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
         {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "LETS_COOK",
+      "tip": {"fr": "Les formules se trouvent dans les coffres et s'achètent chez les marchands. Fouille tout, et passe voir chaque herboriste.", "en": "Formulae are found in chests and sold by merchants. Loot everything, and visit every herbalist."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/6203-the-witcher-3-wild-hunt.html"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "BOMBARDIER",
+      "tip": {"fr": "Les formules se trouvent dans les coffres et s'achètent chez les marchands. Fouille tout, et passe voir chaque herboriste.", "en": "Formulae are found in chests and sold by merchants. Loot everything, and visit every herbalist."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/6203-the-witcher-3-wild-hunt.html"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "BOOKWORM",
+      "tip": {"fr": "Ramasser ne suffit pas : ouvre chaque livre et chaque lettre une fois. Il y en a partout, le total vient vite.", "en": "Picking them up is not enough: open every book and letter once. They are everywhere, the count comes fast."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/6203-the-witcher-3-wild-hunt.html"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"}
       ]
     },
     {
@@ -262,6 +343,15 @@
       ]
     },
     {
+      "achievement": "FIST_OF_THE_SOUTH_STAR",
+      "missable": true,
+      "tip": {"fr": "Vise les tout premiers combats de Velen, les plus faciles. Le nombre de combats est limité : n'attends pas.", "en": "Aim for the very first fights in Velen, the easiest ones. The number of fights is limited: do not wait."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/6203-the-witcher-3-wild-hunt.html"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
       "achievement": "GERALT_AND_FRIENDS",
       "tip": {"fr": "Une seule manche suffit, pas la partie entière. Monte un paquet rempli de cartes neutres juste pour ça.", "en": "One round is enough, not the whole match. Build a deck full of neutral cards just for this."},
       "sources": [
@@ -275,6 +365,40 @@
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
         {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "SHRIEKER",
+      "tip": {"fr": "Le contrat est affiché à Perchefreux (en anglais : Crow's Perch), à Velen. Niveau conseillé : 8.", "en": "The contract is posted at Crow's Perch, in Velen. Suggested level: 8."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/6203-the-witcher-3-wild-hunt.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/02/the-witcher-3-walkthrough-contracts_46.html"}
+      ]
+    },
+    {
+      "achievement": "FEARLESS_VAMPIRE_SLAYER",
+      "tip": {"fr": "Le contrat s'appelle « The Mystery of the Byways Murders » en anglais.", "en": "The contract is called \\\"The Mystery of the Byways Murders\\\"."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/6203-the-witcher-3-wild-hunt.html"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "WOODLAND_SPIRIT",
+      "missable": true,
+      "tip": {"fr": "Le contrat te laisse choisir un camp. Un seul choix compte : celui où tu tues la bête.", "en": "The contract lets you choose a side. Only one choice counts: the one where you kill the beast."},
+      "spoiler": {"fr": "Le contrat s'appelle « In the Heart of the Woods » en anglais, à Skellige. Range-toi du côté de Sven.", "en": "The contract is called \\\"In the Heart of the Woods\\\", in Skellige. Take Sven's side."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/6203-the-witcher-3-wild-hunt.html"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "FIEND_OR_FOE",
+      "tip": {"fr": "Le contrat s'appelle « Missing Son » en anglais. Il est affiché dans un village de Skellige, près de Kaer Trolde. Niveau conseillé : 29.", "en": "The contract is called \\\"Missing Son\\\". It is posted in a Skellige village near Kaer Trolde. Suggested level: 29."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/6203-the-witcher-3-wild-hunt.html"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-contract-locations-in-the-witcher-3-wild-hunt/"}
       ]
     },
     {
@@ -334,6 +458,31 @@
       "tip": {"fr": "Réveille-les tous avant de commencer à frapper, puis reste mobile.", "en": "Wake them all before you start hitting, then keep moving."},
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "EP1_7",
+      "tip": {"fr": "Il faut améliorer la compétence qui dévie les flèches, puis bien choisir le moment pour parer.", "en": "You need to upgrade the arrow deflection skill, then time your parries well."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/6203-the-witcher-3-wild-hunt.html"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "EP1_8",
+      "tip": {"fr": "Bois-en sept différentes à la suite. Les décoctions comptent aussi.", "en": "Drink seven different ones in a row. Decoctions count too."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/6203-the-witcher-3-wild-hunt.html"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/witcher-3-wild-hunt-remastered-ultimate-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "EP1_9",
+      "tip": {"fr": "Il y a huit camps. Tue tous les chevaliers de chaque camp et ouvre tous ses coffres : le succès tombe au dernier.", "en": "There are eight camps. Kill every knight in each camp and open all its chests: the achievement unlocks at the last one."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/6203-the-witcher-3-wild-hunt.html"},
         {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
       ]
     },
@@ -419,6 +568,16 @@
       ]
     },
     {
+      "achievement": "EP2_9",
+      "missable": true,
+      "tip": {"fr": "Ne choisis pas un camp : mène les quêtes des deux domaines en même temps pour les réconcilier.", "en": "Do not pick a side: work through both estates' quests at the same time to reconcile them."},
+      "spoiler": {"fr": "Les domaines sont Coronata et Vermentino.", "en": "The estates are Coronata and Vermentino."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/6203-the-witcher-3-wild-hunt.html"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
       "achievement": "EP2_10",
       "tip": {"fr": "Il faut une tenue de grand maître complète, toutes les pièces d'une même école, portée d'un coup.", "en": "You need a complete grandmaster set, every piece from the same school, worn at once."},
       "sources": [
@@ -431,6 +590,14 @@
       "tip": {"fr": "Une lettre, reçue au début de l'extension, lance la quête qui débloque les mutations.", "en": "A letter, received early in the expansion, starts the quest that unlocks mutations."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/56309/article/witcher-3-blood-wine-dlc-exclusive-mutations/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
+      ]
+    },
+    {
+      "achievement": "EP2_12",
+      "tip": {"fr": "Gèle la cible avec une bombe « Northern Wind » (nom anglais), puis tire un carreau. Un ennemi faible suffit.", "en": "Freeze the target with a Northern Wind bomb, then fire a bolt. A weak enemy is enough."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/6203-the-witcher-3-wild-hunt.html"},
         {"name": "AllThings.How", "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/"}
       ]
     },
