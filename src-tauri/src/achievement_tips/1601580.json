@@ -1,0 +1,155 @@
+{
+  "appid": 1601580,
+  "game": "Frostpunk 2",
+  "checked": "2027-01-02",
+  "hidden": {
+    "SneakPeek": {"fr": "Juste un coup d'œil", "en": "Sneak a Peek"},
+    "Feedback": {"fr": "Merci pour vos retours", "en": "Thank you for your feedback"},
+    "Power20": {"fr": "Puissance accablante 2.0", "en": "Power Overwhelming 2.0"},
+    "Beginning": {"fr": "La fin n'est que le début", "en": "The End is Just the Beginning"},
+    "NoEvil": {"fr": "Pas de moindre mal", "en": "No lesser evil"},
+    "Coredigger": {"fr": "Chercheur de noyaux", "en": "Coredigger"},
+    "Plumber": {"fr": "Plombier", "en": "Plumber"},
+    "Storm": {"fr": "Même pas peur !", "en": "Bring it on!"},
+    "DontStarve": {"fr": "Poule au pot", "en": "Don't starve"},
+    "MovingOut": {"fr": "Déménagement", "en": "Moving out"},
+    "Anger": {"fr": "Gestion de la colère", "en": "Anger management"},
+    "Peacemaker": {"fr": "Pacificateur", "en": "Peacemaker"},
+    "Colonist": {"fr": "Coin tranquille", "en": "Quiet Backwater"},
+    "StewardLittle": {"fr": "Steward Little", "en": "Steward Little"},
+    "DifferentPlace": {"fr": "Ouroboros", "en": "There is No Final Design"},
+    "FinishS2Act1": {"fr": "Oasis glaciale", "en": "We're So Back"},
+    "FinishS2Act2": {"fr": "Qui aurait pu prédire ?", "en": "Who Saw That Coming?"},
+    "Evacuation": {"fr": "Prudence est mère de sûreté", "en": "Way Ahead of You"},
+    "FlawlessVictory": {"fr": "Victoire éclatante", "en": "Flawless Victory"},
+    "Prepper": {"fr": "Tout est une question de préparation", "en": "Prepper"},
+    "Machine": {"fr": "La chose", "en": "The Thing"},
+    "StopGrinners": {"fr": "Les diables de la vallée de Tesla", "en": "Copper Devils of Tesla Valley"}
+  },
+  "tips": [
+    {
+      "achievement": "Revered",
+      "tip": {"fr": "Fais tourner les recherches : confier une idée à un groupe améliore tes relations avec lui.", "en": "Take turns with research: giving an idea to a group improves your relations with it."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/build-a-research-institute-in-frostpunk-2/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/frostpunk-2/frostpunk-2-trust-how-to-become-a-popular-steward/"}
+      ]
+    },
+    {
+      "achievement": "Unanimity",
+      "tip": {"fr": "Négocie avec les factions avant le vote : elles changent d'avis contre une promesse ou un projet.", "en": "Negotiate with the factions before the vote: they change their minds for a promise or a project."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/frostpunk-2/frostpunk-2-laws-how-the-legal-system-works/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/frostpunk-2-beginner-s-guide-top-10-gameplay-tips"}
+      ]
+    },
+    {
+      "achievement": "Power20",
+      "tip": {"fr": "Joue des deux côtés : produis plus et demande moins.", "en": "Work on both sides: produce more and need less."},
+      "spoiler": {"fr": "L'isolation des logements est la recherche qui réduit le plus simplement la demande.", "en": "Housing Insulation is the simplest research to cut demand."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-decrease-tension-in-frostpunk-2/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/frostpunk-2-all-problems%2C-trust-%26-tension-and-how-to-solve-them"}
+      ]
+    },
+    {
+      "achievement": "GreenPower",
+      "tip": {"fr": "Contre l'insalubrité, recherche les tours de filtration (quartiers de logements) et le traitement des déchets (quartiers industriels), et éloigne les logements des usines.", "en": "Against squalor, research Filtration Towers (Housing Districts) and Waste Management Facilities (Industrial Districts), and keep housing away from industry."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/reduce-squalor-in-frostpunk-2/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/frostpunk-2-all-problems%2C-trust-%26-tension-and-how-to-solve-them"}
+      ]
+    },
+    {
+      "achievement": "Oxbridge",
+      "tip": {"fr": "Construis plusieurs instituts de recherche, un par quartier de logements : chacun accélère la recherche.", "en": "Build several Research Institutes, one per Housing District: each one speeds up research."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/build-a-research-institute-in-frostpunk-2/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/build-research-institute-frostpunk-2/"}
+      ]
+    },
+    {
+      "achievement": "Paradise",
+      "tip": {"fr": "Tout est lié : le froid, la faim et l'insalubrité font monter la maladie. Règle ces trois-là d'abord.", "en": "Everything is linked: cold, hunger and squalor all raise disease. Fix those three first."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-reduce-disease-in-frostpunk-2/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/frostpunk-2-all-problems%2C-trust-%26-tension-and-how-to-solve-them"}
+      ]
+    },
+    {
+      "achievement": "Beginning",
+      "tip": {"fr": "Prépare-toi longtemps à l'avance, et stocke bien plus que ton besoin du moment.", "en": "Prepare well ahead, and store far more than you need right now."},
+      "spoiler": {"fr": "La production de nourriture s'arrête pendant l'enfer blanc : bâtis des réserves et ordonne des heures supplémentaires avant qu'il n'arrive.", "en": "Food production stops during a Whiteout: build Stockpile Hubs and order Emergency Shifts before it hits."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/frostpunk-2/frostpunk-2-whiteout-a-survival-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/frostpunk-2-guide-how-to-survive-the-whiteouts"}
+      ]
+    },
+    {
+      "achievement": "DontStarve",
+      "tip": {"fr": "Prépare-toi longtemps à l'avance, et stocke bien plus que ton besoin du moment.", "en": "Prepare well ahead, and store far more than you need right now."},
+      "spoiler": {"fr": "La production de nourriture s'arrête pendant l'enfer blanc : bâtis des réserves et ordonne des heures supplémentaires avant qu'il n'arrive.", "en": "Food production stops during a Whiteout: build Stockpile Hubs and order Emergency Shifts before it hits."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/frostpunk-2/frostpunk-2-whiteout-a-survival-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/frostpunk-2-guide-how-to-survive-the-whiteouts"}
+      ]
+    },
+    {
+      "achievement": "Bankster",
+      "tip": {"fr": "Plusieurs lois et recherches augmentent ce revenu. Celle qui rend les produits essentiels payants en fait partie.", "en": "Several laws and ideas raise this income. The one that makes essentials paid is among them."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-get-heatstamps-in-frostpunk-2/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-reduce-crime-in-frostpunk-2/"}
+      ]
+    },
+    {
+      "achievement": "Anger",
+      "tip": {"fr": "Ne laisse pas un groupe mécontent dans son coin trop longtemps.", "en": "Do not leave an unhappy group alone for too long."},
+      "spoiler": {"fr": "Réponds aux demandes de la faction, ou utilise l'action qui la déradicalise. La prison calme aussi sa ferveur, en dernier recours.", "en": "Meet the faction's demands, or use the Deradicalize action. Prison also lowers its fervour, as a last resort."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/frostpunk-2/frostpunk-2-fervor-how-to-prevent-a-civil-war/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-decrease-tension-in-frostpunk-2/"}
+      ]
+    },
+    {
+      "achievement": "Confident",
+      "tip": {"fr": "La tension monte avec chaque problème non réglé : froid, faim, maladie, crime, insalubrité. Occupe-toi du pire tout de suite.", "en": "Tension rises with every unsolved problem: cold, hunger, disease, crime, squalor. Deal with the worst one right away."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-decrease-tension-in-frostpunk-2/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/frostpunk-2-all-problems%2C-trust-%26-tension-and-how-to-solve-them"}
+      ]
+    },
+    {
+      "achievement": "Progress",
+      "tip": {"fr": "Un manque de matériaux crée à lui seul de l'insalubrité : produis-en assez avant d'agrandir, puis ajoute filtration et traitement des déchets.", "en": "A shortage of materials creates squalor on its own: produce enough before you expand, then add filtration and waste management."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/reduce-squalor-in-frostpunk-2/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/frostpunk-2-all-problems%2C-trust-%26-tension-and-how-to-solve-them"}
+      ]
+    },
+    {
+      "achievement": "Adaptation",
+      "tip": {"fr": "Le froid nourrit la maladie : règle d'abord la chaleur, puis ajoute des hôpitaux dans les quartiers de logements.", "en": "Cold feeds disease: sort out heat first, then add hospitals in your Housing Districts."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-reduce-disease-in-frostpunk-2/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/frostpunk-2-all-problems%2C-trust-%26-tension-and-how-to-solve-them"}
+      ]
+    },
+    {
+      "achievement": "Order",
+      "tip": {"fr": "Le crime vient du manque de marchandises : fais passer des quartiers industriels à leur production, puis ajoute tours de guet et prisons.", "en": "Crime comes from a shortage of goods: switch Industrial Districts over to goods, then add watchtowers and prisons."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-reduce-crime-in-frostpunk-2/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/frostpunk-2-all-problems%2C-trust-%26-tension-and-how-to-solve-them"}
+      ]
+    },
+    {
+      "achievement": "Equality",
+      "tip": {"fr": "Un quartier industriel fabrique des préfabriqués par défaut : change sa production pour des marchandises.", "en": "An Industrial District makes prefabs by default: switch its output to goods."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-more-goods-output-in-frostpunk-2/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/frostpunk-2-beginner-s-guide-top-10-gameplay-tips"}
+      ]
+    }
+  ]
+}

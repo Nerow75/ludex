@@ -1,0 +1,61 @@
+{
+  "appid": 2993780,
+  "game": "FANTASY LIFE i: The Girl Who Steals Time",
+  "checked": "2027-01-02",
+  "hidden": {
+    "ACHIEVEMENT_0001": {"fr": "Enchanté, monde du passé !", "en": "Hello, World of the Past!"},
+    "ACHIEVEMENT_0002": {"fr": "Retrouvailles dans un futur lointain", "en": "It's Been 1,000 Years..."},
+    "ACHIEVEMENT_0003": {"fr": "Si vaste ! Si grand ! Si gigantesque !", "en": "Vast! Endless! Ginormous!"},
+    "ACHIEVEMENT_0004": {"fr": "Sauvetage d'Édouard : c'est parti !", "en": "Operation Rescue Edward—Begin"},
+    "ACHIEVEMENT_0005": {"fr": "Expert en démolition !", "en": "Demolition Expert!"},
+    "ACHIEVEMENT_0006": {"fr": "Quelqu'un veut du sel ?", "en": "Salt, Anyone?"},
+    "ACHIEVEMENT_0007": {"fr": "Meilleur pote", "en": "Best Bro"},
+    "ACHIEVEMENT_0008": {"fr": "Robot en cavale", "en": "Rampaging Robot"},
+    "ACHIEVEMENT_0009": {"fr": "Fabriquer le Gangrenage", "en": "Interfere Gear Completed"},
+    "ACHIEVEMENT_0010": {"fr": "Le héros du temps", "en": "Hero of Time"},
+    "ACHIEVEMENT_0011": {"fr": "La jeune fille au cœur pur", "en": "The Pure-Hearted Girl"},
+    "ACHIEVEMENT_0014": {"fr": "Frappe redoutable", "en": "Mighty Strike"},
+    "ACHIEVEMENT_0016": {"fr": "Technique parfaite", "en": "Excellent Technique"},
+    "ACHIEVEMENT_0019": {"fr": "Création parfaite", "en": "Top Creation"},
+    "ACHIEVEMENT_0026": {"fr": "Le pouvoir d'un héros", "en": "Power of a Hero"},
+    "ACHIEVEMENT_0027": {"fr": "Le seigneur des carrières", "en": "Master of all Trades"},
+    "ACHIEVEMENT_0029": {"fr": "Aventurier du dédaléarbre", "en": "Treasure Grove Explorer"},
+    "ACHIEVEMENT_0030": {"fr": "Conquérant du dédaléarbre", "en": "Treasure Grove Conqueror"},
+    "ACHIEVEMENT_0031": {"fr": "Meilleurs potes", "en": "Best Buddies"},
+    "ACHIEVEMENT_0032": {"fr": "La Déesse apprécie", "en": "The Goddess Approves"},
+    "ACHIEVEMENT_0033": {"fr": "Curiosité changeante !", "en": "Changing Strangeling!"},
+    "ACHIEVEMENT_0034": {"fr": "Île dynamique", "en": "Bustling Island"},
+    "ACHIEVEMENT_0039": {"fr": "Devoir d'archéologue", "en": "Archaeological Prestige"},
+    "ACHIEVEMENT_0044": {"fr": "La rouille c'est de l'argent", "en": "Time Rusts No Gear"},
+    "ACHIEVEMENT_0046": {"fr": "Absolument rayonnant", "en": "True Radiance"}
+  },
+  "tips": [
+    {
+      "achievement": "ACHIEVEMENT_0023",
+      "tip": {"fr": "Les deux dernières arrivent avec l'histoire : avance dans les quêtes principales pour les débloquer.", "en": "The last two come with the story: move on through the main quests to unlock them."},
+      "spoiler": {"fr": "Ce sont Fermier, vers le chapitre 4, puis Artiste, vers le chapitre 5.", "en": "They are Farmer, around chapter 4, then Artist, around chapter 5."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-unlock-farmer-and-artist-life-in-fantasy-life-i-the-girl-who-steals-time/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/fantasy-life-i-the-girl-who-steals-time/fantasy-life-i-the-girl-who-steals-time-how-to-find-all-50-fantasy-life-i-strangelings/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_0033",
+      "tip": {"fr": "Cueille chaque jour les fleurs bleues de ton camp et fais tes activités quotidiennes : elles servent ici.", "en": "Pick the blue flowers at your camp every day and do your daily activities: you need them here."},
+      "spoiler": {"fr": "Il en faut 100 pour rendre sa forme humaine à un habitant transformé, qui vient ensuite vivre sur ton île. Les monstres couronnés en laissent parfois.", "en": "It takes 100 to turn one Strangeling back into a human, who then comes to live on your island. Crowned monsters sometimes drop some."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-farm-celestias-gifts-in-fantasy-life-i-the-girl-who-steals-time/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/fantasy-life-i-the-girl-who-steals-time/fantasy-life-i-the-girl-who-steals-time-how-to-obtain-celestias-gift/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_0034",
+      "tip": {"fr": "Cueille chaque jour les fleurs bleues de ton camp et fais tes activités quotidiennes : elles servent ici.", "en": "Pick the blue flowers at your camp every day and do your daily activities: you need them here."},
+      "spoiler": {"fr": "Il en faut 100 pour rendre sa forme humaine à un habitant transformé, qui vient ensuite vivre sur ton île. Les monstres couronnés en laissent parfois.", "en": "It takes 100 to turn one Strangeling back into a human, who then comes to live on your island. Crowned monsters sometimes drop some."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-farm-celestias-gifts-in-fantasy-life-i-the-girl-who-steals-time/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/fantasy-life-i-the-girl-who-steals-time/fantasy-life-i-the-girl-who-steals-time-how-to-obtain-celestias-gift/"}
+      ]
+    }
+  ]
+}

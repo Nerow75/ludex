@@ -1,7 +1,7 @@
 {
   "appid": 2680010,
   "game": "The First Berserker: Khazan",
-  "checked": "2026-12-28",
+  "checked": "2027-01-02",
   "hidden": {
     "Boss_01": {"fr": "Tyran des monts givrés", "en": "Ruler of the Frozen Mountain"},
     "Boss_02": {"fr": "Spectre combatif de l'Outre-Monde", "en": "Netherworld's Phantom of Combat"},
@@ -51,11 +51,261 @@
       ]
     },
     {
+      "achievement": "Boss_03",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "spoiler": {"fr": "Viper a deux barres de vie : une fois la première vidée, le combat repart avec d'autres attaques. Garde des soins pour la suite et pare au dernier moment pour user son endurance.", "en": "Viper has two health bars: once the first is empty, the fight starts again with new attacks. Save some healing for it and guard at the last moment to wear down his stamina."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/the-first-berserker-khazan-how-to-beat-viper/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-first-berserker-khazan-guide-how-to-beat-viper-third-boss"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-first-berserker-khazan-trophaeen-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-first-berserker-khazan/the-first-berserker-khazan-trophy-list-how-to-unlock-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "Boss_04",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "spoiler": {"fr": "Arrive avec de la résistance au feu : Volbaino enflamme une partie de l'arène.", "en": "Bring fire resistance: Volbaino sets part of the arena alight."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/volbaino-boss-fight-guide-the-first-berserker-khazan/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-first-berserker-khazan-guide-how-to-beat-volbaino"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-first-berserker-khazan-trophaeen-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-first-berserker-khazan/the-first-berserker-khazan-trophy-list-how-to-unlock-all-achievements/"}
+      ]
+    },
+    {
       "achievement": "Boss_05",
       "tip": {"fr": "Le poison est le vrai danger. Emporte des potions de purification : elles servent plus que celles de résistance.", "en": "Poison is the real danger. Bring cleansing potions: they help more than the resistance ones."},
       "sources": [
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/aratra-boss-fight-guide-first-berserker-khazan/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/the-first-berserker-khazan-guide-15-essential-tips-and-tricks"}
+      ]
+    },
+    {
+      "achievement": "Boss_06",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-first-berserker-khazan-trophaeen-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-first-berserker-khazan/the-first-berserker-khazan-trophy-list-how-to-unlock-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "Boss_07",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-first-berserker-khazan-trophaeen-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-first-berserker-khazan/the-first-berserker-khazan-trophy-list-how-to-unlock-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "Boss_08",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-first-berserker-khazan-trophaeen-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-first-berserker-khazan/the-first-berserker-khazan-trophy-list-how-to-unlock-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "Boss_09",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-first-berserker-khazan-trophaeen-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-first-berserker-khazan/the-first-berserker-khazan-trophy-list-how-to-unlock-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "Boss_10",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-first-berserker-khazan-trophaeen-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-first-berserker-khazan/the-first-berserker-khazan-trophy-list-how-to-unlock-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "Boss_11",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-first-berserker-khazan-trophaeen-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-first-berserker-khazan/the-first-berserker-khazan-trophy-list-how-to-unlock-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "Boss_12",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-first-berserker-khazan-trophaeen-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-first-berserker-khazan/the-first-berserker-khazan-trophy-list-how-to-unlock-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "Boss_13",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-first-berserker-khazan-trophaeen-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-first-berserker-khazan/the-first-berserker-khazan-trophy-list-how-to-unlock-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "Boss_14",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-first-berserker-khazan-trophaeen-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-first-berserker-khazan/the-first-berserker-khazan-trophy-list-how-to-unlock-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "Boss_15",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-first-berserker-khazan-trophaeen-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-first-berserker-khazan/the-first-berserker-khazan-trophy-list-how-to-unlock-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "Sub_01",
+      "tip": {"fr": "Se débloque dans une mission bonus, pas dans l'histoire principale.", "en": "Unlocks in a bonus mission, not in the main story."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-first-berserker-khazan-trophaeen-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-first-berserker-khazan/the-first-berserker-khazan-trophy-list-how-to-unlock-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "Sub_03",
+      "tip": {"fr": "Se débloque dans une mission bonus, pas dans l'histoire principale.", "en": "Unlocks in a bonus mission, not in the main story."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-first-berserker-khazan-trophaeen-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-first-berserker-khazan/the-first-berserker-khazan-trophy-list-how-to-unlock-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "Sub_09",
+      "tip": {"fr": "Se débloque dans une mission bonus, pas dans l'histoire principale.", "en": "Unlocks in a bonus mission, not in the main story."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-first-berserker-khazan-trophaeen-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-first-berserker-khazan/the-first-berserker-khazan-trophy-list-how-to-unlock-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "Skill_01",
+      "tip": {"fr": "Vide l'endurance d'un ennemi : quand il est épuisé, frappe pour lancer l'attaque brutale.", "en": "Drain an enemy's stamina: once it is exhausted, strike to trigger the brutal attack."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-first-berserker-khazan-trophaeen-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-first-berserker-khazan-beginners-guide"}
+      ]
+    },
+    {
+      "achievement": "Skill_02",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-first-berserker-khazan-trophaeen-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-first-berserker-khazan/the-first-berserker-khazan-trophy-list-how-to-unlock-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "Skill_03",
+      "tip": {"fr": "Laisse-toi tomber sur un ennemi depuis une hauteur et attaque pendant la chute. C'est ce coup qui doit le tuer.", "en": "Drop onto an enemy from higher ground and attack as you fall. That hit has to be the one that kills it."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-first-berserker-khazan-trophaeen-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-first-berserker-khazan-beginners-guide"}
+      ]
+    },
+    {
+      "achievement": "Skill_04",
+      "tip": {"fr": "Le jeu t'apprend à le lancer dès ses premières missions : vise, puis tire.", "en": "The game teaches you to throw it in its first missions: aim, then release."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-first-berserker-khazan-trophaeen-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-soulstones-locations-the-first-berserker-khazan/"}
+      ]
+    },
+    {
+      "achievement": "Mission_01",
+      "tip": {"fr": "Meurs une fois, puis retourne ramasser ce que tu as perdu, sans mourir en chemin.", "en": "Die once, then go back and pick up what you lost, without dying on the way."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-first-berserker-khazan-trophaeen-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-first-berserker-khazan/the-first-berserker-khazan-tears-of-the-soul-trophy/"}
+      ]
+    },
+    {
+      "achievement": "Mission_02",
+      "tip": {"fr": "Libère d'abord le forgeron dans l'histoire, puis fais sa mission bonus : il ne fabrique rien avant.", "en": "First free the blacksmith in the story, then do his bonus mission: he crafts nothing before that."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-upgrade-armor-and-weapons-the-first-berserker-khazan/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-first-berserker-khazan/the-first-berserker-khazan-trophy-list-how-to-unlock-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "Mission_03",
+      "tip": {"fr": "Une fois le forgeron au travail, donne-lui une vieille pièce d'équipement à démonter.", "en": "Once the blacksmith is at work, give him an old piece of gear to dismantle."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-first-berserker-khazan-trophaeen-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-upgrade-armor-and-weapons-the-first-berserker-khazan/"}
+      ]
+    },
+    {
+      "achievement": "Mission_04",
+      "tip": {"fr": "Termine d'abord la mission bonus qui porte le même nom que ce succès.", "en": "First finish the bonus mission that has the same name as this achievement."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-first-berserker-khazan-trophaeen-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-first-berserker-khazan/the-first-berserker-khazan-trophy-list-how-to-unlock-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "Mission_11",
+      "tip": {"fr": "Détruis des âmelites rouges en mission, puis échange-les auprès de Daphrona.", "en": "Break red Soulstones during missions, then trade them in with Daphrona."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-first-berserker-khazan-trophaeen-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-soulstones-locations-the-first-berserker-khazan/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-use-soulstones-in-the-first-berserker-khazan-what-they-do-how-to-get-more/"}
+      ]
+    },
+    {
+      "achievement": "Mission_12",
+      "tip": {"fr": "Une mission bonus te fait rencontrer Danjin : commence par là.", "en": "A bonus mission introduces Danjin: start there."},
+      "spoiler": {"fr": "Elle se passe au village de Phraugh, après l'avoir visité dans l'histoire.", "en": "It takes place in Phraugh Village, after you have visited it in the story."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-first-berserker-khazan/the-first-berserker-khazan-jar-enthusiast-all-44-danjins-jarlings/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/533222/article/the-first-berserker-khazan-how-to-fight-invisible-enemies/"}
+      ]
+    },
+    {
+      "achievement": "Mission_16",
+      "tip": {"fr": "Chez le forgeron, fabrique une pièce d'un ensemble. Il te faut d'abord un plan, trouvé en mission ou sur certains boss.", "en": "At the blacksmith, craft a piece of a set. You need a blueprint first, found in missions or from certain bosses."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-first-berserker-khazan-trophaeen-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-upgrade-armor-and-weapons-the-first-berserker-khazan/"}
+      ]
+    },
+    {
+      "achievement": "Mission_18",
+      "tip": {"fr": "Attention si tu vises L'art du solo : n'appelle pas une âme de soutien. Invoque plutôt un ennemi, celui de la boule rouge.", "en": "Careful if you are after Standing Alone: do not call a Spirit of Advocacy. Summon a hostile Revenant instead, the red orb."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-first-berserker-khazan-trophaeen-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-first-berserker-khazan/the-first-berserker-khazan-trophy-list-how-to-unlock-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "Mission_20",
+      "tip": {"fr": "Finis le jeu, puis lance une nouvelle partie + avec la même sauvegarde.", "en": "Finish the game, then start New Game Plus from the same save."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-first-berserker-khazan-trophaeen-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-first-berserker-khazan/the-first-berserker-khazan-trophy-list-how-to-unlock-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "Complete_01",
+      "tip": {"fr": "Cinq rencontres, dans cinq missions principales. Épuise chaque fois tout le dialogue.", "en": "Five meetings, in five main missions. Go through all the dialogue each time."},
+      "spoiler": {"fr": "Le barde se trouve dans ces missions (noms anglais) : Forgotten Temple, Strange Stench, Hermit Mountains, Strange Melody et Fall of the Empire.", "en": "The Bard is in these missions: Forgotten Temple, Strange Stench, Hermit Mountains, Strange Melody and Fall of the Empire."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-first-berserker-khazan-trophaeen-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-first-berserker-khazan/the-first-berserker-khazan-the-bards-lamentations-trophy/"}
+      ]
+    },
+    {
+      "achievement": "Complete_02",
+      "tip": {"fr": "Une longue collection : fouille bien chaque mission avant de la quitter, les bonus comme les principales.", "en": "A long collection: search each mission well before leaving it, bonus ones as well as main ones."},
+      "spoiler": {"fr": "Il y a 44 pots à trouver. Le premier groupe est au village de Phraugh.", "en": "There are 44 jarlings to find. The first group is in Phraugh Village."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-first-berserker-khazan/the-first-berserker-khazan-jar-enthusiast-all-44-danjins-jarlings/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-soulstones-locations-the-first-berserker-khazan/"}
       ]
     },
     {
@@ -84,6 +334,15 @@
         {"name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/the-first-berserker-khazan/guias-y-trucos/como-conseguir-final-verdadero-the-first-berserker-khazan-que-desafio-que-merece-pena-hacer"},
         {"name": "S4G", "url": "https://space4games.com/de/games/the-first-berserker-khazan-trophaeen-guide/"},
         {"name": "Millenium", "url": "https://www.millenium.org/news/423649.html"}
+      ]
+    },
+    {
+      "achievement": "Complete_05",
+      "missable": true,
+      "tip": {"fr": "N'appelle jamais d'âme de soutien, même une seule fois, du début à la fin.", "en": "Never call a Spirit of Advocacy, not even once, from start to finish."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-first-berserker-khazan-trophaeen-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-first-berserker-khazan/the-first-berserker-khazan-trophy-list-how-to-unlock-all-achievements/"}
       ]
     },
     {

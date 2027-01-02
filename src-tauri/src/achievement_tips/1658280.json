@@ -1,0 +1,150 @@
+{
+  "appid": 1658280,
+  "game": "Eiyuden Chronicle: Hundred Heroes",
+  "checked": "2027-01-02",
+  "hidden": {
+    "main_trophy_1_0": {"fr": "Héros légendaire", "en": "Legendary Hero"},
+    "main_trophy_1_1": {"fr": "Dernier héros apparu", "en": "Last One to Appear"},
+    "main_trophy_1_4": {"fr": "Héros bâtisseur de ville", "en": "Town-Building Hero"},
+    "main_trophy_1_5": {"fr": "Héros au-delà du temps et de l'espace", "en": "Hero Beyond Time and Space"},
+    "main_trophy_1_11": {"fr": "La lentille primitive", "en": "The Primal Lens"},
+    "main_trophy_1_12": {"fr": "Une journée dans la vie de la Garde", "en": "A Day in the Life of the Watch"},
+    "main_trophy_1_13": {"fr": "Ville natale en flammes", "en": "Hometown on Fire"},
+    "main_trophy_1_14": {"fr": "Brandir le drapeau de la résistance", "en": "Raising the Flag of Resistance"},
+    "main_trophy_1_15": {"fr": "Conquérir le terrain d'épreuve", "en": "Conquering the Proving Grounds"},
+    "main_trophy_1_16": {"fr": "Hishahn est défendue", "en": "Hishahn is Defended"},
+    "main_trophy_1_17": {"fr": "Valeureux Shi'arcs", "en": "Valorous Shi’arcs"},
+    "main_trophy_1_18": {"fr": "Dire adieu à Père", "en": "Bidding Father Farewell"},
+    "main_trophy_1_19": {"fr": "Je récupérerai cet endroit", "en": "I Will Reclaim This Place"},
+    "main_trophy_1_20": {"fr": "Chants de bravoure du grand désert", "en": "Songs of Valor on the Great Sandy Sea"},
+    "main_trophy_1_21": {"fr": "Douce saveur de la victoire", "en": "Sweet Taste of Victory"},
+    "main_trophy_1_22": {"fr": "Veille de la bataille", "en": "Eve of the Battle"},
+    "main_trophy_1_23": {"fr": "Héros de confiance", "en": "Trusted Hero"},
+    "main_trophy_1_24": {"fr": "Maître des combos de héros", "en": "Hero Combo Master"},
+    "main_trophy_1_25": {"fr": "Partenaire de pointe", "en": "Polished Partner"},
+    "main_trophy_1_26": {"fr": "Enthousiaste des sources chaudes", "en": "Hot Spring Enthusiast"},
+    "main_trophy_1_27": {"fr": "Héros de la destruction", "en": "Hero of Destruction"}
+  },
+  "tips": [
+    {
+      "achievement": "main_trophy_1_1",
+      "missable": true,
+      "tip": {"fr": "Recrute dès que tu le peux, sans attendre la fin de l'histoire : ici, tout ne se rattrape pas.", "en": "Recruit as soon as you can, without waiting for the end of the story: not everything here can be caught up."},
+      "spoiler": {"fr": "Deux héros se ratent. Aleior : dès que Marisa te rejoint, parle-lui à ton quartier général, puis emmène-la à la mine abandonnée avant d'avancer. Leene : elle ne vient que si tu as les 119 autres avant la grande bataille de la fin.", "en": "Two heroes can be missed. Aleior: as soon as Marisa joins, talk to her at your headquarters, then take her to the Abandoned Mine before moving on. Leene: she only comes if you have the other 119 before the big battle near the end."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15739-eiyuden-chronicle-hundred-heroes-all-characters-guide-where-to-find-and-how-to-recruit-every-hero"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15755-eiyuden-chronicle-hundred-heroes-100-walkthrough-complete-minimalist-step-by-step-guide"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/eiyuden-chronicle-hundred-heroes-how-to-get-all-120-heroes"}
+      ]
+    },
+    {
+      "achievement": "main_trophy_1_10",
+      "tip": {"fr": "Des coffres apparaissent aussi au milieu de certains combats : ouvre-les avant de tuer le dernier ennemi.", "en": "Some chests also show up in the middle of battles: open them before you kill the last enemy."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15755-eiyuden-chronicle-hundred-heroes-100-walkthrough-complete-minimalist-step-by-step-guide"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/all-food-recipe-locations-in-eiyuden-chronicle-hundred-heroes/"}
+      ]
+    },
+    {
+      "achievement": "main_trophy_1_31",
+      "tip": {"fr": "Point de pêche vide ? Reviens quelques minutes plus tard, les poissons réapparaissent.", "en": "Fishing spot empty? Come back a few minutes later, the fish return."},
+      "spoiler": {"fr": "L'un des plus rares est aussi celui que Huang réclame à Hishahn pour te rejoindre : il se pêche près de la caverne du bord de mer.", "en": "One of the rarest is also the one Huang wants in Hishahn before joining you: it is caught near the Seaside Cavern."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15755-eiyuden-chronicle-hundred-heroes-100-walkthrough-complete-minimalist-step-by-step-guide"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15749-eiyuden-chronicle-hundred-heroes-how-to-recruit-huang-guide-wheel-eye-bream-location"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/eiyuden-chronicle-hundred-heroes-how-to-get-all-120-heroes"}
+      ]
+    },
+    {
+      "achievement": "main_trophy_1_32",
+      "tip": {"fr": "Ouvre tous les coffres des donjons, beaucoup de runes y dorment.", "en": "Open every chest in the dungeons, many runes are waiting there."},
+      "spoiler": {"fr": "Le terrain d'épreuve en cache trois à lui seul : enchantement de feu, Sidewinder et Quick Slash (noms anglais).", "en": "The Proving Grounds alone hold three: Fire Enchantment, Sidewinder and Quick Slash."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15755-eiyuden-chronicle-hundred-heroes-100-walkthrough-complete-minimalist-step-by-step-guide"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/eiyuden-chronicle-hundred-heroes/trials-of-the-proving-grounds/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/eiyuden-chronicle-hundred-heroes/all-17-skill-rune-locations-in-eiyuden-chronicle-hundred-heroes/"}
+      ]
+    },
+    {
+      "achievement": "main_trophy_1_33",
+      "tip": {"fr": "Débloque l'amélioration qui permet à ta boutique de runes de vendre des éclats : tu achèteras une bonne partie de la collection sur place.", "en": "Unlock the upgrade that lets your own rune shop sell runeshards: you will buy a good part of the collection right there."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/eiyuden-chronicle-hundred-heroes/all-runeshard-locations-in-eiyuden-chronicle-hundred-heroes/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15739-eiyuden-chronicle-hundred-heroes-all-characters-guide-where-to-find-and-how-to-recruit-every-hero"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/eiyuden-chronicle-hundred-heroes-how-to-get-all-120-heroes"}
+      ]
+    },
+    {
+      "achievement": "main_trophy_1_34",
+      "tip": {"fr": "Les recettes viennent des coffres, des habitants, des duels de cuisine et des objets rares des boutiques, marqués d'une étoile. Ceux-là n'apparaissent que de temps en temps : achète-les tout de suite.", "en": "Recipes come from chests, townsfolk, cooking battles and rare shop items marked with a star. Those only show up now and then: buy them on the spot."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15757-eiyuden-chronicle-hundred-heroes-favorite-food-guide-a-cooking-battle-cheat-sheet-and-all-recipe-locations"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15771-eiyuden-chronicle-hundred-heroes-how-to-get-rare-star-shop-items"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/all-food-recipe-locations-in-eiyuden-chronicle-hundred-heroes/"}
+      ]
+    },
+    {
+      "achievement": "main_trophy_1_39",
+      "tip": {"fr": "Le jeu de toupies s'ouvre à Eltisweiss, dans le coin sud-ouest de la ville, une fois que tu as ton quartier général. La quête te fait ensuite voyager de ville en ville.", "en": "The spinning top game opens in Eltisweiss, in the south-west corner of town, once you have your headquarters. The quest then takes you from town to town."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15739-eiyuden-chronicle-hundred-heroes-all-characters-guide-where-to-find-and-how-to-recruit-every-hero"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15770-eiyuden-chronicle-hundred-heroes-all-beigoma-and-beigoma-trainer-locations"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/eiyuden-chronicle-hundred-heroes-how-to-get-all-120-heroes"}
+      ]
+    },
+    {
+      "achievement": "main_trophy_1_40",
+      "tip": {"fr": "Le jeu de toupies s'ouvre à Eltisweiss, dans le coin sud-ouest de la ville, une fois que tu as ton quartier général. La quête te fait ensuite voyager de ville en ville.", "en": "The spinning top game opens in Eltisweiss, in the south-west corner of town, once you have your headquarters. The quest then takes you from town to town."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15739-eiyuden-chronicle-hundred-heroes-all-characters-guide-where-to-find-and-how-to-recruit-every-hero"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15770-eiyuden-chronicle-hundred-heroes-all-beigoma-and-beigoma-trainer-locations"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/eiyuden-chronicle-hundred-heroes-how-to-get-all-120-heroes"}
+      ]
+    },
+    {
+      "achievement": "main_trophy_1_41",
+      "tip": {"fr": "Les cartes commencent avec un joueur à battre à Arenside. Ensuite, ouvre des paquets dans la boutique de cartes de ton quartier général.", "en": "Cards start with a player to beat in Arenside. After that, open packs in the card shop at your headquarters."},
+      "spoiler": {"fr": "C'est Glen. Vers 120 cartes différentes, une autre joueuse, Shixeen, vient te défier dans la boutique.", "en": "His name is Glen. At around 120 different cards, another player, Shixeen, comes to challenge you at the shop."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15739-eiyuden-chronicle-hundred-heroes-all-characters-guide-where-to-find-and-how-to-recruit-every-hero"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/eiyuden-chronicle-hundred-heroes-how-to-get-all-120-heroes"}
+      ]
+    },
+    {
+      "achievement": "main_trophy_1_42",
+      "tip": {"fr": "Les cartes commencent avec un joueur à battre à Arenside. Ensuite, ouvre des paquets dans la boutique de cartes de ton quartier général.", "en": "Cards start with a player to beat in Arenside. After that, open packs in the card shop at your headquarters."},
+      "spoiler": {"fr": "C'est Glen. Vers 120 cartes différentes, une autre joueuse, Shixeen, vient te défier dans la boutique.", "en": "His name is Glen. At around 120 different cards, another player, Shixeen, comes to challenge you at the shop."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15739-eiyuden-chronicle-hundred-heroes-all-characters-guide-where-to-find-and-how-to-recruit-every-hero"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/eiyuden-chronicle-hundred-heroes-how-to-get-all-120-heroes"}
+      ]
+    },
+    {
+      "achievement": "main_trophy_1_43",
+      "tip": {"fr": "Une pilote d'Impershi'arc accepte une revanche après les courses de l'histoire : gagne-la et elle te rejoint.", "en": "A racer in Impershi'arc will take a rematch after the story races: win it and she joins you."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15739-eiyuden-chronicle-hundred-heroes-all-characters-guide-where-to-find-and-how-to-recruit-every-hero"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/eiyuden-chronicle-hundred-heroes-how-to-get-all-120-heroes"}
+      ]
+    },
+    {
+      "achievement": "main_trophy_1_45",
+      "tip": {"fr": "Envoie des équipes en mission depuis ta guilde. Une habitante d'Eltisweiss attend justement ce résultat pour te rejoindre.", "en": "Send teams on missions from your guild. Someone in Eltisweiss is waiting for that very result before joining you."},
+      "spoiler": {"fr": "C'est Larla, à l'auberge.", "en": "That is Larla, at the inn."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15739-eiyuden-chronicle-hundred-heroes-all-characters-guide-where-to-find-and-how-to-recruit-every-hero"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15755-eiyuden-chronicle-hundred-heroes-100-walkthrough-complete-minimalist-step-by-step-guide"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/eiyuden-chronicle-hundred-heroes-how-to-get-all-120-heroes"}
+      ]
+    },
+    {
+      "achievement": "main_trophy_1_46",
+      "tip": {"fr": "Il te faut d'abord un metteur en scène et un texte à jouer, tous deux à trouver dans la même ville.", "en": "You first need someone to run the theater and a script to perform, both found in the same city."},
+      "spoiler": {"fr": "Parle à Clarke à Ardinale, puis achète au magasin de la ville le texte sur les amants maudits. Il n'est pas toujours en vente : repasse plus tard.", "en": "Talk to Clarke in Ardinale, then buy the Star-Cross'd Lovers script at the general store there. It is not always on sale: come back later."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15739-eiyuden-chronicle-hundred-heroes-all-characters-guide-where-to-find-and-how-to-recruit-every-hero"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/eiyuden-chronicle-hundred-heroes-how-to-get-all-120-heroes"}
+      ]
+    }
+  ]
+}
