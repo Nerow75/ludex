@@ -1,0 +1,261 @@
+{
+  "appid": 750920,
+  "game": "Shadow of the Tomb Raider",
+  "checked": "2027-01-02",
+  "hidden": {
+    "BeastOfLegend": {"fr": "Bête de Légende", "en": "Beast of Legend"},
+    "UnwantedTenants": {"fr": "Pique-assiettes", "en": "Unwelcome Guests"},
+    "PrisonBreak": {"fr": "I believe Hakan fly", "en": "I Believe Hakan Fly"},
+    "HeartsAndMinds": {"fr": "Corps et âme", "en": "Hearts and Minds"},
+    "PathOfTheStars": {"fr": "La voie des étoiles", "en": "Path of the Stars"},
+    "CrimsonBlade": {"fr": "Día de Muertos", "en": "Día de Muertos"},
+    "RecipeForDisaster": {"fr": "La recette du désastre", "en": "Recipe for Disaster"},
+    "SurvivalInstincts": {"fr": "Instinct de survie", "en": "Survival Instincts"},
+    "FireOflife": {"fr": "Feu de la Vie", "en": "Fire of Life"},
+    "TheHiddenCity": {"fr": "La cité perdue", "en": "The Hidden City"},
+    "TheUnderworld": {"fr": "Les enfers", "en": "The Underworld"},
+    "FamilyTies": {"fr": "Les liens de famille", "en": "Family Ties"},
+    "HeartOfTheSerpent": {"fr": "Le cœur du serpent", "en": "Heart of the Serpent"},
+    "TheChosenOne": {"fr": "L'Élue", "en": "The Chosen One"},
+    "BackToPaititi": {"fr": "Retour à la case départ", "en": "Back to Where We Started"},
+    "QueenOfTheDamned": {"fr": "Reine des damnés", "en": "Queen of the Damned"},
+    "EchoesOfTheFast": {"fr": "Chrono du passé", "en": "Echoes of the Fast"},
+    "BleedingEdge": {"fr": "L'âme fatale", "en": "Bleeding Edge"},
+    "DestinysTrialed": {"fr": "Destin surmonté", "en": "Destiny's Trialed"},
+    "EchoesOfTheFurious": {"fr": "Forgé dans le feu", "en": "Echoes of the Furious"},
+    "HeirBorn": {"fr": "Une héritière est née", "en": "Heir Born"},
+    "GoWithTheFlow": {"fr": "Suivre le mouvement", "en": "Go With The Flow"},
+    "ThatWasABreeze": {"fr": "Dans le vent", "en": "That Was A Breeze"},
+    "FloatLikeAButterfly": {"fr": "Vole comme le papillon", "en": "Float Like A Butterfly"},
+    "StingLikeABee": {"fr": "Pique comme l'abeille", "en": "Sting Like A Bee"},
+    "EyesOfTheStorm": {"fr": "Les yeux de la tempête", "en": "Eyes Of The Storm"},
+    "Harmony": {"fr": "Harmonie", "en": "Harmony"},
+    "MonkeyDo": {"fr": "Malin comme un singe", "en": "Monkey Do"},
+    "HowlLong": {"fr": "Cri perçant", "en": "Howl Long"},
+    "OrganGrinder": {"fr": "Orgue de Barbarie", "en": "Organ Grinder"},
+    "CreatureComforts": {"fr": "Le réconfort des créatures", "en": "Creature Comforts"},
+    "HeAintHeavy": {"fr": "Mon ami, mon frère", "en": "He Ain't Heavy"},
+    "MushroomWithAView": {"fr": "Champignon avec vue", "en": "Mushroom With A View"},
+    "GoCart": {"fr": "Tour en kart", "en": "Go Cart"},
+    "Cannonized": {"fr": "Canonisation", "en": "Cannonized"},
+    "DressedForSuccess": {"fr": "Sur son 31", "en": "Dressed For Success"},
+    "WholeWorldBlind": {"fr": "Le monde entier aveugle", "en": "Whole World Blind"},
+    "HydroPower": {"fr": "Pouvoir de l'eau", "en": "Hydro Power"},
+    "Rapids": {"fr": "Excès de vitesse", "en": "Rapids"},
+    "GoFish": {"fr": "Bonne pêche", "en": "Go Fish"},
+    "SpoiledForChoice": {"fr": "À la croisée des chemins", "en": "Spoiled For Choice"},
+    "LeapingLizards": {"fr": "Lézards sauteurs", "en": "Leaping Lizards"},
+    "CaimanConquered": {"fr": "Caïman conquis", "en": "Caiman Conquered"},
+    "ZipIt": {"fr": "Comme un flash", "en": "Zip It"},
+    "OffshoreCount": {"fr": "Compte off-shore", "en": "Offshore Count"},
+    "ReadyToRumble": {"fr": "Paré au combat", "en": "Ready To Rumble"},
+    "ChelGame": {"fr": "Pincée de Chel", "en": "Chel Game"},
+    "ChelAttack": {"fr": "Chak attaque", "en": "Chak Attack"},
+    "PutHerselfTogether": {"fr": "En un seul morceau", "en": "Put Herself Together"},
+    "MoonlightSonata": {"fr": "Sonate au clair de lune", "en": "Moonlight Sonata"},
+    "MoonlitKnight": {"fr": "Chevalier au clair de lune", "en": "Moonlit Knight"},
+    "AllDLCMissionsComplete": {"fr": "Il n'y a plus de saisons", "en": "Seasoned Pro"}
+  },
+  "tips": [
+    {
+      "achievement": "DrCroft",
+      "tip": {"fr": "Il faut 35 collections complètes : reliques, documents, fresques et coffres. Les dernières pièces viennent toutes seules pendant la mission finale. Les objets du manoir ne comptent pas.", "en": "You need 35 full collections: relics, documents, murals and chests. The last pieces come by themselves during the final mission. Items in the manor don't count."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/shadow-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR11walk/100-percent.html"}
+      ]
+    },
+    {
+      "achievement": "SteleHunter",
+      "tip": {"fr": "Il y a neuf défis tombeaux dans l'histoire, ceux des extensions ne comptent pas. Un tombeau est validé quand tu lis la stèle au fond.", "en": "There are nine Challenge Tombs in the main game, those from the add-ons don't count. A tomb is done once you read the stele at the end."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/shadow-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR11walk/100-percent.html"}
+      ]
+    },
+    {
+      "achievement": "TombRaider",
+      "tip": {"fr": "Il y a neuf défis tombeaux dans l'histoire, ceux des extensions ne comptent pas. Un tombeau est validé quand tu lis la stèle au fond.", "en": "There are nine Challenge Tombs in the main game, those from the add-ons don't count. A tomb is done once you read the stele at the end."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/shadow-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR11walk/100-percent.html"}
+      ]
+    },
+    {
+      "achievement": "MudMonster",
+      "missable": true,
+      "tip": {"fr": "Achète la compétence Fureur du serpent. Approche-toi de deux ennemis côte à côte et appuie une deuxième fois pour éliminer le second. Recharge le point de contrôle pour recommencer.", "en": "Buy the Serpent's Fury skill. Sneak up on two enemies side by side and press again to take out the second. Reload the checkpoint to do it again."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/shadow-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR11walk/04-kuwaq-yaku.html"}
+      ]
+    },
+    {
+      "achievement": "UpToTheChallenge",
+      "tip": {"fr": "Il y a 15 défis dans le jeu, cinq suffisent ici. Ceux d'une même région se font en explorant.", "en": "There are 15 challenges in the game, five are enough here. Those of one region come as you explore."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/shadow-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR11walk/100-percent.html"}
+      ]
+    },
+    {
+      "achievement": "GoodSamaritan",
+      "tip": {"fr": "Le jeu a huit missions secondaires : il te les faut toutes. Regarde la carte dans chaque ville, certaines n'apparaissent que plus tard dans l'histoire.", "en": "The game has eight side missions: you need them all. Check the map in every town, some only appear later in the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/shadow-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR11walk/100-percent.html"}
+      ]
+    },
+    {
+      "achievement": "SupriseAirAttack",
+      "missable": true,
+      "tip": {"fr": "L'histoire te donne cette compétence. Dès le petit tutoriel, reste dans l'arbre, attends qu'un ennemi passe dessous et recharge le point de contrôle jusqu'à cinq.", "en": "The story gives you this skill. Right from the short tutorial, stay in the tree, wait for an enemy to walk under it and reload the checkpoint until you have five."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/shadow-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR11walk/04-kuwaq-yaku.html"}
+      ]
+    },
+    {
+      "achievement": "LookThere",
+      "missable": true,
+      "tip": {"fr": "Lance une bouteille ou une boîte contre un mur, attends que l'ennemi vienne voir, puis élimine-le par-derrière.", "en": "Throw a bottle or a can at a wall, wait for the enemy to come and look, then take them out from behind."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/shadow-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR11walk/01-cozumel.html"}
+      ]
+    },
+    {
+      "achievement": "BeastOfLegend",
+      "tip": {"fr": "Il vient d'une mission secondaire qui n'apparaît que juste avant la fin de l'histoire.", "en": "It comes from a side mission that only appears just before the end of the story."},
+      "spoiler": {"fr": "De retour à Paititi après San Juan, parle à Uchu et pars chercher l'arc du champion.", "en": "Back in Paititi after San Juan, talk to Uchu and go after the Champion's Bow."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/shadow-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR11walk/14-hidden-city-revisit.html"}
+      ]
+    },
+    {
+      "achievement": "ComoTeLlama",
+      "tip": {"fr": "Ils sont presque tous dans la plus grande ville du jeu, et il y en a d'autres à la mission de San Juan. Il faut cinq lamas différents.", "en": "Almost all of them are in the biggest city of the game, and there are a few more at the Mission of San Juan. You need five different llamas."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/shadow-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR11walk/06-hidden-city-west.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/161935/article/shadow-of-the-tomb-raider-all-llama-locations-como-te-llama-guide/"}
+      ]
+    },
+    {
+      "achievement": "FirstBlood",
+      "tip": {"fr": "Il y a deux améliorations. La première s'achète chez une marchande de la plus grande ville.", "en": "There are two upgrades. The first is sold by a merchant in the biggest city."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/shadow-of-the-tomb-raider/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/161708/article/shadow-of-the-tomb-raider-how-to-get-the-reinforced-knife-lockpick-rope-ascender/"}
+      ]
+    },
+    {
+      "achievement": "camouflage",
+      "missable": true,
+      "tip": {"fr": "Couvre-toi de boue, puis colle-toi à un mur boueux. Attends qu'un ennemi passe seul devant toi et élimine-le.", "en": "Cover yourself in mud, then press against a muddy wall. Wait until an enemy walks past alone and take them out."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/shadow-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR11walk/12-porvenir.html"}
+      ]
+    },
+    {
+      "achievement": "UnwantedTenants",
+      "tip": {"fr": "C'est une mission secondaire, disponible dès ton arrivée dans le premier village. Rien ne presse, tu peux y revenir.", "en": "It is a side mission, available as soon as you reach the first village. No rush, you can come back to it."},
+      "spoiler": {"fr": "Accepte la mission du village de Kuwaq Yaku et chasse les pillards jusqu'au dernier.", "en": "Accept the mission in the village of Kuwaq Yaku and drive out every pillager."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/shadow-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR11walk/04-kuwaq-yaku.html"}
+      ]
+    },
+    {
+      "achievement": "HeartsAndMinds",
+      "tip": {"fr": "C'est une mission secondaire en plusieurs parties. Elle peut attendre, fais-la quand tu veux.", "en": "It is a side mission in several parts. It can wait, do it whenever you like."},
+      "spoiler": {"fr": "Parle à Uchu, puis rapporte-lui la corne du roi et l'amulette du sauveur.", "en": "Talk to Uchu, then bring back the King's Horn and the Savior's Amulet."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/shadow-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR11walk/06-hidden-city-west.html"}
+      ]
+    },
+    {
+      "achievement": "Thanksgiving",
+      "tip": {"fr": "Achète la compétence qui donne les fusées éclairantes au pistolet (Serpent's Glint en anglais). Les dindons sont près du camp de la mission de San Juan. S'il n'y en a pas, quitte le jeu et relance-le.", "en": "Buy the skill that gives flare rounds to the pistol (Serpent's Glint). Turkeys live near the camp at the Mission of San Juan. If there are none, quit the game and restart it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/shadow-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR11walk/13-mission-san-juan.html"}
+      ]
+    },
+    {
+      "achievement": "CrimsonBlade",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Unlocks during the story, you can't miss it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/shadow-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR11walk/01-cozumel.html"}
+      ]
+    },
+    {
+      "achievement": "RecipeForDisaster",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Unlocks during the story, you can't miss it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/shadow-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR11walk/01-cozumel.html"}
+      ]
+    },
+    {
+      "achievement": "SurvivalInstincts",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Unlocks during the story, you can't miss it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/shadow-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR11walk/02-peruvian-jungle.html"}
+      ]
+    },
+    {
+      "achievement": "TheHiddenCity",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Unlocks during the story, you can't miss it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/shadow-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR11walk/06-hidden-city-west.html"}
+      ]
+    },
+    {
+      "achievement": "TheUnderworld",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Unlocks during the story, you can't miss it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/shadow-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR11walk/10-cenote.html"}
+      ]
+    },
+    {
+      "achievement": "FamilyTies",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Unlocks during the story, you can't miss it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/shadow-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR11walk/11-hidden-city-east.html"}
+      ]
+    },
+    {
+      "achievement": "HeartOfTheSerpent",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Unlocks during the story, you can't miss it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/shadow-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR11walk/13-mission-san-juan.html"}
+      ]
+    },
+    {
+      "achievement": "BackToPaititi",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Unlocks during the story, you can't miss it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/shadow-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR11walk/14-hidden-city-revisit.html"}
+      ]
+    },
+    {
+      "achievement": "TheLesserEvil",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Unlocks during the story, you can't miss it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/shadow-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR11walk/15-city-serpent.html"}
+      ]
+    }
+  ]
+}

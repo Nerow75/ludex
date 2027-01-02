@@ -1,0 +1,257 @@
+{
+  "appid": 206420,
+  "game": "Saints Row IV",
+  "checked": "2027-01-02",
+  "hidden": {
+    "Zero Saints Thirty": {"fr": "Zero Saints Thirty", "en": "Zero Saints Thirty"},
+    "Bouncin' with an Old Friend": {"fr": "Des rebonds avec un vieux pote", "en": "Bouncin' with an Old Friend"},
+    "You Chose... Poorly": {"fr": "Très mauvais choix", "en": "You Chose... Poorly"},
+    "Walking the Dinorsaur": {"fr": "Danse avec les raptors", "en": "Walking the Dinosaur"},
+    "He's Still on the Naughty List": {"fr": "Sur la liste des méchants", "en": "He's Still on the Naughty List"},
+    "*BEEP* YOU, CLAWZ!": {"fr": "VA TE FAIRE *BIP*, PAPA MORTEL !", "en": "*BEEP* YOU, CLAWZ!"},
+    "Our Gift to You": {"fr": "C'est pour toi", "en": "Our Gift to You"},
+    "A World Without Christmas": {"fr": "Un monde sans Noël", "en": "A World Without Christmas"}
+  },
+  "tips": [
+    {
+      "achievement": "Zero Saints Thirty",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/20/saints-row-iv-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-IV/01-Purple-Ops.htm"}
+      ]
+    },
+    {
+      "achievement": "Destroyer-In-Chief",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/20/saints-row-iv-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-IV/02-Hail-to-the-Chief.htm"}
+      ]
+    },
+    {
+      "achievement": "There Is No Pancakes",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/20/saints-row-iv-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-IV/03-Leave-it-to-the-Saints.htm"}
+      ]
+    },
+    {
+      "achievement": "Woah.",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/20/saints-row-iv-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-IV/04-Learn-the-Rules.htm"}
+      ]
+    },
+    {
+      "achievement": "Don't Panic",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/20/saints-row-iv-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-IV/05-The-Escape.htm"}
+      ]
+    },
+    {
+      "achievement": "Ghost in the Machine",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater. Il tombe quand le téléchargement dans le CID est fini : protège-le jusqu'au bout.", "en": "Automatic during the story, you can't miss it. It unlocks when the download into the CID is over: protect it until the end."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/20/saints-row-iv-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-IV/07-Ghost-in-the-Machine.htm"}
+      ]
+    },
+    {
+      "achievement": "Didn't Need to See Him Naked",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/20/saints-row-iv-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-IV/08-Zero-Cool.htm"}
+      ]
+    },
+    {
+      "achievement": "Blast from the Past",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/20/saints-row-iv-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-IV/14-Emergency-Situation.htm"}
+      ]
+    },
+    {
+      "achievement": "Poodle Skirt",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/20/saints-row-iv-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-IV/19-The-Girl-Who-Hates-the-50s.htm"}
+      ]
+    },
+    {
+      "achievement": "Keymaster",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/20/saints-row-iv-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-IV/20-Keymaster.htm"}
+      ]
+    },
+    {
+      "achievement": "Imperator",
+      "tip": {"fr": "Automatique à la fin de l'histoire, impossible à rater. Améliore ton personnage avant de lancer cette mission.", "en": "Automatic at the end of the story, you can't miss it. Upgrade your character before you start this mission."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/20/saints-row-iv-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-IV/21-Punch-The-Shark.htm"}
+      ]
+    },
+    {
+      "achievement": "Saints & Sensibility",
+      "tip": {"fr": "Avant de lancer la dernière mission, retourne au vaisseau et finis toutes les quêtes annexes et les missions Loyauté de chaque pote. Une fois la dernière mission lancée, pas de retour en arrière.", "en": "Before you start the last mission, go back to the ship and finish every homie's side quests and loyalty mission. Once the last mission starts, there is no going back."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/20/saints-row-iv-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-IV/LOYALTY-QUESTS.htm"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-IV/21-Punch-The-Shark.htm"}
+      ]
+    },
+    {
+      "achievement": "Half Way Home",
+      "tip": {"fr": "Finis deux quartiers à fond : activités, magasins à pirater, tours, zones tenues par les aliens. Les quêtes annexes t'en font faire une bonne partie.", "en": "Finish two districts completely: activities, stores to hack, towers, areas held by aliens. Side quests make you do a good part of it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/20/saints-row-iv-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/saints-row-iv-mega-guide-cheat-codes-secret-weapons-upgrades-locations-and-more"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-IV/SIDE-QUESTS.htm"}
+      ]
+    },
+    {
+      "achievement": "How It Should Be",
+      "tip": {"fr": "Fais toutes les activités de chaque quartier. Le bronze suffit pour valider une activité, et les quêtes annexes t'en font faire une bonne partie.", "en": "Do every activity in each district. Bronze is enough to clear an activity, and side quests make you do a good part of it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/20/saints-row-iv-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-IV/ACTIVITIES.htm"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-IV/SIDE-QUESTS.htm"}
+      ]
+    },
+    {
+      "achievement": "The Full Kinzie",
+      "tip": {"fr": "Fais ses quêtes annexes à bord du vaisseau et sa mission Loyauté. Si le succès ne tombe pas à la fin, choisis aussi l'option de romance en lui parlant.", "en": "Do the side quests on the ship and the loyalty mission. If it does not unlock at the end, also pick the romance option when you talk to her."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/20/saints-row-iv-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/saints-row-iv-mega-guide-cheat-codes-secret-weapons-upgrades-locations-and-more"}
+      ]
+    },
+    {
+      "achievement": "Paranormal Bromance",
+      "tip": {"fr": "Retourne à bord du vaisseau : c'est là que tes potes te donnent leurs quêtes annexes et leur mission Loyauté. Si le succès ne tombe pas à la fin, choisis aussi l'option de romance en leur parlant.", "en": "Go back to the ship: that is where your homies give you their side quests and loyalty mission. If it does not unlock at the end, also pick the romance option when you talk to them."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/20/saints-row-iv-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/saints-row-iv-mega-guide-cheat-codes-secret-weapons-upgrades-locations-and-more"}
+      ]
+    },
+    {
+      "achievement": "The Face of the Saints",
+      "tip": {"fr": "Retourne à bord du vaisseau : c'est là que tes potes te donnent leurs quêtes annexes et leur mission Loyauté. Si le succès ne tombe pas à la fin, choisis aussi l'option de romance en leur parlant.", "en": "Go back to the ship: that is where your homies give you their side quests and loyalty mission. If it does not unlock at the end, also pick the romance option when you talk to them."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/20/saints-row-iv-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/saints-row-iv-mega-guide-cheat-codes-secret-weapons-upgrades-locations-and-more"}
+      ]
+    },
+    {
+      "achievement": "The Two Shaundis",
+      "tip": {"fr": "Il y a deux Shaundi à bord, mais une seule mission Loyauté pour les deux. Fais toutes leurs quêtes annexes, puis cette mission.", "en": "There are two Shaundis on board, but a single loyalty mission for both. Do all their side quests, then that mission."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/20/saints-row-iv-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-IV/02-Girls-Night-Out-Shaundi.htm"}
+      ]
+    },
+    {
+      "achievement": "Machine Man",
+      "tip": {"fr": "Pas de mission Loyauté ici : fais seulement ses quêtes annexes. Si le succès ne tombe pas, choisis aussi l'option de romance en lui parlant.", "en": "No loyalty mission here: just do the side quests. If it does not unlock, also pick the romance option when you talk to CID."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/20/saints-row-iv-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/saints-row-iv-mega-guide-cheat-codes-secret-weapons-upgrades-locations-and-more"}
+      ]
+    },
+    {
+      "achievement": "On Her Saint's Secret Service",
+      "tip": {"fr": "Retourne à bord du vaisseau : c'est là que tes potes te donnent leurs quêtes annexes et leur mission Loyauté. Si le succès ne tombe pas à la fin, choisis aussi l'option de romance en leur parlant.", "en": "Go back to the ship: that is where your homies give you their side quests and loyalty mission. If it does not unlock at the end, also pick the romance option when you talk to them."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/20/saints-row-iv-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/saints-row-iv-mega-guide-cheat-codes-secret-weapons-upgrades-locations-and-more"}
+      ]
+    },
+    {
+      "achievement": "Benjamin [CENSORED] King",
+      "tip": {"fr": "Retourne à bord du vaisseau : c'est là que tes potes te donnent leurs quêtes annexes et leur mission Loyauté. Si le succès ne tombe pas à la fin, choisis aussi l'option de romance en leur parlant.", "en": "Go back to the ship: that is where your homies give you their side quests and loyalty mission. If it does not unlock at the end, also pick the romance option when you talk to them."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/20/saints-row-iv-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/saints-row-iv-mega-guide-cheat-codes-secret-weapons-upgrades-locations-and-more"}
+      ]
+    },
+    {
+      "achievement": "Actor-Turned-Politician",
+      "tip": {"fr": "Retourne à bord du vaisseau, parle-lui et fais toutes ses quêtes annexes, sans oublier la mission Loyauté.", "en": "Go back to the ship, talk to him and do all the side quests, including the loyalty mission."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/20/saints-row-iv-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-IV/15-The-Very-Next-Day.htm"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-IV/LOYALTY-QUESTS.htm"}
+      ]
+    },
+    {
+      "achievement": "Bouncin' with an Old Friend",
+      "tip": {"fr": "Même chose que pour les autres potes : quêtes annexes, mission Loyauté, puis romance si le succès ne tombe pas.", "en": "Same as for the other homies: side quests, loyalty mission, then romance if it does not unlock."},
+      "spoiler": {"fr": "Il s'agit de Johnny Gat.", "en": "It is about Johnny Gat."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/20/saints-row-iv-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/saints-row-iv-mega-guide-cheat-codes-secret-weapons-upgrades-locations-and-more"}
+      ]
+    },
+    {
+      "achievement": "Chill Out",
+      "tip": {"fr": "C'est l'un des premiers pouvoirs du jeu : sers-t'en dans chaque combat dès que tu l'as, et finis bien chaque alien gelé en le brisant.", "en": "It is one of the first powers of the game: use it in every fight as soon as you have it, and finish each frozen alien by shattering it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/20/saints-row-iv-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-IV/04-Learn-the-Rules.htm"}
+      ]
+    },
+    {
+      "achievement": "Maximum Stopping Power",
+      "tip": {"fr": "Les améliorations s'achètent dans les armureries Friendly Fire. Mets tout ton argent sur une seule arme.", "en": "You buy the upgrades in Friendly Fire gun stores. Put all your money into a single weapon."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/20/saints-row-iv-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-IV/04-Learn-the-Rules.htm"}
+      ]
+    },
+    {
+      "achievement": "The Whole Story",
+      "tip": {"fr": "Les journaux apparaissent à mesure que tu avances et que tu aides tes potes. La quête annexe « The Pledge » (nom anglais) débloque un détecteur qui montre les objets sur la carte.", "en": "The logs appear as you progress and help your homies. The side quest \"The Pledge\" unlocks a finder that shows collectibles on the map."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/20/saints-row-iv-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-IV/COLLECTIBLES.htm"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/saints-row-iv-mega-guide-cheat-codes-secret-weapons-upgrades-locations-and-more"}
+      ]
+    },
+    {
+      "achievement": "You Chose... Poorly",
+      "missable": true,
+      "tip": {"fr": "Il se joue sur un choix dans une mission principale, vers le milieu du jeu. Prends la mauvaise réponse exprès.", "en": "It comes down to a choice in a main mission, around the middle of the game. Pick the wrong answer on purpose."},
+      "spoiler": {"fr": "Pendant le sauvetage de Matt, tu arrives devant deux portes. Prends la rouge : la mission échoue et le succès tombe. Recommence ensuite avec la bleue.", "en": "During the rescue of Matt, you reach two doors. Take the red one: the mission fails and it unlocks. Then try again with the blue one."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/20/saints-row-iv-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-IV/08-Zero-Cool.htm"}
+      ]
+    },
+    {
+      "achievement": "Ooo A Piece of Candy!",
+      "tip": {"fr": "Il y en a plus de 1 000 en ville : ramasse ceux que tu croises, les 100 premiers viennent tout seuls.", "en": "There are more than 1,000 in the city: pick up those you come across, the first 100 come by themselves."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/20/saints-row-iv-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/saints-row-iv-mega-guide-cheat-codes-secret-weapons-upgrades-locations-and-more"}
+      ]
+    },
+    {
+      "achievement": "A Real Cluster....",
+      "tip": {"fr": "Il y en a plus de 1 000. Ramasse tous ceux que tu croises pendant l'histoire, il t'en restera moins à chercher à la fin.", "en": "There are more than 1,000. Pick up every one you come across during the story, so that fewer are left to find at the end."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/20/saints-row-iv-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/saints-row-iv-mega-guide-cheat-codes-secret-weapons-upgrades-locations-and-more"}
+      ]
+    }
+  ]
+}

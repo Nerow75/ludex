@@ -1,0 +1,227 @@
+{
+  "appid": 203160,
+  "game": "Tomb Raider",
+  "checked": "2027-01-02",
+  "hidden": {
+    "NEW_ACHIEVEMENT_3_0": {"fr": "Boum", "en": "Boom Goes the Dynamite"},
+    "NEW_ACHIEVEMENT_3_1": {"fr": "Pâté de crabe", "en": "Crab Cakes"},
+    "NEW_ACHIEVEMENT_3_2": {"fr": "Pipelette", "en": "Chatterbox"}
+  },
+  "tips": [
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_0",
+      "tip": {"fr": "Le jeu compte 54 documents. Les cartes au trésor les affichent sur ta carte, et tu peux revenir après l'histoire par les voyages rapides.", "en": "The game has 54 documents. Treasure maps show them on your map, and you can come back after the story with fast travel."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/14/tomb-raider-trophy-guide"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR9walk/100-percent.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_1",
+      "tip": {"fr": "Le jeu compte 54 documents. Les cartes au trésor les affichent sur ta carte, et tu peux revenir après l'histoire par les voyages rapides.", "en": "The game has 54 documents. Treasure maps show them on your map, and you can come back after the story with fast travel."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/14/tomb-raider-trophy-guide"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR9walk/100-percent.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_2",
+      "tip": {"fr": "Le jeu compte 42 reliques, toutes dans des coffrets. Les cartes au trésor les affichent sur ta carte, et tu peux revenir après l'histoire par les voyages rapides.", "en": "The game has 42 relics, all in boxes. Treasure maps show them on your map, and you can come back after the story with fast travel."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/14/tomb-raider-trophy-guide"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR9walk/100-percent.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_3",
+      "tip": {"fr": "Le jeu compte 42 reliques, toutes dans des coffrets. Les cartes au trésor les affichent sur ta carte, et tu peux revenir après l'histoire par les voyages rapides.", "en": "The game has 42 relics, all in boxes. Treasure maps show them on your map, and you can come back after the story with fast travel."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/14/tomb-raider-trophy-guide"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR9walk/100-percent.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_4",
+      "tip": {"fr": "Le jeu compte 75 géocaches, plus dures à voir que le reste. Ramasse d'abord la carte au trésor de la zone, puis regarde la carte.", "en": "The game has 75 GPS caches, harder to spot than the rest. Pick up the treasure map of the area first, then check your map."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/14/tomb-raider-trophy-guide"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR9walk/100-percent.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_5",
+      "tip": {"fr": "Le jeu compte 75 géocaches, plus dures à voir que le reste. Ramasse d'abord la carte au trésor de la zone, puis regarde la carte.", "en": "The game has 75 GPS caches, harder to spot than the rest. Pick up the treasure map of the area first, then check your map."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/14/tomb-raider-trophy-guide"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR9walk/100-percent.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_6",
+      "tip": {"fr": "54 documents, 42 reliques et 75 géocaches. Ouvre la carte : le pourcentage de chaque zone montre où il en manque. Après l'histoire, les voyages rapides te ramènent presque partout.", "en": "54 documents, 42 relics and 75 GPS caches. Open the map: the percentage of each area shows where some are missing. After the story, fast travel takes you back almost everywhere."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/14/tomb-raider-trophy-guide"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR9walk/100-percent.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_9",
+      "tip": {"fr": "Mets tous tes points dans la même des trois catégories au lieu de les répartir. Les compétences plus avancées s'ouvrent au fur et à mesure.", "en": "Put all your points into one of the three categories instead of spreading them out. The advanced skills open as you go."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/14/tomb-raider-trophy-guide"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR9walk/upgrades.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_10",
+      "tip": {"fr": "Explore bien chaque zone et fouille tout : l'expérience suffit largement. S'il te manque des points à la fin, retourne chasser et affronter les derniers ennemis.", "en": "Explore every area and search everything: the experience is more than enough. If you are short at the end, go back to hunt and fight the last enemies."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/14/tomb-raider-trophy-guide"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR9walk/upgrades.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_11",
+      "tip": {"fr": "Une amélioration grisée attend des pièces d'arme : il en faut plusieurs pour passer au modèle suivant. Fouille les caisses et fais les tombeaux facultatifs, certains en donnent.", "en": "A greyed-out upgrade is waiting for weapon parts: you need several to reach the next model. Search crates and do the optional tombs, some of them give parts."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/14/tomb-raider-trophy-guide"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR9walk/upgrades.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_12",
+      "tip": {"fr": "Une amélioration grisée attend des pièces d'arme : il en faut plusieurs pour passer au modèle suivant. Fouille les caisses et fais les tombeaux facultatifs, certains en donnent.", "en": "A greyed-out upgrade is waiting for weapon parts: you need several to reach the next model. Search crates and do the optional tombs, some of them give parts."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/14/tomb-raider-trophy-guide"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR9walk/upgrades.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_13",
+      "tip": {"fr": "Chasse dès que l'arc est à toi, et pense à fouiller chaque animal, sinon il ne compte pas. Les cerfs et les loups sont nombreux au début.", "en": "Hunt as soon as you have the bow, and remember to loot each animal, otherwise it doesn't count. Deer and wolves are common early on."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/14/tomb-raider-trophy-guide"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR9walk/03-coastal-forest.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_14",
+      "tip": {"fr": "Le premier village de montagne a des poules et des lapins. Fouille chaque animal, sinon il ne compte pas.", "en": "The first mountain village has chickens and rabbits. Loot each animal, otherwise it doesn't count."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/14/tomb-raider-trophy-guide"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR9walk/05-mountain-village.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_15",
+      "tip": {"fr": "Tire sur les corbeaux posés au sol avant qu'ils s'envolent, et sur les mouettes de la plage. Fouille chaque oiseau, sinon il ne compte pas.", "en": "Shoot crows on the ground before they fly off, and the gulls on the beach. Loot each bird, otherwise it doesn't count."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/14/tomb-raider-trophy-guide"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR9walk/05-mountain-village.html"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR9walk/22-shipwreck-beach-1.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_20",
+      "tip": {"fr": "Le pistolet est vite oublié au profit des autres armes. Force-toi à l'utiliser dans les gros combats du bidonville, où les ennemis arrivent en nombre.", "en": "The pistol is quickly forgotten for the other weapons. Make yourself use it in the big fights of the Shantytown, where enemies come in numbers."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/14/tomb-raider-trophy-guide"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR9walk/15-shantytown-1.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_21",
+      "tip": {"fr": "Dans le bidonville, tire sur un lanceur de dynamite juste quand il l'a en main. Blesse-le sans le tuer : elle tombe et explose sur son groupe.", "en": "In the Shantytown, shoot a dynamite thrower just when it is in their hand. Wound them without killing: it drops and blows up on their group."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/14/tomb-raider-trophy-guide"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR9walk/15-shantytown-2.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_22",
+      "tip": {"fr": "Une fois les flèches à corde obtenues, vise un ennemi debout près du vide et à découvert : Lara tire toute seule. Le bidonville en offre beaucoup.", "en": "Once you have rope arrows, aim at an enemy standing near an edge and out of cover: Lara pulls by herself. The Shantytown has plenty."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/14/tomb-raider-trophy-guide"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR9walk/15-shantytown-2.html"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR9walk/09-cliffside-village.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_25",
+      "missable": true,
+      "tip": {"fr": "Commence au bidonville, où ils arrivent par vagues sur les câbles. Prends le fusil à pompe et vise un peu devant eux. Saisis chaque occasion, elles sont comptées.", "en": "Start in the Shantytown, where they come down the cables in waves. Use the shotgun and aim a little ahead of them. Take every chance, there are only so many."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/14/tomb-raider-trophy-guide"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR9walk/15-shantytown-2.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_26",
+      "tip": {"fr": "Achète d'abord la compétence d'esquive suivie d'une contre-attaque. Esquive au moment du coup, puis appuie dès que la touche s'affiche.", "en": "First buy the dodge counter skill. Dodge as the blow comes, then press as soon as the key shows."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/14/tomb-raider-trophy-guide"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR9walk/upgrades.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_27",
+      "tip": {"fr": "Il y a sept tombeaux facultatifs. Un signal te prévient quand tu passes près d'une entrée, et la carte montre ceux qui manquent. Celui de l'extension ne compte pas.", "en": "There are seven optional tombs. A signal warns you when you pass near an entrance, and the map shows which are missing. The one from the add-on doesn't count."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/14/tomb-raider-trophy-guide"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR9walk/100-percent.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_28",
+      "tip": {"fr": "Il y a sept tombeaux facultatifs. Un signal te prévient quand tu passes près d'une entrée, et la carte montre ceux qui manquent. Celui de l'extension ne compte pas.", "en": "There are seven optional tombs. A signal warns you when you pass near an entrance, and the map shows which are missing. The one from the add-on doesn't count."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/14/tomb-raider-trophy-guide"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR9walk/100-percent.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_29",
+      "tip": {"fr": "Chaque défi demande de trouver ou détruire une série d'objets dans une zone. Ils ne sont jamais marqués sur la carte : active l'instinct de survie pour les voir briller. Il y en a 13.", "en": "Each challenge asks you to find or destroy a set of items in one area. They never show on the map: use Survival Instinct to make them glow. There are 13."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/14/tomb-raider-trophy-guide"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR9walk/100-percent.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_30",
+      "tip": {"fr": "Chaque défi demande de trouver ou détruire une série d'objets dans une zone. Ils ne sont jamais marqués sur la carte : active l'instinct de survie pour les voir briller. Il y en a 13.", "en": "Each challenge asks you to find or destroy a set of items in one area. They never show on the map: use Survival Instinct to make them glow. There are 13."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/14/tomb-raider-trophy-guide"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR9walk/100-percent.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_0",
+      "tip": {"fr": "Attends le bidonville, où beaucoup d'ennemis en lancent.", "en": "Wait for the Shantytown, where many enemies throw it."},
+      "spoiler": {"fr": "Prends le fusil à pompe et tire sur la dynamite pendant qu'elle vole vers toi. Sa fumée t'aide à la suivre.", "en": "Use the shotgun and shoot the dynamite while it flies towards you. Its smoke helps you follow it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/14/tomb-raider-trophy-guide"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR9walk/15-shantytown-2.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_1",
+      "tip": {"fr": "Il se fait sur une plage, dans la deuxième moitié du jeu.", "en": "You get it on a beach, in the second half of the game."},
+      "spoiler": {"fr": "N'importe quel crabe convient : tire sur le premier que tu vois.", "en": "Any crab will do: shoot the first one you see."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/14/tomb-raider-trophy-guide"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR9walk/22-shipwreck-beach-1.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_2",
+      "missable": true,
+      "tip": {"fr": "Le seul de l'histoire qui se rate vraiment. Dans tous les lieux calmes, parle à chaque personne jusqu'à ce qu'elle n'ait plus rien à dire, dans la même partie.", "en": "The only one in the story you can really miss. In every quiet place, talk to each person until they have nothing more to say, in the same run."},
+      "spoiler": {"fr": "Ne repars pas du village de montagne, lors de tes deux premiers passages, ni de la plage aux épaves sans avoir parlé à tout l'équipage.", "en": "Don't leave the mountain village, on your first two visits, or Shipwreck Beach before you have talked to the whole crew."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/14/tomb-raider-trophy-guide"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR9walk/03-coastal-forest.html"}
+      ]
+    }
+  ]
+}

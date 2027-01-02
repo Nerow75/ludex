@@ -1,0 +1,284 @@
+{
+  "appid": 569860,
+  "game": "Thimbleweed Park",
+  "checked": "2027-01-02",
+  "hidden": {
+    "ACHPart6": {"fr": "6e partie", "en": "Part 6"},
+    "ACHPart7": {"fr": "7e partie", "en": "Part 7"},
+    "ACHPart8": {"fr": "8e partie", "en": "Part 8"},
+    "ACHPart9": {"fr": "9e partie", "en": "Part 9"},
+    "ACHCredits": {"fr": "Excusez-nous, on ferme", "en": "Last One Out"},
+    "ACHPushMime": {"fr": "*Bip* de mime", "en": "*Beephole* Mime"},
+    "ACHItchCream": {"fr": "Poil à gratter", "en": "Itchy Fingers"},
+    "ACHNuke": {"fr": "Frappe nucléaire", "en": "Nuke It"},
+    "ACHTreasure": {"fr": "Trésor caché", "en": "Buried Treasure"},
+    "ACHPlant": {"fr": "Plantastique", "en": "Plantastic"},
+    "ACHRansomeJerk": {"fr": "Trou du *bip* Redux", "en": "*Beephole* Redux"}
+  },
+  "tips": [
+    {
+      "achievement": "ACHPart1",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2017/08/22/thimbleweed-park-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/thimbleweedpark.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHPart2",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2017/08/22/thimbleweed-park-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/thimbleweedpark.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHRansomeFB",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2017/08/22/thimbleweed-park-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/thimbleweedpark.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHDeloresFB",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2017/08/22/thimbleweed-park-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/thimbleweedpark.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHPart3",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2017/08/22/thimbleweed-park-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/thimbleweedpark.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHFranklinFB",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2017/08/22/thimbleweed-park-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/thimbleweedpark.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHCatchKiller",
+      "tip": {"fr": "Automatique pendant l'histoire, une fois toutes les preuves passées dans la machine du bureau du shérif.", "en": "Automatic during the story, once all the evidence has gone through the machine in the sheriff's office."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2017/08/22/thimbleweed-park-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/thimbleweedpark.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHPart4",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2017/08/22/thimbleweed-park-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/thimbleweedpark.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHPenthouse",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater. Sors bien de l'ascenseur une fois en haut.", "en": "Automatic during the story, you can't miss it. Make sure you step out of the elevator at the top."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2017/08/22/thimbleweed-park-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/thimbleweedpark.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHPart5",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2017/08/22/thimbleweed-park-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/thimbleweedpark.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHPart6",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2017/08/22/thimbleweed-park-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/thimbleweedpark.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHPart7",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2017/08/22/thimbleweed-park-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/thimbleweedpark.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHPart8",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2017/08/22/thimbleweed-park-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/thimbleweedpark.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHPart9",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2017/08/22/thimbleweed-park-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/thimbleweedpark.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHWinEasy",
+      "tip": {"fr": "Il faut une partie entière dans ce mode : finir en Difficile ne le donne pas. Profites-en pour ne ramasser aucun grain de poussière.", "en": "You need a whole game in this mode: finishing on hard doesn't give it. Use that game to pick up no specks of dust at all."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2017/08/22/thimbleweed-park-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/thimbleweedpark.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHWinHard",
+      "tip": {"fr": "Garde cette partie pour tout le reste : livres, messages, journaux, poussière. Une seconde partie en Casu suffit pour les derniers succès.", "en": "Keep this game for everything else: books, messages, newspapers, dust. A second game on casual is enough for the last achievements."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2017/08/22/thimbleweed-park-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/thimbleweedpark.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHSewerEscape",
+      "tip": {"fr": "Ray ou Reyes se retrouve coincé là si tu l'envoies derrière le restaurant. Avec l'autre, cherche le bon numéro dans un annuaire de la ville, puis téléphone d'en bas avec une pièce.", "en": "Ray or Reyes gets stuck there if you send them behind the diner. With the other one, look up the right number in a phone book in town, then call from below with a dime."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2017/08/22/thimbleweed-park-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/thimbleweedpark.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHPushMime",
+      "missable": true,
+      "tip": {"fr": "Une action à faire pendant un flashback, et seulement là : sauvegarde avant d'y entrer.", "en": "Something to do during a flashback, and only then: save before you enter it."},
+      "spoiler": {"fr": "Dans le flashback de Ransome, utilise « Pousser » sur le mime devant le cirque.", "en": "In Ransome's flashback, use \"Push\" on the mime outside the circus."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2017/08/22/thimbleweed-park-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/thimbleweedpark.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHDust1",
+      "tip": {"fr": "Ce sont de petits pixels gris posés au hasard dans les décors. Ramasse-les dès que tu en vois dans ta partie en Difficile.", "en": "They are small grey pixels placed at random in the scenery. Pick them up whenever you see one in your hard mode game."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2017/08/22/thimbleweed-park-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/thimbleweedpark.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHLibraryBooks",
+      "tip": {"fr": "Dans la bibliothèque du manoir, ouvre les livres des étagères un par un. C'est long mais sans piège.", "en": "In the mansion library, open the books on the shelves one by one. It takes a while but there is no trick."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2017/08/22/thimbleweed-park-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/thimbleweedpark.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHHeadlines",
+      "tip": {"fr": "Ils sont tous au même endroit : l'entrée de Nickel News, dans la rue A. Lis le premier journal de chaque pile.", "en": "They are all in one place: the entrance of Nickel News on A Street. Read the top paper of every stack."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2017/08/22/thimbleweed-park-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/thimbleweedpark.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHVisitAllFloors",
+      "tip": {"fr": "Appuyer sur le bouton ne suffit pas : sors de l'ascenseur à chaque étage.", "en": "Pressing the button isn't enough: step out of the elevator on every floor."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2017/08/22/thimbleweed-park-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/thimbleweedpark.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHItchCream",
+      "tip": {"fr": "Un objet oublié au cirque, à récupérer hors flashback.", "en": "An item left at the circus, to pick up outside a flashback."},
+      "spoiler": {"fr": "Dans le présent, retourne avec Ransome dans les coulisses du cirque, prends la crème et utilise-la.", "en": "In the present, go back to the circus backstage with Ransome, take the cream and use it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2017/08/22/thimbleweed-park-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/thimbleweedpark.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHNuke",
+      "tip": {"fr": "Sauvegarde, puis essaie un objet du manoir que les personnages te déconseillent d'utiliser.", "en": "Save, then try an item from the mansion that the characters tell you not to use."},
+      "spoiler": {"fr": "Prends l'étrange appareil dans le laboratoire de Chuck, sauvegarde et utilise-le plusieurs fois malgré les avertissements. La partie se termine : recharge ta sauvegarde.", "en": "Take the strange device from Chuck's lab, save and use it several times despite the warnings. The game ends: load your save."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2017/08/22/thimbleweed-park-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/thimbleweedpark.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHDust2",
+      "tip": {"fr": "Ce sont de petits pixels gris posés au hasard dans les décors. Ramasse-les dès que tu en vois dans ta partie en Difficile.", "en": "They are small grey pixels placed at random in the scenery. Pick them up whenever you see one in your hard mode game."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2017/08/22/thimbleweed-park-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/thimbleweedpark.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHVoicemail",
+      "tip": {"fr": "Compose les numéros écrits en noir dans l'annuaire, les gris ne marchent pas. Il en faut 100 différents : avance page par page.", "en": "Dial the numbers written in black in the phone book, the grey ones don't work. You need 100 different ones: go page by page."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2017/08/22/thimbleweed-park-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/thimbleweedpark.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHCrying",
+      "tip": {"fr": "Il s'agit des cinq personnages jouables. Passe les gouttes pour les yeux de l'un à l'autre et utilise-les ; celui qui ne peut rien tenir a sa propre action.", "en": "This means the five playable characters. Pass the eye drops around and use them; the one who can't hold anything has an action of their own."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2017/08/22/thimbleweed-park-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/thimbleweedpark.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHTreasure",
+      "tip": {"fr": "Un objet de la boutique occulte sert de boussole dans la forêt.", "en": "An item from the occult shop works as a compass in the forest."},
+      "spoiler": {"fr": "Prends la tête réduite, pars du sentier de randonnée et choisis à chaque croisement le chemin qu'elle regarde. Au bout, lis la plaque du monument.", "en": "Take the shrunken head, start from the trailhead and at each fork pick the path it is facing. At the end, read the plaque on the monument."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2017/08/22/thimbleweed-park-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/thimbleweedpark.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHPlant",
+      "tip": {"fr": "À faire dans la partie en Difficile, quand l'usine est accessible.", "en": "Do it in the hard mode game, once the factory is open."},
+      "spoiler": {"fr": "Remplis le trophée de maths de Delores avec les déchets radioactifs de l'usine, puis utilise-le sur la plante du Quickie Pal.", "en": "Fill Delores's math trophy with the radioactive waste at the factory, then use it on the plant in the Quickie Pal."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2017/08/22/thimbleweed-park-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/thimbleweedpark.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHDust3",
+      "tip": {"fr": "Ce sont de petits pixels gris posés au hasard dans les décors. Ramasse-les dès que tu en vois dans ta partie en Difficile.", "en": "They are small grey pixels placed at random in the scenery. Pick them up whenever you see one in your hard mode game."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2017/08/22/thimbleweed-park-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/thimbleweedpark.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHRansomeJerk",
+      "tip": {"fr": "Vers la fin, un personnage a deux issues possibles. La mauvaise ne change rien aux autres succès : prends-la sans crainte.", "en": "Near the end, one character has two possible outcomes. The bad one changes nothing for the other achievements: take it without worry."},
+      "spoiler": {"fr": "Quand Ransome remonte sur scène, choisis toujours les blagues les plus méchantes.", "en": "When Ransome is back on stage, always pick the meanest jokes."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2017/08/22/thimbleweed-park-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/thimbleweedpark.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHNoDust",
+      "missable": true,
+      "tip": {"fr": "À tenter dans la partie en Casu, plus courte : ne clique sur aucun petit pixel gris. Un grain ramassé par erreur ? Recharge tout de suite la dernière sauvegarde.", "en": "Go for it in the casual game, which is shorter: don't click on any small grey pixel. Picked one up by mistake? Load the last save at once."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2017/08/22/thimbleweed-park-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/thimbleweedpark.aspx"}
+      ]
+    }
+  ]
+}

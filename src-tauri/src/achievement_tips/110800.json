@@ -1,0 +1,415 @@
+{
+  "appid": 110800,
+  "game": "L.A. Noire",
+  "checked": "2027-01-02",
+  "hidden": {
+    "PATROL_DESK_COMPLETE": {"fr": "Police Academy", "en": "Police Academy"},
+    "TRAFFIC_DESK_COMPLETE": {"fr": "Pavé de bonnes intentions", "en": "Paved With Good Intentions"},
+    "HOMICIDE_DESK_COMPLETE": {"fr": "Aucun crime n'est parfait", "en": "The Simple Art of Murder"},
+    "VICE_DESK_COMPLETE": {"fr": "O tempora, O mores !", "en": "No Rest For The Wicked"},
+    "ARSON_DESK_COMPLETE": {"fr": "Tout feu, tout flamme", "en": "Moth To A Flame"},
+    "STABRITE": {"fr": "Attention, ça pique !", "en": "Stab-Rite"},
+    "ROUND_HEELS": {"fr": "Le compte est bon", "en": "Round Heels"},
+    "THE_FIGHTING_SIXTH": {"fr": "Le petit rapporteur", "en": "The Fighting Sixth"},
+    "HUCKSTER": {"fr": "Bonimenteur", "en": "Huckster"},
+    "DLC_AT004_2": {"fr": "Papiers, siouplé", "en": "Racing For Pinks"},
+    "DLC_AT004_3": {"fr": "La bécasse", "en": "Femme Imbécile"},
+    "DLC_AT004_4": {"fr": "Moteur à explosion", "en": "Chop Shop"},
+    "DLC_AT004_5": {"fr": "Pas de temps à perdre", "en": "Nowhere In A Hurry"},
+    "DLC_AV004_2": {"fr": "Cadavre exquis", "en": "A Good-Looking Corpse"},
+    "DLC_AV004_3": {"fr": "Le suiveur", "en": "Fakeloo"},
+    "DLC_AV004_4": {"fr": "Escort boy", "en": "Chauffeur Service"},
+    "DLC_AV004_5": {"fr": "Lettre assassine", "en": "Give My Regards"},
+    "DLC_AA005_2": {"fr": "Élise a une casserole", "en": "The Nose Knows"},
+    "DLC_AA005_3": {"fr": "Viande froide au freezer", "en": "Skeletons In The Icebox"},
+    "DLC_AA005_4": {"fr": "Phelps répare, Phelps remplace", "en": "Bulletproof Windshield"},
+    "DLC_AA005_5": {"fr": "'Ce soir, on vous met...'", "en": "Out Of The Frying Pan"},
+    "DLC_AV002_2": {"fr": "Énigme à deux sous", "en": "Spare A Dime"},
+    "DLC_AV002_3": {"fr": "Par ici la bonne soupe !", "en": "Soup In The Pot"},
+    "DLC_AV002_4": {"fr": "Les nouveaux commerçants", "en": "High Flyer"},
+    "DLC_AV002_5": {"fr": "On va devoir passer par derrière", "en": "Forcible Rear Entry"}
+  },
+  "tips": [
+    {
+      "achievement": "PATROL_DESK_COMPLETE",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater. La patrouille compte quatre affaires et sert d'apprentissage.", "en": "Unlocks during the story, you can't miss it. The Patrol desk has four cases and works as a tutorial."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "TRAFFIC_DESK_COMPLETE",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Unlocks during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "HOMICIDE_DESK_COMPLETE",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Unlocks during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "VICE_DESK_COMPLETE",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Unlocks during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "ARSON_DESK_COMPLETE",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Unlocks during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "A_COP_ON_EVERY_CORNER",
+      "tip": {"fr": "Conduis toi-même et réponds aux appels de la radio de police : chaque délit de rue terminé compte. Il y en a 40 en tout, et certains n'existent qu'à certaines heures.", "en": "Drive yourself and answer the calls on the police radio: every finished street crime counts. There are 40 in all, and some only exist at certain hours."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "JOHNNY_ON_THE_SPOT",
+      "tip": {"fr": "Conduis toi-même et réponds aux appels de la radio de police : chaque délit de rue terminé compte. Il y en a 40 en tout, et certains n'existent qu'à certaines heures.", "en": "Drive yourself and answer the calls on the police radio: every finished street crime counts. There are 40 in all, and some only exist at certain hours."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "THE_LONG_ARM_OF_THE_LAW",
+      "tip": {"fr": "Il y a 40 délits, répartis entre les bureaux et liés à l'heure de la journée. Après l'histoire, le mode libre « Streets of LA » (nom anglais) permet de finir ceux qui manquent : quitte et relance-le pour changer d'heure.", "en": "There are 40 crimes, split between the desks and tied to the time of day. After the story, the free-roaming \"Streets of LA\" mode lets you finish the missing ones: quit and restart it to change the time."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "THE_CITY_OF_ANGELS",
+      "tip": {"fr": "Il faut tout : les affaires du scénario, les 40 délits de rue, les 95 véhicules, les 50 bobines dorées, les 30 monuments et les 13 journaux.", "en": "You need everything: the story cases, the 40 street crimes, the 95 vehicles, the 50 gold film reels, the 30 landmarks and the 13 newspapers."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "THE_UP_AND_UP",
+      "tip": {"fr": "Trouve tous les indices, réponds juste à toutes les questions et abîme la ville le moins possible. La première affaire à la Circulation, « The Driver's Seat » (nom anglais), est un bon endroit pour l'avoir.", "en": "Find every clue, get every question right and damage the city as little as possible. The first Traffic case, \"The Driver's Seat\", is a good place to get it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "SHAMUS_TO_THE_STARS",
+      "tip": {"fr": "Les étoiles dépendent des indices, des bonnes réponses et des dégâts causés en ville. Laisse conduire ton coéquipier pour éviter les accidents. Les affaires de la patrouille ne sont pas notées.", "en": "Stars depend on the clues, the right answers and the damage you cause in the city. Let your partner drive to avoid crashes. Patrol desk cases are not rated."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "THE_BRASS",
+      "tip": {"fr": "Le rang maximum est le rang 20. Les bonnes réponses, les délits de rue, les bobines et les monuments font tous monter ton rang : il vient presque tout seul si tu vises les 100 %.", "en": "The maximum rank is 20. Right answers, street crimes, film reels and landmarks all raise your rank: it comes almost by itself if you aim for 100%."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide/2"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "NOT_SO_HASTY",
+      "tip": {"fr": "Quand un suspect fuit à pied et que le jeu te laisse dégainer, garde ton arme pointée sur lui jusqu'à ce que le cercle se remplisse. Ton personnage tire en l'air et le suspect s'arrête.", "en": "When a suspect runs away on foot and the game lets you draw, keep your gun aimed at them until the circle fills. Your character fires in the air and the suspect stops."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide/2"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "ASPHALT_JUNGLE",
+      "tip": {"fr": "Rattrape le suspect à la course et plaque-le, sans sortir ton arme. Une bonne occasion se présente à la Criminelle, dans « The Golden Butterfly » (nom anglais).", "en": "Catch up with the suspect on foot and tackle them, without drawing your gun. A good chance comes on the Homicide desk, in \"The Golden Butterfly\"."},
+      "spoiler": {"fr": "Le mari de la victime s'enfuit depuis son jardin.", "en": "The victim's husband runs away from his garden."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide/2"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "TRAFFIC_STOP",
+      "tip": {"fr": "Pendant une poursuite en voiture, reste près du véhicule du suspect : ton coéquipier tire dans les pneus. Il ne reste qu'à le percuter ou à le laisser s'arrêter.", "en": "During a car chase, stay close to the suspect's vehicle: your partner shoots the tyres. Then just ram it or let it stop."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide/2"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "THE_STRAIGHT_DOPE",
+      "tip": {"fr": "Accuse un suspect de mentir, puis choisis dans ton carnet l'indice qui le prouve. Tu peux le faire dès la première affaire à la Circulation.", "en": "Accuse a suspect of lying, then pick the clue that proves it in your notebook. You can do it as early as the first Traffic case."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide/2"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "ONE_FOR_THE_FILE",
+      "tip": {"fr": "Dans la première affaire à la Circulation, « The Driver's Seat » (nom anglais), ouvre le coffre de la voiture abandonnée et lis le reçu qui s'y trouve.", "en": "In the first Traffic case, \"The Driver's Seat\", open the boot of the abandoned car and read the receipt inside."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide/2"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "GOLDEN_BOY",
+      "tip": {"fr": "Il faut aussi les indices obtenus pendant les interrogatoires, donc réponds juste à toutes les questions. Le succès tombe à l'écran de résultats, dès « The Driver's Seat » (nom anglais).", "en": "Clues given during interviews count too, so get every question right. It unlocks on the results screen, as early as \"The Driver's Seat\"."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide/2"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "THE_PLOT_THICKENS",
+      "tip": {"fr": "Dans « The Driver's Seat » (nom anglais), sors de la maison où tu interroges l'épouse et examine le chauffe-eau : remets les tuyaux à leur place.", "en": "In \"The Driver's Seat\", step out of the house where you question the wife and examine the water heater: put the pipes back in place."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide/2"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "STABRITE",
+      "tip": {"fr": "Avant de quitter la scène de crime, fouille la poubelle de la ruelle à côté du bar.", "en": "Before you leave the crime scene, search the trash can in the alley next to the bar."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide/2"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "ROUND_HEELS",
+      "tip": {"fr": "Il faut réussir les trois questions de cet interrogatoire.", "en": "You need to get all three questions of this interview right."},
+      "spoiler": {"fr": "Suspect vu avec la victime : Vérité. Bague volée : Doute. Ce qu'il sait du mari : Doute.", "en": "Suspect seen with victim: Truth. Ring stolen from victim: Doubt. Knowledge of husband: Doubt."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide/2"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "THE_FIGHTING_SIXTH",
+      "tip": {"fr": "Fouille le corps du tireur avant de redescendre parler au chauffeur : tu auras la preuve qu'il te faut.", "en": "Search the shooter's body before you go back down to talk to the driver: you get the proof you need."},
+      "spoiler": {"fr": "Ce qu'il sait du braquage du Coolridge : Doute. Mobile de la fusillade : Mensonge, avec le carnet du tireur.", "en": "Informed of Coolridge heist: Doubt. Motive for shooting: Lie, with the sniper's pocketbook."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide/2"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "HUCKSTER",
+      "tip": {"fr": "Il faut démonter son mensonge sur sa publicité : garde le prospectus d'Elysian Fields trouvé plus tôt.", "en": "You need to break his lie about his advertising: use the Elysian Fields flyers you found earlier."},
+      "spoiler": {"fr": "À la question sur le concours de voyages, réponds Mensonge et montre les prospectus.", "en": "On the promotional travel contest question, answer Lie and show the flyers."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide/2"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "WOODEN_OVERCOATS",
+      "tip": {"fr": "Le total se cumule sur toute la partie. Vise la tête à chaque fusillade et fais les délits de rue : il vient tout seul.", "en": "The total adds up over the whole game. Aim for the head in every shootout and do the street crimes: it comes by itself."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide/2"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "DEAD_MEN_ARE_HEAVIER",
+      "tip": {"fr": "Le total se cumule sur toute la partie. Vise la tête à chaque fusillade et fais les délits de rue : il vient tout seul.", "en": "The total adds up over the whole game. Aim for the head in every shootout and do the street crimes: it comes by itself."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide/2"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "ROSCOE_AND_FRIENDS",
+      "tip": {"fr": "Ramasse chaque arme différente laissée par les ennemis et tue au moins une personne avec. Pense au lance-flammes, tu ne le croises qu'à la fin.", "en": "Pick up every different gun enemies drop and kill at least one person with it. Remember the flamethrower, you only meet it near the end."},
+      "spoiler": {"fr": "Le lance-flammes se trouve dans une réserve d'armes des égouts, dans la toute dernière affaire.", "en": "The flamethrower is in a weapons cache in the sewers, in the very last case."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide/2"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "MAGPIE",
+      "tip": {"fr": "Ne quitte jamais un lieu avant d'avoir tout fouillé. Il vient en visant cinq étoiles à chaque affaire.", "en": "Never leave a place before you have searched everything. It comes while you aim for five stars in every case."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide/2"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "THE_SHADOW",
+      "tip": {"fr": "Dans « The Fallen Idol » (nom anglais), à la Circulation, garde tes distances en voiture. Au café, mets-toi à couvert à l'entrée, puis assieds-toi dans le box où se trouve un journal.", "en": "In \"The Fallen Idol\", on the Traffic desk, keep your distance in the car. At the cafe, take cover at the entrance, then sit in the booth with a newspaper."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide/2"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "THE_THIRD_DEGREE",
+      "tip": {"fr": "Le plus simple est une affaire courte comme « The Driver's Seat » (nom anglais), la première à la Circulation. Cherche tous les indices avant de parler aux témoins : ils servent à prouver les mensonges.", "en": "The easiest way is a short case like \"The Driver's Seat\", the first Traffic one. Look for every clue before you talk to witnesses: you need them to prove lies."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide/2"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "THE_HUNCH",
+      "tip": {"fr": "Garde quatre points d'intuition pour « The Fallen Idol » (nom anglais), à la Circulation : plusieurs interrogatoires y ont quatre questions. Utilise un point sur chacune et réponds juste à toutes.", "en": "Save four intuition points for \"The Fallen Idol\", on the Traffic desk: several interviews there have four questions. Use one point on each and get them all right."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide/2"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "STAR_MAP",
+      "tip": {"fr": "Il y a 30 monuments. Passer à côté en voiture suffit : ils s'ajoutent alors à ta carte.", "en": "There are 30 landmarks. Driving past is enough: they are then added to your map."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide/2"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "THE_MOOSE",
+      "tip": {"fr": "Pendant « The Set Up » (nom anglais), à la brigade des Mœurs, suis-la de très loin. Si elle te repère, quitte vers le menu principal et reprends la partie.", "en": "In \"The Set Up\", on the Vice desk, follow from very far away. If you are spotted, quit to the main menu and resume."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide/2"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "KEEP_A_LID_ON",
+      "tip": {"fr": "Dans « The Red Lipstick Murder » (nom anglais), à la Criminelle, un interrogatoire finit en bagarre. Pare et esquive pour ne prendre aucun coup, ou presque.", "en": "In \"The Red Lipstick Murder\", on the Homicide desk, an interview ends in a fight. Block and dodge so you take almost no hit."},
+      "spoiler": {"fr": "C'est l'interrogatoire du mari de la victime.", "en": "It is the interview with the victim's husband."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide/2"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "VEHICLE_COLLECTION_LEVEL1",
+      "tip": {"fr": "Il suffit de prendre le volant d'un modèle pour qu'il compte. Change de voiture à chaque trajet.", "en": "Getting behind the wheel is enough for a model to count. Change cars on every trip."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide/2"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "VEHICLE_COLLECTION_LEVEL2",
+      "tip": {"fr": "Il suffit de prendre le volant d'un modèle pour qu'il compte. Change de voiture à chaque trajet.", "en": "Getting behind the wheel is enough for a model to count. Change cars on every trip."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide/2"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "VEHICLE_COLLECTION_LEVEL3",
+      "tip": {"fr": "Il y a 95 véhicules. Les modèles cachés apparaissent sur la carte en points d'interrogation quand ton rang monte. Vérifie ta collection dans les bonus du menu principal.", "en": "There are 95 vehicles. Hidden ones show up as question marks on the map as your rank goes up. Check your collection in the extras of the main menu."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide/2"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "HOLLYWOODLAND",
+      "tip": {"fr": "Il y a 50 bobines, cachées sur des quais, des porches, dans des cours ou des bâtiments vides. Les guides en lien donnent leur emplacement.", "en": "There are 50 reels, hidden on platforms, porches, in yards or in empty buildings. The linked guides give their locations."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/05/30/l-a-noire-trophy-guide/2"},
+        {"name": "TheHDRoom", "url": "https://thehdroom.com/news/l-a-noire-gold-film-reels-locations-guide-37825/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "DLC_AT004_2",
+      "tip": {"fr": "Après la fusillade d'Industrial Street, monte dans le bureau de l'étage et fouille derrière l'homme : les dernières cartes grises sont dans une boîte.", "en": "After the Industrial Street shootout, go to the office upstairs and search behind the man: the last pink slips are in a box."},
+      "sources": [
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/L.A.-Noire-DLC-Cases/A-Slip-of-the-Tongue.htm"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "DLC_AT004_3",
+      "tip": {"fr": "Trois questions, trois bonnes réponses : cherche d'abord tous les indices, l'une d'elles demande une preuve.", "en": "Three questions, three right answers: look for every clue first, one of them needs proof."},
+      "spoiler": {"fr": "Doute, Mensonge, puis Doute.", "en": "Doubt, Lie, then Doubt."},
+      "sources": [
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/L.A.-Noire-DLC-Cases/A-Slip-of-the-Tongue.htm"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "DLC_AT004_5",
+      "tip": {"fr": "Dès que sa voiture démarre, colle-la et fais-la sortir de la route : d'autres voitures de police finissent par lui barrer le passage.", "en": "As soon as the car pulls out, stay on it and knock it off the road: other police cars end up blocking it."},
+      "sources": [
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/L.A.-Noire-DLC-Cases/A-Slip-of-the-Tongue.htm"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "DLC_AV004_2",
+      "tip": {"fr": "Dans la chambre, examine les cachets au pied du lit, puis la boîte sur la table de nuit, ordonnance comprise.", "en": "In the bedroom, examine the pills at the foot of the bed, then the box on the nightstand, prescription included."},
+      "sources": [
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/L.A.-Noire-DLC-Cases/The-Naked-City.htm"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "DLC_AA005_2",
+      "tip": {"fr": "Prends à gauche avant de dépasser le maire, puis tourne à droite au croisement et va au bout du chemin.", "en": "Turn left before you pass the mayor, then turn right at the fork and go to the end of the path."},
+      "spoiler": {"fr": "Examine la pièce d'avion et fais tourner les anneaux pour lire le message.", "en": "Examine the airplane part and turn the rings to read the message."},
+      "sources": [
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/L.A.-Noire-DLC-Cases/Nicholson-Electroplating.htm"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "DLC_AA005_3",
+      "tip": {"fr": "Fouille le réfrigérateur, le sol devant la cheminée, puis l'étagère de la chambre.", "en": "Search the fridge, the floor in front of the fireplace, then the shelf in the bedroom."},
+      "spoiler": {"fr": "Examine la tête et les deux bras du corps. La boule dorée de la chambre s'assemble avec la première et cache un microfilm.", "en": "Examine the head and both arms of the body. The golden ball in the bedroom fits the first one and hides a microfilm."},
+      "sources": [
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/L.A.-Noire-DLC-Cases/Nicholson-Electroplating.htm"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "DLC_AA005_5",
+      "tip": {"fr": "Quand l'incendie commence, tire sur la bouteille de gaz près de la cuisinière, traverse et saute par la fenêtre. Ne perds pas sa voiture de vue jusqu'au hangar.", "en": "When the fire starts, shoot the gas tank next to the stove, run through and jump out of the window. Keep the car in sight all the way to the hangar."},
+      "sources": [
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/L.A.-Noire-DLC-Cases/Nicholson-Electroplating.htm"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "DLC_AV002_2",
+      "tip": {"fr": "Place les pièces pour que le message donne un nom d'entreprise.", "en": "Arrange the coins so that the message spells a company name."},
+      "spoiler": {"fr": "Le message à former est « Masangkay Metals ».", "en": "The message to spell is \"Masangkay Metals\"."},
+      "sources": [
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/L.A.-Noire-DLC-Cases/Reefer-Madness.htm"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    },
+    {
+      "achievement": "DLC_AV002_3",
+      "tip": {"fr": "Dans la remise derrière la maison, tire la bonne boîte sur l'étagère pour ouvrir le passage. Sers-toi ensuite de l'ouvre-boîte sur les deux boîtes de soupe.", "en": "In the shed behind the house, pull the right can on the shelf to open the passage. Then use the can opener on both soup cans."},
+      "spoiler": {"fr": "Le passage s'ouvre avec la deuxième boîte du groupe.", "en": "The passage opens with the second can of the group."},
+      "sources": [
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/L.A.-Noire-DLC-Cases/Reefer-Madness.htm"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/lanoire.aspx"}
+      ]
+    }
+  ]
+}

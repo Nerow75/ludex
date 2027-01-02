@@ -1,0 +1,55 @@
+{
+  "appid": 238320,
+  "game": "Outlast",
+  "checked": "2027-01-02",
+  "hidden": {
+    "Achievement_0": {"fr": "ILLUMINÉ", "en": "ILLUMINATED"},
+    "Achievement_1": {"fr": "VIDÉ", "en": "FLUSHED"},
+    "Achievement_2": {"fr": "TREMPÉ", "en": "SOAKED"},
+    "Achievement_3": {"fr": "LIBÉRÉ", "en": "EMANCIPATED"},
+    "Achievement_8": {"fr": "ASPHIXIANT", "en": "GAS LEAKER"},
+    "Achievement_9": {"fr": "CHOQUANT", "en": "SHOCKER"}
+  },
+  "tips": [
+    {
+      "achievement": "Achievement_0",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/02/10/outlast-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Outlast/Chapter-1-Administration-Block.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_1",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/02/10/outlast-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Outlast/Chapter-2-Prison-Block.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_2",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/02/10/outlast-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Outlast/Chapter-4-Male-Ward-.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_3",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/02/10/outlast-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Outlast/Chapter-6-Female-Ward.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_5",
+      "tip": {"fr": "Automatique à la fin de l'histoire, impossible à rater.", "en": "Automatic at the end of the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/02/10/outlast-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Outlast/Chapter-7-Return-to-the-Administration-Block.htm"}
+      ]
+    }
+  ]
+}

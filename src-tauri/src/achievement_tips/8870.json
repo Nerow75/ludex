@@ -1,0 +1,433 @@
+{
+  "appid": 8870,
+  "game": "BioShock Infinite",
+  "checked": "2027-01-02",
+  "hidden": {
+    "Achievement_1": {"fr": "Écrit dans les nuages", "en": "Written in the Clouds"},
+    "Achievement_2": {"fr": "Bienvenue à Monument Island", "en": "Welcome to Monument Island"},
+    "Achievement_3": {"fr": "Tactique de choc", "en": "Shock Tactics"},
+    "Achievement_4": {"fr": "Billet première classe", "en": "First Class Ticket"},
+    "Achievement_5": {"fr": "Révolte armée", "en": "Armed Revolt"},
+    "Achievement_6": {"fr": "Héros de la classe ouvrière", "en": "Working Class Hero"},
+    "Achievement_7": {"fr": "Du sang dans les rues", "en": "Blood in the Streets"},
+    "Achievement_8": {"fr": "Étude supérieure", "en": "Higher Learning"},
+    "Achievement_9": {"fr": "L'oiseau ou la cage", "en": "The Bird or The Cage"},
+    "Achievement_10": {"fr": "Soldat de plomb", "en": "Tin Soldier"},
+    "Achievement_11": {"fr": "Premières armes", "en": "Saw the Elephant"},
+    "Achievement_12": {"fr": "Pinkerton de pierre", "en": "Stone Cold Pinkerton"},
+    "Achievement_13": {"fr": "Ce n'est qu'un au revoir", "en": "Auld Lang Syne"},
+    "Achievement_14": {"fr": "Oui, nous nous reverrons", "en": "Should Auld Acquaintance..."},
+    "ACHIEVEMENT_61": {"fr": "Sous l'eau", "en": "Down in the Briney"},
+    "ACHIEVEMENT_62": {"fr": "Tombeau sous-marin", "en": "Burial at Sea"},
+    "ACHIEVEMENT_70": {"fr": "On avance", "en": "Going Places"},
+    "ACHIEVEMENT_71": {"fr": "En parfait état", "en": "Up and Running"},
+    "ACHIEVEMENT_72": {"fr": "Au poil", "en": "Mein Hair"},
+    "ACHIEVEMENT_73": {"fr": "Dette remboursée", "en": "Paid in Full"},
+    "ACHIEVEMENT_75": {"fr": "Vieux de la vieille", "en": "Taffer's Delight"},
+    "ACHIEVEMENT_1161": {"fr": "Accro au carnaval", "en": "True Carnie"},
+    "ACHIEVEMENT_1162": {"fr": "Maniaque du grappe-ciel", "en": "Brought a Sky-Hook to a Gun Fight"},
+    "ACHIEVEMENT_1163": {"fr": "Touriste de Columbia", "en": "Columbian Tourist"}
+  },
+  "tips": [
+    {
+      "achievement": "Achievement_1",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Unlocks during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_2",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Unlocks during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_3",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Unlocks during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_4",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Unlocks during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_5",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Unlocks during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_6",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Unlocks during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_7",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Unlocks during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_8",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Unlocks during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_9",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Unlocks during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_10",
+      "tip": {"fr": "Finis l'histoire dans cette difficulté ou plus haut : une difficulté élevée débloque aussi les succès des plus basses.", "en": "Finish the story on this difficulty or higher: a high difficulty also unlocks the achievements of the lower ones."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_11",
+      "tip": {"fr": "Finis l'histoire dans cette difficulté ou plus haut : une difficulté élevée débloque aussi les succès des plus basses.", "en": "Finish the story on this difficulty or higher: a high difficulty also unlocks the achievements of the lower ones."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_12",
+      "tip": {"fr": "Finis l'histoire dans cette difficulté ou plus haut : une difficulté élevée débloque aussi les succès des plus basses.", "en": "Finish the story on this difficulty or higher: a high difficulty also unlocks the achievements of the lower ones."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_13",
+      "tip": {"fr": "Le mode 1999 s'ouvre après une première partie finie. Joue-le sans rien acheter aux distributeurs Dollar Bill : tu auras un deuxième succès dans la même partie.", "en": "1999 Mode opens after you finish the game once. Play it without buying anything from Dollar Bill machines: you get a second achievement in the same run."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_14",
+      "tip": {"fr": "Il tombe quand tu finis l'histoire une première fois, dans n'importe quelle difficulté.", "en": "It unlocks when you finish the story for the first time, on any difficulty."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_15",
+      "tip": {"fr": "Affaiblis l'ennemi jusqu'à voir un crâne au-dessus de sa tête, puis maintiens la touche de corps à corps.", "en": "Weaken the enemy until a skull shows above their head, then hold the melee key."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_16",
+      "tip": {"fr": "Depuis l'Aérotram, regarde un ennemi au sol et saute quand le jeu te propose l'attaque.", "en": "From a Sky-Line, look at an enemy on the ground and jump when the game offers the strike."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_17",
+      "tip": {"fr": "Tu reçois le pistolet très tôt. Garde-le en main jusqu'au 25e ennemi.", "en": "You get the pistol very early. Keep it in hand until the 25th enemy."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_18",
+      "tip": {"fr": "Les deux armes citées comptent pour le même total. Garde toujours l'une des deux sur toi et ramasse la version que les ennemis laissent tomber.", "en": "Both weapons named count towards the same total. Always keep one of the two on you and pick up whichever version enemies drop."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_19",
+      "tip": {"fr": "Les deux armes citées comptent pour le même total. Garde toujours l'une des deux sur toi et ramasse la version que les ennemis laissent tomber.", "en": "Both weapons named count towards the same total. Always keep one of the two on you and pick up whichever version enemies drop."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_20",
+      "tip": {"fr": "Les deux armes citées comptent pour le même total. Garde toujours l'une des deux sur toi et ramasse la version que les ennemis laissent tomber.", "en": "Both weapons named count towards the same total. Always keep one of the two on you and pick up whichever version enemies drop."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_21",
+      "tip": {"fr": "Ramasse cette arme dès qu'un ennemi la laisse tomber et garde-la pendant plusieurs combats, jusqu'à atteindre le total.", "en": "Pick up this weapon as soon as an enemy drops it and keep it for several fights, until you reach the total."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_22",
+      "tip": {"fr": "Ramasse cette arme dès qu'un ennemi la laisse tomber et garde-la pendant plusieurs combats, jusqu'à atteindre le total.", "en": "Pick up this weapon as soon as an enemy drops it and keep it for several fights, until you reach the total."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_23",
+      "tip": {"fr": "Les deux armes citées comptent pour le même total. Garde toujours l'une des deux sur toi et ramasse la version que les ennemis laissent tomber.", "en": "Both weapons named count towards the same total. Always keep one of the two on you and pick up whichever version enemies drop."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_24",
+      "tip": {"fr": "Ramasse cette arme dès qu'un ennemi la laisse tomber et garde-la pendant plusieurs combats, jusqu'à atteindre le total.", "en": "Pick up this weapon as soon as an enemy drops it and keep it for several fights, until you reach the total."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_25",
+      "tip": {"fr": "Les Patriotes motorisés laissent tomber ce canon quand tu les détruis. Ramasse-le et vide-le sur les ennemis qui restent.", "en": "Motorized Patriots drop this gun when you destroy them. Pick it up and empty it on the enemies that are left."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_26",
+      "tip": {"fr": "Lance chacun des huit toniques au moins une fois sur un ennemi.", "en": "Use each of the eight Vigors on an enemy at least once."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_27",
+      "tip": {"fr": "Les ennemis tués à l'arme à feu comptent aussi, tant qu'un tonique les affecte encore. Il vient tout seul si tu te sers souvent de tes toniques.", "en": "Enemies killed with a gun count too, as long as a Vigor still affects them. It comes by itself if you use your Vigors often."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_28",
+      "tip": {"fr": "Maintiens la touche du tonique pour poser un piège, derrière un angle ou un obstacle, près d'un groupe. Attire ensuite les ennemis dessus tous ensemble.", "en": "Hold the Vigor key to place a trap, behind a corner or an obstacle, near a group. Then lure the enemies onto it all together."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_29",
+      "tip": {"fr": "Lance un deuxième tonique sur un ennemi encore touché par le premier. Le feu se combine avec quatre autres toniques : commence par lui. Les guides en lien listent les huit combinaisons.", "en": "Use a second Vigor on an enemy still affected by the first. The fire one combines with four other Vigors: start with it. The linked guides list all eight combinations."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_30",
+      "tip": {"fr": "Lance Possession sur une tourelle ou un robot près d'un groupe, puis laisse-le finir les ennemis à ta place.", "en": "Use Possession on a turret or a robot near a group, then let it finish the enemies for you."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_31",
+      "tip": {"fr": "Demande à Elizabeth d'ouvrir une faille dès que tu en vois une en combat. Il t'en faut 30, et tu peux rejouer un chapitre s'il t'en manque.", "en": "Ask Elizabeth to open a tear whenever you see one in a fight. You need 30, and you can replay a chapter if some are missing."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_32",
+      "tip": {"fr": "Fais apparaître des alliés par les failles : tourelles ou Patriotes. Affaiblis les ennemis, puis laisse ton allié donner le coup final.", "en": "Bring allies in through tears: turrets or Patriots. Weaken the enemies, then let your ally land the final blow."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_33",
+      "tip": {"fr": "Tire en glissant, sans quitter le rail. Si tu finis l'histoire sans l'avoir, rejoue un chapitre avec un Aérotram.", "en": "Shoot while you ride, without leaving the rail. If you finish the story without it, replay a chapter with a Sky-Line."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_34",
+      "tip": {"fr": "Prends un fusil de précision et vise la tête en glissant.", "en": "Take a sniper rifle and aim for the head while you ride."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_35",
+      "tip": {"fr": "Enflamme les flaques d'huile, électrifie les flaques d'eau et tire sur les barils quand des ennemis sont à côté.", "en": "Set oil slicks on fire, electrify puddles of water and shoot the barrels when enemies are close."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_36",
+      "tip": {"fr": "Attends qu'un ennemi soit près du bord, puis pousse-le dans le vide avec le tonique d'eau.", "en": "Wait until an enemy is near the edge, then push them off with the water Vigor, Undertow."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_37",
+      "tip": {"fr": "Soulève l'ennemi avec un tonique, attends qu'il retombe et tire pendant la chute. Le fusil à pompe est idéal.", "en": "Lift the enemy with a Vigor, wait until they drop and shoot during the fall. The shotgun is ideal."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_38",
+      "tip": {"fr": "Bois plusieurs bouteilles d'alcool à la suite, puis tue cinq ennemis aussitôt. Choisis un bar avec des ennemis juste à côté.", "en": "Drink several bottles of alcohol in a row, then kill five enemies right away. Pick a bar with enemies close by."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_39",
+      "tip": {"fr": "Tous les gros ennemis comptent, Patriotes et Handymen compris. Le total se fait tout seul pendant l'histoire.", "en": "All big enemies count, Patriots and Handymen included. The total builds up by itself during the story."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_40",
+      "tip": {"fr": "Ne touche que le cœur derrière la vitre de sa poitrine, du début à la fin : ni tonique, ni explosif. Un fusil de précision est le plus sûr.", "en": "Hit only the heart behind the glass on his chest, from start to finish: no Vigor, no explosive. A sniper rifle is the safest."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_41",
+      "tip": {"fr": "Mets un chapeau, une chemise, un pantalon et des bottes. Il tombe tôt dans l'histoire.", "en": "Wear a hat, a shirt, trousers and boots. It unlocks early in the story."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_42",
+      "tip": {"fr": "Choisis une arme et un tonique, et garde ton argent pour eux seuls jusqu'à la dernière amélioration.", "en": "Choose one weapon and one Vigor, and keep your money for them only until the last upgrade."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_43",
+      "tip": {"fr": "Mets toutes tes infusions dans la même barre (santé, défense ou cristaux) au lieu de les répartir.", "en": "Put all your Infusions into the same bar (health, shield or salts) instead of spreading them out."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_44",
+      "tip": {"fr": "Il y a 25 infusions à trouver dans une seule partie, souvent derrière une porte ou un coffre à crocheter. Fouille chaque lieu avant d'avancer et suis la liste d'un des guides.", "en": "There are 25 Infusions to find in a single run, often behind a locked door or safe. Search every place before you move on and follow the list in one of the guides."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/13659/article/bioshock-infinite-collectibles-voxophones-infusion-upgrades-sightseer/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_45",
+      "tip": {"fr": "Il y a 37 télescopes et Kinétoscopes. Pas besoin de tous les avoir en une seule partie : une fois l'histoire finie, rejoue les chapitres où il t'en manque.", "en": "There are 37 telescopes and Kinetoscopes. You don't need them all in one run: once the story is finished, replay the chapters where some are missing."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/13659/article/bioshock-infinite-collectibles-voxophones-infusion-upgrades-sightseer/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_46",
+      "tip": {"fr": "Ramasse tous les crochets que tu vois et fais ouvrir chaque porte et chaque coffre. Certaines serrures font partie de l'histoire et comptent aussi.", "en": "Pick up every lockpick you see and have every door and safe opened. Some locks are part of the story and count too."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_47",
+      "tip": {"fr": "Il y a 80 Voxophones. Pas besoin de tous les avoir en une seule partie : une fois l'histoire finie, rejoue les chapitres où il t'en manque.", "en": "There are 80 Voxophones. You don't need them all in one run: once the story is finished, replay the chapters where some are missing."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/13659/article/bioshock-infinite-collectibles-voxophones-infusion-upgrades-sightseer/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_48",
+      "tip": {"fr": "Fouille tout et dépense ton argent en améliorations et en munitions : il vient pendant l'histoire.", "en": "Loot everything and spend your money on upgrades and ammo: it comes during the story."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_49",
+      "tip": {"fr": "Fouille chaque caisse, baril et tiroir que tu croises. Il vient assez vite.", "en": "Search every crate, barrel and drawer you come across. It comes quite fast."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_50",
+      "tip": {"fr": "N'achète rien aux distributeurs Dollar Bill, du début à la fin du mode 1999. Fouille tous les corps et toutes les caisses pour tes soins et tes munitions. Les autres distributeurs restent permis.", "en": "Buy nothing from Dollar Bill machines, from start to finish of 1999 Mode. Search every body and crate for healing and ammo. Other machines are still allowed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/03/28/bioshock-infinite-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-infinite-the-complete-edition/"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "appid": 234080,
+  "game": "Castlevania: Lords of Shadow",
+  "checked": "2027-01-02",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "Trophy001",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/12/14/castlevania-lords-of-shadow-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Castlevania-Lords-of-Shadows/Oblivion-Lake.htm"}
+      ]
+    },
+    {
+      "achievement": "Trophy002",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/12/14/castlevania-lords-of-shadow-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Castlevania-Lords-of-Shadows/The-Black-Knight.htm"}
+      ]
+    },
+    {
+      "achievement": "Trophy003",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/12/14/castlevania-lords-of-shadow-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Castlevania-Lords-of-Shadows/The-lord-of-the-Lycans.htm"}
+      ]
+    },
+    {
+      "achievement": "Trophy004",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/12/14/castlevania-lords-of-shadow-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Castlevania-Lords-of-Shadows/The-Crow-Witch.htm"}
+      ]
+    },
+    {
+      "achievement": "Trophy005",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/12/14/castlevania-lords-of-shadow-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Castlevania-Lords-of-Shadows/Brauner.htm"}
+      ]
+    },
+    {
+      "achievement": "Trophy006",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/12/14/castlevania-lords-of-shadow-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Castlevania-Lords-of-Shadows/Refectory.htm"}
+      ]
+    }
+  ]
+}

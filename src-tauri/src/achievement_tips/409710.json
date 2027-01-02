@@ -1,7 +1,7 @@
 {
   "appid": 409710,
   "game": "BioShock Remastered",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "ACHIEVEMENT_20": {"fr": "Docteur Steinman vaincu", "en": "Defeated Dr. Steinman"},
     "ACHIEVEMENT_22": {"fr": "Peach Wilkins vaincu", "en": "Defeated Peach Wilkins"},
@@ -87,6 +87,14 @@
       ]
     },
     {
+      "achievement": "ACHIEVEMENT_97",
+      "tip": {"fr": "Cherche les stations « Pouvoir au Peuple » dans chaque niveau : chacune donne une seule amélioration. Mets-les toutes sur la même arme pour l'avoir au maximum plus vite.", "en": "Look for the Power to the People stations in every level: each one gives a single upgrade. Put them all on the same weapon to max it out faster."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2009/03/16/trophy-guide-bioshock"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"}
+      ]
+    },
+    {
       "achievement": "ACHIEVEMENT_111",
       "tip": {"fr": "Prends-le en photo à chaque rencontre jusqu'au dernier niveau de recherche.", "en": "Take its picture every time you meet one, until the last research level."},
       "sources": [
@@ -103,11 +111,43 @@
       ]
     },
     {
+      "achievement": "ACHIEVEMENT_118",
+      "tip": {"fr": "Pirate tout ce que tu croises, au moins une fois de chaque sorte : robots, tourelles, caméras, distributeurs et coffres. Le premier piratage est imposé au début du jeu.", "en": "Hack everything you come across, at least once of each kind: bots, turrets, cameras, vending machines and safes. The first hack is required early in the game."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2009/03/16/trophy-guide-bioshock"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_104",
+      "tip": {"fr": "Dès que tu as la caméra, photographie cet ennemi à chaque rencontre jusqu'au niveau de recherche maximum.", "en": "As soon as you have the camera, photograph this enemy every time you meet it, until you reach the maximum research level."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2009/03/16/trophy-guide-bioshock"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_106",
+      "tip": {"fr": "Dès que tu as la caméra, photographie cet ennemi à chaque rencontre jusqu'au niveau de recherche maximum.", "en": "As soon as you have the camera, photograph this enemy every time you meet it, until you reach the maximum research level."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2009/03/16/trophy-guide-bioshock"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"}
+      ]
+    },
+    {
       "achievement": "ACHIEVEMENT_107",
       "tip": {"fr": "Prends-le en photo à chaque rencontre jusqu'au dernier niveau de recherche.", "en": "Take its picture every time you meet one, until the last research level."},
       "sources": [
         {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
         {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_105",
+      "tip": {"fr": "Dès que tu as la caméra, photographie cet ennemi à chaque rencontre jusqu'au niveau de recherche maximum.", "en": "As soon as you have the camera, photograph this enemy every time you meet it, until you reach the maximum research level."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2009/03/16/trophy-guide-bioshock"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"}
       ]
     },
     {
@@ -135,12 +175,68 @@
       ]
     },
     {
+      "achievement": "ACHIEVEMENT_116",
+      "tip": {"fr": "Il faut une photo de note A, la meilleure. Chaque cliché est noté : prends-en beaucoup, dès que tu as la caméra.", "en": "You need an A, the best grade. Every shot is graded: take many, as soon as you have the camera."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2009/03/16/trophy-guide-bioshock"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_119",
+      "tip": {"fr": "Pirate tout ce que tu croises, au moins une fois de chaque sorte : robots, tourelles, caméras, distributeurs et coffres. Le premier piratage est imposé au début du jeu.", "en": "Hack everything you come across, at least once of each kind: bots, turrets, cameras, vending machines and safes. The first hack is required early in the game."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2009/03/16/trophy-guide-bioshock"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_121",
+      "tip": {"fr": "Pirate tout ce que tu croises, au moins une fois de chaque sorte : robots, tourelles, caméras, distributeurs et coffres. Le premier piratage est imposé au début du jeu.", "en": "Hack everything you come across, at least once of each kind: bots, turrets, cameras, vending machines and safes. The first hack is required early in the game."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2009/03/16/trophy-guide-bioshock"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_120",
+      "tip": {"fr": "Pirate tout ce que tu croises, au moins une fois de chaque sorte : robots, tourelles, caméras, distributeurs et coffres. Le premier piratage est imposé au début du jeu.", "en": "Hack everything you come across, at least once of each kind: bots, turrets, cameras, vending machines and safes. The first hack is required early in the game."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2009/03/16/trophy-guide-bioshock"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_122",
+      "tip": {"fr": "Pirate tout ce que tu croises, au moins une fois de chaque sorte : robots, tourelles, caméras, distributeurs et coffres. Le premier piratage est imposé au début du jeu.", "en": "Hack everything you come across, at least once of each kind: bots, turrets, cameras, vending machines and safes. The first hack is required early in the game."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2009/03/16/trophy-guide-bioshock"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_123",
+      "tip": {"fr": "Pirate tout ce que tu croises, au moins une fois de chaque sorte : robots, tourelles, caméras, distributeurs et coffres. Le premier piratage est imposé au début du jeu.", "en": "Hack everything you come across, at least once of each kind: bots, turrets, cameras, vending machines and safes. The first hack is required early in the game."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2009/03/16/trophy-guide-bioshock"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"}
+      ]
+    },
+    {
       "achievement": "ACHIEVEMENT_129",
       "missable": true,
       "tip": {"fr": "Une seule fabrication de chaque type de munition suffit, à une machine U-Invent.", "en": "Crafting each ammo type just once is enough, at a U-Invent machine."},
       "sources": [
         {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
         {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_133",
+      "tip": {"fr": "Joue toute l'histoire en Difficile. Pirate tout ce que tu croises : ça aide beaucoup quand les ennemis frappent fort.", "en": "Play the whole story on Hard. Hack everything you come across: it helps a lot when enemies hit hard."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2009/03/16/trophy-guide-bioshock"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"}
       ]
     },
     {
@@ -157,6 +253,54 @@
       "sources": [
         {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
         {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_96",
+      "tip": {"fr": "Achète un emplacement de plasmide ou de fortifiant dès ta première machine du Jardin des Glaneuses.", "en": "Buy a plasmid or tonic slot at your very first Gatherer's Garden machine."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2009/03/16/trophy-guide-bioshock"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_117",
+      "tip": {"fr": "La première photo d'un Chrosôme, quel qu'il soit, suffit.", "en": "The first photo of any Splicer is enough."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2009/03/16/trophy-guide-bioshock"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_134",
+      "tip": {"fr": "Le menu pause indique combien de Petites Sœurs vivent dans le niveau. Ne quitte pas un niveau avant de les avoir toutes trouvées : les sauver ou les récolter compte pareil.", "en": "The pause menu tells how many Little Sisters live in the level. Don't leave a level before you have found them all: rescuing or harvesting both count."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2009/03/16/trophy-guide-bioshock"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_72",
+      "tip": {"fr": "Les emplacements s'achètent avec l'ADAM des Petites Sœurs, aux machines du Jardin des Glaneuses. Occupe-toi de toutes les Petites Sœurs pour pouvoir tout acheter.", "en": "Slots are bought with the Little Sisters' ADAM, at the Gatherer's Garden machines. Deal with every Little Sister to be able to buy them all."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2009/03/16/trophy-guide-bioshock"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_94",
+      "tip": {"fr": "Les emplacements s'achètent avec l'ADAM des Petites Sœurs, aux machines du Jardin des Glaneuses. Occupe-toi de toutes les Petites Sœurs pour pouvoir tout acheter.", "en": "Slots are bought with the Little Sisters' ADAM, at the Gatherer's Garden machines. Deal with every Little Sister to be able to buy them all."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2009/03/16/trophy-guide-bioshock"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_98",
+      "tip": {"fr": "Cherche les stations « Pouvoir au Peuple » dans chaque niveau : chacune donne une seule amélioration. Mets-les toutes sur la même arme pour l'avoir au maximum plus vite.", "en": "Look for the Power to the People stations in every level: each one gives a single upgrade. Put them all on the same weapon to max it out faster."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2009/03/16/trophy-guide-bioshock"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"}
       ]
     },
     {
@@ -287,6 +431,14 @@
       "sources": [
         {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
         {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_200",
+      "tip": {"fr": "Joue toute l'histoire en Survivant. Sauvegarde souvent à la main, et pirate tout ce que tu peux : c'est encore plus utile dans cette difficulté.", "en": "Play the whole story on Survivor. Save by hand often, and hack everything you can: it helps even more on this difficulty."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2009/03/16/trophy-guide-bioshock"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"}
       ]
     }
   ]

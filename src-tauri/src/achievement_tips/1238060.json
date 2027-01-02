@@ -1,0 +1,235 @@
+{
+  "appid": 1238060,
+  "game": "Dead Space 3",
+  "checked": "2027-01-02",
+  "hidden": {
+    "Achievement_GOSCC_1": {"fr": "En terre étrangère", "en": "Stranger in a Strange Land"},
+    "Achievement_GOSCC_2": {"fr": "Odyssée de l'espace", "en": "Space Odyssey"},
+    "Achievement_GOSCC_3": {"fr": "Navette de secours", "en": "Critical Mass"},
+    "Achievement_GOSCC_4": {"fr": "Chute de neige", "en": "Snow Crash"},
+    "Achievement_GOSCC_5": {"fr": "Problème de digestion", "en": "Intestinal Fortitude"},
+    "Achievement_GOSCC_6": {"fr": "Hydre", "en": "Hydra"},
+    "Achievement_GOSCC_7": {"fr": "Tous pour un", "en": "Together as One"},
+    "Achievement_GOSCC_8": {"fr": "La Machine infernale", "en": "Infernal Machine"},
+    "Achievement_GOSCC_9": {"fr": "Objectif Lune", "en": "Shoot for the Moon"},
+    "Achievement_GOSCC_10": {"fr": "Cerf-moi fort", "en": "Under a Buck"},
+    "Achievement_GOSCC_11": {"fr": "L'as de l'espace", "en": "Space Ace"},
+    "Achievement_GOSCC_12": {"fr": "Petit creux", "en": "Hungry"},
+    "Achievement_GOSCC_13": {"fr": "Forage sans fin", "en": "Drill Sergeant"},
+    "Achievement_GOSCC_14": {"fr": "Herbicide", "en": "Weedkiller"},
+    "Achievement_GOSCC_21": {"fr": "Aliens", "en": "Aliens"},
+    "Achievement_GOSCC_41": {"fr": "Troisième type", "en": "Close Encounter"}
+  },
+  "tips": [
+    {
+      "achievement": "Achievement_GOSCC_1",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/02/06/dead-space-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Dead-Space-3/Prologue-Beginnings.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_2",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/02/06/dead-space-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Dead-Space-3/Chapter-2-On-Your-Own.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_3",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/02/06/dead-space-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Dead-Space-3/Chapter-6-Repair-to-Ride.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_4",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/02/06/dead-space-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Dead-Space-3/Chapter-8-Off-the-Grid.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_5",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "spoiler": {"fr": "Il tombe à la fin du chapitre 12, contre le boss.", "en": "It unlocks at the end of chapter 12, against the boss."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/02/06/dead-space-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Dead-Space-3/Chapter-12-Autopsy.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_6",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "spoiler": {"fr": "Il tombe à la fin du chapitre 13. C'est la bête que tu as déjà fait fuir plus tôt.", "en": "It unlocks at the end of chapter 13. It is the beast you already drove off earlier."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/02/06/dead-space-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Dead-Space-3/Chapter-13-Reach-for-the-Sky.htm"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Dead-Space-3/Chapter-9-Onward.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_7",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/02/06/dead-space-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Dead-Space-3/Chapter-15-A-Change-of-Fortune.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_8",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/02/06/dead-space-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Dead-Space-3/Chapter-17-A-Strange-City.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_9",
+      "tip": {"fr": "Automatique à la fin de l'histoire, impossible à rater.", "en": "Automatic at the end of the story, you can't miss it."},
+      "spoiler": {"fr": "C'est le dernier boss, à la fin du chapitre 19.", "en": "It is the last boss, at the end of chapter 19."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/02/06/dead-space-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Dead-Space-3/Chapter-19-Endings.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_10",
+      "tip": {"fr": "Il se fait tôt dans le jeu, en tirant sur un objet du décor.", "en": "You get it early in the game, by shooting part of the scenery."},
+      "spoiler": {"fr": "Chapitre 4 : la tête de cerf est accrochée au mur, chez l'Amiral. Tire dessus avec ton arme.", "en": "Chapter 4: the deer head hangs on the wall, in the Admiral's rooms. Shoot it with your gun."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/02/06/dead-space-3-trophy-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/12586/article/dead-space-3-secrets-artifacts-tungsten-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_11",
+      "tip": {"fr": "Il se joue pendant une séquence de tir en vol. Vise tout ce que le jeu entoure de rouge, du début à la fin.", "en": "You get it during a flying and shooting sequence. Aim at everything the game marks in red, from start to end."},
+      "spoiler": {"fr": "Fin du chapitre 7. Presque chaque cible compte. Continue jusqu'aux pics de glace, au ras de la planète.", "en": "End of chapter 7. Almost every target counts. Keep going until the ice spikes, close to the planet's surface."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/02/06/dead-space-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Dead-Space-3/Chapter-7-Mayhem.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_12",
+      "tip": {"fr": "La discrétion suffit : contourne les ennemis au lieu de les affronter.", "en": "Stealth is enough: go around enemies instead of fighting them."},
+      "spoiler": {"fr": "Chapitres 8 et 9. Ils réagissent à la lumière : n'en braque pas sur eux et passe au large.", "en": "Chapters 8 and 9. They react to light: don't shine any on them and keep well away."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/02/06/dead-space-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Dead-Space-3/Chapter-9-Onward.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_13",
+      "tip": {"fr": "Baisse la difficulté si tu n'y arrives pas, et garde de la stase pour ce combat.", "en": "Lower the difficulty if you can't do it, and keep some stasis for this fight."},
+      "spoiler": {"fr": "Chapitre 10. À chacune des trois phases, ralentis la foreuse avec la stase, puis tire sur ses pièces jaunes. Surveille les ennemis qui arrivent autour.", "en": "Chapter 10. In each of the three phases, slow the drill with stasis, then shoot its yellow parts. Watch for the enemies coming in around you."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/02/06/dead-space-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Dead-Space-3/Chapter-10-Now-We-Know.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_14",
+      "tip": {"fr": "Il se fait dans un seul lieu, en milieu de partie. N'y tue rien trop vite.", "en": "You get it in a single place, mid-game. Don't kill anything there too quickly."},
+      "spoiler": {"fr": "Chapitre 14. Ces masses au sol tirent un explosif quand tu approches. Passe sans en tuer une seule, puis lance le gaz.", "en": "Chapter 14. These growths on the floor fire an explosive when you come close. Get past without killing any, then release the gas."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/02/06/dead-space-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Dead-Space-3/Chapter-14-Everything-Has-Its-Place.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_20",
+      "tip": {"fr": "Une partie se trouve dans les missions en coop : impossible de tout avoir en solo. Trouve un partenaire.", "en": "Some of them are in the co-op missions: you can't get them all solo. Find a partner."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/02/06/dead-space-3-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-space-3-mega-guide-tips-secrets-unlockables-glitches-and-more"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_22",
+      "tip": {"fr": "Une partie se trouve dans les missions en coop : impossible de tout avoir en solo. Trouve un partenaire.", "en": "Some of them are in the co-op missions: you can't get them all solo. Find a partner."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/02/06/dead-space-3-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-space-3-mega-guide-tips-secrets-unlockables-glitches-and-more"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_23",
+      "tip": {"fr": "Une partie se trouve dans les missions en coop : impossible de tout avoir en solo. Trouve un partenaire.", "en": "Some of them are in the co-op missions: you can't get them all solo. Find a partner."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/02/06/dead-space-3-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-space-3-mega-guide-tips-secrets-unlockables-glitches-and-more"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_24",
+      "tip": {"fr": "Une partie se trouve dans les missions en coop : impossible de tout avoir en solo. Trouve un partenaire.", "en": "Some of them are in the co-op missions: you can't get them all solo. Find a partner."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/02/06/dead-space-3-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-space-3-mega-guide-tips-secrets-unlockables-glitches-and-more"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_28",
+      "tip": {"fr": "Il te faut un établi : tu en trouves un au début du chapitre 3. Tu peux y créer ta propre arme tout de suite.", "en": "You need a bench: there is one early in chapter 3. You can build your own weapon there right away."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/02/06/dead-space-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Dead-Space-3/Chapter-3-The-Roanoke.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_29",
+      "tip": {"fr": "Passe à un établi : ils servent aussi à poser des circuits sur tes armes. Le premier est au début du chapitre 3.", "en": "Go to a bench: you also add circuits to your weapons there. The first one is early in chapter 3."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/02/06/dead-space-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Dead-Space-3/Chapter-3-The-Roanoke.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_30",
+      "tip": {"fr": "Il se fabrique à l'établi, dans la liste des objets. Le premier est au début du chapitre 3.", "en": "You craft it at a bench, in the list of items. The first one is early in chapter 3."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/02/06/dead-space-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Dead-Space-3/Chapter-3-The-Roanoke.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_32",
+      "tip": {"fr": "Les améliorations s'achètent aux bornes de combinaison, pas à l'établi. Passes-y chaque fois que tu en croises une.", "en": "You buy the upgrades at suit kiosks, not at benches. Stop by whenever you see one."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/02/06/dead-space-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Dead-Space-3/Chapter-4-Historys-Ember.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_40",
+      "tip": {"fr": "Certains soldats portent un lance-roquettes. Attrape le projectile en vol avec la télékinésie et renvoie-le tout de suite.", "en": "Some soldiers carry a rocket launcher. Grab the projectile in flight with kinesis and send it back at once."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/02/06/dead-space-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Dead-Space-3/Chapter-18-Kill-or-Be-Killed.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_41",
+      "tip": {"fr": "Vient tout seul avant la fin de l'histoire.", "en": "Comes by itself before the end of the story."},
+      "spoiler": {"fr": "Tu les croises à partir du chapitre 16. Ils sont plus solides que les autres : garde de la stase pour eux.", "en": "You meet them from chapter 16 on. They are tougher than the others: keep some stasis for them."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/02/06/dead-space-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Dead-Space-3/Chapter-16-What-Lies-Below.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_42",
+      "tip": {"fr": "Vise les membres plutôt que le corps ou la tête. C'est aussi la façon la plus rapide de tuer ces ennemis, donc il vient tout seul.", "en": "Aim for the limbs rather than the body or the head. It is also the fastest way to kill these enemies, so it comes by itself."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/02/06/dead-space-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Dead-Space-3/Prologue-Beginnings.htm"}
+      ]
+    }
+  ]
+}

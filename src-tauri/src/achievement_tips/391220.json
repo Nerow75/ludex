@@ -1,0 +1,204 @@
+{
+  "appid": 391220,
+  "game": "Rise of the Tomb Raider",
+  "checked": "2027-01-02",
+  "hidden": {
+    "NEW_ACHIEVEMENT_17_2": {"fr": "Les élus", "en": "The Chosen Few"},
+    "NEW_ACHIEVEMENT_17_5": {"fr": "Sur les traces du père", "en": "Following in Father's Footsteps"},
+    "NEW_ACHIEVEMENT_17_6": {"fr": "La plus coriace", "en": "Tougher Than She Looks"},
+    "NEW_ACHIEVEMENT_17_7": {"fr": "Étrange rencontre", "en": "Strange Acquaintance"},
+    "NEW_ACHIEVEMENT_17_8": {"fr": "La bonne voie", "en": "Taking the High Road"},
+    "NEW_ACHIEVEMENT_17_9": {"fr": "Coup de main", "en": "A Helping Hand"},
+    "NEW_ACHIEVEMENT_17_10": {"fr": "La clé de tout", "en": "The Key To It All"},
+    "NEW_ACHIEVEMENT_17_11": {"fr": "Quoi qu'il en coûte", "en": "Whatever It Takes"},
+    "NEW_ACHIEVEMENT_17_12": {"fr": "Le chemin le moins fréquenté", "en": "The Road Less Travelled"},
+    "NEW_ACHIEVEMENT_18_13": {"fr": "Une sacrée chute", "en": "Quite A Tumble"},
+    "NEW_ACHIEVEMENT_21_27": {"fr": "Découvrir la vérité", "en": "Uncovering the Truth"},
+    "NEW_ACHIEVEMENT_21_28": {"fr": "Donne du feu à un homme", "en": "Give a Man a Fire"},
+    "NEW_ACHIEVEMENT_21_29": {"fr": "Armé jusqu'aux dents", "en": "Armed For Bear"},
+    "NEW_ACHIEVEMENT_21_30": {"fr": "Une feuille au vent", "en": "Spinning Leaf"},
+    "NEW_ACHIEVEMENT_21_31": {"fr": "Armurier légendaire", "en": "Legendary Gunsmith"},
+    "NEW_ACHIEVEMENT_30_1": {"fr": "Perfectionniste", "en": "Perfectionist"},
+    "NEW_ACHIEVEMENT_30_2": {"fr": "Épidémiologiste", "en": "Epidemiologist"},
+    "NEW_ACHIEVEMENT_30_3": {"fr": "Un océan dans une tempête", "en": "An Ocean in Storm"},
+    "NEW_ACHIEVEMENT_30_4": {"fr": "Combattant", "en": "Combat Specialist"}
+  },
+  "tips": [
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_4",
+      "tip": {"fr": "Fais-toi repérer, cache-toi, et attends que le groupe se serre avant de tirer. Le début de l'Acropole s'y prête bien. Il te faut des champignons, du tissu et des flèches normales.", "en": "Get spotted, hide, and wait until the group bunches up before you shoot. The start of the Acropolis works well. You need mushrooms, cloth and normal arrows."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/rise-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR10walk/crafting.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_7",
+      "tip": {"fr": "Rejoue l'installation soviétique par le mode Expéditions : dès le début, un ennemi se tient loin, près du fond. Tends l'arc au maximum et vise la tête.", "en": "Replay the Soviet Installation through Expeditions: right at the start, an enemy stands far away, near the back. Draw the bow fully and aim for the head."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/rise-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR10walk/05D-gulag.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_8",
+      "tip": {"fr": "Les flèches spéciales se fabriquent partout, trois par trois, avec deux flèches normales et du tissu. Ajoute des champignons pour le poison, de l'huile pour le feu, de la magnésite pour les grenades.", "en": "You can craft special arrows anywhere, three at a time, from two normal arrows and cloth. Add mushrooms for poison, oil for fire, magnesite for grenades."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/rise-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR10walk/crafting.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_14",
+      "tip": {"fr": "Tu trouves ce revolver dans l'installation soviétique. Recharge à fond avant le combat, puis vise toujours la tête : une balle par ennemi.", "en": "You find this revolver in the Soviet Installation. Reload fully before the fight, then always aim for the head: one bullet per enemy."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/rise-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR10walk/05B-train-yard.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_16",
+      "tip": {"fr": "Le premier monolithe est aussi le plus simple, dans le tombeau en Syrie. Regarde les trois fresques de la salle pour passer au niveau 1 de grec, puis reviens le lire.", "en": "The first monolith is also the easiest, in the tomb in Syria. Look at the three murals in the room to reach Greek level 1, then come back and read it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/rise-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR10walk/02-prophets-tomb.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_25",
+      "tip": {"fr": "Ramasse une bouteille, garde-la en main et fabrique le cocktail avec du tissu. Lance-le sur des ennemis côte à côte qui ne t'ont pas vu.", "en": "Pick up a bottle, hold it and craft the cocktail with cloth. Throw it at enemies standing side by side who haven't seen you."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/rise-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR10walk/crafting.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_30",
+      "tip": {"fr": "Dans la vallée géothermique, attrape une poule près d'un feu de camp, équipe les flèches incendiaires, lâche-la et tire pendant qu'elle bat des ailes.", "en": "In the Geothermal Valley, grab a chicken near a base camp, equip fire arrows, drop it and shoot while it flaps its wings."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/rise-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR10walk/07A-geothermal-valley.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_17_0",
+      "tip": {"fr": "Choisis un défi tombeau, c'est court, et mets cinq cartes avant de lancer la partie. Leur effet n'a pas d'importance, les moins chères suffisent.", "en": "Pick a Challenge Tomb, they are short, and add five cards before you start. Their effect doesn't matter, the cheapest are enough."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/rise-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR10walk/expeditions.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_17_15",
+      "tip": {"fr": "Quand tu reviens dans la vallée géothermique après les archives inondées, cherche un groupe en prière un peu plus bas que le chemin. Approche-toi, c'est tout. Si tu le rates, l'occasion peut se retrouver plus tard.", "en": "When you come back to the Geothermal Valley after the Flooded Archives, look for a group praying a little below the path. Just walk up to them. If you miss it, you can still get it later."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/rise-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR10walk/07C-geothermal-valley-revisit.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_17_18",
+      "tip": {"fr": "Dans la vallée géothermique, grimpe en haut de la vieille tour près du feu de camp : une chaise t'y attend. Assieds-toi.", "en": "In the Geothermal Valley, climb to the top of the old tower near the base camp: a chair is waiting there. Sit down."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/rise-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR10walk/07A-geothermal-valley.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_17_22",
+      "tip": {"fr": "Les sangliers vivent dans la vallée géothermique. Ramasse une bouteille près du feu de camp, fabrique le cocktail et lance-le dessus. S'il n'y en a pas, pars et reviens plus tard : ils réapparaissent.", "en": "Boars live in the Geothermal Valley. Pick up a bottle near the camp, craft the cocktail and throw it at one. If there are none, leave and come back later: they respawn."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/rise-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR10walk/07A-geothermal-valley.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_17_27",
+      "tip": {"fr": "Il faut finir l'histoire, les 9 missions, tous les défis, tous les défis tombeau et tous les objets de la carte. Les compétences et les armes ne comptent pas. Tu peux tout finir après l'histoire.", "en": "You need the story, the 9 missions, every challenge, every Challenge Tomb and every collectible on the map. Skills and weapons don't count. You can finish it all after the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/rise-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR10walk/100-percent.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_17_28",
+      "tip": {"fr": "Va vite, garde l'enchaînement en ramassant les flammes bleues et en tirant sur les lanternes, et évite tout dégât. Fais une partie pour apprendre le niveau avant la vraie.", "en": "Go fast, keep the chain going by grabbing the blue flames and shooting lanterns, and avoid all damage. Play once to learn the level before the real run."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/rise-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR10walk/expeditions.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_17_16",
+      "tip": {"fr": "Au sud-est de l'installation soviétique, deux longues tyroliennes se suivent. Vers la fin de la première, lâche-la un instant et rattrape celle du dessous.", "en": "In the south-east of the Soviet Installation, two long zip lines follow each other. Near the end of the first, let go for a moment and grab the one below."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/rise-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR10walk/05G-copper-mill-bridge.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_17_31",
+      "tip": {"fr": "Le grand plongeon depuis la cascade de la vallée géothermique dure assez longtemps. Si tu le rates, recharge le dernier point de contrôle au lieu de remonter.", "en": "The high dive from the waterfall in the Geothermal Valley lasts long enough. If you miss it, reload the last checkpoint instead of climbing back up."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/rise-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR10walk/07C-geothermal-valley-revisit.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_18_0",
+      "tip": {"fr": "Il te faut une plante et du tissu par soin. Soigne-toi pendant les combats dès que tu es touché : les trois fois n'ont pas besoin de se suivre.", "en": "Each heal takes one herb and one cloth. Heal during fights as soon as you are hit: the three times don't have to be in a row."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/rise-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR10walk/crafting.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_18_1",
+      "tip": {"fr": "Achète d'abord la compétence d'esquive mortelle la plus avancée. Prends ensuite un épéiste seul, sans tirer : esquive, contre-attaque et achève-le.", "en": "First buy the most advanced dodge kill skill. Then take a swordsman on his own, without shooting: dodge, counter and finish him."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/rise-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR10walk/12-path-deathless.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_18_6",
+      "tip": {"fr": "Parle aux habitants marqués sur la carte : trois missions sur les neuf du jeu suffisent.", "en": "Talk to the people marked on the map: three of the game's nine missions are enough."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/rise-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR10walk/100-percent.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_18_7",
+      "tip": {"fr": "Il y a 9 missions, cinq dans l'installation soviétique et quatre dans la vallée géothermique. La carte montre celles qui te manquent.", "en": "There are 9 missions, five in the Soviet Installation and four in the Geothermal Valley. The map shows which ones are missing."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/rise-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR10walk/100-percent.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_18_9",
+      "tip": {"fr": "Rien ne se rate : tu peux revenir partout après l'histoire. Ouvre la carte pour voir quels défis manquent dans chaque région.", "en": "Nothing can be missed: you can go back anywhere after the story. Open the map to see which challenges are missing in each region."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/rise-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR10walk/100-percent.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_18_14",
+      "tip": {"fr": "Achète seulement les paquets les moins chers : cinq cartes pour 5 000 crédits. Les crédits viennent des défis et des médailles en Attaque de score, pas besoin de payer.", "en": "Only buy the cheapest packs: five cards for 5,000 credits. Credits come from challenges and Score Attack medals, no need to pay."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/rise-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR10walk/expeditions.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_18_15",
+      "tip": {"fr": "Achète seulement les paquets les moins chers : cinq cartes pour 5 000 crédits. Les crédits viennent des défis et des médailles en Attaque de score, pas besoin de payer.", "en": "Only buy the cheapest packs: five cards for 5,000 credits. Credits come from challenges and Score Attack medals, no need to pay."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/rise-of-the-tomb-raider/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/TR10walk/expeditions.html"}
+      ]
+    }
+  ]
+}
