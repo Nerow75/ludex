@@ -1,0 +1,61 @@
+{
+  "appid": 2753970,
+  "game": "Marvel Cosmic Invasion",
+  "checked": "2027-01-02",
+  "hidden": {
+    "SavedPhoenix": {"fr": "Adieu, Phénix Noir !", "en": "Dark Phoenix No More!"},
+    "SavedVenom": {"fr": "Désentoilage venimeux !", "en": "Clearing out Cobwebs!"},
+    "SavedPhylaVell": {"fr": "Fin du contrôle mental !", "en": "Mindcontrol Meltdown!"},
+    "StoppedThanos": {"fr": "Titan fou terrassé !", "en": "Mad Titan Thwarted!"},
+    "SavedSilverSurfer": {"fr": "Sauvetage cosmique !", "en": "Cosmic Rescue!"},
+    "StoppedAnnihilus": {"fr": "Insecte repoussé !", "en": "Bug Repelled!"},
+    "CosmicCubes": {"fr": "Cubiste cosmique !", "en": "Cosmic Cubist!"},
+    "Variant": {"fr": "Variante de combattant !", "en": "Variant Fighter!"},
+    "MutantUnited": {"fr": "Union de mutants !", "en": "Mutants United!"},
+    "SpecialAttackAssemble": {"fr": "Formation d'attaque spéciale !", "en": "Special Attack Assemble!"}
+  },
+  "tips": [
+    {
+      "achievement": "Collector",
+      "tip": {"fr": "Les récompenses de la matrice s'achètent avec des cubes : joue la campagne pour en trouver, plutôt que le mode arcade.", "en": "Matrix rewards are bought with cubes: play the campaign to find them rather than arcade mode."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/marvel-cosmic-invasion/marvel-cosmic-invasion-the-complete-cosmic-matrix-rewards-list/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/marvel-cosmic-invasion-beginners-guide"}
+      ]
+    },
+    {
+      "achievement": "StormElectricAbsorbed",
+      "tip": {"fr": "Monte Tornade au niveau 5 pour son pouvoir passif : après une esquive réussie, sa prochaine attaque est chargée d'électricité.", "en": "Take Storm to level 5 for her passive: after a successful dodge, her next attack carries electricity."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/marvel-cosmic-invasion/marvel-cosmic-invasion-storm-perfect-storm-trophy/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/marvel-cosmic-invasion-beginners-guide"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/marvel-cosmic-invasion-storm-guide"}
+      ]
+    },
+    {
+      "achievement": "IronManChargedTrap",
+      "tip": {"fr": "Maintiens la touche d'attaque pour poser une orbe électrique, et fais-le quand plusieurs ennemis sont groupés.", "en": "Hold the attack button to place an electric orb, and do it when several enemies are close together."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/marvel-cosmic-invasion/marvel-cosmic-invasion-challenges-how-to-beat-all-mission-challenges/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/marvel-cosmic-invasion-iron-man-guide"}
+      ]
+    },
+    {
+      "achievement": "SpidermanSwingingKick",
+      "tip": {"fr": "Saute, puis attaque en l'air : Spider-Man se balance et frappe ceux qu'il croise. Attends une vague d'ennemis bien serrés.", "en": "Jump, then attack in the air: Spider-Man swings and kicks whoever he crosses. Wait for a tight wave of enemies."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/marvel-cosmic-invasion/marvel-cosmic-invasion-5-enemies-swinging-spider-trophy/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/marvel-cosmic-invasion-spider-man-guide"}
+      ]
+    },
+    {
+      "achievement": "CosmicCubes",
+      "tip": {"fr": "Refais les niveaux un par un, prologue compris, en regardant bien le décor.", "en": "Replay the levels one by one, prologue included, and watch the scenery closely."},
+      "spoiler": {"fr": "Un cube par niveau, 16 en tout. Il reste invisible tant que tu ne le frappes pas : cherche les étincelles vertes. Par exemple après l'ascenseur de l'héliporteur, devant les dinosaures qui boivent en Terre sauvage, au bout de la lance d'une statue sur Hala.", "en": "One cube per level, 16 in all. It stays invisible until you hit it: look for green sparkles. For instance after the Helicarrier lift, by the dinosaurs drinking in the Savage Land, at the tip of a statue's spear on Hala."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/marvel-cosmic-invasion/marvel-cosmic-invasion-cosmic-cube-locations-unlocking-the-cosmic-cubist-trophy/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/marvel-cosmic-invasion-all-cosmic-cubes"}
+      ]
+    }
+  ]
+}
