@@ -393,6 +393,7 @@ export default {
     goalRemove: "Radera målet",
     goalRemoveLabel: (name: string) => `Radera målet ”${name}”`,
     manualList: (launcher: string) => `${launcher} delar inte dina prestationer med Ludex. De här kommer från spelets Steam-version: bocka av dem du har klarat`,
+    manualConsole: "Det här spelet finns inte på Steam. Det här är konsolversionens troféer: bocka av dem du har klarat",
     manualSteam: "Steam har inte dina framsteg på den här datorn än. Bocka av det du har klarat, eller starta spelet en gång: sedan tar Steam över",
     manualNone: "Ingen känd prestationslista för det här spelet. Lägg till egna mål och bocka av dem efter hand",
     outlook: {

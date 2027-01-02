@@ -916,5 +916,11 @@
   "response without publishedfiledetails": "publishedfiledetails가 없는 응답",
   "response {}": "응답 {}",
   "This point isn't on this game's map.": "이 지점은 이 게임의 지도에 없습니다.",
-  "Ludex has no map for this game.": "Ludex에 이 게임의 지도가 없습니다."
+  "Ludex has no map for this game.": "Ludex에 이 게임의 지도가 없습니다.",
+  "This folder holds the GTA VI files: add the PC build's folder instead.": "이 폴더에는 GTA VI 파일이 들어 있습니다. 대신 PC 빌드 폴더를 추가하세요.",
+  "On PC, with {build}": "PC에서 {build} 사용",
+  "This build starts from a script, which takes no options: set them in its own files.": "이 빌드는 옵션을 받지 않는 스크립트로 시작합니다. 빌드 자체 파일에서 설정하세요.",
+  "{name}, Series S (12 GB of VRAM or less)": "{name}, Series S(VRAM 12GB 이하)",
+  "{name}, Series X (16 GB of VRAM or more)": "{name}, Series X(VRAM 16GB 이상)",
+  "GTA VI files, launched by a PC build (Tequila, LarpCity…)": "GTA VI 파일, PC 빌드(Tequila, LarpCity 등)로 실행"
 }

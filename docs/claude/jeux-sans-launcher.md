@@ -34,7 +34,7 @@ Lire avant de toucher aux dossiers de jeux choisis, aux versions d'un même jeu 
 
 ## Limites
 
-- Builds de GTA VI : jamais essayés avec un vrai build. Un build lancé par Americas Launcher depuis un dossier choisi à la main n'est suivi que si ce dossier est lu par Ludex.
+- Builds de GTA VI : jamais essayés avec un vrai build, seulement avec de faux programmes du même nom (`essai.yml`). Un build lancé par Americas Launcher depuis un dossier choisi à la main n'est suivi que si ce dossier est lu par Ludex.
 - Le sélecteur de Windows peut remplacer un raccourci par sa cible : ses options de lancement sont alors perdues. Elles sont gardées par le glisser-déposer et la recherche.
 - Jeu ajouté à la main : la liste ne montre que les exécutables de son propre dossier.
 - Une archive (`.zip`, `.7z`) n'est pas ouverte : il faut la décompresser.

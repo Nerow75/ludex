@@ -393,6 +393,7 @@ export default {
     goalRemove: "刪除挑戰",
     goalRemoveLabel: (name: string) => `刪除挑戰「${name}」`,
     manualList: (launcher: string) => `${launcher} 不會將你的成就提供給 Ludex。以下成就來自這款遊戲的 Steam 版本：請勾選你已達成的項目`,
+    manualConsole: "這款遊戲不在 Steam 上。以下是其主機版的獎盃：請勾選你已達成的項目",
     manualSteam: "這台電腦上的 Steam 還沒有你的進度。請勾選你已達成的項目，或啟動一次遊戲：之後就會由 Steam 接手",
     manualNone: "找不到這款遊戲的成就清單。你可以新增自己的挑戰，並在達成時勾選",
     outlook: {

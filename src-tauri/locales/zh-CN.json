@@ -916,5 +916,11 @@
   "response without publishedfiledetails": "响应中没有 publishedfiledetails",
   "response {}": "响应 {}",
   "This point isn't on this game's map.": "此标记点不在这款游戏的地图上。",
-  "Ludex has no map for this game.": "Ludex 没有这款游戏的地图。"
+  "Ludex has no map for this game.": "Ludex 没有这款游戏的地图。",
+  "This folder holds the GTA VI files: add the PC build's folder instead.": "此文件夹存放的是 GTA VI 的游戏文件：请改为添加 PC 版构建的文件夹。",
+  "On PC, with {build}": "在 PC 上，使用 {build}",
+  "This build starts from a script, which takes no options: set them in its own files.": "此构建通过脚本启动，不接受启动选项：请在它自己的文件中设置。",
+  "{name}, Series S (12 GB of VRAM or less)": "{name}，Series S（显存 12 GB 或以下）",
+  "{name}, Series X (16 GB of VRAM or more)": "{name}，Series X（显存 16 GB 或以上）",
+  "GTA VI files, launched by a PC build (Tequila, LarpCity…)": "GTA VI 的游戏文件，由 PC 版构建启动（Tequila、LarpCity 等）"
 }

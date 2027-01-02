@@ -916,5 +916,11 @@
   "response without publishedfiledetails": "risposta senza publishedfiledetails",
   "response {}": "risposta {}",
   "This point isn't on this game's map.": "Questo punto non è sulla mappa di questo gioco.",
-  "Ludex has no map for this game.": "Ludex non ha una mappa per questo gioco."
+  "Ludex has no map for this game.": "Ludex non ha una mappa per questo gioco.",
+  "This folder holds the GTA VI files: add the PC build's folder instead.": "Questa cartella contiene i file di GTA VI: aggiungi invece quella della build per PC.",
+  "On PC, with {build}": "Su PC, con {build}",
+  "This build starts from a script, which takes no options: set them in its own files.": "Questa build si avvia da uno script che non accetta opzioni: impostale nei suoi file.",
+  "{name}, Series S (12 GB of VRAM or less)": "{name}, Series S (12 GB di VRAM o meno)",
+  "{name}, Series X (16 GB of VRAM or more)": "{name}, Series X (16 GB di VRAM o più)",
+  "GTA VI files, launched by a PC build (Tequila, LarpCity…)": "File di GTA VI, avviati da una build per PC (Tequila, LarpCity…)"
 }

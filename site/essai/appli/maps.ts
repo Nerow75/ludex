@@ -8,10 +8,10 @@ interface MapFile {
   credit: string;
   note?: Text;
   plans: { key: string; name: Text; width: number; height: number }[];
-  categories: { key: string; achievement?: string; name: Text }[];
-  links?: { achievement: string; category: string; zone?: string }[];
+  categories: { key: string; achievement?: string; start?: boolean; name: Text; goal?: Text }[];
+  links?: { achievement: string; category: string; zone?: string; point?: string }[];
   zones: Record<string, Text & { plan?: string; at?: [number, number] }>;
-  points: { id: string; category: string; zone: string; x: number; y: number; name: Text }[];
+  points: { id: string; category: string; zone: string; x: number; y: number; name: Text; hint?: Text }[];
 }
 
 const FILES = Object.fromEntries(
@@ -51,13 +51,13 @@ export function mapOf(game: Game, lang: DemoLang): GameMap | null {
     plans: file.plans.map((plan) => ({ ...plan, name: plan.name[lang], image: imageOf(game.platformId, plan.key) })),
     readsSave: LINKS[game.platformId] !== undefined,
     saveLimit: null,
-    categories: file.categories.map(({ key, name }) => ({ key, name: name[lang], byHand: byHand(game.platformId, key) })),
+    categories: file.categories.map(({ key, name, start, goal }) => ({ key, name: name[lang], start, goal: goal?.[lang] ?? null, byHand: byHand(game.platformId, key) })),
     links: [
       ...file.categories.flatMap(({ achievement, key }) => (achievement ? [{ achievement, category: key, zone: null }] : [])),
       ...(file.links ?? []).map((link) => ({ ...link, zone: link.zone ?? null })),
     ],
     zones: Object.entries(file.zones).map(([key, zone]) => ({ key, plan: planOf(key), name: zone[lang], at: zone.at ?? null })),
-    points: file.points.map((point) => ({ ...point, plan: planOf(point.zone), name: point.name[lang] })),
+    points: file.points.map((point) => ({ ...point, plan: planOf(point.zone), name: point.name[lang], hint: point.hint?.[lang] ?? null })),
     found: [...(found.get(game.id) ?? [])],
   };
 }

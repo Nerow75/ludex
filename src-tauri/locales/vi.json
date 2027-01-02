@@ -916,5 +916,11 @@
   "response without publishedfiledetails": "phản hồi không có publishedfiledetails",
   "response {}": "phản hồi {}",
   "This point isn't on this game's map.": "Điểm này không có trên bản đồ của game này.",
-  "Ludex has no map for this game.": "Ludex không có bản đồ cho game này."
+  "Ludex has no map for this game.": "Ludex không có bản đồ cho game này.",
+  "This folder holds the GTA VI files: add the PC build's folder instead.": "Thư mục này chứa các tệp của GTA VI: hãy thêm thư mục của bản dựng PC.",
+  "On PC, with {build}": "Trên PC, với {build}",
+  "This build starts from a script, which takes no options: set them in its own files.": "Bản dựng này khởi động bằng một tập lệnh không nhận tùy chọn: hãy đặt chúng trong các tệp của chính nó.",
+  "{name}, Series S (12 GB of VRAM or less)": "{name}, Series S (VRAM từ 12 GB trở xuống)",
+  "{name}, Series X (16 GB of VRAM or more)": "{name}, Series X (VRAM từ 16 GB trở lên)",
+  "GTA VI files, launched by a PC build (Tequila, LarpCity…)": "Tệp của GTA VI, được mở bằng một bản dựng PC (Tequila, LarpCity…)"
 }

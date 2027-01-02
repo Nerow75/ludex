@@ -120,6 +120,11 @@ pub fn is_script(path: &Path) -> bool {
     named && path.is_file() && path.parent().is_some_and(|dir| file(dir, LARP_ENGINE).is_some())
 }
 
+/// Moteur d'un build qui se lance par ses scripts : jamais proposé seul, il démarrerait sans réglages.
+pub fn is_script_engine(exe: &Path) -> bool {
+    exe.ends_with(files::native(LARP_ENGINE)) && exe.ancestors().nth(2).is_some_and(|dir| larp_scripts(dir).is_some())
+}
+
 pub fn holds_game_files(dir: &Path) -> bool {
     dir.join(GAME_EXE).is_file()
 }
@@ -320,6 +325,8 @@ mod tests {
         assert_eq!(launched(&larp), "series-s.cmd");
         assert!(larp.version.unwrap().starts_with("LarpCity v1.3.1, Series S"));
         assert!(is_script(&root.join("larp-v1.3.1").join("series-s.cmd")));
+        assert!(is_script_engine(&root.join("larp-v1.3.1").join("bin").join("larp.exe")));
+        assert!(!is_script_engine(&root.join("larp-v1.3.1").join("series-s.cmd")));
         let _ = std::fs::remove_dir_all(&root);
     }
 

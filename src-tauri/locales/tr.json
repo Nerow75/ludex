@@ -916,5 +916,11 @@
   "response without publishedfiledetails": "yanıtta publishedfiledetails yok",
   "response {}": "yanıt {}",
   "This point isn't on this game's map.": "Bu nokta bu oyunun haritasında yok.",
-  "Ludex has no map for this game.": "Ludex'te bu oyun için harita yok."
+  "Ludex has no map for this game.": "Ludex'te bu oyun için harita yok.",
+  "This folder holds the GTA VI files: add the PC build's folder instead.": "Bu klasörde GTA VI dosyaları var: bunun yerine PC derlemesinin klasörünü ekleyin.",
+  "On PC, with {build}": "PC'de, {build} ile",
+  "This build starts from a script, which takes no options: set them in its own files.": "Bu derleme, seçenek kabul etmeyen bir betikle başlıyor: seçenekleri kendi dosyalarından ayarlayın.",
+  "{name}, Series S (12 GB of VRAM or less)": "{name}, Series S (12 GB VRAM veya daha az)",
+  "{name}, Series X (16 GB of VRAM or more)": "{name}, Series X (16 GB VRAM veya daha fazla)",
+  "GTA VI files, launched by a PC build (Tequila, LarpCity…)": "GTA VI dosyaları, bir PC derlemesiyle başlatılır (Tequila, LarpCity…)"
 }
