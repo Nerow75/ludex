@@ -38,6 +38,30 @@
   },
   "tips": [
     {
+      "achievement": "ACH_17",
+      "tip": {"fr": "Automatique en avançant dans l'histoire.", "en": "Automatic as you move through the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-remake/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9636-final-fantasy-vii-remake-trophy-guide-how-to-earn-the-platinum-trophy"}
+      ]
+    },
+    {
+      "achievement": "ACH_21",
+      "tip": {"fr": "Quand un ennemi immobilise un équipier, frappe cet ennemi jusqu'à ce qu'il lâche prise.", "en": "When an enemy holds a teammate, hit that enemy until it lets go."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-remake/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9636-final-fantasy-vii-remake-trophy-guide-how-to-earn-the-platinum-trophy"}
+      ]
+    },
+    {
+      "achievement": "ACH_28",
+      "tip": {"fr": "Pendant le trajet à moto du chapitre 4, garde au moins 75 % de tes PV.", "en": "During the Chapter 4 motorcycle ride, keep at least 75% of your HP."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-remake/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9636-final-fantasy-vii-remake-trophy-guide-how-to-earn-the-platinum-trophy"}
+      ]
+    },
+    {
       "achievement": "ACH_29",
       "tip": {"fr": "À la fin du chapitre 3. Il faut tomber pile sur zéro en 7 fléchettes au plus : vise le triple 20.", "en": "Late in chapter 3. You must land exactly on zero in 7 darts or fewer: aim for the triple 20."},
       "sources": [
@@ -71,6 +95,14 @@
       ]
     },
     {
+      "achievement": "ACH_33",
+      "tip": {"fr": "Il vient pendant l'histoire.", "en": "It comes during the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-remake/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9636-final-fantasy-vii-remake-trophy-guide-how-to-earn-the-platinum-trophy"}
+      ]
+    },
+    {
       "achievement": "ACH_34",
       "tip": {"fr": "Parle à Chadley : son cinquième rapport de combat te fait affronter Shiva dans le simulateur.", "en": "Talk to Chadley: his fifth battle report has you fight Shiva in the simulator."},
       "sources": [
@@ -84,6 +116,14 @@
       "sources": [
         {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9636-final-fantasy-vii-remake-trophy-guide-how-to-earn-the-platinum-trophy"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/196410/article/final-fantasy-7-remake-how-to-beat-the-squat-off-mini-game-sultan-of-squat-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_37",
+      "tip": {"fr": "Le Colisée s'ouvre au chapitre 9. Une fois les combats de l'histoire finis, retournes-y et gagne un défi.", "en": "The Colosseum opens in Chapter 9. Once the story fights are done, go back and win a challenge."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-remake/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9636-final-fantasy-vii-remake-trophy-guide-how-to-earn-the-platinum-trophy"}
       ]
     },
     {

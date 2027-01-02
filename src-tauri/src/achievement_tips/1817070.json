@@ -1,6 +1,6 @@
 {
   "appid": 1817070,
-  "game": "Marvel’s Spider-Man Remastered",
+  "game": "Marvel's Spider-Man Remastered",
   "checked": "2027-01-01",
   "hidden": {
     "masterofmasters": {"fr": "Premier de corvée", "en": "Master of Masters"},
@@ -44,6 +44,22 @@
   },
   "tips": [
     {
+      "achievement": "superiorspiderman",
+      "tip": {"fr": "Il vient avec les niveaux, vers la fin du jeu. Les activités de la ville donnent l'expérience qui manque.", "en": "It comes with your level, near the end of the game. City activities give the missing experience."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "iheartmanhattan",
+      "tip": {"fr": "Chaque quartier affiche sa liste d'objectifs sur la carte. Avance dans l'histoire avant de tout nettoyer : certains arrivent tard.", "en": "Each district shows its list of goals on the map. Get further in the story before cleaning up: some arrive late."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "masterofmasters",
       "tip": {"fr": "Il vient au bout d'une longue série de défis en ville. Les réussir suffit, ton score ne compte pas.", "en": "It comes at the end of a long series of challenges in the city. Passing them is enough, your score does not matter."},
       "spoiler": {"fr": "Finis les 16 défis de Taskmaster : il t'attaque alors. Il est rapide, reste prêt à esquiver.", "en": "Finish the 16 Taskmaster challenges: he then attacks you. He is fast, so be ready to dodge."},
@@ -53,11 +69,120 @@
       ]
     },
     {
+      "achievement": "backpacker",
+      "tip": {"fr": "Ils apparaissent sur la carte peu après le début, 55 en tout. Prends-les au passage.", "en": "They show up on the map soon after the start, 55 in total. Grab them as you go by."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "catprints",
+      "tip": {"fr": "Il y a onze cachettes à photographier, marquées sur la carte, puis une mission annexe.", "en": "There are eleven stakeouts to photograph, marked on the map, then a side mission."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "innersanctuary",
+      "tip": {"fr": "Une activité de la carte, ouverte en avançant dans l'histoire. Les objectifs bonus ne sont pas obligatoires.", "en": "A map activity, opened by moving through the story. Bonus objectives are not required."},
+      "spoiler": {"fr": "Il y a cinq entrepôts, qui s'ouvrent pendant la mission du milieu de l'histoire où tu reçois la mine à fil.", "en": "There are five warehouses, opened during the mid-story mission that gives you the Trip Mine."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "alltheking_smen",
+      "tip": {"fr": "Une activité de la carte, ouverte assez tôt. Les objectifs bonus ne sont pas obligatoires.", "en": "A map activity, opened fairly early. Bonus objectives are not required."},
+      "spoiler": {"fr": "Il y a six repaires. Tiens face aux vagues d'ennemis, c'est tout.", "en": "There are six hideouts. Just survive the waves of enemies."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "mercenarytactics",
+      "tip": {"fr": "Une activité de la carte, ouverte dans la dernière partie de l'histoire.", "en": "A map activity, opened in the last part of the story."},
+      "spoiler": {"fr": "Il y a quatre avant-postes, avec des vagues d'ennemis bien armés.", "en": "There are four outposts, with waves of well-armed enemies."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "backintheslammer",
+      "tip": {"fr": "Une activité de la carte, ouverte dans la dernière partie de l'histoire.", "en": "A map activity, opened in the last part of the story."},
+      "spoiler": {"fr": "Il y a quatre camps, à vider vague après vague.", "en": "There are four camps, to clear wave after wave."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "neighbourhoodwatch",
+      "tip": {"fr": "Fais les crimes dès qu'ils s'affichent sur ton chemin, et concentre-toi sur un seul quartier pour finir.", "en": "Stop crimes whenever they show up on your way, and focus on a single district to finish."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "asuitforallseasons",
       "tip": {"fr": "Certaines tenues ne s'achètent pas avec des jetons : elles demandent tous les sacs à dos, toutes les photos secrètes ou 100 % de la ville.", "en": "Some suits are not bought with tokens: they ask for all the backpacks, all the secret photos or 100% of the city."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-remastered-all-suits-and-how-to-unlock-them"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/161413/article/spider-man-ps4-all-costumes-guide-how-to-unlock-every-bonus-suit/"}
+      ]
+    },
+    {
+      "achievement": "schooled",
+      "tip": {"fr": "Une série de missions annexes, ouverte en avançant dans l'histoire.", "en": "A series of side missions, opened by moving through the story."},
+      "spoiler": {"fr": "Chaque mission donne une photo : trouve l'endroit dans la ville pour retrouver les étudiants.", "en": "Each mission gives you a photo: find the place in the city to track the students."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "amazingcoverage",
+      "tip": {"fr": "Active-les dès que tu peux : elles révèlent la carte et les objets autour.", "en": "Turn them on as soon as you can: they reveal the map and the collectibles around."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "shortfuse",
+      "tip": {"fr": "Une activité de la carte, à réussir une seule fois. La deuxième note sur trois suffit.", "en": "A map activity to clear just once. The second grade out of three is enough."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "challengefinder",
+      "tip": {"fr": "Une activité de la carte : une seule participation à chaque épreuve suffit.", "en": "A map activity: one attempt at each event is enough."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "r&d",
+      "tip": {"fr": "Il y en a 17, marquées sur la carte une fois la première faite dans l'histoire.", "en": "There are 17, marked on the map once the story has shown you the first one."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "scienceftw!",
+      "tip": {"fr": "Ouvre le menu des gadgets et des améliorations, et dépense tes jetons au fur et à mesure.", "en": "Open the gadget and upgrade menus and spend your tokens as you go."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
       ]
     },
     {
@@ -88,11 +213,160 @@
       ]
     },
     {
+      "achievement": "wingit",
+      "tip": {"fr": "Il vient en explorant la ville par les hauteurs.", "en": "It comes from exploring the city from above."},
+      "spoiler": {"fr": "Il faut faire s'envoler des pigeons posés sur les toits : passe tout près d'eux.", "en": "You need to scare off pigeons sitting on rooftops: pass right next to them."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "kingofswing",
+      "tip": {"fr": "Il vient tout seul en jouant. Regarde la liste des jalons dans le menu si tu veux l'accélérer.", "en": "It comes on its own while playing. Check the benchmark list in the menu if you want to speed it up."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "andstaydown!",
+      "tip": {"fr": "Il vient tout seul en jouant. Regarde la liste des jalons dans le menu si tu veux l'accélérer.", "en": "It comes on its own while playing. Check the benchmark list in the menu if you want to speed it up."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "pigeonhunter",
+      "tip": {"fr": "Une mission annexe, ouverte en avançant dans l'histoire.", "en": "A side mission, opened by moving through the story."},
+      "spoiler": {"fr": "Parle à Howard sur son toit : les pigeons s'affichent sur la carte. Poursuis-les en te balançant.", "en": "Talk to Howard on his rooftop: the pigeons show on the map. Chase them while swinging."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "hugitout",
+      "tip": {"fr": "Il dépend d'un gadget reçu dans l'histoire.", "en": "It depends on a gadget you get in the story."},
+      "spoiler": {"fr": "Avec la mine à fil, vise un ennemi qui a un autre ennemi juste à côté de lui.", "en": "With the Trip Mine, aim at an enemy who has another enemy right next to them."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "friendlyneighbourhoodspiderman",
+      "tip": {"fr": "Elles s'ajoutent à la carte pendant l'histoire. Fais-les au fur et à mesure.", "en": "They are added to the map during the story. Do them as they come."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "thescientificmethod",
+      "tip": {"fr": "Ouvre le menu des gadgets et des améliorations, et dépense tes jetons au fur et à mesure.", "en": "Open the gadget and upgrade menus and spend your tokens as you go."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "spidersensible",
       "tip": {"fr": "Esquive dès que le signal apparaît autour de la tête de Spider-Man, pas avant. Une esquive au bon moment remplit aussi la concentration.", "en": "Dodge as soon as the sign appears around Spider-Man's head, not before. A well-timed dodge also fills Focus."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-remastered-tips-and-tricks-how-to-be-the-ultimate-spider-man"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/marvels-spider-man-mega-guide-how-to-unlock-all-suits-skills-farming-tokens-upgrade-gadgets-and-more"}
+      ]
+    },
+    {
+      "achievement": "overdrive",
+      "tip": {"fr": "Rattrape la voiture en fuite et saute dessus. Ces poursuites font partie des crimes de la ville, il tombe en les faisant.", "en": "Catch up with the fleeing car and jump on it. These chases are part of city crimes, so it comes as you do them."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "withgreatpower",
+      "tip": {"fr": "Un lieu de la ville à visiter, accessible à tout moment.", "en": "A place in the city to visit, available at any time."},
+      "spoiler": {"fr": "Le cimetière est tout au nord de Harlem. Approche-toi de la tombe et interagis.", "en": "The cemetery is at the very north of Harlem. Walk up to the grave and interact."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "heroforhigher",
+      "tip": {"fr": "Monte tout en haut et pose-toi sur la pointe.", "en": "Climb to the very top and perch on the tip."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "sightseeing",
+      "tip": {"fr": "Ils sont marqués sur la carte. Pas besoin d'un beau cadrage : passe à côté, sors l'appareil et prends la photo.", "en": "They are marked on the map. No need for a nice shot: swing by, take out the camera and shoot."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "borntoride",
+      "tip": {"fr": "C'est le voyage rapide : utilise-le cinq fois.", "en": "This is fast travel: use it five times."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "stickyandtricky",
+      "tip": {"fr": "Débloque d'abord la compétence des figures aériennes, puis saute de très haut et change de direction à chaque figure.", "en": "Unlock the air tricks skill first, then jump from very high and change direction for each trick."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "arachnophobia",
+      "tip": {"fr": "Vérifie que l'ennemi est marqué sans danger avant de frapper : s'il est vu par un autre, ça ne compte pas comme discret.", "en": "Check that the enemy is marked safe before you strike: if another one is watching, you lose your cover."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "lostandfound",
+      "tip": {"fr": "Ils apparaissent sur la carte peu après le début, 55 en tout. Prends-les au passage.", "en": "They show up on the map soon after the start, 55 in total. Grab them as you go by."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "spidermanabouttown",
+      "tip": {"fr": "Marche dans la rue et salue les passants. Certains viennent vers toi, réponds-leur.", "en": "Walk in the street and greet passers-by. Some come up to you, answer them."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "abitofafixerupper",
+      "tip": {"fr": "Des petits casse-tête, qui s'ajoutent au fil de l'histoire.", "en": "Small puzzles, added as the story moves on."},
+      "spoiler": {"fr": "Il y en a vingt, sur les deux postes du labo. Repasse après chaque visite obligatoire.", "en": "There are twenty, on the two benches in the lab. Come back after each required visit."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "acethebase",
+      "tip": {"fr": "Une seule base avec tous ses objectifs bonus suffit. Prends un repaire de Fisk, et recommence si tu en rates un.", "en": "A single base with all its bonus objectives is enough. Pick a Fisk hideout, and replay it if you miss one."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
       ]
     }
   ]

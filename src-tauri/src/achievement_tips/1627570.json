@@ -13,6 +13,22 @@
   },
   "tips": [
     {
+      "achievement": "STORY_COMPLETE",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-plucky-squire/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-plucky-squire-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ADVENTURE_COMPLETE",
+      "tip": {"fr": "Choisis la difficulté Aventure au début de la partie et garde-la jusqu'à la fin.", "en": "Pick the Adventure difficulty at the start of the game and keep it until the end."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-plucky-squire/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-plucky-squire-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "SAVIOUR_OF_THE_GLITCHBIRDS",
       "missable": true,
       "tip": {"fr": "Il y en a dix : un par chapitre du 1 au 8, et deux au chapitre 9. Prends-les tous dans la même partie, car rejouer un chapitre peut fausser le compteur.", "en": "There are ten: one per chapter from 1 to 8, and two in chapter 9. Get them all in one playthrough, as replaying a chapter can upset the counter."},
@@ -32,12 +48,98 @@
       ]
     },
     {
+      "achievement": "POWERFUL_JOT",
+      "missable": true,
+      "tip": {"fr": "Achète toutes les améliorations à la boutique au fil du jeu, et garde tes ampoules pour ça.", "en": "Buy every upgrade from the shop along the way, and save your light bulbs for it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-plucky-squire/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-plucky-squire-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "POWERFUL_PUNCHER",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-plucky-squire/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-plucky-squire-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "METAL_WARRIOR",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-plucky-squire/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-plucky-squire-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "MIGHTY_WITCH",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-plucky-squire/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-plucky-squire-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "WRETCHED_RODENT",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-plucky-squire/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-plucky-squire-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "TRIUMPHANT_SQUIRE",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-plucky-squire/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-plucky-squire-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "HUGE_FROG",
+      "tip": {"fr": "Dans les énigmes de mots, essaie les mots les plus étonnants à chaque place.", "en": "In word puzzles, try the most surprising words in every slot."},
+      "spoiler": {"fr": "C'est au chapitre 4, dans les pages aux grenouilles.", "en": "It is in chapter 4, on the pages with the frogs."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-plucky-squire/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-plucky-squire-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "HUGE_BRIDGE",
+      "tip": {"fr": "Dans les énigmes de mots, essaie les mots les plus étonnants à chaque place.", "en": "In word puzzles, try the most surprising words in every slot."},
+      "spoiler": {"fr": "C'est au chapitre 4, dans les pages aux grenouilles.", "en": "It is in chapter 4, on the pages with the frogs."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-plucky-squire/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-plucky-squire-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "BUST_BUSTER",
       "tip": {"fr": "C'est au chapitre 9, et un parchemin d'art t'attend à l'intérieur.", "en": "It is in chapter 9, and an art scroll is waiting inside."},
       "spoiler": {"fr": "Va chercher le mot « broken » (version anglaise) à gauche, pose-le dans la phrase du buste, puis donne un coup d'épée.", "en": "Fetch the word \"broken\" on the left, put it in the sentence about the bust, then strike with your sword."},
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-plucky-squire-trophy-guide/"},
         {"name": "Insider Gaming", "url": "https://insider-gaming.com/all-art-scroll-locations-in-the-plucky-squire/"}
+      ]
+    },
+    {
+      "achievement": "CHEESE_MUSHROOMS",
+      "missable": true,
+      "tip": {"fr": "Dans les énigmes de mots, essaie les mots les plus étonnants à chaque place.", "en": "In word puzzles, try the most surprising words in every slot."},
+      "spoiler": {"fr": "Chapitre 6 : emmène le mot du fromage dans la phrase de la grotte aux champignons.", "en": "Chapter 6: carry the cheese word into the sentence of the mushroom cave."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-plucky-squire/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-plucky-squire-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CHEESE_PILLAR",
+      "tip": {"fr": "Dans les énigmes de mots, garde un mot amusant et essaie-le quelques pages plus loin.", "en": "In word puzzles, keep a funny word and try it a few pages away."},
+      "spoiler": {"fr": "C'est au chapitre 6, avec le mot du fromage.", "en": "It is in chapter 6, with the cheese word."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-plucky-squire/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-plucky-squire-trophy-guide/"}
       ]
     },
     {
@@ -54,6 +156,23 @@
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-plucky-squire-trophy-guide/"},
         {"name": "Insider Gaming", "url": "https://insider-gaming.com/glitchbirds-locations-plucky-squire/"}
+      ]
+    },
+    {
+      "achievement": "PERFECT_FISH_GRAB",
+      "missable": true,
+      "tip": {"fr": "Chapitre 4 : regarde bien le poisson passer avant d'appuyer, seul le premier essai compte.", "en": "Chapter 4: watch the fish go by carefully before you press, only the first try counts."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-plucky-squire/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-plucky-squire-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "OPTIMISTIC_EXPLORER",
+      "tip": {"fr": "Dès que tu es hors du livre, sur le bureau, va jusqu'au bord et saute.", "en": "As soon as you are outside the book, on the desk, go to the edge and jump."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-plucky-squire/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-plucky-squire-trophy-guide/"}
       ]
     },
     {

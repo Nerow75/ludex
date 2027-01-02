@@ -1,7 +1,7 @@
 {
   "appid": 2531310,
   "game": "The Last of Us Part II Remastered",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "5dc6d6f47a272277": {"fr": "Tête à chapeau", "en": "Looks Good On You"},
     "8891ee926ae1b565": {"fr": "Tireuse d'élite", "en": "Sharpshooter"},
@@ -33,6 +33,38 @@
       ]
     },
     {
+      "achievement": "184195e5ee9a6256",
+      "tip": {"fr": "Rien n'est ratable : finis l'histoire tranquillement, puis reviens avec le choix du chapitre chercher ce qui manque.", "en": "Nothing is missable: enjoy the story first, then use chapter select to go back for what is missing."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-last-of-us-parte-ii/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-last-of-us-2-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "c0d24f9fb9077a92",
+      "tip": {"fr": "Elles se trouvent dans les passages joués avec Ellie. Tu peux y revenir avec le choix du chapitre.", "en": "They are in the sections played as Ellie. You can go back to them with chapter select."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-last-of-us-parte-ii/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-last-of-us-2-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "f790fb4c2a2a9b49",
+      "tip": {"fr": "Elles n'apparaissent que dans une partie du jeu, assez tard. Tu peux y revenir avec le choix du chapitre.", "en": "They only appear in one part of the game, fairly late. You can go back to them with chapter select."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-last-of-us-parte-ii/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-last-of-us-2-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "5843b084be7082dc",
+      "tip": {"fr": "Rien n'est ratable : finis l'histoire tranquillement, puis reviens avec le choix du chapitre chercher ce qui manque.", "en": "Nothing is missable: enjoy the story first, then use chapter select to go back for what is missing."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-last-of-us-parte-ii/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-last-of-us-2-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
       "achievement": "fc5a4394a4d0be88",
       "tip": {"fr": "Vient tout seul en route vers le grand succès du même type.", "en": "Comes on its own on the way to the bigger achievement of the same kind."},
       "sources": [
@@ -49,11 +81,27 @@
       ]
     },
     {
+      "achievement": "33de1de1d726fc49",
+      "tip": {"fr": "Rien n'est ratable : finis l'histoire tranquillement, puis reviens avec le choix du chapitre chercher ce qui manque.", "en": "Nothing is missable: enjoy the story first, then use chapter select to go back for what is missing."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-last-of-us-parte-ii/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-last-of-us-2-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
       "achievement": "b2a79af5f233bb5b",
       "tip": {"fr": "Tout se joue dans un seul chapitre : ne quitte pas la zone avant d'avoir tout visité.", "en": "It all happens in a single chapter: do not leave the area before you have seen everything."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-last-of-us-2-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
         {"name": "Stevivor", "url": "https://stevivor.com/guides/last-of-us-part-2-trophy-guide-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "a099b15586491172",
+      "tip": {"fr": "Rien n'est ratable : finis l'histoire tranquillement, puis reviens avec le choix du chapitre chercher ce qui manque.", "en": "Nothing is missable: enjoy the story first, then use chapter select to go back for what is missing."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-last-of-us-parte-ii/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-last-of-us-2-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
       ]
     },
     {
