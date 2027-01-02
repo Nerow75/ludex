@@ -1,7 +1,7 @@
 {
   "appid": 607080,
   "game": "Psychonauts 2",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "ACH_LOBOTOS_LABYRINTH": {"fr": "Employé de l'année !", "en": "Employee of the Year!"},
     "ACH_MAILROOM": {"fr": "Premiers pas", "en": "Mentee Fresh"},
@@ -25,6 +25,102 @@
     "ACH_BREAK_3_GRISTOL_GRAMMAPHONES": {"fr": "Pitié, mes tympans !", "en": "Make It Stop!"}
   },
   "tips": [
+    {
+      "achievement": "ACH_LOBOTOS_LABYRINTH",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/psychonauts-2-all-achievements-unlock/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/254980/article/psychonauts-2-how-to-beat-every-boss-all-boss-fights-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_HOLLIS_CLASSROOM",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/psychonauts-2-all-achievements-unlock/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/254980/article/psychonauts-2-how-to-beat-every-boss-all-boss-fights-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_LUCKTOPUS",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/psychonauts-2-all-achievements-unlock/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/254980/article/psychonauts-2-how-to-beat-every-boss-all-boss-fights-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_HOLLIS_HOT_STREAK",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/psychonauts-2-all-achievements-unlock/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/254980/article/psychonauts-2-how-to-beat-every-boss-all-boss-fights-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_FORD_FRACTURED",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/psychonauts-2-all-achievements-unlock/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/254980/article/psychonauts-2-how-to-beat-every-boss-all-boss-fights-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_COMPTONS_COOKOFF",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/psychonauts-2-all-achievements-unlock/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/254980/article/psychonauts-2-how-to-beat-every-boss-all-boss-fights-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_PSI_KINGS_SENSORIUM",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/psychonauts-2-all-achievements-unlock/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/254980/article/psychonauts-2-how-to-beat-every-boss-all-boss-fights-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CASSIES_COLLECTION",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/psychonauts-2-all-achievements-unlock/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/254980/article/psychonauts-2-how-to-beat-every-boss-all-boss-fights-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_BOBS_BOTTLES",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/psychonauts-2-all-achievements-unlock/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/254980/article/psychonauts-2-how-to-beat-every-boss-all-boss-fights-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_LUCRECIAS_LAMENT",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/psychonauts-2-all-achievements-unlock/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/254980/article/psychonauts-2-how-to-beat-every-boss-all-boss-fights-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_FATHERLAND_FOLLIES",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/psychonauts-2-all-achievements-unlock/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/254980/article/psychonauts-2-how-to-beat-every-boss-all-boss-fights-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_DELUGE_OF_GRULOVIA",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/psychonauts-2-all-achievements-unlock/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/254980/article/psychonauts-2-how-to-beat-every-boss-all-boss-fights-guide/"}
+      ]
+    },
     {
       "achievement": "ACH_QUEEPIE_SIDEQUEST",
       "tip": {"fr": "Queepie change six fois de cachette. Tends l'oreille : la musique de sa radio te guide. Aucun pouvoir de fin de jeu n'est nécessaire.", "en": "Queepie switches hiding places six times. Listen up: the music from his radio guides you. No late-game power is needed."},
@@ -63,6 +159,14 @@
       ]
     },
     {
+      "achievement": "ACH_RANK2",
+      "tip": {"fr": "Ramasse tout ce qui brille en chemin : chaque objet de collection fait monter ton rang.", "en": "Pick up every collectible on your way: each one raises your rank."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/psychonauts-2-tips-tricks-guide-when-playing-the-game/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/psychonauts-2-emotional-baggage/"}
+      ]
+    },
+    {
       "achievement": "ACH_RANK10",
       "tip": {"fr": "Neuf cartes de défi PSY et un noyau donnent un rang à l'Otto-Matique. Les quêtes annexes et les autres objets à ramasser comptent aussi.", "en": "Nine PSI Challenge Cards and a core give you one rank at the Otto-Matic. Side quests and the other collectibles count too."},
       "sources": [
@@ -84,6 +188,30 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/254975/article/psychonauts-2-how-to-find-all-collectibles-in-the-motherlobe-100-guide/"},
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/how-to-increase-rank-psychonauts-2/"}
+      ]
+    },
+    {
+      "achievement": "ACH_BUY_FIRST_UPGRADE",
+      "tip": {"fr": "Les améliorations se paient avec ce que tu gagnes en montant de rang, et le rang monte avec les objets de collection.", "en": "Upgrades are paid with what you earn by ranking up, and your rank goes up with collectibles."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/psychonauts-2-tips-tricks-guide-when-playing-the-game/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/psychonauts-2-emotional-baggage/"}
+      ]
+    },
+    {
+      "achievement": "ACH_FULLY_UPGRADED_BADGE",
+      "tip": {"fr": "Les améliorations se paient avec ce que tu gagnes en montant de rang, et le rang monte avec les objets de collection.", "en": "Upgrades are paid with what you earn by ranking up, and your rank goes up with collectibles."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/psychonauts-2-tips-tricks-guide-when-playing-the-game/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/psychonauts-2-emotional-baggage/"}
+      ]
+    },
+    {
+      "achievement": "ACH_BUY_ALL_UPGRADES",
+      "tip": {"fr": "Les améliorations se paient avec ce que tu gagnes en montant de rang, et le rang monte avec les objets de collection.", "en": "Upgrades are paid with what you earn by ranking up, and your rank goes up with collectibles."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/psychonauts-2-tips-tricks-guide-when-playing-the-game/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/psychonauts-2-emotional-baggage/"}
       ]
     },
     {
@@ -125,6 +253,22 @@
       "sources": [
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/psychonauts-2-thought-tuner/"},
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/psychonauts-2-tips-tricks-guide-when-playing-the-game/"}
+      ]
+    },
+    {
+      "achievement": "ACH_FILL_BIG_WALLET",
+      "tip": {"fr": "Achète d'abord le portefeuille astral dans une machine Otto-Matic : sans lui, tu ne peux porter que 100 psitanium.", "en": "Buy the Astral Wallet from an Otto-Matic machine first: without it, you can only carry 100 psitanium."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/253630/article/psychonauts-2-how-to-upgrade-your-wallet-earn-more-money/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/psychonauts-2-tips-tricks-guide-when-playing-the-game/"}
+      ]
+    },
+    {
+      "achievement": "ACH_EAT_A_PSIPOP",
+      "tip": {"fr": "Ces bonbons s'achètent dans les machines Otto-Matic. Garde-en un pour un combat où tu as perdu de la santé.", "en": "You can buy these from Otto-Matic machines. Save one for a fight where you have lost some health."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/psychonauts-2-heal/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/254980/article/psychonauts-2-how-to-beat-every-boss-all-boss-fights-guide/"}
       ]
     },
     {

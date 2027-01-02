@@ -16,6 +16,14 @@
   },
   "tips": [
     {
+      "achievement": "FIRST_TOSA",
+      "tip": {"fr": "Automatique au tout début du jeu, impossible à rater.", "en": "Automatic at the very start of the game, cannot be missed."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/like-a-dragon-ishin-escaping-home-chapter-1/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/442433/article/like-a-dragon-ishin-where-to-find-karaoke-sing-your-heart-out-achievement-guide/"}
+      ]
+    },
+    {
       "achievement": "GET_TOKU_TOTAL_10000",
       "tip": {"fr": "Les intrigues secondaires en donnent. Achète tôt au sanctuaire le bonus qui augmente tes gains de vertu.", "en": "Substories give some. Buy early at the shrine the bonus that raises the virtue you earn."},
       "sources": [
@@ -48,6 +56,62 @@
       ]
     },
     {
+      "achievement": "ACHIEVEMENT_SHOUJINMOKUROKU_5",
+      "tip": {"fr": "Le carnet arrive au chapitre 2. Ouvre-le souvent : suivre ses tâches rapporte aussi de la vertu.", "en": "The records come in chapter 2. Open them often: following their tasks also earns you virtue."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/like-a-dragon-ishin-the-man-named-saito-hajime-chapter-2/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/442437/article/like-a-dragon-ishin-how-to-earn-virtue/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_SHOUJINMOKUROKU_20",
+      "tip": {"fr": "Le carnet arrive au chapitre 2. Ouvre-le souvent : suivre ses tâches rapporte aussi de la vertu.", "en": "The records come in chapter 2. Open them often: following their tasks also earns you virtue."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/like-a-dragon-ishin-the-man-named-saito-hajime-chapter-2/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/442437/article/like-a-dragon-ishin-how-to-earn-virtue/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_SHOUJINMOKUROKU_50",
+      "tip": {"fr": "Le carnet arrive au chapitre 2. Ouvre-le souvent : suivre ses tâches rapporte aussi de la vertu.", "en": "The records come in chapter 2. Open them often: following their tasks also earns you virtue."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/like-a-dragon-ishin-the-man-named-saito-hajime-chapter-2/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/442437/article/like-a-dragon-ishin-how-to-earn-virtue/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_SHOUJINMOKUROKU_ALL",
+      "tip": {"fr": "Le carnet arrive au chapitre 2. Ouvre-le souvent : suivre ses tâches rapporte aussi de la vertu.", "en": "The records come in chapter 2. Open them often: following their tasks also earns you virtue."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/like-a-dragon-ishin-the-man-named-saito-hajime-chapter-2/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/442437/article/like-a-dragon-ishin-how-to-earn-virtue/"}
+      ]
+    },
+    {
+      "achievement": "FIRST_FRIEND",
+      "tip": {"fr": "Certains habitants et commerçants ont une jauge d'amitié. Retourne les voir : elle rapporte aussi de la vertu.", "en": "Some townsfolk and shopkeepers have a friendship bar. Go back to see them: it also earns you virtue."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/like-a-dragon-ishin-the-man-named-saito-hajime-chapter-2/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/442437/article/like-a-dragon-ishin-how-to-earn-virtue/"}
+      ]
+    },
+    {
+      "achievement": "GLOBAL_BROTHERHOOD",
+      "tip": {"fr": "Certains habitants et commerçants ont une jauge d'amitié. Retourne les voir : elle rapporte aussi de la vertu.", "en": "Some townsfolk and shopkeepers have a friendship bar. Go back to see them: it also earns you virtue."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/like-a-dragon-ishin-the-man-named-saito-hajime-chapter-2/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/442437/article/like-a-dragon-ishin-how-to-earn-virtue/"}
+      ]
+    },
+    {
+      "achievement": "USE_SKILLSOUL_10",
+      "tip": {"fr": "Chaque niveau gagné donne un orbe. Pense à les dépenser dans le menu des aptitudes.", "en": "Each level gained gives you an orb. Remember to spend them in the abilities menu."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/like-a-dragon-ishin-guide-how-to-farm-xp-and-unlock-skills-faster"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/442441/article/like-a-dragon-ishin-fighting-styles-explained/"}
+      ]
+    },
+    {
       "achievement": "WIN_TOUGIJYO_10",
       "tip": {"fr": "L'arène est à l'étage du quartier de Mukurogai, où l'on va en bateau à partir du chapitre 2.", "en": "The arena is on the upper floor of the Mukurogai district, reached by boat from Chapter 2."},
       "sources": [
@@ -56,11 +120,52 @@
       ]
     },
     {
+      "achievement": "FINISH_ALL_TENKEI",
+      "tip": {"fr": "Chaque révélation vient d'un livre. Les maîtres d'armes en donnent : apprends toutes leurs techniques.", "en": "Each revelation comes from a book. Combat masters hand some out: learn all their techniques."},
+      "spoiler": {"fr": "L'un de ces maîtres, un étranger armé, se croise à Rakugai et te donne le livre Spree (nom anglais).", "en": "One of these masters, a foreigner with guns, is met in Rakugai and gives you the Spree book."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/443687/article/like-a-dragon-ishin-books-of-revelations-locations-revelation-reveler-achievement-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/unyuan-gunman-side-mission-quest-like-a-dragon-ishin/"}
+      ]
+    },
+    {
+      "achievement": "COMPOSITION_WEAPON_100",
+      "tip": {"fr": "Le forgeron Kurogane, au chapitre 3, forge et améliore l'équipement. Garde tes matériaux pour lui.", "en": "The Kurogane blacksmith, from chapter 3, crafts and improves gear. Keep your materials for him."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/443685/article/like-a-dragon-ishin-how-to-buy-and-forge-weapons/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/like-a-dragon-ishin-mibu-wolves-chapter-3/"}
+      ]
+    },
+    {
       "achievement": "ENTER_DUNGEON_3",
       "tip": {"fr": "Avance dans l'histoire : ces donjons ne s'ouvrent qu'au chapitre 5.", "en": "Move the story forward: these dungeons only open in Chapter 5."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/443689/article/like-a-dragon-ishin-battle-dungeons-explained/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/like-a-dragon-ishin-guide-how-to-farm-xp-and-unlock-skills-faster"}
+      ]
+    },
+    {
+      "achievement": "CLEAR_YATOU_DUNGEON",
+      "tip": {"fr": "Ces donjons s'ouvrent au chapitre 5. Ils rapportent aussi de l'argent et des objets : aucun passage n'est perdu.", "en": "These dungeons open in chapter 5. They also give money and items: no run is wasted."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/like-a-dragon-ishin-guide-how-to-farm-xp-and-unlock-skills-faster"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/443689/article/like-a-dragon-ishin-battle-dungeons-explained/"}
+      ]
+    },
+    {
+      "achievement": "CLEAR_GIZOKU_DUNGEON",
+      "tip": {"fr": "Ces donjons s'ouvrent au chapitre 5. Ils rapportent aussi de l'argent et des objets : aucun passage n'est perdu.", "en": "These dungeons open in chapter 5. They also give money and items: no run is wasted."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/like-a-dragon-ishin-guide-how-to-farm-xp-and-unlock-skills-faster"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/443689/article/like-a-dragon-ishin-battle-dungeons-explained/"}
+      ]
+    },
+    {
+      "achievement": "CLEAR_TAKEDA_DUNGEON",
+      "tip": {"fr": "Ces donjons s'ouvrent au chapitre 5. Ils rapportent aussi de l'argent et des objets : aucun passage n'est perdu.", "en": "These dungeons open in chapter 5. They also give money and items: no run is wasted."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/like-a-dragon-ishin-guide-how-to-farm-xp-and-unlock-skills-faster"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/443689/article/like-a-dragon-ishin-battle-dungeons-explained/"}
       ]
     },
     {
@@ -128,11 +233,35 @@
       ]
     },
     {
+      "achievement": "PLAY_ALL_TOBA",
+      "tip": {"fr": "La maison de jeu est à Rakugai. Fais une partie de chaque jeu, avec une petite mise.", "en": "The gambling den is in Rakugai. Play one round of each game, with a small bet."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-money-like-dragon-ishin/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/bluffin-up-the-wrong-alley-substory-like-a-dragon-ishin/"}
+      ]
+    },
+    {
+      "achievement": "PLAY_ALL_UTAGOE_SAKABA",
+      "tip": {"fr": "Ce bar est ouvert dès le chapitre 2 et rien ne presse. Passe toutes les chansons de la liste, une par une.", "en": "This bar is open from chapter 2 and there is no rush. Sing every song on the list, one by one."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/442433/article/like-a-dragon-ishin-where-to-find-karaoke-sing-your-heart-out-achievement-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/like-a-dragon-ishin-the-man-named-saito-hajime-chapter-2/"}
+      ]
+    },
+    {
       "achievement": "PLAY_ALL_NIHON_BUYOU",
       "tip": {"fr": "L'école se trouve à Rakunai. En passant devant, aide la professeure Maijo face à un bandit : elle t'ouvre alors son cours.", "en": "The school is in Rakunai. As you pass by, help the teacher Maijo against a bandit: she then opens her class to you."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/442629/article/like-a-dragon-ishin-where-to-learn-to-dance-lord-of-dance-achievement-guide/"},
         {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/like-a-dragon-ishin-nichibuzas-newest-fan-substory-quest/"}
+      ]
+    },
+    {
+      "achievement": "KYOKEI_EARN_TOTAL_5",
+      "tip": {"fr": "Les courses ont lieu à Rakugai. Seuls les paris comptent : tu n'as pas besoin de gagner.", "en": "The races are held in Rakugai. Only the bets count: you do not need to win."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-money-like-dragon-ishin/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-spitfire-town-protector-substory-like-a-dragon-ishin/"}
       ]
     }
   ]
