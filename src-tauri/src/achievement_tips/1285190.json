@@ -1,7 +1,7 @@
 {
   "appid": 1285190,
   "game": "Borderlands 4",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "Achievement_20": {"fr": "Muscu et petits biscuits", "en": "Pale Blueberry Dot"},
     "Achievement_21": {"fr": "C'est qui, le patron ?", "en": "Who's the Boss?"},
@@ -177,6 +177,16 @@
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
         {"name": "AllThings.How", "url": "https://allthings.how/borderlands-4-vend-of-the-line-all-things-vend-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_33",
+      "missable": true,
+      "tip": {"fr": "Une mission secondaire se termine par un choix, et un seul des deux mène à ce succès.", "en": "A side mission ends with a choice, and only one of the two leads to this achievement."},
+      "spoiler": {"fr": "À la fin de la mission de Lechelou, donne-lui un coup de poing au lieu de lui tirer dessus. Il passe par la faille, et tu pourras ensuite retrouver sa trace.", "en": "At the end of Oddman's mission, punch him instead of shooting him. He goes through the rift, and you can then track him down."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/borderlands-4/borderlands-4-oddman-unlocking-the-rift-incompatible-trophy/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-oddman-punch-shoot-choice-exit-through-rift-shop-guide/"}
       ]
     },
     {

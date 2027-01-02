@@ -1,7 +1,7 @@
 {
   "appid": 3564740,
   "game": "Where Winds Meet",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "1204016": {"fr": "Goose Slayer", "en": "Goose Slayer"},
     "1201020": {"fr": "Life Goes to Dogs", "en": "Life Goes to Dogs"},
@@ -81,6 +81,15 @@
         {"name": "GamingProMax", "url": "https://gamingpromax.com/where-winds-meet-all-trophies-achievements-complete-guide/"},
         {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-where-winds-meet-and-how-to-unlock-them/"},
         {"name": "AllThings.How", "url": "https://allthings.how/where-winds-meet-trophy-guide-how-to-unlock-every-achievement/"}
+      ]
+    },
+    {
+      "achievement": "1202003",
+      "tip": {"fr": "Il faut aller jusqu'au sommet de la tour, pas seulement de la montagne. L'escalier est cassé par endroits : continue par l'extérieur, étage par étage, et garde de l'endurance.", "en": "You need to reach the top of the tower, not just of the mountain. The stairs are broken in places: carry on along the outside, floor by floor, and save some stamina."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/where-winds-meet/how-to-unlock-the-horizon-seeker-achievement-in-where-winds-meet-qinghe-peak/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/where-winds-meet-trophy-guide-how-to-unlock-every-achievement/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/where-winds-meet-all-trophies-achievements-complete-guide/"}
       ]
     },
     {

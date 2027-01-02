@@ -1,7 +1,7 @@
 {
   "appid": 2531310,
   "game": "The Last of Us Part II Remastered",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "5dc6d6f47a272277": {"fr": "Tête à chapeau", "en": "Looks Good On You"},
     "8891ee926ae1b565": {"fr": "Tireuse d'élite", "en": "Sharpshooter"},
@@ -113,6 +113,15 @@
       ]
     },
     {
+      "achievement": "8ffc8f4d799425ea",
+      "tip": {"fr": "Certaines armes sont cachées hors du chemin, souvent derrière un coffre ou une chambre forte : fouille les zones ouvertes avant de quitter un chapitre.", "en": "Some weapons are hidden off the path, often behind a safe or a vault: search open areas before leaving a chapter."},
+      "spoiler": {"fr": "La plus facile à manquer est le fusil à pompe d'Ellie : il attend dans la chambre forte de la banque Westlake, à Seattle, code 60-23-06.", "en": "The easiest one to miss is Ellie's pump shotgun: it waits in the vault of the Westlake Bank in Seattle, code 60-23-06."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/201920/article/the-last-of-us-part-2-all-guns-bombs-holsters-locations-high-caliber-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-last-of-us-part-ii-guide-how-to-get-the-missable-pump-action-shotgun/"}
+      ]
+    },
+    {
       "achievement": "45bba2c391f00d12",
       "tip": {"fr": "Vient tout seul en route vers le grand succès du même type.", "en": "Comes on its own on the way to the bigger achievement of the same kind."},
       "sources": [
@@ -185,6 +194,24 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-last-of-us-2-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
         {"name": "Stevivor", "url": "https://stevivor.com/guides/last-of-us-part-2-trophy-guide-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "a766d6827fc49df6",
+      "tip": {"fr": "Il n'apparaît que tard dans l'histoire, à l'étage d'un immeuble que l'on traverse. Fouille les coins sombres avant de descendre.", "en": "It only appears late in the story, upstairs in a building you cross. Search the dark corners before going down."},
+      "spoiler": {"fr": "Chapitre Hostile Territory : après la pièce qui contient le mot de la boulangerie Jasmine, avance jusqu'à la salle au plancher troué. L'objet est dans le coin sombre, avant de sauter en bas.", "en": "Chapter Hostile Territory: after the room with the Jasmine Bakery note, move on to the room with a hole in the floor. The item is in the dark corner, before you drop down."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/202148/article/last-of-us-part-2-dont-miss-these-uncharted-jak-daxter-collectibles-easter-eggs-locations-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-last-of-us-2-all-artefacts-locations"}
+      ]
+    },
+    {
+      "achievement": "f8918ec19b87ee8b",
+      "tip": {"fr": "La bague se trouve dans le grand quartier ouvert du premier jour d'Ellie à Seattle, au fond d'une chambre forte.", "en": "The ring is in the large open district of Ellie's first day in Seattle, at the back of a vault."},
+      "spoiler": {"fr": "Entre dans la banque Westlake et ouvre la chambre forte avec le code 60-23-06. À l'intérieur, la bague est au fond à droite, dans un tiroir ouvert, à côté du fusil à pompe.", "en": "Enter the Westlake Bank and open the vault with code 60-23-06. Inside, the ring is at the back right, in an open deposit drawer, near the pump shotgun."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/last-of-us-2-engraved-ring-location-how-to-find/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/202148/article/last-of-us-part-2-dont-miss-these-uncharted-jak-daxter-collectibles-easter-eggs-locations-guide/"}
       ]
     }
   ]

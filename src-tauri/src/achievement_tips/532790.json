@@ -269,6 +269,16 @@
         {"name": "AllThings.How", "url": "https://allthings.how/vampire-the-masquerade-bloodlines-2-trophy-roadmap/"},
         {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/vtmb2-vampire-the-masquerade-bloodlines-2/vampire-the-masquerade-bloodlines-2-ysabella-a-diva-defeated-missable/"}
       ]
+    },
+    {
+      "achievement": "ChatterBox",
+      "missable": true,
+      "tip": {"fr": "Un seul passage de l'histoire le permet : prends ton temps avant de suivre l'objectif.", "en": "Only one part of the story allows it: take your time before following the objective."},
+      "spoiler": {"fr": "Pendant la fête du Nouvel An, reparle à chaque invité jusqu'à ce qu'il n'ait plus rien de nouveau à dire, et seulement ensuite monte poursuivre l'objectif.", "en": "During the New Year's party, talk to each guest again until they have nothing new to say, and only then go upstairs to follow the objective."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/vtmb2-vampire-the-masquerade-bloodlines-2/vampire-the-masquerade-bloodlines-2-keep-em-talking-trophy-missable/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/bloodlines-2-trophies-the-full-list-and-what-it-means-for-100/"}
+      ]
     }
   ]
 }

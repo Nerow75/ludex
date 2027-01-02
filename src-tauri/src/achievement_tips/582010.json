@@ -128,6 +128,33 @@
         {"name": "GamingBolt", "url": "https://gamingbolt.com/monster-hunter-world-iceborne-guide-how-to-find-a-gold-creature-all-monster-locations-and-how-to-kill-them"},
         {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8965-monster-hunter-world-iceborne-rare-endemic-life-capture-where-to-find-rare-endemic-life-for-trophies-and-achievements"}
       ]
+    },
+    {
+      "achievement": "Achievement66",
+      "tip": {"fr": "Une créature rare : si elle n'est pas là, repars et reviens.", "en": "A rare creature: if it is not there, leave and come back."},
+      "spoiler": {"fr": "C'est un petit gecko bleu attiré par les fruits. Zone 10 de la région Rotten Vale. La quête événement « The Lord of the Underworld Beckons », si elle est disponible, le fait apparaître presque à coup sûr. Noms anglais.", "en": "It is a small blue gecko drawn to fruit. Area 10 of the Rotten Vale. The event quest \"The Lord of the Underworld Beckons\", when available, makes it appear almost every time."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8965-monster-hunter-world-iceborne-rare-endemic-life-capture-where-to-find-rare-endemic-life-for-trophies-and-achievements"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/mhw-monster-hunter-world-iceborne-friendly-pointer-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement67",
+      "tip": {"fr": "Une créature rare, à chercher en hauteur et de jour : il faut souvent revenir plusieurs fois.", "en": "A rare creature, to look for high up and in daylight: you often need to come back several times."},
+      "spoiler": {"fr": "C'est un oiseau bleu, perché tout en haut de la région Wildspire Waste (nom anglais), vers la zone 5. Approche sans l'effrayer avant de lancer le filet.", "en": "It is a blue bird, perched at the very top of the Wildspire Waste, around area 5. Get close without scaring it before you throw the net."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8965-monster-hunter-world-iceborne-rare-endemic-life-capture-where-to-find-rare-endemic-life-for-trophies-and-achievements"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/mhw-monster-hunter-world-iceborne-sweet-melody-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement68",
+      "tip": {"fr": "Celle-ci se pêche, et elle est rare : si elle n'est pas là, repars et reviens.", "en": "This one is caught by fishing, and it is rare: if it is not there, leave and come back."},
+      "spoiler": {"fr": "Dans le lac de la zone 8 du Givre éternel. Le poisson est énorme, avec une silhouette qu'on reconnaît tout de suite.", "en": "In the lake of area 8 of the Hoarfrost Reach. The fish is huge, with a shape you recognize at once."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8965-monster-hunter-world-iceborne-rare-endemic-life-capture-where-to-find-rare-endemic-life-for-trophies-and-achievements"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/mhw-monster-hunter-world-iceborne-submerged-mystery-trophy-achievement-guide/"}
+      ]
     }
   ]
 }
