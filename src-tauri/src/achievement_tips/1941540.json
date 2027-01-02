@@ -1,7 +1,7 @@
 {
   "appid": 1941540,
   "game": "Mafia: The Old Country",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "Achievement_2_Id": {"fr": "Invitée d'honneur", "en": "Guest of Honor"},
     "Achievement_3_Id": {"fr": "Forza San Celeste", "en": "Forza San Celeste"},
@@ -32,6 +32,135 @@
   },
   "tips": [
     {
+      "achievement": "Achievement_1_Id",
+      "tip": {"fr": "Automatique à la fin du prologue, impossible à rater.", "en": "Automatic at the end of the prologue, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/mafia-the-old-country-trophy-guide-how-to-get-platinum/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/mafia-the-old-country-all-chapters/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_2_Id",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/complete-mafia-the-old-country-trophy-list-how-to-get-all-achievements-and-trophies/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/mafia-the-old-country-all-chapters/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_3_Id",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/complete-mafia-the-old-country-trophy-list-how-to-get-all-achievements-and-trophies/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/mafia-the-old-country-all-chapters/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_4_Id",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/complete-mafia-the-old-country-trophy-list-how-to-get-all-achievements-and-trophies/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/mafia-the-old-country-all-chapters/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_5_Id",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/complete-mafia-the-old-country-trophy-list-how-to-get-all-achievements-and-trophies/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/mafia-the-old-country-all-chapters/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_6_Id",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/complete-mafia-the-old-country-trophy-list-how-to-get-all-achievements-and-trophies/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/mafia-the-old-country-all-chapters/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_7_Id",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/complete-mafia-the-old-country-trophy-list-how-to-get-all-achievements-and-trophies/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/mafia-the-old-country-all-chapters/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_8_Id",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/complete-mafia-the-old-country-trophy-list-how-to-get-all-achievements-and-trophies/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/mafia-the-old-country-all-chapters/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_9_Id",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/complete-mafia-the-old-country-trophy-list-how-to-get-all-achievements-and-trophies/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/mafia-the-old-country-all-chapters/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_10_Id",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/complete-mafia-the-old-country-trophy-list-how-to-get-all-achievements-and-trophies/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/mafia-the-old-country-all-chapters/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_11_Id",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/complete-mafia-the-old-country-trophy-list-how-to-get-all-achievements-and-trophies/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/mafia-the-old-country-all-chapters/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_12_Id",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/complete-mafia-the-old-country-trophy-list-how-to-get-all-achievements-and-trophies/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/mafia-the-old-country-all-chapters/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_13_Id",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/complete-mafia-the-old-country-trophy-list-how-to-get-all-achievements-and-trophies/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/mafia-the-old-country-all-chapters/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_14_Id",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/complete-mafia-the-old-country-trophy-list-how-to-get-all-achievements-and-trophies/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/mafia-the-old-country-all-chapters/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_15_Id",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/complete-mafia-the-old-country-trophy-list-how-to-get-all-achievements-and-trophies/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/mafia-the-old-country-all-chapters/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_17_Id",
+      "tip": {"fr": "Le jeu compte un prologue et quatorze chapitres, soit une douzaine d'heures. Un chapitre terminé peut se rejouer seul pour ce que tu as raté.", "en": "The game has a prologue and fourteen chapters, about a dozen hours. A finished chapter can be replayed on its own for what you missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/mafia-the-old-country-trophy-guide-how-to-get-platinum/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/complete-mafia-the-old-country-trophy-list-how-to-get-all-achievements-and-trophies/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/mafia-the-old-country-all-chapters/"}
+      ]
+    },
+    {
       "achievement": "Achievement_18_Id",
       "tip": {"fr": "Les ennemis encaissent plus et les passages discrets pardonnent moins. Un chapitre terminé peut se rejouer, donc ne vise pas tout le reste en même temps.", "en": "Enemies take more punishment and stealth sections forgive less. A finished chapter can be replayed, so don't chase everything else at once."},
       "sources": [
@@ -46,6 +175,25 @@
       "sources": [
         {"name": "S4G", "url": "https://space4games.com/de/games/mafia-the-old-country-trophaeen/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/547456/article/mafia-the-old-country-dont-get-caught-at-the-villa-fantasma-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_20_Id",
+      "tip": {"fr": "Cela se joue dans un seul chapitre, et il peut se rejouer. Avance en silence jusqu'à ta cible.", "en": "This happens in a single chapter, and it can be replayed. Move quietly until you reach your target."},
+      "spoiler": {"fr": "Mazzone t'attend au chapitre 13, Capiregime.", "en": "Mazzone is waiting in chapter 13, Capiregime."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-collectables-location-in-chapter-13-mafia-the-old-country/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-13-capiregime-walkthrough"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/mafia-the-old-country-trophy-guide-how-to-get-platinum/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_21_Id",
+      "tip": {"fr": "Cela se joue dans un seul chapitre, qui peut se rejouer.", "en": "This happens in a single chapter, which can be replayed."},
+      "spoiler": {"fr": "C'est la fuite de la pêcherie de thon, au chapitre 11, Mattanza.", "en": "It is the escape from the tuna factory, in chapter 11, Mattanza."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/mafia-the-old-country-trophy-guide-how-to-get-platinum/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-11-mattanza-walkthrough"}
       ]
     },
     {
@@ -155,6 +303,62 @@
       "sources": [
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/mafia-the-old-country-trophy-guide-how-to-get-platinum/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/mafia-the-old-country-guide-the-complete-list-of-cars-and-how-to-buy-them"}
+      ]
+    },
+    {
+      "achievement": "Achievement_50_Id",
+      "tip": {"fr": "Fais-le en exploration libre, sur une longue route droite : dans le menu principal, ouvre le choix des chapitres, puis Explore.", "en": "Do it in free roam, on a long straight road: in the main menu, open Chapter Replay, then Explore."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/getaway-driver-trophy-achievement-guide-mafia-the-old-country/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mafia-the-old-country-all-collectibles"}
+      ]
+    },
+    {
+      "achievement": "Achievement_59_Id",
+      "tip": {"fr": "L'extension ne compte que deux chapitres d'histoire. Le succès tombe à la fin du second.", "en": "The expansion only has two story chapters. This unlocks at the end of the second one."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/mafia-the-old-country-man-of-honor-dlc-trophy-guide-all-7-trophies/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/mafia-the-old-country-man-of-honor-expansion/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_60_Id",
+      "tip": {"fr": "Il n'y a que deux chapitres à finir. Choisis la difficulté Classique avant de commencer.", "en": "There are only two chapters to finish. Pick Classic difficulty before you start."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/mafia-the-old-country-man-of-honor-dlc-trophy-guide-all-7-trophies/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/mafia-the-old-country-man-of-honor-expansion/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_61_Id",
+      "tip": {"fr": "Ces défis mélangent courses, fusillades et assassinats discrets. Ils se prennent auprès de Salieri, en balade libre.", "en": "These challenges mix races, shootouts and quiet assassinations. Take them from Salieri, in Free Ride."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/mafia-the-old-country-man-of-honor-dlc-trophy-guide-all-7-trophies/"},
+        {"name": "TheXboxHub", "url": "https://www.thexboxhub.com/mafia-the-old-country-man-of-honor-continues-enzos-story/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_62_Id",
+      "tip": {"fr": "Ces missions se prennent auprès de Salieri, en balade libre, et non dans l'histoire. Il s'agit surtout de trouver des cachettes et de ramener des véhicules.", "en": "These jobs come from Salieri, in Free Ride, not from the story. They are mostly about finding caches and bringing back vehicles."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/mafia-the-old-country-man-of-honor-dlc-trophy-guide-all-7-trophies/"},
+        {"name": "TheXboxHub", "url": "https://www.thexboxhub.com/mafia-the-old-country-man-of-honor-continues-enzos-story/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_63_Id",
+      "tip": {"fr": "Tout se fait en balade libre, à ton rythme : rien n'est lié à une mission de l'histoire.", "en": "All of it is done in Free Ride, at your own pace: nothing is tied to a story mission."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/mafia-the-old-country-man-of-honor-dlc-trophy-guide-all-7-trophies/"},
+        {"name": "TheXboxHub", "url": "https://www.thexboxhub.com/mafia-the-old-country-man-of-honor-continues-enzos-story/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_64_Id",
+      "tip": {"fr": "Tout se fait en balade libre, à ton rythme : rien n'est lié à une mission de l'histoire.", "en": "All of it is done in Free Ride, at your own pace: nothing is tied to a story mission."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/mafia-the-old-country-man-of-honor-dlc-trophy-guide-all-7-trophies/"},
+        {"name": "TheXboxHub", "url": "https://www.thexboxhub.com/mafia-the-old-country-man-of-honor-continues-enzos-story/"}
       ]
     }
   ]
