@@ -1,0 +1,275 @@
+{
+  "appid": 201810,
+  "game": "Wolfenstein: The New Order",
+  "checked": "2027-01-02",
+  "hidden": {
+    "ach_1": {"fr": "Artilleur", "en": "Gunner"},
+    "ach_2": {"fr": "Fergus sauvé", "en": "Fergus saved"},
+    "ach_3": {"fr": "Wyatt sauvé", "en": "Wyatt saved"},
+    "ach_4": {"fr": "Vive la résistance !", "en": "Vive la resistance!"},
+    "ach_5": {"fr": "Gloire au laser !", "en": "Power to the laser"},
+    "ach_6": {"fr": "Caché dans les profondeurs", "en": "Hidden in the deep"},
+    "ach_7": {"fr": "Le soulèvement de Londres", "en": "London uprising"},
+    "ach_8": {"fr": "Délivrance", "en": "Deliverance"},
+    "ach_9": {"fr": "Libération", "en": "Liberation"},
+    "ach_10": {"fr": "Ouf malade !", "en": "Super hero"},
+    "ach_11": {"fr": "Plus que ça. Surpuissant !", "en": "Über hero"},
+    "ach_12": {"fr": "Oh, la belle prise !", "en": "All that glitters"},
+    "ach_13": {"fr": "Homme le plus classe du monde", "en": "Heart of gold"},
+    "ach_14": {"fr": "La vie des autres", "en": "The lives of others"},
+    "ach_15": {"fr": "Secrets révélés I", "en": "Secrets revealed I"},
+    "ach_16": {"fr": "Secrets révélés II", "en": "Secrets revealed II"},
+    "ach_17": {"fr": "Secrets révélés III", "en": "Secrets revealed III"},
+    "ach_18": {"fr": "Secrets révélés IV", "en": "Secrets revealed IV"},
+    "ach_19": {"fr": "Éclaireur I", "en": "Scout I"},
+    "ach_20": {"fr": "Lancer de couteau", "en": "Knife throwing"},
+    "ach_21": {"fr": "Étui à couteaux +", "en": "Knife sheath +"},
+    "ach_22": {"fr": "Étui à couteaux ++", "en": "Knife sheath ++"},
+    "ach_23": {"fr": "Tir silencieux", "en": "Silent shot"},
+    "ach_24": {"fr": "Vampire", "en": "Vampire"},
+    "ach_25": {"fr": "Éclaireur II", "en": "Scout II"},
+    "ach_26": {"fr": "Assassin", "en": "Assassin"},
+    "ach_27": {"fr": "Œil de lynx", "en": "Deadeye"},
+    "ach_28": {"fr": "Dégaine rapide", "en": "Quick draw"},
+    "ach_29": {"fr": "Régénération rapide", "en": "Quick regeneration"},
+    "ach_30": {"fr": "Chargeur pistolet +", "en": "Gun magazine +"},
+    "ach_31": {"fr": "Chargeur fusil à pompe +", "en": "Shotgun magazine +"},
+    "ach_32": {"fr": "Chargeur fusil d'assaut +", "en": "AR magazine +"},
+    "ach_33": {"fr": "Chargeur fusil à lunette +", "en": "Marksman magazine +"},
+    "ach_34": {"fr": "Rechargement rapide", "en": "Quick reload"},
+    "ach_35": {"fr": "Double rechargement", "en": "Double reload"},
+    "ach_36": {"fr": "Endurance I", "en": "Endurance I"},
+    "ach_37": {"fr": "Charognard", "en": "Scavenger"},
+    "ach_38": {"fr": "Distributeur de balles", "en": "Bullet feeder"},
+    "ach_39": {"fr": "Endurance II", "en": "Endurance II"},
+    "ach_40": {"fr": "Autopanzer", "en": "Autopanzer"},
+    "ach_41": {"fr": "Batterie +", "en": "LKW battery +"},
+    "ach_42": {"fr": "Expert combat à deux armes", "en": "Dual-wield expert"},
+    "ach_43": {"fr": "Retour à l'envoyeur", "en": "Throwback"},
+    "ach_44": {"fr": "Poche à grenades +", "en": "Grenade pouch +"},
+    "ach_45": {"fr": "Poche à grenades ++", "en": "Grenade pouch ++"},
+    "ach_46": {"fr": "Dans le mille", "en": "Bullseye"},
+    "ach_47": {"fr": "Roquettes +", "en": "Rocket magazine +"},
+    "ach_48": {"fr": "Vaporisation", "en": "Vaporize"},
+    "ach_49": {"fr": "Sentinelle", "en": "Sentinel"},
+    "ach_50": {"fr": "Blindage", "en": "Hardened"}
+  },
+  "tips": [
+    {
+      "achievement": "ach_12",
+      "tip": {"fr": "Le jeu cache 50 objets en or, il t'en faut la moitié. Aucun ne se perd : tu peux rejouer chaque chapitre pour aller chercher ceux qui manquent.", "en": "The game hides 50 gold items and you need half of them. None can be lost: you can replay any chapter to grab the ones you missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/05/27/wolfenstein-the-new-order-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wolfenstein-the-new-order-mega-guide-collectibles-perks-bonus-modes-pc-fixes"}
+      ]
+    },
+    {
+      "achievement": "ach_13",
+      "tip": {"fr": "Il y a 50 objets en or. Fouille chaque zone avant d'avancer, puis rejoue les chapitres incomplets : rien n'est perdu pour de bon.", "en": "There are 50 gold items. Search every area before moving on, then replay the unfinished chapters: nothing is gone for good."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/05/27/wolfenstein-the-new-order-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wolfenstein-the-new-order-mega-guide-collectibles-perks-bonus-modes-pc-fixes"}
+      ]
+    },
+    {
+      "achievement": "ach_14",
+      "tip": {"fr": "Il n'y a que 10 lettres dans tout le jeu, et au plus une par chapitre. Si tu en rates une, rejoue le chapitre concerné.", "en": "There are only 10 letters in the whole game, one per chapter at most. If you miss one, replay that chapter."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/05/27/wolfenstein-the-new-order-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wolfenstein-the-new-order-mega-guide-collectibles-perks-bonus-modes-pc-fixes"}
+      ]
+    },
+    {
+      "achievement": "ach_15",
+      "tip": {"fr": "Ramasse les morceaux de code Enigma cachés dans les chapitres : il y en a 72 en tout. Un morceau oublié se récupère en rejouant son chapitre.", "en": "Pick up the Enigma code pieces hidden in the chapters: there are 72 in total. A missed piece can be collected by replaying its chapter."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/05/27/wolfenstein-the-new-order-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wolfenstein-the-new-order-mega-guide-collectibles-perks-bonus-modes-pc-fixes"}
+      ]
+    },
+    {
+      "achievement": "ach_16",
+      "tip": {"fr": "Ramasse les morceaux de code Enigma cachés dans les chapitres : il y en a 72 en tout. Un morceau oublié se récupère en rejouant son chapitre.", "en": "Pick up the Enigma code pieces hidden in the chapters: there are 72 in total. A missed piece can be collected by replaying its chapter."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/05/27/wolfenstein-the-new-order-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wolfenstein-the-new-order-mega-guide-collectibles-perks-bonus-modes-pc-fixes"}
+      ]
+    },
+    {
+      "achievement": "ach_17",
+      "tip": {"fr": "Ramasse les morceaux de code Enigma cachés dans les chapitres : il y en a 72 en tout. Un morceau oublié se récupère en rejouant son chapitre.", "en": "Pick up the Enigma code pieces hidden in the chapters: there are 72 in total. A missed piece can be collected by replaying its chapter."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/05/27/wolfenstein-the-new-order-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wolfenstein-the-new-order-mega-guide-collectibles-perks-bonus-modes-pc-fixes"}
+      ]
+    },
+    {
+      "achievement": "ach_18",
+      "tip": {"fr": "Ramasse les morceaux de code Enigma cachés dans les chapitres : il y en a 72 en tout. Un morceau oublié se récupère en rejouant son chapitre.", "en": "Pick up the Enigma code pieces hidden in the chapters: there are 72 in total. A missed piece can be collected by replaying its chapter."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/05/27/wolfenstein-the-new-order-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wolfenstein-the-new-order-mega-guide-collectibles-perks-bonus-modes-pc-fixes"}
+      ]
+    },
+    {
+      "achievement": "ach_19",
+      "tip": {"fr": "Élimine un commandant sans te faire repérer, par surprise.", "en": "Take out a commander with a stealth kill, without being spotted."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/05/27/wolfenstein-the-new-order-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wolfenstein-the-new-order-mega-guide-collectibles-perks-bonus-modes-pc-fixes"}
+      ]
+    },
+    {
+      "achievement": "ach_20",
+      "tip": {"fr": "Élimine 5 ennemis en silence, sans être repéré.", "en": "Take down 5 enemies silently, without being spotted."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/05/27/wolfenstein-the-new-order-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wolfenstein-the-new-order-mega-guide-collectibles-perks-bonus-modes-pc-fixes"}
+      ]
+    },
+    {
+      "achievement": "ach_21",
+      "tip": {"fr": "Élimine des ennemis qui ne t'ont pas vu en leur lançant des couteaux.", "en": "Kill enemies who have not seen you by throwing knives at them."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/05/27/wolfenstein-the-new-order-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wolfenstein-the-new-order-mega-guide-collectibles-perks-bonus-modes-pc-fixes"}
+      ]
+    },
+    {
+      "achievement": "ach_23",
+      "tip": {"fr": "Abats 10 ennemis avec le pistolet équipé de son silencieux.", "en": "Kill 10 enemies with the handgun fitted with its silencer."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/05/27/wolfenstein-the-new-order-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wolfenstein-the-new-order-mega-guide-collectibles-perks-bonus-modes-pc-fixes"}
+      ]
+    },
+    {
+      "achievement": "ach_25",
+      "tip": {"fr": "Élimine 5 commandants discrètement au fil des chapitres.", "en": "Stealth kill 5 commanders over the course of the chapters."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/05/27/wolfenstein-the-new-order-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wolfenstein-the-new-order-mega-guide-collectibles-perks-bonus-modes-pc-fixes"}
+      ]
+    },
+    {
+      "achievement": "ach_26",
+      "tip": {"fr": "Il faut 50 soldats et 5 Kampfhund (les chiens) éliminés discrètement. Joue en silence dès que tu peux et le compte monte tout seul.", "en": "You need 50 soldiers and 5 Kampfhunds (the dogs) killed by stealth. Play quietly whenever you can and the count will add up."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/05/27/wolfenstein-the-new-order-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wolfenstein-the-new-order-mega-guide-collectibles-perks-bonus-modes-pc-fixes"}
+      ]
+    },
+    {
+      "achievement": "ach_27",
+      "tip": {"fr": "Réussis 3 tirs à la tête au fusil d'assaut et 1 au pistolet.", "en": "Land 3 headshots with the assault rifle and 1 with the handgun."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/05/27/wolfenstein-the-new-order-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wolfenstein-the-new-order-mega-guide-collectibles-perks-bonus-modes-pc-fixes"}
+      ]
+    },
+    {
+      "achievement": "ach_28",
+      "tip": {"fr": "Réussis 40 tirs à la tête. Vise la tête toute la partie et il viendra tout seul.", "en": "Land 40 headshots. Aim for the head all game long and it will come naturally."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/05/27/wolfenstein-the-new-order-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wolfenstein-the-new-order-mega-guide-collectibles-perks-bonus-modes-pc-fixes"}
+      ]
+    },
+    {
+      "achievement": "ach_29",
+      "tip": {"fr": "Fais monter ta santé à 200 : ramasser des soins quand elle est déjà pleine la fait dépasser la limite.", "en": "Push your health up to 200: picking up health items when it is already full takes it over the limit."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/05/27/wolfenstein-the-new-order-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wolfenstein-the-new-order-mega-guide-collectibles-perks-bonus-modes-pc-fixes"}
+      ]
+    },
+    {
+      "achievement": "ach_30",
+      "tip": {"fr": "Mets-toi à couvert et abats 15 ennemis au pistolet depuis cette position.", "en": "Get behind cover and kill 15 enemies with the handgun from there."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/05/27/wolfenstein-the-new-order-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wolfenstein-the-new-order-mega-guide-collectibles-perks-bonus-modes-pc-fixes"}
+      ]
+    },
+    {
+      "achievement": "ach_34",
+      "tip": {"fr": "Il faut 100 ennemis au fusil d'assaut, 50 au pistolet et 25 au fusil à lunette. Change d'arme pour remplir les trois comptes.", "en": "You need 100 assault rifle kills, 50 handgun kills and 25 marksman rifle kills. Switch weapons to fill all three counts."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/05/27/wolfenstein-the-new-order-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wolfenstein-the-new-order-mega-guide-collectibles-perks-bonus-modes-pc-fixes"}
+      ]
+    },
+    {
+      "achievement": "ach_35",
+      "tip": {"fr": "Abats 10 ennemis avec une arme dans chaque main.", "en": "Kill 10 enemies with a gun in each hand."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/05/27/wolfenstein-the-new-order-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wolfenstein-the-new-order-mega-guide-collectibles-perks-bonus-modes-pc-fixes"}
+      ]
+    },
+    {
+      "achievement": "ach_36",
+      "tip": {"fr": "Abats 3 ennemis pendant une glissade : sprinte, glisse, et tire avant de te relever.", "en": "Kill 3 enemies while sliding: sprint, slide, and shoot before you get back up."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/05/27/wolfenstein-the-new-order-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wolfenstein-the-new-order-mega-guide-collectibles-perks-bonus-modes-pc-fixes"}
+      ]
+    },
+    {
+      "achievement": "ach_38",
+      "tip": {"fr": "Abats 20 ennemis avec une tourelle encore fixée à son support.", "en": "Kill 20 enemies with a turret still on its mount."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/05/27/wolfenstein-the-new-order-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wolfenstein-the-new-order-mega-guide-collectibles-perks-bonus-modes-pc-fixes"}
+      ]
+    },
+    {
+      "achievement": "ach_39",
+      "tip": {"fr": "Détache une tourelle de son support, puis abats 5 ennemis en 10 secondes avec. Attends qu'un groupe arrive avant de tirer.", "en": "Detach a turret from its mount, then kill 5 enemies with it within 10 seconds. Wait for a group before you fire."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/05/27/wolfenstein-the-new-order-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wolfenstein-the-new-order-mega-guide-collectibles-perks-bonus-modes-pc-fixes"}
+      ]
+    },
+    {
+      "achievement": "ach_40",
+      "tip": {"fr": "Charge le LaserKraftWerk à fond, puis vide-le entièrement sur des ennemis sans rater un seul tir.", "en": "Fully charge the Laserkraftwerk, then empty it on enemies without missing a shot."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/05/27/wolfenstein-the-new-order-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wolfenstein-the-new-order-mega-guide-collectibles-perks-bonus-modes-pc-fixes"}
+      ]
+    },
+    {
+      "achievement": "ach_42",
+      "tip": {"fr": "Il faut 100 ennemis abattus avec une arme dans chaque main et 25 avec le LaserKraftWerk.", "en": "You need 100 kills with a gun in each hand and 25 with the Laserkraftwerk."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/05/27/wolfenstein-the-new-order-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wolfenstein-the-new-order-mega-guide-collectibles-perks-bonus-modes-pc-fixes"}
+      ]
+    },
+    {
+      "achievement": "ach_43",
+      "tip": {"fr": "Lance une grenade dans un groupe : il faut tuer 2 ennemis avec la même.", "en": "Throw a grenade into a group: you need to kill 2 enemies with the same one."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/05/27/wolfenstein-the-new-order-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wolfenstein-the-new-order-mega-guide-collectibles-perks-bonus-modes-pc-fixes"}
+      ]
+    },
+    {
+      "achievement": "ach_44",
+      "tip": {"fr": "Tue 10 ennemis à la grenade.", "en": "Kill 10 enemies with grenades."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/05/27/wolfenstein-the-new-order-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wolfenstein-the-new-order-mega-guide-collectibles-perks-bonus-modes-pc-fixes"}
+      ]
+    },
+    {
+      "achievement": "ach_50",
+      "tip": {"fr": "Tue 50 ennemis à la grenade ou à la roquette, les deux comptent ensemble.", "en": "Kill 50 enemies with grenades or rockets, both count together."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/05/27/wolfenstein-the-new-order-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wolfenstein-the-new-order-mega-guide-collectibles-perks-bonus-modes-pc-fixes"}
+      ]
+    }
+  ]
+}

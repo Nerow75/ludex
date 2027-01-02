@@ -1,0 +1,201 @@
+{
+  "appid": 108710,
+  "game": "Alan Wake",
+  "checked": "2027-01-02",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "1",
+      "tip": {"fr": "Automatique pendant l'épisode 1, impossible à rater : tu l'obtiens quand le jeu t'apprend à vaincre ton premier ennemi.", "en": "Automatic during episode 1, cannot be missed: you get it when the game teaches you to beat your first enemy."},
+      "sources": [
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/05/17/alan-wake-achievement-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Alan-Wake/Alan-Wake-Game-Guide.htm"}
+      ]
+    },
+    {
+      "achievement": "2",
+      "tip": {"fr": "Automatique pendant l'épisode 1, impossible à rater.", "en": "Automatic during episode 1, cannot be missed."},
+      "sources": [
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/05/17/alan-wake-achievement-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Alan-Wake/Alan-Wake-Game-Guide.htm"}
+      ]
+    },
+    {
+      "achievement": "3",
+      "tip": {"fr": "Automatique pendant l'épisode 1, impossible à rater.", "en": "Automatic during episode 1, cannot be missed."},
+      "sources": [
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/05/17/alan-wake-achievement-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Alan-Wake/Alan-Wake-Game-Guide.htm"}
+      ]
+    },
+    {
+      "achievement": "9",
+      "tip": {"fr": "Automatique à la fin de l'épisode 3, impossible à rater.", "en": "Automatic at the end of episode 3, cannot be missed."},
+      "sources": [
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/05/17/alan-wake-achievement-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Alan-Wake/Episode-Three-Ransom.htm"}
+      ]
+    },
+    {
+      "achievement": "12",
+      "tip": {"fr": "Automatique à la fin de l'épisode 4, impossible à rater.", "en": "Automatic at the end of episode 4, cannot be missed."},
+      "sources": [
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/05/17/alan-wake-achievement-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Alan-Wake/Episode-Four-The-Truth.htm"}
+      ]
+    },
+    {
+      "achievement": "14",
+      "tip": {"fr": "Automatique pendant l'épisode 5, impossible à rater.", "en": "Automatic during episode 5, cannot be missed."},
+      "sources": [
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/05/17/alan-wake-achievement-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Alan-Wake/Episode-Five-The-Clicker.htm"}
+      ]
+    },
+    {
+      "achievement": "15",
+      "tip": {"fr": "Automatique pendant l'épisode 5, impossible à rater.", "en": "Automatic during episode 5, cannot be missed."},
+      "sources": [
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/05/17/alan-wake-achievement-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Alan-Wake/Episode-Five-The-Clicker.htm"}
+      ]
+    },
+    {
+      "achievement": "16",
+      "tip": {"fr": "Automatique vers la fin de l'épisode 6, impossible à rater. Ramasse les munitions du lance-fusées et tire en plein centre de la tornade.", "en": "Automatic near the end of episode 6, cannot be missed. Pick up the flare gun ammo and shoot right at the centre of the tornado."},
+      "sources": [
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/05/17/alan-wake-achievement-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Alan-Wake/Episode-Six-Departure.htm"}
+      ]
+    },
+    {
+      "achievement": "19",
+      "tip": {"fr": "Les munitions sont rares : cours d'une lampe allumée à l'autre au lieu de tout combattre, la lumière te soigne. Suis aussi les flèches jaunes, visibles à la lampe torche : elles mènent à des réserves.", "en": "Ammo is scarce: run from one lit lamp to the next instead of fighting everything, the light heals you. Also follow the yellow arrows, visible with the flashlight: they lead to supplies."},
+      "sources": [
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/05/17/alan-wake-achievement-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/alan-wake-remastered-nightmare-tips"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Alan-Wake/Alan-Wake-Game-Guide.htm"}
+      ]
+    },
+    {
+      "achievement": "20",
+      "tip": {"fr": "Quand une nuée t'attaque, pousse ta lampe torche à fond dans sa direction. Le lance-fusées en brûle encore plus d'un coup.", "en": "When a flock attacks you, boost your flashlight towards it. The flare gun burns even more of them at once."},
+      "sources": [
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/05/17/alan-wake-achievement-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Alan-Wake/Episode-Two-Taken.htm"}
+      ]
+    },
+    {
+      "achievement": "21",
+      "tip": {"fr": "Ce sont les objets possédés par l'obscurité, comme les barils qui te foncent dessus. Détruis-en 20, sans te laisser toucher : ils font très mal.", "en": "These are the objects possessed by the darkness, such as the barrels that rush at you. Destroy 20 of them without getting hit: they hurt a lot."},
+      "sources": [
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/05/17/alan-wake-achievement-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/alan-wake-remastered-nightmare-tips"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Alan-Wake/Episode-Three-Ransom.htm"}
+      ]
+    },
+    {
+      "achievement": "27",
+      "tip": {"fr": "Le meilleur endroit est la centrale électrique de l'épisode 5 : attire les Possédés contre les câbles électriques. Les faire tomber dans le vide ou à l'eau compte aussi.", "en": "The best place is the power plant in episode 5: lure the Taken into the electric wires. Making them fall off a cliff or drown counts too."},
+      "sources": [
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/05/17/alan-wake-achievement-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Alan-Wake/Episode-Five-The-Clicker.htm"}
+      ]
+    },
+    {
+      "achievement": "31",
+      "tip": {"fr": "Allume un feu à main quand les Possédés te serrent de trop près : ils reculent tant qu'il brûle.", "en": "Light a hand flare when the Taken get too close: they stay back while it burns."},
+      "sources": [
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/05/17/alan-wake-achievement-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/alan-wake-remastered-nightmare-tips"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Alan-Wake/Episode-Two-Taken.htm"}
+      ]
+    },
+    {
+      "achievement": "32",
+      "tip": {"fr": "Attends qu'un Possédé lève son arme sur toi, puis esquive sur le côté. Si c'est réussi, l'action passe au ralenti.", "en": "Wait for a Taken to swing at you, then dodge sideways. If you succeed, the action goes into slow motion."},
+      "sources": [
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/05/17/alan-wake-achievement-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Alan-Wake/Alan-Wake-Game-Guide.htm"}
+      ]
+    },
+    {
+      "achievement": "33",
+      "tip": {"fr": "Il en faut 20, sur toute l'aventure. Laisse venir un Possédé isolé et esquive au moment où il attaque : le ralenti te dit que ça compte.", "en": "You need 20 over the whole adventure. Let a lone Taken come and dodge when it attacks: the slow motion tells you it counts."},
+      "sources": [
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/05/17/alan-wake-achievement-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Alan-Wake/Alan-Wake-Game-Guide.htm"}
+      ]
+    },
+    {
+      "achievement": "34",
+      "tip": {"fr": "Change la pile dès que ta lampe faiblit au lieu d'attendre qu'elle se recharge. Pousser le faisceau à fond vide la pile plus vite.", "en": "Change the battery as soon as your flashlight weakens instead of waiting for it to recharge. Boosting the beam drains the battery faster."},
+      "sources": [
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/05/17/alan-wake-achievement-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Alan-Wake/Alan-Wake-Game-Guide.htm"}
+      ]
+    },
+    {
+      "achievement": "35",
+      "tip": {"fr": "Automatique pendant l'épisode 1, impossible à rater : l'histoire te demande de rallumer le générateur près du chalet.", "en": "Automatic during episode 1, cannot be missed: the story asks you to start the generator near the cabin."},
+      "sources": [
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/05/17/alan-wake-achievement-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Alan-Wake/Alan-Wake-Game-Guide.htm"}
+      ]
+    },
+    {
+      "achievement": "37",
+      "missable": true,
+      "tip": {"fr": "C'est dans l'épisode 3. Cours sans combattre, lance un feu à main pour écarter les Possédés et reprends ton souffle sous les lampes allumées.", "en": "This is in episode 3. Run without fighting, use a hand flare to push the Taken away and catch your breath under the lit lamps."},
+      "sources": [
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/05/17/alan-wake-achievement-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/alan-wake-remastered-nightmare-tips"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Alan-Wake/Episode-Three-Ransom.htm"}
+      ]
+    },
+    {
+      "achievement": "39",
+      "tip": {"fr": "C'est le début de l'épisode 6. Range tes armes : esquive, cours, et roule en voiture dès que tu en trouves une. Les phares affaiblissent les Possédés.", "en": "This is the start of episode 6. Put your guns away: dodge, run, and drive a car as soon as you find one. The headlights weaken the Taken."},
+      "sources": [
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/05/17/alan-wake-achievement-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/alan-wake-remastered-nightmare-tips"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Alan-Wake/Episode-Six-Departure.htm"}
+      ]
+    },
+    {
+      "achievement": "40",
+      "tip": {"fr": "Il faut être au volant : fonce sur les Possédés. Éclaire-les d'abord avec les phares, leur protection tombe et ils meurent plus vite.", "en": "You must be driving: run the Taken over. Light them with the headlights first, their shield drops and they die faster."},
+      "sources": [
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/05/17/alan-wake-achievement-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/alan-wake-remastered-nightmare-tips"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Alan-Wake/Episode-Two-Taken.htm"}
+      ]
+    },
+    {
+      "achievement": "41",
+      "tip": {"fr": "Éclaire les murs et les rochers avec ta lampe torche : des flèches jaunes, invisibles sans elle, mènent aux coffres cachés.", "en": "Light walls and rocks with your flashlight: yellow arrows, invisible without it, lead to the hidden chests."},
+      "sources": [
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/05/17/alan-wake-achievement-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/alan-wake-remastered-nightmare-tips"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Alan-Wake/Alan-Wake-Game-Guide.htm"}
+      ]
+    },
+    {
+      "achievement": "42",
+      "tip": {"fr": "Chaque coffre est annoncé par des flèches jaunes que seule ta lampe torche révèle. Éclaire les alentours à chaque halte, avant de repartir.", "en": "Each chest is announced by yellow arrows that only your flashlight reveals. Light the surroundings at each stop, before moving on."},
+      "sources": [
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/05/17/alan-wake-achievement-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/alan-wake-remastered-nightmare-tips"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Alan-Wake/Alan-Wake-Game-Guide.htm"}
+      ]
+    },
+    {
+      "achievement": "49",
+      "tip": {"fr": "Ce sont les épisodes de Zone X, diffusés sur les télés que tu croises. Allume chaque poste et regarde l'émission, dès l'épisode 1.", "en": "These are the Night Springs episodes, shown on the TVs you come across. Turn on every set and watch the show, from episode 1 on."},
+      "sources": [
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/05/17/alan-wake-achievement-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Alan-Wake/Alan-Wake-Game-Guide.htm"}
+      ]
+    }
+  ]
+}

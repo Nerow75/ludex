@@ -1,0 +1,160 @@
+{
+  "appid": 28000,
+  "game": "Kane & Lynch 2: Dog Days",
+  "checked": "2027-01-02",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "SIAI_COMPLETE_CHAP_01",
+      "tip": {"fr": "Automatique à la fin de la mission 1, impossible à rater.", "en": "Automatic at the end of mission 1, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/10/07/kane-and-lynch-2-dog-days-trophy-guide"},
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/08/23/kane-lynch-2-dog-days-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SIAI_COMPLETE_CHAP_02",
+      "tip": {"fr": "Automatique à la fin de la mission 2, impossible à rater.", "en": "Automatic at the end of mission 2, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/10/07/kane-and-lynch-2-dog-days-trophy-guide"},
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/08/23/kane-lynch-2-dog-days-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SIAI_COMPLETE_CHAP_03",
+      "tip": {"fr": "Automatique à la fin de la mission 3, impossible à rater.", "en": "Automatic at the end of mission 3, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/10/07/kane-and-lynch-2-dog-days-trophy-guide"},
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/08/23/kane-lynch-2-dog-days-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SIAI_COMPLETE_CHAP_04",
+      "tip": {"fr": "Automatique à la fin de la mission 4, impossible à rater.", "en": "Automatic at the end of mission 4, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/10/07/kane-and-lynch-2-dog-days-trophy-guide"},
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/08/23/kane-lynch-2-dog-days-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SIAI_COMPLETE_CHAP_05",
+      "tip": {"fr": "Automatique à la fin de la mission 5, impossible à rater.", "en": "Automatic at the end of mission 5, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/10/07/kane-and-lynch-2-dog-days-trophy-guide"},
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/08/23/kane-lynch-2-dog-days-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SIAI_COMPLETE_CHAP_06",
+      "tip": {"fr": "Automatique à la fin de la mission 6, impossible à rater.", "en": "Automatic at the end of mission 6, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/10/07/kane-and-lynch-2-dog-days-trophy-guide"},
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/08/23/kane-lynch-2-dog-days-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SIAI_COMPLETE_CHAP_07",
+      "tip": {"fr": "Automatique à la fin de la mission 7, impossible à rater.", "en": "Automatic at the end of mission 7, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/10/07/kane-and-lynch-2-dog-days-trophy-guide"},
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/08/23/kane-lynch-2-dog-days-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SIAI_COMPLETE_CHAP_08",
+      "tip": {"fr": "Automatique à la fin de la mission 8, impossible à rater.", "en": "Automatic at the end of mission 8, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/10/07/kane-and-lynch-2-dog-days-trophy-guide"},
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/08/23/kane-lynch-2-dog-days-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SIAI_COMPLETE_CHAP_09",
+      "tip": {"fr": "Automatique à la fin de la mission 9, impossible à rater.", "en": "Automatic at the end of mission 9, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/10/07/kane-and-lynch-2-dog-days-trophy-guide"},
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/08/23/kane-lynch-2-dog-days-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SIAI_COMPLETE_CAMPAIGN",
+      "tip": {"fr": "Automatique à la fin de la dernière mission, dans n'importe quelle difficulté.", "en": "Automatic at the end of the last mission, on any difficulty."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/10/07/kane-and-lynch-2-dog-days-trophy-guide"},
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/08/23/kane-lynch-2-dog-days-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SIAI_COMPLETE_CAMPAIGN_EXPERT",
+      "tip": {"fr": "Extrême est la difficulté la plus dure. Choisis-la avant de lancer une nouvelle partie et garde-la pour les dix missions.", "en": "Extreme is the hardest difficulty. Pick it before you start a new game and keep it for all ten missions."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/10/07/kane-and-lynch-2-dog-days-trophy-guide"},
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/08/23/kane-lynch-2-dog-days-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SIAI_SP_MELEE",
+      "tip": {"fr": "Attrape un ennemi pour t'en servir de bouclier, colle-toi à un autre soldat, puis pousse ton otage sur lui.", "en": "Grab an enemy to use as a shield, get close to another soldier, then push your hostage into him."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/10/07/kane-and-lynch-2-dog-days-trophy-guide"},
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/08/23/kane-lynch-2-dog-days-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SIAI_SP_EXPLODING",
+      "tip": {"fr": "Les extincteurs que tu trouves dans les niveaux explosent quand tu tires dessus. Attends que des ennemis se regroupent à côté.", "en": "The fire extinguishers you find in the levels explode when you shoot them. Wait for enemies to gather next to one."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/10/07/kane-and-lynch-2-dog-days-trophy-guide"},
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/08/23/kane-lynch-2-dog-days-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SIAI_SP_PERFECT_SHOOTOUT",
+      "tip": {"fr": "Lance la mission 4 dans la difficulté la plus facile : le restaurant est tout au début. Si tu tombes à terre, recommence le niveau.", "en": "Start mission 4 on the easiest difficulty: the restaurant is at the very beginning. If you get knocked down, restart the level."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/10/07/kane-and-lynch-2-dog-days-trophy-guide/2"},
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/08/23/kane-lynch-2-dog-days-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SIAI_SP_CHAP_WITHOUT_DYING",
+      "tip": {"fr": "N'importe quelle mission convient. Joue dans la difficulté la plus facile.", "en": "Any mission will do. Play on the easiest difficulty."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/10/07/kane-and-lynch-2-dog-days-trophy-guide/2"},
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/08/23/kane-lynch-2-dog-days-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SIAI_MASTERING_HUMANSHIELD",
+      "tip": {"fr": "Attrape un ennemi pour t'en servir de bouclier, puis abats cinq autres soldats avant qu'il ne meure.", "en": "Grab an enemy to use as a shield, then shoot five other soldiers before he dies."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/10/07/kane-and-lynch-2-dog-days-trophy-guide/2"},
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/08/23/kane-lynch-2-dog-days-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SIAI_EXECUTING_HUMANSHIELD",
+      "tip": {"fr": "Quand tu tiens un ennemi comme bouclier, exécute-le au lieu de le jeter. Il en faut 30 en tout.", "en": "When you hold an enemy as a shield, execute him instead of throwing him. You need 30 in total."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/10/07/kane-and-lynch-2-dog-days-trophy-guide/2"},
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/08/23/kane-lynch-2-dog-days-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SIAI_COOP_EXECUTING_DOWNED",
+      "tip": {"fr": "Mets-toi d'accord avec ton partenaire : l'un met l'ennemi à terre sans le tuer, l'autre l'achève. Répète 30 fois.", "en": "Agree with your partner: one knocks the enemy down without killing him, the other finishes him. Repeat 30 times."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/10/07/kane-and-lynch-2-dog-days-trophy-guide/2"},
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/08/23/kane-lynch-2-dog-days-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SIAI_COMPLETE_CHAP_10",
+      "tip": {"fr": "Automatique à la fin de la mission 10, la dernière. Impossible à rater.", "en": "Automatic at the end of mission 10, the last one. Cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/10/07/kane-and-lynch-2-dog-days-trophy-guide"},
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/08/23/kane-lynch-2-dog-days-achievement-trophy-guide/"}
+      ]
+    }
+  ]
+}

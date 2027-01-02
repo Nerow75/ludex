@@ -1,0 +1,137 @@
+{
+  "appid": 268050,
+  "game": "The Evil Within",
+  "checked": "2027-01-02",
+  "hidden": {
+    "ach_0": {"fr": "Une arme de choix", "en": "Weapon of Choice"},
+    "ach_1": {"fr": "Raviver la flamme", "en": "Old Flame"},
+    "ach_2": {"fr": "Deux sur deux", "en": "Two on Two"},
+    "ach_3": {"fr": "Qu'y a-t-il dans la boîte ?", "en": "What's in the Box?"},
+    "ach_4": {"fr": "Le premier, pas le dernier", "en": "The First, Not the Last"},
+    "ach_5": {"fr": "Arachnophobie", "en": "Arachnophobia"},
+    "ach_6": {"fr": "Tomber dans l'oubli", "en": "Slither into Oblivion"},
+    "ach_7": {"fr": "Le seul et unique", "en": "One of the Many"},
+    "ach_45": {"fr": "Bon début", "en": "A Different Beginning"},
+    "ach_46": {"fr": "Apparences trompeuses", "en": "Not as it Seems"},
+    "ach_51": {"fr": "Tâtonner dans l'obscurité", "en": "Fumbling in the Dark"},
+    "ach_55": {"fr": "Tout s'effondre", "en": "Things Fall Apart"},
+    "ach_56": {"fr": "Où allons-nous maintenant ?", "en": "Where Do We Go From Here?"},
+    "ach_61": {"fr": "Parent fouineur", "en": "Nosy Parent"},
+    "ach_62": {"fr": "Traitement inhumain", "en": "Cruel and Unusual"},
+    "ach_63": {"fr": "J'ai gagné ma journée", "en": "I Might Close Early"},
+    "ach_64": {"fr": "Massacre à la tronçonneuse", "en": "Krimson Chainsaw Massacre"},
+    "ach_65": {"fr": "Gardien de pièges", "en": "Trapper and Keeper"},
+    "ach_66": {"fr": "Compote de cerveau", "en": "Got to Destroy the Brain"},
+    "ach_67": {"fr": "Violation de domicile", "en": "Home Invasion"},
+    "ach_68": {"fr": "Les outils de l'artisan", "en": "The Craftsman's Tools"},
+    "ach_69": {"fr": "Esquive de compétition", "en": "I've Got Box of Steel"},
+    "ach_70": {"fr": "Bien mérité", "en": "You Had This Coming"}
+  },
+  "tips": [
+    {
+      "achievement": "ach_11",
+      "tip": {"fr": "À réunir : 28 fragments de carte, 15 avis de recherche, 10 cassettes audio, 21 journaux et les documents personnels, sur 15 chapitres.", "en": "You need 28 map fragments, 15 missing person posters, 10 audio tapes, 21 newspapers and the personal documents, across 15 chapters."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/10/17/the-evil-within-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/the-evil-within-mega-guide-collectibles-cheats-upgrades-infinite-ammo-weapons"}
+      ]
+    },
+    {
+      "achievement": "ach_12",
+      "tip": {"fr": "Il y a 45 casiers, et une clé par casier. Les clés sont cachées dans les chapitres : casse les caisses et les petites statues blanches avant d'avancer.", "en": "There are 45 lockers, with one key each. The keys are hidden in the chapters: break the crates and the small white statues before moving on."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/10/17/the-evil-within-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/the-evil-within-mega-guide-collectibles-cheats-upgrades-infinite-ammo-weapons"}
+      ]
+    },
+    {
+      "achievement": "ach_18",
+      "tip": {"fr": "L'arme secrète est le lance-roquettes, donné quand tu termines le jeu. Lance une Nouvelle partie + et tue 10 ennemis avec.", "en": "The secret weapon is the rocket launcher, given when you finish the game. Start a New Game Plus and kill 10 enemies with it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/10/17/the-evil-within-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/the-evil-within-mega-guide-collectibles-cheats-upgrades-infinite-ammo-weapons"},
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2014/10/21/evil-within-guide-unlockable-weaponsitemsmodes/"}
+      ]
+    },
+    {
+      "achievement": "ach_28",
+      "tip": {"fr": "Garde-le pour une Nouvelle partie + : tu repars avec tes améliorations et le lance-roquettes. Passe les scènes et cours vers chaque objectif.", "en": "Save it for a New Game Plus: you start with your upgrades and the rocket launcher. Skip the scenes and run to each objective."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/10/17/the-evil-within-trophy-guide"},
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2014/10/21/evil-within-guide-unlockable-weaponsitemsmodes/"}
+      ]
+    },
+    {
+      "achievement": "ach_31",
+      "tip": {"fr": "Au chapitre 2, atteins et ouvre la grande porte du village sans tuer un seul ennemi. Contourne-les ou distrais-les.", "en": "In Chapter 2, reach and open the village's big gate without killing a single enemy. Go around them or distract them."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/10/17/the-evil-within-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/the-evil-within-mega-guide-collectibles-cheats-upgrades-infinite-ammo-weapons"}
+      ]
+    },
+    {
+      "achievement": "ach_32",
+      "tip": {"fr": "Le coup fatal au boss à la tronçonneuse doit être une attaque furtive au couteau. Affaiblis-le et étourdis-le d'abord, puis passe derrière lui.", "en": "The final blow on the chainsaw boss must be a sneak attack with the knife. Weaken and stun him first, then get behind him."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/10/17/the-evil-within-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/the-evil-within-mega-guide-collectibles-cheats-upgrades-infinite-ammo-weapons"}
+      ]
+    },
+    {
+      "achievement": "ach_34",
+      "tip": {"fr": "Dans la salle inondée du chapitre 5, ton équipier ne doit prendre aucun coup pendant le sauvetage. Élimine en priorité les ennemis qui vont vers lui.", "en": "In the flooded room of Chapter 5, your partner must not take any hit during the rescue. Deal first with the enemies heading for him."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/10/17/the-evil-within-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/the-evil-within-mega-guide-collectibles-cheats-upgrades-infinite-ammo-weapons"}
+      ]
+    },
+    {
+      "achievement": "ach_35",
+      "tip": {"fr": "Au chapitre 6, ton équipier doit se retrouver suspendu au bord du vide. Bats-toi près d'un rebord, attends qu'il tombe, puis tends-lui la main.", "en": "In Chapter 6, your partner has to end up hanging from a ledge. Fight near an edge, wait for him to fall, then reach out to him."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/10/17/the-evil-within-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/the-evil-within-mega-guide-collectibles-cheats-upgrades-infinite-ammo-weapons"}
+      ]
+    },
+    {
+      "achievement": "ach_36",
+      "tip": {"fr": "Au chapitre 7, dans les catacombes, ne tue que 2 ennemis à tête de coffre-fort. Un nouveau revient à chaque salle : fuis au lieu de te battre.", "en": "In the catacombs of Chapter 7, kill only 2 of the safe-headed enemies. A new one comes back in each room: run instead of fighting."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/10/17/the-evil-within-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/the-evil-within-mega-guide-collectibles-cheats-upgrades-infinite-ammo-weapons"}
+      ]
+    },
+    {
+      "achievement": "ach_37",
+      "tip": {"fr": "Termine le chapitre 8 sans tirer une seule fois. Cours entre les ennemis et garde le corps à corps pour les cas forcés.", "en": "Finish Chapter 8 without firing a single shot. Run past the enemies and keep melee for when you have no choice."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/10/17/the-evil-within-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/the-evil-within-mega-guide-collectibles-cheats-upgrades-infinite-ammo-weapons"}
+      ]
+    },
+    {
+      "achievement": "ach_38",
+      "tip": {"fr": "Vers la fin du chapitre 10, il faut tuer la créature qui te poursuit avant de monter dans l'ascenseur.", "en": "Near the end of Chapter 10, you must kill the creature chasing you before you take the elevator."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/10/17/the-evil-within-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/the-evil-within-mega-guide-collectibles-cheats-upgrades-infinite-ammo-weapons"}
+      ]
+    },
+    {
+      "achievement": "ach_39",
+      "tip": {"fr": "Au chapitre 12, quand tu conduis le bus sur l'autoroute, ne percute aucun ennemi. Zigzague entre eux.", "en": "In Chapter 12, while driving the bus down the highway, do not hit a single enemy. Weave between them."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/10/17/the-evil-within-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/the-evil-within-mega-guide-collectibles-cheats-upgrades-infinite-ammo-weapons"}
+      ]
+    },
+    {
+      "achievement": "ach_40",
+      "tip": {"fr": "Au chapitre 14, ne pose rien sur le panneau électrique avant d'avoir toutes les pièces. Mets-les, puis allume tout d'un coup.", "en": "In Chapter 14, do not put anything on the electrical panel until you have all the parts. Place them, then power everything at once."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/10/17/the-evil-within-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/the-evil-within-mega-guide-collectibles-cheats-upgrades-infinite-ammo-weapons"}
+      ]
+    }
+  ]
+}

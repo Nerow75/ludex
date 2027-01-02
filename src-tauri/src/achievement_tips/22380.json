@@ -1,0 +1,101 @@
+{
+  "appid": 22380,
+  "game": "Fallout: New Vegas",
+  "checked": "2027-01-02",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "A04",
+      "tip": {"fr": "Le plus tôt possible : à Primm, la première ville où t'envoie l'histoire, un petit robot en panne attend dans le bureau de poste. Répare-le et il te suit.", "en": "The earliest one: in Primm, the first town the story sends you to, a small broken robot waits in the post office. Repair it and it follows you."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/15/fallout-new-vegas-trophy-guide"},
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/10/20/fallout-new-vegas-companions-followers-guide/2/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Fallout-New-Vegas/They-Went-That-A-Way.htm"}
+      ]
+    },
+    {
+      "achievement": "A05",
+      "tip": {"fr": "Il y en a huit en tout, dont deux robots. La plupart demandent de finir ou de lancer une quête, et tu ne peux garder avec toi qu'un humain et un robot à la fois.", "en": "There are eight in all, two of them robots. Most ask you to finish or start a quest, and you can only keep one human and one robot with you at a time."},
+      "spoiler": {"fr": "Boone : Novac. Cass : avant-poste du Mojave. Lily : Jacobstown. Raul : Black Mountain. Veronica : 188 Trading Post. Arcade : vieux fort mormon. Rex : chez les Kings, à Freeside. ED-E : Primm.", "en": "Boone: Novac. Cass: Mojave Outpost. Lily: Jacobstown. Raul: Black Mountain. Veronica: 188 Trading Post. Arcade: Old Mormon Fort. Rex: with the Kings, in Freeside. ED-E: Primm."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/15/fallout-new-vegas-trophy-guide"},
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/10/20/fallout-new-vegas-companions-followers-guide/"},
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/10/20/fallout-new-vegas-companions-followers-guide/2/"}
+      ]
+    },
+    {
+      "achievement": "A10",
+      "tip": {"fr": "Il y en a sept : accueil du chalet de Jacobstown, bureau du vieux fort mormon, bar du casino Lucky 38, chambre de l'hôtel Abri 21, musée de Nellis, accueil du barrage Hoover, cimetière de Goodsprings (au pied d'une tombe).", "en": "There are seven: lodge lobby in Jacobstown, office in Old Mormon Fort, cocktail lounge of the Lucky 38, bedroom in the Vault 21 hotel, Nellis museum, Hoover Dam visitor center, Goodsprings cemetery (at the foot of a grave)."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/15/fallout-new-vegas-trophy-guide"},
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/10/19/fallout-new-vegas-snow-globe-locations/"}
+      ]
+    },
+    {
+      "achievement": "A31",
+      "tip": {"fr": "Automatique au tout début, impossible à rater : c'est la première quête du jeu.", "en": "Automatic at the very start, cannot be missed: it is the first quest of the game."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/15/fallout-new-vegas-trophy-guide/2"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Fallout-New-Vegas/-Aint-That-a-Kick-in-the-Head.htm"}
+      ]
+    },
+    {
+      "achievement": "A32",
+      "tip": {"fr": "C'est une quête de l'histoire principale. Elle te mène de Primm à Novac : suis les repères de la carte.", "en": "This is a main story quest. It takes you from Primm to Novac: follow the map markers."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/15/fallout-new-vegas-trophy-guide/2"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Fallout-New-Vegas/They-Went-That-A-Way.htm"}
+      ]
+    },
+    {
+      "achievement": "A33",
+      "tip": {"fr": "C'est une quête de l'histoire principale, qui se joue au casino Tops, sur le Strip. Suis les repères de la carte.", "en": "This is a main story quest, set in the Tops casino on the Strip. Follow the map markers."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/15/fallout-new-vegas-trophy-guide/3"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Fallout-New-Vegas/Ring-a-Ding-Ding.htm"}
+      ]
+    },
+    {
+      "achievement": "A36",
+      "tip": {"fr": "Quête de l'histoire, qui dépend de l'allié que tu choisis : rends-toi au camp de Caesar et accepte de travailler pour lui.", "en": "Story quest that depends on the ally you choose: go to Caesar's camp and agree to work for him."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/15/fallout-new-vegas-trophy-guide/3"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Fallout-New-Vegas/Render-Unto-Caesar.htm"}
+      ]
+    },
+    {
+      "achievement": "A37",
+      "tip": {"fr": "Quête de l'histoire, qui dépend de l'allié que tu choisis une fois sur le Strip.", "en": "Story quest that depends on the ally you choose once you reach the Strip."},
+      "spoiler": {"fr": "Range-toi du côté de Yes Man, le robot caché derrière la suite de Benny, au casino Tops.", "en": "Side with Yes Man, the robot hidden behind Benny's suite in the Tops casino."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/15/fallout-new-vegas-trophy-guide/3"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Fallout-New-Vegas/Ring-a-Ding-Ding.htm"}
+      ]
+    },
+    {
+      "achievement": "A41",
+      "tip": {"fr": "C'est la dernière quête de l'histoire, pour un seul des alliés possibles.", "en": "This is the last quest of the story, for only one of the possible allies."},
+      "spoiler": {"fr": "Il faut rester du côté de Yes Man jusqu'à la bataille du barrage Hoover.", "en": "You must stay on Yes Man's side until the battle of Hoover Dam."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/15/fallout-new-vegas-trophy-guide/3"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Fallout-New-Vegas/No-Gods-No-Masters.htm"}
+      ]
+    },
+    {
+      "achievement": "A42",
+      "tip": {"fr": "À Novac, parle au tireur posté de jour dans le dinosaure géant : il t'envoie nettoyer le site d'essai de REPCONN.", "en": "In Novac, talk to the sniper posted by day in the giant dinosaur: he sends you to clear the REPCONN test site."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/15/fallout-new-vegas-trophy-guide/3"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Fallout-New-Vegas/They-Went-That-A-Way.htm"}
+      ]
+    },
+    {
+      "achievement": "A47",
+      "tip": {"fr": "Quête annexe donnée par le chef des Kings, dans leur école de Freeside. Elle sert aussi à recruter un compagnon.", "en": "Side quest given by the leader of the Kings, in their school in Freeside. It is also needed to recruit a companion."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/15/fallout-new-vegas-trophy-guide/3"},
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/10/20/fallout-new-vegas-companions-followers-guide/2/"}
+      ]
+    }
+  ]
+}

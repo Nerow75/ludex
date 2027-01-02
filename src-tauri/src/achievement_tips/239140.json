@@ -1,0 +1,116 @@
+{
+  "appid": 239140,
+  "game": "Dying Light",
+  "checked": "2027-01-02",
+  "hidden": {
+    "ACH_1": {"fr": "Le vol de la grue", "en": "Flight of the Crane"},
+    "ACH_2": {"fr": "Cette gauche ou l’autre gauche ?", "en": "My left or your left?"},
+    "ACH_3": {"fr": "Un serpent tapi", "en": "Snake in the grass"},
+    "ACH_4": {"fr": "Un peu de tourisme", "en": "Sightseeing"},
+    "ACH_5": {"fr": "Gaz à tous les étages", "en": "Making Faces"},
+    "ACH_6": {"fr": "Le nœud du problème", "en": "Tied loose end"},
+    "ACH_7": {"fr": "Entrez sans frapper", "en": "Now You Can Come In"},
+    "ACH_8": {"fr": "Vertige", "en": "Vertigo"},
+    "ACH_9": {"fr": "Une légère tristesse", "en": "Bittersweet"},
+    "ACH_70": {"fr": "Débuts dans la douleur", "en": "Beginnings are hard"},
+    "ACH_79": {"fr": "Plouf dans la lave", "en": "Into the lava"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_1",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/02/03/dying-light-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dying-light-mega-guide-cheats-unlimited-money-weapons-health-blueprints-collectibles"}
+      ]
+    },
+    {
+      "achievement": "ACH_2",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/02/03/dying-light-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dying-light-mega-guide-cheats-unlimited-money-weapons-health-blueprints-collectibles"}
+      ]
+    },
+    {
+      "achievement": "ACH_3",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/02/03/dying-light-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dying-light-mega-guide-cheats-unlimited-money-weapons-health-blueprints-collectibles"}
+      ]
+    },
+    {
+      "achievement": "ACH_4",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/02/03/dying-light-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dying-light-mega-guide-cheats-unlimited-money-weapons-health-blueprints-collectibles"}
+      ]
+    },
+    {
+      "achievement": "ACH_5",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/02/03/dying-light-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dying-light-mega-guide-cheats-unlimited-money-weapons-health-blueprints-collectibles"}
+      ]
+    },
+    {
+      "achievement": "ACH_6",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/02/03/dying-light-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dying-light-mega-guide-cheats-unlimited-money-weapons-health-blueprints-collectibles"}
+      ]
+    },
+    {
+      "achievement": "ACH_7",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/02/03/dying-light-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dying-light-mega-guide-cheats-unlimited-money-weapons-health-blueprints-collectibles"}
+      ]
+    },
+    {
+      "achievement": "ACH_8",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/02/03/dying-light-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dying-light-mega-guide-cheats-unlimited-money-weapons-health-blueprints-collectibles"}
+      ]
+    },
+    {
+      "achievement": "ACH_9",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/02/03/dying-light-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dying-light-mega-guide-cheats-unlimited-money-weapons-health-blueprints-collectibles"}
+      ]
+    },
+    {
+      "achievement": "ACH_27",
+      "tip": {"fr": "Ils ne sortent que la nuit et te poursuivent dès qu'ils te voient. Repère-les sur la mini-carte sans te montrer, puis attire-les dans un piège électrique.", "en": "They only come out at night and hunt you as soon as they see you. Track them on the minimap without being seen, then lure them into an electric trap."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/02/03/dying-light-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dying-light-mega-guide-cheats-unlimited-money-weapons-health-blueprints-collectibles"}
+      ]
+    },
+    {
+      "achievement": "ACH_29",
+      "tip": {"fr": "Attire un zombie devant des pieux, mets-y le feu avec un cocktail Molotov, puis envoie-le dessus d'un coup de pied.", "en": "Lure a zombie in front of some spikes, set it on fire with a Molotov, then kick it onto them."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/02/03/dying-light-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dying-light-mega-guide-cheats-unlimited-money-weapons-health-blueprints-collectibles"}
+      ]
+    },
+    {
+      "achievement": "ACH_48",
+      "tip": {"fr": "Il te faut deux compétences, Voltige et Attaque en piqué, et une clé en main. Cours vers l'ennemi, saute par-dessus lui, puis frappe en l'air.", "en": "You need two skills, Vault and Drop Attack, and a wrench in hand. Run at the enemy, vault over them, then strike in mid-air."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/02/03/dying-light-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dying-light-mega-guide-cheats-unlimited-money-weapons-health-blueprints-collectibles"}
+      ]
+    }
+  ]
+}

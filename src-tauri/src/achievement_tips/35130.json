@@ -1,0 +1,51 @@
+{
+  "appid": 35130,
+  "game": "Lara Croft and the Guardian of Light",
+  "checked": "2027-01-02",
+  "hidden": {
+    "ACHIEVEMENT_INSTANT_SUSHI": {"fr": "Sushi instantané", "en": "Instant Sushi"},
+    "ACHIEVEMENT_VANQUISH_XOLOTL": {"fr": "Vaincre Xolotl", "en": "Vanquish Xolotl"}
+  },
+  "tips": [
+    {
+      "achievement": "ACHIEVEMENT_BEAT_A_BETTER_MOUSETRAP",
+      "tip": {"fr": "Dans la grande salle au sol couvert de piques, passe très vite sur toutes les dalles encore rentrées pour les déclencher, et finis sur la dalle sculptée. Tous les pics doivent être sortis en même temps.", "en": "In the large room with the spiked floor, run very fast over every tile still retracted to trigger it, and end on the carved tile. All the spikes must be up at the same time."},
+      "sources": [
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/08/18/lara-croft-and-the-guardian-of-light-achievement-guide/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/LCGOLwalk/SP3-Spider-Tomb.html"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_BREAD_WINNER",
+      "tip": {"fr": "Vise le niveau 1, le plus facile. Le score à battre y est de 160 000 points : ramasse toutes les gemmes que tu croises.", "en": "Go for level 1, the easiest. The score to beat there is 160,000 points: pick up every gem you come across."},
+      "sources": [
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/08/18/lara-croft-and-the-guardian-of-light-achievement-guide/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/LCGOLwalk/SP1-Temple-of-Light.html"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_SEEING_RED",
+      "tip": {"fr": "Le niveau 1 est le plus simple pour ça. Fouille chaque salle : certains crânes flottent en hauteur, il faut planter une lance dans le mur ou s'accrocher à un anneau avec le grappin.", "en": "Level 1 is the easiest for this. Search every room: some skulls float high up, so you need to plant a spear in the wall or grapple a ring."},
+      "sources": [
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/08/18/lara-croft-and-the-guardian-of-light-achievement-guide/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/LCGOLwalk/SP1-Temple-of-Light.html"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_OVER_ACHIEVER",
+      "tip": {"fr": "Le plus simple est dans le niveau 1 : saute sur les sept pots à araignées sans toucher le sol. Si tu tombes, retourne à l'entrée de la salle et recommence.", "en": "The easiest one is in level 1: jump across the seven spider pots without touching the ground. If you fall, go back to the entrance of the room and try again."},
+      "sources": [
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/08/18/lara-croft-and-the-guardian-of-light-achievement-guide/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/LCGOLwalk/SP1-Temple-of-Light.html"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_VANQUISH_XOLOTL",
+      "tip": {"fr": "Automatique à la fin du jeu, impossible à rater.", "en": "Automatic at the end of the game, cannot be missed."},
+      "sources": [
+        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2010/08/18/lara-croft-and-the-guardian-of-light-achievement-guide/"},
+        {"name": "Stella's Tomb Raider Site", "url": "https://tombraiders.net/stella/walks/LCGOLwalk/SP14-Xolotls-Stronghold.html"}
+      ]
+    }
+  ]
+}
