@@ -64,6 +64,22 @@
         {"name": "GamingProMax", "url": "https://gamingpromax.com/dispatch-all-trophies-achievements-complete-guide-episodes-1-6/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-choices-outcomes-in-dispatch-episode-2-complete-guide/"}
       ]
+    },
+    {
+      "achievement": "ACH_POWER",
+      "tip": {"fr": "Chaque pouvoir se déclenche pendant les interventions. Fais tourner toute l'équipe sur des appels variés au lieu d'envoyer toujours les mêmes.", "en": "Each power triggers during dispatches. Rotate the whole team through varied calls instead of always sending the same heroes."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/dispatch-all-trophies-achievements-complete-guide-episodes-1-6/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/dispatch-getting-to-know-yous-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_HEAL_TWICE",
+      "tip": {"fr": "Malevola soigne ses coéquipiers. Rate un appel exprès pour blesser un héros, renvoie-le avec elle, puis recommence une fois dans la même période.", "en": "Malevola heals her teammates. Fail a call on purpose so a hero gets hurt, send them out again with her, then repeat once in the same shift."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/dispatch-all-trophies-achievements-complete-guide-episodes-1-6/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/dispatch-phoenixes-down-achievement"}
+      ]
     }
   ]
 }

@@ -126,6 +126,24 @@
       ]
     },
     {
+      "achievement": "ACH_COPPER_13_F",
+      "tip": {"fr": "Garde des soins pour la fin du combat : le boss y change d'attaques.", "en": "Save some healing for the end of the fight: the boss changes attacks there."},
+      "spoiler": {"fr": "Quand il a perdu une bonne partie de sa vie, son arme s'enflamme. Recule devant les grandes explosions de feu et esquive ses coups.", "en": "Once he has lost a good part of his health, his weapon catches fire. Back away from the large fire explosions and dodge his swings."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/master-raider-man-eating-dhutanga-boss-fight-guide-wuchang-fallen-feathers/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/wuchang-fallen-feathers-guide-how-to-beat-master-raider"}
+      ]
+    },
+    {
+      "achievement": "ACH_COPPER_14_F",
+      "tip": {"fr": "Attends le niveau 25 environ, et sers-toi du décor pendant le combat.", "en": "Wait until around level 25, and use the scenery during the fight."},
+      "spoiler": {"fr": "Mets-toi derrière un gros rocher quand elle charge : elle le percute et reste étourdie quelques secondes.", "en": "Stand behind a large rock when it charges: it crashes into it and stays stunned for a few seconds."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/wuchang-blightweaver-great-centipede-boss-fight/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/wuchang-fallen-feathers-beat-great-centipede"}
+      ]
+    },
+    {
       "achievement": "ACH_COPPER_15_F",
       "tip": {"fr": "Ce boss est facultatif : l'histoire ne t'y mène pas, il faut explorer les environs.", "en": "This boss is optional: the story doesn't take you there, you have to explore the surroundings."},
       "spoiler": {"fr": "Il est dehors, au bout du village proche du Shu Sanctum.", "en": "It is outside, at the far end of the village near Shu Sanctum."},

@@ -1,7 +1,7 @@
 {
   "appid": 1544020,
   "game": "The Callisto Protocol",
-  "checked": "2026-12-28",
+  "checked": "2027-01-01",
   "hidden": {
     "FINISH_GAME": {"fr": "Ma place est ici", "en": "I Do Belong Here"},
     "BUY_ALL_WEAPONS": {"fr": "T'as besoin d'une arme", "en": "You Need a Gun"},
@@ -28,6 +28,14 @@
     "STORY_TOWER": {"fr": "La boucle est bouclée", "en": "Full Circle"}
   },
   "tips": [
+    {
+      "achievement": "FINISH_GAME",
+      "tip": {"fr": "Il y a huit chapitres, et toutes les difficultés comptent.", "en": "There are eight chapters, and every difficulty counts."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-callisto-protocol-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-callisto-protocol-trophaeen-guide/"}
+      ]
+    },
     {
       "achievement": "BUY_ALL_WEAPONS",
       "tip": {"fr": "Mets tous tes crédits dans ta première arme à feu au lieu de les répartir : une seule arme complète suffit.", "en": "Put all your credits into your first gun instead of spreading them out: a single complete weapon is enough."},
@@ -105,6 +113,14 @@
       ]
     },
     {
+      "achievement": "PERFECTDODGEMULTIPLE",
+      "tip": {"fr": "Garde le joystick d'un côté pendant que l'ennemi frappe. S'il enchaîne, pousse de l'autre côté.", "en": "Hold the stick to one side as the enemy swings. If they follow up, push it to the other side."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/411308/article/the-callisto-protocol-how-to-dodge-melee-combat-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-callisto-protocol-tipps-guide/"}
+      ]
+    },
+    {
       "achievement": "KILLMANYWITHHAZARD",
       "tip": {"fr": "Attrape les ennemis avec le GRP et projette-les sur les murs à pointes ou dans les ventilateurs.", "en": "Grab enemies with the GRP and throw them onto spiked walls or into fans."},
       "sources": [
@@ -119,6 +135,78 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-callisto-protocol-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/the-callisto-protocol-workplace-hazard-trophy"}
+      ]
+    },
+    {
+      "achievement": "STORY_COLDOPEN",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-callisto-protocol-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-callisto-protocol-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "STORY_OUTBREAK",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-callisto-protocol-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-callisto-protocol-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "STORY_ESCAPE",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-callisto-protocol-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-callisto-protocol-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "STORY_HABITAT",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-callisto-protocol-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-callisto-protocol-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "STORY_SNOWCAT",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-callisto-protocol-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-callisto-protocol-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "STORY_HANGAR",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-callisto-protocol-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-callisto-protocol-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "STORY_TUNNELS",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-callisto-protocol-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-callisto-protocol-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "STORY_MINETOWN",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-callisto-protocol-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-callisto-protocol-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "STORY_TOWER",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-callisto-protocol-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-callisto-protocol-trophaeen-guide/"}
       ]
     },
     {

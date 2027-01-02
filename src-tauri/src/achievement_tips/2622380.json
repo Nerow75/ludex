@@ -1,7 +1,7 @@
 {
   "appid": 2622380,
   "game": "ELDEN RING NIGHTREIGN",
-  "checked": "2026-12-28",
+  "checked": "2027-01-01",
   "hidden": {
     "ACH02": {"fr": "Les Seigneurs nocturnes", "en": "The Nightlords"},
     "ACH03": {"fr": "La Nuit tombe", "en": "Night Begins"},
@@ -83,6 +83,15 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/540753/article/elden-ring-nightreign-nightlords-weaknesses-list-difficulty-ranking/"},
         {"name": "VGKami", "url": "https://vgkami.com/how-to-beat-gladius-beast-of-night-in-elden-ring-nightreign/"}
+      ]
+    },
+    {
+      "achievement": "ACH08",
+      "tip": {"fr": "Ce boss craint une altération d'état : prépare-la pendant les deux jours d'expédition.", "en": "This boss is weak to a status effect: gather what you need for it during the two days of the expedition."},
+      "spoiler": {"fr": "Il est très sensible au poison. Ramasse pots de poison, graisses de poison et armes empoisonnées avant le combat.", "en": "He is very weak to poison. Pick up Poison Pots, Poison Grease and poison weapons before the fight."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/gaping-jaw-boss-fight-tips-and-tricks-nightreign/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/elden-ring-nightreign-guide-how-to-beat-adel-baron-of-night-gaping-jaw"}
       ]
     },
     {

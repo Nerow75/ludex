@@ -49,6 +49,23 @@
       ]
     },
     {
+      "achievement": "ReachSilentHill",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/silent-hill-2-trophy-guide-how-to-get-the-platinum"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/silent-hill-2-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "ReachWoodsideApartments",
+      "tip": {"fr": "Automatique pendant l'histoire, après la première grande énigme en ville.", "en": "Automatic during the story, after the first big puzzle in town."},
+      "spoiler": {"fr": "C'est l'énigme du juke-box, dans le bar.", "en": "It is the jukebox puzzle, in the bar."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/silent-hill-2-trophy-guide-how-to-get-the-platinum"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/silent-hill-2-trophaeen-guide/"}
+      ]
+    },
+    {
       "achievement": "ShootBalloonsWoodsideApart",
       "missable": true,
       "tip": {"fr": "Il te faut le pistolet et 11 balles : une par ballon.", "en": "You need the handgun and 11 bullets: one per balloon."},
@@ -56,6 +73,14 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/silent-hill-2-where-to-shoot-all-the-balloons-in-wood-side-apartments"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/512186/article/silent-hill-2-remake-lets-not-party-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ReachBlueCreekApartments",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/silent-hill-2-trophy-guide-how-to-get-the-platinum"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/silent-hill-2-trophaeen-guide/"}
       ]
     },
     {
@@ -113,6 +138,15 @@
       ]
     },
     {
+      "achievement": "LongSwimInTolucaLake",
+      "tip": {"fr": "Quand tu prends la barque, pose la manette et attends dix minutes sur l'eau.", "en": "When you take the boat, put the controller down and wait ten minutes on the water."},
+      "spoiler": {"fr": "C'est la traversée vers l'hôtel Lakeview. N'accoste pas avant la fin des dix minutes.", "en": "It is the crossing to the Lakeview Hotel. Don't land before the ten minutes are up."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/silent-hill-2-trophy-guide-how-to-get-the-platinum"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/silent-hill-2-trophaeen-guide/"}
+      ]
+    },
+    {
       "achievement": "InteractWithBread",
       "missable": true,
       "tip": {"fr": "Cherche-le dans la cuisine, vers la fin du jeu.", "en": "Look for it in the kitchen, late in the game."},
@@ -146,6 +180,14 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/silent-hill-2-how-to-get-the-chainsaw"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/514034/article/silent-hill-2-remake-how-to-get-the-chainsaw/"}
+      ]
+    },
+    {
+      "achievement": "SelfLoathing",
+      "tip": {"fr": "Casse les vitrines des magasins quand tu marches en ville, c'est là qu'il y en a le plus.", "en": "Smash the shop windows while you walk through town, that's where most of them are."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/silent-hill-2-trophy-guide-how-to-get-the-platinum"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/silent-hill-2-trophaeen-guide/"}
       ]
     },
     {
@@ -243,6 +285,14 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/511742/article/how-long-is-silent-hill-2-remake/"},
         {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-long-silent-hill-2-remake/"}
+      ]
+    },
+    {
+      "achievement": "Archivist",
+      "tip": {"fr": "Il y en a 68, et il faut les avoir tous dans la même partie.", "en": "There are 68, and you need them all in the same playthrough."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/silent-hill-2-all-memos-locations"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/silent-hill-2-trophaeen-guide/"}
       ]
     },
     {

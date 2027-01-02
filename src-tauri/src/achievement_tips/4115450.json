@@ -182,6 +182,14 @@
       ]
     },
     {
+      "achievement": "ACH_044",
+      "tip": {"fr": "Ce sont des fleurs bleues qui brillent. La première est juste à côté de la première cloche, et elles augmentent tes PV maximum : ramasse-les en chemin.", "en": "They are glowing blue flowers. The first one is right next to the first bell, and they raise your maximum HP: pick them up along the way."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/phantom-blade-zero-memory-flowers/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/phantom-blade-zero-all-blue-memory-flower-locations"}
+      ]
+    },
+    {
       "achievement": "ACH_045",
       "tip": {"fr": "Une pierre noire, c'est quatre éclats réunis. Elles servent aussi à débloquer des capacités d'attaque.", "en": "One Blackstone is four shards put together. They also unlock attack abilities."},
       "sources": [

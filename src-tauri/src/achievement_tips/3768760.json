@@ -25,6 +25,22 @@
   },
   "tips": [
     {
+      "achievement": "KNT_Achievement_17",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/007-first-light-trophy-achievement-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/007-first-light-trophy-roadmap-how-to-unlock-platinum-fast/"}
+      ]
+    },
+    {
+      "achievement": "KNT_Achievement_18",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/007-first-light-trophy-achievement-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/007-first-light-trophy-roadmap-how-to-unlock-platinum-fast/"}
+      ]
+    },
+    {
       "achievement": "KNT_Achievement_19",
       "tip": {"fr": "Il y en a dix, et aucune ne se rate : après l'histoire, chaque chapitre se rejoue. La montre les fait ressortir en jaune à partir du chapitre 4.", "en": "There are ten, and none can be missed: after the story, every chapter can be replayed. From Chapter 4, the watch highlights them in yellow."},
       "sources": [
@@ -136,6 +152,14 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/007-first-light-platinum-trophy-roadmap-ps5/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/007-first-light-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "KNT_Achievement_34",
+      "tip": {"fr": "Une Escalade enchaîne plusieurs défis, chacun plus dur que le précédent.", "en": "An Escalation chains several challenges, each harder than the last."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/007-first-light-trophy-achievement-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/007-first-light-trophy-roadmap-how-to-unlock-platinum-fast/"}
       ]
     },
     {
