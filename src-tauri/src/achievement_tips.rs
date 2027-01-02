@@ -402,6 +402,7 @@ const FILES: &[(u32, &str)] = &[
     (2_627_260, include_str!("achievement_tips/2627260.json")),
     (2_638_890, include_str!("achievement_tips/2638890.json")),
     (2_651_280, include_str!("achievement_tips/2651280.json")),
+    (2_668_510, include_str!("achievement_tips/2668510.json")),
     (2_677_660, include_str!("achievement_tips/2677660.json")),
     (2_679_460, include_str!("achievement_tips/2679460.json")),
     (2_680_010, include_str!("achievement_tips/2680010.json")),
@@ -461,6 +462,18 @@ const FILES: &[(u32, &str)] = &[
     (4_115_450, include_str!("achievement_tips/4115450.json")),
     (4_231_820, include_str!("achievement_tips/4231820.json")),
 ];
+
+/// Le même jeu vendu sous un autre appid, avec les mêmes clés de succès : ses astuces sont celles du second.
+const SAME: &[(u32, u32)] = &[
+    (72_850, 489_830),
+    (499_450, 292_030),
+    (611_660, 377_160),
+    (611_670, 489_830),
+    (747_350, 414_340),
+    (1_449_560, 412_020),
+    (1_190_460, 1_850_570),
+    (3_240_220, 271_590),
+];
 const MAX_REVEALED: usize = 1000;
 
 #[derive(Deserialize)]
@@ -513,6 +526,7 @@ pub struct TipsView {
 }
 
 fn file_of(appid: u32) -> Option<File> {
+    let appid = SAME.iter().find(|(other, _)| *other == appid).map_or(appid, |(_, id)| *id);
     FILES.iter().find(|(id, _)| *id == appid).and_then(|(_, raw)| serde_json::from_str(raw).ok())
 }
 
@@ -660,6 +674,15 @@ mod tests {
         let keys: Vec<String> = crate::achievement_lists::known(crate::achievement_lists::GTA_VI).into_iter().map(|i| i.key).collect();
         let tips: Vec<String> = file_of(crate::achievement_lists::GTA_VI).unwrap().tips.into_iter().map(|t| t.achievement).collect();
         assert_eq!(tips, keys);
+    }
+
+    #[test]
+    fn autre_edition_reprend_les_astuces() {
+        for (other, id) in SAME {
+            assert!(!FILES.iter().any(|(own, _)| own == other), "{other} a déjà son fichier");
+            assert!(file_of(*other).unwrap().tips.len() == file_of(*id).unwrap().tips.len(), "{other}");
+        }
+        assert!(source_url(3_240_220, "ACH01", 0).is_some());
     }
 
     #[test]

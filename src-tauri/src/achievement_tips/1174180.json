@@ -1,7 +1,7 @@
 {
   "appid": 1174180,
   "game": "Red Dead Redemption 2",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "Achievement1": {"fr": "De retour dans la boue", "en": "Back in the Mud"},
     "Achievement2": {"fr": "C'est qu'une égratignure", "en": "Just a Scratch"},
@@ -101,6 +101,15 @@
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/red-dead-redemption-2-how-many-chapters-are-there"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/rdr2-missions-list/"},
         {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"}
+      ]
+    },
+    {
+      "achievement": "Achievement11",
+      "missable": true,
+      "tip": {"fr": "À faire au fur et à mesure, dans une seule partie : ces missions disparaissent quand l'histoire avance. Vide la carte avant chaque changement de chapitre, dettes à recouvrer comprises.", "en": "Do it as you go, in a single playthrough: these missions go away as the story moves on. Clear the map before each new chapter, debt collecting included."},
+      "sources": [
+        {"name": "RDR2.org", "url": "https://www.rdr2.org/guides/red-dead-redemption-2-missable-quests-guide/"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/rdr2/achievements"}
       ]
     },
     {
@@ -227,6 +236,14 @@
       ]
     },
     {
+      "achievement": "Achievement32",
+      "tip": {"fr": "Une seule arme suffit. Va chez un armurier, choisis-la et change chacun de ses composants.", "en": "One weapon is enough. Go to a gunsmith, pick it and change every one of its components."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/rdr2/achievements"},
+        {"name": "RDR2.org", "url": "https://www.rdr2.org/guides/weapon-customization-guide/"}
+      ]
+    },
+    {
       "achievement": "Achievement34",
       "tip": {"fr": "Garde le même cheval et reste avec lui : monte-le, nourris-le, brosse-le, caresse-le et calme-le quand il a peur. Le lien compte quatre niveaux.", "en": "Keep the same horse and stay with it: ride it, feed it, brush it, pat it and calm it when it is scared. The bond has four levels."},
       "sources": [
@@ -263,6 +280,14 @@
       "tip": {"fr": "Reste en mode libre et surveille le coin en haut à gauche : une invitation s'y affiche de temps en temps. Accepte-la vite.", "en": "Stay in free roam and watch the top left corner: an invitation shows up there from time to time. Accept it quickly."},
       "sources": [
         {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/9034-red-dead-online.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement39",
+      "tip": {"fr": "Chaque boucle vient d'une récompense menée jusqu'au bout. Ouvre la liste dans le menu Progression et vise celles qui ont le moins de paliers.", "en": "Each buckle comes from an award taken all the way. Open the list in the Progress menu and go for those with the fewest tiers."},
+      "sources": [
+        {"name": "RDR2.org", "url": "https://www.rdr2.org/guides/online/gold-buckles-guide/"},
         {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/9034-red-dead-online.html"}
       ]
     },
