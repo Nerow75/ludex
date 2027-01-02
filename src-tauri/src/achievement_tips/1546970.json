@@ -1,0 +1,272 @@
+{
+  "appid": 1546970,
+  "game": "Grand Theft Auto III - The Definitive Edition",
+  "checked": "2027-01-02",
+  "hidden": {
+    "ACH02": {"fr": "Sans égratignure", "en": "Without a Scratch"},
+    "ACH05": {"fr": "Chef mafieux", "en": "Mob Boss"},
+    "ACH07": {"fr": "Préméditation", "en": "Planned Ahead"},
+    "ACH08": {"fr": "Sens de l'organisation", "en": "Got This Figured Out"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH01",
+      "tip": {"fr": "C'est l'une des toutes premières missions de l'histoire : impossible de la rater.", "en": "This is one of the very first story missions, so you cannot miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/grand-theft-auto-iii-trophy-guide/"},
+        {"name": "Novice Gamer Guides", "url": "https://novicegamerguides.com/guides/grand-theft-auto-iii-definitive-edition-how-to-unlock-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "ACH02",
+      "missable": true,
+      "tip": {"fr": "Il se joue pendant une seule mission du début du jeu. Garde une sauvegarde à part avant chaque mission de Portland pour pouvoir recommencer.", "en": "It is tied to a single early mission. Keep a separate save before each Portland mission so you can start over."},
+      "spoiler": {"fr": "La mission s'appelle « Mike Lips Last Lunch » en anglais. Conduis doucement l'Idaho garée devant le restaurant jusqu'au garage de bombes de Harwood, puis ramène-la à sa place sans un seul choc. Si tu l'abîmes, recharge ta sauvegarde.", "en": "The mission is \"Mike Lips Last Lunch\". Drive the Idaho parked outside the restaurant gently to the bomb garage in Harwood, then bring it back to its spot without a single bump. If you damage it, reload your save."},
+      "sources": [
+        {"name": "Novice Gamer Guides", "url": "https://novicegamerguides.com/guides/grand-theft-auto-iii-definitive-edition-how-to-unlock-all-achievements/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Without_a_Scratch"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-3/missions/mike-lips-last-lunch/"}
+      ]
+    },
+    {
+      "achievement": "ACH03",
+      "tip": {"fr": "Les pots-de-vin sont les insignes de police qui flottent dans la ville : chacun retire une étoile de recherche. Le total se garde d'une fois sur l'autre. Les missions Autodéfense en ajoutent un à tes planques tous les 10 criminels éliminés sur une île.", "en": "Bribes are the police badges floating around the city, and each one removes a wanted star. The count carries over. Vigilante missions add one to your hideouts for every 10 criminals killed on an island."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/grand-theft-auto-iii-trophy-guide/"},
+        {"name": "Novice Gamer Guides", "url": "https://novicegamerguides.com/guides/grand-theft-auto-iii-definitive-edition-how-to-unlock-all-achievements/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Police_Bribes"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Vigilante_in_GTA_III"}
+      ]
+    },
+    {
+      "achievement": "ACH04",
+      "tip": {"fr": "La casse est à Harwood, tout au nord de Portland. Gare la voiture sous le grand aimant, descends, et laisse la machine faire.", "en": "The junkyard is in Harwood, at the far north of Portland. Park the car under the big magnet, get out, and let the machine do the rest."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/grand-theft-auto-iii-trophy-guide/"},
+        {"name": "Novice Gamer Guides", "url": "https://novicegamerguides.com/guides/grand-theft-auto-iii-definitive-edition-how-to-unlock-all-achievements/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Harwood_Autocrusher_and_Junkyard"}
+      ]
+    },
+    {
+      "achievement": "ACH05",
+      "missable": true,
+      "tip": {"fr": "Il dépend d'une seule mission de Portland. Fais une sauvegarde à part avant chaque mission de l'île.", "en": "It depends on a single Portland mission. Make a separate save before each mission on the island."},
+      "spoiler": {"fr": "La mission s'appelle « Le triangle des triades ». Prends une voiture à quatre portes pour tes deux alliés. Deux chefs t'attendent à Chinatown, le troisième dans la poissonnerie : plus tu les atteins vite, moins tes hommes prennent de risques.", "en": "The mission is \"Triads and Tribulations\". Take a four-door car for your two allies. Two bosses wait in Chinatown and the third in the fish factory. The faster you reach them, the less your men are exposed."},
+      "sources": [
+        {"name": "Novice Gamer Guides", "url": "https://novicegamerguides.com/guides/grand-theft-auto-iii-definitive-edition-how-to-unlock-all-achievements/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Triads_and_Tribulations"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-3/missions/triads-and-tribulations/"}
+      ]
+    },
+    {
+      "achievement": "ACH06",
+      "tip": {"fr": "Le total monte tout au long du jeu. Beaucoup de missions et les carnages demandent déjà d'éliminer des membres de gang.", "en": "The count builds up over the whole game. Many missions and the rampages already ask you to kill gang members."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/grand-theft-auto-iii-trophy-guide/"},
+        {"name": "Novice Gamer Guides", "url": "https://novicegamerguides.com/guides/grand-theft-auto-iii-definitive-edition-how-to-unlock-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "ACH07",
+      "missable": true,
+      "tip": {"fr": "Il dépend d'une seule mission de Portland, avec une méthode précise. Sauvegarde à part avant chaque mission de l'île.", "en": "It depends on a single Portland mission, done in one specific way. Save separately before each mission on the island."},
+      "spoiler": {"fr": "La mission s'appelle « Farewell 'Chunky' Lee Chong » en anglais. Vole la voiture de ta cible, une Perennial, sans te faire repérer, fais-la piéger au garage de bombes de Harwood, puis remets-la en place.", "en": "The mission is \"Farewell 'Chunky' Lee Chong\". Steal your target's car, a Perennial, without being spotted, have it rigged at the bomb garage in Harwood, then put it back."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-3/achievements"},
+        {"name": "Novice Gamer Guides", "url": "https://novicegamerguides.com/guides/grand-theft-auto-iii-definitive-edition-how-to-unlock-all-achievements/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Planned_Ahead"}
+      ]
+    },
+    {
+      "achievement": "ACH08",
+      "missable": true,
+      "tip": {"fr": "Il dépend d'une seule mission de Portland, avec le bon véhicule. Sauvegarde à part avant chaque mission de l'île.", "en": "It depends on a single Portland mission, with the right vehicle. Save separately before each mission on the island."},
+      "spoiler": {"fr": "La mission s'appelle « Le bal à balles ». Trouve un Coach, le grand car, avant de l'accepter : il y en a un au dépôt de bus près du garage de Joey. C'est le seul véhicule où les huit tiennent d'un coup, et tu n'as que cinq minutes.", "en": "The mission is \"The Fuzz Ball\". Find a Coach before you accept it: there is one at the bus depot near Joey's garage. It is the only vehicle that seats all eight at once, and you only have five minutes."},
+      "sources": [
+        {"name": "Novice Gamer Guides", "url": "https://novicegamerguides.com/guides/grand-theft-auto-iii-definitive-edition-how-to-unlock-all-achievements/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/The_Fuzz_Ball"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-3/missions/the-fuzz-ball/"}
+      ]
+    },
+    {
+      "achievement": "ACH09",
+      "tip": {"fr": "La course part d'un téléphone public à Hepburn Heights. Prends une voiture rapide et roule proprement. Si tu dépasses le temps, retourne au téléphone : tu peux la refaire autant que tu veux.", "en": "The race starts from a payphone in Hepburn Heights. Take a fast car and drive cleanly. If you go over the time, go back to the phone: you can redo it as often as you like."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/grand-theft-auto-iii-trophy-guide/"},
+        {"name": "Novice Gamer Guides", "url": "https://novicegamerguides.com/guides/grand-theft-auto-iii-definitive-edition-how-to-unlock-all-achievements/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Turismo_(mission)"}
+      ]
+    },
+    {
+      "achievement": "ACH10",
+      "tip": {"fr": "Il vient souvent tout seul pendant les sauts uniques : arrive vite sur une rampe et fais tourner la voiture en l'air.", "en": "It often comes by itself during the unique jumps: hit a ramp at speed and make the car spin in the air."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-3/achievements"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/grand-theft-auto-iii-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH11",
+      "tip": {"fr": "Il y en a 8 à Portland, 4 à Staunton Island et 8 à Shoreside Vale. Un saut compte seulement si le message de bonus s'affiche à l'atterrissage, et refaire le même ne sert à rien.", "en": "There are 8 in Portland, 4 on Staunton Island and 8 in Shoreside Vale. A jump only counts if the bonus message shows when you land, and repeating the same one does nothing."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/grand-theft-auto-iii-trophy-guide/"},
+        {"name": "Novice Gamer Guides", "url": "https://novicegamerguides.com/guides/grand-theft-auto-iii-definitive-edition-how-to-unlock-all-achievements/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/grand-theft-auto-3-definitive-edition-all-unique-jump-locations-wheels-up-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH12",
+      "tip": {"fr": "Une batte de baseball t'attend devant chaque planque. Seuls les coups de poing et la batte comptent ici.", "en": "A baseball bat waits outside every hideout. Only fists and the bat count here."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/grand-theft-auto-3-definitive-edition-all-weapon-locations"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Come_Out_to_Play-y-y-y"}
+      ]
+    },
+    {
+      "achievement": "ACH13",
+      "tip": {"fr": "Les courses s'additionnent, tu peux donc t'arrêter et reprendre plus tard. Portland est l'île la plus simple, car elle est petite. À 100, tu gagnes un taxi spécial.", "en": "Fares add up, so you can stop and come back later. Portland is the easiest island because it is small. At 100 you earn a special taxi."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/grand-theft-auto-iii-trophy-guide/"},
+        {"name": "Novice Gamer Guides", "url": "https://novicegamerguides.com/guides/grand-theft-auto-iii-definitive-edition-how-to-unlock-all-achievements/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Taxi_Driver_in_GTA_III"}
+      ]
+    },
+    {
+      "achievement": "ACH15",
+      "tip": {"fr": "Fais une liste et coche au fur et à mesure. Les paquets cachés aident beaucoup : tous les 10 paquets, une arme ou un équipement apparaît à tes planques.", "en": "Make a list and tick it off as you go. Hidden packages help a lot: every 10 packages, a weapon or piece of gear appears at your hideouts."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/grand-theft-auto-iii-trophy-guide/"},
+        {"name": "Novice Gamer Guides", "url": "https://novicegamerguides.com/guides/grand-theft-auto-iii-definitive-edition-how-to-unlock-all-achievements/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Hidden_Packages_in_GTA_III"}
+      ]
+    },
+    {
+      "achievement": "ACH16",
+      "tip": {"fr": "Cette mission clôt l'histoire de Portland. Termine avant elle toutes les autres missions de l'île : certaines disparaissent ensuite et les 100 % deviennent impossibles sur cette partie.", "en": "This mission closes the Portland story. Finish every other mission on the island first: some disappear afterwards and 100% becomes impossible on that save."},
+      "spoiler": {"fr": "Ce sont celles de Luigi et de Joey.", "en": "They are the ones from Luigi and Joey."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/grand-theft-auto-iii-trophy-guide/"},
+        {"name": "Novice Gamer Guides", "url": "https://novicegamerguides.com/guides/grand-theft-auto-iii-definitive-edition-how-to-unlock-all-achievements/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/100%25_Completion_in_GTA_III"}
+      ]
+    },
+    {
+      "achievement": "ACH17",
+      "tip": {"fr": "Automatique pendant l'histoire. Prends un bateau et reste derrière l'avion : il lâche six paquets à ramasser. Ton niveau de recherche monte à chaque paquet, prévois une voiture au retour.", "en": "Automatic during the story. Take a boat and stay behind the plane: it drops six packages to pick up. Your wanted level rises with each one, so plan a car for the way back."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/grand-theft-auto-iii-trophy-guide/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/A_Drop_in_the_Ocean"}
+      ]
+    },
+    {
+      "achievement": "ACH18",
+      "tip": {"fr": "C'est la dernière mission de l'histoire, impossible à rater.", "en": "This is the last story mission, and you cannot miss it."},
+      "spoiler": {"fr": "On te retire toutes tes armes au début. Ramasse celles des ennemis en chemin avant d'attaquer le barrage.", "en": "All your weapons are taken away at the start. Pick up those dropped by enemies on the way before you attack the dam."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/grand-theft-auto-iii-trophy-guide/"},
+        {"name": "Novice Gamer Guides", "url": "https://novicegamerguides.com/guides/grand-theft-auto-iii-definitive-edition-how-to-unlock-all-achievements/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/The_Exchange_(GTA_III)"}
+      ]
+    },
+    {
+      "achievement": "ACH19",
+      "tip": {"fr": "Elle se lance depuis un téléphone public de Staunton Island. Finis avant elle ce qu'il te reste à faire dans ce quartier : le gang local t'attaque à vue ensuite.", "en": "It starts from a payphone on Staunton Island. Finish what you have left in that neighbourhood before it: the local gang attacks you on sight afterwards."},
+      "spoiler": {"fr": "C'est un piège : des vans arrivent et des kamikazes courent vers toi. Ils reviennent sans fin tant que les vans sont là, alors détruis les vans en priorité.", "en": "It is a trap: vans arrive and suicide bombers run at you. They keep coming while the vans are there, so destroy the vans first."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/grand-theft-auto-iii-trophy-guide/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Kingdom_Come"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-3/missions/kingdom-come/"}
+      ]
+    },
+    {
+      "achievement": "ACH20",
+      "tip": {"fr": "Il y a quatre missions, lancées depuis des camionnettes Toyz : deux à Portland, une à Staunton Island et une à Shoreside Vale. Approche la petite voiture d'une voiture de gang et fais-la exploser.", "en": "There are four missions, started from Toyz vans: two in Portland, one on Staunton Island and one in Shoreside Vale. Drive the little car up to a gang car and blow it up."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/grand-theft-auto-iii-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/grand-theft-auto-3-definitive-edition-all-rc-toyz-mission-locations-man-toyz-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH21",
+      "tip": {"fr": "Tout doit se faire d'une traite, sans quitter la mission. Continue jusqu'à 20 tant que tu y es : les 100 % demandent 20 feux sur chacune des trois îles.", "en": "It must be done in one go, without leaving the mission. Push on to 20 while you are there: 100% asks for 20 fires on each of the three islands."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/grand-theft-auto-iii-trophy-guide/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Firefighter_in_GTA_III"}
+      ]
+    },
+    {
+      "achievement": "ACH22",
+      "tip": {"fr": "Les 12 niveaux se font d'une traite. Fais-le tôt à Portland, avant que les gangs ne t'attaquent. Chaque choc coûte du temps et l'ambulance ne prend que trois patients. La récompense est la course illimitée.", "en": "All 12 levels must be done in one go. Do it early in Portland, before the gangs attack you. Every bump costs time and the ambulance only holds three patients. The reward is unlimited sprint."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/grand-theft-auto-iii-trophy-guide/"},
+        {"name": "Novice Gamer Guides", "url": "https://novicegamerguides.com/guides/grand-theft-auto-iii-definitive-edition-how-to-unlock-all-achievements/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Paramedic_in_GTA_III"}
+      ]
+    },
+    {
+      "achievement": "ACH23",
+      "tip": {"fr": "Il faut 15 criminels dans la même mission. Si ta voiture de police est détruite, tu as une minute pour en trouver une autre. Un tank est le véhicule le plus simple, et il compte.", "en": "You need 15 criminals in the same mission. If your police car is destroyed, you have one minute to find another. A tank is the easiest vehicle, and it counts."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-3/achievements"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/grand-theft-auto-iii-trophy-guide/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Vigilante_in_GTA_III"}
+      ]
+    },
+    {
+      "achievement": "ACH24",
+      "tip": {"fr": "Il vient en jouant, sans chasse à l'argent. Les paquets cachés y mènent aussi : le centième rapporte à lui seul 1 000 000 $.", "en": "It comes from playing, without hunting for money. Hidden packages get you there too: the hundredth alone pays $1,000,000."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-3/achievements"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/grand-theft-auto-iii-trophy-guide/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Hidden_Packages_in_GTA_III"}
+      ]
+    },
+    {
+      "achievement": "ACH25",
+      "tip": {"fr": "Ce taux se lit dans les statistiques du menu. Il monte avec les missions, les éliminations et les véhicules détruits.", "en": "This rating is shown in the stats menu. It rises with missions, kills and destroyed vehicles."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/grand-theft-auto-iii-trophy-guide/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Criminal_Ratings_in_GTA_III"}
+      ]
+    },
+    {
+      "achievement": "ACH26",
+      "tip": {"fr": "Va au bout des trois : niveau 12 en ambulance d'une traite, puis 20 feux et 20 criminels sur chacune des trois îles. Les feux et les criminels peuvent se faire en plusieurs fois.", "en": "See all three through: ambulance level 12 in one go, then 20 fires and 20 criminals on each of the three islands. Fires and criminals can be split over several runs."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/grand-theft-auto-iii-trophy-guide/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Vigilante_in_GTA_III"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Firefighter_in_GTA_III"}
+      ]
+    },
+    {
+      "achievement": "ACH27",
+      "tip": {"fr": "Il y en a 33 à Portland, 36 à Staunton Island et 31 à Shoreside Vale. Tous les 10, une arme ou un équipement apparaît à tes planques.", "en": "There are 33 in Portland, 36 on Staunton Island and 31 in Shoreside Vale. Every 10, a weapon or piece of gear appears at your hideouts."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-3/achievements"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/grand-theft-auto-iii-trophy-guide/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Hidden_Packages_in_GTA_III"}
+      ]
+    },
+    {
+      "achievement": "ACH28",
+      "missable": true,
+      "tip": {"fr": "Des missions disparaissent si tu avances trop vite dans l'histoire : vide chaque île avant de passer à la suivante. Ne garde pas « À nous le royaume » pour la fin, car le succès peut alors ne pas se débloquer.", "en": "Some missions disappear if you rush the story: clear each island before you move to the next. Do not leave \"Kingdom Come\" for last, because the achievement may then fail to unlock."},
+      "spoiler": {"fr": "Finis celles de Luigi et de Joey avant « Dernières volontés », et celles de Kenji avant « Waka-Gashira Wipeout! » (nom anglais).", "en": "Finish those from Luigi and Joey before \"Last Requests\", and those from Kenji before \"Waka-Gashira Wipeout!\"."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-3/achievements"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/grand-theft-auto-iii-trophy-guide/"},
+        {"name": "Novice Gamer Guides", "url": "https://novicegamerguides.com/guides/grand-theft-auto-iii-definitive-edition-how-to-unlock-all-achievements/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/100%25_Completion_in_GTA_III"}
+      ]
+    },
+    {
+      "achievement": "ACH29",
+      "tip": {"fr": "N'utilise aucun code de triche sur cette partie : ils bloquent les succès dans cette version. Garde une sauvegarde à part si tu veux t'amuser avec.", "en": "Use no cheat codes on this save: they block achievements in this version. Keep a separate save if you want to play with them."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-3/achievements"},
+        {"name": "Novice Gamer Guides", "url": "https://novicegamerguides.com/guides/grand-theft-auto-iii-definitive-edition-how-to-unlock-all-achievements/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/grand-theft-auto-the-trilogy-the-definitive-edition-guide-best-tips-and-tricks-to-keep-in-mind"}
+      ]
+    }
+  ]
+}

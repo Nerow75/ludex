@@ -1,7 +1,7 @@
 {
   "appid": 271590,
   "game": "Grand Theft Auto V",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "ACH00": {"fr": "Bienvenue à Los Santos", "en": "Welcome to Los Santos"},
     "ACH01": {"fr": "Amitié ressuscitée", "en": "A Friendship Resurrected"},
@@ -26,6 +26,101 @@
   },
   "tips": [
     {
+      "achievement": "ACH00",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater. Il tombe dès la première mission après le prologue.", "en": "Automatic during the story, and you cannot miss it. It comes with the first mission after the prologue."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-5/achievements"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-5/100-percent-walkthrough/achievements/"}
+      ]
+    },
+    {
+      "achievement": "ACH01",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, and you cannot miss it."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-5/achievements"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-5/100-percent-walkthrough/achievements/"}
+      ]
+    },
+    {
+      "achievement": "ACH02",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, and you cannot miss it."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-5/achievements"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-5/100-percent-walkthrough/achievements/"}
+      ]
+    },
+    {
+      "achievement": "ACH03",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, and you cannot miss it."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-5/achievements"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-5/100-percent-walkthrough/achievements/"}
+      ]
+    },
+    {
+      "achievement": "ACH04",
+      "tip": {"fr": "Automatique à la fin de l'histoire, impossible à rater. Fais une sauvegarde à part juste avant la dernière mission.", "en": "Automatic at the end of the story, and you cannot miss it. Make a separate save right before the last mission."},
+      "spoiler": {"fr": "Les trois fins le donnent. Choisis la troisième option, « Deathwish » (nom anglais) : Michael, Franklin et Trevor restent tous jouables, et les succès qui manquent aussi.", "en": "All three endings give it. Pick the third option, Deathwish: Michael, Franklin and Trevor all stay playable, and so do the achievements you still need."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-5/achievements"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-5/100-percent-walkthrough/endings/"}
+      ]
+    },
+    {
+      "achievement": "ACH05",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater. C'est le premier gros braquage.", "en": "Automatic during the story, and you cannot miss it. It is the first big heist."},
+      "spoiler": {"fr": "Les deux approches proposées le donnent.", "en": "Either of the two approaches gives it."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-5/achievements"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-5/100-percent-walkthrough/achievements/"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-5/heists"}
+      ]
+    },
+    {
+      "achievement": "ACH06",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, and you cannot miss it."},
+      "spoiler": {"fr": "Les deux approches proposées le donnent.", "en": "Either of the two approaches gives it."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-5/achievements"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-5/100-percent-walkthrough/achievements/"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-5/heists"}
+      ]
+    },
+    {
+      "achievement": "ACH42",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, and you cannot miss it."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-5/achievements"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-5/100-percent-walkthrough/achievements/"}
+      ]
+    },
+    {
+      "achievement": "ACH07",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, and you cannot miss it."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-5/achievements"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-5/100-percent-walkthrough/achievements/"}
+      ]
+    },
+    {
+      "achievement": "ACH08",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, and you cannot miss it."},
+      "spoiler": {"fr": "Les deux approches proposées le donnent.", "en": "Either of the two approaches gives it."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-5/achievements"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-5/100-percent-walkthrough/achievements/"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-5/heists"}
+      ]
+    },
+    {
+      "achievement": "ACH09",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater. C'est le dernier braquage.", "en": "Automatic during the story, and you cannot miss it. It is the last heist."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-5/achievements"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-5/100-percent-walkthrough/achievements/"}
+      ]
+    },
+    {
       "achievement": "ACH10",
       "tip": {"fr": "Chaque mission se rejoue autant de fois que tu veux : inutile de viser l'or dès le premier passage. Finis l'histoire, puis reviens chercher les objectifs manquants.", "en": "You can replay every mission as often as you like, so don't chase gold on the first try. Finish the story, then come back for the objectives you missed."},
       "sources": [
@@ -42,6 +137,15 @@
       ]
     },
     {
+      "achievement": "ACH50",
+      "tip": {"fr": "Survole toute la carte en hélicoptère : ce que tu survoles se révèle. La mer visible autour de l'île compte aussi, alors fais le tour des côtes.", "en": "Fly over the whole map in a helicopter: what you fly over gets revealed. The sea shown around the land counts too, so go around the coast."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-5/achievements"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-5/100-percent-walkthrough/achievements/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/San_Andreas_Sightseer"}
+      ]
+    },
+    {
       "achievement": "ACH12",
       "tip": {"fr": "Seul Franklin peut acheter cette compagnie, pour 200 000 $.", "en": "Only Franklin can buy this company, for $200,000."},
       "sources": [
@@ -55,6 +159,15 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/11/guide_grand_theft_auto_v_ps4_trophy_guide_and_road_map"},
         {"name": "Player Assist", "url": "https://playerassist.com/gta-5-purchasable-properties-list/"}
+      ]
+    },
+    {
+      "achievement": "ACH14",
+      "tip": {"fr": "Une seule médaille d'or par type d'activité suffit : stand de tir, école de pilotage, triathlon et chaque sorte de course. Choisis l'épreuve la plus facile de chacune.", "en": "One gold medal per type of activity is enough: shooting range, flight school, triathlon and each kind of race. Pick the easiest event in each."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-5/achievements"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-5/100-percent-walkthrough/hobbies-and-pastimes/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Multi-Disciplined"}
       ]
     },
     {
@@ -116,6 +229,16 @@
       ]
     },
     {
+      "achievement": "ACH22",
+      "tip": {"fr": "Prends un bateau, va très loin des côtes, saute à l'eau et attends.", "en": "Take a boat, go very far from the coast, jump into the water and wait."},
+      "spoiler": {"fr": "Un requin finit par venir, et il doit tuer ton personnage.", "en": "A shark eventually comes, and it has to kill your character."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-5/achievements"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-5/100-percent-walkthrough/achievements/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Out_of_Your_Depth"}
+      ]
+    },
+    {
       "achievement": "ACH23",
       "missable": true,
       "tip": {"fr": "Avec Trevor, prends en stop une personne qui demande à être conduite quelque part, et emmène-la au camp de la secte plutôt qu'à sa destination. Les occasions sont limitées : saisis la première.", "en": "As Trevor, pick up someone who asks for a ride, and take them to the cult's camp instead of their destination. Chances are limited, so take the first one."},
@@ -142,6 +265,15 @@
       ]
     },
     {
+      "achievement": "ACH26",
+      "tip": {"fr": "Prends un pistolet, c'est le moins cher. À l'Ammu-Nation, achète tous ses accessoires, plus une teinte.", "en": "Take a pistol, the cheapest choice. At Ammu-Nation, buy every attachment for it, plus a tint."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-5/achievements"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-5/100-percent-walkthrough/achievements/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Pimp_My_Sidearm"}
+      ]
+    },
+    {
       "achievement": "ACH27",
       "missable": true,
       "tip": {"fr": "Ces contrats sont pour Trevor et arrivent par courriel. Utilise le pistolet paralysant : la cible se rend sans mourir. Sauvegarde avant.", "en": "These contracts are for Trevor and come by email. Use the stun gun: the target gives up without dying. Save first."},
@@ -165,6 +297,99 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/11/guide_grand_theft_auto_v_ps4_trophy_guide_and_road_map"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/grand-theft-auto-5-mega-guide-cheat-codes-special-abilities-map-locations-and-more"}
+      ]
+    },
+    {
+      "achievement": "ACH30",
+      "tip": {"fr": "Automatique : il tombe à la fin de l'introduction, la première fois que tu lances GTA Online.", "en": "Automatic: it comes at the end of the introduction, the first time you start GTA Online."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-5/achievements"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-5/100-percent-walkthrough/achievements/"}
+      ]
+    },
+    {
+      "achievement": "ACH35",
+      "tip": {"fr": "Les cinq victoires doivent se faire avec ta propre voiture, modifiée au garage, et non avec une voiture prêtée par la course.", "en": "The five wins must come with your own car, modified at a garage, not with one lent by the race."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-5/achievements"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-5/100-percent-walkthrough/achievements/"}
+      ]
+    },
+    {
+      "achievement": "ACH49",
+      "tip": {"fr": "Il faut avoir les trois en même temps : un appartement, un garage et une voiture assurée.", "en": "You need all three at the same time: an apartment, a garage and an insured car."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-5/achievements"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-5/100-percent-walkthrough/achievements/"}
+      ]
+    },
+    {
+      "achievement": "ACH51",
+      "tip": {"fr": "Les 15 heures s'additionnent entre les trois personnages, et le temps passé dans GTA Online compte aussi. Passe en vue à la première personne pour les longs trajets.", "en": "The 15 hours add up across the three characters, and time spent in GTA Online counts too. Switch to first person for long drives."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-5/achievements"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-5/100-percent-walkthrough/achievements/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/A_New_Perspective"}
+      ]
+    },
+    {
+      "achievement": "ACHH11",
+      "tip": {"fr": "Le plus rapide est d'entrer cinq fois en mode Réalisateur, sans rien filmer. Lance-le à pied, hors mission et sans étoile, depuis le menu d'interaction ou le contact « Acting Up » (nom anglais).", "en": "The fastest way is to enter Director Mode five times, without filming anything. Start it on foot, outside missions and with no wanted star, from the interaction menu or the Acting Up contact."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-5/achievements"},
+        {"name": "GTA Boom", "url": "https://www.gtaboom.com/gta-5-director-mode-complete-guide-8666"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Vinewood_Visionary"}
+      ]
+    },
+    {
+      "achievement": "ACHR2",
+      "tip": {"fr": "Entrer dix fois en mode Réalisateur suffit, sans monter de vidéo. Lance-le à pied, hors mission et sans étoile, depuis le menu d'interaction.", "en": "Entering Director Mode ten times is enough, with no video to edit. Start it on foot, outside missions and with no wanted star, from the interaction menu."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-5/achievements"},
+        {"name": "GTA Boom", "url": "https://www.gtaboom.com/gta-5-director-mode-complete-guide-8666"}
+      ]
+    },
+    {
+      "achievement": "ACHR4",
+      "tip": {"fr": "Ouvre le mode Réalisateur depuis le menu d'interaction, à pied et sans étoile, puis choisis un acteur que tu as débloqué en jouant l'histoire.", "en": "Open Director Mode from the interaction menu, on foot and with no wanted star, then pick an actor you unlocked by playing the story."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-5/achievements"},
+        {"name": "GTA Boom", "url": "https://www.gtaboom.com/gta-5-director-mode-complete-guide-8666"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/First_Time_Director"}
+      ]
+    },
+    {
+      "achievement": "ACHR5",
+      "tip": {"fr": "Mange un plant de peyotl en mode Histoire : l'animal que tu deviens se débloque comme acteur. Choisis-le ensuite en mode Réalisateur. Les animaux marins n'y sont pas.", "en": "Eat a peyote plant in Story Mode: the animal you become is unlocked as an actor. Then pick it in Director Mode. Sea animals are not available there."},
+      "sources": [
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Animal_Lover"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-5/100-percent-walkthrough/peyote-plants/"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-5/animals"}
+      ]
+    },
+    {
+      "achievement": "ACHR8",
+      "tip": {"fr": "Il y a 27 lieux. En mode Réalisateur, ouvre le menu d'interaction, choisis un lieu, téléporte-toi, et recommence jusqu'au bout de la liste.", "en": "There are 27 locations. In Director Mode, open the interaction menu, pick a location, teleport there, and repeat down the whole list."},
+      "sources": [
+        {"name": "GTA Boom", "url": "https://www.gtaboom.com/gta-5-director-mode-complete-guide-8666"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Location_Scout"}
+      ]
+    },
+    {
+      "achievement": "ACHR9",
+      "tip": {"fr": "Choisis la catégorie des personnages en ligne parmi les acteurs du mode Réalisateur. Il faut donc avoir créé un personnage dans GTA Online.", "en": "Choose the online characters category among the Director Mode actors. So you need to have created a GTA Online character."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-5/achievements"},
+        {"name": "GTA Boom", "url": "https://www.gtaboom.com/gta-5-director-mode-complete-guide-8666"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Method_Actor"}
+      ]
+    },
+    {
+      "achievement": "ACHR10",
+      "tip": {"fr": "Trouve et mange les 27 plants de peyotl du mode Histoire. Chaque plant te change en animal et le débloque. Ils ne comptent pas pour les 100 %.", "en": "Find and eat the 27 peyote plants in Story Mode. Each plant turns you into an animal and unlocks it. They do not count toward 100%."},
+      "sources": [
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Cryptozoologist"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-5/100-percent-walkthrough/peyote-plants/"}
       ]
     }
   ]
