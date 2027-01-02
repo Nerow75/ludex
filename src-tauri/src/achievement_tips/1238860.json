@@ -1,0 +1,90 @@
+{
+  "appid": 1238860,
+  "game": "Battlefield 4",
+  "checked": "2027-01-02",
+  "hidden": {
+    "Achievement_GOSCC_65": {"fr": "De sang-froid", "en": "Cold Blooded"}
+  },
+  "tips": [
+    {
+      "achievement": "Achievement_GOSCC_11",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/11/01/battlefield-4-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Battlefield-4/Chapter-4-Singapore.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_12",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/11/01/battlefield-4-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Battlefield-4/Chapter-2-Shanghai.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_13",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/11/01/battlefield-4-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Battlefield-4/Chapter-3-South-China-Sea.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_14",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/11/01/battlefield-4-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Battlefield-4/Chapter-5-Kunlun-Mountains.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_15",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/11/01/battlefield-4-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Battlefield-4/Chapter-7-Suez.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_16",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/11/01/battlefield-4-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Battlefield-4/Chapter-1-Baku.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_17",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/11/01/battlefield-4-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Battlefield-4/Chapter-6-Tashgar.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_28",
+      "tip": {"fr": "Le C4 se prend dans une caisse d'équipement, plus loin dans la mission. Lance-le sur des groupes : tu en as peu. En facile, tu peux courir le poser aux pieds des ennemis.", "en": "C4 comes from a gear crate, further into the mission. Throw it at groups: you do not have much. On Easy, you can run up and drop it at enemies' feet."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/11/01/battlefield-4-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Battlefield-4/Chapter-1-Baku.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_31",
+      "tip": {"fr": "Prends le lance-roquettes dans une caisse d'équipement. Viser les véhicules compte aussi : leurs passagers meurent avec.", "en": "Take the rocket launcher from a gear crate. Aiming at vehicles counts too: their passengers die with them."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/11/01/battlefield-4-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Battlefield-4/Chapter-4-Singapore.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_33",
+      "tip": {"fr": "On te donne cette arme au début de la mission, dans la cellule. Élimine cinq ennemis au corps à corps avec elle pendant l'évasion, sans te presser.", "en": "You are given this weapon at the start of the mission, in the cell. Take out five enemies with it in close combat during the escape, without rushing."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/11/01/battlefield-4-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Battlefield-4/Chapter-5-Kunlun-Mountains.htm"}
+      ]
+    }
+  ]
+}

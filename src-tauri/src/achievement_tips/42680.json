@@ -1,0 +1,204 @@
+{
+  "appid": 42680,
+  "game": "Call of Duty: Modern Warfare 3",
+  "checked": "2027-01-02",
+  "hidden": {
+    "FLIGHT_ATTENDANT": {"fr": "Personnel de bord", "en": "Flight Attendant"},
+    "SHOTGUN_DIPLOMACY": {"fr": "Diplomatie explosive", "en": "Shotgun Diplomacy"},
+    "NOT_ON_MY_WATCH": {"fr": "Pas sur ma montre", "en": "Not on My Watch"},
+    "SKILLED_NEGOTIATOR": {"fr": "Négociateur confirmé", "en": "Skilled Negotiator"},
+    "SLIPPERY_SLOPE": {"fr": "Terrain glissant", "en": "Slippery Slope"},
+    "A_BAKERS_DOZEN": {"fr": "Treize à la douzaine", "en": "A Baker's Dozen"},
+    "ICE_IN_YOUR_VEINS": {"fr": "Sang-froid", "en": "Ice in Your Veins"},
+    "DONT_TREAD_ON_ME": {"fr": "Ne me marche pas dessus", "en": "Don't Tread on Me"},
+    "HIGH_ROLLER": {"fr": "Flambeur", "en": "High Roller"},
+    "NOT_A_SCRATCH": {"fr": "Pas une égratignure", "en": "Not a Scratch"},
+    "ONE_FOUR_ONE": {"fr": "Un-Quatre-Un", "en": "One-Four-One"},
+    "HELIPOCALYPSE_NOW": {"fr": "Hélipocalypse", "en": "Helipocalypse"},
+    "EMPRESSIVE": {"fr": "IEMpressionnant…", "en": "EMPressive…"},
+    "STAY_FROSTY": {"fr": "Froid polaire", "en": "Stay Frosty"},
+    "SUB_ZERO": {"fr": "Glacé jusqu'aux os", "en": "Sub Zero"},
+    "DR0N3D": {"fr": "Brise-glace", "en": "dr0n3d"},
+    "APEX": {"fr": "Sommet", "en": "Apex"},
+    "PINNACLE": {"fr": "Apogée", "en": "Pinnacle"},
+    "FLYSWATTER": {"fr": "Tapette à mouches", "en": "Flyswatter"},
+    "TO_JUGGER_OR_TO_JUGGER_NAUT": {"fr": "Histoire de Mastodonte", "en": "To Jugger or to Jugger-Naut"},
+    "HANDLE_WITH_CARE": {"fr": "Contenu fragile", "en": "Handle with Care"},
+    "DELIVER_THIS": {"fr": "Livraison express", "en": "Deliver This"},
+    "DISCRIMINATING_BUYER": {"fr": "Consommateur averti", "en": "Discriminating Buyer"},
+    "UNTOUCHABLE": {"fr": "Intouchable", "en": "Untouchable"},
+    "SIEGE": {"fr": "Siège", "en": "Siege"},
+    "LIGHTS_OUT": {"fr": "Couvre-feu", "en": "Lights Out"},
+    "DEER_IN_THE_HEADLIGHTS": {"fr": "Sous les projecteurs", "en": "Deer in the Headlights"}
+  },
+  "tips": [
+    {
+      "achievement": "TOO_BIG_TO_FAIL",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/11/17/call-of-duty-modern-warfare-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Modern-Warfare-3/Mission-1-Black-Tuesday.htm"}
+      ]
+    },
+    {
+      "achievement": "WET_WORK",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/11/17/call-of-duty-modern-warfare-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Modern-Warfare-3/Mission-2-Hunter-Killer.htm"}
+      ]
+    },
+    {
+      "achievement": "CARPE_DIEM",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/11/17/call-of-duty-modern-warfare-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Modern-Warfare-3/Mission-3-Persona-Non-Grata.htm"}
+      ]
+    },
+    {
+      "achievement": "FREQUENT_FLIER",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/11/17/call-of-duty-modern-warfare-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Modern-Warfare-3/Mission-4-Turbulence.htm"}
+      ]
+    },
+    {
+      "achievement": "UP_TO_NO_GOOD",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/11/17/call-of-duty-modern-warfare-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Modern-Warfare-3/Mission-5.htm"}
+      ]
+    },
+    {
+      "achievement": "ONE_WAY_TICKET",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/11/17/call-of-duty-modern-warfare-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Modern-Warfare-3/Mission-6-Back-on-the-grid.htm"}
+      ]
+    },
+    {
+      "achievement": "WELCOME_TO_WW3",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/11/17/call-of-duty-modern-warfare-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Modern-Warfare-3/Mission-7-Goalpost.htm"}
+      ]
+    },
+    {
+      "achievement": "SANDSTORM",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/11/17/call-of-duty-modern-warfare-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Modern-Warfare-3/Mission-8-Return-to-Sender.htm"}
+      ]
+    },
+    {
+      "achievement": "BACK_SEAT_DRIVER",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/11/17/call-of-duty-modern-warfare-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Modern-Warfare-3/Mission-9-Bag-and-Drag.htm"}
+      ]
+    },
+    {
+      "achievement": "WELL_ALWAYS_HAVE_PARIS",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/11/17/call-of-duty-modern-warfare-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Modern-Warfare-3/Mission-10-Iron-lady.htm"}
+      ]
+    },
+    {
+      "achievement": "VIVE_LA_REVOLUTION",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/11/17/call-of-duty-modern-warfare-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Modern-Warfare-3/Mission-11-Eye-of-the-Storm.htm"}
+      ]
+    },
+    {
+      "achievement": "REQUIEM",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/11/17/call-of-duty-modern-warfare-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Modern-Warfare-3/Mission-12-Blood-Brothers.htm"}
+      ]
+    },
+    {
+      "achievement": "STORM_THE_CASTLE",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/11/17/call-of-duty-modern-warfare-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Modern-Warfare-3/Mission-13-Stronghold.htm"}
+      ]
+    },
+    {
+      "achievement": "BAD_FIRST_DATE",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/11/17/call-of-duty-modern-warfare-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Modern-Warfare-3/Mission-14-Scorched-Earth.htm"}
+      ]
+    },
+    {
+      "achievement": "DIAMOND_IN_THE_ROUGH",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/11/17/call-of-duty-modern-warfare-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Modern-Warfare-3/Mission-15-Down-the-rabbit-hole.htm"}
+      ]
+    },
+    {
+      "achievement": "WHO_DARES_WINS",
+      "tip": {"fr": "Automatique à la fin de la dernière mission, dans n'importe quelle difficulté.", "en": "Automatic at the end of the last mission, on any difficulty."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/11/17/call-of-duty-modern-warfare-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Modern-Warfare-3/Mission-16-Dust-to-Dust.htm"}
+      ]
+    },
+    {
+      "achievement": "STRIKE",
+      "tip": {"fr": "Au tout début de « Persona non grata », va sur le balcon et lance une grenade dans la cour quand les ennemis s'y regroupent. Si tu rates, recharge le point de contrôle.", "en": "At the very start of \"Persona Non Grata\", go to the balcony and throw a grenade into the courtyard when enemies gather there. If you miss, reload the checkpoint."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/11/17/call-of-duty-modern-warfare-3-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Modern-Warfare-3/Mission-3-Persona-Non-Grata.htm"}
+      ]
+    },
+    {
+      "achievement": "WHAT_GOES_UP",
+      "tip": {"fr": "C'est quand tu pilotes le petit engin armé, après la cache d'armes. Garde toutes ses grenades pour les hélicoptères et tue les soldats à la mitrailleuse.", "en": "It is when you drive the small armed robot, after the weapons cache. Save all its grenades for the choppers and kill soldiers with the machine gun."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/11/17/call-of-duty-modern-warfare-3-trophy-guide/2"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Modern-Warfare-3/Mission-3-Persona-Non-Grata.htm"}
+      ]
+    },
+    {
+      "achievement": "DANGER_CLOSE",
+      "tip": {"fr": "Dans les rues, tu reçois des grenades fumigènes qui appellent un appui aérien. Lances-en une juste sous un hélicoptère qui dépose des soldats, puis mets-toi à l'abri.", "en": "In the streets, you get smoke grenades that call in air support. Throw one right under a chopper that is dropping soldiers off, then take cover."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/11/17/call-of-duty-modern-warfare-3-trophy-guide/2"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Modern-Warfare-3/Mission-9-Bag-and-Drag.htm"}
+      ]
+    },
+    {
+      "achievement": "MENAGE_A_TROIS",
+      "tip": {"fr": "C'est quand tu es aux commandes de l'AC-130. Choisis le canon de 105 mm, attends que trois chars soient serrés les uns contre les autres et tire au milieu.", "en": "It is when you control the AC-130. Pick the 105mm gun, wait until three tanks are close together and fire in the middle."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/11/17/call-of-duty-modern-warfare-3-trophy-guide/2"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Modern-Warfare-3/Mission-10-Iron-lady.htm"}
+      ]
+    },
+    {
+      "achievement": "NEIN",
+      "tip": {"fr": "Sur le toit, quand tu protèges l'équipe de l'immeuble d'en face, marque des groupes de soldats pour les avions. Fais-le avant de détruire les chars, car la scène s'arrête là.", "en": "On the roof, when you protect the team in the building opposite, mark groups of soldiers for the planes. Do it before destroying the tanks, because the sequence ends there."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/11/17/call-of-duty-modern-warfare-3-trophy-guide/2"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Modern-Warfare-3/Mission-14-Scorched-Earth.htm"}
+      ]
+    }
+  ]
+}

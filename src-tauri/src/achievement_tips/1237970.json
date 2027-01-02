@@ -1,0 +1,327 @@
+{
+  "appid": 1237970,
+  "game": "Titanfall 2",
+  "checked": "2027-01-02",
+  "hidden": {
+    "Achievement_GOSCC_3": {"fr": "Diplômé", "en": "The Graduate"},
+    "Achievement_GOSCC_4": {"fr": "BT Prime", "en": "BT Prime"},
+    "Achievement_GOSCC_5": {"fr": "Règlement de compte", "en": "Hot Mess"},
+    "Achievement_GOSCC_6": {"fr": "Vitalité", "en": "Close Shave"},
+    "Achievement_GOSCC_7": {"fr": "Raccourci", "en": "Some Shortcut!"},
+    "Achievement_GOSCC_8": {"fr": "Murs porteurs", "en": "Incepted"},
+    "Achievement_GOSCC_9": {"fr": "Les dommages du dôme", "en": "I'm Not Locked in Here With You"},
+    "Achievement_GOSCC_10": {"fr": "Enterrer la Ash de guerre", "en": "Dust to Dust"},
+    "Achievement_GOSCC_12": {"fr": "Suivi holographique", "en": "Following the Footsteps"},
+    "Achievement_GOSCC_13": {"fr": "Projet secret", "en": "Secret Plans"},
+    "Achievement_GOSCC_14": {"fr": "Accélérateur nucléaire clandestin", "en": "Unlicensed Nuclear Accelerator"},
+    "Achievement_GOSCC_15": {"fr": "Appel d'urgence", "en": "Calling CQ"},
+    "Achievement_GOSCC_16": {"fr": "Sur orbite", "en": "4 Bars"},
+    "Achievement_GOSCC_17": {"fr": "Tremblement de terre", "en": "See You at the Party"},
+    "Achievement_GOSCC_18": {"fr": "Charmeur de Traqueurs", "en": "Pied Piper"},
+    "Achievement_GOSCC_19": {"fr": "Précieuse cargaison", "en": "Precious Cargo"},
+    "Achievement_GOSCC_20": {"fr": "Antivenin", "en": "Defanged"},
+    "Achievement_GOSCC_21": {"fr": "L'Arche", "en": "The Ark"},
+    "Achievement_GOSCC_22": {"fr": "Largage de Titan", "en": "Titanfall!"},
+    "Achievement_GOSCC_23": {"fr": "Le \"vrai\" parcours de pilote", "en": "The Real Pilot's Gauntlet"},
+    "Achievement_GOSCC_24": {"fr": "Irrécupérable", "en": "No Salvage"}
+  },
+  "tips": [
+    {
+      "achievement": "Achievement_GOSCC_1",
+      "tip": {"fr": "Touche le sol le moins possible : enchaîne course sur les murs, saut et glissade, et tire sans t'arrêter. Recommence le parcours jusqu'à le connaître par cœur, avant de continuer l'histoire.", "en": "Touch the ground as little as possible: chain wall-running, jumping and sliding, and shoot without stopping. Repeat the course until you know it by heart, before going on with the story."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_2",
+      "tip": {"fr": "Touche le sol le moins possible : enchaîne course sur les murs, saut et glissade, et tire sans t'arrêter. Recommence le parcours jusqu'à le connaître par cœur, avant de continuer l'histoire.", "en": "Touch the ground as little as possible: chain wall-running, jumping and sliding, and shoot without stopping. Repeat the course until you know it by heart, before going on with the story."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_3",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_4",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_5",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_6",
+      "tip": {"fr": "Il peut se rater pendant l'histoire, mais pas pour de bon : rejoue la mission depuis le menu, dans une difficulté basse.", "en": "You can miss it during the story, but not for good: replay the mission from the menu, on a low difficulty."},
+      "spoiler": {"fr": "C'est la mission 3. Dès le premier combat, passe devant tes deux alliés pour attirer les tirs et abats vite les Titans ennemis.", "en": "It is mission 3. From the first fight, move ahead of your two allies to draw fire and take down the enemy Titans quickly."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_7",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_8",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_9",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_10",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_12",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_13",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_14",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_15",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_16",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_17",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_18",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_19",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_20",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_21",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_22",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_23",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_24",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_25",
+      "tip": {"fr": "Rejoue la mission 7 : elle enchaîne les combats contre des Titans et tu peux y changer d'équipement depuis le menu. Attends que le bouclier et la vie de la cible soient bas avant de lancer le noyau.", "en": "Replay mission 7: it strings Titan fights together and you can swap loadouts from the menu. Wait until the target's shield and health are low before firing the Core."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_26",
+      "tip": {"fr": "Rejoue la mission 7 : elle enchaîne les combats contre des Titans et tu peux y changer d'équipement depuis le menu. Attends que le bouclier et la vie de la cible soient bas avant de lancer le noyau.", "en": "Replay mission 7: it strings Titan fights together and you can swap loadouts from the menu. Wait until the target's shield and health are low before firing the Core."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_27",
+      "tip": {"fr": "Rejoue la mission 7 : elle enchaîne les combats contre des Titans et tu peux y changer d'équipement depuis le menu. Attends que le bouclier et la vie de la cible soient bas avant de lancer le noyau.", "en": "Replay mission 7: it strings Titan fights together and you can swap loadouts from the menu. Wait until the target's shield and health are low before firing the Core."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_28",
+      "tip": {"fr": "Rejoue la mission 7 : elle enchaîne les combats contre des Titans et tu peux y changer d'équipement depuis le menu. Attends que le bouclier et la vie de la cible soient bas avant de lancer le noyau.", "en": "Replay mission 7: it strings Titan fights together and you can swap loadouts from the menu. Wait until the target's shield and health are low before firing the Core."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_29",
+      "tip": {"fr": "Rejoue la mission 7 : elle enchaîne les combats contre des Titans et tu peux y changer d'équipement depuis le menu. Attends que le bouclier et la vie de la cible soient bas avant de lancer le noyau.", "en": "Replay mission 7: it strings Titan fights together and you can swap loadouts from the menu. Wait until the target's shield and health are low before firing the Core."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_30",
+      "tip": {"fr": "Cet équipement n'arrive que dans la dernière mission : sers-t'en dès que tu l'as.", "en": "This loadout only arrives in the last mission: use it as soon as you have it."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_31",
+      "tip": {"fr": "Rejoue la mission 7 : elle enchaîne les combats contre des Titans et tu peux y changer d'équipement depuis le menu. Attends que le bouclier et la vie de la cible soient bas avant de lancer le noyau.", "en": "Replay mission 7: it strings Titan fights together and you can swap loadouts from the menu. Wait until the target's shield and health are low before firing the Core."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_39",
+      "tip": {"fr": "Active ton camouflage, approche-toi et attaque au corps à corps. Ne tire pas avant : un tir coupe le camouflage.", "en": "Turn on your cloak, get close and use a melee attack. Do not shoot first: firing ends the cloak."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_40",
+      "tip": {"fr": "C'est dans la mission 6, celle de la balise. Tire avec le générateur sur les bornes de charge pour réveiller les Traqueurs en alliés, et cherche-les tous avant d'avancer.", "en": "It is in mission 6, the one with the beacon. Shoot the charging nodes with the Arc Tool to wake the Stalkers up as allies, and look for all of them before moving on."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_43",
+      "tip": {"fr": "Garde cette difficulté pour une deuxième partie, quand tu connais déjà les arènes et la place des ennemis.", "en": "Save this difficulty for a second run, once you already know the arenas and where enemies are."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_44",
+      "tip": {"fr": "Les équipements sont posés sur ton chemin au fil de l'histoire, souvent bien en vue. Ramasse chacun dès que tu le vois.", "en": "Loadouts are left along your way through the story, often in plain sight. Pick each one up as soon as you see it."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80006/article/titanfall-2-how-to-collect-all-of-bts-loadouts-jack-of-all-trades-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_45",
+      "tip": {"fr": "Ce sont des casques de pilote. Rien ne presse : tu peux rejouer chaque mission plus tard, en difficulté basse, pour ramasser ceux qui manquent.", "en": "They are pilot helmets. No rush: you can replay each mission later, on a low difficulty, to pick up the missing ones."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_46",
+      "tip": {"fr": "Ce sont des casques de pilote. Rien ne presse : tu peux rejouer chaque mission plus tard, en difficulté basse, pour ramasser ceux qui manquent.", "en": "They are pilot helmets. No rush: you can replay each mission later, on a low difficulty, to pick up the missing ones."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_47",
+      "tip": {"fr": "Ce sont des casques de pilote. Rien ne presse : tu peux rejouer chaque mission plus tard, en difficulté basse, pour ramasser ceux qui manquent.", "en": "They are pilot helmets. No rush: you can replay each mission later, on a low difficulty, to pick up the missing ones."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/80008/article/titanfall-2-complete-achievements-trophies-guide-100-walkthrough/"},
+        {"name": "VGKami", "url": "https://vgkami.com/titanfall-2-campaign-tips-a-beginners-route-to-faster-safer-piloting/"}
+      ]
+    }
+  ]
+}

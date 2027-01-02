@@ -1,0 +1,197 @@
+{
+  "appid": 42700,
+  "game": "Call of Duty: Black Ops",
+  "checked": "2027-01-02",
+  "hidden": {
+    "SP_ZOM_NODAMAGE": {"fr": "Couteau soignant", "en": "See Me, Stab Me, Heal Me"},
+    "SP_LVL_FRONTEND_CHAIR": {"fr": "Quel est le mot magique?", "en": "Just ask me nicely"},
+    "SP_LVL_FRONTEND_ZORK": {"fr": "Mangé par une grue", "en": "Eaten by a Grue"}
+  },
+  "tips": [
+    {
+      "achievement": "SP_LVL_CUBA_CASTRO_ONESHOT",
+      "tip": {"fr": "C'est dans la première mission, pendant le passage au ralenti : vise la tête. Si tu rates, recharge le point de contrôle.", "en": "It is in the first mission, during the slow-motion part: aim for the head. If you miss, reload the checkpoint."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/13/call-of-duty-black-ops-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Black-Ops/Mission-1-Operation-40.htm"}
+      ]
+    },
+    {
+      "achievement": "SP_WIN_CUBA",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/13/call-of-duty-black-ops-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Black-Ops/Mission-1-Operation-40.htm"}
+      ]
+    },
+    {
+      "achievement": "SP_WIN_VORKUTA",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/13/call-of-duty-black-ops-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Black-Ops/Mission-2-Vorkuta.htm"}
+      ]
+    },
+    {
+      "achievement": "SP_LVL_VORKUTA_SLINGSHOT",
+      "tip": {"fr": "Mission « Vorkouta », sur le toit : le lance-pierre géant a trois cibles à détruire, donc un seul tir pour chacune. Prends le temps de viser.", "en": "In the \"Vorkuta\" mission, on the roof: the giant slingshot has three targets to destroy, so only one shot each. Take your time aiming."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/13/call-of-duty-black-ops-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Black-Ops/Mission-2-Vorkuta.htm"}
+      ]
+    },
+    {
+      "achievement": "SP_WIN_PENTAGON",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/13/call-of-duty-black-ops-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Black-Ops/Mission-3-U.S.D.D-ONE-LONG-CUTSCENE.htm"}
+      ]
+    },
+    {
+      "achievement": "SP_WIN_FLASHPOINT",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/13/call-of-duty-black-ops-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Black-Ops/Misson-4-Executive-Order.htm"}
+      ]
+    },
+    {
+      "achievement": "SP_LVL_KHESANH_MISSILES",
+      "tip": {"fr": "C'est à la fin de la mission « GOS ». Le missile se guide après le tir : suis le char des yeux et corrige sa route jusqu'à l'impact, sans te presser.", "en": "It is at the end of the \"SOG\" mission. You steer the missile after firing: keep the tank in view and correct its path until it hits, without rushing."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/13/call-of-duty-black-ops-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Black-Ops/Mission-5-S.O.G.htm"}
+      ]
+    },
+    {
+      "achievement": "SP_WIN_KHE_SANH",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/13/call-of-duty-black-ops-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Black-Ops/Mission-5-S.O.G.htm"}
+      ]
+    },
+    {
+      "achievement": "SP_WIN_HUE_CITY",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/13/call-of-duty-black-ops-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Black-Ops/Mission-6-The-Defector.htm"}
+      ]
+    },
+    {
+      "achievement": "SP_LVL_HUECITY_AIRSUPPORT",
+      "tip": {"fr": "Mission « Le Transfuge » : dès que tu as la radio, demande un appui aérien sur les groupes d'ennemis, encore et encore, jusqu'à la fin.", "en": "In \"The Defector\": as soon as you have the radio, call air support on groups of enemies, again and again, until the end."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/13/call-of-duty-black-ops-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Black-Ops/Mission-6-The-Defector.htm"}
+      ]
+    },
+    {
+      "achievement": "SP_LVL_HUECITY_DRAGON",
+      "tip": {"fr": "Mission « Le Transfuge » : ces balles sont dans le fusil à pompe que tu as au début. Garde-le pour les couloirs, il y fait des ravages.", "en": "In \"The Defector\": these rounds are in the shotgun you have at the start. Keep it for the hallways, where it does the most damage."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/13/call-of-duty-black-ops-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Black-Ops/Mission-6-The-Defector.htm"}
+      ]
+    },
+    {
+      "achievement": "SP_LVL_CREEK1_DESTROY_MG",
+      "tip": {"fr": "Mission « Victor Charlie », pendant l'attaque du village. Garde des tirs de la Faucheuse pour la mitrailleuse lourde et détruis-la à distance.", "en": "In \"Victor Charlie\", during the attack on the village. Save some Grim Reaper shots for the heavy machine gun and destroy it from a distance."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/13/call-of-duty-black-ops-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Black-Ops/Mission-9-Victor-Charlie.htm"}
+      ]
+    },
+    {
+      "achievement": "SP_WIN_KOWLOON",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/13/call-of-duty-black-ops-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Black-Ops/Mission-7-Numbers.htm"}
+      ]
+    },
+    {
+      "achievement": "SP_LVL_RIVER_TARGETS",
+      "tip": {"fr": "Mission « Site du crash », à bord du bateau : détruis tout ce qui se trouve sur les rives, tours de garde comprises.", "en": "In \"Crash Site\", aboard the boat: destroy everything on the banks, guard towers included."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/13/call-of-duty-black-ops-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Black-Ops/Mission-10-Crash-Site.htm"}
+      ]
+    },
+    {
+      "achievement": "SP_WIN_RIVER",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/13/call-of-duty-black-ops-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Black-Ops/Mission-10-Crash-Site.htm"}
+      ]
+    },
+    {
+      "achievement": "SP_LVL_POW_HIND",
+      "tip": {"fr": "Mission « Vengeance », dans l'hélicoptère : ne touche pas au canon, même contre les autres hélicoptères. Joue-la dans la difficulté la plus basse.", "en": "In \"Payback\", in the helicopter: do not touch the cannon, even against other helicopters. Play it on the lowest difficulty."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/13/call-of-duty-black-ops-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Black-Ops/Mission-12-Payback.htm"}
+      ]
+    },
+    {
+      "achievement": "SP_WIN_FULLAHEAD",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/13/call-of-duty-black-ops-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Black-Ops/Mission-8-Project-Nova.htm"}
+      ]
+    },
+    {
+      "achievement": "SP_LVL_REBIRTH_NOLEAKS",
+      "tip": {"fr": "Mission « Renaissance », après l'accident du véhicule. Avance lentement, reste à couvert et abats les ennemis de loin à travers le gaz.", "en": "In \"Rebirth\", after the vehicle crash. Move slowly, stay in cover and take enemies down from afar through the gas."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/13/call-of-duty-black-ops-trophy-guide/2"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Black-Ops/Mission-13-Rebirth-.htm"}
+      ]
+    },
+    {
+      "achievement": "SP_WIN_INTERROGATION_ESCAPE",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/13/call-of-duty-black-ops-trophy-guide/2"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Black-Ops/Mission-14-Revelations.htm"}
+      ]
+    },
+    {
+      "achievement": "SP_LVL_UNDERWATERBASE_MINI",
+      "tip": {"fr": "Mission « Rédemption » : ramasse le missile Valkyrie, mets-toi à couvert et attends que les deux hélicoptères soient proches l'un de l'autre. Guide le missile entre eux, puis fais-le exploser.", "en": "In \"Redemption\": pick up the Valkyrie missile, take cover and wait until both helicopters are close together. Steer the missile between them, then detonate it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/13/call-of-duty-black-ops-trophy-guide/2"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Black-Ops/Mission-15-Redemption.htm"}
+      ]
+    },
+    {
+      "achievement": "SP_WIN_UNDERWATERBASE",
+      "tip": {"fr": "Automatique à la fin de la dernière mission, dans n'importe quelle difficulté.", "en": "Automatic at the end of the last mission, on any difficulty."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/13/call-of-duty-black-ops-trophy-guide/2"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Black-Ops/Mission-15-Redemption.htm"}
+      ]
+    },
+    {
+      "achievement": "SP_GEN_ROUGH_ECO",
+      "tip": {"fr": "Prends un fusil de précision dans la mission « Nombres » et attends que trois ennemis arrivent l'un derrière l'autre : la balle les traverse.", "en": "Take a sniper rifle in the \"Numbers\" mission and wait for three enemies to come one behind the other: the bullet goes through them."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/13/call-of-duty-black-ops-trophy-guide/2"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Black-Ops/Mission-7-Numbers.htm"}
+      ]
+    },
+    {
+      "achievement": "SP_GEN_CROSSBOW",
+      "tip": {"fr": "La mission « Décret » te donne une arbalète et ses carreaux explosifs : garde-la tant que tu as des munitions. Il y en a aussi dans la mission « ADM ».", "en": "The \"Executive Order\" mission gives you a crossbow with explosive bolts: keep it as long as you have ammo. There are more in the \"WMD\" mission."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/13/call-of-duty-black-ops-trophy-guide/2"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Black-Ops/Misson-4-Executive-Order.htm"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Call-of-Duty-Black-Ops/Mission-11-WMD.htm"}
+      ]
+    }
+  ]
+}

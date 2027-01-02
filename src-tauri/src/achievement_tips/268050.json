@@ -2,31 +2,7 @@
   "appid": 268050,
   "game": "The Evil Within",
   "checked": "2027-01-02",
-  "hidden": {
-    "ach_0": {"fr": "Une arme de choix", "en": "Weapon of Choice"},
-    "ach_1": {"fr": "Raviver la flamme", "en": "Old Flame"},
-    "ach_2": {"fr": "Deux sur deux", "en": "Two on Two"},
-    "ach_3": {"fr": "Qu'y a-t-il dans la boîte ?", "en": "What's in the Box?"},
-    "ach_4": {"fr": "Le premier, pas le dernier", "en": "The First, Not the Last"},
-    "ach_5": {"fr": "Arachnophobie", "en": "Arachnophobia"},
-    "ach_6": {"fr": "Tomber dans l'oubli", "en": "Slither into Oblivion"},
-    "ach_7": {"fr": "Le seul et unique", "en": "One of the Many"},
-    "ach_45": {"fr": "Bon début", "en": "A Different Beginning"},
-    "ach_46": {"fr": "Apparences trompeuses", "en": "Not as it Seems"},
-    "ach_51": {"fr": "Tâtonner dans l'obscurité", "en": "Fumbling in the Dark"},
-    "ach_55": {"fr": "Tout s'effondre", "en": "Things Fall Apart"},
-    "ach_56": {"fr": "Où allons-nous maintenant ?", "en": "Where Do We Go From Here?"},
-    "ach_61": {"fr": "Parent fouineur", "en": "Nosy Parent"},
-    "ach_62": {"fr": "Traitement inhumain", "en": "Cruel and Unusual"},
-    "ach_63": {"fr": "J'ai gagné ma journée", "en": "I Might Close Early"},
-    "ach_64": {"fr": "Massacre à la tronçonneuse", "en": "Krimson Chainsaw Massacre"},
-    "ach_65": {"fr": "Gardien de pièges", "en": "Trapper and Keeper"},
-    "ach_66": {"fr": "Compote de cerveau", "en": "Got to Destroy the Brain"},
-    "ach_67": {"fr": "Violation de domicile", "en": "Home Invasion"},
-    "ach_68": {"fr": "Les outils de l'artisan", "en": "The Craftsman's Tools"},
-    "ach_69": {"fr": "Esquive de compétition", "en": "I've Got Box of Steel"},
-    "ach_70": {"fr": "Bien mérité", "en": "You Had This Coming"}
-  },
+  "hidden": {"ach_0": {"fr": "Une arme de choix", "en": "Weapon of Choice"}, "ach_1": {"fr": "Raviver la flamme", "en": "Old Flame"}, "ach_2": {"fr": "Deux sur deux", "en": "Two on Two"}, "ach_3": {"fr": "Qu'y a-t-il dans la boîte ?", "en": "What's in the Box?"}, "ach_4": {"fr": "Le premier, pas le dernier", "en": "The First, Not the Last"}, "ach_5": {"fr": "Arachnophobie", "en": "Arachnophobia"}, "ach_6": {"fr": "Tomber dans l'oubli", "en": "Slither into Oblivion"}, "ach_7": {"fr": "Le seul et unique", "en": "One of the Many"}, "ach_45": {"fr": "Bon début", "en": "A Different Beginning"}, "ach_46": {"fr": "Apparences trompeuses", "en": "Not as it Seems"}, "ach_51": {"fr": "Tâtonner dans l'obscurité", "en": "Fumbling in the Dark"}, "ach_55": {"fr": "Tout s'effondre", "en": "Things Fall Apart"}, "ach_56": {"fr": "Où allons-nous maintenant ?", "en": "Where Do We Go From Here?"}, "ach_61": {"fr": "Parent fouineur", "en": "Nosy Parent"}, "ach_62": {"fr": "Traitement inhumain", "en": "Cruel and Unusual"}, "ach_63": {"fr": "J'ai gagné ma journée", "en": "I Might Close Early"}, "ach_64": {"fr": "Massacre à la tronçonneuse", "en": "Krimson Chainsaw Massacre"}, "ach_65": {"fr": "Gardien de pièges", "en": "Trapper and Keeper"}, "ach_66": {"fr": "Compote de cerveau", "en": "Got to Destroy the Brain"}, "ach_67": {"fr": "Violation de domicile", "en": "Home Invasion"}, "ach_68": {"fr": "Les outils de l'artisan", "en": "The Craftsman's Tools"}, "ach_69": {"fr": "Esquive de compétition", "en": "I've Got Box of Steel"}, "ach_70": {"fr": "Bien mérité", "en": "You Had This Coming"}},
   "tips": [
     {
       "achievement": "ach_11",
@@ -49,16 +25,7 @@
       "tip": {"fr": "L'arme secrète est le lance-roquettes, donné quand tu termines le jeu. Lance une Nouvelle partie + et tue 10 ennemis avec.", "en": "The secret weapon is the rocket launcher, given when you finish the game. Start a New Game Plus and kill 10 enemies with it."},
       "sources": [
         {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/10/17/the-evil-within-trophy-guide"},
-        {"name": "GamingBolt", "url": "https://gamingbolt.com/the-evil-within-mega-guide-collectibles-cheats-upgrades-infinite-ammo-weapons"},
-        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2014/10/21/evil-within-guide-unlockable-weaponsitemsmodes/"}
-      ]
-    },
-    {
-      "achievement": "ach_28",
-      "tip": {"fr": "Garde-le pour une Nouvelle partie + : tu repars avec tes améliorations et le lance-roquettes. Passe les scènes et cours vers chaque objectif.", "en": "Save it for a New Game Plus: you start with your upgrades and the rocket launcher. Skip the scenes and run to each objective."},
-      "sources": [
-        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/10/17/the-evil-within-trophy-guide"},
-        {"name": "Just Push Start", "url": "https://www.justpushstart.com/blog/2014/10/21/evil-within-guide-unlockable-weaponsitemsmodes/"}
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/the-evil-within-mega-guide-collectibles-cheats-upgrades-infinite-ammo-weapons"}
       ]
     },
     {
