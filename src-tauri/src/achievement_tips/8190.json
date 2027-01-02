@@ -1,0 +1,64 @@
+{
+  "appid": 8190,
+  "game": "Just Cause 2",
+  "checked": "2027-01-02",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "Achievement1",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, can't be missed."},
+      "sources": [
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/just-cause-2/68775-guide-to-trophies-and-achievements/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Just-Cause-2/Agency-Mission-1-Welcome-to-Panau-.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement2",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, can't be missed."},
+      "sources": [
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/just-cause-2/68775-guide-to-trophies-and-achievements/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Just-Cause-2/Agency-Mission-2-Casino-Bust.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement3",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, can't be missed."},
+      "sources": [
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/just-cause-2/68775-guide-to-trophies-and-achievements/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Just-Cause-2/Agency-Mission-3-The-White-Tiger.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement4",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, can't be missed."},
+      "sources": [
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/just-cause-2/68775-guide-to-trophies-and-achievements/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Just-Cause-2/Agency-Mission-4-Mountain-Rescue.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement5",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, can't be missed."},
+      "sources": [
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/just-cause-2/68775-guide-to-trophies-and-achievements/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Just-Cause-2/Agency-Mission-5-Three-Kings-.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement6",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, can't be missed."},
+      "sources": [
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/just-cause-2/68775-guide-to-trophies-and-achievements/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Just-Cause-2/Agency-Mission-6-Into-the-Den.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement7",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, can't be missed."},
+      "sources": [
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/just-cause-2/68775-guide-to-trophies-and-achievements/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Just-Cause-2/Agency-Mission-6-A-Just-Cause.htm"}
+      ]
+    }
+  ]
+}

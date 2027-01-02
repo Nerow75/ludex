@@ -13,6 +13,54 @@
       ]
     },
     {
+      "achievement": "A05",
+      "tip": {"fr": "Il y en a huit : six humains et deux autres. Tu ne peux en emmener que deux à la fois, un humain et un non-humain : recrute, renvoie, puis recrute le suivant.", "en": "There are eight: six humans and two others. You can only bring two at a time, one human and one non-human: recruit, dismiss, then recruit the next."},
+      "spoiler": {"fr": "ED-E : Mojave Express de Primm. Rex : chez The King, à Freeside. Arcade : Old Mormon Fort. Boone : Novac, la nuit dans le dinosaure, puis sa quête. Cass : bar du Mojave Outpost, avec la quête « Heartache by the Number ». Lily : Jacobstown, une fois la quête de Dr. Henry lancée. Raul : enfermé au sommet de Black Mountain. Veronica : 188 Trading Post.", "en": "ED-E: Mojave Express in Primm. Rex: with The King in Freeside. Arcade: Old Mormon Fort. Boone: Novac, in the dinosaur at night, then his quest. Cass: Mojave Outpost bar, with the quest “Heartache by the Number”. Lily: Jacobstown, once Dr. Henry's quest has started. Raul: locked up at the top of Black Mountain. Veronica: 188 Trading Post."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/15/fallout-new-vegas-trophy-guide"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/fallout-new-vegas/103259-companion-guide-boone-and-veronica/"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/fallout-new-vegas/103914-companion-guide-rex-and-ed-e/"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/fallout-new-vegas/106610-companion-guide-arcade-gannon/"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/fallout-new-vegas/107201-companion-guide-raul/"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/fallout-new-vegas/105225-walkthrough-lilys-companion-quest/"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/fallout-new-vegas/93698-walkthrough-heartache-by-the-number/"}
+      ]
+    },
+    {
+      "achievement": "A24",
+      "tip": {"fr": "À Goodsprings, Ringo te donne un jeu de cartes et t'apprend les règles. Pour gagner, amène tes trois pistes entre 21 et 26. Des marchands vendent d'autres cartes, de quoi choisir ton paquet.", "en": "In Goodsprings, Ringo gives you a deck and teaches you the rules. To win, bring your three tracks to between 21 and 26. Merchants sell more cards, so you can choose your deck."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/15/fallout-new-vegas-trophy-guide/2"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/fallout-new-vegas/92859-how-to-play-caravan/"}
+      ]
+    },
+    {
+      "achievement": "A28",
+      "tip": {"fr": "À Goodsprings, Ringo te donne un jeu de cartes et t'apprend les règles. Pour gagner, amène tes trois pistes entre 21 et 26. Des marchands vendent d'autres cartes, de quoi choisir ton paquet.", "en": "In Goodsprings, Ringo gives you a deck and teaches you the rules. To win, bring your three tracks to between 21 and 26. Merchants sell more cards, so you can choose your deck."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/15/fallout-new-vegas-trophy-guide/2"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/fallout-new-vegas/92859-how-to-play-caravan/"}
+      ]
+    },
+    {
+      "achievement": "A29",
+      "tip": {"fr": "Gagne au jeu jusqu'à ce que la maison te refuse l'entrée des tables, et recommence dans les trois casinos du Strip : Tops, Gomorrah et Ultra-Luxe.", "en": "Keep winning until the house bans you from the tables, and do it again in all three casinos on the Strip: The Tops, Gomorrah and the Ultra-Luxe."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/15/fallout-new-vegas-trophy-guide/2"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/fallout-new-vegas/89181-achievements-you-earn-stay-in-fallout-new-vegas/"}
+      ]
+    },
+    {
+      "achievement": "A30",
+      "missable": true,
+      "tip": {"fr": "Active ce mode dès le début, juste après la création du personnage, et ne le coupe jamais, même un instant. Les munitions y ont un poids, les stimpaks soignent peu à peu, et il faut boire, manger et dormir.", "en": "Turn this mode on at the very start, right after creating your character, and never switch it off, even for a moment. Ammo has weight, stimpaks heal over time, and you must drink, eat and sleep."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/15/fallout-new-vegas-trophy-guide/2"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/fallout-new-vegas-hardcore-mode-completion-reward-is"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/fallout-new-vegas/89181-achievements-you-earn-stay-in-fallout-new-vegas/"}
+      ]
+    },
+    {
       "achievement": "A31",
       "tip": {"fr": "Automatique au tout début, impossible à rater : c'est la première quête du jeu.", "en": "Automatic at the very start, cannot be missed: it is the first quest of the game."},
       "sources": [
@@ -68,6 +116,77 @@
       "sources": [
         {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/15/fallout-new-vegas-trophy-guide/3"},
         {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Fallout-New-Vegas/They-Went-That-A-Way.htm"}
+      ]
+    },
+    {
+      "achievement": "A43",
+      "tip": {"fr": "La quête se prend au casino Tops : parle à Tommy Torini, le responsable du spectacle. Il cherche des artistes, à toi de les trouver.", "en": "The quest starts in The Tops casino: talk to Tommy Torini, who runs the show. He needs performers and you have to find them."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/15/fallout-new-vegas-trophy-guide/3"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/fallout-new-vegas/97538-walkthrough-talent-pool/"}
+      ]
+    },
+    {
+      "achievement": "A44",
+      "tip": {"fr": "La quête se prend à Camp Forlorn Hope, auprès du sergent technique Reyes, à la radio.", "en": "The quest starts at Camp Forlorn Hope, with Tech Sergeant Reyes, at the radio."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/15/fallout-new-vegas-trophy-guide/3"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/fallout-new-vegas/97254-walkthrough-return-to-sender/"}
+      ]
+    },
+    {
+      "achievement": "A47",
+      "tip": {"fr": "La quête se prend à Freeside, dans l'école d'imitation des Kings : parle à leur chef, The King.", "en": "The quest starts in Freeside, at the Kings' School of Impersonation: talk to their leader, The King."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/15/fallout-new-vegas-trophy-guide/3"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/fallout-new-vegas/93696-the-g-i-blues-side-quest-in-new-vegas/"}
+      ]
+    },
+    {
+      "achievement": "A48",
+      "tip": {"fr": "La quête se prend devant la centrale Helios One : parle à l'officier qui en garde l'entrée.", "en": "The quest starts outside the Helios One power plant: talk to the officer guarding the entrance."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/15/fallout-new-vegas-trophy-guide/3"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/fallout-new-vegas/101048-walkthrough-that-lucky-old-sun/"}
+      ]
+    },
+    {
+      "achievement": "A49",
+      "tip": {"fr": "La quête se prend à la base aérienne de Nellis, auprès de Pearl, chez les Boomers.", "en": "The quest starts at Nellis Air Force Base, with Pearl, among the Boomers."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/15/fallout-new-vegas-trophy-guide/3"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/fallout-new-vegas/101385-walkthrough-volare/"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/fallout-new-vegas/101381-walkthrough-befriending-the-boomers/"}
+      ]
+    },
+    {
+      "achievement": "A51",
+      "tip": {"fr": "Chacun a sa propre quête et son propre quartier. Parle-leur jusqu'au bout et convaincs-les de te suivre.", "en": "Each one has their own quest and their own district. Talk things through and convince them to join you."},
+      "spoiler": {"fr": "Dog est en cellule au poste de police : il te faut l'enregistrement rangé au sous-sol. Christine est enfermée dans l'auto-doc de la clinique du quartier médical. Dean Domino t'attend dans le quartier résidentiel : assieds-toi à côté et discute.", "en": "Dog is in a cell at the police station: you need the holotape kept in the basement. Christine is locked in the auto-doc of the clinic in the Medical District. Dean Domino waits in the Residential District: sit down next to him and talk."},
+      "sources": [
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Fallout-New-Vegas-Dead-Money/Find-Collar-8-Dog.htm"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Fallout-New-Vegas-Dead-Money/Find-Collar-12-Christine.htm"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Fallout-New-Vegas-Dead-Money/Find-Collar-14-Dean-Domino.htm"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/fallout-new-vegas/112445-dead-money-walkthrough-finding-doggod/"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/fallout-new-vegas/112455-dead-money-walkthrough-finding-christine/"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/fallout-new-vegas/112454-dead-money-walkthrough-finding-dean-domino/"}
+      ]
+    },
+    {
+      "achievement": "A52",
+      "tip": {"fr": "Il t'attend tout au bout de l'extension, dans la chambre forte. Après le face-à-face, fonce vers l'ascenseur : ton collier explose si tu traînes.", "en": "He waits at the very end of the add-on, in the vault. After the showdown, run for the elevator: your collar explodes if you linger."},
+      "spoiler": {"fr": "Sur le terminal de la chambre forte, lis le message pour Vera, mais n'ouvre jamais les comptes personnels de Sinclair : c'est un piège qui t'enferme et finit le jeu.", "en": "On the vault terminal, read the message for Vera, but never open Sinclair's personal accounts: it's a trap that locks you in and ends the game."},
+      "sources": [
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Fallout-New-Vegas-Dead-Money/Heist-of-the-Centuries.htm"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/fallout-new-vegas/118208-dead-money-robbing-the-vault/"}
+      ]
+    },
+    {
+      "achievement": "A53",
+      "tip": {"fr": "Une fois tes trois équipiers à leur poste, monte en haut du clocher de Salida del Sol et sers-toi du panneau. Fais des réserves avant : les rues se remplissent d'ennemis, cours jusqu'au casino.", "en": "Once your three partners are in place, climb to the top of the bell tower in Salida del Sol and use the panel. Stock up first: the streets fill with enemies, so run to the casino."},
+      "sources": [
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Fallout-New-Vegas-Dead-Money/Trigger-the-Gala-Event.htm"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/fallout-new-vegas/112537-dead-money-walkthrough-trigger-the-gala-event/"}
       ]
     }
   ]

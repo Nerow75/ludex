@@ -1,9 +1,142 @@
 {
   "appid": 1328670,
-  "game": "Mass Effect Édition Légendaire",
-  "checked": "2027-01-01",
+  "game": "Mass Effect Legendary Edition",
+  "checked": "2027-01-02",
   "hidden": {},
   "tips": [
+    {
+      "achievement": "Achievement_GOSCC_2",
+      "tip": {"fr": "Un des trois mondes obligatoires de l'histoire, à faire dans l'ordre de ton choix. Il est dans le secteur Attican Beta, système Theseus.", "en": "One of the three mandatory story worlds, in whatever order you like. It's in the Attican Beta cluster, Theseus system."},
+      "sources": [
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Mass-Effect/Feros.htm"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11096-mass-effect-trilogy-romance-guide-all-trilogy-romance-options-for-male-female-shepard"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_3",
+      "tip": {"fr": "Automatique : c'est la toute première mission du jeu.", "en": "Automatic: it's the very first mission of the game."},
+      "sources": [
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Mass-Effect/Prologue-Find-The-Beacon.htm"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11096-mass-effect-trilogy-romance-guide-all-trilogy-romance-options-for-male-female-shepard"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_4",
+      "tip": {"fr": "Mission de l'histoire : elle s'ouvre après les trois mondes principaux, que tu peux faire dans l'ordre de ton choix.", "en": "Story mission: it opens after the three main worlds, which you can do in any order."},
+      "sources": [
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Mass-Effect/Virmire.htm"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11096-mass-effect-trilogy-romance-guide-all-trilogy-romance-options-for-male-female-shepard"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_5",
+      "tip": {"fr": "Un des trois mondes obligatoires de l'histoire, à faire dans l'ordre de ton choix. Il est dans la nébuleuse Horse Head, système Pax.", "en": "One of the three mandatory story worlds, in whatever order you like. It's in the Horse Head Nebula, Pax system."},
+      "sources": [
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Mass-Effect/Noveria.htm"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11096-mass-effect-trilogy-romance-guide-all-trilogy-romance-options-for-male-female-shepard"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_18",
+      "tip": {"fr": "Automatique vers la fin de l'histoire. Parle à ton équipage avant d'y aller : c'est ta dernière chance de conclure une romance.", "en": "Automatic towards the end of the story. Talk to your crew before you go: it's your last chance to seal a romance."},
+      "sources": [
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Mass-Effect/Ilos.htm"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11096-mass-effect-trilogy-romance-guide-all-trilogy-romance-options-for-male-female-shepard"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_26",
+      "tip": {"fr": "Recrute-le sur la Citadelle au début du jeu, puis garde-le dans ton équipe. Attention, tu peux passer à côté de lui.", "en": "Recruit him on the Citadel early in the game, then keep him in your squad. Careful, you can miss him."},
+      "sources": [
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Mass-Effect/Citadel.htm"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/mass-effect-legendary-edition-guide-all-decisions-and-choices-in-mass-effect-1"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_27",
+      "tip": {"fr": "Recrute-le sur la Citadelle au début du jeu, puis garde-le dans ton équipe. Attention, tu peux passer à côté de lui.", "en": "Recruit him on the Citadel early in the game, then keep him in your squad. Careful, you can miss him."},
+      "sources": [
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Mass-Effect/Citadel.htm"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/mass-effect-legendary-edition-guide-all-decisions-and-choices-in-mass-effect-1"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_29",
+      "tip": {"fr": "Recrute-la tôt : tu peux commencer par sa planète parmi les trois mondes de l'histoire. Ensuite, garde-la dans ton équipe de mission en mission.", "en": "Recruit her early: you can start with her planet among the three story worlds. Then keep her in your squad from mission to mission."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11096-mass-effect-trilogy-romance-guide-all-trilogy-romance-options-for-male-female-shepard"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/mass-effect-legendary-edition-guide-all-decisions-and-choices-in-mass-effect-1"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Mass-Effect/Artemis-Tau.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_33",
+      "tip": {"fr": "Va dans le système Knossos du secteur Artémis Tau, sur la planète Therum. Tu peux commencer par elle : c'est une recrue de plus pour la suite.", "en": "Head to the Knossos system in the Artemis Tau cluster, on planet Therum. You can start with this one: that's one more recruit for the rest of the game."},
+      "sources": [
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Mass-Effect/Artemis-Tau.htm"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11096-mass-effect-trilogy-romance-guide-all-trilogy-romance-options-for-male-female-shepard"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_35",
+      "tip": {"fr": "Termine le deuxième jeu, dans n'importe quelle difficulté. Impossible à rater.", "en": "Finish the second game on any difficulty. Can't be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2/2"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/63832-a-guide-to-achievements/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_36",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, can't be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2/2"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/63832-a-guide-to-achievements/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_37",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, can't be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2/2"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/63832-a-guide-to-achievements/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_38",
+      "tip": {"fr": "Automatique pendant l'histoire : la mission arrive quand tu as recruté le premier groupe de coéquipiers.", "en": "Automatic during the story: the mission comes up once you have recruited the first group of squadmates."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/64687-walkthrough-main-quest-horizon/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_39",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, can't be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2/2"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/63832-a-guide-to-achievements/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_40",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, can't be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2/2"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/63832-a-guide-to-achievements/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_41",
+      "tip": {"fr": "Il suffit que Shepard s'en sorte. Mais si tu perds trop de coéquipiers, Shepard peut y rester aussi : prépare la mission comme pour « On abandonne personne ».", "en": "Only Shepard has to make it out. But if you lose too many squadmates, Shepard can die too: prepare as you would for “No One Left Behind”."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2/2"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/118866-surviving-the-suicide-mission/"}
+      ]
+    },
     {
       "achievement": "Achievement_GOSCC_42",
       "missable": true,
@@ -13,6 +146,49 @@
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/227090/article/mass-effect-2-how-to-save-everyone-suicide-mission-guide/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/mass-effect-legendary-edition-save-everyone-suicide-missionn/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/mass-effect-legendary-edition-guide-how-to-get-the-best-overall-ending-and-unlock-all-endings"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_43",
+      "tip": {"fr": "Vers la fin de l'histoire, une machine désactivée arrive à bord de ton vaisseau. Garde-la, ne la vends pas, même si l'offre est belle.", "en": "Towards the end of the story, a deactivated machine is brought aboard your ship. Keep it, don't sell it, however good the offer."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2/2"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-legion-in-mass-effect-2/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/mass-effect-legendary-edition-guide-all-decisions-and-choices-in-mass-effect-2"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_44",
+      "tip": {"fr": "Son dossier fait partie des premiers. Va sur la station Oméga : parle à Aria au club Afterlife, puis engage-toi auprès du recruteur des mercenaires.", "en": "The dossier is one of the first you get. Go to Omega station: talk to Aria in the Afterlife club, then sign up with the mercenary recruiter."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/64136-walkthrough-finding-archangel/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_45",
+      "tip": {"fr": "Son dossier arrive avec le deuxième groupe de recrues, après la défense de la colonie humaine. Tu peux les faire dans l'ordre que tu veux.", "en": "The dossier comes with the second group of recruits, after the defense of the human colony. You can do them in any order."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mass-effect-legendary-edition-probes/"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/64687-walkthrough-main-quest-horizon/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_48",
+      "tip": {"fr": "Terminer la mission ne suffit pas : retourne à bord, descends à la soute et réveille le Krogan dans sa cuve.", "en": "Finishing the mission isn't enough: go back aboard, head down to the cargo hold and wake the krogan in his tank."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/mass-effect-legendary-edition-guide-all-decisions-and-choices-in-mass-effect-2"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_49",
+      "tip": {"fr": "Son dossier fait partie des premiers : il est sur la station Oméga, dans le quartier en quarantaine. Recrute-le tôt, c'est lui qui ouvre le laboratoire d'améliorations.", "en": "The dossier is one of the first you get: he is on Omega station, in the quarantined district. Recruit him early, he opens up the upgrade lab."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2/4"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/64668-walkthrough-recruiting-mordin-the-professor/"}
       ]
     },
     {
@@ -26,11 +202,30 @@
       ]
     },
     {
+      "achievement": "Achievement_GOSCC_52",
+      "tip": {"fr": "Parle-lui entre les missions jusqu'à ce qu'il demande ton aide. Sa mission est une suite de combats en arène : tiens jusqu'au bout et sa loyauté est acquise.", "en": "Talk to him between missions until he asks for your help. His mission is a series of arena fights: hold out to the end and his loyalty is yours."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2/2"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11111-mass-effect-2-loyalty-missions-consequences-how-to-gain-loyalty-resolve-conflicts"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/64742-walkthrough-grunts-loyalty-mission/"}
+      ]
+    },
+    {
       "achievement": "Achievement_GOSCC_53",
       "tip": {"fr": "Cette mission de loyauté peut se rater pour de bon : c'est une filature, alors ne perds jamais ta cible de vue.", "en": "This loyalty mission can be failed for good: it is a tailing job, so never lose sight of your target."},
       "sources": [
         {"name": "GamingBolt", "url": "https://gamingbolt.com/mass-effect-legendary-edition-guide-all-decisions-and-choices-in-mass-effect-2"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/227090/article/mass-effect-2-how-to-save-everyone-suicide-mission-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_54",
+      "tip": {"fr": "Parle-lui entre les missions, puis fais la sienne. Ta décision finale ne change rien à sa loyauté.", "en": "Talk to her between missions, then do hers. Your final decision doesn't change her loyalty."},
+      "spoiler": {"fr": "Une dispute éclate avec Miranda quand les deux sont loyales. Calme-les avec le Charme ou l'Intimidation : prendre parti fait perdre la loyauté de l'autre, récupérable ensuite en privé.", "en": "An argument breaks out with Miranda once both are loyal. Calm them with Charm or Intimidate: taking sides costs you the other's loyalty, which you can win back later in private."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2/2"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11111-mass-effect-2-loyalty-missions-consequences-how-to-gain-loyalty-resolve-conflicts"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/64739-walkthrough-jacks-loyalty-mission/"}
       ]
     },
     {
@@ -43,12 +238,153 @@
       ]
     },
     {
+      "achievement": "Achievement_GOSCC_56",
+      "tip": {"fr": "Parle-lui entre les missions, puis fais la sienne. À la fin, le laisser agir à sa guise donne toujours sa loyauté.", "en": "Talk to him between missions, then do his. At the end, letting him do as he wishes always earns his loyalty."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2/2"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11111-mass-effect-2-loyalty-missions-consequences-how-to-gain-loyalty-resolve-conflicts"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/66589-walkthrough-garrus-loyalty-mission/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_57",
+      "tip": {"fr": "Parle-lui entre les missions, puis fais la sienne. Quelle que soit ta décision à la fin, tu gagnes sa loyauté.", "en": "Talk to him between missions, then do his. Whatever you decide at the end, you earn his loyalty."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2/2"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11111-mass-effect-2-loyalty-missions-consequences-how-to-gain-loyalty-resolve-conflicts"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/64740-walkthrough-jacobs-loyalty-mission/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_58",
+      "tip": {"fr": "Parle-lui entre les missions, puis fais la sienne. Quoi que tu décides pour les données à la fin, tu gagnes sa loyauté.", "en": "Talk to him between missions, then do his. Whatever you decide about the data at the end, you earn his loyalty."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2/2"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11111-mass-effect-2-loyalty-missions-consequences-how-to-gain-loyalty-resolve-conflicts"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/66492-walkthrough-mordins-loyalty-mission/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_59",
+      "tip": {"fr": "Parle-lui entre les missions, puis fais la sienne. Tes choix en route ne changent rien à sa loyauté.", "en": "Talk to her between missions, then do hers. Your choices along the way don't change her loyalty."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2/2"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11111-mass-effect-2-loyalty-missions-consequences-how-to-gain-loyalty-resolve-conflicts"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/65555-walkthrough-mirandas-loyalty-mission/"}
+      ]
+    },
+    {
       "achievement": "Achievement_GOSCC_60",
       "tip": {"fr": "Cette loyauté peut t'échapper même si la mission se termine bien. Ne livre pas la preuve que tu découvres : défends-la par le charme ou l'intimidation.", "en": "This loyalty can slip away even if the mission ends well. Do not hand over the evidence you find: defend her with charm or intimidation."},
       "spoiler": {"fr": "La preuve accuse Rael, le père de Tali. Si tu la montres au procès, Tali est innocentée mais n'est plus loyale.", "en": "The evidence accuses Rael, Tali's father. If you show it at the trial, Tali is cleared but no longer loyal."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/227090/article/mass-effect-2-how-to-save-everyone-suicide-mission-guide/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/mass-effect-legendary-edition-guide-all-decisions-and-choices-in-mass-effect-2"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_61",
+      "tip": {"fr": "C'est la troisième vague de la mission de loyauté du Krogan. Survivre cinq minutes suffit pour la mission, mais pas ici : abats le monstre avant la fin. Il n'a que de l'armure, garde donc tes armes lourdes et l'Incinération.", "en": "It's the third wave of the krogan's loyalty mission. Surviving five minutes is enough for the mission, but not here: kill the beast before time runs out. It only has armor, so save your heavy weapons and Incinerate."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2/3"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/64742-walkthrough-grunts-loyalty-mission/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11111-mass-effect-2-loyalty-missions-consequences-how-to-gain-loyalty-resolve-conflicts"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_63",
+      "tip": {"fr": "C'est le pouvoir Incinération qui compte, pas les munitions incendiaires. L'armure est la barre jaune. Le professeur a ce pouvoir : emmène-le si ta classe ne l'a pas.", "en": "It's the Incinerate power that counts, not incendiary ammo. Armor is the yellow bar. The Professor has this power: bring him along if your class doesn't."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2/3"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/63832-a-guide-to-achievements/"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/retro/walkthroughs/xbox360/games/mass-effect-2/misc/lists/squad-powers/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_64",
+      "tip": {"fr": "Mets le feu à tes ennemis, ou envoie-les tomber de haut avec un pouvoir biotique.", "en": "Set your enemies on fire, or send them falling from a height with a biotic power."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2/3"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/63832-a-guide-to-achievements/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_65",
+      "tip": {"fr": "L'officier de Cerberus qui t'accompagne dès le début a Surcharge et Déchirure : emmène-la. Surcharge pour achever un bouclier, Déchirure pour achever une barrière biotique.", "en": "The Cerberus officer who is with you from the start has both Overload and Warp: bring her along. Overload to finish off a shield, Warp to finish off a biotic barrier."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2/3"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/65061-guide-to-characters-part-2/"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/retro/walkthroughs/xbox360/games/mass-effect-2/misc/lists/squad-powers/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_67",
+      "tip": {"fr": "L'officier de Cerberus qui t'accompagne dès le début a Surcharge et Déchirure : emmène-la. Surcharge pour achever un bouclier, Déchirure pour achever une barrière biotique.", "en": "The Cerberus officer who is with you from the start has both Overload and Warp: bring her along. Overload to finish off a shield, Warp to finish off a biotic barrier."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2/3"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/65061-guide-to-characters-part-2/"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/retro/walkthroughs/xbox360/games/mass-effect-2/misc/lists/squad-powers/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_68",
+      "tip": {"fr": "Scanne les planètes : quand une anomalie est signalée, suis la ligne blanche du scanner, lance une sonde dessus, puis pose-toi et termine la mission.", "en": "Scan planets: when an anomaly is reported, follow the white line on the scanner, launch a probe at it, then land and finish the mission."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2/3"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/63832-a-guide-to-achievements/"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/63274-navigating-and-exploring-the-universe/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_69",
+      "tip": {"fr": "Choisis un secteur, fais le plein au relais, puis passe de système en système et mets-toi en orbite autour de chaque planète, jusqu'à 100 %. Sans carburant, tu brûles tes minerais.", "en": "Pick a cluster, fill up at the relay, then go from system to system and enter orbit around every planet, up to 100%. Without fuel you burn your minerals."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2/4"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/63274-navigating-and-exploring-the-universe/"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/63832-a-guide-to-achievements/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_70",
+      "tip": {"fr": "Scanne les planètes : quand une anomalie est signalée, suis la ligne blanche du scanner, lance une sonde dessus, puis pose-toi et termine la mission.", "en": "Scan planets: when an anomaly is reported, follow the white line on the scanner, launch a probe at it, then land and finish the mission."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2/3"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/63832-a-guide-to-achievements/"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/63274-navigating-and-exploring-the-universe/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_71",
+      "tip": {"fr": "Recrute d'abord le professeur : c'est lui qui ouvre le laboratoire. Ramasse les plans pendant les missions, puis lance n'importe quelle recherche.", "en": "Recruit the Professor first: he opens the laboratory. Pick up plans during missions, then start any research."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2/4"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/64668-walkthrough-recruiting-mordin-the-professor/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_72",
+      "tip": {"fr": "Choisis un type d'arme et tiens-t'y. Les améliorations de dégâts vont jusqu'au niveau 5 : trouve-les en mission ou achète-les, puis fais les recherches au laboratoire.", "en": "Choose one weapon type and stick to it. Damage upgrades go up to level 5: find them in missions or buy them, then research them in the lab."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2/4"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/64435-research-guide-fight-smarter/"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/63832-a-guide-to-achievements/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_73",
+      "tip": {"fr": "Il vient tout seul en jouant : examine ce que tu croises et pose toutes les questions pendant les dialogues.", "en": "It comes on its own as you play: examine what you come across and ask every question in conversations."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2/4"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/63832-a-guide-to-achievements/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_74",
+      "tip": {"fr": "Monte un pouvoir jusqu'au rang 4 : le jeu te propose alors deux évolutions, choisis-en une.", "en": "Raise a power to rank 4: the game then offers two evolutions, pick one."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2/4"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/retro/walkthroughs/xbox360/games/mass-effect-2/misc/lists/powers/"}
       ]
     },
     {
@@ -66,6 +402,66 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/227085/article/mass-effect-3-how-to-get-the-best-ending-war-assets-guide/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/mass-effect-legendary-edition-guide-how-to-get-the-best-overall-ending-and-unlock-all-endings"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_117",
+      "tip": {"fr": "Choisis la difficulté Démentiel au lancement d'une partie et ne la baisse jamais : une seule baisse suffit à tout perdre. Joue à couvert et fais les missions secondaires pour monter en niveau.", "en": "Choose Insanity when you start a game and never lower it: lowering it once is enough to lose it. Stay in cover and do side missions to level up."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2/2"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/63832-a-guide-to-achievements/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mass-effect-legendary-edition-difficulty/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_118",
+      "tip": {"fr": "Choisis la difficulté Démentiel au lancement d'une partie et ne la baisse jamais : une seule baisse suffit à tout perdre. Joue à couvert et fais les missions secondaires pour monter en niveau.", "en": "Choose Insanity when you start a game and never lower it: lowering it once is enough to lose it. Stay in cover and do side missions to level up."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2/2"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/63832-a-guide-to-achievements/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mass-effect-legendary-edition-difficulty/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_119",
+      "tip": {"fr": "Choisis la difficulté Démentiel au lancement d'une partie et ne la baisse jamais : une seule baisse suffit à tout perdre. Joue à couvert et fais les missions secondaires pour monter en niveau.", "en": "Choose Insanity when you start a game and never lower it: lowering it once is enough to lose it. Stay in cover and do side missions to level up."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2/2"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/63832-a-guide-to-achievements/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/mass-effect-legendary-edition-difficulty/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_120",
+      "tip": {"fr": "Parle à tes coéquipiers à bord du vaisseau après chaque mission importante et choisis les réponses tendres. Vise une seule personne : la scène se joue juste avant la dernière grande mission.", "en": "Talk to your squadmates aboard the ship after every major mission and pick the warm answers. Focus on one person: the scene plays just before the last big mission."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11096-mass-effect-trilogy-romance-guide-all-trilogy-romance-options-for-male-female-shepard"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/63882-digital-love-a-guide-to-romance/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2011/01/21/mass-effect-2-trophy-guide-2/3"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_121",
+      "tip": {"fr": "Une romance par jeu suffit, et la même personne peut compter plusieurs fois. Parle souvent à ton équipage entre les missions et n'en courtise qu'une à la fois.", "en": "One romance per game is enough, and the same person can count more than once. Talk to your crew often between missions and court only one person at a time."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11096-mass-effect-trilogy-romance-guide-all-trilogy-romance-options-for-male-female-shepard"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/romance-liara-tsoni-mass-effect-legendary-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_122",
+      "tip": {"fr": "Une romance par jeu suffit, et la même personne peut compter plusieurs fois. Parle souvent à ton équipage entre les missions et n'en courtise qu'une à la fois.", "en": "One romance per game is enough, and the same person can count more than once. Talk to your crew often between missions and court only one person at a time."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11096-mass-effect-trilogy-romance-guide-all-trilogy-romance-options-for-male-female-shepard"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/romance-liara-tsoni-mass-effect-legendary-edition/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_123",
+      "tip": {"fr": "Importe ta sauvegarde d'un jeu à l'autre au lieu de créer un nouveau personnage. Tes choix suivent aussi.", "en": "Import your save from one game to the next instead of creating a new character. Your choices carry over too."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11096-mass-effect-trilogy-romance-guide-all-trilogy-romance-options-for-male-female-shepard"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/mass-effect-2/63832-a-guide-to-achievements/"}
       ]
     }
   ]

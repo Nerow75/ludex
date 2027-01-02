@@ -1,0 +1,128 @@
+{
+  "appid": 35140,
+  "game": "Batman: Arkham Asylum",
+  "checked": "2027-01-02",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_0",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, can't be missed."},
+      "sources": [
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/batman-arkham-asylum/50041-batman-arkham-asylum-achievement-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Batman-Arkham-Asylum/Welcome-to-the-Madhouse....htm"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_1",
+      "tip": {"fr": "Étape de l'histoire. Monte par les conduits et sauve d'abord ceux du haut. Pour ceux du bas, casse les boîtiers électriques au Batarang : la ventilation repart et chasse le gaz.", "en": "Part of the story. Climb up through the vents and save the people on the upper level first. For those below, break the power boxes with a Batarang: the fans start again and clear the gas."},
+      "sources": [
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/batman-arkham-asylum/50041-batman-arkham-asylum-achievement-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Batman-Arkham-Asylum/Welcome-to-the-Madhouse....htm"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_2",
+      "tip": {"fr": "Étape de l'histoire. Pas besoin de le battre : évite-le et tiens bon, il finit par s'écrouler tout seul.", "en": "Part of the story. You don't have to beat him: stay out of reach and hold on, he ends up collapsing by himself."},
+      "sources": [
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/batman-arkham-asylum/50041-batman-arkham-asylum-achievement-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Batman-Arkham-Asylum/Welcome-to-the-Madhouse....htm"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_3",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, can't be missed."},
+      "sources": [
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/batman-arkham-asylum/50041-batman-arkham-asylum-achievement-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Batman-Arkham-Asylum/Saving-Commisoner-Gordon.htm"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_4",
+      "tip": {"fr": "Étape de l'histoire. Élimine les gardes armés un par un, sans bruit, en passant par les gargouilles. Dans une des salles, le gel explosif sur les murs règle l'affaire.", "en": "Part of the story. Take out the armed guards one by one, silently, moving from gargoyle to gargoyle. In one of the rooms, explosive gel on the walls does the job."},
+      "sources": [
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/batman-arkham-asylum/50041-batman-arkham-asylum-achievement-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Batman-Arkham-Asylum/Saving-Commisoner-Gordon.htm"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_5",
+      "tip": {"fr": "Étape de l'histoire. Avance sans te faire voir jusqu'au projecteur, puis sers-t'en contre lui.", "en": "Part of the story. Move forward without being seen until you reach the searchlight, then use it against him."},
+      "sources": [
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/batman-arkham-asylum/50041-batman-arkham-asylum-achievement-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Batman-Arkham-Asylum/Saving-Commisoner-Gordon.htm"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_6",
+      "tip": {"fr": "Étape de l'histoire. Laisse-le se sonner tout seul pendant ses charges, puis va vite lui arracher les tubes qui le renforcent. Recommence jusqu'au bout.", "en": "Part of the story. Let him stun himself when he charges, then quickly pull out the tubes that make him stronger. Repeat until he falls."},
+      "sources": [
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/batman-arkham-asylum/50041-batman-arkham-asylum-achievement-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Batman-Arkham-Asylum/Saving-Commisoner-Gordon.htm"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_7",
+      "tip": {"fr": "Étape de l'histoire. La porte d'entrée ne s'ouvre pas : monte au grappin et passe par la bouche d'aération, au-dessus.", "en": "Part of the story. The front door stays shut: grapple up and go in through the air vent above it."},
+      "sources": [
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/batman-arkham-asylum/50041-batman-arkham-asylum-achievement-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Batman-Arkham-Asylum/Getting-the-Titan-Formula.htm"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_8",
+      "tip": {"fr": "Étape de l'histoire. Même principe que la première fois, avec des ennemis en plus sur le chemin : bats-les et va jusqu'au projecteur.", "en": "Part of the story. Same idea as the first time, with extra enemies on the way: beat them and reach the searchlight."},
+      "sources": [
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/batman-arkham-asylum/50041-batman-arkham-asylum-achievement-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Batman-Arkham-Asylum/Getting-the-Titan-Formula.htm"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_9",
+      "tip": {"fr": "Étape de l'histoire. Ne t'approche pas : un seul Batarang bien visé, de loin, suffit.", "en": "Part of the story. Don't walk up to him: one well-aimed Batarang from a distance is enough."},
+      "sources": [
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/batman-arkham-asylum/50041-batman-arkham-asylum-achievement-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Batman-Arkham-Asylum/Getting-the-Titan-Formula.htm"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_10",
+      "tip": {"fr": "Étape de l'histoire. Le combat juste avant se joue sur des sols électrifiés tour à tour : change de zone dès que le courant arrive, et contre beaucoup.", "en": "Part of the story. The fight right before takes place on floors that are electrified in turn: change area as soon as the current comes, and counter a lot."},
+      "sources": [
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/batman-arkham-asylum/50041-batman-arkham-asylum-achievement-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Batman-Arkham-Asylum/Destroying-the-Titan-Formula.htm"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_11",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, can't be missed."},
+      "sources": [
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/batman-arkham-asylum/50041-batman-arkham-asylum-achievement-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Batman-Arkham-Asylum/Destroying-the-Titan-Formula.htm"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_12",
+      "tip": {"fr": "Étape de l'histoire. Comme les fois précédentes : bats les ennemis sur le chemin et va jusqu'au projecteur.", "en": "Part of the story. Same as before: beat the enemies on the way and reach the searchlight."},
+      "sources": [
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/batman-arkham-asylum/50041-batman-arkham-asylum-achievement-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Batman-Arkham-Asylum/Destroying-the-Titan-Formula.htm"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_13",
+      "tip": {"fr": "Étape de l'histoire. Marche accroupi, sans bruit. S'il te charge, un Batarang le fait tomber.", "en": "Part of the story. Walk crouched and quiet. If he charges at you, a Batarang knocks him down."},
+      "sources": [
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/batman-arkham-asylum/50041-batman-arkham-asylum-achievement-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Batman-Arkham-Asylum/Destroying-the-Titan-Formula.htm"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_14",
+      "tip": {"fr": "Étape de l'histoire. Lance des Batarangs quand la protection s'ouvre, puis pose du gel explosif quand la plante est affaiblie. Il y a deux phases, la seconde avec des hommes de main en plus.", "en": "Part of the story. Throw Batarangs when the shield opens, then spray explosive gel once the plant is weakened. There are two phases, the second one with henchmen added."},
+      "sources": [
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/batman-arkham-asylum/50041-batman-arkham-asylum-achievement-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Batman-Arkham-Asylum/Destroying-the-Titan-Formula.htm"}
+      ]
+    }
+  ]
+}

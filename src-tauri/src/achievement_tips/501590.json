@@ -1,0 +1,52 @@
+{
+  "appid": 501590,
+  "game": "Bulletstorm",
+  "checked": "2027-01-02",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "Major_Malfunction",
+      "tip": {"fr": "Ce sont de petits robots qui se promènent, parfois couchés sur le côté. Les premiers sont dans l'acte 2, chapitre 1. Tire dessus jusqu'à l'explosion, et recule avant.", "en": "They are small robots wandering around, sometimes lying on their side. The first ones are in act 2, chapter 1. Shoot them until they blow up, and step back first."},
+      "sources": [
+        {"name": "TheHDRoom", "url": "https://thehdroom.com/news/bulletstorm-electroflies-and-newsbots-locations-guide-37380/"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/bulletstorm/109412-general-skillshot-walkthrough/"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/bulletstorm/108566-saving-trishka/"}
+      ]
+    },
+    {
+      "achievement": "Total_Malfunction",
+      "tip": {"fr": "Ce sont de petits robots qui se promènent, parfois couchés sur le côté. Les premiers sont dans l'acte 2, chapitre 1. Tire dessus jusqu'à l'explosion, et recule avant.", "en": "They are small robots wandering around, sometimes lying on their side. The first ones are in act 2, chapter 1. Shoot them until they blow up, and step back first."},
+      "sources": [
+        {"name": "TheHDRoom", "url": "https://thehdroom.com/news/bulletstorm-electroflies-and-newsbots-locations-guide-37380/"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/bulletstorm/109412-general-skillshot-walkthrough/"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/bulletstorm/108566-saving-trishka/"}
+      ]
+    },
+    {
+      "achievement": "Insecticide",
+      "tip": {"fr": "Ce sont des nuées bleu vif, faciles à repérer, mais les insectes bougent : tire au coup par coup. Les premières sont dans l'acte 2, chapitre 1. Détruis chaque nuée dès que tu la vois.", "en": "They are bright blue swarms, easy to spot, but the insects move around: fire single shots. The first ones are in act 2, chapter 1. Destroy every swarm as soon as you see it."},
+      "sources": [
+        {"name": "TheHDRoom", "url": "https://thehdroom.com/news/bulletstorm-electroflies-and-newsbots-locations-guide-37380/"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/bulletstorm/109412-general-skillshot-walkthrough/"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/bulletstorm/108566-saving-trishka/"}
+      ]
+    },
+    {
+      "achievement": "Pest_Control",
+      "tip": {"fr": "Ce sont des nuées bleu vif, faciles à repérer, mais les insectes bougent : tire au coup par coup. Les premières sont dans l'acte 2, chapitre 1. Détruis chaque nuée dès que tu la vois.", "en": "They are bright blue swarms, easy to spot, but the insects move around: fire single shots. The first ones are in act 2, chapter 1. Destroy every swarm as soon as you see it."},
+      "sources": [
+        {"name": "TheHDRoom", "url": "https://thehdroom.com/news/bulletstorm-electroflies-and-newsbots-locations-guide-37380/"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/bulletstorm/109412-general-skillshot-walkthrough/"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/bulletstorm/108566-saving-trishka/"}
+      ]
+    },
+    {
+      "achievement": "Fits_Like_a_Glove",
+      "tip": {"fr": "Automatique au début de l'histoire, dans l'acte 1, impossible à rater.", "en": "Automatic early in the story, in act 1, can't be missed."},
+      "sources": [
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Bulletstorm/Chapter-1.htm"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/bulletstorm/108563-the-beginning/"}
+      ]
+    }
+  ]
+}
