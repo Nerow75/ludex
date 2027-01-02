@@ -29,6 +29,34 @@
   },
   "tips": [
     {
+      "achievement": "FRAMED_ACHIEVEMENT",
+      "tip": {"fr": "Un combat facultatif, à chercher dans une mission secondaire. Attends d'avoir l'autorisation de niveau 6.", "en": "An optional fight, to be found in a side mission. Wait until you have level 6 clearance."},
+      "spoiler": {"fr": "Dans le secteur de la recherche, va au laboratoire de synchronicité, puis à la salle du miroir en dessous. Règle les volets des deux côtés comme les écrans le montrent, touche le miroir et affronte ton double.", "en": "In the Research Sector, go to the Synchronicity Lab, then to the mirror room below. Set the shutters on both sides as the monitors show, touch the mirror and face your double."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/control/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/179693/article/control-all-optional-boss-monsters-quest-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "THE_MOLD_ONE_ACHIEVEMENT",
+      "tip": {"fr": "Un combat facultatif et difficile. Garde-le pour la fin du jeu, avec le pouvoir de lévitation.", "en": "An optional and hard fight. Keep it for the end of the game, with the levitation power."},
+      "spoiler": {"fr": "Sous la recherche centrale, le docteur Underhill demande des échantillons de moisissure. Rapporte-les pour être immunisé, puis descends au fond du trou. Vise d'abord les deux tentacules des côtés.", "en": "Under Central Research, Dr. Underhill asks for mold samples. Bring them back to become immune, then go down to the bottom of the pit. Aim for the two side tentacles first."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/control/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/179693/article/control-all-optional-boss-monsters-quest-locations-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/179900/article/control-how-to-unlock-mold-immunity-old-growth-quest-guide/"}
+      ]
+    },
+    {
+      "achievement": "TIME_TO_DIE_ACHIEVEMENT",
+      "tip": {"fr": "Un combat facultatif. Il faut d'abord finir une mission secondaire, et avoir le pouvoir de lévitation.", "en": "An optional fight. You must first finish a side mission, and have the levitation power."},
+      "spoiler": {"fr": "Aide le garde blessé du secteur de confinement, puis retourne au seuil scellé. Ne tire que lorsque la bouche s'ouvre pour lancer des horloges, et débarrasse-toi des ennemis qui apparaissent.", "en": "Help the wounded ranger of the Containment Sector, then return to the sealed threshold. Only shoot when the mouth opens to throw clocks, and get rid of the enemies that appear."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/control/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/179693/article/control-all-optional-boss-monsters-quest-locations-guide/"}
+      ]
+    },
+    {
       "achievement": "HERES_MUD_IN_YOUR_EYE_ACHIEVEMENT",
       "tip": {"fr": "Tire dans son œil et renvoie-lui ses projectiles avec la capacité Lancer. Attention aux trous que ses bras font dans le sol.", "en": "Shoot its eye and throw its projectiles back with the Launch ability. Watch out for the holes its arms make in the floor."},
       "spoiler": {"fr": "Le combat vient d'une quête annexe du secteur de Confinement, autour d'un réfrigérateur.", "en": "The fight comes from a side quest in the Containment Sector, about a refrigerator."},
@@ -116,6 +144,14 @@
       "sources": [
         {"name": "GamingBolt", "url": "https://gamingbolt.com/control-guide-how-to-unlock-and-upgrade-abilities-hra-machine-punch-card-puzzle-solution"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/control-how-to-upgrade-abilities"}
+      ]
+    },
+    {
+      "achievement": "PUPPET_MASTER_ACHIEVEMENT",
+      "tip": {"fr": "Ce pouvoir ne marche que sur un ennemi très affaibli. Baisse sa vie, puis prends son contrôle, dix fois en tout.", "en": "This power only works on a badly weakened enemy. Lower its health, then take control of it, ten times in all."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/control/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/control-guide-how-to-unlock-and-upgrade-abilities-hra-machine-punch-card-puzzle-solution"}
       ]
     },
     {

@@ -1,7 +1,7 @@
 {
   "appid": 2909400,
-  "game": "Final Fantasy VII Rebirth",
-  "checked": "2026-12-27",
+  "game": "FINAL FANTASY VII REBIRTH",
+  "checked": "2027-01-01",
   "hidden": {
     "ACH_01": {"fr": "Un héros déchu", "en": "Never Meet Your Heroes"},
     "ACH_02": {"fr": "Le début d'une nouvelle aventure", "en": "Swampy Situation"},
@@ -38,6 +38,263 @@
     "ACH_55": {"fr": "Mercenaire ultime", "en": "My Job Here Is Done"}
   },
   "tips": [
+    {
+      "achievement": "ACH_01",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_02",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_03",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_04",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_05",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_06",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_07",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_08",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_09",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_10",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_11",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_12",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_13",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_14",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_15",
+      "tip": {"fr": "Automatique dès le premier combat du chapitre 1.", "en": "Automatic with the first fight of chapter 1."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_16",
+      "tip": {"fr": "Équipe la matéria qui analyse les ennemis : elle affiche leur faiblesse. Lance ensuite le sort du bon élément.", "en": "Equip the materia that assesses enemies: it shows their weakness. Then cast the spell of the right element."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_17",
+      "tip": {"fr": "Certains ennemis attrapent un membre du groupe. Prends un autre personnage et frappe cet ennemi jusqu'à ce qu'il lâche prise.", "en": "Some enemies grab a party member. Switch to another character and hit that enemy until it lets go."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_18",
+      "tip": {"fr": "Remplis la barre sous la vie de l'ennemi en attaquant sans relâche. Tu peux le faire dès le chapitre 1.", "en": "Fill the bar under the enemy's health by attacking without pause. You can do it as early as chapter 1."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_19",
+      "tip": {"fr": "Tu l'auras très tôt dans l'histoire, dès que la jauge de transcendance se remplit en combat.", "en": "You will get it very early in the story, as soon as the limit gauge fills up in a fight."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_20",
+      "tip": {"fr": "Une barre d'invocation apparaît parfois à droite de l'écran pendant un combat. Une fois pleine, lance l'invocation.", "en": "A summon bar sometimes appears on the right of the screen during a fight. Once it is full, use the summon."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_21",
+      "tip": {"fr": "En combat, garde la touche de garde appuyée puis choisis une des actions affichées.", "en": "In a fight, hold the guard button and then pick one of the actions shown."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_23",
+      "tip": {"fr": "Les premières quêtes annexes s'ouvrent au chapitre 2. N'importe laquelle suffit.", "en": "The first side quests open in chapter 2. Any one will do."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_24",
+      "tip": {"fr": "Le menu des armes indique comment faire monter chaque compétence. Remplis cette condition en combat jusqu'à ce que la jauge soit pleine.", "en": "The weapon menu shows how to raise each ability. Meet that condition in fights until the gauge is full."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_25",
+      "tip": {"fr": "Cela vient tout seul : tes matérias montent de niveau à chaque combat gagné.", "en": "It comes on its own: your materia level up with each fight you win."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_26",
+      "tip": {"fr": "C'est un jeu de cartes. Bats plusieurs joueurs pour monter de rang.", "en": "It is a card game. Beat several players to rank up."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_27",
+      "tip": {"fr": "Un coffre sur la carte indique ces lieux. Ramasse tout ce qui s'y trouve pour que l'un d'eux compte.", "en": "A chest on the map marks these places. Pick up everything there for one of them to count."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_28",
+      "tip": {"fr": "Suis les bébés chocobos que tu croises : ils mènent à un arrêt cassé. Relève alors le panneau tombé.", "en": "Follow the baby chocobos you meet: they lead to a broken stop. Then put the fallen sign back up."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_29",
+      "tip": {"fr": "Sur ton chocobo, guette le point d'interrogation au-dessus de sa tête. Fais-le flairer, suis la flèche, puis creuse. À faire deux fois.", "en": "On your chocobo, watch for a question mark above its head. Let it sniff, follow the arrow, then dig. Do it twice."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_30",
+      "tip": {"fr": "Cela se passe dans le simulateur de combat de Chadley. Visite d'abord les sanctuaires de la région : ils affaiblissent l'invocation.", "en": "This takes place in Chadley's combat simulator. Visit the region's sanctuaries first: they weaken the summon."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "VGKami", "url": "https://vgkami.com/final-fantasy-vii-rebirth-complete-summons-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_31",
+      "tip": {"fr": "Chaque activité marquée sur la carte du monde ouvert compte. Fais-les en traversant les régions.", "en": "Every activity marked on the open world map counts. Do them as you cross the regions."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_32",
+      "tip": {"fr": "Chaque activité marquée sur la carte du monde ouvert compte. Fais-les en traversant les régions.", "en": "Every activity marked on the open world map counts. Do them as you cross the regions."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_33",
+      "tip": {"fr": "Choisis une seule région et finis toutes ses activités. La carte montre ce qui reste.", "en": "Pick a single region and finish all its activities. The map shows what is left."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
     {
       "achievement": "ACH_34",
       "tip": {"fr": "Quatre activités marquées sur la carte de la région y mènent. Il faut les finir toutes les quatre.", "en": "Four activities marked on the region's map lead to it. You have to finish all four."},
@@ -95,6 +352,22 @@
       ]
     },
     {
+      "achievement": "ACH_41",
+      "tip": {"fr": "Termine l'activité des mogs dans chaque région : c'est elle qui fait monter ton rang.", "en": "Finish the moogle activity in every region: that is what raises your rank."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_42",
+      "tip": {"fr": "Les activités de chaque région donnent des points à dépenser chez Chadley. Change de région dans son menu et achète tout.", "en": "Each region's activities give points to spend with Chadley. Switch regions in his menu and buy everything."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
       "achievement": "ACH_43",
       "tip": {"fr": "Il y a dix groupes à trouver. L'histoire te laisse passer avec moins : cherche-les tous avant de lancer la parade.", "en": "There are ten groups to find. The story lets you go on with fewer: look for all of them before you start the parade."},
       "spoiler": {"fr": "Fouille aussi le bar, les boutiques, les étages de la caserne et le sous-sol de la garnison.", "en": "Search the bar, the shops, the upper floors of the barracks and the garrison basement too."},
@@ -109,6 +382,24 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-how-to-win-the-prize-for-outstanding-performance-in-the-junon-parade"},
         {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15545-final-fantasy-vii-rebirth-parade-formation-guide-best-formation-to-win-the-junon-award-commendation"}
+      ]
+    },
+    {
+      "achievement": "ACH_45",
+      "tip": {"fr": "Cela arrive pendant l'histoire. Gagne des cartes avant, en battant les joueurs que tu croises.", "en": "It comes during the story. Win cards beforehand by beating the players you meet."},
+      "spoiler": {"fr": "C'est au chapitre 5, à bord du bateau. Il y a cinq adversaires, puis une finale.", "en": "It is in chapter 5, aboard the ship. There are five opponents, then a final."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-how-to-win-the-queens-blood-tournament-on-shinra-8"}
+      ]
+    },
+    {
+      "achievement": "ACH_46",
+      "tip": {"fr": "Tout repose sur la précision : il faut presque tout réussir au bon moment.", "en": "It is all about precision: you must time almost everything right."},
+      "spoiler": {"fr": "C'est le spectacle du Gold Saucer, au chapitre 12. Seules les touches à presser comptent.", "en": "It is the show at the Gold Saucer, in chapter 12. Only the button prompts matter."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
       ]
     },
     {
@@ -144,11 +435,71 @@
       ]
     },
     {
+      "achievement": "ACH_51",
+      "tip": {"fr": "Un défi à garder pour la toute fin, une fois les quêtes annexes terminées.", "en": "A challenge to keep for the very end, once side quests are done."},
+      "spoiler": {"fr": "Ce dernier adversaire n'apparaît qu'après la quête qui demande de battre tous les records du Gold Saucer. Elle s'ouvre au chapitre 13.", "en": "This last opponent only appears after the quest that asks you to beat every Gold Saucer record. It opens in chapter 13."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/491863/article/final-fantasy-7-rebirth-how-to-beat-the-ultimate-party-animal-challenge/"}
+      ]
+    },
+    {
+      "achievement": "ACH_52",
+      "tip": {"fr": "Il faut un rang A sur six morceaux. Les partitions sont posées sur les pianos des villes, et chacune se rejoue quand tu veux.", "en": "You need an A rank on six songs. The sheet music lies on the pianos in towns, and each can be replayed at any time."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-all-piano-song-locations-and-how-to-receive-remuneration"}
+      ]
+    },
+    {
+      "achievement": "ACH_53",
+      "tip": {"fr": "Garde ce défi pour la fin du jeu, avec un groupe de haut niveau.", "en": "Keep this challenge for the end of the game, with a high-level party."},
+      "spoiler": {"fr": "C'est l'arène du Gold Saucer. Les combats les plus durs s'ouvrent après l'histoire.", "en": "This is the Gold Saucer arena. The hardest fights open after the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/491863/article/final-fantasy-7-rebirth-how-to-beat-the-ultimate-party-animal-challenge/"}
+      ]
+    },
+    {
+      "achievement": "ACH_54",
+      "tip": {"fr": "Le niveau de tes personnages ne change rien ici. C'est l'équipement de course qui compte.", "en": "Your characters' level changes nothing here. Racing gear is what matters."},
+      "spoiler": {"fr": "Le chocobo jaune du départ est un bon choix. Gagne les courses de chaque rang pour améliorer son équipement, puis vise la Gold Cup.", "en": "The yellow starting chocobo is a good choice. Win the races of each rank to improve its gear, then go for the Gold Cup."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/491587/article/final-fantasy-7-rebirth-how-to-win-the-gold-cup-hall-of-famer-trophy/"}
+      ]
+    },
+    {
+      "achievement": "ACH_55",
+      "tip": {"fr": "Il y en a 36. Aucune ne se rate : tu peux revenir aux anciens chapitres après l'histoire.", "en": "There are 36. None can be missed: you can go back to earlier chapters after the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_56",
+      "tip": {"fr": "Le chapitre 13 donne une matéria qui augmente l'expérience. Équipe-la, puis termine les activités annexes et le mode difficile.", "en": "Chapter 13 gives a materia that raises experience. Equip it, then finish side activities and hard mode."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
       "achievement": "ACH_57",
       "tip": {"fr": "Prends Tifa, la meilleure pour faire monter ce bonus, contre un ennemi solide du simulateur de Chadley.", "en": "Use Tifa, the best at raising this bonus, against a sturdy enemy in Chadley's simulator."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
         {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15546-final-fantasy-vii-rebirth-300-stagger-guide-how-to-unlock-the-staggering-success-trophy"}
+      ]
+    },
+    {
+      "achievement": "ACH_59",
+      "tip": {"fr": "Le mode difficile s'ouvre une fois le jeu terminé. Tu peux le faire chapitre par chapitre.", "en": "Hard mode opens once you have finished the game. You can do it chapter by chapter."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-vii-rebirth/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-rebirth-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "appid": 775500,
-  "game": "Scarlet Nexus",
+  "game": "SCARLET NEXUS",
   "checked": "2027-01-01",
   "hidden": {
     "Trophy_Title_00": {"fr": "Trame de Fils rouges", "en": "Woven Red Threads"},
@@ -19,6 +19,102 @@
   },
   "tips": [
     {
+      "achievement": "Trophy_Title_05",
+      "tip": {"fr": "Il faut finir le jeu deux fois, une par personnage. Ton niveau et tes objets restent avec la nouvelle partie +.", "en": "You must finish the game twice, once per character. Your level and items carry over with New Game +."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/scarlet-nexus/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/scarlet-nexus-guide-10-beginners-tips-and-tricks-to-keep-in-mind"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_06",
+      "tip": {"fr": "Joue l'histoire de Kasane : c'est là que Yuito est ton allié. Ses étapes s'ouvrent entre les chapitres, fais-les dès qu'elles apparaissent.", "en": "Play Kasane's story: that is where Yuito is your ally. His episodes open between chapters, so do them as soon as they appear."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/scarlet-nexus/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/scarlet-nexus-guide-10-beginners-tips-and-tricks-to-keep-in-mind"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_07",
+      "tip": {"fr": "Joue l'histoire de Yuito : c'est là que Kasane est ton alliée. Ses étapes s'ouvrent entre les chapitres, fais-les dès qu'elles apparaissent.", "en": "Play Yuito's story: that is where Kasane is your ally. Her episodes open between chapters, so do them as soon as they appear."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/scarlet-nexus/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/scarlet-nexus-guide-10-beginners-tips-and-tricks-to-keep-in-mind"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_08",
+      "tip": {"fr": "Il faut les deux histoires, celle de Yuito et celle de Kasane. Les étapes s'ouvrent entre les chapitres : passe voir ton allié à chaque pause et offre-lui des cadeaux.", "en": "You need both stories, Yuito's and Kasane's. Episodes open between chapters: visit your ally at every break and give them gifts."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/scarlet-nexus/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/scarlet-nexus-guide-10-beginners-tips-and-tricks-to-keep-in-mind"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/raise-bond-level-scarlet-nexus/"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_09",
+      "tip": {"fr": "Il faut les deux histoires, celle de Yuito et celle de Kasane. Les étapes s'ouvrent entre les chapitres : passe voir ton allié à chaque pause et offre-lui des cadeaux.", "en": "You need both stories, Yuito's and Kasane's. Episodes open between chapters: visit your ally at every break and give them gifts."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/scarlet-nexus/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/scarlet-nexus-guide-10-beginners-tips-and-tricks-to-keep-in-mind"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/raise-bond-level-scarlet-nexus/"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_10",
+      "tip": {"fr": "Il faut les deux histoires, celle de Yuito et celle de Kasane. Les étapes s'ouvrent entre les chapitres : passe voir ton allié à chaque pause et offre-lui des cadeaux.", "en": "You need both stories, Yuito's and Kasane's. Episodes open between chapters: visit your ally at every break and give them gifts."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/scarlet-nexus/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/scarlet-nexus-guide-10-beginners-tips-and-tricks-to-keep-in-mind"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/raise-bond-level-scarlet-nexus/"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_11",
+      "tip": {"fr": "Il faut les deux histoires, celle de Yuito et celle de Kasane. Les étapes s'ouvrent entre les chapitres : passe voir ton allié à chaque pause et offre-lui des cadeaux.", "en": "You need both stories, Yuito's and Kasane's. Episodes open between chapters: visit your ally at every break and give them gifts."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/scarlet-nexus/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/scarlet-nexus-guide-10-beginners-tips-and-tricks-to-keep-in-mind"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/raise-bond-level-scarlet-nexus/"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_12",
+      "tip": {"fr": "Il faut les deux histoires, celle de Yuito et celle de Kasane. Les étapes s'ouvrent entre les chapitres : passe voir ton allié à chaque pause et offre-lui des cadeaux.", "en": "You need both stories, Yuito's and Kasane's. Episodes open between chapters: visit your ally at every break and give them gifts."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/scarlet-nexus/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/scarlet-nexus-guide-10-beginners-tips-and-tricks-to-keep-in-mind"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/raise-bond-level-scarlet-nexus/"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_13",
+      "tip": {"fr": "Il faut les deux histoires, celle de Yuito et celle de Kasane. Les étapes s'ouvrent entre les chapitres : passe voir ton allié à chaque pause et offre-lui des cadeaux.", "en": "You need both stories, Yuito's and Kasane's. Episodes open between chapters: visit your ally at every break and give them gifts."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/scarlet-nexus/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/scarlet-nexus-guide-10-beginners-tips-and-tricks-to-keep-in-mind"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/raise-bond-level-scarlet-nexus/"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_14",
+      "tip": {"fr": "Il faut les deux histoires, celle de Yuito et celle de Kasane. Les étapes s'ouvrent entre les chapitres : passe voir ton allié à chaque pause et offre-lui des cadeaux.", "en": "You need both stories, Yuito's and Kasane's. Episodes open between chapters: visit your ally at every break and give them gifts."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/scarlet-nexus/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/scarlet-nexus-guide-10-beginners-tips-and-tricks-to-keep-in-mind"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/raise-bond-level-scarlet-nexus/"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_15",
+      "tip": {"fr": "Il faut les deux histoires, celle de Yuito et celle de Kasane. Les étapes s'ouvrent entre les chapitres : passe voir ton allié à chaque pause et offre-lui des cadeaux.", "en": "You need both stories, Yuito's and Kasane's. Episodes open between chapters: visit your ally at every break and give them gifts."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/scarlet-nexus/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/scarlet-nexus-guide-10-beginners-tips-and-tricks-to-keep-in-mind"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/raise-bond-level-scarlet-nexus/"}
+      ]
+    },
+    {
       "achievement": "Trophy_Title_16",
       "tip": {"fr": "Les cadeaux et les épisodes de relation font monter l'affinité, et les cadeaux se trouvent surtout à l'échange en boutique. Change souvent d'équipe pour que tout le monde progresse.", "en": "Gifts and Bond Episodes raise the bond, and gifts mostly come from the shop's exchange. Rotate your party often so that everyone progresses."},
       "sources": [
@@ -35,11 +131,62 @@
       ]
     },
     {
+      "achievement": "Trophy_Title_18",
+      "tip": {"fr": "Les cadeaux s'obtiennent à l'échange en boutique. Offre-en un à un allié dans la planque, entre deux chapitres.", "en": "Gifts come from the shop's exchange. Give one to an ally in the hideout, between two chapters."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/scarlet-nexus/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/best-gifts-scarlet-nexus/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/scarlet-nexus-guide-10-beginners-tips-and-tricks-to-keep-in-mind"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_19",
+      "tip": {"fr": "Chaque cadeau ne plaît qu'à certains alliés. La boutique montre, sur leurs portraits, à qui il convient : regarde-les avant d'échanger.", "en": "Each gift only suits some allies. The shop shows on their portraits who it is for: check them before trading."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/scarlet-nexus/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/scarlet-nexus-combo-vision/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/scarlet-nexus-guide-10-beginners-tips-and-tricks-to-keep-in-mind"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_20",
+      "tip": {"fr": "Il faut avoir la somme d'un coup. Échange tes matériaux contre des accessoires, puis revends-les : ils valent cher.", "en": "You need the whole sum at once. Trade your materials for cosmetics, then sell them: they are worth a lot."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/scarlet-nexus/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/scarlet-nexus-guide-10-beginners-tips-and-tricks-to-keep-in-mind"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_21",
+      "tip": {"fr": "Le SAC emprunte le pouvoir d'un allié pendant un court moment. Il se recharge vite : active-le à chaque combat.", "en": "The SAS borrows an ally's power for a short time. It recharges quickly: use it in every fight."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/scarlet-nexus/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/scarlet-nexus-sas-powers-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/scarlet-nexus-guide-10-beginners-tips-and-tricks-to-keep-in-mind"}
+      ]
+    },
+    {
       "achievement": "Trophy_Title_23",
       "tip": {"fr": "Vide d'abord la jauge sous la vie de l'ennemi, puis appuie sur la commande affichée : L2 sur PlayStation, LT sur Xbox.", "en": "First empty the crush bar of the enemy, then press the button shown: L2 on PlayStation, LT on Xbox."},
       "sources": [
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/scarlet-nexus-brain-crush/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/scarlet-nexus-help-help-with-a-report-side-quest-guide-how-to-do-brain-crush"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_24",
+      "tip": {"fr": "Esquive au tout dernier moment, juste avant que le coup te touche. Trop tôt, cela ne compte pas.", "en": "Dodge at the very last moment, just before the blow lands. Too early and it does not count."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/scarlet-nexus/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/scarlet-nexus-perfect-dodge/"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_29",
+      "tip": {"fr": "Il faut quatre alliés au niveau d'affinité 3. Enchaîne ensuite leurs visions l'une après l'autre dans le même combo.", "en": "You need four allies at bond level 3. Then chain their visions one after another in the same combo."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/scarlet-nexus/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/scarlet-nexus-combo-vision/"}
       ]
     },
     {
@@ -59,6 +206,57 @@
       ]
     },
     {
+      "achievement": "Trophy_Title_32",
+      "tip": {"fr": "Traîne un peu dans la planque, entre deux chapitres.", "en": "Spend some time in the hideout, between two chapters."},
+      "spoiler": {"fr": "Va dans la salle de sport pendant une pause entre les chapitres et reste une trentaine de secondes devant les affiches. Avec Yuito, attends la pause du chapitre 9.", "en": "Go to the gym during a break between chapters and stand in front of the posters for about thirty seconds. With Yuito, wait for the break of chapter 9."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/scarlet-nexus/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/scarlet-nexus-protect-trophy-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_33",
+      "missable": true,
+      "tip": {"fr": "Un seul lieu les contient toutes, et tu n'y reviens pas. Fouille chaque pièce avant d'avancer.", "en": "A single place holds them all, and you never return there. Search every room before moving on."},
+      "spoiler": {"fr": "Il y en a dix, dans l'hôpital du chapitre 7 de l'histoire de Yuito. Le pouvoir de Luka ouvre les pièces fermées par des grilles.", "en": "There are ten, in the hospital of chapter 7 in Yuito's story. Luka's power opens the rooms closed by bars."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/scarlet-nexus/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/scarlet-nexus-all-mysterious-text-data-locations-knowledge-of-the-past-trophy"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_35",
+      "tip": {"fr": "L'échange s'ouvre en boutique après le premier chapitre. Donne des matériaux contre n'importe quel objet.", "en": "The exchange opens in the shop after the first chapter. Trade materials for any item."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/scarlet-nexus/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/scarlet-nexus-exchange-materials/"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_36",
+      "tip": {"fr": "Les cadeaux, les armes et les accessoires comptent tous. En offrant chaque cadeau à tes alliés, tu fais déjà une grande partie du chemin.", "en": "Gifts, weapons and cosmetics all count. Giving every gift to your allies already covers a good part of it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/scarlet-nexus/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/scarlet-nexus-exchange-materials/"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_37",
+      "tip": {"fr": "Les personnages qui donnent une quête ont un losange sur la carte. Repasse les voir à chaque nouveau chapitre.", "en": "Characters who give a quest have a diamond on the map. Check on them again with every new chapter."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/scarlet-nexus/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/scarlet-nexus-guide-how-to-farm-exp-and-best-skills-for-yuito-and-kasane"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_38",
+      "tip": {"fr": "Les personnages qui donnent une quête ont un losange sur la carte. Repasse les voir à chaque nouveau chapitre.", "en": "Characters who give a quest have a diamond on the map. Check on them again with every new chapter."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/scarlet-nexus/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/scarlet-nexus-guide-how-to-farm-exp-and-best-skills-for-yuito-and-kasane"}
+      ]
+    },
+    {
       "achievement": "Trophy_Title_41",
       "tip": {"fr": "Une vision de combo s'ouvre quand l'affinité avec cet allié atteint le niveau 3. Offre des cadeaux et fais ses épisodes de relation.", "en": "A Combo Vision unlocks when your bond with that ally reaches level 3. Give gifts and play their Bond Episodes."},
       "sources": [
@@ -66,6 +264,23 @@
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/scarlet-nexus-combo-vision/"},
         {"name": "Player Assist", "url": "https://playerassist.com/scarlet-nexus-fire-with-fire-side-quest-guide-how-to-do-combo-vision/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/scarlet-nexus-busy-bee-side-quest-guide-combo-vision-with-kagero"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_42",
+      "tip": {"fr": "Cherche les véhicules en marche sur une autoroute.", "en": "Look for moving vehicles on a highway."},
+      "spoiler": {"fr": "Sur l'autoroute de Kunad, monte sur un bus et conduis-le droit dans les ennemis de la route.", "en": "On the Kunad highway, jump on a bus and drive it straight into the enemies on the road."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/scarlet-nexus/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/fram-money-scarlet-nexus/"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_47",
+      "tip": {"fr": "Vide la jauge de trois ennemis en même temps, puis lance la pression cérébrale tant qu'ils sont tous sonnés. Fais vite : la jauge remonte.", "en": "Empty the gauge of three enemies at the same time, then use Brain Crush while they are all stunned. Be quick: the gauge refills."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/scarlet-nexus/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/scarlet-nexus-brain-crush/"}
       ]
     }
   ]

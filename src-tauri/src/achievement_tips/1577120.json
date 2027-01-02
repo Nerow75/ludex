@@ -95,6 +95,15 @@
       ]
     },
     {
+      "achievement": "ABOVETHELAW",
+      "tip": {"fr": "Au chapitre 7, épargne Travis : ne lui tire pas dessus quand il entre dans la cellule. Laura doit aussi survivre au chapitre 9.", "en": "In chapter 7, spare Travis: do not shoot him when he enters the cell. Laura must also survive chapter 9."},
+      "spoiler": {"fr": "À la fin du chapitre 9, Ryan doit tirer sur le monstre Chris. Choisis ensuite la réponse méfiante : l'alliance se fait là.", "en": "At the end of chapter 9, Ryan must shoot the monster Chris. Then choose the suspicious answer: the alliance is made there."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-quarry/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/the-quarry-above-the-law-trophy-achievement-guide"}
+      ]
+    },
+    {
       "achievement": "MUTUALLYASSURED",
       "tip": {"fr": "Un seul choix compte, à la fin du chapitre 9.", "en": "Only one choice matters, at the end of Chapter 9."},
       "spoiler": {"fr": "Avec Ryan, ne tire pas sur Chris transformé.", "en": "As Ryan, do not shoot Chris in his werewolf form."},
@@ -110,6 +119,24 @@
       "sources": [
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-quarry-trophy-guide-how-to-get-platinum/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/the-quarry-just-a-flesh-wound-trophy-/-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "PHLEBOTOMY",
+      "tip": {"fr": "Cela arrive au chapitre 9, quels que soient tes choix d'avant.", "en": "It comes in chapter 9, whatever you chose before."},
+      "spoiler": {"fr": "Laura propose de mordre Ryan pour le sauver. Accepte, puis ne touche à rien : il ne faut pas retirer le bras.", "en": "Laura offers to bite Ryan to save him. Accept, then touch nothing: you must not pull the arm away."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-quarry/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/the-quarry-phlebotomy-trophy-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "LASTMANSTANDING",
+      "tip": {"fr": "Tout se décide au chapitre 9. Pars d'une partie où les autres sont déjà perdus, et rejoue ce chapitre depuis le menu.", "en": "It is all decided in chapter 9. Start from a run where the others are already lost, and replay that chapter from the menu."},
+      "spoiler": {"fr": "Ne retire pas le couteau : il sert à poignarder Bobby plus tard. Accepte la morsure de Laura, puis tire sur le monstre Chris. Au chapitre 10, laisse mourir Max et Kaitlyn.", "en": "Do not pull out the knife: it serves to stab Bobby later. Accept Laura's bite, then shoot the monster Chris. In chapter 10, let Max and Kaitlyn die."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-quarry/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/the-quarry-last-man-standing-trophy-achievement-guide-only-ryan-lives"}
       ]
     },
     {

@@ -37,11 +37,69 @@
   },
   "tips": [
     {
+      "achievement": "011",
+      "tip": {"fr": "Il y a 42 lieux sous l'eau, marqués sur la carte. Fais-les en passant. Le Trident de Poséidon, une lance légendaire, permet de respirer sous l'eau sans limite.", "en": "There are 42 underwater places, marked on the map. Do them as you pass by. Poseidon's Trident, a legendary spear, lets you breathe underwater without limit."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/assassins-creed-odyssey/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-respirer-sous-eau-indefiniment-assassins-creed-odyssey-328431/"}
+      ]
+    },
+    {
+      "achievement": "012",
+      "tip": {"fr": "Les gravures se débloquent en jouant. Va voir un forgeron, choisis « Graver » et prends une pièce d'équipement.", "en": "Engravings unlock as you play. Visit a blacksmith, choose to engrave and pick a piece of gear."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/assassins-creed-odyssey/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/7844-assassins-creed-odyssey-armor-best-armor-for-the-early-late-game-plus-engraving-explained"}
+      ]
+    },
+    {
       "achievement": "013",
       "tip": {"fr": "Ne tue pas les mercenaires légendaires : affaiblis-les, puis finis par un coup de pied de Sparte. Ils tombent assommés et tu peux les recruter.", "en": "Don't kill legendary mercenaries: weaken them, then finish with a Spartan Kick. They drop knocked out and you can recruit them."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/162694/article/asssassins-creed-odyssey-how-to-recruit-legendary-npcs-find-upgrade-tablets-adrestia-ship-guide/"},
         {"name": "Millenium", "url": "https://www.millenium.org/guide/311913.html?page=7"}
+      ]
+    },
+    {
+      "achievement": "014",
+      "tip": {"fr": "Le matériel légendaire est de couleur dorée dans l'inventaire.", "en": "Legendary gear is gold colored in the inventory."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/assassins-creed-odyssey/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/7844-assassins-creed-odyssey-armor-best-armor-for-the-early-late-game-plus-engraving-explained"}
+      ]
+    },
+    {
+      "achievement": "015",
+      "tip": {"fr": "Les cinq pièces peuvent venir d'ensembles différents. Repère la couleur dorée : tête, bras, torse, taille et jambes.", "en": "The five pieces can come from different sets. Look for the gold color: head, arms, torso, waist and legs."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/assassins-creed-odyssey/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/7844-assassins-creed-odyssey-armor-best-armor-for-the-early-late-game-plus-engraving-explained"}
+      ]
+    },
+    {
+      "achievement": "017",
+      "tip": {"fr": "L'histoire seule ne suffit pas. Fais les quêtes annexes et vide les camps et les forts : tout cela donne beaucoup d'expérience.", "en": "The story alone is not enough. Do side quests and clear camps and forts: it all gives a lot of experience."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/assassins-creed-odyssey/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/15-useful-tips-and-tricks-assassins-creed-odyssey-doesnt-tell-you"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/163049/article/assassins-creed-odyssey-how-to-earn-xp-level-up-fast-farming-guide/"}
+      ]
+    },
+    {
+      "achievement": "020",
+      "tip": {"fr": "Bats des mercenaires mieux classés que toi pour prendre leur place. Le menu des mercenaires montre le prochain à chasser.", "en": "Beat mercenaries ranked above you to take their place. The mercenary menu shows the next one to hunt."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/assassins-creed-odyssey/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2018/10/guide_assassins_creed_odyssey_mercenaries_-_how_to_beat_them_bounties_tiers_and_rewards"}
+      ]
+    },
+    {
+      "achievement": "024",
+      "tip": {"fr": "Un combat facultatif de la fin du jeu. Vise le niveau 50 avant d'essayer.", "en": "An optional fight for late in the game. Aim for level 50 before you try."},
+      "spoiler": {"fr": "La suite de quêtes commence à Lesbos. Pendant le combat, abats d'abord les sbires et cache-toi derrière un pilier contre son rayon.", "en": "The quest line starts on Lesbos. In the fight, kill the minions first and hide behind a pillar from her beam."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/assassins-creed-odyssey/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-find-defeat-medusa-assassins-creed-odyssey/"}
       ]
     },
     {
@@ -52,6 +110,25 @@
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-find-defeat-minotaur-assassins-creed-odyssey/"},
         {"name": "ActuGaming", "url": "https://www.actugaming.net/soluce-il-attend-assassins-creed-odyssey-329391/"},
         {"name": "ActuGaming", "url": "https://www.actugaming.net/soluce-des-minotaures-et-des-hommes-assassins-creed-odyssey-328419/"}
+      ]
+    },
+    {
+      "achievement": "026",
+      "tip": {"fr": "Un combat facultatif qui s'ouvre après l'épisode 7.", "en": "An optional fight that opens after episode 7."},
+      "spoiler": {"fr": "Suis la quête « Un dieu parmi les hommes », puis « Escalier vers l'Olympe ».", "en": "Follow the quest \"A God Among Men\", then \"Stairway to Olympos\"."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/assassins-creed-odyssey/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/162698/article/assassins-creed-odyssey-how-to-find-atlantis-battle-mythological-bosses-secret-ending-guide/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/soluce-un-dieu-parmi-les-hommes-assassins-creed-odyssey-329244/"}
+      ]
+    },
+    {
+      "achievement": "027",
+      "tip": {"fr": "Aucun combat ici : il faut trouver les bonnes réponses. Sauvegarde avant.", "en": "No fight here: you must find the right answers. Save first."},
+      "spoiler": {"fr": "Il faut résoudre trois énigmes tirées au hasard, et une erreur te tue. Les réponses sont dans les guides en source.", "en": "You must solve three random riddles, and a mistake kills you. The answers are in the linked guides."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/assassins-creed-odyssey/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/162692/article/assassins-creed-odyssey-all-sphynx-riddle-solutions-puzzle-guide/"}
       ]
     },
     {
@@ -68,6 +145,16 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/162694/article/asssassins-creed-odyssey-how-to-recruit-legendary-npcs-find-upgrade-tablets-adrestia-ship-guide/"},
         {"name": "Millenium", "url": "https://www.millenium.org/guide/311913.html?page=7"}
+      ]
+    },
+    {
+      "achievement": "030",
+      "tip": {"fr": "Il y a huit bêtes légendaires à chasser, de plus en plus fortes. Le poison aide beaucoup, et un bon niveau aussi.", "en": "There are eight legendary beasts to hunt, each stronger than the last. Poison helps a lot, and so does a good level."},
+      "spoiler": {"fr": "La série commence en Phocide, avec Daphnae. Attire un mercenaire jusqu'à la bête : ils s'affaiblissent l'un l'autre.", "en": "The series starts in Phokis, with Daphnae. Lure a mercenary to the beast: they weaken each other."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/assassins-creed-odyssey/"},
+        {"name": "ActuGaming", "url": "https://www.actugaming.net/soluce-filles-dartemis-assassins-creed-odyssey-328165/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/162986/article/assassins-creed-odyssey-how-to-easily-defeat-legendary-animals-hunting-trick-guide/"}
       ]
     },
     {
@@ -92,11 +179,61 @@
       ]
     },
     {
+      "achievement": "039",
+      "tip": {"fr": "Quand un cœur apparaît dans les dialogues, choisis-le. Cela demande souvent de finir la quête du personnage.", "en": "When a heart appears in the dialogue, choose it. It often means finishing that character's quest."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/assassins-creed-odyssey/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/162848/article/assassins-creed-odyssey-romance-options-guide-every-character-you-can-romance/"}
+      ]
+    },
+    {
+      "achievement": "041",
+      "tip": {"fr": "Une quête annexe s'ouvre toute seule vers l'épisode 7. Suis-la jusqu'au bout.", "en": "A side quest opens on its own around episode 7. Follow it to the end."},
+      "spoiler": {"fr": "La quête mène à l'île de Théra, où une grande porte cache l'Atlantide.", "en": "The quest leads to the island of Thera, where a great gate hides Atlantis."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/assassins-creed-odyssey/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/162698/article/assassins-creed-odyssey-how-to-find-atlantis-battle-mythological-bosses-secret-ending-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/162692/article/assassins-creed-odyssey-all-sphynx-riddle-solutions-puzzle-guide/"}
+      ]
+    },
+    {
+      "achievement": "044",
+      "tip": {"fr": "Affaiblis d'abord la région : tue des soldats, brûle les réserves de guerre, pille le trésor. Son chef perd alors sa protection.", "en": "Weaken the region first: kill soldiers, burn war supplies, loot the treasure. Its leader then loses protection."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/assassins-creed-odyssey/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/assassins-creed-odyssey-mercenaries-weakness-and-strengths-and-conquests"}
+      ]
+    },
+    {
       "achievement": "047",
       "tip": {"fr": "Commets des crimes devant témoins : la jauge a cinq niveaux, et tuer des gens en public la remplit vite.", "en": "Commit crimes in front of witnesses: the gauge has five levels, and killing people in public fills it fast."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/news/2018/10/guide_assassins_creed_odyssey_mercenaries_-_how_to_beat_them_bounties_tiers_and_rewards"},
         {"name": "Millenium", "url": "https://www.millenium.org/guide/311913.html?page=7"}
+      ]
+    },
+    {
+      "achievement": "048",
+      "tip": {"fr": "Fais baisser la puissance de la région, puis rejoins la bataille. Vise les capitaines marqués.", "en": "Lower the region's power, then join the battle. Aim for the marked captains."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/assassins-creed-odyssey/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/assassins-creed-odyssey-mercenaries-weakness-and-strengths-and-conquests"}
+      ]
+    },
+    {
+      "achievement": "050",
+      "tip": {"fr": "Un objet légendaire débloque souvent sa propre gravure la première fois que tu l'obtiens. Prends-la chez un forgeron et pose-la sur une arme ou une pièce d'armure légendaire.", "en": "A legendary item often unlocks its own engraving when you first get it. Take it to a blacksmith and put it on a legendary weapon or armor piece."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/assassins-creed-odyssey/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/7844-assassins-creed-odyssey-armor-best-armor-for-the-early-late-game-plus-engraving-explained"}
+      ]
+    },
+    {
+      "achievement": "078",
+      "tip": {"fr": "Plusieurs tombent pendant l'histoire de cet épisode. Pour les autres, cherche les indices cachés dans la région.", "en": "Several die during this episode's story. For the others, look for the clues hidden in the region."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/assassins-creed-odyssey-legacy-of-the-first-blade-episode-3-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/assassins-creed-odyssey-legacy-of-the-first-blade-episode-3-bloodline-order-of-the-ancients-locations"}
       ]
     }
   ]

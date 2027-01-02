@@ -28,12 +28,128 @@
       ]
     },
     {
+      "achievement": "DOUBLETAP",
+      "tip": {"fr": "Tout dépend de deux décisions prises à des chapitres différents. Note tes choix en jouant.", "en": "It all depends on two decisions made in different chapters. Note your choices as you play."},
+      "spoiler": {"fr": "Retiens où tu fais poser les explosifs. Pendant l'attaque suivante, bats en retraite avec Rachel, puis envoie le groupe se réfugier à l'endroit des explosifs.", "en": "Remember where you have the explosives placed. In the next attack, retreat with Rachel, then send the group to take cover where the explosives are."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-house-of-ashes/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/house-of-ashes-double-tap-trophy-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "LETMEHAVEAGO",
+      "tip": {"fr": "Il faut d'abord découvrir la faiblesse des créatures, et garder en vie ceux qui la connaissent.", "en": "You must first discover the creatures' weakness, and keep those who know it alive."},
+      "spoiler": {"fr": "Réussis les actions rapides de Salim, puis celles de Nick et Salim. Plus tard, Salim tire sur la créature qui attaque Rachel, et elle choisit de sauver son compagnon. Enfin, avec Nick seul : rate la première action, bats en retraite, réussis la suivante, rate la dernière.", "en": "Succeed at Salim's quick actions, then Nick and Salim's. Later, Salim shoots the creature attacking Rachel, and she chooses to save her companion. Last, with Nick alone: fail the first action, retreat, succeed at the next, fail the last."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-house-of-ashes/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/house-of-ashes-let-me-have-a-go-trophy-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "SOYOUREMYTECHNICIAN",
+      "tip": {"fr": "Il faut garder un blessé en vie. Réussir toutes les actions rapides n'est pas toujours le bon choix.", "en": "You must keep a wounded man alive. Passing every quick action is not always the right choice."},
+      "spoiler": {"fr": "Quand on couvre la bouche de Merwin, rate l'action exprès, sinon il étouffe. Ensuite, refuse de l'abandonner. Il répare la radio au chapitre « The Signal ».", "en": "When Merwin's mouth is being covered, fail the action on purpose, or he suffocates. Then refuse to leave him behind. He fixes the radio in the chapter \"The Signal\"."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-house-of-ashes/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/house-of-ashes-how-to-get-merwin-to-fix-the-radio-so-you-are-my-technician-trophy-achievement"}
+      ]
+    },
+    {
+      "achievement": "ILLUMINATINGEVIDENCE",
+      "tip": {"fr": "Salim doit battre la première créature qu'il croise : réussis toutes ses actions rapides. Avec Nick, accepte ensuite son aide et réussissez ensemble la suivante.", "en": "Salim must beat the first creature he meets: pass all of his quick actions. Then, as Nick, accept his help and pass the next ones together."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-house-of-ashes/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/house-of-ashes-how-to-save-everyone-best-ending-golden-path-trophy-achievement-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/276460/article/dark-pictures-house-of-ashes-how-to-save-everyone-get-the-best-ending-golden-path-guide/"}
+      ]
+    },
+    {
+      "achievement": "FULLCLEARANCE",
+      "tip": {"fr": "Il faut protéger quelqu'un jusqu'au bout, même quand le groupe n'est pas d'accord.", "en": "You must protect someone to the end, even when the group disagrees."},
+      "spoiler": {"fr": "Avec Rachel, lance la corde à Clarice au-dessus du gouffre. Défends-la ensuite chaque fois que le groupe veut s'en débarrasser. Eric doit être encore en vie lors du grand assaut.", "en": "As Rachel, throw Clarice the rope across the chasm. Then defend her each time the group wants to get rid of her. Eric must still be alive for the big assault."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-house-of-ashes/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/house-of-ashes-full-clearance-trophy-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "UNTILDEATHDOUSPART",
+      "tip": {"fr": "Les deux personnages doivent être encore en vie dans les derniers chapitres.", "en": "Both characters must still be alive in the last chapters."},
+      "spoiler": {"fr": "Une fois Rachel infectée, supplie deux fois pour qu'on l'épargne, puis refuse le remède qu'on lui propose. Elle revient plus tard attaquer Eric.", "en": "Once Rachel is infected, plead twice for her life, then refuse the cure she is offered. She comes back later to attack Eric."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-house-of-ashes/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/house-of-ashes-until-death-do-us-part-trophy-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "THESWORDANDTHESHIELD",
+      "tip": {"fr": "Cela se joue dans le tout premier chapitre. Tu peux le rejouer depuis le choix des chapitres.", "en": "It happens in the very first chapter. You can replay it from the chapter select."},
+      "spoiler": {"fr": "Dans le prologue, réponds avec respect à ton ennemi, puis choisis de combattre.", "en": "In the prologue, answer your enemy with respect, then choose to fight."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-house-of-ashes/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/house-of-ashes-the-sword-and-the-shield-trophy-achievement-guide"}
+      ]
+    },
+    {
       "achievement": "CHEKOVSGUN",
       "tip": {"fr": "Une attaque te laisse choisir entre battre en retraite et tirer.", "en": "One attack lets you choose between retreating and firing."},
       "spoiler": {"fr": "Avec Rachel, choisis de tirer, et touche le plus de créatures possible.", "en": "With Rachel, choose to fire, and hit as many creatures as you can."},
       "sources": [
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/house-of-ashes-checkhovs-gun-trophy-achievement-guide"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/276460/article/dark-pictures-house-of-ashes-how-to-save-everyone-get-the-best-ending-golden-path-guide/"}
+      ]
+    },
+    {
+      "achievement": "HEARTTOHEART",
+      "tip": {"fr": "Une arme trouvée en explorant le temple doit passer au bon personnage.", "en": "A weapon found while exploring the temple must go to the right character."},
+      "spoiler": {"fr": "Examine le corps transpercé dans la salle ronde. Jason doit refuser le pieu pour que Nick le garde. Plus tard, avec Nick, choisis d'avancer et réussis toutes les actions rapides.", "en": "Examine the impaled body in the round room. Jason must turn down the stake so that Nick keeps it. Later, as Nick, choose to advance and pass every quick action."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-house-of-ashes/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/house-of-ashes-heart-to-heart-trophy-achievement-guide-how-to-kill-ancient-warrior-with-a-stake"}
+      ]
+    },
+    {
+      "achievement": "CASUALTIESOFWAR",
+      "tip": {"fr": "Il y a 13 tablettes en tout, signalées par un point blanc quand tu explores. Le cadre blanc montre comment survivre, le noir comment mourir.", "en": "There are 13 tablets in all, marked with a white dot as you explore. A white frame shows how to survive, a black one how to die."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-house-of-ashes/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/276120/article/dark-pictures-house-of-ashes-how-to-find-all-framed-pictures-premonitions-locations/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/the-dark-pictures-house-of-ashes-all-collectible-locations"}
+      ]
+    },
+    {
+      "achievement": "PORTENTS",
+      "tip": {"fr": "Il y a 13 tablettes en tout, signalées par un point blanc quand tu explores. Le cadre blanc montre comment survivre, le noir comment mourir.", "en": "There are 13 tablets in all, marked with a white dot as you explore. A white frame shows how to survive, a black one how to die."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-house-of-ashes/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/276120/article/dark-pictures-house-of-ashes-how-to-find-all-framed-pictures-premonitions-locations/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/the-dark-pictures-house-of-ashes-all-collectible-locations"}
+      ]
+    },
+    {
+      "achievement": "SCRATCHINGATTHEPAST",
+      "tip": {"fr": "Il y en a 50, répartis dans tout le jeu. Tourne et lis chaque objet jusqu'au bout : certains ne comptent qu'une fois le détail important trouvé.", "en": "There are 50, spread across the whole game. Turn and read each object to the end: some only count once you find the important detail."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/276125/article/dark-pictures-house-of-ashes-how-to-find-all-secrets-collectible-locations/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/the-dark-pictures-house-of-ashes-all-collectible-locations"}
+      ]
+    },
+    {
+      "achievement": "LOSTINTIME",
+      "tip": {"fr": "C'est une fin très sombre : il faut rater des choses exprès, du début à la fin.", "en": "This is a very dark outcome: you must fail things on purpose, from start to end."},
+      "spoiler": {"fr": "Rate les actions de Salim contre la première créature. Une fois Rachel infectée, supplie à chaque réponse pour qu'on l'enferme dans le cocon. Puis laisse mourir tout le monde au combat final.", "en": "Fail Salim's actions against the first creature. Once Rachel is infected, plead with every answer so she is put in the cocoon. Then let everyone die in the final fight."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-house-of-ashes/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/house-of-ashes-lost-in-time-trophy-achievement-guide-rachel-was-not-rescued-from-her-cocoon"}
+      ]
+    },
+    {
+      "achievement": "OLDDOG",
+      "tip": {"fr": "Sa première victime se joue dans le prologue : obéis à l'ordre de tuer la femme et réussis l'action. La seconde vient bien plus tard.", "en": "His first victim comes in the prologue: obey the order to kill the woman and pass the action. The second comes much later."},
+      "spoiler": {"fr": "Avec Nick qui pose les charges, bats en retraite. Jason doit ensuite aller aider Salim. Quand Balathu lance son arme, rate la dernière action.", "en": "As Nick placing the charges, retreat. Jason must then go and help Salim. When Balathu throws his weapon, fail the last action."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-house-of-ashes/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/house-of-ashes-old-dog-trophy-achievement-guide"}
       ]
     }
   ]

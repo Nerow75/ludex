@@ -1,7 +1,7 @@
 {
   "appid": 637650,
-  "game": "Final Fantasy XV",
-  "checked": "2026-12-27",
+  "game": "FINAL FANTASY XV WINDOWS EDITION",
+  "checked": "2027-01-01",
   "hidden": {
     "ACH_1": {"fr": "Duel dans la capitale", "en": "Insomnia's Waking Nightmare"},
     "ACH_2": {"fr": "Le départ", "en": "Departure"},
@@ -199,10 +199,50 @@
       ]
     },
     {
+      "achievement": "ACH_20",
+      "tip": {"fr": "Ouvre le menu d'équipement et remplis les quatre emplacements de Noctis. Armes de n'importe quel type, armes ancestrales ou magie : tout compte.", "en": "Open the gear menu and fill Noctis's four slots. Weapons of any type, royal arms or magic: everything counts."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-xv/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
       "achievement": "ACH_21",
       "tip": {"fr": "Une partie arrive avec l'histoire. Les autres sont facultatives et se cherchent dans le monde ouvert.", "en": "Some come with the story. The others are optional and wait in the open world."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/83363/article/final-fantasy-15-all-achievements-trophies-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_22",
+      "tip": {"fr": "Ouvre l'arbre des aptitudes dès que tu as quelques points et prends n'importe laquelle.", "en": "Open the ability tree as soon as you have a few points and pick any one."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-xv/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_23",
+      "tip": {"fr": "Elles peuvent venir de n'importe quelle page de l'arbre. Prends les moins chères d'abord.", "en": "They can come from any page of the tree. Take the cheapest ones first."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-xv/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_24",
+      "tip": {"fr": "Cinquante cases, toutes pages mélangées. Laisse les plus chères de côté et prends tôt celles d'exploration : elles rapportent des points.", "en": "Fifty nodes, all pages combined. Leave the most expensive ones and take the exploration ones early: they earn points back."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-xv/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_25",
+      "tip": {"fr": "Pêche quelques poissons : l'aptitude de Noctis monte à chaque prise.", "en": "Catch a few fish: Noctis's skill goes up with every catch."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-xv/"},
         {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
       ]
     },
@@ -223,6 +263,22 @@
       ]
     },
     {
+      "achievement": "ACH_28",
+      "tip": {"fr": "Dors dans les camps plutôt qu'à l'hôtel : c'est là qu'Ignis cuisine et progresse.", "en": "Sleep at camps rather than hotels: that is where Ignis cooks and improves."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-xv/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_29",
+      "tip": {"fr": "Il faut atteindre le niveau 10, sans raccourci : chaque poisson compte. Installe-toi dans un bon coin de pêche, près d'un campement.", "en": "You need level 10, with no shortcut: every fish counts. Settle at a good fishing spot near a camp."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-xv/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
       "achievement": "ACH_30",
       "tip": {"fr": "Seule la distance parcourue compte. Marche beaucoup, le reste vient avec le temps.", "en": "Only the distance you cover counts. Walk a lot, the rest comes with time."},
       "sources": [
@@ -239,11 +295,75 @@
       ]
     },
     {
+      "achievement": "ACH_32",
+      "tip": {"fr": "Il faut atteindre le niveau 10. Campe souvent et fais cuisiner Ignis à chaque fois. Ramasse des ingrédients et achète des recettes pour varier les plats.", "en": "You need level 10. Camp often and have Ignis cook each time. Gather ingredients and buy recipes to vary the dishes."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-xv/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
       "achievement": "ACH_33",
       "tip": {"fr": "Rien à préparer : cela vient en combattant, au fil de l'histoire.", "en": "Nothing to prepare: it comes from fighting, along the story."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/83363/article/final-fantasy-15-all-achievements-trophies-guide/"},
         {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_34",
+      "tip": {"fr": "Attends que la jauge de techniques se remplisse pendant un combat, puis donne un ordre à l'un de tes trois compagnons.", "en": "Wait for the technique gauge to fill during a fight, then give an order to one of your three companions."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-xv/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_35",
+      "tip": {"fr": "Frappe un ennemi dans le dos avec un allié tout près. Cela vient souvent sans le chercher.", "en": "Hit an enemy from behind with an ally close by. It often happens without trying."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-xv/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_36",
+      "tip": {"fr": "Pare un coup quand le jeu te le signale, puis contre-attaque aussitôt. Un allié doit être tout près pour frapper avec toi : c'est une part de chance, recommence.", "en": "Parry a blow when the game prompts you, then strike back at once. An ally must be close to hit with you: it takes some luck, so try again."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-xv/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_37",
+      "tip": {"fr": "Le pouvoir se débloque avec l'histoire, dans les premiers chapitres. Attends ensuite que sa jauge soit pleine en combat.", "en": "The power unlocks with the story, in the early chapters. Then wait for its gauge to fill in battle."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-xv/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_38",
+      "tip": {"fr": "Ouvre le menu de magie, choisis une fiole vide et fabrique n'importe quel sort.", "en": "Open the magic menu, choose an empty flask and craft any spell."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-xv/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_39",
+      "tip": {"fr": "Place un sort fabriqué dans un emplacement d'arme, puis lance-le pendant un combat.", "en": "Put a crafted spell in a weapon slot, then cast it during a fight."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-xv/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_40",
+      "tip": {"fr": "Possible à partir du chapitre 5. L'invocation apparaît au hasard, surtout quand le combat tourne mal. Garde la touche appuyée dès que le jeu la propose.", "en": "Possible from chapter 5. The summon shows up at random, mostly when a fight goes badly. Hold the button as soon as the game offers it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-xv/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5114-final-fantasy-xv-summon-guide-how-to-summon-and-what-each-astral-does"}
       ]
     },
     {
@@ -259,6 +379,62 @@
       "tip": {"fr": "C'est du hasard, possible à partir du chapitre 5. Prompto prend la photo tout seul.", "en": "It is down to luck, and possible from Chapter 5. Prompto takes the photo on his own."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/83363/article/final-fantasy-15-all-achievements-trophies-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_43",
+      "tip": {"fr": "Toutes les quêtes annexes comptent pour le même total : ces succès tombent l'un après l'autre.", "en": "Every sidequest counts toward the same total: these achievements come one after another."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-xv/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_44",
+      "tip": {"fr": "Toutes les quêtes annexes comptent pour le même total : ces succès tombent l'un après l'autre.", "en": "Every sidequest counts toward the same total: these achievements come one after another."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-xv/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_45",
+      "tip": {"fr": "Toutes les quêtes annexes comptent pour le même total : ces succès tombent l'un après l'autre.", "en": "Every sidequest counts toward the same total: these achievements come one after another."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-xv/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_46",
+      "tip": {"fr": "Toutes les quêtes annexes comptent pour le même total : ces succès tombent l'un après l'autre.", "en": "Every sidequest counts toward the same total: these achievements come one after another."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-xv/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_47",
+      "tip": {"fr": "Toutes les quêtes annexes comptent pour le même total : ces succès tombent l'un après l'autre.", "en": "Every sidequest counts toward the same total: these achievements come one after another."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-xv/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_48",
+      "tip": {"fr": "Il existe plus de 80 quêtes annexes. Choisis les plus courtes, comme celles de photographie.", "en": "There are more than 80 sidequests. Pick the shortest ones, like the photography ones."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-xv/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_49",
+      "tip": {"fr": "Possible dès le début : demande une chasse au patron d'un restaurant, bats les monstres, puis reviens le voir.", "en": "Possible from the start: ask a diner owner for a hunt, beat the monsters, then go back to them."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/final-fantasy-xv/"},
         {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5145-final-fantasy-xv-guide-how-to-get-every-trophy-and-achievement"}
       ]
     },
