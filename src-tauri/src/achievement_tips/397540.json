@@ -1,7 +1,7 @@
 {
   "appid": 397540,
   "game": "Borderlands 3",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "Achievement_19": {"fr": "Nekro-archéologue", "en": "Exoarchaeolo—You Get The Gist"},
     "Achievement_31": {"fr": "Bienvenue chez les Pillards écarlates", "en": "Welcome To The Crimson Raiders"},
@@ -37,6 +37,22 @@
   },
   "tips": [
     {
+      "achievement": "Achievement_1",
+      "tip": {"fr": "Vient tout seul en jouant : les missions et les ennemis tués donnent tous de l'expérience.", "en": "Comes on its own while you play: missions and kills all give experience."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/borderlands-3-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/tips-to-level-up-fast-in-borderlands-3-how-to-reach-50/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_2",
+      "tip": {"fr": "Vient tout seul en jouant : les missions et les ennemis tués donnent tous de l'expérience.", "en": "Comes on its own while you play: missions and kills all give experience."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/borderlands-3-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/tips-to-level-up-fast-in-borderlands-3-how-to-reach-50/"}
+      ]
+    },
+    {
       "achievement": "Achievement_3",
       "tip": {"fr": "Avance d'abord dans l'histoire, c'est elle qui rapporte le plus. Évite de tourner contre des ennemis bien plus faibles que toi : ils ne donnent presque plus d'expérience.", "en": "Push through the story first, it gives the most. Avoid grinding enemies far below your level: they give almost no experience."},
       "sources": [
@@ -53,11 +69,35 @@
       ]
     },
     {
+      "achievement": "Achievement_6",
+      "tip": {"fr": "Quand un ennemi conduit un véhicule avec une arme ou des roues que tu n'as pas, vole-le et ramène-le à une station de véhicules : la pièce est à toi.", "en": "When an enemy drives a vehicle with a weapon or wheels you don't own, steal it and bring it to a vehicle station: the part is yours."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/borderlands-3-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/180947/article/borderlands-3-how-to-get-new-vehicles-vehicle-upgrades-hijacking-guide/"}
+      ]
+    },
+    {
       "achievement": "Achievement_7",
       "tip": {"fr": "Dépose de l'argent dans le bocal à pourboires de son bar, sur le vaisseau. Si tu donnes beaucoup, tu reçois aussi des armes.", "en": "Put money in the tip jar at Moxxi's bar, on the ship. If you give a lot, you also get guns."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/180939/article/borderlands-3-get-secret-guns-from-moxxis-tip-jar-tips-appreciated-guide/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/borderlands-3-tip-moxxi/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_9",
+      "tip": {"fr": "Joue avec quelqu'un. Quand l'autre tombe à terre, ne le laisse pas s'en sortir seul : va le relever.", "en": "Play with someone. When they go down, don't let them recover alone: go and pick them up."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/borderlands-3-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/borderlands-3-guide-tips-and-tricks-to-keep-in-mind-while-playing"}
+      ]
+    },
+    {
+      "achievement": "Achievement_11",
+      "tip": {"fr": "Joue aux machines à sous du bar de Moxxi, sur le vaisseau. C'est du hasard : continue jusqu'à ce qu'une grenade dégoupillée en sorte.", "en": "Play the slot machines in Moxxi's bar, on the ship. It is pure luck: keep going until a live grenade pops out."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/borderlands-3-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/180939/article/borderlands-3-get-secret-guns-from-moxxis-tip-jar-tips-appreciated-guide/"}
       ]
     },
     {
@@ -77,12 +117,227 @@
       ]
     },
     {
+      "achievement": "Achievement_21",
+      "tip": {"fr": "Rien ne presse : tu peux encore faire les missions secondaires une fois l'histoire terminée.", "en": "No rush: you can still do side missions once the story is over."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/borderlands-3-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/borderlands-3-tipps/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_22",
+      "tip": {"fr": "Rien ne presse : tu peux encore faire les missions secondaires une fois l'histoire terminée.", "en": "No rush: you can still do side missions once the story is over."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/borderlands-3-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/borderlands-3-tipps/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_23",
+      "tip": {"fr": "Trouve d'abord chaque terrain, il ne s'ouvre pas tout seul. Chaque épreuve se joue ensuite contre la montre.", "en": "Find each ground first, it does not open on its own. Each trial is then played against the clock."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/borderlands-3-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/tips-to-level-up-fast-in-borderlands-3-how-to-reach-50/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/borderlands-3-guide-how-to-level-up-fast-and-gain-xp-quickly"}
+      ]
+    },
+    {
+      "achievement": "Achievement_24",
+      "tip": {"fr": "Ce sont des défis d'équipage, à trouver dans les zones du jeu. Chaque chasse te demande d'abattre une bête unique.", "en": "These are crew challenges, found in the areas of the game. Each hunt asks you to kill one unique beast."},
+      "spoiler": {"fr": "Un exemple : Skrakk, une bête volante, dans la zone Ascension Bluff (nom anglais) sur Pandore.", "en": "One example: Skrakk, a flying beast, in Ascension Bluff on Pandora."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/borderlands-3-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/borderlands-3-skrakk-boss-fight-how-to-kill-rewards/"},
+        {"name": "MentalMars", "url": "https://mentalmars.com/bosses-enemies/skrakk-guide-borderlands-3/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_25",
+      "tip": {"fr": "Ce sont des défis d'équipage, à trouver dans les zones du jeu. Chaque contrat te demande d'abattre un ennemi unique.", "en": "These are crew challenges, found in the areas of the game. Each target is one unique enemy to kill."},
+      "spoiler": {"fr": "Un exemple : Baron Noggin, caché sous terre dans Meridian Metroplex (nom anglais), sur Prométhée.", "en": "One example: Baron Noggin, hiding underground in Meridian Metroplex, on Promethea."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/borderlands-3-trophy-guide/"},
+        {"name": "MentalMars", "url": "https://mentalmars.com/bosses-enemies/baron-noggin-location-guide-borderlands-3/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/180976/article/borderlands-3-meridian-metroplex-crew-challenges-guide-claptraps-typhon-logs-hunts-locations/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_29",
+      "tip": {"fr": "Garde de côté ton meilleur matériel violet ou orange. L'emplacement des artéfacts est le dernier à s'ouvrir, avec l'histoire.", "en": "Keep your best purple or orange gear aside. The artifact slot is the last one to open, through the story."},
+      "spoiler": {"fr": "Il s'ouvre à la fin de la mission « Pas de temps pour les sentiments ».", "en": "It opens at the end of the mission \"Cold as the Grave\"."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/borderlands-3-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-unlock-the-artifact-slot-in-borderlands-3/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_30",
+      "tip": {"fr": "Tue 100 ennemis avec les armes d'un même fabricant, puis passe au suivant. La récompense arrive dans ton courrier, dans le menu Social.", "en": "Kill 100 enemies with guns from one manufacturer, then move on to the next. The reward arrives in your mail, in the Social menu."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/borderlands-3-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-get-weapon-manufacturer-loyalty-packages-in-borderlands-3/"},
+        {"name": "MentalMars", "url": "https://mentalmars.com/game-news/borderlands-3-brand-loyalty-rewards/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_31",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/borderlands-3-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/secret-achievements-trophies-in-borderlands-3/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_32",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/borderlands-3-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/secret-achievements-trophies-in-borderlands-3/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_33",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/borderlands-3-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/secret-achievements-trophies-in-borderlands-3/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_34",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "spoiler": {"fr": "Pendant le combat contre Katagawa, des clones l'entourent. Cherche le vrai : lui seul prend des dégâts.", "en": "During the fight against Katagawa, clones surround him. Look for the real one: only he takes damage."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/borderlands-3-trophy-guide/"},
+        {"name": "MentalMars", "url": "https://mentalmars.com/bosses-enemies/katagawa-jr-location-guide-borderlands-3/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_35",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "spoiler": {"fr": "Le gardien de l'Arche change d'élément pendant le combat : feu, radiation, corrosion. Ses projectiles font mal, mais s'esquivent bien.", "en": "The Vault guardian switches elements during the fight: fire, radiation, corrosive. Its projectiles hurt, but are easy to dodge."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/borderlands-3-trophy-guide/"},
+        {"name": "MentalMars", "url": "https://mentalmars.com/bosses-enemies/the-rampager-guide-borderlands-3/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_36",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/borderlands-3-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/secret-achievements-trophies-in-borderlands-3/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_37",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "spoiler": {"fr": "Le dernier combat t'oppose à Graveward (nom anglais). Il a énormément de vie, mais ses grosses attaques s'évitent : fais le plein de munitions avant.", "en": "The last fight is against Graveward. It has a huge amount of health, but its big attacks can be avoided: fill up on ammo first."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/borderlands-3-trophy-guide/"},
+        {"name": "MentalMars", "url": "https://mentalmars.com/bosses-enemies/graveward-guide-borderlands-3/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_38",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/borderlands-3-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/secret-achievements-trophies-in-borderlands-3/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_39",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "spoiler": {"fr": "Troy se jette sur toi et frappe très fort. Garde tes distances pendant tout le combat.", "en": "Troy lunges at you and hits very hard. Keep your distance for the whole fight."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/borderlands-3-trophy-guide/"},
+        {"name": "MentalMars", "url": "https://mentalmars.com/bosses-enemies/troy-calypso-guide-borderlands-3/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_40",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/borderlands-3-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/secret-achievements-trophies-in-borderlands-3/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_41",
+      "tip": {"fr": "Automatique à la fin de l'histoire, impossible à rater.", "en": "Automatic at the end of the story, cannot be missed."},
+      "spoiler": {"fr": "Par moments, Tyreen s'effondre et ne craint plus rien. Grimpe alors sur elle et tire sur le haut de son dos.", "en": "At times Tyreen collapses and becomes immune. Climb on her then and shoot the top of her back."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/borderlands-3-trophy-guide/"},
+        {"name": "MentalMars", "url": "https://mentalmars.com/bosses-enemies/tyreen-the-destroyer-guide-borderlands-3/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_43",
+      "tip": {"fr": "Échange un code SHiFT contre une clé, récupère-la dans ton courrier, puis ouvre le grand coffre doré du vaisseau.", "en": "Trade a SHiFT code for a key, pick it up in your mail, then open the big golden chest on the ship."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/borderlands-3-trophy-guide/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/borderlands-3-get-golden-keys/"},
+        {"name": "MentalMars", "url": "https://mentalmars.com/game-news/opening-the-golden-chest-in-borderlands-3/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_44",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "spoiler": {"fr": "Ce sont les pouvoirs trouvés au fond des Arches : briser l'éridium, par exemple, ou porter un artéfact.", "en": "These are the powers found inside the Vaults: breaking Eridium, for example, or wearing an artifact."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/borderlands-3-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-unlock-the-artifact-slot-in-borderlands-3/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/borderlands-3-eridium-farming-cheat/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_70",
+      "tip": {"fr": "Automatique en suivant les missions principales de l'extension avec Krieg.", "en": "Automatic by following the main missions of the Krieg add-on."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/borderlands-3-evil-lilith-boss-guide/"},
+        {"name": "MentalMars", "url": "https://mentalmars.com/bosses-enemies/evil-lilith-borderlands-3-boss-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_72",
+      "tip": {"fr": "Automatique en suivant les missions principales de l'extension avec Krieg.", "en": "Automatic by following the main missions of the Krieg add-on."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/dr-benedict-borderlands-3-boss-fight/"},
+        {"name": "MentalMars", "url": "https://mentalmars.com/bosses-enemies/dr-benedict-borderlands-3-boss-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_73",
+      "tip": {"fr": "Automatique à la fin des missions principales de l'extension avec Krieg.", "en": "Automatic at the end of the main missions of the Krieg add-on."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/psychoreaver-borderlands-3-boss-fight/"},
+        {"name": "MentalMars", "url": "https://mentalmars.com/bosses-enemies/psychoreaver-borderlands-3-boss-guide/"}
+      ]
+    },
+    {
       "achievement": "Achievement_74",
       "tip": {"fr": "Il faut l'extension Psycho Krieg. Observe bien les murs des dernières salles : des boutons y sont cachés, et il faut tirer dessus.", "en": "You need the Psycho Krieg DLC. Look closely at the walls in its last rooms: buttons are hidden there, and you have to shoot them."},
       "spoiler": {"fr": "Tire sur les boutons jaunes cachés dans les salles avant le boss, puis dans son arène après l'avoir battu. Une fois dans la salle au trésor, d'autres boutons ouvrent une seconde pièce secrète.", "en": "Shoot the yellow buttons hidden in the rooms before the boss, then in the boss arena after the fight. Once in the treasure room, more buttons open a second secret room."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/208951/article/borderlands-3-how-to-unlock-the-secret-vaulthalla-treasure-room-ye-who-enter-achievement-guide/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/vaulthalla-secret-room-borderlands-3/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_76",
+      "tip": {"fr": "Tu pars sans ton équipement ni tes compétences d'action. Ramasse vite tout ce que tu trouves : tu n'as qu'une vie.", "en": "You start without your gear or your action skills. Quickly grab everything you find: you only have one life."},
+      "sources": [
+        {"name": "MentalMars", "url": "https://mentalmars.com/game-news/borderlands-3-new-game-mode-arms-race-review/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/borderlands-3-arms-race-takes-cues-from-the-divisions-survival-out-november-10th"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_77",
+      "tip": {"fr": "Seul ce que tu extrais est gardé : si tu meurs avant, tout est perdu. Extrais donc tes objets dès que tu peux.", "en": "Only what you extract is kept: if you die first, everything is lost. So extract your items as soon as you can."},
+      "sources": [
+        {"name": "MentalMars", "url": "https://mentalmars.com/game-news/borderlands-3-new-game-mode-arms-race-review/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/borderlands-3-arms-race-takes-cues-from-the-divisions-survival-out-november-10th"}
       ]
     }
   ]
