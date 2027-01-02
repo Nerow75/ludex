@@ -163,6 +163,15 @@
       ]
     },
     {
+      "achievement": "NEW_ACHIEVEMENT_1_31",
+      "tip": {"fr": "Cette quête démarre avec une lettre posée près de l'endroit où tu achètes l'appareil photo.", "en": "This quest starts with a letter left near the place where you buy the camera."},
+      "spoiler": {"fr": "La lettre est près du bureau de poste du Vatican. Avec la clé des égouts, passe par la tour de Nicolas V, prends le journal dans le coffre, puis rapporte-le à sœur Catherine, à la chapelle Sixtine.", "en": "The letter is by the Vatican Post Office. With the Sewer Key, go through the Tower of Nicholas V, take the diary from the chest, then bring it to Sister Catherine in the Sistine Chapel."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/indiana-jones-and-the-great-circle/indiana-jones-and-the-great-circle-mad-priest-fieldwork-side-quest-and-trophy/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/521337/article/indiana-jones-and-the-great-circle-the-mad-priest-fieldwork-walkthrough/"}
+      ]
+    },
+    {
       "achievement": "NEW_ACHIEVEMENT_2_0",
       "tip": {"fr": "Cette quête s'ouvre très tôt dans la première grande zone. Fouille les tentes militaires et lis ce que tu y trouves.", "en": "This quest opens very early in the first large area. Search the military tents and read what you find."},
       "spoiler": {"fr": "Lis le rapport de vol dans la tente juste devant la bibliothèque apostolique. Parle ensuite au professeur Savage, puis libère Sidney dans la caserne.", "en": "Read the theft report in the tent right outside the Apostolic Library. Then talk to Professor Savage and free Sidney from the barracks."},

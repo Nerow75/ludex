@@ -1,18 +1,66 @@
 {
   "appid": 1364780,
   "game": "Street Fighter 6",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "ACHIEVEMENT_34": {"fr": "À la fin du voyage", "en": "At Journey's End"},
     "ACHIEVEMENT_35": {"fr": "Petit scarabée deviendra grand", "en": "Leaving the Nest"}
   },
   "tips": [
     {
+      "achievement": "ACHIEVEMENT_9",
+      "tip": {"fr": "Ton avatar se joue en commandes modernes au départ. Pour passer en classiques, avance un peu dans le World Tour, puis change le type de commandes des combats d'avatar dans les options.", "en": "Your avatar starts with Modern controls. To use Classic, play a little of World Tour, then change the Avatar Battle control type in the options."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/street-fighter-6-how-to-change-to-modern-or-classic-controls"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/467807/article/street-fighter-6-how-to-switch-to-classic-controls/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_10",
+      "tip": {"fr": "Ton avatar se joue en commandes modernes au départ. Pour passer en classiques, avance un peu dans le World Tour, puis change le type de commandes des combats d'avatar dans les options.", "en": "Your avatar starts with Modern controls. To use Classic, play a little of World Tour, then change the Avatar Battle control type in the options."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/street-fighter-6-how-to-change-to-modern-or-classic-controls"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/467807/article/street-fighter-6-how-to-switch-to-classic-controls/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_11",
+      "tip": {"fr": "Ton avatar se joue en commandes modernes au départ. Pour passer en classiques, avance un peu dans le World Tour, puis change le type de commandes des combats d'avatar dans les options.", "en": "Your avatar starts with Modern controls. To use Classic, play a little of World Tour, then change the Avatar Battle control type in the options."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/street-fighter-6-how-to-change-to-modern-or-classic-controls"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/467807/article/street-fighter-6-how-to-switch-to-classic-controls/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_16",
+      "tip": {"fr": "Dans le Battle Hub, va au Game Center et assieds-toi à une borne d'arcade : les anciens jeux sont là.", "en": "In the Battle Hub, go to the Game Center and sit at an arcade cabinet: the old games are there."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/467811/article/street-fighter-6-how-to-play-final-fight-other-arcade-classics-easter-egg-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/street-fighter-6-reveals-new-characters-extreme-battle-world-tour-details-and-more"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_17",
+      "tip": {"fr": "Dans le Battle Hub, va au Game Center et assieds-toi à une borne d'arcade : les anciens jeux sont là.", "en": "In the Battle Hub, go to the Game Center and sit at an arcade cabinet: the old games are there."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/467811/article/street-fighter-6-how-to-play-final-fight-other-arcade-classics-easter-egg-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/street-fighter-6-reveals-new-characters-extreme-battle-world-tour-details-and-more"}
+      ]
+    },
+    {
       "achievement": "ACHIEVEMENT_33",
       "tip": {"fr": "Offre des cadeaux plutôt que de tout miser sur les combats. Chaque maître a ses préférés, qui rapportent bien plus : garde ton argent pour un seul maître.", "en": "Give gifts rather than rely on fights alone. Each master has favorites that are worth much more: keep your money for a single master."},
       "sources": [
         {"name": "Diamond Lobby", "url": "https://diamondlobby.com/street-fighter-6/best-gifts-sf6/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/street-fighter-6-best-gifts-to-increase-bond-levels-with-all-world-tour-masters"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_36",
+      "tip": {"fr": "Ces petits boulots sont de courts mini-jeux. Il y en a dès Metro City, et tu peux les refaire autant que tu veux.", "en": "These part-time jobs are short minigames. Metro City already has some, and you can replay them as often as you like."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/street-fighter-6-guide-how-to-earn-zenny-and-level-up-quickly"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/street-fighter-6-how-to-earn-money-or-zenny-in-world-tour"}
       ]
     }
   ]
