@@ -1,0 +1,65 @@
+{
+  "appid": 1493640,
+  "game": "Banishers: Ghosts of New Eden",
+  "checked": "2027-01-02",
+  "hidden": {
+    "ACH_FIRST_PACT": {"fr": "Parole d’honneur", "en": "A Promise made"},
+    "ACH_SECOND_PACT": {"fr": "Promesse finale", "en": "Final Promise"},
+    "ACH_REUNION": {"fr": "Retrouvailles", "en": "Reunion"},
+    "ACH_BEAST": {"fr": "Sale bête", "en": "No more Beast"},
+    "ACH_PUPPETEER": {"fr": "Marionnette cassée", "en": "Broken Puppet"},
+    "ACH_ENTITY": {"fr": "Injustice pour tous", "en": "Injustice For All"},
+    "ACH_AUL_SAUL": {"fr": "Vieille tête de mousse", "en": "Old moss-head"},
+    "ACH_CALENDRE": {"fr": "Adieu, Nazuku", "en": "Nazuku no more"},
+    "ACH_NIGHTMARE": {"fr": "Bonne nuit", "en": "The Curse is lifted"},
+    "ACH_MKC_THICKSKIN": {"fr": "Mon amie la Rose", "en": "Rose's fate"},
+    "ACH_MKC_PENNINGTON": {"fr": "Cour martiale", "en": "Burden of Command"},
+    "ACH_MKC_HASKELL": {"fr": "Jury jugé", "en": "Judged Jury"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_NWD_PRIMER_BOOK",
+      "missable": true,
+      "tip": {"fr": "Hugh doit rester en vie à la fin de son affaire de hantise, sinon la quête des bibles ne s'ouvre pas.", "en": "Hugh must be alive at the end of his Haunting Case, otherwise the Bible quest does not open."},
+      "spoiler": {"fr": "À la fin de « Saints and Sinners », bannis Marcy. Repose-toi dans un abri, puis reviens aux Harrows : Hugh lance la quête des bibles.", "en": "At the end of \"Saints and Sinners\", banish Marcy. Rest at a shelter, then come back to the Harrows: Hugh starts the Bible quest."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/banishers-ghost-of-new-eden-teachers-pet-achievement/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15442-banishers-ghosts-of-new-eden-teachers-pet-achievement-where-to-find-all-15-bible-locations"}
+      ]
+    },
+    {
+      "achievement": "ACH_LOCKED_CHEST",
+      "tip": {"fr": "La clé est toujours quelque part à proximité du coffre, parfois bien cachée.", "en": "The key is always somewhere near the chest, sometimes well hidden."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/banishers-ghost-of-new-eden-locksmith-achievement/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15444-banishers-ghosts-of-new-eden-locked-chest-and-key-locations"}
+      ]
+    },
+    {
+      "achievement": "ACH_COLLECTIBLE",
+      "tip": {"fr": "32 objets en tout. Fouille bien la ville au tout début, avant de partir : il y en a déjà.", "en": "32 items in all. Search the town well at the very start, before you leave: some are already there."},
+      "spoiler": {"fr": "Les deux premiers sont dans la maison de Charles Davenport et dans l'école. Un autre se trouve dans la maison proche de la salle de réunion, quand tu reviens en ville à la fin.", "en": "The first two are in Charles Davenport's house and in the schoolhouse. Another one is in the house closest to the meeting house, when you come back to town at the end."},
+      "sources": [
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/banishers-ghosts-of-new-eden-guide-all-collectibles-locations"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15445-banishers-ghosts-of-new-eden-collectibles-locations"}
+      ]
+    },
+    {
+      "achievement": "ACH_SOUL_GRABBER",
+      "tip": {"fr": "Il y en a 128 dans le jeu : 50 suffisent. Il faut le fusil pour les ouvrir.", "en": "There are 128 in the game: 50 are enough. You need the rifle to open them."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/banishers-ghost-of-new-eden-the-good-hunter-achievement/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15446-banishers-ghosts-of-new-eden-soul-grabber-locations"}
+      ]
+    },
+    {
+      "achievement": "ACH_TREASURE_MAP",
+      "tip": {"fr": "Certains trésors contiennent une autre carte, et leur cachette peut être dans une autre région.", "en": "Some treasures contain another map, and the hiding place can be in a different region."},
+      "spoiler": {"fr": "La première carte est dans la boutique de Sincere Parris, au camp des chasseurs. Son trésor est au bord de l'eau, près de l'endroit où Red se réveille.", "en": "The first map is in Sincere Parris' shop, in Hunter's Camp. Its treasure is by the water, near the place where Red wakes up."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/banishers-ghost-of-new-eden-prospector-achievement/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15443-banishers-ghosts-of-new-eden-treasure-map-locations"}
+      ]
+    }
+  ]
+}

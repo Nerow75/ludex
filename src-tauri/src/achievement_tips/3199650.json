@@ -1,0 +1,124 @@
+{
+  "appid": 3199650,
+  "game": "Pathologic 3",
+  "checked": "2027-01-02",
+  "hidden": {
+    "Day1_Enter": {"fr": "I wish I could look you in the face", "en": "I wish I could look you in the face"},
+    "Day2_Enter": {"fr": "I used to talk to Burakh a lot", "en": "I used to talk to Burakh a lot"},
+    "Day3_Enter": {"fr": "They all await a leader to follow", "en": "They all await a leader to follow"},
+    "Day4_Enter": {"fr": "Do not be confused by the turmoil", "en": "Do not be confused by the turmoil"},
+    "Day5_Enter": {"fr": "We were waiting for you, dear Bachelor", "en": "We were waiting for you, dear Bachelor"},
+    "Day6_Enter": {"fr": "Are you weary, my boy?", "en": "Are you weary, my boy?"},
+    "Day7_Enter": {"fr": "The Inquisitor’s role will prove more modest than he expects", "en": "The Inquisitor’s role will prove more modest than he expects"},
+    "Day8_Enter": {"fr": "The town must outgrow its swaddling clothes", "en": "The town must outgrow its swaddling clothes"},
+    "Day9_Enter": {"fr": "I see a doomed soul now", "en": "I see a doomed soul now"},
+    "Day10_Enter": {"fr": "I loved Nina like a sister", "en": "I loved Nina like a sister"},
+    "Day11_Enter": {"fr": "Soon you will be forced to choose", "en": "Soon you will be forced to choose"},
+    "Day12_Enter": {"fr": "May I look upon your face?", "en": "May I look upon your face?"},
+    "True_Immortality": {"fr": "True Immortality", "en": "True Immortality"},
+    "Price_Of_Miracle": {"fr": "The Price of a Miracle", "en": "The Price of a Miracle"},
+    "Miracle_Seeker": {"fr": "Miracle-Seeker", "en": "Miracle-Seeker"},
+    "Academician": {"fr": "Academician", "en": "Academician"},
+    "Outcome_Preordained": {"fr": "An Outcome Preordained", "en": "An Outcome Preordained"},
+    "Escape": {"fr": "Escape", "en": "Escape"},
+    "Rot": {"fr": "Rot", "en": "Rot"},
+    "Fiasco": {"fr": "Fiasco", "en": "Fiasco"},
+    "True_Death": {"fr": "True Death", "en": "True Death"}
+  },
+  "tips": [
+    {
+      "achievement": "Young_Doctor",
+      "tip": {"fr": "Un diagnostic validé ne se change plus. Interroge, examine, et fais un prélèvement quand plusieurs maladies collent encore.", "en": "A confirmed diagnosis cannot be changed. Ask, examine, and take a sample when several diseases still fit."},
+      "spoiler": {"fr": "Jour 4 : Luta, Anemic Vasculopathy ; Finch, Burning Fever ; Filat, Nephropathia Epidemica. Jour 5 : Bobok, Burning Fever ; Oktay, Stoneskin ; Sharp, Consumption. Les guides donnent la suite.", "en": "Day 4: Luta, Anemic Vasculopathy; Finch, Burning Fever; Filat, Nephropathia Epidemica. Day 5: Bobok, Burning Fever; Oktay, Stoneskin; Sharp, Consumption. The guides list the rest."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/pathologic-3/pathologic-3-patient-diagnoses-how-to-diagnose-patients/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/pathologic-3-hospital-patient-diagnosis"}
+      ]
+    },
+    {
+      "achievement": "True_Immortality",
+      "tip": {"fr": "Impossible à préparer du premier coup : garde de l'Amalgam pour revenir au jour 2.", "en": "You cannot set it up on the first try: keep some Amalgam to go back to Day 2."},
+      "spoiler": {"fr": "Garde Karminsky en vie et arrête Aglaya Lilich au jour 2, ce qui demande du tabac et de la belladone. Apprends le secret de Simon Kain, entre dans le Polyèdre le jour 12 et sauve-le.", "en": "Keep Karminsky alive and stop Aglaya Lilich on Day 2, which takes tobacco and belladonna. Learn Simon Kain's secret, enter the Polyhedron on Day 12 and save it."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/pathologic-3/pathologic-3-endings-how-to-unlock-all-game-endings-and-achievements/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/pathologic-3-all-endings-unlock-them"}
+      ]
+    },
+    {
+      "achievement": "Price_Of_Miracle",
+      "tip": {"fr": "Presque les mêmes étapes qu'une autre fin, avec une chose à ne pas savoir.", "en": "Almost the same steps as another ending, with one thing you must not know."},
+      "spoiler": {"fr": "Garde Karminsky en vie, arrête Aglaya Lilich au jour 2 et sauve le Polyèdre, sans connaître le secret de Simon Kain. Si tu l'as déjà appris, le prophète des rats peut l'effacer, à condition d'avoir fait la quête de Katerina Saburov au jour 5.", "en": "Keep Karminsky alive, stop Aglaya Lilich on Day 2 and save the Polyhedron, without knowing Simon Kain's secret. If you already learned it, the Rat Prophet can erase it, as long as you did Katerina Saburov's quest on Day 5."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/pathologic-3/pathologic-3-endings-how-to-unlock-all-game-endings-and-achievements/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/pathologic-3-all-endings-unlock-them"}
+      ]
+    },
+    {
+      "achievement": "Miracle_Seeker",
+      "tip": {"fr": "Cette fin dépend de ce que tu as appris en route et d'un choix le dernier jour.", "en": "This ending depends on what you learned along the way and on a choice on the last day."},
+      "spoiler": {"fr": "Il faut connaître le secret de Simon Kain, entrer dans le Polyèdre le jour 12, puis le faire détruire. Tu peux choisir toi-même sa destruction.", "en": "You need to know Simon Kain's secret, enter the Polyhedron on Day 12, then have it destroyed. You can choose its destruction yourself."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/pathologic-3/pathologic-3-endings-how-to-unlock-all-game-endings-and-achievements/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/pathologic-3-all-endings-unlock-them"}
+      ]
+    },
+    {
+      "achievement": "Academician",
+      "tip": {"fr": "Cette fin se gagne surtout par ce que tu évites de faire.", "en": "This ending is mostly earned by what you avoid doing."},
+      "spoiler": {"fr": "Ne va pas dans la rue de Stvorki, n'apprends pas le secret de Simon Kain et n'entre pas dans le Polyèdre. Fais-le détruire le jour 12.", "en": "Do not visit the street in Stvorki, do not learn Simon Kain's secret and do not enter the Polyhedron. Have it destroyed on Day 12."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/pathologic-3/pathologic-3-endings-how-to-unlock-all-game-endings-and-achievements/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/pathologic-3-all-endings-unlock-them"}
+      ]
+    },
+    {
+      "achievement": "Escape",
+      "tip": {"fr": "Cette fin se déclenche avant le jour 12. Une personne précise doit encore être en vie.", "en": "This ending triggers before Day 12. One specific person must still be alive."},
+      "spoiler": {"fr": "C'est Bad Grief. Sauve-le au jour 4, aux entrepôts, en parlant aux deux bandits devant chez lui, puis termine sa quête du jour 7.", "en": "It is Bad Grief. Save him on Day 4, at the Warehouses, by talking to the two bandits outside his place, then finish his Day 7 quest."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/pathologic-3/pathologic-3-endings-how-to-unlock-all-game-endings-and-achievements/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/pathologic-3-all-endings-unlock-them"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/pathologic-3/pathologic-3-bad-grief-how-to-save-bad-grief-on-day-4/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/pathologic-3-save-bad-grief-day-4-last-trade-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "Rot",
+      "tip": {"fr": "Tout se joue sur un choix du jour 11.", "en": "It all comes down to a choice on Day 11."},
+      "spoiler": {"fr": "Le jour 11, ne fais pas sortir les enfants du Polyèdre.", "en": "On Day 11, do not get the children out of the Polyhedron."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/pathologic-3/pathologic-3-endings-how-to-unlock-all-game-endings-and-achievements/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/pathologic-3-all-endings-unlock-them"}
+      ]
+    },
+    {
+      "achievement": "Fiasco",
+      "tip": {"fr": "Il faut que la quête principale échoue.", "en": "The main quest has to fail."},
+      "spoiler": {"fr": "Arrive à la fin sans avoir découvert la cause de la peste. Le jour 11, ne suis pas la piste de Burakh.", "en": "Reach the end without having found out what causes the plague. On Day 11, do not follow up with Burakh."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/pathologic-3/pathologic-3-endings-how-to-unlock-all-game-endings-and-achievements/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/pathologic-3-all-endings-unlock-them"}
+      ]
+    },
+    {
+      "achievement": "True_Death",
+      "tip": {"fr": "Attention : la sauvegarde est perdue. Garde ce succès pour une partie à part.", "en": "Careful: the save is lost. Keep this one for a separate run."},
+      "spoiler": {"fr": "Meurs sans Amalgam. Le jeu te laisse une seule chance de refaire ta réserve ; recommence une fois de plus et c'est fini.", "en": "Die with no Amalgam left. The game gives you a single chance to refill; do it once more and it is over."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/pathologic-3-how-to-get-amalgam/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/pathologic-3-get-amalgam"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/pathologic-3/pathologic-3-endings-how-to-unlock-all-game-endings-and-achievements/"}
+      ]
+    },
+    {
+      "achievement": "Lone_Cub",
+      "tip": {"fr": "Il suffit de ne pas intervenir quand ses amis sont en danger. Les jours 3 et 4 comptent déjà.", "en": "Just do not step in when his friends are in danger. Days 3 and 4 already matter."},
+      "spoiler": {"fr": "Sans ton aide, Rubin est enterré vivant le jour 4 et Bad Grief est tué le même jour. Rubin sert beaucoup à l'enquête : fais-le sur une partie ou une boucle à part.", "en": "Without your help, Rubin is buried alive on Day 4 and Bad Grief is killed the same day. Rubin matters a lot to the investigation: do this on a separate run or loop."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/pathologic-3/pathologic-3-haruspex-unlocking-the-lone-cub-achievement/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/pathologic-3-save-rubin-day-4-graces-visions-walkthrough/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/pathologic-3-save-bad-grief-day-4-last-trade-walkthrough/"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "appid": 1449200,
+  "game": "AI: THE SOMNIUM FILES - nirvanA Initiative",
+  "checked": "2027-01-02",
+  "hidden": {
+    "001": {"fr": "Determination", "en": "Determination"},
+    "002": {"fr": "Egoism", "en": "Egoism"},
+    "003": {"fr": "Nirvana", "en": "Nirvana"},
+    "004": {"fr": "Persona", "en": "Persona"},
+    "005": {"fr": "Causality", "en": "Causality"},
+    "006": {"fr": "Svabhava", "en": "Svabhava"},
+    "007": {"fr": "Untethered", "en": "Untethered"},
+    "008": {"fr": "Rainbow", "en": "Rainbow"},
+    "009": {"fr": "Vajra", "en": "Vajra"},
+    "010": {"fr": "Inevitability", "en": "Inevitability"},
+    "011": {"fr": "Ill-fated", "en": "Ill-fated"},
+    "012": {"fr": "Sisyphean", "en": "Sisyphean"},
+    "013": {"fr": "All's Right With The World", "en": "All's Right With The World"},
+    "014": {"fr": "Komeji and Shoma END", "en": "Komeji and Shoma END"},
+    "015": {"fr": "Explosion END", "en": "Explosion END"},
+    "016": {"fr": "Resolution END", "en": "Resolution END"},
+    "017": {"fr": "Gen and Amame END", "en": "Gen and Amame END"},
+    "018": {"fr": "Kizuna and Lien END", "en": "Kizuna and Lien END"},
+    "019": {"fr": "閭｡陜ｶ荵句､｢邱ｨEND", "en": "閭｡陜ｶ荵句､｢邱ｨEND"},
+    "020": {"fr": "Destination Atami END", "en": "Destination Atami END"},
+    "021": {"fr": "Case Closed: Dead at Dvaita", "en": "Case Closed: Dead at Dvaita"},
+    "022": {"fr": "Case Closed: Daring Escape at Naix", "en": "Case Closed: Daring Escape at Naix"},
+    "023": {"fr": "Case Closed: Amame's Actions", "en": "Case Closed: Amame's Actions"},
+    "024": {"fr": "Case Closed: Corpse Transport", "en": "Case Closed: Corpse Transport"},
+    "025": {"fr": "Case Closed: Mystery at Yoyagi", "en": "Case Closed: Mystery at Yoyagi"},
+    "026": {"fr": "Case Closed: Horadori Institute's Holding Cell", "en": "Case Closed: Horadori Institute's Holding Cell"},
+    "027": {"fr": "Case Closed: Blackout Amusement", "en": "Case Closed: Blackout Amusement"},
+    "032": {"fr": "Cornea Collector", "en": "Cornea Collector"},
+    "033": {"fr": "Powergamer", "en": "Powergamer"},
+    "034": {"fr": "Gacha Got Ya", "en": "Gacha Got Ya"},
+    "035": {"fr": "An Awkward Halloween", "en": "An Awkward Halloween"},
+    "036": {"fr": "Quiz King", "en": "Quiz King"},
+    "037": {"fr": "Kusemon Master", "en": "Kusemon Master"},
+    "038": {"fr": "A...do...roo...ster...", "en": "A...do...roo...ster..."},
+    "039": {"fr": "All-Japan Shoe Toss Champion", "en": "All-Japan Shoe Toss Champion"},
+    "040": {"fr": "Surviving Hell's Kitchen", "en": "Surviving Hell's Kitchen"},
+    "041": {"fr": "Kunoichi vs. Mad Scientist", "en": "Kunoichi vs. Mad Scientist"},
+    "042": {"fr": "High Inquisitor", "en": "High Inquisitor"},
+    "043": {"fr": "Hanako's Nightmare BAD END", "en": "Hanako's Nightmare BAD END"},
+    "044": {"fr": "Stan Boss.", "en": "Stan Boss."},
+    "045": {"fr": "He Who Shall Not Be Named", "en": "He Who Shall Not Be Named"},
+    "046": {"fr": "Courtesy Chocolate", "en": "Courtesy Chocolate"},
+    "047": {"fr": "Nu-Folk Anthem", "en": "Nu-Folk Anthem"},
+    "048": {"fr": "YOU FOUND IT!", "en": "YOU FOUND IT!"}
+  },
+  "tips": [
+    {
+      "achievement": "019",
+      "tip": {"fr": "À faire après avoir fini l'histoire. Note bien le nombre que l'épilogue te donne : il change d'un joueur à l'autre.", "en": "Do it after finishing the story. Write down the number the epilogue gives you: it differs from player to player."},
+      "spoiler": {"fr": "Dans l'épilogue, va au bureau du président de Naix Japan et note le nombre. Retourne au chapitre 1 de Ryuki, au même bureau, réponds deux fois oui, entre le nombre, traverse le mur au grand symbole, parle à Tokiko et choisis de partager.", "en": "In the epilogue, go to the Naix Japan president's office and write down the number. Go back to Ryuki's chapter 1, same office, answer yes twice, enter the number, walk through the wall with the big symbol, talk to Tokiko and choose to share."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/ai-the-somnium-files-nirvana-initiative-%e9%96%ad%e9%99%9c%ef%bd%b6%e8%8d%b5%e5%8f%a5%e9%82%b1%ef%bd%a8-end-clear-ryuki-chapter-diverge-trophy-achievement-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/ai-the-somnium-files-nirnava-initiative-end-trophy-guide-how-to-unlock-ryukis-diverge"}
+      ]
+    },
+    {
+      "achievement": "020",
+      "tip": {"fr": "Insiste auprès de la réceptionniste : la même réponse, plusieurs fois de suite.", "en": "Keep insisting with the receptionist: the same answer, several times in a row."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/ai-the-somnium-files-nirvana-initiative-destination-atami-end-atami-receptionist-trophy-achievement-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/ai-the-somnium-files-nirvana-initiative-destination-atami-end-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "021",
+      "tip": {"fr": "Trois bonnes réponses suffisent, sans rien choisir d'autre.", "en": "Three right answers are enough, without picking anything else."},
+      "spoiler": {"fr": "Examine le corps, réponds que la rigidité cadavérique s'est relâchée, puis examine de nouveau le corps en mode rayons X.", "en": "Examine the body, answer that the rigor mortis softened, then examine the body again in X-ray mode."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/ai-the-somnium-files-nirvana-initiative-case-closed-dead-at-dvaita-trophy-achievement-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/ai-the-somnium-files-nirvana-initiative-case-closed-dead-at-dvaita-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "022",
+      "tip": {"fr": "Deux choix, puis un code à sept chiffres.", "en": "Two choices, then a seven-digit code."},
+      "spoiler": {"fr": "Choisis d'utiliser la force les deux fois, puis entre le code. Cherche son indice autour de toi, ou lis-le dans les guides en lien.", "en": "Choose to use force both times, then enter the code. Look around for its hint, or read it in the linked guides."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/ai-the-somnium-files-nirvana-initiative-case-closed-daring-escape-at-naix-trophy-achievement-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/ai-the-somnium-files-nirvana-initiative-case-closed-daring-escape-at-naix-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "023",
+      "tip": {"fr": "Suis les traces une par une, sans rien examiner d'autre.", "en": "Follow the traces one by one, without examining anything else."},
+      "spoiler": {"fr": "Examine les cordes au sol, puis l'appareil photo renversé, puis la bouilloire, puis la porte près des traces de pas. Passe ensuite en vision spéciale : une silhouette se cache près des mannequins.", "en": "Examine the ropes on the ground, then the camera, then the kettle, then the door next to the footprints. Then switch to the special vision: a figure is hiding near the mannequins."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/ai-the-somnium-files-nirvana-initiative-case-closed-amames-actions-trophy-achievement-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/ai-the-somnium-files-nirvana-initiative-case-closed-amames-actions-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "024",
+      "tip": {"fr": "Trois bonnes réponses suffisent, sans rien choisir d'autre.", "en": "Three right answers are enough, without picking anything else."},
+      "spoiler": {"fr": "Réponds que le corps est passé par-dessus le terrain de foot, examine la ligne médiane, puis choisis le robot.", "en": "Answer that the body went over the soccer field, examine the halfway line, then choose the robot."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/ai-the-somnium-files-nirvana-initiative-case-closed-corpse-transport-trophy-achievement-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/ai-the-somnium-files-nirvana-initiative-case-closed-corpse-transport-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "025",
+      "tip": {"fr": "Une énigme de lettres, puis un seul objet à examiner.", "en": "A letter puzzle, then a single object to examine."},
+      "spoiler": {"fr": "Le mot à trouver est ALFREE. Examine ensuite le distributeur de boissons et choisis de le frapper avec le tuyau.", "en": "The word to find is ALFREE. Then examine the vending machine and choose to hit it with the pipe."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/ai-the-somnium-files-nirvana-initiative-case-closed-mystery-at-yoyagi-trophy-achievement-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/ai-the-somnium-files-nirvana-initiative-case-closed-mystery-at-yoyagi-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "026",
+      "tip": {"fr": "Quatre choses à toucher, dans l'ordre, et rien d'autre.", "en": "Four things to touch, in order, and nothing else."},
+      "spoiler": {"fr": "Allume avec l'interrupteur derrière toi, actionne l'interrupteur caché du mur d'en face, examine la dent au sol, puis l'interrupteur au pied juste à côté.", "en": "Turn the lights on with the switch behind you, press the hidden switch on the opposite wall, examine the tooth on the floor, then the foot switch right next to it."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/ai-the-somnium-files-nirvana-initiative-case-closed-horadori-institute-holding-cell-trophy-achievement-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/ai-the-somnium-files-nirvana-initiative-case-closed-horadori-institute-holding-cell-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "027",
+      "tip": {"fr": "Trois bonnes réponses suffisent, sans rien choisir d'autre.", "en": "Three right answers are enough, without picking anything else."},
+      "spoiler": {"fr": "Réponds que les vêtements ont été retirés de la valise, examine le corps sur la scène, puis le sol juste à côté.", "en": "Answer that the clothes were removed from the suitcase, examine the body on the stage, then the floor right next to it."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/ai-the-somnium-files-nirvana-initiative-case-closed-blackout-amusement-trophy-achievement-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/ai-the-somnium-files-nirvana-initiative-case-closed-blackout-amusement-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "032",
+      "tip": {"fr": "Chaque Somnium cache cinq yeux. Fais-les un par un, avec la liste du guide ouverte.", "en": "Every Somnium hides five eyeballs. Clear them one at a time, with the guide's list open."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/ai-the-somnium-files-nirvana-initiative-all-eyeballs-locations-ryukis-somnium/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/ai-the-somnium-files-nirvana-initiative-all-eyeball-locations-cornea-collector"}
+      ]
+    },
+    {
+      "achievement": "035",
+      "tip": {"fr": "Trois objets à porter pendant le Somnium de Ryuki. Les deux derniers sont au même endroit.", "en": "Three items to wear during Ryuki's Somnium. The last two are in the same place."},
+      "spoiler": {"fr": "La citrouille est dans le bureau. Continue jusqu'à pouvoir tirer sur Ryuki, fais-le, puis enfile les chaussures sur la droite et ramasse le tuyau au sol dans la même zone.", "en": "The pumpkin is in the office. Go on until you can shoot Ryuki, do it, then wear the shoes on the right and equip the pipe lying on the ground in the same area."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/ai-the-somnium-files-nirvana-initiative-an-awkward-halloween-pumpkin-loafers-metal-pipe-trophy-achievement-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/ai-the-somnium-files-nirvana-initiative-an-awkward-halloween-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "038",
+      "tip": {"fr": "Tout se passe autour du réfrigérateur, dans le Somnium de Shoma.", "en": "It all happens around the refrigerator, in Shoma's Somnium."},
+      "spoiler": {"fr": "Examine le réfrigérateur et choisis de le soulever. Va ensuite à la marmite juste à côté et fais-la chauffer.", "en": "Examine the refrigerator and choose to lift it. Then go to the pot right next to it and heat it up."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/ai-the-somnium-files-nirvana-initiative-a-do-roo-ster-cursed-by-adorooster-trophy-achievement-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/ai-the-somnium-files-nirvana-initiative-adorooster-trophy-guide"}
+      ]
+    }
+  ]
+}

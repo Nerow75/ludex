@@ -1,0 +1,148 @@
+{
+  "appid": 1491410,
+  "game": "Eternal Strands",
+  "checked": "2027-01-02",
+  "hidden": {
+    "NAR_PT1_01": {"fr": "Ouvrir le Voile", "en": "Parting the Veil"},
+    "NAR_PT1_02": {"fr": "Chute des titans", "en": "Titan, Fall"},
+    "NAR_PT2_03": {"fr": "Battage en brèche", "en": "Once More Unto..."},
+    "NAR_PT4_04": {"fr": "La paire parfaite", "en": "A Perfect Pairing"},
+    "NAR_PT4_05": {"fr": "Prise de bec", "en": "A Frayed Knot"},
+    "NAR_PT5_06": {"fr": "Personne n'a dit que c'était simple", "en": "Nobody Said It Was Easy"},
+    "NAR_PT6_07": {"fr": "Chaleur sèche", "en": "It's a Dry Heat"},
+    "NAR_PT6_08": {"fr": "... En cendres", "en": "...To Ashes"},
+    "NAR_PT7_09": {"fr": "La pointe du progrès", "en": "Point Made"},
+    "COM_ORI_10": {"fr": "Culte de la grandeur", "en": "Cultivating Greatness"},
+    "COM_CAS_11": {"fr": "Au-delà de nos rêves", "en": "What Dreams May Come"},
+    "COM_SEV_12": {"fr": "Série de tubes", "en": "A Series of Tubes"},
+    "COM_LAE_13": {"fr": "Au-delà de la vérité", "en": "More than Truth"},
+    "COM_SOL_14": {"fr": "Perdu et retrouvé", "en": "Lost and Found"},
+    "COM_ARE_15": {"fr": "Initiative audacieuse", "en": "A Bold Initiative"},
+    "COM_DAH_16": {"fr": "Renoueuse", "en": "Mending Mindset"},
+    "MAG_EPI_31": {"fr": "Progéniture du vide", "en": "Voidsewn"},
+    "EXP_COL_49": {"fr": "Can I Pet That Krel ?", "en": "Can I Pet That Krel?"}
+  },
+  "tips": [
+    {
+      "achievement": "CRA_ARM_24",
+      "tip": {"fr": "Un ensemble de quatre pièces se trouve dès la première zone.", "en": "A four-piece set can be found in the very first area."},
+      "spoiler": {"fr": "C'est l'ensemble Opportunist, à Glintwood Hollow : la cuirasse en bas de l'ascenseur, derrière la porte à brûler, les bracelets dans la grotte gelée, le masque près d'une charrette en haut de la colline.", "en": "It is the Opportunist set, in Glintwood Hollow: the cuirass down the lift behind the door you burn, the bracers in the frozen cave, the mask by a cart up the hill."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/eternal-strands/eternal-strands-matter-over-mind-arkon-trophy/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-weapon-and-armor-locations-in-eternal-strands/"}
+      ]
+    },
+    {
+      "achievement": "CRA_ARM_26",
+      "tip": {"fr": "Il faut d'abord trouver les plans en explorant : 39 armes et armures sont cachées dans le monde.", "en": "You first have to find the designs by exploring: 39 weapons and armor pieces are hidden around the world."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/eternal-strands/eternal-strands-all-armor-and-weapon-locations/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-weapon-and-armor-locations-in-eternal-strands/"}
+      ]
+    },
+    {
+      "achievement": "STA_LVL_27",
+      "tip": {"fr": "Recycle tes objets inutiles en fournitures de camp, et repasse voir Casmyr à mesure que l'histoire avance : les derniers niveaux s'ouvrent plus tard.", "en": "Salvage your spare items into camp supplies, and check back with Casmyr as the story moves on: the last levels open later."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/eternal-strands/eternal-strands-how-to-craft-weapons-and-armor/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-upgrade-magic-powers-strands-in-eternal-strands/"}
+      ]
+    },
+    {
+      "achievement": "STA_LVL_28",
+      "tip": {"fr": "Casmyr améliore les stations contre des fournitures de camp. Recycle auprès de ce personnage ce qui ne te sert plus pour en obtenir.", "en": "Casmyr upgrades the stations in exchange for camp supplies. Salvage what you no longer need to get some."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/eternal-strands/eternal-strands-how-to-craft-weapons-and-armor/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-upgrade-magic-powers-strands-in-eternal-strands/"}
+      ]
+    },
+    {
+      "achievement": "MAG_EPI_29",
+      "tip": {"fr": "Ses rivets tiennent l'armure. Casse-les et le point à prélever apparaît.", "en": "Its rivets hold the armor. Break them and the harvest point appears."},
+      "spoiler": {"fr": "Grimpe sur ses épaules, casse les quatre rivets des épaulières, puis les deux cachés dessous. La plaque du torse tombe : le point est derrière.", "en": "Climb onto its shoulders, break the four rivets on the shoulder pads, then the two hidden underneath. The chest plate falls off: the point is behind it."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/526721/article/eternal-strands-how-to-harvest-all-bosses/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-harvest-all-bosses-weave-strand-eternal-strands/"}
+      ]
+    },
+    {
+      "achievement": "MAG_EPI_30",
+      "tip": {"fr": "Tout ce qui brille sur lui se casse. Une fois tout brisé, le point à prélever apparaît.", "en": "Everything that glows on it can be broken. Once all of it is smashed, the harvest point appears."},
+      "spoiler": {"fr": "Vise les quatre pattes, le dos et la queue. Ces parties s'illuminent juste avant une attaque. Le point à prélever se trouve ensuite sur la queue.", "en": "Aim for the four legs, the back and the tail. These parts light up right before an attack. The harvest point then shows up on the tail."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/526721/article/eternal-strands-how-to-harvest-all-bosses/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-harvest-all-bosses-weave-strand-eternal-strands/"}
+      ]
+    },
+    {
+      "achievement": "MAG_EPI_32",
+      "tip": {"fr": "Cinq sceaux ronds entretiennent son feu. Brise-les tous pour l'éteindre.", "en": "Five round seals keep its fire going. Break them all to put it out."},
+      "spoiler": {"fr": "Deux sont à l'arrière des jambes, un sur le bras gauche, un sur le torse, un en haut du sceptre. Quand le feu du chapeau s'éteint, grimpe dessus et prélève.", "en": "Two are on the back of the legs, one on the left arm, one on the chest, one at the top of the staff. When the fire on the hat goes out, climb onto it and harvest."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/526721/article/eternal-strands-how-to-harvest-all-bosses/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-harvest-all-bosses-weave-strand-eternal-strands/"}
+      ]
+    },
+    {
+      "achievement": "MAG_EPI_33",
+      "tip": {"fr": "Abîme une seule aile, pas les deux : le point à prélever n'apparaît que lorsqu'il vole.", "en": "Damage one wing only, not both: the harvest point only appears while it is flying."},
+      "spoiler": {"fr": "Une fois l'aile touchée, grimpe sur sa tête et casse ses cornes. Accroche-toi ensuite à son dos et attends qu'il décolle pour prélever.", "en": "Once the wing is hit, climb onto its head and break its horns. Then hold on to its back and wait for it to take off before harvesting."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/526721/article/eternal-strands-how-to-harvest-all-bosses/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-harvest-all-bosses-weave-strand-eternal-strands/"}
+      ]
+    },
+    {
+      "achievement": "MAG_EPI_34",
+      "tip": {"fr": "Attends sa phase de rage : elle finit par un grand coup de marteau qui découvre ses points faibles.", "en": "Wait for its rage phase: it ends with a big hammer blow that exposes its weak points."},
+      "spoiler": {"fr": "Retire d'abord l'armure de l'épaule gauche, tenue par deux attaches, devant et derrière. Après le coup de marteau, détruis les quatre noyaux du marteau, puis prélève sur l'épaule.", "en": "First remove the armor on the left shoulder, held by two clasps, front and back. After the hammer blow, destroy the four cores on the hammer, then harvest on the shoulder."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/526721/article/eternal-strands-how-to-harvest-all-bosses/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-harvest-all-bosses-weave-strand-eternal-strands/"}
+      ]
+    },
+    {
+      "achievement": "MAG_EPI_35",
+      "tip": {"fr": "Abîme une seule aile, puis les deux pattes : le point à prélever n'apparaît que lorsqu'il vole.", "en": "Damage one wing only, then both feet: the harvest point only appears while it is flying."},
+      "spoiler": {"fr": "Frappe les serres jusqu'à ce qu'elles se fissurent, puis grimpe sur son dos. Le point y apparaît une fois qu'il est en l'air.", "en": "Hit the talons until they crack, then climb onto its back. The point shows up there once it is in the air."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/526721/article/eternal-strands-how-to-harvest-all-bosses/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-harvest-all-bosses-weave-strand-eternal-strands/"}
+      ]
+    },
+    {
+      "achievement": "MAG_EPI_36",
+      "tip": {"fr": "Casse tous les cristaux de son corps, puis laisse-le te charger.", "en": "Break every crystal on its body, then let it charge at you."},
+      "spoiler": {"fr": "Garde un peu de distance pour qu'il bondisse sur toi, et esquive : il s'assomme tout seul. Grimpe alors vers sa tête et prélève avant qu'il ne se relève.", "en": "Keep some distance so that it leaps at you, and dodge: it stuns itself. Then climb towards its head and harvest before it gets up."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/526721/article/eternal-strands-how-to-harvest-all-bosses/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-harvest-all-bosses-weave-strand-eternal-strands/"}
+      ]
+    },
+    {
+      "achievement": "MAG_EPI_37",
+      "tip": {"fr": "Brise toute la glace qui le couvre : jambes, épaules et bras.", "en": "Break all the ice covering it: legs, shoulders and arms."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/526721/article/eternal-strands-how-to-harvest-all-bosses/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-harvest-all-bosses-weave-strand-eternal-strands/"}
+      ]
+    },
+    {
+      "achievement": "MAG_EPI_46",
+      "tip": {"fr": "Vaincre un grand ennemi ne suffit pas : retire son armure pour faire apparaître un point lumineux, puis prélève-le avant de l'achever.", "en": "Beating a big enemy is not enough: strip its armor to reveal a glowing point, then harvest it before finishing it off."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/eternal-strands/eternal-strands-how-to-upgrade-strands/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-upgrade-magic-powers-strands-in-eternal-strands/"}
+      ]
+    },
+    {
+      "achievement": "MAG_POW_47",
+      "tip": {"fr": "Chaque pouvoir se monte en prélevant le boss qui lui correspond. Dahm fait ensuite l'amélioration au camp.", "en": "Each power is raised by harvesting the boss it belongs to. Dahm then does the upgrade at camp."},
+      "spoiler": {"fr": "Le niveau 3 demande d'améliorer l'atelier de Dahm auprès de Casmyr. C'est possible après avoir commencé à explorer Dynevron, partie haute.", "en": "Level 3 requires upgrading Dahm's Atelier through Casmyr. This opens up once you have started exploring Upper Dynevron."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/eternal-strands/eternal-strands-how-to-upgrade-strands/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-upgrade-magic-powers-strands-in-eternal-strands/"}
+      ]
+    }
+  ]
+}

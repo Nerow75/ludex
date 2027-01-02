@@ -1,0 +1,34 @@
+{
+  "appid": 2428810,
+  "game": "LEGO Horizon Adventures",
+  "checked": "2027-01-02",
+  "hidden": {
+    "ACHIEVEMENT_CHAPTER1": {"fr": "Cyprès du but", "en": "Out of the Woods"},
+    "ACHIEVEMENT_CHAPTER2": {"fr": "Au sommet de chaque montagne", "en": "Climb Every Mountain"},
+    "ACHIEVEMENT_CHAPTER3": {"fr": "Adieu la jungle", "en": "Farewell to the Jungle"},
+    "ACHIEVEMENT_CHAPTER4": {"fr": "Traversée du désert", "en": "Dune and Dusted"},
+    "ACHIEVEMENT_CHAPTER5": {"fr": "C'est pas une Flèche", "en": "Light My Spire"},
+    "ACHIEVEMENT_TALLNECK": {"fr": "Tête plate", "en": "Flathead"},
+    "ACHIEVEMENT_TALLNECKALL": {"fr": "Promenade avec des géants", "en": "Walking with Giants"},
+    "ACHIEVEMENT_CAULDRON": {"fr": "Réglages d'usine", "en": "Factory Setting"},
+    "ACHIEVEMENT_CAULDRONALL": {"fr": "Triple peine", "en": "Toil and Trouble"},
+    "ACHIEVEMENT_FREEVARL": {"fr": "Presque un guerrier", "en": "Almost a Warrior"},
+    "ACHIEVEMENT_FULLPARTY": {"fr": "Enfin ensemble", "en": "Together At Last"},
+    "ACHIEVEMENT_MAXLEVELALL": {"fr": "Super équipe", "en": "Super Team"},
+    "ACHIEVEMENT_CHALLENGES": {"fr": "Service communautaire", "en": "Community Service"},
+    "ACHIEVEMENT_POWERUPSALL": {"fr": "Un plaisir rare", "en": "A Rare Treat"},
+    "ACHIEVEMENT_GADGETSALL": {"fr": "Pile de joujoux", "en": "All the Toys"},
+    "ACHIEVEMENT_BLESSINGSALL": {"fr": "Au top", "en": "Top Grade"}
+  },
+  "tips": [
+    {
+      "achievement": "ACHIEVEMENT_CHALLENGES",
+      "tip": {"fr": "Lis bien ce que demande chaque annonce : souvent, il faut d'abord construire les bons bâtiments au village.", "en": "Read each posting closely: you often have to build the right buildings in the village first."},
+      "spoiler": {"fr": "Pour nourrir les animaux, construis le poulailler et l'étal de marché côte à côte. Prends les carottes de l'étal et pose-les près des poules, dix fois.", "en": "To feed the animals, build the Chicken Coop and the Market Stall side by side. Take the carrots from the stall and drop them near the chickens, ten times."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/lego-horizon-adventures/how-to-complete-the-lego-horizon-adventures-animal-catering-community-job/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-feed-chickens-in-lego-horizon-adventures/"}
+      ]
+    }
+  ]
+}
