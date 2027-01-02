@@ -916,5 +916,11 @@
   "response without publishedfiledetails": "คำตอบไม่มี publishedfiledetails",
   "response {}": "คำตอบ {}",
   "This point isn't on this game's map.": "จุดนี้ไม่อยู่บนแผนที่ของเกมนี้",
-  "Ludex has no map for this game.": "Ludex ไม่มีแผนที่สำหรับเกมนี้"
+  "Ludex has no map for this game.": "Ludex ไม่มีแผนที่สำหรับเกมนี้",
+  "This folder holds the GTA VI files: add the PC build's folder instead.": "โฟลเดอร์นี้เก็บไฟล์ของ GTA VI ให้เพิ่มโฟลเดอร์ของบิลด์พีซีแทน",
+  "On PC, with {build}": "บนพีซี ด้วย {build}",
+  "This build starts from a script, which takes no options: set them in its own files.": "บิลด์นี้เริ่มจากสคริปต์ที่ไม่รับตัวเลือก ให้ตั้งค่าในไฟล์ของบิลด์เอง",
+  "{name}, Series S (12 GB of VRAM or less)": "{name}, Series S (VRAM 12 GB หรือน้อยกว่า)",
+  "{name}, Series X (16 GB of VRAM or more)": "{name}, Series X (VRAM 16 GB หรือมากกว่า)",
+  "GTA VI files, launched by a PC build (Tequila, LarpCity…)": "ไฟล์ของ GTA VI เปิดผ่านบิลด์พีซี (Tequila, LarpCity…)"
 }

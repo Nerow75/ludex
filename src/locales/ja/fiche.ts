@@ -393,6 +393,7 @@ export default {
     goalRemove: "チャレンジを削除",
     goalRemoveLabel: (name: string) => `チャレンジ「${name}」を削除`,
     manualList: (launcher: string) => `${launcher}からは実績の情報を取得できません。表示しているのはSteam版の実績です。達成したものにチェックを入れてください`,
+    manualConsole: "このゲームはSteamにありません。表示しているのは家庭用ゲーム機版のトロフィーです。達成したものにチェックを入れてください",
     manualSteam: "このPCには、Steamの進行状況がまだありません。達成したものにチェックを入れるか、ゲームを一度起動してください。以降はSteamの記録を使います",
     manualNone: "このゲームの実績リストは見つかっていません。自分でチャレンジを追加して、達成したらチェックを入れましょう",
     outlook: {

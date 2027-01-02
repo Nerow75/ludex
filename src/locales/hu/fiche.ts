@@ -393,6 +393,7 @@ export default {
     goalRemove: "Cél törlése",
     goalRemoveLabel: (name: string) => `Cél törlése: „${name}”`,
     manualList: (launcher: string) => `Ez az indító nem osztja meg a teljesítményeidet a Ludexszel: ${launcher}. Ezek a játék Steam-verziójából származnak: pipáld ki, amelyik már megvan`,
+    manualConsole: "Ez a játék nincs fent a Steamen. Ezek a konzolos verzió trófeái: pipáld ki, amelyik már megvan",
     manualSteam: "A Steamnek még nincs adata a haladásodról ezen a PC-n. Pipáld ki, ami már megvan, vagy indítsd el egyszer a játékot: onnantól a Steam veszi át",
     manualNone: "Ehhez a játékhoz nem ismert teljesítménylista. Adj hozzá saját célokat, és pipáld ki őket, ahogy haladsz",
     outlook: {

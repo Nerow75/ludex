@@ -395,6 +395,7 @@ export default {
     goalRemove: "Usuń cel",
     goalRemoveLabel: (name: string) => `Usuń cel „${name}”`,
     manualList: (launcher: string) => `${launcher} nie udostępnia Ludex Twoich osiągnięć. Te pochodzą z wersji gry na Steam: zaznacz te, które masz już za sobą`,
+    manualConsole: "Tej gry nie ma na Steam. To trofea z wersji konsolowej: zaznacz te, które masz już za sobą",
     manualSteam: "Steam nie ma jeszcze Twoich postępów na tym komputerze. Zaznacz, co masz już za sobą, albo uruchom grę choć raz: resztą zajmie się Steam",
     manualNone: "Brak znanej listy osiągnięć dla tej gry. Dodaj własne cele i odhaczaj je po kolei",
     outlook: {

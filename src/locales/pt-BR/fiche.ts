@@ -395,6 +395,7 @@ export default {
     goalRemove: "Excluir a meta",
     goalRemoveLabel: (name: string) => `Excluir a meta “${name}”`,
     manualList: (launcher: string) => `${launcher} não informa suas conquistas ao Ludex. Estas são as da versão Steam do jogo: marque as que você já fez`,
+    manualConsole: "Este jogo não está na Steam. Estes são os troféus da versão de console: marque os que você já fez",
     manualSteam: "A Steam ainda não tem o seu progresso neste PC. Marque o que você já fez ou inicie o jogo uma vez: a Steam assume a partir daí",
     manualNone: "Nenhuma lista de conquistas conhecida para este jogo. Adicione suas próprias metas e marque-as conforme avança",
     outlook: {

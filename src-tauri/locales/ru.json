@@ -961,5 +961,11 @@
   "response without publishedfiledetails": "ответ без publishedfiledetails",
   "response {}": "ответ {}",
   "This point isn't on this game's map.": "Этой точки нет на карте этой игры.",
-  "Ludex has no map for this game.": "У Ludex нет карты для этой игры."
+  "Ludex has no map for this game.": "У Ludex нет карты для этой игры.",
+  "This folder holds the GTA VI files: add the PC build's folder instead.": "В этой папке файлы GTA VI: добавьте вместо неё папку ПК-сборки.",
+  "On PC, with {build}": "На ПК, через {build}",
+  "This build starts from a script, which takes no options: set them in its own files.": "Эта сборка запускается скриптом, который не принимает параметры: задайте их в её собственных файлах.",
+  "{name}, Series S (12 GB of VRAM or less)": "{name}, Series S (12 ГБ видеопамяти или меньше)",
+  "{name}, Series X (16 GB of VRAM or more)": "{name}, Series X (16 ГБ видеопамяти или больше)",
+  "GTA VI files, launched by a PC build (Tequila, LarpCity…)": "Файлы GTA VI, их запускает ПК-сборка (Tequila, LarpCity…)"
 }

@@ -916,5 +916,11 @@
   "response without publishedfiledetails": "応答にpublishedfiledetailsがありません",
   "response {}": "応答 {}",
   "This point isn't on this game's map.": "このポイントはこのゲームのマップにありません。",
-  "Ludex has no map for this game.": "このゲームのマップはLudexにありません。"
+  "Ludex has no map for this game.": "このゲームのマップはLudexにありません。",
+  "This folder holds the GTA VI files: add the PC build's folder instead.": "このフォルダーにはGTA VIのファイルが入っています。代わりにPCビルドのフォルダーを追加してください。",
+  "On PC, with {build}": "PCで、{build}を使用",
+  "This build starts from a script, which takes no options: set them in its own files.": "このビルドはオプションを受け付けないスクリプトで起動します。ビルド側のファイルで設定してください。",
+  "{name}, Series S (12 GB of VRAM or less)": "{name}、Series S（VRAM 12 GB以下）",
+  "{name}, Series X (16 GB of VRAM or more)": "{name}、Series X（VRAM 16 GB以上）",
+  "GTA VI files, launched by a PC build (Tequila, LarpCity…)": "GTA VIのファイル。PCビルド（Tequila、LarpCityなど）から起動します"
 }

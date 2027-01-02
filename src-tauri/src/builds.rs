@@ -336,7 +336,7 @@ fn options_of(game: &Game) -> Vec<(Build, bool)> {
     let Some(dir) = game.install_dir.as_deref().map(Path::new).filter(|d| !folders::is_shared(d)) else { return list };
     for exe in library::executables(dir).into_iter().take(MAX_EXES) {
         let in_version = game.builds.len() > 1 && game.builds.iter().any(|b| b.exe != exe && b.dir.as_deref().is_some_and(|d| d != dir && exe.starts_with(d) && !is_current(game, d)));
-        if !in_version && !list.iter().any(|(b, _)| versions::exe_key(&b.exe) == versions::exe_key(&exe)) {
+        if !in_version && !vi_builds::is_script_engine(&exe) && !list.iter().any(|(b, _)| versions::exe_key(&b.exe) == versions::exe_key(&exe)) {
             list.push((Build { label: short_name(&exe), dir: Some(dir.to_path_buf()), exe }, false));
         }
     }

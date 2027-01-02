@@ -956,5 +956,11 @@
   "response without publishedfiledetails": "odpověď bez publishedfiledetails",
   "response {}": "odpověď {}",
   "This point isn't on this game's map.": "Tento bod není na mapě této hry.",
-  "Ludex has no map for this game.": "Ludex pro tuto hru nemá mapu."
+  "Ludex has no map for this game.": "Ludex pro tuto hru nemá mapu.",
+  "This folder holds the GTA VI files: add the PC build's folder instead.": "Tato složka obsahuje soubory GTA VI: přidejte místo ní složku sestavení pro PC.",
+  "On PC, with {build}": "Na PC, přes {build}",
+  "This build starts from a script, which takes no options: set them in its own files.": "Toto sestavení se spouští skriptem, který nepřijímá žádné parametry: nastavte je v jeho vlastních souborech.",
+  "{name}, Series S (12 GB of VRAM or less)": "{name}, Series S (12 GB VRAM nebo méně)",
+  "{name}, Series X (16 GB of VRAM or more)": "{name}, Series X (16 GB VRAM nebo více)",
+  "GTA VI files, launched by a PC build (Tequila, LarpCity…)": "Soubory GTA VI, spouštěné sestavením pro PC (Tequila, LarpCity…)"
 }

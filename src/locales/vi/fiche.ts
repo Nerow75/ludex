@@ -393,6 +393,7 @@ export default {
     goalRemove: "Xóa mục tiêu",
     goalRemoveLabel: (name: string) => `Xóa mục tiêu “${name}”`,
     manualList: (launcher: string) => `${launcher} không chia sẻ thành tựu của bạn với Ludex. Đây là thành tựu từ bản Steam của game: hãy đánh dấu những gì bạn đã đạt được`,
+    manualConsole: "Game này không có trên Steam. Đây là các cúp của bản console: hãy đánh dấu những gì bạn đã đạt được",
     manualSteam: "Steam chưa có tiến độ của bạn trên PC này. Hãy đánh dấu những gì bạn đã đạt được, hoặc mở game một lần: Steam sẽ lo phần còn lại",
     manualNone: "Chưa có danh sách thành tựu nào cho game này. Hãy thêm mục tiêu của riêng bạn và đánh dấu dần khi hoàn thành",
     outlook: {

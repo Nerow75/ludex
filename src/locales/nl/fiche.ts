@@ -393,6 +393,7 @@ export default {
     goalRemove: "Doel verwijderen",
     goalRemoveLabel: (name: string) => `Het doel “${name}” verwijderen`,
     manualList: (launcher: string) => `${launcher} deelt je prestaties niet met Ludex. Deze komen uit de Steam-versie van de game: vink af wat je al hebt gehaald`,
+    manualConsole: "Deze game staat niet op Steam. Dit zijn de trofeeën van de consoleversie: vink af wat je al hebt gehaald",
     manualSteam: "Steam heeft je voortgang nog niet op deze pc. Vink af wat je al hebt gehaald, of start de game één keer: daarna neemt Steam het over",
     manualNone: "Geen lijst met prestaties bekend voor deze game. Voeg je eigen doelen toe en vink ze gaandeweg af",
     outlook: {
