@@ -1,0 +1,91 @@
+{
+  "appid": 1496590,
+  "game": "Tchia",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "LIVE_WIRE",
+      "tip": {"fr": "Mange chaque fruit d'endurance que tu croises : chacun n'ajoute qu'un peu, il en faut beaucoup.", "en": "Eat every stamina fruit you come across: each one only adds a little, so you need many."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tchia/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/452373/article/tchia-how-to-increase-stamina/"}
+      ]
+    },
+    {
+      "achievement": "BODY_AND_SOUL",
+      "tip": {"fr": "Ouvre les huit sanctuaires à totem : le fruit gardé à l'intérieur agrandit ta jauge.", "en": "Open the eight totem shrines: the fruit kept inside makes your meter bigger."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tchia/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/453029/article/tchia-how-to-increase-and-refill-soul-meter-soul-jump-guide/"}
+      ]
+    },
+    {
+      "achievement": "ARRR",
+      "tip": {"fr": "Il faut deux achats, dans deux lieux différents : prévois dix perles et quarante objets tressés.", "en": "It takes two purchases, in two different places: set aside ten pearls and forty braided trinkets."},
+      "spoiler": {"fr": "La voile et le drapeau s'achètent à Lai, la tenue à Aëmoon.", "en": "The sail and flag are sold in Lai, the outfit in Aëmoon."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tchia/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/455763/article/tchia-pirate-outfit-location-arrr-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SNIP_SNIP",
+      "tip": {"fr": "Cette tenue s'achète d'un seul coup, dans une boîte à vêtements.", "en": "This outfit is bought in one go, from a cosmetics box."},
+      "spoiler": {"fr": "La boîte est à Tingeting.", "en": "The box is in Tingeting."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tchia/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/455821/article/tchia-crab-outfit-location-snip-snip-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "IN_A_PINCH",
+      "tip": {"fr": "Gagne d'abord un trophée dans un défi, tir, course ou plongeon : la machine s'en sert comme jeton.", "en": "First win a trophy in a challenge, shooting, racing or diving: the machine takes it as a token."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tchia/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/457101/article/tchia-claw-machine-explained-cosmetics-guide/"}
+      ]
+    },
+    {
+      "achievement": "THE_JOURNEY_ONWARDS",
+      "tip": {"fr": "Automatique en finissant l'histoire. Tu peux ensuite explorer librement et finir le reste.", "en": "Automatic when you finish the story. You can then explore freely and clean up the rest."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tchia/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/457077/article/tchia-is-there-a-point-of-no-return-endgame-guide/"}
+      ]
+    },
+    {
+      "achievement": "THING",
+      "tip": {"fr": "À faire une fois l'histoire terminée.", "en": "To do once the story is finished."},
+      "spoiler": {"fr": "La main est à Aëmoon, à l'arrière d'un véhicule garé près des marches de Ga Ngazo.", "en": "The hand is in Aëmoon, in the back of a vehicle parked near the steps of Ga Ngazo."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tchia/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/457733/article/tchia-pwi-dua-hand-location-thing-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "HISTORIAN",
+      "tip": {"fr": "La chasse commence avec la carte et la clé que tu reçois pendant l'histoire.", "en": "The hunt starts with the map and the key you are given during the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tchia/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/453415/article/tchia-gaby-treasure-chest-location-gabys-treasure-map/"}
+      ]
+    },
+    {
+      "achievement": "AHEM_AHEM",
+      "tip": {"fr": "Fais-les tôt : chaque cri affiche sur la carte les lieux des environs.", "en": "Do them early: each shout shows the nearby places on your map."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tchia/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/453029/article/tchia-how-to-increase-and-refill-soul-meter-soul-jump-guide/"}
+      ]
+    },
+    {
+      "achievement": "CA_DE_WIZZ",
+      "tip": {"fr": "La liste à côté de la carte ne dit pas tout : suis le pourcentage dans le journal, animaux et plantes compris.", "en": "The list next to the map does not tell everything: follow the percentage in the journal, animals and plants included."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tchia/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/457765/article/tchia-ca-de-wizz-trophy-explained-100-completion/"}
+      ]
+    }
+  ]
+}

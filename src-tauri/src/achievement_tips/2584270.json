@@ -22,191 +22,232 @@
   },
   "tips": [
     {
+      "achievement": "001",
+      "tip": {"fr": "Automatique pendant le tutoriel, impossible à rater.", "en": "Automatic during the tutorial, cannot be missed."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mortal-shell-2"},
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"}
+      ]
+    },
+    {
       "achievement": "002",
       "missable": true,
-      "tip": {"fr": "Il se joue au tout début, dans le tutoriel, et ne revient pas dans une nouvelle partie+. Parle à tout le monde avant d'avancer.", "en": "It happens at the very start, in the tutorial, and does not come back in New Game+. Talk to everyone before moving on."},
+      "tip": {"fr": "Tout au début du jeu, va parler à la jeune fille qui propose une couronne de fleurs, et accepte-la avant d'avancer. Le tutoriel ne revient pas en nouvelle partie +.", "en": "At the very start of the game, talk to the girl offering a flower crown and take it before moving on. The tutorial does not come back in New Game+."},
       "sources": [
-        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"},
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-trophy-achievement-guide/"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mortal-shell-2"},
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"}
       ]
     },
     {
       "achievement": "003",
-      "tip": {"fr": "Vient à la fin du tutoriel : rien à préparer.", "en": "Comes at the end of the tutorial: nothing to prepare."},
+      "tip": {"fr": "Automatique à la fin du tutoriel, impossible à rater.", "en": "Automatic at the end of the tutorial, cannot be missed."},
       "sources": [
-        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"},
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-trophy-achievement-guide/"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mortal-shell-2"},
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"}
+      ]
+    },
+    {
+      "achievement": "004",
+      "tip": {"fr": "Le souvenir joué quand tu obtiens une enveloppe ne suffit pas : ouvre le menu de la Gardienne des enveloppes, au fort, et choisis un souvenir à regarder.", "en": "The memory that plays when you get a Shell is not enough: open the Shellkeeper's menu at the keep and pick a memory to watch."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mortal-shell-2"},
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"}
       ]
     },
     {
       "achievement": "005",
-      "tip": {"fr": "Elles attendent au bout d'un donjon fermé à clé : cherche d'abord la clé.", "en": "They wait at the end of a locked dungeon: look for the key first."},
-      "spoiler": {"fr": "La Chapel Key se trouve près de Mushroom Village, dans le Fainweald. Elle ouvre la chapelle près du village, et l'arme est au fond, après quelques énigmes.", "en": "The Chapel Key is near Mushroom Village, in Fainweald. It opens the chapel near the village, and the weapon is at the far end, past a few puzzles."},
+      "tip": {"fr": "Cette arme est au bout d'un donjon fermé à clé. Cherche d'abord la clé, tout près.", "en": "This weapon sits at the end of a locked dungeon. Look for the key first, close by."},
+      "spoiler": {"fr": "Près du village aux champignons, passe sous l'arche illusoire à côté du feu des sorcières : la clé est derrière. Elle ouvre la chapelle du village, donc le donjon « Shrine of Trials ».", "en": "Near Mushroom Village, walk through the illusory archway by the witches' bonfire: the key is behind it. It opens the village chapel, and so the Shrine of Trials dungeon."},
       "sources": [
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-all-weapon-sidearm-locations/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-weapon-locations"}
-      ]
-    },
-    {
-      "achievement": "006",
-      "tip": {"fr": "Elle est au bout d'un donjon, devant une forteresse qu'il faut d'abord savoir ouvrir.", "en": "It is at the end of a dungeon, outside a fortress you must first be able to open."},
-      "spoiler": {"fr": "Bats le Bloodcursed Lithopod pour ouvrir la Citadel of Penance, puis va au bout du donjon Martyr's Prison, devant son mur est.", "en": "Beat the Bloodcursed Lithopod to open the Citadel of Penance, then clear the Martyr's Prison dungeon, outside its eastern wall."},
-      "sources": [
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-all-weapon-sidearm-locations/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-weapon-locations"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-weapon-locations-in-mortal-shell-2-lord-of-war-trophy-guide/"}
       ]
     },
     {
-      "achievement": "007",
-      "tip": {"fr": "Elle récompense un combat de boss à la fin d'un donjon optionnel.", "en": "It is the reward of a boss fight at the end of an optional dungeon."},
-      "spoiler": {"fr": "Le donjon est à Mammon, et deux adversaires t'attendent en même temps au bout.", "en": "The dungeon is in Mammon, and two opponents wait for you together at the end."},
+      "achievement": "006",
+      "tip": {"fr": "Elle se trouve au bout d'un donjon de Fainweald.", "en": "It sits at the end of a dungeon in Fainweald."},
+      "spoiler": {"fr": "Le donjon s'appelle « Martyr's Prison », du côté de « Gloomshade Grove ». Explore-le jusqu'au bout.", "en": "The dungeon is Martyr's Prison, near Gloomshade Grove. Explore it to the end."},
       "sources": [
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-all-weapon-sidearm-locations/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-weapon-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-weapon-locations-in-mortal-shell-2-lord-of-war-trophy-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"}
+      ]
+    },
+    {
+      "achievement": "007",
+      "tip": {"fr": "C'est la récompense d'un combat de boss, au bout d'une balise de la région de Mammon.", "en": "It is the reward for a boss fight, at the end of a beacon in the Mammon region."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-weapon-locations"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-weapon-locations-in-mortal-shell-2-lord-of-war-trophy-guide/"}
       ]
     },
     {
       "achievement": "008",
-      "tip": {"fr": "Elle se gagne dans le même donjon que l'hystrix en cage : prends les deux dans la foulée.", "en": "You win it in the same dungeon as the Caged Hystrix: take both in one go."},
-      "spoiler": {"fr": "Bats Sariel à Mammon, près de la balise Silent Steps, puis suis-le dans la Chamber of Becoming. Pendant le second combat, casse les tablettes jaunes : elles le font revivre.", "en": "Beat Sariel in Mammon, near the Silent Steps Beacon, then follow him into the Chamber of Becoming. In the second fight, break the yellow tablets: they bring him back."},
+      "tip": {"fr": "Il faut battre le même ennemi deux fois, dans la région de Mammon.", "en": "You have to beat the same enemy twice, in the Mammon region."},
+      "spoiler": {"fr": "Bats Sariel près de la balise « Silent Steps », puis suis-le dans le donjon « Chamber of Becoming ». Pendant ce second combat, casse les quatre stèles de l'arène, sinon il ressuscite.", "en": "Beat Sariel near the Silent Steps beacon, then follow him into the Chamber of Becoming dungeon. In that second fight, break the four tablets around the arena or he comes back to life."},
       "sources": [
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-all-weapon-sidearm-locations/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-weapon-locations"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-weapon-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-weapon-locations-in-mortal-shell-2-lord-of-war-trophy-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-sidearm-locations-in-mortal-shell-2/"}
       ]
     },
     {
       "achievement": "009",
-      "tip": {"fr": "Il est au bout d'un donjon creusé dans une carrière.", "en": "It is at the end of a dungeon dug into a quarry."},
-      "spoiler": {"fr": "Le donjon s'appelle Obsidianite Mines, à Mammon.", "en": "The dungeon is called Obsidianite Mines, in Mammon."},
+      "tip": {"fr": "Il est au bout d'un donjon de la région de Mammon.", "en": "It sits at the end of a dungeon in the Mammon region."},
+      "spoiler": {"fr": "Descends tout en bas de la grande fosse ronde : l'entrée des « Obsidianite Mines » s'y trouve.", "en": "Go down to the very bottom of the big round pit: the entrance to the Obsidianite Mines is there."},
       "sources": [
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-all-weapon-sidearm-locations/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-weapon-locations"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-weapon-locations-in-mortal-shell-2-lord-of-war-trophy-guide/"}
       ]
     },
     {
       "achievement": "010",
-      "tip": {"fr": "Il est dans une tour à l'écart, que tu rejoins par des portes de saut.", "en": "It is in a remote tower that you reach through jump gates."},
-      "spoiler": {"fr": "Passe la porte à l'est de la zone blanche de Mammon, traverse le premier bâtiment, puis prends la porte suivante jusqu'à la Forgotten Tower. Une plaque au mur ouvre la grille.", "en": "Take the gate east of the white area of Mammon, cross the first building, then take the next gate to the Forgotten Tower. A plate on the wall opens the gate."},
+      "tip": {"fr": "Il est caché dans une tour isolée de la région de Mammon, derrière une grille.", "en": "It is hidden in a remote tower in the Mammon region, behind a gate."},
+      "spoiler": {"fr": "Au nord-est de la balise « Silent Steps », prends la porte d'os vers les îles, rejoins la tour et cherche l'interrupteur sur son mur : il ouvre la grille.", "en": "North-east of the Silent Steps beacon, take the Bone Gate to the islands, reach the tower and look for the switch on its wall: it opens the gate."},
       "sources": [
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-all-weapon-sidearm-locations/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-weapon-locations"}
-      ]
-    },
-    {
-      "achievement": "011",
-      "tip": {"fr": "Elle est au bout d'un donjon de la première grande région. Avance doucement : il est plein de pièges.", "en": "It is at the end of a dungeon in the first large region. Move slowly: it is full of traps."},
-      "spoiler": {"fr": "Le donjon s'appelle The King's Crypt, dans les Blackridge Cliffs du Fainweald.", "en": "The dungeon is called The King's Crypt, in the Blackridge Cliffs of Fainweald."},
-      "sources": [
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-all-weapon-sidearm-locations/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-weapon-locations"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-weapon-locations-in-mortal-shell-2-lord-of-war-trophy-guide/"}
       ]
     },
     {
-      "achievement": "012",
-      "tip": {"fr": "Il se trouve tout près de la faux mécanique, dans le même donjon : ne repars pas sans lui.", "en": "It is right next to the Clockwork Scythe, in the same dungeon: do not leave without it."},
-      "spoiler": {"fr": "Après ta seconde victoire contre Sariel, dans la Chamber of Becoming, regarde près de la sortie.", "en": "After your second win against Sariel, in the Chamber of Becoming, look near the exit."},
+      "achievement": "011",
+      "tip": {"fr": "Elle est au bout d'un donjon de Fainweald.", "en": "It sits at the end of a dungeon in Fainweald."},
+      "spoiler": {"fr": "Le donjon est « The King's Crypt », au nord de la balise « Blackridge Pass ».", "en": "The dungeon is The King's Crypt, north of the Blackridge Pass beacon."},
       "sources": [
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-all-weapon-sidearm-locations/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-sidearm-locations"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-weapon-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-weapon-locations-in-mortal-shell-2-lord-of-war-trophy-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"}
+      ]
+    },
+    {
+      "achievement": "012",
+      "tip": {"fr": "Elle se trouve dans un donjon de Mammon, après un ennemi à battre deux fois.", "en": "It is in a Mammon dungeon, after an enemy you must beat twice."},
+      "spoiler": {"fr": "Bats Sariel près de la balise « Silent Steps », suis-le dans « Chamber of Becoming » et bats-le encore en cassant les quatre stèles. Continue ensuite jusqu'à la sortie du donjon : l'arme est là.", "en": "Beat Sariel near the Silent Steps beacon, follow him into the Chamber of Becoming and beat him again while breaking the four tablets. Then go on to the dungeon exit: the sidearm is there."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-sidearm-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-sidearm-locations-in-mortal-shell-2/"}
       ]
     },
     {
       "achievement": "013",
-      "tip": {"fr": "Elle est au bout d'un donjon caché sous une falaise.", "en": "It is at the end of a dungeon hidden under a cliff."},
-      "spoiler": {"fr": "Le donjon s'appelle Blackwell Cavern, sous Castigator's Keep.", "en": "The dungeon is called Blackwell Cavern, below Castigator's Keep."},
+      "tip": {"fr": "Elle est dans la dernière salle d'un donjon.", "en": "It is in the last room of a dungeon."},
+      "spoiler": {"fr": "Le donjon s'appelle « Blackwell Cavern ». Va jusqu'au bout : elle est près d'un corps.", "en": "The dungeon is Blackwell Cavern. Go to the very end: it lies near a corpse."},
       "sources": [
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-all-weapon-sidearm-locations/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-sidearm-locations"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-sidearm-locations-in-mortal-shell-2/"}
       ]
     },
     {
       "achievement": "014",
-      "tip": {"fr": "Il se trouve dans le donjon d'une balise : reste caché de la lumière pendant la montée.", "en": "It is in a beacon's dungeon: stay hidden from the light on the way up."},
-      "spoiler": {"fr": "C'est celui de la Revered Beacon, à Mammon.", "en": "It is the one of the Revered Beacon, in Mammon."},
+      "tip": {"fr": "Le donjon où il se trouve est balayé par une lumière : reste à couvert derrière les murs.", "en": "The dungeon that holds it is swept by a light: stay in cover behind the walls."},
+      "spoiler": {"fr": "Dans « Revered Beacon », contourne la colline à l'abri de la lumière, grimpe au sommet et frappe le pilier central. La lumière s'éteint et tu peux prendre l'arme.", "en": "In the Revered Beacon, work your way around the hill out of the light, climb to the top and hit the central pillar. The light goes out and you can take the sidearm."},
       "sources": [
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-all-weapon-sidearm-locations/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-sidearm-locations"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-sidearm-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-sidearm-locations-in-mortal-shell-2/"}
       ]
     },
     {
       "achievement": "015",
-      "tip": {"fr": "Il récompense un combat de boss, au bout d'un donjon.", "en": "It is the reward of a boss fight, at the end of a dungeon."},
-      "spoiler": {"fr": "Le donjon s'appelle Sentry's Grave, dans la Lonesome Spire, près de la balise Gate of Mammon.", "en": "The dungeon is called Sentry's Grave, inside the Lonesome Spire, near the Gate of Mammon beacon."},
+      "tip": {"fr": "C'est la récompense du boss d'un donjon, près de l'entrée de la région de Mammon.", "en": "It is the reward for a dungeon boss, near the entrance to the Mammon region."},
+      "spoiler": {"fr": "Depuis la balise « Gate of Mammon », monte l'escalier, entre dans le bâtiment et cherche le donjon « Sentry's Grave ». Le boss du fond la donne.", "en": "From the Gate of Mammon beacon, go up the stairs, enter the building and look for the Sentry's Grave dungeon. The boss at the end gives it."},
       "sources": [
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-all-weapon-sidearm-locations/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-sidearm-locations"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-sidearm-locations-in-mortal-shell-2/"}
       ]
     },
     {
       "achievement": "016",
-      "tip": {"fr": "Il est dans un petit donjon de la première grande région.", "en": "It is in a small dungeon of the first large region."},
-      "spoiler": {"fr": "Le donjon s'appelle Ravaged Hideout, dans le Fainweald.", "en": "The dungeon is called Ravaged Hideout, in Fainweald."},
+      "tip": {"fr": "Il est au bout d'un donjon de Fainweald, gardé par un boss en plein air.", "en": "It sits at the end of a Fainweald dungeon, guarded by an open-world boss."},
+      "spoiler": {"fr": "Le donjon est « Ravaged Hideout », là où l'on affronte le Bloodcursed Lithopod. L'arme est dans la dernière salle.", "en": "The dungeon is the Ravaged Hideout, where you fight the Bloodcursed Lithopod. The sidearm is in the last room."},
       "sources": [
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-all-weapon-sidearm-locations/"},
-        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-sidearm-locations-in-mortal-shell-2/"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-sidearm-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-sidearm-locations-in-mortal-shell-2/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"}
       ]
     },
     {
       "achievement": "017",
-      "tip": {"fr": "Elle est dans un donjon proche du début. Si des planches te bloquent, casse-les.", "en": "It is in a dungeon close to the start. If planks block your way, smash them."},
-      "spoiler": {"fr": "Le donjon s'appelle Flooded Village, près de la balise Widow's Overlook.", "en": "The dungeon is called Flooded Village, near the Widow's Overlook beacon."},
+      "tip": {"fr": "Elle est derrière une porte fermée à clé, et la clé est dans le même donjon.", "en": "It is behind a locked door, and the key is in the same dungeon."},
+      "spoiler": {"fr": "Dans « Flooded Village », fouille la maison du fond pour trouver la clé, puis reviens ouvrir le bâtiment au centre.", "en": "In the Flooded Village, search the house at the far end for the key, then come back and open the building in the middle."},
       "sources": [
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-all-weapon-sidearm-locations/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-sidearm-locations"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-sidearm-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-sidearm-locations-in-mortal-shell-2/"}
+      ]
+    },
+    {
+      "achievement": "018",
+      "tip": {"fr": "Il y en a 196. Ils viennent des balises à purifier et des six grandes portes corrompues, qui en donnent 26 chacune. Tu en auras déjà beaucoup en finissant l'histoire.", "en": "There are 196. They come from cleansing beacons and from the six big corrupted gates, worth 26 each. Finishing the story already gives you many of them."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mortal-shell-2"},
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/magdalena-the-lady-of-the-woods-boss-guide-mortal-shell-2/"}
       ]
     },
     {
       "achievement": "019",
-      "tip": {"fr": "Un luth se range parmi tes armes secondaires. Équipe-le, vise, joue, puis change de morceau jusqu'au dernier.", "en": "A lute sits among your sidearms. Equip it, aim, play, then switch tracks until the last one."},
-      "spoiler": {"fr": "Le luth se trouve à la taverne One Legged Wolf, à l'est du Fainweald.", "en": "The lute is in the One Legged Wolf Tavern, in the east of Fainweald."},
+      "tip": {"fr": "Il te faut d'abord le luth, qui s'équipe comme arme secondaire. Vise, commence à jouer, puis fais défiler les morceaux jusqu'au dernier.", "en": "You first need the lute, which you equip as a sidearm. Aim, start playing, then cycle through the tracks to the last one."},
+      "spoiler": {"fr": "Le luth est dans la taverne « One-Legged Wolf », à l'est de Fainweald.", "en": "The lute is in the One-Legged Wolf Tavern, in eastern Fainweald."},
       "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mortal-shell-2"},
         {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mortal-shell-2"}
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-sidearm-locations-in-mortal-shell-2/"}
       ]
     },
     {
       "achievement": "020",
-      "tip": {"fr": "Esquive ses charges au lieu de les parer, puis frappe une ou deux fois quand elle s'arrête.", "en": "Dodge the charges instead of parrying them, then hit once or twice when the boss stops."},
-      "spoiler": {"fr": "Vers la moitié de sa vie, Magdalena appelle de petits démons : reste en mouvement au lieu de les attendre.", "en": "Around half health, Magdalena calls small demons: keep moving instead of waiting for them."},
+      "tip": {"fr": "Un des grands boss du jeu. Il t'attend au bout d'une porte corrompue.", "en": "One of the game's big bosses. It waits at the end of a corrupted gate."},
+      "spoiler": {"fr": "Elle est au bout de « Glutted Mire », en Fainweald.", "en": "She is at the end of the Glutted Mire, in Fainweald."},
       "sources": [
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/magdalena-the-lady-of-the-woods-boss-guide-mortal-shell-2/"},
-        {"name": "AllThings.How", "url": "https://allthings.how/magdalena-the-lady-of-the-woods-boss-guide-mortal-shell-2/"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mortal-shell-2"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/magdalena-the-lady-of-the-woods-boss-guide-mortal-shell-2/"}
       ]
     },
     {
       "achievement": "021",
-      "tip": {"fr": "Reste sur son flanc, jamais devant sa bouche, et esquive dès qu'il prend son élan.", "en": "Stay at its side, never in front of its mouth, and dodge as soon as it winds up."},
-      "spoiler": {"fr": "Invoque Tiel juste avant l'arène : il attire l'Enfant perdu pendant que tu frappes.", "en": "Summon Tiel right before the arena: he draws The Lost Child while you strike."},
+      "tip": {"fr": "Un des grands boss du jeu. Il t'attend au bout d'une porte corrompue.", "en": "One of the game's big bosses. It waits at the end of a corrupted gate."},
+      "spoiler": {"fr": "Il est au bout de « Sanguine Caverns », dans le nord de Fainweald.", "en": "It is at the end of the Sanguine Caverns, in northern Fainweald."},
       "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mortal-shell-2"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/the-lost-child-boss-guide-mortal-shell-2/"},
-        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-how-to-beat-the-lost-child-in-sanguine-caverns/"}
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"}
       ]
     },
     {
       "achievement": "022",
-      "tip": {"fr": "La plupart de ses coups se parent : attends la fin de l'enchaînement pour répondre.", "en": "Most of the attacks can be parried: wait for the end of the combo to strike back."},
-      "spoiler": {"fr": "Invoque Eredrim avant de sauter dans la fosse. La vrille de la seconde phase ne se bloque pas : éloigne-toi.", "en": "Summon Eredrim before you drop into the pit. The spin of the second phase cannot be blocked: get away."},
+      "tip": {"fr": "Un des grands boss du jeu. Il t'attend au bout d'une porte corrompue.", "en": "One of the game's big bosses. It waits at the end of a corrupted gate."},
+      "spoiler": {"fr": "Il est au bout de « Prisoner's Domain », en Fainweald. Avant de le tuer, sache qu'un autre succès secret se joue pendant ce combat.", "en": "He is at the end of the Prisoner's Domain, in Fainweald. Before you kill him, know that another secret achievement is tied to this fight."},
       "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mortal-shell-2"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/the-nameless-captive-boss-guide-mortal-shell-2/"},
-        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-how-to-beat-the-nameless-captive-boss/"}
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"}
       ]
     },
     {
       "achievement": "023",
-      "tip": {"fr": "Ce combat a deux phases : garde tes soins pour la seconde.", "en": "This fight has two phases: save your healing for the second one."},
-      "spoiler": {"fr": "À la moitié de sa vie, Sire Isaac lâche son bouclier : esquive sur le côté et frappe peu à la fois.", "en": "At half health, Sir Isaac drops his shield: dodge sideways and land few hits at a time."},
+      "tip": {"fr": "Un des grands boss du jeu. Il t'attend au bout d'une porte corrompue.", "en": "One of the game's big bosses. It waits at the end of a corrupted gate."},
+      "spoiler": {"fr": "Il est au bout de « Faded Citadel », dans la région de Mammon.", "en": "He is at the end of the Faded Citadel, in the Mammon region."},
       "sources": [
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/isaac-the-scholar-prince-boss-guide-mortal-shell-2/"},
-        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-how-to-beat-sir-isaac-the-scholar-prince-both-phases/"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mortal-shell-2"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/isaac-the-scholar-prince-boss-guide-mortal-shell-2/"}
       ]
     },
     {
       "achievement": "024",
-      "tip": {"fr": "Il faut sauter dans le vide pour lancer ce combat : prépare-toi avant.", "en": "You have to jump into the void to start this fight: get ready first."},
-      "spoiler": {"fr": "À Withered Shoals, passe la balise Nameless Pass et suis le chemin jusqu'au bord de la falaise.", "en": "In the Withered Shoals, go past the Nameless Pass beacon and follow the path to the cliff edge."},
+      "tip": {"fr": "Un des grands boss du jeu. Il t'attend au bout d'une porte corrompue.", "en": "One of the game's big bosses. It waits at the end of a corrupted gate."},
+      "spoiler": {"fr": "Il est au bout de « Withered Shoals », dans la région de Mammon.", "en": "It is at the end of the Withered Shoals, in the Mammon region."},
       "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mortal-shell-2"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/hexapod-boss-guide-mortal-shell-2/"},
-        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-how-to-find-the-hexapod-boss/"}
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"}
+      ]
+    },
+    {
+      "achievement": "025",
+      "tip": {"fr": "Lié à l'histoire, impossible à rater si tu la termines.", "en": "Tied to the story, cannot be missed if you finish it."},
+      "spoiler": {"fr": "C'est un des gardiens du dernier donjon, « Unfound Path ».", "en": "It is one of the guardians of the last dungeon, the Unfound Path."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mortal-shell-2"},
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"}
       ]
     },
     {
@@ -220,135 +261,156 @@
     },
     {
       "achievement": "027",
-      "tip": {"fr": "Ce boss a deux barres de vie complètes : n'use pas tous tes soins sur la première.", "en": "This boss has two full health bars: do not spend all your healing on the first one."},
-      "spoiler": {"fr": "Il garde une des trois branches de l'Unfound Path, après la balise Faithful's Shelter.", "en": "It guards one of the three branches of the Unfound Path, past the Faithful's Shelter beacon."},
+      "tip": {"fr": "Lié à l'histoire, impossible à rater si tu la termines.", "en": "Tied to the story, cannot be missed if you finish it."},
+      "spoiler": {"fr": "C'est un des gardiens du dernier donjon, « Unfound Path ».", "en": "It is one of the guardians of the last dungeon, the Unfound Path."},
       "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mortal-shell-2"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/malborn-offspring-boss-guide-mortal-shell-2/"},
-        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-how-to-beat-malborn-offspring-in-the-unfound-path/"}
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"}
+      ]
+    },
+    {
+      "achievement": "028",
+      "tip": {"fr": "Lié à l'histoire, impossible à rater si tu la termines.", "en": "Tied to the story, cannot be missed if you finish it."},
+      "spoiler": {"fr": "C'est un des gardiens du dernier donjon, « Unfound Path ».", "en": "It is one of the guardians of the last dungeon, the Unfound Path."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mortal-shell-2"},
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"}
       ]
     },
     {
       "achievement": "029",
-      "tip": {"fr": "Il te faut 168 Ova pour ouvrir la dernière zone : purifie des balises avant d'y penser.", "en": "You need 168 Ova to open the last area: cleanse beacons before you think about it."},
-      "spoiler": {"fr": "Dans l'Unfound Path, bats les trois gardiens, puis passe la balise Hidden Nave pour trouver Zmey.", "en": "In the Unfound Path, beat the three guardians, then go past the Hidden Nave beacon to find Zmey."},
+      "tip": {"fr": "Lié à l'histoire, impossible à rater si tu la termines.", "en": "Tied to the story, cannot be missed if you finish it."},
+      "spoiler": {"fr": "C'est le boss final.", "en": "It is the final boss."},
       "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mortal-shell-2"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/zmey-the-uninvited-boss-guide-mortal-shell-2/"},
-        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-how-to-reach-and-beat-zmey-the-unbidden/"}
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"}
       ]
     },
     {
       "achievement": "031",
-      "tip": {"fr": "Ce n'est pas une trouvaille, c'est une petite quête : ramène le bon objet à la bonne personne.", "en": "This is not a find but a short quest: bring the right item to the right person."},
-      "spoiler": {"fr": "Touche l'encensoir rouge du Revenant Grave, près de la balise Abbey Entrance à Mammon, bats Sester Secundus, puis porte le Censer à Genessa à Fort Medula.", "en": "Touch the red Censer in the Revenant Grave, near the Abbey Entrance beacon in Mammon, beat Sester Secundus, then bring the Censer to Genessa in Marrow Keep."},
+      "tip": {"fr": "Il faut rapporter un objet à un personnage que tu connais déjà.", "en": "You have to bring an item back to someone you already know."},
+      "spoiler": {"fr": "Genessa t'entraîne au fort. Son encensoir est dans « Revenant Grave », à l'ouest de la balise « Abbey Entrance », en Mammon : touche-le, bats le boss, puis rends-le-lui.", "en": "Genessa trains you at the keep. Her censer is in the Revenant Grave, west of the Abbey Entrance beacon in Mammon: touch it, beat the boss, then give it back to her."},
       "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-shell-locations"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-shell-locations-in-mortal-shell-2/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-shell-locations"}
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"}
       ]
     },
     {
       "achievement": "032",
-      "tip": {"fr": "Aucun boss à battre : il suffit de trouver une tombe.", "en": "No boss to beat: you only need to find a grave."},
+      "tip": {"fr": "Une des plus simples à trouver : elle est proche du village aux champignons, en Fainweald.", "en": "One of the easiest to find: it is close to Mushroom Village, in Fainweald."},
+      "spoiler": {"fr": "Cherche une tombe à côté du village et touche le corps.", "en": "Look for a grave next to the village and touch the body."},
       "sources": [
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-all-shell-locations/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-shell-locations"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-shell-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-shell-locations-in-mortal-shell-2/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"}
       ]
     },
     {
       "achievement": "033",
-      "tip": {"fr": "Cette enveloppe se trouve sous terre, et un boss la garde.", "en": "This Shell is underground, and a boss guards it."},
-      "spoiler": {"fr": "Pars de la balise High Lord's Courtyard, à Mammon, et descends dans la crypte.", "en": "Start from the High Lord's Courtyard beacon, in Mammon, and go down into the crypt."},
+      "tip": {"fr": "Elle se trouve dans une crypte de la région de Mammon, derrière un boss.", "en": "It lies in a crypt in the Mammon region, behind a boss."},
+      "spoiler": {"fr": "Depuis la balise « High Lord's Courtyard », monte avec le courant d'air, entre dans la crypte et suis le chemin jusqu'au boss. Le corps est dans la salle d'après.", "en": "From the High Lord's Courtyard beacon, go up with the air current, enter the crypt and follow the path to the boss. The body is in the room behind."},
       "sources": [
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-all-shell-locations/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-shell-locations"}
-      ]
-    },
-    {
-      "achievement": "034",
-      "tip": {"fr": "Cette enveloppe est dans une forteresse fermée : il faut un premier boss pour l'ouvrir, puis un second pour l'avoir.", "en": "This Shell is inside a closed fortress: one boss opens the way, a second one guards it."},
-      "spoiler": {"fr": "Bats le Bloodcursed Lithopod pour entrer dans la Citadel of Penance (Fainweald), puis The Warden à l'intérieur.", "en": "Beat the Bloodcursed Lithopod to enter the Citadel of Penance (Fainweald), then The Warden inside."},
-      "sources": [
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-all-shell-locations/"},
-        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-shell-locations-in-mortal-shell-2/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-shell-locations"}
-      ]
-    },
-    {
-      "achievement": "035",
-      "tip": {"fr": "Tu dois battre Sariel deux fois : blessé, il s'enfuit, et il faut le suivre.", "en": "You have to beat Sariel twice: once hurt, he runs away and you must follow him."},
-      "spoiler": {"fr": "Le second combat a lieu dans la Chamber of Becoming, à Mammon. Casse ce qui brille autour de l'arène : ça le fait revivre.", "en": "The second fight is in the Chamber of Becoming, in Mammon. Break the glowing objects around the arena: they bring him back."},
-      "sources": [
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-all-shell-locations/"},
-        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-shell-locations-in-mortal-shell-2/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-shell-locations"}
-      ]
-    },
-    {
-      "achievement": "036",
-      "tip": {"fr": "Aucun combat de boss : ta carte marque l'endroit dès que tu atteins ton refuge.", "en": "No boss fight: your map marks the place once you reach your refuge."},
-      "spoiler": {"fr": "Va au nord-est de la balise Blackridge Pass, dans le Fainweald, et entre dans la structure qui ressemble à une balise.", "en": "Go north-east of the Blackridge Pass beacon, in Fainweald, and enter the structure that looks like a beacon."},
-      "sources": [
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-all-shell-locations/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-shell-locations"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-shell-locations-in-mortal-shell-2/"}
       ]
     },
     {
-      "achievement": "037",
-      "tip": {"fr": "L'enveloppe ne se prend pas tout de suite : tue des ennemis au-dessus des cercles au sol pour les remplir de sang.", "en": "You cannot take the Shell at once: kill enemies over the circles on the ground to fill them with blood."},
-      "spoiler": {"fr": "C'est juste à l'ouest de la balise Outskirts of Nochte, dans le Fainweald.", "en": "It is just west of the Outskirts of Nochte beacon, in Fainweald."},
+      "achievement": "034",
+      "tip": {"fr": "Un boss garde cette enveloppe, dans une forteresse de Fainweald.", "en": "A boss guards this Shell, in a Fainweald fortress."},
+      "spoiler": {"fr": "Elle est dans la « Citadel of Penance ». Bats le Warden : le corps est dans l'arène.", "en": "It is in the Citadel of Penance. Beat the Warden: the body is in the arena."},
       "sources": [
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-all-shell-locations/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-shell-locations"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-shell-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-shell-locations-in-mortal-shell-2/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"}
+      ]
+    },
+    {
+      "achievement": "035",
+      "tip": {"fr": "Il faut le battre deux fois, dans la région de Mammon.", "en": "You have to beat him twice, in the Mammon region."},
+      "spoiler": {"fr": "Il t'attaque près de la balise « Silent Steps », puis se réfugie dans « Chamber of Becoming ». Casse les quatre stèles pendant le second combat pour l'empêcher de ressusciter, puis touche son corps.", "en": "He attacks near the Silent Steps beacon, then retreats into the Chamber of Becoming. Break the four tablets in the second fight to stop him from reviving, then touch his body."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-shell-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-shell-locations-in-mortal-shell-2/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-sidearm-locations-in-mortal-shell-2/"}
+      ]
+    },
+    {
+      "achievement": "036",
+      "tip": {"fr": "Elle est dans un bâtiment en ruine de Fainweald qui ressemble à une balise.", "en": "It is in a ruined Fainweald building that looks like a beacon."},
+      "spoiler": {"fr": "Cherche la « Shattered Beacon », au nord-est de la balise « Blackridge Pass ».", "en": "Look for the Shattered Beacon, north-east of the Blackridge Pass beacon."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-shell-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-shell-locations-in-mortal-shell-2/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"}
+      ]
+    },
+    {
+      "achievement": "037",
+      "tip": {"fr": "Tu dois résoudre une petite énigme à l'endroit où se trouve le corps, en Fainweald.", "en": "You have to solve a small puzzle where the body lies, in Fainweald."},
+      "spoiler": {"fr": "Il est à l'ouest de la balise « Outskirts of Nochte ». Tue les ennemis quand ils sont sur les cercles au sol, pour les remplir de sang, puis touche le corps.", "en": "He is west of the Outskirts of Nochte beacon. Kill enemies while they stand on the circles on the ground to fill them with blood, then touch the body."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-shell-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-shell-locations-in-mortal-shell-2/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"}
       ]
     },
     {
       "achievement": "038",
-      "tip": {"fr": "Il te demande de lui rapporter quelque chose : parle-lui, puis va le chercher.", "en": "He asks you to bring him something: talk to him, then go and get it."},
-      "spoiler": {"fr": "Gragu est à la taverne One Legged Wolf. Prends le Heart of Vatra au fond du Vatra Temple, à l'est du Fainweald, et donne-le-lui.", "en": "Gragu is in the One Legged Wolf Tavern. Take the Heart of Vatra at the end of the Vatra Temple, in the east of Fainweald, and give it to him."},
+      "tip": {"fr": "Il est à la taverne de Fainweald, et il veut qu'on lui apporte quelque chose.", "en": "He is at the tavern in Fainweald, and he wants you to bring him something."},
+      "spoiler": {"fr": "Parle-lui à la taverne « One-Legged Wolf », va chercher le cœur au fond du temple de Vatra, à l'extrême est, puis donne-le-lui.", "en": "Talk to him at the One-Legged Wolf Tavern, fetch the heart from the end of the Temple of Vatra, in the far east, then give it to him."},
       "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-shell-locations"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-shell-locations-in-mortal-shell-2/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-shell-locations"}
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"}
       ]
     },
     {
       "achievement": "039",
-      "tip": {"fr": "Équipe le bon sceau avant le combat. Ratable, mais le boss revient dans une nouvelle partie+, en plus dur.", "en": "Equip the right seal before the fight. You can miss it, but the boss comes back in New Game+, only tougher."},
+      "missable": true,
+      "tip": {"fr": "Ce succès se joue pendant un seul combat de boss : si tu tues ce boss sans l'avoir eu, il faudra une nouvelle partie +.", "en": "This one is tied to a single boss fight: if you kill that boss without getting it, you need New Game+."},
+      "spoiler": {"fr": "Équipe l'« Untarnished Seal » avant le combat au bout de « Prisoner's Domain ». Dans la seconde phase, le boss enchaîne des coups de tête tournoyants : pare-les tous d'affilée. Une erreur ? Meurs ou quitte vers le menu pour recommencer.", "en": "Equip the Untarnished Seal before the fight at the end of the Prisoner's Domain. In the second phase the boss chains spinning headbutts: parry every one in a row. Slipped up? Die or quit to the menu and start again."},
       "sources": [
-        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"},
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-trophy-achievement-guide/"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mortal-shell-2"},
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-how-to-get-the-peter-s-perfect-parry-trophy/"}
       ]
     },
     {
       "achievement": "040",
-      "missable": true,
-      "tip": {"fr": "L'une d'elles est dans un lieu qui se ferme pour toujours dès que tu en sors. Fouille bien avant de partir.", "en": "One of them is in a place that closes for good as soon as you leave. Search it well before going."},
-      "spoiler": {"fr": "C'est le temple de Vatra, au nord.", "en": "It is the Temple of Vatra, in the north."},
+      "tip": {"fr": "Rien ne presse : après le boss final, tu peux encore fouiller le monde avant de lancer la nouvelle partie +.", "en": "No rush: after the final boss you can still search the world before starting New Game+."},
+      "spoiler": {"fr": "Par prudence, prends celle du temple de Vatra avant le cœur qui s'y trouve : un bug de la première version du jeu fermait le temple pour de bon.", "en": "To be safe, take the one in the Temple of Vatra before the heart found there: a bug in the launch version sealed the temple for good."},
       "sources": [
-        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"},
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-trophy-achievement-guide/"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-tarstone-locations"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-tarstone-locations-in-mortal-shell-2/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"}
       ]
     },
     {
       "achievement": "041",
-      "tip": {"fr": "Un bug bloque l'un d'eux dans une nouvelle partie+ : monte un lien au maximum dès la première partie.", "en": "A bug blocks one of them in New Game+: max a bond in your first run."},
+      "tip": {"fr": "Parle à la Gardienne des enveloppes et monte une seule enveloppe au niveau 4. Il faut 27 « Glimpses » en tout : ne les éparpille pas.", "en": "Talk to the Shellkeeper and raise a single Shell to tier 4. It takes 27 Glimpses in total, so do not spread them around."},
       "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mortal-shell-2"},
         {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"},
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-trophy-achievement-guide/"}
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-shell-bond-glimpse-guide/"}
       ]
     },
     {
       "achievement": "042",
-      "tip": {"fr": "Le niveau +16 suffit.", "en": "Level +16 is enough."},
+      "tip": {"fr": "Le niveau +16 suffit. Inutile de chercher l'objet de fin de jeu qui permet d'aller plus haut.", "en": "Level +16 is enough. No need for the endgame item that lets you go higher."},
       "sources": [
-        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"},
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-trophy-achievement-guide/"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mortal-shell-2"},
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"}
       ]
     },
     {
       "achievement": "043",
-      "tip": {"fr": "Donne-lui ta monnaie, encore et encore, jusqu'à ce qu'il en ait trop.", "en": "Give him your currency, again and again, until he has had too much."},
+      "tip": {"fr": "Un personnage accepte les dons de Gloom. Sois très généreux.", "en": "One character accepts gifts of Gloom. Be very generous."},
+      "spoiler": {"fr": "Egon est dans la ruine au sud de la balise « Castigator's Keep », en Mammon. Donne-lui 20 000 de Gloom. Il t'en laisse le double.", "en": "Egon is in the ruin south of the Castigator's Keep beacon, in Mammon. Give him 20,000 Gloom. He leaves you twice as much."},
       "sources": [
-        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"},
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-trophy-achievement-guide/"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mortal-shell-2"},
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-how-to-unlock-the-feed-me-trophy/"}
       ]
     },
     {
@@ -362,63 +424,88 @@
     {
       "achievement": "045",
       "missable": true,
-      "tip": {"fr": "Dans le tutoriel, une seule fois. Ne perds pas ton enveloppe pendant le combat : il ne revient jamais.", "en": "In the tutorial, only once. Do not lose your Shell during the fight: it never comes back."},
+      "tip": {"fr": "À tenter pendant le tutoriel, et seulement là : le combat ne revient pas en nouvelle partie +.", "en": "Only possible during the tutorial: the fight does not come back in New Game+."},
+      "spoiler": {"fr": "Le boss du tutoriel est censé te battre. Descends sa vie au plus bas. Si ça tourne mal, quitte vers le menu avant de mourir, puis recommence.", "en": "The tutorial boss is meant to beat you. Bring its health down as low as it goes. If it goes wrong, quit to the menu before you die and try again."},
       "sources": [
-        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"},
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-trophy-achievement-guide/"}
-      ]
-    },
-    {
-      "achievement": "046",
-      "tip": {"fr": "Il y en a 11. Une icône de corbeau sur ta carte montre où chercher.", "en": "There are 11. A crow icon on your map shows where to look."},
-      "spoiler": {"fr": "Cinq sont dans le Fainweald, six à Mammon.", "en": "Five are in Fainweald, six in Mammon."},
-      "sources": [
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-get-a-map-in-mortal-shell-2/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mortal-shell-2"},
         {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"}
       ]
     },
     {
-      "achievement": "047",
-      "tip": {"fr": "Il faut trois parties : une seule ne donne pas assez de quoi renforcer toutes les enveloppes.", "en": "It takes three runs: a single one does not give enough to bond with every Shell."},
+      "achievement": "046",
+      "tip": {"fr": "Il y en a 11 : 5 en Fainweald et 6 en Mammon. Une icône de corbeau les montre déjà sur la carte.", "en": "There are 11: 5 in Fainweald and 6 in Mammon. A crow icon already shows them on the map."},
       "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mortal-shell-2"},
         {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"},
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-trophy-achievement-guide/"}
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-11-map-fragment-locations-in-mortal-shell-2/"}
+      ]
+    },
+    {
+      "achievement": "047",
+      "tip": {"fr": "Le plus long du jeu : il faut monter les 8 enveloppes au niveau 4, soit 216 « Glimpses ». Une partie suffit pour deux ou trois enveloppes, donc prévois une nouvelle partie +, puis une autre.", "en": "The longest one: all 8 Shells must reach tier 4, which takes 216 Glimpses. One run covers two or three Shells, so plan for New Game+ and then another."},
+      "spoiler": {"fr": "Monte Genessa au maximum dès la première partie : un bug peut la bloquer en nouvelle partie +.", "en": "Max out Genessa in your first run: a bug can lock her in New Game+."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-shell-bond-glimpse-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"}
       ]
     },
     {
       "achievement": "048",
-      "tip": {"fr": "Il y en a huit. Certaines se gagnent sans boss, les autres demandent un combat ou une quête.", "en": "There are eight. A few need no boss, the others ask for a fight or a quest."},
+      "tip": {"fr": "Il y en a 8 et aucune ne se rate : tu peux encore les chercher après le boss final.", "en": "There are 8 and none can be missed: you can still look for them after the final boss."},
       "sources": [
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-all-shell-locations/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-shell-locations"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-shell-locations"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mortal-shell-2"},
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"}
+      ]
+    },
+    {
+      "achievement": "049",
+      "tip": {"fr": "Il y en a 8 et aucune ne se rate. Après le boss final, tu peux encore les chercher, mais fais-le avant la nouvelle partie +.", "en": "There are 8 and none can be missed. You can still look for them after the final boss, but do it before New Game+."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-sidearm-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-sidearm-locations-in-mortal-shell-2/"}
+      ]
+    },
+    {
+      "achievement": "050",
+      "tip": {"fr": "Il y en a 8 et aucune ne se rate. Après le boss final, tu peux encore les chercher, mais fais-le avant la nouvelle partie +.", "en": "There are 8 and none can be missed. You can still look for them after the final boss, but do it before New Game+."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/mortal-shell-2-all-weapon-locations"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-weapon-locations-in-mortal-shell-2-lord-of-war-trophy-guide/"}
       ]
     },
     {
       "achievement": "051",
-      "missable": true,
-      "tip": {"fr": "Un objet étrange à trouver, puis quelqu'un de très gros à nourrir.", "en": "A strange item to find, then someone very big to feed."},
-      "spoiler": {"fr": "Prends la chair de Mether dans les cavernes Sanguines et donne-la au poisson géant, à l'est de la balise des Abords de Nochte.", "en": "Take Mether's Flesh from the Sanguine Caverns and give it to the giant fish, east of the Outskirts of Nochte beacon."},
+      "tip": {"fr": "Un objet caché dans un des grands donjons intéresse quelqu'un, ailleurs dans le monde.", "en": "An item hidden in one of the big dungeons matters to someone elsewhere in the world."},
+      "spoiler": {"fr": "Dans « Sanguine Caverns », casse la paroi derrière les ennemis explosifs pour prendre la « Mether's Flesh ». Porte-la au gros poisson de la grotte près de la balise « Outskirts of Nochte », puis ramasse la mangue.", "en": "In the Sanguine Caverns, break the wall behind the exploding enemies to get Mether's Flesh. Take it to the giant fish in the cave near the Outskirts of Nochte beacon, then pick up the mango."},
       "sources": [
-        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"},
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-trophy-achievement-guide/"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mortal-shell-2"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/mortal-shell-2-how-to-get-and-use-mathers-flesh-mango-secret-item/"}
       ]
     },
     {
       "achievement": "052",
-      "tip": {"fr": "Vient en finissant l'histoire : rien à préparer.", "en": "Comes when you finish the story: nothing to prepare."},
+      "tip": {"fr": "Après le boss final, prends le temps de finir ce qui te reste : valider la fin au fort t'envoie en nouvelle partie +.", "en": "After the final boss, take time to finish what is left: triggering the ending at the keep sends you into New Game+."},
       "sources": [
-        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"},
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-trophy-achievement-guide/"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mortal-shell-2"},
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"}
+      ]
+    },
+    {
+      "achievement": "053",
+      "tip": {"fr": "N'équipe jamais le « Slayer's Seal », le mode facile du jeu : il coupe les succès.", "en": "Never equip the Slayer's Seal, the game's easy mode: it turns achievements off."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mortal-shell-2"},
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"}
       ]
     },
     {
       "achievement": "054",
-      "missable": true,
-      "tip": {"fr": "Quelqu'un au visage couvert te propose un marché. Il faut lui donner ce que tu as de moins précieux.", "en": "Someone with a covered face offers you a deal. Give them the least precious thing you have."},
-      "spoiler": {"fr": "Va le voir au bord de la falaise, sans rien ramasser autour, et donne-lui « rien ».", "en": "Meet them at the cliff, without picking up anything around, and give them \"nothing\"."},
+      "tip": {"fr": "Une fin pour rire, à l'écart de l'histoire. Le texte du succès dit déjà ce qu'on attend de toi.", "en": "A joke ending, away from the story. The achievement text already says what is expected of you."},
+      "spoiler": {"fr": "Baghead trône sur une petite île à l'ouest de Fainweald. Parle-lui, va t'asseoir avec les autres, puis reviens sans rien lui apporter et réponds toujours oui.", "en": "Baghead sits on a small island in western Fainweald. Talk to him, go and sit with the others, then come back with nothing for him and keep answering yes."},
       "sources": [
-        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-trophy-guide-how-to-unlock-all-53-achievements/"},
-        {"name": "GamingProMax", "url": "https://gamingpromax.com/mortal-shell-2-trophy-achievement-guide/"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/mortal-shell-2"},
+        {"name": "AllThings.How", "url": "https://allthings.how/mortal-shell-2-how-to-get-the-baghead-secret-ending-and-achievement/"}
       ]
     }
   ]

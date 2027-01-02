@@ -1,0 +1,33 @@
+{
+  "appid": 1370140,
+  "game": "Kao the Kangaroo",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "ALL_KAO_LETTERS",
+      "tip": {"fr": "Il y a 33 lettres : trois dans chacun des 11 niveaux concernés. Les zones centrales, qui relient les niveaux, n'en ont pas.", "en": "There are 33 letters: three in each of the 11 levels concerned. The hub areas that link the levels have none."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/kao-the-kangaroo-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/kao-the-kangaroo-100-walkthrough-all-collectible-amp-chest-locations"}
+      ]
+    },
+    {
+      "achievement": "MASTER_KEY",
+      "tip": {"fr": "Il y en a 50, dans les niveaux mais aussi dans les zones centrales. Certaines demandent un pouvoir, comme le feu, que tu n'as pas encore au premier passage : pense à revenir.", "en": "There are 50, in the levels but also in the hub areas. Some need a power, such as fire, that you do not have on your first visit: remember to come back."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/kao-the-kangaroo-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/kao-the-kangaroo-trophy-guide/kao-the-kangaroo-collectibles-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/kao-the-kangaroo-100-walkthrough-all-collectible-amp-chest-locations"}
+      ]
+    },
+    {
+      "achievement": "MYSTERY_OF_THE_VOLCANO",
+      "tip": {"fr": "Achète la tenue d'explorateur chez un marchand, chapeau compris, et porte toutes les pièces en même temps.", "en": "Buy the explorer outfit from a vendor, hat included, and wear all the pieces at the same time."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/kao-the-kangaroo-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/kao-the-kangaroo-mystery-of-the-volcano-trophy-guide"}
+      ]
+    }
+  ]
+}
