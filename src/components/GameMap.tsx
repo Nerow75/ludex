@@ -454,6 +454,7 @@ function MapCanvas({ state: { map, found, saved, tick, look }, title, plan, poin
           )}
           <strong>{chosen.name}</strong>
           <p>{[kindOf(map, chosen), zones.get(chosen.zone)].filter(Boolean).join(", ")}</p>
+          {chosen.hint && <p className="gmap__hint">{chosen.hint}</p>}
           {saved.has(chosen.id) ? (
             <p className="gmap__saved"><CheckIcon />{text.saved}</p>
           ) : (
@@ -550,7 +551,10 @@ export function MapTab({ game, state, only }: { game: Game; state: GameMapState;
               <li key={c.key}>
                 <button type="button" className="gmap-side__kind" data-nav aria-pressed={on.has(c.key)} onClick={() => choose(withFound(on, [c.key], !on.has(c.key)))}>
                   <i><MapIcon kind={c.key} /></i>
-                  <span>{c.name}</span>
+                  <span>
+                    {c.name}
+                    {c.goal && <em>{c.goal}</em>}
+                  </span>
                   <small>{c.found}/{c.total}</small>
                 </button>
               </li>

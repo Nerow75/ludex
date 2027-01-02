@@ -88,6 +88,7 @@ export function closeUp(point: Spot, box: Size, map: Size): Size & { x: number; 
 export interface CategoryCount {
   key: string;
   name: string;
+  goal?: string | null;
   found: number;
   total: number;
 }
