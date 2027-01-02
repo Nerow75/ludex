@@ -215,12 +215,49 @@
       ]
     },
     {
+      "achievement": "NEW_ACHIEVEMENT_2_18",
+      "tip": {"fr": "Fouille les recoins autour des énigmes : le premier se cache à côté d'un passage obligé de l'histoire.", "en": "Search the corners around the puzzles: the first one hides next to a place the story takes you through."},
+      "spoiler": {"fr": "Dans la salle du serpent d'eau, monte sur les plateformes levées, entre dans la statue et cherche le passage qui descend à côté du chemin normal.", "en": "In the water serpent room, climb the raised platforms, go inside the statue and look for the passage going down beside the normal path."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/551802/article/indiana-jones-and-the-great-circle-the-order-of-giants-all-mitharic-artifact-locations/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/indiana-jones-and-the-great-circle-the-order-of-giants-guide-all-artifacts-location"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_19",
+      "tip": {"fr": "Il y en a sept. Garde une masse sous la main, car plusieurs sont derrière un mur fragile, et résous les mystères : deux sont des récompenses.", "en": "There are seven. Keep a sledgehammer at hand, since several are behind a weak wall, and solve the mysteries: two are rewards."},
+      "spoiler": {"fr": "Dans les égouts, le code du coffre est 5742, écrit sur une caisse derrière des bouteilles. Au temple, place une torche allumée dans la main de la statue pour ouvrir sa cachette.", "en": "In the sewers, the safe code is 5742, written on a box behind some bottles. In the temple, put a lit torch in the statue's hand to open its hiding place."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/551802/article/indiana-jones-and-the-great-circle-the-order-of-giants-all-mitharic-artifact-locations/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/indiana-jones-and-the-great-circle-the-order-of-giants-guide-all-artifacts-location"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_20",
+      "tip": {"fr": "Il y en a peu dans cette région, et l'un est la récompense d'un mystère. Garde des points d'aventure pour les apprendre.", "en": "There are few in this region, and one is a mystery's reward. Keep adventure points to learn them."},
+      "spoiler": {"fr": "Un livre est dans le coffre de la salle de débat, à l'étage de la villa. Un autre est dans un appartement de la Via Giulia, en haut de l'échafaudage. Le guide de Rome est dans la station de pompage.", "en": "One book is in the safe of the debate hall, upstairs in the villa. Another is in a Via Giulia apartment, at the top of the scaffolding. The Rome guide is in the pump house."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/551801/article/indiana-jones-and-the-great-circle-the-order-of-giants-all-rome-adventure-book-locations/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/indiana-jones-order-of-giants-adventure-book-collectible"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/indiana-jones-order-of-giants-rome-exploration-guide-collectible"}
+      ]
+    },
+    {
       "achievement": "NEW_ACHIEVEMENT_2_21",
       "tip": {"fr": "Certains mystères sont derrière un mur fragile : garde une arme lourde quand tu explores les souterrains.", "en": "Some mysteries are behind a weak wall: keep a heavy weapon with you when you explore underground."},
       "spoiler": {"fr": "L'énigme du vin est au bout du passage de droite, dans les égouts. Une masse t'attend juste avant le mur.", "en": "The wine puzzle is at the end of the right-hand passage, in the sewers. A hammer waits right before the wall."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/551900/article/indiana-jones-and-the-great-circle-the-order-of-giants-how-to-complete-the-a-tale-of-wine-making-mystery/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/indiana-jones-and-the-order-of-giants-a-tale-of-wine-making-mystery-solution/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_22",
+      "tip": {"fr": "Regarde du côté des appartements, tout en haut. Si tu le rates au premier passage, tu peux revenir.", "en": "Look toward the apartments, at the very top. If you miss it the first time, you can come back."},
+      "spoiler": {"fr": "Monte l'échafaudage jusqu'au sommet, passe sur le balcon voisin et entre par la fenêtre ouverte : le chat est dans l'appartement.", "en": "Climb the scaffolding to the top, cross to the nearby balcony and enter through the open window: the cat is in the apartment."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/551781/article/indiana-jones-and-the-great-circle-the-order-of-giants-where-to-find-the-via-giulia-cat-pet-the-cat-achievement-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/indiana-jones-order-of-giants-via-giulia-cat-location"}
       ]
     }
   ]

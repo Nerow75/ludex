@@ -1,7 +1,7 @@
 {
   "appid": 2751000,
   "game": "Prince of Persia The Lost Crown",
-  "checked": "2026-12-28",
+  "checked": "2027-01-01",
   "hidden": {
     "POP_TLC_1": {"fr": "La Mangeuse d'hommes", "en": "The Maneater"},
     "POP_TLC_2": {"fr": "L'intrus dans la forêt", "en": "The Forest Trespasser"},
@@ -31,6 +31,15 @@
       "sources": [
         {"name": "S4G", "url": "https://space4games.com/de/games/prince-of-persia-the-lost-crown-trophaeen/"},
         {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/prince-of-persia-the-lost-crown-lost-warriors-locations/"}
+      ]
+    },
+    {
+      "achievement": "POP_TLC_10",
+      "tip": {"fr": "Un combat facultatif, bien caché. Reviens avec plus de pouvoirs si tu ne vois rien.", "en": "An optional fight, well hidden. Come back with more powers if you see nothing."},
+      "spoiler": {"fr": "Le geôlier se trouve dans les Archives sacrées, au nord-est. Il faut le pouvoir de clairvoyance pour le toucher.", "en": "The Jailer is in the Sacred Archives, to the north-east. You need the clairvoyance power to hit him."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/prince-of-persia-the-lost-crown-trophaeen-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/all-bosses-prince-of-persia-the-lost-crown/"}
       ]
     },
     {

@@ -24,8 +24,64 @@
   },
   "tips": [
     {
+      "achievement": "ACH_COLLECT_SCANNABLE",
+      "tip": {"fr": "Le premier est le globe de la WSA, devant le siège, juste après le trajet en voiture du chapitre 1.", "en": "The first one is the WSA globe, outside the headquarters, right after the car ride in Chapter 1."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deliver-us-mars-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deliver-us-mars-guide-all-object-of-interests-and-their-locations"}
+      ]
+    },
+    {
+      "achievement": "ACH_COLLECT_HOLOGRAM",
+      "tip": {"fr": "Il t'attend au chapitre 3, pendant l'exploration du vaisseau.", "en": "It is waiting in Chapter 3, while you explore the ship."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deliver-us-mars-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deliver-us-mars-guide-all-holograms-and-their-locations"}
+      ]
+    },
+    {
+      "achievement": "ACH_COLLECT_COMIC",
+      "tip": {"fr": "Elle est tout au début, dès que tu prends le contrôle de Kathy.", "en": "It is right at the start, as soon as you control Kathy."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deliver-us-mars-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deliver-us-mars-guide-all-comics-and-their-locations"}
+      ]
+    },
+    {
+      "achievement": "ACH_COLLECT_ASTROCHAT",
+      "tip": {"fr": "Le premier se lit au chapitre 2, dans le vaisseau.", "en": "You read the first one in Chapter 2, on the ship."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deliver-us-mars-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deliver-us-mars-guide-all-astrotalks-and-their-locations"}
+      ]
+    },
+    {
+      "achievement": "ACH_COLLECT_HOLOGRAM_ALL",
+      "tip": {"fr": "Il y en a 16, du chapitre 3 à la fin. Tu peux rejouer un chapitre pour récupérer ceux qui manquent.", "en": "There are 16, from Chapter 3 to the end. You can replay a chapter to get the missing ones."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deliver-us-mars-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deliver-us-mars-guide-all-holograms-and-their-locations"}
+      ]
+    },
+    {
+      "achievement": "ACH_COLLECT_COMIC_ALL",
+      "tip": {"fr": "Il y en a 11, presque une par chapitre, et la dernière est dans l'épilogue.", "en": "There are 11, almost one per chapter, and the last one is in the epilogue."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deliver-us-mars-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deliver-us-mars-guide-all-comics-and-their-locations"}
+      ]
+    },
+    {
       "achievement": "ACH_COLLECT_PROFILE_ALL",
       "tip": {"fr": "Il faut tous les objets à collecter, et les quatre succès de collection tombent en chemin : objets, hologrammes, bandes dessinées et AstroChats. Rien n'est perdu : chaque chapitre se rejoue.", "en": "You need every collectible, and the four collection achievements come along the way: objects, holograms, comics and AstroTalks. Nothing is lost: every chapter can be replayed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deliver-us-mars-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deliver-us-mars-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH_FINISH_PROLOGUE",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you cannot miss it."},
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deliver-us-mars-trophy-guide/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/deliver-us-mars-guide-how-to-unlock-all-trophies-and-achievements"}
@@ -40,6 +96,14 @@
       ]
     },
     {
+      "achievement": "ACH_FINISH_EARTHCAMPUS",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you cannot miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deliver-us-mars-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deliver-us-mars-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
       "achievement": "ACH_CHALLENGE_ZEPHYR",
       "tip": {"fr": "Chapitre 2. Va droit au propulseur, coupe d'abord l'alimentation, puis les panneaux, puis les attaches. Évite de toucher les cellules d'énergie : elles explosent. Le chrono s'arrête quand le sas est refermé.", "en": "Chapter 2. Go straight to the thruster, cut the power first, then the panels, then the fixings. Don't hit the power cells: they explode. The clock stops once the airlock is closed."},
       "sources": [
@@ -48,8 +112,40 @@
       ]
     },
     {
+      "achievement": "ACH_CLIMB_FIRST",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you cannot miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deliver-us-mars-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deliver-us-mars-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH_FINISH_ZEPHYR",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you cannot miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deliver-us-mars-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deliver-us-mars-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH_FINISH_CRASHSITE",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you cannot miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deliver-us-mars-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deliver-us-mars-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
       "achievement": "ACH_CHALLENGE_HERSCHEL",
       "tip": {"fr": "Chapitre 4. Le chrono part à la fin de la scène devant la carrière. Saute de corniche en corniche et sprinte jusqu'au bas du monte-charge. Après une mort, relance le chapitre, le temps serait trop court.", "en": "Chapter 4. The clock starts when the scene in front of the quarry ends. Jump from ledge to ledge and sprint to the foot of the elevator. After a death, restart the chapter, as you would run out of time."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deliver-us-mars-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deliver-us-mars-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH_FINISH_HERSCHEL",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you cannot miss it."},
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deliver-us-mars-trophy-guide/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/deliver-us-mars-guide-how-to-unlock-all-trophies-and-achievements"}
@@ -65,8 +161,49 @@
       ]
     },
     {
+      "achievement": "ACH_FINISH_HABITAS1",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you cannot miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deliver-us-mars-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deliver-us-mars-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
       "achievement": "ACH_CHALLENGE_ODUM",
       "tip": {"fr": "Chapitre 6. Dès la fin de la scène sur la crête, descends en sprintant et lâche-toi par petits paliers sur les parois de glace pour aller plus vite.", "en": "Chapter 6. As soon as the scene on the ridge ends, sprint down and drop in small steps along the ice walls to go faster."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deliver-us-mars-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deliver-us-mars-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH_FINISH_ODUM",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you cannot miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deliver-us-mars-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deliver-us-mars-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH_AYLA_IN_LOVE",
+      "tip": {"fr": "Il tombe au chapitre 7, en suivant le chemin normal.", "en": "It unlocks in Chapter 7, on the normal path."},
+      "spoiler": {"fr": "Passe sous les débris qui bloquent la porte, puis prends le contrôle d'ACE et va jusqu'au bout du passage.", "en": "Go under the debris that blocks the door, then take control of ACE and fly to the end of the passage."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deliver-us-mars-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deliver-us-mars-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH_FINISH_HABITAS2",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you cannot miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deliver-us-mars-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deliver-us-mars-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH_FINISH_WRECKAGE",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you cannot miss it."},
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deliver-us-mars-trophy-guide/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/deliver-us-mars-guide-how-to-unlock-all-trophies-and-achievements"}
@@ -84,6 +221,22 @@
     {
       "achievement": "ACH_CHALLENGE_UNISON",
       "tip": {"fr": "Chapitre 9. Regarde d'abord le rythme des décharges, puis grimpe et saute entre deux. Le chapitre se rejoue si tu prends un coup.", "en": "Chapter 9. Watch the rhythm of the discharges first, then climb and jump between two of them. The chapter can be replayed if you get hit."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deliver-us-mars-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deliver-us-mars-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH_FINISH_UNISON",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you cannot miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deliver-us-mars-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/deliver-us-mars-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH_FINISH_EPILOGUE",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you cannot miss it."},
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/deliver-us-mars-trophy-guide/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/deliver-us-mars-guide-how-to-unlock-all-trophies-and-achievements"}

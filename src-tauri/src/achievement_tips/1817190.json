@@ -1,7 +1,7 @@
 {
   "appid": 1817190,
   "game": "Marvel's Spider-Man: Miles Morales",
-  "checked": "2026-12-28",
+  "checked": "2027-01-01",
   "hidden": {
     "undertheirnoses": {"fr": "Juste sous leurs nez", "en": "Under Their Noses"},
     "undergroundundone": {"fr": "Underground terrassé", "en": "Underground Undone"},
@@ -27,6 +27,15 @@
   },
   "tips": [
     {
+      "achievement": "justthebeginning",
+      "tip": {"fr": "Il faut une nouvelle partie + : trois compétences ne s'ouvrent pas avant.", "en": "You need New Game+: three skills do not open before that."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/marvels-spider-man-miles-morales-guide-how-to-level-up-and-all-camouflage-skills"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/spider-man-miles-morales-skills-guide/"}
+      ]
+    },
+    {
       "achievement": "readyforanything",
       "tip": {"fr": "Une seule partie ne suffit pas : la dernière tenue demande de lancer une Nouvelle partie +.", "en": "One playthrough isn't enough: the last suit asks you to start a New Game+."},
       "sources": [
@@ -41,6 +50,33 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/346932/article/spider-man-miles-morales-how-to-get-the-come-at-the-king-trophy/"}
+      ]
+    },
+    {
+      "achievement": "pete_sfirstvillain",
+      "tip": {"fr": "Il vient d'activités annexes, pas de l'histoire.", "en": "It comes from side activities, not from the story."},
+      "spoiler": {"fr": "Termine toutes les épreuves d'entraînement laissées par Peter. Une dernière mission apparaît alors sur la carte, avec un combat contre un ancien ennemi.", "en": "Finish all the training challenges Peter left. A last mission then appears on the map, with a fight against an old enemy."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/spider-man-miles-morales-final-test-side-mission"}
+      ]
+    },
+    {
+      "achievement": "kitbash",
+      "tip": {"fr": "Améliore tes gadgets avec les jetons d'activité gagnés dans les missions annexes et les crimes. Les premières améliorations coûtent peu.", "en": "Upgrade your gadgets with the activity tokens you get from side tasks and crimes. The first upgrades cost little."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/marvels-spider-man-miles-morales-guide-all-gadget-upgrades-suit-mods-and-visor-mods"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/spider-man-miles-morales-beginners-guide"}
+      ]
+    },
+    {
+      "achievement": "deepcuts",
+      "tip": {"fr": "Une collection complète à réunir, avec de bonnes oreilles.", "en": "A full collection to gather, with good ears."},
+      "spoiler": {"fr": "Il faut tous les échantillons sonores. Le premier fait partie d'une mission. Ensuite, place-toi à la bonne distance de la source avant d'enregistrer. À Central Park, approche les pigeons en étant invisible.", "en": "You need every sound sample. The first one is part of a mission. Then stand at the right distance from the source before recording. In Central Park, get near the pigeons while invisible."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/spider-man-miles-morales-all-sound-samples"}
       ]
     },
     {
@@ -59,6 +95,14 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/212890/article/spider-man-miles-morales-where-to-find-the-stan-lee-statue-daviss-grave-trophy-locations-guide/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-how-to-pay-respects-to-a-legend-in-upper-west-side"}
+      ]
+    },
+    {
+      "achievement": "trapped",
+      "tip": {"fr": "Colle la mine sur un boîtier électrique et attends un groupe : elle assomme plusieurs ennemis d'un coup.", "en": "Stick the mine on a power panel and wait for a group: it knocks out several enemies at once."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/marvels-spider-man-miles-morales-guide-all-gadget-upgrades-suit-mods-and-visor-mods"}
       ]
     },
     {
