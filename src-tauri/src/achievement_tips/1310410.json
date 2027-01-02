@@ -1,0 +1,222 @@
+{
+  "appid": 1310410,
+  "game": "Alone in the Dark",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_ID_05": {"fr": "Réparations et rafistolages", "en": "On the Mend"},
+    "ACH_ID_06": {"fr": "J’ai pas toute la nuit", "en": "I Don’t Got All Night"},
+    "ACH_ID_07": {"fr": "Une journée de dur labeur", "en": "An Honest Day’s Work"},
+    "ACH_ID_08": {"fr": "Bienvenue à Derceto", "en": "Welcome to Derceto"},
+    "ACH_ID_09": {"fr": "Et au milieu se trouvent des portes", "en": "In Between There Are Doors"},
+    "ACH_ID_10": {"fr": "La complainte du bagagiste", "en": "Left Holding the Bag"},
+    "ACH_ID_11": {"fr": "Avis de recherche", "en": "Found & Lost"},
+    "ACH_ID_12": {"fr": "Voyage en terre inconnue", "en": "Somewhere Else Entirely"},
+    "ACH_ID_13": {"fr": "Déposez-moi à La Nouvelle-Orléans", "en": "Drop Me Off In New Orleans"},
+    "ACH_ID_14": {"fr": "Je perds la tête", "en": "Losing My Mind"},
+    "ACH_ID_15": {"fr": "Là où j’appartiens", "en": "Where I Belong"},
+    "ACH_ID_16": {"fr": "Je l’ai abandonné", "en": "I Abandoned Him"},
+    "ACH_ID_17": {"fr": "Je lui ai volé son enfant et je l’ai laissé se noyer", "en": "I Stole the Child and Let Him Drown"},
+    "ACH_ID_18": {"fr": "Lorsque la thérapie aggrave les choses", "en": "When Therapy Makes It Worse"},
+    "ACH_ID_19": {"fr": "Le passé comme présent", "en": "The Past as a Present"},
+    "ACH_ID_20": {"fr": "Frénésie", "en": "Frenzy"},
+    "ACH_ID_21": {"fr": "Retour à la normale", "en": "Back to Normal"},
+    "ACH_ID_22": {"fr": "Affaire classée", "en": "Case Closed"},
+    "ACH_ID_23": {"fr": "Saine et sauve", "en": "Safe and Sound"},
+    "ACH_ID_25": {"fr": "Faites gaffe avec ce truc !", "en": "Watch Out Where You’re Waving That Thing"},
+    "ACH_ID_26": {"fr": "Qu’est-ce que c’est que ce délire ?", "en": "What Just Happened?"},
+    "ACH_ID_27": {"fr": "Personne n’a rien compris", "en": "Nobody Knows What Happened"},
+    "ACH_ID_28": {"fr": "Acceptation radicale", "en": "Radical Acceptance"},
+    "ACH_ID_29": {"fr": "L’un des mille chevreaux", "en": "One of the Thousand Young"},
+    "ACH_ID_32": {"fr": "Gangster", "en": "Gangster"},
+    "ACH_ID_34": {"fr": "Bavardage compétitif", "en": "Chatterbox"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_ID_05",
+      "tip": {"fr": "Automatique pendant l'histoire, au chapitre 2.", "en": "Automatic during the story, in chapter 2."},
+      "spoiler": {"fr": "Il vient avec l'horloge de la galerie. Il faut deux morceaux d'assiette : l'un dans une chambre, derrière un cadenas à symboles, l'autre au jardin, avec le tuyau d'arrosage.", "en": "It comes with the gallery clock. You need two broken plates: one in a bedroom, behind a lock with symbols, the other in the garden, with the water hose."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/alone-in-the-dark-2024-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/493677/article/alone-in-the-dark-2024-all-puzzle-solutions-chapter-2-derceto-oil-rig-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ID_10",
+      "tip": {"fr": "Automatique pendant l'histoire, au chapitre 2.", "en": "Automatic during the story, in chapter 2."},
+      "spoiler": {"fr": "Il vient à la fin du passage sur la plateforme pétrolière, après la descente en tyrolienne.", "en": "It comes at the end of the oil rig section, after the zipline."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/alone-in-the-dark-2024-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/493677/article/alone-in-the-dark-2024-all-puzzle-solutions-chapter-2-derceto-oil-rig-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ID_11",
+      "tip": {"fr": "Automatique pendant l'histoire, au chapitre 2.", "en": "Automatic during the story, in chapter 2."},
+      "spoiler": {"fr": "Résous le puzzle de la chaudière, puis trouve les trois disques du cimetière pour ouvrir la porte.", "en": "Solve the boiler puzzle, then find the three discs in the cemetery to open the door."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/alone-in-the-dark-2024-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/493682/article/alone-in-the-dark-2024-all-puzzle-solutions-chapter-2-derceto-graveyard-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ID_13",
+      "tip": {"fr": "Automatique pendant l'histoire, au chapitre 3.", "en": "Automatic during the story, in chapter 3."},
+      "spoiler": {"fr": "Ne combats pas : recule dès qu'il apparaît, laisse-le passer, puis file vers la porte.", "en": "Do not fight: back off as soon as the figure appears, let it walk by, then run for the door."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/alone-in-the-dark-2024-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/495932/article/alone-in-the-dark-2024-all-puzzle-solutions-chapter-3-taroella-docks-egypt-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ID_14",
+      "tip": {"fr": "Automatique pendant l'histoire, au chapitre 3.", "en": "Automatic during the story, in chapter 3."},
+      "spoiler": {"fr": "Le code du sarcophage, sur le talisman, est 2, 5, 8.", "en": "The code for the sarcophagus, on the talisman, is 2, 5, 8."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/alone-in-the-dark-2024-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/495932/article/alone-in-the-dark-2024-all-puzzle-solutions-chapter-3-taroella-docks-egypt-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ID_15",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin du chapitre 3.", "en": "Automatic during the story, at the end of chapter 3."},
+      "spoiler": {"fr": "Dirige les rayons de lumière sur les yeux du temple, puis cours tout en bas ramasser l'objet quand il s'écroule.", "en": "Aim the light beams at the eyes in the temple, then run to the bottom to pick up the item as it crumbles."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/alone-in-the-dark-2024-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/495932/article/alone-in-the-dark-2024-all-puzzle-solutions-chapter-3-taroella-docks-egypt-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ID_16",
+      "tip": {"fr": "Un passage du chapitre 4 change selon le personnage choisi. Ce succès ne vient qu'avec l'un des deux.", "en": "One part of chapter 4 changes with the character you picked. This achievement only comes with one of them."},
+      "spoiler": {"fr": "Joue Emily.", "en": "Play as Emily."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/alone-in-the-dark-2024-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/496108/article/alone-in-the-dark-2024-all-puzzle-solutions-chapter-4-emily-scenario/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ID_17",
+      "tip": {"fr": "Un passage du chapitre 4 change selon le personnage choisi. Ce succès ne vient qu'avec l'un des deux.", "en": "One part of chapter 4 changes with the character you picked. This achievement only comes with one of them."},
+      "spoiler": {"fr": "Joue Edward.", "en": "Play as Edward."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/alone-in-the-dark-2024-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/495948/article/alone-in-the-dark-2024-all-puzzle-solutions-chapter-4-french-quarter-greenland-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ID_18",
+      "tip": {"fr": "Automatique pendant l'histoire, au chapitre 4.", "en": "Automatic during the story, in chapter 4."},
+      "spoiler": {"fr": "Il vient avec le passage sur le bateau à vapeur. Le code du talisman, au grenier, est 6, 4, 1.", "en": "It comes with the riverboat section. The code for the talisman, in the attic, is 6, 4, 1."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/alone-in-the-dark-2024-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/495947/article/alone-in-the-dark-2024-all-puzzle-solutions-chapter-4-derceto-riverboat-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ID_20",
+      "tip": {"fr": "Automatique pendant l'histoire, au chapitre 4.", "en": "Automatic during the story, in chapter 4."},
+      "spoiler": {"fr": "Dans l'appartement du docteur : sers-toi du faux livre, ouvre le placard, réponds au téléphone, puis règle le talisman.", "en": "In the doctor's apartment: use the false book, open the closet, answer the phone, then set the talisman."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/alone-in-the-dark-2024-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/495948/article/alone-in-the-dark-2024-all-puzzle-solutions-chapter-4-french-quarter-greenland-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ID_22",
+      "tip": {"fr": "C'est une fin normale : suis les objectifs jusqu'au bout avec le bon personnage.", "en": "It is a normal ending: follow the objectives to the end with the right character."},
+      "spoiler": {"fr": "Joue Edward. Au chapitre 5, choisis d'attendre Emily à la fontaine.", "en": "Play as Edward. In chapter 5, choose to wait for Emily at the fountain."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/alone-in-the-dark-2024-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/495302/article/alone-in-the-dark-2024-how-to-unlock-all-endings-secrets-easter-eggs/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ID_23",
+      "tip": {"fr": "C'est une fin normale : suis les objectifs jusqu'au bout avec le bon personnage.", "en": "It is a normal ending: follow the objectives to the end with the right character."},
+      "spoiler": {"fr": "Joue Emily. Au chapitre 5, choisis d'attendre à la fontaine.", "en": "Play as Emily. In chapter 5, choose to wait at the fountain."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/alone-in-the-dark-2024-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/495302/article/alone-in-the-dark-2024-how-to-unlock-all-endings-secrets-easter-eggs/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ID_26",
+      "tip": {"fr": "C'est une fin secrète. Il faut avoir joué les deux personnages et réuni une collection de lagniappes.", "en": "It is a secret ending. You must have played both characters and completed a set of lagniappes."},
+      "spoiler": {"fr": "Réunis la boîte de biscuits (Emily), la serviette du motel (Edward) et le talisman jouet de l'appartement du docteur. Au chapitre 5, offre-les à Grace.", "en": "Gather the box of biscuits (Emily), the motel napkin (Edward) and the toy talisman from the doctor's apartment. In chapter 5, give them to Grace."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/alone-in-the-dark-2024-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/495302/article/alone-in-the-dark-2024-how-to-unlock-all-endings-secrets-easter-eggs/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/alone-in-the-dark-all-collectibles"}
+      ]
+    },
+    {
+      "achievement": "ACH_ID_28",
+      "missable": true,
+      "tip": {"fr": "C'est une fin secrète, réservée à un personnage. Il faut une collection de lagniappes, puis un geste à faire pendant une cinématique.", "en": "It is a secret ending, for one character only. You need a set of lagniappes, then a move to make during a cutscene."},
+      "spoiler": {"fr": "Avec Emily : partition, photo de guerre et étiquette de la morgue. Au chapitre 4, abîme le tableau avec le diluant chez le docteur, puis pousse la direction affichée pendant la scène finale.", "en": "As Emily: sheet music, war photo and toe tag. In chapter 4, ruin the painting with the thinner at the doctor's, then push the direction shown during the last scene."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/alone-in-the-dark-2024-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/495302/article/alone-in-the-dark-2024-how-to-unlock-all-endings-secrets-easter-eggs/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ID_29",
+      "missable": true,
+      "tip": {"fr": "C'est une fin secrète, réservée à un personnage. Il faut une collection de lagniappes, puis un geste à faire pendant une cinématique.", "en": "It is a secret ending, for one character only. You need a set of lagniappes, then a move to make during a cutscene."},
+      "spoiler": {"fr": "Avec Edward : reptile, totem et shaker. Pose l'objet derrière le grand arbre. Au chapitre 5, attends Emily, puis tourne la caméra vers l'arbre pendant la scène.", "en": "As Edward: reptile, totem and shaker. Place the item behind the large tree. In chapter 5, wait for Emily, then turn the camera to the tree during the scene."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/alone-in-the-dark-2024-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/495302/article/alone-in-the-dark-2024-how-to-unlock-all-endings-secrets-easter-eggs/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ID_30",
+      "tip": {"fr": "Des bouteilles avec un chiffon traînent dans l'entrepôt des docks, au chapitre 3. Jette-les sur les ennemis.", "en": "Bottles with a rag lie around in the warehouse at the docks, in chapter 3. Throw them at the enemies."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/alone-in-the-dark-2024-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/495932/article/alone-in-the-dark-2024-all-puzzle-solutions-chapter-3-taroella-docks-egypt-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ID_32",
+      "tip": {"fr": "Cette arme se trouve au chapitre 3, et des ennemis arrivent juste après.", "en": "This weapon is found in chapter 3, and enemies show up right after."},
+      "spoiler": {"fr": "Elle est dans le bureau, à l'étage de l'entrepôt des docks. Redescends : ils enfoncent la porte.", "en": "It is in the office, upstairs in the warehouse at the docks. Go back down: they burst through the door."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/alone-in-the-dark-2024-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/495932/article/alone-in-the-dark-2024-all-puzzle-solutions-chapter-3-taroella-docks-egypt-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ID_33",
+      "tip": {"fr": "Il faut jouer les deux personnages : chacun a ses objets à lui. Ce que tu as déjà trouvé reste acquis pour la deuxième partie.", "en": "You need to play both characters: each one has items of their own. What you already found carries over to the second playthrough."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/alone-in-the-dark-2024-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/alone-in-the-dark-all-collectibles"}
+      ]
+    },
+    {
+      "achievement": "ACH_ID_34",
+      "tip": {"fr": "Il faut jouer les deux personnages, et parler à tout le monde dans chaque chapitre.", "en": "You need to play both characters, and talk to everyone in every chapter."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/alone-in-the-dark-2024-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/alone-in-the-dark-all-collectibles"}
+      ]
+    },
+    {
+      "achievement": "ACH_ID_35",
+      "tip": {"fr": "Il faut jouer les deux personnages : chacun a ses objets à lui. Ce que tu as déjà trouvé reste acquis pour la deuxième partie.", "en": "You need to play both characters: each one has items of their own. What you already found carries over to the second playthrough."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/alone-in-the-dark-2024-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/alone-in-the-dark-all-collectibles"}
+      ]
+    },
+    {
+      "achievement": "ACH_ID_37",
+      "tip": {"fr": "Il faut jouer les deux personnages : chacun a ses objets à lui. Ce que tu as déjà trouvé reste acquis pour la deuxième partie.", "en": "You need to play both characters: each one has items of their own. What you already found carries over to the second playthrough."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/alone-in-the-dark-2024-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/alone-in-the-dark-all-collectibles"}
+      ]
+    }
+  ]
+}

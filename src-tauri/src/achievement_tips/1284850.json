@@ -1,0 +1,104 @@
+{
+  "appid": 1284850,
+  "game": "Batu Ta Batu",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "PLAY5ENDLESS",
+      "tip": {"fr": "Le score ne compte pas. Lance une partie et laisse le temps s'écouler.", "en": "The score does not matter. Start a game and let the timer run down."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/batu-ta-batu-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/batu-ta-batu-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FINISHTUTORIAL",
+      "tip": {"fr": "Il vient pendant ta toute première partie du mode sans fin.", "en": "It comes during your very first game of Endless mode."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/batu-ta-batu-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/batu-ta-batu-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "BIGBANG",
+      "tip": {"fr": "Forme un carré de deux sur deux qui contient une bombe. Au lieu de l'envoyer vers sa couleur, fais-le exploser avec une de tes bombes.", "en": "Make a two by two square that holds a bomb. Instead of sending it to its colour, blow it up with one of your bombs."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/batu-ta-batu-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/batu-ta-batu-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "PARTYTIME",
+      "tip": {"fr": "Il faut deux manettes, sur le même écran. Peu importe qui gagne : finis juste la partie.", "en": "You need two controllers, on the same screen. It does not matter who wins: just finish the game."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/batu-ta-batu-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/batu-ta-batu-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CRAPPYDELIVERY",
+      "tip": {"fr": "Chaque carré de deux sur deux amené à sa couleur bloque une case chez l'autre joueur. Fais-en quatre dans la même partie.", "en": "Each two by two square brought to its colour blocks a tile for the other player. Make four in the same game."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/batu-ta-batu-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/batu-ta-batu-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "BOMBADDICT",
+      "tip": {"fr": "Utilise toutes tes bombes dans les dernières secondes. Trop tôt, le jeu t'en redonne une.", "en": "Use all your bombs in the last seconds. Too early, and the game gives you another one."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/batu-ta-batu-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/batu-ta-batu-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "MAKINGMONEY",
+      "tip": {"fr": "Les pièces tombent à la fin de chaque partie, quel que soit ton score.", "en": "Coins come at the end of each game, whatever your score."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/batu-ta-batu-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/batu-ta-batu-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "BOMBKREPPER",
+      "tip": {"fr": "Pas besoin d'en avoir 30 en même temps : c'est le total ramassé qui compte.", "en": "You do not need to hold 30 at once: the total you collected is what counts."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/batu-ta-batu-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/batu-ta-batu-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REACH15000POINTS",
+      "tip": {"fr": "Ne perds pas de temps à former de très grands blocs : enchaîne les petits, et sers-toi d'une bombe dès que tu es bloqué.", "en": "Do not waste time on very large blocks: chain the small ones, and use a bomb as soon as you are stuck."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/batu-ta-batu-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/batu-ta-batu-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SHOPGAME",
+      "tip": {"fr": "Il vient à la fin de ta première partie du mode sans fin, quel que soit le score.", "en": "It comes at the end of your first game of Endless mode, whatever the score."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/batu-ta-batu-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/batu-ta-batu-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "PERFECTLEVEL",
+      "tip": {"fr": "Achète le mode « Less Batus Than » pour 250 pièces. Ses premières grilles se règlent en très peu de coups.", "en": "Buy the \"Less Batus Than\" mode for 250 coins. Its first grids are solved in very few moves."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/batu-ta-batu-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/batu-ta-batu-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "GOINGUPSTAIRS",
+      "tip": {"fr": "Il suffit d'atteindre 1 000 points dans le mode sans fin.", "en": "Just reach 1,000 points in Endless mode."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/batu-ta-batu-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/batu-ta-batu-trophy-guide/"}
+      ]
+    }
+  ]
+}

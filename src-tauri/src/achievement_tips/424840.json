@@ -1,0 +1,135 @@
+{
+  "appid": 424840,
+  "game": "Little Nightmares",
+  "checked": "2027-01-01",
+  "hidden": {
+    "KitchenHand": {"fr": "La main à la pâte", "en": "Kitchen Hand"},
+    "HighlySprung": {"fr": "Montée sur ressorts", "en": "Highly Sprung"},
+    "Rascal": {"fr": "Vandale", "en": "Rascal"},
+    "Elusive": {"fr": "Furtive", "en": "Elusive"},
+    "Glissando": {"fr": "La chanson de Six", "en": "Six's Song"},
+    "FunAndGamesAhead": {"fr": "La fête à tue-tête", "en": "Fun & Games Ahead"},
+    "AshesInTheMaw": {"fr": "Des cendres dans l'Antre", "en": "Ashes in The Maw"},
+    "WellMeetAgain": {"fr": "On se retrouvera", "en": "We'll Meet Again"},
+    "AshesToAshes": {"fr": "La cendre retourne à la cendre", "en": "Ashes to Ashes"},
+    "ImLosingYou": {"fr": "Je suis en train de te perdre", "en": "I'm Losing You"}
+  },
+  "tips": [
+    {
+      "achievement": "LittleLostThings",
+      "tip": {"fr": "Il faut trouver les 13 petits êtres au chapeau pointu et leur faire un câlin. Ils fuient d'abord : suis-les jusqu'à leur cachette.", "en": "You must find the 13 little beings with pointed hats and hug them. They run at first: follow them to their hiding place."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/little-nightmares-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/105826/article/little-nightmares-all-nome-locations/"}
+      ]
+    },
+    {
+      "achievement": "KitchenHand",
+      "tip": {"fr": "Une grande marmite attend dans la cuisine principale. Jette ce que tu trouves dedans.", "en": "A large pot is waiting in the main kitchen. Throw what you find into it."},
+      "spoiler": {"fr": "Il faut trois ingrédients. Le garde-manger en a plusieurs.", "en": "It takes three ingredients. The pantry has several."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/little-nightmares-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/105547/article/little-nightmares-achievements-trophies-guide/"}
+      ]
+    },
+    {
+      "achievement": "HighlySprung",
+      "tip": {"fr": "Un lit ne sert pas qu'à dormir : saute dessus plusieurs fois de suite.", "en": "A bed is not only for sleeping: jump on it several times in a row."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/little-nightmares-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/105547/article/little-nightmares-achievements-trophies-guide/"}
+      ]
+    },
+    {
+      "achievement": "Rascal",
+      "tip": {"fr": "De petites statues traînent dans tous les chapitres. Ramasse-les et jette-les pour les casser.", "en": "Small statues lie around in every chapter. Pick them up and throw them to break them."},
+      "spoiler": {"fr": "Il y en a dix en tout.", "en": "There are ten in all."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/little-nightmares-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/105823/article/little-nightmares-all-statue-locations/"}
+      ]
+    },
+    {
+      "achievement": "LightUpYourLife",
+      "tip": {"fr": "Allume chaque lanterne et chaque bougie que tu croises avec ton briquet. Il y en a plus qu'il n'en faut.", "en": "Light every lantern and candle you come across with your lighter. There are more than you need."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/little-nightmares-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/105547/article/little-nightmares-achievements-trophies-guide/"}
+      ]
+    },
+    {
+      "achievement": "ThePrison",
+      "tip": {"fr": "Automatique : il vient à la fin du chapitre.", "en": "Automatic: it comes at the end of the chapter."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/little-nightmares-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/105547/article/little-nightmares-achievements-trophies-guide/"}
+      ]
+    },
+    {
+      "achievement": "TheLair",
+      "tip": {"fr": "Automatique : il vient à la fin du chapitre.", "en": "Automatic: it comes at the end of the chapter."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/little-nightmares-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/105547/article/little-nightmares-achievements-trophies-guide/"}
+      ]
+    },
+    {
+      "achievement": "TheKitchen",
+      "tip": {"fr": "Automatique : il vient à la fin du chapitre.", "en": "Automatic: it comes at the end of the chapter."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/little-nightmares-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/105547/article/little-nightmares-achievements-trophies-guide/"}
+      ]
+    },
+    {
+      "achievement": "TheGuestArea",
+      "tip": {"fr": "Automatique : il vient à la fin du chapitre.", "en": "Automatic: it comes at the end of the chapter."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/little-nightmares-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/105547/article/little-nightmares-achievements-trophies-guide/"}
+      ]
+    },
+    {
+      "achievement": "Elusive",
+      "tip": {"fr": "Laisse-toi poursuivre et échappe-toi de justesse, plusieurs fois. La cuisine s'y prête bien.", "en": "Let yourself be chased and get away by a hair, several times. The kitchen is a good place for it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/little-nightmares-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/105547/article/little-nightmares-achievements-trophies-guide/"}
+      ]
+    },
+    {
+      "achievement": "Glissando",
+      "tip": {"fr": "Dans le deuxième chapitre, un piano suspendu sert de passage. Cours sur toutes ses touches avant de repartir.", "en": "In the second chapter, a hanging piano works as a bridge. Run across all its keys before you move on."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/little-nightmares-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/105547/article/little-nightmares-achievements-trophies-guide/"}
+      ]
+    },
+    {
+      "achievement": "HardToTheCore",
+      "tip": {"fr": "Finis le jeu de base en moins d'une heure et sans mourir. Fais-le en dernier, quand tu connais chaque passage.", "en": "Finish the base game in under an hour and without dying. Do it last, when you know every section."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/little-nightmares-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/105547/article/little-nightmares-achievements-trophies-guide/"}
+      ]
+    },
+    {
+      "achievement": "AshesToAshes",
+      "tip": {"fr": "Dans la bibliothèque du troisième chapitre supplémentaire, un livre va ailleurs que les autres.", "en": "In the library of the third extra chapter, one book belongs somewhere else than the others."},
+      "spoiler": {"fr": "Rapporte-le tout au début, dans la bibliothèque à gauche du tas de livres. Une porte s'ouvre : fais tomber l'urne.", "en": "Take it back to the very start, to the bookcase left of the pile of books. A door opens: knock the urn over."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/little-nightmares-the-residence-dlc-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/little-nightmares-the-residence-ashes-to-ashes-achievement"}
+      ]
+    },
+    {
+      "achievement": "ImLosingYou",
+      "tip": {"fr": "Il y a cinq bouteilles à ramasser dans le troisième chapitre supplémentaire.", "en": "There are five bottles to pick up in the third extra chapter."},
+      "spoiler": {"fr": "La première est sur un meuble, derrière la deuxième porte du couloir du début.", "en": "The first one is on a piece of furniture, behind the second door of the first hallway."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/little-nightmares-the-residence-dlc-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/140247/article/little-nightmares-the-residence-dlc-all-collectibles-locations-guide/"}
+      ]
+    }
+  ]
+}

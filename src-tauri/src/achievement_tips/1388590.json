@@ -1,0 +1,33 @@
+{
+  "appid": 1388590,
+  "game": "Yakuza 6: The Song of Life",
+  "checked": "2027-01-01",
+  "hidden": {
+    "OGFAC02": {"fr": "Welcome Back", "en": "Welcome Back"},
+    "OGFAC03": {"fr": "Hiroshiman Shadows", "en": "Hiroshiman Shadows"},
+    "OGFAC04": {"fr": "Her Secret Life", "en": "Her Secret Life"},
+    "OGFAC05": {"fr": "A Dead End", "en": "A Dead End"},
+    "OGFAC06": {"fr": "Priceless Child", "en": "Priceless Child"},
+    "OGFAC07": {"fr": "The Secret of Onomichi", "en": "The Secret of Onomichi"},
+    "OGFAC08": {"fr": "Cycle of Blood", "en": "Cycle of Blood"},
+    "OGFAC09": {"fr": "Thank You.", "en": "Thank You."}
+  },
+  "tips": [
+    {
+      "achievement": "OGFAC48",
+      "tip": {"fr": "Trois chats suffisent. Achète de la nourriture au café à chats ou dans une supérette : chaque chat a ses préférences. Musashi et Kotetsu, à Kamurocho, aiment la bonite et le saumon.", "en": "Three cats are enough. Buy food at the cat cafe or in a convenience store: each cat has its favourites. Musashi and Kotetsu, in Kamurocho, like bonito and salmon."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/yakuza-6-the-song-of-life-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/147346/article/yakuza-6-where-to-find-all-stray-cats-locations/"}
+      ]
+    },
+    {
+      "achievement": "OGFAC49",
+      "tip": {"fr": "Le baseball s'ouvre avec une histoire secondaire à Onomichi, au bord de l'eau. Recrute ensuite des joueurs en aidant les habitants.", "en": "Baseball opens with a substory in Onomichi, by the waterfront. Then recruit players by helping the locals."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/yakuza-6-the-song-of-life-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/147314/article/yakuza-6-where-to-recruit-baseball-players-how-to-level-up-team/"}
+      ]
+    }
+  ]
+}
