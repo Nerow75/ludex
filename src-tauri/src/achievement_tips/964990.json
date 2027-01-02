@@ -1,0 +1,91 @@
+{
+  "appid": 964990,
+  "game": "Storm Boy",
+  "checked": "2027-01-01",
+  "hidden": {
+    "6": {"fr": "Goodbye Mr Percival", "en": "Goodbye Mr Percival"}
+  },
+  "tips": [
+    {
+      "achievement": "1",
+      "tip": {"fr": "Dans le mini-jeu des poissons, donne plusieurs poissons de suite au même pélican : les autres secouent la tête. Change de pélican jusqu'à ce que les trois se soient fâchés.", "en": "In the fish mini-game, give several fish in a row to the same pelican: the others shake their heads. Switch pelicans until all three have got angry."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/storm-boy-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/storm-boy-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "2",
+      "tip": {"fr": "Dans la tempête, le vent te pousse hors de l'écran : reste au centre et vole jusqu'au bateau.", "en": "In the storm, the wind pushes you off the screen: stay near the centre and fly to the ship."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/storm-boy-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/storm-boy-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "3",
+      "tip": {"fr": "Lance la balle assez loin pour qu'elle tombe dans l'eau, trois fois.", "en": "Throw the ball far enough to land in the water, three times."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/storm-boy-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/storm-boy-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "5",
+      "tip": {"fr": "Dans le mini-jeu des coquillages, creuse là où quelque chose dépasse du sable. Il y en a bien assez sur la plage.", "en": "In the shell mini-game, dig wherever something pokes out of the sand. The beach has plenty."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/storm-boy-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/storm-boy-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "6",
+      "tip": {"fr": "Automatique : il vient à la fin de l'histoire.", "en": "Automatic: it comes at the end of the story."},
+      "spoiler": {"fr": "Dans le dernier mini-jeu, vole droit vers le poteau en bas.", "en": "In the last mini-game, fly straight down to the post."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/storm-boy-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/storm-boy-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "7",
+      "tip": {"fr": "Finis l'histoire, puis lance chacun des neuf mini-jeux depuis ce menu. Quelques secondes suffisent, tu peux quitter ensuite.", "en": "Finish the story, then start each of the nine mini-games from that menu. A few seconds are enough, then you can leave."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/storm-boy-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/storm-boy-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "8",
+      "tip": {"fr": "Dans le mini-jeu des poissons, donne un poisson à chacun : gauche, milieu, droite.", "en": "In the fish mini-game, give one fish to each: left, middle, right."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/storm-boy-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/storm-boy-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "9",
+      "tip": {"fr": "Fais demi-tour en l'air encore et encore, une quinzaine de fois, avant de quitter le mini-jeu.", "en": "Turn around in the air over and over, about fifteen times, before you leave the mini-game."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/storm-boy-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/storm-boy-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "10",
+      "tip": {"fr": "Dessine n'importe quoi sur la plage, même un gribouillis.", "en": "Draw anything on the beach, even a scribble."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/storm-boy-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/storm-boy-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "11",
+      "tip": {"fr": "Plonge jusqu'au fond et attends sans rien faire : il remonte seul quand il n'a plus d'air.", "en": "Dive to the bottom and wait without doing anything: he comes back up by himself when he runs out of air."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/storm-boy-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/storm-boy-trophy-guide/"}
+      ]
+    }
+  ]
+}

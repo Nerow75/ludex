@@ -1,0 +1,161 @@
+{
+  "appid": 1055170,
+  "game": "Sir Lovelot",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "First_love",
+      "tip": {"fr": "Impossible à rater : la fleur est obligatoire pour finir le premier niveau.", "en": "Impossible to miss: you need the flower to finish the first level."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sir-lovelot-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sir-lovelot-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Jungle_knight",
+      "tip": {"fr": "Automatique : tu y arrives en avançant dans l'histoire.", "en": "Automatic: you get there as you go through the story."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sir-lovelot-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sir-lovelot-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Cash_grab",
+      "tip": {"fr": "Prends les pièces de chaque niveau et tire sur les lanternes. Les niveaux se rejouent.", "en": "Grab the coins in every level and shoot the lanterns. Levels can be replayed."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/sir-lovelot-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sir-lovelot-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Mighty_knight",
+      "tip": {"fr": "Il vient en jouant : beaucoup d'ennemis bloquent le passage.", "en": "It comes as you play: many enemies block the way."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sir-lovelot-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sir-lovelot-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Twice_as_nice",
+      "tip": {"fr": "Relance n'importe quel niveau déjà fini.", "en": "Start any level you have already finished again."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sir-lovelot-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sir-lovelot-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Die_hard",
+      "tip": {"fr": "Il vient en jouant, le jeu ne pardonne pas.", "en": "It comes as you play, the game is unforgiving."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sir-lovelot-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sir-lovelot-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Vandal_knight",
+      "tip": {"fr": "Tire sur une lanterne.", "en": "Shoot a lantern."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sir-lovelot-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sir-lovelot-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Such_sparkle",
+      "tip": {"fr": "Ils ne commencent qu'à Spookyland, le troisième monde, à raison d'un par niveau. Pousse contre les murs pour trouver les passages cachés.", "en": "They only start in Spookyland, the third world, one per level. Push against walls to find the hidden passages."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sir-lovelot-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sir-lovelot-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Damp_knight",
+      "tip": {"fr": "Automatique : tu y arrives en avançant dans l'histoire.", "en": "Automatic: you get there as you go through the story."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sir-lovelot-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sir-lovelot-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Diving_deep",
+      "tip": {"fr": "Automatique : il y a de l'eau dès le premier niveau de Swampland.", "en": "Automatic: there is water from the first level of Swampland."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sir-lovelot-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sir-lovelot-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Good_knight",
+      "tip": {"fr": "Fais-le dans le premier niveau, le plus facile. Recommence-le si tu meurs.", "en": "Do it in the first level, the easiest one. Restart it if you die."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sir-lovelot-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sir-lovelot-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Quack_attack",
+      "tip": {"fr": "Elles sont cachées derrière de faux murs dans tous les niveaux. Cours contre chaque paroi : les deux premiers mondes suffisent presque.", "en": "They are hidden behind fake walls in every level. Run into every wall: the first two worlds are almost enough."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sir-lovelot-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sir-lovelot-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Spooky_knight",
+      "tip": {"fr": "Automatique : tu y arrives en avançant dans l'histoire.", "en": "Automatic: you get there as you go through the story."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sir-lovelot-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sir-lovelot-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Ye_olde_stash",
+      "tip": {"fr": "Va au niveau 9. Dès le départ, pars à gauche et longe la falaise vers le bas pour trouver le passage secret.", "en": "Go to level 9. Right from the start, head left and hug the cliff on the way down to find the secret passage."},
+      "spoiler": {"fr": "Continue jusqu'à la zone d'après, puis descends par l'échelle cachée au milieu.", "en": "Go on to the next area, then climb down the hidden ladder in the middle."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sir-lovelot-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sir-lovelot-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Sweet_tooth",
+      "tip": {"fr": "Elles sont dans le dernier monde, Volcanoland, une par niveau et bien visibles.", "en": "They are in the last world, Volcanoland, one per level and in plain sight."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sir-lovelot-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sir-lovelot-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Hot_knight",
+      "tip": {"fr": "Automatique : tu y arrives en avançant dans l'histoire.", "en": "Automatic: you get there as you go through the story."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sir-lovelot-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sir-lovelot-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Smelly_bouquet",
+      "tip": {"fr": "Il y en a une par niveau, obligatoire pour le finir : il vient après 40 niveaux.", "en": "There is one per level, needed to finish it: it comes after 40 levels."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sir-lovelot-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sir-lovelot-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Slay_the_beast",
+      "tip": {"fr": "Mourir ne lui rend pas sa vie : tue d'abord les escargots, puis frappe et recommence.", "en": "Dying does not give it health back: kill the snails first, then hit and repeat."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sir-lovelot-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sir-lovelot-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "A_unicorn",
+      "tip": {"fr": "Automatique : il tombe à la fin du jeu, après le dernier boss.", "en": "Automatic: it comes at the end of the game, after the last boss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sir-lovelot-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sir-lovelot-trophy-guide/"}
+      ]
+    }
+  ]
+}

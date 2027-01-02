@@ -1,0 +1,120 @@
+{
+  "appid": 881750,
+  "game": "Furwind",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "I_CAN_START_FROM_HERE",
+      "tip": {"fr": "Le premier niveau a déjà un point de contrôle : il s'active en dépensant des gemmes.", "en": "The first level already has a checkpoint: you activate it by spending gems."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/furwind-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/furwind-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ESSENCE_OF_THE_FALLEN",
+      "tip": {"fr": "Détruis ses yeux, trois fois de suite. Quand des tentacules arrivent par le bas, monte sur les plateformes.", "en": "Destroy its eyes, three times in a row. When tentacles come from below, get up on the platforms."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/furwind-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/furwind-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "THE_END_OF_EVIL_ANCESTOR",
+      "tip": {"fr": "Ce sont trois vagues de petits ennemis : frappe-les à l'arrêt. Ensuite, évite aussi les rochers du plafond, puis les boules de feu.", "en": "It comes down to three waves of small enemies: hit them while they stand still. Later, also avoid the rocks from the ceiling, then the fireballs."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/furwind-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/furwind-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "THE_TRULY_END_OF_DARHUN",
+      "tip": {"fr": "Tape les sphères laissées par les ennemis pour remplir trois cibles : d'abord au centre, puis à droite, puis à gauche. Évite les mains, et le laser à la fin.", "en": "Hit the spheres left by enemies to fill three targets: first in the centre, then on the right, then on the left. Avoid the hands, and the laser at the end."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/furwind-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/furwind-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "TRAVELLER_FOX",
+      "tip": {"fr": "Il y a 15 niveaux principaux : il vient avec l'histoire.", "en": "There are 15 main levels: it comes with the story."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/furwind-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/furwind-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "KING_OF_CHALLENGES",
+      "tip": {"fr": "Les défis s'ouvrent avec les parchemins cachés dans les niveaux. Un niveau se refait pour prendre ce qui manque.", "en": "Challenges open with the scrolls hidden in the levels. A level can be replayed to get what is missing."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/furwind-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/furwind-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SWALLOWED_BY_THE_DARKNESS",
+      "tip": {"fr": "Au niveau 4, la première grotte, éloigne-toi des lucioles et attends qu'elles disparaissent toutes.", "en": "In level 4, the first cave, stay away from firefly nests and wait until they are all gone."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/furwind-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/furwind-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SMELLS_LIKE_SCORCHED_FOX",
+      "tip": {"fr": "La première lave est au niveau 5 : jette-toi dedans.", "en": "The first lava is in level 5: jump in."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/furwind-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/furwind-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "THE_GREAT_GRENADIER",
+      "tip": {"fr": "Attends que les ennemis volants soient serrés, puis lance ta bombe. Les défis s'y prêtent bien.", "en": "Wait until the flying enemies are close together, then throw your bomb. Challenges are a good place for it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/furwind-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/furwind-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "HUNTING_QUEEN_FOREST_SPRITE",
+      "tip": {"fr": "Elle est au niveau 2, tout à droite et en hauteur, dans une cage. Si elle s'échappe, recommence depuis un point de contrôle.", "en": "It is in level 2, far right and high up, in a cage. If it gets away, try again from a checkpoint."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/furwind-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/furwind-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "HUNTING_QUEEN_TOWER_SPRITE",
+      "tip": {"fr": "Elle est au niveau 12, vers le haut, sur ton chemin. Attrape-la dès que la cage s'ouvre.", "en": "It is in level 12, towards the top, right on your way. Catch it as soon as the cage opens."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/furwind-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/furwind-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SHAKLU_BLESSINGS",
+      "tip": {"fr": "Tu l'obtiens en finissant le niveau 3, une fuite où l'écran avance tout seul.", "en": "You get it by finishing level 3, a chase where the screen moves by itself."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/furwind-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/furwind-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "KOLJIN_BLESSINGS",
+      "tip": {"fr": "Tu l'obtiens en finissant le niveau 8, une fuite où l'écran avance tout seul.", "en": "You get it by finishing level 8, a chase where the screen moves by itself."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/furwind-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/furwind-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "THORGA_BLESSINGS",
+      "tip": {"fr": "Tu l'obtiens en finissant le niveau 13, une fuite où l'écran avance tout seul.", "en": "You get it by finishing level 13, a chase where the screen moves by itself."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/furwind-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/furwind-trophy-guide/"}
+      ]
+    }
+  ]
+}

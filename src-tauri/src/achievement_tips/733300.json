@@ -1,0 +1,192 @@
+{
+  "appid": 733300,
+  "game": "My Big Sister",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "ACH_FINDING_SECRETS",
+      "tip": {"fr": "Quand tu te retrouves chez toi, sors fouiller la poubelle, puis ouvre la chambre d'à côté.", "en": "When you are back home, go out and search the trash can, then open the room next to yours."},
+      "spoiler": {"fr": "La poubelle cache une épingle. Elle ouvre la chambre de ta sœur, où se trouve une photo : pose-la sur le frigo de la cuisine.", "en": "The trash can hides a bobby pin. It opens your sister's room, where you find a picture: put it on the kitchen fridge."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/my-big-sister-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/my-big-sister-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_YUMMY_NOODLES",
+      "tip": {"fr": "Impossible à rater : il fait partie du tout début de l'histoire.", "en": "Impossible to miss: it is part of the very start of the story."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/my-big-sister-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/my-big-sister-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_BRAIN",
+      "tip": {"fr": "Dans le cabinet du thérapeute, donne-lui l'objet rose posé dans le coin droit.", "en": "In the therapist's office, give him the pink object in the right corner."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/my-big-sister-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/my-big-sister-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_DOLL",
+      "tip": {"fr": "Dans le cabinet du thérapeute, prends l'objet du coffre à jouets et donne-le-lui.", "en": "In the therapist's office, take the object from the toy box and hand it over."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/my-big-sister-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/my-big-sister-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_APOLOGY",
+      "tip": {"fr": "Il dépend de ton choix chez le thérapeute : il faut lui avoir donné le cerveau, pas la poupée.", "en": "It depends on your choice at the therapist's: you must have given the brain, not the doll."},
+      "spoiler": {"fr": "Prends ensuite la clé dans les toilettes, parle à ta sœur et sors de la pièce.", "en": "Then take the key from the toilet, speak to your sister and leave the room."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/my-big-sister-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/my-big-sister-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_JUST_A_LITTLE_GIRL",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/my-big-sister-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/my-big-sister-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_LADY_ON_THE_WALL",
+      "tip": {"fr": "Lors de la deuxième visite des bains, surveille le trou du mur dans le couloir.", "en": "On the second visit to the bathhouse, watch the hole in the corridor wall."},
+      "spoiler": {"fr": "Quand un visage blanc s'y montre puis disparaît, entre dans le trou et laisse-toi tuer. Tu reprends au début du chapitre.", "en": "When a white face shows up in it and vanishes, go into the hole and let yourself be killed. You restart the chapter."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/my-big-sister-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/my-big-sister-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_JIT_REFERENCE",
+      "tip": {"fr": "En sortant du cabinet du thérapeute, regarde les brochures à gauche de la salle d'attente.", "en": "When you leave the therapist's office, look at the brochures on the left of the waiting room."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/my-big-sister-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/my-big-sister-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_WHAT_IS_THIS",
+      "tip": {"fr": "Ramasse le poisson mort dans la première pièce des bains, puis montre-le au boucher.", "en": "Pick up the dead fish in the first room of the bathhouse, then show it to the butcher."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/my-big-sister-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/my-big-sister-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_TALK_OF_THE_TOWN",
+      "tip": {"fr": "Après les égouts, parle à tous ceux que tu croises au marché, bâtiment du bas compris.", "en": "After the sewers, talk to everyone you meet in the market, including the building at the bottom."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/my-big-sister-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/my-big-sister-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SINK",
+      "tip": {"fr": "Examine l'évier dans la première pièce des bains, celle avec la petite cuisine.", "en": "Look at the sink in the first room of the bathhouse, the one with the small kitchen."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/my-big-sister-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/my-big-sister-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_I_WANT_CANDY",
+      "tip": {"fr": "C'est un cadeau posé à gauche, dans la cuisine des bains. Il vient avec l'histoire.", "en": "It is a present left on the left side, in the bathhouse kitchen. It comes with the story."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/my-big-sister-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/my-big-sister-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_COMMON_COURTESY",
+      "missable": true,
+      "tip": {"fr": "Au tout premier marché, rends au poissonnier la clé perdue avant de quitter la zone.", "en": "In the very first market, give the lost key back at the fish stall before you leave the area."},
+      "spoiler": {"fr": "La clé est dans les cages à animaux : attrape-la avec les baguettes reçues avec les nouilles, ouvre la chaufferie, puis rapporte-la.", "en": "The key is in the animal cages: fish it out with the chopsticks you got with the noodles, open the boiler room, then bring it back."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/my-big-sister-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/my-big-sister-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_MUSHROOM",
+      "tip": {"fr": "Après avoir nourri l'esprit avec des nouilles, retourne à la cabane et donne le champignon reçu au client attablé.", "en": "After feeding the spirit with noodles, go back to the hut and give the mushroom you received to the customer at the table."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/my-big-sister-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/my-big-sister-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SPIRIT_NOODLE",
+      "tip": {"fr": "En forêt, demande des nouilles à la cabane du nord, puis prends le chemin de gauche au croisement et offre-les.", "en": "In the forest, ask for noodles at the hut to the north, then take the left path at the junction and offer them."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/my-big-sister-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/my-big-sister-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_NEIGHBOR_SOMBIE",
+      "tip": {"fr": "Il suit les deux succès des nouilles et du champignon. Rapporte ensuite ce qu'on te donne à l'arrêt de bus.", "en": "It follows the noodle and mushroom achievements. Then bring what you are given to the bus stop."},
+      "spoiler": {"fr": "C'est une feuille : donne-la à ta sœur.", "en": "It is a leaf: give it to your sister."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/my-big-sister-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/my-big-sister-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SOMBIE_DEATH",
+      "tip": {"fr": "À l'arrêt de bus, quand on te demande d'aller chercher à manger, ne bouge pas et attends.", "en": "At the bus stop, when you are asked to go and find food, stand still and wait."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/my-big-sister-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/my-big-sister-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_NOODLES_AGAIN",
+      "tip": {"fr": "Automatique pendant le voyage en train.", "en": "Automatic during the train ride."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/my-big-sister-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/my-big-sister-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_RETURN_DOLL",
+      "tip": {"fr": "Dans la gare, après la rencontre derrière la grille, retourne voir ta sœur aux toilettes, puis reviens.", "en": "In the station, after the meeting behind the gate, go back to your sister in the toilets, then return."},
+      "spoiler": {"fr": "Elle te donne une poupée : remets-la au fantôme.", "en": "She gives you a doll: hand it to the ghost."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/my-big-sister-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/my-big-sister-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_FAKE_LUZIA",
+      "tip": {"fr": "Une fois la poupée rendue dans la gare, examine le tunnel barré par du ruban de police.", "en": "Once the doll has been returned in the station, examine the tunnel closed off with police tape."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/my-big-sister-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/my-big-sister-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_DONT_CARE_ANYMORE",
+      "tip": {"fr": "Au dernier chapitre, ignore tout, monte dans ta chambre et choisis ton lit trois fois. Le chapitre se relance depuis le menu.", "en": "In the last chapter, ignore everything, go up to your room and pick your bed three times. The chapter can be replayed from the menu."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/my-big-sister-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/my-big-sister-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_THE_LOOP",
+      "tip": {"fr": "C'est l'une des fins du dernier chapitre, qui se relance depuis le menu. Prends l'épingle dans la poubelle et le tournevis dans le meuble près de ta chambre.", "en": "It is one of the endings of the last chapter, which can be replayed from the menu. Take the bobby pin from the trash can and the screwdriver from the drawers near your room."},
+      "spoiler": {"fr": "Ouvre le panneau des toilettes avec le tournevis, parle à ta mère, puis ouvre la chambre de ta sœur avec l'épingle.", "en": "Open the panel in the toilet with the screwdriver, talk to your mother, then open your sister's room with the bobby pin."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/my-big-sister-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/my-big-sister-trophy-guide/"}
+      ]
+    }
+  ]
+}

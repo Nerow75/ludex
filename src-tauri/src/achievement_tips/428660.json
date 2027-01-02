@@ -1,0 +1,276 @@
+{
+  "appid": 428660,
+  "game": "Deliver Us The Moon",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_LAUNCHSITE_COMPLETED": {"fr": "Objectif Lune", "en": "Fly Me To The Moon"},
+    "ACH_SPACESTATION_COMPLETED": {"fr": "Une lumière au bout du tunnel", "en": "A Light At The End Of The Tunnel"},
+    "ACH_MOONHUB_ASE_REPAIRED": {"fr": "Le mécanicien", "en": "The Mechanic"},
+    "ACH_MOONHUB_MPT_RESTORED": {"fr": "Flammes jumelles", "en": "Twin Flames"},
+    "ACH_MOONHUB_COMPLETED": {"fr": "Souvenez-vous de moi", "en": "Remember Me"},
+    "ACH_OUTPOST_COMPLETED": {"fr": "Ouvrir la voie", "en": "Clearing The Way"},
+    "ACH_REINHOLD_MPT_RESTORED": {"fr": "Une lumière dans l'obscurité", "en": "A Light In The Dark"},
+    "ACH_REINHOLD_COMPLETED": {"fr": "Il était une fois dans le vide", "en": "Once Upon A Time In The Void"},
+    "ACH_TOMBAUGH_COMPLETED": {"fr": "Nous a livré la Lune", "en": "Delivered Us The Moon"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_LAUNCHSITE_COMPLETED",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: impossible to miss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/deliver-us-the-moon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/deliver-us-the-moon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SPACESTATION_COMPLETED",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: impossible to miss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/deliver-us-the-moon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/deliver-us-the-moon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_MOONHUB_ASE_REPAIRED",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: impossible to miss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/deliver-us-the-moon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/deliver-us-the-moon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_MOONHUB_MPT_RESTORED",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: impossible to miss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/deliver-us-the-moon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/deliver-us-the-moon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_MOONHUB_COMPLETED",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: impossible to miss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/deliver-us-the-moon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/deliver-us-the-moon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_OUTPOST_COMPLETED",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: impossible to miss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/deliver-us-the-moon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/deliver-us-the-moon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_REINHOLD_MPT_RESTORED",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: impossible to miss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/deliver-us-the-moon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/deliver-us-the-moon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_REINHOLD_COMPLETED",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: impossible to miss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/deliver-us-the-moon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/deliver-us-the-moon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SCANNABLES_COLLECTED_FIRST",
+      "tip": {"fr": "Impossible à manquer si tu regardes autour de toi : un œil bleu s'affiche devant ce qui se scanne.", "en": "Hard to overlook if you look around: a blue eye shows up in front of anything you can scan."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/deliver-us-the-moon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/deliver-us-the-moon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SCANNABLES_COLLECTED_ALL",
+      "tip": {"fr": "Il y en a dans chaque chapitre, marqués par un œil bleu. Rien n'est perdu : finis le jeu, puis reprends les chapitres incomplets.", "en": "They are in every chapter, marked by a blue eye. Nothing is lost: finish the game, then replay the chapters you have not completed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/deliver-us-the-moon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/deliver-us-the-moon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_HOLOGRAM_COLLECTED_FIRST",
+      "tip": {"fr": "Impossible à rater : approche-toi d'une des silhouettes orange et active-la.", "en": "Impossible to miss: walk up to one of the orange figures and activate it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/deliver-us-the-moon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/deliver-us-the-moon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_HOLOGRAM_COLLECTED_ALL",
+      "tip": {"fr": "Ce sont les silhouettes orange. Regarde chaque scène jusqu'au bout sans la passer. Les manquants se reprennent par la sélection de chapitres.", "en": "They are the orange figures. Watch each scene to the end without skipping it. Missed ones can be picked up through chapter select."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/deliver-us-the-moon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/deliver-us-the-moon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_AUDIOLOG_COLLECTED_FIRST",
+      "tip": {"fr": "C'est une onde sonore orange dans l'encadrement d'une porte : il suffit de la traverser.", "en": "It is an orange sound wave in a doorway: just walk through it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/deliver-us-the-moon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/deliver-us-the-moon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_AUDIOLOG_COLLECTED_ALL",
+      "tip": {"fr": "Ce sont les ondes sonores orange dans les portes. Presque toutes sont sur ton chemin, traverse-les.", "en": "They are the orange sound waves in doorways. Almost all are on your way, walk through them."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/deliver-us-the-moon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/deliver-us-the-moon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_PROFILES_COMPLETED_ONE",
+      "tip": {"fr": "Un profil est complet quand tu as tous ses objets : scans, hologrammes et journaux audio. Ramasse tout et les quatre succès de la série suivent. La sélection de chapitres rattrape les oublis.", "en": "A profile is complete once you have all its items: scans, holograms and audiologs. Collect everything and the four achievements of the series follow. Chapter select makes up for anything you forgot."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/deliver-us-the-moon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/deliver-us-the-moon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_PROFILES_COMPLETED_THREE",
+      "tip": {"fr": "Un profil est complet quand tu as tous ses objets : scans, hologrammes et journaux audio. Ramasse tout et les quatre succès de la série suivent. La sélection de chapitres rattrape les oublis.", "en": "A profile is complete once you have all its items: scans, holograms and audiologs. Collect everything and the four achievements of the series follow. Chapter select makes up for anything you forgot."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/deliver-us-the-moon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/deliver-us-the-moon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_PROFILES_COMPLETED_SEVEN",
+      "tip": {"fr": "Un profil est complet quand tu as tous ses objets : scans, hologrammes et journaux audio. Ramasse tout et les quatre succès de la série suivent. La sélection de chapitres rattrape les oublis.", "en": "A profile is complete once you have all its items: scans, holograms and audiologs. Collect everything and the four achievements of the series follow. Chapter select makes up for anything you forgot."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/deliver-us-the-moon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/deliver-us-the-moon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_INSPECTABLES_MOONMANCOMIC_ALL",
+      "tip": {"fr": "Il y en a six, du premier au dernier chapitre. Note ceux que tu as lus : le jeu ne les affiche pas avec les autres objets.", "en": "There are six, from the first chapter to the last. Write down the ones you have read: the game does not list them with the other collectibles."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/deliver-us-the-moon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/deliver-us-the-moon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_LAUNCHSITE_ROCKET_REACHED_LOWTIME",
+      "tip": {"fr": "À la fin du premier chapitre, va jusqu'à l'échelle de la fusée et attends là. Monte quand le compte à rebours arrive à 5 secondes.", "en": "At the end of the first chapter, go to the ladder of the rocket and wait there. Climb when the countdown reaches 5 seconds."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/deliver-us-the-moon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/deliver-us-the-moon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_OXYGENCAN_LOWTIME",
+      "tip": {"fr": "Reste à côté d'une bouteille d'oxygène, laisse le compteur de ta combinaison descendre à une ou deux secondes, puis prends-la. Le début du deuxième chapitre est un bon endroit.", "en": "Stand next to an oxygen canister, let the timer on your suit drop to one or two seconds, then grab it. The start of the second chapter is a good place."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/deliver-us-the-moon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/deliver-us-the-moon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_MOONHUB_SAT_NODAMAGE",
+      "tip": {"fr": "Au chapitre 3, face au robot qui envoie des décharges, cours d'un pilier à l'autre quand il regarde ailleurs : il n'y a que trois passages à découvert. Si tu es touché, laisse-toi tuer pour recommencer juste avant.", "en": "In chapter 3, facing the robot that fires shocks, run from pillar to pillar while it looks away: there are only three exposed stretches. If you get hit, let it kill you to restart right before."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/deliver-us-the-moon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/deliver-us-the-moon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_EASTEREGG_GLOBESPINNER",
+      "tip": {"fr": "Au premier chapitre, tu traverses un bureau avec un globe. Fais-le tourner jusqu'à ce que le succès tombe.", "en": "In the first chapter, you go through an office with a globe. Keep spinning it until the achievement comes."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/deliver-us-the-moon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/deliver-us-the-moon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_EASTEREGG_CHAIREVA",
+      "tip": {"fr": "Au chapitre 2, une chaise flotte dans la salle principale de la station. Pousse-la jusqu'au sas, ouvre-le et fais-la sortir dans l'espace.", "en": "In chapter 2, a chair floats in the main room of the station. Push it to the airlock, open it and send the chair out into space."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/deliver-us-the-moon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/deliver-us-the-moon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_EASTEREGG_MOONBEAR",
+      "tip": {"fr": "Au chapitre 2, regarde dans le télescope de la chambre de Rolf et ne bouge plus : quelque chose finit par passer.", "en": "In chapter 2, look through the telescope in Rolf's room and stay still: something eventually floats by."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/deliver-us-the-moon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/deliver-us-the-moon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_EASTEREGG_MOVIESET",
+      "tip": {"fr": "Au chapitre 3, pendant ta première sortie en véhicule, cherche un décor de cinéma posé sur la Lune et entre dedans.", "en": "In chapter 3, on your first trip in the vehicle, look for a film set standing on the Moon and walk into it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/deliver-us-the-moon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/deliver-us-the-moon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_EASTEREGG_MOONEXPLORER_30MIN",
+      "tip": {"fr": "Le temps s'additionne. Fais-le au chapitre 3, à ta première sortie en véhicule : rien ne presse, et tu recharges ton oxygène en remontant à bord.", "en": "The time adds up. Do it in chapter 3, on your first trip in the vehicle: nothing is urgent, and getting back in refills your oxygen."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/deliver-us-the-moon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/deliver-us-the-moon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_EASTEREGG_ENERGYCELL_DESTROYED",
+      "tip": {"fr": "Au chapitre 5, prends la cellule d'énergie vide près du sas et garde-la avec toi jusqu'à la fin du chapitre. Le succès tombe quand elle est détruite.", "en": "In chapter 5, take the empty power cell near the airlock and keep it with you until the end of the chapter. The achievement comes when it is destroyed."},
+      "spoiler": {"fr": "Jette-la du garage vers la surface, puis porte-la à la tour de droite. Aligne d'abord la tour de gauche. Reviens ensuite poser la cellule derrière ton véhicule : la tour les écrase en tombant.", "en": "Throw it from the vehicle bay down to the surface, then carry it to the right tower. Align the left tower first. Then come back and put the cell behind your vehicle: the falling tower crushes both."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/deliver-us-the-moon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/deliver-us-the-moon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_EASTEREGG_LAUNCHFAIL_5TIMES",
+      "tip": {"fr": "À la fin du premier chapitre, rate le décollage cinq fois de suite : ne fais rien ou appuie sur les mauvais boutons jusqu'à l'échec.", "en": "At the end of the first chapter, fail the launch five times in a row: do nothing or press the wrong buttons until it fails."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/deliver-us-the-moon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/deliver-us-the-moon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_PROFILES_COMPLETED_TEN",
+      "tip": {"fr": "Un profil est complet quand tu as tous ses objets : scans, hologrammes et journaux audio. Ramasse tout et les quatre succès de la série suivent. La sélection de chapitres rattrape les oublis.", "en": "A profile is complete once you have all its items: scans, holograms and audiologs. Collect everything and the four achievements of the series follow. Chapter select makes up for anything you forgot."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/deliver-us-the-moon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/deliver-us-the-moon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_TOMBAUGH_DUCKY",
+      "tip": {"fr": "Cherche deux canards en plastique dans le dernier chapitre et ramasse-les.", "en": "Look for two rubber ducks in the last chapter and pick them up."},
+      "spoiler": {"fr": "Le premier est dans un tuyau sous les sièges de la salle de conférence : pousse-le avec ton robot. Le second est derrière la porte fermée près du stockage : elle s'ouvre une fois le courant rétabli plus loin, reviens alors sur tes pas.", "en": "The first is in a pipe under the seats of the auditorium: push it out with your robot. The second is behind the closed door by the storage area: it opens once the power is back further on, so go back then."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/deliver-us-the-moon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/deliver-us-the-moon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_TOMBAUGH_PULSE_NODAMAGE",
+      "tip": {"fr": "Au dernier chapitre, le réacteur envoie ses vagues à intervalle régulier. Cours d'un pan de mur à l'autre entre deux vagues, puis fais pareil à l'étage.", "en": "In the last chapter, the reactor sends out its waves at a steady pace. Run from one wall section to the next between two waves, then do the same upstairs."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/deliver-us-the-moon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/deliver-us-the-moon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_TOMBAUGH_COMPLETED",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: impossible to miss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/deliver-us-the-moon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/deliver-us-the-moon-trophy-guide/"}
+      ]
+    }
+  ]
+}

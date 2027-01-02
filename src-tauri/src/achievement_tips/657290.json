@@ -1,0 +1,96 @@
+{
+  "appid": 657290,
+  "game": "Blind Men",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "Hunter_American",
+      "tip": {"fr": "Il y a quatre routes Hunter. Quand on te demande à qui tu penses, prends « Agent Hunter » ou « The man in the black suit ».", "en": "There are four Hunter routes. When asked who you have in mind, pick \"Agent Hunter\" or \"The man in the black suit\"."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/blind-men-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/blind-men-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Sergei_soviet",
+      "tip": {"fr": "Il y a quatre routes Sergei. Quand on te demande à qui tu penses, prends « The Russian » ou « The man in the green suit ».", "en": "There are four Sergei routes. When asked who you have in mind, pick \"The Russian\" or \"The man in the green suit\"."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/blind-men-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/blind-men-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Hunterdiamond01",
+      "tip": {"fr": "Choisis le diamant, puis « Agent Hunter ».", "en": "Choose the diamond, then \"Agent Hunter\"."},
+      "spoiler": {"fr": "Ensuite : « Get angry », « Distract him and grab the diamond », « Daniel ».", "en": "Then: \"Get angry\", \"Distract him and grab the diamond\", \"Daniel\"."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/blind-men-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/blind-men-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Hunterdiamond02",
+      "tip": {"fr": "Choisis le diamant, puis « Agent Hunter ».", "en": "Choose the diamond, then \"Agent Hunter\"."},
+      "spoiler": {"fr": "Ensuite : « Stay calm », « Accept to follow his plan instead », « Pull away ».", "en": "Then: \"Stay calm\", \"Accept to follow his plan instead\", \"Pull away\"."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/blind-men-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/blind-men-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "hunterkidnap01",
+      "tip": {"fr": "Choisis l'enlèvement, puis « The man in the black suit ».", "en": "Choose the kidnapping, then \"The man in the black suit\"."},
+      "spoiler": {"fr": "Ensuite : « Yes, go check », « Lie to me », « Call GLOBAL », « HIT HIM! ».", "en": "Then: \"Yes, go check\", \"Lie to me\", \"Call GLOBAL\", \"HIT HIM!\"."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/blind-men-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/blind-men-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "hunterkidnap02",
+      "tip": {"fr": "Choisis l'enlèvement, puis « The man in the black suit ».", "en": "Choose the kidnapping, then \"The man in the black suit\"."},
+      "spoiler": {"fr": "Ensuite : « Yes, go check », « Tell me the truth », « Call the League », « HIT HIM! ».", "en": "Then: \"Yes, go check\", \"Tell me the truth\", \"Call the League\", \"HIT HIM!\"."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/blind-men-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/blind-men-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "sergeidiamond01",
+      "tip": {"fr": "Choisis le diamant, puis « The Russian ».", "en": "Choose the diamond, then \"The Russian\"."},
+      "spoiler": {"fr": "À la fin : « Give in and repair his arm », puis « Go back to warn Sergei ».", "en": "At the end: \"Give in and repair his arm\", then \"Go back to warn Sergei\"."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/blind-men-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/blind-men-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "sergeidiamond02",
+      "tip": {"fr": "Choisis le diamant, puis « The Russian ».", "en": "Choose the diamond, then \"The Russian\"."},
+      "spoiler": {"fr": "Ensuite : « Won't risk it. I'll just ask », « Insist and get him to break the diamond », « Get out of here ».", "en": "Then: \"Won't risk it. I'll just ask\", \"Insist and get him to break the diamond\", \"Get out of here\"."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/blind-men-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/blind-men-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "sergeikidnap01",
+      "tip": {"fr": "Choisis l'enlèvement, puis « The man in the green suit ».", "en": "Choose the kidnapping, then \"The man in the green suit\"."},
+      "spoiler": {"fr": "Ensuite : « Try to appeal to him », puis « Go check on my uncle ».", "en": "Then: \"Try to appeal to him\", then \"Go check on my uncle\"."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/blind-men-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/blind-men-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "sergeikidnap02",
+      "tip": {"fr": "Choisis l'enlèvement, puis « The man in the green suit ».", "en": "Choose the kidnapping, then \"The man in the green suit\"."},
+      "spoiler": {"fr": "Ensuite : « Threaten him », puis « Head straight to the hangar ».", "en": "Then: \"Threaten him\", then \"Head straight to the hangar\"."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/blind-men-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/blind-men-trophy-guide/"}
+      ]
+    }
+  ]
+}

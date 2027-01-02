@@ -1,0 +1,219 @@
+{
+  "appid": 975950,
+  "game": "Effie",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_1": {"fr": "La fin d'une aventure", "en": "The end of an adventure"},
+    "ACH_16": {"fr": "Une petite victoire", "en": "A small victory"},
+    "ACH_17": {"fr": "Protecteur des villes", "en": "Protector of cities"},
+    "ACH_18": {"fr": "Ils chanteront des chansons", "en": "Songs will be sung"},
+    "ACH_19": {"fr": "Une douce victoire", "en": "A sweet victory"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_1",
+      "tip": {"fr": "Il tombe en battant le dernier boss. Termine tout le reste avant d'entrer dans le dernier temple : on ne peut plus en ressortir.", "en": "It comes from beating the final boss. Finish everything else before entering the last temple: you cannot leave it again."},
+      "spoiler": {"fr": "Melira se transforme et le combat se joue en trois manches. Aucune relique ne t'attend dans ce temple.", "en": "Melira transforms and the fight has three rounds. No relic is waiting for you in that temple."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/effie-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/effie-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_2",
+      "missable": true,
+      "tip": {"fr": "Il y a 18 reliques en tout : 11 dans les plaines rouges, 2 dans chacune des trois villes et 1 dans le premier temple. Celles des villes et du temple ne se rattrapent pas une fois la zone finie.", "en": "There are 18 relics in all: 11 in the Red Plains, 2 in each of the three towns and 1 in the first temple. The ones in the towns and the temple cannot be picked up once the area is done."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/effie-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/effie-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_3",
+      "tip": {"fr": "Impossible à rater : chaque ville t'apprend une compétence du bouclier pendant l'histoire, trois en tout.", "en": "Impossible to miss: each town teaches you one shield skill during the story, three in all."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/effie-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/effie-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_4",
+      "tip": {"fr": "La jauge en haut à gauche se remplit avec les runes, les ennemis, les caisses et tonneaux cassés et surtout les coffres d'expérience. Casse tout ce que tu croises.", "en": "The bar at the top left fills with runes, enemies, smashed crates and barrels, and above all experience chests. Break everything you come across."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/effie-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/effie-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_5",
+      "tip": {"fr": "Il y en a bien plus de 20 dans le jeu : fouille les plaines rouges à fond. Continue d'en ouvrir ensuite, ils font monter la puissance de Galand.", "en": "There are far more than 20 in the game: search the Red Plains thoroughly. Keep opening them afterwards, they raise Galand's power."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/effie-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/effie-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_7",
+      "tip": {"fr": "C'est une arène dans les plaines rouges, à l'ouest. Bats toutes les vagues d'ennemis, puis ouvre le coffre : il contient une relique.", "en": "It is an arena in the Red Plains, to the west. Beat every wave of enemies, then open the chest: it holds a relic."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/effie-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/effie-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_8",
+      "tip": {"fr": "C'est une course dans un stade en bois, à l'est de la ville aux moulins. Passe par toutes les lumières vertes et prends les accélérateurs. L'arrivée ouvre l'accès à une relique.", "en": "It is a race in a wooden stadium, east of the windmill town. Go through every green light and take the speed boosters. Finishing opens the way to a relic."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/effie-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/effie-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_9",
+      "tip": {"fr": "C'est le cimetière derrière la ville aux moulins. Un levier y ouvre la grille du coffre à relique.", "en": "It is the graveyard behind the windmill town. A lever there opens the gate to the relic chest."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/effie-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/effie-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_10",
+      "tip": {"fr": "Cherche l'étang avec une haute tour, au nord du premier temple. Monte en haut de la tour et ouvre le coffre à relique.", "en": "Look for the pond with a tall tower, north of the first temple. Climb to the top of the tower and open the relic chest."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/effie-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/effie-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_11",
+      "tip": {"fr": "Il n'y a qu'une relique dans ce temple, en plein sur ton chemin vers la fin : impossible de ne pas voir le coffre.", "en": "There is only one relic in this temple, right on your path near the end: you cannot overlook the chest."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/effie-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/effie-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_12",
+      "missable": true,
+      "tip": {"fr": "Il y en a deux. Prends-les avant de finir la ville : on ne peut pas y revenir.", "en": "There are two. Take them before you finish the town: you cannot come back."},
+      "spoiler": {"fr": "La première : près de la porte surmontée d'un crâne d'animal, va à gauche et contourne le bâtiment blanc. La seconde : dans les égouts verts, saute dans le tuyau ouvert à gauche, monte l'escalier, traverse la pièce, redescends de l'autre côté et casse les caisses.", "en": "The first: by the door with an animal skull above it, go left and around the white building. The second: in the green sewers, jump into the open pipe on the left, go up the stairs, cross the room, go down the other side and smash the crates."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/effie-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/effie-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_13",
+      "missable": true,
+      "tip": {"fr": "Il y en a deux. Prends-les avant de finir la ville : on ne peut pas y revenir.", "en": "There are two. Take them before you finish the town: you cannot come back."},
+      "spoiler": {"fr": "La première : juste après avoir reçu la compétence, prends à droite le passage entre les maisons. La seconde : vers le milieu, cherche la cabane avec une scie au-dessus de la porte et passe à sa gauche.", "en": "The first: right after getting the skill, take the passage between the houses on the right. The second: about halfway, look for the cabin with a saw above its door and go round its left side."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/effie-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/effie-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_14",
+      "missable": true,
+      "tip": {"fr": "Il y en a deux. Prends-les avant de finir la zone : on ne peut pas y revenir.", "en": "There are two. Take them before you finish the area: you cannot come back."},
+      "spoiler": {"fr": "La première : avant l'ascenseur, dans la salle de droite, un levier caché derrière un grand tonneau ouvre une porte secrète à gauche de la salle principale. La seconde : dans la salle aux trois leviers, sers-toi de celui du milieu pour garder le passage ouvert, traverse, ouvre la porte et suis la droite.", "en": "The first: before the elevator, in the room on the right, a lever hidden behind a big barrel opens a secret door on the left of the main room. The second: in the room with three levers, use the middle one to keep the way open, go through, open the door and keep right."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/effie-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/effie-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_15",
+      "missable": true,
+      "tip": {"fr": "Il y en a 11 : 5 viennent des épreuves qui ont leur propre succès, 6 sont dans des campements et des ruines. Finis avant d'entrer dans le dernier temple.", "en": "There are 11: 5 come from the challenges that have their own achievement, 6 sit in camps and ruins. Finish before entering the last temple."},
+      "spoiler": {"fr": "Les six autres : deux campements au sud de la ville aux moulins, un entre cette ville et les vignobles, un au nord des vignobles, un dans le marais devant le dernier temple et un sur le ponton du campement, le long du ruisseau de l'arène.", "en": "The other six: two camps south of the windmill town, one between that town and the Vineyards, one north of the Vineyards, one in the swamp by the last temple and one on the dock of the camp, along the stream from the arena."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/effie-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/effie-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_16",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: impossible to miss."},
+      "spoiler": {"fr": "Le combat est à la fin du premier temple : élimine les ennemis que Melira fait apparaître.", "en": "The fight is at the end of the first temple: clear the enemies that Melira summons."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/effie-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/effie-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_17",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: impossible to miss."},
+      "spoiler": {"fr": "Le combat est à la fin de la ville aux moulins : élimine les ennemis qu'elle fait apparaître.", "en": "The fight is at the end of the windmill town: clear the enemies she summons."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/effie-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/effie-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_18",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: impossible to miss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/effie-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/effie-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_19",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: impossible to miss."},
+      "spoiler": {"fr": "Le combat se joue sur des plateformes autour d'une grande salle : saute de l'une à l'autre et active les trois leviers en évitant ses attaques.", "en": "The fight takes place on platforms around a large room: jump from one to the next and use the three levers while dodging her attacks."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/effie-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/effie-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_20",
+      "tip": {"fr": "Automatique pendant l'histoire : tu reçois le bouclier vers la fin de l'introduction.", "en": "Automatic during the story: you receive the shield near the end of the introduction."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/effie-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/effie-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_21",
+      "tip": {"fr": "Impossible à rater : approche-toi de la statue au début de la zone pour recevoir la compétence.", "en": "Impossible to miss: walk up to the statue at the start of the area to receive the skill."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/effie-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/effie-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_22",
+      "tip": {"fr": "Impossible à rater : approche-toi de la statue au début de la zone pour recevoir la compétence.", "en": "Impossible to miss: walk up to the statue at the start of the area to receive the skill."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/effie-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/effie-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_23",
+      "tip": {"fr": "Impossible à rater : approche-toi de la statue au début de la zone pour recevoir la compétence.", "en": "Impossible to miss: walk up to the statue at the start of the area to receive the skill."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/effie-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/effie-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_24",
+      "tip": {"fr": "Surfe sur le bouclier dans les plaines rouges et enchaîne les accélérateurs lumineux, deux ou trois de suite.", "en": "Surf on your shield in the Red Plains and chain the glowing speed boosters, two or three in a row."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/effie-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/effie-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_25",
+      "tip": {"fr": "Impossible à rater : il suffit de remplir une fois la jauge en haut à gauche, en combattant et en cassant les caisses.", "en": "Impossible to miss: just fill the bar at the top left once, by fighting and smashing crates."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/effie-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/effie-trophy-guide/"}
+      ]
+    }
+  ]
+}

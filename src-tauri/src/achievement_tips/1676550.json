@@ -1,0 +1,150 @@
+{
+  "appid": 1676550,
+  "game": "Dull Grey",
+  "checked": "2027-01-01",
+  "hidden": {
+    "DO_NOT_KNOW": {"fr": "\"Je ne sais pas\"", "en": "\"I don't know\""},
+    "GOOD_LIGHTER": {"fr": "Lampiste heureux", "en": "Happy lamplighter"},
+    "GOOD_TALMAN": {"fr": "Marqueur heureux", "en": "Happy tallyman"},
+    "PRIEST": {"fr": "Prêtre", "en": "Priest"},
+    "CYBER": {"fr": "Cybernéticien", "en": "Cybernetician"},
+    "FOCUS": {"fr": "Prestidigitateur", "en": "Conjurer"},
+    "HACKER": {"fr": "Hacker", "en": "Hacker"},
+    "INSECT": {"fr": "Insectologue", "en": "Insectologist"},
+    "INTEL": {"fr": "Agent de renseignement", "en": "Foreign intel. agent"},
+    "REVOLT": {"fr": "Révolutionnaire", "en": "Revolutionary"},
+    "ALL_WAYS": {"fr": "Tous les chemins", "en": "All the ways"}
+  },
+  "tips": [
+    {
+      "achievement": "DO_NOT_KNOW",
+      "tip": {"fr": "Quand le jeu te donne deux réponses, ne te précipite pas.", "en": "When the game gives you two answers, do not rush."},
+      "spoiler": {"fr": "Attends quelques secondes : une troisième réponse apparaît. Choisis-la.", "en": "Wait a few seconds: a third answer appears. Choose it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/dull-grey-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/dull-grey-trophy-guide-and-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "BAD_TALMAN",
+      "tip": {"fr": "Arrivé chez le navigateur, choisis marqueur du côté de la mère, puis confirme par oui.", "en": "Once you reach the navigator, pick tallyman on the mother's side, then confirm with yes."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/dull-grey-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/dull-grey-trophy-guide-and-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "BAD_LIGHTER",
+      "tip": {"fr": "Arrivé chez le navigateur, choisis lampiste du côté de la mère, puis confirme par oui.", "en": "Once you reach the navigator, pick lamplighter on the mother's side, then confirm with yes."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/dull-grey-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/dull-grey-trophy-guide-and-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "GOOD_LIGHTER",
+      "tip": {"fr": "Le même métier, mais ce n'est plus la mère qui décide.", "en": "The same trade, but the mother is no longer the one deciding."},
+      "spoiler": {"fr": "Chez le navigateur, attends quelques secondes, prends la réponse du fils, puis choisis lampiste avec lui.", "en": "At the navigator, wait a few seconds, take the son's answer, then pick lamplighter with him."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/dull-grey-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/dull-grey-trophy-guide-and-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "GOOD_TALMAN",
+      "tip": {"fr": "Le même métier, mais ce n'est plus la mère qui décide.", "en": "The same trade, but the mother is no longer the one deciding."},
+      "spoiler": {"fr": "Chez le navigateur, attends quelques secondes, prends la réponse du fils, puis choisis marqueur avec lui.", "en": "At the navigator, wait a few seconds, take the son's answer, then pick tallyman with him."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/dull-grey-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/dull-grey-trophy-guide-and-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "PRIEST",
+      "tip": {"fr": "Une seule partie bien menée ouvre ce choix à la fin.", "en": "A single well-played run opens this choice at the end."},
+      "spoiler": {"fr": "À chaque dialogue, attends quelques secondes et prends la réponse du fils, du début à la fin. Le navigateur propose alors les sept métiers : choisis et confirme par oui.", "en": "In every dialogue, wait a few seconds and take the son's answer, from start to finish. The navigator then offers the seven trades: pick one and confirm with yes."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/dull-grey-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/dull-grey-trophy-guide-and-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "CYBER",
+      "tip": {"fr": "Une seule partie bien menée ouvre ce choix à la fin.", "en": "A single well-played run opens this choice at the end."},
+      "spoiler": {"fr": "À chaque dialogue, attends quelques secondes et prends la réponse du fils, du début à la fin. Le navigateur propose alors les sept métiers : choisis et confirme par oui.", "en": "In every dialogue, wait a few seconds and take the son's answer, from start to finish. The navigator then offers the seven trades: pick one and confirm with yes."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/dull-grey-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/dull-grey-trophy-guide-and-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "FOCUS",
+      "tip": {"fr": "Une seule partie bien menée ouvre ce choix à la fin.", "en": "A single well-played run opens this choice at the end."},
+      "spoiler": {"fr": "À chaque dialogue, attends quelques secondes et prends la réponse du fils, du début à la fin. Le navigateur propose alors les sept métiers : choisis et confirme par oui.", "en": "In every dialogue, wait a few seconds and take the son's answer, from start to finish. The navigator then offers the seven trades: pick one and confirm with yes."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/dull-grey-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/dull-grey-trophy-guide-and-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "HACKER",
+      "tip": {"fr": "Une seule partie bien menée ouvre ce choix à la fin.", "en": "A single well-played run opens this choice at the end."},
+      "spoiler": {"fr": "À chaque dialogue, attends quelques secondes et prends la réponse du fils, du début à la fin. Le navigateur propose alors les sept métiers : choisis et confirme par oui.", "en": "In every dialogue, wait a few seconds and take the son's answer, from start to finish. The navigator then offers the seven trades: pick one and confirm with yes."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/dull-grey-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/dull-grey-trophy-guide-and-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "INSECT",
+      "tip": {"fr": "Une seule partie bien menée ouvre ce choix à la fin.", "en": "A single well-played run opens this choice at the end."},
+      "spoiler": {"fr": "À chaque dialogue, attends quelques secondes et prends la réponse du fils, du début à la fin. Le navigateur propose alors les sept métiers : choisis et confirme par oui.", "en": "In every dialogue, wait a few seconds and take the son's answer, from start to finish. The navigator then offers the seven trades: pick one and confirm with yes."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/dull-grey-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/dull-grey-trophy-guide-and-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "INTEL",
+      "tip": {"fr": "Une seule partie bien menée ouvre ce choix à la fin.", "en": "A single well-played run opens this choice at the end."},
+      "spoiler": {"fr": "À chaque dialogue, attends quelques secondes et prends la réponse du fils, du début à la fin. Le navigateur propose alors les sept métiers : choisis et confirme par oui.", "en": "In every dialogue, wait a few seconds and take the son's answer, from start to finish. The navigator then offers the seven trades: pick one and confirm with yes."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/dull-grey-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/dull-grey-trophy-guide-and-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "REVOLT",
+      "tip": {"fr": "Une seule partie bien menée ouvre ce choix à la fin.", "en": "A single well-played run opens this choice at the end."},
+      "spoiler": {"fr": "À chaque dialogue, attends quelques secondes et prends la réponse du fils, du début à la fin. Le navigateur propose alors les sept métiers : choisis et confirme par oui.", "en": "In every dialogue, wait a few seconds and take the son's answer, from start to finish. The navigator then offers the seven trades: pick one and confirm with yes."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/dull-grey-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/dull-grey-trophy-guide-and-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "ALL_WAYS",
+      "tip": {"fr": "Il tombe une fois toutes les fins vues.", "en": "It comes once you have seen every ending."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/dull-grey-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/dull-grey-trophy-guide-and-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "LONG_CONVERSATION",
+      "tip": {"fr": "Chez le navigateur, avec les réponses de la mère, réponds non à chaque confirmation et recommence jusqu'à ce que le succès tombe.", "en": "At the navigator, with the mother's answers, say no to every confirmation and start over until the achievement comes."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/dull-grey-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/dull-grey-trophy-guide-and-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "ASK_MORE",
+      "tip": {"fr": "Chez le navigateur, choisis un métier du côté de la mère, réponds non, puis choisis encore : une nouvelle réponse demande s'il y a une autre voie. Prends-la.", "en": "At the navigator, pick a trade on the mother's side, say no, then pick again: a new answer asks if there is another way. Take it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/dull-grey-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/dull-grey-trophy-guide-and-walkthrough/"}
+      ]
+    }
+  ]
+}

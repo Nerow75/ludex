@@ -1,0 +1,161 @@
+{
+  "appid": 872750,
+  "game": "Guard Duty",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_GIVE_COIN": {"fr": "Assassin's Greed", "en": "Assassin's Greed"},
+    "ACH_RETURN_PAINT": {"fr": "Special Delivery", "en": "Special Delivery"},
+    "ACH_ACT_THREE": {"fr": "Guardian Duty", "en": "Guardian Duty"},
+    "ACH_MEET_TONDBERT": {"fr": "Two Of A Kind", "en": "Two Of A Kind"},
+    "ACH_KILL_MAGE": {"fr": "Turn Up The Heat", "en": "Turn Up The Heat"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_KICKED_OUT",
+      "tip": {"fr": "Impossible à rater : entre dans le château dès le début et parle aux gardes.", "en": "Impossible to miss: go into the castle right at the start and talk to the guards."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/guard-duty-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/guard-duty-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_FROG_KISS",
+      "tip": {"fr": "Attrape la bête de la ferme et présente-la à Girtrude, au marché.", "en": "Catch the animal at the farm and introduce it to Girtrude, at the market."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/guard-duty-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/guard-duty-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_GIVE_COIN",
+      "missable": true,
+      "tip": {"fr": "Seul succès ratable du jeu : pendant le prologue, regarde bien chaque recoin du marché.", "en": "The only missable achievement of the game: during the prologue, look at every corner of the market."},
+      "spoiler": {"fr": "Quelqu'un est couché dans le foin, près des fruits : donne-lui une pièce.", "en": "Someone is lying in the hay, near the fruit: give them a coin."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/guard-duty-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/guard-duty-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_GET_DRESSED",
+      "tip": {"fr": "Retrouve toutes les pièces de ton équipement, puis va te changer à la ferme.", "en": "Find every piece of your equipment, then go and change at the farm."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/guard-duty-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/guard-duty-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ACT_ONE",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: impossible to miss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/guard-duty-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/guard-duty-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_GET_BOOK",
+      "tip": {"fr": "Pendant l'acte 1, parle au mage de la taverne jusqu'au bout.", "en": "During Act 1, talk to the mage in the tavern until there is nothing left to say."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/guard-duty-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/guard-duty-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_TRANS_BOOK",
+      "tip": {"fr": "Apporte-le à la bibliothèque du château pendant l'acte 1.", "en": "Take it to the castle library during Act 1."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/guard-duty-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/guard-duty-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_GET_PHOTO",
+      "tip": {"fr": "L'appareil est dans la pièce derrière la bibliothèque, pendant l'acte 1. Il faut d'abord y avoir accès.", "en": "The camera is in the room past the library, during Act 1. You have to gain access to it first."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/guard-duty-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/guard-duty-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_GET_DLC",
+      "tip": {"fr": "Il faut une pièce d'identité avec ta photo : montre-la ensuite au guichet du château.", "en": "You need an ID with your photo: then show it to the clerk at the castle."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/guard-duty-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/guard-duty-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_BREAK_CATAPULT",
+      "tip": {"fr": "Au début de l'acte 2, va voir la catapulte et tente ta chance.", "en": "At the start of Act 2, go to the catapult and try your luck."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/guard-duty-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/guard-duty-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_KILL_SPIDER",
+      "tip": {"fr": "Elle t'attend dans la forêt brumeuse, pendant l'acte 2.", "en": "It waits for you in the foggy forest, during Act 2."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/guard-duty-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/guard-duty-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_RETURN_PAINT",
+      "tip": {"fr": "Pendant l'acte 2, rapporte ce que tu trouves à la personne qui l'attend.", "en": "During Act 2, bring what you find to the person waiting for it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/guard-duty-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/guard-duty-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_LANDING_SPOT",
+      "tip": {"fr": "Répare la catapulte pendant l'acte 2, puis remonte dedans.", "en": "Repair the catapult during Act 2, then get back in."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/guard-duty-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/guard-duty-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_BURIAL_DOOR",
+      "tip": {"fr": "La porte demande trois poids en même temps, à la fin de l'acte 2.", "en": "The door needs three weights at once, at the end of Act 2."},
+      "spoiler": {"fr": "Ce sont le chevalier gelé, la chèvre et toi.", "en": "They are the frozen knight, the goat and you."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/guard-duty-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/guard-duty-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ACT_THREE",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: impossible to miss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/guard-duty-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/guard-duty-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CUT_ARM",
+      "tip": {"fr": "Pendant l'acte 3, traîne le robot hors service jusqu'à l'ascenseur.", "en": "During Act 3, drag the broken robot to the elevator."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/guard-duty-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/guard-duty-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_MEET_TONDBERT",
+      "tip": {"fr": "Automatique pendant l'acte 3 : impossible à rater.", "en": "Automatic during Act 3: impossible to miss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/guard-duty-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/guard-duty-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_KILL_MAGE",
+      "tip": {"fr": "Automatique pendant l'acte 3 : impossible à rater.", "en": "Automatic during Act 3: impossible to miss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/guard-duty-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/guard-duty-trophy-guide/"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "appid": 1059880,
+  "game": "Devious Dungeon",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "quest_has_begun",
+      "tip": {"fr": "Impossible à rater : le premier niveau commence par l'entraînement.", "en": "Impossible to miss: the first level starts with the training."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "level_up",
+      "tip": {"fr": "Impossible à rater : quelques ennemis du premier niveau suffisent.", "en": "Impossible to miss: a few enemies in the first level are enough."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "knowledge_power",
+      "tip": {"fr": "C'est un livre rouge qui tourne, souvent dans une zone cachée. Les niveaux changent à chaque fois : fouille les recoins et pousse contre les murs.", "en": "It is a spinning red book, often in a hidden area. Levels change every time: search the corners and push against walls."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "not_lost",
+      "tip": {"fr": "Ouvre la carte une fois, n'importe quand.", "en": "Open the map once, at any time."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "key_master",
+      "tip": {"fr": "Il y a une clé par niveau sans boss. S'il t'en manque à la fin, rejoue des niveaux.", "en": "There is one key per level without a boss. If you are short at the end, replay levels."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "sick_reflexes",
+      "tip": {"fr": "Place-toi en face d'un squelette archer, sur la même hauteur, et frappe sans arrêt : une flèche finira sous ta lame.", "en": "Stand facing a skeleton archer, on the same height, and keep swinging: an arrow will end up under your blade."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "crate_smasher",
+      "tip": {"fr": "Casse chaque caisse que tu croises : il vient en jouant.", "en": "Smash every crate you come across: it comes as you play."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "slayer",
+      "tip": {"fr": "Il vient en jouant, sans rien chercher.", "en": "It comes as you play, no need to look for it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "determined",
+      "tip": {"fr": "Il vient presque toujours tout seul. Sinon, laisse-toi tuer en boucle.", "en": "It almost always comes by itself. Otherwise, let yourself be killed over and over."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "battle_tested",
+      "tip": {"fr": "Il vient en jouant. S'il te manque des niveaux après l'histoire, rejoue ceux que tu veux.", "en": "It comes as you play. If you are short after the story, replay any levels you like."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "bought_weapon",
+      "tip": {"fr": "Passe à la boutique d'Olaf : la première coûte 250 pièces.", "en": "Visit Olaf's shop: the first one costs 250 coins."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "bought_armor",
+      "tip": {"fr": "Passe à la boutique d'Olaf : la première coûte 250 pièces.", "en": "Visit Olaf's shop: the first one costs 250 coins."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "bought_potion",
+      "tip": {"fr": "Passe à la boutique d'Olaf : le premier modèle coûte 100 pièces.", "en": "Visit Olaf's shop: the first one costs 100 coins."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "bought_ring",
+      "tip": {"fr": "Passe à la boutique d'Olaf : le premier modèle coûte 100 pièces.", "en": "Visit Olaf's shop: the first one costs 100 coins."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "bought_amulet",
+      "tip": {"fr": "Passe à la boutique d'Olaf : le premier modèle coûte 100 pièces.", "en": "Visit Olaf's shop: the first one costs 100 coins."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "blessed",
+      "tip": {"fr": "Entre certains niveaux, tu croises Olaf et un prêtre. Parle au prêtre et paie 50 pièces.", "en": "Between some levels you meet Olaf and a priest. Talk to the priest and pay 50 coins."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "shopaholic",
+      "tip": {"fr": "Les achats s'additionnent : il vient en t'équipant chez Olaf. Les caisses, les ennemis et les quêtes donnent des pièces.", "en": "Purchases add up: it comes as you gear up at Olaf's. Crates, enemies and quests give coins."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "boss1",
+      "tip": {"fr": "Il lève toujours sa lance ou son arme avant d'attaquer. Saute par-dessus lui, frappe dans le dos et recommence.", "en": "He always winds up before throwing his spear or slashing. Jump over him, hit him from behind and repeat."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "boss2",
+      "tip": {"fr": "Il ne lance que des boules de feu. Monte sur la plateforme de droite, saute pour frapper, puis écarte-toi.", "en": "It only shoots fireballs. Stand on the platform on the right, jump to strike, then move aside."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "boss3",
+      "tip": {"fr": "Il tourne avec sa hache, lance des haches et tire du feu. Frappe deux ou trois fois, puis saute hors de portée.", "en": "He spins with his axe, throws axes and shoots fire. Hit two or three times, then jump out of reach."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "boss4",
+      "tip": {"fr": "Sers-toi des plateformes des murs de gauche et de droite pour passer au-dessus de lui.", "en": "Use the platforms on the left and right walls to get over it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "boss5",
+      "tip": {"fr": "Quand son rayon balaie le sol, monte sur la plateforme la plus basse. Redescends ensuite pour frapper.", "en": "When its beam sweeps the floor, get on the lowest platform. Then drop back down to hit."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "legendary_hero",
+      "tip": {"fr": "Automatique : il tombe juste après le dernier boss.", "en": "Automatic: it comes right after the last boss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-trophy-guide/"}
+      ]
+    }
+  ]
+}

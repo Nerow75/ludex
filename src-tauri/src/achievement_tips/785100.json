@@ -1,0 +1,84 @@
+{
+  "appid": 785100,
+  "game": "Cosmic Top Secret",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "Unclassified",
+      "tip": {"fr": "Réunis les neuf indices du cube, puis tape le code de sortie.", "en": "Gather the nine pieces of intel for the cube, then type the exit code."},
+      "spoiler": {"fr": "Le code : 313114428.", "en": "The code: 313114428."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/cosmic-top-secret-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/cosmic-top-secret-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Restricted",
+      "tip": {"fr": "Réunis les neuf indices du cube, puis tape le code de sortie.", "en": "Gather the nine pieces of intel for the cube, then type the exit code."},
+      "spoiler": {"fr": "Le code : 134113437.", "en": "The code: 134113437."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/cosmic-top-secret-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/cosmic-top-secret-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Confidential",
+      "tip": {"fr": "Réunis les neuf indices du cube, puis tape le code de sortie.", "en": "Gather the nine pieces of intel for the cube, then type the exit code."},
+      "spoiler": {"fr": "Le code : 612232323.", "en": "The code: 612232323."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/cosmic-top-secret-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/cosmic-top-secret-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "TopSecret",
+      "tip": {"fr": "Réunis les neuf indices du cube, puis tape le code de sortie.", "en": "Gather the nine pieces of intel for the cube, then type the exit code."},
+      "spoiler": {"fr": "Le code : 574553654.", "en": "The code: 574553654."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/cosmic-top-secret-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/cosmic-top-secret-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FirstDossier",
+      "tip": {"fr": "Il tombe au niveau 0 : ramasse le premier document et ouvre le dossier quand le jeu te le demande.", "en": "It comes in level 0: pick up the first document and open the dossier when the game tells you to."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/cosmic-top-secret-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/cosmic-top-secret-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ArmySportsExpert",
+      "tip": {"fr": "Impossible à rater : au niveau 1, fais l'entraînement aux grenades puis passe par tous les points de la course d'orientation.", "en": "Impossible to miss: in level 1, do the grenade training then go through every point of the orienteering course."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/cosmic-top-secret-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/cosmic-top-secret-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SmokeBomb",
+      "tip": {"fr": "Au niveau 3, quand tu survoles la Pologne, cherche le bâtiment avec une cible dessus et tire une grenade fumigène.", "en": "In level 3, while you fly over Poland, look for the building with a target on it and fire a smoke grenade."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/cosmic-top-secret-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/cosmic-top-secret-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "TheEgg",
+      "tip": {"fr": "Il vient avec l'histoire du niveau 1. Dans le fort, avance lentement, ramasse l'œuf à mi-chemin et rapporte-le en haut.", "en": "It comes with the story of level 1. In the fort, move slowly, pick up the egg halfway and bring it to the top."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/cosmic-top-secret-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/cosmic-top-secret-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CallFE",
+      "tip": {"fr": "Impossible à rater : l'appel arrive vers le milieu du niveau 2.", "en": "Impossible to miss: the call comes about halfway through level 2."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/cosmic-top-secret-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/cosmic-top-secret-trophy-guide/"}
+      ]
+    }
+  ]
+}
