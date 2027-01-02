@@ -1,4 +1,4 @@
-import type { Game, GameMap, MapSave } from "../../../src/lib/api";
+import type { Game, GameMap, MapSave, MapSaveGame } from "../../../src/lib/api";
 import README from "../../../src/maps/README.md?raw";
 import { EMPTY, gameId, type DemoLang } from "./library";
 
@@ -29,6 +29,15 @@ export const REAL_ACHIEVEMENTS: Record<string, string[]> = {
 
 const found = new Map<string, Set<string>>();
 
+/** Points reliés à la sauvegarde, pour les jeux dont Ludex sait la lire. */
+const LINKS = Object.fromEntries(
+  Object.entries(import.meta.glob<Record<string, string[]>>("../../../src-tauri/src/map_saves/*.json", { eager: true, import: "default" })).map(([path, links]) => [path.replace(/^.*\/|\.json$/g, ""), links]),
+) as Partial<Record<string, Record<string, string[]>>>;
+const byHand = (id: string, category: string) => {
+  const links = LINKS[id];
+  return links !== undefined && !FILES[id].points.some((point) => point.category === category && links[point.id]);
+};
+
 /** Même lecture que `view` de `src-tauri/src/game_maps.rs`. */
 export function mapOf(game: Game, lang: DemoLang): GameMap | null {
   const file = FILES[game.platformId];
@@ -40,7 +49,9 @@ export function mapOf(game: Game, lang: DemoLang): GameMap | null {
     credit: file.credit,
     note: file.note?.[lang] ?? null,
     plans: file.plans.map((plan) => ({ ...plan, name: plan.name[lang], image: imageOf(game.platformId, plan.key) })),
-    categories: file.categories.map(({ key, name, start, goal }) => ({ key, name: name[lang], start, goal: goal?.[lang] ?? null })),
+    readsSave: LINKS[game.platformId] !== undefined,
+    saveLimit: null,
+    categories: file.categories.map(({ key, name, start, goal }) => ({ key, name: name[lang], start, goal: goal?.[lang] ?? null, byHand: byHand(game.platformId, key) })),
     links: [
       ...file.categories.flatMap(({ achievement, key }) => (achievement ? [{ achievement, category: key, zone: null }] : [])),
       ...(file.links ?? []).map((link) => ({ ...link, zone: link.zone ?? null })),
@@ -94,18 +105,29 @@ export function openMapHelp(game: Game, point: string, target: "photos" | "video
   window.open(url, "_blank", "noopener");
 }
 
-const READ = Object.keys(import.meta.glob("../../../src-tauri/src/map_saves/*.json")).map((path) => path.replace(/^.*\/|\.json$/g, ""));
+/** Même liste que `map_save_games` de `src-tauri/src/map_saves.rs`. */
+export const saveGames = (known: Game[], lang: DemoLang): MapSaveGame[] =>
+  Object.keys(LINKS)
+    .map((id) => ({
+      map: Number(id),
+      title: FILES[id].credit.split(" © ")[0],
+      owned: known.some((game) => game.platformId === id),
+      byHand: FILES[id].categories.filter(({ key }) => byHand(id, key)).map(({ name }) => name[lang]),
+      limit: null,
+    }))
+    .sort((a, b) => a.title.localeCompare(b.title));
+
 /** Part des points ramassés dans chaque partie inventée, de la plus récente à la plus ancienne. */
 const SLOTS = [0.35, 0.8];
 
 /** Sauvegardes inventées, pour les jeux dont Ludex sait lire les vraies. */
 export function saveOf(game: Game, slot: string | null): MapSave | null {
-  const file = READ.includes(game.platformId) ? FILES[game.platformId] : undefined;
+  const file = LINKS[game.platformId] ? FILES[game.platformId] : undefined;
   if (!file) return null;
   const at = Math.max(0, SLOTS.findIndex((_, i) => String(i) === slot));
   return {
     slots: SLOTS.map((part, i) => ({ key: String(i), number: i + 1, name: null, modified: Date.now() - (i * 9 + 1) * 3_600_000, minutes: Math.round(part * 2400), percent: Math.round(part * 100), readable: true })),
     slot: String(at),
-    found: file.points.filter((_, i) => (i * 37) % 100 < SLOTS[at] * 100).map((p) => p.id),
+    found: file.points.filter((p, i) => LINKS[game.platformId]?.[p.id] && (i * 37) % 100 < SLOTS[at] * 100).map((p) => p.id),
   };
 }

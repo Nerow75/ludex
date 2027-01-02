@@ -3658,6 +3658,7 @@ pub fn run() {
             game_maps::set_map_found,
             game_maps::open_map_help,
             map_saves::map_save,
+            map_saves::map_save_games,
             achievement_marks::achievement_marks,
             achievement_marks::set_achievement_done,
             achievement_marks::set_achievement_note,

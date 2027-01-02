@@ -221,12 +221,15 @@ struct File {
     points: Vec<Point>,
 }
 
+/// `by_hand` : la sauvegarde coche les autres sortes de ce jeu, pas celle-ci.
 #[derive(Debug, PartialEq, Serialize)]
+#[serde(rename_all = "camelCase")]
 pub struct CategoryView {
     key: String,
     name: String,
     start: bool,
     goal: Option<String>,
+    by_hand: bool,
 }
 
 /// `zone` et `point` absents : le succès demande tous les objets de la sorte.
@@ -269,9 +272,13 @@ pub struct PointView {
     hint: Option<String>,
 }
 
+/// `reads_save` : Ludex sait cocher cette carte avec la sauvegarde du jeu. `save_limit` : ce qu'il n'y lit pas.
 #[derive(Debug, PartialEq, Serialize)]
+#[serde(rename_all = "camelCase")]
 pub struct MapView {
     appid: u32,
+    reads_save: bool,
+    save_limit: Option<String>,
     checked: String,
     credit: String,
     note: Option<String>,
@@ -298,7 +305,24 @@ pub fn point_ids(appid: u32, without: &[&str]) -> HashSet<String> {
     file_of(appid).map(|f| f.points.into_iter().filter(|p| !without.contains(&p.category.as_str())).map(|p| p.id).collect()).unwrap_or_default()
 }
 
+/// Les sortes dont aucun point n'est relié à la sauvegarde.
+fn by_hand(file: &File, linked: &HashSet<String>) -> HashSet<String> {
+    let read: HashSet<&str> = file.points.iter().filter(|p| linked.contains(&p.id)).map(|p| p.category.as_str()).collect();
+    file.categories.iter().filter(|c| !read.contains(c.key.as_str())).map(|c| c.key.clone()).collect()
+}
+
+/// Nom du jeu, écrit devant les droits, et sortes de points que la sauvegarde ne coche pas.
+pub fn read_from_save(map: u32, linked: &HashSet<String>) -> Option<(String, Vec<String>)> {
+    let file = file_of(map)?;
+    let (title, _) = file.credit.split_once(" © ")?;
+    let hands = by_hand(&file, linked);
+    Some((title.to_string(), file.categories.into_iter().filter(|c| hands.contains(&c.key)).map(|c| c.name.read()).collect()))
+}
+
 fn view(appid: u32, file: File, found: &Found) -> MapView {
+    let map = map_of(appid);
+    let linked = crate::map_saves::linked(map);
+    let by_hand = linked.as_ref().map(|l| by_hand(&file, l)).unwrap_or_default();
     let known: HashSet<&str> = file.points.iter().map(|p| p.id.as_str()).collect();
     let found = found.iter().filter(|f| known.contains(f.as_str())).cloned().collect();
     let first = file.plans.first().map(|p| p.key.clone()).unwrap_or_default();
@@ -310,14 +334,15 @@ fn view(appid: u32, file: File, found: &Found) -> MapView {
         .filter_map(|c| Some(LinkView { achievement: c.achievement.clone()?, category: c.key.clone(), zone: None, point: None }))
         .chain(file.links.into_iter().map(|l| LinkView { achievement: l.achievement, category: l.category, zone: l.zone, point: l.point }))
         .collect();
-    let map = map_of(appid);
     MapView {
         appid: map,
+        reads_save: linked.is_some(),
+        save_limit: crate::map_saves::limit(map),
         checked: file.checked,
         credit: file.credit,
         note: file.note.map(Text::read),
         plans: file.plans.into_iter().map(|p| PlanView { image: crate::map_images::url(map, &p.key).unwrap_or_default(), key: p.key, name: p.name.read(), width: p.width, height: p.height }).collect(),
-        categories: file.categories.into_iter().map(|c| CategoryView { key: c.key, name: c.name.read(), start: c.start, goal: c.goal.map(Text::read) }).collect(),
+        categories: file.categories.into_iter().map(|c| CategoryView { by_hand: by_hand.contains(&c.key), key: c.key, name: c.name.read(), start: c.start, goal: c.goal.map(Text::read) }).collect(),
         links,
         zones: file.zones.into_iter().map(|(key, z)| ZoneView { plan: plan_of(&key), key, name: z.name.read(), at: z.at }).collect(),
         points: file

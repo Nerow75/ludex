@@ -1,0 +1,815 @@
+{
+ "048760fd": [
+  "chest open 273&chest open 1004"
+ ],
+ "04baa85f": [
+  "Trinket Coins Tossed>=15"
+ ],
+ "0643b558": [
+  "chest open 40"
+ ],
+ "0aa9815b": [
+  "chest open 106"
+ ],
+ "0bc7413c": [
+  "chest open 111"
+ ],
+ "0c7fef64": [
+  "chest open 254"
+ ],
+ "0d281002": [
+  "chest open 33"
+ ],
+ "0d495889": [
+  "chest open 212"
+ ],
+ "0e4d0e94": [
+  "chest open 225"
+ ],
+ "1258525c": [
+  "chest open 257"
+ ],
+ "140b9557": [
+  "chest open 90"
+ ],
+ "149b1346": [
+  "chest open 284"
+ ],
+ "151e654a": [
+  "chest open 35&chest open 36&chest open 37"
+ ],
+ "151fcf71": [
+  "chest open 94"
+ ],
+ "157ea8e2": [
+  "SV_Fairy_5_Waterfall_Opened&unlocked page 27&chest open 1007"
+ ],
+ "16af3e28": [
+  "chest open 16"
+ ],
+ "18709771": [
+  "chest open 116"
+ ],
+ "194e4cc0": [
+  "chest open 46"
+ ],
+ "1983c66d": [
+  "chest open 244"
+ ],
+ "19a530b5": [
+  "chest open 280"
+ ],
+ "1af12e27": [
+  "Rung Bell 2 (West)"
+ ],
+ "1c6a9bdf": [
+  "chest open 1"
+ ],
+ "1ca74e0e": [
+  "chest open 43"
+ ],
+ "1cc4e906": [
+  "unlocked page 9"
+ ],
+ "1cd1656a": [
+  "chest open 239"
+ ],
+ "1e0b1493": [
+  "chest open 45"
+ ],
+ "1ea73153": [
+  "chest open 80"
+ ],
+ "202f4ffb": [
+  "chest open 249"
+ ],
+ "2041c927": [
+  "unlocked page 3"
+ ],
+ "2091bdfa": [
+  "unlocked page 6&chest open 205"
+ ],
+ "213f3699": [
+  "SV_RelicVoid_Got_Crown_DEF"
+ ],
+ "22bc8198": [
+  "chest open 65"
+ ],
+ "23240014": [
+  "chest open 231"
+ ],
+ "236d2cca": [
+  "SV_RelicVoid_Got_Pendant_MP"
+ ],
+ "2391cf10": [
+  "chest open 95&SV_Fairy_10_3DPillar_Opened"
+ ],
+ "24793388": [
+  "chest open 285"
+ ],
+ "2501ef4f": [
+  "chest open 60"
+ ],
+ "26a0fef3": [
+  "chest open 272&chest open 271&chest open 270"
+ ],
+ "27cea85f": [
+  "SV_Fairy_3_Overworld_Moss_Opened"
+ ],
+ "27dc24a1": [
+  "Got Sword&SV_RelicVoid_Got_Sword_ATT"
+ ],
+ "27e8e960": [
+  "chest open 55"
+ ],
+ "2aa1814d": [
+  "Rung Bell 1 (East)"
+ ],
+ "2bb6dc39": [
+  "chest open 22"
+ ],
+ "2ccae6e5": [
+  "chest open 234"
+ ],
+ "2ceb9ea9": [
+  "unlocked page 19"
+ ],
+ "2d67568e": [
+  "chest open 81"
+ ],
+ "2d7a9259": [
+  "chest open 275"
+ ],
+ "2d7aceb4": [
+  "chest open 262"
+ ],
+ "2e42eca9": [
+  "unlocked page 22"
+ ],
+ "2fcc70ee": [
+  "chest open 220"
+ ],
+ "327be531": [
+  "SV_Fairy_17_GardenTree_Opened"
+ ],
+ "331db3d1": [
+  "chest open 267"
+ ],
+ "33201339": [
+  "chest open 102"
+ ],
+ "351d1559": [
+  "chest open 245"
+ ],
+ "351db94e": [
+  "chest open 206"
+ ],
+ "35f68d33": [
+  "chest open 122"
+ ],
+ "36dd8478": [
+  "chest open 209"
+ ],
+ "379ed66e": [
+  "chest open 19"
+ ],
+ "38223215": [
+  "chest open 108"
+ ],
+ "3892e103": [
+  "chest open 61"
+ ],
+ "38bbbecc": [
+  "chest open 118"
+ ],
+ "3903d127": [
+  "chest open 110"
+ ],
+ "3b035f92": [
+  "chest open 129"
+ ],
+ "3b2ef3f2": [
+  "chest open 103"
+ ],
+ "3b679bd5": [
+  "Librarian Dead Forever"
+ ],
+ "3bf816fc": [
+  "chest open 274"
+ ],
+ "3ca35535": [
+  "chest open 279"
+ ],
+ "3dd71256": [
+  "chest open 255"
+ ],
+ "3ed8440c": [
+  "unlocked page 16"
+ ],
+ "3fcf754a": [
+  "chest open 42"
+ ],
+ "408710f4": [
+  "chest open 210"
+ ],
+ "41586229": [
+  "chest open 207"
+ ],
+ "423fae39": [
+  "chest open 286"
+ ],
+ "42c003af": [
+  "chest open 217"
+ ],
+ "42f84b98": [
+  "Trinket Coins Tossed>=15"
+ ],
+ "4429f086": [
+  "chest open 11"
+ ],
+ "44997196": [
+  "chest open 82"
+ ],
+ "47527594": [
+  "SV_Fairy_9_Library_Rug_Opened"
+ ],
+ "478444cf": [
+  "chest open 23&SV_Fairy_8_Dancer_Opened"
+ ],
+ "47d6c9c6": [
+  "unlocked page 7"
+ ],
+ "48be72f2": [
+  "chest open 1002"
+ ],
+ "48e0a6bf": [
+  "chest open 87"
+ ],
+ "48efabf0": [
+  "chest open 17"
+ ],
+ "49790089": [
+  "chest open 250"
+ ],
+ "4bfd68d6": [
+  "chest open 47"
+ ],
+ "4c2ab617": [
+  "chest open 4"
+ ],
+ "4dc62a85": [
+  "chest open 208"
+ ],
+ "4e211f3d": [
+  "chest open 62"
+ ],
+ "4ef4ff87": [
+  "unlocked page 8"
+ ],
+ "4f2d0e55": [
+  "chest open 124"
+ ],
+ "500c4bd0": [
+  "chest open 10"
+ ],
+ "504ba190": [
+  "Trinket Coins Tossed>=15"
+ ],
+ "51dad083": [
+  "chest open 109"
+ ],
+ "51fb6ab8": [
+  "chest open 1005"
+ ],
+ "528b9084": [
+  "chest open 26"
+ ],
+ "52e363f1": [
+  "chest open 7"
+ ],
+ "53b1b42a": [
+  "chest open 282"
+ ],
+ "53c4da02": [
+  "chest open 236"
+ ],
+ "55d4c670": [
+  "chest open 50"
+ ],
+ "56420df8": [
+  "unlocked page 21&SV_Fairy_16_Fountain_Opened"
+ ],
+ "56965d14": [
+  "SV_Fairy_4_Caustics_Opened"
+ ],
+ "56d36b6e": [
+  "SV_Fairy_1_Overworld_Flowers_Upper_Opened"
+ ],
+ "58240851": [
+  "chest open 44"
+ ],
+ "5902e038": [
+  "chest open 92&SV_Got Lantern"
+ ],
+ "592f1513": [
+  "chest open 277&SV_RelicVoid_Got_Pendant_SP"
+ ],
+ "594dea9f": [
+  "chest open 999"
+ ],
+ "5a406750": [
+  "unlocked page 2"
+ ],
+ "5a482b5e": [
+  "chest open 63"
+ ],
+ "5b1bb373": [
+  "unlocked page 12&SV_Fairy_6_Temple_Opened"
+ ],
+ "5fd0f277": [
+  "chest open 1008"
+ ],
+ "604681c9": [
+  "chest open 128"
+ ],
+ "6084a7e8": [
+  "chest open 132"
+ ],
+ "60918828": [
+  "chest open 101"
+ ],
+ "60946bbd": [
+  "chest open 78"
+ ],
+ "61067e06": [
+  "chest open 1012"
+ ],
+ "6181a0a2": [
+  "chest open 79"
+ ],
+ "638ca365": [
+  "chest open 53"
+ ],
+ "64564708": [
+  "chest open 276"
+ ],
+ "6670c19c": [
+  "chest open 265"
+ ],
+ "66a411aa": [
+  "chest open 56"
+ ],
+ "692e7fb1": [
+  "chest open 13"
+ ],
+ "696695e6": [
+  "chest open 125"
+ ],
+ "69816d74": [
+  "chest open 98"
+ ],
+ "6b154b36": [
+  "SV_GotDagger"
+ ],
+ "6c2bc849": [
+  "chest open 281"
+ ],
+ "6e98bd0c": [
+  "chest open 256"
+ ],
+ "70028f35": [
+  "chest open 1003"
+ ],
+ "71c0a0fb": [
+  "chest open 58"
+ ],
+ "73c7ff5c": [
+  "chest open 233"
+ ],
+ "75e4ead3": [
+  "chest open 119"
+ ],
+ "761a54b7": [
+  "Trinket Coins Tossed>=15"
+ ],
+ "78a52dd0": [
+  "chest open 237"
+ ],
+ "78c6f083": [
+  "chest open 113"
+ ],
+ "7922cfef": [
+  "chest open 221"
+ ],
+ "79801a73": [
+  "chest open 88"
+ ],
+ "7c153925": [
+  "unlocked page 5&chest open 1001"
+ ],
+ "7d133890": [
+  "SV_Forest Boss Room_Skuladot redux Big"
+ ],
+ "7d48f8a6": [
+  "chest open 18"
+ ],
+ "7f33f34b": [
+  "chest open 14"
+ ],
+ "80ae0c0e": [
+  "chest open 91"
+ ],
+ "82fb4a5b": [
+  "chest open 93"
+ ],
+ "8526a7e4": [
+  "SV_got first key"
+ ],
+ "853668b7": [
+  "chest open 41"
+ ],
+ "87c58f49": [
+  "SV_frog cave got wand"
+ ],
+ "88b98e3c": [
+  "chest open 204"
+ ],
+ "89644560": [
+  "unlocked page 10&unlocked page 0"
+ ],
+ "8cab9855": [
+  "chest open 258"
+ ],
+ "8cb324fc": [
+  "chest open 121"
+ ],
+ "8d586f8b": [
+  "chest open 261"
+ ],
+ "8e5ce9b0": [
+  "SV_Archipelagos Redux TUNIC Knight is Dead"
+ ],
+ "8fb67a76": [
+  "chest open 248"
+ ],
+ "90503959": [
+  "chest open 97"
+ ],
+ "92d87378": [
+  "chest open 213"
+ ],
+ "941926c4": [
+  "chest open 73&chest open 71"
+ ],
+ "943fa43b": [
+  "Trinket Coins Tossed>=15"
+ ],
+ "945a1cdb": [
+  "chest open 259"
+ ],
+ "94d2a4a7": [
+  "chest open 48"
+ ],
+ "95eaadb0": [
+  "SV_Atoll Redux_key pickup"
+ ],
+ "966724da": [
+  "chest open 69"
+ ],
+ "96ba1993": [
+  "chest open 1010"
+ ],
+ "96ec6c0c": [
+  "unlocked page 23"
+ ],
+ "973b8dae": [
+  "chest open 96"
+ ],
+ "9796b7f1": [
+  "chest open 5"
+ ],
+ "986fdfdd": [
+  "chest open 226"
+ ],
+ "991174c1": [
+  "chest open 130"
+ ],
+ "9a1cfc45": [
+  "chest open 229"
+ ],
+ "9a67bccf": [
+  "chest open 59"
+ ],
+ "9b62879f": [
+  "chest open 99"
+ ],
+ "9bab049d": [
+  "chest open 288"
+ ],
+ "9d2554df": [
+  "chest open 31"
+ ],
+ "9dac390e": [
+  "chest open 15"
+ ],
+ "9db31d0c": [
+  "SV_Fairy_19_FortressCandles_Opened"
+ ],
+ "a02cc453": [
+  "SV_Fairy_7_Quarry_Opened"
+ ],
+ "a2242999": [
+  "unlocked page 1"
+ ],
+ "a27c4765": [
+  "chest open 235"
+ ],
+ "a312c7e7": [
+  "unlocked page 4"
+ ],
+ "a3a488dd": [
+  "unlocked page 14"
+ ],
+ "a3ac7837": [
+  "chest open 240"
+ ],
+ "a5069857": [
+  "SV_Fairy_18_GardenCourtyard_Opened"
+ ],
+ "a6731aa3": [
+  "chest open 253"
+ ],
+ "a73bbf24": [
+  "SV_Housekey from beach"
+ ],
+ "a839264a": [
+  "chest open 21"
+ ],
+ "a8a8aeb6": [
+  "chest open 266"
+ ],
+ "a9fb806e": [
+  "chest open 49"
+ ],
+ "aa2388e9": [
+  "chest open 51"
+ ],
+ "aa57af87": [
+  "chest open 67"
+ ],
+ "ae29a18d": [
+  "chest open 12"
+ ],
+ "aeda6a69": [
+  "chest open 126"
+ ],
+ "aeee6a05": [
+  "chest open 287"
+ ],
+ "b042cbed": [
+  "chest open 8"
+ ],
+ "b2bc42f0": [
+  "chest open 264"
+ ],
+ "b2fc2728": [
+  "chest open 104"
+ ],
+ "b3bbc0b4": [
+  "chest open 246"
+ ],
+ "b557afdd": [
+  "chest open 89&SV_Fairy_12_House_Opened&Got Shield&unlocked page 26"
+ ],
+ "b6102d59": [
+  "chest open 1011"
+ ],
+ "b678132d": [
+  "chest open 127"
+ ],
+ "b7602059": [
+  "chest open 216&SV_Fairy_15_Maze_Opened"
+ ],
+ "b7a06efe": [
+  "chest open 72"
+ ],
+ "b92b8539": [
+  "SV_Fairy_2_Overworld_Flowers_Lower_Opened"
+ ],
+ "badd0383": [
+  "chest open 120"
+ ],
+ "bbe0f20c": [
+  "chest open 83&chest open 84"
+ ],
+ "bca1326b": [
+  "chest open 1006"
+ ],
+ "bcf8e1c5": [
+  "chest open 20"
+ ],
+ "bda47715": [
+  "SV_Overworld Redux_Wand Pickup&unlocked page 24"
+ ],
+ "c0371407": [
+  "SV_Fortress Arena_Spidertank Is Dead"
+ ],
+ "c0e06d0c": [
+  "chest open 214&SV_Fairy_13_Patrol_Opened"
+ ],
+ "c250d9a2": [
+  "chest open 238&chest open 243"
+ ],
+ "c667743b": [
+  "chest open 24"
+ ],
+ "c99207a4": [
+  "chest open 260"
+ ],
+ "ca091616": [
+  "chest open 1009"
+ ],
+ "cb48b827": [
+  "SV_Fairy_11_WeatherVane_Opened"
+ ],
+ "cd657f06": [
+  "chest open 64"
+ ],
+ "cd8db634": [
+  "unlocked page 20"
+ ],
+ "cdfb32a0": [
+  "chest open 222"
+ ],
+ "cedc10a7": [
+  "SV_Fairy_14_Cube_Opened"
+ ],
+ "ceff9696": [
+  "chest open 115&chest open 114&SV_RelicVoid_Got_Pendant_HP"
+ ],
+ "cf1a9241": [
+  "chest open 29"
+ ],
+ "d09904fa": [
+  "chest open 6"
+ ],
+ "d2cb720b": [
+  "unlocked page 17"
+ ],
+ "d3242d54": [
+  "chest open 68"
+ ],
+ "d37bb9b3": [
+  "SV_ScavengerBossesDead"
+ ],
+ "d37d50eb": [
+  "chest open 241"
+ ],
+ "d405dfd6": [
+  "chest open 32"
+ ],
+ "d6959e79": [
+  "chest open 25"
+ ],
+ "d7517de0": [
+  "unlocked page 18"
+ ],
+ "d9305b43": [
+  "chest open 123"
+ ],
+ "dad607e6": [
+  "chest open 134"
+ ],
+ "db65ebef": [
+  "chest open 211"
+ ],
+ "db68c8bc": [
+  "chest open 54"
+ ],
+ "dbe5afd7": [
+  "chest open 86"
+ ],
+ "dcbbd16b": [
+  "chest open 131"
+ ],
+ "de8d5331": [
+  "chest open 278"
+ ],
+ "df35cece": [
+  "unlocked page 13"
+ ],
+ "dff3a8cc": [
+  "chest open 218"
+ ],
+ "e0628f95": [
+  "chest open 3"
+ ],
+ "e186ffec": [
+  "chest open 112"
+ ],
+ "e2a802c6": [
+  "chest open 232"
+ ],
+ "e49a5684": [
+  "chest open 52"
+ ],
+ "e6069210": [
+  "chest open 219"
+ ],
+ "e6d4622f": [
+  "chest open 105"
+ ],
+ "e74135cf": [
+  "chest open 77"
+ ],
+ "e795d228": [
+  "chest open 107"
+ ],
+ "e8ad16e6": [
+  "chest open 230"
+ ],
+ "eba8183d": [
+  "chest open 200&SV_RelicVoid_Got_Water_POT"
+ ],
+ "ec0caea0": [
+  "chest open 223"
+ ],
+ "ed7c6eb1": [
+  "chest open 27&chest open 28"
+ ],
+ "edd033ca": [
+  "chest open 242"
+ ],
+ "ede15f5c": [
+  "chest open 268"
+ ],
+ "eeddbeba": [
+  "chest open 30"
+ ],
+ "eef19bc2": [
+  "unlocked page 11"
+ ],
+ "ef515206": [
+  "chest open 66"
+ ],
+ "f048e1fa": [
+  "chest open 247"
+ ],
+ "f15b6bca": [
+  "chest open 283"
+ ],
+ "f21af57f": [
+  "chest open 100"
+ ],
+ "f2ad36c5": [
+  "chest open 75"
+ ],
+ "f2d80783": [
+  "chest open 289"
+ ],
+ "f32ba8b6": [
+  "chest open 227"
+ ],
+ "f52542dc": [
+  "unlocked page 15"
+ ],
+ "f5c195c9": [
+  "chest open 2"
+ ],
+ "f64e7ab3": [
+  "chest open 1013"
+ ],
+ "f6a1b989": [
+  "chest open 224"
+ ],
+ "f6c609c0": [
+  "chest open 117"
+ ],
+ "f8976f3e": [
+  "chest open 133"
+ ],
+ "f937cd32": [
+  "chest open 76"
+ ],
+ "fafb57d8": [
+  "chest open 9"
+ ],
+ "fd4094fd": [
+  "chest open 70"
+ ],
+ "fdfc0f47": [
+  "chest open 85"
+ ],
+ "fe5afe94": [
+  "unlocked page 25"
+ ],
+ "fecbd6ad": [
+  "chest open 228"
+ ],
+ "feff2f7e": [
+  "chest open 57"
+ ],
+ "ffe2e3c4": [
+  "SV_Fairy_20_ForestMonolith_Opened"
+ ]
+}
