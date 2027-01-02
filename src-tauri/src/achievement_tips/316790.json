@@ -1,0 +1,493 @@
+{
+  "appid": 316790,
+  "game": "Grim Fandango Remastered",
+  "checked": "2027-01-02",
+  "hidden": {
+    "FAT_DAYS": {"fr": "« La vie que j'ai menée autrefois ne te regarde pas. Tu connais le règlement. »", "en": "\"What I did back in the fat days is none of your business. You know the rules.\""},
+    "AGGRESSION_OUT": {"fr": "« Ça défoule un max, pas vrai ? »", "en": "\"Gets the aggressions out, doesn't it?\""},
+    "TECHNICAL_RULE": {"fr": "« Il est normalement interdit de faire peur aux vivants, mais on le fait tous. »", "en": "\"Scaring the living is technically against the rules, but we all do it.\""},
+    "CRAVINGS": {"fr": "« Je ne trouve mon bonheur qu'en respirant les fumées grasses, noires et nauséabondes... »", "en": "\"It's like I'm not happy unless I'm breathing in the thick, black, nauseating fumes...\""},
+    "POP": {"fr": "« Ah, ces doigts pleins d'os ! »", "en": "\"Lousy bony fingers!\""},
+    "TUBE_SQUEEZE": {"fr": "« Je me suis faufilé dans un de ces tubes, comme un lutin. »", "en": "\"I squeezed down one of these tubes, like a pixie!\""},
+    "DO_BAD": {"fr": "« Si ça peut vous aider, je veux bien faire une grosse bêtise. »", "en": "\"Well, I could do something bad right now if that would help.\""},
+    "NEFARIOUS_PLOT": {"fr": "« Precisamente, amigo. »", "en": "\"Precisamente, amigo.\""},
+    "OFFER": {"fr": "« Marche ou crève ! À nouveau ! »", "en": "\"Join or Die! Again!\""},
+    "PASSWORD": {"fr": "« 'ESCROC PRÉTENTIEUX ne marche pas. »", "en": "\"'ARROGANT FRAUD' doesn't work.\""},
+    "BIRD_SCARE": {"fr": "« C'est le capitaine Haddock, ectoplasmes ! »", "en": "\"Run you pigeons! It's Robert Frost!\""},
+    "TREE_FARM": {"fr": "« Ils sucent la moelle de ces arbres, Manny, et cette moelle, c'est comme du ciment ! »", "en": "\"The marrow of these trees, Manny, they suck it out, it's like cement!\""},
+    "QUALIFICATIONS": {"fr": "« Nous n'avons qu'un balai. »", "en": "\"We only have one mop.\""},
+    "EYE_PATCH": {"fr": "« ...criait comme une hyène quand le vent se levait... »", "en": "\"...Used to scream like a banshee when the trade winds blew...\""},
+    "TINY_MESSENGER": {"fr": "« Bonne nouvelle... nous avons découvert chez nos petits messagers un talent caché. »", "en": "\"Great news -- we've discovered a new, secret talent of our tiny messengers!\""},
+    "NICE_CLOTHES": {"fr": "« En plus, on est bien sapés ! »", "en": "\"Plus, we look good in these clothes!\""},
+    "JUST_A_SIP": {"fr": "« Ou alors juste une gorgée... »", "en": "\"Well, maybe just a sip...\""},
+    "PASSPORT": {"fr": "« Nous sommes tous citoyens d'une même nation et notre roi porte un suaire. »", "en": "\"We are all citizens of the same nation, and our king rides a pale horse.\""},
+    "ORGANIZATION": {"fr": "« TU NE M'ÉCOUTES MÊME PAS !!! »", "en": "\"YOU'RE NOT EVEN LISTENING TO ME!!!\""},
+    "MOON": {"fr": "« Elle brillait, pâle comme un os... »", "en": "\"It shone, pale as bone...\""},
+    "HOMAGE": {"fr": "« Considère que c'est un hommage. »", "en": "\"Consider it an homage.\""},
+    "WORKERS": {"fr": "« C'est pas pour rien qu'on a un dard ? »", "en": "\"We're straight stingers, you know?\""},
+    "WHOLE_STORY": {"fr": "« Je vais te débarrasser de ce détecteur le temps que tu te calmes. »", "en": "\"Here, let me hold that metal detector for you while you cry...\""},
+    "GIVE_UP": {"fr": "« On a tous renoncé, Manny. Tous. »", "en": "\"Manny, we've given up. All of us.\""},
+    "BIG_BOYS": {"fr": "« Tu viens voir comment on joue dans la cour des grands ? »", "en": "\"Come to see how the big boys play, eh Manny?\""},
+    "HELP_OUT": {"fr": "« Alors, désolé, je ne fais pas d'heures sup. »", "en": "\"So, sorry, but I don't do... 'odd jobs.'\""},
+    "CELLAR": {"fr": "« Oui, je pourrais vous y emmener... »", "en": "\"Oh, yeah, I could take you down...\""},
+    "RUSTY": {"fr": "« Oh, mon Ancre Rouillée, »", "en": "\"Oh Rusty Anchor\""},
+    "CHANT": {"fr": "« MOI, MOI, MOI, MOI, MOI ! »", "en": "\"ME, ME, ME-ME-ME!\""},
+    "HOW_LONG": {"fr": "« Je n'ai pas toujours eu cette couleur ! »", "en": "\"I wasn't always this color!\""},
+    "CRY": {"fr": "*pleurnichements*", "en": "*sniff* *sniff*"},
+    "EXPLAIN": {"fr": "« Économise ta salive... »", "en": "\"Save your breath...\""},
+    "FIGURE_OUT": {"fr": "« T'as pas encore pigé le topo ? T'es pas futé, Calavera. »", "en": "\"Okay, how much of this haven't you figured out, Calavera?\""},
+    "BARTERING": {"fr": "« C'EST UN SUPER PRO ! »", "en": "\"IT'S A BUST-ALL!\""},
+    "FAIR_FIGHT": {"fr": "« Cette fille te rendra marteau ! »", "en": "\"Stop showing off for the girl!\""},
+    "HAPPY_TRAILS": {"fr": "« Bonne route, Capitaine ! »", "en": "\"Happy trails, Captain.\""},
+    "COMMITMENT": {"fr": "« Je pourrais quitter ce monde sans me retourner... »", "en": "\"I could walk out out of this world and not look back...\""},
+    "GETTING_OUT": {"fr": "« Je me tire. Parce qu'ici on prends les gens pour des poires. »", "en": "\"I'm getting out of here. This world's for suckers.\""},
+    "MECHANICS": {"fr": "« ...imposants »", "en": "\"...so large\""},
+    "REVISIT": {"fr": "« Oh, Lola... »", "en": "\"Oh, Lola...\""},
+    "JOKE": {"fr": "« ÇA N'A RIEN DE DRÔLE ! »", "en": "\"THAT'S NOT FUNNY!\""},
+    "RADIO": {"fr": "« Manuel ! T'as des problèmes ? »", "en": "\"Manuel! Is everything okay?\""}
+  },
+  "tips": [
+    {
+      "achievement": "CLASSIC_DRIVER",
+      "missable": true,
+      "tip": {"fr": "Dès le début, ouvre les options et passe le mode de déplacement sur les contrôles d'époque (« tank controls »). N'y touche plus jusqu'au générique de la quatrième année.", "en": "Right at the start, open the options and set the movement mode to tank controls. Leave it alone until the end of the fourth year."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "FAT_DAYS",
+      "tip": {"fr": "Année 1, tout au début : épuise les sujets de conversation de la première personne que tu croises en sortant de ton bureau.", "en": "Year 1, right at the start: go through every topic with the first person you meet outside your office."},
+      "spoiler": {"fr": "Parle à Eva, à l'accueil, jusqu'à pouvoir lui demander comment elle s'est retrouvée coincée ici.", "en": "Talk to Eva at her desk until you can ask how she got stuck here."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "AGGRESSION_OUT",
+      "tip": {"fr": "Année 1, tout au début : essaie les objets posés sur le bureau près du tien.", "en": "Year 1, right at the start: try the objects on the desk near your office."},
+      "spoiler": {"fr": "Sers-toi de la perforatrice d'Eva avec les mains vides. Il te la faut aussi pour tes cartes à jouer.", "en": "Use Eva's hole punch with empty hands. You also need it on your deck of cards."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "TECHNICAL_RULE",
+      "tip": {"fr": "Année 1, ta première sortie chez les vivants : ne prends pas ton client tout de suite, occupe-toi d'abord des autres.", "en": "Year 1, your first trip to the living: don't take your client right away, deal with the others first."},
+      "spoiler": {"fr": "Dans le restaurant, adresse-toi aux trois vivants l'un après l'autre. Utilise ta faux sur le client seulement ensuite.", "en": "In the diner, interact with all three living people one after the other. Only then use your scythe on the client."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "CRAVINGS",
+      "missable": true,
+      "tip": {"fr": "Année 1, au garage : épuise tous les sujets de conversation avant de parler travail.", "en": "Year 1, in the garage: go through every topic before you talk about work."},
+      "spoiler": {"fr": "Parle à Glottis jusqu'à ce qu'il explique pourquoi il a besoin des voitures, avant de faire signer le bon de travail.", "en": "Talk to Glottis until he explains why he needs to be around cars, before you get the work order signed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "POP",
+      "tip": {"fr": "Année 1, à la fête dans la rue, après ta première sortie : continue la discussion jusqu'à voir une réponse très bruyante.", "en": "Year 1, at the street festival, after your first trip out: keep talking until you see a very loud answer."},
+      "spoiler": {"fr": "Parle au clown qui sculpte des ballons et choisis « BANG » dès que la réponse apparaît.", "en": "Talk to the clown who twists balloons and pick \"BANG\" as soon as the answer shows up."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "TUBE_SQUEEZE",
+      "missable": true,
+      "tip": {"fr": "Année 1, dans la salle des tubes : parle au réparateur de tout avant de toucher au matériel de la pièce.", "en": "Year 1, in the tube room: ask the repairman about everything before you touch the gear in the room."},
+      "spoiler": {"fr": "Une fois les ballons envoyés dans le tube, demande à Brennis qui a saboté la machine, puis comment il est entré. Fais-le avant de prendre l'extincteur.", "en": "Once the balloons are in the tube, ask Brennis who sabotaged the machine, then how he got in. Do it before you take the fire extinguisher."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "DO_BAD",
+      "missable": true,
+      "tip": {"fr": "Année 1, l'entretien dans ton bureau : pose absolument toutes les questions avant d'en sortir.", "en": "Year 1, the interview in your office: ask every single question before you leave it."},
+      "spoiler": {"fr": "Interroge Meche sur toutes les fautes qu'elle aurait pu commettre. Si tu quittes la discussion trop tôt, le succès est perdu.", "en": "Ask Meche about every bad thing she could have done. If you leave the conversation too early, the achievement is lost."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "NEFARIOUS_PLOT",
+      "missable": true,
+      "tip": {"fr": "Année 1, dans la cachette souterraine : épuise tous les dialogues avant de repartir.", "en": "Year 1, in the underground hideout: go through all the dialogue before you leave."},
+      "spoiler": {"fr": "Demande à Salvador ce qu'il sait, jusqu'à ce qu'il explique ce que trafique ton agence.", "en": "Ask Salvador what he knows until he explains what your agency is up to."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "OFFER",
+      "missable": true,
+      "tip": {"fr": "Année 1, dans la cachette souterraine : parle à toutes les personnes présentes avant de repartir.", "en": "Year 1, in the underground hideout: talk to everyone there before you leave."},
+      "spoiler": {"fr": "Demande à Eva si tu as des messages.", "en": "Ask Eva if you have any messages."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "PASSWORD",
+      "missable": true,
+      "tip": {"fr": "Année 1, dans le bureau d'un collègue : insiste quand l'ordinateur te refuse.", "en": "Year 1, in a colleague's office: keep trying when the computer turns you down."},
+      "spoiler": {"fr": "Entre chez Domino par la fenêtre et utilise son ordinateur quatre fois, avant de repartir avec le protège-dents.", "en": "Get into Domino's office through the window and use his computer four times, before you leave with the mouthpiece."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "BIRD_SCARE",
+      "missable": true,
+      "tip": {"fr": "Année 1, sur le toit : avant de chasser les oiseaux, montre-leur un objet rapporté de la fête.", "en": "Year 1, on the roof: before you chase the birds away, show them something from the festival."},
+      "spoiler": {"fr": "Demande au clown un ballon à l'effigie de Robert Frost, puis utilise-le sur les pigeons avant de le poser dans leur gamelle.", "en": "Ask the clown for a Robert Frost balloon, then use it on the pigeons before you put it in their dish."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "TREE_FARM",
+      "missable": true,
+      "tip": {"fr": "Année 1, dans la forêt : en arrivant près de la grande machine, parle avant de toucher au levier.", "en": "Year 1, in the forest: when you reach the big machine, talk before you touch the switch."},
+      "spoiler": {"fr": "Dès que Glottis arrive près de la machine, parle-lui une fois. Il n'y a aucune réponse à choisir.", "en": "As soon as Glottis gets to the machine, talk to him once. There is no answer to choose."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "QUALIFICATIONS",
+      "missable": true,
+      "tip": {"fr": "Année 1, au café du port : discute de tout avant de donner quoi que ce soit.", "en": "Year 1, at the harbour diner: talk about everything before you hand anything over."},
+      "spoiler": {"fr": "Dis à Celso que tu cherches du travail, avant de lui montrer le registre.", "en": "Tell Celso you need a job, before you show him the log book."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "EYE_PATCH",
+      "missable": true,
+      "tip": {"fr": "Année 1, sur les quais : épuise les sujets de conversation avant de revenir au café.", "en": "Year 1, on the docks: go through every topic before you go back to the diner."},
+      "spoiler": {"fr": "Interroge Velasco sur tout, jusqu'à ce qu'il cache sous son bandeau. Fais-le avant de donner le registre à Celso.", "en": "Ask Velasco about everything, down to what is under his eye patch. Do it before you give Celso the log book."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "ONE",
+      "tip": {"fr": "Automatique à la fin de la première année, impossible à rater. Avant de la finir, fais une sauvegarde à part : beaucoup d'autres succès de cette année-là se ratent.", "en": "Automatic at the end of the first year, you can't miss it. Before you finish it, make a separate save: many other achievements of that year can be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "TINY_MESSENGER",
+      "tip": {"fr": "Année 2, tout au début : lis bien tout ton courrier.", "en": "Year 2, right at the start: read all of your mail."},
+      "spoiler": {"fr": "Prends les lettres de Salvador dans ton bureau, ouvre l'inventaire et lis-les toutes.", "en": "Pick up Salvador's letters in your office, open your inventory and read them all."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "NICE_CLOTHES",
+      "missable": true,
+      "tip": {"fr": "Année 2, au bar du casino : épuise les sujets de conversation avant de montrer un laissez-passer.", "en": "Year 2, at the casino bar: go through every topic before you show a pass."},
+      "spoiler": {"fr": "Parle à Glottis de quitter la ville, avant de lui montrer le pass VIP.", "en": "Talk to Glottis about leaving, before you show him the VIP pass."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "JUST_A_SIP",
+      "tip": {"fr": "Année 2, au bar du casino : sers-toi.", "en": "Year 2, at the casino bar: help yourself."},
+      "spoiler": {"fr": "Va au bar, prends la bouteille dorée et utilise-la pour en boire une gorgée.", "en": "Go to the bar, take the gold bottle and use it to have a sip."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "PASSPORT",
+      "missable": true,
+      "tip": {"fr": "Année 2, dans la salle de jeu : pose toutes les questions possibles à celui qui fabrique des faux.", "en": "Year 2, in the gambling room: ask the forger every question you can."},
+      "spoiler": {"fr": "Charlie est assis seul à une table. Parle contrefaçon, puis passeports, avant d'aborder le syndicat.", "en": "Charlie sits alone in a booth. Talk about counterfeiting, then passports, before you bring up the union."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "ORGANIZATION",
+      "tip": {"fr": "Année 2, au vestiaire du casino : intéresse-toi au travail de la personne qui s'en occupe.", "en": "Year 2, at the casino coat check: show some interest in the work done there."},
+      "spoiler": {"fr": "Parle à Lupe de son nouveau système de rangement.", "en": "Talk to Lupe about her new organizing system."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "MOON",
+      "tip": {"fr": "Année 2, dehors, au bord de l'eau : regarde le ciel.", "en": "Year 2, outside by the water: look at the sky."},
+      "spoiler": {"fr": "Sors par la porte près du vestiaire, descends sur les quais, avance vers la lune et examine-la.", "en": "Leave through the door near the coat check, go down to the docks, walk towards the moon and look at it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "HOMAGE",
+      "tip": {"fr": "Année 2, au club de poésie : monte d'abord toi-même sur scène.", "en": "Year 2, at the poetry club: get on stage yourself first."},
+      "spoiler": {"fr": "Au Blue Casket, récite un poème au micro, puis demande à Olivia d'en lire un à son tour.", "en": "At the Blue Casket, recite a poem at the microphone, then ask Olivia to read one as well."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "WORKERS",
+      "tip": {"fr": "Année 2, devant le club, près de la route du phare : discute jusqu'au bout avec le groupe qui attend dehors.", "en": "Year 2, outside the club, on the way to the lighthouse: talk things through with the group waiting outside."},
+      "spoiler": {"fr": "Continue de parler aux abeilles ouvrières : la réplique finit par venir.", "en": "Keep talking to the worker bees: the line comes up in the end."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "WHOLE_STORY",
+      "tip": {"fr": "Année 2, au contrôle de sécurité : écoute sans rien toucher, aussi longtemps qu'il le faut.", "en": "Year 2, at the security check: listen without pressing anything, for as long as it takes."},
+      "spoiler": {"fr": "Bois à la bouteille dorée puis passe le portique. Laisse Carla raconter sa vie jusqu'aux larmes, puis propose de lui tenir son détecteur.", "en": "Drink from the gold bottle, then walk through the gate. Let Carla tell her life story until she cries, then offer to hold her metal detector."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "GIVE_UP",
+      "missable": true,
+      "tip": {"fr": "Année 2, à la morgue : pose toutes tes questions avant de donner un objet.", "en": "Year 2, at the morgue: ask all your questions before you hand over an item."},
+      "spoiler": {"fr": "Demande à Membrillo pourquoi il est encore là, avant de lui donner le détecteur de métaux.", "en": "Ask Membrillo why he is still here, before you give him the metal detector."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "BIG_BOYS",
+      "tip": {"fr": "Année 2, chez les gros joueurs : va saluer le patron des lieux.", "en": "Year 2, in the high rollers' lounge: go and greet the boss."},
+      "spoiler": {"fr": "Le bureau de Maximino est derrière la porte au fond à gauche du salon. Sa première réplique suffit.", "en": "Maximino's office is behind the door at the back left of the lounge. His first line is enough."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "HELP_OUT",
+      "tip": {"fr": "Année 2, chez les gros joueurs : flatte sans retenue celui qui pourrait te défendre.", "en": "Year 2, in the high rollers' lounge: shamelessly flatter the one who could defend you."},
+      "spoiler": {"fr": "Dis à Nick Virago que tu cherches un avocat et répète qu'il est le meilleur. Fais-le avant qu'il ne parte.", "en": "Tell Nick Virago you need a lawyer and keep saying he is the best. Do it before he leaves."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "CELLAR",
+      "tip": {"fr": "Année 2, dans la cuisine des gros joueurs : épuise les sujets de conversation.", "en": "Year 2, in the high rollers' kitchen: go through every topic."},
+      "spoiler": {"fr": "Demande à Aitor de te descendre à la cave avec l'ascenseur.", "en": "Ask Aitor to take you down to the cellar in the elevator."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "RUSTY",
+      "missable": true,
+      "tip": {"fr": "Année 2 : le papier trouvé dans une poche se montre d'abord à un musicien, avant toute autre personne.", "en": "Year 2: show the paper found in a pocket to a musician first, before anyone else."},
+      "spoiler": {"fr": "Donne à Lupe le papier pris au phare et fouille le manteau. Montre le papier « Rusty Anchor » à Glottis, au piano, avant de le montrer à quiconque.", "en": "Give Lupe the paper from the lighthouse and search the coat. Show the \"Rusty Anchor\" paper to Glottis at his piano before you show it to anyone."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "CHANT",
+      "tip": {"fr": "Année 2, un petit jeu de rythme. Si tu te trompes, il recommence et tu peux réessayer.", "en": "Year 2, a small rhythm game. If you get it wrong, it starts over and you can try again."},
+      "spoiler": {"fr": "Une fois leur ami libéré, retourne voir les abeilles. Laisse parler la meneuse, puis réponds avec le groupe.", "en": "Once their friend is free, go back to the bees. Let the leader speak, then answer with the group."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "TWO",
+      "tip": {"fr": "Automatique à la fin de la deuxième année, impossible à rater. C'est l'année qui compte le plus de succès à ne pas rater : garde une sauvegarde à part avant la fin.", "en": "Automatic at the end of the second year, you can't miss it. This year has the most missable achievements: keep a separate save before the end."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "HOW_LONG",
+      "tip": {"fr": "Année 3, au fond de l'eau : épuise les sujets de conversation avec la personne qui passe.", "en": "Year 3, at the bottom of the sea: go through every topic with the one who walks by."},
+      "spoiler": {"fr": "Parle à Chepito dès qu'il passe et demande-lui depuis combien de temps il est ici. Ne l'attrape qu'ensuite.", "en": "Talk to Chepito as soon as he walks past and ask how long he has been here. Only grab him afterwards."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "CRY",
+      "tip": {"fr": "Année 3, dans la pièce où tu te réveilles : sois un peu méchant avec ceux qui s'y trouvent.", "en": "Year 3, in the room where you wake up: be a bit mean to those who are there."},
+      "spoiler": {"fr": "Menace les petits anges en cage de tout dire à leurs parents s'ils te mordent.", "en": "Threaten the caged little angels: you will tell their parents if they bite you."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "EXPLAIN",
+      "missable": true,
+      "tip": {"fr": "Année 3, au bureau de l'île : épuise les explications avant de donner un objet.", "en": "Year 3, in the island office: go through all the explanations before you hand over an item."},
+      "spoiler": {"fr": "Dis à Meche que tu veux tout lui expliquer, avant de lui donner l'arme.", "en": "Tell Meche you want to explain, before you give her the gun."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "FIGURE_OUT",
+      "missable": true,
+      "tip": {"fr": "Année 3, au bureau de l'île : pose toutes les questions au patron avant de poursuivre ton plan.", "en": "Year 3, in the island office: ask the boss every question before you go on with your plan."},
+      "spoiler": {"fr": "Interroge Domino sur son trafic jusqu'au bout, avant de donner l'arme à Meche.", "en": "Ask Domino all about his racket, before you give Meche the gun."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "BARTERING",
+      "missable": true,
+      "tip": {"fr": "Année 3, avant tout échange d'objets : demande d'où vient l'outil qui t'intéresse.", "en": "Year 3, before any item swap: ask where the tool you want comes from."},
+      "spoiler": {"fr": "Parle à Chepito de sa perceuse, puis de ce qu'il a donné en échange, avant de lui laisser le marteau.", "en": "Ask Chepito about his drill, then what he traded for it, before you give him the hammer."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "FAIR_FIGHT",
+      "missable": true,
+      "tip": {"fr": "Année 3, le dernier affrontement : ne cherche pas tout de suite la bonne solution, attaque de face plusieurs fois.", "en": "Year 3, the last showdown: don't go for the right solution at once, attack head-on several times."},
+      "spoiler": {"fr": "Frappe Domino à la faux six à neuf fois, jusqu'à ce qu'il se moque de toi. Ensuite seulement, vise la pieuvre.", "en": "Hit Domino with your scythe six to nine times, until he mocks you. Only then go for the octopus."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "THREE",
+      "tip": {"fr": "Automatique à la fin de la troisième année, impossible à rater.", "en": "Automatic at the end of the third year, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "HAPPY_TRAILS",
+      "missable": true,
+      "tip": {"fr": "Année 4, au début : fais le tour de la gare et dis au revoir à tes connaissances avant de résoudre la moindre énigme.", "en": "Year 4, at the start: go round the station and say goodbye to the people you know before you solve any puzzle."},
+      "spoiler": {"fr": "Chepito tourne en rond dans la pièce du bas. Parle-lui avant d'utiliser le chiffon huilé dans le grille-pain.", "en": "Chepito walks in circles in the lower room. Talk to him before you use the oily rag in the toaster."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "COMMITMENT",
+      "missable": true,
+      "tip": {"fr": "Année 4, au début : juste après un départ, essaie de prendre le même chemin.", "en": "Year 4, at the start: right after someone leaves, try to take the same path."},
+      "spoiler": {"fr": "Suis Chepito dans le tunnel : Manny s'arrête de lui-même. À faire avant le chiffon huilé dans le grille-pain.", "en": "Follow Chepito into the tunnel: Manny stops by himself. Do it before the oily rag goes in the toaster."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "GETTING_OUT",
+      "tip": {"fr": "Année 4, au début : descends tout en bas des escaliers et fouille.", "en": "Year 4, at the start: go all the way down the stairs and look around."},
+      "spoiler": {"fr": "Ouvre le cercueil noir posé au pied du temple : Bruno est dedans.", "en": "Open the black coffin at the foot of the temple: Bruno is inside."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "MECHANICS",
+      "missable": true,
+      "tip": {"fr": "Année 4, au garage de la gare : demande à chacun qui il est.", "en": "Year 4, in the station garage: ask everyone who they are."},
+      "spoiler": {"fr": "Parle aux mécaniciens qui s'occupent de Glottis, avant d'utiliser le chiffon huilé dans le grille-pain.", "en": "Talk to the mechanics working on Glottis, before you use the oily rag in the toaster."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "REVISIT",
+      "tip": {"fr": "Année 4 : de retour dans une ville connue, remonte vers un endroit marquant de la deuxième année.", "en": "Year 4: back in a town you know, climb up to a place that mattered in the second year."},
+      "spoiler": {"fr": "Dès ton retour à Rubacava, monte en haut du phare où tu as vu Lola pour la dernière fois.", "en": "As soon as you are back in Rubacava, go to the top of the lighthouse where you last saw Lola."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "JOKE",
+      "missable": true,
+      "tip": {"fr": "Année 4, sur les quais : examine le véhicule avant de le rendre sûr.", "en": "Year 4, on the docks: look at the vehicle before you make it safe."},
+      "spoiler": {"fr": "Gèle la flaque à l'azote, avance jusqu'au flanc du bolide de Glottis et examine-le. Ne désamorce la bombe qu'ensuite.", "en": "Freeze the puddle with the nitrogen, walk to the side of the Bone Wagon and look at it. Only then defuse the bomb."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "RADIO",
+      "missable": true,
+      "tip": {"fr": "Année 4, dans la dernière cachette : touche à tout ce qui est sur la table avant de sortir.", "en": "Year 4, in the last hideout: touch everything on the table before you leave."},
+      "spoiler": {"fr": "Utilise la radio posée au centre de la pièce où tu retrouves Salvador.", "en": "Use the radio in the middle of the room where you meet Salvador again."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    },
+    {
+      "achievement": "FOUR",
+      "tip": {"fr": "Automatique à la fin de l'histoire, impossible à rater.", "en": "Automatic at the end of the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2015/01/30/grim-fandango-remastered-trophy-guide"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/grimfandangoremastered.aspx"}
+      ]
+    }
+  ]
+}

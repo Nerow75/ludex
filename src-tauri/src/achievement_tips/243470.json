@@ -1,0 +1,332 @@
+{
+  "appid": 243470,
+  "game": "Watch_Dogs",
+  "checked": "2027-01-02",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "WatchDogs_Ach_1",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_2",
+      "tip": {"fr": "Garde le profileur actif et pirate les passants : ils ajoutent des contrats sur ta carte, avec une icône de volant. Accepte-les au fil du jeu, il y en a exactement 40.", "en": "Keep the profiler on and hack passers-by: they add contracts to your map, with a steering wheel icon. Take them as you play, there are exactly 40."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/watch-dogs-mega-guide-collectibles-cheats-level-up-faster-skills-money-weapons"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_3",
+      "tip": {"fr": "Il y en a 15, avec une icône de poing, et tu les débloques en piratant les passants. Le chef doit être assommé, jamais tué : élimine d'abord ses gardes, puis finis par lui.", "en": "There are 15, with a fist icon, and you unlock them by hacking passers-by. The leader must be knocked out, never killed: take out the guards first, then finish with the leader."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/watch-dogs-mega-guide-collectibles-cheats-level-up-faster-skills-money-weapons"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_4",
+      "tip": {"fr": "Il y a cinq enquêtes : trafic d'êtres humains, trafic d'armes, téléphones jetables, codes QR et personnes disparues. Chacune a déjà son propre succès, celui-ci vient avec le dernier.", "en": "There are five investigations: human traffic, weapons trade, burner phones, QR codes and missing persons. Each already has its own achievement, this one comes with the last of them."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/watch-dogs-mega-guide-collectibles-cheats-level-up-faster-skills-money-weapons"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_5",
+      "tip": {"fr": "Il y en a 30, avec une icône d'œil. Elles apparaissent quand tu pirates les tours ctOS : commence par toutes les tours.", "en": "There are 30, with an eye icon. They appear when you hack ctOS Towers: start with all the towers."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/watch-dogs-mega-guide-collectibles-cheats-level-up-faster-skills-money-weapons"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_6",
+      "tip": {"fr": "Il y en a 18, et tu les débloques en piratant les passants. Les explosifs règlent la plupart des convois : fais-en provision avant.", "en": "There are 18, and you unlock them by hacking passers-by. Explosives deal with most convoys: stock up first."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/watch-dogs-mega-guide-collectibles-cheats-level-up-faster-skills-money-weapons"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_7",
+      "tip": {"fr": "Cherche le cercle bleu sur la carte et trouve le suspect avec le profileur. Reste caché et attends que le crime commence : si tu interviens trop tôt, c'est raté.", "en": "Look for the blue circle on the map and find the suspect with the profiler. Stay hidden and wait for the crime to start: if you step in too early, it fails."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/watch-dogs-mega-guide-collectibles-cheats-level-up-faster-skills-money-weapons"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_8",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_9",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_10",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_11",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_12",
+      "tip": {"fr": "Automatique à la fin de l'histoire, impossible à rater.", "en": "Automatic at the end of the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_13",
+      "tip": {"fr": "Il vient en jouant. Percute les voitures qui te poursuivent, ou pirate les pièges de la ville sur leur passage.", "en": "It comes as you play. Ram the cars chasing you, or hack the city's traps as they pass."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_14",
+      "tip": {"fr": "Après un délit, un témoin sort son téléphone. Cours vers lui sans arme en main et neutralise-le avant la fin de l'appel.", "en": "After a crime, a witness takes out a phone. Run up with no weapon in hand and take them down before the call ends."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_15",
+      "tip": {"fr": "Il vient tout seul : vise chaque ennemi avec le profileur avant d'attaquer.", "en": "It comes by itself: aim at each enemy with the profiler before you attack."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_16",
+      "tip": {"fr": "Gagner ou perdre n'a pas d'importance, il suffit de participer. Essaie les échecs, le jeu à boire, le poker, le bonneteau, puis une machine à sous.", "en": "Winning or losing doesn't matter, you only need to take part. Try chess, the drinking game, poker, the shell game, then a slot machine."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_17",
+      "tip": {"fr": "Débloque d'abord le Focus dans l'arbre de compétences. Attire des policiers, attends qu'ils soient quatre bien groupés, puis active-le et tire vite.", "en": "First unlock Focus in the skill tree. Draw some police, wait until four are close together, then activate it and shoot fast."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_18",
+      "tip": {"fr": "Il vient en jouant. Pour aller plus vite, commets un petit délit, laisse un témoin appeler, laisse-toi repérer, puis sème les voitures.", "en": "It comes as you play. To speed it up, commit a small crime, let a witness call, let yourself be spotted, then lose the cars."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_19",
+      "tip": {"fr": "C'est l'un des plus durs : des hélicoptères s'en mêlent. Fais monter la recherche jusqu'à 5 en affrontant les policiers qui arrivent, puis fuis.", "en": "This is one of the hardest: helicopters join in. Raise the wanted level to 5 by fighting the police that come, then flee."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_20",
+      "tip": {"fr": "Après l'appel d'un témoin, reste hors des cercles jaunes sur la carte jusqu'à ce que la police abandonne. Fabrique des Jam Coms (nom anglais) : ils retardent la recherche.", "en": "After a witness calls, stay out of the yellow circles on the map until the police give up. Craft Jam Coms: they delay the search."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_21",
+      "tip": {"fr": "Même principe que les contrôles simples, mais la recherche doit être au niveau 5 avant que le contrôle commence. Prépare plusieurs Jam Coms (nom anglais) pour sortir des cercles jaunes.", "en": "Same idea as the simple scans, but you must be at level 5 before the scan starts. Prepare several Jam Coms to get out of the yellow circles."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_22",
+      "tip": {"fr": "Les voitures garées comptent : marche dans une rue et tire dans un pneu de quinze véhicules différents.", "en": "Parked cars count: walk down a street and shoot one tire on fifteen different vehicles."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_23",
+      "tip": {"fr": "Débloque l'EEI dans l'arbre de compétences. Attire la police, pose ou lance l'engin là où les agents se regroupent, puis fais-le sauter.", "en": "Unlock the IED in the skill tree. Draw the police, place or throw it where officers gather, then set it off."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_24",
+      "tip": {"fr": "Dix cibles à pirater, chacune suivie d'une mallette à trouver dans un logement. Elles apparaissent quand tu pirates les tours ctOS. La 11e mission s'ouvre ensuite.", "en": "Ten targets to hack, each followed by a briefcase to find in a home. They appear as you hack ctOS Towers. Mission 11 then opens."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/watch-dogs-mega-guide-collectibles-cheats-level-up-faster-skills-money-weapons"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_25",
+      "tip": {"fr": "Analyse toutes les caisses d'armes, marquées par des cibles sur la carte. La dernière mission demande d'avancer dans l'histoire. C'est un gros combat : pars avec beaucoup d'explosifs.", "en": "Scan every weapon crate, marked by targets on the map. The last mission needs progress in the story. It is a big fight: bring plenty of explosives."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_26",
+      "tip": {"fr": "Ils sont marqués sur la carte. Avance dans l'histoire et pirate les tours ctOS si certains n'apparaissent pas encore.", "en": "They are marked on the map. Progress in the story and hack the ctOS Towers if some don't show yet."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_27",
+      "tip": {"fr": "Seize codes à trouver, puis une 17e mission. Pour chacun, prends le contrôle d'une caméra et cherche l'angle où les morceaux se rejoignent.", "en": "Sixteen codes to find, then a 17th mission. For each one, take over a camera and look for the angle where the pieces line up."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/watch-dogs-mega-guide-collectibles-cheats-level-up-faster-skills-money-weapons"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_28",
+      "tip": {"fr": "Analyse les six victimes, marquées par une loupe sur la carte. La 7e mission s'ouvre ensuite : interviens comme pour un crime ordinaire.", "en": "Scan the six victims, marked by a magnifying glass on the map. Mission 7 then opens: step in as for an ordinary crime."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/watch-dogs-mega-guide-collectibles-cheats-level-up-faster-skills-money-weapons"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_29",
+      "tip": {"fr": "Il y en a 100, tous affichés sur la carte. Fais-les quartier par quartier, en passant.", "en": "There are 100, all shown on the map. Do them district by district, as you pass by."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/watch-dogs-mega-guide-collectibles-cheats-level-up-faster-skills-money-weapons"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_30",
+      "tip": {"fr": "Il y a 23 morceaux. Pirate les passants qui écoutent de la musique, et ouvre l'application dès que tu entends une chanson : kiosques à journaux et boutiques en passent souvent.", "en": "There are 23 songs. Hack passers-by who are listening to music, and open the app as soon as you hear a song: newsstands and shops often play some."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_31",
+      "tip": {"fr": "Trois bars, marqués par une icône sur la carte. Chaque adversaire demande dix niveaux d'affilée, de plus en plus durs : entraîne-toi sur les premiers.", "en": "Three bars, marked by an icon on the map. Each opponent takes ten levels, harder and harder: practise on the first ones."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_32",
+      "tip": {"fr": "Téléphone, contrats en ligne, piratage. Une fois le piratage lancé, cache-toi derrière un obstacle et ne fais rien qui attire l'attention.", "en": "Phone, online contracts, hacking. Once the hack starts, hide behind something and do nothing that draws attention."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_33",
+      "tip": {"fr": "Comporte-toi comme un passant : pas d'arme, pas de conduite folle. Suis ta cible et garde-la dans ton profileur jusqu'au bout.", "en": "Act like a passer-by: no weapon, no crazy driving. Follow your target and keep them in your profiler until the end."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_34",
+      "tip": {"fr": "Choisis une session publique. Pas besoin de gagner, mais il faut franchir l'arrivée, sinon la course ne compte pas.", "en": "Choose a public session. You don't need to win, but you must cross the finish line, or the race doesn't count."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_35",
+      "tip": {"fr": "Il y en a 16. Pirate le premier boîtier, puis tous ceux qui apparaissent ensuite avant la fin du temps.", "en": "There are 16. Hack the first box, then all those that appear next before time runs out."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/watch-dogs-mega-guide-collectibles-cheats-level-up-faster-skills-money-weapons"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_36",
+      "tip": {"fr": "Il tombe en général en même temps que les dix filatures : reste discret et finis-en une sans que ta cible t'ait identifié.", "en": "It usually comes along with the ten tailings: stay discreet and finish one without your target profiling you."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_37",
+      "tip": {"fr": "Certaines compétences demandent aussi des activités précises : l'arbre les affiche. Fais les planques de gang et les activités annexes, tu auras l'expérience pour le reste.", "en": "Some skills also ask for specific activities: the tree shows them. Do the gang hideouts and side activities, and you will have the experience for the rest."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_38",
+      "tip": {"fr": "Laisse les intrusions en ligne activées et joue connecté. Tu ne peux pas voir qui te suit ni le compte : il viendra avec le temps.", "en": "Leave online invasions on and play while connected. You can't see who tails you or the count: it will come with time."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"}
+      ]
+    },
+    {
+      "achievement": "WatchDogs_Ach_39",
+      "tip": {"fr": "Il y en a 13, en rouge sur la carte. Pour entrer, il faut ouvrir la grille en piratant les appareils qui la commandent. Elles révèlent les activités autour : fais-les tôt.", "en": "There are 13, in red on the map. To get in, open the gate by hacking the devices that control it. They reveal the activities around: do them early."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2014/06/02/watch-dogs-trophy-guide"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2014/05/guide_watch_dogs_ps4_trophy_guide_and_road_map"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/watch-dogs-mega-guide-collectibles-cheats-level-up-faster-skills-money-weapons"}
+      ]
+    }
+  ]
+}

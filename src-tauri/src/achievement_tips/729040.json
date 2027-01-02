@@ -1,0 +1,423 @@
+{
+  "appid": 729040,
+  "game": "Borderlands Game of the Year Enhanced",
+  "checked": "2027-01-02",
+  "hidden": {
+    "Achievement_6": {"fr": "Les 12 jours de Pandore", "en": "12 Days of Pandora"},
+    "Achievement_7": {"fr": "Avis de recherche : Sledge", "en": "Wanted: Sledge"},
+    "Achievement_8": {"fr": "Avis de recherche : Krom", "en": "Wanted: Krom"},
+    "Achievement_9": {"fr": "Avis de recherche : Flynt", "en": "Wanted: Flynt"},
+    "Achievement_10": {"fr": "Ruche détruite", "en": "Destroyed the Hive"},
+    "Achievement_11": {"fr": "Destructeur détruit", "en": "Destroyed the Destroyer"},
+    "Achievement_36": {"fr": "L'union fait la force", "en": "United We Stand"},
+    "Achievement_39": {"fr": "En bateau !", "en": "You're on a boat!"},
+    "Achievement_53": {"fr": "La nuit ''Ned'' morts-vivants", "en": "Night of the Living Ned"},
+    "Achievement_54": {"fr": "Ned : mort ou mort-vivant", "en": "Ned's Undead, Baby, Ned's Undead"},
+    "Achievement_70": {"fr": "Chaque minute, un gogo s'éveille", "en": "Sucker born every minute"},
+    "Achievement_78": {"fr": "Figur-Trap", "en": "Bobble-trap"},
+    "Achievement_79": {"fr": "C'est trop réaliste !", "en": "It's so realistic!"},
+    "Achievement_80": {"fr": "Quelle fiesta !", "en": "What a party!"}
+  },
+  "tips": [
+    {
+      "achievement": "Achievement_1",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_2",
+      "tip": {"fr": "Il faut aussi toutes les quêtes annexes : tableau de Fyrestone, Dr Zed, T.K. Baha, Scooter. Repasse plus tard dans la zone, de nouvelles missions s'y ajoutent en cours de jeu.", "en": "You also need every side quest: the Fyrestone board, Dr Zed, T.K. Baha, Scooter. Come back to the area later, new missions appear during the game."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_3",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_4",
+      "tip": {"fr": "La zone est immense : New Haven, Rust Commons ouest et est, et les lieux autour. Vide les tableaux de missions et n'oublie pas les sauvetages de Claptrap.", "en": "The area is huge: New Haven, Rust Commons West and East, and the places around. Empty the mission boards and don't forget the Claptrap rescues."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_5",
+      "tip": {"fr": "Blesse un petit ennemi, un skag du début par exemple, puis achève-le en lui sautant sur la tête. Plus ton niveau dépasse le sien, plus c'est facile.", "en": "Wound a small enemy, an early skag for example, then finish it by jumping on its head. The higher your level above its own, the easier it is."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_6",
+      "tip": {"fr": "Ouvre la liste des défis, à côté de tes missions : elle montre tout ce qu'il faut pour celui-ci.", "en": "Open the challenge list, next to your missions: it shows everything you need for this one."},
+      "spoiler": {"fr": "Douze types de victoires, du fusil d'assaut (12) jusqu'aux dernières lignes. L'ordre est libre.", "en": "Twelve kinds of kills, from the assault rifle (12) down to the last lines. Any order works."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_7",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "spoiler": {"fr": "Garde tes distances, son fusil à pompe fait très mal de près. Casse d'abord son bouclier.", "en": "Keep your distance, his shotgun hurts a lot up close. Break his shield first."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_8",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "spoiler": {"fr": "Il tire depuis une tourelle : un fusil de précision, de loin, règle le problème.", "en": "He shoots from a turret: a sniper rifle, from afar, solves the problem."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_9",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "spoiler": {"fr": "Élimine d'abord ses gardes, puis lui. Méfie-toi de son arme, qui tire une volée de roquettes : reste loin et bouge. Le feu marche bien.", "en": "Take out his guards first, then him. Beware of his weapon, which fires a volley of rockets: stay far and keep moving. Fire works well."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_10",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "spoiler": {"fr": "Vise les yeux du monstre, pas seulement les Rakk qui en sortent.", "en": "Aim at the monster's eyes, not only at the Rakk that come out of it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_11",
+      "tip": {"fr": "Automatique à la fin de l'histoire, impossible à rater.", "en": "Automatic at the end of the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_12",
+      "tip": {"fr": "La boucle est au sud-ouest des Dahl Headlands. Il faut la finir en moins de 31 secondes : recommence jusqu'au succès.", "en": "The loop is in the south-west of the Dahl Headlands. You must finish it in under 31 seconds: retry until it unlocks."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_13",
+      "tip": {"fr": "La mission « Shock Crystal Harvest » (nom anglais), au tableau de Fyrestone, en donne un. Ouvre ensuite l'inventaire et équipe-le.", "en": "The mission \"Shock Crystal Harvest\", from the Fyrestone board, gives you one. Then open your inventory and equip it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_14",
+      "tip": {"fr": "Il vient en jouant. Les missions, les défis et les ennemis de ton niveau donnent le plus d'expérience.", "en": "It comes as you play. Missions, challenges and enemies of your level give the most experience."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_15",
+      "tip": {"fr": "Il vient en jouant. Les missions, les défis et les ennemis de ton niveau donnent le plus d'expérience.", "en": "It comes as you play. Missions, challenges and enemies of your level give the most experience."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_16",
+      "tip": {"fr": "Il vient en jouant. Les missions, les défis et les ennemis de ton niveau donnent le plus d'expérience.", "en": "It comes as you play. Missions, challenges and enemies of your level give the most experience."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_17",
+      "tip": {"fr": "Il vient en jouant. Les missions, les défis et les ennemis de ton niveau donnent le plus d'expérience.", "en": "It comes as you play. Missions, challenges and enemies of your level give the most experience."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_18",
+      "tip": {"fr": "Il vient en jouant. Les missions, les défis et les ennemis de ton niveau donnent le plus d'expérience.", "en": "It comes as you play. Missions, challenges and enemies of your level give the most experience."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_19",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_20",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_21",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_22",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_23",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_24",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_25",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_26",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_27",
+      "tip": {"fr": "Il demande beaucoup d'expérience. Fais toutes les missions, celles des extensions comprises, et affronte des ennemis de ton niveau.", "en": "It takes a lot of experience. Do every mission, including those of the add-ons, and keep fighting enemies of your level."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_28",
+      "tip": {"fr": "Dès que la première borne de véhicules marche, près de Fyrestone, prends-en un et roule sur les petits ennemis. Les plus faibles meurent d'un coup.", "en": "As soon as the first vehicle station works, near Fyrestone, take one and run over small enemies. The weakest die in one hit."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_29",
+      "tip": {"fr": "Le plus simple est la mission « Get the Flock Outta Here » (nom anglais), dans les Arid Badlands. Laisse-les se regrouper et foncer sur toi, puis tire dans le tas.", "en": "The easiest is the mission \"Get the Flock Outta Here\", in the Arid Badlands. Let them gather and dive at you, then shoot into the group."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_30",
+      "tip": {"fr": "Le total se cumule : vends toutes les armes que tu n'utilises pas. Celles de haut niveau rapportent beaucoup en fin de jeu.", "en": "The total adds up: sell every gun you don't use. High-level ones bring a lot late in the game."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_31",
+      "tip": {"fr": "Vends tes armes en trop aux distributeurs dès le début. Le total se cumule, pas besoin de tout vendre d'un coup.", "en": "Sell your spare guns at vending machines from the start. The total adds up, no need to sell them all at once."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_32",
+      "tip": {"fr": "Il faut un deuxième joueur, en ligne ou en écran partagé. La première arène est dans les Arid Badlands, près de Fyrestone. Mettez-vous d'accord sur le gagnant.", "en": "You need a second player, online or in split screen. The first arena is in the Arid Badlands, near Fyrestone. Agree on who wins."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_33",
+      "tip": {"fr": "Donne un coup de mêlée à un autre joueur pour le défier, il répond de la même façon. Ça marche en écran partagé avec une seconde manette.", "en": "Hit another player with a melee attack to challenge them, and they answer the same way. It works in split screen with a second controller."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_34",
+      "tip": {"fr": "En écran partagé, laisse l'autre joueur tomber, puis cours vers lui et maintiens la touche pour le relever.", "en": "In split screen, let the other player go down, then run to them and hold the key to revive them."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_35",
+      "tip": {"fr": "L'écran partagé compte autant que le jeu en ligne. Commencez une partie ensemble et rendez quinze missions.", "en": "Split screen counts just like online play. Start a game together and turn in fifteen missions."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_36",
+      "tip": {"fr": "Il se fait en coop, en ligne ou en écran partagé, pendant l'histoire.", "en": "You get it in co-op, online or in split screen, during the story."},
+      "spoiler": {"fr": "Un seul de ces boss suffit. Le premier sur ta route est Sledge.", "en": "A single one of these bosses is enough. The first on your way is Sledge."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_38",
+      "tip": {"fr": "Garde toujours le même type d'arme en main quand tu tues : l'expertise monte avec l'usage. Il vient tout seul.", "en": "Always hold the same type of weapon when you kill: proficiency rises with use. It comes by itself."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_39",
+      "tip": {"fr": "Il se cache dans un coin de Treacher's Landing. Regarde bien la carte de cette zone.", "en": "It hides in a corner of Treacher's Landing. Look closely at the map of that area."},
+      "spoiler": {"fr": "Au sud de la zone, un petit bateau est amarré à un ponton. Saute dessus.", "en": "In the south of the area, a small boat is docked at a pier. Jump on it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_40",
+      "tip": {"fr": "Même duel, mais l'autre joueur ne fait rien. En écran partagé, laisse la seconde manette posée : tu prends celui-ci et l'autre succès de duel d'un coup.", "en": "Same duel, but the other player does nothing. In split screen, leave the second controller alone: you get this one and the other duel achievement together."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_41",
+      "tip": {"fr": "Repère le symbole vert de danger biologique sur l'arme dans ton inventaire, puis sers-t'en sur des ennemis faibles.", "en": "Look for the green biohazard symbol on the weapon in your inventory, then use it on weak enemies."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_42",
+      "tip": {"fr": "Repère le symbole d'éclair bleu sur l'arme. Elle est très forte contre les ennemis à bouclier.", "en": "Look for the blue lightning symbol on the weapon. It is very strong against enemies with shields."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_43",
+      "tip": {"fr": "Repère le symbole de flamme rouge sur l'arme dans ton inventaire, puis sers-t'en sur des ennemis faibles.", "en": "Look for the red flame symbol on the weapon in your inventory, then use it on weak enemies."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_44",
+      "tip": {"fr": "Repère le symbole jaune sur l'arme dans ton inventaire, puis sers-t'en sur des ennemis faibles.", "en": "Look for the yellow symbol on the weapon in your inventory, then use it on weak enemies."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_45",
+      "tip": {"fr": "Des ennemis en lâchent parfois. Regarde ton inventaire, sous le bouclier et les grenades, et équipe le premier que tu trouves.", "en": "Enemies sometimes drop them. Check your inventory, below the shield and the grenades, and equip the first one you find."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_46",
+      "missable": true,
+      "tip": {"fr": "Il y a dix Claptrap en panne dans le jeu de base : tu les entends se plaindre. Trouve le kit de réparation tout près, puis utilise l'extension de sac sans la vendre ni la jeter. Fais-les tous dans la première partie.", "en": "There are ten broken Claptraps in the base game: you hear them complain. Find the repair kit nearby, then use the backpack upgrade without selling or dropping it. Do them all in the first playthrough."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_47",
+      "tip": {"fr": "La compétence s'ouvre au niveau 5. Crée le personnage à part si tu joues une autre classe, puis active-la à côté d'un ennemi faible.", "en": "The skill opens at level 5. Create the character on the side if you play another class, then activate it next to a weak enemy."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_48",
+      "tip": {"fr": "La compétence s'ouvre au niveau 5. Crée le personnage à part si tu joues une autre classe, puis utilise-la sur les ennemis faibles du début.", "en": "The skill opens at level 5. Create the character on the side if you play another class, then use it on the weak enemies of the beginning."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_49",
+      "tip": {"fr": "La compétence s'ouvre au niveau 5. Crée le personnage à part si tu joues une autre classe, puis utilise-la sur les ennemis faibles du début.", "en": "The skill opens at level 5. Create the character on the side if you play another class, then use it on the weak enemies of the beginning."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Achievement_50",
+      "tip": {"fr": "La compétence s'ouvre au niveau 5. Crée le personnage à part si tu joues une autre classe, puis utilise-la sur les ennemis faibles du début.", "en": "The skill opens at level 5. Create the character on the side if you play another class, then use it on the weak enemies of the beginning."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/borderlands-goty/"},
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/11/20/borderlands-trophy-guide"}
+      ]
+    }
+  ]
+}

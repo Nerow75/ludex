@@ -1,0 +1,105 @@
+{
+  "appid": 209000,
+  "game": "Batman: Arkham Origins",
+  "checked": "2027-01-02",
+  "hidden": {
+    "Achievement_1": {"fr": "Ville d'assassins", "en": "City of Assassins"},
+    "Achievement_2": {"fr": "Un œil ouvert", "en": "One eye open"},
+    "Achievement_3": {"fr": "Pas quelqu'un d'important", "en": "Nobody that matters"},
+    "Achievement_4": {"fr": "Au bal masqué", "en": "Everyone wears masks"},
+    "Achievement_5": {"fr": "Un seul credo", "en": "One Rule"},
+    "Achievement_6": {"fr": "Tôt ou tard", "en": "Perhaps sooner, Perhaps later"}
+  },
+  "tips": [
+    {
+      "achievement": "Achievement_2",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/11/04/batman-arkham-origins-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Batman-Arkham-Origins/Deathstroke-Boss-Fight.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_4",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/11/04/batman-arkham-origins-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Batman-Arkham-Origins/Finding-BlackMask.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_5",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/11/04/batman-arkham-origins-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Batman-Arkham-Origins/Bane-Boss-Fight-2.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_6",
+      "tip": {"fr": "Automatique à la fin de l'histoire, impossible à rater.", "en": "Automatic at the end of the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/11/04/batman-arkham-origins-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Batman-Arkham-Origins/Find-the-Joker.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_11",
+      "tip": {"fr": "La première arrive vite : en sortant du bateau du Pingouin, parle au partisan d'Anarky qui t'attend. Fonce au lieu indiqué, bats le groupe et désamorce la bombe avant la fin du temps. Il y en a trois avant de l'affronter.", "en": "The first one comes early: as you leave Penguin's ship, talk to the Anarky follower waiting for you. Rush to the place shown, beat the group and defuse the bomb in time. There are three before you face him."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/11/04/batman-arkham-origins-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Batman-Arkham-Origins/Lacey-Towers.htm"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/batman-arkham-origins-mega-guide-enigma-locations-anarky-tags-side-missions-crash-fix"}
+      ]
+    },
+    {
+      "achievement": "Achievement_12",
+      "tip": {"fr": "L'histoire t'en donne la plus grande partie. Les autres ont leur propre mission annexe : suis les traques sur ta carte.", "en": "The story gives you most of them. The others have their own side mission: follow the Most Wanted entries on your map."},
+      "spoiler": {"fr": "Les deux qui manquent à la fin de l'histoire sont Deadshot et Shiva.", "en": "The two left at the end of the story are Deadshot and Shiva."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/11/04/batman-arkham-origins-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/batman-arkham-origins-mega-guide-enigma-locations-anarky-tags-side-missions-crash-fix"}
+      ]
+    },
+    {
+      "achievement": "Achievement_18",
+      "tip": {"fr": "Les premières scènes viennent avec l'histoire, les autres avec la radio de la police. Passe en mode détective et analyse chaque indice, en remontant la scène dans le temps.", "en": "The first scenes come with the story, the others with the police radio. Switch to detective mode and scan each clue, rewinding the scene."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/11/04/batman-arkham-origins-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Batman-Arkham-Origins/Lacey-Towers.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_31",
+      "tip": {"fr": "Contre chacune de ses attaques dès que le signal bleu apparaît, y compris quand il envoie une bonbonne de gaz. Une erreur ? Mets en pause et recommence le combat.", "en": "Counter each of his attacks as soon as the blue signal appears, including when he sends a gas tank. Made a mistake? Pause and restart the fight."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/11/04/batman-arkham-origins-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Batman-Arkham-Origins/Deathstroke-Boss-Fight.htm"}
+      ]
+    },
+    {
+      "achievement": "Achievement_34",
+      "tip": {"fr": "Douze cartes de prédateur et douze cartes de combat, trois médailles à gagner sur chacune. Elles se débloquent pendant l'histoire.", "en": "Twelve predator maps and twelve combat maps, with three medals to win on each. They unlock during the story."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/11/04/batman-arkham-origins-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/batman-arkham-origins-mega-guide-enigma-locations-anarky-tags-side-missions-crash-fix"}
+      ]
+    },
+    {
+      "achievement": "Achievement_36",
+      "tip": {"fr": "Il y en a 24 en ville et 20 suffisent. Passe en mode détective devant chaque symbole peint sur un mur et analyse-le.", "en": "There are 24 in the city and 20 are enough. Switch to detective mode in front of each symbol painted on a wall and scan it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/11/04/batman-arkham-origins-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/batman-arkham-origins-mega-guide-enigma-locations-anarky-tags-side-missions-crash-fix"}
+      ]
+    },
+    {
+      "achievement": "Achievement_37",
+      "tip": {"fr": "Il y en a plusieurs sortes, chacune avec sa propre mission annexe : Anarky et ses trois bombes, Deadshot, Shiva... Certaines ne s'ouvrent qu'en avançant dans l'histoire.", "en": "There are several kinds, each with its own side mission: Anarky and his three bombs, Deadshot, Shiva... Some only open as you progress in the story."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/11/04/batman-arkham-origins-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/batman-arkham-origins-mega-guide-enigma-locations-anarky-tags-side-missions-crash-fix"}
+      ]
+    }
+  ]
+}
