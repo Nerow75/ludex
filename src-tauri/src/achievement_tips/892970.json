@@ -1,7 +1,7 @@
 {
   "appid": 892970,
   "game": "Valheim",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "Arrived": {"fr": "Me voilà !", "en": "I Have Arrived!"},
     "FirstDeath": {"fr": "La première, mais pas la dernière", "en": "The First of Many"},
@@ -44,6 +44,14 @@
       "sources": [
         {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"},
         {"name": "AllThings.How", "url": "https://allthings.how/valheim-1-0-achievements-and-how-to-get-all-53-of-them/"}
+      ]
+    },
+    {
+      "achievement": "AllBosses",
+      "tip": {"fr": "Il y a huit boss. Seules les victoires obtenues depuis la version 1.0 comptent.", "en": "There are eight bosses. Only kills made since version 1.0 count."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-1-0-achievements-and-how-to-get-all-53-of-them/"},
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"}
       ]
     },
     {
@@ -115,6 +123,14 @@
       ]
     },
     {
+      "achievement": "KillAllCreaturesHard",
+      "tip": {"fr": "La liste est la même que pour The Hunter, mais chaque créature doit mourir en difficile. Commence en difficile pour ne pas tout refaire.", "en": "The list is the same as for The Hunter, but each creature has to die on hard. Start on hard so you do not do it all twice."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-1-0-achievements-and-how-to-get-all-53-of-them/"},
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"}
+      ]
+    },
+    {
       "achievement": "BuildHouse",
       "tip": {"fr": "Il faut un vrai abri : un sol, des murs et un toit qui te couvrent.", "en": "It has to be a real shelter: a floor, walls and a roof that cover you."},
       "sources": [
@@ -136,6 +152,22 @@
       "sources": [
         {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"},
         {"name": "AllThings.How", "url": "https://allthings.how/valheim-1-0-achievements-and-how-to-get-all-53-of-them/"}
+      ]
+    },
+    {
+      "achievement": "AllBossesNormal",
+      "tip": {"fr": "Joue directement en difficile : ces victoires comptent aussi pour ce succès.", "en": "Play on hard right away: those kills count for this one too."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-1-0-achievements-and-how-to-get-all-53-of-them/"},
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"}
+      ]
+    },
+    {
+      "achievement": "AllBossesHard",
+      "tip": {"fr": "Règle le monde en difficile avant le premier boss. Les victoires d'avant la version 1.0 ne comptent pas.", "en": "Set the world to hard before the first boss. Kills made before version 1.0 do not count."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-1-0-achievements-and-how-to-get-all-53-of-them/"},
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"}
       ]
     },
     {

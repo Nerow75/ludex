@@ -1,7 +1,7 @@
 {
   "appid": 1462040,
-  "game": "Final Fantasy VII Remake",
-  "checked": "2026-12-27",
+  "game": "FINAL FANTASY VII REMAKE INTERGRADE",
+  "checked": "2027-01-01",
   "hidden": {
     "ACH_01": {"fr": "Une entrée en matière explosive", "en": "Onetime Gig"},
     "ACH_02": {"fr": "Échappée dans les flammes", "en": "Escape Artist"},
@@ -46,6 +46,39 @@
       ]
     },
     {
+      "achievement": "ACH_30",
+      "tip": {"fr": "Chapitre 6 : après avoir éteint les lampes, ne prends pas tout de suite le monte-charge. Explore la zone d'à côté, près des ventilateurs, et gagne le combat chronométré.", "en": "Chapter 6: once the lamps are off, do not take the lift right away. Explore the area next to it, near the fans, and win the timed fight."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9636-final-fantasy-vii-remake-trophy-guide-how-to-earn-the-platinum-trophy"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/final-fantasy-7-remake-intergrade-guide-chapter-6-collectibles"}
+      ]
+    },
+    {
+      "achievement": "ACH_31",
+      "tip": {"fr": "Chapitre 7 : après les interrupteurs à actionner en même temps, une seconde porte est facultative. Il faut réussir l'exercice quatre fois de suite.", "en": "Chapter 7: after the switches you press together, a second door is optional. You have to do the exercise four times in a row."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9636-final-fantasy-vii-remake-trophy-guide-how-to-earn-the-platinum-trophy"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/final-fantasy-7-remake-intergrade-guide-chapter-7-collectibles"}
+      ]
+    },
+    {
+      "achievement": "ACH_32",
+      "tip": {"fr": "Chapitre 8 : termine les quêtes des enfants du secteur 5 pour jouer, puis vise 30 000 points.", "en": "Chapter 8: finish the quests of the Sector 5 children to play, then aim for 30,000 points."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9636-final-fantasy-vii-remake-trophy-guide-how-to-earn-the-platinum-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/196586/article/final-fantasy-7-remake-all-side-quests-completion-guide-rewards-list-chapters-1-9/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/final-fantasy-7-remake-intergrade-guide-chapter-8-collectibles"}
+      ]
+    },
+    {
+      "achievement": "ACH_34",
+      "tip": {"fr": "Parle à Chadley : son cinquième rapport de combat te fait affronter Shiva dans le simulateur.", "en": "Talk to Chadley: his fifth battle report has you fight Shiva in the simulator."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9636-final-fantasy-vii-remake-trophy-guide-how-to-earn-the-platinum-trophy"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-unlock-every-summon-in-final-fantasy-7-remake/"}
+      ]
+    },
+    {
       "achievement": "ACH_35",
       "tip": {"fr": "Au chapitre 9, à la salle de sport du Wall Market. Il y a plusieurs niveaux à enchaîner.", "en": "In chapter 9, at the Wall Market gym. There are several levels to clear."},
       "sources": [
@@ -68,6 +101,31 @@
       "sources": [
         {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9636-final-fantasy-vii-remake-trophy-guide-how-to-earn-the-platinum-trophy"},
         {"name": "VGKami", "url": "https://vgkami.com/final-fantasy-vii-remake-dressed-to-the-nines-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_40",
+      "tip": {"fr": "Le mode difficile n'ouvre qu'au chapitre 14, au même endroit que le mode normal.", "en": "Hard only opens in Chapter 14, at the same place as the normal one."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9652-final-fantasy-vii-remake-mini-games-tips-for-darts-squats-pull-ups-bike-riding-and-more"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/final-fantasy-7-remake-intergrade-guide-chapter-14-collectibles"}
+      ]
+    },
+    {
+      "achievement": "ACH_41",
+      "tip": {"fr": "Chapitre 14, à la salle de sport de Wall Market. Garde un rythme calme et régulier au début : la vitesse monte toute seule.", "en": "Chapter 14, at the Wall Market gym. Keep a calm, steady rhythm at first: the speed builds up on its own."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9652-final-fantasy-vii-remake-mini-games-tips-for-darts-squats-pull-ups-bike-riding-and-more"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/196586/article/final-fantasy-7-remake-all-side-quests-completion-guide-rewards-list-chapters-1-9/"}
+      ]
+    },
+    {
+      "achievement": "ACH_42",
+      "tip": {"fr": "Il se gagne au chapitre 14, grâce aux quêtes annexes.", "en": "You earn it in Chapter 14, through side quests."},
+      "spoiler": {"fr": "Termine les quêtes liées à l'Ange gardien, dont celle des trésors cachés de Corneo. Une lettre apparaît ensuite par terre, sur un chemin : ramasse-la avant de quitter le chapitre.", "en": "Finish the quests linked to the Angel of the Slums, including the one about Corneo's hidden treasures. A letter then appears on the ground, on a path: pick it up before you leave the chapter."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9636-final-fantasy-vii-remake-trophy-guide-how-to-earn-the-platinum-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/197387/article/final-fantasy-7-remake-how-to-get-a-secret-elemental-materia/"}
       ]
     },
     {
@@ -98,6 +156,39 @@
       ]
     },
     {
+      "achievement": "ACH_46",
+      "tip": {"fr": "Finis d'abord l'histoire : en rejouant des chapitres, tu gagnes deux fois plus d'expérience.", "en": "Finish the story first: when you replay chapters, you earn twice the experience."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9636-final-fantasy-vii-remake-trophy-guide-how-to-earn-the-platinum-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/197087/article/final-fantasy-7-remake-how-to-earn-ap-xp-gil-fast-max-farming-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_47",
+      "tip": {"fr": "Affronte l'énorme chocobo du simulateur de Chadley. Avec Tifa, renforce ses techniques avant le Choc, puis enchaîne-les dès qu'il y est.", "en": "Fight Fat Chocobo in Chadley's simulator. With Tifa, power up her moves before the stagger, then chain them as soon as it starts."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9641-final-fantasy-vii-remake-how-to-increase-stagger-bonus-to-200-and-300"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/increase-stagger-damage-bonus-to-200-and-300-final-fantasy-7-remake/"}
+      ]
+    },
+    {
+      "achievement": "ACH_48",
+      "tip": {"fr": "Il y a vingt rapports. Le plus long demande de monter au maximum toutes les matérias de magie : garde-le pour après l'histoire, quand les points de compétence sont triplés.", "en": "There are twenty reports. The longest one needs every magic materia at its maximum: save it for after the story, when ability points are tripled."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9636-final-fantasy-vii-remake-trophy-guide-how-to-earn-the-platinum-trophy"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/all-battle-intel-reports-and-rewards-final-fantasy-7-remake/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/197087/article/final-fantasy-7-remake-how-to-earn-ap-xp-gil-fast-max-farming-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_49",
+      "tip": {"fr": "Chaque arme apprend une compétence : garde l'arme équipée, sers-toi de sa compétence et remplis sa condition de bonus.", "en": "Each weapon teaches an ability: keep the weapon equipped, use its ability and meet its bonus condition."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9636-final-fantasy-vii-remake-trophy-guide-how-to-earn-the-platinum-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/196976/article/final-fantasy-7-remake-how-to-complete-all-weapon-proficiency-challenges-battle-intel-report-17-guide/"}
+      ]
+    },
+    {
       "achievement": "ACH_50",
       "tip": {"fr": "Il y en a quatre. Équipe la matéria qui apprend les techniques ennemies et laisse l'ennemi te toucher avec l'attaque voulue.", "en": "There are four. Equip the Enemy Skill materia and let the enemy hit you with the attack you want."},
       "sources": [
@@ -121,6 +212,23 @@
       "sources": [
         {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9636-final-fantasy-vii-remake-trophy-guide-how-to-earn-the-platinum-trophy"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/197277/article/final-fantasy-7-remake-how-to-beat-the-ultimate-weapon-secret-boss-top-secret-challenge-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_53",
+      "tip": {"fr": "Les objets sont interdits et les bancs ne rendent pas les PM : donne une matéria de soin à toute l'équipe et économise ta magie.", "en": "Items are banned and benches do not restore MP: give everyone a healing materia and save your magic."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-7-remake-hard-mode-guide-help-tips-and-essential-advice-for-beating-hard-mode"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/197082/article/final-fantasy-7-remake-the-best-hard-mode-loadouts-for-every-character-essential-weapons-materia/"}
+      ]
+    },
+    {
+      "achievement": "ACH_57",
+      "tip": {"fr": "Il y en a six, tous dans le secteur 7. Quand une petite chanson se fait entendre, tu es tout près.", "en": "There are six, all in Sector 7. When you hear a little jingle, you are very close."},
+      "spoiler": {"fr": "Un est accroché à un ballon, un autre est tenu par un chat rue Culvert, et un autre se cache sous une affiche du panneau municipal. Le dernier est au fond de l'ancienne usine.", "en": "One hangs from a balloon, another is held by a cat on Culvert Street, and another hides under a poster on the town board. The last one is deep in the old factory."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11270-ff7-remake-intergrade-happy-turtle-flyers-flyer-locations-for-the-ad-campaign-quest"},
+        {"name": "VGKami", "url": "https://vgkami.com/ff7-remake-intergrade-happy-turtle-flyer-locations-maps/"}
       ]
     }
   ]

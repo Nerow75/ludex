@@ -5,6 +5,14 @@
   "hidden": {},
   "tips": [
     {
+      "achievement": "Achievement_1_Id",
+      "tip": {"fr": "Automatique : il tombe à la fin du sixième et dernier chapitre.", "en": "Automatic: it unlocks at the end of the sixth and last chapter."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/lego-batman-legacy-of-the-dark-knight-achievement-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/lego-batman-legacy-of-the-dark-knight-all-missions-and-chapters"}
+      ]
+    },
+    {
       "achievement": "Achievement_4_Id",
       "tip": {"fr": "Les missions en donnent une bonne partie, mais pas tout : il faut aussi retrouver les animaux du zoo, suivre les avis de recherche, résoudre les énigmes de Gotham et acheter les autres à la boutique.", "en": "Missions give a good part of them, but not all: you also need to find the zoo animals, follow the wanted posters, solve Gotham's puzzles and buy the rest at the shop."},
       "sources": [
@@ -85,6 +93,32 @@
         {"name": "GamingProMax", "url": "https://gamingpromax.com/lego-batman-legacy-of-the-dark-knight-batcave-guide/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/lego-batman-4-legacy-of-the-dark-knight-guide-best-weapon-upgrades"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-waynetech-cache-in-lego-batman-legacy-of-the-dark-knight/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_19_Id",
+      "tip": {"fr": "Automatique : il tombe après la mission « Infiltration », la dernière du prologue.", "en": "Automatic: it unlocks after the Infiltration mission, the last one of the prologue."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/lego-batman-legacy-of-the-dark-knight-achievement-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/lego-batman-legacy-of-the-dark-knight-all-missions-and-chapters"}
+      ]
+    },
+    {
+      "achievement": "Achievement_20_Id",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you cannot miss it."},
+      "spoiler": {"fr": "Il tombe après la mission du gang de Red Hood.", "en": "It unlocks after the Red Hood Gang mission."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/lego-batman-legacy-of-the-dark-knight-achievement-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/lego-batman-legacy-of-the-dark-knight-all-missions-and-chapters"}
+      ]
+    },
+    {
+      "achievement": "Achievement_21_Id",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you cannot miss it."},
+      "spoiler": {"fr": "Il tombe après la mission du Joker.", "en": "It unlocks after the Joker mission."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/lego-batman-legacy-of-the-dark-knight-achievement-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/lego-batman-legacy-of-the-dark-knight-all-missions-and-chapters"}
       ]
     },
     {

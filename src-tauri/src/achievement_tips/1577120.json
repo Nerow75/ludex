@@ -1,7 +1,7 @@
 {
   "appid": 1577120,
   "game": "The Quarry",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "FINALGIRL": {"fr": "La dernière survivante", "en": "The Final Girl"},
     "NICKOFTIME": {"fr": "Je connais le chemin !", "en": "Nick of Time"},
@@ -19,11 +19,51 @@
   },
   "tips": [
     {
+      "achievement": "ROUGHNIGHT",
+      "tip": {"fr": "Fouille avant de fuir, et réfléchis avant de tirer : plusieurs choix des premiers chapitres décident de la fin.", "en": "Search before you flee, and think before you shoot: several choices in the early chapters decide the ending."},
+      "spoiler": {"fr": "Chapitre 1 : force la porte de la cabane. Chapitre 4 : fouille le sac avant d'ouvrir la trappe. Chapitre 6 : tire sur Nick, sinon il tue Abigail. Chapitre 8 : empêche Laura d'abattre Nick, puis ouvre la cage avec les disjoncteurs 1 et 2, puis 2 et 3.", "en": "Chapter 1: break into the cabin. Chapter 4: search the bag before opening the trapdoor. Chapter 6: shoot Nick, or he kills Abigail. Chapter 8: stop Laura from shooting Nick, then open the cage with breakers 1 and 2, then 2 and 3."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/the-quarry-how-to-get-everyone-to-survive-rough-night-trophy-guide"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/save-emma-the-quarry/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/save-nick-the-quarry/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/save-jacob-the-quarry/"}
+      ]
+    },
+    {
+      "achievement": "HACKETTMASSACRE",
+      "tip": {"fr": "Seuls les neuf personnages que tu joues comptent. Il suffit de prendre les mauvaises décisions et de rater les actions au bon moment.", "en": "Only the nine characters you play count. Just make the wrong decisions and miss prompts at the right moment."},
+      "spoiler": {"fr": "Chapitre 4 : ouvre la trappe avant de fouiller le sac, Emma meurt. Chapitre 6 : ne tire pas sur Nick, Abigail meurt. Chapitre 8 : n'arrête pas Laura devant la cage, Nick meurt.", "en": "Chapter 4: open the trapdoor before searching the bag, Emma dies. Chapter 6: do not shoot Nick, Abigail dies. Chapter 8: do not stop Laura at the cage, Nick dies."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/the-quarry-how-to-get-everyone-to-die-hacketts-quarry-massacre-trophy-guide"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/save-emma-the-quarry/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/save-nick-the-quarry/"}
+      ]
+    },
+    {
+      "achievement": "FINALGIRL",
+      "tip": {"fr": "Il se prépare dès le premier chapitre : explore bien et garde ce que tu trouves.", "en": "It is set up from the first chapter: explore well and keep what you find."},
+      "spoiler": {"fr": "Chapitre 1 : entre dans la cabane et garde la peluche. Au chapitre 10, dans la cuisine, elle sert à enfermer la bête dans le congélateur. Entre-temps, laisse mourir tous les autres.", "en": "Chapter 1: get into the cabin and keep the stuffed animal. In Chapter 10, in the kitchen, it lets you lock the beast in the freezer. Until then, let everyone else die."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/the-quarry-the-final-girl-trophy-/-achievement-guide-only-kaitlyn-lives"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/318116/article/the-quarry-can-kaitlyn-survive-without-the-stuffed-animal/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/save-kaitlyn-the-quarry/"}
+      ]
+    },
+    {
       "achievement": "NICKOFTIME",
       "tip": {"fr": "Tout se joue à la fin du chapitre 3 : choisis chaque raccourci proposé et ne rate aucune action.", "en": "It is decided at the end of Chapter 3: take every shortcut you are offered and do not miss any prompt."},
       "sources": [
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-quarry-trophy-guide-how-to-get-platinum/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/the-quarry-nick-of-time-trophy-/-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "WHITEWOLF",
+      "tip": {"fr": "Il se joue tout à la fin, mais il dépend de choix faits aux chapitres 7 et 9.", "en": "It happens at the very end, but it depends on choices made in Chapters 7 and 9."},
+      "spoiler": {"fr": "Laura doit coopérer avec Travis : ne l'abats pas au chapitre 7, et tire sur Chris avec Ryan au chapitre 9. À la fin, lève l'arme et tire sur Silas.", "en": "Laura has to work with Travis: do not shoot him in Chapter 7, and shoot Chris with Ryan in Chapter 9. At the end, raise the gun and shoot Silas."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/the-quarry-the-white-wolf-trophy-guide-how-to-kill-silas"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/the-quarry-guide-how-to-get-all-endings"}
       ]
     },
     {
@@ -73,6 +113,24 @@
       ]
     },
     {
+      "achievement": "FAMILYMATTERS",
+      "tip": {"fr": "Les occasions se suivent au chapitre 9 : ne laisse passer aucune chance de te défendre.", "en": "The chances come one after another in Chapter 9: never pass up one to fight back."},
+      "spoiler": {"fr": "Avec Ryan, poignarde Bobby : affaibli, il mourra plus tard face à Chris. Abats aussi Constance et Jedediah avec Laura quand ils l'attaquent.", "en": "As Ryan, stab Bobby: weakened, he dies later against Chris. Also kill Constance and Jedediah as Laura when they attack her."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/the-quarry-family-matters-trophy-guide-how-to-kill-all-hackett-family-members"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/should-ryan-stab-bobby-the-quarry/"}
+      ]
+    },
+    {
+      "achievement": "BLOODPACT",
+      "tip": {"fr": "Il faut rater des actions exprès à plusieurs endroits. Garde-le pour une partie à part.", "en": "You have to miss prompts on purpose in several places. Keep it for a separate run."},
+      "spoiler": {"fr": "Nick est toujours infecté. Abigail : rate l'apnée au chapitre 3. Emma : rate l'action dans la cabane au chapitre 4. Dylan : ne coupe pas sa main. Jacob : refuse le sang, puis rate la première action au chapitre 6.", "en": "Nick is always infected. Abigail: fail the breath event in Chapter 3. Emma: fail the prompt in the tree house in Chapter 4. Dylan: do not cut off his hand. Jacob: refuse the blood, then miss the first prompt in Chapter 6."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/the-quarry-blood-pact-trophy-guide-how-to-infect-everyone"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-quarry-trophy-guide-how-to-get-platinum/"}
+      ]
+    },
+    {
       "achievement": "BIZARREYETBONAFIDE",
       "tip": {"fr": "Au chapitre 7, fouille tout le poste de police : il faut trouver le mot de passe d'un ordinateur.", "en": "In Chapter 7, search the whole police station: you need the password of a computer."},
       "spoiler": {"fr": "Le mot de passe est la date de naissance de Travis. Regarde la carte d'anniversaire et le calendrier à l'étage, puis va à l'ordinateur de son bureau.", "en": "The password is Travis's date of birth. Look at the birthday card and the calendar upstairs, then use the computer in his office."},
@@ -90,11 +148,39 @@
       ]
     },
     {
+      "achievement": "DECKEDOUT",
+      "tip": {"fr": "Il y en a 22, à trouver dans une seule partie. Garde tout le monde en vie, et vise les indices dans une autre partie : le chapitre 2 oblige à choisir un chemin.", "en": "There are 22, to find in a single run. Keep everyone alive, and aim for the clues in another run: Chapter 2 makes you pick one path."},
+      "spoiler": {"fr": "Au chapitre 2, prends Rocky Road. Une carte n'existe que sur cette route.", "en": "In Chapter 2, take Rocky Road. One card only exists on that route."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/314440/article/the-quarry-how-to-get-all-22-tarot-cards/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/the-quarry-guide-all-clues-evidence-and-tarot-card-locations"}
+      ]
+    },
+    {
       "achievement": "FOREWARNED",
       "tip": {"fr": "Trouve une carte de tarot, puis accepte qu'Eliza te la lise entre deux chapitres. À faire dans une autre partie que celle où tu refuses tout.", "en": "Find a tarot card, then let Eliza read it for you between chapters. Do it in a different run from the one where you refuse everything."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/324470/article/the-quarry-hard-pass-trophy-guide/"},
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-quarry-trophy-guide-how-to-get-platinum/"}
+      ]
+    },
+    {
+      "achievement": "MEDDLINGKIDS",
+      "tip": {"fr": "Il faut tous les indices dans une seule partie, et garder tout le monde en vie aide beaucoup. Ne cherche pas toutes les cartes de tarot dans la même partie.", "en": "You need every clue in a single run, and keeping everyone alive helps a lot. Do not go for every tarot card in the same run."},
+      "spoiler": {"fr": "Au chapitre 2, prends Shady Grove. Un indice n'existe que sur cette route.", "en": "In Chapter 2, take Shady Grove. One clue only exists on that route."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/314496/article/the-quarry-how-to-find-all-the-clues/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/314440/article/the-quarry-how-to-get-all-22-tarot-cards/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/the-quarry-guide-all-clues-evidence-and-tarot-card-locations"}
+      ]
+    },
+    {
+      "achievement": "CONSPIRACYTHEORIST",
+      "tip": {"fr": "Il y en a dix, à trouver dans une seule partie. Un personnage mort trop tôt peut en faire perdre une.", "en": "There are ten, to find in a single run. A character who dies too early can cost you one."},
+      "spoiler": {"fr": "Avec Jacob, vole le rotor du van au chapitre 1, puis plonge le chercher au chapitre 3 : la preuve la plus cachée est au fond du lac.", "en": "As Jacob, steal the van's rotor arm in Chapter 1, then dive in after it in Chapter 3: the best hidden evidence is in the lake."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/313234/article/the-quarry-how-to-find-all-10-pieces-of-evidence/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/the-quarry-guide-all-clues-evidence-and-tarot-card-locations"}
       ]
     }
   ]
