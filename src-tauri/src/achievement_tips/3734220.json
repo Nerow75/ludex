@@ -1,0 +1,344 @@
+{
+  "appid": 3734220,
+  "game": "Guns of Eschaton",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_BOSS_EYE_ANGEL": {"fr": "Regard abyssal", "en": "Abyss Blinked"},
+    "ACH_BOSS_DEMONIC_TRAIN": {"fr": "Un train d’enfer", "en": "Spare the Rod, Spoil the Train"},
+    "ACH_BOSS_WIDOW": {"fr": "Divorce alchimique", "en": "Alchemical Divorce"},
+    "ACH_BOSS_MARIE_LAVEAU": {"fr": "Le pion prend la dame", "en": "Pawn Takes Queen"},
+    "ACH_BOSS_SHAPESHIFTER": {"fr": "Espion de la rébellion", "en": "Spy of the Rebellion"},
+    "ACH_BOSS_HUNTER": {"fr": "Impitoyable", "en": "Unforgiven"},
+    "ACH_BOSS_BLACK_RIDER": {"fr": "Le Cavalier noir fuyait à travers le désert", "en": "The Black Rider Fled Across the Desert"},
+    "ACH_ENDING_DAMNATION": {"fr": "Dilemme d’Abraham", "en": "Abraham’s Dilemma"},
+    "ACH_ENDING_ASCENSION": {"fr": "Montée spectaculaire", "en": "Morningstar"},
+    "ACH_ENDING_REDEMPTION": {"fr": "Voie du salut", "en": "For the Sake of One"},
+    "ACH_ENDING_GOD_MACHINE": {"fr": "Alpha et oméga", "en": "Alpha and Omega"},
+    "ACH_SHERIFF_PROPER_SENDOFF": {"fr": "Des éperons contre des ailes", "en": "Traded His Spurs For Wings"},
+    "ACH_BOSS_HUNTER_REUNITE": {"fr": "Étoiles filantes", "en": "Shooting Stars"},
+    "ACH_REACH_HANGMAN": {"fr": "La corde au cou", "en": "We Must All Hang Together"},
+    "ACH_REACH_DR_BROWN": {"fr": "Nom de Zeus !", "en": "Great Scott!"},
+    "ACH_REACH_VICTORS_ROOM": {"fr": "Père fondateur", "en": "Founding Father"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_REACH_COMPLETE_TUTORIAL",
+      "tip": {"fr": "Automatique au début du jeu : impossible à rater.", "en": "Automatic at the start of the game: you cannot miss it."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "AllThings.How", "url": "https://allthings.how/guns-of-eschaton-achievements-list/"}
+      ]
+    },
+    {
+      "achievement": "ACH_REACH_SECOND_DEATH",
+      "tip": {"fr": "Il viendra tout seul, et très vite.", "en": "It will come by itself, and very soon."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "AllThings.How", "url": "https://allthings.how/guns-of-eschaton-achievements-list/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ARCHETYPE_SHERIFF",
+      "tip": {"fr": "Ses compétences s'achètent au campement des Limiers. La dernière reste bloquée tant que tu n'as pas fini les quêtes de ce personnage.", "en": "These abilities are bought at the Hounds' Camp. The last one stays locked until you finish this character's quests."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "AllThings.How", "url": "https://allthings.how/guns-of-eschaton-achievements-list/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ARCHETYPE_HUNTER",
+      "tip": {"fr": "Ses compétences s'achètent au campement des Limiers. La dernière reste bloquée tant que tu n'as pas fini les quêtes de ce personnage.", "en": "These abilities are bought at the Hounds' Camp. The last one stays locked until you finish this character's quests."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "AllThings.How", "url": "https://allthings.how/guns-of-eschaton-achievements-list/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ARCHETYPE_DEADEYE",
+      "tip": {"fr": "Ses compétences s'achètent au campement des Limiers. La dernière reste bloquée tant que tu n'as pas fini les quêtes de ce personnage.", "en": "These abilities are bought at the Hounds' Camp. The last one stays locked until you finish this character's quests."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "AllThings.How", "url": "https://allthings.how/guns-of-eschaton-achievements-list/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ARCHETYPE_WARRIOR",
+      "tip": {"fr": "Ses compétences s'achètent au campement des Limiers. La dernière reste bloquée tant que tu n'as pas fini les quêtes de ce personnage.", "en": "These abilities are bought at the Hounds' Camp. The last one stays locked until you finish this character's quests."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "AllThings.How", "url": "https://allthings.how/guns-of-eschaton-achievements-list/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ARCHETYPE_BOKOR",
+      "tip": {"fr": "Ses compétences s'achètent au campement des Limiers. La dernière reste bloquée tant que tu n'as pas fini les quêtes de ce personnage.", "en": "These abilities are bought at the Hounds' Camp. The last one stays locked until you finish this character's quests."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "AllThings.How", "url": "https://allthings.how/guns-of-eschaton-achievements-list/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ARCHETYPE_REVEREND",
+      "tip": {"fr": "Ses compétences s'achètent au campement des Limiers. La dernière reste bloquée tant que tu n'as pas fini les quêtes de ce personnage.", "en": "These abilities are bought at the Hounds' Camp. The last one stays locked until you finish this character's quests."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "AllThings.How", "url": "https://allthings.how/guns-of-eschaton-achievements-list/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ARCHETYPE_ALL",
+      "tip": {"fr": "Il faut tout acheter au campement, et aussi finir les quêtes des six Limiers : la dernière compétence de chacun en dépend.", "en": "You must buy everything at the camp, and also finish the quests of all six Hounds: the last ability of each depends on them."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "AllThings.How", "url": "https://allthings.how/guns-of-eschaton-achievements-list/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHALLENGE_WARRIOR",
+      "tip": {"fr": "La distance se cumule : équipe cette compétence du Guerrier dès que tu l'as et sers-t'en souvent.", "en": "The distance adds up: equip this Warrior ability as soon as you have it and use it often."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "AllThings.How", "url": "https://allthings.how/guns-of-eschaton-achievements-list/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHALLENGE_BOKOR",
+      "missable": true,
+      "tip": {"fr": "Tout se joue dans un seul combat de boss, à finir d'une façon précise. Garde une sauvegarde à part juste avant.", "en": "It all happens in a single boss fight, finished in a precise way. Keep a separate save just before it."},
+      "spoiler": {"fr": "C'est le combat contre la Dame. Lance le gris-gris Soul Chains sur elle, puis achève-la avec Soul Obliteration, l'attaque spéciale de l'arme Epiphany.", "en": "It is the fight against the Dame. Throw the Soul Chains gris-gris on her, then finish her with Soul Obliteration, the special attack of the Epiphany weapon."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/guns-of-eschaton-redemption-ending"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHALLENGE_REVEREND",
+      "tip": {"fr": "Colère sourde est le revolver du Révérend. Chaque tir qui touche remplit sa réserve : enchaîne les coups avant de te soigner.", "en": "Slow Anger is the Reverend's revolver. Every shot that lands fills its reserve: land many hits before you heal."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "AllThings.How", "url": "https://allthings.how/guns-of-eschaton-all-weapons-and-how-to-get-them/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHALLENGE_CURSED_BOSS",
+      "tip": {"fr": "Les malédictions se débloquent en finissant les quêtes d'un Limier. Place-la dans son emplacement au feu de camp avant d'entrer chez le boss.", "en": "Curses unlock when you finish a Hound's quests. Put it in its slot at a campfire before you enter the boss fight."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "AllThings.How", "url": "https://allthings.how/guns-of-eschaton-achievements-list/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHALLENGE_DEADLY_PARRY",
+      "tip": {"fr": "Le duo du Shérif est fait pour ça : High Noon et The Quick And The Dead, avec un revolver. Pare une attaque, puis enchaîne les ennemis faibles.", "en": "The Sheriff's pair is made for this: High Noon and The Quick And The Dead, with a revolver. Parry an attack, then chain weak enemies."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "AllThings.How", "url": "https://allthings.how/guns-of-eschaton-hound-abilities-and-memories-costs-for-all-six-hounds/"}
+      ]
+    },
+    {
+      "achievement": "ACH_BOSS_EYE_ANGEL",
+      "tip": {"fr": "Un boss de l'histoire : impossible à rater.", "en": "A story boss: you cannot miss it."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "AllThings.How", "url": "https://allthings.how/guns-of-eschaton-achievements-list/"}
+      ]
+    },
+    {
+      "achievement": "ACH_BOSS_DEMONIC_TRAIN",
+      "tip": {"fr": "Un boss de l'histoire : impossible à rater.", "en": "A story boss: you cannot miss it."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "AllThings.How", "url": "https://allthings.how/guns-of-eschaton-achievements-list/"}
+      ]
+    },
+    {
+      "achievement": "ACH_BOSS_WIDOW",
+      "tip": {"fr": "Un boss de l'histoire : impossible à rater.", "en": "A story boss: you cannot miss it."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "AllThings.How", "url": "https://allthings.how/guns-of-eschaton-achievements-list/"}
+      ]
+    },
+    {
+      "achievement": "ACH_BOSS_MARIE_LAVEAU",
+      "tip": {"fr": "Un boss de l'histoire : impossible à rater.", "en": "A story boss: you cannot miss it."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/guns-of-eschaton-all-endings"}
+      ]
+    },
+    {
+      "achievement": "ACH_BOSS_SHAPESHIFTER",
+      "tip": {"fr": "Un boss de l'histoire : impossible à rater.", "en": "A story boss: you cannot miss it."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/guns-of-eschaton-all-endings"}
+      ]
+    },
+    {
+      "achievement": "ACH_BOSS_HUNTER",
+      "tip": {"fr": "Ce combat peut se finir de deux façons. Garde une sauvegarde à part juste avant pour voir les deux.", "en": "This fight can end in two ways. Keep a separate save just before it to see both."},
+      "spoiler": {"fr": "Pour ce succès, tue le Chasseur. Pour la vraie fin, il faut au contraire l'épargner en tirant sur les étoiles.", "en": "For this achievement, kill the Hunter. For the true ending you must spare him instead, by shooting the stars."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/guns-of-eschaton-redemption-ending"}
+      ]
+    },
+    {
+      "achievement": "ACH_BOSS_BLACK_RIDER",
+      "tip": {"fr": "C'est le dernier boss de la fin normale : il vient en terminant le jeu sans détour.", "en": "This is the last boss of the normal ending: it comes when you finish the game without detours."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/guns-of-eschaton-all-endings"}
+      ]
+    },
+    {
+      "achievement": "ACH_ENDING_DAMNATION",
+      "tip": {"fr": "C'est la fin normale. Garde une sauvegarde à part avant la dernière décision : elle ferme la vraie fin.", "en": "This is the normal ending. Keep a separate save before the last decision: it closes the true ending."},
+      "spoiler": {"fr": "Après la Dame, parle au Shérif à Prison Gate et refuse sa demande. Bats ensuite les Étrangers, puis le Cavalier noir.", "en": "After the Dame, talk to the Sheriff at Prison Gate and refuse his request. Then beat the Strangers and the Black Rider."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/guns-of-eschaton-all-endings"}
+      ]
+    },
+    {
+      "achievement": "ACH_ENDING_ASCENSION",
+      "tip": {"fr": "Une seule décision y mène, tard dans l'histoire, et elle ferme la vraie fin. Garde une sauvegarde à part juste avant.", "en": "A single decision leads to it, late in the story, and it closes the true ending. Keep a separate save just before."},
+      "spoiler": {"fr": "Dans la Cité des machines brûlée, après le feu Cargill Elevator, saute dans la gueule du ver géant et parle à la machine. Bats enfin la Veuve renforcée, au campement.", "en": "In the burned City of Machines, past the Cargill Elevator campfire, jump into the giant worm's mouth and talk to the machine. Finally beat the stronger Widow, at the camp."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/guns-of-eschaton-all-endings"}
+      ]
+    },
+    {
+      "achievement": "ACH_ENDING_REDEMPTION",
+      "missable": true,
+      "tip": {"fr": "La plus exigeante des fins : tout se prépare dès la première région. Suis un guide depuis le début et garde plusieurs sauvegardes.", "en": "The most demanding ending: everything is set up from the first region on. Follow a guide from the start and keep several saves."},
+      "spoiler": {"fr": "Finis bien les quêtes des Limiers, reste sous 200 ennemis tués pour de bon, refuse le ver géant, puis accepte la demande du Shérif et rapporte ses trois objets.", "en": "Finish the Hounds' quests the good way, stay under 200 permanent kills, refuse the giant worm, then accept the Sheriff's request and bring back his three items."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/guns-of-eschaton-all-endings"}
+      ]
+    },
+    {
+      "achievement": "ACH_ENDING_GOD_MACHINE",
+      "tip": {"fr": "Un détour tard dans l'histoire. Le chemin le plus simple pour y aller ferme la vraie fin : garde une sauvegarde à part.", "en": "A detour late in the story. The easiest way there closes the true ending: keep a separate save."},
+      "spoiler": {"fr": "Elle est derrière le mur de feu, après Cargill Elevator. Le ver géant t'y emmène ; un texte religieux permet de passer les flammes sans lui.", "en": "It is behind the wall of fire, past Cargill Elevator. The giant worm takes you there; a religious text lets you cross the flames without it."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/guns-of-eschaton-all-endings"}
+      ]
+    },
+    {
+      "achievement": "ACH_SHERIFF_PROPER_SENDOFF",
+      "missable": true,
+      "tip": {"fr": "Il demande presque tout ce que demande la vraie fin. Garde une sauvegarde avant le dernier duel.", "en": "It asks for almost everything the true ending asks for. Keep a save before the last duel."},
+      "spoiler": {"fr": "Pendant le duel contre les Étrangers, utilise High Noon pour parer, puis tire sur l'insigne du Shérif.", "en": "During the duel against the Strangers, use High Noon to parry, then shoot the Sheriff's badge."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/guns-of-eschaton-redemption-ending"}
+      ]
+    },
+    {
+      "achievement": "ACH_BOSS_HUNTER_REUNITE",
+      "missable": true,
+      "tip": {"fr": "Un combat de boss à finir sans tuer ton adversaire. Garde une sauvegarde à part juste avant.", "en": "A boss fight to finish without killing your opponent. Keep a separate save just before."},
+      "spoiler": {"fr": "Équipe la Kanati. Vers la fin du combat, lève les yeux et tire sur les sept étoiles.", "en": "Equip the Kanati. Late in the fight, look up and shoot the seven stars."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/guns-of-eschaton-redemption-ending"}
+      ]
+    },
+    {
+      "achievement": "ACH_COLLECT_GUNS_FOUND",
+      "tip": {"fr": "Il y en a 13. Rencontre les six Limiers, et échange les trophées des boss au campement : chacun donne une arme.", "en": "There are 13. Meet the six Hounds, and trade the boss trophies at the camp: each one gives a gun."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "AllThings.How", "url": "https://allthings.how/guns-of-eschaton-all-weapons-and-how-to-get-them/"}
+      ]
+    },
+    {
+      "achievement": "ACH_COLLECT_GUNS_MODIFICATION",
+      "tip": {"fr": "Sept armes se modifient : celle de départ et les six des Limiers, pas celles des boss. Chacune coûte un objet (Weapon Toolkit) et 1 000 unités de monnaie.", "en": "Seven guns can be modified: the starting one and the six from the Hounds, not the boss guns. Each costs one Weapon Toolkit and 1,000 Memories."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "AllThings.How", "url": "https://allthings.how/guns-of-eschaton-all-weapons-and-how-to-get-them/"}
+      ]
+    },
+    {
+      "achievement": "ACH_COLLECT_CODEX_PAGES",
+      "tip": {"fr": "Une page s'ouvre quand tu rencontres un nouvel ennemi : ça vient surtout en explorant.", "en": "A page opens when you meet a new enemy: it mostly comes from exploring."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "AllThings.How", "url": "https://allthings.how/guns-of-eschaton-achievements-list/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHALLENGE_ILLUSION_KILL_LOCATION",
+      "tip": {"fr": "Garde-le pour une autre partie : trop d'ennemis tués pour de bon te ferment la vraie fin.", "en": "Keep it for another playthrough: too many permanent kills close the true ending."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/guns-of-eschaton-redemption-ending"}
+      ]
+    },
+    {
+      "achievement": "ACH_REACH_HANGMAN",
+      "missable": true,
+      "tip": {"fr": "Une quête de la région de Hatchet : trois objets à trouver pour quelqu'un, avant que la région ne change.", "en": "A quest in the Hatchet region: three items to find for someone, before the region changes."},
+      "spoiler": {"fr": "Parle-lui des trois objets, puis passe dans le monde illusoire et tue-le : c'est ce qui l'envoie au campement.", "en": "Tell him about the three items, then enter the illusory realm and kill him: that is what sends him to the camp."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/guns-of-eschaton-all-endings"}
+      ]
+    },
+    {
+      "achievement": "ACH_COLLECT_TALISMANS",
+      "missable": true,
+      "tip": {"fr": "Fouille chaque région avant d'avancer dans l'histoire : certaines finissent par brûler, et ce qui y restait se perd.", "en": "Search each region before you move on in the story: some of them end up burning, and what was left there is lost."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/guns-of-eschaton-redemption-ending"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHALLENGE_SINGLE_DAMAGE_HIGH",
+      "tip": {"fr": "Colère sourde, le revolver du Révérend, s'y prête bien : chaque tir qui touche charge son coup spécial, qui brûle bien plus fort.", "en": "Slow Anger, the Reverend's revolver, suits this well: every shot that lands charges its special round, which burns far harder."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "AllThings.How", "url": "https://allthings.how/guns-of-eschaton-all-weapons-and-how-to-get-them/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHALLENGE_DEADEYE",
+      "tip": {"fr": "Touche les points faibles dans leur ordre. Le viseur change de couleur quand tu es dessus : garde cette option active.", "en": "Hit the weak points in their order. The crosshair changes colour when you are on one: keep that option on."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "AllThings.How", "url": "https://allthings.how/guns-of-eschaton-beginner-guide-how-combat-and-dust-work/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHALLENGE_HUNTER",
+      "tip": {"fr": "Ouvrir une page ne suffit pas : il faut combattre le même ennemi assez souvent pour qu'elle se traduise en entier.", "en": "Opening a page is not enough: you must fight the same enemy often enough for it to be fully translated."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "AllThings.How", "url": "https://allthings.how/guns-of-eschaton-achievements-list/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHALLENGE_ILLUSION_KILL_GAME",
+      "tip": {"fr": "Garde-le pour une autre partie : trop d'ennemis tués pour de bon te ferment la vraie fin.", "en": "Keep it for another playthrough: too many permanent kills close the true ending."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/guns-of-eschaton-redemption-ending"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHALLENGE_ILLUSION_KILL_FIRST",
+      "tip": {"fr": "Une quête te le fera faire de toute façon. Sors vite du monde illusoire ensuite : trop de morts définitives ferment la vraie fin.", "en": "A quest will make you do it anyway. Leave the illusory realm quickly afterwards: too many permanent kills close the true ending."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/guns-of-eschaton"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/guns-of-eschaton-redemption-ending"}
+      ]
+    }
+  ]
+}

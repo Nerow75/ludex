@@ -1,0 +1,127 @@
+{
+  "appid": 1442520,
+  "game": "Akatori",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_AFatefulMeeting": {"fr": "Une rencontre décisive", "en": "A Fateful Meeting"},
+    "ACH_NoBuzzing": {"fr": "Pas de bourdonnement !", "en": "No Buzzing!"},
+    "ACH_AkatorisServant": {"fr": "Serviteur d'Akatori", "en": "Akatori's Servant"},
+    "ACH_GoldenHands": {"fr": "M. Bricolo", "en": "Mr. Fixit"},
+    "ACH_AkatorisPet": {"fr": "Familier d'Akatori", "en": "Akatori's Pet"},
+    "ACH_BringAStaffToAGunfight": {"fr": "Apportez un bâton à une fusillade", "en": "Bring a Staff to a Gunfight"},
+    "ACH_AkatorisFriend": {"fr": "Ami d'Akatori", "en": "Akatori's Friend"},
+    "ACH_AGreatSacrifice": {"fr": "Un grand sacrifice", "en": "A Great Sacrifice"},
+    "ACH_TrialApprentice": {"fr": "Apprenti de l'épreuve", "en": "Trial Apprentice"},
+    "ACH_TrialMaster": {"fr": "Maître d'épreuve", "en": "Trial Master"},
+    "ACH_RespectToTraditions": {"fr": "Respectez les traditions", "en": "Respect the Traditions"},
+    "ACH_Gift": {"fr": "Un cadeau pour une fille", "en": "A Gift for a Daughter"},
+    "ACH_SpiritsMonastery": {"fr": "Esprits du Monastère d'Akatori", "en": "Akatori Monastery Spirits"},
+    "ACH_SpiritsCastle": {"fr": "Esprits du Château d'Ambre", "en": "Spirits in the Amber Castle"},
+    "ACH_SpiritsMines": {"fr": "Esprits des Mines d'Ambre", "en": "Spirits in the Amber Mines"},
+    "ACH_AkatoriForest": {"fr": "Esprits de la Forêt d'Ambre", "en": "Spirits in the Amber Forest"},
+    "ACH_SpiritsFactory": {"fr": "Esprits de l'Usine d'ambre", "en": "Spirits at the Amber Plant"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_Temple",
+      "tip": {"fr": "C'est le lieu où tout commence : impossible à rater.", "en": "This is where everything starts: you cannot miss it."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/akatori"},
+        {"name": "AllThings.How", "url": "https://allthings.how/akatori-all-cats-and-bells-of-chaos-collectible-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACH_TrialApprentice",
+      "tip": {"fr": "N'importe laquelle fait l'affaire : prends la première que tu trouves.", "en": "Any of them will do: take the first one you find."},
+      "spoiler": {"fr": "Sonne une cloche du Chaos et réussis son défi : chacune donne une capacité.", "en": "Ring a Bell of Chaos and beat its challenge: each one gives an ability."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/akatori-all-bells-of-chaos-locations"},
+        {"name": "AllThings.How", "url": "https://allthings.how/akatori-all-cats-and-bells-of-chaos-collectible-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACH_TrialMaster",
+      "tip": {"fr": "Il y en a sept en tout. Tu peux finir la série après l'histoire.", "en": "There are seven in all. You can finish the set after the story."},
+      "spoiler": {"fr": "Les cloches du Chaos : une au Château d'Ambre, deux dans les mines, deux dans la forêt et deux à l'usine.", "en": "The Bells of Chaos: one in the Amber Castle, two in the mines, two in the forest and two in the plant."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/akatori-all-bells-of-chaos-locations"},
+        {"name": "AllThings.How", "url": "https://allthings.how/akatori-all-cats-and-bells-of-chaos-collectible-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACH_MakoGotStronger",
+      "tip": {"fr": "Une partie vient de l'histoire. Il en reste un à gagner dans un défi du Chaos.", "en": "Some come with the story. One is left to earn in a Chaos challenge."},
+      "spoiler": {"fr": "C'est une cloche du Chaos de l'Usine d'ambre qui le donne.", "en": "A Bell of Chaos in the Amber Plant gives it."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/akatori"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/akatori-all-bells-of-chaos-locations"},
+        {"name": "AllThings.How", "url": "https://allthings.how/akatori-all-cats-and-bells-of-chaos-collectible-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACH_StaffMaster",
+      "tip": {"fr": "Il te faut d'abord une capacité d'un défi du Chaos. Elle permet de renvoyer ce qu'on te lance.", "en": "You first need an ability from a Chaos challenge. It lets you send back what is thrown at you."},
+      "spoiler": {"fr": "La capacité « Deflect » vient d'une cloche du Chaos de la Forêt d'Ambre.", "en": "The \"Deflect\" ability comes from a Bell of Chaos in the Amber Forest."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/akatori"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/akatori-all-bells-of-chaos-locations"},
+        {"name": "AllThings.How", "url": "https://allthings.how/akatori-all-cats-and-bells-of-chaos-collectible-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Gift",
+      "tip": {"fr": "C'est un achat : garde de l'ambre de côté.", "en": "It is something to buy: keep some Amber aside."},
+      "spoiler": {"fr": "Le marchand de l'Usine d'ambre le vend 5 000 éclats. Il ne sert à rien d'autre.", "en": "The merchant in the Amber Plant sells it for 5,000 shards. It has no other use."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/akatori"},
+        {"name": "AllThings.How", "url": "https://allthings.how/akatori-all-cats-and-bells-of-chaos-collectible-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SpiritsMonastery",
+      "missable": true,
+      "tip": {"fr": "C'est le seul lot qui peut se rater. Fouille bien le tout début du jeu : tu ne pourras pas y revenir.", "en": "This is the only set you can miss. Search the very start of the game well: you will not be able to go back there."},
+      "spoiler": {"fr": "Il y a deux chats. Le premier, « Gotta Take a Break », est dans une grotte de la zone de départ, qui se ferme plus tard. Le second est plus loin, en descendant dans un puits.", "en": "There are two cats. The first, \"Gotta Take a Break\", is in a cave of the starting area, which closes later on. The second is further on, down a well."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/akatori-all-cat-locations"},
+        {"name": "AllThings.How", "url": "https://allthings.how/akatori-all-cats-and-bells-of-chaos-collectible-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SpiritsCastle",
+      "tip": {"fr": "Rien ne presse : tu peux revenir plus tard, même après la fin.", "en": "No rush: you can come back later, even after the ending."},
+      "spoiler": {"fr": "Il y a cinq chats. L'un d'eux, « A Day on Duty », est derrière un mur à casser.", "en": "There are five cats. One of them, \"A Day on Duty\", is behind a wall you can break."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/akatori-all-cat-locations"},
+        {"name": "AllThings.How", "url": "https://allthings.how/akatori-all-cats-and-bells-of-chaos-collectible-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SpiritsMines",
+      "tip": {"fr": "Rien ne presse : tu peux revenir plus tard, même après la fin.", "en": "No rush: you can come back later, even after the ending."},
+      "spoiler": {"fr": "Il y a quatre chats. Pour « No Discounts », il faut plonger et nager jusqu'au bout d'un long passage.", "en": "There are four cats. For \"No Discounts\", you have to dive and swim to the end of a long passage."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/akatori-all-cat-locations"},
+        {"name": "AllThings.How", "url": "https://allthings.how/akatori-all-cats-and-bells-of-chaos-collectible-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACH_AkatoriForest",
+      "tip": {"fr": "Rien ne presse : tu peux revenir plus tard, même après la fin.", "en": "No rush: you can come back later, even after the ending."},
+      "spoiler": {"fr": "Il y a quatre chats. Le premier, « Kaidan », est tout en haut, au-dessus des rebords.", "en": "There are four cats. The first, \"Kaidan\", is high up, above the ledges."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/akatori-all-cat-locations"},
+        {"name": "AllThings.How", "url": "https://allthings.how/akatori-all-cats-and-bells-of-chaos-collectible-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SpiritsFactory",
+      "tip": {"fr": "Rien ne presse : tu peux revenir plus tard, même après la fin.", "en": "No rush: you can come back later, even after the ending."},
+      "spoiler": {"fr": "Il y a cinq chats. Pour le dernier, monte sur la plateforme mobile puis grimpe.", "en": "There are five cats. For the last one, ride the moving platform, then climb."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/akatori-all-cat-locations"},
+        {"name": "AllThings.How", "url": "https://allthings.how/akatori-all-cats-and-bells-of-chaos-collectible-locations/"}
+      ]
+    }
+  ]
+}

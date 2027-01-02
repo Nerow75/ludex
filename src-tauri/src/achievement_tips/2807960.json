@@ -26,6 +26,62 @@
   },
   "tips": [
     {
+      "achievement": "ACHIEVEMENT00",
+      "tip": {"fr": "Automatique pendant la campagne, après la 1re mission : impossible à rater.", "en": "Automatic during the campaign, after the 1st mission: you cannot miss it."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-achievements-trophies-complete-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/battlefield-6-wiki"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT01",
+      "tip": {"fr": "Automatique pendant la campagne, après la 3e mission : impossible à rater.", "en": "Automatic during the campaign, after the 3rd mission: you cannot miss it."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-achievements-trophies-complete-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/battlefield-6-wiki"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT02",
+      "tip": {"fr": "Automatique pendant la campagne, après la 4e mission : impossible à rater.", "en": "Automatic during the campaign, after the 4th mission: you cannot miss it."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-achievements-trophies-complete-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/battlefield-6-wiki"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT03",
+      "tip": {"fr": "Automatique pendant la campagne, après la 6e mission : impossible à rater.", "en": "Automatic during the campaign, after the 6th mission: you cannot miss it."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-achievements-trophies-complete-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/battlefield-6-wiki"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT04",
+      "tip": {"fr": "Automatique pendant la campagne, après la 7e mission : impossible à rater.", "en": "Automatic during the campaign, after the 7th mission: you cannot miss it."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-achievements-trophies-complete-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/battlefield-6-wiki"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT05",
+      "tip": {"fr": "Automatique pendant la campagne, après la 8e mission : impossible à rater.", "en": "Automatic during the campaign, after the 8th mission: you cannot miss it."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-achievements-trophies-complete-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/battlefield-6-wiki"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT06",
+      "tip": {"fr": "Automatique pendant la campagne, à la fin des neuf missions : impossible à rater.", "en": "Automatic during the campaign, at the end of the nine missions: you cannot miss it."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-achievements-trophies-complete-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/battlefield-6-wiki"}
+      ]
+    },
+    {
       "achievement": "ACHIEVEMENT07",
       "tip": {"fr": "Ce sont des plaques d'identification. Elles brillent un peu : regarde dans les pièces à l'écart du chemin.", "en": "These are dog tags. They glint a little: check the rooms off the main path."},
       "sources": [
@@ -71,6 +127,30 @@
       "sources": [
         {"name": "S4G", "url": "https://space4games.com/en/games-en/battlefield-6-trophy-guide/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-achievements-trophies-complete-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT13",
+      "tip": {"fr": "Il vient presque toujours tout seul pendant la campagne. Pas besoin de le préparer.", "en": "It almost always comes by itself during the campaign. No need to prepare for it."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-achievements-trophies-complete-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/battlefield-6-wiki"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT14",
+      "tip": {"fr": "Guette les renforts qu'un véhicule ou un hélicoptère dépose : lance la grenade au moment où ils débarquent, encore serrés. Raté ? Recharge le point de contrôle.", "en": "Watch for reinforcements dropped by a vehicle or a helicopter: throw the grenade as they get off, still packed together. Missed? Reload the checkpoint."},
+      "sources": [
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/battlefield-6-one-stone-trophy"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/battlefield-6-wiki"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT15",
+      "tip": {"fr": "Il vient en général tout seul pendant la campagne. Pas besoin de le préparer.", "en": "It usually comes by itself during the campaign. No need to prepare for it."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-achievements-trophies-complete-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/battlefield-6-wiki"}
       ]
     },
     {
@@ -147,11 +227,83 @@
       ]
     },
     {
+      "achievement": "ACHIEVEMENT25",
+      "tip": {"fr": "Rien à faire de spécial : tu passeras ce rang en jouant pour les autres succès du multijoueur.", "en": "Nothing special to do: you will pass this rank while playing for the other multiplayer achievements."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-achievements-trophies-complete-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/battlefield-6-wiki"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT26",
+      "tip": {"fr": "Rien à faire de spécial : tu passeras ce rang en jouant pour les autres succès du multijoueur.", "en": "Nothing special to do: you will pass this rank while playing for the other multiplayer achievements."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-achievements-trophies-complete-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/battlefield-6-wiki"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT27",
+      "tip": {"fr": "Rien à faire de spécial : tu passeras ce rang en jouant pour les autres succès du multijoueur.", "en": "Nothing special to do: you will pass this rank while playing for the other multiplayer achievements."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-achievements-trophies-complete-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/battlefield-6-wiki"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT30",
+      "tip": {"fr": "C'est l'objectif de base du mode Rush. Tout doit se faire dans la même partie. Contre des robots, c'est bien plus facile.", "en": "This is the basic objective of Rush mode. It all has to happen in the same match. Against bots it is much easier."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-achievements-trophies-complete-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/battlefield-6-wiki"}
+      ]
+    },
+    {
       "achievement": "ACHIEVEMENT32",
       "tip": {"fr": "Cherche un serveur Portal rempli de robots, et vérifie que la progression y est activée avant de jouer.", "en": "Look for a Portal server full of bots, and check that progression is enabled there before you play."},
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-how-to-complete-repair-vehicles-challenges-fast-guide/"},
         {"name": "AllThings.How", "url": "https://allthings.how/battlefield-6-bot-lobbies-play-against-ai-with-portal/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT34",
+      "tip": {"fr": "Ce n'est pas difficile, c'est très long. Joue là où ton équipe se bat serrée, et relève tes alliés sans t'arrêter.", "en": "It is not hard, it is very long. Play where your team fights close together, and keep reviving."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-achievements-trophies-complete-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/battlefield-6-wiki"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT35",
+      "tip": {"fr": "Il vient tout seul : chaque objectif pris, chaque réanimation et chaque action de classe peut compter.", "en": "It comes by itself: every objective taken, every revive and every class action can count."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-achievements-trophies-complete-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/battlefield-6-wiki"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT36",
+      "tip": {"fr": "Prends la mitrailleuse légère avec le plus gros chargeur. Les cinq éliminations n'ont pas besoin de s'enchaîner vite.", "en": "Take the light machine gun with the biggest magazine. The five kills do not have to come quickly."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-achievements-trophies-complete-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/battlefield-6-wiki"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT38",
+      "tip": {"fr": "Il arrive presque toujours sans le chercher. N'importe quel véhicule convient, même un char.", "en": "It nearly always comes without trying. Any vehicle works, even a tank."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-achievements-trophies-complete-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/battlefield-6-wiki"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT39",
+      "tip": {"fr": "Ce gadget est réservé à la classe Éclaireur, et il faut d'abord le débloquer. Colle-le directement sur les chars ennemis.", "en": "This gadget belongs to the Recon class, and you must unlock it first. Stick it straight onto enemy tanks."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/battlefield-6-achievements-trophies-complete-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/battlefield-6-wiki"}
       ]
     },
     {
