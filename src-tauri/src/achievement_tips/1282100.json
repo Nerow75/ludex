@@ -1,7 +1,7 @@
 {
   "appid": 1282100,
   "game": "Remnant II",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "Meet_Nimue": {"fr": "Déesse bleue", "en": "Blue Goddess"},
     "Meet_Flautist": {"fr": "Un air familier", "en": "Familiar Face"},
@@ -44,12 +44,30 @@
   },
   "tips": [
     {
+      "achievement": "Meet_Nimue",
+      "tip": {"fr": "Le chemin passe par l'étage d'un grand bâtiment. Fouille-le en entier avant de partir.", "en": "The way goes through an upper floor of a large building. Search all of it before you leave."},
+      "spoiler": {"fr": "À Losomn, monte au troisième étage de l'asile : le passage au bout mène à la retraite de Nimue.", "en": "In Losomn, go up to the third floor of the asylum: the passage there leads to Nimue's Retreat."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/471924/article/remnant-2-how-to-unlock-the-dreamcatcher-double-barrel-losomn-secrets-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/remnant-2-losomn-guide/"}
+      ]
+    },
+    {
       "achievement": "Meet_Meidra",
       "tip": {"fr": "Aucune réponse n'est mauvaise : elles décident seulement du trait que tu reçois.", "en": "No answer is wrong: they only decide which trait you receive."},
       "spoiler": {"fr": "Les réponses douces donnent le trait Barkskin, les réponses dures le trait Bloodstream.", "en": "Kind answers give the Barkskin trait, harsh ones give Bloodstream."},
       "sources": [
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/meidra-question-answers-remnant-2/"},
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/remnant-2-yaesha-questions-meidra-answers-and-rewards-guide/"}
+      ]
+    },
+    {
+      "achievement": "Meet_Custodian",
+      "tip": {"fr": "Cette rencontre se fait dans un seul des trois grands mondes. Le même endroit cache aussi une arme : fouille bien l'entrée.", "en": "This meeting happens in one of the big worlds. The same place also hides a weapon: search the entrance well."},
+      "spoiler": {"fr": "Il est à N'Erud, dans la zone Abyssal Rift (nom anglais). À l'entrée, un petit trou sur la gauche descend vers la partie cachée, avec un ascenseur.", "en": "It is in N'Erud, in the Abyssal Rift. At the entrance, a small hole on the left drops down to the hidden part, with a lift."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/pulse-rifle-remnant-2/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/how-to-get-the-pulse-rifle-in-remnant-2/"}
       ]
     },
     {
@@ -62,11 +80,47 @@
       ]
     },
     {
+      "achievement": "Defeat_Corrupted_Ravager",
+      "tip": {"fr": "Ce que tu laisses faire pendant le combat change la récompense.", "en": "What you let happen during the fight changes the reward."},
+      "spoiler": {"fr": "À Yaesha, attaque le Ravageur au lieu de la biche, puis laisse-le la manger pendant le combat : il donne de quoi fabriquer l'arme Merciless (nom anglais).", "en": "In Yaesha, attack the Ravager instead of the doe, then let it eat the doe during the fight: it drops what you need to craft the Merciless weapon."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-merciless-remnant-2/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/remnant-2-guide-best-weapons-and-mods"}
+      ]
+    },
+    {
       "achievement": "Defeat_Nightweaver",
       "tip": {"fr": "Vise le point lumineux de sa poitrine. Dans la seconde partie du combat, reste loin des murs.", "en": "Aim at the glowing spot on the chest. In the second part of the fight, stay away from the walls."},
       "sources": [
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/beat-nightweaver-remnant-2/"},
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/remnant-2-losomn-guide/"}
+      ]
+    },
+    {
+      "achievement": "Defeat_Final_Boss",
+      "tip": {"fr": "C'est la fin de l'histoire. Garde l'objet reçu après le combat : il ouvre un nouvel archétype.", "en": "This is the end of the story. Keep the item you get after the fight: it opens a new archetype."},
+      "spoiler": {"fr": "Le boss s'appelle Annihilation. Il laisse la boussole cassée (Broken Compass en anglais) : porte-la à Wallace pour débloquer l'archétype Explorer (nom anglais).", "en": "The boss is Annihilation. It drops the Broken Compass: take it to Wallace to unlock the Explorer archetype."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-explorer-remnant-2/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/remnant-2-how-to-unlock-explorer-archetype/"}
+      ]
+    },
+    {
+      "achievement": "Defeat_Tal_Ratha",
+      "tip": {"fr": "Ta dernière réponse choisit entre deux versions du combat, avec deux récompenses différentes.", "en": "Your last answer picks between two versions of the fight, with two different rewards."},
+      "spoiler": {"fr": "Dans la prison oubliée de N'Erud, refuse et tu combats sa forme physique, pour l'arme Nebula. Accepte d'être mangé et le combat change : tu reçois l'Acidic Jawbone (noms anglais).", "en": "In the Forgotten Prison of N'Erud, refuse and you fight the physical form, for the Nebula weapon. Agree to be eaten and the fight changes: you get the Acidic Jawbone."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/acidic-jawbone-remnant-2/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/remnant-2-tal-ratha-choice-outcomes-refuse-or-be-eaten/"}
+      ]
+    },
+    {
+      "achievement": "Defeat_Guardian",
+      "tip": {"fr": "Un objet à utiliser avant le combat change la récompense. Cherche-le avant d'entrer dans l'arène.", "en": "An item used before the fight changes the reward. Look for it before you enter the arena."},
+      "spoiler": {"fr": "Le boss est Sha'Hala, à N'Erud. Utilise l'Override Pin (nom anglais) sur la console avant le combat : tu obtiens de quoi fabriquer l'arme Aphelion.", "en": "The boss is Sha'Hala, in N'Erud. Use the Override Pin on the console before the fight: you get what you need to craft the Aphelion weapon."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/beat-shahala-remnant-2/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/remnant-2-guide-best-weapons-and-mods"}
       ]
     },
     {
@@ -76,6 +130,15 @@
       "sources": [
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/kill-save-doe-remnant-2/"},
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lifeless-heart-remnant-2-how-to-get/"}
+      ]
+    },
+    {
+      "achievement": "Defeat_Faelin_Faerin",
+      "tip": {"fr": "Le jeu te laisse choisir ton adversaire. N'importe lequel convient : rien n'est perdu pour la suite.", "en": "The game lets you pick your opponent. Either one is fine: nothing is lost for later."},
+      "spoiler": {"fr": "À Losomn, tu combats Faelin ou Faerin. Refais ce monde une seconde fois pour affronter l'autre et avoir les deux récompenses.", "en": "In Losomn, you fight either Faelin or Faerin. Play that world a second time to face the other one and get both rewards."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/beat-faelin-or-faerin-remnant-2/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/472098/article/remnant-2-best-amulets-how-to-get-them-accessory-locations/"}
       ]
     },
     {
@@ -97,6 +160,14 @@
       ]
     },
     {
+      "achievement": "Obtain_Boss_Weapon",
+      "tip": {"fr": "Garde les objets uniques laissés par les boss et porte-les à McCabe, au camp. Prévois 7 cristaux de luménite et 650 pièces.", "en": "Keep the unique items dropped by bosses and take them to McCabe, in Ward 13. Have 7 Lumenite Crystals and 650 scrap ready."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-merciless-remnant-2/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/remnant-2-tal-ratha-choice-outcomes-refuse-or-be-eaten/"}
+      ]
+    },
+    {
       "achievement": "Obtain_Archetype_Dual",
       "tip": {"fr": "Les vendeurs du camp ont chacun un objet à 1 500 pièces. Apporte-le à Wallace avec 1 000 pièces et 10 cristaux de luménite, puis équipe le résultat.", "en": "The camp vendors each sell an item for 1,500 scrap. Take it to Wallace with 1,000 scrap and 10 Lumenite Crystals, then equip the result."},
       "sources": [
@@ -111,6 +182,41 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/471585/article/remnant-2-how-to-unlock-all-secret-archetypes/"},
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/remnant-2-how-to-unlock-summoner-archetype/"}
+      ]
+    },
+    {
+      "achievement": "Obtain_Archetype_Level",
+      "tip": {"fr": "L'archétype secondaire ne gagne que la moitié de l'expérience. Mets en principal celui que tu veux monter.", "en": "The secondary archetype only earns half the experience. Set the one you want to level as your primary."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/remnant-2-guide-fastest-ways-to-earn-xp-and-level-up"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/remnant-2-xp-farm-how-to-level-up-faster/"}
+      ]
+    },
+    {
+      "achievement": "Obtain_Traits_A",
+      "tip": {"fr": "Beaucoup de traits récompensent un événement facultatif ou une rencontre. Explore chaque monde à fond au lieu de filer vers le boss.", "en": "Many traits reward an optional event or a meeting. Explore each world fully instead of rushing to the boss."},
+      "spoiler": {"fr": "À N'Erud, l'événement du train à Terminus Station donne Footwork, et le Vault of the Formless donne Fitness (noms anglais).", "en": "In N'Erud, the train event at Terminus Station gives Footwork, and the Vault of the Formless gives Fitness."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/remnant-2-guide-all-traits-the-best-choices-and-where-to-find-them"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/remnant-2-all-traits-how-to-unlock-each-trait/"}
+      ]
+    },
+    {
+      "achievement": "Obtain_Traits_B",
+      "tip": {"fr": "Beaucoup de traits récompensent un événement facultatif ou une rencontre. Explore chaque monde à fond au lieu de filer vers le boss.", "en": "Many traits reward an optional event or a meeting. Explore each world fully instead of rushing to the boss."},
+      "spoiler": {"fr": "À N'Erud, l'événement du train à Terminus Station donne Footwork, et le Vault of the Formless donne Fitness (noms anglais).", "en": "In N'Erud, the train event at Terminus Station gives Footwork, and the Vault of the Formless gives Fitness."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/remnant-2-guide-all-traits-the-best-choices-and-where-to-find-them"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/remnant-2-all-traits-how-to-unlock-each-trait/"}
+      ]
+    },
+    {
+      "achievement": "Obtain_Traits_C",
+      "tip": {"fr": "Beaucoup de traits récompensent un événement facultatif ou une rencontre. Explore chaque monde à fond au lieu de filer vers le boss.", "en": "Many traits reward an optional event or a meeting. Explore each world fully instead of rushing to the boss."},
+      "spoiler": {"fr": "À N'Erud, l'événement du train à Terminus Station donne Footwork, et le Vault of the Formless donne Fitness (noms anglais).", "en": "In N'Erud, the train event at Terminus Station gives Footwork, and the Vault of the Formless gives Fitness."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/remnant-2-guide-all-traits-the-best-choices-and-where-to-find-them"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/remnant-2-all-traits-how-to-unlock-each-trait/"}
       ]
     },
     {
@@ -163,6 +269,22 @@
       "sources": [
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/remnant-2-water-harp-puzzle-secret-song-carnage-in-c-minor-trophy/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-bolt-driver-gun-remnant-2/"}
+      ]
+    },
+    {
+      "achievement": "Craft_Weapon_Mod_A",
+      "tip": {"fr": "C'est McCabe, au camp, qui fabrique les mods à partir d'objets laissés par certains ennemis et boss. Passe le voir après chaque objet inconnu.", "en": "McCabe, in Ward 13, crafts mods from items dropped by some enemies and bosses. Stop by after each unknown item."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/471924/article/remnant-2-how-to-unlock-the-dreamcatcher-double-barrel-losomn-secrets-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/remnant-2-sacred-hunt-feather-familiar-mod/"}
+      ]
+    },
+    {
+      "achievement": "Craft_Weapon_Mod_B",
+      "tip": {"fr": "C'est McCabe, au camp, qui fabrique les mods à partir d'objets laissés par certains ennemis et boss. Passe le voir après chaque objet inconnu.", "en": "McCabe, in Ward 13, crafts mods from items dropped by some enemies and bosses. Stop by after each unknown item."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/471924/article/remnant-2-how-to-unlock-the-dreamcatcher-double-barrel-losomn-secrets-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/remnant-2-sacred-hunt-feather-familiar-mod/"}
       ]
     },
     {

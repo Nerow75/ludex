@@ -1,7 +1,7 @@
 {
   "appid": 719040,
   "game": "Wasteland 3",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "OnYourOwn": {"fr": "En solo", "en": "On Your Own"},
     "No_Show": {"fr": "Aux abonnés absents", "en": "No-Show"},
@@ -61,6 +61,15 @@
   },
   "tips": [
     {
+      "achievement": "Bawk",
+      "tip": {"fr": "Il faut réunir des animaux un peu spéciaux et les ramener à ta base. Garde quelqu'un qui sait parler aux animaux, puis continue le jeu et repasse voir.", "en": "You need to gather some unusual animals and bring them to your base. Keep someone with Animal Whisperer, then play on and check back."},
+      "spoiler": {"fr": "Ce sont les poulets cyborgs de Colorado Springs : Garden of the Gods, Sans Luxe Apartments, l'église de Broadmoor Heights et le sous-sol du même quartier. Mène-les au poulailler du QG.", "en": "They are the cyborg chickens of Colorado Springs: Garden of the Gods, Sans Luxe Apartments, the Broadmoor Heights church and the underground of that district. Lead them to the coop at Ranger HQ."},
+      "sources": [
+        {"name": "Player Assist", "url": "https://playerassist.com/wasteland-3-how-to-get-poultron-companion/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10228-wasteland-3-animal-companions-perks-bonuses-and-the-best-companions-from-the-animal-whisperer-skill"}
+      ]
+    },
+    {
       "achievement": "Toaster_Expert",
       "missable": true,
       "tip": {"fr": "Monte la réparation de grille-pain et garde les cinq pièces dorées que tu en sors : ne les vends surtout pas.", "en": "Level up Toaster Repair and keep the five golden parts you get out of them: never sell them."},
@@ -68,6 +77,14 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/208679/article/wasteland-3-how-to-get-the-best-armor-in-the-game-and-a-gold-toaster-secrets-guide/"},
         {"name": "Player Assist", "url": "https://playerassist.com/wasteland-3-golden-toaster-guide/"}
+      ]
+    },
+    {
+      "achievement": "Menagerie",
+      "tip": {"fr": "La compétence pour apprivoiser les animaux (Animal Whisperer en anglais) est indispensable. Donne-la tôt à un seul membre de l'équipe.", "en": "The Animal Whisperer skill is required. Give it early to a single squad member."},
+      "sources": [
+        {"name": "Player Assist", "url": "https://playerassist.com/wasteland-3-how-to-get-poultron-companion/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10228-wasteland-3-animal-companions-perks-bonuses-and-the-best-companions-from-the-animal-whisperer-skill"}
       ]
     },
     {

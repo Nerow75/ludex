@@ -41,11 +41,91 @@
   },
   "tips": [
     {
+      "achievement": "Achievement1",
+      "tip": {"fr": "Seules les missions principales comptent : ce sont elles qui font avancer l'histoire. Les quêtes facultatives peuvent attendre.", "en": "Only the assigned quests count: they are the ones that move the story on. Optional quests can wait."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6697-monster-hunter-world-hunter-rank-guide-how-hunter-rank-works-and-what-it-means-to-you"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/monster-hunter-world-iceborne-guide-how-to-unlock-the-5-secret-endgame-monsters-and-increase-master-rank-quickly"}
+      ]
+    },
+    {
+      "achievement": "Achievement2",
+      "tip": {"fr": "Seules les missions principales comptent : ce sont elles qui font avancer l'histoire. Les quêtes facultatives peuvent attendre.", "en": "Only the assigned quests count: they are the ones that move the story on. Optional quests can wait."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6697-monster-hunter-world-hunter-rank-guide-how-hunter-rank-works-and-what-it-means-to-you"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/monster-hunter-world-iceborne-guide-how-to-unlock-the-5-secret-endgame-monsters-and-increase-master-rank-quickly"}
+      ]
+    },
+    {
+      "achievement": "Achievement3",
+      "tip": {"fr": "Seules les missions principales comptent : ce sont elles qui font avancer l'histoire. Les quêtes facultatives peuvent attendre.", "en": "Only the assigned quests count: they are the ones that move the story on. Optional quests can wait."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6697-monster-hunter-world-hunter-rank-guide-how-hunter-rank-works-and-what-it-means-to-you"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/monster-hunter-world-iceborne-guide-how-to-unlock-the-5-secret-endgame-monsters-and-increase-master-rank-quickly"}
+      ]
+    },
+    {
+      "achievement": "Achievement4",
+      "tip": {"fr": "Seules les missions principales comptent : ce sont elles qui font avancer l'histoire. Les quêtes facultatives peuvent attendre.", "en": "Only the assigned quests count: they are the ones that move the story on. Optional quests can wait."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6697-monster-hunter-world-hunter-rank-guide-how-hunter-rank-works-and-what-it-means-to-you"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/monster-hunter-world-iceborne-guide-how-to-unlock-the-5-secret-endgame-monsters-and-increase-master-rank-quickly"}
+      ]
+    },
+    {
+      "achievement": "Achievement6",
+      "tip": {"fr": "Seules les missions principales comptent : ce sont elles qui font avancer l'histoire. Les quêtes facultatives peuvent attendre.", "en": "Only the assigned quests count: they are the ones that move the story on. Optional quests can wait."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6697-monster-hunter-world-hunter-rank-guide-how-hunter-rank-works-and-what-it-means-to-you"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/monster-hunter-world-iceborne-guide-how-to-unlock-the-5-secret-endgame-monsters-and-increase-master-rank-quickly"}
+      ]
+    },
+    {
+      "achievement": "Achievement7",
+      "tip": {"fr": "Seules les missions principales comptent : ce sont elles qui font avancer l'histoire. Les quêtes facultatives peuvent attendre.", "en": "Only the assigned quests count: they are the ones that move the story on. Optional quests can wait."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6697-monster-hunter-world-hunter-rank-guide-how-hunter-rank-works-and-what-it-means-to-you"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/monster-hunter-world-iceborne-guide-how-to-unlock-the-5-secret-endgame-monsters-and-increase-master-rank-quickly"}
+      ]
+    },
+    {
+      "achievement": "Achievement10",
+      "tip": {"fr": "Les contrats se choisissent au camp, au Resource Center (nom anglais). Chacun ne se refait qu'un nombre limité de fois : repasse souvent en prendre d'autres.", "en": "Investigations are picked at the Resource Center. Each can only be repeated a limited number of times: come back often for more."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/136273/article/monster-hunter-world-best-ways-to-earn-cash-fast-zenny-farming-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6775-monster-hunter-world-tempered-monsters-augmentation-decoration-farming-and-the-endgame-explained"}
+      ]
+    },
+    {
+      "achievement": "Achievement11",
+      "tip": {"fr": "Les contrats se choisissent au camp, au Resource Center (nom anglais). Chacun ne se refait qu'un nombre limité de fois : repasse souvent en prendre d'autres.", "en": "Investigations are picked at the Resource Center. Each can only be repeated a limited number of times: come back often for more."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/136273/article/monster-hunter-world-best-ways-to-earn-cash-fast-zenny-farming-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6775-monster-hunter-world-tempered-monsters-augmentation-decoration-farming-and-the-endgame-explained"}
+      ]
+    },
+    {
       "achievement": "Achievement16",
       "tip": {"fr": "Dès que tu peux explorer la première région, trouve un coin de pêche, choisis la canne dans la barre d'objets et lance. Ne ramène la ligne que quand la manette vibre franchement.", "en": "As soon as you can explore the first region, find a fishing spot, pick the rod in the item bar and cast. Only reel in when the controller rumbles steadily."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/136245/article/monster-hunter-world-how-to-fish-angling-for-a-bite-guide/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/monster-hunter-world-complete-guide-weapon-skills-farming-money-armor-crafting-recipes-monster-weakness-and-more"}
+      ]
+    },
+    {
+      "achievement": "Achievement18",
+      "tip": {"fr": "Attaque en l'air, en sautant d'un rebord par exemple. L'Insect Glaive (nom anglais) saute sans rebord : c'est l'arme la plus simple pour ça.", "en": "Attack from the air, by jumping off a ledge for example. The insect glaive jumps without a ledge: it is the easiest weapon for this."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6547-monster-hunter-world-weapons-tier-list-weapon-classes-and-how-to-pick-the-best-weapon-explained"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3000-monster-hunter-world.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement19",
+      "tip": {"fr": "Un poisson très rare, qui n'est pas là à chaque visite. S'il manque, recharge la zone et reviens.", "en": "A very rare fish that is not there on every visit. If it is missing, reset the area and come back."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/136480/article/monster-hunter-world-how-to-catch-prehistoric-fish-living-fossil-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6648-monster-hunter-world-capture-guide-how-to-capture-monsters-and-get-pets-and-should-you-capture-or-kill"}
       ]
     },
     {
@@ -120,6 +200,38 @@
       ]
     },
     {
+      "achievement": "Achievement44",
+      "tip": {"fr": "La fusée se lance pendant une quête, même déjà commencée. D'autres joueurs peuvent alors te rejoindre en pleine chasse.", "en": "The flare is fired during a quest, even one already under way. Other players can then join you in the middle of the hunt."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/134756/article/monster-hunter-world-10-beginner-tips-to-help-you-get-started/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6642-monster-hunter-world-guide-beginners-tips-for-new-players-plus-advanced-strategy-loot-locations"}
+      ]
+    },
+    {
+      "achievement": "Achievement46",
+      "tip": {"fr": "Une fusée de détresse suffit à remplir ta partie : jusqu'à trois joueurs peuvent te rejoindre, même en cours de quête.", "en": "An SOS flare is enough to fill your session: up to three players can join you, even mid-quest."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/134756/article/monster-hunter-world-10-beginner-tips-to-help-you-get-started/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6642-monster-hunter-world-guide-beginners-tips-for-new-players-plus-advanced-strategy-loot-locations"}
+      ]
+    },
+    {
+      "achievement": "Achievement47",
+      "tip": {"fr": "Une fusée de détresse suffit à remplir ta partie : jusqu'à trois joueurs peuvent te rejoindre, même en cours de quête.", "en": "An SOS flare is enough to fill your session: up to three players can join you, even mid-quest."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/134756/article/monster-hunter-world-10-beginner-tips-to-help-you-get-started/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6642-monster-hunter-world-guide-beginners-tips-for-new-players-plus-advanced-strategy-loot-locations"}
+      ]
+    },
+    {
+      "achievement": "Achievement57",
+      "tip": {"fr": "Il faut finir l'histoire de l'extension Iceborne. Cette région s'ouvre après le générique.", "en": "You need to finish the story of the Iceborne expansion. This region opens after the credits."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8963-monster-hunter-world-iceborne-moly-capture-and-unlocking-the-creatures-of-the-earth-trophyachievement"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/monster-hunter-world-iceborne-guide-how-to-unlock-the-5-secret-endgame-monsters-and-increase-master-rank-quickly"}
+      ]
+    },
+    {
       "achievement": "Achievement65",
       "tip": {"fr": "Elle se montre près de l'eau chaude. Pars sans ton compagnon, qui pourrait la faire fuir, approche en douceur et sors le filet. Si elle n'est pas là, recharge la région et reviens.", "en": "It shows up near hot water. Leave your companion at home, as it could scare it away, sneak up and use the net. If it is not there, reload the region and come back."},
       "spoiler": {"fr": "C'est un macaque doré. Regarde d'abord la zone 2 du Givre éternel, au milieu de la source chaude.", "en": "It is a golden macaque. Check area 2 of the Hoarfrost Reach first, in the middle of the hot spring."},
@@ -154,6 +266,14 @@
       "sources": [
         {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8965-monster-hunter-world-iceborne-rare-endemic-life-capture-where-to-find-rare-endemic-life-for-trophies-and-achievements"},
         {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/mhw-monster-hunter-world-iceborne-submerged-mystery-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement96",
+      "tip": {"fr": "Attends que le monstre boite, pose un piège, puis lance des bombes tranquillisantes dès qu'il est pris. Seules les quêtes de rang maître comptent.", "en": "Wait until the monster limps, set a trap, then throw tranq bombs as soon as it is caught. Only master rank quests count."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/136627/article/monster-hunter-world-how-to-capture-large-monsters-bonus-items-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/5-tips-for-monster-hunter-world-beginners/"}
       ]
     }
   ]

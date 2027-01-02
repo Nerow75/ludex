@@ -1,7 +1,7 @@
 {
   "appid": 1325200,
   "game": "Nioh 2",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {},
   "tips": [
     {
@@ -43,6 +43,14 @@
         {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9549-nioh-2-revenant-guide-how-to-get-glory-and-ochoko-cups"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/nioh-2-revenant-glory-guide/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/194051/article/nioh-2-12-tips-to-help-you-get-started-slaying-yokai-beginners-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_COMPLETE_KODAMA",
+      "tip": {"fr": "Ramasse-les dès que tu en vois, sans attendre la fin du jeu : chacun active des bénédictions au sanctuaire.", "en": "Pick them up as you go, do not wait for the end of the game: they activate blessings at the shrine."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/nioh-2-guide-15-tips-and-tricks-for-beginners-you-need-to-know"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-kodama-locations-in-nioh-2/"}
       ]
     },
     {
