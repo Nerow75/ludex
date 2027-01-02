@@ -31,12 +31,52 @@
       ]
     },
     {
+      "achievement": "5",
+      "tip": {"fr": "Mission de l'histoire principale : elle arrive d'elle-même, rien à préparer.", "en": "Main story mission: it comes on its own, nothing to prepare."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/starfield-main-quest-list-all-main-missions/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/starfield-achievements-guide/"}
+      ]
+    },
+    {
       "achievement": "6",
       "tip": {"fr": "Sauvegarde avant cette mission : un choix important t'attend, et tu ne pourras pas tout protéger.", "en": "Save before this mission: an important choice awaits, and you cannot protect everything."},
       "spoiler": {"fr": "L'histoire te fait choisir entre la Loge et l'Œil. Un compagnon du lieu abandonné meurt : va là où se trouve ton préféré.", "en": "The story makes you choose between the Lodge and the Eye. A companion at the place you leave dies: go where your favourite is."},
       "sources": [
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/high-price-to-pay-choice-starfield/"},
         {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/14790-starfield-high-price-to-pay-choice-defend-the-lodge-or-the-eye-and-can-you-save-everyone"}
+      ]
+    },
+    {
+      "achievement": "7",
+      "tip": {"fr": "Mission de l'histoire principale : elle arrive d'elle-même, rien à préparer.", "en": "Main story mission: it comes on its own, nothing to prepare."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/starfield-main-quest-list-all-main-missions/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/starfield-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "8",
+      "tip": {"fr": "Mission de l'histoire principale : elle arrive d'elle-même, rien à préparer.", "en": "Main story mission: it comes on its own, nothing to prepare."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/starfield-main-quest-list-all-main-missions/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/starfield-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "9",
+      "tip": {"fr": "Mission de l'histoire principale : elle arrive d'elle-même, rien à préparer.", "en": "Main story mission: it comes on its own, nothing to prepare."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/starfield-main-quest-list-all-main-missions/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/starfield-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "10",
+      "tip": {"fr": "C'est la toute dernière mission de l'histoire principale.", "en": "It is the very last mission of the main story."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/starfield-main-quest-list-all-main-missions/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/starfield-achievements-guide/"}
       ]
     },
     {
@@ -48,11 +88,35 @@
       ]
     },
     {
+      "achievement": "12",
+      "tip": {"fr": "Mission de l'Avant-garde de l'UC. Il faut d'abord t'y engager, puis enchaîner ses missions.", "en": "UC Vanguard mission. Join them first, then play their missions one after the other."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-devils-you-know-starfield/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/starfield-achievements-guide/"}
+      ]
+    },
+    {
+      "achievement": "13",
+      "tip": {"fr": "Une des dernières missions de l'Avant-garde de l'UC. Il faut d'abord t'y engager, puis tout enchaîner.", "en": "One of the last UC Vanguard missions. Join them first, then play them all in a row."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/a-legacy-forged-starfield/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/starfield-achievements-guide/"}
+      ]
+    },
+    {
       "achievement": "14",
       "tip": {"fr": "Aucune faction n'en ferme une autre : rejoins-les toutes dans la même partie.", "en": "No faction locks out another: join them all in the same run."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/473992/article/starfield-how-to-join-all-factions/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/join-freestar-collective-starfield/"}
+      ]
+    },
+    {
+      "achievement": "15",
+      "tip": {"fr": "Mission de la Police de Liber Astra, les Freestar Rangers. Il faut d'abord t'y engager, puis enchaîner leurs missions.", "en": "Freestar Rangers mission. Join them first, then play their missions one after the other."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/surgical-strike-starfield/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/starfield-achievements-guide/"}
       ]
     },
     {
@@ -123,11 +187,28 @@
       ]
     },
     {
+      "achievement": "24",
+      "tip": {"fr": "Construis une liaison de cargaison dans chaque avant-poste, puis relie-les entre eux. La compétence Habitation planétaire augmente le nombre d'avant-postes permis.", "en": "Build a cargo link in each outpost, then connect them to each other. The Planetary Habitation skill raises the number of outposts you can have."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/cargo-link-starfield/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/starfield-how-to-build-outposts-and-bases/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/starfield-how-to-build-outposts-best-locations/"}
+      ]
+    },
+    {
       "achievement": "25",
       "tip": {"fr": "Pose des extracteurs sur un gisement de ton avant-poste : ils produisent sans toi.", "en": "Place extractors on a deposit at your outpost: they produce without you."},
       "sources": [
         {"name": "Insider Gaming", "url": "https://insider-gaming.com/starfield-how-to-build-outposts-best-locations/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/475237/article/starfield-how-to-build-your-first-mining-outpost/"}
+      ]
+    },
+    {
+      "achievement": "31",
+      "tip": {"fr": "Prends des missions courtes sur les panneaux de missions. La Police de Liber Astra (Freestar Rangers), à Akila City, en a un par exemple.", "en": "Take short missions from the mission boards. The Freestar Rangers in Akila City have one, for example."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/starfield-factions-guide-all-factions-and-their-questlines.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/473992/article/starfield-how-to-join-all-factions/"}
       ]
     },
     {
@@ -180,6 +261,14 @@
       "sources": [
         {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/thirst-for-knowledge-starfield/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/473984/article/starfield-how-to-get-permanent-upgrades/"}
+      ]
+    },
+    {
+      "achievement": "44",
+      "tip": {"fr": "Atterris sur des planètes riches en faune et chasse ce que tu croises : tu gagnes aussi beaucoup d'expérience.", "en": "Land on planets with plenty of wildlife and hunt what you meet: it also gives a lot of experience."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/farm-xp-easy-starfield/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/475580/article/starfield-how-to-level-up-faster/"}
       ]
     },
     {
@@ -284,6 +373,46 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/510938/article/how-to-start-the-starfield-shattered-space-dlc/"},
         {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-start-shattered-space-starfield/"}
+      ]
+    },
+    {
+      "achievement": "69",
+      "tip": {"fr": "Les incursions arrivent avec l'extension Terran Armada et t'opposent surtout à des robots. L'effet légendaire Saboteur (nom anglais) peut les détruire d'un coup.", "en": "Incursions come with the Terran Armada add-on and mostly pit you against robots. The Saboteur legendary effect can destroy them at once."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/starfield-free-lanes-and-terran-armada-15-things-you-need-to-know"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/starfield-ps5-freelanes-terran-armada-update/"}
+      ]
+    },
+    {
+      "achievement": "70",
+      "tip": {"fr": "Les incursions arrivent avec l'extension Terran Armada et t'opposent surtout à des robots. L'effet légendaire Saboteur (nom anglais) peut les détruire d'un coup.", "en": "Incursions come with the Terran Armada add-on and mostly pit you against robots. The Saboteur legendary effect can destroy them at once."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/starfield-free-lanes-and-terran-armada-15-things-you-need-to-know"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/starfield-ps5-freelanes-terran-armada-update/"}
+      ]
+    },
+    {
+      "achievement": "71",
+      "tip": {"fr": "Les incursions arrivent avec l'extension Terran Armada et t'opposent surtout à des robots. L'effet légendaire Saboteur (nom anglais) peut les détruire d'un coup.", "en": "Incursions come with the Terran Armada add-on and mostly pit you against robots. The Saboteur legendary effect can destroy them at once."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/starfield-free-lanes-and-terran-armada-15-things-you-need-to-know"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/starfield-ps5-freelanes-terran-armada-update/"}
+      ]
+    },
+    {
+      "achievement": "75",
+      "tip": {"fr": "Il faut du X-Tech, une ressource ajoutée par la mise à jour Free Lanes. Les boss des lieux que tu explores en donnent.", "en": "You need X-Tech, a resource added by the Free Lanes update. Bosses in the places you explore give some."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/starfield-free-lanes-and-terran-armada-15-things-you-need-to-know"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/starfield-ps5-freelanes-terran-armada-update/"}
+      ]
+    },
+    {
+      "achievement": "82",
+      "tip": {"fr": "Avant de commencer une nouvelle partie +, range tes objets dans le Quantum Entanglement Device (nom anglais). Tu les retrouves ensuite dans le nouvel univers.", "en": "Before you start New Game Plus, store your items in the Quantum Entanglement Device. You then get them back in the new universe."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/starfield-free-lanes-and-terran-armada-15-things-you-need-to-know"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/starfield-ps5-freelanes-terran-armada-update/"}
       ]
     }
   ]

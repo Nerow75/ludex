@@ -1,7 +1,7 @@
 {
   "appid": 1259420,
   "game": "Days Gone",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "DG1_ACH_0": {"fr": "Simple égratignure", "en": "Just a Flesh Wound"},
     "DG1_ACH_1": {"fr": "Livraison spéciale", "en": "Special Delivery"},
@@ -23,6 +23,15 @@
     "DG1_ACH_66": {"fr": "Le cadeau de Sarah", "en": "Sarah's Gift"}
   },
   "tips": [
+    {
+      "achievement": "DG1_ACH_12",
+      "tip": {"fr": "Il y a 14 camps. Élimine tout le monde, puis trouve la trappe du bunker : sans elle, le camp ne compte pas.", "en": "There are 14 camps. Kill everyone, then find the bunker hatch: without it, the camp does not count."},
+      "sources": [
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/days-gone-guide-all-ambush-camp-locations"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-crossbow-bolts-days-gone/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/days-gone-bear-creek-hot-spring-bunker-location/"}
+      ]
+    },
     {
       "achievement": "DG1_ACH_13",
       "tip": {"fr": "Brûle chaque nid avec un cocktail Molotov. Garde-en plusieurs : tu en trouves souvent autour de la zone.", "en": "Burn each nest with a Molotov cocktail. Keep several: you often find some around the area."},
@@ -65,11 +74,43 @@
       ]
     },
     {
+      "achievement": "DG1_ACH_20",
+      "tip": {"fr": "Prends tôt la compétence qui répare les armes de mêlée avec de la ferraille : ta meilleure arme fabriquée te servira bien plus longtemps.", "en": "Take the skill that repairs melee weapons with scrap early: your best crafted weapon will serve you much longer."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173416/article/days-gone-11-tips-to-help-you-survive-the-freak-apocalypse-beginners-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/days-gone-best-melee-skills/"}
+      ]
+    },
+    {
       "achievement": "DG1_ACH_21",
       "tip": {"fr": "Les carreaux incendiaires demandent d'avoir vidé 8 camps ennemis, et les explosifs 12. Les autres viennent avec l'histoire.", "en": "Incendiary bolts require 8 cleared ambush camps, and explosive ones 12. The others come with the story."},
       "sources": [
         {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/days-gone/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-crossbow-bolts-days-gone/"}
+      ]
+    },
+    {
+      "achievement": "DG1_ACH_22",
+      "tip": {"fr": "Tout s'achète chez le mécanicien d'un camp. Il faut des crédits et la confiance du camp : fais donc d'abord ses missions.", "en": "Everything is bought from a camp mechanic. You need credits and the trust of the camp: so do its missions first."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/bike-upgrades-days-gone/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/how-and-where-to-upgrade-your-bike-in-this-month-s-ps-plus-game-days-gone"}
+      ]
+    },
+    {
+      "achievement": "DG1_ACH_23",
+      "tip": {"fr": "Va voir le mécanicien d'un camp allié et achète n'importe quelle amélioration. Il faut des crédits et la confiance du camp.", "en": "See the mechanic in a friendly camp and buy any upgrade. You need credits and the trust of the camp."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/bike-upgrades-days-gone/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/how-and-where-to-upgrade-your-bike-in-this-month-s-ps-plus-game-days-gone"}
+      ]
+    },
+    {
+      "achievement": "DG1_ACH_24",
+      "tip": {"fr": "Il faut d'abord acheter la nitro chez le mécanicien d'un camp, une fois sa confiance gagnée.", "en": "First buy nitro from a camp mechanic, once you have earned their trust."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/bike-upgrades-days-gone/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/how-and-where-to-upgrade-your-bike-in-this-month-s-ps-plus-game-days-gone"}
       ]
     },
     {
@@ -86,6 +127,14 @@
       "sources": [
         {"name": "GamingBolt", "url": "https://gamingbolt.com/days-gone-guide-how-to-level-up-quickly-earn-money-faster-and-more"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/farm-freaker-ears-days-gone/"}
+      ]
+    },
+    {
+      "achievement": "DG1_ACH_28",
+      "tip": {"fr": "Impossible à rater : l'histoire te donne d'elle-même sept souvenirs de personnages.", "en": "Cannot be missed: the story hands you seven character collectibles on its own."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/6483-days-gone.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173670/article/days-gone-character-collectibles-guide-all-33-locations/"}
       ]
     },
     {
@@ -162,6 +211,33 @@
       ]
     },
     {
+      "achievement": "DG1_ACH_39",
+      "tip": {"fr": "L'expérience te donne des points de compétence. Les missions en rapportent le plus : fais aussi celles des camps.", "en": "Experience gives you skill points. Missions pay the most: do the camp ones too."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/days-gone-guide-how-to-level-up-quickly-earn-money-faster-and-more"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173416/article/days-gone-11-tips-to-help-you-survive-the-freak-apocalypse-beginners-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/days-gone-best-ranged-skills/"}
+      ]
+    },
+    {
+      "achievement": "DG1_ACH_40",
+      "tip": {"fr": "L'expérience te donne des points de compétence. Les missions en rapportent le plus : fais aussi celles des camps.", "en": "Experience gives you skill points. Missions pay the most: do the camp ones too."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/days-gone-guide-how-to-level-up-quickly-earn-money-faster-and-more"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173416/article/days-gone-11-tips-to-help-you-survive-the-freak-apocalypse-beginners-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/days-gone-best-ranged-skills/"}
+      ]
+    },
+    {
+      "achievement": "DG1_ACH_41",
+      "tip": {"fr": "L'expérience te donne des points de compétence. Les missions en rapportent le plus : fais aussi celles des camps.", "en": "Experience gives you skill points. Missions pay the most: do the camp ones too."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/days-gone-guide-how-to-level-up-quickly-earn-money-faster-and-more"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173416/article/days-gone-11-tips-to-help-you-survive-the-freak-apocalypse-beginners-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/days-gone-best-ranged-skills/"}
+      ]
+    },
+    {
       "achievement": "DG1_ACH_42",
       "tip": {"fr": "Les missions de l'histoire rapportent le plus d'expérience, puis celles des camps. Les hordes et les camps ennemis comblent le reste.", "en": "Story missions give the most experience, then camp missions. Hordes and enemy camps make up the rest."},
       "sources": [
@@ -179,6 +255,15 @@
       ]
     },
     {
+      "achievement": "DG1_ACH_44",
+      "tip": {"fr": "Fabrique des carreaux d'arbalète en série, avec les plantes et la ferraille que tu ramasses. Fouille les voitures : elles sont pleines de ferraille.", "en": "Craft crossbow bolts in bulk, with the plants and scrap you pick up. Search cars: they are full of scrap."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/ammo-storage-craft-days-gone/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-get-scraps-days-gone/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/days-gone-15-basic-tips-and-tricks-to-keep-in-mind-while-playing"}
+      ]
+    },
+    {
       "achievement": "DG1_ACH_46",
       "tip": {"fr": "Attaque en plein jour : la horde dort, serrée dans son repaire. Arrive avec des cocktails Molotov, du napalm, des explosifs et une arme automatique à gros chargeur, et lance tout sur le tas dès le départ.", "en": "Attack in daylight: the horde is asleep, packed inside its den. Bring Molotovs, napalm, explosives and an automatic weapon with a big magazine, and throw everything at the pile right away."},
       "sources": [
@@ -187,8 +272,32 @@
       ]
     },
     {
+      "achievement": "DG1_ACH_61",
+      "tip": {"fr": "Les hordes grossissent avec le temps. Équipe des injecteurs qui vont avec ta façon de jouer avant de lancer la partie.", "en": "Hordes grow over time. Equip injectors that fit the way you play before you start the run."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/all-days-gone-remastered-new-modes-explained-horde-assault-permadeath-speedrun/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/days-gone-remastered-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "DG1_ACH_62",
+      "tip": {"fr": "Les hordes grossissent avec le temps. Équipe des injecteurs qui vont avec ta façon de jouer avant de lancer la partie.", "en": "Hordes grow over time. Equip injectors that fit the way you play before you start the run."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/all-days-gone-remastered-new-modes-explained-horde-assault-permadeath-speedrun/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/days-gone-remastered-trophaeen-guide/"}
+      ]
+    },
+    {
       "achievement": "DG1_ACH_63",
       "tip": {"fr": "Avant la partie, équipe des injecteurs qui vont avec ta façon de jouer. Certains t'aident, d'autres durcissent la partie : lis bien leur effet.", "en": "Before the run, equip injectors that suit the way you play. Some help you, others make the run harder: read their effect carefully."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/all-days-gone-remastered-new-modes-explained-horde-assault-permadeath-speedrun/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/days-gone-remastered-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "DG1_ACH_64",
+      "tip": {"fr": "Chaque niveau débloque des récompenses, dont des personnages jouables. Choisis des injecteurs qui t'aident : survivre devient bien plus simple.", "en": "Each level unlocks rewards, playable characters included. Pick injectors that help you: surviving gets much easier."},
       "sources": [
         {"name": "Insider Gaming", "url": "https://insider-gaming.com/all-days-gone-remastered-new-modes-explained-horde-assault-permadeath-speedrun/"},
         {"name": "S4G", "url": "https://space4games.com/de/games/days-gone-remastered-trophaeen-guide/"}
