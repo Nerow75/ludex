@@ -3,6 +3,7 @@
 //! de la liste faite ici.
 
 mod animal_well;
+mod bloodstained;
 mod cassette_beasts;
 mod celeste;
 mod elden_ring;
@@ -16,9 +17,11 @@ mod ori;
 mod palworld;
 mod planet_crafter;
 mod rain_world;
+mod sekiro;
 mod tunic;
 mod unity;
 mod unreal;
+mod wobbly_life;
 
 use crate::saves::Env;
 use crate::{blocking, AppState};
@@ -84,6 +87,8 @@ enum Naming {
     Latest(&'static str),
     /// `001030636861~001031322806.tunic` : la partie, puis une copie de plus à chaque sauvegarde. Seule la plus récente compte.
     PerRun(&'static str),
+    /// Ce fichier, dans un dossier par partie : `SaveSlot_1/PlayerData_1.sav`. Le numéro est celui du dossier.
+    InSlot(&'static str, &'static str),
 }
 
 /// Nom de la partie, lu dans un autre fichier que la sauvegarde.
@@ -336,6 +341,39 @@ const SOURCES: &[Source] = &[
         read: Read::One(cassette_beasts::read),
         title: None,
     },
+    Source {
+        map: 692_850,
+        links: include_str!("map_saves/692850.json"),
+        base: Base::Local,
+        folders: &["BloodstainedRotN", "Saved", "SaveGames"],
+        levels: 0,
+        inner: &[""],
+        naming: Naming::Counted("Story_Slot", ".sav", 0),
+        read: Read::One(bloodstained::read),
+        title: None,
+    },
+    Source {
+        map: 1_211_020,
+        links: include_str!("map_saves/1211020.json"),
+        base: Base::LocalLow,
+        folders: &["RubberBandGames", "Wobbly Life", "Save"],
+        levels: 3,
+        inner: &[""],
+        naming: Naming::InSlot("SaveSlot_", "PlayerData_1.sav"),
+        read: Read::One(wobbly_life::read),
+        title: None,
+    },
+    Source {
+        map: 814_380,
+        links: include_str!("map_saves/814380.json"),
+        base: Base::Roaming,
+        folders: &["Sekiro"],
+        levels: 1,
+        inner: &[""],
+        naming: Naming::Only("S0000.sl2"),
+        read: Read::Many(sekiro::read),
+        title: None,
+    },
 ];
 
 /// Points de la carte, chacun avec ses conditions : une seule vraie suffit.
@@ -355,7 +393,7 @@ struct Name {
     label: Option<String>,
 }
 
-fn name_of(naming: Naming, file: &str) -> Option<Name> {
+fn name_of(naming: Naming, folder: &str, file: &str) -> Option<Name> {
     match naming {
         Naming::Numbered => {
             let number = file.strip_prefix("user")?.strip_suffix(".dat")?.parse().ok().filter(|n| (1..=4).contains(n))?;
@@ -383,6 +421,10 @@ fn name_of(naming: Naming, file: &str) -> Option<Name> {
             (digits(who) && digits(slot)).then(|| Name { group: who.into(), number: who.parse().ok().map(|n: u32| n + 1), label: None })
         }
         Naming::Only(only) => (file == only).then(|| Name { group: file.into(), number: Some(1), label: None }),
+        Naming::InSlot(start, only) => {
+            let slot = folder.rsplit('/').next()?.strip_prefix(start)?.parse().ok().filter(|n| (1..=99).contains(n))?;
+            (file == only).then(|| Name { group: file.into(), number: Some(slot), label: None })
+        }
         Naming::Latest(end) => file.ends_with(end).then(|| Name { group: end.into(), number: Some(1), label: None }),
         Naming::PerRun(end) => {
             let stem = file.strip_suffix(end)?;
@@ -444,7 +486,7 @@ fn candidates(source: &Source, env: &Env) -> Vec<Candidate> {
     let folders = folders.iter().flat_map(|(folder, dir)| source.inner.iter().map(move |inner| (folder, if inner.is_empty() { dir.clone() } else { dir.join(inner) })));
     for (folder, dir) in folders {
         for (file, path) in entries(&dir, false) {
-            let Some(name) = name_of(source.naming, &file) else { continue };
+            let Some(name) = name_of(source.naming, folder, &file) else { continue };
             let Ok(meta) = fs::metadata(&path) else { continue };
             let Ok(modified) = meta.modified() else { continue };
             if meta.len() == 0 || meta.len() > MAX_FILE {
@@ -630,7 +672,7 @@ mod tests {
     }
 
     /// Sortes de points que la sauvegarde ne permet pas de cocher à coup sûr, ou qui reviennent.
-    const BY_HAND: &[(u32, &[&str])] = &[(8_190, &["place", "bridge", "base"]), (1_546_970, &["jump", "bribe"]), (1_546_990, &["store", "bandit"]), (1_623_730, &["skilltree"]), (553_420, &["shop"]), (813_230, &["telephone"]), (1_321_440, &["altar"]), (371_660, &["animal", "hunt"]), (1_245_620, &["landmark", "shrine", "dungeon", "cave", "tunnel", "evergaol", "cross"])];
+    const BY_HAND: &[(u32, &[&str])] = &[(8_190, &["place", "bridge", "base"]), (1_546_970, &["jump", "bribe"]), (1_546_990, &["store", "bandit"]), (1_623_730, &["skilltree"]), (553_420, &["shop"]), (813_230, &["telephone"]), (1_321_440, &["altar"]), (1_211_020, &["job", "race"]), (692_850, &["hpup", "mpup", "ammoup", "chest", "wall"]), (371_660, &["animal", "hunt"]), (1_245_620, &["landmark", "shrine", "dungeon", "cave", "tunnel", "evergaol", "cross"])];
 
     #[test]
     fn chaque_lien_vise_un_point_de_la_carte() {
@@ -647,20 +689,21 @@ mod tests {
 
     #[test]
     fn seuls_les_noms_du_jeu_sont_lus() {
-        let number = |naming, file| name_of(naming, file).and_then(|n| n.number);
+        let named = |naming, file| name_of(naming, "", file);
+        let number = |naming, file| named(naming, file).and_then(|n| n.number);
         assert_eq!(number(Naming::Numbered, "user2.dat"), Some(2));
         for no in ["user0.dat", "user5.dat", "user1_1.5.78.dat", "user1.dat.bak1", "shared.dat", "userx.dat"] {
-            assert_eq!(name_of(Naming::Numbered, no), None, "{no}");
+            assert_eq!(named(Naming::Numbered, no), None, "{no}");
         }
         assert_eq!(number(Naming::GameSlot, "GameSlot_0.sav"), Some(1));
         for no in ["GameSlot_10.sav", "GameSlot_.sav", "GameSlot_0.sav.bak", "Config.sav"] {
-            assert_eq!(name_of(Naming::GameSlot, no), None, "{no}");
+            assert_eq!(named(Naming::GameSlot, no), None, "{no}");
         }
         assert_eq!((number(Naming::Bare("sav"), "sav"), number(Naming::Bare("sav"), "sav3")), (Some(1), Some(3)));
         for no in ["sav1", "sav02", "sav.bak", "save", "online_sav", "exp1"] {
-            assert_eq!(name_of(Naming::Bare("sav"), no), None, "{no}");
+            assert_eq!(named(Naming::Bare("sav"), no), None, "{no}");
         }
-        let run = |file| name_of(Naming::PerRun(".tunic"), file).map(|n| n.group);
+        let run = |file| named(Naming::PerRun(".tunic"), file).map(|n| n.group);
         assert_eq!(run("001030636861~001031322806.tunic"), run("001030636861.tunic"));
         assert_eq!(run("001030636861.tunic").as_deref(), Some("001030636861"));
         for no in ["~001031322806.tunic", ".tunic", "steam_autocloud.vdf", "001030636861~1.tunic.bak"] {
@@ -668,10 +711,15 @@ mod tests {
         }
         assert_eq!(number(Naming::PerCharacter, "HL-01-12.sav"), Some(2));
         for no in ["HL-01.sav", "HL-a-1.sav", "HL--1.sav", "SavedUserOptions.sav", "HL-00-00.sav.bak"] {
-            assert_eq!(name_of(Naming::PerCharacter, no), None, "{no}");
+            assert_eq!(named(Naming::PerCharacter, no), None, "{no}");
         }
-        assert_eq!(name_of(Naming::Any(".sav"), "Partie.sav").and_then(|n| n.label).as_deref(), Some("Partie"));
-        assert_eq!(name_of(Naming::Any(".sav"), ".sav"), None);
+        assert_eq!(named(Naming::Any(".sav"), "Partie.sav").and_then(|n| n.label).as_deref(), Some("Partie"));
+        assert_eq!(named(Naming::Any(".sav"), ".sav"), None);
+        let slot = |folder, file| name_of(Naming::InSlot("SaveSlot_", "PlayerData_1.sav"), folder, file).and_then(|n| n.number);
+        assert_eq!(slot("7656/GameSaves/SaveSlot_3", "PlayerData_1.sav"), Some(3));
+        for (folder, file) in [("7656/GameSaves/SaveSlot_3", "PlayerData_2.sav"), ("7656/GameSaves/SaveSlot_0", "PlayerData_1.sav"), ("7656/Settings/Copie", "PlayerData_1.sav"), ("", "PlayerData_1.sav")] {
+            assert_eq!(slot(folder, file), None, "{folder}/{file}");
+        }
     }
 
     #[test]

@@ -49,7 +49,7 @@ pub fn read(raw: &[u8]) -> Option<Party> {
     if raw.get(..4)? != VERSION || raw.len() < FIRST + SLOTS * SLOT {
         return None;
     }
-    let slots = raw.get(FIRST..)?.chunks_exact(SLOT).take(SLOTS).zip(0..);
+    let slots = raw.get(FIRST..)?.as_chunks::<SLOT>().0.iter().take(SLOTS).zip(0..);
     // Une partie commencée porte la date de sa dernière sauvegarde.
     let used = slots.filter(|(slot, _)| slot.iter().take(7).any(|b| *b != 0));
     Some(used.map(|(slot, n)| (n, Box::new(Slot(slot.to_vec())) as Box<dyn Progress>)).collect())
