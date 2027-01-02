@@ -18,6 +18,94 @@
   },
   "tips": [
     {
+      "achievement": "ACMirage_Ach_1",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you cannot miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/assassins-creed-mirage-all-story-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_2",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you cannot miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/assassins-creed-mirage-all-story-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_3",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you cannot miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/assassins-creed-mirage-all-story-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_4",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you cannot miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/assassins-creed-mirage-all-story-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_5",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you cannot miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/assassins-creed-mirage-all-story-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_6",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you cannot miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/assassins-creed-mirage-all-story-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_7",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you cannot miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/assassins-creed-mirage-all-story-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_8",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you cannot miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/assassins-creed-mirage-all-story-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_9",
+      "tip": {"fr": "Automatique : ton rang monte avec chaque cible importante de l'histoire, et le dernier arrive vers la fin.", "en": "Automatic: your rank rises with each major story target, and the last one comes near the end."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/assassins-creed-mirage-all-story-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_10",
+      "tip": {"fr": "Il faut 62 points de compétence en tout. L'histoire, les contrats, les récits de Bagdad et certains livres perdus en donnent.", "en": "You need 62 skill points in total. The story, contracts, Tales of Baghdad and some lost books grant them."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/assassins-creed-mirage-all-gameplay-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_11",
+      "tip": {"fr": "Passe chez le forgeron avec du cuir, des lingots d'acier et les bons schémas. Ceux-ci se trouvent surtout dans les coffres d'équipement.", "en": "Visit the blacksmith with leather, steel ingots and the right schematics. Those mostly come from gear chests."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/assassins-creed-mirage-all-gameplay-achievements"}
+      ]
+    },
+    {
       "achievement": "ACMirage_Ach_12",
       "tip": {"fr": "C'est le tailleur qui améliore les tenues, contre des matériaux. Choisis-en une et garde tout pour elle.", "en": "The tailor upgrades outfits, in exchange for materials. Pick one and save everything for it."},
       "sources": [
@@ -31,6 +119,39 @@
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/477656/article/assassins-creed-mirage-how-to-earn-infinite-money-tokens/"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_17",
+      "tip": {"fr": "Il y en a 21, signalés par un aigle sur la carte. Ils servent aussi de points de voyage rapide.", "en": "There are 21 of them, shown by an eagle on the map. They also work as fast travel points."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/assassins-creed-mirage-all-viewpoints"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_19",
+      "tip": {"fr": "Il ne suffit pas de tout visiter : coffres, livres, énigmes et récits de Bagdad comptent aussi.", "en": "Visiting everything is not enough: chests, books, enigmas and Tales of Baghdad count too."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/assassins-creed-mirage-all-locations-tales-of-baghdad"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_20",
+      "tip": {"fr": "Prends-les au tableau des contrats, dans les bureaux de Ceux qu'on ne voit pas. Ils rapportent aussi des points de compétence.", "en": "Pick them up at the contract board in the Hidden Ones' bureaus. They also pay skill points."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/stealth-tips-ac-mirage/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/assassins-creed-mirage-guide-15-tips-and-tricks-to-keep-in-mind"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_21",
+      "tip": {"fr": "Il y en a six sur la carte, et un seul suffit. Ce sont de courtes quêtes : parle à la personne marquée et suis ce qu'elle dit.", "en": "There are six on the map, and one is enough. They are short quests: talk to the marked person and follow what they say."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/assassins-creed-mirage-all-locations-tales-of-baghdad"}
       ]
     },
     {
@@ -58,6 +179,22 @@
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/477657/article/assassins-creed-mirage-how-to-get-components-tool-upgrades-guide/"},
         {"name": "S4G", "url": "https://space4games.com/de/games/assassins-creed-mirage-tipps-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_25",
+      "tip": {"fr": "Vise toujours la tête : ça compte en même temps pour le succès des 20 tirs dans la tête.", "en": "Always aim for the head: it counts toward the 20 headshots achievement at the same time."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/assassins-creed-mirage-all-gameplay-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_26",
+      "tip": {"fr": "Vise la tête à chaque lancer, et tu avances en même temps vers les 75 victimes au couteau.", "en": "Aim for the head on every throw, and you also make progress toward the 75 knife kills."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/assassins-creed-mirage-all-gameplay-achievements"}
       ]
     },
     {
@@ -126,6 +263,33 @@
       ]
     },
     {
+      "achievement": "ACMirage_Ach_40",
+      "tip": {"fr": "Siffle depuis ta cachette : le garde s'approche, et tu n'as plus qu'à frapper.", "en": "Whistle from your hiding spot: the guard walks over, and you only have to strike."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/assassins-creed/ac-mirage/stealth-guide-ac-mirage/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/stealth-tips-ac-mirage/"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_41",
+      "tip": {"fr": "Cet adversaire n'apparaît que si tu te fais assez remarquer dans la ville.", "en": "This opponent only shows up once you have drawn enough attention in the city."},
+      "spoiler": {"fr": "Monte ta notoriété au maximum : ce chasseur vient alors te chercher. Il encaisse beaucoup, garde de quoi te soigner.", "en": "Raise your notoriety to the maximum: this hunter then comes after you. They take a lot of hits, so keep some healing."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/assassins-creed-mirage-all-gameplay-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_42",
+      "tip": {"fr": "Il concerne un type de garde qui appelle des renforts. Prends des couteaux de lancer.", "en": "It involves a type of guard that calls for backup. Bring throwing knives."},
+      "spoiler": {"fr": "La corne pend à la ceinture, dans le dos du sonneur : approche-toi et vise-la avant qu'il te repère.", "en": "The horn hangs from the horn bearer's belt, on their back: get close and aim at it before they spot you."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/assassins-creed-mirage-all-gameplay-achievements"}
+      ]
+    },
+    {
       "achievement": "ACMirage_Ach_43",
       "tip": {"fr": "Chaque meurtre ou vol vu par les gardes fait monter la notoriété, jusqu'à trois niveaux. Une fois au maximum, ne touche plus aux avis de recherche : ils la font baisser.", "en": "Each kill or theft seen by guards raises your notoriety, up to three levels. Once it is at the maximum, leave the wanted posters alone: they lower it."},
       "sources": [
@@ -147,6 +311,39 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/477656/article/assassins-creed-mirage-how-to-earn-infinite-money-tokens/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/remove-ac-mirage-notoriety/"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_46",
+      "tip": {"fr": "Il demande d'améliorer une capacité au maximum. Commence par l'arbre de compétences.", "en": "It requires a fully upgraded ability. Start with the skill tree."},
+      "spoiler": {"fr": "Débloque les améliorations de la Concentration d'Assassin pour viser cinq cibles, puis trouve cinq gardes regroupés.", "en": "Unlock the Assassin's Focus upgrades to target five enemies, then find five guards close together."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/assassins-creed-mirage-all-gameplay-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_48",
+      "tip": {"fr": "Les échafaudages de bois sont partout dans la ville, et chacun se fait tomber d'un geste. Profites-en à chaque fuite.", "en": "Wooden scaffolding is all over the city, and each one comes down in one move. Use it every time you run away."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/assassins-creed-mirage-all-gameplay-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_49",
+      "tip": {"fr": "Le but est de ne jamais être repéré. Prends ton temps, un garde isolé après l'autre.", "en": "The goal is to never get spotted. Take your time, one isolated guard after another."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/assassins-creed-mirage-all-gameplay-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_50",
+      "tip": {"fr": "Porte le corps jusqu'à un tas de foin après chaque élimination. Ça se fait dès ton arrivée en ville.", "en": "Carry the body to a hay pile after each kill. You can do it as soon as you reach the city."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/assassins-creed-mirage-all-gameplay-achievements"}
       ]
     }
   ]

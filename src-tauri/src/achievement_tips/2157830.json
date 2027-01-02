@@ -1,0 +1,94 @@
+{
+  "appid": 2157830,
+  "game": "John Carpenter's Toxic Commando",
+  "checked": "2027-01-01",
+  "hidden": {
+    "BRUTE_CATCHER": {"fr": "Fléau des sbires", "en": "Goon Derailer"},
+    "FEEDERS_SLAYER": {"fr": "Fléau des goinfres", "en": "Slob Slayer"},
+    "BLOODHOUND": {"fr": "Limier", "en": "Bloodhound"},
+    "ELUSIVE_MOSQUITO": {"fr": "Insaisissable", "en": "Elusive"},
+    "FAST_REACTION": {"fr": "Réflexes rapides", "en": "Fast Reflexes"},
+    "CLEAN_RUN": {"fr": "Course parfaite", "en": "Clean Run"},
+    "PROFESSIONAL_SQUAD": {"fr": "Tous des professionnels", "en": "We Are Professionals"},
+    "SAFETY_FIRST": {"fr": "Intouchable", "en": "Untouchable"},
+    "DOORS_DEFENDER": {"fr": "La porte !", "en": "Hold the Door!"},
+    "PERSISTENT": {"fr": "C'est tout ce que vous avez ?", "en": "Is That All You Got?"},
+    "NO_FRIENDLY_FIRE": {"fr": "Tous amis", "en": "We're All Friends Here"}
+  },
+  "tips": [
+    {
+      "achievement": "BULLS_EYE",
+      "tip": {"fr": "Garde la boule de feu pour une défense d'objectif : c'est là que la horde se tasse le plus.", "en": "Save the fireball for an objective you have to defend: that is where the horde packs together most."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/toxic-commando"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/john-carpenters-toxic-commando-strike-build"}
+      ]
+    },
+    {
+      "achievement": "BLOODHOUND",
+      "tip": {"fr": "Ouvre la carte en début de mission et cherche l'icône bleue. L'objet doit encore être sur toi à la fin.", "en": "Open the map at the start of a mission and look for the blue icon. The item must still be on you at the end."},
+      "spoiler": {"fr": "La graine de bourbe te relève si tu tombes, mais elle est alors perdue : il faut en reprendre une.", "en": "The Sludge Seed revives you if you go down, but it is then used up: you need to grab another one."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/toxic-commando"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/john-carpenters-toxic-commando-bloodhound-trophy"}
+      ]
+    },
+    {
+      "achievement": "GOLD_DIGGER",
+      "tip": {"fr": "Cherche les gros amas en forme d'arbre : ils donnent beaucoup d'un coup. Le total se cumule sur toutes les missions.", "en": "Look for the large tree-shaped clusters: they give a lot at once. The total adds up across all missions."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/toxic-commando"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/john-carpenters-toxic-commando-gold-digger-trophy"}
+      ]
+    },
+    {
+      "achievement": "REFUELLER",
+      "tip": {"fr": "Le total se cumule d'une mission à l'autre et avec n'importe quel véhicule. Occupe-toi du plein dès que le groupe trouve un bidon.", "en": "The total carries over between missions and works with any vehicle. Handle the refuel yourself whenever the group finds a gas can."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/toxic-commando"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/john-carpenters-toxic-commando-topped-off-trophy"}
+      ]
+    },
+    {
+      "achievement": "SAVE_AMMO",
+      "tip": {"fr": "Ce sont les ennemis qui foncent sur toi pour exploser. Attends que la horde les entoure, puis tire dessus.", "en": "These are the enemies that rush at you to explode. Wait until the horde surrounds them, then shoot."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/toxic-commando"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/john-carpenters-toxic-commando-ammo-saver-trophy"}
+      ]
+    },
+    {
+      "achievement": "AIR_RAID",
+      "tip": {"fr": "Le drone tire tout seul sur les ennemis proches. Sors-le à chaque recharge, même pendant que tu te déplaces.", "en": "The drone shoots nearby enemies on its own. Bring it out every time it is ready, even while you move."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/toxic-commando"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/john-carpenters-toxic-commando-operator-build"}
+      ]
+    },
+    {
+      "achievement": "ONE_SHOT_TEN_KILLS",
+      "tip": {"fr": "Ouvre une caisse jaune avec une pièce détachée pour avoir une arme lourde, puis garde-la en main jusqu'à un gros attroupement.", "en": "Open a yellow crate with a Spare Part to get a heavy weapon, then keep it in hand until a large crowd gathers."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/toxic-commando"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/john-carpenters-toxic-commando-a-good-deal-trophy"}
+      ]
+    },
+    {
+      "achievement": "DOORS_DEFENDER",
+      "tip": {"fr": "Une défense à préparer : surveille les deux entrées en même temps et ne laisse pas la horde s'entasser.", "en": "A defence to prepare for: watch both entrances at once and never let the horde pile up."},
+      "spoiler": {"fr": "À la fin de la mission, garde un œil sur la porte principale et sur celle du côté.", "en": "At the end of the mission, keep an eye on the front door and on the side gate."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/toxic-commando"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/john-carpenters-toxic-commando-hold-the-door-trophy"}
+      ]
+    },
+    {
+      "achievement": "WEAPON_CONSUMERIST",
+      "tip": {"fr": "Toutes les armes se choisissent dans l'équipement : 16 principales et 3 secondaires. Une seule victime par arme suffit.", "en": "Every weapon can be picked in the loadout menu: 16 primary and 3 secondary. One kill with each is enough."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/toxic-commando"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/john-carpenters-toxic-commando-weapon-connoisseur-trophy"}
+      ]
+    }
+  ]
+}

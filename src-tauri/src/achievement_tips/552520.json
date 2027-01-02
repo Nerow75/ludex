@@ -5,11 +5,27 @@
   "hidden": {},
   "tips": [
     {
+      "achievement": "FC5_Ach_12",
+      "tip": {"fr": "Roule sur les routes et libère les otages que tu croises : les gens sauvés ont souvent une mission ou un renseignement pour toi.", "en": "Drive along the roads and free the hostages you come across: rescued people often have a mission or a lead for you."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/144752/article/far-cry-5-how-to-unlock-every-achievement-trophy-100-completion-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/far-cry-5-complete-guide-cheats-perk-points-skill-guide-crafting-collectibles-and-more"}
+      ]
+    },
+    {
       "achievement": "FC5_Ach_15",
       "tip": {"fr": "Ces chasses au trésor sont les cachettes des survivalistes. Parle aux habitants et fouille les maisons au bord des routes, puis va jusqu'au butin : trouver l'entrée ne suffit pas.", "en": "These treasure hunts are the prepper stashes. Talk to the locals and search houses along the roads, then reach the loot: finding the entrance is not enough."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/144752/article/far-cry-5-how-to-unlock-every-achievement-trophy-100-completion-guide/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/far-cry-5-complete-guide-cheats-perk-points-skill-guide-crafting-collectibles-and-more"}
+      ]
+    },
+    {
+      "achievement": "FC5_Ach_17",
+      "tip": {"fr": "Une seule cascade par région suffit, dans l'ordre que tu veux, dès la fin du prologue.", "en": "One stunt per region is enough, in any order, as soon as the prologue is over."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/144752/article/far-cry-5-how-to-unlock-every-achievement-trophy-100-completion-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/far-cry-5-all-clutch-nixon-stunts-locations-the-greatest-sob-that-ever-lived-achievement"}
       ]
     },
     {
@@ -34,6 +50,56 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/144413/article/far-cry-5-how-to-unlock-every-fishing-rod-master-angler-guide/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/far-cry-5-complete-guide-cheats-perk-points-skill-guide-crafting-collectibles-and-more"}
+      ]
+    },
+    {
+      "achievement": "FC5_Ach_32",
+      "tip": {"fr": "Achète la lunette Marksman Adv-X pour ton fusil, même l'AR-CL de base. Marque la cible : la distance s'affiche, attends d'être au-delà de 150 m.", "en": "Buy the Marksman Adv-X scope for your rifle, even the basic AR-CL. Mark the target: the distance shows, so wait until it is over 150 m."},
+      "spoiler": {"fr": "Un bon endroit : le camp Sacred Skies Youth Camp, dans la région de Faith, depuis les hauteurs.", "en": "A good spot: the Sacred Skies Youth Camp in Faith's region, from higher ground."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/144752/article/far-cry-5-how-to-unlock-every-achievement-trophy-100-completion-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/far-cry-5-ghost-kill-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "FC5_Ach_40",
+      "tip": {"fr": "Inutile de voler. Gare quatre véhicules contre un avion équipé de bombes, monte dedans et lâche une bombe au sol. Tu meurs, mais le succès compte.", "en": "No need to fly. Park four vehicles against a plane that carries bombs, get in and drop a bomb on the ground. You die, but it still counts."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/144752/article/far-cry-5-how-to-unlock-every-achievement-trophy-100-completion-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/far-cry-5-death-from-above-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "FC5_Ach_44",
+      "tip": {"fr": "Ne l'affronte pas sans aide : bois d'abord la préparation « The Furious » (nom anglais), qui décuple tes coups. Les taureaux sont près des fermes, dans la région de John.", "en": "Do not fight it unaided: first take the homeopathic called The Furious, which boosts your punches. Bulls are near the farms in John's region."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/144752/article/far-cry-5-how-to-unlock-every-achievement-trophy-100-completion-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/far-cry-5-wheres-the-beef-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "FC5_Ach_45",
+      "tip": {"fr": "Un tuyau ou une batte suffit, surtout avec la préparation « The Furious » (nom anglais). Cherche les bisons près du Moonflower Trailer Park, dans la région de Faith.", "en": "A pipe or a bat is enough, especially with the homeopathic called The Furious. Look for bison near the Moonflower Trailer Park in Faith's region."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/144752/article/far-cry-5-how-to-unlock-every-achievement-trophy-100-completion-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/far-cry-5-ignoble-beast-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "FC5_Ach_48",
+      "tip": {"fr": "L'atout de maîtrise des mises à mort au corps à corps rend la série bien plus rapide, car tu peux les enchaîner.", "en": "The takedown mastery perk makes this much faster, because you can chain them."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/144752/article/far-cry-5-how-to-unlock-every-achievement-trophy-100-completion-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/far-cry-5-complete-guide-cheats-perk-points-skill-guide-crafting-collectibles-and-more"}
+      ]
+    },
+    {
+      "achievement": "FC5_Ach_49",
+      "tip": {"fr": "Il faut l'atout Saboteur, à 7 points. Ensuite, trouve une voiture avec des ennemis tout près, piège-la et éloigne-toi.", "en": "You need the Saboteur perk, which costs 7 points. Then find a car with enemies close by, rig it and move away."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/144752/article/far-cry-5-how-to-unlock-every-achievement-trophy-100-completion-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/far-cry-5-complete-guide-cheats-perk-points-skill-guide-crafting-collectibles-and-more"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/far-cry-5-explosive-surprise-achievement-guide"}
       ]
     },
     {

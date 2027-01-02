@@ -1,0 +1,102 @@
+{
+  "appid": 1222140,
+  "game": "Detroit: Become Human",
+  "checked": "2027-01-01",
+  "hidden": {
+    "48": {"fr": "SURVIVANTS", "en": "SURVIVORS"},
+    "47": {"fr": "CE SONT NOS HISTOIRES", "en": "THESE ARE OUR STORIES"},
+    "2": {"fr": "MISSION ACCOMPLIE", "en": "MISSION ACCOMPLISHED"},
+    "3": {"fr": "SECRETS", "en": "SECRETS"},
+    "4": {"fr": "DÉVIANT LOCALISÉ", "en": "DEVIANT LOCATED"},
+    "5": {"fr": "NOUS SOMMES LIBRES", "en": "WE ARE FREE"},
+    "6": {"fr": "LÉGITIME DÉFENSE", "en": "DEFEND YOURSELF"},
+    "7": {"fr": "SANG-FROID", "en": "SELF-CONTROL"},
+    "8": {"fr": "AVEUX", "en": "CONFESSION"},
+    "9": {"fr": "ABRI", "en": "SHELTER"},
+    "10": {"fr": "CONNAÎTRE SON PARTENAIRE", "en": "KNOW YOUR PARTNER"},
+    "11": {"fr": "COURS, KARA. COURS !", "en": "RUN KARA RUN"},
+    "12": {"fr": "ARRÊTE-MOI SI TU PEUX", "en": "CATCH IT"},
+    "13": {"fr": "IL FAUT SAUVER HANK", "en": "SAVE HANK"},
+    "14": {"fr": "LA FUITE DU MANOIR", "en": "ESCAPE THE MANOR"},
+    "15": {"fr": "IMPITOYABLE", "en": "RUTHLESS"},
+    "16": {"fr": "DOUTES", "en": "DOUBTS"},
+    "17": {"fr": "LE HÉROS DE JERICHO", "en": "JERICHO'S HERO"},
+    "18": {"fr": "RIEN QU'UNE MACHINE", "en": "JUST A MACHINE"},
+    "19": {"fr": "PREMIER SOURIRE", "en": "A SMILE ON HER FACE"},
+    "20": {"fr": "QUAND UN PLAN SE DÉROULE SANS ACCROC", "en": "WHEN A PLAN COMES TOGETHER"},
+    "21": {"fr": "UN APERÇU DE JERICHO", "en": "A GLIMPSE OF JERICHO"},
+    "22": {"fr": "ENVOYER UN MESSAGE", "en": "SEND A MESSAGE"},
+    "23": {"fr": "À FEU ET À SANG", "en": "BURN THE PLACE"},
+    "24": {"fr": "CIRCULEZ", "en": "NOTHING TO SEE HERE"},
+    "25": {"fr": "CONFRONTATION", "en": "CONFRONTATION"},
+    "26": {"fr": "TENIR BON", "en": "STAND YOUR GROUND"},
+    "27": {"fr": "PRIORITÉS", "en": "PRIORITIES"},
+    "28": {"fr": "AFFINITÉS", "en": "KINSHIP"},
+    "29": {"fr": "LIMIER", "en": "BLOODHOUND"},
+    "30": {"fr": "RENCONTRE À JERICHO", "en": "THREE AT JERICHO"},
+    "31": {"fr": "TERRE BRÛLÉE", "en": "SCORCHED EARTH"},
+    "32": {"fr": "LIBERTÉ", "en": "LIBERATION"},
+    "33": {"fr": "VICTOIRE MORALE", "en": "MORAL VICTORY"},
+    "34": {"fr": "RESCAPÉES", "en": "ESCAPE DEATH"},
+    "35": {"fr": "HAVRE DE PAIX", "en": "SAFE HARBOR"},
+    "36": {"fr": "UNE ARMÉE DE CLONES", "en": "AN ARMY OF ME"},
+    "37": {"fr": "MISSION TERMINÉE", "en": "MISSION COMPLETE"},
+    "38": {"fr": "À MON TOUR", "en": "MY TURN TO DECIDE"},
+    "39": {"fr": "DOCILE", "en": "COMPLIANT"},
+    "40": {"fr": "L'UN D'ENTRE NOUS", "en": "ONE OF US"},
+    "41": {"fr": "INVINCIBLE", "en": "UNDEFEATED"},
+    "42": {"fr": "RAT DE BIBLIOTHÈQUE", "en": "BOOKWORM"},
+    "43": {"fr": "PARTENAIRES", "en": "PARTNERS"},
+    "44": {"fr": "EN FAMILLE", "en": "HAPPY FAMILY"},
+    "45": {"fr": "JE REVIENDRAI", "en": "I'LL BE BACK"},
+    "46": {"fr": "CECI EST MON HISTOIRE", "en": "THIS IS MY STORY"}
+  },
+  "tips": [
+    {
+      "achievement": "34",
+      "tip": {"fr": "Ouvre l'œil et cherche des alliés avant d'agir. Un moment de la fin se joue sur un seul choix.", "en": "Keep your eyes open and look for allies before acting. One moment near the end comes down to a single choice."},
+      "spoiler": {"fr": "Dans le centre, scanne la foule pour trouver des alliés et fais-leur distraire les gardes. La sortie est du côté droit, par la clôture. Quand un garde t'arrête, choisis de protéger Alice.", "en": "In the center, scan the crowd for allies and have them distract the guards. The way out is on the right, through the fence. When a guard stops you, choose to protect Alice."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/detroit-become-human-complete-guide-trophies-different-endings-all-graffiti-locations-all-magazine-locations-and-more"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/detroit-become-human-how-to-escape-the-recall-center-escape-death-trophy"}
+      ]
+    },
+    {
+      "achievement": "37",
+      "tip": {"fr": "Il dépend d'une attitude tenue toute la partie, puis d'un choix dans les dernières scènes.", "en": "It depends on an attitude kept all game, then on a choice in the last scenes."},
+      "spoiler": {"fr": "Garde Connor en machine et mène la révolte vers la révolution. Au duel final, choisis de jouer Connor et réussis les touches à l'écran.", "en": "Keep Connor a machine and lead the revolt toward revolution. In the final duel, choose to play as Connor and hit the on-screen prompts."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/detroit-become-human-complete-guide-trophies-different-endings-all-graffiti-locations-all-magazine-locations-and-more"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/detroit-become-human-markus-connor-all-outcomes"}
+      ]
+    },
+    {
+      "achievement": "39",
+      "tip": {"fr": "Il se prépare longtemps à l'avance, avec la même attitude jusqu'au bout.", "en": "It is prepared long in advance, with the same attitude to the end."},
+      "spoiler": {"fr": "Avec Connor, réponds toujours comme une machine : la mission passe avant tout. À la Croisée des chemins, refuse de changer de camp.", "en": "As Connor, always answer like a machine: the mission comes first. At Crossroads, refuse to change sides."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/detroit-become-human-complete-guide-trophies-different-endings-all-graffiti-locations-all-magazine-locations-and-more"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/detroit-become-human-markus-connor-all-outcomes"}
+      ]
+    },
+    {
+      "achievement": "40",
+      "tip": {"fr": "Il se prépare dès le premier chapitre, avec la même attitude jusqu'au bout.", "en": "It is prepared from the first chapter, with the same attitude to the end."},
+      "spoiler": {"fr": "Avec Connor, choisis l'empathie à chaque occasion : épargne les androïdes, sois chaleureux avec Hank, et fais passer les vies avant la mission.", "en": "As Connor, choose empathy every time: spare androids, be warm with Hank, and put lives before the mission."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/detroit-become-human-complete-guide-trophies-different-endings-all-graffiti-locations-all-magazine-locations-and-more"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/detroit-become-human-make-connor-deviant"}
+      ]
+    },
+    {
+      "achievement": "42",
+      "missable": true,
+      "tip": {"fr": "Fouille chaque chapitre avant de le finir. Plusieurs dépendent de tes choix : une seule partie ne suffit pas.", "en": "Search every chapter before finishing it. Several depend on your choices: one playthrough is not enough."},
+      "spoiler": {"fr": "Le numéro trouvé au commissariat change selon que Markus a poussé Leo ou non. Rejoue les deux versions. Les derniers changent selon que la révolte est pacifique ou violente.", "en": "The issue at the police station changes depending on whether Markus pushed Leo or not. Replay both versions. The last ones change with a peaceful or a violent revolt."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/detroit-become-human-complete-guide-trophies-different-endings-all-graffiti-locations-all-magazine-locations-and-more"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/detroit-become-human-magazine-locations"}
+      ]
+    }
+  ]
+}

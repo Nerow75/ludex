@@ -1,0 +1,97 @@
+{
+  "appid": 866800,
+  "game": "The Walking Dead: The Final Season",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_401_04": {"fr": "Guili-guili", "en": "Tickle Monster"},
+    "ACH_401_05": {"fr": "Pas de gâchis", "en": "Nothing Wasted"},
+    "ACH_401_06": {"fr": "Sociable", "en": "Social Butterfly"},
+    "ACH_401_07": {"fr": "Amour perdu", "en": "Lost Love"},
+    "ACH_401_08": {"fr": "À contre-courant", "en": "Upstream"},
+    "ACH_401_09": {"fr": "Où sont les bonbons ?", "en": "Where’s the Candy?"},
+    "ACH_401_10": {"fr": "La chasse est ouverte", "en": "Rabbit Season"},
+    "ACH_401_11": {"fr": "Bonne fifille", "en": "Good Girl"},
+    "ACH_402_17": {"fr": "Prête", "en": "Be Prepared"},
+    "ACH_402_18": {"fr": "Botaniste", "en": "Botanist"},
+    "ACH_402_19": {"fr": "Comestible", "en": "Edible"},
+    "ACH_402_20": {"fr": "Brave fifille", "en": "Great Girl"},
+    "ACH_402_21": {"fr": "As de la gâchette", "en": "Sureshot"},
+    "ACH_402_22": {"fr": "Fusionnel", "en": "Bonded"},
+    "ACH_402_23": {"fr": "Chamade", "en": "Moving Fast"},
+    "ACH_402_24": {"fr": "Tireur d'élite", "en": "Deadeye"},
+    "ACH_403_30": {"fr": "Super fifille", "en": "Best Girl"},
+    "ACH_403_31": {"fr": "Compassion", "en": "Mercy"},
+    "ACH_403_32": {"fr": "Veilleuse", "en": "Nightlight"},
+    "ACH_403_33": {"fr": "Omniscience", "en": "All-seeing"},
+    "ACH_403_34": {"fr": "Tu l'as léchée ?", "en": "Did you lick it?"},
+    "ACH_403_35": {"fr": "Espace personnel", "en": "Personal Space"},
+    "ACH_403_36": {"fr": "Comme une souris", "en": "As A Mouse"},
+    "ACH_403_37": {"fr": "Décompte", "en": "Tally"},
+    "ACH_404_43": {"fr": "Adieu", "en": "Goodbye"},
+    "ACH_404_44": {"fr": "Toi et moi", "en": "You And Me"},
+    "ACH_404_45": {"fr": "Meilleure vie", "en": "Better Life"},
+    "ACH_404_46": {"fr": "Bombe à retardement", "en": "Time Bomb"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_401_04",
+      "missable": true,
+      "tip": {"fr": "Épisode 1, premier acte : lis bien tous les choix de dialogue, l'un d'eux est plus tendre que les autres.", "en": "Episode 1, act one: read every dialogue choice carefully, one of them is more tender than the others."},
+      "spoiler": {"fr": "Quand Clémentine retrouve AJ dans l'école, choisis de le chatouiller.", "en": "When Clementine finds AJ again in the school, choose to tickle him."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/159751/article/walking-dead-the-final-season-100-achievements-trophies-guide-episode-1/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/telltales-the-walking-dead-the-final-season-episode-1-done-running-all-missable-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH_401_07",
+      "missable": true,
+      "tip": {"fr": "Épisode 1 : il n'existe que sur l'un des deux chemins du deuxième acte. Prévois de rejouer l'épisode.", "en": "Episode 1: it only exists on one of the two paths of act two. Plan to replay the episode."},
+      "spoiler": {"fr": "Choisis la pêche. Dans la cabane, parle à AJ près du dessin en forme de cœur.", "en": "Choose fishing. In the cabin, talk to AJ near the heart drawing."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/159751/article/walking-dead-the-final-season-100-achievements-trophies-guide-episode-1/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/telltales-the-walking-dead-the-final-season-episode-1-done-running-all-missable-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH_401_09",
+      "missable": true,
+      "tip": {"fr": "Épisode 1 : il n'existe que sur l'un des deux chemins du deuxième acte. Prévois de rejouer l'épisode.", "en": "Episode 1: it only exists on one of the two paths of act two. Plan to replay the episode."},
+      "spoiler": {"fr": "Choisis la chasse, puis le rôdeur suspendu avec Louis. Réussis tous les coups à la suite, sans en rater un.", "en": "Choose hunting, then the hanging walker with Louis. Land every swing in a row, without missing one."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/159751/article/walking-dead-the-final-season-100-achievements-trophies-guide-episode-1/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/telltales-the-walking-dead-the-final-season-episode-1-done-running-all-missable-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH_401_11",
+      "missable": true,
+      "tip": {"fr": "Épisode 1, deuxième acte : une rencontre te fait peur. Ne réagis pas trop vite.", "en": "Episode 1, act two: an encounter scares you. Do not react too quickly."},
+      "spoiler": {"fr": "Quand la chienne entre dans la pièce, on te dit qu'elle est gentille : choisis de faire confiance.", "en": "When the dog enters the room, you are told she is friendly: choose to trust."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/159751/article/walking-dead-the-final-season-100-achievements-trophies-guide-episode-1/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/telltales-the-walking-dead-the-final-season-episode-1-done-running-all-missable-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH_401_12",
+      "missable": true,
+      "tip": {"fr": "Il y en a six. L'un d'eux demande de choisir la pêche au deuxième acte, et d'autres dépendent de tes réponses à AJ et à Tenn.", "en": "There are six. One requires choosing fishing in act two, and others depend on your answers to AJ and Tenn."},
+      "spoiler": {"fr": "Crâne de cerf derrière la première maison, fausses fleurs sous l'escalier de l'école, vraies fleurs au fond de la cour, dessin d'AJ, crâne de chat dans la cabane de pêche, dessin de Tenn (accepte qu'il te dessine).", "en": "Deer skull behind the first house, fake flowers under the school stairs, real flowers at the far end of the courtyard, AJ's drawing, cat skull in the fishing cabin, Tenn's drawing (agree to be drawn)."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/159043/article/walking-dead-the-final-season-all-collectibles-guide-episode-1/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-walking-dead-the-final-season-episode-1-all-collectables"}
+      ]
+    },
+    {
+      "achievement": "ACH_401_13",
+      "missable": true,
+      "tip": {"fr": "Réunis les six objets, puis pose-les dans ta chambre dès le début du troisième acte : le moment est court.", "en": "Gather all six items, then place them in your room right at the start of act three: the window is short."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/159751/article/walking-dead-the-final-season-100-achievements-trophies-guide-episode-1/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/159043/article/walking-dead-the-final-season-all-collectibles-guide-episode-1/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-walking-dead-the-final-season-episode-1-all-collectables"}
+      ]
+    }
+  ]
+}

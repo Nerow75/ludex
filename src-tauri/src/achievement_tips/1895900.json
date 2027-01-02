@@ -1,0 +1,149 @@
+{
+  "appid": 1895900,
+  "game": "1348 Ex Voto",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_UNLOCK_SKILLS": {"fr": "Duelliste", "en": "Duellist"},
+    "ACH_UNLOCK_SWORD_PARTS": {"fr": "Forgeron", "en": "Blacksmith"},
+    "ACH_UNLOCK_TRINKETS": {"fr": "Collectionneur", "en": "Collector"},
+    "ACH_UNLOCK_TREASURES": {"fr": "Pénitent", "en": "Penitent"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_COMPLETE_CHAPTER_ONE",
+      "tip": {"fr": "Le premier trésor du jeu est donné tout seul à la fin du chapitre.", "en": "The first treasure of the game is handed to you at the end of the chapter."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/1348-ex-voto-all-collectibles"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/1348-ex-voto-find-all-treasures"}
+      ]
+    },
+    {
+      "achievement": "ACH_COMPLETE_CHAPTER_TWO",
+      "tip": {"fr": "Ce chapitre cache un trésor et deux pièces d'épée : fouille avant d'avancer.", "en": "This chapter hides one treasure and two sword parts: search before moving on."},
+      "spoiler": {"fr": "Le trésor est dans l'église, sur la route qui monte au donjon. Une des pièces est au sommet de la tour de guet.", "en": "The treasure is in the church, on the climb up to the keep. One of the parts is at the top of the guard tower."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/1348-ex-voto-all-collectibles"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/1348-ex-voto-find-all-treasures"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/1348-ex-voto-find-all-sword-pieces"}
+      ]
+    },
+    {
+      "achievement": "ACH_COMPLETE_CHAPTER_THREE",
+      "tip": {"fr": "Ce chapitre cache un trésor, un bibelot et deux pièces d'épée.", "en": "This chapter hides one treasure, one trinket and two sword parts."},
+      "spoiler": {"fr": "Le bibelot t'attend à gauche du grand arbre, en grimpant. Une pièce est dans la maison près du ruisseau, après le moulin, l'autre près d'une tombe en hauteur.", "en": "The trinket is up the ledges to the left of the large tree. One part is in the house by the stream, past the mill, the other near a grave high up."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/1348-ex-voto-all-collectibles"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/1348-ex-voto-all-chapter-3-collectibles"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/1348-ex-voto-find-all-sword-pieces"}
+      ]
+    },
+    {
+      "achievement": "ACH_COMPLETE_CHAPTER_FOUR",
+      "tip": {"fr": "Ce chapitre cache un trésor, un bibelot et une pièce d'épée.", "en": "This chapter hides one treasure, one trinket and one sword part."},
+      "spoiler": {"fr": "Le trésor est posé sur une statue, le bibelot sur une fontaine. La pièce d'épée est dans un campement, près du pont de bois cassé.", "en": "The treasure is on a statue, the trinket on a fountain. The sword part is in a camp, near the broken wooden bridge."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/1348-ex-voto-all-collectibles"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/1348-ex-voto-find-all-treasures"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/1348-ex-voto-all-chapter-4-collectibles"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/1348-ex-voto-find-all-sword-pieces"}
+      ]
+    },
+    {
+      "achievement": "ACH_COMPLETE_CHAPTER_FIVE",
+      "tip": {"fr": "Ce chapitre cache un trésor, un bibelot et deux pièces d'épée.", "en": "This chapter hides one treasure, one trinket and two sword parts."},
+      "spoiler": {"fr": "Le trésor est derrière une caisse, dans un renfoncement éclairé en contrebas. Le bibelot est sur un échiquier. Les deux pièces sont en hauteur : toits et balcon.", "en": "The treasure is behind a box, in a lit nook below you. The trinket is on a chessboard. Both parts are up high: rooftops and balcony."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/1348-ex-voto-all-collectibles"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/1348-ex-voto-find-all-treasures"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/1348-ex-voto-all-chapter-5-collectibles"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/1348-ex-voto-find-all-sword-pieces"}
+      ]
+    },
+    {
+      "achievement": "ACH_COMPLETE_CHAPTER_SIX",
+      "tip": {"fr": "Ce chapitre cache un trésor et une pièce d'épée. Explore aussi les sous-sols.", "en": "This chapter hides one treasure and one sword part. Explore the underground areas too."},
+      "spoiler": {"fr": "Le trésor est dans les souterrains, près d'une statue.", "en": "The treasure is in the tunnels, by a statue."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/1348-ex-voto-all-collectibles"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/1348-ex-voto-find-all-treasures"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/1348-ex-voto-find-all-sword-pieces"}
+      ]
+    },
+    {
+      "achievement": "ACH_COMPLETE_CHAPTER_SEVEN",
+      "tip": {"fr": "Ce chapitre cache un trésor, un bibelot et une pièce d'épée.", "en": "This chapter hides one treasure, one trinket and one sword part."},
+      "spoiler": {"fr": "Le trésor est près d'une cascade d'eau chaude. Le bibelot est devant une statue, au bout d'un passage dans les vignes.", "en": "The treasure is by a hot water waterfall. The trinket is at a statue, at the end of a path through the vines."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/1348-ex-voto-all-collectibles"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/1348-ex-voto-find-all-treasures"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/1348-ex-voto-all-chapter-7-collectibles"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/1348-ex-voto-find-all-sword-pieces"}
+      ]
+    },
+    {
+      "achievement": "ACH_COMPLETE_CHAPTER_EIGHT",
+      "tip": {"fr": "Ce chapitre cache un trésor, un bibelot et une pièce d'épée.", "en": "This chapter hides one treasure, one trinket and one sword part."},
+      "spoiler": {"fr": "Le bibelot est sous la tente, derrière la charrette à déplacer. Pour la pièce d'épée, fais tomber la caisse suspendue et pousse-la contre le mur.", "en": "The trinket is in the tent behind the cart you have to move. For the sword part, cut down the hanging box and push it against the wall."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/1348-ex-voto-all-collectibles"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/1348-ex-voto-all-chapter-8-collectibles"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/1348-ex-voto-find-all-sword-pieces"}
+      ]
+    },
+    {
+      "achievement": "ACH_COMPLETE_CHAPTER_NINE",
+      "tip": {"fr": "Dernier chapitre : il reste un trésor, un bibelot et deux pièces d'épée.", "en": "Last chapter: one treasure, one trinket and two sword parts are left."},
+      "spoiler": {"fr": "La grande charrette de la cour mène à la première pièce. La seconde est derrière le mur troué de la chapelle, le trésor dans un coin sombre de cette chapelle. Pour le bibelot, sors par la fenêtre de la grande salle.", "en": "The large cart in the courtyard leads to the first part. The second one is past the hole in the chapel wall, and the treasure sits in a dark corner of that chapel. For the trinket, climb out of the great hall window."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/1348-ex-voto-all-collectibles"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/1348-ex-voto-find-all-treasures"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/1348-ex-voto-all-chapter-9-collectibles"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/1348-ex-voto-find-all-sword-pieces"}
+      ]
+    },
+    {
+      "achievement": "ACH_PERFECT_ATTACKS",
+      "tip": {"fr": "Appuie de nouveau sur attaque au moment précis où ta lame touche. L'épée brille quand c'est réussi.", "en": "Press attack again at the exact moment your blade lands. The sword glows when you get it right."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/1348-ex-voto"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/1348-ex-voto-beginners-guide-gameplay-tips"}
+      ]
+    },
+    {
+      "achievement": "ACH_UNLOCK_SKILLS",
+      "tip": {"fr": "Ce succès demande de ramasser les feuilles de papier : elles donnent 5 ou 10 points, et rien n'est perdu si tu en oublies.", "en": "This one asks you to pick up the sheets of paper: they give 5 or 10 points, and nothing is lost if you miss some."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/1348-ex-voto"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/1348-ex-voto-all-collectibles"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/1348-ex-voto-all-chapter-9-collectibles"}
+      ]
+    },
+    {
+      "achievement": "ACH_UNLOCK_SWORD_PARTS",
+      "tip": {"fr": "Tu commences avec quatre éléments, il en reste douze à trouver. La sélection de chapitre permet de revenir plus tard.", "en": "You start with four of them, and twelve are left to find. Chapter select lets you come back later."},
+      "spoiler": {"fr": "La dernière est au château : passe par le mur troué, à gauche dans la chapelle.", "en": "The last one is in the castle: go through the hole in the wall, on the left side of the chapel."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/1348-ex-voto-all-collectibles"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/1348-ex-voto-find-all-sword-pieces"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/1348-ex-voto-all-chapter-9-collectibles"}
+      ]
+    },
+    {
+      "achievement": "ACH_UNLOCK_TREASURES",
+      "tip": {"fr": "Il y en a un par chapitre, neuf en tout.", "en": "There is one per chapter, nine in total."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/1348-ex-voto-all-collectibles"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/1348-ex-voto-find-all-treasures"}
+      ]
+    },
+    {
+      "achievement": "ACH_FINAL_BOSS_NO_DAMAGE",
+      "tip": {"fr": "Si tu es touché, recharge tout de suite le dernier point de contrôle. C'est en vidant la jauge de garde de l'adversaire que tu gagnes.", "en": "If you get hit, reload the last checkpoint right away. Wearing down your opponent's guard gauge is what wins the fight."},
+      "spoiler": {"fr": "Le combat a trois phases, sans pause entre elles. Vide la jauge de garde à chaque fois, et méfie-toi surtout de la dernière.", "en": "The fight has three phases, with no break between them. Empty the guard gauge each time, and watch out for the last one above all."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/1348-ex-voto"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/1348-ex-voto-unlock-saint-trophy"}
+      ]
+    }
+  ]
+}
