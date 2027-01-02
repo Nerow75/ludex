@@ -32,6 +32,22 @@
       ]
     },
     {
+      "achievement": "DG1_ACH_14",
+      "tip": {"fr": "Ces dix camps n'apparaissent pas tout seuls sur la carte : ils viennent avec les missions. Accepte donc toutes celles que les camps alliés te proposent.", "en": "These ten camps do not show up on the map by themselves: they come with missions. So accept every one that friendly camps offer you."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/days-gone/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-get-rock-chuck-days-gone/"}
+      ]
+    },
+    {
+      "achievement": "DG1_ACH_15",
+      "tip": {"fr": "Dans un checkpoint du NERO, détruis les haut-parleurs avant de rallumer le générateur, sinon le bruit attire les mutants. Plusieurs sites de recherche demandent un saut à moto.", "en": "At a NERO checkpoint, destroy the speakers before you turn the generator on, or the noise attracts Freakers. Several research sites require a bike jump."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/days-gone/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173434/article/days-gone-all-nero-injector-locations-how-to-fully-upgrade-health-stamina-focus/"}
+      ]
+    },
+    {
       "achievement": "DG1_ACH_16",
       "tip": {"fr": "Repère une horde de jour, quand elle dort. Attire-la ensuite dans un passage étroit avec un leurre, puis lance bombes et cocktails Molotov.", "en": "Spot a horde by day, when it sleeps. Then draw it into a narrow passage with a lure, and throw bombs and Molotov cocktails."},
       "sources": [
@@ -46,6 +62,22 @@
       "sources": [
         {"name": "GamingBolt", "url": "https://gamingbolt.com/days-gone-15-basic-tips-and-tricks-to-keep-in-mind-while-playing"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/173416/article/days-gone-11-tips-to-help-you-survive-the-freak-apocalypse-beginners-guide/"}
+      ]
+    },
+    {
+      "achievement": "DG1_ACH_21",
+      "tip": {"fr": "Les carreaux incendiaires demandent d'avoir vidé 8 camps ennemis, et les explosifs 12. Les autres viennent avec l'histoire.", "en": "Incendiary bolts require 8 cleared ambush camps, and explosive ones 12. The others come with the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/days-gone/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-crossbow-bolts-days-gone/"}
+      ]
+    },
+    {
+      "achievement": "DG1_ACH_25",
+      "tip": {"fr": "Répare ta moto toi-même, au bord de la route, dès qu'elle est abîmée. Garde donc toujours un peu de ferraille sur toi.", "en": "Repair your bike yourself, by the roadside, as soon as it is damaged. So always keep some scrap on you."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/days-gone/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-get-scraps-days-gone/"}
       ]
     },
     {
@@ -135,6 +167,15 @@
       "sources": [
         {"name": "GamingBolt", "url": "https://gamingbolt.com/days-gone-guide-how-to-level-up-quickly-earn-money-faster-and-more"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/level-up-fast-days-gone/"}
+      ]
+    },
+    {
+      "achievement": "DG1_ACH_43",
+      "tip": {"fr": "Il y en a bien plus de 12, mais aucun n'est marqué sur la carte. Renverse chaque petit tas de pierres que tu croises.", "en": "There are far more than 12, but none is marked on the map. Kick over every small pile of stones you come across."},
+      "spoiler": {"fr": "Si tu n'en trouves pas assez, attends les missions contre les Anarchistes, vers la fin : plusieurs sont faciles à voir autour de leurs camps.", "en": "If you cannot find enough, wait for the missions against the Anarchists, near the end: several are easy to see around their camps."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/days-gone/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/173652/article/days-gone-12-anarchist-cairn-locations-go-kick-rocks-map/"}
       ]
     },
     {

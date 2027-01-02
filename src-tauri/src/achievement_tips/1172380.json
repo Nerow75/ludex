@@ -20,12 +20,110 @@
   },
   "tips": [
     {
+      "achievement": "Achievement_GOSCC_1",
+      "tip": {"fr": "Débloque l'esquive avec coup de pied. Place-toi derrière un phillak, laisse-le te frapper, puis rends-lui son coup. Inutile de le tuer.", "en": "Unlock the evasive kick. Stand behind a phillak, let it hit you, then kick it back. There is no need to kill it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/star-wars-jedi-fallen-order/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/star-wars-jedi-fallen-order-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_2",
+      "tip": {"fr": "Attends d'avoir fini l'histoire : beaucoup de coffres demandent des pouvoirs qui arrivent tard. La carte indique ensuite ce qui manque, zone par zone.", "en": "Wait until you have finished the story: many chests require powers that come late. The map then shows what is missing, area by area."},
+      "spoiler": {"fr": "Il y a 107 coffres et 32 secrets.", "en": "There are 107 chests and 32 secrets."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/star-wars-jedi-fallen-order/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/star-wars-jedi-fallen-order-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "Achievement_GOSCC_3",
       "tip": {"fr": "Ce sont des versions plus fortes de créatures que tu connais déjà. Il y en a quatre, chacune sur une planète différente.", "en": "They are stronger versions of creatures you already know. There are four, each on a different planet."},
       "spoiler": {"fr": "Un oggdo sur Bogano, un jotaz sur Zeffo, un wyyyschokk sur Kashyyyk et un nydak sur Dathomir.", "en": "An oggdo on Bogano, a jotaz on Zeffo, a wyyyschokk on Kashyyyk and a nydak on Dathomir."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/187566/article/star-wars-jedi-fallen-order-how-to-find-all-mysterious-creature-minibosses-legendary-beasts-guide/"},
         {"name": "Stevivor", "url": "https://stevivor.com/guides/star-wars-jedi-fallen-order-all-scannable-enemies/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_4",
+      "tip": {"fr": "Il faut 50 points pour les 33 compétences. Ramasse les objets cachés et scanne tout : cela suffit presque. La difficulté ne change pas l'expérience gagnée.", "en": "You need 50 points for the 33 skills. Collect hidden items and scan everything: that is nearly enough. Difficulty does not change the experience you earn."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/star-wars-jedi-fallen-order/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/star-wars-jedi-fallen-order-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_5",
+      "tip": {"fr": "Cinq planètes sont à explorer à 100 %. La carte donne le pourcentage de chaque zone et la coche quand elle est finie. Fais-le en même temps que les coffres.", "en": "Five planets must be explored to 100%. The map gives the percentage of each area and ticks it when it is done. Do it along with the chests."},
+      "spoiler": {"fr": "Ce sont Bogano, Zeffo, Kashyyyk, Dathomir et Ilum. La dernière planète de l'histoire ne compte pas.", "en": "They are Bogano, Zeffo, Kashyyyk, Dathomir and Ilum. The last planet of the story does not count."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/star-wars-jedi-fallen-order/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/star-wars-jedi-fallen-order-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_6",
+      "tip": {"fr": "Automatique pendant l'histoire, tu ne peux pas le rater.", "en": "Automatic during the story, you cannot miss it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/star-wars-jedi-fallen-order/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/star-wars-jedi-fallen-order-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_7",
+      "tip": {"fr": "Automatique pendant l'histoire, tu ne peux pas le rater.", "en": "Automatic during the story, you cannot miss it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/star-wars-jedi-fallen-order/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/star-wars-jedi-fallen-order-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_8",
+      "tip": {"fr": "Automatique pendant l'histoire, tu ne peux pas le rater.", "en": "Automatic during the story, you cannot miss it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/star-wars-jedi-fallen-order/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/star-wars-jedi-fallen-order-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_9",
+      "tip": {"fr": "Automatique pendant l'histoire, tu ne peux pas le rater.", "en": "Automatic during the story, you cannot miss it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/star-wars-jedi-fallen-order/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/star-wars-jedi-fallen-order-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_10",
+      "tip": {"fr": "Automatique pendant l'histoire, tu ne peux pas le rater.", "en": "Automatic during the story, you cannot miss it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/star-wars-jedi-fallen-order/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/star-wars-jedi-fallen-order-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_11",
+      "tip": {"fr": "Automatique pendant l'histoire, tu ne peux pas le rater.", "en": "Automatic during the story, you cannot miss it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/star-wars-jedi-fallen-order/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/star-wars-jedi-fallen-order-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_12",
+      "tip": {"fr": "Automatique pendant l'histoire, tu ne peux pas le rater.", "en": "Automatic during the story, you cannot miss it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/star-wars-jedi-fallen-order/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/star-wars-jedi-fallen-order-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_13",
+      "tip": {"fr": "Automatique pendant l'histoire, tu ne peux pas le rater.", "en": "Automatic during the story, you cannot miss it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/star-wars-jedi-fallen-order/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/star-wars-jedi-fallen-order-trophy-guide/"}
       ]
     },
     {
@@ -38,12 +136,149 @@
       ]
     },
     {
+      "achievement": "Achievement_GOSCC_15",
+      "tip": {"fr": "Automatique pendant l'histoire, tu ne peux pas le rater.", "en": "Automatic during the story, you cannot miss it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/star-wars-jedi-fallen-order/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/star-wars-jedi-fallen-order-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_16",
+      "tip": {"fr": "Automatique pendant l'histoire, tu ne peux pas le rater.", "en": "Automatic during the story, you cannot miss it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/star-wars-jedi-fallen-order/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/star-wars-jedi-fallen-order-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_17",
+      "tip": {"fr": "Automatique pendant l'histoire, tu ne peux pas le rater.", "en": "Automatic during the story, you cannot miss it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/star-wars-jedi-fallen-order/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/star-wars-jedi-fallen-order-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_18",
+      "tip": {"fr": "Bloque juste avant que le tir te touche : il repart vers le tireur. Les soldats de base tombent en un seul renvoi.", "en": "Block just before the bolt hits you: it flies back to the shooter. Basic troopers fall to a single reflected bolt."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/star-wars-jedi-fallen-order/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/star-wars-jedi-fallen-order-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_19",
+      "tip": {"fr": "Entraîne-toi sur les soldats au bâton électrique : leurs coups se voient venir de loin. Un même ennemi peut compter plusieurs fois.", "en": "Practice on the soldiers with electric batons: you can see their hits coming. The same enemy can count several times."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/star-wars-jedi-fallen-order/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/star-wars-jedi-fallen-order-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_20",
+      "tip": {"fr": "Prends la compétence d'esquive avec coup de pied, puis choisis une petite créature seule. Compte 5 à 8 coups, sans jamais la toucher au sabre.", "en": "Get the evasive kick skill, then pick a small creature on its own. It takes 5 to 8 kicks, without ever touching it with your lightsaber."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/star-wars-jedi-fallen-order/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/star-wars-jedi-fallen-order-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_21",
+      "tip": {"fr": "Il faut la compétence de lancer du sabre. Cherche trois ennemis faibles bien serrés ou alignés, puis lance.", "en": "You need the lightsaber throw skill. Look for three weak enemies close together or in a line, then throw."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/star-wars-jedi-fallen-order/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/star-wars-jedi-fallen-order-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_22",
+      "tip": {"fr": "Reste seul avec un tireur. Ralentis son tir en plein vol, puis attire le soldat vers toi : il se jette sur son propre tir.", "en": "Be alone with one shooter. Slow the bolt in mid-air, then pull the trooper towards you: they run into their own bolt."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/star-wars-jedi-fallen-order/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/star-wars-jedi-fallen-order-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_23",
+      "tip": {"fr": "Face à un lance-roquettes, ralentis la roquette quand elle est proche, puis repousse-la vers les ennemis.", "en": "Against a rocket launcher, slow the rocket when it is close, then push it back to the enemies."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/star-wars-jedi-fallen-order/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/star-wars-jedi-fallen-order-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_24",
+      "tip": {"fr": "BD-1 apprend à pirater les droïdes sondes en avançant dans l'histoire. Attire un droïde vers toi, pirate-le, puis laisse-le finir un ennemi.", "en": "BD-1 learns to hack probe droids as the story goes on. Pull a droid towards you, hack it, then let it finish an enemy."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/star-wars-jedi-fallen-order/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/star-wars-jedi-fallen-order-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_25",
+      "tip": {"fr": "Débloque d'abord la compétence d'esquive de précision, puis esquive au dernier moment : l'ennemi ralentit quand c'est réussi. Plus tu la prends tôt, plus le succès vient seul.", "en": "Unlock the precision evade skill first, then dodge at the last moment: the enemy slows down when it works. The earlier you get it, the more the achievement comes by itself."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/star-wars-jedi-fallen-order/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/star-wars-jedi-fallen-order-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_26",
+      "tip": {"fr": "Dès que tu sais repousser avec la Force, sers-t'en chaque fois qu'un ennemi est près d'un bord.", "en": "As soon as you can push with the Force, use it every time an enemy is near an edge."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/star-wars-jedi-fallen-order/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/star-wars-jedi-fallen-order-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_27",
+      "tip": {"fr": "Prends la compétence, puis maintiens le ralentissement au lieu d'appuyer brièvement. Vise des ennemis qui tombent en un coup.", "en": "Get the skill, then hold the slow power instead of tapping it. Aim at enemies that fall in one hit."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/star-wars-jedi-fallen-order/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/star-wars-jedi-fallen-order-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_28",
+      "tip": {"fr": "Attends que deux ennemis faibles soient alignés, puis projette le premier sur le second avec la Force.", "en": "Wait until two weak enemies are lined up, then push the first one into the second with the Force."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/star-wars-jedi-fallen-order/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/star-wars-jedi-fallen-order-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_29",
+      "tip": {"fr": "Il faut avoir bien avancé dans l'histoire. Choisis ensuite un ennemi solide, pour qu'il survive à tous les coups.", "en": "You need to be far into the story. Then pick a sturdy enemy, so that it survives every hit."},
+      "spoiler": {"fr": "Les trois types : le sabre simple, le sabre double trouvé sur Dathomir, et les deux sabres séparés, obtenus sur Ilum.", "en": "The three types: the single lightsaber, the double-bladed one found on Dathomir, and the split saber you get on Ilum."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/star-wars-jedi-fallen-order/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/star-wars-jedi-fallen-order-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_30",
+      "tip": {"fr": "Les oggdos vivent sur Bogano. Il faut la compétence qui permet de saisir en attirant. Reste loin, attends sa langue, attrape-la, puis coupe.", "en": "Oggdos live on Bogano. You need the Grasping Pull skill. Stay far away, wait for its tongue, catch it, then cut."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/star-wars-jedi-fallen-order/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/star-wars-jedi-fallen-order-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "Achievement_GOSCC_31",
       "tip": {"fr": "Il y en a huit, chacune dans une caisse spéciale. Une seule planète en cache la moitié.", "en": "There are eight, each in a special crate. A single planet hides half of them."},
       "spoiler": {"fr": "Deux sur Bogano, quatre sur Zeffo, une sur Kashyyyk et une sur Dathomir.", "en": "Two on Bogano, four on Zeffo, one on Kashyyyk and one on Dathomir."},
       "sources": [
         {"name": "Stevivor", "url": "https://stevivor.com/guides/star-wars-jedi-fallen-order-all-of-bd-1s-stim-canisters/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/187365/article/star-wars-jedi-fallen-order-all-health-stim-upgrade-locations-more-stims-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_32",
+      "tip": {"fr": "Les plantes poussent avec le temps de jeu : ramasse les dix graines avant le reste. Une fois tout en fleur, touche encore une fois le terrarium.", "en": "Plants grow with playing time: collect the ten seeds before everything else. Once all are in bloom, interact with the terrarium once more."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/star-wars-jedi-fallen-order/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/star-wars-jedi-fallen-order-trophy-guide/"}
       ]
     },
     {
@@ -64,11 +299,43 @@
       ]
     },
     {
+      "achievement": "Achievement_GOSCC_35",
+      "tip": {"fr": "Change les cinq parties à un établi : couleur, émetteur, interrupteur, manche et matériau. Les pièces viennent des coffres.", "en": "Change all five parts at a workbench: color, emitter, switch, sleeve and material. Parts come from chests."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/star-wars-jedi-fallen-order/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/star-wars-jedi-fallen-order-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_36",
+      "tip": {"fr": "Ouvre les coffres que tu croises : ils donnent des tenues et des peintures. Change ensuite une fois l'apparence de chacun des trois.", "en": "Open the chests you come across: they give outfits and paint jobs. Then change the look of each of the three once."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/star-wars-jedi-fallen-order/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/star-wars-jedi-fallen-order-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "Achievement_GOSCC_37",
       "tip": {"fr": "Après chaque combat, regarde si BD-1 propose de scanner l'ennemi vaincu. Fais-le dès le premier de chaque type.", "en": "After each fight, check whether BD-1 offers to scan the defeated enemy. Do it with the first of each type."},
       "sources": [
         {"name": "Stevivor", "url": "https://stevivor.com/guides/star-wars-jedi-fallen-order-all-scannable-enemies/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/star-wars-jedi-fallen-order-11-tips-and-tricks-to-keep-in-mind-before-playing"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_38",
+      "tip": {"fr": "Il y en a trois types. L'un se bat pendant l'histoire, les deux autres surgissent ensuite au hasard sur les planètes : bats-les dès que tu les croises.", "en": "There are three types. One is fought during the story, the other two then show up at random on planets: beat them whenever you meet them."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/star-wars-jedi-fallen-order/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/star-wars-jedi-fallen-order-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_39",
+      "tip": {"fr": "Il y en a au moins 100, donc tu peux en laisser. Ils brillent en bleu et donnent de l'expérience : touche tous ceux que tu vois.", "en": "There are at least 100, so you can leave some. They glow and give experience: touch every one you see."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/star-wars-jedi-fallen-order/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/star-wars-jedi-fallen-order-trophy-guide/"}
       ]
     }
   ]

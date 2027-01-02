@@ -1,0 +1,131 @@
+{
+  "appid": 601150,
+  "game": "Devil May Cry 5",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "Achievements_00",
+      "tip": {"fr": "Finir le jeu dans l'un de ces deux modes ouvre Fils de Sparda.", "en": "Finishing the game in either of these two modes opens Son of Sparda."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/devil-may-cry-5/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/171492/article/devil-may-cry-5-everything-that-unlocks-after-you-beat-the-game-bonuses-extra-modes-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievements_01",
+      "tip": {"fr": "Finir le jeu dans l'un de ces deux modes ouvre Fils de Sparda.", "en": "Finishing the game in either of these two modes opens Son of Sparda."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/devil-may-cry-5/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/171492/article/devil-may-cry-5-everything-that-unlocks-after-you-beat-the-game-bonuses-extra-modes-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievements_02",
+      "tip": {"fr": "Ce mode s'ouvre après une première partie finie. Le terminer ouvre ensuite Dante doit mourir.", "en": "This mode opens after a first finished run. Completing it then opens Dante Must Die."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/devil-may-cry-5/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/171492/article/devil-may-cry-5-everything-that-unlocks-after-you-beat-the-game-bonuses-extra-modes-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievements_03",
+      "tip": {"fr": "Il s'ouvre après Fils de Sparda. Le terminer ouvre Enfer ou Paradis, puis il ne te restera que les modes à un seul coup.", "en": "It opens after Son of Sparda. Completing it opens Heaven or Hell, and only the one-hit modes will be left."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/devil-may-cry-5/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/171492/article/devil-may-cry-5-everything-that-unlocks-after-you-beat-the-game-bonuses-extra-modes-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievements_04",
+      "tip": {"fr": "Ici, tout le monde meurt en un coup, toi compris. Reste loin et tire : la plupart des combats finissent avant que l'ennemi te touche.", "en": "Here everyone dies in one hit, you included. Stay far away and shoot: most fights end before the enemy touches you."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/devil-may-cry-5/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/171486/article/devil-may-cry-5-tips-to-help-you-s-rank-every-mission-hell-of-a-hunter-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievements_05",
+      "tip": {"fr": "Tu meurs en un coup, mais les ennemis gardent toute leur vie. Garde ce mode pour la fin, quand tu connais bien chaque mission.", "en": "You die in one hit, but enemies keep all their health. Leave this mode for last, once you know every mission well."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/devil-may-cry-5/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/171492/article/devil-may-cry-5-everything-that-unlocks-after-you-beat-the-game-bonuses-extra-modes-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievements_29",
+      "tip": {"fr": "Il y en a 12. Cherche un cercle au sol, puis place-toi pour que le symbole dessiné dans le décor soit complet.", "en": "There are 12. Look for a circle on the ground, then stand so that the symbol drawn in the scenery is complete."},
+      "spoiler": {"fr": "Elles sont dans les missions 2, 3, 4, 5, 8, 9, 10, 11, 12, 14, 15 et 16.", "en": "They are in missions 2, 3, 4, 5, 8, 9, 10, 11, 12, 14, 15 and 16."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/devil-may-cry-5/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/171317/article/devil-may-cry-5-all-secret-mission-locations-collectibles-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/devil-may-cry-5-secret-mission-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievements_31",
+      "tip": {"fr": "Un combat que tu es censé perdre peut se gagner.", "en": "A fight you are meant to lose can be won."},
+      "spoiler": {"fr": "Bats Urizen dès le prologue. En mode Enfer ou Paradis, un seul coup suffit : garde ce succès pour ce moment.", "en": "Beat Urizen right in the prologue. In Heaven or Hell mode, one hit is enough: keep this achievement for then."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/devil-may-cry-5/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/171318/article/devil-may-cry-5-theres-a-secret-ending-right-at-the-start-heres-how-to-unlock-it/"}
+      ]
+    },
+    {
+      "achievement": "Achievements_32",
+      "tip": {"fr": "Il y a 21 missions, prologue compris. Le plus simple est le mode Enfer ou Paradis, où chaque ennemi tombe en un coup.", "en": "There are 21 missions, prologue included. The easiest way is Heaven or Hell mode, where every enemy falls in one hit."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/devil-may-cry-5/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/171486/article/devil-may-cry-5-tips-to-help-you-s-rank-every-mission-hell-of-a-hunter-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievements_35",
+      "tip": {"fr": "Pour amasser des démonites, rejoue des missions en mode Humain : c'est le plus rentable et le plus tranquille.", "en": "To pile up Red Orbs, replay missions in Human mode: it pays best and is the easiest."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/devil-may-cry-5/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/171486/article/devil-may-cry-5-tips-to-help-you-s-rank-every-mission-hell-of-a-hunter-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievements_36",
+      "tip": {"fr": "Pour amasser des démonites, rejoue des missions en mode Humain : c'est le plus rentable et le plus tranquille.", "en": "To pile up Red Orbs, replay missions in Human mode: it pays best and is the easiest."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/devil-may-cry-5/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/171486/article/devil-may-cry-5-tips-to-help-you-s-rank-every-mission-hell-of-a-hunter-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievements_37",
+      "tip": {"fr": "Pour amasser des démonites, rejoue des missions en mode Humain : c'est le plus rentable et le plus tranquille.", "en": "To pile up Red Orbs, replay missions in Human mode: it pays best and is the easiest."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/devil-may-cry-5/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/171486/article/devil-may-cry-5-tips-to-help-you-s-rank-every-mission-hell-of-a-hunter-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievements_38",
+      "tip": {"fr": "Trois sources à combiner : la boutique, les missions secrètes et les fragments cachés dans les niveaux. Quatre fragments font une amélioration.", "en": "Three sources to combine: the shop, the secret missions and the fragments hidden in levels. Four fragments make one upgrade."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/devil-may-cry-5/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/171316/article/devil-may-cry-5-all-blue-purple-orb-fragment-locations-collectibles-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievements_39",
+      "tip": {"fr": "Achète tout ce que la boutique propose, puis cherche les fragments violets cachés dans les niveaux.", "en": "Buy everything the shop offers, then look for the purple fragments hidden in levels."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/devil-may-cry-5/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/171316/article/devil-may-cry-5-all-blue-purple-orb-fragment-locations-collectibles-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievements_41",
+      "tip": {"fr": "Pour amasser des démonites, rejoue des missions en mode Humain : c'est le plus rentable et le plus tranquille.", "en": "To pile up Red Orbs, replay missions in Human mode: it pays best and is the easiest."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/devil-may-cry-5/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/171486/article/devil-may-cry-5-tips-to-help-you-s-rank-every-mission-hell-of-a-hunter-guide/"}
+      ]
+    }
+  ]
+}

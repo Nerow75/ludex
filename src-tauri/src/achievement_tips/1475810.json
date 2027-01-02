@@ -24,6 +24,24 @@
   },
   "tips": [
     {
+      "achievement": "ACH_008",
+      "tip": {"fr": "Chaque katashiro porte des esprits jusqu'à la cabine téléphonique la plus proche, où tu les transfères. Achètes-en d'autres tôt : tu feras moins d'allers-retours.", "en": "Each katashiro carries spirits to the nearest phone booth, where you transfer them. Buy more of them early: you will make fewer trips."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-weapons-talismans-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/ghostwire-tokyo-beginners-guide-gameplay-tips"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/294101/article/ghostwire-tokyo-9-tips-to-survive-the-supernatural-beginners-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_009",
+      "tip": {"fr": "Chaque katashiro porte des esprits jusqu'à la cabine téléphonique la plus proche, où tu les transfères. Achètes-en d'autres tôt : tu feras moins d'allers-retours.", "en": "Each katashiro carries spirits to the nearest phone booth, where you transfer them. Buy more of them early: you will make fewer trips."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-weapons-talismans-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/ghostwire-tokyo-beginners-guide-gameplay-tips"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/294101/article/ghostwire-tokyo-9-tips-to-survive-the-supernatural-beginners-guide/"}
+      ]
+    },
+    {
       "achievement": "ACH_010",
       "tip": {"fr": "Améliore tôt la vision spectrale et augmente ton nombre de katashiro : tu repères et tu portes plus d'esprits à chaque tour de quartier. Vise les 100 % avant la dernière mission.", "en": "Upgrade Spectral Vision early and raise your number of katashiro: you spot and carry more spirits on each trip. Aim for 100% before the last mission."},
       "sources": [
@@ -40,11 +58,76 @@
       ]
     },
     {
+      "achievement": "ACH_013",
+      "tip": {"fr": "Fais-les avant la dernière ligne droite : le jeu te prévient quand certaines vont se fermer.", "en": "Do them before the final stretch: the game warns you when some are about to close."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-trophies-and-how-to-get-platinum/"}
+      ]
+    },
+    {
+      "achievement": "ACH_015",
+      "tip": {"fr": "Purifie ceux qui sont accessibles dès que possible : chacun dissipe la brume de son quartier. Certains ne s'ouvrent qu'en avançant dans l'histoire.", "en": "Cleanse the ones you can reach as soon as possible: each one clears the fog in its district. Some only open as the story moves on."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/ghostwire-tokyo-beginners-guide-gameplay-tips"}
+      ]
+    },
+    {
       "achievement": "ACH_017",
       "tip": {"fr": "Apporte chaque relique aux chats marchands qui la demandent : ils paient, et leurs commandes donnent aussi des tenues et des katashiro.", "en": "Take each relic to the cat merchant that asks for it: they pay, and their requests also give outfits and katashiro."},
       "sources": [
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-trophies-and-how-to-get-platinum/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/294109/article/ghostwire-tokyo-how-to-find-all-relics-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_018",
+      "tip": {"fr": "Les points viennent de trois côtés : ton niveau, les notes d'enquête à ramasser en ville et les magatama des yokai. Il te faut les trois.", "en": "Points come from three places: your level, the investigation notes found in the city and the magatama from yokai. You need all three."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-trophies-and-how-to-get-platinum/"}
+      ]
+    },
+    {
+      "achievement": "ACH_019",
+      "tip": {"fr": "Transférer des esprits rapporte beaucoup d'expérience. Avec les missions et les combats, le niveau 50 vient en visant les autres succès.", "en": "Transferring spirits gives a lot of experience. With missions and fights, level 50 comes while you go for the other achievements."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-weapons-talismans-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_020",
+      "tip": {"fr": "Il y en a 31, tous affichés sur la carte. Fais-les en ramassant le reste, puis compare ta carte avec un guide pour les derniers.", "en": "There are 31, all shown on the map. Get them while you collect everything else, then compare your map with a guide for the last ones."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/294766/article/ghostwire-tokyo-how-to-find-all-landmark-locations-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_022",
+      "tip": {"fr": "Il y en a 17 : des enregistreurs dans les cabines téléphoniques et des ordinateurs portables posés en ville. La vision spectrale aide à les repérer.", "en": "There are 17: recorders in phone booths and laptops left around the city. Spectral Vision helps you spot them."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-voice-log-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_024",
+      "tip": {"fr": "Il y en a 40 dans le jeu de base. Commence par les missions secondaires : ce sont elles qui lancent la chasse aux yokai.", "en": "There are 40 in the base game. Start with the side missions: they are what opens the yokai hunt."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-trophies-and-how-to-get-platinum/"}
+      ]
+    },
+    {
+      "achievement": "ACH_026",
+      "tip": {"fr": "Il y en a 52. Utilise souvent la vision spectrale, et donne 500 meikas à une boîte à offrande : tu peux demander à voir les statues du quartier.", "en": "There are 52. Use Spectral Vision often, and give 500 meika to an offering box: you can ask to see the statues of that district."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-trophies-and-how-to-get-platinum/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-ghost-abilities-resources-and-shrine-buffs-guide/"}
       ]
     },
     {
@@ -56,11 +139,176 @@
       ]
     },
     {
+      "achievement": "ACH_028",
+      "tip": {"fr": "Achète un exemplaire de chaque produit dans les boutiques, les stands et les distributeurs. Le reste se ramasse dans la rue.", "en": "Buy one of each item in shops, stalls and vending machines. The rest is picked up in the streets."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-consumables-food-drink-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACH_029",
+      "tip": {"fr": "Les pistes viennent des missions, des commandes de reliques et des chats marchands, qui en vendent aussi.", "en": "Tracks come from missions, relic requests and the cat merchants, who sell some too."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-trophies-and-how-to-get-platinum/"}
+      ]
+    },
+    {
       "achievement": "ACH_030",
       "tip": {"fr": "Beaucoup de tenues viennent des collectionneurs de reliques et des missions secondaires : avance les deux ensemble plutôt que de tout acheter.", "en": "Many outfits come from relic collectors and side missions: work on both together rather than buying everything."},
       "sources": [
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-trophies-and-how-to-get-platinum/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/294109/article/ghostwire-tokyo-how-to-find-all-relics-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_032",
+      "tip": {"fr": "La plupart viennent des portails torii et des collectionneurs de reliques. Les derniers demandent d'avoir transféré 100 % des esprits.", "en": "Most come from torii gates and relic collectors. The last ones require 100% of the spirits transferred."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-trophies-and-how-to-get-platinum/"}
+      ]
+    },
+    {
+      "achievement": "ACH_033",
+      "tip": {"fr": "Le maximum est de 50. Ils s'achètent en boutique, et certaines commandes ou missions en donnent.", "en": "The maximum is 50. Shops sell them, and some requests or missions give you some."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-trophies-and-how-to-get-platinum/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-weapons-talismans-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_037",
+      "tip": {"fr": "C'est du pur hasard : tire un omikuji à 200 meikas dans un grand sanctuaire chaque fois que tu y passes, jusqu'à ce qu'il sorte.", "en": "It is pure luck: draw an omikuji for 200 meika in a major shrine each time you go by, until it comes up."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-trophies-and-how-to-get-platinum/"}
+      ]
+    },
+    {
+      "achievement": "ACH_039",
+      "tip": {"fr": "Deux types fuient ou appellent du renfort dès qu'ils te voient. Approche-les par-derrière et finis-les avec l'Épuration rapide.", "en": "Two types run away or call for help as soon as they see you. Approach them from behind and finish them with Quick Purge."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/ghostwire-tokyo-forlorn-forsaken-locations"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-trophies-and-how-to-get-platinum/"}
+      ]
+    },
+    {
+      "achievement": "ACH_040",
+      "tip": {"fr": "Blesse un Visiteur jusqu'à ce que son cœur apparaisse, puis arrache-le au lieu de continuer à frapper.", "en": "Hurt a Visitor until its core shows, then rip it out instead of hitting it again."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-ghost-abilities-resources-and-shrine-buffs-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_041",
+      "tip": {"fr": "Blesse un Visiteur jusqu'à ce que son cœur apparaisse, puis arrache-le au lieu de continuer à frapper.", "en": "Hurt a Visitor until its core shows, then rip it out instead of hitting it again."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-ghost-abilities-resources-and-shrine-buffs-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_042",
+      "tip": {"fr": "Rassemble cinq Visiteurs au même endroit. Lance un talisman Révélateur au milieu, puis connecte-toi pour les étourdir, et arrache tous les cœurs d'un coup.", "en": "Gather five Visitors in one spot. Throw an Exposure Talisman in the middle, then Wire In to stun them, and rip out all the cores at once."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-trophies-and-how-to-get-platinum/"}
+      ]
+    },
+    {
+      "achievement": "ACH_043",
+      "tip": {"fr": "Ces cristaux rouges flottent et explosent quand tu tires dessus. Attends que trois Visiteurs soient tout près.", "en": "These red crystals float and explode when you shoot them. Wait until three Visitors are right next to one."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-ghost-abilities-resources-and-shrine-buffs-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/294101/article/ghostwire-tokyo-9-tips-to-survive-the-supernatural-beginners-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_044",
+      "tip": {"fr": "Prends tôt la compétence qui accélère les déplacements discrets, puis attaque toujours par-derrière.", "en": "Get the skill that speeds up sneaking early, then always attack from behind."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/294101/article/ghostwire-tokyo-9-tips-to-survive-the-supernatural-beginners-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/ghostwire-tokyo-early-skills-unlock"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"}
+      ]
+    },
+    {
+      "achievement": "ACH_045",
+      "tip": {"fr": "L'arc arrive pendant le chapitre 2. Ensuite, il suffit de t'en servir régulièrement.", "en": "You get the bow during chapter 2. After that, just use it regularly."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/294101/article/ghostwire-tokyo-9-tips-to-survive-the-supernatural-beginners-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_047",
+      "tip": {"fr": "Prends l'arc. Place un repère sur la carte près de la cible, éloigne-toi d'un peu plus de 40 mètres et vise la tête.", "en": "Use the bow. Put a marker on the map near the target, move a little more than 40 meters away and aim for the head."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-trophies-and-how-to-get-platinum/"}
+      ]
+    },
+    {
+      "achievement": "ACH_048",
+      "tip": {"fr": "L'effet du talisman est court : lance-le quand tu es déjà proche, puis termine tout de suite.", "en": "The talisman's effect is short: throw it when you are already close, then finish at once."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-weapons-talismans-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_049",
+      "tip": {"fr": "Lance le talisman avant d'être repéré : les buissons te cachent tant que personne ne t'a vu.", "en": "Throw the talisman before you are spotted: the bushes hide you as long as nobody has seen you."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-weapons-talismans-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_051",
+      "tip": {"fr": "Bloque juste avant que le coup te touche, pas plus tôt. Entraîne-toi sur un Visiteur isolé.", "en": "Block just before the hit lands, no earlier. Practice on a lone Visitor."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-how-to-effectively-block-attacks/"}
+      ]
+    },
+    {
+      "achievement": "ACH_052",
+      "tip": {"fr": "La jauge se remplit quand tu arraches des cœurs. Lance la connexion dès qu'elle est pleine.", "en": "The gauge fills up when you rip out cores. Wire In as soon as it is full."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-ghost-abilities-resources-and-shrine-buffs-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_053",
+      "tip": {"fr": "Un seul vol ne dure pas assez longtemps : il faut en enchaîner deux sans toucher un toit.", "en": "One glide does not last long enough: you need to chain two without touching a roof."},
+      "spoiler": {"fr": "Débloque la compétence qui appelle un tengu. Plane, appelle-le en plein ciel, accroche-toi à lui, puis plane de nouveau.", "en": "Unlock the skill that summons a tengu. Glide, call it in mid-air, grapple to it, then glide again."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-trophies-and-how-to-get-platinum/"}
+      ]
+    },
+    {
+      "achievement": "ACH_054",
+      "tip": {"fr": "Les commandes de reliques paient très bien. Dépense ensuite tout chez les chats marchands : tu en as besoin pour les autres succès.", "en": "Relic requests pay very well. Then spend it all at the cat merchants: you need their goods for the other achievements."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/ghostwire-tokyo-beginners-guide-gameplay-tips"}
+      ]
+    },
+    {
+      "achievement": "ACH_055",
+      "tip": {"fr": "Donne 500 meikas à chaque fois. En échange, tu peux faire apparaître des statues ou des Tanuki proches sur ta carte.", "en": "Give 500 meika each time. In return, you can have nearby statues or Tanuki shown on your map."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-ghost-abilities-resources-and-shrine-buffs-guide/"}
       ]
     }
   ]

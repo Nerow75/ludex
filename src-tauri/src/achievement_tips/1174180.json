@@ -1,0 +1,272 @@
+{
+  "appid": 1174180,
+  "game": "Red Dead Redemption 2",
+  "checked": "2027-01-01",
+  "hidden": {
+    "Achievement1": {"fr": "De retour dans la boue", "en": "Back in the Mud"},
+    "Achievement2": {"fr": "C'est qu'une égratignure", "en": "Just a Scratch"},
+    "Achievement3": {"fr": "Vers de plus verts pâturages", "en": "To Greener Pastures"},
+    "Achievement4": {"fr": "Leçon de diplomatie", "en": "Settling Feuds"},
+    "Achievement5": {"fr": "Naufragé", "en": "Washed Ashore"},
+    "Achievement6": {"fr": "Pas de traîtres", "en": "No Traitors"},
+    "Achievement7": {"fr": "Jamais deux sans trois", "en": "Third Time Lucky"},
+    "Achievement8": {"fr": "Rédemption", "en": "Redemption"},
+    "Achievement9": {"fr": "Un rancher est né", "en": "Cowboy Builder"},
+    "Achievement10": {"fr": "Un été sans fin", "en": "Endless Summer"},
+    "Achievement25": {"fr": "Hommages", "en": "Paying Respects"},
+    "Achievement27": {"fr": "C'est de l'art", "en": "It's Art"}
+  },
+  "tips": [
+    {
+      "achievement": "Achievement12",
+      "tip": {"fr": "Tout n'est pas demandé : pour certaines catégories, une petite partie suffit. Suis la liste « Progression totale » du menu plutôt que de tout ramasser.", "en": "Not everything is required: for some categories a small part is enough. Follow the \"Total Completion\" list in the menu rather than picking up everything."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/165100/article/red-dead-redemption-2-earn-100-completion-to-unlock-a-bonus-cutscene-secrets-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement13",
+      "tip": {"fr": "Il y a 104 médailles d'or en tout. Rejoue une mission depuis le menu Progression : la liste des objectifs s'y affiche, et il faut tous les remplir dans la même partie.", "en": "There are 104 gold medals in total. Replay a mission from the Progress menu: its list of objectives is shown there, and you must meet them all in the same run."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/red-dead-redemption-2-guide-all-gold-medals-and-outfits"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/red-dead-redemption-2-how-to-replay-missions"}
+      ]
+    },
+    {
+      "achievement": "Achievement14",
+      "missable": true,
+      "tip": {"fr": "Une seule activité suffit dans chacun des chapitres 2, 3 et 4. Après le chapitre 4, c'est trop tard. Si personne n'en propose, dors et reviens à une autre heure.", "en": "A single activity is enough in each of chapters 2, 3 and 4. After chapter 4 it is too late. If nobody offers one, sleep and come back at another time."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/red-dead-redemption-2-how-to-complete-a-companion-activity-in-each-camp"}
+      ]
+    },
+    {
+      "achievement": "Achievement15",
+      "tip": {"fr": "Il y a quatre jeux : poker, blackjack, dominos et le jeu du couteau. Commencer une partie suffit, tu peux te lever aussitôt.", "en": "There are four games: poker, blackjack, dominoes and five finger fillet. Starting a game is enough, you can get up right away."},
+      "spoiler": {"fr": "Blackjack au saloon de Rhodes, dominos au parc de Saint Denis, poker au saloon de Saint Denis, jeu du couteau à Strawberry.", "en": "Blackjack in the Rhodes saloon, dominoes in the Saint Denis park, poker in the Saint Denis saloon, five finger fillet in Strawberry."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3263-red-dead-redemption-2.html"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/red-dead-redemption-2-all-mini-games-and-where-to-find-them"}
+      ]
+    },
+    {
+      "achievement": "Achievement16",
+      "tip": {"fr": "Sept maisons cachent un magot, quatre suffisent. Certaines se font aussi avec un membre de la bande, comme activité entre compagnons.", "en": "Seven homesteads hide a stash, four are enough. Some can also be done with a gang member as a companion activity."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/red-dead-redemption-2-guide-all-dinosaur-bones-homstead-stash-rock-carving-locations-and-points-of-interest"}
+      ]
+    },
+    {
+      "achievement": "Achievement17",
+      "tip": {"fr": "La première mission se prend de jour à Saint Denis, à partir du chapitre 4. Après chaque étape, laisse passer un jour ou deux avant de revenir.", "en": "The first mission starts by day in Saint Denis, from chapter 4. After each step, let a day or two go by before you come back."},
+      "spoiler": {"fr": "La suite se passe de nuit à son laboratoire de Doverhill, tout au nord-est de la carte. Reviens-y une dernière fois plus tard : tu le trouveras mort.", "en": "The rest happens at night at his Doverhill laboratory, in the far north-east of the map. Go back one last time later: you will find him dead."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/164583/article/red-dead-redemption-2-secret-robot-electric-lamp-locations-artificial-intelligence-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/red-dead-redemption-2-how-to-discover-the-fate-of-marco-dragic"}
+      ]
+    },
+    {
+      "achievement": "Achievement19",
+      "missable": true,
+      "tip": {"fr": "La boîte du camp n'existe que pendant les chapitres 2, 3 et 4. Tu peux donner en plusieurs fois, et seuls tes propres dons comptent, pas ceux de la bande.", "en": "The camp box only exists during chapters 2, 3 and 4. You can give in several goes, and only your own donations count, not the gang's."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/red-dead-redemption-2-how-to-give-to-the-poor"}
+      ]
+    },
+    {
+      "achievement": "Achievement21",
+      "tip": {"fr": "Choisis un camp et tiens-t'y. Pour monter : aide les inconnus et relâche les poissons que tu pêches. Pour descendre : vole et tue des passants.", "en": "Pick a side and stick to it. To go up: help strangers and release the fish you catch. To go down: rob and kill passers-by."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/red-dead-redemption-2-how-to-gain-and-lose-honor"}
+      ]
+    },
+    {
+      "achievement": "Achievement22",
+      "tip": {"fr": "Cherche les icônes blanches sur la carte. Une série compte une fois toutes ses parties finies, et certaines s'étalent sur plusieurs chapitres. Vise-en deux ou trois de plus : quelques-unes ne semblent pas comptées.", "en": "Look for the white icons on the map. A strand counts once all its parts are done, and some stretch over several chapters. Aim for two or three more: a few do not seem to count."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/red-dead-redemption-2-how-to-complete-10-stranger-mission-strands"}
+      ]
+    },
+    {
+      "achievement": "Achievement24",
+      "tip": {"fr": "Une seule collection suffit. La plus courte est celle des gravures rupestres : il n'y en a que dix.", "en": "One collection is enough. The shortest is the rock carvings: there are only ten."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/164437/article/red-dead-redemption-2-all-rock-carvings-locations-collectibles-quest-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement25",
+      "tip": {"fr": "Attends d'avoir fini l'histoire : elles ne sont pas toutes là avant.", "en": "Wait until you have finished the story: they are not all there before."},
+      "spoiler": {"fr": "Il y a neuf tombes, à visiter dans l'ordre que tu veux.", "en": "There are nine graves, to visit in any order."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/164785/article/red-dead-redemption-2-all-grave-sites-locations-paying-respects-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement26",
+      "missable": true,
+      "tip": {"fr": "Il faut le faire avant le chapitre 5. Il y a plus de cinq demandes : garde les plus faciles.", "en": "It has to be done before chapter 5. There are more than five requests: keep the easiest ones."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/red-dead-redemption-2-guide-camp-item-request-locations-and-all-legendary-fish"}
+      ]
+    },
+    {
+      "achievement": "Achievement27",
+      "tip": {"fr": "Il se prépare pendant l'histoire, mais ne se termine qu'après l'épilogue.", "en": "It is prepared during the story, but only ends after the epilogue."},
+      "spoiler": {"fr": "Réponds aux demandes de chasse de Mme Hobbs, affichées dans les bureaux de poste : il lui faut des peaux parfaites. Elle t'envoie l'écureuil. Pose-le sur la cheminée de Beecher's Hope, quitte le ranch, puis retrouve-le et remets-le à sa place, plusieurs fois.", "en": "Answer Ms. Hobbs's hunting requests, posted in the post offices: she wants perfect pelts. She sends you the squirrel. Put it on the mantelpiece at Beecher's Hope, leave the ranch, then find it and put it back, several times."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/164699/article/red-dead-redemption-2-play-an-epilogue-exclusive-mini-game-with-a-squirrel-statue-its-art-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement31",
+      "tip": {"fr": "Vise les poissons légendaires : ils sont treize, et chacun demande un leurre spécial, pour rivière, lac ou marais.", "en": "Go for the legendary fish: there are thirteen, and each needs a special lure, for river, lake or swamp."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/164911/article/red-dead-redemption-2-how-to-catch-the-biggest-fish-it-was-this-big-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/red-dead-redemption-2-guide-camp-item-request-locations-and-all-legendary-fish"}
+      ]
+    },
+    {
+      "achievement": "Achievement34",
+      "tip": {"fr": "Garde le même cheval et reste avec lui : monte-le, nourris-le, brosse-le, caresse-le et calme-le quand il a peur. Le lien compte quatre niveaux.", "en": "Keep the same horse and stay with it: ride it, feed it, brush it, pat it and calm it when it is scared. The bond has four levels."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/red-dead-redemption-2-how-to-bond-with-your-horse"}
+      ]
+    },
+    {
+      "achievement": "Achievement35",
+      "tip": {"fr": "Il tombe après la première mission en coopération, une fois revenu au camp, quand Cripps t'a parlé.", "en": "It unlocks after the first co-op mission, once you are back at camp and Cripps has talked to you."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/9034-red-dead-online.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement36",
+      "tip": {"fr": "N'importe quelle série convient. Lance-la depuis le menu en ligne, dès que l'introduction est finie.", "en": "Any series will do. Start it from the online menu as soon as the introduction is over."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/9034-red-dead-online.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement37",
+      "tip": {"fr": "Ces missions sont sur la carte, données par des inconnus. Prends-en dix, le plus souvent près des villes.", "en": "These missions are on the map, given by strangers. Take ten of them, most often near towns."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/9034-red-dead-online.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement38",
+      "tip": {"fr": "Reste en mode libre et surveille le coin en haut à gauche : une invitation s'y affiche de temps en temps. Accepte-la vite.", "en": "Stay in free roam and watch the top left corner: an invitation shows up there from time to time. Accept it quickly."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/9034-red-dead-online.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement40",
+      "tip": {"fr": "Enchaîne les séries d'affrontement. Il faut finir meilleur joueur de la partie, ce qui dépend surtout de ton score.", "en": "Keep playing showdown series. You must end as the best player of the match, which mostly depends on your score."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/9034-red-dead-online.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement41",
+      "tip": {"fr": "Le plus cher, ce sont les places à l'écurie : 1 500 $ pour toutes. Mets cet argent de côté avant d'acheter les chevaux.", "en": "The stable slots are the big expense: $1,500 for all of them. Set that money aside before buying the horses."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/9034-red-dead-online.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement42",
+      "tip": {"fr": "Tout rapporte de l'expérience : histoire, séries, missions d'inconnus. Joue ce qui te plaît, le rang monte avec le temps.", "en": "Everything gives experience: story, series, strangers' missions. Play what you like, your rank goes up over time."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/9034-red-dead-online.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement43",
+      "tip": {"fr": "Tout rapporte de l'expérience : histoire, séries, missions d'inconnus. Joue ce qui te plaît, le rang monte avec le temps.", "en": "Everything gives experience: story, series, strangers' missions. Play what you like, your rank goes up over time."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/9034-red-dead-online.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement44",
+      "tip": {"fr": "Des missions de mode libre lancées par d'autres peuvent être gênées. Quand le jeu t'en signale une près de toi, vas-y et empêche l'autre groupe de la finir.", "en": "Free roam missions started by others can be disrupted. When the game tells you about one nearby, go there and stop the other group from finishing it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/9034-red-dead-online.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement45",
+      "tip": {"fr": "Le moins cher : cinq couleurs de drapeau, à 50 $ pièce, achetées à Cripps au camp.", "en": "The cheapest way: five flag colors, $50 each, bought from Cripps at camp."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/9034-red-dead-online.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement46",
+      "tip": {"fr": "Il faut d'abord acheter une recette de munitions, qui demande d'avoir monté en rang. Ensuite, tu peux fabriquer 25 fois la même.", "en": "You first need to buy an ammo recipe, which requires a higher rank. Then you can craft the same one 25 times."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/9034-red-dead-online.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement47",
+      "tip": {"fr": "Prépare 200 $ : c'est le prix d'un gang permanent. Un gang temporaire est gratuit, mais ne compte pas.", "en": "Have $200 ready: that is the price of a persistent posse. A temporary posse is free but does not count."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/9034-red-dead-online.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement48",
+      "tip": {"fr": "La viande cuite au feu de camp compte. Chasse quelques gros animaux, puis cuisine tout d'un coup. Les munitions ne comptent pas.", "en": "Meat cooked at the campfire counts. Hunt a few large animals, then cook everything in one go. Ammo does not count."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/9034-red-dead-online.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement49",
+      "tip": {"fr": "Dépèce tes prises avant de les vendre : un seul animal donne plusieurs articles, et chacun compte.", "en": "Skin your kills before selling them: a single animal gives several items, and each one counts."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/9034-red-dead-online.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement51",
+      "tip": {"fr": "Crée un gang, invite une seule personne, puis faites ensemble la mission de mode libre la plus proche.", "en": "Create a posse, invite just one person, then do the nearest free roam mission together."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/red-dead-redemption-2/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/9034-red-dead-online.html"}
+      ]
+    }
+  ]
+}
